@@ -1,0 +1,7474 @@
+[
+ {
+  "id": "e0098",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Nobody sleeps, so our squad will start this week's fights half asleep, for a client who pays much more because he cannot wait.",
+  "pay": "urgent client pays more to have us come at once, tired or not"
+ },
+ {
+  "id": "e0034",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs carried stretchers day and night and will start this week's fights exhausted, but fighters are so scarce now that the quest pays much more.",
+  "pay": "few healthy fighters are left in the land, so clients pay more"
+ },
+ {
+  "id": "e0032",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad will start this week's fights weak from thirst, but hardly anybody else can fight at all, so the quest pays much more.",
+  "pay": "the whole land is desperate and few others can still fight"
+ },
+ {
+  "id": "e0092",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad will start this week's fights weak with hunger, but the frightened land pays much more for anybody who can still hold a sword.",
+  "pay": "the land is starving and desperate for fighters"
+ },
+ {
+  "id": "e0025",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad cut a way out, but will start this week's fights sore from poisoned thorns, for a client who pays much more because he cannot wait.",
+  "pay": "urgent client pays more for a squad that comes anyway"
+ },
+ {
+  "id": "e0028",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "Now the enemies on this week's quest have been told all our weak spots too, and the client pays more for the harder fight.",
+  "pay": "the enemies are forewarned, so the client pays for the extra risk"
+ },
+ {
+  "id": "e0090",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Now the same warband has gone to help the enemies on this week's quest, and the client pays more for the harder fight.",
+  "pay": "orcs have joined the enemy, so the client raises the price"
+ },
+ {
+  "id": "e0130",
+  "effect": "BOON",
+  "land": "coast or islands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "His people need every sword they can get, and pay more for all quests on the coast this week.",
+  "pay": "the Southern Isles pay extra for help on their coast during the war"
+ },
+ {
+  "id": "e0193",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our squad stood guard in the cold and dark all that time without real sleep, and starts this week's quest worn out, but the frightened client pays far more.",
+  "pay": "the whole land is in trouble and few companies can still fight"
+ },
+ {
+  "id": "e0180",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Now our whole squad is stiff and shivering from the icy water, and our client had to offer much more gold to get them out of bed.",
+  "pay": "the client pays extra so that the worn-out squad goes anyway"
+ },
+ {
+  "id": "e0157",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our whole squad was among them and starts this week's quest with a terrible hangover, but the client is in a hurry and pays much more.",
+  "pay": "an urgent client pays extra so that the hungover squad sets out at once"
+ },
+ {
+  "id": "e0202",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad fed those fires night after night and is frozen and exhausted, but after such a terror people pay much more for help.",
+  "pay": "the land is desperate for help after the disaster"
+ },
+ {
+  "id": "e0155",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad ate until they were all sick, and the client had to promise much more gold before they would set out.",
+  "pay": "the client pays extra so that the sick or sore squad goes anyway"
+ },
+ {
+  "id": "e0170",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The city is safe, but our squad is wounded and worn out, and the grateful king is adding a lot of gold to the pay for this week's quest.",
+  "pay": "the grateful king adds to the pay"
+ },
+ {
+  "id": "e0232",
+  "effect": "STRONGER",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "When he was done, copies of the picture hung in every town, so this week's enemies know our faces and have called in their strongest friends, and the worried client pays more.",
+  "pay": "the client pays more because the enemies are prepared for us"
+ },
+ {
+  "id": "e0269",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 4,
+  "last": "They tied him up, but his angry band has joined the enemies on this week's quest, and there is a price on their heads too.",
+  "pay": "there is a reward for the rest of the band as well"
+ },
+ {
+  "id": "e0211",
+  "effect": "BOON",
+  "land": "the land of the Wolfkin Tribes",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Their tribe has too few fighters left at home, so quests in its land pay more this week.",
+  "pay": "the tribe's own fighters are away at war, so it must hire others"
+ },
+ {
+  "id": "e0253",
+  "effect": "BOON",
+  "land": "the land our fort stands in",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The envoy went home full of praise for us, and the ruler now pays us more for every quest in his land this week.",
+  "pay": "the pleased ruler adds gold to quests in his land"
+ },
+ {
+  "id": "e0154",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "{A}, once a wizard himself, led our squad through the cold rain for three nights to break the spell, and now they are all worn out, but the grateful king pays much more for this week's quest.",
+  "pay": "the grateful king or the damaged land pays extra"
+ },
+ {
+  "id": "e0176",
+  "effect": "BOON",
+  "land": "the land of the Dragon Throne",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "The grateful drivers told us that the Dragon Throne has no soldiers to spare, and pays more for quests in its land this week.",
+  "pay": "its soldiers are away at war, so it pays mercenaries more"
+ },
+ {
+  "id": "e0242",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The land is safe, and we drank to him all night, so our squad starts this week's quest with a bad hangover, but the thankful people pay much more.",
+  "pay": "the people or the king are thankful to our company"
+ },
+ {
+  "id": "e0190",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Our squad pulled until their arms gave out and is still worn out, but the flood left people in need of help, and this week's quest pays much more.",
+  "pay": "the client needs help quickly and pays extra for a tired squad"
+ },
+ {
+  "id": "e0147",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "We caught the thief, but our stolen horses had already been sold to the enemies on this week's quest, and the client pays more because they now ride.",
+  "pay": "the client pays more because the enemies are better equipped or warned"
+ },
+ {
+  "id": "e0245",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "It carried the thief straight through our gate, but the thief's whole gang has now joined this week's enemies, and the client pays more for the harder fight.",
+  "pay": "the client pays more because the enemies have gained helpers or a warning"
+ },
+ {
+  "id": "e0208",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "{A}, who used to be a jailer, waited under it with irons, but the robber had already sold our weapons to this week's enemies, and the client pays more for the harder fight.",
+  "pay": "the client pays more because the enemies gained weapons, a fighter or our plans"
+ },
+ {
+  "id": "e0262",
+  "effect": "BOON",
+  "land": "the desert",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 2,
+  "last": "With all that gold it is hiring every company it can find, and quests in the desert pay more this week.",
+  "pay": "the Bazaar needs hired fighters for its war"
+ },
+ {
+  "id": "e0271",
+  "effect": "DANGER",
+  "land": "the snowy north (lands of the Northern Jarldom)",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Armed bands are all over the north this week, so the enemies there are stronger, and quests there pay more.",
+  "pay": "the war makes the north dangerous, so clients there must offer more"
+ },
+ {
+  "id": "e0282",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad is worn out from the rocks and starts its fights at half health, but after such a deed this week's client pays much more.",
+  "pay": "saving a city made us famous"
+ },
+ {
+  "id": "e0287",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The enemies on this week's quest gathered up the weapons before we could, so they are much stronger now, and the quest pays more.",
+  "pay": "the client must pay more against well-armed enemies"
+ },
+ {
+  "id": "e0305",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad is bruised all over and starts its fights at half health, but everybody wants to hire the men who stood up to a god, and this week's quest pays much more.",
+  "pay": "meeting a god made our mercs famous"
+ },
+ {
+  "id": "e0308",
+  "effect": "BOON",
+  "land": "lands of the Western Kingdom",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "To give us a good excuse for being there, the house is adding gold to every quest in the kingdom this week.",
+  "pay": "grateful nobles add their own gold"
+ },
+ {
+  "id": "e0310",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad is burned and exhausted and starts its fights at half health, but the whole land is talking about it, and this week's quest pays much more.",
+  "pay": "the legendary event made us famous"
+ },
+ {
+  "id": "e0316",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "There was hardly anything left for our squad, which starts its fights hungry and at half health, but the client cannot wait and pays much more.",
+  "pay": "an urgent client pays extra so that the hungry squad goes anyway"
+ },
+ {
+  "id": "e0319",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "He kept his word and poured free beer all night, so our squad starts its fights hungover and at half health, but the client is in a hurry and pays much more.",
+  "pay": "an urgent client pays extra so that the squad goes at once"
+ },
+ {
+  "id": "e0341",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "But the squad had nothing else to eat and starts its fights hungry and at half health, and the client pays much more so that it does not turn back.",
+  "pay": "the client pays extra so that the squad goes on"
+ },
+ {
+  "id": "e0349",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad has to go on with empty stomachs and starts its fights at half health, but the client pays much more so that it does not turn back.",
+  "pay": "the client pays extra so that the squad goes on"
+ },
+ {
+  "id": "e0392",
+  "effect": "DANGER",
+  "land": "lands of the Western Kingdom",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Now armed deserters are roaming the Western Kingdom, so the enemies there are stronger this week, and quests there pay more.",
+  "pay": "the war makes the kingdom dangerous, so clients there must offer more"
+ },
+ {
+  "id": "e0397",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 2,
+  "last": "Our squad stood guard day and night and starts its fights at half health, but the grateful rulers are paying much more for this week's quest.",
+  "pay": "grateful rulers add to the pay"
+ },
+ {
+  "id": "e0398",
+  "effect": "BOON",
+  "land": "forest (the Elven Woods)",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "There are many more of them in the forests, and the elves are paying extra for every quest there this week.",
+  "pay": "the elves are at war, short of soldiers, and pay for help"
+ },
+ {
+  "id": "e0426",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "He pays much more for this week's quest out of thanks, but our squad is worn out from digging and will start its fights at half health.",
+  "pay": "the grateful king or queen adds royal gold to this week's quest"
+ },
+ {
+  "id": "e0429",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad marches out half starved and will start its fights at half health, but with every other sword away at the war, this week's quest pays much more.",
+  "pay": "the war has taken all other soldiers, so clients pay more"
+ },
+ {
+  "id": "e0453",
+  "effect": "DANGER",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The war is going badly for them, so the enemies in the forests are stronger this week, and quests there pay more.",
+  "pay": "the hard-pressed elves pay extra for help in the forests"
+ },
+ {
+  "id": "e0458",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mercs have started an arm-wrestling league, and our squad is so sore and hungover that it starts its fights at half health, but the client is in a hurry and pays much more.",
+  "pay": "the client cannot wait until they are sober and pays extra"
+ },
+ {
+  "id": "e0464",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "It was a spy, who had already sent our plans to the enemies on this week's quest, so they are stronger now, and the quest pays more.",
+  "pay": "the enemies are warned and ready, so the client raises the pay"
+ },
+ {
+  "id": "e0473",
+  "effect": "BOON",
+  "land": "hills",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Now everybody is looking for ore in the hills, and quests there pay more this week.",
+  "pay": "an ore rush brings rich mine owners to the hills"
+ },
+ {
+  "id": "e0485",
+  "effect": "BOON",
+  "land": "ruins",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs were the first inside, and now every rich collector is dreaming of lost treasures, so quests in old ruins pay more this week.",
+  "pay": "the great find makes collectors and scholars pay more for ruins"
+ },
+ {
+  "id": "e0488",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our squad is so hungover that it will start its fights at half health, but this week's client is an admirer too, and pays much more.",
+  "pay": "clients pay much more for such a famous company"
+ },
+ {
+  "id": "e0504",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He came for a short talk and stayed for days, and his officers sang so loudly every night that our sleepless squad starts its fights at half health, but he pays much more for this week's quest.",
+  "pay": "the general or army pays extra, and the war makes mercs scarce"
+ },
+ {
+  "id": "e0520",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our mercs rebuilt them day and night, so our squad starts its fights at half health, but the whole land needs help now, and this week's quest pays much more.",
+  "pay": "after the disaster everybody is desperate for help"
+ },
+ {
+  "id": "e0544",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad is frozen and sore from it and will start its fights at half health, but the elves praised us to our client, and this week's quest pays much more.",
+  "pay": "the elves' praise makes the client pay more"
+ },
+ {
+  "id": "e0565",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He made our mercs stand still in the yard for three days and nights, so the squad sets out stiff and sleepless, but clients now pay far more for the company in the painting.",
+  "pay": "clients pay extra for the famous company"
+ },
+ {
+  "id": "e0606",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad is worn out before its quest has even begun, but with the whole land in need, the client is paying far more.",
+  "pay": "disaster everywhere, so fighters are scarce and clients desperate"
+ },
+ {
+  "id": "e0682",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "They brought back a lost traveller, and our squad is half frozen, but he is the brother of this week's client, who will now pay us far more.",
+  "pay": "the rescued person's family or master is this week's grateful client"
+ },
+ {
+  "id": "e0687",
+  "effect": "BOON",
+  "land": "mountains",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "It was full of ore, and now mining companies are rushing to the mountains and paying well for every sword that keeps them safe.",
+  "pay": "ore rush: miners pay well for protection in the mountains"
+ },
+ {
+  "id": "e0621",
+  "effect": "BOON",
+  "land": "marsh",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "Now everybody wants to dig there, and they pay well for fighters who keep the marsh safe.",
+  "pay": "iron diggers, treasure hunters and traders need protection in the marsh"
+ },
+ {
+  "id": "e0620",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad went from grave to grave until sunrise and is worn out, but the frightened clients are paying far more this week.",
+  "pay": "the whole land is frightened and pays more for fighters"
+ },
+ {
+  "id": "e0563",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs led them across through three days of snow, and the squad is half frozen, but the grateful Jarl is adding a great deal to this week's pay.",
+  "pay": "the grateful Jarl or his allies add to the quest's pay"
+ },
+ {
+  "id": "e0741",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "He never was, and now our squad must set out black and blue, on a quest that pays far more because it cannot wait.",
+  "pay": "the client cannot wait for the squad to heal, and pays extra"
+ },
+ {
+  "id": "e0777",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "Our mercs held the line for three days, until the gates closed again, and our squad sets out worn out and wounded, for a client who pays far more because hardly anybody else can still fight.",
+  "pay": "after the disaster few fighters are left, so clients pay much more"
+ },
+ {
+  "id": "e0768",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Thousands lived, but our squad starts its quest starved and worn out, and the desperate client pays far more for anybody who will still come.",
+  "pay": "the whole land is in need, and desperate clients pay much more"
+ },
+ {
+  "id": "e0708",
+  "effect": "BOON",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs fought beside the wolfkin until it was open, and the grateful tribes pay more for every quest in the forests this week.",
+  "pay": "the grateful tribes add to the reward in their own forests"
+ },
+ {
+  "id": "e0799",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs fought beside them and won, and our squad is still battered and worn out, but clients pay far more for men who fought beside legends.",
+  "pay": "fame from fighting beside or against legendary heroes"
+ },
+ {
+  "id": "e0735",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Its ghosts longed to dance once more, and our squad danced until dawn and can hardly stand, but the ghosts added their old gold to the reward for this week's quest.",
+  "pay": "the grateful ghosts add old gold to the reward"
+ },
+ {
+  "id": "e0745",
+  "effect": "BOON",
+  "land": "snowy north",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The Jarl needs every good fighter he can get, and pays more for all quests in the snowy north this week.",
+  "pay": "the Jarl needs fighters for his trade war"
+ },
+ {
+  "id": "e0776",
+  "effect": "BOON",
+  "land": "forest",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They chased the thieves off, and the thankful elves pay more for every quest in the forests this week.",
+  "pay": "the grateful elves add to the reward in their woods"
+ },
+ {
+  "id": "e0716",
+  "effect": "BOON",
+  "land": "lands of the Western Kingdom",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs stood so straight all day that the proud King pays us more for every quest in his lands this week.",
+  "pay": "the pleased King and his nobles pay their friends more"
+ },
+ {
+  "id": "e0802",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "We let them in and held the gate all night, and our squad sets out wounded and without sleep, but the story has spread and the client pays far more for such heroes.",
+  "pay": "fame or a blessing from the legendary guest raises the reward"
+ },
+ {
+  "id": "e0728",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "It was too late for our squad, which sets out sick and shaking, but the client pays far more because nearly everybody else is in bed.",
+  "pay": "the disaster leaves few others able to take the quest"
+ },
+ {
+  "id": "e0835",
+  "effect": "BOON",
+  "land": "lands of the Eastern Empire",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "Now hardly anybody dares to deal with the Empire, so it pays more for every quest in its lands this week.",
+  "pay": "the Empire needs help against its rivals and pays more for it"
+ },
+ {
+  "id": "e0969",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They are bruised all over, so our squad starts this week's quest at half health, and the client pays much more because no other company will come.",
+  "pay": "client is desperate and has nobody else to send"
+ },
+ {
+  "id": "e0897",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Hundreds live, but our squad goes into this week's quest worn out, and the grateful city is adding a lot to its pay.",
+  "pay": "the grateful city or land rewards the rescuers"
+ },
+ {
+  "id": "e0875",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They reached the quest worn out and at half health, but the client pays much more, because nobody else got through to him.",
+  "pay": "client rewards the squad for coming despite the hard road"
+ },
+ {
+  "id": "e0978",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "By midnight everybody knew his name, and now our squad has to fight with a terrible hangover, for a client who pays much more because he cannot wait.",
+  "pay": "urgent client pays extra so the hungover squad sets out at once"
+ },
+ {
+  "id": "e0845",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "By evening the whole village had bread, but our squad must fight on empty stomachs this week, and the thankful village has collected much more pay for the quest.",
+  "pay": "the people who were fed, or a client who heard of it, add to the pay"
+ },
+ {
+  "id": "e0854",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They stood in the icy water until dawn to pull it out, so our squad is sick and weak this week, but the client pays much more because nobody else will travel in this weather.",
+  "pay": "few companies will go out in the bad autumn weather"
+ },
+ {
+  "id": "e0847",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad hung them on doors for days without sleep and is worn out, but the thankful land pays much more for this week's quest.",
+  "pay": "the saved land is grateful"
+ },
+ {
+  "id": "e0888",
+  "effect": "DANGER",
+  "land": "wild lands where beasts and monsters live",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "A huge sea serpent woke, and its roar has stirred up every beast in the wild lands, so quests there are harder this week and pay more.",
+  "pay": "frightened people there pay more for protection"
+ },
+ {
+  "id": "e0872",
+  "effect": "BOON",
+  "land": "the Dragon Throne's land",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "The wagon arrived, and the Dragon Throne now pays more for every quest in its land this week, because it needs fighters it can trust.",
+  "pay": "the rich dragonkin need trusted help in the trade war"
+ },
+ {
+  "id": "e0948",
+  "effect": "DANGER",
+  "land": "desert",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "Now the thugs have joined the bandits in the desert, so quests there are harder this week, and the catfolk pay more for them.",
+  "pay": "the catfolk pay extra to make their desert safe again"
+ },
+ {
+  "id": "e0896",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 2,
+  "last": "Nobody dared to come near it, but our squad did not sleep for nights and is worn out, so the grateful hunters are adding a lot to this week's pay.",
+  "pay": "the friendly wolfkin add to the pay as thanks"
+ },
+ {
+  "id": "e1150",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They have not slept for days and our squad can hardly stand, but the grateful villages are adding gold to this week's pay.",
+  "pay": "the saved lands add gold in thanks"
+ },
+ {
+  "id": "e1049",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The shieldbearer lost, grinned, and drank with our squad until sunrise, so they set out with sore heads and a purse from the Jarl on top of their pay.",
+  "pay": "the friendly Jarl adds gold to the pay"
+ },
+ {
+  "id": "e1090",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They put it out, but the smoke left our squad coughing and weak, and the grateful rulers are raising the pay for this week's quest.",
+  "pay": "grateful rulers raise the pay"
+ },
+ {
+  "id": "e1072",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Every guest wanted to drink with our squad, so they start this week badly hungover, but clients now pay much more for such famous mercs.",
+  "pay": "clients pay more for famous mercs"
+ },
+ {
+  "id": "e1106",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The men brewed without it, and the bad beer made our whole squad sick, so the client had to offer much more before they would set out.",
+  "pay": "the client pays extra to get a sick squad moving"
+ },
+ {
+  "id": "e1057",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad is worn out from the sleepless night, but he thanked them by adding the Empire's gold to this week's pay.",
+  "pay": "the friendly Empire adds gold"
+ },
+ {
+  "id": "e1142",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He served two boars half raw, and now our squad has terrible stomach aches and will only set out for much better pay.",
+  "pay": "the sick squad demands more, and the client agrees"
+ },
+ {
+  "id": "e1001",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad sat up with it every night and is now dead tired, but the grateful farmer is adding his prize money to this week's pay.",
+  "pay": "the grateful client adds gold"
+ },
+ {
+  "id": "e1110",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "All the wedding guests walked over them too, and our squad is now sick from marching through cold rain without cloaks, but the bride's father is adding gold to their pay.",
+  "pay": "somebody on the road makes up for the lost cloaks"
+ },
+ {
+  "id": "e1120",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They raced until nobody could lift an arm, so our squad starts this week worn out, and the client had to offer more to get them on the road.",
+  "pay": "the client pays extra to get a tired squad moving"
+ },
+ {
+  "id": "e1035",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They made our mercs dance with them for three nights, and our squad can hardly stand, but the king is adding spirit gold to this week's pay.",
+  "pay": "the magical guests add gold in thanks"
+ },
+ {
+  "id": "e1147",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad ran after it for three days and nights before they caught it, and they are worn out, but the happy duke is adding gold to this week's pay.",
+  "pay": "the client adds gold for their trouble"
+ },
+ {
+  "id": "e1056",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The barefoot bandits were so angry that they called all their friends together to help our enemies this week, and our client has raised the pay.",
+  "pay": "more enemies, so the client raises the pay"
+ },
+ {
+  "id": "e0997",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He landed right on a burglar, who still got away with our battle plans, so this week's enemies are ready for us and the client is paying more.",
+  "pay": "the enemies are warned, so the job is harder"
+ },
+ {
+  "id": "e1043",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The outlaws fled, but the rider was one of them and slipped away at night to tell our enemies all about us, so this week's quest is harder and pays more.",
+  "pay": "the enemies know our strength, so the job is harder"
+ },
+ {
+  "id": "e1003",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "While our mercs mended it, thieves carried off half the iron tools, and now this week's enemies have axes made of dragon iron and the client is paying more.",
+  "pay": "better armed enemies, so the client pays more"
+ },
+ {
+  "id": "e1088",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Archers in the trees politely turned ours back, but let through traders who sold elven bows to our enemies, so this week's quest is harder and pays more.",
+  "pay": "enemies with elven gear, so the client pays more"
+ },
+ {
+  "id": "e1061",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "{A}, our scribe, hid a few tomes under his shirt, but the soldiers found our battle plans and sold them to our enemies, so this week's quest is harder and pays more.",
+  "pay": "the enemies know our secrets, so the job is harder"
+ },
+ {
+  "id": "e1167",
+  "effect": "DANGER",
+  "land": "volcanic land",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Fire demons came out of the crater with the ash, and everybody in the volcanic lands is paying more for help.",
+  "pay": "the eruption stirs up the enemies there, and frightened people offer more"
+ },
+ {
+  "id": "e1218",
+  "effect": "WEARY",
+  "land": "hanging gardens",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad had to climb six long stairs to reach them, and is still so sore from its wounds that the next client had to offer much more to get it out of bed.",
+  "pay": "the client pays extra to get a wounded squad to go out again"
+ },
+ {
+  "id": "e1235",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The whole squad is exhausted and will start its next fights at half strength, but the client is desperate and pays much more.",
+  "pay": "a desperate client pays extra for a worn-out squad to go at once"
+ },
+ {
+  "id": "e1242",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The squad walked home barefoot over the stones, and must go out again on sore feet, for much better pay.",
+  "pay": "the squad only goes out again on sore feet for much more gold"
+ },
+ {
+  "id": "e1249",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "This week's squad has to set out with a terrible hangover, and only agreed because the client pays much more.",
+  "pay": "an urgent client pays extra so that the hungover squad leaves at once"
+ },
+ {
+  "id": "e1268",
+  "effect": "BOON",
+  "land": "lands of the Eastern Empire",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Good fighters are hard to find there now, and every quest in the Empire's lands pays more this week.",
+  "pay": "the porcelain trade makes the Empire rich and short of fighters"
+ },
+ {
+  "id": "e1301",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They tore when our men pulled, so the squad had to go into its fights half frozen, and the client pays much more for it.",
+  "pay": "client pays extra for fighting in deadly cold"
+ },
+ {
+  "id": "e1312",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They gave the two a whole barrel, our squad emptied it in one night, and now it must set out badly hungover on a job that pays much more because it cannot wait.",
+  "pay": "urgent job that cannot wait until they are sober"
+ },
+ {
+  "id": "e1422",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The loaves swelled up until they burst, so our squad has to march out hungry, but the client is in a hurry and pays much more.",
+  "pay": "client in a hurry pays a hungry squad extra"
+ },
+ {
+  "id": "e1400",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mercs tore themselves loose, bleeding and without their cloaks, and had to fight on in the cold, so the client pays them much more.",
+  "pay": "client pays extra for the hardship in the woods"
+ },
+ {
+  "id": "e1391",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "Our squad found the great hall laid for a feast, drank every bottle, and had to fight with aching heads, but the vampires' silver from the table makes the quest pay much more.",
+  "pay": "extra loot or a grateful trader's reward"
+ },
+ {
+  "id": "e1396",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "A merc sneezed, and the echo in the huge hall woke every guard, so the squad has to face the best of them in full armour, and the client pays more for it.",
+  "pay": "client pays more because the palace is on alert"
+ },
+ {
+  "id": "e1320",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "By the time the guards had chased it away, it had eaten all the food for our squad, which must set out hungry on an urgent job that pays much more.",
+  "pay": "urgent job, client pays extra for going at once"
+ },
+ {
+  "id": "e1381",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "It grew so cold without the sun that our squad sets out half frozen, but hardly anybody else dares to go, so the quest pays much more.",
+  "pay": "few others can take jobs during the disaster"
+ },
+ {
+  "id": "e1304",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad kept the fires burning day and night and is sick from the fog, but the frightened towns pay much more for any help.",
+  "pay": "desperate towns pay much more for help"
+ },
+ {
+  "id": "e1308",
+  "effect": "DANGER",
+  "land": "mountains",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our men helped bind it, but its hungry pups still roam the mountains, and quests there are harder and pay more this week.",
+  "pay": "mountain people pay more while monsters roam there"
+ },
+ {
+  "id": "e1359",
+  "effect": "BOON",
+  "land": "mountains",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "At dawn he paid his debt by filling the mountains with silver, and everybody there is so rich that quests pay more this week.",
+  "pay": "new ore and silver make the mountains rich"
+ },
+ {
+  "id": "e1394",
+  "effect": "DANGER",
+  "land": "mountains",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "The cities are safe, but the dead are now stuck in the mountains, and quests there are harder and pay more this week.",
+  "pay": "mountain people pay more for protection"
+ },
+ {
+  "id": "e1295",
+  "effect": "BOON",
+  "land": "the Northern Jarldom's lands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "We sent the spy north in ropes, and the grateful Jarl pays us more for every quest in his lands this week.",
+  "pay": "the grateful Jarl adds to the reward"
+ },
+ {
+  "id": "e1300",
+  "effect": "BOON",
+  "land": "the Eastern Empire's lands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They held him until the imperial guards came, and the grateful Empire pays us more for every quest in its lands this week.",
+  "pay": "the Empire rewards and needs trusted helpers"
+ },
+ {
+  "id": "e1376",
+  "effect": "BOON",
+  "land": "the Dragon Throne's lands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Until the spy is found, the Dragon Throne trusts outsiders more than its own people, and pays more for every quest in its lands.",
+  "pay": "the Dragon Throne needs outsiders and pays for them"
+ },
+ {
+  "id": "e1358",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "The squad won every fight, but these skeletons were far stronger than anybody had told us, and the client has to pay more for them.",
+  "pay": "client pays more for unexpectedly tough skeletons"
+ },
+ {
+  "id": "e1425",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The men read them all and could not sleep afterwards, so they fought worn out, and the families of the dead added much more to their pay.",
+  "pay": "families of the victims add to the reward"
+ },
+ {
+  "id": "e1327",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "His old royal guards have sworn revenge and joined our enemies this week, so the quest is harder and pays more.",
+  "pay": "client pays more because elite avengers joined the enemy"
+ },
+ {
+  "id": "e1289",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Our mercs won, but our squad is bruised from head to foot, and the Jarl adds much more to this week's pay to make up for it.",
+  "pay": "the Jarl adds to the pay out of respect"
+ },
+ {
+  "id": "e1297",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad ate so much of it that they all have terrible stomach aches, but this week's client cannot wait and pays much more.",
+  "pay": "client cannot wait and pays extra"
+ },
+ {
+  "id": "e1424",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Now even our squad lies awake all night, and sets out tired and frightened on a job that pays much more because nobody else wants it.",
+  "pay": "a job nobody else wants pays much more"
+ },
+ {
+  "id": "e1369",
+  "effect": "BOON",
+  "land": "the Eastern Empire's lands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "He was so charmed that he had the pay raised for every quest in the Empire's lands this week.",
+  "pay": "pleased imperial officials raise the rewards"
+ },
+ {
+  "id": "e1423",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "They drank with our squad for three nights, and now it sets out badly hungover on an urgent job that pays much more.",
+  "pay": "urgent job, client pays extra for going at once"
+ },
+ {
+  "id": "e1453",
+  "effect": "DANGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "Until the smiths have made enough of them, every quest near the burned cities is far more dangerous, and pays more.",
+  "pay": "desperate towns pay more for help while the monsters are loose"
+ },
+ {
+  "id": "e1458",
+  "effect": "DANGER",
+  "land": "islands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "While the guards search pots for letters, the pirates grow bolder, so quests on the islands are harder this week and pay more.",
+  "pay": "the guards are busy with spies, so the Isles pay more for fighters"
+ },
+ {
+  "id": "e1469",
+  "effect": "BOON",
+  "land": "desert (Catfolk Bazaar)",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The Bazaar needs friends with swords now, and pays more for every quest in the desert this week.",
+  "pay": "the Bazaar needs fighters it can trust against its enemies"
+ },
+ {
+  "id": "e1472",
+  "effect": "BOON",
+  "land": "the wolfkin's land",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The wolfkin trust us now, and pay us more for every quest in their land this week.",
+  "pay": "the grateful wolfkin reward proven friends"
+ },
+ {
+  "id": "e1493",
+  "effect": "BOON",
+  "land": "the orcs' land",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "He wants us to stay for more, so every quest in the orcs' land pays better this week.",
+  "pay": "the orcs pay extra for the fighters they honour most"
+ },
+ {
+  "id": "e1507",
+  "effect": "BOON",
+  "land": "forest (Elven Woods)",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "We gave them a whole bundle, and in thanks the elves pay us more for every quest in the forest this week.",
+  "pay": "the elves are grateful and need outsiders they can trust"
+ },
+ {
+  "id": "e1512",
+  "effect": "WEARY",
+  "land": "cold mountains (caravan pass)",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The whole herd ran right through our camp, and our squad had to fight on bruised and without coats in the icy wind, so the client paid much more.",
+  "pay": "the client pays extra because the squad fought on hurt and freezing"
+ },
+ {
+  "id": "e1525",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Their ears rang and they could hardly stand, so they began the fight half beaten, and the client paid them much more for it.",
+  "pay": "the client pays extra for going on in such a state"
+ },
+ {
+  "id": "e1544",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They went into the fight coughing and half as strong as usual, and the client paid much more because they came anyway.",
+  "pay": "the client pays extra because the squad fought although it was unwell"
+ },
+ {
+  "id": "e1556",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They had to fight on with bruises from head to foot, and the client paid them much more for not giving up.",
+  "pay": "the client pays extra because the squad fought on badly hurt"
+ },
+ {
+  "id": "e1647",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "A warband robbed it at the ford and sold our weapons to the enemies on this week's quest, so the quest is harder now and pays more.",
+  "pay": "the enemies carry our good weapons now, so the client has to offer more"
+ },
+ {
+  "id": "e1667",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He believed that we wrote it, and sent good weapons to the enemies on this week's quest, which now pays more.",
+  "pay": "the enemies got help or lost their fear of us, so the client raises the reward"
+ },
+ {
+  "id": "e1672",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Some of them belonged to the enemies on this week's quest, who now know all our tricks, so the client pays us more.",
+  "pay": "the enemies have studied how we fight, so the job is harder and the client pays for it"
+ },
+ {
+  "id": "e1699",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 2,
+  "last": "He had already sent out our plans for this week's quest, so the enemies are ready for us, and the client pays more.",
+  "pay": "the enemies are warned and prepared, so the client pays for the greater risk"
+ },
+ {
+  "id": "e1582",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our squad must go into this week's fights bent over with pain, and the captain has asked for much more gold.",
+  "pay": "the captain demands much more for sending out a cursed squad"
+ },
+ {
+  "id": "e1578",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "He beat all our mercs black and blue, and they will start this week's quest half dead, but everybody pays much more for pupils of a god.",
+  "pay": "clients pay much more for fighters trained by a god or a legend"
+ },
+ {
+  "id": "e1658",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "We all drank to it for three days, and our squad has a terrible headache, but the happy kings are adding a lot of gold to this week's quest.",
+  "pay": "grateful kings, a god or happy villages add to the reward"
+ },
+ {
+  "id": "e1572",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs are sore from head to foot and will start this week's quest half beaten, so the captain has asked for much more gold.",
+  "pay": "the captain demands much more for sending out a bruised squad"
+ },
+ {
+  "id": "e1585",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs bought a load and drank it, and now they are all sick, so the captain wants much more gold for this week's quest.",
+  "pay": "the captain demands much more for sending out a sick or hungover squad"
+ },
+ {
+  "id": "e1609",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They are still coughing from the smoke and will start this week's quest weak, but the grateful farmers are adding a lot to our pay.",
+  "pay": "grateful farmers add to the reward"
+ },
+ {
+  "id": "e1619",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "She screamed all night and nobody in our fort slept, so our squad will start this week's quest worn out, but frightened people pay much more for help.",
+  "pay": "the whole land is frightened and few fighters are fit, so help costs much more"
+ },
+ {
+  "id": "e1660",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They all have cut feet and sore heads now, and the captain has asked for much more gold before sending them on this week's quest.",
+  "pay": "the captain demands much more for sending out a hurt, hungover or hungry squad"
+ },
+ {
+  "id": "e1666",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "So they sent us the whole feast by ship, and our mercs ate until they were ill, but the islanders are adding a lot of gold to this week's quest.",
+  "pay": "the Southern Isles honour us and add to the reward"
+ },
+ {
+  "id": "e1605",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs gave them their beds and have not slept for days, so they will start this week's quest worn out, but the grateful people are adding their jewels to our pay.",
+  "pay": "the grateful survivors add what they saved to the reward"
+ },
+ {
+  "id": "e1623",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They had to walk all of it back, and will start this week's fights worn out, so the captain has asked for much more gold.",
+  "pay": "the captain demands much more for sending out an exhausted squad"
+ },
+ {
+  "id": "e1746",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "It stopped the water, but our squad is worn out from days in the cold, and the grateful towns are adding a lot to this week's pay.",
+  "pay": "the saved towns add to the pay out of gratitude"
+ },
+ {
+  "id": "e1718",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs washed the sick day and night until it ended, and now the squad is worn out, but the thankful cities are adding a lot to this week's pay.",
+  "pay": "the saved cities and towns add to the pay out of gratitude"
+ },
+ {
+  "id": "e1743",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Every loser had to buy our squad a beer, and now they all have terrible hangovers, but the client is in a hurry and pays much more if they set out anyway.",
+  "pay": "an impatient client pays extra for them to leave at once"
+ },
+ {
+  "id": "e1850",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The beer is so good and so strong that our whole squad is hungover, and the client has to pay much more to get them out of bed.",
+  "pay": "an impatient client pays extra to get the squad moving"
+ },
+ {
+  "id": "e1730",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "It hummed so loudly every night that our squad has not slept since, but a collector wants it badly and is adding a lot to this week's pay.",
+  "pay": "a collector pays for the sleep-robbing relic on top of the quest"
+ },
+ {
+  "id": "e1762",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He knew where our squad is going too, and sold that to the enemy, who is now well prepared, so the client has to pay us more.",
+  "pay": "the client pays more because the enemy has been warned"
+ },
+ {
+  "id": "e1790",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "The spy got away on foot and warned the enemies on this week's quest, who have called in more men, so the client pays us more.",
+  "pay": "the client pays more because the enemy has been warned and reinforced"
+ },
+ {
+  "id": "e1737",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They made so much noise that the whole camp woke up and took up arms, and the client has to pay more for such a hard fight.",
+  "pay": "the client pays more for a much harder fight"
+ },
+ {
+  "id": "e1709",
+  "effect": "WEARY",
+  "land": "riverlands",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs stood in the icy water until dark to save the horses and are frozen through, but with the bridge gone few others can come, so the client pays much more.",
+  "pay": "floods and broken roads keep other companies away, so clients pay more"
+ },
+ {
+  "id": "e1753",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad ate the whole load on the way home and now has terrible stomach aches, but the grateful Isles are adding a lot to this week's pay.",
+  "pay": "the Isles or their allies add to the pay as thanks for the secret kept"
+ },
+ {
+  "id": "e1764",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 2,
+  "last": "They walked ahead of the ghosts all night and are still shaking with fear, but the thankful land is adding a lot to this week's pay.",
+  "pay": "the saved land adds to the pay out of gratitude"
+ },
+ {
+  "id": "e1864",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "This morning our whole squad is sick, because they had thrown rotten meat into our well.",
+  "pay": "no other company dares to cross the Wolfkin, so the client pays much more"
+ },
+ {
+  "id": "e1883",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The chest belonged to this week's client, who pays us much more for it, but our squad is soaked, sore and worn out.",
+  "pay": "the grateful owner of the chest, or the ship or castle, adds to the quest's pay"
+ },
+ {
+  "id": "e1884",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs cared for them day and night, so the squad sets out worn out, but with so few fighters left, this week's quest pays much more.",
+  "pay": "after the disaster, fighters are rare and badly needed"
+ },
+ {
+  "id": "e1885",
+  "effect": "STRONGER",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They gave the iron to the enemies on this week's quest, who now have new weapons, so the client pays us more.",
+  "pay": "the client pays more because the enemies are better armed"
+ },
+ {
+  "id": "e1906",
+  "effect": "BOON",
+  "land": "farmland",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The farm villages have never been so rich, and quests there pay more this week.",
+  "pay": "farm villages are rich from all the grain"
+ },
+ {
+  "id": "e1911",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "By midnight everybody had tried it on everybody else, and our squad is bruised all over, but this week's client was watching and pays much more for such fighters.",
+  "pay": "the client saw the fights and was impressed"
+ },
+ {
+  "id": "e1918",
+  "effect": "BOON",
+  "land": "mountains",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now everybody in the mountains is digging up gems, and quests there pay more this week.",
+  "pay": "new gem wealth in the mountains"
+ },
+ {
+  "id": "e1924",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad is worn out from the battle, but everybody has heard of it, and this week's quest pays much more.",
+  "pay": "the company is famous after the legendary battle"
+ },
+ {
+  "id": "e1932",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "He touched one barrel, and it would not run dry until our whole squad was terribly drunk, but he promised that this week's quest will pay much more.",
+  "pay": "a gift from the god, or thanks from the villages, judges or kings"
+ },
+ {
+  "id": "e1941",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "We had to eat them anyway, and now our squad has bad stomachs, but few companies go out in this cold, so the quest pays much more.",
+  "pay": "few companies take quests in deep winter"
+ },
+ {
+  "id": "e1947",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "They told our mercs that the toll was the steel, and gave it to the enemies on this week's quest, so the client pays us more.",
+  "pay": "the client pays more because the enemies now have steel weapons"
+ },
+ {
+  "id": "e1949",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "In the morning our jewelry was gone, and the enemies on this week's quest have hired more fighters with it, so the client pays us more.",
+  "pay": "the client pays more because the enemies hired help"
+ },
+ {
+  "id": "e1952",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our whole squad sang and danced with them until sunrise and is worn out, but the happy drivers are adding a lot to this week's pay.",
+  "pay": "happy guests or friends add to the quest's pay"
+ },
+ {
+  "id": "e1959",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "{A} reminded him, and he paid with so much grog that our whole squad is hungover, but he also passed us a quest that pays much more.",
+  "pay": "the old company passes on a better-paid job"
+ },
+ {
+  "id": "e2025",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Now the whole squad sets out coughing and feverish, and our captain made the client pay much more for sending sick men.",
+  "pay": "client must pay extra for a sick squad"
+ },
+ {
+  "id": "e2026",
+  "effect": "STRONGER",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "But the noise had warned the knights, and many more of them are waiting now, so the client has raised the pay.",
+  "pay": "the palace is alarmed and the fight is harder"
+ },
+ {
+  "id": "e2041",
+  "effect": "STRONGER",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They pulled the spears under and now fight with them, so the client pays us more for the harder quest.",
+  "pay": "the mermen are now armed with our weapons"
+ },
+ {
+  "id": "e2091",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They all landed among splintered planks and rusty nails, and must fight on bruised and bleeding, so the client has promised them much more.",
+  "pay": "client pays extra so the hurt squad fights on"
+ },
+ {
+  "id": "e2054",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now they are bruised all over before their first fight, but the grateful village has added a lot of gold to their pay.",
+  "pay": "the grateful village adds to the pay"
+ },
+ {
+  "id": "e2075",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The squad sets out without having slept, but so few fighters are left to hire that the client pays much more.",
+  "pay": "few fighters are left to hire after the disaster"
+ },
+ {
+  "id": "e2106",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The dead were stopped, but our squad starts its quest half frozen, and the client pays much more because nobody else will go out in this cold.",
+  "pay": "nobody else will go out in this cold"
+ },
+ {
+  "id": "e2006",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "We shared what we had with three hungry towns, so our squad sets out half starved, but the client pays much more because nobody else can go.",
+  "pay": "no other company is fit to go"
+ },
+ {
+  "id": "e2005",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs searched for them all nine days and hardly slept, so the squad sets out worn out, but the grateful client pays much more.",
+  "pay": "client is grateful for the rescue"
+ },
+ {
+  "id": "e2057",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The gate is shut again, but our squad is worn out from the long fight, and the grateful client pays much more for this week's quest.",
+  "pay": "client is grateful that we saved the land"
+ },
+ {
+  "id": "e2050",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "They are burned and sore, and the dragon is still alive, so the client pays much more to make them go back.",
+  "pay": "client pays extra to send a hurt squad back"
+ },
+ {
+  "id": "e2067",
+  "effect": "BOON",
+  "land": "the kind of land where the Orc Horde lives",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Now the orcs have more gold than they can count, and every quest in their lands pays more this week.",
+  "pay": "war loot has made the land rich"
+ },
+ {
+  "id": "e2062",
+  "effect": "BOON",
+  "land": "coast or islands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They all reached the harbour, and now the Isles pay more for every quest along the coast, because they need the shore safe for their fleet.",
+  "pay": "the Isles need safe coasts for their war fleet"
+ },
+ {
+  "id": "e2088",
+  "effect": "BOON",
+  "land": "the kind of land where the Wolfkin Tribes live",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 2,
+  "last": "Our men held the ford beside the wolfkin until sunrise, and now the grateful tribes add to the pay for every quest in their lands.",
+  "pay": "the grateful tribes need fighters in the war"
+ },
+ {
+  "id": "e2008",
+  "effect": "DANGER",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "Now they are helping our enemies in every forest, so quests there are harder this week and pay more.",
+  "pay": "elven archers make forest quests more dangerous"
+ },
+ {
+  "id": "e2152",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The demons stayed below, but our squad has not slept for days and starts its fights at half health.",
+  "pay": "the whole land is grateful and rewards the exhausted squad"
+ },
+ {
+  "id": "e2232",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "We are alive, but our squad is so worn out that it starts its fights at half health this week.",
+  "pay": "after the disaster few companies can still fight, so clients pay far more"
+ },
+ {
+  "id": "e2236",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "The curse is gone, but our squad is still weak from seven nights without sleep, and starts its fights at half health.",
+  "pay": "everybody in the land is weakened, so clients pay far more for anyone who comes"
+ },
+ {
+  "id": "e2143",
+  "effect": "STRONGER",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "But this week's foes have read it too, and they have called all their friends to help them against us.",
+  "pay": "the client pays more because the foes have prepared for famous mercs"
+ },
+ {
+  "id": "e2174",
+  "effect": "STRONGER",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "It found the gems, and it was so angry about the lie that it now lends its fire to this week's foes.",
+  "pay": "the client pays more because the foes have a powerful new friend"
+ },
+ {
+  "id": "e2142",
+  "effect": "DANGER",
+  "land": "desert (Catfolk Bazaar)",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Their soldiers are all over the desert now, so the fights there are harder and the quests pay more.",
+  "pay": "the Bazaar at war pays more for dangerous work in its land"
+ },
+ {
+  "id": "e2171",
+  "effect": "BOON",
+  "land": "the Dragon Throne's land",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "So they would rather pay mercenaries to go first, and every quest in the Dragon Throne's land pays more this week.",
+  "pay": "the Throne and its allies need hired fighters for their war"
+ },
+ {
+  "id": "e2122",
+  "effect": "BOON",
+  "land": "volcanic land",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now gem buyers are hurrying to the volcanic lands with full purses, and quests there pay more this week.",
+  "pay": "gem finds bring rich buyers to the volcanic lands"
+ },
+ {
+  "id": "e2207",
+  "effect": "BOON",
+  "land": "coast",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The lakes on its shell were so full of fish that every village on the coast is rich now, and quests there pay more.",
+  "pay": "the coast has grown rich from the fish"
+ },
+ {
+  "id": "e2162",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They played until sunrise to win their money back, and now they are so tired that they start their fights at half health.",
+  "pay": "the client is in a hurry and pays much more if the squad goes anyway"
+ },
+ {
+  "id": "e2191",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The prize was a cart of good wine, and our squad drank so much of it that it starts its fights hungover, at half health.",
+  "pay": "the client cannot wait and pays much more for a hungover squad to go now"
+ },
+ {
+  "id": "e2118",
+  "effect": "BOON",
+  "land": "farmland",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "She blessed the fields of all the farmlands in return, and the rich farmers there pay more for quests this week.",
+  "pay": "a record harvest makes the farmlands rich"
+ },
+ {
+  "id": "e2186",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs played dice with them all night and lost their boots, and now the squad's feet are so sore that it starts its fights at half health.",
+  "pay": "the war has made fighters scarce, so clients pay much more"
+ },
+ {
+  "id": "e2125",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "He had them all thrown into the sea, and our hungry squad starts its fights at half health this week.",
+  "pay": "the client adds a lot to the pay because the squad comes in spite of its hunger"
+ },
+ {
+  "id": "e2153",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "He invited the man over and served nine dishes, and our squad ate so much that it starts its fights with a bellyache, at half health.",
+  "pay": "the job is urgent, so the client pays much more for the squad to go at once"
+ },
+ {
+  "id": "e2200",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Our mercs hauled the heavy ropes up for days, and now the squad is so sore that it starts its fights at half health.",
+  "pay": "the client cannot wait for the squad to rest and pays much more"
+ },
+ {
+  "id": "e2154",
+  "effect": "DANGER",
+  "land": "Elven Woods",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 2,
+  "last": "The angry elves no longer keep the enemies in their woods in check for us, so quests there are harder and pay more.",
+  "pay": "clients pay more for work in the woods without the elves' help"
+ },
+ {
+  "id": "e2254",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "This week's squad has to set out half frozen and sore, but the client pays much more, because nobody else will travel in such cold.",
+  "pay": "few others will take a quest in this winter weather"
+ },
+ {
+  "id": "e2270",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "This week's squad starts its quest footsore and hungry, so the captain has demanded much more pay for it, to buy decent food.",
+  "pay": "the captain bargains for more, to buy proper food"
+ },
+ {
+  "id": "e2280",
+  "effect": "BOON",
+  "land": "Elven Woods",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "With so few archers left at home, the elves pay more for every quest in their woods this week.",
+  "pay": "the elves are busy with the war and need hired swords"
+ },
+ {
+  "id": "e2313",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "This week's squad sets out bruised and worn out, but the Wolfkin praised our mercs everywhere, and the quest pays much more.",
+  "pay": "the Wolfkin and their allies spread our good name"
+ },
+ {
+  "id": "e2330",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The others jumped in, and now this week's squad sets out shivering and sick, but the quest pays much more, because few will travel in this cold.",
+  "pay": "few others will take a quest in this winter weather"
+ },
+ {
+  "id": "e2370",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "We all lived, but our squad sets out dead tired, and its quest pays much more, because hardly anybody in the land can still hold a sword.",
+  "pay": "the whole land is exhausted, so fighters are rare"
+ },
+ {
+  "id": "e2420",
+  "effect": "BOON",
+  "land": "the lands of the Eastern Empire",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The imperial general laughed, and this week the Empire pays more for every quest in its lands.",
+  "pay": "the grateful Empire rewards mercs who work in its lands"
+ },
+ {
+  "id": "e2435",
+  "effect": "BOON",
+  "land": "the lands of the Wolfkin Tribes",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The tribes need every sword they can get, and this week they pay more for all quests in their lands.",
+  "pay": "the tribes need help against their trade war enemies"
+ },
+ {
+  "id": "e2467",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Everybody wanted another go, and now the whole squad is bruised and limping, but this week's client is in a hurry and pays much more if they leave at once.",
+  "pay": "an impatient client pays extra for the squad to go anyway"
+ },
+ {
+  "id": "e2465",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 2,
+  "last": "Our men had to drink to every single guest and can hardly stand, but the happy couple added a chest of gold to this week's quest.",
+  "pay": "the royal or fairy hosts add gold to the quest as thanks"
+ },
+ {
+  "id": "e2473",
+  "effect": "DANGER",
+  "land": "the coasts of the Southern Isles",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Now nobody is left to guard their coasts, the pirates there grow bold, and quests in the Isles pay more this week.",
+  "pay": "the army is away, so the Isles pay mercs to keep order"
+ },
+ {
+  "id": "e2487",
+  "effect": "BOON",
+  "land": "the forests of the Elven Woods",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs chased them off, and now the elves pay more for every quest in their forests this week.",
+  "pay": "the elves need friends, and few mercs reach them in the trade war"
+ },
+ {
+  "id": "e2485",
+  "effect": "BOON",
+  "land": "the lands of the Northern Jarldom",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "Our men drove them off, and the Jarl now pays more for every quest in the north this week.",
+  "pay": "the Jarl needs mercs while the trade war lasts"
+ },
+ {
+  "id": "e2504",
+  "effect": "DANGER",
+  "land": "farmland",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "But healing takes time, and until then hungry robbers roam the farmland, so quests there pay more this week.",
+  "pay": "desperate farmers pay more for protection from hungry robbers"
+ },
+ {
+  "id": "e2589",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They had time to load every cannon and call their friends from the next bay, so the fight will be much harder, and the client pays more for it.",
+  "pay": "the pirates were warned and got help, so the client raises the pay"
+ },
+ {
+  "id": "e2543",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "But the great fire woke every corpse under the fields, so this quest is much harder now, and the farmers pay more for it.",
+  "pay": "many more dead than agreed, so the farmers pay extra"
+ },
+ {
+  "id": "e2613",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Devils with such fire are far stronger than anybody had told us, and the priests have raised our pay.",
+  "pay": "the devils are stronger than the contract said"
+ },
+ {
+  "id": "e2555",
+  "effect": "BOON",
+  "land": "plains",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They have robbed every farm on the plains, and the angry farmers there pay more for our quests this week.",
+  "pay": "everybody on the plains has the same trouble and needs help"
+ },
+ {
+  "id": "e2622",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs drank far too much of it and must face the vampires with aching heads, but nobody else dares to come, so the town pays much more.",
+  "pay": "the town is desperate and nobody else dares to fight the vampires"
+ },
+ {
+  "id": "e2573",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They ate every last one and set out on their quest with terrible stomach aches, but clients now pay much more for such famous mercs.",
+  "pay": "clients pay much more for a famous company"
+ },
+ {
+  "id": "e2599",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They read us every new verse aloud until dawn, so our squad starts its quest without any sleep, but the client pays much more for mercs out of a song.",
+  "pay": "clients pay much more for a famous company"
+ },
+ {
+  "id": "e2546",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad has caught the cough too, but every other company is sick in bed, so this week's client pays much more.",
+  "pay": "other companies are sick too, so the client has no choice"
+ },
+ {
+  "id": "e2521",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They brought all their barrels, and our whole squad has a terrible hangover, but the client cannot wait and pays much more if they leave today.",
+  "pay": "the client is in a hurry and pays extra for leaving at once"
+ },
+ {
+  "id": "e2575",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The whole squad tasted it until morning and can hardly stand, but the client cannot wait and pays much more if they leave today.",
+  "pay": "the client is in a hurry and pays extra for leaving at once"
+ },
+ {
+  "id": "e2518",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "They fought until dawn and start their quest bruised and without sleep, but the client heard how they saved the inn, and pays much more.",
+  "pay": "the client is impressed by what he heard from the inn"
+ },
+ {
+  "id": "e2628",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They roasted it in a hurry and ate it half raw, and now our whole squad has terrible stomach aches.",
+  "pay": "the client cannot wait until they are well, and pays much more"
+ },
+ {
+  "id": "e2629",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Some of these hardened fighters have joined the enemies on this week's quest, so the client pays us more.",
+  "pay": "the client knows that freed fighters have joined the enemy"
+ },
+ {
+  "id": "e2653",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "It has whispered through the whole fort every night since, and our squad sets out without any sleep.",
+  "pay": "the client is desperate and pays a tired squad much more to come now"
+ },
+ {
+  "id": "e2656",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "His family heard of it, and has sent its own knights to help our enemies this week.",
+  "pay": "the noble family's knights bring rich armour and loot, and the client pays for the extra danger"
+ },
+ {
+  "id": "e2657",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They got away, but the steel did not, and this week's enemies are wearing it now.",
+  "pay": "the client pays more to face well-armed enemies"
+ },
+ {
+  "id": "e2658",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The brother boasted until sunrise, and our squad had to stand there all night and is worn out.",
+  "pay": "the client needs them at once and pays much more"
+ },
+ {
+  "id": "e2661",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs guarded the mages for three nights without sleep, and can hardly stand.",
+  "pay": "after the disaster few companies can still fight, so clients pay much more"
+ },
+ {
+  "id": "e2665",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The walls shook until dawn, nobody slept at all, and our squad sets out dead tired.",
+  "pay": "the client cannot wait and pays much more"
+ },
+ {
+  "id": "e2680",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The screeching lasted until morning, nobody slept, and our squad is worn out.",
+  "pay": "frightened clients pay much more for anybody who still comes"
+ },
+ {
+  "id": "e2688",
+  "effect": "BOON",
+  "land": "Western Kingdom",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The grateful court pays us more for every quest in the Western Kingdom this week.",
+  "pay": "thanks from the court"
+ },
+ {
+  "id": "e2690",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs welcomed the newcomer until sunrise, and the whole squad has a terrible hangover.",
+  "pay": "the client needs them today, hangover or not, and pays much more"
+ },
+ {
+  "id": "e2692",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They took the job very seriously, and now the whole squad has a terrible hangover.",
+  "pay": "the client cannot wait until they are sober and pays much more"
+ },
+ {
+  "id": "e2714",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our mercs fought it for three days and nights before it lay down again, and they can hardly stand.",
+  "pay": "the land is shaken, few fighters are left, and clients pay much more"
+ },
+ {
+  "id": "e2718",
+  "effect": "BOON",
+  "land": "lands of the Orc Horde",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The Horde was grateful for the warning, and pays more for every quest in its lands this week.",
+  "pay": "the Horde rewards helpers and needs fighters in its trade war"
+ },
+ {
+  "id": "e2734",
+  "effect": "BOON",
+  "land": "lands of the Orc Horde",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "We won, and the orcs respect us so much that quests in their lands pay us more this week.",
+  "pay": "the Horde's respect or thanks, and its new trade money"
+ },
+ {
+  "id": "e2746",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The robber got away, the stew was in the mud, and our squad went on hungry and without sleep.",
+  "pay": "the client is in a hurry and pays much more if they come anyway"
+ },
+ {
+  "id": "e2748",
+  "effect": "BOON",
+  "land": "Western Kingdom",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The drivers say that the new trade has made the Kingdom rich, and quests there pay more this week.",
+  "pay": "new trade money and a grateful court"
+ },
+ {
+  "id": "e2790",
+  "effect": "WEARY",
+  "land": "carved cliffs (mountains)",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They had to climb the rest with their bare hands and were worn out before the first fight, so the client paid them much more.",
+  "pay": "the client pays extra for the terrible way up"
+ },
+ {
+  "id": "e2792",
+  "effect": "WEARY",
+  "land": "Treasure island",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They found only old holes, and went into the fight sunburnt and worn out, but the client paid much more for such a hard week.",
+  "pay": "the client pays extra for the hardship on the island"
+ },
+ {
+  "id": "e2820",
+  "effect": "WEARY",
+  "land": "statue garden",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Nobody slept after that, and they went into the fight pale and shaking, but the client paid much more because nobody else dares to go there.",
+  "pay": "nobody else dares to take a quest in such a haunted place"
+ },
+ {
+  "id": "e2888",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "He was the god of feasts, and he left our squad with a godly hangover and a promise to pay much more for this week's quest.",
+  "pay": "the grateful god, king or dead heroes add gold to the reward"
+ },
+ {
+  "id": "e2901",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "The city lives, and our squad is worn out from digging, but the grateful city is adding a lot of gold to this week's quest.",
+  "pay": "the grateful people who were saved add to the reward"
+ },
+ {
+  "id": "e3033",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Now the whole squad has terrible stomach cramps, and has to set out half sick on a quest that pays much more, because it cannot wait.",
+  "pay": "urgent job, client pays extra for a sick squad to go at once"
+ },
+ {
+  "id": "e2992",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They threw themselves on the hard floor a thousand times, and now the squad goes black and blue to a quest that pays much more, because the client will not wait.",
+  "pay": "client pays extra because the job cannot wait until the squad has recovered"
+ },
+ {
+  "id": "e3017",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "By morning the whole squad was feverish and weak, and the client pays much more to anybody who still dares to fight there.",
+  "pay": "danger money for fighting while sick in a plague city"
+ },
+ {
+  "id": "e2936",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They were sleepless and shaking before the first ghost came, and the client promised much more gold if they stayed.",
+  "pay": "client raises the pay so the frightened squad does not leave"
+ },
+ {
+  "id": "e2917",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "By evening the whole squad had joined in, and now they must go bruised and aching to a quest that pays much more, because it is urgent.",
+  "pay": "urgent job, client pays extra for no delay"
+ },
+ {
+  "id": "e2988",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "Our squad has to set out half starved, but in such times people pay much more for anybody who can still fight.",
+  "pay": "desperate land pays any price for fighters"
+ },
+ {
+  "id": "e3081",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now they are all so swollen and sore that they will start this week's fights at half health, but the client is desperate and pays much more.",
+  "pay": "the client cannot wait until they recover, so he pays much more"
+ },
+ {
+  "id": "e3051",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He was not gentle, and they are so bruised that they will start this week's fights at half health, but the client pays much more because he cannot wait.",
+  "pay": "urgent job, and the client pays a sore squad extra to go now"
+ },
+ {
+  "id": "e3085",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mercs took a full spoon as always, and now they are all so sick that they will fight at half health, but this week's client pays much more to have them anyway.",
+  "pay": "the client needs them at once and pays extra for a sick squad"
+ },
+ {
+  "id": "e3093",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The brothers would only keep the peace if our mercs matched them drink for drink, so our squad will fight with a terrible hangover, but this week's client is in a hurry and pays much more.",
+  "pay": "the client is in a hurry and will not wait for them to recover"
+ },
+ {
+  "id": "e3036",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Nobody had told him to hit softly, so our squad will start this week's fights at half health, but the next client is desperate and pays much more.",
+  "pay": "a desperate client pays extra for a battered squad"
+ },
+ {
+  "id": "e3090",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs won the bet, but they are so hungover that they will start this week's fights at half health, and only a much higher pay got them moving.",
+  "pay": "the client raises the pay to get the worn-out squad moving"
+ },
+ {
+  "id": "e3062",
+  "effect": "BOON",
+  "land": "the forest lands of the Elven Woods",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now the elves want their forest roads safe again, and every quest in their woods pays more this week.",
+  "pay": "the elves are rich from trade and need help to keep it going"
+ },
+ {
+  "id": "e3113",
+  "effect": "BOON",
+  "land": "the lands of the Eastern Empire",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Until the spy is safe, the worried court pays more for every quest in the empire's lands.",
+  "pay": "the worried imperial court spends freely on outside help"
+ },
+ {
+  "id": "e3052",
+  "effect": "DANGER",
+  "land": "the lands of the Wolfkin Tribes",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The spy slipped away before we understood, and now the enemies in the tribes' lands are stronger and well prepared, so quests there pay more this week.",
+  "pay": "the tribes pay more because their enemies are now well informed"
+ },
+ {
+  "id": "e3137",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "They spent all night pulling each other out, and will start their next fights at half health, but the new client cannot wait and pays much more.",
+  "pay": "the next client cannot wait for them to rest"
+ },
+ {
+  "id": "e3078",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 2,
+  "last": "But now the smoke came out into the room instead, and everybody who bathed is so sick that they will fight at half health, though this week's client pays much more to have them at once.",
+  "pay": "the client pays extra because the job cannot wait"
+ },
+ {
+  "id": "e3149",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs dug ditches day and night until it stopped, and now our squad sets out half dead with tiredness, but the grateful towns have raised the pay for this week's quest.",
+  "pay": "the saved land is grateful and adds to the pay"
+ },
+ {
+  "id": "e3217",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Grey ash has been falling on the whole land for days, and our squad coughs all night and sets out sick, but hardly any other company will march, so this week's quest pays much more.",
+  "pay": "few companies will work in such a disaster"
+ },
+ {
+  "id": "e3153",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They have not slept for days and our squad is worn out, but few other companies still know their own names, so this week's quest pays much more.",
+  "pay": "few other companies are still able to work"
+ },
+ {
+  "id": "e3195",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He lives, but the smoke has poisoned our whole squad, and they only agreed to set out this week for much higher pay.",
+  "pay": "the client cannot wait and pays extra for a sick squad to go"
+ },
+ {
+  "id": "e3243",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mercs caught the beer in their helmets and drank all of it, and now our squad has a terrible hangover, but the client cannot wait and pays much more if they leave today.",
+  "pay": "the client is in a hurry and pays extra for them to go at once"
+ },
+ {
+  "id": "e3266",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mercs have slept on bare boards ever since, and our squad is stiff and sore, but the client pays much more because the quest cannot wait.",
+  "pay": "the client cannot wait until the squad has rested"
+ },
+ {
+  "id": "e3232",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "In the morning our whole squad had a terrible hangover, but the client was desperate and offered much more gold if they fought that same day.",
+  "pay": "a desperate client pays extra for them to fight at once"
+ },
+ {
+  "id": "e3246",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They ate the whole boar in one night, and now our squad is sick to the stomach, but the client pays much more because the quest cannot wait.",
+  "pay": "the client cannot wait until the squad is well"
+ },
+ {
+  "id": "e3210",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They bet a barrel of mead and lost it, and our squad drank it all in one night and can hardly stand, but an impatient client pays much more if they leave now.",
+  "pay": "an impatient client pays extra for them to leave at once"
+ },
+ {
+  "id": "e3270",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now everybody buys his swords, and so did the enemies on this week's quest, so the worried client has raised our pay.",
+  "pay": "the enemies are better armed, so the client offers more"
+ },
+ {
+  "id": "e3214",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs had to unload every ship by hand, and our squad sets out with aching backs, but a merchant whose goods were saved has added a lot to the pay for this week's quest.",
+  "pay": "grateful merchants and captains add to the pay"
+ },
+ {
+  "id": "e3145",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The mercs drank it anyway, and our squad has had bad stomachs ever since, but the client pays much more because the quest cannot wait.",
+  "pay": "the client cannot wait until the squad is well"
+ },
+ {
+  "id": "e3175",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "But our squad could not wait and ate it unripe, and now they are all sick, though the client pays much more if they set out anyway.",
+  "pay": "the client cannot wait and pays extra for a sick squad to go"
+ },
+ {
+  "id": "e3253",
+  "effect": "BOON",
+  "land": "the Southern Isles",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The Isles want to show that they are still rich and safe, so they pay more for every quest there this week.",
+  "pay": "the Isles spend gold on hired swords against their enemies' spies"
+ },
+ {
+  "id": "e3228",
+  "effect": "BOON",
+  "land": "the snowy north",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "This week the Jarl needs every warrior he has at those fires, so he pays hired swords more for every quest in the north.",
+  "pay": "the Jarl's own warriors are tied up at the border"
+ },
+ {
+  "id": "e3402",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now our squad starts its quest hungry and worn out, but the desperate land pays much more for any help.",
+  "pay": "the ruined land is desperate for help"
+ },
+ {
+  "id": "e3358",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "It has been dark and icy cold ever since, and our squad starts its quest half frozen, but the frightened client pays much more.",
+  "pay": "the client is frightened and few others dare to go out"
+ },
+ {
+  "id": "e3348",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The beetles are dead, but the acid fumes have left our squad sick and coughing, and the grateful land pays much more for this week's quest.",
+  "pay": "the whole land is grateful to us"
+ },
+ {
+  "id": "e3365",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now our squad starts its quest with sore, swollen jaws, but the client cannot wait and pays much more.",
+  "pay": "the client cannot wait until they are well"
+ },
+ {
+  "id": "e3308",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad starts its quest tired and frozen, but the client's goods were on those carts, and he pays much more.",
+  "pay": "a grateful client, and few others work in such a hard winter"
+ },
+ {
+  "id": "e3317",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "It went on day and night, so our squad starts its quest without any sleep, but the Empire is adding a lot to the pay.",
+  "pay": "the Empire makes up for the trouble"
+ },
+ {
+  "id": "e3364",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad is still bruised and worn out from the fight, but everybody wants to hire the heroes, and this week's quest pays much more.",
+  "pay": "our new fame"
+ },
+ {
+  "id": "e3305",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The war is over, and our squad is worn out, but the grateful land pays much more for this week's quest.",
+  "pay": "the land is grateful for peace"
+ },
+ {
+  "id": "e3386",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "A farmhand heard them from the field, dropped the rake and ran to warn the enemy, who is much stronger now, so the client pays more.",
+  "pay": "the client pays for the greater danger"
+ },
+ {
+  "id": "e3369",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The enemy has hired many more fighters, he said, so we asked for more gold, and we got it.",
+  "pay": "we learned of the greater danger and asked for more"
+ },
+ {
+  "id": "e3297",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "A spy in the crowd saw it and warned this week's enemies, who now carry thick shields, so the client pays us more.",
+  "pay": "the client pays for the better prepared enemy"
+ },
+ {
+  "id": "e3284",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The jealous lord sent them all home, and then sent his own knights to help this week's enemies, so our client has to pay more.",
+  "pay": "the client pays for the stronger enemy"
+ },
+ {
+  "id": "e3306",
+  "effect": "DANGER",
+  "land": "elven woods / forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The offended elves now help anybody who fights us in the woods, so quests there are more dangerous this week, and pay more.",
+  "pay": "clients must pay more for quests among angry elves"
+ },
+ {
+  "id": "e3321",
+  "effect": "DANGER",
+  "land": "elven woods / forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He told us that armed bands are hiding all over the woods, so quests there are more dangerous this week, and pay more.",
+  "pay": "clients pay for the extra danger in the woods"
+ },
+ {
+  "id": "e3380",
+  "effect": "BOON",
+  "land": "Eastern Empire",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The messenger praised us all the way home, and quests in the lands of the Eastern Empire pay more this week.",
+  "pay": "the Empire's clients respect and trust us"
+ },
+ {
+  "id": "e3482",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The King escaped the flames, but he is so furious that he has sent his own knights to help the enemies on this week's quest.",
+  "pay": "the client pays extra because royal knights now fight for the enemy"
+ },
+ {
+  "id": "e3444",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "To get even, the Bazaar has sold its best blades to the enemies on this week's quest.",
+  "pay": "the client raises the price against better-armed enemies"
+ },
+ {
+  "id": "e3486",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The story has reached the enemies on this week's quest, and now they laugh at us and fight with new courage.",
+  "pay": "bolder enemies make the job harder, so the client offers more"
+ },
+ {
+  "id": "e3492",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Behind their backs, other orcs led our best animals away and sold them to the enemies on this week's quest, who ride into battle now.",
+  "pay": "the client pays more because the enemies are mounted"
+ },
+ {
+  "id": "e3505",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Without any sun the fort is freezing, and our squad sets out on its quest shivering and sick.",
+  "pay": "few others dare to work under such a curse, so the client pays far more"
+ },
+ {
+  "id": "e3442",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They saved thousands, but they breathed in too much of the fog, and our squad goes on its quest coughing and weak.",
+  "pay": "the grateful land pays its rescuers much more"
+ },
+ {
+  "id": "e3469",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The merchant begged him to keep quiet and gave us the good wine, and our squad drank it all and starts its quest badly hungover.",
+  "pay": "the client pays much more to get the squad out of bed and on the road"
+ },
+ {
+  "id": "e3477",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They won the prize, a feast big enough for all of us, and our squad ate so much that it starts its quest with a terrible stomach ache.",
+  "pay": "the job cannot wait, so the client pays much more for a sick squad to go"
+ },
+ {
+  "id": "e3476",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Stranded travellers sing and shout in our {hostel} all night, and our squad starts its quest without any sleep.",
+  "pay": "a guest in a hurry adds a lot to the quest's pay"
+ },
+ {
+  "id": "e3503",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They were worn out before their first fight, but the client will pay much more for such a hard march.",
+  "pay": "hardship money for a quest in thick dust"
+ },
+ {
+  "id": "e3423",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Our men won, but they rowed so hard that the squad can barely lift its swords on this week's quest.",
+  "pay": "our friends in the Jarldom add to the quest's pay"
+ },
+ {
+  "id": "e3450",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "It took them two cold nights without sleep, and they reached their quest worn out.",
+  "pay": "the thankful people they met on the road add to the pay"
+ },
+ {
+  "id": "e3465",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "After the prayers our squad tried to finish all of it, and now they start their quest with aching bellies.",
+  "pay": "the pilgrims collect extra money for the squad's quest"
+ },
+ {
+  "id": "e3446",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The wood swelled, the rock split, and our squad hauled stone for so long that they start their quest with sore backs.",
+  "pay": "the client is in a hurry and pays much more for a tired squad to go now"
+ },
+ {
+  "id": "e3509",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The squad drank far too many of them, and had to fight the vampires with a terrible hangover.",
+  "pay": "the client pays much more for a cellar cleared under such conditions"
+ },
+ {
+  "id": "e3507",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The dairy paid the two men in cheese, and our squad ate so much of it that they start their quest sick.",
+  "pay": "the job is urgent, so the client pays much more for a sick squad to go"
+ },
+ {
+  "id": "e3455",
+  "effect": "BOON",
+  "land": "flooded mine",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "Our mercs had to dig their own way out and broke into a hollow full of gems, and now everybody pays more for quests in the mine.",
+  "pay": "newly found gems make owners and traders pay more for work there"
+ },
+ {
+  "id": "e3529",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "Our squad rowed for days without sleep and starts its fights at half health, but the grateful land pays much more for this week's quest.",
+  "pay": "the rescued land is grateful"
+ },
+ {
+  "id": "e3553",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "It was an enemy scout, and he got away and warned his friends, so this week's enemies are stronger and the quest pays more.",
+  "pay": "the client pays for the harder fight against warned enemies"
+ },
+ {
+  "id": "e3557",
+  "effect": "DANGER",
+  "land": "desert",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Something old has crawled out of it, and this week the enemies in the desert are stronger, but quests there pay more.",
+  "pay": "frightened desert clients pay more for help"
+ },
+ {
+  "id": "e3559",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The stones cut through their soles and into their feet, so our squad starts its fights at half health, but the next client is in a hurry and pays much more.",
+  "pay": "a client in a hurry pays extra for a squad that sets out anyway"
+ },
+ {
+  "id": "e3583",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad is worn out and starts its fights at half health, but the captain praised us in every harbour, and this week's quest pays much more.",
+  "pay": "our island friends praise us to the client or add to the pay"
+ },
+ {
+  "id": "e3598",
+  "effect": "DANGER",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The Chieftain is furious and has sent his warriors out, so enemies in the forests are stronger this week, and quests there pay more.",
+  "pay": "few others dare to enter the forests now"
+ },
+ {
+  "id": "e3600",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad is burned and worn out and starts its fights at half health, but everybody wants the heroes, and this week's quest pays much more.",
+  "pay": "clients pay more for famous heroes"
+ },
+ {
+  "id": "e3607",
+  "effect": "DANGER",
+  "land": "mountains or caves",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "It was a dragon's egg, and its mother's angry roars have roused every beast in the mountains, so enemies there are stronger this week, and quests pay more.",
+  "pay": "mountain clients need help against the woken danger"
+ },
+ {
+  "id": "e3613",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They overslept, and still have such headaches that our squad starts its fights at half health, but the merchant pays much more if they win his goods back this week.",
+  "pay": "the client offers extra for making up the damage or going at once"
+ },
+ {
+  "id": "e3622",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The beds burned, and our squad slept in the cold yard and starts its fights at half health, but this week's client cannot wait and pays much more.",
+  "pay": "an urgent client pays extra for a tired squad to go now"
+ },
+ {
+  "id": "e3623",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The cook served the muddy pieces anyway, and our squad starts its fights sick and at half health, but this week's client is desperate and pays much more.",
+  "pay": "a desperate client pays extra for a sick squad to go now"
+ },
+ {
+  "id": "e3624",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad carried children and old people out for two days and starts its fights at half health, but the grateful city pays much more for this week's quest.",
+  "pay": "the rescued people and their rulers are grateful"
+ },
+ {
+  "id": "e3630",
+  "effect": "BOON",
+  "land": "orc lands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Orcs respect that, and this week quests in the orc lands pay more.",
+  "pay": "the Horde respects us and pays its friends better"
+ },
+ {
+  "id": "e3558",
+  "effect": "BOON",
+  "land": "snowy north",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The Jarl wants every raider in the north hunted down, and quests there pay more this week.",
+  "pay": "the Jarl adds his own gold to northern quests"
+ },
+ {
+  "id": "e3640",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs came home so bruised that the squad starts this week's quest at half strength, but the client pays much more because nobody else is free.",
+  "pay": "client is desperate and has nobody else to send"
+ },
+ {
+  "id": "e3641",
+  "effect": "DANGER",
+  "land": "desert",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Enemy soldiers now hold the wells all over the desert, so every quest there is harder this week and pays more.",
+  "pay": "war makes the desert dangerous, so clients there raise their pay"
+ },
+ {
+  "id": "e3645",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad came back burned and worn out, but the whole world knows what it did, and this week's client pays much more.",
+  "pay": "grateful client pays the heroes who saved the land"
+ },
+ {
+  "id": "e3653",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad chased cattle out of the yard until sunrise and sets out worn out, but the client pays much more for not having to wait.",
+  "pay": "client pays extra so the tired squad still goes now"
+ },
+ {
+  "id": "e3661",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Nobody slept at all, and our squad goes into its fights itching and exhausted, but the client pays much more for going on anyway.",
+  "pay": "client pays extra for going on in a bad state"
+ },
+ {
+  "id": "e3686",
+  "effect": "BOON",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The grateful elves pay us more for every quest in the forest this week.",
+  "pay": "grateful elves at war need help in their woods"
+ },
+ {
+  "id": "e3688",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Nobody slept before dawn all week, and our squad sets out dead tired, but the client pays much more because the job cannot wait.",
+  "pay": "urgent job, so the client pays extra"
+ },
+ {
+  "id": "e3695",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "One mug became ten, and now our squad has a terrible hangover, but the client is in a hurry and pays much more if it leaves today.",
+  "pay": "client in a hurry pays the hungover squad to leave now"
+ },
+ {
+  "id": "e3708",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad rowed clean beer from village to village day and night and is worn out, but the thankful land pays much more for this week's quest.",
+  "pay": "the thankful land adds to the reward"
+ },
+ {
+  "id": "e3712",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 5,
+  "last": "Our squad sets out with sore arms and no strength left, but the client has waited for days and now pays much more.",
+  "pay": "the delay made the job urgent"
+ },
+ {
+  "id": "e3727",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our men fought their way out and walked home for two nights, and the squad is worn out, but the Empire pays much more for this week's quest.",
+  "pay": "the Empire at war needs the job done and adds gold"
+ },
+ {
+  "id": "e3732",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "They worked in the cold rain, and now our squad is coughing and feverish, but a stranded guest pays much more for this week's quest.",
+  "pay": "a hostel guest needs the job done at once and adds gold"
+ },
+ {
+  "id": "e3734",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The last barrels did not fit in, so our squad helped to empty them and is badly hungover, but the happy lord adds a lot of gold to this week's quest.",
+  "pay": "friendly Western Kingdom patron adds to the reward"
+ },
+ {
+  "id": "e3736",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The rider's friends drove off our best war beasts in the south, and now this week's enemies ride them, so the client pays more for the harder fight.",
+  "pay": "enemies ride our beasts, so the client pays for the harder fight"
+ },
+ {
+  "id": "e3737",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "The smell crept into the bunks too, and our squad sets out sick and sleepless, but the client pays much more because nobody else will take the job.",
+  "pay": "nobody else will take the job, so the client pays extra"
+ },
+ {
+  "id": "e3746",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad had to go into its fights with empty stomachs, but the client heard about it and pays much more.",
+  "pay": "client pays extra for fighting on while hungry"
+ },
+ {
+  "id": "e3824",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Now the enemy is waiting with twice as many men, and the client has to pay much more for the quest.",
+  "pay": "the enemy was warned, so the job is harder"
+ },
+ {
+  "id": "e3849",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "This week's squad sat in that row, so they start their fights battered and bruised, and the client pays much more because they still came.",
+  "pay": "client rewards a battered squad for coming anyway"
+ },
+ {
+  "id": "e3830",
+  "effect": "BOON",
+  "land": "Northern Jarldom",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The Jarl has heard of it, and quests in his land pay us more this week.",
+  "pay": "the grateful Jarl adds to the reward"
+ },
+ {
+  "id": "e3813",
+  "effect": "DANGER",
+  "land": "Southern Isles",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now enemy soldiers are landing all along the coast, so foes in the Isles are stronger this week, and quests there pay more.",
+  "pay": "the islanders need fighters badly in the war"
+ },
+ {
+  "id": "e3797",
+  "effect": "WEARY",
+  "land": "brewery town",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They were bruised all over before the first fight began, and the client pays much more because nobody else dared to come over the ice.",
+  "pay": "no one else would take the job in such a state or weather"
+ },
+ {
+  "id": "e3785",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They fought the flames until sunrise, so our squad starts its quest coughing and worn out, but the grateful farmer told the client, who pays much more.",
+  "pay": "client rewards the squad for making good and still coming"
+ },
+ {
+  "id": "e3811",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 4,
+  "last": "The shouting went on all night, so our squad starts its quest without any sleep, and the client pays much more because they came anyway.",
+  "pay": "client is desperate and pays extra for a worn-out squad to come"
+ },
+ {
+  "id": "e3835",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs fought it all night until it fell, so the squad starts its quest worn out, but the client pays much more for the heroes who killed the great boar.",
+  "pay": "clients pay more for heroes of a legend"
+ },
+ {
+  "id": "e3809",
+  "effect": "BOON",
+  "land": "Wolfkin Tribes",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "We let them eat their fill, and the thankful tribes pay more for quests in their lands this week.",
+  "pay": "the tribes are grateful and need help in the war"
+ },
+ {
+  "id": "e3858",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The happy innkeeper poured them mead until dawn and added gold to this week's reward, but our squad goes into its fights with a terrible hangover.",
+  "pay": "the grateful innkeeper, guests or mead seller add gold to the reward"
+ },
+ {
+  "id": "e3872",
+  "effect": "WEARY",
+  "land": "peak shrine",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad dug all night in the snow to get him out, and goes into its fights half frozen, but the grateful shrine pays much more for the quest.",
+  "pay": "the grateful shrine or trader rewards their help"
+ },
+ {
+  "id": "e3881",
+  "effect": "WEARY",
+  "land": "overgrown city",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mercs got away, but they start their fights scratched and bleeding, and the client pays much more now that he has heard how bad the way is.",
+  "pay": "the client pays more for such a dangerous way in"
+ },
+ {
+  "id": "e3896",
+  "effect": "WEARY",
+  "land": "ancestor mound",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 4,
+  "last": "Now they must fight with terrible stomach aches, and the tribe is so pleased with its polite guests that it pays much more.",
+  "pay": "the tribe rewards their respect, or makes up for their suffering"
+ },
+ {
+  "id": "e3918",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now the dead walk, and our squad has fought them every night and starts its quest worn out, but frightened clients pay much more.",
+  "pay": "the whole land is in trouble and desperate for fighters"
+ },
+ {
+  "id": "e3923",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad dug all night to get them out and starts its quest worn out, but the client heard of it and pays much more.",
+  "pay": "the client admires them, the miller buys silence, or no other company is fit to go"
+ },
+ {
+  "id": "e3936",
+  "effect": "BOON",
+  "land": "the lands of the Dragon Throne and its war",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Until the guards come back, the Dragon Throne needs every fighter it can hire, and quests in its land pay more this week.",
+  "pay": "the rich Dragon Throne is short of fighters because of the war"
+ },
+ {
+  "id": "e3911",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "One barrel had become three, and our squad emptied one of them last night, so it fights with a hangover, but the client got the other two and pays much more.",
+  "pay": "the client is given some of the liqueur and pays more in return"
+ },
+ {
+  "id": "e3967",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "He turned it all into toffee, and our squad ate until everybody was sick, but the client loved the box we sent him and pays much more this week.",
+  "pay": "the client is given some of the sweets and pays more in return"
+ },
+ {
+  "id": "e3992",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They all took a good sip against the cold, and now the whole squad is sick and must fight at half strength, but the client adds a lot of gold because the quest cannot wait.",
+  "pay": "the client cannot wait and pays the sick squad extra"
+ },
+ {
+  "id": "e4032",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Over the grog he told them all about this week's quest, and they sold it to our enemies, who are now ready for us, so the client pays more.",
+  "pay": "the enemies are warned and better prepared, so the client raises the reward"
+ },
+ {
+  "id": "e4074",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He dropped one on a couch, and the squad fought the fire in thick smoke all night; they are still coughing, but the client pays much more if they go anyway.",
+  "pay": "the client pays extra so that the worn-out squad still goes"
+ },
+ {
+  "id": "e3980",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs fed and watered them all night, so the squad sets out dead tired, but the grateful pilgrims added a lot of gold to the reward for this week's quest.",
+  "pay": "grateful pilgrims add gold to the quest's reward"
+ },
+ {
+  "id": "e3989",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "But bad air from the volcano hung over the water, and now the whole squad is sick and weak, so the client had to promise much more gold to get them on the road.",
+  "pay": "the client pays more to get a sick squad to go"
+ },
+ {
+  "id": "e4041",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "In revenge he sold this week's enemies his best weapons for almost nothing, so the quest is harder now, and pays more.",
+  "pay": "the enemies are better armed, so the client pays for the greater risk"
+ },
+ {
+  "id": "e4011",
+  "effect": "BOON",
+  "land": "the snowy lands of the north",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The Jarl was so pleased that he pays extra for every quest in the snowy lands this week.",
+  "pay": "the grateful Jarl adds to the rewards in his own lands"
+ },
+ {
+  "id": "e3978",
+  "effect": "BOON",
+  "land": "the lands of the Western Kingdom",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The King liked our manners so much that he pays us more for every quest in his lands this week.",
+  "pay": "the pleased King adds to the rewards in his lands"
+ },
+ {
+  "id": "e4084",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They bleated beside the tents every night, and the squad has not slept since, but the client is in a hurry and pays much more if they go now.",
+  "pay": "the client is in a hurry and pays the sleepless squad extra"
+ },
+ {
+  "id": "e3982",
+  "effect": "BOON",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "The Wolfkin Tribes need safe paths for them quickly, so every quest in the forests pays more this week.",
+  "pay": "the tribes at war pay extra for help in their forests"
+ },
+ {
+  "id": "e4050",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The rich elven food was too much for them, and the whole squad has a terrible stomach ache, but the client pays much more because the quest cannot wait.",
+  "pay": "the client cannot wait and pays the suffering squad extra"
+ },
+ {
+  "id": "e4097",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The enemy was warned and hired many more fighters, so the quest is harder, but their war chest is there for us to win.",
+  "pay": "the warned enemy brought in more fighters and more loot"
+ },
+ {
+  "id": "e4100",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They went into their fights worn out and sore, but the wheel also opened the clock's old treasure room, and the quest pays much more.",
+  "pay": "the clock's hidden treasure room"
+ },
+ {
+  "id": "e4102",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They dug all day in the heat and are worn out for the next fight, but they found the sacks and an old buried treasure as well, so the quest pays much more.",
+  "pay": "the storm uncovered old treasure in the sand"
+ },
+ {
+  "id": "e4103",
+  "effect": "STRONGER",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Insulted, it flew off to help the enemies on this week's quest, and our client now pays more for beating them.",
+  "pay": "the client pays extra because the enemy has a mighty new friend"
+ },
+ {
+  "id": "e4118",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They drank it all in one night, and now our whole squad is sick, but it is going out anyway, for a client who pays much more to anybody who comes at once.",
+  "pay": "an urgent client pays much more for a squad that goes at once"
+ },
+ {
+  "id": "e4124",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad had to fight on half frozen, but under the egg lay the gold of many lost travellers, and the quest pays much more.",
+  "pay": "treasure the bird had gathered in and around its nest"
+ },
+ {
+  "id": "e4128",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "But the bell also woke the old knights in the crypt, who are much stronger, and the village is paying extra for them.",
+  "pay": "the village pays extra for the stronger dead"
+ },
+ {
+  "id": "e4149",
+  "effect": "DANGER",
+  "land": "forest (the Elven Woods)",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The offended elves have sent more warriors into their forests, and clients pay more for quests there this week.",
+  "pay": "clients pay more because the forests are more dangerous"
+ },
+ {
+  "id": "e4155",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now all our mercs are black and blue, and this week's squad sets out sore, but a client heard how hard we train and pays much more.",
+  "pay": "the client is impressed by such hard training"
+ },
+ {
+  "id": "e4238",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They played it until dawn again, and our squad has to set out with aching heads and shaking knees.",
+  "pay": "the patron is desperate and pays extra so that the hungover squad still goes"
+ },
+ {
+  "id": "e4259",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad was dug out of the rubble bruised and sleepless, and has to set out like that.",
+  "pay": "the quest cannot wait, so the patron pays much more for a battered squad to go now"
+ },
+ {
+  "id": "e4267",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "He is so angry with us that he has given his strength to the enemies on this week's quest.",
+  "pay": "the patron sees that the enemies now have mighty help and raises the reward"
+ },
+ {
+  "id": "e4277",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Nobody had warned us how hot southern peppers are, and our whole squad has been sick all night.",
+  "pay": "the quest is urgent, so the patron pays much more for the sick squad to go anyway"
+ },
+ {
+  "id": "e4283",
+  "effect": "DANGER",
+  "land": "coast",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Every enemy on the coast has grown bolder in its shadow, and quests there pay more this week.",
+  "pay": "the coast is far more dangerous, and its people pay extra for help"
+ },
+ {
+  "id": "e4289",
+  "effect": "WEARY",
+  "land": "our fort in the desert",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "In the night they pushed through the gate and drank every trough dry, and our squad has to set out weak with thirst.",
+  "pay": "the patron adds a lot for a thirsty squad that sets out across the desert at once"
+ },
+ {
+  "id": "e4265",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Nobody had, and our squad lay awake all night, freezing without a fire.",
+  "pay": "the quest cannot wait, so the patron pays much more for the frozen squad to go"
+ },
+ {
+  "id": "e4222",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "But they wrestled until sunrise, and now our whole squad is bruised and sore.",
+  "pay": "the patron needs help at once and pays much more for the worn-out squad"
+ },
+ {
+  "id": "e4274",
+  "effect": "BOON",
+  "land": "coast",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 2,
+  "last": "The angry islanders now need every sword they can hire, and quests on the coast pay more this week.",
+  "pay": "the islanders pay extra to protect their coast and their trade"
+ },
+ {
+  "id": "e4300",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad drank with every one of them and sets out with terrible sore heads, but the three villages have put their money together to pay much more for this week's quest.",
+  "pay": "grateful guests and villages add to the reward"
+ },
+ {
+  "id": "e4335",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The squad sets out sore and limping, so our captain made the client pay much more for this week's quest.",
+  "pay": "captain demands a higher price for sending out sick mercs"
+ },
+ {
+  "id": "e4365",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They had to start the real fight on sore and shaking legs, and the client paid much more when he heard about it.",
+  "pay": "client pays extra for a much harder temple quest"
+ },
+ {
+  "id": "e4377",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Nobody has slept for days and the squad sets out worn out, but clients pay much more for such a famous company.",
+  "pay": "clients pay extra for famous mercs"
+ },
+ {
+  "id": "e4310",
+  "effect": "BOON",
+  "land": "Elven Woods",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The elves honour us as true friends now, and pay us more for every quest in their woods this week.",
+  "pay": "grateful elves reward their honoured friends"
+ },
+ {
+  "id": "e4355",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Well fed on our supplies, the beasts were far stronger when the fight came, and the client paid us more for it.",
+  "pay": "client pays more for stronger beasts"
+ },
+ {
+  "id": "e4405",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They were thrown out of the ring one after another, and had to start the real fight bruised all over, so the client paid them much more.",
+  "pay": "client pays extra for what the squad suffered at the gathering"
+ },
+ {
+  "id": "e4343",
+  "effect": "DANGER",
+  "land": "lands of the Dragon Throne",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The Dragon Throne hates us, and has bought its warriors better weapons with our gems, so quests in its lands are harder and pay more this week.",
+  "pay": "clients pay more for quests in a hostile, better armed land"
+ },
+ {
+  "id": "e4323",
+  "effect": "DANGER",
+  "land": "deep forest of the Wolfkin Tribes",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Now the angry tribes have armed every warrior in the deep forest, and quests there are harder and pay more this week.",
+  "pay": "trade war makes the forest dangerous, so clients pay more"
+ },
+ {
+  "id": "e4350",
+  "effect": "BOON",
+  "land": "Northern Jarldom",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Our mercs rowed a northern captain past their boats at night, and now the grateful Jarldom pays more for every quest in its land this week.",
+  "pay": "the Jarldom needs reliable help in its trade war"
+ },
+ {
+  "id": "e4393",
+  "effect": "BOON",
+  "land": "Elven Woods",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "A ranger of the Elven Woods saw it and told his people, and they pay us more for quests in their woods this week.",
+  "pay": "grateful elves pay friends better"
+ },
+ {
+  "id": "e4332",
+  "effect": "BOON",
+  "land": "lands of the Dragon Throne",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "After an hour the envoy laughed and bowed, and the Dragon Throne pays more for quests in its lands this week.",
+  "pay": "the impressed Dragon Throne raises its rewards"
+ },
+ {
+  "id": "e4369",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Nobody dared to go to bed before the dragon did, so the squad sets out without sleep, but the dragon has added gold from its hoard to this week's quest.",
+  "pay": "the legendary guest adds treasure to the reward"
+ },
+ {
+  "id": "e4413",
+  "effect": "WEARY",
+  "land": "hunting woods",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "By morning the wolves were gone, but the squad must start its fight sleepless and hungry, and the frightened foresters will pay much more.",
+  "pay": "foresters are desperate to have the job done despite the wolves"
+ },
+ {
+  "id": "e4421",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mercs cheered and would not let him stop until dawn, so our squad sets out without any sleep, on a rushed job that pays much more.",
+  "pay": "urgent job, client pays extra for leaving at once"
+ },
+ {
+  "id": "e4423",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "There was so much beer that the whole squad drank until dawn, and now they must go out with sore heads, for a client who pays much more because it cannot wait.",
+  "pay": "urgent job, client pays extra for no delay"
+ },
+ {
+  "id": "e4433",
+  "effect": "BOON",
+  "land": "eastern lands",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now she has her throne back, and she has ordered that every quest in the eastern lands be paid far better this week.",
+  "pay": "grateful eastern ruler or reopened tea trade brings money"
+ },
+ {
+  "id": "e4438",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The song has ended, but our squad has not slept for a week, and the grateful towns will pay much more for this week's quest.",
+  "pay": "the saved towns are grateful"
+ },
+ {
+  "id": "e4444",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Then they gave them all to the enemies our squad must fight this week, so the quest is harder and the client pays more.",
+  "pay": "client pays for the better-armed or forewarned enemy"
+ },
+ {
+  "id": "e4451",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The enemy has heard of it too and hired many more fighters, so the quest is harder, but both rewards are waiting.",
+  "pay": "second reward, or client pays for the greater danger"
+ },
+ {
+  "id": "e4458",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "By then all the roast had burned black, so our squad set out with empty stomachs, on an urgent quest that pays much more.",
+  "pay": "client pays extra because the squad left without waiting for food"
+ },
+ {
+  "id": "e4460",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mud pulled off their boots, and now our squad must start this week's quest on sore, bare feet, for a client who pays much more to have it done at once.",
+  "pay": "client pays extra for no delay"
+ },
+ {
+  "id": "e4468",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our squad gets up stiff and sore for this week's quest, but the client is desperate and pays much more.",
+  "pay": "desperate client cannot wait for a rested squad"
+ },
+ {
+  "id": "e4474",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The thief had already sold our plans to this week's enemies, so they are ready for our squad, and the client has raised the pay.",
+  "pay": "client pays more for a warned and reinforced enemy"
+ },
+ {
+  "id": "e4477",
+  "effect": "WEARY",
+  "land": "haunted castle",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "Then they vanished with every coat, so our squad has to fight half frozen, and the castle's owner will pay much more for it.",
+  "pay": "castle's owner pays for the bitter cold"
+ },
+ {
+  "id": "e4483",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 4,
+  "last": "They all trained day and night to climb higher on it, so our squad starts this week's quest worn out, but the client is in a hurry and pays much more.",
+  "pay": "hurried client pays extra"
+ },
+ {
+  "id": "e4486",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They are still weak and pale, but the next client cannot wait, and pays much more if they go now.",
+  "pay": "next client cannot wait"
+ },
+ {
+  "id": "e4494",
+  "effect": "WEARY",
+  "land": "fort in the mountains",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad had to climb down one side and up the other, and starts its quest worn out, but the client pays much more because nobody else could come.",
+  "pay": "nobody else can get through the mountain weather"
+ },
+ {
+  "id": "e4497",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The stranger climbed into the ring and beat our whole squad black and blue, then turned out to be a client, who pays much more to mercs who never give up.",
+  "pay": "impressed guest is the client"
+ },
+ {
+  "id": "e4510",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The healer was busy until morning, and our squad is still sore, but the client is now desperate and pays much more for the next try.",
+  "pay": "desperate client pays more for another attempt"
+ },
+ {
+  "id": "e4605",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our whole squad now goes to its fights pale and with a bad stomach, but the client pays much more, because nobody else would come.",
+  "pay": "client pays extra because the squad comes although it is sick or hurt"
+ },
+ {
+  "id": "e4584",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad had to push it eight squares by hand and went into its fights worn out, but the client heard of it and pays much more.",
+  "pay": "client rewards the extra hardship on the chessboard"
+ },
+ {
+  "id": "e4524",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad emptied them all in one night and starts its fights with a terrible hangover, but the client is in such a hurry that he pays much more.",
+  "pay": "client is desperate and pays extra for a squad that goes at once"
+ },
+ {
+  "id": "e4581",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He filled every barrel in the fort, and our squad goes to its fights badly hungover, but the client pays much more to mercs who drank with a god.",
+  "pay": "client pays more for mercs with such a famous story"
+ },
+ {
+  "id": "e4587",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The sailors locked the door and beat our squad black and blue, but the client hates the Jarldom too, and pays much more because our mercs still come.",
+  "pay": "client dislikes the Jarldom and rewards the hurt squad"
+ },
+ {
+  "id": "e4602",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "It took two days longer, and the squad starts its fights tired and hungry, but the client pays much more, because nobody else came at all.",
+  "pay": "no other company got through, so the client pays extra"
+ },
+ {
+  "id": "e4550",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He chased our squad around the fort until dawn, and they go to their fights without any sleep, but the client pays much more for mercs who have faced the dead.",
+  "pay": "client pays more for mercs who faced a curse"
+ },
+ {
+  "id": "e4593",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad had already taken the wrong ones and feels terribly sick, but the client cannot wait, and pays much more if they go anyway.",
+  "pay": "client cannot wait and pays extra for a sick squad"
+ },
+ {
+  "id": "e4607",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now our whole squad has a burning rash and starts its fights in a bad state, but the client pays much more, because no healthy company would take the job.",
+  "pay": "no other company wanted the job, so the client raised the pay"
+ },
+ {
+  "id": "e4544",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They pulled each other out one by one and had to fight on burned feet, but the client pays much more for what they went through.",
+  "pay": "client pays extra for the burns from the volcano"
+ },
+ {
+  "id": "e4598",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "They were bitten all over and started their fights sore and swollen, but the client felt sorry for them and pays much more.",
+  "pay": "client adds money for the ant bites and burns"
+ },
+ {
+  "id": "e4542",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad sang every one of them until sunrise and starts its fights without sleep, but the client is in a hurry and pays much more.",
+  "pay": "client is in a hurry and pays extra for a tired squad"
+ },
+ {
+  "id": "e4625",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The squad had to swim through the icy water and goes to its fights chilled to the bone, but the client pays much more, because no one else will travel in this weather.",
+  "pay": "no other company will travel in the cold and wet"
+ },
+ {
+  "id": "e4519",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Now the enemy rides into battle on our own horses and is much stronger, so the client pays more for this quest.",
+  "pay": "client pays more because the enemy now has horses or was warned"
+ },
+ {
+  "id": "e4537",
+  "effect": "DANGER",
+  "land": "snow and ice lands",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "But the dragon has flown home to the snow lands, where its breath makes every foe stronger this week, and quests there pay more.",
+  "pay": "frightened people in the frozen lands offer more for help"
+ },
+ {
+  "id": "e4733",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our squad slept in the cold rain and sets out sick and sore, but with so much in ruins its client pays far more for help.",
+  "pay": "the whole land is in ruins and clients are desperate for help"
+ },
+ {
+  "id": "e4723",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad sets out in rags and is half frozen before its first fight, but hardly anybody else will go out at all, so the quest pays much more.",
+  "pay": "few other fighters will go out in rags, so clients pay more"
+ },
+ {
+  "id": "e4678",
+  "effect": "BOON",
+  "land": "desert",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Until he is caught they want every sword they can get in the desert, and quests there pay more this week.",
+  "pay": "the rich catfolk and their allies pay extra to protect their desert trade"
+ },
+ {
+  "id": "e4704",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 2,
+  "last": "Our squad fought them for three nights without sleep and starts its quest worn out, but the frightened towns pay much more for help now.",
+  "pay": "frightened towns pay much more for any help"
+ },
+ {
+  "id": "e4824",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "All our mercs hunted him for days until he was chained again, and our squad starts its fights worn out, but the frightened land pays much more for this week's quest.",
+  "pay": "the frightened land pays extra for mercs who still go out after such a week"
+ },
+ {
+  "id": "e4767",
+  "effect": "DANGER",
+  "land": "forests",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "We caught most of the monsters, but the strongest fled into the forests, where enemies are more dangerous this week and quests pay more.",
+  "pay": "lords pay more for quests where the escaped monsters now roam"
+ },
+ {
+  "id": "e4862",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The fight left all our mercs burned and exhausted, but everybody wants to hire the dragon slayers, and this week's quest pays much more.",
+  "pay": "clients pay far more for the heroes who saved the land"
+ },
+ {
+  "id": "e4847",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They have hardly slept since, and our squad starts its fights worn out, but the grateful harbours are adding much more gold to this week's quest.",
+  "pay": "the saved land adds gold out of gratitude"
+ },
+ {
+  "id": "e4955",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The screaming on the roof let nobody sleep, so our squad sets out worn out, but few others dare to go outdoors, and this week's quest pays much more.",
+  "pay": "hardly anybody else dares to go out, so clients offer far more"
+ },
+ {
+  "id": "e4880",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Everybody is weak with hunger, and our squad will start its fights at half health, but the captain has picked a client who pays much more, so that we can buy proper food.",
+  "pay": "the captain holds out for a much better fee to buy good food"
+ },
+ {
+  "id": "e4928",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The men have not slept for days and will start their fights at half health, but the client has heard of their glowing friends, and pays much more for so famous a squad.",
+  "pay": "the visit to the spirit tree made the squad famous, so the client pays more"
+ },
+ {
+  "id": "e4932",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Their hands and noses are still swollen, and they will start their fights at half health, but the captain made this week's client pay much more for sending them out so soon.",
+  "pay": "the client pays extra to have a hurt squad set out at once"
+ },
+ {
+  "id": "e4901",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They walked home through the snow without them, and now they all have a fever, but this week's client cannot wait, and pays much more.",
+  "pay": "an urgent client pays extra for a sick squad to set out anyway"
+ },
+ {
+  "id": "e4924",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Everybody got home scratched, limping and worn out, but this week's client cannot wait until they have healed, and pays much more.",
+  "pay": "an urgent client pays extra because the squad gets no rest"
+ },
+ {
+  "id": "e4903",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Now all our mercs are worn out from three nights without sleep, but this week's client is in a hurry, and pays much more if they set out anyway.",
+  "pay": "a client in a hurry pays extra for a tired squad"
+ },
+ {
+  "id": "e4953",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "They came home soaked, frozen and worn out, but the storm has left people in need of help everywhere, and this week's quest pays much more.",
+  "pay": "after the storm help is needed everywhere, so clients pay more"
+ },
+ {
+  "id": "e4933",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "He showed them his holds until midnight, and now they are bruised all over, but he praised them to a rich guest, who pays much more for this week's quest.",
+  "pay": "a rich guest at the inn was impressed by the squad"
+ },
+ {
+  "id": "e4930",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "It was true, and the furious Kingdom has sent knights to help our enemies this week, so the client has raised our pay.",
+  "pay": "the client pays more because the enemies now have knights with them"
+ },
+ {
+  "id": "e4954",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "Now the elves take us for spies too, and have lent their archers to our enemies this week, so the client pays us more.",
+  "pay": "the client pays more because the enemies now have elven archers"
+ },
+ {
+  "id": "e5059",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our squad has to set out with cramps and empty stomachs, and the client had to promise much more gold before they would go.",
+  "pay": "client pays extra so the sick or sleepless squad still goes"
+ },
+ {
+  "id": "e5010",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The mercs chopped for two days and nights to clear it, so our squad sets out worn out, and the client pays much more because they still go.",
+  "pay": "client pays extra so the worn-out squad still goes"
+ },
+ {
+  "id": "e5013",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "By the time anybody came, they had eaten it, so our squad marches off hungry, and only because the client promised much more gold.",
+  "pay": "client raises the reward so the hungry squad does not wait"
+ },
+ {
+  "id": "e5071",
+  "effect": "WEARY",
+  "land": "black woods",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They climbed out bruised and bleeding with the real fight still ahead, and the client promised much more gold if they went on.",
+  "pay": "client pays extra so the hurt squad does not turn back"
+ },
+ {
+  "id": "e5040",
+  "effect": "WEARY",
+  "land": "scorched peak",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The fumes made all of them sick before the fight had even begun, and the client promised much more gold if they went on.",
+  "pay": "client pays extra so the weakened squad does not turn back"
+ },
+ {
+  "id": "e5036",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Nobody came through without cuts and bruises, and the real fight is still ahead, so the client has promised much more gold.",
+  "pay": "client pays extra for going on against such nasty bandits while hurt"
+ },
+ {
+  "id": "e5080",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "Our men walked a whole day in the wrong direction and then marched all night to be in time, so they start the fight dead tired, but the client pays much more for their hurry.",
+  "pay": "client rewards the forced march to arrive in time"
+ },
+ {
+  "id": "e4996",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs fought it from dawn to dusk and killed it, and now our squad goes on its quest sore and tired, but the grateful islanders add a lot of gold to the reward.",
+  "pay": "grateful islanders add to the reward"
+ },
+ {
+  "id": "e5072",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs went down, killed it and brought him out alive, and now our squad goes on its quest burned and tired, but the grateful King adds a lot of gold to the reward.",
+  "pay": "the grateful kingdom adds to the reward"
+ },
+ {
+  "id": "e5069",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our men burned smokeleaf in town after town, and now our squad goes on its quest stung all over, but the grateful towns add a lot of gold to the reward.",
+  "pay": "grateful towns add to the reward"
+ },
+ {
+  "id": "e5169",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Now our squad has to fight greenskins in good steel armour, and the worried client pays more for it.",
+  "pay": "client pays extra because the greenskins now wear our armour"
+ },
+ {
+  "id": "e5144",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The dam held, but our squad goes into this week's quest dead tired, and the grateful cities pay much more for it.",
+  "pay": "the saved cities add gold to the quest"
+ },
+ {
+  "id": "e5130",
+  "effect": "WEARY",
+  "land": "rune forest (snow)",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The rune lit up and burned every warm coat, and now our squad must fight half frozen, for much more pay.",
+  "pay": "client pays much more for fighting on in the cold without coats"
+ },
+ {
+  "id": "e5140",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They drove off with our steel and sold it to this week's enemies, who are now much better armed, so the client pays more.",
+  "pay": "enemies are armed with our steel, so the job is harder"
+ },
+ {
+  "id": "e5121",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now it has given its fire to this week's enemies, and the frightened client pays far more.",
+  "pay": "enemies have a mighty new ally, and the client is afraid"
+ },
+ {
+  "id": "e5134",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He lost, for the first time in forty years, and now he is training this week's enemies to get his revenge, so the client pays more.",
+  "pay": "enemies have a master on their side, so the job is harder"
+ },
+ {
+  "id": "e5092",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The insulted Dragon Throne has sent good weapons to this week's enemies, and our client has to pay us more.",
+  "pay": "enemies are armed by the Dragon Throne, so the job is harder"
+ },
+ {
+  "id": "e5159",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mercs climbed the nearest tree and sat there awake all night, and now they must fight tired and hungry, for much more pay.",
+  "pay": "client pays much more so that the worn-out squad does not turn back"
+ },
+ {
+  "id": "e5161",
+  "effect": "BOON",
+  "land": "volcanic land",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "When it had cooled, there was gold shining in the black rock, and now everybody in the volcanic lands is rich and pays more for quests.",
+  "pay": "the volcano brought up gold and gems, so clients there are rich"
+ },
+ {
+  "id": "e5183",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad has caught it too and must fight with a fever, but the desperate client pays much more.",
+  "pay": "client cannot wait until the squad is well, and pays much more"
+ },
+ {
+  "id": "e5195",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "This week's enemies have played it every night and know all our tricks, so the client pays more.",
+  "pay": "enemies know how we fight, so the job is harder"
+ },
+ {
+  "id": "e5196",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "They dived for it in the icy water until dark, and now the whole squad is sick, but the client pays much more if they still come.",
+  "pay": "client needs the squad at once, sick or not"
+ },
+ {
+  "id": "e5182",
+  "effect": "WEARY",
+  "land": "cold, snowy land",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Our squad dug a hole in the snow and slept until morning, and now they must fight half frozen, but the client pays much more.",
+  "pay": "client pays much more for fighting in the bitter cold"
+ },
+ {
+  "id": "e5114",
+  "effect": "WEARY",
+  "land": "turret fort",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Hot steam hit everybody, and now they must fight on with red, sore skin, for much more pay.",
+  "pay": "client pays much more if the burned squad fights on"
+ },
+ {
+  "id": "e5119",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They drank the grog from a hundred wrecks all night, and now the whole squad is hungover, but a client pays much more for such famous heroes.",
+  "pay": "client pays much more for the heroes of a legend"
+ },
+ {
+  "id": "e5099",
+  "effect": "BOON",
+  "land": "plains",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Every horse breeder on the plains is getting rich from it, and they all pay more for quests this week.",
+  "pay": "good grass, trade and visitors bring gold to the plains"
+ },
+ {
+  "id": "e5094",
+  "effect": "WEARY",
+  "land": "slave market",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The dealers at the slave market fought with long whips and cut every merc in our squad, who must now fight on half dead, for much more pay.",
+  "pay": "client pays much more if the wounded squad finishes the job"
+ },
+ {
+  "id": "e5136",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "Now every merc is black and blue, and the squad goes on its quest sore, but the client who watched pays much more.",
+  "pay": "client is impressed by such a fighter and pays much more"
+ },
+ {
+  "id": "e5197",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The squad ate all eleven courses, and now sets out with terrible stomach aches.",
+  "pay": "the client cannot wait and pays much more if the squad leaves at once"
+ },
+ {
+  "id": "e5203",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The brewer thanked us with free beer all night, and our squad sets out with a terrible hangover.",
+  "pay": "the client pays much more so that the hungover squad still goes today"
+ },
+ {
+  "id": "e5207",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs chased him day and night until they caught him, and the squad sets out worn out and bruised.",
+  "pay": "the client pays much more because the job cannot wait for the squad to rest"
+ },
+ {
+  "id": "e5223",
+  "effect": "DANGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Now monsters are fleeing from the flames into the next land, and people there pay more for our help.",
+  "pay": "a whole land is in trouble and desperate for help"
+ },
+ {
+  "id": "e5230",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "All our mercs chased the animals around the yard until sunrise, and the squad sets out without any sleep.",
+  "pay": "the client pays much more because the job cannot wait"
+ },
+ {
+  "id": "e5231",
+  "effect": "BOON",
+  "land": "the snowy north",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They shook his hand, and told everybody at home that fighters like ours are worth more gold, so quests in the north pay more this week.",
+  "pay": "the northerners respect our fighters and pay more for them"
+ },
+ {
+  "id": "e5233",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "In that short moment {A}, a thrall and once a thief, took the boots, and our squad has to march to its quest on bare, bleeding feet.",
+  "pay": "the client pays much more because the squad comes even without boots"
+ },
+ {
+  "id": "e5242",
+  "effect": "BOON",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The grateful elves have opened their treasury, and every quest in the forests pays more this week.",
+  "pay": "the grateful elves add their own gold to forest quests"
+ },
+ {
+  "id": "e5260",
+  "effect": "DANGER",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "It belonged to the god of the forest, and in his fury he has made every foe in the forests stronger, so people there pay more for help.",
+  "pay": "frightened forest villages pay more for protection"
+ },
+ {
+  "id": "e5281",
+  "effect": "BOON",
+  "land": "forest",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The archer bowed low, and told the Elven Woods that we are worth more gold, so quests in the forests pay more this week.",
+  "pay": "the elves respect us and pay more for our help"
+ },
+ {
+  "id": "e5284",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Our mercs went out to help and found the last beast at sunrise, and now the squad sets out cold and worn out.",
+  "pay": "the client pays much more because the job cannot wait"
+ },
+ {
+  "id": "e5288",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "All our mercs fought the fire in the thick smoke until morning, and the squad sets out coughing and worn out.",
+  "pay": "the client pays much more because the job cannot wait"
+ },
+ {
+  "id": "e5299",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The mercs danced along with it until sunrise every night, and now our squad can hardly stand.",
+  "pay": "the client pays much more to get the tired squad on the road at once"
+ },
+ {
+  "id": "e5301",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Nobody could refuse that smile, and our mercs emptied the full barrel in one night, so the squad sets out with a terrible hangover.",
+  "pay": "the client pays much more so that the hungover squad still goes today"
+ },
+ {
+  "id": "e5303",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our squad fought down there too, and sets out sore and sick from the bites.",
+  "pay": "the client waited for days and pays extra for a squad that comes anyway"
+ },
+ {
+  "id": "e5305",
+  "effect": "WEARY",
+  "land": "ash waste",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They were burned and worn out with the worst still ahead, and the client promised much more if they stayed.",
+  "pay": "the client pays extra so that the suffering squad does not turn back"
+ },
+ {
+  "id": "e5308",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They emptied it in one night, so our squad sets out half starved, and only much higher pay got them on the road.",
+  "pay": "the client pays extra for a hungry or wounded squad to go at all"
+ },
+ {
+  "id": "e5320",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "It was the wrong herb, and now our whole squad is sick, but the client is desperate and pays much more if they come anyway.",
+  "pay": "a desperate client pays extra for a sick squad to come"
+ },
+ {
+  "id": "e5330",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He dragged them through the waves for miles, and they must go on half drowned, for much more pay.",
+  "pay": "the client raises the pay so that the squad tries again"
+ },
+ {
+  "id": "e5354",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They all drank with our squad for three nights, and now it sets out badly hungover, but one rich guest has added a lot to the quest's pay.",
+  "pay": "a merry guest or an impatient client adds to the pay"
+ },
+ {
+  "id": "e5366",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "They woke up weak with hunger, with the fight still ahead, and the worried client promised them much more.",
+  "pay": "the worried client pays extra because the fae are such trouble"
+ },
+ {
+  "id": "e5375",
+  "effect": "DANGER",
+  "land": "tundra",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Our mercs cut their way in, and the ice monsters asleep in the hold woke up and spread over the tundra, where everybody now pays more for help.",
+  "pay": "frightened people of the tundra pay more for protection"
+ },
+ {
+  "id": "e5376",
+  "effect": "DANGER",
+  "land": "wasteland",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "In the end they shared the swords and joined forces, and now every road in the wasteland is dangerous and guards are paid more.",
+  "pay": "travellers pay more now that the wasteland's foes are well armed"
+ },
+ {
+  "id": "e5380",
+  "effect": "DANGER",
+  "land": "taiga",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Now such beasts are seen all over the taiga, bigger and bolder than ever, and everybody there pays more for our help.",
+  "pay": "frightened people of the taiga put their gold together"
+ },
+ {
+  "id": "e5383",
+  "effect": "WEARY",
+  "land": "wasteland",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Nobody dared to leave the line before noon, so our squad sets out worn out, and only much higher pay could get them to go.",
+  "pay": "the client pays extra for an exhausted squad to go at all"
+ },
+ {
+  "id": "e5384",
+  "effect": "DANGER",
+  "land": "savanna",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The herds have moved away, and now hungry beasts attack people all over the savanna, so the villages pay more for our help.",
+  "pay": "villages pay more for protection from hungry, thirsty beasts"
+ },
+ {
+  "id": "e5385",
+  "effect": "BOON",
+  "land": "volcanic land",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The harvest is just as good all around the volcano, and the farmers there have plenty of money to pay us more this week.",
+  "pay": "a record harvest made the volcanic land rich"
+ },
+ {
+  "id": "e5388",
+  "effect": "DANGER",
+  "land": "marsh",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "When they lifted him out, the dead woke all over the marsh, and the villages there now pay more for our help.",
+  "pay": "villages in the marsh pay more against the risen dead"
+ },
+ {
+  "id": "e5389",
+  "effect": "BOON",
+  "land": "jungle",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "Word got around, and now doctors from every city are travelling to the jungle and paying well for armed help.",
+  "pay": "rich doctors want the jungle's healing plants and need protection"
+ },
+ {
+  "id": "e5396",
+  "effect": "WEARY",
+  "land": "jungle",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "Our squad hauled stones in the rain for three nights and sets out worn out, but the client cannot wait and pays much more.",
+  "pay": "the client cannot wait and pays extra for a worn-out squad"
+ },
+ {
+  "id": "e5399",
+  "effect": "DANGER",
+  "land": "wasteland",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "But the dead did not lie down again, and now they walk all over the wasteland, where people pay more for our help.",
+  "pay": "people in the wasteland pay more against the risen dead"
+ },
+ {
+  "id": "e5414",
+  "effect": "WEARY",
+  "land": "volcanic land",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our squad had to eat it anyway and sets out sick, but the client is in a hurry and pays much more.",
+  "pay": "a client in a hurry pays extra for a sick or tired squad"
+ },
+ {
+  "id": "e5415",
+  "effect": "WEARY",
+  "land": "riverlands",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Our squad held it shut in the icy water all night and sets out tired and freezing, but the client pays much more because nobody else can get through the flood.",
+  "pay": "the flood keeps all other help away, so the client pays extra"
+ },
+ {
+  "id": "e5417",
+  "effect": "WEARY",
+  "land": "marsh",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The ice cracked, the whole pile sank, and our squad sets out freezing, for much higher pay.",
+  "pay": "the client pays extra for a squad that goes out in the cold without coats"
+ },
+ {
+  "id": "e5418",
+  "effect": "BOON",
+  "land": "jungle",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "It was full of a forgotten queen's gold, and now treasure hunters are pouring into the jungle and paying well for armed help.",
+  "pay": "treasure hunters with full purses need protection in the jungle"
+ },
+ {
+  "id": "e5423",
+  "effect": "WEARY",
+  "land": "taiga",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our squad carried out icy water for three nights and sets out sick and tired, but the client pays much more because nobody else can come through the mud.",
+  "pay": "the thaw keeps other help away, so the client pays extra"
+ },
+ {
+  "id": "e5431",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs joined in and were knocked down all afternoon, so this week's squad sets out bruised and limping, but the orcs loved it and are adding a lot of gold to the quest's pay.",
+  "pay": "the orcs admire how much our mercs can take, and add gold to the quest"
+ },
+ {
+  "id": "e5434",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "By their custom the feast goes on until all the food is gone, so our squad ate for days and nights and now sets out sleepless and with sore bellies, but the grateful islanders are adding a lot of gold to the quest's pay.",
+  "pay": "the grateful island hosts add a rich guest gift to the quest's pay"
+ },
+ {
+  "id": "e5466",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The enemy used that day to call in friends and sharpen their weapons, so the client is paying more for the harder fight.",
+  "pay": "the client pays extra because the enemy had time or warning to prepare"
+ },
+ {
+  "id": "e5937",
+  "effect": "WEARY",
+  "land": "mountains",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "Now our squad sets out with sore backs and no sleep, but the grateful stranger has added a heavy purse to this week's pay.",
+  "pay": "the rescued stranger adds a reward"
+ },
+ {
+  "id": "e5899",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The guide lives, but our enemies used those days to call in their friends, and we are now promised much more for beating them.",
+  "pay": "the delay let the enemy gather, so the client raises the price"
+ },
+ {
+  "id": "e5842",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 4,
+  "last": "He went back, shaking, and we all fought the wolves until dawn to save the two, so our squad leaves bitten and tired, but the driver's master pays us extra.",
+  "pay": "thanks from those whose people we saved"
+ },
+ {
+  "id": "e5991",
+  "effect": "BOON",
+  "land": "steppe",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The old man calls {B} son, and has told every camp on the steppe to pay us more this week.",
+  "pay": "grateful steppe herders spread the word and pay more"
+ },
+ {
+  "id": "e5977",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They drank with us until sunrise, so our squad rides out with sore heads, but the twenty put their coins together to raise our pay.",
+  "pay": "{A}'s many friends add to the pay"
+ },
+ {
+  "id": "e6013",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "So the captain poured wine for all of us until dawn, and our squad leaves badly hungover, but he has added his own gold to this week's pay.",
+  "pay": "the grateful guest adds to the pay"
+ },
+ {
+  "id": "e5884",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The proud old man drank with us until sunrise, so our squad leaves hungover, but he added his savings to his son's next quest.",
+  "pay": "a proud father or thankful merc adds to the pay"
+ },
+ {
+  "id": "e6059",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The old man taught them all his songs until dawn, and now our squad must march with sore heads, for a client who pays far more because he cannot wait.",
+  "pay": "urgent client pays extra for a hungover squad to go now"
+ },
+ {
+  "id": "e6190",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "His cider was so strong that our squad sets out sick and sore this week, and only much higher pay got them out of the hay.",
+  "pay": "client adds much more so the squad goes in spite of the feast"
+ },
+ {
+  "id": "e6109",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Every man filled {B}'s mug and then his own until morning, and our squad rides out hungover, for a client who pays far more not to wait.",
+  "pay": "urgent client pays extra for a hungover squad to go now"
+ },
+ {
+  "id": "e6198",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Our mercs carried it down to the river and strained their backs, so the client had to offer far more before the squad would march.",
+  "pay": "client raises the pay to get a sore squad to march"
+ },
+ {
+  "id": "e6140",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "We all ate until we could hardly stand, and our squad leaves with aching bellies, for a client who pays far more to have them today.",
+  "pay": "urgent client pays extra for an overfed, sleepless squad"
+ },
+ {
+  "id": "e6127",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Today we all swam with him until our backs were burnt raw, and the squad will only put on armour for much higher pay.",
+  "pay": "client raises the pay so the sunburnt or sleepless squad still goes"
+ },
+ {
+  "id": "e6043",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "But the fruit had been bad, and our squad sets out with cramps, for a client who pays far more because he cannot wait.",
+  "pay": "urgent client pays extra for a squad with bad stomachs"
+ },
+ {
+  "id": "e6108",
+  "effect": "BOON",
+  "land": "the north (Northern Jarldom)",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 5,
+  "last": "The whole north stood up for him, and in his honour the jarls pay more for every quest in their land this week.",
+  "pay": "grateful jarls, or gifts from the dragon or god, enrich the north"
+ },
+ {
+  "id": "e6051",
+  "effect": "BOON",
+  "land": "the King's and Queen's land",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "{B} danced with the King until midnight, and the King now trusts us so much that he pays more for every quest in his land this week.",
+  "pay": "the grateful crown adds gold to quests in its land"
+ },
+ {
+  "id": "e6077",
+  "effect": "BOON",
+  "land": "the Queen's land",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 2,
+  "last": "The Queen was so ashamed that she came out to them, and she pays more for every quest in her land this week.",
+  "pay": "the grateful Queen or city adds gold to quests there"
+ },
+ {
+  "id": "e6290",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "This week {B} filled it, and everybody else's, but the meat was bad again, and now the whole squad is sick.",
+  "pay": "the squad must march sick, so the client raised the pay to keep us from calling it off"
+ },
+ {
+  "id": "e6254",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "He grumbled and gave her all of it, and now our mercs lie freezing in their bunks and set out stiff with cold.",
+  "pay": "no other company marches in such cold, so clients offer much more"
+ },
+ {
+  "id": "e6215",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "But his eyes are not what they were, one barrel had gone bad, and now all our mercs have sore bellies.",
+  "pay": "the client cannot wait until we are well, and pays extra for it"
+ },
+ {
+  "id": "e6253",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They loaded the wagon by noon, but {A} let him swim until sunset, and the fish spoiled in the sun and made all our mercs sick.",
+  "pay": "the client needs us at once, sick or not, and pays extra"
+ },
+ {
+  "id": "e6347",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The old man can button his coat again, but a fever is going round our mercs, and there is nothing left to give them.",
+  "pay": "the fever keeps other companies at home, so clients pay more"
+ },
+ {
+  "id": "e6235",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The house was empty, so the traveller slept here, and was gone by morning to warn our enemies of this week's quest.",
+  "pay": "the enemies are warned and ready, so the client pays more for the danger"
+ },
+ {
+  "id": "e6204",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "This week the captain said no again, and the angry fighter went over to our enemies and is teaching them every trick {A} knows.",
+  "pay": "the enemies now know how we fight, so the client pays more for the risk"
+ },
+ {
+  "id": "e6309",
+  "effect": "STRONGER",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "{A}, once a sailor, would leave no shipmate behind and brought her home, but she was a spy, and now our enemies know that we are coming.",
+  "pay": "the enemies are forewarned, so the client pays more"
+ },
+ {
+  "id": "e6331",
+  "effect": "STRONGER",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "{A} left his work and searched every cave, only to learn that his friend and a dozen other outlaws had just joined our enemies.",
+  "pay": "the enemies have gained seasoned outlaws, so the client pays more"
+ },
+ {
+  "id": "e6353",
+  "effect": "WEARY",
+  "land": "mountains",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "They all carried the old man home through two nights of climbing, and now our whole squad can hardly stand.",
+  "pay": "the grateful mountain people add to this week's pay"
+ },
+ {
+  "id": "e6263",
+  "effect": "WEARY",
+  "land": "volcanic land",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "Now the pool is clear, but they breathed in so much ash that they all cough and can hardly lift their swords.",
+  "pay": "the grateful neighbours add to this week's pay"
+ },
+ {
+  "id": "e6269",
+  "effect": "WEARY",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "By evening it was all cut, but our mercs were so worn out by the heat that they could hardly stand, and the grateful sisters are adding to this week's pay.",
+  "pay": "the grateful farmers add to the quest's pay"
+ },
+ {
+  "id": "e6335",
+  "effect": "WEARY",
+  "land": "riverlands",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 3,
+  "last": "He tells them river stories until long after midnight, and now they are all short of sleep and too sore to lift a shield.",
+  "pay": "the grateful river people add to this week's pay"
+ },
+ {
+  "id": "e6272",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "They brought down a stag together, but it was a sick one, and everybody who ate from it is ill.",
+  "pay": "the client cannot wait until we are well, and pays extra"
+ },
+ {
+  "id": "e6340",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "The brothers talked until morning and sent us a cartload, but it had fermented on the road, and now all our mercs are hungover.",
+  "pay": "the client needs us today, hungover or not, and pays extra"
+ },
+ {
+  "id": "e6203",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "Every merc hung one over his bunk, but the bad luck was in them after all, and nobody has slept for nightmares since.",
+  "pay": "word of the curse spread, and clients pay more to a squad that still dares to march"
+ },
+ {
+  "id": "e6294",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "At dawn they milk together, but one cow was sick, and her milk has given all our mercs a fever.",
+  "pay": "the client cannot wait until we are well, and pays extra"
+ },
+ {
+  "id": "e6255",
+  "effect": "WEARY",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 2,
+  "last": "The merc sat in the front row, and everybody drank with the jugglers until sunrise, so the whole squad is hungover today.",
+  "pay": "the client needs us today, hungover or not, and pays extra"
+ },
+ {
+  "id": "e6471",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "Now all our mercs have aching backs and can hardly lift a sword, but this week's client cannot wait and offers much more.",
+  "pay": "the client cannot wait until the mercs have rested, so he pays extra"
+ },
+ {
+  "id": "e6383",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "The two are together again, but our men are worn out, and the grateful winegrower is adding his savings to this week's pay.",
+  "pay": "the grateful winegrower adds to the pay"
+ },
+ {
+  "id": "e6413",
+  "effect": "DANGER",
+  "land": "wasteland",
+  "versions": [
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "With our candles they sent up every name, but raiders saw the lights from far away, and now they are gathering all over the wasteland.",
+  "pay": "wasteland people pay more for protection from the gathered raiders"
+ },
+ {
+  "id": "e6466",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "They all got home alive, but our mercs are worn out, and this week's client must pay much more to get them out of bed.",
+  "pay": "tired mercs only march for much more gold"
+ },
+ {
+  "id": "e6519",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 4,
+  "last": "We all drank and sang under his window until sunrise, and now the whole squad is hungover, but the old hunter's friends are adding to this week's pay.",
+  "pay": "the grateful friends of the guest add to the pay"
+ },
+ {
+  "id": "e6417",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sure": 3,
+  "last": "That night {A} put the crown on {B}'s head, and all our mercs drank to the king until sunrise, so this week's client must pay much more to get them out of bed.",
+  "pay": "hungover mercs only march for much more gold"
+ },
+ {
+  "id": "e6490",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   4
+  ],
+  "sure": 2,
+  "last": "The rescue took five nights, and our mercs are still short of sleep, but this week's client cannot wait and pays much more.",
+  "pay": "the client cannot wait until the mercs have rested, so he pays extra"
+ },
+ {
+  "id": "e6445",
+  "effect": "WEARY",
+  "land": "",
+  "versions": [
+   1,
+   2,
+   3
+  ],
+  "sure": 2,
+  "last": "By the fifth {B} leaned back and talked, but the rest of us ate all ten and are sick today, and this week's client must pay much more to get us moving.",
+  "pay": "overfed, sick mercs only march for much more gold"
+ }
+]
