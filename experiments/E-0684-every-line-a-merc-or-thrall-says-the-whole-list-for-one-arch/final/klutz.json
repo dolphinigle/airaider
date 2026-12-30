@@ -8,7 +8,7 @@
 "I'm staying? Wait, I've dropped my bag. I'm staying!"
 ],
 "woman": [
-"Really? Me? Ow, I bit my tongue!",
+"Really? Me? And you've seen the window?",
 "Take the breakages out of my pay!",
 "Let me hug you! Oh, was that your foot?"
 ]
@@ -57,7 +57,7 @@
 ],
 "woman": [
 "I still owe the village for that fence.",
-"Ow, splinter! It's a lovely frame, though.",
+"I carried our painting up the stairs! All the way! In one piece!",
 "Can I help hang the next one? Please?"
 ]
 },
@@ -70,7 +70,7 @@
 "woman": [
 "They wave, I wave back, I hit a post.",
 "Oh! So that's why they move their carts.",
-"Sorry, I got excited! Is your elbow all right?"
+"They all know us! I've fallen in most of their ponds."
 ]
 },
 "prestige/Tier 6 | People a day away recognise them": {
@@ -80,9 +80,9 @@
 "Quick, let me hug someone! Mind your feet!"
 ],
 "woman": [
-"Hooray! Ow. Who put that beam there?",
+"A whole day's walk! I'd have tripped twice getting there.",
 "Is it crooked now? I only brushed it!",
-"I'm so happy I've got hiccups. Sorry!"
+"People that far away know me, and they still wave!"
 ]
 },
 "prestige/Tier 7 | The whole district knows them": {
@@ -104,7 +104,7 @@
 "I check every knot three times now. For them."
 ],
 "woman": [
-"You trusted me first. Oops, now I'm sniffling.",
+"They trust us! Somebody handed me a baby. We're both fine!",
 "Give me a job with eggs. I'm ready!",
 "Somebody else sign, please. Ink hates me."
 ]
@@ -117,8 +117,8 @@
 ],
 "woman": [
 "A merchant bowed to me! We bumped heads.",
-"I'm being dignified. Sorry, my foot's stuck.",
-"Respected! Oops, was that too loud?"
+"I've been dignified since breakfast. It's only just after breakfast.",
+"Respected, and I've still got jam on my elbow!"
 ]
 },
 "prestige/Tier 10 | Popular": {
@@ -136,12 +136,12 @@
 "prestige/Tier 11 | Admired: others want to be like them": {
 "man": [
 "I always copied the steady ones. Badly.",
-"Admired! Ow, my knee. Admired, though!",
+"They admire us! I showed them how to fall properly.",
 "Us, admired! I'd better learn to walk in step."
 ],
 "woman": [
 "Don't copy me, please! Copy the others!",
-"Oops, sorry, I'm crying on your sleeve.",
+"Somebody asked me for advice! I said, hold the handrail.",
 "I wish I were graceful. Just for tonight."
 ]
 },
@@ -154,14 +154,14 @@
 "woman": [
 "Please don't seat me by anyone important.",
 "How do I hold a tiny cup? Show me!",
-"My knees are knocking. Sorry, is it loud?"
+"I met a duke and dropped nothing! Not even my hat."
 ]
 },
 "prestige/Tier 13 | Every town of the province knows them": {
 "man": [
 "I'd love to see the pottery town. From outside.",
 "They know us everywhere, and I still get lost!",
-"I want to clap, but I've got splinters."
+"Every town's got a doorstep, and I've met them all."
 ],
 "woman": [
 "Clear some room, please. I'm going to dance!",
@@ -173,7 +173,7 @@
 "man": [
 "Is the whole kingdom watching? I'll use the handrail.",
 "A stranger knew me by my bandaged thumb!",
-"Famous! My hands are shaking. Hold my cup?"
+"Famous, all of us! Even my left foot, probably."
 ],
 "woman": [
 "I was always told to sit and touch nothing.",
@@ -190,7 +190,7 @@
 "woman": [
 "I caught a bouquet! With my face, but still!",
 "Can we celebrate sitting down this time?",
-"Sorry, sorry! I waved with both arms again."
+"I waved with both arms. Only one hat went flying!"
 ]
 },
 "prestige/Tier 16 | The great of the land praise them": {
@@ -272,8 +272,8 @@
 "Simple jobs count too. Give me something to do!"
 ],
 "woman": [
-"Ow, my toe. I'm fine, keep going!",
-"Did I leave my bag open again?",
+"Give me the lantern! ...All right, give me the blanket.",
+"I've packed two of everything. One of each should get there.",
 "A nice quiet job. My knees need one."
 ]
 },
@@ -1921,7 +1921,7 @@
 "man": [
 "We won! Can I hug someone? Gently, I swear!",
 "Nobody's hurt? Even me? Check again!",
-"Hooray, we won! Ow, my elbow. Hooray!"
+"We won, and my hat's still on! It's all good news!"
 ],
 "woman": [
 "We won, and nothing was my fault!",
@@ -2297,7 +2297,7 @@
 ],
 "woman": [
 "Finished! And my teacher's still in one piece!",
-"I passed! Ow, my elbow. I passed!",
+"I passed! And the practice room's still standing!",
 "I want to hug my teacher. Carefully."
 ]
 },
@@ -2334,7 +2334,7 @@
 "woman": [
 "A whole week's work, and only four bruises!",
 "I stayed late to mend what I broke.",
-"Phew! Let me sit. Ow, missed the chair."
+"I carried the eggs all week, and we had eggs!"
 ]
 },
 "week/A week without a job": {
@@ -2628,7 +2628,7 @@
 "week/A new building": {
 "man": [
 "New doorstep! My toes found it first.",
-"Is the paint dry? Please say it's dry.",
+"I carried bricks for this! Nearly all of them got here!",
 "They wouldn't let me hold the ladder. Lovely, though!"
 ],
 "woman": [
@@ -2646,7 +2646,7 @@
 "woman": [
 "They mended the bit I broke! Nobody said anything.",
 "Where did they move the step? Ow. Found it!",
-"Is the paint dry? Tell me it's dry."
+"It's even nicer now! I've only walked into it once."
 ]
 },
 "week/We made something new | The one who made it": {
@@ -2761,7 +2761,7 @@
 "man": [
 "Is the new one clumsy too? I do hope so.",
 "I baked them a welcome cake. It leans.",
-"Hello, new friend! Mind the... ow. Mind that."
+"I showed them round! I only fell down one staircase!"
 ],
 "woman": [
 "They laughed when I fell over. I like them!",
@@ -2832,8 +2832,8 @@
 "week/Torv and I are friends": {
 "man": [
 "{n} laughs with me. I can tell the difference.",
-"My friend {n}! Whoops, too loud!",
-"Oops, {n}, I've told everyone we're friends!"
+"{n} catches things before I've even dropped them. That's friendship.",
+"{n} always walks on my left now. That's my falling side."
 ],
 "woman": [
 "{n} doesn't flinch when I stand up!",
@@ -2856,7 +2856,7 @@
 "week/Torv is my rival": {
 "man": [
 "Ten tries to {n}'s one? I'll do eleven!",
-"Oops! Don't look yet, {n}! I'm not ready!",
+"Race you downhill, {n}! I'm very fast once I've fallen.",
 "Everyone bets on {n}. I'd like just one bet."
 ],
 "woman": [
@@ -2917,7 +2917,7 @@
 "man": [
 "Can our wedding cake start out squashed, {n}?",
 "They said nobody'd marry me. {n} is going to!",
-"Getting married, {n}! Whoops! Who put that step there?"
+"We're getting married, {n}! I've practised the walk nine times!"
 ],
 "woman": [
 "What if I trip walking up to you, {n}?",
@@ -2976,7 +2976,7 @@
 "week/Torv and I are together again": {
 "man": [
 "Second go, {n}! I'm better at second goes!",
-"{n}'s mine again! Whoops! Where did that bench come from?",
+"{n}'s mine again! I've glued worse things than us!",
 "Are we us again, {n}? I'm wobbling all over!"
 ],
 "woman": [
@@ -2988,8 +2988,8 @@
 "week/Torv is my family | They find out": {
 "man": [
 "{n}'s family! So who gave us these feet?",
-"Oops! I've trodden on {n}'s toes. Family toes!",
-"I've got family here! {n}! Whoops, I'm dizzy!"
+"{n}'s one of mine! That explains the elbows!",
+"Family! You'll want to move your cups up high, {n}."
 ],
 "woman": [
 "{n} is family? Do they fall over too?",
@@ -3023,13 +3023,13 @@
 },
 "week/A long event is over": {
 "man": [
-"It's over? Oops, I was still getting ready!",
+"Is that the end? I'd only just learnt where to stand!",
 "I got to the end! Wobbling, but I did!",
 "It's finally over! Group hug! Ow, whose elbow?"
 ],
 "woman": [
 "All those weeks. Was I any help?",
-"Over at last! I jumped up and hit my head.",
+"Over at last! Let's celebrate with something soft. Cake!",
 "Weeks and weeks! I've still got the bruises."
 ]
 },
@@ -3048,7 +3048,7 @@
 "week/Summer comes": {
 "man": [
 "Let's eat outdoors all summer! Plates bounce on grass.",
-"Oops. I nodded off in the sun. Ow.",
+"Swimming! The one place I can't fall over!",
 "Any summer races here? I'd love to finish one."
 ],
 "woman": [
@@ -3085,7 +3085,7 @@
 "man": [
 "Straw! Pack it all in straw! Quick!",
 "Give me the lightest one. The very lightest.",
-"Wait, let me dry my hands first!"
+"It all got here whole! I wasn't even helping!"
 ],
 "woman": [
 "Free? Quick, show me before I drop one!",
@@ -3138,7 +3138,7 @@
 "woman": [
 "Is it because I stopped helping?",
 "They're doing so well! I'll stay out.",
-"Hooray for them! Ow. Low beam."
+"They did all that near breakable things! Imagine!"
 ]
 },
 "paper/A building does badly": {
@@ -3180,7 +3180,7 @@
 "paper/A whole group works better": {
 "man": [
 "I've finished something! It's still in one piece!",
-"We're brilliant! Ow! Elbow. Still brilliant!",
+"We're brilliant! Even my shoes are on the right feet!",
 "What did we all eat? I'll have it again!"
 ],
 "woman": [
@@ -3233,7 +3233,7 @@
 ],
 "woman": [
 "Some of that's mine. It's on the floor.",
-"But I was being so careful!",
+"I'll use less! I'll start by keeping it in the cup.",
 "Who left the lid off? Was it... oh."
 ]
 },
@@ -3294,7 +3294,7 @@
 "woman": [
 "Is it meant to come apart like that?",
 "I want a go! After everybody else.",
-"How kind! I'm crying. Where's my... ow, table."
+"How kind of them! Everyone wave! Not you, with the tray!"
 ]
 },
 "paper/Somebody learned a lot": {
@@ -3311,7 +3311,7 @@
 },
 "paper/A lesson went faster": {
 "man": [
-"Don't stop now! I'm cheering! Ow, my elbow!",
+"That quick! I learned juggling in a year. One ball.",
 "Is it the teacher? Would they dare take me?",
 "Right, I'm practising tonight too! Warn next door!"
 ],
@@ -3328,7 +3328,7 @@
 "Can you catch? We need somebody who can catch!"
 ],
 "woman": [
-"I'll get the gate! Ow. Got it.",
+"Let them in! I'll stand well back from the gate.",
 "Hello! Careful, that step gets everyone. Just me?",
 "You took me, and I broke the bell!"
 ]
@@ -3565,7 +3565,7 @@
 "man": [
 "I did try. I tried so much.",
 "It's all right, you can laugh. I nearly am.",
-"I'll have a little sit down. Ow. Not there."
+"It's all true. You should've seen it, though!"
 ],
 "woman": [
 "Oops. They printed it.",
@@ -3575,7 +3575,7 @@
 },
 "paper/Good news | Anything else": {
 "man": [
-"Hooray! Ow. Low beam.",
+"Good news! I ran to tell everyone and only hit one door!",
 "Can I ring the bell? I'll hold on this time.",
 "Good news, and I haven't spilled anything on it!"
 ],
@@ -3605,7 +3605,7 @@
 "Do you need a gardener? Mostly upright?"
 ],
 "You look in on them | On their own page": [
-"Oh! You startled me. Were you after some herbs?",
+"Come and see my beans! They've survived me a whole month.",
 "Watch out for my rake! I never do.",
 "I dreamt I didn't squash a single seedling."
 ],
@@ -3614,7 +3614,7 @@
 "Which end of this bulb goes up again?"
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"The garden? Me? Oh, I'll be so gentle!",
+"The garden? Lovely! Nothing in there's far from the ground.",
 "I'll put string round the beds. Then trip on it.",
 "Seeds first! No, wait, digging first!"
 ],
@@ -3644,7 +3644,7 @@
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Me, near the baby plants? I won't let you down!",
 "Oh, good! I know just where the peas should go.",
-"Digging, weeding, everything! Ow. I'm fine!"
+"Digging! Finally, a job where holes are the point!"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Nobody weed till I'm back! Those are seedlings!",
@@ -3664,7 +3664,7 @@
 ],
 "You look in on them | On their own page": [
 "Were you looking for me? I'll race you! Carefully!",
-"I'm fine! That bump's from yesterday.",
+"I cleared the fence today! On the second try. Poor fence.",
 "Got anything heavy that isn't breakable?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -3706,11 +3706,11 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Is there climbing? I'm good at up.",
-"I'm off! No, wait, I've left the bag.",
+"If you hear a splash, that's only me enjoying myself!",
 "If somebody gets stuck, I'll pull. Softly!"
 ],
 "Given a relic | They get it to wear or use": [
-"Oh no. It's delicate, isn't it?",
+"I'll carry it like a bowl of soup. Better than that!",
 "Did I win it? No? You're just giving it to me?"
 ]
 }
@@ -3722,7 +3722,7 @@
 ],
 "You look in on them | On their own page": [
 "Hello! Have you eaten? I made too much again.",
-"Is there flour in my hair again?",
+"I made nine pies, and seven of them are still pies!",
 "I got the salt and sugar muddled. Were you poorly?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -3746,7 +3746,7 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Taste my stew! Oh no, where's the spoon gone?"
+"I cook! Nobody's ever left hungry. A few left sticky."
 ],
 "You look in on them | On their own page": [
 "I burnt my tongue tasting. Everything's porridge now.",
@@ -3768,7 +3768,7 @@
 "I'll cook there! Do they have a fire?"
 ],
 "Given a relic | They get it to wear or use": [
-"Don't let me near it with soup!",
+"It's lovely! I'm taking my apron off first. It's mostly gravy.",
 "Are you sure? I cracked the good bowl yesterday."
 ]
 }
@@ -3780,7 +3780,7 @@
 ],
 "You look in on them | On their own page": [
 "Don't lean on that! The glue's still wet. I think.",
-"Have you seen my hammer? I had it just now.",
+"I made a chair with four legs! All the same length!",
 "Another splinter. That makes nine this week!"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -3804,7 +3804,7 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Can you use a carpenter? Ow. Splinter. I'm still keen!"
+"Can you use a carpenter? Nearly all my chairs stand up!"
 ],
 "You look in on them | On their own page": [
 "I've glued my fingers. Can you talk a while?",
@@ -3843,7 +3843,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "There goes the thread, right under the cupboard!",
-"Ouch! Thimble. I must remember the thimble."
+"I only sewed one sleeve shut today. I'm improving!"
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "I'll count the pins before and after. Promise!",
@@ -3862,7 +3862,7 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"I can weave, patch, darn... ow, pin. And hem!"
+"I can weave, patch and hem! I'm wearing all my mistakes."
 ],
 "You look in on them | On their own page": [
 "Have I got thread in my teeth? I always do.",
@@ -3934,7 +3934,7 @@
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Can I have soft clay? Stone hits back.",
 "I'll mark every hole, so nobody else drops in!",
-"Oh, lovely! Mind your foot, I'm fetching my pick!"
+"Mining! You can drop rocks all day, and nobody minds!"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I'll bring rope. I always end up needing rope.",
@@ -3962,7 +3962,7 @@
 "La, la... ow! Bit my tongue on the high note."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"A show? For everybody? Oh, my knees are wobbling!",
+"A show! Last time I fell off, and they wanted it twice!",
 "I'll practise the spin! Somebody move the candles!",
 "Really? You liked it, even when I fell off?"
 ],
@@ -4000,7 +4000,7 @@
 "Coming! Oh no, my paints are rolling away!"
 ],
 "Given a relic | They get it to wear or use": [
-"Can you hold it until I stop shaking?",
+"I'll paint a picture of it! Then there's a spare.",
 "Is that my paint on it? Oh, phew, it isn't."
 ]
 }
@@ -4066,7 +4066,7 @@
 "Leadership": {
 "man": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Hello! I'm good at giving orders. Follow me! Ow. Gate."
+"I'm good at orders! People love seeing what happens next."
 ],
 "You look in on them | On their own page": [
 "Is everyone getting along? I made a list. It's somewhere.",
@@ -4210,7 +4210,7 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Hello! I know heaps of history! Ow, that step."
+"I know heaps of history! Kings fall over all the time."
 ],
 "You look in on them | On their own page": [
 "Did you hear a thud? That was the dictionary.",
@@ -4310,17 +4310,17 @@
 "I untied myself in ten seconds! Then I tripped on the rope."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"From today? Yes! Ow, my elbow. Yes!",
+"From today? Wonderful! I'll wear my quiet boots. Both of them!",
 "I'll practise my wink. Both eyes keep going.",
 "Oh, thank you! I'll only drop things on purpose."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "On tiptoe, the whole way. I promise!",
-"Coming! Oops, my picks. Coming!",
+"I just picked the lock on my own lunch. I'm ready!",
 "What if I get stuck in a window again?"
 ],
 "Given a relic | They get it to wear or use": [
-"Oops! Caught it. See? Quick hands!",
+"I'll use my safe pocket! It's the one without the hole.",
 "Nobody's ever handed me treasure on purpose before."
 ]
 },
@@ -4356,7 +4356,7 @@
 "Animal Handling": {
 "man": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Oops, was that gate shut? I'll catch whatever got out!"
+"I'm good with animals! They've watched me fall in everything."
 ],
 "You look in on them | On their own page": [
 "Did something with hooves follow me in again?",
@@ -4364,18 +4364,18 @@
 "Ow! Found the horse brush. I sat on it."
 ],
 "Everyday remark | Now and then, in the fort": [
-"Oops, oats everywhere! Well, the hens are pleased.",
+"The hens eat whatever I drop. They adore me!",
 "I fell in the trough. The cows kept drinking."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "The animals? Me? I'll shut every gate twice!",
 "Could I have small buckets? I spill the big ones.",
-"Oops, I cheered too loudly. Did I scare the horses?"
+"Lovely! Animals never laugh when you fall in the trough."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I'll keep up! I've been dragged by faster horses.",
 "Will there be dogs? I trip less beside a dog.",
-"I'm off! Ow. Now I'm off!"
+"I'll get there! I once rode a pig for half a mile."
 ],
 "Given a relic | They get it to wear or use": [
 "You trust me with this? I'm wobbly as a calf.",
@@ -4414,11 +4414,11 @@
 "Doctor": {
 "man": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Oops, my bandages! They roll so far. Can I join?"
+"I'm a doctor! I've practised on my own knees for years."
 ],
 "You look in on them | On their own page": [
 "Are you hurt? No? Oh, good. Ow, my knee.",
-"Oops. I've bandaged my thumb to my spoon.",
+"I bandaged somebody today and didn't tie myself in once!",
 "My patients keep saying I should sit down."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -4428,12 +4428,12 @@
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "My old master banned me from glass. I've improved!",
 "Thank you! I'll keep the medicine on low shelves.",
-"Yes! Oops, who put that stool there? Yes!"
+"Yes! I know every sort of bump there is. Personally!"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I'll patch up whoever needs it. Me too, probably.",
 "Is the road rocky? I'll pack more knee salve.",
-"I'm fine, I'm up! Let's go!"
+"One bag of bandages for everybody. And one bag for me!"
 ],
 "Given a relic | They get it to wear or use": [
 "I'll wrap it in bandages. Lots of them!",
@@ -4806,7 +4806,7 @@
 "Can I join? I practise double, one for each hand!"
 ],
 "You look in on them | On their own page": [
-"Was I counting swings out loud again? Sorry, sorry!",
+"I did my whole drill! Both weapons went the same way!",
 "My hands finally agreed on something yesterday!",
 "Have you a minute? My left hand's learned something!"
 ],
@@ -4815,7 +4815,7 @@
 "I'm writing left-handed this week. Ink everywhere!"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"Yes! Ow. I poked myself. Still coming!",
+"Both weapons sharp, and neither's stuck in a door! I'm ready!",
 "You won't regret it! I'll swing away from friends.",
 "Two weapons, one lunch. Have I forgotten anything?"
 ],
@@ -4912,7 +4912,7 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I'll throw them, not myself! That's the plan.",
-"Yes! Ow, cramp. Yes, I'm coming!",
+"I've been practising my landings. I'm very good at landings!",
 "Do my fists look fierce? I've been practising."
 ],
 "Given a relic | They get it to wear or use": [
@@ -4924,7 +4924,7 @@
 "Melee: Natural weapons": {
 "man": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Sorry, sorry! My weapons are attached. Did I scratch you?"
+"My weapons are attached, so I never lose them. It's perfect!"
 ],
 "You look in on them | On their own page": [
 "Did I catch you? No? Oh, good!",
@@ -4981,11 +4981,11 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "I bit my tongue. With the small teeth, luckily!",
-"A burr, behind my ear! Ow, ow!"
+"The beast fell in a pond, and I'm the one who's wet!"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I'll change outdoors. I've learned about doorways.",
-"Coming! Ow. Still coming!",
+"I've sewn my buttons on double. The beast always bursts them.",
 "Let me roar at them before I trip."
 ],
 "Given a relic | They get it to wear or use": [
@@ -5235,7 +5235,7 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Ow, your gate! I'm a good shot, honestly."
+"I'm a good shot! It's everything else I walk into."
 ],
 "You look in on them | On their own page": [
 "I counted my bullets twice and got two answers.",
@@ -5334,7 +5334,7 @@
 "Is that smoke me? Oh dear. I'm a fire mage!"
 ],
 "You look in on them | On their own page": [
-"Ow, ow, hot! Come in, I'm fine!",
+"I lit the stove without lighting the curtain! Come and see!",
 "Could I have a room with a stone floor?",
 "I sneezed in the middle of a spell. Never again!"
 ],
@@ -5379,7 +5379,7 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Ow! Found my own ice. I'm a frost mage!"
+"I'm a frost mage! That's why I'm always sliding past."
 ],
 "You look in on them | On their own page": [
 "Ow, my tailbone. Ice is so hard!",
@@ -5440,11 +5440,11 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Nobody grab me if I trip! I spark!",
-"Yes! Ow, that was a spark. I meant yes!",
+"I've got a bolt ready, and it's pointing away from me!",
 "I've got a big bolt saved up. Let me try!"
 ],
 "Given a relic | They get it to wear or use": [
-"Ow! It's fine, it's fine! Only a tiny spark.",
+"It's beautiful! I've sparked twice, and it still likes me.",
 "I'll find it a place my lightning can't jump to."
 ]
 }
@@ -5479,7 +5479,7 @@
 ],
 "You look in on them | On their own page": [
 "Wait, don't step there! I dropped a curse.",
-"Sorry! Did my shadow bump you as well?",
+"I taught my shadow to wave. It's better at it than me.",
 "I've only cursed myself once this week!"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5492,7 +5492,7 @@
 "Are there stairs? I can't curse and do stairs."
 ],
 "Given a relic | They get it to wear or use": [
-"Is it cursed? Sorry! I'd love it either way.",
+"Is it cursed? So are my bootlaces. We'll be good friends!",
 "I'll practise my curses far away from this."
 ]
 }
@@ -5523,24 +5523,24 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"I call storms. Sorry, sorry, not now! Only when needed."
+"I call storms! You'll love it. Hold on to your hat!"
 ],
 "You look in on them | On their own page": [
 "Stand on my left. The sparks mostly go right.",
 "Do you ever get hiccups? Mine have lightning.",
-"Sorry! Is your sleeve warm? Just checking."
+"I made a rainbow! I was trying for fog, but still!"
 ],
 "Everyday remark | Now and then, in the fort": [
 "Who moved my sand bucket? I need it. Soon!",
 "I sneezed and lit every candle. That's good, isn't it?"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"Sorry, sorry! I'm coming! I've frozen my bootlaces.",
+"I'll bring the wind! It pushes me nearly the right way.",
 "Let me show you I can aim lightning.",
 "Gentle with the stone this time. Gentle!"
 ],
 "Given a relic | They get it to wear or use": [
-"Does it burn? Sorry! I have to ask.",
+"I'll keep it dry! For me, that's harder than it sounds.",
 "You're trusting me with this? I might rain a bit."
 ]
 }
@@ -5576,7 +5576,7 @@
 "You look in on them | On their own page": [
 "Sit down if blood bothers you. I'll catch you!",
 "This one's not a spell. I walked into a door.",
-"Sorry! Did I drip on you?"
+"I cut the finger I meant to today! First time all week!"
 ],
 "Everyday remark | Now and then, in the fort": [
 "Stubbed my toe. Not one drop I could use!",
@@ -5585,7 +5585,7 @@
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I'll cut where I mean to this time. Promise!",
 "Bleeding doesn't scare me. Stepping stones do.",
-"Me? Sorry, yes! I've got plenty of blood saved up!"
+"Good! I've got a clean bandage and a lovely feeling about it."
 ],
 "Given a relic | They get it to wear or use": [
 "Don't let me bleed on it! Where's a cloth?",
@@ -5623,7 +5623,7 @@
 ],
 "You look in on them | On their own page": [
 "I invented a spell by falling over. Want to see?",
-"Sorry, sorry! Did you turn blue? No? Good.",
+"My spell turned the soup blue. Everybody had seconds!",
 "You saw that? It was meant to wobble!"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5636,7 +5636,7 @@
 "Can I use the very odd one? I've been so good."
 ],
 "Given a relic | They get it to wear or use": [
-"Sorry! I tried one tiny spell. It's still whole!",
+"I haven't tried one spell on it! Aren't you proud of me?",
 "Nobody's let me hold anything old since I learnt magic."
 ]
 }
@@ -5667,11 +5667,11 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Sorry, sorry! The fairies pushed me. Can we stay?"
+"The fairies fly and I fall. Between us, we're quite balanced!"
 ],
 "You look in on them | On their own page": [
 "Is a bent spoon a nice present? Be honest.",
-"Sorry! I promised a fairy your bootlace.",
+"A fairy rode on my shoulder today. I didn't tip once!",
 "The fairies laughed at me all week. I'm flattered!"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5679,12 +5679,12 @@
 "They've tied my laces together again. Sweet, really."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"Wait! I've dropped the fairies' presents. Sorry, coming!",
+"The fairies are riding in my hood. It's the softest landing.",
 "I'll carry their jam myself. Both arms, very slowly.",
 "I've sat on the fairies' cake! Quick, any honey?"
 ],
 "Given a relic | They get it to wear or use": [
-"Fairies, no! This one is mine. Sorry, it is!",
+"The fairies clapped! They usually cover their eyes.",
 "May the fairies help me hold it? They drop less."
 ]
 }
@@ -5718,7 +5718,7 @@
 "Need somebody who prays? I've practised the kneeling and everything!"
 ],
 "You look in on them | On their own page": [
-"Oops, I said amen too early. Hello!",
+"I carried nine candles in, and all nine are still candles!",
 "Come closer, I'll bless you. Not that close!",
 "Shall I pray for you? What hurts? Elbows? Mine's elbows."
 ],
@@ -5732,7 +5732,7 @@
 "Let me finish my prayer... amen! Ow! Coming!"
 ],
 "Given a relic | They get it to wear or use": [
-"Really mine? Oops, I'm crying on it.",
+"I'll polish it on my knees. I'm usually down there anyway.",
 "I'll ask the light to watch over it. And me."
 ]
 }
@@ -5763,10 +5763,10 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Tree spirits come when I call! Oops, that one's early."
+"The deer spirit says I walk like a deer. A very new one."
 ],
 "You look in on them | On their own page": [
-"Oops, don't sit there! That's the hedgehog spirit's spot.",
+"I planted a row of acorns, and it's nearly a row!",
 "Is there a twig down my back? Look, please!",
 "Would you plant a tree with me? You hold it."
 ],
@@ -5775,8 +5775,8 @@
 "The heron spirit's teaching me to walk. Slowly!"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"Lovely! I'll call the rain! No, not yet! Oops.",
-"I've got seeds in every pocket. Oops, holey pocket.",
+"I'll walk like the heron spirit! Slowly, with very high knees!",
+"I've got seeds in every pocket. One pocket's already growing!",
 "I'll apologise to every bush I land in!"
 ],
 "Given a relic | They get it to wear or use": [
@@ -5820,7 +5820,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "At home I danced for the gods. Once.",
-"Oops, I've thanked the thunder god for the rain."
+"I lit every candle for the gods and none of the curtains!"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "You picked me? I'll make our elders proud!",
@@ -5849,7 +5849,7 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Let me trip now, before the dragons are watching.",
-"Right, I'm off! Ow. Right, now I'm off!",
+"I told the dragons I'm coming. I didn't say how gracefully!",
 "I'm ready! The dragon words are on my arm. Smudged..."
 ],
 "Given a relic | They get it to wear or use": [
@@ -5871,12 +5871,12 @@
 "Oops. I said the dragon word for bigger."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"Oops, I'm too excited, I'll spark! Deep breaths.",
+"I'm so excited I'm smoking! Only a little, from one ear.",
 "Yes! Dragons never looked nervous. Do I look nervous?",
 "You picked me? The dragons will be so... ow! Proud!"
 ],
 "Given a relic | They get it to wear or use": [
-"Oops, I hugged it too hard. Is it bent?",
+"I'll lie down beside it like a dragon! Beside, not on.",
 "Did a dragon own this? It feels like it!"
 ]
 }
@@ -5907,11 +5907,11 @@
 },
 "woman": {
 "Greeting | The first time you meet: the reveal, Who stays": [
-"Oops, tangled again! My friend here and I want work."
+"We'd like work, my friend here and I! One of us is steady."
 ],
 "You look in on them | On their own page": [
 "Be honest, does my friend here look embarrassed?",
-"Oops, I've brushed my own sleeve. Hold still, friend!",
+"I've brushed my friend here all over. We're both fluffy now!",
 "Could you scratch my friend here? My elbow's too sore."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5919,7 +5919,7 @@
 "Oops! That was my foot, friend, not your dinner."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"Come on, friend! Oops, other way!",
+"Lead on, friend! I'm good company, once I'm upright!",
 "If I fall behind, my friend here comes back.",
 "Are there steep bits? My friend here worries about me."
 ],
@@ -5936,7 +5936,7 @@
 ],
 "You look in on them | On their own page": [
 "Mind the spirit! Oh, you've walked through it. Me too.",
-"Ow, my knee. Come in, come in!",
+"You can walk straight in! The spirits have moved all the stools.",
 "A spirit's been following me about. I think it's worried."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5968,7 +5968,7 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "You picked me? I'll make the spirits so proud!",
-"Going! I'm going! Ow. Still going!",
+"The spirits are holding my elbows. I've never walked so straight!",
 "If I fall over, the spirits still come. Promise!"
 ],
 "Given a relic | They get it to wear or use": [
@@ -5988,7 +5988,7 @@
 "woman": {
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Can we have some padding? For everybody, I mean.",
-"I'll be ever so fierce! Ow. Who put that there?",
+"Fierce all day? I can do that! The doorframes already fear me.",
 "From today? I'll go and wrap my knuckles! And elbows!"
 ]
 }
@@ -6004,7 +6004,7 @@
 "woman": {
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Could somebody move the buckets first? All of them?",
-"I'll practise standing still. Starting now. Oops. Now!",
+"I can stand still for ages! I fell asleep standing, once.",
 "My brother said I'd never be steady. I'll show him!"
 ]
 }

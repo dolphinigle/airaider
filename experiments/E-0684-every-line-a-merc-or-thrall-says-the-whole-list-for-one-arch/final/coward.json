@@ -44,9 +44,9 @@
 "A neighbour asked what I do here. I said sacks."
 ],
 "woman": [
-"Somebody's noticed us? Who? Were they armed?",
-"I'll stand at the back for this, thanks.",
-"My hands are shaking. I think I'm actually happy."
+"They've noticed us? Tell them I'm the one who stays in.",
+"Let them look. I wave beautifully from behind a wall.",
+"I waved at a neighbour. Bravest thing I've done all year."
 ]
 },
 "prestige/Tier 4 | Their name is said in the nearest village": {
@@ -57,7 +57,7 @@
 ],
 "woman": [
 "If the village asks, I only carry the bags.",
-"Hang that painting tight. It could fall on somebody.",
+"A whole village knows us! Has it got a cosy inn?",
 "I told the village we're fierce. I meant you lot."
 ]
 },
@@ -70,7 +70,7 @@
 "woman": [
 "I used to sneak past villages. Now they wave at me.",
 "So I can't just hide in their haystacks any more?",
-"They'll call us when wolves come, won't they? Oh no."
+"They know my face now. And my back, I expect."
 ]
 },
 "prestige/Tier 6 | People a day away recognise them": {
@@ -82,7 +82,7 @@
 "woman": [
 "I'd have to run for two days now.",
 "I've wanted to run so often. Look, I'm still here.",
-"A whole day's walk, and they'd still know me?"
+"Known a whole day away, and I've barely left the pantry."
 ]
 },
 "prestige/Tier 7 | The whole district knows them": {
@@ -92,7 +92,7 @@
 "Can the district only call us in daylight?"
 ],
 "woman": [
-"The whole district? But bandits live in the district!",
+"The district's heard of me? I only ever stand at the back.",
 "Does a bigger name mean bigger jobs? Be honest.",
 "Let's celebrate with a long rest. Indoors."
 ]
@@ -128,9 +128,9 @@
 "So many people would let me in now. I'm counting."
 ],
 "woman": [
-"Somebody hugged me in the market. I nearly screamed.",
+"Popular! And I did it all from the second row.",
 "If they like us, they'd hide us, wouldn't they?",
-"Walk beside me in the crowds, would you?"
+"Everybody likes us, and nobody's hitting us. Let's stop right here."
 ]
 },
 "prestige/Tier 11 | Admired: others want to be like them": {
@@ -142,7 +142,7 @@
 "woman": [
 "Tell them to wear a helmet. Please, tell them.",
 "A girl asked me about fighting. I taught her ducking.",
-"I still envy the brave ones. You lot, mostly."
+"They want to be like me? Sit down, have second helpings."
 ]
 },
 "prestige/Tier 12 | People of rank deal with them": {
@@ -166,7 +166,7 @@
 "woman": [
 "Every town? Then where would I hide?",
 "I know the quickest way out of all those towns.",
-"Let me sit by the wall tonight. This is a lot."
+"Every town has its brave ones. I've stood behind most of them."
 ]
 },
 "prestige/Tier 14 | Famous all over the kingdom": {
@@ -185,7 +185,7 @@
 "man": [
 "They put me up on their shoulders. It's high up there!",
 "I heard drums and hid. They were for us.",
-"Hold my sleeve when the crowds come. Don't let go."
+"They cheered the man at the back, too. That's me!"
 ],
 "woman": [
 "They cheer, and I'm still looking for the way out.",
@@ -2149,12 +2149,12 @@
 "man": [
 "Does anybody want this back? Anybody with a sword?",
 "You go near it first. I'll watch from here.",
-"We're keeping that? Inside? With us?"
+"We found something, and it wasn't an ambush. Lovely."
 ],
 "woman": [
 "Has anyone checked it for knives?",
-"Is there a lock on wherever that's going?",
-"Fine, bring it in. Slowly. Slowly!"
+"Treasure with nobody attached to it. My favourite sort.",
+"You carry it in. I'll hold the door and admire it."
 ]
 },
 "home/What I packed was worth it": {
@@ -2248,7 +2248,7 @@
 "Good. I can run further now."
 ],
 "woman": [
-"Oh no. You all saw that, didn't you?",
+"Stronger! I can shut a much heavier door now.",
 "My sister used to fight geese. I could manage one now.",
 "I didn't squeak once today!"
 ]
@@ -2303,25 +2303,25 @@
 },
 "week/A week of lessons": {
 "man": [
-"My teacher moves very suddenly. I don't like it.",
+"A week of lessons! Nobody can send you out mid-lesson.",
 "I asked what could go wrong. We ran late.",
 "Wait. If I get good, do I get sent out more?"
 ],
 "woman": [
 "I asked for the gentle way. There is one!",
 "My teacher says breathe. I'd forgotten to.",
-"Can we go slower tomorrow? Much slower?"
+"I took the seat by the door. Old habits keep you alive."
 ]
 },
 "week/I taught somebody": {
 "man": [
 "Me, a teacher! Teachers don't get stabbed, do they?",
 "I said be careful forty times. I counted.",
-"I was scared they'd ask how brave I am."
+"First lesson, always know two ways out of a room."
 ],
 "woman": [
 "I kept a table between us. Just in case.",
-"Do they hold grudges, do you think?",
+"They asked what I'm best at. I said breakfast.",
 "I tried my mother's strict voice. I nearly ran off."
 ]
 },
@@ -2352,12 +2352,12 @@
 "week/A week in bed": {
 "man": [
 "Could I have one more week? To be safe?",
-"Is it supposed to itch? Is that bad?",
-"I jumped whenever somebody came in with a tray."
+"A week in bed, with soup. I was made for it.",
+"Everybody's so kind when you're lying down. I should've started sooner."
 ],
 "woman": [
 "Are my legs still quick? Let me try them.",
-"I heard every footstep in this fort. Every one.",
+"Nobody ever got sent to war from under a quilt.",
 "I held somebody's hand. I don't know whose."
 ]
 },
@@ -2405,7 +2405,7 @@
 ],
 "woman": [
 "I sang on the stairs. Anybody could've heard me!",
-"Nothing's wrong. I've checked. Nothing at all!",
+"I had two suppers and no bad dreams. That's a good week.",
 "I'm walking down the middle of the hall today."
 ]
 },
@@ -2464,7 +2464,7 @@
 "I can't run holding my trousers up!"
 ],
 "woman": [
-"There's a draught on my neck. I keep turning round.",
+"There's a hole in the back. That's the side people see most!",
 "These shoes slap. Everybody hears me coming!",
 "I only asked for sleeves. Are sleeves so much trouble?"
 ]
@@ -2485,11 +2485,11 @@
 "man": [
 "Dull is safe. But this is very dull.",
 "I counted the stones by the gate. Twice.",
-"Could we get some music? Quiet nights make me jumpy."
+"I've napped twice today. Even I've run out of naps."
 ],
 "woman": [
 "Somebody say something funny. No ghost stories!",
-"I've had time to imagine everything. Everything!",
+"Cards? Songs? I'll join anything with no knives in it.",
 "I'd even dance. With somebody who won't crush my toes."
 ]
 },
@@ -2497,22 +2497,22 @@
 "man": [
 "That bed creaks. Any burglar could find me!",
 "I can't even fit under that bed. I tried.",
-"My feet stick out. Anything could grab them!"
+"I'm a man who loves his bed. That isn't a bed."
 ],
 "woman": [
 "Something ran over my foot. What was it?",
-"The wind gets in. So what else gets in?",
-"One leg's loose. I lay very, very still."
+"I'd spend half my life in bed. It should be a good one.",
+"I'd fight for a better mattress. Well, I'd ask firmly."
 ]
 },
 "week/Something new to eat | The first time": {
 "man": [
 "You try it. I'll watch you for a bit.",
-"Does it have bones? People choke on bones.",
-"I ate it! Did you see? I ate it!"
+"Second helping, please. I burn a lot, running away.",
+"Now that's worth staying alive for. Any more?"
 ],
 "woman": [
-"Is it looking at me? It's looking at me.",
+"I'd almost fight somebody for the last bit. Almost.",
 "Who else has had it? Are they well?",
 "Oh! That's good. Don't take it away."
 ]
@@ -2521,22 +2521,22 @@
 "man": [
 "What's in it? No, what's really in it?",
 "Oh, that's nice. And I'm still standing!",
-"You all gulp it if you like. I'm going slowly."
+"It's good for the nerves, and I've got plenty of those."
 ],
 "woman": [
-"Is it strong? How strong, exactly?",
+"Lovely. That's the first thing today I haven't run from.",
 "It smells friendly. Is that a trick?",
-"My tongue's tingling. Should it tingle?"
+"One more cup of that and I could face a goose."
 ]
 },
 "week/Something new to wash with": {
 "man": [
-"Is it safe near the eyes? I need my eyes.",
+"I'll be the cleanest man in the back row.",
 "My brothers would laugh. My brothers smell awful.",
 "I'm having a long wash. Somebody guard the door."
 ],
 "woman": [
-"Does it sting? Tell me before, not after.",
+"Warm water and a shut door. Who needs glory?",
 "Dogs track by smell, you know. This could save me.",
 "Ooh, that's nice. I sweat buckets before a job."
 ]
@@ -2561,7 +2561,7 @@
 ],
 "woman": [
 "Finally! Something for my side of the fight.",
-"How much have we got? Is that enough for me?",
+"Good. Put it on a low shelf, near my bed.",
 "Lovely. I still don't want to need it."
 ]
 },
@@ -2579,7 +2579,7 @@
 },
 "week/A better room": {
 "man": [
-"Come and see! Knock, though. Always knock.",
+"My father slept on bare ground before battles. Look what I've got!",
 "They say I'll never come out now. Correct.",
 "Could it go against the door, do you think?"
 ],
@@ -2597,7 +2597,7 @@
 ],
 "woman": [
 "Can I do that instead of fighting?",
-"My hands stopped shaking. Look! Well, nearly.",
+"Heroes never get weeks like that. They're busy being dead.",
 "If I die tomorrow, I'll be furious. I want more."
 ]
 },
@@ -2609,7 +2609,7 @@
 ],
 "woman": [
 "I noticed days ago. I notice exits and empty shelves.",
-"Is the shop far? Are there bandits?",
+"I'd go shopping, but somebody should stay and mind the fire.",
 "Somebody large should fetch more. I'll wave."
 ]
 },
@@ -2617,7 +2617,7 @@
 "man": [
 "Please, somebody go before it's dark and urgent.",
 "I'd offer to go. Won't anybody stop me?",
-"That won't last. Look at it!"
+"It's getting low. That's how people end up going outdoors."
 ],
 "woman": [
 "I counted it twice. I didn't like it twice.",
@@ -2627,19 +2627,19 @@
 },
 "week/A new building": {
 "man": [
-"Is there a cellar? Say there's a cellar.",
-"It's lovely. Would it burn? I always wonder.",
+"Thick walls, two back doors. Whoever built this understands me.",
+"Lovely. One more place where nobody will think to look.",
 "So we're staying, then? Good. I like staying."
 ],
 "woman": [
 "How many doors has it got? Only asking.",
 "Oh good, another thing to stand behind.",
-"Are we sure the roof stays up?"
+"Look at that door. You could be a coward in peace behind that."
 ]
 },
 "week/A building got better": {
 "man": [
-"Can they see it from the road? I bet they can.",
+"Every improvement's a reason to stay in. That's how I see it.",
 "They wanted me up on the roof. I went pale.",
 "Shut the door. Hear that? Lovely and solid."
 ],
@@ -2653,7 +2653,7 @@
 "man": [
 "Turns out I'm good when nobody's shouting.",
 "Can this be my job now? Please?",
-"Don't lean on it!"
+"I made that! Sitting down, too. That's how it should be."
 ],
 "woman": [
 "See? I'm far too useful to send into battle.",
@@ -2687,7 +2687,7 @@
 },
 "week/We took a captive": {
 "man": [
-"They looked at me. Why me?",
+"If they'd run sooner, they'd be home. I always say it.",
 "Feed them well. I'd remember who fed me.",
 "I'm not taking their supper in without a long spoon."
 ],
@@ -2699,19 +2699,19 @@
 },
 "week/We found a relic": {
 "man": [
-"Is it humming? Something's humming.",
+"Somebody hid that very well. I do admire good hiding.",
 "Could we keep it in a box? With a lid?",
 "In my gran's stories, somebody always picks it up."
 ],
 "woman": [
-"Don't touch it! Has somebody touched it?",
+"It's beautiful. I'll admire it from the second row.",
 "What happened to the last owner? Does anybody know?",
 "It's very old and still in one piece. Good trick."
 ]
 },
 "week/A rare recruit": {
 "man": [
-"I said hello and my voice went all squeaky.",
+"I told them I'm the coward here. Best to be clear.",
 "They can have my bed, if it helps.",
 "I wanted to be like that once. For a week."
 ],
@@ -2741,7 +2741,7 @@
 ],
 "woman": [
 "Every thief for miles will want that. Hide it!",
-"Oh my. I've stopped shaking. Is that it doing that?",
+"I'd stand guard over that. Sitting down. Indoors.",
 "Sell it, and we never need to fight again!"
 ]
 },
@@ -2752,7 +2752,7 @@
 "One more week, then. We'll see."
 ],
 "woman": [
-"Do weeks get worse? You can be honest.",
+"One week, and I've already found three good places to nap.",
 "I packed to leave twice. Then supper smelled good.",
 "I've picked who I'm hiding behind. They don't know yet."
 ]
@@ -2837,8 +2837,8 @@
 ],
 "woman": [
 "You don't mind that I scream, {n}? Really?",
-"{n} asked what scares me. We were there all evening.",
-"Tell me if you hear a noise, {n}. I'll tell you."
+"{n} is brave and I'm sensible. Together we make one good soldier.",
+"I saved {n} the seat by the wall. My best seat!"
 ]
 },
 "week/Torv is my best friend": {
@@ -2920,7 +2920,7 @@
 "My father said nobody marries a runaway. Well, {n} will!"
 ],
 "woman": [
-"Somebody strong walk me to {n}. My legs will go.",
+"I'm not running from this one, {n}. Write that down.",
 "What if it rains, {n}? What if there are bandits?",
 "You can still back out, {n}. Don't, though."
 ]
@@ -3013,11 +3013,11 @@
 "man": [
 "Did anyone get hurt? Start with that.",
 "I heard the noise and was under the table already.",
-"What a week. Is there another one coming?"
+"Big news? I'll hear it sitting down, by the wall."
 ],
 "woman": [
 "I screamed. Did everyone hear? Good, that's what it's for.",
-"Is it good news? Then why's my heart going?",
+"Somebody will make a song of that. Leave me out of it.",
 "Not a scratch on me. That's my news."
 ]
 },
@@ -3025,7 +3025,7 @@
 "man": [
 "Over? Really over? Who checked?",
 "Let's do nothing next. Nice, safe nothing.",
-"So what's coming next? Will it hurt?"
+"It's over, we're alive, and there's supper. Perfect ending."
 ],
 "woman": [
 "Nobody move. Let's enjoy it being over.",
@@ -3035,14 +3035,14 @@
 },
 "week/Spring comes": {
 "man": [
-"Birds! I thought that was an arrow.",
+"Spring! You can nap outdoors again, with your back to a wall.",
 "The bushes have leaves again. Finally, some cover!",
 "Do bees go for the biggest person first?"
 ],
 "woman": [
 "Lambs! I like lambs. It's the rams that charge.",
 "My sister climbed for the blossom. I held the ladder.",
-"Are the bulls out in the fields yet?"
+"Lambs need feeding. Now there's a job I'd volunteer for."
 ]
 },
 "week/Summer comes": {
@@ -3052,7 +3052,7 @@
 "I've found some shade nobody would ever attack."
 ],
 "woman": [
-"Wasp! Where did it go? Where did it go?",
+"Sit here with me. It's lovely, and well away from everything.",
 "I'll paddle. Up to the ankles, that's plenty.",
 "If it thunders tonight, who's sharing with me?"
 ]
@@ -3064,31 +3064,31 @@
 "As a boy, I hid in the haystacks all autumn."
 ],
 "woman": [
-"Who's seen the size of the spiders? I have. Help.",
+"Soup, a blanket and a good fat door. That's autumn.",
 "When it's foggy, keep talking so I can find you.",
 "I love conkers. Not on the head, though."
 ]
 },
 "week/Winter comes": {
 "man": [
-"Is that ice? I'll go round.",
+"Nobody marches through deep snow. I do love winter.",
 "I've claimed the spot between the fire and somebody big.",
 "Wolves get hungry in winter. I'm mostly bone, luckily."
 ],
 "woman": [
-"Icicles! Don't stand under there!",
+"Long nights, thick blankets, no wars till spring. Bliss!",
 "You go skating. I'll stand by with bandages.",
 "The roof creaked. How much snow can it hold?"
 ]
 },
 "paper/Goods came in": {
 "man": [
-"Did we check underneath? Things hide underneath.",
+"A full store room's a fine thing. You could hide in it.",
 "Nice. Can I be the one who counts it?",
 "Finally, a delivery I didn't have to run from."
 ],
 "woman": [
-"Is somebody coming back for it? Somebody angry?",
+"With all that, we could stay indoors for ages. That's the dream.",
 "More of this, please. Less of the sword business.",
 "My aunt called me useless. Look, I'm guarding a pile!"
 ]
@@ -3349,7 +3349,7 @@
 "man": [
 "Has anybody checked it for curses? Anybody expendable?",
 "I'll guard it. Nobody attacks the shelf, do they?",
-"Is it sharp?"
+"Old things know how to last. I'd like some advice."
 ],
 "woman": [
 "My aunt kept relics. The shelf fell on her.",
@@ -3606,8 +3606,8 @@
 ],
 "You look in on them | On their own page": [
 "Could we plant thorns along the wall? Thick ones?",
-"Nettles are as much pain as I can take.",
-"Is it trouble? I'll be in the seed shed."
+"I came for the soil. Nobody ever drew a sword on a turnip.",
+"Sit down, have a carrot. It's safe in here."
 ],
 "Everyday remark | Now and then, in the fort": [
 "I grow yarrow. It stops bleeding. I grow lots.",
@@ -3624,7 +3624,7 @@
 "All right, I'll go. If it's bad, check the hedges."
 ],
 "Given a relic | They get it to wear or use": [
-"Does anyone want this back? Anyone with a sword?",
+"That's far too good for a man who hides in hedges.",
 "I'll hide it under the cabbage leaves. Nobody robs cabbages."
 ]
 },
@@ -3633,7 +3633,7 @@
 "I grow food. People protect whoever feeds them, don't they?"
 ],
 "You look in on them | On their own page": [
-"Please say you only want some parsley.",
+"Come in, come in. Best place in the fort for doing nothing dangerous.",
 "Do bulls ever get into our fields? I'm only asking.",
 "You're not here about a fight, are you? Ask me about turnips!"
 ],
@@ -3652,8 +3652,8 @@
 "My knees have gone. Give me a moment, I'm coming."
 ],
 "Given a relic | They get it to wear or use": [
-"It's lovely. Will it bring robbers to my garden?",
-"Thank you! I don't have to fight for it, do I?"
+"It's lovely. I'll wear it to weed the carrots.",
+"A present, for growing peas? I picked the right trade."
 ]
 }
 },
@@ -3664,7 +3664,7 @@
 ],
 "You look in on them | On their own page": [
 "People hear I'm strong and shove me to the front.",
-"Has something happened? I can be running in a second.",
+"I can outrun everybody here. That's all I train for.",
 "I've practised climbing your wall. From the inside."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -3683,7 +3683,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "If there's a fire, I'm grabbing this and going.",
-"Nobody's going to fight me for this, are they?"
+"For me? I'll carry it very fast, if it comes to that."
 ]
 },
 "woman": {
@@ -3691,7 +3691,7 @@
 "Need somebody who can climb? Not during a battle, though."
 ],
 "You look in on them | On their own page": [
-"Everyone says I should be a fighter. Please don't you start.",
+"They ask why I train so hard. To leave, I say.",
 "Run with me tomorrow? I don't like the woods alone.",
 "If it's carrying, yes. If it's fighting, I've got a cramp."
 ],
@@ -3711,7 +3711,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Can I still climb a wall with it?",
-"What do I owe you? Not fighting, I hope?"
+"I came first at something? Was it leaving?"
 ]
 }
 },
@@ -3721,7 +3721,7 @@
 "I make good stew. Cooks stay indoors, don't they?"
 ],
 "You look in on them | On their own page": [
-"You're not here about a job outside, are you?",
+"Taste this. A good stew never got anybody killed.",
 "My uncle wanted a soldier. He got soup.",
 "Oh, it's you! I nearly threw a turnip."
 ],
@@ -3740,7 +3740,7 @@
 "Me? I'm soft! I'm mostly pastry!"
 ],
 "Given a relic | They get it to wear or use": [
-"Did the last owner die peacefully? Say yes.",
+"Thank you! I'll keep it beside my second best ladle.",
 "I'll hide it under the flour. Robbers hate flour."
 ]
 },
@@ -3749,7 +3749,7 @@
 "I bake bread. Could I do it behind those walls?"
 ],
 "You look in on them | On their own page": [
-"You're not limping. Good. I always check.",
+"Sit by the stove. It's warm, and the back door's right there.",
 "My mother lifted hot pots barehanded. I use four cloths.",
 "Do you like soft crusts? Soft is safer."
 ],
@@ -3768,7 +3768,7 @@
 "Oh no. Oh, all right. I'll get my ladle."
 ],
 "Given a relic | They get it to wear or use": [
-"It's not cursed, is it? I handle food!",
+"It's gorgeous. I'd feed you for a year for that.",
 "It's beautiful. It's staying well away from my stove."
 ]
 }
@@ -3780,7 +3780,7 @@
 ],
 "You look in on them | On their own page": [
 "I could build a bed you can hide inside.",
-"I had a splinter. A deep one! I nearly fainted.",
+"I've made a very thick stool. It'd stop most things.",
 "Let me fit a peephole. I'd sleep better."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -3798,8 +3798,8 @@
 "If anyone's trapped, I'll have to saw them out. Oh no."
 ],
 "Given a relic | They get it to wear or use": [
-"Who had this before me? Did they die?",
-"It isn't cursed, is it? Did somebody check?"
+"Lovely work. Whoever made that kept all their fingers.",
+"Too grand for me. It's getting its own cupboard, with a bolt."
 ]
 },
 "woman": {
@@ -3807,7 +3807,7 @@
 "I make carts. Good ones, for getting away quickly."
 ],
 "You look in on them | On their own page": [
-"Two knocks next time, please! Then I'll know it's you.",
+"Two knocks means a friend. Three means I'm out of the window.",
 "Is the gate holding? I could look at the hinges.",
 "If this is about fighting, I've got a chair to finish."
 ],
@@ -3826,7 +3826,7 @@
 "Rope's packed. I want to know we can climb out."
 ],
 "Given a relic | They get it to wear or use": [
-"Does it do anything? Suddenly, I mean? Does it snap?",
+"I carve spoons, and you give me that? I love it here.",
 "I'd never dare mend this. What if it broke?"
 ]
 }
@@ -3837,7 +3837,7 @@
 "A needle's the sharpest thing I'll hold. Is that all right?"
 ],
 "You look in on them | On their own page": [
-"How much wadding stops a knife? Roughly?",
+"Feel this lining. Four layers. You could nap in a battle.",
 "I've knotted some sheets together. For the window. Just in case.",
 "Let me sew everybody thicker coats. I'd worry less."
 ],
@@ -3857,7 +3857,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I'll throw a ragged blanket over it. Thieves hate rags.",
-"If a robber wants it, I'm handing it over. Fair?"
+"I'll sew a secret pocket for it. I'm full of secret pockets."
 ]
 },
 "woman": {
@@ -3865,7 +3865,7 @@
 "Let me in quickly, please! I'll mend everything you own."
 ],
 "You look in on them | On their own page": [
-"Say it's only a button. Please say it's a button.",
+"Sit down, I'll fix that hem. Safest hour of your day.",
 "Don't creep up on me! I might have had scissors.",
 "Nobody's been stabbed, have they? I always get the shirt after."
 ],
@@ -3885,7 +3885,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Does owning this mean I have to be brave?",
-"I only ever get given mending. Is there a catch?"
+"And all I did was darn socks. Indoors, too. Thank you!"
 ]
 }
 },
@@ -3895,7 +3895,7 @@
 "I'm a miner. Would I work alone, or with somebody strong?"
 ],
 "You look in on them | On their own page": [
-"Has the mine caved in? No? Oh, thank goodness.",
+"Quietest place there is, down a mine. No heroes at all.",
 "Do you trust that roof? I don't.",
 "They bet I'd quit by now. I'm still digging!"
 ],
@@ -3914,7 +3914,7 @@
 "I'm going, I'm going. Keep my lamp lit."
 ],
 "Given a relic | They get it to wear or use": [
-"I've never dug up anything this good. Will thieves come?",
+"I've dug for years and never found one that nice. Thank you!",
 "This has lasted ages. I hope I'm that lucky."
 ]
 },
@@ -3942,7 +3942,7 @@
 "Oh no. All right. If anyone's trapped, I'll dig."
 ],
 "Given a relic | They get it to wear or use": [
-"Did this come out of a tomb? Is anybody angry?",
+"It's beautiful. I'll keep it down my deepest, dullest hole.",
 "I'll bury it where no robber would look."
 ]
 }
@@ -3953,7 +3953,7 @@
 "I'll sing every night if somebody else guards the gate."
 ],
 "You look in on them | On their own page": [
-"It's only you! I nearly hid behind my easel.",
+"I'm painting a door. My finest work. It's shut.",
 "My new song's hero runs away. Do you like it?",
 "Mind my hands! I play with those."
 ],
@@ -3973,7 +3973,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Something this old must have a song. Does everybody die?",
-"Nobody gives singers things like this. What's the catch?"
+"I'll write it a song. A quiet one, with no battles."
 ]
 },
 "woman": {
@@ -3982,7 +3982,7 @@
 ],
 "You look in on them | On their own page": [
 "I only paint battles from very far away.",
-"If they boo, you'll stand in front of me, won't you?",
+"I've written a ballad about a nap. It's got twelve verses.",
 "I'd love to paint you. With no swords in it."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -4000,7 +4000,7 @@
 "I've sung with my knees shaking. I can go like this."
 ],
 "Given a relic | They get it to wear or use": [
-"It's lovely. Will anybody hit me to get it?",
+"I'm keeping it. An artist needs beauty, and a wall behind it.",
 "I'll only bring it out for quiet crowds."
 ]
 }
@@ -4011,7 +4011,7 @@
 "I settle quarrels by talking. Quickly, before anyone stands up."
 ],
 "You look in on them | On their own page": [
-"Are you cross? I can come down on the price.",
+"Come in! Whatever it is, I'll meet you more than halfway.",
 "Could you stand behind me at the next bargain?",
 "Whatever it is, let's settle it calmly."
 ],
@@ -4030,7 +4030,7 @@
 "I've talked my way out of worse. I think. Oh dear."
 ],
 "Given a relic | They get it to wear or use": [
-"If robbers ask for it, I'm handing it over. Sorry.",
+"For me? I didn't even haggle. I must be slipping.",
 "I'll tell everyone it's worthless. I'm good at that."
 ]
 },
@@ -4039,7 +4039,7 @@
 "I can talk almost anyone out of hitting me."
 ],
 "You look in on them | On their own page": [
-"Is a buyer angry? Did they bring friends?",
+"I've never lost a fight. I always settle first.",
 "Whatever they say I promised, I only said maybe.",
 "I'll swap you anything for a bed near the gate."
 ],
@@ -4058,7 +4058,7 @@
 "If anybody pulls a knife, I'm offering them my purse."
 ],
 "Given a relic | They get it to wear or use": [
-"Will somebody come and want it back? Somebody large?",
+"I accept! See how quickly things go when nobody argues?",
 "Is this so I'll do something dangerous? Tell me now."
 ]
 }
@@ -4069,7 +4069,7 @@
 "I lead people. Is there somebody big who'd listen to me?"
 ],
 "You look in on them | On their own page": [
-"Are they asking for me? Do they sound angry?",
+"Sit down. I lead best from a chair, near the fire.",
 "I've planned how we'd all get out in a fire.",
 "I gave a brave speech once. Never again. They believed me."
 ],
@@ -4088,7 +4088,7 @@
 "If I go quiet out there, I'm counting to ten."
 ],
 "Given a relic | They get it to wear or use": [
-"They'll all expect me to be brave now. Oh no.",
+"A gift for leading from behind? Somebody finally noticed!",
 "Let the whole company share it. Then nobody robs just me."
 ]
 },
@@ -4097,7 +4097,7 @@
 "I'm good at leading people. Mostly away from trouble."
 ],
 "You look in on them | On their own page": [
-"They all think I'm brave. You won't tell them, will you?",
+"When I lead, we leave early. That's my whole secret.",
 "Do you get scared, giving orders? I do. Every time.",
 "I hate sending anybody where I'd be scared to go."
 ],
@@ -4116,7 +4116,7 @@
 "Who's planning the way out? Me? Good. Let it be me."
 ],
 "Given a relic | They get it to wear or use": [
-"Will it make them aim at me? Be honest.",
+"I'm honoured. I'll point at it bravely, from the back.",
 "I'll show everybody. Then I'm locking it up. Twice."
 ]
 }
@@ -4127,7 +4127,7 @@
 "I scare them off, so I never have to fight."
 ],
 "You look in on them | On their own page": [
-"Did I scare you? Sorry. You scared me.",
+"Come in. The scowl's off duty. I'm having a biscuit.",
 "Quick, look frightened of me. Somebody might be watching.",
 "Lads always want to fight the scary one. That's me!"
 ],
@@ -4155,7 +4155,7 @@
 "I've got a terrifying stare. Can I use it from inside?"
 ],
 "You look in on them | On their own page": [
-"Oh, it's you. I'd got my scary face ready.",
+"Sit down. I only scowl so I needn't do anything else.",
 "They used to ask me to smile. They've stopped.",
 "Does my voice wobble when I growl? Be kind."
 ],
@@ -4175,7 +4175,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Will this make them run? Before I have to?",
-"Ooh, it's a bit creepy. Can it go in front?"
+"Ooh, it's a bit creepy. It can do half my work."
 ]
 }
 },
@@ -4186,7 +4186,7 @@
 ],
 "You look in on them | On their own page": [
 "I looked up how sieges end. I shouldn't have.",
-"Do you need me? For something indoors, I hope?",
+"I've got tea, a lamp and nine books. Don't rescue me.",
 "Ask me anything! Just don't ask me to fight."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -4204,8 +4204,8 @@
 "Fine, I'll go. Let me copy the map first. Twice."
 ],
 "Given a relic | They get it to wear or use": [
-"Is there a curse written on it? Let me check.",
-"Nobody's coming to steal this back, are they?"
+"It's older than any hero in my books. That's the way to live.",
+"I'll read all about it. In here, with my feet up."
 ]
 },
 "woman": {
@@ -4213,7 +4213,7 @@
 "I know history. Mostly who got killed, and where."
 ],
 "You look in on them | On their own page": [
-"Is this about a battle? Ask me about poetry instead!",
+"I'm reading about a long peace. No plot at all. Wonderful.",
 "I've found three kings who ran away. They lived for ages!",
 "They call me clever. Then there's shouting, and it's coward."
 ],
@@ -4232,7 +4232,7 @@
 "I'm going. Oh, my knees. I'm going."
 ],
 "Given a relic | They get it to wear or use": [
-"Who owned it before me? Did they die in bed?",
+"I'll write down where it came from. You did the dangerous part.",
 "It's outlived everybody who had it. I want its secret."
 ]
 }
@@ -4243,7 +4243,7 @@
 "I make swords. Other people can swing them, okay?"
 ],
 "You look in on them | On their own page": [
-"I could oil the gate hinges. For a quiet exit.",
+"I've made the gate bolts thicker. That was purely for me.",
 "People expect a smith to be brave. Why?",
 "Would you wear a thicker breastplate? I'd sleep better."
 ],
@@ -4259,7 +4259,7 @@
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I know how sharp swords are! I make them!",
 "Wait! I need another plate in my shirt.",
-"What if somebody out there has a better smith?"
+"I'm wearing half my own stock. The front half, mostly."
 ],
 "Given a relic | They get it to wear or use": [
 "How thick is it? Would it stop an axe?",
@@ -4271,7 +4271,7 @@
 "I make chain mail. Tiny rings, nothing gets through. Want some?"
 ],
 "You look in on them | On their own page": [
-"You're not measuring me for a sword, are you?",
+"Warm forge, thick walls, one door. I could live in here.",
 "People see my hammer and want me in front. No!",
 "I dreamt about arrows. I'm making the visors narrower."
 ],
@@ -4302,7 +4302,7 @@
 ],
 "You look in on them | On their own page": [
 "I wasn't leaving! I was only checking the window.",
-"Whatever's missing, I didn't... Oh, you're just visiting?",
+"I've stolen nothing all week. Well, a nap.",
 "Don't creep up on me! That's my trick."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -4320,7 +4320,7 @@
 "I'll go, but I'm choosing the way out myself."
 ],
 "Given a relic | They get it to wear or use": [
-"What do you want for it? Not my legs?",
+"For me? And I didn't have to climb out with it!",
 "For me? Nobody's coming to get it back, are they?"
 ]
 },
@@ -4330,7 +4330,7 @@
 ],
 "You look in on them | On their own page": [
 "Check your pockets. No, I'm joking! Don't hit me!",
-"Are you cross? That was a cross sort of walk.",
+"Come in. By the door, like a normal person. How brave.",
 "Oh, it's you. I had three excuses ready."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -4349,7 +4349,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "You're giving it to me? I usually have to run.",
-"Is it worth much? Enough to buy off a robber?"
+"I'd have picked a lock for that. You just hand it over!"
 ]
 }
 },
@@ -4359,7 +4359,7 @@
 "Do you keep animals? I could stay home with them."
 ],
 "You look in on them | On their own page": [
-"Horses bolt when they're scared. Nobody calls them names.",
+"The horses and I agree. Bolt first, ask later.",
 "If you ever buy a horse, buy a fast one.",
 "You walk too quietly! I'll put a cowbell on you."
 ],
@@ -4379,7 +4379,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I'll hide it under the hay. Nobody robs a stable.",
-"It won't spook the horses, will it? It's spooking me."
+"The horses will be jealous. I'll tell them it's yours."
 ]
 },
 "woman": {
@@ -4387,7 +4387,7 @@
 "I can calm an angry bull. From behind a fence."
 ],
 "You look in on them | On their own page": [
-"Is something chasing you? No? Then hello!",
+"Sit on the fence with me. I'm on the fence about most things.",
 "The dogs would've barked if it was trouble. Wouldn't they?",
 "I like cows. No cow ever asked me to be brave."
 ],
@@ -4407,7 +4407,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Do I pick it up like a hedgehog? Just to be safe?",
-"Did something with teeth own this? Will it want it back?"
+"Thank you! The herd will want a look. They don't impress easily."
 ]
 }
 },
@@ -4417,7 +4417,7 @@
 "Could I treat people here? Well away from the fighting?"
 ],
 "You look in on them | On their own page": [
-"Are you bleeding? No? Oh, thank goodness.",
+"No blood on you! That's how I like a visitor.",
 "I know where all the big veins are. It's horrible.",
 "Promise me you'll wear a helmet. I've seen heads."
 ],
@@ -4437,7 +4437,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Has anyone bled on it? I'm washing it first.",
-"Has it got sharp bits? I've stitched enough fingers."
+"For doctoring? I'll keep it well away from the bandages. And blood."
 ]
 },
 "woman": {
@@ -4445,7 +4445,7 @@
 "Need a doctor? I'm careful. I know how much everything hurts."
 ],
 "You look in on them | On their own page": [
-"Is everybody in one piece? Count them again for me.",
+"Come in. Clean sheets, warm soup, no swords. I love my work.",
 "People want their doctor calm. I practise in the mirror.",
 "Have you been fighting? Couldn't you just shout at them?"
 ],
@@ -4464,7 +4464,7 @@
 "I'm bringing all the bandages. Yes, all of them."
 ],
 "Given a relic | They get it to wear or use": [
-"For me? I thought you'd brought me somebody's leg!",
+"A gift, and nobody had to lose a leg. Lovely!",
 "Is it heavy? I've set too many broken toes."
 ]
 }
@@ -4477,7 +4477,7 @@
 "You look in on them | On their own page": [
 "Is this about a job? I'm terribly busy brewing.",
 "I've got a salve for sword cuts. Please don't need it.",
-"Stay a minute. I'm braver about acid with you here."
+"Sit down. I'm brewing something for sleep. I test it myself."
 ],
 "Everyday remark | Now and then, in the fort": [
 "They dared me to sniff it. I said no, thanks.",
@@ -4494,7 +4494,7 @@
 "I'm packing something for fainting. I'll need it."
 ],
 "Given a relic | They get it to wear or use": [
-"Is it breakable? I drop things when I hear shouting.",
+"I'll put it on the high shelf, where nothing ever explodes.",
 "Thank you! I'll mix something horrible to put thieves off."
 ]
 },
@@ -4503,7 +4503,7 @@
 "I make smoke for running away. Need any?"
 ],
 "You look in on them | On their own page": [
-"Who's hurt? Do they need a potion? Is it bad?",
+"I've mixed a perfume. It smells of staying at home.",
 "Could I have a thicker door for my flasks?",
 "Oh, it's you. I thought something had exploded."
 ],
@@ -4523,7 +4523,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I'll keep this well away from my acids. Thank you!",
-"Is anyone going to come and fight me for it?"
+"That's worth more than my whole shelf. I'll dust it daily."
 ]
 }
 },
@@ -4533,7 +4533,7 @@
 "I trap rabbits. Rabbits don't hit back. Need some?"
 ],
 "You look in on them | On their own page": [
-"Has anyone seen a wolf? Be honest with me.",
+"I've found a dry ditch with a lovely view. Tell nobody.",
 "If you got lost out there, I'd come. I'd hate it.",
 "Please say you don't need a boar."
 ],
@@ -4553,7 +4553,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "It won't rattle, will it? Rattling gets you eaten.",
-"Me? I've never been trusted with more than a snare."
+"I'm used to roots and rabbits. That's far too grand. Thank you!"
 ]
 },
 "woman": {
@@ -4561,7 +4561,7 @@
 "I can hide us in any forest. Interested?"
 ],
 "You look in on them | On their own page": [
-"Did you see any tracks near the gate? Big ones?",
+"I know nine good hollow trees. I'll lend you one.",
 "I've got dried meat hidden, in case we must run.",
 "Sleeping indoors is lovely. Nothing sniffs you."
 ],
@@ -4580,7 +4580,7 @@
 "I'm scared, but somebody has to read the tracks."
 ],
 "Given a relic | They get it to wear or use": [
-"Can I bury it somewhere safe? I know a spot.",
+"I know the perfect hole for it. I know a lot of holes.",
 "This can't go in the woods. Thieves live there."
 ]
 }
@@ -4606,7 +4606,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Does keeping this mean I've got to be a hero?",
-"Can I keep it where nobody swings anything?"
+"I'll hang it up high. Everything near my weapon gets dented."
 ]
 },
 "woman": {
@@ -4614,7 +4614,7 @@
 "My weapon's enormous. I'm hoping that scares them off."
 ],
 "You look in on them | On their own page": [
-"Nobody's challenged me, have they? People do, you know.",
+"Shh. Nobody needs me today. I've never been so happy.",
 "At night I prop my weapon against the door.",
 "Could somebody with a shield stand near me next time?"
 ],
@@ -4629,7 +4629,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Can't I stay here and guard it? I've got the weapon.",
-"My weapon and this? Which do I drop to run?"
+"It's much lighter than my weapon. I like it already."
 ]
 }
 },
@@ -4639,7 +4639,7 @@
 "I'm lovely to watch in practice. Can we stay at practice?"
 ],
 "You look in on them | On their own page": [
-"Would you spar with me? Gently? Stop if I shout.",
+"I've worked out a lovely spin. It ends behind you.",
 "Tell me honestly, do I look scared when I fight?",
 "I twisted my ankle once. Worst week ever. I couldn't run."
 ],
@@ -4654,7 +4654,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Has it got sharp bits? Let me look slowly.",
-"You're giving me this? I still flinch at sparring!"
+"It's lovely. I'll dance with it, well away from any fighting."
 ]
 },
 "woman": {
@@ -4663,7 +4663,7 @@
 ],
 "You look in on them | On their own page": [
 "Don't creep up! I nearly spun round and hit you.",
-"Is somebody attacking? I can be ready. Or gone.",
+"I've been practising my last step. It's the one out of the door.",
 "Am I getting any faster? I need to be faster."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -4677,7 +4677,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I'd fight for this. Well, I'd dodge for it.",
-"Is it cursed? Will it slow my feet down?"
+"I can hold that and still spin. Away, mostly."
 ]
 }
 },
@@ -4689,7 +4689,7 @@
 "You look in on them | On their own page": [
 "Say your name when you come near! I've got a spear!",
 "If they charge us, how long must I stand there?",
-"I dreamed my spear snapped. Tell me something nice."
+"Come in, mind the spear. It's there so you'll knock."
 ],
 "Everyday remark | Now and then, in the fort": [
 "They told me hold the line. I held somebody's sleeve.",
@@ -4702,7 +4702,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "What does it do? Does it do it to me?",
-"If somebody grabs this, do I have to chase them?"
+"I'll guard that. From exactly one spear's length away."
 ]
 },
 "woman": {
@@ -4712,7 +4712,7 @@
 "You look in on them | On their own page": [
 "Can I get a longer spear? Just a bit longer?",
 "I measured the corridor. My spear covers most of it.",
-"Any news? Anything I should point a spear at?"
+"I like my spear. It's a very polite way to say no."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Archers worry me. My spear isn't that long.",
@@ -4725,7 +4725,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Can I poke it with my spear? Just to check.",
-"You trust me with this? I run from things!"
+"I'll rest it by my spear. Within reach, but not too near."
 ]
 }
 },
@@ -4737,7 +4737,7 @@
 "You look in on them | On their own page": [
 "Is it trouble? Let me get my shield!",
 "Could I have a bigger shield? Door-sized, say?",
-"I dreamt I'd left my shield on the road. Horrible."
+"I've padded the back of my shield. It's good for naps."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Maces dent shields. I really hate maces.",
@@ -4750,7 +4750,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Is it sturdy? Could I duck under it?",
-"I'd raise my shield for this. I'd be shaking, though."
+"It'll go behind my shield, with me. Best place there is."
 ]
 },
 "woman": {
@@ -4758,7 +4758,7 @@
 "I can block nearly anything. Do you get attacked much?"
 ],
 "You look in on them | On their own page": [
-"You're not here to borrow my shield, are you?",
+"My shield and I are having a day off. Join us.",
 "Stay on my shield side. I feel better that way.",
 "My shield arm's sore. Can somebody else go next?"
 ],
@@ -4773,7 +4773,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I'm not blocking anything with this. It's too nice.",
-"For me? You know I hide, don't you?"
+"Now I've got two favourite things to stand behind."
 ]
 }
 },
@@ -4785,7 +4785,7 @@
 "You look in on them | On their own page": [
 "Don't creep up! I nearly drew both.",
 "Any safe jobs going? I'd even leave one weapon here.",
-"I've still got all ten fingers. I check every night."
+"Both weapons are asleep. I'd like to be next."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Drop one, and you've still got one. That's comforting.",
@@ -4798,7 +4798,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Oh, it's lovely! Does it make me a target?",
-"I'll hide it well. I know all the good corners."
+"Oh, I like that. I'll put a weapon down just to hold it."
 ]
 },
 "woman": {
@@ -4807,7 +4807,7 @@
 ],
 "You look in on them | On their own page": [
 "Knock first! I sleep with a weapon on each side.",
-"Sit between me and the door, would you?",
+"I sharpened one weapon and got bored. Fancy a biscuit?",
 "Is it bad news? My hands have gone cold."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -4821,7 +4821,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "It's so old, and it's survived. I want its luck.",
-"If we have to run, I'm carrying this out."
+"That's too pretty for fighting. So am I, I keep saying."
 ]
 }
 },
@@ -4833,7 +4833,7 @@
 "You look in on them | On their own page": [
 "Must I spar today? They hit so hard!",
 "Is that a job? Say it's a small one.",
-"I'm working on my reach. Further away is better."
+"I've beaten every chair in this fort. Fair fights, too."
 ],
 "Everyday remark | Now and then, in the fort": [
 "A longer weapon, that's what I want. Much longer.",
@@ -4846,7 +4846,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Me? I haven't done anything brave yet!",
-"It's not cursed, is it? I'll poke it with my weapon."
+"I've got one weapon and one treasure. I know which I'll carry."
 ]
 },
 "woman": {
@@ -4855,7 +4855,7 @@
 ],
 "You look in on them | On their own page": [
 "Did somebody challenge me? Say I've gone out.",
-"Stay and talk. Nobody attacks me while you're here.",
+"Stay and talk. I'm famous for my sitting.",
 "Is it quiet out there? Really quiet?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -4869,7 +4869,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I'd fight for this. Once. Quickly.",
-"Oh, a present! I thought you wanted me to fight."
+"A present! I'd salute, but I've only just sat down."
 ]
 }
 },
@@ -4881,7 +4881,7 @@
 "You look in on them | On their own page": [
 "Oh, it's you! I'd made fists already.",
 "My nose has never been broken. I'm very proud of that.",
-"Could I just teach wrestling? Indoors? On something soft?"
+"I won a match today. My opponent had a cold."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Swords have reach. I've got elbows. It's not fair!",
@@ -4894,7 +4894,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Finally, something to hold between me and them!",
-"Is it worth much? Could it buy off a bandit?"
+"I've fought with empty hands for years. That's much nicer."
 ]
 },
 "woman": {
@@ -4904,7 +4904,7 @@
 "You look in on them | On their own page": [
 "You made me jump! I nearly elbowed you.",
 "Want to learn how to wriggle free? It's saved me often.",
-"I'm not wrestling anybody today. They bite."
+"I've got a lovely new hold. It's called shaking hands."
 ],
 "Everyday remark | Now and then, in the fort": [
 "I give up early, so nobody's ever broken my arm.",
@@ -4917,7 +4917,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Wait, I've got to unclench my fists. There. It's lovely!",
-"I'll sleep with one fist on it and the door bolted."
+"I'll need both hands for that. No wrestling today. What a shame!"
 ]
 }
 },
@@ -4929,7 +4929,7 @@
 "You look in on them | On their own page": [
 "I didn't scratch anything! What's this about?",
 "Can you get armour made for my sort? All over?",
-"I'm resting my natural weapons. They'd like all week."
+"My natural weapons are for opening jars this week."
 ],
 "Everyday remark | Now and then, in the fort": [
 "I can't drop my weapons and surrender. They're attached!",
@@ -4942,7 +4942,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Does it keep you safe? Even a little bit?",
-"You're giving me this? What do I have to fight?"
+"That's kinder than anything I ever growled for. Thank you!"
 ]
 },
 "woman": {
@@ -4951,7 +4951,7 @@
 ],
 "You look in on them | On their own page": [
 "Are there hunters about? They always look at me strangely.",
-"Move slowly. I lash out when I'm startled.",
+"Don't mind how I look. I'm soft as butter in here.",
 "You'd warn me if a mob came, wouldn't you?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -4965,7 +4965,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "People usually step back before they hand me anything.",
-"Mine? I'll growl at anybody who comes near it."
+"I'll keep it warm. I'm very good at curling up on things."
 ]
 }
 },
@@ -4975,7 +4975,7 @@
 "Would a beast at your gate scare them off? I'd like that."
 ],
 "You look in on them | On their own page": [
-"Check my ears, would you? I dreamt I'd changed.",
+"The beast's asleep. I'm next. We both like a long lie-in.",
 "Could I just growl at them next time? Growling's safe.",
 "Changing back hurts, you know. Nobody warned me."
 ],
@@ -4990,7 +4990,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "If somebody wants this, I'll growl. I won't bite, but I'll growl.",
-"Can I hold it after I've changed back? I get so shaky."
+"The beast would bury it. I'll just dust it."
 ]
 },
 "woman": {
@@ -4999,7 +4999,7 @@
 ],
 "You look in on them | On their own page": [
 "Whatever bites the beast hurts me later.",
-"You're not here to see the beast, are you?",
+"The beast wants a walk. I want a cushion. I'm winning.",
 "Could the beast have armour? Thick armour?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5013,7 +5013,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "You're giving me this? Most just back away from me.",
-"Is it lucky? The beast and I need lucky."
+"The beast sniffed it and lay down. We approve."
 ]
 }
 },
@@ -5024,7 +5024,7 @@
 ],
 "You look in on them | On their own page": [
 "Don't laugh at it. I've still got all my fingers.",
-"Fighting, today? My arm hurts. Both arms.",
+"My weapon's leaning in the corner, and so am I. Lovely day.",
 "You're big enough to hide me. Stay a while."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5038,7 +5038,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Could I hit someone with it? Only if they started it.",
-"It's lovely. Does it come with a bodyguard?"
+"It suits what I fight with. Nobody will know what to think!"
 ]
 },
 "woman": {
@@ -5046,7 +5046,7 @@
 "It's not a proper weapon, but it keeps them off me."
 ],
 "You look in on them | On their own page": [
-"It sleeps beside my pillow. Don't laugh.",
+"Want to hold my weapon? Careful. It's braver than I am.",
 "Girls didn't get swords at home. I grabbed what was close.",
 "Does it look heavy enough to you? Be honest."
 ],
@@ -5061,7 +5061,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Is it sturdy? I might need to duck behind it.",
-"It's lasted this long? I want to know how."
+"Odd, old and still in one piece. That's my plan, too."
 ]
 }
 },
@@ -5072,7 +5072,7 @@
 ],
 "You look in on them | On their own page": [
 "If it's windy tomorrow, I can't go. Arrows drift, you know.",
-"Do you think less of me, shooting from so far?",
+"I like archery. You can do it from another field.",
 "Couldn't we just shoot and leave?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5085,7 +5085,7 @@
 "Give me a head start. I need time to climb something."
 ],
 "Given a relic | They get it to wear or use": [
-"Won't the sword lot be jealous? They hit hard.",
+"Up on the wall with me, then. Best seat in any battle.",
 "I'd shoot for this. From a distance, but I would."
 ]
 },
@@ -5094,7 +5094,7 @@
 "Have you got a tower? I've got a bow."
 ],
 "You look in on them | On their own page": [
-"What if the other side has a better archer?",
+"The view's lovely from high up. So is the distance.",
 "Can I have a longer bow? Much longer?",
 "Tell me the wall's getting higher. I'd shoot better."
 ],
@@ -5108,7 +5108,7 @@
 "I'll shoot from the back. The very back."
 ],
 "Given a relic | They get it to wear or use": [
-"Somebody will want to steal this. I'm stringing my bow.",
+"I'll look at it between arrows. I take long breaks.",
 "Thank you! Does it bring archers luck?"
 ]
 }
@@ -5120,7 +5120,7 @@
 ],
 "You look in on them | On their own page": [
 "Does a bolt ever bounce back? I keep wondering.",
-"Could we have a crossbow at every window? I'd sleep better.",
+"A wall, a window and a nap between shots. Perfect trade.",
 "Was that you walking? I nearly loaded."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5133,7 +5133,7 @@
 "Find me a narrow gap and I'll go. Deal?"
 ],
 "Given a relic | They get it to wear or use": [
-"Did somebody get shot for this? You can say.",
+"I let go of the trigger for that. You should be flattered.",
 "I'll keep it by my crossbow. Then I'll sleep."
 ]
 },
@@ -5142,7 +5142,7 @@
 "Hire me? My crossbow stops them before they reach me."
 ],
 "You look in on them | On their own page": [
-"Nobody's coming, are they? I'm not loaded.",
+"Come in. It's not loaded. Nothing in here is in a hurry.",
 "How long does a man take to run fifty paces?",
 "Who stands in front while I wind?"
 ],
@@ -5157,7 +5157,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Is this safe to hold? My crossbow bit me.",
-"Would it stop a bolt? I've seen what bolts do."
+"Finally, something of mine with no trigger. I'll sleep well."
 ]
 }
 },
@@ -5169,7 +5169,7 @@
 "You look in on them | On their own page": [
 "Couldn't we all throw things? Then nobody need get close.",
 "Sit where I can see you. My hand jumps at shadows.",
-"Is there a job? My throwing arm's resting. All week."
+"I'm resting my throwing arm. The rest of me's helping."
 ],
 "Everyday remark | Now and then, in the fort": [
 "They dared me to catch one. I like my fingers!",
@@ -5182,7 +5182,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I wasn't brave, you know. I only threw things. Still mine?",
-"Let me sit down. My throwing hand's gone wobbly."
+"Don't worry, I won't throw it. I'd throw myself first."
 ]
 },
 "woman": {
@@ -5192,7 +5192,7 @@
 "You look in on them | On their own page": [
 "What do I do when I've thrown everything?",
 "A few steps is too close. Can I learn the bow?",
-"Who fetches what I throw? Not me, I hope."
+"I hit the target from the far wall. I might move back."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Somebody stood by my target today. I felt sick.",
@@ -5204,7 +5204,7 @@
 "When I've nothing left to throw, I'm leaving. Agreed?"
 ],
 "Given a relic | They get it to wear or use": [
-"Does it belong to somebody? Somebody with good aim?",
+"I throw things away for a living. I'm keeping that one.",
 "It's so old! Nobody ever threw it in a panic?"
 ]
 }
@@ -5215,7 +5215,7 @@
 "I shoot from very far away. Any room on your wall?"
 ],
 "You look in on them | On their own page": [
-"Oh, it's you! I nearly grabbed my gun.",
+"The gun's in its corner, and I'm in mine. Come in!",
 "How far does an arrow fly? My gun must beat it.",
 "Could I have the tower? Nobody gets stabbed in a tower."
 ],
@@ -5230,7 +5230,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "For me? What do I have to do for it?",
-"Is it worth a lot? Will robbers come?"
+"I'll put it where the powder isn't. That's my best manners."
 ]
 },
 "woman": {
@@ -5239,7 +5239,7 @@
 ],
 "You look in on them | On their own page": [
 "Could I have more shot? Running low frightens me.",
-"Please say it's only a visit.",
+"I like my gun loud. Then I only have to say it once.",
 "My shoulder's sore from the gun. Does that excuse me?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5253,7 +5253,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I'd shoot to keep this. From a window, mind.",
-"Wait, my hands are all powder. Oh, it's beautiful."
+"Lovely! It doesn't bang, smoke or kick. I'm in love."
 ]
 }
 },
@@ -5263,7 +5263,7 @@
 "No, it's not a sword. Swords mean standing close."
 ],
 "You look in on them | On their own page": [
-"They gave me a spear once. I gave it back.",
+"They gave me a spear once. I traded it for a cushion.",
 "I practise every day. If I miss, they reach me!",
 "Be honest, would you attack a man holding that thing?"
 ],
@@ -5277,7 +5277,7 @@
 "I hope they laugh at it. I'll need the time."
 ],
 "Given a relic | They get it to wear or use": [
-"Is it cursed? Tell me now.",
+"It's strange, it's old, and nobody understands it. We'll get along.",
 "You're trusting me with this? I run away, you know."
 ]
 },
@@ -5286,7 +5286,7 @@
 "Do you take people who fight strangely, from behind a tree?"
 ],
 "You look in on them | On their own page": [
-"You haven't brought me a sword, have you?",
+"Come in! I've got a spare chair, well out of range.",
 "Don't ever put me in front. That's all I ask.",
 "My aim's fine. It's my knees that worry me."
 ],
@@ -5301,7 +5301,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Proper fighters will want this. Don't say I've got it!",
-"Mine? Nobody's going to make me stand closer, are they?"
+"That's lovely. I'll look after it from right at the back."
 ]
 }
 },
@@ -5313,7 +5313,7 @@
 "You look in on them | On their own page": [
 "Burns hurt, you know. I've had four.",
 "What is it? Is something on fire? Was it me?",
-"Can I have a bigger window? One I'd fit through?"
+"I warmed my own bed. That's what fire magic's for."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Straw mattresses! Who thought of that? We'd all go up!",
@@ -5326,7 +5326,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Does it burn? Then don't let me hold it when I'm nervous.",
-"So old, and nobody's burnt it yet. Oh, I'm sweating."
+"I'll keep that far from my fire. I'm fond of it already."
 ]
 },
 "woman": {
@@ -5335,7 +5335,7 @@
 ],
 "You look in on them | On their own page": [
 "If the roof caught, which way would you run?",
-"You look serious. Is it a fight?",
+"Pull up a chair. I'm the only one here who's never cold.",
 "I've got a blister. Can a person rest for a blister?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5349,7 +5349,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "What if I sneeze and it goes up in flames?",
-"I'll keep it by the door, so we both get out."
+"It's too good to burn. That's the highest praise I've got."
 ]
 }
 },
@@ -5360,7 +5360,7 @@
 ],
 "You look in on them | On their own page": [
 "I iced my door shut last night. I slept beautifully.",
-"Sorry about the cold. I had a bad dream.",
+"I'm chilling the milk. Very safe work. I may never stop.",
 "Would ice stop an axe? I really need to know."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5374,7 +5374,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Is it meant to be this cold? Or is that me?",
-"I'll freeze it in a big block. Thieves hate that."
+"I'll put a little frost on it. It'll sparkle, and nobody'll touch it."
 ]
 },
 "woman": {
@@ -5383,7 +5383,7 @@
 ],
 "You look in on them | On their own page": [
 "Is somebody hurt? Is it bad? I can make ice.",
-"I've frosted my window. Nobody can see in now, can they?",
+"I've made an ice lock for my door. I'm ever so pleased.",
 "Am I in trouble, or is it a job?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5397,7 +5397,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "It's so lovely, I forgot to shiver.",
-"You're sure? I drop things when I'm frightened."
+"It's so pretty. I'll make a little ice one to match."
 ]
 }
 },
@@ -5409,7 +5409,7 @@
 "You look in on them | On their own page": [
 "Was that thunder? That wasn't me!",
 "Lightning hit me once. I know exactly how it feels.",
-"Is my bed under the highest roof? Can I swap?"
+"Blue sky, dry socks, nobody shouting. My sort of weather."
 ],
 "Everyday remark | Now and then, in the fort": [
 "I never walk under a tall tree. Never.",
@@ -5422,7 +5422,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "It won't draw lightning, will it? I draw enough already.",
-"What if I spark near it? Does it explode?"
+"I'll hold it at arm's length till my sparks settle. Lovely thing."
 ]
 },
 "woman": {
@@ -5431,7 +5431,7 @@
 ],
 "You look in on them | On their own page": [
 "Don't touch me yet! I spark when I'm startled.",
-"Could we put up something taller than my roof? Please?",
+"I've promised myself no thunder today. We're both happier.",
 "My arms are prickling. Is there a storm coming?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5445,7 +5445,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Me? There are braver people here, you know.",
-"If anybody grabs it, they'll get a nasty shock."
+"I'll keep it in the dry, with me. We'll sit out storms together."
 ]
 }
 },
@@ -5457,7 +5457,7 @@
 "You look in on them | On their own page": [
 "Can shadows be stabbed? I'd love to be one.",
 "If I'm ever stabbed, you can have my curses.",
-"Only you? Good. I thought a curse had come back."
+"Come in. The shadows were just telling me to rest."
 ],
 "Everyday remark | Now and then, in the fort": [
 "They wanted me to learn duelling. I learnt cursing instead.",
@@ -5469,7 +5469,7 @@
 "Can I frighten them off with shadows? Please say yes."
 ],
 "Given a relic | They get it to wear or use": [
-"Was the last owner killed? My shadows will ask.",
+"The shadows like it. They never like anything. Well done, you!",
 "If robbers want it, I'll curse them. Very quietly."
 ]
 },
@@ -5480,7 +5480,7 @@
 "You look in on them | On their own page": [
 "Oh, it's you! I nearly cursed you. Knock louder!",
 "Couldn't I just curse our enemies from here?",
-"You'd warn me before a fight? Curses take time."
+"I cursed a draught. It's gone! Cosiest corner in the fort now."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Does anyone know a curse that blunts swords?",
@@ -5493,7 +5493,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Is it cursed? Cursed is fine. Just not sharp.",
-"Nobody would hurt me to get this, would they?"
+"I'll put it in my darkest corner. That's where I keep nice things."
 ]
 }
 },
@@ -5503,7 +5503,7 @@
 "My fire keeps wolves off. Can you keep swords off?"
 ],
 "You look in on them | On their own page": [
-"I can melt a sword now. A small one. Slowly.",
+"I've got warm feet, a cool drink and a breeze. Best magic there is.",
 "I'm trying to make a wind that stops arrows.",
 "If my door's ever frozen shut, I'm in here. Knock."
 ],
@@ -5518,7 +5518,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "If my fire spreads, I'll save this. After myself.",
-"Must I throw fire at somebody for this?"
+"For me? I'll build a small stone wall round it. And me."
 ]
 },
 "woman": {
@@ -5526,7 +5526,7 @@
 "I raise stone walls. Then I crouch. You need that, surely?"
 ],
 "You look in on them | On their own page": [
-"Is there trouble? I can ice the stairs!",
+"I've put a small fog outside my door. Nobody's bothered me since.",
 "Would you mind if I made these walls thicker?",
 "I dreamt about arrows and woke up holding lightning."
 ],
@@ -5541,7 +5541,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Does it break? I drop lightning when I'm startled.",
-"If I've got this, will they aim at me?"
+"It'll look lovely behind a stone wall. Most things do."
 ]
 }
 },
@@ -5553,7 +5553,7 @@
 "You look in on them | On their own page": [
 "Do I look pale? Be honest. No, don't.",
 "Don't mention my thumb. I'm trying not to look.",
-"How much blood can a man spare? Roughly?"
+"No spells today. I'm keeping all my blood in. It feels marvellous."
 ],
 "Everyday remark | Now and then, in the fort": [
 "My cousin got fire magic. I got a little knife.",
@@ -5566,7 +5566,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Any sharp edges? I've got enough of my own.",
-"It doesn't want blood, does it? Mine's all spoken for."
+"A gift that doesn't sting! You do know how to treat me."
 ]
 },
 "woman": {
@@ -5574,7 +5574,7 @@
 "I cast with my own blood. Is there somewhere to sit?"
 ],
 "You look in on them | On their own page": [
-"My teacher used a dagger. I use a pin.",
+"My teacher used a dagger. I use a pin. I'm very proud.",
 "Stay a moment? I've gone a bit wobbly.",
 "This finger's nearly healed. Don't you dare need me."
 ],
@@ -5600,7 +5600,7 @@
 ],
 "You look in on them | On their own page": [
 "Watch the door for me? I can't cast and listen.",
-"If my spell fails, you'd step in, wouldn't you?",
+"I turned my pillow over without getting up. That's real magic.",
 "I practised all night. I still don't want to fight."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5614,7 +5614,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Does it bite? My own spells have bitten me.",
-"Is this a bribe? What sort of fight is coming?"
+"I'll keep it beside my bed. Magic people do that. I think."
 ]
 },
 "woman": {
@@ -5623,7 +5623,7 @@
 ],
 "You look in on them | On their own page": [
 "I'm inventing a spell for leaving fights. Don't laugh.",
-"Do you get scared? My spells go funny when I do.",
+"My best spell makes tea. No enemy's ever complained.",
 "I've nearly got swords to miss me. Nearly."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5637,7 +5637,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Did it just move? No? Good. I'd like it, then.",
-"My magic's odd, but it's never got me stabbed. Will this?"
+"It's nearly as odd as my magic. I'm keeping both."
 ]
 }
 },
@@ -5649,7 +5649,7 @@
 "You look in on them | On their own page": [
 "Only you! The fairies swore it was an ogre.",
 "Have you a ribbon? One fairy's threatening to leave me.",
-"Please don't shout. Fairies bolt, and I bolt with them."
+"The fairies are napping. I trained them myself."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Fairies love a fight. We argue about that a lot.",
@@ -5662,7 +5662,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "What's it for? Not fighting, please. Fairies do that.",
-"The fairies want it. I'm not arguing, they bite."
+"The fairies want it. I said we'll share, like civilised cowards."
 ]
 },
 "woman": {
@@ -5671,7 +5671,7 @@
 ],
 "You look in on them | On their own page": [
 "The fairies heard your boots. I nearly hid!",
-"Got anything shiny? I owe the fairies for guarding me.",
+"The fairies like an adventure. I like a cushion. We take turns.",
 "The fairies called me chicken again. Tell them I'm careful."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5685,7 +5685,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Is anyone dangerous looking for this? Be honest.",
-"Could a fairy hide in it? Could I?"
+"The fairies are dancing round it. I'm dancing too, sitting down."
 ]
 }
 },
@@ -5695,7 +5695,7 @@
 "Need somebody holy? I'd want a bed near the door."
 ],
 "You look in on them | On their own page": [
-"Is something attacking? I can have a prayer ready.",
+"I'm blessing the blankets. Somebody has to do the big jobs.",
 "Do you think the light minds that I'm scared?",
 "My old temple had four doors. I loved that temple."
 ],
@@ -5710,7 +5710,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Is it blessed? Would it stop an arrow?",
-"For me? I don't have to fight anyone for it?"
+"Bless you! No, really. I'll do it now, it's quite safe."
 ]
 },
 "woman": {
@@ -5720,7 +5720,7 @@
 "You look in on them | On their own page": [
 "Does praying count as work? Safe work, I mean?",
 "People bring me their fears. I've got plenty already.",
-"I prayed for no visitors with swords."
+"I've lit a candle for peace and quiet. It's working, look."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Everyone thinks holy women want to be martyrs. I don't!",
@@ -5732,7 +5732,7 @@
 "Is it too late to pray for another job?"
 ],
 "Given a relic | They get it to wear or use": [
-"Does anybody dangerous want it back?",
+"It shines! I'll put it by my bed. I like a night light.",
 "I've been praying for a shield. This is nice too."
 ]
 }
@@ -5744,7 +5744,7 @@
 ],
 "You look in on them | On their own page": [
 "The birds will warn me if trouble comes. I asked them.",
-"Which tree here is easiest to climb? Just in case.",
+"The hedgehog spirits are teaching me to curl up. I'm gifted.",
 "A stag spirit told me to stand and fight. I said no."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5758,7 +5758,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I'll ask its spirit to be gentle with me.",
-"It's lovely! Nobody's going to hurt me for it, are they?"
+"The tree spirits hummed at it. They're good judges. They never go anywhere."
 ]
 },
 "woman": {
@@ -5768,7 +5768,7 @@
 "You look in on them | On their own page": [
 "You made me jump! I was listening for the wren spirit.",
 "Is anyone chopping wood? Axes upset the trees. And me.",
-"The willow spirit says I'm too stiff with fright."
+"The snail spirit carries its house about. Wisest one of all."
 ],
 "Everyday remark | Now and then, in the fort": [
 "I told the wolf spirits we all taste horrible.",
@@ -5781,7 +5781,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Could I keep it in a hollow tree? Nobody looks there.",
-"Thank you! Don't let the magpie spirits hear."
+"I'll show it to the dormouse spirits. They like staying in, too."
 ]
 }
 },
@@ -5791,7 +5791,7 @@
 "Can I come in? I'll pray for whoever does the fighting."
 ],
 "You look in on them | On their own page": [
-"Has anyone threatened us today? My gods like to know early.",
+"Come in. I'm thanking the gods for walls. One at a time.",
 "Our shrine back home was in a cave. Very safe.",
 "Sit a minute. I pray better with somebody strong about."
 ],
@@ -5806,7 +5806,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Are you sure? The last owner didn't die of it?",
-"I hope the war god doesn't notice I've got this."
+"I'll thank the gods for it. And you. You're less frightening."
 ]
 },
 "woman": {
@@ -5815,7 +5815,7 @@
 ],
 "You look in on them | On their own page": [
 "I'm asking the hearth goddess for a quiet week.",
-"Is it a job? I haven't finished my prayers. Long ones.",
+"I pray best lying down. The gods haven't said no.",
 "I prayed for you. If you fall, who'll protect me?"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5829,7 +5829,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "You're giving me this? The gods will think I'm brave!",
-"Will some god want this back? Angrily?"
+"The hearth goddess likes nice things by the fire. So do I."
 ]
 }
 },
@@ -5840,7 +5840,7 @@
 ],
 "You look in on them | On their own page": [
 "Dragons had scales. I've only got skin. It worries me.",
-"Stay a bit. I dreamt a dragon told me to charge.",
+"Dragons slept for a hundred years at a time. My heroes!",
 "Was that the alarm? I nearly breathed fire!"
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5853,7 +5853,7 @@
 "Can I roar from a hill and come home?"
 ],
 "Given a relic | They get it to wear or use": [
-"Would thieves come for it? I can't fight thieves!",
+"A treasure to lie on! I'm finally living like a dragon.",
 "It's mine? I'll roar at anyone who touches it. From upstairs."
 ]
 },
@@ -5864,7 +5864,7 @@
 "You look in on them | On their own page": [
 "I've been practising my growl. Would it scare you?",
 "Even dragons got killed, you know.",
-"Oh, it's you. Could I call the dragons from behind you?"
+"A dragon sleeps on what it loves. I've picked a mattress."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Dragons had one soft spot. I'm soft all over!",
@@ -5877,7 +5877,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Oh, I want it! Even if knights come. Probably.",
-"Dragons got killed over things like this! Can I hide it?"
+"I'll curl up round it. That's the proper dragon way."
 ]
 }
 },
@@ -5887,7 +5887,7 @@
 "Will you take us? My friend here's the brave one."
 ],
 "You look in on them | On their own page": [
-"Can my friend here tell how frightened I get?",
+"My friend here does the guarding. I do the lying about.",
 "We've got a signal for running. Want to learn it?",
 "I only sleep because my friend here listens out."
 ],
@@ -5901,7 +5901,7 @@
 "Promise me nobody there shoots at animals. Or at me."
 ],
 "Given a relic | They get it to wear or use": [
-"Thank you! It isn't for fighting, is it?",
+"We'll share it. My friend here gets the days with bandits.",
 "My friend here isn't scared of it. That's a good sign."
 ]
 },
@@ -5912,7 +5912,7 @@
 "You look in on them | On their own page": [
 "You startled me! My friend here never even blinked.",
 "Look how calm my friend here is. How's that done?",
-"Any quiet jobs? For two?"
+"We've had a lovely day. Nobody chased us, and we both napped."
 ],
 "Everyday remark | Now and then, in the fort": [
 "My friend here chased off a robber once. I'd fainted.",
@@ -5935,7 +5935,7 @@
 "I call spirits. They fight, I hide. Could that work?"
 ],
 "You look in on them | On their own page": [
-"Is it a battle? Say no. My spirits are tired.",
+"The spirits do the haunting. I do the sitting. It works.",
 "Oh, good. You're alive.",
 "My dead captain's forgiven me for running. He said so!"
 ],
@@ -5950,7 +5950,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "For me? You're not softening me up for a battle?",
-"Nobody died of this, did they? I can ask them."
+"The spirits all want a look. Form a queue, you lot."
 ]
 },
 "woman": {
@@ -5959,7 +5959,7 @@
 ],
 "You look in on them | On their own page": [
 "Oh, it's you! I nearly set a ghost on you.",
-"Is somebody attacking? Should I wake the spirits?",
+"I asked a ghost to fetch my slippers. We're still discussing it.",
 "The spirits say I'm safe today. I asked twice."
 ],
 "Everyday remark | Now and then, in the fort": [
@@ -5972,7 +5972,7 @@
 "If I run, the spirits are coming with me."
 ],
 "Given a relic | They get it to wear or use": [
-"Would somebody rob me for it? I'm hiding it tonight.",
+"The spirits are jealous. They can look. I'll do the holding.",
 "Oh, it's lovely! Will the spirit in it protect me?"
 ]
 }
