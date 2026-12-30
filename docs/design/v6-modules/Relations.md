@@ -207,7 +207,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 
 > *Example:* friends, a straight Lustful man and a straight woman: 10% × 2 × 1 = **20%**. If she is gay: 10% × 2 × 0.1 = 2%.
 
-**The avatar is never in a romance by itself** (4001, FT-182; [family.md](../family.md) "The player's own marriage"): 0 in the roll above, never "made up", engaged or wed by the week, and `BecomeTied` lovers refuses them. Only the player's Propose sets it. The Love Interest and the spouse are 0 for everybody else. *Test:* 350 weeks without Propose, many seeds: the avatar's `Romance` is none in every week.
+**The avatar is never in a romance by itself** (4001, FT-182; [family.md](../family.md) "The player's own marriage"): 0 in the roll above, never "made up", engaged or wed by the week, and `BecomeTied` lovers refuses them. Only the player's Propose sets it, straight from none to married: never lovers or engaged. That couple is left out of "Trouble and break-up" below, at any opinion; it ends only when the spouse leaves the company. The Love Interest and the spouse are 0 for everybody else. *Test:* 350 weeks without Propose, many seeds: the avatar's `Romance` is none in every week.
 
 **Orientation** is a trait of the unit; Units rolls and keeps it. Straight 90, bisexual 5, gay 4, asexual 1 in a hundred (437). The player chooses None, Fewer, Default, More or Lots for each (3739); a change counts only for people who come later (3847). The steps stand in Units' `PeopleSettings`.
 
