@@ -375,7 +375,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 
 | Source | What is coming | Converter |
 |---|---|---|
-| Events | **578 category events,** written, being drawn (4020): the same form as `four.jsonl`, with the words `land_pay`, `enemy_harder`, `region_favour`, `faction_quests`, `have_skill` that Events.md part 9 lists. **The family events** in `table/family/*.jsonl` (450 by [family.md](family.md) "The events"; being written and drawn, 4025): only id, story, title, text, faces. Kind and peoples stand in `deal.json` under the id (`fw42`); they come by Relations' facts, not by conditions; `{C}` is the child's name | 10 |
+| Events | **578 category events,** written, being drawn (4020): the same form as `four.jsonl`, with the words `land_pay`, `enemy_harder`, `region_favour`, `faction_quests`, `have_skill` that Events.md part 9 lists. **The family events** in `table/family/*.jsonl` (594 with 972 stories, 4028; being written and drawn): only id, story, title, text, faces. Kind and peoples stand in `deal.json` under the id (`fw42`); they come by Relations' facts, not by conditions; `{C}` is the child's name | 10 |
 | Events' pictures | men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
 | Looks | 328 new (246 mercs, 82 combat thralls; E-0763, table not yet accepted); then `tools/look-likes/likes.py update`, background, sounds, marks | 7 |
 | Marks | `raw:E-0737/data2` (3,599 of 6,222 today), enemies, envoys, curios; form B35 | the media tool |

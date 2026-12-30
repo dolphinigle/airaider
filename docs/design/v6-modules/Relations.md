@@ -394,7 +394,7 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 
 ## 12. Doesn't fit yet
 
-**A birth without the mother, a birthday without the father.** Each story shows one parent and the child (4025): the birth the mother, the first birthday the father, the return either. She takes an unborn child with her, so a birth always finds her here. A father may have left before the birthday: then the step goes on without an event, and one line of small news says where the child was sent *(Claude's)*.
+**A birth or first birthday with one parent gone.** Their stories show both parents (4027, 4028). She takes an unborn child with her, but he may have left before the birth, and either before the birthday. Then the step goes on without an event, and one line of small news tells it *(Claude's)*.
 
 ## 13. Questions for the designer
 

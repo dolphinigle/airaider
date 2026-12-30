@@ -99,7 +99,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | `final/four.jsonl` | 6,519: 61 must, 355 queued, 6,103 random | id, slot, star, good or bad, conditions (`when`), effects (`does`), four stories; `weight` *(comes with the import, rule 8)* |
 | `category.jsonl` | 578, all random, written and drawn (4020); not in `four.jsonl` yet. Then 6,681 random ones | the same |
 | `final/one.jsonl`, queued part | 369: epithets, brewing and others | the same with one or two stories |
-| `family/*.jsonl` | being written and drawn (4020, 4022, 4025), queued, not in the list yet: pregnancy 81 events with two stories each, birth 81, first birthday 81, return 162, wedding 45 with four each | id, which story, title, text, faces |
+| `family/*.jsonl` | being written and drawn (4020, 4022, 4025), queued, not in the list yet: 594 events with 972 stories (4028): pregnancy 162 stories, birth 153, first birthday 153, return 324, wedding 180 | id, which story, title, text, faces |
 | `final/fame.jsonl` | 342: tiers 2 to 20 × 9 countries × kind faction or other | tier, country, stories |
 | `final/one.jsonl`, small news | 747 | **Records'**, not here |
 | Sizes by star | below | today in v5 `data/events-list.json` |
@@ -186,8 +186,8 @@ Every worked example is worked out by hand from the code, the list and its numbe
    | | Chosen by | Stories | `A`, `B` |
    |---|---|---|---|
    | Pregnancy | people of the father × of the mother | 2, by dice (4022) | father, mother |
-   | Birth | people of the mother × of the child (4025) | as many as the row has: one that fits the child's gender, by dice | the mother; `B` nobody |
-   | First birthday | people of the father × of the child (4025) | the same | the father. *Claude's:* if he has left, an older story that names only the mother, or the step without a story |
+   | Birth | peoples of the father × the mother × the child, 153 (4027) | 1; for a girl or a boy by its row | father, mother |
+   | First birthday | the same three, 153 (4028) | 1 | father, mother |
    | Return | people of one parent × of the child: of the two parents, one by dice; if one has left, the other (4025) | the same | that parent |
    | Wedding | the two peoples, in either order | 4, by the sexes, as above | `A` is the one of the event's first people; both of one people: the lower id *(Claude's)* |
 
