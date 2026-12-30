@@ -24,6 +24,8 @@ OTHERS = re.compile(r'recruit|captive|joined|left us|sent somebody|was sold|esca
 KIDS = re.compile(r"\b(little ones|(?:my|you|such|good|these|all|well done|careful|dear|come on|hush|now|along),? (?:\w+ )?(?:children|kids|child)|(?:my|our) (?:babies|baby)|(?:the|poor) child|the (?:new )?(?:lad|lass|girl|boy)|laddie|lassie)\b", re.I)
 KIN = re.compile(r"\b(?:my|your|our|many|old|big|great-) ?(?:\w+ )?(?:mother|father|sister|brother|aunt|uncle|son|daughter|niece|nephew)s?\b|\bhusband,? (?:and|or|-and-|wife).{0,6}|\bwife,? husband\b", re.I)  # the speaker's own, or anybody's: nobody present is given a sex
 WRONGSEX = dict(man=r'\b(woman|girl|lady|lass|wife|mother)\b', woman=r'\b(man|boy|gentleman|lad|husband|father)\b')
+WAIL = re.compile(r"\b(u?wa+h+|boo ?hoo+|huhu+|sob(?:s|bed|bing)?|weep\w*|wept|bawl\w*|blub\w*|sniff\w*|sniv\w*|hank(?:y|ies)|tears|teary|tearful|cry|crying|crybaby|cries|cried|wail\w*)\b", re.I)
+FRIGHT = re.compile(r"^(foes|boss|after)/|^orders/Put to bed|^out/(A nightmare|Somebody will|The fort is attacked|The enemies are very tough|A strange time)|^lands/(Caves|Ruins|A holy|Another|A strong)|^home/(A good quest|We won, but|It failed|We turned|The boss|I'm hurt|I nearly|Torv nearly|Torv is hurt)|^week/(Came home hurt|A week in bed)")  # where the crybaby may cry, or own up to it (point 3888)
 def bad(t, k, v):
     g = k.split('/', 1)[0]; me = L.sex(k); k = L.base(k); n = words(t); e = ENTRY[v]; th = L.thrall(v); own = g == 'own'
     if n > 14 or len(t) > 92 or n < LOW[v]: return 'length'
@@ -49,6 +51,7 @@ def bad(t, k, v):
     if th and FREE.search(t): return 'thrall asks'
     if k in HURT and BODY.search(re.sub(r'(?:hold|held|holding|squeeze|take) my hand', '', t, flags=re.I)): return 'names the wound'
     if k.startswith('after/Somebody is down') and re.search(r"\byour (?:left |right |poor )?(arm|leg|knee|shoulder|ribs?|head|back|chest|side|belly)\b", t, re.I): return 'names the wound'
+    if v == 'crybaby' and WAIL.search(t) and not FRIGHT.search(k): return 'cries at nothing frightening'
     if t in L.SAMPLES or t in L.VOICES[v]['lines'].values(): return 'a sample'
 FILL = set("ara fufu sweetie master hmph um uh oh ah well hehe haha ha the a an and is it's its it that's that i i'm to of so but".split())
 def grams(t, n=3): w = [x for x in W(t) if x not in ('ara', 'fufu', 'sweetie', 'master', 'hmph', 'um', 'oh', 'ah', 'well')]; return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
