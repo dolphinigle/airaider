@@ -1,0 +1,470 @@
+[
+ {
+  "id": "kh01",
+  "kind": "Your child",
+  "thing": [
+   "northerner",
+   "northerner"
+  ],
+  "facts": "Your husband {B} is a northerner; the baby, born today, is a northerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh03",
+  "kind": "Your child",
+  "thing": [
+   "northerner",
+   "easterner"
+  ],
+  "facts": "Your husband {B} is a northerner; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh06",
+  "kind": "Your child",
+  "thing": [
+   "northerner",
+   "catfolk"
+  ],
+  "facts": "Your husband {B} is a northerner; the baby, born today, is a catfolk.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh09",
+  "kind": "Your child",
+  "thing": [
+   "northerner",
+   "orc"
+  ],
+  "facts": "Your husband {B} is a northerner; the baby, born today, is an orc.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh11",
+  "kind": "Your child",
+  "thing": [
+   "westerner",
+   "westerner"
+  ],
+  "facts": "Your husband {B} is a westerner; the baby, born today, is a westerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh13",
+  "kind": "Your child",
+  "thing": [
+   "westerner",
+   "southerner"
+  ],
+  "facts": "Your husband {B} is a westerner; the baby, born today, is a southerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh15",
+  "kind": "Your child",
+  "thing": [
+   "westerner",
+   "catfolk"
+  ],
+  "facts": "Your husband {B} is a westerner; the baby, born today, is a catfolk.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh17",
+  "kind": "Your child",
+  "thing": [
+   "westerner",
+   "dragonkin"
+  ],
+  "facts": "Your husband {B} is a westerner; the baby, born today, is a dragonkin.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh19",
+  "kind": "Your child",
+  "thing": [
+   "easterner",
+   "northerner"
+  ],
+  "facts": "Your husband {B} is an easterner; the baby, born today, is a northerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh21",
+  "kind": "Your child",
+  "thing": [
+   "easterner",
+   "easterner"
+  ],
+  "facts": "Your husband {B} is an easterner; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh23",
+  "kind": "Your child",
+  "thing": [
+   "easterner",
+   "wolfkin"
+  ],
+  "facts": "Your husband {B} is an easterner; the baby, born today, is a wolfkin.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh25",
+  "kind": "Your child",
+  "thing": [
+   "easterner",
+   "elf"
+  ],
+  "facts": "Your husband {B} is an easterner; the baby, born today, is an elf.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh27",
+  "kind": "Your child",
+  "thing": [
+   "easterner",
+   "orc"
+  ],
+  "facts": "Your husband {B} is an easterner; the baby, born today, is an orc.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh29",
+  "kind": "Your child",
+  "thing": [
+   "southerner",
+   "westerner"
+  ],
+  "facts": "Your husband {B} is a southerner; the baby, born today, is a westerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh31",
+  "kind": "Your child",
+  "thing": [
+   "southerner",
+   "southerner"
+  ],
+  "facts": "Your husband {B} is a southerner; the baby, born today, is a southerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh34",
+  "kind": "Your child",
+  "thing": [
+   "southerner",
+   "elf"
+  ],
+  "facts": "Your husband {B} is a southerner; the baby, born today, is an elf.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh36",
+  "kind": "Your child",
+  "thing": [
+   "southerner",
+   "orc"
+  ],
+  "facts": "Your husband {B} is a southerner; the baby, born today, is an orc.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh38",
+  "kind": "Your child",
+  "thing": [
+   "wolfkin",
+   "westerner"
+  ],
+  "facts": "Your husband {B} is a wolfkin; the baby, born today, is a westerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh40",
+  "kind": "Your child",
+  "thing": [
+   "wolfkin",
+   "southerner"
+  ],
+  "facts": "Your husband {B} is a wolfkin; the baby, born today, is a southerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh42",
+  "kind": "Your child",
+  "thing": [
+   "wolfkin",
+   "catfolk"
+  ],
+  "facts": "Your husband {B} is a wolfkin; the baby, born today, is a catfolk.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh44",
+  "kind": "Your child",
+  "thing": [
+   "wolfkin",
+   "dragonkin"
+  ],
+  "facts": "Your husband {B} is a wolfkin; the baby, born today, is a dragonkin.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh46",
+  "kind": "Your child",
+  "thing": [
+   "catfolk",
+   "northerner"
+  ],
+  "facts": "Your husband {B} is a catfolk; the baby, born today, is a northerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh48",
+  "kind": "Your child",
+  "thing": [
+   "catfolk",
+   "easterner"
+  ],
+  "facts": "Your husband {B} is a catfolk; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh50",
+  "kind": "Your child",
+  "thing": [
+   "catfolk",
+   "wolfkin"
+  ],
+  "facts": "Your husband {B} is a catfolk; the baby, born today, is a wolfkin.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh52",
+  "kind": "Your child",
+  "thing": [
+   "catfolk",
+   "elf"
+  ],
+  "facts": "Your husband {B} is a catfolk; the baby, born today, is an elf.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh54",
+  "kind": "Your child",
+  "thing": [
+   "catfolk",
+   "orc"
+  ],
+  "facts": "Your husband {B} is a catfolk; the baby, born today, is an orc.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh56",
+  "kind": "Your child",
+  "thing": [
+   "elf",
+   "westerner"
+  ],
+  "facts": "Your husband {B} is an elf; the baby, born today, is a westerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh58",
+  "kind": "Your child",
+  "thing": [
+   "elf",
+   "southerner"
+  ],
+  "facts": "Your husband {B} is an elf; the baby, born today, is a southerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh61",
+  "kind": "Your child",
+  "thing": [
+   "elf",
+   "elf"
+  ],
+  "facts": "Your husband {B} is an elf; the baby, born today, is an elf.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh63",
+  "kind": "Your child",
+  "thing": [
+   "elf",
+   "orc"
+  ],
+  "facts": "Your husband {B} is an elf; the baby, born today, is an orc.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh65",
+  "kind": "Your child",
+  "thing": [
+   "dragonkin",
+   "westerner"
+  ],
+  "facts": "Your husband {B} is a dragonkin; the baby, born today, is a westerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh67",
+  "kind": "Your child",
+  "thing": [
+   "dragonkin",
+   "southerner"
+  ],
+  "facts": "Your husband {B} is a dragonkin; the baby, born today, is a southerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh69",
+  "kind": "Your child",
+  "thing": [
+   "dragonkin",
+   "catfolk"
+  ],
+  "facts": "Your husband {B} is a dragonkin; the baby, born today, is a catfolk.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh71",
+  "kind": "Your child",
+  "thing": [
+   "dragonkin",
+   "dragonkin"
+  ],
+  "facts": "Your husband {B} is a dragonkin; the baby, born today, is a dragonkin.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh73",
+  "kind": "Your child",
+  "thing": [
+   "orc",
+   "northerner"
+  ],
+  "facts": "Your husband {B} is an orc; the baby, born today, is a northerner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh75",
+  "kind": "Your child",
+  "thing": [
+   "orc",
+   "easterner"
+  ],
+  "facts": "Your husband {B} is an orc; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh77",
+  "kind": "Your child",
+  "thing": [
+   "orc",
+   "wolfkin"
+  ],
+  "facts": "Your husband {B} is an orc; the baby, born today, is a wolfkin.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh79",
+  "kind": "Your child",
+  "thing": [
+   "orc",
+   "elf"
+  ],
+  "facts": "Your husband {B} is an orc; the baby, born today, is an elf.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ },
+ {
+  "id": "kh81",
+  "kind": "Your child",
+  "thing": [
+   "orc",
+   "orc"
+  ],
+  "facts": "Your husband {B} is an orc; the baby, born today, is an orc.",
+  "who": [
+   "{B} a man, your husband; you, not described"
+  ]
+ }
+]

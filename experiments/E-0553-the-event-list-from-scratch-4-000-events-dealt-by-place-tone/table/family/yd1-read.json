@@ -2,10 +2,10 @@
  {
   "id": "yd01",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 4,
-  "warm": 4,
-  "fault": "\"as they attack us here\" is clumsy"
+  "warm": 3,
+  "fault": "the milk toast and the trip are only loosely joined"
  },
  {
   "id": "yd03",
@@ -18,50 +18,50 @@
  {
   "id": "yd05",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "does not say who takes the baby into the forest"
- },
- {
-  "id": "yd08",
-  "v": 1,
-  "clear": 4,
-  "sense": 5,
-  "warm": 4,
-  "fault": "\"and come back\" hangs loosely at the end"
- },
- {
-  "id": "yd10",
-  "v": 1,
-  "clear": 5,
-  "sense": 5,
-  "warm": 4,
-  "fault": ""
- },
- {
-  "id": "yd12",
-  "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "why he leaves one trunk is only hinted at"
- },
- {
-  "id": "yd14",
-  "v": 1,
   "clear": 5,
   "sense": 5,
   "warm": 5,
   "fault": ""
  },
  {
-  "id": "yd16",
+  "id": "yd08",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 4,
-  "fault": "\"Time hurries\" is a little vague about faster time"
+  "fault": ""
+ },
+ {
+  "id": "yd10",
+  "v": 1,
+  "clear": 5,
+  "sense": 4,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "yd12",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 4,
+  "fault": ""
+ },
+ {
+  "id": "yd14",
+  "v": 1,
+  "clear": 4,
+  "sense": 4,
+  "warm": 4,
+  "fault": "'He is proud' could mean the baby for a moment"
+ },
+ {
+  "id": "yd16",
+  "v": 1,
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yd18",
@@ -74,10 +74,10 @@
  {
   "id": "yd21",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"A few years here are many there\" needs a second thought"
+  "fault": ""
  },
  {
   "id": "yd23",
@@ -92,16 +92,16 @@
   "v": 1,
   "clear": 5,
   "sense": 4,
-  "warm": 4,
-  "fault": "rocket and goodbye are barely connected"
+  "warm": 3,
+  "fault": "the rocket has little to do with the goodbye"
  },
  {
   "id": "yd29",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "\"in a few of ours\" is a bit knotty"
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yd32",
@@ -115,33 +115,33 @@
   "id": "yd34",
   "v": 1,
   "clear": 5,
-  "sense": 5,
+  "sense": 4,
   "warm": 4,
-  "fault": ""
+  "fault": "sleeping through the loudest party is a little hard to believe"
  },
  {
   "id": "yd36",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
-  "warm": 5,
-  "fault": "the return home is not said outright"
+  "warm": 4,
+  "fault": "the turn from joy to leaving is abrupt"
  },
  {
   "id": "yd38",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"he will meet a grown-up\" is slightly roundabout"
+  "fault": ""
  },
  {
   "id": "yd40",
   "v": 1,
-  "clear": 4,
-  "sense": 4,
+  "clear": 5,
+  "sense": 5,
   "warm": 4,
-  "fault": "an island that rises at high tide needs a second thought"
+  "fault": ""
  },
  {
   "id": "yd42",
@@ -154,26 +154,26 @@
  {
   "id": "yd44",
   "v": 1,
-  "clear": 4,
-  "sense": 5,
-  "warm": 4,
-  "fault": "\"Nobody fights there, as we do here\" is clumsy"
- },
- {
-  "id": "yd46",
-  "v": 1,
   "clear": 5,
   "sense": 5,
   "warm": 5,
   "fault": ""
  },
  {
-  "id": "yd48",
+  "id": "yd46",
   "v": 1,
   "clear": 5,
   "sense": 5,
   "warm": 4,
   "fault": ""
+ },
+ {
+  "id": "yd48",
+  "v": 1,
+  "clear": 4,
+  "sense": 4,
+  "warm": 4,
+  "fault": "'Years are shorter there' is a vague way to say time runs faster"
  },
  {
   "id": "yd51",
@@ -188,16 +188,16 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
+  "warm": 4,
   "fault": ""
  },
  {
   "id": "yd55",
   "v": 1,
-  "clear": 4,
-  "sense": 3,
-  "warm": 4,
-  "fault": "a northerner baby who has never seen snow seems odd"
+  "clear": 5,
+  "sense": 5,
+  "warm": 5,
+  "fault": ""
  },
  {
   "id": "yd57",
@@ -218,13 +218,21 @@
  {
   "id": "yd62",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"Time there runs far ahead of ours\" is less plain than faster"
+  "fault": ""
  },
  {
   "id": "yd64",
+  "v": 1,
+  "clear": 5,
+  "sense": 4,
+  "warm": 4,
+  "fault": "the father's love is told more than shown"
+ },
+ {
+  "id": "yd67",
   "v": 1,
   "clear": 5,
   "sense": 5,
@@ -232,26 +240,18 @@
   "fault": ""
  },
  {
-  "id": "yd67",
-  "v": 1,
-  "clear": 4,
-  "sense": 4,
-  "warm": 4,
-  "fault": "\"did not mind, because he had to say goodbye\" is an odd link"
- },
- {
   "id": "yd69",
   "v": 1,
-  "clear": 4,
+  "clear": 5,
   "sense": 5,
   "warm": 5,
-  "fault": "\"all he has for his lamp\" is unclear about whose lamp"
+  "fault": ""
  },
  {
   "id": "yd71",
   "v": 1,
   "clear": 4,
-  "sense": 5,
+  "sense": 4,
   "warm": 5,
   "fault": "the fire priests come from nowhere"
  },
@@ -284,7 +284,7 @@
   "v": 1,
   "clear": 5,
   "sense": 5,
-  "warm": 5,
+  "warm": 4,
   "fault": ""
  },
  {

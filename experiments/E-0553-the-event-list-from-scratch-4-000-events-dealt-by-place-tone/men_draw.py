@@ -2,7 +2,7 @@
 Order: raw/men/first.txt (a random sample to look at), then the rest by chance. Each picture: PNG to /home/irvan/airaider-events-png (for Google Drive), WebP (quality 95) to the final set, marked "men" in drawn.json.
 SET=pair GATE=table/art/same python3 men_draw.py LANES: the men-only and women-only pictures together (same.py), marked "pair".
 SET=mixed python3 men_draw.py LANES: the other mixed pictures (mixed.py), the same way from raw/mixed/, marked "mixed", PNGs to /home/irvan/airaider-events-png-mixed.
-Finished ones are skipped: the same line goes on after a stop, and picks up prompts added meanwhile. Starts nothing new at 95% of the Codex week (D-1103 point 3862; UPTO), under 5 GB on /mnt/work or 20 GB on /home, or while raw/men/STOP exists. A usage limit waits 15 minutes; a refusal goes to raw/men/failed.json."""
+Finished ones are skipped: the same line goes on after a stop, and picks up prompts added meanwhile. Starts nothing new at 98% of the Codex week (UPTO), under 5 GB on /mnt/work or 20 GB on /home, or while raw/men/STOP exists. A usage limit waits 15 minutes; a refusal goes to raw/men/failed.json."""
 import json, os, random, re, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
@@ -42,7 +42,7 @@ def guard():
     while True:
         try:
             u = int(re.search(r'"usedPercent": (\d+)', subprocess.run(['python3', 'codexleft.py'], capture_output=True, text=True, timeout=60).stdout)[1]); a, h = (shutil.disk_usage(x).free >> 30 for x in ('/mnt/work', '/home')); say('used', u, '%, free', a, 'and', h, 'GB, drawn', n[0])
-            if u >= int(os.environ.get("UPTO", 95)) or a < 5 or h < 20: open(STOP, 'w').write(f'{u}% {a} {h}')
+            if u >= int(os.environ.get("UPTO", 98)) or a < 5 or h < 20: open(STOP, 'w').write(f'{u}% {a} {h}')
         except Exception as x: say('guard', repr(x)[:80])
         time.sleep(300)
 if __name__ == '__main__':
