@@ -18,7 +18,7 @@ Nothing in the state. It owns the list in part 8 and three derived values (part 
 
 | Command | Refused when | Costs | Taken back |
 |---|---|---|---|
-| `EndWeek` | Never (2899: "End Week always works"). See part 13 for the manpower limit | nothing | No |
+| `EndWeek` | only over the manpower limit, with that reason (1121; part 13); else never (2899: "End Week always works") | nothing | No |
 
 - **A quest is picked, but the squad is not full:** the week ends without a quest, and nobody leaves (v5 `endWeek`). The page "End the week?" says so first of all.
 - It runs in the background, on a reader of its own. The screens show the old state and play its facts one after another (foundations, section 3).

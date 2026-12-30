@@ -1,0 +1,60 @@
+{
+ "ids": [
+  "e5940-1",
+  "e5940-2",
+  "e5941-1",
+  "e5941-2",
+  "e5942-1",
+  "e5942-2",
+  "e5943-1",
+  "e5943-2",
+  "e5944-1",
+  "e5944-2",
+  "e5945-1",
+  "e5945-2",
+  "e5946-1",
+  "e5946-2",
+  "e5947-1",
+  "e5947-2",
+  "e5948-1",
+  "e5948-2",
+  "e5949-1",
+  "e5949-2",
+  "e5950-1",
+  "e5950-2",
+  "e5951-1",
+  "e5951-2",
+  "e5952-1",
+  "e5952-2",
+  "e5953-1",
+  "e5953-2",
+  "e5954-1",
+  "e5954-2",
+  "e5955-1",
+  "e5955-2",
+  "e5956-1",
+  "e5956-2",
+  "e5957-1",
+  "e5957-2",
+  "e5958-1",
+  "e5958-2",
+  "e5959-1",
+  "e5959-2",
+  "e5960-1",
+  "e5960-2",
+  "e5961-1",
+  "e5961-2",
+  "e5962-1",
+  "e5962-2"
+ ],
+ "faults": [
+  {
+   "id": "e5945-1",
+   "fault": "The two walk towards us, but the fort is ahead of them, so it would be behind the viewer; drawn behind them, it looks as if they are leaving home instead of coming back",
+   "set": {
+    "view": "medium, from the side and slightly behind, faces turned to each other, the fort ahead of them"
+   },
+   "serious": 2
+  }
+ ]
+}

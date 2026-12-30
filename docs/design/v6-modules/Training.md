@@ -46,7 +46,7 @@ All free, only while planning, changed or stopped at any time without loss.
 | teacher isn't better: their own level in that skill isn't above the pupil's | |
 | the target is not above the pupil's level, or above the teacher's | |
 
-Both keep their job. Somebody away or marked to leave may be named; the lesson waits.
+Both keep their job. Somebody away may be named; the lesson waits. Somebody marked to leave may be too: they learn or teach until they go *(Claude's)*.
 
 ## 4. Calls
 

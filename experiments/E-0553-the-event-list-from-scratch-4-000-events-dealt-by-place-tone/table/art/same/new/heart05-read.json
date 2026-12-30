@@ -1,0 +1,118 @@
+{
+ "ids": [
+  "e5871-1",
+  "e5871-2",
+  "e5872-1",
+  "e5872-2",
+  "e5873-1",
+  "e5873-2",
+  "e5874-1",
+  "e5874-2",
+  "e5875-1",
+  "e5875-2",
+  "e5876-1",
+  "e5876-2",
+  "e5877-1",
+  "e5877-2",
+  "e5878-1",
+  "e5878-2",
+  "e5879-1",
+  "e5879-2",
+  "e5880-1",
+  "e5880-2",
+  "e5881-1",
+  "e5881-2",
+  "e5882-1",
+  "e5882-2",
+  "e5883-1",
+  "e5883-2",
+  "e5884-1",
+  "e5884-2",
+  "e5885-1",
+  "e5885-2",
+  "e5886-1",
+  "e5886-2",
+  "e5887-1",
+  "e5887-2",
+  "e5888-1",
+  "e5888-2",
+  "e5889-1",
+  "e5889-2",
+  "e5890-1",
+  "e5890-2",
+  "e5891-1",
+  "e5891-2",
+  "e5892-1",
+  "e5892-2",
+  "e5893-1",
+  "e5893-2"
+ ],
+ "faults": [
+  {
+   "id": "e5876-2",
+   "fault": "The story has Isaura keeping the guard busy with beer, but the plan has her keeping lookout alone and the guard is nowhere in the picture.",
+   "set": {
+    "view": "sisters close in front, Isaura and one guard drinking at the far end of the passage",
+    "behind": "a few",
+    "others": [
+     "westerner"
+    ],
+    "people": [
+     [
+      "Isaura, the charming thrall, further back, pouring beer for the guard",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "wavy violet hair, dark dragon horns and a thick purple dragon tail covered in scales, with a low crest along the top"
+     ],
+     [
+      "the elder sister",
+      "northerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the younger sister, a grown woman",
+      "northerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5891-1",
+   "fault": "The story turns on the old family tailor who serves Mogrim like a lord, but he is missing from people.",
+   "set": {
+    "view": "medium, towards the mirror, the tailor measuring Mogrim",
+    "people": [
+     [
+      "Lucan, the former noble",
+      "elf",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "Mogrim, the ugly merc, a lumpy scarred face and broken tusk",
+      "orc",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "the old family tailor, white-haired, with a measuring tape",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

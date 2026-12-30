@@ -141,7 +141,7 @@ No step of its own. Quests runs it inside its walk (`RoomPlayed`). **Dice:** pur
 16. **Burning and poison:** the ability's second share, paid in three equal parts at the next three whole seconds. The mod Poisonous adds its share of the hit the same way. (`dotSeconds`) *Test:* hit 60, 44.4%: 26.64, so 8.88 three times.
 17. **Push back:** the target is ready later, by 10% of the user's cooldown. **Weak:** hits 15% less. **Mark:** takes 10% more. Both last one cooldown of the user, in real time. The mods Stunning and Weakening do the same to the front one, Weakening for three quarters of a cooldown.
 18. **For one's own side:** Block takes 20% of the user's damage in one cooldown off the next hit (Wall 40%); Brace makes the next hit 10% smaller; Heal the most hurt; Ward shields the front; Rally brings the others' next act nearer by 10% of the cooldown; Inspire gives all others, Empower the front one, +15% damage for one cooldown of the user. **A Spirit fighter is never helped by another; they help themselves.** (D-0556) Sizes: `data/foes.json`.
-19. **Spikes:** the first blow the user takes at the front after its own act is given back at 35% of its hit.
+19. **Spikes:** the first blow the user takes, wherever they stand, after its own act is given back at 35% of its hit.
 20. **Nobody dodges.** (108)
 
 **The clock**
@@ -177,7 +177,7 @@ No step of its own. Quests runs it inside its walk (`RoomPlayed`). **Dice:** pur
 
 The item that answers also gives the squad × 1.8225 damage. (`t4Gain`) Only its class may carry an item of tier 3 or 4.
 
-25. **Items work for the squad** even when the one carrying them is down, once a quest for draught and salts: the **Healing draught** heals 30% the first time its carrier is under half HP; **Smelling salts** set them up at 10% instead of falling, with no wound. (`P.items`)
+25. **Items against a mod or an element and the elite items work for the whole squad,** even when the one carrying them is down. **The others serve their carrier alone,** draught and salts once a quest: the **Healing draught** heals 30% the first time its carrier is under half HP; **Smelling salts** set them up at 10% instead of falling, with no wound. (`P.items`)
 
 **Making the foes** (R93 to R101; `fight/foes.ts`)
 

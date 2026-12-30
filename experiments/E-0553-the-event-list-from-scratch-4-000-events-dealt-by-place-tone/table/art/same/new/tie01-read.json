@@ -1,0 +1,91 @@
+{
+ "ids": [
+  "n0005t2-2",
+  "n0005t2b-2",
+  "n0005t3-2",
+  "n0005t3b-2",
+  "n0005t4-2",
+  "n0005t4b-2",
+  "n0010t2-2",
+  "n0010t2b-2",
+  "n0010t3b-2",
+  "n0010t4-2",
+  "n0010t4b-2",
+  "n0022t2-2",
+  "n0022t2b-2",
+  "n0022t3b-2",
+  "n0022t4-2",
+  "n0022t4b-2",
+  "n0026t2-2",
+  "n0026t2b-2",
+  "n0026t3-2",
+  "n0026t3b-2",
+  "n0026t4-2",
+  "n0026t4b-2",
+  "n0034t2-2",
+  "n0034t2b-2",
+  "n0034t3-2",
+  "n0034t3b-2",
+  "n0034t4-2",
+  "n0034t4b-2",
+  "n0043t2-2",
+  "n0043t2b-2",
+  "n0043t3-2",
+  "n0043t3b-2",
+  "n0043t4-2",
+  "n0043t4b-2",
+  "n0065t2-2",
+  "n0065t2b-2",
+  "n0065t3-2",
+  "n0065t3b-2",
+  "n0065t4-2",
+  "n0065t4b-2",
+  "n0069t2-2",
+  "n0069t2b-2",
+  "n0069t3-2",
+  "n0069t3b-2",
+  "n0069t4-2"
+ ],
+ "faults": [
+  {
+   "id": "n0005t3b-2",
+   "fault": "The story turns on the statue's frown, but the view from behind its shoulder hides its face.",
+   "set": {
+    "view": "medium, from the side, the statue's frowning face and the merc both in view"
+   },
+   "serious": 2
+  },
+  {
+   "id": "n0022t2b-2",
+   "fault": "The thrall wears an embroidered dress and no collar, cuff or cord, so she looks like a free musician.",
+   "set": {
+    "people": [
+     [
+      "the thrall, 36, playing the fiddle, eyes closed, in an old embroidered dress and a plain iron collar",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0022t4b-2",
+   "fault": "The only person is a thrall, but nothing on her shows it: in a floury apron she looks like a free baker at rest.",
+   "set": {
+    "people": [
+     [
+      "the thrall, 32, in a floury work apron and thin iron wrist cuffs, leaning back, the cloth over her face",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

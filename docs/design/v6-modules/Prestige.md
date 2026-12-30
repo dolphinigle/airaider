@@ -131,7 +131,7 @@ Rewards are not opened here, so nothing is thrown: a chest, a recruit, a relic g
 | 20 | Legendary | 94 | 3,987 | 37 | 4★ relic |
 | 21 | Legends Tier 1 | 100 | 4,895 | 39 | 4★ relic |
 
-From tier 9 on each also gives one rare item (*Raise a skill*, *Trade attributes*, *Reroll attack*, *Annul*, *Add a skill*). Rungs are counted from 1. **Box rungs stand between these:** a chest at 11, 83, 417, 1,680 and 5,292 Prestige, 1★ to 5★, worth 9, 68, 307, 738 and 2,853 gold; no manpower, and they are not counted in the numbers above.
+From tier 9 on they also give rare items, exactly v5's (`rung(k).extra`, ladder.ts): 9 Raise main skill 2½★; 10 Raise any 2½★; 11 Raise main 3★; 12 Raise any 3★, trade; 13 Raise main 3½★, reroll; 14 Raise any 3½★, trade; 15 Raise main 4★, reroll; 16 Raise any 4★, Annul; 17 Raise main 4½★, add a craft skill 1★; 18 Raise any 4½★, add a martial skill 1★; 19 Raise main 5★, add a craft skill 3★, trade; 20 Raise any 5★, add a martial skill 3★, reroll, Annul; 21 none (*Raise a skill*, *Trade attributes*, *Reroll attack*, *Annul*, *Add a skill*). Rungs are counted from 1. **Box rungs stand between these:** a chest at 11, 83, 417, 1,680 and 5,292 Prestige, 1★ to 5★, worth 9, 68, 307, 738 and 2,853 gold; no manpower, and they are not counted in the numbers above.
 
 **Which chapter of the Journal each building opens** (FT-149; 2973 to 2995, 3224). The chapter is kept across games by the Profile; the bonus beside it starts at nothing in each game.
 
@@ -155,7 +155,7 @@ Every worked example is worked out by hand from v5's code and numbers.
 **Held**
 
 1. **Held is counted anew every week and never saved up:** what the Gate gives, and what the ten Prestige buildings made this week; the sum rounded down. (D-0292, 1826) **A building: 10 for each WP of the work done there.** Nobody at work, nothing. (D-0665, D-0666; `buildingPerW`) **The Gate: 10 / 20 / 30 / 40 by its tier.** (2738) Owning buildings, upgrades or relics gives none. (D-0363, D-0606, 1260) *Test:* one Librarian with Lore 3 does 1 + 0.5 × 2 = 2.00 WP, with no Effectiveness: 20 + the Gate's 10 = 30.
-2. **"Held at home" is the same with everybody at their job;** the higher of the two counts for the ladder's manpower and for raids, so a week on a quest costs neither. (609, D-1076) *Test:* held 46 with all at home; that Librarian on the quest: held 26, at home 46.
+2. **"Held at home" is the same with everybody at their job;** the higher of the two counts for the rungs reached, so for the ladder's manpower, the tier and raids: a week on a quest costs none of them. (609, D-1076) *Test:* held 46 with all at home; that Librarian on the quest: held 26, at home 46.
 
 **In use**
 
@@ -167,7 +167,7 @@ Every worked example is worked out by hand from v5's code and numbers.
 5. **When held reaches a rung for the first time, its reward is paid, once.** Losing Prestige takes no reward back. Several at once: all, in order. (D-0367) *Test:* held 0 → 30: rungs 22, 25 and 28 and the box at 11. Limit 6, tier 3. Down to 20 and up to 30 again: nothing.
 6. **The manpower limit is 5, and the manpower of every rung that is paid and still reached by "held at home"** (or, in a grace week, of every rung paid); 40 with all 105. Easy +2, Normal +1, Hard 0. (D-0813, D-1076, 609, 612; `P.prestige.manpower`, `P.difficulty`) A thrall counts half. Over it nobody leaves; the last ones have nothing to do. (1031; Work) *Test:* 46 held: 8 rungs, with 3 manpower: 8. Falls to 40, no grace: 6 rungs, 2 manpower: 7.
 7. **Past the last rung its step repeats.** (D-0815) *Claude's: v6 writes no rule for it until tiers 22 to 30 exist.*
-8. **The tier is that of the highest rung reached now.** It sets the level of the world: tier 7 means level 7 quests, requests and raids. It falls when Prestige falls. (1603)
+8. **The tier is that of the highest rung reached now,** by rule 2's count. It sets the level of the world: tier 7 means level 7 quests, requests and raids. It falls when Prestige falls. (1603)
 9. **A new highest tier has its event, and the rewards of its first rung come with it,** not before. Two tiers at once: two events, one a week. The other rungs pay at once. (1604, 1630, 3435) *Test:* 0 → 30 in week 3: tiers 2 and 3. Paid now: the box and the rung of 25. The 1★ potion comes with the first event, the 5★ recruit with the second, a week later at the earliest.
 10. **A captive as a reward is a recruit while no Prison stands.** (D-0428)
 

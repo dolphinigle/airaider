@@ -92,14 +92,14 @@ An item's row holds a list of **effects** of the shared language and a **conditi
 | **Risky star,** of one skill or any | the same | 50% +½★, 50% −½★, never under the skill's least star (`volatileUp`) |
 | **Add a craft skill** | merc, thrall with fewer than 3 skills of the fifteen specific ones (`craftMax`) | one they lack, at random |
 | **Add a fighting skill** | merc, thrall with none | one of the four, even |
-| **Risky new skill** | merc, thrall with something to add | adds one they lack (a fighting one only while they hold fewer than two); a random other one goes, never the main skill, never Nature, Athletics or Survival |
+| **Risky new skill** | merc, thrall with something to add | adds one they lack (a fighting one only while they hold fewer than two); a random other one goes, never the main skill, never Nature or Athletics |
 | **Book of one skill** | merc, thrall, captive who has it | XP |
 | **Book of a random skill** | the same, any | XP into a random skill they hold |
 | **Book of any skill** | the same, player picks | XP |
 | **Attribute trade** | merc, thrall, captive | one attribute +1, another −1 |
 | **Healing potion** | merc, thrall with an injury of its star or less | that injury goes, whole; player picks |
 | **New attack** | merc, thrall | Units deals the attack again; a style stays |
-| **Forget a skill** | merc, thrall with three skills of 1½★ or more | one at random goes, never the main one, never Nature, Athletics, Survival (3262, 3847) |
+| **Forget a skill** | merc, thrall with three skills of 1½★ or more | one at random goes, never the main one, never Nature or Athletics (3262, 3847, 3903) |
 | **Reroll orb** | relic (Relics decides) | all its effects are drawn again (`RerollRelic`) |
 | **Exalt orb** | relic with a free place | one more effect (`ExaltRelic`) |
 
@@ -107,7 +107,7 @@ An item's row holds a list of **effects** of the shared language and a **conditi
 
 - *Raise Cooking 3★ on Cooking 2★ level 7: 2½★, still level 7. On Cooking 3★: refused, "already 3★".*
 - *Risky star 4★ on Magic 2★: up to 2½★, or stays at 2★ (its least).*
-- *Forget a skill on somebody with Melee 3★ (main), Cooking 2★, Lore 2★ and the three common ones: Cooking or Lore, 50% each. With only Melee and Cooking: refused, "fewer than three skills".*
+- *Forget a skill on somebody with Melee 3★ (main), Cooking 2★, Lore 2★ and the two common ones: Cooking or Lore, 50% each. With only Melee and Cooking: refused, "fewer than three skills".*
 
 **A new skill's star:** the curve everybody is made with, begun at the item's star, at least the skill's least star; level 1. *Item 3★, Alchemy: 3★ or more, each half step 0.4 times as likely.*
 

@@ -1,0 +1,60 @@
+{
+ "ids": [
+  "e6515-1",
+  "e6515-2",
+  "e6516-1",
+  "e6516-2",
+  "e6517-1",
+  "e6517-2",
+  "e6518-1",
+  "e6518-2",
+  "e6519-1",
+  "e6519-2",
+  "e6520-1",
+  "e6520-2",
+  "e6521-1",
+  "e6521-2",
+  "e6522-1",
+  "e6522-2",
+  "e6523-1",
+  "e6523-2",
+  "e6524-1",
+  "e6524-2",
+  "e6525-1",
+  "e6525-2",
+  "e6526-1",
+  "e6526-2",
+  "e6527-1",
+  "e6527-2",
+  "e6528-1",
+  "e6528-2",
+  "e6529-1",
+  "e6529-2",
+  "e6530-1",
+  "e6530-2",
+  "e6531-1",
+  "e6531-2",
+  "e6532-1",
+  "e6532-2",
+  "e6533-1",
+  "e6533-2",
+  "e6534-1",
+  "e6534-2",
+  "e6535-1",
+  "e6535-2",
+  "e6536-1",
+  "e6536-2",
+  "e6537-1",
+  "e6537-2"
+ ],
+ "faults": [
+  {
+   "id": "e6525-1",
+   "fault": "The two are coming home and are just before the gate, but the view puts the gate far behind them, so they seem to be leaving the fort",
+   "set": {
+    "view": "the couple close, side view, walking towards the open gate just ahead of them"
+   },
+   "serious": 2
+  }
+ ]
+}

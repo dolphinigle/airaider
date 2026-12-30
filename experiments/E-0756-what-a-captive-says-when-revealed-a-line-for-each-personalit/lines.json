@@ -68,21 +68,121 @@
    "man": "I had a deer in sight, and your lot scared it off!",
    "woman": "Leave me in any forest and I'll manage. I don't need your roof."
   },
-  "Melee": {
-   "man": "That fight isn't over. I only stopped because there were too many of you.",
-   "woman": "Did they tell you how many of them I knocked down?"
+  "Melee: Two-handed heavy": {
+   "man": "It'd take two of you to lift what I fight with.",
+   "woman": "I swing a hammer bigger than you are. Do you really want me angry?"
   },
-  "Ranged": {
-   "man": "If I'd seen you coming, you'd never have got near me.",
-   "woman": "I never miss. Think about that before you hand me anything."
+  "Melee: Two-handed graceful": {
+   "man": "It takes both hands and ten years to learn the longsword. You'd never manage.",
+   "woman": "I practise my sword steps every morning. You can keep out of my way."
   },
-  "Magic": {
-   "man": "Yes, I do magic. No, I won't do tricks for you.",
-   "woman": "My magic is mine. You can't just pull a cover off and own it."
+  "Melee: Polearm": {
+   "man": "That's close enough. I like people at the far end of a spear.",
+   "woman": "I've stopped a charging horse with a pike. You'll be no trouble."
   },
-  "Spirit": {
-   "man": "I pray every morning, and you won't stop me.",
-   "woman": "The spirits come when I ask nicely. They won't come for you."
+  "Melee: Weapon and shield": {
+   "man": "I held a bridge alone once, behind one shield. You don't scare me.",
+   "woman": "I've had my shield up since I was twelve. You won't get round me."
+  },
+  "Melee: Dual wield": {
+   "man": "Watch my left hand as well. It's just as good with a blade.",
+   "woman": "Two swords, and I'm quick with both. Ask the ones who grabbed me."
+  },
+  "Melee: Single weapon": {
+   "man": "One sword, one hand. That's all I'd need to beat you.",
+   "woman": "I never needed a shield, and I don't need your pity either."
+  },
+  "Melee: Unarmed": {
+   "man": "Hide every weapon you've got. I only ever use my fists.",
+   "woman": "I've thrown men twice your size over my shoulder. Want a go?"
+  },
+  "Melee: Natural weapons": {
+   "man": "Yes, I bite. No, I won't promise to stop.",
+   "woman": "I was born with everything I need to fight. Try taking that away."
+  },
+  "Melee: Beast form": {
+   "man": "I turn into something much bigger when I'm angry. And I'm angry.",
+   "woman": "There's a beast in me, and it liked being grabbed even less."
+  },
+  "Melee: Unorthodox": {
+   "man": "Sword school threw me out for fighting my own way. Rules don't suit me.",
+   "woman": "Give me anything out of your shed and I'll fight my way out."
+  },
+  "Ranged: Bow": {
+   "man": "Put me on a hill with a bow and you'd never get near me.",
+   "woman": "I ran out of arrows. That's the only reason I'm standing here."
+  },
+  "Ranged: Crossbow": {
+   "man": "I'm slow to load a crossbow, but I don't miss. Think about that.",
+   "woman": "A crossbow bolt goes through good armour. I'd remember that, if I were you."
+  },
+  "Ranged: Throwing": {
+   "man": "I can hit an apple from across a yard. Your head's bigger.",
+   "woman": "Don't leave anything lying about. If I can lift it, I can throw it."
+  },
+  "Ranged: Firearm": {
+   "man": "My ears are still ringing from my last shot, so speak up!",
+   "woman": "If my powder's got wet, I'm blaming you. That took me weeks to make!"
+  },
+  "Ranged: Unorthodox": {
+   "man": "What I throw looks silly, I know. It still hits every time.",
+   "woman": "Every fair back home has banned me from the throwing games. I always win."
+  },
+  "Magic: Fire": {
+   "man": "I could set your boots on fire from here. I'm thinking about it.",
+   "woman": "I'm a fire mage in a very bad mood. Have you got buckets?"
+  },
+  "Magic: Frost": {
+   "man": "You'll get nothing warm from me. I'm a frost mage, and I'm furious.",
+   "woman": "I froze a whole lake once, just to cross it. You can't stop me."
+  },
+  "Magic: Lightning": {
+   "man": "Feel your hair standing up? That's me, and I'm not even trying.",
+   "woman": "There'll be thunder if I get any angrier. I mean that, I do lightning."
+  },
+  "Magic: Dark": {
+   "man": "I know a curse that lasts nine years. Mind how you talk to me.",
+   "woman": "I'm not scared of the dark. The shadows here will be on my side."
+  },
+  "Magic: Elemental": {
+   "man": "Storm or stone, something always answers when I call. You won't like it.",
+   "woman": "I can make it rain on your bed all week. I'm very tempted."
+  },
+  "Magic: Blood": {
+   "man": "One drop of my own blood, and I could flatten you. So step back.",
+   "woman": "A cut doesn't frighten me. I do my best magic with one."
+  },
+  "Magic: Unorthodox": {
+   "man": "You'll never guess how my magic works, and I'm not going to tell you.",
+   "woman": "Don't you dare call my magic a trick. It's real, and it works."
+  },
+  "Spirit: Fae": {
+   "man": "The fairies like me. They won't like you, and they hold grudges.",
+   "woman": "The fairies wanted honey from me tonight. You can explain why it's late!"
+  },
+  "Spirit: Holy": {
+   "man": "I'll say my prayers tonight, same as always. You're not getting a mention.",
+   "woman": "I pray for everybody. With you, I'll be doing it through my teeth."
+  },
+  "Spirit: Nature": {
+   "man": "My river floods when I ask it nicely. Be glad it isn't here.",
+   "woman": "I was talking to a very old tree when they grabbed me. How rude!"
+  },
+  "Spirit: Faith": {
+   "man": "My people's gods are older than your walls. I'll answer to them, not you.",
+   "woman": "My gods have seen my people through worse than you. I'm not worried."
+  },
+  "Spirit: Draconic": {
+   "man": "Old dragons answer when I call. Why would I be scared of you?",
+   "woman": "The old dragons never knelt to anyone. They taught me the same."
+  },
+  "Spirit: Animal companion": {
+   "man": "My animal only listens to me. Shout all you want, it won't obey you.",
+   "woman": "If anyone's hurt my animal, you'll have me to deal with. Understood?"
+  },
+  "Spirit: Unorthodox": {
+   "man": "I'm telling my grandmother about this. She's dead, but she still comes when called.",
+   "woman": "This place must have ghosts. I'll be asking them what you're really like."
   }
  },
  "Menacing": {
@@ -154,21 +254,121 @@
    "man": "I can wait days beside a snare. This is no trouble.",
    "woman": "You came through wet grass this morning. You leave such clear tracks."
   },
-  "Melee": {
-   "man": "You're standing very close to me. I don't mind if you don't.",
-   "woman": "You've put your best fighter by the door. That's sweet of you."
+  "Melee: Two-handed heavy": {
+   "man": "May I hold something heavy? My hands feel so empty.",
+   "woman": "I'm good with a very big axe. I always say excuse me first."
   },
-  "Ranged": {
-   "man": "What a long, open yard. You can see everyone from here.",
-   "woman": "I never miss, you know. I just like to take my time."
+  "Melee: Two-handed graceful": {
+   "man": "A long blade hums when I swing it. It's such a pretty sound.",
+   "woman": "Do you dance? I'd need a long blade and a clear floor."
   },
-  "Magic": {
-   "man": "Please, don't be nervous. I only use magic when I mean to.",
-   "woman": "I can light a candle from across the room. Candles are only practice."
+  "Melee: Polearm": {
+   "man": "With a good long spear, I hardly ever get my boots dirty.",
+   "woman": "Put me on your gate with a spear. You'll have no more visitors."
   },
-  "Spirit": {
-   "man": "I said a little prayer for you just now. You'll notice it.",
-   "woman": "Somebody is standing behind you. No, you won't see them."
+  "Melee: Weapon and shield": {
+   "man": "Go on, you hit first. I always let people hit first.",
+   "woman": "I do like a shield. You can get right up close and say hello."
+  },
+  "Melee: Dual wield": {
+   "man": "You're watching my right hand. The left is just as good.",
+   "woman": "I'd ask you for a knife, but then I'd only want another."
+  },
+  "Melee: Single weapon": {
+   "man": "I fight with one hand. I like to hold on with the other.",
+   "woman": "One small blade is plenty for me. You'd hardly miss it."
+  },
+  "Melee: Unarmed": {
+   "man": "You can keep your swords. I never learned to use one.",
+   "woman": "What soft hands you have. Mine have broken a good many things."
+  },
+  "Melee: Natural weapons": {
+   "man": "They told you I was unarmed, didn't they? Bless them.",
+   "woman": "Come and look closely. You'll see why I never needed a sword."
+  },
+  "Melee: Beast form": {
+   "man": "I'm the polite one. You'll meet the other one later.",
+   "woman": "I'm quite calm. If I weren't, I'd be much bigger."
+  },
+  "Melee: Unorthodox": {
+   "man": "You'd laugh if you saw what I fight with. People do, at first.",
+   "woman": "Lend me anything you like, a ladle even. I'll make it work."
+  },
+  "Ranged: Bow": {
+   "man": "You stand so nicely still. Most people move, and I have to wait.",
+   "woman": "What a long, clear view you have here. You must feel very safe."
+  },
+  "Ranged: Crossbow": {
+   "man": "Give me a crossbow and a chair by the window. I'll be no bother.",
+   "woman": "I'm slow with a crossbow. You'd have time to say something."
+  },
+  "Ranged: Throwing": {
+   "man": "Stay there a moment. That's just the distance I like.",
+   "woman": "You can walk away, if you like. I throw very well."
+  },
+  "Ranged: Firearm": {
+   "man": "Do you startle easily? I'm afraid my work is rather loud.",
+   "woman": "I do miss the smell of powder. And how quiet everybody goes after."
+  },
+  "Ranged: Unorthodox": {
+   "man": "I can put out a candle from across a yard. Guess what with.",
+   "woman": "Nobody ever takes my weapon away. They don't know it is one."
+  },
+  "Magic: Fire": {
+   "man": "It's chilly in here. Shall I warm the place up for you?",
+   "woman": "Which of your roofs are straw? No, don't tell me."
+  },
+  "Magic: Frost": {
+   "man": "You're shivering. That may be me, I'm sorry.",
+   "woman": "I'd like a cold room, please. It'll be cold soon anyway."
+  },
+  "Magic: Lightning": {
+   "man": "Do you like storms? I could bring you one.",
+   "woman": "Can you feel your hair lifting? That's only me, being cross."
+  },
+  "Magic: Dark": {
+   "man": "Your shadow keeps leaning towards me. Have you noticed?",
+   "woman": "I haven't cursed anybody today. It's still early, of course."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, wind, stone. You choose, I really don't mind.",
+   "woman": "The wind changed when you looked at me. It's very fond of me."
+  },
+  "Magic: Blood": {
+   "man": "One little cut on my own hand, and I can do dreadful things.",
+   "woman": "My blood does whatever I tell it. Does yours?"
+  },
+  "Magic: Unorthodox": {
+   "man": "Let me show you a trick. Nobody's ever asked to see it twice.",
+   "woman": "My magic looks just like a party game. Would you like to play?"
+  },
+  "Spirit: Fae": {
+   "man": "My little friends don't like this at all. I've asked them to wait.",
+   "woman": "Have you something shiny? My little ones get spiteful without a present."
+  },
+  "Spirit: Holy": {
+   "man": "I've already said a prayer for you. It seemed the right time.",
+   "woman": "The holy light shows me what people are. Come, stand in it."
+  },
+  "Spirit: Nature": {
+   "man": "The trees saw who brought me here. They'll tell me, if I ask.",
+   "woman": "Be kind to the crows here. They tell me things."
+  },
+  "Spirit: Faith": {
+   "man": "My gods are very old. They've been asking me about you.",
+   "woman": "May I put up a little altar? My old gods hate waiting outside."
+  },
+  "Spirit: Draconic": {
+   "man": "Have you ever heard a dragon breathe? I could ask one for you.",
+   "woman": "Something very old answers when I call. It's always hungry, I'm sorry."
+  },
+  "Spirit: Animal companion": {
+   "man": "My friend will come looking for me. Do leave the gate open.",
+   "woman": "My friend only eats when I say so. I've been gone all day."
+  },
+  "Spirit: Unorthodox": {
+   "man": "You'd never guess what I call spirits with. You may have one at home.",
+   "woman": "Please don't laugh at how I call spirits. They think you mean them."
   }
  },
  "Shy": {
@@ -240,21 +440,121 @@
    "man": "I lived in the woods. Um. There weren't so many faces.",
    "woman": "I can light a fire in the rain. Um. That's... that's all. Sorry."
   },
-  "Melee": {
-   "man": "Please don't come closer. I... I do know how to fight. Sorry.",
-   "woman": "I can hold a gate alone. Um. I... I'd like it better alone."
+  "Melee: Two-handed heavy": {
+   "man": "I need lots of room when I swing. Um. So nobody stands close.",
+   "woman": "Everyone looks when I lift a big axe. Um. I wish they wouldn't."
   },
-  "Ranged": {
-   "man": "I'm a good shot. Um. From far away. I like far away.",
-   "woman": "Sorry, I'm shaking. Um. It stops when I'm holding a bow."
+  "Melee: Two-handed graceful": {
+   "man": "My gran taught me the longsword. Um. She said I had light feet.",
+   "woman": "When I've got a staff, I forget people are there. It's... it's lovely."
   },
-  "Magic": {
-   "man": "Um. Please stand back. My magic gets jumpy when I'm scared.",
-   "woman": "I can do magic. Um. Sorry. I should have said that first."
+  "Melee: Polearm": {
+   "man": "Could you stay over there? A spear's length is... it's about right. Sorry.",
+   "woman": "I could guard a gate. Um. With a pike, and nobody too near."
   },
-  "Spirit": {
-   "man": "Sorry, I was praying. Um. I didn't know anyone was there.",
-   "woman": "The spirits say you're... um. Sorry. They say hello."
+  "Melee: Weapon and shield": {
+   "man": "I'm all right behind a shield. Um. It's like having a door.",
+   "woman": "Can I stand in front of somebody? With a shield, I'm... I'm braver."
+  },
+  "Melee: Dual wield": {
+   "man": "Two swords, um... I use two. One never felt safe enough.",
+   "woman": "I never know what to do with my hands. Um. Two knives help."
+  },
+  "Melee: Single weapon": {
+   "man": "I'm good with a sword. Just... just the one. Nothing fancy.",
+   "woman": "I won a sword fight once. Um. They all clapped. It was awful."
+  },
+  "Melee: Unarmed": {
+   "man": "Please don't grab me. I... I throw people. I don't mean to.",
+   "woman": "Sorry about my fists. They go up by themselves when I'm scared."
+  },
+  "Melee: Natural weapons": {
+   "man": "Sorry, did I growl? Um. I only bite in fights.",
+   "woman": "I fight like a cat does. Um. Mostly I'd rather hide under something."
+  },
+  "Melee: Beast form": {
+   "man": "If I turn into something big, um... please don't run. It's still me.",
+   "woman": "There's a beast in me. Um. She isn't shy at all. Sorry."
+  },
+  "Melee: Unorthodox": {
+   "man": "I was too shy to ask for a sword. Um. I use something else.",
+   "woman": "Nobody ever taught me to fight. Um. I just hit them with whatever's there."
+  },
+  "Ranged: Bow": {
+   "man": "I'm good with a bow. Um. I like people better far away.",
+   "woman": "I used to sit in trees with my bow. Nobody ever looks up."
+  },
+  "Ranged: Crossbow": {
+   "man": "I'm slow with a crossbow. Sorry. It's worse if you watch me load.",
+   "woman": "I'm good with a crossbow. Um. I can sit still for hours."
+  },
+  "Ranged: Throwing": {
+   "man": "I fight by throwing things. Um. I hate asking for them back.",
+   "woman": "Give me something to throw. Not at you! Sorry. Just... to show you."
+  },
+  "Ranged: Firearm": {
+   "man": "Guns are loud, I know. Sorry. I always warn people first.",
+   "woman": "Do you have any guns here? Um. I could clean them. I'd like that."
+  },
+  "Ranged: Unorthodox": {
+   "man": "It isn't a proper weapon, what I throw. Um. It does hit, though.",
+   "woman": "I kept the foxes off our hens. Um. I threw all sorts at them."
+  },
+  "Magic: Fire": {
+   "man": "Is it getting hot? Sorry. That's me. Fire comes when I'm nervous.",
+   "woman": "I can light all your candles. From here. I... I needn't come closer."
+  },
+  "Magic: Frost": {
+   "man": "I do ice magic. Um. I could keep your cellar cold, if you like.",
+   "woman": "I like winter. People stay in. I can... I can make it winter."
+  },
+  "Magic: Lightning": {
+   "man": "Don't touch me just yet. You'd get a shock. Um. A real one.",
+   "woman": "I do lightning. Um. Not indoors, though. I'd hate to break your roof."
+  },
+  "Magic: Dark": {
+   "man": "The shadows are with me. Um. They're shy too. Sorry.",
+   "woman": "I know some curses. Um. I've never used one on anybody nice."
+  },
+  "Magic: Elemental": {
+   "man": "I ask for fire and, um... sometimes it snows. It still helps.",
+   "woman": "I can do fire, or ice, or wind. Um. Please, you pick one."
+  },
+  "Magic: Blood": {
+   "man": "It's blood magic, what I do. Only my own blood! Please don't be scared.",
+   "woman": "I know blood magic. Um. I still look away for the cut."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks silly. Um. Could I show you with nobody else there?",
+   "woman": "My spells are a bit strange. Sorry. My teacher used to sigh a lot."
+  },
+  "Spirit: Fae": {
+   "man": "Have you got any honey? Sorry. It's for the fairies. They're cross.",
+   "woman": "The fairies usually talk for me. Um. I think you've frightened them."
+  },
+  "Spirit: Holy": {
+   "man": "I was praying under there. Um. Sorry. I hadn't quite finished.",
+   "woman": "Is there a chapel? Um. A small one. I pray better when it's empty."
+  },
+  "Spirit: Nature": {
+   "man": "Rivers talk to me. Um. I never have to think what to say.",
+   "woman": "I asked the trees for help. Um. They're slow. They might still come."
+  },
+  "Spirit: Faith": {
+   "man": "My gods are old ones. You... you won't know them. They're kind, mostly.",
+   "woman": "Would you mind if I prayed? Sorry. My old gods worry about me."
+  },
+  "Spirit: Draconic": {
+   "man": "There's a dragon who answers me. Um. He does the shouting.",
+   "woman": "Dragons listen to me. I don't know why. I... I only whisper."
+  },
+  "Spirit: Animal companion": {
+   "man": "Was there an animal with me? Please? He's frightened of strangers too.",
+   "woman": "I'm braver with my friend. Um. She's an animal. We don't talk much."
+  },
+  "Spirit: Unorthodox": {
+   "man": "The spirits do come. Just... please don't ask what I call them with.",
+   "woman": "Um. A spirit just said hello to you. Sorry. She's braver than me."
   }
  },
  "Devoted": {
@@ -326,21 +626,121 @@
    "man": "You'll never be cold on the road, master. I can light a fire anywhere.",
    "woman": "Do you like rabbit, master? I'll catch you one for supper."
   },
-  "Melee": {
-   "man": "Stay behind me if there's trouble, master. Please.",
-   "woman": "Do you train in the mornings, master? I'd love to spar with you."
+  "Melee: Two-handed heavy": {
+   "man": "One big swing from me, master, and you'll have room to breathe.",
+   "woman": "Is there ever a door in your way, master? I'll knock it down."
   },
-  "Ranged": {
-   "man": "I'll keep watch for you, master. I can see a long way.",
-   "woman": "Do you like fairs, master? I'd win you every prize at the shooting."
+  "Melee: Two-handed graceful": {
+   "man": "Do you like dancing, master? I fight a bit like that.",
+   "woman": "Are you an early riser, master? You could watch me practise my longsword."
   },
-  "Magic": {
-   "man": "Who fights beside you, master? I know a few spells that would help.",
-   "woman": "Don't be afraid of my magic, master. I'd never hurt you."
+  "Melee: Polearm": {
+   "man": "Nobody will get within ten feet of you, master. I promise.",
+   "woman": "Do riders ever attack you, master? My spear will stop their horses."
   },
-  "Spirit": {
-   "man": "I'll ask the spirits to look after you, master. Every night.",
-   "woman": "I prayed for someone to belong to. Is it you?"
+  "Melee: Weapon and shield": {
+   "man": "Arrows, stones, anything, master. My shield will stop it before it reaches you.",
+   "woman": "Catch your breath whenever you like, master. I'll hold the shield."
+  },
+  "Melee: Dual wield": {
+   "man": "I've got two blades, master, and both of them are yours now.",
+   "woman": "How many enemies do you have, master? I can take two at once."
+  },
+  "Melee: Single weapon": {
+   "man": "I fight with one hand, master. The other's free if you need it.",
+   "woman": "Are you right-handed, master? Then I'll fight on your left."
+  },
+  "Melee: Unarmed": {
+   "man": "You needn't find me a weapon, master. My fists will do.",
+   "woman": "Shall I teach you to throw someone, master? You can practise on me."
+  },
+  "Melee: Natural weapons": {
+   "man": "I do bite, master, but never you. You're safe with me.",
+   "woman": "What should I call you? Is master all right? I'd like that."
+  },
+  "Melee: Beast form": {
+   "man": "If a big beast runs to you in battle, master, it's only me.",
+   "woman": "Are your winters cold, master? I can turn into something big and warm."
+  },
+  "Melee: Unorthodox": {
+   "man": "You can laugh at my weapon, master. I'd love to hear you laugh.",
+   "woman": "I never learned the sword, master, but I'll hit anyone who hurts you."
+  },
+  "Ranged: Bow": {
+   "man": "Go wherever you like, master. My bow will watch over you.",
+   "woman": "Can you shoot a bow, master? I'd love to make your arrows."
+  },
+  "Ranged: Crossbow": {
+   "man": "Stand behind me when I reload, master. I'd hate for you to be hit.",
+   "woman": "Is your gate well guarded, master? I'd sit up there with my crossbow."
+  },
+  "Ranged: Throwing": {
+   "man": "Point at anyone who troubles you, master. I never miss a throw.",
+   "woman": "Do you like apples, master? I'll knock the highest ones down for you."
+  },
+  "Ranged: Firearm": {
+   "man": "Do loud bangs bother you, master? I'll warn you before I shoot.",
+   "woman": "You'll hear my gun from anywhere, master. Then you'll know I'm near."
+  },
+  "Ranged: Unorthodox": {
+   "man": "People stare at what I shoot with, master. I hope you'll like it.",
+   "woman": "Pick something far away, master. You'll be surprised what I hit it with."
+  },
+  "Magic: Fire": {
+   "man": "My fire won't ever touch you, master. I'll be so careful.",
+   "woman": "Do you like candlelight, master? I can light them all without getting up."
+  },
+  "Magic: Frost": {
+   "man": "Have you ever seen snow in summer, master? I'll make you some.",
+   "woman": "My hands are always cold, master, but I'm so glad to meet you."
+  },
+  "Magic: Lightning": {
+   "man": "Are you afraid of thunder, master? It's only me, looking after you.",
+   "woman": "Don't hold my hand just yet, master. I might give you a shock."
+  },
+  "Magic: Dark": {
+   "man": "I'll only curse the people you tell me to, master.",
+   "woman": "Do you have bad dreams, master? The dark listens to me."
+  },
+  "Magic: Elemental": {
+   "man": "Is your bath ever cold, master? I can warm it with my magic.",
+   "woman": "Fire, ice or stone, master? I'll call whichever you like best."
+  },
+  "Magic: Blood": {
+   "man": "Does blood magic frighten you, master? I'd never use it on you.",
+   "woman": "My blood has magic in it, master. I'd like it to keep you safe."
+  },
+  "Magic: Unorthodox": {
+   "man": "Don't worry if my magic looks strange, master. It always works.",
+   "woman": "Nobody believes in my magic until they see it, master. Will you?"
+  },
+  "Spirit: Fae": {
+   "man": "May I tell the fairies about you, master? They'll want to meet you.",
+   "woman": "Have you been unlucky lately, master? I'll ask the fairies to be nicer."
+  },
+  "Spirit: Holy": {
+   "man": "I prayed for somebody kind, master. And here you are.",
+   "woman": "Who looks after you, master? I'll ask the light to help them too."
+  },
+  "Spirit: Nature": {
+   "man": "The birds will tell me if you're in danger, master. I'll come running.",
+   "woman": "Are you fond of fish, master? The river spirits always let me have some."
+  },
+  "Spirit: Faith": {
+   "man": "May I bless you, master? It's an old prayer from my people.",
+   "woman": "Do you have gods of your own, master? Mine will look after you too."
+  },
+  "Spirit: Draconic": {
+   "man": "Even the old dragons would like you, master. I'll ask them to help.",
+   "woman": "What makes you feel brave, master? For me, it's calling on the old dragons."
+  },
+  "Spirit: Animal companion": {
+   "man": "Do you like animals, master? Mine fights beside me, and it'll guard you too.",
+   "woman": "If you're ever lost, master, my animal and I will find you."
+  },
+  "Spirit: Unorthodox": {
+   "man": "Would you like to meet a spirit, master? I'll call you a friendly one.",
+   "woman": "Is there someone you miss, master? The spirits might bring them word."
   }
  },
  "Docile": {
@@ -412,21 +812,121 @@
    "man": "I can sleep outside, master. I'll make a fire, rain's no trouble.",
    "woman": "I can catch us a rabbit, master. Or two, if you're very hungry."
   },
-  "Melee": {
-   "man": "I'll fight whoever you point at, master. Is it anyone here?",
-   "woman": "Sorry, was I glaring? I only fight when I'm told to, master."
+  "Melee: Two-handed heavy": {
+   "man": "I swing the big hammers, master. Tell me when to stop, please.",
+   "woman": "The heaviest axe is usually mine, master. Nobody else wants to carry it."
   },
-  "Ranged": {
-   "man": "Yes, master, I can shoot. You choose the target.",
-   "woman": "I hardly ever miss, master. I'll try to do even better for you."
+  "Melee: Two-handed graceful": {
+   "man": "My teacher said I fight prettily, master. I hope that's all right.",
+   "woman": "I fight with a long staff, master. I won't knock anything over."
   },
-  "Magic": {
-   "man": "I know some magic, master. I won't do any until you say.",
-   "woman": "My spells are quite loud, master. I can do the quieter ones."
+  "Melee: Polearm": {
+   "man": "I'm good with a spear, master. I can keep everyone away from you.",
+   "woman": "Should I guard your door, master? I'm good with a pike."
   },
-  "Spirit": {
-   "man": "I say my prayers at night, master. I can whisper them, if that's better.",
-   "woman": "The spirits are cross about this, master. I'll ask them to be nice."
+  "Melee: Weapon and shield": {
+   "man": "I'd hold a shield for you, master. Over you, mostly.",
+   "woman": "Which side would you like me on, master? My shield covers whoever's beside me."
+  },
+  "Melee: Dual wield": {
+   "man": "I fight with both hands, master. Or just one, if you'd rather.",
+   "woman": "Two swords or two axes, master? I can use whichever you have."
+  },
+  "Melee: Single weapon": {
+   "man": "Any old sword will do for me, master. I'm not fussy.",
+   "woman": "If there's a duel you don't fancy, master, I could go instead."
+  },
+  "Melee: Unarmed": {
+   "man": "You needn't find me a weapon, master. I only use my hands.",
+   "woman": "I know how to throw a big man, master. Gently, if you prefer."
+  },
+  "Melee: Natural weapons": {
+   "man": "Parts of me are sharp, master, for fighting. Shall I file them down?",
+   "woman": "I fight like an animal does, master. I'm very tame otherwise."
+  },
+  "Melee: Beast form": {
+   "man": "I turn into a beast sometimes, master. I'd ask you first.",
+   "woman": "I'm much braver as a beast, master. Shall I change now, or wait?"
+  },
+  "Melee: Unorthodox": {
+   "man": "People laugh at what I fight with, master. You may laugh too.",
+   "woman": "It isn't a proper weapon, what I use. I could learn another, master."
+  },
+  "Ranged: Bow": {
+   "man": "Point at something far away, master. I can hit it with an arrow.",
+   "woman": "I could shoot apples down for you, master. I'd only need a bow."
+  },
+  "Ranged: Crossbow": {
+   "man": "I'm slow with a crossbow, master, but I don't miss. Is slow all right?",
+   "woman": "With a crossbow I wait until I'm told, master. I've never shot early."
+  },
+  "Ranged: Throwing": {
+   "man": "I throw well, master. And I always pick everything up afterwards.",
+   "woman": "I won the throwing contest at our fair, master. I gave the prize back."
+  },
+  "Ranged: Firearm": {
+   "man": "Guns are my trade, master. I'll warn you before the bang.",
+   "woman": "I'm a good shot with a gun, master. Hit them, or just scare them?"
+  },
+  "Ranged: Unorthodox": {
+   "man": "I can knock a hat off with any old rubbish, master. Is that useful?",
+   "woman": "You can pick what I throw at your enemies, master. Spoons are fine."
+  },
+  "Magic: Fire": {
+   "man": "Are you cold, master? I can light a fire with just my fingers.",
+   "woman": "I've never burned anything I wasn't told to, master."
+  },
+  "Magic: Frost": {
+   "man": "I can keep your drinks cold, master. Or freeze somebody, if you say so.",
+   "woman": "It gets chilly when I'm upset, master. Sorry. It'll pass."
+  },
+  "Magic: Lightning": {
+   "man": "Does thunder bother you, master? I could do the lightning more quietly.",
+   "woman": "I only ever hit one tree with my lightning, master. I said sorry."
+  },
+  "Magic: Dark": {
+   "man": "My magic is the dark sort, master. I'll only curse who you say.",
+   "woman": "The shadows do what I ask, master. I'd ask whatever you want."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, wind or stone, master? I'm happy with any of them.",
+   "woman": "At home I lit the stoves and cooled the milk, master. All by magic."
+  },
+  "Magic: Blood": {
+   "man": "My magic takes a drop of blood, master. Only mine, don't worry.",
+   "woman": "It's blood magic I do, master. I'll scrub the floor after, I promise."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks a bit odd, master. Shall I explain it first?",
+   "woman": "Nobody believes it's magic until it works, master. I could show you."
+  },
+  "Spirit: Fae": {
+   "man": "The fairies do me favours, master. I always say thank you.",
+   "woman": "If a fairy pulls your hair, master, I'm sorry. They come when I call."
+  },
+  "Spirit: Holy": {
+   "man": "I was just praying, master. I can put you in, if you like.",
+   "woman": "May the light keep you, master. Was that all right to say?"
+  },
+  "Spirit: Nature": {
+   "man": "The river spirits listen to me, master. I ask them very nicely.",
+   "woman": "If you want firewood, master, I'll ask the trees first. They're very kind."
+  },
+  "Spirit: Faith": {
+   "man": "I pray to the old gods, master. I can do it quietly.",
+   "woman": "My people's gods are very old, master. Would you like them to bless you?"
+  },
+  "Spirit: Draconic": {
+   "man": "Dragons lend me their strength, master. You can tell me where to aim it.",
+   "woman": "An old dragon answers me, master. He's rather loud, I'm sorry."
+  },
+  "Spirit: Animal companion": {
+   "man": "My friend and I fight together, master. He's an animal, but he's very polite.",
+   "woman": "I fight beside an animal, master. He decides, mostly, and I follow."
+  },
+  "Spirit: Unorthodox": {
+   "man": "I never learned the proper prayers, master. Spirits come to me anyway.",
+   "woman": "I call spirits with something from the kitchen, master. I always wash it after."
   }
  },
  "Obsessive": {
@@ -498,21 +998,121 @@
    "man": "Let's go and live in the woods, just us. I'd catch all your dinners.",
    "woman": "I've lived alone in the woods. I don't want to be alone now."
   },
-  "Melee": {
-   "man": "Stand close to me. Nobody gets past me to you.",
-   "woman": "Has anybody hurt you? Tell me who. I'll fight them."
+  "Melee: Two-handed heavy": {
+   "man": "Everyone keeps well back when I swing. You're the only one I'd want near.",
+   "woman": "I can split a gate in two. Don't ever shut one on me."
   },
-  "Ranged": {
-   "man": "I've got good eyes. I'll see you coming from miles off.",
-   "woman": "Give me a bow. Anyone who creeps up on you, I'll drop them."
+  "Melee: Two-handed graceful": {
+   "man": "I practise for hours every morning. Come and watch. Just you, though.",
+   "woman": "Fighting's like dancing, the way I do it. Do you dance? Who with?"
   },
-  "Magic": {
-   "man": "My hands are sparking. They only do that when I really like somebody.",
-   "woman": "I could burn this whole place down. But you're in it, so I won't."
+  "Melee: Polearm": {
+   "man": "I marched in a row of pikes once. I'd rather walk next to you.",
+   "woman": "I'd stand guard at your door with a spear all night. Say yes."
   },
-  "Spirit": {
-   "man": "I prayed for somebody to come. It was you, wasn't it?",
-   "woman": "The spirits said somebody would come. They never said you'd be so lovely."
+  "Melee: Weapon and shield": {
+   "man": "Stand behind my shield with me. There's only room for two.",
+   "woman": "I've held a shield over plenty of people. I wish it had been you."
+  },
+  "Melee: Dual wield": {
+   "man": "I never put my two swords down for anyone. I would for you.",
+   "woman": "I've got two hands and a blade for each. Who's been bothering you?"
+  },
+  "Melee: Single weapon": {
+   "man": "I only need one hand to fight. You could hold the other.",
+   "woman": "One sword's all I've ever needed. One person, too. I think it's you."
+  },
+  "Melee: Unarmed": {
+   "man": "I've broken doors with these hands. I'd be so careful with you.",
+   "woman": "I'll wrestle anyone here for the place next to you. Anyone."
+  },
+  "Melee: Natural weapons": {
+   "man": "I bite, you know. Not you. I'd never bite you.",
+   "woman": "Did I growl? That wasn't at you. It was at them."
+  },
+  "Melee: Beast form": {
+   "man": "When I change, I forget everybody. I wouldn't forget you, I know it.",
+   "woman": "The beast in me doesn't like anybody. It likes you. I can tell."
+  },
+  "Melee: Unorthodox": {
+   "man": "Everyone laughs at what I fight with. You won't, will you?",
+   "woman": "You'd never guess what I fight with. Guess! Stay until you get it."
+  },
+  "Ranged: Bow": {
+   "man": "I can pick out one face across a whole valley. It'll be yours now.",
+   "woman": "I can watch you from ever so far off. Archers have good eyes."
+  },
+  "Ranged: Crossbow": {
+   "man": "A crossbow teaches you to wait. I'd wait all day for you.",
+   "woman": "Put me on your wall with a crossbow. I'll see you coming home."
+  },
+  "Ranged: Throwing": {
+   "man": "I can hit an apple from here. Put one down. Are you watching?",
+   "woman": "I could knock the cup out of anybody's hand. Anybody who drinks with you."
+  },
+  "Ranged: Firearm": {
+   "man": "Guns have left me half deaf. Come closer, I want to hear you.",
+   "woman": "If you ever get lost, I'll fire a gun till you find me."
+  },
+  "Ranged: Unorthodox": {
+   "man": "You'll stare when you see what I shoot with. Good. Keep staring.",
+   "woman": "You'd laugh at what I shoot with. Please do, I want to hear it."
+  },
+  "Magic: Fire": {
+   "man": "I'll light your candles with my fingers. Which window is yours?",
+   "woman": "I burn things when I'm upset. So don't go off with anybody, all right?"
+  },
+  "Magic: Frost": {
+   "man": "I'll freeze the road tonight. Then you can't go anywhere without me.",
+   "woman": "I've always been cold, it's the magic. You're warm, I can feel it."
+  },
+  "Magic: Lightning": {
+   "man": "Did you feel that spark? That was me. No, it was us.",
+   "woman": "It thunders when I miss somebody. You'll hear it when you're away."
+  },
+  "Magic: Dark": {
+   "man": "I can make your shadow tell me where you go. Would you mind?",
+   "woman": "Shadows do as I say. I've told mine to stay next to yours."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, storms, I can do them all. I'll only do your favourite.",
+   "woman": "What weather do you like? I'll ask for it every day, for you."
+  },
+  "Magic: Blood": {
+   "man": "My magic costs me a little blood. For you I wouldn't even feel it.",
+   "woman": "One drop of my blood and I could keep you safe. Let me."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic's a bit odd. I've never shown anyone. Can I show you?",
+   "woman": "My magic looks silly, I know. Don't look at them, look at me."
+  },
+  "Spirit: Fae": {
+   "man": "The fairies want a present for everything. I don't. Just talk to me.",
+   "woman": "The fairies are whispering about you. I told them I saw you first."
+  },
+  "Spirit: Holy": {
+   "man": "I prayed somebody would lift that cover. And look who it is.",
+   "woman": "I used to pray for everybody. From tonight it's only you."
+  },
+  "Spirit: Nature": {
+   "man": "The trees tell me who walks by. I'll only ask about you.",
+   "woman": "The river spirit at home heard all my secrets. Now I'll tell you."
+  },
+  "Spirit: Faith": {
+   "man": "Pray with me tonight. I want the old gods to see us together.",
+   "woman": "My grandmother's gods listen to me. I'm telling them about you right now."
+  },
+  "Spirit: Draconic": {
+   "man": "Dragons never share what they love. I learned that from them.",
+   "woman": "Old dragons answer when I call. Will you come, if I call you?"
+  },
+  "Spirit: Animal companion": {
+   "man": "My animal and I fight together. It'll have to share me now, with you.",
+   "woman": "I only ever had my friend, and animals don't talk. You do. Say something."
+  },
+  "Spirit: Unorthodox": {
+   "man": "Nobody's allowed to touch the thing I call spirits with. You can.",
+   "woman": "Spirits come to me through the oddest thing. They've never mentioned you. Why not?"
   }
  },
  "Still in charge": {
@@ -584,21 +1184,121 @@
    "man": "Too much noise. You'd frighten off every deer. Walk behind me.",
    "woman": "Tonight I'll sleep outdoors. Get a fire going, and don't use wet wood."
   },
-  "Melee": {
-   "man": "I'm not fond of this welcome. Go out and do it again.",
-   "woman": "I spar before lunch. Find me three people who don't bruise easily."
+  "Melee: Two-handed heavy": {
+   "man": "Find me two strong lads to carry my hammer. I only swing it.",
+   "woman": "Show me your biggest axe. If I can lift it easily, it's too small."
   },
-  "Ranged": {
-   "man": "Move to the left, please. You're blocking my view.",
-   "woman": "Clear the yard, please. I always do my target practice at this hour."
+  "Melee: Two-handed graceful": {
+   "man": "Clear the floor. I practise at dawn, and I need room to turn.",
+   "woman": "I fight best to music. My sword takes both hands, so you'll play."
   },
-  "Magic": {
-   "man": "Stand well back when I cast. I can't keep replacing staff.",
-   "woman": "Was that cover your idea? Don't do it again."
+  "Melee: Polearm": {
+   "man": "Stand further back. Further. A good spear needs space, and so do I.",
+   "woman": "Your guards need longer spears. Line them up, and I'll show them how."
   },
-  "Spirit": {
-   "man": "You may show me to my room now. The sunny one.",
-   "woman": "I pray at dawn. Keep everyone quiet, and that includes the chickens."
+  "Melee: Weapon and shield": {
+   "man": "You'll stay on my left, behind the shield. Try not to wander off.",
+   "woman": "Relax, I'll go in front with the shield. You just carry on behind."
+  },
+  "Melee: Dual wield": {
+   "man": "I'll want two good axes. They must match, so take your time choosing.",
+   "woman": "I use both hands in a fight, so you'll have to open the doors."
+  },
+  "Melee: Single weapon": {
+   "man": "One hand is plenty for beating you. We'll have a match after dinner.",
+   "woman": "I only need one hand to fight. Put a drink in the other."
+  },
+  "Melee: Unarmed": {
+   "man": "Put your fists up. No, higher. Dear me, we'll start with the basics.",
+   "woman": "Roll out some mats. I'm going to throw you, and you'll thank me."
+  },
+  "Melee: Natural weapons": {
+   "man": "I fight like a wild animal, so give me a room with strong walls.",
+   "woman": "Knock before you come in. I bite when I'm startled, and I bite hard."
+  },
+  "Melee: Beast form": {
+   "man": "If you hear growling later, that's only me. Leave the big door open.",
+   "woman": "I'll be a beast for some of the afternoon. Carry on as normal."
+  },
+  "Melee: Unorthodox": {
+   "man": "Swords are dull. Tomorrow I'll teach your guards to fight with the kitchen things.",
+   "woman": "Open up your shed. I'll find something silly in there to fight with."
+  },
+  "Ranged: Bow": {
+   "man": "Put a target on the far wall. Further. I'm not a beginner.",
+   "woman": "I'll take your highest tower. I like to see what I'm shooting at."
+  },
+  "Ranged: Crossbow": {
+   "man": "I take my time loading a crossbow. You'll keep the enemy busy until then.",
+   "woman": "Wind my crossbow for me. Use both hands, and don't pull faces."
+  },
+  "Ranged: Throwing": {
+   "man": "Whatever I throw, you fetch. We'll start after lunch, so wear good shoes.",
+   "woman": "Never stand by the door while I practise. I throw things at it."
+  },
+  "Ranged: Firearm": {
+   "man": "Cover your ears when I say so. And keep my powder dry.",
+   "woman": "Warn the neighbours. I shoot on Sundays, and it's terribly loud."
+  },
+  "Ranged: Unorthodox": {
+   "man": "I can hit a bottle with the silliest things. Line some up for me.",
+   "woman": "Keep your broken plates for me. I throw them, and I don't miss."
+  },
+  "Magic: Fire": {
+   "man": "Don't bother with firewood. I'll heat the place myself, just open the windows.",
+   "woman": "Which candles are mine? Never mind, I'll light them all from here."
+  },
+  "Magic: Frost": {
+   "man": "It's far too warm here. I'll freeze a pond, and you'll find some skates.",
+   "woman": "I like my drinks cold. Just bring one, I'll do the ice myself."
+  },
+  "Magic: Lightning": {
+   "man": "Everybody indoors by six, please. I'm having a thunderstorm tonight.",
+   "woman": "Put a tall iron pole in the yard. My lightning needs somewhere to go."
+  },
+  "Magic: Dark": {
+   "man": "Put out half the lamps. My shadows get shy in bright light.",
+   "woman": "Do wake me gently in the mornings. I've cursed people for less."
+  },
+  "Magic: Elemental": {
+   "man": "Ask me before you plan a picnic. I decide on the wind and rain.",
+   "woman": "Fire, ice or storm? Choose one for this evening, and I'll see to it."
+  },
+  "Magic: Blood": {
+   "man": "My spells cost me blood, so I'll want steak. Tonight, and not overcooked.",
+   "woman": "My spells use my own blood. Afterwards I lie down, and you keep quiet."
+  },
+  "Magic: Unorthodox": {
+   "man": "You won't understand my magic. Nobody does. Just nod, and hand me things.",
+   "woman": "I'll need a table for my magic. And no asking what it's all for."
+  },
+  "Spirit: Fae": {
+   "man": "Honey cakes for my fairies, please. Not the cheap ones, or they'll sulk.",
+   "woman": "Do smile. My fairies are deciding whether they like you."
+  },
+  "Spirit: Holy": {
+   "man": "We pray at sunrise. I'll lead, and you'll try to stay awake.",
+   "woman": "Come here, I'll bless you. Then go and fetch the others, one by one."
+  },
+  "Spirit: Nature": {
+   "man": "Don't cut down a single tree until I've spoken to it.",
+   "woman": "The river spirits will be visiting me. Wipe your feet before you meet them."
+  },
+  "Spirit: Faith": {
+   "man": "My gods will want the best room. I'll take the one next to it.",
+   "woman": "My people's gods like singing. You'll learn the words by tomorrow."
+  },
+  "Spirit: Draconic": {
+   "man": "I've dragons to call, so I'll need your roof. Move the washing.",
+   "woman": "There may be a dragon asking for me. Be polite, and show it in."
+  },
+  "Spirit: Animal companion": {
+   "man": "My animal fights beside me, so it eats beside me. Lay two places.",
+   "woman": "If my friend doesn't bite you, you may stay."
+  },
+  "Spirit: Unorthodox": {
+   "man": "Don't tidy my things away. One of them is full of spirits.",
+   "woman": "My spirits don't need a temple. A kitchen shelf will do. Clear one."
   }
  },
  "Unruffled": {
@@ -670,21 +1370,121 @@
    "man": "Oh, there's a roof? I mostly sleep under trees.",
    "woman": "Looks like snow tonight. I can get a fire going, if you want."
   },
-  "Melee": {
-   "man": "I could fight you, I suppose. Seems like a lot of bother.",
-   "woman": "Oh, are we fighting? No? That's fine too."
+  "Melee: Two-handed heavy": {
+   "man": "If something heavy needs swinging, I can do that. After breakfast, maybe.",
+   "woman": "Something need knocking down? A wall, a door? Give me a big hammer."
   },
-  "Ranged": {
-   "man": "I'm a good shot, if that helps. I can do it sitting down.",
-   "woman": "You're standing very close. I'm better with things far away."
+  "Melee: Two-handed graceful": {
+   "man": "Nice big yard. I could do my slow sword practice out here.",
+   "woman": "When I fight, it's a bit like dancing. You're welcome to watch."
   },
-  "Magic": {
-   "man": "I could've magicked my way out. I was comfy, though.",
-   "woman": "If I sneeze, stand back a bit. Magic does that."
+  "Melee: Polearm": {
+   "man": "I'm fine at the back. With a spear you can reach from there.",
+   "woman": "I'm a spear fighter. Low doorways are about all that bothers me."
   },
-  "Spirit": {
-   "man": "The spirits said I'd be going somewhere. This must be it.",
-   "woman": "Give me a minute, I'm just finishing a prayer. There. Hello."
+  "Melee: Weapon and shield": {
+   "man": "Need someone to hold a shield? I can stand there all day.",
+   "woman": "I fight with a shield. Mostly I let them tire themselves out."
+  },
+  "Melee: Dual wield": {
+   "man": "I fight with both hands. Never could decide which one's better.",
+   "woman": "Two blades, please, if I'm fighting. With one I get bored."
+  },
+  "Melee: Single weapon": {
+   "man": "I only need one hand to fight. The other's usually holding an apple.",
+   "woman": "Any old sword does me. I'm not picky."
+  },
+  "Melee: Unarmed": {
+   "man": "You can keep the swords. I just use my hands.",
+   "woman": "If anyone wants to wrestle, I'm happy to. Grass is better, though."
+  },
+  "Melee: Natural weapons": {
+   "man": "Never bothered with weapons. I was born with all I need.",
+   "woman": "I was going to growl at you. Can't be bothered now."
+  },
+  "Melee: Beast form": {
+   "man": "I turn into a beast sometimes. It's all right, I turn back.",
+   "woman": "If you see a beast in the yard, it's probably me. Say hello."
+  },
+  "Melee: Unorthodox": {
+   "man": "You'll laugh when you see what I fight with. Everyone does, it's fine.",
+   "woman": "No sword for me, thanks. I fight with things from around the house."
+  },
+  "Ranged: Bow": {
+   "man": "That's a good high wall. I could sit up there with a bow.",
+   "woman": "I'm an archer. Mostly it's sitting still, and I'm good at that."
+  },
+  "Ranged: Crossbow": {
+   "man": "I shoot a crossbow. Takes a while to load, but who's hurrying?",
+   "woman": "Could I have a spot by a window? I'm handy with a crossbow."
+  },
+  "Ranged: Throwing": {
+   "man": "I'm good at throwing things. I quite like the walk to fetch them.",
+   "woman": "Anybody play darts here? I've got a good throwing arm."
+  },
+  "Ranged: Firearm": {
+   "man": "Do you mind loud bangs? I shoot, and guns aren't quiet.",
+   "woman": "Is it damp in there? I don't mind, but my gunpowder does."
+  },
+  "Ranged: Unorthodox": {
+   "man": "I could hit that bucket from here. You'd never guess what with.",
+   "woman": "I used to win all the prizes at the fair. Good aim, see."
+  },
+  "Magic: Fire": {
+   "man": "If a candle goes out, just call me. I do fire magic.",
+   "woman": "Any chance of a bath? I can heat the water with my magic."
+  },
+  "Magic: Frost": {
+   "man": "Warm day. I can put some ice in your drink, if you want.",
+   "woman": "I don't feel the cold, so give somebody else the good blanket."
+  },
+  "Magic: Lightning": {
+   "man": "If your hair stands up, that's only me. Lightning does that.",
+   "woman": "I love a good storm. I can make a little one, if you're bored."
+  },
+  "Magic: Dark": {
+   "man": "The shadows move a bit when I'm around. They're all right.",
+   "woman": "I could curse you, I suppose. Seems like a lot of bother."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, wind, I just ask. Whichever turns up is fine.",
+   "woman": "I asked the wind for help, but it's having a slow day."
+  },
+  "Magic: Blood": {
+   "man": "My magic takes a drop of blood. Mine, so you can relax.",
+   "woman": "I'd like a big supper, please. Blood magic makes me hungry."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks a bit silly. It works, though, so I don't mind.",
+   "woman": "You'll want to ask about my magic. Everyone does. Sit down first."
+  },
+  "Spirit: Fae": {
+   "man": "Could you spare a little honey? It's for the fairies, not me.",
+   "woman": "The fairies are sulking about all this. I'm fine, though."
+  },
+  "Spirit: Holy": {
+   "man": "I'll say a prayer for us both. Won't take long.",
+   "woman": "I prayed on the way here. I feel pretty good about it."
+  },
+  "Spirit: Nature": {
+   "man": "The trees around here seem friendly. I'll have a chat with them later.",
+   "woman": "Do you have a stream? They're good company, once they get talking."
+  },
+  "Spirit: Faith": {
+   "man": "My gods are very old. They don't rush, so neither do I.",
+   "woman": "Where can I leave a little something for my gods? Any corner's fine."
+  },
+  "Spirit: Draconic": {
+   "man": "I talk to old dragons. After them, you're not very scary.",
+   "woman": "When I fight, an old dragon lends me its fire. Nice of it, really."
+  },
+  "Spirit: Animal companion": {
+   "man": "If an animal comes looking for me, that's just my friend.",
+   "woman": "I don't fight alone. My animal does most of the work, to be honest."
+  },
+  "Spirit: Unorthodox": {
+   "man": "I don't need a temple to call spirits. They're not fussy, really.",
+   "woman": "Got any old junk? I can call up a spirit with most things."
   }
  },
  "Cheerful survivor": {
@@ -756,21 +1556,121 @@
    "man": "Look at that sky! Rain by tonight. I'll get a fire going, shall I?",
    "woman": "I've slept in a hollow tree in the snow. This is nice!"
   },
-  "Melee": {
-   "man": "I was all set to punch somebody! But you've got a friendly face!",
-   "woman": "Oof, I'm stiff! Anyone fancy a friendly fight? I'll go easy on you!"
+  "Melee: Two-handed heavy": {
+   "man": "Need a big tree chopped? I only ever need one swing!",
+   "woman": "Got a wall you don't want? Give me a big hammer, I'd love that!"
   },
-  "Ranged": {
-   "man": "I can see a bird's nest on that far tower! Three chicks!",
-   "woman": "Hello! Can we set up some targets? I haven't missed one in years!"
+  "Melee: Two-handed graceful": {
+   "man": "Is there room to twirl in here? I fight better when I'm humming!",
+   "woman": "I learned the longsword like a dance! I only trod on my teacher twice!"
   },
-  "Magic": {
-   "man": "I can blast a bucket right over that wall with magic! Want to see?",
-   "woman": "Stand back a bit, I might sneeze magic! Only joking! Well, mostly."
+  "Melee: Polearm": {
+   "man": "I'm a spearman, so I bump every doorway! You'll always hear me coming!",
+   "woman": "Give me a long spear and nothing gets near you! Not even wasps!"
   },
-  "Spirit": {
-   "man": "The spirits said I'd meet someone today! They never said it'd be you!",
-   "woman": "I said a prayer for some sunshine, and look! Isn't it gorgeous?"
+  "Melee: Weapon and shield": {
+   "man": "Stand behind me if there's trouble! I'm really good at being in front!",
+   "woman": "Who looks after your back? I've got a good shield arm, and I'm chatty!"
+  },
+  "Melee: Dual wield": {
+   "man": "I fight left-handed and right-handed, both together! It's such fun, want to see?",
+   "woman": "Two axes are more fun than one! Have you ever tried it?"
+  },
+  "Melee: Single weapon": {
+   "man": "Give me any old sword and I'm happy! I wave with the other hand!",
+   "woman": "Fancy a little sword practice? I'll keep one hand behind my back!"
+  },
+  "Melee: Unarmed": {
+   "man": "Anyone here like wrestling? I'll go easy on you, I promise!",
+   "woman": "I could punch something, but I'd rather shake hands! Hello!"
+  },
+  "Melee: Natural weapons": {
+   "man": "I was born with everything I need for a fight! Isn't that handy?",
+   "woman": "I fight like the animals do! Swords are lovely, but I'd only drop one!"
+  },
+  "Melee: Beast form": {
+   "man": "Don't run if I turn into a beast! It's still me in there!",
+   "woman": "I nearly turned into a beast under there! There wasn't room, luckily!"
+  },
+  "Melee: Unorthodox": {
+   "man": "Nobody ever taught me swords! I just grab something silly and bonk people!",
+   "woman": "People stare when I fight, and then they fall over! You'll love it!"
+  },
+  "Ranged: Bow": {
+   "man": "Have you got an archery target? I haven't shot an arrow in days!",
+   "woman": "Pick something small, really far away! I'll hit it with an arrow!"
+  },
+  "Ranged: Crossbow": {
+   "man": "I'm slow to load a crossbow, so I chat while I do it!",
+   "woman": "Is there a good high wall here? I'd sit up there with a crossbow!"
+  },
+  "Ranged: Throwing": {
+   "man": "Do you play darts here? I hit things from right across the room!",
+   "woman": "Throw me an apple! I'll throw it back, and I never miss!"
+  },
+  "Ranged: Firearm": {
+   "man": "Do you mind loud bangs? I'm a very good shot, but it's noisy!",
+   "woman": "I love the smell of gunpowder! Is there somewhere to make a bang?"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Bet you can't guess what I shoot with! Nobody ever gets it!",
+   "woman": "Any apples stuck up a tree? I'll knock them down, no bow needed!"
+  },
+  "Magic: Fire": {
+   "man": "Is anyone cold? I can light a fire with my fingers, it's no trouble!",
+   "woman": "I was so cross I nearly set the cover alight! All better now!"
+  },
+  "Magic: Frost": {
+   "man": "Do you like cold drinks? I can make ice, as much as you want!",
+   "woman": "Do you get snow here? If not, I can make you some!"
+  },
+  "Magic: Lightning": {
+   "man": "Did you feel that little spark? Sorry, I get lightning when I'm excited!",
+   "woman": "I do love a thunderstorm! I can make a small one, if you like!"
+  },
+  "Magic: Dark": {
+   "man": "Don't mind your shadow waving! I asked it to, I thought you'd laugh!",
+   "woman": "I know lots of curses, but you've got a kind face! You're quite safe!"
+  },
+  "Magic: Elemental": {
+   "man": "I can move stones with magic! Want a nice bench in the sun?",
+   "woman": "I'm a mage! Shall I blow those clouds away? Let's have some sun!"
+  },
+  "Magic: Blood": {
+   "man": "I do blood magic, but don't pull that face! It's only a tiny cut!",
+   "woman": "I'm a blood mage, but other people's nosebleeds make me wobbly! Isn't that silly?"
+  },
+  "Magic: Unorthodox": {
+   "man": "Want to see some magic? It looks silly, but it really does work!",
+   "woman": "I found my strange magic by accident! I was only cheering up my sister!"
+  },
+  "Spirit: Fae": {
+   "man": "Did you see a tiny light go past? That's a fairy, she's with me!",
+   "woman": "Could you spare some honey? It's for the fairies, they're sulking about the trip!"
+  },
+  "Spirit: Holy": {
+   "man": "I prayed for a bit of light, and here it is! Isn't it lovely?",
+   "woman": "I said a prayer for all of us! You're in it too, now!"
+  },
+  "Spirit: Nature": {
+   "man": "Which is your oldest tree? Old trees tell me the best stories!",
+   "woman": "The birds here are very chatty! They say you've got good berries!"
+  },
+  "Spirit: Faith": {
+   "man": "My gods are very old, and they love a song! Do you sing?",
+   "woman": "My gran's gods came all this way with me! Where can they sit?"
+  },
+  "Spirit: Draconic": {
+   "man": "Do you like dragons? I talk to the old ones, and they're so funny!",
+   "woman": "Is it all right if I roar? An old dragon taught me, it's brilliant!"
+  },
+  "Spirit: Animal companion": {
+   "man": "My best friend's an animal! We fight together, and he snores worse than me!",
+   "woman": "Do you let animals sleep indoors? Mine guards me all night, bless her!"
+  },
+  "Spirit: Unorthodox": {
+   "man": "I call spirits with the silliest thing! They come anyway, bless them!",
+   "woman": "The spirits kept me company in the dark! One of them knows terrible jokes!"
   }
  },
  "Charmer": {
@@ -842,21 +1742,121 @@
    "man": "I'll light us a fire, even in the rain. Will you sit with me?",
    "woman": "I've slept in the woods for weeks. Please say you have a pillow."
   },
-  "Melee": {
-   "man": "I was ready to fight whoever pulled that off. Then you smiled.",
-   "woman": "Fight me for my freedom? I promise to be gentle with you."
+  "Melee: Two-handed heavy": {
+   "man": "Give me the heaviest blade you own, and do watch my arms.",
+   "woman": "I swing a sword as big as you are. Rub my shoulders, would you?"
   },
-  "Ranged": {
-   "man": "I always win the shooting at the fair. What prize would you like?",
-   "woman": "I can hit anything from a hundred paces. But do come closer, won't you?"
+  "Melee: Two-handed graceful": {
+   "man": "I fight the way I dance, master. You'd want to see both.",
+   "woman": "Find me a longsword and some music. You'll forget to blink."
   },
-  "Magic": {
-   "man": "I do real magic, master. Would you like to see some, just us two?",
-   "woman": "Careful, I throw spells when I'm cross. Say something nice to me."
+  "Melee: Polearm": {
+   "man": "I usually keep strangers a spear's length away. You may stand nearer.",
+   "woman": "With a spear, I can reach the highest pears. I'd save you one."
   },
-  "Spirit": {
-   "man": "I asked the spirits for good company. They've been very kind.",
-   "woman": "I'll say a prayer for you tonight. What's your name, handsome stranger?"
+  "Melee: Weapon and shield": {
+   "man": "Stay behind my shield in a fight. I'd hate that face to get scratched.",
+   "woman": "My shield arm is very strong. You can lean on it, if you like."
+  },
+  "Melee: Dual wield": {
+   "man": "I fight with a sword in each hand. Go on, be impressed.",
+   "woman": "I fight with two knives, so I'm never bored. Are you any fun?"
+  },
+  "Melee: Single weapon": {
+   "man": "I only need one hand for my sword. The other's free to hold.",
+   "woman": "Do you fence? One sword each, and the loser tells a secret."
+  },
+  "Melee: Unarmed": {
+   "man": "I wrestle, I box, and I'm very gentle with people I like.",
+   "woman": "I've put bigger people than you on the floor. I'd help you up."
+  },
+  "Melee: Natural weapons": {
+   "man": "No sword for me, I fight like a wildcat. Might there be some cream?",
+   "woman": "Hug me gently, darling. I'm a bit sharp in places."
+  },
+  "Melee: Beast form": {
+   "man": "I turn into a beast when I fight. I'm very cuddly afterwards.",
+   "woman": "I turn into a beast when I'm cross. Quick, say something nice to me."
+  },
+  "Melee: Unorthodox": {
+   "man": "Swords are so dull, darling. Wait until you see what I hit people with.",
+   "woman": "Please don't ask what I fight with. Oh, all right, ask me."
+  },
+  "Ranged: Bow": {
+   "man": "I noticed your eyes at once. We archers look at everything properly.",
+   "woman": "Let me teach you the bow. I'm a very patient teacher."
+  },
+  "Ranged: Crossbow": {
+   "man": "I'm slow with a crossbow, but I never miss. Will you be patient?",
+   "woman": "I can stop a charging boar with my crossbow. You're safe with me."
+  },
+  "Ranged: Throwing": {
+   "man": "I can knock an apple off a wall with one throw. Want to bet?",
+   "woman": "I can hit anything I throw at. Shall I blow you a kiss?"
+  },
+  "Ranged: Firearm": {
+   "man": "Do you mind loud bangs? I'm a gunner, but I'm lovely company otherwise.",
+   "woman": "I love the smell of gunpowder. Tell me you're a little strange too."
+  },
+  "Ranged: Unorthodox": {
+   "man": "I've won every shooting prize going, and never with a bow. Curious?",
+   "woman": "Lend me a sock and a pebble, darling. I'll shoot us a duck."
+  },
+  "Magic: Fire": {
+   "man": "Are your hands cold? I do fire magic, so mine never are.",
+   "woman": "I can light all your candles with one wink. You'd look lovely by candlelight."
+  },
+  "Magic: Frost": {
+   "man": "It's warm in here, isn't it? I could make it snow for you.",
+   "woman": "I can put ice in your drink all summer. Keep me near you."
+  },
+  "Magic: Lightning": {
+   "man": "If your hair stands up, that's my lightning. It likes you.",
+   "woman": "Did you feel that little spark? That was my magic, mostly."
+  },
+  "Magic: Dark": {
+   "man": "I know some dreadful curses, and I couldn't use one on you.",
+   "woman": "Don't be afraid of the dark. It's mine, and it's quite friendly."
+  },
+  "Magic: Elemental": {
+   "man": "Which do you like best, fire, snow or thunder? I'll call some for you.",
+   "woman": "The wind does me favours, and so does fire. Do me one too?"
+  },
+  "Magic: Blood": {
+   "man": "My magic takes a drop of my blood. Would you hold my hand?",
+   "woman": "Blood magic sounds horrid, I know. I'm lovely once you get to know me."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks silly until it works. Promise you won't giggle?",
+   "woman": "My magic's a bit peculiar, and so am I. Do you like surprises?"
+  },
+  "Spirit: Fae": {
+   "man": "The fairies will be jealous of you. Have you any sweets for them?",
+   "woman": "The fairies said I'd meet somebody lovely. They do tell fibs, but not today."
+  },
+  "Spirit: Holy": {
+   "man": "I'll say a prayer for you tonight. What's your name, by the way?",
+   "woman": "I prayed for somebody kind to find me. Is that you?"
+  },
+  "Spirit: Nature": {
+   "man": "The river spirits tell me all the gossip. Shall we go and listen?",
+   "woman": "The trees tell me who's kind. I'll ask them about you."
+  },
+  "Spirit: Faith": {
+   "man": "My grandmother's gods are very old and very nosy. They'll ask about you.",
+   "woman": "My people's gods love good wine and good company. So do I."
+  },
+  "Spirit: Draconic": {
+   "man": "Old dragons lend me their fire. They'd call you treasure, I think.",
+   "woman": "I've charmed old dragons into helping me. You should be easy."
+  },
+  "Spirit: Animal companion": {
+   "man": "I fight beside an animal, and he gets jealous. Be nice to him too?",
+   "woman": "My animal and I fight as a pair. There's room for one more, darling."
+  },
+  "Spirit: Unorthodox": {
+   "man": "Priests hate how I call the spirits. The spirits think it's charming, like me.",
+   "woman": "I could call up a spirit with something from your kitchen. Want to watch?"
   }
  },
  "Schemer": {
@@ -928,21 +1928,121 @@
    "man": "It smells like rain. Are there woods close by?",
    "woman": "I never get lost, even in deep forest. What's north of here?"
   },
-  "Melee": {
-   "man": "I'd make a decent sparring partner. Who trains with you at the moment?",
-   "woman": "I could teach your fighters a thing or two. Who's your best?"
+  "Melee: Two-handed heavy": {
+   "man": "I swing a very big axe. Are your ceilings high enough for that?",
+   "woman": "I can break down most doors with a hammer. Would you like yours tested?"
   },
-  "Ranged": {
-   "man": "I have very good eyes. Could you use me up on the wall?",
-   "woman": "I could bring in some game for you. Would I hunt alone?"
+  "Melee: Two-handed graceful": {
+   "man": "My sort of fighting needs room to turn. Do you have a yard?",
+   "woman": "They say I look like I'm dancing when I fight. Do you dance?"
   },
-  "Magic": {
-   "man": "I should mention that I know some magic. Does that worry you?",
-   "woman": "I'll keep my magic to myself, of course. Does anyone else here have any?"
+  "Melee: Polearm": {
+   "man": "I've guarded a good many gates with a spear. Is yours watched all night?",
+   "woman": "I keep trouble a spear's length away. Do you get much of it here?"
   },
-  "Spirit": {
-   "man": "I'd like to say my prayers at dawn. Which way is east?",
-   "woman": "The spirits are very curious about you. Has someone died here recently?"
+  "Melee: Weapon and shield": {
+   "man": "I'd stand in front of you with a shield. Who does that now?",
+   "woman": "I could teach your new people to use a shield. Do many join?"
+  },
+  "Melee: Dual wield": {
+   "man": "I use a blade in each hand. Would you allow me even one?",
+   "woman": "I could teach your people to fight with both hands. How many can already?"
+  },
+  "Melee: Single weapon": {
+   "man": "One plain sword is enough for me. Who decides who carries one?",
+   "woman": "I fence a little, just to keep fit. Who's the best here?"
+  },
+  "Melee: Unarmed": {
+   "man": "I only ever fight with bare hands. Does that put you at ease?",
+   "woman": "I can put a big man on his back. Who's your biggest?"
+  },
+  "Melee: Natural weapons": {
+   "man": "I was born with everything I fight with. Does that worry your guards?",
+   "woman": "I fight the way animals do, no weapons. Is anyone here like me?"
+  },
+  "Melee: Beast form": {
+   "man": "I can turn into quite a large beast. Should your guards be warned first?",
+   "woman": "I'm much bigger when I change into a beast. How wide are your doors?"
+  },
+  "Melee: Unorthodox": {
+   "man": "People laugh when they see what I fight with. Do you laugh easily?",
+   "woman": "I've won fights with the silliest things. What do you keep in your kitchen?"
+  },
+  "Ranged: Bow": {
+   "man": "I'm a fair shot with a bow. How far can your watchmen see?",
+   "woman": "With a bow, I could bring you venison. Do your hunters go far?"
+  },
+  "Ranged: Crossbow": {
+   "man": "A crossbow takes patience, and I have plenty. How long will you keep me?",
+   "woman": "I could keep watch with a crossbow. Which side do you worry about most?"
+  },
+  "Ranged: Throwing": {
+   "man": "I never miss when I throw something. Would you care to test me?",
+   "woman": "I throw better than most people shoot. Do you ever hold contests here?"
+  },
+  "Ranged: Firearm": {
+   "man": "Guns are terribly loud, I'm afraid. Are there neighbours who'd hear one?",
+   "woman": "Gunpowder has to be kept very dry. Where do you store yours?"
+  },
+  "Ranged: Unorthodox": {
+   "man": "You'd never guess what I can shoot with. Would you like three tries?",
+   "woman": "I don't need a bow to hit things far away. Who guards your roads?"
+  },
+  "Magic: Fire": {
+   "man": "I can light every fire here without a match. Is it mostly wood inside?",
+   "woman": "I can put fires out as well as start them. Had any lately?"
+  },
+  "Magic: Frost": {
+   "man": "I can keep your meat frozen all summer. Is there a cellar?",
+   "woman": "I can freeze water hard enough to walk on. Do you have a moat?"
+  },
+  "Magic: Lightning": {
+   "man": "I can call lightning down where I like. What's your tallest tower?",
+   "woman": "Storms make me feel wonderfully awake. Does everyone here stay indoors for them?"
+  },
+  "Magic: Dark": {
+   "man": "Shadows tend to do as I ask. Do you leave a lamp burning?",
+   "woman": "I can lift a curse as well as lay one. Do you have enemies?"
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, wind, stone, I can manage each. Which would help you most?",
+   "woman": "I could bring rain or a nice dry wind. What do your fields need?"
+  },
+  "Magic: Blood": {
+   "man": "My magic costs only a little of my own blood. Does blood bother you?",
+   "woman": "Blood magic always leaves me rather hungry. When do you all eat here?"
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks like a silly party trick. May I show you one day?",
+   "woman": "My magic is a bit odd, but it works. Do you have a mage?"
+  },
+  "Spirit: Fae": {
+   "man": "The fairies do me favours if I bring presents. What do you like?",
+   "woman": "Fairies love anything shiny, and they do work for me. Do you own much?"
+  },
+  "Spirit: Holy": {
+   "man": "I'd like to say my prayers at dawn. Is anyone up that early?",
+   "woman": "I'll pray for you tonight, if you like. What should I ask for?"
+  },
+  "Spirit: Nature": {
+   "man": "Rivers tell me things, if I ask nicely. Does one run nearby?",
+   "woman": "Birds tell me all sorts of things. Is there anything you'd like to know?"
+  },
+  "Spirit: Faith": {
+   "man": "My gods are old and rather patient. Which ones do you pray to?",
+   "woman": "My people's gods like a small fire and some quiet. Is there somewhere private?"
+  },
+  "Spirit: Draconic": {
+   "man": "The old dragons still lend me their fire. Have you ever met one?",
+   "woman": "I speak to the old dragons now and then. Shall I mention you?"
+  },
+  "Spirit: Animal companion": {
+   "man": "I fight best with my animal beside me. Could we be kept together?",
+   "woman": "My animal always comes looking for me. Would your guards be kind to it?"
+  },
+  "Spirit: Unorthodox": {
+   "man": "I can ask the dead for you, politely. Did anyone live here before you?",
+   "woman": "Spirits visit me in the oddest way. Has anyone here seen a ghost?"
   }
  },
  "Enduring": {
@@ -1014,21 +2114,121 @@
    "man": "I've slept out in the snow. I can sleep here.",
    "woman": "I've lived on roots and rainwater. I don't need much."
   },
-  "Melee": {
-   "man": "I lost that fight. I'm still on my feet.",
-   "woman": "I've been knocked down in plenty of fights. I always got up."
+  "Melee: Two-handed heavy": {
+   "man": "I've swung a greatsword since I was a boy. I don't tire easily.",
+   "woman": "The big axe was too heavy for me once. I kept lifting it."
   },
-  "Ranged": {
-   "man": "I'm a good shot, if you ever need one.",
-   "woman": "It's bright out here. Give my eyes a moment, they're good ones."
+  "Melee: Two-handed graceful": {
+   "man": "I practise with my staff every morning. I'd like to go on doing that.",
+   "woman": "I've done the same sword steps ten thousand times. Long days don't scare me."
   },
-  "Magic": {
-   "man": "My magic's all used up today. It'll come back.",
-   "woman": "I have magic. Better you hear it from me."
+  "Melee: Polearm": {
+   "man": "I've stood in the front row with a pike. I can stand here.",
+   "woman": "Give me a spear and a gate to watch. I'll stay awake."
   },
-  "Spirit": {
-   "man": "I still pray every morning. I'll do it here too.",
-   "woman": "The spirits came along with me. That's enough for now."
+  "Melee: Weapon and shield": {
+   "man": "Behind a shield, you learn to wait. I can wait.",
+   "woman": "My shield arm's sore, but it still lifts. I'm fine."
+  },
+  "Melee: Dual wield": {
+   "man": "Broke my right arm once, so I trained the left. Now I use both.",
+   "woman": "Both my hands still work. I fight with both, so that's good."
+  },
+  "Melee: Single weapon": {
+   "man": "One sword and a bit of room. I never needed more than that.",
+   "woman": "I'm all right with a sword. I'm better at not giving up."
+  },
+  "Melee: Unarmed": {
+   "man": "I fight with my fists. They've been broken before, and they mended.",
+   "woman": "I've boxed bigger people than you. Mostly you just have to stay standing."
+  },
+  "Melee: Natural weapons": {
+   "man": "I was born with all I need to fight. I'll be fine.",
+   "woman": "A wolf went for me once. I bit back, and it gave up first."
+  },
+  "Melee: Beast form": {
+   "man": "Turning into a beast hurts, every time. I can put up with this.",
+   "woman": "The beast in me wants to run. I've told it we're staying calm."
+  },
+  "Melee: Unorthodox": {
+   "man": "People laugh at what I fight with. I let them. I'm still standing.",
+   "woman": "Never had a proper weapon. I used what was there, and I'm alive."
+  },
+  "Ranged: Bow": {
+   "man": "I've waited all day in the rain for one shot. I'm patient.",
+   "woman": "My eyes will get used to the light. I'm an archer, I need them."
+  },
+  "Ranged: Crossbow": {
+   "man": "A crossbow's slow to load. You learn not to panic.",
+   "woman": "I'm no quick shot. I load my crossbow, I breathe, I carry on."
+  },
+  "Ranged: Throwing": {
+   "man": "Knives, axes, spears, I can throw them all. My arm's still good.",
+   "woman": "Throwing a spear all day makes your arm ache. You sleep, and it's better."
+  },
+  "Ranged: Firearm": {
+   "man": "My ears still ring from my gun. Speak up, and I'll listen.",
+   "woman": "I've stood next to guns half my life. Shouting won't bother me."
+  },
+  "Ranged: Unorthodox": {
+   "man": "My weapon looks like rubbish, but it hits from far off. I'm not fussy.",
+   "woman": "You'd stare at what I shoot with. It's fed me through bad winters."
+  },
+  "Magic: Fire": {
+   "man": "I can make my own fire. I won't go cold here.",
+   "woman": "I'm angry, but nothing's on fire. I can keep hold of myself."
+  },
+  "Magic: Frost": {
+   "man": "Ice is what I work with. A cold floor won't trouble me.",
+   "woman": "I learnt my magic up on the ice. You take it slowly there."
+  },
+  "Magic: Lightning": {
+   "man": "Lightning's gone through me twice. I'm still on my feet.",
+   "woman": "Storms don't frighten me, I call them. They all pass in the end."
+  },
+  "Magic: Dark": {
+   "man": "I do curses, so I got blamed for every bad harvest. I stayed anyway.",
+   "woman": "I know dark magic. I've been chased out of towns, and I kept walking."
+  },
+  "Magic: Elemental": {
+   "man": "Some days I get fire, some days only rain. I make do.",
+   "woman": "Fire, ice, stone, I ask them all. One of them always helps."
+  },
+  "Magic: Blood": {
+   "man": "My magic costs me a little blood each time. I'm used to that.",
+   "woman": "Blood magic scares most people. I learnt it anyway, and I'm still here."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks silly. It's got me through worse days than this.",
+   "woman": "They told me my kind of magic would never work. I kept on."
+  },
+  "Spirit: Fae": {
+   "man": "The fairies sulk for days sometimes. I just wait. I'm good at it.",
+   "woman": "The fairies always got my last spoon of honey. I can go without."
+  },
+  "Spirit: Holy": {
+   "man": "I've said my prayers. I'm ready for whatever you've got to say.",
+   "woman": "I ask for light when I pray, and it comes. I'm not afraid."
+  },
+  "Spirit: Nature": {
+   "man": "I talk to old trees. They've stood through worse, and so will I.",
+   "woman": "There was a river I talked to at home. I'll find another."
+  },
+  "Spirit: Faith": {
+   "man": "My people's gods are very old. They've got us through hard times before.",
+   "woman": "I'll still keep my gods' feast days here. I know them by heart."
+  },
+  "Spirit: Draconic": {
+   "man": "It took nine years before a dragon answered me. I can wait here.",
+   "woman": "Everyone says the old dragons are finished. They still answer when I call."
+  },
+  "Spirit: Animal companion": {
+   "man": "I raised a wild animal to fight beside me. I don't give up easily.",
+   "woman": "My animal and I got lost in the mountains once. We kept going."
+  },
+  "Spirit: Unorthodox": {
+   "man": "I call spirits with an odd old thing. Laugh if you like, they come.",
+   "woman": "No temple wanted me, with my odd way of calling spirits. I managed alone."
   }
  },
  "Protector": {
@@ -1100,21 +2300,121 @@
    "man": "Is anyone going hungry here? Let me out to the woods, I'll catch supper.",
    "woman": "Don't send anyone out hungry. I'll show them which berries are safe."
   },
-  "Melee": {
-   "man": "You'll have to get past me before you hurt anyone here.",
-   "woman": "Need someone to fight? Pick me, and leave the gentle ones at home."
+  "Melee: Two-handed heavy": {
+   "man": "Give me a great axe and a doorway. Nobody behind me gets hurt.",
+   "woman": "Who's your smallest fighter? I'll swing the big hammer, and they can stay back."
   },
-  "Ranged": {
-   "man": "Let me keep watch tonight. I see far, and the others need sleep.",
-   "woman": "I never miss. So put me on the wall, and keep everyone else inside."
+  "Melee: Two-handed graceful": {
+   "man": "I'll teach the longsword to anyone who's scared. It's only dancing, at first.",
+   "woman": "I need room when I swing a glaive. Keep the others well behind me."
   },
-  "Magic": {
-   "man": "My magic is for keeping people safe. I won't turn it on captives.",
-   "woman": "Are you afraid of magic? Then watch me, and let the others be."
+  "Melee: Polearm": {
+   "man": "Put me at the front with a spear. The young ones can stand behind.",
+   "woman": "With a long spear I can keep trouble off three people. Maybe four."
   },
-  "Spirit": {
-   "man": "I've asked the spirits to watch over everyone here. Even you.",
-   "woman": "May I say a prayer for the others? They must be frightened."
+  "Melee: Weapon and shield": {
+   "man": "My shield's wide enough for two. Who here needs the other half?",
+   "woman": "I'm good with a shield. Let me stay with whoever can't run."
+  },
+  "Melee: Dual wield": {
+   "man": "Don't hand the young ones swords. Give me two, and I'll do the fighting.",
+   "woman": "Let the nervous ones walk beside me. I've a blade for either side."
+  },
+  "Melee: Single weapon": {
+   "man": "Give me one sword, and I'll walk the others home. Then I'll come back.",
+   "woman": "A sword in one hand, a child holding the other. I've fought like that."
+  },
+  "Melee: Unarmed": {
+   "man": "You don't have to arm me. I'll guard the others with my fists.",
+   "woman": "Do you make captives fight each other? Then I'll box, and they'll sit down."
+  },
+  "Melee: Natural weapons": {
+   "man": "I fight like a wild animal. The others don't, so go easy on them.",
+   "woman": "Some of us are born with claws or horns. We should stand in front."
+  },
+  "Melee: Beast form": {
+   "man": "Warn the others before I change, please. The beast won't hurt them, my word.",
+   "woman": "There's a beast in me. It only comes out when somebody's being bullied."
+  },
+  "Melee: Unorthodox": {
+   "man": "Laugh at what I fight with, that's fine. Just don't laugh at the others.",
+   "woman": "Bandits came for my neighbours. I grabbed the nearest thing and chased them off."
+  },
+  "Ranged: Bow": {
+   "man": "Post me up on the wall with a bow. I'll watch over everyone.",
+   "woman": "Anyone who goes outside your walls, I'll follow with a bow. They'll be safe."
+  },
+  "Ranged: Crossbow": {
+   "man": "Let me take the night watch with a crossbow. The others need sleep.",
+   "woman": "Loading a crossbow takes time. Warn me early, and I'll keep everyone safe."
+  },
+  "Ranged: Throwing": {
+   "man": "My throwing arm's good. Let me walk beside whoever goes out for water.",
+   "woman": "I can throw, and I can aim. Tell whoever's bothering people here."
+  },
+  "Ranged: Firearm": {
+   "man": "Guns are loud, so I'll practise far away. Somebody here might be frightened.",
+   "woman": "If raiders come, get everybody inside. Give me a gun and I'll hold them."
+  },
+  "Ranged: Unorthodox": {
+   "man": "I can hit a wolf with any old junk. Let me guard your shepherds.",
+   "woman": "My aim's good, even if my weapon's ridiculous. Send me, not some poor beginner."
+  },
+  "Magic: Fire": {
+   "man": "I do fire magic. Nobody in your cells needs to be cold tonight.",
+   "woman": "My magic keeps a fire going. Don't send anyone for wood in the snow."
+  },
+  "Magic: Frost": {
+   "man": "Frost magic, that's me. Anyone with a fever, I can cool them down.",
+   "woman": "I can freeze a river so everyone gets across. I go first, always."
+  },
+  "Magic: Lightning": {
+   "man": "When there's thunder, send the others inside. I'll stay out, lightning knows me.",
+   "woman": "Promise me the others are safe, and my lightning is yours."
+  },
+  "Magic: Dark": {
+   "man": "I know curses, and I won't use them. Just be decent to the others.",
+   "woman": "Has anyone here been cursed? I know dark magic, I could take it off."
+  },
+  "Magic: Elemental": {
+   "man": "Storm, stone, fire, I can call any of them. So send me, nobody else.",
+   "woman": "Is the roof leaking on anybody? I can ask the rain to move over."
+  },
+  "Magic: Blood": {
+   "man": "My magic takes a little blood. It's always mine, never anybody else's.",
+   "woman": "One small cut, and I can cast a spell. Who needs help first?"
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks silly, I know. It's kept a lot of people safe.",
+   "woman": "My magic's a bit strange. May I show the homesick ones? It might help."
+  },
+  "Spirit: Fae": {
+   "man": "Fairies help me if they get presents. They can have my supper, nobody else's.",
+   "woman": "Someone's crying back there. Let me send my fairies, they're good at silly faces."
+  },
+  "Spirit: Holy": {
+   "man": "I was praying for the others just now. I can add you, too.",
+   "woman": "Is anyone afraid of the dark here? I can pray for a light."
+  },
+  "Spirit: Nature": {
+   "man": "Is anyone lost in your woods? The trees will tell me where they are.",
+   "woman": "The river spirits listen to me. I'll ask them to spare your fishermen."
+  },
+  "Spirit: Faith": {
+   "man": "My gods are old, and they listen. I'll ask them to watch everyone here.",
+   "woman": "Let people here keep their own gods. I'd never give up mine."
+  },
+  "Spirit: Draconic": {
+   "man": "I ask the old dragons for strength. Never for me, always for somebody smaller.",
+   "woman": "If you mean to harm anyone here, the old dragons will hear about it."
+  },
+  "Spirit: Animal companion": {
+   "man": "Be angry with me, not my friend. An animal only does what I ask.",
+   "woman": "My animal won't let anyone be hurt. Neither will I, so please be kind."
+  },
+  "Spirit: Unorthodox": {
+   "man": "It looks odd, how I call the spirits. Please don't let it scare anyone.",
+   "woman": "If a room's haunted, give it to me, nobody else. Spirits think I'm funny."
   }
  },
  "Snitch": {
@@ -1186,21 +2486,121 @@
    "man": "Someone's been poaching in your woods. I found his snares. Shall I show you?",
    "woman": "There were others camping out there. I can follow their tracks for you."
   },
-  "Melee": {
-   "man": "He hit first! I just hit better. You should be holding him.",
-   "woman": "I'd never hit you from behind. I know a few who would, though."
+  "Melee: Two-handed heavy": {
+   "man": "I broke the gate, yes. But who told me to? Ask me that!",
+   "woman": "I swung the big axe while the others hid. I can tell you where."
   },
-  "Ranged": {
-   "man": "I see a long way, and I see who sneaks off. Useful, isn't it?",
-   "woman": "It was my brother who shot at the tax man. I wouldn't have missed!"
+  "Melee: Two-handed graceful": {
+   "man": "The judges at our sword dances took bribes. I won mine fairly!",
+   "woman": "Everyone praised my sister's sword steps. She copied every one from me!"
   },
-  "Magic": {
-   "man": "The fire was my teacher's fault! I only cast what he taught me.",
-   "woman": "Most of us hide our magic. I can point them out for you."
+  "Melee: Polearm": {
+   "man": "Our sergeant sold half our pikes, then said I'd lost them!",
+   "woman": "With a long spear you stand at the back. You see who's shaking."
   },
-  "Spirit": {
-   "man": "The dead tell me things. You'd be surprised who's been lying to you.",
-   "woman": "Our priest sleeps through his prayers. I say every word, out loud!"
+  "Melee: Weapon and shield": {
+   "man": "The man beside me dropped his shield first! I only ran after him.",
+   "woman": "I held my shield over her, and she told everyone I hid! Me!"
+  },
+  "Melee: Dual wield": {
+   "man": "Most people hide their second knife in the left boot. Go and check.",
+   "woman": "I was holding two swords, how could I steal a ham? Ask the cook!"
+  },
+  "Melee: Single weapon": {
+   "man": "He cheated in our duel, and I reported him. Now I'm the bad one?",
+   "woman": "One sword is plenty for me. The ones with two are hiding something."
+  },
+  "Melee: Unarmed": {
+   "man": "He bit me first! I only threw him over the table.",
+   "woman": "I only punched her once! The other bruises are from her sister."
+  },
+  "Melee: Natural weapons": {
+   "man": "The scratches on the mayor's door weren't mine! Mine go deeper.",
+   "woman": "Nobody in my family needs a sword. But it's my brother who bites!"
+  },
+  "Melee: Beast form": {
+   "man": "I turn into a beast, yes. So does our mayor, and he hides it!",
+   "woman": "When I'm a beast, people forget I can hear them. Want to know more?"
+  },
+  "Melee: Unorthodox": {
+   "man": "My cousin broke the good sword, so I learned to fight with junk!",
+   "woman": "The captain banned my weapon after it beat his. He told everyone he slipped!"
+  },
+  "Ranged: Bow": {
+   "man": "My friend shot the duke's deer! I only lent him my bow.",
+   "woman": "At the archery contest, two of them moved their arrows. I never had to!"
+  },
+  "Ranged: Crossbow": {
+   "man": "It went off by itself! And somebody else loaded that crossbow, I saw him.",
+   "woman": "I was still loading when the window broke! Crossbows are slow, ask anyone."
+  },
+  "Ranged: Throwing": {
+   "man": "I threw it, yes, but he moved! Everyone saw him move.",
+   "woman": "I only taught him to throw knives! The judge's hat was his idea."
+  },
+  "Ranged: Firearm": {
+   "man": "Everyone heard my gun, so everyone blamed me. Nobody asked who fired first!",
+   "woman": "My gun works fine. It's my sister who lets the powder get wet!"
+  },
+  "Ranged: Unorthodox": {
+   "man": "You'd never guess what I shoot with. Want to know who else hides one?",
+   "woman": "While the guards laughed at what I shoot with, the real thief ran off!"
+  },
+  "Magic: Fire": {
+   "man": "Why does everyone look at me when a barn burns? Ask the farmer!",
+   "woman": "I only lit the candles! Somebody else left the curtains there."
+  },
+  "Magic: Frost": {
+   "man": "I froze the river, but the smugglers walked across it! I know all five.",
+   "woman": "I can put frost on any floor. You'll see who walked there at night."
+  },
+  "Magic: Lightning": {
+   "man": "That was real lightning on the temple roof! Mine always hits what I want.",
+   "woman": "I told my sister to get out of the puddle! Don't blame my lightning."
+  },
+  "Magic: Dark": {
+   "man": "Shadows hear a lot, and they tell me. Shall I tell you?",
+   "woman": "I've only cursed people who deserved it. Ask me what they did!"
+  },
+  "Magic: Elemental": {
+   "man": "I asked for rain! It was the wind that took the roof off.",
+   "woman": "My teacher says she commands all the elements. The wind never even answers her!"
+  },
+  "Magic: Blood": {
+   "man": "I only ever use my own blood. I know a mage who doesn't.",
+   "woman": "It's only a little cut for each spell. My sister faints and blames me!"
+  },
+  "Magic: Unorthodox": {
+   "man": "They threw me out for odd magic. Half of them cheated in the exam!",
+   "woman": "The proper mages laugh at my magic, then they copy it. I've seen them!"
+  },
+  "Spirit: Fae": {
+   "man": "The fairies took the silver spoons! I only told them which drawer.",
+   "woman": "Fairies can't keep a secret. One ribbon, and I know everything about everyone."
+  },
+  "Spirit: Holy": {
+   "man": "I pray for everyone, by name. And I tell the light what they did.",
+   "woman": "I prayed for light, and there was the priest, eating the offerings!"
+  },
+  "Spirit: Nature": {
+   "man": "The river told me who dumps rubbish in it. I've got a list.",
+   "woman": "I'd calmed the wolves down! Then my cousin went and threw a stone."
+  },
+  "Spirit: Faith": {
+   "man": "Our priest forgot the old gods' feast. I told them it wasn't me!",
+   "woman": "My grandmother's gods want honey. My brother gave them water and said nothing!"
+  },
+  "Spirit: Draconic": {
+   "man": "I told the dragon who took his gold. He's been good to me since!",
+   "woman": "My brother woke the old dragon, not me! I'm the one who said sorry."
+  },
+  "Spirit: Animal companion": {
+   "man": "That was my animal, not me! I only told him who to chase.",
+   "woman": "My sister feeds my animal behind my back. He still only fights for me!"
+  },
+  "Spirit: Unorthodox": {
+   "man": "It looks silly, but spirits come when I call. They love to tell tales.",
+   "woman": "I call spirits without any holy things. The priestess says you can't, she's lying!"
   }
  },
  "Resigned": {
@@ -1272,21 +2672,121 @@
    "man": "I'd only just got a fire going, too.",
    "woman": "Out there, in here... I'll sleep either way."
   },
-  "Melee": {
-   "man": "I did fight back. You can see how that went.",
-   "woman": "You want a fighter, I suppose. They always do."
+  "Melee: Two-handed heavy": {
+   "man": "Give me the heaviest thing you've got. I'm used to it.",
+   "woman": "I'm better with an axe than with people. A big axe, mind."
   },
-  "Ranged": {
-   "man": "I saw them coming a mile off. Didn't help.",
-   "woman": "I don't miss, as a rule. It never got me anywhere."
+  "Melee: Two-handed graceful": {
+   "man": "They tell me it looks like dancing. It's only fighting.",
+   "woman": "I'll need a bit of room to fight. A long blade wants space."
   },
-  "Magic": {
-   "man": "Yes, I do magic. It didn't change much, did it?",
-   "woman": "I won't throw any spells at you. I can't see the point."
+  "Melee: Polearm": {
+   "man": "You'll want me at the front with a spear, I suppose.",
+   "woman": "If you need a gate guarded, I'm all right with a spear."
   },
-  "Spirit": {
-   "man": "I stopped asking the spirits for help. They still talk.",
-   "woman": "I did pray about this. Well, here we are."
+  "Melee: Weapon and shield": {
+   "man": "Put me behind a shield and I'll stay there. That's about it.",
+   "woman": "Somebody has to hold the shield. It may as well be me."
+  },
+  "Melee: Dual wield": {
+   "man": "I fight with both hands. One never seemed to be enough.",
+   "woman": "A knife in each hand, that's how I fight. Nobody taught me otherwise."
+  },
+  "Melee: Single weapon": {
+   "man": "One sword will do me. I never wanted much.",
+   "woman": "So you're the one. I can fence a little, if that helps."
+  },
+  "Melee: Unarmed": {
+   "man": "Punching, that's all I know. You can have that, if it's any use.",
+   "woman": "I'm not going to hit you. I could, but then what?"
+  },
+  "Melee: Natural weapons": {
+   "man": "I don't need a sword. I fight the way animals do.",
+   "woman": "People see me and think I'll pounce. I'd rather sit down."
+  },
+  "Melee: Beast form": {
+   "man": "I can turn into a beast and fight for you. It's tiring, that's all.",
+   "woman": "Don't be alarmed if I growl. It's only the beast, it'll settle."
+  },
+  "Melee: Unorthodox": {
+   "man": "Your people will laugh at what I fight with. Everybody does, at first.",
+   "woman": "I never owned a proper weapon. I just hit them with what's handy."
+  },
+  "Ranged: Bow": {
+   "man": "I'm a fair shot with a bow. The wind does what it likes.",
+   "woman": "I can use a bow. It's mostly waiting, and I'm good at that."
+  },
+  "Ranged: Crossbow": {
+   "man": "I can shoot a crossbow. Just don't ask me to hurry.",
+   "woman": "With a crossbow you get one good shot. I've made do with that."
+  },
+  "Ranged: Throwing": {
+   "man": "I throw things. Then I go and pick them all up again.",
+   "woman": "Stand me a few steps back and I'll throw. I don't often miss."
+  },
+  "Ranged: Firearm": {
+   "man": "You'll have to speak up. Too many years of guns.",
+   "woman": "If you hand me a gun, cover your ears. That's all I ask."
+  },
+  "Ranged: Unorthodox": {
+   "man": "Don't ask what I shoot with. It hits, that's all I know.",
+   "woman": "I've won fights with some daft things. You'd be surprised what flies."
+  },
+  "Magic: Fire": {
+   "man": "I can light your fires. The other sort of fire too, I suppose.",
+   "woman": "I'm never cold, at least. That's fire magic for you."
+  },
+  "Magic: Frost": {
+   "man": "It'll get a bit cold around me. You'll want a coat.",
+   "woman": "I could freeze your pond, if you've got one. Or your enemies."
+  },
+  "Magic: Lightning": {
+   "man": "If your hair stands up, that's me. Take a step back.",
+   "woman": "There's a storm coming, I can feel it. I could use that."
+  },
+  "Magic: Dark": {
+   "man": "I do curses. I haven't got one for you, don't worry.",
+   "woman": "The shadows do as I ask. They're no trouble, mostly."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, wind... I ask, and something turns up. Usually.",
+   "woman": "I can throw fire and ice about. It never changed much, I find."
+  },
+  "Magic: Blood": {
+   "man": "My magic takes a bit of blood. Only mine, so don't fret.",
+   "woman": "My spells cost me blood, so I'll want dinner after. If there's any."
+  },
+  "Magic: Unorthodox": {
+   "man": "It's magic, what I do. It just doesn't look like it.",
+   "woman": "There's no school for my sort of magic. I did look, once."
+  },
+  "Spirit: Fae": {
+   "man": "Have you got any honey? The fairies won't help me for nothing.",
+   "woman": "The fairies come when I call. They're cheerful enough for all of us."
+  },
+  "Spirit: Holy": {
+   "man": "I still say my prayers. The light still comes, I couldn't tell you why.",
+   "woman": "I'll say a prayer for you, if you like. It can't hurt."
+  },
+  "Spirit: Nature": {
+   "man": "If there's a river here, I'll say hello. They sometimes help.",
+   "woman": "I used to talk to an old oak. It'll wonder where I've got to."
+  },
+  "Spirit: Faith": {
+   "man": "My people's gods are very old. They still answer me, now and then.",
+   "woman": "I asked my grandmother's gods about today. They said wait and see."
+  },
+  "Spirit: Draconic": {
+   "man": "I can call on the old dragons. They're tired too, I think.",
+   "woman": "The old dragons lend me their power. I'd have picked somebody livelier."
+  },
+  "Spirit: Animal companion": {
+   "man": "My animal does half the fighting. More than half, if I'm honest.",
+   "woman": "Is there room for an animal? We've always fought side by side."
+  },
+  "Spirit: Unorthodox": {
+   "man": "I can call spirits. You'd expect candles, but it's nothing like that.",
+   "woman": "The priests never liked how I call spirits. The spirits don't mind."
   }
  },
  "Earnest worker": {
@@ -1358,21 +2858,121 @@
    "man": "I had snares to check this morning. You don't leave an animal waiting.",
    "woman": "I can tan hides so they stay soft. Have you any waiting?"
   },
-  "Melee": {
-   "man": "I train every day, even feast days. Where can I do that here?",
-   "woman": "I was on guard when they took me. I'd never failed a watch before."
+  "Melee: Two-handed heavy": {
+   "man": "I swing a great big axe, and I don't tire quickly. Try me.",
+   "woman": "A hundred swings before breakfast, with a hammer as big as me. Every day."
   },
-  "Ranged": {
-   "man": "I haven't practised since they took me. My aim will be slipping.",
-   "woman": "Put me up on your wall. I've good eyes and I don't get bored."
+  "Melee: Two-handed graceful": {
+   "man": "I hadn't finished my staff drill. There are forty steps, and I'd done thirty.",
+   "woman": "My footwork was finally coming right. I need room and a long blade."
   },
-  "Magic": {
-   "man": "My magic's no use sitting idle. Tell me what needs doing.",
-   "woman": "I did my spells before breakfast every day. I won't get lazy now."
+  "Melee: Polearm": {
+   "man": "Put me in the front row with a spear. I'll hold it all day.",
+   "woman": "I've drilled new spearmen for years. Are yours keeping their points up?"
   },
-  "Spirit": {
-   "man": "The morning prayers weren't said today. That was my job.",
-   "woman": "The spirits expect me at dusk. I've never once kept them waiting."
+  "Melee: Weapon and shield": {
+   "man": "I stand in front and keep the shield up. That's my job, every time.",
+   "woman": "If you're keeping me, keep me busy. That's all I ask."
+  },
+  "Melee: Dual wield": {
+   "man": "I train both hands, a sword in each. The left still needs more work.",
+   "woman": "I fight with two blades, and I sharpen both every night. No skipping."
+  },
+  "Melee: Single weapon": {
+   "man": "Don't just leave me standing here. There must be something that needs doing.",
+   "woman": "I only need one hand to fight. The other can hold your lantern."
+  },
+  "Melee: Unarmed": {
+   "man": "Let me start with whatever nobody else wants to do. I don't mind.",
+   "woman": "I teach people to throw a proper punch. Could your lot use that?"
+  },
+  "Melee: Natural weapons": {
+   "man": "Are wolves a trouble here? I fight like one, so let me handle them.",
+   "woman": "My whole family fights tooth and claw. I trained harder than any of them."
+  },
+  "Melee: Beast form": {
+   "man": "I can turn into a beast. Then I can pull twice as much.",
+   "woman": "I can guard your gate as myself, or as a beast. Which is better?"
+  },
+  "Melee: Unorthodox": {
+   "man": "It's no proper weapon, what I fight with, but it gets the job done.",
+   "woman": "I've chased robbers out with whatever I was holding, then gone back to work."
+  },
+  "Ranged: Bow": {
+   "man": "I still had arrows to make today. A whole bundle, and only six done.",
+   "woman": "Can your archers hit anything in the wind? I could help them practise."
+  },
+  "Ranged: Crossbow": {
+   "man": "A crossbow's slow to load, so I've worked on that. I'm quicker every week.",
+   "woman": "I'd just oiled my crossbow and put a new string on. All that work."
+  },
+  "Ranged: Throwing": {
+   "man": "I hit what I throw at, and I fetch everything back afterwards.",
+   "woman": "I know I look cross. I had a lot to do today."
+  },
+  "Ranged: Firearm": {
+   "man": "Is your powder kept dry? I can check it now, it won't take long.",
+   "woman": "I clean my gun after every shot. Dirty guns let people down."
+  },
+  "Ranged: Unorthodox": {
+   "man": "Show me a job once and I'll do it right.",
+   "woman": "I kept crows off the fields, and I never needed a bow for it."
+  },
+  "Magic: Fire": {
+   "man": "Who lights the fires here? I can do every hearth before breakfast.",
+   "woman": "I put out every fire I start. You won't find one scorched curtain."
+  },
+  "Magic: Frost": {
+   "man": "My ice holds. I've frozen a river so carts could cross it.",
+   "woman": "I'd promised the fishmonger ice this morning. His whole catch will spoil."
+  },
+  "Magic: Lightning": {
+   "man": "I've lost a whole morning already. What needs doing first?",
+   "woman": "Do you need firewood? I can split a whole tree with lightning."
+  },
+  "Magic: Dark": {
+   "man": "I do curses, and I do them carefully. Never once hit the wrong person.",
+   "woman": "Night work suits me. Shadows do as I ask, and I never oversleep."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, stone, I've studied them all. Stone still needs work, I'll admit.",
+   "woman": "The wind didn't listen to me this morning. I must practise more."
+  },
+  "Magic: Blood": {
+   "man": "Whatever you decide about me, let me work while you're thinking.",
+   "woman": "I know how much blood each spell needs. I never waste a drop."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks odd, I know. Give me a job and watch it work.",
+   "woman": "I didn't even get to finish sweeping up. Have you got a broom?"
+  },
+  "Spirit: Fae": {
+   "man": "I promised the fairies some honey today. They worked hard for it.",
+   "woman": "Have you any ribbon? The fairies work better with a present first."
+  },
+  "Spirit: Holy": {
+   "man": "I haven't said my noon prayers yet. Let me do that, then I'll work.",
+   "woman": "I pray for light, and it comes. Where is it dark here?"
+  },
+  "Spirit: Nature": {
+   "man": "I promised the river spirit I'd clear the weeds today. It's still waiting.",
+   "woman": "Your trees, does anyone talk to them? I could start this afternoon."
+  },
+  "Spirit: Faith": {
+   "man": "The old gods' altar wants sweeping every morning. Who'll do it now?",
+   "woman": "My grandmother gave me the old gods to look after. I can't stop now."
+  },
+  "Spirit: Draconic": {
+   "man": "The old dragons lend me their fire. I try hard to deserve it.",
+   "woman": "I learnt every dragon's name by heart. They only help if you do."
+  },
+  "Spirit: Animal companion": {
+   "man": "I feed my animal before I feed myself. Has anyone seen to that?",
+   "woman": "My animal and I share the work evenly. Neither of us likes sitting about."
+  },
+  "Spirit: Unorthodox": {
+   "man": "You don't need a shrine for spirits. I can call them between chores.",
+   "woman": "The spirits like to be called at the same hour. I'm late today."
   }
  },
  "Serene": {
@@ -1444,21 +3044,121 @@
    "man": "I've slept in the rain and woken happy. I'll be all right here.",
    "woman": "The birds have gone quiet. There's rain coming, get your people indoors."
   },
-  "Melee": {
-   "man": "If trouble comes to your gate, I'll stand there. You can sleep peacefully.",
-   "woman": "I could fight you, but I'd rather not. Shall we have peace?"
+  "Melee: Two-handed heavy": {
+   "man": "I can lift what three men can't. Who needs a hand?",
+   "woman": "Give me the heaviest job you have. I've swung a great axe for years."
   },
-  "Ranged": {
-   "man": "What a long way I can see from here. It's a beautiful morning.",
-   "woman": "There's a heron, far off by the water. Can you see her? So still."
+  "Melee: Two-handed graceful": {
+   "man": "I practise with my staff at sunrise. You're welcome to join me.",
+   "woman": "Fighting always felt like dancing to me. I'd still rather just dance."
   },
-  "Magic": {
-   "man": "Don't be troubled by my magic. It's as calm as I am.",
-   "woman": "I asked for a little light under there, and it came to my hand."
+  "Melee: Polearm": {
+   "man": "I've stood night watch with a pike for years. Let your tired ones sleep.",
+   "woman": "I guarded a bridge with a spear. Mostly I wished people good morning."
   },
-  "Spirit": {
-   "man": "The spirits came with me. They mean you no harm, and neither do I.",
-   "woman": "I prayed for you under that cover, before I knew your face."
+  "Melee: Weapon and shield": {
+   "man": "If trouble comes here, I'll hold a shield over whoever needs it.",
+   "woman": "With a shield on my arm, I never feel the need to hurry."
+  },
+  "Melee: Dual wield": {
+   "man": "I fight with two swords. I'd be glad never to need either.",
+   "woman": "My sister taught me to fight with two knives. I pray for her daily."
+  },
+  "Melee: Single weapon": {
+   "man": "One sword has always been enough for me. I don't need much.",
+   "woman": "I keep one hand free when I fight. Someone may need pulling up."
+  },
+  "Melee: Unarmed": {
+   "man": "My hands are open, see? I only make fists when someone's in danger.",
+   "woman": "I can put a big man on the floor gently. He'd hardly feel it."
+  },
+  "Melee: Natural weapons": {
+   "man": "I'm gentler than I look. Children usually work that out first.",
+   "woman": "I was born with all the weapons I need. I seldom think of them."
+  },
+  "Melee: Beast form": {
+   "man": "If you meet a beast here at night, speak softly. It's only me.",
+   "woman": "The beast in me is cross today. I've asked her to lie down."
+  },
+  "Melee: Unorthodox": {
+   "man": "People laugh at what I fight with. I don't mind, laughing's good for them.",
+   "woman": "I've stopped robbers with something from the kitchen. Then I fed them."
+  },
+  "Ranged: Bow": {
+   "man": "There's hardly any wind today. An arrow would fly beautifully.",
+   "woman": "You're holding your breath. Archers learn to let it go slowly."
+  },
+  "Ranged: Crossbow": {
+   "man": "A crossbow takes me a whole prayer to load. I like that.",
+   "woman": "I'm a good shot with a crossbow. I'd still sooner hear your troubles first."
+  },
+  "Ranged: Throwing": {
+   "man": "I can hit an apple from twenty steps. Throwing things settles my mind.",
+   "woman": "My throwing hand is steady, even today. Look, it isn't shaking at all."
+  },
+  "Ranged: Firearm": {
+   "man": "My gun is terribly loud. I always say sorry to the birds.",
+   "woman": "I fire my gun at the sky first. Most people go home then."
+  },
+  "Ranged: Unorthodox": {
+   "man": "Bows never suited me. I shoot with something homemade, and I'm content.",
+   "woman": "You look as startled as I am. Shall we both take a breath?"
+  },
+  "Magic: Fire": {
+   "man": "Is anyone cold in here? I can light a fire without any wood.",
+   "woman": "Fire listens to me. I could keep every hearth here warm this winter."
+  },
+  "Magic: Frost": {
+   "man": "Does someone here have a fever? I can cool their forehead.",
+   "woman": "I love the first snow. I can make you some, if you're sad."
+  },
+  "Magic: Lightning": {
+   "man": "Do storms frighten anyone here? I can ask the lightning to stay away.",
+   "woman": "I call down lightning. Afterwards the air smells so clean, I love that."
+  },
+  "Magic: Dark": {
+   "man": "I work with shadows. They're quite gentle, once you stop being afraid.",
+   "woman": "I know a few curses. I've not wished one on you, I promise."
+  },
+  "Magic: Elemental": {
+   "man": "I ask the wind and the stones for help. Somebody always answers.",
+   "woman": "Is your well low? I can ask the rain to come by."
+  },
+  "Magic: Blood": {
+   "man": "My magic costs a drop of my blood. I give it gladly.",
+   "woman": "Blood magic always leaves me a little faint. I sleep beautifully afterwards."
+  },
+  "Magic: Unorthodox": {
+   "man": "No school would teach my sort of magic. I learned it alone, quite happily.",
+   "woman": "I do magic, though not the kind you've seen. May I cheer someone up?"
+  },
+  "Spirit: Fae": {
+   "man": "Could you spare some honey? The little folk are cross about all this.",
+   "woman": "The fairies came with me, I can hear them whispering. They like you."
+  },
+  "Spirit: Holy": {
+   "man": "It was dark under there, so I prayed, and it got lighter.",
+   "woman": "When I pray, the light comes. It would come for you too."
+  },
+  "Spirit: Nature": {
+   "man": "There's an old tree near here. I can feel it, and it's happy.",
+   "woman": "If you cut trees here, let me speak to them first. It helps."
+  },
+  "Spirit: Faith": {
+   "man": "My people's gods are very old. They've seen worse days than this.",
+   "woman": "May I face east for a moment? My people greet our gods this way."
+  },
+  "Spirit: Draconic": {
+   "man": "You look tired. I'll ask the old dragons to watch over you tonight.",
+   "woman": "I pray to the old dragons. They're kinder than people think."
+  },
+  "Spirit: Animal companion": {
+   "man": "My friend will come looking for me. Please, let nobody shoot.",
+   "woman": "I hope my friend has eaten today. She won't hunt without me."
+  },
+  "Spirit: Unorthodox": {
+   "man": "I don't need a temple to call the spirits. Any kitchen table will do.",
+   "woman": "A spirit is standing beside you, quite content. I thought you'd like to know."
   }
  },
  "Dramatic": {
@@ -1530,21 +3230,121 @@
    "man": "I have slept in snow and storms, but never have I been so insulted!",
    "woman": "Give me back my forest! The rain, the owls, all of it!"
   },
-  "Melee": {
-   "man": "Face me! One fair fight, and let everybody watch!",
-   "woman": "I fought magnificently! Did nobody tell you? I was magnificent!"
+  "Melee: Two-handed heavy": {
+   "man": "One swing from me and whole crowds gasp! You'd have gasped too!",
+   "woman": "Three men couldn't lift my axe! They cried, and I comforted them!"
   },
-  "Ranged": {
-   "man": "I never miss! Never! Put something far away and I'll show you!",
-   "woman": "From across a valley, I am deadly! This close, I may cry!"
+  "Melee: Two-handed graceful": {
+   "man": "I don't fight, I dance! And you haven't even offered me music!",
+   "woman": "My teacher said I fight like a falling leaf! A furious leaf!"
   },
-  "Magic": {
-   "man": "Do not upset me! My magic gets terribly loud when I'm upset!",
-   "woman": "Stand back! I feel a spell coming, and it's a big one!"
+  "Melee: Polearm": {
+   "man": "Not so close! I keep the whole world at spear's length!",
+   "woman": "I held a whole bridge with one spear! Why was nobody painting it?"
   },
-  "Spirit": {
-   "man": "The spirits warned me about today! Oh, why didn't I listen?",
-   "woman": "Hush! The spirits are furious for me! Can't you feel it?"
+  "Melee: Weapon and shield": {
+   "man": "My shield has saved so many people! And who saved me? Nobody!",
+   "woman": "I held my shield up a whole night once! Oh, my poor arm!"
+  },
+  "Melee: Dual wield": {
+   "man": "Two blades, one in each hand, and still they caught me! The shame!",
+   "woman": "I fight with two swords at once! Do say you've heard of me!"
+  },
+  "Melee: Single weapon": {
+   "man": "I fight with one hand! The other is for waving to the crowd!",
+   "woman": "A duel! I demand a duel! One blade each, at sunset!"
+  },
+  "Melee: Unarmed": {
+   "man": "These two fists have made giants cry! Big, wet tears!",
+   "woman": "I could throw you over my shoulder! I won't, but picture it!"
+  },
+  "Melee: Natural weapons": {
+   "man": "I need no sword! I was born terrible, from head to toe!",
+   "woman": "I might pounce at any moment! Oh, do gasp, it helps me!"
+  },
+  "Melee: Beast form": {
+   "man": "There is a beast in me, and somebody has just woken him!",
+   "woman": "Please don't upset me! I turn into something enormous, and then I'm exhausted!"
+  },
+  "Melee: Unorthodox": {
+   "man": "Laugh at how I fight! Everybody laughs! Then they fall over!",
+   "woman": "People stare at what I fight with! Let them stare, I adore it!"
+  },
+  "Ranged: Bow": {
+   "man": "An apple, quickly! I can hit it from a hundred steps!",
+   "woman": "I left my best arrow in a tree! Oh, I can't bear it!"
+  },
+  "Ranged: Crossbow": {
+   "man": "My crossbow jammed! Today, of all days! Oh, the betrayal!",
+   "woman": "I was still loading! Who attacks a lady while she's loading her crossbow?"
+  },
+  "Ranged: Throwing": {
+   "man": "Stand against that wall and hold still! I throw beautifully, you'll see!",
+   "woman": "Oh, I could throw something! And I never miss, so choose your words!"
+  },
+  "Ranged: Firearm": {
+   "man": "Bang! Smoke! That is how I arrive! Not like this!",
+   "woman": "Such a quiet welcome! Where I go, there is gunpowder and screaming!"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Nobody believes what I shoot with! Then it hits them on the nose!",
+   "woman": "I knocked a captain off his horse, and you'll never guess with what!"
+  },
+  "Magic: Fire": {
+   "man": "I'm burning with rage! Truly burning! Do stand back a little!",
+   "woman": "Do you love your curtains? Things catch fire when I'm upset!"
+  },
+  "Magic: Frost": {
+   "man": "Do you feel that cold? That's me, being terribly offended!",
+   "woman": "Be kind to me, or it will snow in your bedroom!"
+  },
+  "Magic: Lightning": {
+   "man": "Was that thunder? No? Wait... it always comes when I'm angry!",
+   "woman": "My fingers are tingling! That means lightning, so please, nobody touch me!"
+  },
+  "Magic: Dark": {
+   "man": "Be nice, or I'll curse your socks! Damp, forever!",
+   "woman": "Even the shadows are whispering about this! They're on my side, you know!"
+  },
+  "Magic: Elemental": {
+   "man": "Storm! Fire! Stone! Somebody answer me! Oh, they always keep me waiting!",
+   "woman": "I called for fire, and what came? Snow! I've never been so embarrassed!"
+  },
+  "Magic: Blood": {
+   "man": "One drop of my blood can knock down a door! One drop!",
+   "woman": "Every spell costs me a little blood! I suffer for my art, you know!"
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic is very strange, and you'll beg to see it twice!",
+   "woman": "My own teacher called my magic ridiculous! Then it threw him in a pond!"
+  },
+  "Spirit: Fae": {
+   "man": "The fairies will sulk for a week! I promised them cake tonight!",
+   "woman": "A fairy once bit me over a late present! I've suffered so much!"
+  },
+  "Spirit: Holy": {
+   "man": "Heaven, are you seeing this? Send down a light, a flattering one!",
+   "woman": "I shall pray for you! Loudly, all night, until the holy light comes!"
+  },
+  "Spirit: Nature": {
+   "man": "The river will cry when it hears of this! It cries so easily!",
+   "woman": "Every tree on the way here was worried about me! I heard them!"
+  },
+  "Spirit: Faith": {
+   "man": "Old gods of my people, are you watching? This is the good part!",
+   "woman": "My grandmother's gods are very old and very loud! They'll want a word!"
+  },
+  "Spirit: Draconic": {
+   "man": "Dragons answer when I call! Dragons! And this is how I'm greeted?",
+   "woman": "I speak to the old dragons, and they say I'm the loud one!"
+  },
+  "Spirit: Animal companion": {
+   "man": "My beast and I fight side by side, and he gets all the applause!",
+   "woman": "Insult me if you must, but never the animal I fight beside!"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Spirits come to me! Don't ask how, you'll laugh, and they hate that!",
+   "woman": "A priest saw how I call the spirits, and he had to sit down!"
   }
  },
  "Cold": {
@@ -1616,21 +3416,121 @@
    "man": "I lived alone. It suited me.",
    "woman": "I slept in the woods. I'd rather be there."
   },
-  "Melee": {
-   "man": "I fight. You needn't know more.",
-   "woman": "I've lost fights before. I'm still standing."
+  "Melee: Two-handed heavy": {
+   "man": "I swing heavy things. Stay out of reach.",
+   "woman": "Give me your heaviest axe. I'll manage it alone."
   },
-  "Ranged": {
-   "man": "You're standing too close.",
-   "woman": "I don't miss. Is that enough?"
+  "Melee: Two-handed graceful": {
+   "man": "I practise with a long blade. Nobody watches.",
+   "woman": "A long blade and some room. Nothing else."
   },
-  "Magic": {
-   "man": "I use magic. I won't explain it.",
-   "woman": "Don't be kind to me. Just decide."
+  "Melee: Polearm": {
+   "man": "Give me a spear. People keep their distance then.",
+   "woman": "That's close enough. I'm used to a spear's length."
   },
-  "Spirit": {
-   "man": "There are spirits with me. Leave them be.",
-   "woman": "I pray. Not for you."
+  "Melee: Weapon and shield": {
+   "man": "Put me in front, with a shield. That's enough.",
+   "woman": "I can hold a doorway. Just me and a shield."
+  },
+  "Melee: Dual wield": {
+   "man": "Two blades. I don't need a partner.",
+   "woman": "I fight with both hands. Tell me who."
+  },
+  "Melee: Single weapon": {
+   "man": "Find me a corner. I'll stay out of your way.",
+   "woman": "One sword. No shouting. That's how I fight."
+  },
+  "Melee: Unarmed": {
+   "man": "My fists are enough. I need nothing from you.",
+   "woman": "I kick hard. I don't say sorry after."
+  },
+  "Melee: Natural weapons": {
+   "man": "Nobody can take my weapons. They're part of me.",
+   "woman": "Don't reach for me. I won't warn you twice."
+  },
+  "Melee: Beast form": {
+   "man": "I change when I fight. Don't follow me then.",
+   "woman": "I can turn into a beast. I'd rather be one now."
+  },
+  "Melee: Unorthodox": {
+   "man": "What I fight with looks stupid. It works.",
+   "woman": "You'll stare when I fight. Everyone does."
+  },
+  "Ranged: Bow": {
+   "man": "I shoot from far off. I like it there.",
+   "woman": "I hunted alone. One arrow was usually enough."
+  },
+  "Ranged: Crossbow": {
+   "man": "Crossbow. It's slow. I don't mind waiting.",
+   "woman": "A crossbow gives me one shot. I don't waste it."
+  },
+  "Ranged: Throwing": {
+   "man": "You'll get work from me. Not thanks.",
+   "woman": "Give me something to throw. Then step aside."
+  },
+  "Ranged: Firearm": {
+   "man": "I use a gun. It's loud, then it's quiet again.",
+   "woman": "I know guns. Keep candles away from my powder."
+  },
+  "Ranged: Unorthodox": {
+   "man": "I hit what I aim at. Never mind how.",
+   "woman": "You've seen me now. What happens next?"
+  },
+  "Magic: Fire": {
+   "man": "I can light your fires. I won't sit round them.",
+   "woman": "I burn things. Tell me which."
+  },
+  "Magic: Frost": {
+   "man": "I make ice. Yes, the room gets colder.",
+   "woman": "I fight with ice. Don't light a fire for me."
+  },
+  "Magic: Lightning": {
+   "man": "Lightning comes when I call. Stand away from me.",
+   "woman": "I like storms. I can bring one."
+  },
+  "Magic: Dark": {
+   "man": "I know curses. I won't explain them.",
+   "woman": "Shadows do as I ask. I don't ask for much."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, stone. Whichever comes. Don't ask me why.",
+   "woman": "I was fine where I was."
+  },
+  "Magic: Blood": {
+   "man": "My magic takes blood. My own. Don't fuss.",
+   "woman": "I do blood magic. If I look pale, keep walking."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks odd. I've heard the jokes.",
+   "woman": "It's real magic. I won't prove it to you."
+  },
+  "Spirit: Fae": {
+   "man": "Fairies help me. They'll want presents. I don't.",
+   "woman": "I call fairies when I must. They talk too much."
+  },
+  "Spirit: Holy": {
+   "man": "I pray. What I say is private.",
+   "woman": "I'll pray for your wounded. Not with you."
+  },
+  "Spirit: Nature": {
+   "man": "The trees and rivers help me. I ask nobody else.",
+   "woman": "Is there a tree here? I'll stay by it."
+  },
+  "Spirit: Faith": {
+   "man": "My people's gods still hear me. You wouldn't know them.",
+   "woman": "My gods are old. They don't say much either."
+  },
+  "Spirit: Draconic": {
+   "man": "The old dragons lend me their power. That's all I'll say.",
+   "woman": "I'm angry. It won't stop me working."
+  },
+  "Spirit: Animal companion": {
+   "man": "I fight beside an animal. That's company enough.",
+   "woman": "My animal and I fight together. It eats first."
+  },
+  "Spirit: Unorthodox": {
+   "man": "Spirits come when I call. Don't laugh at how.",
+   "woman": "Don't smile at me. It won't help."
   }
  },
  "Fearful": {
@@ -1702,21 +3602,121 @@
    "man": "Can't I just go back to the woods? Nobody shouts there.",
    "woman": "I heard you coming! I hear everything, I hardly ever sleep!"
   },
-  "Melee": {
-   "man": "Stay there! I hit people when they make me jump!",
-   "woman": "Are you going to make me fight? I always win, and I hate it!"
+  "Melee: Two-handed heavy": {
+   "man": "Please, nothing sudden! When I'm scared I swing, and I swing big things!",
+   "woman": "You'll put me in front, won't you? It's always whoever has the greatsword!"
   },
-  "Ranged": {
-   "man": "You're too close! I'm only any good from far away!",
-   "woman": "Would I have to shoot people? I've only ever shot at apples!"
+  "Melee: Two-handed graceful": {
+   "man": "Too many people! I need room to turn, or my staff hits somebody!",
+   "woman": "I can't stand still when I'm scared! With a longsword it looks like dancing!"
   },
-  "Magic": {
-   "man": "Is it because I can do magic? I never asked for it!",
-   "woman": "Don't ask me to show you any magic! People always scream!"
+  "Melee: Polearm": {
+   "man": "That's close enough! I like people one spear away, please!",
+   "woman": "Nobody gets past my spear! I'm much too scared to let them!"
   },
-  "Spirit": {
-   "man": "I'm praying, sorry! I can do it quietly!",
-   "woman": "Did somebody die here? Sorry, the spirits are all talking at once!"
+  "Melee: Weapon and shield": {
+   "man": "Are you going to throw something? I'm only brave behind a shield!",
+   "woman": "Can I have a shield? Any shield! You can keep the sword!"
+  },
+  "Melee: Dual wield": {
+   "man": "Sorry, I'm shaking! I'm steadier with a sword in each hand, honestly!",
+   "woman": "Is somebody on my left? I always want a blade for each side!"
+  },
+  "Melee: Single weapon": {
+   "man": "Must I fight? One at a time, please! I only use one sword!",
+   "woman": "Is this a duel? I usually win, but I feel awful the whole time!"
+  },
+  "Melee: Unarmed": {
+   "man": "Don't grab me! I throw people when they grab me, I can't help it!",
+   "woman": "My fists came up on their own! I wasn't going to hit you! Probably!"
+  },
+  "Melee: Natural weapons": {
+   "man": "Don't scream! Everybody screams when they see how I fight. Then I scream too!",
+   "woman": "I haven't got a weapon! It's just me! I'm the weapon, sorry!"
+  },
+  "Melee: Beast form": {
+   "man": "Please don't frighten me! I turn into something big, and then everybody's frightened!",
+   "woman": "Somebody told you I turn into a beast, didn't they? I always turn back!"
+  },
+  "Melee: Unorthodox": {
+   "man": "Swords scare me! I'd sooner fight with any old thing lying about!",
+   "woman": "Nobody ever gave me a sword! I grabbed what was nearest, and it worked!"
+  },
+  "Ranged: Bow": {
+   "man": "Put me somewhere high with a bow! Nobody can reach me up there!",
+   "woman": "You're too close! I'm an archer, I never see anybody's face!"
+  },
+  "Ranged: Crossbow": {
+   "man": "Give me a minute! I'm slow with a crossbow if somebody's watching me load!",
+   "woman": "I only get one shot, then I panic! Crossbows take ages!"
+  },
+  "Ranged: Throwing": {
+   "man": "Don't make me jump! Whatever I'm holding, I throw it, and I never miss!",
+   "woman": "Did I hit anybody? I threw everything I had when they grabbed me!"
+  },
+  "Ranged: Firearm": {
+   "man": "Nobody's smoking, are they? I'm a gunner, I worry about sparks!",
+   "woman": "What? Speak up, please! No, don't shout! It's the gun, it's ruined my ears!"
+  },
+  "Ranged: Unorthodox": {
+   "man": "I'm not a proper archer! I use something silly. It does hit, though!",
+   "woman": "Are you cross about a window? I was aiming at something else, I promise!"
+  },
+  "Magic: Fire": {
+   "man": "Is that straw? Move it, please! When I panic, things catch fire!",
+   "woman": "I didn't set fire to anything! Not today! Did I? Is something burning?"
+  },
+  "Magic: Frost": {
+   "man": "Is it cold in here, or is that me? It's me. Sorry!",
+   "woman": "Don't slip! The floor goes icy when I'm frightened. Mind your feet!"
+  },
+  "Magic: Lightning": {
+   "man": "Don't touch me, you'll get a shock! I'm not being rude, you really will!",
+   "woman": "Stand away from anything metal! I do lightning, and I'm very nervous!"
+  },
+  "Magic: Dark": {
+   "man": "Did your shadow just move? That was me! I'll put it back!",
+   "woman": "I haven't cursed you! I could, but I haven't! Please don't make me!"
+  },
+  "Magic: Elemental": {
+   "man": "Are you too warm? I can make it snow! Just say, don't shout!",
+   "woman": "Which one do you want? Fire? Ice? Please don't say storm, storms scare me!"
+  },
+  "Magic: Blood": {
+   "man": "You don't want my blood, do you? I need it for my spells!",
+   "woman": "I faint if it's other people's blood! My own's fine, that's just magic."
+  },
+  "Magic: Unorthodox": {
+   "man": "It's odd magic, not bad magic! People always mix those up!",
+   "woman": "Please don't ask for a trick! It's real magic, it only looks like one!"
+  },
+  "Spirit: Fae": {
+   "man": "Have you got anything shiny? The fairies get nasty if I don't bring presents!",
+   "woman": "Don't say anything rude about fairies! They're listening, and they'll blame me!"
+  },
+  "Spirit: Holy": {
+   "man": "I prayed for light, and then it was you! Is that good?",
+   "woman": "Could you leave a light on? I can pray for one, if not!"
+  },
+  "Spirit: Nature": {
+   "man": "The trees tried to warn me! I thought they meant rain!",
+   "woman": "Is there a river here? I'd feel safer, rivers have always looked after me."
+  },
+  "Spirit: Faith": {
+   "man": "Will my gods find me here? They're old, they don't see very well!",
+   "woman": "You're not angry with me, are you? My gods are angry enough already!"
+  },
+  "Spirit: Draconic": {
+   "man": "I call on dragons! I always hope they don't look at me.",
+   "woman": "Old dragons answer me! I don't know why, I never shout!"
+  },
+  "Spirit: Animal companion": {
+   "man": "Is my friend all right? We fight together. I'm no good on my own!",
+   "woman": "If an animal comes looking for me, please don't hurt it! It's my friend!"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Don't throw anything of mine away! The spirits live in the silliest things!",
+   "woman": "I call spirits with something from my kitchen. Please don't tell a priest!"
   }
  },
  "Resentful": {
@@ -1788,21 +3788,121 @@
    "man": "I was fine out in the woods. I bothered nobody.",
    "woman": "I've slept near wolves. I'd trust them long before I trusted you."
   },
-  "Melee": {
-   "man": "One at a time, I'd have flattened the lot. They knew it, too.",
-   "woman": "It took a lot of them to get me here. Ask how they're feeling."
+  "Melee: Two-handed heavy": {
+   "man": "I swing heavy things. You'll want to stand further back than that.",
+   "woman": "So I'll get the biggest axe and the worst of the fighting. Typical."
   },
-  "Ranged": {
-   "man": "I don't miss, you know. And I've had a good look at you.",
-   "woman": "I'm to shoot your enemies now, am I? They never did anything to me."
+  "Melee: Two-handed graceful": {
+   "man": "Thirty years I've practised my footwork. And it brings me here.",
+   "woman": "It looks like dancing when I fight. I won't dance for you."
   },
-  "Magic": {
-   "man": "It's the magic you want, isn't it? Nobody ever just wants me.",
-   "woman": "So I studied magic half my life to end up in front of you."
+  "Melee: Polearm": {
+   "man": "That's close enough. I like people a spear's length away.",
+   "woman": "I held a bridge once, just me and a pike. Now look."
   },
-  "Spirit": {
-   "man": "I said a prayer on the way here. It wasn't a kind one.",
-   "woman": "The spirits saw who did this. So did I."
+  "Melee: Weapon and shield": {
+   "man": "I've always stood in front of my friends. You're not one of them.",
+   "woman": "My shield kept my whole street safe. You don't live on my street."
+  },
+  "Melee: Dual wield": {
+   "man": "Both my hands know how to fight. Remember that when you give orders.",
+   "woman": "One blade for you, one for whoever brought me. I've thought it through."
+  },
+  "Melee: Single weapon": {
+   "man": "Give me one sword and we'll settle this. No? I thought not.",
+   "woman": "I won every duel in my town. This was no duel."
+  },
+  "Melee: Unarmed": {
+   "man": "I don't need a weapon. Think about that before you come closer.",
+   "woman": "I broke somebody's nose on the way here. I'm not sorry."
+  },
+  "Melee: Natural weapons": {
+   "man": "Want to check my teeth? Go on, put your hand in.",
+   "woman": "People always stare at my kind. Go on, get it over with."
+  },
+  "Melee: Beast form": {
+   "man": "You've only met the man so far. Keep pushing, you'll meet the beast.",
+   "woman": "They grabbed me just after I'd changed back. Nobody dares grab the beast."
+  },
+  "Melee: Unorthodox": {
+   "man": "You'll laugh when you hear what I fight with. They always do.",
+   "woman": "My brothers got the swords. I fought with whatever was left, and won."
+  },
+  "Ranged: Bow": {
+   "man": "Half my village learned the bow from me. I hope they're coming.",
+   "woman": "I like a whole field between me and people like you."
+  },
+  "Ranged: Crossbow": {
+   "man": "I take my time with a crossbow. I'll take my time with you.",
+   "woman": "One bolt is all I ever need. I'd save it for you."
+  },
+  "Ranged: Throwing": {
+   "man": "I never miss from this distance. Just so you know.",
+   "woman": "Stand still a moment. I'm working out how far away you are."
+  },
+  "Ranged: Firearm": {
+   "man": "My ears still ring from the last shot I fired. So speak up.",
+   "woman": "I like a good loud bang. You won't like it at all."
+  },
+  "Ranged: Unorthodox": {
+   "man": "You'd never guess what I fight with. And I'm not telling you.",
+   "woman": "Don't you dare hand me a proper bow. I hit plenty without one."
+  },
+  "Magic: Fire": {
+   "man": "You'll want fires lit, I expect. Light your own.",
+   "woman": "I'm trying very hard not to set something on fire. Don't help."
+  },
+  "Magic: Frost": {
+   "man": "I'd just made it snow at home. I was happy. Now there's you.",
+   "woman": "Feeling cold? Good. That's me."
+  },
+  "Magic: Lightning": {
+   "man": "I hope you're afraid of thunder. I really do.",
+   "woman": "My lightning split a tree once. I was in a better mood that day."
+  },
+  "Magic: Dark": {
+   "man": "I know some very good curses. I'm choosing one now.",
+   "woman": "That cover didn't scare me. The dark does what I tell it."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, stone, they all listen to me. Will you?",
+   "woman": "I asked for a storm on the way here. It's still coming."
+  },
+  "Magic: Blood": {
+   "man": "My magic costs me blood. I won't waste a drop on you.",
+   "woman": "One little cut and I could ruin your day. Remember that."
+  },
+  "Magic: Unorthodox": {
+   "man": "They'll have told you my magic is silly. Fine. Believe them.",
+   "woman": "My magic isn't a party trick. So don't ask to see it."
+  },
+  "Spirit: Fae": {
+   "man": "The fairies only ever wanted honey from me. What do you want?",
+   "woman": "The fairies hold a grudge even longer than I do. Good luck."
+  },
+  "Spirit: Holy": {
+   "man": "The light comes when I pray. I won't be praying for you.",
+   "woman": "I'm meant to forgive whoever did this. I've prayed, and I still can't."
+  },
+  "Spirit: Nature": {
+   "man": "The river at home knew my voice. Nothing here does.",
+   "woman": "There's an old oak that'll wonder where I am. You wouldn't understand."
+  },
+  "Spirit: Faith": {
+   "man": "My grandmother's gods are still listening. I'll be telling them about you.",
+   "woman": "I missed the offering this morning. My gods will want to know why."
+  },
+  "Spirit: Draconic": {
+   "man": "The old dragons answer when I call. I'd be nervous, if I were you.",
+   "woman": "Dragons listen to me. And I get brought here under a cover, like furniture."
+  },
+  "Spirit: Animal companion": {
+   "man": "I trust one animal and no people. You won't change that.",
+   "woman": "I raised a wild animal by hand. It has better manners than you."
+  },
+  "Spirit: Unorthodox": {
+   "man": "The temple laughed at how I call spirits. I haven't forgiven them either.",
+   "woman": "The spirits came to my kitchen every evening. They'll find it empty now."
   }
  },
  "Masochistic": {
@@ -1874,21 +3974,121 @@
    "man": "Must I sleep indoors? I'm happiest out in the sleet.",
    "woman": "I once tracked a deer for three days in pouring rain. Bliss!"
   },
-  "Melee": {
-   "man": "You look strong. Shall we fight? Don't you dare hold back!",
-   "woman": "How many of you are there? I love a fight when I'm outnumbered."
+  "Melee: Two-handed heavy": {
+   "man": "Give me your biggest hammer. No, bigger. One I can barely lift!",
+   "woman": "I fight with the biggest weapons. By supper I can't lift my spoon. Bliss!"
   },
-  "Ranged": {
-   "man": "Put me on watch in the snow. I shoot straight, even shivering.",
-   "woman": "Make the target tiny, and the wind awful. Then I'll enjoy myself."
+  "Melee: Two-handed graceful": {
+   "man": "My sword teacher rapped my knuckles at every wrong step. I miss him.",
+   "woman": "My staff drill takes four hours. If I wobble once, I start again!"
   },
-  "Magic": {
-   "man": "My own spells knock me flat. That's the best part!",
-   "woman": "I know plenty of battle spells. Send me wherever the fighting's worst, please!"
+  "Melee: Polearm": {
+   "man": "Put me in the front row with a spear. That's where the horses hit!",
+   "woman": "With a spear, nobody gets near enough to hit me. It's very disappointing."
   },
-  "Spirit": {
-   "man": "The spirits scold me every time I call. So I call them a lot.",
-   "woman": "I pray all night on cold stone. Is your floor nice and cold?"
+  "Melee: Weapon and shield": {
+   "man": "I put lead in my shield. It was getting far too easy to hold.",
+   "woman": "I'll stand behind my shield and take all of it. Don't send me help!"
+  },
+  "Melee: Dual wield": {
+   "man": "Two swords, and no shield at all. Something always gets through, luckily!",
+   "woman": "Both my hands get blisters, one for each sword. Isn't that nice?"
+  },
+  "Melee: Single weapon": {
+   "man": "I fight one-handed. Shall I use my bad hand, to make it harder?",
+   "woman": "One sword against three people, that's my sort of morning. Have you got three?"
+  },
+  "Melee: Unarmed": {
+   "man": "I never wear gloves for a fist fight. You feel so much more!",
+   "woman": "You look strong. Would you wrestle me? Don't you dare go easy!"
+  },
+  "Melee: Natural weapons": {
+   "man": "I fight tooth and claw, never with a sword. It's much sorer that way!",
+   "woman": "Everyone says I fight like a wild animal. Say it crossly, would you?"
+  },
+  "Melee: Beast form": {
+   "man": "Turning into a beast makes every bone ache. Want to see it?",
+   "woman": "After I've been a beast, I wake up sore in a ditch. Heaven!"
+  },
+  "Melee: Unorthodox": {
+   "man": "I never fight with a proper weapon. It takes twice as long to win!",
+   "woman": "Every captain I had banned my weapon. Go on, you forbid it too!"
+  },
+  "Ranged: Bow": {
+   "man": "Bowstrings sting your arm if you're careless. I'm careless on purpose.",
+   "woman": "Let me keep watch with a bow tonight. On the roof, if it's freezing!"
+  },
+  "Ranged: Crossbow": {
+   "man": "Winding a crossbow is the best part. I'd happily do everybody's!",
+   "woman": "Give me the stiffest crossbow you have. I want to curse at it!"
+  },
+  "Ranged: Throwing": {
+   "man": "If I miss a throw, make me run and fetch it. Every time!",
+   "woman": "Stand me far back and make me throw until I hit. No supper before!"
+  },
+  "Ranged: Firearm": {
+   "man": "Got a gun with a nasty kick? My shoulder's been missing it.",
+   "woman": "Guns leave my ears ringing all evening. Can I stand by the biggest one?"
+  },
+  "Ranged: Unorthodox": {
+   "man": "I can hit anything with any old rubbish. Archers get so wonderfully cross!",
+   "woman": "I shoot with the silliest thing. Learning it took years of bruises, happy years!"
+  },
+  "Magic: Fire": {
+   "man": "Fire magic singes my fingers every time. Why would I stop?",
+   "woman": "Go on, lose your temper! I work with fire, I like things hot."
+  },
+  "Magic: Frost": {
+   "man": "I can freeze a whole pond. Then I like to jump in.",
+   "woman": "Is your cell cold? If not, I can put ice on the walls."
+  },
+  "Magic: Lightning": {
+   "man": "Lightning goes through me before it hits anyone. It tickles horribly!",
+   "woman": "I stand on hilltops in thunderstorms. My mother shouted herself hoarse about it."
+  },
+  "Magic: Dark": {
+   "man": "My curses bounce back on me sometimes. Those are my favourite days.",
+   "woman": "I know some horrid curses. I tried every one on myself first."
+  },
+  "Magic: Elemental": {
+   "man": "I ask for wind, I get hail on my head. Wonderful stuff, magic.",
+   "woman": "Burnt one day, frozen the next. I'd never settle for just one magic!"
+  },
+  "Magic: Blood": {
+   "man": "Every spell I know starts with a small cut. I know lots of spells!",
+   "woman": "Blood magic stings, so nobody else wanted to learn it. More for me!"
+  },
+  "Magic: Unorthodox": {
+   "man": "Wizards shout that mine isn't real magic. Would you like a turn?",
+   "woman": "My kind of magic looks silly and gives me awful headaches. I adore it!"
+  },
+  "Spirit: Fae": {
+   "man": "The fairies pinch me when I'm late with their presents. So I'm always late.",
+   "woman": "Fairies always show me the way home through the deepest bog. Such sweethearts!"
+  },
+  "Spirit: Holy": {
+   "man": "I pray on my knees on cold stone. Have you got a draughty floor?",
+   "woman": "I prayed all night for a hard road. And here you are!"
+  },
+  "Spirit: Nature": {
+   "man": "The river spirit always throws me in before it helps. I do love it.",
+   "woman": "I ask the trees for help, and they drop branches on me. Dear things!"
+  },
+  "Spirit: Faith": {
+   "man": "My gods are old and terribly grumpy. You'd get on with them!",
+   "woman": "My gods love a long fast and a cold bath. So do I!"
+  },
+  "Spirit: Draconic": {
+   "man": "Dragons only help if you let them roar at you first. Best bit!",
+   "woman": "An old dragon speaks through me, and it burns all the way up. Delicious!"
+  },
+  "Spirit: Animal companion": {
+   "man": "My animal fights beside me, then takes the whole bed. I love the floor!",
+   "woman": "When we train, my friend knocks me flat every time. Good old thing!"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Any haunted rooms here? Put me in there, I'll wake up every last ghost!",
+   "woman": "Priests chase me out when they see how I call spirits. Do you chase?"
   }
  },
  "Oathbound": {
@@ -1960,21 +4160,121 @@
    "man": "I could live in the woods for years. I will stay. I promised.",
    "woman": "Send me out to hunt. I will come back by nightfall, I promise."
   },
-  "Melee": {
-   "man": "It was a fair fight. My hand will not rise against you.",
-   "woman": "Someone better beat me. So I stand here, and I serve."
+  "Melee: Two-handed heavy": {
+   "man": "I lost on my feet. Set me where the heaviest blows will fall.",
+   "woman": "It took a good fighter to get past my hammer. I respect that."
   },
-  "Ranged": {
-   "man": "I missed once, and I lost. I will keep my promise.",
-   "woman": "Put me on your wall. I see far, and I keep my word."
+  "Melee: Two-handed graceful": {
+   "man": "I was beaten by a better swordsman. I am not ashamed of it.",
+   "woman": "It was a beautiful fight, and I lost it. I have no complaint."
   },
-  "Magic": {
-   "man": "My magic was beaten fairly. It serves you now, as I do.",
-   "woman": "If danger comes, my magic will protect you. I have sworn it."
+  "Melee: Polearm": {
+   "man": "Give me a spear and a gate. Nobody will pass, you have my word.",
+   "woman": "Nobody got past my spear for years. Then somebody did, and I yielded."
   },
-  "Spirit": {
-   "man": "I swore before the spirits. They will hold me to it.",
-   "woman": "I pray at sunrise. Then I will work, as I promised."
+  "Melee: Weapon and shield": {
+   "man": "When the fighting starts, stand behind my shield. I swore to serve you.",
+   "woman": "I held my shield until my people were away. Then I yielded."
+  },
+  "Melee: Dual wield": {
+   "man": "Both my hands fought, and both were beaten. Now both work for you.",
+   "woman": "I had two swords against one, and still lost. I will serve."
+  },
+  "Melee: Single weapon": {
+   "man": "One sword was enough for me, until I lost. I make no excuses.",
+   "woman": "I offered my sword hand when I yielded. It is yours to command."
+  },
+  "Melee: Unarmed": {
+   "man": "I yielded, so my fists stay down. You may come closer.",
+   "woman": "I lost with my bare hands, then shook on it. I will serve."
+  },
+  "Melee: Natural weapons": {
+   "man": "I was born with my weapons. I swore not to use them on you.",
+   "woman": "My kind fight without swords. We also keep our promises."
+  },
+  "Melee: Beast form": {
+   "man": "The beast in me gave its word too. You are safe from us both.",
+   "woman": "I was a beast when I lost. I changed back to give my word."
+  },
+  "Melee: Unorthodox": {
+   "man": "Laugh at my weapon if you wish. I fought fairly with it, and lost.",
+   "woman": "No smith made what I fight with. Still, it will serve you, I promise."
+  },
+  "Ranged: Bow": {
+   "man": "My last arrow missed, so I yielded. I will shoot for you now.",
+   "woman": "I could have shot from hiding. I stepped out and fought fairly, and lost."
+  },
+  "Ranged: Crossbow": {
+   "man": "They reached me before I could reload. That was fair, and I yielded.",
+   "woman": "Give me time to load, and I will stop whatever you fear. I promise."
+  },
+  "Ranged: Throwing": {
+   "man": "I ran out of things to throw, and I yielded. I keep to that.",
+   "woman": "I never throw at someone's back. I fight fairly, and I lost fairly."
+  },
+  "Ranged: Firearm": {
+   "man": "My powder was dry and my aim was good. I lost all the same.",
+   "woman": "I had one shot left. I gave my word instead of firing it."
+  },
+  "Ranged: Unorthodox": {
+   "man": "People stare when I take aim. I will not miss for you, I promise.",
+   "woman": "Others shoot arrows. I throw stranger things, and I swore to defend you."
+  },
+  "Magic: Fire": {
+   "man": "I swore to light no fire here unless you order it.",
+   "woman": "My fire went out before I yielded. It will burn again, for you."
+  },
+  "Magic: Frost": {
+   "man": "Cold does not trouble me. Put me on your wall in winter.",
+   "woman": "The ice broke under me, and I lost. I do not blame the ice."
+  },
+  "Magic: Lightning": {
+   "man": "My lightning strikes only where I send it. You have my word.",
+   "woman": "They stood up again after my lightning. I could yield to someone like that."
+  },
+  "Magic: Dark": {
+   "man": "I know many curses. I have put none on you, and I never will.",
+   "woman": "You will hear that dark magic makes liars. I keep my word."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, stone, I tried them all. I was beaten fairly.",
+   "woman": "Do you need rain, or fire, or stone? I promised to serve."
+  },
+  "Magic: Blood": {
+   "man": "My magic takes my own blood, never yours. That I swear.",
+   "woman": "I swore this in my own blood. For me, that is no small thing."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks strange, but it works. I will use it for you.",
+   "woman": "My odd magic could have got me out of here. I had promised."
+  },
+  "Spirit: Fae": {
+   "man": "The fairies wanted me to run. I told them I had given my word.",
+   "woman": "The fairies are angry that I lost. I am not. It was fair."
+  },
+  "Spirit: Holy": {
+   "man": "I said my oath again in my prayers. I will not break it.",
+   "woman": "I prayed to win, and I lost. I will still pray, and serve."
+  },
+  "Spirit: Nature": {
+   "man": "I swore by the river at home. It would know if I lied.",
+   "woman": "The forest spirits fought beside me. We lost, and I gave my word."
+  },
+  "Spirit: Faith": {
+   "man": "My gods heard me yield. I will not shame them by running.",
+   "woman": "I swore before my gods, not yours. It binds me just the same."
+  },
+  "Spirit: Draconic": {
+   "man": "By the old dragons, I swore to serve. I will not break that oath.",
+   "woman": "I had the strength of dragons, and I lost. I will not hide that."
+  },
+  "Spirit: Animal companion": {
+   "man": "I promised for my friend as well. No animal of mine will harm you.",
+   "woman": "I sent my animal away before I yielded. Only I owe you service."
+  },
+  "Spirit: Unorthodox": {
+   "man": "You may laugh when I call the spirits. I will still serve you faithfully.",
+   "woman": "No temple would have me, but the spirits come. I will serve you."
   }
  },
  "Repentant": {
@@ -2046,21 +4346,121 @@
    "man": "I hid in the woods for years. I'm done hiding from what I did.",
    "woman": "Scraping hides is filthy work. Give it to me, I've earned it."
   },
-  "Melee": {
-   "man": "I'm good in a fight. I wish I'd never been proud of it.",
-   "woman": "You won't have to fight me. I've won enough, and I'm sorry for it."
+  "Melee: Two-handed heavy": {
+   "man": "I'm good with heavy things. Let me break rocks for you.",
+   "woman": "Need a wall knocked down? I'd like to hit something that isn't a person."
   },
-  "Ranged": {
-   "man": "Please don't hand me a bow. I did enough harm with one.",
-   "woman": "I've got good eyes. Give me the coldest watch, I deserve it."
+  "Melee: Two-handed graceful": {
+   "man": "People said I fought beautifully. There was nothing beautiful about it.",
+   "woman": "I used to practise my sword steps for hours. I'll scrub floors now."
   },
-  "Magic": {
-   "man": "I shouldn't be free, not with my magic. It's better this way.",
-   "woman": "I thought magic put me above people. I belong at the bottom."
+  "Melee: Polearm": {
+   "man": "Put me at the front with a spear. Somebody better can stand behind me.",
+   "woman": "Let me stand guard all night with a spear. I don't sleep well anyway."
   },
-  "Spirit": {
-   "man": "I prayed for a fair punishment. I think you're it.",
-   "woman": "The spirits know what I did. They told me not to run from you."
+  "Melee: Weapon and shield": {
+   "man": "My shield only ever covered me. Let it cover your people now.",
+   "woman": "Let your beginners hit my shield all day. I've earned a few bruises."
+  },
+  "Melee: Dual wield": {
+   "man": "I'm quick with a blade in each hand. I wish I'd been slower.",
+   "woman": "Both my hands did wrong. Give them both something hard to do."
+  },
+  "Melee: Single weapon": {
+   "man": "I was so proud of my sword arm. Use it to cut hay.",
+   "woman": "I won every duel I ever fought. I should have lost one."
+  },
+  "Melee: Unarmed": {
+   "man": "These fists have done enough harm. Let them knead bread or carry stones.",
+   "woman": "I never needed a weapon to hurt anyone. Lock the door, I won't complain."
+  },
+  "Melee: Natural weapons": {
+   "man": "I was born dangerous, but what I did was my own choice.",
+   "woman": "Don't be scared, I won't scratch or bite. I'm finished with that."
+  },
+  "Melee: Beast form": {
+   "man": "There's a beast in me, but I can't blame it. It was me.",
+   "woman": "I can turn into a beast. Hitch me to your plough, it's only fair."
+  },
+  "Melee: Unorthodox": {
+   "man": "Laugh at how I fight, I don't mind. Just give me hard work.",
+   "woman": "Don't waste a good sword on me. I'll guard you with whatever's lying about."
+  },
+  "Ranged: Bow": {
+   "man": "I can teach your people the bow. I shouldn't be the one shooting.",
+   "woman": "I'm a good shot. Let me hunt for your table, and I'll eat scraps."
+  },
+  "Ranged: Crossbow": {
+   "man": "A crossbow takes ages to load. I had time to stop, and I didn't.",
+   "woman": "I'll mend your crossbows if you like. I don't want to enjoy shooting again."
+  },
+  "Ranged: Throwing": {
+   "man": "I throw well, and I hurt people with it. Let me load your carts.",
+   "woman": "If wolves come, send me out first. I throw well, and I owe it."
+  },
+  "Ranged: Firearm": {
+   "man": "I'll clean every gun you own. Just don't set me free.",
+   "woman": "Keep your gunpowder away from me, please. I know what I did with it."
+  },
+  "Ranged: Unorthodox": {
+   "man": "I can hit anything with any old rubbish. I'm not proud of it now.",
+   "woman": "You'd stare if you saw me fight. I'd rather you gave me a broom."
+  },
+  "Magic: Fire": {
+   "man": "I can light your fires every morning. Let the others sleep in.",
+   "woman": "I can't put right what I burned. I can keep your ovens hot."
+  },
+  "Magic: Frost": {
+   "man": "I can keep your food cold all summer. Please, let me be useful.",
+   "woman": "Has anyone here got a fever? I'll make ice for them. It's only fair."
+  },
+  "Magic: Lightning": {
+   "man": "I can call down lightning. Please, don't let me off because it's useful.",
+   "woman": "One flash of lightning, that's all it took. I should pay for it."
+  },
+  "Magic: Dark": {
+   "man": "I put curses on people. If one's come back to me, that's fair.",
+   "woman": "Don't feel sorry for me. I knew those spells were wicked."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, stone, they all answered me. I asked them for the wrong things.",
+   "woman": "I can call up fire or a storm. You'd be wrong to free me."
+  },
+  "Magic: Blood": {
+   "man": "My magic takes my own blood. Use it, I owe more than that.",
+   "woman": "I only bled a little for my magic. Others got hurt. Keep me here."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks odd, but it did real harm. Don't go easy on me.",
+   "woman": "I know some odd magic. You decide what it's for, I chose badly."
+  },
+  "Spirit: Fae": {
+   "man": "The fairies still like me. I've told them they shouldn't.",
+   "woman": "I asked the fairies for something awful once. I'm the one who should pay."
+  },
+  "Spirit: Holy": {
+   "man": "I still pray every night. I don't ask to be let off.",
+   "woman": "The light still comes when I pray. I don't understand why it would."
+  },
+  "Spirit: Nature": {
+   "man": "The river spirits forgave me. I haven't, so put me to work.",
+   "woman": "The forest spirits used to trust me. Let me plant some trees for them."
+  },
+  "Spirit: Faith": {
+   "man": "My people's gods saw what I did. I think they sent me here.",
+   "woman": "I promised my gods I'd make up for it. This must be how."
+  },
+  "Spirit: Draconic": {
+   "man": "I asked the dragons for power, and I got it. I shouldn't have asked.",
+   "woman": "The dragons made me strong, not good. Give me the work nobody wants."
+  },
+  "Spirit: Animal companion": {
+   "man": "Be good to my animal, please. Only I did wrong.",
+   "woman": "My friend stayed with me after what I did. I never deserved that."
+  },
+  "Spirit: Unorthodox": {
+   "man": "Spirits come when I call, don't ask me why. I'm not a good man.",
+   "woman": "Ask the spirits about me, they'll come. They won't tell you anything nice."
   }
  },
  "Broken will": {
@@ -2132,21 +4532,121 @@
    "man": "W-which woods...?",
    "woman": "R-rabbits... can snare..."
   },
-  "Melee": {
-   "man": "N-no more fighting...",
-   "woman": "L-lost... that fight..."
+  "Melee: Two-handed heavy": {
+   "man": "B-big swings... slow...",
+   "woman": "B-big axe... I managed..."
   },
-  "Ranged": {
-   "man": "E-eyes... still good...",
-   "woman": "T-too close..."
+  "Melee: Two-handed graceful": {
+   "man": "F-fight... like dancing...",
+   "woman": "L-long blade... slow turns..."
   },
-  "Magic": {
-   "man": "M-magic... all gone...",
-   "woman": "O-one spell... left..."
+  "Melee: Polearm": {
+   "man": "S-stay back... please...",
+   "woman": "S-spear... feels safer..."
   },
-  "Spirit": {
-   "man": "P-prayed... for light...",
-   "woman": "S-spirits... gone quiet..."
+  "Melee: Weapon and shield": {
+   "man": "C-could... shield you...?",
+   "woman": "S-shield first... always..."
+  },
+  "Melee: Dual wield": {
+   "man": "B-both hands... quick...",
+   "woman": "T-two knives... not one..."
+  },
+  "Melee: Single weapon": {
+   "man": "I-I fenced... before...",
+   "woman": "J-just... one sword..."
+  },
+  "Melee: Unarmed": {
+   "man": "F-fists... only fists...",
+   "woman": "H-hands... hit hard..."
+  },
+  "Melee: Natural weapons": {
+   "man": "N-never needed... swords...",
+   "woman": "W-won't bite... promise..."
+  },
+  "Melee: Beast form": {
+   "man": "B-beast... sleeping now...",
+   "woman": "S-sometimes... I growl..."
+  },
+  "Melee: Unorthodox": {
+   "man": "F-fought... with junk...",
+   "woman": "M-must I... fight again...?"
+  },
+  "Ranged: Bow": {
+   "man": "S-still aim... straight...",
+   "woman": "A-arrows... any left...?"
+  },
+  "Ranged: Crossbow": {
+   "man": "N-need... a crossbowman...?",
+   "woman": "C-crossbow... one shot..."
+  },
+  "Ranged: Throwing": {
+   "man": "I-I throw... don't miss...",
+   "woman": "T-throwing knives... calms me..."
+  },
+  "Ranged: Firearm": {
+   "man": "M-my gun... too loud...",
+   "woman": "G-gunpowder... smells safe..."
+  },
+  "Ranged: Unorthodox": {
+   "man": "N-never had... proper bow...",
+   "woman": "P-please... don't stare..."
+  },
+  "Magic: Fire": {
+   "man": "F-fire... still listens...",
+   "woman": "C-can light... candles..."
+  },
+  "Magic: Frost": {
+   "man": "I-ice... comes quietly...",
+   "woman": "M-make snow... sometimes..."
+  },
+  "Magic: Lightning": {
+   "man": "S-storm... in me...",
+   "woman": "L-lightning... when scared..."
+  },
+  "Magic: Dark": {
+   "man": "S-shadows... know me...",
+   "woman": "C-curses... not you..."
+  },
+  "Magic: Elemental": {
+   "man": "S-stone answers... sometimes...",
+   "woman": "I-ice... fire... both answer..."
+  },
+  "Magic: Blood": {
+   "man": "B-blood magic... scares you...?",
+   "woman": "S-spells... cost blood..."
+  },
+  "Magic: Unorthodox": {
+   "man": "O-odd magic... mine...",
+   "woman": "M-magic... not from books..."
+  },
+  "Spirit: Fae": {
+   "man": "F-fairies... want presents...",
+   "woman": "H-honey... for fairies...?"
+  },
+  "Spirit: Holy": {
+   "man": "P-prayed... light came...",
+   "woman": "M-may I... pray...?"
+  },
+  "Spirit: Nature": {
+   "man": "R-river... helps me...",
+   "woman": "T-trees... talk softly..."
+  },
+  "Spirit: Faith": {
+   "man": "O-old gods... my people's...",
+   "woman": "M-my gods... angry...?"
+  },
+  "Spirit: Draconic": {
+   "man": "D-dragons... heard me...",
+   "woman": "D-dragon fire... borrowed..."
+  },
+  "Spirit: Animal companion": {
+   "man": "W-where's... my friend...?",
+   "woman": "F-feed... my friend...?"
+  },
+  "Spirit: Unorthodox": {
+   "man": "C-call spirits... d-don't laugh...",
+   "woman": "N-no shrine... spirits come..."
   }
  },
  "Content in slavery": {
@@ -2218,21 +4718,121 @@
    "man": "I've slept in enough wet woods. Have you got a dry corner?",
    "woman": "I know which berries are safe, master. Shall we have some with supper?"
   },
-  "Melee": {
-   "man": "You want somebody to fight? All right. Is there breakfast first?",
-   "woman": "I'll fight anybody who tries to take me away from here, master."
+  "Melee: Two-handed heavy": {
+   "man": "I can hold your gate with a big axe, master. Then supper?",
+   "woman": "I'm good with a great big hammer. It gives me such an appetite."
   },
-  "Ranged": {
-   "man": "Put me up on your wall, master. Nobody will get near our supper.",
-   "woman": "I can see smoke from your chimney. Is somebody baking?"
+  "Melee: Two-handed graceful": {
+   "man": "I practise with a long staff before bed. I sleep better for it.",
+   "woman": "I swing a long blade nice and slow. It's very restful, really."
   },
-  "Magic": {
-   "man": "Don't be scared of the magic, master. Mostly I just want a warm bed.",
-   "woman": "I know fighting magic, master. Nobody will wake you up at night."
+  "Melee: Polearm": {
+   "man": "Give me a spear and a doorway. Nobody will spoil your supper.",
+   "woman": "I've stood guard with a pike in the snow. Is your gate sheltered?"
   },
-  "Spirit": {
-   "man": "I prayed for a warm place to sleep. Is it this one?",
-   "woman": "My spirits have gone all quiet. They must like it here, master."
+  "Melee: Weapon and shield": {
+   "man": "I'll stand in front with a shield, master. You stay nice and dry.",
+   "woman": "There's always room for two behind a shield, master. It's quite cosy."
+  },
+  "Melee: Dual wield": {
+   "man": "Have you a peg by the door for two swords? I use both.",
+   "woman": "I fight with two blades, master. I can chop onions just as quick."
+  },
+  "Melee: Single weapon": {
+   "man": "I'm handy with a sword, master. I've just never had a home to guard.",
+   "woman": "I can fight with one hand and keep hold of my supper, master."
+  },
+  "Melee: Unarmed": {
+   "man": "I can throw a big man out of the door. Gently, if you like.",
+   "woman": "I used to fight for my bread, with bare hands. Is yours fresh?"
+  },
+  "Melee: Natural weapons": {
+   "man": "I do bite, master, but never anybody who feeds me.",
+   "woman": "I'd fight tooth and claw for a warm kitchen, master. I really would."
+  },
+  "Melee: Beast form": {
+   "man": "I turn into a beast, master. Could I still sleep indoors?",
+   "woman": "I only turn into a beast if there's trouble. It seems nice here."
+  },
+  "Melee: Unorthodox": {
+   "man": "I never had a proper sword, master. I manage with odds and ends.",
+   "woman": "Don't waste a sword on me, master. I'd sooner have a second blanket."
+  },
+  "Ranged: Bow": {
+   "man": "I can shoot us a couple of rabbits, master. Do you like stew?",
+   "woman": "I shot my own supper for years. It's lonely, eating by yourself."
+  },
+  "Ranged: Crossbow": {
+   "man": "Put me up on the wall with a crossbow and a blanket.",
+   "woman": "A crossbow's slow to load, but I'm never in a hurry."
+  },
+  "Ranged: Throwing": {
+   "man": "I'm good at throwing things, master. Never indoors, though.",
+   "woman": "I've a good throwing arm. Do you play games here in the evenings?"
+  },
+  "Ranged: Firearm": {
+   "man": "I'm good with a gun, master. I'd never fire it while people sleep.",
+   "woman": "I'm a good shot with a gun. Is there somewhere dry for the powder?"
+  },
+  "Ranged: Unorthodox": {
+   "man": "I can hit an apple right off the branch. Shall I get us some?",
+   "woman": "Bows are hard on cold fingers, master. I made something odd that shoots better."
+  },
+  "Magic: Fire": {
+   "man": "Nobody need get up in the cold, master. I'll light every fire.",
+   "woman": "Are your feet cold? I can warm a whole room by myself."
+  },
+  "Magic: Frost": {
+   "man": "I do ice magic, so I know what a warm blanket's worth.",
+   "woman": "I can keep your butter cold all summer, master. Ice is easy."
+  },
+  "Magic: Lightning": {
+   "man": "Don't fret about thunder, master. I can send the lightning somewhere else.",
+   "woman": "I can bring the lightning down, master. Just let me get indoors first."
+  },
+  "Magic: Dark": {
+   "man": "I do know some curses, master, but I'd much sooner have a nap.",
+   "woman": "The dark does as I tell it, master. You'll sleep soundly with me about."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, rain, wind, I can call them all. I'd rather be indoors.",
+   "woman": "Wind, stone, fire, one of them always answers. I do hope it's fire."
+  },
+  "Magic: Blood": {
+   "man": "My magic takes a drop of blood. A good dinner puts me right.",
+   "woman": "I do blood magic, master. Only my own, and I always wipe the floor."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks a bit silly, master. It kept me fed, mostly.",
+   "woman": "It's an odd sort of magic, mine. Can I show you after we've eaten?"
+  },
+  "Spirit: Fae": {
+   "man": "Could you spare a saucer of milk? The fairies like supper too.",
+   "woman": "The fairies found me in a ditch. They'll be so pleased I'm indoors."
+  },
+  "Spirit: Holy": {
+   "man": "I prayed for somewhere warm, master. Is this it?",
+   "woman": "I'll pray for you at bedtime, master. What should I ask for?"
+  },
+  "Spirit: Nature": {
+   "man": "The river spirits are good company, but they're awfully damp.",
+   "woman": "The trees say it'll be a hard winter. Aren't we lucky to be here?"
+  },
+  "Spirit: Faith": {
+   "man": "My gods are very old, master. Could they have a spot by the fire?",
+   "woman": "My gran's old gods still look after me. They've found me a house!"
+  },
+  "Spirit: Draconic": {
+   "man": "I call on the old dragons. They like a long sleep, same as me.",
+   "woman": "There's old dragon fire in me, master. It's lovely on cold nights."
+  },
+  "Spirit: Animal companion": {
+   "man": "I've a beast that fights beside me, master. It snores, I'm afraid.",
+   "woman": "My animal fights like anything, master. Feed it once and it's soft as butter."
+  },
+  "Spirit: Unorthodox": {
+   "man": "I've a daft way of calling spirits. They tell lovely stories by the fire.",
+   "woman": "I call spirits while I'm washing up, master. Shall I do your dishes?"
   }
  },
  "Longing": {
@@ -2304,21 +4904,121 @@
    "man": "Which way is north? I can find my way home from that.",
    "woman": "The geese fly over our house about now. Did you hear any?"
   },
-  "Melee": {
-   "man": "I fought hard, you know. I just wanted to get home.",
-   "woman": "I won every fight at our summer fair. I miss that field."
+  "Melee: Two-handed heavy": {
+   "man": "The big oak came down on our road. Who'll chop it now?",
+   "woman": "I knocked in every fence post in our valley. One swing each. Sorry."
   },
-  "Ranged": {
-   "man": "Are there hills here? I learned to shoot on ours.",
-   "woman": "I never miss, you know. My father taught me, out behind our house."
+  "Melee: Two-handed graceful": {
+   "man": "I swung my longsword in our orchard every dawn. Never touched a blossom.",
+   "woman": "My mother taught me the glaive like a dance. I still hear her counting."
   },
-  "Magic": {
-   "man": "I used to light the whole house with magic. It was so warm.",
-   "woman": "My magic feels different here. It was always stronger by our river."
+  "Melee: Polearm": {
+   "man": "I kept the boars out of our barley with a spear. They'll be back.",
+   "woman": "Our pikes all stood in one row. There'll be a gap where I was."
   },
-  "Spirit": {
-   "man": "The spirits at home knew my voice. I don't know the ones here.",
-   "woman": "May I say a prayer? It's the one we say at home."
+  "Melee: Weapon and shield": {
+   "man": "I stood at our village gate with my shield. Nobody's standing there now.",
+   "woman": "My little cousin always hid behind my shield. Where will she hide now?"
+  },
+  "Melee: Dual wield": {
+   "man": "My uncle taught me to fight with both hands. He'd be asleep by now.",
+   "woman": "My sister named both my swords. Silly names. I'd like to hear them again."
+  },
+  "Melee: Single weapon": {
+   "man": "I taught the little ones sword fighting on the green. They'll be waiting.",
+   "woman": "My father taught me to fence in the kitchen. We broke so many plates."
+  },
+  "Melee: Unarmed": {
+   "man": "I won the wrestling at our fair every summer. Is it summer still?",
+   "woman": "I had four brothers, so I learned to punch. I miss them so much."
+  },
+  "Melee: Natural weapons": {
+   "man": "I chased the foxes off our hens myself. No weapon, just me. Sorry, what?",
+   "woman": "I caught our supper with no bow and no knife. They'll be hungry."
+  },
+  "Melee: Beast form": {
+   "man": "Mum left the door open on nights I ran on four legs.",
+   "woman": "When I turn into the beast, I always run home. Always."
+  },
+  "Melee: Unorthodox": {
+   "man": "At home nobody laughed at what I fight with. They'd seen it work.",
+   "woman": "What I fight with isn't really a weapon. It's just from our house."
+  },
+  "Ranged: Bow": {
+   "man": "I could hit an apple across our river. With a bow, I mean. Sorry.",
+   "woman": "I know every deer path at home. Here I wouldn't know where to aim."
+  },
+  "Ranged: Crossbow": {
+   "man": "I'd sit on our roof with my crossbow and watch the road. Lovely evenings.",
+   "woman": "It takes me a while to load a crossbow. I hum our old songs."
+  },
+  "Ranged: Throwing": {
+   "man": "Our barn door is full of holes. I practised my throwing on it.",
+   "woman": "I can throw anything and hit. I learned on pine cones at home."
+  },
+  "Ranged: Firearm": {
+   "man": "One shot from me and every rook left our field. Then, so quiet.",
+   "woman": "My gun scared all the hens at home. I'd love to hear them now."
+  },
+  "Ranged: Unorthodox": {
+   "man": "You'd laugh at what I shoot with. My grandad made it for me.",
+   "woman": "I could ring our village bell from the hill. One shot. Everyone waved."
+  },
+  "Magic: Fire": {
+   "man": "My mum never bought matches. She just called me. Sorry, what was it?",
+   "woman": "I kept our plum trees warm on frosty nights. Just with my hands."
+  },
+  "Magic: Frost": {
+   "man": "I used to freeze the pond so we could all skate. Sorry. Yes?",
+   "woman": "It snowed at home when I was happy. It won't snow here, I think."
+  },
+  "Magic: Lightning": {
+   "man": "There were good storms over our hill. I called most of them myself.",
+   "woman": "You could see our whole valley when I called the lightning. Every roof."
+  },
+  "Magic: Dark": {
+   "man": "The shadows at home knew me. I don't know any of these.",
+   "woman": "I only cursed one person at home. I'd even like to see him now."
+  },
+  "Magic: Elemental": {
+   "man": "The wind at home came when I called. Would yours, do you think?",
+   "woman": "When I call, I get fire or snow. At home they kept buckets ready."
+  },
+  "Magic: Blood": {
+   "man": "My magic needs a little of my blood. Grandad's did too. I miss him.",
+   "woman": "My aunt always had a bandage ready after my spells. She'd fuss so."
+  },
+  "Magic: Unorthodox": {
+   "man": "I was showing my nephew my odd sort of magic. We hadn't finished.",
+   "woman": "I did my odd bit of magic every market day. Is it market day?"
+  },
+  "Spirit: Fae": {
+   "man": "I put honey out for the fairies every night. They'll be so cross.",
+   "woman": "The fairies at home like blue buttons. What do yours like?"
+  },
+  "Spirit: Holy": {
+   "man": "I said the morning prayer in our chapel. Is it morning yet?",
+   "woman": "I lit our chapel by praying. It must be so dark there now."
+  },
+  "Spirit: Nature": {
+   "man": "The old willow by our house talks to me. I never said goodbye.",
+   "woman": "Our river has a spirit, you know. She'll wonder why I've gone quiet."
+  },
+  "Spirit: Faith": {
+   "man": "Our gods live up on the hill at home. Can they hear me here?",
+   "woman": "Grandmother taught me the old gods' names. I say them when I'm homesick."
+  },
+  "Spirit: Draconic": {
+   "man": "There's an old dragon asleep under our mountain. I used to talk to him.",
+   "woman": "My people sang to the dragons at sunset. Is that sunset, over there?"
+  },
+  "Spirit: Animal companion": {
+   "man": "My animal fights beside me. At home he even had his own chair.",
+   "woman": "My animal and I were never apart at home. Have you seen my friend?"
+  },
+  "Spirit: Unorthodox": {
+   "man": "I call up spirits with something from our kitchen. Mum always wanted it back.",
+   "woman": "The spirits came when my nan stirred her tea. They come for me too."
   }
  },
  "Brainwashed": {
@@ -2390,21 +5090,121 @@
    "man": "It will...rain. I can make fire.",
    "woman": "Tracks. I fol...low tracks. Shall I follow?"
   },
-  "Melee": {
-   "man": "Do I...fight you? No? I am happy.",
-   "woman": "I can fi...ght. I do not get angry. I just fight."
+  "Melee: Two-handed heavy": {
+   "man": "Give me the hea...vy one. The heavy one. I lift it.",
+   "woman": "Is there a big...axe? The biggest. I will swing it."
   },
-  "Ranged": {
-   "man": "I see...far. Tell me where to look.",
-   "woman": "My hand is...steady. See. It is steady."
+  "Melee: Two-handed graceful": {
+   "man": "I hold the sword in both...hands. Then I turn. Like dancing.",
+   "woman": "I was an...gry. Just now. It is gone. Hello."
   },
-  "Magic": {
-   "man": "My hands get...warm. It is magic. I am happy.",
-   "woman": "Stand...back. Magic comes. Stand back, please."
+  "Melee: Polearm": {
+   "man": "I can guard your...door. Give me a pike. I will guard it.",
+   "woman": "Long spear. Long...spear. Nobody comes close."
   },
-  "Spirit": {
-   "man": "I still...pray. Someone answers. I am happy.",
-   "woman": "The spi...rits talk. I say yes. I say yes."
+  "Melee: Weapon and shield": {
+   "man": "Stand be...hind me. Behind me. That is your place.",
+   "woman": "I need a...shield. And a sword. Then I am ready."
+  },
+  "Melee: Dual wield": {
+   "man": "Left hand. Right hand. Both can...fight.",
+   "woman": "I learned with two...swords. Do you have two?"
+  },
+  "Melee: Single weapon": {
+   "man": "One sword is...enough. One is enough.",
+   "woman": "I fight with one hand. The other can hold...your lamp."
+  },
+  "Melee: Unarmed": {
+   "man": "My hands are emp...ty. That is fine. I hit with them.",
+   "woman": "No sword, thank...you. I kick. I kick well."
+  },
+  "Melee: Natural weapons": {
+   "man": "I bite. Only when you...say. Only when you say.",
+   "woman": "I have not scratched any...one today. Is that good?"
+  },
+  "Melee: Beast form": {
+   "man": "Some...times I am big. I growl. Then I am me.",
+   "woman": "If I turn in...to a beast, say sit. I will sit."
+  },
+  "Melee: Unorthodox": {
+   "man": "I do not fight with a...sword. People stare at what I use.",
+   "woman": "I will fight for you. Any...thing heavy will do. Anything."
+  },
+  "Ranged: Bow": {
+   "man": "That bird is...far. I can hit far things. Shall I?",
+   "woman": "Show me the tar...get. I breathe out. I hit it."
+  },
+  "Ranged: Crossbow": {
+   "man": "Load. Wait. Shoot. I am good at...waiting.",
+   "woman": "One shot. Then I am...slow. Please wait for me."
+  },
+  "Ranged: Throwing": {
+   "man": "I throw. It hits. I go and...fetch it.",
+   "woman": "I can throw a knife, or an...axe. I throw well."
+  },
+  "Ranged: Firearm": {
+   "man": "I can shoot a...gun. The bang does not scare me.",
+   "woman": "Keep the pow...der dry. Keep it dry. Then, bang."
+  },
+  "Ranged: Unorthodox": {
+   "man": "I do not need a...bow. I shoot with odd things. I hit.",
+   "woman": "Pick some...thing far away. I will knock it over."
+  },
+  "Magic: Fire": {
+   "man": "Are you...cold? I can burn something. Something small.",
+   "woman": "I can make fi...re. In my hand. Do you want to see?"
+  },
+  "Magic: Frost": {
+   "man": "I can freeze wa...ter. I touch it. It goes hard.",
+   "woman": "Sum...mer is hard. I make snow. Then it is nice."
+  },
+  "Magic: Lightning": {
+   "man": "Thun...der comes when I ask. Please stand back.",
+   "woman": "Your hair will stand...up. That is me. Sorry. That is me."
+  },
+  "Magic: Dark": {
+   "man": "I can make it dark...here. Shadows come. Do you want shadows?",
+   "woman": "I know a...curse. It is a small one. Who is it for?"
+  },
+  "Magic: Elemental": {
+   "man": "Fire, or...ice? Or stone? You choose. You choose.",
+   "woman": "I call. Some...thing comes. Today, maybe wind."
+  },
+  "Magic: Blood": {
+   "man": "A small cut. Then ma...gic. It is only a small cut.",
+   "woman": "My blood does ma...gic. I have plenty. Plenty."
+  },
+  "Magic: Unorthodox": {
+   "man": "My ma...gic looks strange. It works. It works.",
+   "woman": "You can laugh at my ma...gic. People laugh. I do not mind."
+  },
+  "Spirit: Fae": {
+   "man": "Fair...ies help me. I must bring them a present.",
+   "woman": "Some...one tiny is cross with you. Give her a ribbon."
+  },
+  "Spirit: Holy": {
+   "man": "I pray. It gets...bright. I do not know who answers.",
+   "woman": "May I...pray? I will pray for you. Is that right?"
+  },
+  "Spirit: Nature": {
+   "man": "The ri...ver talks to me. I say yes. Yes, river.",
+   "woman": "That tree says...hello. I say hello. Now you."
+  },
+  "Spirit: Faith": {
+   "man": "The old gods still...know me. They say a name. Whose?",
+   "woman": "Where can I put bread for the old...gods? They help me."
+  },
+  "Spirit: Draconic": {
+   "man": "I call an old dra...gon. I call, and it answers.",
+   "woman": "When I call the dra...gons, I get strong. Very strong."
+  },
+  "Spirit: Animal companion": {
+   "man": "My friend does the bi...ting. I say when. Good friend.",
+   "woman": "Is there room for...two? I have a friend. It has teeth."
+  },
+  "Spirit: Unorthodox": {
+   "man": "Ghosts come to...me. I call them with odd things. They come.",
+   "woman": "May I have a tea...cup? Spirits sit in it. Then they help you."
   }
  },
  "Blind loyalty": {
@@ -2476,21 +5276,121 @@
    "man": "Sleep well tonight, master. I'll keep the fire going, even if it rains!",
    "woman": "I've slept in ditches, master. Anywhere near you will be a palace!"
   },
-  "Melee": {
-   "man": "Stand behind me, master! Nobody gets near you now.",
-   "woman": "Finally, somebody worth fighting for! Who's first, master?"
+  "Melee: Two-handed heavy": {
+   "man": "Is something in your way, master? One big swing and it's gone!",
+   "woman": "I picked the heaviest weapon in the whole shop, master. Was that right?"
   },
-  "Ranged": {
-   "man": "Pick any apple on any tree, master. I'll hit it from here!",
-   "woman": "I never miss, master. But if you say I missed, I missed!"
+  "Melee: Two-handed graceful": {
+   "man": "My teacher said never stop moving. If you say stop, master, I'll stop!",
+   "woman": "People say I fight like I'm dancing. Is that allowed, master?"
   },
-  "Magic": {
-   "man": "I was furious, and then I saw you! My magic's all yours, master!",
-   "woman": "You're the master? Then tell me what to burn, and what not to!"
+  "Melee: Polearm": {
+   "man": "Nobody gets within ten feet of you, master! Unless you want them to!",
+   "woman": "With a long spear I can guard you and never crowd you, master!"
   },
-  "Spirit": {
-   "man": "I prayed for somebody to follow, and here you are! Master!",
-   "woman": "The spirits went quiet when you looked at me. They respect you too, master!"
+  "Melee: Weapon and shield": {
+   "man": "Get behind my shield, master! No, wait, you choose where we stand!",
+   "woman": "If anybody throws anything at you, master, my shield gets there first!"
+  },
+  "Melee: Dual wield": {
+   "man": "Which hand should I hit them with first, master? I'm good with both!",
+   "woman": "Two blades, master! One for your enemies, and one for anybody who grumbles!"
+  },
+  "Melee: Single weapon": {
+   "man": "One blade has always been plenty, master. But if you say two, it's two!",
+   "woman": "I fight with one hand, master, so the other can carry your things!"
+  },
+  "Melee: Unarmed": {
+   "man": "I only need my fists, master. Who's been rude to you?",
+   "woman": "I knocked out a man twice my size, master! Would you have liked that?"
+  },
+  "Melee: Natural weapons": {
+   "man": "I do bite, master, but not you! Never, ever you!",
+   "woman": "I don't need a weapon, master, I was born with mine! They're yours now!"
+  },
+  "Melee: Beast form": {
+   "man": "When I'm a beast I don't listen to anybody. I'd listen to you, master!",
+   "woman": "What's your favourite animal, master? Please say it's the one I turn into!"
+  },
+  "Melee: Unorthodox": {
+   "man": "People laugh at what I fight with. If you laugh, master, then it's funny!",
+   "woman": "I'd never fight with a boring old sword, master! Unless you like swords?"
+  },
+  "Ranged: Bow": {
+   "man": "I never miss with a bow, master! Unless you'd like me to miss?",
+   "woman": "Give me a bow and a high window, master. Nobody will sneak up!"
+  },
+  "Ranged: Crossbow": {
+   "man": "My crossbow's slow to load, master, but they'll wait if you tell them!",
+   "woman": "I'll keep a crossbow loaded day and night, master, in case you need it!"
+  },
+  "Ranged: Throwing": {
+   "man": "Stand anywhere you like when I throw knives, master. I'd sooner hit myself!",
+   "woman": "I throw things when I'm angry, master. I'd never throw anything at you!"
+  },
+  "Ranged: Firearm": {
+   "man": "My gun is terribly loud, master. I'll ask you before every single bang!",
+   "woman": "My gun makes everybody jump, master. I bet you wouldn't even blink!"
+  },
+  "Ranged: Unorthodox": {
+   "man": "Everybody says I should use a proper bow, master. What do you say?",
+   "woman": "Nobody believes what I shoot with, master. If you believe it, that's enough!"
+  },
+  "Magic: Fire": {
+   "man": "Say burn it, master, and it's ashes! I won't even ask what it was.",
+   "woman": "I burnt down a barn once, master. Was it a bad barn?"
+  },
+  "Magic: Frost": {
+   "man": "Do you like snow, master? I can make some, just for you!",
+   "woman": "Is it too warm in here, master? I'll freeze something, just say what!"
+  },
+  "Magic: Lightning": {
+   "man": "Does thunder bother you, master? I'll only do the quiet lightning!",
+   "woman": "Stand well back when I throw lightning, master! Oh, was that an order? Sorry!"
+  },
+  "Magic: Dark": {
+   "man": "Who doesn't like you, master? I'll have them cursed by supper!",
+   "woman": "If a shadow ever bothers you, master, tell me! They do as I say."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, wind or stone, I can never decide. You choose, master!",
+   "woman": "Sometimes I call fire and get hail, master. You'd never be disobeyed like that!"
+  },
+  "Magic: Blood": {
+   "man": "My magic takes a drop of blood, master. For you I'll use two!",
+   "woman": "I've been saving my biggest blood spell, master. It must have been for you!"
+  },
+  "Magic: Unorthodox": {
+   "man": "I do a very odd sort of magic, master. I hope you like odd!",
+   "woman": "I made up my own spells, master. Can I name them all after you?"
+  },
+  "Spirit: Fae": {
+   "man": "Did that fairy just pinch you, master? I'll make her say sorry!",
+   "woman": "The fairies are sulking, master, but I'm not! I think you're wonderful!"
+  },
+  "Spirit: Holy": {
+   "man": "I prayed for somebody to follow, and here you are, master!",
+   "woman": "I can call down holy light, master! You should always be standing in it!"
+  },
+  "Spirit: Nature": {
+   "man": "The river back home never listened to anyone. It would listen to you, master!",
+   "woman": "The trees told me to run away, master. I've stopped listening to them!"
+  },
+  "Spirit: Faith": {
+   "man": "My people have nine old gods, master. They'd make room for you!",
+   "woman": "My old gods have a hundred rules, master. Which ones should I keep?"
+  },
+  "Spirit: Draconic": {
+   "man": "I've called on dragons, master, and none of them stood like you do!",
+   "woman": "The old dragons never took orders, master. I'll have a word with them!"
+  },
+  "Spirit: Animal companion": {
+   "man": "I fight beside an animal, master. We'll both come when you whistle!",
+   "woman": "If my animal ever growls at you, master, I'll die of shame!"
+  },
+  "Spirit: Unorthodox": {
+   "man": "Guess what I call the spirits with, master! Whatever you say, you're right!",
+   "woman": "Want to meet a ghost, master? I don't need an altar, just say who!"
   }
  },
  "Violent": {
@@ -2562,21 +5462,121 @@
    "man": "Leave me in the woods. I'll eat. You'd starve.",
    "woman": "I slept out in the snow for years. You don't scare me."
   },
-  "Melee": {
-   "man": "Come closer. One step. I only need one.",
-   "woman": "Pick your biggest. I'll put them on the floor. Then we'll talk."
+  "Melee: Two-handed heavy": {
+   "man": "Give me the biggest axe you've got. Then stand well back.",
+   "woman": "I swing a great big hammer. I don't always look first."
   },
-  "Ranged": {
-   "man": "Go on, back away. I can still hit you from over there.",
-   "woman": "I don't miss. Remember that before you open your mouth."
+  "Melee: Two-handed graceful": {
+   "man": "I need room to swing a long blade. You're standing in it.",
+   "woman": "Pick your best fighter. I'll take a longsword and knock them down."
   },
-  "Magic": {
-   "man": "I know magic. The kind that hurts. Stay where you are.",
-   "woman": "My hands are getting hot. You should move. Now."
+  "Melee: Polearm": {
+   "man": "That's close enough. If I had a spear, you'd be over there.",
+   "woman": "Put me in front with a pike. Nobody gets past, not even you."
   },
-  "Spirit": {
-   "man": "Quiet! The spirits are talking, and they don't like you either.",
-   "woman": "I talk to the old powers. Not to you. Back off."
+  "Melee: Weapon and shield": {
+   "man": "Shove me and I'll shove harder. Shield first, then the axe.",
+   "woman": "I don't hide behind a shield. I hit people with it."
+  },
+  "Melee: Dual wield": {
+   "man": "One sword's no good to me. I want one for each hand.",
+   "woman": "You'll block one axe. Then the other one gets you."
+  },
+  "Melee: Single weapon": {
+   "man": "Shields are for people who wait. Just give me a sword.",
+   "woman": "I'll take one sword. The other hand's for grabbing you."
+  },
+  "Melee: Unarmed": {
+   "man": "Come closer. I've put bigger people than you on their backs.",
+   "woman": "Which one of them put me under there? I owe them a punch."
+  },
+  "Melee: Natural weapons": {
+   "man": "Hide every blade in the place. I can still tear you up.",
+   "woman": "I bite, I scratch, and I don't let go. Keep your hands back."
+  },
+  "Melee: Beast form": {
+   "man": "I'm about to turn into something bigger. Get back!",
+   "woman": "There's a beast in me and you've just woken it. Talk quietly."
+  },
+  "Melee: Unorthodox": {
+   "man": "You'd stare at what I fight with. Then you'd be on the floor.",
+   "woman": "Swords are boring. I'll pick up any old thing and flatten you with it."
+  },
+  "Ranged: Bow": {
+   "man": "Give me a bow and start running. I'll count to ten.",
+   "woman": "I can hit you from right across a field. I'd like you over there."
+  },
+  "Ranged: Crossbow": {
+   "man": "Give me a crossbow and one bolt. One's plenty.",
+   "woman": "My crossbow can shoot through a door. So don't bother hiding."
+  },
+  "Ranged: Throwing": {
+   "man": "Duck all you like. When I throw something, it hits.",
+   "woman": "I throw first and talk after. You're lucky my hands are empty."
+  },
+  "Ranged: Firearm": {
+   "man": "I like loud bangs and I don't like people. Get me a gun.",
+   "woman": "Speak up! I shoot guns, I can't hear you mumbling."
+  },
+  "Ranged: Unorthodox": {
+   "man": "I don't use a bow. I use something stupid, and it hits.",
+   "woman": "Somebody called my weapon a toy. I hit him from across the road."
+  },
+  "Magic: Fire": {
+   "man": "When I get angry, things catch fire. I'm angry now.",
+   "woman": "It was cold under there. Now I want to burn something."
+  },
+  "Magic: Frost": {
+   "man": "One more step and I'll freeze your feet to the floor.",
+   "woman": "I make ice. Go and shiver somewhere else."
+  },
+  "Magic: Lightning": {
+   "man": "Everybody out of the way! I'm going to let some lightning go.",
+   "woman": "Next one who grabs me gets lightning. I don't care who."
+  },
+  "Magic: Dark": {
+   "man": "I know a really nasty curse. Keep looking at me and it's yours.",
+   "woman": "Your shadow does what I tell it. So behave."
+  },
+  "Magic: Elemental": {
+   "man": "Fire, ice, rocks, I don't care. I'll throw whatever comes first.",
+   "woman": "The wind listens to me, and so do the stones. You'd better, too."
+  },
+  "Magic: Blood": {
+   "man": "My magic costs me blood. So don't make me waste any on you.",
+   "woman": "A little cut doesn't scare me. It's how I do my magic."
+  },
+  "Magic: Unorthodox": {
+   "man": "My magic looks daft. Say so and you'll get it in the face.",
+   "woman": "Don't ask how my magic works. It's odd and it hurts."
+  },
+  "Spirit: Fae": {
+   "man": "Fairies like me. They bite too.",
+   "woman": "Fairies do what I ask. I'm about to ask for something nasty."
+  },
+  "Spirit: Holy": {
+   "man": "I'm praying. Shut up till I'm done.",
+   "woman": "The holy light comes when I pray. It doesn't make me nice."
+  },
+  "Spirit: Nature": {
+   "man": "Let me go, or I'll call the river spirits in here.",
+   "woman": "The tree spirits know me. Chop one down and we'll all come for you."
+  },
+  "Spirit: Faith": {
+   "man": "My gods are old and they love a fight. So do I.",
+   "woman": "Swear at me all you like. Swear at my gods and I'll hit you."
+  },
+  "Spirit: Draconic": {
+   "man": "I can call on the old dragons. You don't want me to start shouting.",
+   "woman": "I've got a dragon's power and a dragon's temper. Don't poke me."
+  },
+  "Spirit: Animal companion": {
+   "man": "Where's my friend? If anyone's hurt that animal, I'll hurt them.",
+   "woman": "My animal eats first, then me. After that we'll fight anyone."
+  },
+  "Spirit: Unorthodox": {
+   "man": "Spirits come when I call. How I do it is none of your business.",
+   "woman": "Give me any old teacup and I'll fill this place with angry spirits."
   }
  }
 }

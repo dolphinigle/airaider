@@ -1,0 +1,69 @@
+{
+ "ids": [
+  "e6400-1",
+  "e6400-2",
+  "e6401-1",
+  "e6401-2",
+  "e6402-1",
+  "e6402-2",
+  "e6403-1",
+  "e6403-2",
+  "e6404-1",
+  "e6404-2",
+  "e6405-1",
+  "e6405-2",
+  "e6406-1",
+  "e6406-2",
+  "e6407-1",
+  "e6407-2",
+  "e6408-1",
+  "e6408-2",
+  "e6409-1",
+  "e6409-2",
+  "e6410-1",
+  "e6410-2",
+  "e6411-1",
+  "e6411-2",
+  "e6412-1",
+  "e6412-2",
+  "e6413-1",
+  "e6413-2",
+  "e6414-1",
+  "e6414-2",
+  "e6415-1",
+  "e6415-2",
+  "e6416-1",
+  "e6416-2",
+  "e6417-1",
+  "e6417-2",
+  "e6418-1",
+  "e6418-2",
+  "e6419-1",
+  "e6419-2",
+  "e6420-1",
+  "e6420-2",
+  "e6421-1",
+  "e6421-2",
+  "e6422-1",
+  "e6422-2"
+ ],
+ "faults": [
+  {
+   "id": "e6404-2",
+   "fault": "The river spirit, one of the three who talk in the story, appears nowhere in the plan, so the picture would show only two people on a ferry.",
+   "set": {
+    "view": "from the bow, looking back, the glowing river spirit rising from the water beside the two"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e6406-1",
+   "fault": "The story hangs the paintings in our hall, but the place is a stair landing beside the hall.",
+   "set": {
+    "place": "the fort's great hall, a long wall hung with dragonkin portraits",
+    "view": "medium, along the portrait wall, both faces"
+   },
+   "serious": 3
+  }
+ ]
+}

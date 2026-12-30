@@ -1,8 +1,9 @@
 """The finished lines of a run: python3 final.py TAG   -> final/<archetype>.json (raw stays in raw/)
-{"voice": .., "lines": {"<group>/<moment>": {"man": [..], "woman": [..]}}, "own": {"<skill>": {"man": {"<moment>": [..]}}}, "placeholder": ["curio/.."]}   refuses a voice with a gap"""
+{"voice": .., "lines": {"<group>/<moment>": {"man": [..], "woman": [..]}}, "own": {"<skill>": {"man": {"<moment>": [..]}}}, "placeholder": ["curio/.."]}   refuses a voice with a gap
+--voices "a;b": writes only these files (all voices are still compared)"""
 import json, sys, collections
 import lines as L, rules as Q
-from write import RAW, slug
+from write import RAW, slug, opt
 def best(R):
     """R: voice -> rows of a run, spares and all -> the lines the game gets, as many a moment as it wants: of the spares the one goes whose idea most other voices have at that moment, else the last"""
     J = Q.Jokes(); [J.add(r['t'], r['k'], v) for v, rs in R.items() for r in rs]; out = {}
@@ -16,8 +17,9 @@ def best(R):
     return out
 if __name__ == '__main__':
     out = L.H / 'final'; out.mkdir(exist_ok=True); n = 0; R = best({v: [json.loads(l) for l in (RAW / sys.argv[1] / f'{slug(v)}.jsonl').read_text().splitlines()] for v in L.SPEAK if (RAW / sys.argv[1] / f'{slug(v)}.jsonl').exists()})
+    V = opt('--voices'); V = V.split(';') if V else L.SPEAK
     for v in L.SPEAK:
-        if v not in R: continue
+        if v not in R or v not in V: continue
         by = collections.defaultdict(list)
         for r in R[v]: by[r['k']].append(r['t'])
         gap = [k for k in L.keys(v) if len(by[k]) < L.wants(k)]

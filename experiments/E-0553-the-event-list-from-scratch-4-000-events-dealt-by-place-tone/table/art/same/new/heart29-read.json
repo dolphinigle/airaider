@@ -1,0 +1,122 @@
+{
+ "ids": [
+  "e6423-1",
+  "e6423-2",
+  "e6424-1",
+  "e6424-2",
+  "e6425-1",
+  "e6425-2",
+  "e6426-1",
+  "e6426-2",
+  "e6427-1",
+  "e6427-2",
+  "e6428-1",
+  "e6428-2",
+  "e6429-1",
+  "e6429-2",
+  "e6430-1",
+  "e6430-2",
+  "e6431-1",
+  "e6431-2",
+  "e6432-1",
+  "e6432-2",
+  "e6433-1",
+  "e6433-2",
+  "e6434-1",
+  "e6434-2",
+  "e6435-1",
+  "e6435-2",
+  "e6436-1",
+  "e6436-2",
+  "e6437-1",
+  "e6437-2",
+  "e6438-1",
+  "e6438-2",
+  "e6439-1",
+  "e6439-2",
+  "e6440-1",
+  "e6440-2",
+  "e6441-1",
+  "e6441-2",
+  "e6442-1",
+  "e6442-2",
+  "e6443-1",
+  "e6443-2",
+  "e6444-1",
+  "e6444-2",
+  "e6445-1",
+  "e6445-2"
+ ],
+ "faults": [
+  {
+   "id": "e6423-1",
+   "fault": "The story's well digger is from the Western Kingdom, but the plan makes him and his wife wolfkin.",
+   "set": {
+    "people": [
+     [
+      "Roland, the brave merc",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the rescued well digger",
+      "westerner",
+      "man",
+      "bear",
+      ""
+     ],
+     [
+      "the well digger's wife",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e6423-2",
+   "fault": "The story's lady is of the Western Kingdom, but the plan makes her an elf.",
+   "set": {
+    "people": [
+     [
+      "Maude, the brave merc",
+      "westerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the lady of the manor",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e6432-2",
+   "fault": "Nearly the same picture as the one already drawn: two people walking side by side through a busy market in bright midday sun.",
+   "set": {
+    "view": "from the side, full figures, the seamstress proudly showing off the gown's long skirt to the crowd",
+    "hour": "late afternoon, low golden sun, long shadows"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e6438-2",
+   "fault": "The bride, whom the story ends on, is missing from people and appears only in the view, so the painter may leave her out or turn one of the three into her.",
+   "set": {
+    "view": "from the front, Dagra carrying the old pedlar in her arms, Amina beside them, the young easterner bride in her wedding dress running up from the chapel just behind"
+   },
+   "serious": 3
+  }
+ ]
+}

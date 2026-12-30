@@ -1,4 +1,4 @@
-"""What a captive says when revealed (point 3847): one line for each disposition a captive can have (30), main skill (21) and gender, as a recruit's greeting.
+"""What a captive says when revealed (point 3847): one line for each disposition a captive can have (30), main skill or fighting style (46) and gender, as a recruit's greeting.
 python3 captives.py run     write -> code checks -> a fresh reader -> what failed again, until nothing fails; resumes (raw/lines.json)
 python3 captives.py final   lines.json {disposition: {skill: {man, woman}}}; voices.json the same with the kind of clip (Haiku)
 python3 captives.py show N  N at random"""
@@ -10,9 +10,9 @@ import lines as L, rules as Q, trial
 DATA = json.loads((H.parents[1] / 'docs/design/archetypes-data.json').read_text()); DISP = [d['name'] for d in DATA['dispositions'] if not d['onlyWhenPicked']]
 DOC = (H.parents[1] / 'docs/design/archetypes.md').read_text(); DOC = DOC[DOC.index('## Thralls: who they still are'):]
 def entry(n): return re.sub(r'\n\*\*Voice, h.*', '', re.search(rf'^### {re.escape(n)}\n(.*?)(?=^##|\Z)', DOC, re.S | re.M)[1]).strip()
-SKILL = {k: v for k, v in L.S['main'][1].items() if ':' not in k}
-SKILL |= {'Melee': 'Fighting close. With which weapon is not known, or whether with one at all.', 'Ranged': 'Fighting from far off: a good eye, a steady hand. With what is not known.', 'Magic': 'Fighting with magic. Which kind is not known.', 'Spirit': 'Calling on spirits, prayers or old powers. Which kind is not known.'}
-KEYS = [(s, g) for g in ('man', 'woman') for s in SKILL]; assert len(DISP) == 30 and len(SKILL) == 21
+SKILL = dict(L.S['main'][1])  # 17 work skills and 29 fighting styles, a merc's keys
+SKILL['Spirit: Animal companion'] = 'Fights beside an animal of their own. Which animal is not known (a wolf, a hawk, a bear), so it is "my friend" or has no kind; nor whether it is here now.'
+KEYS = [(s, g) for g in ('man', 'woman') for s in SKILL]; assert len(DISP) == 30 and len(SKILL) == 46
 MOMENT = """THE MOMENT. A cover is pulled off, and the leader of the company sees this captive for the first time, and the captive sees the leader. Seconds ago they were still hidden. They were taken by force; by whom, where and how is not known, so no line says that the leader or the leader's people did it. Nobody has told them what will become of them: they may be kept to work, sold, asked to join, or let go. They stand on their own feet, and they look angry for a moment before they speak. They say one thing to the leader. It is the captive's side of what a new recruit says at the gate: from it one hears who this is, and most often what they are good at."""
 SYSTEM = f"""You write the spoken lines of a finished fantasy game sold on Steam. The player leads a company of mercenaries who live in a fort. A line is shown in a small speech bubble over the speaker's head, alone, for a few seconds. The player hears the person in it, understands it at once and believes it.
 
@@ -20,7 +20,7 @@ SYSTEM = f"""You write the spoken lines of a finished fantasy game sold on Steam
 
 What makes a line good, in this order:
 1. IT IS THIS PERSON. What would only somebody of this kind say here? Somebody who knows the kinds can tell who speaks.
-2. IT MAKES SENSE to somebody who sees only this line and knows only the moment. The entry describes them later, as a thrall who has lived in the fort for a while; here they have just met the leader, so there are no earlier days, no visits, nobody they know here and no habits in this fort. Everything that is their own is free: feelings, wishes, small things from their life before. What they look like, wear or carry is not known, nor whether they are married or have children.
+2. IT MAKES SENSE to somebody who sees only this line and knows only the moment. The entry describes them later, as a thrall who has lived in the fort for a while; here they have just met the leader, so there are no earlier days, no visits, nobody they know here and no habits in this fort. Everything that is their own is free: feelings, wishes, small things from their life before. What they look like, wear or carry is not known, nor whether they still have their weapon, nor whether they are married or have children.
 3. IT IS SPOKEN: plain everyday words a real person says aloud, as in Animal Crossing, never a saying, never a set-up and a punchline.
 4. THE SKILL IS HEARD THROUGH THE PERSON, in a plain way: what a cook of this kind notices, fears, boasts of, offers or refuses. In about one line in four the skill may stay unheard, when the person of this kind would never bring it up. The lines are different thoughts and open differently.
 
@@ -80,7 +80,7 @@ def one(d):
             if i in F: BAD[(d, *k)].append(f'{new[k]} ({F[i]})'); continue
             if near.add(new[k], f'own/{k[0]}/{k[1]}/x', d): BAD[(d, *k)].append(f'{new[k]} (too like another line)'); continue
             mine['/'.join(k)] = new[k]
-        print(f'{d}: round {rnd}, {len(mine)}/42, reader failed {len(F)}', flush=True); P.write_text(json.dumps(S, ensure_ascii=False, indent=1))
+        print(f'{d}: round {rnd}, {len(mine)}/92, reader failed {len(F)}', flush=True); P.write_text(json.dumps(S, ensure_ascii=False, indent=1))
 if __name__ == '__main__':
     c = A[1]
     if c == 'run':

@@ -33,7 +33,7 @@ Everything is filled in when it opens; one click begins (2925).
 
   | | Price |
   |---|---|
-  | A skill at 1½★ to 5★ | **4, 5, 7, 10, 14, 19, 26, 36** in all: each half star 1, 2, 3, 4, 5, 7, 10 more (the designer's steps, 2917). 1★ in the three common skills is free |
+  | A skill at 1½★ to 5★ | **4, 5, 7, 10, 14, 19, 26, 36** in all: each half star 1, 2, 3, 4, 5, 7, 10 more (the designer's steps, 2917). 1★ in the two common skills, Nature and Athletics, is free |
   | An attribute at 11 to 15 | **3, 9, 21, 45, 93** in all: each step 3, 6, 12, 24, 48 more, twice the one before, as rare as they are in rolls (3750). 10 is free |
   | An attribute at 9 to 5 | gives 2, 4, 6, 8, 10 (ruled 909) |
   | Body: Strong, Tough, Nimble, Clever, Good-looking / their opposites | **8** / gives **3** (one attribute point; 3751, 2918) |

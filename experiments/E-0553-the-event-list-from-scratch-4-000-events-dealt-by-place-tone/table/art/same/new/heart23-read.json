@@ -1,0 +1,82 @@
+{
+ "ids": [
+  "e6285-1",
+  "e6285-2",
+  "e6286-1",
+  "e6286-2",
+  "e6287-1",
+  "e6287-2",
+  "e6288-1",
+  "e6288-2",
+  "e6289-1",
+  "e6289-2",
+  "e6290-1",
+  "e6290-2",
+  "e6291-1",
+  "e6291-2",
+  "e6292-1",
+  "e6292-2",
+  "e6293-1",
+  "e6293-2",
+  "e6294-1",
+  "e6294-2",
+  "e6295-1",
+  "e6295-2",
+  "e6296-1",
+  "e6296-2",
+  "e6297-1",
+  "e6297-2",
+  "e6298-1",
+  "e6298-2",
+  "e6299-1",
+  "e6299-2",
+  "e6300-1",
+  "e6300-2",
+  "e6301-1",
+  "e6301-2",
+  "e6302-1",
+  "e6302-2",
+  "e6303-1",
+  "e6303-2",
+  "e6304-1",
+  "e6304-2",
+  "e6305-1",
+  "e6305-2",
+  "e6306-1",
+  "e6306-2",
+  "e6307-1",
+  "e6307-2"
+ ],
+ "faults": [
+  {
+   "id": "e6296-1",
+   "fault": "The healer whose pliers everybody fears is missing from people, though the picture is set at the chair in the healer's own tent.",
+   "set": {
+    "people": [
+     [
+      "Sigurd, the brave merc",
+      "northerner",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "a merc with toothache",
+      "orc",
+      "man",
+      "musclegut",
+      ""
+     ],
+     [
+      "the healer with the pliers",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}
