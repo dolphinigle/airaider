@@ -15,7 +15,7 @@ def scene(d, swing):
     o = np.zeros((d['size'][1] + 2 * R, d['size'][0] + 2 * R, 3), np.float32) + (107, 96, 102); pl = np.asarray(im(d['plate']).convert('RGBA')).astype(np.float32); P = np.zeros(o.shape[:2] + (4,), np.float32); P[R:-R, R:-R] = np.dstack([pl[..., :3] * pl[..., 3:] / 255, pl[..., 3]])
     for l in [bent(p, d['size'], swing) for p in d['parts'] if p['z'] < 0] + [P] + [bent(p, d['size'], swing) for p in d['parts'] if p['z'] > 0]: o = l[..., :3] + o * (1 - l[..., 3:] / 255)
     return Image.fromarray(o.clip(0, 255).astype(np.uint8))
-ASK = "The %s of a game character at three moments of a swing. The drawing has black outlines. Is the moving piece really the %s, whole, and does it keep its black outline in all three? Or is a part of the body or of something else torn off with it, a line left behind, a gap opened? Answer GOOD, SMALL (a flaw one sees only close up) or BAD (anybody sees it) with the place in twelve words."
+ASK = "The %s of a game character at three moments of a swing. The drawing has black outlines. Is the moving piece really the %s and nothing heavy like a chain, whole, and does it keep its black outline in all three? Or is a part of the body or of something else torn off with it, a line left behind, a gap opened? Answer GOOD, SMALL (a flaw one sees only close up) or BAD (anybody sees it) with the place in twelve words."
 def safe(u):
     try: return check(u)
     except Exception as e: print('FAILED', u, repr(e)[:160], file=sys.stderr, flush=True); return u, {}
