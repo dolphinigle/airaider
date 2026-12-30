@@ -60,7 +60,7 @@ E-0763 made 328 new characters; its 91 heavy men (59 bara, 14 beefy, 14 burly, 4
 
 ## Result
 
-Pending.
+**The pilot of five (31 December):** the Roman ice-breath mage, the orc war-hammer fighter, the dragonkin march leader, the Nordic salt-raker thrall and the wolfkin fire-watch thrall, all standing or moving with the front in view (the sitters, the kneeler, the man in the cage and the one with a basket on his lap were passed over). Drawn on Codex (82% of the week before), one picture each. Haiku, on SFW, faults, text and age: four passed at once; the orc's first breeches outlined a shape (NSFW, kept as `raw/pics/orc-man~single-weapon-5-outlined.png`), the same prompt drawn again came out smooth (SFW). A closer question about that spot, Haiku refuses to answer, so the general question is the check. Page (`page.py`): https://claude.ai/artifact/Kj3bWWsk544ZqhG5jLFjqW. Waiting for the designer's look.
 
 ## Verdict
 
