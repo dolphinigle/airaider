@@ -101,7 +101,7 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Return | man or woman × people, of the child | 18 |
 | Wedding | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
 
-**171 events, 432 stories (E-0553 `table/family/`), every one with its own picture (points 4020, 4022); the ten of the pilot are accepted (4017).** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
+**171 events, 432 stories (E-0553 `table/family/`), every one with its own picture (points 4020, 4022); the ten of the pilot are accepted (4017).** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In the two stories of a birth and of a return the child has once the father's people and once the mother's in the picture; the story says which (`like`: A the father, B the mother), and the game takes the one that fits the couple. Every combination of three peoples is not drawn (point 4024). In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
 
 ## What the engine must do
 

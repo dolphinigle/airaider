@@ -199,6 +199,11 @@ def put_in():  # called by finalize.py before slots; safe to run twice: 171 queu
     N = ids(); T = {}; [T.setdefault(c['id'], []).append(c) for f in FILES for c in rd(f'{O}{f}.jsonl')]; p = 'table/final/one.jsonl'; L = [e for e in rd(p) if not e.get('src', '').startswith('family/')]; new = []
     for e in J(O + 'deal.json'):
         C = sorted(T[e['id']], key=lambda c: c['v']); assert len(C) == len(e['who']); new.append(dict(id=N[e['id']], src='family/' + e['id'], kind='big', cat='Family', row=ROW[e['kind']], thing=' and '.join(e['thing']) if e['kind'] in ('Pregnancy', 'Wedding') else ' '.join(e['thing']), star=1, does=[], cards=[dict(v=c['v'], who=e['who'][c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites']) for c in C], slot='queued'))
+    LIKE = {'fb06-2': 'B', 'fb10-1': 'A', 'fy03-1': 'A', 'fy08-1': 'A', 'fr09-1': 'A', 'fr14-1': 'B'}; PL = {r['id']: r for r in rd('table/art/family/all/set.jsonl')}; DE = {e['id']: e for e in J(O + 'deal.json')}
+    for e in new:  # "like": the parent whose people the child has in the picture (A the father, B the mother); the game takes the story that fits the couple (the designer, 31 December)
+        k = e['src'][7:]
+        for c in e['cards'] if k[:2] in ('fb', 'fy', 'fr') else []:
+            c['like'] = LIKE.get(f"{k}-{c['v']}") or next(u for u, g, w in (('A', 'man', 'father'), ('B', 'woman', 'mother')) if any(p[1] == DE[k]['thing'][-1] and p[2] == g and w in p[0] for p in PL[f"{e['id']}-{c['v']}"]['people']))
     old = [e for e in L if e['id'] == 'n0134']; assert len(old) == 1; old[0]['off'] = 'the 45 weddings took its place (D-1103 point 4011)'; assert not {e['id'] for e in L} & {e['id'] for e in new}
     open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L + new); print(len(new), 'family events in')
 if __name__ == '__main__': globals()[sys.argv[1]](*sys.argv[2:])
