@@ -33,6 +33,18 @@ E-0738's question had grown to about 2,400 words, and swaying things came out sh
 
 **The proposal** (point 3919; page tab "The question in parts" of https://claude.ai/artifact/NRSyhY2L1rdV8phrH3MJLn, built by `demo.py`, words in `words.json`): prompt 1 body and hands, 2 what moves by itself, 3 what sways.
 
+## Prompts 2 and 3 joined (point 3921)
+
+`joined.py`: 26 people, the row with the standing picture, read twice, with a stricter rule for swaying (a fifth of the height, at most two, "find odd if it hung still").
+
+- **Swaying:** joined and alone name the same capes, ponytails and tails, but for one tail (a loincloth was named instead). Joined leaves out most loincloths (5 people have one only when asked alone).
+- **Effects** (`judge2.py fx`, blind): joined 62 marks, 46 right; alone 77, 53 right. Only this row is touched: the other two rows' effects question stays as it is.
+- So joining costs little: **two prompts, not three**, with the close-up of each swaying thing after it.
+
+## The blade's glow (point 3923)
+
+`judge2.py glow`, 105 blades, axe heads and points, blind: circles good on 78, one on the handle on 16, beside it on 11; the dot where the handle ends is right on fewer than half. Not cured by the split. To try: a close-up of the weapon, as the swaying things get.
+
 ## Next
 
 On the designer's word: into E-0738 `question.py`/`read.py` (new readings only) and the game's own unit question. The running read of 6,212 people keeps the one prompt; whether its effects are read again with prompt 2 is the designer's to say.
