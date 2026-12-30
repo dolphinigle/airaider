@@ -32,7 +32,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
-| B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle | to do (FT-172) |
+| B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | a huge number, to settle; proposed: 3 for each of the 6,189 drawn people | in work, folder 3: [pilot](https://claude.ai/artifact/9KmR7o1tFP2ZxoQeSZAEMA) with the designer (E-0761, FT-172) |
 | C46 | **Leftovers in the 6,600 events,** found when they were given their v6 words: five ask for somebody "on a loan", which is never true when events come; eight promise "stronger foes, more pay" without a size; "high spirits" (6) has no measure; no text for losing to debt collectors; the raid texts say "this week" though the card stands four; about 30 from 3★ up say "this week" where the effect lasts two to six weeks (point 3863); v5's names of regions; no event brings Blood Moon or Dread Fog, though they are drawn | about 50 | to do; E-0752; [Events](design/v6-modules/Events.md), "Doesn't fit yet" |
 
 ### Sounds

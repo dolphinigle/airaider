@@ -1,0 +1,32 @@
+---
+id: E-0761
+title: Background stories for the game without AI: three for every drawn person
+date: 2026-12-30
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: What should a background story written beforehand hang on, and what brief makes good ones?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+B22 / FT-172 (D-1103 points 3689, 3951): the game without AI needs a huge number of background stories. What does a story hang on, so that it fits the unit who gets it? Does a dealt theme help Opus, or does it write better freely?
+
+## Setup
+
+- **Key: the drawn person.** The cast table (E-0710 `raw/skills.json`) has 6,189 people, each with one line: trade, race, nature, main skill. Three stories each is about 18,570. The game would show one of the three.
+- `python3 write.py RUN [--theme] [--n 20] [--per 5]`: Opus, medium, over the local `claude` command. Its rules are prompts.md's core tenet and "What good writing is", plus the bio rules in the file. `{n}` stands for the unit's name. Each story also gives the exact trade and a one-line gist.
+- The same 20 people each time (12 mercs, 8 thralls), 60 stories a run. `page.py RUN` makes the page.
+
+## Result
+
+- `p1-free` (written freely) and `p1-theme` (a loose theme dealt to each story, as for the cheap in-game model in E-0543). Claude read about two thirds of both. **Themes made it worse:** they pull in people and objects that have nothing to do with the unit (a deaf child, a puppeteer, a holy bowl) and the plot gets tangled. Both runs were mostly funny incidents with a punchline, which say little about who the person is.
+- `p2`: free, with the brief mended: the reader learns how the person came to be what they are; one simple thread; the last sentence says plainly what came of it; the three stories look at the person from different sides. Claude read all 60: plainer and more about the person, 52 to 69 words. About $0.0073 a story, 15 stories in about 40 seconds.
+- **Still weak in p2:** thralls' stories end too often in "sold to pay a debt" (about 10 of 24), and several mercs' in "had to leave to find other work".
+- Shown to the designer: https://claude.ai/artifact/9KmR7o1tFP2ZxoQeSZAEMA (18 of the 20 people; two have no picture in the splash folder). **Not accepted yet.**
+
+## Next
+
+The designer's word on the tone, the length and three for each person. Then: deal the ways of being captured, so that no one way repeats; a batch of about 100 to look at; the bulk; a reader over all of it for the same idea coming back.
