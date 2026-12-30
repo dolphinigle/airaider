@@ -154,5 +154,44 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-5",
+  "name": "European black-lace duchess",
+  "archetypeFamily": "femme fatale",
+  "twist": "A silver-haired European duchess who smiles sweetly and fires all six barrels of her pistol at once.",
+  "personality": "alluring, worldly, self-assured, ruthless, gracious",
+  "expression": "a slow, inviting smile with knowing eyes",
+  "face": "a European face, a strikingly beautiful woman of fifty with fair skin, fine lines at the eyes and beside the mouth, elegant high cheekbones, a refined straight nose, a graceful jaw and full plum-red lips; deep hazel eyes with smoky lids and long lashes under sleek dark-grey brows; lustrous silver hair swept up in a soft full twist, one long wave falling beside the face; emerald drop earrings",
+  "body": "mature",
+  "bodyText": "a mature woman of fifty, the mature lady archetype, whose face shows it: lines at the eyes, lines beside the mouth; a full bust, a trim waist, softly rounded hips and long elegant legs, smooth fair skin at the shoulders and neckline",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "black lace gown with a low neckline",
+  "clothes": "a floor-length black lace gown over an opaque emerald silk lining, with a low sweetheart neckline edged in pearl-silver satin, a boned bodice laced closely down the back with pearl-silver ribbon, long sheer lace sleeves that leave the shoulders bare, and a trailing skirt slit to mid-thigh on one side, a black velvet choker with an emerald, a slim black pistol belt with a pearl-silver silk bow at the hip, sheer black stockings and black satin heeled shoes",
+  "palette": [
+   [
+    "lace black",
+    "#17131b"
+   ],
+   [
+    "emerald",
+    "#0f8a5f"
+   ],
+   [
+    "pearl silver",
+    "#cfd8e6"
+   ]
+  ],
+  "kit": "a heavy flintlock pistol with a round cluster of six short barrels, engraved silver mounts and an ebony grip",
+  "variant": "six-barrelled volley pistol",
+  "work": "Overseer: keeps watch over the camp and its thralls from the Watchtower",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

@@ -864,6 +864,55 @@
   }
  },
  {
+  "id": "athletics-6",
+  "concept": {
+   "idle": "rests both forearms on the upturned great axe",
+   "sad": "presses his company's old neck scarf to his muzzle",
+   "leisure": "whittles a tiny wolf from a pine offcut",
+   "rest": "sleeps curled around his axe, tail over nose",
+   "talk": "counts lost comrades on his fingers, speaking softly",
+   "angry": "stares flat-eared, slowly snapping a thick branch",
+   "surprised": "clutches his shredded jumper closed, tail puffed huge",
+   "celebrate": "howls skyward, eyes shut, axe hugged to chest",
+   "work": "splits an upright log with one overhead chop",
+   "walk": "axe over right shoulder, left hand carrying firewood",
+   "blow": "fells the foe with a low sideways axe swing"
+  },
+  "art": {
+   "who": "Wolfkin man, towering and hugely muscled, deep mahogany-brown fur with black back and black face mask, long full shepherd's tail, great double-bitted axe",
+   "idle": "He rests both forearms on his upturned great axe, gazing calmly far away.",
+   "sad": "He presses an old neck scarf to his muzzle, ears drooping, tail hanging low.",
+   "leisure": "He whittles a tiny wooden wolf with a small knife, smiling shyly at it.",
+   "rest": "He sleeps sitting curled around his upright great axe, his tail over his nose.",
+   "talk": "He counts on his raised fingers, speaking softly and sadly, the axe lowered beside him.",
+   "angry": "He slowly snaps a thick branch in both fists, ears flat, staring coldly.",
+   "surprised": "He clutches his shredded jumper to his chest, startled, his tail puffed up huge.",
+   "torn": "Jumper ripped open at the chest and one sleeve, one trouser leg torn at the thigh",
+   "celebrate": "He howls at the sky with eyes shut, hugging his great axe to his chest.",
+   "a": "He lifts the great axe high overhead above a short upright log on a chopping block.",
+   "b": "He brings the great axe straight down into the short upright log on the chopping block.",
+   "other": "",
+   "windup": "He twists far to the left, the great axe drawn back high behind his shoulder, grimly calm.",
+   "attack": "He lunges low to the right, sweeping the great axe sideways at full reach, teeth bared.",
+   "carry": "Axe on the right shoulder, firewood under left arm",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "axe into wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
   "id": "blood-1",
   "concept": {
    "idle": "files one claw with a glowing blood needle",

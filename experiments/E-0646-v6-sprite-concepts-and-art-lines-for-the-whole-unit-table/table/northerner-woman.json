@@ -1008,6 +1008,57 @@
   }
  },
  {
+  "id": "blood-5",
+  "concept": {
+   "idle": "balances one razor petal on a gloved fingertip",
+   "sad": "plucks her last petal, letting it fall",
+   "leisure": "paints tiny roses on a wooden egg",
+   "rest": "sleeps upright, braided crown perfect, heels unlaced beside her",
+   "talk": "offers a petal between two fingers, mid-sentence",
+   "angry": "slowly crushes a rose in her gloved fist",
+   "surprised": "clutches her shredded gown closed, petals scattering wildly",
+   "celebrate": "whirls a folk dance, waving a silk handkerchief",
+   "work": "squeezes a glowing rose, dripping potion into a vial",
+   "walk": "lifts her skirt hem, petals trailing her free hand",
+   "blow": "snaps off a long glove, lashing petals forward"
+  },
+  "art": {
+   "who": "Slavic woman, tall and willowy with long legs, copper-red braided crown over long straight hair, deep red off-shoulder ball gown, long blush gloves",
+   "idle": "She balances one upright crimson petal on a gloved fingertip, admiring it with a faint, lofty smile.",
+   "sad": "She holds out a bare rose stem and watches its last petal fall, heartbroken.",
+   "leisure": "She paints tiny roses on a wooden egg held up close, quietly absorbed.",
+   "rest": "She sleeps sitting upright on a low velvet stool, chin high, her heels unlaced beside her.",
+   "talk": "She offers a crimson petal between two fingers, speaking with proud, charming confidence.",
+   "angry": "She crushes a red rose in her raised fist, glaring with icy contempt.",
+   "surprised": "She staggers back clutching her shredded gown to her chest, wide-eyed, petals scattering everywhere.",
+   "torn": "the skirt ripped high up one thigh, one glove in shreds, the bodice edge frayed",
+   "celebrate": "She whirls in a folk dance, waving a silk handkerchief high, her skirt flying, beaming.",
+   "a": "She holds a glowing rose high above a small glass vial on a slim stand, calmly focused.",
+   "b": "She bends over the small glass vial on a slim stand, squeezing the glowing rose until it drips.",
+   "other": "",
+   "windup": "She coils far back to the left, a long silk glove swung high behind her, petals gathering round it.",
+   "attack": "She lunges far to the right, cracking the long silk glove like a whip, razor petals streaming off it.",
+   "carry": "Skirt hem lifted in the left hand",
+   "swing": "right",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "swarm",
+    "touches": "leaves",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "kneading or squeezing something wet",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
   "id": "bow-1",
   "concept": {
    "idle": "smooths an arrow's feathers, smiling past the viewer",

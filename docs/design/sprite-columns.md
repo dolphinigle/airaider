@@ -28,7 +28,7 @@ The game draws, moves and repeats these itself. Painted in as well, they would h
 | attack | what really strikes: swing, thrust, slam, lash, push, strike, claw, bite, shoot, throw, cast, breathe, sound, creature | shoot |
 | flies | what goes through the air at the enemy, how many, whether at once or one after the other, how it gets there (straight, in an arc, along the ground, from above, from below, simply there), and its own colour when it is made of something that has one; empty when nothing leaves | arrow, 3, at once, straight |
 | sheds | the one small thing that comes off the weapon or off what flies, because of what it is made of; empty for plain steel and wood. **The element is never written: the game knows it** | |
-| weapon sound | what is heard when it strikes | bow |
+| weapon sound | what is heard when it strikes (the old question, see below) | bow |
 
 - Magic that leaves the hand is "cast"; magic that stays on a held weapon is that weapon's swing or thrust.
 - A thrown thing that stays on a chain or a string does not fly: it is a "lash".
@@ -44,14 +44,14 @@ The game draws, moves and repeats these itself. Painted in as well, they would h
 | pours | the liquid or sand that runs in a stream; drips are an effect | |
 | others | every other person, animal or ghost | |
 | in the air | things nobody holds that hang or fly there | |
-| sound | the one main thing heard close by, or quiet | hammer |
+| sound | the one main thing heard close by, or quiet (the old question, see below) | hammer |
 
 - **The enemy is never in a picture,** so never in a column either.
 - **The two work pictures get the same sound,** that of the job rather than a voice: a flip between them is one stroke.
 - **Wind-up and attack are quiet here:** the weapon sound is theirs.
 - **The word decides how the sound plays** (point 3783; [sound.md](sound.md) "The fort"): *each blow* (hammer, chop, thump), *there and back* (saw, scrub, stir), *all the while* (pour, fire, strings, horn).
 
-- **The sound words will change:** after the sound pass their list is the finished effects ([sound.md](sound.md) "After the pass", point 3913); the question stays in this prompt.
+- **The two sound columns are the old question.** For every new merc or thrall the writer of the poses gives the sounds in its own answer, from the finished lists: [`pose-sounds.md`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds.md) ([sound.md](sound.md) "Made while the game runs"). `columns.md` still asks the old way, because the running read of the enemies (E-0744) stops when that file changes; when it has ended, both columns leave it.
 
 ## Part 3. The lists, the wording and the tools
 

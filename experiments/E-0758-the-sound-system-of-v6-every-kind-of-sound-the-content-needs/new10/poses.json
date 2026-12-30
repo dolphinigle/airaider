@@ -1,0 +1,506 @@
+{
+ "dragonkin-man/smithing-6": {
+  "concept": {
+   "id": "dragonkin-man/smithing-6",
+   "idle": "shoulders the glowing greatsword blade, flexing his banded arm",
+   "sad": "coughs one feeble smoke puff at cold iron",
+   "leisure": "toasts a skewered sausage over his own nostrils",
+   "rest": "sleeps curled around his warm blade, snoring smoke rings",
+   "talk": "points his hammer at the listener, winking mid-boast",
+   "angry": "bites the hot blade, flames bursting between fangs",
+   "surprised": "clutches his snapped belt buckle over shredded trousers",
+   "celebrate": "breathes a fire plume skyward, juggling his hammer",
+   "work": "breathes fire along the blade, then hammers it",
+   "walk": "blade across both shoulders, hammer swinging from tail",
+   "blow": "heaves the unfinished greatsword overhead, cleaves it down"
+  },
+  "art": {
+   "id": "dragonkin-man/smithing-6",
+   "who": "Dragonkin man, towering and hugely muscular, crimson scales with smoky black chest, long swept-back black horns, heavy black-plated tail, one long forge glove",
+   "idle": "He shoulders his huge glowing greatsword blade and flexes his banded arm, grinning crookedly.",
+   "sad": "He hunches over a cold grey blade, coughing one feeble puff of smoke, crestfallen.",
+   "leisure": "He toasts a skewered sausage over the little flames from his own nostrils, delighted.",
+   "rest": "He sits asleep, curled around his upright warm blade, snoring smoke rings contentedly.",
+   "talk": "He points his hammer off to the right, winking, chest puffed out in a cocky boast.",
+   "angry": "He bites down on the glowing blade in both fists, flames bursting between his fangs, furious.",
+   "surprised": "He clutches his snapped belt buckle to his hips, jaw dropped, a puff of fire escaping.",
+   "torn": "Trousers shredded along both thighs, belt snapped, forge glove ripped open, hips still covered",
+   "celebrate": "He throws his head back and breathes fire skyward, juggling his hammer, triumphant.",
+   "a": "He raises his hammer high and breathes fire along the greatsword blade on his small anvil.",
+   "b": "He slams his hammer down onto the glowing greatsword blade on his small anvil, grinning.",
+   "other": "",
+   "windup": "He leans far back to the left, heaving the huge unfinished greatsword high overhead, grinning fiercely.",
+   "attack": "He lunges far to the right, cleaving the huge unfinished greatsword down at full reach, roaring.",
+   "carry": "Greatsword blade across both shoulders, hammer hanging from tail",
+   "swing": "none",
+   "grip": "both hands",
+   "sounds": {
+    "attack": {
+     "start": "heavy swing",
+     "blow": "chop",
+     "touches": "metal",
+     "along": [],
+     "loud": "loud"
+    },
+    "work": "hammer on metal",
+    "work loud": "loud",
+    "work beside": "",
+    "leisure": "frying and sizzling"
+   }
+  }
+ },
+ "wolfkin-man/athletics-6": {
+  "concept": {
+   "id": "wolfkin-man/athletics-6",
+   "idle": "rests both forearms on the upturned great axe",
+   "sad": "presses his company's old neck scarf to his muzzle",
+   "leisure": "whittles a tiny wolf from a pine offcut",
+   "rest": "sleeps curled around his axe, tail over nose",
+   "talk": "counts lost comrades on his fingers, speaking softly",
+   "angry": "stares flat-eared, slowly snapping a thick branch",
+   "surprised": "clutches his shredded jumper closed, tail puffed huge",
+   "celebrate": "howls skyward, eyes shut, axe hugged to chest",
+   "work": "splits an upright log with one overhead chop",
+   "walk": "axe over right shoulder, left hand carrying firewood",
+   "blow": "fells the foe with a low sideways axe swing"
+  },
+  "art": {
+   "id": "wolfkin-man/athletics-6",
+   "who": "Wolfkin man, towering and hugely muscled, deep mahogany-brown fur with black back and black face mask, long full shepherd's tail, great double-bitted axe",
+   "idle": "He rests both forearms on his upturned great axe, gazing calmly far away.",
+   "sad": "He presses an old neck scarf to his muzzle, ears drooping, tail hanging low.",
+   "leisure": "He whittles a tiny wooden wolf with a small knife, smiling shyly at it.",
+   "rest": "He sleeps sitting curled around his upright great axe, his tail over his nose.",
+   "talk": "He counts on his raised fingers, speaking softly and sadly, the axe lowered beside him.",
+   "angry": "He slowly snaps a thick branch in both fists, ears flat, staring coldly.",
+   "surprised": "He clutches his shredded jumper to his chest, startled, his tail puffed up huge.",
+   "torn": "Jumper ripped open at the chest and one sleeve, one trouser leg torn at the thigh",
+   "celebrate": "He howls at the sky with eyes shut, hugging his great axe to his chest.",
+   "a": "He lifts the great axe high overhead above a short upright log on a chopping block.",
+   "b": "He brings the great axe straight down into the short upright log on the chopping block.",
+   "other": "",
+   "windup": "He twists far to the left, the great axe drawn back high behind his shoulder, grimly calm.",
+   "attack": "He lunges low to the right, sweeping the great axe sideways at full reach, teeth bared.",
+   "carry": "Axe on the right shoulder, firewood under left arm",
+   "swing": "none",
+   "grip": "both hands",
+   "sounds": {
+    "attack": {
+     "start": "heavy swing",
+     "blow": "chop",
+     "touches": "metal",
+     "along": [],
+     "loud": "loud"
+    },
+    "work": "axe into wood",
+    "work loud": "normal",
+    "work beside": "",
+    "leisure": ""
+   }
+  }
+ },
+ "westerner-man/leadership-6": {
+  "concept": {
+   "id": "westerner-man/leadership-6",
+   "idle": "offers one small carved soldier, map under arm",
+   "sad": "lays a carved soldier down in his handkerchief",
+   "leisure": "whittles a tiny face onto a wooden soldier",
+   "rest": "sleeps sitting up, war map as his blanket",
+   "talk": "counts names off on his fingers, smiling warmly",
+   "angry": "slowly snaps the brass dividers shut, smiling icily",
+   "surprised": "clutches torn map to hips, silk shirt shredded",
+   "celebrate": "tosses his cravat high, bowing with a flourish",
+   "work": "pushes carved soldiers across the map with dividers",
+   "walk": "rolled map on shoulder, dividers in other hand",
+   "blow": "bows courteously, then lunges, stabbing with brass dividers"
+  },
+  "art": {
+   "id": "westerner-man/leadership-6",
+   "who": "European man, athletic and strong-shouldered with a narrow waist, swept-back dark-gold hair, short trimmed beard, midnight blue waistcoat, white cravat, claret breeches",
+   "idle": "He holds out one small carved soldier to the viewer, rolled map under his arm, half-smiling.",
+   "sad": "He kneels and lays a small carved soldier down in his open handkerchief, head bowed in grief.",
+   "leisure": "He sits on a small stool, whittling a tiny carved soldier with a knife, quietly amused.",
+   "rest": "He sleeps sitting on the ground, chin on his chest, the war map over him as a blanket.",
+   "talk": "He counts off names on his raised fingers, leaning to the right with a warm smile.",
+   "angry": "He stands very straight and snaps the brass dividers shut before his chest, smiling icily.",
+   "surprised": "He jumps back, clutching the torn war map to his hips, lips parted and blushing.",
+   "torn": "silk shirt and waistcoat in shreds, breeches ripped open along one thigh",
+   "celebrate": "He bows low with one leg forward, flinging his white cravat high overhead, beaming.",
+   "a": "He leans far over a small map table, pushing a carved soldier to its far edge with the dividers.",
+   "b": "He stands upright at the small map table, drawing the carved soldier back towards him with the dividers.",
+   "other": "",
+   "windup": "He bows courteously, leaning back to the left, the big brass dividers drawn back high behind him.",
+   "attack": "He lunges far to the right, stabbing the big brass dividers forward at full stretch, coolly smiling.",
+   "carry": "Rolled map on the right shoulder, dividers in left hand",
+   "swing": "left",
+   "grip": "right hand",
+   "sounds": {
+    "attack": {
+     "start": "thrust",
+     "blow": "stab",
+     "touches": "metal",
+     "along": [],
+     "loud": "soft"
+    },
+    "work": "small wooden thing slides",
+    "work loud": "soft",
+    "work beside": "",
+    "leisure": ""
+   }
+  }
+ },
+ "southerner-man/survival-6": {
+  "concept": {
+   "id": "southerner-man/survival-6",
+   "idle": "twirls one fire stick slowly between his fingers",
+   "sad": "scratches another day-mark into driftwood with shell knife",
+   "leisure": "listens to a big conch, eyes closed",
+   "rest": "sleeps against a palm log, crab on belly",
+   "talk": "draws a map in sand with a stick",
+   "angry": "snaps a fire stick in one fist, staring flatly",
+   "surprised": "clutches his torn trousers up, vest in shreds",
+   "celebrate": "dances barefoot, clacking his fire sticks overhead",
+   "work": "spins the upright fire stick between his palms",
+   "walk": "fire sticks on one shoulder, tinder pouch swinging",
+   "blow": "whips both fire sticks down like drumsticks"
+  },
+  "art": {
+   "id": "southerner-man/survival-6",
+   "who": "Southern island man, athletic and hard-muscled, sun-browned, black jaw-length wavy hair in a loose topknot, laced hide vest, rolled white trousers, bare feet",
+   "idle": "He stands at ease, twirling one fire stick slowly between his fingers, smiling faintly.",
+   "sad": "He kneels and scratches another day-mark into an upright driftwood post with his shell knife, wistful.",
+   "leisure": "He stands holding a big conch shell to his ear, eyes closed, smiling dreamily.",
+   "rest": "He sits slumped asleep against a short palm log, a small crab perched on his belly.",
+   "talk": "He bends to draw a map in the sand with a long stick, glancing up to the right, calmly explaining.",
+   "angry": "He snaps a fire stick in one raised fist, staring flatly and coldly at the viewer.",
+   "surprised": "He clutches his torn trousers up with both hands, knees together, wide-eyed and blushing.",
+   "torn": "hide vest hanging in shreds, one trouser leg ripped open to the thigh, hips covered",
+   "celebrate": "He dances barefoot on one leg, clacking his two fire sticks together overhead, grinning.",
+   "a": "He kneels upright over a small wooden fireboard, palms high on the upright fire stick, starting to spin it.",
+   "b": "He kneels bent low over the small wooden fireboard, palms pressed far down the upright fire stick, spinning it.",
+   "other": "",
+   "windup": "He leans far back to the left, both fire sticks raised high behind his head, coolly focused.",
+   "attack": "He lunges far to the right, whipping both fire sticks down together like drumsticks, grinning fiercely.",
+   "carry": "Two fire sticks on the right shoulder",
+   "swing": "left",
+   "grip": "one weapon in each hand",
+   "sounds": {
+    "attack": {
+     "start": "light swing",
+     "blow": "smash",
+     "touches": "wood",
+     "along": [],
+     "loud": "normal"
+    },
+    "work": "hand drill boring",
+    "work loud": "soft",
+    "work beside": "",
+    "leisure": "waves on a shore"
+   }
+  }
+ },
+ "easterner-man/alchemy-6": {
+  "concept": {
+   "id": "easterner-man/alchemy-6",
+   "idle": "swirls one glowing flask, ignoring his admirers",
+   "sad": "watches the glow fade in a cupped flask",
+   "leisure": "paints a moonlit branch on a folding fan",
+   "rest": "dozes upright, cheek propped on silver-lined sleeve",
+   "talk": "offers a flask sideways, eyes still lowered",
+   "angry": "pours an elixir out slowly, staring coldly",
+   "surprised": "clutches slipping torn robes, silver hair tumbling loose",
+   "celebrate": "toasts the moon, hiding a smile behind sleeve",
+   "work": "pours glowing elixir from high flask to low",
+   "walk": "carries two flasks by their necks, one-handed",
+   "blow": "whips a weighted silk sleeve across the face"
+  },
+  "art": {
+   "id": "easterner-man/alchemy-6",
+   "who": "Chinese man, slender and graceful with narrow shoulders and long legs, waist-long straight moon-silver hair in a small pinned knot, wide-sleeved pale jade robes, glowing blue flasks",
+   "idle": "He idly swirls a glowing blue flask at his shoulder, coolly looking away from everyone.",
+   "sad": "He bows his head over a dimming flask cupped in both hands, quietly heartbroken.",
+   "leisure": "He paints a branch on an open folding fan with a fine brush, calmly absorbed.",
+   "rest": "He dozes sitting upright on a low stool, his cheek propped on his long sleeve, peaceful.",
+   "talk": "He holds out a glowing flask to the right, his face turned proudly aside, eyes lowered.",
+   "angry": "He pours a glowing elixir out onto the ground at arm's length, staring coldly at the viewer.",
+   "surprised": "He staggers back clutching his slipping torn robes, silver hair tumbling loose, lips parted in shock.",
+   "torn": "one long sleeve, the robe off one shoulder, and the outer robe's hem",
+   "celebrate": "He raises a glowing flask high to the sky, hiding a small smile behind his sleeve.",
+   "a": "He holds one flask high above his head and pours a long glowing stream into a low flask.",
+   "b": "He holds the same two flasks close together at his waist, the last glowing drops falling in.",
+   "other": "",
+   "windup": "He twists away to the left, his long weighted sleeve swept up high behind him, coldly focused.",
+   "attack": "He lunges far to the right and whips the long weighted sleeve out straight, icily disdainful.",
+   "carry": "Two glowing flasks by their necks, right hand",
+   "swing": "left",
+   "grip": "right hand",
+   "sounds": {
+    "attack": {
+     "start": "light swing",
+     "blow": "lash",
+     "touches": "cloth",
+     "along": [],
+     "loud": "soft"
+    },
+    "work": "pouring water",
+    "work loud": "soft",
+    "work beside": "",
+    "leisure": ""
+   }
+  }
+ },
+ "elf-woman/magic-unorthodox-5": {
+  "concept": {
+   "id": "elf-woman/magic-unorthodox-5",
+   "idle": "curtsies as floating knives fan out behind her",
+   "sad": "polishes one spotless knife over and over",
+   "leisure": "balances a sugar cube tower on her teacup",
+   "rest": "naps sitting upright, knives hovering in guard",
+   "talk": "presents a folded letter on a silver tray",
+   "angry": "slowly tightens one glove, knives turning point-first",
+   "surprised": "clutches her torn apron close, knives clattering down",
+   "celebrate": "twirls her petticoats inside a ring of knives",
+   "work": "dips a dull knife in potion, lifts it glowing",
+   "walk": "hands folded at apron, knives trailing in file",
+   "blow": "whisks her apron aside, sending the knives flying"
+  },
+  "art": {
+   "id": "elf-woman/magic-unorthodox-5",
+   "who": "Elf woman, curvy hourglass build, waist-long silver hair with full bangs, pointed ears, midnight blue maid's dress, white ruffled apron, floating silver knives",
+   "idle": "She sinks into a slow, graceful curtsy, silver knives fanned out behind her, serene.",
+   "sad": "Head bowed, she polishes one spotless silver knife with a cloth, quietly heartbroken.",
+   "leisure": "She sets one more sugar cube on the tall tower balanced on her teacup, delighted.",
+   "rest": "She naps upright on a small stool, hands folded, silver knives hovering around her.",
+   "talk": "She bows slightly and holds out a silver tray with a folded letter, politely attentive.",
+   "angry": "She slowly pulls one white glove tight, icy, her floating knives all pointing right.",
+   "surprised": "She clutches her torn apron to her chest, wide-eyed, as her knives tumble down around her.",
+   "torn": "apron ripped loose, one puffed sleeve torn off, skirt hem in tatters",
+   "celebrate": "She twirls on one toe inside a ring of silver knives, petticoats flaring, softly smiling.",
+   "a": "She bends over a small potion pot on a stand, dipping a dull knife into it.",
+   "b": "She stands tall at the small potion pot, lifting the glowing knife high above it, pleased.",
+   "other": "",
+   "windup": "She twists away to the left, gathering her apron hem back, knives massed high behind her.",
+   "attack": "She lunges and whisks her apron far out to the right, silver knives streaming ahead of it.",
+   "carry": "Hands folded at apron, knives trailing behind",
+   "swing": "none",
+   "grip": "right hand",
+   "sounds": {
+    "attack": {
+     "start": "throw",
+     "blow": "stab",
+     "touches": "metal",
+     "along": [
+      "cloth"
+     ],
+     "loud": "normal"
+    },
+    "work": "liquid sloshing",
+    "work loud": "soft",
+    "work beside": "",
+    "leisure": ""
+   }
+  }
+ },
+ "dragonkin-woman/holy-5": {
+  "concept": {
+   "id": "dragonkin-woman/holy-5",
+   "idle": "dangles the golden bell from two gloved fingers",
+   "sad": "muffles the bell's clapper inside her glove",
+   "leisure": "polishes her tail's gold plates with a silk puff",
+   "rest": "sleeps upright on her coiled tail, chin still high",
+   "talk": "delivers her verdict, counting points on gloved fingers",
+   "angry": "turns the bell slowly upside down, staring icily",
+   "surprised": "clutches her slipping torn gown, tail bristling straight",
+   "celebrate": "twirls under her own ringing bell, coat flying",
+   "work": "carves a wooden charm with her gold-tipped claw",
+   "walk": "bell held out front, other hand lifting her hem",
+   "blow": "swings the bell backhand like a falling gavel"
+  },
+  "art": {
+   "id": "dragonkin-woman/holy-5",
+   "who": "Haughty dragonkin woman, curvy hourglass build, hip-long platinum curls in a high tail, gold-tipped ivory horns, heavy gold-plated ivory dragon tail, large golden handbell.",
+   "idle": "She dangles the golden bell from two gloved fingers, smiling down at the viewer.",
+   "sad": "She hugs the golden bell close, muffling its clapper in her glove, eyes downcast.",
+   "leisure": "She sits with her heavy tail across her lap, polishing its gold plates with a silk puff.",
+   "rest": "She sleeps sitting upright on her thick coiled tail, chin still held proudly high.",
+   "talk": "She delivers her verdict, counting the points on her gloved fingers, chin high and smug.",
+   "angry": "She slowly turns the golden bell upside down at arm's length, staring icily.",
+   "surprised": "She clutches her slipping torn gown to her chest, gasping, her tail bristling straight up.",
+   "torn": "The coat hangs in tatters off one shoulder, the long skirt ripped to the thigh",
+   "celebrate": "She twirls beneath her own ringing bell held high, coat and curls flying, smiling richly.",
+   "a": "She raises her gold-tipped claw high above the wooden charm on a small block, coolly focused.",
+   "b": "She leans in and drags her gold-tipped claw down the wooden charm on the small block.",
+   "other": "",
+   "windup": "She coils far back to the left, the golden bell drawn high behind her shoulder, smiling coldly.",
+   "attack": "She lunges far to the right, slamming the golden bell down backhand like a gavel, gloating.",
+   "carry": "Golden bell held out front, right hand",
+   "swing": "none",
+   "grip": "right hand",
+   "sounds": {
+    "attack": {
+     "start": "bell",
+     "blow": "smash",
+     "touches": "hollow metal",
+     "along": [],
+     "loud": "normal"
+    },
+    "work": "whittling wood",
+    "work loud": "soft",
+    "work beside": "",
+    "leisure": ""
+   }
+  }
+ },
+ "northerner-woman/blood-5": {
+  "concept": {
+   "id": "northerner-woman/blood-5",
+   "idle": "balances one razor petal on a gloved fingertip",
+   "sad": "plucks her last petal, letting it fall",
+   "leisure": "paints tiny roses on a wooden egg",
+   "rest": "sleeps upright, braided crown perfect, heels unlaced beside her",
+   "talk": "offers a petal between two fingers, mid-sentence",
+   "angry": "slowly crushes a rose in her gloved fist",
+   "surprised": "clutches her shredded gown closed, petals scattering wildly",
+   "celebrate": "whirls a folk dance, waving a silk handkerchief",
+   "work": "squeezes a glowing rose, dripping potion into a vial",
+   "walk": "lifts her skirt hem, petals trailing her free hand",
+   "blow": "snaps off a long glove, lashing petals forward"
+  },
+  "art": {
+   "id": "northerner-woman/blood-5",
+   "who": "Slavic woman, tall and willowy with long legs, copper-red braided crown over long straight hair, deep red off-shoulder ball gown, long blush gloves",
+   "idle": "She balances one upright crimson petal on a gloved fingertip, admiring it with a faint, lofty smile.",
+   "sad": "She holds out a bare rose stem and watches its last petal fall, heartbroken.",
+   "leisure": "She paints tiny roses on a wooden egg held up close, quietly absorbed.",
+   "rest": "She sleeps sitting upright on a low velvet stool, chin high, her heels unlaced beside her.",
+   "talk": "She offers a crimson petal between two fingers, speaking with proud, charming confidence.",
+   "angry": "She crushes a red rose in her raised fist, glaring with icy contempt.",
+   "surprised": "She staggers back clutching her shredded gown to her chest, wide-eyed, petals scattering everywhere.",
+   "torn": "the skirt ripped high up one thigh, one glove in shreds, the bodice edge frayed",
+   "celebrate": "She whirls in a folk dance, waving a silk handkerchief high, her skirt flying, beaming.",
+   "a": "She holds a glowing rose high above a small glass vial on a slim stand, calmly focused.",
+   "b": "She bends over the small glass vial on a slim stand, squeezing the glowing rose until it drips.",
+   "other": "",
+   "windup": "She coils far back to the left, a long silk glove swung high behind her, petals gathering round it.",
+   "attack": "She lunges far to the right, cracking the long silk glove like a whip, razor petals streaming off it.",
+   "carry": "Skirt hem lifted in the left hand",
+   "swing": "right",
+   "grip": "right hand",
+   "sounds": {
+    "attack": {
+     "start": "light swing",
+     "blow": "swarm",
+     "touches": "leaves",
+     "along": [
+      "cloth"
+     ],
+     "loud": "normal"
+    },
+    "work": "kneading or squeezing something wet",
+    "work loud": "soft",
+    "work beside": "",
+    "leisure": ""
+   }
+  }
+ },
+ "southerner-woman/doctor-6": {
+  "concept": {
+   "id": "southerner-woman/doctor-6",
+   "idle": "hugs her brass mortar, pouting sideways, blushing",
+   "sad": "turns an empty medicine bottle upside down",
+   "leisure": "paints fresh kohl using a tiny hand mirror",
+   "rest": "dozes sitting upright, cheek propped on the pestle",
+   "talk": "scolds with one finger, holding out a bitter spoonful",
+   "angry": "yanks her sash knot tight, glaring icily",
+   "surprised": "clutches her torn dress closed, bottles tumbling loose",
+   "celebrate": "hides a proud smile behind her red scarf",
+   "work": "pounds green herbs in her brass mortar",
+   "walk": "mortar on one hip, pestle over her shoulder",
+   "blow": "swings the heavy mortar two-handed into the chin"
+  },
+  "art": {
+   "id": "southerner-woman/doctor-6",
+   "who": "Desert woman, tall and willowy, sun-bronzed, with a high waist-long chestnut ponytail, long teal dress, wide red sash, red scarf and heavy brass mortar",
+   "idle": "She hugs her heavy brass mortar to her chest, pouting sideways and blushing.",
+   "sad": "She holds an empty medicine bottle upside down, watching the last drop fall, crestfallen.",
+   "leisure": "She paints fresh kohl along one eye, peering proudly into a tiny hand mirror.",
+   "rest": "She dozes sitting cross-legged, her cheek propped on the pestle standing in her mortar.",
+   "talk": "She scolds with one raised finger, sternly holding out a spoonful of bitter medicine.",
+   "angry": "She yanks the knot of her red sash tight with both hands, glaring icily.",
+   "surprised": "She clutches her torn dress closed, blushing and wide-eyed, as medicine bottles tumble from her sash.",
+   "torn": "the dress skirt up one thigh, one sleeve and the red scarf",
+   "celebrate": "She hides a proud, blushing smile behind her raised red scarf, the pestle held high.",
+   "a": "She kneels at her brass mortar, lifting the pestle high above her head with both hands, stern.",
+   "b": "She kneels at her brass mortar, driving the pestle down into the green herbs with both hands, stern.",
+   "other": "",
+   "windup": "She twists far back to the left, the heavy brass mortar gripped low behind her in both hands, scowling.",
+   "attack": "She swings the heavy brass mortar up to the right with both hands, lunging at full stretch, shouting.",
+   "carry": "Mortar on the left hip, pestle over the right shoulder",
+   "swing": "none",
+   "grip": "both hands",
+   "sounds": {
+    "attack": {
+     "start": "heavy swing",
+     "blow": "smash",
+     "touches": "hollow metal",
+     "along": [],
+     "loud": "normal"
+    },
+    "work": "pestle pounding in a mortar",
+    "work loud": "normal",
+    "work beside": "",
+    "leisure": ""
+   }
+  }
+ },
+ "westerner-woman/firearm-5": {
+  "concept": {
+   "id": "westerner-woman/firearm-5",
+   "idle": "cradles the six-barrelled pistol like a lapdog",
+   "sad": "turns her emerald choker over in her fingers",
+   "leisure": "picks a chocolate from a tiny ribboned box",
+   "rest": "rubs a stockinged foot, satin heels kicked off",
+   "talk": "beckons a confidence closer with one curled finger",
+   "angry": "smiles icily, snapping a black fan in two",
+   "surprised": "clutches torn lace to her chest, hair tumbling loose",
+   "celebrate": "waltzes with her pistol as the partner",
+   "work": "raises spyglass to thralls below, raps railing sharply",
+   "walk": "pistol against one shoulder, other hand lifting her train",
+   "blow": "fires all six barrels at once, skirt flying"
+  },
+  "art": {
+   "id": "westerner-woman/firearm-5",
+   "who": "Mature European woman of fifty, full-busted with a trim waist, silver upswept hair with one long loose wave, black lace gown, emerald choker",
+   "idle": "She cradles the six-barrelled pistol in her arms like a lapdog, smiling slowly at the viewer.",
+   "sad": "She stands with bowed head, turning her emerald choker over in her fingers, wistful.",
+   "leisure": "She lifts a chocolate from a tiny ribboned box, eyeing it with wicked delight.",
+   "rest": "She sits on a low stool, rubbing one stockinged foot, her satin heels kicked off, sighing with relief.",
+   "talk": "She leans forward and beckons with one curled finger, smiling as if sharing a secret.",
+   "angry": "She snaps a black fan in two with both hands, smiling icily.",
+   "surprised": "She reels back, clutching the torn lace to her chest, her silver hair tumbling loose, eyes wide.",
+   "torn": "one long lace sleeve, the side of the skirt, one black stocking",
+   "celebrate": "She waltzes with her upright pistol as her partner, skirt swirling, laughing warmly.",
+   "a": "She raises a closed spyglass high above a short wooden railing, smiling coolly at a slouching thrall.",
+   "b": "She raps the closed spyglass down on the short wooden railing, and the thrall jolts upright.",
+   "other": "thrall",
+   "windup": "She leans far back to the left, the six-barrelled pistol raised upright beside her head, smiling sweetly.",
+   "attack": "She lunges to the right, firing the six-barrelled pistol at arm's length, skirt flying, smiling sweetly.",
+   "carry": "Six-barrelled pistol against the right shoulder, left hand lifting her train",
+   "swing": "none",
+   "grip": "right hand",
+   "sounds": {
+    "attack": {
+     "start": "gun",
+     "blow": "stab",
+     "touches": "metal",
+     "along": [],
+     "loud": "loud"
+    },
+    "work": "knocking on wood",
+    "work loud": "normal",
+    "work beside": "",
+    "leisure": ""
+   }
+  }
+ }
+}

@@ -65,6 +65,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `SetDisposition` | not a thrall | set again |
 | `SetWords` | captive; over its length | set again; clear gives the written ones back |
 | `SetVoice` | captive | set again |
+| `SetSounds` (attack, work, beside, leisure, loudness; 3939, 3947) | captive; a name not in its list ([sound.md](../sound.md) "The finished lists") | set again; clear gives the written ones back |
 | `KeepLook`, `DropLook` | no drawn look waits | no: the old picture stays only if it was the cast's |
 | `AskLook`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice` | captive; one is already running for them; `AskSheet`: no kept splash. *Credit and connection are the session's to check* | `Drop` in Asks |
 | `SetOrientations` | | set again |
@@ -157,7 +158,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Moves, mods, passives, styles, elements | what each does in a fight | `v5/src/engine/fight` data, `docs/design/combat.md` |
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
 | Injuries | five kinds, attribute, four names each | `content.ts` `INJURY_KINDS` |
-| Biographies | **missing:** `data/pools/bios.json` holds examples only | B22, FT-172 |
+| Biographies without AI, joined from three parts (3953): the look's own line; a past, 3 for each background and archetype; why they joined, 100 to 200 for each `From` of a find, free and captive | **being written;** the content check refuses a source with fewer than 100, or a pair with fewer than 3 | B22, FT-172, E-0761 |
 | Lines of the 13 new archetypes and five dispositions | **missing** in part | B37 |
 
 **Trait shifts** (points of an attribute; mercs.md "Traits"):

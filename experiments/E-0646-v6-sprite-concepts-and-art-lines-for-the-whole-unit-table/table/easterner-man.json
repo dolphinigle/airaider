@@ -180,6 +180,55 @@
   }
  },
  {
+  "id": "alchemy-6",
+  "concept": {
+   "idle": "swirls one glowing flask, ignoring his admirers",
+   "sad": "watches the glow fade in a cupped flask",
+   "leisure": "paints a moonlit branch on a folding fan",
+   "rest": "dozes upright, cheek propped on silver-lined sleeve",
+   "talk": "offers a flask sideways, eyes still lowered",
+   "angry": "pours an elixir out slowly, staring coldly",
+   "surprised": "clutches slipping torn robes, silver hair tumbling loose",
+   "celebrate": "toasts the moon, hiding a smile behind sleeve",
+   "work": "pours glowing elixir from high flask to low",
+   "walk": "carries two flasks by their necks, one-handed",
+   "blow": "whips a weighted silk sleeve across the face"
+  },
+  "art": {
+   "who": "Chinese man, slender and graceful with narrow shoulders and long legs, waist-long straight moon-silver hair in a small pinned knot, wide-sleeved pale jade robes, glowing blue flasks",
+   "idle": "He idly swirls a glowing blue flask at his shoulder, coolly looking away from everyone.",
+   "sad": "He bows his head over a dimming flask cupped in both hands, quietly heartbroken.",
+   "leisure": "He paints a branch on an open folding fan with a fine brush, calmly absorbed.",
+   "rest": "He dozes sitting upright on a low stool, his cheek propped on his long sleeve, peaceful.",
+   "talk": "He holds out a glowing flask to the right, his face turned proudly aside, eyes lowered.",
+   "angry": "He pours a glowing elixir out onto the ground at arm's length, staring coldly at the viewer.",
+   "surprised": "He staggers back clutching his slipping torn robes, silver hair tumbling loose, lips parted in shock.",
+   "torn": "one long sleeve, the robe off one shoulder, and the outer robe's hem",
+   "celebrate": "He raises a glowing flask high to the sky, hiding a small smile behind his sleeve.",
+   "a": "He holds one flask high above his head and pours a long glowing stream into a low flask.",
+   "b": "He holds the same two flasks close together at his waist, the last glowing drops falling in.",
+   "other": "",
+   "windup": "He twists away to the left, his long weighted sleeve swept up high behind him, coldly focused.",
+   "attack": "He lunges far to the right and whips the long weighted sleeve out straight, icily disdainful.",
+   "carry": "Two glowing flasks by their necks, right hand",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "lash",
+    "touches": "cloth",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "pouring water",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
   "id": "animal-companion-1",
   "concept": {
    "idle": "shades his eyes beneath the eagle's spread wing",

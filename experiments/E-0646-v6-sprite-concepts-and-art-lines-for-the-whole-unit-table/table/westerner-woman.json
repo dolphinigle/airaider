@@ -3060,6 +3060,55 @@
   }
  },
  {
+  "id": "firearm-5",
+  "concept": {
+   "idle": "cradles the six-barrelled pistol like a lapdog",
+   "sad": "turns her emerald choker over in her fingers",
+   "leisure": "picks a chocolate from a tiny ribboned box",
+   "rest": "rubs a stockinged foot, satin heels kicked off",
+   "talk": "beckons a confidence closer with one curled finger",
+   "angry": "smiles icily, snapping a black fan in two",
+   "surprised": "clutches torn lace to her chest, hair tumbling loose",
+   "celebrate": "waltzes with her pistol as the partner",
+   "work": "raises spyglass to thralls below, raps railing sharply",
+   "walk": "pistol against one shoulder, other hand lifting her train",
+   "blow": "fires all six barrels at once, skirt flying"
+  },
+  "art": {
+   "who": "Mature European woman of fifty, full-busted with a trim waist, silver upswept hair with one long loose wave, black lace gown, emerald choker",
+   "idle": "She cradles the six-barrelled pistol in her arms like a lapdog, smiling slowly at the viewer.",
+   "sad": "She stands with bowed head, turning her emerald choker over in her fingers, wistful.",
+   "leisure": "She lifts a chocolate from a tiny ribboned box, eyeing it with wicked delight.",
+   "rest": "She sits on a low stool, rubbing one stockinged foot, her satin heels kicked off, sighing with relief.",
+   "talk": "She leans forward and beckons with one curled finger, smiling as if sharing a secret.",
+   "angry": "She snaps a black fan in two with both hands, smiling icily.",
+   "surprised": "She reels back, clutching the torn lace to her chest, her silver hair tumbling loose, eyes wide.",
+   "torn": "one long lace sleeve, the side of the skirt, one black stocking",
+   "celebrate": "She waltzes with her upright pistol as her partner, skirt swirling, laughing warmly.",
+   "a": "She raises a closed spyglass high above a short wooden railing, smiling coolly at a slouching thrall.",
+   "b": "She raps the closed spyglass down on the short wooden railing, and the thrall jolts upright.",
+   "other": "thrall",
+   "windup": "She leans far back to the left, the six-barrelled pistol raised upright beside her head, smiling sweetly.",
+   "attack": "She lunges to the right, firing the six-barrelled pistol at arm's length, skirt flying, smiling sweetly.",
+   "carry": "Six-barrelled pistol against the right shoulder, left hand lifting her train",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "gun",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "knocking on wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
   "id": "frost-1",
   "concept": {
    "idle": "lifts her silver birdcage to eye level, snow spilling",

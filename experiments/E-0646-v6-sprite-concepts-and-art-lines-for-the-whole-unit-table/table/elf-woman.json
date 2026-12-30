@@ -4212,6 +4212,57 @@
   }
  },
  {
+  "id": "magic-unorthodox-5",
+  "concept": {
+   "idle": "curtsies as floating knives fan out behind her",
+   "sad": "polishes one spotless knife over and over",
+   "leisure": "balances a sugar cube tower on her teacup",
+   "rest": "naps sitting upright, knives hovering in guard",
+   "talk": "presents a folded letter on a silver tray",
+   "angry": "slowly tightens one glove, knives turning point-first",
+   "surprised": "clutches her torn apron close, knives clattering down",
+   "celebrate": "twirls her petticoats inside a ring of knives",
+   "work": "dips a dull knife in potion, lifts it glowing",
+   "walk": "hands folded at apron, knives trailing in file",
+   "blow": "whisks her apron aside, sending the knives flying"
+  },
+  "art": {
+   "who": "Elf woman, curvy hourglass build, waist-long silver hair with full bangs, pointed ears, midnight blue maid's dress, white ruffled apron, floating silver knives",
+   "idle": "She sinks into a slow, graceful curtsy, silver knives fanned out behind her, serene.",
+   "sad": "Head bowed, she polishes one spotless silver knife with a cloth, quietly heartbroken.",
+   "leisure": "She sets one more sugar cube on the tall tower balanced on her teacup, delighted.",
+   "rest": "She naps upright on a small stool, hands folded, silver knives hovering around her.",
+   "talk": "She bows slightly and holds out a silver tray with a folded letter, politely attentive.",
+   "angry": "She slowly pulls one white glove tight, icy, her floating knives all pointing right.",
+   "surprised": "She clutches her torn apron to her chest, wide-eyed, as her knives tumble down around her.",
+   "torn": "apron ripped loose, one puffed sleeve torn off, skirt hem in tatters",
+   "celebrate": "She twirls on one toe inside a ring of silver knives, petticoats flaring, softly smiling.",
+   "a": "She bends over a small potion pot on a stand, dipping a dull knife into it.",
+   "b": "She stands tall at the small potion pot, lifting the glowing knife high above it, pleased.",
+   "other": "",
+   "windup": "She twists away to the left, gathering her apron hem back, knives massed high behind her.",
+   "attack": "She lunges and whisks her apron far out to the right, silver knives streaming ahead of it.",
+   "carry": "Hands folded at apron, knives trailing behind",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "liquid sloshing",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
   "id": "melee-natural-or-beast-1",
   "concept": {
    "idle": "trails her fingertips along the ghost leopard's spine",

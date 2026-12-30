@@ -144,5 +144,41 @@
   "kit": "a thin golden halo and several binding rings of holy light",
   "variant": "binding halo rings",
   "work": "Leadership: runs the company's household as steward, assigning duties and settling disputes"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Dragonkin golden-bell judge",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty dragonkin lady who looks down on everyone and passes holy judgement with her golden bell.",
+  "personality": "condescending, proud, elegant, decisive, principled",
+  "expression": "a cool, superior smile with lowered eyelids",
+  "face": "clear porcelain-fair skin, a proud adult face with a slim jaw, high sculpted cheekbones, a fine straight nose and full coral-red lips; bright emerald eyes with slit pupils beneath thin, haughty arched brows; platinum-blond hair in a high, full tail that spills to the hips in large glossy curls, with long loose locks framing the face; smooth ivory dragon horns with polished gold tips, raked back from the brow in one clean curve",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; clear porcelain-fair skin with no scales, long shapely legs, a long, heavy ivory dragon tail covered in glossy scales, thick at the base, with gold plates along the top",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "strapless slit gown under a coat worn as a cape",
+  "clothes": "a long white judge's coat with broad gold embroidered lapels, gold epaulettes and an emerald lining, worn over the shoulders like a cape with empty sleeves and held by a gold chain across the collarbones, over a strapless emerald satin gown with a firmly boned bodice and a gold-edged neckline, fitted to the waist beneath a wide gold belt, the long narrow skirt slit to mid-thigh on one side, white gloves above the elbow and gold heeled shoes",
+  "palette": [
+   [
+    "verdict white",
+    "#fdfdfb"
+   ],
+   [
+    "bell gold",
+    "#e0a92e"
+   ],
+   [
+    "emerald",
+    "#0b6e58"
+   ]
+  ],
+  "kit": "a large golden handbell with a white enamelled handle, which sends out bright rings of holy light",
+  "variant": "golden judgement bell",
+  "work": "Priest: rings the holy bell and hears oaths and confessions at the Shrine"
  }
 ]

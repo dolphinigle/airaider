@@ -3744,6 +3744,55 @@
   }
  },
  {
+  "id": "leadership-6",
+  "concept": {
+   "idle": "offers one small carved soldier, map under arm",
+   "sad": "lays a carved soldier down in his handkerchief",
+   "leisure": "whittles a tiny face onto a wooden soldier",
+   "rest": "sleeps sitting up, war map as his blanket",
+   "talk": "counts names off on his fingers, smiling warmly",
+   "angry": "slowly snaps the brass dividers shut, smiling icily",
+   "surprised": "clutches torn map to hips, silk shirt shredded",
+   "celebrate": "tosses his cravat high, bowing with a flourish",
+   "work": "pushes carved soldiers across the map with dividers",
+   "walk": "rolled map on shoulder, dividers in other hand",
+   "blow": "bows courteously, then lunges, stabbing with brass dividers"
+  },
+  "art": {
+   "who": "European man, athletic and strong-shouldered with a narrow waist, swept-back dark-gold hair, short trimmed beard, midnight blue waistcoat, white cravat, claret breeches",
+   "idle": "He holds out one small carved soldier to the viewer, rolled map under his arm, half-smiling.",
+   "sad": "He kneels and lays a small carved soldier down in his open handkerchief, head bowed in grief.",
+   "leisure": "He sits on a small stool, whittling a tiny carved soldier with a knife, quietly amused.",
+   "rest": "He sleeps sitting on the ground, chin on his chest, the war map over him as a blanket.",
+   "talk": "He counts off names on his raised fingers, leaning to the right with a warm smile.",
+   "angry": "He stands very straight and snaps the brass dividers shut before his chest, smiling icily.",
+   "surprised": "He jumps back, clutching the torn war map to his hips, lips parted and blushing.",
+   "torn": "silk shirt and waistcoat in shreds, breeches ripped open along one thigh",
+   "celebrate": "He bows low with one leg forward, flinging his white cravat high overhead, beaming.",
+   "a": "He leans far over a small map table, pushing a carved soldier to its far edge with the dividers.",
+   "b": "He stands upright at the small map table, drawing the carved soldier back towards him with the dividers.",
+   "other": "",
+   "windup": "He bows courteously, leaning back to the left, the big brass dividers drawn back high behind him.",
+   "attack": "He lunges far to the right, stabbing the big brass dividers forward at full stretch, coolly smiling.",
+   "carry": "Rolled map on the right shoulder, dividers in left hand",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "small wooden thing slides",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
   "id": "lightning-1",
   "concept": {
    "idle": "flicks his pelisse back, sabre sparkling at shoulder",

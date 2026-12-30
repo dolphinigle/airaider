@@ -1980,6 +1980,55 @@
   }
  },
  {
+  "id": "doctor-6",
+  "concept": {
+   "idle": "hugs her brass mortar, pouting sideways, blushing",
+   "sad": "turns an empty medicine bottle upside down",
+   "leisure": "paints fresh kohl using a tiny hand mirror",
+   "rest": "dozes sitting upright, cheek propped on the pestle",
+   "talk": "scolds with one finger, holding out a bitter spoonful",
+   "angry": "yanks her sash knot tight, glaring icily",
+   "surprised": "clutches her torn dress closed, bottles tumbling loose",
+   "celebrate": "hides a proud smile behind her red scarf",
+   "work": "pounds green herbs in her brass mortar",
+   "walk": "mortar on one hip, pestle over her shoulder",
+   "blow": "swings the heavy mortar two-handed into the chin"
+  },
+  "art": {
+   "who": "Desert woman, tall and willowy, sun-bronzed, with a high waist-long chestnut ponytail, long teal dress, wide red sash, red scarf and heavy brass mortar",
+   "idle": "She hugs her heavy brass mortar to her chest, pouting sideways and blushing.",
+   "sad": "She holds an empty medicine bottle upside down, watching the last drop fall, crestfallen.",
+   "leisure": "She paints fresh kohl along one eye, peering proudly into a tiny hand mirror.",
+   "rest": "She dozes sitting cross-legged, her cheek propped on the pestle standing in her mortar.",
+   "talk": "She scolds with one raised finger, sternly holding out a spoonful of bitter medicine.",
+   "angry": "She yanks the knot of her red sash tight with both hands, glaring icily.",
+   "surprised": "She clutches her torn dress closed, blushing and wide-eyed, as medicine bottles tumble from her sash.",
+   "torn": "the dress skirt up one thigh, one sleeve and the red scarf",
+   "celebrate": "She hides a proud, blushing smile behind her raised red scarf, the pestle held high.",
+   "a": "She kneels at her brass mortar, lifting the pestle high above her head with both hands, stern.",
+   "b": "She kneels at her brass mortar, driving the pestle down into the green herbs with both hands, stern.",
+   "other": "",
+   "windup": "She twists far back to the left, the heavy brass mortar gripped low behind her in both hands, scowling.",
+   "attack": "She swings the heavy brass mortar up to the right with both hands, lunging at full stretch, shouting.",
+   "carry": "Mortar on the left hip, pestle over the right shoulder",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "pestle pounding in a mortar",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
   "id": "draconic-1",
   "concept": {
    "idle": "cradles her little sea dragon like a baby",

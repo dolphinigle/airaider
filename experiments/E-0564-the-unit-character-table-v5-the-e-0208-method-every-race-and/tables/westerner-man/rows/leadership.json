@@ -198,5 +198,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "European gentleman commander",
+  "archetypeFamily": "gentleman",
+  "twist": "A polished, courteous European commander who plans every march over his war map and remembers every soldier's name.",
+  "personality": "courteous, composed, attentive, clever, honourable",
+  "expression": "a poised, charming half-smile with a steady gaze",
+  "face": "a European face, strikingly handsome and adult, fair skin, a straight refined nose, high cheekbones and a strong chiselled jaw under a short, neatly trimmed dark-gold beard; thick dark-gold hair combed back from the brow in a smooth wave; clear grey eyes under level brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tailored waistcoat over a fitted silk shirt",
+  "clothes": "a midnight blue double-breasted waistcoat with two rows of silver buttons, cut tight over his chest and nipped at the waist, a white silk shirt stretched close over his shoulders and arms with long sleeves and buttoned cuffs, a white silk cravat tied neatly at the throat with a small silver pin, close-fitting deep claret breeches, polished midnight blue knee boots with claret turned-down tops",
+  "palette": [
+   [
+    "midnight blue",
+    "#141c46"
+   ],
+   [
+    "silk white",
+    "#f8f8f6"
+   ],
+   [
+    "deep claret",
+    "#6e1530"
+   ]
+  ],
+  "kit": "a broad parchment war map drawn with ink hills, rivers and forests, a brass pair of map dividers and a few small carved wooden soldiers as markers",
+  "variant": "war map, brass dividers",
+  "work": "Leadership: plans the company's marches on the war map and gives each squad its duties",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]
