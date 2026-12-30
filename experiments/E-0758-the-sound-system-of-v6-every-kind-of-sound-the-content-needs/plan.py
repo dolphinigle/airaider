@@ -4,12 +4,12 @@ H = os.path.dirname(os.path.abspath(__file__)); e = html.escape
 STEPS = [('done', 'Demo', '20 people with their sounds, and the layered attacks.'),
  ('now', 'Read everything, make the full list of sounds', 'Opus reads the texts of everything below and picks sounds by name. The list grows as it reads.'),
  ('', 'New poses get their sounds at once', 'The AI that writes a person’s poses also picks the sounds, in the same answer. In the game too.'),
- ('', 'Mercs, thralls, enemies and envoys', 'The picks go into the pose tables we already have.'),
- ('', 'Curios, rooms, places, decorations and lands', 'The picks go into their tables too.'),
+ ('', 'Fill in the old ones: all 10,892 mercs, thralls, enemies and envoys', 'Everybody who already has poses gets their sounds written into the pose tables. The picks come from the reading in step 2, with the names of the finished list.'),
+ ('', 'Fill in the rest: curios, rooms, places, decorations and lands', 'The same, into their own tables.'),
  ('', 'The recordings', 'Each sound on the list: we have it, we find it in a free library, or we make it.')]
 NEXT = [('Finish the reading.', ''), ('Join the new names.', 'When Opus finds nothing that fits, it writes a new name. Names for the same sound become one. A name only one or two things want is replaced by the nearest sound.'),
  ('Show you the full list, here.', 'Every sound, how many things use it, some examples, and whether we have it, can find it or must make it.'), ('You cut, rename and add.', 'No recording is looked for before that.'),
- ('Change the prompt that writes poses.', 'I try it on 10 new people and show you what it picks.')]
+ ('Change the prompt that writes poses.', 'I try it on 10 new people and show you what it picks.'), ('Fill in the old ones.', 'Then I show you 20 by chance.')]
 P, A = 'people', 'ambience'
 KINDS = [('Mercs and thralls', '6,212', 'Attack, work, now and then ambience at leisure', 'Elf shipwright: she whacks a mallet onto an iron to close a spurting crack', [('Attack', 'heavy swing, stab, metal with wood, normal'), ('Struck', 'cloth'), ('Work', 'hammer on metal, normal'), ('Beside it', 'trickle or fountain'), ('Leisure', 'quiet')]),
  ('Envoys', '72', 'The same as mercs', 'Dragonkin knight in black plate: she lets a long contract fall open', [('Attack', 'heavy swing, chop, metal with cloth, loud'), ('Struck', 'metal'), ('Work', 'page or letter unfolded, soft'), ('Leisure', 'quiet')]),
