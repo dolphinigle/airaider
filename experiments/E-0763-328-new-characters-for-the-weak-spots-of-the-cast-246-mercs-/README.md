@@ -28,6 +28,8 @@ Add only (point 3802): nobody finished changes. The instructions: unit-art.md (q
 
 Four of the 328, drawn before the table is approved, on the designer's word: `pilot/lines.json` (their lines, locked: `new.py` never rewrites them). `python3 -B draw_pilot.py rows | splash | prompts`, then `./draw.sh ID` (Codex subscription). It writes the full rows, the moment and the prompt the way E-0758 `new10.py` and E-0707 did. Pictures: `raw/pics`; shown on the tab "Pilot splashes" of the page of E-0762 (`newtab.py`, `pilot()`). Haiku: no broken limb, no text, nobody childlike; the slender wolfkin woman came out fuller than slender and looks past the viewer. The designer: "looks fine" (point 4005); all four stay.
 
+The wolfkin wood splitter was mended after it (point 4026): a loose flap of her trousers beside the thigh read as a third leg. Haiku, asked for legs, counted two boots and passed it three times; asked "is there any shape in the colour of her trousers that could be mistaken for a leg?" it has something to find, so ask it that way. Mended by one edit of the picture (`prompts/wolfkin-woman~athletics-6-fix.txt`), the rest unchanged; the first one is `raw/pics/...-threelegs.png`, a fresh drawing `...-new.png`.
+
 ## Result
 
 The table is whole (30 December 2026), on the tab "New characters" of https://claude.ai/artifact/EEmRMet3cKyGhQWk6X99aH, approved (point 4023) on condition that mix and variety hold; the checks after that yes are in here.
