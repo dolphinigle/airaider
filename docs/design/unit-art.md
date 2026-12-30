@@ -611,7 +611,7 @@ AGAIN=1 bash add.sh id ..                         the same person drawn or writt
 | 4 | **A close-up of every weapon:** the outline of its blade, head or point. The glow lies down its middle, never on the handle | Haiku outlines, code places | glow circles |
 | 5 | **What sways** (hair, a cape, a tail): a strict rule, at most two things; each is cut out, bent as in the game, and looked at once more. What looks wrong stays still | Haiku | loose pieces |
 | 6 | **The picture pairs** (work A and B, wind-up and attack) are laid on each other so that nobody jumps | code, from the part Haiku says stays in place | the shifts |
-| 7 | **Sound:** read from the texts too, by Opus; the poser gives it for a unit drawn in play ([sound.md](sound.md), points 3922, 3925) | Opus | one sound a picture |
+| 7 | **Sound:** read from the texts too, by Opus, in a run of its own ([E-0758](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/README.md)); which pictures have one and how loud: [sound.md](sound.md), points 3928 to 3933. The poser gives it for a unit drawn in play | Opus | a sound for the attack and the work, ambience for leisure |
 
 - **The drawing wins** where it differs from the columns; what it leaves out and the columns know, code fills in.
 - **Enemies and envoys** go through the same questions; their marks also get a second look, and a wrong one is asked once more.
