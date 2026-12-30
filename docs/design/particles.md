@@ -309,7 +309,7 @@ All 29 abilities of the game, for mercs and enemies alike.
 | Mercs and thralls | held, struck, poured, others, in the air, heard; which effects; the attack (section 3) | [effect-points.md](effect-points.md): body, hands, ends of weapons, trails, eyes, what hangs, each effect's place |
 | Envoys | the same (the designer: "envoys only the sprite i think and its just a merc sprite so use the same rule") | the same, on the sprite only |
 | Enemies | the same | the same, for their own layout |
-| Quest rooms | which effects | each effect's place, size, colour, strength. Nothing sways: the wall behind it would bend too (point 3806) |
+| Quest rooms | which effects | each effect's place, size, colour, strength. Nothing sways, except one great sail or flag cut out of its picture (point 3917) |
 | Fort rooms | which effects; which run only while somebody works | the same as quest rooms; in other seasons only what differs |
 | Curios | which effects before and after; what each skill sets off | only pictures where the table names one that is not marked yet; marks the table does not know are dropped |
 | Decorations | done: drawn and marked by v5's names ([decorations.md](decorations.md), point 3790) | nothing more; the old names are read by the table below |
@@ -527,7 +527,7 @@ The details:
 | breeze | 1 | outdoors where it is windy: a lookout, a mountain pass, a ship at sea |
 | strong | 1.7 | a windstorm |
 
-The Gate has only the player's flag, no cloth of its own (point 3908: [flag-art.md](flag-art.md)). Each fort room's wind: E-0755 `plan.json`; each quest room's: `quest.json`. Outdoors the weather may raise it, up to strong in a storm (C); indoors it never does. **Quest rooms:** only the obvious ones, 89 of 4,320 (point 3906). **Sprites, and pictures drawn during the game:** the piece is cut out along its black outline (E-0744 `swaylook.py`, `swaycut.py`).
+The Gate has only the player's flag, no cloth of its own (point 3908: [flag-art.md](flag-art.md)). Each fort room's wind: E-0755 `plan.json`; each quest room's: `quest.json`. Outdoors the weather may raise it, up to strong in a storm (C); indoors it never does. **Quest rooms:** only where one great sail or flag is what the picture is about (point 3917): so far the Sea king's shell ship (q137-r12) and the fish sail of the Floating town gate (q327-r1). **Sprites, and pictures drawn during the game:** the piece is cut out along its black outline (E-0744 `swaylook.py`, `swaycut.py`).
 - **What a curio gets** (point 3811): only what its text says in words that can be quoted ("hot steam shooting out"), or fire, smoke, steam, embers, lava and glow that are plainly painted and pass a strict look. What a thing could do, or does when touched, is no reason: most curios are still. (E-0744 `curio2.py`.)
 - **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
 - **Rooms in another season:** a list of their own, under the picture's name (`watchtower-t1-winter`). `layer: "front"`: it lies on the room's front picture. `on`: the thing it comes from, for people who read the file.
