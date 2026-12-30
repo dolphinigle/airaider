@@ -158,7 +158,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Moves, mods, passives, styles, elements | what each does in a fight | `v5/src/engine/fight` data, `docs/design/combat.md` |
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
 | Injuries | five kinds, attribute, four names each | `content.ts` `INJURY_KINDS` |
-| Biographies without AI, joined from three parts (3953): the look's own line; a past, 3 for each background and archetype; why they joined, 100 to 200 for each `From` of a find, free and captive | **being written;** the content check refuses a source with fewer than 100, or a pair with fewer than 3 | B22, FT-172, E-0761 |
+| Biographies without AI, joined from three parts (3953): the look's own line; a past, 3 for each background and archetype, each with its style, the exact job, which becomes the background as shown ("Soldier: city guard") (3956); why they joined, 100 to 200 for each `From` of a find, free and captive | **being written;** the content check refuses a source with fewer than 100, or a pair with fewer than 3 | B22, FT-172, E-0761 |
 | Lines of the 13 new archetypes and five dispositions | **missing** in part | B37 |
 
 **Trait shifts** (points of an attribute; mercs.md "Traits"):
