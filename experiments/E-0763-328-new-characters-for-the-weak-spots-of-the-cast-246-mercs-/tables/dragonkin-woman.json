@@ -21,8 +21,8 @@
 "nature": "domineering, charming, sharp-eyed, proud, secretly lonely",
 "face": "sweet smile, cool judging eyes",
 "body": "voluptuous",
-"clothing": "revealing: one-shouldered magenta satin dress, huge puffed sleeve, cleavage slash, honey-gold quilted waist, short-fronted skirt, fur stole",
-"colours": "deep magenta #b0127e, honey gold #d9a021, snow white #f3eff2",
+"clothing": "revealing: high-collared black velvet coat-dress, wide diamond neckline opening, bare back, mid-thigh side slits, honey-gold buttons, magenta lining",
+"colours": "lacquer black #1f1a22, honey gold #d9a021, deep magenta #b0127e",
 "variant": "jewelled court rapier, scalloped shell-shaped buckler",
 "look": "clear deep brown skin; honey-blonde hair in big glossy curls swept over one shoulder; polished black sabre-curved horns with gold tips, a heavy black dragon tail with a neat crest along the top, thick at the base; violet slit-pupilled eyes",
 "mark": "-"
@@ -35,8 +35,8 @@
 "nature": "reckless, impulsive, fearless, warm, quickly sorry",
 "face": "wild open grin, eyes blazing",
 "body": "curvy",
-"clothing": "skimpy: a bare-legged high-cut cobalt hide leotard, low neckline, cut-out sides, singed edges, flame-orange hip sash",
-"colours": "cassowary cobalt #1f4fc4, flame orange #f2601d, soot black #26242a",
+"clothing": "skimpy: one long flame-orange striped cloth wound firmly round the bust, crossing her bare waist into a short side-knotted skirt",
+"colours": "flame orange #f2601d, cassowary cobalt #1f4fc4, soot black #26242a",
 "variant": "grown cassowary with a tall horn crest",
 "look": "clear warm brown skin; bright turquoise hair, shoulder-length, thick, choppy and windblown in every direction; short sharp matt black horns raked back, a heavy cobalt dragon tail with a row of orange-tipped spikes, thick at the base; vivid yellow slit-pupilled eyes",
 "mark": "-"
@@ -58,15 +58,15 @@
 "faith-5": {
 "id": "faith-5",
 "for": "lusty",
-"who": "A lusty, flushed dragonkin wedding priestess who blesses lovers loudly and fights with a heavy crimson marriage cord.",
+"who": "A lusty dragonkin wedding priestess who binds enemies with blessed vow cords and flirts boldly with every one.",
 "family": "lusty",
-"nature": "lusty, frank, breathless, bold, warm",
-"face": "deeply flushed, parted lips, inviting smile",
+"nature": "lusty, bold, frank, teasing, shameless",
+"face": "deep flush, bitten lower lip, inviting eyes",
 "body": "curvy",
-"clothing": "skimpy: a raspberry velvet string bikini edged in ivory altar lace, long narrow olive prayer stole, bare legs",
-"colours": "raspberry #c2255c, altar ivory #f4ead6, olive leaf #75803a",
-"variant": "long blessed crimson marriage cord weighted with gold rings, loud wedding vows",
-"look": "clear light olive skin with a deep flush over the cheeks and nose; black-cherry hair in loose, tumbling curls to the waist with small fig leaves tucked in; smooth rose-gold horns sweeping low and back, a heavy raspberry dragon tail with smooth glossy scales, thick at the base; warm amber slit-pupilled eyes",
+"clothing": "skimpy: low-cut poppy-red satin bikini, gold ring clasps at bust and hips, long open powder-lilac priestly stole, bare legs",
+"colours": "poppy red #d6322f, powder lilac #cdb4dc, old gold #b98a2f",
+"variant": "long red silk wedding vow cord, a heavy blessed gold ring at each end",
+"look": "clear pale peach skin with a hot flush over the cheeks and nose; jet-black hair, waist-length, in heavy loose waves, half pinned up and slipping down; smooth pearl-white horns sweeping back in a long low curve, a heavy pearl-white dragon tail with smooth scales, thick at the base; deep rose slit-pupilled eyes",
 "mark": "-"
 },
 "thrall-blood-3": {
@@ -136,17 +136,17 @@
 "thrall-melee-unorthodox-3": {
 "id": "thrall-melee-unorthodox-3",
 "for": "Charmer",
-"who": "A charming dragonkin swindler who flirts with guards and rivals alike and swings a long copper bed-warmer.",
-"family": "trickster",
-"nature": "charming, flirtatious, quick-witted, playful, calculating",
-"face": "slow warm smile, one eyebrow raised",
+"who": "A silver-tongued dragonkin billiard player who flirts with every guard for favours and fights with her heavy cue.",
+"family": "schemer",
+"nature": "charming, flirtatious, persuasive, playful, calculating",
+"face": "slow warm smile, one brow raised, half-lidded eyes",
 "body": "curvy",
-"clothing": "worn-out, revealing: lagoon-green backless halter waistcoat-dress, deep V, copper buttons, short pleated skirt, cream frill, one darned stocking",
-"colours": "faded lagoon green #5f9a8c, worn cream #e3d6b8, dulled copper #b06a3c",
-"restraint": "light: a pair of plain hide wrist cuffs, not joined",
-"keepsake": "a small brass room key on a cord at her waist",
-"look": "clear golden tan skin; apricot hair in a glossy, side-swept, chin-length bob of deep waves; smooth cream horns sabre-curved back with copper-coloured tips, a heavy coral dragon tail with smooth glossy scales, thick at the base; bright leaf-green slit-pupilled eyes",
-"variant": "long-handled copper bed-warmer with a heavy lidded pan",
-"before": "A grand-inn hostess who charmed rich guests out of fortunes"
+"clothing": "worn-out, revealing: faded felt-green satin dress, one long sleeve, other shoulder bare, laced waist cutouts, mid-thigh slit, ivory lining",
+"colours": "faded felt green #5d8764, worn ivory #ddd2b8, dulled raspberry #a24a66",
+"restraint": "none",
+"keepsake": "-",
+"look": "clear golden olive skin; rose-gold hair, long and sleek, parted deep on one side, tucked behind one ear and falling to the waist; slim polished dark red horns curving up and back in one smooth line, a heavy dark red dragon tail covered in smooth scales, thick at the base; bright green slit-pupilled eyes",
+"variant": "long, heavy wooden billiard cue with a thick brass butt",
+"before": "A billiard hustler who charmed rich nobles out of fortunes"
 }
 }

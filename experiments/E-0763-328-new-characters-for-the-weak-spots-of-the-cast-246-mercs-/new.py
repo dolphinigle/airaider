@@ -214,6 +214,7 @@ def asrow(t, i, x):
     h = x['clothing'].split(':', 1)[1].strip(); return {'kind': kindof(x), 'name': f'{x["look"]}', 'twist': x['who'], 'personality': x['nature'], 'expression': x['face'], 'clothes': h, 'disposition': x['for'] if kindof(x) == 'thrall' else '', 'restraint': x.get('restraint', '')}
 def grade(ts):
     """the new one graded beside the finished looks of the group, with the grader of look-likes; what the group had stays as it was graded"""
+    import importlib.util as iu; sp = iu.spec_from_file_location('llm', os.path.dirname(os.path.abspath(L.__file__)) + '/llm.py'); m_ = iu.module_from_spec(sp); sp.loader.exec_module(m_); sys.modules['llm'] = m_  # the grader's own llm.py: the unit table has loaded E-0553's, of the same name
     GR = L.load('grades'); f = ME + '/grades.json'; out = json.load(open(f)) if os.path.exists(f) else {}; H = {}
     for t in ts:
         for i, x in drafts(t).items():
@@ -242,6 +243,33 @@ def weak():
         t, i = k.split('/'); d = drafts(t)
         if v['own'] < 3 and i in d and d[i]['for'] == v['for']: N[t][i] = f'a reader who saw only the nature, face and clothes gave this person {v["own"]} of 4 as "{v["for"]}" ("{WHO[kindof(d[i])][v["for"]]}"). Make that personality plain in the sentence, nature, face and way of dressing.'
     print({t: list(n) for t, n in N.items()}); [remake(t, n, 'weak') for t, n in N.items()]
+def fix(f):
+    """{table: {id: note}} from a file: those lines made new"""
+    N = json.load(open(f))[TAB]; remake(TAB, N, 'fix')
+def blind(old='', look=''):
+    """the honest test (30 December 2026): the grader above is told a thrall's disposition ("Drawn as ..."), and asks about one name at a time. Here a reader sees sentence, nature, face and clothes, no label, and picks the three likeliest names from the whole list. blind old: as many finished thralls, for comparison; a second word 'look': only face and clothes, what a picture shows"""
+    import random; random.seed(763); P_ = []
+    if old:
+        for k, v in G.items():
+            if '/thrall-' in k: P_ += [(i, r['disposition'], ('' if look else f"{r['twist']} Nature: {r['personality']}. ") + f"Face: {r['expression']}. Wears: {r['clothes']} Held by: {r['restraint'] or 'nothing'}") for i, r in v if L.OLD.get(r['disposition'], r['disposition']) in {d['name'] for d in L.DISP}]
+        P_ = random.sample(P_, 82)
+    else: P_ = [(f'{t}/{i}', x['for'], ('' if look else f"{x['who']} Nature: {x['nature']}. ") + f"Face: {x['face']}. Wears: {x['clothing'].split(':', 1)[1].strip()}" + (f" Held by: {x['restraint']}" if kindof(x) == 'thrall' else '')) for t in TABLES for i, x in drafts(t).items()]
+    random.shuffle(P_); J_ = []
+    for th in (0, 1): q = [p for p in P_ if ('/thrall-' in p[0]) == bool(th)]; J_ += [(th, q[a:a + 21]) for a in range(0, len(q), 21)]
+    def one(j):
+        th, q = j; W = L.DISP if th else L.ARCH; low = {d['name'].lower(): d['name'] for d in W}
+        s = 'You know anime and game characters well. Each numbered line describes one person of a fantasy game: ' + ('captives who fight in the arena. Each was made to show one disposition' if th else 'mercenaries. Each was made to show one archetype') + ' of this list. Say which one, from how the person is, looks and behaves: your three likeliest, best first, names exactly as in the list.\n\nTHE LIST\n' + '\n'.join(f"- {d['name']}: {d['who']}" for d in W)
+        def go():
+            txt, _ = U.ask(s, '\n'.join(f'{n + 1}. {p[2]}' for n, p in enumerate(q)) + '\n\nOne line each, nothing else: the number, a colon, three names split by " | ".', effort='low'); o = {}
+            for m in re.finditer(r'^\s*(\d+)\s*[:.]\s*(.+)$', txt, re.M): o[int(m[1])] = [low.get(z.strip(' *').lower(), '?' + z.strip()) for z in m[2].split('|')]
+            assert set(o) == set(range(1, len(q) + 1)) and all(len(z) == 3 for z in o.values()), len(o); return o
+        o = U.tries(go, f'blind {th} {len(q)}'); return {p[0]: {'for': L.OLD.get(p[1], p[1]), 'said': o[n + 1]} for n, p in enumerate(q)}
+    with cf.ThreadPoolExecutor(4) as ex: R = {k: v for r in ex.map(one, J_) for k, v in r.items()}
+    json.dump(R, open(f'{ME}/blind{"-old" if old else ""}{"-look" if look else ""}.json', 'w'), indent=0, ensure_ascii=False)
+    for th in (0, 1):
+        V = [v for k, v in R.items() if ('/thrall-' in k) == bool(th)]
+        if V: print('finished' if old else 'new', 'thralls' if th else 'mercs', len(V), '| first guess right', sum(v['said'][0] == v['for'] for v in V), '| in the three', sum(v['for'] in v['said'] for v in V))
+    if not old: [print('  missed', k, '| for', v['for'], '| read as', v['said']) for k, v in R.items() if v['for'] not in v['said']]
 def check():
     tot = {g: C_.Counter() for g in ('man', 'woman')}; n = 0; fam = {g: C_.Counter() for g in tot}; W = C_.Counter()
     for t in TABLES:
@@ -250,5 +278,5 @@ def check():
     v = C_.defaultdict(list); [v[x['variant'].lower()].append(f'{t}/{i}') for t in TABLES for i, x in drafts(t).items()]; print('one weapon or tool twice:', {k: x for k, x in v.items() if len(x) > 1})
 if __name__ == '__main__':
     os.makedirs(os.path.realpath(ME + '/raw'), exist_ok=True); c = A[0]
-    try: {'draft': lambda: draft(TAB), 'review': lambda: review(TAB), 'cross': lambda: cross(A[1], A[2] if len(A) > 2 else ''), 'grade': lambda: grade(A[1:] or TABLES), 'weak': weak, 'check': check, 'show': show}[c]()
+    try: {'draft': lambda: draft(TAB), 'review': lambda: review(TAB), 'cross': lambda: cross(A[1], A[2] if len(A) > 2 else ''), 'grade': lambda: grade(A[1:] or TABLES), 'weak': weak, 'fix': lambda: fix(A[2]), 'blind': lambda: blind('old' if 'old' in A else '', 'look' if 'look' in A else ''), 'check': check, 'show': show}[c]()
     except U.Dry: print('dry run, prompt in', os.environ['DRY'])
