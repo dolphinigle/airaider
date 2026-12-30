@@ -9,16 +9,16 @@ CSS = '''.pick{display:flex;flex-wrap:wrap;gap:12px 20px;margin:18px 0 0}.pick l
 .p{display:grid;gap:44px;margin-top:22px}.p article{max-width:1000px}.p img{width:100%}.p h2{border:0;padding:0;margin:12px 0 0}.p .for{color:var(--hot);font-weight:700;margin:4px 0 0}.p p{margin:4px 0 0;max-width:68ch}.p .d{color:var(--dim)}'''
 JS = '''<script>{const q=s=>[...document.querySelectorAll(s)],a=document.getElementById('who'),b=document.getElementById('kind');const go=()=>{let n=0;for(const s of q('#new section[data-t]')){let k=0;for(const c of s.querySelectorAll('article')){c.hidden=!!(b.value&&c.dataset.k!==b.value);k+=!c.hidden}s.hidden=!!(a.value&&s.dataset.t!==a.value)||!k;if(!s.hidden)n+=k}document.getElementById('cnt').textContent=n+' people'};a.onchange=b.onchange=go;go()}</script>'''
 def pilot():
-    import base64, io; from PIL import Image
-    R, S, L = (json.load(open(f'{ME}/pilot/{f}.json')) for f in ('rows', 'splash', 'lines'))
-    for i in [l.strip().replace('~', '/') for l in open(ME + '/raw/draw-first.txt')]:  # the first nine of the bulk
-        t, k = i.split('/'); x, y, l = (json.load(open(f'{ME}/{d}/{t}.json'))[k] for d in ('rows', 'concepts', 'tables'))
-        if os.path.exists(f"{ME}/raw/pics/{i.replace('/', '~')}.png"): R[i], S[i], L[i] = x, y, l
-    o = ''; up = lambda s: s[:1].upper() + s[1:]
-    for i, r in R.items():
-        b = io.BytesIO(); Image.open(f"{ME}/raw/pics/{i.replace('/', '~')}.png").convert('RGB').save(b, 'WEBP', quality=88); l = L[i]
-        o += f'<article><img src="data:image/webp;base64,{base64.b64encode(b.getvalue()).decode()}" alt="Splash and four faces of the {esc(r["name"])}" width="1254" height="1254"><h2>{esc(r["name"])}</h2><p class="for">{"Thrall, " if "before" in l else "Merc, "}{esc(l["for"])}; {BODY.get(l["body"], up(l["body"])).lower()} body</p><p>{esc(r["twist"])}</p><p class="d">{esc(re.sub("^Dynamic action shot: ", "", S[i]["pose"]).rstrip("."))}. {esc(S[i]["place"].rstrip("."))}.</p></article>'
-    return f'<div id="pilot" role="tabpanel" aria-labelledby="t-pilot"><p class="lead">{len(R)} of the 328 new characters: the four pilots, then the first of the full run, one of each race. Drawn in the same way as the finished cast: the splash with its four faces (neutral, happy, angry, shocked). The magenta is cut away in the game.</p><div class="p">{o}</div></div>'
+    """20 of the finished splashes by chance, none seen before: the pictures stand beside the page as p/ID.webp"""
+    import random, shutil; from PIL import Image
+    seen = {l.strip().replace('~', '/') for l in open(ME + '/raw/draw-first.txt')} | set(json.load(open(ME + '/pilot/splash.json'))); OUT = glob.glob(ME + '/../E-0762-*')[0] + '/raw/page/p'; shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
+    A = {f'{os.path.basename(f)[:-5]}/{i}': x for f in sorted(glob.glob(ME + '/rows/*-*.json')) for i, x in json.load(open(f)).items()}; have = [i for i in A if i not in seen and os.path.exists(f"{ME}/raw/pics/{i.replace('/', '~')}.png")]
+    pick = random.Random(4046).sample(have, 20); o = ''; up = lambda s: s[:1].upper() + s[1:]
+    for i in pick:
+        t, k = i.split('/'); r = A[i]; x, l = (json.load(open(f'{ME}/{d}/{t}.json'))[k] for d in ('concepts', 'tables')); n = i.replace('/', '-'); Image.open(f"{ME}/raw/pics/{i.replace('/', '~')}.png").convert('RGB').save(f'{OUT}/{n}.webp', quality=88)
+        o += f'<article><img src="p/{n}.webp" loading="lazy" alt="Splash and four faces of the {esc(r["name"])}" width="1254" height="1254"><h2>{esc(r["name"])}</h2><p class="for">{"Thrall, " if "before" in l else "Merc, "}{esc(l["for"])}; {BODY.get(l["body"], up(l["body"])).lower()} body</p><p>{esc(r["twist"])}</p><p class="d">{esc(re.sub("^Dynamic action shot: ", "", x["pose"]).rstrip("."))}. {esc(x["place"].rstrip("."))}.</p></article>'
+    print('by chance:', *pick)
+    return f'<div id="pilot" role="tabpanel" aria-labelledby="t-pilot"><p class="lead">All {len(A)} new characters are drawn. These are 20 of them by chance: the splash with its four faces (neutral, happy, angry, shocked). The magenta is cut away in the game.</p><div class="p">{o}</div></div>'
 JS2 = JS.replace("'who'", "'iwho'").replace("'kind'", "'ikind'").replace("'cnt'", "'icnt'").replace('#new ', '#ideas ')
 def ideas(title, race):
     """the tab "Picture ideas": what each splash and its four faces will show, before anything is drawn"""
@@ -30,7 +30,7 @@ def ideas(title, race):
             o += f'<article data-k="{k}"><h3>{esc(r["name"])}</h3><p class="for">{esc(up(r.get("disposition") or r["archetypeFamily"]))}{" · drawn in the pilot" if f"{t}/{i}" in PI else ""}</p><p class="d">{esc(r["twist"])}</p><p><b>Picture:</b> {esc(x["pose"].rstrip("."))}. {esc(x["place"].rstrip("."))}.</p><ul class="f">{F}</ul></article>'
         o += '</div></section>'
     opt = ''.join(f'<option value="{t}">{nm}</option>' for t, nm in names.items())
-    return f'<div id="ideas" role="tabpanel" aria-labelledby="t-ideas"><p class="lead">What the splash of each new character will show, and the four faces beside it. In red stands the personality. You accepted these; they are being drawn now, and the first are in the tab "First splashes".</p><div class="pick"><label>People<select id="iwho"><option value="">All</option>{opt}</select></label><label>Mercs or thralls<select id="ikind"><option value="">Both</option><option value="merc">Mercs</option><option value="thrall">Thralls</option></select></label></div><p class="lead" id="icnt" aria-live="polite"></p>{o}</div>'
+    return f'<div id="ideas" role="tabpanel" aria-labelledby="t-ideas" hidden><p class="lead">What the splash of each new character will show, and the four faces beside it. In red stands the personality. You accepted these; they are drawn, and 20 of them are in the tab "New splashes".</p><div class="pick"><label>People<select id="iwho"><option value="">All</option>{opt}</select></label><label>Mercs or thralls<select id="ikind"><option value="">Both</option><option value="merc">Mercs</option><option value="thrall">Thralls</option></select></label></div><p class="lead" id="icnt" aria-live="polite"></p>{o}</div>'
 STYLE = r'(northern|western|eastern|southern|elven|orcish|orc|catfolk|wolfkin|dragonkin)(?: (?:dress|clothes|style))?'
 def plain(look, wear):
     """the short codes at the end of a human's look (body hair, style of dress) in plain words"""
