@@ -125,4 +125,5 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C35 | **More than one view a land** | with free credits (pt 3078) |
 | C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C36 | **Colour-blind support, fewer effects in crowded fights** | when needed (FT-033) |
+| C51 | **A couple's child, raised by the fairies:** expecting, the birth, the return as a grown merc; about ten events to write after the category events, the rules built with Relations | [events.md](design/events.md) "A couple's child" (pt 3997, FT-181) |
 | C50 | **Older ideas:** long-lasting world events such as a war between factions; Enemy at the Gates; foes that aim past the front merc; quest mods that set the weather; a difficulty with a rarer Market | FT-041, FT-024, FT-026, FT-032, FT-100 |

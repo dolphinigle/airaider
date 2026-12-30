@@ -1553,3 +1553,8 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 - *Looked up by Claude, nothing tried:* Gemini's pages name no sound effects (speech, and Lyria for music); Lyria's 30-second clip ($0.04) or the sound of an Omni video (about $0.07 a second) might still do. Made for effects: ElevenLabs (plans from about $6 a month, needed for commercial use; about $0.12 a minute, sources differ) and Stable Audio (reported free to download, its free licence up to $1M revenue a year). Check the licences at the source first. Claude can't hear: the designer judges new sounds.
 - **Widened to all content (point 3910):** sprites, enemies, rooms, places and decorations in the same pass; how it runs: [sound.md](design/sound.md) Part B.
 - **Done 2026-12-30** (E-0758, point 3977): the lists, the picks for all content and the 463 recordings: [sound.md](design/sound.md) Part B.
+
+## FT-181: A couple's child, raised by the fairies (the designer, 2026-12-30)
+
+- **The designer:** "a married man/female couple can get a pregnancy, which queues two events: in 9 months a birth event, and in 16 years a coming of age event"; then "magically grown or something"; "ok lets do this. it should also add a very strong compaitblity bonus making it difficult to get divorced when pregnant".
+- The design: [events.md](design/events.md), "A couple's child, raised by the fairies" (D-1103 point 3997). To write: about ten events and the small news, after the category events. To build: with Relations in v6.
