@@ -271,6 +271,8 @@ Pools that feed pictures (thrall looks, expressions, work poses) are the art doc
 
 A new archetype, background, foe type, fighting style, good, relic kind, location type, temperament or trade gets its own lines in every pool keyed by that kind, before it ships. Add it to its data file (`archetypes.json`, `content.ts`, `foes.json`, `locations.json`, `ledger.json`); the specs read their keys from there. Then, from `v5`, for each pool the registry keys by that kind: `npx tsx ../tools/pools.mts write <pool> '^<key>$' --nothink`, read it with `show <pool> 20 '^<key>$'`, and `merge <pool>`. `list` shows every pool with a key unwritten. A key with no lines deals nothing and shows nothing offline.
 
+**A new way for a unit to join** (a source on a find: today quest, Inn or Captive Market, faction, Prestige, event, request) **needs its 100 to 200 "why they joined" sentences, for free people and for captives, before it ships; a new background or archetype needs 3 pasts for each pair it makes** (D-1103 point 3953; writer: E-0761 `pilot3.py`).
+
 ## 4c. Seeding a story (E-0543, D-1103 point 1628)
 
 For a text that tells what happened to someone, deal **who they are** (the facts the engine rolled) and **a loose theme of three vague parts** (what happened; who or what it involved; how it turned out), each from its own list of 500, and ask for a one-line summary before the text in the same call. Loose keywords alone came back as a list, fixed story beats as a stitched drama, and whole ready-made situations did not fit the person; a fourth part, or a part that is a whole sentence, is quoted back. "As a game wiki would write it" gives plain words.

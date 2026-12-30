@@ -27,6 +27,23 @@ B22 / FT-172 (D-1103 points 3689, 3951): the game without AI needs a huge number
 - **Still weak in p2:** thralls' stories end too often in "sold to pay a debt" (about 10 of 24), and several mercs' in "had to leave to find other work".
 - Shown to the designer: https://claude.ai/artifact/9KmR7o1tFP2ZxoQeSZAEMA (18 of the 20 people; two have no picture in the splash folder). **Not accepted yet.**
 
+## The designer's shape: past, present, reason (point 3952)
+
+Past from the background trait, present from the picture, reason for joining from the ticket, each picked by chance.
+
+- `fits.py`, 300 cast lines by chance (177 mercs, 123 thralls), read by Opus low: 264 tell nothing of a past, 34 hint at one, 2 tell a story. So the table is no background story by itself.
+- `present.py`, the same 300: does the line work unchanged as the present sentence of somebody just met? **Mercs 138 of 177 (78%), thralls 49 of 123 (40%).** Most of the thralls' failures (61 of 74) speak of the household, the arena or fellow thralls. Over the table (3,606 mercs, 2,583 thralls) that is about 2,350 lines to write again.
+- **The designer's order: description, past, why they joined.** With the description first, lines that touch on the past are fine, and Claude's own reading of the 113 failing lines leaves about 15 of 177 mercs and 50 of 123 thralls that really need a change, so roughly 1,350 in the table. Most need only the false half cut or swapped ("... and keeps the other fighters laughing"); a few do not open as "NAME is a ...". A past sentence must open with He or She, never the name.
+- The ticket keeps enough: quest and place, Inn, market, faction, Prestige, event, request (v6 Finds.md, `From`).
+- `ppr.py`: 12 people joined from two short shared lists and their own line. They read as whole stories. Weak: the past is a little general.
+- `join.py`, tried just before (three sentences of each person's own, or their own first and two shared): the shared middles had nothing to do with the person; the person's own joined well but need writing for all 6,189.
+
+## The settled shape and its pilot (point 3953)
+
+Description (the picture's line, **unchanged: no rewriting**), then the past (3 for every pair of background and archetype, never the disposition), then why they joined (100 to 200 for each join source). `pilot3.py`: 10 people with 3 pasts each, 12 join sources (6 free, 6 captive) with 12 reasons each; all 174 sentences read by Claude: no broken joins found. 193 of the 6,189 lines do not open as "A ..."; they stand as they are, without the name. $0.37, 46 s for 30 pasts.
+
+For the bulk: 38 x 165 = 6,270 pairs, 18,810 pasts, about $75 and two hours at four at once; the join reasons about $5.
+
 ## Next
 
-The designer's word on the tone, the length and three for each person. Then: deal the ways of being captured, so that no one way repeats; a batch of about 100 to look at; the bulk; a reader over all of it for the same idea coming back.
+The designer's word on the ten. Then the pasts (one call a background and ten archetypes) and the join reasons (100 a call, so that no idea comes back); a reader over all of it for the same idea coming back.
