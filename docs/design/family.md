@@ -89,7 +89,7 @@ The designer: "player (avatar) can also get married and player can choose their 
 5. **Children only when the player wants them: the switch "Try for a child" on the Character screen** (the designer, 4009). Off: no chance of a pregnancy. On: the same chance as for the mercs, outside their limits. *Claude's:* off at the start; shown once the avatar is married to somebody of the other gender; switching it off changes nothing about a child already on the way.
 - **Marriage is for mercs only** (the designer, 4007: "marriage is mercs only, you cant marry thralls"): no thrall or captive can be the Love Interest, and none marries anybody.
 - *Claude's:* only a single merc can be chosen, never kin (rule 1); while chosen, that merc has no other romance.
-- **The same gender too** (the designer, 4006: "yes player can marry samge gender"). *Claude's:* the merc's orientation has to fit (straight, gay, bisexual; an asexual merc can be chosen by nobody), and the card says why when it does not; their wedding is n0134, as for two mercs of one gender (4010).
+- **The same gender too** (the designer, 4006: "yes player can marry samge gender"). *Claude's:* the merc's orientation has to fit (straight, gay, bisexual; an asexual merc can be chosen by nobody), and the card says why when it does not; the wedding events have a story for two men and one for two women (4011).
 
 ## The events
 
@@ -99,9 +99,9 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Birth | man or woman × people, of the child | 18 |
 | First birthday, the child is sent away | people of the child | 9 |
 | Return | man or woman × people, of the child | 18 |
-| Wedding | people of the husband × people of the wife; the same for mercs and the player (point 4010). Two men or two women: n0134 "the wedding", written | 81 |
+| Wedding | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); they replace n0134 | 45 |
 
-**207 events, not written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
+**171 events, not written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
 
 ## What the engine must do
 
