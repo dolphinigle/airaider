@@ -43,6 +43,11 @@ Embassy 4 (nine banners and the drapes between them, one row), Laundry 3 (15 of 
 - **Kinds:** `find.py list` asks every room once and gives each cloth a kind (`raw/list`); `find.py again ROOM..` looks at half a room at a time. 404 rooms read. 23 rooms whose text names banners have none in the picture (looked at twice).
 - **`plan.py` -> `plan.json`:** 44 rooms sway, 261 pieces: 27 faint, 10 light, 7 breeze. The rest hangs as curtains, or lies over something.
 
+**All of them (point 3906: "buildings and quest rooms go ahead i think"):**
+
+- **Fort rooms:** 44 have cloth that could sway; 6 are shut in the rock and have no wind, so 38 are done (`todo.txt`): 32 faint, 5 light, 1 breeze. `go.sh` does everything, log `raw/go.log`.
+- **Quest rooms:** 89 in `quest.json`, all open to the air: light, or breeze where the text is windy. `go-quest.sh [ids]`; `rooms.py` holds what differs (size, picture; the open sky is laid on magenta before Codex gets it). The first six: q347-r1 q087-r2 q192-r8 q004-r11 q191-r2 q057-r1; look at them before the rest.
+
 ## Verdict
 
 The method holds. Waiting for the designer's eye.

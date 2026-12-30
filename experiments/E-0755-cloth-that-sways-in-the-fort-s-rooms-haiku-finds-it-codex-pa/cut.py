@@ -2,8 +2,8 @@
   python3 -B cut.py ROOM..  -> raw/cut/<room>.json for swayplay.js, raw/cut/<room>-{edge,plate}.png to look at"""
 import sys, os, json, glob; H = os.path.dirname(os.path.abspath(__file__)); S7 = glob.glob(H + '/../E-0744-*')[0]; sys.path.insert(0, S7); sys.argv, A = sys.argv[:1], sys.argv[1:]
 from sway import *; from swaytail import lines; from make import rows; import importlib.util as IU; _q = IU.spec_from_file_location('opn', glob.glob(S7 + '/../E-0651-*/open.py')[0]); OP = IU.module_from_spec(_q); _q.loader.exec_module(OP)      # cuts the magenta outdoors as in the accepted rooms
-W, HH = 1774, 887; F9 = glob.glob(H + '/../E-0691-*/raw/final')[0]; H = os.path.dirname(os.path.abspath(__file__)); os.makedirs(H + '/raw/cut', exist_ok=True)
-WIND = json.load(open(H + '/wind.json'))      # how hard the draught blows in each room: 1 = the Laundry
+H = os.path.dirname(os.path.abspath(__file__)); import rooms as RM; W, HH = RM.W, RM.HH; os.makedirs(H + '/raw/cut', exist_ok=True)
+WIND = json.load(open(H + '/wind.json')) if RM.SET == 'fort' else {k: v['wind'] for k, v in json.load(open(H + '/quest.json')).items()}      # how hard the draught blows in each room: 1 = the Laundry
 def clean(p):
     """small specks of the key colour that the outdoors left in a finished picture, filled from around them"""
     q = p.astype(int); x = np.minimum(q[..., 0], q[..., 2]) - q[..., 1]; m = (x > 55) & (q[..., 2] > 135) & (abs(q[..., 0] - q[..., 2]) < 60) & (q[..., 3] > 20); lab, n = nd.label(nd.binary_dilation(m, iterations=1), np.ones((3, 3))); z = np.bincount(lab.ravel()); z[0] = 0; m = (z[lab] > 0) & (z[lab] < 700); m |= nd.binary_dilation(m, iterations=3) & (x > 25) & (q[..., 2] > 100)
@@ -17,7 +17,7 @@ def fill(m, most=2500):
     lab, n = nd.label(~m); z = np.bincount(lab.ravel()); z[0] = 0; return m | ((lab > 0) & (z[lab] < most))
 def poly(p): im = Image.new('L', (W, HH), 0); ImageDraw.Draw(im).polygon([tuple(q) for q in p], fill=255); return np.asarray(im) > 0
 def cut(r):
-    game = Image.open(f'{H}/../../v6/fort/rooms/{r}.webp').convert('RGBA'); a = np.asarray(Image.open(f'{F9}/{r}.png').convert('RGB')); b = np.asarray(Image.open(f'{H}/raw/pics/{r}.png').convert('RGB')); assert a.shape == b.shape == (HH, W, 3), (a.shape, b.shape); mv = shift(a, b)
+    game = Image.open(RM.path(r)).convert('RGBA'); a = np.asarray(Image.open(RM.base(r)).convert('RGB')); b = Image.open(f'{H}/raw/pics/{r}.png').convert('RGB'); b = np.asarray(b if b.size == (W, HH) else b.resize((W, HH), Image.LANCZOS)); assert a.shape == b.shape == (HH, W, 3), (a.shape, b.shape); mv = shift(a, b)
     if mv != (0, 0): b = np.roll(b, (mv[1], mv[0]), (0, 1))
     D = nd.gaussian_filter(np.abs(a.astype(np.float32) - b).sum(2), 1.2); R = rows(r); PO = [poly(o['outline']) for o in R]; un = np.any(PO, 0); away = nd.distance_transform_edt(~un); far = away > 40; low = float(np.clip(np.percentile(D[far], 96), 40, 95)); print(r, 'moved', mv, '| rest of the room changed by', round(float(D[far].mean() / 3), 1), 'of 255 | threshold', round(low))
     # the difference is the cloth with its black line and its shadow; low comes from the noise of this very pair. Further than 34 px from what Haiku drew only plain changes count
@@ -25,7 +25,7 @@ def cut(r):
     diff = ~shade & nd.binary_opening((D > low) & (away < 34) | (D > 2 * low) & (away < 90), iterations=1); lab, n = nd.label(diff); z = np.bincount(lab.ravel()); z[0] = 0; diff = fill(nd.binary_closing(np.pad(z[lab] > 60, 12, 'edge'), iterations=4)[12:-12, 12:-12])
     # in the last 8 pixels the drawn black line decides: a shadow or a glow falls away
     d, _ = lines(Image.fromarray(np.dstack([a, np.full((HH, W), 255, np.uint8)]))); M = np.zeros((HH, W), np.int32); M[nd.binary_erosion(np.pad(diff, 9, 'edge'), iterations=8)[9:-9, 9:-9]] = 1; M[~nd.binary_dilation(diff, iterations=2)] = 2; m = nd.watershed_ift((np.clip(d, 0, 1) * 200).astype(np.uint8), M, np.ones((3, 3))) == 1; m |= nd.binary_dilation(m) & (a.max(2) < 90)
-    front = np.any([nd.binary_opening(p & ~diff & (nd.distance_transform_edt(p) > 5), iterations=3) for p in PO], 0) & (D < low * .7); GA = np.asarray(game); sky = (GA[..., 3] < 128).sum() > 500; GA = clean(GA) if sky else GA; m &= ~nd.binary_dilation(GA[..., 3] < 200, iterations=1); lab, n = nd.label(nd.binary_opening(m, iterations=2), np.ones((3, 3)));      # no sky between two sheets
+    front = np.any([nd.binary_opening(p & ~diff & (nd.distance_transform_edt(p) > 5), iterations=3) for o, p in zip(R, PO) if not o.get('rough')] or [np.zeros((HH, W), bool)], 0) & (D < low * .7); GA = np.asarray(game); sky = (GA[..., 3] < 128).sum() > 500; GA = clean(GA) if sky else GA; m &= ~nd.binary_dilation(GA[..., 3] < 200, iterations=1); lab, n = nd.label(nd.binary_opening(m, iterations=2), np.ones((3, 3)));      # no sky between two sheets
     G, hole, g = [], np.zeros((HH, W), bool), a.copy(); yy, xx = np.mgrid[0:HH, 0:W]
     for k, s in enumerate(nd.find_objects(lab), 1):      # cloths that touch are one piece: a wave passes along the row, so nothing opens between two of them
         q = lab == k; own = [o for o, p in zip(R, PO) if (p & q).sum() > .25 * p.sum() or (p & q).sum() > .5 * q.sum()]

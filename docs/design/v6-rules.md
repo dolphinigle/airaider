@@ -136,6 +136,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The game is ready for translation. No text is part of a picture.** (1106, 2804)
 - **Nothing the player does may lag. This is one of v6’s main principles.** *v5: Buying tiles and placing workers lag.* (1326, 2209, 3740)
 - **Pictures that look drawn on paper never have effects: the world map, the title screen, woodcuts.** (3822)
+- **Hanging cloth sways: flags, sails, washing. Curtains and chains never do. The wind indoors is faint at most; light outdoors, breeze where it is windy, strong in a windstorm.** (3901, 3906)
 
 ## Already in v5, and staying
 

@@ -3,11 +3,18 @@
 import sys, os, glob, json, re; H = os.path.dirname(os.path.abspath(__file__)); V = glob.glob(H + '/../E-0738-*')[0]; Y = glob.glob(H + '/../E-0737-*')[0]; EN = glob.glob(H + '/../E-0654-*')[0]; A = sys.argv[1:]; sys.argv = sys.argv[:1]; sys.path[:0] = [V]; os.chdir(V)
 import fxlib as F, question as Qm; from concurrent.futures import ThreadPoolExecutor as X; from PIL import Image; from fxlib import montage, call, js
 CUT = H + '/raw/units/cut/'; ROW = {'enemy': ['idle', 'hurt', 'debuffed', 'cry']}
+GEN = '/mnt/work/airaider/1/v5/public/img/gen/'
 def frames(u):
+    if u.startswith('gen_'):
+        o = {}
+        for p in [q for q in ('idle', 'talk', 'sad', 'rest', 'leisure', 'hurt', 'work', 'victory') if os.path.exists(f'{GEN}{u[4:]}/u-{q}.webp')][:5]: S = Image.open(f'{GEN}{u[4:]}/u-{p}.webp').convert('RGBA'); o[p] = S.crop(S.getchannel('A').point(lambda v: 255 * (v > 20)).getbbox())
+        return o
     if '--' not in u: return {p: Image.open(f'{CUT}{u}-{p}.png').convert('RGBA') for p in ROW['enemy']}
     m = json.load(open(f'{Y}/raw/cut2/{u}.json'))['frames']; S = Image.open(f'{Y}/raw/cut2/{u}.png').convert('RGBA'); return {p: S.crop(tuple(m[p]['box'])) for p in list(m)[:5]}
 PL = json.load(open(Y + '/raw/people.json'))
 def who(u):
+    if u.startswith('gen_'): j = json.load(open(f'{GEN}{u[4:]}/look.json')); j = j.get('input') or {}
+    if u.startswith('gen_'): return 'A person of a mercenary company.' if not j else f"{j['race']} {j['gender']}, {j.get('background')}. Gear: {j.get('weapon')}."
     if '--' in u: p = PL[u.replace('--', '/', 1)]; return f"{p['name']}. Gear: {p.get('kit')}."
     for f in glob.glob(EN + '/drawn/*.json'):
         d = json.load(open(f))

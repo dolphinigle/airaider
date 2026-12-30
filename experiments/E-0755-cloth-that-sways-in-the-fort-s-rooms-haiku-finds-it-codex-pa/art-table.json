@@ -1,6 +1,10 @@
 {
  "table": "table.json",
- "reader": "",
+ "reader": "Claude, 2026-12-30: every room and piece of plan.json read; curtains, cloth that lies over something and six rooms shut in the rock taken out",
+ "approved": {
+  "point": 3906,
+  "words": "buildings and quest rooms go ahead i think"
+ },
  "pilot": {
   "ids": [
    "embassy-t4",

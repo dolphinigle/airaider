@@ -515,7 +515,19 @@ The details:
 | `seconds` | how long one swell of a breathing glow lasts, set for each glow by itself; left out, the game draws one between 2.6 and 7.2, a start of its own, and a second, slower swell (1.5 to 2.5 times as long, about a quarter as strong) over it, always the same for the same glow (point 3814) |
 | `motion` | what moves by itself: `sway` from its `pivot` (`top` or `bottom`), or `turn` with its cut-out parts, as in [decorations.md](decorations.md) |
 
-- **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room, unless the cloth itself is cut out of it and the place behind filled in (a flag, point 3896; E-0744 `sway.py`). **Painted pictures that are not sprites** (buildings, quest rooms, lands; point 3898): Haiku finds the cloth, Codex paints the picture again without it, the difference of the two is the cloth, and it waves in front of the new one: how, step by step, in E-0755. **What sways** (point 3901): flags, banners, ribbons, sails, washing on a line; **never curtains or drapes** ("its a curtain not a flag"), nor awnings, tablecloths, a towel over a barrel. **Every room has its own wind:** still 0, faint .35, light .65, breeze 1, strong 1.7 (E-0755 `plan.json`: halls faint, the open and the draughty light, laundries and lookouts breeze); the weather multiplies it (C). **Quest rooms:** only the obvious ones. **Sprites, and pictures drawn during the game:** the piece is cut out along its black outline (E-0744 `swaylook.py`, `swaycut.py`).
+- **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room, unless the cloth itself is cut out of it and the place behind filled in (a flag, point 3896; E-0744 `sway.py`). **Painted pictures that are not sprites** (buildings, quest rooms, lands; point 3898): Haiku finds the cloth, Codex paints the picture again without it, the difference of the two is the cloth, and it waves in front of the new one: how, step by step, in E-0755. **What sways** (points 3901, 3906): flags, banners, ribbons, sails, washing on a line. **Never** curtains and drapes ("its a curtain not a flag"), awnings, tablecloths, a towel over a barrel, nor anything heavy: a hanging chain, keys, a bell ("its heavy not meant to sway"). On people and enemies only a tail, a cape or cloak, a ponytail, braid or long hair, the long end of a scarf or sash, a ribbon, a loincloth; coats with their hems and linings, sleeves, manes and fur stay still. Fewer is better.
+
+**The wind** (point 3906), one of five for every place:
+
+| Wind | Strength | Where |
+|---|---|---|
+| none | 0 | indoors where no air comes in: shut rooms in the rock |
+| faint | .35 | indoors: the most any room inside may have |
+| light | .65 | outdoors, on a day without wind |
+| breeze | 1 | outdoors where it is windy: a lookout, a mountain pass, a ship at sea |
+| strong | 1.7 | a windstorm |
+
+Each fort room's wind: E-0755 `plan.json`; each quest room's: `quest.json`. Outdoors the weather may raise it, up to strong in a storm (C); indoors it never does. **Quest rooms:** only the obvious ones, 89 of 4,320 (point 3906). **Sprites, and pictures drawn during the game:** the piece is cut out along its black outline (E-0744 `swaylook.py`, `swaycut.py`).
 - **What a curio gets** (point 3811): only what its text says in words that can be quoted ("hot steam shooting out"), or fire, smoke, steam, embers, lava and glow that are plainly painted and pass a strict look. What a thing could do, or does when touched, is no reason: most curios are still. (E-0744 `curio2.py`.)
 - **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
 - **Rooms in another season:** a list of their own, under the picture's name (`watchtower-t1-winter`). `layer: "front"`: it lies on the room's front picture. `on`: the thing it comes from, for people who read the file.
