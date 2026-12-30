@@ -42,6 +42,7 @@ def prompts():
     for i, r in R.items():
         t = open(P + i + '.txt').read(); s = S[i]
         if re.search(r'\b(carr\w+|haul\w*|lift\w*|balanc\w+|climb\w*)\b', s['text']) and re.search(r'\b(logs?|beams?|planks?|poles?|ladders?)\b', s['text']): t = t.replace('\n\nThe people: ', ' ' + X.STIFF + '\n\nThe people: ', 1)
+        if i == 'kp19-4': assert ' Nobody else is in the picture.' in t; t = t.replace(' Nobody else is in the picture.', ' Everybody else in the picture is a skeleton.')
         t = t.replace('\n\nThe people: ', '\n\n' + FLAG + '\n\nThe people: ', 1) if FLAG not in t else t; assert not re.search(r'\{\w', t) and 'her own figure' not in t, (i, t); open(P + i + '.txt', 'w').write(t)
     dump(O + 'gate.json', [dict(id=i, concept=f"{S[i]['title']}: {S[i]['text']}", artConcept=f"{r['place']}; {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; behind: {r['behind']} {r['others']}; {r['mood']}; {r['hour']}; {r['view']}") for i, r in R.items()])
     dump(O + 'art-table.json', dict(table='gate.json', reader=f'A fresh Opus reader, 2026-12-30: {m} mended.', approved=dict(point=4003, words='i want images for them')), 0); print(len(R), 'prompts, mended', m)

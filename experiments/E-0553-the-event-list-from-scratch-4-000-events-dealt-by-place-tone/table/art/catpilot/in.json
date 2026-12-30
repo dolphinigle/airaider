@@ -1,0 +1,362 @@
+[
+ {
+  "id": "kp01-4",
+  "why": "A building makes more. envoy's office. our {envoy's office} has an envoy: {A}",
+  "about": "Our {envoy's office}: Envoys win the favor of the factions here. Something happens at work that makes it put out more.",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "The Wedding Is Saved",
+  "text": "Two noble families fought over who should pay for a wedding, until {A}, our envoy, made them share. Now all their guests want to meet her, and she makes us twice as many friends this week."
+ },
+ {
+  "id": "kp02-3",
+  "why": "A building makes more. farm. our {farm} has a farmer: {A}",
+  "about": "Our {farm}: Farmers grow vegetables, grain, flax, fruit, flowers and smokeleaf. Something happens at work that makes it put out more.",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "The Phoenix Burned Here",
+  "text": "A phoenix burned to ash on our {farm}, and rose again at dawn. {A} dug the warm ash into every field. Its magic lasts six weeks, and until then we harvest twice as much."
+ },
+ {
+  "id": "kp03-4",
+  "why": "A building makes less. training hall. our {training hall} has a trainer: {A}",
+  "about": "Our {training hall}: Trainers teach your mercs here. Something happens at work that makes it put out less.",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "A Week Without Lessons",
+  "text": "{A}, our trainer, was sure that nobody could beat her, and promised her class a week off if somebody did. A young merc won at once. The {training hall} teaches almost nothing this week."
+ },
+ {
+  "id": "kp04-3",
+  "why": "A building makes less. quarry. our {quarry} has a miner: {A}",
+  "about": "Our {quarry}: Miners dig stone, ore, salt, coal and gems. Something happens at work that makes it put out less.",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Lava in the Tunnels",
+  "text": "Deep in our {quarry}, {A} felt the rock grow hot, and shouted for everybody to run. Lava filled every tunnel behind them. It needs three weeks to cool, and nothing can be dug until then."
+ },
+ {
+  "id": "kp05-4",
+  "why": "Favour up. catfolk bazaar",
+  "about": "The Catfolk Bazaar (A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.). Something happens between us and its people, and the whole faction likes us better.",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Road Is Open Again",
+  "text": "A robber baron had closed the only road to the Catfolk Bazaar, and for a month no caravan got through. Our mercs took his tower in one night, and the catfolk like us a good deal better."
+ },
+ {
+  "id": "kp06-3",
+  "why": "Favour up. eastern empire. {A} is a calm merc",
+  "about": "The Eastern Empire (A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.). Something happens between us and its people, and the whole faction likes us better. It comes from what one merc of ours, {A}, does because of who they are: choose one pers",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "He Sat Still for Needles",
+  "text": "A physician from the Eastern Empire showed her pupils where healing needles go. {A}, the calmest merc we have, let them practise on him. The physician was grateful, and her people like us a little better."
+ },
+ {
+  "id": "kp07-4",
+  "why": "Favour down. northern jarldom",
+  "about": "The Northern Jarldom (Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast.). Something happens between us and its people, and the whole faction likes us less.",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Wrong Pass",
+  "text": "We gave the Northern Jarldom our word to hold a pass against an army of the dead, but our squad went to the wrong one. Three towns fell, and the whole north is furious with us."
+ },
+ {
+  "id": "kp08-3",
+  "why": "Favour down. western kingdom. {A} is a lazy merc",
+  "about": "The Western Kingdom (An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Only One Side Brushed",
+  "text": "{A}, lazy as ever, brushed only one side of a knight's horse for the Western Kingdom's royal parade. The King sat on the other side. His whole kingdom likes us a little less now."
+ },
+ {
+  "id": "kp09-4",
+  "why": "A land's good week. Forest",
+  "about": "One land of this kind: forest. The game puts one of these in the place of the black woods: the black woods, the great trees, the fairy woods, the spider woods. Something happens there, and people in that land pay more gold for every quest.",
+  "v": 4,
+  "who": "men and women",
+  "title": "No Taxes This Week",
+  "text": "The king is so happy about his wedding that nobody in the black woods has to pay taxes this week. The villagers there have money to spare for once, and pay more for every quest."
+ },
+ {
+  "id": "kp10-3",
+  "why": "A land's good week. Coast",
+  "about": "One land of this kind: coast. The game puts one of these in the place of the grey coast: the grey coast, the white cliffs, the palm coast. Something happens there, and people in that land pay more gold for every quest.",
+  "v": 3,
+  "who": "men and women",
+  "title": "The Spring of Youth",
+  "text": "In the grey coast a spring has begun to flow that makes old people young. Rich visitors pour in from every country until it dries up in three weeks, and quests there pay more gold."
+ },
+ {
+  "id": "kp11-4",
+  "why": "A land in danger. Mountains",
+  "about": "One land of this kind: mountains. The game puts one of these in the place of the ice mountains: the ice mountains, the high peaks, the red canyons. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+  "v": 4,
+  "who": "men and women",
+  "title": "Clouds on Every Path",
+  "text": "Thick clouds hang over every path in the ice mountains this week. Beasts and robbers can come very close before anybody sees them. All enemies there are harder to fight, so travellers pay more for our help."
+ },
+ {
+  "id": "kp12-3",
+  "why": "A land in danger. Desert",
+  "about": "One land of this kind: desert. The game puts one of these in the place of the oasis dunes: the oasis dunes, the lost desert. Something happens there that makes every enemy in that land stronger, whoever they are, and so the clients there pay more.",
+  "v": 3,
+  "who": "men and women",
+  "title": "Drums from the Tomb",
+  "text": "Grave robbers opened the tomb of an old war god in the oasis dunes. For two weeks his drums will sound every night, and all enemies who hear them grow stronger. Frightened people there pay us more."
+ },
+ {
+  "id": "kp13-4",
+  "why": "Work in a faction's region counts more. orc horde",
+  "about": "The Orc Horde: Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business. Something happens because of which the Orc Horde is more grateful than usual for every quest we do in its region. At least one quest there is sure to be on our board.",
+  "v": 4,
+  "who": "men and women",
+  "title": "New Deeds for the Drummers",
+  "text": "The war-drummers of the Orc Horde need new deeds for their big drum night. So all the orcs will hear about every job we do in their region this week, and like us more for it."
+ },
+ {
+  "id": "kp14-3",
+  "why": "Work in a faction's region counts more. southern isles",
+  "about": "The Southern Isles: Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade. Something happens because of which the Southern Isles are more grateful than usual for every quest we do in their region. At least one quest there is sure to be on our board.",
+  "v": 3,
+  "who": "men and women",
+  "title": "Three Hundred Pirate Ships",
+  "text": "The biggest pirate fleet in history has surrounded the Southern Isles, and their allies are three weeks away. Until they arrive, the islanders are far more grateful than usual for every quest we do there."
+ },
+ {
+  "id": "kp15-4",
+  "why": "All quests come from one faction. elven woods",
+  "about": "The Elven Woods: The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses. Something happens because of which every quest on our board this week comes from the Elven Woods.",
+  "v": 4,
+  "who": "men and women",
+  "title": "She Won Our Whole Board",
+  "text": "An emissary of the Elven Woods had many jobs for us. Our captain bet her our whole board that she could not beat him at chess. She did, so every quest this week is theirs."
+ },
+ {
+  "id": "kp16-3",
+  "why": "All quests come from one faction. dragon throne",
+  "about": "The Dragon Throne: Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it. Something happens because of which every quest on our board this week comes from the Dragon Throne.",
+  "v": 3,
+  "who": "men and women",
+  "title": "Two Houses Want Us",
+  "text": "Two proud houses of the Dragon Throne are rivals, and neither wants the other to hire us. Both kept sending us quests until our board was full. This week we have quests from nobody else."
+ },
+ {
+  "id": "kp17-4",
+  "why": "A bounty on one enemy. vampires",
+  "about": "Vampires: Mostly old noble families who drink blood, pale and elegant, with fangs and red eyes. They are served by many thralls, living people with bite marks on the neck and a collar who guard them and feed them, a few werewolves and a few giant bats. They live like royalty, with balls, hunts and theatre, and treat ordinary people as servants and as food. They sleep in coffins by day. Somebody has a reason to want them beaten now, and pays for it.",
+  "v": 4,
+  "who": "men and women",
+  "title": "A Vampire Hires Us",
+  "text": "A pale servant knocked at midnight with a heavy purse. His mistress, an old vampire, wants a rival family of vampires gone. She pays us extra for every quest against them this week."
+ },
+ {
+  "id": "kp18-3",
+  "why": "A bounty on one enemy. insects",
+  "about": "Insects: Mostly giant insects, such as wasps, beetles and mantises, with many giant spiders and a few arachne: beautiful, clever women with the body of a spider. They nest in webs, hives and burrows, and drag home everything that they can eat. Somebody has a reason to want them beaten now, and pays for it.",
+  "v": 3,
+  "who": "men and women",
+  "title": "The Town Is Sinking",
+  "text": "Giant ants have dug so many tunnels under a town that the houses are sinking. The mayor wants to save the rest, so she pays extra for quests against giant insects this week."
+ },
+ {
+  "id": "kp19-4",
+  "why": "An enemy on the rise. skeletons",
+  "about": "Skeletons: Mostly the bare bones of old warriors, priests and kings, with some skeleton beasts, a few monsters built out of the bones of many dead, such as a walking wall of skulls, and a few necromancers: pale living people who raise the dead and command them. Most still guard a tomb or a battlefield and obey orders given hundreds of years ago. Something happens that makes them stronger everywhere, and clients pay more to whoever still fights them.",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Dead King's Crown",
+  "text": "A necromancer has put on the crown of a long-dead king, and now all skeletons fight as one army. The crown's magic lasts two weeks, and quests against the stronger skeletons pay more."
+ },
+ {
+  "id": "kp20-3",
+  "why": "An enemy on the rise. wolfkin tribes",
+  "about": "The Wolfkin Tribes: Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them. Something happens that makes them stronger everywhere, and clients pay more to whoever still fights them.",
+  "v": 3,
+  "who": "men and women",
+  "title": "Meat for Two Weeks",
+  "text": "The Wolfkin Tribes have killed a whole herd of bison, so nobody has to look for food for two weeks. All their hunters go raiding instead, so they are stronger, and quests against them pay more."
+ },
+ {
+  "id": "kp21-4",
+  "why": "A skill book. Roguery",
+  "about": "The skill is Roguery (sneaking, locks, pockets, tricks). A real book about it comes to us, and one of ours can learn from it.",
+  "v": 4,
+  "who": "men and women",
+  "title": "A Beginner on Our Wall",
+  "text": "Before dawn our guards caught a thief stuck halfway up our wall. It was his first burglary, and he had brought a handbook. We kept the book, and one of us can learn climbing and sneaking from it."
+ },
+ {
+  "id": "kp22-3",
+  "why": "A skill book. Doctor",
+  "about": "The skill is Doctor (treating wounds and sickness). A real book about it comes to us, and one of ours can learn from it.",
+  "v": 3,
+  "who": "men and women",
+  "title": "The Soup That Cured Him",
+  "text": "A travelling doctor told us that nothing cures a cold. Our cook's soup cured his overnight, so he swapped her his book about sickness for the recipe. One of us can learn from it."
+ },
+ {
+  "id": "kp23-4",
+  "why": "A skill week. Animal Handling. at least one of us knows Animal Handling",
+  "about": "The skill is Animal Handling (calming, riding and keeping animals). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Wagon Horses Fell Ill",
+  "text": "All our wagon horses fell ill at once. Everybody of ours who is good with animals fed them by hand and walked them day and night. The horses recovered, and their helpers learned a lot."
+ },
+ {
+  "id": "kp24-3",
+  "why": "A skill week. Melee. at least one of us knows Melee",
+  "about": "The skill is Melee (fighting hand to hand with any weapon). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+  "v": 3,
+  "who": "men and women",
+  "title": "The Armour Fights Alone",
+  "text": "A travelling wizard left his enchanted suit of armour with us this week. It fights anybody who picks up a sword. All our hand-to-hand fighters took turns against it, and they are better now."
+ },
+ {
+  "id": "kp25-4",
+  "why": "A recruit from one people. elf",
+  "about": "An elf who is one of the best of their people at what they do joins our company. Their people at home are the Elven Woods: The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses.",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Statue Was Alive",
+  "text": "The elves still sing about a hero who vanished centuries ago. Our mercs broke a witch's spell on a stone statue, and it was that very elf. Out of thanks, the elf has joined our company."
+ },
+ {
+  "id": "kp26-3",
+  "why": "A recruit from one people. orc",
+  "about": "An orc who is one of the greatest in the whole world at what they do joins our company. Their people at home are the Orc Horde: Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.",
+  "v": 3,
+  "who": "men and women",
+  "title": "A Seat at Our Table",
+  "text": "Every ruler alive wants to hire one legendary orc, but they all make the orc eat alone, away from their guests. Our mercs simply moved over and made room at supper. The orc turned down every ruler and joined us."
+ },
+ {
+  "id": "kp27-4",
+  "why": "A captive from one people. dragonkin",
+  "about": "A dragonkin who is one of the best of their people at what they do becomes our captive. Their people at home are the Dragon Throne: Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it.",
+  "v": 4,
+  "who": "men and women",
+  "title": "Ten Thousand Angry Pilgrims",
+  "text": "A famous dragonkin burned down a great temple, and ten thousand angry pilgrims gave chase. With the crowd close behind, the dragonkin ran to our gate and gave up to us. We have a new captive."
+ },
+ {
+  "id": "kp28-3",
+  "why": "A captive from one people. southerner",
+  "about": "A southerner who is one of the greatest in the whole world at what they do becomes our captive. Their people at home are the Southern Isles: Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.",
+  "v": 3,
+  "who": "men and women",
+  "title": "A Sneeze in the Coffin",
+  "text": "A southerner hunted by every ruler was said to be dead. Our mercs were hired to carry the coffin, and heard somebody sneeze inside. The most wanted person in the world is our captive now."
+ },
+ {
+  "id": "kp29-4",
+  "why": "A need met free. quarters",
+  "about": "The need is quarters (what makes their sleeping places comfortable). Something happens because of which it costs us nothing for all our mercs.",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Losers Make the Beds",
+  "text": "Our mercs beat a duke's whole guard in a great mock battle. As agreed, the losers bring us their firewood and blankets this week, and make every bed. Our mercs' quarters cost nothing."
+ },
+ {
+  "id": "kp30-3",
+  "why": "A need met free. leisure",
+  "about": "The need is leisure (what they play, smoke and listen to after work). Something happens because of which it costs us nothing for all our mercs.",
+  "v": 3,
+  "who": "men and women",
+  "title": "A Door to the Fairies",
+  "text": "A door to the fairy world has opened in our cellar, and the fairies dance there every night. It will close in a month. Until then all our mercs are invited, and their leisure costs us nothing."
+ },
+ {
+  "id": "kp31-4",
+  "why": "A need used up faster. hygiene",
+  "about": "The need is hygiene (what they wash with). Something happens because of which our mercs use up far more of it.",
+  "v": 4,
+  "who": "men and women",
+  "title": "Blue from Head to Foot",
+  "text": "A trader's barrel of dye burst in our yard, right in the middle of the morning drill. Our mercs are blue all over, and it hardly comes off. They will scrub all week, and use far more soap."
+ },
+ {
+  "id": "kp32-3",
+  "why": "A need used up faster. drink",
+  "about": "The need is drink (drink). Something happens because of which our mercs use up far more of it.",
+  "v": 3,
+  "who": "men and women",
+  "title": "Before the World Ends",
+  "text": "A burning star is coming closer every night, and everybody says the world will end in two weeks. Our mercs want to finish the cellar first, and drink twice as much as usual."
+ },
+ {
+  "id": "kp33-4",
+  "why": "A need used up slower. clothing",
+  "about": "The need is clothing (clothes). Something happens because of which our mercs need far less of it.",
+  "v": 4,
+  "who": "men and women",
+  "title": "New Leather Aprons",
+  "text": "A leather maker wanted our mercs to try out his new work aprons. They wore them over their clothes for all the dirty work, and their clothes wore out only half as fast this week."
+ },
+ {
+  "id": "kp34-3",
+  "why": "A need used up slower. medicine",
+  "about": "The need is medicine (medicine). Something happens because of which our mercs need far less of it.",
+  "v": 3,
+  "who": "men and women",
+  "title": "A Duel for Peace",
+  "text": "After weeks of ambushes on our patrols, our captain beat the robber chief in a duel. As agreed, his band leaves us alone for two weeks, so our mercs need only half the medicine."
+ },
+ {
+  "id": "kp35-4",
+  "why": "Blood Moon",
+  "about": "The Blood Moon: a huge red moon over the whole land. Under it every robber, beast and monster grows fierce and strong. Name it in the text.",
+  "v": 4,
+  "who": "men and women",
+  "title": "Sold Out by Noon",
+  "text": "Everybody is afraid of the Blood Moon, which makes every enemy stronger for two weeks. Only the weapon seller is happy, because her wagon was empty by noon. Every quest pays more now, too."
+ },
+ {
+  "id": "kp36-3",
+  "why": "Blood Moon",
+  "about": "The Blood Moon: a huge red moon over the whole land. Under it every robber, beast and monster grows fierce and strong. Name it in the text.",
+  "v": 3,
+  "who": "men and women",
+  "title": "The King's Army Is Beaten",
+  "text": "The Blood Moon has made the beasts so fierce that they beat a king's whole army. It will last a month, and every enemy is stronger. The cities have locked their gates, and pay more for every quest."
+ },
+ {
+  "id": "kp37-4",
+  "why": "Dread Fog",
+  "about": "The Dread Fog: a thick fog over the whole land that takes the strength out of everybody who walks through it. Name it in the text.",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Horses Lay Down",
+  "text": "Halfway to the village, our wagon horses lay down in the Dread Fog, too weak to pull. It halves our squad's strength too this week. Hardly anybody dares to travel, so every quest pays double."
+ },
+ {
+  "id": "kp38-3",
+  "why": "Dread Fog",
+  "about": "The Dread Fog: a thick fog over the whole land that takes the strength out of everybody who walks through it. Name it in the text.",
+  "v": 3,
+  "who": "men and women",
+  "title": "Fog From the Tomb",
+  "text": "The tomb of a sorcerer king cracked open, and the Dread Fog poured out. Masons need three weeks to close it. Until then it halves our squad's strength, but frightened people pay double for every quest."
+ },
+ {
+  "id": "kp39-4",
+  "why": "A faction's treasure. elven woods",
+  "about": "The Elven Woods: The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses. A relic of theirs, very old and full of magic, comes to us. Nobody knows yet what it can do.",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Bones of the Queen",
+  "text": "In a smuggler's cellar, our mercs found the stolen bones of the first queen of the Elven Woods. The elves wanted her home at any price, and traded us one of their most powerful relics."
+ },
+ {
+  "id": "kp40-3",
+  "why": "A faction's treasure. southern isles",
+  "about": "The Southern Isles: Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade. A sealed chest of theirs, full of treasure, comes to us.",
+  "v": 3,
+  "who": "men and women",
+  "title": "The Only Light That Night",
+  "text": "A ghost crew from the Southern Isles had to give away the great treasure they once stole, or never rest. At midnight, ours was the only gate with a light. Their sealed chest is ours now."
+ }
+]
