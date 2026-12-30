@@ -64,7 +64,7 @@ For the bulk: 38 x 165 = 6,270 pairs, 18,810 pasts, about $75 and two hours at f
 
 Verbatim: "ok 2 each is fine then. i think you want to start with a table though (pls check table making), specifically, just tabling for each combination what the two jobs should be so that its varied etc. for the jobs, do take inspiration from the jogs we had for designing the merc / unit table." So 47,880 stories, and first a table that names the job of each.
 
-`jobs.py Soldier Cook`: by tables.md, one table for one question, one writer side by side. One Opus call plans a whole background (165 archetypes, 1,260 jobs) with the titles of that background's people in the unit table before it. In `table/jobs/`. Soldier: 299 different jobs, none more than 10 times; Cook: 252, none more than 11; no row missing, no job twice in a row of the table. About $0.50 and 140 s a background, so all 38: about $19 and 25 minutes. Page: `page6.py`. To mend in the brief: half the Soldier jobs are some kind of guard; a few odd or modern ones (queue guard, cocktail mixer); no school or orphanage.
+`jobs.py Soldier Cook`: by tables.md, one table for one question, one writer side by side. One Opus call plans a whole background (165 archetypes, 1,260 jobs) with the titles of that background's people in the unit table before it. In `table/jobs/`. Soldier: 299 different jobs, none more than 10 times; Cook: 252, none more than 11; no row missing, no job twice in a row of the table. About $0.50 and 140 s a background, so all 38: about $19 and 25 minutes. Page: `page6.py`. To mend in the brief: 43% of the Soldier jobs are some kind of guard (60 of 630 cells have two); a few odd or modern ones (queue guard, cocktail mixer); no school or orphanage.
 
 ## Next
 
