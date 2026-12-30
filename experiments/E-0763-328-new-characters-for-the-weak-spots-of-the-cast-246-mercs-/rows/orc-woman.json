@@ -160,7 +160,7 @@
   "heightCm": 180,
   "clothingFamily": "skintight",
   "clothingSubtype": "moulded hooded suede coat",
-  "clothes": "a sleeveless calf-length coat of wolf-grey suede moulded close to the body, fastened with small iron hooks from the hip up to a deep hood, split at both sides over bare thighs, a long crimson wool scarf at the neck, bare arms, tall storm-blue leather boots",
+  "clothes": "a sleeveless calf-length coat of wolf-grey suede moulded close to the body, fastened with small iron hooks from the hip up to a deep hood, split at both sides over bare thighs, with short fitted wolf-grey suede shorts beneath that fully cover the hips, a long crimson wool scarf at the neck, bare arms, tall storm-blue leather boots",
   "palette": [
    [
     "wolf grey",
@@ -376,7 +376,7 @@
   "heightCm": 179,
   "clothingFamily": "revealing",
   "clothingSubtype": "open tailcoat over low-buttoned waistcoat",
-  "clothes": "a rumpled faded-ink-violet wool tailcoat hanging open over a fitted tobacco waistcoat buttoned low with nothing beneath it, a loosened pale-verdigris neckcloth trailing at the throat, slim ink-violet trousers and worn tobacco leather ankle boots; the collarbones and a deep V of bare chest show",
+  "clothes": "a rumpled faded-ink-violet wool tailcoat hanging open over a fitted, low-buttoned tobacco waistcoat, its fronts lying close and fully covering the breasts, a loosened pale-verdigris neckcloth trailing at the throat, slim ink-violet trousers and worn tobacco leather ankle boots; the collarbones and a modest V of skin below them show",
   "palette": [
    [
     "faded ink violet",
@@ -538,6 +538,182 @@
   "kit": "a glowing sunflower spirit as tall as her shoulder, its broad golden petals curving outward like a shield",
   "variant": "glowing sunflower spirit with sheltering petals",
   "work": "Cooking: serves hot meals in the mess hall and greets everyone politely"
+ },
+ "thrall-elemental-3": {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-3",
+  "name": "Orc storm-caller thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A defiant orc storm-caller who throws roaring whirlwinds, glares at every master and never admits defeat.",
+  "personality": "defiant, proud, stubborn, fearless, freedom-loving",
+  "expression": "a burning glare, chin raised, teeth bared in scorn",
+  "face": "a proud, striking adult orc face with deep jade skin, high wide cheekbones, a straight strong nose, full lips and two sharp, neat tusks; pointed ears; blazing gold eyes under arched black brows; a huge windswept mane of jet-black hair with one broad white streak",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth deep jade skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dusty-ochre halter dress cut from old tent canvas, its neckline torn low over deep cleavage and loosely roped shut with straw-coloured cord, thunder-slate patches at the waist and hips, a ragged skirt split to mid-thigh on one side, bare shoulders and back, bare feet",
+  "palette": [
+   [
+    "dusty ochre",
+    "#a98744"
+   ],
+   [
+    "thunder slate",
+    "#4a5260"
+   ],
+   [
+    "rope straw",
+    "#cbb98a"
+   ]
+  ],
+  "kit": "bare hands, with two roaring slate-grey whirlwinds full of flying gravel",
+  "variant": "gravel whirlwinds",
+  "disposition": "Defiant",
+  "before": "A plains clan storm-caller beaten in a border war",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, rough dark iron collar is chained to an iron cuff on each wrist, and an iron fetter sits on each ankle with a short chain between them.",
+  "jobPiece": "a roaring whirlwind of gravel",
+  "keepsake": "",
+  "work": "Mage: fills the tower's storm jars with captured wind and glares at every master"
+ },
+ "thrall-dual-wield-3": {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-3",
+  "name": "Orc mercenary-captain thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A guilt-ridden orc swordswoman who wields paired blunted blades and believes she has earned every hard day.",
+  "personality": "remorseful, humble, accepting, gentle, self-punishing",
+  "expression": "lowered, sorrowful eyes, lips pressed in quiet regret",
+  "face": "a beautiful, melancholy adult orc face with muted moss-green skin, a soft oval jaw, a slim straight nose, full lips and two small, smooth tusks; pointed ears; soft grey-blue eyes under long lashes; long, loose dull-wine hair falling forward over half her face",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, muted moss-green skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow, sleeveless knee-length sheath of soot-brown blanket wool, cut close over bust, waist and hips, its long seams closed with coarse white stitches, split at one hip to show the thigh, the armholes and hem frayed, a round neckline, bare arms, bare feet",
+  "palette": [
+   [
+    "soot brown",
+    "#55473d"
+   ],
+   [
+    "coarse white",
+    "#d8d0bf"
+   ],
+   [
+    "tarnished silver",
+    "#8f9296"
+   ]
+  ],
+  "kit": "a matched pair of short, straight broadswords with dull grey blades, their edges filed blunt",
+  "variant": "paired blunted broadswords",
+  "disposition": "Repentant",
+  "before": "A mercenary captain who burned a surrendered village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is tied round her waist, with a small carved wooden tag hanging at one side.",
+  "jobPiece": "a pair of blunted short broadswords",
+  "keepsake": "a tarnished silver captain's brooch",
+  "work": "Gladiator: fights without wounding anyone and helps each beaten opponent back up"
+ },
+ "thrall-natural-weapons-3": {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Orc fairground strongwoman thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An unbothered orc whose inborn stone-hard skin stops every blow, and who shrugs at chains and crowds alike.",
+  "personality": "unruffled, easy-going, dry, sturdy, hard to impress",
+  "expression": "half-lidded, unimpressed eyes and a faint lopsided smile",
+  "face": "a good-looking, easy adult orc face with sage-green skin, a clean square chin, a short straight nose, a wide mouth and two short, stout tusks; pointed ears; half-lidded dark brown eyes under thick sandy brows; tousled sandy-blonde hair in a loose shag to the shoulders",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, sage-green skin turning to rough granite grey over the fists, forearms and shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-buckled hide halter jerkin with fitted hose",
+  "clothes": "a scuffed, faded aubergine hide halter jerkin, tight from neck to hip and buckled at one side, its back cut bare to the waist, the hide worn pale along the seams; skin-tight old-cream canvas hose, patched at one knee and frayed at the ankles; bare arms, bare feet",
+  "palette": [
+   [
+    "faded aubergine",
+    "#6a4a63"
+   ],
+   [
+    "old cream",
+    "#e3d8bd"
+   ],
+   [
+    "granite grey",
+    "#85878a"
+   ]
+  ],
+  "kit": "her own heavy stone fists, the inborn skin hardened to rough grey granite",
+  "variant": "stone-hard skin and fists",
+  "disposition": "Unruffled",
+  "before": "A fairground strongwoman who took punches for coins",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar sits loosely round her neck.",
+  "jobPiece": "her bare stone fists",
+  "keepsake": "",
+  "work": "Gladiator: lets challengers break wooden clubs on her stone shoulders before a cheering crowd"
+ },
+ "thrall-throwing-3": {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-3",
+  "name": "Orc temple-musician thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene orc temple musician who throws ringing bronze cymbals and prays for captives and captors alike.",
+  "personality": "serene, devout, forgiving, patient, unafraid",
+  "expression": "a soft closed-mouth smile with calm, lowered eyes",
+  "face": "a lovely, gentle adult orc face with light celadon-green skin, smooth rounded cheekbones, a small low-bridged nose, soft full lips and two tiny polished tusks; pointed ears; tranquil violet-grey eyes; silver-rose hair in one thick, loose braid down to the hips",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth light celadon-green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple musician's robe-jacket with pleated trousers",
+  "clothes": "a temple musician's loose misty-teal robe-jacket, crossed over at the front, its very wide sleeves neatly mended and faded at the cuffs, drawn in at the waist by a broad bronze-brown sash; full pleated rice-cream trousers to the ankle, the hems worn thin; flat straw sandals",
+  "palette": [
+   [
+    "misty teal",
+    "#7fb0ad"
+   ],
+   [
+    "rice cream",
+    "#eee4cb"
+   ],
+   [
+    "cymbal bronze",
+    "#a8762f"
+   ]
+  ],
+  "kit": "a pair of broad bronze cymbals with sharpened rims and teal cloth hand loops",
+  "variant": "sharp-rimmed bronze cymbals",
+  "disposition": "Serene",
+  "before": "A mountain temple musician who played the dawn prayers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of bronze cymbals",
+  "keepsake": "",
+  "work": "Marksman: opens each tournament with a ringing prayer, then cuts hanging ribbons with thrown cymbals"
  },
  "thrall-frost-3": {
   "kind": "thrall",

@@ -9,14 +9,14 @@
 
 ## The steps
 
-**These times are in weeks.** They were reckoned with v5's year of 12 weeks; a year of v6 has 16 (2001). Whether they are to follow it is asked of the designer; until then the weeks below hold.
+**These times are in weeks.** **A year is 16 weeks** (the designer, 4030), so the first birthday comes 16 weeks after the birth and a mood "for a year" lasts 16. *Claude's:* the pregnancy stays 9 weeks and the return 60 to 120, since time runs differently there.
 
 | Step | When | What comes |
 |---|---|---|
 | **Pregnancy** | a married man and woman of ours; the chance is below | An event, QUEUED |
 | **Birth** | exactly 9 weeks later | An event, QUEUED |
-| **First birthday** | exactly 12 weeks after the birth | An event, QUEUED. A mercenary fort is no place for a child, so they are sent to the land of their own people, where it is safe. The story says plainly that time runs much faster in the place where they will live |
-| **Return** | 60 to 120 weeks after the birthday, rolled then (5 to 10 years) | An event, QUEUED. The child stands at the gate, 20 years old, and joins as a merc |
+| **First birthday** | exactly 16 weeks after the birth | An event, QUEUED. A mercenary fort is no place for a child, so they are sent to the land of their own people, where it is safe. The story says plainly that time runs much faster in the place where they will live |
+| **Return** | 60 to 120 weeks after the birthday, rolled then | An event, QUEUED. The child stands at the gate, 20 years old, and joins as a merc |
 
 - **None of them is random:** they come by the count of weeks, never from the week's roll ("these should NOT be ranodm events, instead they are triggered by math"). They wait their turn in the queue as every queued event does, and what an event brings comes with it.
 - **Always 20 at the return,** however long it took: time in that place runs as fast as the story needs (*Claude's reading* of "5-10 years (random) with magical time skip"; at a fixed 4x they would be 21 to 41).
@@ -106,15 +106,31 @@ The designer: "player (avatar) can also get married and player can choose their 
 
 The stars are the designer's (point 4031).
 
-**What they give (point 4029; the numbers are *Claude's*):** a mood for a whole year, 12 weeks.
+**What they give (point 4029; the numbers are *Claude's*):** a mood for a whole year, 16 weeks (4030).
 
 | Event | The parents who are with us | All other mercs |
 |---|---|---|
-| Pregnancy | +10, 12 weeks | nothing |
-| Birth | +10, 12 weeks | +3, 4 weeks |
-| First birthday | +10, 12 weeks | nothing |
-| Return | +10, 12 weeks | +3, 4 weeks |
+| Pregnancy | +10, 16 weeks | nothing |
+| Birth | +10, 16 weeks | +3, 4 weeks |
+| First birthday | +10, 16 weeks | nothing |
+| Return | +10, 16 weeks | +3, 4 weeks |
 | Wedding (as it was) | the couple: +20, 24 weeks | +3, 4 weeks |
+
+## The baby from birth to the return (for the implementor)
+
+The designer (4032, 4033): "the baby is ROLLED on birth and has to be stored somewhere"; "the baby ticket later when they come back is 100% leans for the corresponding things"; "they must have the relationship mapped properly and named properly"; "for player's kids player gets to name them". How each step works is *Claude's*:
+
+| When | What happens | What is stored, and where |
+|---|---|---|
+| **The pregnancy is shown** | What each parent passes on is copied: people, attributes, skills with stars, traits, family name. The father may leave before the birth, and nothing would be left to roll from | `FromMother`, `FromFather` in the couple's row of Relations' `Children` |
+| **Birth** | **The one roll:** gender, people, every attribute's coin, every 50% lean of a skill or trait, the name. What came through goes on **the child's ticket**; the copies of the parents are thrown away | `Ticket` in the same row. In `Kin`, the family tree: a person with name, gender, people, mother and father, and so brother, half-sister, grandchild, niece, cousin of everybody it follows for |
+| **First birthday, the years away** | Nothing is rolled again. No unit exists: no bed, no wage, in no list or count | the same row, the next week |
+| **Return** | Units makes the merc as from a recruit's ticket, **each thing on it at 100%:** that gender, people, attributes, skills at those stars, traits. Only what the ticket leaves open is rolled as for anybody: the other skills and traits, background, archetypes, look, voice, life story | a unit; their person in `Kin` gets the unit's id, so every tie of the tree holds from the first day. The row in `Children` goes |
+
+- **Loading a save never changes the child:** after the birth there is nothing left to roll but the open rest, and its dice hang on the child's number.
+- **The name:** a given name of the child's own people and gender, the family name of the father or the mother by a coin, no name already used in this company. The same name stands in the birth, the birthday, the return, on the parents' cards, in the family tree and on the merc.
+- **The player names their own children:** at the birth event, two boxes, given name and family name, already filled with the rolled name, and a die for another. Leaving them alone keeps that name. It can be changed on the avatar's card until the child is home, then as any merc's. Children of two mercs get theirs from the game; the player can rename them once they are home.
+- **When the parents have gone,** the tree keeps them: the merc is still the daughter of the father who left.
 
 ## What the engine must do
 
@@ -122,11 +138,11 @@ The stars are the designer's (point 4031).
 
 1. **Kin check** in one place, asked by romance, weddings, pregnancy, the Love Interest button, the casting of every event, and the facts the AI is given. A test tries every tie of the tree, step-family and those who knew the child as a baby included, and must find none that can pair up.
 2. **Pregnancy as a state of a couple:** mother, father, the week it began; the weekly chance; the limit: one couple of mercs and the avatar's own.
-3. **The count of weeks:** birth at +9, first birthday at +12 more, return at +60 to 120 more, kept in the save, each put into the event queue on its week, and counted from the week the event before was shown.
+3. **The count of weeks:** birth at +9, first birthday at +16 more, return at +60 to 120 more, kept in the save, each put into the event queue on its week, and counted from the week the event before was shown.
 4. **The bonus** to chemistry and opinion while pregnant, and the smaller one that stays.
 5. **Off quests** in the last 3 weeks, said on her card.
-6. **The child rolled when the pregnancy is shown,** while both parents are sure to be here (gender, people, attributes, skills, traits: the birth event needs the first two), kept off every list until the return.
-7. **A unit made from leans** by the same code that makes a recruit from a ticket; on the family tree at once.
+6. **The baby is rolled at the birth and kept in the save as a ticket** (the designer, 4032, 4033): gender, people, attributes, skills, traits, name. "The baby from birth to the return", below.
+7. **The return makes the merc from that ticket** by the same code that makes a recruit, with everything on it at 100%.
 8. **The parents' cards** say that a child is growing up, and with whom.
 9. **What happens when a parent leaves,** as above.
 10. **The avatar:** out of every random romance and couple event; Love Interest, Propose, the wedding, the switch "Try for a child".

@@ -74,7 +74,7 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Calendar** | the week, the season | |
 | **Stock** | everything held in an amount: gold, goods, Prestige, favour; what is set aside, and for whom; spoiling | |
 | **Asks** | what was asked of the AI, its written stand-in, its frozen answer | |
-| **Units** | who somebody is: name, standing, attributes, skills, traits, wounds, archetypes, looks, their sounds, voice, life story; making a new one, also a child of two of ours who isn't here yet (`Unmet`) | Asks, Calendar |
+| **Units** | who somebody is: name, standing, attributes, skills, traits, wounds, archetypes, looks, their sounds, voice, life story; making a new one; rolling the ticket of a child of two of ours | Asks, Calendar |
 | **Fort** | tiles, rooms, tiers, toggles, decorations | Stock |
 | **Work** | jobs, **who is away this week and why** (`Duty`), who sleeps where, manpower, recipes, what is made | Calendar, Stock, Units, Fort |
 | **Items** | the inventory, battle items | Stock, Units, Fort |

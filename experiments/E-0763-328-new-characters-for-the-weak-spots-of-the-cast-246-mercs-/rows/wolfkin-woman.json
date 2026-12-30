@@ -1,0 +1,778 @@
+{
+ "roguery-6": {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Wolfkin wild Salon dancer",
+  "archetypeFamily": "berserker",
+  "twist": "A restless, burning-eyed wolfkin who whirls through wild Salon dances and is ashamed of her blind rages.",
+  "personality": "frenzied when roused, restless, intense, ashamed, tightly restrained",
+  "expression": "wide, burning eyes and lips pressed tightly shut",
+  "face": "an adult face with light olive skin, wide cheekbones, a short straight nose and full lips; wide, burning red-orange eyes under thick ash-brown brows; ash-brown hair in a huge wild mane to the waist, half tied back with red cord; ash-brown wolf ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; light olive skin; a thick ash-brown wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close wool dance dress",
+  "clothes": "a close-fitted pale-seafoam wool dance dress to mid-calf, cut smooth from a high round neckline through the waist, long tight sleeves ending in ragged deep-plum cuffs, a blood-red sash wound tight around the waist, deep-plum stockings and soft plum leather dance shoes",
+  "palette": [
+   [
+    "pale seafoam",
+    "#8fcfb4"
+   ],
+   [
+    "blood red",
+    "#b0101f"
+   ],
+   [
+    "deep plum",
+    "#3a1a4a"
+   ]
+  ],
+  "kit": "a long blood-red silk dance scarf with fringed ends",
+  "variant": "long dance scarf",
+  "work": "Roguery: dances wild, whirling solos for the Salon's guests and draws them into the dance"
+ },
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Wolfkin self-adoring priestess",
+  "archetypeFamily": "aesthete",
+  "twist": "A vain wolfkin priestess who believes heaven made her its masterpiece and prays to be admired.",
+  "personality": "vain, self-adoring, theatrical, charming, needy",
+  "expression": "an adoring smile meant for herself under lowered lashes",
+  "face": "an oval adult face with glowing golden skin, a small fine nose, high cheekbones and full rose lips; violet eyes under long, thick lashes; honey-gold hair in silky hip-length waves threaded with pearls; neat honey-gold wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; glowing golden skin on her bare back and shoulder; a brushed, glossy honey-gold wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "backless one-sleeved satin gown",
+  "clothes": "a backless rose-gold satin gown, skin-close from neckline to hip and falling smoothly to the floor, one long tight sleeve and the other arm bare, a broad jewelled collar set with opals, a fanned bright-orchid silk train lined in opal blue, and rose-gold heeled sandals",
+  "palette": [
+   [
+    "rose gold",
+    "#d99a86"
+   ],
+   [
+    "opal blue",
+    "#a9d8e6"
+   ],
+   [
+    "bright orchid",
+    "#b02fb0"
+   ]
+  ],
+  "kit": "a jewelled flask of anointing oil, and a radiant glow that answers her self-praising prayers",
+  "variant": "jewelled anointing-oil flask",
+  "work": "Artistry: sings grand hymns and takes the leading part in the company's evening shows"
+ },
+ "frost-5": {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-5",
+  "name": "Wolfkin gun-silencing war veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A steady wolfkin war veteran who freezes enemy guns silent and still flinches at sudden noise.",
+  "personality": "haunted, steady, watchful, weary, protective",
+  "expression": "a tired, distant stare with the jaw held tight",
+  "face": "a strong adult face with warm brown skin, high cheekbones, a rounded nose, full lips and a firm jaw; pale blue eyes under straight black brows; black wavy hair cut to the chin with one white streak in front; black wolf ears with white tips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; warm brown skin; a heavy black wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "short field jacket and narrow skirt",
+  "clothes": "a waist-short dark-iron wool field jacket with a stand collar, buttoned tight with plain iron buttons, a long narrow frozen-lake-blue wool skirt split in front to the knee over tall, worn black leather army boots, a washed-out poppy-pink wool scarf wound at the neck, and dark-iron wool gloves",
+  "palette": [
+   [
+    "dark iron",
+    "#3b4148"
+   ],
+   [
+    "washed-out poppy pink",
+    "#d9808a"
+   ],
+   [
+    "frozen-lake blue",
+    "#4f9aa6"
+   ]
+  ],
+  "kit": "a creeping white hoarfrost from her hands that jams guns and blades and muffles their sound",
+  "variant": "silencing hoarfrost",
+  "work": "Nature: tends the quiet vegetable beds and covers the seedlings on cold nights"
+ },
+ "melee-unorthodox-5": {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-5",
+  "name": "Wolfkin dungeon-key warden",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome wolfkin dungeon warden who fights with a giant iron key and hides how easily tears soften her.",
+  "personality": "frightening, gruff, soft-hearted, easily embarrassed, protective",
+  "expression": "a killer's glare and clenched jaw, with a worried softness in the eyes",
+  "face": "a long adult face with deep umber-brown skin, sharp cheekbones, a straight nose and full lips; icy blue-white eyes rimmed with dark kohl under low, straight black brows; iron-grey hair in a severe, sleek high ponytail to the waist; iron-grey wolf ears with black tips",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; deep umber-brown skin; a long, thick iron-grey wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "studded leather bikini under an open warden's coat",
+  "clothes": "a studded petrol-black leather bikini with a firm halter top and rusted-iron rings at the sides of the briefs, bare midriff and legs, a floor-length sleeveless petrol-black warden's coat with a high collar, worn open to show its powder-pink satin lining, and black leather ankle boots with rusted-iron buckles",
+  "palette": [
+   [
+    "petrol black",
+    "#14262b"
+   ],
+   [
+    "powder pink",
+    "#f0b8c4"
+   ],
+   [
+    "rusted iron",
+    "#8a4b2e"
+   ]
+  ],
+  "kit": "a giant two-handed iron dungeon key, rusted brown, with a long shaft and a heavy toothed end",
+  "variant": "giant iron dungeon key",
+  "work": "Intimidation: keeps the thralls in order with a glare and sees that each one is fed"
+ },
+ "crafting-6": {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-6",
+  "name": "Wolfkin arrow maker",
+  "archetypeFamily": "genki",
+  "twist": "A laughing wolfkin arrow maker who glues feathers at top speed and sprints to the archers with every bundle.",
+  "personality": "energetic, cheerful, restless, loud, generous",
+  "expression": "a huge open grin with bright, eager eyes",
+  "face": "a lively adult face with warm brown skin, high rounded cheekbones, a slim nose and a wide, full mouth; bright teal eyes; strawberry-pink hair in a short, fluffy, curly bob pushed back by a lemon band; upright strawberry-pink wolf ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth warm brown skin; a bushy strawberry-pink wolf tail with a white tip",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "quartered guild tabard with cropped breeches",
+  "clothes": "a loose hip-length guild tabard quartered in plain lemon and sky blue over a billowing goose-white linen shirt with full sleeves gathered at the wrist, a wide leather belt stuffed with white goose feathers, full sky-blue breeches cropped below the knee, bare calves and flat lemon leather shoes",
+  "palette": [
+   [
+    "lemon",
+    "#f2d43c"
+   ],
+   [
+    "sky blue",
+    "#5fb4e6"
+   ],
+   [
+    "goose white",
+    "#f4f1e8"
+   ]
+  ],
+  "kit": "a small fletching knife and a bundle of arrow shafts; white goose feathers ready in her belt",
+  "variant": "fletching knife and goose feathers",
+  "work": "Crafting: cuts, glues and binds goose feathers onto arrow shafts in the workshop"
+ },
+ "smithing-6": {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-6",
+  "name": "Wolfkin heiress silversmith",
+  "archetypeFamily": "brat",
+  "twist": "A pampered wolfkin heiress who hammers fine silver tableware and is sincerely surprised that smiths carry their own coal.",
+  "personality": "spoiled, sheltered, well-meaning, demanding, easily astonished",
+  "expression": "raised brows and parted lips in polite astonishment",
+  "face": "a lovely oval adult face with porcelain skin, soft high cheekbones, a dainty straight nose and full cherry-tinted lips; wide sky-blue eyes under fine arched brows; pale strawberry-blonde hair in long, perfect ringlets with a cherry satin bow; silky cream wolf ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; flawless porcelain skin with smooth bare shoulders; a silky, well-combed cream wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered ball gown with pinned-up skirt",
+  "clothes": "a periwinkle taffeta ball gown with a firmly boned bodice, a low neckline and small puffed sleeves set below her bare shoulders, its full skirt pinned up in swags over layered cream petticoats to mid-calf, a cream silk forge apron tied with cherry ribbons, cream stockings and cherry satin heeled shoes",
+  "palette": [
+   [
+    "periwinkle",
+    "#8e9be6"
+   ],
+   [
+    "cream",
+    "#f6efe0"
+   ],
+   [
+    "cherry",
+    "#b8264a"
+   ]
+  ],
+  "kit": "a small, brightly polished silversmith's hammer and a round-bellied silver teapot",
+  "variant": "silversmith's hammer and teapot",
+  "work": "Smithing: hammers and polishes silver teapots, trays and tableware at the forge"
+ },
+ "fire-5": {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Wolfkin arsonist for hire",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A bored, drawling wolfkin arsonist for hire who burns camps and bridges and yawns at the ashes.",
+  "personality": "heartless, mercenary, bored, blunt, remorseless",
+  "expression": "a heavy-lidded, bored stare with a faint cold smirk",
+  "face": "an adult wolfkin woman's face with pale olive skin, a lean, angular shape, sharp cheekbones, a long straight nose and a thin, elegant mouth; cold light-grey eyes under dark lashes; straight ash-white hair slicked back behind the ears to the nape; narrow ash-white wolf ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; pale olive skin; a sleek ash-white wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "slashed mercenary doublet with striped hose",
+  "clothes": "a fitted, waist-length mercenary doublet in bone and soot-black panels, buttoned to a short standing collar, its puffed sleeves slashed to show verdigris-green lining; tight hose striped in bone and black, a narrow black sword belt, a flat black beret with one green feather, and close black leather knee boots",
+  "palette": [
+   [
+    "bone",
+    "#d9cfb6"
+   ],
+   [
+    "soot black",
+    "#1f1d20"
+   ],
+   [
+    "verdigris green",
+    "#2f9c80"
+   ]
+  ],
+  "kit": "a long, slow-burning matchcord that throws snaking lines of orange fire from its lit end",
+  "variant": "fire-snaking matchcord",
+  "work": "intimidation: keeps the thralls at their tasks with blunt orders and a cold stare"
+ },
+ "athletics-6": {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Wolfkin firewood splitter",
+  "archetypeFamily": "aesthete",
+  "twist": "An elegant wolfkin who splits firewood with a gilded hatchet and cannot forgive an ugly woodpile.",
+  "personality": "refined, fastidious, critical, dramatic, graceful",
+  "expression": "pained, delicate frown with the chin lifted in judgement",
+  "face": "an adult wolfkin woman's face with light olive human skin, a long refined shape, high sculpted cheekbones, a narrow high-bridged nose and a full, finely cut mouth; heavy-lidded grey-violet eyes under slim arched brows; silver-lilac hair in long, loose waves tied over one shoulder with a silk ribbon; slim, upright silver-lilac wolf ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; light olive skin, a long neck and fine collarbones; a slender, plumed silver-lilac wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-V silk shirt with a corset-belt and trousers",
+  "clothes": "a flowing ivory silk shirt with full sleeves gathered at the wrist, open in a deep V down to a fitted celadon corset-belt laced at the front, high-waisted black-cherry trousers cut close along the leg, and polished black-cherry knee boots; throat, collarbones and the centre of the chest bare",
+  "palette": [
+   [
+    "ivory",
+    "#f4eddc"
+   ],
+   [
+    "celadon",
+    "#9cc3a5"
+   ],
+   [
+    "black cherry",
+    "#4a1626"
+   ]
+  ],
+  "kit": "a gilt-handled splitting hatchet with a polished steel head and a small, artfully stacked pile of split firewood",
+  "variant": "gilt-handled splitting hatchet",
+  "work": "Athletics: splits firewood and stacks it in neat, even piles for the Work Yard"
+ },
+ "fae-5": {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-5",
+  "name": "Wolfkin fairy-road toll keeper",
+  "archetypeFamily": "gruff grump",
+  "twist": "A cantankerous wolfkin toll keeper of the fairy road who fights with enchanted coins and lectures everyone on proper manners.",
+  "personality": "cantankerous, old-fashioned, stubborn, experienced, secretly caring",
+  "expression": "pursed lips with one brow raised in disapproval",
+  "face": "a handsome mature face with olive-brown skin, a firm square chin, a strong straight nose and full lips; sharp dark-blue eyes under thick arched brows; salt-and-pepper hair in thick, loose waves brushed back to the shoulders; dark wolf ears with silver edges",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth olive-brown skin; a heavy grey-black wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "bronze disc armour over long-sleeved mail",
+  "clothes": "old-fashioned tarnished-bronze disc armour, closed at the throat and sides, with one great round chest plate shaped to her figure and smaller discs at the shoulders, over a long-sleeved mail shirt; a pale lichen-green sash wound firmly at the waist, a full ankle-length damson wool skirt and sturdy dark leather boots",
+  "palette": [
+   [
+    "tarnished bronze",
+    "#8f7440"
+   ],
+   [
+    "damson",
+    "#5b2c4c"
+   ],
+   [
+    "pale lichen",
+    "#c3cfa0"
+   ]
+  ],
+  "kit": "a handful of large, worn fairy toll coins that raise glowing pale-green gates of light",
+  "variant": "gate-raising toll coins",
+  "work": "leadership: runs the household as steward, keeping the stores, the duties and the table manners in order"
+ },
+ "two-handed-graceful-5": {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "Wolfkin backsword dragoon",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, grinning wolfkin dragoon who handles her long blade beautifully while openly admiring every handsome body.",
+  "personality": "lecherous, shameless, merry, bold, unrepentant",
+  "expression": "flushed, hungry grin, eyes wandering openly",
+  "face": "a grown woman's diamond-shaped face with sun-tanned skin and a constant flush over the cheeks, a short straight nose and a full lower lip; warm hazel eyes; chestnut hair in tousled shoulder-length waves falling over one eye; chestnut wolf ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; sun-tanned skin with a warm flush at the collarbones; a chestnut brush of a wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "dragoon coat worn as a dress",
+  "clothes": "a thigh-length burnt-apricot dragoon coat worn as a dress, close at the waist with a flared skirt, unbuttoned to the cleavage, ink-navy frogging across the front, a navy collar and turned-back navy cuffs, a wide raspberry sash, bare thighs and tall ink-navy riding boots",
+  "palette": [
+   [
+    "burnt apricot",
+    "#e08a4a"
+   ],
+   [
+    "ink navy",
+    "#1d2740"
+   ],
+   [
+    "raspberry",
+    "#c42a5e"
+   ]
+  ],
+  "kit": "a long two-handed backsword with a polished steel basket hilt, a navy leather grip and a navy scabbard",
+  "variant": "long basket-hilted two-handed backsword",
+  "work": "roguery: courtier who flirts with the salon's guests and keeps them in good spirits"
+ },
+ "bow-5": {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-5",
+  "name": "Wolfkin royal longbow archer",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic wolfkin archer who calls her comrades loyal subjects and loses her voice when one is kind.",
+  "personality": "regal, haughty, self-important, easily flustered, secretly tender",
+  "expression": "a cool royal stare down her nose with a faint flush",
+  "face": "an adult, regal face with golden-tan skin, high cheekbones, a slim arched nose and a faint flush; violet eyes; burgundy hair in a thick braid wound round her head, the rest falling in soft waves to the waist; burgundy wolf ears with cream tips",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth golden-tan skin, a full, brushed burgundy wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked court gown with short front",
+  "clothes": "a jade-mint silk court gown with a low square bodice fitted to the waist, slashed puffed sleeves showing imperial violet, a fanned collar of bright gold lace, a skirt cut to mid-thigh in front and falling behind into a long violet-lined train, bare legs and gold heeled court shoes",
+  "palette": [
+   [
+    "jade mint",
+    "#6fd6a6"
+   ],
+   [
+    "imperial violet",
+    "#35186e"
+   ],
+   [
+    "bright gold",
+    "#e2b02e"
+   ]
+  ],
+  "kit": "a tall violet-lacquered longbow inlaid with pearl and a gold-trimmed quiver of mint-feathered arrows",
+  "variant": "pearl-inlaid lacquered longbow",
+  "work": "negotiation: receives visiting merchants in state and settles the company's prices at the trading house"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Wolfkin geyser-stamping battle mage",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery wolfkin who stamps roaring geysers from the ground and charges in with her whole heart.",
+  "personality": "passionate, fearless, impulsive, loud, warm-hearted",
+  "expression": "a fierce, blazing grin with brows drawn down",
+  "face": "bronze skin, an adult face with a firm angular jaw, a bold straight nose and a wide mouth; blazing gold eyes under thick wine-red brows; wine-red hair in a wild, waist-long spiky mane held back by a spring-blue headband; wine-red wolf ears",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; smooth bronze skin, a bristling wine-red wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "laced hide bikini with hip-cape",
+  "clothes": "a basalt-grey hide bikini, its firm banded top and snug low-cut bottom both laced with hot-spring-blue cord, the arms, midriff and legs bare; a long vermilion hip-cape open at the front and falling to the calves behind, one vermilion shoulder guard of hardened hide, and heavy basalt-grey boots",
+  "palette": [
+   [
+    "vermilion",
+    "#e0452a"
+   ],
+   [
+    "basalt grey",
+    "#3a3f4a"
+   ],
+   [
+    "hot-spring blue",
+    "#8fd8ea"
+   ]
+  ],
+  "kit": "roaring geysers of hot spring water, white steam and broken stone, stamped up from the earth",
+  "variant": "water, steam and stone geysers",
+  "work": "Doctor: heats the great tubs and scrubs tired mercenaries clean in the bathhouse"
+ },
+ "spirit-unorthodox-5": {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-5",
+  "name": "Wolfkin haunted-wreath funeral florist",
+  "archetypeFamily": "gruff grump",
+  "twist": "A sour wolfkin funeral florist who fights with haunted wreaths and finds every ceremony too long and too loud.",
+  "personality": "sour, fault-finding, gloomy, dry, dependable",
+  "expression": "a sour, downturned mouth and a weary sideways look",
+  "face": "an adult face with cool brown skin, a long straight nose, sharp cheekbones and full, downturned lips; heavy-lidded dark-grey eyes; dull-gold hair with a severe centre parting, smoothed into a low knot in a black net; thin dull-gold wolf ears held flat",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth cool brown skin; a smooth dull-gold wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet corset-jacket and tight breeches",
+  "clothes": "a high-necked dull-mustard velvet corset-jacket, boned and laced close to the waist, with long tight sleeves and a lower edge cut into sharp points at the hips; skin-tight prune breeches, a cluster of faded-verdigris silk flowers at one shoulder, and narrow prune ankle boots",
+  "palette": [
+   [
+    "dull mustard",
+    "#b39a2e"
+   ],
+   [
+    "prune",
+    "#47263f"
+   ],
+   [
+    "faded verdigris",
+    "#6fa39a"
+   ]
+  ],
+  "kit": "a pair of withered funeral wreaths of dry roses and ivy, trailing pale, grasping ghostly hands",
+  "variant": "haunted funeral wreaths",
+  "work": "nature: grows and cuts the garden's flowers and pulls up every weed she finds"
+ },
+ "thrall-holy-3": {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-3",
+  "name": "Wolfkin tragic-reciter thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated wolfkin tragic reciter who laments her fate aloud to the stands beneath great shining wings of light.",
+  "personality": "theatrical, self-pitying, eloquent, passionate, hungry for applause",
+  "expression": "a tearful, upturned gaze with lips parted in lament",
+  "face": "a dramatic, oval adult face with rich brown skin, high sculpted cheekbones, a slim straight nose and full, finely curved lips; large turquoise eyes with wet black lashes; cream-white hair in long, heavy ringlets swept over one shoulder; cream-white wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth rich brown skin, a long, silky cream-white wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked stage gown with slashed sleeves and a front slit",
+  "clothes": "a faded carmine high-waisted stage gown of heavy worn velvet, with a low square neckline, a fitted band under the bust, huge slashed sleeves trailing to the floor with torn edges, and a front slit over a frayed antique-cream underskirt; smoky-violet lining in the sleeves and flat smoky-violet slippers",
+  "palette": [
+   [
+    "faded carmine",
+    "#b5485a"
+   ],
+   [
+    "antique cream",
+    "#e9dcc0"
+   ],
+   [
+    "smoky violet",
+    "#6a5878"
+   ]
+  ],
+  "kit": "wide wings of shining golden holy light behind her, shedding slow, falling radiant feathers",
+  "variant": "wings of holy light, radiant feathers",
+  "disposition": "Dramatic",
+  "before": "A famous reciter whose sorrowful verses filled great theatres",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wide wings of holy light",
+  "keepsake": "",
+  "work": "Priest: recites sorrowful prayers aloud for mourners beneath her soft, shining wings"
+ },
+ "thrall-lightning-3": {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Wolfkin city-banker thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A flattering wolfkin banker who smiles at every guard, counts every door and fights with a lightning-charged abacus.",
+  "personality": "calculating, flattering, patient, observant, hungry for power",
+  "expression": "a warm, flattering smile with narrow, measuring eyes",
+  "face": "a sleek, long adult face with light tan skin, sharp high cheekbones, a narrow, elegant nose, a pointed chin and smooth, curving lips; narrow copper eyes under thin arched brows; slate-blue hair, side-parted and smoothed into a low coiled knot; neat slate-blue wolf ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth light tan skin, a slim, neat slate-blue wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, bell-shaped cape-coat cut from old dull bottle-green curtains, falling from neat shoulders to the hips, its open round neck and front fastened with copper cord ties, the curtain hem faded and uneven, over a full parchment sackcloth skirt to the ankles with one long mended seam; flat bottle-green cloth shoes",
+  "palette": [
+   [
+    "dull bottle green",
+    "#3f5a48"
+   ],
+   [
+    "parchment",
+    "#d8c9a3"
+   ],
+   [
+    "copper",
+    "#b06a3c"
+   ]
+  ],
+  "kit": "a wooden-framed abacus with rows of polished copper beads, blue-white lightning crackling between them",
+  "variant": "lightning magic, copper-beaded abacus",
+  "disposition": "Schemer",
+  "before": "A city banker who quietly owned half the council",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle is locked round each wrist, the two joined by a short chain, and a thin hammered iron collar, its front smooth and plain all the way round, sits at her neck.",
+  "jobPiece": "a copper-beaded abacus crackling with lightning",
+  "keepsake": "",
+  "work": "Mage: counts the tower's storm crystals and charges each one with sparks from her abacus"
+ },
+ "thrall-ranged-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-3",
+  "name": "Wolfkin well-owner thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A bitter wolfkin well owner who hurls her heavy iron grapnel in cold silence and forgives nobody.",
+  "personality": "resentful, bitter, unforgiving, silent, hard-working",
+  "expression": "a cold, accusing stare with the jaw clenched hard",
+  "face": "a strong, angular adult face with bronze skin, a square jaw, flat high cheekbones, a straight, firm nose and a wide, set mouth; storm-grey eyes under low, straight brows; ash-blonde hair in a jagged, jaw-length cut falling across one brow; ash-blonde wolf ears with dark edges",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; smooth bronze skin, a rough ash-blonde wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close-fitting clay-brown sacking dress to the knee with a square neckline, one long sleeve torn open along the forearm and the other arm bare, rust-coloured patches at the hip and hem, a wide rawhide belt pulling it tight at the waist, darned dull-blue stockings and flat clay-brown shoes",
+  "palette": [
+   [
+    "clay brown",
+    "#7d5f48"
+   ],
+   [
+    "dull blue",
+    "#4f6480"
+   ],
+   [
+    "rust",
+    "#9a4f32"
+   ]
+  ],
+  "kit": "a heavy four-clawed iron well grapnel tied to a long, thick coil of rope",
+  "variant": "four-clawed iron grapnel on a rope",
+  "disposition": "Resentful",
+  "before": "A well owner whose land was seized by creditors",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "One rough iron chain runs over one shoulder and under the other arm, close across her chest and back, with a broad riveted iron collar, its front smooth and plain, round her neck and a separate iron cuff locked round each wrist.",
+  "jobPiece": "a four-clawed iron well grapnel on a long rope",
+  "keepsake": "",
+  "work": "Marksman: hooks distant swinging targets with her grapnel and drags them down without a word"
+ },
+ "thrall-fae-3": {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-3",
+  "name": "Wolfkin wine-seller thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A roguish, flirtatious wolfkin wine seller who courts guards and fairies alike with her glowing enchanted wine.",
+  "personality": "charming, flirtatious, roguish, confident, warm",
+  "expression": "a bold wink with a crooked, inviting grin",
+  "face": "a handsome, lively adult face with deep brown skin, broad cheekbones, a rounded nose, a clean jaw and full lips; warm gold eyes under thick, expressive brows; blue-black hair in a short, tousled crop with one loose curl over the brow; blue-black wolf ears, one tipped sideways",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth deep brown skin, a thick, swaying blue-black wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-open knotted shirt with side-laced trousers",
+  "clothes": "a faded marigold satin shirt knotted firmly under the bust and open low at the neck, its loose sleeves pushed to the elbow and frayed at the cuffs, the midriff bare, over long dull-aubergine trousers fitted at the hips and laced open down the outer legs with pale mint cord; scuffed aubergine ankle boots",
+  "palette": [
+   [
+    "faded marigold",
+    "#d9a441"
+   ],
+   [
+    "dull aubergine",
+    "#4b2a4f"
+   ],
+   [
+    "pale mint",
+    "#b9e0cf"
+   ]
+  ],
+  "kit": "a dented silver goblet of glowing pale mint fairy wine, tiny vine-leaf-winged fairies rising from it",
+  "variant": "vine-leaf fairies, silver wine goblet",
+  "disposition": "Charmer",
+  "before": "A travelling wine seller welcomed at every roadside inn",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A slim rawhide collar, tied at the side with a thin cord, sits loosely round her neck.",
+  "jobPiece": "a dented silver goblet of glowing wine",
+  "keepsake": "",
+  "work": "Priest: pours glowing offering wine at the shrine and charms visitors into leaving gifts"
+ },
+ "thrall-spirit-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-3",
+  "name": "Wolfkin clan-speaker thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave wolfkin clan speaker who steps forward for every captive with her ancestors' ghost wolves beside her.",
+  "personality": "protective, brave, outspoken, self-sacrificing, warm",
+  "expression": "a steady, challenging look with her chin raised",
+  "face": "a striking, broad-boned adult face with deep brown skin, high full cheekbones, a strong straight nose and wide, generous lips; bright amber eyes under bold arched brows; dark chestnut hair in two thick braids falling to the waist; chestnut wolf ears with grey tips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth deep brown skin; a broad, heavy chestnut wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ankle-length dress sewn from an old brick-red wool blanket, with full sleeves frayed at the wrists and a patched, uneven hem; a broad fringed oat shawl crossed over the chest and tucked in at the waist, where a smoke-blue cord belt draws the heavy cloth in above the hips",
+  "palette": [
+   [
+    "brick red",
+    "#9c4a38"
+   ],
+   [
+    "oat",
+    "#d8c8a4"
+   ],
+   [
+    "smoke blue",
+    "#6f8796"
+   ]
+  ],
+  "kit": "a wooden staff topped with a wolf skull; two smoke-blue ancestral ghost wolves",
+  "variant": "wolf-skull staff and ancestral ghost wolves",
+  "disposition": "Protector",
+  "before": "A clan speaker who gave herself up for her people",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A heavy cuff of rough dark iron is locked round each wrist, with no chain between the two.",
+  "jobPiece": "a wolf-skull staff",
+  "keepsake": "a carved bone clan bead",
+  "work": "Priest: speaks the prayers for captives and calls their ancestors to comfort them"
+ },
+ "thrall-two-handed-graceful-3": {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-3",
+  "name": "Wolfkin highland-champion thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A defiant wolfkin highland swordswoman who swings her slender claymore gracefully and will not bow to anyone.",
+  "personality": "defiant, proud, fiery, stubborn, fearless",
+  "expression": "a mocking sneer with blazing eyes and one bared fang",
+  "face": "a fierce, beautiful adult face with fair, wind-flushed skin, sharp cheekbones, a narrow high-bridged nose and a wide, curling mouth; pale ice-green eyes under slanted black brows; windblown raven-black hair to the ribs, one thin braid beside the face; black wolf ears, one held low",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, fair, wind-flushed skin on her bare arms and shoulders; a lean black wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn length of faded cobalt-and-mustard plaid thrown over one shoulder and belted at her narrow waist; beneath it a thin linen-grey shift, sleeveless, its low neckline showing cleavage; the plaid falls into a ragged skirt split to mid-thigh over one long bare leg",
+  "palette": [
+   [
+    "faded cobalt",
+    "#42609c"
+   ],
+   [
+    "dull mustard",
+    "#b8953e"
+   ],
+   [
+    "linen grey",
+    "#bdb8aa"
+   ]
+  ],
+  "kit": "a slender two-handed claymore with a long straight blade and a clover-tipped guard",
+  "variant": "slender two-handed claymore with a clover-tipped guard",
+  "disposition": "Defiant",
+  "before": "A highland clan champion who refused to kneel",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "An iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, a riveted iron collar trails a short broken chain, and iron manacles close round both wrists, joined by a long chain.",
+  "jobPiece": "a slender two-handed claymore",
+  "keepsake": "a pewter clan brooch",
+  "work": "Gladiator: meets every challenger head-on and answers the jeering crowd with a sneer"
+ },
+ "thrall-throwing-3": {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-3",
+  "name": "Wolfkin oyster-seller thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An unbothered wolfkin oyster seller who shrugs at captivity and flicks her short knives without hurry.",
+  "personality": "unruffled, easy-going, dry, unhurried, content",
+  "expression": "half-lidded eyes and a faint, lazy smile",
+  "face": "a lovely, relaxed adult face with sun-browned skin, a softly rounded jaw, a small straight nose and a full lower lip; sleepy dark-brown eyes with long lashes; pale aqua hair in a loose, untidy bun with long strands slipping down; pale aqua wolf ears, drooping slightly",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, sun-browned skin on her bare arms and legs; a fluffy pale aqua wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short sack dress cut from old oyster-grey sailcloth, sleeveless, with a low scooped neck showing cleavage and a frayed hem at the upper thigh; its open sides laced with seaweed-green cord from below the bust, over strips of bare waist and, lower down, the faded salmon cloth shorts that cover her hips; legs and feet bare",
+  "palette": [
+   [
+    "oyster grey",
+    "#b9b5a8"
+   ],
+   [
+    "seaweed green",
+    "#5b6b45"
+   ],
+   [
+    "faded salmon",
+    "#d98f78"
+   ]
+  ],
+  "kit": "a belt of short, broad oyster knives with blunt-tipped steel blades and plain wooden handles",
+  "variant": "belt of short, broad oyster knives",
+  "disposition": "Unruffled",
+  "before": "An oyster seller with a quiet stall by the harbour",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short, broad oyster knife",
+  "keepsake": "",
+  "work": "Cooking: cook, shucks oysters and guts fish for the mess hall at her own slow pace"
+ }
+}

@@ -25,7 +25,7 @@
 
 **Willing is out** (point 2777, the same person as Content in slavery); v5 still has it.
 
-**Changed on 2026-12-29 (points 3813, 3817):** Protector and Snitch are new, opposites of each other; Enduring is now only the one who gets through it (Protector took the caring half); Captured noble is **Still in charge**. Their lines in E-0684 `final/` (`thrall-enduring`, `thrall-captured-noble`) are still the old ones, and Protector and Snitch have none yet; the same for voices and looks. All of that is v6-todo B37.
+**Changed on 2026-12-29 (points 3813, 3817):** Protector and Snitch are new, opposites of each other; Enduring is now only the one who gets through it (Protector took the caring half); Captured noble is **Still in charge**. Their lines are written anew (E-0684 `final/`, 2026-12-31; the old ones are gone) and wait for the designer's word; their looks are done (point 3980); their voices are v6-todo B37.
 
 **A new comment in the game** (point 2781) gets its lines for every archetype, the thralls' dispositions too, before it ships: first a row in E-0684 `lines.txt`, then the writing.
 

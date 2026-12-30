@@ -46,7 +46,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 | 3.1 | **Converters 1 to 4** (names, goods and recipes, buildings and upgrades, units), **abilities, styles, items and relics of 5, the looks (7), the people's voices and sounds of 8, names, life stories and lines of 9,** and the balance numbers of these | | their proofs in v6-content.md part 5 |
 | 3.2 | **Calendar, Stock** | 3.3 | their pages' tests; v5's lists of spoiling |
 | 3.3 | **Asks** | 3.2 | a year of requests unanswered, answered badly, answered late: no text empty |
-| 3.4 | **Units I:** making somebody, standing, joining and leaving, `Unmet`, names, archetypes, looks | 3.5 | v5's lists for a thousand people made; a child of two mercs made and kept `Unmet` |
+| 3.4 | **Units I:** making somebody, standing, joining and leaving, `Unmet`, names, archetypes, looks | 3.5 | v5's lists for a thousand people made; a child of two mercs rolled into a ticket, and made from it with everything on it at 100% |
 | 3.5 | **Fort I:** ground, rooms, tiers, building, moving, taking away | 3.4 | every building can be reached from the start by the tree |
 | 3.6 | **Units II:** XP, levels, stars, traits, injuries, what the player may change | 3.7 | the page's tests |
 | 3.7 | **Fort II:** upgrades, toggles and undoing, tiles, decorations' slots | 3.6 | the page's tests; Prestige set aside and given back |

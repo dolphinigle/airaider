@@ -1,0 +1,884 @@
+{
+ "doctor-6": {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "European mountain healer",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A wild, laughing European mountain healer who hates walls and rules and packs wounds with her bare hands.",
+  "personality": "wild, fearless, blunt, hearty, restless",
+  "expression": "a wide, toothy, untamed grin",
+  "face": "a European face with sun-flushed fair skin, broad high cheekbones, a short straight nose, full lips and strong untamed brows; bright green eyes; a long, tangled dark-gold mane falling past the shoulders, with thin beaded braids scattered through it",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, sun-flushed fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed linen halter with loincloth panels",
+  "clothes": "broad strips of gentian-violet linen crossed firmly over the chest and tied behind the neck as a halter, a bare midriff, long lichen-green loincloth panels front and back knotted at both hips, a russet owl-feather half-cape over one shoulder, a braided leather hip cord with bone beads, bare legs and hide ankle wraps",
+  "palette": [
+   [
+    "gentian violet",
+    "#4a3fc0"
+   ],
+   [
+    "lichen green",
+    "#c9dc3a"
+   ],
+   [
+    "owl russet",
+    "#8a4a22"
+   ]
+  ],
+  "kit": "a stoppered horn of amber pine-pitch salve and a hide pouch of clean moss dressings",
+  "variant": "pine-pitch salve horn",
+  "work": "Doctor: wound healer of the infirmary, packs deep wounds with moss and salve",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ "melee-natural-or-beast-5": {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-5",
+  "name": "Roman gold-handed pawnbroker",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A miserly Roman pawnbroker who grudges every candle and fights with bare hands that harden into gold.",
+  "personality": "miserly, suspicious, shrewd, stubborn, tireless",
+  "expression": "narrowed, counting eyes and tightly pressed lips",
+  "face": "a Roman face with cool ivory skin, a long high-bridged nose, fine hollow cheeks, a slim jaw and thin, sharply angled brows; sharp amber eyes with dark lashes; black hair in a severe centre parting, two flat braids coiled over the ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, cool ivory skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high-necked wool gown with knotted shawl",
+  "clothes": "a straight, loose verdigris wool gown falling to the ankle, high-necked and long-sleeved, its plain cuffs turned back to the elbow, a walnut-brown wool shawl knotted tight over the chest, a narrow walnut leather belt with a heavy ring of coin-gold keys, thick brown stockings and flat, much-mended leather shoes",
+  "palette": [
+   [
+    "verdigris",
+    "#4f8a7b"
+   ],
+   [
+    "walnut brown",
+    "#6b5443"
+   ],
+   [
+    "coin gold",
+    "#d2a63c"
+   ]
+  ],
+  "kit": "bare hands with an inborn golden touch, hands and forearms hardening into solid gold claws",
+  "variant": "golden touch claws",
+  "work": "negotiation: values pawned goods and haggles over every coin as the company's broker",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "lightning-5": {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "European theatre applauder",
+  "archetypeFamily": "schemer",
+  "twist": "A fawning European theatre applauder who praises anyone important and claps lightning from her silver-palmed gloves.",
+  "personality": "flattering, eager to please, charming, observant, secretly fearful",
+  "expression": "an eager, admiring smile with nervous, watchful eyes",
+  "face": "a European woman's adult face with peachy fair skin, a soft pointed chin, a small upturned nose, smooth high cheekbones and glossy full lips; round hazel eyes with long curled lashes; honey-brown curls cut to the jaw, a teal ribbon tied at one side",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, peachy fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "shoulder-cutout silk dress with bow train",
+  "clothes": "a guava-pink silk dress with a fitted, softly gathered bodice, cutouts baring both shoulders, close sleeves to the wrist and a short ruffled hem in front, a broad thunder-teal sash tied behind in a huge bow whose long train falls to the heels, sewn with small honey-gold bells, sheer pale stockings and teal heeled slippers",
+  "palette": [
+   [
+    "guava pink",
+    "#ee7f7a"
+   ],
+   [
+    "thunder teal",
+    "#1f6a75"
+   ],
+   [
+    "honey gold",
+    "#e3b04b"
+   ]
+  ],
+  "kit": "thin teal silk gloves with polished silver palms, forked lightning cracking from every clap",
+  "variant": "silver-palmed clapping gloves",
+  "work": "roguery: charms and flatters important guests as a courtier of the salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ "crossbow-5": {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "European thorn-crossbow villainess",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A gloating but kind-hearted European who vows to rule the world in darkness with her thorn-carved crossbow.",
+  "personality": "theatrical, boastful, dramatic, soft-hearted, proud",
+  "expression": "a triumphant villain's smirk, chin raised",
+  "face": "a European face with porcelain skin, a heart-shaped outline, a slim straight nose, sweeping high-arched brows and full dark lips; gleaming red-brown eyes with thick black lashes; straight black hair falling to the hips, one white lock running down beside the face",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth porcelain skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "satin tailcoat gown with chest opening",
+  "clothes": "a black satin tailcoat gown closely fitted to the waist, with wide batwing sleeves and a pointed opening at the chest, a high stiff collar, long split tails lined in poison-green silk, a broad magenta sash wound at the waist, a black satin front skirt to the knee, sheer black stockings and pointed black heeled boots",
+  "palette": [
+   [
+    "batwing black",
+    "#17131c"
+   ],
+   [
+    "poison green",
+    "#7be04a"
+   ],
+   [
+    "wicked magenta",
+    "#d0308f"
+   ]
+  ],
+  "kit": "a black wooden crossbow carved all over with thorns, and a slim black quiver of green-feathered bolts",
+  "variant": "thorn-carved black crossbow",
+  "work": "artistry: sings villains' ballads and performs dramatic tales on the tavern stage",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "frost-5": {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-5",
+  "name": "European black-ice frost mage",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A solemn, theatrical European who swears an ancient winter sleeps in her wrapped left arm and hurls black ice.",
+  "personality": "dramatic, solemn, imaginative, proud, earnest",
+  "expression": "an intense stare with a grave, secretive half-smile",
+  "face": "a European face, adult and striking, pale skin, a pointed chin, fine high cheekbones, a slim straight nose and finely cut lips; intense grey-blue eyes under dark slanting brows; chestnut hair in a sleek slanted bob falling over one eye",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth pale skin on her bare right arm and shoulder",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sleeveless knee-length silk qipao",
+  "clothes": "a sleeveless ink-blue silk qipao cut close from its high collar to the knee, piped in frost lilac and fastened aslant with cord-orange knot buttons, a short side slit; the left arm bound from knuckles to shoulder in frost-lilac cloth and knotted orange cord, the right bare; soft ink-blue ankle boots",
+  "palette": [
+   [
+    "ink blue",
+    "#20263a"
+   ],
+   [
+    "frost lilac",
+    "#cdbdf0"
+   ],
+   [
+    "cord orange",
+    "#e07a2c"
+   ]
+  ],
+  "kit": "jagged shards of black ice conjured from her cloth-wrapped left arm, trailing pale lilac mist",
+  "variant": "black ice from a cloth-wrapped arm",
+  "work": "artistry: performs solemn winter legends and dramatic songs for the evening crowd",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "animal-companion-5": {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Roman billy-goat herder",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Roman goatherd who complains about everything and never fails anyone, fighting beside her great horned goat.",
+  "personality": "grumpy, dependable, stubborn, blunt, secretly caring",
+  "expression": "a deep scowl with a pushed-out lower lip",
+  "face": "a Roman face, grown, strong and handsome; ruddy fair skin, a strong high-bridged nose, broad cheekbones, a firm chin and a full lower lip; dark hazel eyes under thick, low brows; thick dark brown curls chopped at the jaw",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, ruddy fair skin on her throat and hands",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close-cut felt coat-dress with leggings",
+  "clothes": "a heather-mauve felt coat-dress cut close from shoulder to hip and ending at the knee, hooked shut down the front from a small standing collar, with long tight sleeves and cloudberry-orange woven braid along every edge; a narrow peat-brown leather belt, snug peat-brown wool leggings and sturdy peat-brown hide boots",
+  "palette": [
+   [
+    "heather mauve",
+    "#9a7fb8"
+   ],
+   [
+    "cloudberry orange",
+    "#f08c2e"
+   ],
+   [
+    "peat brown",
+    "#4a3528"
+   ]
+  ],
+  "kit": "a powerful grown billy goat, shaggy and cream-coated, with great curved horns and a cloudberry-orange woven collar",
+  "variant": "great horned billy goat",
+  "work": "Animal Handling: milks the goats, trims their hooves and feeds the livestock in the barn",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ "magic-unorthodox-5": {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "European dream-feather bedmaker",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy, smiling European featherbed maker whose enchanted down feathers float her along and put enemies to sleep.",
+  "personality": "dreamy, cheerful, forgetful, trusting, gentle",
+  "expression": "a vague, happy smile with faraway eyes",
+  "face": "a European face, adult and softly lovely; peachy fair skin, rounded cheekbones, a small straight nose and full peach-pink lips; wide, faraway hazel eyes under light arched brows; feathery honey-gold hair in a loose, slipping braid down to her waist",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, peachy fair skin on her throat and collarbones",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "bedmaker's smock-dress with quilted apron",
+  "clothes": "a loose pale-lavender cotton bedmaker's smock-dress to mid-calf, with a wide, softly gathered neckline and ballooning sleeves caught at the wrists with nectarine ribbons; a quilted down-white apron tied snugly at the waist with a broad nectarine ribbon bow behind; down-white stockings and soft pale-lavender cloth shoes",
+  "palette": [
+   [
+    "pale lavender",
+    "#d9b3f0"
+   ],
+   [
+    "down white",
+    "#fbf3df"
+   ],
+   [
+    "nectarine",
+    "#f59a3c"
+   ]
+  ],
+  "kit": "a drifting cloud of large enchanted white down feathers, softly glowing and shedding sleepy golden dust",
+  "variant": "enchanted dream feathers",
+  "work": "tailoring: sews and stuffs featherbeds, quilts and pillows in the needle room",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "dark-5": {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "European shadow-hound footwoman",
+  "archetypeFamily": "sweetheart",
+  "twist": "An eager, devoted European footwoman who follows her captain everywhere and sends her shadow hound to earn praise.",
+  "personality": "devoted, eager, affectionate, loyal, easily delighted",
+  "expression": "shining, hopeful eyes and an eager, open smile",
+  "face": "a European face, adult, pretty and open; rosy fair skin with light freckles over the cheeks, a softly squared jaw, a short straight nose and a wide, full mouth; big brown eyes under soft brows; fluffy auburn-brown hair in two low, floppy side tails",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, rosy fair skin with light freckles on the cheeks",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "tight footman's jacket with fitted breeches",
+  "clothes": "a caramel wool footman's jacket cut tight to the waist, with a short standing collar, long close sleeves and rows of black braid across the buttoned front; a soft sky-blue neckcloth tied at the throat, high-waisted fitted black breeches with a slim caramel side stripe, and polished black leather knee boots",
+  "palette": [
+   [
+    "caramel",
+    "#b9783f"
+   ],
+   [
+    "shadow black",
+    "#1f1c22"
+   ],
+   [
+    "sky blue",
+    "#8cc4e8"
+   ]
+  ],
+  "kit": "a full-grown, bounding hound of living black shadow with smoky edges and bright sky-blue eyes",
+  "variant": "bounding shadow hound",
+  "work": "Cooking: carries dishes from the kitchen and serves the tables in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "leadership-6": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Roman former governor",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A jaded Roman former governor who has seen every wonder and settles the company's petitions out of tired habit.",
+  "personality": "jaded, weary, dry, competent, unshakable",
+  "expression": "half-lidded, unimpressed, faintly tired gaze",
+  "face": "a Roman face, a mature beauty of fifty, fair skin with fine lines at the eyes and beside the mouth, a proud arched nose, hollowed cheeks, heavy-lidded dark eyes, long straight silver-grey hair loosely pinned up with strands slipping free",
+  "body": "mature",
+  "bodyText": "a mature woman of fifty, the mature lady archetype, whose face shows it: lines at the eyes, lines beside the mouth; then her own figure, tall and graceful with a full bust, a soft waist and long legs, fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose wide-sleeved silk robe",
+  "clothes": "a long, loose ash-plum silk robe crossed over the chest and falling in heavy folds to the ankles, wide hanging sleeves that show their celadon lining, a celadon under-collar at the neck, a broad brass-yellow sash wound at the waist and tied flat, and soft ash-plum silk slippers",
+  "palette": [
+   [
+    "ash plum",
+    "#6f5a78"
+   ],
+   [
+    "celadon",
+    "#b7d3c0"
+   ],
+   [
+    "tarnished brass",
+    "#b9a03c"
+   ]
+  ],
+  "kit": "a heavy old brass signet ring and a bundle of rolled petition scrolls tied with celadon ribbon",
+  "variant": "signet ring, petition scrolls",
+  "work": "Leadership: steward, hears the company's petitions, settles its disputes and seals each decision",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "draconic-5": {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "European ash-dragon pact fighter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A dry, cynical European who expects the worst of everyone and fights with her pact dragon's ash-grey fire.",
+  "personality": "cynical, dry, guarded, clear-headed, stubborn",
+  "expression": "crooked half-smile, one doubting raised eyebrow",
+  "face": "a European face with cool fair skin, a long narrow nose, lean cheeks, a fine-cut jaw and a wide, thin-lipped mouth; tired blue eyes under straight dark-blond brows; shaggy dark-gold hair to the shoulders, with uneven strands falling across the forehead",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, cool fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "scale-cut hide cuirass",
+  "clothes": "a close cuirass of thick black-green hide cut in overlapping scales, shaped to her bust and narrow waist and buckled shut down the front, a sulphur-yellow high collar, black-green hide shoulder caps and bracers over fitted ash-rose padded sleeves, slim ash-rose breeches, a plain black-green belt and tall black-green hide boots; no helmet",
+  "palette": [
+   [
+    "black-green",
+    "#1f3d33"
+   ],
+   [
+    "sulphur yellow",
+    "#dcc93a"
+   ],
+   [
+    "ash rose",
+    "#c79aa0"
+   ]
+  ],
+  "kit": "a lean smoke-grey dragon spirit the size of a wolfhound, with pale ash-grey fire in its jaws",
+  "variant": "lean smoke-grey dragon spirit, ash fire",
+  "work": "negotiation: bargains over the company's contracts as its broker and checks every term for tricks",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ "single-weapon-5": {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-5",
+  "name": "European flanged-mace fighter",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A tender, tearful European who weeps through every fight and still wins it with her flanged mace.",
+  "personality": "tearful, tender, sensitive, brave, persistent",
+  "expression": "brimming eyes, trembling lip, flushed nose",
+  "face": "a European face, adult and delicate, with fair skin, a pink straight nose and pink cheeks, soft high cheekbones, a full lower lip and fine, worried brows; large wet blue-green eyes with damp dark lashes; soft auburn hair in two loose low buns at the nape",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, firm arms, fair skin flushed pink at the nose and cheeks",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced wool sheath tunic with hose",
+  "clothes": "a raindrop-blue wool sheath tunic to mid-thigh, laced tight down both sides with raspberry cord so it follows her bust, waist and hips, long close sleeves, a wide cream linen collar lying over the shoulders, a narrow raspberry leather belt, close opaque cream hose and raspberry leather ankle boots",
+  "palette": [
+   [
+    "raindrop blue",
+    "#7fa6c9"
+   ],
+   [
+    "cream",
+    "#f4ead6"
+   ],
+   [
+    "raspberry",
+    "#b5375b"
+   ]
+  ],
+  "kit": "a small steel flanged mace with a short dark-wood haft and a raspberry leather grip",
+  "variant": "small flanged mace",
+  "work": "doctor: washes wounds, changes bandages and comforts the injured in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "survival-6": {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "European pheasant trapper",
+  "archetypeFamily": "yandere",
+  "twist": "A lovestruck European pheasant trapper who plans her wedding after one greeting and brings her chosen one supper daily.",
+  "personality": "lovestruck, possessive, devoted, capable, relentless",
+  "expression": "dreamy, adoring, unblinking smile",
+  "face": "a European woman's face with glowing fair skin, blushing cheeks, a heart-shaped outline, a small straight nose and full rose-pink lips; wide violet-blue eyes under soft curved brows; long chestnut waves falling to the waist under a crown of white wild roses",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, a smooth bare back and rounded shoulders, glowing fair skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter gown with thigh split",
+  "clothes": "a bridal-ivory doeskin halter gown with a closed neck, fitted over the bust and waist, the back bare to the waist above a big bluebell silk bow, the long skirt split at one side to mid-thigh, a short ivory lace veil falling behind her hair, and laced copper-brown leather boots to the knee",
+  "palette": [
+   [
+    "bridal ivory",
+    "#f5eedf"
+   ],
+   [
+    "bluebell",
+    "#5a4fcf"
+   ],
+   [
+    "pheasant copper",
+    "#b5652b"
+   ]
+  ],
+  "kit": "two small domed wicker pheasant traps tied with bluebell ribbons and a coil of thin cord",
+  "variant": "ribboned wicker pheasant traps",
+  "work": "Survival: traps pheasants and other game birds for the kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "animal-handling-6": {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-6",
+  "name": "European zoo mistress",
+  "archetypeFamily": "schemer",
+  "twist": "A gracious, ruthless European zoo mistress who greets every guest warmly and feeds her hyenas with perfect calm.",
+  "personality": "courteous, ruthless, warm-mannered, patient, dangerous",
+  "expression": "a warm hostess's smile with cold eyes",
+  "face": "a European face with smooth ivory skin, softly rounded cheeks, a neat firm chin, a slightly aquiline nose and full mulberry lips; cold pale green eyes under tapered dark brows; glossy mahogany hair in a sleek side-swept chignon",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth ivory skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded hide riding dress",
+  "clothes": "a pistachio hide riding dress moulded close to the body from a high burnt-saffron collar down to the knee, fastened along the front with a single line of small pearl buttons; long, smooth mulberry leather gloves past the elbow, a slim burnt-saffron belt and heeled mulberry riding boots",
+  "palette": [
+   [
+    "pistachio",
+    "#b4e07a"
+   ],
+   [
+    "mulberry",
+    "#7a0f4c"
+   ],
+   [
+    "burnt saffron",
+    "#e08a1e"
+   ]
+  ],
+  "kit": "long silver meat tongs and a pair of braided mulberry leather hyena leads",
+  "variant": "silver meat tongs, hyena leads",
+  "work": "animal handling: feeds, trains and keeps the hyenas and other strange beasts at the zoo",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "European red-flood berserker mage",
+  "archetypeFamily": "berserker",
+  "twist": "A wild-eyed European who laughs through her battle frenzy, drowning the field in red floodwater and shrieking wind.",
+  "personality": "frenzied, reckless, unstoppable, forgetful, quiet afterwards",
+  "expression": "huge staring eyes and a wide, breathless battle grin",
+  "face": "a European face, adult and heart-shaped, with pale fair skin flushed high on the cheeks; a short straight nose and full lips; wide bright green eyes under thin arched brows; long dark-honey hair, loose, wet and tangled, falling across one eye",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; pale fair skin, flushed at the throat",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "waist-shaped velvet brigandine",
+  "clothes": "a closed storm-violet velvet brigandine, shaped to the waist and flared to mid-thigh, set with close rows of steel rivets and laced down both sides in sharp willow green; torn flood-red linen sleeves with ragged ends, close-fitting dark violet wool breeches and tall black leather boots with steel buckles",
+  "palette": [
+   [
+    "storm violet",
+    "#5b35d6"
+   ],
+   [
+    "flood red",
+    "#a80f24"
+   ],
+   [
+    "sharp willow green",
+    "#b6dc2c"
+   ]
+  ],
+  "kit": "a roaring surge of red floodwater and a pale, shrieking ribbon of cutting wind",
+  "variant": "roaring red floodwater and cutting wind",
+  "work": "tailoring: washes the company's laundry in churning water and dries it with warm wind",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "spirit-nature-5": {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Roman frog-spirit marsh shaman",
+  "archetypeFamily": "tsundere",
+  "twist": "A bossy Roman marsh shaman who insists she is a princess, commands a glowing frog spirit and blushes at kindness.",
+  "personality": "demanding, proud, bossy, easily flustered, lonely",
+  "expression": "an imperious stare over hotly blushing cheeks",
+  "face": "a Roman face, adult and finely cut, with fair skin that flushes quickly; a proud arched nose, a lifted chin and full lips; large grey-green eyes under dark sweeping brows; thick dark brown waves cut at the chin under a woven golden reed crown",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; fair skin, quick to flush on the bare shoulder and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered dress with laced open sides",
+  "clothes": "a long marsh-iris purple linen dress draped from one shoulder, the other shoulder bare, both sides open from ribs to waist and laced with frog-orange cord, the skirt falling smoothly to the ankle; a trailing waterlily-pink cloth train fastened at the back of the waist, and flat frog-orange leather sandals",
+  "palette": [
+   [
+    "marsh iris",
+    "#5b3fa0"
+   ],
+   [
+    "waterlily pink",
+    "#f2c4cf"
+   ],
+   [
+    "frog orange",
+    "#ee7a22"
+   ]
+  ],
+  "kit": "a great frog spirit of glowing orange light, as big as a large hound",
+  "variant": "great glowing orange frog spirit",
+  "work": "roguery: receives noble guests at the Salon and charms them with grand court manners",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ "unarmed-5": {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Roman gloved officer",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A cold, proud Roman officer who keeps everyone at arm's length and ends fights with one gloved backhand.",
+  "personality": "cold, proud, distant, controlled, exacting",
+  "expression": "an icy, level stare with unsmiling closed lips",
+  "face": "a Roman face with cool ivory skin, a long elegant oval shape, a fine high-bridged nose, sharp cheekbones and finely cut pale rose lips; pale grey eyes under level black brows; straight black hair, centre-parted, in a sleek low tail",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; cool ivory skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "high-collared officer's coat",
+  "clothes": "a spotless frost-lavender wool officer's coat, cut close at the waist and buttoned to a high collar, its skirts falling to the knee, with dark aubergine facings, cuffs and shoulder straps; long glacier-cyan leather gloves to the elbow, narrow dark aubergine breeches and polished black knee boots",
+  "palette": [
+   [
+    "frost lavender",
+    "#c9c6ea"
+   ],
+   [
+    "dark aubergine",
+    "#3a1640"
+   ],
+   [
+    "glacier cyan",
+    "#58c4dc"
+   ]
+  ],
+  "kit": "no weapon, only long glacier-cyan leather gloves with firmly stitched knuckles",
+  "variant": "gloved backhands and exact parries",
+  "work": "leadership: drills the new recruits and inspects their ranks, boots and buttons",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "polearm-5": {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Roman gilded-glaive beauty",
+  "archetypeFamily": "airhead",
+  "twist": "A gorgeous, empty-headed Roman who loves compliments and pretty things and twirls her gilded glaive for admirers.",
+  "personality": "sweet, vain, simple, flirtatious, fun-loving",
+  "expression": "dazzling blank smile, fluttering lashes",
+  "face": "a Roman face with golden fair skin, a soft oval shape, a small straight nose, rounded cheekbones and full glossy pink lips; big aquamarine eyes under long dark lashes; huge bouncy honey-blonde curls falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth golden fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "jewelled satin halter two-piece",
+  "clothes": "a jewelled bubblegum-pink satin halter two-piece, its gathered top edged with small turquoise stones and its low-cut bottoms clasped at the hips with bright gold rings, a sheer turquoise hip scarf tied low on one side, stacked gold bangles on both wrists and flat gold sandals; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "bubblegum pink",
+    "#ff7fb5"
+   ],
+   [
+    "turquoise",
+    "#2fc4c0"
+   ],
+   [
+    "bright gold",
+    "#f0c04a"
+   ]
+  ],
+  "kit": "a gilded glaive with a slim curved blade and a long pink silk tassel below it",
+  "variant": "gilded glaive with pink tassel",
+  "work": "artistry: dances with bright ribbons and sings simple love songs on the tavern stage",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ "two-handed-heavy-5": {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-5",
+  "name": "European great-axe gentlewoman",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A snobbish European gentlewoman who judges everyone's breeding at a glance and swings a silver-inlaid great axe.",
+  "personality": "snobbish, critical, refined, vain, secretly insecure",
+  "expression": "nose lifted, one brow disdainfully raised",
+  "face": "a European face with powdered fair skin, a slender heart shape, a slim arched nose, high smooth cheekbones and a small full rose mouth; cool hazel eyes under fine arched brows; chestnut hair in a tall updo pinned with pearls",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth powdered fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded court coat with tight breeches",
+  "clothes": "a puce velvet court coat moulded close from shoulder to waist and fastened with old-gold buttons, cut away at the hips over skintight pale mint breeches, white stockings gartered below the knee, a crisp pale mint ruff at the throat, fitted old-gold gloves and heeled puce court shoes with gold buckles",
+  "palette": [
+   [
+    "puce",
+    "#8e3f5c"
+   ],
+   [
+    "pale mint",
+    "#bfeee0"
+   ],
+   [
+    "old gold",
+    "#c79a2e"
+   ]
+  ],
+  "kit": "a two-handed parade great axe with a broad crescent blade inlaid with silver scrollwork and a dark haft",
+  "variant": "silver-inlaid parade great axe",
+  "work": "lore: scribe, keeps the records of noble families and corrects their pedigrees",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "weapon-and-shield-5": {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "European pot-lid buckler freeloader",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A cosy, shameless European who eats at everyone's table and repays them by blocking blows with a pot-lid buckler.",
+  "personality": "freeloading, friendly, lazy, shameless, good-natured",
+  "expression": "sleepy, hungry, disarming smile",
+  "face": "a European face with rosy fair skin, a round shape, full dimpled cheeks, a short button nose and soft wide lips; warm brown eyes with heavy, drowsy lids; tousled light brown hair in a half-fallen topknot, loose locks around the cheeks and neck",
+  "body": "plump",
+  "bodyText": "a chubby build, the chubby innkeeper archetype: full round cheeks, soft plump arms, a full bust, a thick soft waist, wide hips, full thighs, little visible muscle, rosy fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "borrowed boiled-leather cuirass, let-out side lacing",
+  "clothes": "a borrowed duck-teal boiled-leather cuirass shaped over the bust and closed in front, its side lacing let out wide over a plum linen shirt with loose, full sleeves, a pumpkin neckerchief knotted at the throat, a broad brown belt, snug plum wool breeches and soft brown boots turned down at the calf",
+  "palette": [
+   [
+    "duck teal",
+    "#3f9fa0"
+   ],
+   [
+    "plum",
+    "#6a2b5e"
+   ],
+   [
+    "pumpkin",
+    "#d9702b"
+   ]
+  ],
+  "kit": "a knobbed oak cudgel and a round buckler made from a dented iron pot lid",
+  "variant": "oak cudgel and pot-lid buckler",
+  "work": "cooking: tastes the stews and ladles out supper in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "thrall-holy-3": {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-3",
+  "name": "European bell-ringer thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A menacing European bell-ringer who smiles politely, never hurries and lets her shining handbell toll for each opponent.",
+  "personality": "menacing, polite, patient, obedient, quietly cruel",
+  "expression": "a small courteous smile under calm eyes that never blink",
+  "face": "a European face with smooth pale fair skin, a long oval adult shape, high cheekbones, a slim straight nose and soft full lips; calm, very dark brown eyes under level brows; honey-gold hair in a neat braided crown, a few fine strands loose at the nape",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth pale fair skin on her bare arms and shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "sleeveless fitted livery coat with narrow hose",
+  "clothes": "a tight knee-length livery coat in faded mulberry wool, cut close at the waist and hips and buttoned down the front with small bell-shaped bronze buttons, both sleeves torn off at the shoulder, with a frayed tallow-cream collar, over narrow bronze-brown hose worn thin at the knees and scuffed flat hide shoes",
+  "palette": [
+   [
+    "faded mulberry",
+    "#7a4a62"
+   ],
+   [
+    "tallow cream",
+    "#e0d2ae"
+   ],
+   [
+    "dull bronze",
+    "#7d6238"
+   ]
+  ],
+  "kit": "a heavy bronze handbell with a dark wooden grip that rings out rings of white holy light",
+  "variant": "heavy bronze handbell",
+  "heritage": "european",
+  "skin": "fair, pale",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A cathedral bell-ringer who tolled the hour of every hanging",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round both shoulders and through the armpits to an iron ring between her shoulder blades, with a plain riveted iron collar round her neck and a separate iron cuff on each wrist.",
+  "jobPiece": "a heavy bronze handbell",
+  "keepsake": "",
+  "work": "Priest: tolls the shrine bell for the dead and leads the slow funeral prayers"
+ },
+ "thrall-lightning-3": {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Roman hoop-maker thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hopeful Roman hoop maker who sings through hard nights and spins lightning round a great copper hoop.",
+  "personality": "cheerful, resilient, warm, brave, privately tired",
+  "expression": "a bright singing smile under slightly tired eyes",
+  "face": "a Roman face with warm fair skin, a high-bridged nose, dimpled cheeks and a wide, generous adult mouth; shining hazel eyes, slightly tired at the corners; springy dark brown curls piled up in a melon headscarf, loose at the temples",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, warm fair skin on her throat and capable hands",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long striped knitted coat over a loose wool dress",
+  "clothes": "a long, loose knitted wool coat to the calf in uneven stripes of faded melon and washed teal, worn open, with wide sleeves and darned elbows, over a roomy soft-cream wool dress with a round neck and a mended hem, a faded melon headscarf knotted round her hair, and worn brown hide ankle boots",
+  "palette": [
+   [
+    "faded melon",
+    "#e39a78"
+   ],
+   [
+    "washed teal",
+    "#5e9a98"
+   ],
+   [
+    "soft cream",
+    "#efe4c8"
+   ]
+  ],
+  "kit": "a great copper hoop, wider than her shoulders, ringed all the way round with crackling blue-white lightning",
+  "variant": "great copper hoop",
+  "heritage": "roman",
+  "skin": "fair, warm",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A barrel-hoop maker who sang at every village harvest",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a great copper hoop",
+  "keepsake": "a robin-blue ribbon tied round one wrist",
+  "work": "Mage: spins captured lightning round copper hoops to power the tower's lamps, singing as she works"
+ },
+ "thrall-melee-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-3",
+  "name": "European ship-wrecker thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A savage European ship wrecker who strikes before she thinks and swings an iron anchor at anyone near.",
+  "personality": "violent, savage, impulsive, fearless, untamed",
+  "expression": "a furious snarl with bared teeth and a wild stare",
+  "face": "a European face with wind-reddened fair skin, broad cheekbones, a strong jaw, a short straight nose and full lips; wild pale green eyes under thick copper brows; matted copper-red hair hacked unevenly at the shoulders, falling over her brow",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, wind-reddened fair skin on her bare arms and calves",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "laced sharkskin cuirass with ragged breeches",
+  "clothes": "a thick shark-grey sharkskin cuirass, gouged and salt-worn, shaped to the bust and waist and laced shut with tar-black cord down to the hip, one heavy shoulder guard still in place and the other torn away, over ragged faded-orange breeches ending in shreds below the knee, and low tar-black hide boots",
+  "palette": [
+   [
+    "shark grey",
+    "#5f7480"
+   ],
+   [
+    "faded signal orange",
+    "#c8643a"
+   ],
+   [
+    "tar black",
+    "#25211f"
+   ]
+  ],
+  "kit": "a small iron ship's anchor, rust-pitted and blunt-fluked, on a short heavy chain",
+  "variant": "ship's anchor on a chain",
+  "heritage": "european",
+  "skin": "fair, wind-reddened",
+  "dress": "western",
+  "disposition": "Violent",
+  "before": "A coastal wrecker who fought her own crew for plunder",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged dark iron collar sits round her neck, joined by a short iron chain to the iron manacle on each wrist, and a rawhide muzzle hangs pulled down under her chin, leaving her mouth free.",
+  "jobPiece": "a small iron ship's anchor on a short chain",
+  "keepsake": "",
+  "work": "Gladiator: smashes shields and barricades with her anchor while the crowd roars"
+ }
+}

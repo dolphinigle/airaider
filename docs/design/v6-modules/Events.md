@@ -191,7 +191,7 @@ Every worked example is worked out by hand from the code, the list and its numbe
    | Return | people of one parent × of the child: of the two parents, one by dice; if one has left, the other (4025) | the same | that parent |
    | Wedding | the two peoples, in either order | 4, by the sexes, as above | `A` is the one of the event's first people; both of one people: the lower id *(Claude's)* |
 
-   `{C}` is the child's given name: the birth's story says it already, and it exists, since the child was made when the pregnancy was shown. No child is ever cast or stands as a figure. *Test:* an orc man marries an elf woman: event `fw42`, elf and orc; so she is `A`, and the story is the 4th.
+   `{C}` is the child's given name: the birth's story says it already, and it exists, since the baby is rolled just before `BirthDue` is told (4032). **At a birth of the avatar's child the opened event has the two name boxes** (Relations' `NameChild`, 4033); `{C}` follows what is typed, in the story and in every line about it. No child is ever cast or stands as a figure. *Test:* an orc man marries an elf woman: event `fw42`, elf and orc; so she is `A`, and the story is the 4th.
 
    Which story of a new tier comes hangs on the country the fort stands in and whether its faction likes us (3322, FT-128).
 

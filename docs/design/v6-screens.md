@@ -575,12 +575,12 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 |---|---|
 | `TreatmentUnpaid`, `ToggleStarved`, `TileStarved` | the building's red plate next week, and the goods running out on the report |
 | `RequestLapsed`, `RequestLetGo`, `UnitTiredOfWaiting`, `LessonWaited`, `ConversionWaits` | *needs a place:* the report's right side, one small line each under its group; first left out when it is full. End the week? warns of the first two before |
-| `ChildLost`: nobody is left a child away could come home to | *needs a place and words:* Records keeps it in `History`, but no small news and no screen says it |
 | `MarketShuts`, `MarketOpens`, `SeasonTurned` | the season's sign on the top bar; End the week?'s next event |
 | `EventEffectOver`, `RelationEnded`, `PrestigeShort` | the top bar (Prestige in red); the Embassy; nothing for an event's effect, which shows its last week where it works |
 | what works now from an event of some weeks: a need used up slower, a building that makes more | *no screen lists it.* A small sign beside the thing it changes, and in that number's why-list |
 | `RelationBegan`, wars and alliances of the factions | the newspaper; then a small sign at both pennants on the Embassy (the seven signs are drawn: E-0670, group Factions), with the weeks left on the opened faction |
 | the seven things that lie on quests for some weeks (Quests' `ConditionsNow`) | a small badge on the notice and a banner as the quest starts; five of the seven badges are still to draw ([Quests](v6-modules/Quests.md) part 12) |
+| the player names their own child (4033) | on the opened birth event, under the story: two boxes with the rolled name, a die beside them; the story changes with them. Afterwards on the avatar's card, beside "grows up in ..." |
 | pregnant, child away, off quests ([family.md](family.md)) | a line under the name on the unit's page and row, as "in a lesson, 2 weeks"; the squad picker's reason |
 
 ### D. Screens nobody has drawn
@@ -612,12 +612,10 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 
 | | | Taken here |
 |---|---|---|
-| E1 | **Who likes whom:** v6-rules and Views have it on the unit's page (3845); v6-todo C45 has it after Early Access (3937, a reading of "all the C stuff") | Question 1. Until then a plain popup: rows of the unit list, partner, family, then by strength |
 | E2 | The full fort has "all tiles bought", but there is no last tile (2165) | 36 a building, as drawn |
 | E3 | "End Week always works" ([concept-art.md](concept-art.md)) but over the manpower limit it waits (1121, 1763) | it waits |
 | E4 | 122 goods on the full goods list's notes; the data have 121 | 121 |
 | E5 | The lootbox notes open chests from a list in the Warehouse; they wait and open on Fortune (2956), without a Warehouse (3845) | Fortune |
-| E6 | [family.md](family.md) reckons a child's times with v5's year of 12 weeks; v6 has 16 (2001) | the weeks as they stand there, until the designer answers ([Relations.md](v6-modules/Relations.md) part 13) |
 | E7 | The pictures of `screens/start-2-roll` and `screens/start-3-create` offer less than 3996 allows (v6-todo C53) | both have "Change", which opens the page Story of Character for the avatar, with the fields of `WriteSelf` |
 | E8 | The pictures of the old papers have twelve weeks, the Roster's strips are the pale ones, some buttons are black, building signs are made up | the notes win over the pictures |
 
@@ -627,6 +625,6 @@ Every command not named above has its button or its press in the notes of an acc
 
 ## 7. Questions for the designer
 
-1. **Who likes whom:** in the first release or after it? *Proposed:* in it, as a plain list that opens from the unit's page. Friendships decide weddings and moods from the first day, and the player's own marriage needs "friends" to be seen. It is one popup of rows we already have.
+None. *(Settled: who likes whom is in the first release, a plain list on the unit's page, read only, no picture needed: partner, family, then by strength; 3845, 4035.)*
 
 *Settled (Claude's):* what an event does for some weeks stays in sight as a small sign beside the number it changes, with the weeks left; no list.
