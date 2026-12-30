@@ -166,7 +166,15 @@ The game draws the sweep between the weapon in the wind-up and the weapon in the
 
 Only where there is no mark, or it lies as near to both (about one swing in ten): the short way; but for a blade that starts behind the back and turns more than a quarter, over the top.
 
-Worked example: `path()` in `docs/design/effect-points-page/weapons.html`.
+**For whoever builds it:**
+
+1. Put both pictures in one frame: add the pair's shift to every point of the attack.
+2. `a0` and `a1` are the angles from grip to tip in the wind-up and in the attack; `d` is the turn between them the short way (at most half a circle), `o` the other way round (`d` less or more a full circle).
+3. For each of the two, move grip, length and angle evenly from start to end, and note how near the tip comes to the mark in the middle part (a fifth to four fifths of the way).
+4. The nearer one wins. A difference under a tenth of the weapon's length counts as no mark.
+5. Test it with [swing-cases.json](swing-cases.json): eight swings with the turn each must make. The first is the smith whose sword went past his feet.
+
+Weapon in the off hand: the same, by its own mark. A thrust has no sweep. The accepted demo's code: `path()` in `docs/design/effect-points-page/weapons.html`. Units drawn during the game carry the same mark, for they are asked the same question.
 
 ### What flies at the enemy
 
@@ -483,7 +491,7 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 
 1. **One effect player for the whole game.** Fort, quests, fights, reveals and menus all ask it: this kind, here, this size, colour and strength, for this long. No screen makes particles of its own.
 2. **It reads two things:** the list (`particles.json`) and the marks of a picture (section 8). A new picture or a new enemy needs data, never code.
-3. **A fight's effects follow the record of the fight.** The simulation says who hit whom with what and what came of it; the player turns each line into a timed beat (wind-up, flight, burst, after) by section 3. Effects never decide anything, and their dice are never the simulation's.
+3. **A fight's effects follow the record of the fight.** The simulation says who hit whom with what and what came of it; the player turns each line into a timed beat (wind-up, flight, burst, after) by section 3. **A sweep goes the way the mark says, never simply the shorter way** (section 3, "Which way a swing goes", with test cases). Effects never decide anything, and their dice are never the simulation's.
 4. **Light, sound and motion hang on the same call:** a kind that gives light lights the room, its sound plays by section 6.
 5. **Then one fight and one room,** moving, to the designer; then all the kinds.
 
