@@ -38,10 +38,12 @@ input[type=search]{background:var(--card);border:1px solid var(--line);border-ra
 /*SYSCSS*/
 /*SPRCSS*/
 /*PLANCSS*/
+/*EVCSS*/
 </style></head><body>
 <header class="w"><h1>Every sound in the game</h1>
-<nav id="tabs"><button data-t="plan">The plan</button><button data-t="sprites">20 people</button><button data-t="demo">Attacks</button><button data-t="system">The system</button><button data-t="interface">Interface</button><button data-t="list">The full list</button></nav></header>
+<nav id="tabs"><button data-t="plan">The plan</button><button data-t="sounds">The sounds</button><button data-t="sprites">20 people</button><button data-t="demo">Attacks</button><button data-t="system">The system</button><button data-t="interface">Interface</button><button data-t="list">Every moment</button></nav></header>
 <div id="plan" class="w tab"><!--PLAN--></div>
+<div id="sounds" class="w tab"><!--EVERY--></div>
 <div id="sprites" class="w tab"><!--SPRITES--></div>
 <div id="demo" class="w tab">
 <p class="lead">Each element has five sounds. Every weapon and spell takes the one that suits its blow, so several share each.</p>
@@ -117,6 +119,7 @@ const stopAll=()=>{live.forEach(s=>{try{s.stop()}catch{}});live=[];document.quer
 $('demo').addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;if(b.dataset.el){el=b.dataset.el;run++;stopAll();dd();return}if(b.id){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');return}
  const me=++run;stopAll();b.classList.add('on');try{const D=await load();if(me!==run)return;let t=ac.currentTime+.04;if(b.dataset.m){at(D,'swing-blunt',t,.5);at(D,'M-'+b.dataset.m,t+.17,1.15);at(D,'body-flesh',t+.18,.35);t+=1.3}else if(b.dataset.e){at(D,EK(+b.dataset.e+1),t,1);t+=1.6}else t=play(D,b.dataset.r,t);
  setTimeout(()=>{if(me===run)b.classList.remove('on')},(t-ac.currentTime)*1000)}catch(e){console.error(e);b.classList.remove('on')}});
-const TABS=['plan','sprites','demo','system','interface','list'];function tab(t){for(const x of TABS)$(x==='list'?'listtab':x).classList.toggle('on',x===t);for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.t===t)}
+const TABS=['plan','sounds','sprites','demo','system','interface','list'];function tab(t){for(const x of TABS)$(x==='list'?'listtab':x).classList.toggle('on',x===t);for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.t===t)}
 $('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab(b.dataset.t);history.replaceState(null,'','#'+b.dataset.t);scrollTo(0,0)}};
-const h0=location.hash.slice(1),c0=CH.find(c=>slug(c)===h0);if(c0)ch=c0;draw();tab(c0?'list':TABS.includes(h0)?h0:'plan')}</script></body></html>
+const h0=location.hash.slice(1),c0=CH.find(c=>slug(c)===h0);if(c0)ch=c0;draw();tab(c0?'list':TABS.includes(h0)?h0:'plan')}
+/*EVJS*/</script></body></html>
