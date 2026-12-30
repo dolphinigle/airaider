@@ -1,5 +1,9 @@
 """Each loose thing cut out along its drawn outline (watershed: its curve against the rest of the figure), the body filled where it stood before it: python3 -B swaycut.py -> sway-merc.json in the job's folder"""
-from sway import *; from swaytail import idle, frame, lines, X, re; from swaylook import loose
+from sway import *; from swaytail import idle, frame, lines, X, re; from swaylook import loose as _loose
+def loose(u):
+    """ONE=1: the marks of the one prompt (onelook.py) in place of the close look"""
+    L = json.load(open(f'{H}/raw/a/loose1-{u}.json')) if os.environ.get('ONE') else _loose(u); f = f'{H}/raw/a/still-{u}.json'; no = json.load(open(f)) if os.path.exists(f) else []      # what the check called bad stays still
+    return [l for l in L if [bool(os.environ.get('ONE')), l['name']] not in no]
 #            degrees at the tip, seconds a swing, how late the tip follows
 HOW = [(r'tail(?!or)', 13, 3.4, 1.7), (r'cape|cloak|mantle|wing', 4.5, 4.6, 1.3), (r'pony|braid', 6, 3.6, 1.4), (r'hair|mane|lock', 3.6, 4.2, 1.2), (r'sash|scarf|ribbon|tassel|sleeve|chain|cloth|band|belt', 8, 2.9, 1.5), (r'', 5, 3.5, 1.4)]
 WRONG = {('northerner-woman--artistry-1', 'sash tassels')}      # the check's 'wrong thing'
@@ -48,4 +52,4 @@ if __name__ == '__main__':
     from concurrent.futures import ProcessPoolExecutor
     U = [a for a in sys.argv[1:]] or json.load(open(Q + 'tails.json'))
     with ProcessPoolExecutor(3) as ex: R = list(ex.map(cut, U))
-    json.dump(R, open(Q + 'sway-merc.json', 'w')); print(os.path.getsize(Q + 'sway-merc.json') // 1000, 'KB')
+    OUT = Q + os.environ.get('OUT', 'sway-merc.json'); json.dump(R, open(OUT, 'w')); print(os.path.getsize(OUT) // 1000, 'KB')
