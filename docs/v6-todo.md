@@ -48,10 +48,9 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B37 | **Two new dispositions, Protector and Snitch, and two with a new text, Enduring and Still in charge** (pts 3813, 3817): their lines for the game without AI, both genders, in E-0684's way (the old lines of Enduring and Captured noble go); their voices, with B18's; and a look in every thrall group, from the pictures there are, for these four and Oathbound, Repentant, Seasoned (*Claude's:* nothing new to draw) | about 10,800 lines; 8 voice sets; 7 dispositions in 306 groups | to do; the texts are in [archetypes.md](design/archetypes.md), faces in [archetypes-data.json](design/archetypes-data.json) |
+| B37 | **Two new dispositions, Protector and Snitch, and two with a new text, Enduring and Still in charge** (pts 3813, 3817): their lines for the game without AI, both genders, in E-0684's way (the old lines of Enduring and Captured noble go); their voices, with B18's. Their looks are done (pt 3980) | about 10,800 lines; 8 voice sets | to do; the texts are in [archetypes.md](design/archetypes.md), faces in [archetypes-data.json](design/archetypes-data.json) |
 | B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: all three sets: the columns written again by Opus (point 3927), then the marks looked at again (folder 4, E-0738 `again.py`, E-0744 `bulk_units.py`); folder 1 packs them; new units: [unit-art.md](design/unit-art.md) section 8, "The effects of a sprite"; [effect-points.md](design/effect-points.md) |
 | B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 157 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter is E-0744 `export.py`: fort rooms and lands done (`v6/fort/rooms/effects.json`, `v6/land/effects.json`), the others when each set is finished |
-| B42 | **Which looks each archetype likes,** made again for the 165 archetypes and 34 dispositions | today's table knows v5's 152 and 30 | to do: [Units](design/v6-modules/Units.md), "Doesn't fit yet" |
 
 ## C. Future work
 
