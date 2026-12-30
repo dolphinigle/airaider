@@ -40,7 +40,7 @@ FLOOR = [5, 5, 5, 3, 3]  # and never fewer than this, so that two games differ
 if os.path.exists('table/conditions/need.json'):
     J = json.load(open('table/conditions/need.json')); D['add'] = {}
     for s in WANT:
-        for r in D[s]: r.append([max(J[f'{s}|{r[0]}'][i][1], FLOOR[i]) if r[4][i] else 0 for i in range(5)])
+        for r in D[s]: r.append([max(J[f'{s}|{r[0]}'][i][1], FLOOR[i], round(r[4][i] * D['n'][s][i] / 100)) if r[4][i] else 0 for i in range(5)])  # its share of the star's list; never under one whole game
         D['add'][s] = [sum(max(0, r[6][i] - r[1][i]) for r in D[s]) for i in range(5)]
     print('to add', D['add'], sum(map(sum, D['add'].values()))); print('short', [(s, r[0], i + 1, r[1][i], r[6][i]) for s in WANT for r in D[s] for i in range(5) if r[6][i] > r[1][i]])
 H = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Event reward distribution</title>
@@ -59,7 +59,7 @@ footer{padding:24px max(5vw,16px) 48px}@media(max-width:600px){table{font-size:1
 <section><p class="note"><b class="up">Blue</b> goes up by 3 points or more, <b class="down">pink</b> goes down by 3 or more. <b class="short">has 1, needs 9</b> marks where we are short of events. <b>In play</b> weighs the stars by how often they come: 50, 25, 12, 6 and 3 weeks in 100.</p></section>
 <section><h2>Good events</h2><div class="scroll"><table id="good"></table></div></section>
 <section><h2>Bad events</h2><div class="scroll"><table id="bad"></table></div></section>
-<section><p class="note"><b>How the need is worked out:</b> a simulated game of 330 random events, the most a game can have, with a company that grows and the events\' real triggers. We need enough that at most about 1 event in 20 repeats, and never fewer than 5 at 1★ to 3★ or 3 at 4★ and 5★. How often each trigger fits is an estimate. An event with two effects counts in both rows today, so the shares now can add up to a little more than 100%. __ODD__</p></section>
+<section><p class="note"><b>Needs</b> is the reward\'s proposed share of all the good (or bad) events we have at that star, and never fewer than one whole game of 330 random events uses up without repeating. An event with two effects counts in both rows today, so the shares now can add up to a little more than 100%. __ODD__</p></section>
 <section><h2>Which goods</h2><p class="note">Number of events that give or take each good.</p><div class="scroll"><table id="goods"></table></div></section>
 <footer class="note">Not used by any random event: a building's Effectiveness, one good's use, wages. </footer>
 <script>{const D=__D__,$=i=>document.getElementById(i),S=[1,2,3,4,5];
