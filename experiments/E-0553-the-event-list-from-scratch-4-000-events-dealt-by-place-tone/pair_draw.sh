@@ -6,7 +6,7 @@ on() { systemctl --user -q is-active "$1"; }
 ( while [ ! -e raw/pair/DONE ]; do nice python3 men_archive.py >> raw/pair/archive.log 2>&1; sleep 600; done; nice python3 men_archive.py >> raw/pair/archive.log 2>&1 ) &
 while [ ! -e raw/pair/STOP ]; do
   on airaider-same-read || on airaider-same-write; more=$?
-  nice python3 -u men_draw.py ${LANES:-14} >> raw/pair/draw.log 2>&1
+  nice python3 -u men_draw.py ${LANES:-32} >> raw/pair/draw.log 2>&1
   [ $more = 0 ] || break; sleep 30
 done
 touch raw/pair/DONE; wait

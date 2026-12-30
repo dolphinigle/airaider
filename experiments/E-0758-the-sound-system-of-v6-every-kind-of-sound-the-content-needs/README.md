@@ -44,6 +44,14 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 
 **Shown** in the page's first tab, "16 people" (`sprites.py`: the cut pictures of E-0737, 58 library recordings by `want16.txt`, voices already recorded, given by chance). Every one of the 133 sounding pictures checked to play. `hunt.py` searches the archive's file names.
 
+**Without human noises** (point 3928, the same evening): the mouth's words are out of `sounds.py` (121 names left), the talk pose out of the question. Read again: 68 of 112 pictures sound, all by a thing; 13 new names. The first answers: `raw/16-low-with-voices.json`. `lists.py`'s snore, yawn, sing, sob, kiss, eat, drink and the voice acts no longer count for people.
+
+**Only attack, work and leisure are asked, leisure mostly quiet** (point 3929). Read once more with that question: of the 16, all work sounds and no leisure does. Four more people whose leisure text names something noisy (`more4.py`; 165 of 6,212 do): two sound (a reed pipe, an ankle bell), two are rightly quiet (a hammer balanced on a finger, a grin in a hammer head). The page's first tab, "20 people", shows these. Older answers: `raw/16-low-seven-pictures.json`, `raw/16-low-with-voices.json`.
+
+**Loudness, and leisure as ambience** (point 3930; `loud20.py`, `raw/20-loud.json`): work came out right at once (anvil, cymbals loud; brush, coins, fan soft). Attacks were "normal" nearly throughout until they got examples of their own; now 3 loud, 2 soft, 15 normal. Leisure from the ambience list: a toy water wheel "trickle or fountain", a reed pipe "flute or pipes", an ankle bell "small bell", 17 quiet. The same sound gets another new name on each reading ("fork into hay", "blade stabbed into straw"): the full reading needs its new names joined.
+
+**The full reading (point 3932), running since 30 December, afternoon:** `pass.py` (`first`: a tenth of every kind; `join.py`: the new names joined, the lists grown in `grown.json`; then `all`), Opus low, 1,147 calls for 20,897 things (no faction homes, no enemies' walk: point 3933), about 8 cents a call. Answers `raw/pass/<kind>/`; it goes on where it stopped; `raw/pass/STOP` ends it. One batch of each kind was read by Claude first: good throughout. `clothes.py` adds what each person wears.
+
 ## Next
 
-The designer listens to the 16. Then B40's steps 2 to 6: the full list from all pose texts, the pose writer's prompt, the tables. Folder 4's running read of the enemies must end before E-0738's prompts change.
+The designer listens to the 20. Then B40's steps 2 to 6: the full list from all pose texts, the pose writer's prompt, the tables. Folder 4's running read of the enemies must end before E-0738's prompts change.

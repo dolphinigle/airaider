@@ -112,8 +112,8 @@ Each thing is asked once, for all its sounds together.
 
 | Kind | Pool | How many | What Opus says for each | Today |
 |---|---|---|---|---|
-| **Mercs and thralls** | effects | 6,212 | the attack; the sound of each picture (work, rest, leisure, joy ...), or quiet; what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
-| **Enemies** | effects | 4,608 | the attack; what they are made of when struck; how they move, if not on plain feet; what kind of cry | words from closed lists; cries are library sounds until B36 |
+| **Mercs and thralls** | effects; leisure is ambience | 6,212 | the attack (its layers) and the work; how loud each of the two is: soft, normal or loud (point 3930); leisure is ambience, mostly quiet (a flute, a toy water wheel); every other picture has none (point 3929); what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
+| **Enemies** | effects | 4,608 | the attack; what they are made of when struck; what kind of cry | words from closed lists; cries are library sounds until B36 |
 | **Envoys** | effects | 72 | as mercs | closed list |
 | **Curios** | both: waiting is ambience, the rest effects | 4,680 with 9,393 actions | what it sounds like while it waits, if anything; each skill's work on it; how it gives way; how it goes wrong; what is heard afterwards | v5's curios only, 16 materials and 20 actions |
 | **Quest rooms** | ambience; the step is an effect | 4,320 | a step on its ground; up to 3 things heard in it | v5's rooms only |
@@ -121,11 +121,11 @@ Each thing is asked once, for all its sounds together.
 | **Fort rooms** | ambience | 404, and tiers 5 and 6 from their one line | up to 3 things heard in it: fire, water, machines, guests, animals; which only while somebody works | one sound, from the painted effects |
 | **Decorations** | ambience | 157 | one sound, or quiet | none |
 | **Lands round the fort** | ambience | 14 | the background by season and at night; what calls or crashes now and then | 14, summer and winter only |
-| **Faction homes** (Embassy) | ambience | 9 | the background | none |
 
+- **Ambience never stops by itself** (point 3932): it runs on without a gap for as long as one is there, like a crackling fire or rain; a bird or a bell comes back now and then.
 - **Quiet is a good answer.** Somebody who stands and thinks makes no sound; a candle neither.
 - **Opus gets what the picture has:** the name, the concept, what each action does, before and after, and the moving effects marked on it, so that a painted fire is not forgotten.
-- **Bodies and mouths:** laughing, sobbing, sighing and angry noises are the person's own recorded voice ([voices.md](voices.md)), not a sound from the pools. Snoring, eating, drinking and singing are effects (*Claude's*).
+- **Never a human noise (point 3928): "the purpose here is SOUND EFFECT not nhuman ones. human ones are via a separaet sysetm".** Talking, laughing, gasping, sighing, growling, sobbing, snoring, singing, whistling, kissing, licking, eating and drinking are not in the list; the voices are [voices.md](voices.md)'s. A picture with nothing but such a noise is quiet.
 
 ## An attack is layers
 
@@ -152,7 +152,7 @@ The designer's order (point 3925):
 1. **The demo:** 16 people with every sound, by ear.
 2. **The full list,** by reading the poses that exist: Opus at low effort picks each sound by its plain name from the list so far, or writes "new: " and a name when none fits. New names that mean the same are joined; the list grows as more is read.
 3. **The prompt that writes poses picks the sounds too,** in the same answer, for every pose to come, offline and in the game.
-4. **The existing pose tables get their sounds afterwards.** Then curios, rooms, places, decorations, lands and homes the same way.
+4. **The existing pose tables get their sounds afterwards.** Then curios, rooms, places, decorations and lands the same way. Not the faction homes, and no walking sound for enemies: they never walk (point 3933).
 5. **Have, find or make** each recording: ours, a free library's, or a made one (FT-180), which the designer hears.
 
 **Example** (the wishes are *Claude's*):

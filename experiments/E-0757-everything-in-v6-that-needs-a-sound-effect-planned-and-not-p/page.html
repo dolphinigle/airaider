@@ -26,7 +26,7 @@ input[type=search]{background:var(--card);border:1px solid var(--line);border-ra
 .r:last-child{border-bottom-width:1px}.s{color:var(--c);font-weight:700;font-size:15px}.m{font-weight:700}.h{font-family:Alegreya,Georgia,serif;font-size:18px}.n{color:var(--mut);font-size:15px;display:block;font-family:'Alegreya Sans',system-ui,sans-serif;font-weight:400}
 .p{display:flex;flex-wrap:wrap;gap:5px;align-content:start}.p button{background:var(--btn);color:var(--bi);border-radius:5px;padding:4px 9px;font-size:14px;font-weight:700;min-height:32px;line-height:1.1}.p button::before{content:"▶ ";font-size:11px}.p button.on{outline:3px solid #c98a1b}
 .planned{--c:var(--planned)}.general{--c:var(--general)}.missing{--c:var(--missing)}.silent{--c:var(--silent)}
-#tabs{display:flex;gap:4px;border-bottom:2px solid var(--ink);margin-top:14px}#tabs button{font-weight:700;padding:9px 16px;min-height:44px;border-radius:6px 6px 0 0}#tabs [aria-selected=true]{background:var(--btn);color:var(--bi)}
+#tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid var(--ink);margin-top:14px}#tabs button{white-space:nowrap;font-weight:700;padding:9px 16px;min-height:44px;border-radius:6px 6px 0 0}#tabs [aria-selected=true]{background:var(--btn);color:var(--bi)}
 .tab{display:none}.tab.on{display:block}.tab>h2{margin:32px 0 6px;font-size:26px}.lead{font-size:20px;margin:18px 0}.mut{color:var(--mut)}ol{padding-left:22px;max-width:46em}ol li{margin:4px 0}
 .k{display:grid;grid-template-columns:minmax(0,190px) 70px minmax(0,1fr) minmax(0,1.2fr);gap:2px 18px;padding:11px 0;border-top:1px solid var(--line);align-items:start}.k h3{margin:0;font-size:20px}.k>b{font:700 20px/1.1 Alegreya,Georgia,serif;text-align:right;font-variant-numeric:tabular-nums}.k em{font-family:Alegreya,Georgia,serif;font-size:18px;display:block}.k .p{margin-top:4px}
 #ui{columns:2 340px;column-gap:40px}#ui section{break-inside:avoid;margin-bottom:22px}#ui h3{margin:0 0 4px;font-size:22px}#ui section>div{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:5px 0;border-top:1px solid var(--line)}#ui .p{justify-content:flex-end}#ui section>div>span:first-child{flex:1 0 8.5em}
@@ -37,9 +37,11 @@ input[type=search]{background:var(--card);border:1px solid var(--line);border-ra
 @media(max-width:760px){#five>div{grid-template-columns:90px minmax(0,1fr)}#five p{grid-column:1/-1}.k{grid-template-columns:minmax(0,1fr) auto}.k>div{grid-column:1/-1}#tabs button{padding:9px 10px}.key{grid-template-columns:1fr 1fr}.r{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr) 48px}.ch i{grid-row:2;grid-column:1/-1;height:12px}input[type=search]{width:100%}}
 /*SYSCSS*/
 /*SPRCSS*/
+/*PLANCSS*/
 </style></head><body>
 <header class="w"><h1>Every sound in the game</h1>
-<nav id="tabs"><button data-t="sprites">16 people</button><button data-t="demo">Attacks</button><button data-t="system">The system</button><button data-t="content">Content</button><button data-t="interface">Interface</button><button data-t="list">The full list</button></nav></header>
+<nav id="tabs"><button data-t="plan">The plan</button><button data-t="sprites">20 people</button><button data-t="demo">Attacks</button><button data-t="system">The system</button><button data-t="interface">Interface</button><button data-t="list">The full list</button></nav></header>
+<div id="plan" class="w tab"><!--PLAN--></div>
 <div id="sprites" class="w tab"><!--SPRITES--></div>
 <div id="demo" class="w tab">
 <p class="lead">Each element has five sounds. Every weapon and spell takes the one that suits its blow, so several share each.</p>
@@ -54,17 +56,6 @@ input[type=search]{background:var(--card);border:1px solid var(--line);border-ra
 <div id="mat"></div>
 <p class="mut">Rough mixes from the sound library, chosen by name: Claude can't hear them.</p></div>
 <div id="system" class="w tab"><!--SYSTEM--></div>
-<div id="content" class="w tab">
-<p class="lead">Sounds that depend on which thing it is. The AI reads every one of them once and says what it should sound like.</p>
-<div id="kinds"></div>
-<h2>Two pools</h2>
-<p><b>Ambience</b> is what is simply there: wind, a hearth, a fountain, tavern talk. Rooms, places, lands and decorations take from it.</p>
-<p><b>Effects</b> are what somebody does: a hammer blow, a sword hit, a chest lid. People and enemies take from them.</p>
-<p>Curios take from both: a pot that bubbles is ambience, smashing it is an effect. A fire is the same fire everywhere.</p>
-<h2>How the pass runs</h2>
-<ol><li><b>Pick.</b> The AI picks each sound from the lists under “The system”. When none fits, it writes its own word.</li><li><b>Close the lists.</b> Words that many things asked for are added, the rest take the nearest.</li><li><b>Have, find or make.</b> We have the sound, a free library has it, or we make it.</li></ol>
-<p>First a trial with about ten of each kind.</p>
-<p class="mut">Spoken voices, laughs and sobs come from each person's recorded voice. Weather, magic and abilities are short fixed lists, picked by hand from the same pools. The wishes shown here are Claude's examples.</p></div>
 <div id="interface" class="w tab">
 <p class="lead">One small set, the same on every screen. A button takes the sound of its kind, never one of its own. All of these exist; nothing needs planning now.</p>
 <div id="ui"></div>
@@ -76,11 +67,10 @@ input[type=search]{background:var(--card);border:1px solid var(--line);border-ra
 <footer class="w">Curios stand here only as kinds of moment. "What you would hear" is Claude's suggestion wherever no sound is planned.</footer></div>
 <script>{
 const L=/*LIST*/[],ST={planned:['Planned','has its own sound'],general:['Only a general sound','a click or another moment’s sound plays'],missing:['Nothing yet','not planned until now'],silent:['Silent on purpose','a sound would only disturb']};
-const KINDS=/*KINDS*/[],UI=/*UI*/[],$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const UI=/*UI*/[],$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const ALL=L,CH=[...new Set(L.map(r=>r.ch))];let side='all',ch=CH[0],on=new Set(Object.keys(ST)),clips=null,au=new Audio(),cur=null;
 const cnt=(a,s)=>a.filter(r=>r.status===s).length,max=Math.max(...CH.map(c=>L.filter(r=>r.ch===c).length));
 const btns=a=>`<span class="p">${a.map(p=>`<button data-p="${esc(p)}">${esc(p.replace(/[:-]/g,' '))}</button>`).join('')}</span>`;
-$('kinds').innerHTML=KINDS.map(([n,c,w,x,p,s])=>`<div class="k"><h3>${esc(n)}</h3><b>${c}</b><div>${esc(w)}</div><div><span class="mut">${esc(x)}</span><em>${esc(s)}</em>${p.length?btns(p):''}</div></div>`).join('');
 $('ui').innerHTML=UI.map(([n,r])=>`<section><h3>${esc(n)}</h3>${r.map(([w,p])=>`<div><span>${esc(w)}</span>${btns(p)}</div>`).join('')}</section>`).join('');
 const L2=()=>side==='all'?ALL:ALL.filter(r=>r.side===side);
 function row(r){return `<div class="r ${r.status}"><span class="s">${ST[r.status][0]}</span><span class="m">${esc(r.moment)}</span><span class="h">${esc(r.sound||'')}${r.note?`<span class="n">${esc(r.note)}</span>`:''}</span><span class="p">${r.play.map(p=>`<button data-p="${esc(p)}">${esc(p.replace(/[:-]/g,' '))}</button>`).join('')}</span></div>`}
@@ -127,6 +117,6 @@ const stopAll=()=>{live.forEach(s=>{try{s.stop()}catch{}});live=[];document.quer
 $('demo').addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;if(b.dataset.el){el=b.dataset.el;run++;stopAll();dd();return}if(b.id){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');return}
  const me=++run;stopAll();b.classList.add('on');try{const D=await load();if(me!==run)return;let t=ac.currentTime+.04;if(b.dataset.m){at(D,'swing-blunt',t,.5);at(D,'M-'+b.dataset.m,t+.17,1.15);at(D,'body-flesh',t+.18,.35);t+=1.3}else if(b.dataset.e){at(D,EK(+b.dataset.e+1),t,1);t+=1.6}else t=play(D,b.dataset.r,t);
  setTimeout(()=>{if(me===run)b.classList.remove('on')},(t-ac.currentTime)*1000)}catch(e){console.error(e);b.classList.remove('on')}});
-const TABS=['sprites','demo','system','content','interface','list'];function tab(t){for(const x of TABS)$(x==='list'?'listtab':x).classList.toggle('on',x===t);for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.t===t)}
+const TABS=['plan','sprites','demo','system','interface','list'];function tab(t){for(const x of TABS)$(x==='list'?'listtab':x).classList.toggle('on',x===t);for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.t===t)}
 $('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab(b.dataset.t);history.replaceState(null,'','#'+b.dataset.t);scrollTo(0,0)}};
-const h0=location.hash.slice(1),c0=CH.find(c=>slug(c)===h0);if(c0)ch=c0;draw();tab(c0?'list':TABS.includes(h0)?h0:'sprites')}</script></body></html>
+const h0=location.hash.slice(1),c0=CH.find(c=>slug(c)===h0);if(c0)ch=c0;draw();tab(c0?'list':TABS.includes(h0)?h0:'plan')}</script></body></html>
