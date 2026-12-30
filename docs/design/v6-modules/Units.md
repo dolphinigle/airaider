@@ -59,7 +59,8 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `LetGo` a captive | not a captive; already leaving; on the run. Trade forbids it while they are set aside for a buyer | until End week |
 | `Stay` | not leaving | |
 | `Rename` | empty; over 24 letters | rename again |
-| `SetTitle`, `SetBody`, `SetHeight`, `SetBackgroundShown` | captive; over its length | set again |
+| `SetTitle` | not the avatar (914); over its length | set again |
+| `SetBody`, `SetHeight`, `SetBackgroundShown` | captive; over its length | set again |
 | `SetArchetypes` | captive; none or more than two; the same twice; clashes with the other | set again |
 | `SetDisposition` | not a thrall | set again |
 | `SetWords` | captive; over its length | set again; clear gives the written ones back |
@@ -70,7 +71,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 
 - Lengths: biography 1,200, instructions 1,200, a look line 600, splash pose 1,200, way of speaking 200, background and shown-as 40, weapon or attack name 32, a line 200, four lines a moment (D-1216; concept-art.md "Character").
 - Moments with lines: eight for a merc, six for a thrall.
-- A captive is not on the Character screen: they stay silent and are never drawn again (3404, 3409).
+- A captive is not on the Character screen, so none of the above can be changed on them *(Claude's; v5 allows it)*. They are never drawn again (1055).
 - New archetypes bring their own lines and voice; the player's own lines stay (3412).
 - `SetHeight` scales the sprite and can give or take Tall and Short.
 - An edit never changes attributes, skills or stars.
@@ -218,7 +219,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 3. **Race** by weight (all equal); gender even.
 4. **How many skills with stars:** 2 to 7 at 5, 55, 37, 2.7, 0.29, 0.01%. Of them 0, 1 or 2 combat ones at 50, 35, 15%; at least one is not.
 5. **Their stars:** 1½ to 5★, each half step 0.4 times as likely; a lean is a floor. A skill never gets less than its least star: 2★ Artistry, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor, Magic, Spirit; 3★ Alchemy; others 1½★.
-6. **Nature, Athletics and Survival** at 1★ for everybody. All levels 1.
+6. **Nature and Athletics** at 1★ for everybody (D-1080: not Survival). All levels 1.
 7. **Main skill.**
 8. **Background:** fits their best skills (those within 1★ of the best, three at most; one fitting two counts four times); 10% fit none (1628).
 9. **Attack:** a move of the skill's class; how many mods by the star (`P.fight.modOdds`: *3★: 2, 3 or 4 at 55, 40, 5%*); at most one passive (+1 attribute) and one element. Magic has an element always. The style fits race and background: Natural weapons only wolfkin, catfolk, dragonkin; Beast form only humans, elves, orcs.

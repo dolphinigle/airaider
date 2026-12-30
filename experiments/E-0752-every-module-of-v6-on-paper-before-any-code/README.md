@@ -27,6 +27,8 @@ Five fresh Opus readers, a group of modules each, with the template of [v6-modul
 - The worked examples are done by hand, not run.
 
 
+**Every unmarked rule held against v5 and the rulings (2026-12-30, after point 3902):** the Units page said a captive has no fighting style, which was Claude's invention and stood there unmarked. Two fresh readers (Opus) then went through all 24 pages: 23 more places, 21 contradicted, 2 unbacked ([sweep-1.md](sweep-1.md), [sweep-2.md](sweep-2.md)). All are mended after a look at the source, two of them by a "Claude's" mark; selling an orb with only the Relic Room stays as it was (its page is open there, point 3845). The most noticeable: Survival is not a skill everybody has (D-1080; the same mistake was in mercs.md, new-company.md, v6-rules.md and on the question card behind point 3847), several kinds of loot can be targeted, a loan is never refused for manpower, "Stock up" buys for the shut week and as far as the gold goes, debt collectors never come as a nightmare. The readers did not work out every example again.
+
 ## Verdict
 
 Open.

@@ -28,9 +28,9 @@ All free, at once, only while planning.
 
 | Command | Refused when | Taking back |
 |---|---|---|
-| `GiveRelic` to somebody | the Relic Room doesn't stand; not a merc or thrall; it lies on the combinator; they have it already | give it back |
+| `GiveRelic` to somebody | the Relic Room doesn't stand; not a merc or thrall; they have it already | give it back |
 | `TakeOffRelic` | nobody holds it | give it again |
-| `SellRelic` | it lies on the combinator | no; the dialog asks first. A held one comes off with the sale |
+| `SellRelic` | | no; the dialog asks first. A held one comes off with the sale. Given or sold from the combinator, it leaves it, as in v5 |
 | `PutOnCombinator` | the combinator isn't bought; held by somebody; two lie there already | `TakeOffCombinator`, until End week |
 
 - **One relic a person** (1228). Giving another sends the old one to the stock. One held by somebody else moves over.

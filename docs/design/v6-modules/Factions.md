@@ -213,7 +213,7 @@ The 90 events' words: "hates us" Hostile, "cold" Cold, "friendly" from 10, "trus
 
 25. **These wait for their event and come with it:** favour 10 (their quest that week), each of the two blueprints, the first recruit of each unit step, the first gift of each gift step: ten a faction. Everything after the first, and every captive, comes at once and is small news.
 26. **Favour at −10 or below: they may raid us.** The first time is an event, and only after it can collectors come *(Claude's reading of 3435)*; later times are small news. Collectors are Events'. (488, 490, 900; `debtLine`)
-27. **Told once when it happens, each time:** favour falls under 10 after it was there; is back at 10; is above −10 again. A step lost and won back is not told. (v5 `standingWeek`)
+27. **Told once when it happens, each time:** favour falls under 10 after it was there; reaches −10; is above −10 again. Back at 10 is no news. A step lost and won back is not told. (v5 `standingWeek`)
 
 ## 11. Changed from v5
 

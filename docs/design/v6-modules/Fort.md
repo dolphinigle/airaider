@@ -171,7 +171,8 @@ Numbers worked out by hand from the code.
 
 **Seats.** (tree.ts `buildTree`; 1834) A worker's job has one seat when built, and up to **5** by buying: seats 2 to 4 at tier 1, the 5th at tier 2.
 - No limit at the Control buildings. The Embassy: half the factions (`P.factions.workerShare`). The Broker's Hall: 3. Prestige buildings: 1.
-- The seven merc need buildings have none until their place is bought at tier 2 (`P.base.placeTier`).
+- The seven merc need buildings have none until their place is bought at tier 2 (`P.base.placeTier`), and never more than that one.
+- The Training Hall and the Exercise Yard have no seats: two lessons each, from the start (3423).
 - **The Infirmary has its first bed from the day it is built** (3845); a second can be bought.
 - Seats never hold Prestige (2533).
 

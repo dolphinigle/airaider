@@ -35,11 +35,11 @@ What each asks for:
 
 | Command | Refused when | Costs | Taken back |
 |---|---|---|---|
-| `BuyGoods(goods, each with how many)`: a whole basket is one command, paid whole or refused whole | no Market; the Market is shut this week; the stall never sells it; its tier isn't open; the company hasn't made it before this week; not a whole number of 1 or more; gold below 0; not enough gold | price, rule 3; at once | no |
+| `BuyGoods(goods, each with how many)`: a whole basket is one command, paid whole or refused whole *(Claude's)* | no Market; the Market is shut this week; the stall never sells it; its tier isn't open; the company hasn't made it before this week; not a whole number of 1 or more; gold below 0; not enough gold | price, rule 3; at once | no |
 | `BuyMissing(for: a command with a cost, such as Fort's Build)` | the Market doesn't sell now; gold below 0; the cost needs more Prestige than is free; nothing is missing; a missing good isn't on the stall; not enough gold for the cost and the goods together | the goods missing, each rounded up to whole gold; then carries out that command, in the same step | as that command |
-| `StockUp(a week's use)` | as `BuyGoods`; not in the weeks before the shut season; nothing is missing | goods for 4 weeks of use. The week's use is handed in by the view, from Week's `Forecast` *(Claude's: Trade stands below Week)* | no |
+| `StockUp(a week's use)` | no Market; shut this week; not in the weeks before the shut season; nothing is missing; no gold for even one | goods for 4 weeks of use, each as far as the gold goes, never into debt (1520). The week's use is handed in by the view, from Week's `Forecast` *(Claude's: Trade stands below Week)* | no |
 | `Deliver(request)` | not open; not enough free goods | sets the goods aside | `KeepGoods`, until End week |
-| `Lend(request, merc)` | not open; not a merc of ours; skill below the asked level; in the planned squad; on another loan; ill in bed or resting; no free manpower | the merc is away the whole week | `KeepHome`, until End week |
+| `Lend(request, merc)` | not open; not a merc of ours; skill below the asked level; in the planned squad; on another loan; ill in bed or resting. *Manpower refuses nothing here: over the limit, End week waits (1121)* | the merc is away the whole week | `KeepHome`, until End week |
 | `HandOver(request, captive)` | not open; not fully trained; skill below the star; hasn't the trait; escaped; already promised | the captive, at End week | `Keep`, until End week |
 | `HandOver(request, relic)` | not open; wrong type; already promised | the relic, at End week; whoever holds it keeps it until then | `Keep`, until End week |
 | `AimAt(request, captive)` | not open; fits not even when trained; already fully trained; escaped; being converted | puts the captive first in the training; one captive for one request; a mark "don't train" goes | `AimAt(request, nobody)` |
@@ -136,7 +136,7 @@ Every worked example is worked out by hand from v5's code and numbers. The peg i
 3. **Price = how many × value × 10 × the tier's markup 2 / 3 / 4 / 5, rounded once to whole gold.** Nobody bargains. (1497; `stallCost`) *Test:* 10 of a tier 2 good: 10 × 1.9 × 3 = 57 gold. 3 wood: 3 × 1.9 × 2 = 11.4, so 11.
 4. **Shut in winter, all 4 weeks,** said 3 weeks before. **With the Winter Stall (tier 4) it is open, everything at twice the price.** (1497, rules "Already in v5") *Test:* 10 of a tier 2 good in winter: refused; with the stall 114 gold.
 5. **`BuyMissing` buys exactly what a cost lacks,** parts of a unit too, each good rounded up. (643, D-1157) *Test:* 1.40 stone missing: 1.4 × 1.9 × 2 = 5.32, so 6 gold.
-6. **`StockUp` buys 4 weeks of what the company uses in a week,** less what it has, of the goods the stall sells. (1520)
+6. **`StockUp` buys 4 weeks of what the company will use in the first shut week,** when the season stops its own gathering too, less what it has, of the goods the stall sells. (1520)
 
 **The Contracts Office**
 
@@ -178,4 +178,4 @@ Nothing. "Not in the planned squad" is Work's `Duty` of the kind *planned*; whic
 
 ## 13. Questions for the designer
 
-None. *(Settled: the office gives out captive requests too, so both second places are its upgrades (1669, 2437). The classroom needs a Prison and the last Prison can't be demolished, so a captive request without one can't happen. Claude's: the Market says 4 weeks ahead that it will shut, as the top bar does.)*
+None. *(Settled: the office gives out captive requests too, so both second places are its upgrades (1669, 2437). The classroom needs a Prison and the last Prison can't be demolished, so a captive request without one can't happen. Claude's: the Market says 3 weeks ahead that it will shut (1497).)*

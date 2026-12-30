@@ -137,7 +137,7 @@ Then the fort opens with the opening story over it.
 
 | | |
 |---|---|
-| A skill at 1½, 2, 2½, 3, 3½, 4, 4½, 5★ | 4, 5, 7, 10, 14, 19, 26, 36 in all. 1★ in the three common skills (Nature, Athletics, Survival) is free |
+| A skill at 1½, 2, 2½, 3, 3½, 4, 4½, 5★ | 4, 5, 7, 10, 14, 19, 26, 36 in all. 1★ in the two common skills (Nature, Athletics; D-1080) is free |
 | Lowest star of a skill | Magic, Spirit and seven others 2★, Alchemy 3★ |
 | An attribute at 11 to 15 | 3, 9, 21, 45, 93 in all; 10 is free |
 | An attribute at 9 to 5 | gives 2, 4, 6, 8, 10 |
