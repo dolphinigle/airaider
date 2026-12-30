@@ -178,8 +178,10 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 | 9 | **A good's use ±x%** (one item, not the whole need) | x × that item's week of goods | — | finer than a whole need |
 | 10 | **The weekly quest's gold ±x%** | x × the quest's gold part | — | the gold half of R43's loot (the loot block's "Gold") |
 | 11 | **The weekly quest's rewards ±x%** (loot budget) | x × the loot part | +10%: 0.26 / 2.5 / 8.6 / 40.1 | loot block, at Lv 3 / 9 / 14 / 19 |
-| 12 | **Quest foes ±x% with rewards ±x%** | 0 answered; −Q if it keeps the squad home | — | R117 |
-| 13 | **The squad starts at s HP** (Dread Fog) | priced by its pay rise, as R117 | — | |
+| 12 | **All quests: foes +x% and rewards +x%** (Blood Moon: +40% both) | 0 answered; −Q if it keeps the squad home | — | R117; 3★ bad (D-1103 point 3971), a 5★ lasts 4 weeks |
+| 13 | **All quests: the squad starts at half health, rewards +100%** (Dread Fog) | priced by its pay rise, as R117 | — | 3★ bad (point 3971), a 5★ lasts 4 weeks |
+| 41 | **A land in danger: quests in one land, foes +25% and rewards +25%** | as row 12, for that land's cards | — | 2★ bad (point 3971); the board surely has a card there (point 1012) |
+| 42 | **A land's good week: quests in one land, gold +40%** | x × the quest's gold part, if the squad goes there | — | 2★ good (point 3971); the board surely has a card there; 40% as every 2★ rise of a quest's gold (*Claude's;* it was 25% at 1½★) |
 | 14 | **A free Healing potion** at star s | its gold ÷ 10: 2 / 7.4 / 28 / 105 / 394 at 1-5★ | the tier's own star (mine: the star a down deals on the weekly quest): T1 1½★ 3.8 (35% of C), T2 3★ 28 (33%), T3 3½★ 54 (19%), T4 4½★ 204 (24%) | at the tier's top star a potion is a 5★ event; a common potion event gives a potion two or three stars below |
 | 15 | **A free Skill XP item** | its R66 value (the easy reward at its level × the form's scale: Specific 3.39, Random 4.41, Generic 2.46) | from the loot tables | |
 | 16 | **Raise / Add / Annul a skill, Reroll an attack, Attribute trade** | their R66 item value | from Lv 11 / 16 | permanent gains: allowed as gifts (like an Unknown) |
