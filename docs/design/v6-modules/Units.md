@@ -233,7 +233,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 
 - **A captive becomes a thrall:** the first archetype's disposition; Perfectly trained, Gagged defiant, Gagged obedient and Seasoned only when the player picks them (3817). *An aesthete becomes Dramatic.*
 - Changing standing keeps name, look, attributes, skills, stars, XP, traits and injuries.
-- **A captive says one line when revealed,** nothing else (3847).
+- **A captive says one line when revealed,** nothing else (3847): by the disposition they would get as a thrall, main skill and gender (3899), `experiments/E-0756…/lines.json`, its expression in `voices.json` beside it. *A Defiant cook, her: that one line, on the reveal and on Who stays.*
 - **The avatar** draws no wage, has +2 Morale, is never dismissed and never leaves (904, 911).
 - **Leaving:** at End week. Until then bed or cell, job and relic stay theirs (2197). Nothing is paid.
 

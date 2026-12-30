@@ -1,0 +1,2582 @@
+{
+ "Defiant": {
+  "Nature": {
+   "man": "Angry",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Agreeing",
+   "woman": "Refusing"
+  },
+  "Crafting": {
+   "man": "Annoyed",
+   "woman": "Refusing"
+  },
+  "Tailoring": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Mining": {
+   "man": "Refusing",
+   "woman": "Leave it to me"
+  },
+  "Artistry": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Negotiation": {
+   "man": "Leave it to me",
+   "woman": "Annoyed"
+  },
+  "Leadership": {
+   "man": "Refusing",
+   "woman": "Annoyed"
+  },
+  "Intimidation": {
+   "man": "Leave it to me",
+   "woman": "Angry"
+  },
+  "Lore": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Smithing": {
+   "man": "Refusing",
+   "woman": "Annoyed"
+  },
+  "Roguery": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Animal Handling": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Doctor": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Alchemy": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Survival": {
+   "man": "Angry",
+   "woman": "Leave it to me"
+  },
+  "Melee": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Refusing",
+   "woman": "Angry"
+  },
+  "Spirit": {
+   "man": "Refusing",
+   "woman": "Telling"
+  }
+ },
+ "Menacing": {
+  "Nature": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Cooking": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Crafting": {
+   "man": "Annoyed",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Leave it to me",
+   "woman": "Pleased"
+  },
+  "Mining": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Artistry": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Negotiation": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Leadership": {
+   "man": "Thinking",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Annoyed",
+   "woman": "Asking"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Roguery": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Animal Handling": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Doctor": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Alchemy": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Survival": {
+   "man": "Telling",
+   "woman": "Thinking"
+  },
+  "Melee": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Ranged": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Telling"
+  }
+ },
+ "Shy": {
+  "Nature": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Athletics": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Cooking": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Crafting": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Tailoring": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Mining": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Artistry": {
+   "man": "Refusing",
+   "woman": "Worried"
+  },
+  "Negotiation": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Leadership": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Intimidation": {
+   "man": "Worried",
+   "woman": "Refusing"
+  },
+  "Lore": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Smithing": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Roguery": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Animal Handling": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Alchemy": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Survival": {
+   "man": "Sad",
+   "woman": "Worried"
+  },
+  "Melee": {
+   "man": "Refusing",
+   "woman": "Leave it to me"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Scared"
+  },
+  "Magic": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Spirit": {
+   "man": "Flustered",
+   "woman": "Calling out"
+  }
+ },
+ "Devoted": {
+  "Nature": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Crafting": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Mining": {
+   "man": "Agreeing",
+   "woman": "Leave it to me"
+  },
+  "Artistry": {
+   "man": "Asking",
+   "woman": "Flustered"
+  },
+  "Negotiation": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Leadership": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Angry",
+   "woman": "Worried"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Roguery": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Animal Handling": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Alchemy": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Survival": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Magic": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Flustered"
+  }
+ },
+ "Docile": {
+  "Nature": {
+   "man": "Agreeing",
+   "woman": "Agreeing"
+  },
+  "Athletics": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Cooking": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Crafting": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Mining": {
+   "man": "Agreeing",
+   "woman": "Telling"
+  },
+  "Artistry": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Negotiation": {
+   "man": "Agreeing",
+   "woman": "Scared"
+  },
+  "Leadership": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Lore": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Smithing": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Roguery": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Animal Handling": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Doctor": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Alchemy": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Survival": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Ranged": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Worried"
+  }
+ },
+ "Obsessive": {
+  "Nature": {
+   "man": "Flustered",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Crafting": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Mining": {
+   "man": "Flustered",
+   "woman": "Leave it to me"
+  },
+  "Artistry": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Negotiation": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Leadership": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Asking",
+   "woman": "Flustered"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Smithing": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Roguery": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Animal Handling": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Alchemy": {
+   "man": "Thinking",
+   "woman": "Asking"
+  },
+  "Survival": {
+   "man": "Pleased",
+   "woman": "Sad"
+  },
+  "Melee": {
+   "man": "Leave it to me",
+   "woman": "Angry"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Flustered",
+   "woman": "Angry"
+  },
+  "Spirit": {
+   "man": "Asking",
+   "woman": "Flustered"
+  }
+ },
+ "Still in charge": {
+  "Nature": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Cooking": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Crafting": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Tailoring": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Mining": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Artistry": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Negotiation": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Leadership": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Intimidation": {
+   "man": "Leave it to me",
+   "woman": "Annoyed"
+  },
+  "Lore": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Smithing": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Roguery": {
+   "man": "Annoyed",
+   "woman": "Refusing"
+  },
+  "Animal Handling": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Doctor": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Alchemy": {
+   "man": "Telling",
+   "woman": "Refusing"
+  },
+  "Survival": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Melee": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Ranged": {
+   "man": "Annoyed",
+   "woman": "Telling"
+  },
+  "Magic": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Telling"
+  }
+ },
+ "Unruffled": {
+  "Nature": {
+   "man": "Calling out",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Cooking": {
+   "man": "Calling out",
+   "woman": "Leave it to me"
+  },
+  "Crafting": {
+   "man": "Thinking",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Calling out",
+   "woman": "Asking"
+  },
+  "Mining": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Artistry": {
+   "man": "Surprised",
+   "woman": "Asking"
+  },
+  "Negotiation": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Leadership": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Lore": {
+   "man": "Surprised",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Asking",
+   "woman": "Calling out"
+  },
+  "Roguery": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Animal Handling": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Alchemy": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Melee": {
+   "man": "Sighing",
+   "woman": "Asking"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Annoyed"
+  },
+  "Magic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Calling out"
+  }
+ },
+ "Cheerful survivor": {
+  "Nature": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Cooking": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Crafting": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Surprised",
+   "woman": "Calling out"
+  },
+  "Mining": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Artistry": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Negotiation": {
+   "man": "Calling out",
+   "woman": "Asking"
+  },
+  "Leadership": {
+   "man": "Worried",
+   "woman": "Calling out"
+  },
+  "Intimidation": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Roguery": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Animal Handling": {
+   "man": "Asking",
+   "woman": "Pleased"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Alchemy": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Pleased"
+  },
+  "Melee": {
+   "man": "Flustered",
+   "woman": "Asking"
+  },
+  "Ranged": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Magic": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Spirit": {
+   "man": "Annoyed",
+   "woman": "Pleased"
+  }
+ },
+ "Charmer": {
+  "Nature": {
+   "man": "Calling out",
+   "woman": "Laughing"
+  },
+  "Athletics": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Crafting": {
+   "man": "Laughing",
+   "woman": "Leave it to me"
+  },
+  "Tailoring": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Mining": {
+   "man": "Leave it to me",
+   "woman": "Flustered"
+  },
+  "Artistry": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Negotiation": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Leadership": {
+   "man": "Leave it to me",
+   "woman": "Annoyed"
+  },
+  "Intimidation": {
+   "man": "Flustered",
+   "woman": "Laughing"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Smithing": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Roguery": {
+   "man": "Thinking",
+   "woman": "Asking"
+  },
+  "Animal Handling": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Doctor": {
+   "man": "Flustered",
+   "woman": "Leave it to me"
+  },
+  "Alchemy": {
+   "man": "Laughing",
+   "woman": "Flustered"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Sighing"
+  },
+  "Melee": {
+   "man": "Flustered",
+   "woman": "Laughing"
+  },
+  "Ranged": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Asking",
+   "woman": "Annoyed"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Asking"
+  }
+ },
+ "Schemer": {
+  "Nature": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Crafting": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Mining": {
+   "man": "Asking",
+   "woman": "Thinking"
+  },
+  "Artistry": {
+   "man": "Calling out",
+   "woman": "Asking"
+  },
+  "Negotiation": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Leadership": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Surprised",
+   "woman": "Asking"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Roguery": {
+   "man": "Calling out",
+   "woman": "Asking"
+  },
+  "Animal Handling": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Alchemy": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Melee": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Ranged": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Magic": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Spirit": {
+   "man": "Asking",
+   "woman": "Asking"
+  }
+ },
+ "Enduring": {
+  "Nature": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Cooking": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Crafting": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Tailoring": {
+   "man": "Telling",
+   "woman": "Agreeing"
+  },
+  "Mining": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Artistry": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Negotiation": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Leadership": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Intimidation": {
+   "man": "Agreeing",
+   "woman": "Telling"
+  },
+  "Lore": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Roguery": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Animal Handling": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Doctor": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Alchemy": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Survival": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Melee": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Magic": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Telling"
+  }
+ },
+ "Protector": {
+  "Nature": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Crafting": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Mining": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Artistry": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Negotiation": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Leadership": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Intimidation": {
+   "man": "Angry",
+   "woman": "Asking"
+  },
+  "Lore": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Roguery": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Animal Handling": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Alchemy": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Melee": {
+   "man": "Angry",
+   "woman": "Asking"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Refusing",
+   "woman": "Asking"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Asking"
+  }
+ },
+ "Snitch": {
+  "Nature": {
+   "man": "Pleased",
+   "woman": "Annoyed"
+  },
+  "Athletics": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Refusing",
+   "woman": "Leave it to me"
+  },
+  "Crafting": {
+   "man": "Refusing",
+   "woman": "Flustered"
+  },
+  "Tailoring": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Mining": {
+   "man": "Refusing",
+   "woman": "Refusing"
+  },
+  "Artistry": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Negotiation": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Leadership": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Lore": {
+   "man": "Pleased",
+   "woman": "Annoyed"
+  },
+  "Smithing": {
+   "man": "Refusing",
+   "woman": "Annoyed"
+  },
+  "Roguery": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Animal Handling": {
+   "man": "Refusing",
+   "woman": "Annoyed"
+  },
+  "Doctor": {
+   "man": "Pleased",
+   "woman": "Pleased"
+  },
+  "Alchemy": {
+   "man": "Refusing",
+   "woman": "Refusing"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Melee": {
+   "man": "Annoyed",
+   "woman": "Refusing"
+  },
+  "Ranged": {
+   "man": "Pleased",
+   "woman": "Annoyed"
+  },
+  "Magic": {
+   "man": "Refusing",
+   "woman": "Leave it to me"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Pleased"
+  }
+ },
+ "Resigned": {
+  "Nature": {
+   "man": "Agreeing",
+   "woman": "Telling"
+  },
+  "Athletics": {
+   "man": "Asking",
+   "woman": "Sighing"
+  },
+  "Cooking": {
+   "man": "Agreeing",
+   "woman": "Sighing"
+  },
+  "Crafting": {
+   "man": "Agreeing",
+   "woman": "Telling"
+  },
+  "Tailoring": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Mining": {
+   "man": "Agreeing",
+   "woman": "Thinking"
+  },
+  "Artistry": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Negotiation": {
+   "man": "Agreeing",
+   "woman": "Telling"
+  },
+  "Leadership": {
+   "man": "Sad",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Sighing",
+   "woman": "Agreeing"
+  },
+  "Lore": {
+   "man": "Agreeing",
+   "woman": "Telling"
+  },
+  "Smithing": {
+   "man": "Agreeing",
+   "woman": "Telling"
+  },
+  "Roguery": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Animal Handling": {
+   "man": "Agreeing",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Alchemy": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Survival": {
+   "man": "Sad",
+   "woman": "Sighing"
+  },
+  "Melee": {
+   "man": "Sad",
+   "woman": "Sighing"
+  },
+  "Ranged": {
+   "man": "Sighing",
+   "woman": "Sighing"
+  },
+  "Magic": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Spirit": {
+   "man": "Sighing",
+   "woman": "Sighing"
+  }
+ },
+ "Earnest worker": {
+  "Nature": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Leave it to me",
+   "woman": "Worried"
+  },
+  "Crafting": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Tailoring": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Mining": {
+   "man": "Leave it to me",
+   "woman": "Sad"
+  },
+  "Artistry": {
+   "man": "Sad",
+   "woman": "Sighing"
+  },
+  "Negotiation": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Leadership": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Intimidation": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Lore": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Smithing": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Roguery": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Animal Handling": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Doctor": {
+   "man": "Leave it to me",
+   "woman": "Worried"
+  },
+  "Alchemy": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Survival": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Melee": {
+   "man": "Leave it to me",
+   "woman": "Sad"
+  },
+  "Ranged": {
+   "man": "Sad",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Spirit": {
+   "man": "Sad",
+   "woman": "Worried"
+  }
+ },
+ "Serene": {
+  "Nature": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Surprised"
+  },
+  "Cooking": {
+   "man": "Flustered",
+   "woman": "Asking"
+  },
+  "Crafting": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Tailoring": {
+   "man": "Calling out",
+   "woman": "Telling"
+  },
+  "Mining": {
+   "man": "Telling",
+   "woman": "Surprised"
+  },
+  "Artistry": {
+   "man": "Asking",
+   "woman": "Calling out"
+  },
+  "Negotiation": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Leadership": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Intimidation": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Lore": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Roguery": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Animal Handling": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Thankful"
+  },
+  "Alchemy": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Survival": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Melee": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Ranged": {
+   "man": "Telling",
+   "woman": "Calling out"
+  },
+  "Magic": {
+   "man": "Telling",
+   "woman": "Surprised"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Telling"
+  }
+ },
+ "Dramatic": {
+  "Nature": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Athletics": {
+   "man": "Pleased",
+   "woman": "Annoyed"
+  },
+  "Cooking": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Crafting": {
+   "man": "Leave it to me",
+   "woman": "Sad"
+  },
+  "Tailoring": {
+   "man": "Annoyed",
+   "woman": "Sad"
+  },
+  "Mining": {
+   "man": "Pleased",
+   "woman": "Annoyed"
+  },
+  "Artistry": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Negotiation": {
+   "man": "Angry",
+   "woman": "Laughing"
+  },
+  "Leadership": {
+   "man": "Calling out",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Angry",
+   "woman": "Laughing"
+  },
+  "Lore": {
+   "man": "Laughing",
+   "woman": "Leave it to me"
+  },
+  "Smithing": {
+   "man": "Sad",
+   "woman": "Sighing"
+  },
+  "Roguery": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Animal Handling": {
+   "man": "Pleased",
+   "woman": "Worried"
+  },
+  "Doctor": {
+   "man": "Angry",
+   "woman": "Laughing"
+  },
+  "Alchemy": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Survival": {
+   "man": "Angry",
+   "woman": "Sad"
+  },
+  "Melee": {
+   "man": "Attacking",
+   "woman": "Pleased"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Magic": {
+   "man": "Annoyed",
+   "woman": "Attacking"
+  },
+  "Spirit": {
+   "man": "Worried",
+   "woman": "Worried"
+  }
+ },
+ "Cold": {
+  "Nature": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Cooking": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Crafting": {
+   "man": "Telling",
+   "woman": "Thinking"
+  },
+  "Tailoring": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Mining": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Artistry": {
+   "man": "Refusing",
+   "woman": "Refusing"
+  },
+  "Negotiation": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Leadership": {
+   "man": "Annoyed",
+   "woman": "Sad"
+  },
+  "Intimidation": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Lore": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Smithing": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Roguery": {
+   "man": "Telling",
+   "woman": "Laughing"
+  },
+  "Animal Handling": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Doctor": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Alchemy": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Survival": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Melee": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Ranged": {
+   "man": "Annoyed",
+   "woman": "Asking"
+  },
+  "Magic": {
+   "man": "Telling",
+   "woman": "Refusing"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Telling"
+  }
+ },
+ "Fearful": {
+  "Nature": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Athletics": {
+   "man": "Scared",
+   "woman": "Agreeing"
+  },
+  "Cooking": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Crafting": {
+   "man": "Worried",
+   "woman": "Scared"
+  },
+  "Tailoring": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Mining": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Artistry": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Negotiation": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Leadership": {
+   "man": "Surprised",
+   "woman": "Worried"
+  },
+  "Intimidation": {
+   "man": "Worried",
+   "woman": "Refusing"
+  },
+  "Lore": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Smithing": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Roguery": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Animal Handling": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Alchemy": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Survival": {
+   "man": "Sad",
+   "woman": "Worried"
+  },
+  "Melee": {
+   "man": "Refusing",
+   "woman": "Scared"
+  },
+  "Ranged": {
+   "man": "Scared",
+   "woman": "Worried"
+  },
+  "Magic": {
+   "man": "Worried",
+   "woman": "Refusing"
+  },
+  "Spirit": {
+   "man": "Worried",
+   "woman": "Scared"
+  }
+ },
+ "Resentful": {
+  "Nature": {
+   "man": "Sad",
+   "woman": "Angry"
+  },
+  "Athletics": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Cooking": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Crafting": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Tailoring": {
+   "man": "Annoyed",
+   "woman": "Asking"
+  },
+  "Mining": {
+   "man": "Annoyed",
+   "woman": "Sad"
+  },
+  "Artistry": {
+   "man": "Refusing",
+   "woman": "Sad"
+  },
+  "Negotiation": {
+   "man": "Asking",
+   "woman": "Annoyed"
+  },
+  "Leadership": {
+   "man": "Sighing",
+   "woman": "Worried"
+  },
+  "Intimidation": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Lore": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Smithing": {
+   "man": "Asking",
+   "woman": "Sighing"
+  },
+  "Roguery": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Animal Handling": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Doctor": {
+   "man": "Annoyed",
+   "woman": "Annoyed"
+  },
+  "Alchemy": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Survival": {
+   "man": "Sad",
+   "woman": "Annoyed"
+  },
+  "Melee": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Ranged": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Magic": {
+   "man": "Sad",
+   "woman": "Sighing"
+  },
+  "Spirit": {
+   "man": "Annoyed",
+   "woman": "Angry"
+  }
+ },
+ "Masochistic": {
+  "Nature": {
+   "man": "Leave it to me",
+   "woman": "Pleased"
+  },
+  "Athletics": {
+   "man": "Asking",
+   "woman": "Annoyed"
+  },
+  "Cooking": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Crafting": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Mining": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Artistry": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Negotiation": {
+   "man": "Annoyed",
+   "woman": "Laughing"
+  },
+  "Leadership": {
+   "man": "Telling",
+   "woman": "Sighing"
+  },
+  "Intimidation": {
+   "man": "Asking",
+   "woman": "Annoyed"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Roguery": {
+   "man": "Asking",
+   "woman": "Annoyed"
+  },
+  "Animal Handling": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Pleased",
+   "woman": "Telling"
+  },
+  "Alchemy": {
+   "man": "Laughing",
+   "woman": "Asking"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Pleased"
+  },
+  "Melee": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Pleased",
+   "woman": "Leave it to me"
+  },
+  "Spirit": {
+   "man": "Laughing",
+   "woman": "Asking"
+  }
+ },
+ "Oathbound": {
+  "Nature": {
+   "man": "Agreeing",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Leave it to me",
+   "woman": "Agreeing"
+  },
+  "Crafting": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Tailoring": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Mining": {
+   "man": "Agreeing",
+   "woman": "Leave it to me"
+  },
+  "Artistry": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Negotiation": {
+   "man": "Refusing",
+   "woman": "Leave it to me"
+  },
+  "Leadership": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Intimidation": {
+   "man": "Leave it to me",
+   "woman": "Worried"
+  },
+  "Lore": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Smithing": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Roguery": {
+   "man": "Refusing",
+   "woman": "Leave it to me"
+  },
+  "Animal Handling": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Leave it to me"
+  },
+  "Alchemy": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Survival": {
+   "man": "Agreeing",
+   "woman": "Leave it to me"
+  },
+  "Melee": {
+   "man": "Refusing",
+   "woman": "Pleased"
+  },
+  "Ranged": {
+   "man": "Sad",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Telling"
+  }
+ },
+ "Repentant": {
+  "Nature": {
+   "man": "Leave it to me",
+   "woman": "Sad"
+  },
+  "Athletics": {
+   "man": "Sad",
+   "woman": "Asking"
+  },
+  "Cooking": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Crafting": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Tailoring": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Mining": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Artistry": {
+   "man": "Sad",
+   "woman": "Refusing"
+  },
+  "Negotiation": {
+   "man": "Refusing",
+   "woman": "Refusing"
+  },
+  "Leadership": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Intimidation": {
+   "man": "Sad",
+   "woman": "Worried"
+  },
+  "Lore": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Smithing": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Roguery": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Animal Handling": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Doctor": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Alchemy": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Survival": {
+   "man": "Sad",
+   "woman": "Telling"
+  },
+  "Melee": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Ranged": {
+   "man": "Refusing",
+   "woman": "Telling"
+  },
+  "Magic": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Spirit": {
+   "man": "Telling",
+   "woman": "Telling"
+  }
+ },
+ "Broken will": {
+  "Nature": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Cooking": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Crafting": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Worried",
+   "woman": "Thinking"
+  },
+  "Mining": {
+   "man": "Sad",
+   "woman": "Asking"
+  },
+  "Artistry": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Negotiation": {
+   "man": "Scared",
+   "woman": "Asking"
+  },
+  "Leadership": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Roguery": {
+   "man": "Refusing",
+   "woman": "Agreeing"
+  },
+  "Animal Handling": {
+   "man": "Telling",
+   "woman": "Sad"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Telling"
+  },
+  "Alchemy": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Melee": {
+   "man": "Refusing",
+   "woman": "Sad"
+  },
+  "Ranged": {
+   "man": "Telling",
+   "woman": "Scared"
+  },
+  "Magic": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Spirit": {
+   "man": "Sad",
+   "woman": "Sad"
+  }
+ },
+ "Content in slavery": {
+  "Nature": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Crafting": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Tailoring": {
+   "man": "Surprised",
+   "woman": "Asking"
+  },
+  "Mining": {
+   "man": "Telling",
+   "woman": "Telling"
+  },
+  "Artistry": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Negotiation": {
+   "man": "Agreeing",
+   "woman": "Agreeing"
+  },
+  "Leadership": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Smithing": {
+   "man": "Sighing",
+   "woman": "Pleased"
+  },
+  "Roguery": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Animal Handling": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Alchemy": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Melee": {
+   "man": "Asking",
+   "woman": "Angry"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Magic": {
+   "man": "Telling",
+   "woman": "Leave it to me"
+  },
+  "Spirit": {
+   "man": "Asking",
+   "woman": "Telling"
+  }
+ },
+ "Longing": {
+  "Nature": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Athletics": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Crafting": {
+   "man": "Sad",
+   "woman": "Worried"
+  },
+  "Tailoring": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Mining": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Artistry": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Negotiation": {
+   "man": "Worried",
+   "woman": "Asking"
+  },
+  "Leadership": {
+   "man": "Worried",
+   "woman": "Worried"
+  },
+  "Intimidation": {
+   "man": "Sad",
+   "woman": "Leave it to me"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Sad"
+  },
+  "Smithing": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Roguery": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Animal Handling": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Doctor": {
+   "man": "Worried",
+   "woman": "Sad"
+  },
+  "Alchemy": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Survival": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Melee": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Ranged": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Magic": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Spirit": {
+   "man": "Sad",
+   "woman": "Asking"
+  }
+ },
+ "Brainwashed": {
+  "Nature": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Cooking": {
+   "man": "Asking",
+   "woman": "Thinking"
+  },
+  "Crafting": {
+   "man": "Asking",
+   "woman": "Pleased"
+  },
+  "Tailoring": {
+   "man": "Leave it to me",
+   "woman": "Telling"
+  },
+  "Mining": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Artistry": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Negotiation": {
+   "man": "Thinking",
+   "woman": "Asking"
+  },
+  "Leadership": {
+   "man": "Sad",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Telling",
+   "woman": "Worried"
+  },
+  "Lore": {
+   "man": "Sad",
+   "woman": "Sad"
+  },
+  "Smithing": {
+   "man": "Asking",
+   "woman": "Telling"
+  },
+  "Roguery": {
+   "man": "Telling",
+   "woman": "Pleased"
+  },
+  "Animal Handling": {
+   "man": "Pleased",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Alchemy": {
+   "man": "Pleased",
+   "woman": "Pleased"
+  },
+  "Survival": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Melee": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Ranged": {
+   "man": "Telling",
+   "woman": "Pleased"
+  },
+  "Magic": {
+   "man": "Pleased",
+   "woman": "Worried"
+  },
+  "Spirit": {
+   "man": "Pleased",
+   "woman": "Agreeing"
+  }
+ },
+ "Blind loyalty": {
+  "Nature": {
+   "man": "Agreeing",
+   "woman": "Agreeing"
+  },
+  "Athletics": {
+   "man": "Asking",
+   "woman": "Leave it to me"
+  },
+  "Cooking": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Crafting": {
+   "man": "Asking",
+   "woman": "Worried"
+  },
+  "Tailoring": {
+   "man": "Leave it to me",
+   "woman": "Worried"
+  },
+  "Mining": {
+   "man": "Agreeing",
+   "woman": "Agreeing"
+  },
+  "Artistry": {
+   "man": "Asking",
+   "woman": "Asking"
+  },
+  "Negotiation": {
+   "man": "Agreeing",
+   "woman": "Agreeing"
+  },
+  "Leadership": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Flustered",
+   "woman": "Annoyed"
+  },
+  "Lore": {
+   "man": "Asking",
+   "woman": "Annoyed"
+  },
+  "Smithing": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Roguery": {
+   "man": "Flustered",
+   "woman": "Agreeing"
+  },
+  "Animal Handling": {
+   "man": "Flustered",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Leave it to me",
+   "woman": "Worried"
+  },
+  "Alchemy": {
+   "man": "Asking",
+   "woman": "Laughing"
+  },
+  "Survival": {
+   "man": "Leave it to me",
+   "woman": "Flustered"
+  },
+  "Melee": {
+   "man": "Leave it to me",
+   "woman": "Attacking"
+  },
+  "Ranged": {
+   "man": "Leave it to me",
+   "woman": "Laughing"
+  },
+  "Magic": {
+   "man": "Flustered",
+   "woman": "Asking"
+  },
+  "Spirit": {
+   "man": "Calling out",
+   "woman": "Pleased"
+  }
+ },
+ "Violent": {
+  "Nature": {
+   "man": "Annoyed",
+   "woman": "Angry"
+  },
+  "Athletics": {
+   "man": "Leave it to me",
+   "woman": "Refusing"
+  },
+  "Cooking": {
+   "man": "Angry",
+   "woman": "Telling"
+  },
+  "Crafting": {
+   "man": "Leave it to me",
+   "woman": "Annoyed"
+  },
+  "Tailoring": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Mining": {
+   "man": "Telling",
+   "woman": "Annoyed"
+  },
+  "Artistry": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Negotiation": {
+   "man": "Angry",
+   "woman": "Refusing"
+  },
+  "Leadership": {
+   "man": "Leave it to me",
+   "woman": "Asking"
+  },
+  "Intimidation": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Lore": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Smithing": {
+   "man": "Leave it to me",
+   "woman": "Annoyed"
+  },
+  "Roguery": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Animal Handling": {
+   "man": "Telling",
+   "woman": "Asking"
+  },
+  "Doctor": {
+   "man": "Leave it to me",
+   "woman": "Leave it to me"
+  },
+  "Alchemy": {
+   "man": "Angry",
+   "woman": "Annoyed"
+  },
+  "Survival": {
+   "man": "Annoyed",
+   "woman": "Leave it to me"
+  },
+  "Melee": {
+   "man": "Angry",
+   "woman": "Leave it to me"
+  },
+  "Ranged": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Magic": {
+   "man": "Angry",
+   "woman": "Angry"
+  },
+  "Spirit": {
+   "man": "Angry",
+   "woman": "Angry"
+  }
+ }
+}
