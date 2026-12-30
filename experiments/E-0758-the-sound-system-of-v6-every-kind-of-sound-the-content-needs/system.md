@@ -1,12 +1,12 @@
-# The sound system of v6, as proposed (Claude's; not accepted yet)
+# The sound system of v6 (accepted, points 3920, 3922)
 
 The words: [`lists.py`](lists.py). Shown to the designer: the tab "The system" of https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5. Accepted so far (point 3920): the layers, several shared sounds for each element, effects and ambience apart. When all is accepted it goes into [sound.md](../../docs/design/sound.md) Part B.
 
-**Being changed (point 3922):** pictures, and curios too if the designer agrees, get one finished sound by its name from `sounds.py` in place of `act` and `on`.
+**No human noises anywhere (point 3928). Being changed (point 3922):** pictures, and curios too if the designer agrees, get one finished sound by its name from `sounds.py` in place of `act` and `on`.
 
 **The idea: no thing has a sound made only for it; short lists combine.** One list of materials serves the weapon, the body that is struck and the curio that breaks.
 
-## What Haiku says for each thing
+## What Opus says for each thing
 
 | Thing | Fields |
 |---|---|
@@ -18,7 +18,7 @@ The words: [`lists.py`](lists.py). Shown to the designer: the tab "The system" o
 | **Decoration** | `heard`: 0 or 1 |
 
 - **Effect or ambience is never asked.** Ambience is what would still be heard if nobody did anything; each field reads one pool only. `waits`, `after`, `beside`, `heard`, `air`, `life`, `far` are ambience, all others effects.
-- A field that the game can know is not asked: `FLIES` gives the start, the air and the blow for all 29 flying things, and Haiku only corrects the blow of a thing thrown (a pie splashes); a creature that does the attack brings its own `cry`.
+- A field that the game can know is not asked: `FLIES` gives the start, the air and the blow for all 29 flying things, and Opus only corrects the blow of a thing thrown (a pie splashes); a creature that does the attack brings its own `cry`.
 - **How it plays belongs to the word,** never asked (point 3783): on each stroke, there and back, while it lasts, once: `ACT[...]['how']`.
 - Every answer is checked in code; an unknown word goes to a list for a look and plays its nearest meanwhile.
 

@@ -1,5 +1,6 @@
 """The System tab of the page "Every sound in the game" (E-0757 page.py asks for it): tab() -> html, all words from lists.py"""
 import html, lists as L
+from sounds import SOUNDS as S
 e = html.escape; W = lambda x: ' '.join(f'<span>{e(w)}</span>' for w in x)
 LAYERS = [('It starts', 'the swing, the shot, the shout', 'How it starts', 'the AI', 'a chain whirls'), ('In the air', 'only what flies for a while: an arrow whistles, a fuse fizzes', 'In the air', 'the game', 'nothing'), ('It lands', 'cut, stab, smash, lash …', 'Blow', 'the AI', 'a smash'),
  ('What the weapon is made of', 'a pan rings, a book flaps; an edge or a point has none, so a sword never clangs on skin', 'Material', 'the AI', 'metal, with a rattling chain'), ('The element', 'one of its five hits: quick, piercing, big, snapping or long, by the blow', 'Element', 'the game', 'fire'),
@@ -12,12 +13,12 @@ NEEDS = [('Mercs, thralls, enemies, envoys', '10,892', [(X, 'How their attack st
  ('Quest places, lands, faction homes', '383', [(Y, 'Air: one or two that run on'), (Y, 'Life: one to three, now and then'), (Y, 'Something far off'), (Y, 'Weather')]),
  ('Decorations', '157', [(Y, 'One thing, or quiet')]),
  ('Fixed moments, set by hand once', 'about 110', [(X, 'Elements and harm that lasts'), (X, 'What a hit does'), (X, 'Abilities, enemy traits, battle items'), (Y, 'Weather, blood moon, dread fog, under the fort')])]
-PAIRS = [('Fire', 'somebody lights it, it flares up', 'open-fire', 'a hearth, a torch, a furnace', 'room-fire'), ('Water', 'poured, splashed, washed in', 'work-pour', 'a fountain, a stream, waves', 'room-water'), ('Cooking', 'stirred, chopped, fried', 'work-stir', 'a pot boils by itself', 'room-bubbles'), ('Animals', 'a dog barks at somebody, a hawk attacks', 'shut-animal', 'birds in a tree, bees round a hive', 'room-swarm'), ('Bells', 'somebody strikes one', 'work-bell', 'a church bell far off', ''), ('People', 'a merc laughs, snores, sings', '', 'a full tavern, a market', '')]
+PAIRS = [('Fire', 'somebody lights it, it flares up', 'open-fire', 'a hearth, a torch, a furnace', 'room-fire'), ('Water', 'poured, splashed, washed in', 'work-pour', 'a fountain, a stream, waves', 'room-water'), ('Cooking', 'stirred, chopped, fried', 'work-stir', 'a pot boils by itself', 'room-bubbles'), ('Animals', 'a dog barks at somebody, a hawk attacks', 'shut-animal', 'birds in a tree, bees round a hive', 'room-swarm'), ('Bells', 'somebody strikes one', 'work-bell', 'a church bell far off', ''), ('People', 'none: laughs, gasps, sighs and snores belong to the voice system', '', 'a full tavern, a market', '')]
 play = lambda k: f'<span class="p"><button data-p="{k}">play</button></span>' if k else ''
 n, T = L.count(); act = lambda how: [k for k, v in L.ACT.items() if v['how'] == how and k not in L.VOICE]
 LISTS = [('Material', 'What a thing is made of. One list for weapons, bodies and curios.', L.M), ('How it starts', 'An attack leaves.', L.START), ('Blow', 'An attack lands.', L.BLOW), ('In the air', 'The game knows what flies.', L.AIR), ('Element', 'Bleeding and poison only while they last.', ['fire', 'frost', 'lightning', 'dark', 'spirit', 'plain magic', 'bleeding', 'poison']),
- ('Movement', 'Laid over the ground’s own step.', L.GAIT), ('Ground', '', L.GROUND), ('Cry', 'For all who are not people. People have recorded voices.', [x.replace('-', ' ') for x in L.CRY]),
- ('What people do: one sound for each blow', 'A hammer rings every time it comes down. Used for work, rest, joy and curios; most differ by material, such as wood or metal.', act('stroke')), ('What people do: back and forth', 'A saw sounds on every pull.', act('back and forth')), ('What people do: as long as they do it', 'Pouring is one steady sound.', act('while it lasts')), ('What people do: once', 'A lid is slammed.', act('once')), ('What people do: with their voice', 'Taken from the recorded voices.', L.VOICE)]
+ ('Movement', 'Laid over the ground’s own step.', L.GAIT), ('Ground', '', L.GROUND), ('Cry', 'For all who are not people. People have the voice system.', [x.replace('-', ' ') for x in L.CRY]),
+ *[(f'What people do: {k}', d, [x.strip() for x in v.split(';')]) for (k, v), d in zip(S.items(), ('A hammer rings every time it comes down.', 'A saw sounds on every pull.', 'Pouring is one steady sound.', 'A lid is slammed.'))]]
 def tab():
     fl = lambda k: ' '.join(f'<span>{e(a)}</span>' for a in k)
     o = '<p class="lead">Nothing has a sound made only for it. A few short lists combine, so that every weapon, body, curio and room can be put together from them.</p>'

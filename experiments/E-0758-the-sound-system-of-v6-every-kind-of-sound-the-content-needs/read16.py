@@ -4,15 +4,16 @@ import wish as w, lists as L
 from sounds import SOUNDS as S
 from concurrent.futures import ThreadPoolExecutor
 A = '\n'.join(f'  {g}: ' + ', '.join(v) for g, v in L.AMBIENCE.items()); D = lambda d: '; '.join(f'{k} ({v})' for k, v in d.items())
-PIC = ('rest', 'leisure', 'talk', 'celebrate', 'surprised', 'angry', 'sad')
+PIC = ('rest', 'leisure', 'celebrate', 'surprised', 'angry', 'sad')
 RULES = f'''You pick the sound effects of a painted 2D fantasy game. Below are people of the player's company, each with the text of their pictures. In the game a picture comes alive and is seen close up: pick what would really be heard.
 
 For each person answer one JSON object:
-{{"id": "", "attack": {{"start": "", "blow": "", "touches": "", "along": []}}, "struck": "", "work": "", "rest": "", "leisure": "", "talk": "", "celebrate": "", "surprised": "", "angry": "", "sad": "", "beside": {{}}}}
+{{"id": "", "attack": {{"start": "", "blow": "", "touches": "", "along": []}}, "struck": "", "work": "", "rest": "", "leisure": "", "celebrate": "", "surprised": "", "angry": "", "sad": "", "beside": {{}}}}
 
 PICTURES (work, rest ... sad): the one main sound, by its exact name from SOUNDS.
 - Work is two pictures that alternate, one stroke of the job: name the sound of that stroke. Work is nearly always heard.
-- In the other pictures name what the person does or what happens, if it is heard; else their own voice, if the text plainly has them laugh, shout, gasp or talk; else "" (quiet).
+- In the other pictures name the sound a THING makes: a tool, cloth, coins, a boot on the ground, something that breaks or falls. Most are quiet: "".
+- Never a noise of a human mouth or throat: no talking, laughing, gasping, sighing, growling, shouting, sobbing, snoring, singing, whistling, breathing, eating or drinking. Another system gives people their voices. A picture with nothing but such a noise is "".
 - If nothing on the list is what you would hear, do not settle for a poor match: write "new: " and a short plain name in the style of the list (what is heard, no brand of magic). The list is meant to grow.
 "beside": only for a picture where something sounds even if the person did nothing (a fire, a pot on the boil, an animal): {{"rest": "one name from AMBIENCE"}}. Mostly {{}}.
 
