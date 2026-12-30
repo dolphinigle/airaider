@@ -1,21 +1,21 @@
 {
  "holy-5": {
   "id": "holy-5",
-  "plan": "Counting her pay on a beaten giant, by holy light",
-  "kind": "quiet",
-  "shape": "sit",
-  "low": true,
+  "plan": "Blocking a giant's axe while weighing her pay",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
   "eyes": "viewer",
-  "pose": "She sits on a knocked-out armoured giant, counting coins by her glowing blade, her bored face turned to the viewer, eyes on the viewer.",
-  "place": "At grey dusk, on a muddy battlefield beside an overturned wooden supply wagon.",
-  "out": "a tight dark aubergine leather sheath dress to the knee, one long sleeve, one bare shoulder, sulphur-yellow stitching, a lead-grey iron ring belt, tall aubergine leather boots",
-  "kit": "a broad single-edged messer burning white, a sulphur-yellow coin purse",
-  "look": "cool fair skin, chin-length ash-brown hair combed straight back, heavy-lidded pale grey eyes, straight dark brows, wide cheekbones, full pale lips",
+  "pose": "She stops a huge knight's crashing axe with her blazing messer while weighing a coin purse, her bored face turned to the viewer, eyes on the viewer.",
+  "place": "On a foggy midnight, at a stone toll gate on a cobbled mountain road.",
+  "out": "a one-shouldered dark aubergine leather sheath dress, close-fitting down to the knee, covering chest, belly and hips, one long tight sleeve, the other arm bare, sulphur-yellow stitching, a broad belt of lead-grey iron rings, tall aubergine leather boots with lead-grey buckles",
+  "kit": "a broad messer edged in white light, a yellow purse",
+  "look": "cool fair skin, chin-length ash-brown hair combed straight back, heavy-lidded pale grey eyes, straight dark brows, wide sculpted cheekbones, full pale lips",
   "faces": [
-   "a flat, bored stare",
-   "a barely warmer, paid-in-full look",
-   "an icy, heavy-lidded glare",
-   "one slow, unimpressed blink"
+   "flat, heavy-lidded, bored stare",
+   "one cold, paid-in-full smirk",
+   "icy glare, jaw set hard",
+   "brows barely lifted, lips parted"
   ]
  },
  "elemental-5": {
@@ -69,29 +69,29 @@
   "kit": "a slim black-cherry cane, silver-tipped, spitting forked lightning",
   "look": "fair cool skin flushed light pink, hip-length platinum hair in heavy spiral ringlets, half pinned up with an ultramarine ribbon, large bright sea-blue eyes",
   "faces": [
-   "a proud smile, chin lifted",
-   "a grand, gracious, glowing smile",
-   "a frosty glare down her nose",
-   "a flushed, most undignified gape"
+   "one brow raised, lips closed, expectant",
+   "a fond smile, poorly hidden",
+   "narrowed eyes, a tight, icy smile",
+   "both brows up, lips pursed tight"
   ]
  },
  "roguery-6": {
   "id": "roguery-6",
-  "plan": "Sword dancer soaring over the candlelit supper table",
+  "plan": "Marching her captain's march down the banquet table",
   "kind": "movement",
-  "shape": "leap",
+  "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "She soars over the supper table in a great dancing leap, sabre sweeping wide, beaming eagerly, her face turned to the viewer, eyes on the viewer.",
-  "place": "In the evening, in a rose-plastered dining salon with a long candlelit supper table.",
-  "out": "a closed ivory-enamelled breastplate edged in cherry red, shut over chest and belly, a warm-ivory silk blouse with full long sleeves, a swirling calf-length pistachio skirt, a cherry half-cape, ivory leather boots",
-  "kit": "a slim blunted dancing sabre with a cherry silk tassel",
-  "look": "fair rosy skin, bouncy shoulder-length strawberry-blonde hair, half pinned back with a cherry ribbon, bright grey-green eyes with long lashes, cherry-pink lips",
+  "pose": "She marches down the banquet table in a copy of her captain's proud stride, sabre at her shoulder, beaming, face and eyes on the viewer.",
+  "place": "On a snowy evening, on a long candlelit banquet table among clapping nobles.",
+  "out": "a closed ivory breastplate edged in cherry red, shut over chest and belly, a high-necked ivory silk blouse with long full sleeves, a full calf-length pistachio skirt, a short cherry half-cape, soft ivory leather boots",
+  "kit": "a slim ivory-gripped dancing sabre with a cherry silk tassel",
+  "look": "fair rosy skin, bouncy shoulder-length strawberry-blonde hair half pinned back with a cherry ribbon, bright grey-green eyes, high wide cheekbones, full cherry-pink lips",
   "faces": [
-   "shining, hopeful eyes, soft smile",
-   "a starstruck, rosy-cheeked grin",
-   "her captain's stern frown, copied",
-   "round eyes, blushing, lips parted"
+   "shining eyes, hopeful little smile",
+   "breathless beam, cheeks glowing pink",
+   "copied stern frown, wobbling chin",
+   "starstruck gasp, blushing hard"
   ]
  },
  "faith-5": {
@@ -102,7 +102,7 @@
   "low": false,
   "eyes": "viewer",
   "pose": "She leans over a bound, kneeling warlord, patting his head with the silver relic hand, sticking her tongue out, eyes on the viewer.",
-  "place": "On a chilly, cloudy afternoon, in a captives' yard beside an old stone chapel.",
+  "place": "On a chilly, cloudy afternoon, in a captives' yard beside an old stone tower.",
   "out": "a thigh-length rust suede halter tunic with a high neckband, small cleavage window and bare back, a dark bottle-green leather belt, pale lilac forearm wraps, bottle-green leather boots above the knee",
   "kit": "a silver relic hand on a short iron rod",
   "look": "fair cool skin, light freckles on face and shoulders, choppy, messy jaw-length ice-blond hair with a jagged fringe, narrow steel-blue eyes, pointed chin",
@@ -111,6 +111,26 @@
    "a mocking, tongue-out grin",
    "a nose-wrinkled, spitting snarl",
    "a caught-out, freckled flush"
+  ]
+ },
+ "thrall-bow-3": {
+  "id": "thrall-bow-3",
+  "plan": "Sweetly blaming a chained captive for her own arrow",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "away",
+  "pose": "She hides her bow behind her back and points at a chained captive, smiling sweetly, her eyes sliding sideways to the steward.",
+  "place": "On a windy afternoon, in an archery yard, an arrow through the steward's hat.",
+  "out": "a closed sleeveless cuirass of scuffed dull-iron splints on frayed faded-raspberry cloth, shut over chest and belly, a short split faded-raspberry skirt with a worn pale-straw hem, scuffed knee-high hide boots",
+  "res": "a thin hinged collar of dark iron around her neck, smooth and plain, with no chain",
+  "kit": "a slim yew bow and a quiver of straw-fletched arrows",
+  "look": "fair skin with a faint pink flush, sleek apricot-blonde hair in a chest-long low side tail, long fringe half veiling one eye, narrow grey-green eyes",
+  "faces": [
+   "head tilted, listening, eyes sliding sideways",
+   "gossip's grin, biting lower lip",
+   "wounded pout, tattling sidelong glare",
+   "chin tucked, wide eyes, guilty grimace"
   ]
  }
 }
