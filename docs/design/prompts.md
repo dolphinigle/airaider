@@ -271,7 +271,7 @@ Pools that feed pictures (thrall looks, expressions, work poses) are the art doc
 
 A new archetype, background, foe type, fighting style, good, relic kind, location type, temperament or trade gets its own lines in every pool keyed by that kind, before it ships. Add it to its data file (`archetypes.json`, `content.ts`, `foes.json`, `locations.json`, `ledger.json`); the specs read their keys from there. Then, from `v5`, for each pool the registry keys by that kind: `npx tsx ../tools/pools.mts write <pool> '^<key>$' --nothink`, read it with `show <pool> 20 '^<key>$'`, and `merge <pool>`. `list` shows every pool with a key unwritten. A key with no lines deals nothing and shows nothing offline.
 
-**A new way for a unit to join** (a source on a find: today quest, Inn or Captive Market, faction, Prestige, event, request) **needs its 100 to 200 "why they joined" sentences, for free people and for captives, before it ships; a new background or archetype needs 3 pasts for each pair it makes** (D-1103 point 3953; writer: E-0761 `pilot3.py`).
+**A new way for a unit to join** (a source on a find: today quest, Inn or Captive Market, faction, Prestige, event, request) **needs its "why they joined" sentences for every archetype and gender, for free people and for captives, before it ships; a new background or archetype needs its pasts, 3 for each combination of background, archetype and gender** (D-1103 points 3953, 3958; writer: E-0761 `bulk.py`).
 
 ## 4c. Seeding a story (E-0543, D-1103 point 1628)
 

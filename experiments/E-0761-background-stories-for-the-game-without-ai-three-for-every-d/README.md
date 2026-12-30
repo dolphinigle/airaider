@@ -48,6 +48,12 @@ For the bulk: 38 x 165 = 6,270 pairs, 18,810 pasts, about $75 and two hours at f
 
 `pilot4.py`, the same ten, 30 pasts: each has a `style` ("Soldier: recruit trainer") and says it near its start as something that is over ("She used to train new recruits for a city's army"). Five jobs were dealt for each story from v5's `trades.json` and the writer took the best one. Claude read all 30: they make more sense than `pilot3`'s, because the event could only have happened in that job. Weak: the old job list has jobs that do not fit the v6 backgrounds (a theater doorman or a wall breaker as Fighter, a plasterer as Engineer), and no list for Beast Handler. For the bulk: sort the list by backgrounds.md first, and write Beast Handler's.
 
+## The writer decides the job; everything by archetype and gender (point 3958)
+
+`bulk.py free1 Soldier`: no job list is dealt; the story comes first and gets the job it needs. Two calls, 20 archetypes, 60 stories: 44 different jobs, none more than twice (within a call never twice). Claude read all 60: the best so far. Small fault: a few jobs belong to another background (jailer, prison guard, drill sergeant): the brief must name the neighbours. $0.28, 60 s a call of 30.
+
+**Sizes now.** 150 archetypes go for both genders, 9 for women, 6 for men: 315 pairs of archetype and gender. Pasts: 315 x 38 backgrounds x 3 = 35,910, about $170, five hours at four at once. Joins: 11 written ways (free: the start, quest, Inn, faction, Prestige, request; captive: quest, Captive Market, faction, Prestige, request) x 315 x 3 = 10,395. Events (126 give a recruit, 98 a captive) tell their own story, so a general reason would contradict it: proposed, one sentence for each such event instead.
+
 ## Next
 
 The designer's word on the ten. Then the pasts (one call a background and ten archetypes) and the join reasons (100 a call, so that no idea comes back); a reader over all of it for the same idea coming back.
