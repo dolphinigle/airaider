@@ -1,0 +1,418 @@
+[
+ {
+  "id": "yg01",
+  "kind": "First birthday",
+  "thing": [
+   "northerner",
+   "westerner",
+   "northerner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a westerner; the child {C} is a northerner, one year old today. The place: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg03",
+  "kind": "First birthday",
+  "thing": [
+   "northerner",
+   "southerner",
+   "northerner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a southerner; the child {C} is a northerner, one year old today. The place: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg05",
+  "kind": "First birthday",
+  "thing": [
+   "northerner",
+   "catfolk",
+   "northerner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a catfolk; the child {C} is a northerner, one year old today. The place: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg07",
+  "kind": "First birthday",
+  "thing": [
+   "northerner",
+   "orc",
+   "northerner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is an orc; the child {C} is a northerner, one year old today. The place: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg09",
+  "kind": "First birthday",
+  "thing": [
+   "westerner",
+   "easterner",
+   "westerner"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is an easterner; the child {C} is a westerner, one year old today. The place: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg11",
+  "kind": "First birthday",
+  "thing": [
+   "westerner",
+   "catfolk",
+   "westerner"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a catfolk; the child {C} is a westerner, one year old today. The place: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg13",
+  "kind": "First birthday",
+  "thing": [
+   "westerner",
+   "dragonkin",
+   "westerner"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a dragonkin; the child {C} is a westerner, one year old today. The place: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg15",
+  "kind": "First birthday",
+  "thing": [
+   "easterner",
+   "northerner",
+   "easterner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a northerner; the child {C} is an easterner, one year old today. The place: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg17",
+  "kind": "First birthday",
+  "thing": [
+   "easterner",
+   "wolfkin",
+   "easterner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a wolfkin; the child {C} is an easterner, one year old today. The place: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg19",
+  "kind": "First birthday",
+  "thing": [
+   "easterner",
+   "elf",
+   "easterner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is an elf; the child {C} is an easterner, one year old today. The place: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg21",
+  "kind": "First birthday",
+  "thing": [
+   "easterner",
+   "orc",
+   "easterner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is an orc; the child {C} is an easterner, one year old today. The place: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg23",
+  "kind": "First birthday",
+  "thing": [
+   "southerner",
+   "westerner",
+   "southerner"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a westerner; the child {C} is a southerner, one year old today. The place: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg25",
+  "kind": "First birthday",
+  "thing": [
+   "southerner",
+   "wolfkin",
+   "southerner"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a wolfkin; the child {C} is a southerner, one year old today. The place: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg27",
+  "kind": "First birthday",
+  "thing": [
+   "southerner",
+   "elf",
+   "southerner"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is an elf; the child {C} is a southerner, one year old today. The place: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg29",
+  "kind": "First birthday",
+  "thing": [
+   "southerner",
+   "orc",
+   "southerner"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is an orc; the child {C} is a southerner, one year old today. The place: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg31",
+  "kind": "First birthday",
+  "thing": [
+   "wolfkin",
+   "easterner",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an easterner; the child {C} is a wolfkin, one year old today. The place: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg33",
+  "kind": "First birthday",
+  "thing": [
+   "wolfkin",
+   "elf",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an elf; the child {C} is a wolfkin, one year old today. The place: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg35",
+  "kind": "First birthday",
+  "thing": [
+   "wolfkin",
+   "orc",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an orc; the child {C} is a wolfkin, one year old today. The place: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg37",
+  "kind": "First birthday",
+  "thing": [
+   "catfolk",
+   "westerner",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is a westerner; the child {C} is a catfolk, one year old today. The place: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg39",
+  "kind": "First birthday",
+  "thing": [
+   "catfolk",
+   "southerner",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is a southerner; the child {C} is a catfolk, one year old today. The place: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg41",
+  "kind": "First birthday",
+  "thing": [
+   "catfolk",
+   "elf",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is an elf; the child {C} is a catfolk, one year old today. The place: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg43",
+  "kind": "First birthday",
+  "thing": [
+   "catfolk",
+   "orc",
+   "catfolk"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is an orc; the child {C} is a catfolk, one year old today. The place: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg45",
+  "kind": "First birthday",
+  "thing": [
+   "elf",
+   "easterner",
+   "elf"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is an easterner; the child {C} is an elf, one year old today. The place: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg47",
+  "kind": "First birthday",
+  "thing": [
+   "elf",
+   "wolfkin",
+   "elf"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a wolfkin; the child {C} is an elf, one year old today. The place: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg49",
+  "kind": "First birthday",
+  "thing": [
+   "elf",
+   "dragonkin",
+   "elf"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a dragonkin; the child {C} is an elf, one year old today. The place: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg51",
+  "kind": "First birthday",
+  "thing": [
+   "dragonkin",
+   "westerner",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a westerner; the child {C} is a dragonkin, one year old today. The place: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg53",
+  "kind": "First birthday",
+  "thing": [
+   "dragonkin",
+   "wolfkin",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a wolfkin; the child {C} is a dragonkin, one year old today. The place: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg55",
+  "kind": "First birthday",
+  "thing": [
+   "dragonkin",
+   "elf",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is an elf; the child {C} is a dragonkin, one year old today. The place: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg57",
+  "kind": "First birthday",
+  "thing": [
+   "orc",
+   "northerner",
+   "orc"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a northerner; the child {C} is an orc, one year old today. The place: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg59",
+  "kind": "First birthday",
+  "thing": [
+   "orc",
+   "southerner",
+   "orc"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a southerner; the child {C} is an orc, one year old today. The place: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg61",
+  "kind": "First birthday",
+  "thing": [
+   "orc",
+   "catfolk",
+   "orc"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a catfolk; the child {C} is an orc, one year old today. The place: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "yg63",
+  "kind": "First birthday",
+  "thing": [
+   "orc",
+   "dragonkin",
+   "orc"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a dragonkin; the child {C} is an orc, one year old today. The place: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ }
+]
