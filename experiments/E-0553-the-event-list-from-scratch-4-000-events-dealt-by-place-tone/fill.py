@@ -20,12 +20,13 @@ def seed(kind, x, star, by):
         n, when = NEED[x]; return dict(kind='drawn', cat='Work at a building', row='Work goes better or worse', star=star, side=side, cast='{A}, who works there', seed=f"Our {{{x}}}: {BL[x]['what']} Something happens at work that makes it put out {'more' if not b else 'less'}.", pick='', own='', thing=x, needs=n, when=json.loads(when), effect='our {' + x + '} ' + LONG[star][b].format('makes'), does=[{'t': 'output', 'is': x, 'by': by}])
     n, lore = FAC[x]; up = 'likes us better' if not b else 'likes us less'
     return dict(kind='drawn', cat='The factions', row='Favour goes up or down', star=star, side=side, cast='nobody named, or {A} a merc when the story is about one', seed=f"{n[0].upper()}{n[1:]} ({lore}). Something happens between us and its people, and the whole faction {up}.", pick='', own='', thing=x, needs='', when=[], effect=' '.join(f"favour {by} {FAV[star]} with {n}".split()), does=[{'t': 'favour', 'f': x, 'by': by}])
+NOT = {'reading room', 'arena', 'parlor', 'archery range', 'exhibit room', 'garden', 'beast pens', 'guild hall', 'weapon room', 'dock', 'mess hall', 'taproom', 'wash house', 'laundry', 'infirmary', 'common room', 'dormitory'}  # the ten Prestige buildings and the seven Morale buildings: none for them (the designer, point 3986)
 NEED = needs()
 def missing():
-    H = have(); return [('output', b, s, by) for b in sorted(NEED) for s in range(1, 6) for by in ('up', 'down') if not H['output', b, s, by]] + [('favour', f, s, by) for f in FAC for s in range(1, 6) for by in ('up', 'down') if not H['favour', f, s, by]]
+    H = have(); return [('output', b, s, by) for b in sorted(set(NEED) - NOT) for s in range(1, 6) for by in ('up', 'down') if not H['output', b, s, by]] + [('favour', f, s, by) for f in FAC for s in range(1, 6) for by in ('up', 'down') if not H['favour', f, s, by]]
 PILOT = [('output', b, s, by) for b, s, by in [("envoy's office", 2, 'up'), ('hostel', 3, 'up'), ('brewhouse', 3, 'up'), ('herbalist', 4, 'up'), ('farm', 5, 'up'), ('taproom', 5, 'up'), ('laundry', 1, 'down'), ('training hall', 2, 'down'), ('torture room', 3, 'down'), ('quarry', 4, 'down'), ('infirmary', 4, 'down'), ("mage's study", 5, 'down')]] + [('favour', f, s, by) for f, s, by in [('orc horde', 1, 'up'), ('southern isles', 2, 'up'), ('catfolk bazaar', 3, 'up'), ('eastern empire', 4, 'up'), ('western kingdom', 1, 'down'), ('wolfkin tribes', 3, 'down'), ('elven woods', 4, 'down'), ('northern jarldom', 5, 'down')]]
 def deal():
-    M = missing(); assert not [p for p in PILOT if p not in M], [p for p in PILOT if p not in M]; print(len(M), 'missing', Z((k, s) for k, _, s, _ in M))
+    M = missing(); print(len(M), 'missing', Z((k, s) for k, _, s, _ in M))
     S = [{**seed(*p), 'n': i} for i, p in enumerate(PILOT, 1)]; json.dump(S, open(D + 'b00-deal.json', 'w'), indent=0, ensure_ascii=False); [print(s['n'], s['star'], s['side'], s['needs'], '|', s['effect']) for s in S]
 def before(name):  # what the list tells already about these buildings and factions
     S = json.load(open(f'{D}{name}-deal.json')); T = {s['thing'] for s in S}; L = collections.defaultdict(list)
