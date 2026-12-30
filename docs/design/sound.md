@@ -158,6 +158,19 @@ Never one sound for every combination: the layers play together (the designer: "
 | **Walkway of bells**, a quest room | step: *polished wooden boards*. Heard: *bronze bells swinging in the wind*, now and then; *a garden pond*, all the while |
 | **Alchemy Lab, tier 2, underground** | *a small hot spring*, all the while; *thick bubbling kettles*, while somebody works |
 
+## After the pass: one prompt for effects and sounds
+
+The designer, point 3913: what exists gets its sounds afterwards, and from then on the prompt that asks for the moving effects asks for the sounds too.
+
+| Prompt | Asks for sounds today | After the pass |
+|---|---|---|
+| **People and enemies,** from the texts of their pictures: `columns.md`, `columns.py` (E-0738); also for a unit drawn in play | yes, from 45 words | the same question, with the finished effects as its list |
+| **Rooms, curios and other things,** from their texts: `mark.py` (E-0744), `places.py` (E-0741) | no | the question is added, with both pools as its lists |
+| **Where an effect sits,** from the picture | no | stays without: a sound has no place in the picture |
+
+- **The lists are closed from then on:** only the first pass wishes freely. "other: " and a word is allowed, so that a missing sound shows up.
+- **Not before the enemies' run has ended** (E-0744, folder 4): it loads these files and stops when they change.
+
 ## What Haiku is not asked
 
 Short fixed lists that belong to the game's rules, each picked once by hand from the same pools (*Claude's*): the 12 weathers, the 6 elements, harm that lasts, the 29 abilities, 16 enemy traits and 16 battle items. They stand in [particles.md](particles.md), column "Sound", and below under "Fights".
