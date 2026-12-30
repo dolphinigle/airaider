@@ -56,7 +56,7 @@ Each cluster unblocks the ones after it. The questions are the designer's to rul
 
 ### Round D: production readiness
 
-15. **(Claude, with the designer confirming platforms) Production foundations.** Engine and stack, platforms (Windows; Mac and Linux; Steam Deck), whether one pure engine plus a Claude-playable text UI stays a hard rule (D-0201), save versioning and migration, string tables from day one, localisation (which languages at EA; does the AI write in the player's language), telemetry and crash reports (opt-in), deterministic replays, the balance bench in CI. **The AI server:** Steam login, server-side balances, spend caps, moderation of input and output, provider switching without a client patch, cost monitoring, uptime.
+15. **(Claude, with the designer confirming platforms) Production foundations.** Engine and stack, platforms (settled: Windows only for now, D-1103 point 3948), whether one pure engine plus a Claude-playable text UI stays a hard rule (D-0201), save versioning and migration, string tables from day one, localisation (which languages at EA; does the AI write in the player's language), telemetry and crash reports (opt-in), deterministic replays, the balance bench in CI. **The AI server:** Steam login, server-side balances, spend caps, moderation of input and output, provider switching without a client patch, cost monitoring, uptime.
 16. **EA scope cut and docs freeze.** Content counts for EA (families, bosses, places, cards per skill, buildings) vs 1.0. Freeze the status roster and the ability budget table. A consolidation pass rewrites design/ to accepted rulings only and tags every working number. Then the dated schedule (phase 4).
 
 ## The readiness checklist (phase 2 exit)

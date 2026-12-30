@@ -185,7 +185,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 
 ## 10a. Playing on the other PC, with the AI server at home
 
-**Accepted (D-1103 points 3935, 3943).** *The details are Claude's.* The designer's other PC runs Windows; Steam comes late.
+**Accepted, and tried out (D-1103 points 3935, 3943, 3948; E-0760).** *The details are Claude's.* The designer's other PC runs Windows; Steam comes late.
 
 - **The game runs on the Windows PC itself.** One command here builds the Windows game, runs the checks and puts it up as the newest build. A small starter on the Windows PC fetches what changed and starts it. A half-finished change here never reaches it; the build before stays, to go back to.
 - **Saves lie on the Windows PC, and a copy comes here** with the error reports, so that a fault can be played again.
@@ -204,6 +204,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 - **What this can't prove:** Steam's login and payment, the way over the internet, many players at once.
 - **When:** a throwaway trial worked on 30 December 2026 ([E-0760](../../experiments/E-0760-throwaway-a-windows-game-built-on-this-linux-pc-and-started-/README.md)); the real starter, written from scratch, in step 2, with the first thing that draws; the server from step 3, as section 12 says.
 - **Later:** Steam's beta branch takes the starter's place; the game itself doesn't change.
+- **We ship Windows only, for now** (3948). No Linux or Mac version of our own; the Linux build is only our tool here. *Claude's:* so every check that can differ by system (the start, saving, files, speed) is also done on the Windows PC, and the build fails if the game's own DLL is missing from it (E-0760).
 
 ## 11. How it is checked
 
