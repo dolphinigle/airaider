@@ -2,11 +2,11 @@
 id: E-0761
 title: Background stories for the game without AI: three for every drawn person
 date: 2026-12-30
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: What should a background story written beforehand hang on, and what brief makes good ones?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "On archetype, background, gender, and merc or captive. RimWorld's way, about 31 words, no twist; one writer for a whole archetype, who reads its entry and twenty hand-written models. All 47,880 written and checked: final/."
+decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -103,8 +103,13 @@ The designer: "you check yourself, too much i cant check. then rdy for /compact 
    **ACCEPTED, the quality we want** (D-1103 point 3972): "rimworld backstory is the goal"; "yes good now. pls ave and record ensure this is the quality we want." **The standard is `hand20.txt`.** RimWorld measured (197 texts of rimworldwiki.com/wiki/Backstories): median 32 words, eight in ten between 20 and 46.
    **`actor.py` with this brief,** `raw/actor/p2`: 456 stories, 26 to 43 words, 33 on average, none "was a ... who"; $0.12 and about 50 s a turn of 76. Claude read 72 by chance: plain, believable, the archetype still felt. One fault: the rookie "asked" something in 29 of 76 lines; the brief now has the writer note eight or ten sides of the person and go round them (`p3`, the trial of that, and of a second turn).
    **`p3`, the mended brief:** 532 stories, 25 to 39 words, 33 on average; the rookie's "ask" down to 20 of 76; ojou-sama's second turn (captives) as fresh as the first. "Arrested" ended 15 of 76 of hers, so the brief now caps any one reason (not tried yet). 20 by chance are the first tab of the page. **The designer's go: "sounds fine. go" (2026-12-30); the bulk runs since 20:27** as the service `airaider-stories` (`go_stories.sh`, log `raw/actor/bulk.log`, answers `raw/actor/bulk/`; stop: `systemctl --user stop airaider-stories`; on again: the command in `go_stories.sh`). 20 by chance early to the designer: `python3 page9.py bulk`. 630 turns, about 55 s each, $0.13 to $0.27 a turn (the later turns of a conversation cost more, or the figure adds up over the conversation: not sure), so $80 to $170 and about 2 hours at six at once. It retries, waits at a usage limit and skips what is there. Then the checks below.
-2. When all are in: check by code (missing lines, too long, the job not named, the same openings and endings, children, names), a reader for ideas that come back, rewrite only those.
-3. The data for the v6 game: each story with its job as the background's style, a merc's last sentence, a captive's captured line apart.
+
+## Done (2026-12-30)
+
+- **All 47,880 written** in two hours (20:27 to 22:29), 630 turns, no failure, $112.50; 33 words on average, 24 to 41.
+- **Checked by code (`flag.py`):** 671 had a fault (184 in the "was a ... who" form, 64 with somebody not grown up, 378 with a last sentence used three times or more, 48 captives too many "sold" by one archetype) and were written again by their archetype's writer (`remend.py`, $5.63). None is left. Claude read some 500 by chance on the way, one of nearly every archetype at the end, and 22 of the mended: no twist found.
+- **Let stand:** brothel keepers and torturers are jobs of the table and are told decently; the lover of a queen is a job too (27 and 42 lines, `?` in `flag.py`).
+- **The data:** `final/<Background>.json` (9.6 MB, `pack.py`): `{archetype: {mw|mm|cw|cm: [[job, story, last sentence], ..]}}`. The page with 20 by chance and the twenty by hand: https://claude.ai/artifact/5FbtPXuw48XVZ9cEfQirN1.
 
 ## Adding
 
