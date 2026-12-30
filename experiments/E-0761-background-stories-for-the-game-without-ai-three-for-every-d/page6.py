@@ -3,7 +3,7 @@ import html, json, os, re, sys
 from collections import Counter
 H = os.path.dirname(os.path.abspath(__file__)); O = H + '/raw/page6'; os.makedirs(O, exist_ok=True); e = html.escape; B = sys.argv[1:]; K = [('mw', 'Merc, woman'), ('mm', 'Merc, man'), ('cw', 'Captive, woman'), ('cm', 'Captive, man')]
 def sect(i, b):
-    R = json.load(open(f'{H}/table/jobs/{b}.json')); J = Counter(j.lower() for r in R.values() for v in r.values() for j in v)
+    R = json.load(open(f'{H}/raw/jobs/table/{b}.json')); J = Counter(j.lower() for r in R.values() for v in r.values() for j in v)
     rows = ''.join('<tr><td class="name">' + e(a) + '</td>' + ''.join('<td>' + '<br>'.join(e(j) for j in r.get(k, [])) + '</td>' for k, _ in K) + '</tr>' for a, r in R.items())
     return f'<section id="{b.lower()}"{" hidden" if i else ""}><p>{sum(J.values()):,} jobs, {len(J)} of them different. Used most: {e(", ".join(f"{j} ({n})" for j, n in J.most_common(6)))}.</p><div class="scroll"><table class="stack"><thead><tr><th>Archetype</th>' + ''.join(f'<th>{t}</th>' for _, t in K) + f'</tr></thead><tbody>{rows}</tbody></table></div></section>'
 t = open(H + '/raw/page/index.html').read()
