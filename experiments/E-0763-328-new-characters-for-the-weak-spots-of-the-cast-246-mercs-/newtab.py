@@ -5,6 +5,7 @@ BODY = {'bara': 'Muscular (bara)', 'musclegut': 'Beefy', 'bear': 'Burly'}
 CSS = '''.pick{display:flex;flex-wrap:wrap;gap:12px 20px;margin:18px 0 0}.pick label{font-weight:700}.pick select{display:block;font:16px "Alegreya Sans",system-ui,sans-serif;min-height:44px;min-width:190px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 .n{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 34px}.n article{padding:16px 0;border-bottom:1px solid var(--line)}.n h3{font-size:20px}.n p{margin:5px 0 0}.n .for{color:var(--hot);font-weight:700}.n .d{color:var(--dim);font-size:15px}.n .d b{color:var(--ink)}
 .sw{display:inline-flex;vertical-align:-2px;margin-left:8px}.sw i{width:20px;height:14px;border:1px solid var(--line)}.sum td,.sum th{text-align:right;width:auto!important;padding:6px 10px 6px 0}.sum td:first-child,.sum th:first-child{text-align:left}.scroll{overflow-x:auto}
+.f{list-style:none;margin:6px 0 0;padding:0;color:var(--dim);font-size:15px}.f b{color:var(--ink)}
 .p{display:grid;gap:44px;margin-top:22px}.p article{max-width:1000px}.p img{width:100%}.p h2{border:0;padding:0;margin:12px 0 0}.p .for{color:var(--hot);font-weight:700;margin:4px 0 0}.p p{margin:4px 0 0;max-width:68ch}.p .d{color:var(--dim)}'''
 JS = '''<script>{const q=s=>[...document.querySelectorAll(s)],a=document.getElementById('who'),b=document.getElementById('kind');const go=()=>{let n=0;for(const s of q('#new section[data-t]')){let k=0;for(const c of s.querySelectorAll('article')){c.hidden=!!(b.value&&c.dataset.k!==b.value);k+=!c.hidden}s.hidden=!!(a.value&&s.dataset.t!==a.value)||!k;if(!s.hidden)n+=k}document.getElementById('cnt').textContent=n+' people'};a.onchange=b.onchange=go;go()}</script>'''
 def pilot():
@@ -14,6 +15,18 @@ def pilot():
         b = io.BytesIO(); Image.open(f"{ME}/raw/pics/{i.replace('/', '~')}.png").convert('RGB').save(b, 'WEBP', quality=88); l = L[i]
         o += f'<article><img src="data:image/webp;base64,{base64.b64encode(b.getvalue()).decode()}" alt="Splash and four faces of the {esc(r["name"])}" width="1254" height="1254"><h2>{esc(r["name"])}</h2><p class="for">{"Thrall, " if "before" in l else "Merc, "}{esc(l["for"])}; {BODY.get(l["body"], up(l["body"])).lower()} body</p><p>{esc(r["twist"])}</p><p class="d">{esc(re.sub("^Dynamic action shot: ", "", S[i]["pose"]).rstrip("."))}. {esc(S[i]["place"].rstrip("."))}.</p></article>'
     return f'<div id="pilot" role="tabpanel" aria-labelledby="t-pilot"><p class="lead">{len(R)} of the 328 new characters, drawn as a trial in the same way as the finished cast: the splash with its four faces (neutral, happy, angry, shocked). The magenta is cut away in the game.</p><div class="p">{o}</div></div>'
+JS2 = JS.replace("'who'", "'iwho'").replace("'kind'", "'ikind'").replace("'cnt'", "'icnt'").replace('#new ', '#ideas ')
+def ideas(title, race):
+    """the tab "Picture ideas": what each splash and its four faces will show, before anything is drawn"""
+    names = {f'{r}-{g}': f'{race[r]} {"men" if g == "man" else "women"}' for g in ('man', 'woman') for r in race}; PI = json.load(open(ME + '/pilot/splash.json')); up = lambda s: s[:1].upper() + s[1:]; o = ''; n = 0
+    for t, nm in names.items():
+        R, S = (json.load(open(f'{ME}/{d}/{t}.json')) for d in ('rows', 'concepts')); o += f'<section data-t="{t}"><h2>{nm}</h2><div class="n">'
+        for i, x in S.items():
+            r = R[i]; n += 1; k = r['kind']; F = ''.join(f'<li><b>{a}:</b> {esc(f)}</li>' for a, f in zip(('Neutral', 'Happy', 'Angry', 'Shocked'), x['faces']))
+            o += f'<article data-k="{k}"><h3>{esc(r["name"])}</h3><p class="for">{esc(up(r.get("disposition") or r["archetypeFamily"]))}{" · drawn in the pilot" if f"{t}/{i}" in PI else ""}</p><p class="d">{esc(r["twist"])}</p><p><b>Picture:</b> {esc(x["pose"].rstrip("."))}. {esc(x["place"].rstrip("."))}.</p><ul class="f">{F}</ul></article>'
+        o += '</div></section>'
+    opt = ''.join(f'<option value="{t}">{nm}</option>' for t, nm in names.items())
+    return f'<div id="ideas" role="tabpanel" aria-labelledby="t-ideas"><p class="lead">What the splash of each new character will show, and the four faces beside it. In red stands the personality. Nothing here is drawn yet, except the four pilots.</p><div class="pick"><label>People<select id="iwho"><option value="">All</option>{opt}</select></label><label>Mercs or thralls<select id="ikind"><option value="">Both</option><option value="merc">Mercs</option><option value="thrall">Thralls</option></select></label></div><p class="lead" id="icnt" aria-live="polite"></p>{o}</div>'
 STYLE = r'(northern|western|eastern|southern|elven|orcish|orc|catfolk|wolfkin|dragonkin)(?: (?:dress|clothes|style))?'
 def plain(look, wear):
     """the short codes at the end of a human's look (body hair, style of dress) in plain words"""

@@ -46,7 +46,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B37 | **Voices for two new dispositions, Protector and Snitch, and two with a new text, Enduring and Still in charge** (pts 3813, 3817). Their looks are done (pt 3980); their 10,768 lines are written and wait for the designer's word ([E-0684](../experiments/E-0684-every-line-a-merc-or-thrall-says-the-whole-list-for-one-arch/README.md), "B37") | 8 voice sets | to do, with B18's; the texts are in [archetypes.md](design/archetypes.md), faces in [archetypes-data.json](design/archetypes-data.json) |
+| B37 | **Voices for two new dispositions, Protector and Snitch, and two with a new text, Enduring and Still in charge** (pts 3813, 3817). Their looks are done (pt 3980); their 10,768 lines are written and accepted ([E-0684](../experiments/E-0684-every-line-a-merc-or-thrall-says-the-whole-list-for-one-arch/README.md), "B37") | 8 voice sets | to do, with B18's; the texts are in [archetypes.md](design/archetypes.md), faces in [archetypes-data.json](design/archetypes-data.json) |
 | B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: all three sets: the columns written again by Opus (point 3927), then the marks looked at again (folder 4, E-0738 `again.py`, E-0744 `bulk_units.py`); folder 1 packs them; new units: [unit-art.md](design/unit-art.md) section 8, "The effects of a sprite"; [effect-points.md](design/effect-points.md) |
 | B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 157 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter is E-0744 `export.py`: fort rooms and lands done (`v6/fort/rooms/effects.json`, `v6/land/effects.json`), the others when each set is finished |
 
@@ -56,7 +56,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B43 | **A birth or first birthday with one parent gone** has no story: both show both parents (4027, 4028) | small news lines | the step goes on without an event ([Relations](design/v6-modules/Relations.md) part 12); more stories only if the designer wants them |
 | B44 | **Events with goods or needs that no longer exist** (wands, winterwear; a need of the other side), and a "land in danger" that names no land | about 40 events | to do, with C46 |
-| B45 | **Epithet names for Protector, Snitch and Still in charge** | 3 dispositions, both genders | to do, with B37 |
 | B46 | **Badges and banners for what lies on the quests:** drawn are Blood Moon and Dread Fog | 5 of 7 | to draw |
 | B47 | **Which events are meant to have no picture:** no list says | 1,548 stories, most of them small news | to settle, folder 2 |
 | B48 | **Sounds for the other sex of the recruit and captive curios;** the Wasteland's weathers; the Fae's own leans to the fighting classes | 721; 1; 1 | small, any session |

@@ -56,6 +56,8 @@ E-0763 made 328 new characters; its 91 heavy men (59 bara, 14 beefy, 14 burly, 4
 | 31 | `dragonkin-man/weapon-and-shield-6` | Dragonkin crescent-shield duellist | Hunk | merc |
 | 32 | `elf-man/athletics-6` | Elf silver-tongued brick carrier | Hunk | merc |
 
+- **The pilot (D-1103 point 4038):** five of the 20 bara, drawn as soon as their concepts are on main, picked among those whose pose leaves the front in view. `waitconcepts.py` says whose concepts are on main; `python3 -B build.py --check ID...` shows each one's pose and outfit; `python3 -B build.py ID...` writes `prompts/<table>~<id>.txt` from E-0763's rows and concepts the way its `draw_pilot.py` does, then adds the line; `./draw.sh <table>~<id>` (Codex subscription) draws into `raw/pics/`. `art-table.json` holds the pilot's five ids under point 4038.
+
 ## Result
 
 Pending.

@@ -41,8 +41,12 @@ The table is whole (30 December 2026), on the tab "New characters" of https://cl
 - **Does each show its own personality?** The grader gave all 328 its top mark, which proves little: it is told a thrall's disposition ("Drawn as ..."), and the question suggests its answer. So `new.py blind`: a reader without the label picks from the whole list. With the sentence: first guess right for 327 of 328, but the sentences were written from that list's own words. With face and clothes only, as in a picture (`blind look`): 75 of 82 new thralls and 190 of 246 new mercs; finished thralls 52 of 82. In the first round all 16 whose personality was not among the three guesses were read as one that also suits them; three lines changed after the last round. One reading each; finished mercs have no single archetype to compare with.
 - **A trap:** `likes.py grade` says `from llm import ask`; loaded beside the unit table it gets E-0553's `llm.py`. `new.py` hands it its own.
 
+- **The rows and the picture ideas (31 December):** all 328 written in full (`rows.py`; `rows.py final` is the last reader: about 30 faults mended, two men too young to the eye made plainly grown). The art concepts by the accepted briefs (`concepts.py TABLE`): 47% big movement, 42% attitude, 12% quiet, 26% low, 91% at the viewer, no shape over 14%. Read against their whole table and against their job in all nine races (`concepts.py read`): 193 people named (149 only for a set of faces like another one's), then 33, 7 and 1, all written again; churches, young animals and ridden animals taken out by hand, as in E-0710 `nowords.py`. Two pilots, already drawn, are close to a picture of another race (the elf medic, the orc cook) and stay. The second face read still found 60 sets like a finished one's; left, as people of one temperament may share a kind of face.
+
 ## Verdict
 
 ## Next
 
-1. Done: the designer's yes to the table. 2. The rows written out in full, into the tables. 3. The list of the 91 bara, beefy, burly and chubby men with their full texts, for the designer's own bulge work. 4. The art concepts, shown; then the drawing.
+Done: the yes to the table; the rows in full (`rows/`); the list of the 91 heavy men (`bulge/men.md`), given to the designer; the art concepts (`concepts/`), shown on the page's first tab.
+
+1. The designer's yes to the picture ideas; who draws the 91 men is theirs to say. 2. The drawing on Codex, a few first. 3. The rows into the tables of E-0564 (mercs) and E-0707 (combat thralls), numbered by the next free id. 4. The sprites, the effects' `add.sh` (E-0738), `likes.py update`.
