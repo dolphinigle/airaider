@@ -22,10 +22,10 @@ if __name__ == '__main__':
     top = ''; import glob; SHOW = json.load(open('raw/round-other/show.json'))['ids']; from pic import PIC
     S0 = other.sheets()
     for i, R in ((i, S0[i]) for i in SHOW):
-        if i not in SHOW or not os.path.exists(f'raw/cuts/{i}-1a.png'): continue
+        if i not in SHOW or not os.path.exists(PIC(f'raw/cuts/{i}-1a.png')): continue
         for k, r in enumerate(R, 1):
             d = json.load(open(f"{other.O}/{r['id']}.json"))
-            for x in 'ab': im = Image.open(f'raw/cuts/{i}-{k}{x}.png').convert('RGBA'); im.thumbnail((560, 560)); im.save(f'{O}/p-{i}-{k}{x}.webp', quality=88)
+            for x in 'ab': im = Image.open(PIC(f'raw/cuts/{i}-{k}{x}.png')).convert('RGBA'); im.thumbnail((560, 560)); im.save(f'{O}/p-{i}-{k}{x}.webp', quality=88)
             top += f'<article><h3>{html.escape(d["name"])}</h3><p class="old">{r["what"].capitalize()}, {html.escape(r["place"])}</p><div class="two">' + ''.join(f'<img src="p-{i}-{k}{x}.webp" alt="{html.escape(d["name"])}, {w}" loading="lazy">' for x, w in (('a', 'before'), ('b', 'after'))) + f'</div><p>{html.escape(d["concept"])} Afterwards: {html.escape(d["after"])}</p></article>'
     if top: top = f'<h2>{len(SHOW)} new sheets from the full draw</h2><p class="old">The man buried under books, then sheets by chance. On the left before, on the right after.</p><div class="pil">{top}</div><h2>All of them, as text</h2>'
     s = open('raw/round3/index.html').read(); root = s[s.index(':root{'):s.index('\n*{box')]; n = sum(map(len, G.values()))

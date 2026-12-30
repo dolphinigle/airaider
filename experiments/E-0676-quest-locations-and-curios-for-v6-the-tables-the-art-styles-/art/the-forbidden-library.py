@@ -16,7 +16,7 @@ R = {
 C = {
 "Fat bookworm": ("A fat white worm as long as a person, with small round eyes, lying on chewed-up books. Gold coins shine through its swollen, glassy belly.", "The white worm lies on the chewed-up books, thin and relieved, with no gold in its belly.", .7),
 "Cabinet of little drawers": ("A tall wooden cabinet with a hundred little drawers. A small locked iron box sits tightly where one of them should be.", "The tall cabinet has a dark square hole between its little drawers where the iron box was.", 1.6),
-"Woman stuck in a book": ("An orc woman in leather armour, stuck up to her waist in the pages of a giant open book. She stretches out both hands for help.", "She sits laughing on the edge of the giant book, torn bits of paper in her hair.", 1.3),
+"Woman buried under books": ("An orc woman of about thirty-five, strong and beautiful, with a long black braid and leather armour, buried up to her chest under a big heap of fallen books in many colours. Only her head, shoulders and arms look out of the heap, and she stretches out both hands for help.", "The orc woman with the long black braid and leather armour sits free on top of the heap of books, laughing, an open book on her head like a hat.", 1.3),
 "Map thief": ("An elf man in fine black gloves, standing at a reading desk with a sly smile. With a tiny knife he cuts a map out of a big old book.", "He stands chained to the reading desk by both wrists, with a sour face and his empty pockets turned out.", None),
 "Paper tree": ("A small white tree growing out of a heap of old books. Its leaves are golden pages, covered with glowing letters.", "The small tree on its heap of old books has only bare white branches.", 1.4),
 "Rack of fine leather": ("A wooden rack with thick rolls of fine leather in red, green, blue and gold.", "The wooden rack is bare, with a few scraps of coloured leather at its foot.", 1.3),
@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Woman stuck in a book": ('An orc man, broad and handsome, with a thick brown mane of hair and leather armour, buried up to his chest under a big heap of fallen books in many colours. Only his head, shoulders and arms look out of the heap, and he stretches out both hands for help.', 'The orc man sits free on top of the heap of books, laughing, an open book on his head like a hat.', 1.3),
+ "Woman buried under books": ('An orc man, broad and handsome, with a thick brown mane of hair and leather armour, buried up to his chest under a big heap of fallen books in many colours. Only his head, shoulders and arms look out of the heap, and he stretches out both hands for help.', 'The orc man sits free on top of the heap of books, laughing, an open book on his head like a hat.', 1.3),
  "Map thief": ('An elf woman with dark hair in a neat bun, a trim coat and fine black gloves, standing at a reading desk with a sly smile. With a tiny knife she cuts a map out of a big old book.', 'An elf woman with dark hair in a neat bun, a trim coat and fine black gloves stands with a sour face beside a reading desk, both wrists in iron cuffs. One short chain runs from the cuffs to an iron ring on the desk. Her empty pockets are turned out.', None),
 }

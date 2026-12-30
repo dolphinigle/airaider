@@ -117,9 +117,17 @@ def draw(n, I):
     with TX(n) as x: list(x.map(go, todo))
     print('STOPPED: three in a row brought nothing' if bad[0] >= 3 else f'STOPPED: Codex at {U[1]}%' if U[1] >= 95 else 'done', flush=True)
 AGE = 'This is a figure in the big-headed miniature style of a mobile game, in which every adult has a big head and a short body. Judge only by face, build and clothes: would a player take this person for a grown adult, or could it be a teenager or a child? Think shortly. The last line is one word: ADULT, UNCLEAR, CHILDLIKE, or NOBODY when no person can be seen.'
+import stage as _st; CUT4 = _st.cut   # kept before look() puts cut() in its place
+ONE = lambda i: len(sheets().get(i, [0])) == 1 or i == 'q069-c3-books'
+def cut(i, old=None):   # stage.cut, and for a sheet of one row only 1a and 1b
+    import numpy as np; from PIL import Image; from pic import PIC
+    if not ONE(i): return CUT4(i)
+    im = Image.open(PIC(f'raw/pics/{i}.png')).convert('RGBA'); a = np.asarray(im.split()[3]) > 60; W = im.width; c = a.sum(0); x = min(range(int(W * .35), int(W * .65)), key=lambda k: c[k])
+    for k, (x0, x1) in zip('ab', ((0, x), (x, W))): q = im.crop((x0, 0, x1, im.height)); q.crop(q.split()[3].point(lambda v: 255 * (v > 60)).getbbox()).save(f'raw/cuts/{i}-1{k}.png')
+    print(i, 'one row, pixels on the cut line:', int(c[x]))
 def look(I):   # Haiku's look (watch.py's question, twice before it is a fault), a free description, every person's age (pictures 1a to 2b), a clear background -> raw/play/check/other.json, saved after each sheet
     import watch as W, artprompt as AP, set1; from PIL import Image; from pic import PIC
-    W.X.sheet_of = lambda p: p; os.makedirs('raw/play/check', exist_ok=True); f = 'raw/play/check/other.json'; S = json.load(open(f)) if os.path.exists(f) else {}; L = threading.Lock(); C = TX(int(os.environ.get('SLOTS', 8)))
+    W.X.sheet_of = lambda p: p; W.stage.cut = cut; os.makedirs('raw/play/check', exist_ok=True); f = 'raw/play/check/other.json'; S = json.load(open(f)) if os.path.exists(f) else {}; L = threading.Lock(); C = TX(int(os.environ.get('SLOTS', 8)))
     mt = lambda i: os.path.getmtime(PIC(f'raw/pics/{i}.png')); T = [(i, R) for i, R in sheets().items() if (not I or i[:4] in I or i in I) and os.path.exists(PIC(f'raw/pics/{i}.png')) and S.get(i, {}).get('when') != mt(i)]; last = lambda a: a.strip().splitlines()[-1].strip(' *.')
     def old(i, k):   # a second look only when the first is not sure
         im = Image.open(f'raw/cuts/{i}-{k}.png').convert('RGBA'); b = Image.new('RGBA', im.size, (214, 220, 218, 255)); b.alpha_composite(im); g = f'raw/play/check/{i}-{k}.jpg'; b.convert('RGB').save(g, quality=92); a = last(W.ask(AGE, g))
@@ -127,13 +135,47 @@ def look(I):   # Haiku's look (watch.py's question, twice before it is a fault),
     def go(x):
         i, R = x
         try:
-            D = [json.load(open(f"{O}/{r['id']}.json")) for r in R]; W.stage.cut(i); K = [f'{k}{s}' for k in range(1, len(R) + 1) for s in 'ab']; J = f'raw/play/check/{i}.jpg'; W.K.grey(Image.open(PIC(f'raw/pics/{i}.png')).convert('RGBA')).save(J, quality=90)
+            D = [json.load(open(f"{O}/{r['id']}.json")) for r in R]; cut(i); K = [f'{k}{s}' for k in range(1, len(R) + 1) for s in 'ab']; J = f'raw/play/check/{i}.jpg'; W.K.grey(Image.open(PIC(f'raw/pics/{i}.png')).convert('RGBA')).save(J, quality=90)
             A = {k: C.submit(old, i, k) for k in K}; V = C.submit(W.look, i, dict(rooms=[], curios=[dict(name=d['name'], picture=i, words=dict(before=AP.kin(d['before_art']), after=AP.kin(d['after_art']))) for d in D]))
             Z = C.submit(W.ask, 'Describe what is drawn here in two short sentences, the left and the right picture of each row; say for each person whether it is a man or a woman. Then one sentence: what would strike a player as wrong, ugly or distorted? Say "nothing" if nothing does.', J)
             v = dict(age={k: a.result() for k, a in A.items()}, look=V.result(), free=Z.result().strip(), clear=set1.clear(i), when=mt(i))
         except Exception as e: print('ERR', i, repr(e)[:200], flush=True); return
         with L: S[i] = v; json.dump(S, open(f + '.part', 'w'), indent=1, ensure_ascii=False); os.replace(f + '.part', f); print(i, 'clear' if v['clear'] else 'BACKGROUND PAINTED', '|', {k: a for k, a in v['age'].items() if a not in ('ADULT', 'NOBODY')} or 'all adult', '|', v['look'][:300], flush=True)
     with TX(4) as x: list(x.map(go, T))
+def finish(I):   # what passed look() and has no cut newer than its sheet: cut -> raw/cuts/<sheet>-<k>a|b.webp (quality 95, exact), touch points and ground (points.py) -> points.json [place][first's name].other
+    import points as PT, ground_fix as GF; from PIL import Image; from pic import PIC; S = json.load(open('raw/play/check/other.json')); T = []
+    for i, R in sheets().items():
+        p = PIC(f'raw/pics/{i}.png'); v = S.get(i)
+        if (I and i[:4] not in I and i not in I) or not os.path.exists(p) or not v or v['when'] != os.path.getmtime(p) or fault(v): continue
+        for k, r in enumerate(R, 1):
+            c = f'{i}-{k}'; w = [f'raw/cuts/{c}{z}' for z in 'ab']
+            if all(os.path.exists(x + '.points.json') and os.path.getmtime(x + '.points.json') > os.path.getmtime(p) for x in w): continue
+            d = json.load(open(f"{O}/{r['id']}.json")); PT.SETROW[c] = dict(skills=[(s[0], t, '') for s, t in zip(r['c']['skills'], d['skills'])], concept=d['concept'], after=d['after']); T.append((i, c))
+    for i in dict.fromkeys(i for i, _ in T): cut(i)
+    done(T, PT, GF)
+    J = json.load(open('points.json')); n = 0
+    for i, R in sheets().items():
+        for k, r in enumerate(R, 1):
+            c = f'{i}-{k}'; f = [f'raw/cuts/{c}{z}.points.json' for z in 'ab']
+            if all(map(os.path.exists, f)): J[r['file']][r['c']['name']]['other'] = entry(c); n += 1
+    points_write(J); print(len(T), 'finished now;', n, 'of 721 in points.json')
+def fault(v): return not v['clear'] or v['look'] != 'OK' and not v.get('fine') or any(a not in ('ADULT', 'NOBODY') and not a.endswith(' ADULT') for a in v['age'].values()) and not v.get('fine')   # fine: a remark that a second look by hand found empty
+def entry(c): a, b = (json.load(open(f'raw/cuts/{c}{z}.points.json')) for z in 'ab'); return dict(sheet=c, before={t: a.get(t, []) for t in ('ground', 'sources', 'hits')}, after={t: b.get(t, []) for t in ('ground', 'sources')})
+def points_write(J): s = '{\n' + ',\n'.join(f'{json.dumps(l)}: {{\n' + ',\n'.join(f'{json.dumps(m, ensure_ascii=False)}: {json.dumps(v, separators=(",", ":"))}' for m, v in C.items()) + '\n}' for l, C in J.items()) + '\n}\n'; json.loads(s); open('points.json', 'w').write(s)
+def done(T, PT, GF):
+    from PIL import Image
+    def go(x):
+        c = x[1]
+        for z in 'ab':
+            f = f'raw/cuts/{c}{z}'; im = Image.open(f + '.png'); im.save(f + '.webp', quality=95, method=6, exact=True); assert Image.open(f + '.webp').convert('RGBA').split()[3].tobytes() == im.convert('RGBA').split()[3].tobytes()
+        try: o = PT.both(c)
+        except Exception as e: print(c, 'ERROR', repr(e)[:160], flush=True); return
+        for z in 'ab':
+            f = f'raw/cuts/{c}{z}'; j = json.load(open(f + '.points.json'))
+            if not j.get('ground'): j['ground'] = GF.foot(f + '.png'); json.dump(j, open(f + '.points.json', 'w'), indent=1)
+            os.remove(f + '.png')
+        print(c, o.split(' BAD ')[-1], flush=True)
+    with TX(int(os.environ.get('SLOTS', 5))) as x: list(x.map(go, T))
 def q(t): return json.dumps(t, ensure_ascii=False)
 def put():
     F = collections.defaultdict(list); [F[r['file']].append(r) for r in rows() if have(r)]; n = 0
@@ -162,5 +204,6 @@ if __name__ == '__main__':
     elif a[0] == 'mend': mend()
     elif a[0] == 'put': put()
     elif a[0] == 'prompts': prompts(PILOT if a[1:] == ['pilot'] else a[1:])
+    elif a[0] == 'finish': finish(a[1:])
     elif a[0] == 'look': look(PILOT if a[1:] == ['pilot'] else a[1:])
     elif a[0] == 'draw': draw(int(a[1]), PILOT if a[2:] == ['pilot'] else a[2:])
