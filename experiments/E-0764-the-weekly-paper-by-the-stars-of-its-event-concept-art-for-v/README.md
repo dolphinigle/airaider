@@ -34,4 +34,6 @@ Haiku on all ten (`look.py`, `raw/look/`): all story words right, the event's ow
 
 (Haiku's estimates.) B's 2, 3 and 4 differ by the headline (plain, large dark red, cream on a black band), hardly by size. In the pictures only: B marks the 15th tile on the papers of 1, 2 and 4 stars; the adverts' lines are small.
 
+**Round 2 (point 4004):** every star one step quieter: 1 star half the middle, three of the game's own adverts in the other half; 2 to 5 stars in the layouts that 1 to 4 had in set A; 5 stars also a second way, over the News column at the left (`c-5w`). Six edits, `prompts/c-*.txt`, `draw.sh`, side by side in 2.5 minutes. Haiku: all words, stars and the 14th tile right in all six; the story takes about 7, 26, 26, 32, 38% and 47% (`c-5w`). The 2 and 3 star papers are nearly the same size: only the headline differs. **Waits for the designer.**
+
 ## Verdict
