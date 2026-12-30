@@ -1,5 +1,5 @@
 {
- "what": "Which way a swing goes (docs/design/particles.md, point 3954): swings that were drawn and looked at. x to the right, y down, pixels of each picture; shift is added to the attack's points. turn_degrees: from the wind-up's angle to the attack's; plus is clockwise on the screen, minus the other way",
+ "what": "Which way a swing goes (docs/design/particles.md, point 3954): eight swings that go the long way round, drawn and looked at, and four that go the short way, worked out from the marks alone (drawn: false). x to the right, y down, pixels of each picture; shift is added to the attack's points. turn_degrees: from the wind-up's angle to the attack's; plus is clockwise on the screen, minus the other way",
  "cases": [
   {
    "who": "dragonkin-man--smithing-6",
@@ -33,7 +33,8 @@
     55.1
    ],
    "turn_degrees": 238,
-   "short_way_would_be": -122
+   "short_way_would_be": -122,
+   "drawn": true
   },
   {
    "who": "catkin-man--thrall-doctor-4",
@@ -67,7 +68,8 @@
     31.4
    ],
    "turn_degrees": 236,
-   "short_way_would_be": -124
+   "short_way_would_be": -124,
+   "drawn": true
   },
   {
    "who": "southerner-woman--nature-5",
@@ -101,7 +103,8 @@
     -18.9
    ],
    "turn_degrees": 194,
-   "short_way_would_be": -166
+   "short_way_would_be": -166,
+   "drawn": true
   },
   {
    "who": "northerner-woman--thrall-spirit-5",
@@ -135,7 +138,8 @@
     14.8
    ],
    "turn_degrees": 231,
-   "short_way_would_be": -129
+   "short_way_would_be": -129,
+   "drawn": true
   },
   {
    "who": "catkin-woman--thrall-survival-5",
@@ -169,7 +173,8 @@
     28.4
    ],
    "turn_degrees": 227,
-   "short_way_would_be": -133
+   "short_way_would_be": -133,
+   "drawn": true
   },
   {
    "who": "elf-woman--mining-4",
@@ -203,7 +208,8 @@
     -2.6
    ],
    "turn_degrees": 182,
-   "short_way_would_be": -178
+   "short_way_would_be": -178,
+   "drawn": true
   },
   {
    "who": "wolfkin-woman--mining-2",
@@ -237,7 +243,8 @@
     26.2
    ],
    "turn_degrees": 241,
-   "short_way_would_be": -119
+   "short_way_would_be": -119,
+   "drawn": true
   },
   {
    "who": "wolfkin-woman--mining-2",
@@ -271,7 +278,148 @@
     26.2
    ],
    "turn_degrees": 242,
-   "short_way_would_be": -118
+   "short_way_would_be": -118,
+   "drawn": true
+  },
+  {
+   "who": "orc-man--spirit-unorthodox-1",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     43.9,
+     90.5
+    ],
+    "tip": [
+     57.4,
+     21.6
+    ]
+   },
+   "attack": {
+    "grip": [
+     264.9,
+     198.6
+    ],
+    "tip": [
+     381.8,
+     232.4
+    ],
+    "mark": [
+     378.4,
+     198.6
+    ]
+   },
+   "shift": [
+    41.7,
+    42.0
+   ],
+   "turn_degrees": 95,
+   "short_way_would_be": 95,
+   "drawn": false
+  },
+  {
+   "who": "catkin-man--thrall-polearm-2",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     94.3,
+     102.9
+    ],
+    "tip": [
+     169.3,
+     6.4
+    ]
+   },
+   "attack": {
+    "grip": [
+     325.0,
+     160.7
+    ],
+    "tip": [
+     328.6,
+     246.4
+    ],
+    "mark": [
+     464.3,
+     96.4
+    ]
+   },
+   "shift": [
+    -5.3,
+    86.1
+   ],
+   "turn_degrees": 140,
+   "short_way_would_be": 140,
+   "drawn": false
+  },
+  {
+   "who": "catkin-man--spirit-nature-3",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     29.6,
+     122.5
+    ],
+    "tip": [
+     12.0,
+     11.3
+    ]
+   },
+   "attack": {
+    "grip": [
+     288.7,
+     205.6
+    ],
+    "tip": [
+     381.7,
+     256.3
+    ],
+    "mark": [
+     323.9,
+     170.4
+    ]
+   },
+   "shift": [
+    8.6,
+    30.2
+   ],
+   "turn_degrees": 128,
+   "short_way_would_be": 128,
+   "drawn": false
+  },
+  {
+   "who": "orc-woman--single-weapon-4",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     16.5,
+     75.3
+    ],
+    "tip": [
+     27.8,
+     5.7
+    ]
+   },
+   "attack": {
+    "grip": [
+     243.7,
+     197.5
+    ],
+    "tip": [
+     338.6,
+     254.4
+    ],
+    "mark": [
+     265.8,
+     118.4
+    ]
+   },
+   "shift": [
+    -1.2,
+    69.8
+   ],
+   "turn_degrees": 112,
+   "short_way_would_be": 112,
+   "drawn": false
   }
  ]
 }
