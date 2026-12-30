@@ -127,6 +127,8 @@ Each thing is asked once, for all its sounds together.
 
 ## An attack is layers
 
+**A whole system is proposed and waits for the designer (point 3918, E-0758 [system.md](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/system.md)):** closed lists that combine, among them materials for weapons and bodies. If accepted, it takes the place of this section, "What Haiku reads" and "The pass". Open: one sound an element, or one for each kind of blow.
+
 Never one sound for every combination: the layers play together (the designer: "yes we should have layers", point 3912). Eighteen weapons, six elements and nine bodies make every attack out of a few dozen sounds, and a new weapon works with every element at once.
 
 | Layer | When | Who picks it | A frost sword on a skeleton |
