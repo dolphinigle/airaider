@@ -49,7 +49,7 @@ def near(name, C, top=110):
     """the older cards that share the most rare words with these: only they go to the reader who looks for real copies"""
     import collections, math, re
     old = [e for f in ('five-final', 'six-cards', 'favour', 'small') for e in rd(f'p100/{f}')]
-    for f in sorted(glob.glob(f'{D}[fo][0-9][0-9]*.jsonl')):
+    for f in sorted(glob.glob(f'{D}[foh][0-9][0-9]*.jsonl')):
         t = f[len(D):]
         if not t.startswith(name) and (t.endswith('-cards.jsonl') or t[0] == 'o' and '-' not in t): old += map(json.loads, open(f))
     bag = lambda e: {w for w in re.findall(r'[a-z]{4,}', (e['title'] + ' ' + e['text']).lower())}; O = [bag(e) for e in old]; N = [bag(c) for c in C]; df = collections.Counter(w for b in O + N for w in b); n = len(O) + len(N); idf = {w: math.log(n / df[w]) for w in df}; size = lambda b: math.sqrt(sum(idf[w] ** 2 for w in b)) or 1; post = collections.defaultdict(list)

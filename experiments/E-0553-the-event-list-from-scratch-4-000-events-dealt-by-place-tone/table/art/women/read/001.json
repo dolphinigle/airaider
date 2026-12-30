@@ -1,0 +1,199 @@
+{
+ "ids": [
+  "e0562-2",
+  "e0567-2",
+  "e0568-2",
+  "e0573-2",
+  "e0578-2",
+  "e0586-2",
+  "e0588-2",
+  "e0589-2",
+  "e0602-2",
+  "e0605-2",
+  "e0606-2",
+  "e0609-2",
+  "e0610-2",
+  "e0611-2",
+  "e0621-2",
+  "e0628-2",
+  "e0630-2",
+  "e0635-2",
+  "e0640-2",
+  "e0643-2",
+  "e0644-2",
+  "e0646-2",
+  "e0652-2",
+  "e0656-2",
+  "e0684-2",
+  "e0692-2",
+  "e0698-2",
+  "e0708-2",
+  "e0710-2",
+  "e0715-2",
+  "e0728-2",
+  "e0731-2",
+  "e0741-2",
+  "e0744-2",
+  "e0756-2",
+  "e0764-2",
+  "e0770-2",
+  "e0771-2",
+  "e0777-2",
+  "e0780-2",
+  "e0788-2",
+  "e0799-2",
+  "e0812-2",
+  "e0813-2",
+  "e0816-2",
+  "e0822-2",
+  "e0827-2",
+  "e0829-2",
+  "e0830-2",
+  "e0834-2",
+  "e0848-2",
+  "e0851-2",
+  "e0854-2",
+  "e0871-2",
+  "e0873-2",
+  "e0875-2",
+  "e0877-2",
+  "e0892-2",
+  "e0895-2",
+  "e0896-2",
+  "e0902-2",
+  "e0903-2",
+  "e0925-2",
+  "e0926-2",
+  "e0945-2",
+  "e0949-2",
+  "e0958-2",
+  "e0963-2",
+  "e0964-2",
+  "e0968-2",
+  "e0972-2",
+  "e0985-2",
+  "e0987-2",
+  "e1002-2",
+  "e1012-2",
+  "e1021-2",
+  "e1025-2",
+  "e1037-2",
+  "e1045-2",
+  "e1046-2",
+  "e1068-2",
+  "e1074-2",
+  "e1075-2",
+  "e1076-2",
+  "e1089-2",
+  "e1106-2",
+  "e1114-2",
+  "e1118-2",
+  "e1122-2",
+  "e1124-2",
+  "e1126-2",
+  "e1131-2",
+  "e1135-2",
+  "e1137-2",
+  "e1150-2",
+  "e1152-2",
+  "e1165-2",
+  "e1169-2",
+  "e1170-2",
+  "e1184-2"
+ ],
+ "faults": [
+  {
+   "id": "e0562-2",
+   "fault": "The ferryman, whom the story turns on, is missing from people, so the merc pays nobody.",
+   "set": {
+    "people": [
+     [
+      "the greedy ferrywoman holding out her hand",
+      "easterner",
+      "woman",
+      "thick",
+      ""
+     ],
+     [
+      "a merc paying",
+      "orc",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a merc looking back",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ]
+    ],
+    "view": "from the side of the boat, towards the shore"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0573-2",
+   "fault": "The story has the watch standing on the fort's wall, but the place is a watch platform in the mountains with no fort or wall.",
+   "set": {
+    "place": "the wall walk of a mountain fort, peaks all around"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e0630-2",
+   "fault": "The sick baroness, whom the story turns on, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the feverish baroness in her bed",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "Sarabi, the former scholar, with the book",
+      "catfolk",
+      "woman",
+      "slender",
+      "white tiger, long silver hair"
+     ],
+     [
+      "Yulan, the former healer, with the cup",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e0871-2",
+   "fault": "The story happens in the Mage's Study, but the place is a tower washroom.",
+   "set": {
+    "place": "a mage's study with bookshelves and a stone sink"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e1131-2",
+   "fault": "Lady Hanae is in the cellar, but in the story she only sends the thrall there, and the tap is left open behind her back.",
+   "set": {
+    "people": [
+     [
+      "Greta, the resentful thrall",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

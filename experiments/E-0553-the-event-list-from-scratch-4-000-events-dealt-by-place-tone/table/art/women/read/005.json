@@ -1,0 +1,192 @@
+{
+ "ids": [
+  "e3144-2",
+  "e3161-2",
+  "e3165-2",
+  "e3166-2",
+  "e3173-2",
+  "e3175-2",
+  "e3185-2",
+  "e3188-2",
+  "e3196-2",
+  "e3198-2",
+  "e3210-2",
+  "e3211-2",
+  "e3220-2",
+  "e3227-2",
+  "e3228-2",
+  "e3231-2",
+  "e3232-2",
+  "e3236-2",
+  "e3238-2",
+  "e3240-2",
+  "e3246-2",
+  "e3260-2",
+  "e3261-2",
+  "e3268-2",
+  "e3280-2",
+  "e3300-2",
+  "e3305-2",
+  "e3306-2",
+  "e3307-2",
+  "e3321-2",
+  "e3332-2",
+  "e3334-2",
+  "e3336-2",
+  "e3339-2",
+  "e3340-2",
+  "e3345-2",
+  "e3349-2",
+  "e3351-2",
+  "e3359-2",
+  "e3382-2",
+  "e3393-2",
+  "e3394-2",
+  "e3395-2",
+  "e3401-2",
+  "e3414-2",
+  "e3424-2",
+  "e3425-2",
+  "e3429-2",
+  "e3434-2",
+  "e3435-2",
+  "e3436-2",
+  "e3441-2",
+  "e3443-2",
+  "e3445-2",
+  "e3447-2",
+  "e3451-2",
+  "e3454-2",
+  "e3463-2",
+  "e3466-2",
+  "e3469-2",
+  "e3470-2",
+  "e3476-2",
+  "e3487-2",
+  "e3490-2",
+  "e3493-2",
+  "e3497-2",
+  "e3506-2",
+  "e3507-2",
+  "e3511-2",
+  "e3543-2",
+  "e3551-2",
+  "e3552-2",
+  "e3559-2",
+  "e3568-2",
+  "e3571-2",
+  "e3573-2",
+  "e3578-2",
+  "e3581-2",
+  "e3587-2",
+  "e3590-2",
+  "e3592-2",
+  "e3596-2",
+  "e3603-2",
+  "e3608-2",
+  "e3612-2",
+  "e3613-2",
+  "e3619-2",
+  "e3630-2",
+  "e3640-2",
+  "e3643-2",
+  "e3646-2",
+  "e3654-2",
+  "e3664-2",
+  "e3666-2",
+  "e3672-2",
+  "e3679-2",
+  "e3682-2",
+  "e3686-2",
+  "e3699-2",
+  "e3700-2"
+ ],
+ "faults": [
+  {
+   "id": "e3161-2",
+   "fault": "The envoy who gets the letter is missing from people, and the merc's label says \"him\" though everybody is a woman; the place also uses the old name \"embassy\" for the Envoy's Office.",
+   "set": {
+    "place": "a marble staircase in the new envoy's office",
+    "people": [
+     [
+      "the merc slipping her the letter",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the Western Kingdom's envoy",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3175-2",
+   "fault": "Sarnai sent Joan to the nomads, but the plan puts Sarnai in the nomad camp too.",
+   "set": {
+    "place": "grassland just outside our fort gate, round nomad tents and goats close by",
+    "view": "low, through the grass, Sarnai sending Joan towards the goats"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3300-2",
+   "fault": "The view shows guards behind, and in the story the guards find the tunnel, but behind says nobody.",
+   "set": {
+    "behind": "a few",
+    "others": [
+     "northerner",
+     "orc"
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3434-2",
+   "fault": "The demon in the armour is nowhere in the plan, so the merc with the hammer seems to be attacking her fellow merc.",
+   "set": {
+    "view": "tilted, in the fight, the empty walking suit of armour striking at both mercs"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e3476-2",
+   "fault": "The guests knock at our Hostel, but the plan shows an inn and an innkeeper; in the story the inn is the other house, the one with bedbugs.",
+   "set": {
+    "place": "the front door of our hostel on a country road",
+    "view": "from behind the hostel keeper",
+    "people": [
+     [
+      "the hostel keeper",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "grey wolf, wavy blonde hair"
+     ],
+     [
+      "the first itchy guest",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3590-2",
+   "fault": "The view looks in from the window, but the hour wants stars seen in that window; both cannot be in one picture.",
+   "set": {
+    "view": "from beside the oven, the window behind them"
+   },
+   "serious": 2
+  }
+ ]
+}

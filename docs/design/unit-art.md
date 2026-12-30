@@ -390,6 +390,8 @@ A thrall row is a new person, never the merc on the same slot: the point is to w
 
 ### Clothes (pts 1745, 1746; D-0861)
 
+**Since 30 December 2026 (point 3866): thralls can wear the clothes of their former lives, and poor or worn clothes are no longer a rule** ("thralls can now wear clothes from their formerl lives"). It holds for everything drawn from now on, event pictures included; the half and half below is how the looks already drawn were dealt.
+
 The designer, verbatim: "i think having it be ALL rags is kinda boring. it can be their job uniform too just like rugged/used/worn", then "just make rags:worn out 50:50. for the worn out pick it from the merc clothing table". Each look is one of the two, half and half (`clothesKind`):
 - **Rags:** RimWorld or Kenshi prisoner rags (a sleeveless tunic, a torn shirt, a bare chest, sackcloth, a loincloth, shorts, long trousers...), not locked to race, touched by the old life and the job: a smith's scorched apron strip, a sailor's rolled trouser legs, a scribe's ink-stained sleeves, a cook's apron (the designer: "foor cooks can be rags with aprons"). "Sexy is good too for some" (D-0861). Only rags have a dealt cut (`ragsCut`, shares from the race's clothing mix, E-0359):
   - `bare`: the most skin: a man a loincloth or short trousers, his chest bare; a woman a short wrap top and a short skirt or shorts, midriff and legs bare (bare chests are men's, pt 1081);

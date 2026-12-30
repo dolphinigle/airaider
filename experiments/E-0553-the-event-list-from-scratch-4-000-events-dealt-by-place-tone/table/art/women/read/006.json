@@ -1,0 +1,174 @@
+{
+ "ids": [
+  "e3703-2",
+  "e3730-2",
+  "e3736-2",
+  "e3737-2",
+  "e3748-2",
+  "e3750-2",
+  "e3755-2",
+  "e3761-2",
+  "e3778-2",
+  "e3780-2",
+  "e3782-2",
+  "e3791-2",
+  "e3806-2",
+  "e3819-2",
+  "e3828-2",
+  "e3832-2",
+  "e3843-2",
+  "e3850-2",
+  "e3864-2",
+  "e3870-2",
+  "e3872-2",
+  "e3878-2",
+  "e3879-2",
+  "e3895-2",
+  "e3908-2",
+  "e3915-2",
+  "e3925-2",
+  "e3926-2",
+  "e3927-2",
+  "e3940-2",
+  "e3941-2",
+  "e3945-2",
+  "e3954-2",
+  "e3957-2",
+  "e3968-2",
+  "e3980-2",
+  "e3988-2",
+  "e3990-2",
+  "e4002-2",
+  "e4009-2",
+  "e4019-2",
+  "e4025-2",
+  "e4029-2",
+  "e4034-2",
+  "e4044-2",
+  "e4047-2",
+  "e4055-2",
+  "e4063-2",
+  "e4067-2",
+  "e4074-2",
+  "e4081-2",
+  "e4094-2",
+  "e4126-2",
+  "e4128-2",
+  "e4131-2",
+  "e4132-2",
+  "e4150-2",
+  "e4157-2",
+  "e4164-2",
+  "e4165-2",
+  "e4167-2",
+  "e4179-2",
+  "e4190-2",
+  "e4191-2",
+  "e4193-2",
+  "e4197-2",
+  "e4199-2",
+  "e4203-2",
+  "e4209-2",
+  "e4210-2",
+  "e4214-2",
+  "e4220-2",
+  "e4221-2",
+  "e4228-2",
+  "e4235-2",
+  "e4246-2",
+  "e4257-2",
+  "e4262-2",
+  "e4267-2",
+  "e4270-2",
+  "e4271-2",
+  "e4280-2",
+  "e4293-2",
+  "e4306-2",
+  "e4313-2",
+  "e4314-2",
+  "e4321-2",
+  "e4323-2",
+  "e4327-2",
+  "e4339-2",
+  "e4344-2",
+  "e4346-2",
+  "e4351-2",
+  "e4353-2",
+  "e4355-2",
+  "e4358-2",
+  "e4366-2",
+  "e4368-2",
+  "e4377-2",
+  "e4380-2"
+ ],
+ "faults": [
+  {
+   "id": "e3736-2",
+   "fault": "The story is set at the Guard Post, but the place still names the Watchtower.",
+   "set": {
+    "place": "the front of a fort's guard post, by a warning bell"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3832-2",
+   "fault": "The title says \"He Pulled Them All Out\", but the ferry owner is a woman in the plan and by the cast. The plan is right, so the title needs \"She\" and no plan field changes.",
+   "set": {},
+   "serious": 3
+  },
+  {
+   "id": "e4034-2",
+   "fault": "She is walking home from the toy town, but a view from behind with the town in the background shows her walking towards it. The walking toy that follows her is not named in the plan either.",
+   "set": {
+    "view": "wide, from the front, the big walking toy following close behind her"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4094-2",
+   "fault": "The story happens in the Scribe's Room, but the place is a book storeroom.",
+   "set": {
+    "place": "a scribe's room with writing desks, book racks and a small stove"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4220-2",
+   "fault": "She shook the bars all night until the door fell off, but the hour is midday.",
+   "set": {
+    "hour": "end of the night, first grey light from high windows"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4235-2",
+   "fault": "The guest who watches the doors, the wanted killer the story turns on, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Zahra, the former entertainer",
+      "southerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "Vesna, the former assassin",
+      "dragonkin",
+      "woman",
+      "slender",
+      "short white hair, black dragon horns and a heavy black dragon tail with smooth, silent, lightless scales"
+     ],
+     [
+      "the wanted killer, a guest watching the doors",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

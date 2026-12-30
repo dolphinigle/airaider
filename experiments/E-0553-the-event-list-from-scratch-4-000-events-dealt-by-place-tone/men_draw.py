@@ -1,7 +1,7 @@
 """Draws the men-only pictures (D-1103 point 3646) on the Codex subscription, through the art gate: nohup nice python3 men_draw.py LANES [MAX] >> raw/men/draw.log
 Order: raw/men/first.txt (a random sample to look at), then the rest by chance. Each picture: PNG to /home/irvan/airaider-events-png (for Google Drive), WebP (quality 95) to the final set, marked "men" in drawn.json.
 SET=mixed python3 men_draw.py LANES: the other mixed pictures (mixed.py), the same way from raw/mixed/, marked "mixed", PNGs to /home/irvan/airaider-events-png-mixed.
-Finished ones are skipped: the same line goes on after a stop, and picks up prompts added meanwhile. Starts nothing new at 90% of the Codex week, under 5 GB on /mnt/work or 20 GB on /home, or while raw/men/STOP exists. A usage limit waits 15 minutes; a refusal goes to raw/men/failed.json."""
+Finished ones are skipped: the same line goes on after a stop, and picks up prompts added meanwhile. Starts nothing new at 95% of the Codex week (D-1103 point 3862; UPTO), under 5 GB on /mnt/work or 20 GB on /home, or while raw/men/STOP exists. A usage limit waits 15 minutes; a refusal goes to raw/men/failed.json."""
 import json, os, random, re, shutil, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
@@ -20,7 +20,7 @@ def one(i):
     for turn in range(200):
         while time.time() < wait[0] and not os.path.exists(STOP): time.sleep(20)
         if os.path.exists(STOP): return
-        g = subprocess.run(['node', '../../tools/art-gate.mjs', '.', i], capture_output=True, text=True)
+        g = subprocess.run(['node', '../../tools/art-gate.mjs', os.environ.get('GATE', '.'), i], capture_output=True, text=True)
         if g.returncode: say(g.stderr.strip()[:200]); return
         if not turn: out[0] += 1
         t0 = time.time(); subprocess.run(['./draw.sh', i], env={**os.environ, 'P': P, 'O': PNG}, capture_output=True, text=True); w = [f'{PNG}/{i}-worker.{x}' for x in ('txt', 'log')]
@@ -39,7 +39,7 @@ def guard():
     while True:
         try:
             u = int(re.search(r'"usedPercent": (\d+)', subprocess.run(['python3', 'codexleft.py'], capture_output=True, text=True, timeout=60).stdout)[1]); a, h = (shutil.disk_usage(x).free >> 30 for x in ('/mnt/work', '/home')); say('used', u, '%, free', a, 'and', h, 'GB, drawn', n[0])
-            if u >= 90 or a < 5 or h < 20: open(STOP, 'w').write(f'{u}% {a} {h}')
+            if u >= int(os.environ.get("UPTO", 95)) or a < 5 or h < 20: open(STOP, 'w').write(f'{u}% {a} {h}')
         except Exception as x: say('guard', repr(x)[:80])
         time.sleep(300)
 if __name__ == '__main__':

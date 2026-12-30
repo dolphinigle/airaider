@@ -1,14 +1,14 @@
 # The sets, one personality and gender each. A row: kind | words [direction] / words [direction]. No direction where the words say it all.
 ## tsundere | woman
 Telling | So. [brisk, to the point] / Well... [a little reluctant] / Listen. [bossy]
-Asking | Hm? [curious, trying not to show it] / What is it? [impatient]
+Asking | Hm? [curious, hiding it] / I'm only slightly interested.
 Thinking | Hmm... [thinking it over] / Let me see. [serious, focused]
 Agreeing | Fine. [giving in] / Obviously. [proud]
-Leave it to me | Leave it to me. [confident, brisk] / Move. I'll do it. [bossy, sure of herself]
-Refusing | No way! [sharp]
-Calling out | Hey. [casual] / Hey, you! [sharp, wanting attention]
+Leave it to me | Leave it to me. [confident, brisk] / Move. I'll do it.
+Refusing | No way!
+Calling out | Hey. [casual] / Hey, you! [wanting attention]
 Pleased | Heh. [a small, pleased laugh] / Not bad. [trying to hide a smile]
-Laughing | Haha! [a laugh that slips out]
+Laughing | Haha! [a laugh slips out]
 Thankful | I-it's nothing! [flustered, voice cracking] / Th-thanks. [embarrassed, very small] / For me? Hmph. [touched, hiding it]
 Flustered | W-what?! [flustered] / I-I mean... [flustered, looking for words]
 Annoyed | Hmph. [an offended huff] / Ugh. [fed up]
@@ -18,25 +18,25 @@ Worried | Um... [unsure, quiet] / But... [worried]
 Sighing | Haah... [a long, weary sigh]
 Sad | Oh... [quiet, sad]
 Scared | N-no... [frightened, voice shaking]
-Hello | What? I'm busy. [annoyed, secretly glad] / Oh. You again. [cool, then softer] / H-hi. [caught off guard, flustered]
-Given a job | Fine! I'll do it. [offended, with a huff before the first word] / It's not for you! [too loud, too fast, defensive] / Must I? [haughty, not really against it]
-Sent on a quest | Me? Well, obviously. [haughty, pleased] / W-whatever! [flustered] / Don't slow me down. [cocky, brisk]
+Hello | What? I'm busy. [annoyed, secretly glad] / Oh. You again. [pretending not to care] / H-hi. [caught off guard]
+Given a job | Fine! I'll do it. [huffy] / It's not for you! [too fast, defensive] / Must I? [haughty]
+Sent on a quest | Me? Well, obviously. / W-whatever! / Don't slow me down.
 Attack | Hah! [attacking an enemy] / Yah! [attacking an enemy] / Hyah! [attacking an enemy]
-Attacking | Take this! [attacking an enemy] / Here I come! [attacking an enemy]
+Attacking | Take this! [attacking an enemy] / Hmph! You deserved that! [attacking an enemy]
 Hurt | Ngh! [hit by an enemy] / Agh! [hit by an enemy] / Gah! [hit by an enemy]
 Knocked out | This isn't... over... [struck down by an enemy]
 ## grump | man
 Telling | Look. / Well... / Listen up.
-Asking | What? [impatient] / Eh?
+Asking | Make it quick. / Eh?
 Thinking | Hmm... [thinking] / Let me see.
 Agreeing | Fine. [grudging] / Yeah, yeah.
-Leave it to me | Give it here. / Move over.
+Leave it to me | Give it here. / Bah. I'll do it.
 Refusing | Not a chance.
 Calling out | Oy. / You there.
 Pleased | Not bad. [grudging] / That'll do.
 Laughing | Heh heh. [chuckling]
 Thankful | You shouldn't have. [touched, hiding it] / Hmph. Thanks. / What's this for? [suspicious]
-Flustered | Wh-what? [embarrassed] / N-none of that. [embarrassed]
+Flustered | Bah! I mean... bah! [embarrassed] / N-none of that. [embarrassed]
 Annoyed | Bah! / Here we go again.
 Angry | Enough! [furious]
 Surprised | What?! [shocked] / Well, I'll be.
@@ -44,61 +44,61 @@ Worried | Hm... [worried] / Careful.
 Sighing | Haah... [a weary sigh]
 Sad | Ah, well... [sad, quiet]
 Scared | S-stay back! [frightened]
-Hello | What now? / Shut the door. / Oh. It's you.
+Hello | What now? / Bah. Hello. / Oh. It's you.
 Given a job | Again? Fine. / My poor back. / Somebody has to.
-Sent on a quest | Too early for this. / I'll get my boots. / Let's get it over with.
+Sent on a quest | Don't talk to me yet. / I'll get my boots. / Let's get it over with.
 Attack | Hah! [attacking an enemy] / Hrah! [attacking an enemy] / Hyah! [attacking an enemy]
 Attacking | Out of my way! [attacking an enemy] / Take that! [attacking an enemy]
 Hurt | Ngh! [hit by an enemy] / Argh! [hit by an enemy] / Gah! [hit by an enemy]
 Knocked out | Told you... so... [struck down by an enemy]
 ## thrall: Still in charge | man
 Telling | Now then. / Do pay attention. / As I was saying...
-Asking | Yes? / Is that so?
+Asking | Yes? / Kindly report.
 Thinking | Hmm... [thinking] / Let me consider.
 Agreeing | Very well. / You may.
-Leave it to me | Allow me. / Watch and learn.
+Leave it to me | I'd better show you. / Watch and learn.
 Refusing | Out of the question.
 Calling out | You there! / Ah, there you are.
 Pleased | Splendid. / You're learning.
 Laughing | Ho ho ho! [laughing]
-Thankful | How thoughtful. / At last. / For me? Naturally.
+Thankful | How thoughtful. / You may be thanked. / For me? Naturally.
 Flustered | W-well! I never! [flustered] / I b-beg your pardon? [flustered]
 Annoyed | How tiresome. / Must I do everything?
 Angry | Silence! [furious]
 Surprised | Good heavens! / Oh! [surprised]
 Worried | Oh dear. [worried] / This won't do.
-Sighing | Haah... [a weary sigh]
+Sighing | Haah... [a grand, weary sigh]
 Sad | What a pity... [sad, quiet]
 Scared | G-guards! Guards! [frightened]
-Hello | You're late. / Ah. My tea? / You may come in.
+Hello | You're late. / Ah. Stand straighter, please. / You may come in.
 Given a job | Me? Work? [astonished] / I shall supervise. / Just this once.
-Sent on a quest | You carry the bags. / Is my carriage ready? / Do keep up.
+Sent on a quest | You may wave me off. / Is my carriage ready? / Behave while I'm gone.
 Attack | Hah! [attacking an enemy] / Ho! [attacking an enemy] / Hyah! [attacking an enemy]
 Attacking | Have at you! [attacking an enemy] / Know your place! [attacking an enemy]
 Hurt | Ngh! [hit by an enemy] / Argh! [hit by an enemy] / Oof! [hit by an enemy]
 Knocked out | Fetch... my doctor... [struck down by an enemy]
 ## thrall: Defiant | woman
 Telling | Look. / Listen. / Let's be clear.
-Asking | What? [sharp] / Oh, really?
+Asking | Dare to answer? / Bet you won't say.
 Thinking | Hmm... [thinking] / Let me think.
 Agreeing | Fine. [through her teeth] / If I must.
 Leave it to me | I'll do it. / Watch me.
 Refusing | Never!
 Calling out | Hey! / You!
 Pleased | Hah. Good. / That's better.
-Laughing | Ha ha ha! [laughing]
-Thankful | You can't buy me. / Thanks... I guess. [reluctant] / What's the catch?
+Laughing | Ha ha ha! [laughing boldly]
+Thankful | You can't buy me. / Thanks... I guess. [reluctant] / Hm. That's... decent.
 Flustered | Wh-what?! [flustered] / Sh-shut up! [flustered]
 Annoyed | Ugh. [annoyed] / Oh, please.
-Angry | That's enough! [furious]
+Angry | You don't scare me! [furious]
 Surprised | What?! [shocked] / No way.
 Worried | Wait... [worried] / This is bad.
-Sighing | Haah... [a weary sigh]
+Sighing | Haah... [a stubborn, tired sigh]
 Sad | Whatever... [hurt, quiet]
 Scared | S-stay back! [frightened]
 Hello | Back again? / I still won't bow. / What do you want?
 Given a job | Fine! Happy now? / This changes nothing. / I won't enjoy it.
-Sent on a quest | Finally, some air. / Aren't you afraid I'll run? / Give me a sword.
+Sent on a quest | Finally, some air. / Aren't you afraid I'll run? / Fine. I'm going!
 Attack | Hah! [attacking an enemy] / Yah! [attacking an enemy] / Raah! [attacking an enemy]
 Attacking | Come on! [attacking an enemy] / Eat this! [attacking an enemy]
 Hurt | Ngh! [hit by an enemy] / Agh! [hit by an enemy] / Gah! [hit by an enemy]

@@ -67,9 +67,10 @@ One set for every personality and disposition, him and her.
 | **Knocked out** | 1 | They fall: a short last line in words, as in Fire Emblem Awakening | Rare: every time |
 
 - **Dialogue works as in Fire Emblem Awakening** (its whole script counted, E-0749): one clip as somebody starts to speak, none for the rest. The clip is chosen by what the line does, so its words are **generic**: they must fit in front of any line of that kind.
-- **Hello, Given a job, Sent on a quest** answer the player's click and stand alone, so they are as much in character as can be.
+- **Hello, Given a job, Sent on a quest** answer the player's click, with a line of their own on the screen: in character by manner, but they too fit any line (point 3864).
 - **Attack and Hurt are noises; Attacking and Knocked out are words.** Knocked out is one clip, a last line (point 3838).
-- **Which kind a line gets** *(Claude's plan)*: the written moments get theirs once, by hand; with the AI on, the writer names the kind in the same answer as the line.
+- **Which kind a line gets** (point 3879): always by the line itself. Haiku reads every written line once ([E-0754](../../experiments/E-0754-where-every-voice-clip-of-v6-plays-and-whether-haiku-must-ch/README.md), `final/`); with the AI on, the writer names the kind in the same answer as the line. Where every clip plays: https://claude.ai/artifact/JzhwVgJ5YqH6fAQAX7Kns2 *(proposed)*.
+- **A new recruit's greeting never takes a Hello clip:** 1 in 7 of those knows the player already ("You again?!"); it goes by its line *(Claude's)*.
 - **Turned down:** a fight begins, a friend falls, we won, hit hard, nearly beaten, goodbye, first meeting, clicked too often, proud.
 
 ## 5. Writing the description
@@ -84,16 +85,18 @@ One set for every personality and disposition, him and her.
 - **One or two sentences, specific and short.** Long or contradictory ones give a worse, less even voice. Its examples: "A crisp, energetic sports announcer in her 30s with a slight Midwestern accent"; "A warm, thoughtful astronomer in his late 60s with a gentle British accent, speaking with quiet wonder."
 - **It gives no list of words for a voice:** anything can be written, and only listening shows what Gemini plays.
 
-**Which words work** (the designer's ears on 44 voices, 132 clips, E-0751; point 3850):
+**Which words work** (the designer's ears on 68 voices, 204 clips, E-0751; points 3850, 3855):
 
 | | Words |
 |---|---|
 | **Work** | breathy, raspy (best on men, fine on women), husky, nasal, velvety, smoky, airy, crisp, deep, thin, booming, whispery ("very well"), high, monotone, lazy and drawling, fast, unhurried; silky **for women** |
+| **Work very well** | rich and intimate ("very very good"); resonant (it sounds cheerful), full-voiced, excitable, animated, soft-spoken; vocal fry ("great"; write "a touch of vocal fry") |
+| **Work too** | textured (the rough voice, in place of hoarse and gravelly), commanding, firm; hard-hitting ("decent") |
 | **Work best: a whole character** | "ara, ara" (velvety, mellow, amused, gently teasing), the noble lady's "Ohohoho!" ("stupid well"), sleepy and tipsy ("amazing"), old and crackly ("stupid well") |
 | **Only half** | sing-song; a gagged "Mmph!" |
 | **Do not work** | hoarse, gravelly, throaty; mumbling (better as a direction) |
 | **The same thing** | slow and unhurried |
-| *Not heard, guessed to work* | personalities (cheerful, brooding), robotic |
+| **Good in a whole voice** (point 3859) | robotic; the personality after the keywords |
 
 **Google's own keywords** (every description of its 2,150 ready voices read, E-0751 `library.py`; they are office, radio and teaching voices, none a fantasy character). *Not heard yet, except those in the table above:*
 
@@ -101,39 +104,47 @@ One set for every personality and disposition, him and her.
 - **Pace and energy:** fast-paced, energetic, high-energy, excitable, lively, animated, vibrant, upbeat, breezy, unhurried, laid-back, relaxed, easy-going, measured, steady, even.
 - **Manner:** confident, commanding, authoritative, firm, direct, no-nonsense, serious, grounded, hard-hitting, precise, articulate, mature, passionate, eager, curious, enthusiastic, cheerful, colorful, fun, witty, dry humor, casual, friendly, gentle, mild, polite, patient, hearty, soothing, comforting, reassuring, reflective, intimate, soft-spoken, inviting.
 
+**How a voice is written** (point 3857): first the list of keywords, then for each person, from scratch: **an age, two or three keywords from the list, the personality.** E-0751 `keywords.txt` holds one row a person (`age / keywords / personality`); `keywords.py` knows the keywords, refuses all others, and makes the sentence: "A man in his thirties with a soft-spoken, husky voice, tender and kind, quick to worry about others." `python3 keywords.py write` puts them into E-0749 `voices.txt`. *Claude's limits:* a keyword in about 1 in 8 voices of a gender at most, the same pair in at most 4 and never twice in one group.
+
 **Our rules:**
 
 1. **One sentence:** an adult age, the gender, the texture of the voice, the personality.
 2. **The personality belongs in it:** it "works super well" (the designer).
-3. **Texture:** one or two words from the table above, no others without a test. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
+3. **Keywords:** two or three from the table above, no others without a listening test. **An accent only where it makes sense:** the outsider, the country soul (point 3826).
 4. **Natural, never exaggerated** (point 3824). Gemini takes "low" for very deep. The old descriptions were pushed because OpenAI needed it.
 5. **Careful with slow voices** (point 3846: "dont want to be anoying"): heard hundreds of times, they tire. "Unhurried" and "drawling" only where the person is made of it (the zen master, the slacker).
-6. **Who they always are, not a mood.** A crybaby has a tender voice; she sobs only when scared.
-7. **No child-like words:** they are refused.
+6. **The heart of the trope first** (point 3859): what everybody pictures at its name. Read its trope page (E-0751 `tropes.txt`, `tropes.py`) and write down who, how they talk and how they sound **before** looking at what we have; at most 20 at a time. Dumb muscle is *lumbering*, not merely deep; a sweetheart is a sweet young woman, not a big sister.
+7. **The words must be understood** (point 3859): breathy blurs them, so only where the person is made of it.
+8. **Who they always are, not a mood.** A crybaby has a tender voice; she sobs only when scared.
+9. **No child-like words:** they are refused.
 
-All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (E-0749 `voices.txt`, `python3 voices.py write`; point 3846). **Four are heard and accepted; the others were written again with the words that work and wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
+All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (from E-0751 `keywords.txt`; then E-0749 `python3 voices.py write`; point 3846). **Four are accepted, eight more heard and good (point 3859); 99 changed after the tropes were read (points 3859, 3860) wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
 
 ## 6. Writing the words
 
 1. **From who they are.** Read the entry in archetypes.md (Who, Talks, its lines), then write.
 2. **The words carry the feeling.** An angry direction on a neutral line stays weak: make the line angrier.
 3. **Spell out what must be heard:** a stammer ("I-it's nothing!"), a halting breath ("I won't... kneel..."), a huff ("Hmph. Thanks.").
-4. **Short.** One to four words in dialogue, up to six when the player clicks.
-5. **Noises that work:** "Hah!", "Yah!", "Hyah!", "Hrah!"; "Ngh!", "Agh!", "Argh!", "Gah!", "Oof!"; "Hmm...", "Haah...", "Heh heh.". **Bad:** "Ow!", "Uhh...", "Haaah!" and every long scream.
-6. **No tags** beside a spelled noise (`<grunt> Ngh!`, `<sob>`): the sound comes twice.
-7. **Variety:** [`pool.txt`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/pool.txt) has 428 everyday words and noises by kind and manner of speaking (plain, soft, rough, grand). More of one noise: another spelling, or the same request sent twice.
+4. **It must fit any text** (point 3864). The clip plays while other words stand on the screen. In Awakening one clip opens 18 different lines, some 200. So no object, no reason, no event, nobody named: "Thank you." and "...Thanks.", never "Thank you for the meal." **Test:** put it in front of three very different lines of its kind; it must fit all three. The person is in the voice and the manner ("Th-thanks...", "Yeah, thanks.", "My thanks!"), not in what is spoken of. Nervous, shy and scared are nearly bare: "Um...", "W-well...", "R-really?", "W-what?!", "Uh-oh.", "Eep!", "N-no...".
+5. **Short.** One to four words in dialogue, up to six when the player clicks.
+6. **Noises that work:** "Hah!", "Yah!", "Hyah!", "Hrah!"; "Ngh!", "Agh!", "Argh!", "Gah!", "Oof!"; "Hmm...", "Haah...", "Heh heh.". **Bad:** "Ow!", "Uhh...", "Haaah!" and every long scream.
+7. **No tags** beside a spelled noise (`<grunt> Ngh!`, `<sob>`): the sound comes twice.
+8. **Two or three sounds of their own, the rest plain:** what keeps Awakening's 45 people apart ("Oy!", "Nya ha!", "Fascinating."). How they laugh, say yes and start a sentence differs most; the last line is the most personal.
+9. **Never a thing, a reason or a little story, in the click answers too:** "Fingers crossed, everyone.", not "I've put salt in your pockets."; "Do I have to?", not "My leg hurts." An Asking clip leads into any question ("Quick question.", "I have to ask."): not a question of its own ("Are you all right?"), not a reply ("Says who?"). A joke in Hello tires.
+10. **Variety:** [`pool.txt`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/pool.txt) has 428 everyday words and noises by kind and manner of speaking (plain, soft, rough, grand). More of one noise: another spelling, or the same request sent twice.
 
 ## 7. Writing the direction
 
 | Line | Direction |
 |---|---|
-| The words say it all: "Shut the door.", "How thoughtful." | **none** |
+| The words say it all: "Boring.", "Much obliged!", "Shut the door." | **none** (point 3870) |
 | A feeling the words leave open: "Fine.", "What?!" | one to four words: *grudging*, *shocked*, *touched, hiding it* |
 | A bare noise or a sigh | what it is: *thinking*, *a weary sigh*, *laughing* |
 | Attack, Attacking | *attacking an enemy* |
 | Hurt | *hit by an enemy* |
 | Knocked out | *struck down by an enemy* |
 
+- **Never add the word of its kind** ("annoyed", "thankful") to a line that says it already: 108 lines of four sets were heard both ways, and bare is better (point 3870).
 - **As few words as possible** (point 3834). Google's guide: "most requests need no style instruction at all", and extra words make the voice drift; a long scream with a long direction came out as another person.
 - **A noise needs to know what is happening** (point 3833), and no more. Never "a cry of effort", never "short, sharp".
 - **One way of speaking for the whole line.** Laughing all through it works; "the end breaks up into sobs" is not played.
@@ -201,6 +212,6 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 
 ## 10. Still open
 
-- **The other 379 descriptions and sets** ([v6-todo.md](../v6-todo.md) B18), in the designer's order (point 3840): **design the table first** (the character voice, which is the description of section 5, then all the texts of section 4), **design the variety checks** (what may not repeat, within a set and between sets), show both; then fill it from scratch, show a few, record.
+- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and wait for the designer; then the recording. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
 - **Enemies** (B36): the same way; an orc and a goblin were tried in E-0748.
 - **A voice for one merc, made in the game's menu** and paid from the AI credit (C43): Gemini too *(Claude's reading)*.

@@ -1530,3 +1530,14 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 
 - **The designer:** "add todo for steam ensure we ahve versioning and version numbers".
 - *Claude's reading:* every build has its own number, shown in the game and named in crash reports; every save says which version made it, and an older save still opens after an update. How saves are kept: D-1230, "Saving, updates and release checks". In the core list: [v6-todo.md](v6-todo.md) C44.
+
+## FT-178: Voice clips for the envoys on their faction page (the designer, 2026-12-30)
+
+- **The designer:** "add todo: envoys should have 5-6 lines too randomly chosen when you open their faction page"; then: "actually 10 lines: 5 when under 10, 5 when 10 or over".
+- *Claude's reading:* voice clips, as a merc's Hello: the written greetings are there already (about 100 for each faction and step of favour, points 3865, 3869), and one of the clips plays over whichever is shown. "10" is the faction's favour, where it becomes Acknowledged: five cool clips below it, five warm ones from 10 on. Ten clips for each of the 18 envoy voices (nine factions, him and her) are 180. The words fit any greeting, as every clip does ([voices.md](design/voices.md)). In the core list: [v6-todo.md](v6-todo.md) B39.
+- **The designer, later the same day:** "oh i forgot, envoy should also have grunts for when they give the quest starting dialogues". *Claude's reading:* the short noises of a merc's text (telling, asking, thankful and so on, [voices.md](design/voices.md)), one as each of their lines at a quest's start opens; 6,300 such lines are written.
+
+## FT-179: Voices for the talking curios and for the enemies (the designer, 2026-12-30)
+
+- **The designer:** "also todo: need voices for the talking curios, voices for enemies".
+- *Claude's reading:* made with Gemini, as the mercs'. **Curios:** 1,457 of the 4,680 are people, and some others talk (to count); a shared stock of voices by kind of person, him and her, with the short noises of a text, not one voice a curio. **Enemies:** the idea of D-1103 point 3811 is now wanted. In the core list: [v6-todo.md](v6-todo.md) B41, B36.

@@ -37,9 +37,10 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A thrall’s first archetype decides its disposition: what being locked up does to that person.** The player can still change it. Perfectly trained, Gagged defiant, Gagged obedient and Seasoned come only that way. *v5: Another table; all ten dispositions made by captivity, but Brainwashed, came only by the player.* (3813, 3817)
 - **New dispositions: Protector (speaks up for the other thralls, takes the blame), Snitch (tells on them), Oathbound, Repentant, Seasoned. Captured noble is now Still in charge: acts as if you were the thrall. Willing is out.** (2776, 2777, 3813)
 - **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps: None, Fewer, Default, More and Lots, for each orientation. *v5: Fixed.* (436, 3739) A change counts only for people who come later. (3847)
-- **The player can see who likes whom, on the unit’s page or in a popup of it: friends, rivals, lovers, family, and how each feels about the other. The model is RimWorld’s social list.** *v5: Nowhere in one place.* (3845)
+- **The player can see who likes whom, on the unit’s page or in a popup of it: friends, rivals, lovers, family, and how they feel about each other: one opinion, the same both ways (3863). The model is RimWorld’s social list.** *v5: Nowhere in one place.* (3845)
 - **A captive says one line when revealed.** *v5: Captives are silent.* (3847)
 - **A merc has one or two archetypes, and their order matters: the first one is the dominant one.** So A × B is another person than B × A, with another name. The first gives the voice and the lines *(Claude’s reading)*. *v5: The AI picks the one that leads the voice; the order means nothing.* (3793)
+- **An event makes two people friends, rivals or lovers only when they are at least halfway there; then they are it at once.** *v5: Any two.* (3863)
 
 ## Buildings and Prestige
 
@@ -78,6 +79,10 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The Contracts Office gives out every request, those for captives too. None for captives comes before the Obedience Classroom stands.** *v5: Captive requests come from the Broker’s Hall.* (2437)
 - **Once the office has two requests, one is always for goods and one is always for a loan.** *v5: Each is random.* (3274)
 - **Only real quests have texts. A request shows only who asks and what.** *v5: Requests have a sentence too.* (2598)
+- **Every step of favour has a name: Acknowledged at 10, Trusted at 20; from 40 on each faction has its own names** *v5: Only the number.* (3863, 3865, 3869)
+- **On a faction’s page its envoy greets you, with a line picked at random from about 100 for that faction and step of favour.** (3865, 3869) This greeting is heard, in a voice of the envoy's own: one of five clips while favour is under 10, one of five others from 10 on. Their other words are not heard. (3881)
+- **When you open a faction, its home shows first, then the envoy comes in, then the words pop out.** (3872)
+- **The name of your standing ("Shipmate") stands big on the sheet, on the faction's own coloured woodcut.** (3873, 3875, 3878)
 
 ## Quests and fights
 
@@ -96,6 +101,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **At most five unopened recruits, captives, relics or treasure chests are opened at once.** *v5: Ten.* (2356, 2956)
 - **A won treasure chest waits in Fortune until the player opens it, alone or with others.** *v5: Opens at once.* (2356, 2956) It needs no building; the Inventory needs the Warehouse. (3845)
 - **“Forget a skill” works only on somebody with three skills of 1½★ or more. Nature, Athletics and Survival can never be forgotten.** *v5: On anybody.* (3262, 3847)
+- **The relic “Prodigy fighter” gives +10% damage a star to those without a fighting skill, so a 5★ one makes them as good as a real fighter.** (2573, 3863)
 
 ## Starting a new game
 
@@ -111,6 +117,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 - **The game is whole without the AI: everything the AI would write also exists written beforehand.** *v5: It plays without the AI, on short stock lines.* (893, 2769)
 - **The AI is paid with AI credit, bought in packs of $5, $10, $20, $40 and $100. The player can’t use a key of their own.** (3479)
+- **Every spoken line has an expression, which picks the short sound the speaker makes (and the face and the pose, *Claude's*). Lines written beforehand got theirs from Haiku; when the AI writes a line in the game, it gives the expression with it.** *v5: The face picks the sound.* (3879)
 - **Each use of the AI has its own switch in the settings.** (FT-086)
 - **After Early Access: a player can let others use the pictures they had made. It is off until they turn it on.** (FT-095, 3742)
 - **After Early Access: the AI can paint your fort for a Prestige tier. Until then a screenshot hangs there.** (2394, 3742)

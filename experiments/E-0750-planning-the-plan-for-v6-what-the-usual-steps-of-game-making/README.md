@@ -2,11 +2,11 @@
 id: E-0750
 title: "Planning the plan for v6: what the usual steps of game making are, and which we still need after v5"
 date: 2026-12-29
-status: running
+status: done
 type: research
 question: Which of the usual steps of game making does v6 still need, now that v5 exists, and what must be planned before the first code?
-verdict:
-decisions: []
+verdict: "No vertical slice: v6 is built whole, system by system, by what builds on what, and its first step is the design of the foundations, which a sketch has proved"
+decisions: [D-1103]
 commit:
 ---
 
@@ -41,14 +41,19 @@ Weak spot: apart from Steam's pages these are makers' opinions, not measurements
 - **As a sorter it is useful.** 41 others, enemies half as strong again as the tipping point: 2% won on average, 25% at most; a third weaker than it: 95% on average, with one odd case at 12%. So the edge must be wide, and anything doubtful is played out.
 - **Most quests are not open:** 80 of 90 in the test half were above 95% or under 5%.
 - **Cost under load** (the machine was busy): 64 fights 18 to 22 ms a card in v5, one 1 ms.
-- *Weak spot:* the automatic player got only to easy quests of one fight with one or two mercs. To be tried again on v6's own fights in step 3.
+- *Weak spot:* the automatic player got only to easy quests of one fight with one or two mercs. To be tried again on v6's own fights in step 5.
 
 **v5's structure:** 54 of the 135 files in `v5/src/engine` import each other in one ring (value imports, types left out).
 
+**The foundations** (`foundations/`, `run.sh`; point 3849): the core of the design in C#, with six tiny modules on it. A fresh architect (Opus) walked some twenty awkward rules through the first version and found thirteen faults: eight in the core (a preview inside a value was mistaken for the real number; a preview of the week would have shown the future; bonuses of bonuses looked like a ring; dice copied when handed on; lists and facts that could not be read back from a save; two ways round the borders; the state half done in the middle of a step; slow answers starting again at every click) and five in the list of modules (among them: nobody owned the beds or who is away this week, and the calendar stood too high). All mended; the ones in the core have a test.
+
+- **29 checks pass; the compiler refuses six kinds of trespass** (another's data, a second pen, an unnoted read, looking upwards, a module not named, a ring).
+- **Speed** with 200 people, 80 rooms, 6,000 pairs and 20,000 old facts, on a busy machine, the middle of 300: trying one unit in every room 2.7 ms (v5: about 1 s), a drop and all rooms' views again 0.2 ms, a save 45 ms (it runs in the background). The slowest of a hundred drags took 11 ms. A small sketch: the real rooms have more to work out.
+
 ## Verdict
 
-Open until the designer has read the page.
+The designer's plan (points 3841, 3842, 3844, 3845, 3847 to 3849): no vertical slice, v5 stands still, the AI is in on release day, foundations first, then the systems in the order in which they build on each other. The documents: [v6-build.md](../../docs/design/v6-build.md) and [v6-foundations.md](../../docs/design/v6-foundations.md).
 
 ## Next
 
-On their word: the accepted list becomes a document in docs, grand-plan.md's phases follow it, and the planning jobs start.
+Step 2, the core, on the designer's word. The success chance's one average fight is tried again on v6's own fights in step 5.

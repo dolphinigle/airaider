@@ -1,0 +1,277 @@
+# Relations
+
+Who feels what for whom, who is family, and the moods that come of it.
+
+Uses: Core, Calendar, Units, Work, Needs.
+
+**Sources:** v5 `engine/relations/index.ts`, `kin.ts`, `moodlets.ts`, numbers in `params.ts` `P.relations` and `P.moodlets`; D-1103 points 431 to 450, 491, 492, 1426, 1536; [v6-rules.md](../v6-rules.md); [events.md](../events.md). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
+
+## 1. In one sentence
+
+Once a week people meet, like or dislike each other a little more, and become friends, rivals or couples; this module keeps that and tells the others.
+
+The chain is always the same (435): **chemistry** (never changes much) decides how a meeting goes, meetings make the **opinion**, the opinion makes the **status**. Both people always share one opinion of each other: there is no "Ann likes Bob, Bob hates Ann" (D-1123, 437).
+
+## 2. Owns
+
+**Table `Pairs`, by two unit ids, the smaller first.** A pair has a row only once something happened between them; no row reads as "strangers, status 0".
+
+| Field | What | Why kept |
+|---|---|---|
+| `Meetings` | list of (week, good or bad), of the last 24 weeks | The opinion is worked out from it, and fades |
+| `Status` | −2 to 3 (table in part 10) | Not worked out: it holds 10 past its threshold, so it depends on what it was |
+| `Romance` | none, lovers, engaged, married, former lovers, former spouses | Came from a throw |
+| `Since` | the week the romance began, or ended | The 12 quiet weeks of a new couple |
+| `WeeksHigh` | weeks in a row above +60 | For the engagement |
+| `WeddingWeek` | the week of the wedding | Set at the engagement |
+| `InTrouble` | yes or no | So the news of a couple in trouble comes once |
+| `MadeUp` | yes or no | Former couples get back together once only |
+| `LastMeeting` | week, good or bad, where (quest, building, fort) and which | The unit's page shows it |
+
+**Table `Kin`, by person.** Units and relatives who never lived in the fort.
+
+| Field | What |
+|---|---|
+| `Parents` | up to two persons, a man and a woman |
+| `Unit` | the unit's id, or nothing for a relative outside |
+| `Name`, `Gender`, `People` | only for a relative outside; for a unit, Units knows |
+
+A person is never taken out: somebody who left stays father or sister.
+
+**Part `BrokeUp`:** unit → the week of their last break-up (24 weeks without a new romance).
+
+**Not kept, but worked out:** chemistry, the spark, the opinion, the family word, how many ties somebody has.
+
+**The moods themselves belong to Needs.** Relations only says "give Ann *Heartbroken*" *(Claude's; the module table says "moods from it")*. So there is one list of moods for events, relations and everything else.
+
+## 3. Commands
+
+None. The player steers it by whom they put together: on a quest or in a building.
+
+## 4. Calls
+
+| Call | Gives or does | Asked by |
+|---|---|---|
+| `PeopleMeet(change)` | The weekly step, part 8 | Week |
+| `Between(a, b)` | Status, romance, opinion, chemistry with its reasons, family word, last meeting | Views, Events, Quests |
+| `Phrase(a, b)` | One short phrase ("father of Bera, good friend"), part 10 | Views, the AI's letters |
+| `Of(unit)` | The list for the unit's page, strongest first | Views |
+| `Partner(unit)` | Their lover, fiancé(e) or spouse in the company | Events |
+| `HasFriendAmong(unit, others)`, `HasRivalAmong(unit, others)` | yes or no | Quests, for a squad that is only being tried |
+| `BecomeTied(change, a, b, friends / rivals / lovers)` | What an event says of two people; how: part 13 | Events |
+| Condition `AreTied` (friends, best friends, rivals, sworn enemies, lovers, engaged, married, exes, siblings, parent and child) | true or false; finds the pairs | Events |
+| Effect `BecomeTied` | the call above | Events |
+
+## 5. Facts
+
+**Tells:**
+
+| Fact | When |
+|---|---|
+| `StatusChanged(a, b, from, to, meeting that did it)` | A status went up or down |
+| `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried` (a, b) | |
+| `InTrouble(a, b)` | A couple fell under its line |
+| `BrokeUp(leaver, left)`, `Divorced(leaver, left)` | |
+| `KinFound(newcomer, anchor)`, `KinInChains(captive, anchor)` | A newcomer turned out to be family |
+
+**What the player gets to hear** is Records' and Events' matter: good friends, best friends, sworn enemies, love, weddings and break-ups are small news; a new friendship or rivalry is none (3484).
+
+**Hears:**
+
+| Fact of | Does |
+|---|---|
+| Units `UnitJoined` (from "the start": the first three) | Sets the first statuses, silently. No kin |
+| Units `UnitJoined` (a merc hired) | Rolls kin, then sets the first statuses, silently |
+| Units `UnitJoined` (a captive kept) | Rolls kin only. A captive has no pairs |
+| Units `StandingChanged` (captive to merc) | Sets the first statuses |
+| Units `UnitLeft` | Moods for those tied to them (part 10), then their pairs go. They stay in `Kin` |
+
+*v5 forgets the first statuses when a captive becomes a **thrall**: the thrall begins at 0 with everybody until the next weekly step sets them from the opinion, with news.* *(Claude's)* v6 sets them silently for a thrall as for a merc.
+
+## 6. Numbers others may raise
+
+None of its own. Relations **gives** two bonuses (442, slight on purpose; `P.relations.effects`):
+
+| To | With a friend or their partner there | With a rival there |
+|---|---|---|
+| Damage on a quest | +1% | +3% |
+| The work of who works with them in a building (Work's `UnitWork`) | +1% | +3% |
+
+Each kind counts once, however many friends are there. Both together make +4%.
+
+- **At work** Relations gives the bonus to the worker (`Whom` = that unit), reading the seats in Work.
+- **On a quest** Quests asks `HasFriendAmong` and `HasRivalAmong` for the squad it is trying and hands the result to the fight as data (`SquadFactors`). It is no bonus, since the success chance tries squads nobody has picked.
+
+## 7. Worked out
+
+| Value | How |
+|---|---|
+| `Spark(a, b)` | Two dice, 2d6 − 7, so −5 to +5; from the game's seed and the two ids, so always the same. The player never sees it as such (the reasons don't name it) |
+| `Chemistry(a, b)` | Sum of the table in part 10, held to ±10 |
+| `Opinion(a, b)` | Fixed part + each meeting's rest, held to ±100 |
+| `Ties(unit)` | How many people they have a status or a romance with |
+| `KinWord(a, b)` | Read off the nearest common ancestor: father, sister, grandson, aunt, nephew, cousin, else "relative"; the word follows a's gender |
+
+## 8. In the week
+
+One step, `PeopleMeet`, after hunger and before Morale is set. **It throws dice, so the forecast leaves it out.** In this order:
+
+1. Meetings older than 24 weeks go.
+2. **The quest's squad:** each two of them meet once, whatever the quest (437). Work's `Duty` says who was on it.
+3. **At work:** each two who share a building meet with a chance of 1 in 3 (441). Whoever is away that week does not count at their seat. *(Claude's)* Teacher and pupil of a lesson share a room, so they count too.
+4. **By chance:** each merc and thrall may start one more meeting; the fewer ties, the likelier (part 10).
+5. **Statuses** of all pairs, from the opinion after the week's meetings.
+6. **Couples:** trouble, break-up, engagement, wedding.
+7. **Moods:** With a friend, Beside a rival, My love, Kin in chains.
+
+**Must come before it:** the quest is over (who was there), the work is done. **Must come after it:** Morale, so that this week's moods count this week.
+
+After a good meeting the romance is thrown at once, inside 2 to 4.
+
+*(Claude's)* **Dice:** purpose `relations`, subject the pair (or the unit, for 4), so that one more person in the fort does not change what two others do.
+
+## 9. Content
+
+| Table | Fields | Today |
+|---|---|---|
+| Opposite traits | two traits | v5 `data` `PERSONALITY_PAIRS`; belongs to Units' traits |
+| What a trait does to feelings | trait, looks, manner, romance times, break-up times | `P.relations.looks`, `.manner`, `.romance.traits`, `.breakup.traits`: as abilities in the trait's row, so that no trait's name stands in code |
+| Statuses | rank, name, threshold | `P.relations.status`; words in `STATUS_WORD` |
+| Family ties | tie, words for a man, a woman, a person; opinion; weight for a newcomer | `kin.ts` `KIN_WORD`, `P.relations.family`, `.kinWeights` |
+| Moods | with all others in Needs | `P.moodlets.kinds` |
+
+## 10. Rules and tests
+
+Everybody means mercs and thralls, one pool (1426). Captives are outside it.
+
+**Chemistry** (441, 442; `P.relations.chem`)
+
+| | |
+|---|---|
+| each trait of character they share | +3 |
+| each pair of opposite traits between them | −3 |
+| same background | +1 |
+| same race | +1 |
+| family | +1 |
+| a couple now | +1 |
+| a former couple | −2 |
+| the spark | −5 to +5 |
+
+> *Example:* Ann and Bob are both Kind, both human, he is Lazy and she is Diligent (opposites), spark +4. 3 + 1 − 3 + 4 = **5**.
+
+**A meeting is good** with 60% + 3% × chemistry (440; `goodBase`, `goodPerChem`).
+
+> *Example:* chemistry 5: 60 + 15 = **75%**. Chemistry −10: 30%.
+
+**A meeting is worth +6 or −6 and fades evenly to nothing over 24 weeks** (439, 441; `size`, `fadeWeeks`).
+
+> *Example:* a good meeting 8 weeks ago is worth 6 × 16 / 24 = **4**. After 24 weeks: 0.
+
+**The fixed part of the opinion** (437, 442, 448)
+
+| | |
+|---|---|
+| parent or child 30, brother or sister 20, grandparent or grandchild 15, uncle, aunt, nephew, niece 10, cousin 10, further 5 | `family` |
+| lovers 35, engaged 30, married 30, former lovers −15, former spouses −15 | `romanceOpinion` |
+| if a could fall for b: b's looks: Handsome or Beautiful 10, Very 20, Ugly −10, Very Ugly −20; and the same the other way round | `looks` |
+| each of the two who is Kind +5, Cruel −5 | `manner` |
+
+> *Example:* Ann and Bob are cousins (10), Bob is Kind (5), they had a good meeting this week (6) and one 8 weeks ago (4): 10 + 5 + 6 + 4 = **25**.
+
+**Statuses** (435, `status`, `hold`)
+
+| Rank | Name | From opinion |
+|---|---|---|
+| 3 | best friend | 70 |
+| 2 | good friend | 40 |
+| 1 | friend | 20 |
+| 0 | none | |
+| −1 | rival | −20 |
+| −2 | sworn enemy (v5's word: nemesis) | −60 |
+
+A status is lost only 10 beyond its threshold; then the highest one below it that still holds is taken.
+
+> *Example:* good friends at 40. Opinion falls to 31: still good friends (lost under 30). At 29: friends. At 9: nothing. Coming from nothing, 15 makes no friend.
+
+**Who starts a meeting by chance** (441, `startByTies`): with 0, 1, 2, 3, 4 or more ties: 100, 75, 50, 25, 10%. So people settle at about three friends, rivals and lovers together (437).
+
+**Whom they meet:** drawn by weight: 2 to the power (chemistry without its sign ÷ 2) × (1 + opinion without its sign ÷ 20), and a quarter of that if the two have no tie yet and one of them has three ties or more. *(Claude's)* The powers for 0 to 10 stand as a table in hundredths: 1, 1.41, 2, 2.83, 4, 5.66, 8, 11.31, 16, 22.63, 32.
+
+> *Example:* chemistry −6, opinion −20: 8 × 2 = **16**. Chemistry 0, opinion 0: 1. The enemy is met sixteen times as often as a stranger.
+
+**Love** (448, 442, 1426; `P.relations.romance`): after a good meeting, 10% × what a feels × what b feels.
+
+- What somebody feels: 1 if the other's gender fits their orientation, 0.1 if not, 0.1 if they are asexual; × 2 if Lustful, × ¼ if Chaste.
+- 0 if they are not at least good friends, or are family, or one of them has a partner, or one had a break-up in the last 24 weeks, or both are thralls. A merc and a thrall may.
+- Former couples may once: then they "made up", without the mood *Fell in love*.
+
+> *Example:* good friends, a straight Lustful man and a straight woman: 10% × 2 × 1 = **20%**. If she is gay: 10% × 2 × 0.1 = 2%.
+
+**Orientation** is a trait of the unit; Units rolls and keeps it. Straight 90, bisexual 5, gay 4, asexual 1 in a hundred (437). The player chooses None, Fewer, Default, More or Lots for each (3739); a change counts only for people who come later (3847). The steps stand in Units' `PeopleSettings`.
+
+**Trouble and break-up** (448, `P.relations.breakup`)
+
+- The line: +20 for lovers and engaged, 0 for married.
+- Under the line: the news once (again only after they were 10 above it), and each week 10% × both people's factors, half for married.
+- Factors: Fickle, Wrathful, Lustful, Deceitful × 1.5 each; Patient, Calm, Honest, Chaste × ⅔ each.
+- Not in the first 12 weeks since they became a couple.
+- The one with the higher factor leaves; a coin if equal. Both have no new romance for 24 weeks.
+
+> *Example:* lovers for 15 weeks, opinion 12; one Fickle, one Fickle and Wrathful: 10% × 1.5 × 2.25 = **33.75%** a week; the second one leaves.
+
+**Engagement and wedding:** lovers above +60 for 8 weeks in a row: 10% a week. The wedding is 4 weeks later; it never fails in between except by a break-up.
+
+**Kin** (448, 449): a merc who is hired, or a captive who is kept, is family of a merc of the same race and the same people with a chance of **8%** (`kinChance`). Which merc: evenly. As what: brother or sister 5, cousin 4, parent, child, uncle or aunt, nephew or niece 1 each, grandparent, grandchild ½ each. Missing relatives between them are made up, with names from Units (`DealName`). The newcomer takes the family's last name. No such merc in the company: nothing.
+
+> *Example of a weight:* the sum is 14, so a brother or sister in 5 of 14 cases, 36%.
+
+**Moods Relations gives** (points, weeks; `P.moodlets.kinds`; what a point is worth: Needs)
+
+| Mood | Points | Weeks | Who |
+|---|---|---|---|
+| With a friend | 2 | 1 | Somebody on their quest or in their building is a friend or partner |
+| Beside a rival | fixed −1 Morale | 1 | The same with a rival (516) |
+| My love | opinion ÷ 10, at most ±10 | 1, given anew each week | Has a partner here |
+| Fell in love | 10 | 6 | Both |
+| Got married | 20 | 24 | Both |
+| At the wedding | 3 | 4 | All other mercs |
+| Dumped / Divorced | −15 / −20 | 12 / 24 | The one who was left |
+| Broke it off | −5 | 6 | The one who left |
+| Heartbroken | −15 | 12 | Their partner is gone from the company |
+| A friend is gone | −5 | 12 | A friend is gone |
+| Family is gone | −10 | 12 | A relative is gone |
+| Good riddance | 3 | 6 | A rival is gone |
+| Kin in chains | −5 | while it lasts | A relative is a captive or thrall here |
+
+Thralls have them too; for them they count as Terror (1536). A mood of a kind replaces the older one of that kind.
+
+> *Example:* Ann is level 10 and Heartbroken. A point is 1% of the Morale that level 10 needs, 38: 15 × 0.38 = 5.7, so **−6** Morale; six weeks later 7.5 × 0.38 = 2.85, so −3.
+
+**The phrase** (448): the family word first, then the status, "of" the name. Neither: "just met" if one of them is here less than 4 weeks; opinion 5 or more "on good terms with", −5 or less "on bad terms with"; else "distant colleague of". A relative who is not in the company carries where they are: "sister of Bera, sold".
+
+**The list on the unit's page** (3845, model RimWorld's social list): partner first, then family, then by strength of the opinion. People with no tie and an opinion within ±4 are only counted ("and 9 colleagues").
+
+**An event makes two people friends, rivals or lovers** (203 events, `BecomeTied`; 3863):
+
+- **It may come only when they are at least halfway:** friends from opinion 10 (the step is 20), rivals from −10 (the step is −20), lovers from 20 (the step is good friends, 40), and only two who may fall for each other and have no partner. Two who already are what the event would make them don't fit.
+- **Then the opinion jumps to the step.** *(Claude's: what was missing is written down as one meeting of that size and fades over 24 weeks like the others, so they stay friends only if they go on getting along.)* Lovers become a couple at once.
+
+> *Example:* two at 12 become friends: a meeting worth +8, opinion 20. Two at 9: the event isn't for them.
+
+## 11. Changed from v5
+
+| v5 | v6 | |
+|---|---|---|
+| Shown only as a row on the card | The whole list, on the unit's page or a popup of it | 3845 |
+| Orientation has fixed shares | Five steps for each, in the settings | 436, 3739, 3847 |
+| New friends and rivals are in the paper | No news | 3484 |
+| The week's "moment" between two people, by the AI | Gone; events with two people do it | [events.md](../events.md) "What replaces the moment of the week" |
+| A lesson has two teachers | One pupil, one teacher: at most one pair a lesson | 3420 |
+
+## 12. Doesn't fit yet
+
+Nothing.
+
+## 13. Questions for the designer
+
+None. *(Settled, 3863: one opinion for two people, the same both ways.)*

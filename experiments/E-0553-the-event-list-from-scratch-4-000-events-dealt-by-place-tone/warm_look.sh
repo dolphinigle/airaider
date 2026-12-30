@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Haiku looks at the pilot pictures beside their plans: warm_look.sh ID.. -> raw/warm/pics/ID.look
+cd "$(dirname "$0")"; W=$PWD/raw/warm/pics
+for i in "$@"; do (S=$(python3 -c "import json,sys;print(next(t['concept']+' PLAN: '+t['artConcept'] for t in json.load(open('table/warm/table.json')) if t['id']==sys.argv[1]))" "$i"); claude -p "Read the picture $W/$i.png. 1) Trace every arm, hand and leg of each main person, and every animal's legs: anything too many, missing or passing through a thing? 2) Is anybody a child or a teenager? 3) Does it show this story, with the right people and sexes: $S  Answer in three lines: BODIES OK or what is wrong; NO CHILD or who; STORY OK or what does not match." --model haiku --allowedTools Read --add-dir "$W" < /dev/null 2>/dev/null | tail -5 > "$W/$i.look") & done; wait

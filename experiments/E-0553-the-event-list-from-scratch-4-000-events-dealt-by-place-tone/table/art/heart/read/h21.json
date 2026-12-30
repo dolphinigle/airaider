@@ -1,0 +1,72 @@
+[
+ {
+  "id": "e6246-4",
+  "fault": "The place asks for an empty swing, but Elowen is on it testing it while Rusk pushes, so the moment is unclear.",
+  "set": {
+   "place": "an old oak on a meadow, with a new rope swing",
+   "view": "from the front, Elowen on the swing coming closer, Rusk behind her"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e6256-3",
+  "fault": "The fisherman's wife, who watches the wreck and wades out to meet them, is missing from people.",
+  "set": {
+   "place": "a rocky shore with a broken boat in the surf and a rope stretched out to it",
+   "people": [
+    [
+     "Durgan, the strong merc, carrying the fisherman",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the rescued fisherman",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the fisherman's wife, wading out to meet them",
+     "westerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6256-4",
+  "fault": "The shepherd's sister, who talked to him all night and gives the story its title, is missing from people.",
+  "set": {
+   "people": [
+    [
+     "Greta, the strong merc, carrying the shepherd out",
+     "wolfkin",
+     "woman",
+     "toned",
+     "wolf, short grey hair"
+    ],
+    [
+     "the rescued shepherd",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the shepherd's sister, still talking to him",
+     "westerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

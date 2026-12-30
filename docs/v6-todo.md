@@ -39,7 +39,10 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 383 sets written from scratch from archetypes.md, 50 clips each, then recorded, best before the price doubles on 1 January 2027 | 383 sets, 19,150 clips, about $8 | rules, kinds of noise and the way of asking accepted on four sets ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)) (point 3839) |
-| B36 | **Enemy noises made with Gemini too:** battle cries, threats, hurt and death cries of orcs, goblins, demons and beasts | to settle | an idea of the designer (pt 3811), after B18; today's cries are library sounds ([sound.md](design/sound.md)) |
+| B36 | **Voices for the enemies, made with Gemini too:** battle cries, threats, hurt and death cries of orcs, goblins, demons and beasts | to settle | to do, wanted by the designer (pt 3811, FT-179), after B18; today's cries are library sounds ([sound.md](design/sound.md)) |
+| B39 | **Voices for the envoys** (ten clips each for their faction page: five for favour under 10, five for 10 or over; FT-178, pt 3881), and **what a captive says when uncovered** (pt 3847) | 18 voices, 180 clips; about 200 lines | the voices best recorded with B18; where every clip plays: https://claude.ai/artifact/JzhwVgJ5YqH6fAQAX7Kns2. The expression of every written line is DONE ([E-0754](../experiments/E-0754-where-every-voice-clip-of-v6-plays-and-whether-haiku-must-ch/README.md) `final/`); lines written later (B37) get theirs with `expr.py run` |
+| B40 | **Sound words for the new quest places:** footsteps, each curio's sounds, and a fitting voice for each person at a curio; today's words are for v5's places | 4,320 rooms, 4,680 curios, 1,457 of them people | to do by Haiku, found in E-0754 ([sound.md](design/sound.md) "Where the words come from") |
+| B41 | **Voices for the talking curios:** a stock of voices by kind of person, him and her, with the short noises of a text (FT-179) | 1,457 curios are people; how many others talk, and how many voices, to settle | to do, after B18; which voice fits whom comes with B40 |
 
 ### Data
 
@@ -61,6 +64,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | C2 | **Prestige tiers 21 to 30:** the late game and its events | for the late game (FT-104) |
 | C3 | **More scenarios** beside the mercenary company | Early Access has one ([new-company.md](design/new-company.md)) |
 | C45 | **Who likes whom:** a part or a popup of the unit’s page, after RimWorld’s social list | to design with that page (pt 3845) |
+| C46 | **Leftovers in the 6,600 events,** found when they were given their v6 words: five ask for somebody "on a loan", which is never true when events come; eight promise "stronger foes, more pay" without a size; "high spirits" (6) has no measure; no text for losing to debt collectors; the raid texts say "this week" though the card stands four; about 30 from 3★ up say "this week" where the effect lasts two to six weeks (point 3863); v5's names of regions; no event brings Blood Moon or Dread Fog, though they are drawn | E-0752; [Events](design/v6-modules/Events.md), "Doesn't fit yet" |
 | C5 | **A bedroom of its own for each merc,** drawn from its luxury goods | to do (FT-046, FT-047) |
 | C7 | **Translation:** which languages first | to do; the game is built ready for it (FT-078) |
 | C23 | **Small questions to settle when they are built:** which drawing the page of a unit with several skills gets, leans for the Contracts Office, whether body type is a trait with an effect | FT-127, FT-020, FT-008 |
@@ -70,7 +74,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 **For the implementor: start with the architecture, not with a screen or an effect** (the designer, pt 3800). *The steps are Claude's, from the records they name.*
 
 1. **Read [v6-build.md](design/v6-build.md)** (approved, pt 3848): the parts, how nothing lags, the data, the checks, the order of the seven steps. It rests on [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) and [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md). Then [v6-rules.md](design/v6-rules.md) (the rules) and [concept-art.md](design/concept-art.md) (the screens).
-2. **Build the base first** (its step 1), with the biggest possible fort and its lag test. **No vertical slice** (the designer, pt 3842).
+2. **Read [v6-foundations.md](design/v6-foundations.md)** (pt 3849): the modules, the classes, the shared languages, how a new thing is added. **Build the core first** (step 2), with its lag test; the biggest possible fort comes with step 3. **No vertical slice** (the designer, pt 3842).
 3. **Then the rows below, one system at a time,** in its order; the AI server beside them, since the AI is in on release day (pt 3842). The effects (C42) are one system like the others: [particles.md](design/particles.md) section 7.
 
 The game itself, from the accepted screens and rules. The designer's notes that no screen shows:

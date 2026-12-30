@@ -6,7 +6,7 @@ KINDS = {r[0]: r[4] for g in noises.N for r in g[2]}
 FIGHT = {'Attack', 'Hurt'}                                          # noises: no rule between sets
 OWN = ['Hello', 'Given a job', 'Sent on a quest', 'Knocked out']    # as good as their own
 BARE = re.compile(r"(hmm*|haa*h|ha|heh?|hee|hah|ho|oh|ah|aah|what|huh|ugh|phew|hmph|yes|no)")  # a bare sound: every word is one of these
-MAXOPEN, OWNMAX, SHARE, ALIKE, DIR = 5, 4, .10, 6, 4
+MAXOPEN, OWNMAX, SHARE, ALIKE, DIR = 5, 4, .25, 12, 4   # .25 and 12 since the words must fit any text (point 3864)
 words = lambda t: re.findall(r"[a-z']+", re.sub(r'\b([a-z]{1,2})-(?=\1)', '', t.lower()))
 norm = lambda t: ' '.join(words(t)); bare = lambda t: all(BARE.fullmatch(w) for w in words(t))
 def read(f):
@@ -33,7 +33,7 @@ def between(S):
     for t, W in own.items():
         fam = collections.Counter(map(family, W))
         if len(W) > OWNMAX or max(fam.values()) > 1: out.append(f'own line "{t}" in {len(W)} sets: {sorted(W)}')
-    cap = max(2, round(SHARE*n)); out += [f'"{t}" in {len(W)} of {n} sets (at most {cap})' for t, W in sorted(use.items(), key=lambda x: -len(x[1])) if len(W) > cap and not bare(t)]
+    cap = max(3, round(SHARE*n)); out += [f'"{t}" in {len(W)} of {n} sets (at most {cap})' for t, W in sorted(use.items(), key=lambda x: -len(x[1])) if len(W) > cap and not bare(t) and t not in ('thank you', 'thanks')]   # a plain thanks is free: the designer's own example
     dia = {w: {norm(t) for k in KINDS if k not in FIGHT for t, _ in m.get(k, []) if not bare(t)} for w, m in S.items()}
     A = sorted(((len(dia[a] & dia[b]), a, b, dia[a] & dia[b]) for a, b in itertools.combinations(S, 2)), key=lambda x: -x[0])
     out += [f'alike: {a} and {b} share {k}: {x}' for k, a, b, x in A if k > ALIKE]
@@ -56,6 +56,6 @@ if __name__ == '__main__':
     S = old | new; print(len(old), 'accepted and', len(new), 'new sets')
     for w, m in S.items(): x = one(w, m)+(direction(w, m) if w in new else []); print(' ', w, x or 'ok')
     o, A = between(S); print('between sets:', *(o or ['ok']), sep='\n  '); print('most alike:', *[(k, a, b, sorted(x)) for k, a, b, x in A[:5]], sep='\n  ')
-    print('voices of these sets:', *(voice({w: m['Voice'] for w, m in new.items()}) or ['ok']), sep='\n  ')
+    print('voices of these sets:', *(voice({w: m['Voice'] for w, m in new.items() if 'Voice' in m}) or ['ok']), sep='\n  ')
     d = [d for w in new for k, L in new[w].items() if k != 'Voice' and k not in FIGHT | {'Attacking', 'Knocked out'} for _, d in L]; print('no direction:', f'{sum(not x for x in d)} of {len(d)} dialogue clips')
-    full = {(p, g): s for p, (h, r) in voices.V.items() for g, s in (('man', h), ('woman', r)) if s}; x = voice(full); print(f'the draft of all {len(full)} voices: {len(x)} findings', *x, sep='\n  ')
+    import keywords; x = keywords.check(keywords.read())[0]; print(f'all {sum(bool(y) for p in voices.V.values() for y in p)} voices: {len(x)} findings', *x, sep='\n  ')   # by keywords since point 3857: pairs, not the first word
