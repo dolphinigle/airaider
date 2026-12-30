@@ -123,7 +123,7 @@ def take(s, L):
         else: F.pop(c, None)
     x['round'] = x.get('round', 0)+1; save(); return wrong
 def run(limit=None):
-    log('kept from what was heard:', init()); order = [s for s in W if ST['sets'][s]['state'] != 'done']; order.sort(key=lambda s: not ST['sets'][s]['heard']); order = order[:limit]
+    log('kept from what was heard:', init()); order = [s for s in W if ST['sets'][s]['state'] != 'done']; order.sort(key=lambda s: (not ST['sets'][s].get('first'), not ST['sets'][s]['heard'])); order = order[:limit]
     if not order: return log('nothing left')
     ready = []; live = dict(ST['batches']); left = [s for s in order if ST['sets'][s]['state'] == 'new']; inlive = {k.split('/')[0] for J in live.values() for k in J}
     for s in order:
