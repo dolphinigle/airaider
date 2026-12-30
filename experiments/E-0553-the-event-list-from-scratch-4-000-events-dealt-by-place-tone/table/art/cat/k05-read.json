@@ -1,0 +1,26 @@
+[
+ {
+  "id": "e6713-3",
+  "fault": "The view is from inside the other world, which has two suns, but the hour is night and the two suns are placed beyond the door, so the camera and the light contradict each other.",
+  "set": {
+   "view": "from inside the study, toward the door as he falls through it"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e6722-3",
+  "fault": "The place still has the sword at the rock while the milkmaid already holds it raised high, so the picture may show two swords.",
+  "set": {
+   "place": "an open terraced quarry, a bare rock with an empty slot where the sword was"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e6728-3",
+  "fault": "The place is a village tailor's shopfront, but the story is about the tailor of our own Sewing Room at the fort.",
+  "set": {
+   "place": "the open doorway of a fort's sewing room, a chest full of needles on a cart outside"
+  },
+  "serious": 2
+ }
+]

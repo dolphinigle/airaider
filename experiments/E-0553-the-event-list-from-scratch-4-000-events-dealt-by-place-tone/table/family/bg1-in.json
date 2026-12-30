@@ -1,0 +1,353 @@
+[
+ {
+  "id": "bg01",
+  "kind": "Birth",
+  "thing": [
+   "northerner",
+   "westerner",
+   "westerner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a westerner; the child {C}, born today, is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg03",
+  "kind": "Birth",
+  "thing": [
+   "northerner",
+   "southerner",
+   "southerner"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is a southerner; the child {C}, born today, is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg05",
+  "kind": "Birth",
+  "thing": [
+   "northerner",
+   "elf",
+   "elf"
+  ],
+  "facts": "The father {A} is a northerner; the mother {B} is an elf; the child {C}, born today, is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg07",
+  "kind": "Birth",
+  "thing": [
+   "westerner",
+   "easterner",
+   "easterner"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is an easterner; the child {C}, born today, is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg09",
+  "kind": "Birth",
+  "thing": [
+   "westerner",
+   "wolfkin",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a wolfkin; the child {C}, born today, is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg11",
+  "kind": "Birth",
+  "thing": [
+   "westerner",
+   "dragonkin",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a westerner; the mother {B} is a dragonkin; the child {C}, born today, is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg13",
+  "kind": "Birth",
+  "thing": [
+   "easterner",
+   "northerner",
+   "northerner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a northerner; the child {C}, born today, is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg15",
+  "kind": "Birth",
+  "thing": [
+   "easterner",
+   "southerner",
+   "southerner"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a southerner; the child {C}, born today, is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg17",
+  "kind": "Birth",
+  "thing": [
+   "easterner",
+   "catfolk",
+   "catfolk"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a catfolk; the child {C}, born today, is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg19",
+  "kind": "Birth",
+  "thing": [
+   "easterner",
+   "dragonkin",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is an easterner; the mother {B} is a dragonkin; the child {C}, born today, is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg21",
+  "kind": "Birth",
+  "thing": [
+   "southerner",
+   "westerner",
+   "westerner"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a westerner; the child {C}, born today, is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg23",
+  "kind": "Birth",
+  "thing": [
+   "southerner",
+   "wolfkin",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a wolfkin; the child {C}, born today, is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg25",
+  "kind": "Birth",
+  "thing": [
+   "southerner",
+   "dragonkin",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is a southerner; the mother {B} is a dragonkin; the child {C}, born today, is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg27",
+  "kind": "Birth",
+  "thing": [
+   "wolfkin",
+   "easterner",
+   "easterner"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an easterner; the child {C}, born today, is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg29",
+  "kind": "Birth",
+  "thing": [
+   "wolfkin",
+   "elf",
+   "elf"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an elf; the child {C}, born today, is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg31",
+  "kind": "Birth",
+  "thing": [
+   "wolfkin",
+   "orc",
+   "orc"
+  ],
+  "facts": "The father {A} is a wolfkin; the mother {B} is an orc; the child {C}, born today, is an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg33",
+  "kind": "Birth",
+  "thing": [
+   "catfolk",
+   "westerner",
+   "westerner"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is a westerner; the child {C}, born today, is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg35",
+  "kind": "Birth",
+  "thing": [
+   "catfolk",
+   "elf",
+   "elf"
+  ],
+  "facts": "The father {A} is a catfolk; the mother {B} is an elf; the child {C}, born today, is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg37",
+  "kind": "Birth",
+  "thing": [
+   "elf",
+   "northerner",
+   "northerner"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a northerner; the child {C}, born today, is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg39",
+  "kind": "Birth",
+  "thing": [
+   "elf",
+   "easterner",
+   "easterner"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is an easterner; the child {C}, born today, is an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg41",
+  "kind": "Birth",
+  "thing": [
+   "elf",
+   "dragonkin",
+   "dragonkin"
+  ],
+  "facts": "The father {A} is an elf; the mother {B} is a dragonkin; the child {C}, born today, is a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg43",
+  "kind": "Birth",
+  "thing": [
+   "dragonkin",
+   "westerner",
+   "westerner"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a westerner; the child {C}, born today, is a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg45",
+  "kind": "Birth",
+  "thing": [
+   "dragonkin",
+   "wolfkin",
+   "wolfkin"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is a wolfkin; the child {C}, born today, is a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg47",
+  "kind": "Birth",
+  "thing": [
+   "dragonkin",
+   "elf",
+   "elf"
+  ],
+  "facts": "The father {A} is a dragonkin; the mother {B} is an elf; the child {C}, born today, is an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg49",
+  "kind": "Birth",
+  "thing": [
+   "orc",
+   "northerner",
+   "northerner"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a northerner; the child {C}, born today, is a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg51",
+  "kind": "Birth",
+  "thing": [
+   "orc",
+   "southerner",
+   "southerner"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a southerner; the child {C}, born today, is a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "bg53",
+  "kind": "Birth",
+  "thing": [
+   "orc",
+   "catfolk",
+   "catfolk"
+  ],
+  "facts": "The father {A} is an orc; the mother {B} is a catfolk; the child {C}, born today, is a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ }
+]

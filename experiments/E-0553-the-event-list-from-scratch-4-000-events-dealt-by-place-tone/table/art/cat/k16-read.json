@@ -1,0 +1,26 @@
+[
+ {
+  "id": "e7063-3",
+  "fault": "The elephant lying before the gate, which the whole story turns on, is nowhere in the plan.",
+  "set": {
+   "place": "the open ground before a fort gate, a big circus elephant lying down right in front of the gate, bright circus wagons around it"
+  },
+  "serious": 5
+ },
+ {
+  "id": "e7069-4",
+  "fault": "The view looks down from high above, so the second moon the story turns on cannot be seen in the sky.",
+  "set": {
+   "view": "low, across the blankets, both moons in the sky above"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e7078-3",
+  "fault": "The bull smashing up the bunk room is missing from the plan, so the two mercs react to nothing.",
+  "set": {
+   "place": "a long bunk room with splintered beds and flying feathers, a big bull charging through the middle"
+  },
+  "serious": 5
+ }
+]

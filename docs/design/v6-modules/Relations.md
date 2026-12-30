@@ -353,6 +353,8 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 | Fell in love | 10 | 6 | Both |
 | Got married | 20 | 24 | Both |
 | At the wedding | 3 | 4 | All other mercs |
+| Expecting a child / Our child is born / Our child is one / Our child is home | 10 each, side by side | 12 | Both parents, those who are here (4029) |
+| A birth in the company / A child came home | 3 each | 4 | All other mercs (4029) |
 | Dumped / Divorced | −15 / −20 | 12 / 24 | The one who was left |
 | Broke it off | −5 | 6 | The one who left |
 | Heartbroken | −15 | 12 | Their partner is gone from the company |
