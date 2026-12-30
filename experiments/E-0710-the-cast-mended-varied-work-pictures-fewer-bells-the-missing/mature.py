@@ -2,7 +2,7 @@
 import json,glob,os,re,random,sys; from concurrent.futures import ThreadPoolExecutor as X
 sys.path.append('/mnt/work/airaider-splash/pages/pose4'); H=os.path.dirname(os.path.abspath(__file__)); nm=lambda i:i.replace('/','~')
 W7=glob.glob(H+'/../E-0707-*')[0]; V6=re.search(r"V6=['\"]([^'\"]+)|V6\s*=\s*['\"]([^'\"]+)",open(H+'/pilot.py').read()); V6=next(g for g in V6.groups() if g) if V6 else '/mnt/work/airaider/airaider-splash-v6'
-def splash(i): return next((p for p in (f'{H}/raw/pics/{nm(i)}.png',f'{W7}/raw/pics/{nm(i)}.png',f'{V6}/{i}.png',f'{V6}/{i}.webp') if os.path.exists(p)),None)
+def splash(i): return next((p for p in (f'{H}/raw/pics/{nm(i)}.png',f'{V6}/{i}.webp',f'{W7}/raw/pics/{nm(i)}.png',f'{V6}/{i}.png') if os.path.exists(p)),None)
 R={}
 for f in glob.glob(H+'/../E-0564-*/tables/*/rows/*.json'):
     t=f.split('/')[-3]

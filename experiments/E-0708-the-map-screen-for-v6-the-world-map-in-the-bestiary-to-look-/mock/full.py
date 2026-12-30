@@ -96,7 +96,7 @@ def looks():   # every merc and thrall picture: 36 sections (merc women, merc me
     for q, (th, sx) in enumerate(((0, 'woman'), (0, 'man'), (1, 'woman'), (1, 'man'))):
         for r, ra in enumerate(RAC):
             g = f'{ra}-{sx}'; R = {x['id']: x['name'] for e in ('0564', '0707') for f in glob.glob(X(e) + f'tables/{g}/rows/*.json') for x in json.load(open(f))}
-            for f in os.listdir(PIX + g):
+            for f in {x.rsplit('.', 1)[0] + '.png' for x in os.listdir(PIX + g)}:   # webp_open finds the WebP
                 if not f.endswith('.png') or f.startswith('thrall') != bool(th): continue
                 k = re.sub(r'^thrall-|-\d+\.png$', '', f); n = STY.get(k) or cap(k.replace('-', ' ')); m = re.match('(melee|ranged|magic|spirit)-unorthodox', k)
                 if m: lab, ic = 'Unorthodox ' + m[1], 'Fighting styles / Unorthodox'

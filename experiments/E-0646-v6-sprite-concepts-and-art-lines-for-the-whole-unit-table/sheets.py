@@ -4,7 +4,7 @@ W = '/mnt/work/airaider-splash/pages/' + os.environ['SET']; V6 = '/mnt/work/aira
 def pick(seed, n):
     r = random.Random(seed); P = set(T.J(T.HERE + '/pilot/units.json')); U = []
     for t in T.TABLES:
-        A = {f"{t}/{x['id']}": x['art'] for x in T.J(f'{T.HERE}/table/{t}.json') if f"{t}/{x['id']}" not in P and os.path.exists(f"{V6}/{t}/{x['id']}.png")}
+        A = {f"{t}/{x['id']}": x['art'] for x in T.J(f'{T.HERE}/table/{t}.json') if f"{t}/{x['id']}" not in P and any(os.path.exists(f"{V6}/{t}/{x['id']}.{e}") for e in ('webp', 'png'))}
         for k in (False, True): U += [(s, A[s]) for s in r.sample(sorted(s for s in A if ('/thrall-' in s) == k), n)]
     return U
 def cut1(s):

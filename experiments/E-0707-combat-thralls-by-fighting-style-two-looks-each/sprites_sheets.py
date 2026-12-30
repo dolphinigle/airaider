@@ -33,7 +33,7 @@ def ready(only):
     X=art(); os.makedirs(H+'/raw/in',exist_ok=True); shutil.copy('/mnt/work/airaider-splash/pages/pose10/in/template.png',H+'/raw/in/template.png'); L=[]
     T.S.PICS=[H+'/raw/in/src']; T.S.HERE=H+'/raw/sp'
     for s,x in X.items():
-        n=s.replace('/','~'); f=f'{H}/raw/pics/{n}.png'
+        n=s.replace('/','~'); f=next((p for p in(f'/mnt/work/airaider/airaider-splash-v6/pics/{s}.webp',f'{H}/raw/pics/{n}.png') if os.path.exists(p)),'')   # the final set is WebP since 31 December 2026
         if only and s not in only and n not in only or not os.path.exists(f) or os.path.exists(f'{H}/raw/pics/sheet-{n}.png'): continue
         d=f'{H}/raw/in/src/{s}.png'; os.makedirs(os.path.dirname(d),exist_ok=True); shutil.copy(f,d); T.S.cut(s); os.replace(f"{H}/raw/sp/raw/inputs/{s.replace('/','--')}.png",f'{H}/raw/in/{n}.png'); open(f'{H}/prompts/sheet-{n}.txt','w').write(text(x)); L.append(n)
     open(H+'/raw/sp/todo.txt','w').write('\n'.join(L)+'\n'); print(len(L),'sheets ready')

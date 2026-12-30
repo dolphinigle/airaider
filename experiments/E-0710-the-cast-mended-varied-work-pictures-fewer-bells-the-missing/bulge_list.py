@@ -6,7 +6,7 @@ for f in glob.glob('../E-0564-*/tables/*-man/rows/*.json')+glob.glob('../E-0707-
     r=f.split('/tables/')[1].split('/')[0]
     for x in json.load(open(f)): R[x['id'] if '/' in x['id'] else r+'/'+x['id']]=x
 def cur(i):   # the finished splash and the text it was drawn from
-    for p,t in((f'raw/pics/{nm(i)}.png',f'prompts/{nm(i)}.txt'),(f'{W7}/raw/pics/{nm(i)}.png',f'{W7}/prompts/{nm(i)}.txt'),(f'{V}/{i}.png',VP+i+'.txt')):
+    for p,t in((f'raw/pics/{nm(i)}.png',f'prompts/{nm(i)}.txt'),(f'{V}/{i}.webp',next((t for t in(f'prompts/{nm(i)}.txt',f'{W7}/prompts/{nm(i)}.txt') if os.path.exists(t)),VP+i+'.txt')),(f'{W7}/raw/pics/{nm(i)}.png',f'{W7}/prompts/{nm(i)}.txt'),(f'{V}/{i}.png',VP+i+'.txt')):
         if os.path.exists(p): return os.path.realpath(p),open(t).read() if os.path.exists(t) else ''
     return '',''
 def sh(i): return next((os.path.realpath(p) for p in(f'raw/pics/sheet-{nm(i)}.png',f"/mnt/work/airaider/airaider-splash/pages/pose10/out/{i.replace('/','--')}.png") if os.path.exists(p)),'')

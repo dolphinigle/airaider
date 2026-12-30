@@ -48,7 +48,7 @@ wild mage|1|spells that go wrong, singed hair|a cheerful disaster""".split('\n')
 BELL = re.compile(r"\b(?:hand|cow|door|sleigh|jingle|temple)?-?bells?(?! ?-?(?:shaped|sleeved?|bottom|muzzled?|guard|mouthed|flowers?|jar))\b|\bchimes?\b|\bgongs?\b", re.I); HELD = ('name', 'twist', 'kit', 'variant', 'keepsake', 'jobPiece', 'work', 'before')
 CUT = {'bell-ringer': 10, 'beekeeper': 10, 'gravekeeper': 10, 'puppeteer': 10, 'lamplighter': 10, 'juggler': 10}
 LEAVE = {}
-def splashed(k): return k[0] == 'O' or os.path.exists(f"{W}/raw/pics/{k[1].replace('/', '~')}.png")
+def splashed(k): return k[0] == 'O' or os.path.exists(f"{W}/raw/pics/{k[1].replace('/', '~')}.png") or os.path.exists(f"/mnt/work/airaider/airaider-splash-v6/pics/{k[1]}.webp")
 def pool():
     taken = {tuple(k) for q in F.values() if q['classic'] >= 1 and q['n'] <= 14 for k in q['ids']}; sh = {tuple(k) for o in O if o['occ'] in ('shapeshifter', 'dragon rider') for k in o['ids']}
     P0 = [k for k in A if not drawn(k) and k not in taken and k not in sh and k[1] not in ('wolfkin-man/two-handed-heavy-8', 'catkin-man/frost-magic-7', 'wolfkin-man/two-handed-heavy-5', 'elf-man/throwing-5') and not (k[1].startswith('dragonkin-man') and 'crocodile' in json.dumps(R[k]))]

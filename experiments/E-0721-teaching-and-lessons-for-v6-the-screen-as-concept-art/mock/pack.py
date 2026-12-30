@@ -1,5 +1,6 @@
 """The teaching menu's mock -> raw/play/. nice python3 mock/pack.py [code]   'code': only the code.
 The Roster's own mock (E-0715) is the base: its style sheet, people, faces, strips and icons; captives from E-0663; teach.css and game.js are this menu's. Recruits and new thralls get the Morale or Terror of a well-kept company, so they have room to learn (Claude's stand-in)."""
+import webp_open   # a finished picture may be WebP only
 import base64, glob, io, json, os, shutil, sys; from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/play/'; os.makedirs(O, exist_ok=True)
 R, T = X('0715') + 'raw/page/', X('0720') + 'raw/teach/i/'
