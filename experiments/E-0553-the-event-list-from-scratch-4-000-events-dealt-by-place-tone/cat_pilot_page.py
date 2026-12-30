@@ -1,0 +1,19 @@
+"""The pilot of the category events on a page: python3 cat_pilot_page.py [k00] -> raw/k-page/index.html (two events of each category, their four stories, in reading order)"""
+import collections, html, json, os, sys
+import category as C
+name = (sys.argv[1:] or ['k00'])[0]; O = 'raw/k-page/'; os.makedirs(O, exist_ok=True); e = html.escape
+S = json.load(open(f'{C.D}{name}-deal.json')); P = {p['n']: p for p in C.rd(f'{C.D}{name}-plan.jsonl')}; K = collections.defaultdict(list); [K[c['n']].append(c) for c in C.rd(f'{C.D}{name}-cards.jsonl')]
+MEN, WOMEN = ['Tomas', 'Pavel', 'Ivo', 'Marek'], ['Ingrid', 'Maren', 'Sofia', 'Ylva']; WHO = {1: 'Men', 2: 'Women', 3: 'Man, women', 4: 'Woman, men'}
+def fill(t, n, v, s):
+    land = C.LANDS.get(s['thing']); t = t.replace('{A}', (MEN if v in (1, 3) else WOMEN)[n % 4])
+    if land: t = t.replace('{land}', land[(v - 1) % len(land)])
+    return e(t.replace('{', '').replace('}', ''))
+def when(s): w = P[s['n']]['needs']; return e(w.replace('{A} is ', '').replace('{', '').replace('}', '').replace(': A', '')) if w else 'any week'
+def event(s):
+    n = s['n']; eff = e(s['effect'].replace('{land}', 'that land').replace('{', '').replace('}', '')); eff = eff[0].upper() + eff[1:]
+    return f'''<article><p class="eff"><span class="star">{s['star']}★</span> <b>{eff}</b></p><p class="when">{'Good' if s['side'] == 'good' else 'Bad'} event. Comes: {when(s)}{'. Land: ' + e(s['thing'].lower()) if s['thing'] in C.LANDS else ''}</p><div class="four">''' + ''.join(f'''<div><h3>{e(c['title'])}</h3><p>{fill(c['text'], n, c['v'], s)}</p></div>''' for c in sorted(K[n], key=lambda c: c['v'])) + '</div></article>'
+G = collections.OrderedDict(); [G.setdefault(s['cat'], []).append(s) for s in S]
+css = ''':root{color-scheme:light dark;--bg:light-dark(#fff,#070f26);--ink:light-dark(#0b1f4b,#e9eefb);--dim:light-dark(#53618a,#a3b0d4);--line:light-dark(#d9def0,#22305c);--mark:light-dark(#c00d50,#ff7aa8)}:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}header{background:#0b1f4b;color:#fff}header,main{padding:clamp(24px,4vw,44px) max(5vw,16px)}header>*,section{max-width:1160px;margin-inline:auto}h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:700;line-height:1.15;text-wrap:balance}h1{font-size:clamp(30px,5vw,44px);margin:0 0 10px}h2{font-size:27px;margin:0 0 6px}h3{font-size:18px;margin:0 0 4px}p{margin:0}header p{max-width:68ch}section{margin-bottom:52px}article{border-top:1px solid var(--line);padding:18px 0 24px}.star{color:var(--mark);font-weight:700;margin-right:6px}.when{color:var(--dim);font-size:15px;margin:2px 0 16px}.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px 40px}.four p{max-width:62ch}'''
+H = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Category Events Pilot</title><meta name="claude:search" content="Forty pilot events of a fantasy mercenary game, two of each of the 20 categories, with four stories each."><link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600;700&display=swap" rel="stylesheet"><style>{css}</style></head><body><header><h1>Category events, the pilot</h1><p>Two events of each of the {len(G)} categories, four stories each: men, women, and two mixed. Names and lands are examples; the game puts in the real ones.</p></header><main>''' + ''.join(f'<section><h2>{e(k)}</h2>' + ''.join(map(event, v)) + '</section>' for k, v in G.items()) + '</main></body></html>'
+open(O + 'index.html', 'w').write(H); print(len(G), 'categories', len(S), 'events', sum(map(len, K.values())), 'stories', len(H) // 1024, 'KB')
