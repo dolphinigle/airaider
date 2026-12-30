@@ -1,0 +1,37 @@
+---
+id: E-0764
+title: The weekly paper by the stars of its event, concept art for v6
+date: 2026-12-30
+status: running           # planned | running | done | abandoned
+type: research                 # sim | playtest | lab | judge | research
+question: How should the weekly paper look for events of 1 to 5 stars, so that a glance tells how big the week's news is?
+verdict:                  # one line, filled in when done: the answer
+decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer: "i think newspaper treating all events no matter if its 1* or 5* the same way is not a good idea. pls ask codex to concept art newspaper for 1* through 5* events there". The accepted week's paper (E-0615, `screens/paper-1` to `paper-3`) gives every event the same place and size; the year's page (E-0722, points 3458 to 3467) already lets the stars decide how loud a story is.
+
+## Setup
+
+- Five true events of the final list with their finished pictures: e0394-4 (1★), e4319-4 (2★), e3816-3 (3★), e4646-4 (4★), e1225-3 (5★). Everything else on the paper is the same in all five.
+- `prompts/brief.md` is the common part; `a-brief.md`: the accepted layout stays and the story grows; `b-brief.md`: a different front page a star. References: the accepted week's paper, the black button block, two pictures of the year's page, the five event pictures (`raw/ref/`).
+- `concepts.sh a|b` (Codex, ChatGPT subscription, $0) draws `raw/pics/<set>-1..5.png`, 1672 x 941. `page.py` with `sets.json` builds `raw/page/`.
+- The calendar has sixteen weeks, as v6's year has (the accepted papers still show twelve).
+
+## Result
+
+Drawn 2026-12-30 in 11 minutes, ten papers, $0; page https://claude.ai/artifact/DgZV1GBnhJb81dYzJybqSQ ; **waits for the designer.** What changes a star: `raw/pics/a.md`, `b.md`.
+
+Haiku on all ten (`look.py`, `raw/look/`): all story words right, the event's own scene in each, sixteen week tiles, no crosses. The story's picture and headline take about, in % of the screen:
+
+| Stars | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| A, the main story grows | 17 | 27 | 32 | 38 | 60 |
+| B, a front page a star | 19 | 43 | 43 | 47 | 52 |
+
+(Haiku's estimates.) B's 2, 3 and 4 differ by the headline (plain, large dark red, cream on a black band), hardly by size. In the pictures only: B marks the 15th tile on the papers of 1, 2 and 4 stars; the adverts' lines are small.
+
+## Verdict

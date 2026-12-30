@@ -1485,7 +1485,7 @@ The designer, verbatim: "btw add todo when haiku later does the sprite pass to d
 
 ## FT-172 — v6: a huge number of background stories for the game without AI
 
-**Status:** done, all 47,880 (D-1103 points 3972, 3973, E-0761 `final/`) · **Reported:** 2026-12-29 (D-1103 point 3689)
+**Status:** done, accepted, all 47,880 (D-1103 points 3972, 3973, 3999, E-0761 `final/`) · **Reported:** 2026-12-29 (D-1103 point 3689)
 
 The designer, verbatim: "btw add todo: we want for the offline version a HUGE number of background stories yea?"
 

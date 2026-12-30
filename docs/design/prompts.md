@@ -277,7 +277,7 @@ A new archetype, background, foe type, fighting style, good, relic kind, locatio
 
 For a text that tells what happened to someone, deal **who they are** (the facts the engine rolled) and **a loose theme of three vague parts** (what happened; who or what it involved; how it turned out), each from its own list of 500, and ask for a one-line summary before the text in the same call. Loose keywords alone came back as a list, fixed story beats as a stitched drama, and whole ready-made situations did not fit the person; a fourth part, or a part that is a whole sentence, is quoted back. "As a game wiki would write it" gives plain words.
 
-## 4d. Background stories for the game without AI: how they are made (accepted, D-1103 point 3962)
+## 4d. Background stories for the game without AI: how they are made (accepted, D-1103 points 3962, 3972; all written, point 3999)
 
 The unit's page ends with a story read after one sentence that is already there, the picture's own line ("Jasper is an eager Slavic apprentice ranger who ..."), which is used unchanged.
 
