@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Scholar under a lion": ("A tall, strong dragonkin man in a scholar's long coat, sitting among broken bricks with a fallen stone lion across his legs, calmly drawing it in his sketchbook.", "A tall, strong dragonkin man in a scholar's long coat stands beside a fallen stone lion with a big smile, dusty, his sketchbook under his arm.", None),
+ "Scholar under a lion": ("A tall, broad-shouldered dragonkin man of about fifty with a full grey beard and a lined face, in a scholar's long coat, buried from the waist down under a heap of broken bricks and a big fallen stone lion that lies on top of the heap in front of him. Only his upper body looks out behind the lion's back. Calmly he draws the lion in his sketchbook.", "The tall, broad-shouldered dragonkin man of about fifty with the full grey beard, in a scholar's long coat stands beside a fallen stone lion with a big smile, dusty, his sketchbook under his arm.", None),
  "Jewel thief with an eyeglass": ("An elegant elf woman with pinned-up silver hair, in a long velvet coat, an eyeglass in one eye, kneeling at a fallen stone king's head and prising the big ruby out of its crown.", "An elegant elf woman with pinned-up silver hair, in a long velvet coat, sits against a fallen stone king's head, roped tightly from her shoulders to her knees. The big ruby is back in its crown.", None),
 }

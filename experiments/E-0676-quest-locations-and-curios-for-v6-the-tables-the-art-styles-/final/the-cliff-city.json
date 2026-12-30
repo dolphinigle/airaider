@@ -213,7 +213,17 @@
     "Canyon corn field",
     "Round meeting room"
    ],
-   "after": "She sits up laughing beside the dry bowl, the rattle high in the air."
+   "after": "She sits up laughing beside the dry bowl, the rattle high in the air.",
+   "other": {
+    "sex": "man",
+    "name": "Failed rain dancer",
+    "concept": "A wolfkin man in a costume of blue feathers, sitting sadly beside a dry clay bowl with a rattle in his lap.",
+    "skills": [
+     "tells him that a company on the march loves dry weather",
+     "offers him good pay for bringing the sunshine along"
+    ],
+    "after": "He sits up laughing beside the dry bowl, the rattle high in the air."
+   }
   },
   {
    "name": "Boastful knot maker",
@@ -239,7 +249,17 @@
     "Stair cleft"
    ],
    "after": "He sits tied to the post with all his own ropes, his hands behind it, and his grin is gone.",
-   "classic": "tied to a post"
+   "classic": "tied to a post",
+   "other": {
+    "sex": "woman",
+    "name": "Boastful knot maker",
+    "concept": "A grinning warrior woman in red body paint, sitting against a painted post with coils of rope around her neck, showing off an enormous knot.",
+    "skills": [
+     "bets her ten coins that she cannot get free if she is tied to the post",
+     "tries a new knot out on her, and it does not come open again"
+    ],
+    "after": "She sits tied to the post with all her own ropes, her hands behind it, and her grin is gone."
+   }
   },
   {
    "name": "Rock full of turquoise",

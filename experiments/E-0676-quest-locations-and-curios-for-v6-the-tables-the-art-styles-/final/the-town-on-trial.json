@@ -214,7 +214,17 @@
     "Firewood yard"
    ],
    "after": "She sits on top of the open stocks, swinging her feet and laughing.",
-   "classic": "person in the stocks"
+   "classic": "person in the stocks",
+   "other": {
+    "sex": "man",
+    "name": "Man in the stocks",
+    "concept": "A catfolk man sitting with both feet locked in wooden stocks, a tomato on his head, sticking out his tongue.",
+    "skills": [
+     "lifts the heavy upper beam off its pegs",
+     "breaks the lock off the beam with a chisel"
+    ],
+    "after": "He sits on top of the open stocks, swinging his feet and laughing."
+   }
   },
   {
    "name": "Corrupt judge",
@@ -240,7 +250,17 @@
     "Betting tavern"
    ],
    "after": "He sits sourly in his high chair, his hands tied with a red bell rope and his wig back to front over his eyes.",
-   "classic": "corrupt judge"
+   "classic": "corrupt judge",
+   "other": {
+    "sex": "woman",
+    "name": "Corrupt judge",
+    "concept": "A dragonkin woman, a judge in a black robe and a curly white wig, sitting in a high chair and counting a bag of bribes.",
+    "skills": [
+     "holds court over her on the spot, and finds her guilty",
+     "reads her the law against bribes, and she has to find herself guilty"
+    ],
+    "after": "She sits sourly in her high chair, her hands tied with a red bell rope and her wig back to front over her eyes."
+   }
   },
   {
    "name": "Stake that will not burn",

@@ -156,7 +156,17 @@
     "Pawn store",
     "Waiting hall"
    ],
-   "after": "She stands in front of the shelf with her helmet under her arm and tears the paper label in two, laughing."
+   "after": "She stands in front of the shelf with her helmet under her arm and tears the paper label in two, laughing.",
+   "other": {
+    "sex": "man",
+    "name": "Pawned knight",
+    "concept": "A gallant man in full armour, sitting on a low shelf with a price label on his wrist, reaching out to the squad for help.",
+    "skills": [
+     "pays back the few coins that his lord borrowed for him",
+     "swaps his label with that of a cheap candlestick, and buys him"
+    ],
+    "after": "He stands in front of the shelf with his helmet under his arm and tears the paper label in two, laughing."
+   }
   },
   {
    "name": "Burglar in a chest",
@@ -188,6 +198,16 @@
     "title": "A catkin woman in a big treasure chest.",
     "before": "a grown catkin woman with a cunning human face, grey cat ears, short dark grey hair and a long grey striped tail, in a close black jacket and trousers with an iron climbing hook on her belt, kneeling inside a huge open wooden chest, both arms in shining gold coins up to her elbows. A short stick props up the heavy lid behind her.",
     "after": "the same huge chest, its lid down on her back and nearly shut, a thick iron chain wound around chest and lid. The same woman with the same face and hair looks out from under the lid with a sour face and flat ears, her two hands, tied together with rope, sticking out over the edge beside her chin."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Burglar in a chest",
+    "concept": "A black-furred catfolk man with a climbing hook on his belt, kneeling inside a big open chest, gold up to his elbows.",
+    "skills": [
+     "creeps up even more quietly and shuts the lid on him",
+     "pulls away the stick that holds the lid, and it falls on his back"
+    ],
+    "after": "The chest is chained nearly shut, and his sour face, flat ears and roped hands look out from under the lid."
    },
    "height": null
   },

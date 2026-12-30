@@ -212,7 +212,17 @@
     "Court of marble dancers"
    ],
    "after": "He stands on both feet with a big smile and clear eyes, the broken collar in his raised hand.",
-   "classic": "dancer"
+   "classic": "dancer",
+   "other": {
+    "sex": "woman",
+    "name": "Spellbound dancer",
+    "concept": "An elf woman in a dancer's silk clothes and a glowing collar, standing stiffly on one leg with blank purple eyes.",
+    "skills": [
+     "dances the dance to its end with her, and the spell ends too",
+     "frees her mind with a holy light"
+    ],
+    "after": "She stands on both feet with a big smile and clear eyes, the broken collar in her raised hand."
+   }
   },
   {
    "name": "Enchantress with glowing eyes",
@@ -238,7 +248,17 @@
     "Staircase of lamps"
    ],
    "after": "She sits on the stool blindfolded and gagged with her own purple veil, her wrists tied with silk and her nose in the air.",
-   "classic": "blindfold and cloth gag"
+   "classic": "blindfold and cloth gag",
+   "other": {
+    "sex": "man",
+    "name": "Enchanter with glowing eyes",
+    "concept": "A dragonkin man in black velvet and a long purple scarf on a stool, practising his spells with glowing eyes and whispering lips.",
+    "skills": [
+     "creeps up and ties his scarf over his eyes and mouth, then his wrists",
+     "holds up a mirror, so that his own spell stuns him, then ties him up"
+    ],
+    "after": "He sits on the stool blindfolded and gagged with his own purple scarf, his wrists tied with silk and his nose in the air."
+   }
   },
   {
    "name": "Silk moth tree",

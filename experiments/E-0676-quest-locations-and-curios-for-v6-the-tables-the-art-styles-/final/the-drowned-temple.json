@@ -212,7 +212,17 @@
     "Coral-grown temple front",
     "Sunlit broken dome"
    ],
-   "after": "He stands on the stone block with his arms in the air, laughing, the broken chain at his feet and his tie undone."
+   "after": "He stands on the stone block with his arms in the air, laughing, the broken chain at his feet and his tie undone.",
+   "other": {
+    "sex": "woman",
+    "name": "Unwilling bride",
+    "concept": "A beautiful woman in a wedding dress, chained to a stone block by one foot until a sea prince comes to marry her.",
+    "skills": [
+     "cuts through the chain with a chisel",
+     "breaks the chain with one stroke"
+    ],
+    "after": "She stands on the stone block with her arms in the air, laughing, the broken chain at her feet and her veil hanging crooked."
+   }
   },
   {
    "name": "Temple thief at a barrel",
@@ -238,7 +248,17 @@
     "Stairs out of the sea"
    ],
    "after": "Only his sour face, his wet ears and his roped hands look out of the barrel, and his sack lies empty beside it.",
-   "classic": "in a barrel with the head out"
+   "classic": "in a barrel with the head out",
+   "other": {
+    "sex": "woman",
+    "name": "Temple thief at a barrel",
+    "concept": "A sneaky catfolk woman beside a big barrel of temple wine, stuffing golden cups and silver candlesticks into her sack.",
+    "skills": [
+     "creeps up behind her and tips her right in",
+     "picks her up by the belt and drops her into the barrel"
+    ],
+    "after": "Only her sour face, her wet ears and her roped hands look out of the barrel, and her sack lies empty beside it."
+   }
   },
   {
    "name": "Wave of sapphire",

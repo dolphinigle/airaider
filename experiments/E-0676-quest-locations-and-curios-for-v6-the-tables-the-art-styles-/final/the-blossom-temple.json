@@ -156,7 +156,17 @@
     "Red bridge pond"
    ],
    "after": "He sits there beaming, the bowl on his head like a cap and a bag on his back.",
-   "classic": "wandering monk"
+   "classic": "wandering monk",
+   "other": {
+    "sex": "woman",
+    "name": "Hungry wandering nun",
+    "concept": "A tall, strong orc nun with prayer beads as big as apples, turning her empty rice bowl upside down to look for one last grain.",
+    "skills": [
+     "fills her bowl with hot rice and vegetables",
+     "promises her three full bowls a day in the company"
+    ],
+    "after": "She sits there beaming, the bowl on her head like a cap and a bag on her back."
+   }
   },
   {
    "name": "Offering box thief",
@@ -181,7 +191,17 @@
     "Lane of wishes",
     "Incense coil hall"
    ],
-   "after": "She still kneels there hugging the box, her sleeves knotted behind it and her wrists roped, with a sour face."
+   "after": "She still kneels there hugging the box, her sleeves knotted behind it and her wrists roped, with a sour face.",
+   "other": {
+    "sex": "man",
+    "name": "Offering box thief",
+    "concept": "A catfolk man in a temple robe with very long sleeves, kneeling with both arms around a wooden offering box and shaking it.",
+    "skills": [
+     "creeps up and knots his long sleeves together behind the box",
+     "roars at him to stay just as he is"
+    ],
+    "after": "He still kneels there hugging the box, his sleeves knotted behind it and his wrists roped, with a sour face."
+   }
   },
   {
    "name": "Laughing stone monk",

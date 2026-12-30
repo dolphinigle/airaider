@@ -212,7 +212,17 @@
     "Fort courtyard"
    ],
    "after": "She salutes with a wide smile, her halberd over her shoulder and her feet in dry new boots.",
-   "classic": "last guard at the post"
+   "classic": "last guard at the post",
+   "other": {
+    "sex": "man",
+    "name": "Last guard on watch",
+    "concept": "A soaked orc man in a soldier's uniform, mussels growing on his boots, leaning tiredly on his halberd and smiling at the squad with hope.",
+    "skills": [
+     "relieves him of his duty with a proper salute",
+     "offers him a new post with pay, meals and dry boots"
+    ],
+    "after": "He salutes with a wide smile, his halberd over his shoulder and his feet in dry new boots."
+   }
   },
   {
    "name": "Traitor with pearls",
@@ -238,7 +248,17 @@
     "Fort courtyard"
    ],
    "after": "He sits on the barrel with a sour face, a small but very heavy anchor chained to both his wrists.",
-   "classic": "chained to an anchor"
+   "classic": "chained to an anchor",
+   "other": {
+    "sex": "woman",
+    "name": "Traitor with pearls",
+    "concept": "A dragonkin woman in an officer's coat, sitting on a barrel and counting the pearls she got for opening the gate.",
+    "skills": [
+     "roars the word traitor at her, and she drops the pearls and gives up",
+     "knocks her sword away before she can draw it"
+    ],
+    "after": "She sits on the barrel with a sour face, a small but very heavy anchor chained to both her wrists."
+   }
   },
   {
    "name": "Kraken's beak",

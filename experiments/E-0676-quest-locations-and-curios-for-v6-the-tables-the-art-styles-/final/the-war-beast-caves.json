@@ -213,7 +213,17 @@
     "Row of beast gates"
    ],
    "after": "He stands with one foot on the bucket, bandaged and laughing, his apron thrown away.",
-   "classic": "monster feeder"
+   "classic": "monster feeder",
+   "other": {
+    "sex": "woman",
+    "name": "Bitten beast feeder",
+    "concept": "A beautiful human woman with torn sleeves and bite marks on her arms, sitting exhausted on an upturned meat bucket.",
+    "skills": [
+     "cleans and bandages her arms",
+     "promises her comrades who do not bite"
+    ],
+    "after": "She stands with one foot on the bucket, bandaged and laughing, her apron thrown away."
+   }
   },
   {
    "name": "Beast keeper eating ham",
@@ -239,7 +249,17 @@
     "Pit ledge"
    ],
    "after": "She sits in the locked cage with a sour face, her shackled hands sticking out between the bars.",
-   "classic": "cage"
+   "classic": "cage",
+   "other": {
+    "sex": "man",
+    "name": "Beast keeper eating ham",
+    "concept": "An orc man in a keeper's leather vest, sitting in the straw of an open iron cage and eating the beasts' big ham himself.",
+    "skills": [
+     "creeps up, shackles his hands and locks the door",
+     "hammers the door shut while he chews, then shackles his hands through the bars"
+    ],
+    "after": "He sits in the locked cage with a sour face, his shackled hands sticking out between the bars."
+   }
   },
   {
    "name": "Half-filed beast horn",

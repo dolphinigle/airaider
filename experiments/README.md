@@ -639,4 +639,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0760](E-0760-throwaway-a-windows-game-built-on-this-linux-pc-and-started-/) | "THROWAWAY, a Windows game built on this Linux PC and started on the designer's other PC over the home network" | sim | done | "Yes: built here in 13 s, fetched in 6 s, ran at 58 pictures a second on the Windows PC, saved and reached this PC" | 2026-12-30 |
 | [E-0761](E-0761-background-stories-for-the-game-without-ai-three-for-every-d/) | Background stories for the game without AI: three for every drawn person | lab | running |  | 2026-12-30 |
 | [E-0762](E-0762-which-picture-each-archetype-and-disposition-gets-the-table-/) | Which picture each archetype and disposition gets: the table for v6 (B42) | lab | done | "Made for all 1,620 groups: 98% of the archetypes and dispositions get the best picture their group has, with equal shares; a new look joins with one command" | 2026-12-30 |
+| [E-0763](E-0763-328-new-characters-for-the-weak-spots-of-the-cast-246-mercs-/) | 328 new characters for the weak spots of the cast: 246 mercs and 82 thralls | sim | running |  | 2026-12-30 |
 <!-- index:end -->

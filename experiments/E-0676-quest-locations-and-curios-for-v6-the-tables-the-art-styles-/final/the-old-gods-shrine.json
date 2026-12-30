@@ -155,7 +155,17 @@
     "Slope of stone foxes",
     "Foot of the mossy stair"
    ],
-   "after": "She stands there laughing, a travel bag on her back and the dry leaves scattered around her feet."
+   "after": "She stands there laughing, a travel bag on her back and the dry leaves scattered around her feet.",
+   "other": {
+    "sex": "man",
+    "name": "Man paid with leaves",
+    "concept": "An unhappy elf man in travelling clothes on a stone, holding out his open purse for help, nothing but dry leaves falling out of it.",
+    "skills": [
+     "offers him good pay in real coins, and lets him bite on one",
+     "tells him that everybody has been fooled by a fox once"
+    ],
+    "after": "He stands there laughing, a travel bag on his back and the dry leaves scattered around his feet."
+   }
   },
   {
    "name": "Fox mask priestess",
@@ -181,7 +191,17 @@
     "Hidden fox shrine"
    ],
    "after": "She kneels there with the mask pushed up and a sour face, her neck and both wrists locked in a wooden yoke.",
-   "classic": "wooden yoke"
+   "classic": "wooden yoke",
+   "other": {
+    "sex": "man",
+    "name": "Fox mask priest",
+    "concept": "A sly man in a red robe and a white fox mask, kneeling at a whetstone and sharpening a long curved knife.",
+    "skills": [
+     "speaks in the voice of an old god, and he bows his neck for the yoke",
+     "roars at him until he drops the knife and bows his head"
+    ],
+    "after": "He kneels there with the mask pushed up and a sour face, his neck and both wrists locked in a wooden yoke."
+   }
   },
   {
    "name": "Offering bowl",

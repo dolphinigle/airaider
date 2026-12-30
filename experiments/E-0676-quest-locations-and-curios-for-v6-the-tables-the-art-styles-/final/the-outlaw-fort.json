@@ -211,7 +211,17 @@
     "Fort smithy",
     "Old dungeon"
    ],
-   "after": "He stands at the anvil with a broad smile and his hammer on his shoulder, the broken chain on the ground."
+   "after": "He stands at the anvil with a broad smile and his hammer on his shoulder, the broken chain on the ground.",
+   "other": {
+    "sex": "woman",
+    "name": "Chained blacksmith",
+    "concept": "A tall, strong woman in a leather apron, standing at an anvil with a heavy chain from her ankle to its foot.",
+    "skills": [
+     "cuts the chain on her own anvil",
+     "breaks the chain with one mighty blow"
+    ],
+    "after": "She stands at the anvil with a broad smile and her hammer on her shoulder, the broken chain on the ground."
+   }
   },
   {
    "name": "Gang boss",
@@ -237,7 +247,17 @@
     "Training yard"
    ],
    "after": "He stands tied to the wagon wheel with his arms and legs spread, his fur coat crooked and his face grumpy.",
-   "classic": "gang boss; tied to a wagon wheel"
+   "classic": "gang boss; tied to a wagon wheel",
+   "other": {
+    "sex": "woman",
+    "name": "Gang boss",
+    "concept": "A mighty orc woman in a stolen fur coat and gold chains, lounging against a big wagon wheel on a stand and picking her teeth.",
+    "skills": [
+     "tells her so calmly that her gang has run away that she gives up",
+     "roars at her until her knees shake"
+    ],
+    "after": "She stands tied to the wagon wheel with her arms and legs spread, her fur coat crooked and her face grumpy."
+   }
   },
   {
    "name": "Dragon skull",

@@ -221,7 +221,17 @@
     "Foot of the volcano"
    ],
    "after": "He sits on the rock with a wide grin and hugs his giant crossbow, which is whole again.",
-   "classic": "monster hunter"
+   "classic": "monster hunter",
+   "other": {
+    "sex": "woman",
+    "name": "Monster hunter",
+    "concept": "A wolfkin woman in leathers hung with claws and teeth, sitting on a rock with her giant crossbow broken in two.",
+    "skills": [
+     "puts the crossbow together again",
+     "knows every kind of crossbow and puts it together again"
+    ],
+    "after": "She sits on the rock with a wide grin and hugs her giant crossbow, which is whole again."
+   }
   },
   {
    "name": "Fire worshipper",
@@ -247,7 +257,17 @@
     "Foot of the volcano"
    ],
    "after": "She sits against the painted boulder with a sour face, a thick chain around her and the rock, her hands in irons.",
-   "classic": "chained to a boulder"
+   "classic": "chained to a boulder",
+   "other": {
+    "sex": "man",
+    "name": "Fire worshipper",
+    "concept": "A dragonkin man in a red robe with flame patterns, burning a straw knight before a boulder painted with a demon's face.",
+    "skills": [
+     "hides behind the boulder and speaks as the voice of the mountain, and he surrenders",
+     "roars at him until he gives himself up"
+    ],
+    "after": "He sits against the painted boulder with a sour face, a thick chain around him and the rock, his hands in irons."
+   }
   },
   {
    "name": "Glowing lava stone",

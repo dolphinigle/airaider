@@ -213,7 +213,17 @@
     "Sunken wooden fort"
    ],
    "after": "She sits on the bones and laughs, the spear over her shoulder and her travel bag packed.",
-   "classic": "monster hunter"
+   "classic": "monster hunter",
+   "other": {
+    "sex": "man",
+    "name": "Mammoth hunter",
+    "concept": "A man in hide armour, sitting lonely on a heap of mammoth bones with his spear, waving to the squad for help.",
+    "skills": [
+     "tells him that the last mammoth died a thousand years ago",
+     "promises him living monsters at the side of the squad"
+    ],
+    "after": "He sits on the bones and laughs, the spear over his shoulder and his travel bag packed."
+   }
   },
   {
    "name": "Bone faker",
@@ -238,7 +248,17 @@
     "Bone dealer's shed",
     "Tar diggers' huts"
    ],
-   "after": "She stands with both feet stuck in the tub of tar, her hands roped together and her face sour."
+   "after": "She stands with both feet stuck in the tub of tar, her hands roped together and her face sour.",
+   "other": {
+    "sex": "man",
+    "name": "Bone faker",
+    "concept": "An orc man beside an open tub of tar, gluing goat horns onto a horse's skull to sell it as a dragon's.",
+    "skills": [
+     "proves that the skull is a horse's, and he steps back into the tar in shame",
+     "roars so loudly that he jumps back into the tar"
+    ],
+    "after": "He stands with both feet stuck in the tub of tar, his hands roped together and his face sour."
+   }
   },
   {
    "name": "Black mammoth tusk",

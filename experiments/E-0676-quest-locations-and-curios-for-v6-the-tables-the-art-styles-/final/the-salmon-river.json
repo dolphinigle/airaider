@@ -219,7 +219,17 @@
     "Stony river bend"
    ],
    "after": "He sits there beaming, a bundle on a stick over his shoulder and the smoked salmon in his belt.",
-   "classic": "hermit"
+   "classic": "hermit",
+   "other": {
+    "sex": "woman",
+    "name": "Lonely river hermit",
+    "concept": "A strong woman hermit with very long, wild hair and a cloak of fish skins, kneeling beside her packed bundle, begging the squad to take her along.",
+    "skills": [
+     "listens to all of it, and offers her good pay and better listeners",
+     "tells her that the company sits around one fire every night"
+    ],
+    "after": "She sits there beaming, a bundle on a stick over her shoulder and the smoked salmon in her belt."
+   }
   },
   {
    "name": "Catfolk salmon thief",
@@ -245,7 +255,17 @@
     "Willow fish fence"
    ],
    "after": "She sits wrapped tightly in a fishing net, her hands tied and her ears flat, with a heap of salmon beside her.",
-   "classic": "wrapped in a net"
+   "classic": "wrapped in a net",
+   "other": {
+    "sex": "man",
+    "name": "Catfolk salmon thief",
+    "concept": "A catfolk man in a long buttoned coat, trying to look innocent, with silver fish tails sticking out of it everywhere.",
+    "skills": [
+     "whips a bowl of sweet cream, and he follows the smell right into a net",
+     "barks like a huge dog, and he jumps right into a net"
+    ],
+    "after": "He sits wrapped tightly in a fishing net, his hands tied and his ears flat, with a heap of salmon beside him."
+   }
   },
   {
    "name": "Giant fish hook",

@@ -220,6 +220,16 @@
     "before": "a grown catkin woman with a tired human face, orange cat ears, untidy long orange hair and an orange striped tail, in a plain grey dress with rolled-up sleeves, kneeling beside a waist-high heap of yellow sand. She holds one grain in a pair of small tweezers over a tall glass jar, and looks up as if she begged for help.",
     "after": "the same woman with the same face, hair and dress, sitting on top of the same heap of sand and laughing, her arms thrown up, the glass jar turned over beside her with its sand running out onto the heap."
    },
+   "other": {
+    "sex": "man",
+    "name": "Man counting sand",
+    "concept": "A tired catfolk man at a heap of sand, counting the grains into a jar with tweezers and looking up at the squad for help.",
+    "skills": [
+     "tells him that his punishment is over, as of now",
+     "offers him work that is paid and has an end"
+    ],
+    "after": "He sits on top of the heap of sand and laughs, the jar turned over beside him."
+   },
    "height": null
   },
   {
@@ -247,7 +257,17 @@
     "Gull terrace"
    ],
    "after": "He stands with his neck and both wrists locked in a wooden yoke, the half-bald goose sitting proudly at his feet.",
-   "classic": "wooden yoke"
+   "classic": "wooden yoke",
+   "other": {
+    "sex": "woman",
+    "name": "Feather seller",
+    "concept": "A sly woman with a tray of white feathers that she sells as angels' feathers, and a half-bald goose under her arm.",
+    "skills": [
+     "roars at her to put down the tray and the goose",
+     "speaks for the goose and demands every single feather back, until she gives up"
+    ],
+    "after": "She stands with her neck and both wrists locked in a wooden yoke, the half-bald goose sitting proudly at her feet."
+   }
   },
   {
    "name": "Shining sea thistle",

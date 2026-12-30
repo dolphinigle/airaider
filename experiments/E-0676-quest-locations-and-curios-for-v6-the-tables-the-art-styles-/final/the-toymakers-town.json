@@ -214,7 +214,17 @@
     "Little puppet theatre",
     "Carousel square"
    ],
-   "after": "She stands free and laughing with all the strings in her hand, and the wooden knight bows beside her."
+   "after": "She stands free and laughing with all the strings in her hand, and the wooden knight bows beside her.",
+   "other": {
+    "sex": "man",
+    "name": "Tangled puppeteer",
+    "concept": "A dragonkin man in a colourful waistcoat, hopelessly tangled in the strings of a wooden knight puppet as big as himself.",
+    "skills": [
+     "undoes the strings knot by knot",
+     "moves the puppet in a slow dance until the strings come free"
+    ],
+    "after": "He stands free and laughing with all the strings in his hand, and the wooden knight bows beside him."
+   }
   },
   {
    "name": "Thief with a doll",
@@ -239,7 +249,17 @@
     "Toy shop",
     "Doll workshop"
    ],
-   "after": "He sits sour-faced on the sack, tied up like a present with wide pink ribbon, his wrists too, a big bow on his chest."
+   "after": "He sits sour-faced on the sack, tied up like a present with wide pink ribbon, his wrists too, a big bow on his chest.",
+   "other": {
+    "sex": "woman",
+    "name": "Thief with a doll",
+    "concept": "A strong catfolk woman in a black mask, sitting on a sack of stolen toys and secretly combing a doll's hair.",
+    "skills": [
+     "promises to tell nobody about the doll if she gives herself up",
+     "scolds her like a strict teacher until she hangs her head"
+    ],
+    "after": "She sits sour-faced on the sack, tied up like a present with wide pink ribbon, her wrists too, a big bow on her chest."
+   }
   },
   {
    "name": "Unicorn hair rocking horse",

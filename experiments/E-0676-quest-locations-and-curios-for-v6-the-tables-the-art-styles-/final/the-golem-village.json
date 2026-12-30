@@ -212,7 +212,17 @@
     "Street of giant doors",
     "Golems' parlour"
    ],
-   "after": "She stands in front of the giant chair with her hands on her hips and laughs."
+   "after": "She stands in front of the giant chair with her hands on her hips and laughs.",
+   "other": {
+    "sex": "man",
+    "name": "Man on giant chair",
+    "concept": "A dragonkin man in travel armour, sitting on a stone chair that is higher than he is, unable to get down again.",
+    "skills": [
+     "builds him a ladder out of two poles and some rope",
+     "climbs up and lets him down on strong arms"
+    ],
+    "after": "He stands in front of the giant chair with his hands on his hips and laughs."
+   }
   },
   {
    "name": "Rune-binder at work",
@@ -237,7 +247,17 @@
     "Giant bench green",
     "Giant washing square"
    ],
-   "after": "The stone hand is closed around her like a fist, only her furious face and her roped hands looking out, her chisel on the ground."
+   "after": "The stone hand is closed around her like a fist, only her furious face and her roped hands looking out, her chisel on the ground.",
+   "other": {
+    "sex": "man",
+    "name": "Rune-binder at work",
+    "concept": "A grinning wolfkin man in a thick work coat, sitting in the open hand of a broken golem and carving glowing red runes into it.",
+    "skills": [
+     "reads the rune on its thumb aloud, and the stone hand closes",
+     "knocks the pin out of its wrist, and the stone fingers snap shut"
+    ],
+    "after": "The stone hand is closed around him like a fist, only his furious face and his roped hands looking out, his chisel on the ground."
+   }
   },
   {
    "name": "Crystal sunflower",

@@ -157,7 +157,17 @@
     "Galley rowing deck",
     "Ship's prison"
    ],
-   "after": "He stands beside the bench with a wide grin, the broken chain on the ground and an oar over his shoulder."
+   "after": "He stands beside the bench with a wide grin, the broken chain on the ground and an oar over his shoulder.",
+   "other": {
+    "sex": "woman",
+    "name": "Galley rower",
+    "concept": "A tall, mighty orc woman with strong arms, sitting on a rowing bench with one foot chained to it.",
+    "skills": [
+     "cuts the chain with hammer and chisel",
+     "tells her that she is strong enough to break that chain, and she does"
+    ],
+    "after": "She stands beside the bench with a wide grin, the broken chain on the ground and an oar over her shoulder."
+   }
   },
   {
    "name": "Slave trader",
@@ -190,6 +200,16 @@
     "title": "A wolfkin woman on a small cage.",
     "before": "a grown, elegant wolfkin woman with a woman's face, black wolf ears, a black tail and long, smooth black hair, in a rich dark fur coat over a red dress and heavy gold chains, sitting with crossed legs on a low, empty iron cage. With a cold smile she ticks off lines on a very long paper list with a red feather pen.",
     "after": "the same woman with the same face, ears, hair and fur coat, sitting on the same low cage with a sour face, iron shackles with a short chain around her wrists and another pair around her ankles, a blank paper price tag hanging on a string around her neck."
+   },
+   "other": {
+    "sex": "man",
+    "name": "Slave trader",
+    "concept": "A wolfkin man in rich furs and gold chains, sitting on a small cage and ticking off a long list of people.",
+    "skills": [
+     "roars at him to put his hands out",
+     "barks like a harbour captain that his papers are false, and he holds out his hands"
+    ],
+    "after": "He sits on the cage with a sour face, shackled hand and foot, one of his own price tags around his neck."
    },
    "height": null
   },

@@ -212,7 +212,17 @@
     "Room with a sea wall",
     "Merfolk's shell market"
    ],
-   "after": "He stands in front of the open bowl, stretching his arms with a happy laugh, the tiny castle under one arm."
+   "after": "He stands in front of the open bowl, stretching his arms with a happy laugh, the tiny castle under one arm.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman in a fish bowl",
+    "concept": "An elf woman sitting in a giant round glass bowl with sand and a tiny castle, kept as a pet by the merfolk.",
+    "skills": [
+     "breaks the glass open with one blow",
+     "cuts a round door into the glass"
+    ],
+    "after": "She stands in front of the open bowl, stretching her arms with a happy laugh, the tiny castle under one arm."
+   }
   },
   {
    "name": "Greedy treasure diver",
@@ -238,7 +248,17 @@
     "Jar storehouse"
    ],
    "after": "She sits wrapped up in her own net among the golden plates, her roped hands and her cross face sticking out.",
-   "classic": "wrapped in a net"
+   "classic": "wrapped in a net",
+   "other": {
+    "sex": "man",
+    "name": "Greedy treasure diver",
+    "concept": "A wolfkin man in a leather diving hood, kneeling and stuffing golden plates into a big net.",
+    "skills": [
+     "roars at him to climb into his own net",
+     "throws his own big net over him"
+    ],
+    "after": "He sits wrapped up in his own net among the golden plates, his roped hands and his cross face sticking out."
+   }
   },
   {
    "name": "Statue with coral hair",

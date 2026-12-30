@@ -213,7 +213,17 @@
     "Beach of stars",
     "Barnacle towers"
    ],
-   "after": "She proudly holds up the whole net, with a small bright star shining in it."
+   "after": "She proudly holds up the whole net, with a small bright star shining in it.",
+   "other": {
+    "sex": "man",
+    "name": "Star catcher",
+    "concept": "A dragonkin man with a long pole, looking crossly through the big burnt hole in his net, for the last star was too hot.",
+    "skills": [
+     "knots him a new net out of thread that does not burn",
+     "mends the net with fine iron wire"
+    ],
+    "after": "He proudly holds up the whole net, with a small bright star shining in it."
+   }
   },
   {
    "name": "Pirate steering the turtle",
@@ -238,7 +248,17 @@
     "Rim of the shell",
     "Shell plate fields"
    ],
-   "after": "She stands with both wrists roped to the wheel and her hat over her eyes, and the turtle swims on as before."
+   "after": "She stands with both wrists roped to the wheel and her hat over her eyes, and the turtle swims on as before.",
+   "other": {
+    "sex": "man",
+    "name": "Pirate steering the turtle",
+    "concept": "A proud orc man in a captain's hat, turning a ship's wheel on a post, quite sure that he is steering the turtle.",
+    "skills": [
+     "creeps up and ties his hands to the wheel",
+     "takes over as helmsman, and he is tied up before he notices"
+    ],
+    "after": "He stands with both wrists roped to the wheel and his hat over his eyes, and the turtle swims on as before."
+   }
   },
   {
    "name": "Loose shell plate",

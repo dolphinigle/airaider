@@ -156,7 +156,17 @@
     "Climbers' ladders"
    ],
    "after": "He stands under the straightened pine with a wide grin, a bit of rope still round his ankle.",
-   "classic": "rope snare"
+   "classic": "rope snare",
+   "other": {
+    "sex": "woman",
+    "name": "Woman in a rope snare",
+    "concept": "A catfolk woman in climbing clothes, hanging head down by one foot from a rope snare on a bent pine, her arms folded.",
+    "skills": [
+     "shoots through the rope, and she lands on her feet like a cat",
+     "knows such snares, and lets her down without a bump"
+    ],
+    "after": "She stands under the straightened pine with a wide grin, a bit of rope still round her ankle."
+   }
   },
   {
    "name": "Wasp tamer",
@@ -182,7 +192,17 @@
     "Clay nest ledge"
    ],
    "after": "She sits on the crate with a sour face, her wrists strapped together and the wasp saddle buckled to her own back.",
-   "classic": "animal tamer"
+   "classic": "animal tamer",
+   "other": {
+    "sex": "man",
+    "name": "Wasp tamer",
+    "concept": "A proud orc man in padded leather, sitting on a crate and polishing a riding saddle for a giant wasp.",
+    "skills": [
+     "asks him to show how the saddle fits, and he straps himself in",
+     "throws the saddle over him and pulls all the straps tight"
+    ],
+    "after": "He sits on the crate with a sour face, his wrists strapped together and the wasp saddle buckled to his own back."
+   }
   },
   {
    "name": "Paper-wrapped saint",

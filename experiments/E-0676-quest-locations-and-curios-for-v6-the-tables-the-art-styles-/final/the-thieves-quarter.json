@@ -214,7 +214,17 @@
     "Gambling cellar",
     "Slum yard"
    ],
-   "after": "She stands there laughing with a travel bag on her back and the company's own purse at her belt."
+   "after": "She stands there laughing with a travel bag on her back and the company's own purse at her belt.",
+   "other": {
+    "sex": "man",
+    "name": "Honest finder",
+    "concept": "A strong orc man, sitting on a crate and holding up a purse that he has found, patiently waiting for its owner.",
+    "skills": [
+     "tells him that the company needs one honest person to look after its purse",
+     "roars at the ten thieves who all call it theirs, and wins his friendship"
+    ],
+    "after": "He stands there laughing with a travel bag on his back and the company's own purse at his belt."
+   }
   },
   {
    "name": "Pickpocket",
@@ -241,7 +251,17 @@
     "Night market"
    ],
    "after": "She stands tied arm in arm to the dummy, her wrists roped together, with a sour face among all the little bells.",
-   "classic": "pickpocket"
+   "classic": "pickpocket",
+   "other": {
+    "sex": "man",
+    "name": "Pickpocket",
+    "concept": "A catfolk man in a patched cloak, practising on a dressed-up dummy hung with little bells, one careful hand in its pocket.",
+    "skills": [
+     "hides a snare in the pocket of the dummy and catches his hand in it",
+     "plays the dummy, and suddenly holds his hand tight in the pocket"
+    ],
+    "after": "He stands tied arm in arm to the dummy, his wrists roped together, with a sour face among all the little bells."
+   }
   },
   {
    "name": "Stuffed unicorn",

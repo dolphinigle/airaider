@@ -219,6 +219,16 @@
     "before": "a grown, slim catkin woman with a woman's face, white cat ears, a white tail and short curly brown hair, brass goggles pushed up on her head, in an oil-stained yellow shirt and leather overalls. She kneels and holds her head in both hands in despair, before a brass riding machine like a big bird: a saddle on a round body with one long jointed leg. It has toppled over and lies on its side, and its other leg lies loose beside it.",
     "after": "the same woman with the same face, ears, hair and clothes, standing and throwing both arms up in the air with a jubilant laugh. The same brass riding machine stands upright beside her on both its long jointed legs, its saddle as high as her head."
    },
+   "other": {
+    "sex": "man",
+    "name": "Inventor with broken machine",
+    "concept": "A catfolk man with goggles on his head, kneeling in despair before a two-legged riding machine that has lost one leg.",
+    "skills": [
+     "fits the leg back on and tightens the screws",
+     "cheers him on until he finds the mistake himself"
+    ],
+    "after": "The machine stands on both legs, and he stands beside it with both arms in the air."
+   },
    "height": null
   },
   {
@@ -245,7 +255,17 @@
     "Giant's tool room"
    ],
    "after": "He kneels beside the stack with roped hands, drooping ears and one of the heavy bronze nuts around his neck.",
-   "classic": "roped hands"
+   "classic": "roped hands",
+   "other": {
+    "sex": "woman",
+    "name": "Bronze thief",
+    "concept": "A masked wolfkin woman roping up a stack of stolen bronze nuts as big as horse collars and glancing guiltily over her shoulder.",
+    "skills": [
+     "cracks both fists in front of her nose until she gives up",
+     "drops one of the heavy nuts over her head like a collar"
+    ],
+    "after": "She kneels beside the stack with roped hands, drooping ears and one of the heavy bronze nuts around her neck."
+   }
   },
   {
    "name": "Red crystal lens",

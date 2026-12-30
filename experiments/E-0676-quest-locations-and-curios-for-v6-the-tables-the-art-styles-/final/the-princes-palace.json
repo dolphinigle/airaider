@@ -214,7 +214,17 @@
     "Stair of running water"
    ],
    "after": "He stands grinning in plain sailor's clothes and old boots, with nothing royal left on him.",
-   "classic": "prince in disguise"
+   "classic": "prince in disguise",
+   "other": {
+    "sex": "woman",
+    "name": "Princess in disguise",
+    "concept": "A beautiful woman in a gardener's apron and golden slippers, her crown bulging under her straw hat, who wants to see the world.",
+    "skills": [
+     "sews her a plain travelling coat out of old sailcloth",
+     "teaches her to dress, walk and spit like a real sailor"
+    ],
+    "after": "She stands grinning in plain sailor's clothes and old boots, with nothing royal left on her."
+   }
   },
   {
    "name": "Cheating tax collector",
@@ -240,7 +250,17 @@
     "Hall of islands"
    ],
    "after": "She stands rolled up in the blue carpet with a cord around it, her roped hands sticking out and her turban over one eye.",
-   "classic": "rolled in a carpet"
+   "classic": "rolled in a carpet",
+   "other": {
+    "sex": "man",
+    "name": "Cheating tax collector",
+    "concept": "A sly man in a rich green robe on a blue carpet, looking over his shoulder while he hides the prince's coins in his turban.",
+    "skills": [
+     "creeps up and rolls him up in his own carpet",
+     "finds a mistake in his sums, and rolls him up while he counts again"
+    ],
+    "after": "He stands rolled up in the blue carpet with a cord around it, his roped hands sticking out and his turban over one eye."
+   }
   },
   {
    "name": "Cracked giant pearl",

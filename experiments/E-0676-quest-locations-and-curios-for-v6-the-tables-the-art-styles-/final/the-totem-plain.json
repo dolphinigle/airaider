@@ -156,7 +156,17 @@
     "Stone spiral"
    ],
    "after": "She stands there laughing, one foot on the sledge, a big axe over her shoulder and the fur tied around her hips.",
-   "classic": "barbarian far from home"
+   "classic": "barbarian far from home",
+   "other": {
+    "sex": "man",
+    "name": "Lost barbarian",
+    "concept": "A huge barbarian man in white bear fur, sitting on a snow sledge in the middle of the dry plain and wiping his forehead.",
+    "skills": [
+     "gives him water and shows him how to live in this heat",
+     "offers him good pay and battles in cooler places"
+    ],
+    "after": "He stands there laughing, one foot on the sledge, a big axe over his shoulder and the fur tied around his hips."
+   }
   },
   {
    "name": "False voice of a totem",
@@ -182,7 +192,17 @@
     "Totem pole field"
    ],
    "after": "He sits tied with his back against the small totem, his wrists roped in front of him and his face sour.",
-   "classic": "false prophet"
+   "classic": "false prophet",
+   "other": {
+    "sex": "woman",
+    "name": "False voice of a totem",
+    "concept": "A woman in a cloak of chicken feathers, crouching behind a small totem and speaking through a tube into its hollow mouth.",
+    "skills": [
+     "asks the totem a question that every real spirit could answer, and she gives up",
+     "calls the totem's servant forward to be honoured, and proudly she comes out"
+    ],
+    "after": "She sits tied with her back against the small totem, her wrists roped in front of her and her face sour."
+   }
   },
   {
    "name": "Tumbleweed full of coins",

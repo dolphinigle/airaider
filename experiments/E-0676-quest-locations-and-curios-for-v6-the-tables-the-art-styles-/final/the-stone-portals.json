@@ -221,7 +221,17 @@
     "Gate carvers' cave"
    ],
    "after": "She stands there with a broad grin, holding the lantern up high like a treasure.",
-   "classic": "knight from another age"
+   "classic": "knight from another age",
+   "other": {
+    "sex": "man",
+    "name": "Warrior from the stone age",
+    "concept": "A strong man in furs and mammoth bones, a stone axe in his belt, holding a lantern upside down and beckoning to the squad.",
+    "skills": [
+     "talks to him in hunters' signs and invites him to the hunt",
+     "welcomes him like a chief and makes him a present of the lantern"
+    ],
+    "after": "He stands there with a broad grin, holding the lantern up high like a treasure."
+   }
   },
   {
    "name": "Fairy playing hide-and-seek",
@@ -246,7 +256,17 @@
     "Field of broken gates",
     "Path of little gates"
    ],
-   "after": "He sits at the foot of the stone, tied to it with a rope around his chest and wrists, and rolls his eyes."
+   "after": "He sits at the foot of the stone, tied to it with a rope around his chest and wrists, and rolls his eyes.",
+   "other": {
+    "sex": "woman",
+    "name": "Fairy playing hide-and-seek",
+    "concept": "A fairy lady with a dozen stolen purses on her belt, playing hide-and-seek, her face in her arms against a standing stone.",
+    "skills": [
+     "creeps up and ties her to the stone before she gets to a hundred",
+     "tells her firmly that she has lost, and a fairy must keep to the rules"
+    ],
+    "after": "She sits at the foot of the stone, tied to it with a rope around her chest and wrists, and rolls her eyes."
+   }
   },
   {
    "name": "Portal stone",

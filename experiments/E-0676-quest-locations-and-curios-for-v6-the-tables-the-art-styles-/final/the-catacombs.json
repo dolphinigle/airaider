@@ -220,6 +220,16 @@
     "before": "a grown, slender elf man with pointed ears and wavy chestnut hair, in a brown traveller's coat, green scarf and boots, sitting on the ground with his legs crossed, hopelessly tangled up from his neck to his feet in a very long red thread, loops of it around his arms, fingers, ears and boots. He looks up helplessly.",
     "after": "the same man with the same face, hair and clothes, sitting in the same place quite free, with a warm smile, a big, neat, round ball of red thread in his lap, both hands resting on it."
    },
+   "other": {
+    "sex": "woman",
+    "name": "Woman tangled in thread",
+    "concept": "An elf woman in traveller's clothes, sitting hopelessly tangled up in the long red thread that should have led her out.",
+    "skills": [
+     "finds the end of the thread and winds it all up",
+     "runs around her with the end of the thread until she is free"
+    ],
+    "after": "She sits there free and smiling, with a big neat ball of red thread in her lap."
+   },
    "height": null
   },
   {
@@ -246,7 +256,17 @@
     "Bone sorting room"
    ],
    "after": "She sits beside the basket with a cloth bag tied over her head and her roped hands in her lap.",
-   "classic": "hood over the head"
+   "classic": "hood over the head",
+   "other": {
+    "sex": "man",
+    "name": "Necromancer stealing skulls",
+    "concept": "A pale man in a black robe with jewellery of bones, stuffing the stolen skulls of the dead into a basket with a wicked grin.",
+    "skills": [
+     "creeps up and pulls a cloth bag over his head",
+     "makes the skull in his hands say hello, and pulls a bag over his head in his fright"
+    ],
+    "after": "He sits beside the basket with a cloth bag tied over his head and his roped hands in his lap."
+   }
   },
   {
    "name": "Glowing green bones",

@@ -213,7 +213,17 @@
     "Buffet hall",
     "Vampires' game room"
    ],
-   "after": "He stands there with a bare neck and a huge grin, the broken collar lying on his tray."
+   "after": "He stands there with a bare neck and a huge grin, the broken collar lying on his tray.",
+   "other": {
+    "sex": "woman",
+    "name": "Waitress in a collar",
+    "concept": "A towering, strong orc woman in a waitress's uniform that is far too small, an iron collar on her neck, holding a tray of tiny glasses.",
+    "skills": [
+     "cracks the collar open with a chisel",
+     "tells her that nobody owns her, and she tears the collar off"
+    ],
+    "after": "She stands there with a bare neck and a huge grin, the broken collar lying on her tray."
+   }
   },
   {
    "name": "Masked spy",
@@ -239,7 +249,17 @@
     "White flower terrace"
    ],
    "after": "She sits tied to the chair with a thick golden cord, her hands behind it, her mask pushed up and her face annoyed.",
-   "classic": "tied to a chair"
+   "classic": "tied to a chair",
+   "other": {
+    "sex": "man",
+    "name": "Masked spy",
+    "concept": "A man in a green tailcoat and a golden half-mask, sitting on a gilded chair and secretly writing in a notebook.",
+    "skills": [
+     "sneaks up and ties him to the chair with a curtain cord",
+     "roars at him to sit still while he is tied up"
+    ],
+    "after": "He sits tied to the chair with a thick golden cord, his hands behind it, his mask pushed up and his face annoyed."
+   }
   },
   {
    "name": "Red moon rock",

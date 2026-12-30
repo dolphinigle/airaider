@@ -221,7 +221,17 @@
     "Adventurers' guild hall",
     "Broken Lance tavern"
    ],
-   "after": "He sits there beaming with both thumbs up, the rucksack already on his back."
+   "after": "He sits there beaming with both thumbs up, the rucksack already on his back.",
+   "other": {
+    "sex": "woman",
+    "name": "Adventurer nobody picked",
+    "concept": "A tall, strong, shy dragonkin woman with a packed rucksack, sitting all alone in the middle of a bench made for five.",
+    "skills": [
+     "points at her and picks her first of all",
+     "offers her a place and a fair share of the gold"
+    ],
+    "after": "She sits there beaming with both thumbs up, the rucksack already on her back."
+   }
   },
   {
    "name": "Impostor knight",
@@ -248,7 +258,17 @@
     "Balcony square"
    ],
    "after": "He stands there sourly with his iron gloves chained together, a ball and chain at his foot and his moustache on the ground.",
-   "classic": "impostor knight"
+   "classic": "impostor knight",
+   "other": {
+    "sex": "woman",
+    "name": "Impostor knight",
+    "concept": "An orc woman with a crooked false moustache, squeezed into a knight's armour far too small for her, practising an elegant bow.",
+    "skills": [
+     "asks her for the name of her noble house, and she cannot think of one",
+     "offers to fit her armour, and chains her iron gloves together"
+    ],
+    "after": "She stands there sourly with her iron gloves chained together, a ball and chain at her foot and her moustache on the ground."
+   }
   },
   {
    "name": "Dragon's foot stand",

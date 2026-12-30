@@ -212,7 +212,17 @@
     "Rope shaft",
     "Dripping cave"
    ],
-   "after": "She stands free at the post, rolling up her sleeves with a grim smile, the ropes at her feet."
+   "after": "She stands free at the post, rolling up her sleeves with a grim smile, the ropes at her feet.",
+   "other": {
+    "sex": "man",
+    "name": "Tied customs officer",
+    "concept": "A dragonkin man in a smart blue officer's coat, tied to a wooden post with thick rope, and very angry about it.",
+    "skills": [
+     "knows the smugglers' knots and opens them all",
+     "cuts through the ropes with big scissors"
+    ],
+    "after": "He stands free at the post, rolling up his sleeves with a grim smile, the ropes at his feet."
+   }
   },
   {
    "name": "Smuggler",
@@ -238,7 +248,17 @@
     "Secret tavern cellar"
    ],
    "after": "He is stuck in the barrel, only his grumpy head and his roped hands looking out over the edge, straw in his hair.",
-   "classic": "smuggler; in a barrel with the head out"
+   "classic": "smuggler; in a barrel with the head out",
+   "other": {
+    "sex": "woman",
+    "name": "Smuggler",
+    "concept": "A catfolk woman in a striped blouse, standing beside a big open barrel and stuffing straw and bottles into it.",
+    "skills": [
+     "orders her into the barrel in the voice of a customs captain",
+     "picks her up and drops her into the barrel"
+    ],
+    "after": "She is stuck in the barrel, only her grumpy head and her roped hands looking out over the edge, straw in her hair."
+   }
   },
   {
    "name": "Red coral",

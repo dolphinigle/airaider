@@ -217,7 +217,17 @@
     "Sandy bedroom floor"
    ],
    "after": "She sits on the keg with her boots on and a grin, the wanted paper stuck in her hat.",
-   "classic": "bounty hunter"
+   "classic": "bounty hunter",
+   "other": {
+    "sex": "man",
+    "name": "Bounty hunter",
+    "concept": "A sunburnt man in a striped poncho and straw hat, sitting barefoot on a keg with a wanted paper and very sore feet.",
+    "skills": [
+     "puts a cool ointment on his feet and bandages them",
+     "offers him more money than the wanted paper does"
+    ],
+    "after": "He sits on the keg with his boots on and a grin, the wanted paper stuck in his hat."
+   }
   },
   {
    "name": "Gambler in a trough",
@@ -248,6 +258,16 @@
     "title": "An elf man in a dry horse trough.",
     "before": "a slim, handsome, grown elf man with pointed ears, sleek brown hair and a thin moustache, in a shiny green silk waistcoat over a white shirt, crouching inside a long wooden horse trough, which is dry. Four playing cards with red hearts and black spades are stuck in the band of his flat black hat, he hugs a heap of leather purses to his chest and peeks over the edge with a nervous look.",
     "after": "the same man with the same face, moustache and green silk waistcoat, sitting upright in the same trough with a gloomy face, without his hat and without the purses, his wrists tied together with rope in front of him, his boots resting on the end of the trough and roped fast to it."
+   },
+   "other": {
+    "sex": "woman",
+    "name": "Gambler in a trough",
+    "concept": "An elf woman in a silk waistcoat hiding in a dry horse trough, with aces in her hatband and other people's purses in her arms.",
+    "skills": [
+     "shoots the hat off her head, and she puts her hands up",
+     "calls her in the voices of three men she owes money, and she gives up"
+    ],
+    "after": "She sits in the trough with a gloomy face, her hands tied and her boots roped to its end."
    },
    "height": null
   },

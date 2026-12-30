@@ -213,7 +213,17 @@
     "Melted church"
    ],
    "after": "He sits on top of the heap of stones, laughing and showing off his strong arms.",
-   "classic": "person under rubble"
+   "classic": "person under rubble",
+   "other": {
+    "sex": "woman",
+    "name": "Woman under rubble",
+    "concept": "A dusty woman in a builder's apron, stuck under a heap of stones up to her waist, her chin in her hand.",
+    "skills": [
+     "lifts the heaviest stones off her",
+     "digs her out with a shovel"
+    ],
+    "after": "She sits on top of the heap of stones, laughing and showing off her strong arms."
+   }
   },
   {
    "name": "Looter with silver lump",
@@ -238,7 +248,17 @@
     "Broken bank",
     "Melted church"
    ],
-   "after": "She sits beside the lump of silver and sulks, both her wrists chained to one of its candlesticks."
+   "after": "She sits beside the lump of silver and sulks, both her wrists chained to one of its candlesticks.",
+   "other": {
+    "sex": "man",
+    "name": "Looter with silver lump",
+    "concept": "A grinning wolfkin man with a full sack of loot on his back, dragging away a big lump of silver candlesticks melted together.",
+    "skills": [
+     "arrests him in the name of the city",
+     "creeps up and chains his wrists to the lump that he will not let go"
+    ],
+    "after": "He sits beside the lump of silver and sulks, both his wrists chained to one of its candlesticks."
+   }
   },
   {
    "name": "Glass flower bush",

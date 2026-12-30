@@ -163,6 +163,16 @@
     "before": "a small wooden mine cart with iron bands on four little iron wheels, waist-high, heaped with coarse white salt. Out of the top of the heap look only two grey cat ears, a forehead with dark grey hair and two wide, frightened green eyes of a grown catfolk woman, the rest of her hidden in the salt.",
     "after": "the same mine cart in the same place, half full of salt, and in it stands a grown, slim catfolk woman with a woman's face, the same grey cat ears, dark grey hair and green eyes, in a plain brown work dress. She smiles widely and shakes the white salt out of her hair with both hands."
    },
+   "other": {
+    "sex": "man",
+    "name": "Runaway in the salt",
+    "concept": "A small mine cart heaped with salt, with a catfolk man's two cat ears and two frightened eyes looking out of the top.",
+    "skills": [
+     "shovels the salt away until he can climb out",
+     "whispers that he is safe with the company"
+    ],
+    "after": "A catfolk man stands in the cart with a wide smile, shaking the salt out of his hair and ears."
+   },
    "height": null
   },
   {
@@ -189,7 +199,17 @@
     "Salt pillar hall"
    ],
    "after": "He sits roped to the prop by his chest and wrists, looking up at the roof with a very worried face.",
-   "classic": "saboteur"
+   "classic": "saboteur",
+   "other": {
+    "sex": "woman",
+    "name": "Saboteur",
+    "concept": "An elf woman in black, kneeling at a thick wooden roof prop and sawing it through for a rival mine owner.",
+    "skills": [
+     "creeps up and ties her to the prop",
+     "throws a little salt on her head, and she thinks the roof is falling and begs for help"
+    ],
+    "after": "She sits roped to the prop by her chest and wrists, looking up at the roof with a very worried face."
+   }
   },
   {
    "name": "Pony with money bags",

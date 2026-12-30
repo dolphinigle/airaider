@@ -163,30 +163,7 @@
     "before": "a thick, round brass clock weight with a hook at its top, as tall as a person, standing upright on its flat bottom, with a long jagged crack down its front, out of which gold coins shine and a few have dropped to its foot.",
     "after": "the same brass weight standing in the same place, split wide open from top to bottom into two halves that lean apart, hollow and empty inside, with not one coin left."
    },
-   "height": 1.05,
-   "sources": [
-    {
-     "type": "glint",
-     "x": 0.44,
-     "y": 0.7,
-     "w": 0.3,
-     "h": 0.55,
-     "color": "#ffd966",
-     "strength": 2
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Mining",
-     "x": 0.5,
-     "y": 0.5
-    },
-    {
-     "skill": "Alchemy",
-     "x": 0.57,
-     "y": 0.36
-    }
-   ]
+   "height": 1.05
   },
   {
    "name": "Giant clock cat",
@@ -218,30 +195,7 @@
     "before": "a huge grey and black striped cat, as big as a cow, lying curled up on its belly around a small locked brass box, its front paws laid over the box, its head up and one round yellow eye open, the other eye shut. It wears a collar with a small golden clock face without numbers.",
     "after": "the same cat in the same place with the same collar, fast asleep, both eyes shut, its chin on its crossed paws, and no box anywhere."
    },
-   "height": 1.1,
-   "sources": [
-    {
-     "type": "breath",
-     "x": 0.13,
-     "y": 0.39,
-     "w": 0.03,
-     "h": 0.03,
-     "color": "#d8ecff",
-     "strength": 1
-    }
-   ],
-   "hits": [
-    {
-     "skill": "Animal Handling",
-     "x": 0.1,
-     "y": 0.34
-    },
-    {
-     "skill": "Cooking",
-     "x": 0.15,
-     "y": 0.42
-    }
-   ]
+   "height": 1.1
   },
   {
    "name": "Man dressed as cuckoo",
@@ -271,7 +225,18 @@
     "Giant clock face",
     "Golden star dial"
    ],
-   "after": "He stands there laughing in shirt and trousers, the feather costume in a heap beside the stool."
+   "after": "He stands there laughing in shirt and trousers, the feather costume in a heap beside the stool.",
+   "other": {
+    "sex": "woman",
+    "name": "Woman dressed as cuckoo",
+    "concept": "A strong woman in a homemade cuckoo costume, tired, on a stool, one hand on her sore throat, the other waving for help.",
+    "skills": [
+     "offers her good pay, and nights without a single cuckoo call",
+     "tells her that the hours will pass without her",
+     "calls the next twelve hours for her, so that she can leave"
+    ],
+    "after": "She stands there laughing in shirt and trousers, the feather costume in a heap beside the stool."
+   }
   },
   {
    "name": "Stern clock keeper",
@@ -297,7 +262,17 @@
     "Inside the clockwork"
    ],
    "after": "He sits tied to the chair with thick rope, his hands behind its back, looking sourly at the switched-off soldier beside him.",
-   "classic": "tied to a chair"
+   "classic": "tied to a chair",
+   "other": {
+    "sex": "woman",
+    "name": "Stern clock keeper",
+    "concept": "A stern woman with a tight dark bun and a high-collared black dress on a high-backed chair, winding up a clockwork soldier with a key.",
+    "skills": [
+     "asks her for the exact time, and ties her up while she works it out",
+     "growls in her ear that her time is up"
+    ],
+    "after": "She sits tied to the chair with thick rope, her hands behind its back, looking sourly at the switched-off soldier beside her."
+   }
   },
   {
    "name": "Fallen silver moon",

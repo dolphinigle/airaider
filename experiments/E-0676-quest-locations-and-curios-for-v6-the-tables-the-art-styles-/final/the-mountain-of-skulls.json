@@ -213,7 +213,17 @@
     "Slope of loose skulls",
     "Foot of skull mountain"
    ],
-   "after": "She stands on top of the heap of skulls with her hands on her hips, laughing."
+   "after": "She stands on top of the heap of skulls with her hands on her hips, laughing.",
+   "other": {
+    "sex": "man",
+    "name": "Scout among the skulls",
+    "concept": "A catfolk man in scout's clothes, stuck up to his waist in a heap of skulls, stretching out both hands to the squad for help.",
+    "skills": [
+     "tells him that he is among friends now, and has the whole squad pull him out",
+     "digs him out and gives him water and bread"
+    ],
+    "after": "He stands on top of the heap of skulls with his hands on his hips, laughing."
+   }
   },
   {
    "name": "Horned helmet thief",
@@ -239,7 +249,17 @@
     "Slope of loose skulls"
    ],
    "after": "She sits there with a sour mouth, the helmet down over her eyes, her hands and feet locked in shackles on one short chain.",
-   "classic": "shackled hand and foot"
+   "classic": "shackled hand and foot",
+   "other": {
+    "sex": "man",
+    "name": "Horned helmet thief",
+    "concept": "A wolfkin man in a leather coat, trying on a dead chief's horned helmet and stuffing five more of them into his sack.",
+    "skills": [
+     "offers to make the helmet fit, and jams it down over his eyes",
+     "roars like an angry dead chief, and he sits there stiff with fright"
+    ],
+    "after": "He sits there with a sour mouth, the helmet down over his eyes, his hands and feet locked in shackles on one short chain."
+   }
   },
   {
    "name": "Bone tree with red fruits",

@@ -156,7 +156,17 @@
     "Exam cells",
     "Palace post office"
    ],
-   "after": "She leans back and laughs, the brush behind her ear and the paper in two neat stacks beside her."
+   "after": "She leans back and laughs, the brush behind her ear and the paper in two neat stacks beside her.",
+   "other": {
+    "sex": "man",
+    "name": "Punished scribe",
+    "concept": "A man in a grey scribe's robe, kneeling at a low desk between towering piles of paper and looking up at the squad for help.",
+    "skills": [
+     "makes the brush write the rest by itself",
+     "offers him a post as the company's scribe, with better pay"
+    ],
+    "after": "He leans back and laughs, the brush behind his ear and the paper in two neat stacks beside him."
+   }
   },
   {
    "name": "Evil court adviser",
@@ -182,7 +192,17 @@
     "Court ladies' warm room"
    ],
    "after": "He kneels there blindfolded and gagged with cloth, his wrists roped and his moustache sticking out on both sides.",
-   "classic": "evil royal adviser; blindfold and cloth gag"
+   "classic": "evil royal adviser; blindfold and cloth gag",
+   "other": {
+    "sex": "woman",
+    "name": "Evil court adviser",
+    "concept": "A slim woman in black silk with long silver hairpins and green glowing eyes, kneeling and whispering a spell over a doll of the Empress.",
+    "skills": [
+     "creeps up and pulls cloths over her eyes and her mouth",
+     "announces the Empress, and she bows so low that she is easily tied up"
+    ],
+    "after": "She kneels there blindfolded and gagged with cloth, her wrists roped and her long hairpins sticking out on both sides."
+   }
   },
   {
    "name": "Red envelope tree",

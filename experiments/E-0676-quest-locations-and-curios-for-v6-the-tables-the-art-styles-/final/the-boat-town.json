@@ -221,6 +221,16 @@
     "before": "a huge, muscular grown orc man with green skin, small tusks and a bald head, bare-chested, in wide blue trousers with a red sash, sitting on a round wooden stool with a sad look and holding his two empty trouser pockets turned inside out. The front half of a blue sea monster with teeth and curling arms is tattooed on one side of his chest and stops exactly in the middle; the other side is bare.",
     "after": "the same man with the same face and trousers, standing upright in front of the same stool and flexing both arms with a beaming smile. The whole blue sea monster, from its teeth to its curled tail, now reaches across his entire chest."
    },
+   "other": {
+    "sex": "woman",
+    "name": "Half-tattooed woman",
+    "concept": "A tall, strong orc woman in a short top on a stool, with half a sea monster tattooed across her back and no money for the other half.",
+    "skills": [
+     "draws the missing half with ink and needle",
+     "welcomes her to the company, which pays for the missing half at once"
+    ],
+    "after": "She stands there with a whole sea monster across her back, flexing her arms and beaming over her shoulder."
+   },
    "height": null
   },
   {
@@ -247,7 +257,17 @@
     "Boat market"
    ],
    "after": "She stands in the barrel, only her cross face and her roped hands looking out, a cloth tentacle over her head.",
-   "classic": "in a barrel with the head out"
+   "classic": "in a barrel with the head out",
+   "other": {
+    "sex": "man",
+    "name": "False sea monster show",
+    "concept": "A sly dragonkin man beside a big barrel, waving a stuffed sea monster's arm with one hand and hiding stolen purses with the other.",
+    "skills": [
+     "roars so terribly that he takes it for a real sea monster and jumps into the barrel",
+     "picks him up and drops him into his own barrel"
+    ],
+    "after": "He stands in the barrel, only his cross face and his roped hands looking out, a cloth tentacle over his head."
+   }
   },
   {
    "name": "Giant crab's shell",

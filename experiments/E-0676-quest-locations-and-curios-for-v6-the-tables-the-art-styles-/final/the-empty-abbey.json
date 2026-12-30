@@ -220,6 +220,16 @@
     "before": "a grown, strong orc woman with green skin, small tusks and long black braids, in polished silver plate armour, kneeling on one knee, tears in her eyes, her hand on the arm of a knight that she has built out of snow: three thick balls of snow, one on another, with a bucket for a helmet, two pebble eyes, a wooden sword and twigs for arms.",
     "after": "the same woman with the same green skin, braids and silver armour, standing upright beside the same snow knight with a warm smile, a brown travel bag on her back, and shaking his twig hand goodbye."
    },
+   "other": {
+    "sex": "man",
+    "name": "Knight with snow knight",
+    "concept": "A lonely orc man in silver armour, kneeling with tears in his eyes beside a knight that he has built out of snow.",
+    "skills": [
+     "tells him that the company has comrades who do not melt",
+     "brings him a mug of hot spiced wine, and he gladly comes along"
+    ],
+    "after": "He stands beside the snow knight with a travel bag on his back, and shakes its twig hand goodbye with a smile."
+   },
    "height": null
   },
   {
@@ -246,7 +256,17 @@
     "Cold warming room"
    ],
    "after": "He stands there with his shoulders hanging, his hands roped and his hood tied down over his face, the bed sheet at his feet.",
-   "classic": "fake priest; hood over the head"
+   "classic": "fake priest; hood over the head",
+   "other": {
+    "sex": "woman",
+    "name": "Priestess with a fake ghost",
+    "concept": "A sly woman in a hooded priestess's robe, holding a bed sheet with painted eyes on a stick to frighten people out of their coins.",
+    "skills": [
+     "calls a real ghost to stand behind her, and she gives up trembling",
+     "roars at her to hold out her hands, and pulls the hood down"
+    ],
+    "after": "She stands there with her shoulders hanging, her hands roped and her hood tied down over her face, the bed sheet at her feet."
+   }
   },
   {
    "name": "Flame in the ice",

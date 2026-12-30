@@ -154,7 +154,17 @@
     "Path through high grass",
     "Field of small pagodas"
    ],
-   "after": "He sits there laughing, the abacus under his arm and a packed bag on his back."
+   "after": "He sits there laughing, the abacus under his arm and a packed bag on his back.",
+   "other": {
+    "sex": "woman",
+    "name": "Pagoda counter",
+    "concept": "A dragonkin woman on a camp stool, tangled up in long lists and a big abacus, looking to the squad for help.",
+    "skills": [
+     "tells her the right number out of an old book",
+     "tells her that the company needs somebody who counts so carefully"
+    ],
+    "after": "She sits there laughing, the abacus under her arm and a packed bag on her back."
+   }
   },
   {
    "name": "Roof dragon thief",
@@ -180,7 +190,17 @@
     "Leaning pagoda"
    ],
    "after": "She sits there with roped hands and a sour face, the stone dragon in her lap so that she cannot get up.",
-   "classic": "roped hands"
+   "classic": "roped hands",
+   "other": {
+    "sex": "man",
+    "name": "Roof dragon thief",
+    "concept": "An elf man in a black mask, sitting on the ground and tying a rope around a heavy stone dragon stolen from a pagoda's roof.",
+    "skills": [
+     "sets the stone dragon down in his lap and takes his rope",
+     "roars at him to hold out his hands and keep the dragon in his lap"
+    ],
+    "after": "He sits there with roped hands and a sour face, the stone dragon in his lap so that he cannot get up."
+   }
   },
   {
    "name": "Red lacquer chest",
