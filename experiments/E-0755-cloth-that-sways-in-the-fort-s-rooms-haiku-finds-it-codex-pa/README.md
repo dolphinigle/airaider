@@ -43,10 +43,32 @@ Embassy 4 (nine banners and the drapes between them, one row), Laundry 3 (15 of 
 - **Kinds:** `find.py list` asks every room once and gives each cloth a kind (`raw/list`); `find.py again ROOM..` looks at half a room at a time. 404 rooms read. 23 rooms whose text names banners have none in the picture (looked at twice).
 - **`plan.py` -> `plan.json`:** 44 rooms sway, 261 pieces: 27 faint, 10 light, 7 breeze. The rest hangs as curtains, or lies over something.
 
+**All of them (point 3906: "buildings and quest rooms go ahead i think"):**
+
+- **Fort rooms:** 44 have cloth that could sway; 6 are shut in the rock and have no wind, so 38 are done (`todo.txt`): 32 faint, 5 light, 1 breeze. `go.sh` does everything, log `raw/go.log`.
+- **Quest rooms:** 89 in `quest.json`, all open to the air: light, or breeze where the text is windy. `go-quest.sh [ids]`; `rooms.py` holds what differs (size, picture; the open sky is laid on magenta before Codex gets it). The first six: q347-r1 q087-r2 q192-r8 q004-r11 q191-r2 q057-r1; look at them before the rest.
+
+**The Gate (point 3908):** its painted flags are gone from the game's pictures, tiers 1 to 3, usual and winter: the paintings without cloth became the rooms. `gateflags.py` writes them and `v6/fort/rooms/flags.json`; the page shows the starting company flag there. The pictures with flags: the assets repo before this commit, and E-0691 `raw/final`.
+
+**The exact shape (`mask.py`, `go-mask.sh`):** the difference of the two paintings alone took bits of repainted wall along, and lost gold trim on a gold wall. So Codex paints the accepted room once more with the cloth flat green; that is the shape, the difference adds only a 6 px rim. Two pictures a room. `quest-all.sh ROOM..` does a quest room from start to end. **The last look is at the moving picture (`sway3.py`):** three moments in the room's own wind, half as hard again; what is BAD hangs still. The look at the edge (`look.py`) was far too strict: indoors the cloth moves 2 to 3 px. **Quest rooms:** only the eight biggest cloths (fourteen when it is washing); strings of little pennants smeared when they were taken down, so they stay as painted.
+
+**The fort rooms: done and ACCEPTED (point 3915: "looks fine on building, save it and record").** 34 rooms sway, 32 of them new: 107 of 127 looks clean, 18 a small flaw, 2 bad, both clean after one more green picture (Laundry 1 underground, Guild Hall 3). Laundry 4 stays still (its ribbon is too thin). The finished cuts: `raw/cut/<room>.json`.
+
+**Quest rooms: stopped (point 3917).** 18 were done; only q137-r12 (the shell ship) and q327-r1 (the fish sail) are kept. The list of 89 was far too wide: sway only where one great sail or flag is what the picture is about.
+
 ## Verdict
 
-The method holds. Waiting for the designer's eye.
+The method holds and the designer accepted it for the buildings (point 3915): two Codex paintings a room (without the cloth; with the cloth flat green), the cut from their difference, Haiku judging the moving picture.
 
 ## Next
 
-The 42 other rooms of `plan.json` on the designer's word, then their seasonal pictures. Quest rooms: 574 of 4,320 name some cloth, 126 as a main thing (E-0744 `flaglist.py`, `raw/flags.json`), 24 of them indoors; without windmills, nets, tents, canopies and such about 90 are left: proposed, not decided (point 3901). Lands: the same.
+- **In the game's media:** all 34 rooms, `v6/fort/cloth` (`cloth.json` says how to draw them), written by `export_cloth.py`.
+- Season pictures: 14 of these rooms have a winter one (`pasture-t4` spring and autumn too); they need the same two paintings before their cloth can move.
+- Quest rooms: only one named by the designer, or one great sail or flag as the picture's subject.
+
+## The Port's weather, two more rooms with the player's flag, great flags in quest rooms (points 3917, 3926; 30 December 2026)
+
+- **The Port, tier 1, usual and winter, a demo, waiting for the designer.** Nothing of the room is painted again: Codex colours the accepted picture in (sky magenta, water green, land outside blue), `portview.py` cuts the sky out by it and writes how much of the day falls on each point (`raw/port/<room>-out.png`). The page's `portplay.js` (E-0744) puts the land page's own sky behind, then lights land, sea and cave. What it took: water must lose its painted midday turquoise and take the horizon's colour, or every grey day and night looks pasted in; a lamp may light the cave, never the sea. The other tiers wait for the designer's word; the rooms in the game are unchanged.
+- **Gate 4 and Guild Hall 2 and 3** (`gateflags.py ROOM..`): in the game's rooms and `flags.json`. The Guild Hall's painted banners are out of `v6/fort/cloth`.
+- **Great flags:** `big.py` asked of 24 rooms how big the biggest cloth is and whether it is the picture's subject; eight were drawn, seven are on the page (`great.json`), waiting. Left out: q324-r10, whose ropes over the sail break when it moves.
+- **Mended in `cut.py`:** the pieces in front of a cloth were cut from the picture on its magenta backing, so sky pixels came along as coloured patches.

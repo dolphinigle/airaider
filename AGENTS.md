@@ -6,7 +6,7 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 
 > **v6 soundtrack work:** [music authoring and playback guide](v6/tools/music/README.md) (catalog, licensing, mastering, adding terrain or named-site music, export check).
 
-> **v6 sound effects:** [what plays when](docs/design/sound.md), then the [v6 sound guide](v6/tools/sound/README.md) (the data, the files, carrying v5's changes over).
+> **v6 sound effects:** [the core document](docs/design/sound.md) (interface and content apart), then the [v6 sound guide](v6/tools/sound/README.md) (the data, the files, carrying v5's changes over).
 
 > **v5 PROTOTYPE: build the core game only (designer, 2026-11-10: "rmb we are PROTOTYPING so we want the core game"; "u seem to forget that often").** Before adding anything ask: is it the core loop (base, quests, Prestige, Morale, the opening and the pressure to keep playing)? If not, cut it or leave it. Prefer changing one number to adding a rule, a rule to adding a system, and deleting to either. No polish, no chores for the player, no systems for later, no migrations, no new screens for edge cases. The smallest change that works; fun first. Agents: put this at the top of every v5 brief.
 
@@ -67,6 +67,7 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 - **Important and core design decisions** (a system's design or redesign, a plan with real trade-offs, balance levers and economy structure, a critique or review of a subtle result, "what should we do about X" when X changes how the game plays) go to a read-only Opus agent with a clear question and a word limit; it returns designs, rulings to recommend and test plans, never edits the repo or runs benches. Resume the same agent with SendMessage for follow-ups. **v5 decision briefs carry the PROTOTYPE banner too**: recommend core-game changes only, one number over a rule, and say why a number cannot do it when it asks for a rule. Keep decision agents for core questions only, not UI layout, mocks, copy or other detail work (the designer, 2026-11-13: "why fable for ui?").
 - **Opus also does the EXECUTING and the manual work**: writing code and tests, UI mocks and screens, benches, GUI scripts, asset generation, fact-finding reads, records upkeep, merges of agreed work.
 - Sonnet and Haiku stay the lab writer standing in for GPT (never judges).
+- **Haiku is for VISION only** (the designer, 2026-12-30, D-1103 point 3925: "you dont use haiku for this, haiku is for VISION, this is not vision", "pls record this principle this is not HAIKU work"). Looking at a picture is Haiku's; reading, sorting, labelling or tagging TEXT is Opus at low or medium effort (`claude -p --model opus --effort low`), many things in one call. In the game, text goes to the model that writes the poses.
 - A design is the designer's ruling only when they accept it (decision records); a decision agent's output is a recommendation that Claude records as `decided-by: claude` when the designer left it to Claude, and puts to the designer when it is a core design change.
 
 ## Briefing builders: how much checking a change needs (designer-approved 2026-11-11)

@@ -71,3 +71,5 @@ The designer on the demo: it is workable, but the style should be woodcut, like 
 - **The size:** a slider, 50% to 125% of the usual size. Looked at (Haiku) at both ends with the bat, the bear and the winged eye, on the long flag and the banner: inside the cloth every time; nearest the edge are the bear's feet at 125%.
 - **Saved:** `export.mjs` then `export.py` put the set into the assets repo `v6/flag` (100 emblems, 200 pattern masks, `flags.json`; 3 MB). `overview.py` builds the pictures in `docs/img/flag/` from those files alone.
 - Home of the rules: [flag-art.md](../../docs/design/flag-art.md).
+
+**The long banner (2026-12-30, D-1103 point 3909):** `patterns.js` paints a cloth of any length now: `K` says how many short banners long it is, and things repeat instead of stretching; the 200 older masks come out the same to the pixel. `export.mjs` and `export.py` write `-long.webp`; E-0755 `gateflags.py` hangs one, sheared on a slanted rod.

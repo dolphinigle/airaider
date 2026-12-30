@@ -1,8 +1,88 @@
 [
  {
+  "id": "guild-hall-t1",
+  "concept": "guild-hall-t1, as accepted, its hanging cloth taken down",
+  "artConcept": "Large yellow central banner; Yellow pennant, left; Cream pennant, left; Cream pennant, right; Yellow pennant, right gone; behind: red plank wall with spears; red plank wall"
+ },
+ {
+  "id": "contracts-office-t4",
+  "concept": "contracts-office-t4, as accepted, its hanging cloth taken down",
+  "artConcept": "blue and gold banner gone; behind: dark wooden table side and floor"
+ },
+ {
+  "id": "dormitory-t2",
+  "concept": "dormitory-t2, as accepted, its hanging cloth taken down",
+  "artConcept": "cream linen shirt; white towel with blue stripes; cream towel with yellow stripes; pale grey socks gone; behind: red painted stone wall"
+ },
+ {
+  "id": "embassy-t1",
+  "concept": "embassy-t1, as accepted, its hanging cloth taken down",
+  "artConcept": "blue sun banner; white stag banner, blue trim; red griffin banner; magenta fleur banner; black dragon banner; green tree banner; purple moon banner; teal star banner; blue wing banner; pink blossom white banner; purple emblem banner; white wave banner gone; behind: cream plaster wall above the room; cream plaster wall; cream plaster wall and green plant; cream plaster wall and globe"
+ },
+ {
+  "id": "embassy-t2",
+  "concept": "embassy-t2, as accepted, its hanging cloth taken down",
+  "artConcept": "Yellow elephant-emblem flag; Green lotus flag; Red sun flag; Blue lion flag; Teal star-pattern flag; White phoenix flag; White and blue wave flag; Purple crescent flag; Top-left camel desert tapestry; Red elephant tapestry; Blue floral banner; Patterned red-blue banner gone; behind: purple wall and pole tops; purple wall and green flag; purple wall and stone arch; purple wall"
+ },
+ {
+  "id": "embassy-t2-below",
+  "concept": "embassy-t2-below, as accepted, its hanging cloth taken down",
+  "artConcept": "Cream lotus flag; Red sun flag; Blue ship flag; Purple griffin flag; Blue koi flag; Green tree flag gone; behind: purple cave wall and lanterns; purple cave wall and arched doorways; purple cave wall; purple cave wall and lantern"
+ },
+ {
+  "id": "embassy-t3",
+  "concept": "embassy-t3, as accepted, its hanging cloth taken down",
+  "artConcept": "Blue and gold sun banner; White and red griffin banner; Green and gold tree banner; Purple unicorn banner; Red and black dragon banner; Light blue ship banner; Yellow and black boar banner; Teal and white trident banner; Cream and red rose banner; Orange and white phoenix banner; Blue and white mountain banner; Magenta and gold lotus banner; Crimson and gold fleur banner; Crimson and gold fleur banner; Small crimson fleur banner; Small crimson fleur banner gone; behind: crimson painted wall; crimson painted wall and stone arch; grey stone wall"
+ },
+ {
   "id": "embassy-t4",
   "concept": "embassy-t4, as accepted, its hanging cloth taken down",
   "artConcept": "Pale blue axes banner; Royal blue lion banner; Red cherry blossom banner; Yellow sun banner; Brown wolf banner; Purple golden key banner; Cream green tree banner; Dark red dragon banner; Green skull banner gone; behind: Blue painted wall with gold ornaments; Blue painted wall with gold trim"
+ },
+ {
+  "id": "embassy-t4-below",
+  "concept": "embassy-t4-below, as accepted, its hanging cloth taken down",
+  "artConcept": "Yellow sun banner; Light blue axes banner; Black dragon banner; Pale green tree banner; Brown wolf banner; Dark blue lion banner; Red flower banner; Dark green skull banner; Purple key banner gone; behind: blue wall with gold trim"
+ },
+ {
+  "id": "gate-t1",
+  "concept": "gate-t1, as accepted, its hanging cloth taken down",
+  "artConcept": "tattered pale blue cloth; tattered blue cloth; tattered pale blue cloth; tattered blue cloth gone; behind: wooden palisade fence posts and planks"
+ },
+ {
+  "id": "gate-t2",
+  "concept": "gate-t2, as accepted, its hanging cloth taken down",
+  "artConcept": "red and gold banner; red and gold banner gone; behind: green mossy stone wall"
+ },
+ {
+  "id": "gate-t3",
+  "concept": "gate-t3, as accepted, its hanging cloth taken down",
+  "artConcept": "red gold-trimmed wall banner (right); red gold-trimmed wall banner (left) gone; behind: blue stone brick wall"
+ },
+ {
+  "id": "guild-hall-t2",
+  "concept": "guild-hall-t2, as accepted, its hanging cloth taken down",
+  "artConcept": "yellow crossed-swords heraldic banner; dark blue star pennant left; dark blue star pennant right gone; behind: stone fireplace wall and mantel; dark blue wall with lanterns"
+ },
+ {
+  "id": "guild-hall-t3",
+  "concept": "guild-hall-t3, as accepted, its hanging cloth taken down",
+  "artConcept": "tall red gold banner; tall red gold banner; small red gold banner; red gold banner gone; behind: green stone wall"
+ },
+ {
+  "id": "kitchen-t2",
+  "concept": "kitchen-t2, as accepted, its hanging cloth taken down",
+  "artConcept": "crimson and gold crossed-swords banner gone; behind: stone fireplace hood and brick wall"
+ },
+ {
+  "id": "laundry-t1",
+  "concept": "laundry-t1, as accepted, its hanging cloth taken down",
+  "artConcept": "large white sheet; white sheet; blue linen shirt; red linen shirt; blue linen shirt; red linen shirt; white hand towel; white hand towel gone; behind: blue-grey sky and wooden railing; blue-grey sky and wooden pillar; blue-grey sky"
+ },
+ {
+  "id": "laundry-t1-below",
+  "concept": "laundry-t1-below, as accepted, its hanging cloth taken down",
+  "artConcept": "white hanging sheet; white hanging sheet; white hanging sheet; white hanging sheet; white hanging shirt; white hanging trousers; white hanging cloth; white hanging sheet; white hanging sheet; white hanging cloth; white hanging cloth; white hanging cloth; white hanging towel gone; behind: dark stone wall and rope line; dark stone wall; dark stone wall and wooden post; wooden table edge"
  },
  {
   "id": "laundry-t3",
@@ -10,8 +90,308 @@
   "artConcept": "White draped sheet; White draped sheet; White hanging sheet; White hanging sheet; White hanging sheet; Red linen shirt; Red linen shirt; Blue linen shirt; Red linen shirt; Yellow linen shirt; Yellow linen shirt; Yellow linen shirt; Red linen shirt; Red velvet robe; Cream embroidered robe; White hanging sheet gone; behind: arch and blue wall; pillar and balustrade; arch and stone pillar; white sheet; blue wall and arch; blue wall and clothes rack"
  },
  {
-  "id": "guild-hall-t1",
-  "concept": "guild-hall-t1, as accepted, its hanging cloth taken down",
-  "artConcept": "Large yellow central banner; Yellow pennant, left; Cream pennant, left; Cream pennant, right; Yellow pennant, right gone; behind: red plank wall with spears; red plank wall"
+  "id": "laundry-t4",
+  "concept": "laundry-t4, as accepted, its hanging cloth taken down",
+  "artConcept": "Pastel ribbon between posts gone; behind: pale blue backdrop and gold posts"
+ },
+ {
+  "id": "library-t2",
+  "concept": "library-t2, as accepted, its hanging cloth taken down",
+  "artConcept": "red banner with gold crossed swords; red banner with gold crossed swords gone; behind: red and blue bookshelves on the stone wall; red and gold bookshelves on the wall"
+ },
+ {
+  "id": "mage-tower-t1",
+  "concept": "mage-tower-t1, as accepted, its hanging cloth taken down",
+  "artConcept": "purple cloth with gold trim gone; behind: wooden cabinet and bookshelf below the table"
+ },
+ {
+  "id": "mage-tower-t3",
+  "concept": "mage-tower-t3, as accepted, its hanging cloth taken down",
+  "artConcept": "large blue compass banner; blue crescent moon banner; gold star banner; gold sunburst banner; blue compass rose banner; gold sigil banner; blue star banner; gold sun banner; gold circle banner; blue sigil banner; blue network banner; blue starburst banner; blue orb banner; gold rune banner gone; behind: pale blue sky and distant balcony railing; pale blue sky and blue starry wall"
+ },
+ {
+  "id": "market-t2-below",
+  "concept": "market-t2-below, as accepted, its hanging cloth taken down",
+  "artConcept": "red cloth hanging; tan and blue cloth hanging gone; behind: pottery shelf and stall wall; rug stall wall"
+ },
+ {
+  "id": "market-t3",
+  "concept": "market-t3, as accepted, its hanging cloth taken down",
+  "artConcept": "red velvet gold-fleur banner; red banner with crossed swords; purple banner with gold emblem; purple gold-emblem banner; blue gold-pattern banner; red gold-pattern banner edge gone; behind: wooden counter front and barrels; red painted wall with gold wheat sheaf; fabric bolts stacked on shelves; dark wooden counter and jars; wooden stall pillar and gold scrollwork; gold wagon wheel and stall wall"
+ },
+ {
+  "id": "pasture-t4",
+  "concept": "pasture-t4, as accepted, its hanging cloth taken down",
+  "artConcept": "pink red blue ribbons gone; behind: wooden ribbon rack and flowers"
+ },
+ {
+  "id": "port-t1",
+  "concept": "port-t1, as accepted, its hanging cloth taken down",
+  "artConcept": "cream banner with red crossed swords gone; behind: teal cave rock wall"
+ },
+ {
+  "id": "port-t3",
+  "concept": "port-t3, as accepted, its hanging cloth taken down",
+  "artConcept": "red upper sail; red lower sail gone; behind: teal cave rock wall and blue sky; teal cave rock wall and gangway sky"
+ },
+ {
+  "id": "prison-t2",
+  "concept": "prison-t2, as accepted, its hanging cloth taken down",
+  "artConcept": "torn cream-white cloth; red cloth with gold trim; blue-grey cloth gone; behind: mossy stone wall and wooden bunk rail"
+ },
+ {
+  "id": "scriptorium-t4",
+  "concept": "scriptorium-t4, as accepted, its hanging cloth taken down",
+  "artConcept": "red gold-fleur banner; gold fleur banner; blue gold-fleur banner; blue gold-fleur banner; blue gold-fleur banner gone; behind: illuminated book page and green forest; illuminated book page and forest scene; wooden desk and blue wall; wooden desk cabinet with arches"
+ },
+ {
+  "id": "shrine-t1",
+  "concept": "shrine-t1, as accepted, its hanging cloth taken down",
+  "artConcept": "red and yellow lower streamers; yellow ribbon on left arm; red ribbon on right arm; blue ribbon on right side gone; behind: brown tree trunk and mossy base; brown tree trunk and bark; pale blue-grey wall; brown tree trunk and pale wall"
+ },
+ {
+  "id": "shrine-t1-below",
+  "concept": "shrine-t1-below, as accepted, its hanging cloth taken down",
+  "artConcept": "red streaming ribbon right; white ribbon top centre; red ribbon sweeping top; blue ribbon hanging left; white ribbon hanging left; yellow ribbon hanging right; blue ribbon lower right; blue ribbon top bow; yellow ribbon streaming top; white ribbon lower tail gone; behind: carved tree trunk bark; dark leafy background and tree trunk; tree trunk bark; tree trunk and mossy roots; dark leafy background"
+ },
+ {
+  "id": "shrine-t2",
+  "concept": "shrine-t2, as accepted, its hanging cloth taken down",
+  "artConcept": "Blue and pink ribbons on right window; Blue and pink ribbons on left window gone; behind: sea view and stone balustrade"
+ },
+ {
+  "id": "shrine-t3",
+  "concept": "shrine-t3, as accepted, its hanging cloth taken down",
+  "artConcept": "white and gold wall banner; white and gold wall banner; white and gold fleur-de-lis banner; white and gold altar banner; white and gold altar banner gone; behind: blue painted wall; wooden table with carved legs; gold altar pillar and marble base"
+ },
+ {
+  "id": "smithy-t3",
+  "concept": "smithy-t3, as accepted, its hanging cloth taken down",
+  "artConcept": "crimson gold griffin banner; crimson gold griffin banner; crimson gold griffin banner; crimson gold griffin banner gone; behind: grey stone furnace chimney wall; purple brick wall"
+ },
+ {
+  "id": "tailor-t1-below",
+  "concept": "tailor-t1-below, as accepted, its hanging cloth taken down",
+  "artConcept": "large white draped swag; white hanging drape; cream white draped curtain gone; behind: dark maroon stone wall; dark maroon wall and lantern pillar; dark maroon cave wall"
+ },
+ {
+  "id": "tournament-grounds-t3",
+  "concept": "tournament-grounds-t3, as accepted, its hanging cloth taken down",
+  "artConcept": "large green pennant banner; large green pennant banner; green banner with gold trim; green banner with gold trim; green banner with gold medallions; green banner with gold medallions gone; behind: blue-grey sky and stone railing; grey stone pillar and blue sky"
+ },
+ {
+  "id": "war-room-t2",
+  "concept": "war-room-t2, as accepted, its hanging cloth taken down",
+  "artConcept": "red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole; red flag on pole gone; behind: green island and blue sea map; snowy mountains on the map; snowy mountain peaks on the map; blue sea and green land; green forest and blue water on map; green land and blue sea on map; blue sea and green coastline; green forest and river on map; blue sea and small green island; green plains and blue sea on map; grey mountain and green forest; blue sea and green island; brown volcano on the map; sandy desert and green land on map"
+ },
+ {
+  "id": "war-room-t4",
+  "concept": "war-room-t4, as accepted, its hanging cloth taken down",
+  "artConcept": "Purple dragon-marked flag; Blue and white griffin flag; White black-emblem flag; Green stag flag; Red griffin standard flag; Small red army pennant; Small red army pennant; Small red army pennant; Small red army pennant gone; behind: red panelled wall with gold trim; red panelled wall and lantern; red panelled wall and blue flag; red panelled wall; wooden desk and brick wall; red-clad soldiers and their banners"
+ },
+ {
+  "id": "watchtower-t1",
+  "concept": "watchtower-t1, as accepted, its hanging cloth taken down",
+  "artConcept": "red banner on golden pillar; red tattered banner on fence; red tattered banner on fence; white tattered banner on fence; white tattered banner on fence gone; behind: wooden pillar with gold trim; green wooden fence boards"
+ },
+ {
+  "id": "q087-r2",
+  "concept": "q087-r2, as accepted, its hanging cloth taken down",
+  "artConcept": "large white sheet; white sheets left cluster; white sheet upper right; white cloth middle right; white sheets right cluster; white sheet center left; white lace-edged cloth; blue striped shirt; blue striped shirt left; red socks lower pair; small white lace cloth; blue striped shirt small; red socks upper pair; white cloth far right; white cloth on shelf gone; behind: distant castle, trees and blue sky; brick building wall and blue sky; blue sky and spire; distant rooftops and brick chimneys; trees and distant rooftops; trees and castle towers; church spire and blue sky; blue sky and castle; green trees and castle; distant rooftops and trees; distant rooftops; blue sky and castle spire; blue sky and rooftops; brick wall and potted plant"
+ },
+ {
+  "id": "q004-r11",
+  "concept": "q004-r11, as accepted, its hanging cloth taken down",
+  "artConcept": "black sail with gold trim; black sail with gold trim; black sail with gold trim; red skull banner with gold trim gone; behind: blue sky and open air; wooden ship railing and sky"
+ },
+ {
+  "id": "gate-t1-winter",
+  "concept": "gate-t1-winter, as accepted, its hanging cloth taken down",
+  "artConcept": "tattered pale blue cloth; tattered blue cloth; tattered pale blue cloth; tattered blue cloth gone; behind: wooden palisade fence posts and planks"
+ },
+ {
+  "id": "gate-t2-winter",
+  "concept": "gate-t2-winter, as accepted, its hanging cloth taken down",
+  "artConcept": "red and gold banner; red and gold banner gone; behind: green mossy stone wall"
+ },
+ {
+  "id": "gate-t3-winter",
+  "concept": "gate-t3-winter, as accepted, its hanging cloth taken down",
+  "artConcept": "red gold-trimmed wall banner (right); red gold-trimmed wall banner (left) gone; behind: blue stone brick wall"
+ },
+ {
+  "id": "q057-r1",
+  "concept": "q057-r1, as accepted, its hanging cloth taken down",
+  "artConcept": "red banner with gold sakura crest; red banner with gold sakura crest; red flag with gold crest; red flag with gold crest gone; behind: grey stone wall with ivy; blue sky"
+ },
+ {
+  "id": "q347-r1",
+  "concept": "q347-r1, as accepted, its hanging cloth taken down",
+  "artConcept": "Red paw banner; Golden eagle banner; Red cloth strips on deer skull; Red streamer on pole; Blue crescent banner; Teal fish banner; Teal pennant ribbon gone; behind: wooden pole and tree trunk; wooden pole and pine forest; brown tree trunk bark; tree trunk and pine branches; wooden pole and pine trees; pale sky and pine branches"
+ },
+ {
+  "id": "q191-r2",
+  "concept": "q191-r2, as accepted, its hanging cloth taken down",
+  "artConcept": "red ribbon streamer embroidered; blue banner gold pattern; yellow ribbon streamer; red ribbon end embroidered; red blue ribbon ends; red banner gold pattern; blue red ribbon streamer gone; behind: birch tree trunk and leaves; sky and leafy tree canopy; birch tree trunk; birch tree trunk and grass; birch tree trunk and forest; forest trees and misty background; birch tree trunk and foliage"
+ },
+ {
+  "id": "q137-r12",
+  "concept": "q137-r12, as accepted, its hanging cloth taken down",
+  "artConcept": "large pale pink sail; pale pink rear sail; pale pink middle sail; red hanging banner with gold emblem gone; behind: pale blue sky and ship mast; white marble arcade wall and column"
+ },
+ {
+  "id": "q115-r1",
+  "concept": "q115-r1, as accepted, its hanging cloth taken down",
+  "artConcept": "white and gold flame banner; white and gold flame banner; white and gold flame banner; white and gold flame banner; white and gold flame banner; white and gold flame banner; white and gold flame banner gone; behind: pale blue sky and ruined stone arch; pale blue sky and gold-tipped spire; pale blue sky and distant ruins; pale blue sky and distant hills; grey hills and distant castle walls; tan hillside and distant ruins"
+ },
+ {
+  "id": "q289-r12",
+  "concept": "q289-r12, as accepted, its hanging cloth taken down",
+  "artConcept": "white ribbon swooping from right branch; white silver ribbon across trunk; white silver ribbon swooping left; white silver ribbons draped on trunk; white silver ribbon top right; white ribbon far right gone; behind: green branch leaves and sky; tree trunk and blue sky; green leafy branch and sky; brown tree trunk bark; green foliage and blue sky; green leaves and blue sky"
+ },
+ {
+  "id": "q325-r10",
+  "concept": "q325-r10, as accepted, its hanging cloth taken down",
+  "artConcept": "blue and white towel over crate gone; behind: wooden crate and rope net"
+ },
+ {
+  "id": "q164-r12",
+  "concept": "q164-r12, as accepted, its hanging cloth taken down",
+  "artConcept": "red sail with gold flame pattern; large red sail, top right; red sail corner, top right; red banner with gold chrysanthemum gone; behind: pale blue sky and rigging; pale blue sky; pale blue sky and ship railing"
+ },
+ {
+  "id": "q121-r7",
+  "concept": "q121-r7, as accepted, its hanging cloth taken down",
+  "artConcept": "pink and peach floral swag; blue patterned cloth; pink floral cloth on right; pink woven fabric on loom; yellow-orange cloth on top left; pink cloth top left; green cloth on rope; cream cloth on left; purple cloth on right; yarn hanks on rod; lavender cloth on chest gone; behind: grass, trees and sky; tree trunk and sky; trees and sky; loom frame and weaving threads; sky and tree branches; lilac tent canopy; sky and tree trunk; tree trunk; wooden stand and bamboo rack; wooden drawer chest"
+ },
+ {
+  "id": "q054-r2",
+  "concept": "q054-r2, as accepted, its hanging cloth taken down",
+  "artConcept": "tattered white sail left; tattered white sail right; tattered white sail centre gone; behind: blue-grey sky and distant rigging; pale blue sky and ropes; hazy sky and distant wrecked ship"
+ },
+ {
+  "id": "q327-r1",
+  "concept": "q327-r1, as accepted, its hanging cloth taken down",
+  "artConcept": "yellow koi fish banner; red hanging banner, left; red hanging banner, right; blue pennant flag, top left; blue pennant flag, top right; blue hanging banner, left gone; behind: blue sky, ship masts and harbor scene; blue sky and pagoda rooftops; blue sky and wooden mast; blue sky"
+ },
+ {
+  "id": "q028-r5",
+  "concept": "q028-r5, as accepted, its hanging cloth taken down",
+  "artConcept": "red gold pennant flag; red gold pennant flag; red gold pennant flag; red gold hanging banner gone; behind: pale blue sky; pale blue sky and mountains; grey metal dome wall"
+ },
+ {
+  "id": "q058-r12",
+  "concept": "q058-r12, as accepted, its hanging cloth taken down",
+  "artConcept": "red griffin banner center; red swag top right; red banner on right pillar; blue banner on left pillar; red swag top left; blue and red swag center top; red cloth behind blue banner; red and blue fringed drape upper left gone; behind: ruined arched wall and sky; pale blue sky and arched window; stone pillar and pale sky; wooden beam and pale sky; ruined stone wall and rubble; wooden beam and ruined wall"
+ },
+ {
+  "id": "q245-r7",
+  "concept": "q245-r7, as accepted, its hanging cloth taken down",
+  "artConcept": "white draped canopy; blue banner with gold emblem; cream towel with red stripes; blue cloth; blue banner with gold diamond gone; behind: pale sky and white tower; white wall and green vines; pale sky and wooden clothesline post; pale sky and wooden clothesline; grey wall and open sky"
+ },
+ {
+  "id": "q314-r12",
+  "concept": "q314-r12, as accepted, its hanging cloth taken down",
+  "artConcept": "red draped cloth, white symbol; red drape, gold tassel; red banner, white pattern; red banner, gold diamond; red banner, gold diamond gone; behind: blue sky and distant floating islands; blue sky and floating temple island; red-brown tent wall and pole; red-brown tent wall; red tent roof and gold ornaments"
+ },
+ {
+  "id": "q060-r8",
+  "concept": "q060-r8, as accepted, its hanging cloth taken down",
+  "artConcept": "blue gold-patterned drape; cream gold-patterned banner; blue compass-star pennant; blue gold-edged flag; blue compass-star banner; faint blue ribbon; faint cream drape gone; behind: gold railing and pale blue sky; stone arches and pale blue sky; stone arch and pale blue sky; pale blue sky and column; stone pillar and pale sky; stone arch and blue pillar; pale sky and stone arch"
+ },
+ {
+  "id": "q192-r8",
+  "concept": "q192-r8, as accepted, its hanging cloth taken down",
+  "artConcept": "large torn red banner; large torn blue banner; green and white tattered cloths on right gone; behind: pale sky and grey rocky peak face; grey rock cliff of right peak; grey rock face of right peak"
+ },
+ {
+  "id": "q254-r8",
+  "concept": "q254-r8, as accepted, its hanging cloth taken down",
+  "artConcept": "lavender purple washing gone; behind: pale sky and distant rooftops"
+ },
+ {
+  "id": "q295-r8",
+  "concept": "q295-r8, as accepted, its hanging cloth taken down",
+  "artConcept": "grey washing cloth on line; grey washing cloth on line; grey patterned banner on wall; grey washing cloth on line gone; behind: blue sky and tree foliage; clay wall of the right hut with handprints"
+ },
+ {
+  "id": "q197-r7",
+  "concept": "q197-r7, as accepted, its hanging cloth taken down",
+  "artConcept": "red bow ribbon tails; red bow ribbon tails; blue ribbon streamer; pink ribbon streamer; magenta pink ribbon; yellow ribbon pendant; yellow ribbon streamer; purple ribbon streamer gone; behind: white blossoming tree branches and sky; white blossoming tree branches; tree trunk and blossoms"
+ },
+ {
+  "id": "q261-r8",
+  "concept": "q261-r8, as accepted, its hanging cloth taken down",
+  "artConcept": "red dreamcatcher hanging banner gone; behind: moss-covered hut wall and thatched roof"
+ },
+ {
+  "id": "q005-r1",
+  "concept": "q005-r1, as accepted, its hanging cloth taken down",
+  "artConcept": "tattered red cloth on left pole; tattered red cloth on second pole; tattered red cloth on third pole; tattered red cloth on fourth pole gone; behind: desert dunes and ruined stone arches; sand dunes and stone rubble; sand dune and desert sky"
+ },
+ {
+  "id": "q337-r3",
+  "concept": "q337-r3, as accepted, its hanging cloth taken down",
+  "artConcept": "red and cream heraldic banner; cream and gold fleur banner; blue and gold fleur banner; cream and gold fleur banner; blue and gold fleur banner gone; behind: weathered wooden wall of the stand; wooden tower frame and blue-grey sky"
+ },
+ {
+  "id": "q192-r11",
+  "concept": "q192-r11, as accepted, its hanging cloth taken down",
+  "artConcept": "red and white draped silk scarves; multicolour ribbons on stupa; blue and gold vertical banner; blue and gold vertical banner; multicolour ribbons on stupa; multicolour ribbons on stupa gone; behind: stone pedestal and central fence railing; white stone stupa; gold pavilion and stone wall; stone staircase and red railing"
+ },
+ {
+  "id": "q076-r1",
+  "concept": "q076-r1, as accepted, its hanging cloth taken down",
+  "artConcept": "purple gold-trimmed banner gone; behind: pale blue sky and distant ruined columns"
+ },
+ {
+  "id": "q237-r11",
+  "concept": "q237-r11, as accepted, its hanging cloth taken down",
+  "artConcept": "blue and gold banner; red and gold banner; blue and gold banner gone; behind: stone wall with arched window; stone wall and arched window; blue sky and tree"
+ },
+ {
+  "id": "q234-r12",
+  "concept": "q234-r12, as accepted, its hanging cloth taken down",
+  "artConcept": "large golden sail with blossoms; golden sail with blossom pattern; small golden triangular sail; red banner with gold blossom; red banner with gold blossom; small red banner with gold pattern gone; behind: blue sky and rigging ropes; pale blue sky; pale blue sky and rigging; golden ship hull and carvings; wooden ship deck and railing; white arched stone bridge wall"
+ },
+ {
+  "id": "q185-r12",
+  "concept": "q185-r12, as accepted, its hanging cloth taken down",
+  "artConcept": "blue flag with gold star; blue hanging banner with star; blue cloth draped over pillar gone; behind: blue sky and distant desert; sandstone tower wall; stone wall pillar"
+ },
+ {
+  "id": "port-t1-view",
+  "concept": "port-t1, as accepted, turned into a guide",
+  "artConcept": "the sky outside the cave mouth flat magenta, all water flat green, the islands and cliffs outside flat blue; the cave as it is"
+ },
+ {
+  "id": "gate-t4-rods",
+  "concept": "gate-t4, as accepted, with two empty flag rods",
+  "artConcept": "one slim golden rod high on the green wall at the far left and one at the far right, nothing hanging from them"
+ },
+ {
+  "id": "q324-r10",
+  "concept": "q324-r10, as accepted, its hanging cloth taken down",
+  "artConcept": "White billowing ship sails; Red pennant on top pole; Red fleur-de-lis banner gone; behind: blue sky and rigging ropes; blue sky and rigging; white sail and rigging ropes"
+ },
+ {
+  "id": "q094-r3",
+  "concept": "q094-r3, as accepted, its hanging cloth taken down",
+  "artConcept": "torn grey-white sail; tattered grey sail; ragged grey sail; grey tattered cloth gone; behind: pale blue sky; wooden ship railing and deck wall"
+ },
+ {
+  "id": "q105-r11",
+  "concept": "q105-r11, as accepted, its hanging cloth taken down",
+  "artConcept": "tattered red sail; red pennant on right pole; red pennant on left pole; red draped swag with skull; red banner with gold emblem, far right gone; behind: blue sky and ship mast; blue sky; wooden rail and fence spikes; blue sky and wooden fence"
+ },
+ {
+  "id": "q316-r12",
+  "concept": "q316-r12, as accepted, its hanging cloth taken down",
+  "artConcept": "tall purple star banner; right purple star banner; second purple star banner gone; behind: pale blue sky and distant bridge arches; pale blue sky and white arched colonnade; pale blue sky and distant arches"
+ },
+ {
+  "id": "port-t1-winter-view",
+  "concept": "port-t1 in winter, as accepted, turned into a guide",
+  "artConcept": "the sky outside flat magenta, all water flat green, the islands and cliffs outside flat blue; the cave as it is"
  }
 ]

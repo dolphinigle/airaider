@@ -1,8 +1,8 @@
 """Enemies and envoys by the mercs' own question (E-0738 question.py, columns.py, read.py: nothing copied, only the list of pictures differs).
   python3 -B units.py enemy|envoy [N] [SEED]   cut, columns, look -> raw/units/, then raw/<set>-units.json and pictures in the page's folder"""
 import os, sys, glob, json, re, random, inspect; W = '/mnt/work/airaider/4/'; H0 = os.path.dirname(os.path.abspath(__file__)); X = glob.glob(W + 'experiments/E-0738-*')[0]; V = glob.glob(W + 'experiments/E-0725-*')[0]; EN = glob.glob(W + 'experiments/E-0654-*')[0]; PG = '/mnt/work/airaider/airaider-splash/pages'; SHEET = '/mnt/work/airaider/airaider-enemies-v6/sheet/'
-os.environ.setdefault('SLOTS', '5'); sys.path[:0] = [X, PG + '/effect-points']; os.chdir(X); from fxlib import *; import read, columns, pairs, question as Qm; from concurrent.futures import ThreadPoolExecutor as TX; from scipy import ndimage as ND
-U0 = H0 + '/raw/units'; [os.makedirs(f'{U0}/{d}', exist_ok=True) for d in ('raw', 'data', 'over', 'columns', 'cut')]
+os.environ.setdefault('SLOTS', '5'); sys.path[:0] = [X, PG + '/effect-points']; os.chdir(X); from fxlib import *; import read, columns, pairs, closeup, question as Qm; from concurrent.futures import ThreadPoolExecutor as TX; from scipy import ndimage as ND
+U0 = H0 + '/raw/units'; [os.makedirs(f'{U0}/{d}', exist_ok=True) for d in ('raw', 'data', 'over', 'columns', 'cut', 'closeup')]
 for m in (read, pairs): m.RAW, m.DATA, m.OVER = U0 + '/raw', U0 + '/data', U0 + '/over'
 columns.OUT = U0 + '/columns'; r1 = lambda p: [round(float(v), 1) for v in p]
 EPOSE = [['idle', 'hurt', 'debuffed', 'cry'], ['windup', 'attack', 'defeated']]; ALIAS = {'work-a': 'work', 'walk-a': 'walk'}
@@ -33,7 +33,7 @@ def people(n, seed):
         for k, a in L: PEOPLE[k] = {'name': f"{E[k]['concept'].replace('_', ' ').capitalize()} of the {E[k]['faction'].capitalize()}", 'who': E[k]['who'], 'kit': a['who'], 'heightCm': 180, 'art': a}
     return [k for k, _ in L]
 def setup():
-    read.load = pairs.load = load; h = read.hint; read.hint = lambda u, g: h(u, g) + columns.told(u, g)
+    read.load = pairs.load = load; h = read.hint; read.hint = lambda u, g: h(u, g) + columns.told(u, g); read.struck = columns.struck
     if SET != 'enemy': return
     read.G = [EPOSE[0], [], ['defeated', 'windup', 'attack']]; C = [p for R in EPOSE for p in R]; columns.CELLS = C + ['work', 'work-b']; js0 = columns.js     # the two work pictures an enemy does not have go in empty, so that tidy() stays as it is
     def js2(t):
@@ -41,19 +41,28 @@ def setup():
     columns.js = js2; B = columns.BRIEF.replace('from which 12 small pictures', 'from which 7 small pictures')
     def ask_text(u): p = PEOPLE[u]; return B + f"\n\nThe character is an enemy: {p['name']}. {p['who']} {p['art']['who']} Carries: {p['kit']}.\n" + '\n'.join(f"- {n}: {p['art'].get(n) or ''}" for n in C) + f'\n\n"hurt" is struck by a blow, "debuffed" is weak under a spell, "cry" is the battle cry, "defeated" lies beaten.\nAnswer with only JSON, compact, all {len(C)} pictures: {columns.SHAPE}'
     columns.ask_text = ask_text
+def moved(u, k, fr):
+    """an answer from before the two prompts (point 3924) gets prompt 2's effects put over it"""
+    f = f'{read.RAW}/{u}-{k}.json'; r = json.load(open(f)) if os.path.exists(f) else {'parts': 2}
+    if r.get('parts') == 2: return
+    g = read.G[k]; j = f'{read.FX}/tmp/mv-{u}-{k}.jpg'; at = montage([(n, fr[n]['im']) for n in g], j)
+    if all(abs(p - q) < .01 for n in g for p, q in zip(at[n], r['at'][n])):
+        e = read.moved(j, k, g, Image.open(j).size, read.hint(u, g), sway=False)
+        if e: r['answer'] = Qm.merge(r['answer'], e[0]); r['parts'] = 2; json.dump(r, open(f + '.part', 'w')); os.replace(f + '.part', f)
+    os.remove(j)
 def one(u):
-    try: SET == 'enemy' and cut_enemy(u); columns.columns(u); fr = load(u)[0]; [read.ask(u, k, fr) for k in range(3) if read.G[k]]; return u
+    try: SET == 'enemy' and cut_enemy(u); columns.columns(u); fr = load(u)[0]; [moved(u, k, fr) or read.ask(u, k, fr) for k in range(3) if read.G[k]]; os.path.exists(f'{U0}/closeup/{u}.json') or closeup.weapons(json.loads(json.dumps(read.build(u, '', fr), default=float)), fr, f'{U0}/closeup/{u}.json', list(fr), call, js, F.END, read.SLOTS); return u
     except Exception as e: print('ERR', u, repr(e)[:260], flush=True)
 EL = [('Fire', r'fire|flam|burn|lava|ember|torch'), ('Frost', r'\bice\b|icy|frost|snow'), ('Lightning', r'lightning|storm|spark|thunder'), ('Spirit', r'holy|sun\b|golden light|angel|blessed|spirit'), ('Dark', r'dark magic|shadow|curse|ghost|soul|necro|bone wand|violet|purple|hex|eldritch|demon')]
 def data(u, tag=''):
-    fr = load(u)[0]; D = json.loads(json.dumps(read.build(u, tag, fr), default=float)); fs = D['frames']; T = columns.columns(u); a = fs['attack']; P = PEOPLE[u]; sh = pairs.pair(u, fr, fs, tag)['windup']['shift']; how = a.get('attack') or T['attack']; f = T.get('flies') or {}; far = how in ('shoot', 'throw', 'cast', 'breathe', 'sound', 'creature')
+    fr = load(u)[0]; D = json.loads(json.dumps(read.build(u, tag, fr), default=float)); closeup.put(D, f'{U0}/closeup/{u}.json'); fs = D['frames']; T = columns.columns(u); a = fs['attack']; P = PEOPLE[u]; sh = pairs.pair(u, fr, fs, tag)['windup']['shift']; how = a.get('attack') or T['attack']; f = T.get('flies') or {}; far = how in ('shoot', 'throw', 'cast', 'breathe', 'sound', 'creature')
     L = [{'at': r1(l['at']), 'what': l['what']} for l in a.get('leaves') or [] if l.get('at')]; FL = columns.FLYERS; kind = (f.get('what') or next((l['what'] for l in L if l['what'] in FL), '') or {'shoot': 'arrow', 'throw': 'thing', 'cast': 'ball', 'breathe': 'stream', 'sound': 'ring', 'creature': 'creature'}[how]) if far or (f and L) else ''
     txt = f"{P['kit']} {P['who']} {P['art'].get('attack')} {P['art'].get('windup')}".lower(); el = next((n for n, q in EL if re.search(q, txt)), 'Physical') if how in ('cast', 'breathe', 'creature') or SET == 'enemy' and re.search('burning|flaming|glowing|mage', txt + P['name'].lower()) else 'Physical'; el = 'Spirit' if el == 'Physical' and how == 'cast' else el
     o = {'k': u, 'name': P['name'], 'who': P['who'], 'how': how, 'kind': kind, 'path': f.get('path') or 'straight', 'own': f.get('colour') or '', 'count': f.get('count', 1), 'el': el, 'heavy': how == 'slam' or bool(re.search(r'two-handed|great(sword|axe|hammer|club)|huge|maul|giant', txt)), 'shift': sh, 'leaves': L, 'f': {}, 'wrong': D.get('wrong') or [], 'missing': D.get('missing') or [], 'told': {q: T.get(q) for q in ('attack', 'flies', 'sheds', 'weapon')}, 'things': [t['name'] for t in T['things']]}
     for n in fr:
         if n[:4] == 'walk' or n not in fs: continue
         im = fr[n]['im']; f = fs[n]; w, h = im.size; low = float(np.where((np.asarray(im)[..., 3] > 40).any(1))[0].max()); q = f['contact']
-        o['f'][n] = {'size': [w, h], 'low': low, 'ground': r1(f['points'].get('ground') or [w / 2, low]), 'points': {a: r1(b) for a, b in f['points'].items()}, 'fx': [{**e, 'at': r1(e['at']), 'w': round(e['w']), 'h': round(e['h'])} for e in f['effects']], 'contact': {'at': r1(q['at']), 'flies': q['flies']} if q and q.get('at') else None, 'loose': [[r1(l['root']), r1(l['end'])] for l in f['loose'] if l.get('root') and l.get('end')], 'items': [{'slot': i['slot'], 'shape': i['shape'], 'ok': i['ok'], **{q: r1(i[q]) for q in ('grip', 'base') if i.get(q)}, **({'end': r1(i[F.END[i['shape']]])} if i.get(F.END[i['shape']]) else {})} for i in f['items']], 'told': (T['cells'].get(n) or {}).get('effects')}
+        o['f'][n] = {'size': [w, h], 'low': low, 'ground': r1(f['points'].get('ground') or [w / 2, low]), 'points': {a: r1(b) for a, b in f['points'].items()}, 'fx': [{**e, 'at': r1(e['at']), 'w': round(e['w']), 'h': round(e['h'])} for e in f['effects']], 'contact': {'at': r1(q['at']), 'flies': q['flies']} if q and q.get('at') else None, 'loose': [[r1(l['root']), r1(l['end'])] for l in f['loose'] if l.get('root') and l.get('end')], 'items': [{'slot': i['slot'], 'shape': i['shape'], 'ok': i['ok'], **{q: r1(i[q]) for q in ('grip', 'base') if i.get(q)}, **({'end': r1(i[F.END[i['shape']]])} if i.get(F.END[i['shape']]) else {}), **({'glow': [r1(c) for c in i['glow']]} if i.get('glow') else {})} for i in f['items']], 'told': (T['cells'].get(n) or {}).get('effects')}
         im.save(f'{PG}/effect-marks/i/{u}-{n}.webp', quality=84)
     return o
 if __name__ == '__main__':

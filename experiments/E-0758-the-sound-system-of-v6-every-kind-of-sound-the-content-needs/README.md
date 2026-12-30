@@ -1,0 +1,55 @@
+---
+id: E-0758
+title: The sound system of v6: every kind of sound the content needs, and one burn for all weapons against one for each
+date: 2026-12-30
+status: running
+type: lab
+question: Which closed lists let every sound of the content be put together, and does an element need its own sound for each kind of blow?
+verdict:
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer (point 3918): is the list of weapons exhaustive, what are ALL the kinds of sound the content needs, and does a burning sword sound like a burning hammer? Then a whole system, "properly" designed and reviewed, because the code and the one Haiku pass stand on it.
+
+## Setup
+
+| File | What it does |
+|---|---|
+| `wish.py` | Haiku says freely what 1,382 things taken by chance should sound like (seed 58, 93 calls, $0.16) -> `raw/wish/` |
+| `lists1.py`, `fit1.py` | the first lists, and Haiku choosing from them for 960 other things (seed 59, $0.13) -> `raw/fit/` |
+| `lists.py`, `fit.py` | the lists as proposed, mended after two reviews; run `python3 -B fit.py fit2 60`: 680 more things -> `raw/fit2/`. `python3 lists.py` counts what must be recorded |
+| `want.txt`, `fetch.py`, `look.py`, `demo.py` | the library recordings of the demo, their bursts, the mixes -> `raw/demo.json` |
+| `system.md` | the system as proposed |
+| `system.py` | the page's tab "The system"; E-0757 `page.py` builds the page |
+
+The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5
+
+## Result
+
+- **The 18 weapon words are not exhaustive.** One in five free wishes for an attack found only a near word; "blunt" covers hammers, ladles, books, buckets, drums.
+- **Combining beats a longer list:** the first 320 attacks used 103 different pairs of blow and material, out of 18 + 21 words.
+- **"Other: ..." proves nothing.** Haiku wrote it for under 1% of the things even where the list was wrong. Only a reader who held the free wishes against the lists found the gaps (an Opus reader, 230 wishes: about nine in ten can be said).
+- **What the two readers found, mended in `lists.py`:** a sword's metal would have clanged on skin; a wooden bow made arrows of wood; every act on every material would have been about 400 recordings; a curio had no voice; no sound of a try that fails (empty in 95 of 120, the texts have none); armour was lost under "flesh"; "pick" meant two things.
+- **The second try, 680 things:** all seven shots with bow or crossbow land as metal, armour comes before skin, nothing left empty. Loose spellings ("plain" for "plain feet", 14 of 60) need a check in code.
+- **The designer heard A and B (point 3920):** several fires, each shared by several blows. Now five for each element, and the demo plays 20 projectiles and spells made of the same layers (`demo.py`, page tab Demo).
+- **Effects and ambience asked apart, 140 pictures of people** (`fit.py`, set picture, seed 61, `raw/fit3/`; 3 of 10 calls failed on the answer's form): no mix-up in the answers read; 12 had something sounding by itself beside the person (bees, a kettle, an ember).
+- **To record:** about 550 sounds.
+
+- **An act and a material for each picture was a poor answer** (the designer, point 3922): "throw, food" loses what is heard. `sounds.py` has 135 finished sounds by plain names, and `one2.py` asks for one of them: on four people every answer reads as the sound itself (cough drops: "crunching hard food"). Still open there: "work" is left silent too easily (syrup stirred: nothing), it sometimes answers for a picture nobody asked about, and `system.md` still has the old way for pictures and curios.
+
+**Opus reads the poses, not Haiku** (point 3925; `read16.py`, 30 December 2026): 16 people by chance (4 men and 4 women of the company, 4 and 4 thralls), 8 a call, every picture's sound, the attack's layers and what is heard beside them. 11 seconds and $0.19 for the 16. Low and medium effort gave the same word on 111 of 128 pictures, so low. Work is no longer left silent. 21 of the 67 names it used were new ("new: "), most for one odd thing (heels clicked, a wand on wood); some were the listed sound in other words (a drummed spade blade: "tapping metal" on medium).
+
+**Shown** in the page's first tab, "16 people" (`sprites.py`: the cut pictures of E-0737, 58 library recordings by `want16.txt`, voices already recorded, given by chance). Every one of the 133 sounding pictures checked to play. `hunt.py` searches the archive's file names.
+
+**Without human noises** (point 3928, the same evening): the mouth's words are out of `sounds.py` (121 names left), the talk pose out of the question. Read again: 68 of 112 pictures sound, all by a thing; 13 new names. The first answers: `raw/16-low-with-voices.json`. `lists.py`'s snore, yawn, sing, sob, kiss, eat, drink and the voice acts no longer count for people.
+
+**Only attack, work and leisure are asked, leisure mostly quiet** (point 3929). Read once more with that question: of the 16, all work sounds and no leisure does. Four more people whose leisure text names something noisy (`more4.py`; 165 of 6,212 do): two sound (a reed pipe, an ankle bell), two are rightly quiet (a hammer balanced on a finger, a grin in a hammer head). The page's first tab, "20 people", shows these. Older answers: `raw/16-low-seven-pictures.json`, `raw/16-low-with-voices.json`.
+
+**Loudness, and leisure as ambience** (point 3930; `loud20.py`, `raw/20-loud.json`): work came out right at once (anvil, cymbals loud; brush, coins, fan soft). Attacks were "normal" nearly throughout until they got examples of their own; now 3 loud, 2 soft, 15 normal. Leisure from the ambience list: a toy water wheel "trickle or fountain", a reed pipe "flute or pipes", an ankle bell "small bell", 17 quiet. The same sound gets another new name on each reading ("fork into hay", "blade stabbed into straw"): the full reading needs its new names joined.
+
+## Next
+
+The designer listens to the 20. Then B40's steps 2 to 6: the full list from all pose texts, the pose writer's prompt, the tables. Folder 4's running read of the enemies must end before E-0738's prompts change.

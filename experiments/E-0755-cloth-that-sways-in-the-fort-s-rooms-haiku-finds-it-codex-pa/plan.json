@@ -1,6 +1,6 @@
 {
  "alchemy-lab-t4-below": {
-  "wind": 0.35,
+  "wind": 0,
   "n": [
    0,
    1,
@@ -39,7 +39,7 @@
   ]
  },
  "dormitory-t2-below": {
-  "wind": 0.35,
+  "wind": 0,
   "n": [
    0,
    1,
@@ -83,7 +83,7 @@
   ]
  },
  "embassy-t1-below": {
-  "wind": 0.35,
+  "wind": 0,
   "n": [
    1,
    2,
@@ -209,7 +209,7 @@
   ]
  },
  "embassy-t3-below": {
-  "wind": 0.35,
+  "wind": 0,
   "n": [
    0,
    1,
@@ -283,43 +283,6 @@
    "Purple key banner"
   ]
  },
- "gate-t1": {
-  "wind": 0.65,
-  "n": [
-   0,
-   1,
-   2,
-   3
-  ],
-  "names": [
-   "tattered pale blue cloth",
-   "tattered blue cloth",
-   "tattered pale blue cloth",
-   "tattered blue cloth"
-  ]
- },
- "gate-t2": {
-  "wind": 0.65,
-  "n": [
-   0,
-   1
-  ],
-  "names": [
-   "red and gold banner",
-   "red and gold banner"
-  ]
- },
- "gate-t3": {
-  "wind": 0.65,
-  "n": [
-   0,
-   1
-  ],
-  "names": [
-   "red gold-trimmed wall banner (right)",
-   "red gold-trimmed wall banner (left)"
-  ]
- },
  "guild-hall-t2": {
   "wind": 0.35,
   "n": [
@@ -358,7 +321,7 @@
   ]
  },
  "laundry-t1": {
-  "wind": 1,
+  "wind": 0.35,
   "n": [
    0,
    1,
@@ -381,7 +344,7 @@
   ]
  },
  "laundry-t1-below": {
-  "wind": 1,
+  "wind": 0.35,
   "n": [
    0,
    1,
@@ -414,7 +377,7 @@
   ]
  },
  "laundry-t3": {
-  "wind": 1,
+  "wind": 0.35,
   "n": [
    0,
    1,
@@ -447,7 +410,7 @@
   ]
  },
  "laundry-t4": {
-  "wind": 1,
+  "wind": 0.35,
   "n": [
    4
   ],
@@ -511,7 +474,7 @@
   ]
  },
  "market-t2-below": {
-  "wind": 0.65,
+  "wind": 0.35,
   "n": [
    6,
    7
@@ -522,7 +485,7 @@
   ]
  },
  "market-t3": {
-  "wind": 0.65,
+  "wind": 0.35,
   "n": [
    1,
    3,
@@ -550,7 +513,7 @@
   ]
  },
  "port-t1": {
-  "wind": 1,
+  "wind": 0.65,
   "n": [
    0
   ],
@@ -570,7 +533,7 @@
   ]
  },
  "prison-t2": {
-  "wind": 0.65,
+  "wind": 0.35,
   "n": [
    0,
    1,
@@ -583,7 +546,7 @@
   ]
  },
  "scriptorium-t3-below": {
-  "wind": 0.35,
+  "wind": 0,
   "n": [
    0,
    1,
@@ -617,7 +580,7 @@
   ]
  },
  "shrine-t1": {
-  "wind": 0.65,
+  "wind": 0.35,
   "n": [
    0,
    1,
@@ -632,7 +595,7 @@
   ]
  },
  "shrine-t1-below": {
-  "wind": 0.65,
+  "wind": 0.35,
   "n": [
    0,
    1,
@@ -715,7 +678,7 @@
   ]
  },
  "tournament-grounds-t3": {
-  "wind": 1,
+  "wind": 0.65,
   "n": [
    0,
    1,
@@ -798,7 +761,7 @@
   ]
  },
  "war-room-t4-below": {
-  "wind": 0.35,
+  "wind": 0,
   "n": [
    0,
    1,

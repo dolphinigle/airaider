@@ -226,13 +226,13 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 
 1. `python3 tools/voices/to_ogg.py`; it must say "0 at fault".
 2. Commit and push in `~/airaider/assets`.
-3. The other folders see them at once, on this machine they share the one copy.
+3. The other folders share the one copy on this machine: they see new clips at once, the first time after a `git pull` (it makes the link).
 4. When all 383 are in: the WAVs to Google Drive with the `cleanup` skill (set `v6-voices-wav`), a row in [archive.md](../archive.md).
 
 *The loudness numbers are Claude's, taken from the first 34 sets; nobody has heard them in play yet. To change them: `KIND` and `LOUD` in the tool, then `--again`.*
 
 ## 11. Still open
 
-- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and wait for the designer; then the recording. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
+- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and being recorded (point 3885), 34 done by 30 December; Google allows a limited number of new voices a day. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
 - **Enemies** (B36): the same way; an orc and a goblin were tried in E-0748.
 - **A voice for one merc, made in the game's menu** and paid from the AI credit (C43): Gemini too *(Claude's reading)*.

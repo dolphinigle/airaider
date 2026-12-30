@@ -27,14 +27,15 @@ def cut(x, r):
     """0.02 s kept before the first sound, 0.08 s after the last; both ends faded so nothing clicks"""
     n = r//100; f = np.array([np.sqrt(np.mean(x[i:i+n]**2)) for i in range(0, max(1, len(x)-n+1), n)]); on = np.flatnonzero(f > f.max()*10**(-40/20))
     y = x[max(0, on[0]*n-r//50):(on[-1]+1)*n+r*8//100].copy(); a, b = r//200, min(r//25, len(y)//2); y[:a] *= np.linspace(0, 1, a); y[-b:] *= np.linspace(1, 0, b); return y
-def one(src, dst):
+def one(src, dst, down=0):
     w = wave.open(str(src)); r = w.getframerate(); assert w.getnchannels() == 1 and w.getsampwidth() == 2, src
     y = cut(np.frombuffer(w.readframes(w.getnframes()), '<i2')/32768, r); kind = src.stem.rsplit('-', 1)[0]; want = LOUD+KIND.get(kind, 0)
-    g = min(want-loudness(y, r), MOST, PEAK-db(abs(y).max())); y = y*10**(g/20); tmp = dst.with_suffix('.tmp')
+    g = min(want-loudness(y, r), MOST, PEAK-db(abs(y).max()))-down; y = y*10**(g/20); tmp = dst.with_suffix('.tmp')
     raw = ['-f', 's16le', '-ar', str(r), '-ac', '1', '-i', '-']
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *raw, '-c:a', 'libvorbis', '-q:a', str(QUALITY), '-map_metadata', '-1', '-flags', '+bitexact', '-fflags', '+bitexact', '-f', 'ogg', str(tmp)], input=(y*32767).round().astype('<i2').tobytes(), check=True)
     z = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(tmp), '-f', 's16le', '-'], capture_output=True, check=True).stdout, '<i2')/32768
     got = loudness(z, r); bad = [t for t, no in (('length', abs(len(z)-len(y)) > r//20), ('loudness', abs(got-loudness(y, r)) > 2), ('clipped', abs(z).max() >= .999)) if no]
+    if bad == ['clipped'] and down < 4: return one(src, dst, down+1)   # Vorbis lifts a peak now and then: a dB softer
     if not bad: tmp.replace(dst); s = src.stat(); os.utime(dst, ns=(s.st_atime_ns, s.st_mtime_ns))   # an equal time says "made from this very WAV"
     return dict(file=f'{src.parent.name}/{src.stem}', bad=bad, short=round(want-got, 1), wav=src.stat().st_size, ogg=(dst if not bad else tmp).stat().st_size, cut=1-len(y)/w.getnframes())
 if __name__ == '__main__':

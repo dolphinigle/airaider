@@ -13,7 +13,7 @@ def grow(rgb, ok, need, n=400):
     for s in (16, 8, 4):
         for _ in range(4): b = nd.gaussian_filter(o, (s, s, 0), truncate=2.5); o[need] = b[need]
     full[s0] = o; return full
-def url(a, q=88, fmt='WEBP'): f = io.BytesIO(); Image.fromarray(a).save(f, fmt, **({'quality': q, 'alpha_quality': 95, 'exact': True} if fmt == 'WEBP' else {})); return 'data:image/%s;base64,' % fmt.lower() + base64.b64encode(f.getvalue()).decode()
+def url(a, q=88, fmt='WEBP'): f = io.BytesIO(); q = int(os.environ.get('WEBPQ', q)); Image.fromarray(a).save(f, fmt, **({'quality': q, 'alpha_quality': 95, 'exact': True} if fmt == 'WEBP' else {})); return 'data:image/%s;base64,' % fmt.lower() + base64.b64encode(f.getvalue()).decode()
 def soft(m, s=.7): return np.clip(nd.gaussian_filter(m.astype(np.float32), s), 0, 1)
 def part(rgb, mask, w, alpha=None, m=16, w2=None, **more):
     """one moving piece: its picture with colour carried a little past its edge (no fringe), and w (0 where it is held, 1 at its free end), carried out over the whole box"""

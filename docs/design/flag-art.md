@@ -18,7 +18,7 @@ All of them: [the 100 emblems](../img/flag/emblems.jpg), [the 100 patterns](../i
 |---|---|
 | `flags.json` | everything the game needs: the emblems and patterns by kind with their names, the 16 colours, the size's limits, the cloth's measures, the flag it starts with, the die's rules |
 | `emblems/<name>.webp` | 100 cut-outs, white with pale grey shade and dark lines; the game gives the colour |
-| `patterns/<name>-flying.webp`, `-hanging.webp` | 100 patterns for the long flag (960 x 640) and the banner (480 x 720): white where the second colour goes, clear elsewhere |
+| `patterns/<name>-flying.webp`, `-hanging.webp`, `-long.webp` | 100 patterns for the flying flag (960 x 640), the banner (480 x 720) and the long banner (480 x 1680, point 3909: [all of them](../img/flag/patterns-long.jpg)): white where the second colour goes, clear elsewhere |
 | `pole.webp` | a bare timber pole, 60 x 1500 |
 
 ## Putting a flag together
@@ -38,6 +38,7 @@ The six picks: pattern, emblem, two cloth colours, the emblem's colour, **the em
 
 - **Never paint a flag, banner or crest into a picture** (points 2804, 2817). Draw a bare pole or a bare rod and write its place down; the game sets the flag there.
 - **Flying:** tie `at` to the pole a little under its knob; the cloth is about two thirds as wide as the pole's free length, at most a third of a room. Every flag blows to the right, on both sides of a building, and never mirrors.
+- **Two banners hang** (`cloth` in `flags.json`): `hanging`, 2 : 3, for a short rod or a low wall; `long`, 2 : 7, for a tall wall, the Gate first. On the long one the things of a pattern keep their size and there are more of them; the emblem is as big as on the short one.
 - **Hanging:** `at` goes on the rod; the cloth is a little narrower than the rod.
 - **Let flags near each other start at different frames**, so that they do not move as one. 8 frames a second.
 - In front and behind: a flag goes with the roof or the wall that carries it.
@@ -48,6 +49,8 @@ The six picks: pattern, emblem, two cloth colours, the emblem's colour, **the em
 |---|---|
 | The fort built from pieces ([page](https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z), E-0674): a pole in the yard, tier 1's roofs, tier 1's walls | on it now; places in E-0674 `raw/kit/flags.json`, drawn by `flags()` in `page4.html` |
 | The fort, tiers 2 to 6 | with each tier's bare poles; tiers 2 and 3 still have painted flags |
+| The Gate, tiers 1 to 4, usual and winter (points 3908, 3926) | bare rods and ropes, no flag of their own; **the long banner** hangs there (point 3909); places in `v6/fort/rooms/flags.json` (the cloth's upper edge, sheared on a slanted rod, and the wind there). Tier 4 has two rods painted in since point 3926 |
+| The Guild Hall, tiers 2 and 3 (point 3926) | the player's flag in place of the painted company banners: tier 2 two long ones and a `flying` one over the fireplace, tier 3 four long ones. `flags.json` gives each its format and height; the underground versions have shields and a tapestry, no flags |
 | The middle of the building tree (E-0685) | a plain red stand-in; `test-on-pole.webp` can take its place |
 | New company screen: choosing the flag | designed ([new-company.md](new-company.md)); the picker is modelled on the flag page |
 

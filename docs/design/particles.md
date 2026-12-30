@@ -309,7 +309,7 @@ All 29 abilities of the game, for mercs and enemies alike.
 | Mercs and thralls | held, struck, poured, others, in the air, heard; which effects; the attack (section 3) | [effect-points.md](effect-points.md): body, hands, ends of weapons, trails, eyes, what hangs, each effect's place |
 | Envoys | the same (the designer: "envoys only the sprite i think and its just a merc sprite so use the same rule") | the same, on the sprite only |
 | Enemies | the same | the same, for their own layout |
-| Quest rooms | which effects | each effect's place, size, colour, strength. Nothing sways: the wall behind it would bend too (point 3806) |
+| Quest rooms | which effects | each effect's place, size, colour, strength. Nothing sways, except one great sail or flag cut out of its picture (point 3917) |
 | Fort rooms | which effects; which run only while somebody works | the same as quest rooms; in other seasons only what differs |
 | Curios | which effects before and after; what each skill sets off | only pictures where the table names one that is not marked yet; marks the table does not know are dropped |
 | Decorations | done: drawn and marked by v5's names ([decorations.md](decorations.md), point 3790) | nothing more; the old names are read by the table below |
@@ -466,7 +466,7 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 ## 6. Sound
 
 - **A fort room is heard only when the camera is close to it, or while its building's menu is open** (the designer: "sound effects in particular should work like in rimworld, its only when you zoom in there or opening their production buildings"). From afar only the land and the weather. Details: [sound.md](sound.md) "The fort".
-- **A room's own sound comes from its effects** (the Sound column above): at most one, the first of lava, fire, water, steam, bubbles, drips, swarm, arcs, as on the quests. The people working there sound by their own word, each blow, there and back, or all the while.
+- **A room's own sound comes from its effects** (the Sound column above): up to three at once, as Haiku's pass says ([sound.md](sound.md) Part B). The people working there sound by their own word, each blow, there and back, or all the while.
 - An effect with no sound in the list is silent.
 
 ## 7. In Godot
@@ -515,10 +515,25 @@ The details:
 | `seconds` | how long one swell of a breathing glow lasts, set for each glow by itself; left out, the game draws one between 2.6 and 7.2, a start of its own, and a second, slower swell (1.5 to 2.5 times as long, about a quarter as strong) over it, always the same for the same glow (point 3814) |
 | `motion` | what moves by itself: `sway` from its `pivot` (`top` or `bottom`), or `turn` with its cut-out parts, as in [decorations.md](decorations.md) |
 
-- **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room, unless the cloth itself is cut out of it and the place behind filled in (a flag, point 3896; E-0744 `sway.py`). **Painted pictures that are not sprites** (buildings, quest rooms, lands; point 3898): Haiku finds the cloth, Codex paints the picture again without it, the difference of the two is the cloth, and it waves in front of the new one: how, step by step, in E-0755. **What sways** (point 3901): flags, banners, ribbons, sails, washing on a line; **never curtains or drapes** ("its a curtain not a flag"), nor awnings, tablecloths, a towel over a barrel. **Every room has its own wind:** still 0, faint .35, light .65, breeze 1, strong 1.7 (E-0755 `plan.json`: halls faint, the open and the draughty light, laundries and lookouts breeze); the weather multiplies it (C). **Quest rooms:** only the obvious ones. **Sprites, and pictures drawn during the game:** the piece is cut out along its black outline (E-0744 `swaylook.py`, `swaycut.py`).
+- **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room, unless the cloth itself is cut out of it and the place behind filled in (a flag, point 3896; E-0744 `sway.py`). **Painted pictures that are not sprites** (buildings, quest rooms, lands; point 3898): Haiku finds the cloth, Codex paints the picture again without it, the difference of the two is the cloth, and it waves in front of the new one: how, step by step, in E-0755. **What sways** (points 3901, 3906): flags, banners, ribbons, sails, washing on a line. **Never** curtains and drapes ("its a curtain not a flag"), awnings, tablecloths, a towel over a barrel, nor anything heavy: a hanging chain, keys, a bell ("its heavy not meant to sway"). On people and enemies the AI gets a rule, not a list (the designer: "whitelisting for ai sounds pretty bad?", point 3909): a thing sways when it is light, held at one end, hangs free in the air and is big enough to notice, at least a seventh of the figure's height. What is worn on the body moves with the body (a coat and its lining, a skirt, a mane); what is heavy hangs still. Fewer is better.
+
+**The wind** (point 3906), one of five for every place:
+
+| Wind | Strength | Where |
+|---|---|---|
+| none | 0 | indoors where no air comes in: shut rooms in the rock |
+| faint | .35 | indoors: the most any room inside may have |
+| light | .65 | outdoors, on a day without wind |
+| breeze | 1 | outdoors where it is windy: a lookout, a mountain pass, a ship at sea |
+| strong | 1.7 | a windstorm |
+
+The Gate, and the Guild Hall's tiers 2 and 3, have only the player's flag, no cloth of their own (points 3908, 3926: [flag-art.md](flag-art.md)). Each fort room's wind: E-0755 `plan.json`; each quest room's: `quest.json`. Outdoors the weather may raise it, up to strong in a storm (C); indoors it never does. **Quest rooms:** only where one great sail or flag is what the picture is about (point 3917): so far the Sea king's shell ship (q137-r12) and the fish sail of the Floating town gate (q327-r1). **Sprites, and pictures drawn during the game:** the piece is cut out along its black outline (E-0744 `swaylook.py`, `swaycut.py`).
 - **What a curio gets** (point 3811): only what its text says in words that can be quoted ("hot steam shooting out"), or fire, smoke, steam, embers, lava and glow that are plainly painted and pass a strict look. What a thing could do, or does when touched, is no reason: most curios are still. (E-0744 `curio2.py`.)
 - **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
 - **Rooms in another season:** a list of their own, under the picture's name (`watchtower-t1-winter`). `layer: "front"`: it lies on the room's front picture. `on`: the thing it comes from, for people who read the file.
+- **What the AI is asked about a sprite's picture** (point 3924; the words: E-0738 `question.py`): first the texts say WHAT is there, sounds too ([sprite-columns.md](sprite-columns.md)); then two prompts at the same time find WHERE. **1. Body and hands:** 13 places on the body, height, eyes, held things and their ends, what is before or behind, what stands still, others, things in the air, the part that stays in place, the swing, the attack, where a shot leaves, what is drawn wrong, and where a blow lands (only in work pictures whose text names something struck). **2. What moves:** effects, what pours, and what sways in the standing picture. **Then close-ups:** of each weapon (its edge, so that the glow keeps off the handle), of each swaying thing. The same for a unit drawn during the game.
+- **What sways on a sprite is chosen strictly** (point 3921): light and soft, held at one end, nearly all of it free in the air, at least a fifth of the height (C), at most two (C); most people have none or one.
+- **Swaying cloth of the fort rooms:** `v6/fort/cloth` (E-0755 `export_cloth.py`): the room without its cloth, each piece, how each point of it moves; `cloth.json` says the wind and the order of drawing.
 - **Files,** made by E-0744 `export.py`, never by hand: `v6/fort/rooms/effects.json`, `v6/land/effects.json` (by land and layer; `seasons` says when a mark shows: the Tundra's falls freeze in winter, blossom falls in spring only).
 - **Sprites:** the form for each of the 14 poses, and beside it the body's points, held things and trails as E-0737 writes them; the attack once a person: `{"way", "flies": {"what", "count", "together", "path"}, "sheds", "colour"}` in the words of section 3.
 - **A name the game does not know, or a place outside the picture,** is left out and written in the log; it never stops a picture from showing.

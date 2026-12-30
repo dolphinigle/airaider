@@ -1,7 +1,10 @@
 """Tails, braids, hair, capes: the marks of E-0737's read (root and end) and two ways to the curve between them. python3 -B swaytail.py pick -> 8 people; curve -> the way by code beside the way by a look"""
 from sway import *; import random, re, collections; sys.path.insert(0, '/mnt/work/airaider/4/tools'); from concurrent.futures import ThreadPoolExecutor as X
 Y = glob.glob(H + '/../E-0737-*')[0]; R2, C2 = Y + '/raw/raw2/', Y + '/raw/cut2/'
+GEN = '/mnt/work/airaider/1/v5/public/img/gen/'      # pictures the game itself had drawn (read only)
 def idle(u):
+    if u.startswith('gen_'):
+        S = Image.open(f'{GEN}{u[4:]}/u-idle.webp').convert('RGBA'); S = S.crop(S.getchannel('A').point(lambda v: 255 * (v > 20)).getbbox()); return S, None, next(c for c in json.load(open(f'{H}/raw/a/one-{u}.json'))['answer']['cells'] if c['cell'] == 'idle')
     if '--' not in u:      # an enemy (units.py): its read was made with 8 clear pixels round the picture
         S = Image.open(f'{H}/raw/units/cut/{u}-idle.png').convert('RGBA'); return S, None, next(c for c in json.load(open(f'{H}/raw/units/raw/{u}-0.json'))['answer']['cells'] if c['cell'] == 'idle')
     m = json.load(open(f'{C2}{u}.json'))['frames']['idle']; S = Image.open(f'{C2}{u}.png').convert('RGBA').crop(tuple(m['box'])); return S, m['at'], next(c for c in json.load(open(f'{R2}{u}-0.json'))['answer']['cells'] if c['cell'] == 'idle')
@@ -19,8 +22,8 @@ if __name__ == '__main__' and sys.argv[1] == 'pick':
 BEHIND = r'tail|cape|cloak|wing|coat|mantle'      # hangs behind the body; the rest hangs in front of it (hair and ponytails keep their place in the picture)
 def frame(u, z=2):
     """the standing picture twice as large, its points and loose things in its own pixels"""
-    S, _, c = idle(u); en = '--' not in u; J = json.load(open(f'{H}/raw/units/raw/{u}-0.json' if en else f'{R2}{u}-0.json')); x0, y0, s = J['at']['idle']; x0 += 8 * s * en; y0 += 8 * s * en; f = lambda v: [(v[0] - x0) / s * z, (v[1] - y0) / s * z]; S = S.resize((S.width * z, S.height * z), Image.LANCZOS); P = {k: f(v) for k, v in c['points'].items() if isinstance(v, list)}
-    return S, P, [dict(name=l['name'], root=f(l['root']), end=f(l['end'])) for l in c['loose']], [[f(i[k]) for k in ('grip', 'base', 'tip', 'head', 'end', 'mouth') if isinstance(i.get(k), list)] for i in c.get('items') or []]
+    S, _, c = idle(u); gen = u.startswith('gen_'); en = '--' not in u and not gen; J = json.load(open(f'{H}/raw/a/one-{u}.json' if gen else f'{H}/raw/units/raw/{u}-0.json' if en else f'{R2}{u}-0.json')); x0, y0, s = J['at']['idle']; x0 += 8 * s * en; y0 += 8 * s * en; f = lambda v: [(v[0] - x0) / s * z, (v[1] - y0) / s * z]; S = S.resize((S.width * z, S.height * z), Image.LANCZOS); P = {k: f(v) for k, v in c['points'].items() if isinstance(v, list)}
+    return S, P, [dict(name=l['name'], root=f(l['root']), end=f(l['end'])) for l in c.get('loose') or [] if l.get('root') and l.get('end')], [[f(i[k]) for k in ('grip', 'base', 'tip', 'head', 'end', 'mouth') if isinstance(i.get(k), list)] for i in c.get('items') or []]
 def lines(S):
     """how much of a drawn line each pixel is: darker than what lies round it; the clear ground counts as line too"""
     a = np.asarray(S).astype(np.float32); l = a[..., :3] @ np.array((.3, .5, .2), np.float32); A = a[..., 3] > 128; l[~A] = 0; big = nd.grey_closing(l, size=(9, 9)); d = np.clip((big - l) / 60, 0, 1); g = np.hypot(nd.gaussian_gradient_magnitude(l, 1), 0); d = np.clip(d + np.clip(g / 60, 0, .6), 0, 1); d[~A] = 1; return d, A

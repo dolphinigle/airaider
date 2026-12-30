@@ -1,7 +1,8 @@
 """The look for what hangs loose: one picture at a time, then a close-up of each thing. curve of five points down its middle, how thick it is at three places, before or behind the body.
   python3 -B swaylook.py ID..  (none: the demo's) -> loose.json in the job's folder; the answers stay in raw/a"""
 from sway import *; from swaytail import idle, X, re; from art_vision import read_haiku; Z = 3
-ASK = """A game character, standing still. Which things hang loose and would swing by themselves in a light wind or while the character breathes: a tail, a long braid, a ponytail, long open hair, a cape or cloak, the end of a sash or scarf, a ribbon, a hanging chain or tassel, long floppy ears? Only what really hangs free and is at least a tenth of the figure's height; short hair, tight clothes, a skirt and things held in the hand do not count. At most five, the biggest first; [] when there is none.
+sys.path.append(glob.glob(H + '/../E-0738-*')[0]); from question import STRICT      # the one rule for what sways (D-1103 point 3921: "relatively strict")
+ASK = "A game character, standing still: " + STRICT + """
 The grid counts percent of the picture, from the left and from the top. For each thing: "name"; "curve": five points down the MIDDLE of it, following its bends, the first where it leaves the body, the last at its very tip; "side": "behind" when the body covers its beginning, else "front".
 Answer with only JSON: {"loose": [{"name": "tail", "curve": [[x, y], [x, y], [x, y], [x, y], [x, y]], "side": "behind"}]}"""
 NEAR = """A close-up of a game character. Look only at the %s: it leaves the body near x %d, y %d and its tip is near x %d, y %d. The grid counts percent of this picture, from the left and from the top.
@@ -19,11 +20,16 @@ def js(f, q):
         try: return json.loads(re.search(r'\{.*\}', read_haiku([f], q, 'You read places on a grid exactly.'), re.S)[0])
         except Exception as e: err = e
     raise err
+def joined(u, W, HH):
+    """what prompt 2 has said already (E-0738 question.py moves()), in percent of the picture; None when it was not asked or named nothing"""
+    f = glob.glob(H + '/../E-0737-*')[0] + f'/raw/raw2/{u}-0.json'
+    if not os.path.exists(f): return None
+    r = json.load(open(f)); L = r['answer'].get('loose'); x0, y0, s = r['at']['idle']; return [{**l, 'curve': [[(x - x0) / s / W * 100, (y - y0) / s / HH * 100] for x, y in l['curve']]} for l in L or [] if len(l.get('curve') or []) == 5]
 def loose(u, again=False):
     p = f'{H}/raw/a/loose2-{u}.json'
     if os.path.exists(p) and not again: return json.load(open(p))
     S = idle(u)[0]; W, HH = S.size; O = []
-    for i, l in enumerate(js(gridded(S, (0, 0, W, HH), f'{Q}lk-{u}.png'), ASK)['loose'][:5]):
+    for i, l in enumerate((joined(u, W, HH) or js(gridded(S, (0, 0, W, HH), f'{Q}lk-{u}.png'), ASK)['loose'])[:2]):
         try:
             c = np.array(l['curve'], float) / 100 * (W, HH); m = max(18, .18 * np.ptp(c, axis=0).max()); b = [max(0, int(c[:, 0].min() - m)), max(0, int(c[:, 1].min() - m)), min(W, int(c[:, 0].max() + m)), min(HH, int(c[:, 1].max() + m))]; w, h = b[2] - b[0], b[3] - b[1]; g = lambda p: ((p[0] - b[0]) / w * 100, (p[1] - b[1]) / h * 100)
             r = js(gridded(S, b, f'{Q}lk-{u}-{i}.png', 900), NEAR % (l['name'], *g(c[0]), *g(c[-1]))); O.append(dict(name=l['name'], side=l.get('side'), first=c.tolist(), curve=[[b[0] + x * w / 100, b[1] + y * h / 100] for x, y in r['curve']], outline=[[b[0] + x * w / 100, b[1] + y * h / 100] for x, y in r['outline']], box=b))
