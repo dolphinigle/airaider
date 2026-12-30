@@ -44,6 +44,10 @@ Description (the picture's line, **unchanged: no rewriting**), then the past (3 
 
 For the bulk: 38 x 165 = 6,270 pairs, 18,810 pasts, about $75 and two hours at four at once; the join reasons about $5.
 
+## Each past tied to an exact job, the background's style (point 3956)
+
+`pilot4.py`, the same ten, 30 pasts: each has a `style` ("Soldier: recruit trainer") and says it near its start as something that is over ("She used to train new recruits for a city's army"). Five jobs were dealt for each story from v5's `trades.json` and the writer took the best one. Claude read all 30: they make more sense than `pilot3`'s, because the event could only have happened in that job. Weak: the old job list has jobs that do not fit the v6 backgrounds (a theater doorman or a wall breaker as Fighter, a plasterer as Engineer), and no list for Beast Handler. For the bulk: sort the list by backgrounds.md first, and write Beast Handler's.
+
 ## Next
 
 The designer's word on the ten. Then the pasts (one call a background and ten archetypes) and the join reasons (100 a call, so that no idea comes back); a reader over all of it for the same idea coming back.
