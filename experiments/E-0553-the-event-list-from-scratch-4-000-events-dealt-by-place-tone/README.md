@@ -442,18 +442,19 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 | Quests in a faction's region give extra favour with it, and one is sure to be on the board (9 factions) | 27 | one each at 2★, 3★, 4★ |
 | All of this week's quests come from one faction (9 factions) | 9 | 2★ |
 
-| Category (Claude's proposal, no answer yet) | Events | Stars |
+| Category (proposed by Claude, the designer's yes, point 3990) | Events | Stars |
 |---|---|---|
 | A bounty: quests against one kind of enemy pay more, one is sure to be on the board (36 enemy factions) | 36 | 2★ good |
-| One kind of enemy is stronger, its quests pay more (36) | 36 | 2★ bad |
+| One kind of enemy is stronger, its quests pay more (36) | 36 | 3★ bad |
 | A book for one skill (21 skills) | 21 | 2★ |
 | Everybody with one skill gains XP in it (21) | 21 | 2★ |
 | A recruit from one people (9 peoples) | 18 | 4★, 5★ |
 | A captive from one people (9) | 18 | 4★, 5★ |
-| One need of the mercs is free (7 needs) | 21 | 3★, 4★, 5★ |
-| One need of the mercs is used up faster (7) | 21 | 3★, 4★, 5★ |
+| One need of the mercs is free (7 needs) | 15 missing | one each at 1★ to 5★ |
+| One need of the mercs is used up faster (7) | 15 missing | one each at 1★ to 5★ |
 | Blood Moon, Dread Fog | 8 | one each at 2★ to 5★ |
-| A relic, a lootbox that comes from one faction (9) | 18 | relic 4★, lootbox 5★ |
+| A faction's treasure: a relic or a lootbox (9) | 18 | 4★, 5★ |
+| *Proposed, no answer yet:* one faction pays less for its quests (9) | 27 | 3★, 4★, 5★ bad |
 
-  - Together 579. Settled: 361. Both lists by star, on a page: `category_page.py`, https://claude.ai/artifact/PE9ocsLLGahA3muVUzUV3U (it replaced the table of shares of `final_need.py`).
+  - Agreed: 567. With the last row: 594. Both lists by star, on a page: `category_page.py`, https://claude.ai/artifact/PE9ocsLLGahA3muVUzUV3U (it replaced the table of shares of `final_need.py`).
   - When the list is final: a pilot of about 20 from all categories, shown; then the rest; each with four stories (men, women, man and woman, woman and man) and its two mixed pictures. The four condition stories in `table/conditions/draft.json` (Blood Moon, Dread Fog, a land in danger, a land's good week) can fill one place each.
