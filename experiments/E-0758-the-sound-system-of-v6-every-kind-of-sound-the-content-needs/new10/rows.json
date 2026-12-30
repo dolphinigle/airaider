@@ -1,0 +1,385 @@
+{
+ "dragonkin-man/smithing-6": {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-6",
+  "name": "Dragonkin greatsword smith",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky dragonkin smith who forges greatswords bare-chested, heats the iron in his own breath and grins at whoever watches.",
+  "personality": "cocky, bold, flirtatious, hot-tempered, skilled",
+  "expression": "a crooked, knowing grin with one brow ridge raised",
+  "face": "a strikingly handsome adult dragonkin face with glossy crimson scales, a strong, straight, square-ended snout with a smoky black chin and throat, long polished black dragon horns raked back from the brow in one clean sweep to sharp points, smooth sides to his head, no ears, a hard angular jaw, sly molten-gold eyes under low sharp brow ridges; no head hair: a short row of black spines runs back over his crown between the horns",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; glossy crimson scales all over, a smoky black scaled chest and belly, a heavy crimson dragon tail with a row of sharp black plates along the top",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with low-slung leather trousers",
+  "clothes": "bare scaled chest, abs and arms, low-slung coal-black leather trousers cut close to his thighs and laced up the outer seams with ember-orange cord, a wide coal-black belt with a heavy molten-gold buckle, one long coal-black forge glove reaching above the elbow on his left arm with ember-orange stitching, a broad molten-gold band around his bare right upper arm, heavy coal-black buckled boots",
+  "palette": [
+   [
+    "coal black",
+    "#1f1d22"
+   ],
+   [
+    "ember orange",
+    "#f2641e"
+   ],
+   [
+    "molten gold",
+    "#f4b41a"
+   ]
+  ],
+  "kit": "a huge unfinished greatsword blade, still glowing orange along the edge, and a heavy square-headed forging hammer",
+  "variant": "greatsword blade, forging hammer",
+  "work": "Smithing: forges greatswords for the armoury and heats the iron with his own fire breath"
+ },
+ "wolfkin-man/athletics-6": {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Wolfkin retired-mercenary woodcutter",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet wolfkin who lost his whole mercenary company, put down his sword and now fells trees with one great axe.",
+  "personality": "quiet, steady, solitary, gentle, loyal",
+  "expression": "a calm, faraway look with a closed mouth and soft, sad eyes",
+  "face": "a handsome adult German shepherd's face, lean and well proportioned, with deep mahogany-brown fur, a black mask over the muzzle and around the eyes, tall upright black ears, thick black hair growing out of his crown fur, swept back and tied in a short low tail with a few strands loose over the brow, deep amber eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; a furry build in deep mahogany-brown fur with a black back and shoulders, a pale fawn furry chest and stomach, a long, full black-and-mahogany shepherd's tail",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted roll-neck knitted jumper",
+  "clothes": "a tight dark red ribbed wool jumper with a soft rolled neck, stretched close over his chest, shoulders and arms, long sleeves down to the wrist, its hem ending at the waist, snug storm-grey wool trousers fitted to his thighs, a broad pine-green leather belt with a plain iron buckle, tall pine-green leather boots laced to below the knee",
+  "palette": [
+   [
+    "dark red",
+    "#8a1c2c"
+   ],
+   [
+    "storm grey",
+    "#6f757e"
+   ],
+   [
+    "pine green",
+    "#2f5a44"
+   ]
+  ],
+  "kit": "one great double-bitted felling axe with a long, worn ash handle and a pine-green leather grip",
+  "variant": "great double-bitted felling axe",
+  "work": "Athletics: fells trees and chops the trunks into logs for the Work Yard",
+  "mark": ""
+ },
+ "westerner-man/leadership-6": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "European gentleman commander",
+  "archetypeFamily": "gentleman",
+  "twist": "A polished, courteous European commander who plans every march over his war map and remembers every soldier's name.",
+  "personality": "courteous, composed, attentive, clever, honourable",
+  "expression": "a poised, charming half-smile with a steady gaze",
+  "face": "a European face, strikingly handsome and adult, fair skin, a straight refined nose, high cheekbones and a strong chiselled jaw under a short, neatly trimmed dark-gold beard; thick dark-gold hair combed back from the brow in a smooth wave; clear grey eyes under level brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tailored waistcoat over a fitted silk shirt",
+  "clothes": "a midnight blue double-breasted waistcoat with two rows of silver buttons, cut tight over his chest and nipped at the waist, a white silk shirt stretched close over his shoulders and arms with long sleeves and buttoned cuffs, a white silk cravat tied neatly at the throat with a small silver pin, close-fitting deep claret breeches, polished midnight blue knee boots with claret turned-down tops",
+  "palette": [
+   [
+    "midnight blue",
+    "#141c46"
+   ],
+   [
+    "silk white",
+    "#f8f8f6"
+   ],
+   [
+    "deep claret",
+    "#6e1530"
+   ]
+  ],
+  "kit": "a broad parchment war map drawn with ink hills, rivers and forests, a brass pair of map dividers and a few small carved wooden soldiers as markers",
+  "variant": "war map, brass dividers",
+  "work": "Leadership: plans the company's marches on the war map and gives each squad its duties",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "southerner-man/survival-6": {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "Island castaway",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Island man who lived alone on a reef for years, lights a fire with two sticks and is never in a hurry.",
+  "personality": "calm, self-reliant, unhurried, quietly confident",
+  "expression": "a cool, easy look with relaxed eyes and a faint smile",
+  "face": "a Polynesian islander face, ruggedly handsome and adult, warm sun-browned skin, high wide cheekbones, a strong straight nose, full lips and a firm jaw with short black stubble; thick wavy black hair, the top tied in a loose knot and the rest falling to the jaw; relaxed hazel-green eyes under dark straight brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; warm sun-browned skin on his bare arms, shoulders and calves",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced sleeveless hide vest",
+  "clothes": "a sleeveless driftwood-brown hide vest laced tight down the front with ember-red cord, moulded to his chest and abs, a narrow line of brown skin showing between the laces, bare arms, sail-white canvas trousers fitted at the hips and rolled up to the knee, an ember-red cord belt knotted at the front, a braided ember-red cord around one wrist, bare feet",
+  "palette": [
+   [
+    "driftwood",
+    "#9c8b78"
+   ],
+   [
+    "sail white",
+    "#efe9da"
+   ],
+   [
+    "ember red",
+    "#c8432f"
+   ]
+  ],
+  "kit": "two dry wooden fire sticks, a bundle of coconut-fibre tinder and a small knife ground from a pearly shell",
+  "variant": "fire sticks, shell knife",
+  "work": "Survival: lights the camp's fires and gathers shellfish, fish and wild herbs",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "easterner-man/alchemy-6": {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-6",
+  "name": "Chinese moon-elixir maker",
+  "archetypeFamily": "aloof prince",
+  "twist": "A beautiful, aloof Chinese elixir maker who pours glowing elixirs from flask to flask and hardly looks up at his admirers.",
+  "personality": "aloof, graceful, proud, focused, reserved",
+  "expression": "a cool, serene look with lowered eyes and closed lips",
+  "face": "a Chinese face, a beautiful adult man's, with smooth fair skin, a slim high-bridged nose, elegant high cheekbones, a fine clean-shaven jaw and softly curved lips; very long, straight moon-silver hair falling to the waist, its upper half bound in a small knot with a plain silver hairpin; long, upswept violet-grey eyes under slender dark brows",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs; smooth fair skin at the throat, collarbones and hands",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "flowing hanfu robes",
+  "clothes": "flowing pale jade silk hanfu robes crossed at the chest, the collar resting low enough to show his throat and collarbones, long wide sleeves lined in moon silver, a broad twilight-plum silk sash wound close around his narrow waist, a sheer moon-silver outer robe falling in light folds to the ankles, slim twilight-plum silk shoes",
+  "palette": [
+   [
+    "pale jade",
+    "#b7dcc8"
+   ],
+   [
+    "moon silver",
+    "#d9dee8"
+   ],
+   [
+    "twilight plum",
+    "#4b3a6b"
+   ]
+  ],
+  "kit": "two slim long-necked glass flasks of softly glowing pale blue elixir and a small silver funnel",
+  "variant": "long-necked elixir flasks",
+  "work": "Alchemy: mixes and pours healing elixirs in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "elf-woman/magic-unorthodox-5": {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Elf silver-knife head maid",
+  "archetypeFamily": "kuudere",
+  "twist": "A serene elf head maid who keeps a flawless house and fights with a cloud of enchanted silver knives.",
+  "personality": "serene, precise, dutiful, unshakable, quietly caring",
+  "expression": "a calm, composed gaze with softly closed lips",
+  "face": "a flawless adult elf face with cool porcelain-fair skin, a smooth oval outline, high cheekbones, a slim straight nose and soft pale-rose lips; pointed ears with tiny sapphire drop earrings; long, straight, gleaming silver hair falling to the waist, with neat full bangs and a slim braid across the crown like a band; cool ice-blue eyes with long dark lashes",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth porcelain-fair skin, long legs and graceful hands",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted head maid's dress",
+  "clothes": "a closely fitted midnight blue satin maid's dress with a crisp white collar, a white-edged keyhole neckline and a corset waist laced in bright sapphire ribbon, short puffed sleeves with white cuffs, a full skirt to mid-thigh lined in sapphire silk over layered white petticoats, a small ruffled white apron tied behind in a large sapphire satin bow, a white lace headband, white gloves to the wrist, sheer white stockings with sapphire ribbon garters and polished midnight blue heeled ankle boots",
+  "palette": [
+   [
+    "midnight blue",
+    "#1b2552"
+   ],
+   [
+    "maid white",
+    "#f6f8fc"
+   ],
+   [
+    "bright sapphire",
+    "#2456e6"
+   ]
+  ],
+  "kit": "a dozen slender enchanted silver throwing knives that hang in the air around her with a sapphire-blue gleam",
+  "variant": "floating silver knives",
+  "work": "Mage: enchants silver blades and keeps the spell stores in perfect order in the Mage Tower"
+ },
+ "dragonkin-woman/holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Dragonkin golden-bell judge",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty dragonkin lady who looks down on everyone and passes holy judgement with her golden bell.",
+  "personality": "condescending, proud, elegant, decisive, principled",
+  "expression": "a cool, superior smile with lowered eyelids",
+  "face": "clear porcelain-fair skin, a proud adult face with a slim jaw, high sculpted cheekbones, a fine straight nose and full coral-red lips; bright emerald eyes with slit pupils beneath thin, haughty arched brows; platinum-blond hair in a high, full tail that spills to the hips in large glossy curls, with long loose locks framing the face; smooth ivory dragon horns with polished gold tips, raked back from the brow in one clean curve",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; clear porcelain-fair skin with no scales, long shapely legs, a long, heavy ivory dragon tail covered in glossy scales, thick at the base, with gold plates along the top",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "strapless slit gown under a coat worn as a cape",
+  "clothes": "a long white judge's coat with broad gold embroidered lapels, gold epaulettes and an emerald lining, worn over the shoulders like a cape with empty sleeves and held by a gold chain across the collarbones, over a strapless emerald satin gown with a firmly boned bodice and a gold-edged neckline, fitted to the waist beneath a wide gold belt, the long narrow skirt slit to mid-thigh on one side, white gloves above the elbow and gold heeled shoes",
+  "palette": [
+   [
+    "verdict white",
+    "#fdfdfb"
+   ],
+   [
+    "bell gold",
+    "#e0a92e"
+   ],
+   [
+    "emerald",
+    "#0b6e58"
+   ]
+  ],
+  "kit": "a large golden handbell with a white enamelled handle, which sends out bright rings of holy light",
+  "variant": "golden judgement bell",
+  "work": "Priest: rings the holy bell and hears oaths and confessions at the Shrine"
+ },
+ "northerner-woman/blood-5": {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Slavic blood-rose lady",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Slavic lady who commands a storm of razor-sharp crimson petals with perfect poise.",
+  "personality": "proud, poised, refined, passionate, unforgiving",
+  "expression": "a lofty, confident look with a faint smile",
+  "face": "a Slavic face, a noble long oval with broad high cheekbones, a delicate straight nose, a slender chin and full rose-red lips, very pale clear skin with a light dusting of freckles across the nose; large grey-green eyes, slightly tilted, under fine copper brows; rich copper-red hair braided in a thick crown around the head, the rest falling smooth and straight down her back",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; very pale smooth skin, elegant bare shoulders, a long neck and slim arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered velvet ball gown with a slit",
+  "clothes": "a deep red velvet ball gown that leaves the shoulders and upper back bare, its boned bodice embroidered with dark green Slavic rose vines and fitted closely to the waist, a sweeping floor-length skirt folded like rose petals and slit to mid-thigh at the front over blush silk layers, long blush silk gloves above the elbow, a garnet choker, garnet drop earrings and deep red heeled shoes laced at the ankle",
+  "palette": [
+   [
+    "blood rose",
+    "#a30f2d"
+   ],
+   [
+    "blush petal",
+    "#f3b9c2"
+   ],
+   [
+    "rose leaf",
+    "#234a36"
+   ]
+  ],
+  "kit": "a swirling storm of razor-sharp crimson rose petals made of glowing blood magic",
+  "variant": "crimson petal storm",
+  "work": "Mage: grows enchanted red roses and distils their magic into charms in the Mage Tower",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ "southerner-woman/doctor-6": {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Desert medicine grinder",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued Desert doctor who grinds her own medicines, scolds every patient and stays beside them all night.",
+  "personality": "sharp-tongued, proud, diligent, devoted, easily flustered",
+  "expression": "a stern pout with a blush across her cheeks",
+  "face": "a Desert face, sun-bronzed skin, a slim adult face with sharp high cheekbones, a slender high-bridged nose, a neat pointed chin and full rosy-brown lips; fierce light-green almond eyes lined with kohl under straight, drawn brows; sleek, straight chestnut-brown hair in a high tail to the waist, with two long strands framing the face; small gold crescent earrings",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth sun-bronzed skin, slim toned arms and a graceful neck",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted long desert dress with side slits",
+  "clothes": "a fitted teal cotton-silk dress to the ankle, cut close from shoulder to hip, with a small teardrop opening below the collar edged in pistachio embroidery, close sleeves buttoned back at the elbow and side slits to mid-thigh over slim pistachio-green trousers, a wide pomegranate-red sash wound tightly at the waist with small medicine pouches, a light pomegranate-red scarf loose around the neck and pointed pomegranate-red slippers",
+  "palette": [
+   [
+    "bright teal",
+    "#128a8c"
+   ],
+   [
+    "pomegranate",
+    "#a81e45"
+   ],
+   [
+    "pistachio",
+    "#c9e07a"
+   ]
+  ],
+  "kit": "a heavy brass mortar and pestle, with small stoppered glass bottles of powdered medicine at her sash",
+  "variant": "brass mortar and pestle",
+  "work": "Doctor: grinds herbs and minerals into medicines in the doctor building",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ "westerner-woman/firearm-5": {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-5",
+  "name": "European black-lace duchess",
+  "archetypeFamily": "femme fatale",
+  "twist": "A silver-haired European duchess who smiles sweetly and fires all six barrels of her pistol at once.",
+  "personality": "alluring, worldly, self-assured, ruthless, gracious",
+  "expression": "a slow, inviting smile with knowing eyes",
+  "face": "a European face, a strikingly beautiful woman of fifty with fair skin, fine lines at the eyes and beside the mouth, elegant high cheekbones, a refined straight nose, a graceful jaw and full plum-red lips; deep hazel eyes with smoky lids and long lashes under sleek dark-grey brows; lustrous silver hair swept up in a soft full twist, one long wave falling beside the face; emerald drop earrings",
+  "body": "mature",
+  "bodyText": "a mature woman of fifty, the mature lady archetype, whose face shows it: lines at the eyes, lines beside the mouth; a full bust, a trim waist, softly rounded hips and long elegant legs, smooth fair skin at the shoulders and neckline",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "black lace gown with a low neckline",
+  "clothes": "a floor-length black lace gown over an opaque emerald silk lining, with a low sweetheart neckline edged in pearl-silver satin, a boned bodice laced closely down the back with pearl-silver ribbon, long sheer lace sleeves that leave the shoulders bare, and a trailing skirt slit to mid-thigh on one side, a black velvet choker with an emerald, a slim black pistol belt with a pearl-silver silk bow at the hip, sheer black stockings and black satin heeled shoes",
+  "palette": [
+   [
+    "lace black",
+    "#17131b"
+   ],
+   [
+    "emerald",
+    "#0f8a5f"
+   ],
+   [
+    "pearl silver",
+    "#cfd8e6"
+   ]
+  ],
+  "kit": "a heavy flintlock pistol with a round cluster of six short barrels, engraved silver mounts and an ebony grip",
+  "variant": "six-barrelled volley pistol",
+  "work": "Overseer: keeps watch over the camp and its thralls from the Watchtower",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+}
