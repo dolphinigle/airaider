@@ -28,3 +28,8 @@ C = {
 "Whirling bronze scales": ("Bronze scales as high as a person, their two heavy pans whirling round and round on their chains in a wide circle.", "The two bronze pans hang still and level, a white feather in one of them.", 1.3),
 "Golden door with a knot": ("A golden double door in a golden stone frame, its handles tied together with thick rope in one enormous knot.", "Both golden doors stand wide open in their frame, the loose rope on the ground.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman under a pillar": ('A big, strong orc man with a bald head and a thick black beard, in a sleeveless brown tunic and trousers, bent under a fallen stone pillar, holding it up on his shoulders with his last strength, sweating, his teeth clenched.', 'The stone pillar lies on the ground. A big, strong orc man with a bald head and a thick black beard, in a sleeveless brown tunic and trousers, stands behind it, laughing and showing his muscles.', 1.1),
+ "Mummy maker": ('A slender woman with a straight black bob, in a leopard skin dress, sitting on a stool beside a heap of bandages. With a wicked smile she holds a strip of bandage stretched out between her hands.', 'A slender woman with a straight black bob sits on the stool wrapped in her own bandages from neck to toes, only her sour face looking out.', None),
+}

@@ -100,6 +100,14 @@ curios:
   rooms: [Great chain bridge, Sheep terraces]
   after: She leans on the open, empty pillory with a fierce grin, rubbing one wrist.
   classic: pillory
+  other:
+    sex: man
+    name: "Man in a pillory"
+    concept: "An angry wolfkin man in leather armour, locked in a wooden pillory by his neck and both wrists."
+    skills:
+    - "picks the lock"
+    - "knocks the lock off with a hammer"
+    after: "He leans on the open, empty pillory with a fierce grin, rubbing one wrist."
 - name: Fake dragon slayer
   concept: A grinning man in tin armour with a wooden sword, one foot on a painted dragon head, stuffing stolen golden cups into a sack.
   kind: person
@@ -112,6 +120,14 @@ curios:
   classic: fake hero
   picture: q060-c1-2
   words: {title: "A man in tin armour with a painted dragon head.", before: "a plump, grown human man with a curled blond moustache and blond hair, in thin, dented tin armour tied on with string over a yellow shirt, a wooden sword at his belt. Grinning broadly, he stands with one foot on a big dragon's head, which is plainly a stage piece of green-painted boards with round white eyes, and stuffs golden cups into a brown sack in his arm.", after: "the same man with the same moustache, hair and tin armour, sitting on the ground with his back against the same painted wooden dragon's head, a thick rope wound around his chest and the head, his wrists tied together in front of him, his lower lip pushed out in a sulk. The brown sack and the wooden sword lie on the ground beside him."}
+  other:
+    sex: woman
+    name: "Fake dragon slayer"
+    concept: "A grinning woman in tin armour with a wooden sword, one foot on a painted dragon head, stuffing stolen golden cups into a sack."
+    skills:
+    - "puts her in front for the attack on the dragon, and she gives up"
+    - "knocks the wooden sword out of her hand, and she gives up"
+    after: "She sits roped to her wooden dragon head, her wrists tied and her lip pushed out, the sack and the wooden sword beside her."
 - name: Half a giant eggshell
   concept: Half the eggshell of a giant bird, as high as a person, sky blue, as light as paper and as hard as steel.
   kind: thing

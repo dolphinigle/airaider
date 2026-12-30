@@ -28,3 +28,8 @@ C = {
 "Moray eel in jar": ("A spotted moray eel as thick as a leg, shooting out of a tall old clay jar and snapping its needle teeth.", "Only the eel's two round eyes look shyly over the edge of the tall jar.", 1.7),
 "Octopus in an archway": ("A huge orange octopus filling a stone archway with its arms, an empty clay jar standing at the foot of the arch.", "The stone archway is free, and the octopus looks happily out of the clay jar.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Bright blue man": ('A beautiful, muscular woman in a short bathing top and trunks, dyed bright blue from head to foot, sitting on a stone and looking sadly at her arms.', 'A beautiful, muscular woman in a short bathing top and trunks, bright blue from head to foot, stands there and shows off her muscles with a proud grin.', None),
+ "Smuggler with coconuts": ('A catfolk woman in a striped blouse and wide trousers, kneeling between two rows of hollow coconuts. She fills one with white pearls, a pot of glue and a brush beside her.', 'A catfolk woman in a striped blouse and wide trousers kneels there, both hands glued into one coconut and her arms roped to her sides, looking miserable.', None),
+}

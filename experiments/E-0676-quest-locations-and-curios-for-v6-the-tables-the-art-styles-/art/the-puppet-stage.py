@@ -28,3 +28,8 @@ C = {
 "Angry critic": ("A catfolk woman in evening dress, sitting on a red theatre seat. Furiously she blows a whistle and points ahead with an outstretched arm.", "She sits on the red seat clapping with shining eyes, the whistle forgotten in her lap.", None),
 "Painted brick wall": ("A high stage wall of wooden boards painted like red bricks, propped up on wooden feet.", "The painted wall has a real wooden door in it now, standing wide open.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Actress in seven costumes": ("A tall, handsome man with brown curls, in a crown, a pirate's coat, a clown's collar and one fairy wing, all at once. He sits on his suitcase in tears and waves for help.", 'He stands in shirt and trousers and takes a deep bow with a wide smile, the bits of costume at his feet.', None),
+ "Puppet master": ('A slim, beautiful woman with a sleek black bob, a purple tailcoat and trousers, sitting on a stool with a wicked smile. In her hands is a wooden puppet cross with long threads of light.', 'She sits tangled up in her own threads of light like a badly kept puppet, her wrists tied to the wooden cross.', None),
+}

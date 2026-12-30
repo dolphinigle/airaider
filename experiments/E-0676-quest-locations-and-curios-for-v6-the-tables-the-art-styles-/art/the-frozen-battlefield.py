@@ -28,3 +28,8 @@ C = {
 "Ram without soldiers": ("An old battering ram on wheels with nobody near it. Its heavy beam with an iron ram's head swings far out on its ropes.", "The heavy beam of the battering ram lies on the ground between the wheels, its iron head in the snow, the ropes hanging loose.", 1.4),
 "Fallen siege tower": ("A huge wooden siege tower, fallen on its side like a wall of thick boards, its big wheels in the air.", "A hole as big as a door leads right through the boards of the fallen tower.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Wounded messenger": ("A catfolk man, lean and athletic, in a messenger's red cloak, tunic and trousers, sitting on a leather saddlebag and holding his hurt leg, a sealed letter in his hand.", "A catfolk man in a messenger's red cloak, tunic and trousers sits up straight on the saddlebag with a bright smile, the letter tucked into his belt.", None),
+ "Boot thief": ("A strong, fit orc woman with a long black ponytail, in a padded army jacket and trousers, sitting on an army saddle on a wooden stand, greedily pulling on a dead soldier's fur boots.", 'A strong, fit orc woman in a padded army jacket and trousers hangs over the saddle like wet washing, grumpy, with only one boot on, her wrists and ankles roped to the stand.', 1.6),
+}

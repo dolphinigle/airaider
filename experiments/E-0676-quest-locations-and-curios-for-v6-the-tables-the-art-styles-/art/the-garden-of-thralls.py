@@ -28,3 +28,8 @@ C = {
 "Alarm bellflowers": ("A tall green bush full of silver bellflowers, all of them swinging and ringing wildly.", "Every silver bell on the green bush is tied up tightly with thread and hangs still.", 1.3),
 "Gate full of roses": ("An iron double gate between two stone posts, tangled up from top to bottom in thick, thorny purple roses.", "Both wings of the iron gate stand wide open between the stone posts, cut rose stems hanging from them.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Spellbound fighter": ('A strong orc man with a black topknot, in armour, standing on a white stone pedestal as stiff as a statue. He has blank purple eyes and a glowing collar.', 'He stands grinning on the pedestal and shows his muscles, his eyes clear and the broken collar at his feet.', 1.5),
+ "Enchantress at a rose pole": ('A vain elf man with long pale blond hair, in black velvet, with glowing purple eyes. He hangs glowing silver collars on a tall rose pole, like ripe fruit.', 'He stands tied to the rose pole, green garden string wound around him from his shoulders to his knees, and pouts.', None),
+}

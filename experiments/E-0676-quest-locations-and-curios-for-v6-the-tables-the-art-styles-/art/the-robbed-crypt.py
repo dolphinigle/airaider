@@ -28,3 +28,8 @@ C = {
 "Tomb with spears": ("A long, low stone tomb with a row of sharp iron spears shooting up out of its lid.", "Only short stumps stick out of the lid of the stone tomb. The spear points lie on the ground.", 1.3),
 "Stuck stone coffin": ("A huge stone coffin with a carved king on its lid, stuck upright between two stone pillars and filling the whole gap.", "The stone coffin stands beside one of the pillars, and the gap between them is open.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Knight who overslept": ('An elf man in old silver armour, sitting in an open stone coffin with cobwebs in his long pale hair. He looks lost and stretches out a hand for help.', 'He sits on the edge of the stone coffin in old silver armour, wide awake and smiling, his sword across his knees.', 1.0),
+ "Grave robber": ("A wolfkin man in dirty robber's clothes with a shovel on his back, lean and strong, kneeling beside a huge open sack and stuffing silver candlesticks into it.", 'He sits inside the huge sack, which is tied around his neck with rope, only his furious face looking out.', None),
+}

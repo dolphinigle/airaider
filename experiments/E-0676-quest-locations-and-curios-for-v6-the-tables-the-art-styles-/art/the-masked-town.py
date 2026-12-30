@@ -28,3 +28,8 @@ C = {
 "Cursed mask": ("A red wooden mask with real, sharp teeth, shooting forward from its iron stand on a long neck of black smoke and biting.", "The mask hangs still on its iron stand, with a friendly face and a closed mouth.", 1.3),
 "Guard at the mask gate": ("A big guard in a red robe and a grim painted mask, before a high closed wooden gate covered with masks. He shakes his head and points at his own mask.", "The high gate stands wide open, and the masked guard salutes beside it.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman with a stuck mask": ('An elf man with long blond hair, in a simple shirt and trousers, pulling desperately with both hands at a grinning painted mask that is stuck to his face.', 'The elf man with long blond hair, in a simple shirt and trousers, holds the grinning painted mask in one hand and laughs, his handsome face free.', None),
+ "False flower seller": ('A broad-shouldered man with short brown hair, in a smiling mask, with a big basket of flowers. The hem of a red robe and a curved dagger show under his white apron.', 'The broad-shouldered man in a white apron over a red robe kneels beside his flower basket, blindfolded and gagged with cloth, his wrists roped together. His smiling mask lies on the ground.', None),
+}

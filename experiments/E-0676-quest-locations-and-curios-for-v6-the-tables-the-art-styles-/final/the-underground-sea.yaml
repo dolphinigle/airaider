@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Island of daylight, Ship under dripstone]
   after: She stands laughing beside the heap of bottles with a packed bundle on her back.
+  other:
+    sex: man
+    name: "Castaway with returned letters"
+    concept: "An elf man in rags, sitting in a heap of bottles with his own letters in them, for the current brings them all back."
+    skills:
+    - "tells him that the squad has come to answer his letters in person"
+    - "cooks him the first hot meal in years"
+    after: "He stands laughing beside the heap of bottles with a packed bundle on his back."
 - name: Lying cave guide
   concept: "A smiling woman with a lantern, hiding a club behind her back, in front of a heap of robbed travellers' hats, boots and purses."
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Stairs to the dark sea, Forest of sea pillars]
   after: She stands there with roped hands and a sour face, her own lantern hanging around her neck.
   classic: false guide
+  other:
+    sex: man
+    name: "Lying cave guide"
+    concept: "A smiling man with a lantern, hiding a club behind his back, in front of a heap of robbed travellers' hats, boots and purses."
+    skills:
+    - "asks him the way to an island that does not exist, and catches him lying"
+    - "creeps up behind him and slips a rope around his wrists"
+    after: "He stands there with roped hands and a sour face, his own lantern hanging around his neck."
 - name: Basin of cave pearls
   concept: A natural stone basin on a thick foot, full of round, shining white stones that dripping water has polished into pearls.
   kind: thing

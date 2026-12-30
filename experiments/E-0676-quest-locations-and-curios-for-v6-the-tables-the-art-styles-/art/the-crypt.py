@@ -28,3 +28,8 @@ C = {
 "Skeleton with flying skull": ("A headless skeleton, its arm flung forward, its own laughing skull just flying out of its hand.", "The skull sits on its neck again. The skeleton feels it with both hands, quite surprised.", None),
 "Fallen church bell": ("A huge bronze church bell, twice as high as a person, wedged fast between two stone pillars.", "The bronze bell has burst into two halves, one at each pillar, with a wide gap between them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Priest with hiccups": ('A dragonkin woman, tall and graceful, in a white robe with a golden sash, a holy book in one hand and the other over her mouth, jerking with hiccups and very embarrassed.', 'A dragonkin woman in a white robe with a golden sash stands tall with her holy book raised, one hand on her heart and a relieved smile.', None),
+ "Necromancer in a coffin": ('A pale elf woman with long raven hair, in a black robe and a nightcap, napping in an open wooden coffin and hugging a staff with a glowing green skull.', 'A pale elf woman in a black robe and a nightcap sits up in the coffin, very cross, held by three hide straps, her wrists tied together. The skull staff lies broken in two.', 0.8),
+}

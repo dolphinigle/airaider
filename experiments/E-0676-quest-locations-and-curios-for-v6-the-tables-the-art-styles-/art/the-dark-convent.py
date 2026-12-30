@@ -28,3 +28,8 @@ C = {
 "Grabbing grave": ("A mound of earth with an iron cross, a very long, grey dead arm shooting out of it, its hand snatching low over the ground.", "The mound of earth with its iron cross is closed and smooth, and the arm is gone.", .8),
 "Sealed double door": ("A black double door in a stone frame, closed with crossed iron chains and seven big red wax seals.", "Both black doors stand wide open in the stone frame, the chains and broken red wax on the ground.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Kind nun": ("A smiling, broad-shouldered man with a short brown beard, in a monk's brown habit, a healer's bag on his knees, sitting with both ankles locked in wooden stocks.", 'The brown-bearded monk stands smiling behind the open stocks with his bag over his shoulder and the sleeves of his brown habit rolled up.', None),
+ "Fake priest": ("A sly, pretty woman in a crooked nun's habit, blonde locks slipping out of the veil, playing cards in her belt, leaning on a wooden pillory and counting a handful of coins.", "The blonde woman in the crooked nun's habit stands locked in the pillory by her neck and both wrists, with a sour face, the coins at her feet.", 1.1),
+}

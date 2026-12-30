@@ -28,3 +28,8 @@ C = {
 "Woman throwing coins": ("A stout woman beside a sack of heavy coins, her eyes shut, hurling handfuls of them wildly over her shoulder.", "She sits on her sack with folded hands and closed eyes, wishing with all her heart.", None),
 "Giant stone coin": ("A giant round coin of grey stone with a crown carved on it, stuck upright between two stone posts.", "The stone coin between the posts has a big hole in its middle, high enough to walk through.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman who wished for adventure": ('A strong orc man in plain farm clothes, broad-shouldered, with a black topknot, sitting on his packed travel bag, his chin in his hand, bored and waiting.', 'A strong orc man in plain farm clothes, broad-shouldered, with a black topknot, stands there beaming with both fists in the air and a packed travel bag on his back.', None),
+ "Lazy wish fairy": ('A laughing fairy man with pink wings, handsome, with tousled golden hair and a velvet dressing gown over shirt and trousers, in a soft armchair, tearing up wish letters. Hundreds of unopened ones lie around his feet.', 'A fairy man with pink wings and tousled golden hair, in a velvet dressing gown over shirt and trousers, sits in a soft armchair with roped hands and a sour face, unopened letters piled up in his lap right to his chin.', 1.0),
+}

@@ -28,3 +28,8 @@ C = {
 "Ghost with a hammer": ("A big, see-through ghost miner, swinging a great hammer in wild, wide circles. A chisel stands in the rock beside him, untouched.", "He leans on his hammer and wipes his forehead. The chisel is deep inside the rock.", None),
 "Cave-in with a hand cart": ("A heap of fallen rocks as high as two people, with snapped beams in it. An empty wooden hand cart stands at its foot.", "An open path leads through the middle of the rocks. The hand cart is full of stones.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman on a well winch": ('A round stone well, full to the brim with black water. A soaking wet catfolk man, tall and athletic, in shirt and trousers, clings to the wooden winch above it with arms and legs.', 'A tall, athletic catfolk man in a wet shirt and trousers stands beside a round stone well, laughing and pouring the water out of his boot.', 1.6),
+ "Greedy mine boss": ('A big, strong orc woman, beautiful, with long loose black hair, in a blouse and fine waistcoat with a gold watch chain, sitting on a keg. With a greedy smile she makes notes in a thick account book.', "A big, strong orc woman with long loose black hair, in a blouse and fine waistcoat with a gold watch chain, sits on a keg with a sour face, her wrists in irons, a dented miner's helmet jammed down to her eyebrows.", None),
+}

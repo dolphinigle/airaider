@@ -28,3 +28,8 @@ C = {
 "Orc with incense burner": ("A laughing, burly green orc woman in a torn priest's robe, swinging a heavy, smoking brass incense burner on a long chain in a wide circle.", "She looks in surprise at the short piece of chain in her hand, the burner in pieces beside her.", None),
 "Door with missing gems": ("A closed grey stone door in a white marble frame, three empty holes in the shape of cut gems in it, chisel marks around them.", "The stone door stands wide open in its white frame, three bright gems shining in its holes.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Dishwashing priest": ("A beautiful, slender catfolk woman in a priestess's robe and wet apron, her sleeves rolled up, disgusted. She stands at a washtub behind a mountain of dirty dishes.", "A beautiful, slender catfolk woman in a priestess's robe stands beside a washtub with a wide smile, her holy staff in her hand, the wet apron thrown over the dirty dishes.", None),
+ "Looter among prayer flags": ('A greedy, tall dragonkin woman in a leather vest and trousers, with a bulging sack, sitting in a heap of colourful prayer flags. She scratches the gold off a picture frame with a knife.', 'A tall dragonkin woman in a leather vest and trousers sits wrapped in a long string of colourful prayer flags from her shoulders to her knees, her hands tied, her expression sour.', None),
+}

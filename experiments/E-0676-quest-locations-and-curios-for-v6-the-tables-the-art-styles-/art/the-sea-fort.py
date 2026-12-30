@@ -28,3 +28,8 @@ C = {
 "Fencer with a swordfish": ("A merfolk man in a lace collar, lunging and slashing with a live swordfish, which he holds by its tail like a sword.", "He bows deeply with a hand on his heart. The swordfish hangs over his arm and rolls its eyes.", None),
 "Rusty sea portcullis": ("A lowered portcullis of rusty iron between two stone posts, hung with seaweed, a rusty winch at its side.", "The portcullis is pulled up high between its stone posts, only its points showing at the top.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Last guard on watch": ("A soaked, tall orc man with short hair in a soldier's blue uniform, blue mussels growing on his boots, leaning tiredly on his halberd with a hopeful smile.", 'He salutes in his blue uniform with a wide smile, his halberd over his shoulder and his feet in dry new boots.', None),
+ "Traitor with pearls": ("A sly, slender dragonkin woman in an officer's coat, sitting on a barrel and counting a handful of big pearls, a large iron gate key at her belt.", "She sits on the barrel in her officer's coat with a sour face, a small but very heavy iron anchor chained to both her wrists.", None),
+}

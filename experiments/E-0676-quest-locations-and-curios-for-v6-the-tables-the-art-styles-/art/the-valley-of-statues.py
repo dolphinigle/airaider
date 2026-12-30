@@ -28,3 +28,8 @@ C = {
 "Flicking stone hand": ("A giant living stone hand standing on its wrist, flicking its long finger out with great force.", "The finger of the stone hand is tied fast to its thumb with thick rope.", 1.7),
 "Boulder with stone fingers": ("A huge round boulder, held fast by the broken stone fingers of a giant.", "The boulder has rolled aside, the stone fingers lying in pieces beside it.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Explorer on a nose": ("An elf woman with short, wind-blown blonde hair, in dusty explorer's clothes, sitting on a big broken stone nose. In despair she shakes her compass and holds it to her ear.", "The elf woman with short, wind-blown blonde hair, in dusty explorer's clothes, sits up on the big broken stone nose with a big smile, her rucksack on her back, and points the way.", None),
+ "False statue": ("An orc woman, strong and beautiful, in a draped gown and cloak, painted grey all over, standing on a boulder in a queen's pose like a statue. Stolen purses peep out under her cloak.", 'The orc woman in a draped gown and cloak sits on the boulder with smeared grey paint and a sour face, her wrists in irons and her foot chained to the rock.', 1.7),
+}

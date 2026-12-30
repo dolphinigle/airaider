@@ -80,6 +80,14 @@ curios:
   rooms: [Ore ship landing, Frosty night side]
   after: He stands grinning with the anvil under one arm and a hammer in his belt, his tail held high.
   classic: blacksmith without a forge
+  other:
+    sex: woman
+    name: "Blacksmith without a forge"
+    concept: "A tall, strong wolfkin woman in a singed leather apron, thrown out because her fur keeps catching fire, sitting with both arms around her anvil."
+    skills:
+    - "tells her that the company has no smith, but plenty of water buckets"
+    - "offers her her own forge and a leather coat for her fur"
+    after: "She stands grinning with the anvil under one arm and a hammer in her belt, her tail held high."
 - name: Sunlight thief
   concept: A sly human man in dark glasses, kneeling at a bowl of liquid sunlight and filling it into glass jars.
   kind: person
@@ -89,6 +97,14 @@ curios:
   holds: [captive]
   rooms: [Hall of sun lenses, Steaming water steps]
   after: He kneels there with one horseshoe bent tightly around his wrists and another around his ankles, his dark glasses crooked.
+  other:
+    sex: woman
+    name: "Sunlight thief"
+    concept: "A sly human woman in dark glasses, kneeling at a bowl of liquid sunlight and filling it into glass jars."
+    skills:
+    - "roars at her to hold still while the horseshoes are bent around her"
+    - "grabs her and bends two horseshoes around her with bare hands"
+    after: "She kneels there with one horseshoe bent tightly around her wrists and another around her ankles, her dark glasses crooked."
 - name: Basket of golden sparks
   concept: An iron basket full of sparks from the great forge, which are cooling into little lumps of gold but still jump and hiss.
   kind: thing

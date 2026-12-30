@@ -28,3 +28,8 @@ C = {
 "Ghoul at dinner": ("A thin, hairless ghoul with long claws and a white napkin around his neck, leaping up from a small laid table, his mouth wide open.", "He sits tied to his chair with white cloth, a bare bone stuck between his teeth.", 1.2),
 "Zombie street guard": ("A zombie guard in rusty armour, as broad as a barn door, filling the whole gap between two iron lamp posts. He holds his halberd across it.", "He sleeps leaning against one of the lamp posts, his halberd beside him. The gap between the posts is open.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Postman with worn boots": ("A wolfkin woman, tall and long-legged, in a postwoman's blue coat, sitting sadly on her full letter bag, her toes looking out of her worn-out boots.", "A wolfkin woman in a postwoman's blue coat sits on the letter bag with a big grin and holds up her mended boots.", None),
+ "Green lamp lighter": ("A giggling, petite woman with wild blonde curls, in a corpse-caller's black robe and skull hat, on a short ladder, filling a crooked street lamp with glowing green oil.", 'A petite woman with wild blonde curls, in a black robe, stands tied to the lamp post with rope, her wrists bound and the oil can on her head like a hat.', 2.1),
+}

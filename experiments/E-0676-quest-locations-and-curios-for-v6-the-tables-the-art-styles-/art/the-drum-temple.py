@@ -28,3 +28,8 @@ C = {
 "Drummer in a trance": ("An orc man with blank white eyes, swinging a big wooden mallet in each hand wildly around him.", "He stands there blinking and rubs his eyes, both mallets on the ground.", None),
 "War drum in the gateway": ("A huge painted war drum, wedged tightly on its edge between two stone gateposts.", "The drum still stands between its gateposts, with a big hole right through it, as large as a doorway.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a drum": ('A big standing drum with a tear in its skin, a wolfkin woman looking out desperately, her hands over her ears.', "A wolfkin woman, pretty and slender, in a minstrel's blue tunic, stands laughing in a big open drum, a lute on her back and her arms in the air.", 1.7),
+ "Blood-shaman on a drum": ('An orc man, a strong blood-shaman with long black braids, a crown of bones and a hide robe, sitting on a small drum and painting red signs on his arms. A wooden carrying yoke lies beside him.', 'The orc man in a crown of bones and a hide robe kneels with a yoke across his shoulders, his wrists roped to its ends, a little drum dangling from each side.', None),
+}

@@ -100,6 +100,14 @@ curios:
   rooms: [Wrestling ring, Hammock grove]
   after: She stands beside the stump with a wide grin, one arm bent to show its muscles, a travel bag on her back.
   classic: arm-wrestling champion
+  other:
+    sex: man
+    name: "Bored arm-wrestling champion"
+    concept: "A wolfkin man with huge arms, his elbow on a tree stump, yawning, because nobody dares to wrestle him any more."
+    skills:
+    - "pushes his arm down after a long struggle, and he is delighted"
+    - "promises him stronger enemies than he has ever met"
+    after: "He stands beside the stump with a wide grin, one arm bent to show its muscles, a travel bag on his back."
 - name: False wolfkin
   concept: A sly human woman with false wolf ears and a fox tail on a string, hiding three stolen purses behind her back.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: ["Face painters' tent", Swap market]
   after: Only her sour face and her roped hands look out of a rolled-up painted tent hide, the false ears over one eye.
+  other:
+    sex: man
+    name: "False wolfkin"
+    concept: "A sly human man with false wolf ears and a fox tail on a string, hiding three stolen purses behind his back."
+    skills:
+    - "whirls him round and round in a dance, until he is rolled up in a painted tent hide"
+    - "sneaks up and rolls him up in a painted tent hide"
+    after: "Only his sour face and his roped hands look out of a rolled-up painted tent hide, the false ears over one eye."
 - name: Lump of star iron
   concept: A black lump of star iron with two thick rope handles, half sunk in a heap of sand, which no wrestler has ever lifted.
   kind: thing

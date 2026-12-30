@@ -28,3 +28,8 @@ C = {
 "Kraken's tentacle": ("A thick violet tentacle rearing up out of a heap of rocks, a rusty anchor in its grip, ready to smash it down.", "The tentacle lies curled up on the heap of rocks, and the rusty anchor lies beside it.", 2.2),
 "Front of a wrecked ship": ("The broken front half of a small wooden ship, as high as a wall and overgrown with shells and weed.", "The broken ship has a big hole right through its middle, wide enough to walk through, with splintered planks around it.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Kraken hunter": ('A gloomy, strong orc woman with wild red hair, a wooden leg and a harpoon, sitting on her smashed little boat. She holds up her thumb for a lift.', 'She sits up straight on her smashed boat with a wide grin and holds her harpoon high.', None),
+ "Shoe buckle thief": ("A dragonkin man, tall and broad-shouldered, in a long leather coat, leaning on a broken mast and polishing a golden shoe buckle with a smug smile. Beside him lies a heap of drowned sailors' shoes.", 'He stands tied to the broken mast with thick rope, his wrists bound and his face sour, the golden buckles at his feet.', None),
+}

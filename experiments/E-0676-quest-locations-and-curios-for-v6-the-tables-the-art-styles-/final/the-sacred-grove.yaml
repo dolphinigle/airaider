@@ -80,6 +80,14 @@ curios:
   rooms: [Ribbon birches, Fallen giant tree]
   after: The trunk stands wide open, and he stands in front of it, laughing and waving his pointed hat.
   classic: wizard locked in a tree
+  other:
+    sex: woman
+    name: "Witch in a trunk"
+    concept: "An orc witch locked in a hollow tree trunk, her head and pointed hat looking out at the top and her boots at the bottom."
+    skills:
+    - "asks the old tree kindly, and it opens its bark like a coat"
+    - "speaks the spell that she has forgotten, and the trunk opens"
+    after: "The trunk stands wide open, and she stands in front of it, laughing and waving her pointed hat."
 - name: Holy wood thief
   concept: A smug woman with a big saw, sitting on a stack of freshly cut branches that still have holy ribbons on them.
   kind: person
@@ -90,6 +98,14 @@ curios:
   rooms: [Fallen giant tree, Forest clearing, Trees with faces]
   after: She sits on the stack with a sour face, her hands roped together and her arms tied to her sides with holy ribbons.
   classic: roped hands
+  other:
+    sex: man
+    name: "Holy wood thief"
+    concept: "A smug man with a big saw, sitting on a stack of freshly cut branches that still have holy ribbons on them."
+    skills:
+    - "agrees on a price for the wood, and ropes the hand he holds out for the money"
+    - "roars at him until he drops the saw and gives up"
+    after: "He sits on the stack with a sour face, his hands roped together and his arms tied to his sides with holy ribbons."
 - name: Badger with gold strings
   concept: A big wooden badger sitting on a flat stone, with string after string of gold coins hung around its neck.
   kind: thing

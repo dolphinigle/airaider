@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Lava fall, Great gong pavilion]
   after: He stands there in plain farm clothes with a huge grin under his half head of hair, the orange robe on the ground.
+  other:
+    sex: woman
+    name: "Half-shaven novice"
+    concept: "A strong, fit woman in a novice's orange robe, with one half of her head shaved and long hair on the other, who has changed her mind."
+    skills:
+    - "tells her that she may simply leave, and that a place in the company is free"
+    - "offers her good pay in a company where everybody keeps their hair"
+    after: "She stands there in plain farm clothes with a huge grin under her half head of hair, the orange robe on the ground."
 - name: Thieving priestess
   concept: A dragonkin priestess in red and gold silk, kneeling beside a stone post and hiding stolen coins in her sleeve.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Hall of small dragons, Red ribbon cave]
   after: She kneels chained to the stone post by an iron collar, her wrists in irons and the coins on the ground before her.
   classic: iron collar and chain
+  other:
+    sex: man
+    name: "Thieving priest"
+    concept: "A dragonkin priest in red and gold silk, kneeling beside a stone post and hiding stolen coins in his sleeve."
+    skills:
+    - "reminds him of his vows until he gives himself up"
+    - "roars at him until all the coins fall out of his sleeve"
+    after: "He kneels chained to the stone post by an iron collar, his wrists in irons and the coins on the ground before him."
 - name: Tree with golden leaves
   concept: A small old tree in a big stone pot, its leaves thin and shiny like beaten gold.
   kind: thing

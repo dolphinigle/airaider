@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Ward of odd beds, Room of spare parts]
   after: He sits on the edge of the chair, the straps hanging loose, and proudly holds up his own big tooth.
+  other:
+    sex: woman
+    name: "Woman with a toothache"
+    concept: "A big, strong orc woman strapped to a dentist's chair, a cloth tied around her swollen cheek, her eyes wide with fear."
+    skills:
+    - "pulls the bad tooth out properly and loosens the straps"
+    - "cuts the straps, and pulls the tooth with fine pincers"
+    after: "She sits on the edge of the chair, the straps hanging loose, and proudly holds up her own big tooth."
 - name: Mad golem maker
   concept: A wild-eyed man with a white streak in his black hair and long rubber gloves, giggling and sewing a third arm onto a cloth dummy.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Cellar of giant hands, Doctor's messy bedroom]
   after: He stands beside the three-armed dummy in a tight white straitjacket, with an offended face.
   classic: mad inventor; straitjacket
+  other:
+    sex: woman
+    name: "Mad golem maker"
+    concept: "A wild-eyed woman with a white streak in her red curls and long rubber gloves, giggling and sewing a third arm onto a cloth dummy."
+    skills:
+    - "holds out a fine new coat for her, with very long sleeves"
+    - "invites her to give a famous speech, for which she must wear a special coat"
+    after: "She stands beside the three-armed dummy in a tight white straitjacket, with an offended face."
 - name: Lightning in a bottle
   concept: A corked glass bottle as high as a person in an iron stand, a golden bolt of lightning floating in it, glittering like a jewel.
   kind: thing

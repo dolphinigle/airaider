@@ -28,3 +28,8 @@ C = {
 "Crocodile in a washtub": ("A white crocodile bursting out of a round washtub of soap foam, its wide jaws about to snap shut.", "Only two frightened yellow eyes look out of the white foam in the washtub.", 1.2),
 "Wall of old fat": ("A high grey lump of old kitchen fat, rags and bones, stuck tightly between two brick pillars.", "A round hole leads right through the grey fat between the pillars, big enough to walk through.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Guard with nose peg": ("A broad-shouldered wolfkin man in a city guard's uniform, sitting miserably on a crate with a clothes peg on his nose.", "A broad-shouldered wolfkin man in a city guard's uniform sits up straight on a crate and beams, a clothes peg in his hand and a travel bag beside him.", None),
+ "Catfolk burglar": ('A muscular catfolk man in black clothes, sitting on a sack of stolen silver plates and candlesticks and coiling up his long climbing rope.', 'A muscular catfolk man in black clothes sits sulking on a sack of stolen silver, his hands bound, his own rope wound around him from shoulders to hips.', None),
+}

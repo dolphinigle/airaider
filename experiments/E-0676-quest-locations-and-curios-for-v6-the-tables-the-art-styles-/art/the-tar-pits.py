@@ -28,3 +28,8 @@ C = {
 "Tar barrel with eyes": ("An open barrel of bubbling black tar with two yellow eyes, a long sticky arm of tar striking out of it.", "The lid sits tightly on the barrel, with a few black drops around its edge.", 1.1),
 "Ribs full of tar": ("A row of giant white ribs standing upright, the gaps between them filled with hard black tar.", "The hard tar has a wide hole in it between two ribs, big enough to walk through.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Mammoth hunter": ('A rugged man with long blond hair and a short beard, in hide armour, sitting lonely on a heap of mammoth bones, a big spear across his knees, waving for company.', 'A rugged man with long blond hair and a short beard, in hide armour, sits on a heap of mammoth bones and laughs, a big spear over his shoulder, his travel bag packed.', 1.1),
+ "Bone faker": ("A sly orc man with a black topknot, in a patched waistcoat and trousers, kneeling beside an open tub of tar, gluing goat horns onto a horse's skull with a tar brush.", 'An orc man with a black topknot, in a patched waistcoat and trousers, stands with both feet stuck in an open tub of tar, his hands roped together and his face sour.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Ruby miner with sieve": ("A dusty miner, shaking a sieve as big as a cartwheel so wildly that red gravel flies in all directions.", "He holds up one small ruby and beams, the empty sieve beside him.", None),
 "Heap of ore carts": ("A heap of iron mine carts, crashed into each other and tangled up as high as two people.", "The iron mine carts stand in two groups, with a wide gap between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Miner with stuck hand": ('A muscular human woman with a dark braid, in a short top and work trousers, kneeling at a boulder and pulling with all her might, her arm stuck in a narrow hole, a red gleam inside it.', 'A muscular human woman with a dark braid, in a short top and work trousers, kneels beside a boulder with a relieved laugh, wiggling the fingers of her free hand.', None),
+ "Ruby thief": ('An orc man, brawny, with a black topknot, in dusty long-sleeved work clothes, sitting on a crate and hiding rubies in a hollow loaf of bread.', 'A brawny orc man with a black topknot, in dusty long-sleeved work clothes, sits on a crate like a scarecrow, a pickaxe handle through both his sleeves, his wrists roped to it, a hollow loaf of bread at his feet.', None),
+}

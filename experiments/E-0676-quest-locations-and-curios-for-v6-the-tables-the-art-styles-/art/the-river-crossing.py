@@ -28,3 +28,8 @@ C = {
 "Soldier fighting mosquitoes": ("A sweating man in a soldier's blue trousers and open shirt in a thick cloud of mosquitoes, striking wildly all around him with a heavy paddle.", "He sits there smiling, the paddle across his knees, without a single mosquito.", None),
 "Wall of wet uniforms": ("Hundreds of heavy, dripping blue uniform coats, hanging close together on ropes between two high posts, down to the ground.", "A wide gap has opened between the blue coats on the ropes, a few wooden pegs still hanging there.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Wounded soldier": ('A woman with a loose brown ponytail in a torn blue coat and trousers, sitting against a broken wheel in pain, both hands pressed on her wounded leg.', 'She sits up straight against the broken wheel in her torn blue coat, brown ponytail over her shoulder, grinning and saluting, a clean white bandage around her leg.', None),
+ "Stuck scout": ('A scowling, lean and strong wolfkin man in a blue coat covered with reeds, stuck in a mud hole up to his knees and hiding a spyglass behind his back.', 'He stands in the mud up to his knees with a sour face, his blue coat covered with reeds, his hands roped together, a frog on his head.', None),
+}

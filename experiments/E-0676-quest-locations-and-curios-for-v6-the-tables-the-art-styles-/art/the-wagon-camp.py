@@ -28,3 +28,8 @@ C = {
 "Chained horn beast": ("A shaggy beast like a rhinoceros with three horns, its fur full of thistles, lunging forward furiously on a long iron chain.", "The shaggy beast lies calmly and chews hay, its fur clean, a heap of thistles beside it.", 1.5),
 "Wagon in the gap": ("A heavy wooden wagon full of iron spikes between two thick posts, chained to both of them.", "The wagon is rolled aside from the two posts, the broken chains on the ground. The gap between the posts is free.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman under a yoke": ('A tall, muscular dragonkin man with a heavy wooden ox yoke on his shoulders, sitting on the ground and glaring.', 'A tall, muscular dragonkin man stands with one foot on a broken wooden ox yoke, grinning and rolling his free shoulders.', None),
+ "Wheel thief": ('A masked wolfkin woman in a dark tunic and trousers, sneaking on tiptoe with a huge stolen wagon wheel in both arms.', 'A masked wolfkin woman in a dark tunic and trousers is tied to the spokes of a huge wagon wheel by her wrists and ankles, her arms spread, looking very annoyed.', 1.1),
+}

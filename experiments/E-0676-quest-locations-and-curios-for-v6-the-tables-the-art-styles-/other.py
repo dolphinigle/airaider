@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""E-0676, the other sex of every recruit and captive curio (v6-todo B38, D-1103 points 3845, 3963): a second person in the same scene.
+other.py list            the 721, by enemy; how many have their second version
+other.py write [enemy ..]  one Opus call for ten people (EFFORT=medium, SLOTS=4) by OTHER-BRIEF.md -> raw/other/<place>--<curio>.json; what is there is skipped
+other.py check           every written row by the rules -> prints the faults
+other.py read [enemy ..]  a fresh Opus reader beside the first versions -> raw/other-read/<enemy>-<n>.json: {id: mended fields}; other.py mend puts them into raw/other
+other.py put             into the tables: `other:` under the curio in final/<place>.yaml, its art concept in O of art/<place>.py"""
+import collections, glob, json, os, re, runpy, shutil, subprocess, sys, threading, time, yaml
+from concurrent.futures import ThreadPoolExecutor as TX
+H = os.path.dirname(os.path.abspath(__file__)); os.chdir(H); O = 'raw/other'; os.makedirs(O, exist_ok=True)
+M = re.compile(r'\b(man|men|he|his|him|himself)\b', re.I); W = re.compile(r'\b(woman|women|she|her|hers|herself)\b', re.I)
+KEYS = ('name', 'concept', 'skills', 'after', 'before_art', 'after_art')
+def sex(c, a):   # whom the pronouns of the picture mean, the after first
+    for t in (c['after'], a[1], c['concept'], a[0]):
+        m, w = len(M.findall(t)), len(W.findall(t))
+        if m != w: return 'man' if m > w else 'woman'
+def rows():
+    R = []
+    for f in sorted(glob.glob('final/*.yaml')):
+        d = yaml.load(open(f), Loader=yaml.CSafeLoader); p = os.path.basename(f)[:-5]; A = runpy.run_path(f'art/{p}.py')['C']
+        for i, c in enumerate(d['curios'], 1):
+            h = [x for x in c['holds'] if x in ('recruit', 'captive')]
+            if h: R.append(dict(id=f'{p}--{i}', place=d['location'], file=p, enemy=d['enemy'], land=d['land'], what=h[0], c=c, a=A[c['name']], sex=sex(c, A[c['name']]), names=[x['name'] for x in d['curios']], where=d))
+    return R
+def first(r): c, a = r['c'], r['a']; return dict(name=c['name'], concept=c['concept'], skills=[f'{s[0]}: {s[1]}' for s in c['skills']], after=c['after'], before_art=a[0], after_art=a[1])
+def ask(B):
+    L = {l['name']: l['concept'] for l in json.load(open('locations.json'))}
+    return open('OTHER-BRIEF.md').read() + f"\n\n# The {len(B)} people\n\nThey all belong to places of this enemy: {B[0]['enemy']}.\n\n" + '\n\n'.join(f"## {n}. {r['what']}, now a {r['sex']}; write a {'woman' if r['sex'] == 'man' else 'man'}\nThe place: {r['place']}. {L[r['place']]}\nThe first version: {json.dumps(first(r), ensure_ascii=False)}" for n, r in enumerate(B, 1)) + '\n\nAnswer with one line of compact JSON for each, in their order, nothing else: {"n": 1, "name": "", "concept": "", "skills": ["", ""], "after": "", "before_art": "", "after_art": "", "note": ""}. In "skills" leave out the skill\'s name and the colon.'
+def call(q):
+    env = {k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY') and not k.startswith('CLAUDE')}
+    p = subprocess.run(['nice', '-n', '10', shutil.which('claude') or '/home/irvan/.local/bin/claude', '-p', '--model', 'opus', '--effort', os.environ.get('EFFORT', 'medium'), '--system-prompt', 'You are a careful writer of game content. You answer with only the JSON that is asked for.', '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=q, capture_output=True, text=True, timeout=900, env=env, cwd=H + '/raw')
+    r = json.loads(p.stdout); r = r[-1] if isinstance(r, list) else r; s = str(r.get('result') or '')
+    if r.get('is_error') or '{' not in s: raise RuntimeError(s[:200] or p.stderr[:200])
+    return s, r.get('total_cost_usd') or 0
+def bad(r, d):
+    b = []; c = r['c']; new = 'woman' if r['sex'] == 'man' else 'man'; N, X = (W, M) if new == 'woman' else (M, W)
+    if any(k not in d for k in KEYS) or len(d['skills']) != len(c['skills']): return ['fields']
+    T = [d['concept'], *d['skills'], d['after'], d['before_art'], d['after_art']]
+    if len(d['name'].split()) > 5: b.append('long name')
+    if d['name'] != c['name'] and d['name'] in r['names']: b.append('name is another curio here')
+    if len(d['concept'].split()) > 30 or len(d['after'].split()) > 32: b.append('long concept or after')
+    if max(len(d['before_art'].split()), len(d['after_art'].split())) > max(48, *(len(x.split()) + 6 for x in r['a'][:2])): b.append('long art')
+    if not N.search(d['before_art']): b.append(f'art does not say {new}')
+    if not N.search(d['after']) or not N.search(d['after_art']): b.append('after without the person')
+    x = [m[0] for t in T for m in [X.search(t)] if m]; own = X.search(' '.join([c['concept'], c['after'], *(s[1] for s in c['skills']), *r['a'][:2]])) is not None and N.search(' '.join([c['concept'], c['after'], *(s[1] for s in c['skills']), *r['a'][:2]])) is not None
+    if x and not own: b.append(f'still says {x}')
+    if re.search(r'\b(child|children|boy|girl|baby|kid|leather (strap|cuff|collar)s?|naked|nude|topless|cross(es)?\b(?! (as|with|and|look)))', ' '.join(T), re.I) and not re.search(r'\bcross\b', ' '.join([c['concept'], c['after'], *r['a'][:2]])): b.append('a word to look at')
+    return b
+def have(r): return os.path.exists(f"{O}/{r['id']}.json")
+def write(who):
+    R = [r for r in rows() if (not who or r['enemy'] in who) and not have(r)]; G = collections.defaultdict(list); [G[r['enemy']].append(r) for r in R]; B = [v[i:i + 10] for v in G.values() for i in range(0, len(v), 10)]; L = threading.Lock(); S = [0, 0.]
+    print(len(R), 'to write in', len(B), 'calls', flush=True)
+    def one(b):
+        t = time.time()
+        try: s, usd = call(ask(b))
+        except Exception as e: print('ERR', b[0]['id'], repr(e)[:200], flush=True); return
+        dec = json.JSONDecoder(); i = n = 0
+        while (i := s.find('{', i)) >= 0:
+            try: d, i = dec.raw_decode(s, i)
+            except ValueError: i += 1; continue
+            if isinstance(d, dict) and 1 <= int(d.get('n') or 0) <= len(b) and all(k in d for k in KEYS): r = b[int(d.pop('n')) - 1]; json.dump(d, open(f"{O}/{r['id']}.json", 'w'), ensure_ascii=False, indent=1); n += 1
+        with L: S[0] += n; S[1] += usd; print(time.strftime('%H:%M:%S'), b[0]['enemy'], n, 'of', len(b), round(time.time() - t), 's; all', S[0], f'${S[1]:.2f}', flush=True)
+    with TX(int(os.environ.get('SLOTS', 4))) as x: list(x.map(one, B))
+READ = """You are a careful reader of rows for a humorous fantasy game (PG). In each quest place the squad meets a recruit or a captive. Every person has a first version, which is accepted, and a new second version: the other sex in the same scene, with the same joke. Read each new version beside its first one, as a player who sees only the picture, and mend only real faults:
+- a he, she, his, her or him that means the wrong one; a leftover of the first sex; a merc called he or she;
+- the scene, the reason, the prize or the end has changed without need; something needed for the joke is lost; a thing named in "after" that was never there; the after does not follow from every skill;
+- a strained or wrong name; a name that no longer fits;
+- "before_art" or "after_art" does not say the person's people and sex ("an orc woman", "a fairy man"; for wolfkin, catfolk and dragonkin nothing about ears, fur, horns or faces), or the two pictures would show different people or clothes, unless the scene changes them;
+- not plainly grown up; a woman whose looks are the joke; somebody naked or shown in a sexual way; an old or grey wolfkin or catfolk man; a child or an animal's young; bonds of anything but iron, rope, hide, wood or cloth (or the scene's own thing, such as a ribbon or a net);
+- two people of this list who would look alike.
+A row that is fine is left out. Never rewrite for taste."""
+def read(who):
+    os.makedirs('raw/other-read', exist_ok=True); G = collections.defaultdict(list); [G[r['enemy']].append(r) for r in rows() if have(r) and (not who or r['enemy'] in who)]
+    def one(e):
+        o = f"raw/other-read/{re.sub('[^a-z]+', '-', e.lower())}.json"; R = G[e]
+        if os.path.exists(o): return
+        try: s, usd = call(READ + f'\n\nThe places of this enemy: {e}.\n\n' + '\n\n'.join(f"## {n}. {r['what']}, {r['place']}\nFirst: {json.dumps(first(r), ensure_ascii=False)}\nNew: {json.dumps({k: v for k, v in json.load(open(f'{O}/' + r['id'] + '.json')).items() if k in KEYS}, ensure_ascii=False)}" for n, r in enumerate(R, 1)) + '\n\nAnswer with only one JSON object: {"<number>": {"why": "the fault in a few words", "<field>": "its whole mended text", ...}}, only the rows and fields to mend; "skills" is the whole list. Nothing to mend: {}.')
+        except Exception as x: print('ERR', e, repr(x)[:200], flush=True); return
+        d = json.JSONDecoder().raw_decode(s, s.index('{'))[0]; json.dump({R[int(k) - 1]['id']: v for k, v in d.items()}, open(o, 'w'), ensure_ascii=False, indent=1); print(time.strftime('%H:%M:%S'), e, len(d), 'of', len(R), f'${usd:.2f}', flush=True)
+    with TX(int(os.environ.get('SLOTS', 4))) as x: list(x.map(one, sorted(G)))
+def mend():
+    n = 0; R = {r['id']: r for r in rows()}
+    for f in sorted(glob.glob('raw/other-read/*.json')):
+        for i, v in json.load(open(f)).items():
+            g = f'{O}/{i}.json'; d = json.load(open(g)); w = {k: x for k, x in v.items() if k in KEYS and x and (k != 'skills' or isinstance(x, list) and len(x) == len(d['skills']))}
+            if any(d[k] != x for k, x in w.items()): n += 1; print(i, '|', v.get('why'), '|', list(w)); d.update(w); json.dump(d, open(g, 'w'), ensure_ascii=False, indent=1)
+    print(n, 'mended')
+def q(t): return json.dumps(t, ensure_ascii=False)
+def put():
+    F = collections.defaultdict(list); [F[r['file']].append(r) for r in rows() if have(r)]; n = 0
+    for p, R in F.items():
+        f = f'final/{p}.yaml'; t = open(f).read(); A = {}
+        for r in R:
+            d = json.load(open(f"{O}/{r['id']}.json")); new = 'woman' if r['sex'] == 'man' else 'man'
+            if 'other' not in r['c']:
+                L = t.split('\n'); k = L.index('curios:'); at = [i for i in range(k, len(L)) if L[i].startswith('- name:')]; i = at[int(r['id'].rsplit('--', 1)[1]) - 1]; e = next((j for j in at if j > i), len(L))
+                while not L[e - 1].strip(): e -= 1
+                L[e:e] = ['  other:', f'    sex: {new}', f"    name: {q(d['name'])}", f"    concept: {q(d['concept'])}", '    skills:', *(f'    - {q(s)}' for s in d['skills']), f"    after: {q(d['after'])}"]; t = '\n'.join(L); n += 1
+            A[r['c']['name']] = (d['before_art'], d['after_art'], *r['a'][2:])
+        open(f, 'w').write(t); g = f'art/{p}.py'; s = open(g).read(); s = re.sub(r'\n# The other sex.*\Z', '', s, flags=re.S).rstrip('\n')
+        open(g, 'w').write(s + '\n# The other sex of the recruit and the captive (other.py), by the first version\'s name\nO = {\n' + ''.join(f' {q(k)}: {v!r},\n' for k, v in A.items()) + '}\n')
+    print(n, 'put in', len(F), 'places')
+if __name__ == '__main__':
+    a = sys.argv[1:] or ['list']
+    if a[0] == 'list': R = rows(); print(len(R), collections.Counter((r['what'], r['sex']) for r in R), 'written', sum(map(have, R)), collections.Counter(r['enemy'] for r in R).most_common(3))
+    elif a[0] == 'write': write(a[1:])
+    elif a[0] == 'check':
+        n = 0
+        for r in rows():
+            if have(r) and (b := bad(r, d := json.load(open(f"{O}/{r['id']}.json")))): n += 1; print(r['id'], '|', r['c']['name'], '->', d['name'], '|', b)
+        print(n, 'with a fault')
+    elif a[0] == 'read': read(a[1:])
+    elif a[0] == 'mend': mend()
+    elif a[0] == 'put': put()

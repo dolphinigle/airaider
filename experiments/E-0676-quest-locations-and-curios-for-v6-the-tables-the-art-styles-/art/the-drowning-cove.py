@@ -28,3 +28,8 @@ C = {
 "Giant puffer fish": ("A stranded puffer fish as big as a cow, blown up round as a ball and furious, its long spines sticking out all around.", "The puffer fish lies there flat and wrinkled like an empty bag, its spines folded down, and smiles shyly.", 1.4),
 "Wall of ship chains": ("A wall of thick, rusty ship chains, stretched one above another between two stone posts.", "The two stone posts stand with nothing between them. The chains lie on the ground in pieces.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man chained to a rock": ('A blue-scaled dragonkin woman, slender, in a torn shirt and trousers, chained by her wrists to a black sea rock, wet and covered in seaweed.', 'The blue-scaled dragonkin woman in a torn shirt and trousers sits on the black sea rock with a broad smile, the loose chains hanging down beside her.', 1.3),
+ "Pirate woman": ("A handsome pirate man with a short black beard, in a long captain's coat and a big hat, sitting on an old anchor and greedily counting gold coins into a purse. Empty iron shackles hang from his belt.", "The black-bearded pirate man in the long captain's coat sits on the anchor with a sour face, his wrists in irons and a heavy chain holding him to it.", None),
+}

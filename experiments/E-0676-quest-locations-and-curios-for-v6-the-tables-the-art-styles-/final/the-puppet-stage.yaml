@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Flat wooden forest, Under the stage]
   after: She stands there in shirt and trousers and takes a deep bow with a wide smile, the bits of costume at her feet.
+  other:
+    sex: man
+    name: "Actor in seven costumes"
+    concept: "A tall man in a crown, a pirate's coat and one fairy wing, sitting on his suitcase in tears and waving to the squad."
+    skills:
+    - "calls out his name at last, and gives him a part in the company"
+    - "offers him the leading part, and real pay"
+    after: "He stands there in shirt and trousers and takes a deep bow with a wide smile, the bits of costume at his feet."
 - name: Puppet master
   concept: "A thin man with a waxed moustache and a purple tailcoat on a stool, a wooden puppet cross with threads of light in his hands."
   kind: person
@@ -113,6 +121,14 @@ curios:
   classic: puppet master
   picture: q080-c1-2
   words: {title: "A thin man in a purple tailcoat on a stool.", before: "a thin grown man with slick black hair and a long, waxed, curled black moustache, in a purple tailcoat, a white shirt and striped trousers, sitting on a round wooden stool with a sly smile. He holds a wooden puppet cross up in both hands, and thin threads of violet light hang down from it to the ground.", after: "the same man with the same face, moustache and purple tailcoat, sitting on the same stool with a furious look, wound around and around from his shoulders to his knees with his own threads of violet light, both wrists tied fast to the wooden cross in front of his chest."}
+  other:
+    sex: woman
+    name: "Puppet mistress"
+    concept: "A slim woman with a sleek black bob and a purple tailcoat on a stool, a wooden puppet cross with threads of light in her hands."
+    skills:
+    - "makes the threads turn around and tie her up"
+    - "shoots the cross out of her hands, and it falls and tangles her up"
+    after: "She sits tangled up in her own threads like a badly kept puppet, her wrists tied to the wooden cross."
 - name: Spool of light
   concept: "A wooden spool as high as a person's waist, wound thick with shining purple thread of light."
   kind: thing

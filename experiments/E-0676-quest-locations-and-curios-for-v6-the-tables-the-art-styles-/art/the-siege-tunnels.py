@@ -28,3 +28,8 @@ C = {
 "Wild digging machine": ("An iron digging machine on wheels, six sharp shovels whirling at its front, steam hissing and earth flying.", "The iron machine stands still, its six shovels stopped, a thick iron bolt stuck between its cogs.", 1.1),
 "Stubborn pit pony": ("A shaggy brown pony harnessed to a cart full of earth, its legs braced stubbornly and its head down.", "The shaggy pony has pulled its cart aside and stands munching a carrot, the way beside it free.", 1.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Embarrassed engineer": ("An elf man, handsome, with tousled dark hair, in an engineer's leather coat, sitting on a crate and blushing over a drawn plan of a tunnel that runs in a circle.", 'He sits on the crate in his leather coat and laughs, dark hair tousled, the plan rolled up under his arm and a pencil behind his ear.', None),
+ "Saboteur with a bomb": ('A dragonkin woman in a black jacket and black trousers, sitting on the edge of a tall wicker basket and tying a long fuse to a round black bomb.', 'She is stuck in the basket like a folded chair, only her feet, her roped hands and her sour face looking out.', None),
+}

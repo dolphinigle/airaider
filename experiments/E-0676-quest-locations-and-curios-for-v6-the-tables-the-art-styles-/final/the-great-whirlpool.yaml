@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: [Edge of the whirlpool, Leaning pine shore]
   after: He sits up on his smashed boat with a wide grin and holds his harpoon high.
+  other:
+    sex: woman
+    name: "Kraken hunter"
+    concept: "A gloomy orc woman with a wooden leg and a harpoon, sitting on her smashed little boat and holding up her thumb for a lift."
+    skills:
+    - "promises her that the company hunts even bigger monsters"
+    - "offers her a good price for every monster she spears"
+    after: "She sits up on her smashed boat with a wide grin and holds her harpoon high."
 - name: Shoe buckle thief
   concept: A dragonkin woman in a long leather coat, leaning on a broken mast and polishing golden shoe buckles that she has stolen from drowned sailors.
   kind: person
@@ -108,6 +116,14 @@ curios:
   rooms: ["Wreckers' beach", Edge of the whirlpool]
   after: She stands tied to the mast with thick rope, her wrists bound and her face sour, the golden buckles at her feet.
   classic: tied to a mast
+  other:
+    sex: man
+    name: "Shoe buckle thief"
+    concept: "A dragonkin man in a long leather coat, leaning on a broken mast and polishing golden shoe buckles that he has stolen from drowned sailors."
+    skills:
+    - "pins his coat to the mast with an arrow, then ties him up"
+    - "roars at him until he puts his hands up, then ties him to the mast"
+    after: "He stands tied to the mast with thick rope, his wrists bound and his face sour, the golden buckles at his feet."
 - name: Kraken ink
   concept: A dead kraken no longer than a rowing boat, lying over a rock, ink dripping from it into a tub, shimmering violet and gold.
   kind: thing

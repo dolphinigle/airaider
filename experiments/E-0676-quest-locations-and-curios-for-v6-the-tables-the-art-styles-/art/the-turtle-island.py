@@ -28,3 +28,8 @@ C = {
 "Swordfish in a palm": ("A flying swordfish with fins like wings, its sword stuck fast in a short palm trunk, whipping its sharp tail furiously.", "The swordfish floats quietly beside the palm, a narrow slit in the trunk.", 1.7),
 "Stuck star": ("A giant fallen golden star, stuck fast with its points between two palm trunks.", "The two palms stand alone, a little golden glitter on the ground between them.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Star catcher": ("A dragonkin man, lean and strong, in a fisher's waistcoat and rolled-up trousers, with a net on a long pole, looking crossly through the big burnt hole in it.", "A lean, strong dragonkin man in a fisher's waistcoat proudly holds up the whole net, a small bright star shining in it.", None),
+ "Pirate steering the turtle": ("A proud orc man with a broad chest and a braided black beard, in a captain's hat and coat, turning a ship's wheel that is fixed to a wooden post.", "An orc man with a broad chest and a braided black beard, in a captain's hat and coat, stands with both wrists roped to the ship's wheel on its wooden post, the hat down over his eyes, his mouth cross.", None),
+}

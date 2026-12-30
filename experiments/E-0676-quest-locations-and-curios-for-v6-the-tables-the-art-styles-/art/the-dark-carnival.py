@@ -28,3 +28,8 @@ C = {
 "Circus ostrich": ("An ostrich with a tall red feather on its head and a spangled harness, kicking out hard with one long leg.", "The ostrich stands calmly on both legs with a striped sock over its head.", 1.4),
 "Circus strongman": ("A huge man with a curled moustache in a leopard skin, holding a long iron barbell like a barrier between two striped posts.", "He proudly holds the iron barbell high above his head, and the way between the two striped posts is free.", 1.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Acrobat on chairs": ("A catfolk man, lean and athletic, in an acrobat's silver suit, sitting on top of three stacked chairs, clinging to them and not daring to look down.", "A catfolk man, lean and athletic, in an acrobat's silver suit, stands beside three stacked chairs with both arms thrown up and a beaming smile.", 2.2),
+ "Carnival swindler": ('A grinning human woman with auburn curls and a straw hat, stuffing stolen purses into her jacket, beside a painted board of a fat strongman in a striped suit with a hole for the face.', "A human woman with auburn curls, her sour face stuck in the hole above a painted fat strongman's body in a striped suit, her wrists roped to the edges of the board.", 1.2),
+}

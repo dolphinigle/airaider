@@ -28,3 +28,8 @@ C = {
 "Clockwork dancer": ("A metal dancer with a big key in her back, spinning on one toe, her wide skirt of sharp blades whirling around her.", "The metal dancer stands bent forward with hanging arms, quite still, a small dark keyhole in her back.", 1.1),
 "Doorman at golden doors": ("A tall, pale vampire man with fangs, in a doorman's red coat, standing with folded arms before two closed golden doors in a marble frame.", "He bows and points the way, and both golden doors stand wide open.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Waiter in a collar": ("A towering, muscular orc woman with short, spiky red hair, in a waitress's black dress and white apron, far too small, an iron collar on her neck, unhappily holding a tray of tiny glasses.", "A towering, muscular orc woman with short, spiky red hair, in a waitress's black dress and white apron, far too small, stands with a bare neck and a huge grin, a broken iron collar lying on her tray.", None),
+ "Masked spy": ('A slim, handsome man with smooth blond hair, in a green tailcoat and a golden half-mask, sitting on a gilded chair and secretly scribbling in a notebook behind his top hat.', 'A slim, blond man in a green tailcoat sits tied to a gilded chair with a thick golden cord, his hands behind it, his golden half-mask pushed up and his face annoyed.', None),
+}

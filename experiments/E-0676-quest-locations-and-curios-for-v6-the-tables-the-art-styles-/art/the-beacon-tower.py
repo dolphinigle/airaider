@@ -28,3 +28,8 @@ C = {
 "Blue fire hound": ("A big hound made of blue flames, crouching to leap and snapping with burning teeth.", "The hound lies there wagging its burning tail, a thick piece of firewood between its teeth.", 1.0),
 "Doorway full of firewood": ("A rough stone doorway, two posts and a beam, stuffed with split firewood from the bottom to the top.", "The stone doorway is open, with a heap of firewood beside each post.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Weary chimney sweep": ('A strong dragonkin man in a work shirt with rolled-up sleeves, black with soot from head to foot, sitting tired beside a heap of soot with a worn-out chimney brush.', 'The strong dragonkin man in a work shirt with rolled-up sleeves stands there with a clean face and a big smile, the chimney brush over his shoulder.', None),
+ "Sleeping tower guard": ('A big orc man with a black topknot and a long thick cloak, asleep on a stool with his chin on his chest, a spear in his arm.', 'The big orc man with a black topknot sits on the stool awake and grumpy, stuck in his closed cloak like a sack, only his head and his roped hands looking out.', None),
+}

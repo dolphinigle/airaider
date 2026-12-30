@@ -28,3 +28,8 @@ C = {
 "Clockwork guard dragon": ("A golden clockwork dragon as big as a horse, a key turning in its back, snapping with steel jaws.", "The golden dragon stands still with its jaws shut and its head hanging, the key on the ground.", 1.4),
 "Grumpy giant padlock": ("A round bronze vault door in a stone frame, held shut by a person-sized golden padlock with a grumpy face around its keyhole.", "The golden padlock hangs wide open, looking very surprised, and the round bronze door stands open in its frame.", 2.0, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Pawned knight": ('A human man, a broad-shouldered knight with a short dark beard, in full armour, sitting on a low shelf with a price label on his wrist, reaching out for help.', 'A human man, a broad-shouldered knight with a short dark beard, in full armour, stands beside the empty low shelf with his helmet under his arm and tears a paper price label in two, laughing.', None),
+ "Burglar in a chest": ('A catfolk man, lean and strong, in dark clothes with a climbing hook on his belt, kneeling inside a big open chest, gold up to his elbows.', 'A big chest is chained nearly shut, the sour face and roped hands of a lean, strong catfolk man in dark clothes looking out from under the lid.', 1.3),
+}

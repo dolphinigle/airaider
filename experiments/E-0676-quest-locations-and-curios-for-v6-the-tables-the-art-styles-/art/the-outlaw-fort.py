@@ -28,3 +28,8 @@ C = {
 "Horseshoe thrower": ("A grinning outlaw woman hurling horseshoes wildly at an iron post, one flying from her hand. Not one hangs on the post, and many lie far around it.", "All the horseshoes hang on the iron post, and she claps her hands beside it.", None),
 "Stolen town gate": ("A fine white town gate with a golden lion on it, set up between two rough logs, its two wings held shut by a big lock.", "Both wings of the white gate stand wide open between the two rough logs.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Chained blacksmith": ('A tall, strong, beautiful woman in a leather apron, shirt and trousers, her red hair tied up, standing gloomily at an anvil, a hammer in her hand. A heavy iron chain runs from her ankle to the foot of the anvil.', 'She stands at the anvil with a broad smile, her hammer on her shoulder. The broken chain lies on the ground.', None),
+ "Gang boss": ('A tall, strong orc woman with a thick black braid, in a stolen fur coat, shirt, trousers and gold chains, a dagger in her belt, lounging against a big wagon wheel on a stand and picking her teeth.', 'She stands tied to the wagon wheel with rope, arms and legs spread, in shirt and trousers, her fur coat crooked and her face grumpy.', None),
+}

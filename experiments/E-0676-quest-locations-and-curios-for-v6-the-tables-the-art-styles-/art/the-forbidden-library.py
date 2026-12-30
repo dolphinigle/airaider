@@ -28,3 +28,8 @@ C = {
 "Angry librarian": ("A strict grey woman with four eyes at a high wooden desk piled with heavy dictionaries. One finger on her lips, she hurls a thick dictionary with the other hand.", "She nods behind the high desk with a thin smile, her hands folded on a closed dictionary.", None),
 "Secret bookshelf door": ("A tall wooden bookshelf closing the whole gap between two stone pillars, full of grey, dusty books. Only one red book has no dust on it.", "The bookshelf has swung wide open like a door between the two pillars, the red book sticking halfway out.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman stuck in a book": ('An orc man, broad and handsome, with a thick brown mane of hair and leather armour, stuck up to his waist in the pages of a giant open book. He stretches out both hands for help.', 'He sits laughing on the edge of the giant book, torn bits of paper in his hair.', 1.3),
+ "Map thief": ('An elf woman with dark hair in a neat bun, a trim coat and fine black gloves, standing at a reading desk with a sly smile. With a tiny knife she cuts a map out of a big old book.', 'She stands chained to the reading desk by both wrists, with a sour face and her empty pockets turned out.', None),
+}

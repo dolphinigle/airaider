@@ -28,3 +28,8 @@ C = {
 "Thief in an oil jar": ("A tall clay jar with its lid lifted, a thief's eyes looking out and his long arm swinging a wooden cudgel.", "The jar's lid is shut, with a heavy stone on top.", 1.2),
 "Listening stone door": ("A round stone door between two carved stone posts, shut tight, with a big carved stone ear in its middle.", "The round stone door has rolled to one side, and the way between the two posts is free.", 1.9, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Trapped treasure hunter": ('A beautiful woman with curly auburn hair, in a dusty leather jacket, trousers and hat, sitting on the ground with one leg caught under a heavy golden branch full of rubies.', 'A beautiful woman with curly auburn hair and a dusty leather jacket sits on top of a golden branch full of rubies, both legs free, laughing and swinging her hat.', None),
+ "Jewel tree robber": ('A masked orc man, broad and strong with a black topknot, in a shirt and trousers, hacking the emeralds off a small golden tree with a crowbar, stolen jewels spilling out of his full apron.', 'A masked orc man with a black topknot sits hugging a small golden tree trunk with both arms, his wrists chained together around it, and glares at the emeralds.', 1.3),
+}

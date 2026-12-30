@@ -102,6 +102,14 @@ curios:
   after: He holds up his clean arm and laughs, with a little heap of green scales at his feet.
   picture: q067-c1-2
   words: {title: "A fisherman on a crate.", before: "a handsome grown man with short brown hair and a trimmed beard, in a long yellow raincoat and high boots, sitting on a wooden fish crate. One sleeve is pushed up to his shoulder, and he holds that bare arm out in front of him, covered from wrist to elbow with shining green fish scales, and stares at it in horror.", after: "the same man with the same face, beard and yellow raincoat, sitting on the same crate, holding up his bare arm with clean, smooth skin and laughing with joy, a little heap of shining green scales at his feet."}
+  other:
+    sex: woman
+    name: "Fisherwoman with scales"
+    concept: "A beautiful fisherwoman in a yellow raincoat, sitting on a crate and staring in horror at the green scales on her bare arm."
+    skills:
+    - "rubs in a strong ointment until the scales fall off"
+    - "lifts the curse from her with holy light"
+    after: "She holds up her clean arm and laughs, with a little heap of green scales at her feet."
 - name: Deep ones' helper
   concept: A grinning woman in a fine wet coat and heavy golden fish jewels, cutting the poor fishermen's nets to pieces with a big knife.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Net-hung lane, Tunnel cellar]
   after: She sits wrapped up tightly in a fishing net, her hands roped together and her face sour.
   classic: wrapped in a net
+  other:
+    sex: man
+    name: "Deep ones' helper"
+    concept: "A grinning man in a fine wet coat and heavy golden fish jewels, cutting the poor fishermen's nets to pieces with a big knife."
+    skills:
+    - "throws a net over him and pulls it tight, as fishermen do"
+    - "gurgles just like a deep one until he bows, and drops a net on him"
+    after: "He sits wrapped up tightly in a fishing net, his hands roped together and his face sour."
 - name: Shed fish skin
   concept: The shed skin of a deep one, shining green and silver, hung up on a wooden frame like a wet coat.
   kind: thing

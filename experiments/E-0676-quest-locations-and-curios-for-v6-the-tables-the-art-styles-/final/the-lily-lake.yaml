@@ -100,6 +100,14 @@ curios:
   rooms: [Trapped paddle boat, Overgrown canal lock]
   after: A proud woman in the same coat and hat stands there saluting, a few white feathers in her hair.
   classic: person cursed into an animal
+  other:
+    sex: man
+    name: "Duck in a captain's hat"
+    concept: "A white duck in a captain's coat and hat far too big for it, weeping fat tears and pleading to the squad with folded wings."
+    skills:
+    - "breaks the curse on it with holy light"
+    - "mixes a cure for the curse and soaks some bread in it"
+    after: "A proud man in the same coat and hat stands there saluting, a few white feathers in his hair."
 - name: Boat-sinking druid
   concept: A wild orc woman with flowers in her hair, kneeling behind a small boat lying on its side and drilling a second hole in it.
   kind: person
@@ -111,6 +119,14 @@ curios:
   after: She kneels behind the boat, her sour face above its edge and her hands sticking out through her own two holes, roped together.
   picture: q144-c1-2
   words: {title: "An orc woman behind a small boat.", before: "a grown, wild orc woman with green skin, small tusks and long, tangled dark hair with white and yellow flowers in it, in a dress of brown leather and green leaves, kneeling behind a small wooden rowing boat that lies on its side with its bottom to the front. The bottom already has one round hole, and with a fierce grin she turns a big hand drill to make a second one beside it.", after: "the same woman with the same face, hair and dress, kneeling behind the same boat on its side, her sour face looking over its upper edge, her two hands sticking out to the front through the two round holes, the wrists tied together with rope."}
+  other:
+    sex: man
+    name: "Boat-sinking druid"
+    concept: "A wild orc man with flowers in his hair, kneeling behind a small boat lying on its side and drilling a second hole in it."
+    skills:
+    - "sneaks up to the boat, grabs his hands through the two holes and ties them"
+    - "orders him like a captain to put both hands through his holes"
+    after: "He kneels behind the boat, his sour face above its edge and his hands sticking out through his own two holes, roped together."
 - name: Glass reeds
   concept: A clump of reeds as high as a person, clear and shining like green glass.
   kind: thing

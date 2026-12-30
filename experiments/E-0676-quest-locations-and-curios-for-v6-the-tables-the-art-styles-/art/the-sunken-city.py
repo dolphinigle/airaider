@@ -28,3 +28,8 @@ C = {
 "Hungry sharkman": ("A sharkfolk man with a napkin around his neck, leaning far over his plate of seaweed on a small table and snapping with wide open jaws.", "The sharkfolk man eats his seaweed obediently with a fork, his eyes on his plate.", 1.2),
 "Whirlpool in an archway": ("A marble archway filled by a roaring blue whirlpool, which stands upright and spins like a wheel.", "The marble archway stands open and dripping wet, with nothing in it but air.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a fish bowl": ('An elf woman with a long red braid and a green dress, sitting unhappily in a giant round glass bowl, with sand and a tiny toy castle beside her.', 'She stands in front of the open glass bowl in her green dress, stretching with a happy laugh, the tiny castle under one arm.', 1.4),
+ "Greedy treasure diver": ('A strong wolfkin man in a leather diving hood and leather diving suit, kneeling and greedily stuffing golden plates into a big net.', 'He sits wrapped up in his own net among the golden plates, his roped hands and his cross face sticking out.', None),
+}

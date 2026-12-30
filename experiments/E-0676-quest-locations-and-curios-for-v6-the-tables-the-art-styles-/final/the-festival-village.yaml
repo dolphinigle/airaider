@@ -106,6 +106,15 @@ curios:
   rooms: [Maypole green, Feast barn]
   after: He stands there grinning, with a packed travel bag over his shoulder.
   picture: fest-c1-1
+  other:
+    sex: woman
+    name: "Village wrestler"
+    concept: "A tall, strong woman in a short top and trousers, with a crown of flowers and her arms folded, waiting for somebody worth fighting."
+    skills:
+    - "beats her in a fair bout, and she asks to join"
+    - "offers her good pay to come along"
+    - "tells her about the company's battles until she wants to join"
+    after: "She stands there grinning, with a packed travel bag over her shoulder."
 - name: Strength game
   concept: A tall painted post with a bell and a purse of coins at the top, and a big wooden hammer to strike it with.
   kind: thing
@@ -147,6 +156,14 @@ curios:
     ref: raw/cuts/fest-c5-1a.png
     before: a big, muscular adult man with a long dark beard with leaves in it, bare-chested, with swirling green body paint and a brown fur kilt. He sits on the ground with his legs out, leaning back against an upright ale barrel, fast asleep with his mouth open and an empty wooden mug in his hand.
     after: the same man sitting against the same barrel in the same place, now a prisoner, awake, with a sour face. He wears a thick plain iron collar round his neck, below the beard, and a heavy iron chain runs from it to a big iron ring on the barrel. Wide iron shackles joined by a short chain hold his wrists together in front of him. The mug lies on the ground against his leg.
+  other:
+    sex: woman
+    name: "Drunk druid"
+    concept: "A tall woman druid in green body paint, snoring against an ale barrel with a mug in her hand."
+    skills:
+    - "creeps up and locks an iron collar round her neck before she wakes"
+    - "wakes her with a roar, and she gives herself up"
+    after: "She sits against the barrel awake and sour, chained to it by an iron collar, her wrists in irons."
 - name: Flower of light
   concept: A flower as tall as a person, its petals made of pale blue light.
   kind: thing

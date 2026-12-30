@@ -28,3 +28,8 @@ C = {
 "Head-butting orc": ("A huge green orc man in a dented iron helmet, charging with his head down like a bull, splintered chairs flying around him.", "He sits on the ground, his helmet dented flat, smiling and seeing stars.", None),
 "Ram stuck in gate": ("A closed wooden gate between two stone posts. A battering ram with an iron boar's head is stuck fast halfway through it.", "The gate hangs open between its posts with a big hole in it. The ram lies on the ground beside it.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Soldier behind a barricade": ("A battle-worn, broad-shouldered wolfkin man in his prime, in a torn soldier's coat, sword in hand, looking bravely over a low barricade of chairs and barrels.", "A broad-shouldered wolfkin man in a torn soldier's coat stands laughing in front of the pushed-aside barricade, his army pack on his back.", 1.1),
+ "Orc with stolen medals": ('A proud, barrel-chested green orc man with a black topknot, dozens of stolen medals pinned all over his leather armour, sitting on a drum and polishing one more.', 'A barrel-chested green orc man with a black topknot sits on a drum with a sour face, his wrists and ankles tied together with the long coloured ribbons of his medals.', None),
+}

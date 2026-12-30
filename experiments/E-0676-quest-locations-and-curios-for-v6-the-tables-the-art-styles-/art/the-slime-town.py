@@ -28,3 +28,8 @@ C = {
 "Dancing drain lid": ("A heavy round iron lid, thrown up from a stone drain by a jet of purple slime and slamming down again, stone chips flying.", "The iron lid sits flat and tight on its stone drain, held by four iron spikes.", 1.4),
 "Giant slime bubble": ("A huge green bubble of slime, twice as high as a person, blown up tight between two iron street lamps.", "The two street lamps stand alone, green drops running down them, the way between them free.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Cook with a ladle": ('A tall, strong woman in a blue dress and a white apron, on one knee, a ladle for a sword and a pot lid for a shield, looking up pleadingly.', 'A tall, strong woman in a blue dress and a white apron stands beaming, with a packed travel bag on her back and a frying pan over her shoulder.', 0.8),
+ "Crooked plumber": ('A sly, broad-shouldered man with a red moustache, in a shirt and leather apron, secretly sawing holes in an upright drain pipe that already drips with slime, a big wheelbarrow of tools beside him.', 'A broad-shouldered man with a red moustache, in a shirt and leather apron, sits tied up in a big wheelbarrow, his hands and feet roped, and looks very annoyed.', 1.2),
+}

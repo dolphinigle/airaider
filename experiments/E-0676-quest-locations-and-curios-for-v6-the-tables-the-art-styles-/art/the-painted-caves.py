@@ -28,3 +28,8 @@ C = {
 "Sabre-toothed cat": ("A big sandy cat with two teeth as long as daggers, snarling and striking out with its claws.", "The big cat sits there puzzled, its two long teeth stuck deep in an old stuffed bison hide.", 1.1),
 "Fence of mammoth bones": ("A high fence of mammoth bones and curved tusks, tied together with hide between two rocks.", "The bone fence between the two rocks has a wide gap in it, loose bones on the ground.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Painter without a wall": ('A handsome elf man in a loose shirt with paint on his arms and nose, sitting sadly on an upturned pot, a dry brush in his hand and pots of paint around him.', 'The handsome elf man in a loose, paint-stained shirt sits there laughing, his brushes stuck in his belt and a packed bag on his knees.', None),
+ "Vain warrior": ('A strong, fit orc woman in a short hide top and skirt, one half of her beautiful face painted red, admiring herself in a big bowl of water, a paint pot in her hand.', 'The fit orc woman in a short hide top and skirt sits beside the bowl with half a painted face, her hands roped behind her, her feet tied to a heavy stone.', None),
+}

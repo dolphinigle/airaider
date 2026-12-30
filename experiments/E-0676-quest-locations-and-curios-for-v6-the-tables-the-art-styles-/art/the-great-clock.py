@@ -29,3 +29,8 @@ C = {
 "Clockwork spider": ("A brass spider as big as a table with glowing red eyes and a key in its back, stabbing forward with its sharp front legs.", "The brass spider lies on its back with its legs folded over its belly, and its eyes are dark.", 1.0, "figure"),
 "Fallen clock hand": ("A giant black iron clock hand, as broad as a door and as long as a wagon, fallen and standing on its edge like a wall.", "The iron clock hand lies there in two pieces, with a gap between them wide enough to walk through.", 1.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man dressed as cuckoo": ('A strong, fit woman with a chestnut ponytail in a homemade cuckoo costume of feathers, sitting tired on a stool. One hand is on her sore throat, the other waves for help.', 'A strong, fit woman with a chestnut ponytail stands laughing in shirt and trousers, a feathered cuckoo costume in a heap beside the stool next to her.', None),
+ "Stern clock keeper": ('A stern, beautiful woman with a tight dark bun and a high-collared black dress on a high-backed chair, winding up a red-eyed clockwork soldier with a key.', 'A stern, beautiful woman with a dark bun and a high-collared black dress sits tied to a high-backed chair with thick rope, looking sourly at the clockwork soldier beside her, whose eyes are dark.', 1.0),
+}

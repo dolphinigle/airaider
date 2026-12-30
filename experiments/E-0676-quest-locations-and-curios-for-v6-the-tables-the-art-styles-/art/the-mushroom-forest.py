@@ -28,3 +28,8 @@ C = {
 "Springy mushroom": ("A very wide, flat red mushroom, its cap as tight as a drum, flinging a screaming green goblin man high into the air.", "The cap of the red mushroom hangs down soft and wrinkled like an old hat, a dizzy goblin sitting on it.", 1.8),
 "Wall of mushrooms": ("A row of thick brown mushrooms grown together into one solid wall, twice as high as a person.", "The wall of mushrooms has a wide, clean gap in it, big enough to walk through.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman with red spots": ('An elf man in green travel clothes with bright red spots all over his face and arms, sitting miserably on a small mushroom, a herb basket beside him.', 'An elf man in green travel clothes sits on a small mushroom with clear skin and a happy smile, his full herb basket on his back.', None),
+ "Witch in a hammock": ('A human man, a handsome warlock with a short black beard, a pointed hat and a dark robe, asleep in a hammock between two wooden posts, bottles of glowing green goblin drink beside him.', 'A human man, a warlock with a short black beard and a pointed hat, lies in a hammock that is tied shut around him from neck to feet. Only his cross face and his hat look out.', 1.3),
+}

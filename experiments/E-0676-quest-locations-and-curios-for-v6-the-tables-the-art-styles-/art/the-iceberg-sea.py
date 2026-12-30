@@ -28,3 +28,8 @@ C = {
 "Roaring elephant seal": ("A giant elephant seal with a nose like a short trunk, rearing up high and roaring, ready to slam down.", "The giant elephant seal lies flat on its belly, its chin on the ground, snorting peacefully.", 1.9),
 "Frozen wave": ("A great sea wave, frozen solid while it was curling over, with fish and a broken oar stuck in the blue ice.", "The frozen wave has a wide gap in it, with low heaps of broken blue ice beside it.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sailor with white flag": ("A catfolk man in his prime, lean and strong, in a sailor's striped shirt and trousers, shivering on his upturned rowing boat. He holds up an oar with a white flag tied to it.", 'He sits on the boat in a warm blanket with a big smile, the oar over his shoulder like a spear.', 1.8),
+ "Raider with dried fish": ('A strong, beautiful woman with wild red curls, in a sealskin coat, sitting on an old iron anchor beside a heap of silver church cups and candlesticks. She gnaws at a rock-hard dried fish.', 'She sits with cuffed wrists, chained to the anchor beside the silver, the dried fish stuck in her mouth.', None),
+}

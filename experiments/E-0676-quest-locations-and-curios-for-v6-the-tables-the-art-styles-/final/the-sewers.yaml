@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Sewer mouth, "Sewer workers' room"]
   after: She sits up straight on the crate and beams, the clothes peg in her hand and a travel bag beside her.
+  other:
+    sex: man
+    name: "Guard with nose peg"
+    concept: "A wolfkin man in a city guard's uniform, sitting miserably on a crate with a clothes peg on his sensitive nose."
+    skills:
+    - "tells him that he is far too good for sewer duty"
+    - "offers him better pay and fresh air"
+    after: "He sits up straight on the crate and beams, the clothes peg in his hand and a travel bag beside him."
 - name: Catfolk burglar
   concept: A catfolk woman in black clothes, sitting on a sack of stolen silver and coiling up her long climbing rope.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Drain below the street, "Smugglers' canal"]
   after: She sits on her sack with flat ears, her hands bound and her own rope wound around her from shoulders to hips.
   classic: cat burglar
+  other:
+    sex: man
+    name: "Catfolk burglar"
+    concept: "A catfolk man in black clothes, sitting on a sack of stolen silver and coiling up his long climbing rope."
+    skills:
+    - "sneaks up even more quietly and winds the rope around him"
+    - "offers him a share of the reward for catching him, and he shakes hands on it before he thinks"
+    after: "He sits on his sack with flat ears, his hands bound and his own rope wound around him from shoulders to hips."
 - name: Pipe with crystals
   concept: A thick broken iron pipe standing upright, with rainbow crystals from the wizards' waste water growing out of its mouth.
   kind: thing

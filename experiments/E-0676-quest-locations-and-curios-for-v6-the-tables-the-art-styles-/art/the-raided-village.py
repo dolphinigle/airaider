@@ -28,3 +28,8 @@ C = {
 "Ogre in a henhouse": ("An angry ogre man, twice a person's size, stuck in a small wooden henhouse, his long arms bursting out of its walls, his fists swinging.", "He sits quietly among the loose boards of the henhouse, rubbing his neck, a hen's nest on his head.", 1.8),
 "Fallen mill sail": ("A huge fallen windmill sail of wooden bars and torn canvas, with its thick broken beam.", "The sail lies in two halves with a clear way between them.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Farmer with a pan": ('A broad-shouldered human man, a farmer with rolled-up sleeves and bleeding knuckles, sitting on a knocked-out green orc man and waving with his iron frying pan.', 'A broad-shouldered human man, a farmer with rolled-up sleeves, sits laughing on a knocked-out green orc man, his knuckles bandaged, a travel bag and his iron frying pan over his shoulder.', None),
+ "Bribed watchman": ("A human woman in a village watchwoman's coat and trousers, sitting in a wooden wheelbarrow and greedily counting a lapful of coins.", "A human woman in a village watchwoman's coat and trousers lies in a wooden wheelbarrow with her knees up, her wrists bound to its handles with her own scarf, looking ashamed.", None),
+}

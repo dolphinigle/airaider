@@ -28,3 +28,8 @@ C = {
 "Spinning spiked log": ("A log full of long iron spikes between two posts, whirled round and round by a bamboo water wheel.", "The spiked log stands still between its posts, a thick bamboo stuck between the spokes of the wheel.", 1.7),
 "Fallen bamboo": ("Dozens of broken giant bamboo trunks lying criss-cross over each other in one high, tangled wall.", "The bamboo trunks lie in two heaps, with a wide clear gap between them.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Masterless swordsman": ('A beautiful woman with a long black ponytail, in a worn eastern robe and a wide straw hat, kneeling. She holds out her two swords on open hands with a hopeful look.', 'A beautiful woman with a long black ponytail and a worn eastern robe sits up straight with a broad smile, her straw hat pushed back and both swords in her belt.', None),
+ "Sorceress on a mat": ('A handsome man, a court sorcerer with a thin black moustache and purple eastern silk robes, kneeling on a big bamboo mat. He swings two open paper fans, sparks of magic whirling around them.', 'A handsome man with a thin black moustache lies rolled up in a bamboo mat and tied with string, only his sour face and his roped hands looking out.', None),
+}

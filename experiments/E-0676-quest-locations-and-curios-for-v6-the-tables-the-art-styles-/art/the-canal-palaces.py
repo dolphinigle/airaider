@@ -28,3 +28,8 @@ C = {
 "Nosy countess": ("An old countess in a huge feathered hat, a spyglass at her eye, swinging a big brass bell to raise the alarm.", "She giggles behind her hand, the spyglass and the bell forgotten at her feet.", None),
 "Giant golden sofa": ("A gigantic golden sofa with red cushions, wedged tightly between two marble pillars.", "The golden sofa stands upright on one end beside one of the two marble pillars, and the way between them is free.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Blackmailing painter": ('An elf man with long black hair and a paint-stained shirt, at an easel with brush and palette, grinning slyly as he paints two nobles in a secret kiss.', 'An elf man with long black hair and a paint-stained shirt, his sour face looking out of a hole in a painting, the frame tight around his arms and his wrists tied with rope.', None),
+ "Woman in a mortar tub": ("A strong human man with red curls, in a sailor's striped shirt and trousers, stuck with both feet in a wooden tub of hard grey mortar, scolding loudly and tugging at his leg.", "A strong human man with red curls, in a sailor's striped shirt and rolled-up trousers, dances barefoot beside a broken wooden tub and laughs.", 1.1),
+}

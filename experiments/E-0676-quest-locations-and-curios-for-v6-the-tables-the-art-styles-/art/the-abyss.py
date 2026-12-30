@@ -28,3 +28,8 @@ C = {
 "Black nightmare horse": ("A huge black horse with a burning mane and glowing red eyes, rearing up and striking out with its burning front hooves.", "The black horse stands quietly with its head down, its eyes dark, its mane smooth and without flames.", 1.6),
 "Tail across the way": ("A giant demon's red, scaly tail, as thick as a wall, lying heavily between two black rocks. Its spiked tip twitches.", "The two black rocks stand alone, with a few red scales on the ground between them.", 1.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Lost knight": ('A wolfkin man in his prime, broad-shouldered, in dented armour, sitting lonely on a broken piece of castle wall that is covered in rows of scratched lines. His chin rests on his fists.', 'He sits on the wall with a big smile, his helmet under his arm and a travel bag on his back.', None),
+ "Warlock fishing for ghosts": ('A grinning, lean man with a short black beard in a dark robe, black veins on his pale arms, holding a fishing rod. Three small crying ghosts are caught in the net beside him.', 'He sits sulking beside the empty net, wound up tightly in his own fishing line, his wrists tied to the rod.', None),
+}

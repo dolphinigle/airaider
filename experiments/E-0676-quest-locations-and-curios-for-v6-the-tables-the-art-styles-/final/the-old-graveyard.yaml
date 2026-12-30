@@ -103,6 +103,14 @@ curios:
   rooms: [Giant yew, "Gravedigger's yard"]
   after: He stands on the heap of earth with the spade over his shoulder and a broad grin.
   classic: gravedigger
+  other:
+    sex: woman
+    name: "Tired gravedigger"
+    concept: "A strong, freckled woman with a spade, sitting on a heap of earth, tired of burying the same dead every single evening."
+    skills:
+    - "offers her better pay and dead who stay in their graves"
+    - "tells her that together they will put an end to it"
+    after: "She stands on the heap of earth with the spade over her shoulder and a broad grin."
 - name: False widow
   concept: A catfolk woman in a black veil, sobbing loudly on a bench while she fills her handbag with silver grave candlesticks.
   kind: person
@@ -112,6 +120,14 @@ curios:
   holds: [captive]
   rooms: [Little village church, Corner of the rich, House of painted skulls]
   after: She sits on the bench with a funeral wreath stuck around her arms, her wrists bound with black ribbon and her veil crooked.
+  other:
+    sex: man
+    name: "False widower"
+    concept: "A catfolk man in a black mourning suit, sobbing loudly on a bench while he fills his top hat with silver grave candlesticks."
+    skills:
+    - "plays the voice of his dead wife, and he gives up in horror"
+    - "creeps up and drops a big funeral wreath over his arms"
+    after: "He sits on the bench with a funeral wreath stuck around his arms, his wrists bound with black ribbon and his top hat crooked."
 - name: Split yew trunk
   concept: A thick old yew trunk split open by a storm, its blood-red wood glowing and shimmering like silk.
   kind: thing

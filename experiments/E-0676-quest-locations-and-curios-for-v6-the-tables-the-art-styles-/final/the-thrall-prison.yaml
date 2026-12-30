@@ -82,6 +82,14 @@ curios:
   after: She stands there beaming, both wings whole and spread wide, a small travel bag on her back.
   picture: p10-w3
   words: {title: "A woman with homemade wings, wider than she is high because of them.", before: "A grown human woman of about forty, tall, broad-shouldered and curvy, with a strong jaw, laughter lines, and short, untidy black hair with a grey streak, in a plain prison suit of grey linen, a shirt and long trousers. Big wings made of white bed sheets sewn over broomsticks are strapped to her arms. Her right wing is spread wide, the left one hangs down torn, its broomstick broken in the middle, and she looks at it in dismay.", after: "The same woman in the same clothes, beaming with joy, both wings whole and spread wide, a neat patch and a splint on the mended one, a small brown travel bag on her back."}
+  other:
+    sex: man
+    name: "Prisoner with wings"
+    concept: "A man in prison grey with big homemade wings of bed sheets and broomsticks on his arms, one of them torn and broken."
+    skills:
+    - "sews the torn wing together, and he wants to fly along"
+    - "splints the broken broomstick, and he wants to fly along"
+    after: "He stands there beaming, both wings whole and spread wide, a small travel bag on his back."
 - name: Prison warden
   concept: A stiff man with a huge moustache and many keys, sitting on a stool and counting the knots in a long rope of bed sheets.
   kind: person
@@ -91,6 +99,14 @@ curios:
   holds: [captive]
   rooms: [Long cell hall, Prison sewing room]
   after: He sits on the stool wound up in bed sheets to his moustache, his hands tied and his keys on the ground.
+  other:
+    sex: woman
+    name: "Prison warden"
+    concept: "A stiff woman with huge round glasses and many keys, sitting on a stool and counting the knots in a long rope of bed sheets."
+    skills:
+    - "roars at her until she drops her keys and gives up"
+    - "plays the strict inspector and orders her to test the rope on herself"
+    after: "She sits on the stool wound up in bed sheets to her glasses, her hands tied and her keys on the ground."
 - name: Guards' swear jar
   concept: A glass jar as big as a barrel with a rusty screw lid, full of the gold that guards must pay for swearing.
   kind: thing

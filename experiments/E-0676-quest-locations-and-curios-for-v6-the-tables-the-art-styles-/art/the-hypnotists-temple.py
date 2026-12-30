@@ -28,3 +28,8 @@ C = {
 "Man at a spiral wheel": ("A blank-eyed wolfkin man, turning the crank of a big spiral wheel. Its purple light falls on a guard whose swelling muscles burst out of his sleeves.", "The wheel stands dark and still without its crank. The wolfkin man yawns. The guard looks down at his thin arms in torn sleeves.", None),
 "Round spiral door": ("A thick, round stone door carved with one big spiral, standing shut in a heavy stone frame.", "The round stone door is rolled aside, and the heavy stone frame is open.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Clucking orc": ("A tall, strong orc woman with thick braids and an adventurer's backpack, sitting on a straw nest of eggs like a hen. She flaps her bent arms, purple spirals in her unhappy eyes.", 'She stands in the straw with clear eyes and a red face, laughing at herself, a few feathers in her braids.', None),
+ "Hypnotist": ('A handsome man with slicked-back red hair, a pointed red beard and a black velvet coat, sitting on a high-backed chair. He smiles and swings a golden watch on a chain.', 'He sits tied to the chair with thick rope, his watch chain wound around his head. The watch dangles before his crossed eyes.', None),
+}

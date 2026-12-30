@@ -28,3 +28,8 @@ C = {
 "Arm-wrestling champion": ("A giant bald man at a small, cracked wooden table, his elbow on it and his huge open hand grabbing for the next arm, with a fierce grin.", "He sits at the table, laughs and rubs his sore arm.", None),
 "Shieldmaiden at the gate": ("A tall woman in mail with a round shield on her back, a shieldmaiden, standing with folded arms before a closed gate of thick logs.", "She holds the log gate wide open and nods with respect.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Thrown-out bard": ("A sad elf woman with a long copper braid, in a colourful bard's jacket and trousers, sitting on her travel bag. A lute lies on her knees, and porridge drips from her hair.", 'She sits on her bag and plays her lute with a cheeky grin, her long copper braid clean.', None),
+ "Stocks keeper": ("A smug, handsome man with a trimmed black beard, in a blue guard's coat, resting on the bench of open wooden stocks and eating an apple.", 'He sits in the stocks with locked ankles and roped hands, cross. The bitten apple lies just out of his reach.', None),
+}

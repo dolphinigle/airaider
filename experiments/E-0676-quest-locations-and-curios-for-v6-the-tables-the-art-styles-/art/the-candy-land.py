@@ -28,3 +28,8 @@ C = {
 "Red jelly bear": ("A big see-through bear of red jelly on its hind legs, roaring and slapping down its heavy, wobbling paws.", "The red jelly bear sits on its bottom with its paws in its lap, giggling.", 1.5),
 "Candy cane gate": ("A high gate of thick red and white candy canes that have grown together without a gap.", "The middle canes are gone, and the candy cane gate has a gap wide enough to walk through.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Warrior with stomach ache": ('A tall, strong wolfkin woman in armour, sitting miserably among empty sweet papers, chocolate around her mouth, holding her stomach, her axe on the ground.', 'A tall, strong wolfkin woman in armour sits up straight with a toothy smile, her axe over her shoulder.', None),
+ "Candy witch": ('A handsome, grinning warlock with a pointed black beard and a hat like a cupcake, a big sugar sack beside him, dipping apples in purple syrup. Little white skulls mark the finished ones.', 'A warlock with a pointed black beard and a hat like a cupcake sits in a big sugar sack up to his neck, a rope around it, looking sour.', None),
+}

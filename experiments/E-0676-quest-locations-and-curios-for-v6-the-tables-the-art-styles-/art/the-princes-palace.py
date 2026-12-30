@@ -28,3 +28,8 @@ C = {
 "Goldfish with teeth": ("Fat goldfish with far too many teeth, leaping out of a marble basin on a foot and snapping wildly.", "The goldfish swim in slow, peaceful circles in the marble basin, their mouths shut.", 1.5),
 "Tile picture door": ("A high double door between two white posts, covered with blue tiles whose picture of a ship is all mixed up.", "Both halves of the door stand wide open, one half of a perfect blue ship on each.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Prince in disguise": ("A beautiful woman with a long black braid, in a gardener's apron over a plain dress and golden slippers, a golden crown bulging out from under her straw hat, gazing longingly far away.", "A beautiful woman with a long black braid stands grinning in plain sailor's clothes and old boots, her head bare.", None),
+ "Cheating tax collector": ('A sly, handsome man with a neat pointed black beard, in a rich green robe, sitting on a blue carpet. He looks over his shoulder and hides gold coins in his big turban.', 'A man with a pointed black beard stands rolled up in the blue carpet with a cord around it, his roped hands sticking out, his turban over one eye.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Guard dog": ("A huge sand-coloured guard dog in a spiked collar under its own little striped sunshade, lunging and snapping with bared teeth.", "The dog sits politely under its striped sunshade and holds up one front paw.", 1.2),
 "Palm wood door": ("A heavy palm-wood door in a frame of mud bricks, shut with a wooden lock as long as an arm.", "The palm-wood door stands wide open in its frame. The wooden lock lies on the ground.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a well": ('A low round stone well without water, a dusty, tired woman with curly black hair looking out over its edge and stretching up one hand for help.', 'A dusty woman with curly black hair, in a simple tunic and trousers, sits on the edge of the stone well, laughing, her arms stretched out to the sky.', 0.8),
+ "Water seller": ('A sly slaver woman with sleek red hair, a whip and shackles on her belt, holding out one tiny cup beside a clay water jar as high as her chest, the other hand open for money.', 'A slaver woman with sleek red hair is stuck in her own big clay jar, only her sour face and roped hands looking out, the tiny cup on her head.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Angry roast goose": ("A burnt brown roast goose, back from the dead, standing on a small table with glowing eyes. It lunges far out with its long neck and snapping beak.", "The goose lies on the table, tied up with string, an onion in its beak.", 1.4),
 "Breakfast queue": ("Six zombies in nightshirts and nightcaps, standing shoulder to shoulder in one tight row, each holding out an empty plate.", "The zombies stand in two neat queues, with a wide free gap between them.", 1.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Last living guest": ('A wolfkin man, strong and in his prime, in a tied bathrobe and fur boots behind a barricade of mattresses, waving a white towel with a hopeful face.', 'Mattresses are pushed aside, and a wolfkin man, strong and in his prime, stands there in a tied bathrobe and fur boots, laughing, with a packed travel bag.', 1.1),
+ "Greedy innkeeper": ('A smug, handsome man with a curled auburn moustache, under a thick quilt in an armchair by a small iron stove, a heap of fat purses in his lap.', 'A handsome man with a curled auburn moustache sits scowling in an armchair, rolled up in his quilt with rope, his tied hands sticking out at the top.', 1.3),
+}

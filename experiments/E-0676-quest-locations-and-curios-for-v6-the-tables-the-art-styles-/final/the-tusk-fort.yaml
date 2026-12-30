@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: [Tusk store, Curved wall lane]
   after: He stands there with a wide smile, one foot on the broken chain and the chisel over his shoulder.
+  other:
+    sex: woman
+    name: "Chained tusk carver"
+    concept: "An elf woman with strong arms and a chisel, white with bone dust, chained by one ankle to a half-carved tusk."
+    skills:
+    - "cuts the chain with a cold chisel"
+    - "freezes the chain until it breaks like glass"
+    after: "She stands there with a wide smile, one foot on the broken chain and the chisel over her shoulder."
 - name: Messenger with sore feet
   concept: A wolfkin army messenger, a war flag on her back and a red message stick in her belt, resting barefoot against a thick wooden post.
   kind: person
@@ -108,6 +116,14 @@ curios:
   rooms: [Behind the tusk points, Gate of ribs]
   after: She stands tied to the post with thick rope, her hands behind it, barefoot and furious, the red stick at her feet.
   classic: enemy messenger; tied to a post
+  other:
+    sex: man
+    name: "Messenger with sore feet"
+    concept: "A wolfkin man, an army messenger with a war flag on his back and a red message stick in his belt, resting barefoot against a thick wooden post."
+    skills:
+    - "roars so suddenly that he clings to the post in fright"
+    - "offers to bandage his feet, and ties him to the post while he sits still"
+    after: "He stands tied to the post with thick rope, his hands behind it, barefoot and furious, the red stick at his feet."
 - name: Anvil of blue ice
   concept: An anvil made of dark blue ice that never melts, white cold rolling down its sides, on a thick wooden block.
   kind: thing

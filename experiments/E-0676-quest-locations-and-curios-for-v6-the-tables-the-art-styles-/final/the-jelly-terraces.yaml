@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: ["Dyers' splashed hut", "Bathers' pavilion"]
   after: He stands there laughing and rolling his shoulders, a red cloth around his neck, and the other cloths lie in a pile beside him.
+  other:
+    sex: woman
+    name: "Elf as clothes line"
+    concept: "A beautiful elf woman used as a clothes line, wet cloths hanging from both her outstretched arms, looking at the squad for help."
+    skills:
+    - "tells her that she is a swordswoman and no clothes line"
+    - "twists a new washing line for the dyers and takes the cloths off her"
+    after: "She stands there laughing and rolling her shoulders, a red cloth around her neck, and the other cloths lie in a pile beside her."
 - name: Fake medicine seller
   concept: A sly man in a top hat and a long scarf on a trunk, secretly filling medicine bottles with slime from a dirty bucket.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Foot of the terraces, "Bathers' pavilion"]
   after: He sits on his trunk with a red face, his hands roped together and his own scarf tied over his mouth.
   classic: snake-oil seller
+  other:
+    sex: woman
+    name: "Fake medicine seller"
+    concept: "A sly woman in a top hat and a long scarf on a trunk, secretly filling medicine bottles with slime from a dirty bucket."
+    skills:
+    - "asks her to swallow a big spoonful herself, and she gives up"
+    - "roars at her until she drops the bottles"
+    after: "She sits on her trunk with a red face, her hands roped together and her own scarf tied over her mouth."
 - name: Crystal lace towel
   concept: A lace towel on a wooden stand, turned by the dripping water into white crystal that sparkles like diamonds.
   kind: thing

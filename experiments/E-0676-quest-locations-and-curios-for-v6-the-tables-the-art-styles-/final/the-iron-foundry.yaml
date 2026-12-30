@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Black coal cave, Boiler room]
   after: She stands on the heap of coal with a shovel over her shoulder and a wide white grin.
+  other:
+    sex: man
+    name: "Tired stoker"
+    concept: "An exhausted orc man with soot on his face, sitting on a heap of coal and holding out his empty water cup to the squad."
+    skills:
+    - "fills his cup and offers him better pay for work in the fresh air"
+    - "fills his cup with clear spring water, and he wants to get out of here"
+    after: "He stands on the heap of coal with a shovel over his shoulder and a wide white grin."
 - name: Rune smith
   concept: A dragonkin man in a scorched leather apron, hammering a glowing rune into a huge iron hand on his anvil.
   kind: person
@@ -111,6 +119,14 @@ curios:
   classic: ball and chain
   picture: q293-c1-2
   words: {title: "A dragonkin man at an anvil with a giant iron hand.", before: "a grown, burly dragonkin man with a horned dragon's head, copper-coloured scales and a thick tail, in a scorched brown leather apron over bare scaly arms and grey trousers, standing at a black anvil and swinging a hammer. On the anvil lies a huge iron hand, as big as he is wide, with a simple ring-shaped sign glowing orange in its palm.", after: "the same man with the same face, scales and apron, standing beside the same anvil with the iron hand on it, his face sour, his wrists in iron shackles in front of him, a short chain from an iron ring around his ankle to a big round black iron ball, the hammer lying on the ground."}
+  other:
+    sex: woman
+    name: "Rune smith"
+    concept: "A dragonkin woman in a scorched leather apron, hammering a glowing rune into a huge iron hand on her anvil."
+    skills:
+    - "roars at her until she puts the hammer down and holds out her hands"
+    - "sneaks up and closes an iron ring around her ankle"
+    after: "She stands at the anvil with a sour face, her wrists in irons, a big iron ball chained to her ankle."
 - name: Sheep with silver wool
   concept: A fat sheep with a thick curly fleece of pure shining silver, chewing on a big iron nail.
   kind: animal

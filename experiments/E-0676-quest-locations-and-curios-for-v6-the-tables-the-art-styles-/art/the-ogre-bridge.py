@@ -28,3 +28,8 @@ C = {
 "Snapping turtle": ("A river turtle as big as a cart, its long neck shot far out, its beak biting a thick wooden oar in two.", "The turtle sits there sulking, its beak shut tight on a thick branch.", 1.1),
 "Bridge troll": ("A broad green troll man with a wooden club on his knees, sitting in a low stone archway and filling it completely, a stubborn look on his face.", "He sits beside the free stone archway and waves with a friendly grin.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in cooking pot": ('A big black iron pot of cold water with carrots and onions. A gloomy wolfkin woman in a leather top and skirt is chained in it, her arms folded.', 'A wolfkin woman in a leather top and skirt stands dripping beside a big black iron pot with a big laugh, biting into a carrot, the chain hanging over the edge of the pot.', 1.6),
+ "Ogres' spice seller": ('A falsely smiling catfolk man with a tray of spice jars, beside a big open sack of pepper. A painted board shows a man roasting on a spit.', 'A catfolk man stands in a big pepper sack, tied shut under his arms, his wrists bound, his eyes red, his nose wrinkled for a sneeze.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Slapping tongue": ("A fat pink tongue as long as a boat, rearing up from its thick root, ready to slap down.", "The fat pink tongue lies there rolled up like a carpet, its tip tucked in.", 2.0),
 "Closed throat": ("A thick ring of red muscle between two giant white ribs, pulled shut like the neck of a sack.", "The ring of muscle stands wide open between the two ribs, held apart by two strong beams.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sailor with long beard": ("A strong, beautiful woman in ragged sailor's clothes, with a tangled braid down to her knees, kneeling on an old wooden raft and stretching out both arms for help.", 'She stands on the old raft with a big grin, her very long braid hanging down and a sea bag over her shoulder.', None),
+ "Priest who feeds monster": ("A catfolk woman in a slimy red priestess's robe, sitting beside a wooden mermaid from a ship's bow. With a blissful smile she tosses fish out of a bucket.", 'She sits in her red robe, roped to the wooden mermaid by her chest and wrists, cheek to cheek, with a sour face and a fish in her lap.', None),
+}

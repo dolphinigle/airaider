@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Roofless staircase hall, Dry horse fountain]
   after: He sits up proudly on the suitcase, smiling, with the sword over his shoulder.
+  other:
+    sex: woman
+    name: "Last of the family"
+    concept: "A beautiful elf woman in a worn velvet gown full of moth holes, sitting on a suitcase with the family sword on her knees."
+    skills:
+    - "mends her gown, so that she dares to go out into the world again"
+    - "tells her that the company can be her new family"
+    after: "She sits up proudly on the suitcase, smiling, with the sword over her shoulder."
 - name: Jewel thief
   concept: A masked catfolk woman in tight black clothes, kneeling on a red carpet and stuffing diamond necklaces into a bag.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Faded pink parlour, Broken attic]
   after: She is rolled up tightly in the carpet with a rope around it, only her annoyed face and her feet looking out.
   classic: jewel thief; rolled in a carpet
+  other:
+    sex: man
+    name: "Jewel thief"
+    concept: "A masked catfolk man in tight black clothes, kneeling on a red carpet and stuffing diamond necklaces into a bag."
+    skills:
+    - "sneaks up from behind and rolls him up in the carpet"
+    - "grabs the edge of the carpet and rolls him up in it"
+    after: "He is rolled up tightly in the carpet with a rope around it, only his annoyed face and his feet looking out."
 - name: Blood rose
   concept: A single huge rose on a black bush, glowing blood-red like a lamp, shining dark drops falling from its petals.
   kind: thing

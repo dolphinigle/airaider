@@ -28,3 +28,8 @@ C = {
 "Blanket tossers": ("Three laughing women with a striped blanket stretched between them, flinging a frightened man high into the air.", "The three women toss a fat straw doll into the air and laugh.", 2.0),
 "Goat in a gate": ("A huge long-haired goat standing stubbornly in a narrow gate between two stone posts, its horns as wide as the gate.", "The gate between the stone posts is free, and the huge goat lies beside it, chewing.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Unloved horn player": ('A big, beautiful orc woman with two long braids and a bright woven dress, sitting sadly beside a very long wooden mountain horn, a heap of thrown old boots all around her.', 'The big, beautiful orc woman with two long braids and a bright woven dress sits up beaming among the old boots, the long horn over her shoulder.', None),
+ "Goat thief in disguise": ('A wolfkin woman in a leather top and trousers with a white sheepskin over her head and back, squatting on the ground and chewing hay like a sheep.', 'The wolfkin woman in a leather top and trousers sits there with a sour face, her hands and feet all tied together, hay in her mouth.', None),
+}

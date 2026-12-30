@@ -100,6 +100,14 @@ curios:
   rooms: ["Stone guards' gate", Stone fountain park, Stone stable]
   after: He stands in a ring of stone crumbs, alive from head to foot, and dances on the spot.
   classic: person turned to stone
+  other:
+    sex: woman
+    name: "Half-stone woman"
+    concept: "A beautiful woman in hunter's clothes, turned to grey stone from her feet to her chest, yawning with boredom."
+    skills:
+    - "breaks the curse on her legs with a counter spell"
+    - "prays until warm life runs back into the stone"
+    after: "She stands in a ring of stone crumbs, alive from head to foot, and dances on the spot."
 - name: Seller of stone people
   concept: A wolfkin woman in a merchant's fur coat, sitting on the step of a wooden pillory and tying a price tag to a stone dog.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Stone market square, Stone wedding]
   after: She stands locked in the pillory by her neck and both wrists, with a sour face and the price tag on her ear.
   classic: pillory
+  other:
+    sex: man
+    name: "Seller of stone people"
+    concept: "A wolfkin man in a merchant's fur coat, sitting on the step of a wooden pillory and tying a price tag to a stone dog."
+    skills:
+    - "haggles with him so long that he lays his tired head in the pillory himself"
+    - "roars at him until he puts his own head in it"
+    after: "He stands locked in the pillory by his neck and both wrists, with a sour face and the price tag on his ear."
 - name: Table of snake skins
   concept: A dressing table with a silver mirror, hung all over with thin snake skins that glitter like gold and emeralds.
   kind: thing

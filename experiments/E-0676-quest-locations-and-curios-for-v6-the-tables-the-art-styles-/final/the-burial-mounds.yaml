@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Field of mounds, Tree on a tomb]
   after: He sits there laughing with wet cheeks, his black coat open and the onion thrown away.
+  other:
+    sex: woman
+    name: "Hired mourner"
+    concept: "A curvy woman in a black mourning dress and veil, kneeling with half an onion and dry eyes, shrugging helplessly at the squad because she cannot weep."
+    skills:
+    - "plays her such a funny scene that she laughs until the tears come"
+    - "offers her good pay for work at which she may laugh"
+    after: "She sits there laughing with wet cheeks, her black veil thrown back and the onion thrown away."
 - name: Cauldron scraper
   concept: A dragonkin man with a candle on his hat, bending over a huge bronze cauldron and scraping the silver off its rim.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Robbed mound, Shield chamber]
   after: He sits in the cauldron, only his sour face and his roped hands looking out over its rim, the candle out.
   classic: grave robber
+  other:
+    sex: woman
+    name: "Cauldron scraper"
+    concept: "A dragonkin woman with a candle on her hat, bending over a huge bronze cauldron and scraping the silver off its rim."
+    skills:
+    - "roars out of the dark like a dead king, and she hides in the cauldron"
+    - "tips her head over heels into the cauldron and ties her hands"
+    after: "She sits in the cauldron, only her sour face and her roped hands looking out over its rim, the candle out."
 - name: Silver mistletoe
   concept: A broken oak trunk, twice as high as a person, with a thick ball of mistletoe on it that shines like silver.
   kind: thing

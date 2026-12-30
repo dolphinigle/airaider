@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Wall of small holes, Jade mask room]
   after: He stands there laughing and holds up his hat, which is full of little holes.
+  other:
+    sex: woman
+    name: "Explorer full of darts"
+    concept: "A sweating elf woman in explorer's clothes, sitting with her arms over her head, thirty little darts stuck in her hat and her backpack."
+    skills:
+    - "finds no dart in her but one, and pulls it out of her seat"
+    - "tells her that somebody with so much luck belongs in the company"
+    after: "She stands there laughing and holds up her hat, which is full of little holes."
 - name: False snake god
   concept: A bare-chested man in a huge painted snake mask with a long red cloth tongue, sitting behind a bowl of offerings and hissing.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Tower with four faces, Round snake pit]
   after: He sits there with a red face, the mask beside him and its long cloth tongue tied around his arms and wrists.
+  other:
+    sex: woman
+    name: "False snake goddess"
+    concept: "A woman in a huge painted snake mask with a long red cloth tongue, sitting behind a bowl of offerings and hissing."
+    skills:
+    - "asks her a question about the snake goddess, and she does not know the answer"
+    - "roars that the real snake goddess is standing behind her"
+    after: "She sits there with a red face, the mask beside her and its long cloth tongue tied around her arms and wrists."
 - name: Beetle wing shrine
   concept: A small wooden shrine on four legs, its roof covered with thousands of shining green and gold beetle wings.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Wild saloon doors": ("Two wooden saloon doors between two posts, flapping wildly to and fro by themselves, dust and splinters flying off them.", "Both saloon doors stand wide open between their posts, quite still.", 1.6),
 "Wall of tumbleweed": ("A huge heap of dry, thorny tumbleweed, jammed tightly between two wooden posts.", "The two posts stand alone, a few dry twigs at their feet.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Bounty hunter": ('A sunburnt, rugged human man with dark stubble, in a striped poncho and straw hat, sitting on a keg with a faded wanted paper. His bare feet are red and sore.', 'A sunburnt, rugged human man with dark stubble, in a striped poncho and straw hat, sits on a keg with his boots on and a grin, a faded wanted paper stuck in his hat.', None),
+ "Gambler in a trough": ("An elf woman, elegant, with long blonde hair, in a blouse and silk waistcoat, hiding in a dry wooden horse trough. She has aces in her hatband and other people's purses in her arms.", 'An elegant elf woman with long blonde hair, in a blouse and silk waistcoat, sits in a dry wooden horse trough with a gloomy face, her hands tied, her boots roped to its end.', 0.9),
+}

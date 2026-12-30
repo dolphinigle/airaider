@@ -28,3 +28,8 @@ C = {
 "Ticklish stone toe": ("A giant stone toe on a piece of stone foot, kicking up wildly. A red crab sits on it and tickles it with its claws.", "The giant stone toe stands quite still, without any crab.", 1.0),
 "Giant coil of rope": ("A giant coil of rope as thick as a leg, standing on its edge like a wheel, jammed between two wooden mooring posts.", "The coil of rope leans against the outside of one mooring post, the gap between the two posts open.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Docker without work": ('A tall, strong woman with a thick blonde braid, a striped shirt and wide trousers, sitting sadly on a crate, her empty pockets turned out. She looks up hopefully.', 'A tall, strong woman with a thick blonde braid, a striped shirt and wide trousers stands on a crate, shows the muscles of both arms and laughs.', None),
+ "Giant's toenail seller": ("A sly catfolk woman in a purple shawl and long patched skirt, sitting on a small iron anchor, a tray of grey stone chips on her knees. With a saleswoman's smile she holds one up.", 'A catfolk woman in a purple shawl and long patched skirt sits on a small iron anchor, its chain wound around her waist, her wrists in irons, an empty tray upside down on her head.', None),
+}

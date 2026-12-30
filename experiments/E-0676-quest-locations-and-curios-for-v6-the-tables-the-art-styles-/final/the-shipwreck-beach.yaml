@@ -101,6 +101,14 @@ curios:
   rooms: [Washed-up cargo, Forest of masts]
   after: She sits on the keg with a sound wooden leg stretched out, a wide grin and her hat in the air.
   classic: pirate
+  other:
+    sex: man
+    name: "Stranded pirate"
+    concept: "A dragonkin man in a pirate's hat and striped shirt, sitting on a keg and looking sadly at his broken wooden leg."
+    skills:
+    - "carves him a new wooden leg out of driftwood"
+    - "mends the leg with two iron bands"
+    after: "He sits on the keg with a sound wooden leg stretched out, a wide grin and his hat in the air."
 - name: Wreck looter
   concept: An elf woman in wet trousers, kneeling beside an upright iron anchor and going through a drowned passenger's suitcase.
   kind: person
@@ -113,6 +121,14 @@ curios:
   classic: chained to an anchor
   picture: q154-c1-2
   words: {title: "An elf woman beside an anchor and a suitcase.", before: "a grown, slim elf woman with pointed ears and long, wet black hair, in a white shirt, wet brown trousers and boots, kneeling beside an upright rusty iron anchor as high as her shoulders, with a greedy smile. She rummages with both hands in an open leather suitcase, out of which silk scarves and a silver hairbrush hang.", after: "the same woman with the same face, hair and clothes, kneeling in the same place and hugging the same upright anchor with both arms, her wrists chained together with iron shackles on its other side, pouting, the open suitcase beside her."}
+  other:
+    sex: man
+    name: "Wreck looter"
+    concept: "An elf man in wet trousers, kneeling beside an upright iron anchor and going through a drowned passenger's suitcase."
+    skills:
+    - "gives him the anchor as his share of the wreck, and chains his wrists around it at once"
+    - "roars at him to leave the suitcase and put his arms around the anchor"
+    after: "He kneels there hugging the anchor, his wrists chained together around it, and pouts."
 - name: Purple sea snails
   concept: A waist-high rock covered with fat sea snails, with shining purple dye running down its sides.
   kind: thing

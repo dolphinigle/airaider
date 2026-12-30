@@ -155,6 +155,14 @@ curios:
     after: the same woman standing on the same firewood in front of the same stake, free, with both arms thrown up in the air, laughing with joy, the ropes lying loose at her feet.
   picture: q111-c1-2
   words: {title: "A woman at a wooden stake on a heap of firewood.", before: "a grown, beautiful wolfkin woman with a woman's face, grey wolf ears, long dark hair and a bushy tail, in a simple green dress with a belt of herb bundles, standing on a low, neat heap of firewood, unlit and cold. Thick rope ties her around the waist and arms to the tall wooden stake behind her, and she looks towards the heroes, frightened but hopeful.", after: "the same woman with the same face, wolf ears, dark hair and green dress, standing on the same unlit heap of firewood in front of the same stake, free, both arms thrown up in the air, laughing with relief, the loose rope lying around her feet."}
+  other:
+    sex: man
+    name: "Man at the stake"
+    concept: "A wolfkin man in a herb seller's green tunic, tied to a wooden stake on a heap of firewood that is not burning yet."
+    skills:
+    - "shoots the rope through with one arrow"
+    - "undoes the tight knots behind his back"
+    after: "He stands on the firewood with both arms in the air, laughing, the ropes at his feet."
 - name: Witch hunter at a post
   concept: A witch hunter in a tall black hat and a long coat, nailing the picture of a witch to a wooden post.
   kind: person
@@ -169,6 +177,14 @@ curios:
   words:
     before: a lean, strong adult man with a hard, handsome face and a short black beard, in a tall black hat with a silver buckle, a long black leather coat, a white collar and high boots. He stands before a thick wooden post that rises well above his hat, and swings a hammer at the nail that holds up a sheet of paper with nothing on it but a drawing of a witch's face in a pointed hat.
     after: the same man, now a prisoner, standing with his back against the same post in the same place, thick brown rope wound many times round his chest, waist and legs and round the post, his wrists tied together with rope in front of him. His tall hat has slipped down over one eye, and he grits his teeth. The sheet of paper still hangs on the post above him.
+  other:
+    sex: woman
+    name: "Witch hunter at a post"
+    concept: "A woman witch hunter in a tall black hat and a long coat, nailing the picture of a witch to a wooden post."
+    skills:
+    - "roars at her until she backs up against the post and gives in"
+    - "throws a rope snare over her and ties her to the post"
+    after: "She stands tied to her own post with thick rope, her wrists bound and her tall hat down over one eye."
 - name: Bush with eyes
   concept: A dark thorny bush whose flowers are blinking eyes, shining like green, blue and golden jewels.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Beating bulrushes": ("A clump of giant bulrushes, their thick brown heads as heavy as clubs, beating down hard onto the ground.", "The giant bulrushes stand still, tied together into one neat bundle.", 2.0),
 "Raft across the way": ("A broken raft of thick logs, heaved up on its edge like a wall by giant green lily stems, pink flowers growing all over it.", "The raft lies flat and firm like a bridge, tied with thick new ropes, pink flowers along its edges.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Duck in a captain's hat": ("A white duck in a captain's coat and hat far too big for it, weeping fat tears and pleading with folded wings.", "A proud, handsome man with wavy blond hair stands there in the same captain's coat and hat, saluting, a few white feathers in his hair.", 0.5),
+ "Boat-sinking druid": ('A wild, brawny orc man in a rough green robe, with flowers in his long hair, kneeling behind a small wooden boat that lies on its side, and drilling a second hole in it.', 'He kneels behind the small wooden boat, his sour face above its edge, his hands sticking out through the two holes, roped together.', 1.1),
+}

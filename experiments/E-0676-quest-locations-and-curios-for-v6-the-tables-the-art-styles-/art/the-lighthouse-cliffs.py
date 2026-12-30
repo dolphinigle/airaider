@@ -28,3 +28,8 @@ C = {
 "Eager lifesaver": ("A broad sailor woman with an eager smile, whirling a heavy cork lifebelt on a rope over her head, ready to throw it.", "She sits on a coil of rope with the lifebelt in her lap and nods contentedly.", None),
 "Walrus in the gateway": ("A huge walrus with long tusks, lying in a gateway between two stone posts and filling it completely.", "The gateway between the stone posts is free. The walrus lies beside it, its flippers folded on its belly.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Captain without a ship": ("A tall man with a short red beard in a dripping wet captain's coat, standing with both hands on a broken-off ship's wheel, bits of wreck around his feet. He looks ahead, lost and stubborn.", "The red-bearded man in the captain's coat stands there with a fearless grin, one hand raised in a salute, the ship's wheel slung over his back.", None),
+ "Ship wrecker": ('A dragonkin man, big and muscular, in an oilskin coat, sitting on a heap of old fishing net. With a greedy smile he tries on a whole heap of stolen gold rings.', 'The dragonkin man sits wrapped in the old net up to his chin, his roped hands sticking out and a cork float on his head.', None),
+}

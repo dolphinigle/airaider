@@ -28,3 +28,8 @@ C = {
 "Hopping bear trap": ("A bewitched iron bear trap, as big as a cartwheel, leaping up in a purple glow, its sharp jaws wide open to snap.", "The bear trap lies still, its iron jaws shut tight on a thick branch.", .8),
 "Giant snow wolf": ("A giant sitting wolf built of packed snow, wedged between two thick pine trunks and filling the whole gap.", "The snow wolf still sits there, a round tunnel through its belly, high enough to walk through.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman with stuck axe": ("A broad, handsome orc man with a short black beard, in a woodcutter's vest and trousers, pulling with both hands at an axe that is frozen fast in a thick, icy pine stump.", "An orc man with a short black beard, in a woodcutter's vest and trousers, stands beside a pine stump laughing, the axe over his shoulder and one fist raised.", None),
+ "Scout in a snowman": ('A snowman with a carrot nose, but with real grey wolf ears and two angry, living eyes: a wolfkin woman hides inside. The tip of a spear sticks out of the snow.', 'A wolfkin woman in a hide jacket and trousers sits in a heap of snow, roped from her shoulders to her knees, scowling, the carrot behind one ear.', 1.0),
+}

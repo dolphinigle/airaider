@@ -28,3 +28,8 @@ C = {
 "Stamping siege engine": ("A huge wooden crossbow on four iron legs, stamping and kicking out furiously like an angry bull.", "The huge crossbow lies on the ground with its iron legs folded under it, quite still.", 1.6),
 "Barricade of pianos": ("A high barricade of three old pianos, two sofas and a bathtub, wedged tightly on top of each other.", "The pile has a wide gap in it, with a few white piano keys on the ground.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Last defender": ('A lean, tired catfolk man in his prime in a dented helmet, sitting unbeaten behind a low wall of chairs and flour sacks, a broken spear in his fist.', 'He sits on top of the low wall of chairs and sacks and laughs, his helmet pushed back and a travel bag on his shoulder.', None),
+ "Ladder captain": ("A broad-shouldered orc man in an officer's blue coat and a plumed hat, kneeling on the ground and painting a short wooden siege ladder.", 'He kneels with his head and both wrists tied between the rungs of the ladder, his plume bent and his face sour.', None),
+}

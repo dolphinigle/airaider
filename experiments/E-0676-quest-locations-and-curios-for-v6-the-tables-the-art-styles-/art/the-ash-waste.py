@@ -28,3 +28,8 @@ C = {
 "Racing wheelbarrow": ("An iron wheelbarrow full of glowing slag, racing along all by itself with sparks flying from its wheel.", "The wheelbarrow lies on its side in a heap of grey slag, its wheel in the air.", .8),
 "Fence of iron spikes": ("A high fence of thick crossed iron spikes, their points sticking out on all sides, between two heavy iron posts.", "The fence has a wide gap in it, the broken spikes lying on the ground.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Rebel leader": ('A strong orc man with a black braid, in torn grey clothes and a red headband, sitting on a heap of rocks. His wrists are chained, but his fists are clenched.', 'He sits high on the heap of rocks with one fist raised, the broken chain hanging from his wrists.', None),
+ "Cruel jailer": ('A tall, strong dragonkin woman in a leather vest and trousers, a whip and a ring of keys on her belt, sitting on a crate of iron shackles and greedily eating a whole roast chicken.', 'She sits on the crate with a sour face, shackled hand and foot. The chicken lies on the ground out of her reach.', None),
+}

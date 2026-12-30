@@ -28,3 +28,8 @@ C = {
 "Spiked bed": ("A big wooden bed, its heavy wooden roof full of iron spikes crashing down on the mattress between four thick screw posts.", "Two thick beams hold the bed's spiked roof up high above the mattress.", 1.4),
 "Gate full of sand": ("A stone gateway between two thick mud-brick pillars, filled almost to the top with a steep drift of sand.", "The stone gateway is free, with only a low heap of sand at the foot of each pillar.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Last caravan guard": ("A slender catfolk woman in a guard's blue coat, sitting on a bale and looking sadly at the two halves of her broken curved sword.", 'The slender catfolk woman in the blue coat sits up on the bale with a wide smile, holding up a whole and shining curved sword.', None),
+ "Sleeping bandit": ('A strong, fit orc woman with a long black braid, in bandit leathers, snoring on her belly over a camel saddle on a wooden rack. Stolen purses and necklaces spill out of her bag.', 'The orc woman with the long black braid, in bandit leathers, lies over the saddle like a sack of flour, awake and grumpy, her wrists and ankles roped to the rack.', 1.0),
+}

@@ -28,3 +28,8 @@ C = {
 "Farmer with rolling pin": ("A furious, broad-shouldered wolfkin woman in an apron at a floury table, swinging a huge wooden rolling pin with both hands.", "She rolls out her dough with a smile, a plate of fresh buns on the floury table.", None),
 "Walled-up arch": ("An old stone arch, closed from side to side with fresh red bricks. A red wax seal with a crown sits on them, as big as a plate.", "The bricks in the stone arch have a hole big enough to walk through. The broken wax seal lies beside it.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Kneeling farmhand": ('An orc woman, a strong, fit farmhand in a work dress and muddy boots, down on one knee with a hopeful face. A barrel lid is her shield, and she holds out her rake like a sword.', 'She stands up straight with her chin high, her barrel lid held up and her rake on her shoulder.', None),
+ "Crooked tax collector": ('A smug, handsome man with a neat dark beard and a velvet coat beside a grey donkey, which is loaded high with cooking pots, hams and candlesticks.', "He stands facing the donkey's tail, roped to its empty saddle by his waist and wrists, furious.", 1.2),
+}

@@ -100,6 +100,14 @@ curios:
   rooms: [Crushed mountain hut, "Climbers' camp"]
   after: He sits on his rucksack with a wide smile, the map rolled up under his arm.
   classic: lost explorer
+  other:
+    sex: woman
+    name: "Explorer with a map"
+    concept: "A woman in a thick climbing coat, sitting on her rucksack with a map upside down and looking to the squad for help."
+    skills:
+    - "turns her map the right way up and shows her where she is"
+    - "hires her to draw maps, as long as somebody else reads them"
+    after: "She sits on her rucksack with a wide smile, the map rolled up under her arm."
 - name: Feather thief
   concept: An elf woman in a grey climbing suit, kneeling at a tall carrying basket and stuffing it with giant feathers.
   kind: person
@@ -111,6 +119,14 @@ curios:
   after: She sits in the basket up to her shoulders, feathers in her hair, her roped hands hanging out over its edge.
   picture: q012-c1-2
   words: {title: "An elf woman with a tall basket of giant feathers.", before: "a slim grown elf woman with short black hair and long pointed ears, in a tight-buttoned grey climbing suit with a coil of rope at her belt and grey boots. She kneels on one knee beside a tall, round wicker carrying basket with shoulder straps, as high as her chest, and stuffs brown and white striped feathers as long as her arm into it, looking over her shoulder with a sly smile.", after: "the same woman with the same face, hair and grey suit, sitting inside the same tall basket up to her shoulders, with a sour look, small feathers in her hair, her two hands hanging out over the basket's edge, tied together at the wrists with rope."}
+  other:
+    sex: man
+    name: "Feather thief"
+    concept: "An elf man in a grey climbing suit, kneeling at a tall carrying basket and stuffing it with giant feathers."
+    skills:
+    - "picks him up and sets him down in his own basket"
+    - "roars at him until he hides in the basket himself"
+    after: "He sits in the basket up to his shoulders, feathers in his hair, his roped hands hanging out over its edge."
 - name: Giant bird's feather
   concept: A blue feather twice as high as a person, standing upright with its thick quill stuck in a cracked rock.
   kind: thing

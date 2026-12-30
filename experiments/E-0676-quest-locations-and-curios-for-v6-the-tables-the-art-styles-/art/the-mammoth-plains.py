@@ -28,3 +28,8 @@ C = {
 "Mammoth with long hair": ("An angry brown mammoth, its eyes hidden under very long hair, sweeping its huge tusks wildly from side to side.", "The mammoth stands calmly and looks around with big brown eyes, its long hair tied up in a neat red bow.", 2.0),
 "Sleeping mammoth": ("An enormous old grey mammoth, fast asleep on its side like a shaggy hill, its trunk curled up.", "The mammoth stands blinking on its four thick legs, with room to walk right under its belly.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Hunter in mammoth suit": ('A brawny dragonkin man in the front half of a shaggy brown mammoth costume, sitting on a rock with a gloomy face. The mammoth mask lies in his lap.', 'A brawny dragonkin man in the front half of a shaggy brown mammoth costume sits on a rock laughing, the mammoth mask pushed up on his head and a long spear over his shoulder.', None),
+ "Proud mammoth rider": ('A proud, athletic wolfkin woman with a long thick braid, in a red leather coat, sitting on a round stone and oiling the lock of a heavy iron foot chain.', 'An athletic wolfkin woman with a long thick braid, in a red leather coat, sits on a round stone with a heavy iron chain locked around her ankles and her wrists roped, furious.', None),
+}

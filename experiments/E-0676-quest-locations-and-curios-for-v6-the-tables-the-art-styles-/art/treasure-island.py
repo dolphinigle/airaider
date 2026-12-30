@@ -28,3 +28,8 @@ C = {
 "Jealous digger": ("A wild-eyed, ragged man before a little heap of sand, swinging his shovel in a wide circle.", "He sits on his heap of sand, the shovel across his knees, and nods politely.", None),
 "Fence of old chests": ("A high fence of empty wooden treasure chests, nailed together between two posts.", "The fence has a wide gap in it down to the ground, broken boards at both posts.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tired treasure digger": ('A catfolk man, strong and handsome, in an open shirt and rolled-up trousers, sitting on a heap of sand beside a shovel and an empty chest, looking at his blistered hands.', 'A strong, handsome catfolk man in an open shirt and rolled-up trousers stands on the heap of sand with a big grin, his hands bandaged and the shovel over his shoulder.', None),
+ "Pirate with a sieve": ('An orc woman, tall and beautiful, with wild red curls, golden earrings and a striped shirt, a pirate kneeling before a high heap of sand and shaking a kitchen sieve.', 'Only the furious head of an orc woman with red curls and golden earrings and her roped hands look out of the heap of sand, the sieve on her head like a helmet.', 1.4),
+}

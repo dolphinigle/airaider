@@ -28,3 +28,8 @@ C = {
 "Pirate on a vine": ("A yelling pirate man on a long vine, swinging wildly from a bent tree, his big boots stretched out.", "He stands on the ground and hugs the bent tree with both arms, quite dizzy.", 2.6),
 "Fallen jungle tree": ("The trunk of a giant fallen jungle tree, thicker than a person is tall, covered with moss and orchids.", "A hole like a doorway goes right through the giant mossy trunk.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Nervous barrel rider": ('A wolfkin woman, strong and fit, in a leather cap, short jacket and trousers, sitting on a big barrel padded with cushions and biting her nails.', 'A strong, fit wolfkin woman in a leather cap, short jacket and trousers stands there with a huge grin, a travel bag on her back and one foot on the big barrel padded with cushions.', 1.7),
+ "Rival with a flag": ("A smug elf man with sleek blond hair and a thin moustache, in spotless explorer's clothes and hat, planting a flag with his own face on it in a sack of golden idols.", "An elf man with sleek blond hair and a thin moustache, in spotless explorer's clothes, stands fuming, tied to the pole of the flag with his own face on it, his hands behind it, his hat over one eye, the sack of golden idols at his feet.", 2.1),
+}

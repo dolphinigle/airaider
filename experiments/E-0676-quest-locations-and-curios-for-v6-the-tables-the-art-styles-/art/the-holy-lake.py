@@ -28,3 +28,8 @@ C = {
 "Water horse": ("A dark green horse with dripping water weed for a mane, rearing up and biting with long, sharp pike's teeth.", "The green horse stands quietly with its head bowed and its mouth closed, water dripping from its mane.", 1.6),
 "Wall of water": ("A wall of clear water standing upright between two carved wooden posts, fish swimming in it.", "The two carved posts stand there dripping, with nothing between them but one small puddle.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman on a broken raft": ('A worried wolfkin man in his prime, in a sleeveless leather vest and trousers, sitting on a small raft with torn ropes and logs drifting apart, a long pole across his knees.', 'The wolfkin man in a sleeveless leather vest and trousers stands laughing on the raft with the pole in his hand, its logs straight and tightly roped.', None),
+ "Candle boat robber": ('A sly, lean, handsome man with tousled brown hair, a loose shirt and wet trousers, kneeling at a heap of little stranded candle boats and picking silver coins out of them.', 'The lean man with tousled brown hair, in a loose shirt and wet trousers, kneels there with a sour face, a fishing net wound around him from shoulders to knees, his wrists roped together.', None),
+}

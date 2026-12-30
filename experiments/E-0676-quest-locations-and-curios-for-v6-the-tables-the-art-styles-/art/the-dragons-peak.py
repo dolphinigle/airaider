@@ -28,3 +28,8 @@ C = {
 "Snow whirlwind": ("A whirlwind of snow, spinning wildly and flinging lost hats, boots and lumps of ice around.", "A fat round sack stands there, tied tightly shut and trembling a little, a few snowflakes around it.", 1.6),
 "Great boulder": ("A huge round grey boulder, stuck fast between two tall black rocks.", "The boulder lies split in two halves, with a wide gap between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Hungry climber": ('A strong orc man with a short black beard, in thick furs, sitting on his backpack and staring sadly into an empty iron pot.', 'A strong orc man with a short black beard, in thick furs, stands with his backpack on, a big smile and both fists raised, an iron pot tied to his belt.', None),
+ "Thieving mountain guide": ('An elf man with short dark hair, in a fine fur vest over a shirt, sitting on a pile of stolen backpacks and trying on the best one with a greedy smile.', 'An elf man with short dark hair, in a fine fur vest over a shirt, sits sourly under six heavy backpacks, strapped to his front and his back, his wrists roped together.', None),
+}

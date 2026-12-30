@@ -28,3 +28,8 @@ C = {
 "Clay man without head": ("A big clay man without a head, running wildly with his arms stretched out.", "The clay man stands still with a clay head on his neck and looks around, very pleased.", 1.3),
 "Giant clay head": ("The unfinished grey clay head of a giant, standing on its chin, its huge mouth firmly shut.", "The giant clay head's mouth stands wide open like a gate, with a clear way right through it.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Scout in the clay": ("A handsome, lanky man with curly brown hair and a scout's green cloak, stuck up to his knees in a heap of wet grey clay, stretching both arms out for help.", "A lanky man with curly brown hair and a scout's green cloak stands barefoot beside a heap of wet grey clay and laughs, his boots still stuck in it.", None),
+ "Golem soldier sculptor": ('A wickedly grinning elf woman with a long black braid and a clay-smeared smock, both hands deep in wet clay, shaping a big golem soldier with spiked fists and a cruel face.', 'An elf woman with a long black braid and a clay-smeared smock stands beside a clay golem soldier and pouts, a rope around her arms, both hands stuck in one hard lump of clay.', 1.4),
+}

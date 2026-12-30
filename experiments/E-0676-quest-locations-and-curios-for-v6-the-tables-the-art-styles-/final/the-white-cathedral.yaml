@@ -102,6 +102,14 @@ curios:
   holds: [recruit]
   rooms: [Hand-washing hall, Tall window aisle]
   after: He sits on the upturned bucket and laughs, the tiny brush broken in two.
+  other:
+    sex: woman
+    name: "Orc with a tiny brush"
+    concept: "A tall, strong orc woman in a white novice's robe, on her knees beside a bucket, scrubbing the floor with a tiny brush."
+    skills:
+    - "tells her that such strength is made for greater things"
+    - "mixes her a soap that cleans the whole floor at once, and she is free to go"
+    after: "She sits on the upturned bucket and laughs, the tiny brush broken in two."
 - name: Traitor with a raven
   concept: A knight in a white cloak beside a wooden pillory, secretly tying a letter to the leg of a black raven.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [White cloister, White front steps]
   after: He stands locked in the pillory by his neck and wrists, with the raven sitting on top of it.
   classic: traitor; pillory
+  other:
+    sex: woman
+    name: "Traitor with a raven"
+    concept: "A woman knight in a white cloak beside a wooden pillory, secretly tying a letter to the leg of a black raven."
+    skills:
+    - "roars that everybody will hear of the letter, and she gives herself up"
+    - "beats her in a short fight and locks her in"
+    after: "She stands locked in the pillory by her neck and wrists, with the raven sitting on top of it."
 - name: Broken silver bell
   concept: A big bell of pure, shining silver, broken into two halves, which lie on thick wooden beams.
   kind: thing

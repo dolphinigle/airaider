@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: ["Stonecutters' yard", Temple front]
   after: She sits on the block with a big smile, a stone hammer over her shoulder.
+  other:
+    sex: man
+    name: "Unpaid stonemason"
+    concept: "A strong man in dusty work clothes, sitting on a marble block and turning his empty purse upside down."
+    skills:
+    - "pays his first wages into the purse at once"
+    - "tells him that in this company everybody gets a fair share"
+    after: "He sits on the block with a big smile, a stone hammer over his shoulder."
 - name: Prophet with a turnip
   concept: An orc man in a white robe, standing on an upturned bucket and holding up a turnip as a holy relic.
   kind: person
@@ -110,6 +118,14 @@ curios:
   classic: false prophet
   picture: q036-c1-2
   words: {title: "An orc man on a bucket with a turnip.", before: "a tall, thin, grown green-skinned orc man with short tusks, a long grey beard and wild grey hair, in a simple long white robe with a rope belt and sandals, standing on an upturned wooden bucket. With a holy look he raises a big white and purple turnip with green leaves high above his head in both hands.", after: "the same man with the same face, beard and white robe, sitting on the same upturned bucket with a sour face, his wrists tied together in front of him with rope, the same turnip hanging on a string around his neck like a medal."}
+  other:
+    sex: woman
+    name: "Prophet with a turnip"
+    concept: "An orc woman in a white robe, standing on an upturned bucket and holding up a turnip as a holy relic."
+    skills:
+    - "lets a real holy light shine, and she falls to her knees"
+    - "tells everybody three good recipes for her holy turnip, until she gives up in shame"
+    after: "She sits on the bucket with a sour face, her wrists roped together and the turnip on a string around her neck."
 - name: Giant bronze head
   concept: The huge bronze head of an old god, lying on one ear, its curly beard shining like gold.
   kind: thing

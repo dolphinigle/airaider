@@ -28,3 +28,8 @@ C = {
 "Cupboard with a fist": ("A tall open wooden cupboard, a big wooden fist on an iron spring punching far out of it.", "The wooden fist lies on the ground in front of the open, empty cupboard.", 1.8),
 "Wall of sailcloth": ("A huge patched sail stretched tight between two ship's masts, from the ground to the tops, like a wall.", "The sail between the two masts hangs open like the door of a tent, wide enough to walk through.", 2.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Deserter": ('A tired, handsome man with dark stubble, in a ragged army coat with its badges torn off, sitting on an old drum with his head down.', 'He stands straight in front of the drum and salutes with a smile, a new red badge on his coat.', None),
+ "Royal letter forger": ('A neat, handsome man in a dark waistcoat, with inky fingers and a sly smile, sitting at a small desk. He hangs a red ribbon and a wax seal with a crown on a rolled parchment.', 'He sits pouting at his desk, his hands tied with red ribbon, a red wax seal stuck on his forehead.', None),
+}

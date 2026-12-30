@@ -28,3 +28,8 @@ C = {
 "Tangled war horse": ("A huge black war horse tangled up in a fallen white tent and its ropes, rearing and kicking wildly.", "The black war horse stands there calmly beside a heap of white canvas and ropes.", 1.5),
 "Drill sergeant": ("A huge dragonkin woman in a blue coat, her hands on her hips, shouting before a closed camp gate of pine logs between two posts.", "The gate between its two posts stands wide open. She salutes beside it with a straight back.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Pine cone painter": ("A big, muscular orc man in a soldier's shirt before a mountain of pine cones, half of them painted white. He holds a dripping brush and looks up pleadingly.", 'He sits before the pine cones with a wide grin, an army pack on his back and the brush behind his ear.', None),
+ "Army cook": ("A proud catfolk woman in a cook's apron over a blue uniform, leaning on a thick wooden post and tasting soup from a ladle.", 'She stands tied to the wooden post with thick rope, her hands behind it, her face sour and the ladle in her belt.', None),
+}

@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Hall of statues, Melted gold cave]
   after: He stands there alive and laughing, with thin flakes of gold around his feet.
+  other:
+    sex: woman
+    name: "Woman turned to gold"
+    concept: "A wolfkin warrior woman turned into solid gold, with only one hand still alive and waving for help."
+    skills:
+    - "washes the gold off her with a strong potion"
+    - "breaks the curse with holy light"
+    after: "She stands there alive and laughing, with thin flakes of gold around her feet."
 - name: Thief with three crowns
   concept: An elf man in dark clothes, kneeling with three crowns on his head and filling his own boots with gold coins.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Golden stream, Heap of thrones]
   after: He kneels there barefoot and sour, a thick golden chain wound around his chest and wrists, the crowns still on his head.
   classic: thief in the act
+  other:
+    sex: woman
+    name: "Thief with three crowns"
+    concept: "An elf woman in dark clothes, kneeling with three crowns on her head and filling her own boots with gold coins."
+    skills:
+    - "offers her a golden chain, and she holds out both hands for it"
+    - "roars at her until she drops everything and gives up"
+    after: "She kneels there barefoot and sour, a thick golden chain wound around her chest and wrists, the crowns still on her head."
 - name: Dragon's handkerchief
   concept: A dragon's silk handkerchief as big as a sail on a wooden frame, fiery red and glittering all over with gold dust.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Giant thrashing tuna": ("A live silver-blue tuna, longer than a person, thrashing on a low wooden table and slapping wildly with its heavy tail.", "The big tuna lies quite still on the table, its tail hanging down.", 1.3),
 "Gate of oars": ("A high gate made of crossed wooden oars between two posts, held shut by a rusty chain and a great brass padlock.", "The gate of oars stands wide open between its posts, chain and padlock on the ground.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Half-tattooed man": ('A tall, strong orc woman in a short backless top and trousers on a stool, half a blue sea monster tattooed across her back, looking over her shoulder and showing her empty pocket sadly.', 'A tall, strong orc woman in a short backless top and trousers, seen from behind, a whole blue sea monster tattooed across her back, flexing her arms and beaming over her shoulder.', None),
+ "False sea monster show": ("A sly, slim dragonkin man in a showman's bright waistcoat beside a big barrel. With one hand he waves a green cloth tentacle, with the other he hides purses behind his back.", 'A dragonkin man stands in a big barrel, only his cross face and his roped hands looking out, a green cloth tentacle over his head.', None),
+}

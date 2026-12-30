@@ -28,3 +28,8 @@ C = {
 "Boastful melon slicer": ("A boastful raider in a headscarf, slicing flying melons with wild strokes of his sabre. Red pieces of melon fly in all directions.", "He sits on the ground eating a red slice of melon, his sabre stuck in the earth beside him.", None),
 "Gate with a cobra bolt": ("A wooden gate between two palm trunks, held shut by a live, hissing cobra that is wound through both its handles.", "The gate stands wide open between the palm trunks. The cobra sits swaying in a basket beside it.", 1.9, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman buried in sand": ('A catfolk man buried up to his neck in a high heap of sand, only his very annoyed face showing.', 'He stands laughing on the flattened heap in dusty travelling clothes and shakes the sand out of his hair.', 0.7),
+ "Buyer of stolen goods": ('A sly dragonkin woman in a big turban with a jewelled pin and a long silk dress, sitting on a red carpet. She weighs stolen jewels on a small brass scale.', 'She lies rolled up in the red carpet with a rope around it, only her turban, her cross face and her slippers sticking out.', None),
+}

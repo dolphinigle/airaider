@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Hill of dragon heads, Sunken ship meadow]
   after: She leans on her oar, free, laughing and wiping her forehead.
+  other:
+    sex: man
+    name: "Rower on dry land"
+    concept: "A tired orc man on a rowing bench in the grass, blue ghost hands holding his fast to a long oar, calling for help."
+    skills:
+    - "shouts \"Oars in!\" in the voice of a captain, and the ghost hands let go"
+    - "drives the ghost hands away from him"
+    after: "He leans on his oar, free, laughing and wiping his forehead."
 - name: Shield thief
   concept: A grinning catfolk man with six stolen shields strapped to his back, pulling a seventh out of a dead warrior's bony hands.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Upturned ship house, Sea chest chamber]
   after: He lies on his heap of shields like a turtle on its back, with roped hands and feet, and the dead warrior has his shield again.
+  other:
+    sex: woman
+    name: "Shield thief"
+    concept: "A grinning catfolk woman with six stolen shields strapped to her back, pulling a seventh out of a dead warrior's bony hands."
+    skills:
+    - "tips her over onto her back and ropes her up"
+    - "shouts so loudly behind her that she falls over backwards"
+    after: "She lies on her heap of shields like a turtle on its back, with roped hands and feet, and the dead warrior has his shield again."
 - name: Ghost sail
   concept: A torn sail of pale blue light on a broken mast, see-through and glittering as if thousands of tiny stars were woven into it.
   kind: thing

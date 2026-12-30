@@ -29,3 +29,8 @@ C = {
 "Angry ghost": ("A roaring, see-through ghost warrior, a broad man in torn mail before a big stone. He lashes out wildly with the torn iron chains on his wrists.", "He sits on the stone with his chin in his hands, tired and calm.", None),
 "Gate of names": ("A closed white stone gate between two white posts, covered with hundreds of small carved names, one empty line at the bottom.", "The white gate stands wide open between its posts. All the names on it glow softly.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman who is not dead": ('A rosy, very lively wolfkin man in his prime, in travel leathers, sitting on a white bench. He shakes a small pale ticket in his fist, furious.', 'A rosy wolfkin man in his prime, in travel leathers, sits on a white bench laughing with his arms wide open, a torn pale ticket at his feet.', None),
+ "Soul catcher": ('A grinning, slender elf man in a dark hooded cloak, kneeling beside a heap of lantern strings. He stuffs small wailing ghosts, thin as smoke, into glass jars.', 'A slender elf man in a dark hooded cloak kneels there sulking, his arms and wrists bound by a string of shining lanterns. The glass jars beside him are open and empty.', None),
+}

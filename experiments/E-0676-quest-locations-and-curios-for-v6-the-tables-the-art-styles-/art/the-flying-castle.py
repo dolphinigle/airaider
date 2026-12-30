@@ -28,3 +28,8 @@ C = {
 "Kicking winged horse": ("A white horse, its big wings strapped down with a tight belt, kicking out wildly with its hind legs.", "The white horse stands calmly on all four hooves with its wings spread wide, the belt on the ground.", 1.6),
 "Floating rocks in a gate": ("Five big grey rocks floating in a white stone gateway, bumping into each other and filling it from side to side.", "The rocks float high up under the arch of the white gateway, and the way below them is free.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Boots in a haystack": ('A haystack with two kicking, slim, high-laced boots and a striped tail sticking out of it.', 'A catfolk woman in light armour and high-laced boots sits laughing on a haystack, hay in her long hair and her boots crossed.', 1.3),
+ "Angel with wet wings": ("A proud, dripping angel man, handsome and strong, with chin-length blond hair, a white tunic, a halo and jailer's keys at his belt, sitting on a stool and wringing out his big white wings.", 'An angel man in a white tunic sits on a stool, roped from shoulders to knees over his folded white wings, wet blond hair hanging in his angry face.', None),
+}

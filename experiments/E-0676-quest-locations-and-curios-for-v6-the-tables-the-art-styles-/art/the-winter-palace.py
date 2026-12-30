@@ -28,3 +28,8 @@ C = {
 "Lion without its ball": ("A living stone lion with a curly mane, roaring and clawing wildly. Beside it a stone ball is frozen into a lump of ice.", "The stone lion sits there still and proud, one paw resting on the stone ball.", 1.4),
 "Painted tiger screen": ("A folding screen with a painted tiger on it, which has come alive. Growling, it strikes with its head and one big paw out of the picture.", "The screen stands folded up into a narrow stack of panels, the tip of a striped tail sticking out.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Punished scribe": ("A handsome man with short tousled hair and a grey eastern scribe's robe, kneeling at a low desk between towering piles of paper. Brush in hand, he looks up, close to tears.", "A handsome man with short tousled hair and a grey eastern scribe's robe kneels at a low desk, leans back and laughs, the brush behind his ear, the paper in two neat stacks beside him.", None),
+ "Evil court adviser": ('A slim, beautiful woman in black eastern silk with glowing green eyes, long silver hairpins sticking out of her black bun. She kneels and whispers a spell over a doll of an empress.', 'A slim woman in black eastern silk kneels blindfolded and gagged with cloth, her wrists roped. Long silver hairpins stick out of her black bun on both sides above the blindfold.', None),
+}

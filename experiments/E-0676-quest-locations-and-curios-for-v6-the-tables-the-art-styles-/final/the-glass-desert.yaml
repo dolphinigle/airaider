@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [High yellow dunes, Mirror cliff]
   after: She sits up straight on her pack, laughing, and holds up a full water bag.
+  other:
+    sex: man
+    name: "Thirsty traveller"
+    concept: "An elf man in white desert clothes, sitting on his pack with dry lips and an empty water bag in his lap."
+    skills:
+    - "gives him water with a little salt, sip by sip"
+    - "finds water under the sand and fills his bag"
+    after: "He sits up straight on his pack, laughing, and holds up a full water bag."
 - name: Thief in a sand heap
   concept: A catfolk man standing up to his waist in a heap of sand, burying a sack of stolen silver.
   kind: person
@@ -111,6 +119,14 @@ curios:
   classic: buried in sand to the neck
   picture: q055-c1-2
   words: {title: "A catkin man in a heap of sand.", before: "a slim, grown furry catkin man with a cat's head, sleek black fur all over and long white whiskers, in a loose brown shirt with a red scarf around his neck, standing up to his waist in a big, steep heap of yellow sand. With both hands he pushes sand over a brown sack beside him, out of which silver plates and cups stick, and looks around nervously.", after: "the same man with the same cat's face and black fur in the same heap of sand, now heaped up to his neck, so that only his head with a sour look and his two hands, tied together at the wrists with rope, stick out of the sand in front. The sack is gone."}
+  other:
+    sex: woman
+    name: "Thief in a sand heap"
+    concept: "A catfolk woman standing up to her waist in a heap of sand, burying a sack of stolen silver."
+    skills:
+    - "shovels the sand back in, until only her head looks out"
+    - "roars at her to stand still while she is buried"
+    after: "Only her sour face and her roped hands look out of the heap of sand."
 - name: Silver mirror shards
   concept: A tall slab of silver mirror glass in the sand, cracked into long pieces that sparkle like diamonds in all colours.
   kind: thing

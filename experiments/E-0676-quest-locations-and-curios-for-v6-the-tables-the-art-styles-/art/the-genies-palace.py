@@ -28,3 +28,8 @@ C = {
 "Genie in a teapot": ("A furious, muscular red genie growing out of the spout of a big silver teapot, boxing wildly with both fists.", "The red genie leans out of the spout with folded arms and a crooked, respectful smile.", 1.1),
 "Grabbing curtain": ("A heavy purple velvet curtain between two golden columns, its folds shaped like long arms that reach out and grab.", "Both halves of the purple curtain are tied to their columns with golden cord, and the way between them is free.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Floating woman": ("A catfolk man in his prime, in traveller's clothes and boots, floating with his feet up in the air, clinging to a heavy brass pot and calling for help.", "A catfolk man in traveller's clothes and boots stands with both feet on the ground beside a heavy brass pot, laughing and patting his own legs.", 1.6),
+ "Wicked royal adviser": ('A slender, beautiful woman with a long black plait, a dark green robe and a tall turban, sitting at a brass water pipe with a long red hose and dripping green poison into a golden cup.', 'A slender woman with a long black plait, in a dark green robe, sits beside a brass water pipe with a sour face, its long red hose wound around her arms, her wrists tied and her tall turban down over one eye.', None),
+}

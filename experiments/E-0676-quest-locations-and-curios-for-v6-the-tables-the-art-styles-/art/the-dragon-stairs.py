@@ -28,3 +28,8 @@ C = {
 "Porter with a ladder": ("A strong dragonkin woman in a porter's vest, whirling round with a very long wooden ladder on her shoulder.", "She stands still with a sheepish smile, the long ladder upright beside her.", None),
 "Guard at red door": ("A closed red door in a stone frame. A stern dragonkin man in gilded armour stands before it with a halberd, holding out his flat hand to stop everybody.", "The red door stands wide open in its frame, and the guard in gilded armour stands beside it and salutes with a perfectly blank face.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tired stair porter": ('A pretty, athletic human woman with strong muscular legs, in a wool jacket and knee-length trousers, sitting on an upturned basket and holding her knees with a groan.', 'A pretty, athletic human woman in a wool jacket and knee-length trousers stands with one foot on an upturned basket, proudly showing off her strong leg, a small travel bag on her back.', None),
+ "Smuggler on a sledge": ('A beautiful wolfkin woman in white furs on a long wooden sledge, looking around nervously and hiding stolen gold cups under her blankets.', 'A beautiful wolfkin woman in white furs lies strapped to a long wooden sledge like a piece of luggage, her wrists tied on top of the blankets, and growls.', None),
+}

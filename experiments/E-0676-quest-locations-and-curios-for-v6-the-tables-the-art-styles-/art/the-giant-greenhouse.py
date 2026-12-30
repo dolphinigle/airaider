@@ -28,3 +28,8 @@ C = {
 "Bush with garden shears": ("A thick green bush with two branches like arms, snapping wildly with a pair of sharp garden shears in each.", "Both pairs of shears lie on the ground, and the green bush lets its branches hang.", 1.3),
 "Door held by roots": ("A tall glass double door in an iron frame, a thick brown root wound through both handles like a chain.", "Both glass doors stand wide open in their iron frame, pieces of the root lying before them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man under a flower pot": ("A frightened, pretty woman with a red braid, in gardener's clothes, crouching under a giant clay flower pot and lifting its edge to peep out.", 'She stands in front of the giant clay pot with a spade over her shoulder and a brave grin.', 1.2),
+ "Head gardener": ('A stern, handsome man with a neat black moustache, in a shirt, green apron and round glasses, sitting on a wheelbarrow and feeding a sausage to a potted plant with a toothy mouth.', 'He sits in the wheelbarrow, wound up in garden twine, his round glasses crooked and his mouth tight.', None),
+}

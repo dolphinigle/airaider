@@ -79,6 +79,14 @@ curios:
   holds: [recruit]
   rooms: [Barracks full of tunnels, Leaf-filled stable]
   after: He sits there in his soldier's shirt and laughs, the head of the costume under his arm.
+  other:
+    sex: woman
+    name: "Soldier dressed as an ant"
+    concept: "A tired woman in a homemade ant costume with wire feelers and pot lids on her back, sitting on a crate."
+    skills:
+    - "tells her that she has hidden among the ants for long enough"
+    - "offers her good pay and a bed above the ground"
+    after: "She sits there in her soldier's shirt and laughs, the head of the costume under her arm."
 - name: Ants' sugar woman
   concept: A sly dragonkin woman with false feelers on her headband, sitting on a barrel of sugar and stirring syrup for the ants.
   kind: person
@@ -88,6 +96,14 @@ curios:
   holds: [captive]
   rooms: [Courtyard of anthills, Ham larder]
   after: She sits on the sugar barrel with bound hands, wound round and round with white kitchen string like a ham, looking sour.
+  other:
+    sex: man
+    name: "Ants' sugar man"
+    concept: "A sly dragonkin man with false feelers on his headband, sitting on a barrel of sugar and stirring syrup for the ants."
+    skills:
+    - "ties him up with kitchen string, as cooks tie up a roast"
+    - "growls like a hungry bear until he holds still"
+    after: "He sits on the sugar barrel with bound hands, wound round and round with white kitchen string like a ham, looking sour."
 - name: Buried pay chest
   concept: "The fort's iron pay chest, stuck up to its lock in red ant earth, gold coins shining through a crack in its lid."
   kind: thing

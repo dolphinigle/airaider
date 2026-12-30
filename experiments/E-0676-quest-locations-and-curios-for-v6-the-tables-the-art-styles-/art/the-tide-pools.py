@@ -28,3 +28,8 @@ C = {
 "Boxing shrimp": ("A bright green and red shrimp as big as a person, punching out with two hard, round fists.", "The shrimp looks in surprise at the two big yellow sponges on its fists.", 1.0),
 "Stranded jellyfish": ("A giant violet jellyfish, higher than a person, stranded and wedged between two wet rocks, its long tentacles spread out.", "The two wet rocks stand alone, with a free way between them.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Stung pearl diver": ('A dragonkin woman in a short top and short trousers, sitting on a rock in pain, red jellyfish stings all over her arm and leg.', 'A dragonkin woman in a short top and short trousers sits on a rock with a grin and a thumb up, clean white bandages around her arm and leg.', None),
+ "Slime poacher": ('A sunburnt woman with short blonde hair, in a straw hat, shirt and rolled-up trousers, with a big fishing net, kneeling greedily over a bucket with three sad little slimes in it.', 'A sunburnt woman with short blonde hair, in a straw hat, shirt and rolled-up trousers, kneels wrapped tightly in her own big fishing net, her hands bound and her face sour, an empty bucket beside her.', 0.8),
+}

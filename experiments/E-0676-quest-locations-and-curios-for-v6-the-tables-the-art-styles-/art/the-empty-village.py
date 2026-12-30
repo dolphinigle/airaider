@@ -28,3 +28,8 @@ C = {
 "Wolf in a nightcap": ("A big grey wolf in a lace nightcap, lunging out of a narrow wooden bed and snapping its long teeth.", "The wolf has pulled the blanket right over its head. Only the tip of the nightcap looks out of the bed.", 1.0),
 "Wool across the way": ("Two wooden gateposts with thick wool wound between them, red, blue and yellow, a tangled wall from top to bottom.", "The two gateposts stand free, with three fat balls of wool beside them.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Half-deaf bell ringer": ("A wolfkin man, broad-shouldered and in his prime, in a plain linen shirt, breeches and a bell ringer's thick leather gloves. He has lumps of wax in both ears and looks around, puzzled.", 'A wolfkin man in a plain linen shirt and breeches stands there with a determined smile, his sleeves rolled up and a travel bag on his back.', None),
+ "Uninvited dinner guest": ("A handsome man with golden curls and a short beard, sitting at a little table and greedily eating up somebody else's dinner. A full thief's sack stands beside his chair.", 'A man with golden curls and a short beard sits tied to a chair with a long tablecloth, his hands behind it, a napkin round his neck and his face sour.', None),
+}

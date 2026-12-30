@@ -28,3 +28,8 @@ C = {
 "Guard shark on a chain": ("A grey shark on four short legs, leaping forward on its iron chain with wide open jaws.", "The grey shark lies there with a stick between its teeth and wags its tail fin.", 1.0),
 "Giant pufferfish": ("A yellow pufferfish blown up as big as a hay wagon, stuck tight between two wooden mooring posts with all its spines out.", "A small flat yellow fish sits beside one of the two posts and blinks. The way between them is free.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Swimming teacher": ('A dragonkin woman in an old-fashioned striped bathing suit with a short skirt, a life ring in her lap, sitting on a stool with her chin on her hand, bored and gloomy.', 'She stands on her stool in her striped bathing suit with a proud smile, the life ring over her shoulder and both thumbs up.', None),
+ "Smuggler in a wide skirt": ('A sly elf man with long dark hair, in an enormous round cloak held out by hoops, looking over his shoulder and stuffing stolen brass clocks, hams and silver spoons under it.', 'He stands in striped trousers, the hoops of his cloak tight around his arms, his wrists tied and his nose in the air.', None),
+}

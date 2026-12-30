@@ -28,3 +28,8 @@ C = {
 "Spiked war snail": ("An angry grey snail as big as a cart, long iron spikes shooting out of its shell on all sides.", "The snail has drawn back into its shell, and the iron spikes lie flat.", 1.5),
 "Chained gate": ("A black iron gate between two spiked posts, wrapped in thick chains with three big padlocks.", "Both wings of the iron gate stand wide open between the spiked posts, with the chains hanging down from them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Gladiator in a cage": ("A tall, muscular orc woman in a gladiator's leather top and skirt, squeezed with bent back and knees into a round iron cage, much too small for her.", 'The door of the iron cage hangs open. She stands before it, stretching her back with a happy grin.', 1.1),
+ "Torturer off duty": ("A strong red demon woman in a torturer's black hood, a dark dress and an apron, knitting a pink sock in her armchair. Whips and red-hot pincers hang from a stand beside her.", 'She sits in the armchair with a sour face, pink wool wound around her wrists, an iron ball chained to her foot.', None),
+}

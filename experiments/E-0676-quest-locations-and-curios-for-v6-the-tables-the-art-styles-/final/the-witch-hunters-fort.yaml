@@ -102,6 +102,14 @@ curios:
   classic: bounty hunter
   picture: q118-c1-2
   words: {title: "A woman in a long leather coat on a trunk.", before: "a grown, tough, attractive human woman with short black hair, a scar over one eyebrow and tanned skin, in a long brown leather coat over a dark corset and trousers, a crossbow on her back, sitting on an old travel trunk. She rests her chin on her fist and glares at a thick stack of crumpled white bills in her other hand.", after: "the same woman with the same face, scar, short black hair and leather coat, sitting on the same trunk, leaning back with a wide grin, her arms spread over its edges, a little heap of white paper torn into small pieces at her feet."}
+  other:
+    sex: man
+    name: "Unpaid bounty hunter"
+    concept: "A man in a long leather coat with a crossbow on his back, sitting on a trunk with a pile of unpaid bills."
+    skills:
+    - "offers him a contract that really pays"
+    - "tells him that this company pays its people before anybody else"
+    after: "He sits on the trunk with a wide grin, the bills torn into little pieces around him."
 - name: Cage sweeper
   concept: An orc woman in a jailer's leather apron, sweeping the inside of a big iron cage, its door wide open behind her.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Cage hall, Prison wagon shed]
   after: She stands behind the locked bars with her hands in irons and a sour face, the broom beside her.
   classic: cage
+  other:
+    sex: man
+    name: "Cage sweeper"
+    concept: "An orc man in a jailer's leather apron, sweeping the inside of a big iron cage, its door wide open behind him."
+    skills:
+    - "tiptoes up and shuts the door behind him"
+    - "kicks the door shut with one blow"
+    after: "He stands behind the locked bars with his hands in irons and a sour face, the broom beside him."
 - name: Bundle of flying brooms
   concept: A bundle of witches' brooms floating on a chain above an iron weight, their magic wood glowing violet and full of golden sparks.
   kind: thing

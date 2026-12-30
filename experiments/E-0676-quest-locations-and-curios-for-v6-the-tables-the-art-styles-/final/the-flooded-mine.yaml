@@ -101,6 +101,14 @@ curios:
   rooms: [Ladder shaft, Flooded hall]
   after: She stands beside the well, laughing and pouring the water out of her boot.
   classic: person in a pit or well
+  other:
+    sex: man
+    name: "Man on a well winch"
+    concept: "A round stone well, full to the brim, a soaking wet catfolk man clinging to the winch above it with arms and legs."
+    skills:
+    - "lifts him off the winch and sets him down on dry ground"
+    - "lays a plank across the well, and he steps down onto it"
+    after: "He stands beside the well, laughing and pouring the water out of his boot."
 - name: Greedy mine boss
   concept: A big orc man in a fine waistcoat, sitting on a keg and writing down how long the ghosts have worked for him.
   kind: person
@@ -110,6 +118,14 @@ curios:
   holds: [captive]
   rooms: [Silver vein cave, Mine yard]
   after: He sits on the keg with a sour face, his wrists in irons and a ghost's dented miner's helmet jammed down to his eyebrows.
+  other:
+    sex: woman
+    name: "Greedy mine boss"
+    concept: "A big orc woman in a fine waistcoat, sitting on a keg and writing down how long the ghosts have worked for her."
+    skills:
+    - "calls the ghosts of all her miners, and she begs to be put in irons"
+    - "plays the king's inspector and orders her into irons"
+    after: "She sits on the keg with a sour face, her wrists in irons and a ghost's dented miner's helmet jammed down to her eyebrows."
 - name: Crystal mine cart
   concept: A rusty mine cart overgrown from its wheels to its rim with long turquoise crystals.
   kind: thing

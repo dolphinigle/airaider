@@ -28,3 +28,8 @@ C = {
 "Giant squirrel": ("An angry red squirrel as big as a bear on a heap of nuts, hurling nuts as big as heads.", "The giant squirrel sits on a heap of nutshells with fat cheeks, nibbling at a big nut.", 1.6),
 "Door with a leaf lock": ("A round wooden door in a thick ring of living roots, shut tight, a hollow in the shape of a leaf in its middle.", "The round door stands wide open in its ring of roots, a green leaf shining in the hollow.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man afraid of heights": ('A tall, strong, fit wolfkin woman in a leather top and trousers, clinging to a stout wooden post with arms and legs, her eyes squeezed shut.', 'The tall, strong wolfkin woman in a leather top and trousers stands beside the stout wooden post with open eyes and a proud grin, both thumbs up.', None),
+ "Songbird catcher": ('A pretty elf woman with short copper hair and a green hat, kneeling at a cut branch and painting it with thick glue, an empty bird cage beside her.', 'The elf woman with short copper hair and a green hat sits stuck to her branch with roped hands and a very cross face, white feathers glued all over her clothes.', None),
+}

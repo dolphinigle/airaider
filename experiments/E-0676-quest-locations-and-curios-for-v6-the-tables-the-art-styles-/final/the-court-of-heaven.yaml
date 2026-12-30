@@ -104,6 +104,14 @@ curios:
   classic: fallen angel
   picture: q250-c1-2
   words: {title: "A handsome angel on a broken column.", before: "a handsome, slender grown man with wavy chestnut hair and big, ragged grey feathered wings with missing feathers, in a worn white tunic with a golden belt, sitting bent forward on a short, broken marble column. He holds the two halves of a broken golden halo, a thin ring, in his hands and looks at them sadly.", after: "the same man with the same face, hair, wings and tunic, sitting up straight on the same broken column and grinning, his hands on his knees, the golden halo whole again, with a crooked bend, hovering at a slant just above his head."}
+  other:
+    sex: woman
+    name: "Fallen angel"
+    concept: "A beautiful angel woman with ragged grey wings, sitting on a broken column with her halo in two pieces in her hands."
+    skills:
+    - "tells her that a crooked halo is good enough for this company"
+    - "joins the two halves of her halo again"
+    after: "She sits up straight on the broken column and grins, a crooked halo above her head."
 - name: Halo thief
   concept: A catfolk man in black with a whole stack of stolen golden halos over each arm, standing on tiptoe.
   kind: person
@@ -113,6 +121,14 @@ curios:
   holds: [captive]
   rooms: [Halo smithy, Harp room]
   after: He stands there with his hands roped, three halos pushed down over his arms like barrel hoops, and his ears flat.
+  other:
+    sex: woman
+    name: "Halo thief"
+    concept: "A catfolk woman in black with a whole stack of stolen golden halos over each arm, standing on tiptoe."
+    skills:
+    - "throws halos over her, like rings at a fair"
+    - "roars at her to stand still and hold out her hands"
+    after: "She stands there with her hands roped, three halos pushed down over her arms like barrel hoops, and her ears flat."
 - name: Angel's feather
   concept: An angel's long white feather, glowing with golden light, stuck upright and deep in a block of marble.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Giant sea anemone": ("A fat red sea anemone in a low stone basin, whipping its many long, stinging arms wildly around.", "The sea anemone has closed into a smooth red ball in its stone basin, all its arms drawn in.", 1.7),
 "Sea horse gate": ("A bronze gate made of two giant sea horses with their tails knotted together, an empty shell bowl between them.", "The two bronze sea horses have swung wide apart, their tails loose.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman with rain cloud": ('A soaking wet, sulking wolfkin man, tall and broad-shouldered, in a travelling cloak, a small grey cloud raining on him alone.', 'A tall, broad-shouldered wolfkin man stands laughing without the cloud and wrings the water out of his travelling cloak.', 1.5),
+ "Ship driller": ("A wolfkin woman, slender and beautiful, in a white priestess's robe, sitting on an iron anchor with a big hand drill, six captains' hats stacked on her head and a wicked grin.", "A wolfkin woman in a white priestess's robe sits chained to the anchor by her waist and wrists, the drill at her feet, the lowest of six stacked hats over her eyes.", 1.5),
+}

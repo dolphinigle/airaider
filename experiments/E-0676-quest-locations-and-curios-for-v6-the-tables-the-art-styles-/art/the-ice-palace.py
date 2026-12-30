@@ -28,3 +28,8 @@ C = {
 "Ice cuckoo clock": ("A tall clock of blue ice, its frozen cuckoo as big as an eagle shooting far out of its little doors on a long spring, beak first.", "The ice clock's little doors are shut, and its hands stand just after twelve.", 1.6),
 "Frozen gate": ("A silver double gate between two posts of ice, frozen shut under a thick, bulging sheet of ice.", "Both wings of the silver gate stand wide open between the posts, wet and free of ice.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman frozen in ice": ("A tall, strong man with a braided blond beard, in a warrior's leathers, frozen up to his shoulders in a block of clear ice, with blue lips and an angry face.", "The tall man with the braided blond beard, in a warrior's leathers, stands in a puddle with a few bits of ice around his feet, rosy and laughing, both fists raised.", None),
+ "Silver thief": ('A dragonkin woman in a big fur coat, chiselling silver goblets out of a block of ice. A bulging sack of silver stands beside her.', 'The dragonkin woman kneels there grumbling, her big fur coat on back to front, its long sleeves knotted behind her like a straitjacket.', None),
+}

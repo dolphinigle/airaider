@@ -100,6 +100,14 @@ curios:
   after: He sits on the crate with a wide grin, his foot free and the rat trap open beside him.
   picture: q016-c1-2
   words: {title: "A catkin man on a crate.", before: "a lean, grown furry catkin man with a cat's head, orange striped fur all over, long whiskers and an orange striped tail, in a long, worn brown leather coat with many pockets. He sits on a wooden crate and winces, one of his tall boots caught between the toothed iron jaws of a giant rat trap on a wooden board, which he holds with both hands.", after: "the same man with the same cat's face, fur, tail and coat, sitting on the same crate with a wide grin, his boot free and his leg stretched out comfortably, the big rat trap lying wide open on its board on the ground beside him."}
+  other:
+    sex: woman
+    name: "Rat catcher"
+    concept: "A catfolk woman in a long leather coat, sitting on a crate with one boot caught in her own giant rat trap."
+    skills:
+    - "bends the iron jaws open with a crowbar"
+    - "pulls the iron jaws apart with bare hands"
+    after: "She sits on the crate with a wide grin, her foot free and the rat trap open beside her."
 - name: Convict in a cupboard
   concept: A man in striped prison clothes, eating a stolen sausage in an open cupboard with two round rat holes in its door.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Old town jail, Laundry cellar]
   after: The cupboard is locked, his sour face looking out of one rat hole and his roped hands out of the other.
   classic: escaped convict; locked in own chest or cupboard
+  other:
+    sex: woman
+    name: "Convict in a cupboard"
+    concept: "A woman in striped prison clothes, eating a stolen sausage in an open cupboard with two round rat holes in its door."
+    skills:
+    - "calls her to order like a prison guard, and out of habit she obeys"
+    - "talks to her about warm prison meals until she wants to go back"
+    after: "The cupboard is locked, her sour face looking out of one rat hole and her roped hands out of the other."
 - name: Crystal-covered pillar
   concept: A broken brick pillar as high as a person, covered all over with fine white needles of crystal, like frost.
   kind: thing

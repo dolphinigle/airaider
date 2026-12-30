@@ -100,6 +100,14 @@ curios:
   rooms: [Church without a roof, Broken lighthouse]
   after: She stands straight in front of the drum and salutes with a smile, a new red badge on her coat.
   classic: deserter
+  other:
+    sex: man
+    name: "Deserter"
+    concept: "A tired man in a ragged army coat with its badges torn off, sitting on an old drum with his head down."
+    skills:
+    - "gives him the company's red badge and his honour back"
+    - "mends his coat and sews the company's red badge on it"
+    after: "He stands straight in front of the drum and salutes with a smile, a new red badge on his coat."
 - name: Royal letter forger
   concept: A neat woman with inky fingers, sitting at a small desk and hanging a red ribbon and a seal on a false royal letter.
   kind: person
@@ -111,6 +119,14 @@ curios:
   after: She sits at her desk and pouts, her hands tied with red ribbon and one of her own seals stamped on her forehead.
   picture: q006-c1-2
   words: {title: "A woman at a small writing desk.", before: "a neat, slim grown human woman with black hair in a tight bun, a white blouse, a grey waistcoat and a long dark skirt, her fingers black with ink, sitting on a stool behind a small wooden desk. She smiles slyly and presses a red wax seal with a long red ribbon onto a thick sheet of cream paper covered with fine wavy lines. Ink pots and quills stand beside it.", after: "the same woman with the same face, hair and clothes, sitting at the same desk, pouting, both her wrists tied together in front of her with the long red ribbon in a big bow, a round red wax seal stuck to the middle of her forehead."}
+  other:
+    sex: man
+    name: "Royal letter forger"
+    concept: "A neat man with inky fingers, sitting at a small desk and hanging a red ribbon and a seal on a false royal letter."
+    skills:
+    - "copies his own signature so perfectly that he gives up in awe"
+    - "creeps up and ties his hands with his own red ribbon"
+    after: "He sits at his desk and pouts, his hands tied with red ribbon and one of his own seals stamped on his forehead."
 - name: Lighthouse lens
   concept: A huge round lens of cut glass in a brass frame, as high as a person, glittering in all rainbow colours like a giant diamond.
   kind: thing

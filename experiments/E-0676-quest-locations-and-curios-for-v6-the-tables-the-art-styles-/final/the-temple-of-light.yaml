@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Striped corridor, Hall of pillars]
   after: Her eyes are clear and brown again, and she grins, the broken halo at her feet.
+  other:
+    sex: man
+    name: "Warrior with blank eyes"
+    concept: "A strong man in a mercenary's worn armour, one eye blank and glowing, pulling at the halo on his head and reaching out for help."
+    skills:
+    - "calls his own soul back into him"
+    - "sings an old mercenaries' drinking song until he remembers who he is"
+    after: "His eyes are clear and brown again, and he grins, the broken halo at his feet."
 - name: Fake priest with sausage
   concept: A big orc in a priest's robe far too small for him, stolen golden candlesticks under his arm, roasting a sausage over holy candles.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Brass lamp room, Golden washing court]
   after: He sits with his hands tied behind him to the candle stand, the sausage lying just out of his reach.
   classic: fake priest
+  other:
+    sex: woman
+    name: "Fake priestess with sausage"
+    concept: "A big orc woman in a priestess's robe far too small for her, stolen golden candlesticks under her arm, roasting a sausage over holy candles."
+    skills:
+    - "orders her to kneel, in the voice of the high priest"
+    - "offers her mustard, and ties her hands when she reaches for it"
+    after: "She sits with her hands tied behind her to the candle stand, the sausage lying just out of her reach."
 - name: Basin of thick sunlight
   concept: A marble basin full of sunlight as thick as honey, with a slow golden drop hanging from its edge.
   kind: thing

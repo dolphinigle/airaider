@@ -28,3 +28,8 @@ C = {
 "Grabbing willow": ("A crooked willow with an angry face in its bark, whipping its long branches out like arms.", "The willow stands still with a grumpy face, its long branches cut short.", 1.9),
 "Wall of fog": ("A wall of thick white fog between two tall stone swans, pale hands reaching out of it.", "The two stone swans stand alone, and the air between them is clear.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Runaway bride": ('A dragonkin man, broad-shouldered, in a white wedding suit with a bow tie and muddy boots, sitting on his travel trunk and looking nervously over his shoulder.', 'A dragonkin man in a white wedding suit and muddy boots sits on his travel trunk with a big grin, his bow tie thrown off and his sleeves rolled up.', None),
+ "Ferryman with long oar": ("A wolfkin woman, beautiful and athletic, in a black ferrywoman's coat, an iron collar on her neck, sitting on a coil of rope and painting a white skull on her long oar.", "A wolfkin woman, athletic, in a black ferrywoman's coat, an iron collar on her neck, sits on a coil of rope and growls, her long oar across her shoulders and both wrists tied to it.", None),
+}

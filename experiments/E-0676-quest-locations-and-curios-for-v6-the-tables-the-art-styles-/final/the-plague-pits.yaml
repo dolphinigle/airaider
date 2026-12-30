@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Long open pit, Field of wooden stakes]
   after: "She stands up straight with a brave smile, the shovel over her shoulder."
+  other:
+    sex: man
+    name: "Paladin with a shovel"
+    concept: "A dusty dragonkin man in a paladin's armour, leaning on a shovel and holding his aching back, tired of always burying the same zombies."
+    skills:
+    - "tells him that it is better to catch whoever wakes them"
+    - "rubs his sore back with ointment, and he wants to go with such friends"
+    after: "He stands up straight with a brave smile, the shovel over his shoulder."
 - name: Thief with pliers
   concept: "An orc woman with big pliers, sitting on the edge of a wheelbarrow and dropping dead people's gold teeth into a jar."
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Road of broken carts, "Pit diggers' hut"]
   after: "She lies tied up in the wheelbarrow with her boots in the air, her wrists roped and her face furious."
   classic: tied up in a wheelbarrow
+  other:
+    sex: man
+    name: "Thief with pliers"
+    concept: "An orc man with big pliers, sitting on the edge of a wheelbarrow and dropping dead people's gold teeth into a jar."
+    skills:
+    - "roars at him until he drops the pliers and gives up"
+    - "tips him backwards into the wheelbarrow and ties him up"
+    after: "He lies tied up in the wheelbarrow with his boots in the air, his wrists roped and his face furious."
 - name: "Ghouls' scratching post"
   concept: "A thick wooden post, scratched to shreds, with dozens of long ghoul claws stuck in it that glow like violet crystal."
   kind: thing

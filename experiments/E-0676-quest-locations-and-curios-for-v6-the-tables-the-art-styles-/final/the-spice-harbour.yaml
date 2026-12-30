@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Sunny stone quay, Oil jar yard]
   after: He stands up straight and tall beside the sack, laughing and showing his muscles.
+  other:
+    sex: woman
+    name: "Dock worker with backache"
+    concept: "A strong dragonkin woman bent over double beside a heavy sack, one hand on her sore back, unable to stand up straight."
+    skills:
+    - "sets her back straight with one loud crack"
+    - "rubs a hot pepper ointment into her back"
+    after: "She stands up straight and tall beside the sack, laughing and showing her muscles."
 - name: False pepper seller
   concept: A sly wolfkin woman beside a tall lidded basket, grinding red bricks into powder to sell as pepper.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Spice market, Red pepper roofs]
   after: Only her sour face looks out of the tall basket, over her roped hands, with the lid tied down on her head.
   classic: in a basket with the lid tied
+  other:
+    sex: man
+    name: "False pepper seller"
+    concept: "A sly wolfkin man beside a tall lidded basket, grinding red bricks into powder to sell as pepper."
+    skills:
+    - "tastes his pepper and shouts that it is brick, and he hides in the basket"
+    - "roars at him until he jumps into the basket to hide"
+    after: "Only his sour face looks out of the tall basket, over his roped hands, with the lid tied down on his head."
 - name: Shell with golden threads
   concept: A brown shell shaped like a closed fan, as high as a person's chest, a thick beard of golden silk threads hanging from it.
   kind: thing
