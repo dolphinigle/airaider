@@ -91,6 +91,24 @@ Anything set down without a building time (a stair, a decoration) is `assign`.
 
 **The sounds that depend on which thing it is.** A curio, a person's work, a room, a fountain: Opus reads each one and says what it should sound like. The designer: "we want to get the haiku sound effect pass one and done. this includes sprite sounds, curio, etc." (point 3910).
 
+## The principles
+
+What the designer settled while the system was made; they decide any new case (*Claude's* where marked).
+
+1. **Interface and content are two things.** The interface is one small set, the same everywhere; only content sounds like what it is (3910).
+2. **Two pools.** Ambience is simply there and runs on without a gap until one leaves; an effect is what somebody does, and ends (3911, 3932).
+3. **An attack is layers, never one sound for each combination:** how it starts, how it lands, what the weapon is made of, the element, what is struck (3912). An element has several sounds and each is shared by several blows; it is never one per weapon (3920).
+4. **Sound effects are never human noises.** Talk, laughter, sighs, gasps, snoring, licking belong to the voices (3928).
+5. **Quiet is the normal state.** A person sounds in the attack and at work; leisure is mostly quiet and otherwise ambience; all other pictures are silent (3929). When nothing near fits, silence beats a wrong sound (*Claude's*).
+6. **Loudness is part of the pick:** soft, normal or loud, by the person's size, force and tool (3930).
+7. **From texts, never from pictures; by Opus, never Haiku.** Haiku is for seeing (3925). In the game the AI that writes the poses gives the sounds in the same answer (3920).
+8. **One finished sound by its plain name,** as somebody would say it: "throw" and "food" put together make nonsense (3925).
+9. **One closed list, shared by all.** It grew while everything was read; a new sound comes in only when several things need it or it is something special (3925, *Claude's* measure: about eight). Any other name is turned into a listed one by code, offline and in the game (3934).
+10. **Nothing gets a sound for something it never does:** enemies don't walk; the faction homes have none (3933).
+11. **Places are heard close by,** as in RimWorld: a room and its decorations only when the camera is near or the building's menu is open (3791, 3939). So many things may sound without noise.
+12. **The player can change what a sprite sounds like,** so the lists are sorted by what one would look for (3939, 3940).
+13. **The list first, then the recordings.** Every recording is heard by the designer; ours, a free library's, or a made one (3907, FT-180).
+
 ## Two pools: ambience and effects
 
 The designer: "feels like ther should be two pools, the "ambience" and the sound effect" (point 3911). **The test (*Claude's*): if nobody did anything, would it still be heard? Then it is ambience.** A hearth that crackles is ambience, lighting it is an effect (point 3920). Opus never chooses between the two: each question allows only one pool. A person's picture has two questions: what they do (effect), and what sounds by itself beside them (ambience, mostly nothing).
@@ -113,7 +131,7 @@ Each thing is asked once, for all its sounds together.
 | Kind | Pool | How many | What Opus says for each | Today |
 |---|---|---|---|---|
 | **Mercs and thralls** | effects; leisure is ambience | 6,212 | the attack (its layers) and the work; how loud each of the two is: soft, normal or loud (point 3930); leisure is ambience, mostly quiet (a flute, a toy water wheel); every other picture has none (point 3929); what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
-| **Enemies** | effects | 4,608 | the attack; what they are made of when struck; how they move, if not on plain feet; what kind of cry | words from closed lists; cries are library sounds until B36 |
+| **Enemies** | effects | 4,608 | the attack; what they are made of when struck; what kind of cry | words from closed lists; cries are library sounds until B36 |
 | **Envoys** | effects | 72 | as mercs | closed list |
 | **Curios** | both: waiting is ambience, the rest effects | 4,680 with 9,393 actions | what it sounds like while it waits, if anything; each skill's work on it; how it gives way; how it goes wrong; what is heard afterwards | v5's curios only, 16 materials and 20 actions |
 | **Quest rooms** | ambience; the step is an effect | 4,320 | a step on its ground; up to 3 things heard in it | v5's rooms only |
@@ -121,8 +139,8 @@ Each thing is asked once, for all its sounds together.
 | **Fort rooms** | ambience | 404, and tiers 5 and 6 from their one line | up to 3 things heard in it: fire, water, machines, guests, animals; which only while somebody works | one sound, from the painted effects |
 | **Decorations** | ambience | 157 | one sound, or quiet | none |
 | **Lands round the fort** | ambience | 14 | the background by season and at night; what calls or crashes now and then | 14, summer and winter only |
-| **Faction homes** (Embassy) | ambience | 9 | the background | none |
 
+- **Ambience never stops by itself** (point 3932): it runs on without a gap for as long as one is there, like a crackling fire or rain; a bird or a bell comes back now and then.
 - **Quiet is a good answer.** Somebody who stands and thinks makes no sound; a candle neither.
 - **Opus gets what the picture has:** the name, the concept, what each action does, before and after, and the moving effects marked on it, so that a painted fire is not forgotten.
 - **Never a human noise (point 3928): "the purpose here is SOUND EFFECT not nhuman ones. human ones are via a separaet sysetm".** Talking, laughing, gasping, sighing, growling, sobbing, snoring, singing, whistling, kissing, licking, eating and drinking are not in the list; the voices are [voices.md](voices.md)'s. A picture with nothing but such a noise is quiet.
@@ -149,10 +167,10 @@ Never one sound for every combination: the layers play together (the designer: "
 
 The designer's order (point 3925):
 
-1. **The demo:** 16 people with every sound, by ear.
-2. **The full list,** by reading the poses that exist: Opus at low effort picks each sound by its plain name from the list so far, or writes "new: " and a name when none fits. New names that mean the same are joined; the list grows as more is read.
-3. **The prompt that writes poses picks the sounds too,** in the same answer, for every pose to come, offline and in the game.
-4. **The existing pose tables get their sounds afterwards.** Then curios, rooms, places, decorations, lands and homes the same way.
+1. **The demo:** 20 people, by ear. *Done.*
+2. **The full list** (*done, "The finished lists" below*), by reading the poses that exist: Opus at low effort picks each sound by its plain name from the list so far, or writes "new: " and a name when none fits. New names that mean the same are joined; the list grows as more is read.
+3. **The prompt that writes poses picks the sounds too,** in the same answer, for every pose to come, offline and in the game. **The game checks every name against the finished list** (point 3934): exact, else the near spelling, else the table of joined names from the full reading; what is left becomes a plain sound that suits the weapon, or silence for work. Code only, no second AI call.
+4. **The existing pose tables get their sounds afterwards.** Then curios, rooms, places, decorations and lands the same way. Not the faction homes, and no walking sound for enemies: they never walk (point 3933).
 5. **Have, find or make** each recording: ours, a free library's, or a made one (FT-180), which the designer hears.
 
 **Example** (the wishes are *Claude's*):
@@ -162,6 +180,36 @@ The designer's order (point 3925):
 | **Upside-down bell**, filled with the pilgrims' coins | waits: quiet. Roguery, takes the coins out one by one: *single coins lifted softly*, on each blow. Tailoring, lifts them out in a cloth bag: *coins sliding into cloth*, once. Gives way: *a bag of coins*. Goes wrong: *a big bronze bell booms* |
 | **Walkway of bells**, a quest room | step: *polished wooden boards*. Heard: *bronze bells swinging in the wind*, now and then; *a garden pond*, all the while |
 | **Alchemy Lab, tier 2, underground** | *a small hot spring*, all the while; *thick bubbling kettles*, while somebody works |
+
+## The finished lists
+
+**Accepted (point 3939): 174 effects and 148 ambience sounds.** As data: E-0758 [`list.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/list.json) (name, category, how an effect plays: on each blow, back and forth, as long as they do it, once); made by `categories.py`, which stops when a sound has no category or two. To look at, with who uses each: the tab "The sounds" of https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5.
+
+**The player can change the sounds of a merc's or thrall's sprites,** so the lists are sorted by what somebody would look for (the categories are *Claude's*, left to me). The same 19 for both kinds; each sound stands in one.
+
+| Category | Effects | Ambience |
+|---|---|---|
+| **Fighting** | 11 | 5 |
+| **Metal and smithing** | 15 | 6 |
+| **Wood** | 15 | 5 |
+| **Stone and earth** | 12 | 7 |
+| **Water and wet things** | 13 | 13 |
+| **Fire and steam** | 6 | 8 |
+| **Ice and snow** | 5 | 2 |
+| **Wind and weather** | 3 | 8 |
+| **Plants** | 5 | 4 |
+| **Cooking** | 13 | 3 |
+| **Cloth, leather and rope** | 17 | 4 |
+| **Paper, pens and paint** | 7 | 1 |
+| **Coins, glass and small things** | 15 | 5 |
+| **Doors, locks and traps** | 7 | 3 |
+| **Machines and wheels** | 7 | 8 |
+| **Magic** | 3 | 7 |
+| **Music and bells** | 10 | 15 |
+| **People moving** | 6 | 9 |
+| **Animals** | 4 | 35 |
+
+**The picker** (*Claude's, not drawn yet*): work offers the effects; beside the work and leisure offer the ambience. Categories first, then its sounds; a press plays one; a search field; "none" always there. Loudness is three buttons. The attack has its three short lists, each in groups: how it starts (swings, shots and throws, body, magic, music), how it lands (sharp, hard, whipping, wet or many, magic and bursts), what the weapon is made of (metal, hard, soft, loose or wet, unreal); one press plays the whole attack.
 
 ## After the pass: one prompt for effects and sounds
 
@@ -182,13 +230,30 @@ Short fixed lists that belong to the game's rules, each picked once by hand from
 
 ## Made while the game runs
 
-A merc or thrall drawn anew in play brings new sounds. The AI that writes the look and the pictures picks each from the finished effects, a closed list by then, in the same answer ([sprite-columns.md](sprite-columns.md)).
+A merc or thrall drawn anew in play brings new sounds: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990). **To build in v6; this section is the whole description** (points 3920, 3929, 3934).
 
-The designer: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990).
+**Who picks.** The AI that writes the 14 poses gives the sounds in the same answer. One pose edited and read again: only that pose's sounds, again in its own answer. The sounds belong to **the sprites**: a redraw that keeps the poses keeps them.
 
-- The AI call that writes a new look, and the one that writes new poses, each answer two more fields: `attackSound` (one weapon word) and `hitSound` (armour or flesh).
-- The words belong to **the sprites**. New sprites bring theirs; a redraw that keeps the sprites keeps theirs.
-- When the word is missing or off the list, or the player has rewritten the gear or clothes since it was written, the gear line's own nouns give it ("a yew longbow" → bow), then the drawn weapon's shape.
+**What it is asked.** The people question of the full reading (E-0758 `read16.py`, `RULES`), with the finished lists in it and without its "new: " rule. The answer:
+
+| Field | From which list |
+|---|---|
+| attack: `start`, `blow`, `touches`, `along` (none to two), `loud` | how it starts, blow, material, material, loudness |
+| `struck`: what a blow on their chest meets | material |
+| `work`, `work loud` | effects, loudness |
+| `work beside`, `leisure`, mostly empty | ambience |
+
+**Every name is checked by code** before it is stored, never by a second AI call. For each field, the first that works:
+
+1. The name stands in that field's list.
+2. After small letters, trimmed spaces and a leading "new: " taken off, it does.
+3. The **table of other names** has it: every name the AI made up in the full reading, with the listed name it was joined to (E-0758 `raw/joined.json`, to ship with the lists as data). "Whisk beating in a bowl" is "stirring liquid".
+4. A listed name is spelled almost the same (`fix()` in E-0758 `pass.py`: 95% alike for sounds, 88% for the short fixed lists).
+5. **The stand-in.** Attack: `start`, `blow` and `touches` that suit the weapon's skill, `loud` normal. `struck`: cloth. Work, beside and leisure: silence.
+
+So a wrong name never stops the game and never plays something by chance. A name that reached step 5 goes into the log, so that the table can grow.
+
+**The same lists, tables and check serve the offline tables and the game:** one piece of code, one set of data files (`sounds`, `ambience`, `other names`), and the build check that every listed name has its recording.
 
 # When content plays
 

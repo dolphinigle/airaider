@@ -1,0 +1,1568 @@
+{
+ "effects": [
+  {
+   "name": "swords clash",
+   "category": "Fighting",
+   "plays": "on each blow"
+  },
+  {
+   "name": "wooden swords clack",
+   "category": "Fighting",
+   "plays": "on each blow"
+  },
+  {
+   "name": "sword drawn",
+   "category": "Fighting",
+   "plays": "once"
+  },
+  {
+   "name": "weapon swished through the air",
+   "category": "Fighting",
+   "plays": "on each blow"
+  },
+  {
+   "name": "whip crack",
+   "category": "Fighting",
+   "plays": "on each blow"
+  },
+  {
+   "name": "bowstring",
+   "category": "Fighting",
+   "plays": "on each blow"
+  },
+  {
+   "name": "gunshot",
+   "category": "Fighting",
+   "plays": "once"
+  },
+  {
+   "name": "explosion or firework",
+   "category": "Fighting",
+   "plays": "once"
+  },
+  {
+   "name": "blade stabs into straw",
+   "category": "Fighting",
+   "plays": "on each blow"
+  },
+  {
+   "name": "dull thump on a body",
+   "category": "Fighting",
+   "plays": "on each blow"
+  },
+  {
+   "name": "armour plates clink",
+   "category": "Fighting",
+   "plays": "on each blow"
+  },
+  {
+   "name": "hammer on metal",
+   "category": "Metal and smithing",
+   "plays": "on each blow"
+  },
+  {
+   "name": "tapping metal",
+   "category": "Metal and smithing",
+   "plays": "on each blow"
+  },
+  {
+   "name": "heavy metal clank",
+   "category": "Metal and smithing",
+   "plays": "on each blow"
+  },
+  {
+   "name": "sawing metal",
+   "category": "Metal and smithing",
+   "plays": "back and forth"
+  },
+  {
+   "name": "scraping metal",
+   "category": "Metal and smithing",
+   "plays": "back and forth"
+  },
+  {
+   "name": "sharpening a blade",
+   "category": "Metal and smithing",
+   "plays": "back and forth"
+  },
+  {
+   "name": "grinding stone",
+   "category": "Metal and smithing",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "snipping wire",
+   "category": "Metal and smithing",
+   "plays": "on each blow"
+  },
+  {
+   "name": "metal snaps",
+   "category": "Metal and smithing",
+   "plays": "once"
+  },
+  {
+   "name": "metal groans under weight",
+   "category": "Metal and smithing",
+   "plays": "once"
+  },
+  {
+   "name": "metal thing drops",
+   "category": "Metal and smithing",
+   "plays": "once"
+  },
+  {
+   "name": "heap of metal falls",
+   "category": "Metal and smithing",
+   "plays": "once"
+  },
+  {
+   "name": "dragging metal",
+   "category": "Metal and smithing",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "hot metal hisses in water",
+   "category": "Metal and smithing",
+   "plays": "once"
+  },
+  {
+   "name": "nail or blade pulled out of wood",
+   "category": "Metal and smithing",
+   "plays": "once"
+  },
+  {
+   "name": "hammer on wood",
+   "category": "Wood",
+   "plays": "on each blow"
+  },
+  {
+   "name": "axe into wood",
+   "category": "Wood",
+   "plays": "on each blow"
+  },
+  {
+   "name": "whittling wood",
+   "category": "Wood",
+   "plays": "on each blow"
+  },
+  {
+   "name": "sawing wood",
+   "category": "Wood",
+   "plays": "back and forth"
+  },
+  {
+   "name": "hand drill boring",
+   "category": "Wood",
+   "plays": "back and forth"
+  },
+  {
+   "name": "knocking on wood",
+   "category": "Wood",
+   "plays": "on each blow"
+  },
+  {
+   "name": "heavy thump on wood",
+   "category": "Wood",
+   "plays": "on each blow"
+  },
+  {
+   "name": "scraping wood or leather",
+   "category": "Wood",
+   "plays": "back and forth"
+  },
+  {
+   "name": "wood breaks",
+   "category": "Wood",
+   "plays": "once"
+  },
+  {
+   "name": "wood creaks under weight",
+   "category": "Wood",
+   "plays": "once"
+  },
+  {
+   "name": "wooden thing drops",
+   "category": "Wood",
+   "plays": "once"
+  },
+  {
+   "name": "small wooden thing slides",
+   "category": "Wood",
+   "plays": "back and forth"
+  },
+  {
+   "name": "heap of wood falls",
+   "category": "Wood",
+   "plays": "once"
+  },
+  {
+   "name": "dragging wood",
+   "category": "Wood",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "swing or rocking chair creaking",
+   "category": "Wood",
+   "plays": "back and forth"
+  },
+  {
+   "name": "chisel or pick on stone",
+   "category": "Stone and earth",
+   "plays": "on each blow"
+  },
+  {
+   "name": "stone set down hard",
+   "category": "Stone and earth",
+   "plays": "on each blow"
+  },
+  {
+   "name": "scraping stone",
+   "category": "Stone and earth",
+   "plays": "back and forth"
+  },
+  {
+   "name": "stone breaks",
+   "category": "Stone and earth",
+   "plays": "once"
+  },
+  {
+   "name": "stone slab moves",
+   "category": "Stone and earth",
+   "plays": "once"
+  },
+  {
+   "name": "heap of stone falls",
+   "category": "Stone and earth",
+   "plays": "once"
+  },
+  {
+   "name": "dragging stone",
+   "category": "Stone and earth",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "spade into earth",
+   "category": "Stone and earth",
+   "plays": "on each blow"
+  },
+  {
+   "name": "spade into gravel",
+   "category": "Stone and earth",
+   "plays": "on each blow"
+  },
+  {
+   "name": "heavy thump on earth",
+   "category": "Stone and earth",
+   "plays": "on each blow"
+  },
+  {
+   "name": "pouring grain or sand",
+   "category": "Stone and earth",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "dry crust cracks",
+   "category": "Stone and earth",
+   "plays": "once"
+  },
+  {
+   "name": "pouring water",
+   "category": "Water and wet things",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "splash",
+   "category": "Water and wet things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "falls into water",
+   "category": "Water and wet things",
+   "plays": "once"
+  },
+  {
+   "name": "liquid sloshing",
+   "category": "Water and wet things",
+   "plays": "back and forth"
+  },
+  {
+   "name": "liquid squirting",
+   "category": "Water and wet things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "water dripping",
+   "category": "Water and wet things",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "wet scrubbing",
+   "category": "Water and wet things",
+   "plays": "back and forth"
+  },
+  {
+   "name": "kneading or squeezing something wet",
+   "category": "Water and wet things",
+   "plays": "back and forth"
+  },
+  {
+   "name": "wet splat",
+   "category": "Water and wet things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "wet pop",
+   "category": "Water and wet things",
+   "plays": "once"
+  },
+  {
+   "name": "wet tearing",
+   "category": "Water and wet things",
+   "plays": "once"
+  },
+  {
+   "name": "liquid boiling and bubbling",
+   "category": "Water and wet things",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "acid fizzes",
+   "category": "Water and wet things",
+   "plays": "once"
+  },
+  {
+   "name": "fire crackling",
+   "category": "Fire and steam",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "fire flares up",
+   "category": "Fire and steam",
+   "plays": "once"
+  },
+  {
+   "name": "roaring jet of fire",
+   "category": "Fire and steam",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "flame hisses out",
+   "category": "Fire and steam",
+   "plays": "once"
+  },
+  {
+   "name": "flint or match struck",
+   "category": "Fire and steam",
+   "plays": "on each blow"
+  },
+  {
+   "name": "steam or air puffs out",
+   "category": "Fire and steam",
+   "plays": "once"
+  },
+  {
+   "name": "pick into ice",
+   "category": "Ice and snow",
+   "plays": "on each blow"
+  },
+  {
+   "name": "digging in snow",
+   "category": "Ice and snow",
+   "plays": "on each blow"
+  },
+  {
+   "name": "ice cracks",
+   "category": "Ice and snow",
+   "plays": "once"
+  },
+  {
+   "name": "water freezes, frost crackles",
+   "category": "Ice and snow",
+   "plays": "once"
+  },
+  {
+   "name": "snow slides down",
+   "category": "Ice and snow",
+   "plays": "once"
+  },
+  {
+   "name": "wind blowing",
+   "category": "Wind and weather",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "rain falling",
+   "category": "Wind and weather",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "lightning strikes",
+   "category": "Wind and weather",
+   "plays": "once"
+  },
+  {
+   "name": "shears through leaves",
+   "category": "Plants",
+   "plays": "on each blow"
+  },
+  {
+   "name": "blade slices through stalks",
+   "category": "Plants",
+   "plays": "on each blow"
+  },
+  {
+   "name": "plant or rope tears",
+   "category": "Plants",
+   "plays": "once"
+  },
+  {
+   "name": "small thing plucked off",
+   "category": "Plants",
+   "plays": "once"
+  },
+  {
+   "name": "leaves rustling",
+   "category": "Plants",
+   "plays": "back and forth"
+  },
+  {
+   "name": "cleaver through meat",
+   "category": "Cooking",
+   "plays": "on each blow"
+  },
+  {
+   "name": "bones chopped",
+   "category": "Cooking",
+   "plays": "on each blow"
+  },
+  {
+   "name": "knife slicing something soft",
+   "category": "Cooking",
+   "plays": "on each blow"
+  },
+  {
+   "name": "knife slicing something hard",
+   "category": "Cooking",
+   "plays": "on each blow"
+  },
+  {
+   "name": "stirring liquid",
+   "category": "Cooking",
+   "plays": "back and forth"
+  },
+  {
+   "name": "stirring something dry",
+   "category": "Cooking",
+   "plays": "back and forth"
+  },
+  {
+   "name": "pestle pounding in a mortar",
+   "category": "Cooking",
+   "plays": "on each blow"
+  },
+  {
+   "name": "sieve shaken",
+   "category": "Cooking",
+   "plays": "back and forth"
+  },
+  {
+   "name": "frying in a pan",
+   "category": "Cooking",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "pouring something thick",
+   "category": "Cooking",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "cork pops",
+   "category": "Cooking",
+   "plays": "once"
+  },
+  {
+   "name": "cork squeaks in tight",
+   "category": "Cooking",
+   "plays": "once"
+  },
+  {
+   "name": "pumpkin or melon bursts",
+   "category": "Cooking",
+   "plays": "once"
+  },
+  {
+   "name": "scissors through cloth",
+   "category": "Cloth, leather and rope",
+   "plays": "on each blow"
+  },
+  {
+   "name": "thread pulled through cloth",
+   "category": "Cloth, leather and rope",
+   "plays": "back and forth"
+  },
+  {
+   "name": "thread winding on a spool",
+   "category": "Cloth, leather and rope",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "cloth rustling",
+   "category": "Cloth, leather and rope",
+   "plays": "back and forth"
+  },
+  {
+   "name": "cloth tears",
+   "category": "Cloth, leather and rope",
+   "plays": "once"
+  },
+  {
+   "name": "cloth tied or wrapped",
+   "category": "Cloth, leather and rope",
+   "plays": "once"
+  },
+  {
+   "name": "cloth snaps in the air",
+   "category": "Cloth, leather and rope",
+   "plays": "on each blow"
+  },
+  {
+   "name": "polishing with a cloth",
+   "category": "Cloth, leather and rope",
+   "plays": "back and forth"
+  },
+  {
+   "name": "leather rustling",
+   "category": "Cloth, leather and rope",
+   "plays": "back and forth"
+  },
+  {
+   "name": "leather or basket creaking",
+   "category": "Cloth, leather and rope",
+   "plays": "back and forth"
+  },
+  {
+   "name": "knife sawing through rope",
+   "category": "Cloth, leather and rope",
+   "plays": "back and forth"
+  },
+  {
+   "name": "rope pulled tight",
+   "category": "Cloth, leather and rope",
+   "plays": "once"
+  },
+  {
+   "name": "rope creaks under weight",
+   "category": "Cloth, leather and rope",
+   "plays": "once"
+  },
+  {
+   "name": "string or wire twangs",
+   "category": "Cloth, leather and rope",
+   "plays": "once"
+  },
+  {
+   "name": "dry brushing or sweeping",
+   "category": "Cloth, leather and rope",
+   "plays": "back and forth"
+  },
+  {
+   "name": "soft thing drops",
+   "category": "Cloth, leather and rope",
+   "plays": "once"
+  },
+  {
+   "name": "dragging something soft",
+   "category": "Cloth, leather and rope",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "pen on paper",
+   "category": "Paper, pens and paint",
+   "plays": "back and forth"
+  },
+  {
+   "name": "chalk on slate",
+   "category": "Paper, pens and paint",
+   "plays": "back and forth"
+  },
+  {
+   "name": "paper or cards rustling",
+   "category": "Paper, pens and paint",
+   "plays": "back and forth"
+  },
+  {
+   "name": "page or letter unfolded",
+   "category": "Paper, pens and paint",
+   "plays": "once"
+  },
+  {
+   "name": "heavy book claps shut",
+   "category": "Paper, pens and paint",
+   "plays": "once"
+  },
+  {
+   "name": "seal pressed",
+   "category": "Paper, pens and paint",
+   "plays": "once"
+  },
+  {
+   "name": "wet paintbrush strokes",
+   "category": "Paper, pens and paint",
+   "plays": "back and forth"
+  },
+  {
+   "name": "coins dropped one by one",
+   "category": "Coins, glass and small things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "pouring coins",
+   "category": "Coins, glass and small things",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "bag of coins drops",
+   "category": "Coins, glass and small things",
+   "plays": "once"
+  },
+  {
+   "name": "dishes clink",
+   "category": "Coins, glass and small things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "glass clinks",
+   "category": "Coins, glass and small things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "tapping glass",
+   "category": "Coins, glass and small things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "glass or pottery breaks",
+   "category": "Coins, glass and small things",
+   "plays": "once"
+  },
+  {
+   "name": "keys or chain jingle",
+   "category": "Coins, glass and small things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "bones or wooden beads rattle",
+   "category": "Coins, glass and small things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "dice or small hard things rattle",
+   "category": "Coins, glass and small things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "juggling, small things caught",
+   "category": "Coins, glass and small things",
+   "plays": "on each blow"
+  },
+  {
+   "name": "small piece clicks into place",
+   "category": "Coins, glass and small things",
+   "plays": "once"
+  },
+  {
+   "name": "small things scatter on the floor",
+   "category": "Coins, glass and small things",
+   "plays": "once"
+  },
+  {
+   "name": "bone cracks",
+   "category": "Coins, glass and small things",
+   "plays": "once"
+  },
+  {
+   "name": "heap of bones falls",
+   "category": "Coins, glass and small things",
+   "plays": "once"
+  },
+  {
+   "name": "wooden lid or door opens",
+   "category": "Doors, locks and traps",
+   "plays": "once"
+  },
+  {
+   "name": "metal gate or lid opens",
+   "category": "Doors, locks and traps",
+   "plays": "once"
+  },
+  {
+   "name": "lid or door slams",
+   "category": "Doors, locks and traps",
+   "plays": "once"
+  },
+  {
+   "name": "metal handle or hinge squeaking",
+   "category": "Doors, locks and traps",
+   "plays": "back and forth"
+  },
+  {
+   "name": "lock clicks",
+   "category": "Doors, locks and traps",
+   "plays": "once"
+  },
+  {
+   "name": "lockpick scratching in a lock",
+   "category": "Doors, locks and traps",
+   "plays": "back and forth"
+  },
+  {
+   "name": "jaws or trap snap shut",
+   "category": "Doors, locks and traps",
+   "plays": "once"
+  },
+  {
+   "name": "crank and gears",
+   "category": "Machines and wheels",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "wooden crank or winch",
+   "category": "Machines and wheels",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "screw turning",
+   "category": "Machines and wheels",
+   "plays": "back and forth"
+  },
+  {
+   "name": "rope running through a pulley",
+   "category": "Machines and wheels",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "wheels or barrel rolling",
+   "category": "Machines and wheels",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "machine winds down",
+   "category": "Machines and wheels",
+   "plays": "once"
+  },
+  {
+   "name": "electric sparks crackle",
+   "category": "Machines and wheels",
+   "plays": "once"
+  },
+  {
+   "name": "spell humming",
+   "category": "Magic",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "holy light rings",
+   "category": "Magic",
+   "plays": "once"
+  },
+  {
+   "name": "magic fades away",
+   "category": "Magic",
+   "plays": "once"
+  },
+  {
+   "name": "plucked strings",
+   "category": "Music and bells",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "fiddle",
+   "category": "Music and bells",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "flute",
+   "category": "Music and bells",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "pipe organ or bagpipes",
+   "category": "Music and bells",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "drum beat",
+   "category": "Music and bells",
+   "plays": "on each blow"
+  },
+  {
+   "name": "tambourine",
+   "category": "Music and bells",
+   "plays": "on each blow"
+  },
+  {
+   "name": "horn blown",
+   "category": "Music and bells",
+   "plays": "once"
+  },
+  {
+   "name": "whistle blown",
+   "category": "Music and bells",
+   "plays": "once"
+  },
+  {
+   "name": "small bell",
+   "category": "Music and bells",
+   "plays": "on each blow"
+  },
+  {
+   "name": "great bell or gong",
+   "category": "Music and bells",
+   "plays": "on each blow"
+  },
+  {
+   "name": "footsteps",
+   "category": "People moving",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "jump and land",
+   "category": "People moving",
+   "plays": "once"
+  },
+  {
+   "name": "stumble and fall",
+   "category": "People moving",
+   "plays": "once"
+  },
+  {
+   "name": "bag or body flops down",
+   "category": "People moving",
+   "plays": "on each blow"
+  },
+  {
+   "name": "clapping hands",
+   "category": "People moving",
+   "plays": "on each blow"
+  },
+  {
+   "name": "patting something soft",
+   "category": "People moving",
+   "plays": "on each blow"
+  },
+  {
+   "name": "animal is stroked",
+   "category": "Animals",
+   "plays": "once"
+  },
+  {
+   "name": "hooves on the ground",
+   "category": "Animals",
+   "plays": "as long as they do it"
+  },
+  {
+   "name": "fan or wings flapping",
+   "category": "Animals",
+   "plays": "back and forth"
+  },
+  {
+   "name": "many small feet scurrying",
+   "category": "Animals",
+   "plays": "as long as they do it"
+  }
+ ],
+ "ambience": [
+  {
+   "name": "fighting practice",
+   "category": "Fighting"
+  },
+  {
+   "name": "weapons in a rack",
+   "category": "Fighting"
+  },
+  {
+   "name": "arrows whizzing past",
+   "category": "Fighting"
+  },
+  {
+   "name": "cannon far off",
+   "category": "Fighting"
+  },
+  {
+   "name": "marching",
+   "category": "Fighting"
+  },
+  {
+   "name": "hammer on metal",
+   "category": "Metal and smithing"
+  },
+  {
+   "name": "blade on grindstone",
+   "category": "Metal and smithing"
+  },
+  {
+   "name": "metal clinking",
+   "category": "Metal and smithing"
+  },
+  {
+   "name": "metal groaning",
+   "category": "Metal and smithing"
+  },
+  {
+   "name": "chains clinking",
+   "category": "Metal and smithing"
+  },
+  {
+   "name": "bellows",
+   "category": "Metal and smithing"
+  },
+  {
+   "name": "wood creaking",
+   "category": "Wood"
+  },
+  {
+   "name": "floorboards",
+   "category": "Wood"
+  },
+  {
+   "name": "ship timbers",
+   "category": "Wood"
+  },
+  {
+   "name": "hammers and saws",
+   "category": "Wood"
+  },
+  {
+   "name": "hollow wood knocking",
+   "category": "Wood"
+  },
+  {
+   "name": "picks and hammers on stone",
+   "category": "Stone and earth"
+  },
+  {
+   "name": "stone grinding",
+   "category": "Stone and earth"
+  },
+  {
+   "name": "pebbles or dust trickling",
+   "category": "Stone and earth"
+  },
+  {
+   "name": "sand blowing",
+   "category": "Stone and earth"
+  },
+  {
+   "name": "heavy stone footsteps",
+   "category": "Stone and earth"
+  },
+  {
+   "name": "cave hush",
+   "category": "Stone and earth"
+  },
+  {
+   "name": "deep rumble",
+   "category": "Stone and earth"
+  },
+  {
+   "name": "drips",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "trickle or fountain",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "stream or river",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "waterfall",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "still water lapping",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "waves on a shore",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "heavy surf",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "under water",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "fish splashing",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "thick bubbling",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "fizzing brew",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "slime dripping",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "wet squelching",
+   "category": "Water and wet things"
+  },
+  {
+   "name": "torch",
+   "category": "Fire and steam"
+  },
+  {
+   "name": "hearth or campfire",
+   "category": "Fire and steam"
+  },
+  {
+   "name": "furnace or great fire",
+   "category": "Fire and steam"
+  },
+  {
+   "name": "lava",
+   "category": "Fire and steam"
+  },
+  {
+   "name": "embers ticking",
+   "category": "Fire and steam"
+  },
+  {
+   "name": "fuse",
+   "category": "Fire and steam"
+  },
+  {
+   "name": "steam hissing",
+   "category": "Fire and steam"
+  },
+  {
+   "name": "gas hissing",
+   "category": "Fire and steam"
+  },
+  {
+   "name": "ice cracking",
+   "category": "Ice and snow"
+  },
+  {
+   "name": "snow sliding",
+   "category": "Ice and snow"
+  },
+  {
+   "name": "breeze",
+   "category": "Wind and weather"
+  },
+  {
+   "name": "strong wind",
+   "category": "Wind and weather"
+  },
+  {
+   "name": "wind moaning through gaps",
+   "category": "Wind and weather"
+  },
+  {
+   "name": "draught in a tunnel",
+   "category": "Wind and weather"
+  },
+  {
+   "name": "empty hall echo",
+   "category": "Wind and weather"
+  },
+  {
+   "name": "storm",
+   "category": "Wind and weather"
+  },
+  {
+   "name": "thunder far off",
+   "category": "Wind and weather"
+  },
+  {
+   "name": "rain on a roof",
+   "category": "Wind and weather"
+  },
+  {
+   "name": "leaves rustling",
+   "category": "Plants"
+  },
+  {
+   "name": "reeds and grass",
+   "category": "Plants"
+  },
+  {
+   "name": "branches creaking",
+   "category": "Plants"
+  },
+  {
+   "name": "axes and falling trees far off",
+   "category": "Plants"
+  },
+  {
+   "name": "pot boiling",
+   "category": "Cooking"
+  },
+  {
+   "name": "frying and sizzling",
+   "category": "Cooking"
+  },
+  {
+   "name": "dishes",
+   "category": "Cooking"
+  },
+  {
+   "name": "cloth or banners flapping",
+   "category": "Cloth, leather and rope"
+  },
+  {
+   "name": "curtains or silk",
+   "category": "Cloth, leather and rope"
+  },
+  {
+   "name": "rope creaking",
+   "category": "Cloth, leather and rope"
+  },
+  {
+   "name": "loom",
+   "category": "Cloth, leather and rope"
+  },
+  {
+   "name": "paper and pages",
+   "category": "Paper, pens and paint"
+  },
+  {
+   "name": "coins",
+   "category": "Coins, glass and small things"
+  },
+  {
+   "name": "glass tinkling",
+   "category": "Coins, glass and small things"
+  },
+  {
+   "name": "sand running through glass",
+   "category": "Coins, glass and small things"
+  },
+  {
+   "name": "bones clacking",
+   "category": "Coins, glass and small things"
+  },
+  {
+   "name": "things swinging or knocking together",
+   "category": "Coins, glass and small things"
+  },
+  {
+   "name": "door or gate swinging",
+   "category": "Doors, locks and traps"
+  },
+  {
+   "name": "shutters banging",
+   "category": "Doors, locks and traps"
+  },
+  {
+   "name": "jaws or shears snapping",
+   "category": "Doors, locks and traps"
+  },
+  {
+   "name": "clock ticking",
+   "category": "Machines and wheels"
+  },
+  {
+   "name": "gears turning",
+   "category": "Machines and wheels"
+  },
+  {
+   "name": "great machine",
+   "category": "Machines and wheels"
+  },
+  {
+   "name": "electric hum and crackle",
+   "category": "Machines and wheels"
+  },
+  {
+   "name": "water wheel",
+   "category": "Machines and wheels"
+  },
+  {
+   "name": "mill or press",
+   "category": "Machines and wheels"
+  },
+  {
+   "name": "crane or winch",
+   "category": "Machines and wheels"
+  },
+  {
+   "name": "cart wheels",
+   "category": "Machines and wheels"
+  },
+  {
+   "name": "low magic hum",
+   "category": "Magic"
+  },
+  {
+   "name": "bright shimmer",
+   "category": "Magic"
+  },
+  {
+   "name": "dark pulse",
+   "category": "Magic"
+  },
+  {
+   "name": "glass ringing",
+   "category": "Magic"
+  },
+  {
+   "name": "whispers",
+   "category": "Magic"
+  },
+  {
+   "name": "ghostly moan",
+   "category": "Magic"
+  },
+  {
+   "name": "slow heartbeat",
+   "category": "Magic"
+  },
+  {
+   "name": "lute or harp",
+   "category": "Music and bells"
+  },
+  {
+   "name": "fiddle",
+   "category": "Music and bells"
+  },
+  {
+   "name": "flute or pipes",
+   "category": "Music and bells"
+  },
+  {
+   "name": "organ",
+   "category": "Music and bells"
+  },
+  {
+   "name": "jaw harp",
+   "category": "Music and bells"
+  },
+  {
+   "name": "music box or fair organ",
+   "category": "Music and bells"
+  },
+  {
+   "name": "choir",
+   "category": "Music and bells"
+  },
+  {
+   "name": "drums",
+   "category": "Music and bells"
+  },
+  {
+   "name": "war drums far off",
+   "category": "Music and bells"
+  },
+  {
+   "name": "horn far off",
+   "category": "Music and bells"
+  },
+  {
+   "name": "small bell",
+   "category": "Music and bells"
+  },
+  {
+   "name": "church bell",
+   "category": "Music and bells"
+  },
+  {
+   "name": "gong",
+   "category": "Music and bells"
+  },
+  {
+   "name": "gavel",
+   "category": "Music and bells"
+  },
+  {
+   "name": "wind chimes",
+   "category": "Music and bells"
+  },
+  {
+   "name": "footsteps near by",
+   "category": "People moving"
+  },
+  {
+   "name": "footsteps far off",
+   "category": "People moving"
+  },
+  {
+   "name": "murmur",
+   "category": "People moving"
+  },
+  {
+   "name": "tavern crowd",
+   "category": "People moving"
+  },
+  {
+   "name": "market crowd",
+   "category": "People moving"
+  },
+  {
+   "name": "cheering crowd",
+   "category": "People moving"
+  },
+  {
+   "name": "praying or chanting",
+   "category": "People moving"
+  },
+  {
+   "name": "shouted orders",
+   "category": "People moving"
+  },
+  {
+   "name": "screams far off",
+   "category": "People moving"
+  },
+  {
+   "name": "songbirds",
+   "category": "Animals"
+  },
+  {
+   "name": "crows",
+   "category": "Animals"
+  },
+  {
+   "name": "owl",
+   "category": "Animals"
+  },
+  {
+   "name": "pigeons",
+   "category": "Animals"
+  },
+  {
+   "name": "gulls",
+   "category": "Animals"
+  },
+  {
+   "name": "bird of prey",
+   "category": "Animals"
+  },
+  {
+   "name": "parrot",
+   "category": "Animals"
+  },
+  {
+   "name": "hens and geese",
+   "category": "Animals"
+  },
+  {
+   "name": "wings",
+   "category": "Animals"
+  },
+  {
+   "name": "bats",
+   "category": "Animals"
+  },
+  {
+   "name": "horses",
+   "category": "Animals"
+  },
+  {
+   "name": "cows",
+   "category": "Animals"
+  },
+  {
+   "name": "sheep and goats",
+   "category": "Animals"
+  },
+  {
+   "name": "pigs",
+   "category": "Animals"
+  },
+  {
+   "name": "camels",
+   "category": "Animals"
+  },
+  {
+   "name": "deer or elk",
+   "category": "Animals"
+  },
+  {
+   "name": "elephants",
+   "category": "Animals"
+  },
+  {
+   "name": "monkeys",
+   "category": "Animals"
+  },
+  {
+   "name": "dogs",
+   "category": "Animals"
+  },
+  {
+   "name": "wolves",
+   "category": "Animals"
+  },
+  {
+   "name": "cats purring",
+   "category": "Animals"
+  },
+  {
+   "name": "big cat or bear growling",
+   "category": "Animals"
+  },
+  {
+   "name": "huge beast",
+   "category": "Animals"
+  },
+  {
+   "name": "dragon",
+   "category": "Animals"
+  },
+  {
+   "name": "big animal snoring",
+   "category": "Animals"
+  },
+  {
+   "name": "chewing or gnawing",
+   "category": "Animals"
+  },
+  {
+   "name": "rats and scuttling",
+   "category": "Animals"
+  },
+  {
+   "name": "snakes hissing",
+   "category": "Animals"
+  },
+  {
+   "name": "frogs and toads",
+   "category": "Animals"
+  },
+  {
+   "name": "seals or whales",
+   "category": "Animals"
+  },
+  {
+   "name": "crickets",
+   "category": "Animals"
+  },
+  {
+   "name": "bees",
+   "category": "Animals"
+  },
+  {
+   "name": "flies",
+   "category": "Animals"
+  },
+  {
+   "name": "ants and beetles clicking",
+   "category": "Animals"
+  },
+  {
+   "name": "something big swishing to and fro",
+   "category": "Animals"
+  }
+ ],
+ "attack starts": {
+  "Swings": [
+   "light swing",
+   "heavy swing",
+   "thrust",
+   "whirl"
+  ],
+  "Shots and throws": [
+   "bow",
+   "crossbow",
+   "gun",
+   "machine",
+   "blowpipe",
+   "throw",
+   "spray"
+  ],
+  "Body": [
+   "rush",
+   "stamp",
+   "flap",
+   "shout"
+  ],
+  "Magic": [
+   "gather",
+   "breath"
+  ],
+  "Music": [
+   "strings",
+   "horn",
+   "drum",
+   "bell"
+  ]
+ },
+ "attack lands": {
+  "Sharp": [
+   "cut",
+   "chop",
+   "stab",
+   "claw",
+   "bite"
+  ],
+  "Hard": [
+   "smash",
+   "punch",
+   "thump"
+  ],
+  "Whipping": [
+   "slap",
+   "lash",
+   "wrap"
+  ],
+  "Wet or many": [
+   "splash",
+   "swarm",
+   "insects"
+  ],
+  "Magic and bursts": [
+   "burst",
+   "sear",
+   "wave",
+   "erupt",
+   "ring",
+   "touch"
+  ]
+ },
+ "materials": {
+  "Metal": [
+   "metal",
+   "hollow metal",
+   "loose metal",
+   "coins"
+  ],
+  "Hard": [
+   "wood",
+   "stone",
+   "clay",
+   "glass",
+   "ice",
+   "bone",
+   "shell"
+  ],
+  "Soft": [
+   "cloth",
+   "leather",
+   "rope",
+   "paper",
+   "leaves",
+   "flesh",
+   "food"
+  ],
+  "Loose or wet": [
+   "earth",
+   "liquid",
+   "slime"
+  ],
+  "Unreal": [
+   "fire",
+   "spirit"
+  ]
+ }
+}

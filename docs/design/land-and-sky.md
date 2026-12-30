@@ -96,6 +96,15 @@ As a formula, with `line` from the table and `Z` the layer's size: across `836 +
 
 **Season, weather and hour are the fort's own at that moment.** The Gate's picture is the same all year (C).
 
+## The Port: the weather outside
+
+**The Port's opening shows the real weather, hour and season too, all four tiers, usual and winter (points 3916, 3926, 3927: "yes port good now. do for all 4 ports").** See it: https://claude.ai/artifact/NRSyhY2L1rdV8phrH3MJLn, first tab.
+
+- **The files.** `v6/fort/rooms/port-t<n>[-winter].webp`: the accepted picture with only its sky cut out, ropes and rigging kept. In tier 3 only the cave's mouth on the right is open; behind the ship is cave rock. `v6/fort/rooms/outside/` has a picture of the same name: red says how much of the day's light falls on each point, green is water, blue is land outside; `outside.json` gives the horizon and the middle of the opening. Tiers 1 and 3 have cloth: their pictures in `v6/fort/cloth` are open in the same way.
+- **What the game draws, back to front:** the sky, sun, moon and clouds of this document; rain or snow, only behind the opening; the room; then the light. Land outside takes the full light of the hour. **Water loses its painted midday turquoise and takes the colour of the sky above the horizon,** or every grey day and every night looks pasted in. Inside the cave only the red share of the daylight falls; at night the lamps carry the room.
+- **Lamps light the cave, never the sea or the sky.**
+- **The numbers that were accepted:** E-0744 `portplay.js`; the cut: E-0755 `portview.py`, `portgame.py`.
+
 ## The rules every land follows
 
 They hold for any land drawn later, too.

@@ -55,7 +55,7 @@ A field missing in the answer is read from the stand-in.
 
 **Every spoken line in an answer brings its expression with it** (3879): one of the 19 kinds of clip a line can have ([voices.md](../voices.md) section 4), in place of "a face" in the table below; it gives the clip, the face and the pose *(one word for all three: Claude's)*.
 
-**Checks a field can have,** shared by all: at most so many letters or words; at least so many; one of the dealt ones; several of the dealt ones, all different; a name in Latin letters; no digits; a face, one of four; a speaker among those present; a picture's or sound's file number.
+**Checks a field can have,** shared by all: at most so many letters or words; at least so many; one of the dealt ones; several of the dealt ones, all different; a name from a fixed list, with its table of other names, the nearest spelling and a stand-in ([sound.md](../sound.md) "Made while the game runs", 3934); a name in Latin letters; no digits; a face, one of four; a speaker among those present; a picture's or sound's file number.
 
 ## 5. Facts
 
@@ -105,8 +105,8 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 
 | Kind | What is dealt | The answer | Without the AI |
 |---|---|---|---|
-| **Look, written** | who they are, body, colours, the player's own instructions | the 17 look lines, four faces, 14 poses | the player types it |
-| **One pose, read again** (`AskPose`) | the edited pose | what is held, what flies, what is worked on | the old row |
+| **Look, written** | who they are, body, colours, the player's own instructions | the 17 look lines, four faces, 14 poses, the sounds of attack, work and leisure (3920) | the player types it |
+| **One pose, read again** (`AskPose`) | the edited pose | what is held, what flies, what is worked on, its sounds | the old row |
 | **Splash** | the look lines | a picture of 1024 × 1024 with four faces | none: the old picture |
 | **Sheet of figures** | the **kept** splash, the 14 poses | a picture of 1280 × 1008 | none: the old figures |
 | **Sheet, measured** (three calls, one for each row) | the cut sheet | height, points for effects, picture pairs | the numbers of a cast figure of that body *(Claude's)* |

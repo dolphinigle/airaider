@@ -149,6 +149,7 @@ Every Claude call runs through the local `claude` CLI on the subscription login 
 | The archetype and disposition mapping (code filters by gender and temperament first) | Opus at low (pt 1720) |
 | Splash and faces, 20 to 25 mercs planned side by side a call (section 6; E-0613 `splash.py`) | Opus at low (pt 1760) |
 | Later, after all splashes: the sheet poses (14 frames), E-0213's writer brief and the pose rules | Opus at low (pt 1760; was medium, pt 1720) |
+| The columns for the effects: what each picture of the sheet holds, strikes, sheds and needs (section 8, "The effects of a sprite") | Opus at medium (pts 3925, 3927), never Haiku: it is reading |
 | Later: the zero-context read of every rendered prompt | Opus at low (pt 1720) |
 | Drawing: splash, then the sheet with the splash as reference | the Codex subscription, `codex exec -m gpt-6.2-sol` driving its image tool (the image model behind it is not ours to pick; pt 1689) |
 | Picture checks (size, separator, crop, face alpha, sprite key) | code |
@@ -590,6 +591,35 @@ The four face lines are written with the poses, after the character table, from 
 - **Walk (v5):** stock step and passing, or a written walk line (pt 1371). v6: two opposite steps, above.
 - **Combat thralls** do gladiator drills in their work cells in v5 (pt 1518); in v6 their skill's building (pt 2183).
 
+### The effects of a sprite: how it is done (point 3927)
+
+Nothing of an effect is painted. The game adds trails, shots, sparks, smoke, glow, swaying cloth and sound, so it must know **what** is in each picture and **where** it is. **The texts say what, one look at the drawing says where.** What each effect is and how it looks: [particles.md](particles.md).
+
+**A new merc, thrall, enemy or envoy, or one drawn again: one command does all of it** (a minute or two a person), from the folder of [E-0738](../../experiments/E-0738-the-sprite-question-second-version-left-and-right-waist-hidd/README.md), once the sheet is drawn:
+
+```
+bash add.sh race-gender--job-7 ..                 mercs and thralls
+SET=enemy bash add.sh id ..                       enemies (SET=envoy: envoys)
+AGAIN=1 bash add.sh id ..                         the same person drawn or written again: the old answers are put aside first
+```
+
+| | Step | Who | What comes out |
+|---|---|---|---|
+| 1 | **The columns:** from the sheet's lines, what is held and which end works, what is struck, how they attack, what flies, what would drip, burn, fall or shine, who else is there. Rules: [sprite-columns.md](sprite-columns.md) | **Opus, medium** (`opus.py`, 12 people a call). It is reading, never Haiku's work (points 3925, 3927) | new columns of the unit table |
+| 2 | **Cutting out,** all pictures at one scale | code | the cut pictures |
+| 3 | **Two questions on each row of the sheet, sent together, with the columns told:** (a) body, hands, held things and their ends, height, where a blow lands; (b) what moves, and where it starts | Haiku | places in pixels |
+| 4 | **A close-up of every weapon:** the outline of its blade, head or point. The glow lies down its middle, never on the handle | Haiku outlines, code places | glow circles |
+| 5 | **What sways** (hair, a cape, a tail): a strict rule, at most two things; each is cut out, bent as in the game, and looked at once more. What looks wrong stays still | Haiku | loose pieces |
+| 6 | **The picture pairs** (work A and B, wind-up and attack) are laid on each other so that nobody jumps | code, from the part Haiku says stays in place | the shifts |
+| 7 | **Sound:** read from the texts too, by Opus, in a run of its own ([E-0758](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/README.md)); which pictures have one and how loud: [sound.md](sound.md), points 3928 to 3933. The poser gives it for a unit drawn in play | Opus | a sound for the attack and the work, ambience for leisure |
+
+- **The drawing wins** where it differs from the columns; what it leaves out and the columns know, code fills in.
+- **Enemies and envoys** go through the same questions; their marks also get a second look, and a wrong one is asked once more.
+- **When the lines of a sheet change,** run step 1 again even if the picture stays. A person without columns stops the run on purpose: Haiku never fills them in.
+- **Many at once:** `opus.py` without names, then E-0737 `go.sh`, `again.py bulk`, E-0744 `bulk_units.py` and `bulk_sway.py`; every one goes on after a stop.
+- **Then:** `final.py build` makes the data, folder 1 packs it with the cut sheet as WebP (E-0737 README "Next"), E-0744 `export.py` writes it in the one form of [particles.md](particles.md) section 8.
+- **A unit drawn during the game** takes the same steps, with the pose writer filling the columns in its own answer: [live-pictures.md](live-pictures.md).
+
 ## 9. Variety: the core rule
 
 **Variety is the core rule of the table** (pt 1718: "you are missing a core rule: VARIETY. the checks should also check that the distribution (eg body type, archetype etc) are following target / good"). Variety means no two looks alike; it does not mean every type equally often. **Hot, not varied:** popular bodies, outfits and archetypes are common on purpose, the rest still exist (E-0208 rule 4, E-0048, pt 1741), and the caps keep any one of them from taking over (pt 1693: "no particular "archetype" should be predominant").
@@ -705,7 +735,8 @@ The designer, verbatim: "in particular add instruction if someone wants to add n
 2. The change goes to its one home on this page (or in the game's list, for archetypes, dispositions, races, styles and skills; or in [places.md](places.md) for places). This page is the writers' brief, so the writer sees it at once.
 3. Code that holds a list or a share (the E-0564 builder's deal and its checker) changes in the same commit, so the code and this page agree.
 4. Deal and write only what is new; the group's existing looks go to the writer as siblings and count in the group's variety.
-5. Run the section 9 checks on every group touched and on the whole race and gender table, then the readers; a small sample for the designer before drawing (pt 1676).
+5. Once the sheet is drawn, `bash add.sh` for the effects (section 8, "The effects of a sprite"); without it the game has no trail, shot, spark or swaying hair for them.
+6. Run the section 9 checks on every group touched and on the whole race and gender table, then the readers; a small sample for the designer before drawing (pt 1676).
 
 | To add | What to do |
 |---|---|

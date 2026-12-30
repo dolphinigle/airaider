@@ -5,7 +5,7 @@
   python3 -B table.py new ID..                                           both passes for people added later
   python3 -B table.py state"""
 import collections, concurrent.futures as cf, functools, glob, json, os, random, re, sys, time
-HERE = os.path.dirname(os.path.abspath(__file__)); X = lambda n: glob.glob(f'{HERE}/../E-0{n}-*')[0]; sys.path.insert(0, X(640)); import poses as Q
+HERE = os.path.dirname(os.path.abspath(__file__)); X = lambda n: glob.glob(f'{HERE}/../E-0{n}-*')[0]; sys.path.insert(0, X(640)); import poses as Q; sys.path.insert(0, X(758)); import pose_sounds as PS
 W = '/mnt/work/airaider-splash/pages/pose6'; S = Q.S; P = Q.P; Q.W = W; Q.HERE = HERE; Q.ROWS = [[216, 212, 230, 310, 288], [216, 212, 244, 292, 292], [240, 240, 300, 482]]   # layout 2 (the designer, 2026-12-24): surprised in the top row, talk in the middle, celebrate wider
 J = lambda f: json.load(open(f)); POOL = HERE + '/pool/'; read = lambda f: open(f'{HERE}/{f}').read()
 C = ['idle', 'sad', 'leisure', 'rest', 'talk', 'angry', 'surprised', 'celebrate', 'work', 'walk', 'blow']
@@ -59,14 +59,17 @@ def check(x, keys):
     b = (['adults only'] if YOUNG.search(x.get('other', '')) else []) + [f for f in F if f != 'other' and not x.get(f)] + [f for f in LINES if not 5 <= n(x.get(f, '')) <= 20] + [f for f in F if re.search(r'crotch|bulge|genital|nipple|naked', str(x.get(f, '')), re.I)]
     return b + (['swing'] if x.get('swing') not in ('left', 'right', 'both', 'none') else []) + (['grip'] if x.get('grip') not in GRIP else []) + ([] if 'other' in x else ['other'])
 def ask(system, rows, ids, keys, name):
-    msg = '\n'.join(rows) + '\n\nReply with one JSON object per character, in this order, each on ONE line: {"id", ' + ', '.join(f'"{f}"' for f in keys) + '}.'
+    snd = keys is F; msg = '\n'.join(rows) + '\n\nReply with one JSON object per character, in this order, each on ONE line: {"id", ' + ', '.join(f'"{f}"' for f in keys) + (', "sounds"' if snd else '') + '}.'
     def go():
         r = P.lastjson(P.ask(system, msg, effort='low', writes=False)[0], len(ids)); [x.update(id=i) for x, i in zip(r, ids) if i.endswith('/' + x['id'])]; assert [x['id'] for x in r] == ids, 'ids'
-        bad = [(x['id'], b) for x in r if (b := check(x, keys))]; assert not bad, bad[:3]; return [{'id': x['id'], **{f: x[f].strip() for f in keys}} for x in r]
+        bad = [(x['id'], b) for x in r if (b := check(x, keys))]; assert not bad, bad[:3]; return [{'id': x['id'], **{f: x[f].strip() for f in keys}, **({'sounds': sounds(x)} if snd else {})} for x in r]
     return P.tries(go, name)
+def sounds(x):
+    """the poser picks the sounds in the same answer (D-1103 pts 3920, 3934); code turns every name into a listed one (E-0758 pose_sounds.py)"""
+    s, mended = PS.check(x.get('sounds') or {}, skill(get(x['id'])[0])); mended and print('  sounds', x['id'], mended, flush=True); return s
 def write(which, ids, name):
     if which == 'concept': return ask(HEAD + read('concept.md') + ideas(ids), [row(s) for s in ids], ids, C, name)
-    K = concepts(); return ask(HEAD + read('art.md'), [row(s, ideas={c: K[s][c] for c in C}) for s in ids], ids, F, name)
+    K = concepts(); return ask(HEAD + read('art.md') + '\n\n' + PS.PART, [row(s, ideas={c: K[s][c] for c in C}) for s in ids], ids, F, name)
 def concepts():
     """the pilot's eighteen keep the ideas they were drawn with"""
     return {x['id']: x for f in sorted(glob.glob(HERE + '/concept/*/*.json')) + sorted(glob.glob(HERE + '/fix/*.json')) + glob.glob(HERE + '/pilot/concept.json') for x in J(f)}
@@ -156,7 +159,7 @@ def merge():
     for i, d in Z['art'].items(): A[i].update(d)
     for i, d in Z['concept'].items(): K[i].update(d)
     os.makedirs(HERE + '/table', exist_ok=True)
-    for t in TABLES: r = [{'id': i, 'concept': {c: K[s][c] for c in C}, **({'art': {f: A[s][f] for f in F}} if s in A else {})} for i in table(t)[0] if (s := f'{t}/{i}') in K]; json.dump(r, open(f'{HERE}/table/{t}.json', 'w'), indent=1, ensure_ascii=False); print(t, len(r), sum('art' in x for x in r))
+    for t in TABLES: r = [{'id': i, 'concept': {c: K[s][c] for c in C}, **({'art': {f: A[s][f] for f in F}} if s in A else {}), **({'sounds': A[s]['sounds']} if 'sounds' in A.get(s, {}) else {})} for i in table(t)[0] if (s := f'{t}/{i}') in K]; json.dump(r, open(f'{HERE}/table/{t}.json', 'w'), indent=1, ensure_ascii=False); print(t, len(r), sum('art' in x for x in r))
 def state():
     for w in ('concept', 'art'): A = [f for f, _ in jobs(w, '')]; print(w, sum(map(os.path.exists, A)), 'of', len(A), 'batches')
 if __name__ == '__main__':

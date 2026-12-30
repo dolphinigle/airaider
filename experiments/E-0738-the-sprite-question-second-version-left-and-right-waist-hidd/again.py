@@ -2,9 +2,14 @@
   SLOTS=8 python3 -u -B again.py bulk | names..   -> E-0737 raw/moves/<u>-<row>.json, raw/closeup/<u>.json; goes on after a stop; raw/STOP-again ends it; WAIT=unit,unit: starts when these have ended"""
 import subprocess; from final import *; import closeup, question as QU
 MV, CU = R + '/moves', R + '/closeup'; [os.makedirs(d, exist_ok=True) for d in (MV, CU)]; STOPS = lambda: STOP() or os.path.exists(R + '/STOP-again')
+OLD = R + '/raw2-first'; os.makedirs(OLD, exist_ok=True); when = os.path.getmtime
+def new(u, k):
+    """this row's effects were asked for with the columns as they are now"""
+    p, f, c = f'{read.RAW}/{u}-{k}.json', f'{MV}/{u}-{k}.json', f'{columns.OUT}/{u}.json'; return when(p) > when(c) and json.load(open(p)).get('parts') == 2 or os.path.exists(f) and when(f) > when(c)
 def moves(u, k, fr):
-    r = json.load(open(f'{read.RAW}/{u}-{k}.json')); f = f'{MV}/{u}-{k}.json'
-    if r.get('parts') == 2 or os.path.exists(f): return
+    p = f'{read.RAW}/{u}-{k}.json'; r = json.load(open(p)); f = f'{MV}/{u}-{k}.json'
+    if new(u, k): return
+    if not os.path.exists(f'{OLD}/{u}-{k}.json') and columns.lacks(u, r['answer']): os.replace(p, f'{OLD}/{u}-{k}.json'); read.ask(u, k, fr); os.path.exists(p) or os.replace(f'{OLD}/{u}-{k}.json', p); return      # both prompts again, with Opus's columns
     g = read.G[k]; j = f'{read.FX}/tmp/mv-{u}-{k}.jpg'; at = montage([(n, fr[n]['im']) for n in g], j); assert at.keys() == r['at'].keys() and all(abs(p - q) < .01 for n in g for p, q in zip(at[n], r['at'][n])), 'the picture changed'
     e = read.moved(j, k, g, Image.open(j).size, read.hint(u, g), sway=False); os.remove(j)
     if e: json.dump({'answer': e[0], 'meta': e[1]}, open(f + '.part', 'w')); os.replace(f + '.part', f)
@@ -16,7 +21,7 @@ def more(u):
     try: fr = load(u)[0]; [moves(u, k, fr) for k in range(3)]; weapons(u, fr); return 1
     except (read.Stop, Limit): return 0
     except Exception as e: print('ERR', u, repr(e)[:300], flush=True); return 0
-ready = lambda u: os.path.exists(f'{CU}/{u}.json') and all(os.path.exists(f'{MV}/{u}-{k}.json') or json.load(open(f'{read.RAW}/{u}-{k}.json')).get('parts') == 2 for k in range(3))
+ready = lambda u: os.path.exists(f'{CU}/{u}.json') and all(new(u, k) for k in range(3))
 if __name__ == '__main__':
     A = sys.argv[1:]; w = int(os.environ.get('SLOTS', 6)) + 2
     if A[:1] != ['bulk']:

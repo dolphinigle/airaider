@@ -52,3 +52,11 @@ Every sheet gets one look, so the question must be complete before the bulk read
 The fill runs (systemd user unit `airaider-sprite-columns`, log `raw/columns.log`, `raw/STOP-columns` ends it); then `columns.py export`. The read is folder 1's: `SLOTS=8 python3 -u -B final.py bulk`.
 
 **Later (2026-12-30, D-1103 point 3901):** row 0 also asks what sways in the standing picture: side, curve and outline of each loose thing (`question.py` SWAY; tried in E-0744 `onelook.py`). Runs started before keep the old words; their people get E-0744 `bulk_sway.py`.
+
+## The columns by Opus, and one command for new units (point 3927, 30 December 2026)
+
+The columns had been filled by Haiku, against point 3925 (reading is Opus's). `opus.py` reads them again: 12 people a call, without the sounds (E-0758 reads those). Tried on 24 people at low and at medium, then 24 more and 12 enemies: every answer complete. Haiku against Opus: held things differ in 23% of the pictures, effects in 30%, the attack in 2 of 24; low against medium: 5%, 13%, none. Medium, for low adds effects the text does not plainly mean. All 6,212 mercs and thralls, 4,608 enemies and 72 envoys are read again; Haiku's are kept in `raw/columns-haiku`.
+
+**What is looked at again because of it:** the effects of everybody (question 2, by `again.py`, was still to come anyway), and the body question only in rows where Opus names a held weapon or a struck thing that nobody had been asked to find (`columns.lacks()`: 16 of 141 rows in the trial).
+
+`add.sh` runs every step for people who are new or drawn again; tried on a thrall group's member (1 minute) and an enemy.

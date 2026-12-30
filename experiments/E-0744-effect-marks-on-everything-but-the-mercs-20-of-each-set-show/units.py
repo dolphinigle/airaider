@@ -45,6 +45,7 @@ def moved(u, k, fr):
     """an answer from before the two prompts (point 3924) gets prompt 2's effects put over it"""
     f = f'{read.RAW}/{u}-{k}.json'; r = json.load(open(f)) if os.path.exists(f) else {'parts': 2}
     if r.get('parts') == 2: return
+    if columns.lacks(u, r['answer']): os.makedirs(U0 + '/raw-first', exist_ok=True); os.replace(f, f'{U0}/raw-first/{u}-{k}.json'); return      # Opus's columns name something held that nobody was asked to find
     g = read.G[k]; j = f'{read.FX}/tmp/mv-{u}-{k}.jpg'; at = montage([(n, fr[n]['im']) for n in g], j)
     if all(abs(p - q) < .01 for n in g for p, q in zip(at[n], r['at'][n])):
         e = read.moved(j, k, g, Image.open(j).size, read.hint(u, g), sway=False)

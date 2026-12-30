@@ -1,4 +1,4 @@
-"""The pose table's columns (rules: docs/design/sprite-columns.md; the words the AI gets: columns.md). columns(u) -> raw/columns/<u>.json, from the pose texts alone, one Haiku call; code checks every word against its list.
+"""The pose table's columns (rules: docs/design/sprite-columns.md; the words the AI gets: columns.md). columns(u) -> raw/columns/<u>.json, from the pose texts alone. Offline Opus fills them, medium effort: opus.py (D-1103 points 3925, 3927: Haiku is for vision only); columns() only reads what is there and stops when somebody has none. Code checks every word against its list.
 told(u, g): the lines the sprite question is given for the pictures g.
   SLOTS=6 python3 -B columns.py [names]    all of the cast, resumable; raw/STOP-columns ends it; log raw/columns.log
   python3 -B columns.py export             raw/columns -> columns/<race-gender>.json"""
@@ -56,6 +56,7 @@ def tidy(d):
 def columns(u):
     f = f'{OUT}/{u}.json'
     if os.path.exists(f): return json.load(open(f))
+    if not os.environ.get('LIVE'): raise RuntimeError('no columns yet: run opus.py')      # LIVE=1: a trial of what a small model does in one call
     err = best = None
     for k in range(3):
         try: d = tidy(js(call([], ask_text(u), {})))
@@ -65,6 +66,13 @@ def columns(u):
         if len(best.get('off', [])) <= 2: break
     if best is None: raise err
     t = f'{f}.{os.getpid()}.{threading.get_ident()}'; json.dump(best, open(t, 'w'), ensure_ascii=False, separators=(',', ':')); os.replace(t, f); return best
+def lacks(u, answer):
+    """a row read under older columns: is a weapon or tool held here, or a blow in the work, that nobody was asked to find?"""
+    d = columns(u); sh = {x['name']: x['shape'] for x in d['things']}
+    for c in answer['cells']:
+        q = d['cells'].get(c.get('cell'), {}); need = [h for h in q.get('holds', []) if sh.get(h) not in ('flat', 'vessel', 'unarmed', 'natural')]
+        if len([i for i in c.get('items') or [] if i]) < len(need) or c.get('cell') in ('work', 'work-b') and q.get('struck') and not c.get('contact'): return True
+    return False
 def struck(u, g): d = columns(u)['cells']; return [n for n in g if n in ('work', 'work-b') and (d.get(n) or {}).get('struck')]
 def told(u, g):
     d = columns(u); S = {t['name']: t for t in d['things']}; L = []
