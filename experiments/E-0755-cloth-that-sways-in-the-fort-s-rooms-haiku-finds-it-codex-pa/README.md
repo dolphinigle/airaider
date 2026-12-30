@@ -50,7 +50,7 @@ Embassy 4 (nine banners and the drapes between them, one row), Laundry 3 (15 of 
 
 **The Gate (point 3908):** its painted flags are gone from the game's pictures, tiers 1 to 3, usual and winter: the paintings without cloth became the rooms. `gateflags.py` writes them and `v6/fort/rooms/flags.json`; the page shows the starting company flag there. The pictures with flags: the assets repo before this commit, and E-0691 `raw/final`.
 
-**The exact shape (`mask.py`, `go-mask.sh`):** the difference of the two paintings alone took bits of repainted wall along, and lost gold trim on a gold wall. So Codex paints the accepted room once more with the cloth flat green; that is the shape, the difference adds only a 6 px rim. Two pictures a room. `quest-all.sh ROOM..` does a quest room from start to end. **Quest rooms:** only the eight biggest cloths (fourteen when it is washing); strings of little pennants smeared when they were taken down, so they stay as painted.
+**The exact shape (`mask.py`, `go-mask.sh`):** the difference of the two paintings alone took bits of repainted wall along, and lost gold trim on a gold wall. So Codex paints the accepted room once more with the cloth flat green; that is the shape, the difference adds only a 6 px rim. Two pictures a room. `quest-all.sh ROOM..` does a quest room from start to end. **The last look is at the moving picture (`sway3.py`):** three moments in the room's own wind, half as hard again; what is BAD hangs still. The look at the edge (`look.py`) was far too strict: indoors the cloth moves 2 to 3 px. **Quest rooms:** only the eight biggest cloths (fourteen when it is washing); strings of little pennants smeared when they were taken down, so they stay as painted.
 
 ## Verdict
 
