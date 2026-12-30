@@ -11,7 +11,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
 | Module | Command | What it does |
 |---|---|---|
 | Asks | `Answer` | the server's reply comes in |
-| Asks | `Drop` | a request to the AI is stopped; the written text stays |
+| Asks | `Drop` | a request to the AI is stopped, or what it is for is being shown; the written text stays |
 | Units | `Dismiss` | a merc or thrall leaves at End week |
 | Units | `LetGo` | a captive leaves at End week |
 | Units | `Stay` | takes either back |
@@ -25,13 +25,17 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
 | Units | `SetWords` | biography, lines, way of speaking, names of weapon and attack |
 | Units | `SetVoice` | the voice |
 | Units | `KeepLook` | takes the drawn picture |
+| Units | `WearLook` | the first look or the drawn one |
 | Units | `DropLook` | throws it away |
-| Units | `AskLook` | has a new look written |
+| Units | `AskLook` | has a new portrait written |
+| Units | `AskPoses` | has all fourteen figures written |
 | Units | `AskPose` | has one pose read again |
 | Units | `AskSplash` | has the splash drawn |
 | Units | `AskSheet` | has the figures drawn |
 | Units | `AskVoice` | has the lines spoken |
+| Units | `SetSounds` | the sounds of attack, work and leisure |
 | Units | `SetOrientations` | how common each orientation is |
+| Units | `SetShownPeople` | men or women in the game's pictures |
 | Fort | `OpenPlace` | digs or builds a new place |
 | Fort | `ClosePlace` | gives an empty one up |
 | Fort | `Build` | a building on a place |
@@ -85,21 +89,20 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
 | Finds | `OpenFinds` | uncovers up to five |
 | Finds | `Hire` | a recruit joins |
 | Finds | `Capture` | a captive is kept |
-| Finds | `TurnAway` | they leave at End week (buttons: Dismiss, Let go) |
+| Finds | `TurnAway` | one or several: they leave at End week (buttons: Dismiss, Let go) |
 | Finds | `UndoTurnAway` | takes it back |
 | Finds | `SetWish` | what the notice asks for |
 | Quests | `PickQuest` | the quest of this week, or none |
-| Quests | `Send` | somebody into a place of the squad |
+| Quests | `Seat` | somebody into a place of the squad |
 | Quests | `BringBack` | out of the squad |
 | Quests | `MoveInSquad` | to another place in it |
 | Quests | `ClearSquad` | everybody out (also: Call back) |
 | Quests | `AutoSquad` | fills the empty places |
-| Quests | `Pack` | a battle item for somebody |
+| Quests | `Pack` | a battle item for somebody, also from another of the squad |
 | Quests | `Unpack` | takes it out |
 | Quests | `SetMix` | how hard next week's quests are |
 | Quests | `Target` | the kind of loot hunted for |
 | Quests | `DoNotDrop` | the kind not wanted |
-| Quests | `SetShownPeople` | men or women in the game's pictures |
 | Trade | `BuyGoods` | a basket at the Market |
 | Trade | `BuyMissing` | what a cost lacks, then the thing itself |
 | Trade | `StockUp` | goods for the shut season |
@@ -122,7 +125,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
 | NewGame | `PickDifficulty` | before the start |
 | NewGame | `Wish` | gender and race of somebody to be rolled |
 | NewGame | `Roll` | somebody anew |
-| NewGame | `WriteSelf` | your name, title, looks, voice |
+| NewGame | `WriteSelf` | one flavor text or pick of your own self |
 | NewGame | `ChooseWay` | rolled or created |
 | NewGame | `Choose` | one thing of the created self |
 | NewGame | `PickHome` | the fort's place |
@@ -153,7 +156,8 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Fort | `TierRaised` | Prestige, Records |
 | Fort | `RoomDemolished` | Work |
 | Fort | `TilesBought`, `AutoBought` | Work, Records |
-| Fort | `PlaceOpened`, `RoomAdded`, `BuildingMoved`, `UpgradeBought`, `GoldLevelRaised` | Records |
+| Fort | `RoomAdded` | Work, Records |
+| Fort | `PlaceOpened`, `BuildingMoved`, `UpgradeBought`, `GoldLevelRaised` | Records |
 | Fort | `PlaceClosed`, `ToggleUndone`, `DecorationWon`, `DecorationPutUp` | the screens only |
 | Work | `GoodFirstMade` | Prestige |
 | Work | `JobGiven`, `TilePainted`, `Made`, `Worked`, `Treated` | Records |
@@ -179,7 +183,8 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Quests | `CurioMet` | Prestige |
 | Quests | `QuestWon` | Factions, Prestige |
 | Quests | `QuestGone` | Factions, Events |
-| Quests | `BoardDealt`, `SquadLeft`, `RoomEntered`, `UnitHurt`, `PrizeFound`, `TreasureFound` | the screens only |
+| Quests | `BoardDealt` | Factions |
+| Quests | `SquadLeft`, `RoomEntered`, `UnitHurt`, `PrizeFound`, `TreasureFound` | the screens only |
 | Factions | `FirstReady`, `RelationBrews`, `RelationDue`, `RelationOver` | Events |
 | Factions | `RelationBegan` | Trade |
 | Factions | `BlueprintCame` | Prestige, Records |
@@ -234,10 +239,10 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Fight | `Crit` | 5% | Units (Sharp-eyed); Fight (Keen) |
 | Quests | `WorldLevel` | 1 | Prestige (tier) |
 | Quests | `BoardCards` | 3 | Fort (War Room, tier 2) |
-| Quests | `Reward` | the quest's budget | Events (a harder quest) |
-| Quests | `QuestGold` | 100% | Quests (Charisma); Units (traits); Events |
-| Quests | `FoeHp` | 100% | Events (a harder quest) |
-| Quests | `StartHp` | 100% of max HP | nobody today |
+| Quests | `Reward` | the quest's budget | Quests (conditions); Events (this week's quest is harder) |
+| Quests | `QuestGold` | 100% | Quests (Charisma, conditions); Units (traits); Events |
+| Quests | `FoeHp` | 100% | Quests (conditions); Events (this week's quest is harder) |
+| Quests | `StartHp` | 100% of max HP | Quests (Dread Fog) |
 | Quests | `CheckChance` | by level against the quest's | Quests (rope, Map) |
 | Quests | `HealAfterFight` | 15% of max HP | nobody today |
 | Quests | `LeadsSquad` | 0% | Relics (Squad leader) |
@@ -280,7 +285,9 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Relations | `ChildGoesOn` | Events |
 | Finds | `AddCovered` | Prestige, Events |
 | Quests | `AddCard` | Events |
+| Quests | `BeginQuestCondition` | Events |
 | Factions | `AddFavour` | Events |
+| Factions | `AllQuestsFrom` | Events |
 | Factions | `GiveFirst` | Events |
 | Factions | `BeginRelation` | Events |
 | Factions | `EndRelation` | Events |
@@ -291,12 +298,13 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Owner | Condition | Used by |
 |---|---|---|
 | Core | `Told` | Epithets, Records |
+| Core | `AnyOf`, `Not` | Fort, Records; any |
 | Calendar | `SeasonIs` | Work, Events |
 | Calendar | `FirstWeekOfYear` | Events, Records |
 | Stock | `RunsLow` | Events |
 | Stock | `HasPile` | Events |
 | Units | `StandingIs` | Events |
-| Units | `HasSkill` | Items |
+| Units | `HasSkill` | Items, Events |
 | Units | `HasTrait` | Events |
 | Units | `HasBackground` | Events |
 | Units | `HasDisposition` | Events |
@@ -385,7 +393,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 21 | `LoansPaid` | Trade | no | yes |
 | 22 | `ThreatsSettled` | Events | no | no |
 | 23 | `LeaversGo` | Units | no | yes |
-| 24 | `TakeOverDrawn` | Units | no | yes |
+| 24 | *empty* | | | |
 | 25 | `WaitingLeave` | Finds | no | yes |
 | 26 | `Spoil`, then `CloseBook` | Stock | no | yes |
 | 27 | `FavourDecays` | Factions | no | yes |

@@ -9,7 +9,7 @@
 
 ## The steps
 
-A year is 12 weeks, so a week is about a month.
+**These times are in weeks.** They were reckoned with v5's year of 12 weeks; a year of v6 has 16 (2001). Whether they are to follow it is asked of the designer; until then the weeks below hold.
 
 | Step | When | What comes |
 |---|---|---|
@@ -93,19 +93,31 @@ The designer: "player (avatar) can also get married and player can choose their 
 
 ## The events
 
-| Event | One for each | How many |
-|---|---|---|
-| Pregnancy | people of the father × people of the mother; two stories each (point 4022) | 81 |
-| Birth | people of the mother × people of the child (point 4025) | 81 |
-| First birthday, the child is sent away | people of the father × people of the child (point 4025) | 81 |
-| Return | people of the mother × people of the child, and people of the father × people of the child: one of the two at random while both parents are with us; with one parent gone the other's; with both gone it does not come (point 4025) | 162 |
-| Wedding | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
+| Event | Stars | One for each | How many |
+|---|---|---|---|
+| Pregnancy | 3★ | people of the father × people of the mother; two stories each (point 4022) | 81 |
+| Birth | 4★ | people of the father × of the mother × of the child, who has the people of one of them (point 4027) | 153 |
+| First birthday, the child is sent away | 3★ | people of the father × of the mother × of the child (point 4028) | 153 |
+| Return | 5★ | people of the mother × people of the child, and people of the father × people of the child: one of the two at random while both parents are with us; with one parent gone the other's; with both gone it does not come (point 4025). Two stories each: a daughter, a son | 162 |
+| Wedding | 4★ | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
 
-**In work (E-0553 `table/family/`): every story gets its own picture (points 4020, 4022, 4025); the ten of the pilot are accepted (4017).** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. Each birth, birthday and return holds only that one parent and the child, so its picture fits every couple; the older 90 stories of these three show both parents and come only where the whole couple fits.
+**In work (E-0553 `table/family/`): every story gets its own picture (points 4020, 4022, 4025); the ten of the pilot are accepted (4017).** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. A return holds only that one parent and the child, so the picture fits every couple; the older 36 returns with both parents come only where the whole couple fits. No story of a birth or a birthday says whether the baby is a girl or a boy.
+
+The stars are the designer's (point 4031).
+
+**What they give (point 4029; the numbers are *Claude's*):** a mood for a whole year, 12 weeks.
+
+| Event | The parents who are with us | All other mercs |
+|---|---|---|
+| Pregnancy | +10, 12 weeks | nothing |
+| Birth | +10, 12 weeks | +3, 4 weeks |
+| First birthday | +10, 12 weeks | nothing |
+| Return | +10, 12 weeks | +3, 4 weeks |
+| Wedding (as it was) | the couple: +20, 24 weeks | +3, 4 weeks |
 
 ## What the engine must do
 
-**For the implementor: this page is the why, the module pages are the how.** Tables, commands, facts and tests: [Relations.md](v6-modules/Relations.md) (nearly all of it), [Units.md](v6-modules/Units.md) "A child of two mercs", [Events.md](v6-modules/Events.md) parts 5 and 10, [Quests.md](v6-modules/Quests.md) `Send`, [Views.md](v6-modules/Views.md) (the buttons and the switch).
+**For the implementor: this page is the why, the module pages are the how.** Tables, commands, facts and tests: [Relations.md](v6-modules/Relations.md) (nearly all of it), [Units.md](v6-modules/Units.md) "A child of two mercs", [Events.md](v6-modules/Events.md) parts 5 and 10, [Quests.md](v6-modules/Quests.md) `Seat`, [Views.md](v6-modules/Views.md) (the buttons and the switch).
 
 1. **Kin check** in one place, asked by romance, weddings, pregnancy, the Love Interest button, the casting of every event, and the facts the AI is given. A test tries every tie of the tree, step-family and those who knew the child as a baby included, and must find none that can pair up.
 2. **Pregnancy as a state of a couple:** mother, father, the week it began; the weekly chance; the limit: one couple of mercs and the avatar's own.

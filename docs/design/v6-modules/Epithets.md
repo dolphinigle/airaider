@@ -29,7 +29,7 @@ It notes the deeds people do as they do them, and once a week, when the week end
 
 **Part `Kinds`:** epithet → the first person to earn it and the week, in this game. Kept, since that person may leave: "once" stays used up, and the Guild Hall goes on counting it (FT-149).
 
-*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall. Who goes from thrall to merc keeps `Deeds` and `Earned`. When somebody leaves, both rows go and their names are free again.
+*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall, for a child of ours the week they come home: `BestStarOnArrival` is what they come with, the twenty years count from then. Who goes from thrall to merc keeps `Deeds` and `Earned`. When somebody leaves, both rows go and their names are free again.
 
 ## 3. Commands
 
@@ -110,6 +110,8 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 
 **Written names,** E-0714 `final/`: `mercs.json` 433,440 and `thralls.json` 88,064 (the first 18 deeds, by gender, skill or fighting style, archetype or disposition), `mercs-once.json` 42,840 and `thralls-once.json` 8,320 (the 68 others, by gender, archetype or disposition). Two names for each case. Half a million texts: *(Claude's)* read from the file when one is needed, never held open.
 
+**Missing** *(found 31 December)*: names for the dispositions Protector, Snitch and Still in charge, for him and her; `thralls.json` and `thralls-once.json` still have "Captured noble". Until they are written such a thrall gets the working name *(Claude's stand-in)*. Mercs' names are whole: 165 archetypes.
+
 **What each deed needs,** so that the conditions have all the words (the deeds in full: epithets.md):
 
 | Words of the condition | Epithets |
@@ -129,7 +131,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 
 ## 10. Rules and tests
 
-**Earned means the person fits too.** Every condition holds trait or background and deed together.
+**Earned means the person fits too.** Every condition holds trait or background and deed together. The background is the real one, one of 38, never what it is shown as; the avatar's is the one picked before Begin (3996), so it decides which of the 38 they can earn.
 
 > *Test:* a **Quiet** merc passes a Negotiation check on a Nightmare quest: `Done` holds the Big Speech at once, the name comes at the week's end. The same by a merc who isn't Quiet: nothing. The same on a Hard quest: nothing.
 
@@ -149,6 +151,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 
 - AI on: the AI writes it from the deed and the person; one of the two written ones stands there until it comes. *(Claude's: that is how every Ask works.)*
 - AI off: one of the two written ones, by the dice.
+- **The list is by first archetype, for a thrall by disposition,** as they are now (Units); it goes on for any new one, so a new archetype or disposition brings its names.
 - **No two people in the company wear the same name.** One already worn is skipped. *(Claude's)* Both worn already: the working name is taken.
 - One to four plain words, said between the first and the last name: Ann "the Rental" Baker.
 - A merc's and a thrall's names never come from each other's list.

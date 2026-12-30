@@ -14,10 +14,10 @@ A list of everything the game would like the AI to write or draw, each with a wr
 
 | Field | What | Why kept |
 |---|---|---|
-| `Number` | the row's own number, never used again | with the company's own number it names the request to the server: sent twice, paid once |
+| `Number` | the row's own number, never used again | with the company's own number and a fingerprint of `Dealt` it names the request to the server: sent twice, paid once, and after an older save is loaded never somebody else's answer ([v6-ai.md](../v6-ai.md) part 2) |
 | `Kind` | key, see part 9 | |
 | `Subject` | whom or what it is about: a unit, a quest, an event, the week | the module that asked knows |
-| `Asked` | week | |
+| `Asked` | the week it is for: during End week already the coming one *(Claude's)* | `CloseOld`. Else a find's card or an epithet's name, asked before the week turns, would close in the same End week |
 | `Dealt` | exactly what the AI may choose from and is told, as data | the answer is checked against it, and against nothing else |
 | `StandIn` | the written answer, complete, in the answer's form | the game shows it at any time |
 | `Answer` | the checked answer, field by field; empty until it comes | **frozen:** never asked again, never changed |
@@ -35,7 +35,7 @@ A field missing in the answer is read from the stand-in.
 | Command | Who sends it | Refused when |
 |---|---|---|
 | `Answer` a request, with the fields | the session, when the server's reply is here | no such request, or it is not `Open`: nothing happens, silently |
-| `Drop` a request | the player ("stop") or the session (failed) | no such request; not `Open` |
+| `Drop` a request | the player ("stop") or the session (failed; or the thing is being shown now and is still open) | no such request; not `Open` |
 
 - **An answer is a command like the player's.** It stands in the list of commands, so a recorded game plays the same.
 - Buttons that ask for something ("a new look") are commands of the module that owns it: Units.
@@ -45,8 +45,8 @@ A field missing in the answer is read from the stand-in.
 
 | Call | Who asks |
 |---|---|
-| `Ask(change, kind, subject, dealt, standIn)` gives its number | Units, Quests, Epithets, Events, Records |
-| `Close(change, number)`: shown now, or too late | the same |
+| `Ask(change, kind, subject, dealt, standIn)` gives its number | Units, Quests, Epithets, Prestige, Events, Records |
+| `Close(change, number)`: its subject is gone, or it is too late | the same |
 | `TextOf(kind, subject)`: the answer, else the stand-in | all above, Views |
 | `IsOpen(kind, subject)` | Views, session |
 | `CloseOld(change)` | Week |
@@ -78,7 +78,7 @@ None.
 
 | Step | Before it | Dice |
 |---|---|---|
-| **`CloseOld`,** the last step: everything not asked by a button, whose week is over | all steps that make next week | no |
+| **`CloseOld`,** the last step: everything not asked by a button, whose `Asked` is before the week that now begins | all steps that make next week | no |
 
 **No request throws dice, and no answer does.** A stand-in is dealt by its owner with its own dice when the request is made, answer or not, so the AI never moves anybody's luck. Where that happens in a step at home, it is an `Unseen` part of it.
 
@@ -92,28 +92,30 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 
 | Kind | Asked by, when | What is dealt | The answer | Stand-in today | Switch |
 |---|---|---|---|---|---|
-| **Recruit's card** | Units, when somebody is made, still unmet | race, gender, best skills, traits, where from; backgrounds, archetypes that fit; a theme | background, one or two archetypes in order, former trade (30 letters), who they are (60), biography (480), way of speaking (140), greeting (140), lines for the first moments | rolled picks; biography from a pool (B22, to write); the archetype's lines | Names and descriptions |
+| **Recruit's card** | Units, when somebody is made, still unmet; for the three of the start at Begin, words only; for a child of ours when they come home (`ComesHome`) | race, gender, best skills, traits, where from; backgrounds, archetypes that fit; a theme | background, one or two archetypes in order, former trade (30 letters), who they are (60), biography (480), way of speaking (140), greeting (140), lines for the first moments | rolled picks; the written life story for archetype, background and gender (3999; Units, "The life story"); the archetype's lines | Names and descriptions |
 | **Attack** | Units, when an attack is dealt | skill, race, moves, mods, styles, elements that may go together | its picks; weapon's name (32); attack's name (28) | the dice's first pick; name from parts | Names and descriptions |
-| **Thrall's words** | Units, when making a thrall is decided, and when the disposition changes | who they were, disposition with its text | way of speaking (40), greeting, lines for the six moments | the disposition's lines | What your people say |
+| **Thrall's words** | Units, when making a thrall is decided (Captives' `MakeThrall` calls its `AskThrallWords`), and when the disposition changes | who they were, disposition with its text | way of speaking (40), greeting, lines for the six moments | the disposition's lines | What your people say |
 | **On the quest, before** | Quests, when the squad leaves | place, rooms, foes, checks, who goes and how they speak | a line before each room: who, words, face; names for the foes and the boss | written lines by archetype and moment; written foe names | Quest stories |
 | **On the quest, after** | Quests, at the same time, since the walk is worked out already | the same and what happened in each room | one or two lines after each room; one from each at the end | the same | Quest stories |
 | **Comments of the week** | Records, when the week is worked out (`CloseWeek`) | the week's facts; two or three speakers | what each says, with a face; at most four a week in all (2146, 2166) | the archetype's lines | What your people say |
 | **An event told** | Events, when it is chosen | its plain line, its people, its outcome, a written telling as a sample | title (40), text (300), a comment with a face | the event's written title and text; the archetype's line | Quest stories |
+| **A new Prestige tier** (2768) | Prestige, when a tier is reached the first time | the tier, what the company did, five to eight mercs and how they speak | what each says, with its expression | the archetype's lines | What your people say |
 | **An epithet's name** | Epithets, once a week | the deed, what is also true, who they are, names worn already, two or three written names | one name of one to four words | written names (E-0714) | Names and descriptions |
 
 **Only at the press of a button,** with the price shown first. No switch (3476).
 
 | Kind | What is dealt | The answer | Without the AI |
 |---|---|---|---|
-| **Look, written** | who they are, body, colours, the player's own instructions | the 17 look lines, four faces, 14 poses, the sounds of attack, work and leisure (3920; step by step: [sound.md](../sound.md#made-while-the-game-runs)) | the player types it |
+| **Portrait, written** (`AskLook`) | who they are, body, colours, the player's own instructions | the 17 look lines, four faces | the player types it |
+| **Figures, written** (`AskPoses`) | the look lines, what they carry, the player's own instructions | 14 poses, what is in each picture (3782), the sounds of attack, work and leisure (3920; step by step: [sound.md](../sound.md#made-while-the-game-runs)) | the player types it |
 | **One pose, read again** (`AskPose`) | the edited pose; for its sounds their clothes, what they carry and the sentences of wind-up, attack, work and leisure | what is held, what flies, what is worked on, its sounds (a changed attack, work or leisure only: [sound.md](../sound.md#made-while-the-game-runs)) | the old row |
 | **Splash** | the look lines | a picture of 1024 × 1024 with four faces | none: the old picture |
 | **Sheet of figures** | the **kept** splash, the 14 poses | a picture of 1280 × 1008 | none: the old figures |
-| **Sheet, measured** (three calls, one for each row) | the cut sheet | height, points for effects, picture pairs | the numbers of a cast figure of that body *(Claude's)* |
+| *A step of the sheet, on the server, no request of its own:* **measured,** two questions at the same time (3924), each a call for each of the three rows | the cut sheet, with what the words say is in each picture | one: height, 13 places on the body, hands; the other: where the effects are, what moves | the numbers of a cast figure of that body *(Claude's)* |
 | **A voice, made** | a description, or age, keywords and personality | a voice | none: one of the 383 sets |
 | **A voice, recorded** | the voice, words and noises for each kind of clip | the clips | none |
 
-The order is look, splash, *keep*, sheet, measure, *keep*: each asks for the next only when the one before is kept ([live-pictures.md](../live-pictures.md)).
+The order is portrait written, splash, *keep*, figures written, sheet (with its measuring), *keep*: each asks for the next only when the one before is kept ([live-pictures.md](../live-pictures.md)).
 
 **What each costs the player** (ai-credit.md; for the page, not for this module): a text 0.03 to 0.11 credits; all texts about 10 an hour; a whole new look about 15 (Medium) or 31 (High); a voice about 11.
 
@@ -125,11 +127,13 @@ The order is look, splash, *keep*, sheet, measure, *keep*: each asks for the nex
 
 - **The game is whole without the AI** (893, 2769). No request without a complete stand-in. *Test: play with every request unanswered; no text is empty.*
 - **A request says only what is needed.** Nothing about the player, their machine or their Steam name; only the company's number, the request's number and `Dealt` *(Claude's)*. Words, not numbers, where the AI only needs the meaning.
+- **Whoever asks about two people says what they are to each other,** in `Dealt`: kin are told as family and never flirt; the avatar has no romance, or only the one with their spouse ([family.md](../family.md), "Two rules that never bend"; Relations' `MayPair`). *Two sisters in one squad: "sisters", not "close".*
+- **What the player wrote is told as it stands** and never written over: Units leaves out of the question what the player's own words settle *(Claude's)*. *An avatar with their own life story: the card asks for greeting and lines, not for a biography.*
 - **The answer picks from what the game offered.** *Backgrounds dealt: Baker, Miller. Answer "Blacksmith": that field keeps the stand-in, the other fields count.*
 - **Each field is checked by itself,** a bad one keeps its stand-in; the rest is taken. *Biography of 700 letters where 480 are allowed: the written biography stays, the greeting is new.*
 - Cleaned before the check: a name set before a line ("Ann: …"), quotation marks around it. *"Ann: 'Let's go.'" becomes "Let's go."*
-- **In time or not at all.** The owner closes the request the moment the thing is shown. What was seen never changes for a late answer (D-0720). *Ann is revealed with her written card; four seconds later her answer comes: it does nothing.* It was paid, as it was made.
-- **A pick that changes facts** (background, archetypes, attack) is only possible because the thing is not yet shown. *Never may a win chance, a skill or a trait that somebody has seen be moved by an answer.*
+- **In time or not at all.** The session sends `Drop` the moment something is shown whose request is still open: only screen and playback know that moment *(how: Claude's)*. What was seen never changes for a late answer (D-0720). *Ann is revealed with her written card; four seconds later her answer comes: it does nothing.* It was paid, as it was made.
+- **A pick that changes facts** (background, archetypes, attack) is only possible because the thing is not yet shown. So for the three of the start it is not offered: the player saw them (2902). Nor for a child: background and skills follow from the parents; archetypes, story and words may come *(Claude's)*. Another first archetype brings its look, as long as nobody has seen one. *Never may a win chance, a skill or a trait that somebody has seen be moved by an answer.*
 - **Frozen:** loading the game never asks again.
 - **The game never waits inside a step.** Waiting is the session's: before showing the report's or the board's next page it may wait a few seconds for `WaitingFor` (v5: 12 seconds; for a quest's lines up to 20), then shows what stands.
 - **Refused or failed:** the session sends `Drop`; free of charge. For a picture it says that this look can't be drawn, and the old one stays *(Claude's)*. Nothing is reworded or sent again behind the player's back.
@@ -152,7 +156,7 @@ The order is look, splash, *keep*, sheet, measure, *keep*: each asks for the nex
 ## 12. Doesn't fit yet
 
 - **The server and the game must agree on each kind's form.** *Mend:* the kinds' forms are written first, in one place both read (v6-build.md section 10), with test answers: one good, one with a bad field, one empty.
-- **A drawn picture is a file, not state.** The save names it by number; Units keeps that number. If the file is missing, the cast's look by the main skill stands in *(Claude's)*.
+- **A drawn picture is a file, not state.** The save names it by number; Units keeps that number. If the file is missing, their own look of the cast stands in, whose key Units keeps too *(Claude's)*.
 
 ## 13. Questions for the designer
 

@@ -2,7 +2,7 @@
 
 *On paper, before any code (E-0752). What a page holds: [README.md](README.md). Where a line and [v6-rules.md](../v6-rules.md) disagree, the rules win. "v5 `x`" means a file in `v5/src/engine`; "`P.x`" a key in its `params.ts`. A bare number is a point of D-1103.*
 
-Uses: Core, Calendar, Stock, Units, Fort, Work, Needs, Items, Finds, Quests, Factions, Epithets.
+Uses: Core, Calendar, Stock, Asks, Units, Fort, Work, Needs, Items, Finds, Quests, Factions, Epithets.
 
 ## 1. In one sentence
 
@@ -28,9 +28,9 @@ How famous the company is, counted anew every week from the work in its Prestige
 | Call | Does | Who asks |
 |---|---|---|
 | `GiveTierReward(tier)` | pays the rung that waited for its event | Events |
+| `Recount()` | rule 1, 2 and the shortfall, in one step | Week; NewGame; own ear for `BuildingBuilt` and `TierRaised` of a Prestige building or the Gate, as the ladder must move at once *(v5 does the same)*. **Only the week's own call touches the grace pool,** once a week (612; v5 `recountPrestige`, `week`) |
 
 Effect: none. **Conditions:** `TierAtLeast` (the tier reached now; Events' "famous"), `OwnBonusAtLeast` (a building's own bonus, for goals).
-| `Recount()` | rule 1, 2 and the shortfall, in one step | Week; NewGame; own ear for `BuildingBuilt` and `TierRaised` of a Prestige building or the Gate, as the ladder must move at once *(v5 does the same)* |
 
 ## 5. Facts
 
@@ -185,10 +185,10 @@ Every worked example is worked out by hand from v5's code and numbers.
 | Guild Hall | different epithets earned | 10 | 2988 | 4: 12% |
 | Colosseum | kinds of enemy beaten: enemy with its archetype | 576 (36 × 16) | 2973, FT-149 | 100: 5.21% |
 | Tournament Grounds | places where a quest was won | 360 | 2973 | 36: 3% |
-| Museum | curios met | 4,680 | 2977 | 468: 3% |
+| Museum | curios met; one that holds a recruit or a captive once, whichever sex it shows (3965; *Claude's*) | 4,680 | 2977 | 468: 3% |
 | Garden | kinds of goods ever made | 121 | 2979 | 60: 14.88% |
 | Salon | blueprints received | 18 | 2994 | 9: 15% |
-| Armory | traits met on own mercs and thralls; stays when they leave; no wounds | about 127 | 2994 | 42: 9.92% |
+| Armory | traits met on own mercs and thralls; stays when they leave; no wounds; a body type is no trait (3938) | about 127 | 2994 | 42: 9.92% |
 | Port | items gained, each star by itself; no battle items, tickets, goods, relics; an item for one skill counts once for all skills | 105 | 2995 | 35: 10% |
 | Library | Prestige in use | 6,369, the ladder's last rung | 2979, 1189 | 637: 3% |
 | Zoo | the higher of the mercs' average Morale and the thralls' average Terror, each against its highest need | Morale 172; Terror 139 × its scale | 2994, 1189 | Morale 86: 15% |

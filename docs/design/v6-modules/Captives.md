@@ -33,9 +33,10 @@ All free, only while planning.
 | `TrainFirst` | fully trained; being converted; on the run | press again |
 | `MakeThrall` with a teacher | the Exercise Yard doesn't stand or both places are taken; the teacher isn't a merc or has no Intimidation; laid up; in a lesson; no Prison; the captive is on the run or set aside for a buyer | stop the lesson |
 | `WinOver` with a teacher | the same, with Leadership; too strong for this teacher | stop the lesson: the progress is lost |
-| `SendToPens` a thrall | not a thrall; no free pen | convert them again |
+| `SendToPens` a thrall | not a thrall; on the run; no free pen | convert them again |
 
 - **Another teacher** is Training's `ChangeTeacher`, with the checks of this table; the progress stays (1514).
+- `MakeThrall` also has Units ask the AI for their words as a thrall (`AskThrallWords`), so they are here when the lesson ends.
 - `TrainFirst` clears a `DontTrain`.
 - **No free cell or bed** does not stop a conversion from beginning; it waits at its end.
 - `LetGo` is Units'. `SellCaptive` is Trade's.

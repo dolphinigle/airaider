@@ -18,6 +18,7 @@ The player makes three people, picks a spot and a name on a few pages, and Begin
 |---|---|
 | `Scenario` | key |
 | `Difficulty` | Hard, Normal, Easy |
+| `Number` | the company's own number, 128 random bits, given in by the session with `Begin`; with it the AI server knows a request sent twice ([v6-ai.md](../v6-ai.md) part 2). No dice are made from it |
 | `Name` | up to 28 characters |
 | `Flag` | motif, two cloth colours, emblem, emblem's colour, its size |
 
@@ -29,7 +30,8 @@ The player makes three people, picks a spot and a name on a few pages, and Begin
 | `Rolled` | you, first companion, second companion: each a person not yet met |
 | `Rolls` | for each of the three, how often rolled: the count of the dice |
 | `Wishes` | for each: gender and race, or any |
-| `Creation` | the choices of the created self: gender, race, voice, background, fighting style, move, name, title, skills with stars, attributes, traits |
+| `Creation` | the choices of the created self that count: gender, race, fighting style, move, skills with stars, attributes, traits |
+| `Flavor` | what the player wrote or picked of their own self, rolled or created: name, title, background and what it is shown as, orientation, body type, look, voice, life story, who they are in a few words, way of speaking (3996). Empty: what the game dealt |
 | `Budget` | the points this player has (from the Profile, below) |
 | `Home` | the place picked |
 
@@ -45,7 +47,7 @@ The player makes three people, picks a spot and a name on a few pages, and Begin
 | `PickScenario`, `PickDifficulty` | | pick again |
 | `Wish(person, gender, race)` | | again |
 | `Roll(person)` | you are being created | no: who is rolled away is gone |
-| `WriteSelf(name, title, looks, voice)` | empty name | again |
+| `WriteSelf(field, value)`, one field of `Flavor` | empty name; over its length (Units part 3); an orientation, background, body type or voice that isn't on its list; a voice of the other gender; a look that isn't of their group | again; clear gives the dealt one back |
 | `ChooseWay(rolled or created)` | | the other way; what was made there stays until Begin |
 | `Choose(one thing of the creation)` | under the skill's lowest star; a fourth trait of character or of body; a second mood; two opposite traits | choose again |
 | `PickHome(place)` | in a city, at sea | pick again |
@@ -106,7 +108,7 @@ No step. Difficulty and flag may change between two weeks only.
 | 2 | Gold and goods | Stock | | |
 | 3 | The first buildings, tier 1 (`Place`) | Fort | | before the people, who need beds |
 | 4 | The home, and the nine leaders and envoys | Factions | names | |
-| 5 | The three join (`Join`), "from the start"; you first, as the avatar, with the title | Units | no: they were rolled before (`Make`) | |
+| 5 | The three join (`Join`), "from the start"; you first, as the avatar, with everything in `Flavor` | Units | no: they were rolled before (`Make`) | |
 | 6 | A bed for each | Work, hearing `UnitJoined` | | |
 | 7 | First statuses between the three | Relations, hearing `UnitJoined` | | silently: a first impression is no news. **No family among them** (v5 rolls kin for later people only) |
 | 8 | The steps of goals and the decorations from the Profile; "The first quest" is followed | Records, Fort | | |
@@ -124,6 +126,7 @@ Then the fort opens with the opening story over it.
 |---|---|---|
 | Scenarios | name, picture, opening story (one text), title of the avatar, first buildings, gold, goods, number of companions, what each companion's ticket promises, which map, and lists of swaps | one row: the mercenary company; the numbers in `P.start` |
 | Prices | below | new-company.md; E-0693 `page/roll.js` |
+| Voices, backgrounds, body types, looks, life stories | Units' tables; nothing of them stands here | [Units.md](Units.md) part 9 |
 | Lands | plus and minus | `world-map.json`, field `fort` |
 | Places | 360, with land and country; city or not | `world-map.json` |
 | Names | 24 ideas | `names/company.ts` |
@@ -159,6 +162,22 @@ Then the fort opens with the opening story over it.
 
 > *Test:* wish "woman, elf", roll 200 times: 200 elf women, each with a 4★ skill or better.
 > *Test:* the same seed and the same presses: the same people.
+
+**Your own flavor is free, rolled or created** (3996, 2902): `WriteSelf` sends each field to Units' `Rewrite`; what each changes and what not stands there, "The avatar's flavor". No field has a price, and "you cannot roll then edit" holds for the numbers only.
+
+- **The voice is one of the 165 archetypes** (2925): it brings their manner, their lines and the recorded voice.
+- **A new background or voice deals another written life story,** until the player writes their own.
+- **A new roll** deals all of it anew, but what the player wrote or picked stays, except the look, which belongs to the rolled people, gender and skill, and a voice the new gender can't have *(Claude's)*.
+- Gender, race and all that counts are not among them: after a roll they change only by another roll.
+- The accepted pages don't show it yet (v6-todo C53).
+
+> *Test:* create a self, 0 points left. Another background, orientation, body type, title and life story: still 0, every attribute and skill the same, Begin works.
+> *Test:* rolled as a Baker with Cooking 4★. Background Soldier: Cooking stays 4★; the story is a soldier's.
+> *Test:* clear the life story: the game's is back.
+
+**The companions' flavor** is dealt and can't be changed here; the Character screen can, from the first day.
+
+**The three people's looks and stories** are dealt as anybody's: by archetype, with a merc's written life story (Units, "Which look", "The life story").
 
 **The AI is asked for nothing before Begin** (2902). Afterwards it may add words, and never changes what the player saw.
 
@@ -198,7 +217,7 @@ The names of the workshops are v5's. The bonus itself is given by Factions. A pl
 
 **Decorations and steps of earlier games are there from the first day** (3797, 2987).
 
-**The last self is offered again:** voice, name and title, the points to spend anew (2925).
+**The last self is offered again:** voice, name and title (2925), and with them the rest of `Flavor` but the look *(Claude's)*, the points to spend anew.
 
 ## 11. Changed from v5
 
@@ -209,13 +228,14 @@ The names of the workshops are v5's. The bonus itself is given by Factions. A pl
 | Starters get their skill for Cooking and Leadership added afterwards | Their tickets promise it | 2912 |
 | The land by chance | Picked | 2908 |
 | No flag | Flag | 2902 |
+| The founder's words are changed later, on the unit's page | All flavor of your own self, before the game begins | 3996 |
 | Goals, points, decorations: none | From the Profile | |
 
 ## 12. Doesn't fit yet
 
 Nothing.
 
-- **Two settings change what the dice do** and so stand in the state: how common each orientation is (Units' `SetOrientations`) and men or women switched off in pictures (Quests' `SetShownPeople`; 273, 3845). The Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
+- **Two settings change what the dice do** and so stand in the state: how common each orientation is (Units' `SetOrientations`) and men or women switched off in the game's pictures (Units' `SetShownPeople`; 273, 3845). The second also settles a child's gender (Units, "A child of two mercs"); your three people are of the gender you wish, whatever it says. The Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
 - **"Before Begin" is a state without a company.** Every view must bear a state with no units and no rooms; `Draft` present means: only the pages of the start can be shown.
 
 ## 13. Questions for the designer

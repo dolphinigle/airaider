@@ -23,23 +23,25 @@ Each week Quests lays out a few quests; the player sends one squad to one of the
 | `Rooms` | in order: what happens (below) | dealt |
 | `Budget` | gold, what the card is worth | everything else is a share of it |
 | `Text` | id of the client's text, or none | dealt |
+| `Client` | the faction that asks and its envoy (man or woman), or none: handed in with the wish, as data | `SquadLeft` and `QuestEnded` tell it |
 | `Odd` | damage share of the whole squad; the skill or people that answers, and its times | from a wish (part 4) |
 | `LastWeek` | the last week it stands; nothing for one week only | |
 | `Origin` | ordinary; from outside; at home | outside cards are gone after one try |
+| `Conditions` | the quest conditions it was dealt under (rule 7), with what each changes | the badge on its picture and the banner as the quest starts name them; they stay with the card until it goes |
 
 A **room** has its room of the place and one of: a **fight** (its foes, HP factor, leader or not, gold); a **check** (curio, skill, and a prize, or a hazard with its size); the **treasure** (gold, loot).
 
-**Part `Plan`:** quest id or none; the squad, up to three units in order; for each a battle item or none. With every pick Quests also writes the `Duty` *planned* in Work, marked when the squad is full; so Work and Trade know of it.
+**Part `Plan`:** quest id or none; the squad, up to three units in order; for each a battle item or none. With every pick Quests also writes the `Duty` *planned* in Work, marked when the squad is full; so Work and Trade know of it. `SquadLeaves` empties it: a full squad is copied into `Walk`, any other is let go.
 
 **Part `Walk`:** only from the squad's leaving until the next board: quest, squad and items as they left, room reached, HP of each, items used up, the buff for the next fight, what is banked, who used which skill, checks and fights so far, how it ended, who fell. *Why kept: each room is one step of the week, and the next room needs it.*
 
 **Part `Pair`:** yes once 5 manpower were in use; then easy quests take two for good (rule 4).
 
-**Part `ShownPeople`:** whether men and women are shown in the game's pictures (273). In the state and not only in the profile, since some curios then don't come up (rule 18).
-
 **Part `WarRoom`:** next week's mix of difficulties; the kinds of loot targeted, any number; the one kind not wanted. They stand until changed.
 
 **Part `Wishes`:** for next week's cards, handed in from above; emptied when the board is dealt.
+
+**Table `QuestConditions`, by number:** something that lies on the quests for some weeks. Kind (a row of content), of what (a land, a country, an enemy, or all quests), first and last week, the extra favour if it is a faction's region. *(Claude's: it stands here and not with Events, because only Quests can put a card there, change the foes and write the badge.)*
 
 **Not kept:** the success chance, the injury chance, who does which check, weak and resist, the names of the rooms.
 
@@ -48,16 +50,15 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | Command | Refused when | Costs | Back |
 |---|---|---|---|
 | `PickQuest(quest or none)` | not on the board | nothing | yes |
-| `Send(unit, place 1 to 3)` | captive; laid up by 3 injuries (1422); about to give birth (Relations' `OffQuests`; also for Auto and `FittingSquad`); on a loan or otherwise away; no such place in this quest | nothing. They leave their job for the week, not for good | yes |
+| `Seat(unit, place 1 to 3)` | captive; laid up by 3 injuries (1422); about to give birth (Relations' `OffQuests`; also for Auto and `FittingSquad`); on a loan or otherwise away; no such place in this quest | nothing. They leave their job for the week, not for good | yes |
 | `BringBack(unit)`, `MoveInSquad(unit, place)`, `ClearSquad` | not in the squad | | yes |
 | `AutoSquad` | nobody can go | nothing. Fills the empty places only | yes |
-| `Pack(unit, item)` | Arsenal's item not unlocked; not their class; a second Map or rope (one of each a quest); the goods for the whole pack aren't there | shown in goods, taken when the squad leaves | `Unpack(unit)` |
+| `Pack(unit, item, from another of the squad, or none)`: with *from*, it is taken from them and they get what this one had, in one step (2969) | Arsenal's item not unlocked; not their class; a second Map or rope (one of each a quest); the goods for the whole pack aren't there | shown in goods, taken when the squad leaves | `Unpack(unit)` |
 | `SetMix(mix)` | not opened by the War Room yet | nothing; from next week | yes |
 | `Target(kind, on or off)`: each kind by itself, several at once, as in v5; on takes "not wanted" off that kind (1116) | upgrade not built | nothing; from next week | yes |
 | `DoNotDrop(kind or none)`; it takes the target off that kind (1116) | upgrade not built; gold | nothing; from next week | yes |
-| `SetShownPeople(men, women)` | both off | nothing; for cards dealt later | yes |
 
-- **There is no "go".** End Week sends the squad if it is full and has at least one Merc (2200); else the week passes without a quest. ([Week.md](Week.md))
+- **There is no "go".** The green button "Send" (3324) only plays the leaving; that it was watched is kept on the session's `Desk`. End Week sends the squad if it is full and has at least one Merc (2200); else the week passes without a quest. ([Week.md](Week.md))
 - Thralls may go, with no penalty (1247, 1374).
 - Another quest picked: the squad stays, cut to the new size; items stay on their people.
 - **The squad never turns back** and nobody decides anything on the way. (D-0730)
@@ -68,14 +69,14 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | Call | Does | Asked by |
 |---|---|---|
 | `CardsToDeal()` | difficulties of next week's ordinary cards, before they are dealt | Factions |
-| `Wish(card, wish)` | leaned skills (× 5), enemy kinds wanted or not, an own loot table, pay × 1.2, the odd rule, an own text | Factions |
+| `Wish(card, wish)` | leaned skills (× 5), enemy kinds wanted or not, an own loot table, pay × 1.2, the odd rule, an own text, the client | Factions |
 | `AddCard(order)` | a card from outside: place or at home, enemy kind, highest difficulty, last week, sure reward, loot table, wish | Events (raid, debt, runaway, an extra quest), Factions (a conflict's first work) |
 | `RemoveCard(quest)` | takes it away | Events |
-| `EnsureLand(land or region)` | next board has a card there | nobody today (1012; part 12) |
+| `BeginQuestCondition(change, kind, of what, last week, extra favour)` | from this week's board on; rule 7. The last is only for a faction's region: how much for each quest won, worked out by Events | Events |
 | `ValueOf(quest)` | the budget in gold | Events (what raiders take), Factions |
 | `SquadLeaves`, `RoomPlayed`, `SquadHome`, `QuestLearned`, `DealBoard` (change) | part 8 | Week |
 
-**Effects** for the shared language: `AddCard`. A wound is Units' `Wound`.
+**Effects** for the shared language: `AddCard`, `BeginQuestCondition`. A wound is Units' `Wound`.
 
 **Conditions,** all about the last quest, whose `Walk` stands until the new board: `QuestWas` (somebody went, won, lost), `QuestWasAt` (place), `QuestWasAgainst` (enemy), `QuestWeatherWas`; `WasInSquad`, `FellOnQuest` (a person). And `SquadIsPlanned` (a quest is picked; the squad is full), for goals.
 
@@ -85,16 +86,16 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 | Tells | With |
 |---|---|
-| `BoardDealt` | the new cards |
-| `SquadLeft` | quest, squad, items, who carries which wounds; for a client with an envoy: the scene (rule 34) |
+| `BoardDealt` | the new cards: id, budget, the number of the wish each came from. Factions hears it and stamps its deals |
+| `SquadLeft` | quest, squad, items, who carries which wounds; for a client with an envoy: the scene, each line with who says it and its expression (rule 34) |
 | `RoomEntered` | room |
 | `CheckDone` | unit, skill, chance, passed, the quest's difficulty, what was at stake, prize with its rarity, curio |
 | `CurioMet` | curio, place |
 | `FightEnded` | the record (Fight), kinds and archetypes beaten, who fell |
 | `UnitHurt` | who, wound (Units tells the wound itself) |
 | `PrizeFound`, `TreasureFound` | loot |
-| `QuestEnded` | won, failed at a check, wiped out, stalled; quest, origin, for which faction, place, enemy, difficulty, leader beaten; gold home and why; loot; the squad, with the wounds and battle items each had at the start; **for each fight** a summary for each person: foes struck down, with which skill or style, HP left, who still stood, who fell in which order and by what (blow or poison); **the last blow on the boss:** whose, its kind (blow or poison), the boss's HP before it |
-| `QuestWon` | quest, place. After `QuestEnded` |
+| `QuestEnded` | won, failed at a check, wiped out, stalled; quest, origin, for which faction, place, enemy, difficulty, conditions, leader beaten; gold home and why; loot; the squad, with the wounds and battle items each had at the start; **for each fight** a summary for each person: foes struck down, with which skill or style, HP left, who still stood, who fell in which order and by what (blow or poison); **the last blow on the boss:** whose, its kind (blow or poison), the boss's HP before it |
+| `QuestWon` | quest, place, its conditions. After `QuestEnded` |
 | `QuestGone` | a card is off the board: won, lost, left to its last week, removed |
 
 **Hears:** Units `UnitLeft`, `LaidUp`, `StandingChanged` to captive: out of the plan. Nothing else. Whether a mix or target is still open (`UpgradeIsBought`) is looked at when the board is dealt (rule 1).
@@ -105,10 +106,10 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 |---|---|---|---|
 | `WorldLevel` | 1 | at least 1 | Prestige: the tier held (1603) |
 | `BoardCards` | 3 | | War Room from tier 2: 4 |
-| `Reward` (whom: quest) | the budget, rule 10 | | events (a harder quest pays more); a land's danger +25%, Blood Moon, Dread Fog (part 12). The War Room's Effectiveness is in the basis |
-| `QuestGold` | 100% of the gold brought home | not under 0 | each Charisma point of the squad from 10: 1%; Greedy +5%, Temperate −5%; events (this week's quest pays more or less); a land's boon +25% (part 12) (`chaGold`, `traitGold`) |
-| `FoeHp` (whom: quest) | 100% | | events (a harder quest); a land's danger, Blood Moon (part 12) |
-| `StartHp` | 100% of max HP | over 0 | Dread Fog (part 12) |
+| `Reward` (whom: quest) | the budget, rule 10 | | own conditions (rule 7); Events (this week's quest is harder and pays more). The War Room's Effectiveness is in the basis |
+| `QuestGold` (whom: quest) | 100% of the gold brought home | not under 0 | each Charisma point of the squad from 10: 1%; Greedy +5%, Temperate −5%; own conditions (rule 7); Events (this week's quest pays more or less) (`chaGold`, `traitGold`) |
+| `FoeHp` (whom: quest) | 100% | | own conditions (rule 7); Events (this week's quest is harder) |
+| `StartHp` (whom: quest) | 100% of max HP | over 0 | own conditions (rule 7) |
 | `CheckChance` (whom: unit) | rule 24 | 1 to 100% | Climbing rope +25 points; Map × 2 |
 | `HealAfterFight` | 15% of max HP | 0 to 100% | nobody |
 | `LeadsSquad` (whom: unit) | 0%: what this one's being there adds to the damage of **the others** in the squad | | a relic's Squad leader |
@@ -123,6 +124,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | `GoesFor(check, squad)` | rule 23 |
 | `ItemCost(quest, unit, item)` | rule 21 |
 | `MayGo(unit)` | with the reason |
+| `ConditionsNow` | what lies on the quests now, of what, how many weeks still |
 | `WoundStar(quest)` | rule 32; shown on the card |
 
 ## 8. In the week
@@ -133,7 +135,9 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | `RoomPlayed`, once a room | rules 22 to 33, until the end or a loss | `SquadLeaves` | yes | no |
 | `SquadHome` | gold and loot handed over, wounds stand, the card goes, `QuestEnded` | the walk | no | no |
 | `QuestLearned` | XP, rule 35 | Morale | no | no |
-| `DealBoard` | old cards go, new ones come; `Walk` and `Wishes` emptied | the event, wars, wishes | yes | no |
+| `DealBoard` | conditions whose last week is over go; old cards go, new ones come; `Walk` and `Wishes` emptied | the event, wars, wishes | yes | no |
+
+**The lines on the way** *(Claude's)*: `SquadLeaves` asks Asks for those before each room, `SquadHome` for those after (it knows by then what happened). The written stand-ins are dealt at the same moment, an `Unseen` part of `SquadLeaves`, which is a home step. The card is gone before the player has seen the first room, so the lines hang on the week and not on the card: Quests closes them as the next board is dealt a week later.
 
 **Dice** *(Claude's)*: board: purpose `board`, subject week and card number. So another card's dice never move when one is added. A check: purpose `check`, subject quest and room.
 
@@ -142,14 +146,16 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | Table | Fields | Today |
 |---|---|---|
 | Places, 360 | name, enemy, land, 12 rooms, 13 curios | E-0676 `final/<place>.json`; land on the map and point: [world-map.json](../world-map.json) |
+| The map | 9 kingdoms, 44 lands (land kind, city or not, bonus), 360 places (country, land or none, point, outline). It stands here since rule 7 asks in which land or country a place lies; Factions, Events and NewGame read it | [world-map.json](../world-map.json) |
 | Rooms | name, what it is, floor, cover (outdoors, indoors, half covered), what may happen there: 10 a fight or a curio, 2 a fight or the boss | the same |
 | Curios | name, thing, person or animal, 2 or 3 skills with what somebody does and in which pose, one thing it holds, in which rooms, how it looks after | the same |
 | Lands, 10 | which weathers they may have | v5 `data/locations.json` `types`; its ten types are v6's ten lands |
 | Difficulties, 4 | mult, fights, checks, hazard size, pack, gold share, length, stars of foe mods | `P.quest`, `P.foes`, `P.loot.questGold` |
 | Mixes, 7 | name, difficulties, what opens it | v5 `quest/board.ts:48` |
 | Hazards, 6 | rule 27, as effects | |
+| Quest conditions, 7 | name, of what, what each changes, one line of text, badge, banner | rule 7. Drawn: Blood Moon and Dread Fog ([concept-art.md](../concept-art.md) "The mid-quest screen"), and the badge on a card in `screens/quest-4-complications.jpg` |
 | Quest texts | place, who asks, text | E-0683 `quest-texts.jsonl`, 7,740 |
-| Envoys' first words; what a merc answers | place, faction, line; archetype, line | E-0725 `lines.json`; E-0684 `final/` |
+| Envoys' first words; what a merc answers | place, faction, line; archetype, line with its expression | E-0725 `lines.json`; E-0684 `final/`, expressions E-0754 `final/` |
 | Wound stars and their fees | | Units; `roster/injury.ts` |
 
 **The 13 things a curio may hold,** each once a place: gold, goods, relic *(the files say "material")*, item, chest, recruit, captive; heals the squad, next fight easier; everybody hurt, next fight harder, one wound, the quest ends.
@@ -173,7 +179,23 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 4. **Size:** easy 1, and 2 for good once 5 manpower are in use; all others 3. (`squadManpower`)
 5. **Place:** first the enemy: every general kind weighs 1, a faction's own people 0.1; a wish may name or forbid one. Then one of its ten places by chance. **No place twice on a board.** (338, 2703) *Test:* the same enemy may come twice, at two places.
 6. **Weather** evenly from its land's list, hour evenly 0 to 23; a condition's weather goes first. It changes nothing but the look.
-7. **A land's danger or boon always has a card there.** (1012) If none was dealt, the first ordinary card moves to one.
+7. **What lies on the quests** (`QuestConditions`; brought by Events, for 1 to 4 weeks: Events rule 12):
+
+| Condition | Quests | Foes' HP | Squad starts with | Reward | Gold home | A card for sure |
+|---|---|---|---|---|---|---|
+| Blood Moon | all | +40% | | +40% | | |
+| Dread Fog | all | | −50% | +100% | | |
+| A land in danger | in that land | +25% | | +25% | | yes (1012) |
+| A land's good week | in that land | | | | +40% | yes (1012) |
+| An enemy on the rise | against it | +25% | | +25% | | yes |
+| A bounty on an enemy | against it | | | | +40% | yes |
+| A faction's region | in that country | | | extra favour, Factions rule 28 | | yes (3989) |
+
+   Sources: [events.md](../events.md), rows 12, 13, 41 to 43 (3971, 3974, 3989). *The numbers of the enemy on the rise and of the bounty stand in no source; Claude's: as a land in danger and as a land's good week, until the balancer sets them. That the rise has a sure card is Claude's too: else most weeks nobody would notice it.*
+   - **A card takes on what runs when it is dealt, and keeps it until it goes** *(Claude's; v5 stamped it on the card too)*. So a nightmare from last week stays as it was, and one dealt under a Blood Moon keeps it. Several add up as every `Stat` does. *Test:* a Blood Moon, and the card lies in the land in danger: foes 100 + 40 + 25 = 165%, reward 165%.
+   - **The sure card** *(how: Claude's)*: is there no ordinary card that fits, one moves there: the first that serves no other condition. For a land or country it gets a place there; for an enemy one of its ten places. It keeps difficulty, wish and pay. Each week again, as long as the condition runs. Oldest condition first; when no card is left to move, the youngest goes without. *Test:* three cards, none on the coast, none against vampires; a danger on the grey coast and a bounty on vampires: the first card moves to the coast, the second to the vampires.
+   - **A card at home** (a raid) takes what lies on all quests and on its enemy, never what lies on a land or country *(Claude's)*.
+   - **What the texts promise is what the card shows:** the reward on the notice has the shares in it already.
 8. **Fights and checks:**
 
 | | Fights | Checks | Counter mod | Elite mod | Leaders |
@@ -199,7 +221,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
 16. **The prize's curio** is the one of the place that holds that kind of thing.
 17. **Other checks are hazards.** Hard and nightmare: 15% the quest ends (**Gate**). All: 15% **Wound**. Else evenly Healing (only after a fight), Injure, Strengthen, Weaken. A Gate that the fitting squad passes less than half the time is dealt again as something else. (212, 216; `checkFailChance`, `gateMinChance`)
-18. *(Claude's)* **No kind of hazard twice in one quest,** as a place has one curio for each. A curio with a person of the sex switched off is passed over (3845) for another hazard, or for a prize the curio with gold. The setting is this module's (`SetShownPeople`) and covers the enemies too (273): of a kind's pictures only those of the sex that is switched on are dealt; a kind without one keeps what it has.
+18. *(Claude's)* **No kind of hazard twice in one quest,** as a place has one curio for each. **The curio that holds a recruit or a captive has a version for each sex** (3965, 3966; the other sex of the 721 is being drawn, E-0676): the one that is switched on is dealt, and with both on one of the two by dice *(by dice: Claude's)*. Another curio with a person of the sex switched off is passed over (3845) for another hazard, or for a prize the curio with gold. The setting is Units' (`PeopleSettings`, `Shown`); it is read when a card is dealt, and covers the enemies too (273): of a kind's pictures only those of the sex that is switched on are dealt; a kind without one keeps what it has.
 19. **Size h:** medium 0.5, hard 0.75, nightmare 1, each ± 0.1. If Strengthen or Weaken comes right before the boss, it is made smaller so that it matters as much (`bossShare`). *Test:* medium, h 0.5 before the boss of a two-fight quest: 0.097.
 20. **Which skill:** one of the curio's; first those the fitting squad passes with 25% or more, else somebody at home does, else any; among them one not yet used in this quest. A wish's skills weigh 5; an odd quest asks for its skill three times in four. (1064, 1122)
 
@@ -209,7 +231,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
 **The walk**
 
-22. **Everybody starts with full HP** (× `StartHp`). HP stays from room to room.
+22. **Everybody starts with full HP** (× `StartHp`). *Test:* under a Dread Fog 171 max HP: 85.50 at the first room. HP stays from room to room.
 23. **A check is done by the one best at it,** at the same level the first in the squad; level with their attributes counted. Somebody who fell in a fight can still do it.
 24. **Chance** = 85% + 90% × (level ÷ quest's level − 1), 1 to 100%; a rope adds 25 points; then a Map doubles it; 1 to 100% again. (1321, 1079, 1583) *Test, quest Lv 10:* level 10: 85%. 5: 40%, with a rope 65%, with both 100%. 12: 100%. No skill: 1%.
 25. **1% and 100% are thrown honestly:** 100% never fails. (1321)
@@ -232,7 +254,17 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 31. **Nobody dies.** (D-0305)
 32. **How bad a wound:** the highest star whose fee is at most two thirds × (1 − 1 ÷ mult) of the budget. (`dealtStar`) *Test:* 812, medium: two thirds × 0.592 = 39.5% = 320 gold; 3★ costs 280, 3½★ 543: 3★. Somebody with three wounds takes no more. (1422)
 33. **Home:** gold × `QuestGold`; loot to its owners; people at full HP, wounds stay. *Test:* Charisma 12, 10, 14 and one Greedy: + 6% + 5%: 487 → 541.
-34. **The envoy** speaks as the squad sets out and one merc of the squad answers, by their archetype; a quest from ordinary people has none. (3712, 3722) Which Merc answers is thrown *(Claude's)*. Envoy and faction come with the wish as data.
+34. **The envoy** speaks as the squad sets out and one merc of the squad answers, by their archetype; a quest from ordinary people has none. (3712, 3722) Which Merc answers is thrown *(Claude's)*. Envoy and faction come with the wish as data. **They speak one after the other, and each line is heard** (3891), but the envoy's is text only (3881). The shout as they leave (3324) and the words at the homecoming are the same kind of scene: who says what, with which expression.
+34a. **Who speaks on the way, and about what** (v5 `quest/dialogue.ts`, `quest/moments.ts`; D-0358, 153, 312, 1072, 1155; flavor only). Worked out from the finished walk; which of several is picked is thrown for show and moves no luck. The words: the archetype's lines of that moment (E-0684; the groups are `units/moments.json` in [v6-content.md](../v6-content.md)).
+
+   | When | Who | Moment, the first that is true |
+   |---|---|---|
+   | **As they march** | the front one, a second answers | group `out`: what is special about this quest or this squad |
+   | **Before a room:** each with a check, the last one, and half of the others | at a fight the front one; at a check whoever does it | `boss`, else `foes`, else `lands`; at a check `curio` |
+   | **After a room:** the same ones, and each where somebody fell or a one-off item was used up | one, or two if there are mates: the one it is about, or a mate who names them | group `after`: somebody down, I got hurt, the boss felled, the fight's great moment, an item that helped, very close, who did most, nobody hurt, long, quick; a plain win only if nothing else was said |
+   | **At home** | each of the squad one line | group `home`: no two on the same thing, one at most on the pay, nobody praises their own fight |
+
+   A treasure alone has no line. With the AI on, it writes the lines before and after the rooms and at the end for exactly these speakers and moments ([Asks.md](Asks.md)). *Test:* four rooms, checks in 1 and 3, the boss in 4: 1, 3 and 4 always speak, 2 in half of the walks.
 35. **What they learn:** each skill used (fighting, checks) gets a share of what a week's work at its level gives: × mult ÷ easy's mult, × the share of rooms played (all if won), ÷ the number of skills used. The fallen too. (`weeklyXp`; [Units.md](Units.md)) *Test:* medium won, two skills: 2.45 ÷ 2.15 ÷ 2 = 57% of a week each.
 
 **Cards from outside**
@@ -256,15 +288,16 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
 - **360 places with one enemy each.** v5: a place could host several. So the enemy comes first, then the place. (2703)
 - The chance counts the checks and is worked out for the fitting squad, not the strongest by Power; no Power at all. (3125, 2414)
-- Only real quests have texts; no sentence on requests. (2598) Texts are written beforehand; the AI's titles, hooks and talk on the way are gone.
+- Only real quests have texts; no sentence on requests. (2598) Texts are written beforehand; the AI's titles and hooks are gone. The talk on the way stays an AI kind, with written lines as its stand-in ([Asks.md](Asks.md)).
 - The answer to the odd rule: 3.75 times for a skill, since no fighting skill now costs a third: 0.6 × 3.75 × ⅔ = 1.5, as before. A people stays 4. (3334; [balancer-todo.md](../../balancer-todo.md); the numbers are Factions' content)
 - A won chest is not opened on the way. (2356)
+- Seven conditions lie on the quests, for one to four weeks; v5 had four, always for one. Their numbers are above.
 - No "confirm the plan", no phases quest and reward: one command, then playback.
 - HP is kept in hundredths, not rounded to whole numbers after each room.
 
 ## 12. Doesn't fit yet
 
-1. **Nobody deals the conditions of a quest.** Blood Moon, Dread Fog, a land's danger or boon (1012, 3403) have accepted pictures, and the numbers above are ready for them, but no row of v6's list of events brings one ([Events.md](Events.md) part 12). *Smallest mend:* a few rows in that list with the effect `BonusForAWhile` on `FoeHp`, `StartHp`, `Reward`, `QuestGold`, and `EnsureLand`. Until then rule 7 has nothing to act on.
+1. **Five of the seven conditions have no badge and banner of their own.** Drawn are Blood Moon and Dread Fog; the badges in `quest-4` name things of the old list ("Blizzard over the north", "Favourable Omens"). *Smallest mend:* five small round badges; the banner is one cloth in a colour of its own with the game's text on it.
 2. **"Material" in the curio files** means relic. The import renames it once.
 3. **v5's regions** (north, dry lands ...) are groups of its own biomes. The new map has 44 lands with a biome each. Events must name its regions by those.
 

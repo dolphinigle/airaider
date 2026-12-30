@@ -58,7 +58,7 @@ Everything is filled in when it opens; one click begins (2925).
 
 ### Creating yourself from scratch (2925)
 
-- **Every flavor text of the avatar can be changed freely** (3996): background, name, sexual orientation, body type "etc". *Claude's reading:* title, voice and life story too; no points, no stats, and also after a roll ("you cannot roll then edit" is about the stats). To do: v6-todo C51; the accepted screens don't show it yet.
+- **Every flavor text of the avatar can be changed freely** (3996): background, name, sexual orientation, body type "etc". *Claude's reading:* title, voice and life story too; no points, no stats, and also after a roll ("you cannot roll then edit" is about the stats). To do: v6-todo C53; the accepted screens don't show it yet.
 - **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, fighting style, move, name and title. **The face is only a picture and no part of this system** (2914).
 - **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
 - Points not spent are lost; below zero the game can't begin.
