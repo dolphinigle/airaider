@@ -15,6 +15,7 @@ It finds what changed by itself, has Opus grade only that (on the subscription, 
 |---|---|
 | `likes.py status` | what is missing or changed |
 | `likes.py show wolfkin-man/cooking` | who gets which picture, with the grades; an id of one look works too |
+| `weak.py` | the weak spots: for each group how many are badly placed and which new character would help most (`weak.json`) |
 | `likes.py check` | every look in a group, every name exactly once, equal shares, a background for everybody |
 
 **How it works.** Grades (`grades.jsonl`), 0 to 4, one digit for each picture in the order of `looks`: 4 to the life, 3 suits well, 2 believable, 1 a stretch, 0 contradicts. Then code finds the split with the best fit. Mercs: every picture the same number of archetypes, within one. Thralls: by how often each disposition comes. Never edit either file by hand: the next run would undo it.

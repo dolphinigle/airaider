@@ -37,6 +37,13 @@ v5's table (`even-looks.json`, E-0497's mapping) knows 152 archetypes and 30 dis
 
 Page, 20 groups by chance (`page.py`): https://claude.ai/artifact/EEmRMet3cKyGhQWk6X99aH
 
+## The weak spots (point 3991)
+
+`tools/look-likes/weak.py`: a personality is badly placed when no picture of its group has a better grade than 1. **Mercs 31%, thralls 40%** (without the four dispositions only the player picks), spread thin: 118 merc groups have 40% or more, 82 thrall groups 60% or more. All 82 are combat styles with two pictures; of the 118, 87 are combat styles.
+- Which new character helps: how pictures that are X to the life suit everybody else, averaged over the cast; among the kinds that help nearly as much as the best (80%), the one asked for least so far, so that the list stays varied (the bare best gave 154 gamblers).
+- **Is the guess honest?** One picture taken out of each of 1,200 groups and its effect guessed from its kind: mercs guessed 33% badly placed, really 31%; thralls 44% and 43%.
+- One new character in each of those 200 groups: 45% to 29% in the merc groups, 66% to 42% in the thrall groups. Over the whole cast that is only about 2 points each: many groups, each a little weak.
+
 ## Verdict
 
 One grading by Opus and an exact split by code are enough; no second round is needed. The table is `docs/design/look-likes/`, its rules unit-art.md section 2, the steps for a new character section 12.
