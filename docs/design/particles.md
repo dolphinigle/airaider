@@ -515,7 +515,7 @@ The details:
 | `seconds` | how long one swell of a breathing glow lasts, set for each glow by itself; left out, the game draws one between 2.6 and 7.2, a start of its own, and a second, slower swell (1.5 to 2.5 times as long, about a quarter as strong) over it, always the same for the same glow (point 3814) |
 | `motion` | what moves by itself: `sway` from its `pivot` (`top` or `bottom`), or `turn` with its cut-out parts, as in [decorations.md](decorations.md) |
 
-- **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room.
+- **`motion` is only for cut-out pictures** (point 3806): decorations, curios, hair and capes; never for a painted room, unless the cloth itself is cut out of it and the place behind filled in (a flag, point 3896; E-0744 `sway.py`).
 - **What a curio gets** (point 3811): only what its text says in words that can be quoted ("hot steam shooting out"), or fire, smoke, steam, embers, lava and glow that are plainly painted and pass a strict look. What a thing could do, or does when touched, is no reason: most curios are still. (E-0744 `curio2.py`.)
 - **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
 - **Rooms in another season:** a list of their own, under the picture's name (`watchtower-t1-winter`). `layer: "front"`: it lies on the room's front picture. `on`: the thing it comes from, for people who read the file.
