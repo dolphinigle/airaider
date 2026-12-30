@@ -364,6 +364,22 @@ N('cows', 'a cow moos', ['by-hand/0546', 'by-hand/2384', 'by-hand/cow', 'distant
 N('gulls', 'gulls cry over a harbour', ['by-hand/2573', 'by-hand/gull', 'by-hand/seagull'], 3, whoosh=True)
 N('pigs', 'a pig grunts', ['by-hand/158746', 'by-hand/pig'], 2)
 N('elephants', 'an elephant trumpets', ['by-hand/437949', 'by-hand/elephant'], 3, each=3)
+XL('pouring grain or sand', 'grain is poured out of a sack', 6, [('now', ['BuckwheatHulls', 'Sand Trickle', 'sand falling on scrapwood'], 2.2, 1, dict(most=1.1, whoosh=True, soft=(.6, 1))), ('syn', Y.hiss, .25)])
+GL('wind chimes', 'wind chimes ring softly', 20, [('now', ['windchimes,Pacific', 'windchimes,mixed', 'windbell,Japanese'], .5, 1, dict(most=3, whoosh=True, soft=(.3, 1), each=8))])
+W('lockpick scratching in a lock', 'a thin pick scratches and clicks in a lock', ['Old Lock Fiddling', 'Tinkering Antique Lock', 'LOCK_Metal_shake', 'nails_on_metal'], .8, each=1)
+GL('cats purring', 'a cat purrs', 10, [('bed', ['by-hand/1010', 'TONGUE ROLL AIRY'], 1, dict(hi=1200, rate=.95))])
+N('owl', 'an owl hoots', ['by-hand/0429', 'Owls 2016'], 3, whoosh=True)
+N('coins', 'coins clink', ['v6-work-coins', 'Coins_Hand_Jingle', 'handling_coins_7', 'handleCoins'], 1.4)
+W('stumble and fall', 'someone stumbles and falls', ['STAGGER TUMBLE TRIP', 'RL_bodyfall_Dirt', 'RL_bodyfall_Wood', 'Body Slam Floor'], .8)
+N('jaws or shears snapping', 'shears snap', ['Shears Slide', 'v6-work-snip', 'Snips 4'], .5)
+N('deer or elk', 'a deer barks and calls', ['Roe deer_barking', 'Red Deer_walking'], 2.6, each=3)
+GL('still water lapping', 'small waves lap at a shore', 20, [('bed', ['Small Waves sloshing', 'isolated_lake_wave'], 1)])
+W('wet scrubbing', 'wet scrubbing with a brush', ['v6-work-scrub', '0663'], .8)
+W('bones or wooden beads rattle', 'wooden beads rattle', ['Wood Rattle', 'props stones small', 'WOODFric_Wood Shaker'], .7)
+W('hooves on the ground', 'a horse walks and gallops', ['G4F SFX06', 'Hoof 2_Rocks'], 8, how='loop')
+N('pigs', 'a pig grunts', ['Pig, Grunt, Breathe', 'Pig_Grunt_09', 'Pig Squeal and Snort', 'ANIMAL FARM Pig Groan'], 2, each=1)
+N('parrot', 'a parrot squawks', ['Macaw, Stressed', 'Macaw,Vocals'], 1.6, each=3)
+N('big cat or bear growling', 'a bear growls', ['bear_pain_hurt_groan', 'Mouthy,growl', 'Epona,growling'], 2.5, each=1)
 # ---- everything else of the list, by its own name: the files own.json named, then what the ear model finds in the index
 import json, pathlib
 H = pathlib.Path(__file__).resolve().parent; L = json.loads((H / 'list.json').read_text()); OWN = json.loads((H / 'raw/own.json').read_text()); HOW = {'once': ('one', 2.0), 'on each blow': ('one', 1.2), 'back and forth': ('one', .9), 'as long as they do it': ('loop', 8), 'all the while': ('loop', 24), 'now and then': ('one', 3.5)}

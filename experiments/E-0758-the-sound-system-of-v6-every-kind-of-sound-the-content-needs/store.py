@@ -16,8 +16,17 @@ def licence(path):
     if '/oga-' in p: return 'OpenGameArt, see SOURCES.json'
     return ''
 def put():
-    import ears; P = {p.name: p for p in ears.files()}; G = json.loads((ROOT / 'v6/apps/game/sound/SOURCES.json').read_text()); GS = json.loads((ROOT / 'v6/apps/game/sound/sounds.json').read_text()); J = json.loads((O / 'cuts.json').read_text()); PL = {f"{p}/{x['name']}": x['plays'] for p, v in POOLS.items() for x in v}; GF = {f: (G[k]['source'][min(i, len(G[k]['source']) - 1)], G[k]['licence'][min(i, len(G[k]['licence']) - 1)]) for k, v in GS.items() if k in G for i, f in enumerate(v['files'])}
-    T = {}; lost = set(); S.mkdir(parents=True, exist_ok=True)
+    import ears; P = {p.name: p for p in ears.files()}; G = json.loads((ROOT / 'v6/apps/game/sound/SOURCES.json').read_text()); GS = json.loads((ROOT / 'v6/apps/game/sound/sounds.json').read_text()); J = json.loads((O / 'cuts.json').read_text()); PL = {f"{p}/{x['name']}": x['plays'] for p, v in POOLS.items() for x in v}; GF = {}
+    SG = 'Sonniss GDC Game Audio licence'
+    for f in P:                                              # the place beds were cut from Sonniss recordings (E-0405 amb_picks.py); the shots of a later number share the note of their sound
+        if '.place.' in f or f == 'wx_sandstorm_2.ogg': GF[f] = ('Sonniss, cut in E-0405 (amb_picks.py): ' + f, SG)
+    for k, v in GS.items():
+        a, b = G.get(k, {}).get('source') or [], G.get(k, {}).get('licence') or []
+        for i, f in enumerate(v['files']): GF[f] = (a[min(i, len(a) - 1)] if a else f, b[min(i, len(b) - 1)] if b else '')
+    for f in P:
+        k = f.removeprefix('v6-').rsplit('-', 1)[0]
+        if f not in GF and k in G and G[k]['licence']: GF[f] = (G[k]['source'][0], G[k]['licence'][0])
+    GF = {f: x for f, x in GF.items() if x[1]}; T = {}; lost = set(); S.mkdir(parents=True, exist_ok=True)
     for k, v in sorted(J.items()):
         if not v: continue
         M = {}
