@@ -62,6 +62,6 @@ The method holds and the designer accepted it for the buildings (point 3915): tw
 
 ## Next
 
-- `export_cloth.py` writes the 34 rooms into the game's media, `v6/fort/cloth` (log `raw/export-cloth.log`).
+- **In the game's media:** all 34 rooms, `v6/fort/cloth` (`cloth.json` says how to draw them), written by `export_cloth.py`.
 - Season pictures: 14 of these rooms have a winter one (`pasture-t4` spring and autumn too); they need the same two paintings before their cloth can move.
 - Quest rooms: only one named by the designer, or one great sail or flag as the picture's subject.
