@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Every sound in the game</title>
+<meta name="claude:search" content="The sound effects of the game Fort Misfits in two parts: content sounds that Haiku picks for every person, enemy, curio, room, place and decoration, and one small interface set that can be played here; behind them the full list of moments that need a sound, planned or not, with filters and a search box. Also known as sound effects list, SFX audit, audio gap list.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe9dc,#1d1813);--ink:light-dark(#23201b,#f2ead9);--mut:light-dark(#5c5549,#c3b69c);--card:light-dark(#fbfaf7,#2a231b);--line:light-dark(#cfc6b4,#4a3f33);--btn:light-dark(#2a221a,#e8c25a);--bi:light-dark(#fff9eb,#231c12);--planned:light-dark(#3f6b3a,#8fc07f);--general:light-dark(#8f5c00,#e3b04a);--missing:light-dark(#a8301d,#ec7f66);--silent:light-dark(#7a705f,#a5998a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 'Alegreya Sans',system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1180px;margin:auto;padding:0 16px}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.08;margin:0}h1{font-size:36px;padding-top:22px}h2{font-size:30px}h3{font-size:22px;margin:26px 0 6px}
+p{margin:6px 0;max-width:46em}button,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #c98a1b;outline-offset:2px}
+.key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.key button{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:6px;padding:10px 14px;text-align:left;line-height:1.2}
+.key b{display:block;font:700 34px/1 Alegreya,Georgia,serif}.key span{display:block;font-weight:700}.key small{color:var(--mut);font-size:15px}
+.key [aria-pressed=false]{opacity:.45}
+.ch{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 56px;gap:4px 14px;align-items:center;width:100%;padding:5px 8px;min-height:40px;text-align:left;border-radius:6px}
+.ch:hover,.ch[aria-pressed=true]{background:var(--card)}.ch[aria-pressed=true]{outline:2px solid var(--ink)}.ch b{font-weight:700}.ch i{display:flex;height:20px;gap:2px}.ch u{display:block;height:100%;background:var(--c)}.ch em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.bar{position:sticky;top:0;z-index:4;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0;margin-top:26px}
+.bar .w{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}.bar h2{flex:1 1 260px}
+input[type=search]{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;min-height:44px;width:270px;font-size:16px}
+.big{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;margin:20px 0}.big h2{font-size:24px}.big ul{margin:8px 0;padding-left:20px;columns:2 340px;column-gap:36px}.big li{margin:0 0 7px;break-inside:avoid}
+.r{display:grid;grid-template-columns:112px minmax(0,1.15fr) minmax(0,1fr) minmax(0,210px);gap:4px 16px;padding:9px 12px;background:var(--card);border:1px solid var(--line);border-bottom-width:0;border-left:6px solid var(--c)}
+.r:last-child{border-bottom-width:1px}.s{color:var(--c);font-weight:700;font-size:15px}.m{font-weight:700}.h{font-family:Alegreya,Georgia,serif;font-size:18px}.n{color:var(--mut);font-size:15px;display:block;font-family:'Alegreya Sans',system-ui,sans-serif;font-weight:400}
+.p{display:flex;flex-wrap:wrap;gap:5px;align-content:start}.p button{background:var(--btn);color:var(--bi);border-radius:5px;padding:4px 9px;font-size:14px;font-weight:700;min-height:32px;line-height:1.1}.p button::before{content:"▶ ";font-size:11px}.p button.on{outline:3px solid #c98a1b}
+.planned{--c:var(--planned)}.general{--c:var(--general)}.missing{--c:var(--missing)}.silent{--c:var(--silent)}
+#tabs{display:flex;gap:4px;border-bottom:2px solid var(--ink);margin-top:14px}#tabs button{font-weight:700;padding:9px 16px;min-height:44px;border-radius:6px 6px 0 0}#tabs [aria-selected=true]{background:var(--btn);color:var(--bi)}
+.tab{display:none}.tab.on{display:block}.tab>h2{margin:32px 0 6px;font-size:26px}.lead{font-size:20px;margin:18px 0}.mut{color:var(--mut)}ol{padding-left:22px;max-width:46em}ol li{margin:4px 0}
+.k{display:grid;grid-template-columns:minmax(0,190px) 70px minmax(0,1fr) minmax(0,1.2fr);gap:2px 18px;padding:11px 0;border-top:1px solid var(--line);align-items:start}.k h3{margin:0;font-size:20px}.k>b{font:700 20px/1.1 Alegreya,Georgia,serif;text-align:right;font-variant-numeric:tabular-nums}.k em{font-family:Alegreya,Georgia,serif;font-size:18px;display:block}.k .p{margin-top:4px}
+#ui{columns:2 340px;column-gap:40px}#ui section{break-inside:avoid;margin-bottom:22px}#ui h3{margin:0 0 4px;font-size:22px}#ui section>div{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:5px 0;border-top:1px solid var(--line)}#ui .p{justify-content:flex-end}#ui section>div>span:first-child{flex:1 0 8.5em}
+.side{display:flex;flex-wrap:wrap;gap:8px}.side button{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:8px 16px;min-height:44px;font-weight:700}.side [aria-pressed=true]{background:var(--btn);color:var(--bi)}
+#none{padding:30px 0;color:var(--mut)}footer{padding:30px 0 50px;color:var(--mut)}
+@media(max-width:760px){.k{grid-template-columns:minmax(0,1fr) auto}.k>div{grid-column:1/-1}#tabs button{padding:9px 10px}.key{grid-template-columns:1fr 1fr}.r{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr) 48px}.ch i{grid-row:2;grid-column:1/-1;height:12px}input[type=search]{width:100%}}
+</style></head><body>
+<header class="w"><h1>Every sound in the game</h1>
+<nav id="tabs"><button data-t="content">Content</button><button data-t="interface">Interface</button><button data-t="list">The full list</button></nav></header>
+<div id="content" class="w tab">
+<p class="lead">Sounds that depend on which thing it is. Haiku reads every one of them once and says what it should sound like.</p>
+<div id="kinds"></div>
+<h2>One library for all of it</h2>
+<p>A fire is a fire: in a curio, a fort room, a quest room or a decoration. So the fort and the decorations need no sounds of their own kind; everything picks from the same library.</p>
+<h2>How the pass runs</h2>
+<ol><li><b>Wish freely.</b> Haiku writes in its own words what each sound should be.</li><li><b>One list.</b> Alike wishes become one sound with a plain name.</li><li><b>Have, find or make.</b> We have it, a free library has it, or we make it.</li><li><b>Done.</b> Every wish already stands under a sound, so nothing is read twice.</li></ol>
+<p>First a trial with about ten of each kind.</p>
+<p class="mut">Spoken voices, laughs and sobs come from each person's recorded voice. Weather, magic and abilities are short fixed lists, picked by hand from the same library. The wishes shown here are Claude's examples.</p></div>
+<div id="interface" class="w tab">
+<p class="lead">One small set, the same on every screen. A button takes the sound of its kind, never one of its own. All of these exist; nothing needs planning now.</p>
+<div id="ui"></div>
+<p class="mut">Opening a building's menu sounds like any menu, and then you hear its room: that is content.</p></div>
+<div id="listtab" class="tab"><div class="w"><p class="lead">Every moment that needs a sound, from all accepted screens, the rules, the fights and the fort.</p>
+<div class="side" id="side"></div><div class="key" id="key"></div><div id="chs"></div></div>
+<div class="bar"><div class="w"><h2 id="t"></h2><input type="search" id="q" placeholder="Search, for example: relic" aria-label="Search the list"></div></div>
+<main class="w" id="list"></main>
+<footer class="w">Curios stand here only as kinds of moment. "What you would hear" is Claude's suggestion wherever no sound is planned.</footer></div>
+<script>{
+const L=/*LIST*/[],ST={planned:['Planned','has its own sound'],general:['Only a general sound','a click or another moment’s sound plays'],missing:['Nothing yet','not planned until now'],silent:['Silent on purpose','a sound would only disturb']};
+const KINDS=/*KINDS*/[],UI=/*UI*/[],$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const ALL=L,CH=[...new Set(L.map(r=>r.ch))];let side='all',ch=CH[0],on=new Set(Object.keys(ST)),clips=null,au=new Audio(),cur=null;
+const cnt=(a,s)=>a.filter(r=>r.status===s).length,max=Math.max(...CH.map(c=>L.filter(r=>r.ch===c).length));
+const btns=a=>`<span class="p">${a.map(p=>`<button data-p="${esc(p)}">${esc(p.replace(/[:-]/g,' '))}</button>`).join('')}</span>`;
+$('kinds').innerHTML=KINDS.map(([n,c,w,x,p,s])=>`<div class="k"><h3>${esc(n)}</h3><b>${c}</b><div>${esc(w)}</div><div><span class="mut">${esc(x)}</span><em>${esc(s)}</em>${p.length?btns(p):''}</div></div>`).join('');
+$('ui').innerHTML=UI.map(([n,r])=>`<section><h3>${esc(n)}</h3>${r.map(([w,p])=>`<div><span>${esc(w)}</span>${btns(p)}</div>`).join('')}</section>`).join('');
+const L2=()=>side==='all'?ALL:ALL.filter(r=>r.side===side);
+function row(r){return `<div class="r ${r.status}"><span class="s">${ST[r.status][0]}</span><span class="m">${esc(r.moment)}</span><span class="h">${esc(r.sound||'')}${r.note?`<span class="n">${esc(r.note)}</span>`:''}</span><span class="p">${r.play.map(p=>`<button data-p="${esc(p)}">${esc(p.replace(/[:-]/g,' '))}</button>`).join('')}</span></div>`}
+function draw(){const L=L2(),CS=CH.filter(c=>L.some(r=>r.ch===c));if(!CS.includes(ch))ch=CS[0];
+ $('side').innerHTML=[['all','Everything'],['content','Content'],['ui','Interface']].map(([k,n])=>`<button data-side="${k}" aria-pressed="${side===k}">${n} ${k==='all'?ALL.length:ALL.filter(r=>r.side===k).length}</button>`).join('');
+ $('key').innerHTML=Object.entries(ST).map(([k,[n,d]])=>`<button class="${k}" data-s="${k}" aria-pressed="${on.has(k)}"><b>${cnt(L,k)}</b><span>${n}</span><small>${d}</small></button>`).join('');
+ $('chs').innerHTML=CS.map(c=>{const a=L.filter(r=>r.ch===c);return `<button class="ch" data-c="${esc(c)}" aria-pressed="${c===ch}"><b>${esc(c)}</b><i>${Object.keys(ST).filter(s=>cnt(a,s)).map(s=>`<u class="${s}" style="width:${cnt(a,s)/max*100}%"></u>`).join('')}</i><em>${a.length}</em></button>`}).join('');
+ list()}
+function list(){const q=$('q').value.trim().toLowerCase(),a=L2().filter(r=>on.has(r.status)&&(q?(r.ch+' '+r.where+' '+r.moment+' '+r.sound+' '+r.now).toLowerCase().includes(q):r.ch===ch));
+ $('t').textContent=q?`${a.length} found`:ch;let o='',w='';for(const r of a){const k=(q?r.ch+': ':'')+r.where;if(k!==w){o+=(w?'</div>':'')+`<h3>${esc(k)}</h3><div>`;w=k}o+=row(r)}
+ $('list').innerHTML=a.length?o+'</div>':'<p id="none">Nothing here. Switch the four kinds at the top on, or search for something else.</p>'}
+$('key').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;const s=b.dataset.s;if(on.size===4)on=new Set([s]);else if(on.has(s)){on.delete(s);if(!on.size)on=new Set(Object.keys(ST))}else on.add(s);draw()};
+const slug=c=>c.toLowerCase().replace(/[^a-z]+/g,'-');
+$('chs').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;$('q').value='';location.hash=slug(b.dataset.c);go(b.dataset.c);document.querySelector('.bar').scrollIntoView()};
+function go(c){ch=c;draw()}
+onhashchange=()=>{const x=location.hash.slice(1),c=CH.find(c=>slug(c)===x);if(TABS.includes(x))tab(x);else if(c){tab('list');if(c!==ch)go(c)}};
+$('q').oninput=list;
+document.body.addEventListener('click',async e=>{const b=e.target.closest('[data-p]');if(!b)return;const stop=cur===b;au.pause();cur&&cur.classList.remove('on');cur=null;if(stop)return;cur=b;b.classList.add('on');
+ clips??=fetch('clips.json').then(r=>r.json());try{const c=(await clips)[b.dataset.p];if(cur!==b)return;au.src='data:audio/mpeg;base64,'+c[Math.floor(Math.random()*c.length)];au.onended=()=>{b.classList.remove('on');cur=null};await au.play()}catch{b.classList.remove('on')}});
+$('side').onclick=e=>{const b=e.target.closest('[data-side]');if(b){side=b.dataset.side;draw()}};
+const TABS=['content','interface','list'];function tab(t){for(const x of TABS)$(x==='list'?'listtab':x).classList.toggle('on',x===t);for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.t===t)}
+$('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab(b.dataset.t);history.replaceState(null,'','#'+b.dataset.t);scrollTo(0,0)}};
+const h0=location.hash.slice(1),c0=CH.find(c=>slug(c)===h0);if(c0)ch=c0;draw();tab(c0?'list':TABS.includes(h0)?h0:'content')}</script></body></html>

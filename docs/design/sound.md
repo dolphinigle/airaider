@@ -1,48 +1,53 @@
-# Sound: what plays, when, and how loud
+# Sound effects: the core document
 
-Every sound of the game but the music: the interface, the quests and the fights. Built in v5; v6 builds from this page with the data and files in `v6/apps/game/sound/`.
+**Read this before anything about a sound effect.** Every sound of the game but the music ([music.md](music.md)) and the recorded voices ([voices.md](voices.md)). The designer, 30 December 2026: "pls separate between the UI sound effects (in general ui should be consistent, insted of every button with unique sound effect), and the "content" sound effects" (point 3910).
 
-The designer approved this system and leaves the choice of sounds to Claude (D-1103 points 1986, 1990); the interface sounds are the designer's own picks by ear (points 1960 to 1981, E-0610). **v6 coder: read this page for what to build, then the [v6 sound guide](../../v6/tools/sound/README.md) for the data, the files and Godot.** The music has [its own page](music.md). Names in `code` are sounds in `sounds.json` (`step-<ground>` stands for one sound per word), except the clips of the recorded voices: `base`, `happy`, `angry`, `surprised`, `hurt`, `attack`, `job`, `quest`, `thanks`. Times are at normal speed and shorten with the game's speed.
+| | **Part A. Interface** | **Part B. Content** |
+|---|---|---|
+| **What** | buttons, menus, boxes, rewards, the paper, the week | people, enemies, curios, rooms, places, decorations, lands |
+| **How many sounds** | one small set, the same everywhere | one shared library, as many as the content needs |
+| **Who picks** | done, mostly the designer, by ear | Haiku, for every single thing, in one pass |
+| **State** | nothing to plan; a new screen takes from the set | **to do before the code** (v6-todo B40) |
 
-## The rules that hold everywhere
+**v6 coder:** read this page for what to build, then the [v6 sound guide](../../v6/tools/sound/README.md) for the data, the files and Godot. Names in `code` are sounds in `sounds.json` (`step-<ground>` stands for one sound a word). Lines marked *Claude's* are not the designer's rulings.
 
-- **An AI picks a word from a closed list; code only maps the word to its sound.** Nothing in the game guesses a sound from free text while it plays.
+## The rules for both
+
+- **A sound follows something the player sees or did.** Sound only shows: no rule of the game reads it.
+- **An AI picks a word from a list; code only maps the word to its sound.** Nothing guesses a sound from free text while the game plays.
 - **A missing word is never silence:** each kind has a fallback, given below.
-- **A sound follows something the player sees or did.** Sound only presents: no rule of the game reads it.
 - **No sound repeats itself exactly:** each play draws a pitch and a volume from the sound's own ranges, and a sound with several takes never plays the same take twice running.
-- **Gold always sounds as coins.** A press that spends gold, sells something or delivers a side quest plays `spend` over its own sound; an upgrade bought keeps only its own. Gold found plays `coins-few` or `coins-pile` (below).
 
-## Interface
+# Part A. Interface
 
-**One wiring for all buttons,** on the shared button and panel parts, never screen by screen:
+**One small set, used the same way on every screen.** A button never gets a sound of its own because it does something special: it takes the sound of its kind. Most are the designer's own picks by ear (points 1960 to 1981, E-0610); `pass`, `fail`, `stamp`, `send-off` and `homecoming` are *Claude's*.
 
-| The player | Sound |
-|---|---|
-| moves the mouse onto a button | `hover` (very soft, at most every 80 ms) |
-| presses a button | `click`; the main button of a panel `confirm`; a tab or switch `toggle`; Cancel or Back `back` |
-| presses a disabled button | `deny` |
-| opens or closes a panel | `open`, `close` |
-| gets a notice | `notify`, or the notice's own (`deny`, `bad-news`, `level-up`, `farewell`) |
-| picks up a unit or item to drag, drops it | `pick-up`, then the action's sound, else `drop`. Let go over nothing: silence. Refused: the notice's `deny` |
+## The set
 
-**Actions with a sound of their own:**
+| Kind | When | Sound |
+|---|---|---|
+| **Press** | the mouse moves onto a button | `hover` (very soft, at most every 80 ms) |
+| | any button; a panel's main button; a tab or switch; Cancel or Back | `click`; `confirm`; `toggle`; `back` |
+| | it can't be pressed | `deny` |
+| **Open** | a panel, a menu, a box opens or closes | `open`, `close` |
+| **Move** | pick up a person or thing; put it down | `pick-up`, `drop` |
+| | put somebody or something in its place; take it out | `assign`, `unassign` |
+| **Money** | gold goes out or is earned by a sale; gold found, from 100 on | `spend`; `coins-few`, `coins-pile` |
+| **News** | a notice; a bad one; something got better; a skill's star | `notify`; `bad-news`; `level-up`; `star-up` |
+| | a goal or a test: done, failed | `pass`, `fail` |
+| **Paper** | the newspaper; a quest's poster; a stamp or signature | `paper`; `poster`; `stamp` |
+| **People** | hire; take a captive; make a thrall; win over; join the squad; give a relic; decline or dismiss; somebody leaves | `hire`; `captive`; `thrall`; `win-over`; `squad`; `relic`; `decline`; `farewell` |
+| **Big moments** | the week ends; a new Prestige tier; the squad leaves; it comes home | `week-end`; `prestige`; `send-off`; `homecoming` |
+| **Rarity** | a find is shown | `loot-common` to `loot-mythic` |
 
-| Action | Sound |
-|---|---|
-| put someone on a job; start a lesson; set down a room, stair or decoration | `assign` |
-| take someone off a job, the squad, a lesson, or a relic off; send a thrall back to the pens | `unassign` |
-| add someone to the quest squad | `squad` |
-| give a relic | `relic` |
-| hire; take a captive into the pens | `hire`; `captive` |
-| start making a captive a thrall, or winning them over | `thrall`; `win-over` |
-| build a room or open a slot | `build`; as it goes up three knocks at half volume, 0.32 s apart: `hit-wood` (`hit-stone` for digging); at 1 s `level-up` (`confirm` for an opened slot). Raising a room's tier plays the same |
-| raise a skill's star | `star-up` |
-| decline, dismiss, let go | `decline` |
-| pick a quest on the board | `poster` |
-| open the week's paper | `paper` |
-| end the week | `week-end` |
+- **A new screen or button takes the nearest line of this table.** Nobody plans it screen by screen; what sounds dull or wrong is changed in play.
+- **The People line is closed:** those eight were picked one by one by the designer; no more are added.
+- **A building's menu has no opening sound of its own.** It opens with `open`, and then its room is heard (Part B): that is what makes the Smithy's menu sound like a smithy (*Claude's*).
+- **A story in the paper has no sound of its own** either: `paper`, `stamp` for BREAKING, and good or bad news from this table (*Claude's*).
+- **Gold always sounds as coins.** A press that spends gold, sells something or delivers a side quest plays `spend` over its own sound; an upgrade bought keeps only its own.
+- **Two sounds at one moment:** the general ones (click, toggle, confirm, back, open, close) wait 40 ms. An action's own sound replaces them; of several general ones only one plays: toggle, confirm and back win over open, open over close, close over click. A notice stays quiet within 400 ms of an action's sound and within 250 ms of another notice.
 
-**The week and its rewards:**
+## The week and its rewards
 
 - **A find's rarity:** `loot-common` to `loot-mythic` as a box's or ticket's card turns; several cards at once play the best one only. Common and Uncommon are one or two soft notes; the tunes start at Rare. A ticket's four rarities are common, rare, epic and legendary.
 - **Quest loot** sounds piece by piece as each lands in the bag, 0.15 s apart, by the same rarities. Gold is `coins-few` as it pops out, then `coins-few` as it lands, `coins-pile` from 100.
@@ -50,8 +55,6 @@ The designer approved this system and leaves the choice of sounds to Claude (D-1
 - **The report's news:** one sound after its popups are closed, the gravest first: somebody lost to hunger, thirst or escape `farewell`; a captive won over `win-over`; a captive made a thrall `thrall`.
 - **A quest leaves and returns:** `send-off`, the leader's shout in their own voice (`angry`), one cheer (`cry-man`, `cry-woman` or both, by who is in the squad), and `stamp` once they have marched out. Home again: `homecoming`, then for each merc three `xp-tick`, their voice, and `level-up` if they gained one.
 - **The quest's treasure** opens with `chest`. In the report a hurt merc is `hit-flesh`, a level gained `level-up`.
-
-**Two sounds at one moment:** the general ones (click, toggle, confirm, back, open, close) wait 40 ms. An action's own sound replaces them; of several general ones only one plays: toggle, confirm and back win over open, open over close, close over click. A notice stays quiet within 400 ms of an action's sound and within 250 ms of another notice.
 
 ## Opening an unknown
 
@@ -69,6 +72,92 @@ The covers flying off ([the reveal screen](concept-art.md#to-build-it-in-v6-ft-1
 - **Nothing is given away early** (FT-085): the shake tells only what the cover is made of, which is in plain sight. The boom and the tunes start with the burst or after it.
 - **Several at once:** of one stuff one sound, at most three stuffs, each at 0.6 of its volume.
 - **A treasure chest** keeps [its own opening's sounds](concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118); a find of 4½ stars plays `loot-epic-plus`.
+
+## Building
+
+**Building** ([the four animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)); these take the place of v5's three knocks. `level-up` ends each, as now.
+
+| Moment | Sound |
+|---|---|
+| The drape falls | `build-cloth` |
+| Hammers and a saw behind it | `build-tools`, once |
+| It is blown out and whipped away | `build-off` |
+| A room, floor or roof lands | `build-land` |
+| A pickaxe strikes; the earth bursts | `work-pick`; `build-earth` |
+
+Anything set down without a building time (a stair, a decoration) is `assign`.
+
+# Part B. Content
+
+**The sounds that depend on which thing it is.** A curio, a person's work, a room, a fountain: Haiku reads each one and says what it should sound like. The designer: "we want to get the haiku sound effect pass one and done. this includes sprite sounds, curio, etc." (point 3910).
+
+## One library for everything
+
+**A fire is a fire,** whether it burns in a curio, a fort room, a quest room or a decoration; a hammer on iron is the same on a sprite in the Smithy and on a curio. So all content picks from **one library** of sounds with plain names, and the fort and the decorations need no set of their own. Each sound says how it plays:
+
+| How | For | Examples |
+|---|---|---|
+| **once** | a thing gives way, a blow lands | glass bursting, a chest lid, a net thrown |
+| **on each blow** | work in single strokes | hammer, chop, dig |
+| **there and back** | work that goes to and fro | saw, scrub, write |
+| **all the while** | what runs on; fades in and out | a fire, a fountain, tavern talk |
+| **now and then** | what is heard every so often, at odd times | a hen, a parrot, a clock's chime |
+
+## What Haiku reads
+
+Each thing is asked once, for all its sounds together.
+
+| Kind | How many | What Haiku says for each | Today |
+|---|---|---|---|
+| **Mercs and thralls** | 6,212 | the attack; the sound of each picture (work, rest, leisure, joy ...), or quiet; what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
+| **Enemies** | 4,608 | the attack; what they are made of when struck; how they move, if not on plain feet; what kind of cry | words from closed lists; cries are library sounds until B36 |
+| **Envoys** | 72 | as mercs | closed list |
+| **Curios** | 4,680 with 9,393 actions | what it sounds like while it waits, if anything; each skill's work on it; how it gives way; how it goes wrong; what is heard afterwards | v5's curios only, 16 materials and 20 actions |
+| **Quest rooms** | 4,320 | a step on its ground; up to 3 things heard in it | v5's rooms only |
+| **Quest places** | 360 | the background of the whole place: its air, its life, what is far off | 230 backgrounds, sorted by v5's names; 14 enemies borrow another's |
+| **Fort rooms** | 404, and tiers 5 and 6 from their one line | up to 3 things heard in it: fire, water, machines, guests, animals; which only while somebody works | one sound, from the painted effects |
+| **Decorations** | 157 | one sound, or quiet | none |
+| **Lands round the fort** | 14 | the background by season and at night; what calls or crashes now and then | 14, summer and winter only |
+| **Faction homes** (Embassy) | 9 | the background | none |
+
+- **Quiet is a good answer.** Somebody who stands and thinks makes no sound; a candle neither.
+- **Haiku gets what the picture has:** the name, the concept, what each action does, before and after, and the moving effects marked on it, so that a painted fire is not forgotten.
+- **Bodies and mouths:** laughing, sobbing, sighing and angry noises are the person's own recorded voice ([voices.md](voices.md)), not a sound from the library. Snoring, eating, drinking and singing are in the library (*Claude's*).
+
+## The pass, in order
+
+1. **Wish freely.** Haiku writes in its own words, 2 to 6 of them, what each sound should be, and how it plays. No list to pick from (the designer, point 3904: "map for each curio, action, etc., what its sounds shoudl be, freely").
+2. **One list.** All wishes together, alike ones joined under one plain name, with how many things want each. A wish that hardly anything shares takes its nearest neighbour, except on a showpiece.
+3. **Have, find or make.** For each: a sound we have (about 290 with the interface, beside the backgrounds), one from the free libraries, or one to make (FT-180). The designer hears the made ones.
+4. **It is assigned already:** every wish stands under a name of the list, so every thing has its sounds without a second reading. Haiku then checks 200 by chance.
+
+**First a pilot** of about 10 of each kind, shown to the designer, then all.
+
+**Example** (the wishes are *Claude's*):
+
+| Thing | Wishes |
+|---|---|
+| **Upside-down bell**, filled with the pilgrims' coins | waits: quiet. Roguery, takes the coins out one by one: *single coins lifted softly*, on each blow. Tailoring, lifts them out in a cloth bag: *coins sliding into cloth*, once. Gives way: *a bag of coins*. Goes wrong: *a big bronze bell booms* |
+| **Walkway of bells**, a quest room | step: *polished wooden boards*. Heard: *bronze bells swinging in the wind*, now and then; *a garden pond*, all the while |
+| **Alchemy Lab, tier 2, underground** | *a small hot spring*, all the while; *thick bubbling kettles*, while somebody works |
+
+## What Haiku is not asked
+
+Short fixed lists that belong to the game's rules, each picked once by hand from the same library (*Claude's*): the 12 weathers, the 6 elements, harm that lasts, the 29 abilities, 16 enemy traits and 16 battle items. They stand in [particles.md](particles.md), column "Sound", and below under "Fights".
+
+## Made while the game runs
+
+A merc or thrall drawn anew in play brings new sounds. The AI that writes the look and the pictures picks each from the finished library, a closed list by then, in the same answer ([sprite-columns.md](sprite-columns.md)).
+
+The designer: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990).
+
+- The AI call that writes a new look, and the one that writes new poses, each answer two more fields: `attackSound` (one weapon word) and `hitSound` (armour or flesh).
+- The words belong to **the sprites**. New sprites bring theirs; a redraw that keeps the sprites keeps theirs.
+- When the word is missing or off the list, or the player has rewritten the gear or clothes since it was written, the gear line's own nouns give it ("a yew longbow" → bow), then the drawn weapon's shape.
+
+# When content plays
+
+Built and tuned in v5 for quests and fights; the fort's part is new in v6. **The word lists here are v5's: the pass replaces them, the timing stays.**
 
 ## The fort
 
@@ -88,25 +177,15 @@ Both are muffled (below) while the camera is so close, or so deep underground, t
 **People at work** sound as their second work picture comes on, the moment of the stroke. Everybody has one word for it in `work.json` (by the id in the unit tables): 37 words such as `hammer`, `saw`, `pour`, `write`, played as `work-<word>`. `quiet` (talking, teaching, petting an animal) plays nothing.
 
 - **A room is heard only when the camera is close to it, or while its building's menu is open** (the designer, point 3791: "should work like in rimworld, its only when you zoom in there or opening their production buildings"). With the menu open its people and its own effects sound at full volume, wherever the camera is (*Claude's*).
-- **The room's own effects sound too:** one loop, by [particles.md](particles.md) section 6 (a flame crackles, water runs).
+- **The room's own things sound too:** up to three at once, by the pass (*Claude's*; it was one, and 113 of 489 room pictures lost something, mostly behind a torch). Decorations are heard the same way.
 - **Only who is on the screen is heard, and closer is louder** (the designer, FT-066: "like in rimowrld"): full volume at the closest view, silent when the whole fort shows, in between by how tall a person is on the screen. Left on the screen is left in the ear.
 - **How a word plays** (the designer, point 3783: "smithing is sound efect every tap. pouring water is probably just consistent"; which word goes where is Claude's):
   - **On each blow,** as the second work picture comes on, every time: hammer, chop, pick, dig, nail, thump, heave, spar, blade, bow, gun, whip, drum, bell, dishes, coins, snip, slice, glass, chain, splash, magic, holy.
   - **There and back,** on every change of picture: saw, scrub, scrape, grind, crank, stir, cloth, paper, leaves, write.
-  - **All the while,** one running sound that fades in and out with the work: pour, fire, strings, horn. *Their files are short takes of about a second; v6 needs real loops for these four.*
+  - **All the while,** one running sound that fades in and out with the work: pour, fire, strings, horn. *Their files are short takes of about a second: real loops are needed.*
 - At most four people at once, the nearest to the middle of the screen first.
-- **The calm pictures sound too** (*Claude's*): the pose table's sound column gives each a word from the same list, or quiet, and it plays by the same three ways, on each blow once as the picture comes on. Eight more words need a voice and have no file yet: snore, sob, laugh, sing, eat, drink, growl, sigh.
+- **The calm pictures sound too** (*Claude's*), each with its own word or quiet, by the same ways, on each blow once as the picture comes on.
 - **A new look made in play** brings its word with its work pictures, from the same list, as its attack sound does (below). Without one: `work-cloth`.
-
-**Building** ([the four animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)); these take the place of v5's three knocks. `level-up` ends each, as now.
-
-| Moment | Sound |
-|---|---|
-| The drape falls | `build-cloth` |
-| Hammers and a saw behind it | `build-tools`, once |
-| It is blown out and whipped away | `build-off` |
-| A room, floor or roof lands | `build-land` |
-| A pickaxe strikes; the earth bursts | `work-pick`; `build-earth` |
 
 ## On the way
 
@@ -178,7 +257,7 @@ Each unit sounds like **its own look**, so two enemies of one type can differ. A
 - **When the attack is plainly another weapon** the drawn weapon's shape decides: a far-reaching word (bow, crossbow, gun, throw, flask, net) on a close blow, a close one on a shot (song and machine can be both), or `spell` on a plain blow. Shapes to words: blade → blade, haft → blunt, point → spear, flexible → whip, launcher → bow, thrown → throw, shield → slam, unarmed → fists, natural → claws, companion → bite, focus → blunt. The same map serves a unit with no word.
 - **No body word:** the enemy type's material, else flesh. **No voice word:** `kill` as it falls (`boss-death` for the boss), and as the fight opens `cry-man` for a type that is people, `cry-monster` for any other.
 
-## The mercs' and thralls' recorded voices
+## Recorded voices
 
 **v6's voices, their 25 kinds of noise and when each plays: [voices.md](voices.md)** (points 3810, 3839). The table below is v5's.
 
@@ -191,14 +270,6 @@ Every unit has a voice set: a merc by archetype and gender, a thrall by temperam
 | On the quest | setting out `base`, before a room's test or fight `angry`, after it `happy` |
 | In a check or a fight | as above |
 
-## A unit redrawn in play
-
-The designer: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990).
-
-- The AI call that writes a new look, and the one that writes new poses, each answer two more fields: `attackSound` (one weapon word) and `hitSound` (armour or flesh).
-- The words belong to **the sprites**. New sprites bring theirs; a redraw that keeps the sprites keeps theirs.
-- When the word is missing or off the list, or the player has rewritten the gear or clothes since it was written, the gear line's own nouns give it ("a yew longbow" → bow), then the drawn weapon's shape.
-
 ## Levels and playback
 
 - **Three volumes under a main one:** effects, ambience, music; mute, and a switch for recorded voices. Today's defaults: main 0.5, effects 1, ambience 0.8, music 0.7. A slider's value is squared to a gain, so its low half stays quiet.
@@ -209,7 +280,7 @@ The designer: "since unit arts can be regenerated mid-game including unit sprite
 - **Late is silent:** a sound that could not start within 0.25 s (a voice, 1 s) is dropped. Load a quest's voices as it opens.
 - **Recorded voices** play among the effects at 0.85, the pitch within 1.5%. One at a time: a second is dropped, unless it cuts in (a merc's hurt, a bubble on the quest, a spoken reply, a curio's answer).
 
-## Where the words come from
+## Where today's words come from
 
 Rooms, curios, enemies and the shared merc and thrall looks were labelled once, offline (E-0617): two AIs label everything and a third settles where they differ. The lists' full meanings are in E-0617 `label.mjs`. A few odd words are likely; a wrong one is a slightly odd sound.
 
@@ -219,5 +290,7 @@ The people's work was labelled the same way by one AI (E-0729 `label_work.py`; `
 
 ## Still open
 
+- **The pass itself** (v6-todo B40).
+- **Every moment that needs a sound,** 881 of them, interface and content apart, with what we have to listen to: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5 (E-0757).
 - **Nobody has judged the quest and fight sounds in play yet.** The designer is playing v5 and gives feedback if something is off (2026-12-22). Changes are made in v5 first, then carried to v6 by the export.
 - **Nobody has heard the opening's and the fort's sounds in the game yet**: Claude chose them by name and by measuring, and cannot hear. v5 has neither. One that sounds wrong is changed in E-0729 (`final.py`, `mix_work.py`), then exported.

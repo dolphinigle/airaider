@@ -466,7 +466,7 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 ## 6. Sound
 
 - **A fort room is heard only when the camera is close to it, or while its building's menu is open** (the designer: "sound effects in particular should work like in rimworld, its only when you zoom in there or opening their production buildings"). From afar only the land and the weather. Details: [sound.md](sound.md) "The fort".
-- **A room's own sound comes from its effects** (the Sound column above): at most one, the first of lava, fire, water, steam, bubbles, drips, swarm, arcs, as on the quests. The people working there sound by their own word, each blow, there and back, or all the while.
+- **A room's own sound comes from its effects** (the Sound column above): up to three at once, as Haiku's pass says ([sound.md](sound.md) Part B). The people working there sound by their own word, each blow, there and back, or all the while.
 - An effect with no sound in the list is silent.
 
 ## 7. In Godot

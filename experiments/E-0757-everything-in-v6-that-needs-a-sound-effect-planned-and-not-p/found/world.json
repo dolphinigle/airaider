@@ -1,0 +1,4795 @@
+[
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Taiga",
+  "sound": "cold wind in spruces, a lake, far birds",
+  "status": "planned",
+  "now": "amb:wilderness/unknown",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:15",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Mountains",
+  "sound": "high wind over rock, a far waterfall",
+  "status": "planned",
+  "now": "amb:mountains-frozen-north/plants",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:16",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play; winter has another: amb:mountains-frozen-north/greenskins"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Plains",
+  "sound": "wind over grass, larks, a mill far off",
+  "status": "planned",
+  "now": "amb:settlement/spirits",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:17",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play; winter has another: amb:wilderness/greenskins"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Forest",
+  "sound": "leaves rustling, woodland birds",
+  "status": "planned",
+  "now": "amb:wilderness/gargoyles",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:18",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play; winter has another: amb:wilderness/unknown"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Hills",
+  "sound": "soft wind over grass, a few birds",
+  "status": "planned",
+  "now": "amb:settlement/ensorcelled-thralls",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:19",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play; winter has another: amb:wilderness/greenskins"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Jungle",
+  "sound": "thick insects, strange birds, dripping leaves",
+  "status": "planned",
+  "now": "amb:otherworld/beasts",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:20",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Savanna",
+  "sound": "dry grass, crickets, hot wind",
+  "status": "planned",
+  "now": "amb:wastes/plants",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:21",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play; winter has another: amb:wastes/greenskins"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Desert",
+  "sound": "low wind over dunes, sand hissing",
+  "status": "planned",
+  "now": "amb:wastes/greenskins",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:22",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Riverlands",
+  "sound": "a broad slow river, reeds, water birds",
+  "status": "planned",
+  "now": "amb:waterside/inquisitors",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:23",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play; winter has another: amb:ruins/slimes"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Waterside",
+  "sound": "surf on a beach, gulls",
+  "status": "planned",
+  "now": "amb:waterside/insects",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:24",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Marsh",
+  "sound": "frogs, insects, thick bubbles, an uneasy hush",
+  "status": "planned",
+  "now": "amb:waterside/plants",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:25",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play; winter has another: amb:waterside/tribesmen"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Tundra",
+  "sound": "empty icy wind",
+  "status": "planned",
+  "now": "amb:mountains-frozen-north/greenskins",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:26",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Volcanic land",
+  "sound": "deep rumbling, lava, falling ash",
+  "status": "planned",
+  "now": "amb:wilderness/demons",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:27",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "You look at the fort in the Wasteland",
+  "sound": "hollow wind through ruins",
+  "status": "planned",
+  "now": "amb:ruins/soldiers",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:28",
+  "note": "Borrowed from a quest place, chosen by name, never heard in play"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Spring, summer and autumn sound different",
+  "sound": "spring birdsong; summer crickets; autumn wind in dry leaves",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:77, land-and-sky.md:119-139",
+  "note": "Only winter differs today"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "The season turns: snow lies, blossom opens, leaves turn",
+  "sound": "a short breath of the new season: icy gust, birdsong, dry leaves",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:139"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Night falls and morning comes when the week ends (about seven seconds)",
+  "sound": "birds fade, crickets and one owl, then the dawn chorus",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:141",
+  "note": "Today only the week-end tune plays"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "A waterfall in the view",
+  "sound": "far falling water, louder as you look at it",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:191",
+  "note": "Mountains, Jungle, Riverlands, Tundra, Plains, Wasteland, Waterside"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Waves break on rocks and beach",
+  "sound": "surf rolling in and drawing back",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:191",
+  "note": "Waterside, Riverlands; the borrowed background may hold some"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Lava flows and throws sparks beside the fort",
+  "sound": "slow thick glugging, spitting sparks",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:185",
+  "note": "A lava loop exists for rooms: room-lava"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "The volcano smokes and stirs",
+  "sound": "a deep far rumble now and then",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:195"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Bubbles rise in the marsh water",
+  "sound": "thick single plops",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:186"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Ice glitters and cracks on cold days",
+  "sound": "ice creaking and pinging",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:190"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Birds cross the sky on clear days",
+  "sound": "a few calls passing over",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:195, particles.md:82",
+  "note": "Gulls at the sea, crows in the Wasteland, parrots and herons in the Jungle"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Ships sail past",
+  "sound": "a far ship bell, creaking timber",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:195",
+  "note": "Very soft, now and then"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Animals wander in the distance",
+  "sound": "one far call: a stag, sheep, an elephant trumpeting",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:195",
+  "note": "Deer, sheep, elephants"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "A camel caravan passes in the desert",
+  "sound": "small camel bells, far off",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:195"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Dust or sand blows over dry land on a clear day",
+  "sound": "fine sand hissing over ground",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:189",
+  "note": "Desert, Savanna; not the sandstorm weather"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Leaves or petals sail past",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:187",
+  "note": "Far too small to hear; the wind of the background is enough"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Fireflies, mist, northern lights and lit windows of the far town at night",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:182-190",
+  "note": "Light and mist make no sound; the town is too far"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Clouds drift, sun and moon move, stars twinkle",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:33-37"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "The flag and roof cloth stretch in the wind",
+  "sound": "cloth flapping, sharper in a storm",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:160, 195"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Smoke rises from the chimneys",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:153"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Torches burn on the outside walls",
+  "sound": "small fire fluttering in the wind",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:318",
+  "note": "room-fire would do, only up close"
+ },
+ {
+  "where": "Fort: under the ground",
+  "moment": "You move the camera down to the deep floors",
+  "sound": "the outside grows muffled; a low hollow cave tone",
+  "status": "general",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:86, land-and-sky.md:59",
+  "note": "Only the land and weather, muffled: the muffling is planned; the underground has no tone of its own"
+ },
+ {
+  "where": "Fort: under the ground",
+  "moment": "Water drips in the deep rock",
+  "sound": "single drops with a long echo",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:23-24",
+  "note": "Jungle and Waterside show falling drops"
+ },
+ {
+  "where": "Fort: under the ground",
+  "moment": "A cave with an underground lake or sea below the lowest floor",
+  "sound": "water lapping in a big cave",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:23-24",
+  "note": "Riverlands, Waterside"
+ },
+ {
+  "where": "Fort: under the ground",
+  "moment": "Lava glows deep under the fort",
+  "sound": "deep slow bubbling and heat rumble",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:27",
+  "note": "Volcanic, Savanna"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Rain lasts all week",
+  "sound": "steady rain on roofs and grass",
+  "status": "planned",
+  "now": "wx:rain",
+  "loop": true,
+  "source": "sound.md:82-84, particles.md:402"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "A downpour lasts all week",
+  "sound": "heavy rain drumming, water running",
+  "status": "planned",
+  "now": "wx:downpour",
+  "loop": true,
+  "source": "sound.md:82-84, particles.md:403"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "A thunderstorm lasts all week",
+  "sound": "hard rain and wind",
+  "status": "planned",
+  "now": "wx:storm",
+  "loop": true,
+  "source": "sound.md:82-84, particles.md:404"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Fog lasts all week",
+  "sound": "a damp, hushed air",
+  "status": "planned",
+  "now": "wx:fog",
+  "loop": true,
+  "source": "sound.md:82-84, particles.md:408"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Snow lasts all week",
+  "sound": "a soft hush, muted wind",
+  "status": "planned",
+  "now": "wx:snowfall",
+  "loop": true,
+  "source": "sound.md:82-84, particles.md:405"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "A blizzard lasts all week",
+  "sound": "howling wind, driven snow",
+  "status": "planned",
+  "now": "wx:blizzard",
+  "loop": true,
+  "source": "sound.md:82-84, particles.md:406"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "A sandstorm lasts all week",
+  "sound": "roaring wind full of sand",
+  "status": "planned",
+  "now": "wx:sandstorm",
+  "loop": true,
+  "source": "sound.md:82-84, particles.md:409"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Ash falls lasts all week",
+  "sound": "dull air, a faint patter, far rumble",
+  "status": "planned",
+  "now": "wx:ashfall",
+  "loop": true,
+  "source": "sound.md:82-84, particles.md:410"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Clear weather",
+  "sound": "nothing of its own, the land is enough",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:81"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Lightning flashes",
+  "sound": "a thunderclap, near or far",
+  "status": "planned",
+  "now": "thunder",
+  "loop": false,
+  "source": "sound.md:82",
+  "note": "Only one recording: always the same thunder"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "The weather changes with the new week",
+  "sound": "the first gust, the first drops",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:143",
+  "note": "Today one loop fades into the other"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Rain bounces off the roofs and runs from the eaves",
+  "sound": "pattering on tiles, water trickling off the edge",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:154, particles.md:402",
+  "note": "The designer asked to see it; the rain loop is not tied to the roof"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Puddles jump in a downpour",
+  "sound": "splashing drops on standing water",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:155",
+  "note": "Could be part of the downpour loop"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Snow is blown off or slides from a roof",
+  "sound": "a soft slide and a muffled thud",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:159, particles.md:65"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Icicles hang and drip",
+  "sound": "slow single drops",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "effect-points.md:24, particles.md:55"
+ },
+ {
+  "where": "Fort: weather",
+  "moment": "Ice glitter and breath in the cold air",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:64-66"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "A fire, torch or forge burns",
+  "sound": "fire crackling",
+  "status": "planned",
+  "now": "room-fire",
+  "loop": true,
+  "source": "sound.md:91, particles.md:30"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Molten metal or lava glows",
+  "sound": "thick slow glugging",
+  "status": "planned",
+  "now": "room-lava",
+  "loop": true,
+  "source": "sound.md:91, particles.md:36"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "A fountain, stream or basin moves",
+  "sound": "water running",
+  "status": "planned",
+  "now": "room-water",
+  "loop": true,
+  "source": "sound.md:91, particles.md:53"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "A kettle, stew pot or hot bath steams",
+  "sound": "soft hissing steam",
+  "status": "planned",
+  "now": "room-steam",
+  "loop": true,
+  "source": "sound.md:91, particles.md:34"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "A brew, soap tub or flask bubbles",
+  "sound": "bubbling",
+  "status": "planned",
+  "now": "room-bubbles",
+  "loop": true,
+  "source": "sound.md:91, particles.md:57"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "A tap, icicle or candle drips",
+  "sound": "slow drops",
+  "status": "planned",
+  "now": "room-drips",
+  "loop": true,
+  "source": "sound.md:91, particles.md:55"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Bees circle a hive",
+  "sound": "a swarm buzzing",
+  "status": "planned",
+  "now": "room-swarm",
+  "loop": true,
+  "source": "sound.md:91, particles.md:80"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Lightning crackles in a glass jar",
+  "sound": "small electric crackling",
+  "status": "planned",
+  "now": "room-arcs",
+  "loop": true,
+  "source": "sound.md:91, particles.md:107"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "A room shows a torch and also a fountain, a brew or steam",
+  "sound": "the room's own thing: water in the Bathhouse, bubbling in the Alchemy Lab",
+  "status": "general",
+  "now": "room-fire",
+  "loop": true,
+  "source": "sound.md:91, particles.md:469",
+  "note": "Only one sound a room, fire before water: 113 of 489 room pictures lose at least one other sound, mostly to a wall torch (Bathhouse, Laundry, Garden, Shrine, Alchemy Lab, Kitchen)"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "A candle or lantern is the only flame",
+  "sound": "nothing, or a barely heard flutter",
+  "status": "silent",
+  "now": "room-fire",
+  "loop": true,
+  "source": "particles.md:30",
+  "note": "A hearth and one candle would crackle alike today: small flames should not"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Cold daylight, glowing lamps, moonbeams, glints and dust in the light",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:43-46"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Sand runs through an hourglass",
+  "sound": "a very fine trickle",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:89",
+  "note": "In 40 or so rooms; too small to hear, at most while the room's menu is open"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Smoke or incense drifts",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:33"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Little stones trickle from a cracked wall or ceiling",
+  "sound": "a few pebbles falling",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:94",
+  "note": "Mine, Discipline Yard; also quest rooms"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "A magic circle, a jar of mana or charms at work",
+  "sound": "a low, soft magical hum",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:106",
+  "note": "Mage Tower, Reliquary"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "A dark hole or cursed mask seeps shadow",
+  "sound": "a low whispering breath",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:109-110",
+  "note": "Reliquary, Mage Tower"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Waves break at the mouth of the dock cave",
+  "sound": "waves slapping stone, with an echo",
+  "status": "general",
+  "now": "room-water",
+  "loop": true,
+  "source": "particles.md:54, place-rooms.md:230",
+  "note": "A still basin, a fountain and the sea share one loop"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Still water: a pond, trough or pool",
+  "sound": "nothing, or the faintest lapping",
+  "status": "general",
+  "now": "room-water",
+  "loop": true,
+  "source": "particles.md:52",
+  "note": "It would sound like running water"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "Big machines painted in the room stand there: loom, press, water wheel, crane, chain wheel",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:312, place-rooms.md:310-374",
+  "note": "They are painted still; the worker's own strokes are heard"
+ },
+ {
+  "where": "Fort: a room seen close",
+  "moment": "The furnace is lit only while somebody smiths",
+  "sound": "a roaring furnace that starts and dies with the work",
+  "status": "general",
+  "now": "room-fire",
+  "loop": true,
+  "source": "particles.md:313",
+  "note": "Same crackle as a candle stand; Smithy, Kitchen"
+ },
+ {
+  "where": "Fort: people in the background",
+  "moment": "The crowd on the benches watches the gladiator",
+  "sound": "a crowd murmuring, roaring at a good blow",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:60, 289",
+  "note": "Colosseum"
+ },
+ {
+  "where": "Fort: people in the background",
+  "moment": "A small crowd watches the archers",
+  "sound": "low talk, a cheer and clapping for a good shot",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:291",
+  "note": "Tournament Grounds"
+ },
+ {
+  "where": "Fort: people in the background",
+  "moment": "Guests sit at the Tavern's tables",
+  "sound": "busy tavern chatter, mugs, laughter",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:330"
+ },
+ {
+  "where": "Fort: people in the background",
+  "moment": "Noble guests talk and play in the Salon",
+  "sound": "polite low talk, glasses clinking",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:290"
+ },
+ {
+  "where": "Fort: people in the background",
+  "moment": "Visitors look at the Museum's pieces",
+  "sound": "hushed voices and slow steps in a hall",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:292"
+ },
+ {
+  "where": "Fort: people in the background",
+  "moment": "Visitors stand by the animal cages",
+  "sound": "curious, excited talk",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:294",
+  "note": "Zoo"
+ },
+ {
+  "where": "Fort: people in the background",
+  "moment": "Bidders sit in the Captive Market",
+  "sound": "an auction hall: murmurs, a called bid",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:348"
+ },
+ {
+  "where": "Fort: people in the background",
+  "moment": "Shoppers crowd the Market's stalls",
+  "sound": "market bustle, haggling, crates",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:361"
+ },
+ {
+  "where": "Fort: people in the background",
+  "moment": "Hopefuls wait their turn in the Inn",
+  "sound": "low talk, benches creaking",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:357"
+ },
+ {
+  "where": "Fort: animals in the rooms",
+  "moment": "Hens, goats and sheep in the Pasture",
+  "sound": "clucking, bleating, a bell now and then",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:81, place-rooms.md:263-265"
+ },
+ {
+  "where": "Fort: animals in the rooms",
+  "moment": "Bears, wolves, lions, a tiger in the Zoo's pens",
+  "sound": "a growl, a yawn, heavy breathing",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "place-rooms.md:162-172"
+ },
+ {
+  "where": "Fort: animals in the rooms",
+  "moment": "Parrots and owls in the Zoo",
+  "sound": "a squawk, a hoot, feathers",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "place-rooms.md:159-170"
+ },
+ {
+  "where": "Fort: animals in the rooms",
+  "moment": "The trained eagle at the Watchtower",
+  "sound": "one sharp cry",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "place-rooms.md:862"
+ },
+ {
+  "where": "Fort: animals in the rooms",
+  "moment": "A dog or cat asleep in a room",
+  "sound": "slow breathing, a sleepy snuffle",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:116, place-rooms.md:1076, 1198",
+  "note": "Inn, Warehouse; the pictures show sleep over them"
+ },
+ {
+  "where": "Fort: animals in the rooms",
+  "moment": "A worker shears a sheep, milks a goat, pets or feeds an animal",
+  "sound": "the animal itself: a bleat, a purr, munching",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:88, place-art.md:304",
+  "note": "Petting is marked quiet and no work word is an animal"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A smith hammers on the anvil",
+  "sound": "a hammer ringing on hot iron",
+  "status": "planned",
+  "now": "work-hammer",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "An axe or cleaver comes down on wood or food",
+  "sound": "a chop into wood",
+  "status": "planned",
+  "now": "work-chop",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A miner strikes the rock",
+  "sound": "a pick ringing on stone",
+  "status": "planned",
+  "now": "work-pick",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Somebody shovels earth",
+  "sound": "a spade biting into soil",
+  "status": "planned",
+  "now": "work-dig",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A carpenter drives a nail",
+  "sound": "small quick hammer taps",
+  "status": "planned",
+  "now": "work-nail",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Something soft or heavy is beaten: dough, a rug, a dummy",
+  "sound": "a dull thump",
+  "status": "planned",
+  "now": "work-thump",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A heavy load is lifted or dragged",
+  "sound": "rope strain, a weight set down",
+  "status": "planned",
+  "now": "work-heave",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Two train with wooden weapons",
+  "sound": "wood clacking on wood",
+  "status": "planned",
+  "now": "work-spar",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A sword is swung or tested",
+  "sound": "a blade cutting air and meeting steel",
+  "status": "planned",
+  "now": "work-blade",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "An archer practises",
+  "sound": "a string snapping, an arrow in the target",
+  "status": "planned",
+  "now": "work-bow",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A gun is fired in practice",
+  "sound": "a sharp shot",
+  "status": "planned",
+  "now": "work-gun",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A whip cracks",
+  "sound": "a whip crack",
+  "status": "planned",
+  "now": "work-whip",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A drum is beaten",
+  "sound": "a hand drum beat",
+  "status": "planned",
+  "now": "work-drum",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A bell is rung",
+  "sound": "a hand bell",
+  "status": "planned",
+  "now": "work-bell",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Plates, pots and mugs are handled",
+  "sound": "crockery clinking",
+  "status": "planned",
+  "now": "work-dishes",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Coins are counted",
+  "sound": "coins stacked and clinking",
+  "status": "planned",
+  "now": "work-coins",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Scissors or shears cut",
+  "sound": "snipping",
+  "status": "planned",
+  "now": "work-snip",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A knife slices food",
+  "sound": "a quick slice on a board",
+  "status": "planned",
+  "now": "work-slice",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Flasks are handled",
+  "sound": "glass clinking",
+  "status": "planned",
+  "now": "work-glass",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Chains or shackles are handled",
+  "sound": "chain links rattling",
+  "status": "planned",
+  "now": "work-chain",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Water is splashed or washed in",
+  "sound": "a splash",
+  "status": "planned",
+  "now": "work-splash",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A mage works a spell",
+  "sound": "a soft shimmer of magic",
+  "status": "planned",
+  "now": "work-magic",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A priest prays or blesses",
+  "sound": "a pure soft chime",
+  "status": "planned",
+  "now": "work-holy",
+  "loop": false,
+  "source": "sound.md:94"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A saw goes back and forth",
+  "sound": "sawing wood",
+  "status": "planned",
+  "now": "work-saw",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Something is scrubbed or washed",
+  "sound": "a brush scrubbing",
+  "status": "planned",
+  "now": "work-scrub",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A hide or board is scraped",
+  "sound": "a blade scraping",
+  "status": "planned",
+  "now": "work-scrape",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A mortar or grindstone turns",
+  "sound": "stone grinding",
+  "status": "planned",
+  "now": "work-grind",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A crank or wheel is turned",
+  "sound": "a creaking crank",
+  "status": "planned",
+  "now": "work-crank",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A pot or vat is stirred",
+  "sound": "slow stirring in thick liquid",
+  "status": "planned",
+  "now": "work-stir",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Cloth is folded, sewn or shaken",
+  "sound": "fabric rustling",
+  "status": "planned",
+  "now": "work-cloth",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Papers are sorted, pages turned",
+  "sound": "paper rustling",
+  "status": "planned",
+  "now": "work-paper",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Plants are tended or picked",
+  "sound": "leaves rustling",
+  "status": "planned",
+  "now": "work-leaves",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A quill writes",
+  "sound": "a quill scratching",
+  "status": "planned",
+  "now": "work-write",
+  "loop": false,
+  "source": "sound.md:95"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Something is poured",
+  "sound": "liquid pouring in a steady stream",
+  "status": "planned",
+  "now": "work-pour",
+  "loop": true,
+  "source": "sound.md:96",
+  "note": "NO REAL FILE: only takes of about a second; needs a loop that runs"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A fire or burner is tended",
+  "sound": "a burning flame",
+  "status": "planned",
+  "now": "work-fire",
+  "loop": true,
+  "source": "sound.md:96",
+  "note": "NO REAL FILE: only takes of about a second; needs a loop that runs"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A lute or harp is played",
+  "sound": "plucked strings, a little tune",
+  "status": "planned",
+  "now": "work-strings",
+  "loop": true,
+  "source": "sound.md:96",
+  "note": "NO REAL FILE: only takes of about a second; needs a loop that runs"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "A horn or flute is played",
+  "sound": "a horn or flute, a little tune",
+  "status": "planned",
+  "now": "work-horn",
+  "loop": true,
+  "source": "sound.md:96",
+  "note": "NO REAL FILE: only takes of about a second; needs a loop that runs"
+ },
+ {
+  "where": "Fort: people resting",
+  "moment": "Somebody sleeps",
+  "sound": "quiet snoring",
+  "status": "planned",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:98",
+  "note": "NO FILE YET: a word in the rules, no recording"
+ },
+ {
+  "where": "Fort: people resting",
+  "moment": "Somebody cries",
+  "sound": "soft sobbing",
+  "status": "planned",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:98",
+  "note": "NO FILE YET: a word in the rules, no recording"
+ },
+ {
+  "where": "Fort: people resting",
+  "moment": "Somebody laughs",
+  "sound": "a short laugh",
+  "status": "planned",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:98",
+  "note": "NO FILE YET: a word in the rules, no recording"
+ },
+ {
+  "where": "Fort: people resting",
+  "moment": "Somebody sings",
+  "sound": "a hummed or sung line",
+  "status": "planned",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:98",
+  "note": "NO FILE YET: a word in the rules, no recording"
+ },
+ {
+  "where": "Fort: people resting",
+  "moment": "Somebody eats",
+  "sound": "chewing, a spoon in a bowl",
+  "status": "planned",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:98",
+  "note": "NO FILE YET: a word in the rules, no recording"
+ },
+ {
+  "where": "Fort: people resting",
+  "moment": "Somebody drinks",
+  "sound": "a gulp, a mug set down",
+  "status": "planned",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:98",
+  "note": "NO FILE YET: a word in the rules, no recording"
+ },
+ {
+  "where": "Fort: people resting",
+  "moment": "Somebody is angry",
+  "sound": "a low growl or grumble",
+  "status": "planned",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:98",
+  "note": "NO FILE YET: a word in the rules, no recording"
+ },
+ {
+  "where": "Fort: people resting",
+  "moment": "Somebody is tired or sad",
+  "sound": "a tired sigh",
+  "status": "planned",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:98",
+  "note": "NO FILE YET: a word in the rules, no recording"
+ },
+ {
+  "where": "Fort: people at work",
+  "moment": "Somebody talks, teaches or thinks",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:88",
+  "note": "745 of the 6,187 people have such quiet work"
+ },
+ {
+  "where": "Fort: people talking",
+  "moment": "Two people stand and talk, a teacher speaks to a class",
+  "sound": "low wordless murmuring",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:88",
+  "note": "Quiet by rule today; from close by one would expect a murmur"
+ },
+ {
+  "where": "Fort: people walking",
+  "moment": "People walk along the walkways and stairs",
+  "sound": "soft footsteps on wood or stone",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:113, decorations.md:56",
+  "note": "Footsteps are written for quests only"
+ },
+ {
+  "where": "Fort: people walking",
+  "moment": "A thrall or captive walks in shackles",
+  "sound": "light chain links with each step",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "enemy-types.md:35, sound.md:113",
+  "note": "If the steps in the fort get a sound at all"
+ },
+ {
+  "where": "Fort: people walking",
+  "moment": "Newcomers walk in through the Gate",
+  "sound": "steps on gravel, then on the floor",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "place-art.md:98"
+ },
+ {
+  "where": "Fort: people hurt",
+  "moment": "Hurt mercs lie in the Infirmary",
+  "sound": "slow breathing, a quiet groan",
+  "status": "general",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:98, place-art.md:153",
+  "note": "Only the planned sigh, which has no file"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "The cloth falls over the building site",
+  "sound": "heavy cloth dropping",
+  "status": "planned",
+  "now": "build-cloth",
+  "loop": false,
+  "source": "sound.md:105"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "Hammers and a saw work behind the cloth",
+  "sound": "busy hammering and sawing",
+  "status": "planned",
+  "now": "build-tools",
+  "loop": false,
+  "source": "sound.md:106, particles.md:439"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "The cloth is blown out and whipped away",
+  "sound": "a big cloth snapping off",
+  "status": "planned",
+  "now": "build-off",
+  "loop": false,
+  "source": "sound.md:107"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "A new room, floor or roof lands in a cloud of dust",
+  "sound": "a heavy wooden and stone thud",
+  "status": "planned",
+  "now": "build-land",
+  "loop": false,
+  "source": "sound.md:108, particles.md:440"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "The old roofs squash flat before the new room springs up",
+  "sound": "a squeezed creak, then a springy pop",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "concept-art.md:958"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "Pickaxes strike the rock face",
+  "sound": "picks on stone",
+  "status": "planned",
+  "now": "work-pick",
+  "loop": false,
+  "source": "sound.md:109, particles.md:441"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "The earth cracks and bursts out",
+  "sound": "earth and rubble tumbling",
+  "status": "planned",
+  "now": "build-earth",
+  "loop": false,
+  "source": "sound.md:109"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "The new room stands finished",
+  "sound": "a proud little fanfare",
+  "status": "general",
+  "now": "level-up",
+  "loop": false,
+  "source": "sound.md:101",
+  "note": "The same tune as a merc's new level"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "A room rises to a better tier and glints",
+  "sound": "building, then a richer, brighter flourish",
+  "status": "general",
+  "now": "build-tools, level-up",
+  "loop": false,
+  "source": "particles.md:442",
+  "note": "The same tune for tier 2 and tier 6"
+ },
+ {
+  "where": "Fort: building",
+  "moment": "A building is moved: cloths fall over the old place and the new one",
+  "sound": "two cloths dropping, a rumble under them, both pulled away",
+  "status": "planned",
+  "now": "build-cloth, build-off",
+  "loop": false,
+  "source": "concept-art.md:960, sound.md:105-107",
+  "note": "Claude reads it as the same sounds; the move itself has none"
+ },
+ {
+  "where": "Fort: decorating",
+  "moment": "You set down a decoration",
+  "sound": "a thing put down on the floor: wood, stone, metal or glass",
+  "status": "general",
+  "now": "assign",
+  "loop": false,
+  "source": "particles.md:443, sound.md:32",
+  "note": "The same sound as giving somebody a job"
+ },
+ {
+  "where": "Fort: decorating",
+  "moment": "You flip a decoration left or right",
+  "sound": "a quick turn and a small knock",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "decorations.md:96"
+ },
+ {
+  "where": "Fort: decorating",
+  "moment": "A wall turns into a plain wall as something is put before it",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "decorations.md:12",
+  "note": "Happens together with the setting down"
+ },
+ {
+  "where": "Fort: people hurt",
+  "moment": "Captives sit in their pens, thralls in their cells",
+  "sound": "chains shifting, a low murmur, a cough",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "place-art.md:60, 153-165",
+  "note": "Prison, Captive Market; only the plain work and calm sounds of single people exist"
+ },
+ {
+  "where": "Fort: animals in the rooms",
+  "moment": "A chained guard dog in the punishment yard",
+  "sound": "a chain dragging, a warning growl",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "place-rooms.md:921"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Rain draws rings on the lakes",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "land-and-sky.md:131",
+  "note": "The rain is heard"
+ },
+ {
+  "where": "Fort: the land outside",
+  "moment": "Water and falls freeze in winter",
+  "sound": "the falls fall silent, ice creaks",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:131, particles.md:522",
+  "note": "A waterfall sound must stop in winter"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "A torch, fire bowl or burning statue burns",
+  "sound": "a lively fire crackling",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:118",
+  "note": "Decorations: Standing Torch, Burning Black Armor, Fire Basket, Serpent Fire Bowl, Devil’s Fire Bowl, Hooded Figure, Silver Torch Arm, Orc War Banner, Goblin War Drum, Flaming Greatsword, Demon Lord’s Skull, Sun Bearer, Bronze Bull, Endless Campfire, Fox Spirit. room-fire could serve; the spirit and blue fires softer and stranger"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "A stove burns behind its little door",
+  "sound": "a muffled fire in iron, a kettle starting to sing",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:136",
+  "note": "Decorations: Green Tiled Stove, Iron Winter Stove"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The phoenix sits burning on its perch",
+  "sound": "fire with slow wing beats, a soft bird call",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:273",
+  "note": "Decorations: Phoenix"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The balloon floats over its little fire",
+  "sound": "a small burner puffing",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:240",
+  "note": "Decorations: Patchwork Balloon"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Candles and small lamps flicker",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:120",
+  "note": "Decorations: Three Candles, Brass Oil Lamp, Iron Lantern, Barrel Table, Giant Candle, Vampire Candelabra, Pumpkin Tower, Bone Candle Stand, Candle Peacock, Stone Knight, Glass Swans, Glass Dragon Lamp, Traveler’s Coat Stand. Too small to hear"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Crystal drops hang from the candelabra",
+  "sound": "a tiny glass tinkle now and then",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "decorations.md:137",
+  "note": "Decorations: Crystal Candelabra"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The tea urn or teapot steams",
+  "sound": "a gentle simmer",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:139",
+  "note": "Decorations: Copper Tea Urn, Tea Table. room-steam could serve"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Three dragons breathe fire under a bubbling cauldron",
+  "sound": "thick bubbling over a roaring flame",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:270",
+  "note": "Decorations: Dragon Cauldron"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Coloured liquids bubble in glass",
+  "sound": "small glassy bubbling",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:154",
+  "note": "Decorations: Potion Shelf, Philosopher’s Stone. room-bubbles could serve"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "A slime moves in its bowl",
+  "sound": "a wet, slow squelch",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "decorations.md:188",
+  "note": "Decorations: Slime Bowl"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Fish swim in a glass bowl",
+  "sound": "a few soft bubbles",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:261",
+  "note": "Decorations: Red Fish Bowl"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Foam runs over the drinking horn",
+  "sound": "beer foam fizzing",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:147",
+  "note": "Decorations: Great Drinking Horn"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The little water wheel turns",
+  "sound": "a wooden wheel creaking, water on paddles",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:138",
+  "note": "Decorations: Little Water Wheel. Its moving water was asked for by the designer"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Water runs in a fountain or over stones",
+  "sound": "a small fountain splashing",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:203",
+  "note": "Decorations: Gargoyle Fountain, Fountain of Life, Giant Pearl Shell, Balanced Stones. room-water could serve"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "A tiny waterfall runs off the floating island",
+  "sound": "a thin high waterfall and a little wind",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:259",
+  "note": "Decorations: Floating Island"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Wine runs down from cup to cup",
+  "sound": "liquid trickling into silver cups",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:249",
+  "note": "Decorations: Goblet Tower"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Honey or poison drips",
+  "sound": "one slow, thick drop",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "decorations.md:181",
+  "note": "Decorations: Honey Bear, Glass Serpent Cup. room-drips could serve"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "A thunderstorm rages in a bottle",
+  "sound": "tiny thunder and rain behind glass",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:219",
+  "note": "Decorations: Bottled Storm"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Lightning jumps on the machine or staff",
+  "sound": "electric crackling and snaps",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:255",
+  "note": "Decorations: Lightning Machine, Archmage’s Staff. room-arcs could serve"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The small organ plays by itself",
+  "sound": "a soft pipe organ tune",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:233",
+  "note": "Decorations: Golden Organ. It must give way to the game's music"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The music box plays, its lid open",
+  "sound": "a tinkling music box tune",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:256",
+  "note": "Decorations: Silver Music Box. It must give way to the game's music"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The harp of light shimmers",
+  "sound": "a stray harp note now and then",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "decorations.md:281",
+  "note": "Decorations: Harp of Light"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The clock's pendulum swings",
+  "sound": "slow ticking, a chime when the week ends",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:231",
+  "note": "Decorations: Golden Pendulum Clock"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The brass planets stand in their clockwork",
+  "sound": "fine clockwork ticking",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:186",
+  "note": "Decorations: Brass Planets. The planets stand still for now"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The golden sun's rays turn",
+  "sound": "a slow, soft clockwork",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:223",
+  "note": "Decorations: Golden Sunrise"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The little lighthouse's light turns",
+  "sound": "a faint turning gear and far waves",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:234",
+  "note": "Decorations: Little Lighthouse"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The wheel of fortune turns slowly",
+  "sound": "a peg clicking past the pointer",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:149",
+  "note": "Decorations: Wheel of Fortune"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The rocking chair rocks by itself",
+  "sound": "wood creaking back and forth",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:244",
+  "note": "Decorations: Rocking Chair"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The crystal or the sword swings from above",
+  "sound": "a slow faint creak, a glassy ring",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "decorations.md:195",
+  "note": "Decorations: Swinging Crystal, Sword on a Hair"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "A chess piece moves by itself",
+  "sound": "marble sliding on marble",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "decorations.md:224",
+  "note": "Decorations: Marble Chess Table. The pieces stand still for now"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The silver juggler's balls rise and fall",
+  "sound": "a soft note for each ball",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:241",
+  "note": "Decorations: Silver Juggler"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Small birds sit in the blossoming branch",
+  "sound": "songbirds twittering",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:253",
+  "note": "Decorations: Songbird Tree"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The parrot sits on its perch",
+  "sound": "a squawk now and then",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "decorations.md:156",
+  "note": "Decorations: Bright Parrot"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Golden bees circle the hive",
+  "sound": "a light golden hum",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:140",
+  "note": "Decorations: Golden Beehive. room-swarm is too wild for it"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Golden wings flutter",
+  "sound": "small quick wing beats",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "decorations.md:184",
+  "note": "Decorations: Free Golden Bird, Winged Boots"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Ghost lights and mist hover round it",
+  "sound": "a soft ghostly breath, a far whisper",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:192",
+  "note": "Decorations: Haunted Well, Great Violet Eye, Golem’s Hand, Totem Pole"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Blue light whirls in the stone gate",
+  "sound": "a slow swirling hum with small crackles",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:232",
+  "note": "Decorations: Lonely Portal"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Lava or molten gold glows and runs",
+  "sound": "slow glugging, a low rumble",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:185",
+  "note": "Decorations: Little Volcano, Heart of the Mountain. room-lava could serve"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Runes burn red on the giant's axe",
+  "sound": "a low, angry hum",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:286",
+  "note": "Decorations: Giant’s Axe"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The cannon's fuse glows",
+  "sound": "a thin hissing fuse",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:174",
+  "note": "Decorations: Bronze Cannon"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Clouds and snow drift round the little mountain",
+  "sound": "a thin cold wind",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:242",
+  "note": "Decorations: Snowy Mountain"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Cold sinks from the glass sword",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:247",
+  "note": "Decorations: Glass Sword. Light and cold only"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The little ship floats with full sails",
+  "sound": "sailcloth and ropes creaking softly",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:275",
+  "note": "Decorations: Flying Ship"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Glowing sand runs through the hourglass",
+  "sound": "fine sand trickling",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:159",
+  "note": "Decorations: Red Hourglass"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "The theatre light throws its beam",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:202",
+  "note": "Decorations: Spotlight. A buzz would be a modern lamp"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "A great magic showpiece glows",
+  "sound": "a very soft, warm shimmer, only close by",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:150",
+  "note": "Decorations: Five Floating Stars, Three Orbs, Ancient Urn, Jeweled Egg, Nine-Colored Flower, Golden Comet, Star Globe, Emperor’s Crown, Scales of the Star, Greatest Diamond, Bow of Light, Cloak of Northern Lights, Rainbow Prism, Elven Light Tree, Little World Tree, Antlers of the Forest Spirit, Fairy Mushrooms. One shared sound; must not become a drone when several stand together"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Cloth, feathers or branches sway",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:129",
+  "note": "Decorations: Peacock Feather Vase, Golden Tapestry, Company Banner, Nine Flags, Dream Catcher, Feathered Mask, Mossy Willow, Giant Jungle Flower, Moonflower. The movement is tiny"
+ },
+ {
+  "where": "Fort: decorations",
+  "moment": "Statues, treasures, lamps and flowers stand and glint",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "decorations.md:121",
+  "note": "Decorations: Weapon Rack, Suit of Armor, Bronze Hero, Golden Rider, Bandit’s Treasure, Golden Cat, King’s Throne, Three-Gem Necklace, Golden Key, Emerald Clover, Pot of Gold, Golden-Seamed Vase, Silver Owl, Horn of Plenty, Butterfly Tree, Mosaic Lamps, Red Silk Lamp, Black Thorn Lamp, Porcelain Cabinet, Crane Screen, Reading Chair, Iron Hound, Painted Elephant, Painted Tent, Dragon Lanterns, Longship Prow, Brass Fox, Pile of Trunks, Golden Sedan Chair, Brass Telescope, Amber Tiger, Moon Wolf, Marble Angel, Marble Unicorn, Stained-Glass Arch, Pot of Lavender, Flower Column, Clipped Deer Bush, Orange Tree, Vase of Sunflowers, Black Roses, Bunch of Red Roses, Blue Rose, Sword in the Roses, Mountain Pine, Demon’s Perfume. Only light, petals or glints move"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on stone",
+  "sound": "boots on stone",
+  "status": "planned",
+  "now": "step-stone",
+  "loop": false,
+  "source": "sound.md:113, particles.md:423"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on wood",
+  "sound": "boots on boards",
+  "status": "planned",
+  "now": "step-wood",
+  "loop": false,
+  "source": "sound.md:113, particles.md:423"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on metal",
+  "sound": "boots on iron plates",
+  "status": "planned",
+  "now": "step-metal",
+  "loop": false,
+  "source": "sound.md:113, particles.md:423"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on carpet",
+  "sound": "steps on carpet",
+  "status": "planned",
+  "now": "step-cloth",
+  "loop": false,
+  "source": "sound.md:113, particles.md:423"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on dirt",
+  "sound": "boots on earth",
+  "status": "planned",
+  "now": "step-dirt",
+  "loop": false,
+  "source": "sound.md:113, particles.md:424"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on gravel",
+  "sound": "crunching gravel",
+  "status": "planned",
+  "now": "step-gravel",
+  "loop": false,
+  "source": "sound.md:113, particles.md:424"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on sand",
+  "sound": "soft steps in sand",
+  "status": "planned",
+  "now": "step-sand",
+  "loop": false,
+  "source": "sound.md:113, particles.md:425"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on grass",
+  "sound": "brushing grass",
+  "status": "planned",
+  "now": "step-grass",
+  "loop": false,
+  "source": "sound.md:113, particles.md:426"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on mud",
+  "sound": "squelching steps",
+  "status": "planned",
+  "now": "step-mud",
+  "loop": false,
+  "source": "sound.md:113, particles.md:427"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on water",
+  "sound": "splashing steps",
+  "status": "planned",
+  "now": "step-water",
+  "loop": false,
+  "source": "sound.md:113, particles.md:428"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad walks on snow",
+  "sound": "crunching snow",
+  "status": "planned",
+  "now": "step-snow",
+  "loop": false,
+  "source": "sound.md:113, particles.md:429"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad goes on to the next room",
+  "sound": "steps moving off, a light passing sound",
+  "status": "planned",
+  "now": "rustle",
+  "loop": false,
+  "source": "sound.md:126",
+  "note": "One soft rustle for a cave, a ship and a throne room"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "The squad steps from outdoors into a hall or cave",
+  "sound": "the outside shuts away, an echo opens",
+  "status": "general",
+  "now": "rustle",
+  "loop": false,
+  "source": "sound.md:126"
+ },
+ {
+  "where": "Quest: walking",
+  "moment": "Huge or heavy enemies move",
+  "sound": "heavy thudding steps",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:369",
+  "note": "Only the squad's walk has steps"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "Rain lasts for the quest",
+  "sound": "steady rain",
+  "status": "planned",
+  "now": "wx:rain",
+  "loop": true,
+  "source": "sound.md:122, particles.md:402"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "A downpour lasts for the quest",
+  "sound": "drumming rain",
+  "status": "planned",
+  "now": "wx:downpour",
+  "loop": true,
+  "source": "sound.md:122, particles.md:403"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "A thunderstorm lasts for the quest",
+  "sound": "hard rain and wind",
+  "status": "planned",
+  "now": "wx:storm",
+  "loop": true,
+  "source": "sound.md:122, particles.md:404"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "Snow lasts for the quest",
+  "sound": "a muted, soft wind",
+  "status": "planned",
+  "now": "wx:snowfall",
+  "loop": true,
+  "source": "sound.md:122, particles.md:405"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "A blizzard lasts for the quest",
+  "sound": "howling wind",
+  "status": "planned",
+  "now": "wx:blizzard",
+  "loop": true,
+  "source": "sound.md:122, particles.md:406"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "A cold snap lasts for the quest",
+  "sound": "thin icy air, a faint ringing",
+  "status": "planned",
+  "now": "wx:cold",
+  "loop": true,
+  "source": "sound.md:122, particles.md:407"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "Fog lasts for the quest",
+  "sound": "damp, hushed air",
+  "status": "planned",
+  "now": "wx:fog",
+  "loop": true,
+  "source": "sound.md:122, particles.md:408"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "A sandstorm lasts for the quest",
+  "sound": "roaring sand",
+  "status": "planned",
+  "now": "wx:sandstorm",
+  "loop": true,
+  "source": "sound.md:122, particles.md:409"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "Ash falls lasts for the quest",
+  "sound": "dull air, faint patter",
+  "status": "planned",
+  "now": "wx:ashfall",
+  "loop": true,
+  "source": "sound.md:122, particles.md:410"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "Dust blows lasts for the quest",
+  "sound": "dry low wind",
+  "status": "planned",
+  "now": "wx:dusty",
+  "loop": true,
+  "source": "sound.md:122, particles.md:411"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "Smoke drifts lasts for the quest",
+  "sound": "a far fire, thick air",
+  "status": "planned",
+  "now": "wx:smoky",
+  "loop": true,
+  "source": "sound.md:122, particles.md:412"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "Gloom creeps in lasts for the quest",
+  "sound": "a low, uneasy tone",
+  "status": "planned",
+  "now": "wx:gloom",
+  "loop": true,
+  "source": "sound.md:122, particles.md:413"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "Lightning flashes",
+  "sound": "thunder rolling",
+  "status": "planned",
+  "now": "thunder",
+  "loop": false,
+  "source": "sound.md:122",
+  "note": "Only one recording"
+ },
+ {
+  "where": "Quest: weather",
+  "moment": "Rain drips from the edge of a roof while the squad stands under it",
+  "sound": "rain on a roof overhead, drops from the edge",
+  "status": "general",
+  "now": "wx:rain",
+  "loop": true,
+  "source": "sound.md:117, presentation-plan.md:25",
+  "note": "The same loop as in the open"
+ },
+ {
+  "where": "Quest: conditions",
+  "moment": "A Blood Moon rises and its banner drops down",
+  "sound": "a deep, ominous swell and distant howls",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "concept-art.md:365, quests.md:80"
+ },
+ {
+  "where": "Quest: conditions",
+  "moment": "Dread Fog drains the squad's health to half",
+  "sound": "a cold breath sucking life away",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "concept-art.md:365"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Greenskins",
+  "sound": "scrap camps, grunting, drums far off",
+  "status": "planned",
+  "now": "amb:<kind of place>/greenskins",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Vampires",
+  "sound": "an old house at night, bats, wind in curtains",
+  "status": "planned",
+  "now": "amb:<kind of place>/vampires",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Skeletons",
+  "sound": "a silent tomb, dry air, a stone settling",
+  "status": "planned",
+  "now": "amb:<kind of place>/skeletons",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Ghosts",
+  "sound": "cold wind, faint moans",
+  "status": "planned",
+  "now": "amb:<kind of place>/ghosts",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Constructs",
+  "sound": "clockwork, pistons, far hammering",
+  "status": "planned",
+  "now": "amb:<kind of place>/constructs",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Gargoyles",
+  "sound": "wind round old towers, stone creaking",
+  "status": "planned",
+  "now": "amb:<kind of place>/gargoyles",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Spirits",
+  "sound": "a holy grove, chimes, soft breath",
+  "status": "planned",
+  "now": "amb:<kind of place>/spirits",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Slimes",
+  "sound": "wet drips and squelches",
+  "status": "planned",
+  "now": "amb:<kind of place>/slimes",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Demons",
+  "sound": "fire, rumble, far screams",
+  "status": "planned",
+  "now": "amb:<kind of place>/demons",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Cultists",
+  "sound": "low chanting far off, candles",
+  "status": "planned",
+  "now": "amb:<kind of place>/cultists",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Eldritch horrors",
+  "sound": "wrong deep tones, wet whispers",
+  "status": "planned",
+  "now": "amb:<kind of place>/eldritch",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Ensorcelled thralls",
+  "sound": "a rich quiet house, a hypnotic hum",
+  "status": "planned",
+  "now": "amb:<kind of place>/ensorcelled-thralls",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Soldiers",
+  "sound": "an army camp, armour, orders far off",
+  "status": "planned",
+  "now": "amb:<kind of place>/soldiers",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Tribesmen",
+  "sound": "a village in the wild, drums, birds",
+  "status": "planned",
+  "now": "amb:<kind of place>/tribesmen",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Inquisitors",
+  "sound": "a stern abbey, far bells, a pyre",
+  "status": "planned",
+  "now": "amb:<kind of place>/inquisitors",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Insects",
+  "sound": "buzzing, clicking, skittering",
+  "status": "planned",
+  "now": "amb:<kind of place>/insects",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Plants",
+  "sound": "creaking stems, thick leaves",
+  "status": "planned",
+  "now": "amb:<kind of place>/plants",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Mermen",
+  "sound": "sea caves, waves, deep water",
+  "status": "planned",
+  "now": "amb:<kind of place>/mermen",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Beasts",
+  "sound": "the wild, growls far off",
+  "status": "planned",
+  "now": "amb:<kind of place>/beasts",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Dragons",
+  "sound": "a hot cave, slow giant breathing",
+  "status": "planned",
+  "now": "amb:<kind of place>/dragons",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Bandits",
+  "sound": "a woodland camp, a fire, low laughter",
+  "status": "planned",
+  "now": "amb:<kind of place>/bandits",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Slavers",
+  "sound": "chains, cages, a harsh yard",
+  "status": "planned",
+  "now": "amb:<kind of place>/slavers",
+  "loop": true,
+  "source": "sound.md:122",
+  "note": "Ten backgrounds of its own, one for each kind of place"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Catfolk Bazaar",
+  "sound": "an oasis market at dusk, strings, haggling, camels",
+  "status": "general",
+  "now": "amb:<kind of place>/bandits",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the bandits backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Celestials",
+  "sound": "high clear air, far choir-like tones, great wings",
+  "status": "general",
+  "now": "amb:<kind of place>/inquisitors",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the inquisitors backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Devils",
+  "sound": "a grand hell: quills, coins, far furnaces",
+  "status": "general",
+  "now": "amb:<kind of place>/demons",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the demons backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Dragon Throne",
+  "sound": "forges inside a mountain, deep gongs, fire",
+  "status": "general",
+  "now": "amb:<kind of place>/soldiers",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the soldiers backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Eastern Empire",
+  "sound": "a quiet court: bamboo, water, wooden chimes",
+  "status": "general",
+  "now": "amb:<kind of place>/soldiers",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the soldiers backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Elven Woods",
+  "sound": "tall trees in wind, night birds, soft bells",
+  "status": "general",
+  "now": "amb:<kind of place>/tribesmen",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the tribesmen backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Golems",
+  "sound": "a workshop of clay and iron, heavy slow thuds",
+  "status": "general",
+  "now": "amb:<kind of place>/gargoyles",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the gargoyles backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Northern Jarldom",
+  "sound": "a timber hall in snow, sea wind, a feast far off",
+  "status": "general",
+  "now": "amb:<kind of place>/soldiers",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the soldiers backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Orc Horde",
+  "sound": "a war camp: war drums, forges, chains",
+  "status": "general",
+  "now": "amb:<kind of place>/greenskins",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the greenskins backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Southern Isles",
+  "sound": "a harbour: gulls, rigging, taverns",
+  "status": "general",
+  "now": "amb:<kind of place>/bandits",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the bandits backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Western Kingdom",
+  "sound": "a castle yard: horses, banners, church bells",
+  "status": "general",
+  "now": "amb:<kind of place>/soldiers",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the soldiers backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Wolfkin Tribes",
+  "sound": "deep forest, far howls, bone chimes",
+  "status": "general",
+  "now": "amb:<kind of place>/tribesmen",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the tribesmen backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by Zombies",
+  "sound": "a dead village: flies, dragging feet, moans",
+  "status": "general",
+  "now": "amb:<kind of place>/skeletons",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, sound.md:122",
+  "note": "All ten of its places borrow the skeletons backgrounds"
+ },
+ {
+  "where": "Quest: the place around you",
+  "moment": "The squad is in a place held by the Fae",
+  "sound": "a fairy wood: giggles, tiny bells, humming wings",
+  "status": "general",
+  "now": "amb:<kind of place>/unknown",
+  "loop": true,
+  "source": "v6/apps/game/sound/places.json, enemy-types.md:9",
+  "note": "No background of their own: only the ten of the old Unknown type exist"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Lava glows in the room",
+  "sound": "slow glugging",
+  "status": "planned",
+  "now": "room-lava",
+  "loop": true,
+  "source": "sound.md:124, particles.md:36",
+  "note": "One detail a room at most"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "A fire or torches burn",
+  "sound": "crackling fire",
+  "status": "planned",
+  "now": "room-fire",
+  "loop": true,
+  "source": "sound.md:124, particles.md:30",
+  "note": "One detail a room at most"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Water runs or a pool lies there",
+  "sound": "running water",
+  "status": "planned",
+  "now": "room-water",
+  "loop": true,
+  "source": "sound.md:124, particles.md:52",
+  "note": "One detail a room at most"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Steam rises",
+  "sound": "hissing steam",
+  "status": "planned",
+  "now": "room-steam",
+  "loop": true,
+  "source": "sound.md:124, particles.md:34",
+  "note": "One detail a room at most"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Something bubbles",
+  "sound": "bubbling",
+  "status": "planned",
+  "now": "room-bubbles",
+  "loop": true,
+  "source": "sound.md:124, particles.md:57",
+  "note": "One detail a room at most"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Something drips",
+  "sound": "slow drops",
+  "status": "planned",
+  "now": "room-drips",
+  "loop": true,
+  "source": "sound.md:124, particles.md:55",
+  "note": "One detail a room at most"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Flies or wasps swarm",
+  "sound": "buzzing",
+  "status": "planned",
+  "now": "room-swarm",
+  "loop": true,
+  "source": "sound.md:124, particles.md:80",
+  "note": "One detail a room at most"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Lightning jumps on a machine",
+  "sound": "electric crackling",
+  "status": "planned",
+  "now": "room-arcs",
+  "loop": true,
+  "source": "sound.md:124, particles.md:107",
+  "note": "One detail a room at most"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Ghost lights and lost souls swim about",
+  "sound": "faint, airy moans",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:108"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Living darkness seeps from an altar or rift",
+  "sound": "a low dark breathing",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:109"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Cursed signs turn round a thing",
+  "sound": "backwards whispering",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:110"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "A spell, rune or blessing works by itself",
+  "sound": "a soft magical hum",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:106"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Poison vapour or acid curls up",
+  "sound": "a quiet corrosive hiss",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:127"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Bats, crows or gulls cross the room's sky",
+  "sound": "wing beats and calls",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:82"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Snow or cold air falls from ice",
+  "sound": "a faint icy crackle",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:64-65"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Sparks spray from metal or a grindstone",
+  "sound": "a spitting fizz",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:32",
+  "note": "Where a worker makes them, their stroke is heard"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Ash, pollen, petals, leaves, feathers, butterflies, dust in the light, heat in the air",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:35-81",
+  "note": "Too light to be heard"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Little marks over a person: hearts, dizzy stars, sweat, notes",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:116-121",
+  "note": "Drawn signs, not things; the music itself comes from the work sound"
+ },
+ {
+  "where": "Quest: things in a room",
+  "moment": "Most rooms: nothing moves that makes a sound",
+  "sound": "the place's background alone",
+  "status": "silent",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:124",
+  "note": "3,141 of 4,364 rooms name no detail; 1,586 of those had no picture read when it was made"
+ },
+ {
+  "where": "Quest: resting",
+  "moment": "The squad rests at a camp between the stops",
+  "sound": "packs set down, a fire, tired breaths",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:14"
+ },
+ {
+  "where": "Quest: the fallen",
+  "moment": "Dead enemies stay lying and are left behind",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:63"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "The merc walks up to it",
+  "sound": "careful steps closing in",
+  "status": "planned",
+  "now": "check-step",
+  "loop": false,
+  "source": "sound.md:134"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "It burns before anybody touches it: a stove, a pyre, a brazier",
+  "sound": "its own fire crackling",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:124-144, particles.md:519",
+  "note": "Only the room's one detail may be heard today, never the thing itself"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "Water runs by itself: a fountain, a waterfall, a well",
+  "sound": "its own water",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:124-144, particles.md:519",
+  "note": "Only the room's one detail may be heard today, never the thing itself"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "A pot, vat or still steams and bubbles by itself",
+  "sound": "simmering and bubbling",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:124-144, particles.md:519",
+  "note": "Only the room's one detail may be heard today, never the thing itself"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "Something hisses or blows out of a crack: gas, smoke, wind",
+  "sound": "a hissing leak, a hollow wind",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:124-144, particles.md:519",
+  "note": "Only the room's one detail may be heard today, never the thing itself"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "A machine or music box runs by itself",
+  "sound": "ticking, clanking, a broken tune",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:124-144, particles.md:519",
+  "note": "Only the room's one detail may be heard today, never the thing itself"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "A rune, orb or haunted thing glows and whispers",
+  "sound": "a low hum, a whisper",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:124-144, particles.md:519",
+  "note": "Only the room's one detail may be heard today, never the thing itself"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "An animal waits there: a chained wolf, a nest of wasps, a crocodile",
+  "sound": "breathing, a growl, buzzing",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:124-144, particles.md:519",
+  "note": "Only the room's one detail may be heard today, never the thing itself"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "A person waits there: hurt, tied up, begging",
+  "sound": "a groan, a sob, chains moving",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:140, future-todo.md FT-179",
+  "note": "Beside the voice: ropes, chains, hard breathing"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "The merc works on it with hands or tools",
+  "sound": "the tool on the stuff: prying, digging, chopping, pouring, cutting, sneaking",
+  "status": "planned",
+  "now": "act-<action>",
+  "loop": false,
+  "source": "sound.md:135",
+  "note": "18 action sounds, two or three takes each; to be wished again for each thing (FT-180)"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "The merc works magic or prays over it",
+  "sound": "gathering magic; a hushed prayer",
+  "status": "planned",
+  "now": "act-magic, act-pray",
+  "loop": false,
+  "source": "sound.md:135"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "The merc talks it over or threatens",
+  "sound": "a cloak, a step closer, a fist on wood, under the voice",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:139",
+  "note": "Today only the voice"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "The stake is shown before the try",
+  "sound": "a short held breath: what can be won or lost",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:60"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "The spark runs along the bar towards the line",
+  "sound": "a rising sizzle that tightens to the end",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "presentation.md:60, concept-art.md:335, 355"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "It works",
+  "sound": "a bright, clear \"yes\"",
+  "status": "planned",
+  "now": "pass",
+  "loop": false,
+  "source": "sound.md:136"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "It fails: the bar cracks",
+  "sound": "metal cracking, a dull \"no\"",
+  "status": "planned",
+  "now": "fail",
+  "loop": false,
+  "source": "sound.md:136, concept-art.md:355"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "The thing opens, gives way or is mended",
+  "sound": "its own stuff opening: a lid, a gate, leaves parting",
+  "status": "planned",
+  "now": "open-<material>",
+  "loop": false,
+  "source": "sound.md:137",
+  "note": "16 materials; a stove and a pyre answer alike"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "The thing breaks or bites back",
+  "sound": "its own stuff snapping, bursting, slamming",
+  "status": "planned",
+  "now": "shut-<material>",
+  "loop": false,
+  "source": "sound.md:137, concept-art.md:355"
+ },
+ {
+  "where": "Quest: a strange thing to try",
+  "moment": "The changed thing stays changed: a fire out, a gate open, water let loose",
+  "sound": "the old noise stops or a new one runs on",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:520"
+ },
+ {
+  "where": "Quest: what the strange thing gives",
+  "moment": "Gold",
+  "sound": "coins spilling out",
+  "status": "planned",
+  "now": "coins-few, coins-pile",
+  "loop": false,
+  "source": "sound.md:48"
+ },
+ {
+  "where": "Quest: what the strange thing gives",
+  "moment": "Goods",
+  "sound": "a full crate or sack set down",
+  "status": "general",
+  "now": "loot-<rarity>",
+  "loop": false,
+  "source": "sound.md:48, quests.md:81",
+  "note": "Wood, food and cloth all give the same note"
+ },
+ {
+  "where": "Quest: what the strange thing gives",
+  "moment": "A relic",
+  "sound": "a wondrous reveal",
+  "status": "general",
+  "now": "loot-<rarity>",
+  "loop": false,
+  "source": "sound.md:48",
+  "note": "Nothing sets a relic apart from a common piece of the same rarity"
+ },
+ {
+  "where": "Quest: what the strange thing gives",
+  "moment": "A battle item",
+  "sound": "a bottle, blade or scroll picked up",
+  "status": "general",
+  "now": "loot-<rarity>",
+  "loop": false,
+  "source": "sound.md:48"
+ },
+ {
+  "where": "Quest: what the strange thing gives",
+  "moment": "A treasure chest",
+  "sound": "a heavy lid creaking open",
+  "status": "planned",
+  "now": "chest",
+  "loop": false,
+  "source": "sound.md:52",
+  "note": "Won here it is carried home closed: a heavy chest dragged would fit better"
+ },
+ {
+  "where": "Quest: what the strange thing gives",
+  "moment": "Somebody joins: their health bar appears",
+  "sound": "a warm, hopeful rise",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:14"
+ },
+ {
+  "where": "Quest: what the strange thing gives",
+  "moment": "Somebody is captured and bound",
+  "sound": "ropes pulled tight, a chain locked",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:14",
+  "note": "The sound \"captive\" exists for the pens"
+ },
+ {
+  "where": "Quest: what the strange thing gives",
+  "moment": "The whole squad is healed",
+  "sound": "a soft, warm wave",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "quests.md:82",
+  "note": "The sound \"heal\" exists for fights"
+ },
+ {
+  "where": "Quest: what the strange thing gives",
+  "moment": "The next fight becomes easier",
+  "sound": "courage rising, weapons raised",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "quests.md:82",
+  "note": "The sound \"buff\" exists for fights"
+ },
+ {
+  "where": "Quest: what the strange thing does to you",
+  "moment": "The prize is lost: its card tears and turns grey",
+  "sound": "paper tearing, a sad drop",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "concept-art.md:356"
+ },
+ {
+  "where": "Quest: what the strange thing does to you",
+  "moment": "Everybody is hurt",
+  "sound": "a burst that hits the whole squad",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "quests.md:82",
+  "note": "After the breaking sound; the blow itself is silent"
+ },
+ {
+  "where": "Quest: what the strange thing does to you",
+  "moment": "The next fight becomes harder",
+  "sound": "strength draining away",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "quests.md:82",
+  "note": "The sound \"debuff-weaken\" exists for fights"
+ },
+ {
+  "where": "Quest: what the strange thing does to you",
+  "moment": "The one who tried is wounded: the injury slip pops up",
+  "sound": "a blow to the body, a short sting",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "quests.md:82, concept-art.md:357"
+ },
+ {
+  "where": "Quest: what the strange thing does to you",
+  "moment": "The way is shut and the quest ends",
+  "sound": "a gate crashing shut, everything falls silent",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "quests.md:82"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "Enemies stand before the squad and the fight opens",
+  "sound": "a battle cry",
+  "status": "planned",
+  "now": "voice-<kind>-cry",
+  "loop": false,
+  "source": "sound.md:156"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "The boss is shown full screen with name and powers",
+  "sound": "a dark, heavy sting",
+  "status": "general",
+  "now": "cutin",
+  "loop": false,
+  "source": "sound.md:169, presentation.md:72",
+  "note": "The same sound as a merc's big move"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "Each of the boss's powers is stamped on its introduction",
+  "sound": "heavy stamps, one by one",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:72"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "A merc's big move cuts across the screen",
+  "sound": "a fast whoosh and a hit of power",
+  "status": "planned",
+  "now": "cutin",
+  "loop": false,
+  "source": "sound.md:169"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "The fight drags on and enemies begin to hit harder",
+  "sound": "a warning gong, a slow heartbeat",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "combat.md:28"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "The last enemy falls in slow motion",
+  "sound": "the blow stretched, time pulled back",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:70"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "The fight is won",
+  "sound": "a short, proud flourish",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:191",
+  "note": "Today only a happy voice"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "The squad patches itself up after the fight",
+  "sound": "bandages, a small healing breath",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "combat.md:141"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "A fallen merc stands up again",
+  "sound": "a gasp and a warm rise",
+  "status": "planned",
+  "now": "heal",
+  "loop": false,
+  "source": "particles.md:345",
+  "note": "Shares the plain healing sound"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "The whole squad is beaten",
+  "sound": "everything drops away, one low toll",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "combat.md:144"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "The health bar drops and drains; numbers fly up",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:84",
+  "note": "The blow is the sound"
+ },
+ {
+  "where": "Fight: how it runs",
+  "moment": "Kill marks fly to the one who made them",
+  "sound": "a tiny tick",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:77"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "A critical hit",
+  "sound": "a sharp extra crack over the blow",
+  "status": "planned",
+  "now": "crit",
+  "loop": false,
+  "source": "sound.md:163, particles.md:336"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "WEAK is stamped on the hit",
+  "sound": "a bright, crunching extra",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:79-80"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "RESIST is stamped on the hit",
+  "sound": "a dull, blunted knock",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:79-80"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "The blow is blocked",
+  "sound": "metal clanging off a shield",
+  "status": "planned",
+  "now": "hit-metal",
+  "loop": false,
+  "source": "sound.md:160, particles.md:337"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "The blow misses",
+  "sound": "a whiff of air",
+  "status": "planned",
+  "now": "miss",
+  "loop": false,
+  "source": "sound.md:161"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "A huge blow shakes the screen",
+  "sound": "a deep boom under the hit",
+  "status": "general",
+  "now": "land-<weapon> louder",
+  "loop": false,
+  "source": "sound.md:173, presentation.md:69",
+  "note": "Only louder and lower, no boom of its own"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "The struck one is hurled back",
+  "sound": "feet scraping, a body skidding",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "combat.md:18"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "A merc falls",
+  "sound": "a heavy fall, the world muffled",
+  "status": "planned",
+  "now": "merc-downed",
+  "loop": false,
+  "source": "sound.md:166"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "An enemy falls into the dust",
+  "sound": "the body dropping to the ground",
+  "status": "general",
+  "now": "voice-<kind>-hurt, body-<stuff>",
+  "loop": false,
+  "source": "sound.md:165, particles.md:346",
+  "note": "Its hurt cry, only lower; no fall and no death cry of its own"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "The boss falls",
+  "sound": "a huge collapse",
+  "status": "planned",
+  "now": "boss-death",
+  "loop": false,
+  "source": "sound.md:165"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "Coins fly out of a fallen enemy",
+  "sound": "a few coins scattering",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:346",
+  "note": "coins-few exists"
+ },
+ {
+  "where": "Fight: a hit",
+  "moment": "The blow does nothing at all",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "sound.md:162",
+  "note": "By rule"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A sword or curved blade is swung",
+  "sound": "a blade through air, steel in the body",
+  "status": "planned",
+  "now": "swing-blade, land-blade",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A knife stabs",
+  "sound": "a quick thin swish, a stab",
+  "status": "planned",
+  "now": "swing-knife, land-knife",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "An axe is swung",
+  "sound": "a heavy whoosh, a chop",
+  "status": "planned",
+  "now": "swing-axe, land-axe",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A club, hammer or staff strikes",
+  "sound": "a dull heavy crack",
+  "status": "planned",
+  "now": "swing-blunt, land-blunt",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A spear or lance is thrust",
+  "sound": "a fast thrust, a piercing hit",
+  "status": "planned",
+  "now": "swing-spear, land-spear",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "Fists and feet strike",
+  "sound": "a jab, a slap of flesh",
+  "status": "planned",
+  "now": "swing-fists, land-fists",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "Claws rake",
+  "sound": "a tearing swipe",
+  "status": "planned",
+  "now": "swing-claws, land-claws",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "Jaws or a beak bite",
+  "sound": "a snap and a crunch",
+  "status": "planned",
+  "now": "swing-bite, land-bite",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A whip, chain or flail lashes",
+  "sound": "a crack",
+  "status": "planned",
+  "now": "swing-whip, land-whip",
+  "loop": false,
+  "source": "sound.md:150-160",
+  "note": "A heavy chain or flail sounds like a leather whip"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A shield or huge body slams down",
+  "sound": "a crushing thud",
+  "status": "planned",
+  "now": "swing-slam, land-slam",
+  "loop": false,
+  "source": "sound.md:150-160",
+  "note": "Also a shoved shield"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "An arrow is shot",
+  "sound": "a string twang, an arrow striking",
+  "status": "planned",
+  "now": "swing-bow, land-bow",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A crossbow bolt or harpoon is shot",
+  "sound": "a hard mechanical snap, a punch",
+  "status": "planned",
+  "now": "swing-crossbow, land-crossbow",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A gun fires",
+  "sound": "a black-powder bang, a bullet hit",
+  "status": "planned",
+  "now": "swing-gun, land-gun",
+  "loop": false,
+  "source": "sound.md:150-160",
+  "note": "A pistol and a cannon share it"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A knife, star, axe or stone is thrown",
+  "sound": "a spinning throw, a hit",
+  "status": "planned",
+  "now": "swing-throw, land-throw",
+  "loop": false,
+  "source": "sound.md:150-160",
+  "note": "One sound for knife, star, axe, stone, pan and coins"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A bottle or jar is thrown",
+  "sound": "glass breaking, a splash",
+  "status": "planned",
+  "now": "swing-flask, land-flask",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A net or web is thrown",
+  "sound": "cords flying, tangling",
+  "status": "planned",
+  "now": "swing-net, land-net",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A machine strikes or fires",
+  "sound": "gears, a spring, a metal blow",
+  "status": "planned",
+  "now": "swing-machine, land-machine",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A song, horn or bell is the weapon",
+  "sound": "a ringing blast of sound",
+  "status": "planned",
+  "now": "swing-song, land-song",
+  "loop": false,
+  "source": "sound.md:150-160"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "A shot goes out three at a time, or one after the other",
+  "sound": "three quick shots",
+  "status": "general",
+  "now": "swing-<weapon> once",
+  "loop": false,
+  "source": "sprite-columns.md:29, sound.md:158"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "An animal companion or summoned servant attacks",
+  "sound": "the animal itself: paws, a bark, a screech",
+  "status": "general",
+  "now": "swing-bite, land-bite",
+  "loop": false,
+  "source": "particles.md:159, 196",
+  "note": "Hawks, wolves, boars, spirits: no cry of their own"
+ },
+ {
+  "where": "Fight: weapons",
+  "moment": "Fire, water or gas pours out of a mouth or nozzle",
+  "sound": "a long roaring breath",
+  "status": "general",
+  "now": "cast-<element>",
+  "loop": true,
+  "source": "particles.md:157, 188",
+  "note": "A dragon's breath sounds like any fire spell"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Plain force magic is cast and strikes",
+  "sound": "a push of air, a solid hit",
+  "status": "planned",
+  "now": "cast-physical, land-spell-physical",
+  "loop": false,
+  "source": "sound.md:159-160, particles.md:231",
+  "note": "One take each: heard very often"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Fire magic is cast and strikes",
+  "sound": "a whoosh of flame, a burst",
+  "status": "planned",
+  "now": "cast-fire, land-spell-fire",
+  "loop": false,
+  "source": "sound.md:159-160, particles.md:232",
+  "note": "One take each: heard very often"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Frost magic is cast and strikes",
+  "sound": "ice forming, ice shattering",
+  "status": "planned",
+  "now": "cast-frost, land-spell-frost",
+  "loop": false,
+  "source": "sound.md:159-160, particles.md:233",
+  "note": "One take each: heard very often"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Lightning magic is cast and strikes",
+  "sound": "a charge, a thundercrack",
+  "status": "planned",
+  "now": "cast-storm, land-spell-storm",
+  "loop": false,
+  "source": "sound.md:159-160, particles.md:234",
+  "note": "One take each: heard very often"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Dark magic is cast and strikes",
+  "sound": "a sucking, dark whoosh",
+  "status": "planned",
+  "now": "cast-dark, land-spell-dark",
+  "loop": false,
+  "source": "sound.md:159-160, particles.md:235",
+  "note": "One take each: heard very often"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Spirit magic is cast and strikes",
+  "sound": "a clear golden chime",
+  "status": "planned",
+  "now": "cast-spirit, land-spell-spirit",
+  "loop": false,
+  "source": "sound.md:159-160, particles.md:236",
+  "note": "One take each: heard very often"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "The magic gathers before it is sent",
+  "sound": "a short rising charge in the colour of the element",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:156, 229-236"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "A ray of light or magic holds on the enemy",
+  "sound": "a steady, burning beam",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": true,
+  "source": "particles.md:187",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "A wall of water, flame or shadow rolls over them",
+  "sound": "a rolling, growing roar",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:190",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Rings of sound or force spread",
+  "sound": "a widening throb",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:191",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "A cloud of powder, gas or darkness rolls over them",
+  "sound": "a thick, billowing hiss",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:193",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "A column of light, flame or water stands over the enemy",
+  "sound": "a roar from above",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:197",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Roots, ice or bones burst from the ground",
+  "sound": "a run of cracks coming nearer",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:198",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "A giant magic hand or jaws close",
+  "sound": "a crushing grip",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:195",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "A curse is drawn on the enemy and flares",
+  "sound": "a scratched sign, a flare",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:199",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "A rope or thread of magic lashes out",
+  "sound": "a whistling, sticky snap",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:194",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Needles, thorns or splinters fly in a fan",
+  "sound": "a quick rattle of small hits",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:186",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "A lump of mud, ink or water hits",
+  "sound": "a wet splat",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:192",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "Cards, pages or paper charms fly",
+  "sound": "paper slicing the air",
+  "status": "general",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "particles.md:180",
+  "note": "Only the element is heard, not what flies"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "After the hit: a smoking scorch, a last crackle, rime melting",
+  "sound": "a short sizzle or crackle dying away",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:232-236"
+ },
+ {
+  "where": "Fight: magic",
+  "moment": "A burning, frozen, crackling or dark weapon strikes",
+  "sound": "the steel, and a flash of the element on top",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:292",
+  "note": "Only the bare weapon is heard"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "Flesh is struck",
+  "sound": "a dull body hit",
+  "status": "planned",
+  "now": "body-flesh",
+  "loop": false,
+  "source": "sound.md:151, particles.md:246"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "Armour is struck",
+  "sound": "a clang with a body under it",
+  "status": "planned",
+  "now": "body-armour",
+  "loop": false,
+  "source": "sound.md:151, particles.md:250"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "Bones are struck",
+  "sound": "a dry crack and rattle",
+  "status": "planned",
+  "now": "body-bone",
+  "loop": false,
+  "source": "sound.md:151, particles.md:248"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "Stone or clay is struck",
+  "sound": "a chipping knock",
+  "status": "planned",
+  "now": "body-stone",
+  "loop": false,
+  "source": "sound.md:151, particles.md:249"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "A metal body is struck",
+  "sound": "a hollow clang",
+  "status": "planned",
+  "now": "body-metal",
+  "loop": false,
+  "source": "sound.md:151, particles.md:250"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "A shell is struck",
+  "sound": "a brittle crunch",
+  "status": "planned",
+  "now": "body-shell",
+  "loop": false,
+  "source": "sound.md:151, particles.md:251"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "A plant or wooden body is struck",
+  "sound": "splintering, leaves tearing",
+  "status": "planned",
+  "now": "body-plant",
+  "loop": false,
+  "source": "sound.md:151, particles.md:252"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "Slime is struck",
+  "sound": "a wet splat",
+  "status": "planned",
+  "now": "body-slime",
+  "loop": false,
+  "source": "sound.md:151, particles.md:253"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "A ghost or spirit is struck",
+  "sound": "an airy tear",
+  "status": "planned",
+  "now": "body-spirit",
+  "loop": false,
+  "source": "sound.md:151, particles.md:254"
+ },
+ {
+  "where": "Fight: what is struck",
+  "moment": "Rotting flesh is struck",
+  "sound": "a wetter, slower hit",
+  "status": "general",
+  "now": "body-flesh",
+  "loop": false,
+  "source": "particles.md:247",
+  "note": "Zombies and Vampires sound like the living"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "An ogre, troll or orc shouts, is hurt, falls",
+  "sound": "a deep bellow",
+  "status": "planned",
+  "now": "voice-brute-cry, voice-brute-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "An imp, goblin or pixie shouts, is hurt, falls",
+  "sound": "a shrill cackle, a yelp",
+  "status": "planned",
+  "now": "voice-imp-cry, voice-imp-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A zombie or ghoul shouts, is hurt, falls",
+  "sound": "a rotten groan",
+  "status": "planned",
+  "now": "voice-undead-cry, voice-undead-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A ghost shouts, is hurt, falls",
+  "sound": "a hollow wail",
+  "status": "planned",
+  "now": "voice-ghost-cry, voice-ghost-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A demon shouts, is hurt, falls",
+  "sound": "a double, snarling roar",
+  "status": "planned",
+  "now": "voice-demon-cry, voice-demon-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A wolf, bear or boar shouts, is hurt, falls",
+  "sound": "a growl, a yelp",
+  "status": "planned",
+  "now": "voice-beast-cry, voice-beast-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A great bird shouts, is hurt, falls",
+  "sound": "a screech",
+  "status": "planned",
+  "now": "voice-bird-cry, voice-bird-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A snake or lizard shouts, is hurt, falls",
+  "sound": "a hiss",
+  "status": "planned",
+  "now": "voice-reptile-cry, voice-reptile-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A dragon shouts, is hurt, falls",
+  "sound": "an enormous roar",
+  "status": "planned",
+  "now": "voice-dragon-cry, voice-dragon-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A giant insect shouts, is hurt, falls",
+  "sound": "chittering",
+  "status": "planned",
+  "now": "voice-insect-cry, voice-insect-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A walking plant shouts, is hurt, falls",
+  "sound": "a woody groan",
+  "status": "planned",
+  "now": "voice-plant-cry, voice-plant-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A slime shouts, is hurt, falls",
+  "sound": "a gurgle",
+  "status": "planned",
+  "now": "voice-slime-cry, voice-slime-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A skeleton shouts, is hurt, falls",
+  "sound": "rattling jaws and bones",
+  "status": "planned",
+  "now": "voice-bones-cry, voice-bones-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A living statue shouts, is hurt, falls",
+  "sound": "grinding stone",
+  "status": "planned",
+  "now": "voice-stone-cry, voice-stone-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: enemy cries",
+  "moment": "A machine shouts, is hurt, falls",
+  "sound": "a whirring screech, broken gears",
+  "status": "planned",
+  "now": "voice-machine-cry, voice-machine-hurt",
+  "loop": false,
+  "source": "sound.md:152-165",
+  "note": "One cry and one hurt sound for all of them; falling is the hurt cry, lower"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "A heavy attack: a long wind-up, then a huge blow",
+  "sound": "a growing strain, then a heavy hit",
+  "status": "general",
+  "now": "swing-<weapon>, land-<weapon>",
+  "loop": false,
+  "source": "particles.md:267",
+  "note": "Wind-up is silent"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "A quick attack",
+  "sound": "light and fast",
+  "status": "planned",
+  "now": "swing-<weapon>, land-<weapon>",
+  "loop": false,
+  "source": "particles.md:268"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "One sweep goes through two enemies",
+  "sound": "a second hit right after the first",
+  "status": "general",
+  "now": "land-<weapon> once",
+  "loop": false,
+  "source": "particles.md:269",
+  "note": "A blow on several lands once by rule"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "One attack hits every enemy",
+  "sound": "a wide sweep and a row of hits",
+  "status": "general",
+  "now": "land-<weapon> once",
+  "loop": false,
+  "source": "particles.md:270"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "An enemy is stunned: white ring and dizzy stars",
+  "sound": "a ringing knock on the head",
+  "status": "planned",
+  "now": "debuff-stun",
+  "loop": false,
+  "source": "particles.md:271"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "Somebody is weakened: violet haze sinks",
+  "sound": "power sagging away",
+  "status": "planned",
+  "now": "debuff-weaken",
+  "loop": false,
+  "source": "particles.md:272"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "A red mark is stamped over the head",
+  "sound": "a branding stamp",
+  "status": "planned",
+  "now": "debuff-mark",
+  "loop": false,
+  "source": "particles.md:273"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "A shield of light rises",
+  "sound": "a clear, solid hum",
+  "status": "planned",
+  "now": "ward",
+  "loop": false,
+  "source": "particles.md:275",
+  "note": "Guard, the great wall and the quick brace share it"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "The shield is struck and flashes",
+  "sound": "a glassy ring as it holds",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:342"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "The shield breaks or runs out",
+  "sound": "a thin shatter, a fade",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:342"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "A ring of thorns answers the blow",
+  "sound": "quick sharp spikes, a sting",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:276",
+  "note": "The spikes ability; the enemy trait has its own row"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "Somebody is healed",
+  "sound": "a warm, green shimmer",
+  "status": "planned",
+  "now": "heal",
+  "loop": false,
+  "source": "particles.md:277"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "A thread of light runs to a friend first",
+  "sound": "a soft gliding note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:277",
+  "note": "Heal, ward and empower send it"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "One merc rallies the others: gold streaks rise",
+  "sound": "a rousing horn, courage rising",
+  "status": "planned",
+  "now": "buff",
+  "loop": false,
+  "source": "particles.md:279"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "Inspire or empower: a friend grows stronger",
+  "sound": "a bright lift",
+  "status": "planned",
+  "now": "buff",
+  "loop": false,
+  "source": "particles.md:280"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "A finishing blow on a badly hurt enemy",
+  "sound": "a cruel, final cut",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:281",
+  "note": "The burst grows the more hurt they are"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "Red steam: somebody goes berserk",
+  "sound": "a growl of rage, a pounding heart",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:282",
+  "note": "Stronger with every wound"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "Life is drunk: red drops fly back",
+  "sound": "a wet, sucking pull",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:294",
+  "note": "The leeching weapon power"
+ },
+ {
+  "where": "Fight: abilities",
+  "moment": "A weapon drips poison",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:293",
+  "note": "The poison is heard when it takes hold"
+ },
+ {
+  "where": "Fight: lasting harm",
+  "moment": "Poison takes hold",
+  "sound": "a sick, bubbling hiss",
+  "status": "planned",
+  "now": "debuff-poison",
+  "loop": false,
+  "source": "sound.md:167, particles.md:274"
+ },
+ {
+  "where": "Fight: lasting harm",
+  "moment": "Somebody bleeds on",
+  "sound": "slow wet drops",
+  "status": "general",
+  "now": "debuff-poison",
+  "loop": false,
+  "source": "particles.md:338, sound.md:167",
+  "note": "All six kinds of harm use the poison sound"
+ },
+ {
+  "where": "Fight: lasting harm",
+  "moment": "Somebody burns on",
+  "sound": "clinging flames",
+  "status": "general",
+  "now": "debuff-poison",
+  "loop": false,
+  "source": "particles.md:338, sound.md:167",
+  "note": "All six kinds of harm use the poison sound"
+ },
+ {
+  "where": "Fight: lasting harm",
+  "moment": "Somebody freezes",
+  "sound": "ice creeping",
+  "status": "general",
+  "now": "debuff-poison",
+  "loop": false,
+  "source": "particles.md:338, sound.md:167",
+  "note": "All six kinds of harm use the poison sound"
+ },
+ {
+  "where": "Fight: lasting harm",
+  "moment": "Lightning crackles over somebody",
+  "sound": "small shocks",
+  "status": "general",
+  "now": "debuff-poison",
+  "loop": false,
+  "source": "particles.md:338, sound.md:167",
+  "note": "All six kinds of harm use the poison sound"
+ },
+ {
+  "where": "Fight: lasting harm",
+  "moment": "Darkness withers somebody",
+  "sound": "a dry, dark rasp",
+  "status": "general",
+  "now": "debuff-poison",
+  "loop": false,
+  "source": "particles.md:338, sound.md:167",
+  "note": "All six kinds of harm use the poison sound"
+ },
+ {
+  "where": "Fight: lasting harm",
+  "moment": "A golden brand burns somebody",
+  "sound": "a searing holy ring",
+  "status": "general",
+  "now": "debuff-poison",
+  "loop": false,
+  "source": "particles.md:338, sound.md:167",
+  "note": "All six kinds of harm use the poison sound"
+ },
+ {
+  "where": "Fight: lasting harm",
+  "moment": "The harm bites again each second",
+  "sound": "a tiny, soft repeat of its own sound",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "combat.md:153"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Regenerating: green sparkles heal it all the time",
+  "sound": "a soft, uncanny knitting",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:356",
+  "note": "At most a faint loop: it heals every second"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Vampiric: it drinks from the one it hits",
+  "sound": "a wet, hungry pull",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:357"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Evasive: it slips the blow and leaves an afterimage",
+  "sound": "a quick ghostly swish",
+  "status": "general",
+  "now": "miss",
+  "loop": false,
+  "source": "particles.md:358",
+  "note": "Its dodge is a hit cut down, not a miss"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Thorns: your own blow hurts you",
+  "sound": "thorns snapping back",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:359"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Mirrored: a glassy pane throws the spell back",
+  "sound": "a glassy \"ting\", the spell bouncing",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:360"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Volatile: it glows, swells and explodes as it dies",
+  "sound": "a hiss building up, then a blast",
+  "status": "planned",
+  "now": "bomb",
+  "loop": false,
+  "source": "particles.md:361",
+  "note": "The blast is planned, the warning before it is not"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Ethereal: the weapon passes half through",
+  "sound": "a hollow, airy whoosh",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:362"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Venomous: its hit poisons",
+  "sound": "the sick hiss",
+  "status": "planned",
+  "now": "debuff-poison",
+  "loop": false,
+  "source": "particles.md:363"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Ambush: shadow hands hold the squad",
+  "sound": "hands bursting from the ground, a gasp",
+  "status": "general",
+  "now": "debuff-weaken",
+  "loop": false,
+  "source": "particles.md:364",
+  "note": "A trap springing deserves its own"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Boss: a slow dark-red ring under it",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:365",
+  "note": "Its introduction and its fall are heard"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Undying: it rises again in violet flame",
+  "sound": "a dead breath drawn in, flame lighting",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:366"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Ironclad: sparks on every hit",
+  "sound": "a hard clang",
+  "status": "planned",
+  "now": "hit-metal",
+  "loop": false,
+  "source": "particles.md:367"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Frenzied: red steam from its head",
+  "sound": "a frenzied snarl",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:368"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Herculean: the ground cracks under its steps",
+  "sound": "quaking footsteps",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:369"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Fire-, frost- or storm-touched: its weapon glows and strikes",
+  "sound": "the element on top of the blow",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:370"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Iron-, hex- or radiant-skinned: a thin shine",
+  "sound": "a duller hit against the skin",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:371"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "The enemies come as a swarm of five",
+  "sound": "many feet, many small cries",
+  "status": "general",
+  "now": "voice-<kind>-cry",
+  "loop": false,
+  "source": "combat.md:103"
+ },
+ {
+  "where": "Fight: enemy traits",
+  "moment": "Your item breaks the trait: its ghostly skin shatters, its sign splits",
+  "sound": "glass bursting, a curse snapping",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "concept-art.md:363"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The climbing rope is used before a test",
+  "sound": "a rope thrown and pulled tight",
+  "status": "general",
+  "now": "rustle",
+  "loop": false,
+  "source": "particles.md:381",
+  "note": "The same rustle as changing rooms"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The map is used before a test",
+  "sound": "a map unfolded",
+  "status": "general",
+  "now": "rustle",
+  "loop": false,
+  "source": "particles.md:381",
+  "note": "The same rustle as changing rooms"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The whetstone sharpens the weapon",
+  "sound": "steel on a whetstone",
+  "status": "planned",
+  "now": "work-grind",
+  "loop": false,
+  "source": "particles.md:382"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The padded jack is put on",
+  "sound": "thick cloth and buckles",
+  "status": "planned",
+  "now": "work-cloth",
+  "loop": false,
+  "source": "particles.md:383"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "A healing draught is drunk",
+  "sound": "a cork, a gulp, a warm shimmer",
+  "status": "general",
+  "now": "heal",
+  "loop": false,
+  "source": "particles.md:384",
+  "note": "No bottle, no drinking"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "Smelling salts bring the fallen round",
+  "sound": "a sniff, a cough, a start",
+  "status": "general",
+  "now": "heal",
+  "loop": false,
+  "source": "particles.md:385",
+  "note": "No sniff"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "A coating is put on the weapon",
+  "sound": "a brush, a sticky drip, a faint fizz",
+  "status": "general",
+  "now": "debuff-poison",
+  "loop": false,
+  "source": "particles.md:386",
+  "note": "Venom, Corrosive, Soulbane, Melting: all as poison"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "A rite, ward or charm closes round the squad",
+  "sound": "signs closing like a lock",
+  "status": "planned",
+  "now": "ward",
+  "loop": false,
+  "source": "particles.md:387",
+  "note": "Withering rite, Null ward, Vigil charm"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "A ward scroll opens a pane against fire, frost or storm",
+  "sound": "parchment, then a wall of its element",
+  "status": "planned",
+  "now": "ward",
+  "loop": false,
+  "source": "particles.md:388"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The scroll's pane stops a hit",
+  "sound": "the element breaking on glass",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "particles.md:388"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The shrapnel bomb flies and bursts",
+  "sound": "a fuse, a bang, iron rain",
+  "status": "planned",
+  "now": "bomb",
+  "loop": false,
+  "source": "particles.md:389",
+  "note": "The fuse in the air is silent"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The spirit bomb bursts in gold light",
+  "sound": "a bell-like blast of light",
+  "status": "general",
+  "now": "bomb",
+  "loop": false,
+  "source": "particles.md:389",
+  "note": "Same bang as iron"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The dark bomb bursts in purple smoke",
+  "sound": "an imploding, dark blast",
+  "status": "general",
+  "now": "bomb",
+  "loop": false,
+  "source": "particles.md:389",
+  "note": "Same bang as iron"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The scroll against the undead sends a beam of gold",
+  "sound": "a great holy chord",
+  "status": "planned",
+  "now": "cast-spirit",
+  "loop": false,
+  "source": "particles.md:390"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "The chilling elixir sinks on the enemies",
+  "sound": "frost creeping down",
+  "status": "planned",
+  "now": "cast-frost",
+  "loop": false,
+  "source": "particles.md:391"
+ },
+ {
+  "where": "Fight: battle items",
+  "moment": "Blinding smoke rolls over the enemies",
+  "sound": "a pop and a thick hiss, no blast",
+  "status": "general",
+  "now": "bomb",
+  "loop": false,
+  "source": "particles.md:392",
+  "note": "An explosion is wrong for a smoke pot"
+ },
+ {
+  "where": "Quest: its big moments",
+  "moment": "A faction's envoy stands there with the banner planted",
+  "sound": "a pole driven into the ground, cloth unfurling",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:20, concept-art.md:364",
+  "note": "Only the talk is seen"
+ },
+ {
+  "where": "Quest: its big moments",
+  "moment": "The squad shouts and marches out",
+  "sound": "a shout, marching, a cheer",
+  "status": "planned",
+  "now": "send-off",
+  "loop": false,
+  "source": "sound.md:51, presentation.md:44"
+ },
+ {
+  "where": "Quest: its big moments",
+  "moment": "The poster is stamped SENT",
+  "sound": "a heavy stamp",
+  "status": "planned",
+  "now": "stamp",
+  "loop": false,
+  "source": "presentation.md:44, sound.md:51"
+ },
+ {
+  "where": "Quest: its big moments",
+  "moment": "Loot pops out and flies into the bag",
+  "sound": "a pop, a landing",
+  "status": "planned",
+  "now": "loot-<rarity>, coins-few",
+  "loop": false,
+  "source": "sound.md:48"
+ },
+ {
+  "where": "Quest: its big moments",
+  "moment": "The quest is won: a red banner, the hoard lights the hall",
+  "sound": "a triumphant flourish",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "concept-art.md:358, presentation.md:20",
+  "note": "The homecoming tune comes only later, at home"
+ },
+ {
+  "where": "Quest: its big moments",
+  "moment": "The boss's hoard opens",
+  "sound": "a great chest, gold pouring",
+  "status": "planned",
+  "now": "chest",
+  "loop": false,
+  "source": "sound.md:52"
+ },
+ {
+  "where": "Quest: its big moments",
+  "moment": "The squad stands in the Gate, home again",
+  "sound": "a warm welcome",
+  "status": "planned",
+  "now": "homecoming",
+  "loop": false,
+  "source": "sound.md:51, land-and-sky.md:63"
+ },
+ {
+  "where": "Quest: its big moments",
+  "moment": "Behind the open Gate the land and the weather of the hour",
+  "sound": "the outside air, wind, rain beyond the gate",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "land-and-sky.md:63-97",
+  "note": "Not said whether the land is heard on this screen"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "A new level, a skill grows: gold streaks rise",
+  "sound": "a rising fanfare",
+  "status": "planned",
+  "now": "level-up",
+  "loop": false,
+  "source": "particles.md:453"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "Coins fly from a thing to the counter",
+  "sound": "a stream of coins",
+  "status": "planned",
+  "now": "coins-few, coins-pile",
+  "loop": false,
+  "source": "particles.md:454",
+  "note": "The effects page calls it \"coins\", a sound that does not exist"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "A goal is finished: confetti",
+  "sound": "a small party: a pop and paper raining",
+  "status": "general",
+  "now": "pass",
+  "loop": false,
+  "source": "particles.md:455",
+  "note": "The same sound as a passed test on a quest"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "A chest opens in the light of its stars",
+  "sound": "a lid, light streaming out",
+  "status": "planned",
+  "now": "chest, loot-<stars>",
+  "loop": false,
+  "source": "particles.md:456"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "A cover bursts off an unknown",
+  "sound": "cloth, cage, rope or chain bursting",
+  "status": "planned",
+  "now": "cover-burst-<stuff>",
+  "loop": false,
+  "source": "particles.md:457"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "The week's paper unfurls",
+  "sound": "a big sheet of paper unrolling",
+  "status": "planned",
+  "now": "paper",
+  "loop": false,
+  "source": "particles.md:458"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "A stamp comes down on paper",
+  "sound": "a firm stamp",
+  "status": "planned",
+  "now": "stamp",
+  "loop": false,
+  "source": "particles.md:459"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "A name is signed",
+  "sound": "a quill scratching a signature",
+  "status": "general",
+  "now": "stamp",
+  "loop": false,
+  "source": "particles.md:459",
+  "note": "A stamp is not a pen; work-write exists"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "Two people become a couple: hearts",
+  "sound": "a sweet little tune, two hearts",
+  "status": "general",
+  "now": "heal",
+  "loop": false,
+  "source": "particles.md:460",
+  "note": "The fight's healing sound"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "Somebody leaves: petals sink",
+  "sound": "a soft, sad falling line",
+  "status": "general",
+  "now": "fail",
+  "loop": false,
+  "source": "particles.md:461",
+  "note": "The quest's failed-test sound; \"farewell\" exists in the report"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "Somebody dies: petals sink",
+  "sound": "one low bell, silence",
+  "status": "general",
+  "now": "fail",
+  "loop": false,
+  "source": "particles.md:461",
+  "note": "Far too small for a death"
+ },
+ {
+  "where": "Everywhere: big moments",
+  "moment": "A raid is coming: smoke and embers at the edge",
+  "sound": "a war horn and alarm bell",
+  "status": "general",
+  "now": "thunder",
+  "loop": false,
+  "source": "particles.md:462",
+  "note": "The storm's thunder: in a storm it cannot be told apart"
+ },
+ {
+  "where": "Raid on the fort",
+  "moment": "The raiders break in and the fight stands in your own hall",
+  "sound": "a door smashed, shouts in the halls",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "presentation.md:21, sound.md:118"
+ },
+ {
+  "where": "Raid on the fort",
+  "moment": "The hall itself during the fight",
+  "sound": "the room's fire, alarm and shouting far off",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "sound.md:118",
+  "note": "By rule no background plays in a raid at home"
+ },
+ {
+  "where": "Reveal hall: opening an unknown",
+  "moment": "The hall while you wait: candles, lamps, moonlight",
+  "sound": "a hushed hall, candle flames",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:526-535",
+  "note": "Six halls, humble to legendary"
+ },
+ {
+  "where": "Reveal hall: opening an unknown",
+  "moment": "The highest hall: light runs up the runes, two orbs breathe",
+  "sound": "a slow magical hum, sparks",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "particles.md:536"
+ }
+]

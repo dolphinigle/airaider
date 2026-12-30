@@ -1,0 +1,3442 @@
+[
+ {
+  "where": "Newspaper: front page",
+  "moment": "Raiders are coming: the urgent story, stamped BREAKING",
+  "sound": "an alarm bell, a distant war horn",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:41",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "Debt collectors are coming: the urgent story",
+  "sound": "a hard fist on a gate, marching boots, a purse shaken",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:41",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "A captive or thrall has run away: the urgent story",
+  "sound": "a chain snapping, running feet, a watchman's whistle",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:41",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "The red BREAKING stamp on an urgent story",
+  "sound": "a big wooden stamp banged on paper",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:226",
+  "note": "the stamp sound exists but is only planned for a quest that is sent"
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "The raiders came because nobody stopped them: gold is taken, Morale falls",
+  "sound": "a door smashed in, coins swept away, shouting",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:42",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "The debt collectors took what they came for",
+  "sound": "coins counted into an iron box, the lid shut",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:199",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "Last week to fight off the raiders",
+  "sound": "a warning bell, once, low",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:193",
+  "note": ""
+ },
+ {
+  "where": "Quest board",
+  "moment": "A raid card, a debt card or a runaway card is pinned beside the ordinary quests",
+  "sound": "a knife or nail driven into the board",
+  "status": "general",
+  "now": "poster",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:145",
+  "note": "only picking a quest is planned, not an urgent one arriving"
+ },
+ {
+  "where": "Raid at the fort",
+  "moment": "The raiders fight in the fort's own rooms",
+  "sound": "the alarm bell far off, shouts and running behind the walls, the fort's own weather",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/v6-modules/Quests.md:241",
+  "note": "today steps only: \"no location background plays\""
+ },
+ {
+  "where": "Raid at the fort",
+  "moment": "The raid is beaten off",
+  "sound": "a cheer in the yard, weapons banged on shields",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:195",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "The runaway is caught and brought back",
+  "sound": "a chain and a cell door locked",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:204",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "The runaway got away for good",
+  "sound": "a gate creaking open, steps fading out",
+  "status": "planned",
+  "now": "farewell",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:204",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "A good story of the week is opened",
+  "sound": "a short bright phrase, larger with its stars",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:165",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "A bad story of the week is opened",
+  "sound": "a short dark phrase, larger with its stars",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:165",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "The story brings gold",
+  "sound": "coins dropped into a purse",
+  "status": "planned",
+  "now": "coins-few",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:136",
+  "note": "by the rule \"gold always sounds as coins\"; not named for stories"
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "The story takes gold",
+  "sound": "coins spilling and rolling away",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:136",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "The story brings goods",
+  "sound": "a full crate set down",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:136",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "The story takes goods: spoiled, stolen, burnt",
+  "sound": "a crate breaking, things rolling off",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:136",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "The story gives a covered recruit, captive, relic or treasure chest",
+  "sound": "something heavy and hidden set down, a cloth settling",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:142",
+  "note": "which one it is may be heard, never how good"
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "The story gives an item or a healing potion",
+  "sound": "a small glass or book put on a table",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:143",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "A building works better or worse for some weeks",
+  "sound": "better: tools ringing fast; worse: a machine grinding to a halt",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:66",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "Spirits rise or fall through the story",
+  "sound": "rise: a murmur turning into laughter; fall: a sigh through a room",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:139",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "A need is free for a while: a feast, free drink",
+  "sound": "mugs knocked together, a table being laid",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:138",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "Two people become friends, rivals or lovers through the story",
+  "sound": "friends: a hand clasp; rivals: a glove thrown down; lovers: a soft chime",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:140",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: a story",
+  "moment": "The Embassy, Warehouse, Prison or Hostel opens its doors",
+  "sound": "double doors opened, a small crowd clapping",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:49",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "What a story brought runs out after its weeks",
+  "sound": "",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:40",
+  "note": "nothing is shown; the next paper covers it"
+ },
+ {
+  "where": "Fort",
+  "moment": "A new season begins",
+  "sound": "spring: birds and dripping water; summer: crickets; autumn: wind in dry leaves; winter: a cold gust",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Calendar.md:37",
+  "note": "the background loop changes only for winter"
+ },
+ {
+  "where": "Fort",
+  "moment": "The first snow, winter begins",
+  "sound": "a cold wind rising, snow muffling everything",
+  "status": "general",
+  "now": "wx:snowfall",
+  "loop": true,
+  "source": "docs/design/v6-modules/Calendar.md:77",
+  "note": "the change itself has no sound"
+ },
+ {
+  "where": "Fort: Farm",
+  "moment": "The Farm rests in winter",
+  "sound": "the farm's room falls quiet, wind over stubble",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-rules.md:13",
+  "note": "no work, so no work sound"
+ },
+ {
+  "where": "Newspaper: special edition",
+  "moment": "The year's first paper, about the year that ended",
+  "sound": "a thicker paper unfolded, new-year bells far off",
+  "status": "general",
+  "now": "paper",
+  "loop": false,
+  "source": "docs/design/v6-rules.md:14",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: the year's page",
+  "moment": "The awards of the year are shown (Best Fighter, Most Hurt and so on)",
+  "sound": "a small medal pinned on, clapping",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:168",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "The land round the fort, day and week long",
+  "sound": "wind, birds, sea, desert or swamp of that land",
+  "status": "planned",
+  "now": "amb:",
+  "loop": true,
+  "source": "docs/v6-todo.md:98",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "The week's weather over the fort",
+  "sound": "rain on roofs, wind, blizzard, fog, sandstorm, falling ash",
+  "status": "planned",
+  "now": "wx:",
+  "loop": true,
+  "source": "docs/v6-todo.md:91",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "A thunderstorm flashes over the fort",
+  "sound": "a thunder clap",
+  "status": "planned",
+  "now": "thunder",
+  "loop": false,
+  "source": "docs/v6-todo.md:91",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "Rain bounces off the roofs",
+  "sound": "drops drumming on wood, slate or thatch, by the roof",
+  "status": "general",
+  "now": "wx:rain",
+  "loop": true,
+  "source": "docs/future-todo.md:1467",
+  "note": "one rain for all roofs"
+ },
+ {
+  "where": "Fort",
+  "moment": "Ships, birds, running water and city lights move in the land outside",
+  "sound": "gulls, a ship's bell, a river",
+  "status": "general",
+  "now": "amb:",
+  "loop": true,
+  "source": "docs/v6-todo.md:98",
+  "note": "only as part of the land's one background"
+ },
+ {
+  "where": "Fort",
+  "moment": "The company's flag flies on the fort",
+  "sound": "heavy cloth flapping in the wind",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/new-company.md:89",
+  "note": "louder in a storm"
+ },
+ {
+  "where": "Fort",
+  "moment": "End Week is pressed and the week runs",
+  "sound": "a big clock wound up, a gong",
+  "status": "planned",
+  "now": "week-end",
+  "loop": false,
+  "source": "docs/design/v6-modules/Week.md:21",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "End Week refuses: more people at work than the manpower allows",
+  "sound": "a dull knock, a chain pulled tight",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/Week.md:21",
+  "note": ""
+ },
+ {
+  "where": "End the week?",
+  "moment": "The page opens with troubles on it",
+  "sound": "an uneasy low note, paper laid down",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/v6-modules/Week.md:33",
+  "note": ""
+ },
+ {
+  "where": "End the week?",
+  "moment": "Somebody will leave if nothing is done (the red line)",
+  "sound": "a slow warning bell",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Needs.md:206",
+  "note": "the gravest warning of the game"
+ },
+ {
+  "where": "End the week?",
+  "moment": "Nothing is wrong: \"All is well\"",
+  "sound": "a soft content chord, a crackling hearth",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:383",
+  "note": ""
+ },
+ {
+  "where": "End the week?",
+  "moment": "A trouble is mended on the spot and its line goes away",
+  "sound": "a pen striking a line out, a small bright tick",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Views.md:101",
+  "note": ""
+ },
+ {
+  "where": "End the week?",
+  "moment": "All missing production tiles are bought in one press",
+  "sound": "coins, then tiles clacking down one after another",
+  "status": "general",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-rules.md:20",
+  "note": ""
+ },
+ {
+  "where": "End the week?",
+  "moment": "The squad isn't full, so nobody will leave",
+  "sound": "a stamp withheld, a dull tap",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Week.md:23",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "The report opens",
+  "sound": "a large sheet laid on a table",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:61",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Next Week is pressed",
+  "sound": "a page turned, a morning bell or a cock crow",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/v6-modules/Week.md:41",
+  "note": "the new week has no sound of its own"
+ },
+ {
+  "where": "Week's report",
+  "moment": "The week's gold is counted up from its sources and costs",
+  "sound": "coins sliding into two heaps",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:36",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Gold came in this week from captives, goods and lent mercs",
+  "sound": "a heavy purse put on the table",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:107",
+  "note": "in v6 the gold comes at the week's end, so the press itself no longer pays"
+ },
+ {
+  "where": "Week's report",
+  "moment": "Wages are paid",
+  "sound": "coins handed out one by one",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Needs.md:214",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "The company falls into debt",
+  "sound": "an empty purse turned out, one last coin",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Stock.md:57",
+  "note": ""
+ },
+ {
+  "where": "Top bar",
+  "moment": "Gold stands below zero and nothing can be bought",
+  "sound": "a hollow empty box knocked",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/Stock.md:118",
+  "note": "on pressing a purchase"
+ },
+ {
+  "where": "Week's report",
+  "moment": "A good runs out",
+  "sound": "a last scrape in an empty barrel",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Stock.md:57",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Goods spoiled, gold shrank a little",
+  "sound": "",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Stock.md:85",
+  "note": "every week, never worth a sound"
+ },
+ {
+  "where": "Fort: buildings",
+  "moment": "Too little of a purchase's price: refused",
+  "sound": "a dull knock",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/Stock.md:108",
+  "note": ""
+ },
+ {
+  "where": "Fort: buildings",
+  "moment": "\"Buy the missing goods and build\" in one press",
+  "sound": "coins, a crate slid over, then the building starts",
+  "status": "general",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:53",
+  "note": ""
+ },
+ {
+  "where": "Who stays",
+  "moment": "A recruit is hired",
+  "sound": "a hearty hand clasp, a pen signing",
+  "status": "planned",
+  "now": "hire",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:46",
+  "note": ""
+ },
+ {
+  "where": "Who stays",
+  "moment": "A captive is kept",
+  "sound": "a cell door, a key turned",
+  "status": "planned",
+  "now": "captive",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:47",
+  "note": ""
+ },
+ {
+  "where": "Who stays",
+  "moment": "A recruit is turned away, a captive is let go",
+  "sound": "a flat \"no\": a stamp or a paper torn",
+  "status": "planned",
+  "now": "decline",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:48",
+  "note": ""
+ },
+ {
+  "where": "Who stays",
+  "moment": "Turning away is taken back",
+  "sound": "the same paper smoothed out",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:49",
+  "note": ""
+ },
+ {
+  "where": "Who stays",
+  "moment": "Somebody waited three weeks and leaves by themselves",
+  "sound": "a stool pushed back, steps, a door",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:81",
+  "note": ""
+ },
+ {
+  "where": "A unit's page",
+  "moment": "A merc or thrall is dismissed, a captive is let go (they go at the week's end)",
+  "sound": "a name struck off a list",
+  "status": "planned",
+  "now": "decline",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:58",
+  "note": ""
+ },
+ {
+  "where": "A unit's page",
+  "moment": "The dismissal is taken back",
+  "sound": "a relieved breath, the pen put down",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:60",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Whoever was dismissed or let go leaves",
+  "sound": "a bag shouldered, the gate, steps going away",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:135",
+  "note": "farewell is planned only for people lost to hunger, thirst or escape"
+ },
+ {
+  "where": "Week's report",
+  "moment": "A merc leaves the company out of hunger or thirst",
+  "sound": "a bitter door slam, steps going away",
+  "status": "planned",
+  "now": "farewell",
+  "loop": false,
+  "source": "docs/design/v6-modules/Needs.md:206",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "A new person walks into the fort for the first time",
+  "sound": "the gate, new steps, greetings",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:103",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "Your own merc runs into the building you open",
+  "sound": "quick steps on that room's floor",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/new-company.md:48",
+  "note": "steps are planned for quests only"
+ },
+ {
+  "where": "Fort: Hostel",
+  "moment": "The recruiter found somebody: a covered recruit comes with the new week",
+  "sound": "a knock at the door",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:110",
+  "note": ""
+ },
+ {
+  "where": "Fort: Captive Market",
+  "moment": "The trafficker found somebody: a covered captive comes with the new week",
+  "sound": "a cart with a rattling cage",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:110",
+  "note": ""
+ },
+ {
+  "where": "Fort: Hostel",
+  "moment": "A wish is written on the \"wanted\" sign",
+  "sound": "chalk or a pen on a board, a nail",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:50",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "An injury is healed in the Infirmary",
+  "sound": "a bandage unwound, a relieved breath",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Work.md:63",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "The Infirmary couldn't treat somebody: too little gold",
+  "sound": "an empty dish, a cough",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Work.md:63",
+  "note": ""
+ },
+ {
+  "where": "Fort: Infirmary",
+  "moment": "Somebody hurt is put into a bed",
+  "sound": "a creaking bed, a blanket",
+  "status": "general",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Views.md:66",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Somebody came home hurt",
+  "sound": "a dull hit",
+  "status": "planned",
+  "now": "hit-flesh",
+  "loop": false,
+  "source": "docs/design/sound.md:52",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A third injury: somebody is laid up and can do nothing",
+  "sound": "a heavy fall into a bed, a groan",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:211",
+  "note": ""
+ },
+ {
+  "where": "Any place",
+  "moment": "Somebody hurt or away is picked up: the card shakes and says why",
+  "sound": "a short rattle, no",
+  "status": "general",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/concept-art.md:943",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Somebody reached a new level",
+  "sound": "a rising bright tune",
+  "status": "planned",
+  "now": "level-up",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:103",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Somebody only raised a skill",
+  "sound": "a small tick up, one note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:409",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Somebody could rise but Morale or Terror holds them back: the padlock",
+  "sound": "a lock that doesn't give",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:185",
+  "note": ""
+ },
+ {
+  "where": "Homecoming",
+  "moment": "A merc's experience bar fills",
+  "sound": "quick ticks running up",
+  "status": "planned",
+  "now": "xp-tick",
+  "loop": false,
+  "source": "docs/design/sound.md:51",
+  "note": ""
+ },
+ {
+  "where": "Homecoming",
+  "moment": "A merc reached a new level: the card glows",
+  "sound": "a rising bright tune",
+  "status": "planned",
+  "now": "level-up",
+  "loop": false,
+  "source": "docs/design/sound.md:51",
+  "note": ""
+ },
+ {
+  "where": "Homecoming",
+  "moment": "A merc's bar is full but the padlock closes: too little Morale",
+  "sound": "a padlock snapping shut",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:1308",
+  "note": ""
+ },
+ {
+  "where": "Training screen",
+  "moment": "A lesson begins",
+  "sound": "a book opened, chairs moved",
+  "status": "planned",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Training.md:30",
+  "note": ""
+ },
+ {
+  "where": "Training screen",
+  "moment": "A lesson is stopped",
+  "sound": "a book shut",
+  "status": "planned",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Training.md:32",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A lesson is finished: the green seal with its tick",
+  "sound": "a wax seal pressed, a school bell",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:398",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A lesson had to wait",
+  "sound": "",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Training.md:127",
+  "note": "small; the hourglass shows it"
+ },
+ {
+  "where": "Week's report",
+  "moment": "Morale rose, or fell, this week",
+  "sound": "rose: a warm murmur; fell: a cold draught",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:36",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Terror, Control and Defiance moved this week",
+  "sound": "a chain drawn tight, or rattling loose",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:36",
+  "note": "thralls only"
+ },
+ {
+  "where": "Week's report",
+  "moment": "People went hungry or thirsty this week",
+  "sound": "an empty bowl put down, a stomach growling",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Needs.md:204",
+  "note": ""
+ },
+ {
+  "where": "Fort: need buildings",
+  "moment": "A need is served for the first time",
+  "sound": "a table laid, a barrel tapped, a bath filled, by the need",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Needs.md:60",
+  "note": ""
+ },
+ {
+  "where": "Need pages",
+  "moment": "A good is allowed or forbidden for one person or for everybody",
+  "sound": "a tick on paper, or a line struck through",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Needs.md:31",
+  "note": ""
+ },
+ {
+  "where": "Need pages",
+  "moment": "Refused: this is the last food or drink somebody has",
+  "sound": "a dull knock",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/Needs.md:31",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "Somebody is given a job and lands in the room",
+  "sound": "feet landing on that floor, a little dust, a cheer",
+  "status": "planned",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Work.md:31",
+  "note": "their voice answers over it"
+ },
+ {
+  "where": "Fort",
+  "moment": "Two people change places",
+  "sound": "two quick landings",
+  "status": "general",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Work.md:32",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "A room refuses somebody: no such skill, mercs only",
+  "sound": "a dull knock",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/Work.md:31",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "Somebody is taken off their job",
+  "sound": "a tool put down",
+  "status": "planned",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Work.md:33",
+  "note": ""
+ },
+ {
+  "where": "Fort: production",
+  "moment": "A tile is set to another good",
+  "sound": "a wooden tile lifted and clicked into place",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/Work.md:34",
+  "note": "done very often: keep it short"
+ },
+ {
+  "where": "Fort: production",
+  "moment": "A tile is bought",
+  "sound": "coins, a wooden tile put down",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:45",
+  "note": ""
+ },
+ {
+  "where": "Fort: production",
+  "moment": "A building is set to choose by itself what to make",
+  "sound": "a clockwork wound up and starting",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:46",
+  "note": ""
+ },
+ {
+  "where": "Fort: production",
+  "moment": "A tile has nothing to work with, a toggle found no goods",
+  "sound": "a tool on an empty bench",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Work.md:63",
+  "note": "a mark on the tile; heard as the missing work sound"
+ },
+ {
+  "where": "Week's report",
+  "moment": "The company made a good for the first time ever",
+  "sound": "a small proud ding, a crate opened",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Work.md:63",
+  "note": "the Market sells it from then on"
+ },
+ {
+  "where": "Fort",
+  "moment": "People at work in the rooms",
+  "sound": "the hammer, saw, pot or pen of each job",
+  "status": "planned",
+  "now": "work-hammer",
+  "loop": false,
+  "source": "docs/v6-todo.md:91",
+  "note": "37 sorts of work"
+ },
+ {
+  "where": "Fort",
+  "moment": "A room's own fire, water or steam",
+  "sound": "crackling, running, hissing",
+  "status": "planned",
+  "now": "room-fire",
+  "loop": true,
+  "source": "docs/v6-todo.md:91",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "People at rest: snoring, eating, singing, crying",
+  "sound": "snores, a spoon in a bowl, a hum, a sob",
+  "status": "planned",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/sound.md:98",
+  "note": "the plan names eight; no file for them yet"
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "A new place on top: the roofs squash, the room springs up, the roofs drop on",
+  "sound": "timber and stone landing, a roof clacking down",
+  "status": "planned",
+  "now": "build-land",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:33",
+  "note": ""
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "A place is dug underground: pickaxes, the earth bursts",
+  "sound": "a pick on rock, earth breaking and falling",
+  "status": "planned",
+  "now": "build-earth",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:33",
+  "note": ""
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "A new building goes up behind a falling cloth, then the cloth is whipped away",
+  "sound": "heavy cloth, hammers and a saw, a whoosh, a proud tune",
+  "status": "planned",
+  "now": "build-tools",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:35",
+  "note": ""
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "\"Smithy built!\": the new building is shown",
+  "sound": "a short fanfare, the first sound of that trade",
+  "status": "planned",
+  "now": "level-up",
+  "loop": false,
+  "source": "docs/design/v6-modules/Views.md:53",
+  "note": "the same tune for every building"
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "One more Dormitory or Prison room",
+  "sound": "the same as a new building",
+  "status": "planned",
+  "now": "build-tools",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:36",
+  "note": ""
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "A building is raised to its next tier",
+  "sound": "cloth, hammers, a whoosh, a prouder tune the higher the tier",
+  "status": "planned",
+  "now": "level-up",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:39",
+  "note": ""
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "A building moves to another place, or two change places",
+  "sound": "two cloths falling and pulled away",
+  "status": "planned",
+  "now": "build-cloth",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:38",
+  "note": "no hammers behind it"
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "An empty place is given up again: taken down or filled in",
+  "sound": "planks pulled down, or earth shovelled back",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:34",
+  "note": ""
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "A Dormitory or Prison room is torn down",
+  "sound": "walls coming down, rubble, dust settling",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:37",
+  "note": ""
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "A warning: nobody in the company can work there",
+  "sound": "a questioning double knock",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:52",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "The stair of a floor is moved",
+  "sound": "a wooden ladder dragged and set",
+  "status": "planned",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:21",
+  "note": ""
+ },
+ {
+  "where": "Upgrades page",
+  "moment": "An upgrade is bought that opens a new good",
+  "sound": "a crate pried open, a bright note",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:116",
+  "note": "the plan says an upgrade keeps its own sound, but gives it none"
+ },
+ {
+  "where": "Upgrades page",
+  "moment": "A toggle is bought: a good used for more work",
+  "sound": "a lever fitted and thrown",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:116",
+  "note": ""
+ },
+ {
+  "where": "Upgrades page",
+  "moment": "A second worker's place is opened",
+  "sound": "a bench carried in and set down",
+  "status": "planned",
+  "now": "build",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:116",
+  "note": ""
+ },
+ {
+  "where": "Upgrades page",
+  "moment": "Finer supplies are bought: all toggles run stronger",
+  "sound": "wheels turning faster, a pressure rising",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:168",
+  "note": "the plan says an upgrade keeps its own sound, but gives it none"
+ },
+ {
+  "where": "Upgrades page",
+  "moment": "A gold level is bought",
+  "sound": "a gold bar laid on a stack, a rich ring",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:44",
+  "note": "the plan says an upgrade keeps its own sound, but gives it none"
+ },
+ {
+  "where": "Upgrades page",
+  "moment": "A faction's own top upgrade is built from its blueprint",
+  "sound": "a big plan unrolled, then the building's proudest tune",
+  "status": "general",
+  "now": "level-up",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:184",
+  "note": ""
+ },
+ {
+  "where": "Upgrades page",
+  "moment": "A toggle is undone and its Prestige is free again",
+  "sound": "a lever pulled back, air let out",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:41",
+  "note": ""
+ },
+ {
+  "where": "Fort: toggles",
+  "moment": "A toggle is switched on or off, or set stronger or weaker",
+  "sound": "a lever, up or down",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:42",
+  "note": ""
+ },
+ {
+  "where": "Fort: Decorate",
+  "moment": "A decoration is put up",
+  "sound": "its weight set on the floor or hung on a nail: stone, wood, cloth",
+  "status": "general",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:47",
+  "note": "157 things, one sound today"
+ },
+ {
+  "where": "Fort: Decorate",
+  "moment": "A decoration is taken down or flipped",
+  "sound": "lifted off, or a short scrape round",
+  "status": "general",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:48",
+  "note": "taking down is not named in the plan"
+ },
+ {
+  "where": "Fort",
+  "moment": "A standing decoration moves: a torch burns, a water wheel turns",
+  "sound": "a small flame, dripping and creaking wood, a chime",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/v6-todo.md:99",
+  "note": "only the room's own effects are planned"
+ },
+ {
+  "where": "Goal or achievement popup",
+  "moment": "A new decoration is won",
+  "sound": "a cloth pulled off a thing, a warm chime",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:70",
+  "note": ""
+ },
+ {
+  "where": "Small Prestige step",
+  "moment": "A small step: a printed sheet with its prize over the screen",
+  "sound": "a good paper unfolded, a modest flourish",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:1338",
+  "note": "the plan keeps the Prestige tune for new tiers only"
+ },
+ {
+  "where": "Small Prestige step",
+  "moment": "The number of people who can work goes up",
+  "sound": "a counter clicking one up, a bright note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Prestige.md:44",
+  "note": ""
+ },
+ {
+  "where": "New tier",
+  "moment": "A new Prestige tier: its name and level appear",
+  "sound": "a grand fanfare",
+  "status": "planned",
+  "now": "prestige",
+  "loop": false,
+  "source": "docs/design/v6-modules/Prestige.md:41",
+  "note": ""
+ },
+ {
+  "where": "New tier",
+  "moment": "The cloth falls off the new painting",
+  "sound": "heavy cloth sliding down and landing",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:1340",
+  "note": ""
+ },
+ {
+  "where": "New tier",
+  "moment": "The whole company stands there cheering",
+  "sound": "a crowd cheering, larger with the company",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:1340",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "The story of the new tier, with its gift",
+  "sound": "a proud town crier's bell",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:50",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "The company lost a Prestige tier",
+  "sound": "a banner taken down, a falling phrase",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Prestige.md:42",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "The company won a lost tier back",
+  "sound": "the banner hoisted again",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Prestige.md:42",
+  "note": ""
+ },
+ {
+  "where": "Top bar",
+  "moment": "More Prestige is in use than the company holds: Morale and Terror shrink",
+  "sound": "a rope creaking under too much weight",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Prestige.md:43",
+  "note": ""
+ },
+ {
+  "where": "Top bar",
+  "moment": "A week of grace is used up, or one comes back",
+  "sound": "",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Prestige.md:177",
+  "note": "small; the number shows it"
+ },
+ {
+  "where": "Fort",
+  "moment": "Fewer people can work than before: the limit fell",
+  "sound": "a counter clicking down",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Prestige.md:168",
+  "note": ""
+ },
+ {
+  "where": "Journal",
+  "moment": "Something met for the first time: an enemy, a place, a good, a trait",
+  "sound": "a quill noting it down",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Prestige.md:45",
+  "note": "very often in play: only a soft one, or only in the Journal"
+ },
+ {
+  "where": "Journal",
+  "moment": "A chapter opens because its building was built",
+  "sound": "a heavy book opened, old paper",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/v6-modules/Prestige.md:136",
+  "note": ""
+ },
+ {
+  "where": "Fort: goals",
+  "moment": "A goal's card opens by itself",
+  "sound": "a letter slipped in, a friendly two-note call",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:69",
+  "note": ""
+ },
+ {
+  "where": "Fort: goals",
+  "moment": "One step of a goal is done",
+  "sound": "a tick on parchment, a small bright note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:69",
+  "note": "171 steps: heard often"
+ },
+ {
+  "where": "Fort: goals",
+  "moment": "A goal is finished: garland, cheering people, falling paper, the points",
+  "sound": "a happy tune, confetti, clapping",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:69",
+  "note": ""
+ },
+ {
+  "where": "Fort: goals",
+  "moment": "The points for your next own character are counted in: the gold star",
+  "sound": "a star ringing once",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/goals.md:17",
+  "note": ""
+ },
+ {
+  "where": "Fort: goals",
+  "moment": "A goal is put on the list, or taken off",
+  "sound": "a wax seal pressed, or peeled off",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:52",
+  "note": ""
+ },
+ {
+  "where": "Newspaper",
+  "moment": "Somebody earned an epithet, the first of its kind",
+  "sound": "a herald's short call, the name taken up by a crowd",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Epithets.md:59",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "Somebody earned an epithet others had before",
+  "sound": "a smaller herald's note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Epithets.md:60",
+  "note": ""
+ },
+ {
+  "where": "Achievements",
+  "moment": "An achievement is unlocked, once for all games",
+  "sound": "a medal struck, a bright ring",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Epithets.md:61",
+  "note": ""
+ },
+ {
+  "where": "Achievements",
+  "moment": "The very first achievement: the hidden page appears",
+  "sound": "a secret door opening, a glitter",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-rules.md:112",
+  "note": ""
+ },
+ {
+  "where": "Character screen",
+  "moment": "Another epithet is chosen to be shown",
+  "sound": "a name plate slid in",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/Epithets.md:38",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "Two became good or best friends",
+  "sound": "two mugs knocked together",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:85",
+  "note": "the small news stand on one page: only the greatest one should sound"
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "Two became sworn enemies",
+  "sound": "a blade half drawn",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:85",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "Two fell in love, or made up again",
+  "sound": "a soft harp, a heartbeat",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relations.md:72",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "A couple got engaged",
+  "sound": "a ring in a small box",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relations.md:72",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "A wedding",
+  "sound": "bells, rice, a cheering crowd",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relations.md:72",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "A couple broke up or was divorced",
+  "sound": "a cup breaking, a door shut",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relations.md:74",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "A couple is in trouble",
+  "sound": "two chairs pushed apart",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relations.md:73",
+  "note": ""
+ },
+ {
+  "where": "A unit's page",
+  "moment": "A newcomer turns out to be family",
+  "sound": "a warm surprised chord",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relations.md:75",
+  "note": ""
+ },
+ {
+  "where": "A unit's page",
+  "moment": "A captive turns out to be family of one of yours",
+  "sound": "the warm chord with a chain in it",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relations.md:75",
+  "note": ""
+ },
+ {
+  "where": "A unit's page",
+  "moment": "A new friendship or rivalry begins",
+  "sound": "",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relations.md:77",
+  "note": "the designer's rule: no news of it"
+ },
+ {
+  "where": "Obedience Classroom",
+  "moment": "A captive is put first in the training row",
+  "sound": "a slate pushed to the front",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/Captives.md:33",
+  "note": ""
+ },
+ {
+  "where": "Obedience Classroom",
+  "moment": "A captive is marked: train, sell, or don't train",
+  "sound": "a chalk mark",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Captives.md:32",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A captive is fully trained and can be sold",
+  "sound": "a bell and a stamp",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Captives.md:62",
+  "note": ""
+ },
+ {
+  "where": "Captive list",
+  "moment": "A captive is offered for sale (they go at the week's end): SOLD",
+  "sound": "a stamp, a hammer blow at an auction",
+  "status": "general",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:47",
+  "note": ""
+ },
+ {
+  "where": "Captive list",
+  "moment": "A sale is taken back",
+  "sound": "the stamp scraped off",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:47",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A captive was sold and taken away",
+  "sound": "a chain led off, coins counted",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:73",
+  "note": ""
+ },
+ {
+  "where": "Training screen",
+  "moment": "Making a captive a thrall begins",
+  "sound": "a collar and a chain",
+  "status": "planned",
+  "now": "thrall",
+  "loop": false,
+  "source": "docs/design/v6-modules/Captives.md:34",
+  "note": ""
+ },
+ {
+  "where": "Training screen",
+  "moment": "Winning a captive over begins",
+  "sound": "a key turned, a softer voice",
+  "status": "planned",
+  "now": "win-over",
+  "loop": false,
+  "source": "docs/design/v6-modules/Captives.md:35",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A captive became a thrall",
+  "sound": "a collar locked",
+  "status": "planned",
+  "now": "thrall",
+  "loop": false,
+  "source": "docs/design/v6-modules/Captives.md:62",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A captive was won over and is a merc now",
+  "sound": "chains falling off, a cheer",
+  "status": "planned",
+  "now": "win-over",
+  "loop": false,
+  "source": "docs/design/v6-modules/Captives.md:62",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "They are ready but no bed or cell is free: waiting",
+  "sound": "a locked door tried",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Captives.md:156",
+  "note": ""
+ },
+ {
+  "where": "A unit's page",
+  "moment": "A thrall is sent back to the pens",
+  "sound": "a cell door, dragging steps",
+  "status": "planned",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Captives.md:43",
+  "note": "the plan's sound is the everyday \"taken off\"; a cell door would fit better"
+ },
+ {
+  "where": "Fortune",
+  "moment": "Something covered came home and waits: the count goes up",
+  "sound": "a crate set down in a hall",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:76",
+  "note": ""
+ },
+ {
+  "where": "Fortune",
+  "moment": "The very first covered find opens this menu",
+  "sound": "a curtain drawn, a glitter",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:77",
+  "note": ""
+ },
+ {
+  "where": "Any place",
+  "moment": "A rare find comes home (2 stars or more)",
+  "sound": "a short promising shimmer",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:176",
+  "note": ""
+ },
+ {
+  "where": "Fortune",
+  "moment": "The covers shake",
+  "sound": "cloth, cage, rope or chain rattling, by the cover",
+  "status": "planned",
+  "now": "cover-shake-cloak",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:175",
+  "note": ""
+ },
+ {
+  "where": "Fortune",
+  "moment": "The covers burst and fly off",
+  "sound": "cloth whipped away, bars bursting",
+  "status": "planned",
+  "now": "cover-burst-cloak",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:175",
+  "note": ""
+ },
+ {
+  "where": "Fortune",
+  "moment": "A find of 4 stars or more gets its big card",
+  "sound": "a grand tune, by its stars",
+  "status": "planned",
+  "now": "loot-legendary",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:176",
+  "note": ""
+ },
+ {
+  "where": "Fortune",
+  "moment": "A treasure chest lands, strains, bursts and throws out its finds",
+  "sound": "a thud, a knocking lid, a rising wind, silence, a burst of light and coins",
+  "status": "planned",
+  "now": "chest",
+  "loop": false,
+  "source": "docs/design/concept-art.md:1277",
+  "note": "its own list stands with its picture"
+ },
+ {
+  "where": "Fortune",
+  "moment": "A chest holds a covered recruit, captive or relic: it goes back to the waiting ones",
+  "sound": "a covered thing carried off",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:171",
+  "note": ""
+ },
+ {
+  "where": "Prize popup",
+  "moment": "A prize from elsewhere lands on a card over the screen",
+  "sound": "a card laid down, by its rarity",
+  "status": "planned",
+  "now": "loot-rare",
+  "loop": false,
+  "source": "docs/design/concept-art.md:1299",
+  "note": "by the rule for a card that turns"
+ },
+ {
+  "where": "Relics",
+  "moment": "A relic is given to somebody",
+  "sound": "a clasp closed, a faint magic ring",
+  "status": "planned",
+  "now": "relic",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relics.md:31",
+  "note": ""
+ },
+ {
+  "where": "Relics",
+  "moment": "Their old relic goes back, or it moves over from somebody else",
+  "sound": "one clasp opened, another closed",
+  "status": "general",
+  "now": "relic",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relics.md:36",
+  "note": ""
+ },
+ {
+  "where": "Relics",
+  "moment": "A relic is taken off",
+  "sound": "a clasp opened",
+  "status": "planned",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relics.md:32",
+  "note": ""
+ },
+ {
+  "where": "Relics",
+  "moment": "A relic is sold",
+  "sound": "coins on a counter",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relics.md:33",
+  "note": ""
+ },
+ {
+  "where": "Relics",
+  "moment": "An orb changes all bonuses of a relic: it spins and becomes another thing",
+  "sound": "a whirl of glass and wind, then the new thing's ring",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relics.md:161",
+  "note": ""
+ },
+ {
+  "where": "Relics",
+  "moment": "An orb adds one more bonus: the free slot fills",
+  "sound": "a gem clicking into its place, a bright ring",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relics.md:161",
+  "note": ""
+ },
+ {
+  "where": "Warehouse",
+  "moment": "A relic is laid on the combining bench, or taken back",
+  "sound": "a heavy thing put on a stone bench",
+  "status": "general",
+  "now": "relic",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relics.md:34",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Two relics became one",
+  "sound": "two notes melting into one, a forge hiss",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Relics.md:101",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "An item is used and flies into the person",
+  "sound": "a glittering whoosh",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:30",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A skill gains half a star",
+  "sound": "a star popping in, a bright rise",
+  "status": "planned",
+  "now": "star-up",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:89",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "Chance decides: a light runs over all it can be and stops",
+  "sound": "clicks running fast, then slower, a last one",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:92",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A risky star goes wrong: half a star is lost",
+  "sound": "the star cracking, a sad fall",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:92",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "Somebody learns a new skill",
+  "sound": "a book slammed open, a bright new note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:93",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A skill is forgotten",
+  "sound": "a page torn out and blown away",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:102",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A training book is read: the level bar fills",
+  "sound": "pages flicked, ticks running up",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:96",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "An attribute goes up and another goes down",
+  "sound": "a scale tipping over",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:99",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A healing potion heals an injury",
+  "sound": "a cork, a gulp, a warm glow",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:100",
+  "note": "the healing sound is planned for fights only"
+ },
+ {
+  "where": "Inventory",
+  "moment": "Somebody gets a new attack and swings it",
+  "sound": "their weapon cutting the air, a spark",
+  "status": "general",
+  "now": "swing-blade",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:101",
+  "note": "planned for fights only"
+ },
+ {
+  "where": "Inventory",
+  "moment": "An item is sold",
+  "sound": "coins on a counter",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:31",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "An item does nothing for this person: refused",
+  "sound": "a dull knock",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/Items.md:30",
+  "note": ""
+ },
+ {
+  "where": "Market",
+  "moment": "A basket of goods is bought",
+  "sound": "coins, a crate slid over the counter",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:38",
+  "note": ""
+ },
+ {
+  "where": "Market",
+  "moment": "Stocking up for the winter in one press",
+  "sound": "coins, then many crates stacked",
+  "status": "general",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:40",
+  "note": ""
+ },
+ {
+  "where": "Market",
+  "moment": "The Market shuts for the winter",
+  "sound": "wooden shutters closed, a bar laid across",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:75",
+  "note": ""
+ },
+ {
+  "where": "Market",
+  "moment": "The Market opens again",
+  "sound": "shutters thrown open, voices, a hand bell",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:75",
+  "note": ""
+ },
+ {
+  "where": "Market",
+  "moment": "A warning: the Market shuts in three weeks",
+  "sound": "a hand bell and a crier, far off",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:75",
+  "note": ""
+ },
+ {
+  "where": "Quest board: side quests",
+  "moment": "A new request is on the board",
+  "sound": "a small note pinned up",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:110",
+  "note": ""
+ },
+ {
+  "where": "Quest board: side quests",
+  "moment": "A request ran out and is gone",
+  "sound": "a note taken down",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:109",
+  "note": ""
+ },
+ {
+  "where": "Quest board: side quests",
+  "moment": "A request is let go for 10 gold",
+  "sound": "coins, a note crumpled",
+  "status": "general",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:46",
+  "note": ""
+ },
+ {
+  "where": "Quest board: side quests",
+  "moment": "Goods are set aside for a client",
+  "sound": "crates packed and tied up",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:41",
+  "note": "in v6 the gold comes only at the week's end: packing fits better than coins"
+ },
+ {
+  "where": "Quest board: side quests",
+  "moment": "A merc is lent out for a week",
+  "sound": "a bag shouldered, a hand clasp",
+  "status": "planned",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:42",
+  "note": ""
+ },
+ {
+  "where": "Quest board: side quests",
+  "moment": "A captive or a relic is promised to a buyer",
+  "sound": "a tag tied on, a stamp",
+  "status": "general",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:43",
+  "note": ""
+ },
+ {
+  "where": "Quest board: side quests",
+  "moment": "A promise is taken back",
+  "sound": "the tag cut off",
+  "status": "general",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:41",
+  "note": ""
+ },
+ {
+  "where": "Quest board: side quests",
+  "moment": "A captive is trained for one buyer",
+  "sound": "a name written on a slate",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:45",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A side quest is done: the client pays",
+  "sound": "a purse handed over, a stamp",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:71",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "The lent merc is back with pay and experience",
+  "sound": "the gate, a purse, ticks running up",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Trade.md:72",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "Two factions are close to a quarrel",
+  "sound": "drums very far off, a murmur",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:69",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "A war, trade war or cold war breaks out",
+  "sound": "war drums and horns; shut shutters; a whisper and a knife, by its kind",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:69",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "Two factions make an alliance",
+  "sound": "quills signing, a double horn call",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:69",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "A war or an alliance is over",
+  "sound": "drums that stop, one long bell",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:69",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "A faction likes you better: a new step with its own name",
+  "sound": "that people's own short fanfare, a big seal",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:64",
+  "note": "nine peoples, nine colours of it"
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "A faction stops bringing work: they like you too little",
+  "sound": "a door quietly shut",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:67",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "A faction turned hostile: you are in their debt",
+  "sound": "a banner torn down, a low growl of drums",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:68",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "The debt with a faction is settled",
+  "sound": "a ledger clapped shut, a relieved chord",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:68",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "A faction's gift arrives",
+  "sound": "a decorated cart, bells on the harness, a chest put down",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:66",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: front page",
+  "moment": "A faction sends its blueprint",
+  "sound": "a big plan unrolled, that people's short fanfare",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:66",
+  "note": ""
+ },
+ {
+  "where": "Fort",
+  "moment": "A faction sends one of its people",
+  "sound": "a coach door, that people's short fanfare",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:66",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "A wagon is sent to another faction",
+  "sound": "reins, wheels starting to roll",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:32",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "A faction is opened: its home fades in, the envoy steps in, the words pop out",
+  "sound": "that home's own background for a moment, steps, a soft pop",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-rules.md:84",
+  "note": "only the envoy's voice is planned"
+ },
+ {
+  "where": "Embassy",
+  "moment": "The faction's pennant unfurls when pressed",
+  "sound": "cloth snapping open like a flag",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/future-todo.md:1467",
+  "note": ""
+ },
+ {
+  "where": "Quest board",
+  "moment": "The new week's quests are pinned up",
+  "sound": "papers and pins, one after another",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:88",
+  "note": ""
+ },
+ {
+  "where": "Quest board",
+  "moment": "A Nightmare quest has come",
+  "sound": "a deep horn, a cold breath",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:172",
+  "note": "may stay for four weeks: only when it comes"
+ },
+ {
+  "where": "Quest board",
+  "moment": "A quest is picked",
+  "sound": "a paper taken off a pin",
+  "status": "planned",
+  "now": "poster",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:50",
+  "note": ""
+ },
+ {
+  "where": "Squad",
+  "moment": "Somebody is put into the squad",
+  "sound": "a firm step into line, gear clinking",
+  "status": "planned",
+  "now": "squad",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:51",
+  "note": ""
+ },
+ {
+  "where": "Squad",
+  "moment": "Somebody is taken out, or the whole squad is cleared",
+  "sound": "gear put down",
+  "status": "planned",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:52",
+  "note": ""
+ },
+ {
+  "where": "Squad",
+  "moment": "Two change places in the line",
+  "sound": "two steps",
+  "status": "general",
+  "now": "drop",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:52",
+  "note": ""
+ },
+ {
+  "where": "Squad",
+  "moment": "\"Auto\" fills the squad",
+  "sound": "two or three quick steps into line",
+  "status": "general",
+  "now": "squad",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:53",
+  "note": ""
+ },
+ {
+  "where": "Squad",
+  "moment": "A battle item is packed for somebody",
+  "sound": "a bag opened, the thing put in, a buckle",
+  "status": "general",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:54",
+  "note": "22 items: glass, rope, stone, scroll"
+ },
+ {
+  "where": "Squad",
+  "moment": "A battle item is taken out again",
+  "sound": "the buckle, the thing taken out",
+  "status": "general",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:54",
+  "note": ""
+ },
+ {
+  "where": "Squad",
+  "moment": "The chance of success is worked out, then changes",
+  "sound": "a needle trembling and settling",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:121",
+  "note": "very soft; heard at every change of the squad"
+ },
+ {
+  "where": "Leaving",
+  "moment": "The leader shouts, the squad cheers and marches out, the notice is stamped SENT",
+  "sound": "a war cry, a cheer, marching steps, a stamp",
+  "status": "planned",
+  "now": "send-off",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:89",
+  "note": ""
+ },
+ {
+  "where": "Leaving",
+  "moment": "The squad is called back",
+  "sound": "a short recall horn, steps turning round",
+  "status": "general",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:52",
+  "note": ""
+ },
+ {
+  "where": "War Room",
+  "moment": "Next week's kind of quests is chosen, or the loot to hunt for",
+  "sound": "figures pushed over a map table",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:55",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A battle item stayed at home: its goods were gone",
+  "sound": "an empty pouch turned out",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:132",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "A faction's envoy speaks as the quest starts, then a merc answers",
+  "sound": "the banner planted in the ground, cloth in the wind, a soft pop for each bubble",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:235",
+  "note": "voices only today"
+ },
+ {
+  "where": "On a quest",
+  "moment": "Blood Moon: the banner of the condition comes up",
+  "sound": "a deep swelling drone, wolves far off",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:267",
+  "note": "painted and accepted; nothing brings it yet"
+ },
+ {
+  "where": "On a quest",
+  "moment": "Dread Fog: every health bar drains to half",
+  "sound": "cold air sucked in, whispers",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:267",
+  "note": "painted and accepted; nothing brings it yet"
+ },
+ {
+  "where": "On a quest",
+  "moment": "The place's own background",
+  "sound": "wind, dripping, chants, waves: by the place",
+  "status": "planned",
+  "now": "amb:",
+  "loop": true,
+  "source": "docs/design/sound.md:122",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The squad walks through a room",
+  "sound": "steps on that floor, by weather too",
+  "status": "planned",
+  "now": "step-stone",
+  "loop": false,
+  "source": "docs/v6-todo.md:44",
+  "note": "the 4,320 rooms of v6 still need their ground"
+ },
+ {
+  "where": "On a quest",
+  "moment": "The next room is entered",
+  "sound": "a soft rustle, a door or a branch",
+  "status": "planned",
+  "now": "rustle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:90",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "A merc works on a curio",
+  "sound": "picking, chopping, reading, praying: by what they do",
+  "status": "planned",
+  "now": "act-pick",
+  "loop": false,
+  "source": "docs/future-todo.md:1548",
+  "note": "being wished anew, thing by thing"
+ },
+ {
+  "where": "On a quest",
+  "moment": "The bar runs toward the line that decides the check",
+  "sound": "a rising spark or roll, tighter near the line",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:355",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "A check is passed",
+  "sound": "a bright chord",
+  "status": "planned",
+  "now": "pass",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:91",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "A check fails",
+  "sound": "an iron bar cracking, a low chord",
+  "status": "planned",
+  "now": "fail",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:91",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "A check is passed with almost no chance",
+  "sound": "gasp, then a much bigger chord",
+  "status": "general",
+  "now": "pass",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:215",
+  "note": "a 1% chance is real in this game"
+ },
+ {
+  "where": "On a quest",
+  "moment": "The prize is won: the large card rises and flies to the strip",
+  "sound": "by its rarity, then a small clack",
+  "status": "planned",
+  "now": "loot-epic",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:95",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The prize is lost: its card tears and goes grey",
+  "sound": "paper tearing",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:356",
+  "note": "only the failed check is heard"
+ },
+ {
+  "where": "On a quest",
+  "moment": "A gate fails: the quest is over",
+  "sound": "a heavy gate falling shut, a final low chord",
+  "status": "general",
+  "now": "fail",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:221",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The curio strikes back: the merc who tried is wounded",
+  "sound": "a snap or a bite, a cry",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:222",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The curio hurts the whole squad",
+  "sound": "a burst over everybody, three short hits",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:223",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The curio heals the squad",
+  "sound": "warm water, bells, breath coming back",
+  "status": "general",
+  "now": "heal",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:224",
+  "note": "planned for fights only"
+ },
+ {
+  "where": "On a quest",
+  "moment": "The squad is made stronger for the next fight",
+  "sound": "a swelling drum, weapons glowing",
+  "status": "general",
+  "now": "buff",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:225",
+  "note": "planned for fights only"
+ },
+ {
+  "where": "On a quest",
+  "moment": "The squad is weakened for the next fight",
+  "sound": "air going out, limbs heavy",
+  "status": "general",
+  "now": "debuff-weaken",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:226",
+  "note": "planned for fights only"
+ },
+ {
+  "where": "On a quest",
+  "moment": "A slip with the new injury pops up over the card",
+  "sound": "a bone crack and a small stamp",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:354",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The chance of winning falls or rises after a blow or a check",
+  "sound": "a needle dropping, or climbing",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:354",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "A treasure chest, a cage or a covered relic is found on the way",
+  "sound": "a lid tapped, a cage rattled: not yet opened",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:261",
+  "note": "it stays shut until Fortune"
+ },
+ {
+  "where": "On a quest",
+  "moment": "The treasure at the end is opened",
+  "sound": "a big old lid, coins",
+  "status": "planned",
+  "now": "chest",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:186",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "Skip battle, or Skip quest",
+  "sound": "time rushing past, a quick swish",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-rules.md:92",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "Blows, shots and spells leave and land",
+  "sound": "by weapon, body and element",
+  "status": "planned",
+  "now": "swing-blade",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:62",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "An enemy is weak to the blow: double damage",
+  "sound": "a sharper, sizzling hit with a bright edge",
+  "status": "general",
+  "now": "crit",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:138",
+  "note": "only louder today, crit sounds only on a critical hit"
+ },
+ {
+  "where": "In a fight",
+  "moment": "An enemy resists the blow: half damage",
+  "sound": "a dull thud, the blow glancing off",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:138",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "A critical hit",
+  "sound": "a cracking accent",
+  "status": "planned",
+  "now": "crit",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:139",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "Burning, bleeding or poison bites again each second",
+  "sound": "a small sizzle or drip",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:141",
+  "note": "the first hit is planned, the later ones are not"
+ },
+ {
+  "where": "In a fight",
+  "moment": "Somebody is pushed back and must wait",
+  "sound": "a heavy shove, feet scraping",
+  "status": "general",
+  "now": "debuff-stun",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:142",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "A shield, a block, a mark, more strength, a rally: help and harm",
+  "sound": "a shield raised, a horn, a curse",
+  "status": "planned",
+  "now": "ward",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:143",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "Spikes give the blow back to the one who struck",
+  "sound": "a metal prick, a yelp",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:144",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "Foes that heal themselves all the time",
+  "sound": "flesh knitting, a soft wet hum",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/v6-modules/Fight.md:158",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "Foes that drink life from every blow",
+  "sound": "a sucking draught",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:159",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "Thorns or a mirror throw damage back at the striker",
+  "sound": "a thorn snap, or glass ringing",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:160",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "Ghostly foes: the weapon goes half through them",
+  "sound": "a hollow airy swish",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:162",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "Ambush: the squad is slow at first",
+  "sound": "a snapped twig, a net of heartbeat",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:163",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "A battle item breaks the foes' special power",
+  "sound": "glass bursting, the icon cracking in two",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:154",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "The first bomb bursts the foes' hard skin",
+  "sound": "an explosion, then stone and iron shards",
+  "status": "general",
+  "now": "bomb",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:165",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "A bomb hits every foe, again every two seconds",
+  "sound": "an explosion",
+  "status": "planned",
+  "now": "bomb",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:165",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "An undying foe rises again with all its health",
+  "sound": "bones or armour gathering up, a dark breath in",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:173",
+  "note": "a shock moment"
+ },
+ {
+  "where": "In a fight",
+  "moment": "Frenzied, giant-strong or iron-clad foes at the fight's start",
+  "sound": "a snarl, a stomp or closing iron, by the power",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:174",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "The healing draught is drunk at half health",
+  "sound": "a cork, a gulp, a warm glow",
+  "status": "planned",
+  "now": "heal",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:180",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "Smelling salts bring a falling merc back up",
+  "sound": "a sharp sniff, a gasp, feet planted",
+  "status": "general",
+  "now": "heal",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:180",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "The fight drags on and the foes hit harder and harder",
+  "sound": "a drum getting faster, the air tightening",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/v6-modules/Fight.md:149",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "The fight took too long and is lost",
+  "sound": "a horn of retreat",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:150",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "A merc is almost down, somebody on the brink",
+  "sound": "a heartbeat",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:71",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "A merc goes down: the colour leaves the picture",
+  "sound": "the world going dull, a body falling",
+  "status": "planned",
+  "now": "merc-downed",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fight.md:64",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "The boss appears",
+  "sound": "a dark hit, its cry",
+  "status": "planned",
+  "now": "cutin",
+  "loop": false,
+  "source": "docs/design/concept-art.md:336",
+  "note": ""
+ },
+ {
+  "where": "In a fight",
+  "moment": "The boss falls: the killing blow is held still, its bar shatters",
+  "sound": "time stopping, then a huge hit and glass",
+  "status": "planned",
+  "now": "boss-death",
+  "loop": false,
+  "source": "docs/design/concept-art.md:338",
+  "note": "the shattering bar has nothing"
+ },
+ {
+  "where": "After a fight",
+  "moment": "The fight is won",
+  "sound": "a short bright phrase, weapons lowered",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:229",
+  "note": ""
+ },
+ {
+  "where": "After a fight",
+  "moment": "Those who fell stand up again, everybody gets some health back",
+  "sound": "a groan, gear lifted, a breath",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:230",
+  "note": ""
+ },
+ {
+  "where": "Quest complete",
+  "moment": "The words on the red banner, everybody cheers, the hoard is open",
+  "sound": "a full fanfare, cheers, glittering gold",
+  "status": "general",
+  "now": "chest",
+  "loop": false,
+  "source": "docs/design/concept-art.md:358",
+  "note": "only the chest's lid is planned"
+ },
+ {
+  "where": "Quest lost",
+  "moment": "The whole squad is down, or a gate ended it",
+  "sound": "a slow falling phrase, a wind over the field",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:231",
+  "note": "a lost quest has no sound at all"
+ },
+ {
+  "where": "Quest lost",
+  "moment": "What was found so far is kept",
+  "sound": "a small purse tied shut",
+  "status": "planned",
+  "now": "coins-few",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:231",
+  "note": ""
+ },
+ {
+  "where": "Homecoming",
+  "moment": "The squad walks in through the Gate",
+  "sound": "the gate, steps on stone, greetings",
+  "status": "planned",
+  "now": "homecoming",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:134",
+  "note": ""
+ },
+ {
+  "where": "Homecoming",
+  "moment": "The gold and prizes land one by one",
+  "sound": "coins and cards, by rarity",
+  "status": "planned",
+  "now": "coins-few",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:134",
+  "note": ""
+ },
+ {
+  "where": "Homecoming",
+  "moment": "The company's first quest won, first Hard, first Nightmare",
+  "sound": "the fanfare with bells over it",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:138",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "The pages turn: story, you, companions, home, name and flag",
+  "sound": "a page of a heavy book",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/NewGame.md:207",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "A person is rolled",
+  "sound": "dice shaken and thrown",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/NewGame.md:47",
+  "note": "may be pressed fifty times: short, never annoying"
+ },
+ {
+  "where": "New company",
+  "moment": "The rolled person stands there: how lucky it was",
+  "sound": "a card laid down, brighter for a rarer one",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/new-company.md:57",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "Skills and attributes are bought with points: stacks of coins",
+  "sound": "coins stacked, a few or many",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/new-company.md:124",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "A choice gives points back",
+  "sound": "coins sliding back",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/NewGame.md:154",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "Not enough points, so the game can't begin",
+  "sound": "a dull knock",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/NewGame.md:53",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "The fort's spot is picked on the world map",
+  "sound": "a flag pin pushed into a map",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/NewGame.md:51",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "The spot is refused: a city, or the sea",
+  "sound": "a dull knock, or a splash",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/NewGame.md:51",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "The dice deal another name or another flag",
+  "sound": "small dice",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/new-company.md:90",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "The flag changes and waves",
+  "sound": "cloth snapping in the wind",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/new-company.md:89",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "Begin is pressed",
+  "sound": "a gate opened wide, a hopeful horn",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/v6-modules/NewGame.md:53",
+  "note": "the greatest press of the whole start"
+ },
+ {
+  "where": "Opening story",
+  "moment": "The story of the three travellers opens over the fort",
+  "sound": "a letter unfolded, wind, a creaking handcart",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/new-company.md:115",
+  "note": ""
+ },
+ {
+  "where": "Character screen",
+  "moment": "A new look, picture or voice is asked for, with its price",
+  "sound": "a brush dipped, a few coins",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/v6-modules/Views.md:115",
+  "note": ""
+ },
+ {
+  "where": "Character screen",
+  "moment": "The picture is being drawn (about a minute or two)",
+  "sound": "a pencil and brush, soft",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/live-pictures.md:15",
+  "note": "only while the page is open"
+ },
+ {
+  "where": "Character screen",
+  "moment": "The new picture is ready beside the old one",
+  "sound": "a cloth lifted off an easel, a bright note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:244",
+  "note": "also as a notice when the player is elsewhere"
+ },
+ {
+  "where": "Character screen",
+  "moment": "The new picture is kept",
+  "sound": "a frame hung on a nail",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:68",
+  "note": ""
+ },
+ {
+  "where": "Character screen",
+  "moment": "The new picture is thrown away",
+  "sound": "paper crumpled",
+  "status": "planned",
+  "now": "decline",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:68",
+  "note": ""
+ },
+ {
+  "where": "Character screen",
+  "moment": "This look can't be drawn: the old picture stays",
+  "sound": "a pencil snapping",
+  "status": "general",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/live-pictures.md:44",
+  "note": ""
+ },
+ {
+  "where": "Character screen",
+  "moment": "A made voice is ready to be heard",
+  "sound": "a tuning note, then the voice",
+  "status": "general",
+  "now": "notify",
+  "loop": false,
+  "source": "docs/future-todo.md:1521",
+  "note": ""
+ },
+ {
+  "where": "Character screen",
+  "moment": "Another archetype, body, height or name is set",
+  "sound": "a quill on paper",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:61",
+  "note": ""
+ },
+ {
+  "where": "AI credit",
+  "moment": "The credit is used up",
+  "sound": "an empty purse",
+  "status": "general",
+  "now": "notify",
+  "loop": false,
+  "source": "docs/design/ai-credit.md:12",
+  "note": ""
+ },
+ {
+  "where": "AI credit",
+  "moment": "A pack of credit has arrived",
+  "sound": "gems poured into a bowl",
+  "status": "general",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/ai-credit.md:52",
+  "note": ""
+ },
+ {
+  "where": "Any place",
+  "moment": "A late or refused AI text",
+  "sound": "",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Asks.md:131",
+  "note": "the written text stands; the player isn't told"
+ },
+ {
+  "where": "Settings",
+  "moment": "The difficulty is lowered (it can never go up again)",
+  "sound": "a lever going down one notch",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/NewGame.md:61",
+  "note": ""
+ },
+ {
+  "where": "Who stays",
+  "moment": "Hiring or keeping refused: no free bed, no free cell",
+  "sound": "a dull knock on a full house",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:46",
+  "note": ""
+ },
+ {
+  "where": "Fortune",
+  "moment": "A covered find is picked to be opened, up to five; a sixth is refused",
+  "sound": "a cloth tugged, one step higher each time; the sixth a dull knock",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/v6-modules/Finds.md:175",
+  "note": ""
+ },
+ {
+  "where": "Any place",
+  "moment": "Somebody's character or body is changed by a story: a trait comes or goes",
+  "sound": "a soft twist of a bell, light or dark",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:103",
+  "note": ""
+ },
+ {
+  "where": "Any place",
+  "moment": "Somebody gains experience outside a quest: a story, a lesson",
+  "sound": "quick ticks running up",
+  "status": "general",
+  "now": "xp-tick",
+  "loop": false,
+  "source": "docs/design/v6-modules/Events.md:141",
+  "note": "planned for the homecoming only"
+ },
+ {
+  "where": "Character screen",
+  "moment": "Somebody gets a new name or title",
+  "sound": "a quill, a small flourish",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/v6-modules/Units.md:61",
+  "note": ""
+ },
+ {
+  "where": "Options",
+  "moment": "The company gets a new name, or a new flag",
+  "sound": "a quill; the new flag hoisted",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/v6-modules/NewGame.md:73",
+  "note": ""
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "A building is held over the places: it snaps to one that fits, or turns red",
+  "sound": "a soft wooden snap; a dull tap where it can't stand",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Views.md:51",
+  "note": ""
+ },
+ {
+  "where": "Fort: Build",
+  "moment": "A building refuses its place: no support, too big, something missing",
+  "sound": "a dull knock",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/v6-modules/Fort.md:35",
+  "note": ""
+ },
+ {
+  "where": "Squad",
+  "moment": "The last seat is filled: the squad is ready to leave",
+  "sound": "gear buckled, a short ready call",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:51",
+  "note": ""
+ },
+ {
+  "where": "Quest board",
+  "moment": "A quest nobody took is gone in the new week",
+  "sound": "",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Quests.md:98",
+  "note": "every week, nothing to do about it"
+ },
+ {
+  "where": "Week's report",
+  "moment": "One of the squad is named the best of the quest",
+  "sound": "a small medal pinned on",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Records.md:154",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A quest is marked \"Lost\"",
+  "sound": "a dull stamp",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:410",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "What each building made this week",
+  "sound": "small crates stacked, one a building",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:411",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "The company's Prestige rises or falls on its bar",
+  "sound": "a bar climbing with a bright note, or sinking",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:408",
+  "note": ""
+ },
+ {
+  "where": "Newspaper: small news",
+  "moment": "A faction brings work again",
+  "sound": "a door opened again",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/v6-modules/Factions.md:67",
+  "note": ""
+ },
+ {
+  "where": "Fort: goals",
+  "moment": "A finished goal opens new ones",
+  "sound": "new letters slipped onto the pile",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:281",
+  "note": "could be the tail of the finishing tune"
+ },
+ {
+  "where": "In a fight",
+  "moment": "A foe is immune to a blow",
+  "sound": "",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/sound.md:162",
+  "note": "the plan chooses silence"
+ },
+ {
+  "where": "Leaving",
+  "moment": "The squad's own small figures walk the road on the world map",
+  "sound": "very soft steps, a pack creaking",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:750",
+  "note": ""
+ }
+]

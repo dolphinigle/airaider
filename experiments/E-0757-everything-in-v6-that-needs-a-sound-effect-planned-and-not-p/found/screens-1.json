@@ -1,0 +1,3312 @@
+[
+ {
+  "where": "Everywhere",
+  "moment": "The mouse moves onto a button",
+  "sound": "very soft tick",
+  "status": "planned",
+  "now": "hover",
+  "loop": false,
+  "source": "docs/design/concept-art.md:473",
+  "note": ""
+ },
+ {
+  "where": "Everywhere",
+  "moment": "Any ordinary button is pressed",
+  "sound": "short dry click",
+  "status": "planned",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:473",
+  "note": "one row for all plain buttons"
+ },
+ {
+  "where": "Everywhere",
+  "moment": "A tab, switch, filter or sort button is pressed",
+  "sound": "small flick of a switch",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:458",
+  "note": ""
+ },
+ {
+  "where": "Everywhere",
+  "moment": "Back, Cancel or the cross is pressed",
+  "sound": "softer, lower click",
+  "status": "planned",
+  "now": "back",
+  "loop": false,
+  "source": "docs/design/concept-art.md:385",
+  "note": ""
+ },
+ {
+  "where": "Everywhere",
+  "moment": "A button or menu that is not open yet (padlock) is pressed",
+  "sound": "dull knock, a rattled lock",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/concept-art.md:302",
+  "note": ""
+ },
+ {
+  "where": "Everywhere",
+  "moment": "An ordinary panel or card opens or closes",
+  "sound": "light rustle in, light rustle out",
+  "status": "planned",
+  "now": "open / close",
+  "loop": false,
+  "source": "docs/design/concept-art.md:679",
+  "note": ""
+ },
+ {
+  "where": "Everywhere",
+  "moment": "The mouse rests on an icon and a name or explanation appears",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:217",
+  "note": "tooltips come constantly"
+ },
+ {
+  "where": "Everywhere",
+  "moment": "A list is paged with an arrow",
+  "sound": "a sheet turned over",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:602",
+  "note": ""
+ },
+ {
+  "where": "Fort: the land",
+  "moment": "The background of the land round the fort in the warm half of the year (13 countries)",
+  "sound": "birds, insects, wind or water of that land",
+  "status": "planned",
+  "now": "amb:<land>",
+  "loop": true,
+  "source": "docs/design/concept-art.md:18",
+  "note": "one a land, picked in land-beds.json"
+ },
+ {
+  "where": "Fort: the land",
+  "moment": "The same land in winter",
+  "sound": "thin cold wind, few birds",
+  "status": "planned",
+  "now": "amb:<land in winter>",
+  "loop": true,
+  "source": "docs/design/concept-art.md:19",
+  "note": "spring, summer and autumn share one sound"
+ },
+ {
+  "where": "Fort: the land",
+  "moment": "A new season begins and the land and fort change their look",
+  "sound": "a short breath of wind with the season's own birds or crisp frost",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:19",
+  "note": ""
+ },
+ {
+  "where": "Fort: the land",
+  "moment": "Rain or a downpour over the fort",
+  "sound": "rain, heavier rain on roofs",
+  "status": "planned",
+  "now": "wx:rain / wx:downpour",
+  "loop": true,
+  "source": "docs/design/concept-art.md:18",
+  "note": ""
+ },
+ {
+  "where": "Fort: the land",
+  "moment": "A thunderstorm over the fort, lightning flashes",
+  "sound": "rain with thunder claps",
+  "status": "planned",
+  "now": "wx:storm, thunder",
+  "loop": true,
+  "source": "docs/design/concept-art.md:18",
+  "note": ""
+ },
+ {
+  "where": "Fort: the land",
+  "moment": "Snow, a blizzard or fog over the fort",
+  "sound": "muffled hush, howling wind, damp still air",
+  "status": "planned",
+  "now": "wx:snowfall / wx:blizzard / wx:fog",
+  "loop": true,
+  "source": "docs/design/concept-art.md:18",
+  "note": ""
+ },
+ {
+  "where": "Fort: the land",
+  "moment": "A sandstorm or falling ash over the fort",
+  "sound": "hissing sand, soft dry ash with a far rumble",
+  "status": "planned",
+  "now": "wx:sandstorm / wx:ashfall",
+  "loop": true,
+  "source": "docs/design/concept-art.md:18",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "A smith hammers at the anvil",
+  "sound": "ringing hammer blow on iron",
+  "status": "planned",
+  "now": "work-hammer",
+  "loop": false,
+  "source": "docs/design/concept-art.md:120",
+  "note": "heard only close up"
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "A thrall works the bellows",
+  "sound": "leather bellows puffing, coals flaring",
+  "status": "planned",
+  "now": "work-heave / work-fire",
+  "loop": false,
+  "source": "docs/design/concept-art.md:112",
+  "note": "no bellows sound of its own exists"
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "Somebody grinds a blade on the grindstone",
+  "sound": "steel scraping on a turning stone",
+  "status": "planned",
+  "now": "work-grind",
+  "loop": false,
+  "source": "docs/design/concept-art.md:112",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "The cook stirs the pot",
+  "sound": "spoon round a bubbling pot",
+  "status": "planned",
+  "now": "work-stir",
+  "loop": false,
+  "source": "docs/design/concept-art.md:120",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "The apothecary pounds in the mortar",
+  "sound": "pestle grinding in stone",
+  "status": "planned",
+  "now": "work-grind",
+  "loop": false,
+  "source": "docs/design/concept-art.md:120",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "A scribe writes or turns pages",
+  "sound": "pen scratching, a page turned",
+  "status": "planned",
+  "now": "work-write / work-paper",
+  "loop": false,
+  "source": "docs/design/concept-art.md:162",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "A farmer hoes the field",
+  "sound": "hoe biting into soil",
+  "status": "planned",
+  "now": "work-dig",
+  "loop": false,
+  "source": "docs/design/concept-art.md:120",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "A woodcutter chops at the stump",
+  "sound": "axe splitting wood",
+  "status": "planned",
+  "now": "work-chop",
+  "loop": false,
+  "source": "docs/design/concept-art.md:120",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "The thrallmaster or a torturer uses the whip",
+  "sound": "crack of a whip",
+  "status": "planned",
+  "now": "work-whip",
+  "loop": false,
+  "source": "docs/design/concept-art.md:123",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "The whipped prisoner at the post reacts",
+  "sound": "a strained grunt",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:123",
+  "note": "a grey figure inside the worker's picture; only the whip sounds"
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "The maid shakes out a blanket",
+  "sound": "cloth flapping",
+  "status": "planned",
+  "now": "work-cloth",
+  "loop": false,
+  "source": "docs/design/concept-art.md:154",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "The barkeep pours and serves drinks",
+  "sound": "drink running into a tankard, tankards clinking",
+  "status": "planned",
+  "now": "work-pour / work-dishes",
+  "loop": true,
+  "source": "docs/design/concept-art.md:157",
+  "note": "pouring needs a real loop"
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "Trainers and trainees spar or hit a straw post",
+  "sound": "wooden weapons knocking, thuds on straw",
+  "status": "planned",
+  "now": "work-spar / work-thump",
+  "loop": false,
+  "source": "docs/design/concept-art.md:163",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "Minstrels play in the taproom",
+  "sound": "lute strings plucked",
+  "status": "planned",
+  "now": "work-strings",
+  "loop": true,
+  "source": "docs/design/concept-art.md:41",
+  "note": "needs a real loop"
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "People talk or teach: envoys at their stands, a lesson, dealers",
+  "sound": "low murmur of talk without words",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:165",
+  "note": "silent by the plan: talking and teaching are \"quiet\""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "A chained worker moves with a chain at the ankle",
+  "sound": "a few links dragging",
+  "status": "planned",
+  "now": "work-chain",
+  "loop": false,
+  "source": "docs/design/concept-art.md:124",
+  "note": "only where the work itself is chains"
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "A room's own flame, forge, steam or water runs on",
+  "sound": "crackling fire, hissing steam, trickling water",
+  "status": "planned",
+  "now": "room-fire / room-steam / room-water",
+  "loop": true,
+  "source": "docs/design/concept-art.md:116",
+  "note": ""
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "People rest, eat, drink or sleep in tavern, mess and dormitory",
+  "sound": "snores, chewing, gulps, a laugh",
+  "status": "planned",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:154",
+  "note": "planned, but these sounds have no file yet"
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "Captives sit in the prison cells",
+  "sound": "a clinking shackle, a shifted body on straw, a low sigh",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:155",
+  "note": "only their calm pictures' words would play, sighs have no file"
+ },
+ {
+  "where": "Fort: rooms",
+  "moment": "The tavern or mess hall is full of guests",
+  "sound": "a warm hubbub of voices and cups",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:157",
+  "note": "only single people sound, no crowd"
+ },
+ {
+  "where": "Fort: walkways",
+  "moment": "People stroll along the walkways between the rooms",
+  "sound": "light footsteps on timber or stone",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:138",
+  "note": "the fort's plan has only work, not walking"
+ },
+ {
+  "where": "Fort: gate",
+  "moment": "Newcomers and guards come in through the gate",
+  "sound": "heavy gate creaking, steps on the road",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:160",
+  "note": "the picture shows a newcomer coming in; no sound named"
+ },
+ {
+  "where": "Fort: a raid",
+  "moment": "Raiders break into the fort and a fight starts in one of its rooms",
+  "sound": "alarm bell, a door smashed in",
+  "status": "general",
+  "now": "voice-<voice>-cry",
+  "loop": false,
+  "source": "docs/design/concept-art.md:213",
+  "note": "only the enemy's cry plays"
+ },
+ {
+  "where": "Fort: a raid",
+  "moment": "The squad walks through the fort's own rooms to the raiders",
+  "sound": "footsteps on that room's floor",
+  "status": "planned",
+  "now": "step-<ground>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:213",
+  "note": ""
+ },
+ {
+  "where": "Fort screen",
+  "moment": "The fort appears after a load or a closed screen and the camera zooms in or out",
+  "sound": "nothing of its own; the rooms and wind swell and fade",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:302",
+  "note": "the closeness already changes what is heard"
+ },
+ {
+  "where": "Fort screen",
+  "moment": "A menu icon at the left slides out with its word under the mouse",
+  "sound": "soft tick",
+  "status": "planned",
+  "now": "hover",
+  "loop": false,
+  "source": "docs/design/concept-art.md:302",
+  "note": ""
+ },
+ {
+  "where": "Fort screen",
+  "moment": "A new menu loses its padlock for the first time (Market, War Room, Embassy, Fortune ...)",
+  "sound": "padlock springing open, small bright note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:324",
+  "note": ""
+ },
+ {
+  "where": "Fort screen",
+  "moment": "The switch between plain fort, jobs, toggles and other views",
+  "sound": "a flick, light plates sliding in",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:302",
+  "note": ""
+ },
+ {
+  "where": "Fort screen",
+  "moment": "The colour view is switched on and every room fills with green, amber or red",
+  "sound": "flick of a switch, a soft wash",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:312",
+  "note": ""
+ },
+ {
+  "where": "Fort screen",
+  "moment": "A building's row in the goods bar opens or closes, or all of them",
+  "sound": "small drawer in and out",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:315",
+  "note": ""
+ },
+ {
+  "where": "Fort screen",
+  "moment": "The full goods list opens as a big sheet over the fort",
+  "sound": "large sheet of paper laid down",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:309",
+  "note": ""
+ },
+ {
+  "where": "Fort screen",
+  "moment": "A good's icon is pressed and its small card opens",
+  "sound": "light card flicked onto a table",
+  "status": "planned",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:478",
+  "note": ""
+ },
+ {
+  "where": "Fort screen",
+  "moment": "A good runs short or out and gets its yellow or red mark",
+  "sound": "hollow tap on an empty crate",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:316",
+  "note": "best once, at the turn of the week"
+ },
+ {
+  "where": "Fort screen",
+  "moment": "The row of people's cards is hidden or shown in one or two rows",
+  "sound": "cards slid along a table",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:302",
+  "note": ""
+ },
+ {
+  "where": "Fort screen",
+  "moment": "The red End Week board on its iron chains is pressed",
+  "sound": "wooden board knocked, chains rattling",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:322",
+  "note": "it only opens the last-look page; the week's sound comes later"
+ },
+ {
+  "where": "Top bar",
+  "moment": "Gold goes up or down after something bought or sold",
+  "sound": "coins",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/concept-art.md:490",
+  "note": ""
+ },
+ {
+  "where": "Top bar",
+  "moment": "Prestige fills the slim bar up to the next small gift",
+  "sound": "rising shimmer, ribbon pulled off a gift",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:491",
+  "note": "the plan has only the big tier"
+ },
+ {
+  "where": "Top bar",
+  "moment": "The thralls are no longer held: the sign between Control and Defiance flips to red",
+  "sound": "chain snapping, low growl",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:492",
+  "note": ""
+ },
+ {
+  "where": "Top bar",
+  "moment": "The next raid comes close (the red weeks beside the swords)",
+  "sound": "far war horn",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:490",
+  "note": "once, as a new week starts"
+ },
+ {
+  "where": "Top bar",
+  "moment": "Somebody appears among those about to leave",
+  "sound": "worried low note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:490",
+  "note": ""
+ },
+ {
+  "where": "Top bar",
+  "moment": "The gear at the right opens the menu",
+  "sound": "click, light wood panel",
+  "status": "planned",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:490",
+  "note": ""
+ },
+ {
+  "where": "Weekly paper",
+  "moment": "The week's paper opens",
+  "sound": "heavy newsprint unfolding",
+  "status": "planned",
+  "now": "paper",
+  "loop": false,
+  "source": "docs/design/concept-art.md:221",
+  "note": ""
+ },
+ {
+  "where": "Weekly paper",
+  "moment": "A big story carries the red BREAKING stamp",
+  "sound": "big wooden stamp thumping on paper",
+  "status": "general",
+  "now": "paper",
+  "loop": false,
+  "source": "docs/design/concept-art.md:226",
+  "note": "the stamp lies on the page already; a thump as the paper opens would sell it"
+ },
+ {
+  "where": "Weekly paper",
+  "moment": "A small news story is pressed and opens large",
+  "sound": "page corner flipped, paper slid out",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:224",
+  "note": ""
+ },
+ {
+  "where": "Weekly paper",
+  "moment": "A merc's comment under a story is spoken",
+  "sound": "tiny pop of a speech bubble",
+  "status": "general",
+  "now": "base",
+  "loop": false,
+  "source": "docs/design/concept-art.md:221",
+  "note": "only the voice today"
+ },
+ {
+  "where": "Weekly paper",
+  "moment": "The paper is put away: To the Hold",
+  "sound": "paper folded up",
+  "status": "general",
+  "now": "close",
+  "loop": false,
+  "source": "docs/design/concept-art.md:225",
+  "note": ""
+ },
+ {
+  "where": "Special edition",
+  "moment": "The first paper of the year opens",
+  "sound": "thicker paper unfolding with a festive bell",
+  "status": "general",
+  "now": "paper",
+  "loop": false,
+  "source": "docs/design/concept-art.md:225",
+  "note": "same sound as any week"
+ },
+ {
+  "where": "Special edition",
+  "moment": "READ MORE is pressed and the year's pages open",
+  "sound": "large page turned",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:225",
+  "note": ""
+ },
+ {
+  "where": "Special edition",
+  "moment": "Pages of the company's year and chronicle are turned",
+  "sound": "newsprint page turning",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:75",
+  "note": ""
+ },
+ {
+  "where": "Old papers",
+  "moment": "A past year or an old paper is taken out and opened",
+  "sound": "dry old paper pulled from a stack",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:76",
+  "note": "the week's own sound could serve"
+ },
+ {
+  "where": "Calendar",
+  "moment": "A past week is pressed and opens",
+  "sound": "calendar leaf lifted",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:71",
+  "note": ""
+ },
+ {
+  "where": "Quest board",
+  "moment": "The board opens with its notices on brass pins",
+  "sound": "several sheets fluttering on wood",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:228",
+  "note": ""
+ },
+ {
+  "where": "Quest board",
+  "moment": "A quest's notice is picked",
+  "sound": "poster pulled off its pin",
+  "status": "planned",
+  "now": "poster",
+  "loop": false,
+  "source": "docs/design/concept-art.md:228",
+  "note": ""
+ },
+ {
+  "where": "Quest board",
+  "moment": "A tab of another quest is pressed while choosing the squad",
+  "sound": "sheet of stiff paper brought to the front",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:229",
+  "note": ""
+ },
+ {
+  "where": "Quest board",
+  "moment": "A threat's candle burns down beside its notice",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:228",
+  "note": "a drawing; no flame moves"
+ },
+ {
+  "where": "Quest board",
+  "moment": "A quest with a special condition is opened (Blizzard, Dread Fog, Blood Moon, Favourable Omens)",
+  "sound": "short dark or bright breath behind the paper",
+  "status": "general",
+  "now": "poster",
+  "loop": false,
+  "source": "docs/design/concept-art.md:233",
+  "note": ""
+ },
+ {
+  "where": "Quest board",
+  "moment": "A quest that sets one faction against another is picked",
+  "sound": "poster with two blades crossing",
+  "status": "general",
+  "now": "poster",
+  "loop": false,
+  "source": "docs/design/concept-art.md:233",
+  "note": ""
+ },
+ {
+  "where": "Choosing the squad",
+  "moment": "Somebody is put on a seat and stands large on the stage",
+  "sound": "boots stepping up, belt buckle",
+  "status": "planned",
+  "now": "squad",
+  "loop": false,
+  "source": "docs/design/concept-art.md:229",
+  "note": ""
+ },
+ {
+  "where": "Choosing the squad",
+  "moment": "Somebody is taken off a seat",
+  "sound": "boots stepping away",
+  "status": "planned",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:229",
+  "note": ""
+ },
+ {
+  "where": "Choosing the squad",
+  "moment": "Auto-Pick fills all seats at once",
+  "sound": "three quick steps falling in",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:229",
+  "note": ""
+ },
+ {
+  "where": "Choosing the squad",
+  "moment": "Clear empties the seats",
+  "sound": "several boots stepping away",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:229",
+  "note": ""
+ },
+ {
+  "where": "Choosing the squad",
+  "moment": "The win chance and injury gauges swing to a new number",
+  "sound": "needle ticking round, up bright, down dull",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:229",
+  "note": ""
+ },
+ {
+  "where": "Choosing the squad",
+  "moment": "Send is pressed",
+  "sound": "horn blast",
+  "status": "planned",
+  "now": "send-off",
+  "loop": false,
+  "source": "docs/design/concept-art.md:229",
+  "note": ""
+ },
+ {
+  "where": "Battle items",
+  "moment": "A seat's item box is pressed and the item panel lies over the list",
+  "sound": "leather roll of tools laid open",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:242",
+  "note": ""
+ },
+ {
+  "where": "Battle items",
+  "moment": "An item is picked up",
+  "sound": "small bottle or blade lifted",
+  "status": "planned",
+  "now": "pick-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:243",
+  "note": ""
+ },
+ {
+  "where": "Battle items",
+  "moment": "An item is given to a merc and glows gold beside them",
+  "sound": "glass clink and strap tightened",
+  "status": "general",
+  "now": "drop",
+  "loop": false,
+  "source": "docs/design/concept-art.md:243",
+  "note": "relics have their own sound, battle items none"
+ },
+ {
+  "where": "Battle items",
+  "moment": "Two mercs swap items, by dragging or with the round arrows",
+  "sound": "two quick clinks",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:243",
+  "note": ""
+ },
+ {
+  "where": "Battle items",
+  "moment": "An item is dropped on somebody who cannot carry it",
+  "sound": "dull refusal",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/concept-art.md:244",
+  "note": ""
+ },
+ {
+  "where": "Arsenal",
+  "moment": "A battle item is unlocked and loses its padlock",
+  "sound": "padlock off, blade drawn from a rack",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:248",
+  "note": "bought on the upgrades page; only a click there"
+ },
+ {
+  "where": "Side quests",
+  "moment": "The list of people slides in from the left and the board goes dark",
+  "sound": "wooden drawer sliding, 0.3 seconds",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:259",
+  "note": ""
+ },
+ {
+  "where": "Side quests",
+  "moment": "The list slides out again when done",
+  "sound": "drawer pushed shut",
+  "status": "general",
+  "now": "close",
+  "loop": false,
+  "source": "docs/design/concept-art.md:259",
+  "note": ""
+ },
+ {
+  "where": "Side quests",
+  "moment": "Somebody is sent on a side quest: a green tick and their face on the note",
+  "sound": "quill tick on paper, quick steps off",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:261",
+  "note": ""
+ },
+ {
+  "where": "Side quests",
+  "moment": "They are called back and the tick goes",
+  "sound": "tick rubbed out",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:261",
+  "note": ""
+ },
+ {
+  "where": "Side quests",
+  "moment": "Goods are delivered for a side quest",
+  "sound": "crate handed over, coins",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/concept-art.md:263",
+  "note": ""
+ },
+ {
+  "where": "Side quests",
+  "moment": "A trained captive is handed over for a side quest",
+  "sound": "chain passed on, coins",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/concept-art.md:263",
+  "note": ""
+ },
+ {
+  "where": "Side quests",
+  "moment": "A captive is moved to the front of the training",
+  "sound": "shackle clink, push forward",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:263",
+  "note": ""
+ },
+ {
+  "where": "Side quests",
+  "moment": "The dice beside the job are pressed and another one is dealt for 10 gold",
+  "sound": "dice rattling, note torn off, coins",
+  "status": "general",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/concept-art.md:262",
+  "note": "only the coins"
+ },
+ {
+  "where": "Side quests",
+  "moment": "Somebody too weak, hurt or already busy is pressed",
+  "sound": "dull refusal",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/concept-art.md:260",
+  "note": ""
+ },
+ {
+  "where": "Goals",
+  "moment": "A goal's round seal on the fort is pressed; its step shows or hides",
+  "sound": "wax seal tapped",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:276",
+  "note": ""
+ },
+ {
+  "where": "Goals",
+  "moment": "A goal's card opens by itself",
+  "sound": "small bell and a card laid down",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:277",
+  "note": ""
+ },
+ {
+  "where": "Goals",
+  "moment": "A step of a goal is done",
+  "sound": "quill tick, one bright note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:276",
+  "note": ""
+ },
+ {
+  "where": "Goals",
+  "moment": "A goal is finished: garland, cheering people, falling paper",
+  "sound": "short happy fanfare, cheers, paper fluttering",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:280",
+  "note": "a big reward with no sound of its own"
+ },
+ {
+  "where": "Goals",
+  "moment": "The points of a finished goal are given as a gold star",
+  "sound": "star landing with a ring",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:280",
+  "note": ""
+ },
+ {
+  "where": "Goals",
+  "moment": "New goals open up under a finished one",
+  "sound": "cards dealt one after another",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:280",
+  "note": ""
+ },
+ {
+  "where": "Goals",
+  "moment": "A goal is put on the list or taken off with its little flag",
+  "sound": "small flag stuck into wood, pulled out",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:279",
+  "note": ""
+ },
+ {
+  "where": "Goals",
+  "moment": "A step's green button leads to the right place",
+  "sound": "bright click",
+  "status": "planned",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:278",
+  "note": ""
+ },
+ {
+  "where": "Achievements",
+  "moment": "A new achievement is earned as the week ends",
+  "sound": "medal struck, proud chime",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:295",
+  "note": ""
+ },
+ {
+  "where": "Achievements",
+  "moment": "The first one ever makes the page appear",
+  "sound": "the same with a page unfolding",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:292",
+  "note": ""
+ },
+ {
+  "where": "Achievements",
+  "moment": "An earned one is pressed and its picture opens large",
+  "sound": "picture frame lifted",
+  "status": "planned",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:294",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The squad walks in to the next stop",
+  "sound": "footsteps on that ground",
+  "status": "planned",
+  "now": "step-<ground>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:330",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The place's own background runs (crypt, foggy woods, snow wastes)",
+  "sound": "dripping crypt, still woods, mountain wind",
+  "status": "planned",
+  "now": "amb:<place>",
+  "loop": true,
+  "source": "docs/design/concept-art.md:205",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "Fog or snowfall hangs over the stage",
+  "sound": "hushed air, soft wind",
+  "status": "planned",
+  "now": "wx:fog / wx:snowfall",
+  "loop": true,
+  "source": "docs/design/concept-art.md:207",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The scene changes from one stop to the next and the route's marker moves on",
+  "sound": "light rustle of cloth",
+  "status": "planned",
+  "now": "rustle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:330",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "A stop on the route turns gold when it is passed",
+  "sound": "small gold ping",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:358",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The squad rests at a camp (gravediggers' camp, charcoal burners, hot spring)",
+  "sound": "fire crackling, packs dropped, a relieved breath",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:209",
+  "note": "only a fire or steam in the picture would sound"
+ },
+ {
+  "where": "On a quest",
+  "moment": "Speed or Auto is changed",
+  "sound": "flick of a switch",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:330",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "The quest is paused or runs on",
+  "sound": "everything drops away, then swells back",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:330",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "Skip battle or Skip quest is pressed",
+  "sound": "fast whoosh forward",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:350",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "Loot lands in the bag piece by piece",
+  "sound": "small notes by rarity, coins",
+  "status": "planned",
+  "now": "loot-common to loot-mythic, coins-few",
+  "loop": false,
+  "source": "docs/design/concept-art.md:330",
+  "note": ""
+ },
+ {
+  "where": "On a quest",
+  "moment": "A person met on the way is helped and joins the company",
+  "sound": "relieved breath, handshake, bright note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:211",
+  "note": "the pinned trapper; only the curio's answer plays"
+ },
+ {
+  "where": "On a quest",
+  "moment": "A beaten enemy is captured and led off",
+  "sound": "rope pulled tight, shackles closing",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:211",
+  "note": "the wolf-rider"
+ },
+ {
+  "where": "On a quest",
+  "moment": "A merc speaks in a bubble",
+  "sound": "tiny pop of the bubble",
+  "status": "general",
+  "now": "base",
+  "loop": false,
+  "source": "docs/design/concept-art.md:340",
+  "note": "only the voice"
+ },
+ {
+  "where": "Test on the way",
+  "moment": "The merc walks up to the thing in the way",
+  "sound": "a few careful steps",
+  "status": "planned",
+  "now": "check-step",
+  "loop": false,
+  "source": "docs/design/concept-art.md:335",
+  "note": ""
+ },
+ {
+  "where": "Test on the way",
+  "moment": "The merc works on it: smithing, building, healing, threatening, blessing",
+  "sound": "strokes that fit the deed",
+  "status": "planned",
+  "now": "act-<action>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:209",
+  "note": ""
+ },
+ {
+  "where": "Test on the way",
+  "moment": "The roll runs along the bar towards the gold line",
+  "sound": "sparks racing along iron, rising in pitch",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:335",
+  "note": "the most tense second of a test"
+ },
+ {
+  "where": "Test on the way",
+  "moment": "The roll crosses the line: passed",
+  "sound": "bright strike of success",
+  "status": "planned",
+  "now": "pass",
+  "loop": false,
+  "source": "docs/design/concept-art.md:335",
+  "note": ""
+ },
+ {
+  "where": "Test on the way",
+  "moment": "The thing gives way after a pass",
+  "sound": "lock, wood, stone or beast giving way",
+  "status": "planned",
+  "now": "open-<thing>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:335",
+  "note": ""
+ },
+ {
+  "where": "Test on the way",
+  "moment": "The spark dies short of the line and the iron cracks: Failed",
+  "sound": "spark fizzling out, iron cracking",
+  "status": "general",
+  "now": "fail",
+  "loop": false,
+  "source": "docs/design/concept-art.md:355",
+  "note": "the general failure sound; the cracking bar has none"
+ },
+ {
+  "where": "Test on the way",
+  "moment": "The thing breaks or stays shut after a failure",
+  "sound": "iron snapping, a forge going out",
+  "status": "planned",
+  "now": "shut-<thing>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:355",
+  "note": ""
+ },
+ {
+  "where": "Test on the way",
+  "moment": "The lost prize's card tears and turns grey",
+  "sound": "thick paper ripped",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:356",
+  "note": ""
+ },
+ {
+  "where": "Test on the way",
+  "moment": "A failed test strikes the merc: damage over the head",
+  "sound": "blow, a pained grunt",
+  "status": "general",
+  "now": "hurt",
+  "loop": false,
+  "source": "docs/design/concept-art.md:357",
+  "note": "the voice only; no blow is named"
+ },
+ {
+  "where": "Test on the way",
+  "moment": "A failed test harms or weakens the whole squad",
+  "sound": "wide dull blast, groans",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:357",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "A close blow swings and lands",
+  "sound": "whoosh, then weapon on flesh, bone or armour",
+  "status": "planned",
+  "now": "swing-<weapon>, land-<weapon>, body-<body>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:334",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "An arrow, bolt or thrown thing leaves and hits",
+  "sound": "bowstring, whistle, thud",
+  "status": "planned",
+  "now": "swing-<weapon>, land-<weapon>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:209",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "A spell is cast and hits: frost, holy light, lightning, a fireball",
+  "sound": "crackling ice, choir ring, thunder crack, roaring fire",
+  "status": "planned",
+  "now": "cast-<element>, land-spell-<element>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:209",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "A blow is blocked by a shield",
+  "sound": "metal clang",
+  "status": "planned",
+  "now": "hit-metal",
+  "loop": false,
+  "source": "docs/design/concept-art.md:210",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "A critical hit",
+  "sound": "extra crack over the blow",
+  "status": "planned",
+  "now": "crit",
+  "loop": false,
+  "source": "docs/design/concept-art.md:338",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "A blow hits a weakness (Weak)",
+  "sound": "sharper crunch with a bright edge",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:359",
+  "note": "only a little louder today"
+ },
+ {
+  "where": "Fight",
+  "moment": "A blow is resisted",
+  "sound": "dull thud, as if into padding",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:359",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "A merc or foe gets a boost or a harmful effect",
+  "sound": "rising or sinking shimmer",
+  "status": "planned",
+  "now": "buff / debuff-<kind>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:334",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "A health bar goes down",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:359",
+  "note": "the blow says it"
+ },
+ {
+  "where": "Fight",
+  "moment": "An enemy falls",
+  "sound": "dying cry, body dropping",
+  "status": "planned",
+  "now": "voice-<voice>-hurt, body-<body>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:340",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "The boss appears: stage goes dark, big portrait, name and powers",
+  "sound": "deep hit, the boss's cry",
+  "status": "planned",
+  "now": "cutin",
+  "loop": false,
+  "source": "docs/design/concept-art.md:336",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "On Auto a gold line drains until the boss's card moves on",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:336",
+  "note": "a quiet timer"
+ },
+ {
+  "where": "Fight",
+  "moment": "A merc's big move: a slanted band with the portrait shoots across",
+  "sound": "sharp sweep with a sting",
+  "status": "planned",
+  "now": "cutin",
+  "loop": false,
+  "source": "docs/design/concept-art.md:339",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "The killing blow on the boss freezes, the scene black and red",
+  "sound": "all sound cut, one deep boom held",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:337",
+  "note": "the boss's death sound comes only after the freeze"
+ },
+ {
+  "where": "Fight",
+  "moment": "The boss's health bar shatters",
+  "sound": "thick glass bursting",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:338",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "The boss falls",
+  "sound": "long collapsing roar",
+  "status": "planned",
+  "now": "boss-death",
+  "loop": false,
+  "source": "docs/design/concept-art.md:338",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "A merc goes down; the stage loses its colour",
+  "sound": "heavy fall, all else muffled, one heartbeat",
+  "status": "planned",
+  "now": "merc-downed",
+  "loop": false,
+  "source": "docs/design/concept-art.md:354",
+  "note": "the muffling is not planned"
+ },
+ {
+  "where": "Fight",
+  "moment": "The slip with the injury pops up over the merc's card",
+  "sound": "bone crack, paper slip slapped down",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:354",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "The win gauge falls to a new, lower chance",
+  "sound": "needle dropping with a dull tick",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:354",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "The fallen merc stands up again at the next stop with one health",
+  "sound": "groan, armour rattling upright",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:354",
+  "note": ""
+ },
+ {
+  "where": "Fight",
+  "moment": "An item breaks an enemy's special power: its ghost skin flies off like glass and the icon breaks in two",
+  "sound": "glassy shatter with a magic burst",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:363",
+  "note": "every coating has its own look bursting off"
+ },
+ {
+  "where": "Fight",
+  "moment": "The coated blade leaves a coloured trail as it swings",
+  "sound": "shimmering swish",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:363",
+  "note": "only the plain swing"
+ },
+ {
+  "where": "Faction quest",
+  "moment": "The envoy stands there with the banner and speaks from a bubble",
+  "sound": "banner cloth in the wind, pop of the bubble",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:364",
+  "note": "no sound named for envoys; the voice aside"
+ },
+ {
+  "where": "Faction quest",
+  "moment": "A merc answers the envoy",
+  "sound": "pop of the bubble",
+  "status": "general",
+  "now": "base",
+  "loop": false,
+  "source": "docs/design/concept-art.md:364",
+  "note": ""
+ },
+ {
+  "where": "Quest under Blood Moon",
+  "moment": "The cloth banner unrolls with its name and the huge red moon rises",
+  "sound": "heavy cloth dropping, deep red drone",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:365",
+  "note": ""
+ },
+ {
+  "where": "Quest under Blood Moon",
+  "moment": "The red moon hangs over the whole quest, the foes' eyes glow",
+  "sound": "low uneasy hum, far howls",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:365",
+  "note": ""
+ },
+ {
+  "where": "Quest under Dread Fog",
+  "moment": "The cloth banner unrolls and the fog drains half of every health bar",
+  "sound": "cloth dropping, cold breath sucked in, squad gasping",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:365",
+  "note": ""
+ },
+ {
+  "where": "Quest under Dread Fog",
+  "moment": "The fog with its faces stays round the squad",
+  "sound": "whispering, cold wind",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:365",
+  "note": "ordinary fog may play, the whispers not"
+ },
+ {
+  "where": "Quest under another condition",
+  "moment": "A banner names it as the quest starts (blizzard, favourable omens)",
+  "sound": "cloth dropping, icy gust or bright chime",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:233",
+  "note": ""
+ },
+ {
+  "where": "End of a quest",
+  "moment": "The hoard opens and lights the hall",
+  "sound": "heavy chest lid, gold glow",
+  "status": "planned",
+  "now": "chest",
+  "loop": false,
+  "source": "docs/design/concept-art.md:358",
+  "note": ""
+ },
+ {
+  "where": "End of a quest",
+  "moment": "The red banner Quest complete, everybody cheers",
+  "sound": "victory fanfare, cheers",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:358",
+  "note": "nothing named; at best music"
+ },
+ {
+  "where": "End of a quest",
+  "moment": "The quest is lost",
+  "sound": "low falling horn, wind over the field",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:358",
+  "note": "no picture of its own either"
+ },
+ {
+  "where": "End of a quest",
+  "moment": "The squad comes home",
+  "sound": "warm homecoming horn, gate",
+  "status": "planned",
+  "now": "homecoming",
+  "loop": false,
+  "source": "docs/design/concept-art.md:201",
+  "note": ""
+ },
+ {
+  "where": "End of a quest",
+  "moment": "Experience counts up for each merc",
+  "sound": "quick little ticks",
+  "status": "planned",
+  "now": "xp-tick",
+  "loop": false,
+  "source": "docs/design/concept-art.md:201",
+  "note": ""
+ },
+ {
+  "where": "End of a quest",
+  "moment": "A merc gains a level",
+  "sound": "rising bright chord",
+  "status": "planned",
+  "now": "level-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:201",
+  "note": ""
+ },
+ {
+  "where": "Leaving on a quest",
+  "moment": "Tabs, seats and list slide away and the scene fills the screen",
+  "sound": "wood and paper sliding aside",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:748",
+  "note": ""
+ },
+ {
+  "where": "Leaving on a quest",
+  "moment": "The first merc shouts, everybody cheers",
+  "sound": "horn, shout, one cheer",
+  "status": "planned",
+  "now": "send-off, angry, cry-man / cry-woman",
+  "loop": false,
+  "source": "docs/design/concept-art.md:748",
+  "note": ""
+ },
+ {
+  "where": "Leaving on a quest",
+  "moment": "The squad marches out at the right",
+  "sound": "several boots marching off",
+  "status": "planned",
+  "now": "step-<ground>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:749",
+  "note": ""
+ },
+ {
+  "where": "Leaving on a quest",
+  "moment": "The notice is stamped SENT",
+  "sound": "heavy stamp on paper",
+  "status": "planned",
+  "now": "stamp",
+  "loop": false,
+  "source": "docs/design/concept-art.md:749",
+  "note": ""
+ },
+ {
+  "where": "Leaving on a quest",
+  "moment": "The squad's small figures walk the golden route over the world map",
+  "sound": "tiny quick footsteps on parchment",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:750",
+  "note": ""
+ },
+ {
+  "where": "Leaving on a quest",
+  "moment": "The squad reaches its goal on the map",
+  "sound": "small flag stuck into the map",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:750",
+  "note": ""
+ },
+ {
+  "where": "Leaving on a quest",
+  "moment": "Call Back is pressed and the stamp goes",
+  "sound": "short recall whistle, paper peeled",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:752",
+  "note": ""
+ },
+ {
+  "where": "Leaving on a quest",
+  "moment": "The squad walks home over the map",
+  "sound": "tiny footsteps, tired and slower",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:754",
+  "note": ""
+ },
+ {
+  "where": "Last look before the week ends",
+  "moment": "The page opens and nothing or little is wrong",
+  "sound": "sheet of paper laid down",
+  "status": "planned",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:383",
+  "note": ""
+ },
+ {
+  "where": "Last look before the week ends",
+  "moment": "The page opens and somebody is about to leave, on red",
+  "sound": "paper with a low warning note",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:381",
+  "note": ""
+ },
+ {
+  "where": "Last look before the week ends",
+  "moment": "A trouble is mended and its line goes away",
+  "sound": "pen stroke through a line",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:381",
+  "note": ""
+ },
+ {
+  "where": "Last look before the week ends",
+  "moment": "The last trouble is gone: All is well",
+  "sound": "small contented chime",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:383",
+  "note": ""
+ },
+ {
+  "where": "Last look before the week ends",
+  "moment": "The red End Week board is pressed (or Enter)",
+  "sound": "deep bell, the week passing",
+  "status": "planned",
+  "now": "week-end",
+  "loop": false,
+  "source": "docs/design/concept-art.md:385",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "The big sheet opens",
+  "sound": "large sheet of paper unrolled",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:393",
+  "note": "at best the general one; the main page of every week"
+ },
+ {
+  "where": "Week's report",
+  "moment": "Somebody reached a new level",
+  "sound": "rising bright chord",
+  "status": "planned",
+  "now": "level-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:409",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Somebody's single skill rose",
+  "sound": "one small rising note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:409",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Somebody is held back from the next level",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:409",
+  "note": "a state, not an event"
+ },
+ {
+  "where": "Week's report",
+  "moment": "The week's gold is shown with its bars",
+  "sound": "handful of coins",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:408",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Prestige, Morale or Terror bar goes up",
+  "sound": "bar filling, rising tick",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:408",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Morale falls",
+  "sound": "bar sinking, dull tick",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:408",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Prestige reaches a new tier",
+  "sound": "grand tune",
+  "status": "planned",
+  "now": "prestige",
+  "loop": false,
+  "source": "docs/design/concept-art.md:408",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "The quest of the week was lost",
+  "sound": "low torn note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:410",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A merc stands in a red frame, hurt",
+  "sound": "dull blow",
+  "status": "planned",
+  "now": "hit-flesh",
+  "loop": false,
+  "source": "docs/design/concept-art.md:410",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Side quests done are paid",
+  "sound": "coins poured on a table",
+  "status": "planned",
+  "now": "coins-few / coins-pile",
+  "loop": false,
+  "source": "docs/design/concept-art.md:410",
+  "note": "nearest rule: gold found"
+ },
+ {
+  "where": "Week's report",
+  "moment": "Defiance is over Control: the thralls are not held",
+  "sound": "chains rattling, angry murmur",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:410",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Captives are ready for sale",
+  "sound": "cell door, shackles",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:410",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "A captive became a thrall or was won over",
+  "sound": "collar closing; warm welcome",
+  "status": "planned",
+  "now": "thrall / win-over",
+  "loop": false,
+  "source": "docs/design/concept-art.md:398",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Goods are running out",
+  "sound": "hollow crate, one low note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:410",
+  "note": "bad-news exists as a file"
+ },
+ {
+  "where": "Week's report",
+  "moment": "A lesson is finished: green seal with a tick",
+  "sound": "wax seal pressed, school bell",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:398",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "\"…and 5 more\" opens the rest",
+  "sound": "small slip slid out",
+  "status": "planned",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:395",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "One of the week's comments is spoken",
+  "sound": "tiny pop of the bubble",
+  "status": "general",
+  "now": "base",
+  "loop": false,
+  "source": "docs/design/concept-art.md:412",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Somebody was lost to hunger, thirst or left",
+  "sound": "slow sad tune",
+  "status": "planned",
+  "now": "farewell",
+  "loop": false,
+  "source": "docs/design/concept-art.md:381",
+  "note": ""
+ },
+ {
+  "where": "Week's report",
+  "moment": "Next Week is pressed",
+  "sound": "carved board knocked, page turned on",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:401",
+  "note": ""
+ },
+ {
+  "where": "Morale and Terror",
+  "moment": "A good is switched on or off for the people",
+  "sound": "mug set down, mug taken away",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:435",
+  "note": ""
+ },
+ {
+  "where": "Morale and Terror",
+  "moment": "A good is given to one person, face by face",
+  "sound": "small thing handed over",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:436",
+  "note": ""
+ },
+ {
+  "where": "Morale and Terror",
+  "moment": "The eye hides or shows the locked goods and the plates grow",
+  "sound": "blink-like flick, plates sliding",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:435",
+  "note": ""
+ },
+ {
+  "where": "Morale and Terror",
+  "moment": "The average Morale or Terror reaches a new step on the ruler",
+  "sound": "notch clicking in with a bright or dark note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:434",
+  "note": ""
+ },
+ {
+  "where": "Morale and Terror",
+  "moment": "The tug of war between Control and Defiance shifts",
+  "sound": "rope creaking under strain",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:438",
+  "note": ""
+ },
+ {
+  "where": "Morale and Terror",
+  "moment": "A guard is put on one of the three guard places",
+  "sound": "boots, spear butt on stone",
+  "status": "planned",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:438",
+  "note": ""
+ },
+ {
+  "where": "Building's page",
+  "moment": "A building's page opens; its room and workers are heard",
+  "sound": "paper sheet beside the room's own bustle",
+  "status": "planned",
+  "now": "open, work-<word>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:456",
+  "note": ""
+ },
+ {
+  "where": "Building's page",
+  "moment": "A worker's card is put on a free place",
+  "sound": "tool picked up, card laid down",
+  "status": "planned",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:457",
+  "note": ""
+ },
+ {
+  "where": "Building's page",
+  "moment": "A worker is taken off",
+  "sound": "tool put down",
+  "status": "planned",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:457",
+  "note": ""
+ },
+ {
+  "where": "Building's page",
+  "moment": "One more place for a worker is bought",
+  "sound": "hammer blows, coins",
+  "status": "planned",
+  "now": "build, confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:457",
+  "note": ""
+ },
+ {
+  "where": "Building's page",
+  "moment": "A good is picked and painted onto a tile, or dragged over several",
+  "sound": "soft brush dab for each tile",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:466",
+  "note": "a drag over many needs a run of light dabs"
+ },
+ {
+  "where": "Building's page",
+  "moment": "A tile is cleared",
+  "sound": "sweep of a brush",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:466",
+  "note": ""
+ },
+ {
+  "where": "Building's page",
+  "moment": "A new tile is bought",
+  "sound": "plank laid, coins",
+  "status": "general",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/concept-art.md:466",
+  "note": ""
+ },
+ {
+  "where": "Building's page",
+  "moment": "A tile stands still: blocked (red rim) or halted by winter (snow mark)",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:466",
+  "note": "a lasting state"
+ },
+ {
+  "where": "Building's page",
+  "moment": "A boost for the work is switched on or off, or its strength stepped up",
+  "sound": "lever pulled, notch by notch",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:460",
+  "note": ""
+ },
+ {
+  "where": "Building's page",
+  "moment": "Auto is switched on for a good",
+  "sound": "small clockwork wound up",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:466",
+  "note": ""
+ },
+ {
+  "where": "Building's page",
+  "moment": "An ordinary upgrade is bought",
+  "sound": "tools ringing, a proud short note",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:465",
+  "note": "the plan names a sound only for a place and a tier"
+ },
+ {
+  "where": "Building's page",
+  "moment": "The building is raised to its next tier",
+  "sound": "hammering, then a rising chord",
+  "status": "planned",
+  "now": "build, level-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:465",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "A faction's pennant is pressed and unfurls like a flag",
+  "sound": "heavy cloth snapping open",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:563",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "The pennant rolls up when another is pressed or on Back",
+  "sound": "cloth rolled in",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:563",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "The room turns into that people's home",
+  "sound": "wide soft whoosh of air",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:566",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "The envoy steps in from the right",
+  "sound": "a few steps, cloak and armour",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:566",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "The greeting's bubble grows out of the envoy's mouth",
+  "sound": "round little pop",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:566",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "A wagon of gifts is given to a faction",
+  "sound": "cart wheels creaking off, small chest clink",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:568",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "A wagon is taken back",
+  "sound": "cart rolling back",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:568",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "Favour with a faction reaches a new step with a new name",
+  "sound": "seal pressed, that people's short proud signal",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:565",
+  "note": ""
+ },
+ {
+  "where": "Embassy",
+  "moment": "Favour falls to a lower step",
+  "sound": "seal cracking, cold note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:565",
+  "note": ""
+ },
+ {
+  "where": "Embassy: Western Kingdom's home",
+  "moment": "The white castle over its city is on screen",
+  "sound": "far church bells, pigeons, city hum",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:505",
+  "note": ""
+ },
+ {
+  "where": "Embassy: Northern Jarldom's home",
+  "moment": "The hall over the fjord is on screen",
+  "sound": "water against hulls, gulls, cold wind",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:506",
+  "note": ""
+ },
+ {
+  "where": "Embassy: Eastern Empire's home",
+  "moment": "The crimson palace at sunset is on screen",
+  "sound": "far gong, wind at height, crowds below",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:507",
+  "note": ""
+ },
+ {
+  "where": "Embassy: Southern Isles' home",
+  "moment": "The harbour is on screen",
+  "sound": "surf, gulls, rigging",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:508",
+  "note": ""
+ },
+ {
+  "where": "Embassy: Wolfkin's home",
+  "moment": "The village in the giant pines is on screen",
+  "sound": "wind in pines, market talk, a far howl",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:509",
+  "note": ""
+ },
+ {
+  "where": "Embassy: Catfolk Bazaar's home",
+  "moment": "The golden dome by the oasis is on screen",
+  "sound": "bazaar murmur, little bells, palms",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:510",
+  "note": ""
+ },
+ {
+  "where": "Embassy: Elven Woods' home",
+  "moment": "The pale towers over the lake are on screen",
+  "sound": "birdsong, water, faint chimes",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:511",
+  "note": ""
+ },
+ {
+  "where": "Embassy: Dragon Throne's home",
+  "moment": "The great stairs are on screen, a dragon in the sky",
+  "sound": "deep wind, huge wings, far roar",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:512",
+  "note": ""
+ },
+ {
+  "where": "Embassy: Orc Horde's home",
+  "moment": "The war camp is on screen",
+  "sound": "war drums, fires, chains, rough shouts",
+  "status": "missing",
+  "now": "",
+  "loop": true,
+  "source": "docs/design/concept-art.md:513",
+  "note": ""
+ },
+ {
+  "where": "Building tree",
+  "moment": "A building's sign is picked: it lies on a raised card and its panel opens",
+  "sound": "wooden sign lifted off a hook",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:578",
+  "note": ""
+ },
+ {
+  "where": "Building tree",
+  "moment": "A grey sign loses its padlock because the building before it stands",
+  "sound": "padlock springing open, chain falling",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:577",
+  "note": ""
+ },
+ {
+  "where": "A building is finished",
+  "moment": "The page \"Smithy built!\" opens with the company celebrating",
+  "sound": "cheers, hats in the air, short fanfare",
+  "status": "general",
+  "now": "level-up, open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:584",
+  "note": "the rising chord ends the building; the page has nothing more"
+ },
+ {
+  "where": "Building",
+  "moment": "The build view opens: a bare fort, the shelf of signs slides up",
+  "sound": "shelf of wooden signs clattering in",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:596",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "A building's sign is picked and its possible places turn green",
+  "sound": "sign taken in hand",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:596",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "A place that does not fit is pressed; it says why",
+  "sound": "dull refusal",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/concept-art.md:596",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "A new place on top is bought and lands with its roof",
+  "sound": "timber and stone thudding down, coins",
+  "status": "planned",
+  "now": "build-land, level-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:64",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "A place is dug underground: pickaxe, then the earth bursts",
+  "sound": "pick strikes, earth breaking away",
+  "status": "planned",
+  "now": "work-pick, build-earth",
+  "loop": false,
+  "source": "docs/design/concept-art.md:64",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "A drape falls over the place where a building goes up",
+  "sound": "heavy cloth dropping",
+  "status": "planned",
+  "now": "build-cloth",
+  "loop": false,
+  "source": "docs/design/concept-art.md:64",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "Behind the drape they hammer and saw",
+  "sound": "hammers and a saw",
+  "status": "planned",
+  "now": "build-tools",
+  "loop": false,
+  "source": "docs/design/concept-art.md:64",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "The drape is blown off and the new building stands",
+  "sound": "cloth whipped away, rising chord",
+  "status": "planned",
+  "now": "build-off, level-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:64",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "A room is picked to be moved",
+  "sound": "room creaking loose from its beams",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:599",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "A room is moved: the drape falls over both places",
+  "sound": "cloth over both, hammers, cloth off",
+  "status": "planned",
+  "now": "build-cloth, build-tools, build-off",
+  "loop": false,
+  "source": "docs/design/concept-art.md:599",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "A warning: nobody in the company can work in this building",
+  "sound": "thoughtful low note",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:598",
+  "note": ""
+ },
+ {
+  "where": "Building",
+  "moment": "A building is demolished after the red question",
+  "sound": "timbers cracking and collapsing, dust",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:600",
+  "note": "gone for good, and silent"
+ },
+ {
+  "where": "Building",
+  "moment": "An empty foundation is removed",
+  "sound": "stones pulled out, rubble",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:600",
+  "note": ""
+ },
+ {
+  "where": "Decorating",
+  "moment": "The chest of decorations opens",
+  "sound": "wooden chest lid, things shifting inside",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:602",
+  "note": ""
+ },
+ {
+  "where": "Decorating",
+  "moment": "A decoration is taken from the chest or picked up again from its place",
+  "sound": "object lifted",
+  "status": "planned",
+  "now": "pick-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:604",
+  "note": ""
+ },
+ {
+  "where": "Decorating",
+  "moment": "A decoration is set down",
+  "sound": "object set on stone or wood",
+  "status": "planned",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:603",
+  "note": "the same sound as giving a job; its weight or material would be better"
+ },
+ {
+  "where": "Decorating",
+  "moment": "A decoration goes back into the chest",
+  "sound": "object dropped among others",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:604",
+  "note": "letting go over nothing is silent"
+ },
+ {
+  "where": "Decorating",
+  "moment": "A decoration is flipped left or right",
+  "sound": "short scrape and turn",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:603",
+  "note": ""
+ },
+ {
+  "where": "Decorating",
+  "moment": "Rings of light show the free places",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:604",
+  "note": "picking up already sounds"
+ },
+ {
+  "where": "Jobs",
+  "moment": "Somebody is picked up by their card",
+  "sound": "card lifted, small cloth rustle",
+  "status": "planned",
+  "now": "pick-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:618",
+  "note": ""
+ },
+ {
+  "where": "Jobs",
+  "moment": "The person in hand passes over a place where they help: green, or gold for the best",
+  "sound": "soft tick, a brighter one for gold",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:618",
+  "note": ""
+ },
+ {
+  "where": "Jobs",
+  "moment": "The person is dropped on a workplace",
+  "sound": "tool taken in hand",
+  "status": "planned",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:618",
+  "note": ""
+ },
+ {
+  "where": "Jobs",
+  "moment": "Two people swap their jobs",
+  "sound": "two quick handovers",
+  "status": "general",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:618",
+  "note": ""
+ },
+ {
+  "where": "Jobs",
+  "moment": "Somebody is dropped back on the row and has no job",
+  "sound": "tool put down",
+  "status": "planned",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:618",
+  "note": ""
+ },
+ {
+  "where": "Jobs",
+  "moment": "Somebody is dropped where they cannot work",
+  "sound": "dull refusal",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/concept-art.md:618",
+  "note": ""
+ },
+ {
+  "where": "Jobs",
+  "moment": "Somebody is let go over nothing and flies back",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:618",
+  "note": "by the plan"
+ },
+ {
+  "where": "Jobs",
+  "moment": "The list of workplaces is opened over the whole screen",
+  "sound": "wide sheet pulled across",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:616",
+  "note": ""
+ },
+ {
+  "where": "Jobs",
+  "moment": "A building falls into the red because too few work there",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:614",
+  "note": "a number the player just caused"
+ },
+ {
+  "where": "Boosts over the fort",
+  "moment": "A boost on a room is switched on or off, or its strength changed",
+  "sound": "lever pulled, notch by notch",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:642",
+  "note": ""
+ },
+ {
+  "where": "Boosts over the fort",
+  "moment": "A boost not owned yet is bought in the room",
+  "sound": "coins, new lever fitted",
+  "status": "general",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/concept-art.md:646",
+  "note": ""
+ },
+ {
+  "where": "Boosts over the fort",
+  "moment": "A boost has run out: red stripes, red edge round the room",
+  "sound": "sputter and stop",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:643",
+  "note": "once, when it happens"
+ },
+ {
+  "where": "Title screen",
+  "moment": "The painted title stands still",
+  "sound": "nothing but music",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:653",
+  "note": "a still drawing by ruling"
+ },
+ {
+  "where": "Title screen",
+  "moment": "New company is pressed",
+  "sound": "big old book opened",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:651",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "One step leads to the next",
+  "sound": "page of a heavy book turned",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:666",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "A story or how hard it will be is picked",
+  "sound": "carved token set down",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:657",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "The dice are pressed and a new you appears",
+  "sound": "dice shaken and thrown, card turned",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:658",
+  "note": "only a click"
+ },
+ {
+  "where": "New company",
+  "moment": "The companions are rolled anew",
+  "sound": "dice thrown, cards dealt one after another",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:660",
+  "note": "only a click"
+ },
+ {
+  "where": "New company",
+  "moment": "A face, body or trait is chosen while creating from scratch",
+  "sound": "light tap of a wood block",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:659",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "A home is picked on the world map",
+  "sound": "pin or small flag stuck in parchment",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:661",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "A flag's colour or mark is changed",
+  "sound": "cloth snapped straight",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:662",
+  "note": ""
+ },
+ {
+  "where": "New company",
+  "moment": "The company's name is typed",
+  "sound": "light pen scratches",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:662",
+  "note": "very quiet, for every written name"
+ },
+ {
+  "where": "New company",
+  "moment": "Found the company: the game begins",
+  "sound": "wax seal pressed, banner raised, horn",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:660",
+  "note": "the start of the whole game"
+ },
+ {
+  "where": "New company",
+  "moment": "The opening story opens with the first week",
+  "sound": "storybook opened",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:664",
+  "note": ""
+ },
+ {
+  "where": "Small boxes",
+  "moment": "An everyday question or list opens (blue strips)",
+  "sound": "light paper",
+  "status": "planned",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:682",
+  "note": ""
+ },
+ {
+  "where": "Small boxes",
+  "moment": "A think-twice question opens (gold strips)",
+  "sound": "paper with one questioning note",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:682",
+  "note": ""
+ },
+ {
+  "where": "Small boxes",
+  "moment": "A question about something lost for good opens (red strips)",
+  "sound": "paper with a low warning drum",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:682",
+  "note": ""
+ },
+ {
+  "where": "Small boxes",
+  "moment": "The red deed is confirmed (dismiss, demolish, delete, overwrite)",
+  "sound": "heavy final stamp",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:685",
+  "note": "dismissing somebody has its own sound"
+ },
+ {
+  "where": "Saves",
+  "moment": "The game is saved",
+  "sound": "quill flourish and seal",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:686",
+  "note": ""
+ },
+ {
+  "where": "Saves",
+  "moment": "A save is loaded",
+  "sound": "book opened, wind of travel",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:686",
+  "note": ""
+ },
+ {
+  "where": "Saves",
+  "moment": "A save is deleted",
+  "sound": "paper torn up",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:686",
+  "note": ""
+ },
+ {
+  "where": "Saves",
+  "moment": "The game saves by itself",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:686",
+  "note": "would interrupt every week"
+ },
+ {
+  "where": "Options",
+  "moment": "A volume slider is moved",
+  "sound": "one short sample at the new loudness",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:688",
+  "note": "so the player hears what they set"
+ },
+ {
+  "where": "Options",
+  "moment": "Difficulty is lowered after the red question",
+  "sound": "heavy lever let down",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:688",
+  "note": ""
+ },
+ {
+  "where": "Options",
+  "moment": "Full screen, language or the AI is switched",
+  "sound": "flick of a switch",
+  "status": "planned",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:688",
+  "note": ""
+ },
+ {
+  "where": "World map",
+  "moment": "The map is moved and zoomed",
+  "sound": "nothing",
+  "status": "silent",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:715",
+  "note": "constant movement"
+ },
+ {
+  "where": "World map",
+  "moment": "The map is opened over both pages",
+  "sound": "large parchment unfolded",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:707",
+  "note": ""
+ },
+ {
+  "where": "Journal",
+  "moment": "The journal opens",
+  "sound": "heavy book thumped open",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:711",
+  "note": ""
+ },
+ {
+  "where": "Journal",
+  "moment": "A chapter's bookmark is pressed",
+  "sound": "block of pages falling over",
+  "status": "general",
+  "now": "toggle",
+  "loop": false,
+  "source": "docs/design/concept-art.md:711",
+  "note": ""
+ },
+ {
+  "where": "Journal",
+  "moment": "Pages of pictures are turned",
+  "sound": "single page turning",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:718",
+  "note": ""
+ },
+ {
+  "where": "Journal",
+  "moment": "The slider jumps through a long list",
+  "sound": "many pages riffled by a thumb",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:718",
+  "note": ""
+ },
+ {
+  "where": "Journal",
+  "moment": "An entry is picked and stands big on the right page",
+  "sound": "print laid on the page",
+  "status": "planned",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:712",
+  "note": ""
+ },
+ {
+  "where": "Journal",
+  "moment": "The big picture opens over the whole screen",
+  "sound": "picture lifted out",
+  "status": "planned",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:713",
+  "note": ""
+ },
+ {
+  "where": "Journal",
+  "moment": "A chapter with a lock is pressed",
+  "sound": "book clasp rattled",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/concept-art.md:719",
+  "note": ""
+ },
+ {
+  "where": "Journal",
+  "moment": "The journal is closed",
+  "sound": "heavy book shut",
+  "status": "general",
+  "now": "close",
+  "loop": false,
+  "source": "docs/design/concept-art.md:711",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "An item is taken in hand from the stock",
+  "sound": "small thing picked out of a bag",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:729",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A person steps into the middle with what will change under them",
+  "sound": "one or two steps, soft hum",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:734",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "Use: the sides dim and the item flies into the person",
+  "sound": "quick magic whoosh, soft hit",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "An injury is healed",
+  "sound": "warm healing shimmer",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": "a healing sound exists for fights"
+ },
+ {
+  "where": "Inventory",
+  "moment": "A skill gains half a star",
+  "sound": "star popping in with a ring",
+  "status": "planned",
+  "now": "star-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A risky star goes down; they are sad",
+  "sound": "star cracking, falling note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "The level bar fills",
+  "sound": "rising run, level chord at the end",
+  "status": "general",
+  "now": "level-up",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": "the filling itself has none"
+ },
+ {
+  "where": "Inventory",
+  "moment": "Chance decides: a light runs over all it can pick and stops",
+  "sound": "ticking wheel slowing down, last tick rings",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A new attack is learned and swung once",
+  "sound": "that weapon's swing or spell",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": "the fight sounds could serve"
+ },
+ {
+  "where": "Inventory",
+  "moment": "A skill is forgotten",
+  "sound": "breath blowing dust off a page",
+  "status": "general",
+  "now": "confirm",
+  "loop": false,
+  "source": "docs/design/concept-art.md:731",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A relic is rerolled: it spins and becomes another",
+  "sound": "spinning whirr, pop, new ring",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "A golden orb fills a relic's free slot",
+  "sound": "gem clicking into its setting, gold chime",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "They cheer after a good result",
+  "sound": "short cheer",
+  "status": "general",
+  "now": "happy",
+  "loop": false,
+  "source": "docs/design/concept-art.md:735",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "An item is sold",
+  "sound": "coins",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/concept-art.md:736",
+  "note": ""
+ },
+ {
+  "where": "Inventory",
+  "moment": "Somebody it does nothing for is pressed",
+  "sound": "dull refusal",
+  "status": "planned",
+  "now": "deny",
+  "loop": false,
+  "source": "docs/design/concept-art.md:733",
+  "note": ""
+ },
+ {
+  "where": "Opening the unknown",
+  "moment": "A cloaked stranger, covered cage or tied bundle shakes and bursts open",
+  "sound": "cloth, iron, wood, rope or chain rattling, then bursting",
+  "status": "planned",
+  "now": "cover-shake-<stuff>, cover-burst-<stuff>",
+  "loop": false,
+  "source": "docs/design/concept-art.md:45",
+  "note": ""
+ },
+ {
+  "where": "Opening the unknown",
+  "moment": "A treasure chest is opened by hand",
+  "sound": "lock, lid, rising light, tune by rarity",
+  "status": "planned",
+  "now": "chest, loot-common to loot-mythic",
+  "loop": false,
+  "source": "docs/design/concept-art.md:52",
+  "note": ""
+ },
+ {
+  "where": "Opening the unknown",
+  "moment": "Somebody is kept or sent away on the page who stays",
+  "sound": "handshake; door closing",
+  "status": "planned",
+  "now": "hire / captive / decline",
+  "loop": false,
+  "source": "docs/design/concept-art.md:45",
+  "note": ""
+ },
+ {
+  "where": "Fortune",
+  "moment": "The page opens with things still waiting to be opened",
+  "sound": "soft expectant shimmer",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:46",
+  "note": ""
+ },
+ {
+  "where": "Prestige",
+  "moment": "A major tier is reached and its painting is shown",
+  "sound": "grand tune",
+  "status": "planned",
+  "now": "prestige",
+  "loop": false,
+  "source": "docs/design/concept-art.md:54",
+  "note": ""
+ },
+ {
+  "where": "Prestige",
+  "moment": "A small step gives its reward on the tier's paper",
+  "sound": "short bright note, ribbon",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:54",
+  "note": "the plan leaves small steps without a tune"
+ },
+ {
+  "where": "Prestige",
+  "moment": "The AI has finished painting the tier's picture and it appears",
+  "sound": "brush strokes, picture unveiled",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:54",
+  "note": ""
+ },
+ {
+  "where": "Relics",
+  "moment": "A relic is given to a person",
+  "sound": "metal clasp and a soft magic ring",
+  "status": "planned",
+  "now": "relic",
+  "loop": false,
+  "source": "docs/design/concept-art.md:51",
+  "note": ""
+ },
+ {
+  "where": "Relics",
+  "moment": "A relic is taken off",
+  "sound": "clasp opened",
+  "status": "planned",
+  "now": "unassign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:51",
+  "note": ""
+ },
+ {
+  "where": "Market",
+  "moment": "The Market opens",
+  "sound": "busy stalls, small bell",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:38",
+  "note": ""
+ },
+ {
+  "where": "Market",
+  "moment": "Something is bought or sold",
+  "sound": "coins",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/concept-art.md:38",
+  "note": ""
+ },
+ {
+  "where": "Teaching",
+  "moment": "A teacher and a pupil are set to a lesson",
+  "sound": "book opened, chalk",
+  "status": "planned",
+  "now": "assign",
+  "loop": false,
+  "source": "docs/design/concept-art.md:74",
+  "note": ""
+ },
+ {
+  "where": "Captives",
+  "moment": "A captive is sold",
+  "sound": "chain handed over, coins",
+  "status": "planned",
+  "now": "spend",
+  "loop": false,
+  "source": "docs/design/concept-art.md:77",
+  "note": ""
+ },
+ {
+  "where": "AI credit",
+  "moment": "The credit is bought or added",
+  "sound": "coins",
+  "status": "general",
+  "now": "click",
+  "loop": false,
+  "source": "docs/design/concept-art.md:78",
+  "note": "real money, not the company's gold"
+ },
+ {
+  "where": "AI credit",
+  "moment": "The credit runs out",
+  "sound": "hourglass's last grains, low note",
+  "status": "missing",
+  "now": "",
+  "loop": false,
+  "source": "docs/design/concept-art.md:78",
+  "note": "the general notice at best"
+ },
+ {
+  "where": "Goods",
+  "moment": "The goods page opens",
+  "sound": "ledger opened",
+  "status": "planned",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:79",
+  "note": ""
+ },
+ {
+  "where": "Unit's page",
+  "moment": "Somebody's own page opens, painted portrait beside the facts",
+  "sound": "sheet of thick paper laid down",
+  "status": "planned",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:55",
+  "note": ""
+ },
+ {
+  "where": "Unit's page",
+  "moment": "A captive's page opens",
+  "sound": "paper with a shackle's clink",
+  "status": "general",
+  "now": "open",
+  "loop": false,
+  "source": "docs/design/concept-art.md:55",
+  "note": ""
+ }
+]
