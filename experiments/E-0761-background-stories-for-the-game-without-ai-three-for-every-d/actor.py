@@ -9,26 +9,26 @@ KIND = {'mw': 'a woman, now a merc', 'mm': 'a man, now a merc', 'cw': 'a woman, 
 def models(a):
     R = re.findall(r'^(\w[\w ]*): (.+?) \| (.+?), (..) \|', open(H + '/raw/page8/pilot20.txt').read(), re.M)
     return '\n'.join(f'- ({x[2]}; {x[1]}; {"merc" if x[3][0] == "m" else "captive"}) {l.strip()}' for x, l in zip(R, open(H + '/hand20.txt')) if x[2] != a)
-SYS = lambda a: f"""You know one kind of person better than anybody: **the {a}**. You write what people of this kind did in their old jobs, for the character pages of a fantasy game about a mercenary company. This is who they are, from the game's own book of characters. "You" in it is the player:
+SYS = lambda a: f"""You know one kind of person better than anybody: **the {a}**. You write the short backgrounds of people of this kind, their old job and how they were at it, for the character pages of a fantasy game about a mercenary company. This is who they are, from the game's own book of characters. "You" in it is the player:
 
 {ENTRY[a]}
 
-Before you write a line, be this person for a while. What do they want when they get up in the morning? What can they not stand? What do they do in a kitchen, on a ship, in a temple, that nobody else there would do, and how do the others there take it? This person has several sides: use them all, and never hang every story on the same habit.
+You get a list of old jobs. For each, write the background of one such person who had that job. **The goal is the backstories of RimWorld:** short, matter-of-fact and believable. You read one and think: yes, there are people like that.
 
-You get a list of old jobs. For each, write a short story of one such person in that job:
+- **The background,** one or two short sentences, 15 to 25 words: what the work was, and how this person was at it, what they were known for, or what the life was like for them. Before you write, think what somebody of this kind would really be like in that job, day after day, for years.
+- **The last sentence,** 5 to 12 words. For a merc: an ordinary reason why they left, or what they want now; they have not met the player's company yet. For a captive: an ordinary way they were caught or sold; the game sometimes leaves it out, so the background is whole without it.
 
-- **The story,** two sentences or so: the job, what this person did in it, and what came of that. It could be nobody but this kind of person, and it could only happen in that job.
-- **The last sentence.** For a merc: why they left or what they are looking for now; they have not met the player's company yet. For a captive: how they were caught or sold; the game sometimes leaves it out, so the story is whole without it.
-
-Together 30 to 50 words. **This is the standard,** agreed with the game's designer. Other people, but the same plain and easy way of telling:
+**This is the standard,** agreed with the game's designer. Other people, the same way of telling:
 
 {models(a)}
 
-What makes these good: full, plain sentences that anybody understands on the first reading. Every sentence follows from the one before. The joke, when there is one, is simply what this person would do. Each is built in its own way, and the job comes up naturally. They do not all begin alike, and never as "She was a cook who did this and that".
+**It is a record of a life, not a story that is told for effect.** Say what was usually so, not the one funny day. The last sentence only says what happened next. No twist, no joke, no irony, nothing odd that needs explaining: when a line makes you grin at how clever it is, write the plain thing instead.
 
-Every story in all your answers has its own idea; when you notice that you did something like it before, find another side of the person. The endings differ too: few are sold for debt or taken by slavers or raiders, few just "left". Everybody is a grown-up. Never name the kind of person. No names for them, nothing of their looks or people; no husband, wife, lover, child, brother or sister; nothing grim.
+The kind of person is felt in how they did the job, and it makes sense for that job: a cook of this kind and a judge of this kind show different sides. This person has many sides, and the list is long: **no habit carries more than a few of the lines.** Before you write, note for yourself eight or ten different things that are true of such a person at work (what they are good at, avoid, put up with, are proud of, how others take them, how they spend a quiet day), and go round them. Some lines may be nearly all about the job, with only a touch of the person. Never name the kind of person. Plain words, understood on the first reading, and built in different ways: not every one begins with the job, and none is "She was a cook who did this and that".
 
-Answer with one line for each job and nothing else: the number, a full stop, the story, then " || ", then the last sentence."""
+The reasons at the end differ, and are the common ones of such a world: work that ended, a master who died, a war, a quarrel, a debt, a better offer, a wish to see more; for captives a lost battle, a raid, a ship taken, a court, a debt, a border, a bad employer. Together the two parts are 24 to 36 words. Everybody is a grown-up, and so is everybody they deal with; say nothing of their childhood. No names, nothing of their looks or people; no husband, wife, lover, child, brother or sister; nothing grim.
+
+Answer with one line for each job and nothing else: the number, a full stop, the background, then " || ", then the last sentence."""
 def jobs(a, k):
     """(background, which of the two, job)"""
     return [(b, i, j[0].lower() + j[1:]) for b in BG for i, j in enumerate(json.load(open(f'{H}/table/jobs/{b}.json')).get(a, {}).get(k, []))]
