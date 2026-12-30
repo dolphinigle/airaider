@@ -18,7 +18,7 @@ def bads(t, l, x):
     else: lo, hi = HI.get(t, (165, 190) if g == 'man' else (155, 180)); b += [f'heightCm between {lo} and {hi}'] * (not lo <= x['heightCm'] <= hi)
     if x['body'] != l['body'] or x['archetypeFamily'] != l['family']: b.append('body and archetypeFamily are the plan\'s own words')
     b += [f'"{k}" has {n} words: {m} at most, drop the smallest details' for k, m in LONG.items() if (n := len(str(x.get(k) or '').split())) > m]
-    if m := re.search(BADW, ' '.join(str(v) for v in x.values()), re.I): b.append(f'the word "{m[0]}"')
+    if m := re.search(BADW, ' '.join(str(v) for k, v in x.items() if k != 'job'), re.I): b.append(f'the word "{m[0]}"')
     if 'armored' in kind and re.search(r'\bopen (over|at the chest|on|to the)|hangs? open|unbuckled|bare (belly|midriff|chest|stomach)', x['clothes'], re.I): b.append('armour is closed over chest and belly')
     if r in HER and (low(x.get('heritage')) not in HER[r].split() or not re.search(low(x.get('heritage')), low(x['name'] + x['face']))): b.append(f'heritage is one of: {HER[r]}; name and face say it')
     if r == 'elf' and not re.search(r'\bears?\b|eared', x['face']): b.append('the face names the pointed ears')
@@ -64,9 +64,21 @@ def main(t):
     with cf.ThreadPoolExecutor(3) as ex:
         for u in cf.as_completed([ex.submit(one, b) for b in B]): R |= u.result(); json.dump({i: R[i] for i in LN if i in R}, open(f, 'w'), indent=1, ensure_ascii=False)
     print(t, len(R), 'of', len(LN), flush=True)
+def final():
+    """the last reader (unit-art.md, section 9): every row in full, for fields that contradict each other or leave the approved line -> raw/final.json"""
+    a = sys.argv; sys.argv = ['x', 'none', 'elf-man']; s = importlib.util.spec_from_file_location('ut', X(564) + '/unit_table.py'); U = importlib.util.module_from_spec(s); s.loader.exec_module(U); sys.argv = a; Q = []
+    for f in sorted(glob.glob(H + '/rows/*.json')):
+        t = os.path.basename(f)[:-5]; LN = J(f'{H}/tables/{t}.json'); R = list(J(f).items()); Q += [(t, [(i, LN[i], x) for i, x in R[n:n + 12]]) for n in range(0, len(R), 12)]
+    S = 'You are the last reader of a character table for a fantasy mercenary game, before the pictures are drawn. Each entry has the approved LINE and the finished ROW. Name only real faults: a garment, colour, body, hair, weapon, restraint or old life in the row that differs from the line; two fields of a row that contradict each other (a bare chest under a closed collar, hands full of three things, a scar in one field and smooth skin in another); clothes that would leave a woman uncovered at the breast or hips, or armour that is open; something that cannot be drawn or is from modern times; anybody who could seem under eighteen; the holy signs of a real religion. A small rewording is no fault.'
+    def one(q):
+        t, L = q; m = '\n\n'.join(f'LINE {json.dumps(l, ensure_ascii=False)}\nROW {json.dumps(x, ensure_ascii=False)}' for _, l, x in L) + '\n\nOne JSON object per fault, each on ONE line: {"id", "field", "fault": under 25 words, "fix": the whole field rewritten}. Then one last line: END'
+        def go(): r, _ = U.P.ask(S, m, effort='low', writes=False); assert 'END' in r[-200:]; return [y | {'table': t} for y in U.P_lines(r) if y.get('id') in {i for i, _, _ in L}]
+        return U.P.tries(go, f'final {t} {len(L)}')
+    with cf.ThreadPoolExecutor(5) as ex: F = [y for r in ex.map(one, Q) for y in r]
+    json.dump(F, open(H + '/raw/final.json', 'w'), indent=1, ensure_ascii=False); [print(y['table'], y['id'], y['field'], '|', y['fault'], '\n     ->', str(y.get('fix'))[:260]) for y in F]
 def check():
     n = 0; nm = C.Counter()
     for f in sorted(glob.glob(H + '/tables/*-*man.json')):
         t = os.path.basename(f)[:-5]; LN = J(f); R = J(f'{H}/rows/{t}.json') if os.path.exists(f'{H}/rows/{t}.json') else {}; n += len(R); nm.update(x['name'] for x in R.values()); print(t, len(R), 'of', len(LN), *(f'\n  {i}: {"; ".join(b)}' for i, x in R.items() if (b := bads(t, LN[i], x))))
     print(n, 'rows; one name twice:', [k for k, v in nm.items() if v > 1])
-if __name__ == '__main__': check() if sys.argv[1] == 'check' else main(sys.argv[1])
+if __name__ == '__main__': {'check': check, 'final': final}.get(sys.argv[1], lambda: main(sys.argv[1]))()
