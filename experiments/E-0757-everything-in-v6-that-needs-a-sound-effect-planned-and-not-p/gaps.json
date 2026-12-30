@@ -1,2 +1,347 @@
-{"gaps": ["The quest is won, and the quest is lost.", "The spark that runs along the bar while a merc tries something.", "Raiders, debt collectors and runaways in the paper: no alarm, no stamp for BREAKING.", "What a story in the paper brings or takes: gold, goods, friendships, love, a wedding.", "A new Prestige tier: the cloth falls off the painting, the company cheers.", "A goal is finished, an achievement is earned.", "WEAK and RESIST on a hit; the enemies' special powers.", "Harm that lasts: burning, bleeding and freezing all sound like poison.", "13 enemies borrow another enemy's background, such as devils from demons.", "The seasons and the night: one background for spring, summer and autumn.", "The fort's crowds and animals: guests in the Tavern, hens, the Zoo.", "Decorations: none of the 157 has a sound.", "Every menu opens with the same sound.", "An orb changes a relic; an item is used and chance decides."],
- "build": ["Sounds hang on what happens in the game, not on buttons: a story in the paper sounds by what it does.", "Each menu and each kind of building can have its own opening sound.", "A room can play several running sounds. Today's rule allows one, so in 113 of 489 room pictures something stays silent, mostly behind a torch.", "Backgrounds change with the season and the hour, not only with summer and winter.", "Some sounds follow a movement while it runs: the check bar, a needle, a filling bar.", "Each curio can name its own sounds, once we have the list of what they should be."]}
+{
+ "kinds": [
+  [
+   "Mercs and thralls",
+   "6,212",
+   "The attack, and the sound of every picture: at work, at rest, in anger, in joy",
+   "A smith at the anvil",
+   [
+    "work-hammer"
+   ],
+   "a hammer ringing on hot iron"
+  ],
+  [
+   "Enemies",
+   "4,608",
+   "The attack, what they are made of when struck, how they move, how they cry",
+   "A stone gargoyle is struck",
+   [
+    "body-stone"
+   ],
+   "a crack and falling grit"
+  ],
+  [
+   "Curios",
+   "4,680",
+   "What it sounds like while it waits, what each skill does to it, how it gives way or goes wrong",
+   "An upside-down bell full of coins, emptied into a cloth bag",
+   [],
+   "coins sliding into cloth; if it goes wrong, the bell booms"
+  ],
+  [
+   "Quest rooms",
+   "4,320",
+   "A step on its ground, and up to three things heard there",
+   "A walkway of bells beside a pond",
+   [
+    "step-wood"
+   ],
+   "polished boards underfoot, bronze bells in the wind"
+  ],
+  [
+   "Quest places",
+   "360",
+   "The background of the whole place",
+   "The bell temple",
+   [],
+   "wind in old maples, small bells far up the hill"
+  ],
+  [
+   "Fort rooms",
+   "404",
+   "Up to three things heard there: fire, water, guests, animals",
+   "The Tavern",
+   [],
+   "busy talk, mugs, a crackling hearth"
+  ],
+  [
+   "Decorations",
+   "157",
+   "One sound, or quiet",
+   "The parrot on its perch",
+   [],
+   "a squawk now and then"
+  ],
+  [
+   "Envoys",
+   "72",
+   "The same as mercs",
+   "An envoy strikes with a blade",
+   [
+    "swing-blade",
+    "land-blade"
+   ],
+   "a whoosh, then the blow"
+  ],
+  [
+   "Lands round the fort",
+   "14",
+   "The background by season and at night",
+   "The seaside in summer",
+   [],
+   "slow waves, gulls, a far ship's bell"
+  ],
+  [
+   "Homes of the factions",
+   "9",
+   "The background",
+   "The orc camp",
+   [],
+   "war drums, chains, a big fire"
+  ]
+ ],
+ "ui": [
+  [
+   "Press",
+   [
+    [
+     "The mouse moves onto a button",
+     [
+      "hover"
+     ]
+    ],
+    [
+     "Any button",
+     [
+      "click"
+     ]
+    ],
+    [
+     "The main button",
+     [
+      "confirm"
+     ]
+    ],
+    [
+     "A tab or switch",
+     [
+      "toggle"
+     ]
+    ],
+    [
+     "Back or Cancel",
+     [
+      "back"
+     ]
+    ],
+    [
+     "It can't be pressed",
+     [
+      "deny"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Open",
+   [
+    [
+     "A menu or box opens",
+     [
+      "open"
+     ]
+    ],
+    [
+     "It closes",
+     [
+      "close"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     "Picked up, dropped",
+     [
+      "pick-up",
+      "drop"
+     ]
+    ],
+    [
+     "Put in its place, taken out",
+     [
+      "assign",
+      "unassign"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Money",
+   [
+    [
+     "Gold spent or earned",
+     [
+      "spend"
+     ]
+    ],
+    [
+     "Gold found",
+     [
+      "coins-few",
+      "coins-pile"
+     ]
+    ]
+   ]
+  ],
+  [
+   "News",
+   [
+    [
+     "A notice",
+     [
+      "notify"
+     ]
+    ],
+    [
+     "Bad news",
+     [
+      "bad-news"
+     ]
+    ],
+    [
+     "Something got better",
+     [
+      "level-up"
+     ]
+    ],
+    [
+     "A skill's star",
+     [
+      "star-up"
+     ]
+    ],
+    [
+     "Done, failed",
+     [
+      "pass",
+      "fail"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Paper",
+   [
+    [
+     "The newspaper",
+     [
+      "paper"
+     ]
+    ],
+    [
+     "A quest's poster",
+     [
+      "poster"
+     ]
+    ],
+    [
+     "A stamp",
+     [
+      "stamp"
+     ]
+    ]
+   ]
+  ],
+  [
+   "People",
+   [
+    [
+     "Hired",
+     [
+      "hire"
+     ]
+    ],
+    [
+     "Captive taken",
+     [
+      "captive"
+     ]
+    ],
+    [
+     "Made a thrall",
+     [
+      "thrall"
+     ]
+    ],
+    [
+     "Won over",
+     [
+      "win-over"
+     ]
+    ],
+    [
+     "Joins the squad",
+     [
+      "squad"
+     ]
+    ],
+    [
+     "Given a relic",
+     [
+      "relic"
+     ]
+    ],
+    [
+     "Declined or dismissed",
+     [
+      "decline"
+     ]
+    ],
+    [
+     "Somebody leaves",
+     [
+      "farewell"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Big moments",
+   [
+    [
+     "The week ends",
+     [
+      "week-end"
+     ]
+    ],
+    [
+     "A new Prestige tier",
+     [
+      "prestige"
+     ]
+    ],
+    [
+     "The squad leaves",
+     [
+      "send-off"
+     ]
+    ],
+    [
+     "It comes home",
+     [
+      "homecoming"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Rarity",
+   [
+    [
+     "A find is shown",
+     [
+      "loot-common",
+      "loot-uncommon",
+      "loot-rare",
+      "loot-epic",
+      "loot-legendary",
+      "loot-mythic"
+     ]
+    ]
+   ]
+  ]
+ ]
+}

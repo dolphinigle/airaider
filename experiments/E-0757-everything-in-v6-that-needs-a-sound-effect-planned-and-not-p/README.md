@@ -26,9 +26,13 @@ Page: **https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5** (slug `ad3b8f8e-ce61
 
 - **1,447 rows found, 881 moments left:** 218 planned, 256 where only a general click or another moment's sound plays, 343 with nothing, 64 silent on purpose. *The marks and the words for what one would hear are Claude's.*
 - **Emptiest:** the fort alive (crowds, animals, seasons, night), the decorations (none of the 157), the paper's stories, the week's report, how a quest ends, the enemies' powers.
-- **For the code** (`gaps.json`): sounds hang on what happens, not on buttons; each menu may have its own opening; a room needs several running sounds (one is allowed today, and 113 of 489 room pictures lose something); backgrounds change with season and hour; some sounds follow a movement while it runs.
+- **For the code** (`gaps.json`): sounds hang on what happens, not on buttons; a room needs several running sounds (one is allowed today, and 113 of 489 room pictures lose something); backgrounds change with season and hour; some sounds follow a movement while it runs.
 - Eight sounds of people at rest and four running work sounds were planned but have no usable file.
 - Not in it: each curio's own sounds (FT-180), voices ([voices.md](../../docs/design/voices.md)), music.
+
+## Sorted again (point 3910)
+
+The designer: interface and content apart. The page has three tabs: **Content** (ten kinds, how many of each, what Haiku says), **Interface** (one small set, all of it exists) and the full list with a switch: 267 rows are content, 614 interface. The rule: [sound.md](../../docs/design/sound.md). `gaps.json` now holds the first two tabs. The earlier advice that each menu could have its own opening sound is withdrawn. Fourteen enemies borrow another's background, not thirteen as first said.
 
 ## Verdict
 
