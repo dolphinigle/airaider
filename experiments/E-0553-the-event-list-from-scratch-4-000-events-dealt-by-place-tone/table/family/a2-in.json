@@ -1,0 +1,502 @@
+[
+ {
+  "id": "fb01",
+  "kind": "Birth",
+  "thing": [
+   "girl",
+   "northerner"
+  ],
+  "facts": "{C} is born: a girl, a northerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb02",
+  "kind": "Birth",
+  "thing": [
+   "girl",
+   "westerner"
+  ],
+  "facts": "{C} is born: a girl, a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb03",
+  "kind": "Birth",
+  "thing": [
+   "girl",
+   "easterner"
+  ],
+  "facts": "{C} is born: a girl, an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb04",
+  "kind": "Birth",
+  "thing": [
+   "girl",
+   "southerner"
+  ],
+  "facts": "{C} is born: a girl, a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb05",
+  "kind": "Birth",
+  "thing": [
+   "girl",
+   "wolfkin"
+  ],
+  "facts": "{C} is born: a girl, a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb07",
+  "kind": "Birth",
+  "thing": [
+   "girl",
+   "elf"
+  ],
+  "facts": "{C} is born: a girl, an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb08",
+  "kind": "Birth",
+  "thing": [
+   "girl",
+   "dragonkin"
+  ],
+  "facts": "{C} is born: a girl, a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb09",
+  "kind": "Birth",
+  "thing": [
+   "girl",
+   "orc"
+  ],
+  "facts": "{C} is born: a girl, an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb11",
+  "kind": "Birth",
+  "thing": [
+   "boy",
+   "westerner"
+  ],
+  "facts": "{C} is born: a boy, a westerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb12",
+  "kind": "Birth",
+  "thing": [
+   "boy",
+   "easterner"
+  ],
+  "facts": "{C} is born: a boy, an easterner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb13",
+  "kind": "Birth",
+  "thing": [
+   "boy",
+   "southerner"
+  ],
+  "facts": "{C} is born: a boy, a southerner.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb14",
+  "kind": "Birth",
+  "thing": [
+   "boy",
+   "wolfkin"
+  ],
+  "facts": "{C} is born: a boy, a wolfkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb15",
+  "kind": "Birth",
+  "thing": [
+   "boy",
+   "catfolk"
+  ],
+  "facts": "{C} is born: a boy, a catfolk.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb16",
+  "kind": "Birth",
+  "thing": [
+   "boy",
+   "elf"
+  ],
+  "facts": "{C} is born: a boy, an elf.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb17",
+  "kind": "Birth",
+  "thing": [
+   "boy",
+   "dragonkin"
+  ],
+  "facts": "{C} is born: a boy, a dragonkin.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fb18",
+  "kind": "Birth",
+  "thing": [
+   "boy",
+   "orc"
+  ],
+  "facts": "{C} is born: a boy, an orc.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fy01",
+  "kind": "First birthday",
+  "thing": [
+   "northerner"
+  ],
+  "facts": "{C} is a northerner, one year old today. The place: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother; {C} a girl",
+   "{A} a man, the father; {B} a woman, the mother; {C} a boy"
+  ]
+ },
+ {
+  "id": "fy02",
+  "kind": "First birthday",
+  "thing": [
+   "westerner"
+  ],
+  "facts": "{C} is a westerner, one year old today. The place: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother; {C} a girl",
+   "{A} a man, the father; {B} a woman, the mother; {C} a boy"
+  ]
+ },
+ {
+  "id": "fy04",
+  "kind": "First birthday",
+  "thing": [
+   "southerner"
+  ],
+  "facts": "{C} is a southerner, one year old today. The place: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother; {C} a girl",
+   "{A} a man, the father; {B} a woman, the mother; {C} a boy"
+  ]
+ },
+ {
+  "id": "fy05",
+  "kind": "First birthday",
+  "thing": [
+   "wolfkin"
+  ],
+  "facts": "{C} is a wolfkin, one year old today. The place: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother; {C} a girl",
+   "{A} a man, the father; {B} a woman, the mother; {C} a boy"
+  ]
+ },
+ {
+  "id": "fy06",
+  "kind": "First birthday",
+  "thing": [
+   "catfolk"
+  ],
+  "facts": "{C} is a catfolk, one year old today. The place: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother; {C} a girl",
+   "{A} a man, the father; {B} a woman, the mother; {C} a boy"
+  ]
+ },
+ {
+  "id": "fy07",
+  "kind": "First birthday",
+  "thing": [
+   "elf"
+  ],
+  "facts": "{C} is an elf, one year old today. The place: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother; {C} a girl",
+   "{A} a man, the father; {B} a woman, the mother; {C} a boy"
+  ]
+ },
+ {
+  "id": "fy09",
+  "kind": "First birthday",
+  "thing": [
+   "orc"
+  ],
+  "facts": "{C} is an orc, one year old today. The place: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother; {C} a girl",
+   "{A} a man, the father; {B} a woman, the mother; {C} a boy"
+  ]
+ },
+ {
+  "id": "fr01",
+  "kind": "Return",
+  "thing": [
+   "woman",
+   "northerner"
+  ],
+  "facts": "{C} is a woman, a northerner, twenty years old. The place they come from: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr02",
+  "kind": "Return",
+  "thing": [
+   "woman",
+   "westerner"
+  ],
+  "facts": "{C} is a woman, a westerner, twenty years old. The place they come from: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr03",
+  "kind": "Return",
+  "thing": [
+   "woman",
+   "easterner"
+  ],
+  "facts": "{C} is a woman, an easterner, twenty years old. The place they come from: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr04",
+  "kind": "Return",
+  "thing": [
+   "woman",
+   "southerner"
+  ],
+  "facts": "{C} is a woman, a southerner, twenty years old. The place they come from: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr05",
+  "kind": "Return",
+  "thing": [
+   "woman",
+   "wolfkin"
+  ],
+  "facts": "{C} is a woman, a wolfkin, twenty years old. The place they come from: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr06",
+  "kind": "Return",
+  "thing": [
+   "woman",
+   "catfolk"
+  ],
+  "facts": "{C} is a woman, a catfolk, twenty years old. The place they come from: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr07",
+  "kind": "Return",
+  "thing": [
+   "woman",
+   "elf"
+  ],
+  "facts": "{C} is a woman, an elf, twenty years old. The place they come from: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr08",
+  "kind": "Return",
+  "thing": [
+   "woman",
+   "dragonkin"
+  ],
+  "facts": "{C} is a woman, a dragonkin, twenty years old. The place they come from: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr10",
+  "kind": "Return",
+  "thing": [
+   "man",
+   "northerner"
+  ],
+  "facts": "{C} is a man, a northerner, twenty years old. The place they come from: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr11",
+  "kind": "Return",
+  "thing": [
+   "man",
+   "westerner"
+  ],
+  "facts": "{C} is a man, a westerner, twenty years old. The place they come from: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr12",
+  "kind": "Return",
+  "thing": [
+   "man",
+   "easterner"
+  ],
+  "facts": "{C} is a man, an easterner, twenty years old. The place they come from: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr13",
+  "kind": "Return",
+  "thing": [
+   "man",
+   "southerner"
+  ],
+  "facts": "{C} is a man, a southerner, twenty years old. The place they come from: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr15",
+  "kind": "Return",
+  "thing": [
+   "man",
+   "catfolk"
+  ],
+  "facts": "{C} is a man, a catfolk, twenty years old. The place they come from: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr16",
+  "kind": "Return",
+  "thing": [
+   "man",
+   "elf"
+  ],
+  "facts": "{C} is a man, an elf, twenty years old. The place they come from: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr17",
+  "kind": "Return",
+  "thing": [
+   "man",
+   "dragonkin"
+  ],
+  "facts": "{C} is a man, a dragonkin, twenty years old. The place they come from: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ },
+ {
+  "id": "fr18",
+  "kind": "Return",
+  "thing": [
+   "man",
+   "orc"
+  ],
+  "facts": "{C} is a man, an orc, twenty years old. The place they come from: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{A} a man, the father; {B} a woman, the mother",
+   "{A} a man, the father; {B} a woman, the mother"
+  ]
+ }
+]

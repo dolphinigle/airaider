@@ -32,7 +32,7 @@ def group(k):
     return f'<section><h2>{esc(title(k))}</h2><div class="g">{o}</div></section>'
 JS = '''<script>{const T=[...document.querySelectorAll('[role=tab]')],show=n=>{for(const t of T){const on=t.getAttribute('aria-controls')===n;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on}};
 for(const t of T){t.onclick=()=>{location.hash=t.getAttribute('aria-controls')};t.onkeydown=e=>{if(/Arrow(Left|Right)/.test(e.key)){const o=T[(T.indexOf(t)+1)%T.length];o.focus();o.click()}}}
-const go=()=>show(T.some(t=>'#'+t.getAttribute('aria-controls')===location.hash)?location.hash.slice(1):'pilot');addEventListener('hashchange',go);go()}</script>'''
+const go=()=>show(T.some(t=>'#'+t.getAttribute('aria-controls')===location.hash)?location.hash.slice(1):T[0].getAttribute('aria-controls'));addEventListener('hashchange',go);go()}</script>'''
 sys.path.insert(0, __import__('glob').glob(H + '/../E-0763-*')[0]); import newtab
 LEAST = {'merc': .4, 'thrall': .6}  # the list: groups with at least so many badly placed
 def weak():
@@ -44,7 +44,7 @@ def weak():
         o += '<table class="stack"><thead><tr><th>Group</th><th>Badly placed, now and after</th><th>New character</th><th>Also suits</th></tr></thead><tbody>' + ''.join(f'<tr><td><b>{esc(title(r["group"]))}</b><br><small>{r["looks"]} pictures now</small></td><td><span class="bar"><i style="width:{pc(r["before"])}%"></i><i class="af" style="width:{pc(r["after"])}%"></i></span>{pc(r["before"])}% to {pc(r["after"])}%</td><td><b class="new">{esc(r["add"])}</b><br><small>or {esc(", ".join(r["or_"]))}</small></td><td>{esc(", ".join([x for x in r["helps"] if x != r["add"]][:9]))}</td></tr>' for r in R) + '</tbody></table></section>'
     return o
 if __name__ == '__main__':
-    READY = os.path.exists(newtab.ME + '/tables/ready'); TABS = [('pilot', 'Pilot splashes')] + [('new', 'New characters')] * READY + [('weak', 'Weak spots'), ('sample', '20 groups by chance')]
+    READY = os.path.exists(newtab.ME + '/tables/ready'); TABS = [('new', 'New characters')] * READY + [('pilot', 'Pilot splashes')] + [('weak', 'Weak spots'), ('sample', '20 groups by chance')]
     P = pick(); h = collections.Counter(); m = collections.Counter()
     for k in G:
         for p, (i, _) in enumerate(G[k]):
