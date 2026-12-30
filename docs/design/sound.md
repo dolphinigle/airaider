@@ -112,7 +112,7 @@ Each thing is asked once, for all its sounds together.
 
 | Kind | Pool | How many | What Opus says for each | Today |
 |---|---|---|---|---|
-| **Mercs and thralls** | effects | 6,212 | the attack; the sound of each picture (work, rest, leisure, joy ...), or quiet; what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
+| **Mercs and thralls** | effects | 6,212 | the attack and the work, nearly always; rest, leisure and celebrate only sometimes; nothing for surprised (the hurt voice plays), angry, sad and talk (point 3929); what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
 | **Enemies** | effects | 4,608 | the attack; what they are made of when struck; how they move, if not on plain feet; what kind of cry | words from closed lists; cries are library sounds until B36 |
 | **Envoys** | effects | 72 | as mercs | closed list |
 | **Curios** | both: waiting is ambience, the rest effects | 4,680 with 9,393 actions | what it sounds like while it waits, if anything; each skill's work on it; how it gives way; how it goes wrong; what is heard afterwards | v5's curios only, 16 materials and 20 actions |
@@ -125,7 +125,7 @@ Each thing is asked once, for all its sounds together.
 
 - **Quiet is a good answer.** Somebody who stands and thinks makes no sound; a candle neither.
 - **Opus gets what the picture has:** the name, the concept, what each action does, before and after, and the moving effects marked on it, so that a painted fire is not forgotten.
-- **Never a human noise (point 3928): "the purpose here is SOUND EFFECT not nhuman ones. human ones are via a separaet sysetm".** Talking, laughing, gasping, sighing, growling, sobbing, snoring, singing, whistling, kissing, licking, eating and drinking are not in the list; the voices are [voices.md](voices.md)'s. The talk pose is not asked about. A picture with nothing but such a noise is quiet.
+- **Never a human noise (point 3928): "the purpose here is SOUND EFFECT not nhuman ones. human ones are via a separaet sysetm".** Talking, laughing, gasping, sighing, growling, sobbing, snoring, singing, whistling, kissing, licking, eating and drinking are not in the list; the voices are [voices.md](voices.md)'s. A picture with nothing but such a noise is quiet.
 
 ## An attack is layers
 

@@ -1,12 +1,13 @@
 """The demo of 16 whole people: python3 sprites.py -> E-0757's raw/page: sprites.json (recordings), pics.json (pictures).  tab(), CSS, JS: the Sprites tab, for E-0757 page.py"""
 import base64, io, json, pathlib, sys, html
 H = pathlib.Path(__file__).resolve().parent; O = next(H.parent.glob('E-0757-*')) / 'raw/page'; R = json.loads((H / 'raw/16-low.json').read_text())
-PIC = [('work', 'Work', 'work'), ('rest', 'Rest', 'rest'), ('leisure', 'Leisure', 'leisure'), ('celebrate', 'Celebrate', 'celebrate'), ('surprised', 'Surprised', 'surprised'), ('angry', 'Angry', 'angry'), ('sad', 'Sad', 'sad')]
+PIC = [('work', 'Work', 'work'), ('rest', 'Rest', 'rest'), ('leisure', 'Leisure', 'leisure'), ('celebrate', 'Celebrate', 'celebrate')]
+KEEP = {f for f, _, _ in PIC}
 HIT = {'spade into earth', 'axe into wood', 'coins dropped one by one', 'patting something soft', 'new: pitchfork into hay', 'knocking on wood', 'swords clash', 'heavy thump on earth', 'new: wand taps wood with a bright chime', 'fan or wings flapping'}   # one stroke: the page plays it with each stroke of the work
 START = {'light swing': 'swing-knife', 'heavy swing': 'swing-blunt', 'rush': 'swing-fists', 'thrust': 'swing-spear', 'crossbow': 'swing-crossbow', 'spray': 'air-fizz'}
 BLOW = {('cut', 'metal'): 'land-blade', ('chop', 'metal'): 'land-axe', ('stab', 'metal'): 'land-spear', ('smash', 'wood'): 'M-staff', ('smash', 'stone'): 'land-blunt', ('smash', 'paper'): 'M-book', ('slap', 'metal'): 'M-pan', ('slap', 'paper'): 'M-book', ('slap', 'wood'): 'M-staff', ('punch', 'leather'): 'land-fists', ('thump', 'flesh'): 'land-fists', ('thump', 'leather'): 'land-slam', ('sear', 'ice'): 'L-frost'}
 ALONG = {'coins': 'coins dropped one by one', 'loose metal': 'keys or chain jingle', 'liquid': 'splash', 'slime': 'new: sticky glue stretches', 'leaves': 'leaves rustling', 'shell': 'bones or wooden beads rattle', 'paper': 'paper or cards rustling'}
-def used(): return {x[f] for x in R for f, _, _ in PIC if x[f]} | {'~' + b for x in R for b in x['beside'].values()} | set(ALONG.values())
+def used(): return {x[f] for x in R for f, _, _ in PIC if x[f]} | {'~' + b for x in R for f, b in x['beside'].items() if f in KEEP} | set(ALONG.values())
 def sounds():
     import demo as d; d.ALL[:0] = list((H / 'raw/bsb').iterdir()); L, mix = d.L, d.mix; V = lambda k, a=0, t=2.5, v=1, n=0, **o: L('v6/' + d.SS[k]['files'][n], a, t, v, **o); B = lambda n, *a, **o: L(f'{n}.', *a, **o); many = lambda k, ts, **o: [V(k, 0, 1.2, .9, i % len(d.SS[k]['files']), at=t, **o) for i, t in enumerate(ts)]
     rep = lambda n, segs, gap, v=1, **o: [B(n, a, t, v, i * gap, **o) for i, (a, t) in enumerate(segs)]
@@ -32,11 +33,11 @@ def cut():
     from PIL import Image; C = next(H.parent.glob('E-0737-*')) / 'raw/cut2'; Z, G = {}, {}
     for i, x in enumerate(R):
         k = C / x['id'].replace('/', '--'); im = Image.open(f'{k}.png'); F = json.loads(k.with_name(k.name + '.json').read_text())['frames']; h0 = F['idle']['box'][3] - F['idle']['box'][1]
-        for f in ('work', 'work-b', 'rest', 'leisure', 'celebrate', 'surprised', 'angry', 'sad', 'windup', 'attack'): p = im.crop(F[f]['box']); q = io.BytesIO(); p.save(q, 'WEBP', quality=86, method=5); G[f'{i}-{f}'] = base64.b64encode(q.getvalue()).decode(); Z[f'{i}-{f}'] = [p.width, p.height]
+        for f in ('work', 'work-b', 'rest', 'leisure', 'celebrate', 'windup', 'attack'): p = im.crop(F[f]['box']); q = io.BytesIO(); p.save(q, 'WEBP', quality=86, method=5); G[f'{i}-{f}'] = base64.b64encode(q.getvalue()).decode(); Z[f'{i}-{f}'] = [p.width, p.height]
     (O.parent / 'sprites-size.json').write_text(json.dumps(Z)); (O / 'pics.json').write_text(json.dumps(G))
 CSS = '''#sprites .who{border-top:2px solid var(--ink);margin-top:26px;padding-top:10px}#sprites h3{font-size:21px;margin:0 0 8px}#sprites .row{display:flex;flex-wrap:wrap;gap:8px}#sprites .tile{flex:1 1 150px;max-width:260px;min-width:138px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit;padding:8px 6px 10px;display:flex;flex-direction:column;align-items:center;cursor:pointer;font:inherit;text-align:center}#sprites .tile:hover,#sprites .tile.on{outline:2px solid var(--ink)}#sprites .tile[disabled]{cursor:default;background:none;outline:none}#sprites .im{height:196px;display:flex;align-items:flex-end;justify-content:center;width:100%;overflow:hidden}#sprites .im img{max-width:100%;max-height:196px;object-fit:contain;object-position:bottom}#sprites .im .b{display:none}#sprites .tile.sw .a{display:none}#sprites .tile.sw .b{display:block}#sprites .k1{color:var(--mut);font-size:15px;margin-top:6px}#sprites .s1{font-weight:700;font-size:16px;line-height:1.25}#sprites .s2{font-size:15px;line-height:1.25;margin-top:2px}#sprites .nw{color:#a2431f}@media(prefers-color-scheme:dark){#sprites .nw{color:#f0a07c}}@media(max-width:760px){#sprites .tile{flex:1 1 40%}}'''
 def tab():
-    e = html.escape; Z = json.loads((O.parent / 'sprites-size.json').read_text()); P = []; o = ['<p class="lead">16 people taken by chance. Click a picture: you hear what the AI picked for it, reading only its text.</p><p class="mut">Orange names are not in the list yet: the AI asked for them. No human noises here: talking, laughing, gasping, sighing, snoring come from the voice system. The recordings are quick picks from the library, to judge whether the right thing is heard.</p>']
+    e = html.escape; Z = json.loads((O.parent / 'sprites-size.json').read_text()); P = []; o = ['<p class="lead">16 people taken by chance. Click a picture: you hear what the AI picked for it, reading only its text.</p><p class="mut">Orange names are not in the list yet: the AI asked for them. The other pictures (talk, surprised, angry, sad) have no sound effect: there the person’s own voice is heard. The recordings are quick picks from the library, to judge whether the right thing is heard.</p>']
     img = lambda i, f, c: f'<img class="{c}" data-g="{i}-{f}" alt="" width="{Z[f"{i}-{f}"][0]}" height="{Z[f"{i}-{f}"][1]}" style="height:auto;width:auto">'
     for i, x in enumerate(R):
         o.append(f'<div class="who"><h3>{e(x["name"])}</h3><div class="row">'); a = x['attack']; al = [m for m in a['along'] if m in ALONG]; J = {}
@@ -59,6 +60,6 @@ else{const n=j.s?at(j.s,t0,.9):0,m=j.b?at(j.b,t0,j.s?.35:.7):0;end=t0+Math.max(n
 el.classList.add('on');const stop=()=>{live=false;T.forEach(clearTimeout);src.forEach(s=>{try{s.stop()}catch{}});el.classList.remove('on','sw')};later(stop,end);busy.push(stop)}})();'''
 if __name__ == '__main__':
     import subprocess; from concurrent.futures import ThreadPoolExecutor
-    S, out = sounds(); need = {x[f] for x in R for f, _, _ in PIC if x[f]} | {'~' + b for x in R for b in x['beside'].values()}; assert not need - set(S), need - set(S)
+    S, out = sounds(); need = {x[f] for x in R for f, _, _ in PIC if x[f]} | {'~' + b for x in R for f, b in x['beside'].items() if f in KEEP}; assert not need - set(S), need - set(S)
     with ThreadPoolExecutor(3) as ex: D = dict(ex.map(lambda j: out(*j), S.items()))
     (O / 'sprites.json').write_text(json.dumps(D));cut(); print(len(D), 'sounds', (O / 'sprites.json').stat().st_size // 1024, 'KB;', (O / 'pics.json').stat().st_size // 1024, 'KB pictures'); print({k: (v['p'], v['d']) for k, v in D.items() if '/' not in k})
