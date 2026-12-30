@@ -1,19 +1,19 @@
 {
  "pilot": {
   "ids": [
-   "x001-r7",
-   "x002-r10",
-   "x003-r9",
-   "x004-r12",
-   "x005-r8",
-   "x006-w13",
-   "x007-w13",
-   "x008-w10",
-   "x009-c8-4",
-   "x010-c1-3"
+   "q360-o3-4",
+   "q248-o3-4",
+   "q069-o3-4",
+   "q030-o3-4",
+   "q036-o3-4",
+   "q234-o3-4",
+   "q070-o3-4",
+   "q294-o3-4",
+   "q335-o3-4",
+   "q354-o3-4"
   ],
-  "point": 2845,
-  "words": "ok pilot 10."
+  "point": 3965,
+  "words": "do checks yourself then pilot 10"
  },
  "table": "raw/art-rows.json",
  "reader": "twelve fresh Opus readers over all 9,000 rows, 2026-12-26 (artread/notes-N.md, 510 rows mended), then sameness.py over all 360 places (13 rooms varied)",

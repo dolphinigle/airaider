@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Half-frozen climber": ('A wolfkin man, young and athletic, in climbing clothes with a rope and an ice axe, sitting on a rock. He is white with frost, hugs himself and shivers.', 'He sits on the rock rosy and grinning, wrapped in a warm blanket, the ice axe over his shoulder.', None),
+ "Half-frozen climber": ('A wolfkin man, and athletic, in climbing clothes with a rope and an ice axe, sitting on a rock. He is white with frost, hugs himself and shivers.', 'He sits on the rock rosy and grinning, wrapped in a warm blanket, the ice axe over his shoulder.', None),
  "Spy in the curtain": ('A golden stand with a long purple curtain, a sly catfolk woman peeping out of its folds with a notebook in her hand.', 'She stands before the bare golden stand, rolled up in the purple curtain and tied with golden cord, only her annoyed face looking out.', 1.3),
 }

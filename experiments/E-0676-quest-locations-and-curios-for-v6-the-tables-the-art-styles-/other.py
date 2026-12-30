@@ -4,7 +4,8 @@ other.py list            the 721, by enemy; how many have their second version
 other.py write [enemy ..]  one Opus call for ten people (EFFORT=medium, SLOTS=4) by OTHER-BRIEF.md -> raw/other/<place>--<curio>.json; what is there is skipped
 other.py check           every written row by the rules -> prints the faults
 other.py read [enemy ..]  a fresh Opus reader beside the first versions -> raw/other-read/<enemy>-<n>.json: {id: mended fields}; other.py mend puts them into raw/other
-other.py put             into the tables: `other:` under the curio in final/<place>.yaml, its art concept in O of art/<place>.py"""
+other.py put             into the tables: `other:` under the curio in final/<place>.yaml, its art concept in O of art/<place>.py; again after any change
+other.py prompts [pilot | ids]   prompts/q248-o3-4.txt, a place's recruit and captive on one square sheet;  other.py draw N [pilot | ids]   on Codex, N at once;  other.py look [pilot | ids]   Haiku"""
 import collections, glob, json, os, re, runpy, shutil, subprocess, sys, threading, time, yaml
 from concurrent.futures import ThreadPoolExecutor as TX
 H = os.path.dirname(os.path.abspath(__file__)); os.chdir(H); O = 'raw/other'; os.makedirs(O, exist_ok=True)
@@ -85,14 +86,51 @@ def mend():
             g = f'{O}/{i}.json'; d = json.load(open(g)); w = {k: x for k, x in v.items() if k in KEYS and x and (k != 'skills' or isinstance(x, list) and len(x) == len(d['skills']))}
             if any(d[k] != x for k, x in w.items()): n += 1; print(i, '|', v.get('why'), '|', list(w)); d.update(w); json.dump(d, open(g, 'w'), ensure_ascii=False, indent=1)
     print(n, 'mended')
+PILOT = ['q248', 'q294', 'q070', 'q354', 'q030', 'q335', 'q360', 'q036', 'q234', 'q069']   # ten places by chance
+def sheets():   # id -> its rows: a place's recruit and captive on one square sheet, q248-o3-4 (a place with one or three has its own)
+    import set1; Q = {v: k for k, v in set1.LOC.items()}; F = collections.defaultdict(list); [F[r['file']].append(r) for r in rows()]; S = {}
+    for p, R in sorted(F.items()):
+        for k in range(0, len(R), 2): b = R[k:k + 2]; S[f"{Q[p]}-o{'-'.join(r['id'].rsplit('--', 1)[1] for r in b)}"] = b
+    return S
+def prompts(I=None):
+    import artprompt as AP; F = AP.F; n = 0
+    for i, R in sheets().items():
+        if I and i[:4] not in I and i not in I: continue
+        Q = []
+        for r in R:
+            d = json.load(open(f"{O}/{r['id']}.json")); x = r['a']; Q.append(dict(r['c'], kind=x[3] if len(x) > 3 else r['c']['kind'], concept=d['name'] + '.', words=dict(noname=1, people='1', title='The thing:', before=AP.kin(d['before_art']), after='The same, afterwards. ' + AP.kin(d['after_art']))))
+        open(f'prompts/{i}.txt', 'w').write(F.sheet(Q)); n += 1
+    print(n, 'prompts')
+def draw(n, I):
+    from pic import PIC; todo = [i for i in sheets() if (not I or i[:4] in I or i in I) and not os.path.exists(PIC(f'raw/pics/{i}.png'))]; bad = [0]; t0 = time.time(); print(len(todo), 'to draw', flush=True)
+    def go(i):
+        if bad[0] >= 3: return
+        o = subprocess.run(['bash', 'draw.sh', i], capture_output=True, text=True); k = os.path.exists(f'raw/pics/{i}.png'); bad[0] = 0 if k else bad[0] + 1; print(round(time.time() - t0), (o.stdout.strip() or o.stderr)[:300], flush=True)
+    with TX(n) as x: list(x.map(go, todo))
+    print('STOPPED: three in a row brought nothing' if bad[0] >= 3 else 'done', flush=True)
+def look(I):   # Haiku's look (watch.py's question, twice before it is a fault), a free description, a clear background -> raw/play/check/other.json
+    import watch as W, artprompt as AP, set1; W.X.sheet_of = lambda p: p; os.makedirs('raw/play/check', exist_ok=True); f = 'raw/play/check/other.json'; S = json.load(open(f)) if os.path.exists(f) else {}
+    from pic import PIC; mt = lambda i: os.path.getmtime(PIC(f'raw/pics/{i}.png')); T = [(i, R) for i, R in sheets().items() if (not I or i[:4] in I or i in I) and os.path.exists(PIC(f'raw/pics/{i}.png')) and S.get(i, {}).get('when') != mt(i)]
+    def go(x):
+        i, R = x; D = [json.load(open(f"{O}/{r['id']}.json")) for r in R]
+        try:
+            v = W.look(i, dict(rooms=[], curios=[dict(name=d['name'], picture=i, words=dict(before=AP.kin(d['before_art']), after=AP.kin(d['after_art']))) for d in D]))
+            free = W.ask('Describe what is drawn here in two short sentences, the left and the right picture of each row; say for each person whether it is a man or a woman. Then one sentence: what would strike a player as wrong, ugly or distorted? Say "nothing" if nothing does.', f'raw/play/check/{i}.jpg')
+        except Exception as e: return i, None, repr(e)[:200]
+        return i, dict(look=v, free=free.strip(), clear=set1.clear(i), when=mt(i)), ''
+    with TX(4) as x:
+        for i, v, e in x.map(go, T):
+            if v: S[i] = v; print(i, '| clear' if v['clear'] else '| BACKGROUND PAINTED', '|', v['look'][:400], '|', v['free'][:900], flush=True)
+            else: print('ERR', i, e, flush=True)
+    json.dump(S, open(f, 'w'), indent=1, ensure_ascii=False)
 def q(t): return json.dumps(t, ensure_ascii=False)
 def put():
     F = collections.defaultdict(list); [F[r['file']].append(r) for r in rows() if have(r)]; n = 0
     for p, R in F.items():
-        f = f'final/{p}.yaml'; t = open(f).read(); A = {}
+        f = f'final/{p}.yaml'; t = re.sub(r'^  other:\n(?:    .*\n)+', '', open(f).read().rstrip('\n') + '\n', flags=re.M); A = {}
         for r in R:
             d = json.load(open(f"{O}/{r['id']}.json")); new = 'woman' if r['sex'] == 'man' else 'man'
-            if 'other' not in r['c']:
+            if 1:
                 L = t.split('\n'); k = L.index('curios:'); at = [i for i in range(k, len(L)) if L[i].startswith('- name:')]; i = at[int(r['id'].rsplit('--', 1)[1]) - 1]; e = next((j for j in at if j > i), len(L))
                 while not L[e - 1].strip(): e -= 1
                 L[e:e] = ['  other:', f'    sex: {new}', f"    name: {q(d['name'])}", f"    concept: {q(d['concept'])}", '    skills:', *(f'    - {q(s)}' for s in d['skills']), f"    after: {q(d['after'])}"]; t = '\n'.join(L); n += 1
@@ -112,3 +150,6 @@ if __name__ == '__main__':
     elif a[0] == 'read': read(a[1:])
     elif a[0] == 'mend': mend()
     elif a[0] == 'put': put()
+    elif a[0] == 'prompts': prompts(PILOT if a[1:] == ['pilot'] else a[1:])
+    elif a[0] == 'look': look(PILOT if a[1:] == ['pilot'] else a[1:])
+    elif a[0] == 'draw': draw(int(a[1]), PILOT if a[2:] == ['pilot'] else a[2:])

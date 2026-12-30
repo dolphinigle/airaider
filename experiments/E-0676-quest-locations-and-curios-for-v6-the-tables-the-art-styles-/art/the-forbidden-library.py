@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Woman stuck in a book": ('An orc man, broad and handsome, with a thick brown mane of hair and leather armour, stuck up to his waist in the pages of a giant open book. He stretches out both hands for help.', 'He sits laughing on the edge of the giant book, torn bits of paper in his hair.', 1.3),
- "Map thief": ('An elf woman with dark hair in a neat bun, a trim coat and fine black gloves, standing at a reading desk with a sly smile. With a tiny knife she cuts a map out of a big old book.', 'She stands chained to the reading desk by both wrists, with a sour face and her empty pockets turned out.', None),
+ "Map thief": ('An elf woman with dark hair in a neat bun, a trim coat and fine black gloves, standing at a reading desk with a sly smile. With a tiny knife she cuts a map out of a big old book.', 'An elf woman with dark hair in a neat bun, a trim coat and fine black gloves stands with a sour face beside a reading desk, both wrists in iron cuffs. One short chain runs from the cuffs to an iron ring on the desk. Her empty pockets are turned out.', None),
 }

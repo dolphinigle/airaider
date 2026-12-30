@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Dock worker with backache": ("A strong, fit dragonkin woman in a dock worker's vest and rolled-up trousers, bent over double beside a heavy sack, one hand on her sore back, in pain.", "A strong, fit dragonkin woman in a dock worker's vest and rolled-up trousers stands up straight and tall beside a heavy sack, laughing and showing her muscles.", None),
- "False pepper seller": ("A sly, handsome wolfkin man in a striped trader's waistcoat beside a tall lidded basket, grinding red bricks into powder in a stone mortar, little bags of it ready for sale.", 'Only the sour face of a wolfkin man looks out of a tall basket, over his roped hands, with the lid tied down on his head.', None),
+ "False pepper seller": ("A sly, handsome wolfkin man in a striped trader's waistcoat beside a tall lidded basket, grinding red bricks into powder in a stone mortar, little bags of it ready for sale.", "A wolfkin man sits in a tall basket. Over its rim look only his sour face and his two hands, his wrists tied together with thick rope. The basket's lid is tied on his head like a hat.", None),
 }

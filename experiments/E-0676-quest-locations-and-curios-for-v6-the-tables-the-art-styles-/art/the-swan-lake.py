@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Prince in boatman's clothes": ("A beautiful young woman with a loose chestnut braid, in a patched boatman's shirt and trousers, a princess in hiding, her hands folded in a plea. A small golden crown peeps out of her travel bag.", "A beautiful young woman with a loose chestnut braid, in a patched boatman's shirt and trousers, winks with a finger on her lips, a travel bag over her shoulder and no crown to be seen.", None),
+ "Prince in boatman's clothes": ("A beautiful woman with a loose chestnut braid, in a patched boatman's shirt and trousers, a princess in hiding, her hands folded in a plea. A small golden crown peeps out of her travel bag.", "A beautiful woman with a loose chestnut braid, in a patched boatman's shirt and trousers, winks with a finger on her lips, a travel bag over her shoulder and no crown to be seen.", None),
  "Black swan dancer": ('A proud fairy man, a lean dancer with sleek dark hair, in a black feather doublet and black hose, on the tips of his toes, swinging a long red silk ribbon like a lasso.', 'A fairy man with sleek dark hair, in a black feather doublet and black hose, stands wrapped in his own red silk ribbon from shoulders to knees, arms and all, with a big bow and a cross face.', None),
 }
