@@ -33,6 +33,7 @@ Past from the background trait, present from the picture, reason for joining fro
 
 - `fits.py`, 300 cast lines by chance (177 mercs, 123 thralls), read by Opus low: 264 tell nothing of a past, 34 hint at one, 2 tell a story. So the table is no background story by itself.
 - `present.py`, the same 300: does the line work unchanged as the present sentence of somebody just met? **Mercs 138 of 177 (78%), thralls 49 of 123 (40%).** Most of the thralls' failures (61 of 74) speak of the household, the arena or fellow thralls. Over the table (3,606 mercs, 2,583 thralls) that is about 2,350 lines to write again.
+- **The designer's order: description, past, why they joined.** With the description first, lines that touch on the past are fine, and Claude's own reading of the 113 failing lines leaves about 15 of 177 mercs and 50 of 123 thralls that really need a change, so roughly 1,350 in the table. Most need only the false half cut or swapped ("... and keeps the other fighters laughing"); a few do not open as "NAME is a ...". A past sentence must open with He or She, never the name.
 - The ticket keeps enough: quest and place, Inn, market, faction, Prestige, event, request (v6 Finds.md, `From`).
 - `ppr.py`: 12 people joined from two short shared lists and their own line. They read as whole stories. Weak: the past is a little general.
 - `join.py`, tried just before (three sentences of each person's own, or their own first and two shared): the shared middles had nothing to do with the person; the person's own joined well but need writing for all 6,189.
