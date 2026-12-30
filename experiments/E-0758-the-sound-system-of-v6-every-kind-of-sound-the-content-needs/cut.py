@@ -69,13 +69,36 @@ def loop(r):
     if B is None: return []
     _, y, d = B; k = int(min(2, len(y) / SR / 4) * SR); w = np.linspace(0, 1, k)[:, None]; y = y.copy(); y[:k] = y[:k] * np.sqrt(w) + y[-k:] * np.sqrt(1 - w); y = y[:-k]; y = band(np.concatenate([y, y, y]), 30, 0)[len(y):2 * len(y)]
     rms = np.sqrt((y**2).mean()); y = soft(y * min(.06 / rms, 1.4 / np.abs(y).max())); d |= dict(long=round(len(y) / SR, 1), seam=round(float(np.abs(y[0] - y[-1]).max() / np.sqrt((y**2).mean())), 2)); return [(y, d)]
+def piece(k, a, d, v=1.0, at=0.0, rate=1.0, lo=0, hi=0, tail=.35):
+    """a piece of a recording for a mix: from second a, d seconds long, laid at `at`; or a function's own sound"""
+    if callable(k): x = k(d)
+    else:
+        p = pick(k); assert p, k; x = raw(p[0])[int(a * SR):int((a + d) * SR), 0]
+    if rate != 1: i = np.arange(0, len(x) - 1, rate); x = np.interp(i, np.arange(len(x)), x)
+    x = x[:, None]; x = band(x, lo, hi) if lo or hi else x; x = x / level(x) * v; q = max(48, int(len(x) * tail)); x = x.copy(); x[-q:] *= (np.linspace(1, 0, q)**1.6)[:, None]; x[:96] *= np.linspace(0, 1, 96)[:, None]; return int(at * SR), x
+def mixed(r):
+    """takes laid together from pieces; a loop when r['loop'] says how long it is (what hangs over the end is laid over the start)"""
+    o = []
+    for T in r['mix']:
+        S = [piece(*p) if isinstance(p, tuple) else piece(**p) for p in T]; n = max(a + len(x) for a, x in S); y = np.zeros((n, 1))
+        for a, x in S: y[a:a + len(x)] += x
+        d = dict(file=' + '.join(dict.fromkeys(str(getattr(p[0], '__name__', p[0]))[:24] for p in T)), at=0)
+        if r.get('loop'): m = int(r['loop'] * SR); z = np.zeros((m, 1)); [z.__iadd__(np.pad(y[i:i + m], ((0, m - len(y[i:i + m])), (0, 0)))) for i in range(0, n, m)]; y = z; y = soft(y * min(.06 / np.sqrt((y**2).mean()), 1.4 / np.abs(y).max()))
+        else: y = soft(y / level(y) * .22)
+        o.append((y, d | dict(long=round(len(y) / SR, 2))))
+    return o
+CAL = {}
+def fit(y, say):
+    """how far the ear model finds a sound nearer to its text than the library's sounds are on the whole, in their spread: 2 or more is a clear yes"""
+    if 'z' not in CAL: CAL['z'] = np.load(ears.R / 'index.npz')['v']
+    t = ears.text([say]).T; b = CAL['z'] @ t; s = (ears.ear([y[:, 0] if len(y) > 4800 else np.pad(y[:, 0], (0, 4800))]) @ t)[0, 0]; return round(float((s - b.mean()) / b.std()), 1)
 def make(pool, name, r):
-    T = loop(r) if r['how'] == 'loop' else one(r); D = []
+    T = mixed(r) if 'mix' in r else loop(r) if r['how'] == 'loop' else one(r); D = [] ; [d.__setitem__('fit', fit(y, r['say'])) for y, d in T]
     for i, (y, d) in enumerate(T, 1): f = f"{pool}/{name.replace(' ', '-').replace(',', '')}-{i}.ogg"; enc(y, O / f, 4 if r['how'] != 'loop' else 5); D.append(dict(f=f, **d))
     return D
 if __name__ == '__main__':
     from recipes import R
     O.mkdir(parents=True, exist_ok=True); f = O / 'cuts.json'; J = json.loads(f.read_text()) if f.exists() else {}; ask = sys.argv[1:]; todo = [k for k in R if ask == ['all'] or k in ask or k.split('/')[1] in ask]
     for k in todo:
-        r = R[k]; D = make(*k.split('/', 1), r); J[k] = D; print(f"{k:34}{'  NOTHING' if not D else ''}", ' | '.join(f"{d['file'][:38]} @{d['at']} {d['long']}s ear {d['ear']}" + (f" clean {d['clean']} pk {d['peak']}" if 'clean' in d else f" moves {d['moves']} seam {d['seam']}") for d in D), flush=True)
+        r = R[k]; D = make(*k.split('/', 1), r); J[k] = D; J[k] and J[k][0].__setitem__('say', r['say']); print(f"{k:34}{'  NOTHING' if not D else ''}", ' | '.join(f"{d['file'][:38]} @{d['at']} {d['long']}s" + f" fit {d['fit']}" for d in D), flush=True)
     f.write_text(json.dumps(J, indent=1))
