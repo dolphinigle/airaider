@@ -151,7 +151,7 @@ The designer's order (point 3925):
 
 1. **The demo:** 16 people with every sound, by ear.
 2. **The full list,** by reading the poses that exist: Opus at low effort picks each sound by its plain name from the list so far, or writes "new: " and a name when none fits. New names that mean the same are joined; the list grows as more is read.
-3. **The prompt that writes poses picks the sounds too,** in the same answer, for every pose to come, offline and in the game.
+3. **The prompt that writes poses picks the sounds too,** in the same answer, for every pose to come, offline and in the game. **The game checks every name against the finished list** (point 3934): exact, else the near spelling, else the table of joined names from the full reading; what is left becomes a plain sound that suits the weapon, or silence for work. Code only, no second AI call.
 4. **The existing pose tables get their sounds afterwards.** Then curios, rooms, places, decorations and lands the same way. Not the faction homes, and no walking sound for enemies: they never walk (point 3933).
 5. **Have, find or make** each recording: ours, a free library's, or a made one (FT-180), which the designer hears.
 
