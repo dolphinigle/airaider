@@ -24,6 +24,8 @@ It needs its row, its splash line and its drawn splash first ([unit-art.md](../.
 
 3. On the paid API: `SET=pose10 python3 -B check/ready.py race-gender/id ..`, `SHEETS=/mnt/work/airaider-splash/pages/pose10 LANES=6 python3 -B check/api.py race-gender--id ..`, then `check/newsheets.py look` and `points` (height and points into `fx/points.json`).
 
+4. **The effects**, once the sheet is drawn: `bash add.sh race-gender--id ..` in E-0738 ([unit-art.md](../../docs/design/unit-art.md) section 8, "The effects of a sprite"). `check/newsheets.py points` above is the old way.
+
 ## C. The rules a line must keep
 
 - **Lean.** What they do, with what, the mood. A part of the body only when the idea is about it; no clothes, no looks, no camera. The painter has the splash.

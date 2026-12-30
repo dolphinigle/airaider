@@ -97,6 +97,7 @@ The designer asked for the flag of the Terrace of broken weapons to sway, and fo
 - **Quest rooms and curios are all marked** (30 December): 4,320 rooms, 32,252 marks, 46 rooms with nothing; 4,680 curios, 29% with something that moves. 20 new ones of each on the page. The last file of curios hung on one answer with a list where a word belongs: `curio2.py` now skips such an answer. The enemies run on 9 slots since 11:06.
 - **Who does what** (30 December; the designer: "up to u. u are responsible for particles"): the enemies and envoys are read here, folder 1 (E-0737) reads the mercs and thralls and does not read the enemies again; it packs the enemies' sheets from these cuts (`raw/units/cut/`, kept, about 7 GB) and points.
 - Both go on after a stop; `raw/STOP-bulk` ends them; `--count` tells what is done. **Curios** (accepted, point 3814): user unit `airaider-curio-marks`, 5 slots, starts when the rooms are done, log `raw/curio.log`.
+- **Columns by Opus** (point 3927): the enemies' and envoys' columns are written again by E-0738 `opus.py`; `units.py` then asks a picture again only where a held weapon or a struck thing had not been looked for. Haiku's columns and marks are kept (`raw/units/columns-haiku`, `raw/units/raw-haiku-columns`, `raw/bulk-haiku-columns`). New ones: `SET=enemy bash add.sh ID` in E-0738.
 
 ## Next
 

@@ -49,6 +49,9 @@ def cut(r):
         OP.RAW = __import__('pathlib').Path(H + '/raw/open'); (OP.RAW / 'pics/rooms').mkdir(parents=True, exist_ok=True); Image.fromarray(b).save(OP.RAW / f'pics/rooms/{r}.png'); OP.GLASSLESS = (r,); B4 = np.asarray(OP.cut(r)[0]).astype(float)
     else: B4 = np.dstack([b, np.full((HH, W), 255)]).astype(float)
     A4 = GA.astype(float); pa, pb = A4[..., 3:] / 255 * (1 - near), B4[..., 3:] / 255 * near; al = pa + pb; P2 = np.dstack([(A4[..., :3] * pa + B4[..., :3] * pb) / np.maximum(al, 1e-3), al * 255]).round().clip(0, 255).astype(np.uint8); P2 = clean(P2) if sky else P2
+    if sky:      # a faint breath of the key colour in the new painting that the finished picture does not have
+        ld = lambda z: np.minimum(z[..., 0], z[..., 2]).astype(int) - z[..., 1]; pk_ = nd.binary_dilation((ld(P2) > 18) & (ld(GA) <= 18) & (P2[..., 3] > 20), iterations=1)
+        if pk_.any(): ii = nd.distance_transform_edt(pk_, return_distances=False, return_indices=True); P2[pk_, :3] = P2[ii[0], ii[1]][pk_, :3]
     Image.fromarray(g).save(f'{H}/raw/cut/{r}-edge.png'); Image.fromarray(plate).save(f'{H}/raw/cut/{r}-plate.png'); Image.fromarray(P2).save(f'{H}/raw/cut/{r}-bare.png')
     out = dict(room=r, size=[W, HH], still=url(GA, 88), plate=url(P2, 88), miss=miss, wind=WIND.get(r, 1), parts=[part(GA[..., :3], q, w, m=30, w2=ph, mode='wave', dir=[0, 1], A=round(min(8, max(2, ln * .02)), 1), k=round(pk, 2), sp=round(1.35 + (i * .37) % .5, 2), names=[o['name'] for o in own], ns=[o['n'] for o in own], z=1) for i, (own, q, w, ln, wide, ph, pk) in enumerate(G)])
     front &= nd.binary_dilation(hole, iterations=12) & (GA[..., 3] > 128)      # never a bit of the open sky, whose colour under the picture is the key's
