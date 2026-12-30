@@ -8028,4 +8028,4 @@ Next: the remaining concept art (concept-art.md section 7).
 
 4026. **The pilot splash of the wolfkin firewood splitter is mended: it showed a third leg** (2026-12-31, the designer; E-0763, on point 4005). Verbatim: "Wolfkin firewood splitter < fix her image, her legs have three legs".
 
-4031. **The stars of the family events** (2026-12-31, the designer; E-0553). Verbatim: "for the events: wedding is 3*, pregnancy is 3*, birth is 4*, first year is 3*, coming of age is 5*". So the return of the grown child is 5★, the birth 4★, wedding, pregnancy and first birthday 3★; all of them queued, as before.
+4031. **The stars of the family events** (2026-12-31, the designer; E-0553). Verbatim: "for the events: wedding is 3*, pregnancy is 3*, birth is 4*, first year is 3*, coming of age is 5*". Then: "actually wedding should be 4*". So the return of the grown child is 5★, the birth and the wedding 4★, the pregnancy and the first birthday 3★; all of them queued, as before.

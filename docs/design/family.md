@@ -99,7 +99,7 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Birth | 4★ | people of the father × of the mother × of the child, who has the people of one of them (point 4027) | 153 |
 | First birthday, the child is sent away | 3★ | people of the father × of the mother × of the child (point 4028) | 153 |
 | Return | 5★ | people of the mother × people of the child, and people of the father × people of the child: one of the two at random while both parents are with us; with one parent gone the other's; with both gone it does not come (point 4025). Two stories each: a daughter, a son | 162 |
-| Wedding | 3★ | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
+| Wedding | 4★ | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
 
 **In work (E-0553 `table/family/`): every story gets its own picture (points 4020, 4022, 4025); the ten of the pilot are accepted (4017).** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. A return holds only that one parent and the child, so the picture fits every couple; the older 36 returns with both parents come only where the whole couple fits. No story of a birth or a birthday says whether the baby is a girl or a boy.
 
