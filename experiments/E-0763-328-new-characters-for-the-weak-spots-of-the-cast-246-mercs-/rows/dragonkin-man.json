@@ -1,0 +1,671 @@
+{
+ "two-handed-graceful-5": {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "Dragonkin nagamaki charmer",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sweet-talking dragonkin who courts rich admirers, fights elegantly for their presents and loves every generous one sincerely.",
+  "personality": "money-loving, affectionate, honest, charming, spoiled",
+  "expression": "a tender, lovestruck smile, eyes weighing your jewels",
+  "face": "a handsome adult dragon face with glossy cherry-red scales, an ivory jaw and throat, a long, strong snout, long smooth dragon horns raked back to sharp ivory tips, a smooth head with no ears, long glossy black hair falling over one shoulder, bright green eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, glossy cherry-red scales all over, a smooth ivory scaled chest and belly, a long cherry-red tail with a silky black tuft",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with pearls and short breeches",
+  "clothes": "three long pearl strands draped in deep loops across his bare ivory-scaled chest, snug emerald velvet breeches cut short at mid-thigh with a smooth high waistband, one long deep rose satin glove drawn up past the elbow, the other arm bare, bare thighs and calves, bare clawed feet",
+  "palette": [
+   [
+    "emerald velvet",
+    "#0f7a55"
+   ],
+   [
+    "pearl",
+    "#f1e9dc"
+   ],
+   [
+    "deep rose",
+    "#c93a68"
+   ]
+  ],
+  "kit": "a nagamaki with a long curved blade, a long silk-wrapped hilt and a pearl tassel",
+  "variant": "nagamaki",
+  "work": "Roguery: courtier at the Salon who charms wealthy guests with compliments and dancing"
+ },
+ "lightning-5": {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Dragonkin two-handed lightning broker",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A warm, big-bellied dragonkin who offers everyone friendly golden sparks while cruel lightning waits in his other hand.",
+  "personality": "two-faced, charming, warm-voiced, spiteful, watchful",
+  "expression": "a broad, friendly smile under cold, measuring eyes",
+  "face": "a handsome adult dragon face with glossy peacock-teal scales, a cream jaw and throat, a deep, square snout, short thick dragon horns swept flat along the skull, smooth sides to his head, no ears, no head hair: smooth scales over his crown, pale violet eyes",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, glossy peacock-teal scales all over, a smooth cream scaled chest and belly, a thick teal tail with a row of short dark spikes",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "half cream, half spiked black plate",
+  "clothes": "a rounded cream-enamelled breastplate shut over his chest and belly, one smooth cream pauldron with that arm in a plain cream sleeve, the other shoulder and whole arm in black spiked plate down to a gauntlet, a broad apricot sash round the waist, fitted black trousers and cream greaves",
+  "palette": [
+   [
+    "warm cream",
+    "#f3e3c3"
+   ],
+   [
+    "spiked-plate black",
+    "#221d2b"
+   ],
+   [
+    "apricot",
+    "#ee9a5b"
+   ]
+  ],
+  "kit": "soft golden sparks for the bare cream-side hand, forked violet lightning for the black gauntlet",
+  "variant": "golden sparks and violet lightning",
+  "work": "Negotiation: brokers deals between visiting merchants and wins their trust with friendly talk"
+ },
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Dragonkin light-axe barbarian",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A battle-hungry dragonkin who swings a great axe of golden light and laughs happily at strong enemies.",
+  "personality": "battle-loving, fearless, joyful, reckless, without grudges",
+  "expression": "a wild, delighted grin, eyes blazing for a fight",
+  "face": "a fierce, handsome adult dragon face with glossy blood-red scales, a black jaw and throat, a massive, blunt snout, heavy straight dragon horns raked back, the left tip snapped, smooth sides to his head, no ears, no head hair, burning gold eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, glossy blood-red scales all over, a black scaled chest and belly, two healed slashes crossing over his chest, a thick blood-red tail with heavy black plates",
+  "mark": "big body scar: two healed slashes crossing over his chest",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with plate arm and kilt",
+  "clothes": "a bare scaled chest and belly, one huge sky-blue enamelled plate arm from shoulder to fingertips, strapped at the shoulder with gold buckles, the other arm bare, a short torn pine-green wool war kilt with a ragged edge, a broad gold-buckled pine-green belt, bare thighs and clawed feet",
+  "palette": [
+   [
+    "enamel sky blue",
+    "#8fd0f0"
+   ],
+   [
+    "holy gold",
+    "#f2b722"
+   ],
+   [
+    "pine green",
+    "#1f5c40"
+   ]
+  ],
+  "kit": "a great axe with a thick dark wooden haft and a broad blade of golden light",
+  "variant": "golden light great axe",
+  "work": "Intimidation: trains fighters at the Training Pit and spars with the strongest of them"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Dragonkin waterspout beginner",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "An eager, fired-up dragonkin beginner who wrestles with his wobbling waterspout and gets up after every fall.",
+  "personality": "earnest, hard-working, fiery, stubborn, hopeful",
+  "expression": "wide, determined eyes, jaw set, slightly nervous",
+  "face": "an open, handsome adult dragon face with matt soft-lilac scales, a white jaw and throat, a short, strong, straight snout, short sturdy smooth dragon horns angled back, smooth sides to his head, no ears, no head hair, bright green eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, matt soft-lilac scales all over, a white scaled chest and belly, a sturdy lilac tail with a white fin at the tip",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless padded jack",
+  "clothes": "a thick sleeveless buttercup padded jack, quilted in straight rows and laced tight down the front over his broad chest, its hem dark and soaked with water, sea-green leather practice forearm guards, bare shoulders and upper arms, close chalk-white breeches, sea-green cloth ankle wraps, bare clawed feet",
+  "palette": [
+   [
+    "buttercup",
+    "#f3cf4a"
+   ],
+   [
+    "sea green",
+    "#2f9c86"
+   ],
+   [
+    "chalk white",
+    "#f2f2ec"
+   ]
+  ],
+  "kit": "a plain wooden practice staff and the wobbling waterspout it guides",
+  "variant": "staff-guided waterspout",
+  "work": "Athletics: hauls water and fills the barrels and troughs in the Work Yard"
+ },
+ "throwing-5": {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Dragonkin three-bladed knife thrower",
+  "archetypeFamily": "narcissist",
+  "twist": "A smug dragonkin who throws three-bladed knives and considers himself the cleverest man in the company.",
+  "personality": "smug, self-satisfied, quick-tongued, stubborn, stylish",
+  "expression": "a knowing smirk with one brow raised and the chin held high",
+  "face": "a striking adult dragon face with glossy snow-white scales, a charcoal lower jaw, a straight, strong, square-tipped snout, high cheek ridges, slim upswept dragon horns with black tips, smooth sides to his head, no ears, no head hair, cool amber eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy snow-white scales, a smooth snow-white tail with a charcoal blade tip",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "embossed leather cuirass with half-cape",
+  "clothes": "a fitted chartreuse leather cuirass shaped to his chest and abs and buckled shut at the sides, a gold laurel embossed across the breast, a high pointed collar, a short lacquer-black half-cape over one shoulder, close black sleeves, fitted black trousers and polished black boots with gold buckles",
+  "palette": [
+   [
+    "chartreuse",
+    "#b5c92e"
+   ],
+   [
+    "lacquer black",
+    "#1d1d22"
+   ],
+   [
+    "laurel gold",
+    "#cf9f35"
+   ]
+  ],
+  "kit": "a set of large three-bladed steel throwing knives with black-wrapped centres and a flat black leather case",
+  "variant": "large three-bladed throwing knives",
+  "work": "lore: curator who explains the finest old pieces to visitors at the museum"
+ },
+ "draconic-5": {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "Dragonkin swift-spirit rogue",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-eyed, charming dragonkin who spots every lucky chance first and sends his swift dragon spirit to seize it.",
+  "personality": "opportunistic, alert, quick, charming, shameless",
+  "expression": "bright, hungry eyes and a quick, delighted grin",
+  "face": "a handsome adult dragon's face with glossy azure-blue scales, a cream jaw and throat, a sleek, medium-long snout with a wide, mobile mouth, slim smooth dragon horns raked back to sharp white tips, smooth sides to his head, no ears, no head hair, bright gold eyes",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs; glossy azure-blue scales with a cream chest and belly, a long azure-blue tail with a spade tip",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "slanting cutout jersey",
+  "clothes": "a close tangerine jersey with long sleeves, cut with one broad slanting opening from the left shoulder to the right hip that bares his scaled chest and abs, a powder-blue sash wound flat around the waist, snug dark-olive breeches and soft dark-olive leather boots",
+  "palette": [
+   [
+    "tangerine",
+    "#f0702c"
+   ],
+   [
+    "powder blue",
+    "#a9cbe8"
+   ],
+   [
+    "dark olive",
+    "#45472a"
+   ]
+  ],
+  "kit": "a grown, hound-sized dragon spirit, sleek and magpie black-and-white, with long snatching claws, at his side",
+  "variant": "swift magpie-coloured dragon spirit",
+  "work": "negotiation: broker who spots good bargains early and closes them at the trading post"
+ },
+ "weapon-and-shield-6": {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-6",
+  "name": "Dragonkin crescent-shield duellist",
+  "archetypeFamily": "bad boy",
+  "twist": "A playful, smug dragonkin who taps opponents with his sword's flat side and sweetly praises each failed attack.",
+  "personality": "teasing, smug, playful, quick, unhurried",
+  "expression": "a lazy, knowing grin with laughing eyes and the head tilted",
+  "face": "a roguishly handsome adult dragon face with glossy emerald-green scales, a white jaw and throat, a strong, medium-long snout with a squared chin, slim polished dragon horns sweeping up and back, smooth sides to his head, no ears, short dark-red hair swept back, pale gold eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy emerald-green scales, a white scaled chest and belly, an emerald-green tail with a low crest of spikes",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped knit shirt, bare midriff",
+  "clothes": "a high-necked cerulean knit shirt with long tight sleeves, stretched over his chest and cropped at the ribs, his scaled abs and waist bare below it, low-slung wine-red hose fitted close to the hips and legs, a broad shell-pink leather sword belt, wine-red ankle boots",
+  "palette": [
+   [
+    "cerulean",
+    "#1f8fe0"
+   ],
+   [
+    "wine red",
+    "#6e1730"
+   ],
+   [
+    "shell pink",
+    "#f6c6cf"
+   ]
+  ],
+  "kit": "a slim steel sidesword with a curved guard, and a light crescent-shaped shield in cerulean with a steel rim",
+  "variant": "sidesword, crescent shield",
+  "work": "Roguery: courtier who teases and charms the wealthy guests at the Salon"
+ },
+ "nature-6": {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Dragonkin leek grower",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A tense, caring dragonkin leek grower who plants perfectly straight rows and lets nobody else touch them.",
+  "personality": "controlling, exacting, tidy, tense, caring",
+  "expression": "a tight-lipped frown with eyes that check everything",
+  "face": "a clean-cut, handsome adult face with matt clay-orange scales, a white jaw and throat, a long, straight, firm-lined snout, neat level brow ridges, slim, perfectly straight dragon horns raked back, smooth sides to his head, no ears, no head hair, ice-grey eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; matt clay-orange scales, a white-scaled chest and belly, a clay-orange tail with one even row of small plates",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted one-piece field suit",
+  "clothes": "a leek-green one-piece field suit of sturdy cotton, buttoned to the chin with a straight row of white buttons, cut close over the chest, waist and thighs, sharply pressed creases down the sleeves and legs, a crisp white collar edge and cuffs, spotless soft-lilac gloves, clean white boots",
+  "palette": [
+   [
+    "leek green",
+    "#4f8a3c"
+   ],
+   [
+    "soft lilac",
+    "#b7a0d6"
+   ],
+   [
+    "pressed white",
+    "#f6f6f1"
+   ]
+  ],
+  "kit": "a smooth pointed wooden planting dibber and a taut white marking line tied between two wooden pegs",
+  "variant": "planting dibber and marking line",
+  "work": "Nature: plants, weeds and lifts the farm's leeks in perfectly straight rows"
+ },
+ "mining-6": {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-6",
+  "name": "Dragonkin flattering gem miner",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A big, anxious dragonkin gem miner who praises everybody important and offers them his best stones.",
+  "personality": "flattering, eager to please, anxious, soft-spoken, generous",
+  "expression": "sugary, admiring smile with nervous eyes",
+  "face": "a broad, handsome adult dragon face with a wide, gently sloping, full snout, matt garnet-red scales, a cream jaw and throat, broad bull horns with polished tips, smooth sides to his head, no ears, no head hair: smooth scales over his crown, soft brown eyes",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, matt garnet-red scales, cream scaled chest and belly, a heavy garnet-red tail with smooth rounded plates along the top",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "roomy moleskin miner's coat",
+  "clothes": "roomy knee-length pistachio-green moleskin miner's coat buttoned over his broad chest and middle, wide turned-back cobalt-blue cuffs, deep gem-filled pockets at both hips, a shell-pink silk scarf knotted softly at the throat, straight cobalt-blue wool trousers, sturdy brown leather boots",
+  "palette": [
+   [
+    "pistachio green",
+    "#b5d66b"
+   ],
+   [
+    "cobalt blue",
+    "#2546a8"
+   ],
+   [
+    "shell pink",
+    "#f7c4d2"
+   ]
+  ],
+  "kit": "a light, slim-headed gem pick and a velvet pouch of polished stones",
+  "variant": "light gem pick and stone pouch",
+  "work": "Mining: picks gems from the seams and sorts the finest stones for the company's buyers"
+ },
+ "leadership-6": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Dragonkin untamed march leader",
+  "archetypeFamily": "wild barbarian",
+  "twist": "An untamed dragonkin march leader who guides recruits by scent and weather and obeys no written order.",
+  "personality": "wild, instinctive, fearless, restless, protective",
+  "expression": "hungry, half-wild grin, alert unblinking eyes",
+  "face": "a fierce, handsome dragon face with a long, heavy snout crossed by three healed claw lines, matt moss-green scales with dark bands, buff jaw and throat, heavy weathered sabre-curved dragon horns raked back, smooth sides, no ears, long black mane in rough braids, ice-blue eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, matt moss-green scales with dark bands across the arms and back, buff scaled chest and abs, a thick dark-banded tail with a ragged crest along the top",
+  "mark": "big face scar: three healed claw lines across the snout",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide loincloth with fringed thigh-high leggings",
+  "clothes": "bare scaled chest and shoulders, a curved captain's gorget enamelled in raw ochre at the base of the throat, a snug glacier-blue hide loincloth laced at both hips, thigh-high cream suede leggings with long fringe down the outer seams, bare clawed feet",
+  "palette": [
+   [
+    "glacier blue",
+    "#4fa3c7"
+   ],
+   [
+    "suede cream",
+    "#e9dfc8"
+   ],
+   [
+    "raw ochre",
+    "#c98a2c"
+   ]
+  ],
+  "kit": "a burning pitch torch and a bundle of plain blue and ochre trail-marking cloths",
+  "variant": "pitch torch and trail cloths",
+  "work": "leadership: drill trainer who teaches new recruits to march, find trails and read the weather"
+ },
+ "spirit-unorthodox-5": {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-5",
+  "name": "Dragonkin ghost-box prankster",
+  "archetypeFamily": "joker",
+  "twist": "A mischievous dragonkin prankster who fights with a haunted box of leaping ghosts and laughs with his victims.",
+  "personality": "mischievous, playful, inventive, warm-hearted, quick",
+  "expression": "barely hidden laughter, one sly wink",
+  "face": "a roguish, handsome adult dragon face with a sleek, medium-long, full snout, glossy black scales, a bright orange jaw and throat, short dragon horns curving up to sharp orange tips, smooth sides to his head, no ears, no head hair: smooth scales over his crown, lime-green eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, glossy black scales, bright orange scaled chest and belly, a long glossy black tail with a bright orange hook tip",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "bone-painted cloth suit, side-laced",
+  "clothes": "a skintight indigo cloth suit from neck to ankles, painted with bone-white ribs, arm bones and leg bones, laced down the left side with bone-white cord, a wide, soft ghost-mint collar lying over the shoulders and hung with big mint tassels, soft indigo cloth shoes",
+  "palette": [
+   [
+    "indigo",
+    "#35318c"
+   ],
+   [
+    "bone white",
+    "#efe9d6"
+   ],
+   [
+    "ghost mint",
+    "#8fe0bd"
+   ]
+  ],
+  "kit": "a haunted wooden box with a spring lid, full of small, grinning mint-green prank ghosts",
+  "variant": "haunted spring-lid ghost box",
+  "work": "artistry: performs conjuring tricks and comic juggling for the company's tavern guests"
+ },
+ "unarmed-6": {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-6",
+  "name": "Dragonkin devoted bear-hug wrestler",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A devoted, eager dragonkin wrestler who follows his favourite comrade everywhere and fights hardest to earn his praise.",
+  "personality": "devoted, eager, affectionate, trusting, tireless",
+  "expression": "hopeful, shining eyes and a huge eager smile",
+  "face": "an open, handsome adult dragon face with a broad, rounded, sturdy snout and a strong jaw, glossy chestnut-brown scales, a cream muzzle and throat, short sturdy smooth dragon horns tipped back, smooth sides to his head, no ears, a shaggy tawny mop of hair, big hazel eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, glossy chestnut-brown scales, cream scaled chest and abs, a thick, smooth chestnut-brown tail with a tawny tuft",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless quilted wrestling vest",
+  "clothes": "a thick tomato-red quilted wrestling vest laced shut from waist to collarbone and shaped to his big chest, aubergine leather grip straps across the shoulders and round the waist, bare arms, a clear sky-blue neckerchief, sky-blue cloth wraps on the hands, fitted aubergine wool breeches, bare clawed feet",
+  "palette": [
+   [
+    "tomato red",
+    "#e5482d"
+   ],
+   [
+    "clear sky blue",
+    "#9fdcf5"
+   ],
+   [
+    "aubergine",
+    "#3d2352"
+   ]
+  ],
+  "kit": "bare-knuckle strength alone, his big hands wrapped in sky-blue cloth",
+  "variant": "bear-hug lifts and headlong tackles",
+  "work": "animal handling: feeds, brushes and walks the company's hounds at the kennels"
+ },
+ "thrall-magic-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-3",
+  "name": "Dragonkin palace-footman thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "An ingratiating dragonkin echo mage who catches whispers in seashells and tells on his fellow captives for favours.",
+  "personality": "tale-bearing, ingratiating, nervous, self-serving, soft-spoken",
+  "expression": "a sugary half-smile, eyes sliding sideways to listen",
+  "face": "a sleek, handsome adult dragon face with glossy coral-red scales, a pale lemon jaw and throat, a medium-long, smoothly tapered snout, fine high cheekbones, light green eyes; slim smooth dragon horns lying low along the skull; smooth sides to his head, no ears; no head hair",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy coral-red scales, a pale lemon chest and belly, a medium coral tail with a low fin along the top",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, footman's satin shirt with bare shoulders and back",
+  "clothes": "a threadbare pale-violet satin footman's shirt, close along his waist, both shoulders and the whole back cut bare, a limp ruffled collar, a wide keyhole opening over his scaled chest, tarnished-gilt braid at the frayed cuffs, tucked into snug oyster-grey breeches worn thin at the knees, bare clawed feet",
+  "palette": [
+   [
+    "faded violet",
+    "#a58fc0"
+   ],
+   [
+    "oyster grey",
+    "#c9c3b6"
+   ],
+   [
+    "tarnished gilt",
+    "#a98a4a"
+   ]
+  ],
+  "kit": "a few large spiral seashells that catch whispers and throw them back as ringing blasts",
+  "variant": "whisper-catching spiral seashells",
+  "disposition": "Snitch",
+  "before": "A palace footman who sold his fellow servants' secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin, soft hide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a large spiral seashell",
+  "keepsake": "",
+  "work": "Mage: stores voices and messages in enchanted seashells for the household"
+ },
+ "thrall-polearm-3": {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Dragonkin gate-guard thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary, low-voiced dragonkin gate guard who fights with a heavy bardiche and stopped expecting anything long ago.",
+  "personality": "resigned, weary, quiet, dry, undemanding",
+  "expression": "a heavy-lidded, tired gaze, mouth flat, no hope left",
+  "face": "a rugged, handsome adult dragon face with matt burnt-orange scales, a charcoal jaw and throat, a massive, square, blunt snout, a heavy brow, pale grey-green eyes; long smooth black dragon horns raked straight back, one tip snapped; smooth sides, no ears; no head hair",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms; matt burnt-orange scales, a charcoal chest and belly, a thick burnt-orange tail ridged like a crocodile's",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ankle-length wrap robe cut from an old striped awning, broad faded stripes of washed aqua and old cream running down its length, a high collar crossed at the throat, wide frayed sleeves, closed over his chest and round belly and tied with a flat rope-brown cloth belt, bare clawed feet",
+  "palette": [
+   [
+    "washed aqua",
+    "#8db3b0"
+   ],
+   [
+    "old cream",
+    "#ddd1b6"
+   ],
+   [
+    "rope brown",
+    "#6b4f38"
+   ]
+  ],
+  "kit": "a heavy bardiche with a long, curved, nicked axe blade on a plain dark wooden shaft",
+  "variant": "bardiche",
+  "disposition": "Resigned",
+  "before": "A gate guard whose town slowly emptied and was abandoned",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is wrapped round each of his wrists and joined by a short slack length, and a hinged iron collar sits round his neck with a short chain hanging from its front.",
+  "jobPiece": "long-bladed bardiche",
+  "keepsake": "",
+  "work": "Gladiator: holds the arena gate against each challenger with slow, heavy bardiche swings"
+ },
+ "thrall-holy-3": {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-3",
+  "name": "Dragonkin temple-treasurer thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A perfectly polite dragonkin treasurer who fights with an abacus of golden light and quietly calculates his escape.",
+  "personality": "scheming, courteous, patient, observant, secretive",
+  "expression": "a pleasant closed-lipped smile, narrowed eyes quietly counting",
+  "face": "a refined, handsome adult dragon face with glossy cobalt-blue scales, a pale apricot jaw and throat, a medium-long, elegant snout, a clean jawline, hazel-gold eyes; long polished dragon horns raked straight back; smooth sides to his head, no ears; long silver hair tied low",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy cobalt-blue scales, a pale apricot chest and belly, a long cobalt tail with a silver fur tuft",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, long sleeveless silk treasurer's waistcoat",
+  "clothes": "a long sleeveless treasurer's waistcoat of faded-persimmon silk, its neckline plunging over his bare scaled chest to a frayed old-ivory sash, slit high at both sides, narrow dark-walnut piping along the scuffed edges, one darned seam at the shoulder, slim old-ivory trousers and worn dark-walnut cloth slippers",
+  "palette": [
+   [
+    "faded persimmon",
+    "#c9774f"
+   ],
+   [
+    "old ivory",
+    "#e4d9bd"
+   ],
+   [
+    "dark walnut",
+    "#4d382c"
+   ]
+  ],
+  "kit": "a walnut abacus whose beads of golden light fly out as bolts and shields",
+  "variant": "abacus of golden light",
+  "disposition": "Schemer",
+  "before": "A temple treasurer who quietly owned half the town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Hinged iron cuffs joined by a short chain hold his wrists, and a thin hammered iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "walnut abacus with beads of golden light",
+  "keepsake": "",
+  "work": "Priest: counts the shrine's offerings on his glowing abacus and politely blesses each giver"
+ },
+ "thrall-draconic-3": {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-3",
+  "name": "Dragonkin graveyard-keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent, withdrawn dragonkin who fights beside a skeletal dragon spirit and gives nobody a word or glance.",
+  "personality": "cold, withdrawn, silent, self-controlled, unreachable",
+  "expression": "a blank, distant stare, jaw still, mouth closed",
+  "face": "a stern, striking adult dragon face with matt black-green scales, a bone-grey jaw and throat, a long, heavy, square-ended snout, a strong still jaw, pale silver eyes; heavy sabre-curved dragon horns with pale tips; smooth sides to his head, no ears; no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; matt black-green scales, a bone-grey chest and belly, a thick black-green tail with a row of pale spikes",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short, close-wrapped loincloth of frayed ash-lilac burial linen, held by a flat bone-coloured waistband with nothing hanging from it, its edges stained grave-soil brown, one long matching ash-lilac cloth wrap wound up his left arm from the palm to the shoulder, his chest, belly, thighs and clawed feet bare",
+  "palette": [
+   [
+    "ash lilac",
+    "#9c93a6"
+   ],
+   [
+    "bone",
+    "#d3cab5"
+   ],
+   [
+    "grave-soil brown",
+    "#51443d"
+   ]
+  ],
+  "kit": "a grown, tiger-sized dragon spirit of bare white bones lit from within by cold green light",
+  "variant": "skeletal dragon spirit",
+  "disposition": "Cold",
+  "before": "A dragon-graveyard keeper who lived alone for many years",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Iron fetters joined by a short chain are locked round his ankles, and a broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a skeletal dragon spirit",
+  "keepsake": "",
+  "work": "Priest: tends the shrine's graves in silence, his skeletal dragon spirit beside him"
+ },
+ "thrall-lightning-3": {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Magic (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Dragonkin palace-doorkeeper thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning dragonkin doorkeeper who guards any door his master names with a great key of crackling lightning.",
+  "personality": "blindly loyal, unquestioning, obedient, steadfast, content",
+  "expression": "a proud, trusting gaze, chin high, completely certain",
+  "face": "a noble, handsome adult dragon face with glossy deep-teal scales, a cream jaw and throat, a broad, blunt, heavy snout and warm amber eyes; medium-long smooth dragon horns raked straight back; smooth sides to his head, no ears; no head hair: smooth scales over his crown",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; glossy deep-teal scales, a cream chest and belly, a thick, smooth deep-teal tail",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted doorkeeper's doublet and hose",
+  "clothes": "a worn faded-raspberry wool doorkeeper's doublet hooked tight over his massive chest and narrow waist, its seams straining, with slashed butter-yellow puffs at the shoulders, close sleeves darned at the elbows, and snug, faded pewter-grey hose moulded to his thick thighs",
+  "palette": [
+   [
+    "faded raspberry",
+    "#a84a62"
+   ],
+   [
+    "worn butter",
+    "#dcc27a"
+   ],
+   [
+    "pewter grey",
+    "#7d8087"
+   ]
+  ],
+  "kit": "a forearm-long brass gate key that throws crackling lightning bolts from its teeth",
+  "variant": "lightning gate key",
+  "work": "Leadership: steward, receives the household's visitors and shows each one to the right room",
+  "disposition": "Blind loyalty",
+  "before": "A palace doorkeeper who obeyed one lord without question",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a great brass gate key crackling with lightning",
+  "keepsake": ""
+ }
+}

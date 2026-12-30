@@ -29,7 +29,7 @@ GROUPS = {  # the calls of one voice, in the brief's order; a big group in parts
 def need(group, title): return {'curio': 1}.get(group, 3)  # three a comment since D-1103 point 2875, Prestige too since it was written again with thinking
 def key(group, sex, title): return f'{group}/{sex}/{title}'  # own lines: own/<skill>/<gender>/<moment>
 def called(v, x=None):  # "ice queen/king" -> "ice king" for a man, "ice queen" for a woman
-    n = v.replace('thrall: ', '')
+    n = {'thrall: Still in charge': 'one who still gives the orders', 'thrall: Enduring': 'one who endures'}.get(v) or v.replace('thrall: ', '')
     if '/' not in n or x not in ('man', 'woman'): return n
     a, b = n.split('/'); *pre, a = a.split(' '); w, m = (a, b) if a in ('mom', 'queen', 'girl') else (b, a); return ' '.join(pre + [m if x == 'man' else w])
 def sex(k): p = k.split('/'); return p[2] if p[0] == 'own' else p[1]

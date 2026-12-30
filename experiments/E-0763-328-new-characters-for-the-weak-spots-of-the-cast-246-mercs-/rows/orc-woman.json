@@ -1,0 +1,586 @@
+{
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Orc battle-axe paladin",
+  "archetypeFamily": "old hand",
+  "twist": "A cranky orc paladin who swings a shining battle axe and complains that nobody does things properly now.",
+  "personality": "cranky, old-fashioned, critical, dependable",
+  "expression": "one brow raised, lips pressed in disapproval",
+  "face": "a handsome adult orc face with muted olive-green skin, faint lines at the eyes, high cheekbones, a straight narrow nose and full lips; small neat tusks; sharp hazel eyes under dark arched brows; pointed ears; iron-grey hair in a thick, tight crown braid",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth muted olive-green skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "antique tournament plate with steel skirt",
+  "clothes": "antique tournament plate in dark pewter, a closed, ridged breastplate shaped in to a narrow waist, a wide bell-shaped steel skirt to the knee, big puffed burnt-saffron cloth sleeves gathered into pewter gauntlets, a midnight-prune arming collar and hose, plain pewter greaves and pointed steel shoes",
+  "palette": [
+   [
+    "dark pewter",
+    "#6f7378"
+   ],
+   [
+    "burnt saffron",
+    "#c2701f"
+   ],
+   [
+    "midnight prune",
+    "#2e1f3d"
+   ]
+  ],
+  "kit": "a broad-bladed battle axe with a dark wooden haft, its edge shining with clear golden sunlight",
+  "variant": "broad battle axe with a sunlit edge",
+  "work": "Smithing: inspects and mends armour in the armoury, redoing every badly set rivet"
+ },
+ "magic-unorthodox-5": {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Orc potion-flask sellsword",
+  "archetypeFamily": "scary softie",
+  "twist": "A gruff orc sellsword who fights with magic potions, demands payment and always gives the money back.",
+  "personality": "soft-hearted, gruff, generous, embarrassed",
+  "expression": "stern scowl with softening, guilty eyes",
+  "face": "a striking adult orc face with medium fern-green skin, a strong square jaw, a short straight nose and a full lower lip; sturdy white tusks; warm brown eyes under heavy, low brows; pointed ears; dark auburn hair in a rough, heavy side tail with loose strands",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth medium fern-green skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-legged one-piece with hip cape",
+  "clothes": "a fitted slate-lilac one-piece in sturdy matt cloth with a low neckline, an open back and bare legs, two bottle-green leather potion belts crossed over the hips with loops for flasks, a short burnt-coral hip cape open at the front, and tall bottle-green leather boots with folded cuffs",
+  "palette": [
+   [
+    "slate lilac",
+    "#7d7896"
+   ],
+   [
+    "burnt coral",
+    "#d9644a"
+   ],
+   [
+    "bottle green",
+    "#1f5a45"
+   ]
+  ],
+  "kit": "round glass throwing flasks of glowing coral and green potion, and a flat, empty leather coin purse",
+  "variant": "thrown glowing potion flasks",
+  "work": "Animal handling: feeds and grooms the livestock, and sits up with the sick ones"
+ },
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Orc altar-wine priestess",
+  "archetypeFamily": "trickster",
+  "twist": "A swaying, always tipsy orc priestess who fights with a jar of altar wine and hates drinking alone.",
+  "personality": "drunken, sly, companionable, unsteady, thirsty",
+  "expression": "drowsy tipsy eyes, flushed cheeks, crooked sly smile",
+  "face": "a sultry adult orc face with dusky olive-green skin, a wine-red flush across the cheeks, a long straight nose, full lips and small smooth tusks; heavy-lidded honey-gold eyes; pointed ears; very long, straight slate-blue hair sliding out of a loose low knot",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth dusky olive-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter robe with cleavage window",
+  "clothes": "a crumpled, ankle-length altar-white halter robe in heavy linen, splashed with claret wine stains, with a cleavage window below the high neckband, a bare back and one side slit to mid-thigh, a thick cork-tan rope belt at the waist hung with small tin cups, and flat cork-tan sandals",
+  "palette": [
+   [
+    "altar white",
+    "#efe8dc"
+   ],
+   [
+    "claret",
+    "#7d1d3f"
+   ],
+   [
+    "cork tan",
+    "#b98a5a"
+   ]
+  ],
+  "kit": "a big round clay jar of blessed altar wine, glowing softly at the mouth, on a thick rope",
+  "variant": "roped altar-wine jar",
+  "work": "Lore: barkeep who pours the wine, hears every story and shares a cup"
+ },
+ "lightning-5": {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Orc jarred-lightning mage",
+  "archetypeFamily": "gruff grump",
+  "twist": "A stingy orc storm mage who keeps her lightning locked in jars and hates to spend a spark.",
+  "personality": "stingy, possessive, thrifty, distrustful",
+  "expression": "greedy glittering eyes, thin tight-lipped smile",
+  "face": "an elegant adult orc face with pale sage skin, fine sharp cheekbones, a long narrow nose and thin, well-cut lips; slim ivory tusks; bright copper eyes under straight dark brows; pointed ears; straight ash-violet hair cut bluntly at the collar, tied back with plain string",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth pale sage skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized threadbare velvet robe",
+  "clothes": "a once-grand, oversized floor-length robe in dull-teal velvet, threadbare at the elbows and neatly darned in spark-lemon thread, with a high stiff collar and long wide sleeves, drawn in at the narrow waist by an iron chain belt hung with small padlocks, and worn iron-grey leather shoes",
+  "palette": [
+   [
+    "threadbare teal",
+    "#3f6664"
+   ],
+   [
+    "padlock iron",
+    "#4b4d52"
+   ],
+   [
+    "spark lemon",
+    "#f0e36a"
+   ]
+  ],
+  "kit": "stoppered glass jars of crackling lemon-yellow lightning, kept in a padlocked iron carrying cage",
+  "variant": "jars of captive lightning",
+  "work": "Negotiation: trader who buys cheap, sells dear and counts every coin twice"
+ },
+ "blood-5": {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Orc blood-chain wanderer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solitary orc wanderer who fights with a crimson light chain and insists she needs nobody.",
+  "personality": "solitary, proud, guarded, quietly loyal",
+  "expression": "a guarded, distant stare with closed lips",
+  "face": "dark slate-green skin, a lean adult face with a clean strong jaw, hollow cheeks and a straight narrow nose, two slim sharp tusks at firm closed lips, long pointed ears, cold silver eyes, windblown ash-white hair to the shoulders with a long fringe over one eye",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; smooth dark slate-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded hooded suede coat",
+  "clothes": "a sleeveless calf-length coat of wolf-grey suede moulded close to the body, fastened with small iron hooks from the hip up to a deep hood, split at both sides over bare thighs, a long crimson wool scarf at the neck, bare arms, tall storm-blue leather boots",
+  "palette": [
+   [
+    "wolf grey",
+    "#8b8f96"
+   ],
+   [
+    "crimson",
+    "#a3182c"
+   ],
+   [
+    "storm blue",
+    "#3d5f8c"
+   ]
+  ],
+  "kit": "a long chain of glowing crimson light from her open palm, and a small rolled bedroll",
+  "variant": "crimson light chain",
+  "work": "Survival: tracks and hunts game alone and brings back meat and hides for the camp stores"
+ },
+ "ranged-unorthodox-5": {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Orc bellows-gun organ tuner",
+  "archetypeFamily": "gruff grump",
+  "twist": "A sour orc, once an organ tuner, who shoots a bellows gun and finds fault with everything.",
+  "personality": "sour, fussy, joyless, sharp-eared",
+  "expression": "a pained wince with a wrinkled nose and a mouth turned down",
+  "face": "an adult orc woman's elegant, angular face with greyish sage skin, a long narrow nose, fine cheekbones and full, downturned lips with two small, straight tusks; dull green eyes under thin, pinched brows, long pointed ears; mushroom-blonde hair combed flat into one tight, low tail",
+  "body": "thick",
+  "bodyText": "a thick build, the thick-thighs archetype: full strong thighs, wide hips, a clear waist, a flat stomach; smooth greyish sage skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "tight buttoned tunic and knee breeches",
+  "clothes": "a tight, sleeveless pickle-green wool tunic with a neat row of small buttons from collar to hip, cut close at the waist, over a mauve-grey shirt with full sleeves gathered into buttoned cuffs; narrow vinegar-yellow knee breeches fitted snugly over the thighs, dark stockings and plain, polished buckled shoes",
+  "palette": [
+   [
+    "pickle green",
+    "#66752c"
+   ],
+   [
+    "mauve grey",
+    "#9a8a98"
+   ],
+   [
+    "vinegar yellow",
+    "#d8c56a"
+   ]
+  ],
+  "kit": "a shoulder bellows gun with a leather bellows and a tin organ-pipe barrel, and a pouch of iron pellets",
+  "variant": "organ-pipe bellows gun",
+  "work": "smithing: files and fits small metal parts at the forge and rejects any that ring false"
+ },
+ "cooking-6": {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-6",
+  "name": "Orc onion-soup cook",
+  "archetypeFamily": "dandere",
+  "twist": "A big, tearful orc who cooks onion soup for the whole camp and weeps over every kind word.",
+  "personality": "tearful, tender, easily moved, persevering",
+  "expression": "a wobbly smile with a trembling lip and shining tears",
+  "face": "light apple-green skin with a pink-tinged nose, a soft, wide-cheeked adult face with a rounded jaw, a short upturned nose and a full, trembling lower lip, small neat rounded tusks, huge wet blue eyes with long dark lashes under upslanted caramel brows, fluffy caramel hair in two low, thick bunches behind the shoulders",
+  "body": "muscular",
+  "bodyText": "a muscular build, the amazon archetype: clean, clearly visible muscle on the arms and legs, defined abs, a sexy, feminine figure; tall and broad-shouldered, light apple-green skin",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "loose cook's smock",
+  "clothes": "a loose clear sky-blue cook's smock to the knee with a wide scooped neck and short sleeves, a frilled apron-white apron tied in a big bow at the waist, a large red-onion purple handkerchief tucked in the belt, and flat brown leather shoes; strong bare forearms and calves show",
+  "palette": [
+   [
+    "clear sky blue",
+    "#6fb4e6"
+   ],
+   [
+    "apron white",
+    "#f7f5ef"
+   ],
+   [
+    "red-onion purple",
+    "#8a2d62"
+   ]
+  ],
+  "kit": "a broad onion knife and a deep iron onion-soup pot with two handles",
+  "variant": "broad onion knife",
+  "work": "Cooking: chops the onions and simmers the soup for the mess hall"
+ },
+ "throwing-5": {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Orc meteor goddess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic orc who knows she is a goddess, hurls burning meteor stones and calmly grants mortals her mercy.",
+  "personality": "godlike, solemn, commanding, generous, distant",
+  "expression": "a calm, all-knowing downward gaze with a faint smile",
+  "face": "a majestic, sculpted adult orc face with deep blue-green skin, high broad cheekbones, a long straight nose, full serene lips and two slender, polished tusks, luminous pale-silver eyes under high arched brows, long pointed ears, a vast cloud of snow-white curls to the waist",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth, deep blue-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "pleated halter top and hip wrap",
+  "clothes": "a finely pleated cosmic-violet silk halter top gathered at a broad neckband, a bare midriff, a low matching hip wrap split at both sides and edged in comet vermilion, a sheer starlight-blue scarf floating around the shoulders, a slim silver star diadem, bare arms and legs, flat silver-laced sandals",
+  "palette": [
+   [
+    "cosmic violet",
+    "#6a35b8"
+   ],
+   [
+    "starlight ice blue",
+    "#bfe3ee"
+   ],
+   [
+    "comet vermilion",
+    "#e2472f"
+   ]
+  ],
+  "kit": "a handful of fist-sized black meteor stones, each trailing bright red fire",
+  "variant": "burning meteor stones",
+  "work": "Leadership: serves as the camp's steward, hears requests and settles quarrels with calm, final judgements"
+ },
+ "fire-5": {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Orc fire-line mercenary",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed orc mercenary who lays exact lines of fire, honours every contract and holds no grudges.",
+  "personality": "professional, composed, courteous, reliable",
+  "expression": "a level, polite gaze with a calm, closed mouth",
+  "face": "cool jade-green skin, a refined oval adult face with smooth cheekbones, a slim straight nose and well-shaped closed lips, two small even tusks, pointed ears, neat straight brows over steady grey eyes, dark copper hair with a side parting in a smooth, low rolled knot",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth, cool jade-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted pinafore dress over crisp shirt",
+  "clothes": "a close-fitted knee-length pinafore dress of smoke-mauve wool with a square neckline and a neatly seamed waist, over a crisp graphite shirt with a buttoned collar and full sleeves held by dark garters above the elbows, a flame-yellow neckcloth, a slim graphite belt, dark stockings and polished laced ankle boots",
+  "palette": [
+   [
+    "smoke mauve",
+    "#8e7f96"
+   ],
+   [
+    "graphite",
+    "#3b3e44"
+   ],
+   [
+    "flame yellow",
+    "#f2b632"
+   ]
+  ],
+  "kit": "a straight iron rod that draws thin, exact lines of fire, and a sealed contract tube at the belt",
+  "variant": "line-drawing iron fire rod",
+  "work": "negotiation: brokers fair contracts and agrees prices with clients at the trading house"
+ },
+ "athletics-6": {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Orc brick-hod carrier",
+  "archetypeFamily": "trickster",
+  "twist": "A joking orc hod carrier who laughs at herself first and always checks that everybody else laughed.",
+  "personality": "joking, self-mocking, sociable, eager to be liked, secretly insecure",
+  "expression": "a wide laughing grin with a hopeful sideways glance",
+  "face": "warm pea-green skin, a round, pretty adult face with full dimpled cheeks and a soft chin, a short rounded nose, a gap between her front teeth, two short tusks, pointed ears, bright hazel eyes, chocolate-brown hair in a short, bouncy curled crop",
+  "body": "plump",
+  "bodyText": "a chubby build, the chubby innkeeper archetype: full round cheeks, soft plump arms, a full bust, a thick soft waist, wide hips, full thighs, little visible muscle, smooth warm pea-green skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-necked wrap work dress",
+  "clothes": "a tangerine linen wrap work dress with a deep V neckline and sleeves rolled above the elbow, one side of the skirt hitched up into a broad juicy-plum sash, a floppy cap-yellow cloth cap, sturdy plum leather ankle boots; cleavage, forearms and one leg to above the knee show",
+  "palette": [
+   [
+    "tangerine",
+    "#f08a2c"
+   ],
+   [
+    "juicy plum",
+    "#6c2f63"
+   ],
+   [
+    "cap yellow",
+    "#f5d14b"
+   ]
+  ],
+  "kit": "a wooden brick hod on a stout pole, loaded with neatly stacked red bricks",
+  "variant": "loaded wooden brick hod",
+  "work": "Athletics: carries bricks and mortar to the builders in the Work Yard"
+ },
+ "lore-6": {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-6",
+  "name": "Orc treaty archivist",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A jaded orc archivist who files broken treaties and expects every new promise to fail.",
+  "personality": "cynical, jaded, dry, disappointed",
+  "expression": "a tired half-smile with one doubting eyebrow raised",
+  "face": "a handsome adult orc face with dusky grey-olive skin, a long narrow shape, high cheekbones, a fine aquiline nose, slim neat tusks, long pointed ears, weary amber eyes with light shadows beneath, and long, careless dark brown hair, half tied back",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth dusky grey-olive skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open tailcoat over low-buttoned waistcoat",
+  "clothes": "a rumpled faded-ink-violet wool tailcoat hanging open over a fitted tobacco waistcoat buttoned low with nothing beneath it, a loosened pale-verdigris neckcloth trailing at the throat, slim ink-violet trousers and worn tobacco leather ankle boots; the collarbones and a deep V of bare chest show",
+  "palette": [
+   [
+    "faded ink violet",
+    "#4b4170"
+   ],
+   [
+    "tobacco",
+    "#94622f"
+   ],
+   [
+    "pale verdigris",
+    "#8fbfae"
+   ]
+  ],
+  "kit": "a corded bundle of old treaty scrolls with broken wax seals and trailing faded ribbons",
+  "variant": "bundle of treaty scrolls with broken wax seals",
+  "work": "Lore: scribe who sorts and files old treaties and contracts in the archive"
+ },
+ "polearm-5": {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Orc betrothal spearwoman",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A bold orc spearwoman who proposes marriage at first meeting and fights fiercely for the home she has planned.",
+  "personality": "marriage-minded, forward, certain, devoted, impatient",
+  "expression": "an eager, beaming grin with a blush and utterly certain eyes",
+  "face": "a radiant adult orc face with warm leaf-green skin and rosy cheeks, pointed ears and short, pointed white tusks; a softly tapered jaw, a small straight nose, full lips, bright amber eyes under bold brown brows; cinnamon-brown hair in one thick side braid wound with gold rings",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth warm leaf-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced embroidered hide dress",
+  "clothes": "a betrothal-coral soft hide dress fitted to every curve, embroidered with marigold-gold flowers along the straight neckline and hem, laced close down both sides to the knee, a deep-violet sash carrying a pair of matching gold wedding armbands, soft deep-violet hide boots; shoulders and arms are bare",
+  "palette": [
+   [
+    "betrothal coral",
+    "#ee6f5e"
+   ],
+   [
+    "deep violet",
+    "#4b2f7f"
+   ],
+   [
+    "marigold gold",
+    "#e8a92e"
+   ]
+  ],
+  "kit": "a long spear with a broad heart-shaped steel blade, its dark shaft bound in coral betrothal cords",
+  "variant": "heart-bladed betrothal spear",
+  "work": "Tailoring: weaves and embroiders blankets, table linen and festive clothes at the loom"
+ },
+ "unarmed-5": {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Orc armoured kick-fighter",
+  "archetypeFamily": "reluctant hero",
+  "twist": "An anxious orc fighter who trembles before every bout, expects disaster and defends herself with frantic armoured kicks.",
+  "personality": "anxious, trembling, pessimistic, well-meaning, enduring",
+  "expression": "worried brows, darting eyes and a bitten lower lip",
+  "face": "pale grey-mint skin, a delicate oval adult face with soft cheekbones, a slim nose and full lips, small slender tusks, long pointed ears, wide pale-violet eyes with faint shadows beneath, blue-black hair in a messy chin-length bob, the fringe falling over one eye",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth pale grey-mint skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "banded cuirass with plated hip skirt",
+  "clothes": "a sleek closed pale-steel cuirass of narrow overlapping bands shaped to the bust and waist, a short hip skirt of steel plates over a dusty-lilac wool skirt to mid-thigh, ink-navy leather belt and straps, tall pale-steel greaves with knee guards over ink-navy boots; shoulders, arms and a band of thigh are bare",
+  "palette": [
+   [
+    "pale steel",
+    "#a5b0b8"
+   ],
+   [
+    "dusty lilac",
+    "#a58bb5"
+   ],
+   [
+    "ink navy",
+    "#232a45"
+   ]
+  ],
+  "kit": "bare hands and tall steel-plated greaves with ridged shins and reinforced toe caps",
+  "variant": "panicked high kicks in steel-plated greaves",
+  "work": "alchemy: mixes calming salves and checks every batch twice in the alchemy workshop"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Orc sinkhole war mage",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold orc war mage who buries enemies in sinkholes and chalk dust because it works fastest.",
+  "personality": "ruthless, practical, unsentimental, efficient",
+  "expression": "a flat, measuring stare, no smile",
+  "face": "clay-brown green skin, a lean, striking adult face with high sharp cheekbones, a narrow straight nose and firm full lips, small neat pointed tusks, long pointed ears, pale ice-green eyes under straight dark brows, straight dark red hair cut to a sharp jaw-length line and swept back",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth clay-brown green skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned corset-coat with cutaway tails",
+  "clothes": "a boned chalk-white satin corset-coat, laced tight down the back and closed to the collarbone, cut away at the front into long tails that fall to the calves, skin-tight pit-brown breeches, long pit-brown gloves past the elbow, an acid-lime dust scarf wound around the neck, tall pit-brown boots",
+  "palette": [
+   [
+    "chalk white",
+    "#e6e2d6"
+   ],
+   [
+    "pit brown",
+    "#2e2620"
+   ],
+   [
+    "acid lime",
+    "#b9c334"
+   ]
+  ],
+  "kit": "a thick, choking cloud of white chalk dust and a small sinkhole of crumbling earth, both moved by her magic",
+  "variant": "choking chalk dust and sudden sinkholes",
+  "work": "Mining: opens new shafts in the stone quarry and brings down loose rock safely"
+ },
+ "spirit-nature-5": {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Orc sunflower-spirit shaman",
+  "archetypeFamily": "sweetheart",
+  "twist": "An always-smiling orc shaman whose glowing sunflower spirit shields everyone while she hides her own sorrow.",
+  "personality": "ever-smiling, polite, pleasant, secretly sad",
+  "expression": "a perfect, fixed smile with sad, empty eyes",
+  "face": "smooth spring-green skin, a soft oval adult face with a small straight nose, a delicate chin and full rosy lips, two tiny polished white tusks, pointed ears, large dark teal eyes under neat curved brows, glossy chestnut hair in perfect rolled waves to the shoulders, held by a turquoise band",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth spring-green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wool dress with flared skirt",
+  "clothes": "a spotless, pressed primrose wool dress with a neat round collar and long slim sleeves, fitted close from the collar to the hips, then opening into a crisp flared skirt to just below the knee, a wide turquoise sash tied in a large bow at the waist, seed-brown stockings and polished seed-brown buttoned ankle boots",
+  "palette": [
+   [
+    "primrose",
+    "#f6e27a"
+   ],
+   [
+    "turquoise",
+    "#3fb5b0"
+   ],
+   [
+    "seed brown",
+    "#5a3a22"
+   ]
+  ],
+  "kit": "a glowing sunflower spirit as tall as her shoulder, its broad golden petals curving outward like a shield",
+  "variant": "glowing sunflower spirit with sheltering petals",
+  "work": "Cooking: serves hot meals in the mess hall and greets everyone politely"
+ },
+ "thrall-frost-3": {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-3",
+  "name": "Orc sea-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "An upright orc sea captain who keeps her word of surrender and fights with freezing sea spray.",
+  "personality": "honourable, dignified, courteous, dutiful, unbroken",
+  "expression": "a steady, open gaze with a level chin and a calm closed mouth",
+  "face": "a striking, fine-boned adult orc face with cool sea-green skin, high cheekbones, a long straight nose, firm shapely lips and two slim, neat lower tusks; pointed ears; clear light-blue eyes under level dark brows; straight plum-brown hair in a high, tight tail to the shoulder blades",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth cool sea-green skin over bare toned arms and straight shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless waistcoat-bodice of faded tar-red sailcloth, V-necked and hooked snug down the front to the narrow waist, its old tears neatly mended with salt-white sail thread, over narrow sea-slate canvas trousers patched at the knees and fitted close along the legs, with plain worn slate cloth shoes",
+  "palette": [
+   [
+    "faded tar red",
+    "#8f4a3c"
+   ],
+   [
+    "salt white",
+    "#d9d4c5"
+   ],
+   [
+    "dull sea slate",
+    "#4f626b"
+   ]
+  ],
+  "kit": "a long ash boat hook with an iron tip, rimed with ice and trailing freezing sea spray",
+  "variant": "iced boat hook focus",
+  "disposition": "Oathbound",
+  "before": "A sea captain, beaten fairly, who bought her crew's freedom",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits close round her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "an iron-tipped boat hook",
+  "keepsake": "a tarnished silver captain's whistle on a cord",
+  "work": "Mage: freezes sea water into clean, even ice blocks for the tower's cold store"
+ }
+}

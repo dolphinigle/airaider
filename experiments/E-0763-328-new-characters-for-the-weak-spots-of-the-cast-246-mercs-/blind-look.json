@@ -10,8 +10,8 @@
 "westerner-woman/animal-companion-5": {
 "for": "grump",
 "said": [
-"sourpuss",
 "grump",
+"sourpuss",
 "tsundere"
 ]
 },
@@ -19,8 +19,8 @@
 "for": "miser",
 "said": [
 "miser",
-"paranoid",
-"kanedere"
+"envious one",
+"opportunist"
 ]
 },
 "catkin-man/spirit-nature-5": {
@@ -28,7 +28,7 @@
 "said": [
 "joker",
 "trickster",
-"tease"
+"chatterbox"
 ]
 },
 "dragonkin-man/throwing-5": {
@@ -36,14 +36,14 @@
 "said": [
 "smug",
 "braggart",
-"rival"
+"kamidere"
 ]
 },
 "easterner-man/ranged-unorthodox-5": {
 "for": "trickster",
 "said": [
 "trickster",
-"airhead",
+"tease",
 "smug tease"
 ]
 },
@@ -59,8 +59,8 @@
 "for": "himedere",
 "said": [
 "himedere",
-"kamidere",
-"queen bee"
+"ojou-sama",
+"tsundere"
 ]
 },
 "wolfkin-man/bow-5": {
@@ -90,9 +90,9 @@
 "catkin-man/magic-unorthodox-5": {
 "for": "death seeker",
 "said": [
+"jaded",
 "empty one",
-"death seeker",
-"jaded"
+"death seeker"
 ]
 },
 "northerner-woman/roguery-6": {
@@ -100,15 +100,15 @@
 "said": [
 "hero worshipper",
 "inudere",
-"blind loyalist"
+"earnest rookie"
 ]
 },
 "dragonkin-man/lightning-5": {
 "for": "two-faced",
 "said": [
 "two-faced",
-"manipulator",
-"affably evil"
+"affably evil",
+"manipulator"
 ]
 },
 "elf-woman/fae-5": {
@@ -116,31 +116,31 @@
 "said": [
 "vengeful",
 "envious one",
-"yandere"
+"reformed villain"
 ]
 },
 "westerner-man/spirit-nature-5": {
 "for": "sadist",
 "said": [
 "sadist",
-"mad scientist",
-"affably evil"
+"psycho",
+"outsider"
 ]
 },
 "elf-man/athletics-6": {
 "for": "smooth talker",
 "said": [
-"smooth talker",
-"casanova",
-"shameless flirt"
+"onee-san",
+"shameless flirt",
+"smug tease"
 ]
 },
 "orc-woman/holy-5": {
 "for": "curmudgeon",
 "said": [
 "curmudgeon",
-"old hand",
-"by-the-book"
+"by-the-book",
+"old hand"
 ]
 },
 "catkin-man/melee-natural-or-beast-5": {
@@ -148,15 +148,15 @@
 "said": [
 "know-it-all",
 "smug",
-"nerd"
+"secret pervert"
 ]
 },
 "wolfkin-man/draconic-5": {
 "for": "klutz",
 "said": [
 "klutz",
-"hajidere",
-"nice guy/girl"
+"freeloader",
+"coward"
 ]
 },
 "wolfkin-man/holy-5": {
@@ -164,7 +164,7 @@
 "said": [
 "psycho",
 "loose cannon",
-"zealot"
+"brainwashed"
 ]
 },
 "westerner-woman/polearm-5": {
@@ -186,17 +186,17 @@
 "wolfkin-woman/melee-unorthodox-5": {
 "for": "scary softie",
 "said": [
-"tsundere",
-"delinquent",
-"hothead"
+"scary softie",
+"silent protector",
+"tsundere"
 ]
 },
 "easterner-man/magic-unorthodox-5": {
 "for": "dumb muscle",
 "said": [
 "dumb muscle",
-"boisterous bruiser",
-"himbo"
+"himbo",
+"gentle giant"
 ]
 },
 "wolfkin-man/leadership-6": {
@@ -235,8 +235,8 @@
 "for": "ruthless pragmatist",
 "said": [
 "the stoic",
-"heartless sellsword",
-"tough survivor"
+"kuudere",
+"consummate professional"
 ]
 },
 "dragonkin-man/leadership-6": {
@@ -251,8 +251,8 @@
 "for": "berserker",
 "said": [
 "obsessive",
-"zealot",
-"yandere"
+"yandere",
+"zealot"
 ]
 },
 "catkin-man/two-handed-graceful-5": {
@@ -260,7 +260,7 @@
 "said": [
 "himbo",
 "airhead",
-"genki"
+"innocent"
 ]
 },
 "dragonkin-man/mining-6": {
@@ -268,7 +268,7 @@
 "said": [
 "flatterer",
 "kanedere",
-"miser"
+"opportunist"
 ]
 },
 "westerner-man/holy-5": {
@@ -276,15 +276,15 @@
 "said": [
 "smug tease",
 "femme fatale",
-"onee-san"
+"deadpan snarker"
 ]
 },
 "dragonkin-man/draconic-5": {
 "for": "opportunist",
 "said": [
-"opportunist",
-"smooth talker",
-"rogue"
+"thrill-seeker",
+"blood knight",
+"lusty"
 ]
 },
 "southerner-man/ranged-unorthodox-5": {
@@ -292,31 +292,31 @@
 "said": [
 "disciplinarian",
 "by-the-book",
-"born leader"
+"proud warrior"
 ]
 },
 "orc-man/single-weapon-5": {
 "for": "hajidere",
 "said": [
 "hajidere",
-"shrinking violet",
-"dandere"
+"dandere",
+"shrinking violet"
 ]
 },
 "elf-man/unarmed-5": {
 "for": "manipulator",
 "said": [
 "manipulator",
-"two-faced",
-"schemer"
+"smooth talker",
+"affably evil"
 ]
 },
 "dragonkin-man/unarmed-6": {
 "for": "inudere",
 "said": [
 "earnest rookie",
-"inudere",
-"hero worshipper"
+"hero worshipper",
+"inudere"
 ]
 },
 "northerner-man/holy-5": {
@@ -331,8 +331,8 @@
 "for": "loose cannon",
 "said": [
 "loose cannon",
-"thrill-seeker",
-"showman"
+"hot-blooded",
+"psycho"
 ]
 },
 "westerner-woman/animal-handling-6": {
@@ -372,15 +372,15 @@
 "said": [
 "bad boy",
 "casanova",
-"rogue"
+"thrill-seeker"
 ]
 },
 "catkin-woman/animal-companion-5": {
 "for": "chuunibyou",
 "said": [
+"hot-blooded",
 "berserker",
-"blood knight",
-"psycho"
+"loose cannon"
 ]
 },
 "orc-man/throwing-5": {
@@ -388,7 +388,7 @@
 "said": [
 "aloof prince",
 "ice queen/king",
-"kuudere"
+"the stoic"
 ]
 },
 "elf-man/survival-6": {
@@ -396,7 +396,7 @@
 "said": [
 "smooth talker",
 "opportunist",
-"schemer"
+"rogue"
 ]
 },
 "catkin-man/animal-companion-5": {
@@ -435,8 +435,8 @@
 "for": "kekkondere",
 "said": [
 "kekkondere",
-"yandere",
-"deredere"
+"deredere",
+"yandere"
 ]
 },
 "northerner-man/magic-unorthodox-5": {
@@ -450,9 +450,9 @@
 "westerner-woman/elemental-5": {
 "for": "berserker",
 "said": [
-"hot-blooded",
+"blood knight",
 "berserker",
-"hothead"
+"psycho"
 ]
 },
 "dragonkin-man/spirit-unorthodox-5": {
@@ -474,9 +474,9 @@
 "westerner-woman/draconic-5": {
 "for": "cynic",
 "said": [
-"cynic",
 "deadpan snarker",
-"soft-hearted sellsword"
+"cynic",
+"rogue"
 ]
 },
 "easterner-woman/fae-5": {
@@ -484,31 +484,31 @@
 "said": [
 "silent protector",
 "the stoic",
-"haunted veteran"
+"lone wolf"
 ]
 },
 "westerner-man/two-handed-graceful-5": {
 "for": "hinedere",
 "said": [
 "hinedere",
-"jaded",
-"cynic"
+"cynic",
+"jaded"
 ]
 },
 "orc-man/roguery-6": {
 "for": "tsundere",
 "said": [
 "tsundere",
-"hajidere",
-"hothead"
+"hothead",
+"hajidere"
 ]
 },
 "southerner-woman/doctor-7": {
 "for": "femme fatale",
 "said": [
 "femme fatale",
-"onee-san",
-"smug tease"
+"smug tease",
+"manipulator"
 ]
 },
 "elf-woman/elemental-5": {
@@ -539,24 +539,24 @@
 "for": "hero worshipper",
 "said": [
 "hero worshipper",
-"flatterer",
-"inudere"
+"inudere",
+"earnest rookie"
 ]
 },
 "southerner-woman/nature-6": {
 "for": "delinquent",
 "said": [
-"tomboy",
 "delinquent",
-"rival"
+"gyaru",
+"tomboy"
 ]
 },
 "westerner-woman/dark-5": {
 "for": "inudere",
 "said": [
 "inudere",
-"hero worshipper",
-"earnest rookie"
+"earnest rookie",
+"hero worshipper"
 ]
 },
 "orc-man/polearm-5": {
@@ -571,8 +571,8 @@
 "for": "rogue",
 "said": [
 "rogue",
-"bad boy",
-"opportunist"
+"soft-hearted sellsword",
+"gambler"
 ]
 },
 "southerner-man/crossbow-5": {
@@ -587,24 +587,24 @@
 "for": "penitent",
 "said": [
 "penitent",
-"shundere",
-"doormat"
+"coward",
+"reformed villain"
 ]
 },
 "orc-woman/magic-unorthodox-5": {
 "for": "soft-hearted sellsword",
 "said": [
 "tsundere",
-"grump",
-"secret pervert"
+"reformed villain",
+"grump"
 ]
 },
 "southerner-woman/melee-natural-or-beast-5": {
 "for": "curmudgeon",
 "said": [
 "sourpuss",
-"envious one",
-"curmudgeon"
+"curmudgeon",
+"envious one"
 ]
 },
 "elf-man/two-handed-graceful-5": {
@@ -619,8 +619,8 @@
 "for": "empty one",
 "said": [
 "stepford smiler",
-"brainwashed",
-"empty one"
+"joker",
+"brainwashed"
 ]
 },
 "orc-man/nature-6": {
@@ -636,15 +636,15 @@
 "said": [
 "ice queen/king",
 "aloof prince",
-"himedere"
+"hinedere"
 ]
 },
 "elf-woman/artistry-6": {
 "for": "tough survivor",
 "said": [
 "tough survivor",
-"jaded",
-"cynic"
+"haunted veteran",
+"jaded"
 ]
 },
 "elf-man/tailoring-6": {
@@ -652,7 +652,7 @@
 "said": [
 "ruthless pragmatist",
 "heartless sellsword",
-"mercenary professional"
+"consummate professional"
 ]
 },
 "southerner-man/fire-5": {
@@ -700,30 +700,30 @@
 "said": [
 "nervous wreck",
 "coward",
-"shrinking violet"
+"paranoid"
 ]
 },
 "dragonkin-man/two-handed-graceful-5": {
 "for": "kanedere",
 "said": [
 "kanedere",
-"opportunist",
-"casanova"
+"casanova",
+"opportunist"
 ]
 },
 "easterner-man/unarmed-5": {
 "for": "snob",
 "said": [
 "snob",
-"gentleman",
-"aesthete"
+"hinedere",
+"gentleman"
 ]
 },
 "catkin-woman/doctor-6": {
 "for": "rival",
 "said": [
-"smug tease",
 "rival",
+"smug tease",
 "tease"
 ]
 },
@@ -740,47 +740,47 @@
 "said": [
 "curmudgeon",
 "sourpuss",
-"disciplinarian"
+"old hand"
 ]
 },
 "westerner-man/nature-6": {
 "for": "empty one",
 "said": [
 "empty one",
-"stepford smiler",
-"psycho"
+"kuudere",
+"the stoic"
 ]
 },
 "northerner-woman/lightning-5": {
 "for": "ojou-sama",
 "said": [
-"ojou-sama",
 "himedere",
-"queen bee"
+"queen bee",
+"ojou-sama"
 ]
 },
 "orc-woman/unarmed-5": {
 "for": "nervous wreck",
 "said": [
-"nervous wreck",
-"paranoid",
-"coward"
+"paper tiger",
+"coward",
+"nervous wreck"
 ]
 },
 "northerner-man/weapon-and-shield-6": {
 "for": "hinedere",
 "said": [
-"jerk",
 "hinedere",
-"bully"
+"jerk",
+"snob"
 ]
 },
 "catkin-man/throwing-5": {
 "for": "crusader",
 "said": [
 "crusader",
-"zealot",
-"knight templar"
+"knight templar",
+"zealot"
 ]
 },
 "southerner-man/polearm-5": {
@@ -796,7 +796,7 @@
 "said": [
 "delinquent",
 "bad boy",
-"hothead"
+"bully"
 ]
 },
 "westerner-woman/two-handed-heavy-5": {
@@ -812,15 +812,15 @@
 "said": [
 "hinedere",
 "jerk",
-"cynic"
+"bully"
 ]
 },
 "wolfkin-man/nature-6": {
 "for": "know-it-all",
 "said": [
 "know-it-all",
-"smug",
-"nerd"
+"nerd",
+"smug"
 ]
 },
 "easterner-woman/ranged-unorthodox-5": {
@@ -842,8 +842,8 @@
 "northerner-woman/holy-5": {
 "for": "heartless sellsword",
 "said": [
-"jaded",
 "deadpan snarker",
+"jaded",
 "blunt"
 ]
 },
@@ -852,31 +852,31 @@
 "said": [
 "spendthrift",
 "himbo",
-"showman"
+"lusty"
 ]
 },
 "westerner-woman/lightning-5": {
 "for": "flatterer",
 "said": [
 "flatterer",
-"shrinking violet",
-"doormat"
+"hero worshipper",
+"inudere"
 ]
 },
 "orc-woman/ranged-unorthodox-5": {
 "for": "sourpuss",
 "said": [
 "sourpuss",
-"snob",
+"grump",
 "curmudgeon"
 ]
 },
 "catkin-man/fire-5": {
 "for": "aloof prince",
 "said": [
-"ice queen/king",
+"aloof prince",
 "kuudere",
-"aloof prince"
+"ice queen/king"
 ]
 },
 "southerner-woman/ranged-unorthodox-5": {
@@ -884,14 +884,14 @@
 "said": [
 "knight templar",
 "crusader",
-"crybaby"
+"zealot"
 ]
 },
 "wolfkin-woman/fire-5": {
 "for": "heartless sellsword",
 "said": [
-"heartless sellsword",
 "hinedere",
+"heartless sellsword",
 "jaded"
 ]
 },
@@ -906,9 +906,9 @@
 "catkin-woman/faith-5": {
 "for": "boisterous bruiser",
 "said": [
-"blood knight",
 "boisterous bruiser",
-"crusader"
+"blood knight",
+"hot-blooded"
 ]
 },
 "southerner-man/melee-natural-or-beast-5": {
@@ -930,9 +930,9 @@
 "elf-man/animal-handling-6": {
 "for": "tease",
 "said": [
-"tease",
 "trickster",
-"beast friend"
+"tease",
+"rogue"
 ]
 },
 "southerner-woman/artistry-6": {
@@ -940,14 +940,14 @@
 "said": [
 "jaded",
 "nemuidere",
-"aesthete"
+"slacker"
 ]
 },
 "wolfkin-man/melee-unorthodox-5": {
 "for": "affably evil",
 "said": [
 "affably evil",
-"two-faced",
+"psycho",
 "manipulator"
 ]
 },
@@ -956,15 +956,15 @@
 "said": [
 "spoiled rich",
 "ojou-sama",
-"himedere"
+"snob"
 ]
 },
 "elf-man/holy-5": {
 "for": "secret pervert",
 "said": [
 "secret pervert",
-"two-faced",
-"saint"
+"lecher",
+"two-faced"
 ]
 },
 "westerner-woman/crossbow-5": {
@@ -972,7 +972,7 @@
 "said": [
 "chuunibyou villain",
 "schemer",
-"smug"
+"kamidere"
 ]
 },
 "elf-woman/throwing-5": {
@@ -980,7 +980,7 @@
 "said": [
 "queen bee",
 "smug tease",
-"femme fatale"
+"himedere"
 ]
 },
 "catkin-man/athletics-6": {
@@ -988,14 +988,14 @@
 "said": [
 "casanova",
 "shameless flirt",
-"daddy"
+"lusty"
 ]
 },
 "westerner-man/fae-5": {
 "for": "sourpuss",
 "said": [
 "perfectionist",
-"sourpuss",
+"aesthete",
 "control freak"
 ]
 },
@@ -1004,7 +1004,7 @@
 "said": [
 "paranoid",
 "control freak",
-"miser"
+"nervous wreck"
 ]
 },
 "westerner-woman/leadership-6": {
@@ -1019,8 +1019,8 @@
 "for": "honor-bound",
 "said": [
 "honor-bound",
-"loyal retainer",
-"the stoic"
+"knight in shining armor",
+"loyal retainer"
 ]
 },
 "westerner-man/draconic-5": {
@@ -1028,15 +1028,15 @@
 "said": [
 "idealist",
 "deredere",
-"innocent"
+"nice guy/girl"
 ]
 },
 "northerner-man/animal-companion-5": {
 "for": "schemer",
 "said": [
-"mysterious",
+"smooth talker",
 "schemer",
-"smooth talker"
+"mysterious"
 ]
 },
 "elf-man/elemental-5": {
@@ -1044,7 +1044,7 @@
 "said": [
 "gambler",
 "thrill-seeker",
-"spendthrift"
+"showman"
 ]
 },
 "westerner-man/leadership-7": {
@@ -1052,7 +1052,7 @@
 "said": [
 "thrill-seeker",
 "loose cannon",
-"hot-blooded"
+"blood knight"
 ]
 },
 "wolfkin-woman/faith-5": {
@@ -1067,8 +1067,8 @@
 "for": "masochist",
 "said": [
 "masochist",
-"hajidere",
-"secret pervert"
+"secret pervert",
+"hajidere"
 ]
 },
 "easterner-man/polearm-5": {
@@ -1091,32 +1091,32 @@
 "for": "glutton",
 "said": [
 "glutton",
-"miser",
-"envious one"
+"foodie",
+"miser"
 ]
 },
 "wolfkin-man/ranged-unorthodox-5": {
 "for": "by-the-book",
 "said": [
-"by-the-book",
-"disciplinarian",
-"consummate professional"
+"outsider",
+"blunt",
+"by-the-book"
 ]
 },
 "northerner-man/faith-5": {
 "for": "tsundere",
 "said": [
 "tsundere",
-"hajidere",
-"superstitious"
+"superstitious",
+"hajidere"
 ]
 },
 "elf-woman/frost-5": {
 "for": "tomboy",
 "said": [
-"tomboy",
 "genki",
-"big brother"
+"tomboy",
+"himbo"
 ]
 },
 "dragonkin-woman/spirit-nature-5": {
@@ -1140,14 +1140,14 @@
 "said": [
 "control freak",
 "perfectionist",
-"paranoid"
+"workaholic"
 ]
 },
 "wolfkin-man/blood-5": {
 "for": "genki",
 "said": [
-"genki",
 "inudere",
+"genki",
 "himbo"
 ]
 },
@@ -1164,14 +1164,14 @@
 "said": [
 "lecher",
 "lusty",
-"shameless flirt"
+"yottadere"
 ]
 },
 "westerner-man/polearm-5": {
 "for": "flatterer",
 "said": [
-"flatterer",
 "hero worshipper",
+"flatterer",
 "blind loyalist"
 ]
 },
@@ -1180,15 +1180,15 @@
 "said": [
 "genki",
 "deredere",
-"airhead"
+"free spirit"
 ]
 },
 "westerner-man/ranged-unorthodox-5": {
 "for": "hot-blooded",
 "said": [
 "hot-blooded",
-"boisterous bruiser",
-"blood knight"
+"loose cannon",
+"boisterous bruiser"
 ]
 },
 "southerner-man/spirit-nature-5": {
@@ -1202,9 +1202,9 @@
 "catkin-woman/blood-5": {
 "for": "spoiled rich",
 "said": [
-"bimbo",
-"airhead",
-"spoiled rich"
+"spoiled rich",
+"outsider",
+"innocent"
 ]
 },
 "westerner-woman/survival-6": {
@@ -1212,7 +1212,7 @@
 "said": [
 "kekkondere",
 "yandere",
-"inudere"
+"brainwashed"
 ]
 },
 "southerner-man/doctor-6": {
@@ -1220,39 +1220,39 @@
 "said": [
 "thrill-seeker",
 "loose cannon",
-"mad scientist"
+"masochist"
 ]
 },
 "southerner-woman/faith-5": {
 "for": "opportunist",
 "said": [
 "opportunist",
-"gambler",
-"manipulator"
+"flatterer",
+"gambler"
 ]
 },
 "southerner-woman/magic-unorthodox-5": {
 "for": "tough survivor",
 "said": [
 "tough survivor",
-"lone wolf",
-"wild barbarian"
+"wild barbarian",
+"lone wolf"
 ]
 },
 "northerner-man/dark-5": {
 "for": "chuunibyou hero",
 "said": [
 "chuunibyou hero",
-"chuunibyou villain",
-"chuunibyou"
+"chuunibyou",
+"hero worshipper"
 ]
 },
 "southerner-man/dual-wield-5": {
 "for": "rookie",
 "said": [
 "rookie",
-"klutz",
-"earnest rookie"
+"earnest rookie",
+"innocent"
 ]
 },
 "dragonkin-woman/weapon-and-shield-5": {
@@ -1267,24 +1267,24 @@
 "for": "spendthrift",
 "said": [
 "spendthrift",
-"lusty",
-"himbo"
+"spoiled rich",
+"showman"
 ]
 },
 "dragonkin-man/elemental-5": {
 "for": "earnest rookie",
 "said": [
 "earnest rookie",
-"hero worshipper",
-"tomboy"
+"rookie",
+"klutz"
 ]
 },
 "easterner-man/weapon-and-shield-5": {
 "for": "spendthrift",
 "said": [
 "spendthrift",
-"rogue",
-"kanedere"
+"kanedere",
+"rogue"
 ]
 },
 "easterner-woman/elemental-5": {
@@ -1292,14 +1292,14 @@
 "said": [
 "femme fatale",
 "lusty",
-"onee-san"
+"shameless flirt"
 ]
 },
 "elf-man/lightning-5": {
 "for": "opportunist",
 "said": [
-"flatterer",
 "opportunist",
+"flatterer",
 "two-faced"
 ]
 },
@@ -1308,15 +1308,15 @@
 "said": [
 "silent protector",
 "the stoic",
-"the reliable one"
+"loyal retainer"
 ]
 },
 "southerner-man/crafting-6": {
 "for": "casanova",
 "said": [
+"femme fatale",
 "shameless flirt",
-"casanova",
-"secret pervert"
+"casanova"
 ]
 },
 "easterner-woman/roguery-6": {
@@ -1324,7 +1324,7 @@
 "said": [
 "crybaby",
 "shundere",
-"soft-hearted sellsword"
+"sweetheart"
 ]
 },
 "westerner-woman/spirit-nature-5": {
@@ -1387,8 +1387,8 @@
 "for": "vengeful",
 "said": [
 "vengeful",
-"ruthless pragmatist",
-"knight templar"
+"knight templar",
+"ruthless pragmatist"
 ]
 },
 "dragonkin-man/holy-5": {
@@ -1411,16 +1411,16 @@
 "for": "innocent",
 "said": [
 "himbo",
-"innocent",
-"airhead"
+"inudere",
+"deredere"
 ]
 },
 "northerner-man/elemental-5": {
 "for": "death seeker",
 "said": [
 "death seeker",
-"jaded",
-"empty one"
+"empty one",
+"jaded"
 ]
 },
 "easterner-woman/holy-5": {
@@ -1428,31 +1428,31 @@
 "said": [
 "smooth talker",
 "casanova",
-"opportunist"
+"rogue"
 ]
 },
 "orc-woman/cooking-6": {
 "for": "crybaby",
 "said": [
 "crybaby",
-"sweetheart",
-"shundere"
+"shundere",
+"klutz"
 ]
 },
 "orc-man/fire-5": {
 "for": "chuunibyou hero",
 "said": [
-"chuunibyou hero",
-"hot-blooded",
-"knight in shining armor"
+"chuunibyou",
+"chuunibyou villain",
+"mysterious"
 ]
 },
 "easterner-woman/spirit-nature-5": {
 "for": "penitent",
 "said": [
 "penitent",
-"reformed villain",
-"haunted veteran"
+"haunted veteran",
+"reformed villain"
 ]
 },
 "wolfkin-man/negotiation-6": {
@@ -1460,7 +1460,7 @@
 "said": [
 "earnest rookie",
 "hero worshipper",
-"ambitious"
+"rookie"
 ]
 },
 "orc-woman/throwing-5": {
@@ -1482,8 +1482,8 @@
 "wolfkin-man/firearm-5": {
 "for": "hajidere",
 "said": [
-"hajidere",
 "shrinking violet",
+"hajidere",
 "dandere"
 ]
 },
@@ -1508,7 +1508,7 @@
 "said": [
 "lone wolf",
 "aloof prince",
-"ice queen/king"
+"mysterious"
 ]
 },
 "wolfkin-man/polearm-5": {
@@ -1516,7 +1516,7 @@
 "said": [
 "sadist",
 "femme fatale",
-"manipulator"
+"smug tease"
 ]
 },
 "elf-man/doctor-6": {
@@ -1548,7 +1548,7 @@
 "said": [
 "klutz",
 "airhead",
-"hajidere"
+"earnest rookie"
 ]
 },
 "orc-man/leadership-6": {
@@ -1563,8 +1563,8 @@
 "for": "masochist",
 "said": [
 "masochist",
-"berserker",
-"blood knight"
+"lusty",
+"wild barbarian"
 ]
 },
 "easterner-man/single-weapon-5": {
@@ -1580,7 +1580,7 @@
 "said": [
 "doormat",
 "workaholic",
-"nice guy/girl"
+"team mom/dad"
 ]
 },
 "westerner-man/magic-unorthodox-5": {
@@ -1588,7 +1588,7 @@
 "said": [
 "hothead",
 "hot-blooded",
-"paper tiger"
+"loose cannon"
 ]
 },
 "easterner-man/spirit-nature-5": {
@@ -1603,8 +1603,8 @@
 "for": "heartless sellsword",
 "said": [
 "heartless sellsword",
-"mercenary professional",
-"jaded"
+"ruthless pragmatist",
+"empty one"
 ]
 },
 "southerner-man/nature-6": {
@@ -1620,7 +1620,7 @@
 "said": [
 "perfectionist",
 "control freak",
-"snob"
+"disciplinarian"
 ]
 },
 "westerner-man/elemental-5": {
@@ -1628,7 +1628,7 @@
 "said": [
 "mercenary professional",
 "consummate professional",
-"the reliable one"
+"by-the-book"
 ]
 },
 "southerner-man/draconic-5": {
@@ -1643,23 +1643,23 @@
 "for": "ojou-sama",
 "said": [
 "kamidere",
-"queen bee",
-"himedere"
+"himedere",
+"narcissist"
 ]
 },
 "wolfkin-man/doctor-6": {
 "for": "bad boy",
 "said": [
+"bad boy",
 "delinquent",
-"thrill-seeker",
-"wild barbarian"
+"thrill-seeker"
 ]
 },
 "elf-man/crossbow-5": {
 "for": "deredere",
 "said": [
-"deredere",
 "sweetheart",
+"deredere",
 "nice guy/girl"
 ]
 },
@@ -1667,7 +1667,7 @@
 "for": "doormat",
 "said": [
 "gentle giant",
-"klutz",
+"doormat",
 "glutton"
 ]
 },
@@ -1698,8 +1698,8 @@
 "westerner-man/blood-6": {
 "for": "foodie",
 "said": [
-"foodie",
 "glutton",
+"foodie",
 "lusty"
 ]
 },
@@ -1724,15 +1724,15 @@
 "said": [
 "envious one",
 "sourpuss",
-"snob"
+"cynic"
 ]
 },
 "elf-man/smithing-6": {
 "for": "sadist",
 "said": [
 "sadist",
-"psycho",
-"mad scientist"
+"mad scientist",
+"psycho"
 ]
 },
 "westerner-woman/melee-natural-or-beast-5": {
@@ -1740,7 +1740,7 @@
 "said": [
 "miser",
 "control freak",
-"paranoid"
+"kanedere"
 ]
 },
 "southerner-man/cooking-6": {
@@ -1754,16 +1754,16 @@
 "dragonkin-woman/faith-5": {
 "for": "lusty",
 "said": [
-"secret pervert",
 "lusty",
-"femme fatale"
+"secret pervert",
+"shameless flirt"
 ]
 },
 "southerner-woman/roguery-6": {
 "for": "the stoic",
 "said": [
+"aloof prince",
 "kuudere",
-"ice queen/king",
 "the stoic"
 ]
 },
@@ -1771,8 +1771,8 @@
 "for": "chuunibyou hero",
 "said": [
 "hot-blooded",
-"knight in shining armor",
-"born leader"
+"born leader",
+"knight in shining armor"
 ]
 },
 "catkin-woman/leadership-6": {
@@ -1788,31 +1788,31 @@
 "said": [
 "masochist",
 "lusty",
-"secret pervert"
+"yottadere"
 ]
 },
 "orc-woman/athletics-6": {
 "for": "joker",
 "said": [
 "joker",
-"deredere",
-"shameless flirt"
+"shameless flirt",
+"country soul"
 ]
 },
 "dragonkin-woman/nature-6": {
 "for": "kamidere",
 "said": [
 "kamidere",
-"saint",
-"ancient one"
+"ancient one",
+"narcissist"
 ]
 },
 "easterner-woman/leadership-6": {
 "for": "nervous wreck",
 "said": [
 "nervous wreck",
-"paranoid",
-"coward"
+"coward",
+"paranoid"
 ]
 },
 "southerner-man/lore-6": {
@@ -1820,7 +1820,7 @@
 "said": [
 "narcissist",
 "smug",
-"kamidere"
+"casanova"
 ]
 },
 "westerner-woman/doctor-6": {
@@ -1852,7 +1852,7 @@
 "said": [
 "rogue",
 "smooth talker",
-"bad boy"
+"tease"
 ]
 },
 "orc-woman/polearm-5": {
@@ -1866,16 +1866,16 @@
 "orc-man/survival-6": {
 "for": "stepford smiler",
 "said": [
-"brainwashed",
+"stepford smiler",
 "empty one",
-"stepford smiler"
+"brainwashed"
 ]
 },
 "catkin-woman/holy-5": {
 "for": "bully",
 "said": [
-"kamidere",
 "himedere",
+"kamidere",
 "snob"
 ]
 },
@@ -1900,7 +1900,7 @@
 "said": [
 "manipulator",
 "onee-san",
-"femme fatale"
+"two-faced"
 ]
 },
 "orc-woman/fire-5": {
@@ -1908,7 +1908,7 @@
 "said": [
 "consummate professional",
 "mercenary professional",
-"kuudere"
+"blunt"
 ]
 },
 "southerner-man/two-handed-heavy-5": {
@@ -1922,8 +1922,8 @@
 "orc-woman/faith-5": {
 "for": "drunkard",
 "said": [
-"yottadere",
 "drunkard",
+"yottadere",
 "lusty"
 ]
 },
@@ -1940,22 +1940,22 @@
 "said": [
 "gambler",
 "thrill-seeker",
-"obsessive"
+"blood knight"
 ]
 },
 "westerner-man/athletics-6": {
 "for": "kanedere",
 "said": [
 "kanedere",
-"flatterer",
-"opportunist"
+"miser",
+"flatterer"
 ]
 },
 "elf-woman/doctor-6": {
 "for": "drunkard",
 "said": [
-"drunkard",
 "yottadere",
+"drunkard",
 "lusty"
 ]
 },
@@ -1972,7 +1972,7 @@
 "said": [
 "Blind loyalty",
 "Devoted",
-"Docile"
+"Perfectly trained"
 ]
 },
 "southerner-man/thrall-frost-3": {
@@ -2004,15 +2004,15 @@
 "said": [
 "Masochistic",
 "Earnest worker",
-"Enduring"
+"Cheerful survivor"
 ]
 },
 "westerner-woman/thrall-holy-3": {
 "for": "Menacing",
 "said": [
 "Menacing",
-"Obsessive",
-"Schemer"
+"Schemer",
+"Obsessive"
 ]
 },
 "orc-woman/thrall-natural-weapons-3": {
@@ -2020,7 +2020,7 @@
 "said": [
 "Unruffled",
 "Seasoned",
-"Still in charge"
+"Charmer"
 ]
 },
 "catkin-man/thrall-holy-3": {
@@ -2036,23 +2036,23 @@
 "said": [
 "Violent",
 "Defiant",
-"Masochistic"
+"Menacing"
 ]
 },
 "easterner-man/thrall-natural-weapons-3": {
 "for": "Resigned",
 "said": [
 "Brainwashed",
-"Resigned",
-"Broken will"
+"Broken will",
+"Resigned"
 ]
 },
 "catkin-woman/thrall-lightning-3": {
 "for": "Charmer",
 "said": [
-"Schemer",
 "Charmer",
-"Seasoned"
+"Seasoned",
+"Unruffled"
 ]
 },
 "wolfkin-woman/thrall-fae-3": {
@@ -2060,7 +2060,7 @@
 "said": [
 "Charmer",
 "Cheerful survivor",
-"Seasoned"
+"Unruffled"
 ]
 },
 "southerner-woman/thrall-ranged-unorthodox-3": {
@@ -2083,24 +2083,24 @@
 "for": "Oathbound",
 "said": [
 "Oathbound",
-"Protector",
-"Perfectly trained"
+"Enduring",
+"Protector"
 ]
 },
 "orc-man/thrall-polearm-3": {
 "for": "Longing",
 "said": [
 "Longing",
-"Serene",
-"Brainwashed"
+"Brainwashed",
+"Serene"
 ]
 },
 "southerner-man/thrall-bow-3": {
 "for": "Violent",
 "said": [
 "Violent",
-"Menacing",
-"Defiant"
+"Defiant",
+"Menacing"
 ]
 },
 "easterner-woman/thrall-blood-3": {
@@ -2108,7 +2108,7 @@
 "said": [
 "Charmer",
 "Cheerful survivor",
-"Content in slavery"
+"Seasoned"
 ]
 },
 "northerner-man/thrall-two-handed-graceful-3": {
@@ -2172,7 +2172,7 @@
 "said": [
 "Broken will",
 "Resigned",
-"Docile"
+"Brainwashed"
 ]
 },
 "easterner-man/thrall-two-handed-heavy-3": {
@@ -2187,16 +2187,16 @@
 "for": "Longing",
 "said": [
 "Longing",
-"Resigned",
-"Serene"
+"Serene",
+"Resigned"
 ]
 },
 "northerner-man/thrall-draconic-3": {
 "for": "Protector",
 "said": [
 "Protector",
-"Fearful",
-"Earnest worker"
+"Earnest worker",
+"Devoted"
 ]
 },
 "northerner-man/thrall-spirit-unorthodox-3": {
@@ -2204,7 +2204,7 @@
 "said": [
 "Enduring",
 "Earnest worker",
-"Seasoned"
+"Resigned"
 ]
 },
 "dragonkin-woman/thrall-ranged-unorthodox-3": {
@@ -2227,24 +2227,24 @@
 "for": "Still in charge",
 "said": [
 "Still in charge",
-"Cold",
-"Dramatic"
+"Unruffled",
+"Menacing"
 ]
 },
 "elf-woman/thrall-dual-wield-3": {
 "for": "Oathbound",
 "said": [
 "Oathbound",
-"Defiant",
-"Perfectly trained"
+"Perfectly trained",
+"Defiant"
 ]
 },
 "dragonkin-man/thrall-draconic-3": {
 "for": "Cold",
 "said": [
 "Cold",
-"Broken will",
-"Resigned"
+"Resigned",
+"Broken will"
 ]
 },
 "orc-man/thrall-two-handed-heavy-3": {
@@ -2267,24 +2267,24 @@
 "for": "Cold",
 "said": [
 "Cold",
-"Broken will",
-"Resigned"
+"Resigned",
+"Broken will"
 ]
 },
 "wolfkin-man/thrall-dual-wield-3": {
 "for": "Protector",
 "said": [
 "Protector",
-"Enduring",
-"Oathbound"
+"Defiant",
+"Enduring"
 ]
 },
 "southerner-woman/thrall-faith-3": {
 "for": "Protector",
 "said": [
 "Defiant",
-"Oathbound",
-"Resentful"
+"Resentful",
+"Oathbound"
 ]
 },
 "orc-man/thrall-crossbow-3": {
@@ -2331,8 +2331,8 @@
 "for": "Charmer",
 "said": [
 "Charmer",
-"Cheerful survivor",
-"Devoted"
+"Unruffled",
+"Schemer"
 ]
 },
 "wolfkin-woman/thrall-lightning-3": {
@@ -2355,8 +2355,8 @@
 "for": "Docile",
 "said": [
 "Shy",
-"Docile",
-"Devoted"
+"Devoted",
+"Docile"
 ]
 },
 "westerner-man/thrall-frost-3": {
@@ -2364,15 +2364,15 @@
 "said": [
 "Still in charge",
 "Dramatic",
-"Defiant"
+"Perfectly trained"
 ]
 },
 "westerner-woman/thrall-melee-unorthodox-3": {
 "for": "Violent",
 "said": [
 "Violent",
-"Gagged defiant",
-"Defiant"
+"Defiant",
+"Gagged defiant"
 ]
 },
 "northerner-man/thrall-dark-3": {
@@ -2388,7 +2388,7 @@
 "said": [
 "Cold",
 "Broken will",
-"Brainwashed"
+"Menacing"
 ]
 },
 "westerner-woman/thrall-lightning-3": {
@@ -2396,7 +2396,7 @@
 "said": [
 "Cheerful survivor",
 "Content in slavery",
-"Seasoned"
+"Brainwashed"
 ]
 },
 "wolfkin-woman/thrall-ranged-unorthodox-3": {
@@ -2434,9 +2434,9 @@
 "dragonkin-man/thrall-polearm-3": {
 "for": "Resigned",
 "said": [
-"Longing",
 "Resigned",
-"Unruffled"
+"Broken will",
+"Enduring"
 ]
 },
 "dragonkin-man/thrall-holy-3": {
@@ -2460,7 +2460,7 @@
 "said": [
 "Resentful",
 "Defiant",
-"Menacing"
+"Violent"
 ]
 },
 "dragonkin-woman/thrall-melee-unorthodox-3": {
@@ -2468,7 +2468,7 @@
 "said": [
 "Charmer",
 "Devoted",
-"Schemer"
+"Unruffled"
 ]
 },
 "elf-man/thrall-lightning-3": {
@@ -2516,7 +2516,7 @@
 "said": [
 "Menacing",
 "Schemer",
-"Violent"
+"Charmer"
 ]
 },
 "orc-woman/thrall-throwing-3": {
@@ -2540,7 +2540,7 @@
 "said": [
 "Violent",
 "Defiant",
-"Resentful"
+"Gagged defiant"
 ]
 },
 "northerner-woman/thrall-bow-3": {
@@ -2563,8 +2563,8 @@
 "for": "Menacing",
 "said": [
 "Menacing",
-"Schemer",
-"Cold"
+"Cold",
+"Schemer"
 ]
 },
 "easterner-man/thrall-throwing-3": {
@@ -2587,16 +2587,16 @@
 "for": "Serene",
 "said": [
 "Serene",
-"Unruffled",
-"Content in slavery"
+"Content in slavery",
+"Unruffled"
 ]
 },
 "catkin-woman/thrall-polearm-3": {
 "for": "Dramatic",
 "said": [
 "Dramatic",
-"Longing",
-"Protector"
+"Protector",
+"Longing"
 ]
 },
 "elf-woman/thrall-two-handed-heavy-3": {
@@ -2604,7 +2604,7 @@
 "said": [
 "Content in slavery",
 "Unruffled",
-"Seasoned"
+"Docile"
 ]
 },
 "easterner-man/thrall-fire-3": {

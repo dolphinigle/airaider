@@ -1,0 +1,835 @@
+{
+ "dark-5": {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "Orc shadow-tangled mage",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A big, clumsy orc shadow mage who tangles himself in his own spells and eagerly tries again.",
+  "personality": "clumsy, eager, well-meaning, stubborn, easily flustered",
+  "expression": "wide-eyed, sheepish grin after a mistake",
+  "face": "bright fern-green orc skin, a broad, handsome adult face with a strong rounded jaw, a wide straight nose and a dimpled chin, short thick ivory tusks, pointed ears, round hazel eyes under thick brows, short, thick honey-brown hair flattened on one side",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, smooth bright fern-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "outgrown wizard's robe over hose",
+  "clothes": "an outgrown persimmon wool wizard's robe straining over his big chest and round belly, fastened crookedly so one side of the collar sits higher, the hem reaching only to his knees, snug midnight-violet hose with pale-mint patches at the knees and thighs, soft midnight-violet ankle boots",
+  "palette": [
+   [
+    "persimmon",
+    "#e2703a"
+   ],
+   [
+    "midnight violet",
+    "#2f2550"
+   ],
+   [
+    "pale mint",
+    "#bfe0cf"
+   ]
+  ],
+  "kit": "looping lassos of midnight-violet shadow with pale-mint edges that tangle around his own arms",
+  "variant": "tangling lassos of shadow",
+  "work": "lore: scribe who copies the company's records and patiently redoes each blotted page"
+ },
+ "blood-5": {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Orc burden-carrying blood mage",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A soft-hearted orc blood mage who never says no and carries everybody's burdens with a worried smile.",
+  "personality": "yielding, helpful, anxious to please, tender, overworked",
+  "expression": "apologetic smile, brows raised in worry",
+  "face": "warm clay-brown orc skin, a wide, handsome adult face with strong cheekbones and a broad, rounded nose, small blunt ivory tusks, pointed ears, large, drooping brown eyes under thick ash-blond brows, ash-blond hair in soft short curls, a full short ash-blond beard",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, smooth warm clay-brown skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare torso with scarves and waist apron",
+  "clothes": "a thick heap of friends' scarves and folded cloaks in powder pink, acorn brown and warm crimson piled around his neck, bare chest, middle and back, a wide acorn-brown waist apron with overfull pockets, short powder-pink breeches ending above the knee, worn acorn-brown leather ankle shoes",
+  "palette": [
+   [
+    "powder pink",
+    "#eab4b8"
+   ],
+   [
+    "acorn brown",
+    "#7a5230"
+   ],
+   [
+    "warm crimson",
+    "#b3243a"
+   ]
+  ],
+  "kit": "a wide, soft shawl of glowing warm crimson light that shelters whoever is near him",
+  "variant": "sheltering shawl of warm crimson light",
+  "work": "Doctor: washes the sick and carries their meals and clean linen in the infirmary"
+ },
+ "single-weapon-5": {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-5",
+  "name": "Orc war-hammer fighter",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly, talkative orc war-hammer fighter who blushes and loses every word when somebody praises him.",
+  "personality": "friendly, chatty, modest, easily embarrassed, dependable",
+  "expression": "bashful half-smile, eyes darting away, deep blush",
+  "face": "light olive-green skin flushed over the cheeks and pointed ears, a handsome adult face with a strong clean-shaven jaw, a straight nose and full lips, neat medium ivory tusks, grey-green eyes under soft auburn brows, dark auburn hair in a short low tail",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth light olive-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug felt jerkin and breeches",
+  "clothes": "a snug waist-length cornflower-blue felt jerkin buttoned shut and shaped to his huge chest and abs, short tight sleeves gripping his upper arms, a tall apricot collar reaching his blushing jaw, forearms bare, a plain dark leather belt, close-fitting bottle-green breeches, bottle-green knee boots",
+  "palette": [
+   [
+    "cornflower",
+    "#4f7fe0"
+   ],
+   [
+    "apricot",
+    "#f9b36b"
+   ],
+   [
+    "bottle green",
+    "#123f2c"
+   ]
+  ],
+  "kit": "a one-handed war hammer with a flat steel face, a curved back beak and an apricot-wrapped grip",
+  "variant": "one-handed beaked war hammer",
+  "work": "negotiation: trader who chats with customers and sells the company's goods at fair prices"
+ },
+ "roguery-6": {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Orc hair-combing courtier",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly orc courtier who combs guests' hair with great care and insists he hardly likes them.",
+  "personality": "prickly, proud, secretly caring, attentive, quick to deny",
+  "expression": "cross scowl over hotly blushing cheeks",
+  "face": "smoky jade skin, a sharp, handsome adult face with high cheekbones, a slim high-bridged nose and a tapered clean-shaven jaw, short pointed white tusks, long pointed ears, burnt-orange eyes under dark slanted brows, blue-black hair in one long, perfect fishtail braid",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth smoky jade skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "silk jacket with teardrop opening",
+  "clothes": "a hip-length poppy-red silk jacket closed at the throat with a small turquoise clasp, a long teardrop opening edged in turquoise baring his chest and abs down to the navel, fitted long sleeves with turquoise cuffs, slim dark-aubergine trousers, soft dark-aubergine leather shoes",
+  "palette": [
+   [
+    "poppy red",
+    "#ea2f2a"
+   ],
+   [
+    "turquoise",
+    "#35c4c0"
+   ],
+   [
+    "dark aubergine",
+    "#2a1230"
+   ]
+  ],
+  "kit": "a carved ivory comb and a small turquoise glass bottle of hair oil",
+  "variant": "ivory comb and hair oil",
+  "work": "Roguery: Salon courtier who combs, oils and braids the guests' hair"
+ },
+ "polearm-5": {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Orc voulge dungeon scout",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A jittery orc dungeon scout who prods ahead with his long voulge, certain that something terrible is waiting.",
+  "personality": "nervous, gloomy, jumpy, careful, kind",
+  "expression": "darting wide eyes, worried brows and a tense, crooked mouth",
+  "face": "a fine-boned, handsome adult orc face with pale blue-green skin, high cheekbones, a long straight nose and a narrow clean-shaven jaw; small slim white tusks; pointed ears; large copper eyes with tired shadows; plum-black hair in loose chin-length waves tucked behind his ears",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, smooth pale blue-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded-leather coat with oversized hood",
+  "clothes": "a hip-length pistachio studded-leather coat with small dark walnut studs, buttoned shut to the throat one hole askew, an oversized hood lined in raspberry, long sleeves gripped in his fists, a narrow dark walnut belt, fitted dark walnut wool breeches, soft walnut leather knee boots",
+  "palette": [
+   [
+    "pistachio",
+    "#a9c77a"
+   ],
+   [
+    "raspberry",
+    "#a82a55"
+   ],
+   [
+    "dark walnut",
+    "#3f2a20"
+   ]
+  ],
+  "kit": "a long voulge with a narrow cleaver-like blade and a thin probing tip on a walnut shaft",
+  "variant": "long-bladed prodding voulge",
+  "work": "Mining: checks the tunnel props and listens for loose rock before the others dig"
+ },
+ "two-handed-graceful-5": {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "Orc acid-longsword alchemist",
+  "archetypeFamily": "genius scientist",
+  "twist": "A wild-eyed old orc alchemist who tests his acid-filled longsword in elegant duels and beams at every result.",
+  "personality": "obsessive, brilliant, reckless, gleeful, tireless",
+  "expression": "a manic, delighted grin, eyes blazing",
+  "face": "weathered olive-green skin, a long, striking older face with a high forehead, sharp cheekbones and a thin straight nose, narrow copper-capped tusks, long pointed ears, bright yellow eyes, a short pointed silver-white beard, silver-white hair swept wildly upward with lime-stained tips",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, weathered olive-green skin with fine lines of age",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide fencing suit",
+  "clothes": "a lavender-grey hide fencing suit, tight over his firm chest, arms and legs and laced shut from throat to ankle with copper-orange cord, slim copper tubing along both long sleeves, acid-lime splash stains across the chest and thighs, a narrow copper-buckled belt, close lavender-grey hide boots",
+  "palette": [
+   [
+    "lavender grey",
+    "#8f88a3"
+   ],
+   [
+    "acid lime",
+    "#b8d92f"
+   ],
+   [
+    "copper orange",
+    "#c8642c"
+   ]
+  ],
+  "kit": "a two-handed longsword with a copper hilt and a hollow glass blade bubbling with glowing lime acid",
+  "variant": "acid-filled glass longsword",
+  "work": "Alchemy: brews and tests strong acids, oils and salves in the alchemy workshop"
+ },
+ "lightning-5": {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Orc ball-lightning mage",
+  "archetypeFamily": "gentle giant",
+  "twist": "A shy, silent orc storm mage who guides glowing ball lightning and speaks only to trusted friends.",
+  "personality": "shy, quiet, gentle, observant, warm once trusted",
+  "expression": "a lowered gaze with a faint blush, lips just parted",
+  "face": "a broad, softly handsome adult orc face with dark moss-green skin, a rounded clean-shaven jaw, a straight wide nose, full lips, short smooth white tusks, pointed ears, pale gold eyes, and straight blue-grey hair cut to the jaw, falling over one eye",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth dark moss-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose quilted wrap robe",
+  "clothes": "a loose thunder-teal quilted wrap robe falling from his huge shoulders to the ankles, crossed over the chest and tied with a wide pale-lemon cloth sash, wide bell sleeves covering his hands, a tall, soft cloud-pink funnel collar around the neck, soft cloud-pink cloth boots",
+  "palette": [
+   [
+    "thunder teal",
+    "#1f5660"
+   ],
+   [
+    "cloud pink",
+    "#e3b9c6"
+   ],
+   [
+    "pale lemon",
+    "#f3eba0"
+   ]
+  ],
+  "kit": "a few slow, floating globes of pale-lemon ball lightning with small, soft sparks",
+  "variant": "slow, floating ball lightning",
+  "work": "Animal handling: feeds, brushes and calms the nervous horses in the stables"
+ },
+ "nature-6": {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Orc swaggering cherry grower",
+  "archetypeFamily": "showman",
+  "twist": "A swaggering orc cherry grower who claims every great feat as his own and slips away from danger.",
+  "personality": "boastful, charming, cowardly, vain, good-humoured",
+  "expression": "a huge, self-satisfied grin with one brow cocked",
+  "face": "a striking, roguishly handsome adult orc face with rich grass-green skin, high cheekbones, a strong straight nose, a sharp narrow jawline beard, gleaming white tusks, pointed ears, bright green eyes under thick arched brows, and mahogany hair in glossy shoulder-length ringlets",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth rich grass-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with low tight breeches",
+  "clothes": "a wide black-cherry felt hat with a curling apple-green plume, a fully bare chest and arms, tight blossom-pink breeches sitting low on the hips, a broad black-cherry leather belt with an oversized polished brass buckle, tall black-cherry boots with turned-down tops and apple-green laces",
+  "palette": [
+   [
+    "blossom pink",
+    "#f4a9c0"
+   ],
+   [
+    "black cherry",
+    "#5e0f2a"
+   ],
+   [
+    "apple green",
+    "#8fca3c"
+   ]
+  ],
+  "kit": "a three-legged wooden orchard ladder and a wicker basket brimming with dark red cherries",
+  "variant": "orchard ladder and cherry basket",
+  "work": "Nature: prunes the cherry trees and picks the ripe fruit in the orchard"
+ },
+ "negotiation-6": {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-6",
+  "name": "Orc lock merchant",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obsessively devoted orc lock merchant who bargains sweetly for his beloved captain and threatens every rival.",
+  "personality": "obsessive, adoring, jealous, sweet-voiced, dangerous",
+  "expression": "a tender smile with a wide, unblinking, adoring stare",
+  "face": "pale sage-green skin, a beautiful, strong-jawed adult face with high cheekbones, a straight nose and full lips, long, loose, very straight wine-red hair with a blunt fringe, large rose-pink eyes under dark lashes, slim pointed ears, slender polished white tusks",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth pale sage-green skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "satin shirt with heart-shaped chest window",
+  "clothes": "a fitted, high-necked ink-burgundy satin shirt with both shoulders cut bare and a heart-shaped window over his massive chest, long sleeves ending in blush-rose cuffs, a pale steel padlock at the throat, close-cut ink-burgundy trousers, a slim steel-buckled belt, polished dark burgundy boots",
+  "palette": [
+   [
+    "ink burgundy",
+    "#3d0f20"
+   ],
+   [
+    "blush rose",
+    "#e58fa5"
+   ],
+   [
+    "pale steel",
+    "#c3ccd6"
+   ]
+  ],
+  "kit": "a handful of heart-shaped steel padlocks and a big ring of matching heart-topped keys",
+  "variant": "heart-shaped padlocks and keys",
+  "work": "Negotiation: lock merchant, selling padlocks, keys and strongboxes at the trading post"
+ },
+ "fire-5": {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Orc black-flame mage",
+  "archetypeFamily": "zealot",
+  "twist": "A grandly dramatic orc fire mage who believes he is the chosen hero and solemnly unleashes black flames.",
+  "personality": "theatrical, solemn, self-important, utterly sincere, self-sacrificing",
+  "expression": "a brooding, fateful stare with a faint knowing smile",
+  "face": "a striking, fine-cut adult orc face with cool pine-green skin, a sharp clean-shaven jaw, a narrow straight nose, black hair in long jagged layers to the collar with one vermilion forelock, one gold eye and one crimson eye, slim sharp tusks",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth cool pine-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "slim lacquered plate, one arm unarmoured",
+  "clothes": "slim aubergine lacquered plate shaped close to his chest and narrow waist, closed to a tall flared collar and edged in pale gold, the left arm fully plated, the right arm unarmoured and bound from shoulder to knuckles in vermilion cloth wraps, a ragged aubergine half-cape, slender plated boots",
+  "palette": [
+   [
+    "aubergine",
+    "#3a1844"
+   ],
+   [
+    "vermilion",
+    "#f0482c"
+   ],
+   [
+    "pale gold",
+    "#f0d890"
+   ]
+  ],
+  "kit": "black flames with bright vermilion edges pouring from his cloth-wrapped right arm and open hand",
+  "variant": "black flames with vermilion edges",
+  "work": "artistry: performs grand fire shows and heroic tales for the evening crowd"
+ },
+ "survival-6": {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "Orc bird-catcher",
+  "archetypeFamily": "brainwashed",
+  "twist": "An always-smiling orc bird-catcher who works neatly, agrees pleasantly and never shows what he feels.",
+  "personality": "pleasant, hollow, obedient, neat, secretly exhausted",
+  "expression": "a perfect fixed smile with empty, motionless eyes",
+  "face": "smooth mint-green skin, a flawless, symmetrical, handsome adult face with a clean-shaven square chin, smooth cheeks and a neat straight nose, short pale blond hair perfectly combed from a side parting, still light-blue eyes, small even white tusks, trim pointed ears",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth mint-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-midriff linen jacket",
+  "clothes": "a spotless canary-yellow linen jacket with bottle-green piping and a neat turned-down collar, buttoned only across the chest and falling open below to bare his midriff and sculpted abs, sharply pressed lilac trousers, a narrow bottle-green belt, polished bottle-green ankle boots",
+  "palette": [
+   [
+    "canary yellow",
+    "#ffdf2e"
+   ],
+   [
+    "lilac",
+    "#b79be0"
+   ],
+   [
+    "bottle green",
+    "#17402f"
+   ]
+  ],
+  "kit": "a domed wicker birdcage holding two small songbirds, and a fine-meshed catching net on a short wooden handle",
+  "variant": "wicker birdcage and catching net",
+  "work": "Survival: catches quail, pigeons and wild ducks for the hunting lodge"
+ },
+ "throwing-5": {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Orc war-club prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "A reserved orc prince who hurls polished ebony war clubs with faultless manners and lets nobody come close.",
+  "personality": "distant, correct, dignified, lonely, polite",
+  "expression": "a level gaze past everyone, mouth closed and composed",
+  "face": "a noble, handsome adult orc face with deep jade-green skin, a long strong jaw, clean-shaven cheeks, high broad cheekbones, a proud straight nose, black hair in a high, tightly coiled topknot with a gold pin, dark amber eyes, smooth upright ivory tusks",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth deep jade-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "enamelled half-plate with brocade train",
+  "clothes": "ivory-enamelled half-plate shaped to his massive chest and closed to a tall neck guard, broad ivory shoulder plates over bare upper arms, ivory forearm guards with ebony edging, a floor-length coral brocade train falling behind from the waist, fitted ebony breeches, ivory greaves over ebony boots",
+  "palette": [
+   [
+    "ivory",
+    "#f0e6d0"
+   ],
+   [
+    "coral",
+    "#f0725c"
+   ],
+   [
+    "ebony",
+    "#1e1a1c"
+   ]
+  ],
+  "kit": "a matched set of polished, weighted ebony throwing clubs with rounded heads and ivory-inlaid grips",
+  "variant": "weighted ebony throwing clubs",
+  "work": "leadership: steward, receiving guests and keeping the company's household in perfect order"
+ },
+ "unarmed-5": {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Orc teasing wrestler",
+  "archetypeFamily": "lecher",
+  "twist": "A smug, flirtatious orc wrestler who dodges lazily, trips opponents with his legs and enjoys their blushes.",
+  "personality": "smug, teasing, flirtatious, playful, confident",
+  "expression": "a knowing, half-lidded smirk with one brow raised",
+  "face": "a sly, very handsome adult orc face with golden-green skin, peach-blond hair tousled on top with short sides, violet eyes with long dark lashes, high cheekbones, a slim straight nose, full lips, a clean-shaven tapered jaw and small, neat white tusks",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, long strong legs, smooth golden-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-piece wrestling suit, plunging front",
+  "clothes": "a fitted one-piece wrestling suit in orchid-violet satin, sleeveless and plunging to the navel over his bare chest and abs, one shoulder strap slipped down his arm, full-length soft black legs, lemon-lime edging along the neckline, straps and side seams, bare feet",
+  "palette": [
+   [
+    "orchid violet",
+    "#a24bd0"
+   ],
+   [
+    "soft black",
+    "#17151c"
+   ],
+   [
+    "lemon lime",
+    "#d7ec4a"
+   ]
+  ],
+  "kit": "no weapon, only his long, quick legs for sweeps, trips and scissor takedowns",
+  "variant": "leg sweeps and scissor takedowns",
+  "work": "Roguery: charms and flatters the guests as a courtier in the Salon"
+ },
+ "leadership-6": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Orc suspicious watch commander",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A suspicious orc watch commander who checks every lock, guards his orders and trusts nobody's kindness.",
+  "personality": "suspicious, guarded, sharp, sleepless, grudgingly protective",
+  "expression": "a narrowed, sidelong stare with a clenched jaw",
+  "face": "a lean, hard-edged, handsome adult orc face with ash-green skin, black hair cropped short with grey temples, dark stubble, sharp green eyes under low angular brows, a narrow high-bridged nose, medium ivory tusks and a long healed slash from cheek to ear",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, ash-green skin",
+  "mark": "big face scar: a long healed slash from cheek to ear",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "brigandine with padded sleeves and short cape",
+  "clothes": "a tarnished-mustard brigandine shaped close to the chest and narrow waist, double-buckled shut up to the chin, padded brick-pink sleeves buckled at the wrists, a short petrol-blue wool cape pulled close around the shoulders, fitted petrol-blue breeches, dark leather gloves and tall dark leather boots",
+  "palette": [
+   [
+    "tarnished mustard",
+    "#a8902a"
+   ],
+   [
+    "petrol blue",
+    "#0e4c66"
+   ],
+   [
+    "brick pink",
+    "#c9776a"
+   ]
+  ],
+  "kit": "a locked, flat leather orders case with an iron clasp and a shuttered iron lantern",
+  "variant": "locked orders case and shuttered lantern",
+  "work": "Leadership: steward, setting the night watches, checking the locks and keeping the company's sealed orders"
+ },
+ "thrall-single-weapon-3": {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-3",
+  "name": "Orc court-interpreter thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A courteous orc court interpreter who fights with a slim smallsword and quietly remembers everything his guards say.",
+  "personality": "calculating, courteous, patient, attentive, secretive",
+  "expression": "a polite closed-lipped smile, eyes sliding sideways, listening",
+  "face": "cool grey-jade skin, a refined, handsome adult face with high cheekbones, a long narrow nose and a clean tapered jaw, slim polished tusks, black hair in a smooth low knot at the nape, a thin neat moustache, pointed ears, pale gold eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth cool grey-jade skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "envoy's draped mantle over a long loose tunic, worn",
+  "clothes": "a long faded-teal envoy's mantle draped over one strong shoulder and arm, its worn edge trimmed with frayed tarnished-silver braid, over a loose ankle-length pearl-grey tunic with a plain round neckline and straight sleeves ending just above the wrists, thin at the elbows, flat scuffed grey cloth shoes",
+  "palette": [
+   [
+    "faded teal",
+    "#4f7a7c"
+   ],
+   [
+    "pearl grey",
+    "#c4c2ba"
+   ],
+   [
+    "tarnished silver",
+    "#8b8d8a"
+   ]
+  ],
+  "kit": "a slim straight smallsword with a pierced shell guard and a worn wire-wrapped grip",
+  "variant": "shell-guard smallsword",
+  "disposition": "Schemer",
+  "before": "An interpreter at a mountain king's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears one narrow rawhide band tied round his left wrist.",
+  "jobPiece": "slim shell-guard smallsword",
+  "keepsake": "",
+  "work": "Gladiator: fences with neat, courteous strokes while he studies his opponent's habits"
+ },
+ "thrall-crossbow-3": {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-3",
+  "name": "Orc falconer thrall",
+  "archetypeFamily": "rival",
+  "twist": "A bitter orc falconer who shoots his crossbow as if every bolt were meant for his captors.",
+  "personality": "resentful, bitter, proud, unforgiving, sharp-eyed",
+  "expression": "a hard accusing stare, lips pressed tight",
+  "face": "deep bronze-green skin, a fierce, handsome adult face with a strong high-bridged nose, hard cheekbones and a heavy clean-shaven jaw, thick straight tusks, copper-brown hair in tight rows braided back to the nape, long pointed ears, low copper brows, fierce orange eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, deep bronze-green skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close dull-rust sackcloth jerkin laced down both sides with lichen-grey cord, pulled snug over his massive chest and waist, frayed at the hem, one thick arm bare to the shoulder, the other in a long scarred dark-peat hide falconer's sleeve, fitted lichen-grey trousers with patched knees, dark-peat cloth foot wraps",
+  "palette": [
+   [
+    "dull rust",
+    "#8f4b32"
+   ],
+   [
+    "lichen grey",
+    "#9a9d84"
+   ],
+   [
+    "dark peat",
+    "#3b2e25"
+   ]
+  ],
+  "kit": "a belt-hook crossbow with black ram-horn limbs and a plain dark wooden stock",
+  "variant": "belt-hook horn crossbow",
+  "disposition": "Resentful",
+  "before": "A falcon breeder cheated out of his birds and land",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron manacle on each wrist, the two joined by one long chain, and a broad riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "belt-hook crossbow with ram-horn limbs",
+  "keepsake": "a small brass falcon bell on a cord",
+  "work": "Marksman: shoots swinging feathered lures out of the air without a single miss"
+ },
+ "thrall-magic-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-3",
+  "name": "Orc instrument-tuner thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold orc sound mage who strikes his great tuning fork, does his work and shares nothing.",
+  "personality": "cold, withdrawn, silent, exact, unreachable",
+  "expression": "a blank distant gaze, mouth still and closed",
+  "face": "pale ash-jade skin, a beautiful, severe adult face with sharp cheekbones, a straight slender nose and a smooth clean-shaven jaw, short even tusks, ivory-white hair in one severe low plait to the waist, pointed ears, fine white brows, pale grey eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, pale ash-jade skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "straight ankle-length felt coat, worn thin",
+  "clothes": "a straight ankle-length coat of faded lavender-grey felt, worn thin at the elbows, closed from neck to hem with hidden fastenings, a high plain neck, clean lines falling from his strong shoulders, long narrow sleeves ending at the wrists, a slim yellowed-ivory binding along the hem and cuffs, scuffed dull-steel cloth shoes",
+  "palette": [
+   [
+    "faded lavender grey",
+    "#a7a3b5"
+   ],
+   [
+    "dull steel",
+    "#6d7580"
+   ],
+   [
+    "yellowed ivory",
+    "#ddd5bd"
+   ]
+  ],
+  "kit": "a large two-pronged steel tuning fork sending out rippling rings of pale sound",
+  "variant": "great steel tuning fork",
+  "disposition": "Cold",
+  "before": "An instrument tuner in a royal concert hall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears one smooth, plain hide band round his right wrist, just below the cuff.",
+  "jobPiece": "large steel tuning fork",
+  "keepsake": "",
+  "work": "Mage: tunes the tower's crystal bells until every enchanted note rings true"
+ },
+ "thrall-two-handed-heavy-3": {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-3",
+  "name": "Orc barrel-maker thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A frightened orc barrel maker who hides behind his enormous hammer and flinches at every kind word.",
+  "personality": "fearful, jumpy, mistrustful, gentle, obedient",
+  "expression": "wide anxious eyes, worried brows and a trembling lip",
+  "face": "soft fern-grey skin, a broad, gentle, handsome adult face with a rounded nose, full cheeks and a sturdy jaw, short rounded tusks, fluffy mouse-brown hair with a fringe into his eyes, a short soft beard, big round pale-blue eyes",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, soft fern-grey skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "three frayed sackcloth shirts in faded cornflower blue and oatmeal, layered to the hips, their uneven hems showing one below another, loose open necklines, wide sleeves pushed up over his massive forearms, a knitted dull-raspberry cap with long ear flaps, baggy oatmeal trousers with blue-patched knees, oatmeal cloth foot wraps",
+  "palette": [
+   [
+    "faded cornflower blue",
+    "#6f86a0"
+   ],
+   [
+    "oatmeal",
+    "#cdbf9f"
+   ],
+   [
+    "dull raspberry",
+    "#96546a"
+   ]
+  ],
+  "kit": "a huge two-handed hammer with an iron-hooped oak barrel for its head and a thick wooden haft",
+  "variant": "barrel-headed great hammer",
+  "disposition": "Fearful",
+  "before": "A barrel maker in a quiet wine village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "He wears one rough hide collar round his bare neck, fastened with a dull iron buckle.",
+  "jobPiece": "barrel-headed two-handed hammer",
+  "keepsake": "",
+  "work": "Crafting: crafter, fits oak staves into buckets and taps the iron hoops down gently"
+ },
+ "thrall-polearm-3": {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Orc roof-thatcher thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A homesick orc thatcher who fights quietly with a long curved blade, his heart always in his village.",
+  "personality": "homesick, wistful, faithful, quiet, uncomplaining",
+  "expression": "a distant upward gaze with a soft, half-forgotten smile",
+  "face": "soft lichen-green skin, a gentle, handsome adult face with a straight broad nose, a wide soft mouth and a strong rounded jaw under light russet stubble, small smooth tusks, loose shoulder-length russet waves half tied back, deep-blue eyes under long lashes, pointed ears",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, soft lichen-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a knee-length smock of faded-periwinkle homespun, torn open from the throat down to his round belly and baring his heavy chest, very full sleeves gathered at the wrists, a dull-straw patch on one shoulder, an earth-umber cloth belt tied low, a frayed hem, bare calves and feet",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#8088b0"
+   ],
+   [
+    "dull straw",
+    "#c2ab6c"
+   ],
+   [
+    "earth umber",
+    "#5a4636"
+   ]
+  ],
+  "kit": "a long-shafted thatcher's knife with a broad, curved single-edged blade and a worn wooden shaft",
+  "variant": "long-shafted thatcher's knife",
+  "disposition": "Longing",
+  "before": "A roof thatcher in a quiet moorland village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A short frayed rope is tied round his bare left ankle, its loose end hanging free.",
+  "jobPiece": "long-shafted thatcher's knife",
+  "keepsake": "a small ring of plaited golden straw on a cord",
+  "work": "Gladiator: fights with slow, sweeping cuts and helps beaten opponents back to their feet"
+ },
+ "thrall-dark-3": {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-3",
+  "name": "Orc assassin thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A patient orc assassin who behaves perfectly while his great shadow spider waits silently behind him.",
+  "personality": "menacing, patient, controlled, watchful, soft-spoken",
+  "expression": "a calm, unblinking stare with a faint closed-lipped smile",
+  "face": "dark pewter-green skin, a sharply cut, handsome adult face with high cheekbones, a narrow straight nose, thin arched brows and a clean-shaven chiselled jaw, slim pointed tusks, a shaved head with one long black tail of hair from the crown, pale white-gold eyes, pointed ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth dark pewter-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless high-necked shirt of dull-black sacking, skin-close over his huge chest and hard stomach, every old tear neatly sewn shut with faded-violet thread, his thick arms bare to the shoulder, narrow cold-slate trousers following his thighs down to the ankles, a flat dull-black cloth belt, bare feet",
+  "palette": [
+   [
+    "dull black",
+    "#232126"
+   ],
+   [
+    "faded violet",
+    "#6b4f86"
+   ],
+   [
+    "cold slate",
+    "#596069"
+   ]
+  ],
+  "kit": "no weapon, only his dark magic: a tiger-sized spider made of living black shadow",
+  "variant": "tiger-sized shadow spider",
+  "disposition": "Menacing",
+  "before": "A hired killer feared in every mountain city",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, a broad, smooth iron collar sits round his neck, and rough iron manacles joined by a short chain hold his wrists.",
+  "jobPiece": "a tiger-sized spider of living shadow",
+  "keepsake": "",
+  "work": "Mage: has his shadow spider spin dark webs that seal dangerous relics shut"
+ },
+ "thrall-firearm-3": {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-3",
+  "name": "Orc mountain-guard thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "An unbroken orc mountain guard who fires an axe-pistol and glares at every master who commands him.",
+  "personality": "defiant, proud, fiery, stubborn, brave",
+  "expression": "a furious level glare with raised chin and bared teeth",
+  "face": "strong basil-green skin, a bold, rugged adult face with a wide straight nose, fierce slanted brows, hard cheekbones and a heavy square chin, long strong ivory tusks, a thick, unevenly hacked mane of burnt-orange hair, bushy sideburns, blazing amber eyes, pointed ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, strong basil-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a burnt-orange homespun shirt with its tall collar still fastened at the throat, three long slashes across the front baring his massive chest and abs, sleeves split open from shoulder to wrist, a scorched-cream cloth belt, pine-grey breeches snug on the thighs with a scorched-cream patch at one knee, bare calves and feet",
+  "palette": [
+   [
+    "burnt orange",
+    "#b5562a"
+   ],
+   [
+    "pine grey",
+    "#56635a"
+   ],
+   [
+    "scorched cream",
+    "#cbb792"
+   ]
+  ],
+  "kit": "a heavy flintlock pistol with a broad axe blade fixed under its barrel",
+  "variant": "flintlock axe-pistol",
+  "disposition": "Defiant",
+  "before": "A mountain pass guard who fought an invading army",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "He wears thick dark iron bracers on both forearms, joined by a short chain, a riveted iron collar over his shirt collar with a short broken chain hanging from its front, and rough iron fetters round both bare ankles, joined by a short chain.",
+  "jobPiece": "a heavy flintlock axe-pistol",
+  "keepsake": "",
+  "work": "Marksman: shatters wooden shields thrown high overhead, one loud, angry shot for each"
+ }
+}

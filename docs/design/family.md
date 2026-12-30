@@ -95,13 +95,13 @@ The designer: "player (avatar) can also get married and player can choose their 
 
 | Event | One for each | How many |
 |---|---|---|
-| Pregnancy | people of the father × people of the mother | 81 |
-| Birth | man or woman × people, of the child | 18 |
-| First birthday, the child is sent away | people of the child | 9 |
-| Return | man or woman × people, of the child | 18 |
+| Pregnancy | people of the father × people of the mother; two stories each (point 4022) | 81 |
+| Birth | people of the mother × people of the child (point 4025) | 81 |
+| First birthday, the child is sent away | people of the father × people of the child (point 4025) | 81 |
+| Return | people of the mother × people of the child, and people of the father × people of the child: one of the two at random while both parents are with us; with one parent gone the other's; with both gone it does not come (point 4025) | 162 |
 | Wedding | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
 
-**171 events, all written (E-0553 `table/family/`); ten are drawn and accepted (4017).** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
+**In work (E-0553 `table/family/`): every story gets its own picture (points 4020, 4022, 4025); the ten of the pilot are accepted (4017).** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. Each birth, birthday and return holds only that one parent and the child, so its picture fits every couple; the older 90 stories of these three show both parents and come only where the whole couple fits.
 
 ## What the engine must do
 

@@ -1,0 +1,283 @@
+{
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Slavic holy-light sellsword",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold Slavic sellsword who rents out her holy light by the day and cares for nobody.",
+  "personality": "cold, detached, professional, unsentimental",
+  "expression": "a flat, bored stare, mouth unsmiling",
+  "face": "a Slavic face, a grown woman in her thirties, cool fair skin, wide sculpted cheekbones, a straight narrow nose, a clean strong jaw and full pale lips, heavy-lidded pale grey eyes under straight dark brows, chin-length ash-brown hair combed straight back",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, cool fair skin on her bare shoulder and arm",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered leather sheath dress",
+  "clothes": "a one-shouldered dark aubergine leather sheath dress moulded close down to the knee, one long tight sleeve to the wrist, the other shoulder and arm bare, sulphur-yellow stitching along the neckline and seams, a broad belt of linked lead-grey iron rings, tall aubergine leather boots with lead-grey buckles",
+  "palette": [
+   [
+    "dark aubergine",
+    "#45284f"
+   ],
+   [
+    "sulphur yellow",
+    "#d9cf3a"
+   ],
+   [
+    "lead grey",
+    "#7f868c"
+   ]
+  ],
+  "kit": "a broad single-edged messer, its edge burning white with holy light, and a tied sulphur-yellow coin purse",
+  "variant": "white-burning messer",
+  "work": "negotiation: broker who settles hiring contracts and prices for the company",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Nordic black-sand storm avenger",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A vengeful Nordic who lost her home to raiders and hunts them with black sand and storm.",
+  "personality": "vengeful, relentless, bitter, brooding",
+  "expression": "a burning glare under lowered brows, jaw set",
+  "face": "a Nordic face, a grown woman's, with pale wind-chapped skin, high angular cheekbones, a strong straight nose and a full, hard-set mouth, fierce pale green eyes under dark ash brows, long loose smoke-ash hair tangled by the wind, a heavy fringe falling beside one eye",
+  "body": "thick",
+  "bodyText": "a thick build, the thick-thighs archetype: full strong thighs, wide hips, a clear waist, a flat stomach, pale skin wind-chapped at the hands and throat",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapped hide-band tunic with leggings",
+  "clothes": "a long-sleeved tunic of overlapping black hide bands strapped tight around the body from the collar to mid-thigh, small dark iron buckles down one side, a torn blood-red wool half-cloak hanging from one shoulder, close-fitting storm-teal wool leggings, black hide boots bound with cord to the knee",
+  "palette": [
+   [
+    "black sand",
+    "#1c1b20"
+   ],
+   [
+    "blood red",
+    "#c2202c"
+   ],
+   [
+    "storm teal",
+    "#2f8a86"
+   ]
+  ],
+  "kit": "bare-handed elemental magic: a whirling stream of black sand, a lash of seawater and a howling gale",
+  "variant": "black sand, seawater, gale",
+  "work": "survival: tracks and hunts game and cures the hides for the stores",
+  "heritage": "nordic",
+  "skin": "fair, wind-chapped",
+  "dress": "northern"
+ },
+ "weapon-and-shield-5": {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Slavic gilded-shield beauty",
+  "archetypeFamily": "aesthete",
+  "twist": "A vain Slavic beauty who fights with estoc and gilded shield to be admired by everyone.",
+  "personality": "vain, self-adoring, charming, attention-hungry",
+  "expression": "a dreamy, self-satisfied smile, chin tilted to be admired",
+  "face": "a Slavic face, a grown woman's, with flawless creamy fair skin, high rounded cheekbones, a small straight nose and full rose-pink lips; long-lashed violet-blue eyes under fine arched copper brows; waist-long rose-copper hair in glossy sculpted waves swept over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, flawless creamy fair skin on her shoulders and arms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "satin battle gown with cleavage window",
+  "clothes": "a pearl-pink satin battle gown fitted firmly to the waist, with a cleavage window edged in antique gold and bare shoulders, one gilded leaf-shaped pauldron, a wide peacock-blue silk sash, a flowing ankle-length skirt split to mid-thigh, slim gilded forearm guards, pearl-pink heeled boots with gilded leaf shin plates",
+  "palette": [
+   [
+    "pearl pink",
+    "#eec3c8"
+   ],
+   [
+    "antique gold",
+    "#c39a45"
+   ],
+   [
+    "peacock blue",
+    "#14607a"
+   ]
+  ],
+  "kit": "a slim gilded estoc and a tall oval gilded shield with a raised fan of peacock-blue enamel feathers",
+  "variant": "gilded estoc, tall oval shield",
+  "work": "roguery: charms wealthy guests as the admired courtier of the Salon",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ "lightning-5": {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Nordic lightning-cane heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Nordic heiress who commands lightning with her silver-tipped cane and never leaves her soldiers behind.",
+  "personality": "haughty, elegant, commanding, demanding, loyal",
+  "expression": "a proud closed-lip smile, one brow raised, chin lifted",
+  "face": "a Nordic face, long and adult, fair cool skin flushed light pink, broad high cheekbones, a high-bridged nose, a small firm chin; large bright sea-blue eyes under fine pale brows; hip-length platinum hair in heavy spiral ringlets, half pinned up with an ultramarine ribbon",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, fair cool skin with a light pink flush",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-laced promenade dress, short bustled skirt",
+  "clothes": "a vivid ultramarine taffeta promenade dress with a low square neckline, the sides open from underarm to hip and laced with pale citron ribbon, a crisp bustled skirt to mid-thigh with a pale citron underlayer, long black-cherry gloves past the elbow, black-cherry stockings and heeled, laced ankle boots",
+  "palette": [
+   [
+    "vivid ultramarine",
+    "#2b3fd0"
+   ],
+   [
+    "pale citron",
+    "#d9ec8c"
+   ],
+   [
+    "black cherry",
+    "#561c2e"
+   ]
+  ],
+  "kit": "a slim black-cherry lacquered promenade cane, round silver handle, forked lightning leaping from its long silver tip",
+  "variant": "silver-tipped lightning cane",
+  "work": "leadership: steward who sees that every soldier is housed, fed and paid",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "roguery-6": {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Slavic Salon sword dancer",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A starry-eyed Slavic sword dancer who charms the Salon and copies her admired captain in everything.",
+  "personality": "admiring, eager, devoted, earnest",
+  "expression": "shining wide eyes, an eager smile and flushed cheeks",
+  "face": "a Slavic face, fair rosy skin, a grown oval face with high wide cheekbones, a softly upturned nose, full cherry-pink lips, bright grey-green eyes with long lashes, bouncy shoulder-length strawberry-blonde hair, half pinned back with a cherry ribbon",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, fair rosy skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "parade breastplate over dance skirt",
+  "clothes": "a closed ivory-enamelled parade breastplate like her captain's, shaped close to the waist and edged in cherry red, over a warm-ivory silk blouse with full sleeves gathered at the wrists; a swirling calf-length pistachio dance skirt, a short cherry half-cape fastened at one shoulder, soft ivory leather dancing boots",
+  "palette": [
+   [
+    "pistachio",
+    "#b5cf8f"
+   ],
+   [
+    "cherry red",
+    "#b3203a"
+   ],
+   [
+    "warm ivory",
+    "#f3ead6"
+   ]
+  ],
+  "kit": "a slim blunted dancing sabre with an ivory grip and a cherry silk tassel",
+  "variant": "blunted dancing sabre",
+  "work": "Roguery: the Salon's sword dancer, delighting noble guests with graceful dances and winning their favour",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Nordic relic bearer",
+  "archetypeFamily": "brat",
+  "twist": "A rude, mocking Nordic relic bearer who insults friend and enemy alike before every prayer.",
+  "personality": "rude, mocking, sharp-tongued, defensive",
+  "expression": "a curled lip and a scornful sideways look, one brow cocked",
+  "face": "a Nordic face, grown and sharply cut, with fair cool skin, light freckles, high angular cheekbones, a narrow straight nose, a pointed chin and full pale-rose lips; narrow steel-blue eyes under straight ash brows; choppy, messy jaw-length ice-blond hair with a jagged fringe",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, fair cool skin with lightly freckled shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter temple tunic with bare back",
+  "clothes": "a thigh-length rust suede halter temple tunic, fitted through the waist, with a high neckband, a neat cleavage window and a fully bare back; a narrow dark bottle-green leather belt, pale lilac cloth prayer bands wound from wrist to elbow, tall bottle-green leather boots to above the knee; bare shoulders and upper thighs show",
+  "palette": [
+   [
+    "rust orange",
+    "#c8551f"
+   ],
+   [
+    "pale lilac",
+    "#b59ad0"
+   ],
+   [
+    "dark bottle green",
+    "#1f3b34"
+   ]
+  ],
+  "kit": "a silver relic hand mounted on a short iron rod, and sharp, grudging prayers",
+  "variant": "silver relic hand",
+  "work": "intimidation: serves as thrall master, humbling proud captives with scorn and a sharp tongue",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ "thrall-bow-3": {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-3",
+  "name": "Nordic gate-archer thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A sweet-smiling Nordic archer who tells the guards everything and lets other captives take the blame.",
+  "personality": "sly, two-faced, ingratiating, cowardly, self-serving",
+  "expression": "a sweet false smile, eyes sliding sideways",
+  "face": "a Nordic face, a grown woman's, with fair, smooth skin and a faint pink flush, high cheekbones, a slim straight nose and soft curved lips; sleek apricot-blonde hair in a chest-long low side tail, a long side-swept fringe half veiling one eye; narrow, watchful grey-green eyes",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, fair, smooth skin with a faint pink flush on the bare arms and thighs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "splint cuirass, worn down",
+  "clothes": "a closed, sleeveless cuirass of upright dull-iron splints riveted on frayed faded-raspberry cloth, shaped close to bust and waist, the iron scuffed and a few rivets replaced with pale-straw cord, over a short split faded-raspberry skirt with a worn pale-straw hem, bare thighs and scuffed knee-high hide boots",
+  "palette": [
+   [
+    "faded raspberry",
+    "#a3566a"
+   ],
+   [
+    "dull iron",
+    "#74787d"
+   ],
+   [
+    "pale straw",
+    "#d9c792"
+   ]
+  ],
+  "kit": "a slim yew watchman's bow with dark horn tips, and a narrow hide quiver of straw-fletched arrows",
+  "variant": "horn-tipped yew watchman's bow",
+  "work": "Marksman: splits thin willow wands with neat, careful shots to please the stewards",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Snitch",
+  "before": "A jarl's gate archer who informed on her own watch",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hinged collar of dark iron circles her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "her yew watchman's bow and narrow quiver",
+  "keepsake": ""
+ }
+}

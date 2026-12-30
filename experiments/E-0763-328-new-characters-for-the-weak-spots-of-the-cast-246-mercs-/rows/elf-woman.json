@@ -1,0 +1,530 @@
+{
+ "bow-5": {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-5",
+  "name": "Elf lovestruck archer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving elf archer who dreams aloud of her wedding and guards her chosen beloved with a bow.",
+  "personality": "marriage-minded, adoring, hasty, hopeful, devoted",
+  "expression": "a dreamy, blushing smile, already completely in love",
+  "face": "a lovely adult elf face with pointed ears, fair rosy skin, soft high cheekbones, a small straight nose and full pink lips; apricot-blonde hair in a low braided bun with loose curls and small blue flowers; wide leaf-green eyes with long lashes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth fair rosy skin on her bare back and forearms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "wrap dress with heart-shaped open back",
+  "clothes": "a rose-red wrap dress crossed snugly over the bodice, with a heart-shaped open back, fluttering elbow sleeves and a tiered skirt slit to mid-thigh; a big butter-yellow sash bow tied at the waist, thin forget-me-not blue ribbon along the hems, a butter-yellow suede bracer and rose-red ankle boots with blue laces",
+  "palette": [
+   [
+    "rose red",
+    "#e0436a"
+   ],
+   [
+    "butter yellow",
+    "#f7dc7e"
+   ],
+   [
+    "forget-me-not blue",
+    "#5f8ff0"
+   ]
+  ],
+  "kit": "a cherrywood bow carved as two entwined branches, and a butter-yellow hip quiver of arrows with heart-shaped heads",
+  "variant": "entwined cherrywood bow",
+  "work": "Tailoring: sews and embroiders fine linen and dresses at the needle table"
+ },
+ "throwing-5": {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Elf steel-rose thrower",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A commanding elf beauty who throws steel roses and is sweet to everyone who obeys her.",
+  "personality": "bossy, popular, sugary, proud, secretly lonely",
+  "expression": "a sweet, superior smile with one raised brow",
+  "face": "a glamorous adult elf face with pointed ears, smooth golden skin, sculpted cheekbones, a fine straight nose and full dark-cherry lips; glossy burgundy hair in deep waves swept over one shoulder to the waist; heavy-lidded magenta eyes under high arched brows",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth golden skin on her bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "satin bra top, briefs and overskirt",
+  "clothes": "a boned black-cherry satin bra top piped in bright gold, matching opaque high-waisted briefs with a row of small gold buttons, a long black-cherry overskirt fully open at the front and falling to the ankles behind, a thick powder-lilac fur stole draped round the upper arms, a bright gold choker and black-cherry heeled shoes; midriff and legs bare",
+  "palette": [
+   [
+    "black cherry",
+    "#5c0f33"
+   ],
+   [
+    "powder lilac",
+    "#cbb2ec"
+   ],
+   [
+    "bright gold",
+    "#e8b923"
+   ]
+  ],
+  "kit": "a bouquet of polished steel roses with sharp thorned stems and razor-edged petals, weighted for throwing",
+  "variant": "thorned steel roses",
+  "work": "Roguery: courtier who charms the Salon's guests and decides who sits beside whom"
+ },
+ "artistry-6": {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-6",
+  "name": "Elf hardened sword-swallower",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened elf sword-swallower who has outlasted hunger and hard winters and performs calmly for her supper.",
+  "personality": "hardy, wary, self-reliant, dry, stubborn",
+  "expression": "a level, tired stare with a tight half-smile",
+  "face": "a striking, lean adult elf face with pointed ears, weather-tanned skin, hollow cheeks, a strong straight nose and a firm, well-cut mouth; ash-brown hair cut unevenly at the jaw, half tied up with string; shadowed pale grey eyes under straight brows",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, weather-tanned skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-fitted patchwork blanket coat",
+  "clothes": "a closed, heavy ankle-length coat pieced from worn heather and mustard blankets, the large patches joined with thick dark pine stitching, cut skin-close along the arms, chest and waist to the hips and falling straight below; a high folded collar, a knotted rope belt, dark pine fingerless mitts and scuffed dark pine boots bound with cord",
+  "palette": [
+   [
+    "faded heather",
+    "#b0708f"
+   ],
+   [
+    "old mustard",
+    "#c9a227"
+   ],
+   [
+    "dark pine",
+    "#21473c"
+   ]
+  ],
+  "kit": "one slim old swallowing sword with a long, blunt, polished blade and a worn cord-wrapped grip",
+  "variant": "slim swallowing sword",
+  "work": "Artistry: performs sword-swallowing for the evening crowd in return for her supper"
+ },
+ "doctor-6": {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Elf tipsy brandy doctor",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A merry, tipsy elf doctor who treats every ailment with herb brandy and always pours herself one too.",
+  "personality": "boozy, sociable, easy-going, generous, careless",
+  "expression": "a tipsy, rosy grin with half-closed eyes",
+  "face": "a pretty, full-lipped adult elf face with pointed ears, fair skin flushed across the nose and cheeks, a softly rounded jaw and a short, slightly upturned nose; grape-purple curls in a slipping side bun, with loose ringlets at the neck; sleepy amber eyes with heavy lashes",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, fair skin with a warm flush on her bare shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder coat over laced bodice",
+  "clothes": "a rumpled pistachio linen physician's coat, knee-length and unbuttoned, sliding off both shoulders with its sleeves pushed up to the elbows; under it a low-cut plum-purple bodice laced firmly up the front and a short brandy-orange wool skirt to mid-thigh, a loose plum-purple belt with a small pouch, plum-purple stockings and worn brown buckled shoes",
+  "palette": [
+   [
+    "pistachio",
+    "#c6e39a"
+   ],
+   [
+    "plum purple",
+    "#7a2fa0"
+   ],
+   [
+    "brandy orange",
+    "#e0701c"
+   ]
+  ],
+  "kit": "a round-bellied glass bottle of amber herb brandy with sprigs steeping inside, and a small pewter medicine cup",
+  "variant": "herb brandy, medicine cup",
+  "work": "Doctor: steeps herb brandies for the infirmary and pours the patients their doses"
+ },
+ "survival-6": {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "Elf viper catcher",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose elf snake catcher who proclaims herself the coming dark empress and handles every viper gently.",
+  "personality": "grandiose, theatrical, villainous, harmless, soft-hearted",
+  "expression": "a wicked, triumphant grin with a lifted chin",
+  "face": "a regal adult elf face with pale violet-grey skin, pointed ears, steep high cheekbones, a slim arched nose and full dark-plum lips; straight white hair to the hips with black ends and a blunt fringe; gleaming crimson eyes under thin black brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth pale violet-grey skin all over",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "costume",
+  "clothingSubtype": "dark empress cape and sheath dress",
+  "clothes": "a sweeping overlord-black cape with a stiff high collar and a venom-violet lining, a short blood-orange leather sheath dress stamped with snakescales and fitted close from bust to upper thigh, long venom-violet gloves above the elbow, thigh-high black leather boots and a slim black circlet with two short curved horns",
+  "palette": [
+   [
+    "overlord black",
+    "#1b1720"
+   ],
+   [
+    "venom violet",
+    "#7a35b8"
+   ],
+   [
+    "blood orange",
+    "#d9431e"
+   ]
+  ],
+  "kit": "a shoulder-high forked snake-catching staff and a lidded wicker snake basket with a violet-banded viper peering out",
+  "variant": "forked snake-catching staff",
+  "work": "Survival: catches wild vipers and milks their venom for the camp's medicines"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Elf mud-and-gale battle mage",
+  "archetypeFamily": "delinquent",
+  "twist": "A sneering elf battle mage who knocks people down with mud, wind and stones and laughs at them.",
+  "personality": "mean, mocking, domineering, touchy, insecure",
+  "expression": "a nasty, lopsided sneer, looking down her nose",
+  "face": "a bold adult elf face with bronzed skin, pointed ears, wide sharp cheekbones, a strong straight nose, a square chin and full curling lips; mustard-blonde hair in a high tight tail with a heavy side fringe; hard bright-green eyes under dark angled brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; bronzed skin all over",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "tight battle mage's jacket and skirt",
+  "clothes": "a tight brick-red battle mage's jacket buttoned to a short stand collar and cut close at the waist, with broad sulphur-yellow facings and sleeves rolled above the elbow to bare her forearms, a slim slate-grey wool skirt to just above the knee, a plain dark slate belt and heavy slate-grey leather boots with thick soles",
+  "palette": [
+   [
+    "brick red",
+    "#a63a2b"
+   ],
+   [
+    "sulphur yellow",
+    "#e3cf3f"
+   ],
+   [
+    "slate grey",
+    "#4e5763"
+   ]
+  ],
+  "kit": "a shoving gust of pale wind that carries thick clods of wet mud and fist-sized flying stones",
+  "variant": "shoving gusts, mud and stones",
+  "work": "Intimidation: barks at new recruits and toughens them up at the Training Pit"
+ },
+ "athletics-6": {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Elf timber hewer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold elf hired hand who squares timber with an adze and does nothing without pay.",
+  "personality": "mercenary, unfeeling, efficient, blunt, detached",
+  "expression": "a flat, bored stare without any warmth",
+  "face": "a cool, sculpted adult elf face with ash-grey skin, pointed ears, long high cheekbones, a narrow straight nose, a clean jaw and unsmiling pale lips; steel-blue hair combed off the forehead into one tight low braid to the waist; near-black, heavy-lidded eyes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth ash-grey skin all over",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapped hide tunic with leggings",
+  "clothes": "a sleeveless cold-jade hide tunic with a high closed neck, strapped tight down both sides with narrow ink-violet leather straps and ending at mid-thigh, skintight ink-violet leggings, a low-slung belt hung with heavy coin-gold leather purses at both hips, ink-violet work gloves and plain flat ink-violet boots to the knee; her arms and shoulders are bare",
+  "palette": [
+   [
+    "cold jade",
+    "#4fae8c"
+   ],
+   [
+    "ink violet",
+    "#2c2350"
+   ],
+   [
+    "coin gold",
+    "#d8ae3a"
+   ]
+  ],
+  "kit": "a long-handled timber adze with a broad, curved steel blade and a smooth ash-wood shaft",
+  "variant": "long-handled timber adze",
+  "work": "Athletics: squares rough logs into straight building beams at the Work Yard"
+ },
+ "fae-5": {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-5",
+  "name": "Elf fairy-hornet avenger",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A vengeful elf who sends fairy hornets after the lords who ruined her family and forgives nobody.",
+  "personality": "vengeful, bitter, relentless, sharp-tongued, passionate",
+  "expression": "a burning, hateful stare with a thin, bitter smile",
+  "face": "a fierce, beautiful adult elf face with warm brown skin, pointed ears, high cheekbones, a proud high-bridged nose, a tapered jaw and full lips; raven-black hair slicked back into a low knot, two long loose strands framing the face; burnt-orange eyes under sharp black brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; warm brown skin all over",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "moulded court guard's coat-dress",
+  "clothes": "a dried-blood wool court guard's coat-dress with long sleeves and firm squared shoulders, moulded to the figure from collar to knee and closed by a slanting row of hornet-orange buttons from shoulder to hip, a pale-verdigris silk neckcloth folded at the throat, deep turned-back verdigris cuffs, opaque dark red stockings and polished dark red heeled ankle boots",
+  "palette": [
+   [
+    "dried blood",
+    "#6b1420"
+   ],
+   [
+    "hornet orange",
+    "#f07a1a"
+   ],
+   [
+    "pale verdigris",
+    "#5fa79a"
+   ]
+  ],
+  "kit": "a swarm of thumb-sized glowing orange fairy hornets with long stings and pale verdigris wings",
+  "variant": "glowing fairy hornet swarm",
+  "work": "Lore: copies land deeds and old court records as the company's scribe"
+ },
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Elf temple runaway",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy elf temple runaway who growls her prayers, swings a giant incense stick and defends her friends.",
+  "personality": "rebellious, rowdy, defiant, loyal, rough-spoken",
+  "expression": "a cocky, toothy grin with a challenging scowl",
+  "face": "a bold, striking adult elf face with warm brown skin, pointed ears, high cheekbones, a strong straight nose and a wide, full mouth; fierce golden eyes under thick slanted scarlet brows; fluffy scarlet hair in a short, messy high tail with loose spikes at the brow",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth warm brown skin on bare shoulders, arms and midriff",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "stole halter with baggy trousers",
+  "clothes": "a long turmeric-yellow temple stole of thick cotton, crossed in front and knotted behind the neck into a firm halter, a bare midriff, low-slung baggy temple-black trousers gathered at the ankles, thick peony-pink cords wound round the hips and tied at the ankles, and flat black cloth shoes",
+  "palette": [
+   [
+    "turmeric yellow",
+    "#dba21c"
+   ],
+   [
+    "temple black",
+    "#242026"
+   ],
+   [
+    "peony pink",
+    "#e84f9c"
+   ]
+  ],
+  "kit": "a staff-long, club-thick stick of temple incense, its tip smouldering with a golden glow and curling smoke",
+  "variant": "giant smouldering incense stick",
+  "work": "Athletics: chops firewood and hauls water in the work yard"
+ },
+ "frost-5": {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-5",
+  "name": "Elf hailstone striker",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty elf who bats hailstones at the enemy with an ice club and laughs off every bruise.",
+  "personality": "sporty, rough-and-tumble, fearless, frank, easily embarrassed",
+  "expression": "a broad, easy grin with bright, eager eyes",
+  "face": "a fresh, handsome adult elf face with sun-tanned skin, freckles across a straight nose, high cheekbones, a clean strong jaw and a wide mouth; vivid blue eyes under straight mint-green brows; a tousled mint-green bob tucked behind her pointed ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth sun-tanned skin on bare arms, sides and thighs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "open-sided jersey over chest band",
+  "clothes": "a loose thigh-length sleeveless lemon-yellow jersey of soft knitted wool, open down both sides and held at the waist by ice-blue cords, over a snug poppy-red chest band and short fitted poppy-red breeches, ice-blue and white striped stockings to above the knee, and sturdy ice-blue leather boots with thick white fur cuffs",
+  "palette": [
+   [
+    "lemon yellow",
+    "#f2de5a"
+   ],
+   [
+    "poppy red",
+    "#d8402f"
+   ],
+   [
+    "ice blue",
+    "#a9dcee"
+   ]
+  ],
+  "kit": "a long, thick club of clear blue ice with a red cloth-wrapped grip, and several fist-sized hailstones",
+  "variant": "ice bat and hailstones",
+  "work": "Survival: hunts game and catches fish through the ice for the company"
+ },
+ "fire-5": {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Elf beacon guard",
+  "archetypeFamily": "penitent",
+  "twist": "A guilt-ridden elf who once deserted her beacon post and now guards the camp's fire every night.",
+  "personality": "repentant, dutiful, humble, watchful, hard on herself",
+  "expression": "lowered, guilty eyes with a small, apologetic smile",
+  "face": "a soft, lovely adult elf face with warm brown skin, high cheekbones, a slim straight nose, full lips and a small rounded chin; tired dark-green eyes with long lashes; honey-blonde hair in a short, feathery crop with a soft fringe, pointed ears showing",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth warm brown skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "beacon guard's belted tunic",
+  "clothes": "a beacon guard's roomy knee-length tunic of weathered-blue wool, with darker patches on the chest and sleeves where the rank badges were cut away, a wide limewash-cream linen collar open at the throat, a broad beacon-orange cloth belt drawn in at the waist, limewash-cream leggings and worn brown leather boots",
+  "palette": [
+   [
+    "weathered blue",
+    "#5f86ad"
+   ],
+   [
+    "limewash cream",
+    "#e6dcbc"
+   ],
+   [
+    "beacon orange",
+    "#f0852a"
+   ]
+  ],
+  "kit": "an iron beacon basket of burning coals on a hooped handle, throwing blazing orange signal fireballs",
+  "variant": "iron beacon basket",
+  "work": "Smithing: tends the forge fire and keeps the coals hot for the smiths"
+ },
+ "thrall-dual-wield-3": {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-3",
+  "name": "Elf court-champion thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An honourable elf duellist who lost fairly, gave her word and keeps it, fighting with rapier and dagger.",
+  "personality": "honourable, true to her word, upright, composed, gallant",
+  "expression": "a steady, open gaze with a proudly lifted chin",
+  "face": "a noble, beautiful adult elf face with golden-brown skin, pointed ears, high cheekbones, a slender straight nose and firm, well-shaped lips; cornflower-blue hair in a neat braided crown with a few soft strands at the temples; clear hazel eyes under level brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth golden-brown skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "court champion's shirt, waistcoat and divided skirt",
+  "clothes": "a court champion's loose chalk-white linen shirt with full sleeves gathered at the wrists and a soft open collar; a long faded-ochre waistcoat, buttoned down the front and shaped at the waist; a wide, ankle-length sage-green divided skirt, neatly mended along the hem; scuffed flat ochre hide boots",
+  "palette": [
+   [
+    "faded ochre",
+    "#b8924a"
+   ],
+   [
+    "chalk white",
+    "#e4dfd2"
+   ],
+   [
+    "sage green",
+    "#7f9a78"
+   ]
+  ],
+  "kit": "a slim rapier with a worn swept steel hilt and a matching straight parrying dagger",
+  "variant": "slim rapier and parrying dagger",
+  "disposition": "Oathbound",
+  "before": "A court champion who fought duels for the wrongly accused",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a slim rapier and parrying dagger",
+  "keepsake": "a sage-green silk ribbon tied round her sword arm",
+  "work": "Gladiator: salutes each opponent, then wins the bout with clean, fair rapier touches"
+ },
+ "thrall-two-handed-heavy-3": {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-3",
+  "name": "Elf ice-breaker thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A contented elf ice breaker who swings a spiked great mace, glad of warmth, food and company.",
+  "personality": "contented, settled, grateful, sociable, unambitious",
+  "expression": "a snug, well-fed smile with relaxed, half-closed eyes",
+  "face": "a soft, lovely adult elf face with warmly glowing light brown skin, pointed ears, full cheeks over a rounded jaw, a gently upturned nose and plump lips; cream-white hair, long and fluffy, in one thick, loose side braid with a soft side-swept fringe; deep blue eyes",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, light brown skin with a warm glow",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick quilted halter top in faded marigold, patched at one side and tied at the nape, its lower edge frayed above a bare midriff; short dull-teal quilted shorts with worn seams and a plain cord at the waist; slouching warm-oatmeal knitted leg warmers from knee to ankle; shoulders, arms, thighs and feet bare",
+  "palette": [
+   [
+    "faded marigold",
+    "#c99a45"
+   ],
+   [
+    "dull teal",
+    "#4f7d7c"
+   ],
+   [
+    "warm oatmeal",
+    "#cfc0a4"
+   ]
+  ],
+  "kit": "a long two-handed great mace with a spiked iron head and a smooth-worn ash haft",
+  "variant": "two-handed spiked great mace",
+  "disposition": "Content in slavery",
+  "before": "A lone ice breaker on a frozen, empty river",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long spiked great mace",
+  "keepsake": "",
+  "work": "Gladiator: knocks armoured opponents flat with slow, heavy swings, then helps them up"
+ },
+ "thrall-draconic-3": {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-3",
+  "name": "Elf dragon-graveyard keeper thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A soft-spoken, menacing elf who obeys politely, smiles at her guards and waits beside her skeletal dragon.",
+  "personality": "menacing, patient, polite, watchful, cruel",
+  "expression": "a slow, knowing smile under cold, unblinking eyes",
+  "face": "a cold, exquisite adult elf face with very pale, cool skin, pointed ears, sharp high cheekbones, a long narrow nose and thin, finely curved lips; bottle-green hair, sleek and straight to the thighs with a centre parting; pale yellow eyes under thin, arched brows",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, very pale, cool skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "old burial cloth in washed plum, its two doubled strips crossed firmly over the bust into a narrow halter top and knotted behind the neck; a tattered short skirt of the same cloth, split at both sides and bound at the waist with an old-bone linen strip, its hem in uneven shreds; shoulders, midriff, legs and feet bare",
+  "palette": [
+   [
+    "washed plum",
+    "#6b4a63"
+   ],
+   [
+    "old bone",
+    "#c2b8a3"
+   ],
+   [
+    "cold violet",
+    "#8f7be0"
+   ]
+  ],
+  "kit": "a tiger-sized skeletal dragon spirit of old-bone colour, cold violet fire burning inside its ribs and eye sockets",
+  "variant": "skeletal dragon spirit",
+  "disposition": "Menacing",
+  "before": "A keeper of a dragon graveyard, feared by all her neighbours",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A broad riveted iron collar around her neck, its front smooth and plain all the way round, a rough iron cuff on each wrist chained up close to it by short dark chains, and an iron fetter on each ankle.",
+  "jobPiece": "a skeletal dragon spirit",
+  "keepsake": "",
+  "work": "Priest: tends the shrine's bone relics and murmurs polite prayers for the dead"
+ }
+}
