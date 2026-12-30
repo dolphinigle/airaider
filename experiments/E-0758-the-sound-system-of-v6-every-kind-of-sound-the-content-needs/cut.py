@@ -46,7 +46,7 @@ def one(r):
             C += [(p, a, d, i, sn, bool(at)) for a, d, _, sn in A if at or d >= r.get('least', 0)]
     if not C: return []
     X = [raw(p)[int(a * SR):int((a + d) * SR)] for p, a, d, *_ in C]; S = ears.ear([np.pad(x[:, 0], (0, 4800)) for x in X]) @ ears.text([r['say']]).T; S = S[:, 0]
-    sc = [float(s) + (.5 if set_ else 0) + min(c[4], 40) / 400 - .02 * c[3] for s, c, set_ in zip(S, C, [c[5] for c in C])]; o = []; used = {}; seen = []; best = -9; sd = spread(r['say']); GATE = 1.3
+    sc = [float(s) + (.5 if set_ else 0) + min(c[4], 40) / 400 - .02 * c[3] for s, c, set_ in zip(S, C, [c[5] for c in C])]; o = []; used = {}; seen = []; best = -9; sd = spread(r['say']); GATE = r.get('gate', 1.3)
     for j in sorted(range(len(C)), key=lambda j: -sc[j]):
         p = C[j][0]
         if used.get(p, 0) >= r.get('each', 2): continue
@@ -54,7 +54,7 @@ def one(r):
         seen.append((p, C[j][1])); best = max(best, S[j])
         used[p] = used.get(p, 0) + 1; y = shape(X[j], whoosh); y = band(y, *r['band']) if 'band' in r else y; y = loud(y); pk = np.abs(y).max(); y = soft(y)
         o.append((y, dict(file=p.name, at=round(C[j][1], 2), long=round(C[j][2], 2), ear=round(float(S[j]), 2), clean=round(C[j][4]), peak=round(float(pk), 1))))
-        if len(o) == r.get('n', 3): break
+        if len(o) == r.get('takes', 3): break
     return o
 def band(x, lo, hi):
     f = np.fft.rfftfreq(len(x), 1 / SR)[:, None]; g = np.ones_like(f); g = g / (1 + (lo / np.maximum(f, 1))**4) if lo else g; g = g / (1 + (f / hi)**4) if hi else g; return np.fft.irfft(np.fft.rfft(x, axis=0) * g, len(x), axis=0)
