@@ -70,7 +70,7 @@ One set for every personality and disposition, him and her.
 - **Hello, Given a job, Sent on a quest** answer the player's click, with a line of their own on the screen: in character by manner, but they too fit any line (point 3864).
 - **Attack and Hurt are noises; Attacking and Knocked out are words.** Knocked out is one clip, a last line (point 3838).
 - **Which kind a line gets** (point 3879): always by the line itself. Haiku reads every written line once ([E-0754](../../experiments/E-0754-where-every-voice-clip-of-v6-plays-and-whether-haiku-must-ch/README.md), `final/`); with the AI on, the writer names the kind in the same answer as the line. Where every clip plays: https://claude.ai/artifact/JzhwVgJ5YqH6fAQAX7Kns2 *(proposed)*.
-- **Several comments on one screen** are heard in turn, the speaking face moving (point 3890); in a conversation one speaks at a time, large, in the talk pose (point 3891).
+- **Several comments on one screen** all show, and one at random is heard each time the screen is opened, the speaking face moving (points 3890, 3894); in a conversation one speaks at a time, large, in the talk pose (point 3891).
 - **A new recruit's greeting never takes a Hello clip:** 1 in 7 of those knows the player already ("You again?!"); it goes by its line *(Claude's)*.
 - **Turned down:** a fight begins, a friend falls, we won, hit hard, nearly beaten, goodbye, first meeting, clicked too often, proud.
 
