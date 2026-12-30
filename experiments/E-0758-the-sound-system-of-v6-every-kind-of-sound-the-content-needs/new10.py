@@ -79,3 +79,9 @@ if STEP == 'sheets':     # after the splashes: the sheet's prompt and its two in
         with LK: os.makedirs(os.path.dirname(src), exist_ok=True); shutil.copy(f'{E}/raw/pics/{n}.png', src); T.S.cut(i); shutil.move(f"{E}/raw/cut/raw/inputs/{i.replace('/', '--')}.png", f'{E}/raw/in/{n}.png'); os.remove(src); open(f'{E}/prompts/sheet-{n}.txt', 'w').write(T.text({'id': i, **A[i]}))
         if 'dry' not in os.environ: print(subprocess.run(['nice', './draw.sh', 'sheet-' + n, 'raw/in/template.png', f'raw/in/{n}.png'], cwd=E, capture_output=True, text=True).stdout.strip(), flush=True)
     with cf.ThreadPoolExecutor(5) as ex: list(ex.map(one, ids))
+if STEP == 'people':     # E-0738's add.sh needs them in the sprite pass's list; only ours go in (people.py would read the whole cast anew, other runs use the file)
+    f = X(737) + '/raw/people.json'; L = J(f); n = len(L); R = J(O + 'rows.json')
+    for i in sys.argv[2:] or list(R):
+        s = os.path.realpath(f"{X(710)}/raw/pics/sheet-{i.replace('/', '~')}.png"); assert os.path.exists(s), s; q = next(x['art'] for x in J(f"{X(646)}/table/{i.split('/')[0]}.json") if x['id'] == i.split('/')[1])
+        L[i] = dict(name=R[i]['name'], kit=R[i]['kit'], heightCm=float(R[i]['heightCm']), art={k: q[k] for k in ('idle', 'sad', 'leisure', 'rest', 'surprised', 'angry', 'talk', 'celebrate', 'a', 'b', 'windup', 'attack', 'carry', 'other') if q.get(k)}, sheet=s, old=False)
+    json.dump(L, open(f + '.new', 'w')); os.replace(f + '.new', f); print(n, '->', len(L), 'people')
