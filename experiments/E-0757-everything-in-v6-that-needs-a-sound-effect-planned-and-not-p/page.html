@@ -32,10 +32,23 @@ input[type=search]{background:var(--card);border:1px solid var(--line);border-ra
 #ui{columns:2 340px;column-gap:40px}#ui section{break-inside:avoid;margin-bottom:22px}#ui h3{margin:0 0 4px;font-size:22px}#ui section>div{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:5px 0;border-top:1px solid var(--line)}#ui .p{justify-content:flex-end}#ui section>div>span:first-child{flex:1 0 8.5em}
 .side{display:flex;flex-wrap:wrap;gap:8px}.side button{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:8px 16px;min-height:44px;font-weight:700}.side [aria-pressed=true]{background:var(--btn);color:var(--bi)}
 #none{padding:30px 0;color:var(--mut)}footer{padding:30px 0 50px;color:var(--mut)}
-@media(max-width:760px){.k{grid-template-columns:minmax(0,1fr) auto}.k>div{grid-column:1/-1}#tabs button{padding:9px 10px}.key{grid-template-columns:1fr 1fr}.r{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr) 48px}.ch i{grid-row:2;grid-column:1/-1;height:12px}input[type=search]{width:100%}}
+#els,#opt{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}#els button,#opt button,#opt select{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:8px 16px;min-height:44px;font:inherit;font-weight:700;color:inherit}#els [aria-pressed=true],#opt [aria-pressed=true]{background:var(--btn);color:var(--bi)}#opt label{display:flex;align-items:center;gap:8px}
+.ab{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) minmax(0,1fr);gap:8px 12px;align-items:stretch;max-width:860px}.ab>b{align-self:center;font:700 20px/1.1 Alegreya,Georgia,serif}.ab>i{font-style:normal;font-weight:700;line-height:1.2}.ab button,#mat button{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:9px 12px;min-height:48px;text-align:left;line-height:1.2}.ab button b{margin-right:7px}#mat b{display:block}.ab button::before{content:"▶ ";font-size:12px;float:left;margin:3px 7px 0 0}.ab .on,#mat .on{outline:3px solid #c98a1b}.ab button small{color:var(--ink);font-size:15px}#mat{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;max-width:860px}
+@media(max-width:760px){.ab{grid-template-columns:minmax(0,74px) minmax(0,1fr) minmax(0,1fr);gap:6px}.ab>b{font-size:17px}.ab button{padding:8px}.k{grid-template-columns:minmax(0,1fr) auto}.k>div{grid-column:1/-1}#tabs button{padding:9px 10px}.key{grid-template-columns:1fr 1fr}.r{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr) 48px}.ch i{grid-row:2;grid-column:1/-1;height:12px}input[type=search]{width:100%}}
+/*SYSCSS*/
 </style></head><body>
 <header class="w"><h1>Every sound in the game</h1>
-<nav id="tabs"><button data-t="content">Content</button><button data-t="interface">Interface</button><button data-t="list">The full list</button></nav></header>
+<nav id="tabs"><button data-t="demo">Demo</button><button data-t="system">The system</button><button data-t="content">Content</button><button data-t="interface">Interface</button><button data-t="list">The full list</button></nav></header>
+<div id="demo" class="w tab">
+<p class="lead">Does a burning sword sound like a burning hammer? Press a pair, left then right.</p>
+<div id="els" role="group" aria-label="Element"></div>
+<div class="ab" id="ab"></div>
+<div id="opt"><label>They hit <select id="bod"><option value="flesh">flesh</option><option value="armour">armour</option><option value="bone">bone</option><option value="stone">stone</option><option value="slime">slime</option><option value="plant">plant</option></select></label><button id="hv" aria-pressed="false">Heavy blow</button><button id="al" aria-pressed="false">Element alone</button></div>
+<h2>What the weapon is made of</h2>
+<p>Today these seven share one word, “blunt”, and all sound like the hammer. Here the blow is the same each time and only the material changes.</p>
+<div id="mat"></div>
+<p class="mut">Rough mixes from the sound library, chosen by name: Claude can't hear them.</p></div>
+<div id="system" class="w tab"><!--SYSTEM--></div>
 <div id="content" class="w tab">
 <p class="lead">Sounds that depend on which thing it is. Haiku reads every one of them once and says what it should sound like.</p>
 <div id="kinds"></div>
@@ -43,10 +56,8 @@ input[type=search]{background:var(--card);border:1px solid var(--line);border-ra
 <p><b>Ambience</b> is what is simply there: wind, a hearth, a fountain, tavern talk. Rooms, places, lands and decorations take from it.</p>
 <p><b>Effects</b> are what somebody does: a hammer blow, a sword hit, a chest lid. People and enemies take from them.</p>
 <p>Curios take from both: a pot that bubbles is ambience, smashing it is an effect. A fire is the same fire everywhere.</p>
-<h2>An attack is layers</h2>
-<p>A frost sword hits a skeleton: the sword’s cut, a crack of ice on top, rattling bone. Haiku picks the sword and the bone, the game adds the ice. The ice is the same on every weapon, louder and deeper on a heavy one.</p>
 <h2>How the pass runs</h2>
-<ol><li><b>Wish freely.</b> Haiku writes in its own words what each sound should be.</li><li><b>One list for each pool.</b> Alike wishes become one sound with a plain name.</li><li><b>Have, find or make.</b> We have it, a free library has it, or we make it.</li><li><b>Done.</b> Every wish already stands under a sound, so nothing is read twice.</li></ol>
+<ol><li><b>Pick.</b> Haiku picks each sound from the lists under “The system”. When none fits, it writes its own word.</li><li><b>Close the lists.</b> Words that many things asked for are added, the rest take the nearest.</li><li><b>Have, find or make.</b> We have the sound, a free library has it, or we make it.</li></ol>
 <p>First a trial with about ten of each kind.</p>
 <p class="mut">Spoken voices, laughs and sobs come from each person's recorded voice. Weather, magic and abilities are short fixed lists, picked by hand from the same pools. The wishes shown here are Claude's examples.</p></div>
 <div id="interface" class="w tab">
@@ -85,6 +96,22 @@ $('q').oninput=list;
 document.body.addEventListener('click',async e=>{const b=e.target.closest('[data-p]');if(!b)return;const stop=cur===b;au.pause();cur&&cur.classList.remove('on');cur=null;if(stop)return;cur=b;b.classList.add('on');
  clips??=fetch('clips.json').then(r=>r.json());try{const c=(await clips)[b.dataset.p];if(cur!==b)return;au.src='data:audio/mpeg;base64,'+c[Math.floor(Math.random()*c.length)];au.onended=()=>{b.classList.remove('on');cur=null};await au.play()}catch{b.classList.remove('on')}});
 $('side').onclick=e=>{const b=e.target.closest('[data-side]');if(b){side=b.dataset.side;draw()}};
-const TABS=['content','interface','list'];function tab(t){for(const x of TABS)$(x==='list'?'listtab':x).classList.toggle('on',x===t);for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.t===t)}
+
+const ELS={fire:['Fire',['flames flare up',['a flash, then sizzling','hot iron hisses','it bursts into flames','a firecracker snaps','a hissing flame']]],frost:['Frost',['ice cracks',['a scrape and thin ice','a spike through ice','a block of ice crushed','ice splits fast','ice splinters']]],lightning:['Lightning',['a shock crackles',['a short zap','a deep buzz','thunder strikes','a sharp electric snap','it fizzes and spits']]],dark:['Dark',['a dark breath',['a ghostly shiver','a harsh whisper','a low rumble of doom','a dark sweep','something evil near']]],spirit:['Spirit',['a bright bell',['light rings out','a small high bell','a great bell','a run of tiny bells','wind chimes']]]},
+WPS=[['sword','Sword','blade'],['spear','Spear','spear'],['hammer','Hammer','blunt'],['whip','Whip','whip'],['bow','Arrow','bow']],MAT=[['hammer','Iron hammer'],['staff','Wooden staff'],['pan','Copper pan'],['flail','Chain flail'],['book','Heavy book'],['bottle','Glass bottle'],['mud','Lump of mud']];
+let el='fire',ac=null,dem=null,run=0,live=[],tk=0;
+function dd(){$('els').innerHTML=Object.entries(ELS).map(([k,[n]])=>`<button data-el="${k}" aria-pressed="${k===el}">${n}</button>`).join('');const [n,[a,b]]=ELS[el];
+ $('ab').innerHTML=`<i></i><i>A. The same ${n.toLowerCase()} on all</i><i>B. Each its own ${n.toLowerCase()}</i>`+WPS.map(([k,w],i)=>`<b>${w}</b><button data-v="A" data-w="${i}" aria-label="A, ${w}"><b>A</b><small>${a}</small></button><button data-v="B" data-w="${i}" aria-label="B, ${w}"><b>B</b><small>${b[i]}</small></button>`).join('')+`<b>All five</b><button data-v="A" data-w="all" aria-label="A, all five"><b>A</b><small>one after another</small></button><button data-v="B" data-w="all" aria-label="B, all five"><b>B</b><small>one after another</small></button>`}
+$('mat').innerHTML=MAT.map(([k,n])=>`<button data-m="${k}"><b>${n}</b></button>`).join('');dd();
+async function load(){ac??=new AudioContext();if(ac.state==='suspended')await ac.resume();dem??=fetch('demo.json').then(r=>r.json()).then(async j=>{const o={};await Promise.all(Object.entries(j).map(async([k,v])=>{const u=Uint8Array.from(atob(v.b),c=>c.charCodeAt(0));o[k]={b:await ac.decodeAudioData(u.buffer),p:v.p}}));const c=ac.createDynamicsCompressor();c.threshold.value=-8;c.ratio.value=8;c.connect(ac.destination);o.out=c;return o});return dem}
+function at(D,k,t,g,r=1){const s=ac.createBufferSource(),v=ac.createGain();s.buffer=D[k].b;s.playbackRate.value=r;v.gain.value=g;s.connect(v).connect(D.out);s.start(Math.max(ac.currentTime,t));live.push(s)}
+function hit(D,v,i,t){const [w,,g]=WPS[i],h=$('hv').getAttribute('aria-pressed')==='true',r=(h?.84:1)*(.97+Math.random()*.06),k=h?1.25:1,e=v==='A'?`A-${el}-${tk++%2}`:`B-${el}-${w}`,x=n=>Math.min(D[n].p,.08)/r;
+ if($('al').getAttribute('aria-pressed')==='true'){at(D,e,t,1*k,r);return t+1.5}
+ const L=t+D['swing-'+g].p+(w==='bow'?.42:.1);at(D,'swing-'+g,t,.55*k,r);at(D,'land-'+g,L-x('land-'+g),.9*k,r);at(D,e,L-x(e),1*k,r);at(D,'body-'+$('bod').value,L-x('body-'+$('bod').value),.7*k,r);return L+1.35}
+const stopAll=()=>{live.forEach(s=>{try{s.stop()}catch{}});live=[];document.querySelectorAll('#demo .on').forEach(b=>b.classList.remove('on'))};
+$('demo').addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;if(b.dataset.el){el=b.dataset.el;stopAll();dd();return}if(b.id){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');return}
+ const me=++run;stopAll();b.classList.add('on');try{const D=await load();if(me!==run)return;let t=ac.currentTime+.04;if(b.dataset.m){at(D,'swing-blunt',t,.5);at(D,'M-'+b.dataset.m,t+.17,1.15);at(D,'body-flesh',t+.18,.35);t+=1.3}else if(b.dataset.w==='all')for(let i=0;i<5;i++)t=hit(D,b.dataset.v,i,t);else t=hit(D,b.dataset.v,+b.dataset.w,t);
+ setTimeout(()=>{if(me===run)b.classList.remove('on')},(t-ac.currentTime)*1000)}catch(e){console.error(e);b.classList.remove('on')}});
+const TABS=['demo','system','content','interface','list'];function tab(t){for(const x of TABS)$(x==='list'?'listtab':x).classList.toggle('on',x===t);for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.t===t)}
 $('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab(b.dataset.t);history.replaceState(null,'','#'+b.dataset.t);scrollTo(0,0)}};
-const h0=location.hash.slice(1),c0=CH.find(c=>slug(c)===h0);if(c0)ch=c0;draw();tab(c0?'list':TABS.includes(h0)?h0:'content')}</script></body></html>
+const h0=location.hash.slice(1),c0=CH.find(c=>slug(c)===h0);if(c0)ch=c0;draw();tab(c0?'list':TABS.includes(h0)?h0:'demo')}</script></body></html>
