@@ -1,6 +1,6 @@
 """the enemies drawn for good: python3 -B keep.py -> drawn/ (tables 1 to 4 of each) and /mnt/work/airaider-enemies-v6/{splash,sheet}/ID.png. Later rounds skip these ids.
 What drawn/ holds stays: the first rounds' own pictures went to the archive on 2026-12-26 (set v6-trial-pages), and /mnt/work/airaider-enemies-v6 has the accepted ones. Only new pictures are added."""
-import json, os, shutil
+import filecmp, json, os, shutil
 H = os.path.dirname(os.path.abspath(__file__)); P = '/mnt/work/airaider-splash/pages/enemy2'; O = '/mnt/work/airaider-enemies-v6'
 def rows():
     o = __import__('drawn').load(); gone = [i for i in o if not any(os.path.exists(f'{O}/splash/{i}.{e}') for e in ('png', 'webp'))]; assert not gone, ('accepted pictures are missing', gone[:5])
@@ -25,6 +25,8 @@ if __name__ == '__main__':
         for i, x in R.items():
             q = f"{P}{(k == 'sheet' and x.get('sheet') or x['round'])[5:]}/out/{k}-{i}.png"
             if (k == 'splash' or x['art']) and not any(os.path.exists(f'{O}/{k}/{i}.{e}') for e in ('png', 'webp')): shutil.copy2(q, f'{O}/{k}/{i}.png')
+            f = f'{O}/{k}/{i}.png'   # drawn again after it was kept: the newer one goes in (48 mended sheets were missed until 2026-12-30)
+            if os.path.isfile(q) and os.path.isfile(f) and os.path.getmtime(q) > os.path.getmtime(f) and not filecmp.cmp(q, f, False): shutil.copy2(q, f + '.tmp'); os.replace(f + '.tmp', f)
     import faction as F   # the table holds an enemy as it was drawn
     for y in F.E.DATA:
         T = F.J(f"{H}/table/{y['id']}.json"); c = 0

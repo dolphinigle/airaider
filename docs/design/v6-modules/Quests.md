@@ -37,7 +37,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 **Part `ShownPeople`:** whether men and women are shown in the game's pictures (273). In the state and not only in the profile, since some curios then don't come up (rule 18).
 
-**Part `WarRoom`:** next week's mix of difficulties; the kind of loot targeted; the kind not wanted. They stand until changed.
+**Part `WarRoom`:** next week's mix of difficulties; the kinds of loot targeted, any number; the one kind not wanted. They stand until changed.
 
 **Part `Wishes`:** for next week's cards, handed in from above; emptied when the board is dealt.
 
@@ -53,8 +53,8 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | `AutoSquad` | nobody can go | nothing. Fills the empty places only | yes |
 | `Pack(unit, item)` | Arsenal's item not unlocked; not their class; a second Map or rope (one of each a quest); the goods for the whole pack aren't there | shown in goods, taken when the squad leaves | `Unpack(unit)` |
 | `SetMix(mix)` | not opened by the War Room yet | nothing; from next week | yes |
-| `Target(kind or none)` | upgrade not built | nothing; from next week | yes |
-| `DoNotDrop(kind or none)` | upgrade not built; gold; the kind targeted | nothing; from next week | yes |
+| `Target(kind, on or off)`: each kind by itself, several at once, as in v5; on takes "not wanted" off that kind (1116) | upgrade not built | nothing; from next week | yes |
+| `DoNotDrop(kind or none)`; it takes the target off that kind (1116) | upgrade not built; gold | nothing; from next week | yes |
 | `SetShownPeople(men, women)` | both off | nothing; for cards dealt later | yes |
 
 - **There is no "go".** End Week sends the squad if it is full and has at least one Merc (2200); else the week passes without a quest. ([Week.md](Week.md))
@@ -167,7 +167,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | Light hard; Hard | medium, hard; two medium, hard | Hard Quests |
 | Light nightmare; Nightmare | two medium, hard; medium, two hard; and one nightmare beside the others | Nightmare Quests |
 
-*Test:* Light medium, War Room tier 1: easy, easy, medium. Tier 2: three easy, one medium.
+*Test:* Light medium, War Room tier 2 (it comes with Medium Quests, a tier 2 upgrade, 1839): three easy, one medium.
 2. **Level = Prestige tier held.** (1603) **Nightmare never under 20.** (3339) *Test:* tier 9, a nightmare: Lv 20.
 3. **A nightmare stands four weeks** and has one try; a new one comes when it is gone, never a second beside it. It stays even if the War Room stops. (`nightmareWeeks`)
 4. **Size:** easy 1, and 2 for good once 5 manpower are in use; all others 3. (`squadManpower`)
@@ -237,7 +237,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
 **Cards from outside**
 
-36. **They stand beside the ordinary ones** until their last week, one try. A raid or runaway is at most medium. (1513) Difficulty else: the hardest the War Room has open.
+36. **They stand beside the ordinary ones** until their last week, one try. A raid or runaway is at most medium. (1513) Difficulty else: the hardest the War Room has open, never nightmare (501).
 37. **At home** the rooms are the fort's own, by chance, each once while there are enough (887). The curios are those of a place of that enemy, as in v5: the raiders' own things. There is no way back.
 
 **The success chance** (3125, 3740, 3749; v6-build section 5)

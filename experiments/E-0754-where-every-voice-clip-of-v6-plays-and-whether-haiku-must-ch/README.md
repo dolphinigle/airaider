@@ -41,6 +41,8 @@ The designer, 2026-12-30: "we have just finalized voices in the game, specifical
 - 156 of the 1,149 Hello clips know the player already ("You again?!"), so a new recruit's greeting takes its clip from the line.
 - The sound words of quest places (`places.json`) are v5's: 147 of v6's 4,320 rooms and 16 of its 4,680 curios have a name that is in it. 1,457 of the curios are people and need a man's or a woman's voice.
 
+**Speaking in turn (points 3890, 3891):** the page's tab `#turns` plays it on the accepted paper and report (`scenes.json`: the faces' places in the pictures and the kind for each comment). Browser check: one face at a time, in order, all quiet once the tab is left. The pause between two was 0.35 s, "way too fast"; then 1.5 s; then one at random instead of all in order (point 3894).
+
 ## Verdict
 
 Haiku should read every written line once. The places wait for the designer.

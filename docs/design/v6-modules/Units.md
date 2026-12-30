@@ -35,7 +35,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Table `Injury`:** unit, kind (arm, leg, head, face, chest), star in half stars, which of its four names, the week. Its number gives the age.
 
-**Table `Attack`,** by unit: skill, star it was dealt at, style, element, move, mods, passive, weapon's name, attack's name, improvised or not. One a person; captives have none until they are won over or enthralled: dealt then, by `ChangeStanding`, as an `Unseen` part of the step.
+**Table `Attack`,** by unit: skill, star it was dealt at, style, element, move, mods, passive, weapon's name, attack's name, improvised or not. One a person, dealt when they are made, a captive's too, as in v5 (3902).
 
 **Table `Words`,** by unit: biography, a few words on who they are, way of speaking, own instructions for pictures, the 17 look lines and four faces, 14 poses, three colours, and the lines for each moment. Each entry carries **who wrote it:** `Written` (ours), `AI`, `Player`. *The player's own are never overwritten.*
 
@@ -59,7 +59,8 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `LetGo` a captive | not a captive; already leaving; on the run. Trade forbids it while they are set aside for a buyer | until End week |
 | `Stay` | not leaving | |
 | `Rename` | empty; over 24 letters | rename again |
-| `SetTitle`, `SetBody`, `SetHeight`, `SetBackgroundShown` | captive; over its length | set again |
+| `SetTitle` | not the avatar (914); over its length | set again |
+| `SetBody`, `SetHeight`, `SetBackgroundShown` | captive; over its length | set again |
 | `SetArchetypes` | captive; none or more than two; the same twice; clashes with the other | set again |
 | `SetDisposition` | not a thrall | set again |
 | `SetWords` | captive; over its length | set again; clear gives the written ones back |
@@ -70,7 +71,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 
 - Lengths: biography 1,200, instructions 1,200, a look line 600, splash pose 1,200, way of speaking 200, background and shown-as 40, weapon or attack name 32, a line 200, four lines a moment (D-1216; concept-art.md "Character").
 - Moments with lines: eight for a merc, six for a thrall.
-- A captive is not on the Character screen: they stay silent and are never drawn again (3404, 3409).
+- A captive is not on the Character screen, so none of the above can be changed on them *(Claude's; v5 allows it)*. They are never drawn again (1055).
 - New archetypes bring their own lines and voice; the player's own lines stay (3412).
 - `SetHeight` scales the sprite and can give or take Tall and Short.
 - An edit never changes attributes, skills or stars.
@@ -218,7 +219,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 3. **Race** by weight (all equal); gender even.
 4. **How many skills with stars:** 2 to 7 at 5, 55, 37, 2.7, 0.29, 0.01%. Of them 0, 1 or 2 combat ones at 50, 35, 15%; at least one is not.
 5. **Their stars:** 1½ to 5★, each half step 0.4 times as likely; a lean is a floor. A skill never gets less than its least star: 2★ Artistry, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor, Magic, Spirit; 3★ Alchemy; others 1½★.
-6. **Nature, Athletics and Survival** at 1★ for everybody. All levels 1.
+6. **Nature and Athletics** at 1★ for everybody (D-1080: not Survival). All levels 1.
 7. **Main skill.**
 8. **Background:** fits their best skills (those within 1★ of the best, three at most; one fitting two counts four times); 10% fit none (1628).
 9. **Attack:** a move of the skill's class; how many mods by the star (`P.fight.modOdds`: *3★: 2, 3 or 4 at 55, 40, 5%*); at most one passive (+1 attribute) and one element. Magic has an element always. The style fits race and background: Natural weapons only wolfkin, catfolk, dragonkin; Beast form only humans, elves, orcs.
@@ -232,8 +233,8 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 **Standing**
 
 - **A captive becomes a thrall:** the first archetype's disposition; Perfectly trained, Gagged defiant, Gagged obedient and Seasoned only when the player picks them (3817). *An aesthete becomes Dramatic.*
-- Changing standing keeps name, look, attributes, skills, stars, XP, traits and injuries.
-- **A captive says one line when revealed,** nothing else (3847).
+- Changing standing keeps name, look, attributes, skills, stars, XP, traits, fighting style, attack and injuries.
+- **A captive says one line when revealed,** nothing else (3847): by the disposition they would get as a thrall, main skill or fighting style and gender (3899, 3902), `experiments/E-0756…/lines.json`, its expression in `voices.json` beside it. *A Defiant cook, her: that one line, on the reveal and on Who stays.*
 - **The avatar** draws no wage, has +2 Morale, is never dismissed and never leaves (904, 911).
 - **Leaving:** at End week. Until then bed or cell, job and relic stay theirs (2197). Nothing is paid.
 

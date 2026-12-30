@@ -131,7 +131,7 @@ The order is look, splash, *keep*, sheet, measure, *keep*: each asks for the nex
 - **In time or not at all.** The owner closes the request the moment the thing is shown. What was seen never changes for a late answer (D-0720). *Ann is revealed with her written card; four seconds later her answer comes: it does nothing.* It was paid, as it was made.
 - **A pick that changes facts** (background, archetypes, attack) is only possible because the thing is not yet shown. *Never may a win chance, a skill or a trait that somebody has seen be moved by an answer.*
 - **Frozen:** loading the game never asks again.
-- **The game never waits inside a step.** Waiting is the session's: before showing the report's or the board's next page it may wait a few seconds for `WaitingFor` (v5: 6 seconds; for a quest's lines up to 20), then shows what stands.
+- **The game never waits inside a step.** Waiting is the session's: before showing the report's or the board's next page it may wait a few seconds for `WaitingFor` (v5: 12 seconds; for a quest's lines up to 20), then shows what stands.
 - **Refused or failed:** the session sends `Drop`; free of charge. For a picture it says that this look can't be drawn, and the old one stays *(Claude's)*. Nothing is reworded or sent again behind the player's back.
 - **Out of credit:** nothing is sent; the page offers "Get more" or "Play on" (893).
 - **Nothing explicit** is asked for; that stands in the instructions, and for pictures OpenAI's own filter decides (3743).

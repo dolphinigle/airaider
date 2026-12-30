@@ -68,8 +68,8 @@ Built: the Food ladder (D-0426, D-0439), and the Drink ladder, the count from ga
 ### Skills
 - **Three kinds** (D-0296, D-0298); the list can grow with buildings.
   - **Combat (4), each a class with one attribute** (D-0556, D-0561 item 2): **Melee** (STR), **Ranged** (DEX), **Magic** (INT), **Spirit** (CHA). CON has none and still gives HP. The 15 old battle skills map to them (Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Berserk → Melee; Shooting, Throwing → Ranged; Fire, Frost, Lightning, Dark Magic → Magic; Holy Magic, Animal Companion → Spirit); data that named one (background skews, ticket leans, relic umbrellas, art, the magic workshops' Jobs: the Laboratory's Mage needs Magic, the Shrine's Priest Spirit, D-0574) reads the class.
-  - **Common (3), every merc has them:** Nature (CON; was INT, [D-1249](../decisions/D-1249-nature-is-a-con-skill.md)), Athletics (CON), Survival (DEX) (D-1046: Survival replaces Mining, so the Work Yard, the Farm and the Hunter's Lodge, the early basic-needs producers, take any merc).
-  - **Specific (14), only with a star:** Cooking (CON), Crafting (DEX), Tailoring (DEX), Mining (STR), Artistry (CHA), Negotiation (CHA), Leadership (CHA), Intimidation (STR), Lore (INT), Smithing (STR), Roguery (DEX), Animal Handling (CHA), Doctor (INT), Alchemy (INT).
+  - **Common (2), every merc has them:** Nature (CON; was INT, [D-1249](../decisions/D-1249-nature-is-a-con-skill.md)), Athletics (CON). Survival was one until D-1080.
+  - **Specific (15), only with a star:** Survival (DEX), Cooking (CON), Crafting (DEX), Tailoring (DEX), Mining (STR), Artistry (CHA), Negotiation (CHA), Leadership (CHA), Intimidation (STR), Lore (INT), Smithing (STR), Roguery (DEX), Animal Handling (CHA), Doctor (INT), Alchemy (INT).
 - **Minimum stars** (D-0298): a skill can only be held at or above them.
 
   | Min | Specific | Combat |
@@ -292,7 +292,7 @@ None.
 6. Star caps follow the table: 1★ 12, 2★ 14, 3★ 16, 4★ 18, 5★ none (D-0298, D-1103 point 1596).
 7. Effective skill level = trained level, read by every formula × its attribute factor; caps touch the trained level; requirements read the BASE trained level (D-0298, D-0389, D-0427).
 7a. Wages use the real level, never the effective level or a skill (D-0389, D-0390).
-8. Every merc has Nature, Athletics and Survival at 1★ or more (D-1046); a specific skill appears only with a star of 1½★ or more (D-0298).
+8. Every merc has Nature and Athletics at 1★ or more (D-1080); a specific skill appears only with a star of 1½★ or more (D-0298).
 9. No merc holds a skill below that skill's minimum star (D-0298).
 10. A merc has 0, 1 or 2 combat skills; the higher star (a tie: the first rolled) fights and is its class, the other never fights but counts outside a fight like any skill; a new game's first starter has exactly one, a Guaranteed 4★ one, never Spirit, the other two roll like any recruit (D-0556, D-0561 item 3, D-0585).
 10a. A fighter's move comes from its class's own pool of three dealt; a Magic merc's element is picked from two dealt (D-0556 item 13, D-0562).
