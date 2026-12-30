@@ -1,0 +1,832 @@
+{
+ "alchemy-lab-t4-below": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "names": [
+   "maroon banner on left counter",
+   "green banner with gold emblem, right wall",
+   "green banner with gold emblem, left wall",
+   "maroon banner on right desk"
+  ]
+ },
+ "contracts-office-t4": {
+  "wind": 0.35,
+  "n": [
+   0
+  ],
+  "names": [
+   "blue and gold banner"
+  ]
+ },
+ "dormitory-t2": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "names": [
+   "cream linen shirt",
+   "white towel with blue stripes",
+   "cream towel with yellow stripes",
+   "pale grey socks"
+  ]
+ },
+ "dormitory-t2-below": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2
+  ],
+  "names": [
+   "white linen shirt",
+   "white striped towel",
+   "blue striped towel"
+  ]
+ },
+ "embassy-t1": {
+  "wind": 0.35,
+  "n": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "names": [
+   "blue sun banner",
+   "white stag banner, blue trim",
+   "red griffin banner",
+   "magenta fleur banner",
+   "black dragon banner",
+   "green tree banner",
+   "purple moon banner",
+   "teal star banner",
+   "blue wing banner",
+   "pink blossom white banner",
+   "purple emblem banner",
+   "white wave banner"
+  ]
+ },
+ "embassy-t1-below": {
+  "wind": 0.35,
+  "n": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "names": [
+   "blue and gold sun banner",
+   "red griffin banner",
+   "pink cherry blossom banner",
+   "red phoenix banner",
+   "white fleur-de-lis banner",
+   "green tree banner",
+   "purple crescent banner",
+   "yellow dragon banner",
+   "pink lotus banner",
+   "teal ship banner",
+   "blue diamond banner",
+   "purple knot banner",
+   "orange wheel banner",
+   "purple diamond banner",
+   "blue mountain banner"
+  ]
+ },
+ "embassy-t2": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "names": [
+   "Yellow elephant-emblem flag",
+   "Green lotus flag",
+   "Red sun flag",
+   "Blue lion flag",
+   "Teal star-pattern flag",
+   "White phoenix flag",
+   "White and blue wave flag",
+   "Purple crescent flag",
+   "Top-left camel desert tapestry",
+   "Red elephant tapestry",
+   "Blue floral banner",
+   "Patterned red-blue banner"
+  ]
+ },
+ "embassy-t2-below": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   8
+  ],
+  "names": [
+   "Cream lotus flag",
+   "Red sun flag",
+   "Blue ship flag",
+   "Purple griffin flag",
+   "Blue koi flag",
+   "Green tree flag"
+  ]
+ },
+ "embassy-t3": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "names": [
+   "Blue and gold sun banner",
+   "White and red griffin banner",
+   "Green and gold tree banner",
+   "Purple unicorn banner",
+   "Red and black dragon banner",
+   "Light blue ship banner",
+   "Yellow and black boar banner",
+   "Teal and white trident banner",
+   "Cream and red rose banner",
+   "Orange and white phoenix banner",
+   "Blue and white mountain banner",
+   "Magenta and gold lotus banner",
+   "Crimson and gold fleur banner",
+   "Crimson and gold fleur banner",
+   "Small crimson fleur banner",
+   "Small crimson fleur banner"
+  ]
+ },
+ "embassy-t3-below": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "names": [
+   "Black and red dragon banner",
+   "Yellow and teal sun banner",
+   "Purple and gold key banner",
+   "Cream and green tree banner",
+   "Red and cream flower banner",
+   "Dark green skull banner",
+   "Brown and cream wolf banner",
+   "Light blue axes banner",
+   "Blue and gold lion banner"
+  ]
+ },
+ "embassy-t4": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "names": [
+   "Light blue banner with crossed axes",
+   "Blue banner with golden lion",
+   "Red banner with white blossom",
+   "Yellow banner with teal sun",
+   "Brown banner with white wolf",
+   "Purple banner with golden key",
+   "Cream banner with green tree",
+   "Black banner with red dragon",
+   "Green banner with white skull"
+  ]
+ },
+ "embassy-t4-below": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "names": [
+   "Yellow sun banner",
+   "Light blue axes banner",
+   "Black dragon banner",
+   "Pale green tree banner",
+   "Brown wolf banner",
+   "Dark blue lion banner",
+   "Red flower banner",
+   "Dark green skull banner",
+   "Purple key banner"
+  ]
+ },
+ "gate-t1": {
+  "wind": 0.65,
+  "n": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "names": [
+   "tattered pale blue cloth",
+   "tattered blue cloth",
+   "tattered pale blue cloth",
+   "tattered blue cloth"
+  ]
+ },
+ "gate-t2": {
+  "wind": 0.65,
+  "n": [
+   0,
+   1
+  ],
+  "names": [
+   "red and gold banner",
+   "red and gold banner"
+  ]
+ },
+ "gate-t3": {
+  "wind": 0.65,
+  "n": [
+   0,
+   1
+  ],
+  "names": [
+   "red gold-trimmed wall banner (right)",
+   "red gold-trimmed wall banner (left)"
+  ]
+ },
+ "guild-hall-t2": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2
+  ],
+  "names": [
+   "yellow crossed-swords heraldic banner",
+   "dark blue star pennant left",
+   "dark blue star pennant right"
+  ]
+ },
+ "guild-hall-t3": {
+  "wind": 0.35,
+  "n": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "names": [
+   "tall red gold banner",
+   "tall red gold banner",
+   "small red gold banner",
+   "red gold banner"
+  ]
+ },
+ "kitchen-t2": {
+  "wind": 0.35,
+  "n": [
+   0
+  ],
+  "names": [
+   "crimson and gold crossed-swords banner"
+  ]
+ },
+ "laundry-t1": {
+  "wind": 1,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "names": [
+   "large white sheet",
+   "white sheet",
+   "blue linen shirt",
+   "red linen shirt",
+   "blue linen shirt",
+   "red linen shirt",
+   "white hand towel",
+   "white hand towel"
+  ]
+ },
+ "laundry-t1-below": {
+  "wind": 1,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11,
+   12,
+   13,
+   14
+  ],
+  "names": [
+   "white hanging sheet",
+   "white hanging sheet",
+   "white hanging sheet",
+   "white hanging sheet",
+   "white hanging shirt",
+   "white hanging trousers",
+   "white hanging cloth",
+   "white hanging sheet",
+   "white hanging sheet",
+   "white hanging cloth",
+   "white hanging cloth",
+   "white hanging cloth",
+   "white hanging towel"
+  ]
+ },
+ "laundry-t3": {
+  "wind": 1,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   14,
+   15
+  ],
+  "names": [
+   "white linen sheet",
+   "white linen sheet",
+   "white linen sheet",
+   "white linen sheets",
+   "white linen sheet",
+   "red linen shirt",
+   "blue linen shirt",
+   "red linen shirt",
+   "red linen shirt",
+   "yellow linen shirt",
+   "yellow linen shirt",
+   "blue linen shirt",
+   "yellow linen shirt"
+  ]
+ },
+ "laundry-t4": {
+  "wind": 1,
+  "n": [
+   4
+  ],
+  "names": [
+   "Pastel ribbon between posts"
+  ]
+ },
+ "library-t2": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1
+  ],
+  "names": [
+   "red banner with gold crossed swords",
+   "red banner with gold crossed swords"
+  ]
+ },
+ "mage-tower-t1": {
+  "wind": 0.35,
+  "n": [
+   0
+  ],
+  "names": [
+   "purple cloth with gold trim"
+  ]
+ },
+ "mage-tower-t3": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "names": [
+   "large blue compass banner",
+   "blue crescent moon banner",
+   "gold star banner",
+   "gold sunburst banner",
+   "blue compass rose banner",
+   "gold sigil banner",
+   "blue star banner",
+   "gold sun banner",
+   "gold circle banner",
+   "blue sigil banner",
+   "blue network banner",
+   "blue starburst banner",
+   "blue orb banner",
+   "gold rune banner"
+  ]
+ },
+ "market-t2-below": {
+  "wind": 0.65,
+  "n": [
+   6,
+   7
+  ],
+  "names": [
+   "red cloth hanging",
+   "tan and blue cloth hanging"
+  ]
+ },
+ "market-t3": {
+  "wind": 0.65,
+  "n": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "names": [
+   "red velvet gold-fleur banner",
+   "red banner with crossed swords",
+   "purple banner with gold emblem",
+   "purple gold-emblem banner",
+   "blue gold-pattern banner",
+   "red gold-pattern banner edge"
+  ]
+ },
+ "pasture-t4": {
+  "wind": 0.65,
+  "n": [
+   1
+  ],
+  "names": [
+   "pink red blue ribbons"
+  ]
+ },
+ "port-t1": {
+  "wind": 1,
+  "n": [
+   0
+  ],
+  "names": [
+   "cream banner with red crossed swords"
+  ]
+ },
+ "port-t3": {
+  "wind": 0.65,
+  "n": [
+   0,
+   1
+  ],
+  "names": [
+   "red upper sail",
+   "red lower sail"
+  ]
+ },
+ "prison-t2": {
+  "wind": 0.65,
+  "n": [
+   0,
+   1,
+   2
+  ],
+  "names": [
+   "torn cream-white cloth",
+   "red cloth with gold trim",
+   "blue-grey cloth"
+  ]
+ },
+ "scriptorium-t3-below": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "names": [
+   "gold and blue griffin banner",
+   "red and blue lily banner",
+   "gold and blue dragon banner",
+   "gold chrysanthemum banner",
+   "gold and blue deer banner"
+  ]
+ },
+ "scriptorium-t4": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "names": [
+   "red gold-fleur banner",
+   "gold fleur banner",
+   "blue gold-fleur banner",
+   "blue gold-fleur banner",
+   "blue gold-fleur banner"
+  ]
+ },
+ "shrine-t1": {
+  "wind": 0.65,
+  "n": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "names": [
+   "red and yellow lower streamers",
+   "yellow ribbon on left arm",
+   "red ribbon on right arm",
+   "blue ribbon on right side"
+  ]
+ },
+ "shrine-t1-below": {
+  "wind": 0.65,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "names": [
+   "red streaming ribbon right",
+   "white ribbon top centre",
+   "red ribbon sweeping top",
+   "blue ribbon hanging left",
+   "white ribbon hanging left",
+   "yellow ribbon hanging right",
+   "blue ribbon lower right",
+   "blue ribbon top bow",
+   "yellow ribbon streaming top",
+   "white ribbon lower tail"
+  ]
+ },
+ "shrine-t2": {
+  "wind": 0.35,
+  "n": [
+   1,
+   2
+  ],
+  "names": [
+   "Blue and pink ribbons on right window",
+   "Blue and pink ribbons on left window"
+  ]
+ },
+ "shrine-t3": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "names": [
+   "white and gold wall banner",
+   "white and gold wall banner",
+   "white and gold fleur-de-lis banner",
+   "white and gold altar banner",
+   "white and gold altar banner"
+  ]
+ },
+ "smithy-t3": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "names": [
+   "crimson gold griffin banner",
+   "crimson gold griffin banner",
+   "crimson gold griffin banner",
+   "crimson gold griffin banner"
+  ]
+ },
+ "tailor-t1-below": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   4
+  ],
+  "names": [
+   "large white draped swag",
+   "white hanging drape",
+   "cream white draped curtain"
+  ]
+ },
+ "tournament-grounds-t3": {
+  "wind": 1,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "names": [
+   "large green pennant banner",
+   "large green pennant banner",
+   "green banner with gold trim",
+   "green banner with gold trim",
+   "green banner with gold medallions",
+   "green banner with gold medallions"
+  ]
+ },
+ "war-room-t2": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "names": [
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole",
+   "red flag on pole"
+  ]
+ },
+ "war-room-t4": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   9,
+   10,
+   11
+  ],
+  "names": [
+   "Purple dragon-marked flag",
+   "Blue and white griffin flag",
+   "White black-emblem flag",
+   "Green stag flag",
+   "Red griffin standard flag",
+   "Small red army pennant",
+   "Small red army pennant",
+   "Small red army pennant",
+   "Small red army pennant"
+  ]
+ },
+ "war-room-t4-below": {
+  "wind": 0.35,
+  "n": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "names": [
+   "tattered blue-white flag",
+   "tattered purple flag",
+   "tattered red-white flag",
+   "tattered purple pennant"
+  ]
+ },
+ "watchtower-t1": {
+  "wind": 1,
+  "n": [
+   1,
+   2,
+   3,
+   5,
+   7
+  ],
+  "names": [
+   "red banner on golden pillar",
+   "red tattered banner on fence",
+   "red tattered banner on fence",
+   "white tattered banner on fence",
+   "white tattered banner on fence"
+  ]
+ }
+}

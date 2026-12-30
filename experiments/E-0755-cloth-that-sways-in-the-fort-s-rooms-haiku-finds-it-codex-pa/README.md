@@ -37,10 +37,16 @@ Embassy 4 (nine banners and the drapes between them, one row), Laundry 3 (15 of 
 - **Moving:** 8 of 9 views clean to Haiku; one faint edge on a sheet in the Laundry.
 - **Did not work:** cutting each banner by itself (a banner's own gold trim is a stronger line than its edge, and blue cloth on a blue wall leaves holes); asking Haiku about one banner of a touching row (it called right cuts wrong).
 
+**The designer's word (point 3901):** Laundry good, but magenta splotches; the Embassy with less wind; the Guild Hall must not sway, "its a curtain not a flag"; buildings in detail, a wind setting each.
+
+- **Magenta:** the painted originals have a flat magenta outdoors, and it stood between the sheets. Now the cloth is taken from the finished room, the new painting's openings are cut as the accepted rooms' were (E-0651 `open.py`), and small specks are filled from around them (`cut.py clean()`). Left: 1 pixel.
+- **Kinds:** `find.py list` asks every room once and gives each cloth a kind (`raw/list`); `find.py again ROOM..` looks at half a room at a time. 404 rooms read. 23 rooms whose text names banners have none in the picture (looked at twice).
+- **`plan.py` -> `plan.json`:** 44 rooms sway, 261 pieces: 27 faint, 10 light, 7 breeze. The rest hangs as curtains, or lies over something.
+
 ## Verdict
 
 The method holds. Waiting for the designer's eye.
 
 ## Next
 
-If liked: all fort rooms with hanging cloth (55 of 404 name some in their text; `find.py` on all would say), and their seasonal pictures. Quest rooms the same way (182 of 4,320 name a flag, banner, curtain or tapestry). Lands: the same.
+The 42 other rooms of `plan.json` on the designer's word, then their seasonal pictures. Quest rooms: 574 of 4,320 name some cloth, 126 as a main thing (E-0744 `flaglist.py`, `raw/flags.json`), 24 of them indoors; without windmills, nets, tents, canopies and such about 90 are left: proposed, not decided (point 3901). Lands: the same.

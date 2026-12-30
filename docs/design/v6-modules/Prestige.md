@@ -131,7 +131,7 @@ Rewards are not opened here, so nothing is thrown: a chest, a recruit, a relic g
 | 20 | Legendary | 94 | 3,987 | 37 | 4★ relic |
 | 21 | Legends Tier 1 | 100 | 4,895 | 39 | 4★ relic |
 
-From tier 9 on they also give rare items, as in v5: tiers 9 to 11 one each, 12 to 18 two, 19 three, 20 four, 21 none (*Raise a skill*, *Trade attributes*, *Reroll attack*, *Annul*, *Add a skill*). Rungs are counted from 1. **Box rungs stand between these:** a chest at 11, 83, 417, 1,680 and 5,292 Prestige, 1★ to 5★, worth 9, 68, 307, 738 and 2,853 gold; no manpower, and they are not counted in the numbers above.
+From tier 9 on they also give rare items, exactly v5's (`rung(k).extra`, ladder.ts): 9 Raise main skill 2½★; 10 Raise any 2½★; 11 Raise main 3★; 12 Raise any 3★, trade; 13 Raise main 3½★, reroll; 14 Raise any 3½★, trade; 15 Raise main 4★, reroll; 16 Raise any 4★, Annul; 17 Raise main 4½★, add a craft skill 1★; 18 Raise any 4½★, add a martial skill 1★; 19 Raise main 5★, add a craft skill 3★, trade; 20 Raise any 5★, add a martial skill 3★, reroll, Annul; 21 none (*Raise a skill*, *Trade attributes*, *Reroll attack*, *Annul*, *Add a skill*). Rungs are counted from 1. **Box rungs stand between these:** a chest at 11, 83, 417, 1,680 and 5,292 Prestige, 1★ to 5★, worth 9, 68, 307, 738 and 2,853 gold; no manpower, and they are not counted in the numbers above.
 
 **Which chapter of the Journal each building opens** (FT-149; 2973 to 2995, 3224). The chapter is kept across games by the Profile; the bonus beside it starts at nothing in each game.
 

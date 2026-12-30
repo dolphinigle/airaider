@@ -192,7 +192,7 @@ Hear them: https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz
 3. **Make the voice:** `python3 sets.py voices`. The id is kept in `raw/sets/voices.json`.
 4. **Record:** `python3 sets.py send`, a few minutes later `python3 sets.py get`.
 5. **Listen by code:** length, silence, the words heard (E-0747 [`check.py`](../../experiments/E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/check.py)). *Claude's bounds:* a clip under 0.2 s, or a noise over 2 s, is asked for again. A second Gemini judges words, not noises: it writes "[laughter]" for a shout.
-6. **One volume for a character,** so a whisper stays quiet.
+6. **Loudness** is set when the clips are made ready for the game (section 10).
 7. **Show the designer** a few sets of every batch.
 
 **The requests.** The key is `GEMINI_API_KEY` in `.env`; address `https://generativelanguage.googleapis.com/v1beta/`.
@@ -211,7 +211,27 @@ POST models/gemini-3.8-flash-tts:batchGenerateContent     (one request a clip)
 
 Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem.py`](../../experiments/E-0747-gemini-voices-against-openai-s-and-how-far-they-can-be-pushe/gem.py), E-0749 [`gbatch.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/gbatch.py), [`sets.py`](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/sets.py). Google's guide: https://ai.google.dev/gemini-api/docs/speech-generation
 
-## 10. Still open
+## 10. Into the game: Ogg
+
+**Decided (point 3905): the game plays Ogg Vorbis, quality 5, one channel, 24 kHz.** The WAVs from Google are the masters: never played by the game, never changed.
+
+- **Why Ogg:** Godot plays it as it is. A clip is 13 KB in place of 73: all 383 sets take about 250 MB, not 1.4 GB. Quality 3 would save 45 MB more, not worth a risk; Opus is smaller still, but Godot has no player for it of its own.
+- **Where:** the assets repo, `v6/voices/<set>/<kind>-<n>.ogg` (`grump-him/hello-2.ogg`; a thrall's set begins with `thrall-`), linked into every folder as `v6/voices`. `index.json` there gives each set its archetype, its gender and the words of each clip. A set that is not in it is not recorded yet: the game stays silent.
+- **How:** `python3 tools/voices/to_ogg.py` makes every finished set that is new or was recorded again (34 sets a minute), names after it only those. For each clip it
+  1. cuts the silence at both ends (0.02 s stay before, 0.08 s after), with a tiny fade so nothing clicks;
+  2. sets the loudness: a plain word at −18 LUFS for everybody, since Google's voices lie up to 11 dB apart. A kind keeps its place beside a plain word: sad −3, worried and sighing −2, a shout +2, a blow +3. So people are equally loud and a sad word is still quieter than a shout. Peaks stay under −1 dB, and nothing is raised by more than 14 dB (it would lift the hiss);
+  3. writes the Ogg, reads it back and checks length, loudness and clipping.
+
+**The procedure, each time new sets are recorded:**
+
+1. `python3 tools/voices/to_ogg.py`; it must say "0 at fault".
+2. Commit and push in `~/airaider/assets`.
+3. The other folders see them at once, on this machine they share the one copy.
+4. When all 383 are in: the WAVs to Google Drive with the `cleanup` skill (set `v6-voices-wav`), a row in [archive.md](../archive.md).
+
+*The loudness numbers are Claude's, taken from the first 34 sets; nobody has heard them in play yet. To change them: `KIND` and `LOUD` in the tool, then `--again`.*
+
+## 11. Still open
 
 - **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and wait for the designer; then the recording. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
 - **Enemies** (B36): the same way; an orc and a goblin were tried in E-0748.

@@ -100,7 +100,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Every relic is written beforehand, never by the AI. A rerolled relic turns into a different thing.** *v5: The AI writes them.* (2595)
 - **At most five unopened recruits, captives, relics or treasure chests are opened at once.** *v5: Ten.* (2356, 2956)
 - **A won treasure chest waits in Fortune until the player opens it, alone or with others.** *v5: Opens at once.* (2356, 2956) It needs no building; the Inventory needs the Warehouse. (3845)
-- **“Forget a skill” works only on somebody with three skills of 1½★ or more. Nature and Athletics, the two everybody has, can never be forgotten.** *v5: On anybody.* (3262, 3847, D-1080)
+- **“Forget a skill” works only on somebody with three skills of 1½★ or more. Nature and Athletics, the two everybody has, can never be forgotten.** *v5: On anybody.* (3262, 3847, 3903)
 - **The relic “Prodigy fighter” gives +10% damage a star to those without a fighting skill, so a 5★ one makes them as good as a real fighter.** (2573, 3863)
 
 ## Starting a new game

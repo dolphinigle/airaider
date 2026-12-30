@@ -2,6 +2,8 @@
 from sway import *; import random, re, collections; sys.path.insert(0, '/mnt/work/airaider/4/tools'); from concurrent.futures import ThreadPoolExecutor as X
 Y = glob.glob(H + '/../E-0737-*')[0]; R2, C2 = Y + '/raw/raw2/', Y + '/raw/cut2/'
 def idle(u):
+    if '--' not in u:      # an enemy (units.py): its read was made with 8 clear pixels round the picture
+        S = Image.open(f'{H}/raw/units/cut/{u}-idle.png').convert('RGBA'); return S, None, next(c for c in json.load(open(f'{H}/raw/units/raw/{u}-0.json'))['answer']['cells'] if c['cell'] == 'idle')
     m = json.load(open(f'{C2}{u}.json'))['frames']['idle']; S = Image.open(f'{C2}{u}.png').convert('RGBA').crop(tuple(m['box'])); return S, m['at'], next(c for c in json.load(open(f'{R2}{u}-0.json'))['answer']['cells'] if c['cell'] == 'idle')
 if __name__ == '__main__' and sys.argv[1] == 'pick':
     U = [os.path.basename(f)[:-7] for f in sorted(glob.glob(R2 + '*-0.json'))]; random.Random(30).shuffle(U); got = {}; want = [('catkin-woman', 'tail'), ('wolfkin-man', 'tail'), ('dragonkin-woman', 'tail'), ('catkin-man', 'tail'), ('', 'cape'), ('', 'braid'), ('', 'ponytail'), ('elf-woman', 'hair'), ('', 'sash')]
@@ -17,7 +19,7 @@ if __name__ == '__main__' and sys.argv[1] == 'pick':
 BEHIND = r'tail|cape|cloak|wing|coat|mantle'      # hangs behind the body; the rest hangs in front of it (hair and ponytails keep their place in the picture)
 def frame(u, z=2):
     """the standing picture twice as large, its points and loose things in its own pixels"""
-    S, _, c = idle(u); J = json.load(open(f'{R2}{u}-0.json')); x0, y0, s = J['at']['idle']; f = lambda v: [(v[0] - x0) / s * z, (v[1] - y0) / s * z]; S = S.resize((S.width * z, S.height * z), Image.LANCZOS); P = {k: f(v) for k, v in c['points'].items() if isinstance(v, list)}
+    S, _, c = idle(u); en = '--' not in u; J = json.load(open(f'{H}/raw/units/raw/{u}-0.json' if en else f'{R2}{u}-0.json')); x0, y0, s = J['at']['idle']; x0 += 8 * s * en; y0 += 8 * s * en; f = lambda v: [(v[0] - x0) / s * z, (v[1] - y0) / s * z]; S = S.resize((S.width * z, S.height * z), Image.LANCZOS); P = {k: f(v) for k, v in c['points'].items() if isinstance(v, list)}
     return S, P, [dict(name=l['name'], root=f(l['root']), end=f(l['end'])) for l in c['loose']], [[f(i[k]) for k in ('grip', 'base', 'tip', 'head', 'end', 'mouth') if isinstance(i.get(k), list)] for i in c.get('items') or []]
 def lines(S):
     """how much of a drawn line each pixel is: darker than what lies round it; the clear ground counts as line too"""
