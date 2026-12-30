@@ -1,0 +1,799 @@
+{
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Beach Island many-shrines priestess",
+  "archetypeFamily": "schemer",
+  "twist": "A charming Beach priestess who carries every shrine's charms and prays warmly for whichever side is winning.",
+  "personality": "opportunistic, charming, quick-witted, disloyal, cheerful",
+  "expression": "a warm smile, eyes already measuring the winner",
+  "face": "a Beach face, Polynesian islander features, warm tanned skin, sun-lightened chestnut hair in long loose waves gathered into a low side tail, bright hazel eyes with a slight upward tilt, softly arched brows, rounded cheekbones, a small straight nose, full smiling lips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth sun-tanned shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "side-corded silk tabard over a leotard",
+  "clothes": "a sleeveless silk tabard patterned in peridot green and orchid violet, ending at mid-thigh, its sides open from shoulder to hem and corded in pale gold over a high-cut orchid-violet leotard, a pale gold sash sewn with small bells knotted at the waist, bare arms and legs, soft violet slippers",
+  "palette": [
+   [
+    "peridot green",
+    "#a9c437"
+   ],
+   [
+    "orchid violet",
+    "#8a3fa0"
+   ],
+   [
+    "pale gold",
+    "#ecd28a"
+   ]
+  ],
+  "kit": "a big pale gold ring strung with the holy charms of many shrines, and quick warm blessings",
+  "variant": "ring of many shrines' charms",
+  "work": "Negotiation: trades charms and brokers bargains with visiting merchants",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ "weapon-and-shield-5": {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Tribal princess shield fighter",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Tribal shield fighter who demands to be treated as a princess and blushes at real kindness.",
+  "personality": "demanding, proud, easily flustered, secretly tender",
+  "expression": "chin high, a commanding pout, cheeks turning pink",
+  "face": "a Tribal face, smooth brown skin, dark brown ringlets to the waist, half pinned up with pearls, large dark brown eyes under fine curved brows, an elegant adult face with high cheekbones, a softly rounded nose and full, sharply bowed lips",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth brown shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapless princess gown with a very short skirt",
+  "clothes": "a strapless princess gown with a firm petal-pink bodice closely beaded with white pearls in tribal patterns, a very short puffed ruby skirt gathered full at the waist, bare shoulders, arms and legs, a tiara of pearl and ruby beads, flat pearl-white leather sandals strapped at the ankle",
+  "palette": [
+   [
+    "petal pink",
+    "#f2a0bf"
+   ],
+   [
+    "ruby",
+    "#b3123f"
+   ],
+   [
+    "pearl white",
+    "#f6efe6"
+   ]
+  ],
+  "kit": "a slim straight short sword and a heart-shaped hide shield edged with pearl-white beads",
+  "variant": "short sword and heart-shaped hide shield",
+  "work": "Roguery: receives guests in the Salon as its proudest courtier",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Indian radiant-parasol dowager",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A grand Indian dowager who commands her great house in battle and shelters it beneath a radiant parasol.",
+  "personality": "haughty, commanding, gracious, dutiful, brave",
+  "expression": "a cool, lofty smile with lowered lashes",
+  "face": "an Indian face, rich brown skin, a stately, beautiful woman in her early fifties, dark mahogany hair with broad silver streaks in a high rolled updo hung with fine gold chains, light brown eyes with fine lines at the corners, a long elegant nose, full lips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth rich brown shoulders, arms and back",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered draped gown, bare back",
+  "clothes": "a bright turquoise silk gown draped in soft folds from one shoulder, leaving the other shoulder, both arms and the whole back bare, gathered close at the waist by a broad sun-gold belt and falling to the floor, a long sweeping royal-plum silk train behind, flat gold sandals",
+  "palette": [
+   [
+    "bright turquoise",
+    "#4fb6c2"
+   ],
+   [
+    "sun gold",
+    "#f0b92f"
+   ],
+   [
+    "royal plum",
+    "#5c1f3d"
+   ]
+  ],
+  "kit": "a royal-plum parasol with a deep gold fringe, casting a dome of warm holy light",
+  "variant": "gold-fringed radiant parasol",
+  "work": "leadership: steward who runs the company's household and gives everyone their duties",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "ranged-unorthodox-5": {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Tribal shackle-throwing oath-knight",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A righteous Tribal oath-knight who hurls iron shackles at wrongdoers and punishes them with tears in her eyes.",
+  "personality": "righteous, certain, merciless, sorrowful, devout",
+  "expression": "a calm, certain gaze through falling tears",
+  "face": "a Tribal face, warm brown skin, copper-brown hair in thin braids to the hips, parted in the middle under a plain iron brow band, light amber eyes with thick lashes, straight solemn brows, sculpted cheekbones, a broad straight nose, full still lips",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; smooth warm brown arms and legs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "flame-embossed boiled-leather cuirass, pleated skirt",
+  "clothes": "a temple-cream boiled-leather cuirass shut to the throat and shaped close to the waist, embossed with crimson flames rising from the hem, a crimson half-cape fastened over one shoulder with an iron clasp, a short pleated cream skirt, bare legs, cream leather ankle boots with iron buckles",
+  "palette": [
+   [
+    "temple cream",
+    "#f0e4c4"
+   ],
+   [
+    "crimson",
+    "#b3202e"
+   ],
+   [
+    "shackle iron",
+    "#5a5f66"
+   ]
+  ],
+  "kit": "several pairs of heavy iron shackles on short weighted chains, made to be thrown spinning",
+  "variant": "weighted throwing shackles",
+  "work": "Intimidation: thrall master who judges offenders and locks them in the pillory",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "western"
+ },
+ "nature-6": {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Desert ditch digger",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy Desert ditch digger who opens locked water channels without permission and fights hard for her gang.",
+  "personality": "rebellious, rough, loyal, hot-tempered, secretly kind",
+  "expression": "a cocky sideways smirk, chin pushed forward",
+  "face": "a Desert face, tanned skin, a strong high-bridged nose, high cheekbones, a firm square chin, full lips, bold grey eyes under thick straight brows, plum-red hair in long shaggy layers pulled into a rough half-tail, a choppy fringe",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; tanned bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter two-piece with tied work coat",
+  "clothes": "a hot-magenta cotton halter two-piece, the top tied behind the neck and the low-cut bottoms knotted at both sides, bare midriff and bare legs, an oversized faded-khaki work coat tied round the hips by its sleeves, heavy brown boots with channel-blue laces",
+  "palette": [
+   [
+    "hot magenta",
+    "#d6277f"
+   ],
+   [
+    "faded khaki",
+    "#a89a68"
+   ],
+   [
+    "channel blue",
+    "#3c8fc0"
+   ]
+  ],
+  "kit": "a long-handled irrigation shovel and a heavy iron sluice key",
+  "variant": "irrigation shovel and sluice key",
+  "work": "Nature: digs and clears the farm's irrigation ditches and opens the water channels",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ "roguery-6": {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Desert rosewater companion",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Desert Salon companion who serves rosewater with perfect calm and stands by her friends without a word.",
+  "personality": "stoic, composed, loyal, reserved, dependable",
+  "expression": "a still, level gaze, closed lips",
+  "face": "a Desert face, fair skin with a warm undertone, a long graceful jaw, a fine high-bridged nose, calm almond-shaped grey eyes under straight dark brows, full soft lips, dark brown hair with a blunt fringe and a long straight low tail",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth fair skin, slim fair hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "long closed silk qipao",
+  "clothes": "an ankle-length ink-teal silk qipao cut close from shoulder to knee, with long fitted sleeves and a closed high collar, pearl-grey piping along the collar, cuffs and side closing, a slanting row of citron knot buttons, flat pearl-grey silk slippers",
+  "palette": [
+   [
+    "ink teal",
+    "#12454a"
+   ],
+   [
+    "pearl grey",
+    "#cfd3d8"
+   ],
+   [
+    "citron",
+    "#d9c93a"
+   ]
+  ],
+  "kit": "a slender silver rosewater ewer and a matching silver hand basin",
+  "variant": "rosewater ewer and hand basin",
+  "work": "Roguery: Salon companion, serving rosewater to guests and keeping them quiet, courteous company",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "melee-natural-or-beast-5": {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-5",
+  "name": "Indian thorn fighter",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Indian fighter who insists everything was done better before and strikes with long inborn thorns.",
+  "personality": "grumpy, old-fashioned, blunt, experienced, caring underneath",
+  "expression": "a sour sidelong look, lips pressed tight",
+  "face": "an Indian face, rich brown skin, handsome in her late forties with fine lines at the eyes, large deep-set dark brown eyes under strong arched brows, a proud straight nose, full lips, a sleek steel-grey blunt bob to the chin, parted in the middle",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth brown skin, firm bare forearms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "velvet blouse and narrow wrapped skirt",
+  "clothes": "an old-fashioned tamarind-brown velvet blouse, high-necked and closely fitted, with tight elbow-length sleeves, a narrow pickle-lime cotton skirt wrapped smoothly to the ankle, a dusty-pink paisley shawl pinned at one shoulder with a plain brass brooch, tamarind-brown leather sandals",
+  "palette": [
+   [
+    "tamarind brown",
+    "#6b3a26"
+   ],
+   [
+    "pickle lime",
+    "#b7bf3c"
+   ],
+   [
+    "dusty pink",
+    "#d9a3b0"
+   ]
+  ],
+  "kit": "bare hands; long, hard brown thorns that spring from her forearms and knuckles",
+  "variant": "inborn forearm and knuckle thorns",
+  "work": "cooking: pickles limes and simmers tamarind chutney for the mess hall the old way",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "doctor-7": {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-7",
+  "name": "Beach islander poison doctor",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive Beach poison doctor who cures any venom and gets whatever she wants with one slow smile.",
+  "personality": "seductive, dangerous, confident, calculating, elegant",
+  "expression": "a slow half-smile, inviting heavy-lidded eyes",
+  "face": "a Beach islander face with Polynesian features, smooth brown skin, high wide cheekbones, a softly rounded nose, full wine-dark lips, heavy-lidded green-hazel eyes under finely arched brows, wine-black hair in long glossy waves swept low over one eye",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth brown bare shoulders and collarbones",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "strapless corset with high-front bustled skirt",
+  "clothes": "a strapless venom-green satin corset bodice laced up the back, a pearly black silk skirt gathered into a bustle behind and raised high in front over dark stockings, long smoky-mauve satin gloves past the elbow, a narrow black leather belt of small glass phials, black heeled ankle boots",
+  "palette": [
+   [
+    "venom green",
+    "#7fbf4d"
+   ],
+   [
+    "black pearl",
+    "#26242b"
+   ],
+   [
+    "smoky mauve",
+    "#a987a3"
+   ]
+  ],
+  "kit": "a belt of small glass antidote phials and a slim silver dropper",
+  "variant": "antidote phials and silver dropper",
+  "work": "Doctor: mixes antidotes and treats bites, stings and poisonings in the infirmary",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "western"
+ },
+ "unarmed-5": {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Mediterranean boxing recruit",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "An eager Mediterranean recruit in her mid-twenties, brand new to boxing, who asks about everything and tries hard.",
+  "personality": "inexperienced, eager, curious, unsure, honest",
+  "expression": "questioning raised brows and a hopeful, uncertain smile",
+  "face": "a Mediterranean face, clearly adult, smooth olive skin, defined cheekbones, a straight high-bridged nose, soft full lips, hazel eyes under dark arched brows, warm brown waves to the shoulder, pinned back plainly at one side",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth olive skin on her neck and forearms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "new recruit's tunic and trousers",
+  "clothes": "a brand-new cornflower-blue linen recruit's tunic, well fitted through the shoulders and waist, short-sleeved and still stiff with fold creases, a tomato-red cloth belt tied crooked at the waist, loose oat-coloured linen trousers gathered at the ankle, plain flat hide shoes",
+  "palette": [
+   [
+    "cornflower blue",
+    "#6b93d6"
+   ],
+   [
+    "oat",
+    "#e3d3ae"
+   ],
+   [
+    "tomato red",
+    "#d9492f"
+   ]
+  ],
+  "kit": "a pair of brand-new padded leather boxing gloves, the laces done up wrong",
+  "variant": "new padded boxing gloves",
+  "work": "doctor: fetching water, clean linen and salves in the infirmary, learning as she goes",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ "artistry-6": {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-6",
+  "name": "Desert snake charmer",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A jaded Desert snake charmer who plays flawlessly from habit and is impressed by nothing any more.",
+  "personality": "jaded, weary, unimpressed, dry, skilled",
+  "expression": "bored half-closed eyes and a flat mouth",
+  "face": "a Desert face, warm tanned skin, heavy-lidded green eyes with smudged kohl, a long straight nose, full unsmiling lips, a fine angular jaw, dark auburn hair in a long loose fraying braid, a heavy fringe swept to one side",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth tanned skin, one shoulder showing warm above the robe",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet leotard under an open robe",
+  "clothes": "a fitted dusty-violet velvet leotard with long sleeves and a wide scooped neck, dark stockings, an open floor-length robe of tarnished-silver silk with loose flowing sleeves, slipped off one shoulder, a burnt-copper silk sash wound around the waist, soft dark slippers",
+  "palette": [
+   [
+    "dusty violet",
+    "#7c6a8c"
+   ],
+   [
+    "tarnished silver",
+    "#a8a79f"
+   ],
+   [
+    "burnt copper",
+    "#b0623a"
+   ]
+  ],
+  "kit": "a polished gourd flute and a large, calm brown cobra",
+  "variant": "gourd flute and cobra",
+  "work": "Artistry: charming her cobra with the flute for the tavern crowd",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "elven"
+ },
+ "magic-unorthodox-5": {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Desert lodestone survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened Desert battlefield survivor who trusts few and fights with scrap iron pulled by her enchanted lodestone.",
+  "personality": "tough, wary, resourceful, stubborn, self-reliant",
+  "expression": "a hard, watchful look, jaw set",
+  "face": "a Desert face, rich brown skin, pale green eyes under straight dark brows, a strong high-bridged nose, lean high cheekbones, firm full lips, dusty dark-brown thick hair to the shoulder, the top tied back in a rough knot",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; brown skin on one bare arm and shoulder and her bare thighs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "patched one-sleeved wool bodysuit",
+  "clothes": "a close-fitting one-sleeved bodysuit of faded-turquoise wool, the other shoulder and arm bare, its short legs ending high on bare thighs, large burnt-clay wool patches sewn over the ribs and one side, a wide hide belt with an iron buckle, high soot-grey leather boots",
+  "palette": [
+   [
+    "faded turquoise",
+    "#6aa8a0"
+   ],
+   [
+    "burnt clay",
+    "#b4532f"
+   ],
+   [
+    "soot grey",
+    "#4b4a4e"
+   ]
+  ],
+  "kit": "an old, dark enchanted lodestone with jagged scrap iron whirling around it as shields and blows",
+  "variant": "lodestone and scrap iron",
+  "work": "crafting: mending buckets, carts and tool handles from salvaged parts in the workshop",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "throwing-5": {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Mediterranean golden-apple thrower",
+  "archetypeFamily": "aesthete",
+  "twist": "A vain Mediterranean beauty who throws heavy gilded apples and needs every eye on the field admiring her.",
+  "personality": "vain, self-adoring, attention-hungry, glamorous, confident",
+  "expression": "a dazzling self-satisfied smile, lashes lowered",
+  "face": "a Mediterranean face, glowing olive skin, bright blue-green eyes under long dark lashes, a straight classical nose, high rounded cheekbones, full rose lips, golden-bronze hair in glossy curls to the waist under a gold laurel band",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth olive shoulders, arms and bare back",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped gown with a bare back",
+  "clothes": "a floor-length draped gown of flame-scarlet silk, its plunging structured bodice lined in shell-pink silk, the back bare to the waist, one high slit up the side of the skirt, a wide belt of gold laurel leaves around the waist, flat gold-strapped sandals",
+  "palette": [
+   [
+    "flame scarlet",
+    "#e03a2a"
+   ],
+   [
+    "laurel gold",
+    "#e8b93c"
+   ],
+   [
+    "shell pink",
+    "#f7cfc7"
+   ]
+  ],
+  "kit": "a handful of heavy, solid gilded apples made for throwing",
+  "variant": "gilded throwing apples",
+  "work": "roguery: hostess in the Salon, charming wealthy guests and enjoying their praise",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ "thrall-dark-3": {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-3",
+  "name": "Indian border-raider thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A savage Indian curse fighter who attacks first with snapping jaws of shadow and snarls at everybody.",
+  "personality": "violent, savage, impulsive, fearless, untamed",
+  "expression": "bared teeth, wild glaring eyes, brows low",
+  "face": "an Indian face, rich brown skin, a long heart shape with sharp cheekbones, a slim high-bridged nose, thick low brows, full dark lips; henna-red hair in a huge tangled mane to the waist; burning yellow-amber eyes under heavy black lashes",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, rich brown skin on bare shoulders, flanks and long legs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "one ripped charcoal sackcloth dress hanging from a single broad shoulder strap, both sides torn open and tied across the bare skin with dried-rust cloth strips, frayed dirty-bone threads along the slanting neckline, a jagged high-thigh hem, bare legs and bare feet",
+  "palette": [
+   [
+    "charcoal",
+    "#35302f"
+   ],
+   [
+    "dried rust",
+    "#8a3f2c"
+   ],
+   [
+    "dirty bone",
+    "#b9aa90"
+   ]
+  ],
+  "kit": "snapping jaws of black shadow around both her fists, with long jagged shadow teeth",
+  "variant": "snapping jaws of black shadow around her fists",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Violent",
+  "before": "A border raider feared in every hill village",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, a spiked iron collar sits round her neck, and a loose rawhide muzzle hangs open at her throat.",
+  "jobPiece": "snapping jaws of black shadow",
+  "keepsake": "",
+  "work": "Mage: tears failed curses apart with her shadow jaws before they can spread"
+ },
+ "thrall-throwing-3": {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-3",
+  "name": "Mediterranean ferry-keeper thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A homesick Mediterranean islander who throws sharp-edged sea stones and gazes quietly toward the distant shore.",
+  "personality": "homesick, dreamy, gentle, quiet, uncomplaining",
+  "expression": "a far-off gaze, lips softly parted",
+  "face": "a Mediterranean face, warm olive skin, a soft oval shape, a slender nose with a faint curve, light feathery brows, full rosy lips; light ash-brown hair in a waist-long loose plait coming undone in soft strands; dreamy, wide-set sea-grey eyes",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth warm olive skin on her bare back, arms and legs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "very short open-backed sundress",
+  "clothes": "a faded periwinkle cotton sundress cut very short, with thin shoulder straps, a softly gathered neckline and a low open back, fitted at the waist and flaring lightly below, the scalloped edge of a sun-bleached cream petticoat showing under its frayed hem, bare legs and bare feet",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#8d97c4"
+   ],
+   [
+    "sun-bleached cream",
+    "#e6dbc2"
+   ],
+   [
+    "soft sea blue",
+    "#5f8fa3"
+   ]
+  ],
+  "kit": "a handful of flat blue sea stones, their edges ground thin and sharp for throwing",
+  "variant": "flat blue sea stones with sharpened edges",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Longing",
+  "before": "A ferry keeper on a small sunny island",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is knotted round her left ankle.",
+  "jobPiece": "a flat sharp-edged blue sea stone",
+  "keepsake": "a small spiral seashell on a blue thread",
+  "work": "Crafting: boatwright, planes new ferry oars smooth, quietly dreaming of open water"
+ },
+ "thrall-faith-3": {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-3",
+  "name": "Tribal shrine-priestess thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave Tribal priestess who shelters weaker captives behind her blessed shield and takes their punishment herself.",
+  "personality": "protective, brave, selfless, outspoken, warm",
+  "expression": "a steady challenging look, chin raised, jaw firm",
+  "face": "a Tribal face, glowing brown skin, a long regal shape with high sculpted cheekbones, a straight nose with softly flared nostrils, full lips and a firm jaw; ochre-red hair in long thick twists swept over one shoulder; steady dark brown eyes under arched brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, glowing brown skin on bare arms and a long proud neck",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless washed-coral cotton shirt with a deep open neck and frayed armholes, tucked into a long ash-white blanket skirt with a fringed hem and one side slit to mid-thigh, a broad dull-teal sash wound snugly round the waist and knotted at the side, bare feet",
+  "palette": [
+   [
+    "washed coral",
+    "#b8705f"
+   ],
+   [
+    "ash white",
+    "#cfc8ba"
+   ],
+   [
+    "dull teal",
+    "#4f7a78"
+   ]
+  ],
+  "kit": "a broad blessed wooden prayer shield, its rim hung with rows of knotted vow cords",
+  "variant": "broad wooden prayer shield hung with knotted vow cords",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Protector",
+  "before": "A village shrine priestess who sheltered runaways from slavers",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a long chain, and a broad flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a broad wooden prayer shield",
+  "keepsake": "",
+  "work": "Priest: blesses the weary at the altar and ties a vow cord for each"
+ },
+ "thrall-crossbow-3": {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-3",
+  "name": "Island beach-corsair thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A defiant Beach corsair who shoots a heavy ship's crossbow and answers every order with a glare.",
+  "personality": "defiant, proud, fiery, stubborn, unbroken",
+  "expression": "an angry glare, a mocking curl of the lip",
+  "face": "a Polynesian beach islander face, sun-tanned skin, a sharp diamond shape with wide cheekbones and a pointed chin, a small straight nose, slanting dark brows, a wide full mouth; sun-bleached golden-blonde hair in wild shoulder-length waves swept back; blazing dark brown eyes",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, sun-tanned skin on the bare midriff, shoulders and legs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "corsair bustier and short breeches",
+  "clothes": "a faded scarlet canvas bustier, scuffed at the seams, with two broad straps crossed over the shoulders, a bare midriff, short fitted tar-black breeches ending high on the thigh, a wide tar-black sash round the waist closed by a large tarnished brass buckle, bare legs and bare feet",
+  "palette": [
+   [
+    "faded scarlet",
+    "#b5423a"
+   ],
+   [
+    "tar black",
+    "#2c2a2b"
+   ],
+   [
+    "tarnished brass",
+    "#a88a4a"
+   ]
+  ],
+  "kit": "a heavy ship's crossbow with a shortened stock, tarnished brass fittings and thick iron-headed bolts",
+  "variant": "heavy ship's crossbow with a shortened stock",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A corsair boarding captain who fought to the last deck",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rough iron bracers close round both forearms, joined by a long chain, a riveted iron collar sits round her neck with a short broken chain hanging from it, and a single iron fetter closes round her right ankle.",
+  "jobPiece": "a heavy ship's crossbow",
+  "keepsake": "",
+  "work": "Marksman: splits every target dead centre, then glares at whoever ordered the shot"
+ },
+ "thrall-ranged-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-3",
+  "name": "Desert arena-champion thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A silent, broken Desert champion who still casts her rope dart beautifully and no longer looks up.",
+  "personality": "broken, silent, withdrawn, weary, obedient",
+  "expression": "empty lowered eyes, faintly parted lips",
+  "face": "a Desert face, fair ivory skin, a slender high-bridged nose, high cheekbones, pale blue eyes under long black lashes, full soft lips, long unbrushed black hair with silver-white front locks falling over one eye",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, fair smooth skin on one bare shoulder, slim arms and a long bare back",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a one-shouldered gown with an open back",
+  "clothes": "a faded moon-grey silk champion's gown fastened over one shoulder, the other bare, its lined bodice fitted close and the back open to the waist, a belt of tarnished gold discs on the hips, a long skirt lined in dusky blue with a torn trailing hem, bare feet",
+  "palette": [
+   [
+    "moon grey",
+    "#b4b5ba"
+   ],
+   [
+    "tarnished gold",
+    "#a58a4f"
+   ],
+   [
+    "dusky blue",
+    "#55647d"
+   ]
+  ],
+  "kit": "a slim steel rope dart on a long dusky-blue silk cord",
+  "variant": "steel rope dart on a silk cord",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Broken will",
+  "before": "A celebrated arena champion with thousands of admirers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a steel rope dart on a silk cord",
+  "keepsake": "",
+  "work": "Marksman: strikes small hanging rings with her rope dart, never missing and never bowing"
+ },
+ "thrall-polearm-3": {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Desert guard-captain thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An honourable Desert guard captain who fights with a broad partisan and always keeps her given word.",
+  "personality": "honourable, disciplined, truthful, dignified, dutiful",
+  "expression": "clear direct gaze, calm closed lips, head high",
+  "face": "a Desert face, warm brown skin, deep chestnut hair in one thick smooth rope twist over the shoulder, clear green eyes under straight dark brows, a proud arched nose, high rounded cheekbones, firm full lips, a clean-cut jaw",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, warm brown skin on smooth, firm bare arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless surcoat cut from a dull-emerald horse blanket, laced close down the front from its upright collar to the hip with camel-cream cord, its frayed split skirts falling to the knee over camel-cream trousers bound snug to the calves with cloth strips, worn flat hide boots",
+  "palette": [
+   [
+    "dull emerald",
+    "#3f6b55"
+   ],
+   [
+    "camel cream",
+    "#d8c3a0"
+   ],
+   [
+    "faded garnet",
+    "#8c4248"
+   ]
+  ],
+  "kit": "a head-high, broad-bladed partisan with a faded garnet tassel below the blade",
+  "variant": "broad-bladed partisan",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Oathbound",
+  "before": "A desert emir's guard captain who yielded in single combat",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a broad-bladed partisan",
+  "keepsake": "a faded garnet company armband round her upper arm",
+  "work": "Gladiator: salutes each rival, fights strictly by the rules and spares all who yield"
+ },
+ "thrall-natural-weapons-3": {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Beach islander shipwrecker thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Beach shipwrecker who fights with her stinging inborn sea-glow and accepts captivity as a just punishment.",
+  "personality": "remorseful, humble, sorrowful, sincere, accepting",
+  "expression": "lowered wet eyes, quiet ashamed mouth",
+  "face": "a Pacific beach islander face, sun-tanned skin, waist-long blue-black hair, straight, heavy and parted in the middle, deep green eyes with long dark lashes, softly arched brows, a short rounded nose, wide smooth cheekbones, a full lower lip",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth sun-tanned skin on bare shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a driftwood-grey sackcloth shift with a wide neckline slipping low over the shoulders, its sides open from underarm to hip over a dull sea-green underwrap bound firmly round the chest and hips, a hemp-brown rope belt knotted at the waist, a frayed hem at mid-thigh, bare feet",
+  "palette": [
+   [
+    "driftwood grey",
+    "#9a9084"
+   ],
+   [
+    "dull sea green",
+    "#58766a"
+   ],
+   [
+    "hemp brown",
+    "#7d6346"
+   ]
+  ],
+  "kit": "bare hands and arms with an inborn cold blue-green glow that dazzles and stings like a jellyfish",
+  "variant": "stinging blue-green sea-glow",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Repentant",
+  "before": "A shipwrecker who lured merchant vessels onto the reef",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A coarse hemp cord is knotted round her right wrist.",
+  "jobPiece": "",
+  "keepsake": "",
+  "work": "Gladiator: dazzles armed rivals with her glow and stops the moment they yield"
+ }
+}

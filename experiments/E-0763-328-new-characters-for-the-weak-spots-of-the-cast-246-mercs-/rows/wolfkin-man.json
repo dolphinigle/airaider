@@ -1,0 +1,856 @@
+{
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Wolfkin laughing halo berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A wild, grinning wolfkin who fights with a razor-bright halo and laughs happily through the worst battles.",
+  "personality": "unhinged, gleeful, unpredictable, oddly polite",
+  "expression": "wide bright grin, unblinking eyes, head tilted",
+  "face": "a striking adult wolf's face with snow-white fur, a slim white muzzle and a black nose, wide pale mint eyes rimmed in dark grey, tall pale grey ears; wild, uneven black hair growing out of his crown fur, sticking out in tufts between and behind the ears",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs; snow-white fur all over, a soft white furry chest, a long ragged white tail",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "hacked-off choir vestment, open to the navel",
+  "clothes": "an ivory choir vestment hacked off raggedly at mid-thigh, slipping off one shoulder and open to the navel over his white-furred chest, its hot coral lining flashing at the collar, wide sleeves and hem, a pale mint cord tied round the waist, snug pale mint shorts beneath, bare legs and bare paws",
+  "palette": [
+   [
+    "vestment ivory",
+    "#f3ead6"
+   ],
+   [
+    "hot coral",
+    "#ff6451"
+   ],
+   [
+    "pale mint",
+    "#a9dcc3"
+   ]
+  ],
+  "kit": "an oversized shining halo of solid golden light, wide as a hoop, with a razor-bright outer edge",
+  "variant": "halo hoop-blade",
+  "work": "Artistry: sings old choir songs and juggles shining rings for the tavern crowd",
+  "mark": ""
+ },
+ "nature-6": {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Wolfkin fox rhubarb scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A clever wolfkin rhubarb grower who tests every bed with his soil rod and corrects everyone he meets.",
+  "personality": "know-it-all, clever, exact, smug, helpful",
+  "expression": "one brow raised, about to correct you",
+  "face": "a handsome adult fox's face with amber-red fur, a clean white muzzle, a slender snout with a neat black nose, sharp bright green eyes under fine dark brows, large upright dark-tipped ears; neat chestnut hair growing out of his crown fur, combed into a tidy side parting",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; amber-red fur with dark brown shoulders, a white furry chest and stomach, a thick white-tipped fox's tail",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "skin-close tunic, short scholar's cape",
+  "clothes": "a skin-close, long-sleeved rhubarb-pink tunic that follows every line of his chest, arms and abs, a short leaf-green scholar's cape pinned neatly at the collar with a small brass leaf, fitted cream knee breeches, a slim brown belt, cream stockings and polished brown buckled shoes",
+  "palette": [
+   [
+    "leaf green",
+    "#4f8a3c"
+   ],
+   [
+    "rhubarb pink",
+    "#c9486b"
+   ],
+   [
+    "cream",
+    "#f4ead0"
+   ]
+  ],
+  "kit": "a slim brass soil-testing rod with notched rings, and a row of small cloth seed pouches at his belt",
+  "variant": "brass soil-testing rod",
+  "work": "Nature: tests and feeds the soil and grows rhubarb in the garden beds",
+  "mark": ""
+ },
+ "melee-unorthodox-5": {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-5",
+  "name": "Wolfkin candelabrum supper-house host",
+  "archetypeFamily": "gentleman",
+  "twist": "A gracious wolfkin supper-house owner who welcomes every guest warmly and kills with a heavy silver candelabrum.",
+  "personality": "affable, ruthless, courteous, generous, remorseless",
+  "expression": "a warm host's smile, perfectly calm cold eyes",
+  "face": "a distinguished, handsome adult wolf's face with warm silver-grey fur, a smooth white muzzle, a broad black nose, cold pale blue eyes under elegant dark brows, a strong jaw, upright well-groomed ears; glossy black hair growing out of his crown fur, slicked straight back between them",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms; warm silver-grey fur, brushed and glossy, a white furry chest and belly, a full silver-grey tail",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug belted velvet dinner jacket",
+  "clothes": "a snug smoked-salmon velvet dinner jacket, wrapped shut and belted with a black silk sash over his round belly, its sleeves tight on his thick arms, a wide black silk collar framing a pearl-grey neckcloth, smooth pearl-grey gloves, fitted black trousers and polished black shoes",
+  "palette": [
+   [
+    "smoked salmon",
+    "#e58f78"
+   ],
+   [
+    "silk black",
+    "#1f1b22"
+   ],
+   [
+    "pearl grey",
+    "#c9c8cc"
+   ]
+  ],
+  "kit": "a heavy, long-stemmed silver candelabrum with three lit candles and a thick iron foot, balanced like a mace",
+  "variant": "iron-footed silver candelabrum",
+  "work": "Lore: keeps the bar, pours the wine and remembers what every guest says",
+  "mark": ""
+ },
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Wolfkin vow-stone pilgrim challenger",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive wolfkin pilgrim who swings a sacred vow stone and must outdo every other believer.",
+  "personality": "competitive, proud, tireless, hot-tempered, devout",
+  "expression": "challenging smirk, chin up, eyes locked on you",
+  "face": "a bold, handsome adult wolf's face with red-russet fur, a crisp white muzzle, a straight snout with a dark nose, fierce golden-orange eyes under sharp slanted brows, tall russet ears with white insides; short, spiky dark brown hair growing out of his crown fur, swept upward",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; short red-russet fur, a white furry chest and stomach, a bushy russet tail with a white tip",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest, vow rope and short trunks",
+  "clothes": "a thick twisted magenta vow rope slung over one shoulder and across his bare white-furred chest, knotted at the opposite hip, snug short deep-jade trunks with a flat woven waistband, pale-sky cloth wraps wound from ankle to knee, bare paws; his arms, chest, abs and thighs all show",
+  "palette": [
+   [
+    "vow magenta",
+    "#d12c86"
+   ],
+   [
+    "deep jade",
+    "#0f6b4a"
+   ],
+   [
+    "pale sky",
+    "#a9d4ee"
+   ]
+  ],
+  "kit": "a heavy round vow stone carved with plain spirals, glowing faintly sky blue, on a short thick rope grip",
+  "variant": "rope-gripped vow stone",
+  "work": "Athletics: hauls water and stacks logs in the Work Yard, always racing the others",
+  "mark": ""
+ },
+ "leadership-6": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Wolfkin light-fingered captain",
+  "archetypeFamily": "sly rogue",
+  "twist": "A light-fingered wolfkin captain who fills his recruits' purses from rich officers' pockets with an easy smile.",
+  "personality": "roguish, quick, charming, generous, secretly conscientious",
+  "expression": "lazy half-smile, one eye glinting under his hair",
+  "face": "a rakish, handsome adult wolf's face with dark brown fur and a tan muzzle, a long straight snout, sly copper-orange eyes under slanting brows, tall upright ears; tousled black hair growing out of his crown fur, its loose bangs falling over one eye",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, dark brown fur with a tan furry chest and belly, a full dark brown tail",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "off-shoulder silk-knit shirt, captain's sash",
+  "clothes": "a skin-close long-sleeved shirt of orchid-violet silk knit, clinging to his pecs and abs and pulled off one shoulder, a fringed brass epaulette strapped onto the bare shoulder, a broad dark-olive captain's sash wound flat around the waist, close-fitted dark-olive breeches, tall dark brown riding boots with brass buckles",
+  "palette": [
+   [
+    "orchid violet",
+    "#9a4fc0"
+   ],
+   [
+    "dark olive",
+    "#4b4d1c"
+   ],
+   [
+    "brass",
+    "#d9b441"
+   ]
+  ],
+  "kit": "a plump leather recruiting purse with a brass clasp, and a ring of slim lockpicks",
+  "variant": "recruiting purse and lockpicks",
+  "work": "Leadership: signs on new recruits and pays out their first wages",
+  "mark": ""
+ },
+ "roguery-6": {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Wolfkin sugared-pear courtier",
+  "archetypeFamily": "nice guy",
+  "twist": "A trusting, wide-eyed wolfkin courtier who offers sugared pears to every guest and believes every word they say.",
+  "personality": "innocent, trusting, affectionate, sincere",
+  "expression": "big round eyes, open delighted smile",
+  "face": "a sweet, handsome adult malamute's face with fluffy soft grey fur, a broad white muzzle and white brows, big round warm-brown eyes, a soft black nose, thick upright ears with white insides; plush short fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, fluffy soft grey fur with a white furry chest and belly, a thick plumed grey tail",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug velvet court tunic, neck ribbon",
+  "clothes": "a hip-length blossom-pink velvet tunic, snug over his broad chest and firm middle, with long close sleeves and turned-back pear-green cuffs, a big sky-blue silk ribbon tied in a bow at the neck, a narrow pear-green belt, fitted cream trousers, soft sky-blue court shoes",
+  "palette": [
+   [
+    "blossom pink",
+    "#f4b6c8"
+   ],
+   [
+    "sky blue",
+    "#5fb4e6"
+   ],
+   [
+    "pear green",
+    "#b7cf5a"
+   ]
+  ],
+  "kit": "a round silver tray of small sugared pears, with a pair of silver serving tongs",
+  "variant": "silver tray of sugared pears",
+  "work": "Roguery: welcomes guests at the Salon with sweets and kind company",
+  "mark": ""
+ },
+ "doctor-6": {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Wolfkin medicine-smuggling doctor",
+  "archetypeFamily": "bad boy",
+  "twist": "A grinning wolfkin doctor who smuggles forbidden medicines past every guard and has no respect for rules.",
+  "personality": "rebellious, charming, reckless, cocky, loyal to patients",
+  "expression": "crooked fanged grin, bold stare, chin tipped up",
+  "face": "a roguish, handsome adult wolf's face with ash-brown fur and a cream muzzle, a strong jaw, a broad straight snout, bold golden-yellow eyes under thick dark brows, upright dark-tipped ears; a short straw-blond mohawk crest growing out of his crown fur",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, ash-brown fur with a cream furry chest and belly, a bushy ash-brown tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "plunging physician's tunic, slashed sleeves",
+  "clothes": "a fitted peacock-blue physician's tunic with a neckline plunging to the belt over his bare cream-furred chest and abs, long sleeves slashed from shoulder to wrist so the hot apricot lining and his thick arms show, a wide black-cherry leather belt, close black-cherry trousers, black-cherry ankle boots",
+  "palette": [
+   [
+    "peacock blue",
+    "#12708f"
+   ],
+   [
+    "hot apricot",
+    "#ff9e57"
+   ],
+   [
+    "black cherry",
+    "#3d0f1f"
+   ]
+  ],
+  "kit": "an unrolled hide case of small stoppered bottles of smuggled medicine, and a curved stitching needle",
+  "variant": "smuggled medicine case, stitching needle",
+  "work": "Doctor: stitches wounds and doses hard cases with rare medicines at the infirmary",
+  "mark": ""
+ },
+ "bow-5": {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-5",
+  "name": "Wolfkin sharp-tongued antler-bow archer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A rude, sharp-tongued wolfkin archer who insults friend and enemy alike and never misses with his antler bow.",
+  "personality": "rude, defensive, sharp-tongued, proud, lonely",
+  "expression": "curled lip, narrowed eyes, looking down his nose",
+  "face": "a strikingly handsome adult husky's face with black fur, a crisp white muzzle and two white brow spots, a slim straight snout, pale ice-blue eyes rimmed in black, sharp upright ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, black fur with a crisp white furry chest and belly, a thick curled black tail with a white underside",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "hunting tunic with diamond chest opening",
+  "clothes": "a close-fitting cold-turquoise hunting tunic with a stiff upturned collar, a large diamond-shaped opening baring his white-furred chest and abs from collarbone to navel, long tight sleeves ending in dark-maroon feathered cuffs, an antler-grey belt, slim dark-maroon hide trousers, laced antler-grey boots",
+  "palette": [
+   [
+    "cold turquoise",
+    "#35b5b0"
+   ],
+   [
+    "dark maroon",
+    "#6b1630"
+   ],
+   [
+    "antler grey",
+    "#b9ad98"
+   ]
+  ],
+  "kit": "a deeply recurved bow of pale grey antler, and a dark-maroon hip quiver of turquoise-feathered arrows",
+  "variant": "recurved antler bow",
+  "work": "Intimidation: oversees the thralls at their labour and scolds the idle back to work",
+  "mark": ""
+ },
+ "lore-6": {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-6",
+  "name": "Wolfkin hot-tempered urn curator",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A short-tempered wolfkin curator who mends ancient urns with great care and explodes at every careless visitor.",
+  "personality": "hot-tempered, loud, passionate, quick to forgive",
+  "expression": "bared teeth, bristling brows, flushed ears",
+  "face": "a fierce, handsome adult wolf face with coal-black fur and a smoky grey muzzle; blazing sea-blue eyes under thick bristling brows, tall ears flushed pink inside; wild copper hair growing out of his crown fur, tied up in a messy topknot with loose strands",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, coal-black fur with a smoky grey furry chest, a thick black tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "burst-open shirt, gown at the waist",
+  "clothes": "a tangerine wool scholar's gown knotted by its sleeves low around his waist and hanging open at the front, a sleeveless pale-aqua linen shirt burst open over his bare smoky grey furry chest and sculpted abs, close-fitting wine-dark breeches, a wine-dark leather belt and laced ankle boots",
+  "palette": [
+   [
+    "tangerine",
+    "#f0701f"
+   ],
+   [
+    "pale aqua",
+    "#a9dfe0"
+   ],
+   [
+    "wine dark",
+    "#5a1730"
+   ]
+  ],
+  "kit": "an ancient painted urn with fine mended cracks, and a slim wooden glue brush",
+  "variant": "ancient painted urn and glue brush",
+  "work": "Lore: mends ancient urns and looks after the museum's old pottery",
+  "mark": ""
+ },
+ "ranged-unorthodox-5": {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Wolfkin plumb-weight surveyor",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A correct, disciplined wolfkin surveyor who hurls brass plumb weights on measured cords and follows every rule exactly.",
+  "personality": "rule-bound, disciplined, reliable, stiff, careful",
+  "expression": "level stare, closed mouth, very straight ears",
+  "face": "a handsome adult German shepherd's face with black-and-tan fur, a long, clean-lined dark muzzle and a firm jaw; steady hazel eyes under straight tan brows, tall, very straight black ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, black-and-tan fur with a tan furry chest, a full dark tail",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "close-cut one-piece surveyor's uniform",
+  "clothes": "a close-cut pale-lavender wool one-piece surveyor's uniform moulded to his chest, narrow waist and thighs, fastened from collar to hip by a slanting row of mulberry toggles, a short mulberry shoulder cape, a plain brass-yellow armband, a slim mulberry belt and polished mulberry ankle boots",
+  "palette": [
+   [
+    "pale lavender",
+    "#cdbdf0"
+   ],
+   [
+    "mulberry",
+    "#7a2352"
+   ],
+   [
+    "brass yellow",
+    "#e3b02f"
+   ]
+  ],
+  "kit": "a set of heavy, pointed brass plumb weights on long measured cords knotted at even lengths",
+  "variant": "brass plumb weights on measured cords",
+  "work": "Crafting: measures and saws planks and beams to exact lengths at the workshop",
+  "mark": ""
+ },
+ "draconic-5": {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "Wolfkin clumsy dragon-spirit guardsman",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A clumsy, warm-hearted wolfkin who tries his very best while his patient dragon spirit keeps him standing.",
+  "personality": "clumsy, eager, kind, apologetic, persistent",
+  "expression": "sheepish smile, ears back, cheeks flushed",
+  "face": "a sweet, handsome adult wolf face with sand-gold fur and a cream muzzle, full round cheeks warm with a flush, kind sky-blue eyes under soft brown brows; a shaggy brown mop of hair growing out of his crown fur and falling between his ears",
+  "body": "chubby",
+  "bodyText": "a chubby build, the chubby guy archetype: full round cheeks, soft thick arms, a plump chest, a thick soft waist, a soft, gently rounded belly, soft full thighs, no visible muscle, fluffy sand-gold fur with a cream furry chest and belly, a bushy sand-gold tail",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "puffy quilted jack",
+  "clothes": "a puffy apricot quilted jack buttoned shut from neck to hip over his soft, rounded belly, apricot shoulder pads sitting crooked on their teal laces, warm-cream shirt sleeves showing at the arms, roomy warm-cream trousers with big dragon-teal patches on both knees, and soft brown leather boots",
+  "palette": [
+   [
+    "apricot",
+    "#f3a765"
+   ],
+   [
+    "dragon teal",
+    "#2b9a96"
+   ],
+   [
+    "warm cream",
+    "#f8ecd2"
+   ]
+  ],
+  "kit": "a grown, hound-sized translucent teal dragon spirit with calm eyes, small swept-back horns and a sturdy back",
+  "variant": "grown hound-sized teal dragon spirit",
+  "work": "Athletics: hauls water and stacks firewood in the Work Yard",
+  "mark": ""
+ },
+ "firearm-5": {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-5",
+  "name": "Wolfkin blushing harbour signalman",
+  "archetypeFamily": "joker",
+  "twist": "A joking wolfkin harbour signalman who fires bright flares and hides his burning face from the smallest compliment.",
+  "personality": "bashful, funny, sociable, easily flustered, warm",
+  "expression": "burning blush, wide eyes peeking over his hat",
+  "face": "a broad, charming adult wolf face with pale cream fur, a white muzzle and a deep blush across the cheeks; wide dark-blue eyes, a strong rounded jaw, soft grey ears; fluffy light-brown curls growing out of his crown fur and tumbling over his brow",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, plush pale cream fur with a white furry chest, a big fluffy cream tail",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose oilskin smock with sailor collar",
+  "clothes": "a loose knee-length signal-coral oilskin smock, buttoned to the throat and falling straight over his broad middle, a wide lavender-grey sailor collar, a big floppy ink-blue felt hat with a soft drooping brim, roomy ink-blue wool trousers and dark sea boots; only his head, hands and tail show",
+  "palette": [
+   [
+    "signal coral",
+    "#ee6a50"
+   ],
+   [
+    "lavender grey",
+    "#b4b0cc"
+   ],
+   [
+    "ink blue",
+    "#26385e"
+   ]
+  ],
+  "kit": "a short, wide-barrelled brass flintlock flare gun and a belt pouch of coral paper-wrapped flare cartridges",
+  "variant": "wide-barrelled brass flare gun",
+  "work": "Negotiation: greets arriving traders and settles fair prices for their cargo",
+  "mark": ""
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Wolfkin panicky steam-and-wind mage",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A trembling wolfkin who expects disaster everywhere and fights with panicky bursts of wind and scalding steam.",
+  "personality": "nervous, fretful, jumpy, pessimistic, soft-hearted",
+  "expression": "huge worried eyes, bitten lower lip, ears flattened sideways",
+  "face": "a handsome adult wolf's face with cinnamon-brown fur, a cream muzzle and cream brows, a black nose and huge, worried moss-green eyes; rumpled chin-length black hair growing out of his crown fur, pushed back behind his ears, the ears clear",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; cinnamon-brown fur with a cream furry chest and stomach, a thick, bristling cinnamon tail",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "enamelled splint cuirass, quilted sleeves",
+  "clothes": "a snug hip-length splint cuirass of pistachio-enamelled steel strips, shaped to his massive chest and abs, closed to the throat and double-buckled at the shoulders and down both sides; thick quilted burnt-sienna sleeves to the wrist, tight ink-violet breeches, a plain leather belt and sturdy laced brown boots",
+  "palette": [
+   [
+    "pistachio",
+    "#b5d99c"
+   ],
+   [
+    "burnt sienna",
+    "#b4532a"
+   ],
+   [
+    "ink violet",
+    "#3a2a5c"
+   ]
+  ],
+  "kit": "a short wooden staff topped with a spinning brass wind-arrow, sudden whirlwinds and bursts of white steam",
+  "variant": "wind-arrow staff, whirlwinds and steam",
+  "work": "Animal handling: feeds and grooms the sheep and frets over every cough",
+  "mark": ""
+ },
+ "negotiation-6": {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-6",
+  "name": "Wolfkin novice boot seller",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hard-working young wolfkin boot seller, new to trading, who takes every refusal bravely and tries again.",
+  "personality": "earnest, hopeful, hard-working, inexperienced, stubborn",
+  "expression": "bright determined eyes, slightly nervous smile",
+  "face": "a handsome young adult husky's face, lean and well proportioned, with silver-grey fur, a crisp white muzzle and white brow spots, a black nose, bright ice-blue eyes and upright grey ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; silver-grey fur with a white furry chest and stomach, a full silver-grey tail with a white underside",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, undersized market jacket",
+  "clothes": "a brand-new iris-blue wool market jacket, waist-length and too small, stretched tight over his shoulders and arms, only its top button closed so it parts over his bare furry abs; a big coral neck bow, fitted pale-lime breeches, a plain leather belt and well-polished brown boots",
+  "palette": [
+   [
+    "iris blue",
+    "#5b52d6"
+   ],
+   [
+    "coral",
+    "#f98a7a"
+   ],
+   [
+    "pale lime",
+    "#dff09a"
+   ]
+  ],
+  "kit": "a string of sample boots in different leathers, tied by their laces, and a small leather coin purse",
+  "variant": "string of sample boots, small purse",
+  "work": "Negotiation: sells boots at the market stall and learns to bargain",
+  "mark": ""
+ },
+ "polearm-5": {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Wolfkin needle-pike tormentor",
+  "archetypeFamily": "sadistic villain",
+  "twist": "An elegant, cruel wolfkin who fights patiently with a needle-pointed pike and savours every flinch he causes.",
+  "personality": "sadistic, patient, tidy, charming, cruel",
+  "expression": "slow pleased smile, half-closed attentive eyes",
+  "face": "a beautiful, refined adult wolf's face with glossy black fur, a dark grey muzzle, a long slim snout, half-closed wine-red eyes with dark lashes and tall pointed black ears; long smooth silver hair growing out of his crown fur, tied in a low tail, the ears clear",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy black fur with a dark grey furry chest, a long, smoothly brushed black tail",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "brocade coat-dress with side slits",
+  "clothes": "a skin-close pale-lilac brocade coat-dress ending at the knee, its high collar closed at the throat, tracing his chest, abs and narrow waist, with deep side slits lined in poison green that show his black-furred thighs; long tight oxblood gloves to above the elbow and slim oxblood knee boots",
+  "palette": [
+   [
+    "pale lilac",
+    "#cfc0e8"
+   ],
+   [
+    "poison green",
+    "#8fbf1f"
+   ],
+   [
+    "oxblood",
+    "#5c0f1c"
+   ]
+  ],
+  "kit": "a slender shoulder-high awl pike with a long steel needle point, a small round guard and a black lacquered shaft",
+  "variant": "needle-pointed awl pike",
+  "work": "Intimidation: breaks in stubborn new thralls with a soft voice and endless patience",
+  "mark": ""
+ },
+ "magic-unorthodox-5": {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Wolfkin stained-glass shield guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, watchful wolfkin who guards his friends with floating stained-glass shields and never leaves his post.",
+  "personality": "protective, silent, watchful, selfless, steadfast",
+  "expression": "calm, unsmiling, one steady, watchful eye",
+  "face": "a rugged, handsome adult wolf's face with steel-grey fur, a pale grey muzzle, a strong straight snout and tall upright ears; a steady pale-gold right eye, the left eye scarred shut by one clean old slash; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; dense steel-grey fur with a pale grey furry chest, a heavy steel-grey tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate set with ruby glass",
+  "clothes": "closed full plate in matt lead grey, its breastplate moulded to his massive chest and narrowing at the waist, broad rounded shoulder plates set with panes of ruby glass, plated gauntlets, thigh plates and greaves; a long cobalt half-cape hanging from one shoulder to the calf; only his head and tail show",
+  "palette": [
+   [
+    "lead grey",
+    "#5b6068"
+   ],
+   [
+    "ruby glass",
+    "#b3173a"
+   ],
+   [
+    "cobalt",
+    "#2447a8"
+   ]
+  ],
+  "kit": "three floating stained-glass shields in lead frames, their ruby and cobalt panes glowing softly in plain patterns",
+  "variant": "floating stained-glass shields",
+  "work": "Doctor: keeps the night watch over the wounded in the infirmary",
+  "mark": "damaged eye: left eye scarred shut by one clean old slash"
+ },
+ "blood-5": {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Wolfkin crimson-wing blood runner",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful, tireless wolfkin blood mage who races through battle on crimson light wings and cheers everyone on.",
+  "personality": "energetic, cheerful, loud, friendly, restless",
+  "expression": "huge open smile, sparkling eyes, ears high",
+  "face": "a handsome, sunny adult wolf face with honey-tan fur, a clean white muzzle with a black nose, small white brow spots, bright sparkling leaf-green eyes, tall upright ears; bouncy spiked cream-blond hair growing out of his crown fur, swept up between his clear ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, honey-tan fur with a white furry chest and stomach, a big fluffy honey-tan tail with a cream tip",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "pleated runner's kilt and racing sash",
+  "clothes": "a short pleated lime runner's kilt sitting low on his hips and ending high on his thick thighs, a broad watermelon-red racing sash crossing his otherwise bare chest from shoulder to hip and knotted there with long fluttering tails, bare arms, snug bright white cloth wraps around his shins, bare paws",
+  "palette": [
+   [
+    "runner's lime",
+    "#a8d62f"
+   ],
+   [
+    "watermelon red",
+    "#f0506a"
+   ],
+   [
+    "bright white",
+    "#fbfbf7"
+   ]
+  ],
+  "kit": "two pairs of small feathered wings of glowing crimson light, one pair at his wrists and one at his ankles",
+  "variant": "crimson light wings at wrists and ankles",
+  "work": "Athletics: hauls water and stacks logs at the Work Yard, cheering the others on",
+  "mark": ""
+ },
+ "thrall-firearm-3": {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-3",
+  "name": "Wolfkin estate gun-loader thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "An obedient, soft-hearted wolfkin who fires a heavy rampart gun on command and hopes to be praised.",
+  "personality": "obedient, mild, eager to please, trusting",
+  "expression": "a hopeful upward look, a small shy smile, ears lowered",
+  "face": "a gentle, handsome adult Leonberger's face with red-gold fur, a black muzzle and black nose, big warm hazel eyes under soft dark brows, lowered red-gold ears with black tips; soft dark brown hair growing out of his crown fur, combed neatly down over his brow",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, red-gold fur with a paler gold furry chest, a long feathery red-gold tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted waistcoat over a shirt",
+  "clothes": "a faded spring-green knitted waistcoat buttoned right up and straining across his chest, over a tight yellowed-cream linen shirt with long close sleeves and neatly darned cuffs, fitted worn-chestnut wool breeches patched at one knee, scuffed chestnut hide ankle boots",
+  "palette": [
+   [
+    "faded spring green",
+    "#93ad72"
+   ],
+   [
+    "yellowed cream",
+    "#e6d9b4"
+   ],
+   [
+    "worn chestnut",
+    "#7a5138"
+   ]
+  ],
+  "kit": "a long, heavy flintlock rampart gun with a thick iron barrel and a worn chestnut-wood stock",
+  "variant": "long, heavy flintlock rampart gun",
+  "work": "Marksman: cleans and loads the tournament guns, then lays them out neatly for the shooters",
+  "disposition": "Docile",
+  "before": "A gun loader on a nobleman's hunting estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rough rope belt is knotted round his waist over the waistcoat, with one small blank wooden tag hanging from it at the hip.",
+  "jobPiece": "heavy flintlock rampart gun",
+  "keepsake": "",
+  "mark": ""
+ },
+ "thrall-frost-3": {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-3",
+  "name": "Wolfkin mountain hut-keeper thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A wistful wolfkin mountain man who calls down snow with a pine bough, his thoughts always at home.",
+  "personality": "homesick, quiet, gentle, uncomplaining, dreamy",
+  "expression": "a faraway gaze, a soft, sad half-smile",
+  "face": "a beautiful, soulful adult wolf's face with glossy black fur, a slim black muzzle, a white throat, soft grey-green eyes with long dark lashes, upright black ears; long wavy ash-blond hair growing out of his crown fur and falling loose past his shoulders",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, glossy black fur with a white furry chest, a full black tail",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with village braces and short breeches",
+  "clothes": "broad faded gentian-blue village braces embroidered with matted-cream flowers over his bare chest, back and abs, snug short dull-moss felt breeches with a flat waistband and one mended side seam, thick matted-cream knitted calf warmers slouching down to the ankles, arms and thighs bare, bare paws",
+  "palette": [
+   [
+    "faded gentian blue",
+    "#6c7fa8"
+   ],
+   [
+    "matted cream",
+    "#ddd3bd"
+   ],
+   [
+    "dull moss",
+    "#6f7650"
+   ]
+  ],
+  "kit": "a snow-laden green pine bough that sheds soft flurries of glittering snowflakes",
+  "variant": "snow-laden pine bough",
+  "work": "Mage: packs the tower's delicate potions in fresh snow to keep them cold",
+  "disposition": "Longing",
+  "before": "A keeper of a travellers' hut on a high pass",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, flat iron collar sits round his neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "snow-laden pine bough",
+  "keepsake": "an old iron house key on a faded blue ribbon round his wrist",
+  "mark": ""
+ },
+ "thrall-two-handed-heavy-3": {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-3",
+  "name": "Wolfkin gate-guard thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "An unbreakable wolfkin gate guard who fights with a ram-headed maul and quietly lives through each day.",
+  "personality": "enduring, patient, quiet, tough, undemanding",
+  "expression": "tired, steady eyes, a calm closed mouth, level brows",
+  "face": "a rugged, handsome adult wolf's face with dark mahogany fur, a tan muzzle and throat, a broad black nose, steady deep-amber eyes under heavy level brows, upright mahogany ears; short thick silver-grey hair growing out of his crown fur, swept back between the ears",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, dark mahogany fur with a tan furry chest and belly, a thick mahogany tail",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug short trousers cut from an old bone-linen quilted coat, the diamond stitching still showing, one dull-copper patch on the right thigh and both hems frayed, a wide faded-violet sash wound flat under his bare round belly with its ends tucked in; chest, back, arms and lower legs bare, bare paws",
+  "palette": [
+   [
+    "faded violet",
+    "#75668c"
+   ],
+   [
+    "bone linen",
+    "#d3c7aa"
+   ],
+   [
+    "dull copper",
+    "#9a6a4a"
+   ]
+  ],
+  "kit": "a huge long-hafted maul whose striking end is a heavy bronze ram's head with curled horns",
+  "variant": "bronze ram-headed maul",
+  "work": "Animal Handling: herder, carries feed and water to the old oxen every morning without a word",
+  "disposition": "Enduring",
+  "before": "A gate guard who held out through a long siege",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "One thick riveted iron collar closes round his neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "bronze ram-headed maul",
+  "keepsake": "",
+  "mark": ""
+ },
+ "thrall-lightning-3": {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Wolfkin storm-duellist thrall",
+  "archetypeFamily": "rival",
+  "twist": "A proud, rebellious wolfkin storm mage who hurls javelins of lightning and refuses to accept that he lost.",
+  "personality": "defiant, proud, stubborn, competitive, fearless",
+  "expression": "a furious glare, chin high, teeth bared in contempt",
+  "face": "a sharp, strikingly handsome adult wolf's face with copper-red fur, a cream muzzle and throat, blazing emerald-green eyes under slanted dark brows, long white fangs, tall copper ears; wild shoulder-length white hair growing out of his crown fur, its strands lifted by static",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, copper-red fur with a cream furry chest, a bristling copper-red tail with a cream tip",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug short duelling breeches in dull-turquoise and faded-plum stripes, one hem ripped, with a high close waistband whose old-bone lacing has snapped, torn old-bone stockings with faded-plum stripes, one slid down to the ankle, his claws showing through the ragged toes; chest, back, arms and thighs bare",
+  "palette": [
+   [
+    "dull turquoise",
+    "#4f8f8c"
+   ],
+   [
+    "faded plum",
+    "#6d4660"
+   ],
+   [
+    "old bone",
+    "#cfc2a5"
+   ]
+  ],
+  "kit": "a long crackling javelin of pure blue-white lightning, small sparks snapping along its whole length",
+  "variant": "javelin of pure lightning",
+  "work": "Mage: charges the tower's tall copper rods with lightning, determined to outdo every other mage",
+  "disposition": "Defiant",
+  "before": "A champion mage duellist who was captured in an ambush",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark chain loops round each shoulder and through each armpit, taut against his bare chest, meeting at an iron ring between his shoulder blades, with a thick iron cuff on each wrist and a hinged iron collar round his neck.",
+  "jobPiece": "javelin of pure lightning",
+  "keepsake": "",
+  "mark": ""
+ },
+ "thrall-dual-wield-3": {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-3",
+  "name": "Wolfkin fire-watch captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave, protective wolfkin who fights with two blade-edged bucklers and always steps in front of weaker captives.",
+  "personality": "protective, brave, selfless, outspoken, warm",
+  "expression": "firm, fearless stare, brows drawn, mouth set and reassuring",
+  "face": "a noble, handsome adult wolf face with sand-beige fur, a clean white muzzle and white cheeks, steady deep-blue eyes under strong drawn brows, upright sand ears with white inner fur; short thick auburn hair growing out of his crown fur, brushed back between the ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; sand-beige fur, a white furry chest and belly, a bushy sand tail with a white tip",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fire-watch shirt straining over the chest with close breeches",
+  "clothes": "a faded tomato-red wool fire-watch shirt stretched tight over his huge chest and upper arms, its cuffs singed dark, one broad smoke-stained cream band sewn straight across the chest, tucked into close worn-slate breeches with patched knees, a plain slate cloth belt, bare paws",
+  "palette": [
+   [
+    "faded tomato red",
+    "#b5533f"
+   ],
+   [
+    "smoke-stained cream",
+    "#ddcfae"
+   ],
+   [
+    "worn slate",
+    "#59636d"
+   ]
+  ],
+  "kit": "a matched pair of small round iron bucklers with sharpened blade edges and dented centre bosses",
+  "variant": "paired blade-edged bucklers",
+  "disposition": "Protector",
+  "before": "A town fire-watch captain who carried people from burning houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough hemp rope is bound round each of his wrists, with a long slack rope running between them, and a broad flat rawhide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "paired blade-edged iron bucklers",
+  "keepsake": "a small brass whistle on a cord",
+  "work": "Gladiator: shields weaker fighters on the sand and drives attackers back with both bucklers",
+  "mark": ""
+ }
+}
