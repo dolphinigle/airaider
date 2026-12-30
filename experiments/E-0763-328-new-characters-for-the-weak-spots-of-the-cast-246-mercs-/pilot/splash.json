@@ -1,0 +1,80 @@
+{
+ "elf-man/doctor-6": {
+  "id": "doctor-6",
+  "plan": "Boastful doctor bandages a soldier with a swordsman's flourish",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He whips a long linen bandage round a laughing soldier's arm like a duelling sabre, beaming proudly, his face and eyes on the viewer",
+  "place": "On a sunny afternoon, in an old stone coach house lined with cots.",
+  "out": "a gleaming gilded parade cuirass, shut over chest and belly, a mint-green shirt closed to the neck with sleeves rolled to the elbow, a wide royal-blue shoulder sash with rows of plain gold medals, royal-blue breeches, polished tall black boots",
+  "kit": "an open gilded medicine chest of bottles and bandage rolls",
+  "look": "tanned older skin, laugh lines, bright blue eyes, cleft chin, large curled steel-grey moustache, steel-grey hair in a grand swept-back wave",
+  "ears": "pointed ears",
+  "faces": [
+   "a noble, chin-up hero's gaze",
+   "a beaming, moustache-lifting grin",
+   "a puffed-up, red-cheeked huff",
+   "a frozen smile, eyes darting sideways"
+  ]
+ },
+ "wolfkin-woman/athletics-6": {
+  "id": "athletics-6",
+  "plan": "halving a tossed log mid-air, pained by its ugliness",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She sweeps her hatchet sideways through a tossed log, halves flying apart, her pained, haughty face and eyes on the viewer.",
+  "place": "On a crisp autumn morning, in the cobbled back court of an old timber manor.",
+  "out": "a flowing ivory silk shirt with full sleeves, open in a deep V, a laced celadon corset-belt, close-cut black-cherry trousers, polished black-cherry knee boots",
+  "kit": "a gilt-handled steel splitting hatchet, a small neat woodpile",
+  "look": "light olive skin, long loose wavy silver-lilac hair tied over one shoulder with silk ribbon, heavy-lidded grey-violet eyes, slim silver-lilac wolf ears and plumed tail",
+  "faces": [
+   "a pained, delicate frown",
+   "a grudging, heavy-lidded, approving smile",
+   "an icy glare, nostrils flared",
+   "a scandalised gasp, ears flattened"
+  ]
+ },
+ "orc-woman/cooking-6": {
+  "id": "cooking-6",
+  "plan": "Weeping happily through a blizzard of flying onion rings",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She chops a heap of onions at furious speed, rings flying, smiling wobbly through streaming tears, her face and eyes on the viewer.",
+  "place": "On a cool, clear dawn, in an open camp kitchen under a patched canvas awning.",
+  "out": "a loose sky-blue knee-length cook's smock with a wide scooped neck and short sleeves, a frilled white apron tied in a big bow, a large red-onion purple handkerchief tucked in the belt, flat brown leather shoes",
+  "kit": "a broad onion knife and deep two-handled iron pot",
+  "look": "light apple-green skin, pink-tinged nose, fluffy caramel hair in two low, thick bunches, huge wet blue eyes, small rounded tusks, full trembling lower lip",
+  "faces": [
+   "a misty-eyed, trembling little smile",
+   "beaming through happy, streaming tears",
+   "a tearful, puffed-cheek pout",
+   "brimming eyes, wobbling open mouth"
+  ]
+ },
+ "westerner-man/thrall-melee-unorthodox-3": {
+  "id": "thrall-melee-unorthodox-3",
+  "plan": "Wrenching a rival's shield away with his bear trap",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He wrenches away a rival's shield with his swinging bear trap, jaw clenched, face to the viewer, glaring sidelong at the viewer",
+  "place": "At dusk, in falling snow, in a small torchlit arena ringed by spiked timber walls.",
+  "out": "a rust-bitten pewter half-plate embossed with thorn branches, closed armour shut over chest and belly to the throat, one shoulder plate missing, torn raw-red quilted long sleeves, faded mustard wool breeches, dented pewter greaves, scuffed dark boots, a broken gold signet ring on a mustard cord",
+  "res": "a plain riveted iron collar, a rough dark chain looped round each shoulder, and a thick iron manacle on each wrist",
+  "kit": "a great rusted iron bear trap on a long chain",
+  "look": "pale fair skin, long near-black brown hair in one rough braid over the shoulder, dark stubble on a hard square jaw, fierce amber-hazel eyes",
+  "faces": [
+   "sidelong glare, jaw set",
+   "cold, crooked, vengeful smirk",
+   "teeth bared, amber eyes blazing",
+   "glare broken, lips parted"
+  ]
+ }
+}

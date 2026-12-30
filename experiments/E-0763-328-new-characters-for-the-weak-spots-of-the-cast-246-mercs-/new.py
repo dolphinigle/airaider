@@ -72,7 +72,9 @@ def cols(kind):
     else: o += ['"rags, <cut>: idea" or "worn-out, <clothing family>: idea", 8 to 16 words', 'three colours, each "name #rrggbb"', 'restraint weight (none, very light, light, middle, heavy): the pieces in a few words (weight alone for none)', 'keepsake or -', look.replace('; dress culture', ''), 'the weapon, tool of magic, spirit or animal, a few words', 'before: the old life in 4 to 10 plain words, opening with A or An']
     return ' | '.join(o)
 def guide(t, kind, n):
-    q = U.shares(n, kind); fam = q[q.index('Archetype families, the pool'):]; fam = re.sub(r'(?m)^(- [^:\n]+?) [\d.]+:', r'\1:', fam).replace(', with about how many looks,', ' (popular ones may come often, none more than twice here),'); out = ['Bodies, exactly these: ' + U.say(bodies(t, kind)) + '. Give each to the place and person it suits best.', 'Clothes, close to these: ' + '; '.join(f'{k} {v}' for k, v in CLOTH[t][kind].items()) + '.']
+    q = U.shares(max(n, 10), kind) if n < 10 else U.shares(n, kind)  # a few people cannot hold every people of a race
+    if n < 10: q = re.sub(r'(?m)^(Heritage|Skin|Body hair): .*', lambda m: m.group(0) + f' (that is for ten; you make {n}: choose among them, no two alike where it can be)', q)
+    fam = q[q.index('Archetype families, the pool'):]; fam = re.sub(r'(?m)^(- [^:\n]+?) [\d.]+:', r'\1:', fam).replace(', with about how many looks,', ' (popular ones may come often, none more than twice here),'); out = ['Bodies, exactly these: ' + U.say(bodies(t, kind)) + '. Give each to the place and person it suits best.', 'Clothes, close to these: ' + '; '.join(f'{k} {v}' for k, v in CLOTH[t][kind].items()) + '.']
     out += [l for l in q.split('\nArchetype families')[0].splitlines() if re.match(r'(Heritage|Skin|Body hair|Hair:|Head hair)', l)]
     if U.HUM and kind == 'merc': out.append(f'Dress culture: {U.B.OWN[RACE]} on about {round(.55 * n)} of the {n}; the others each in another culture\'s dress, as a traveller, an exile or a fashion, the face still of their own people.')
     if RACE in K.KIN and GEN == 'man': out.append('Kinds of animal, colours, heads and tails: from the agreed mix of section 3, each new man another one than his neighbours. ' + ('Horned dragons here, no crocodile and no T-rex. ' if RACE == 'dragonkin' else 'All furry anthros. ') + 'Nobody new is mature.')
@@ -81,13 +83,13 @@ def guide(t, kind, n):
     return '\n'.join(out + [fam])
 RULES = ('WHO THEY ARE. The personality named for the place comes first: somebody who sees this person for one second, the face, the way of dressing, the plain sentence, says "that is a {x}". It is a personality, never a costume or a job, and never softened until it could be anybody. A dark, cowardly, greedy, vain or weak one is still somebody players love to have: attractive, with style, a villain with charm or a coward one wants to hug. '
          'Then ask how such a person came to this work, and what they would really wear and carry for it. The job shows at a glance. Each race has its own take on a job. Inside a group everybody is another archetype family, silhouette, outfit and weapon or tool variant.\n'
-         'Everyone is a grown, attractive adult, hot but safe for work. Plain, concrete words, never clever or cheesy. Nobody changes shape into an animal, nobody rides, no children and no young animals in any word, no real religion.')
+         'Everyone is a grown, attractive adult, hot but safe for work. Plain, concrete words, never clever or cheesy. Nobody changes shape into an animal, nobody rides, no children and no young animals in any word, no real religion. Nothing that draws a second person or writing: no portrait, mirror, puppet of life size, playing cards, clock or sign.')
 BAD = K.BADW + r'|\b(leather)\b(?=.*restraint)'
 def parse(txt, kind, want):
     out = {}
     for l in txt.replace('\\|', '|').splitlines():
         c = [x.strip() for x in l.strip().strip('|').split('|')]
-        if len(c) == len(COL[kind]) and c[0] in want: x = dict(zip(COL[kind], c)); x['for'] = re.sub(r'^for:\s*', '', x['for'], flags=re.I); 'before' in x and x.update(before=re.sub(r'^before:\s*', '', x['before'])); out[c[0]] = x
+        if len(c) == len(COL[kind]) and c[0] in want: x = dict(zip(COL[kind], c)); x = {k: re.sub(rf'^{k}:\s*', '', v, flags=re.I) for k, v in x.items()}; x['for'] = x['for'].strip('"'); 'before' in x and x.update(before=re.sub(r'^before:\s*', '', x['before'])); out[c[0]] = x
     return out
 MERCS = {}
 def pals(t):
@@ -159,10 +161,11 @@ def draft(t):
                + '\n\nThis is the concept table: one short line a person. Think of the person first: who is this, why would a player love to have ' + ('him' if GEN == 'man' else U.RAW('her')) + ', what is seen first? Give each a build, face, hair, outfit, colours and manner that nobody in the lists has: read every new line against its group, against the same job in the other races, against its archetype family anywhere in the table, against the outfits of both lists, and against the other new lines. Then check the bodies and clothes against the numbers, fix what is off, and write the final lines and nothing after them.\n\n'
                + f'One line per person, in the order of the places, {len(COL[kind])} fields split by " | ", no header, no table rules, no bold:\n{cols(kind)}')
         mend(t, kind, msg, ids, U.tries(lambda: call(kind, msg, ids), f'{t} {kind} draft {n}'))
+LOCK = json.load(open(ME + '/pilot/lines.json')) if os.path.exists(ME + '/pilot/lines.json') else {}  # the drawn pilot: their lines stay
 def remake(t, N, what):
     """{id: note}: those lines made new"""
     for kind in COL:
-        at(t); d = drafts(t); ids = [i for i in d if i in N and kindof(d[i]) == kind]
+        at(t); d = drafts(t); ids = [i for i in d if i in N and kindof(d[i]) == kind and f'{t}/{i}' not in LOCK]
         if not ids: continue
         msg = (scene(t, ids) + f'\n\nTHESE NEW LINES ARE MADE AGAIN, each with what is wrong:\n' + '\n'.join(line(d[i]) + '\n  note: ' + N[i] for i in ids) + '\n\n' + RULES.replace('{x}', 'yandere, or a miser' if kind == 'merc' else 'Snitch, or a Violent one') + '\n\n' + re.search(r'Archetype families, the pool.*', guide(t, kind, len(ids)), re.S).group(0)
                + f'\n\nWrite these lines new, as each note asks. Keep the body and the clothing family, so the counts hold. Where only the outfit repeats, keep the person. A new person is still for the same {"archetype" if kind == "merc" else "disposition"}, with another idea, face, outfit and weapon or tool. Read the new lines against each other and the lists.\nReply with only these {len(ids)} lines, whole, {len(COL[kind])} fields split by " | ", no header, no bold:\n{cols(kind)}')

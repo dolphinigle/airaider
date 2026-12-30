@@ -76,7 +76,12 @@ A divorce needs an opinion below 0.
 
 The designer: "player (avatar) can also get married and player can choose their partner"; "that player (avatar) character should NEVER be participating in a random lover or marriage event".
 
-1. **Never at random.** The avatar never falls in love or marries by the week's roll, and is never cast in an event that makes lovers or is about a couple.
+1. **Never without the player's word.** The avatar becomes somebody's lover or spouse in one way only: the player presses Propose. *How it is kept (Claude's):*
+   - **The week's rolls pass the avatar by:** love after a good meeting, making up, engagement, wedding. Friends and rivals come as for anybody.
+   - **No event casts the avatar in a romance:** none about a couple, none that makes lovers, and none whose story shows the person in love, flirting or with a sweetheart. 230 of the 7,635 events, marked by role ([E-0767](../../experiments/E-0767-which-event-roles-are-romantic-so-that-the-player-s-own-char/README.md) `roles.json`); new events are read the same way. An epithet's own event takes another of its stories.
+   - **The Love Interest and the spouse are kept out of them too,** so nobody else takes them away and no story has them unfaithful.
+   - **What the AI writes** is told that the avatar has no romance, or only the one with their spouse.
+   - **One place in the code sets a romance,** and it refuses the avatar unless it comes from Propose. *Test:* long games played without Propose: the avatar is single in every week.
 2. **Love Interest.** On a merc's card the player names one merc as the avatar's Love Interest. It raises their chemistry and makes the two meet more at the end of the week. *Claude's numbers:* chemistry +5, and one sure meeting every week; an ordinary match is then friends in about 8 weeks, while two people who really clash may never be. One at a time; it can be moved or taken back at any time, at no cost.
 3. **Propose.** Once they are Friends (opinion 20), the button becomes Propose, and it skips straight to the wedding: no lovers, no engagement. *Claude's:* the answer is always yes, and the wedding is the next event in the queue.
 4. **No divorce for the player's couple, for now** ("Lets not implement divorce for now too complicated"; *Claude's reading:* the mercs' own divorce, built in v5, stays).

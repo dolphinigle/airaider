@@ -1,0 +1,35 @@
+"""The tab "New characters" of the page of E-0762 (its page.py calls tab()): the concept table, one card a person."""
+import collections, glob, html, json, os, re
+ME = os.path.dirname(os.path.abspath(__file__)); esc = html.escape
+BODY = {'bara': 'Muscular (bara)', 'musclegut': 'Beefy', 'bear': 'Burly'}
+CSS = '''.pick{display:flex;flex-wrap:wrap;gap:12px 20px;margin:18px 0 0}.pick label{font-weight:700}.pick select{display:block;font:16px "Alegreya Sans",system-ui,sans-serif;min-height:44px;min-width:190px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.n{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 34px}.n article{padding:16px 0;border-bottom:1px solid var(--line)}.n h3{font-size:20px}.n p{margin:5px 0 0}.n .for{color:var(--hot);font-weight:700}.n .d{color:var(--dim);font-size:15px}.n .d b{color:var(--ink)}
+.sw{display:inline-flex;vertical-align:-2px;margin-left:8px}.sw i{width:20px;height:14px;border:1px solid var(--line)}.sum td,.sum th{text-align:right;width:auto!important;padding:6px 10px 6px 0}.sum td:first-child,.sum th:first-child{text-align:left}.scroll{overflow-x:auto}
+.p{display:grid;gap:44px;margin-top:22px}.p article{max-width:1000px}.p img{width:100%}.p h2{border:0;padding:0;margin:12px 0 0}.p .for{color:var(--hot);font-weight:700;margin:4px 0 0}.p p{margin:4px 0 0;max-width:68ch}.p .d{color:var(--dim)}'''
+JS = '''<script>{const q=s=>[...document.querySelectorAll(s)],a=document.getElementById('who'),b=document.getElementById('kind');const go=()=>{let n=0;for(const s of q('#new section[data-t]')){let k=0;for(const c of s.querySelectorAll('article')){c.hidden=!!(b.value&&c.dataset.k!==b.value);k+=!c.hidden}s.hidden=!!(a.value&&s.dataset.t!==a.value)||!k;if(!s.hidden)n+=k}document.getElementById('cnt').textContent=n+' people'};a.onchange=b.onchange=go;go()}</script>'''
+def pilot():
+    import base64, io; from PIL import Image
+    R, S, L = (json.load(open(f'{ME}/pilot/{f}.json')) for f in ('rows', 'splash', 'lines')); o = ''; up = lambda s: s[:1].upper() + s[1:]
+    for i, r in R.items():
+        b = io.BytesIO(); Image.open(f"{ME}/raw/pics/{i.replace('/', '~')}.png").convert('RGB').save(b, 'WEBP', quality=88); l = L[i]
+        o += f'<article><img src="data:image/webp;base64,{base64.b64encode(b.getvalue()).decode()}" alt="Splash and four faces of the {esc(r["name"])}" width="1254" height="1254"><h2>{esc(r["name"])}</h2><p class="for">{"Thrall, " if "before" in l else "Merc, "}{esc(l["for"])}; {BODY.get(l["body"], up(l["body"])).lower()} body</p><p>{esc(r["twist"])}</p><p class="d">{esc(re.sub("^Dynamic action shot: ", "", S[i]["pose"]).rstrip("."))}. {esc(S[i]["place"].rstrip("."))}.</p></article>'
+    return f'<div id="pilot" role="tabpanel" aria-labelledby="t-pilot"><p class="lead">{len(R)} of the 328 new characters, drawn as a trial in the same way as the finished cast: the splash with its four faces (neutral, happy, angry, shocked). The magenta is cut away in the game.</p><div class="p">{o}</div></div>'
+def tab(title, race, groups):
+    """title(group) and race names from page.py; the grades say how the group stands with the new one"""
+    import sys; sys.path.insert(0, ME); import plan
+    gr = json.load(open(ME + '/grades.json')); T = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob(ME + '/tables/*.json') if 'review' not in f}; P = json.load(open(ME + '/places.json')); base = lambda g: {'thrall-melee-natural-or-beast': 'thrall-natural-weapons'}.get(g, g); PL = {p['group'].split('/')[0] + '/' + base(p['group'].split('/')[1]): p['group'] for p in P}
+    names = {f'{r}-{g}': f'{race[r]} {"men" if g == "man" else "women"}' for g in ('man', 'woman') for r in race}; o = ''; N = 0; pc = lambda x: round(100 * x)
+    for t, nm in names.items():
+        o += f'<section data-t="{t}"><h2>{nm}</h2><div class="n">'
+        for i, x in T[t].items():
+            N += 1; k = 'thrall' if 'before' in x else 'merc'; g = PL[t + '/' + i.rsplit('-', 1)[0]]; v = gr[f'{t}/{i}']; sw = ''.join(f'<i style="background:{h}"></i>' for h in re.findall(r'#[0-9a-fA-F]{6}', x['colours'])); fam, _, wear = x['clothing'].partition(':'); up = lambda s: s[:1].upper() + s[1:]
+            o += (f'<article data-k="{k}"><h3>{esc(re.sub("^[^:]*: ", "", title(g)))}{", thrall" if k == "thrall" else ""}</h3><p class="for">{esc(up(x["for"]))}</p><p>{esc(x["who"])}</p><p class="d"><b>{BODY.get(x["body"], up(x["body"]))}.</b> {esc(up(x["look"]))}</p><p class="d"><b>Face:</b> {esc(x["face"])}</p><p class="d"><b>Wears:</b> {esc(wear.strip())}<span class="sw" aria-hidden="true">{sw}</span></p><p class="d"><b>{"Fights with" if k == "thrall" else "Carries"}:</b> {esc(x["variant"])}</p>'
+                  + (f'<p class="d"><b>Before:</b> {esc(x["before"])}</p><p class="d"><b>Held by:</b> {esc(re.sub("^[a-z ]+: ", "", x["restraint"]) if ":" in x["restraint"] else "nothing" if x["restraint"].startswith("none") else x["restraint"])}</p>' if k == 'thrall' else '') + f'<p class="d"><b>Nobody suits:</b> {pc(v["before"])}% of personalities now, {pc(v["after"])}% with this person</p></article>')
+        o += '</div></section>'
+    s = ''
+    for gen, w in (('man', 'Men'), ('woman', 'Women')):
+        B = list(plan.SH[gen]); C = {t: collections.Counter(x['body'] for x in T[t].values()) for t in names if t.endswith('-' + gen)}; tot = sum(C.values(), collections.Counter()); n = sum(tot.values())
+        s += f'<div class="scroll"><table class="sum"><thead><tr><th>{w}</th>' + ''.join(f'<th>{BODY.get(b, b.capitalize()).split(" ")[0]}</th>' for b in B) + '</tr></thead><tbody>' + ''.join(f'<tr><td>{names[t][:names[t].rindex(" ")]}</td>' + ''.join(f'<td>{c[b] or "·"}</td>' for b in B) + '</tr>' for t, c in C.items()) + '<tr><td><b>New, in 100</b></td>' + ''.join(f'<td><b>{100 * tot[b] / n:.0f}</b></td>' for b in B) + '</tr><tr><td>Your locked share</td>' + ''.join(f'<td>{plan.SH[gen][b]:g}</td>' for b in B) + '</tr></tbody></table></div>'
+    A = {k: [v for i, v in gr.items() if ('/thrall-' in i) == (k == 'thrall')] for k in ('merc', 'thrall')}; m = lambda k, f: pc(sum(v[f] for v in A[k]) / len(A[k]))
+    return (f'<p class="lead">{len(A["merc"])} new mercs and {len(A["thrall"])} new thralls, one for each of the groups where the most personalities have no picture that suits them. Under the job stands the personality the person is made for. Nothing is drawn yet. With them, the personalities nobody suits go from {m("merc", "before")}% to {m("merc", "after")}% in these merc groups and from {m("thrall", "before")}% to {m("thrall", "after")}% in these thrall groups.</p>'
+            f'<div class="pick"><label>People<select id="who"><option value="">All</option>' + ''.join(f'<option value="{t}">{nm}</option>' for t, nm in names.items()) + '</select></label><label>Mercs or thralls<select id="kind"><option value="">Both</option><option value="merc">Mercs</option><option value="thrall">Thralls</option></select></label></div><p class="lead" id="cnt" aria-live="polite"></p>' + o + f'<section><h2>Bodies of the new people</h2>{s}</section>')
