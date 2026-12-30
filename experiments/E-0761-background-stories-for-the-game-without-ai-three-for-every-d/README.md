@@ -70,6 +70,10 @@ Verbatim: "ok 2 each is fine then. i think you want to start with a table though
 
 `compare.py Soldier Cook` (Opus low matches the titles). Soldier: 381 titles, 280 of them name a job, 245 of those (88%) are in the new table, 35 missing. Cook: 236, 188, 168 (89%), 20 missing. Up to 170 of the 299 Soldier jobs and 153 of the 252 Cook jobs match no title; many are thin copies of "guard" and "innkeeper". Proposed, not answered yet: every real job of the unit table first, a new one only for a clearly different story, a good job up to about 12 times in a background; Soldier and Cook again that way before the other 36.
 
+## The job table with broader jobs
+
+The designer: "yea i think your list is a bit too specific sometimes" / "wedding guard for example is just wtf". The brief of `jobs.py` now says: a job is what somebody answers when asked what they do; a guard of a museum and of a cheese cellar are both a guard; every real job of the unit table first; nothing odd or modern, no school or orphanage; a good job up to about 15 times. Soldier and Cook again: 103 and 96 different jobs (were 299 and 252), no job twice in a row of the table. Soldier: 39% guards, now the plain ones, and 31 jobs over 15 times (night guard 31, gatekeeper 30). The first versions are in `raw/jobs/v1`. Cook took 233 s, Soldier 122 s, $0.46 to $0.76.
+
 ## Next
 
 The designer's word on the ten. Then the pasts (one call a background and ten archetypes) and the join reasons (100 a call, so that no idea comes back); a reader over all of it for the same idea coming back.

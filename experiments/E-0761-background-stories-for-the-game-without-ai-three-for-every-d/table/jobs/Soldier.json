@@ -1,84 +1,84 @@
 {
 "aesthete": {
 "mw": [
-"museum guard",
-"parade soldier"
+"palace guard",
+"flag mender"
 ],
 "mm": [
-"rose garden guard",
-"trench digger"
+"parade soldier",
+"tomb guard"
 ],
 "cw": [
-"palace halberdier",
-"sewer guard"
+"throne guard",
+"army piper"
 ],
 "cm": [
-"theatre doorman",
-"standard bearer"
+"hussar",
+"trench digger"
 ]
 },
 "affably evil": {
 "mw": [
-"dark tower guard",
-"coach guard"
+"doorkeeper",
+"sharpshooter"
 ],
 "mm": [
-"mansion gatekeeper",
-"fire archer"
+"gambling-house bouncer",
+"officer's aide"
 ],
 "cw": [
-"gambling house bouncer",
-"hostage guard"
+"toll guard",
+"royal bodyguard"
 ],
 "cm": [
-"noble's bodyguard",
-"toll bridge guard"
+"prison gate guard",
+"bugler"
 ]
 },
 "airhead": {
 "mw": [
 "army scout",
-"drawbridge keeper"
+"gatekeeper"
 ],
 "mm": [
-"night watchman",
-"flag signaller"
+"lookout",
+"army drummer"
 ],
 "cw": [
-"orchard guard",
-"cannon loader"
+"kite signaller",
+"treasury guard"
 ],
 "cm": [
-"password sentry",
-"army drummer"
+"night guard",
+"standard-bearer"
 ]
 },
 "aloof prince": {
 "mm": [
-"throne room guard",
-"mountain lookout"
+"honour guard",
+"tavern bouncer"
 ],
 "cm": [
-"honour guard",
-"horse archer"
+"royal double",
+"beacon keeper"
 ]
 },
 "ambitious": {
 "mw": [
-"queen's bodyguard",
-"foot soldier"
+"army recruit",
+"throne guard"
 ],
 "mm": [
-"captain's aide",
-"siege ladder climber"
+"officer's aide",
+"toll guard"
 ],
 "cw": [
-"treasury guard",
-"cavalry soldier"
+"standard-bearer",
+"city guard"
 ],
 "cm": [
-"city gate guard",
-"general's bodyguard"
+"vanguard soldier",
+"doorkeeper"
 ]
 },
 "ancient one": {
@@ -88,351 +88,351 @@
 ],
 "mm": [
 "beacon keeper",
-"shield wall soldier"
+"foot soldier"
 ],
 "cw": [
-"sacred grove guard",
-"chariot driver"
+"temple guard",
+"charioteer"
 ],
 "cm": [
-"ruins guard",
-"pikeman"
+"bridge guard",
+"war-dog handler"
 ]
 },
 "bad boy": {
 "mm": [
-"army deserter",
-"dance hall bouncer"
+"deserter",
+"palace guard"
 ],
 "cm": [
-"wine cellar guard",
-"light cavalry rider"
+"dragoon",
+"gambling-house bouncer"
 ]
 },
 "bard": {
 "mw": [
-"army bugler",
-"tavern bouncer"
+"army piper",
+"night guard"
 ],
 "mm": [
-"army piper",
-"bridge guard"
+"bugler",
+"siege soldier"
 ],
 "cw": [
-"hour caller",
-"marine"
+"army drummer",
+"lookout"
 ],
 "cm": [
-"singer's bodyguard",
-"war horn blower"
+"tavern bouncer",
+"ship's marine"
 ]
 },
 "beast friend": {
 "mw": [
-"mounted scout",
-"stable guard"
+"war-dog handler",
+"forest guard"
 ],
 "mm": [
-"watchdog handler",
-"supply wagon guard"
+"elephant rider",
+"gatekeeper"
 ],
 "cw": [
-"menagerie guard",
-"wolf rider"
+"army mule driver",
+"vineyard guard"
 ],
 "cm": [
-"war elephant rider",
-"forest guard"
+"cavalry soldier",
+"raven keeper"
 ]
 },
 "berserker": {
 "mw": [
 "vanguard soldier",
-"library guard"
+"bell ringer"
 ],
 "mm": [
-"army axeman",
-"hospital guard"
+"shield-wall soldier",
+"vineyard guard"
 ],
 "cw": [
-"shield bearer",
-"temple guard"
+"battering-ram soldier",
+"honour guard"
 ],
 "cm": [
-"battering ram carrier",
-"village watchman"
+"tunnel fighter",
+"village guard"
 ]
 },
 "big brother": {
 "mm": [
-"militia soldier",
-"school gatekeeper"
+"archery teacher",
+"camp guard"
 ],
 "cm": [
-"gun crew soldier",
-"market guard"
+"shield-bearer",
+"village guard"
 ]
 },
 "bimbo": {
 "mw": [
-"ballroom guard",
-"army recruit"
+"parade soldier",
+"harbour guard"
 ],
 "cw": [
-"jewel guard",
-"signal archer"
+"doorkeeper",
+"cannon gunner"
 ]
 },
 "blind loyalist": {
 "mw": [
-"king's bodyguard",
-"rearguard soldier"
+"royal bodyguard",
+"trench digger"
 ],
 "mm": [
-"palace guard",
-"powder carrier"
+"foot soldier",
+"throne guard"
 ],
 "cw": [
-"statue guard",
-"halberdier"
+"household guard",
+"powder carrier"
 ],
 "cm": [
-"fortress guard",
-"armour bearer"
+"rearguard soldier",
+"gatekeeper"
 ]
 },
 "blood knight": {
 "mw": [
-"siege tower soldier",
-"peace talks guard"
-],
-"mm": [
 "lancer",
 "mountain pass guard"
 ],
+"mm": [
+"vanguard soldier",
+"temple guard"
+],
 "cw": [
-"tunnel fighter",
-"arena gatekeeper"
+"ship's marine",
+"border guard"
 ],
 "cm": [
-"grenadier",
-"border guard"
+"halberdier",
+"arena gatekeeper"
 ]
 },
 "blunt": {
 "mw": [
-"shop doorman",
-"crossbow soldier"
+"army scout",
+"doorkeeper"
 ],
 "mm": [
-"envoy's bodyguard",
-"maceman"
+"archery teacher",
+"household guard"
 ],
 "cw": [
-"castle gatekeeper",
-"jungle scout"
+"gatekeeper",
+"mortar gunner"
 ],
 "cm": [
-"courthouse guard",
-"slinger"
+"honour guard",
+"stretcher-bearer"
 ]
 },
 "boisterous bruiser": {
 "mw": [
-"brewery guard",
-"army swordswoman"
+"tavern bouncer",
+"pike soldier"
 ],
 "mm": [
-"harbour guard",
-"trench soldier"
+"battering-ram soldier",
+"harbour guard"
 ],
 "cw": [
-"festival guard",
-"galley soldier"
+"shield-wall soldier",
+"market guard"
 ],
 "cm": [
-"feast hall guard",
-"catapult loader"
+"grenadier",
+"camp guard"
 ]
 },
 "born leader": {
 "mw": [
-"fire lookout",
-"spear soldier"
+"militia soldier",
+"lookout"
 ],
 "mm": [
-"wall defender",
-"pilgrim escort"
+"rearguard soldier",
+"village guard"
 ],
 "cw": [
-"village guard",
-"stretcher bearer"
+"standard-bearer",
+"mine guard"
 ],
 "cm": [
-"drafted soldier",
-"city night patrol"
+"army recruit",
+"mountain scout"
 ]
 },
 "braggart": {
 "mw": [
-"musketeer",
-"granary guard"
+"supply wagon guard",
+"sharpshooter"
 ],
 "mm": [
-"dragon lookout",
-"baggage train guard"
+"hussar",
+"vineyard guard"
 ],
 "cw": [
-"sharpshooter",
-"bathhouse guard"
+"griffin rider",
+"bridge guard"
 ],
 "cm": [
-"griffin rider",
-"tent guard"
+"vanguard soldier",
+"bell ringer"
 ]
 },
 "brainwashed": {
 "mw": [
-"high priest's bodyguard",
-"mine guard"
+"temple guard",
+"foot soldier"
 ],
 "mm": [
-"wizard's tower guard",
-"marching drummer"
+"throne guard",
+"catapult loader"
 ],
 "cw": [
-"shrine guard",
-"javelin thrower"
+"royal double",
+"castle archer"
 ],
 "cm": [
-"dark lord's guard",
-"alarm bell ringer"
+"tomb guard",
+"army drummer"
 ]
 },
 "bully": {
 "mw": [
-"camp guard",
-"customs guard"
+"toll guard",
+"axe soldier"
 ],
 "mm": [
-"inn doorman",
-"reserve soldier"
+"gambling-house bouncer",
+"army recruit"
 ],
 "cw": [
-"toll gate guard",
-"heavy cavalry soldier"
+"market guard",
+"crossbow soldier"
 ],
 "cm": [
-"warehouse guard",
-"army forager"
+"prisoner escort",
+"city guard"
 ]
 },
 "by-the-book": {
 "mw": [
-"powder store guard",
-"palace gatekeeper"
+"treasury guard",
+"signaller"
 ],
 "mm": [
-"armoury guard",
-"harbour lookout"
-],
-"cw": [
-"quarantine guard",
+"gatekeeper",
 "mortar gunner"
 ],
+"cw": [
+"night guard",
+"musketeer"
+],
 "cm": [
-"vault guard",
-"signal tower guard"
+"toll guard",
+"forager"
 ]
 },
 "casanova": {
 "mw": [
-"dragoon",
-"castle guard"
+"hussar",
+"bridge guard"
 ],
 "mm": [
-"garrison soldier",
-"princess's bodyguard"
+"ship's marine",
+"palace guard"
 ],
 "cw": [
-"hussar",
-"vineyard guard"
+"dragoon",
+"night guard"
 ],
 "cm": [
-"ballroom guard",
-"border patrol rider"
+"royal bodyguard",
+"bugler"
 ]
 },
 "chatterbox": {
 "mw": [
-"town gatekeeper",
-"forest scout"
+"night guard",
+"army scout"
 ],
 "mm": [
-"tomb guard",
-"ferry guard"
+"signaller",
+"tomb guard"
 ],
 "cw": [
-"night sentry",
-"coach guard"
+"gatekeeper",
+"sharpshooter"
 ],
 "cm": [
-"flag signaller",
-"museum guard"
+"beacon keeper",
+"pike soldier"
 ]
 },
 "chuunibyou": {
 "mw": [
-"graveyard watch",
-"crossbow soldier"
+"tomb guard",
+"slinger"
 ],
 "mm": [
-"magic gate guard",
-"army recruit"
+"watchtower keeper",
+"crossbow soldier"
 ],
 "cw": [
-"crypt guard",
-"supply wagon guard"
+"night guard",
+"powder carrier"
 ],
 "cm": [
-"haunted house watchman",
-"slinger"
+"volcano watcher",
+"camp guard"
 ]
 },
 "chuunibyou hero": {
 "mw": [
-"dragon lookout",
-"orchard guard"
+"village guard",
+"army recruit"
 ],
 "mm": [
-"village watchman",
-"vanguard soldier"
+"bridge guard",
+"standard-bearer"
 ],
 "cw": [
-"princess's escort",
-"militia soldier"
+"griffin rider",
+"vineyard guard"
 ],
 "cm": [
-"bridge guard",
-"standard bearer"
+"militia soldier",
+"mountain pass guard"
 ]
 },
 "chuunibyou villain": {
 "mw": [
-"dark tower guard",
-"cheese cellar guard"
+"castle wall guard",
+"raven keeper"
 ],
 "mm": [
-"castle night guard",
-"kitchen guard"
+"throne guard",
+"army mule driver"
 ],
 "cw": [
-"dark lord's guard",
-"army drummer"
+"tomb guard",
+"catapult loader"
 ],
 "cm": [
-"ruins guard",
-"festival guard"
+"gatekeeper",
+"bugler"
 ]
 },
 "cloudcuckoolander": {
@@ -441,106 +441,106 @@
 "treasury guard"
 ],
 "mm": [
-"observatory guard",
-"pikeman"
+"kite signaller",
+"city guard"
 ],
 "cw": [
-"treetop lookout",
-"drawbridge keeper"
+"water finder",
+"honour guard"
 ],
 "cm": [
-"kite signaller",
-"wall guard"
+"lookout",
+"tunnel fighter"
 ]
 },
 "consummate professional": {
 "mw": [
-"judge's bodyguard",
-"sniper"
-],
-"mm": [
-"bank guard",
+"bodyguard",
 "cannon gunner"
 ],
+"mm": [
+"sharpshooter",
+"doorkeeper"
+],
 "cw": [
-"embassy guard",
-"army scout"
+"royal bodyguard",
+"signaller"
 ],
 "cm": [
-"night watchman",
-"ballista gunner"
+"castle archer",
+"prisoner escort"
 ]
 },
 "control freak": {
 "mw": [
-"wedding guard",
-"powder store guard"
+"gatekeeper",
+"catapult loader"
 ],
 "mm": [
-"portcullis keeper",
-"parade soldier"
+"officer's aide",
+"harbour guard"
 ],
 "cw": [
-"armoury guard",
-"queen's bodyguard"
+"household guard",
+"army drummer"
 ],
 "cm": [
-"warehouse guard",
-"gun crew soldier"
+"treasury guard",
+"mortar gunner"
 ]
 },
 "cool guy/girl": {
 "mw": [
 "horse archer",
-"gambling house bouncer"
+"gambling-house bouncer"
 ],
 "mm": [
-"rooftop guard",
-"wolf rider"
+"signal archer",
+"bridge guard"
 ],
 "cw": [
-"tightly packed crowd guard",
-"mounted scout"
+"sharpshooter",
+"elephant rider"
 ],
 "cm": [
-"sharpshooter",
-"dance hall bouncer"
+"camel rider",
+"doorkeeper"
 ]
 },
 "country soul": {
 "mw": [
-"grain wagon guard",
-"spear soldier"
+"militia soldier",
+"palace guard"
 ],
 "mm": [
-"field watchman",
-"drafted soldier"
+"vineyard guard",
+"foot soldier"
 ],
 "cw": [
-"village guard",
-"army forager"
+"army mule driver",
+"city guard"
 ],
 "cm": [
-"horse market guard",
-"palace guard"
+"forager",
+"harbour guard"
 ]
 },
 "coward": {
 "mw": [
-"army deserter",
-"wine cellar guard"
+"deserter",
+"watchtower keeper"
 ],
 "mm": [
-"rearguard soldier",
-"library guard"
+"vanguard soldier",
+"tomb guard"
 ],
 "cw": [
-"siege soldier",
-"baggage train guard"
+"shield-bearer",
+"night guard"
 ],
 "cm": [
-"night scout",
-"gatekeeper"
+"bodyguard",
+"powder carrier"
 ]
 },
 "crusader": {
@@ -549,242 +549,242 @@
 "lancer"
 ],
 "mm": [
-"relic guard",
-"foot soldier"
+"pilgrim guard",
+"siege soldier"
 ],
 "cw": [
-"pilgrim escort",
-"halberdier"
+"standard-bearer",
+"bell ringer"
 ],
 "cm": [
-"holy spring guard",
-"siege tower soldier"
+"foot soldier",
+"tavern bouncer"
 ]
 },
 "crybaby": {
 "mw": [
-"funeral guard",
-"shield wall soldier"
+"bugler",
+"border guard"
 ],
 "mm": [
-"wedding guard",
-"trench soldier"
+"stretcher-bearer",
+"honour guard"
 ],
 "cw": [
-"army bugler",
-"city gate guard"
+"shield-wall soldier",
+"harbour guard"
 ],
 "cm": [
-"harbour guard",
-"stretcher bearer"
+"war-dog handler",
+"throne guard"
 ]
 },
 "curmudgeon": {
 "mw": [
-"toll bridge guard",
-"longbow archer"
+"archery teacher",
+"toll guard"
 ],
 "mm": [
-"school gatekeeper",
-"catapult loader"
+"bell ringer",
+"pike soldier"
 ],
 "cw": [
-"museum gatekeeper",
-"cannon loader"
+"gatekeeper",
+"flag mender"
 ],
 "cm": [
-"market guard",
-"maceman"
+"night guard",
+"catapult loader"
 ]
 },
 "cynic": {
 "mw": [
-"tax collector's guard",
-"trench digger"
+"prison gate guard",
+"forager"
 ],
 "mm": [
-"courthouse guard",
-"border soldier"
+"trench digger",
+"royal bodyguard"
 ],
 "cw": [
-"peace talks guard",
-"musketeer"
+"city guard",
+"deserter"
 ],
 "cm": [
-"honour guard",
-"army deserter"
+"foot soldier",
+"pilgrim guard"
 ]
 },
 "daddy": {
 "mm": [
-"shield bearer",
-"monastery gatekeeper"
+"mountain pass guard",
+"war-dog handler"
 ],
 "cm": [
-"hospital guard",
-"heavy cavalry soldier"
+"supply wagon guard",
+"archery teacher"
 ]
 },
 "dandere": {
 "mw": [
-"mountain lookout",
-"shop doorman"
+"beacon keeper",
+"crossbow soldier"
 ],
 "mm": [
-"beacon keeper",
-"singer's bodyguard"
+"night guard",
+"standard-bearer"
 ],
 "cw": [
-"library guard",
-"signal archer"
+"castle archer",
+"doorkeeper"
 ],
 "cm": [
-"mirror signaller",
-"granary guard"
+"raven keeper",
+"palace guard"
 ]
 },
 "deadpan snarker": {
 "mw": [
-"throne room guard",
-"powder carrier"
+"throne guard",
+"trench digger"
 ],
 "mm": [
-"noble's bodyguard",
-"siege soldier"
+"castle wall guard",
+"musketeer"
 ],
 "cw": [
-"theatre doorman",
-"pike soldier"
+"officer's aide",
+"night guard"
 ],
 "cm": [
-"statue guard",
-"marine"
+"bodyguard",
+"siege soldier"
 ]
 },
 "death seeker": {
 "mw": [
-"siege ladder climber",
-"volcano lookout"
+"vanguard soldier",
+"volcano watcher"
 ],
 "mm": [
-"tunnel fighter",
-"quarantine guard"
+"powder carrier",
+"ice wall guard"
 ],
 "cw": [
-"grenadier",
-"sinking dike guard"
+"rearguard soldier",
+"tomb guard"
 ],
 "cm": [
-"royal decoy",
-"avalanche lookout"
+"tunnel fighter",
+"lookout"
 ]
 },
 "delinquent": {
 "mw": [
-"tavern bouncer",
-"army axewoman"
+"army recruit",
+"tavern bouncer"
 ],
 "mm": [
-"army recruit",
-"fish market guard"
+"deserter",
+"market guard"
 ],
 "cw": [
-"dock guard",
-"javelin thrower"
+"slinger",
+"city guard"
 ],
 "cm": [
-"camp guard",
-"light cavalry rider"
+"gambling-house bouncer",
+"trench digger"
 ]
 },
 "deredere": {
 "mw": [
-"city guard",
-"army piper"
+"gatekeeper",
+"army drummer"
 ],
 "mm": [
-"inn doorman",
-"army volunteer"
+"border guard",
+"army piper"
 ],
 "cw": [
-"fairground guard",
-"garrison soldier"
+"village guard",
+"shield-bearer"
 ],
 "cm": [
-"ferry guard",
-"castle trumpeter"
+"tavern bouncer",
+"cavalry soldier"
 ]
 },
 "disciplinarian": {
 "mw": [
-"palace gatekeeper",
-"shield wall soldier"
+"pike soldier",
+"archery teacher"
 ],
 "mm": [
-"fort soldier",
-"treasury guard"
+"shield-wall soldier",
+"city guard"
 ],
 "cw": [
-"night patrol guard",
-"cannon gunner"
+"musketeer",
+"camp guard"
 ],
 "cm": [
-"pikeman",
-"curfew guard"
+"parade soldier",
+"mountain pass guard"
 ]
 },
 "doormat": {
 "mw": [
-"shield carrier",
+"officer's aide",
 "night guard"
 ],
 "mm": [
-"officer's orderly",
-"town gatekeeper"
+"shield-bearer",
+"gatekeeper"
 ],
 "cw": [
-"arrow carrier",
-"manor guard"
+"trench digger",
+"household guard"
 ],
 "cm": [
-"camp sentry",
-"merchant's bodyguard"
+"stretcher-bearer",
+"toll guard"
 ]
 },
 "drunkard": {
 "mw": [
-"brewery guard",
-"signal tower guard"
+"vineyard guard",
+"cannon gunner"
 ],
 "mm": [
-"wine cellar guard",
-"cavalry soldier"
+"tavern bouncer",
+"lookout"
 ],
 "cw": [
-"beer wagon guard",
-"wall archer"
+"harbour guard",
+"army drummer"
 ],
 "cm": [
-"tavern bouncer",
-"harbour lookout"
+"ship's marine",
+"bell ringer"
 ]
 },
 "dumb muscle": {
 "mw": [
-"battering ram carrier",
-"jewel guard"
+"battering-ram soldier",
+"doorkeeper"
 ],
 "mm": [
-"siege tower pusher",
-"scholar's bodyguard"
+"catapult loader",
+"treasury guard"
 ],
 "cw": [
-"portcullis keeper",
-"army axewoman"
+"axe soldier",
+"mine guard"
 ],
 "cm": [
-"catapult loader",
-"museum guard"
+"shield-wall soldier",
+"signaller"
 ]
 },
 "earnest rookie": {
@@ -793,845 +793,845 @@
 "bridge guard"
 ],
 "mm": [
-"militia soldier",
-"castle guard"
+"bugler",
+"castle wall guard"
 ],
 "cw": [
-"army volunteer",
-"watchdog handler"
+"militia soldier",
+"beacon keeper"
 ],
 "cm": [
-"city guard",
-"battlefield runner"
+"foot soldier",
+"royal bodyguard"
 ]
 },
 "empty one": {
 "mw": [
-"crypt guard",
-"sniper"
+"sharpshooter",
+"honour guard"
 ],
 "mm": [
-"palace halberdier",
-"stretcher bearer"
+"tomb guard",
+"stretcher-bearer"
 ],
 "cw": [
-"funeral guard",
-"mortar gunner"
+"bodyguard",
+"siege soldier"
 ],
 "cm": [
-"ice wall guard",
-"actor's bodyguard"
+"prison gate guard",
+"musketeer"
 ]
 },
 "envious one": {
 "mw": [
-"princess's bodyguard",
+"treasury guard",
 "foot soldier"
 ],
 "mm": [
-"mansion guard",
-"army archer"
+"household guard",
+"horse archer"
 ],
 "cw": [
-"ballroom guard",
-"rearguard soldier"
+"parade soldier",
+"gatekeeper"
 ],
 "cm": [
-"bank guard",
-"sword bearer"
+"royal double",
+"castle archer"
 ]
 },
 "femme fatale": {
 "mw": [
-"gambling house bouncer",
-"enemy camp scout"
+"royal bodyguard",
+"deserter"
 ],
 "cw": [
-"king's bodyguard",
-"carriage escort"
+"gambling-house bouncer",
+"army scout"
 ]
 },
 "flatterer": {
 "mw": [
-"queen's bodyguard",
-"camp guard"
+"throne guard",
+"officer's aide"
 ],
 "mm": [
-"general's bodyguard",
-"toll gate guard"
+"doorkeeper",
+"hussar"
 ],
 "cw": [
-"captain's aide",
-"theatre doorman"
+"palace guard",
+"army piper"
 ],
 "cm": [
-"throne room guard",
-"drafted soldier"
+"bodyguard",
+"toll guard"
 ]
 },
 "foodie": {
 "mw": [
-"kitchen guard",
-"desert scout"
+"forager",
+"palace guard"
 ],
 "mm": [
-"army forager",
-"feast hall guard"
+"supply wagon guard",
+"bodyguard"
 ],
 "cw": [
-"fish market guard",
-"fort soldier"
+"market guard",
+"ship's marine"
 ],
 "cm": [
-"cheese cellar guard",
-"mounted scout"
+"vineyard guard",
+"army scout"
 ]
 },
 "free spirit": {
 "mw": [
-"mountain scout",
-"vault guard"
+"kite signaller",
+"prison gate guard"
 ],
 "mm": [
-"light cavalry rider",
-"lighthouse road guard"
+"desert scout",
+"castle wall guard"
 ],
 "cw": [
-"army deserter",
-"coast lookout"
+"deserter",
+"forest guard"
 ],
 "cm": [
-"griffin rider",
-"fortress guard"
+"camel rider",
+"beacon keeper"
 ]
 },
 "freeloader": {
 "mw": [
-"feast hall guard",
-"supply soldier"
+"camp guard",
+"bugler"
 ],
 "mm": [
-"garrison soldier",
-"bakery guard"
+"forager",
+"palace guard"
 ],
 "cw": [
-"inn doorman",
-"baggage train guard"
+"tavern bouncer",
+"army recruit"
 ],
 "cm": [
-"noble's bodyguard",
-"beer wagon guard"
+"market guard",
+"militia soldier"
 ]
 },
 "gambler": {
 "mw": [
-"pay chest guard",
-"dragoon"
+"gambling-house bouncer",
+"tunnel fighter"
 ],
 "mm": [
-"gambler's bodyguard",
-"siege ladder climber"
+"mortar gunner",
+"treasury guard"
 ],
 "cw": [
-"horse race guard",
-"musketeer"
+"ship's gunner",
+"night guard"
 ],
 "cm": [
-"night sentry",
-"cavalry soldier"
+"cavalry scout",
+"arena gatekeeper"
 ]
 },
 "genius": {
 "mw": [
-"cannon gunner",
-"scroll vault guard"
+"signaller",
+"city guard"
 ],
 "mm": [
-"signal tower guard",
-"foot soldier"
+"mortar gunner",
+"night guard"
 ],
 "cw": [
-"mirror signaller",
-"gatekeeper"
+"catapult loader",
+"weather scout"
 ],
 "cm": [
-"ballista gunner",
-"library guard"
+"trench digger",
+"officer's aide"
 ]
 },
 "genki": {
 "mw": [
-"battlefield runner",
-"statue guard"
+"cavalry scout",
+"bell ringer"
 ],
 "mm": [
 "army drummer",
-"wall patrol guard"
+"throne guard"
 ],
 "cw": [
-"alarm bell ringer",
-"ski scout"
+"mountain scout",
+"tomb guard"
 ],
 "cm": [
-"festival guard",
-"vanguard soldier"
+"javelin thrower",
+"fire lookout"
 ]
 },
 "gentle giant": {
 "mw": [
-"shield bearer",
-"glass market guard"
+"shield-bearer",
+"vineyard guard"
 ],
 "mm": [
-"city gate guard",
-"powder carrier"
+"gatekeeper",
+"stretcher-bearer"
 ],
 "cw": [
-"drawbridge keeper",
-"singer's bodyguard"
+"elephant rider",
+"royal bodyguard"
 ],
 "cm": [
-"war elephant rider",
-"hospital gatekeeper"
+"battering-ram soldier",
+"forest guard"
 ]
 },
 "gentleman": {
 "mm": [
-"embassy guard",
-"lancer"
+"musketeer",
+"tavern bouncer"
 ],
 "cm": [
-"royal escort",
-"musketeer"
+"lancer",
+"doorkeeper"
 ]
 },
 "glutton": {
 "mw": [
-"granary guard",
-"siege soldier"
+"supply wagon guard",
+"castle archer"
 ],
 "mm": [
-"kitchen guard",
-"mountain soldier"
+"forager",
+"tower guard"
 ],
 "cw": [
-"smokehouse guard",
-"marine"
+"vineyard guard",
+"siege soldier"
 ],
 "cm": [
-"orchard guard",
-"supply soldier"
+"market guard",
+"army mule driver"
 ]
 },
 "grump": {
 "mw": [
-"night fire watch",
-"trench soldier"
+"fire lookout",
+"stretcher-bearer"
 ],
 "mm": [
 "bridge guard",
-"stable guard"
+"army mule driver"
 ],
 "cw": [
-"market guard",
-"gun crew soldier"
+"bell ringer",
+"pike soldier"
 ],
 "cm": [
-"village gatekeeper",
-"rearguard soldier"
+"ice wall guard",
+"flag mender"
 ]
 },
 "gyaru": {
 "mw": [
-"dance hall bouncer",
-"standard bearer"
+"honour guard",
+"ship's marine"
 ],
 "cw": [
-"bathhouse guard",
-"parade soldier"
+"parade soldier",
+"gambling-house bouncer"
 ]
 },
 "hajidere": {
 "mw": [
-"honour guard",
-"crossbow soldier"
+"standard-bearer",
+"watchtower keeper"
 ],
 "mm": [
-"prince's bodyguard",
-"horn blower"
+"honour guard",
+"slinger"
 ],
 "cw": [
-"palace archer",
-"shrine guard"
+"archery teacher",
+"border guard"
 ],
 "cm": [
-"wedding guard",
-"army scout"
+"royal bodyguard",
+"army piper"
 ]
 },
 "haunted veteran": {
 "mw": [
-"trench soldier",
-"orchard guard"
+"siege soldier",
+"beacon keeper"
 ],
 "mm": [
-"shield wall soldier",
-"night watchman"
+"cannon gunner",
+"vineyard guard"
 ],
 "cw": [
-"siege soldier",
-"abbey gatekeeper"
+"stretcher-bearer",
+"night guard"
 ],
 "cm": [
-"cannon gunner",
-"graveyard watchman"
+"tunnel fighter",
+"temple guard"
 ]
 },
 "heartless sellsword": {
 "mw": [
-"merchant's bodyguard",
-"halberdier"
+"bodyguard",
+"crossbow soldier"
 ],
 "mm": [
-"tax collector's guard",
-"army deserter"
+"toll guard",
+"grenadier"
 ],
 "cw": [
-"gold mine guard",
-"sniper"
+"mine guard",
+"dragoon"
 ],
 "cm": [
-"warehouse guard",
-"horse archer"
+"deserter",
+"treasury guard"
 ]
 },
 "hero worshipper": {
 "mw": [
-"armour bearer",
-"tournament guard"
+"shield-bearer",
+"arena gatekeeper"
 ],
 "mm": [
-"general's bodyguard",
-"army volunteer"
+"officer's aide",
+"castle archer"
 ],
 "cw": [
-"sword bearer",
-"city guard"
+"bugler",
+"royal bodyguard"
 ],
 "cm": [
-"captain's aide",
-"statue guard"
+"army recruit",
+"tomb guard"
 ]
 },
 "himbo": {
 "mm": [
-"battering ram carrier",
-"bathhouse guard"
+"battering-ram soldier",
+"honour guard"
 ],
 "cm": [
-"parade soldier",
-"drawbridge keeper"
+"standard-bearer",
+"coast guard"
 ]
 },
 "himedere": {
 "mw": [
-"princess's bodyguard",
-"camp sentry"
+"throne guard",
+"camp guard"
 ],
 "cw": [
-"royal decoy",
-"toll bridge guard"
+"royal double",
+"trench digger"
 ]
 },
 "hinedere": {
 "mw": [
-"palace guard",
-"stretcher bearer"
+"prison gate guard",
+"stretcher-bearer"
 ],
 "mm": [
-"courthouse guard",
-"sharpshooter"
+"mountain pass guard",
+"musketeer"
 ],
 "cw": [
-"tower guard",
-"militia soldier"
+"city guard",
+"longbow archer"
 ],
 "cm": [
-"bread line guard",
-"lancer"
+"night guard",
+"rearguard soldier"
 ]
 },
 "honor-bound": {
 "mw": [
-"mountain pass guard",
-"standard bearer"
+"bridge guard",
+"royal bodyguard"
 ],
 "mm": [
 "tomb guard",
-"rearguard soldier"
+"standard-bearer"
 ],
 "cw": [
-"hostage guard",
-"beacon keeper"
+"rearguard soldier",
+"temple guard"
 ],
 "cm": [
-"king's bodyguard",
-"border soldier"
+"prisoner escort",
+"beacon keeper"
 ]
 },
 "hot-blooded": {
 "mw": [
-"vanguard soldier",
-"fire lookout"
+"grenadier",
+"village guard"
 ],
 "mm": [
-"wall defender",
-"festival guard"
+"cavalry soldier",
+"fire lookout"
 ],
 "cw": [
-"cavalry soldier",
-"tavern bouncer"
+"vanguard soldier",
+"city guard"
 ],
 "cm": [
-"siege ladder climber",
-"harbour guard"
+"standard-bearer",
+"volcano watcher"
 ]
 },
 "hothead": {
 "mw": [
-"grenadier",
-"market guard"
+"powder carrier",
+"gatekeeper"
 ],
 "mm": [
-"powder store guard",
-"army swordsman"
+"dragoon",
+"honour guard"
 ],
 "cw": [
-"inn doorman",
-"mortar gunner"
+"tavern bouncer",
+"cannon gunner"
 ],
 "cm": [
-"queue guard",
-"army axeman"
+"market guard",
+"crossbow soldier"
 ]
 },
 "ice queen/king": {
 "mw": [
 "ice wall guard",
-"envoy's bodyguard"
+"horse archer"
 ],
 "mm": [
-"palace gatekeeper",
-"snow scout"
+"palace guard",
+"sharpshooter"
 ],
 "cw": [
-"treasury guard",
-"longbow archer"
+"mountain pass guard",
+"parade soldier"
 ],
 "cm": [
-"jewel guard",
-"hill lookout"
+"castle archer",
+"gambling-house bouncer"
 ]
 },
 "idealist": {
 "mw": [
-"peace talks guard",
-"army volunteer"
+"city guard",
+"standard-bearer"
 ],
 "mm": [
-"city gate guard",
-"flag signaller"
+"militia soldier",
+"prison gate guard"
 ],
 "cw": [
-"hospital guard",
-"border guard"
+"border guard",
+"stretcher-bearer"
 ],
 "cm": [
-"school gatekeeper",
-"foot soldier"
+"deserter",
+"toll guard"
 ]
 },
 "innocent": {
 "mw": [
-"town gatekeeper",
-"drafted soldier"
+"gatekeeper",
+"army recruit"
 ],
 "mm": [
-"vault guard",
-"army piper"
+"gambling-house bouncer",
+"forager"
 ],
 "cw": [
-"gambling house bouncer",
-"arrow carrier"
+"treasury guard",
+"army piper"
 ],
 "cm": [
-"sacred grove guard",
-"army recruit"
+"prison gate guard",
+"raven keeper"
 ]
 },
 "inudere": {
 "mw": [
-"queen's bodyguard",
-"watchdog handler"
+"officer's aide",
+"harbour guard"
 ],
 "mm": [
-"officer's orderly",
-"castle gatekeeper"
+"bodyguard",
+"war-dog handler"
 ],
 "cw": [
-"noble's bodyguard",
-"battlefield runner"
+"household guard",
+"slinger"
 ],
 "cm": [
-"night patrol guard",
-"shield carrier"
+"shield-bearer",
+"city guard"
 ]
 },
 "jaded": {
 "mw": [
-"magic gate guard",
-"pike soldier"
+"palace guard",
+"trench digger"
 ],
 "mm": [
-"museum guard",
-"siege soldier"
+"arena gatekeeper",
+"foot soldier"
 ],
 "cw": [
-"dragon lookout",
-"coach guard"
+"griffin rider",
+"toll guard"
 ],
 "cm": [
-"wizard's tower guard",
-"garrison soldier"
+"cannon gunner",
+"temple guard"
 ]
 },
 "jerk": {
 "mw": [
-"ballroom guard",
-"wall archer"
+"doorkeeper",
+"archery teacher"
 ],
 "mm": [
-"theatre doorman",
-"camp guard"
+"border guard",
+"hussar"
 ],
 "cw": [
-"shop doorman",
-"dragoon"
+"castle wall guard",
+"musketeer"
 ],
 "cm": [
-"customs guard",
-"spearman"
+"tavern bouncer",
+"signaller"
 ]
 },
 "joker": {
 "mw": [
-"night sentry",
-"catapult loader"
+"foot soldier",
+"throne guard"
 ],
 "mm": [
-"trench soldier",
-"throne room guard"
+"bugler",
+"tomb guard"
 ],
 "cw": [
-"funeral guard",
-"army bugler"
+"catapult loader",
+"camp guard"
 ],
 "cm": [
-"fairground guard",
-"cannon loader"
+"stretcher-bearer",
+"night guard"
 ]
 },
 "kamidere": {
 "mw": [
 "temple guard",
-"chariot archer"
+"charioteer"
 ],
 "mm": [
-"shrine guard",
-"heavy cavalry soldier"
+"royal double",
+"bridge guard"
 ],
 "cw": [
-"relic guard",
-"griffin rider"
+"honour guard",
+"forager"
 ],
 "cm": [
-"high priest's bodyguard",
-"war horn blower"
+"griffin rider",
+"doorkeeper"
 ]
 },
 "kanedere": {
 "mw": [
-"pay chest guard",
-"ferry guard"
+"treasury guard",
+"bodyguard"
 ],
 "mm": [
-"toll gate guard",
-"merchant's bodyguard"
+"toll guard",
+"ship's marine"
 ],
 "cw": [
-"bank guard",
-"mounted escort"
+"gambling-house bouncer",
+"crossbow soldier"
 ],
 "cm": [
-"treasure wagon guard",
-"mine guard"
+"supply wagon guard",
+"army recruit"
 ]
 },
 "kekkondere": {
 "mw": [
-"wedding guard",
-"forest scout"
-],
-"mm": [
-"village watchman",
-"royal escort"
-],
-"cw": [
-"castle guard",
+"palace guard",
 "signal archer"
 ],
+"mm": [
+"household guard",
+"cavalry soldier"
+],
+"cw": [
+"bodyguard",
+"beacon keeper"
+],
 "cm": [
-"prince's bodyguard",
-"supply wagon guard"
+"bridge guard",
+"army drummer"
 ]
 },
 "klutz": {
 "mw": [
-"glass market guard",
-"standard bearer"
+"catapult loader",
+"honour guard"
 ],
 "mm": [
 "powder carrier",
-"library guard"
+"palace guard"
 ],
 "cw": [
-"army drummer",
-"crown jewel guard"
+"pike soldier",
+"treasury guard"
 ],
 "cm": [
-"portcullis keeper",
-"night scout"
+"standard-bearer",
+"watchtower keeper"
 ]
 },
 "knight in shining armor": {
 "mw": [
 "village guard",
-"lancer"
+"cavalry soldier"
 ],
 "mm": [
-"princess's bodyguard",
-"bridge guard"
+"pilgrim guard",
+"halberdier"
 ],
 "cw": [
-"road guard",
-"shield bearer"
+"royal bodyguard",
+"bridge guard"
 ],
 "cm": [
-"pilgrim escort",
-"wall defender"
+"city guard",
+"lancer"
 ]
 },
 "knight templar": {
 "mw": [
-"temple gatekeeper",
-"city night patrol"
+"prisoner escort",
+"temple guard"
 ],
 "mm": [
-"judge's bodyguard",
-"vanguard soldier"
+"city guard",
+"siege soldier"
 ],
 "cw": [
-"curfew guard",
-"crossbow soldier"
+"border guard",
+"sharpshooter"
 ],
 "cm": [
-"relic guard",
-"border patrol rider"
+"market guard",
+"foot soldier"
 ]
 },
 "know-it-all": {
 "mw": [
-"museum guard",
-"gun crew soldier"
+"weather scout",
+"castle wall guard"
 ],
 "mm": [
-"scholar's bodyguard",
-"mountain scout"
+"archery teacher",
+"toll guard"
 ],
 "cw": [
-"weather scout",
-"palace halberdier"
+"mortar gunner",
+"gatekeeper"
 ],
 "cm": [
-"army recruit",
-"courthouse guard"
+"signaller",
+"palace guard"
 ]
 },
 "kuudere": {
 "mw": [
-"snow scout",
-"actor's bodyguard"
+"longbow archer",
+"camp guard"
 ],
 "mm": [
-"night watchman",
-"longbowman"
+"bodyguard",
+"mountain scout"
 ],
 "cw": [
-"sniper",
-"stable guard"
+"ice wall guard",
+"war-dog handler"
 ],
 "cm": [
-"camp sentry",
-"tower archer"
+"night guard",
+"sharpshooter"
 ]
 },
 "laid-back": {
 "mw": [
-"river guard",
-"reserve soldier"
+"vineyard guard",
+"ship's marine"
 ],
 "mm": [
-"orchard guard",
-"alarm bell ringer"
+"lookout",
+"elephant rider"
 ],
 "cw": [
-"hill lookout",
-"tavern bouncer"
+"bridge guard",
+"siege soldier"
 ],
 "cm": [
-"vineyard guard",
-"marine"
+"fire lookout",
+"parade soldier"
 ]
 },
 "lecher": {
 "mw": [
-"bathhouse guard",
-"garrison soldier"
+"camp guard",
+"army drummer"
 ],
 "mm": [
-"dance hall bouncer",
-"tower lookout"
+"palace guard",
+"lookout"
 ],
 "cw": [
-"theatre doorman",
-"army swordswoman"
+"gatekeeper",
+"hussar"
 ],
 "cm": [
-"palace garden guard",
-"cavalry soldier"
+"tavern bouncer",
+"watchtower keeper"
 ]
 },
 "lone wolf": {
 "mw": [
-"mountain lookout",
-"army scout"
+"mountain scout",
+"bodyguard"
 ],
 "mm": [
 "beacon keeper",
-"shield wall soldier"
+"shield-wall soldier"
 ],
 "cw": [
-"border guard",
-"army deserter"
+"army scout",
+"tower guard"
 ],
 "cm": [
-"wolf rider",
-"ruins guard"
+"border guard",
+"sharpshooter"
 ]
 },
 "loose cannon": {
 "mw": [
-"cannon gunner",
-"bank guard"
+"mortar gunner",
+"bodyguard"
 ],
 "mm": [
 "grenadier",
-"embassy guard"
+"bell ringer"
 ],
 "cw": [
-"fire archer",
-"granary guard"
+"dragoon",
+"treasury guard"
 ],
 "cm": [
-"mortar gunner",
-"wedding guard"
+"city guard",
+"charioteer"
 ]
 },
 "loyal retainer": {
 "mw": [
-"house guard",
-"sword bearer"
+"household guard",
+"standard-bearer"
 ],
 "mm": [
-"king's bodyguard",
-"mounted scout"
+"royal bodyguard",
+"rearguard soldier"
 ],
 "cw": [
-"queen's bodyguard",
-"castle gatekeeper"
+"officer's aide",
+"castle wall guard"
 ],
 "cm": [
-"armour bearer",
-"mansion guard"
+"throne guard",
+"horse archer"
 ]
 },
 "lusty": {
 "mw": [
-"feast hall guard",
-"hussar"
+"tavern bouncer",
+"cavalry soldier"
 ],
 "mm": [
-"brewery guard",
-"pikeman"
+"vineyard guard",
+"army piper"
 ],
 "cw": [
-"wine cellar guard",
-"horse archer"
+"ship's marine",
+"palace guard"
 ],
 "cm": [
-"inn doorman",
-"galley soldier"
+"grenadier",
+"harbour guard"
 ]
 },
 "mad scientist": {
 "mw": [
-"powder store guard",
-"lightning tower guard"
+"cannon gunner",
+"night guard"
 ],
 "mm": [
-"cannon loader",
-"observatory guard"
+"volcano watcher",
+"powder carrier"
 ],
 "cw": [
-"laboratory guard",
-"grenade thrower"
+"fire lookout",
+"grenadier"
 ],
 "cm": [
-"ballista gunner",
-"volcano lookout"
+"mortar gunner",
+"tomb guard"
 ]
 },
 "manipulator": {
 "mw": [
-"envoy's bodyguard",
-"camp guard"
+"officer's aide",
+"gatekeeper"
 ],
 "mm": [
-"palace gatekeeper",
-"enemy camp scout"
+"royal bodyguard",
+"forager"
 ],
 "cw": [
-"princess's escort",
-"city guard"
+"royal double",
+"prison gate guard"
 ],
 "cm": [
-"gambling house bouncer",
-"captain's aide"
+"doorkeeper",
+"army scout"
 ]
 },
 "masochist": {
 "mw": [
-"shield bearer",
+"shield-wall soldier",
 "ice wall guard"
 ],
 "mm": [
@@ -1639,1214 +1639,1214 @@
 "tavern bouncer"
 ],
 "cw": [
-"battering ram carrier",
-"rooftop guard"
+"vanguard soldier",
+"throne guard"
 ],
 "cm": [
-"siege ladder climber",
-"tunnel guard"
+"shield-bearer",
+"mountain pass guard"
 ]
 },
 "mercenary professional": {
 "mw": [
-"merchant's bodyguard",
-"ballista gunner"
+"siege soldier",
+"supply wagon guard"
 ],
 "mm": [
-"harbour guard",
-"musketeer"
+"ship's gunner",
+"bodyguard"
 ],
 "cw": [
-"treasure wagon guard",
-"halberdier"
+"castle archer",
+"deserter"
 ],
 "cm": [
-"singer's bodyguard",
-"sharpshooter"
+"crossbow soldier",
+"gambling-house bouncer"
 ]
 },
 "miser": {
 "mw": [
-"treasury guard",
-"supply soldier"
+"toll guard",
+"foot soldier"
 ],
 "mm": [
-"toll bridge guard",
-"arrow carrier"
+"treasury guard",
+"flag mender"
 ],
 "cw": [
-"pay chest guard",
-"night fire watch"
+"night guard",
+"forager"
 ],
 "cm": [
-"warehouse guard",
-"army forager"
+"camp guard",
+"sharpshooter"
 ]
 },
 "mood swinger": {
 "mw": [
-"army bugler",
-"city gate guard"
+"army drummer",
+"gatekeeper"
 ],
 "mm": [
-"festival guard",
-"rearguard soldier"
+"weather scout",
+"tavern bouncer"
 ],
 "cw": [
-"storm lookout",
-"ballroom guard"
+"bugler",
+"bridge guard"
 ],
 "cm": [
-"funeral guard",
-"light cavalry rider"
+"cavalry soldier",
+"bell ringer"
 ]
 },
 "mysterious": {
 "mw": [
-"masked bodyguard",
-"forest scout"
+"tomb guard",
+"deserter"
 ],
 "mm": [
-"crypt guard",
-"ferry guard"
+"night guard",
+"camel rider"
 ],
 "cw": [
-"magic gate guard",
-"royal decoy"
+"watchtower keeper",
+"royal bodyguard"
 ],
 "cm": [
-"night patrol guard",
-"desert scout"
+"jungle scout",
+"gatekeeper"
 ]
 },
 "narcissist": {
 "mw": [
-"parade soldier",
-"mirror signaller"
+"royal double",
+"archery teacher"
 ],
 "mm": [
-"honour guard",
-"chariot driver"
+"parade soldier",
+"watchtower keeper"
 ],
 "cw": [
-"standard bearer",
-"jewel guard"
+"standard-bearer",
+"tomb guard"
 ],
 "cm": [
-"palace guard",
-"fairground guard"
+"honour guard",
+"tunnel fighter"
 ]
 },
 "nemuidere": {
 "mw": [
-"night sentry",
-"coach guard"
+"night guard",
+"crossbow soldier"
 ],
 "mm": [
-"museum guard",
-"treetop lookout"
+"household guard",
+"signaller"
 ],
 "cw": [
-"library guard",
-"beacon keeper"
+"lookout",
+"elephant rider"
 ],
 "cm": [
-"bedchamber guard",
-"siege soldier"
+"throne guard",
+"supply wagon guard"
 ]
 },
 "nerd": {
 "mw": [
-"scroll vault guard",
-"pike soldier"
-],
-"mm": [
-"dragon lookout",
-"drafted soldier"
-],
-"cw": [
-"menagerie guard",
+"tomb guard",
 "cannon gunner"
 ],
+"mm": [
+"kite signaller",
+"bridge guard"
+],
+"cw": [
+"raven keeper",
+"castle wall guard"
+],
 "cm": [
-"tomb guard",
-"flag signaller"
+"flag mender",
+"weather scout"
 ]
 },
 "nervous wreck": {
 "mw": [
-"alarm bell ringer",
-"haunted house guard"
+"powder carrier",
+"fire lookout"
 ],
 "mm": [
-"powder carrier",
-"vault guard"
+"bodyguard",
+"lookout"
 ],
 "cw": [
-"bridge guard",
-"trench soldier"
+"army recruit",
+"volcano watcher"
 ],
 "cm": [
-"flood lookout",
-"general's bodyguard"
+"night guard",
+"mortar gunner"
 ]
 },
 "nice guy/girl": {
 "mw": [
-"hospital guard",
-"militia soldier"
+"stretcher-bearer",
+"city guard"
 ],
 "mm": [
-"village gatekeeper",
-"stretcher bearer"
+"village guard",
+"army mule driver"
 ],
 "cw": [
-"market guard",
-"pilgrim escort"
+"pilgrim guard",
+"foot soldier"
 ],
 "cm": [
-"school gatekeeper",
-"foot soldier"
+"gatekeeper",
+"army drummer"
 ]
 },
 "obsessive": {
 "mw": [
 "sharpshooter",
-"relic guard"
+"bell ringer"
 ],
 "mm": [
-"signal tower guard",
-"wall patrol guard"
+"raven keeper",
+"treasury guard"
 ],
 "cw": [
-"palace archer",
-"armoury guard"
+"signal archer",
+"beacon keeper"
 ],
 "cm": [
-"avalanche lookout",
-"drum signaller"
+"catapult loader",
+"royal bodyguard"
 ]
 },
 "ojou-sama": {
 "mw": [
-"wall defender",
-"embassy guard"
+"rearguard soldier",
+"honour guard"
 ],
 "cw": [
-"heavy cavalry soldier",
-"village guard"
+"lancer",
+"camp guard"
 ]
 },
 "old hand": {
 "mw": [
-"shield wall soldier",
-"toll gate guard"
+"shield-wall soldier",
+"night guard"
 ],
 "mm": [
-"catapult loader",
-"night watchman"
+"archery teacher",
+"border guard"
 ],
 "cw": [
-"longbow archer",
-"castle guard"
+"siege soldier",
+"village guard"
 ],
 "cm": [
-"pikeman",
-"harbour lookout"
+"pike soldier",
+"beacon keeper"
 ]
 },
 "onee-san": {
 "mw": [
-"tavern bouncer",
-"horse archer"
+"archery teacher",
+"doorkeeper"
 ],
 "cw": [
-"bathhouse guard",
-"garrison soldier"
+"camp guard",
+"ship's gunner"
 ]
 },
 "opportunist": {
 "mw": [
-"customs guard",
-"army deserter"
+"deserter",
+"market guard"
 ],
 "mm": [
-"city gate guard",
-"baggage train guard"
+"toll guard",
+"siege soldier"
 ],
 "cw": [
-"gambler's bodyguard",
-"army scout"
+"forager",
+"royal bodyguard"
 ],
 "cm": [
-"noble's bodyguard",
-"army volunteer"
+"harbour guard",
+"officer's aide"
 ]
 },
 "outsider": {
 "mw": [
-"town gatekeeper",
-"camel rider"
+"jungle scout",
+"palace guard"
 ],
 "mm": [
-"jungle scout",
-"theatre doorman"
+"ice wall guard",
+"market guard"
 ],
 "cw": [
-"throne room guard",
-"slinger"
+"desert scout",
+"honour guard"
 ],
 "cm": [
-"embassy guard",
-"ski scout"
+"city guard",
+"elephant rider"
 ]
 },
 "paper tiger": {
 "mw": [
-"shop doorman",
-"vanguard soldier"
+"tavern bouncer",
+"castle wall guard"
 ],
 "mm": [
-"dark tower guard",
-"army axeman"
+"bodyguard",
+"vanguard soldier"
 ],
 "cw": [
-"gatekeeper",
-"war horn blower"
+"toll guard",
+"shield-wall soldier"
 ],
 "cm": [
-"tavern bouncer",
-"grenadier"
+"mountain pass guard",
+"bugler"
 ]
 },
 "paranoid": {
 "mw": [
-"king's bodyguard",
-"camp sentry"
+"treasury guard",
+"army scout"
 ],
 "mm": [
-"bank guard",
-"tunnel guard"
+"royal bodyguard",
+"watchtower keeper"
 ],
 "cw": [
-"vault guard",
-"forest scout"
+"gatekeeper",
+"tunnel fighter"
 ],
 "cm": [
-"portcullis keeper",
-"coast lookout"
+"border guard",
+"royal double"
 ]
 },
 "penitent": {
 "mw": [
-"abbey gatekeeper",
-"fire archer"
+"pilgrim guard",
+"deserter"
 ],
 "mm": [
-"graveyard watchman",
-"siege soldier"
+"stretcher-bearer",
+"temple guard"
 ],
 "cw": [
-"hospital guard",
-"army deserter"
+"tomb guard",
+"crossbow soldier"
 ],
 "cm": [
-"holy spring guard",
-"cannon gunner"
+"bell ringer",
+"siege soldier"
 ]
 },
 "perfectionist": {
 "mw": [
-"palace archer",
-"treasury guard"
+"flag mender",
+"castle archer"
 ],
 "mm": [
 "parade soldier",
-"wall patrol guard"
+"beacon keeper"
 ],
 "cw": [
 "honour guard",
-"mortar gunner"
+"catapult loader"
 ],
 "cm": [
-"sniper",
-"royal kitchen guard"
+"bugler",
+"treasury guard"
 ]
 },
 "proud warrior": {
 "mw": [
-"army swordswoman",
-"mountain pass guard"
+"halberdier",
+"bridge guard"
 ],
 "mm": [
 "lancer",
-"tournament guard"
+"mountain pass guard"
 ],
 "cw": [
-"halberdier",
-"queen's bodyguard"
+"vanguard soldier",
+"doorkeeper"
 ],
 "cm": [
-"vanguard soldier",
-"bridge guard"
+"horse archer",
+"royal bodyguard"
 ]
 },
 "psycho": {
 "mw": [
-"tunnel fighter",
-"museum guard"
+"grenadier",
+"tomb guard"
 ],
 "mm": [
-"crypt guard",
-"battering ram carrier"
+"tunnel fighter",
+"household guard"
 ],
 "cw": [
-"fire archer",
-"school gatekeeper"
+"prison gate guard",
+"axe soldier"
 ],
 "cm": [
-"dark lord's guard",
-"festival guard"
+"night guard",
+"battering-ram soldier"
 ]
 },
 "queen bee": {
 "mw": [
-"palace gatekeeper",
-"supply soldier"
+"palace guard",
+"camp guard"
 ],
 "cw": [
-"dance hall bouncer",
-"camp guard"
+"gambling-house bouncer",
+"standard-bearer"
 ]
 },
 "recluse": {
 "mw": [
 "beacon keeper",
-"wine cellar guard"
+"flag mender"
 ],
 "mm": [
-"scroll vault guard",
-"mountain lookout"
+"tomb guard",
+"doorkeeper"
 ],
 "cw": [
-"tower guard",
-"powder carrier"
+"watchtower keeper",
+"army recruit"
 ],
 "cm": [
-"ice wall guard",
-"ballroom guard"
+"fire lookout",
+"bodyguard"
 ]
 },
 "reformed villain": {
 "mw": [
-"dark lord's guard",
-"orchard guard"
+"city guard",
+"dragoon"
 ],
 "mm": [
-"hostage guard",
-"village watchman"
+"village guard",
+"deserter"
 ],
 "cw": [
-"dark tower guard",
-"stretcher bearer"
+"temple guard",
+"grenadier"
 ],
 "cm": [
-"tax collector's guard",
-"temple guard"
+"pilgrim guard",
+"gambling-house bouncer"
 ]
 },
 "reluctant hero": {
 "mw": [
-"drafted soldier",
-"palace garden guard"
-],
-"mm": [
-"siege ladder climber",
+"militia soldier",
 "vineyard guard"
 ],
+"mm": [
+"village guard",
+"vanguard soldier"
+],
 "cw": [
-"wall defender",
-"granary guard"
+"foot soldier",
+"gatekeeper"
 ],
 "cm": [
-"militia soldier",
-"dragon lookout"
+"bridge guard",
+"forager"
 ]
 },
 "rival": {
 "mw": [
-"mounted scout",
-"city guard"
+"javelin thrower",
+"throne guard"
 ],
 "mm": [
-"army archer",
-"palace halberdier"
+"castle archer",
+"tavern bouncer"
 ],
 "cw": [
-"sharpshooter",
-"harbour guard"
+"horse archer",
+"city guard"
 ],
 "cm": [
-"chariot driver",
-"castle guard"
+"musketeer",
+"army drummer"
 ]
 },
 "rogue": {
 "mw": [
-"jewel guard",
-"night scout"
+"treasury guard",
+"army scout"
 ],
 "mm": [
-"warehouse guard",
-"light cavalry rider"
+"market guard",
+"slinger"
 ],
 "cw": [
-"market guard",
-"marine"
+"night guard",
+"deserter"
 ],
 "cm": [
-"mansion guard",
-"army forager"
+"harbour guard",
+"forager"
 ]
 },
 "rookie": {
 "mw": [
-"army recruit",
-"drawbridge keeper"
+"foot soldier",
+"palace guard"
 ],
 "mm": [
-"cannon loader",
-"city guard"
+"army recruit",
+"fire lookout"
 ],
 "cw": [
-"spear soldier",
-"signal tower guard"
+"powder carrier",
+"city guard"
 ],
 "cm": [
-"night sentry",
-"wizard's bodyguard"
+"cavalry soldier",
+"prison gate guard"
 ]
 },
 "ruthless pragmatist": {
 "mw": [
-"quarantine guard",
-"rearguard soldier"
+"rearguard soldier",
+"prison gate guard"
 ],
 "mm": [
-"bread line guard",
-"sniper"
+"siege soldier",
+"bridge guard"
 ],
 "cw": [
-"flood lookout",
-"general's bodyguard"
+"forager",
+"bodyguard"
 ],
 "cm": [
-"supply wagon guard",
-"border soldier"
+"cannon gunner",
+"border guard"
 ]
 },
 "sadist": {
 "mw": [
-"customs guard",
-"crossbow soldier"
+"prisoner escort",
+"sharpshooter"
 ],
 "mm": [
-"arena gatekeeper",
-"slinger"
+"toll guard",
+"archery teacher"
 ],
 "cw": [
-"toll bridge guard",
-"catapult loader"
+"doorkeeper",
+"slinger"
 ],
 "cm": [
-"queue guard",
-"camp sentry"
+"arena gatekeeper",
+"siege soldier"
 ]
 },
 "saint": {
 "mw": [
-"shrine guard",
-"foot soldier"
+"temple guard",
+"stretcher-bearer"
 ],
 "mm": [
-"pilgrim escort",
-"granary guard"
+"prison gate guard",
+"shield-bearer"
 ],
 "cw": [
-"holy spring guard",
-"shield bearer"
+"bell ringer",
+"militia soldier"
 ],
 "cm": [
-"stretcher bearer",
-"monastery gatekeeper"
+"mountain pass guard",
+"supply wagon guard"
 ]
 },
 "scary softie": {
 "mw": [
-"orphanage guard",
-"army axewoman"
+"gatekeeper",
+"war-dog handler"
 ],
 "mm": [
-"city gate guard",
-"stable guard"
+"tavern bouncer",
+"raven keeper"
 ],
 "cw": [
-"night patrol guard",
-"menagerie guard"
+"prison gate guard",
+"army mule driver"
 ],
 "cm": [
-"watchdog handler",
-"bakery guard"
+"bodyguard",
+"axe soldier"
 ]
 },
 "schemer": {
 "mw": [
-"throne room guard",
-"siege soldier"
+"throne guard",
+"signaller"
 ],
 "mm": [
-"envoy's bodyguard",
-"flag signaller"
+"officer's aide",
+"city guard"
 ],
 "cw": [
-"gambling house bouncer",
-"enemy camp scout"
+"gambling-house bouncer",
+"siege soldier"
 ],
 "cm": [
-"captain's aide",
-"wedding guard"
+"royal double",
+"watchtower keeper"
 ]
 },
 "secret pervert": {
 "mw": [
-"library guard",
-"bathhouse guard"
+"household guard",
+"musketeer"
 ],
 "mm": [
-"bedchamber guard",
-"tower lookout"
+"temple guard",
+"officer's aide"
 ],
 "cw": [
-"abbey gatekeeper",
-"garrison soldier"
+"treasury guard",
+"bugler"
 ],
 "cm": [
-"princess's bodyguard",
-"palace guard"
+"honour guard",
+"lookout"
 ]
 },
 "shameless flirt": {
 "mw": [
-"town gatekeeper",
-"musketeer"
+"harbour guard",
+"horse archer"
 ],
 "mm": [
 "hussar",
-"market guard"
+"gatekeeper"
 ],
 "cw": [
-"coach guard",
-"wall archer"
+"bridge guard",
+"archery teacher"
 ],
 "cm": [
-"ballroom guard",
-"ferry guard"
+"palace guard",
+"ship's gunner"
 ]
 },
 "showman": {
 "mw": [
-"chariot driver",
-"theatre doorman"
+"signal archer",
+"arena gatekeeper"
 ],
 "mm": [
-"army drummer",
-"arena guard"
+"charioteer",
+"city guard"
 ],
 "cw": [
-"griffin rider",
-"palace halberdier"
+"army drummer",
+"watchtower keeper"
 ],
 "cm": [
-"fire archer",
-"castle trumpeter"
+"parade soldier",
+"javelin thrower"
 ]
 },
 "shrinking violet": {
 "mw": [
-"wall guard",
-"arrow carrier"
+"lookout",
+"shield-bearer"
 ],
 "mm": [
-"statue guard",
-"night scout"
+"flag mender",
+"throne guard"
 ],
 "cw": [
-"standard bearer",
-"wine cellar guard"
+"standard-bearer",
+"night guard"
 ],
 "cm": [
-"treetop lookout",
-"honour guard"
+"castle archer",
+"doorkeeper"
 ]
 },
 "shundere": {
 "mw": [
-"night guard",
+"fire lookout",
 "army piper"
 ],
 "mm": [
-"graveyard watchman",
-"reserve soldier"
+"ice wall guard",
+"stretcher-bearer"
 ],
 "cw": [
-"coast lookout",
-"actor's bodyguard"
+"beacon keeper",
+"foot soldier"
 ],
 "cm": [
-"bridge guard",
-"horn blower"
+"tomb guard",
+"bugler"
 ]
 },
 "silent protector": {
 "mw": [
-"village guard",
-"sniper"
+"bodyguard",
+"watchtower keeper"
 ],
 "mm": [
-"house guard",
-"shield bearer"
+"shield-bearer",
+"night guard"
 ],
 "cw": [
-"princess's bodyguard",
-"camp sentry"
+"pilgrim guard",
+"longbow archer"
 ],
 "cm": [
-"night watchman",
-"wall defender"
+"household guard",
+"rearguard soldier"
 ]
 },
 "slacker": {
 "mw": [
-"orchard guard",
-"trench digger"
-],
-"mm": [
-"warehouse guard",
+"tower guard",
 "army recruit"
 ],
+"mm": [
+"vineyard guard",
+"trench digger"
+],
 "cw": [
-"statue guard",
-"supply soldier"
+"throne guard",
+"supply wagon guard"
 ],
 "cm": [
-"harbour lookout",
-"drafted soldier"
+"night guard",
+"catapult loader"
 ]
 },
 "smooth talker": {
 "mw": [
-"customs guard",
-"army scout"
+"tavern bouncer",
+"deserter"
 ],
 "mm": [
-"inn doorman",
-"army deserter"
+"border guard",
+"army scout"
 ],
 "cw": [
-"embassy guard",
-"baggage train guard"
+"doorkeeper",
+"ship's marine"
 ],
 "cm": [
-"toll gate guard",
-"enemy camp scout"
+"toll guard",
+"hussar"
 ]
 },
 "smug": {
 "mw": [
-"vault guard",
-"cannon gunner"
+"sharpshooter",
+"palace guard"
 ],
 "mm": [
-"museum guard",
-"sharpshooter"
+"signaller",
+"treasury guard"
 ],
 "cw": [
-"scholar's bodyguard",
-"cavalry soldier"
+"mountain scout",
+"gatekeeper"
 ],
 "cm": [
-"courthouse guard",
-"mountain scout"
+"archery teacher",
+"castle wall guard"
 ]
 },
 "smug tease": {
 "mw": [
-"palace guard",
-"horse archer"
+"castle archer",
+"gambling-house bouncer"
 ],
 "mm": [
-"bathhouse guard",
-"musketeer"
+"royal bodyguard",
+"dragoon"
 ],
 "cw": [
-"dance hall bouncer",
-"city night patrol"
+"palace guard",
+"javelin thrower"
 ],
 "cm": [
-"queen's bodyguard",
-"tower archer"
+"doorkeeper",
+"cavalry scout"
 ]
 },
 "snob": {
 "mw": [
-"mansion gatekeeper",
-"pike soldier"
+"honour guard",
+"foot soldier"
 ],
 "mm": [
-"ballroom guard",
-"trench soldier"
+"throne guard",
+"tavern bouncer"
 ],
 "cw": [
-"royal escort",
-"fish market guard"
+"household guard",
+"militia soldier"
 ],
 "cm": [
-"palace gatekeeper",
-"galley soldier"
+"palace guard",
+"army mule driver"
 ]
 },
 "soft-hearted sellsword": {
 "mw": [
-"grain wagon guard",
-"crossbow soldier"
+"toll guard",
+"village guard"
 ],
 "mm": [
-"merchant's bodyguard",
-"village gatekeeper"
+"bodyguard",
+"supply wagon guard"
 ],
 "cw": [
 "mine guard",
-"pilgrim escort"
+"crossbow soldier"
 ],
 "cm": [
-"tax collector's guard",
-"army swordsman"
+"pilgrim guard",
+"grenadier"
 ]
 },
 "sourpuss": {
 "mw": [
-"festival guard",
-"mortar gunner"
+"arena gatekeeper",
+"trench digger"
 ],
 "mm": [
 "tavern bouncer",
-"weather scout"
+"bell ringer"
 ],
 "cw": [
-"wedding guard",
+"honour guard",
 "siege soldier"
 ],
 "cm": [
-"fairground guard",
-"garrison soldier"
+"market guard",
+"army piper"
 ]
 },
 "spendthrift": {
 "mw": [
-"silk warehouse guard",
-"dragoon"
+"hussar",
+"treasury guard"
 ],
 "mm": [
-"pay chest guard",
-"marine"
+"ship's marine",
+"market guard"
 ],
 "cw": [
-"horse market guard",
-"foot soldier"
+"musketeer",
+"harbour guard"
 ],
 "cm": [
-"gambling house bouncer",
-"lancer"
+"gambling-house bouncer",
+"foot soldier"
 ]
 },
 "spoiled rich": {
 "mw": [
-"army volunteer",
-"crown jewel guard"
+"army recruit",
+"honour guard"
 ],
 "mm": [
-"camp guard",
-"heavy cavalry soldier"
+"cavalry soldier",
+"night guard"
 ],
 "cw": [
-"sewer guard",
-"parade soldier"
+"parade soldier",
+"camp guard"
 ],
 "cm": [
-"officer's orderly",
-"vineyard guard"
+"trench digger",
+"castle wall guard"
 ]
 },
 "stepford smiler": {
 "mw": [
-"honour guard",
-"stretcher bearer"
+"doorkeeper",
+"stretcher-bearer"
 ],
 "mm": [
-"shop doorman",
-"rearguard soldier"
+"honour guard",
+"bugler"
 ],
 "cw": [
-"palace garden guard",
-"army bugler"
+"royal double",
+"foot soldier"
 ],
 "cm": [
-"theatre doorman",
-"shield wall soldier"
+"palace guard",
+"rearguard soldier"
 ]
 },
 "superstitious": {
 "mw": [
-"crypt guard",
-"ship's gunner"
+"raven keeper",
+"tomb guard"
 ],
 "mm": [
-"haunted house watchman",
-"pikeman"
+"lookout",
+"cannon gunner"
 ],
 "cw": [
-"graveyard watch",
-"siege tower soldier"
+"mine guard",
+"standard-bearer"
 ],
 "cm": [
-"tomb guard",
-"storm lookout"
+"weather scout",
+"gatekeeper"
 ]
 },
 "sweetheart": {
 "mw": [
-"school gatekeeper",
-"signal archer"
-],
-"mm": [
-"hospital guard",
+"village guard",
 "army piper"
 ],
+"mm": [
+"war-dog handler",
+"bridge guard"
+],
 "cw": [
-"market guard",
-"shield carrier"
+"stretcher-bearer",
+"tavern bouncer"
 ],
 "cm": [
-"orphanage guard",
-"watchdog handler"
+"prison gate guard",
+"shield-bearer"
 ]
 },
 "team mom/dad": {
 "mw": [
-"supply wagon guard",
-"castle gatekeeper"
+"camp guard",
+"shield-wall soldier"
 ],
 "mm": [
-"gun crew soldier",
-"bakery guard"
+"forager",
+"bodyguard"
 ],
 "cw": [
-"militia soldier",
-"hospital gatekeeper"
+"supply wagon guard",
+"archery teacher"
 ],
 "cm": [
-"camp sentry",
-"army forager"
+"fire lookout",
+"siege soldier"
 ]
 },
 "tease": {
 "mw": [
-"night sentry",
-"slinger"
+"bugler",
+"castle wall guard"
 ],
 "mm": [
-"prince's bodyguard",
-"catapult loader"
+"archery teacher",
+"harbour guard"
 ],
 "cw": [
-"bridge guard",
-"drum signaller"
+"army scout",
+"household guard"
 ],
 "cm": [
-"statue guard",
-"light cavalry rider"
+"cannon gunner",
+"doorkeeper"
 ]
 },
 "the reliable one": {
 "mw": [
 "beacon keeper",
-"shield bearer"
+"rearguard soldier"
 ],
 "mm": [
-"drawbridge keeper",
-"foot soldier"
+"ship's gunner",
+"gatekeeper"
 ],
 "cw": [
-"night fire watch",
-"supply soldier"
+"signaller",
+"mountain pass guard"
 ],
 "cm": [
-"city guard",
-"powder carrier"
+"shield-wall soldier",
+"bodyguard"
 ]
 },
 "the stoic": {
 "mw": [
 "mountain pass guard",
-"funeral guard"
+"pike soldier"
 ],
 "mm": [
-"ice wall guard",
-"singer's bodyguard"
+"throne guard",
+"stretcher-bearer"
 ],
 "cw": [
-"throne room guard",
-"trench soldier"
+"ice wall guard",
+"royal bodyguard"
 ],
 "cm": [
-"temple guard",
-"longbowman"
+"longbow archer",
+"fire lookout"
 ]
 },
 "thrill-seeker": {
 "mw": [
 "griffin rider",
-"powder store guard"
+"volcano watcher"
 ],
 "mm": [
-"siege ladder climber",
-"volcano lookout"
+"cavalry scout",
+"mortar gunner"
 ],
 "cw": [
-"rooftop guard",
-"wolf rider"
+"charioteer",
+"mountain scout"
 ],
 "cm": [
-"royal decoy",
-"ski scout"
+"kite signaller",
+"vanguard soldier"
 ]
 },
 "tomboy": {
 "mw": [
-"battlefield runner",
-"ballroom guard"
+"cavalry scout",
+"honour guard"
 ],
 "cw": [
-"mounted scout",
+"slinger",
 "harbour guard"
 ]
 },
 "tough survivor": {
 "mw": [
 "desert scout",
-"wall defender"
+"siege soldier"
 ],
 "mm": [
-"tunnel fighter",
-"mountain lookout"
+"ice wall guard",
+"deserter"
 ],
 "cw": [
-"snow scout",
-"mine guard"
+"water finder",
+"tunnel fighter"
 ],
 "cm": [
-"jungle soldier",
-"river guard"
+"jungle scout",
+"mine guard"
 ]
 },
 "trickster": {
 "mw": [
-"royal decoy",
-"town gatekeeper"
+"bell ringer",
+"crossbow soldier"
 ],
 "mm": [
-"smoke signaller",
-"museum guard"
+"night guard",
+"army scout"
 ],
 "cw": [
-"night scout",
-"wizard's tower guard"
+"throne guard",
+"signaller"
 ],
 "cm": [
-"alarm bell ringer",
-"treasure wagon guard"
+"camp guard",
+"royal double"
 ]
 },
 "tsundere": {
 "mw": [
-"prince's bodyguard",
-"spear soldier"
+"royal bodyguard",
+"archery teacher"
 ],
 "mm": [
-"village watchman",
-"halberdier"
+"gatekeeper",
+"cavalry soldier"
 ],
 "cw": [
-"captain's aide",
-"stable guard"
+"shield-bearer",
+"castle wall guard"
 ],
 "cm": [
-"princess's escort",
-"crossbowman"
+"stretcher-bearer",
+"border guard"
 ]
 },
 "two-faced": {
 "mw": [
-"noble's bodyguard",
-"border guard"
+"border guard",
+"officer's aide"
 ],
 "mm": [
-"peace talks guard",
-"camp guard"
+"household guard",
+"deserter"
 ],
 "cw": [
-"palace gatekeeper",
-"army deserter"
+"palace guard",
+"forager"
 ],
 "cm": [
-"inn doorman",
-"flag signaller"
+"royal bodyguard",
+"camp guard"
 ]
 },
 "vengeful": {
 "mw": [
-"border patrol rider",
-"judge's bodyguard"
+"prison gate guard",
+"longbow archer"
 ],
 "mm": [
-"fort soldier",
-"ferry guard"
+"border guard",
+"halberdier"
 ],
 "cw": [
 "sharpshooter",
-"city gate guard"
+"doorkeeper"
 ],
 "cm": [
-"army axeman",
-"toll bridge guard"
+"dragoon",
+"tomb guard"
 ]
 },
 "wild barbarian": {
 "mw": [
-"forest scout",
-"library guard"
+"jungle scout",
+"city guard"
 ],
 "mm": [
-"vanguard soldier",
+"axe soldier",
 "palace guard"
 ],
 "cw": [
-"javelin thrower",
-"bathhouse guard"
+"forest guard",
+"parade soldier"
 ],
 "cm": [
-"war elephant rider",
-"mansion gatekeeper"
+"vanguard soldier",
+"treasury guard"
 ]
 },
 "workaholic": {
 "mw": [
-"signal tower guard",
-"trench digger"
+"trench digger",
+"night guard"
 ],
 "mm": [
-"wall patrol guard",
-"cannon loader"
+"catapult loader",
+"city guard"
 ],
 "cw": [
-"warehouse guard",
-"army drummer"
+"officer's aide",
+"bell ringer"
 ],
 "cm": [
-"night watchman",
-"arrow carrier"
+"army mule driver",
+"gatekeeper"
 ]
 },
 "yamato nadeshiko": {
 "mw": [
-"shrine guard",
-"longbow archer"
+"temple guard",
+"halberdier"
 ],
 "cw": [
-"palace halberdier",
-"house guard"
+"household guard",
+"horse archer"
 ]
 },
 "yandere": {
 "mw": [
-"queen's bodyguard",
-"sniper"
+"bodyguard",
+"raven keeper"
 ],
 "mm": [
-"actor's bodyguard",
-"tower lookout"
+"castle archer",
+"household guard"
 ],
 "cw": [
-"bedchamber guard",
-"horse archer"
+"royal bodyguard",
+"lookout"
 ],
 "cm": [
-"king's bodyguard",
-"gatekeeper"
+"officer's aide",
+"tower guard"
 ]
 },
 "yottadere": {
 "mw": [
-"beer wagon guard",
-"marine"
+"ship's marine",
+"vineyard guard"
 ],
 "mm": [
-"feast hall guard",
-"horn blower"
+"army drummer",
+"border guard"
 ],
 "cw": [
 "tavern bouncer",
-"gun crew soldier"
+"stretcher-bearer"
 ],
 "cm": [
-"brewery guard",
-"cavalry soldier"
+"harbour guard",
+"cannon gunner"
 ]
 },
 "zealot": {
 "mw": [
-"high priest's bodyguard",
-"standard bearer"
+"temple guard",
+"bugler"
 ],
 "mm": [
-"temple gatekeeper",
-"grenadier"
-],
-"cw": [
-"relic guard",
+"bell ringer",
 "vanguard soldier"
 ],
+"cw": [
+"pilgrim guard",
+"powder carrier"
+],
 "cm": [
-"sacred grove guard",
-"army volunteer"
+"standard-bearer",
+"prison gate guard"
 ]
 },
 "zen master": {
 "mw": [
-"monastery gatekeeper",
-"army archer"
+"bridge guard",
+"longbow archer"
 ],
 "mm": [
-"rose garden guard",
-"shield wall soldier"
+"mountain pass guard",
+"army drummer"
 ],
 "cw": [
-"hill lookout",
-"coach guard"
+"beacon keeper",
+"tavern bouncer"
 ],
 "cm": [
-"orchard guard",
-"ballista gunner"
+"temple guard",
+"trench digger"
 ]
 }
 }
