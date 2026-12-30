@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Round 3: the masthead, the week tiles and the right column are base.png's on every paper. join.py ID.. : raw/pics/d-<id>.png -> raw/pics/e-<id>.png; says where the drawing's own double rule stood."""
+"""Round 3: the masthead, the week tiles and the right column are base.png's on every paper. join.py ID.. : <set>:<id> : raw/pics/d-<id>.png -> raw/pics/e-<id>.png (f -> g); says where the drawing's own double rule stood."""
 import sys, os
 import numpy as np
 from PIL import Image
@@ -12,7 +12,8 @@ def rule(im):
 B = rule(base); X = max(b for b in B if b < W * .782) - 14; Y = 212
 print('base rules', B, 'cut at', X)
 for k in sys.argv[1:]:
-    im = Image.open(f'raw/pics/d-{k}.png').convert('RGB').resize((W, H), Image.LANCZOS); g = rule(im); out = im.copy()
+    s, k = k.split(':')  # e.g. d:1 writes e-1, f:1 writes g-1
+    im = Image.open(f'raw/pics/{s}-{k}.png').convert('RGB').resize((W, H), Image.LANCZOS); g = rule(im); out = im.copy()
     diff = lambda box: round(float(np.abs(np.asarray(im.crop(box), float) - np.asarray(base.crop(box), float)).mean()), 1)
     print(k, 'rules', g, 'differs right', diff((X, Y, W, H)), 'top', diff((0, 0, W, Y)))
-    out.paste(base.crop((0, 0, W, Y)), (0, 0)); out.paste(base.crop((X, 0, W, H)), (X, 0)); out.save(f'raw/pics/e-{k}.png')
+    out.paste(base.crop((0, 0, W, Y)), (0, 0)); out.paste(base.crop((X, 0, W, H)), (X, 0)); out.save(f'raw/pics/{chr(ord(s) + 1)}-{k}.png')

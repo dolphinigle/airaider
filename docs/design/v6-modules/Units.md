@@ -81,11 +81,11 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 
 | Call | Who asks | What |
 |---|---|---|
-| `Make(change, order, dice)` | Finds, NewGame | a new person, `Unmet`, from an order: standing, star promises, leans, race, gender, family |
+| `Make(change, order, dice)` | Finds, NewGame, Relations (a child) | a new person, `Unmet`, from an order: standing, star promises, leans, race, gender, family; or "a child of these two" (Relations; part 10) |
 | `MakeFrom(change, list)` | NewGame | one built from points |
-| `Join(change, unit, standing)` | Finds, NewGame | met and taken in |
+| `Join(change, unit, standing)` | Finds, NewGame, Relations (a child who comes home) | met and taken in |
 | `ChangeStanding(change, unit, standing)` | Captives | captive to thrall or merc, thrall to captive |
-| `Leave(change, unit, cause)` | Needs (hunger, thirst), Trade (sold, handed over), Events (escaped), Finds (turned away) | gone at once. For somebody still `Unmet` the row just goes: no `UnitLeft`, as they never were one of us |
+| `Leave(change, unit, cause)` | Needs (hunger, thirst), Trade (sold, handed over), Events (escaped), Finds (turned away), Relations (a child nobody waits for) | gone at once. For somebody still `Unmet` the row just goes: no `UnitLeft`, as they never were one of us |
 | `GiveXp(change, unit, skill, xp, source)` | Work, Training, Quests, Items, Events, Trade (loans) | part 10 |
 | `Wound(change, unit, injury)` | Quests | one injury |
 | `Heal(change, injury)` | Work (Infirmary), Items | whole, or some stars less |
@@ -230,6 +230,19 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 13. **Archetype:** one that has two of their traits; if none, one that has one. Never one that clashes or has the opposite of a trait of theirs. Traits are not rolled again (3817, 3830). *Proud and Zealous: "aesthete" can come. Humble and Zealous: it can't.*
 14. **Look** by the main skill or fighting style, race and gender; inside that group the picture the table gives the first archetype, for a captive or thrall the disposition ([likes.jsonl](../look-likes/likes.jsonl); rules: [unit-art.md](../unit-art.md) section 2). Then body, height, voice. *A shy elf bowwoman gets another picture than a boastful one.*
 15. **Name:** human peoples from lists, given and family of one strand; the other five made from parts. Never one used in this game (D-1186).
+
+**A child of two mercs** (3998, 4001; [family.md](../family.md) "Who the child is"): the same steps in the same order, but
+
+- 2: each attribute is the father's or the mother's own rolled number, by a coin (`Attributes`, before race, traits, injuries and relics, so nothing counts twice).
+- 3: the people by a coin between the two; gender even, or the only one the player shows.
+- 4, 5: every skill with a star of both parents is a lean of 50% at that parent's star; one that both have gets two throws, the higher star first. If more came through than step 4 threw, they all stay (7 at most, the highest); if fewer, the rest is thrown as for anybody.
+- 8: always a background that fits; never the 10% that fit none.
+- 10, 11: every body trait, mark, personality and mood of both parents is a lean of 50%; of two opposites a coin takes one; never more than step 10 and 11 allow. What is still open is thrown as for anybody. *(Claude's)* Not Scarred: nobody is born with it. Orientation is thrown as for anybody.
+- 14: a look nobody in the company has. 15: the family name of the father or the mother, by a coin.
+- Level 1, whatever the parents are.
+
+> *Example:* father Melee 4★, Cooking 2★; mother Cooking 3★, Lore 2½★. Cooking 3★ at 50%; if not, Cooking 2★ at 50%; Melee 4★ and Lore 2½★ at 50% each.
+> *Test:* 10,000 children of these two: Melee of 4★ or better in at least half, Cooking of 2★ or better in at least 75%, every attribute with its race and traits taken off equal to one of the two.
 
 **Standing**
 
