@@ -25,7 +25,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B25 | **Every event with men only and with women only,** both drawn together | about 11,700 | *in work* since 30 December (pt 3886, folder 2, [E-0553](../experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/README.md)); the second mixed pictures are done (pt 3693) |
-| B38 | **The other sex of every recruit and captive curio:** each place has one of either kind, drawn as a man or as a woman only | 721 curios, before and after, about 361 sheets of two; then their effect marks (E-0744) | to do: a few to look at first (pt 3845, FT-034; [E-0676](../experiments/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/README.md)) |
+| B38 | **The other sex of every recruit and captive curio:** each place has one of either kind, drawn as a man or as a woman only | 721 curios, before and after, about 361 sheets of two; then their effect marks (E-0744) | *in work*, folder 1 (pt 3963): the rows first, then a few drawn to look at (pt 3845, FT-034; [E-0676](../experiments/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/README.md)) |
 
 ### Texts
 
@@ -91,7 +91,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C21 | **The land round the fort in Godot:** the finished pictures (assets `v6/land`) moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash, lights in the cities at night, ships and birds; and the Gate view for the squad's return | [land-and-sky.md](design/land-and-sky.md) (pts 3086, 3406); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
 | C41 | **Decorations in the fort:** 157, won by goals and achievements; a slot in every room and in front of every wall between two rooms (the wall turns plain), unlimited copies of some, flipped left/right by the player, a moving effect on each | drawn, with their data in the assets repo `v6/decorations`; everything to know: [decorations.md](design/decorations.md) (pts 3785, 3790, 3797); the water wheel needs real moving water |
 | C42 | **The effects in Godot:** 59 kinds, the attacks with their elements, abilities, mods, enemy traits, battle items, weather, footsteps, building, moments | the list is final (pt 3796) and every look is described in words: [particles.md](design/particles.md) sections 2, 3, 5 and 7. One fight and one room first, moving, for the designer's eye; then the rest. Swings: section 3, "Which way a swing goes", tested with [swing-cases.json](design/swing-cases.json) (pt 3954) |
-| C51 | **The sound picker** of the Character screen: the player changes the sounds of a merc's or thrall's attack, work and leisure | the lists and categories are done: [sound.md](design/sound.md) "The finished lists" (pt 3939); the picker is described there; its mock on the accepted Character screen is made and waits for the designer: https://claude.ai/artifact/WmeqfX3LFpx8Y8XiiU9eT9 (pt 3940, E-0720) |
+| C51 | **The sound picker** of the Character screen: the player changes the sounds of a merc's or thrall's attack, work and leisure | the lists and categories are done: [sound.md](design/sound.md) "The finished lists" (pt 3939); the picker is described there; its mock on the accepted Character screen is made, done on the designer's word (pt 3963): https://claude.ai/artifact/WmeqfX3LFpx8Y8XiiU9eT9 (pt 3940, E-0720) |
 | C43 | **Making a unit's own voice in the game's menu,** paid from the same AI credit as texts and pictures | the designer, pt 3812; FT-176: [voices.md](design/voices.md), [ai-credit.md](design/ai-credit.md), [unit-redraw.md](design/unit-redraw.md) |
 | C47 | **In a shortage, building toggles take goods before needs;** the forecast and the screens say the same | FT-146 (pt 2866) |
 | C48 | **Switches for the rooms' shading in the fort screen:** whole room, borders only, off | FT-137 (pt 2660) |
@@ -101,7 +101,6 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 
 | | What | Notes |
 |---|---|---|
-| C30 | **The name made safe:** buy fortmisfits.com, search the EU and UK registers | the designer's (FT-080) |
 | C31 | **Steam, for Windows only for now** (pt 3948)**:** the account and its papers, the page's text, the trailer, a demo, the questions on AI and age | [grand-plan.md](grand-plan.md), "Phase 4 checklist" |
 | C32 | **Terms and a privacy policy,** for the accounts and the AI credit | the same |
 | C33 | **Other people play it** before it is sold | the same |
@@ -111,6 +110,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 
 | | What | Notes |
 |---|---|---|
+| C30 | **The name made safe:** buy fortmisfits.com, search the EU and UK registers | after (pt 3963; FT-080) |
 | C1 | **Tiers 5 and 6 of the buildings:** what they do, their rooms, their 106 level-up events | after (pt 3937; FT-072, FT-128) |
 | C2 | **Prestige tiers 21 to 30:** the late game and its events | after (pt 3937; FT-104) |
 | C3 | **More scenarios** beside the mercenary company | Early Access has one ([new-company.md](design/new-company.md)) |
