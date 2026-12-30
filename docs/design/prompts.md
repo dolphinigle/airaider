@@ -292,7 +292,9 @@ The unit's page ends with a story read after one sentence that is already there,
 9. **The job becomes the background as the card shows it:** "Soldier: city guard" (point 3956).
 10. **Check a table against the unit table** (E-0761 `compare.py`): which of its jobs are there, which are new, and how common each is in both.
 
-Writers: E-0761 `jobs.py` (the table), `story.py` (the stories).
+11. **All the people of one job in one call,** about 60 stories, at low effort (point 3967): the writer sees 30 innkeepers side by side and makes each a different story; half the price of going person by person.
+
+Writers: E-0761 `jobs.py` and `mend.py` (the table), `stories.py` (the stories).
 
 ## 5. Measuring
 
