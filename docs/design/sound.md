@@ -123,6 +123,7 @@ Each thing is asked once, for all its sounds together.
 | **Lands round the fort** | ambience | 14 | the background by season and at night; what calls or crashes now and then | 14, summer and winter only |
 | **Faction homes** (Embassy) | ambience | 9 | the background | none |
 
+- **Ambience never stops by itself** (point 3932): it runs on without a gap for as long as one is there, like a crackling fire or rain; a bird or a bell comes back now and then.
 - **Quiet is a good answer.** Somebody who stands and thinks makes no sound; a candle neither.
 - **Opus gets what the picture has:** the name, the concept, what each action does, before and after, and the moving effects marked on it, so that a painted fire is not forgotten.
 - **Never a human noise (point 3928): "the purpose here is SOUND EFFECT not nhuman ones. human ones are via a separaet sysetm".** Talking, laughing, gasping, sighing, growling, sobbing, snoring, singing, whistling, kissing, licking, eating and drinking are not in the list; the voices are [voices.md](voices.md)'s. A picture with nothing but such a noise is quiet.

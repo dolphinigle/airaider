@@ -31,11 +31,12 @@ ATTACK is built of layers; the game itself adds the element and the body of the 
 
 SOUNDS
 ''' + '\n'.join(f'  heard {k}: {v}' for k, v in S.items()) + f'\nAMBIENCE\n{A}\nSTART: {D(L.START)}\nBLOW: {D(L.BLOW)}\nMATERIAL: {D(L.M)}\n\nAnswer with only a JSON list, compact, one person a line.\n\n'
+WEAR = json.load(open(w.H + '/raw/clothes.json'))
 def text(k):
-    p = w.PEOPLE[k]; q = p['art']; return f"id {k}: {p['name']}. Look: {q.get('who', '')} Carries: {p['kit']}.\n work: {q['a']} THEN {q['b']}\n" + '\n'.join(f' {c}: {q[c]}' for c in PIC) + f"\n wind-up: {q['windup']}\n attack: {q['attack']}"
+    p = w.PEOPLE[k]; q = p['art']; return f"id {k}: {p['name']}. Wears: {WEAR[k]}. Carries: {p['kit']}.\n work: {q['a']} THEN {q['b']}\n" + '\n'.join(f' {c}: {q[c]}' for c in PIC) + f"\n wind-up: {q['windup']}\n attack: {q['attack']}"
 def call(q, eff):
     env = {k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY') and not k.startswith('CLAUDE')}
-    p = subprocess.run(['nice', '-n', '19', shutil.which('claude'), '-p', '--model', 'opus', '--effort', eff, '--system-prompt', 'You answer with only the JSON that is asked for.', '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=q, capture_output=True, text=True, timeout=400, env=env, cwd=w.H + '/raw')
+    p = subprocess.run(['nice', '-n', '19', shutil.which('claude'), '-p', '--model', 'opus', '--effort', eff, '--system-prompt', 'You answer with only the JSON that is asked for.', '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=q, capture_output=True, text=True, timeout=600, env=env, cwd=w.H + '/raw')
     r = json.loads(p.stdout); r = r[-1] if isinstance(r, list) else r; return json.loads(re.search(r'\[[\s\S]*\]', r['result'])[0]), r.get('total_cost_usd') or 0
 def pick():
     random.seed(16); K = sorted(w.PEOPLE); o = []

@@ -50,6 +50,8 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 
 **Loudness, and leisure as ambience** (point 3930; `loud20.py`, `raw/20-loud.json`): work came out right at once (anvil, cymbals loud; brush, coins, fan soft). Attacks were "normal" nearly throughout until they got examples of their own; now 3 loud, 2 soft, 15 normal. Leisure from the ambience list: a toy water wheel "trickle or fountain", a reed pipe "flute or pipes", an ankle bell "small bell", 17 quiet. The same sound gets another new name on each reading ("fork into hay", "blade stabbed into straw"): the full reading needs its new names joined.
 
+**The full reading (point 3932), running since 30 December, afternoon:** `pass.py` (`first`: a tenth of every kind; `join.py`: the new names joined, the lists grown in `grown.json`; then `all`), Opus low, 1,148 calls for 20,906 things, about 8 cents a call. Answers `raw/pass/<kind>/`; it goes on where it stopped; `raw/pass/STOP` ends it. One batch of each kind was read by Claude first: good throughout. `clothes.py` adds what each person wears.
+
 ## Next
 
 The designer listens to the 20. Then B40's steps 2 to 6: the full list from all pose texts, the pose writer's prompt, the tables. Folder 4's running read of the enemies must end before E-0738's prompts change.
