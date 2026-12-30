@@ -1,0 +1,243 @@
+{
+ "ids": [
+  "e5270-2",
+  "e5271-2",
+  "e5272-2",
+  "e5273-2",
+  "e5274-2",
+  "e5275-2",
+  "e5277-2",
+  "e5279-2",
+  "e5280-2",
+  "e5281-2",
+  "e5282-2",
+  "e5283-2",
+  "e5284-2",
+  "e5285-2",
+  "e5286-2",
+  "e5287-2",
+  "e5288-2",
+  "e5289-2",
+  "e5290-2",
+  "e5291-2",
+  "e5292-2",
+  "e5293-2",
+  "e5294-2",
+  "e5297-2",
+  "e5298-2",
+  "e5299-2",
+  "e5301-2",
+  "e5302-2",
+  "e5303-2",
+  "e5304-2",
+  "e5305-2",
+  "e5306-2",
+  "e5307-2",
+  "e5308-2",
+  "e5309-2",
+  "e5310-2",
+  "e5311-2",
+  "e5312-2",
+  "e5313-2",
+  "e5314-2",
+  "e5315-2",
+  "e5316-2",
+  "e5319-2",
+  "e5320-2",
+  "e5322-2",
+  "e5323-2",
+  "e5324-2",
+  "e5325-2",
+  "e5327-2",
+  "e5328-2",
+  "e5329-2",
+  "e5330-2",
+  "e5331-2",
+  "e5333-2",
+  "e5334-2",
+  "e5336-2",
+  "e5337-2",
+  "e5338-2",
+  "e5339-2",
+  "e5340-2",
+  "e5341-2",
+  "e5342-2",
+  "e5344-2",
+  "e5345-2",
+  "e5346-2",
+  "e5347-2",
+  "e5348-2",
+  "e5349-2",
+  "e5350-2",
+  "e5355-2",
+  "e5356-2",
+  "e5357-2",
+  "e5358-2",
+  "e5359-2",
+  "e5360-2",
+  "e5361-2",
+  "e5362-2",
+  "e5364-2",
+  "e5365-2",
+  "e5366-2"
+ ],
+ "faults": [
+  {
+   "id": "e5281-2",
+   "fault": "The story happens at our Archery Range, but the plan shows a tournament's riding track.",
+   "set": {
+    "place": "our fort's archery range with straw targets",
+    "view": "wide, low beside the targets"
+   },
+   "serious": 4
+  },
+  {
+   "id": "e5286-2",
+   "fault": "The story is set at the witch hunters' fort with its burning pyres, but the plan names a chapter house and has no pyres.",
+   "set": {
+    "place": "the walled courtyard of the witch hunters' grim stone fort, wooden pyres burning"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e5288-2",
+   "fault": "The story says the inspector's men pour the moonshine away, but the plan has none of them, and those behind would be drawn as women.",
+   "set": {
+    "people": [
+     [
+      "Gudrun, the brewer",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the royal inspector",
+      "elf",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the inspector's man pouring moonshine down the drain",
+      "westerner",
+      "man",
+      "bear",
+      ""
+     ]
+    ],
+    "behind": "nobody",
+    "others": []
+   },
+   "serious": 2
+  },
+  {
+   "id": "e5293-2",
+   "fault": "The story turns on a fist fight, but the opponent is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Ghazra, the former fighter",
+      "orc",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the other village's fighter, losing the fist fight",
+      "westerner",
+      "woman",
+      "muscular",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5298-2",
+   "fault": "The story is about sawn chairs, but the place is furnished with long benches.",
+   "set": {
+    "place": "a mess hall with long tables and wooden chairs"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e5315-2",
+   "fault": "The cursed knight in chains, whom the story turns on, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "our duelling merc",
+      "catfolk",
+      "woman",
+      "toned",
+      "tiger, long orange hair"
+     ],
+     [
+      "the beaten legendary knight, his chains falling off",
+      "westerner",
+      "man",
+      "hunk",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e5316-2",
+   "fault": "The bride, on whom the cake falls, is missing from the people.",
+   "set": {
+    "people": [
+     [
+      "Berta, our cook",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "brown hair in a bun, short ivory dragon horns and a thick caramel-brown dragon tail covered in smooth, round scales"
+     ],
+     [
+      "the royal bride, covered in the fallen cake",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e5330-2",
+   "fault": "The mermen who pull the mercs under are nowhere in the plan.",
+   "set": {
+    "view": "close, at the boat's edge, mermen in the water clutching at the merc and the ropes"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e5355-2",
+   "fault": "Vesper is a thrall, but the plan calls her only the former jailer, and the story does not say outright that she is a thrall, so she would look like a free person.",
+   "set": {
+    "people": [
+     [
+      "Vesper, a thrall in a collar, once a jailer",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "straight grey hair, dark dragon horns and a heavy dusk-purple dragon tail covered in smooth, dark-edged scales"
+     ],
+     [
+      "Clemence, the homesick thrall",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

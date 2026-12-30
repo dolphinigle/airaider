@@ -1,0 +1,244 @@
+{
+ "ids": [
+  "e4631-2",
+  "e4632-2",
+  "e4633-2",
+  "e4635-2",
+  "e4636-2",
+  "e4637-2",
+  "e4638-2",
+  "e4639-2",
+  "e4640-2",
+  "e4641-2",
+  "e4642-2",
+  "e4644-2",
+  "e4645-2",
+  "e4647-2",
+  "e4649-2",
+  "e4650-2",
+  "e4651-2",
+  "e4652-2",
+  "e4653-2",
+  "e4654-2",
+  "e4655-2",
+  "e4657-2",
+  "e4658-2",
+  "e4660-2",
+  "e4661-2",
+  "e4662-2",
+  "e4663-2",
+  "e4664-2",
+  "e4665-2",
+  "e4666-2",
+  "e4667-2",
+  "e4668-2",
+  "e4670-2",
+  "e4672-2",
+  "e4673-2",
+  "e4674-2",
+  "e4675-2",
+  "e4677-2",
+  "e4678-2",
+  "e4679-2",
+  "e4680-2",
+  "e4681-2",
+  "e4682-2",
+  "e4683-2",
+  "e4684-2",
+  "e4685-2",
+  "e4686-2",
+  "e4687-2",
+  "e4688-2",
+  "e4689-2",
+  "e4690-2",
+  "e4692-2",
+  "e4693-2",
+  "e4694-2",
+  "e4695-2",
+  "e4696-2",
+  "e4697-2",
+  "e4698-2",
+  "e4699-2",
+  "e4700-2",
+  "e4701-2",
+  "e4702-2",
+  "e4703-2",
+  "e4704-2",
+  "e4705-2",
+  "e4706-2",
+  "e4707-2",
+  "e4708-2",
+  "e4710-2",
+  "e4711-2",
+  "e4712-2",
+  "e4713-2",
+  "e4714-2",
+  "e4715-2",
+  "e4718-2",
+  "e4720-2",
+  "e4722-2",
+  "e4725-2",
+  "e4726-2",
+  "e4727-2",
+  "e4728-2",
+  "e4730-2",
+  "e4731-2",
+  "e4732-2",
+  "e4734-2",
+  "e4735-2",
+  "e4736-2",
+  "e4737-2",
+  "e4738-2",
+  "e4739-2",
+  "e4740-2",
+  "e4741-2",
+  "e4742-2",
+  "e4743-1",
+  "e4743-2",
+  "e4746-2",
+  "e4747-2",
+  "e4748-2",
+  "e4750-2",
+  "e4751-2"
+ ],
+ "faults": [
+  {
+   "id": "e4631-2",
+   "fault": "The market trader with the bent scales, a man the story turns on, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Ilyrana, the sharp-eyed merc",
+      "elf",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "Ember, the former cook",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "long orange hair, dark dragon horns and a thick orange-scaled dragon tail with a gentle cooking-flame tip"
+     ],
+     [
+      "the cheating market trader",
+      "westerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4651-2",
+   "fault": "The place and view show coins on a slave broker's counting desk, but the story happens in our Obedience Classroom with a guest's glasses; the captive who drops them is missing from people.",
+   "set": {
+    "place": "a training classroom with a serving table and fine glasses",
+    "view": "medium, glasses falling in front, the handler behind them",
+    "people": [
+     [
+      "Maribel, the handler",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the captive dropping the glasses",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4668-2",
+   "fault": "The buyer, to whom both mercs are speaking and who leaves because of the patch, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Ragnhild, the honest merc",
+      "northerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Minette, the former tailor",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, wavy cream hair"
+     ],
+     [
+      "the buyer looking at the patched coat",
+      "westerner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4683-2",
+   "fault": "The tied-up enemy leader, a man whose face is on the poster, is missing from people, so the merc holds a rope with nobody on it.",
+   "set": {
+    "people": [
+     [
+      "the merc at the poster",
+      "catfolk",
+      "woman",
+      "curvy",
+      "tiger, short orange hair"
+     ],
+     [
+      "the merc holding the rope",
+      "orc",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the captured leader, tied with the rope",
+      "westerner",
+      "man",
+      "musclegut",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4740-2",
+   "fault": "Both women are thralls in the story, but the plan calls them only a former farmer and a former witch, so they would be painted as free people.",
+   "set": {
+    "people": [
+     [
+      "Greta, the thrall and former farmer, with a scythe",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, messy grey hair"
+     ],
+     [
+      "Nimue, the thrall and former witch, with a lantern",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

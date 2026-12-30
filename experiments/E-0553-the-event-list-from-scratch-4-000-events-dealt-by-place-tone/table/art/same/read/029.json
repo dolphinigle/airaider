@@ -1,0 +1,239 @@
+{
+ "ids": [
+  "e3622-2",
+  "e3623-2",
+  "e3624-2",
+  "e3625-2",
+  "e3626-2",
+  "e3627-2",
+  "e3628-2",
+  "e3629-2",
+  "e3631-2",
+  "e3632-2",
+  "e3633-2",
+  "e3635-2",
+  "e3636-2",
+  "e3637-2",
+  "e3638-2",
+  "e3639-2",
+  "e3641-2",
+  "e3642-2",
+  "e3644-2",
+  "e3645-2",
+  "e3647-2",
+  "e3648-2",
+  "e3649-2",
+  "e3650-2",
+  "e3651-2",
+  "e3652-2",
+  "e3653-2",
+  "e3655-2",
+  "e3657-2",
+  "e3658-2",
+  "e3659-2",
+  "e3660-2",
+  "e3661-2",
+  "e3662-2",
+  "e3663-2",
+  "e3665-2",
+  "e3667-2",
+  "e3668-2",
+  "e3669-2",
+  "e3670-2",
+  "e3671-2",
+  "e3673-2",
+  "e3674-2",
+  "e3675-2",
+  "e3676-2",
+  "e3677-2",
+  "e3678-2",
+  "e3680-2",
+  "e3681-2",
+  "e3684-2",
+  "e3685-2",
+  "e3687-2",
+  "e3688-2",
+  "e3689-2",
+  "e3690-2",
+  "e3691-2",
+  "e3692-2",
+  "e3693-2",
+  "e3694-2",
+  "e3695-2",
+  "e3696-2",
+  "e3697-2",
+  "e3698-2",
+  "e3701-2",
+  "e3702-2",
+  "e3704-2",
+  "e3705-2",
+  "e3706-1",
+  "e3706-2",
+  "e3707-2",
+  "e3708-2",
+  "e3709-2",
+  "e3711-2",
+  "e3712-2",
+  "e3713-2",
+  "e3714-2",
+  "e3715-2",
+  "e3716-2",
+  "e3717-2",
+  "e3718-2",
+  "e3719-2",
+  "e3720-2",
+  "e3721-2",
+  "e3723-2",
+  "e3724-2",
+  "e3725-2",
+  "e3726-2",
+  "e3727-2",
+  "e3728-2",
+  "e3729-2",
+  "e3731-2",
+  "e3732-2",
+  "e3733-2",
+  "e3734-2",
+  "e3735-2",
+  "e3738-2",
+  "e3739-2",
+  "e3740-1",
+  "e3740-2",
+  "e3741-2"
+ ],
+ "faults": [
+  {
+   "id": "e3623-2",
+   "fault": "The story says Shagra called the warband in, but the plan seats them outside the fort walls.",
+   "set": {
+    "place": "long tables in our fort yard, inside the walls, with the gate standing open"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3636-2",
+   "fault": "The story happens at the Training Hall over a picture in a manual, but the plan shows an open grassy field and no manual.",
+   "set": {
+    "place": "a training hall with straw mats and weapon racks, a fighting manual open on a stand",
+    "hour": "fresh morning, light through high windows"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e3637-2",
+   "fault": "The celestial who judges the weapons and turns them to dust is missing from people, though the view is from behind it.",
+   "set": {
+    "people": [
+     [
+      "the celestial judging the weapons",
+      "celestial",
+      "woman",
+      "toned",
+      "long silver hair, great white wings, glowing skin"
+     ],
+     [
+      "a merc holding an empty hilt",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, braided white hair"
+     ],
+     [
+      "a merc with open hands",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3678-2",
+   "fault": "The soaked scholar, a man who copies out the chapter, is missing from people; only two guards are shown.",
+   "set": {
+    "people": [
+     [
+      "the soaked scholar copying a page from his book",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "a guard",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "fox, long red hair"
+     ],
+     [
+      "a guard",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3690-2",
+   "fault": "The three brothers are missing from people, and the wolfkin behind would be drawn as women.",
+   "set": {
+    "people": [
+     [
+      "Paloma, the honest merc",
+      "southerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Elaria, the honest merc",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the eldest of the three brothers, his two younger brothers, both men, beside him",
+      "wolfkin",
+      "man",
+      "hunk",
+      "grey wolf"
+     ]
+    ],
+    "behind": "nobody",
+    "others": []
+   },
+   "serious": 4
+  },
+  {
+   "id": "e3723-2",
+   "fault": "The fae lord who offers the contract and is caught cheating is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the merc reading the contract",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the fae lord caught cheating",
+      "fae",
+      "man",
+      "lean",
+      "long silver hair, pointed ears, shimmering insect wings"
+     ]
+    ],
+    "view": "over her shoulder, the fae lord facing her"
+   },
+   "serious": 4
+  }
+ ]
+}

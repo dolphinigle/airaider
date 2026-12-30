@@ -1,0 +1,276 @@
+{
+ "ids": [
+  "e4233-2",
+  "e4234-2",
+  "e4236-2",
+  "e4237-2",
+  "e4239-2",
+  "e4240-2",
+  "e4241-2",
+  "e4242-2",
+  "e4243-2",
+  "e4244-2",
+  "e4245-2",
+  "e4247-2",
+  "e4248-2",
+  "e4249-2",
+  "e4251-2",
+  "e4252-2",
+  "e4255-2",
+  "e4256-2",
+  "e4258-2",
+  "e4259-2",
+  "e4260-2",
+  "e4261-2",
+  "e4263-2",
+  "e4264-2",
+  "e4265-2",
+  "e4268-2",
+  "e4272-2",
+  "e4273-2",
+  "e4274-2",
+  "e4275-2",
+  "e4276-2",
+  "e4277-2",
+  "e4278-2",
+  "e4279-2",
+  "e4281-2",
+  "e4282-2",
+  "e4283-2",
+  "e4284-2",
+  "e4285-2",
+  "e4286-2",
+  "e4288-2",
+  "e4289-2",
+  "e4290-2",
+  "e4291-2",
+  "e4292-2",
+  "e4294-2",
+  "e4295-2",
+  "e4296-2",
+  "e4297-2",
+  "e4298-2",
+  "e4299-2",
+  "e4300-2",
+  "e4301-2",
+  "e4302-2",
+  "e4303-2",
+  "e4304-2",
+  "e4305-2",
+  "e4307-2",
+  "e4308-2",
+  "e4309-2",
+  "e4310-2",
+  "e4312-2",
+  "e4315-2",
+  "e4316-2",
+  "e4317-2",
+  "e4318-2",
+  "e4319-2",
+  "e4320-2",
+  "e4322-2",
+  "e4324-2",
+  "e4325-2",
+  "e4328-2",
+  "e4329-2",
+  "e4330-2",
+  "e4331-2",
+  "e4333-2",
+  "e4334-2",
+  "e4335-2",
+  "e4336-2",
+  "e4337-2",
+  "e4338-2",
+  "e4340-2",
+  "e4341-2",
+  "e4342-2",
+  "e4343-2",
+  "e4345-2",
+  "e4347-2",
+  "e4348-2",
+  "e4349-2",
+  "e4350-2",
+  "e4352-2",
+  "e4354-2",
+  "e4356-2",
+  "e4357-2",
+  "e4359-2",
+  "e4360-2",
+  "e4362-2",
+  "e4363-2",
+  "e4364-2",
+  "e4365-2"
+ ],
+ "faults": [
+  {
+   "id": "e4247-2",
+   "fault": "The crowd is planned as orcs, but the story has a demon army and she holds the bridge alone; it would look like orcs fighting or backing her.",
+   "set": {
+    "behind": "nobody",
+    "others": [],
+    "view": "low, from the demons' side, the front ranks of the demon army burning in the sunrise before her"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4259-2",
+   "fault": "The dead wizard's spirit, which the story turns on, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Hanako, the maid",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the raging ghost of the dead wizard, rising from the rug",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4281-2",
+   "fault": "The tax collector, whom the story turns on, is missing from people; the captain pours wine for nobody.",
+   "set": {
+    "people": [
+     [
+      "our captain, pouring wine",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long copper hair, dark dragon horns and a heavy copper dragon tail, dark spikes marching along its scales"
+     ],
+     [
+      "the tipsy tax collector counting coins",
+      "westerner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4299-2",
+   "fault": "The story is in the Work Yard, but the place is an indoor workshop.",
+   "set": {
+    "place": "an open work yard with a long beam on trestles"
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4307-2",
+   "fault": "The prince who buys the gems is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Sarkany, the dragonkin merc",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long white hair, black dragon horns and a thick white dragon tail with a low crest and gem-like scales"
+     ],
+     [
+      "Marisol, the former merchant",
+      "southerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the prince buying gems",
+      "westerner",
+      "man",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4330-2",
+   "fault": "The neighbour who plays the ghost is missing from people; the sheet is pulled off nobody.",
+   "set": {
+    "people": [
+     [
+      "a merc pulling the sheet",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "a merc with a candle",
+      "dragonkin",
+      "woman",
+      "slender",
+      "long blue hair, pale dragon horns and a heavy blue dragon tail, scaled, a low pale crest along the top"
+     ],
+     [
+      "the neighbour caught under the ghost sheet",
+      "westerner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4337-2",
+   "fault": "The story is at our Archery Range, but the place is a tournament ring.",
+   "set": {
+    "place": "an archery range with straw targets and high wooden stands"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4348-2",
+   "fault": "The story is in the Whipping Yard, but the place is an indoor stone hall.",
+   "set": {
+    "place": "a walled stone yard with rows of pillories under the night sky"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4350-2",
+   "fault": "The man with the torch, whom the story turns on, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "a merc leaping out",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "a merc behind the barrels",
+      "dragonkin",
+      "woman",
+      "curvy",
+      "braided blonde hair, dark dragon horns and a heavy gold dragon tail with dark plates and barrel-broad scales"
+     ],
+     [
+      "the startled man with the torch",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

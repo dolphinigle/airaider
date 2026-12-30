@@ -1,0 +1,446 @@
+{
+ "ids": [
+  "e4887-2",
+  "e4888-2",
+  "e4889-2",
+  "e4893-2",
+  "e4894-2",
+  "e4895-2",
+  "e4897-2",
+  "e4898-2",
+  "e4900-2",
+  "e4901-2",
+  "e4902-2",
+  "e4904-2",
+  "e4907-2",
+  "e4909-2",
+  "e4910-2",
+  "e4911-2",
+  "e4912-2",
+  "e4913-2",
+  "e4914-2",
+  "e4915-2",
+  "e4916-2",
+  "e4917-2",
+  "e4918-2",
+  "e4919-2",
+  "e4920-2",
+  "e4922-2",
+  "e4923-2",
+  "e4924-2",
+  "e4925-2",
+  "e4928-2",
+  "e4929-2",
+  "e4930-2",
+  "e4931-2",
+  "e4933-2",
+  "e4934-2",
+  "e4935-2",
+  "e4936-2",
+  "e4937-2",
+  "e4938-2",
+  "e4939-2",
+  "e4940-2",
+  "e4942-2",
+  "e4945-2",
+  "e4946-2",
+  "e4948-2",
+  "e4950-2",
+  "e4951-2",
+  "e4952-2",
+  "e4953-2",
+  "e4954-2",
+  "e4955-2",
+  "e4956-2",
+  "e4957-2",
+  "e4958-2",
+  "e4959-2",
+  "e4960-2",
+  "e4961-2",
+  "e4963-2",
+  "e4964-2",
+  "e4965-2",
+  "e4966-2",
+  "e4967-2",
+  "e4968-2",
+  "e4969-2",
+  "e4970-2",
+  "e4971-2",
+  "e4973-2",
+  "e4974-2",
+  "e4977-2",
+  "e4978-2",
+  "e4980-2",
+  "e4981-2",
+  "e4982-2",
+  "e4983-2",
+  "e4984-2",
+  "e4987-2",
+  "e4988-2",
+  "e4989-2",
+  "e4990-2",
+  "e4991-2",
+  "e4992-2",
+  "e4993-2",
+  "e4994-2",
+  "e4995-2",
+  "e4997-2",
+  "e4998-2",
+  "e5000-2",
+  "e5001-2",
+  "e5002-2",
+  "e5003-2",
+  "e5004-2",
+  "e5005-2",
+  "e5006-2",
+  "e5007-2",
+  "e5008-2",
+  "e5009-2",
+  "e5010-2",
+  "e5011-2",
+  "e5012-2",
+  "e5013-2"
+ ],
+ "faults": [
+  {
+   "id": "e4893-2",
+   "fault": "The man who set the fire, whom she shot, is missing from people, so nobody can see a first kill.",
+   "set": {
+    "people": [
+     [
+      "Mei, the merc",
+      "easterner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the dead arsonist, lying by the barn with his torch",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4900-2",
+   "fault": "The angel who turns the wall to salt is missing from people.",
+   "set": {
+    "people": [
+     [
+      "the merc ducking",
+      "northerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "the merc peeking up",
+      "dragonkin",
+      "woman",
+      "slender",
+      "long orange hair, dark dragon horns and a thick orange dragon tail covered in scales, with a flame at the tip"
+     ],
+     [
+      "the angel, pointing at the wall",
+      "westerner",
+      "woman",
+      "slender",
+      "long golden hair, large white feathered wings"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4914-2",
+   "fault": "The glassmaker she haggles with is missing, and nobody is behind, so she haggles with no one.",
+   "set": {
+    "people": [
+     [
+      "Kestrel, the haggling merc",
+      "catfolk",
+      "woman",
+      "curvy",
+      "lynx, short sandy hair"
+     ],
+     [
+      "Nimue, the former sailor",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the glassmaker",
+      "westerner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4929-2",
+   "fault": "The buyer, to whom the lie is told and who laughs at it, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Orsina, the former merchant",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "auburn hair in a bun, bronze dragon horns and a thick gold dragon tail with smooth, bronze-shaded scales"
+     ],
+     [
+      "Sigrid, the honest thrall",
+      "northerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the laughing buyer",
+      "westerner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  },
+  {
+   "id": "e4931-2",
+   "fault": "The newcomer from her village, who stands at the gate, is missing from people, and nobody is behind, so the gate is empty.",
+   "set": {
+    "people": [
+     [
+      "Urzka, the merc",
+      "orc",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "the newcomer from her village, down at the gate",
+      "orc",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4935-2",
+   "fault": "The nephew she points at is missing from people, and those behind are all women, so the poisoner cannot be seen.",
+   "set": {
+    "people": [
+     [
+      "Neris, the former assassin, pointing at the nephew",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, long black hair"
+     ],
+     [
+      "Aurelia, the former merchant",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "wavy blonde hair, bronze dragon horns and a heavy bronze dragon tail with smooth burnished scales"
+     ],
+     [
+      "the banker's nephew, caught out",
+      "westerner",
+      "man",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4938-2",
+   "fault": "The devil prince who is thrown down is missing from people, though the story and the view turn on him.",
+   "set": {
+    "people": [
+     [
+      "a merc hurling the prince down",
+      "wolfkin",
+      "woman",
+      "toned",
+      "wolf, long silver hair"
+     ],
+     [
+      "a merc with a drawn sword",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the falling prince of the devils",
+      "westerner",
+      "man",
+      "hunk",
+      "red skin, long black hair, black horns, bat wings wreathed in flames"
+     ]
+    ]
+   },
+   "serious": 4
+  },
+  {
+   "id": "e4951-2",
+   "fault": "Three men come with flowers, but the plan has only one man, and those behind would be women.",
+   "set": {
+    "people": [
+     [
+      "Violetta, the former entertainer",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long purple hair, golden dragon horns and a long thick eastern dragon tail, purple scales, golden fur tuft"
+     ],
+     [
+      "the boldest admirer, a man with flowers",
+      "orc",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "the second admirer, a man with flowers",
+      "elf",
+      "man",
+      "slender",
+      ""
+     ]
+    ],
+    "view": "over her shoulder at three men with flowers, the third man just behind the other two"
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4973-2",
+   "fault": "The pedlar who buys the medicines is missing, and nobody is behind, so the secret sale cannot be seen.",
+   "set": {
+    "people": [
+     [
+      "Tibba, the deceitful thrall, selling the bottles",
+      "catfolk",
+      "woman",
+      "voluptuous",
+      "cat, messy brown hair"
+     ],
+     [
+      "the pedlar, paying for the bottles",
+      "westerner",
+      "woman",
+      "mature",
+      ""
+     ],
+     [
+      "Sylwen, the former healer, far off and unaware",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4990-2",
+   "fault": "The guard to whom she swears, and who saw everything, is missing from people.",
+   "set": {
+    "people": [
+     [
+      "Maude, swearing innocence",
+      "westerner",
+      "woman",
+      "voluptuous",
+      ""
+     ],
+     [
+      "Greta, hiding a slingshot",
+      "wolfkin",
+      "woman",
+      "slender",
+      "German shepherd, short brown hair"
+     ],
+     [
+      "the unconvinced town guard",
+      "westerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e4991-2",
+   "fault": "The ghost knight who bows to her is missing from people, and nobody is behind, so she stands alone in the tomb.",
+   "set": {
+    "people": [
+     [
+      "Suyin, the frail merc",
+      "easterner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "the ghost knight, bowing with the queen's jewelry",
+      "westerner",
+      "woman",
+      "toned",
+      "pale translucent ghost in old plate armour, long white hair"
+     ]
+    ]
+   },
+   "serious": 5
+  },
+  {
+   "id": "e4992-2",
+   "fault": "The palace official who is still burying his gold is missing from people, though the title and the story turn on him.",
+   "set": {
+    "people": [
+     [
+      "the merc following the footprints",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "white wolf, short white hair"
+     ],
+     [
+      "the merc leaning on a spade",
+      "elf",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the palace official, burying his gold",
+      "easterner",
+      "man",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  }
+ ]
+}
