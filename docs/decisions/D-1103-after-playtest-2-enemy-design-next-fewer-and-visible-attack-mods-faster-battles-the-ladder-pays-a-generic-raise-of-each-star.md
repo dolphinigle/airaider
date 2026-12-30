@@ -7812,3 +7812,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3921. **What sways is chosen strictly; and perhaps two prompts, not three** (2026-12-30, the designer, on the proposal of point 3919). Verbatim: "what if you combine the last two? they seem similar?" and "the "thing that sway" needs to be relatively strict anyways"
 
 3923. **The blade's mark often runs over the handle** (2026-12-30, the designer; a question). Verbatim: "also the blade marker -- it often marks the handle? is that inteintonal or theres two parts to this?" *Claude's:* two parts: the line from the hand to the tip (the trail of a swing) takes the handle in on purpose; the glow circles must lie on the blade only, and on about 1 in 7 one touches the handle (E-0759).
+
+3924. **Two prompts on a new sprite's picture, sent at the same time: body and hands; what moves. The rest is Claude's** (2026-12-30, the designer, on points 3919, 3921, 3923). Verbatim: "ok two prompts sound fine. ok ill trust the rest to u no need to show me. summarize then tell me what to do."

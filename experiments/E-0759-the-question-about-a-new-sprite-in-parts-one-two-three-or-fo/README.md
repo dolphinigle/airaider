@@ -2,10 +2,10 @@
 id: E-0759
 title: "The question about a new sprite in parts: one, two, three or four prompts"
 date: 2026-12-30
-status: running
+status: done
 type: lab
 question: Does Haiku mark a new sprite better when the one long question is asked as two, three or four short ones at the same time?
-verdict:
+verdict: "Yes, as two prompts: effects 46 right of 61 for 25 of 42, swaying as good as alone but for loincloths, body and hands the same; a close-up puts the glow on the blade (48 of 51 for 37)"
 decisions: [D-1103]
 commit:
 ---
@@ -43,8 +43,18 @@ E-0738's question had grown to about 2,400 words, and swaying things came out sh
 
 ## The blade's glow (point 3923)
 
-`judge2.py glow`, 105 blades, axe heads and points, blind: circles good on 78, one on the handle on 16, beside it on 11; the dot where the handle ends is right on fewer than half. Not cured by the split. To try: a close-up of the weapon, as the swaying things get.
+`judge2.py glow`, 105 blades, axe heads and points, blind: circles good on 78, one on the handle on 16, beside it on 11; the dot where the handle ends is right on fewer than half. The split does not cure it. **A close-up does** (`glowlook.py`, the 51 weapons of prompt 1): Haiku draws the outline of the part, code puts the circles down its middle: good on 48 (37 before), on the handle on 1 (8 before), the dot right on 38.
+
+## Verdict
+
+**Two prompts (point 3924: "ok two prompts sound fine. ok ill trust the rest to u"):** body and hands; what moves. Then close-ups: of each weapon, of each swaying thing.
+
+## Built in (30 December 2026)
+
+- E-0738 `question.py` `main()`, `moves()`, `STRICT` (the one rule for swaying); `read.py ask()` sends both at once and joins the answers; `closeup.py`; `columns.py struck()`: the spot of the blow only in work pictures whose text names something struck.
+- **Everybody read before:** E-0738 `again.py` (prompt 2 and the weapons' close-ups for the 6,212 mercs and thralls; first answers kept, `final.py build` lays the new ones over them; unit `airaider-sprite-again`, log E-0737 `raw/again.log`, stop `raw/STOP-again`). Enemies: `bulk_units.py` started again from the first file (old results: E-0744 `raw/bulk-one-prompt`), body answers kept. Then `airaider-sway-look` with the strict rule.
+- Tried on 4 new people, 4 read before and 5 enemies: all complete.
 
 ## Next
 
-On the designer's word: into E-0738 `question.py`/`read.py` (new readings only) and the game's own unit question. The running read of 6,212 people keeps the one prompt; whether its effects are read again with prompt 2 is the designer's to say.
+When `airaider-sprite-again` has ended: `final.py build`, then the pairs. A unit drawn during the game asks the same two prompts: v6's own code takes the words from `question.py`.

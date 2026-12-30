@@ -21,13 +21,29 @@ Task 1, the height (image 1). Image 1 shows the idle pose, enlarged, with a rule
 - "feet_bottom": the bottom of the feet (the soles), where the character stands.
 
 Task 2, the points (image 2). """
+import question as QU
+struck = lambda u, g: []      # final.py and E-0744 units.py say which work pictures have something struck, from the table's columns
+def moved(j, k, g, size, h, sway=True):
+    """prompt 2 on the same picture -> (answer, meta), None after three bad answers"""
+    q = QU.moves(k, g, size, h, sway); bad = wait = 0
+    while bad < 3:
+        if os.path.exists(FX + '/STOP'): raise Stop
+        m = {}
+        try:
+            with SLOTS: d = js(call([(j, '')], q, m))
+        except Limit as e: wait += 1; print('LIMIT', e, flush=True); time.sleep(max(0, min(600, 30 * wait, END_AT - time.time()))); continue
+        except Stop: raise
+        except Exception: d = None
+        if isinstance(d, dict) and len({c.get('cell') for c in d.get('cells') or [] if isinstance(c, dict)} & set(g)) == len(g): return d, m
+        bad += 1; time.sleep(2)
 def ask(u, k, fr, tag=''):
     f = f'{RAW}/{u}-{k}{tag}.json'
     if os.path.exists(f): return
-    g = G[k]; j = f'{FX}/tmp/{u}-{k}{tag}.jpg'; at = montage([(n, fr[n]['im']) for n in g], j); size = Image.open(j).size; q = question(k, g, size, F.TYPES, hint(u, g)); im = [(j, '')]
+    g = G[k]; j = f'{FX}/tmp/{u}-{k}{tag}.jpg'; at = montage([(n, fr[n]['im']) for n in g], j); size = Image.open(j).size; h_ = hint(u, g); q = QU.main(k, g, size, h_, struck(u, g)); im = [(j, '')]
     if k == 0:
         jr = f'{FX}/tmp/{u}-ruler{tag}.jpg'; z = ruler(fr['idle']['im'], jr); im = [(jr, 'Image 1, for task 1: the idle frame on its ruler.'), (j, 'Image 2, for task 2: the cells ' + ', '.join(g) + '.')]
         a, b = q.split('Answer with only JSON: '); q = HEIGHT + rep(a, 'This image shows', 'Image 2 shows').replace('The whole image is', 'Image 2 is').replace('PIXELS OF THE WHOLE IMAGE', 'PIXELS OF THE WHOLE IMAGE 2') + 'Answer with only JSON, one object: ' + b.replace('{"cells"', '{"height": {"skull_top": 0, "feet_bottom": 0}, "cells"', 1)
+    two = threading.Thread(target=lambda: E_.update(d=moved(j, k, g, size, h_))); E_ = {}; two.daemon = True; two.start()      # both prompts at the same time
     bad = wait = 0; best = None
     while bad < 3:
         if os.path.exists(FX + '/STOP'): raise Stop
@@ -49,8 +65,12 @@ def ask(u, k, fr, tag=''):
         if c and (best is None or (ok, hit) > (best[0], best[1])): best = (ok, hit, r)
         if ok == len(g) and tot and hit >= .85 * tot: break
         bad += 1; print('again', u, k, 'cells', ok, 'inside', hit, tot, '' if d else t[:120].replace('\n', ' '), flush=True); time.sleep(2)
-    if best: json.dump(best[2], open(f + '.part', 'w')); os.replace(f + '.part', f)
+    if best:       # the second prompt: what moves
+        r = best[2]; r['parts'] = 1; two.join(); e = E_.get('d')
+        if e: r['answer'] = QU.merge(r['answer'], e[0]); r['parts'] = 2; r['meta'] = {**r['meta'], 'usd': (r['meta'].get('usd') or 0) + (e[1].get('usd') or 0)}
+    if best and best[2]['parts'] == 2: json.dump(best[2], open(f + '.part', 'w')); os.replace(f + '.part', f)
     else: open(FX + '/noanswer.txt', 'a').write(f'{u} {k}\n')
+    two.join()
     if not tag and not os.path.exists(FX + '/KEEP'): [os.remove(p) for p, _ in im if os.path.exists(p)]
 
 # ---------- code: from the answer to data
@@ -177,7 +197,9 @@ def build(u, tag='', fr=None):
         for k, g in enumerate(G):
             p = f'{RAW}/{u}-{k}{tag}.json'
             if not os.path.exists(p): miss += g; continue
-            r = json.load(open(p)); cost += r['meta'].get('usd') or 0; C = {c.get('cell'): c for c in r['answer'].get('cells') or [] if isinstance(c, dict)}
+            r = json.load(open(p)); mv = f'{FX}/moves/{u}-{k}.json'
+            if not tag and os.path.exists(mv): r['answer'] = QU.merge(r['answer'], json.load(open(mv))['answer'])      # E-0738 again.py
+            cost += r['meta'].get('usd') or 0; C = {c.get('cell'): c for c in r['answer'].get('cells') or [] if isinstance(c, dict)}
             if k == 0: h, z = r['answer'], r.get('ruler') or 1
             else: same[('', 'work', 'windup')[k]] = r['answer'].get('sameHand')
             if k == 1 and isinstance(t := r['answer'].get('thing'), dict) and num(t.get('work')) and num(t.get('work-b')): same['thing'] = {'name': str(t.get('name'))[:30], **{n: [(t[n][i] - r['at'][n][i]) / r['at'][n][2] for i in (0, 1)] for n in ('work', 'work-b')}}

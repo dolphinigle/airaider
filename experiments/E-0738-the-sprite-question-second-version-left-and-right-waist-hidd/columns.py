@@ -65,6 +65,7 @@ def columns(u):
         if len(best.get('off', [])) <= 2: break
     if best is None: raise err
     t = f'{f}.{os.getpid()}.{threading.get_ident()}'; json.dump(best, open(t, 'w'), ensure_ascii=False, separators=(',', ':')); os.replace(t, f); return best
+def struck(u, g): d = columns(u)['cells']; return [n for n in g if n in ('work', 'work-b') and (d.get(n) or {}).get('struck')]
 def told(u, g):
     d = columns(u); S = {t['name']: t for t in d['things']}; L = []
     for n in g:

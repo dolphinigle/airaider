@@ -54,6 +54,33 @@ def question(k, roles, size, types, hint=''):
     q += '\nAnswer with only JSON: {{"cells": [' + ex + ']' + top + '}}, written compactly: no line breaks, no spaces, whole numbers.'
     return q.format(sway=SWAY if 'idle' in roles else '', n=len(roles), names=', '.join(roles), W=size[0], H=size[1], types=', '.join(f'{a} ({b})' if b else a for a, b in KINDS.items()), how=HOW, fly=FLIES, flies=', '.join(f'{a} ({b})' if b else a for a, b in WORKFX.items()), hint=f'What this character is: {hint}\n\n' if hint else '')
 
+# ---------- the same question as two prompts sent at the same time (D-1103 points 3914, 3921, 3924; measured in E-0759): main() body and hands, moves() effects, what pours, and on the standing picture what sways
+import re as _r
+_B = _r.split(r'\n(?=- )', HEAD); _T = {_r.search(r'"(\w+)"', b)[1]: b.rstrip('\n') for b in _B[1:]}; _EX = {'points': '"points": {{"crown": [815, 420], "waist": [800, 600], "footL": "hidden", "ground": [790, 702]}}', 'eyes': '"eyes": [[820, 455]]', 'items': '"items": [{{"slot": "main", "hand": "R", "shape": "haft", "grip": [850, 560], "base": [930, 580], "head": [960, 590], "glow": [[945, 585, 24]]%s}}]', 'behind': '"behind": []', 'still': '"still": []', 'others': '"others": []', 'air': '"air": []', 'stream': '"stream": null', 'effects': '"effects": []'}
+STRICT = """imagine a light breeze over the standing figure: what would a player expect to see swing by itself, and find odd if it hung still? Be strict: most people have nothing or one such thing. A thing counts only when all of this is true: it is light and soft; it is held at one end or along one edge; nearly all of it hangs free in the air, away from the body or loosely before or behind it; and it is big, at least a fifth of the figure's height. For example a long tail, a cape, a long ponytail, a big loincloth, but anything that fits counts. What is worn on the body moves with the body: coats and their linings, skirts, robes, sleeves, belts and short sash ends, a mane or fur on the shoulders. What is heavy hangs still: metal, chains, pouches. Name what passes, the biggest first, at most two; [] when nothing does."""      # the one rule for what sways; E-0744 swaylook.py asks with it too
+def _fill(q, k, roles, size, hint): return q.format(sway='', n=len(roles), names=', '.join(roles), W=size[0], H=size[1], types=', '.join(f'{a} ({b})' if b else a for a, b in KINDS.items()), how=HOW, fly=FLIES, flies=', '.join(f'{a} ({b})' if b else a for a, b in WORKFX.items()), hint=f'What this character is: {hint}\n\n' if hint else '')
+END = '\nAnswer with only JSON: {{"cells": [%s]%s}}, written compactly: no line breaks, no spaces, whole numbers.'
+def main(k, roles, size, hint='', struck=()):
+    """struck: the cells whose text names something struck or worked on; only there is the spot of the blow asked for"""
+    p = PAIRS.get(k); K = ['points', 'eyes', 'still', 'others', 'items', 'glow', 'behind', 'air']; q = _B[0] + '\n' + '\n'.join(_T[t] for t in K) + '\n'; ex = ''
+    if k == 2: q += SWING.replace('{a}', p[0]).replace('{b}', p[1]) + SHOT; ex = ', "attack": "swing", "leaves": []'
+    S = [c for c in struck if c in roles]
+    if S: q += CONTACT.replace('- "contact"', '- Only in the cell' + ('s ' if len(S) > 1 else ' ') + ' and '.join(S) + ' also "contact"').replace(' null when there is no such spot, as in most calm cells and with a raised hammer.', ' null while the tool is still raised.'); ex = ', "contact": {{"at": [955, 600], "flies": "sparks"}}'
+    top = ', "wrong": ""'; q += TOP
+    if p: q += PAIR.replace('{a}', p[0]).replace('{b}', p[1]); top += ', "stay": {{"part": "right foot", "%s": [410, 700], "%s": [805, 700], "travels": false}}, "sameHand": true' % p
+    if k == 1: q += THING; top += ', "thing": {{"name": "anvil", "work": [500, 698], "work-b": [960, 698]}}'
+    c = S[-1] if S else roles[-1]; return _fill(q + END % ('{{"cell": "%s", ' % c + ', '.join(_EX[t] for t in K if t in _EX).replace('%s', ', "swing": [930, 440]' if k == 2 else '') + ex + '}}', top), k, roles, size, hint)
+def moves(k, roles, size, hint='', sway=True):
+    q = _B[0] + '\n' + _T['stream'] + '\n' + _T['effects'] + '\n'; top = ''
+    if sway and 'idle' in roles: q += '\nAt the top level, beside "cells", also give "loose", for the cell idle only: ' + STRICT + ' For each: "name"; "side": "behind" when the body covers its beginning, else "front"; "curve": five points down its middle, the first where it leaves the body, the last at its tip.\n'; top = ', "loose": [{{"name": "tail", "side": "behind", "curve": [[770, 610], [752, 622], [736, 640], [710, 664], [690, 660]]}}]'
+    return _fill(q + END % ('{{"cell": "%s", "stream": null, "effects": []}}' % roles[-1], top), k, roles, size, hint)
+def merge(a, b):
+    """the two answers as one, in the form the one question had"""
+    C = {c.get('cell'): dict(c) for c in a.get('cells') or [] if isinstance(c, dict)}
+    for c in b.get('cells') or []:
+        if isinstance(c, dict) and c.get('cell') in C: C[c['cell']].update({k: c[k] for k in ('effects', 'stream') if k in c})
+    return {**a, 'cells': list(C.values()), **({'loose': b['loose']} if isinstance(b.get('loose'), list) else {})}
+
 # ---------- the names: asked and handed over as NEW, worked on as OLD
 OLD = {'waist': 'belt', 'handR': 'handF', 'handL': 'handB', 'shoulderR': 'shoulderF', 'shoulderL': 'shoulderB'}; NEW = {v: k for k, v in OLD.items()}
 def old(c):
