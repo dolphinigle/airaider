@@ -14,7 +14,9 @@ For every screen there is one view: a plain value put together from the modules'
 - **What would change** (dragging somebody, picking a squad, a relic, an upgrade) comes from `If` with the same command the button sends. Never a second formula.
 - **What the player may see beforehand** never comes from dice. End the week? and the week's changes come from Week's `Forecast`.
 - **The view never says why somebody should do something,** it only leads there: a page has a button to the screen that belongs to it (3713).
-- **One value for a thing that stands on many screens** *(Claude's names)*: `UnitCard`, `UnitRow` (Roster, captive list, teaching, 3714), `GoodCard`, `BuildingPlate`, `LootCard`, `QuestNotice`, `RelicCard`, `EffectLine`.
+- **One value for a thing that stands on many screens** *(Claude's names)*: `UnitCard`, `UnitRow` (Roster, captive list, teaching, 3714), `GoodCard`, `BuildingPlate`, `LootCard`, `QuestNotice`, `RelicCard`, `EffectLine`, `SpokenLine`.
+- **`SpokenLine`, wherever somebody speaks:** who, the text, its expression (one of 19, 3879), and whether it can be heard. The expression gives clip, face and pose. Two ways to play it, and the view says which: **comments beside each other** (paper, special edition, report): all show, one by chance is heard each time the screen is opened, never the same person twice running, a press on a face plays theirs (3890, 3894). **A conversation** (a quest's start, mid-quest, leaving, homecoming): one at a time, in order, each is heard (3891). Which comment is heard is the screen's own chance and stands nowhere.
+- **`Outside`:** the fort's land, season, this week's weather, and the player's flag. Asked by every picture that shows the outdoors or a flag. The hour is the screen's: always day, and one night in about 7 seconds as a week ends.
 - **No Power anywhere** (2414).
 - **Not in the state:** what is open, picked, filtered, sorted; animations; what was looked at. The few of these that a save keeps (the Market's tier switches, the goods bar's opened rows, the last sorting) lie on the session's `Desk`; no module reads it.
 
@@ -25,9 +27,11 @@ For every screen there is one view: a plain value put together from the modules'
 | Piece | Shows | Reads | Sends |
 |---|---|---|---|
 | Top bar | week and season, next raid; Prestige tier, gold, free Prestige with the way to the next prize; manpower, Morale; Terror, captives, Control against Defiance; injured, about to leave | Calendar, Events, Prestige, Stock, Work, Needs, Units, Captives, Week (forecast) | opens |
-| A good's popup | stock, weeks it lasts, who makes and uses it, its chain | Stock, Work, Needs, Fort, Trade, Week (forecast) | `BuyGoods`; opens |
+| A good's popup | stock, weeks it lasts, who makes and uses it, its chain | Stock, Work, Needs, Fort, Trade, Week (forecast) | opens; it only informs (3658) |
+| Left menu | every place with its number (how many wait), its lock and what opens it | Fort, Finds, Quests, Trade, Records, Factions, Prestige | opens |
+| A prize, wherever one is won | the loot card and what it is for | the module that owns the thing | |
 | A unit's card | the same facts everywhere | Units, Needs, Relics, Work, Relations, Epithets | opens |
-| Dragging a unit | every place green with what they would add, or why not | Work, Needs, Trade, Quests; `If` | `GiveJob` (also swaps), `TakeOffJob`; `Send`; `Lend`; `GiveRelic` |
+| Dragging a unit | every place green with what they would add, or why not | Work, Needs, Trade, Quests; `If` | `GiveJob` (also swaps), `TakeOffJob`; `Seat`; `Lend`; `GiveRelic` |
 | The general dialog | a question before what can't be taken back | the command's refusal and its loss | the command asked about |
 
 ## Before the game
@@ -35,7 +39,7 @@ For every screen there is one view: a plain value put together from the modules'
 | Screen | Reads | Sends |
 |---|---|---|
 | Title | the saves, Profile | opens New company, Load, Options |
-| New company, seven pages: story and difficulty; you, rolled; you, created; companions; home; name and flag; look over | NewGame (`Draft`, `PointsLeft`, `MayBegin`), Factions (the lands), Units (the people) | NewGame's: `NewCompany`, `PickScenario`, `PickDifficulty`, `Wish`, `Roll`, `ChooseWay`, `Choose`, `WriteSelf`, `PickHome`, `NameCompany`, `SetFlag`, `Begin` |
+| New company, seven pages: story and difficulty; you, rolled; you, created; companions; home; name and flag; look over | NewGame (`Draft` with its `Flavor`, `PointsLeft`, `MayBegin`), Factions (the lands), Units (the people; the avatar's words can be changed here and later, 3996) | NewGame's: `NewCompany`, `PickScenario`, `PickDifficulty`, `Wish`, `Roll`, `ChooseWay`, `Choose`, `WriteSelf`, `PickHome`, `NameCompany`, `SetFlag`, `Begin` |
 | The opening story | NewGame (scenario, name) | |
 | Menu, Save, Load | the session, Calendar, Stock | none: the session's |
 | Options | NewGame, Units (`PeopleSettings`), Profile | `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`; all else is the Profile's |
@@ -44,10 +48,10 @@ For every screen there is one view: a plain value put together from the modules'
 
 | Screen | Reads | Sends |
 |---|---|---|
-| **The fort:** rooms, people, menus with their locks, seals of the goals, row of cards, End Week | Fort, Work, Units, Quests (who is away), Training, Records (goals), Finds (how many wait), Week | `EndWeek` (opens End the week?); dragging |
+| **The fort:** rooms, people, menus with their locks, seals of the goals, row of cards, End Week | Fort, Work, Units, Quests (who is away), Training, Records (goals), Finds (how many wait), Week; **outside:** Factions (land, `Weather`), Calendar (season), NewGame (`Flag`) | `EndWeek` (opens End the week?); dragging |
 | Goods bar | Stock, Work, Needs, Week (forecast) | opens a good |
 | The full goods list; the Goods page | Stock, Work, Needs, Fort (what is locked), Trade | opens |
-| Data view: a colour and one number a room | Work, Needs, Prestige | |
+| Data view: a colour and one number a room | Work, Needs, Prestige, Units (injuries) | |
 | **Build layer** | Fort, Stock, Units (can anybody work there) | `OpenPlace`, `ClosePlace`, `Build`, `AddRoom`, `Demolish`, `MoveBuilding`; Trade's `BuyMissing` (buys the goods, then builds) |
 | Building tree | Fort, Prestige, Stock, Work (what it does) | opens Build with that building |
 | "Smithy built!" | Fort, Work, Units | opens |
@@ -64,15 +68,17 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | Production (tiles) | Work, Stock | `Paint`, `SetAuto`, `MakeUntil`, `AutoMay`, `LowerLimit`; `BuyTile`; workers |
 | Need buildings, Dormitory with its Rooms | Needs, Stock, Units, Relics | `Tick`, `SetMode`, `Newcomers`; workers |
 | Infirmary | Units, Work, Stock | `GiveJob` and `TakeOffJob` for its beds; workers |
-| Prestige buildings, Gate | Prestige, Relics, Items | workers |
+| Prestige buildings | Prestige, Relics, Items | workers |
+| **The Gate, the Port:** the land and the weather seen through the opening (3908, 3916, 3927). **The player's flag** hangs on the Gate at all four tiers, long banners, and in the Guild Hall at tiers 2 and 3 (3909, 3926) | Prestige; `Outside` | workers (the Gate has none) |
 | Buildings of Control | Captives, Work, Needs | workers |
 | Warehouse | Stock, Relics | `PutOnCombinator`, `TakeOffCombinator`; opens Inventory |
 | Obedience Classroom | Captives, Trade | `SetMark`, `TrainFirst`; opens the captive list |
 | Prison | Captives, Units, Needs | opens the captive list |
-| Exercise Yard, Training Hall | Training, Captives, Units | `StopLesson`; opens teaching |
+| Exercise Yard, Training Hall | Training, Captives, Units | opens teaching, with that lesson; nothing is stopped here (3716) |
 | War Room | Quests, Fort | `SetMix`, `Target`, `DoNotDrop` |
 | Recruit building, Captive Market building | Finds, Work | `SetWish`; workers |
 | Embassy | Factions, Work, Stock | `Paint` (a wagon to a faction); workers |
+| **A faction's page** in it: its home, one of its two envoys, a greeting, the step's name large, the week's change with its reasons, what the steps give | Factions (`Step`, `NextWeek`, `Greetings`, `Deals`, `Lanes`, `RelationOf`), Work, Stock | the same |
 | Contracts Office | Trade, Work | opens the quest board; workers |
 | Arsenal, Supply Room | Items, Stock | none: read only (2970) |
 | Market's building | Trade | opens the Market |
@@ -87,21 +93,21 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 
 | Screen | Reads | Sends |
 |---|---|---|
-| **Quest board:** quests, side quests, the map | Quests, Trade, Factions, Events (threats), Finds (loot), Fort, NewGame (home) | `PickQuest`, `ClearSquad` (Call back); `LetGoRequest` (reroll, 10 gold); opens |
-| **Squad** with the battle items over it | Quests (chance, injury, checks), Fight (`Match`), Units, Items, Relics, Relations, Needs; `If` | `Send`, `BringBack`, `MoveInSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack` |
+| **Quest board:** quests with the badge of what lies on them and how many weeks it still lasts, side quests, the map | Quests (`ConditionsNow`), Trade, Factions, Events (threats), Finds (loot), Fort, NewGame (home) | `PickQuest`, `ClearSquad` (Call back); `LetGoRequest` (reroll, 10 gold); opens |
+| **Squad** with the battle items over it | Quests (chance, injury, checks), Fight (`Match`), Units, Items, Relics, Relations, Needs; `If` | `Seat`, `BringBack`, `MoveInSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack` |
 | A side quest's drawer | Trade, Units, Captives, Stock, Relics | `Lend`, `KeepHome`, `HandOver`, `Keep`, `AimAt`, `Deliver`, `KeepGoods`, `LetGoRequest` |
-| Leaving: shout, march, on the map | Quests, Units, Asks (the line) | `ClearSquad` (Call back, until End Week) |
-| **Mid-quest:** rooms, fight, check, boss, somebody goes down, a check fails | the steps Week played: Quests, Fight's `Record`, Units, Asks | none: all is decided |
-| Quest complete, homecoming | the same, Finds, Epithets | |
+| Leaving: the envoy and a merc's answer, shout, march, on the map | Quests (`SquadLeft`), Units, Factions (the flag), Asks (the line) | `ClearSquad` (Call back, until End Week) |
+| **Mid-quest:** the banner of a condition, rooms, fight, an item breaks a mod, check, boss, somebody goes down, a check fails | the steps Week played: Quests, Fight's `Record` (with the force of each blow), Units (looks, voices), Asks | none: all is decided |
+| Quest complete, homecoming (a conversation, 3894) | the same, Finds, Epithets | |
 
 ## The week's end
 
 | Screen | Reads | Sends |
 |---|---|---|
 | **End the week?** at most four big lines, the worst first; a squad that isn't full comes before all | Week (`EndOfWeek`), and from it Units, Work, Needs, Stock, Quests, Training, Trade, Events | the mending ones: `BuyMissing`, `Deliver`, `Tick`, `BuyTiles`; opens the Jobs screen (people without a job); `EndWeek` |
-| **The report** | Records (`Report`), Prestige | opens |
+| **The report,** at most four comments | Records (`Report`), Prestige | opens |
 | A small step of Prestige; a new tier | Prestige, Units | opens |
-| **The newspaper,** and a story opened | Records (`Paper`), Events | opens the quest a story brings |
+| **The newspaper,** and a story opened: laid out by the stars of its event, five ways, two MUST side by side, or none (4019); BREAKING on each MUST; the small news; the engravings chosen for the middle, and those for spare room at the right, as many as fit; the comments | Records (`Paper`), Events, NewGame (the company's name), Calendar | opens the quest a story brings |
 | Special edition, the year's page (also the company's chronicle) | Records (`YearPage`) | |
 | Old papers | Records (`Weeks`) | |
 | Calendar, the year only | Calendar, Records (`ComingUp`, `Weeks`) | |
@@ -111,8 +117,8 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | Screen | Reads | Sends |
 |---|---|---|
 | Roster | Units, Needs, Work, Relics, Quests, Trade, Training | opens |
-| **A unit's page:** merc, thrall, captive; with the list of relations | Units, Needs, Relics, Work, Relations, Epithets, Captives, Trade, Fight | `Dismiss`, `LetGo`, `Stay`; `SendToPens`; `MakeThrall`, `WinOver`, `SellCaptive`; `TakeOffRelic`; on a merc Relations' `ChooseLoveInterest`, then in its place `Propose` once they are friends, and `ForgetLoveInterest`; opens |
-| **Character:** story, voice, portrait, figures | Units, Epithets, Relations (the avatar's marriage), Asks (what is running, the price) | `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetVoice`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `AskLook`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`; `ShowEpithet`, `ShowNewestEpithet`; the avatar, once married to somebody of the other gender: Relations' `SetTryForAChild`; Asks' `Drop` |
+| **A unit's page:** merc, thrall, captive; with the list of relations | Units, Needs, Relics, Work, Relations, Epithets, Captives, Trade, Fight; **the family:** Relations' `ChildOf` ("expecting a child with Bera", "their daughter grows up in the Elven Woods") and `OffQuests` with the week it ends; why somebody can't be the Love Interest | `Dismiss`, `LetGo`, `Stay`; `SendToPens`; `MakeThrall`, `WinOver`, `SellCaptive`; `TakeOffRelic`; on a merc Relations' `ChooseLoveInterest`, then in its place `Propose` once they are friends, and `ForgetLoveInterest`; opens |
+| **Character:** story, voice, portrait, figures with the sounds of work, free time and attack (3977) | Units, Epithets, Relations (the avatar's marriage), Asks (what is running, the price); content: the list of sounds | `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetVoice`, `SetSounds`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `AskLook`, `AskPoses`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`, `WearLook`; `ShowEpithet`, `ShowNewestEpithet`; the avatar, once married to somebody of the other gender: Relations' `SetTryForAChild`; Asks' `Drop` |
 | Teaching | Training, Captives, Units, Needs, Work, Week (next week's Morale) | `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`; `MakeThrall`, `WinOver` |
 | Captive list | Captives, Trade, Units, Training, Events (a runaway) | `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay` |
 | Morale; Terror | Needs, Stock, Units, Relations, Relics, Captives, Fort | `Tick`, `SetMode`, `Newcomers` |
@@ -146,7 +152,7 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 
 ## Doesn't fit yet
 
-Nothing. **A painting of the fort when a tier is reached** is a picture the game takes (2394): it lies beside the save, not in the state; Prestige's row only says week and tier.
+**The family has no accepted picture of its own on two screens:** the lines about a child and the buttons Love Interest and Propose are not on the accepted page of a unit, the switch "Try for a child" not on Character ([concept-art.md](../concept-art.md)). They take the look of their neighbours until somebody draws them. **A painting of the fort when a tier is reached** is a picture the game takes (2394): it lies beside the save, not in the state; Prestige's row only says week and tier.
 
 ## Questions for the designer
 

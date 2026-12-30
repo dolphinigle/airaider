@@ -371,7 +371,7 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 |---|---|---|---|
 | **Regenerating** | chest | green sparkles, always |  |
 | **Vampiric** | from the victim to the enemy | red drops fly back on each hit |  |
-| **Evasive** | the whole body | leaves an afterimage while its dodge is ready |  |
+| ~~Evasive~~ | | *not in v6: nobody dodges ([Fight.md](v6-modules/Fight.md))* | |
 | **Thorns** | round the body | a ring of thorns flashes when hit up close |  |
 | **Mirrored** | in front | a glassy pane flashes when hit by magic |  |
 | **Volatile** | chest | an unsteady orange glow, a blast on death | `bomb` |

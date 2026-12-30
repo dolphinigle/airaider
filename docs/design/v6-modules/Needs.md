@@ -59,7 +59,7 @@ Conditions: `SpiritsAre` (low: Morale or Terror holds back their level; high: se
 
 **Tells:** `SpiritsSet(unit, before, now, level)`, `NeedShort(good, share covered)`, `NeedMissed(unit, need)`, `WentHungry(unit, need, weeks)`, `WarnedOfLeaving(unit, need)`, `LeftHungry(unit, need)`, `FirstServed(side, good, unit)`, `WagesPaid(amount)`. Records hears them.
 
-**Hears:** `UnitJoined` and `StandingChanged` (Units): spirits 0, level 1 carried, ticks as the modes say, own comforts dealt for a merc. `UnitLeft`: clears its rows. `BuildingBuilt` needs no hearing: what is served is worked out.
+**Hears:** `UnitJoined` and `StandingChanged` (Units): spirits 0, level 1 carried, ticks as the modes say, own comforts dealt for a merc. Somebody `Unmet` tells nothing and so uses nothing: a child who is away eats at the place where they live. `UnitLeft`: clears its rows. `BuildingBuilt` needs no hearing: what is served is worked out.
 
 ## 6. Numbers others may raise
 

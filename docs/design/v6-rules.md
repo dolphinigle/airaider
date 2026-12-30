@@ -125,7 +125,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The AI is paid with AI credit, bought in packs of $5, $10, $20, $40 and $100. The player can’t use a key of their own.** (3479)
 - **Every spoken line has an expression, which picks the short sound the speaker makes (and the face and the pose, *Claude's*). Lines written beforehand got theirs from Haiku; when the AI writes a line in the game, it gives the expression with it.** *v5: The face picks the sound.* (3879)
 - **Where several people comment (the paper, the week's report), every comment shows from the start, and each time you open it one of them at random speaks: their face moves while their sound plays.** (3890, 3894) **In quests and other conversations one speaks at a time, seen large, their bubble popping out.** (3891)
-- **Each use of the AI has its own switch in the settings.** (FT-086)
+- **The AI's uses have three switches in the settings: quest stories, what your people say, names and descriptions.** What the player asks for by a button (a look, a voice) needs none. (3476; FT-086)
 - **After Early Access: a player can let others use the pictures they had made. It is off until they turn it on.** (FT-095, 3742)
 - **After Early Access: the AI can paint your fort for a Prestige tier. Until then a screenshot hangs there.** (2394, 3742)
 - **The AI never makes anything explicit. Sexy, hot and suggestive are fine. For pictures we trust OpenAI’s own filter and add no check of ours.** For texts, the AI’s instructions say it, as in v5. (1332, 1346, 3743)

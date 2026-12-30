@@ -46,7 +46,7 @@ The sheet is only drawn from a splash the player has kept: it copies that splash
 
 ## 4. Cutting out
 
-[`cutter.py`](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/cutter.py) is the one to carry over (with `v5/server/unitart/magenta_key.py`, which it calls). In order:
+[`cutter.py`](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/cutter.py) is the one to carry over (with `v5/server/unitart/magenta_key.py`, which it calls). **It runs on our server, as it is** ([v6-ai.md](v6-ai.md) part 3); the game gets the finished cuts, so no C# version is needed. In order:
 
 1. **A border the painter drew round the whole sheet** goes: only rows and columns at the very edge that are foreign colour nearly end to end, so feet on the bottom edge stay.
 2. **The key,** once over the whole sheet: the ground's real colour is measured, never assumed; what is joined to the edge goes, then enclosed gaps (between arm and body); the rim is un-mixed toward the dark outline.

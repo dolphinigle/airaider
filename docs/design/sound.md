@@ -426,7 +426,7 @@ Each unit sounds like **its own look**, so two enemies of one type can differ. A
 | A shot or throw | `swing-<weapon>` as it leaves |
 | A spell | `cast-<element>` as it leaves |
 | It lands | `land-<weapon>` (a spell `land-spell-<element>`), with `body-<body>` when an enemy is struck (none for a merc or thrall, point 3947); blocked: `hit-metal` in place of the body |
-| It misses | `miss` alone |
+| It misses | *not in v6: every blow lands ([Fight.md](v6-modules/Fight.md)); `miss` stays unused* |
 | It does nothing (immune) | silence |
 | A critical hit | `crit` over the landing |
 | A heavy hit on an enemy | their `voice-<voice>-hurt` over it |

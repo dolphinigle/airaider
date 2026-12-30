@@ -45,8 +45,8 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | `OpenFinds(ids)` | none or more than five (2356, 2956); one of them isn't there | nothing | no |
 | `Hire(unit)` | they don't wait; no free bed | nothing. Going over the manpower limit only warns (D-0839) | no: they are one of us now, and leave as anybody does |
 | `Capture(unit)` | they don't wait; no free pen | nothing | no |
-| `TurnAway(unit)` | they don't wait; marked already | nothing | yes, until End week |
-| `UndoTurnAway(unit)` | not marked | nothing | |
+| `TurnAway(one or several units)`: all shown can be marked at once | they don't wait; marked already | nothing | yes, until End week |
+| `UndoTurnAway(one or several units)` | not marked | nothing | |
 | `SetWish(building, skill / people / gender, or none)` | the upgrade for the notice isn't built (`UpgradeIsBought`). Factions forbids a people whose blueprint is missing | nothing | yes, by setting it again |
 
 - Recruits, captives, relics and chests can be mixed among the five. (2956)
@@ -60,7 +60,7 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 |---|---|---|
 | `Pull(dice, table, budget, level, difficulty, leans)` → a list of loot | Deals loot, rules 1 to 11 | Quests, Factions, Trade, Prestige, Events |
 | `GiveLoot(loot, from)` | Hands a list over: gold, goods and items to their owners at once, the rest to `Unopened` | the same |
-| `AddCovered(kind, star, level, from, leans)` | One covered find, with or without fixed leans | Factions, Prestige, Events, Trade |
+| `AddCovered(kind, star, level, from, leans)` | One covered find, with or without fixed leans: a people for sure ("one of the best of the elves", 36 events), a sure skill | Factions, Prestige, Events, Trade |
 | `StarOf(dice, work)` | The star of a unit by how much work searched for it, rule 13 | own step, Factions |
 | `ValueOf(find or star)` | gold, rule 17 | Views, Trade |
 | `NewcomersCome(change)`, `WaitingLeave(change)` | part 8 | Week |
@@ -174,7 +174,7 @@ Inside a word, between it and its plusses, by the base chances (`P.loot.base`: C
 
 21. **At most five at once.** Order of the show: everything under 4★ together, then each 4★, then each 5★. A single card can be opened alone. (2356, 2956; concept-art.md) The order comes with the fact, so both games show the same.
 22. **Rare enough for a big moment:** a find of 2★ or more when it comes home; a person or relic of 4★ or more when opened. (`P.finds`)
-23. **A relic is simply ours** when opened. A recruit or captive goes to `Waiting`. **Nothing is decided at the opening.** A captive says a line. (3847)
+23. **A relic is simply ours** when opened. A recruit or captive goes to `Waiting`. **Nothing is decided at the opening.** A captive says one line, on the reveal and again on Who stays (3847, 3902): by the disposition they would have as a thrall, their main skill or fighting style, and sex; with its expression. [Units.md](Units.md) has the rule, E-0756 the 2,760 lines. *Which one it is stands with the unit; Finds only says that it is the moment.*
 24. **The card shows** star, leans with their chance, and where it comes from; never a level. (2957, 2685)
 
 **Who stays**
@@ -185,7 +185,7 @@ Inside a word, between it and its plusses, by the base chances (`P.loot.base`: C
 
 **General**
 
-28. **What an event brings comes with the event,** not before. (3435) Events asks `AddCovered` when it is posted.
+28. **What an event brings comes with the event,** not before. (3435) Events asks `AddCovered` when it is posted. *Test:* the event "an elf, one of the greatest in the whole world, joins us", 5★: a covered recruit of 5★, surely an elf, in Fortune the week the paper tells it.
 29. **A Mythic prize ignores the limit of 40%** a quest sets for its biggest piece. (v6-build section 8) Quests keeps that rule; Finds marks the loot as Mythic.
 
 ## 11. Changed from v5
