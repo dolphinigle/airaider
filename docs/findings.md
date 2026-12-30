@@ -423,6 +423,7 @@ Rules:
 - **A sound plan made screen by screen forgets what merely happens.** Buttons, fights and openings were covered; news, results, seasons, crowds and decorations were not. Go through the rules and the pictures as well as the screens, and let a fresh reader hold the merged list against the sources: 38 rows had been lost or marked wrong. (E-0757)
 - **A Godot 4.8 C# game for Windows can be built on this Linux PC and run on the designer's Windows PC.** Without a .sln file the export leaves the C# part out and still ends with warnings only, so a build must check that the game's DLL is there. (E-0760)
 - **Romance from Friend is enough for families.** A rough model of the relationship rules gives a wedding in 97 to 100% of games and a child home in 96%; the one paper figure of 0.3 couples a company was no basis for saying that most games see none (E-0765)
+- **Draw a set of screens as edits of one paper, and lay the parts that must never change over each by code: they then match to the pixel, and pictures the game already has are set in by code too** (E-0764)
 
 ## Doesn't work
 

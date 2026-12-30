@@ -164,6 +164,7 @@
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
 | In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
 | Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg` and 6 more |  | Paper.tsx:38 |
+| Done | The paper: an event of 1 to 5 stars | How much of the paper the week's event takes, by its stars | `screens/paper-stars-1-half.jpg` and 4 more | pt 4019, E-0764 | Paper.tsx:38 |
 | Done | The paper: the special edition | The year's first week: the year before in stories; its year's page is also the company's chronicle | `screens/paper-5-special-edition.jpg` | pt 3494, E-0722; its guide: special-edition-guide/ | Paper.tsx:74 |
 | Done | The paper: reading old news | The cellar where a year's papers are stored: a year that is over, a year still running | `screens/old-papers-1-year-over.jpg`, `screens/old-papers-2-running-year.jpg` | pt 3540, E-0726 | Paper.tsx:74 |
 | Done | The paper: MUST events | Two at once side by side, and one alone; the BREAKING stamp | `screens/paper-6-two-must-events.jpg` | pt 3519, E-0726 |  |
