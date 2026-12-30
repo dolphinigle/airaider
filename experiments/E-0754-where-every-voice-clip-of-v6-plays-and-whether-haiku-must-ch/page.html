@@ -43,14 +43,14 @@ ul{margin:8px 0 0;padding-left:20px}li{margin:5px 0}
 @media(max-width:800px){.place{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.who button span{display:none}.who button{padding:2px 10px}h1{font-size:28px}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:block;border:1px solid var(--line);border-width:0 0 1px;padding:10px}.stack td{display:block;border:0;padding:2px 0}}
 </style></head><body>
-<div class="w"><header><h1>Where the voices play</h1><nav class="tabs"><button id="t-play">Where they play</button><button id="t-turns">Speaking in turn</button><button id="t-haiku">Haiku work</button><button id="t-clips">The 25 kinds</button></nav></header></div>
+<div class="w"><header><h1>Where the voices play</h1><nav class="tabs"><button id="t-play">Where they play</button><button id="t-turns">Comments</button><button id="t-haiku">Haiku work</button><button id="t-clips">The 25 kinds</button></nav></header></div>
 <div class="who"><div class="w" id="who"></div></div>
 <main id="play"><div class="w">
 <p class="lead" style="margin-top:18px">Choose a voice above and press ▶. <b>By the line</b> means the clip follows what that one line says, so it changes with every line. <span class="new" style="margin:0">New</span> is my proposal; the rest was settled before.</p>
 <div id="groups"></div>
 <h2>Everywhere</h2><ul id="rules"></ul><p style="margin-top:12px" id="none"></p></div></main>
 <main id="turns" hidden><div class="w">
-<h2>The comments speak in turn</h2><p class="lead">Every comment is there to read from the start. Open the screen and they speak one after another; the face that speaks moves. Press a face to hear it again.</p>
+<h2>One comment is heard</h2><p class="lead">Every comment is there to read from the start. Each time you open the screen, one of them at random speaks and their face moves. Press any face to hear it.</p>
 <div id="scenes"></div><p class="note">The voices are stand-ins from the four recorded people; only the kind of sound fits each comment.</p></div></main>
 <main id="haiku" hidden><div class="w">
 <h2>Haiku gives every written line its expression</h2>
@@ -100,7 +100,7 @@ $('rules').innerHTML=D.rules.map(r=>`<li>${e(r)}</li>`).join('');$('none').textC
 let run=0;const still=()=>{run++;A.pause();document.querySelectorAll('.on').forEach(x=>x.classList.remove('on'))};
 const say=(c,b)=>new Promise(async ok=>{const l=(await load(c.v))[c.k],k=c.v+c.k;let i=Math.floor(Math.random()*l.length);if(l.length>1&&i===last[k])i=(i+1)%l.length;last[k]=i;const r=run;
  A.src='data:audio/mpeg;base64,'+l[i][1];const end=()=>{b.classList.remove('on');ok()};A.onended=end;A.onpause=()=>{if(!A.ended)end()};b.classList.add('on');A.play().catch(end)});
-const open=async s=>{still();const r=run,b=[...document.querySelectorAll(`[data-s="${s}"].face`)];await Promise.all(D.scenes[s].say.map(c=>load(c.v)));for(let i=0;i<b.length;i++){await new Promise(f=>setTimeout(f,i?350:500));if(r!==run)return;await say(D.scenes[s].say[i],b[i]);if(r!==run)return}};
+const open=async s=>{still();const r=run,b=[...document.querySelectorAll(`[data-s="${s}"].face`)];await Promise.all(D.scenes[s].say.map(c=>load(c.v)));let i=Math.floor(Math.random()*b.length);if(i===last['s'+s])i=(i+1)%b.length;last['s'+s]=i;await new Promise(f=>setTimeout(f,900));if(r===run)say(D.scenes[s].say[i],b[i])};
 $('scenes').innerHTML=D.scenes.map((s,n)=>`<section class="scene"><div class="top"><h3>${e(s.name)}</h3><button class="play" data-open="${n}">Open ${e(s.what)}</button></div><div class="stage"><img src="${s.img}" alt="${e(s.name)}">${s.say.map((c,i)=>{const [x,y,X,Y]=c.face,[W,H]=s.size,w=X-x,h=Y-y;return `<button class="face${w<100?' s':''}" data-s="${n}" data-i="${i}" aria-label="Hear: ${e(c.words)}" style="left:${100*x/W}%;top:${100*y/H}%;width:${100*w/W}%;height:${100*h/H}%;background-image:url(${s.img});background-size:${100*W/w}% ${100*H/h}%;background-position:${100*x/(W-w)}% ${100*y/(H-h)}%"></button>`}).join('')}</div></section>`).join('');
 const T=['play','turns','haiku','clips'],tab=t=>{T.forEach(x=>{$(x).hidden=x!==t;$('t-'+x).setAttribute('aria-pressed',x===t)});document.querySelector('.who').hidden=t==='haiku'||t==='turns'};
 T.forEach(t=>$('t-'+t).onclick=()=>{still();location.hash=t;tab(t);scrollTo(0,0)});

@@ -118,7 +118,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The game is whole without the AI: everything the AI would write also exists written beforehand.** *v5: It plays without the AI, on short stock lines.* (893, 2769)
 - **The AI is paid with AI credit, bought in packs of $5, $10, $20, $40 and $100. The player can’t use a key of their own.** (3479)
 - **Every spoken line has an expression, which picks the short sound the speaker makes (and the face and the pose, *Claude's*). Lines written beforehand got theirs from Haiku; when the AI writes a line in the game, it gives the expression with it.** *v5: The face picks the sound.* (3879)
-- **Where several people comment (the paper, the week's report), every comment shows from the start and they speak in turn: the face of the one who speaks moves while their sound plays.** (3890) **In quests and other conversations one speaks at a time, seen large, their bubble popping out.** (3891)
+- **Where several people comment (the paper, the week's report), every comment shows from the start, and each time you open it one of them at random speaks: their face moves while their sound plays.** (3890, 3894) **In quests and other conversations one speaks at a time, seen large, their bubble popping out.** (3891)
 - **Each use of the AI has its own switch in the settings.** (FT-086)
 - **After Early Access: a player can let others use the pictures they had made. It is off until they turn it on.** (FT-095, 3742)
 - **After Early Access: the AI can paint your fort for a Prestige tier. Until then a screenshot hangs there.** (2394, 3742)
