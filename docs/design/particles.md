@@ -557,5 +557,5 @@ Tier 4 is enlarged 1.22 from the bottom edge and tiers 4 and 5 are dimmed for th
 
 **No design is left open.** The words, the colours of the elements and what is seen for each thing are written above. What remains is work, a row each in [v6-todo.md](../v6-todo.md):
 
-1. **B32, B33, B34:** the marks on the pictures. **B35:** all of them in the form of section 8.
+1. **B32:** the marks on the unit pictures (places and curios are being finished, E-0744). **B35:** all of them in the form of section 8.
 2. **C42:** the effects built in Godot. The designer sees one fight and one room moving first: whether it is pretty, too much or too little can only be judged moving. The page's effects are stand-ins; the accepted ones are written down here with their numbers (how many, how long, how big).

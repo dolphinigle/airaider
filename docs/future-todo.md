@@ -58,6 +58,8 @@ The designer, during the 2026-11-14 playtest, verbatim: "add a future todo: merc
 
 ## FT-008 — Body type as a trait
 
+**DROPPED (2026-12-30, D-1103 point 3938), the designer:** "body type as trait is never planned, remove."
+
 **Status:** future todo, a question to settle, not designed · **Reported:** 2026-11-14
 
 The designer, during the 2026-11-14 playtest, verbatim: "also pls add to TODO whether we want to add body type to traits." What exists: every picture in the unit art table (E-0208, 540 rows) has a `body` (hunk, curvy, slender, bara, voluptuous, musclegut, athletic, bear, lean, thick, mature); a merc's body traits in the game (Strong / Weak, Tough / Frail, Fat / Skinny and the like, with attribute shifts) are rolled apart from the picture, so a merc rolled Fat can be drawn slender. The question: whether the picture's body type becomes a trait (shown, perhaps with an effect), and whether the rolled body traits should follow the picture. Related: D-0615's question of whether the picture's archetype becomes the merc's personality.
