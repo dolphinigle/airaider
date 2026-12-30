@@ -54,6 +54,22 @@ For the bulk: 38 x 165 = 6,270 pairs, 18,810 pasts, about $75 and two hours at f
 
 **Sizes now.** 150 archetypes go for both genders, 9 for women, 6 for men: 315 pairs of archetype and gender. Pasts: 315 x 38 backgrounds x 3 = 35,910, about $170, five hours at four at once. Joins: 11 written ways (free: the start, quest, Inn, faction, Prestige, request; captive: quest, Captive Market, faction, Prestige, request) x 315 x 3 = 10,395. Events (126 give a recruit, 98 a captive) tell their own story, so a general reason would contradict it: proposed, one sentence for each such event instead.
 
+## Whole stories, merc and captive apart (point 3959)
+
+`story.py s1 Cook merc` and `story.py s1 Hunter captive`: ten people a call (five archetypes, both genders), 3 stories each, plain he and she. A merc's story ends with why they look for a company; a captive has a separate `captured` line. Claude read all 60: 30 different jobs in each 30, one clear event each, endings that grow out of the story. Weak: the mercs' endings often use the same words ("join mercenaries"). $0.20 and about 90 s a call of 30, more than the earlier shape ($0.14, 60 s). The page: `page5.py`.
+
+**Size:** 315 x 38 x 2 = 23,940 combinations. One story each: about 800 calls, $160, five hours at four at once; three each: $480, fifteen hours. A game meets well under a hundred people, so the same combination hardly ever comes twice: proposed, one round over all combinations, then a second and third if wanted.
+
+## The job table (the designer, 2026-12-30: two stories each, "start with a table")
+
+Verbatim: "ok 2 each is fine then. i think you want to start with a table though (pls check table making), specifically, just tabling for each combination what the two jobs should be so that its varied etc. for the jobs, do take inspiration from the jogs we had for designing the merc / unit table." So 47,880 stories, and first a table that names the job of each.
+
+`jobs.py Soldier Cook`: by tables.md, one table for one question, one writer side by side. One Opus call plans a whole background (165 archetypes, 1,260 jobs) with the titles of that background's people in the unit table before it. In `table/jobs/`. Soldier: 299 different jobs, none more than 10 times; Cook: 252, none more than 11; no row missing, no job twice in a row of the table. About $0.50 and 140 s a background, so all 38: about $19 and 25 minutes. Page: `page6.py`. To mend in the brief: 43% of the Soldier jobs are some kind of guard (60 of 630 cells have two); a few odd or modern ones (queue guard, cocktail mixer); no school or orphanage.
+
+## The job table against the unit table's jobs (the designer asked)
+
+`compare.py Soldier Cook` (Opus low matches the titles). Soldier: 381 titles, 280 of them name a job, 245 of those (88%) are in the new table, 35 missing. Cook: 236, 188, 168 (89%), 20 missing. Up to 170 of the 299 Soldier jobs and 153 of the 252 Cook jobs match no title; many are thin copies of "guard" and "innkeeper". Proposed, not answered yet: every real job of the unit table first, a new one only for a clearly different story, a good job up to about 12 times in a background; Soldier and Cook again that way before the other 36.
+
 ## Next
 
 The designer's word on the ten. Then the pasts (one call a background and ten archetypes) and the join reasons (100 a call, so that no idea comes back); a reader over all of it for the same idea coming back.
