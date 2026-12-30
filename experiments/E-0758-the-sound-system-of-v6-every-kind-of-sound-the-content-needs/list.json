@@ -874,595 +874,743 @@
  "ambience": [
   {
    "name": "fighting practice",
-   "category": "Fighting"
+   "category": "Fighting",
+   "plays": "all the while"
   },
   {
    "name": "weapons in a rack",
-   "category": "Fighting"
+   "category": "Fighting",
+   "plays": "now and then"
   },
   {
    "name": "arrows whizzing past",
-   "category": "Fighting"
+   "category": "Fighting",
+   "plays": "now and then"
   },
   {
    "name": "cannon far off",
-   "category": "Fighting"
+   "category": "Fighting",
+   "plays": "now and then"
   },
   {
    "name": "marching",
-   "category": "Fighting"
+   "category": "Fighting",
+   "plays": "all the while"
   },
   {
    "name": "hammer on metal",
-   "category": "Metal and smithing"
+   "category": "Metal and smithing",
+   "plays": "all the while"
   },
   {
    "name": "blade on grindstone",
-   "category": "Metal and smithing"
+   "category": "Metal and smithing",
+   "plays": "all the while"
   },
   {
    "name": "metal clinking",
-   "category": "Metal and smithing"
+   "category": "Metal and smithing",
+   "plays": "now and then"
   },
   {
    "name": "metal groaning",
-   "category": "Metal and smithing"
+   "category": "Metal and smithing",
+   "plays": "now and then"
   },
   {
    "name": "chains clinking",
-   "category": "Metal and smithing"
+   "category": "Metal and smithing",
+   "plays": "all the while"
   },
   {
    "name": "bellows",
-   "category": "Metal and smithing"
+   "category": "Metal and smithing",
+   "plays": "all the while"
   },
   {
    "name": "wood creaking",
-   "category": "Wood"
+   "category": "Wood",
+   "plays": "now and then"
   },
   {
    "name": "floorboards",
-   "category": "Wood"
+   "category": "Wood",
+   "plays": "now and then"
   },
   {
    "name": "ship timbers",
-   "category": "Wood"
+   "category": "Wood",
+   "plays": "now and then"
   },
   {
    "name": "hammers and saws",
-   "category": "Wood"
+   "category": "Wood",
+   "plays": "all the while"
   },
   {
    "name": "hollow wood knocking",
-   "category": "Wood"
+   "category": "Wood",
+   "plays": "now and then"
   },
   {
    "name": "picks and hammers on stone",
-   "category": "Stone and earth"
+   "category": "Stone and earth",
+   "plays": "all the while"
   },
   {
    "name": "stone grinding",
-   "category": "Stone and earth"
+   "category": "Stone and earth",
+   "plays": "all the while"
   },
   {
    "name": "pebbles or dust trickling",
-   "category": "Stone and earth"
+   "category": "Stone and earth",
+   "plays": "all the while"
   },
   {
    "name": "sand blowing",
-   "category": "Stone and earth"
+   "category": "Stone and earth",
+   "plays": "all the while"
   },
   {
    "name": "heavy stone footsteps",
-   "category": "Stone and earth"
+   "category": "Stone and earth",
+   "plays": "now and then"
   },
   {
    "name": "cave hush",
-   "category": "Stone and earth"
+   "category": "Stone and earth",
+   "plays": "all the while"
   },
   {
    "name": "deep rumble",
-   "category": "Stone and earth"
+   "category": "Stone and earth",
+   "plays": "now and then"
   },
   {
    "name": "drips",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "trickle or fountain",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "stream or river",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "waterfall",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "still water lapping",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "waves on a shore",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "heavy surf",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "under water",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "fish splashing",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "now and then"
   },
   {
    "name": "thick bubbling",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "fizzing brew",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "slime dripping",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "wet squelching",
-   "category": "Water and wet things"
+   "category": "Water and wet things",
+   "plays": "all the while"
   },
   {
    "name": "torch",
-   "category": "Fire and steam"
+   "category": "Fire and steam",
+   "plays": "all the while"
   },
   {
    "name": "hearth or campfire",
-   "category": "Fire and steam"
+   "category": "Fire and steam",
+   "plays": "all the while"
   },
   {
    "name": "furnace or great fire",
-   "category": "Fire and steam"
+   "category": "Fire and steam",
+   "plays": "all the while"
   },
   {
    "name": "lava",
-   "category": "Fire and steam"
+   "category": "Fire and steam",
+   "plays": "all the while"
   },
   {
    "name": "embers ticking",
-   "category": "Fire and steam"
+   "category": "Fire and steam",
+   "plays": "all the while"
   },
   {
    "name": "fuse",
-   "category": "Fire and steam"
+   "category": "Fire and steam",
+   "plays": "all the while"
   },
   {
    "name": "steam hissing",
-   "category": "Fire and steam"
+   "category": "Fire and steam",
+   "plays": "all the while"
   },
   {
    "name": "gas hissing",
-   "category": "Fire and steam"
+   "category": "Fire and steam",
+   "plays": "all the while"
   },
   {
    "name": "ice cracking",
-   "category": "Ice and snow"
+   "category": "Ice and snow",
+   "plays": "now and then"
   },
   {
    "name": "snow sliding",
-   "category": "Ice and snow"
+   "category": "Ice and snow",
+   "plays": "now and then"
   },
   {
    "name": "breeze",
-   "category": "Wind and weather"
+   "category": "Wind and weather",
+   "plays": "all the while"
   },
   {
    "name": "strong wind",
-   "category": "Wind and weather"
+   "category": "Wind and weather",
+   "plays": "all the while"
   },
   {
    "name": "wind moaning through gaps",
-   "category": "Wind and weather"
+   "category": "Wind and weather",
+   "plays": "all the while"
   },
   {
    "name": "draught in a tunnel",
-   "category": "Wind and weather"
+   "category": "Wind and weather",
+   "plays": "all the while"
   },
   {
    "name": "empty hall echo",
-   "category": "Wind and weather"
+   "category": "Wind and weather",
+   "plays": "all the while"
   },
   {
    "name": "storm",
-   "category": "Wind and weather"
+   "category": "Wind and weather",
+   "plays": "all the while"
   },
   {
    "name": "thunder far off",
-   "category": "Wind and weather"
+   "category": "Wind and weather",
+   "plays": "now and then"
   },
   {
    "name": "rain on a roof",
-   "category": "Wind and weather"
+   "category": "Wind and weather",
+   "plays": "all the while"
   },
   {
    "name": "leaves rustling",
-   "category": "Plants"
+   "category": "Plants",
+   "plays": "all the while"
   },
   {
    "name": "reeds and grass",
-   "category": "Plants"
+   "category": "Plants",
+   "plays": "all the while"
   },
   {
    "name": "branches creaking",
-   "category": "Plants"
+   "category": "Plants",
+   "plays": "now and then"
   },
   {
    "name": "axes and falling trees far off",
-   "category": "Plants"
+   "category": "Plants",
+   "plays": "now and then"
   },
   {
    "name": "pot boiling",
-   "category": "Cooking"
+   "category": "Cooking",
+   "plays": "all the while"
   },
   {
    "name": "frying and sizzling",
-   "category": "Cooking"
+   "category": "Cooking",
+   "plays": "all the while"
   },
   {
    "name": "dishes",
-   "category": "Cooking"
+   "category": "Cooking",
+   "plays": "now and then"
   },
   {
    "name": "cloth or banners flapping",
-   "category": "Cloth, leather and rope"
+   "category": "Cloth, leather and rope",
+   "plays": "all the while"
   },
   {
    "name": "curtains or silk",
-   "category": "Cloth, leather and rope"
+   "category": "Cloth, leather and rope",
+   "plays": "all the while"
   },
   {
    "name": "rope creaking",
-   "category": "Cloth, leather and rope"
+   "category": "Cloth, leather and rope",
+   "plays": "all the while"
   },
   {
    "name": "loom",
-   "category": "Cloth, leather and rope"
+   "category": "Cloth, leather and rope",
+   "plays": "all the while"
   },
   {
    "name": "paper and pages",
-   "category": "Paper, pens and paint"
+   "category": "Paper, pens and paint",
+   "plays": "now and then"
   },
   {
    "name": "coins",
-   "category": "Coins, glass and small things"
+   "category": "Coins, glass and small things",
+   "plays": "now and then"
   },
   {
    "name": "glass tinkling",
-   "category": "Coins, glass and small things"
+   "category": "Coins, glass and small things",
+   "plays": "all the while"
   },
   {
    "name": "sand running through glass",
-   "category": "Coins, glass and small things"
+   "category": "Coins, glass and small things",
+   "plays": "all the while"
   },
   {
    "name": "bones clacking",
-   "category": "Coins, glass and small things"
+   "category": "Coins, glass and small things",
+   "plays": "now and then"
   },
   {
    "name": "things swinging or knocking together",
-   "category": "Coins, glass and small things"
+   "category": "Coins, glass and small things",
+   "plays": "now and then"
   },
   {
    "name": "door or gate swinging",
-   "category": "Doors, locks and traps"
+   "category": "Doors, locks and traps",
+   "plays": "now and then"
   },
   {
    "name": "shutters banging",
-   "category": "Doors, locks and traps"
+   "category": "Doors, locks and traps",
+   "plays": "now and then"
   },
   {
    "name": "jaws or shears snapping",
-   "category": "Doors, locks and traps"
+   "category": "Doors, locks and traps",
+   "plays": "now and then"
   },
   {
    "name": "clock ticking",
-   "category": "Machines and wheels"
+   "category": "Machines and wheels",
+   "plays": "all the while"
   },
   {
    "name": "gears turning",
-   "category": "Machines and wheels"
+   "category": "Machines and wheels",
+   "plays": "all the while"
   },
   {
    "name": "great machine",
-   "category": "Machines and wheels"
+   "category": "Machines and wheels",
+   "plays": "all the while"
   },
   {
    "name": "electric hum and crackle",
-   "category": "Machines and wheels"
+   "category": "Machines and wheels",
+   "plays": "all the while"
   },
   {
    "name": "water wheel",
-   "category": "Machines and wheels"
+   "category": "Machines and wheels",
+   "plays": "all the while"
   },
   {
    "name": "mill or press",
-   "category": "Machines and wheels"
+   "category": "Machines and wheels",
+   "plays": "all the while"
   },
   {
    "name": "crane or winch",
-   "category": "Machines and wheels"
+   "category": "Machines and wheels",
+   "plays": "now and then"
   },
   {
    "name": "cart wheels",
-   "category": "Machines and wheels"
+   "category": "Machines and wheels",
+   "plays": "all the while"
   },
   {
    "name": "low magic hum",
-   "category": "Magic"
+   "category": "Magic",
+   "plays": "all the while"
   },
   {
    "name": "bright shimmer",
-   "category": "Magic"
+   "category": "Magic",
+   "plays": "all the while"
   },
   {
    "name": "dark pulse",
-   "category": "Magic"
+   "category": "Magic",
+   "plays": "all the while"
   },
   {
    "name": "glass ringing",
-   "category": "Magic"
+   "category": "Magic",
+   "plays": "all the while"
   },
   {
    "name": "whispers",
-   "category": "Magic"
+   "category": "Magic",
+   "plays": "all the while"
   },
   {
    "name": "ghostly moan",
-   "category": "Magic"
+   "category": "Magic",
+   "plays": "now and then"
   },
   {
    "name": "slow heartbeat",
-   "category": "Magic"
+   "category": "Magic",
+   "plays": "all the while"
   },
   {
    "name": "lute or harp",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "all the while"
   },
   {
    "name": "fiddle",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "all the while"
   },
   {
    "name": "flute or pipes",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "all the while"
   },
   {
    "name": "organ",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "all the while"
   },
   {
    "name": "jaw harp",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "all the while"
   },
   {
    "name": "music box or fair organ",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "all the while"
   },
   {
    "name": "choir",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "all the while"
   },
   {
    "name": "drums",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "all the while"
   },
   {
    "name": "war drums far off",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "now and then"
   },
   {
    "name": "horn far off",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "now and then"
   },
   {
    "name": "small bell",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "now and then"
   },
   {
    "name": "church bell",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "now and then"
   },
   {
    "name": "gong",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "now and then"
   },
   {
    "name": "gavel",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "now and then"
   },
   {
    "name": "wind chimes",
-   "category": "Music and bells"
+   "category": "Music and bells",
+   "plays": "all the while"
   },
   {
    "name": "footsteps near by",
-   "category": "People moving"
+   "category": "People moving",
+   "plays": "all the while"
   },
   {
    "name": "footsteps far off",
-   "category": "People moving"
+   "category": "People moving",
+   "plays": "all the while"
   },
   {
    "name": "murmur",
-   "category": "People moving"
+   "category": "People moving",
+   "plays": "all the while"
   },
   {
    "name": "tavern crowd",
-   "category": "People moving"
+   "category": "People moving",
+   "plays": "all the while"
   },
   {
    "name": "market crowd",
-   "category": "People moving"
+   "category": "People moving",
+   "plays": "all the while"
   },
   {
    "name": "cheering crowd",
-   "category": "People moving"
+   "category": "People moving",
+   "plays": "now and then"
   },
   {
    "name": "praying or chanting",
-   "category": "People moving"
+   "category": "People moving",
+   "plays": "all the while"
   },
   {
    "name": "shouted orders",
-   "category": "People moving"
+   "category": "People moving",
+   "plays": "now and then"
   },
   {
    "name": "screams far off",
-   "category": "People moving"
+   "category": "People moving",
+   "plays": "now and then"
   },
   {
    "name": "songbirds",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "crows",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "owl",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "pigeons",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "gulls",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "bird of prey",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "parrot",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "hens and geese",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "wings",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "bats",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "horses",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "cows",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "sheep and goats",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "pigs",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "camels",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "deer or elk",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "elephants",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "monkeys",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "dogs",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "wolves",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "cats purring",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "big cat or bear growling",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "huge beast",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "dragon",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "big animal snoring",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "chewing or gnawing",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "rats and scuttling",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "snakes hissing",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "frogs and toads",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "seals or whales",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   },
   {
    "name": "crickets",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "bees",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "flies",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "ants and beetles clicking",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "all the while"
   },
   {
    "name": "something big swishing to and fro",
-   "category": "Animals"
+   "category": "Animals",
+   "plays": "now and then"
   }
  ],
  "attack starts": {

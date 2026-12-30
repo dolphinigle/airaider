@@ -106,7 +106,7 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 | Kind | What is dealt | The answer | Without the AI |
 |---|---|---|---|
 | **Look, written** | who they are, body, colours, the player's own instructions | the 17 look lines, four faces, 14 poses, the sounds of attack, work and leisure (3920; step by step: [sound.md](../sound.md#made-while-the-game-runs)) | the player types it |
-| **One pose, read again** (`AskPose`) | the edited pose | what is held, what flies, what is worked on, its sounds (a changed attack, work or leisure only: [sound.md](../sound.md#made-while-the-game-runs)) | the old row |
+| **One pose, read again** (`AskPose`) | the edited pose; for its sounds their clothes, what they carry and the sentences of wind-up, attack, work and leisure | what is held, what flies, what is worked on, its sounds (a changed attack, work or leisure only: [sound.md](../sound.md#made-while-the-game-runs)) | the old row |
 | **Splash** | the look lines | a picture of 1024 × 1024 with four faces | none: the old picture |
 | **Sheet of figures** | the **kept** splash, the 14 poses | a picture of 1280 × 1008 | none: the old figures |
 | **Sheet, measured** (three calls, one for each row) | the cut sheet | height, points for effects, picture pairs | the numbers of a cast figure of that body *(Claude's)* |

@@ -25,12 +25,14 @@ START = {'Swings': 'light swing; heavy swing; thrust; whirl', 'Shots and throws'
 BLOW = {'Sharp': 'cut; chop; stab; claw; bite', 'Hard': 'smash; punch; thump', 'Whipping': 'slap; lash; wrap', 'Wet or many': 'splash; swarm; insects', 'Magic and bursts': 'burst; sear; wave; erupt; ring; touch'}
 MATERIAL = {'Metal': 'metal; hollow metal; loose metal; coins', 'Hard': 'wood; stone; clay; glass; ice; bone; shell', 'Soft': 'cloth; leather; rope; paper; leaves; flesh; food', 'Loose or wet': 'earth; liquid; slime', 'Unreal': 'fire; spirit'}
 START, BLOW, MATERIAL = ({k: S(v) for k, v in d.items()} for d in (START, BLOW, MATERIAL))
+# ambience that comes back now and then, at odd times; all other ambience runs on without a gap (point 3932; which is Claude's)
+NOW = set(S('cannon far off; heavy stone footsteps; deep rumble; fish splashing; ice cracking; snow sliding; thunder far off; branches creaking; axes and falling trees far off; wood creaking; floorboards; ship timbers; hollow wood knocking; metal groaning; metal clinking; weapons in a rack; arrows whizzing past; dishes; paper and pages; coins; bones clacking; things swinging or knocking together; door or gate swinging; shutters banging; jaws or shears snapping; crane or winch; ghostly moan; war drums far off; horn far off; small bell; church bell; gong; gavel; cheering crowd; shouted orders; screams far off; crows; owl; gulls; bird of prey; parrot; wings; horses; cows; sheep and goats; pigs; camels; deer or elk; elephants; monkeys; dogs; wolves; big cat or bear growling; huge beast; dragon; snakes hissing; seals or whales; something big swishing to and fro'))
 def check():
     a = sys.argv; sys.argv = ['x', 'count']; import importlib; p = importlib.import_module('pass'); sys.argv = a; import lists as L
     HOW = {y: k for k, v in p.SOUND.items() for y in v if y != 'animal snoring'}; AMB = [y for v in p.AMB.values() for y in v]
     for i, want in enumerate((list(HOW), AMB)):
         got = [y for v in CAT.values() for y in v[i]]; assert sorted(got) == sorted(want), (i, 'left out', set(want) - set(got), 'unknown', set(got) - set(want), 'twice', [k for k, n in collections.Counter(got).items() if n > 1])
     for d, l in ((START, L.START), (BLOW, L.BLOW), (MATERIAL, L.M)): got = [y for v in d.values() for y in v]; assert sorted(got) == sorted(l), set(got) ^ set(l)
-    return HOW
+    assert NOW <= set(AMB), NOW - set(AMB); return HOW
 if __name__ == '__main__':
-    HOW = check(); json.dump({'effects': [{'name': y, 'category': c, 'plays': HOW[y]} for c, v in CAT.items() for y in v[0]], 'ambience': [{'name': y, 'category': c} for c, v in CAT.items() for y in v[1]], 'attack starts': START, 'attack lands': BLOW, 'materials': MATERIAL}, open(H + '/list.json', 'w'), indent=1); print(len(CAT), 'categories'); [print(f'{len(v[0]):3} {len(v[1]):3}  {c}') for c, v in CAT.items()]
+    HOW = check(); json.dump({'effects': [{'name': y, 'category': c, 'plays': HOW[y]} for c, v in CAT.items() for y in v[0]], 'ambience': [{'name': y, 'category': c, 'plays': 'now and then' if y in NOW else 'all the while'} for c, v in CAT.items() for y in v[1]], 'attack starts': START, 'attack lands': BLOW, 'materials': MATERIAL}, open(H + '/list.json', 'w'), indent=1); print(len(CAT), 'categories'); [print(f'{len(v[0]):3} {len(v[1]):3}  {c}') for c, v in CAT.items()]
