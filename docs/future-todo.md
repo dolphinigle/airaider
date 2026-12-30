@@ -1557,4 +1557,9 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 ## FT-181: A couple's child, raised by the fairies (the designer, 2026-12-30)
 
 - **The designer:** "a married man/female couple can get a pregnancy, which queues two events: in 9 months a birth event, and in 16 years a coming of age event"; then "magically grown or something"; "ok lets do this. it should also add a very strong compaitblity bonus making it difficult to get divorced when pregnant".
-- Changed the same day (point 3998): raised by elves, 60 weeks, 117 events, a core document of its own: [family.md](design/family.md). To build: with Relations in v6.
+- Changed the same day (point 3998): a core document of its own: [family.md](design/family.md), and again with point 4001 (sent to their own people's land on the first birthday; 126 events for the children). To build: with Relations in v6.
+
+## FT-182: The player's own marriage: Love Interest and Propose (the designer, 2026-12-30)
+
+- **The designer:** "add a todo that player (avatar) can also get married and player can choose their partner (a button or something to try and flirt with them or something) and that player (avatar) character should NEVER be participating in a random lover or marriage event" (the whole text: D-1103 point 4001).
+- The design: [family.md](design/family.md), "The player's own marriage". To write: 81 wedding events. To build: with Relations in v6.
