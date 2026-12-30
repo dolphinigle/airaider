@@ -819,10 +819,10 @@ One or two a week. By what the event does.
 
 **Who:** Tries twice as hard as anyone, and trips over it. Has a bruise for every good intention.
 
-**Talks:** Flustered and apologetic, "oops", "sorry, sorry!", interrupted by whatever just fell. Cheerful again a moment later.
+**Talks:** Cheerful and hopeful, and first to laugh about it. Tells yesterday's accident as a good story, and is proud of everything that arrived in one piece. Now and then a line is cut short by whatever just fell: "Oops!" Says sorry only when something really broke.
 
-**Voice, him:** A man in his twenties with an animated, thin voice, flustered and apologetic, well-meaning.\
-**Voice, her:** A woman in her twenties with a high, animated voice, flustered and apologetic, well-meaning.
+**Voice, him:** A man in his twenties with an animated, thin voice, cheerful and eager, just a little flustered.\
+**Voice, her:** A woman in her twenties with a high, animated voice, cheerful and eager, just a little flustered.
 
 - Meeting you: "Hello! Oh no, was that vase old?"
 - Given a job: "I'll be careful this time! I promise!"
@@ -953,10 +953,10 @@ One or two a week. By what the event does.
 
 **Who:** Knows exactly what a sword can do, and wants no part of it. Has stayed alive this long by always knowing where the door is.
 
-**Talks:** Quick and nervous, bargaining. Looks for the safe job, the way out, and somebody big to stand behind. Goes anyway, shaking, when a friend is in danger.
+**Talks:** At ease and quietly funny when it is safe, and proud of never having been a hero. Has an eye for thick walls, back doors and dull jobs. When something could hurt them: quick, bargaining, behind somebody big. Goes anyway, shaking, when a friend is in danger.
 
-**Voice, him:** A man in his thirties with a nasal, thin voice, nervous and pleading.\
-**Voice, her:** A woman in her twenties with a nasal, high voice, nervous and pleading.
+**Voice, him:** A man in his thirties with a nasal, mellow voice, good-humoured and cautious, a nervous laugh never far away.\
+**Voice, her:** A woman in her twenties with a nasal, high voice, good-humoured and cautious, a nervous laugh never far away.
 
 - Meeting you: "Nice walls. Is there a back gate?"
 - Given a job: "Is it dangerous? How dangerous, exactly?"

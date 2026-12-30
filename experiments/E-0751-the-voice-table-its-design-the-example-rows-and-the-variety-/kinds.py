@@ -1,4 +1,4 @@
-"""The coward and the klutz: what we have and the middle ground (page "Coward and klutz"; the first round with five archetypes: git, point before). python3 kinds.py -> raw/kinds/index.html; every 'now' line is checked against the files"""
+"""The coward and the klutz: what we have and the middle ground (page "Coward and klutz"; the first round with five archetypes: git, point before). python3 kinds.py -> raw/kinds/index.html; every 'now' line is checked against the files (as they were before the fix of 2026-12-30: check() fails now)"""
 import json, re, glob, html, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]; D = json.loads((R/'tools/pools/archetypes.json').read_text()); e = html.escape
 SETS = '\n'.join(open(f).read() for f in sorted(glob.glob('sets/*.txt'))); FIN = glob.glob(str(R/'experiments/E-0684*/final'))[0]
