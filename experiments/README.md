@@ -642,4 +642,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0763](E-0763-328-new-characters-for-the-weak-spots-of-the-cast-246-mercs-/) | 328 new characters for the weak spots of the cast: 246 mercs and 82 thralls | sim | running |  | 2026-12-30 |
 | [E-0764](E-0764-the-weekly-paper-by-the-stars-of-its-event-concept-art-for-v/) | The weekly paper by the stars of its event, concept art for v6 | research | running |  | 2026-12-30 |
 | [E-0765](E-0765-how-often-a-company-sees-a-wedding-and-a-child-come-home/) | How often a company sees a wedding and a child come home | sim | done | Nearly every game has a wedding (first about week 55 to 60) and a child home (first about week 180); romance from Friend is enough, nothing else moves. | 2026-12-30 |
+| [E-0767](E-0767-which-event-roles-are-romantic-so-that-the-player-s-own-char/) | Which event roles are romantic, so that the player's own character is never cast in them | lab | done | "230 of 7,635 events: 123 are about a couple by their own condition, 107 more only in their text. The list is roles.json." | 2026-12-30 |
 <!-- index:end -->

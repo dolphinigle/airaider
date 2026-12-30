@@ -202,10 +202,12 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 **Love** (448, 442, 1426; `P.relations.romance`): after a good meeting, 10% × what a feels × what b feels.
 
 - What somebody feels: 1 if the other's gender fits their orientation, 0.1 if not, 0.1 if they are asexual; × 2 if Lustful, × ¼ if Chaste.
-- 0 if they are not at least good friends, or are family, or one of them has a partner, or one had a break-up in the last 24 weeks, or both are thralls. A merc and a thrall may.
+- 0 if they are not at least friends (4001; v5: good friends), or are family, or one of them has a partner, or one had a break-up in the last 24 weeks, or both are thralls. A merc and a thrall may.
 - Former couples may once: then they "made up", without the mood *Fell in love*.
 
-> *Example:* good friends, a straight Lustful man and a straight woman: 10% × 2 × 1 = **20%**. If she is gay: 10% × 2 × 0.1 = 2%.
+> *Example:* friends, a straight Lustful man and a straight woman: 10% × 2 × 1 = **20%**. If she is gay: 10% × 2 × 0.1 = 2%.
+
+**The avatar is never in a romance by itself** (4001, FT-182; [family.md](../family.md) "The player's own marriage"): 0 in the roll above, never "made up", engaged or wed by the week, and `BecomeTied` lovers refuses them. Only the player's Propose sets it. The Love Interest and the spouse are 0 for everybody else. *Test:* 350 weeks without Propose, many seeds: the avatar's `Romance` is none in every week.
 
 **Orientation** is a trait of the unit; Units rolls and keeps it. Straight 90, bisexual 5, gay 4, asexual 1 in a hundred (437). The player chooses None, Fewer, Default, More or Lots for each (3739); a change counts only for people who come later (3847). The steps stand in Units' `PeopleSettings`.
 
@@ -253,7 +255,7 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 
 **An event makes two people friends, rivals or lovers** (203 events, `BecomeTied`; 3863):
 
-- **It may come only when they are at least halfway:** friends from opinion 10 (the step is 20), rivals from −10 (the step is −20), lovers from 20 (the step is good friends, 40), and only two who may fall for each other and have no partner. Two who already are what the event would make them don't fit.
+- **It may come only when they are at least halfway:** friends from opinion 10 (the step is 20), rivals from −10 (the step is −20), lovers from 10 (the step is friends, 20; 4001), and only two who may fall for each other and have no partner. Two who already are what the event would make them don't fit.
 - **Then the opinion jumps to the step.** *(Claude's: what was missing is written down as one meeting of that size and fades over 24 weeks like the others, so they stay friends only if they go on getting along.)* Lovers become a couple at once.
 
 > *Example:* two at 12 become friends: a meeting worth +8, opinion 20. Two at 9: the event isn't for them.
@@ -270,7 +272,7 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 
 ## 12. Doesn't fit yet
 
-Nothing.
+The family rules of [family.md](../family.md) (Love Interest, Propose, pregnancy, children, kin in every pairing) are not yet written into this page's tables, commands and facts.
 
 ## 13. Questions for the designer
 
