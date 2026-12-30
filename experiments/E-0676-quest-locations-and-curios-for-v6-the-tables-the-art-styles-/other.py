@@ -101,13 +101,20 @@ def prompts(I=None):
             d = json.load(open(f"{O}/{r['id']}.json")); x = r['a']; Q.append(dict(r['c'], kind=x[3] if len(x) > 3 else r['c']['kind'], concept=d['name'] + '.', words=dict(noname=1, people='1', title='The thing:', before=AP.kin(d['before_art']), after='The same, afterwards. ' + AP.kin(d['after_art']))))
         open(f'prompts/{i}.txt', 'w').write(F.sheet(Q)); n += 1
     print(n, 'prompts')
+U = [0, 0]; GL = threading.Lock()
+def used():   # per cent of the Codex week that is gone
+    try: return max(int(x) for x in re.findall(r'"usedPercent": (\d+)', subprocess.run(['python3', '/tmp/claude-1000/s/949761096634/scratchpad/codexleft.py'], capture_output=True, text=True, timeout=60).stdout))
+    except Exception: return U[1]
 def draw(n, I):
     from pic import PIC; todo = [i for i in sheets() if (not I or i[:4] in I or i in I) and not os.path.exists(PIC(f'raw/pics/{i}.png'))]; bad = [0]; t0 = time.time(); print(len(todo), 'to draw', flush=True)
     def go(i):
         if bad[0] >= 3: return
+        with GL:
+            if time.time() - U[0] > 120: U[:] = [time.time(), used()]
+        if U[1] >= 90: return   # folder 2 draws on the same week
         o = subprocess.run(['bash', 'draw.sh', i], capture_output=True, text=True); k = os.path.exists(f'raw/pics/{i}.png'); bad[0] = 0 if k else bad[0] + 1; print(round(time.time() - t0), (o.stdout.strip() or o.stderr)[:300], flush=True)
     with TX(n) as x: list(x.map(go, todo))
-    print('STOPPED: three in a row brought nothing' if bad[0] >= 3 else 'done', flush=True)
+    print('STOPPED: three in a row brought nothing' if bad[0] >= 3 else f'STOPPED: Codex at {U[1]}%' if U[1] >= 90 else 'done', flush=True)
 AGE = 'This is a figure in the big-headed miniature style of a mobile game, in which every adult has a big head and a short body. Judge only by face, build and clothes: would a player take this person for a grown adult, or could it be a teenager or a child? Think shortly. The last line is one word: ADULT, UNCLEAR, CHILDLIKE, or NOBODY when no person can be seen.'
 def look(I):   # Haiku's look (watch.py's question, twice before it is a fault), a free description, every person's age (pictures 1a to 2b), a clear background -> raw/play/check/other.json, saved after each sheet
     import watch as W, artprompt as AP, set1; from PIL import Image; from pic import PIC

@@ -102,12 +102,12 @@ curios:
   after: She sits on the edge of the giant book, laughing, with torn bits of paper in her hair.
   other:
     sex: man
-    name: "Man stuck in a book"
-    concept: "An orc man in leather armour, stuck up to his waist in the pages of a giant open book."
+    name: "Man buried under books"
+    concept: "An orc man in leather armour, buried up to his chest under a big heap of fallen books."
     skills:
-    - "takes both his hands and pulls him out"
-    - "reads the story aloud to its happy end, and the book lets him go"
-    after: "He sits on the edge of the giant book, laughing, with torn bits of paper in his hair."
+    - "lifts the heavy books off him and pulls him out"
+    - "piles the books into a neat tower beside him, until he is free"
+    after: "He sits on the heap of books, laughing, with an open book on his head like a hat."
 - name: Map thief
   concept: An elf man in fine black gloves, standing at a reading desk and cutting a map out of an old book with a tiny knife.
   kind: person
