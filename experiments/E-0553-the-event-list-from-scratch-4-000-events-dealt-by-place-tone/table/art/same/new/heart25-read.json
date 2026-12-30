@@ -1,0 +1,60 @@
+{
+ "ids": [
+  "e6331-1",
+  "e6331-2",
+  "e6332-1",
+  "e6332-2",
+  "e6333-1",
+  "e6333-2",
+  "e6334-1",
+  "e6334-2",
+  "e6335-1",
+  "e6335-2",
+  "e6336-1",
+  "e6336-2",
+  "e6337-1",
+  "e6337-2",
+  "e6338-1",
+  "e6338-2",
+  "e6339-1",
+  "e6339-2",
+  "e6340-1",
+  "e6340-2",
+  "e6341-1",
+  "e6341-2",
+  "e6342-1",
+  "e6342-2",
+  "e6343-1",
+  "e6343-2",
+  "e6344-1",
+  "e6344-2",
+  "e6345-1",
+  "e6345-2",
+  "e6346-1",
+  "e6346-2",
+  "e6347-1",
+  "e6347-2",
+  "e6348-1",
+  "e6348-2",
+  "e6349-1",
+  "e6349-2",
+  "e6350-1",
+  "e6350-2",
+  "e6351-1",
+  "e6351-2",
+  "e6352-1",
+  "e6352-2",
+  "e6353-1",
+  "e6353-2"
+ ],
+ "faults": [
+  {
+   "id": "e6336-1",
+   "fault": "The story turns on the two oxen running back to Borgash, but the plan names them nowhere, and a waist-up view at the gate can leave them out.",
+   "set": {
+    "view": "at the gate, waist up, the two old oxen pressing their heads against Borgash, Jun beside them"
+   },
+   "serious": 2
+  }
+ ]
+}

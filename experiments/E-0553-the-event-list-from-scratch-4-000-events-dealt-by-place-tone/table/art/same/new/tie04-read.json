@@ -1,0 +1,81 @@
+{
+ "ids": [
+  "n0178t4b-2",
+  "n0183t2-2",
+  "n0183t2b-2",
+  "n0183t3-2",
+  "n0183t3b-2",
+  "n0183t4-2",
+  "n0183t4b-2",
+  "n0199t2-2",
+  "n0199t2b-2",
+  "n0199t3-2",
+  "n0199t3b-2",
+  "n0199t4-2",
+  "n0199t4b-2",
+  "n0239t2-2",
+  "n0239t2b-2",
+  "n0239t3-2",
+  "n0239t3b-2",
+  "n0239t4-2",
+  "n0239t4b-2",
+  "n0241t2-2",
+  "n0241t2b-2",
+  "n0241t3-2",
+  "n0241t3b-2",
+  "n0241t4b-2",
+  "n0245t2-2",
+  "n0245t2b-2",
+  "n0245t3-2",
+  "n0245t3b-2",
+  "n0245t4-2",
+  "n0245t4b-2",
+  "n0249t2-2",
+  "n0249t2b-2",
+  "n0249t3-2",
+  "n0249t3b-2",
+  "n0249t4-2",
+  "n0249t4b-2",
+  "n0250t2-2",
+  "n0250t2b-2",
+  "n0250t3-2",
+  "n0250t3b-2",
+  "n0250t4b-2",
+  "n0253t2-2",
+  "n0253t2b-2",
+  "n0253t3-2"
+ ],
+ "faults": [
+  {
+   "id": "n0178t4b-2",
+   "fault": "The old maid is a thrall in the story, but the plan gives her only a cord at the wrist and no collar, so she looks like a free servant.",
+   "set": {
+    "people": [
+     [
+      "the captured lady, 32, in a fine but crumpled gown, locked in the pillory by neck and wrists",
+      "elf",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "her old maid, 48, a thrall in a plain work dress with an iron collar round her neck, carrying a heavy bucket",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "wolf, grey hair in a bun"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "n0253t3-2",
+   "fault": "The view is from behind the sign, so its letters and the missing one, which the story turns on, cannot be seen.",
+   "set": {
+    "view": "from the front, slightly low, the face of the sign in full view above both women"
+   },
+   "serious": 3
+  }
+ ]
+}

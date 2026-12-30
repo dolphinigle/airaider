@@ -1,0 +1,60 @@
+{
+ "ids": [
+  "e5963-1",
+  "e5963-2",
+  "e5964-1",
+  "e5964-2",
+  "e5965-1",
+  "e5965-2",
+  "e5966-1",
+  "e5966-2",
+  "e5967-1",
+  "e5967-2",
+  "e5968-1",
+  "e5968-2",
+  "e5969-1",
+  "e5969-2",
+  "e5970-1",
+  "e5970-2",
+  "e5971-1",
+  "e5971-2",
+  "e5972-1",
+  "e5972-2",
+  "e5973-1",
+  "e5973-2",
+  "e5974-1",
+  "e5974-2",
+  "e5975-1",
+  "e5975-2",
+  "e5976-1",
+  "e5976-2",
+  "e5977-1",
+  "e5977-2",
+  "e5978-1",
+  "e5978-2",
+  "e5979-1",
+  "e5979-2",
+  "e5980-1",
+  "e5980-2",
+  "e5981-1",
+  "e5981-2",
+  "e5982-1",
+  "e5982-2",
+  "e5983-1",
+  "e5983-2",
+  "e5984-1",
+  "e5984-2",
+  "e5985-1",
+  "e5985-2"
+ ],
+ "faults": [
+  {
+   "id": "e5963-2",
+   "fault": "Seraxa blocks the door with her back turned to the thralls, but the view from inside wants both faces visible, so she would have to face the women she is refusing to stare at",
+   "set": {
+    "view": "medium, from the side of the doorway, Seraxa in profile filling the door with her back to the bathers, Minna behind her with her face visible"
+   },
+   "serious": 3
+  }
+ ]
+}

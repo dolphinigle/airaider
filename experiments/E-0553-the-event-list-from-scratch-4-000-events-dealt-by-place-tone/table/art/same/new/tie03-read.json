@@ -1,0 +1,74 @@
+{
+ "ids": [
+  "n0128t3-2",
+  "n0128t3b-2",
+  "n0128t4-2",
+  "n0128t4b-2",
+  "n0138t2-2",
+  "n0138t2b-2",
+  "n0138t3-2",
+  "n0138t3b-2",
+  "n0138t4-2",
+  "n0138t4b-2",
+  "n0145t2-2",
+  "n0145t2b-2",
+  "n0145t3-2",
+  "n0145t3b-2",
+  "n0145t4-2",
+  "n0145t4b-2",
+  "n0151t2-2",
+  "n0151t2b-2",
+  "n0151t3-2",
+  "n0151t3b-2",
+  "n0151t4-2",
+  "n0151t4b-2",
+  "n0152t2-2",
+  "n0152t2b-2",
+  "n0152t3-2",
+  "n0152t3b-2",
+  "n0152t4-2",
+  "n0152t4b-2",
+  "n0161t2-2",
+  "n0161t2b-2",
+  "n0161t3-2",
+  "n0161t3b-2",
+  "n0161t4-2",
+  "n0161t4b-2",
+  "n0176t2-2",
+  "n0176t2b-2",
+  "n0176t3-2",
+  "n0176t3b-2",
+  "n0176t4-2",
+  "n0176t4b-2",
+  "n0178t2-2",
+  "n0178t2b-2",
+  "n0178t3-2",
+  "n0178t3b-2",
+  "n0178t4-2"
+ ],
+ "faults": [
+  {
+   "id": "n0145t4-2",
+   "fault": "The thrall wears her old soldier's jacket and holds a fine sword, with nothing to mark her as a thrall, so she looks like a free soldier or merc.",
+   "set": {
+    "people": [
+     [
+      "the thrall, 33, holding the shining sword, lost in memory, in a plain worn tunic, an iron collar on her neck",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the trainer, 37, waiting with an open hand, in no hurry",
+      "elf",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

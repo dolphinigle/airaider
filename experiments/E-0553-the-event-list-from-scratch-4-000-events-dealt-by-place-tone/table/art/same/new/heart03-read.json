@@ -1,0 +1,82 @@
+{
+ "ids": [
+  "e5825-1",
+  "e5825-2",
+  "e5826-1",
+  "e5826-2",
+  "e5827-1",
+  "e5827-2",
+  "e5828-1",
+  "e5828-2",
+  "e5829-1",
+  "e5829-2",
+  "e5830-1",
+  "e5830-2",
+  "e5831-1",
+  "e5831-2",
+  "e5832-1",
+  "e5832-2",
+  "e5833-1",
+  "e5833-2",
+  "e5834-1",
+  "e5834-2",
+  "e5835-1",
+  "e5835-2",
+  "e5836-1",
+  "e5836-2",
+  "e5837-1",
+  "e5837-2",
+  "e5838-1",
+  "e5838-2",
+  "e5839-1",
+  "e5839-2",
+  "e5840-1",
+  "e5840-2",
+  "e5841-1",
+  "e5841-2",
+  "e5842-1",
+  "e5842-2",
+  "e5843-1",
+  "e5843-2",
+  "e5844-1",
+  "e5844-2",
+  "e5845-1",
+  "e5845-2",
+  "e5846-1",
+  "e5846-2",
+  "e5847-1",
+  "e5847-2"
+ ],
+ "faults": [
+  {
+   "id": "e5826-2",
+   "fault": "The story calls the blind soldier he (\"now he was begging\", \"his sister's\"), but the plan makes the soldier a woman.",
+   "set": {
+    "people": [
+     [
+      "Hedda, the former officer, visiting",
+      "wolfkin",
+      "woman",
+      "curvy",
+      "brown wolf, long chestnut hair"
+     ],
+     [
+      "the blind soldier",
+      "easterner",
+      "man",
+      "lean",
+      ""
+     ],
+     [
+      "the soldier's sister",
+      "easterner",
+      "woman",
+      "curvy",
+      ""
+     ]
+    ]
+   },
+   "serious": 5
+  }
+ ]
+}

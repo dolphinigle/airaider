@@ -1,0 +1,107 @@
+{
+ "ids": [
+  "e6170-1",
+  "e6170-2",
+  "e6171-1",
+  "e6171-2",
+  "e6172-1",
+  "e6172-2",
+  "e6173-1",
+  "e6173-2",
+  "e6174-1",
+  "e6174-2",
+  "e6175-1",
+  "e6175-2",
+  "e6176-1",
+  "e6176-2",
+  "e6177-1",
+  "e6177-2",
+  "e6178-1",
+  "e6178-2",
+  "e6179-1",
+  "e6179-2",
+  "e6180-1",
+  "e6180-2",
+  "e6181-1",
+  "e6181-2",
+  "e6182-1",
+  "e6182-2",
+  "e6183-1",
+  "e6183-2",
+  "e6184-1",
+  "e6184-2",
+  "e6185-1",
+  "e6185-2",
+  "e6186-1",
+  "e6186-2",
+  "e6187-1",
+  "e6187-2",
+  "e6188-1",
+  "e6188-2",
+  "e6189-1",
+  "e6189-2",
+  "e6190-1",
+  "e6190-2",
+  "e6191-1",
+  "e6191-2",
+  "e6192-1",
+  "e6192-2"
+ ],
+ "faults": [
+  {
+   "id": "e6172-2",
+   "fault": "The lute is given to Seraphine, but in the story she hands it over and the thrall Mirelle plays it while everybody listens.",
+   "set": {
+    "view": "close on both, Mirelle playing the lute, listeners behind",
+    "people": [
+     [
+      "Seraphine, the merc, listening with empty hands",
+      "dragonkin",
+      "woman",
+      "voluptuous",
+      "long wavy violet hair, curved black dragon horns and a thick purple dragon tail covered in smooth scales"
+     ],
+     [
+      "Mirelle, the thrall, playing the lute",
+      "catfolk",
+      "woman",
+      "slender",
+      "cat, short black hair"
+     ]
+    ]
+   },
+   "serious": 3
+  },
+  {
+   "id": "e6191-1",
+   "fault": "The story turns on the widows, who forgive Grumak and keep him for supper, but no widow is in the picture: only the two mercs are in front and nobody is behind.",
+   "set": {
+    "view": "close on the three faces, from the side, the widow in the doorway holding Grumak's hands",
+    "people": [
+     [
+      "Grumak, the merc who was a sailor",
+      "orc",
+      "man",
+      "bara",
+      ""
+     ],
+     [
+      "a widow of his ship, welcoming him in",
+      "westerner",
+      "woman",
+      "curvy",
+      ""
+     ],
+     [
+      "Torvi, the optimist merc",
+      "wolfkin",
+      "man",
+      "hunk",
+      "husky"
+     ]
+    ]
+   },
+   "serious": 4
+  }
+ ]
+}

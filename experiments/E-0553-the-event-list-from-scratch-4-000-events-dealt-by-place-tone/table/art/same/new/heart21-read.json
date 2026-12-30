@@ -1,0 +1,83 @@
+{
+ "ids": [
+  "e6239-1",
+  "e6239-2",
+  "e6240-1",
+  "e6240-2",
+  "e6241-1",
+  "e6241-2",
+  "e6242-1",
+  "e6242-2",
+  "e6243-1",
+  "e6243-2",
+  "e6244-1",
+  "e6244-2",
+  "e6245-1",
+  "e6245-2",
+  "e6246-1",
+  "e6246-2",
+  "e6247-1",
+  "e6247-2",
+  "e6248-1",
+  "e6248-2",
+  "e6249-1",
+  "e6249-2",
+  "e6250-1",
+  "e6250-2",
+  "e6251-1",
+  "e6251-2",
+  "e6252-1",
+  "e6252-2",
+  "e6253-1",
+  "e6253-2",
+  "e6254-1",
+  "e6254-2",
+  "e6255-1",
+  "e6255-2",
+  "e6256-1",
+  "e6256-2",
+  "e6257-1",
+  "e6257-2",
+  "e6258-1",
+  "e6258-2",
+  "e6259-1",
+  "e6259-2",
+  "e6260-1",
+  "e6260-2",
+  "e6261-1",
+  "e6261-2"
+ ],
+ "faults": [
+  {
+   "id": "e6255-1",
+   "fault": "The jugglers the story turns on are missing from people, and the view from the stage hides the show, so the picture is only two mercs in a crowd",
+   "set": {
+    "view": "from the side of the stage, juggler and both mercs' faces near",
+    "people": [
+     [
+      "Felix, the hopeful merc",
+      "catfolk",
+      "man",
+      "hunk",
+      "golden tiger"
+     ],
+     [
+      "the merc with the splinted leg, seated in the front row",
+      "elf",
+      "man",
+      "hunk",
+      ""
+     ],
+     [
+      "a juggler with clubs in the air, on the small stage",
+      "westerner",
+      "man",
+      "lean",
+      ""
+     ]
+    ]
+   },
+   "serious": 2
+  }
+ ]
+}

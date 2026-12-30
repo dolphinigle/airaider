@@ -1,0 +1,83 @@
+{
+ "ids": [
+  "e6193-1",
+  "e6193-2",
+  "e6194-1",
+  "e6194-2",
+  "e6195-1",
+  "e6195-2",
+  "e6196-1",
+  "e6196-2",
+  "e6197-1",
+  "e6197-2",
+  "e6198-1",
+  "e6198-2",
+  "e6199-1",
+  "e6199-2",
+  "e6200-1",
+  "e6200-2",
+  "e6201-1",
+  "e6201-2",
+  "e6202-1",
+  "e6202-2",
+  "e6203-1",
+  "e6203-2",
+  "e6204-1",
+  "e6204-2",
+  "e6205-1",
+  "e6205-2",
+  "e6206-1",
+  "e6206-2",
+  "e6207-1",
+  "e6207-2",
+  "e6208-1",
+  "e6208-2",
+  "e6209-1",
+  "e6209-2",
+  "e6210-1",
+  "e6210-2",
+  "e6211-1",
+  "e6211-2",
+  "e6212-1",
+  "e6212-2",
+  "e6213-1",
+  "e6213-2",
+  "e6214-1",
+  "e6214-2",
+  "e6215-1",
+  "e6215-2"
+ ],
+ "faults": [
+  {
+   "id": "e6207-2",
+   "fault": "Brenna, the thrall and former jailer who asks for help, is missing from the people, though the story turns on her",
+   "set": {
+    "people": [
+     [
+      "Rowka, the former outlaw, with a hammer",
+      "wolfkin",
+      "woman",
+      "voluptuous",
+      "wolf, short brown hair"
+     ],
+     [
+      "Brenna, the thrall who was a jailer",
+      "northerner",
+      "woman",
+      "toned",
+      ""
+     ]
+    ],
+    "behind": "a few",
+    "others": [
+     [
+      "catfolk",
+      "orange tiger"
+     ]
+    ],
+    "view": "medium, Rowka and Brenna in front, the two thrall sisters embracing just behind them"
+   },
+   "serious": 4
+  }
+ ]
+}

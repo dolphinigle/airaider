@@ -1,0 +1,82 @@
+{
+ "ids": [
+  "e6009-1",
+  "e6009-2",
+  "e6010-1",
+  "e6010-2",
+  "e6011-1",
+  "e6011-2",
+  "e6012-1",
+  "e6012-2",
+  "e6013-1",
+  "e6013-2",
+  "e6014-1",
+  "e6014-2",
+  "e6015-1",
+  "e6015-2",
+  "e6016-1",
+  "e6016-2",
+  "e6017-1",
+  "e6017-2",
+  "e6018-1",
+  "e6018-2",
+  "e6019-1",
+  "e6019-2",
+  "e6020-1",
+  "e6020-2",
+  "e6021-1",
+  "e6021-2",
+  "e6022-1",
+  "e6022-2",
+  "e6023-1",
+  "e6023-2",
+  "e6024-1",
+  "e6024-2",
+  "e6025-1",
+  "e6025-2",
+  "e6026-1",
+  "e6026-2",
+  "e6027-1",
+  "e6027-2",
+  "e6028-1",
+  "e6028-2",
+  "e6029-1",
+  "e6029-2",
+  "e6030-1",
+  "e6030-2",
+  "e6031-1",
+  "e6031-2"
+ ],
+ "faults": [
+  {
+   "id": "e6025-2",
+   "fault": "The story has an old couple tiptoeing around the sleeping orc, but the plan shows only one of the two and nobody behind, so half of the couple is missing.",
+   "set": {
+    "people": [
+     [
+      "Shura, the big merc fast asleep",
+      "orc",
+      "woman",
+      "toned",
+      ""
+     ],
+     [
+      "the old farm wife tucking her in",
+      "westerner",
+      "woman",
+      "slender",
+      ""
+     ],
+     [
+      "her old wife tiptoeing past the bed, finger to her lips",
+      "westerner",
+      "woman",
+      "mature",
+      ""
+     ]
+    ]
+   },
+   "serious": 3
+  }
+ ]
+}

@@ -461,6 +461,38 @@
   "text": "A merfolk carver in the sunken city wanted to carve people from the land, and asked our squad to pose for him. They did it all afternoon. He paid them with a bag of little figurines."
  },
  {
+  "id": "e6191-1",
+  "fault": "The story turns on the widows, who forgive Grumak and keep him for supper, but no widow is in the picture: only the two mercs are in front and nobody is behind.",
+  "set": {
+   "view": "close on the three faces, from the side, the widow in the doorway holding Grumak's hands",
+   "people": [
+    [
+     "Grumak, the merc who was a sailor",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "a widow of his ship, welcoming him in",
+     "westerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "Torvi, the optimist merc",
+     "wolfkin",
+     "man",
+     "hunk",
+     "husky"
+    ]
+   ]
+  },
+  "serious": 4,
+  "text": "{B}, once a sailor, was the only one saved from his ship, and was sure the widows hated him. {A}, an optimist, went with him and took them our gold. They kept {B} for supper."
+ },
+ {
   "id": "e1662-2",
   "fault": "The fisherman is missing: the story turns on Minseo being left alone in the boat with him, but the plan has only the two mercs, so she seems to be alone.",
   "set": {
@@ -523,6 +555,13 @@
   },
   "serious": 4,
   "text": "Two kings ended a long war, and wanted it painted by somebody from neither side. They chose {A}, an artist before she joined us. Both wanted to keep the picture, and the richer one paid a fortune."
+ },
+ {
+  "id": "e6493-1",
+  "fault": "The title says \"Hers\", but the story text, the cast and the plan all make both people men. The plan is right; the title needs mending, e.g. \"Six Glass Rubies Before His\". No picture field needs to change.",
+  "set": {},
+  "serious": 2,
+  "text": "Greedy {A} had paid a fortune for a glass ruby, and was too ashamed to tell anybody. {B}, a thrall, noticed, and admitted that he had bought six of them as a merchant. They laughed until dark, and are friends now."
  },
  {
   "id": "e0914-2",
