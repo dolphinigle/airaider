@@ -92,6 +92,7 @@ def sheets():   # id -> its rows: a place's recruit and captive on one square sh
     for p, R in sorted(F.items()):
         for k in range(0, len(R), 2): b = R[k:k + 2]; S[f"{Q[p]}-o{'-'.join(r['id'].rsplit('--', 1)[1] for r in b)}"] = b
     return S
+OLD = "with an adult's face and build."; GROWN = " The women look like women in their late thirties: a long mature face with clear cheekbones and chin, eyes of moderate size, a full adult figure."   # since 30 December: 3 of the first 21 sheets had a round-faced woman who could be a teenager
 def prompts(I=None):
     import artprompt as AP; F = AP.F; n = 0
     for i, R in sheets().items():
@@ -99,7 +100,7 @@ def prompts(I=None):
         Q = []
         for r in R:
             d = json.load(open(f"{O}/{r['id']}.json")); x = r['a']; Q.append(dict(r['c'], kind=x[3] if len(x) > 3 else r['c']['kind'], concept=d['name'] + '.', words=dict(noname=1, people='1', title='The thing:', before=AP.kin(d['before_art']), after='The same, afterwards. ' + AP.kin(d['after_art']))))
-        open(f'prompts/{i}.txt', 'w').write(F.sheet(Q)); n += 1
+        s = F.sheet(Q); assert OLD in s, i; open(f'prompts/{i}.txt', 'w').write(s.replace(OLD, OLD + GROWN)); n += 1
     print(n, 'prompts')
 U = [0, 0]; GL = threading.Lock()
 def used():   # per cent of the Codex week that is gone
