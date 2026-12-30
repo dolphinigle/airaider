@@ -217,7 +217,8 @@ The designer, point 3913: what exists gets its sounds afterwards, and from then 
 
 | Prompt | Asks for sounds today | After the pass |
 |---|---|---|
-| **People and enemies,** from the texts of their pictures: `columns.md`, `columns.py` (E-0738); also for a unit drawn in play | yes, from 45 words | the same question, with the finished effects as its list |
+| **New mercs and thralls,** offline and in play: the writer of their poses | yes, `pose-sounds.md` (E-0758) | stays |
+| **People and enemies that exist,** from the texts of their pictures: `columns.md`, `columns.py` (E-0738) | yes, from 45 words | its two sound columns leave; their sounds come from the full reading (B40 step 4) |
 | **Rooms, curios and other things,** from their texts: `mark.py` (E-0744), `places.py` (E-0741) | no | the question is added, with both pools as its lists |
 | **Where an effect sits,** from the picture | no | stays without: a sound has no place in the picture |
 
@@ -232,9 +233,9 @@ Short fixed lists that belong to the game's rules, each picked once by hand from
 
 A merc or thrall drawn anew in play brings new sounds: "since unit arts can be regenerated mid-game including unit sprites so their sound effects may depend on that" (point 1990). **To build in v6; this section is the whole description** (points 3920, 3929, 3934).
 
-**Who picks.** The AI that writes the 14 poses gives the sounds in the same answer. One pose edited and read again: only that pose's sounds, again in its own answer. The sounds belong to **the sprites**: a redraw that keeps the poses keeps them.
+**Who picks.** The AI that writes the 14 poses gives the sounds in the same answer. One pose edited and read again: only that pose's sounds, again in its own answer. `alone()` in `pose_sounds.py` asks it, and only the changed pose's sounds are taken: read again, an untouched attack can come out a little different. The sounds belong to **the sprites**: a redraw that keeps the poses keeps them.
 
-**What it is asked.** The people question of the full reading (E-0758 `read16.py`, `RULES`), with the finished lists in it and without its "new: " rule. The answer:
+**What it is asked.** E-0758 [`pose-sounds.md`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds.md), put behind the brief for the pose lines (E-0646 `table.py` does so): the people question of the full reading, with the finished lists in it. Tried on ten people of the table and ten new ones: every answer whole, 7 to 13 seconds for poses and sounds together. The answer:
 
 | Field | From which list |
 |---|---|
@@ -243,12 +244,12 @@ A merc or thrall drawn anew in play brings new sounds: "since unit arts can be r
 | `work`, `work loud` | effects, loudness |
 | `work beside`, `leisure`, mostly empty | ambience |
 
-**Every name is checked by code** before it is stored, never by a second AI call. For each field, the first that works:
+**Every name is checked by code** before it is stored, never by a second AI call. An answer that lacks a field is asked again; it is never read as silence. For each field, the first that works:
 
 1. The name stands in that field's list.
 2. After small letters, trimmed spaces and a leading "new: " taken off, it does.
-3. The **table of other names** has it: every name the AI made up in the full reading, with the listed name it was joined to (E-0758 `raw/joined.json`, to ship with the lists as data). "Whisk beating in a bowl" is "stirring liquid".
-4. A listed name is spelled almost the same (`fix()` in E-0758 `pass.py`: 95% alike for sounds, 88% for the short fixed lists).
+3. The **table of other names** has it: every name the AI made up in the full reading, with the listed name it was joined to (in E-0758 `pose-sounds.json`, which ships with the lists). "Whisk beating in a bowl" is "stirring liquid".
+4. A listed name is spelled almost the same (`name()` in E-0758 `pose_sounds.py`: 95% alike for sounds, 88% for the short fixed lists).
 5. **The stand-in.** Attack: `start`, `blow` and `touches` that suit the weapon's skill, `loud` normal. `struck`: cloth. Work, beside and leisure: silence.
 
 So a wrong name never stops the game and never plays something by chance. A name that reached step 5 goes into the log, so that the table can grow.

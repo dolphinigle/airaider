@@ -1,6 +1,6 @@
 """The sound part of the pose writer's prompt, and the check of its answer (B40 step 3; docs/design/sound.md "Made while the game runs").
   python3 -B pose_sounds.py make       -> pose-sounds.md (the words the AI gets) and pose-sounds.json (lists, other names, stand-ins: ships with v6)
-  python3 -B pose_sounds.py read race-gender/id ..   the sounds alone, for lines that were changed by hand
+  python3 -B pose_sounds.py try        three poses changed by hand, read again (alone(): the sounds without the poses)
 PART is added to the brief that writes the poses (E-0646 table.py); check(sounds, skill) -> (every name a listed one, what was mended)."""
 import difflib, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); J = lambda f: json.load(open(f'{H}/{f}'))
@@ -44,3 +44,16 @@ def check(s, skill=''):
     w = name(s.get('work'), 'sounds', m) or ''; al = a.get('along') or []; al = al if isinstance(al, list) else [al]
     return {'attack': {'start': layer('start', 'start', 0), 'blow': layer('blow', 'blow', 1), 'touches': layer('material', 'touches', 2), 'along': [x for x in dict.fromkeys(name(y, 'material', m) for y in al) if x][:2], 'loud': loud(a.get('loud'))},
             'struck': name(s.get('struck'), 'material', m) or 'cloth', 'work': w, 'work loud': loud(s.get('work loud')) if w else '', 'work beside': name(s.get('work beside'), 'ambience', m) or '', 'leisure': name(s.get('leisure'), 'ambience', m) or ''}, m
+ALONE = PART.replace(PART[:PART.index('\n')], """You choose the sounds of one person in a medieval-fantasy game, from the sentences that say what each picture shows; the player has changed some of them. The game plays a sound with the blow, with the work and now and then in a free hour. Reply with one JSON object on one line, nothing else:""", 1)
+def alone(person, lines, skill, ask):
+    """the sounds of poses that stand already, or were changed by the player. person: clothes and tool; lines: windup, attack, a, b, leisure; ask(system, message) -> the AI's text"""
+    t = ask(ALONE, person + '\n' + '\n'.join(f'{n}: {lines[k]}' for k, n in (('windup', 'wind-up'), ('attack', 'attack'), ('a', 'work, first picture'), ('b', 'work, second picture'), ('leisure', 'leisure'))))
+    s = json.loads(t[t.index('{'):t.rindex('}') + 1]); s = s.get('sounds', s); assert FIELDS <= set(s), ('fields missing', t[:300]); return check(s, skill)   # an answer without its fields is asked again, never read as silence
+if __name__ == '__main__' and sys.argv[1:2] == ['try']:
+    import glob, concurrent.futures as cf; sys.path.insert(0, glob.glob(H + '/../E-0564-*')[0]); import pilot as P
+    R, Q = J('new10/rows.json'), J('new10/poses.json'); ask = lambda s, m: P.ask(s, m, effort='low', writes=False)[0]
+    E = [('southerner-man/survival-6', {'leisure': 'He plays a slow tune on a small wooden flute, eyes closed.'}), ('northerner-woman/blood-5', {'a': 'She lifts a garden spade high above a rose bed.', 'b': 'She drives the garden spade deep into the soil of the rose bed.'}),
+         ('westerner-man/leadership-6', {'windup': 'He draws his cavalry sabre back over his left shoulder, coolly smiling.', 'attack': 'He lunges far to the right, slashing the cavalry sabre down at full reach.'})]
+    def one(e): i, d = e; return i, d, alone(f"{R[i]['clothes']}. Carries {R[i]['kit']}", {**Q[i]['art'], **d}, '', ask), Q[i]['art']['sounds']
+    with cf.ThreadPoolExecutor(3) as ex:
+        for i, d, (n, m), o in ex.map(one, E): print(i, d, '\n  before', json.dumps(o), '\n  after ', json.dumps(n), m)

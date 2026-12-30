@@ -62,11 +62,11 @@ def ask(system, rows, ids, keys, name):
     snd = keys is F; msg = '\n'.join(rows) + '\n\nReply with one JSON object per character, in this order, each on ONE line: {"id", ' + ', '.join(f'"{f}"' for f in keys) + (', "sounds"' if snd else '') + '}.'
     def go():
         r = P.lastjson(P.ask(system, msg, effort='low', writes=False)[0], len(ids)); [x.update(id=i) for x, i in zip(r, ids) if i.endswith('/' + x['id'])]; assert [x['id'] for x in r] == ids, 'ids'
-        bad = [(x['id'], b) for x in r if (b := check(x, keys))]; assert not bad, bad[:3]; return [{'id': x['id'], **{f: x[f].strip() for f in keys}, **({'sounds': sounds(x)} if snd else {})} for x in r]
+        bad = [(x['id'], b) for x in r if (b := check(x, keys))]; assert not bad, bad[:3]; assert not snd or all(PS.FIELDS <= set(x.get('sounds') or {}) for x in r), 'sounds missing'; return [{'id': x['id'], **{f: x[f].strip() for f in keys}, **({'sounds': sounds(x)} if snd else {})} for x in r]
     return P.tries(go, name)
 def sounds(x):
     """the poser picks the sounds in the same answer (D-1103 pts 3920, 3934); code turns every name into a listed one (E-0758 pose_sounds.py)"""
-    s, mended = PS.check(x.get('sounds') or {}, skill(get(x['id'])[0])); mended and print('  sounds', x['id'], mended, flush=True); return s
+    s, mended = PS.check(x['sounds'], skill(get(x['id'])[0])); mended and print('  sounds', x['id'], mended, flush=True); return s
 def write(which, ids, name):
     if which == 'concept': return ask(HEAD + read('concept.md') + ideas(ids), [row(s) for s in ids], ids, C, name)
     K = concepts(); return ask(HEAD + read('art.md') + '\n\n' + PS.PART, [row(s, ideas={c: K[s][c] for c in C}) for s in ids], ids, F, name)

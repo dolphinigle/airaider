@@ -20,6 +20,8 @@ It needs its row, its splash line and its drawn splash first ([unit-art.md](../.
 1. `RUN=1 python3 -B table.py new race-gender/id ..` runs both for up to nine people a call and writes `concept/new/` and `art/new/`.
    - Concepts (brief: `concept.md`): eleven ideas of 3 to 8 words, idle, sad, leisure, rest, talk, angry, surprised, celebrate, work, walk, blow.
    - Lines (brief: `art.md`): one sentence of 8 to 16 words a picture. Both briefs now carry the work rules below, so `work.py` is not needed.
+   - **The sounds come in the same answer** (points 3920, 3934): `table.py` puts E-0758 `pose-sounds.md` behind `art.md`, and code turns every name into a listed one. `merge` writes them beside `art`, as `sounds`. A line changed by hand afterwards: `alone()` in E-0758 `pose_sounds.py` asks for the sounds again; take only those of the changed picture.
+   - Worked example with ten new people, from the concept to the sounds, outside the live tables: E-0758 `new10.py`.
 2. `python3 -B table.py merge`, then `python3 -B final.py` (should list nothing real) and read a few at random (`sample.py`).
 
 3. On the paid API: `SET=pose10 python3 -B check/ready.py race-gender/id ..`, `SHEETS=/mnt/work/airaider-splash/pages/pose10 LANES=6 python3 -B check/api.py race-gender--id ..`, then `check/newsheets.py look` and `points` (height and points into `fx/points.json`).
