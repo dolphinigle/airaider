@@ -249,7 +249,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | **Mood trait** (4) | Depressive, Pessimist, Optimist, Sanguine |
 | **Race** (9) | northerner, westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc |
 | **Archetype** (152) | the voice archetypes (sweetheart, gentle giant, workaholic, hot-blooded …) |
-| **A thrall's disposition** | the 34 of [archetypes.md](archetypes.md): who they still are (Defiant, Docile, Protector, Snitch, Oathbound, Still in charge …) and what being held made of them (Broken will, Content in slavery, Longing, Violent …). A new one gets about four events; Protector, a common one, nine (points 3820, 3821) |
+| **A thrall's disposition** | 31 (point 4045) of [archetypes.md](archetypes.md): who they still are (Defiant, Docile, Protector, Snitch, Oathbound, Still in charge …) and what being held made of them (Content in slavery, Longing, Violent …). A new one gets about four events; Protector, a common one, nine (points 3820, 3821) |
 | **Level, stars, a skill's level** | "a 5★ smith", "the newest Lv 1", a skill at its cap |
 | **Morale or Terror state** | high, held at its cap, a need unmet, a moodlet held (Raided, Homesick) |
 | **Time in the company** | a newcomer (under 4 weeks), N weeks in, a year in (today's "A year with the company"), the only one of its race 12+ weeks in (Homesick today) |
