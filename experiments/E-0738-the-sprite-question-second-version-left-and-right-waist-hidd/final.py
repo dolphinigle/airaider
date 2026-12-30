@@ -3,13 +3,13 @@ Everything lands in E-0737's raw/: answers raw/raw2/<u>-<row>.json, data raw/dat
   SLOTS=8 python3 -u -B final.py bulk     goes on after a stop; E-0737 raw/STOP ends it (the cutter too), raw/STOP-read only this
   python3 -B final.py names..             only these, read and built
   python3 -B final.py build [names..]     answers -> data"""
-import glob; from concurrent.futures import ThreadPoolExecutor as TX, ProcessPoolExecutor as PX; from fxlib import *; import read, columns
+import glob; from concurrent.futures import ThreadPoolExecutor as TX, ProcessPoolExecutor as PX; from fxlib import *; import read, columns, closeup
 R = os.path.realpath(glob.glob(HERE + '/../E-0737-*/raw')[0]); CUT = R + '/cut2'
 read.FX = R; read.RAW, read.DATA, read.OVER = R + '/raw2', R + '/data2', R + '/overlay2'; [os.makedirs(d, exist_ok=True) for d in (read.RAW, read.DATA, read.OVER, R + '/tmp')]
 def load(u):
     m = json.load(open(f'{CUT}/{u}.json')); S = Image.open(f'{CUT}/{u}.png').convert('RGBA'); return {n: {'im': S.crop(tuple(f['box'])), 'at': f['at'], 'cell': f['cell']} for n, f in m['frames'].items()}, m['size'], m['notes']
 h0 = read.hint; read.load = load; read.hint = lambda u, g: h0(u, g) + columns.told(u, g)
-STOP = lambda: os.path.exists(R + '/STOP') or os.path.exists(R + '/STOP-read'); full = lambda u: all(os.path.exists(f'{read.RAW}/{u}-{k}.json') for k in range(3)); cut = lambda u: os.path.exists(f'{CUT}/{u}.json')
+read.struck = columns.struck; STOP = lambda: os.path.exists(R + '/STOP') or os.path.exists(R + '/STOP-read'); full = lambda u: all(os.path.exists(f'{read.RAW}/{u}-{k}.json') for k in range(3)); cut = lambda u: os.path.exists(f'{CUT}/{u}.json')
 def one(u):
     if STOP(): return 0
     try: columns.columns(u); fr = load(u)[0]; [read.ask(u, k, fr) for k in range(3)]; return 1
@@ -18,6 +18,9 @@ def one(u):
 def build(u):
     """the data of one person: what Haiku found, and from the columns what it left out"""
     fr, size, notes = load(u); D = json.loads(json.dumps(read.build(u, '', fr), default=float)); T = columns.columns(u); D['size'] = size; D['flags'] += notes; D['table'] = {k: T[k] for k in ('things', 'attack', 'flies', 'weapon')}
+    S = read.struck(u, list(D['frames'])); closeup.put(D, f'{R}/closeup/{u}.json')
+    for n, f in D['frames'].items():
+        if n not in S: f['contact'] = None      # a spot of the blow only where the text names something struck (point 3924)
     for n, f in D['frames'].items():
         c = T['cells'].get(n, {}); f['sound'] = [c['sound'], columns.how(c['sound'])] if c.get('sound') else None; f['table'] = {k: v for k, v in c.items() if k != 'sound'}
     a = D['frames'].get('attack')
