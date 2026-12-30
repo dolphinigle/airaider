@@ -24,8 +24,9 @@ def files():
     for p in sorted((H.parents[1] / 'v6/apps/game/sound/audio').rglob('*.ogg')) + [p for d in D for p in sorted(d.rglob('*'))]:
         if p.suffix.lower() in ('.wav', '.ogg', '.flac') and p.name.lower() not in o: o[p.name.lower()] = p
     return list(o.values())
+SKIP = __import__('re').compile(r'NarratorVoice|v6-voice|Interface|UI,|UI_|\bUI\b|Braam|Bram_|Riser|Stinger|STNGR|Downer|Controller|SuperCart|Traffic|Mini Cooper|Jeep|Seat Ibiza|Train|Tram|AEROJ|AEROInt|AERORad|Spaceship|Starship|Droid|DSGN(Bass|Boom|Rise|Synth)|susvib|KSHarp|LDFlute|MOHorn|VlnEns|pizzT|SHTrumpet|tenortbn|Marimba|Howitzer|FOOTSTEP|voice_|Kieuk|Little Fighter|EMOTE|MUSC|Telephone|Typewriter|Hair ?Dryer|MaskFoley|Match|basketball', __import__('re').I)       # nothing the list wants, not worth the time
 def index():
-    f = R / 'index.npz'; old = dict(zip(*(lambda z: (z['k'].tolist(), z['v']))(np.load(f)))) if f.exists() else {}; T = [p for p in files() if str(p) not in old]; print(len(old), 'known,', len(T), 'new', flush=True)
+    f = R / 'index.npz'; old = dict(zip(*(lambda z: (z['k'].tolist(), z['v']))(np.load(f)))) if f.exists() else {}; T = [p for p in files() if str(p) not in old and not SKIP.search(p.name)]; print(len(old), 'known,', len(T), 'new', flush=True)
     for i in range(0, len(T), 64):
         with ThreadPoolExecutor(3) as X: A = [(str(p), x) for p, x in zip(T[i:i + 64], X.map(load, T[i:i + 64])) if len(x) > 2000]
         if A: old.update(zip([a for a, _ in A], ear([x for _, x in A])))

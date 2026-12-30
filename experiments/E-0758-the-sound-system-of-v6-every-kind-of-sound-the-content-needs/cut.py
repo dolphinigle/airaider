@@ -8,7 +8,11 @@ import ears; from ears import H, SR
 O = H / 'raw/cut'; DB = lambda x: 20 * np.log10(np.maximum(x, 1e-7))
 @lru_cache(None)
 def allf(): return ears.files()
-def pick(k): return [p for p in allf() if k.lower() in str(p).lower().split('/raw/')[-1].split('/audio/')[-1]]
+NORM = lambda t: __import__('re').sub(r'[^a-z0-9#]+', ' ', t.lower().replace('bigsoundbank', 'bsb'))
+@lru_cache(None)
+def names(): return [(NORM(str(p).split('/raw/')[-1].split('/audio/')[-1]), p) for p in allf()]
+@lru_cache(None)
+def pick(k): k = NORM(k.removeprefix('v6/')).strip(); return [p for n, p in names() if k in n]              # a piece of the file name, whatever stands between the words
 @lru_cache(24)
 def raw(p, ch=1, most=90): return np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', str(p), '-t', str(most), '-ac', str(ch), '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, 'f4').reshape(-1, ch).astype('f8')
 def env(x, h=240): n = len(x) // h; return np.sqrt((x[:n * h].reshape(n, h, -1)**2).mean((1, 2)) + 1e-14)      # 5 ms steps
@@ -69,36 +73,80 @@ def loop(r):
     if B is None: return []
     _, y, d = B; k = int(min(2, len(y) / SR / 4) * SR); w = np.linspace(0, 1, k)[:, None]; y = y.copy(); y[:k] = y[:k] * np.sqrt(w) + y[-k:] * np.sqrt(1 - w); y = y[:-k]; y = band(np.concatenate([y, y, y]), 30, 0)[len(y):2 * len(y)]
     rms = np.sqrt((y**2).mean()); y = soft(y * min(.06 / rms, 1.4 / np.abs(y).max())); d |= dict(long=round(len(y) / SR, 1), seam=round(float(np.abs(y[0] - y[-1]).max() / np.sqrt((y**2).mean())), 2)); return [(y, d)]
-def piece(k, a, d, v=1.0, at=0.0, rate=1.0, lo=0, hi=0, tail=.35):
+def piece(k, a, d, v=1.0, at=0.0, rate=1.0, lo=0, hi=0, tail=.35, far=0):
     """a piece of a recording for a mix: from second a, d seconds long, laid at `at`; or a function's own sound"""
-    if callable(k): x = k(d)
+    if k == 'boom': t = np.arange(int(d * SR)) / SR; f = np.maximum(34, a * (34 / a)**(t / (d * .7))); x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / d * 5.5)      # a deep drum with a falling note
+    elif callable(k): x = k(d)
+    elif k.startswith('note '): x = note(k.split()[1], k.split()[2], d)[:, 0]
     else:
         p = pick(k); assert p, k; x = raw(p[0])[int(a * SR):int((a + d) * SR), 0]
     if rate != 1: i = np.arange(0, len(x) - 1, rate); x = np.interp(i, np.arange(len(x)), x)
-    x = x[:, None]; x = band(x, lo, hi) if lo or hi else x; x = x / level(x) * v; q = max(48, int(len(x) * tail)); x = x.copy(); x[-q:] *= (np.linspace(1, 0, q)**1.6)[:, None]; x[:96] *= np.linspace(0, 1, 96)[:, None]; return int(at * SR), x
+    x = x[:, None]; x = band(x, lo, hi) if lo or hi else x; x = room(x, far) if far else x; x = x / level(x) * v; q = max(48, int(len(x) * tail)); x = x.copy(); x[-q:] *= (np.linspace(1, 0, q)**1.6)[:, None]; x[:96] *= np.linspace(0, 1, 96)[:, None]; return int(at * SR), x
 def mixed(r):
     """takes laid together from pieces; a loop when r['loop'] says how long it is (what hangs over the end is laid over the start)"""
     o = []
     for T in r['mix']:
         S = [piece(*p) if isinstance(p, tuple) else piece(**p) for p in T]; n = max(a + len(x) for a, x in S); y = np.zeros((n, 1))
         for a, x in S: y[a:a + len(x)] += x
-        d = dict(file=' + '.join(dict.fromkeys(str(getattr(p[0], '__name__', p[0]))[:24] for p in T)), at=0)
+        d = dict(file=' + '.join(dict.fromkeys(str(getattr(q, '__name__', q))[:24] for q in (p['k'] if isinstance(p, dict) else p[0] for p in T))), at=0)
         if r.get('loop'): m = int(r['loop'] * SR); z = np.zeros((m, 1)); [z.__iadd__(np.pad(y[i:i + m], ((0, m - len(y[i:i + m])), (0, 0)))) for i in range(0, n, m)]; y = z; y = soft(y * min(.06 / np.sqrt((y**2).mean()), 1.4 / np.abs(y).max()))
         else: y = soft(y / level(y) * .22)
         o.append((y, d | dict(long=round(len(y) / SR, 2))))
     return o
+def room(x, far, secs=1.6):
+    """far off: the highs go, a soft hall comes in; far 0 to 1"""
+    n = int(secs * SR); g = np.random.default_rng(3); ir = g.standard_normal(n) * np.exp(-np.arange(n) / SR * 6 / secs); y = np.convolve(x[:, 0], [1])[:]; m = len(y) + n; f = np.fft.irfft(np.fft.rfft(y, m) * np.fft.rfft(ir, m), m); f /= np.abs(f).max() + 1e-9; d = np.pad(y, (0, n)) / (np.abs(y).max() + 1e-9); return band((d * (1 - far) + f * far)[:, None], 0, 7000 - 5200 * far)
+def built(r):
+    """a loop from layers: ('bed', file, volume, {lo, hi, rate}) runs on; ('syn', function, volume) is made with code; ('now', [files], how many each second or [seconds], volume, {most, rate: (low, high), far, lo, hi, each}) are single acts strewn over it; ('notes', instrument, [(second, note, length)], volume)"""
+    import synth; D = r['loop']; n = int(D * SR); y = np.zeros((n, 1)); g = np.random.default_rng(len(r['say'])); names = []
+    def lay(x, at, v): a = int(at * SR) % n; x = x[:n]; e = min(len(x), n - a); y[a:a + e] += v * x[:e]; y[:len(x) - e] += v * x[e:]
+    for kind, what, *o in r['layers']:
+        if kind == 'bed':
+            v, k = o[0], (o[1] if len(o) > 1 else {}); T = loop(dict(say=r['say'], files=[what] if not isinstance(what, list) else what, most=D, how='loop')); assert T, what; x = T[0][0].mean(1, keepdims=True); names.append(T[0][1]['file'])
+            if k.get('rate'): i = np.arange(0, len(x) - 1, k['rate']); x = np.interp(i, np.arange(len(x)), x[:, 0])[:, None]
+            x = band(x, k.get('lo', 0), k.get('hi', 0)) if k.get('lo') or k.get('hi') else x; q = min(len(x) // 4, SR // 2)
+            if len(x) < n:                                                                    # repeat it with a soft join until it fills the loop
+                w = np.sqrt(np.linspace(0, 1, q))[:, None]; z = x.copy(); z[:q] *= w; z[-q:] *= w[::-1]; x = np.zeros((n, 1)); c = max(1, round(n / (len(z) - q))); [x.__iadd__(np.roll(np.pad(z[:n], ((0, max(0, n - len(z))), (0, 0))), int(j * n / c), 0)) for j in range(c)]
+            x = x[:n]; y += v * x / (np.sqrt((x**2).mean()) + 1e-9) * .06
+        elif kind == 'syn': x = what(D)[:n, None]; names.append(what.__name__); y[:len(x)] += o[0] * x / np.sqrt((x**2).mean()) * .06
+        elif kind == 'now':
+            per, v, k = o[0], o[1], (o[2] if len(o) > 2 else {}); A = []
+            for f in what:
+                f, *at = f if isinstance(f, tuple) else (f,)
+                for p in pick(f)[:3]: A += [(p, at[0], at[1])] if at else [(p, a, d) for a, d, _, _ in sorted(acts(p, k.get('most', 1), k.get('whoosh', False)), key=lambda z: -z[2])[:k.get('each', 6)]]
+            assert A, what; names += list(dict.fromkeys(p.name for p, *_ in A)); at = per if isinstance(per, list) else np.sort((np.arange(max(1, int(per * D))) + g.uniform(-.38, .38, max(1, int(per * D)))) / max(1, int(per * D)) * D)
+            for t in at:
+                p, a, d = A[g.integers(len(A))]; x = raw(p)[int(a * SR):int((a + d) * SR)]; rt = g.uniform(*k.get('rate', (.94, 1.06))); i = np.arange(0, len(x) - 1, rt); x = shape(np.interp(i, np.arange(len(x)), x[:, 0])[:, None]); x = band(x, k.get('lo', 0), k.get('hi', 0)) if k.get('lo') or k.get('hi') else x; x = x / level(x) * .22; x = room(x, k['far']) if k.get('far') else x; x = x / level(x) * .22; lay(x, t % D, v * g.uniform(*k.get('soft', (.6, 1))))
+        elif kind == 'notes': names.append(what); [lay(note(what, m, d), t, o[1] * .3) for t, m, d in o[0]]
+    if r.get('far'): m = len(y); z = room(np.concatenate([y, y]), r['far'])[m:2 * m]; y = z
+    y = y * .06 / np.sqrt((y**2).mean()); y = soft(y * min(1, 1.4 / np.abs(y).max())); return [(y, dict(file=' + '.join(dict.fromkeys(names))[:200], at=0, long=round(D, 1)))]
+SEMI = dict(zip('C C# D D# E F F# G G# A A# B'.split(), range(12))); INST = {'harp': r'KSHarp_([A-G]#?)(\d)', 'flute': r'LDFlute_susvib_([A-G]#?)(\d)', 'horn': r'MOHorn_sus_([A-G]#?)(\d)', 'fiddle': r'VlnEns_susVib_([A-G]#?)(\d)', 'pluck': r'pizzT_([A-G]#?)(\d)'}
+def note(inst, m, d):
+    """one note of a recorded instrument, from the nearest one recorded"""
+    import re, synth
+    if inst == 'organ': f = 440 * 2**((MID(m) - 69) / 12); x = synth.tone([f, f * 2, f * 3, f * 4, f * 6], d, amps=[1, .7, .3, .35, .12])[:, None]; q = int(.06 * SR); x[:q] *= np.linspace(0, 1, q)[:, None]; x[-q:] *= np.linspace(1, 0, q)[:, None]; return x / level(x) * .22
+    C = [(abs(int(a[2]) * 12 + 12 + SEMI[a[1]] - MID(m)), int(a[2]) * 12 + 12 + SEMI[a[1]], p) for p in allf() for a in [re.match(INST[inst], p.name)] if a]; _, b, p = min(C); x = raw(p); e = env(x); x = x[int((e > e.max() * .08).argmax() * 240):]; r = 2**((MID(m) - b) / 12); i = np.arange(0, min(len(x) - 1, d * SR * r), r); x = np.interp(i, np.arange(len(x)), x[:, 0])[:, None]; q = int(min(.12, d / 3) * SR); x[-q:] *= np.linspace(1, 0, q)[:, None]; return x / level(x) * .22
+def MID(m): return int(m[-1]) * 12 + 12 + SEMI[m[:-1]]
 CAL = {}
 def fit(y, say):
     """how far the ear model finds a sound nearer to its text than the library's sounds are on the whole, in their spread: 2 or more is a clear yes"""
     if 'z' not in CAL: CAL['z'] = np.load(ears.R / 'index.npz')['v']
     t = ears.text([say]).T; b = CAL['z'] @ t; s = (ears.ear([y[:, 0] if len(y) > 4800 else np.pad(y[:, 0], (0, 4800))]) @ t)[0, 0]; return round(float((s - b.mean()) / b.std()), 1)
 def make(pool, name, r):
-    T = mixed(r) if 'mix' in r else loop(r) if r['how'] == 'loop' else one(r); D = [] ; [d.__setitem__('fit', fit(y, r['say'])) for y, d in T]
+    T = built(r) if 'layers' in r else mixed(r) if 'mix' in r else loop(r) if r['how'] == 'loop' else one(r); D = [] ; [d.__setitem__('fit', fit(y, r['say'])) for y, d in T]
     for i, (y, d) in enumerate(T, 1): f = f"{pool}/{name.replace(' ', '-').replace(',', '')}-{i}.ogg"; enc(y, O / f, 4 if r['how'] != 'loop' else 5); D.append(dict(f=f, **d))
     return D
-if __name__ == '__main__':
-    from recipes import R
-    O.mkdir(parents=True, exist_ok=True); f = O / 'cuts.json'; J = json.loads(f.read_text()) if f.exists() else {}; ask = sys.argv[1:]; todo = [k for k in R if ask == ['all'] or k in ask or k.split('/')[1] in ask]
+def go(todo, J):
     for k in todo:
-        r = R[k]; D = make(*k.split('/', 1), r); J[k] = D; J[k] and J[k][0].__setitem__('say', r['say']); print(f"{k:34}{'  NOTHING' if not D else ''}", ' | '.join(f"{d['file'][:38]} @{d['at']} {d['long']}s" + f" fit {d['fit']}" for d in D), flush=True)
-    f.write_text(json.dumps(J, indent=1))
+        r = R[k]
+        try: D = make(*k.split('/', 1), r)
+        except Exception as x: D = []; print(f'{k}: {type(x).__name__} {x}'[:200], flush=True)
+        J[k] = D; D and D[0].__setitem__('say', r['say']); print(f"{k:34}{'  NOTHING' if not D else ''}", ' | '.join(f"{d['file'][:38]} @{d['at']} {d['long']}s fit {d['fit']}" for d in D), flush=True)
+if __name__ == '__main__':
+    import recipes; from recipes import R
+    O.mkdir(parents=True, exist_ok=True); f = O / 'cuts.json'; J = json.loads(f.read_text()) if f.exists() else {}; a = sys.argv[1:]
+    if a[0] == 'part': recipes.rest(); T = {}; go(list(R)[int(a[1])::int(a[2])], T); (O / f'part-{a[1]}.json').write_text(json.dumps(T))
+    elif a[0] == 'join': [J.update(json.loads((O / f'part-{i}.json').read_text())) for i in range(int(a[1]))]; J = {k: v for k, v in J.items() if k in J}; f.write_text(json.dumps(J, indent=1)); print(len(J), 'sounds,', sum(not v for v in J.values()), 'without a recording')
+    else:
+        if any(x not in R and x not in [k.split('/')[1] for k in R] for x in a): recipes.rest()
+        go([k for k in R if k in a or k.split('/')[1] in a], J); f.write_text(json.dumps(J, indent=1))
