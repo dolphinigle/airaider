@@ -46,8 +46,8 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 
 **Without human noises** (point 3928, the same evening): the mouth's words are out of `sounds.py` (121 names left), the talk pose out of the question. Read again: 68 of 112 pictures sound, all by a thing; 13 new names. The first answers: `raw/16-low-with-voices.json`. `lists.py`'s snore, yawn, sing, sob, kiss, eat, drink and the voice acts no longer count for people.
 
-**Only attack, work, rest, leisure and celebrate are asked** (point 3929). Of the 16: attack 16, work 16, celebrate 10, leisure 8, rest 2. `raw/16-low.json` was read before this and still holds the other three.
+**Only attack, work and leisure are asked, leisure mostly quiet** (point 3929). Read once more with that question: of the 16, all work sounds and no leisure does. Four more people whose leisure text names something noisy (`more4.py`; 165 of 6,212 do): two sound (a reed pipe, an ankle bell), two are rightly quiet (a hammer balanced on a finger, a grin in a hammer head). The page's first tab, "20 people", shows these. Older answers: `raw/16-low-seven-pictures.json`, `raw/16-low-with-voices.json`.
 
 ## Next
 
-The designer listens to the 16. Then B40's steps 2 to 6: the full list from all pose texts, the pose writer's prompt, the tables. Folder 4's running read of the enemies must end before E-0738's prompts change.
+The designer listens to the 20. Then B40's steps 2 to 6: the full list from all pose texts, the pose writer's prompt, the tables. Folder 4's running read of the enemies must end before E-0738's prompts change.
