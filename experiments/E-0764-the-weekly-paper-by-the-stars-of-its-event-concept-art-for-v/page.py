@@ -9,7 +9,7 @@ STORY = {1: ('She Counted It Herself', 'every 2nd week'), 2: ('Married to His Gr
 os.makedirs('raw/page', exist_ok=True)
 nav, body = '', ''
 for k, (name, line) in SETS.items():
-    have = [s for s in (1, 2, 3, 4, 5, '5w') if os.path.exists(f'raw/pics/{k}-{s}.png')]
+    have = [s for s in (1, 2, 3, 4, 5, '5w', '5t') if os.path.exists(f'raw/pics/{k}-{s}.png')]
     if not have: continue
     note = {}
     if os.path.exists(f'raw/pics/{k}.md'):
@@ -34,7 +34,7 @@ section{max-width:1500px;margin:auto;padding:30px max(4vw,16px) 40px}h2{font-siz
 article{margin-top:38px}h3{margin:0 0 8px;font-size:22px;line-height:1.3}small{font-size:15px;font-weight:400;color:var(--mute)}article p{margin:0 0 10px;max-width:80ch}
 dialog{border:0;padding:0;margin:auto;max-width:none;max-height:none;width:min(100vw,177vh);background:#000}dialog::backdrop{background:#000d}dialog button{cursor:zoom-out}
 @media(max-width:700px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style></head><body><header><h1>The paper by stars</h1><p>One newspaper, five sizes of news. The same week each time; only the event's stars differ. Round 2 is first, the older sets are below it. Drawn by Codex.</p></header><nav>''' + nav + '</nav>' + body + '''
+</style></head><body><header><h1>The paper by stars</h1><p>One newspaper, five sizes of news. The same week each time; only the event's stars differ. The newest round is first, the older ones are below it. Drawn by Codex.</p></header><nav>''' + nav + '</nav>' + body + '''
 <dialog id="big"><button class="pic" aria-label="Close"><img alt=""></button></dialog>
 <script>{const d=document.getElementById('big'),i=d.querySelector('img');document.addEventListener('click',e=>{const b=e.target.closest('.pic');if(!b)return;if(d.contains(b))d.close();else{i.src=b.dataset.s;i.alt=b.firstChild.alt;d.showModal()}})}</script></body></html>''')
 print(os.listdir('raw/page'))
