@@ -63,7 +63,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 
 | Effect | Whose `Stat` | Limits |
 |---|---|---|
-| a building's output | Work's `GoodsMade`, whom = the building; at a building that makes no goods its `Effectiveness` | never below −100% or above +300% |
+| a building's output | Work's `OutputTimes`, whom = the building: any building where people work (a farm, the Embassy, the Inn ...). It multiplies what comes out after Effectiveness; it is never added to Effectiveness (D-1103 point 3985) | never below −100% or above +300% |
 | somebody's work | Work's `UnitWork`, whom = one, two, mercs, thralls, squad, guards, everybody | the same |
 | a need free, slower, faster | Needs' `Takes`, whom = mercs or thralls; free: Needs' `MeetFree` | not below 0 |
 | a quest's pay; stronger foes for more pay | Quests' `QuestGold`; `FoeHp` and `Reward` | the card is dealt with it |
@@ -134,7 +134,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | Word in the list | Does | Word in v6, and its owner |
 |---|---|---|
 | `good` 2,538, `gold` 503 | up or down; one named good | Stock `Gain`, `TakeUpTo` |
-| `work` 679, `output` 101 | a week's work or output, up or down | own `BonusForAWhile` on Work's `UnitWork`, `GoodsMade` or `Effectiveness` |
+| `work` 679, `output` 101 | a week's work or output, up or down | own `BonusForAWhile` on Work's `UnitWork` or `OutputTimes` |
 | `need` 230 | free, faster, slower | Needs `MeetFree`; own `BonusForAWhile` on Needs' `Takes` |
 | `morale` 453, `terror` 161 | a mood for one, both, mercs, thralls, squad | Needs `GiveMood` |
 | `bond` 203 | become friends, lovers, rivals | Relations `BecomeTied` |

@@ -169,7 +169,7 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 |---|---|---|---|---|
 | 1 | **Goods** (qty of one good) | qty × the good's value | — | **not for new events, if at all possible, gained or lost** (D-1103 point 3983); balance.json's values; a Windfall Cart is 1.5 × M today (3.1 / 9.8 / 20.6 / 43.9) |
 | 2 | **Gold** g | g ÷ 10 | — | WP_TO_GOLD |
-| 3 | **A building's output ±x%**, n weeks | x × B × n | 1% of B: 0.02 / 0.05 / 0.12 / 0.37 | its own week for a building off the row |
+| 3 | **A building's output ±x%**, n weeks (multiplies the output after Effectiveness, at any building where people work: point 3985) | x × B × n | 1% of B: 0.02 / 0.05 / 0.12 / 0.37 | its own week for a building off the row |
 | 4 | **A building's Effectiveness ±x points**, n weeks | B × x ÷ (1 + E) × n | +10 pts: 0.17 / 0.38 / 0.67 / 1.26 | E multiplies the base |
 | 5 | **One unit's work ±x%**, n weeks | x × M × n (0 if it works no Job) | +10%: 0.21 / 0.65 / 1.37 / 2.93 | "+10% effectiveness by <merc>" |
 | 6 | **A group's work ±x%** (everyone at one building, one race, the newcomers) | x × M × the units it touches | — | the cast can be one unit or many |
