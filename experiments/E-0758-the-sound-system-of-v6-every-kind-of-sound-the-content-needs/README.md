@@ -34,8 +34,10 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 - **"Other: ..." proves nothing.** Haiku wrote it for under 1% of the things even where the list was wrong. Only a reader who held the free wishes against the lists found the gaps (an Opus reader, 230 wishes: about nine in ten can be said).
 - **What the two readers found, mended in `lists.py`:** a sword's metal would have clanged on skin; a wooden bow made arrows of wood; every act on every material would have been about 400 recordings; a curio had no voice; no sound of a try that fails (empty in 95 of 120, the texts have none); armour was lost under "flesh"; "pick" meant two things.
 - **The second try, 680 things:** all seven shots with bow or crossbow land as metal, armour comes before skin, nothing left empty. Loose spellings ("plain" for "plain feet", 14 of 60) need a check in code.
-- **To record:** 528 sounds with one sound an element (A), 548 with one for each kind of blow (B).
+- **The designer heard A and B (point 3920):** several fires, each shared by several blows. Now five for each element, and the demo plays 20 projectiles and spells made of the same layers (`demo.py`, page tab Demo).
+- **Effects and ambience asked apart, 140 pictures of people** (`fit.py`, set picture, seed 61, `raw/fit3/`; 3 of 10 calls failed on the answer's form): no mix-up in the answers read; 12 had something sounding by itself beside the person (bees, a kettle, an ember).
+- **To record:** about 550 sounds.
 
 ## Next
 
-The designer: A or B; the system as a whole; and that the full pass picks from these lists instead of wishing freely (point 3904), with its own word when none fits. Then sound.md is rewritten to it, and the pilot of about ten of each kind runs (B40).
+The designer: the magic and projectiles by ear; the lists as a whole; and that the full pass picks from these lists instead of wishing freely (point 3904), with its own word when none fits. Then sound.md is rewritten to it, and the pilot of about ten of each kind runs (B40).
