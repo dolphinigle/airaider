@@ -31,7 +31,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
-| B22 | **Background stories for the game without AI:** a unit's bio, written beforehand | two for each of the 23,940 combinations of archetype, background, gender, and merc or captive; the first sentence is the picture's own line | in work, folder 3: [pilot](https://claude.ai/artifact/9KmR7o1tFP2ZxoQeSZAEMA) with the designer (E-0761, FT-172) |
 | C46 | **Leftovers in the 6,600 events,** found when they were given their v6 words: five ask for somebody "on a loan", which is never true when events come; eight promise "stronger foes, more pay" without a size; "high spirits" (6) has no measure; no text for losing to debt collectors; the raid texts say "this week" though the card stands four; about 30 from 3★ up say "this week" where the effect lasts two to six weeks (point 3863); v5's names of regions; no event brings Blood Moon or Dread Fog, though they are drawn | about 50 | to do; E-0752; [Events](design/v6-modules/Events.md), "Doesn't fit yet" |
 
 ### Sounds
@@ -92,7 +91,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C47 | **In a shortage, building toggles take goods before needs;** the forecast and the screens say the same | FT-146 (pt 2866) |
 | C48 | **Switches for the rooms' shading in the fort screen:** whole room, borders only, off | FT-137 (pt 2660) |
 | C49 | **The game on the designer's Windows PC over the home network, with our AI server running on this PC** | accepted (pts 3935, 3943, 3948), to build in step 2; the throwaway trial worked (E-0760): [v6-build.md](design/v6-build.md) section 10a |
-| C51 | **Character creation: every flavor text of the avatar can be changed freely:** background, name, sexual orientation, body type and the like | the designer, pt 3996; no points, no stats, also after a roll (*Claude's reading*): [new-company.md](design/new-company.md) |
+| C51 | **Pregnancy, birth and the child's return:** 117 events to write (81, 18, 18), the rules built with Relations; open: the chance, and how often couples form | [family.md](design/family.md) (pts 3997, 3998, FT-181) |
 
 ### To release
 
@@ -125,4 +124,5 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C35 | **More than one view a land** | with free credits (pt 3078) |
 | C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C36 | **Colour-blind support, fewer effects in crowded fights** | when needed (FT-033) |
+| C51 | **Pregnancy, birth and the child's return:** 117 events to write (81, 18, 18), the rules built with Relations; open: the chance, and how often couples form | [family.md](design/family.md) (pts 3997, 3998, FT-181) |
 | C50 | **Older ideas:** long-lasting world events such as a war between factions; Enemy at the Gates; foes that aim past the front merc; quest mods that set the weather; a difficulty with a rarer Market | FT-041, FT-024, FT-026, FT-032, FT-100 |

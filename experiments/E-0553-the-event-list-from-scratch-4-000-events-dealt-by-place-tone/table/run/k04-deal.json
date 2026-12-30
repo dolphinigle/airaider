@@ -1,0 +1,917 @@
+[
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {alchemy lab}: Alchemists make oil, soap, dyes, bombs, acid and elixirs. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "alchemy lab",
+"needs": "our {alchemy lab} has an alchemist: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "alchemy lab"
+}
+],
+"effect": "our {alchemy lab} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "alchemy lab",
+"by": "down"
+}
+],
+"n": 1
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {alchemy lab}: Alchemists make oil, soap, dyes, bombs, acid and elixirs. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "alchemy lab",
+"needs": "our {alchemy lab} has an alchemist: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "alchemy lab"
+}
+],
+"effect": "our {alchemy lab} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "alchemy lab",
+"by": "down"
+}
+],
+"n": 2
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {brewhouse}: Brewers make juice, grog, mead, beer, wine and liqueur. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "brewhouse",
+"needs": "our {brewhouse} has a brewer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "brewhouse"
+}
+],
+"effect": "our {brewhouse} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "brewhouse",
+"by": "down"
+}
+],
+"n": 3
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {brewhouse}: Brewers make juice, grog, mead, beer, wine and liqueur. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "brewhouse",
+"needs": "our {brewhouse} has a brewer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "brewhouse"
+}
+],
+"effect": "our {brewhouse} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "brewhouse",
+"by": "down"
+}
+],
+"n": 4
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {brewhouse}: Brewers make juice, grog, mead, beer, wine and liqueur. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "brewhouse",
+"needs": "our {brewhouse} has a brewer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "brewhouse"
+}
+],
+"effect": "our {brewhouse} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "brewhouse",
+"by": "down"
+}
+],
+"n": 5
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 1,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {captive market}: Traffickers bring captives in, and you can sell yours. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "captive market",
+"needs": "our {captive market} has a trafficker: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "captive market"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {captive market} makes a little less this week",
+"does": [
+{
+"t": "output",
+"is": "captive market",
+"by": "down"
+}
+],
+"n": 6
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {captive market}: Traffickers bring captives in, and you can sell yours. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "captive market",
+"needs": "our {captive market} has a trafficker: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "captive market"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {captive market} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "captive market",
+"by": "down"
+}
+],
+"n": 7
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {captive market}: Traffickers bring captives in, and you can sell yours. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "captive market",
+"needs": "our {captive market} has a trafficker: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "captive market"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {captive market} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "captive market",
+"by": "down"
+}
+],
+"n": 8
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {captive market}: Traffickers bring captives in, and you can sell yours. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "captive market",
+"needs": "our {captive market} has a trafficker: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "captive market"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {captive market} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "captive market",
+"by": "down"
+}
+],
+"n": 9
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 2,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {cookhouse}: Cooks make gruel, soup, bread, cheese, meals and feasts. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "cookhouse",
+"needs": "our {cookhouse} has a cook: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "cookhouse"
+}
+],
+"effect": "our {cookhouse} makes almost nothing this week",
+"does": [
+{
+"t": "output",
+"is": "cookhouse",
+"by": "down"
+}
+],
+"n": 10
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {cookhouse}: Cooks make gruel, soup, bread, cheese, meals and feasts. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "cookhouse",
+"needs": "our {cookhouse} has a cook: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "cookhouse"
+}
+],
+"effect": "our {cookhouse} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "cookhouse",
+"by": "down"
+}
+],
+"n": 11
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {cookhouse}: Cooks make gruel, soup, bread, cheese, meals and feasts. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "cookhouse",
+"needs": "our {cookhouse} has a cook: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "cookhouse"
+}
+],
+"effect": "our {cookhouse} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "cookhouse",
+"by": "down"
+}
+],
+"n": 12
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {cookhouse}: Cooks make gruel, soup, bread, cheese, meals and feasts. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "cookhouse",
+"needs": "our {cookhouse} has a cook: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "cookhouse"
+}
+],
+"effect": "our {cookhouse} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "cookhouse",
+"by": "down"
+}
+],
+"n": 13
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 1,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {envoy's office}: Envoys win the favor of the factions here. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "envoy's office",
+"needs": "our {envoy's office} has an envoy: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "envoy's office"
+}
+],
+"effect": "our {envoy's office} makes a little less this week",
+"does": [
+{
+"t": "output",
+"is": "envoy's office",
+"by": "down"
+}
+],
+"n": 14
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 2,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {envoy's office}: Envoys win the favor of the factions here. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "envoy's office",
+"needs": "our {envoy's office} has an envoy: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "envoy's office"
+}
+],
+"effect": "our {envoy's office} makes almost nothing this week",
+"does": [
+{
+"t": "output",
+"is": "envoy's office",
+"by": "down"
+}
+],
+"n": 15
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {envoy's office}: Envoys win the favor of the factions here. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "envoy's office",
+"needs": "our {envoy's office} has an envoy: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "envoy's office"
+}
+],
+"effect": "our {envoy's office} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "envoy's office",
+"by": "down"
+}
+],
+"n": 16
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {envoy's office}: Envoys win the favor of the factions here. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "envoy's office",
+"needs": "our {envoy's office} has an envoy: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "envoy's office"
+}
+],
+"effect": "our {envoy's office} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "envoy's office",
+"by": "down"
+}
+],
+"n": 17
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {envoy's office}: Envoys win the favor of the factions here. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "envoy's office",
+"needs": "our {envoy's office} has an envoy: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "envoy's office"
+}
+],
+"effect": "our {envoy's office} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "envoy's office",
+"by": "down"
+}
+],
+"n": 18
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {farm}: Farmers grow vegetables, grain, flax, fruit, flowers and smokeleaf. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "farm",
+"needs": "our {farm} has a farmer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "farm"
+}
+],
+"effect": "our {farm} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "farm",
+"by": "down"
+}
+],
+"n": 19
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {farm}: Farmers grow vegetables, grain, flax, fruit, flowers and smokeleaf. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "farm",
+"needs": "our {farm} has a farmer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "farm"
+}
+],
+"effect": "our {farm} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "farm",
+"by": "down"
+}
+],
+"n": 20
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {farm}: Farmers grow vegetables, grain, flax, fruit, flowers and smokeleaf. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "farm",
+"needs": "our {farm} has a farmer: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "farm"
+}
+],
+"effect": "our {farm} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "farm",
+"by": "down"
+}
+],
+"n": 21
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 1,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {guard post}: Overseers with bows keep watch over the thralls. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "guard post",
+"needs": "our {guard post} has an overseer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "guard post"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {guard post} makes a little less this week",
+"does": [
+{
+"t": "output",
+"is": "guard post",
+"by": "down"
+}
+],
+"n": 22
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 2,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {guard post}: Overseers with bows keep watch over the thralls. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "guard post",
+"needs": "our {guard post} has an overseer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "guard post"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {guard post} makes almost nothing this week",
+"does": [
+{
+"t": "output",
+"is": "guard post",
+"by": "down"
+}
+],
+"n": 23
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {guard post}: Overseers with bows keep watch over the thralls. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "guard post",
+"needs": "our {guard post} has an overseer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "guard post"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {guard post} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "guard post",
+"by": "down"
+}
+],
+"n": 24
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {guard post}: Overseers with bows keep watch over the thralls. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "guard post",
+"needs": "our {guard post} has an overseer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "guard post"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {guard post} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "guard post",
+"by": "down"
+}
+],
+"n": 25
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {guard post}: Overseers with bows keep watch over the thralls. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "guard post",
+"needs": "our {guard post} has an overseer: {A}, a merc",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "guard post"
+},
+{
+"t": "kind",
+"u": "A",
+"is": "merc"
+}
+],
+"effect": "our {guard post} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "guard post",
+"by": "down"
+}
+],
+"n": 26
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 3,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {herbalist}: Apothecaries make bandages, salves, potions, tea and medicines. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "herbalist",
+"needs": "our {herbalist} has an apothecary: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "herbalist"
+}
+],
+"effect": "our {herbalist} makes very little for two weeks",
+"does": [
+{
+"t": "output",
+"is": "herbalist",
+"by": "down"
+}
+],
+"n": 27
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 4,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {herbalist}: Apothecaries make bandages, salves, potions, tea and medicines. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "herbalist",
+"needs": "our {herbalist} has an apothecary: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "herbalist"
+}
+],
+"effect": "our {herbalist} makes nothing for three weeks",
+"does": [
+{
+"t": "output",
+"is": "herbalist",
+"by": "down"
+}
+],
+"n": 28
+},
+{
+"open": false,
+"kind": "drawn",
+"cat": "A building makes less",
+"row": "A building makes less",
+"star": 5,
+"side": "bad",
+"cast": "{A}, who works there",
+"seed": "Our {herbalist}: Apothecaries make bandages, salves, potions, tea and medicines. Something happens at work that makes it put out less.",
+"pick": "",
+"own": "",
+"thing": "herbalist",
+"needs": "our {herbalist} has an apothecary: {A}",
+"when": [
+{
+"t": "job",
+"u": "A",
+"is": "herbalist"
+}
+],
+"effect": "our {herbalist} makes nothing for six weeks",
+"does": [
+{
+"t": "output",
+"is": "herbalist",
+"by": "down"
+}
+],
+"n": 29
+}
+]

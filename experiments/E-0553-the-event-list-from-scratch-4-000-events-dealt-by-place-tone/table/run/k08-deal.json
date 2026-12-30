@@ -1,0 +1,746 @@
+[
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 1,
+"side": "bad",
+"cast": "{A}, a merc of ours",
+"seed": "The Wolfkin Tribes (Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"effect": "favour down a little with the Wolfkin Tribes",
+"does": [
+{
+"t": "favour",
+"f": "wolfkin tribes",
+"by": "down"
+}
+],
+"open": true,
+"n": 1
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Wolfkin Tribes (Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"effect": "favour down a good deal with the Wolfkin Tribes",
+"does": [
+{
+"t": "favour",
+"f": "wolfkin tribes",
+"by": "down"
+}
+],
+"open": false,
+"n": 2
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Wolfkin Tribes (Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"effect": "favour down greatly with the Wolfkin Tribes",
+"does": [
+{
+"t": "favour",
+"f": "wolfkin tribes",
+"by": "down"
+}
+],
+"open": false,
+"n": 3
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Wolfkin Tribes (Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "wolfkin tribes",
+"needs": "",
+"when": [],
+"effect": "favour down as much as can be with the Wolfkin Tribes",
+"does": [
+{
+"t": "favour",
+"f": "wolfkin tribes",
+"by": "down"
+}
+],
+"open": false,
+"n": 4
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 1,
+"side": "bad",
+"cast": "{A}, a merc of ours",
+"seed": "The Catfolk Bazaar (A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"effect": "favour down a little with the Catfolk Bazaar",
+"does": [
+{
+"t": "favour",
+"f": "catfolk bazaar",
+"by": "down"
+}
+],
+"open": true,
+"n": 5
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar (A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"effect": "favour down a good deal with the Catfolk Bazaar",
+"does": [
+{
+"t": "favour",
+"f": "catfolk bazaar",
+"by": "down"
+}
+],
+"open": false,
+"n": 6
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar (A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"effect": "favour down greatly with the Catfolk Bazaar",
+"does": [
+{
+"t": "favour",
+"f": "catfolk bazaar",
+"by": "down"
+}
+],
+"open": false,
+"n": 7
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar (A huge market at a desert oasis, run by the catfolk: people with the ears, tail and often the whole head of a cat. Caravans stop there, and anything can be bought. Mostly quick knife fighters and guards in silks and gold, with poisoners, dancers, fortune-tellers and sellers of charms and djinn lamps, and a few spies and fences, who deal in stolen goods. The Bazaar Master takes a cut of every deal and knows every secret in it. They are sly and friendly, work after dark, and never say the whole thing out loud.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "catfolk bazaar",
+"needs": "",
+"when": [],
+"effect": "favour down as much as can be with the Catfolk Bazaar",
+"does": [
+{
+"t": "favour",
+"f": "catfolk bazaar",
+"by": "down"
+}
+],
+"open": false,
+"n": 8
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 1,
+"side": "bad",
+"cast": "{A}, a merc of ours",
+"seed": "The Elven Woods (The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "elven woods",
+"needs": "",
+"when": [],
+"effect": "favour down a little with the Elven Woods",
+"does": [
+{
+"t": "favour",
+"f": "elven woods",
+"by": "down"
+}
+],
+"open": true,
+"n": 9
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Elven Woods (The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "elven woods",
+"needs": "",
+"when": [],
+"effect": "favour down a good deal with the Elven Woods",
+"does": [
+{
+"t": "favour",
+"f": "elven woods",
+"by": "down"
+}
+],
+"open": false,
+"n": 10
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Elven Woods (The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "elven woods",
+"needs": "",
+"when": [],
+"effect": "favour down greatly with the Elven Woods",
+"does": [
+{
+"t": "favour",
+"f": "elven woods",
+"by": "down"
+}
+],
+"open": false,
+"n": 11
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Elven Woods (The elves of a city built high in the branches of great trees. The Elder has led it for longer than anyone remembers. Mostly wardens, who are archers, sword dancers and guards in leaf-green leather, with druids and sages who keep the old lore, and a few emissaries, who appear where no guard saw them come, with a prophecy or a knife. They are quiet, beautiful and cold, and speak in riddles and old verses.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "elven woods",
+"needs": "",
+"when": [],
+"effect": "favour down as much as can be with the Elven Woods",
+"does": [
+{
+"t": "favour",
+"f": "elven woods",
+"by": "down"
+}
+],
+"open": false,
+"n": 12
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 1,
+"side": "bad",
+"cast": "{A}, a merc of ours",
+"seed": "The Dragon Throne (Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "dragon throne",
+"needs": "",
+"when": [],
+"effect": "favour down a little with the Dragon Throne",
+"does": [
+{
+"t": "favour",
+"f": "dragon throne",
+"by": "down"
+}
+],
+"open": true,
+"n": 13
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Dragon Throne (Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "dragon throne",
+"needs": "",
+"when": [],
+"effect": "favour down a good deal with the Dragon Throne",
+"does": [
+{
+"t": "favour",
+"f": "dragon throne",
+"by": "down"
+}
+],
+"open": false,
+"n": 14
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Dragon Throne (Proud old houses of dragonkin, people with scales, horns and a tail, who live inside a mountain full of forges, fire shrines and vaults. Mostly vault guards in heavy gilded armour and fire priests with bowls of burning coals, with a few smiths and a few appraisers, who weigh and price everything. The Hoardlord rules because nobody has a deeper vault. They are greedy and exact, put everything in a written contract, and show no feelings about it.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "dragon throne",
+"needs": "",
+"when": [],
+"effect": "favour down as much as can be with the Dragon Throne",
+"does": [
+{
+"t": "favour",
+"f": "dragon throne",
+"by": "down"
+}
+],
+"open": false,
+"n": 15
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 1,
+"side": "bad",
+"cast": "{A}, a merc of ours",
+"seed": "The Orc Horde (Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"effect": "favour down a little with the Orc Horde",
+"does": [
+{
+"t": "favour",
+"f": "orc horde",
+"by": "down"
+}
+],
+"open": true,
+"n": 16
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 2,
+"side": "bad",
+"cast": "{A}, a merc of ours",
+"seed": "The Orc Horde (Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"effect": "favour down with the Orc Horde",
+"does": [
+{
+"t": "favour",
+"f": "orc horde",
+"by": "down"
+}
+],
+"open": true,
+"n": 17
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Orc Horde (Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"effect": "favour down a good deal with the Orc Horde",
+"does": [
+{
+"t": "favour",
+"f": "orc horde",
+"by": "down"
+}
+],
+"open": false,
+"n": 18
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Orc Horde (Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"effect": "favour down greatly with the Orc Horde",
+"does": [
+{
+"t": "favour",
+"f": "orc horde",
+"by": "down"
+}
+],
+"open": false,
+"n": 19
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Orc Horde (Orc warbands that raid and roam under one Warchief, who keeps the title by winning. Their home is a war camp that is always on the move. Mostly raiders in black iron and red war paint, with many slave-catchers with nets, chains and cages, and some blood-shamans, who cast spells with blood, and war-drummers. They make villages pay tribute, sell what they take, people included, and respect anybody who fights well. They are crude, loud and all business.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "orc horde",
+"needs": "",
+"when": [],
+"effect": "favour down as much as can be with the Orc Horde",
+"does": [
+{
+"t": "favour",
+"f": "orc horde",
+"by": "down"
+}
+],
+"open": false,
+"n": 20
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 1,
+"side": "bad",
+"cast": "{A}, a merc of ours",
+"seed": "The Northern Jarldom (Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "northern jarldom",
+"needs": "",
+"when": [],
+"effect": "favour down a little with the Northern Jarldom",
+"does": [
+{
+"t": "favour",
+"f": "northern jarldom",
+"by": "down"
+}
+],
+"open": true,
+"n": 21
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Northern Jarldom (Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "northern jarldom",
+"needs": "",
+"when": [],
+"effect": "favour down a good deal with the Northern Jarldom",
+"does": [
+{
+"t": "favour",
+"f": "northern jarldom",
+"by": "down"
+}
+],
+"open": false,
+"n": 22
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Northern Jarldom (Northern humans from a cold mountain city, ruled by their Jarl from a great timber hall. They are sailors, soldiers and fighters who settle quarrels with steel and keep their word. Mostly the Jarl's own axemen, shieldmaidens and the raiders of the longships, with many rune-callers, who fight with magic signs cut in wood and stone, and a few keepers of war beasts, such as a snow bear and an elk. They are tough, brave and blunt, and loud when they feast.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "northern jarldom",
+"needs": "",
+"when": [],
+"effect": "favour down as much as can be with the Northern Jarldom",
+"does": [
+{
+"t": "favour",
+"f": "northern jarldom",
+"by": "down"
+}
+],
+"open": false,
+"n": 23
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 1,
+"side": "bad",
+"cast": "{A}, a merc of ours",
+"seed": "The Eastern Empire (A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "eastern empire",
+"needs": "",
+"when": [],
+"effect": "favour down a little with the Eastern Empire",
+"does": [
+{
+"t": "favour",
+"f": "eastern empire",
+"by": "down"
+}
+],
+"open": true,
+"n": 24
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Eastern Empire (A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "eastern empire",
+"needs": "",
+"when": [],
+"effect": "favour down a good deal with the Eastern Empire",
+"does": [
+{
+"t": "favour",
+"f": "eastern empire",
+"by": "down"
+}
+],
+"open": false,
+"n": 25
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Eastern Empire (A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "eastern empire",
+"needs": "",
+"when": [],
+"effect": "favour down greatly with the Eastern Empire",
+"does": [
+{
+"t": "favour",
+"f": "eastern empire",
+"by": "down"
+}
+],
+"open": false,
+"n": 26
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Eastern Empire (A vast and very old empire of eastern humans, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Mostly drilled palace guards and court sorcerers with fans, brushes, mirrors and lanterns, with alchemists and physicians who fight with needles, poisons and rockets, a few masked spies and killers, and a few masters of bare-handed fighting. They are calm, clever and very polite, even when they are threatening you.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "eastern empire",
+"needs": "",
+"when": [],
+"effect": "favour down as much as can be with the Eastern Empire",
+"does": [
+{
+"t": "favour",
+"f": "eastern empire",
+"by": "down"
+}
+],
+"open": false,
+"n": 27
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 1,
+"side": "bad",
+"cast": "{A}, a merc of ours",
+"seed": "The Southern Isles (Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.). Something happens between us and its people, and the whole faction likes us less. It comes from what one merc of ours, {A}, does because of who they are: choose one personality, past or people for {A}, and it is the trigger.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"effect": "favour down a little with the Southern Isles",
+"does": [
+{
+"t": "favour",
+"f": "southern isles",
+"by": "down"
+}
+],
+"open": true,
+"n": 28
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Southern Isles (Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"effect": "favour down a good deal with the Southern Isles",
+"does": [
+{
+"t": "favour",
+"f": "southern isles",
+"by": "down"
+}
+],
+"open": false,
+"n": 29
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Southern Isles (Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"effect": "favour down greatly with the Southern Isles",
+"does": [
+{
+"t": "favour",
+"f": "southern isles",
+"by": "down"
+}
+],
+"open": false,
+"n": 30
+},
+{
+"kind": "drawn",
+"cat": "Favour down",
+"row": "Favour down",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Southern Isles (Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade.). Something happens between us and its people, and the whole faction likes us less.",
+"pick": "",
+"own": "",
+"thing": "southern isles",
+"needs": "",
+"when": [],
+"effect": "favour down as much as can be with the Southern Isles",
+"does": [
+{
+"t": "favour",
+"f": "southern isles",
+"by": "down"
+}
+],
+"open": false,
+"n": 31
+}
+]

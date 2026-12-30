@@ -150,7 +150,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 | Captives | captives | `roster/captives.ts`, `contracts/broker.ts` | 4 |
 | Lessons | training | `base/training.ts` | 4 |
 | Relics | relics | `roster/relics.ts` | 3 |
-| Relations | v6-rules, v5's code | `relations`, `chronicle` | 4 |
+| Relations, with family: pregnancy, birth, children | v6-rules, [family.md](family.md), v5's code | `relations`, `chronicle` | 4 |
 | Epithets, achievements | epithets | `names/epithets.ts` | 6 |
 | Prestige, the ten own bonuses, the Journal | prestige | `base/ladder.ts`, `base/tree.ts` | 6 |
 | Contracts, Market | requests, base | `contracts`, `base/stall.ts` | 6 |
