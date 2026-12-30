@@ -93,15 +93,17 @@ The designer: "player (avatar) can also get married and player can choose their 
 
 ## The events
 
-| Event | One for each | How many |
-|---|---|---|
-| Pregnancy | people of the father × people of the mother; two stories each (point 4022) | 81 |
-| Birth | people of the father × of the mother × of the child, who has the people of one of them (point 4027) | 153 |
-| First birthday, the child is sent away | people of the father × of the mother × of the child (point 4028) | 153 |
-| Return | people of the mother × people of the child, and people of the father × people of the child: one of the two at random while both parents are with us; with one parent gone the other's; with both gone it does not come (point 4025). Two stories each: a daughter, a son | 162 |
-| Wedding | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
+| Event | Stars | One for each | How many |
+|---|---|---|---|
+| Pregnancy | 3★ | people of the father × people of the mother; two stories each (point 4022) | 81 |
+| Birth | 4★ | people of the father × of the mother × of the child, who has the people of one of them (point 4027) | 153 |
+| First birthday, the child is sent away | 3★ | people of the father × of the mother × of the child (point 4028) | 153 |
+| Return | 5★ | people of the mother × people of the child, and people of the father × people of the child: one of the two at random while both parents are with us; with one parent gone the other's; with both gone it does not come (point 4025). Two stories each: a daughter, a son | 162 |
+| Wedding | 3★ | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
 
 **In work (E-0553 `table/family/`): every story gets its own picture (points 4020, 4022, 4025); the ten of the pilot are accepted (4017).** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. A return holds only that one parent and the child, so the picture fits every couple; the older 36 returns with both parents come only where the whole couple fits. No story of a birth or a birthday says whether the baby is a girl or a boy.
+
+The stars are the designer's (point 4031).
 
 **What they give (point 4029; the numbers are *Claude's*):** a mood for a whole year, 16 weeks (4030).
 
@@ -113,6 +115,22 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Return | +10, 16 weeks | +3, 4 weeks |
 | Wedding (as it was) | the couple: +20, 24 weeks | +3, 4 weeks |
 
+## The baby from birth to the return (for the implementor)
+
+The designer (4032, 4033): "the baby is ROLLED on birth and has to be stored somewhere"; "the baby ticket later when they come back is 100% leans for the corresponding things"; "they must have the relationship mapped properly and named properly"; "for player's kids player gets to name them". How each step works is *Claude's*:
+
+| When | What happens | What is stored, and where |
+|---|---|---|
+| **The pregnancy is shown** | What each parent passes on is copied: people, attributes, skills with stars, traits, family name. The father may leave before the birth, and nothing would be left to roll from | `FromMother`, `FromFather` in the couple's row of Relations' `Children` |
+| **Birth** | **The one roll:** gender, people, every attribute's coin, every 50% lean of a skill or trait, the name. What came through goes on **the child's ticket**; the copies of the parents are thrown away | `Ticket` in the same row. In `Kin`, the family tree: a person with name, gender, people, mother and father, and so brother, half-sister, grandchild, niece, cousin of everybody it follows for |
+| **First birthday, the years away** | Nothing is rolled again. No unit exists: no bed, no wage, in no list or count | the same row, the next week |
+| **Return** | Units makes the merc as from a recruit's ticket, **each thing on it at 100%:** that gender, people, attributes, skills at those stars, traits. Only what the ticket leaves open is rolled as for anybody: the other skills and traits, background, archetypes, look, voice, life story | a unit; their person in `Kin` gets the unit's id, so every tie of the tree holds from the first day. The row in `Children` goes |
+
+- **Loading a save never changes the child:** after the birth there is nothing left to roll but the open rest, and its dice hang on the child's number.
+- **The name:** a given name of the child's own people and gender, the family name of the father or the mother by a coin, no name already used in this company. The same name stands in the birth, the birthday, the return, on the parents' cards, in the family tree and on the merc.
+- **The player names their own children:** at the birth event, two boxes, given name and family name, already filled with the rolled name, and a die for another. Leaving them alone keeps that name. It can be changed on the avatar's card until the child is home, then as any merc's. Children of two mercs get theirs from the game; the player can rename them once they are home.
+- **When the parents have gone,** the tree keeps them: the merc is still the daughter of the father who left.
+
 ## What the engine must do
 
 **For the implementor: this page is the why, the module pages are the how.** Tables, commands, facts and tests: [Relations.md](v6-modules/Relations.md) (nearly all of it), [Units.md](v6-modules/Units.md) "A child of two mercs", [Events.md](v6-modules/Events.md) parts 5 and 10, [Quests.md](v6-modules/Quests.md) `Seat`, [Views.md](v6-modules/Views.md) (the buttons and the switch).
@@ -122,8 +140,8 @@ The designer: "player (avatar) can also get married and player can choose their 
 3. **The count of weeks:** birth at +9, first birthday at +16 more, return at +60 to 120 more, kept in the save, each put into the event queue on its week, and counted from the week the event before was shown.
 4. **The bonus** to chemistry and opinion while pregnant, and the smaller one that stays.
 5. **Off quests** in the last 3 weeks, said on her card.
-6. **The child rolled when the pregnancy is shown,** while both parents are sure to be here (gender, people, attributes, skills, traits: the birth event needs the first two), kept off every list until the return.
-7. **A unit made from leans** by the same code that makes a recruit from a ticket; on the family tree at once.
+6. **The baby is rolled at the birth and kept in the save as a ticket** (the designer, 4032, 4033): gender, people, attributes, skills, traits, name. "The baby from birth to the return", below.
+7. **The return makes the merc from that ticket** by the same code that makes a recruit, with everything on it at 100%.
 8. **The parents' cards** say that a child is growing up, and with whom.
 9. **What happens when a parent leaves,** as above.
 10. **The avatar:** out of every random romance and couple event; Love Interest, Propose, the wedding, the switch "Try for a child".

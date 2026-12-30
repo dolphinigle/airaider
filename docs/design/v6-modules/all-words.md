@@ -86,6 +86,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
 | Relations | `ForgetLoveInterest` | nobody again |
 | Relations | `Propose` | the avatar's wedding comes next |
 | Relations | `SetTryForAChild` | may the avatar's couple have a child |
+| Relations | `NameChild` | the player names a child of the avatar |
 | Finds | `OpenFinds` | uncovers up to five |
 | Finds | `Hire` | a recruit joins |
 | Finds | `Capture` | a captive is kept |

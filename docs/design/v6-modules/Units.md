@@ -14,7 +14,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 | Field | What | Why kept |
 |---|---|---|
-| `Standing` | `Unmet`, `Merc`, `Captive`, `Thrall` | `Unmet`: made already, waiting unopened in Finds, or a child of ours who is still away (Relations). No list, count or condition knows them *(Claude's)* |
+| `Standing` | `Unmet`, `Merc`, `Captive`, `Thrall` | `Unmet`: made already, waiting unopened in Finds, or a child of ours whose return waits its turn (Relations). No list, count or condition knows them *(Claude's)* |
 | `Avatar` | yes or no | the player's own merc |
 | `Name`, `FamilyName` | text | rolled; the player can change it. The family name ties kin |
 | `Title` | text | the avatar's, or the player's |
@@ -97,8 +97,8 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 
 | Call | Who asks | What |
 |---|---|---|
-| `Make(change, order, dice)` | Finds, NewGame, Relations (a child) | a new person, `Unmet`, from an order: standing, star promises, leans, race, gender, background, family; or "a child of these two" (Relations; part 10) |
-| `ComesHome(change, unit, dice)` | Relations, as it tells `ReturnDue` | a child's look, voice, story and lines are dealt, and the AI is asked for their card. *(Claude's)* Not at `Make`, 81 to 141 weeks earlier: "a look nobody in the company has" can only be known now, and an AI answer that long before is closed by Asks |
+| `Make(change, order, dice)` | Finds, NewGame, Relations (a child) | a new person, `Unmet`, from an order: standing, star promises, leans, race, gender, background, family; or a child's ticket, on which everything is at 100% (part 10) |
+| `WhatIsPassedOn(unit)`; `RollChild(mother's, father's, dice)` | Relations: at the pregnancy; at the birth | what a parent passes on; the child's ticket (part 10, "A child of two mercs"). Neither makes a unit |
 | `AskThrallWords(change, unit)` | Captives, as `MakeThrall` begins; own `SetDisposition` | the AI is asked for the thrall's way of speaking and lines; until then the disposition's stand in |
 | `MakeFrom(change, list)` | NewGame | one built from points |
 | `Rewrite(change, unit, field, value)` | NewGame, before Begin, for the avatar only | a flavor text or word of the avatar: part 10, "The avatar's flavor" |
@@ -262,23 +262,23 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 15. **Voice** of the first archetype, for a captive or thrall of the disposition. **Life story:** one of the two, by dice.
 16. **Name:** human peoples from lists, given and family of one strand; the other five made from parts. Never one used in this game (D-1186).
 
-**A child of two mercs** (3998, 4001; [family.md](../family.md) "Who the child is"): the same steps in the same order, but
+**A child of two mercs** (3998, 4001; [family.md](../family.md) "Who the child is"): **rolled at the birth into a ticket** (4032), made into a merc at the return. At the birth the same steps in the same order, but
 
 - 2: each attribute is the father's or the mother's own rolled number, by a coin (`Attributes`, before race, traits, injuries and relics, so nothing counts twice).
 - 3: the people by a coin between the two; gender even, or the only one the player shows.
 - 4, 5: every skill with a star of both parents is a lean of 50% at that parent's star; one that both have gets two throws, the higher star first. If more came through than step 4 threw, they all stay (7 at most, the highest); if fewer, the rest is thrown as for anybody.
 - 8: always a background that fits; never the 10% that fit none.
 - 10, 11: every body trait, mark, personality and mood of both parents is a lean of 50%; of two opposites a coin takes one; never more than step 10 and 11 allow. What is still open is thrown as for anybody. *(Claude's)* Not Scarred: nobody is born with it. Orientation is thrown as for anybody.
-- 16: the family name of the father or the mother, by a coin. The name is fixed now, since the birth event says it.
+- 16: a given name of the child's own people and gender, never one used in this game; the family name of the father or the mother, by a coin. The player may change it for a child of the avatar (Relations' `NameChild`).
 - Level 1, whatever the parents are.
-- **14 and 15 wait** for `ComesHome` *(Claude's)*. Then: a look nobody in the company has: the table's for their first archetype if it is free, else the free one of the group with the best grade for it, tied the first; none is free: the table's, as for anybody.
+- **The rest is rolled at the return** (4033): Relations hands the ticket to `Make` just before `ReturnDue`: gender, people, attributes, skills, traits and name stand on it at 100%, and steps 4 to 15 only fill what it leaves open, as for anybody. No throw of step 4 to 11 can take away or lower what is on the ticket. **Look** *(Claude's)*: one nobody in the company has: the table's for their first archetype if it is free, else the free one of the group with the best grade for it, tied the first; none is free: the table's, as for anybody. Now also the AI is asked for their card.
 - **Their life story** *(Claude's)*: one of a merc's two, **without its last sentence,** which says why a stranger looks for a company. They lived those twenty years for real, so a former trade is right; `From` says "born here, child of Ann and Bob". So no story has to be written for them.
-- **While they are away** they are a row `Unmet` and nothing else: no bed, needs, wage, manpower, moods, epithets, relic, no place in any list or count; no event is about them but their own. `UnitJoined` begins all of it, as for anybody. Relations keeps whose child they are and when they come.
+- **While they are away there is no unit,** only the ticket in Relations' `Children` and their person in the family tree: no bed, needs, wage, manpower, moods, no place in any list or count. `UnitJoined` begins all of it, as for anybody.
 
 > *Example:* father Melee 4★, Cooking 2★; mother Cooking 3★, Lore 2½★. Cooking 3★ at 50%; if not, Cooking 2★ at 50%; Melee 4★ and Lore 2½★ at 50% each.
 > *Test:* 10,000 children of these two: Melee of 4★ or better in at least half, Cooking of 2★ or better in at least 75%, every attribute with its race and traits taken off equal to one of the two.
 
-> *Test:* a child made in week 100 and home in week 200: from 100 to 199 no bed is taken, no good is used, `PeopleHere` and the paper's lists don't know them; from 200 on `Joined` is 200, so they are new here and not "here for 100 weeks".
+> *Test:* born in week 100 and home in week 200: from 100 to 199 Units has no row for them, no bed is taken, no good is used, the paper's lists don't know them; from 200 on `Joined` is 200, so they are new here and not "here for 100 weeks".
 
 **Which look** (3980; [unit-art.md](../unit-art.md) section 2)
 
