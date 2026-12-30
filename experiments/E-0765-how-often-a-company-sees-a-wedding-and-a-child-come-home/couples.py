@@ -1,5 +1,7 @@
 # a paper model of D-1123's chain: chemistry -> opinion -> romance -> wedding; how often a company of the v5 size sees one
 import random, sys, statistics as st, math
+COUPLES=int(sys.argv[1]) if len(sys.argv)>1 else 1  # merc couples with a child on the way or growing up (D-1103: one)
+ROWS=((20,60),) if len(sys.argv)>1 else ((40,60),(20,60),(20,50),(20,45))
 def size(w): return 3 if w<4 else min(24, int(3+ w/8))  # about 8 at week 40, 13 at 80, 24 from week 170 on
 def merc(r):
     pers=[(p,r.random()<.5) for p in r.sample(range(12), r.choice([1,2,2,3]))]; o=r.random()
@@ -57,17 +59,17 @@ def run(seed, start, mode='tie'):
                 couple[k]='m'
                 wed.append((w,k,M[k[0]]['man']!=M[k[1]]['man'],v)); first.setdefault('wedding',w)
             if s!='m' and v<20 and w-since[k]>12 and r.random()<.1: del couple[k]; single|={*k}
-    # children: from 4 weeks after the wedding, opinion/10 % a week; 9 weeks, 12 weeks, 60-120 weeks; one pregnancy at a time, two couples at most
+    # children: from 4 weeks after the wedding, opinion/10 % a week; 9 weeks, 12 weeks, 60-120 weeks; one pregnancy at a time, COUPLES at most
     back=[]; busy=[]; preg=[]
     for w0,k,mf,v in wed:
         if not mf: continue
         w=w0+4
         while w<=350:
-            if sum(a<=w<b for a,b in preg)<1 and sum(a<=w<b for a,b in busy)<2 and r.random()<max(0,v)/1000: break
+            if sum(a<=w<b for a,b in preg)<1 and sum(a<=w<b for a,b in busy)<COUPLES and r.random()<max(0,v)/1000: break
             w+=1
         if w<=350: ret=w+21+r.randint(60,120); preg.append((w,w+9)); busy.append((w,ret)); back.append((w,ret))
     mfw=[a for a,_,mf,_ in wed if mf]
     return first.get('lovers'), mfw, back
-for start,ENG in ((40,60),(20,60),(20,50),(20,45)):
+for start,ENG in ROWS:
     R=[run(s,start) for s in range(120)]; f=lambda L:(f'{100*len(L)/len(R):.0f}% of games, middle week {int(st.median(L))}' if L else 'never')
     print(f'romance from {start}, engaged above {ENG}: man-woman weddings a game {st.mean(len(a[1]) for a in R):.1f}; first: {f([a[1][0] for a in R if a[1]])}; first pregnancy {f([min(b[0] for b in a[2]) for a in R if a[2]])}; first child home {f([min(b[1] for b in a[2]) for a in R if a[2] and min(b[1] for b in a[2])<=350])}; children home a game {st.mean(sum(b[1]<=350 for b in a[2]) for a in R):.1f}', flush=True)

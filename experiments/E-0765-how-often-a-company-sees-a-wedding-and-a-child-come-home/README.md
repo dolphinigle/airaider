@@ -27,6 +27,8 @@ The family events (D-1103 points 3998, 4001) are worth writing only when games r
 | Good friend (40) | 12 | 91% | 69 | 84% | 194 | 1.2 |
 | **Friend (20)** | 12 | 97% | 54 | 96% | 184 | 1.7 |
 
+**With one couple of mercs at a time** (point 4013; `couples.py 1`, the 24-merc company, romance from Friend): the first child home the same (96% of games, about week 180), 1.8 children home a game instead of 2.2.
+
 ## Verdict
 
 Romance from Friend is enough. Couples are far more common here than balance.md's "about 0.3 couples in the long run": that is a paper reading for a small company with one good interaction rate, and D-1123's one played seed had no couple by week 80. The model is rough, so the real rate is to be looked at once v6's Relations run.
