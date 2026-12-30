@@ -160,6 +160,17 @@ Every merc, thrall and enemy has one attack, drawn as a wind-up and an attack. *
 
 <!-- /ways -->
 
+### Which way a swing goes (point 3954)
+
+The game draws the sweep between the weapon in the wind-up and the weapon in the attack, and there are always two ways round. In this order:
+
+1. **Less than a quarter turn:** the short way.
+2. **The hands are raised in the wind-up** (the grip higher than the lower shoulder): over the head, whichever way passes higher. The blade often hangs down behind the back there, so the short way would run past the feet.
+3. **Else past the spot Haiku marked** for the tip halfway through the swing (`via` of `attack:main` and `attack:off` under `arcs`): the way that passes nearer to it.
+4. **No such spot:** the short way; from two fifths of a full turn on, over the top.
+
+Worked example: `path()` in `docs/design/effect-points-page/weapons.html`.
+
 ### What flies at the enemy
 
 Nothing, when a weapon, the body or something still held strikes them.
