@@ -1,0 +1,962 @@
+[
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: snow and ice. The game puts one of these in the place of {land}: the fjords. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Snow and ice",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Snow and ice",
+"by": "up"
+}
+],
+"n": 1
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: snow and ice. The game puts one of these in the place of {land}: the fjords. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Snow and ice",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Snow and ice",
+"by": "up"
+}
+],
+"n": 2
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: snow and ice. The game puts one of these in the place of {land}: the fjords. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Snow and ice",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Snow and ice",
+"by": "up"
+}
+],
+"n": 3
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: mountains. The game puts one of these in the place of {land}: the ice mountains, the high peaks, the red canyons. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Mountains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Mountains",
+"by": "up"
+}
+],
+"n": 4
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: mountains. The game puts one of these in the place of {land}: the ice mountains, the high peaks, the red canyons. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Mountains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Mountains",
+"by": "up"
+}
+],
+"n": 5
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: mountains. The game puts one of these in the place of {land}: the ice mountains, the high peaks, the red canyons. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Mountains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Mountains",
+"by": "up"
+}
+],
+"n": 6
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: snowy pine forest. The game puts one of these in the place of {land}: the snowy pines, the birch woods. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Snowy pine forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Snowy pine forest",
+"by": "up"
+}
+],
+"n": 7
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: snowy pine forest. The game puts one of these in the place of {land}: the snowy pines, the birch woods. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Snowy pine forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Snowy pine forest",
+"by": "up"
+}
+],
+"n": 8
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: snowy pine forest. The game puts one of these in the place of {land}: the snowy pines, the birch woods. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Snowy pine forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Snowy pine forest",
+"by": "up"
+}
+],
+"n": 9
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: coast. The game puts one of these in the place of {land}: the grey coast, the white cliffs, the palm coast. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Coast",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Coast",
+"by": "up"
+}
+],
+"n": 10
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: coast. The game puts one of these in the place of {land}: the grey coast, the white cliffs, the palm coast. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Coast",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Coast",
+"by": "up"
+}
+],
+"n": 11
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: hills. The game puts one of these in the place of {land}: the castle hills, the misty moors, the giants' hills, the white hills, the purple hills. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Hills",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Hills",
+"by": "up"
+}
+],
+"n": 12
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: hills. The game puts one of these in the place of {land}: the castle hills, the misty moors, the giants' hills, the white hills, the purple hills. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Hills",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Hills",
+"by": "up"
+}
+],
+"n": 13
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: hills. The game puts one of these in the place of {land}: the castle hills, the misty moors, the giants' hills, the white hills, the purple hills. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Hills",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Hills",
+"by": "up"
+}
+],
+"n": 14
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: plains. The game puts one of these in the place of {land}: the farmlands. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Plains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Plains",
+"by": "up"
+}
+],
+"n": 15
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: plains. The game puts one of these in the place of {land}: the farmlands. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Plains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Plains",
+"by": "up"
+}
+],
+"n": 16
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: plains. The game puts one of these in the place of {land}: the farmlands. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Plains",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Plains",
+"by": "up"
+}
+],
+"n": 17
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: forest. The game puts one of these in the place of {land}: the black woods, the great trees, the fairy woods, the spider woods. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Forest",
+"by": "up"
+}
+],
+"n": 18
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: forest. The game puts one of these in the place of {land}: the black woods, the great trees, the fairy woods, the spider woods. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Forest",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Forest",
+"by": "up"
+}
+],
+"n": 19
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: wasteland. The game puts one of these in the place of {land}: the grave fields, the war plains. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Wasteland",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Wasteland",
+"by": "up"
+}
+],
+"n": 20
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: wasteland. The game puts one of these in the place of {land}: the grave fields, the war plains. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Wasteland",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Wasteland",
+"by": "up"
+}
+],
+"n": 21
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: wasteland. The game puts one of these in the place of {land}: the grave fields, the war plains. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Wasteland",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Wasteland",
+"by": "up"
+}
+],
+"n": 22
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: riverlands. The game puts one of these in the place of {land}: the flower lakes, the red temples, the river lakes. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Riverlands",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Riverlands",
+"by": "up"
+}
+],
+"n": 23
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: riverlands. The game puts one of these in the place of {land}: the flower lakes, the red temples, the river lakes. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Riverlands",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Riverlands",
+"by": "up"
+}
+],
+"n": 24
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: riverlands. The game puts one of these in the place of {land}: the flower lakes, the red temples, the river lakes. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Riverlands",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Riverlands",
+"by": "up"
+}
+],
+"n": 25
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: volcanic. The game puts one of these in the place of {land}: the gilded mountain, the burning lands. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Volcanic",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Volcanic",
+"by": "up"
+}
+],
+"n": 26
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: volcanic. The game puts one of these in the place of {land}: the gilded mountain, the burning lands. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Volcanic",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Volcanic",
+"by": "up"
+}
+],
+"n": 27
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: volcanic. The game puts one of these in the place of {land}: the gilded mountain, the burning lands. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Volcanic",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Volcanic",
+"by": "up"
+}
+],
+"n": 28
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: marsh. The game puts one of these in the place of {land}: the slime swamp. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Marsh",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Marsh",
+"by": "up"
+}
+],
+"n": 29
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: marsh. The game puts one of these in the place of {land}: the slime swamp. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Marsh",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Marsh",
+"by": "up"
+}
+],
+"n": 30
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: marsh. The game puts one of these in the place of {land}: the slime swamp. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Marsh",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Marsh",
+"by": "up"
+}
+],
+"n": 31
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: savanna. The game puts one of these in the place of {land}: the great steppe, the tar plains. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Savanna",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Savanna",
+"by": "up"
+}
+],
+"n": 32
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: savanna. The game puts one of these in the place of {land}: the great steppe, the tar plains. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Savanna",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Savanna",
+"by": "up"
+}
+],
+"n": 33
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: savanna. The game puts one of these in the place of {land}: the great steppe, the tar plains. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Savanna",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Savanna",
+"by": "up"
+}
+],
+"n": 34
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: desert. The game puts one of these in the place of {land}: the oasis dunes, the lost desert. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Desert",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Desert",
+"by": "up"
+}
+],
+"n": 35
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: desert. The game puts one of these in the place of {land}: the oasis dunes, the lost desert. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Desert",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Desert",
+"by": "up"
+}
+],
+"n": 36
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: desert. The game puts one of these in the place of {land}: the oasis dunes, the lost desert. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Desert",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Desert",
+"by": "up"
+}
+],
+"n": 37
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: jungle. The game puts one of these in the place of {land}: the jungle. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Jungle",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold this week",
+"does": [
+{
+"t": "land_pay",
+"land": "Jungle",
+"by": "up"
+}
+],
+"n": 38
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: jungle. The game puts one of these in the place of {land}: the jungle. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Jungle",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for two weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Jungle",
+"by": "up"
+}
+],
+"n": 39
+},
+{
+"kind": "drawn",
+"cat": "A land's good week",
+"row": "A land's good week",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "One land of this kind: jungle. The game puts one of these in the place of {land}: the jungle. Something happens there, and people in that land pay more gold for every quest.",
+"pick": "",
+"own": "",
+"thing": "Jungle",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "quests in {land} pay more gold for three weeks",
+"does": [
+{
+"t": "land_pay",
+"land": "Jungle",
+"by": "up"
+}
+],
+"n": 40
+}
+]

@@ -31,7 +31,7 @@ The design of every event: what writes its words, how one is valued against the 
 **Every event is one of four kinds** (the designer, 2026-12-28: "each event has three catgoeries: MUST, QUEUED, and RANDOM"; "minor events does not apply"). For v6; the final list says it in the field `slot` (E-0553 `slots.py`). At the start of each week the game goes down this list and stops at the first line that gives something:
 
 1. **MUST: everything due this week is shown, and nothing else.** Two at once are both shown, side by side and equally large, and every MUST story carries a red BREAKING stamp, also alone (points 3511, 3519). They never wait. Raiders are coming, the raid hit us, a faction comes to collect, a captive or thrall escapes.
-2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), the first time ever for each epithet, and a couple's child: the birth and the return (point 3997).
+2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), the first time ever for each epithet, and a couple's child: pregnancy, birth and return ([family.md](family.md)).
 3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 6,103 of the list. After the star and the side, every event whose trigger is met is equally likely, except that outliers carry a lower weight in the event table: goods, gained or lost, come to 25% of the good (bad) events of every star, and the other outliers are kept to their limits ("Planning new events" below). No reward is rolled (D-1103 point 3984; the limits: point 3979).
 
 **MINOR news stands outside this:** as many a week as happen, in the newspaper's left column ("The small news" in Part 2).
@@ -294,23 +294,9 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 
 The relationships system (D-1123) already makes the milestones: engaged, the wedding's week, divorced, kin born into chains. They post as notices today ("the wedding the headline"). Under this design they are caused events, outside the roll, priced like the rest. A wedding is a Morale event (0 WP); a gift with it (the company's feast, a +x% week) is priced by part 2. They need their cast (the two units), their location (sprites on location, below) and their AI flavor line.
 
-#### A couple's child, raised by the fairies (v6, point 3997)
+#### Pregnancy, birth and the child's return (v6, points 3997, 3998)
 
-The designer's idea: a married couple can have a child, who later joins as a merc. The fairy world, where time runs faster, brings them home grown up within one playthrough. For mercs only, never thralls.
-
-| Step | When | What comes |
-|---|---|---|
-| **Expecting** | from 4 weeks after the wedding, 10% a week | Small news. She works on, and stays off quests in the last 3 weeks |
-| **The birth** | 9 weeks later (a year is 12 weeks, so a week is a month) | QUEUED. A mercenary fort is no place for a baby, so a fairy godmother takes the child to grow up in her world. Morale up for both parents |
-| **The return** | 24 weeks after the birth | QUEUED, the big one. A person of 20, who has really lived those 20 years, stands at the gate and joins as a merc |
-
-- **Always an adult when seen (firm).** Nobody under 18 is ever a unit, a sprite or a face. The birth picture shows a wrapped bundle and nothing more. In between, the child is safe with the fairies: never on a card, never in danger.
-- **An expected child holds the couple together** (the designer: "it should also add a very strong compaitblity bonus making it difficult to get divorced when pregnant"). While they expect: **chemistry +10**, so nearly every meeting goes well (90%), and **opinion of each other +40**, on top of the +30 of being married; a divorce needs an opinion below 0. After the birth **+3 and +20 stay for good**, because they have a child together.
-- **Who comes home:** the people and looks of one parent, the best skill of each, with a chance to be better than both; their son or daughter on the family tree.
-- **At most two children a couple.** Two men or two women get the same story with a baby left at the gate: no pregnancy, then the same return.
-- **If a parent has left the company,** the child still comes home to the other one; with both gone, nobody comes.
-
-*Claude's, for the designer to change:* every number in this section, and the last two rules. Still to write: about ten events (birth, baby at the gate, return; several of each, because a player may see them two or three times) and the small news.
+**The core document: [family.md](family.md).** Three QUEUED events, set off by the count of weeks, never by the roll: 81 for a pregnancy (father's people × mother's people), 18 for a birth and 18 for the return as a grown merc of 20 (the child's gender × people). **Kin never have romance: no event that makes lovers or needs a couple is cast with two people who are kin** (point 3998).
 
 ---
 

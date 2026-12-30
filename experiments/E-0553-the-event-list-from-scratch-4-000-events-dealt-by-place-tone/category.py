@@ -34,8 +34,8 @@ def seed(cat, x, s):
         an = ('an ' if x[0] in 'aeo' else 'a ') + x; great = 'one of the best of their people' if s == 4 else 'one of the greatest in the whole world'; home = f'Their people at home are {FAC[PEOPLE[x]]}: {WHO[PEOPLE[x]]}'
         return ev('A recruit from one people' if cat == 'recruit' else 'A captive from one people', s, 'good', x, (f'{an[0].upper() + an[1:]} who is {great} at what they do joins our company.' if cat == 'recruit' else f'{an[0].upper() + an[1:]} who is {great} at what they do becomes our captive.') + ' ' + home, f"{an}, {great}, " + ('joins us as a recruit' if cat == 'recruit' else 'becomes our captive'), {'t': cat, 'people': x, 'star': s})
     if cat == 'need free': return ev('A need met free', s, 'good', x, f'The need is {x} ({NEED[x]}). Something happens because of which it costs us nothing for all our mercs.', f"the {x} of all our mercs cost{'' if x == 'quarters' else 's'} nothing {FREE[s]}", {'t': 'need', 'who': 'mercs', 'need': x, 'is': 'free'})
-    if cat == 'need faster': return ev('A need used up faster', s, 'bad', x, f'The need is {x} ({NEED[x]}). Something happens because of which our mercs use up far more of it.', f"the mercs' {x} is used up {FAST[s]}", {'t': 'need', 'who': 'mercs', 'need': x, 'is': 'faster'})
-    if cat == 'need slower': return ev('A need used up slower', s, 'good', x, f'The need is {x} ({NEED[x]}). Something happens because of which our mercs need far less of it.', f"the mercs' {x} is used up {SLOW[s]}", {'t': 'need', 'who': 'mercs', 'need': x, 'is': 'slower'})
+    if cat == 'need faster': return ev('A need used up faster', s, 'bad', x, f'The need is {x} ({NEED[x]}). Something happens because of which our mercs use up far more of it.', f"the mercs' {x} {'are' if x == 'quarters' else 'is'} used up {FAST[s]}", {'t': 'need', 'who': 'mercs', 'need': x, 'is': 'faster'})
+    if cat == 'need slower': return ev('A need used up slower', s, 'good', x, f'The need is {x} ({NEED[x]}). Something happens because of which our mercs need far less of it.', f"the mercs' {x} {'are' if x == 'quarters' else 'is'} used up {SLOW[s]}", {'t': 'need', 'who': 'mercs', 'need': x, 'is': 'slower'})
     if cat == 'moon': return ev('Blood Moon', s, 'bad', '', 'The Blood Moon: a huge red moon over the whole land. Under it every robber, beast and monster grows fierce and strong. Name it in the text.', f"Blood Moon {w}: the enemies of every quest are stronger, and every quest pays more", {'t': 'quests_harder'})
     if cat == 'fog': return ev('Dread Fog', s, 'bad', '', 'The Dread Fog: a thick fog over the whole land that takes the strength out of everybody who walks through it. Name it in the text.', f"Dread Fog {w}: our squad reaches every quest at half its strength, and every quest pays double", {'t': 'quests_weary'})
     if cat == 'relic': return ev("A faction's treasure", s, 'good', x, f'{N}: {who} A relic of theirs, very old and full of magic, comes to us. Nobody knows yet what it can do.', f"an unidentified relic {'of great power' if s == 4 else 'of the greatest power'}, made by {f}, comes to us", {'t': 'relic', 'f': x, 'star': s})
@@ -46,10 +46,28 @@ PILOT = [('building more', "envoy's office", 2), ('building more', 'farm', 5), (
  ('moon', '', 3), ('moon', '', 5), ('fog', '', 2), ('fog', '', 4), ('relic', 'elven woods', 4), ('chest', 'southern isles', 5)]
 def deal(name='k00'):
     S = [{**seed(*p), 'n': i} for i, p in enumerate(PILOT, 1)]; assert all(s['seed'] for s in S); json.dump(S, open(f'{D}{name}-deal.json', 'w'), indent=0, ensure_ascii=False); [print(f"{s['n']:2} {s['star']}* {s['side']:4} {s['cat']} [{s['needs']}] {s['effect']}") for s in S]
-TOLD = {}
+def rest():  # the agreed 578 (point 3993) without the pilot's 40, in tables of one kind, at most about 40 a table (a plan of 94 ran into the writer's limit)
+    import category_page as C; need = lambda k, st: [('need ' + k, n, s) for s in st for n in C.NEEDS if not C.have[n, k, s]]; M = F.missing(); done = {(c.split(' {')[0], x, s) for c, x, s in PILOT}; FA = list(FAC); foes = sorted(WHO); f34 = (2, 3, 4)
+    B = {by: [('building ' + w, x, s) for k, x, s, b in M if k == 'output' and b == by] for by, w in (('up', 'more'), ('down', 'less'))}
+    fav = lambda by: [('favour ' + by + (' {A}' if s < 3 else ''), x, s) for k, x, s, b in M if k == 'favour' and b == by]  # the small ones come from one merc, the big ones from the company
+    def cut(L, n):  # all stars of one building stay in one table
+        X = sorted({x for _, x, _ in L}); return [[p for p in L if p[1] in X[i * len(X) // n:(i + 1) * len(X) // n]] for i in range(n)]
+    T = {f'k0{i + 1}': p for i, p in enumerate(cut(B['up'], 3))}; T.update({f'k0{i + 4}': p for i, p in enumerate(cut(B['down'], 3))})
+    T.update(k07=fav('up'), k08=fav('down'), k09=[('land good', l, s) for l in LANDS for s in f34], k10=[('land danger', l, s) for l in LANDS for s in f34], k11=[('region', f, s) for f in FA for s in f34] + [('all quests', f, 2) for f in FA], k12=[('bounty', x, 2) for x in foes], k13=[('rise', x, 3) for x in foes],
+             k14=[(c, x, 2) for c in ('book', 'skill week') for x in SKILL], k15=[(c, x, s) for c in ('recruit', 'captive') for x in PEOPLE for s in (4, 5)], k16=need('free', (3, 4, 5)) + need('faster', (2, 3, 4, 5)) + need('slower', (2, 3)),
+             k17=[(c, '', s) for c in ('moon', 'fog') for s in (2, 3, 4, 5)] + [('relic' if (i + s) % 2 == FA.index('elven woods') % 2 else 'chest', f, s) for i, f in enumerate(FA) for s in (4, 5)])
+    return {k: [p for p in v if (p[0].split(' {')[0], p[1], p[2]) not in done] for k, v in T.items()}
+def dealrest():
+    T = rest(); print({k: len(v) for k, v in T.items()}, sum(map(len, T.values()))); assert sum(map(len, T.values())) == 538
+    for k, v in T.items(): S = [{**seed(*p), 'n': i} for i, p in enumerate(v, 1)]; json.dump(S, open(f'{D}{k}-deal.json', 'w'), indent=0, ensure_ascii=False); print(k, len(S), collections.Counter(s['star'] for s in S), S[0]['effect'], '|', S[-1]['effect'])
+def full_run(name):  # one table from the plan to the last editor; goes on after a stop
+    has = lambda f: os.path.exists(f'{D}{name}-{f}.jsonl')
+    if not has('raw'): setup(name)[0].run(name, 4)
+    if not has('cards'): setup(name)[2].run(name, 2)
+    if not os.path.exists(f'{D}{name}.done'): mend(name); open(f'{D}{name}.done', 'w').write('')
 def before(name):  # what the list tells already of the same things and the same effects, so that these are other stories
     S = json.load(open(f'{D}{name}-deal.json')); L = collections.OrderedDict()
-    def put(k, e): L.setdefault(k, []); len(L[k]) < 14 and L[k].append(' / '.join(f"{c['title']}: {c['text']}" for c in e['cards'][2:4]))
+    def put(k, e): L.setdefault(k, []); len(L[k]) < (14 if len(S) < 41 and len({s['thing'] for s in S}) < 20 else 6) and L[k].append(' / '.join(f"{c['title']}: {c['text']}" for c in e['cards'][2:4]))
     for s in S:
         d = s['does'][0]
         for e in sorted(ALL, key=lambda e: -e['star']):
@@ -60,6 +78,13 @@ def before(name):  # what the list tells already of the same things and the same
             if d['t'] in ('recruit', 'captive') and e['star'] > 2 and any(x['t'] == d['t'] for x in E): put('Big ones that bring a ' + d['t'], e)
             if d['t'] == 'need' and e['star'] > 1 and any(x['t'] == 'need' and x.get('need') == d['need'] and x['is'] == d['is'] for x in E): put(f"{d['need']}: {d['is']}", e)
             if d['t'] == 'skill_item' and any(x['t'] == 'skill_item' for x in E): put('A thing that teaches a skill', e)
+    cats = {s['cat'] for s in S}
+    for f in sorted(__import__('glob').glob(f'{D}k[0-9][0-9]-cards.jsonl')):  # the new tables that are written already, the same kinds of event, whole
+        o = f[len(D):-12]
+        if o == name: continue
+        W = {s['n']: s for s in json.load(open(f'{D}{o}-deal.json'))}
+        for c in rd(f):
+            if W[c['n']]['cat'] in cats: L.setdefault('New, ' + W[c['n']]['cat'], []).append(f"{c['title']}: {c['text']}")
     return '\n\nThe list has these stories already, about the same places, people and outcomes. Yours are other moments.\n' + '\n'.join(f'[{k}]\n' + '\n'.join('- ' + t for t in v) for k, v in L.items())
 LORE = '''
 
@@ -70,6 +95,8 @@ THIS TABLE IS DEALT IN SETS. Its star, side, effect and trigger are given with e
 - The star is the size: 2 stars, people talk about it at supper; 3 stars, a real adventure or loss; 4 stars, rare and huge, a ruler, a wonder, a disaster, a creature of legend; 5 stars, the biggest thing of the year, told for the rest of their lives. Also a big one is two or three plain sentences that make sense at one read.
 - Goods and gold may stand in the story, but we gain and lose nothing besides the effect.
 - When the trigger is empty the story needs nothing of ours: no thrall, no special building, no season, no quest that we have just done. Our captain, our guards, our mercs, our squad, a gate and a yard are always there.
+- Many events of this table are of one kind and have nearly the same effect. So the reason is what tells them apart: no two events of the table, and no two stories, have the same reason, and each comes out of what is special about its own building, people, land, enemy, skill or need.
+- Words that never stand in a title or a text, because they are the game's own: favour, Morale, Terror, XP, lootbox (say: a sealed chest). No figures: write numbers as words. There are no children in any story.
 - The four stories of an event have the same effect and four different incidents, and the four of them do not share a kind of cause (not four gifts, not four letters).
 
 The kinds of event:
@@ -121,6 +148,8 @@ def mend(name, rounds=2):
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a[0] == 'deal': deal()
+    if a[0] == 'dealrest': dealrest()
+    if a[0] == 'full': full_run(a[1])
     if a[0] == 'write': six, *_ = setup(a[1]); six.run(a[1], int(a[2]))
     if a[0] == 'check': _, C, K = setup(a[1]); K.run(a[1], int(a[2]) if len(a) > 2 else 2); print('loose:', C.LOOSE)
     if a[0] == 'judge': F.judge(a[1])

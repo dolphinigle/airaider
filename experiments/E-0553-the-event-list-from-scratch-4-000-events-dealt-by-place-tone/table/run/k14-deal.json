@@ -1,0 +1,990 @@
+[
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Melee (fighting hand to hand with any weapon). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Melee",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Melee comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Melee"
+}
+],
+"n": 1
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Ranged (shooting and throwing). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Ranged",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Ranged comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Ranged"
+}
+],
+"n": 2
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Magic (casting spells). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Magic",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Magic comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Magic"
+}
+],
+"n": 3
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Spirit (holy and spirit magic, blessings, healing prayers). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Spirit",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Spirit comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Spirit"
+}
+],
+"n": 4
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Nature (growing and gathering what the land gives). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Nature",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Nature comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Nature"
+}
+],
+"n": 5
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Athletics (running, climbing, swimming, lifting). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Athletics",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Athletics comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Athletics"
+}
+],
+"n": 6
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Cooking (cooking and brewing). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Cooking",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Cooking comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Cooking"
+}
+],
+"n": 7
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Crafting (making things of wood, rope and glass). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Crafting",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Crafting comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Crafting"
+}
+],
+"n": 8
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Tailoring (sewing cloth and leather). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Tailoring",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Tailoring comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Tailoring"
+}
+],
+"n": 9
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Mining (digging stone and ore). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Mining",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Mining comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Mining"
+}
+],
+"n": 10
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Artistry (painting, music, dance, jewelry). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Artistry",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Artistry comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Artistry"
+}
+],
+"n": 11
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Negotiation (bargaining and talking people round). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Negotiation",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Negotiation comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Negotiation"
+}
+],
+"n": 12
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Leadership (leading and teaching others). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Leadership",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Leadership comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Leadership"
+}
+],
+"n": 13
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Intimidation (frightening people into obeying). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Intimidation",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Intimidation comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Intimidation"
+}
+],
+"n": 14
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Lore (old books, languages, history, finds). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Lore",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Lore comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Lore"
+}
+],
+"n": 15
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Smithing (forging metal). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Smithing",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Smithing comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Smithing"
+}
+],
+"n": 16
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Animal Handling (calming, riding and keeping animals). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Animal Handling",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Animal Handling comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Animal Handling"
+}
+],
+"n": 17
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Alchemy (brewing potions, poisons and bombs). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Alchemy",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Alchemy comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Alchemy"
+}
+],
+"n": 18
+},
+{
+"kind": "drawn",
+"cat": "A skill book",
+"row": "A skill book",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Survival (tracking, hunting and living in the wild). A real book about it comes to us, and one of ours can learn from it.",
+"pick": "",
+"own": "",
+"thing": "Survival",
+"needs": "",
+"when": [],
+"open": false,
+"effect": "a book that teaches Survival comes to us",
+"does": [
+{
+"t": "skill_item",
+"skill": "Survival"
+}
+],
+"n": 19
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Ranged (shooting and throwing). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Ranged",
+"needs": "at least one of us knows Ranged",
+"when": [
+{
+"t": "have_skill",
+"is": "Ranged"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Ranged gets better at it this week (XP in Ranged)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Ranged"
+}
+],
+"n": 20
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Magic (casting spells). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Magic",
+"needs": "at least one of us knows Magic",
+"when": [
+{
+"t": "have_skill",
+"is": "Magic"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Magic gets better at it this week (XP in Magic)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Magic"
+}
+],
+"n": 21
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Spirit (holy and spirit magic, blessings, healing prayers). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Spirit",
+"needs": "at least one of us knows Spirit",
+"when": [
+{
+"t": "have_skill",
+"is": "Spirit"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Spirit gets better at it this week (XP in Spirit)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Spirit"
+}
+],
+"n": 22
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Nature (growing and gathering what the land gives). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Nature",
+"needs": "at least one of us knows Nature",
+"when": [
+{
+"t": "have_skill",
+"is": "Nature"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Nature gets better at it this week (XP in Nature)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Nature"
+}
+],
+"n": 23
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Athletics (running, climbing, swimming, lifting). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Athletics",
+"needs": "at least one of us knows Athletics",
+"when": [
+{
+"t": "have_skill",
+"is": "Athletics"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Athletics gets better at it this week (XP in Athletics)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Athletics"
+}
+],
+"n": 24
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Cooking (cooking and brewing). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Cooking",
+"needs": "at least one of us knows Cooking",
+"when": [
+{
+"t": "have_skill",
+"is": "Cooking"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Cooking gets better at it this week (XP in Cooking)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Cooking"
+}
+],
+"n": 25
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Crafting (making things of wood, rope and glass). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Crafting",
+"needs": "at least one of us knows Crafting",
+"when": [
+{
+"t": "have_skill",
+"is": "Crafting"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Crafting gets better at it this week (XP in Crafting)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Crafting"
+}
+],
+"n": 26
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Tailoring (sewing cloth and leather). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Tailoring",
+"needs": "at least one of us knows Tailoring",
+"when": [
+{
+"t": "have_skill",
+"is": "Tailoring"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Tailoring gets better at it this week (XP in Tailoring)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Tailoring"
+}
+],
+"n": 27
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Mining (digging stone and ore). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Mining",
+"needs": "at least one of us knows Mining",
+"when": [
+{
+"t": "have_skill",
+"is": "Mining"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Mining gets better at it this week (XP in Mining)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Mining"
+}
+],
+"n": 28
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Artistry (painting, music, dance, jewelry). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Artistry",
+"needs": "at least one of us knows Artistry",
+"when": [
+{
+"t": "have_skill",
+"is": "Artistry"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Artistry gets better at it this week (XP in Artistry)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Artistry"
+}
+],
+"n": 29
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Negotiation (bargaining and talking people round). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Negotiation",
+"needs": "at least one of us knows Negotiation",
+"when": [
+{
+"t": "have_skill",
+"is": "Negotiation"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Negotiation gets better at it this week (XP in Negotiation)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Negotiation"
+}
+],
+"n": 30
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Leadership (leading and teaching others). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Leadership",
+"needs": "at least one of us knows Leadership",
+"when": [
+{
+"t": "have_skill",
+"is": "Leadership"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Leadership gets better at it this week (XP in Leadership)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Leadership"
+}
+],
+"n": 31
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Intimidation (frightening people into obeying). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Intimidation",
+"needs": "at least one of us knows Intimidation",
+"when": [
+{
+"t": "have_skill",
+"is": "Intimidation"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Intimidation gets better at it this week (XP in Intimidation)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Intimidation"
+}
+],
+"n": 32
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Lore (old books, languages, history, finds). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Lore",
+"needs": "at least one of us knows Lore",
+"when": [
+{
+"t": "have_skill",
+"is": "Lore"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Lore gets better at it this week (XP in Lore)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Lore"
+}
+],
+"n": 33
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Smithing (forging metal). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Smithing",
+"needs": "at least one of us knows Smithing",
+"when": [
+{
+"t": "have_skill",
+"is": "Smithing"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Smithing gets better at it this week (XP in Smithing)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Smithing"
+}
+],
+"n": 34
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Roguery (sneaking, locks, pockets, tricks). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Roguery",
+"needs": "at least one of us knows Roguery",
+"when": [
+{
+"t": "have_skill",
+"is": "Roguery"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Roguery gets better at it this week (XP in Roguery)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Roguery"
+}
+],
+"n": 35
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Doctor (treating wounds and sickness). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Doctor",
+"needs": "at least one of us knows Doctor",
+"when": [
+{
+"t": "have_skill",
+"is": "Doctor"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Doctor gets better at it this week (XP in Doctor)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Doctor"
+}
+],
+"n": 36
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Alchemy (brewing potions, poisons and bombs). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Alchemy",
+"needs": "at least one of us knows Alchemy",
+"when": [
+{
+"t": "have_skill",
+"is": "Alchemy"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Alchemy gets better at it this week (XP in Alchemy)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Alchemy"
+}
+],
+"n": 37
+},
+{
+"kind": "drawn",
+"cat": "A skill week",
+"row": "A skill week",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "The skill is Survival (tracking, hunting and living in the wild). Something happens this week that makes all of ours who know it better at it, mercs and thralls alike.",
+"pick": "",
+"own": "",
+"thing": "Survival",
+"needs": "at least one of us knows Survival",
+"when": [
+{
+"t": "have_skill",
+"is": "Survival"
+}
+],
+"open": false,
+"effect": "everybody of ours who knows Survival gets better at it this week (XP in Survival)",
+"does": [
+{
+"t": "xp",
+"who": "skill",
+"skill": "Survival"
+}
+],
+"n": 38
+}
+]

@@ -1557,4 +1557,4 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 ## FT-181: A couple's child, raised by the fairies (the designer, 2026-12-30)
 
 - **The designer:** "a married man/female couple can get a pregnancy, which queues two events: in 9 months a birth event, and in 16 years a coming of age event"; then "magically grown or something"; "ok lets do this. it should also add a very strong compaitblity bonus making it difficult to get divorced when pregnant".
-- The design: [events.md](design/events.md), "A couple's child, raised by the fairies" (D-1103 point 3997). To write: about ten events and the small news, after the category events. To build: with Relations in v6.
+- Changed the same day (point 3998): raised by elves, 60 weeks, 117 events, a core document of its own: [family.md](design/family.md). To build: with Relations in v6.
