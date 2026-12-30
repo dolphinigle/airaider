@@ -71,5 +71,5 @@ D[k].map(r=>`<tr><td class="name">${r[0]}</td>`+r[1].map((c,i)=>cell(r[4][i],100
 '<tr><td class="name"><b>Events now</b></td>'+D.n[k].map(n=>`<td><b>${n}</b></td>`).join('')+'<td></td></tr><tr><td class="name"><b>Events to add</b></td>'+D.add[k].map(n=>`<td><b>${n}</b></td>`).join('')+'<td></td></tr></tbody>';
 $('goods').innerHTML='<thead><tr><th class="name">Good</th>'+S.map(s=>`<th>${s}★</th>`).join('')+'<th>Given</th><th>Taken</th><th>All</th></tr></thead><tbody>'+D.goods.map(r=>`<tr><td class="name">${r[0]}</td>`+S.map((s,i)=>r[1][i]+r[2][i]).map(n=>n?`<td>${n}</td>`:'<td class="zero">–</td>').join('')+`<td>${r[1].reduce((a,b)=>a+b)}</td><td>${r[2].reduce((a,b)=>a+b)}</td><td class="see">${r[3]}</td></tr>`).join('')+'</tbody>'}</script></body></html>'''
 o = sum(O.values()); H = H.replace('__N__', f'{len(R):,}').replace('__D__', json.dumps(D)).replace('__ODD__', '')
-open('raw/rewards/index.html', 'w').write(H)
+if __name__ == '__main__': open('raw/rewards/index.html', 'w').write(H)
 g = sum(1 for e in R if any(d['t'] == 'good' for d in e['does'])); print('events with goods', g, round(100*g/len(R), 1), {s: round(100*sum(1 for e in R if e['star']==s and any(d['t']=='good' for d in e['does']))/sum(1 for e in R if e['star']==s)) for s in range(1, 6)})
