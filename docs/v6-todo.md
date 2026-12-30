@@ -60,7 +60,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | Where it stands |
 |---|---|---|
-| C23 | **Small questions to settle when they are built:** which drawing the page of a unit with several skills gets; leans for the Contracts Office (*waits for the designer:* in or out, pt 3938) | FT-127, FT-020 |
+| C23 | **A small question to settle when it is built:** which drawing the page of a unit with several skills gets | FT-127 |
 
 ### To build
 
@@ -95,7 +95,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C43 | **Making a unit's own voice in the game's menu,** paid from the same AI credit as texts and pictures | the designer, pt 3812; FT-176: [voices.md](design/voices.md), [ai-credit.md](design/ai-credit.md), [unit-redraw.md](design/unit-redraw.md) |
 | C47 | **In a shortage, building toggles take goods before needs;** the forecast and the screens say the same | FT-146 (pt 2866) |
 | C48 | **Switches for the rooms' shading in the fort screen:** whole room, borders only, off | FT-137 (pt 2660) |
-| C49 | **The game on the designer's Windows PC over the home network, with our AI server running on this PC** | *proposal, waits for the designer* (pt 3935): [v6-build.md](design/v6-build.md) section 10a |
+| C49 | **The game on the designer's Windows PC over the home network, with our AI server running on this PC** | accepted (pts 3935, 3943), to build in step 2; a throwaway trial first (E-0760): [v6-build.md](design/v6-build.md) section 10a |
 
 ### To release
 
