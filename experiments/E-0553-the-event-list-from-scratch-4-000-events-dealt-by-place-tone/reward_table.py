@@ -35,8 +35,16 @@ for s in WANT:
     print(s, [sum(v[i] for v in WANT[s].values()) for i in range(5)]); assert all(sum(v[i] for v in WANT[s].values()) == 100 for i in range(5))
     D[s] = sorted(([n, c, tot, now, WANT[s][n], round(sum(W[k+1] / T * WANT[s][n][k] for k in range(5)), 1)] for n, c, tot, now in D[s]), key=lambda r: -r[5])
     print([(r[0], r[3], r[5]) for r in D[s]])
+import os
+FLOOR = [5, 5, 5, 3, 3]  # and never fewer than this, so that two games differ
+if os.path.exists('table/conditions/need.json'):
+    J = json.load(open('table/conditions/need.json')); D['add'] = {}
+    for s in WANT:
+        for r in D[s]: r.append([max(J[f'{s}|{r[0]}'][i][1], FLOOR[i]) if r[4][i] else 0 for i in range(5)])
+        D['add'][s] = [sum(max(0, r[6][i] - r[1][i]) for r in D[s]) for i in range(5)]
+    print('to add', D['add'], sum(map(sum, D['add'].values()))); print('short', [(s, r[0], i + 1, r[1][i], r[6][i]) for s in WANT for r in D[s] for i in range(5) if r[6][i] > r[1][i]])
 H = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Event reward distribution</title>
-<meta name="claude:search" content="Tables of a proposed balance of event rewards and penalties at 1 to 5 stars for a game's random events, beside the share today and the number of events. Blue cells go up, pink cells go down. A last table counts each kind of goods.">
+<meta name="claude:search" content="Tables of a proposed balance of event rewards and penalties at 1 to 5 stars for a game's random events, beside the share today and the number of events that exist and that are needed. Blue cells go up, pink cells go down. A last table counts each kind of goods.">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet"><style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#070f26);--ink:light-dark(#0b1f4b,#e9eefb);--dim:light-dark(#53618a,#a3b0d4);--line:light-dark(#d9def0,#22305c);--heat:light-dark(#3f6fe0,#4a78e6);--hot:#e0115f}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -44,23 +52,23 @@ H = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="vi
 header{background:#0b1f4b;color:#fff}header,section{padding:clamp(24px,4vw,48px) max(5vw,16px)}header>*,section>*{max-width:1100px;margin-inline:auto}
 h1,h2{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:700;line-height:1.08;margin-block:0 12px}h1{font-size:clamp(30px,5vw,46px)}h2{font-size:28px}p{margin-block:0 8px}header p,.note{max-width:70ch}.note{margin-inline:auto;max-width:1100px;color:var(--dim)}
 section{padding-bottom:8px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{font-weight:600;text-align:right;padding:8px 10px;border-bottom:2px solid var(--ink);vertical-align:bottom}th:first-child,td:first-child{text-align:left}
-td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line)}td small{display:block;font-size:13px;opacity:.8;line-height:1.2}td.hot{background:var(--hot);color:#fff;font-weight:600}td.zero{color:var(--dim)}td.up,b.up{background:light-dark(#cfdcff,#1f3a86)}td.down,b.down{background:light-dark(#ffd0e0,#7a1140)}b.up,b.down{padding:1px 6px}.see{font-weight:600}
-footer{padding:24px max(5vw,16px) 48px}@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}.scroll .name{position:sticky;left:0;width:34vw;background:var(--bg)}}
+td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line)}td small{display:block;font-size:13px;opacity:.8;line-height:1.2}td.hot{background:var(--hot);color:#fff;font-weight:600}b.short{background:#e0115f;color:#fff;padding:1px 6px}small.short{display:inline-block;background:#e0115f;color:#fff;opacity:1;font-weight:600;padding:1px 6px;margin-top:2px}td.zero{color:var(--dim)}td.up,b.up{background:light-dark(#cfdcff,#1f3a86)}td.down,b.down{background:light-dark(#ffd0e0,#7a1140)}b.up,b.down{padding:1px 6px}.see{font-weight:600}
+footer{padding:24px max(5vw,16px) 48px}@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}.scroll table{min-width:640px}.scroll .name{position:sticky;left:0;width:30vw;background:var(--bg)}}
 </style></head><body>
-<header><h1>Fewer goods, more of everything else</h1><p>The proposed share of each reward among the good events of a star, and each penalty among the bad ones. Below it, in small: the share now, and how many events have it. Only random events count (__N__).</p></header>
-<section><p class="note"><b class="up">Blue</b> goes up by 3 points or more, <b class="down">pink</b> goes down by 3 or more. <b>In play</b> weighs the stars by how often they come: 50, 25, 12, 6 and 3 weeks in 100.</p></section>
+<header><h1>Fewer goods, more of everything else</h1><p>The proposed share of each reward among the good events of a star, and each penalty among the bad ones. Below it: the share now, then how many events we have and how many we need. Only random events count (__N__).</p></header>
+<section><p class="note"><b class="up">Blue</b> goes up by 3 points or more, <b class="down">pink</b> goes down by 3 or more. <b class="short">has 1, needs 9</b> marks where we are short of events. <b>In play</b> weighs the stars by how often they come: 50, 25, 12, 6 and 3 weeks in 100.</p></section>
 <section><h2>Good events</h2><div class="scroll"><table id="good"></table></div></section>
 <section><h2>Bad events</h2><div class="scroll"><table id="bad"></table></div></section>
-<section><p class="note">An event with two effects counts in both rows today, so the shares now can add up to a little more than 100%. __ODD__</p></section>
+<section><p class="note"><b>How the need is worked out:</b> a simulated game of 330 random events, the most a game can have, with a company that grows and the events\' real triggers. We need enough that at most about 1 event in 20 repeats, and never fewer than 5 at 1★ to 3★ or 3 at 4★ and 5★. How often each trigger fits is an estimate. An event with two effects counts in both rows today, so the shares now can add up to a little more than 100%. __ODD__</p></section>
 <section><h2>Which goods</h2><p class="note">Number of events that give or take each good.</p><div class="scroll"><table id="goods"></table></div></section>
 <footer class="note">Not used by any random event: a building's Effectiveness, one good's use, wages. </footer>
 <script>{const D=__D__,$=i=>document.getElementById(i),S=[1,2,3,4,5];
 const pc=x=>x===0?'–':x<1?'<1%':Math.round(x)+'%';
-const cell=(w,n,c)=>{const u=w-n;return w||c?`<td class="${u>=3?'up':u<=-3?'down':''}">${pc(w)}<small>now ${pc(n)}${c===null?'':' · '+c}</small></td>`:'<td class="zero">–</td>'};
+const cell=(w,n,c,m)=>{const u=w-n;return w||c?`<td class="${u>=3?'up':u<=-3?'down':''}">${pc(w)}<small>now ${pc(n)}</small>${c===null?'':`<small class="${m>c?'short':''}">${w?`has ${c}, needs ${m}`:`has ${c}, unused`}</small>`}</td>`:'<td class="zero">–</td>'};
 for(const k of['good','bad'])$(k).innerHTML='<thead><tr><th class="name">Effect</th>'+S.map(s=>`<th>${s}★</th>`).join('')+'<th>In play</th></tr></thead><tbody>'+
-D[k].map(r=>`<tr><td class="name">${r[0]}</td>`+r[1].map((c,i)=>cell(r[4][i],100*c/D.n[k][i],c)).join('')+cell(r[5],r[3],null)+'</tr>').join('')+
-'<tr><td class="name"><b>Events now</b></td>'+D.n[k].map(n=>`<td><b>${n}</b></td>`).join('')+'<td></td></tr></tbody>';
+D[k].map(r=>`<tr><td class="name">${r[0]}</td>`+r[1].map((c,i)=>cell(r[4][i],100*c/D.n[k][i],c,r[6][i])).join('')+cell(r[5],r[3],null)+'</tr>').join('')+
+'<tr><td class="name"><b>Events now</b></td>'+D.n[k].map(n=>`<td><b>${n}</b></td>`).join('')+'<td></td></tr><tr><td class="name"><b>Events to add</b></td>'+D.add[k].map(n=>`<td><b>${n}</b></td>`).join('')+'<td></td></tr></tbody>';
 $('goods').innerHTML='<thead><tr><th class="name">Good</th>'+S.map(s=>`<th>${s}★</th>`).join('')+'<th>Given</th><th>Taken</th><th>All</th></tr></thead><tbody>'+D.goods.map(r=>`<tr><td class="name">${r[0]}</td>`+S.map((s,i)=>r[1][i]+r[2][i]).map(n=>n?`<td>${n}</td>`:'<td class="zero">–</td>').join('')+`<td>${r[1].reduce((a,b)=>a+b)}</td><td>${r[2].reduce((a,b)=>a+b)}</td><td class="see">${r[3]}</td></tr>`).join('')+'</tbody>'}</script></body></html>'''
-o = sum(O.values()); H = H.replace('__N__', f'{len(R):,}').replace('__D__', json.dumps(D)).replace('__ODD__', f'{o} side effects that go against their event (a bad event that also gives something, or the other way round) are left out.' if o else '')
+o = sum(O.values()); H = H.replace('__N__', f'{len(R):,}').replace('__D__', json.dumps(D)).replace('__ODD__', '')
 open('raw/rewards/index.html', 'w').write(H)
 g = sum(1 for e in R if any(d['t'] == 'good' for d in e['does'])); print('events with goods', g, round(100*g/len(R), 1), {s: round(100*sum(1 for e in R if e['star']==s and any(d['t']=='good' for d in e['does']))/sum(1 for e in R if e['star']==s)) for s in range(1, 6)})
