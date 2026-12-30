@@ -1,0 +1,277 @@
+{
+ "what": "Which way a swing goes (docs/design/particles.md, point 3954): swings that were drawn and looked at. x to the right, y down, pixels of each picture; shift is added to the attack's points. turn_degrees: from the wind-up's angle to the attack's; plus is clockwise on the screen, minus the other way",
+ "cases": [
+  {
+   "who": "dragonkin-man--smithing-6",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     190.3,
+     16.4
+    ],
+    "tip": [
+     11.2,
+     135.8
+    ]
+   },
+   "attack": {
+    "grip": [
+     317.2,
+     195.5
+    ],
+    "tip": [
+     501.5,
+     279.9
+    ],
+    "mark": [
+     526.1,
+     20.1
+    ]
+   },
+   "shift": [
+    2.7,
+    55.1
+   ],
+   "turn_degrees": 238,
+   "short_way_would_be": -122
+  },
+  {
+   "who": "catkin-man--thrall-doctor-4",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     76.8,
+     53.6
+    ],
+    "tip": [
+     20.3,
+     178.3
+    ]
+   },
+   "attack": {
+    "grip": [
+     268.1,
+     158.7
+    ],
+    "tip": [
+     498.6,
+     120.3
+    ],
+    "mark": [
+     376.8,
+     10.1
+    ]
+   },
+   "shift": [
+    -4.9,
+    31.4
+   ],
+   "turn_degrees": 236,
+   "short_way_would_be": -124
+  },
+  {
+   "who": "southerner-woman--nature-5",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     43.2,
+     81.5
+    ],
+    "tip": [
+     6.8,
+     122.6
+    ]
+   },
+   "attack": {
+    "grip": [
+     335.6,
+     74.0
+    ],
+    "tip": [
+     411.0,
+     22.6
+    ],
+    "mark": [
+     430.1,
+     -87.7
+    ]
+   },
+   "shift": [
+    -26.7,
+    -18.9
+   ],
+   "turn_degrees": 194,
+   "short_way_would_be": -166
+  },
+  {
+   "who": "northerner-woman--thrall-spirit-5",
+   "slot": "off",
+   "windup": {
+    "grip": [
+     55.2,
+     90.3
+    ],
+    "tip": [
+     35.7,
+     139.0
+    ]
+   },
+   "attack": {
+    "grip": [
+     227.3,
+     154.5
+    ],
+    "tip": [
+     269.5,
+     141.6
+    ],
+    "mark": [
+     363.6,
+     -35.7
+    ]
+   },
+   "shift": [
+    -24.2,
+    14.8
+   ],
+   "turn_degrees": 231,
+   "short_way_would_be": -129
+  },
+  {
+   "who": "catkin-woman--thrall-survival-5",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     97.1,
+     36.4
+    ],
+    "tip": [
+     30.7,
+     140.0
+    ]
+   },
+   "attack": {
+    "grip": [
+     292.9,
+     129.3
+    ],
+    "tip": [
+     492.9,
+     92.1
+    ],
+    "mark": [
+     535.7,
+     -77.9
+    ]
+   },
+   "shift": [
+    51.0,
+    28.4
+   ],
+   "turn_degrees": 227,
+   "short_way_would_be": -133
+  },
+  {
+   "who": "elf-woman--mining-4",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     111.8,
+     183.3
+    ],
+    "tip": [
+     11.1,
+     197.2
+    ]
+   },
+   "attack": {
+    "grip": [
+     305.6,
+     152.8
+    ],
+    "tip": [
+     409.7,
+     142.4
+    ],
+    "mark": [
+     326.4,
+     118.1
+    ]
+   },
+   "shift": [
+    13.6,
+    -2.6
+   ],
+   "turn_degrees": 182,
+   "short_way_would_be": -178
+  },
+  {
+   "who": "wolfkin-woman--mining-2",
+   "slot": "main",
+   "windup": {
+    "grip": [
+     46.6,
+     86.3
+    ],
+    "tip": [
+     101.4,
+     28.1
+    ]
+   },
+   "attack": {
+    "grip": [
+     102.7,
+     117.1
+    ],
+    "tip": [
+     31.0,
+     99.0
+    ],
+    "mark": [
+     54.8,
+     117.1
+    ]
+   },
+   "shift": [
+    -75.0,
+    26.2
+   ],
+   "turn_degrees": 241,
+   "short_way_would_be": -119
+  },
+  {
+   "who": "wolfkin-woman--mining-2",
+   "slot": "off",
+   "windup": {
+    "grip": [
+     74.0,
+     96.6
+    ],
+    "tip": [
+     15.8,
+     130.8
+    ]
+   },
+   "attack": {
+    "grip": [
+     383.6,
+     113.7
+    ],
+    "tip": [
+     479.5,
+     171.9
+    ],
+    "mark": [
+     424.7,
+     130.8
+    ]
+   },
+   "shift": [
+    -75.0,
+    26.2
+   ],
+   "turn_degrees": 242,
+   "short_way_would_be": -118
+  }
+ ]
+}
