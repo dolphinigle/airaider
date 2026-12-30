@@ -124,4 +124,55 @@ def prompts(name):
         assert not re.search(r'\{\w', t) and 'her own figure' not in t, t; open(f, 'w').write(t)
     X.dump(A.D + 'family/gate.json', [dict(id=r['id'], concept=f"{S[r['id']]['title']}: {S[r['id']]['text']}", artConcept=f"{r['place']}; {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; behind: {r['behind']} {r['others']}; {r['mood']}; {r['hour']}; {r['view']}") for r in R])
     X.dump(A.D + 'family/art-table.json', dict(table='gate.json', reader='Claude, all ten, 2026-12-30', approved=dict(point=int(os.environ['POINT']), words='go ahead and pilot the family events')), 0); print(len(R), 'prompts')
+# ---- every story drawn (D-1103 point 4019 or so: "draw all of them"); final ids; SET=fam men_draw.py ----
+FILES = ('pilot', 'a1', 'a2', 'w1', 'w2', 'w3', 'w4'); FIRST = 7116  # e6538 to e7115 are the category events (category.py)
+def ids(): return {e['id']: f'e{FIRST + k}' for k, e in enumerate(J(O + 'deal.json'))}
+def rows():
+    N = ids(); S = {e['id']: e for e in J(O + 'deal.json')}; return [dict(id=f"{N[c['id']]}-{c['v']}", src=f"{c['id']}-{c['v']}", table=f, why=S[c['id']]['kind'] + ' in the family', facts=S[c['id']]['facts'], v=c['v'] if c['id'][:2] == 'fw' else 3, who=S[c['id']]['who'][c['v'] - 1], title=c['title'], text=c['text']) for f in FILES for c in rd(f'{O}{f}.jsonl')]
+def drawn(r): return PICK.get(r['src'][:4]) == int(r['src'][5:]) and r['table'] == 'pilot'
+BABY = '\nIn these stories (birth, first birthday) there is a baby. That is right: it is always wrapped up in somebody\'s arms, and stands with the one who holds it.\n'
+def artplan():
+    import art_lean as A, mixed as X; from concurrent.futures import ThreadPoolExecutor; Q = A.D + 'family/all/'; os.makedirs(Q, exist_ok=True); R = [r for r in rows() if not drawn(r)]; T = {}
+    for f in FILES:
+        L = [r for r in R if r['table'] == f]; k = 2 if f in ('a1', 'a2') else 1; m = -(-len(L) // k)
+        for j in range(k): T[f'{f}{"xy"[j] if k > 1 else ""}'] = L[j * m:(j + 1) * m]
+    def no(got, e):
+        if e['id'] not in got: return 'missing'
+        r = got[e['id']]; r = json.loads(re.sub(r'\\b[Bb]ab(y|ies)\\b', 'bundle', json.dumps(r, ensure_ascii=False))) if e['src'][:2] in ('fb', 'fy') else r; b = X.bad(r, e); return b if b and 'nobody' not in str(b) and 'one sex' not in str(b) else None
+    def one(n):
+        E = T[n]; f = f'{Q}{n}.jsonl'; got = {r['id']: r for r in A.load(f)} if os.path.exists(f) else {}; t0 = time.time()
+        for turn in range(3):
+            need = [e for e in E if no(got, e)]
+            if not need: break
+            t, _ = A.ask(A.SYS, A.RULES.replace('The stories:\n', NOTE + '- Places are ours or on the way: our fort, its rooms, yard, wall and gate, the road, unless the story is somewhere else. No church and no cross.\n\nThe stories:\n') + '\n'.join(f"{e['id']} | {e['why']} | facts: {e['facts']} | who is in it: {e['who']} | {e['title']}: {e['text']}" for e in need), 'medium', 1500, writes=False)
+            for r in A.lines(t):
+                if r.get('id') in {e['id'] for e in need}: got[r['id']] = {**r, 'tone': 'heartwarming'}
+        X.dump(f, X.LINE(got[e['id']] for e in E if e['id'] in got)); print(time.strftime('%H:%M'), n, len(E), 'planned; faulty', [(e['id'], no(got, e)) for e in E if no(got, e)], round(time.time() - t0), 's', flush=True)
+        if os.path.exists(f'{Q}{n}-read.json'): return
+        S = {e['id']: e for e in E}; q, _ = A.ask(X.S.replace('All people are adults.', 'All people but the babies are adults.'), X.ONE.replace('One line a fault:', BABY + 'The peoples given in "trigger" are strict too. One line a fault:') + '\n'.join(X.say(got[i], {**S[i], 'why': S[i]['why'] + '. ' + S[i]['facts']}) for i in got), 'low', writes=False); Z = [x for x in A.lines(q) if x.get('id') in S]; X.dump(f'{Q}{n}-read.json', Z); print('  ', n, len(Z), 'faults read', flush=True)
+    with ThreadPoolExecutor(4) as ex: list(ex.map(one, T))
+def artprompts(point):
+    import art_lean as A, mixed as X, shutil; from epithets2_art import FLAG; Q = A.D + 'family/all/'; P = 'raw/fam/prompts/'; os.makedirs(P, exist_ok=True); S = {e['id']: e for e in rows()}; TH = {e['id']: e['thing'][-1] for e in J(O + 'deal.json')}; HAND = J(Q + 'hand.json') if os.path.exists(Q + 'hand.json') else {}; ok, left, m = {}, [], 0
+    for f in sorted(glob.glob(Q + '*.jsonl')):
+        if f.endswith('set.jsonl'): continue
+        R = {r['id']: r for r in A.load(f)}
+        for x in J(f[:-6] + '-read.json'):
+            i = x['id']; s = {k: w for k, w in (x.get('set') or {}).items() if k in X.KEYS}
+            if i in HAND: continue
+            if s and all(X.good(k, w) for k, w in s.items()) and not X.lead({**R[i], **s}, S[i]): R[i].update(s); m += 1
+            else: left.append(x)
+        ok.update(R)
+    for i, r in ok.items():
+        r.update(HAND.get(i, {}))
+        if r['behind'] == 'nobody': r['others'] = []
+    X.dump(Q + 'set.jsonl', X.LINE(ok.values())); X.dump(Q + 'set-in.json', [S[i] for i in ok]); A.prompts('family/all/set', '', set(ok), P + '{id}.txt'); old = 'Draw only adults between twenty and sixty years old, in the background too, with grown-up faces and full adult height and build.'
+    for i, r in ok.items():
+        t = open(P + i + '.txt').read(); t = re.sub(r'\{((?:[Tt]heir|[Oo]ur|[Tt]he) [a-z ]+)\}', r'\1', t).replace('\n\nThe people: ', '\n\n' + FLAG + '\n\nThe people: ', 1); assert old in t, i
+        if S[i]['src'][:2] in ('fb', 'fy'): t = t.replace(old, f"The only child in the picture is the one baby{LOOK[TH[S[i]['src'][:4]]]}, wrapped up in a blanket in somebody's arms, only its face and tiny hands to be seen. Everybody else, in the background too, is an adult between twenty and sixty years old with a grown-up face and full adult height and build.")
+        assert not re.search(r'\{\w', t) and 'her own figure' not in t, (i, t); open(P + i + '.txt', 'w').write(t)
+    X.dump(Q + 'gate.json', [dict(id=i, concept=f"{S[i]['title']}: {S[i]['text']}", artConcept=f"{r['place']}; {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; behind: {r['behind']} {r['others']}; {r['mood']}; {r['hour']}; {r['view']}") for i, r in ok.items()]); X.dump(Q + 'art-table.json', dict(table='gate.json', reader=f'A fresh Opus reader for every table, 2026-12-31: {m} mended.', approved=dict(point=int(point), words='draw all of them')), 0); print(len(ok), 'prompts,', m, 'mended, by hand:'); [print(x, S[x['id']]['text']) for x in left]
+def file():  # the pilot's ten into the final set
+    os.environ['SET'] = 'fam'; import shutil, men_draw as M; os.makedirs(M.PNG, exist_ok=True); N = ids()
+    for r in rows():
+        if drawn(r) and r['id'] not in M.load(M.F): shutil.copy2(f"raw/family/pics/{r['src']}.png", f"{M.PNG}/{r['id']}.png"); shutil.copy2(f"raw/family/prompts/{r['src']}.txt", f"raw/fam/prompts/{r['id']}.txt"); M.finish(r['id']); print(r['src'], '->', r['id'])
 if __name__ == '__main__': globals()[sys.argv[1]](*sys.argv[2:])
