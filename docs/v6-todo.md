@@ -93,6 +93,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C49 | **The game on the designer's Windows PC over the home network, with our AI server running on this PC** | accepted (pts 3935, 3943, 3948), to build in step 2; the throwaway trial worked (E-0760): [v6-build.md](design/v6-build.md) section 10a |
 | C51 | **Pregnancy, birth, the first birthday and the child's return:** 126 events to write (81, 18, 9, 18), the rules built with Relations | [family.md](design/family.md) (pts 3998, 4001, FT-181) |
 | C52 | **The player's own marriage:** Love Interest and Propose on a merc's card, never a random romance; 81 wedding events to write; open: the same gender | [family.md](design/family.md) (pt 4001, FT-182) |
+| C53 | **Character creation: every flavor text of the avatar can be changed freely** (background, name, sexual orientation, body type and so on); no points, no stats | [new-company.md](design/new-company.md) (pt 3996) |
 
 ### To release
 
@@ -125,6 +126,4 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C35 | **More than one view a land** | with free credits (pt 3078) |
 | C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C36 | **Colour-blind support, fewer effects in crowded fights** | when needed (FT-033) |
-| C51 | **Pregnancy, birth, the first birthday and the child's return:** 126 events to write (81, 18, 9, 18), the rules built with Relations | [family.md](design/family.md) (pts 3998, 4001, FT-181) |
-| C52 | **The player's own marriage:** Love Interest and Propose on a merc's card, never a random romance; 81 wedding events to write; open: the same gender | [family.md](design/family.md) (pt 4001, FT-182) |
 | C50 | **Older ideas:** long-lasting world events such as a war between factions; Enemy at the Gates; foes that aim past the front merc; quest mods that set the weather; a difficulty with a rarer Market | FT-041, FT-024, FT-026, FT-032, FT-100 |
