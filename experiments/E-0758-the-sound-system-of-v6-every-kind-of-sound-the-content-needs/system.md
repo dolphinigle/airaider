@@ -2,6 +2,8 @@
 
 The words: [`lists.py`](lists.py). Shown to the designer: the tab "The system" of https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5. Accepted so far (point 3920): the layers, several shared sounds for each element, effects and ambience apart. When all is accepted it goes into [sound.md](../../docs/design/sound.md) Part B.
 
+**Being changed (point 3922):** pictures, and curios too if the designer agrees, get one finished sound by its name from `sounds.py` in place of `act` and `on`.
+
 **The idea: no thing has a sound made only for it; short lists combine.** One list of materials serves the weapon, the body that is struck and the curio that breaks.
 
 ## What Haiku says for each thing

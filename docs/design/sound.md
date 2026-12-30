@@ -106,6 +106,8 @@ The designer: "feels like ther should be two pools, the "ambience" and the sound
 
 ## What Haiku reads
 
+**Texts only, never pictures** (point 3922); what the marks of the moving effects found in a room's or curio's picture is handed over as words. In the game the poser gives the sounds in the same answer as the poses. For a person's picture the answer is the finished sound itself by its name, not an act and a material.
+
 Each thing is asked once, for all its sounds together.
 
 | Kind | Pool | How many | What Haiku says for each | Today |

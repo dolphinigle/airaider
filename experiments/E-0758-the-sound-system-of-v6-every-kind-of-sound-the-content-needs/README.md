@@ -38,6 +38,8 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 - **Effects and ambience asked apart, 140 pictures of people** (`fit.py`, set picture, seed 61, `raw/fit3/`; 3 of 10 calls failed on the answer's form): no mix-up in the answers read; 12 had something sounding by itself beside the person (bees, a kettle, an ember).
 - **To record:** about 550 sounds.
 
+- **An act and a material for each picture was a poor answer** (the designer, point 3922): "throw, food" loses what is heard. `sounds.py` has 135 finished sounds by plain names, and `one2.py` asks for one of them: on four people every answer reads as the sound itself (cough drops: "crunching hard food"). Still open there: "work" is left silent too easily (syrup stirred: nothing), it sometimes answers for a picture nobody asked about, and `system.md` still has the old way for pictures and curios.
+
 ## Next
 
 The designer: the magic and projectiles by ear; the lists as a whole; and that the full pass picks from these lists instead of wishing freely (point 3904), with its own word when none fits. Then sound.md is rewritten to it, and the pilot of about ten of each kind runs (B40).
