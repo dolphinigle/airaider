@@ -527,7 +527,7 @@ The details:
 | breeze | 1 | outdoors where it is windy: a lookout, a mountain pass, a ship at sea |
 | strong | 1.7 | a windstorm |
 
-Each fort room's wind: E-0755 `plan.json`; each quest room's: `quest.json`. Outdoors the weather may raise it, up to strong in a storm (C); indoors it never does. **Quest rooms:** only the obvious ones, 89 of 4,320 (point 3906). **Sprites, and pictures drawn during the game:** the piece is cut out along its black outline (E-0744 `swaylook.py`, `swaycut.py`).
+The Gate has only the player's flag, no cloth of its own (point 3908: [flag-art.md](flag-art.md)). Each fort room's wind: E-0755 `plan.json`; each quest room's: `quest.json`. Outdoors the weather may raise it, up to strong in a storm (C); indoors it never does. **Quest rooms:** only the obvious ones, 89 of 4,320 (point 3906). **Sprites, and pictures drawn during the game:** the piece is cut out along its black outline (E-0744 `swaylook.py`, `swaycut.py`).
 - **What a curio gets** (point 3811): only what its text says in words that can be quoted ("hot steam shooting out"), or fire, smoke, steam, embers, lava and glow that are plainly painted and pass a strict look. What a thing could do, or does when touched, is no reason: most curios are still. (E-0744 `curio2.py`.)
 - **Curios:** the form twice, `before` and `after`, with where each skill touches it (`hits`) and what that sets off.
 - **Rooms in another season:** a list of their own, under the picture's name (`watchtower-t1-winter`). `layer: "front"`: it lies on the room's front picture. `on`: the thing it comes from, for people who read the file.

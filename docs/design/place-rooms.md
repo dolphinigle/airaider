@@ -13,7 +13,7 @@ The way in and out of the fort. Everyone passes it.
 2. **Stone Gate.**
    - **Ground floor.** A small court of rough brown stone, with one thick, squat arch at the back and timber doors with iron straps folded open. *Space:* a small paved court, with a thick arch to the road in its back wall. *Mood:* sturdy and watchful. *Some of its things:* a warning bell, a guard's bench, stacked shields, a water trough.
 3. **Castle Gate.**
-   - **Ground floor.** A deep passage of grey castle stone with a raised iron portcullis at the far end and the big winch for its chain. *Space:* a deep, high gate passage, a raised portcullis at its far end. *Mood:* strong and proud. *Some of its things:* company banners, a rack of halberds, a brazier, a guard's stool.
+   - **Ground floor.** A deep passage of grey castle stone with a raised iron portcullis at the far end and the big winch for its chain. *Space:* a deep, high gate passage, a raised portcullis at its far end. *Mood:* strong and proud. *Some of its things:* bare rods for the company's flag (point 3908), a rack of halberds, a brazier, a guard's stool.
 4. **Gatehouse.**
    - **Ground floor.** A white brick gate hall with the road running straight through it on red carpet, to tall carved hardwood doors standing open. *Space:* a grand gate hall, the road running straight through it to tall open doors. *Mood:* splendid and victorious. *Some of its things:* captured shields, woven tapestries, bronze lamps, a stand of ceremonial spears.
 5. **Royal Gatehouse.** Gates of gilded bars in a white marble arch. Golden guard statues, black granite steps.

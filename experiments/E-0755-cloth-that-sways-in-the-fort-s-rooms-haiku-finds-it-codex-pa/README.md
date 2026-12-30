@@ -48,6 +48,10 @@ Embassy 4 (nine banners and the drapes between them, one row), Laundry 3 (15 of 
 - **Fort rooms:** 44 have cloth that could sway; 6 are shut in the rock and have no wind, so 38 are done (`todo.txt`): 32 faint, 5 light, 1 breeze. `go.sh` does everything, log `raw/go.log`.
 - **Quest rooms:** 89 in `quest.json`, all open to the air: light, or breeze where the text is windy. `go-quest.sh [ids]`; `rooms.py` holds what differs (size, picture; the open sky is laid on magenta before Codex gets it). The first six: q347-r1 q087-r2 q192-r8 q004-r11 q191-r2 q057-r1; look at them before the rest.
 
+**The Gate (point 3908):** its painted flags are gone from the game's pictures, tiers 1 to 3, usual and winter: the paintings without cloth became the rooms. `gateflags.py` writes them and `v6/fort/rooms/flags.json`; the page shows the starting company flag there. The pictures with flags: the assets repo before this commit, and E-0691 `raw/final`.
+
+**The exact shape (`mask.py`, `go-mask.sh`):** the difference of the two paintings alone took bits of repainted wall along, and lost gold trim on a gold wall. So Codex paints the accepted room once more with the cloth flat green; that is the shape, the difference adds only a 6 px rim. Two pictures a room. `quest-all.sh ROOM..` does a quest room from start to end. **Quest rooms:** only the eight biggest cloths (fourteen when it is washing); strings of little pennants smeared when they were taken down, so they stay as painted.
+
 ## Verdict
 
 The method holds. Waiting for the designer's eye.

@@ -23,6 +23,9 @@ def js(f, q):
         except Exception as e: err = e
     raise err
 SWAYS = {'flag', 'banner', 'washing', 'ribbon', 'sail'}      # the designer, point 3901: a curtain does not sway
+def big(L):
+    """a quest room: its eight biggest cloths; strings of little pennants, bunting and what is far away stay as painted (too small to take down cleanly)"""
+    area = lambda c: (c['box'][2] - c['box'][0]) * (c['box'][3] - c['box'][1]); L = [c for c in L if c.get('kind') in SWAYS and area(c) > 40 and not re.search(r'strand|string|bunting|garland|distan|far away|background|prayer flags|strips? from|ribbon tie|on birch|on post|wrapped', c['name'].lower())]; return sorted(L, key=lambda c: -area(c))[:14 if any(c['kind'] == 'washing' for c in L) else 8]
 def listed(r):
     """one look: all the cloth of a room, kept in raw/list"""
     p = f'{H}/raw/list/{r}.json'
@@ -39,7 +42,7 @@ def halves(r):
 def find(r):
     p = f'{H}/raw/find/{r}.json'
     if os.path.exists(p): return json.load(open(p))
-    PL = json.load(open(H + '/plan.json')) if SET == 'fort' else {}; L = [listed(r)[i] for i in PL[r]['n']] if r in PL else [c for c in listed(r) if c.get('kind') in SWAYS]; im = Image.new('RGB', (W, HH), '#9fb7c9'); a = Image.open(ROOM(r)).convert('RGBA'); im.paste(a, (0, 0), a)
+    PL = json.load(open(H + '/plan.json')) if SET == 'fort' else {}; L = [listed(r)[i] for i in PL[r]['n']] if r in PL else big(listed(r)); im = Image.new('RGB', (W, HH), '#9fb7c9'); a = Image.open(ROOM(r)).convert('RGBA'); im.paste(a, (0, 0), a)
     def one(z):
         i, c = z; b = [c['box'][k] / 100 * (W, HH)[k % 2] for k in range(4)]
         if SET == 'quest' and i > 4: x0, y0, x1, y1 = (round(v) for v in b); return dict(c, n=i, box=[x0, y0, x1, y1], outline=[[x0, y0], [x1, y0], [x1, y1], [x0, y1]], edge=[[x0, y0], [x1, y0]], rough=1)      # a quest room: only the five biggest are looked at closely
