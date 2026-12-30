@@ -111,8 +111,8 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | Screen | Reads | Sends |
 |---|---|---|
 | Roster | Units, Needs, Work, Relics, Quests, Trade, Training | opens |
-| **A unit's page:** merc, thrall, captive; with the list of relations | Units, Needs, Relics, Work, Relations, Epithets, Captives, Trade, Fight | `Dismiss`, `LetGo`, `Stay`; `SendToPens`; `MakeThrall`, `WinOver`, `SellCaptive`; `TakeOffRelic`; opens |
-| **Character:** story, voice, portrait, figures | Units, Epithets, Asks (what is running, the price) | `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetVoice`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `AskLook`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`; `ShowEpithet`, `ShowNewestEpithet`; Asks' `Drop` |
+| **A unit's page:** merc, thrall, captive; with the list of relations | Units, Needs, Relics, Work, Relations, Epithets, Captives, Trade, Fight | `Dismiss`, `LetGo`, `Stay`; `SendToPens`; `MakeThrall`, `WinOver`, `SellCaptive`; `TakeOffRelic`; on a merc Relations' `ChooseLoveInterest`, then in its place `Propose` once they are friends, and `ForgetLoveInterest`; opens |
+| **Character:** story, voice, portrait, figures | Units, Epithets, Relations (the avatar's marriage), Asks (what is running, the price) | `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetVoice`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `AskLook`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`; `ShowEpithet`, `ShowNewestEpithet`; the avatar, once married to somebody of the other gender: Relations' `SetTryForAChild`; Asks' `Drop` |
 | Teaching | Training, Captives, Units, Needs, Work, Week (next week's Morale) | `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`; `MakeThrall`, `WinOver` |
 | Captive list | Captives, Trade, Units, Training, Events (a runaway) | `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay` |
 | Morale; Terror | Needs, Stock, Units, Relations, Relics, Captives, Fort | `Tick`, `SetMode`, `Newcomers` |

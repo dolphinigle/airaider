@@ -51,6 +51,8 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | `FirstReady` | Factions | that first time; `mayraid` |
 | `RelationBrews`, `RelationDue`, `RelationOver` | Factions | brewing, start, end |
 | `EpithetEarned`, the first of its kind in this game | Epithets | that epithet's event |
+| `WeddingDue` | Relations | the wedding of these two, by their peoples (45); the player's own to the front of the queue. Effect `Marry` |
+| `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Relations | that event, by the parents' peoples (81), the child's gender and people (18), people (9), gender and people (18). Effect `ChildGoesOn` |
 | `QuestGone` | Quests | a threat's card was won, lost or left |
 
 ## 6. Numbers others may raise
@@ -138,6 +140,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `need` 230 | free, faster, slower | Needs `MeetFree`; own `BonusForAWhile` on Needs' `Takes` |
 | `morale` 453, `terror` 161 | a mood for one, both, mercs, thralls, squad | Needs `GiveMood` |
 | `bond` 203 | become friends, lovers, rivals | Relations `BecomeTied` |
+| the family events (171, being written) | a wedding; a child's next stage | Relations `Marry`, `ChildGoesOn` |
 | `xp` 167, `training` 38 | skill or merc XP; captives' training sooner or later | Units `GiveXp`, Captives `AddObedience` |
 | `recruit` 126, `captive` 98, `relic` 66, `lootbox` 71 | one, unopened | Finds `AddCovered` |
 | `skill_item` 37, `potion` 31 | one | Items `GiveItem` |
@@ -155,9 +158,9 @@ Every worked example is worked out by hand from the code, the list and its numbe
 **Which event comes** (3433)
 
 1. **At the start of the week the first line that gives something wins:** every MUST that is due, together; else the first in the queue; else one at random. *Test:* a raid and an escape due, three in the queue: both are shown, the queue still holds three.
-2. **MUST never waits. The queue is first come, first shown;** what comes in during the same week in this order: a building opens, the Embassy opens, a new tier, a faction's first times, a faction may raid, brewing, start, end, an epithet. *Test:* tier 3 and an epithet in one week: the tier this week, the epithet next.
+2. **MUST never waits. The queue is first come, first shown;** what comes in during the same week in this order: a building opens, the Embassy opens, a new tier, a faction's first times, a faction may raid, brewing, start, end, an epithet, a wedding, a child's event. *Test:* tier 3 and an epithet in one week: the tier this week, the epithet next.
 3. **What an event brings comes with it, never before.** (3435) *Test:* the first gift of the Elves is ready in week 12, two others wait before it: the chest lies in Fortune in week 15, not earlier.
-4. **When its facts are gone by then, it is dropped; what it held is handed over anyway** *(Claude's; "do whatever is simplest", 3435)*.
+4. **When its facts are gone by then, it is dropped; what it held is handed over anyway, but never a wedding or a child's step** *(Claude's; "do whatever is simplest", 3435)*.
 5. **In the year's first week (`FirstWeekOfYear`) only a MUST comes.** The queue waits, nothing is thrown. (3419, 3434)
 6. **At random only from Prestige tier 4 on, by the highest tier reached** *(highest: as v5's `reached`)*. (1631)
 7. **After an event that lasts several weeks the next week has no queued and no random one.** (1631) *It acts on those of 3★ and more that rule 12 lets last.*
@@ -165,7 +168,7 @@ Every worked example is worked out by hand from the code, the list and its numbe
 **A random one**
 
 8. **Star: 50 / 25 / 12 / 6 / 3% for 1★ to 5★, and 4% nothing. Good 60%, bad 40%.** (`listShares`, `listGood`) Then all of that star and side in an order thrown by dice; the first that fits. None fits: the other side; then a star lower. (v5 `list/fire.ts`) *Test:* 5★ bad and none fits, 5★ good fits: that one.
-9. **It fits when all conditions are true and its cast can be found; and it is not one shown in the last 20 weeks (1★, 2★) or 50 (3★ to 5★).** (`listRepeat`) Also: a good is given only when a building that makes it stands (Work's `CanBeMade`; 1633); something is done to a building, need or job only while it is there (1557); a faction only once the Embassy stands (1579); **two become friends, rivals or lovers only when they are already halfway there** (3863; Relations). *Test:* a 1★ event of week 10 may come again in week 30. **The avatar, their Love Interest and their spouse are never cast in a role marked as romantic** (4001; [E-0767](../../../experiments/E-0767-which-event-roles-are-romantic-so-that-the-player-s-own-char/README.md) `roles.json`).
+9. **It fits when all conditions are true and its cast can be found; and it is not one shown in the last 20 weeks (1★, 2★) or 50 (3★ to 5★).** (`listRepeat`) Also: a good is given only when a building that makes it stands (Work's `CanBeMade`; 1633); something is done to a building, need or job only while it is there (1557); a faction only once the Embassy stands (1579); **two become friends, rivals or lovers only when they are already halfway there** (3863; Relations). *Test:* a 1★ event of week 10 may come again in week 30. **The avatar, their Love Interest and their spouse are never cast in a role marked as romantic** (4001; [E-0767](../../../experiments/E-0767-which-event-roles-are-romantic-so-that-the-player-s-own-char/README.md) `roles.json`: `roles` says which of `A` and `B`; `stories` which stories of an epithet's event the avatar never gets). **Whoever is cast as lovers or a couple passes Relations' `MayPair`.** Both go into the event's row when the list is made into the game's content.
 10. **Which of its four stories: by the sexes of `A` and `B`:** two men the 1st, two women the 2nd, a man and a woman the 3rd, a woman and a man the 4th. **With `A` alone** one other is drawn and counts as `B`; **with nobody** two are drawn. So a man alone gets the 1st or the 3rd. (1586, 1754) Which story of a new tier comes hangs on the country the fort stands in and whether its faction likes us (3322, FT-128).
 
 **How much**

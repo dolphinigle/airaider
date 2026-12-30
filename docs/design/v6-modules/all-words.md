@@ -6,7 +6,7 @@ A name belongs to one module only. An effect has the name of the call it makes. 
 
 ## 1. Commands
 
-Calendar, Stock, Relations, Fight, Factions, Prestige, Events and Views have none.
+Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
 
 | Module | Command | What it does |
 |---|---|---|
@@ -78,6 +78,10 @@ Calendar, Stock, Relations, Fight, Factions, Prestige, Events and Views have non
 | Captives | `MakeThrall` | a conversion begins |
 | Captives | `WinOver` | a captive is to become a merc |
 | Captives | `SendToPens` | a thrall becomes a captive again |
+| Relations | `ChooseLoveInterest` | the merc the avatar courts |
+| Relations | `ForgetLoveInterest` | nobody again |
+| Relations | `Propose` | the avatar's wedding comes next |
+| Relations | `SetTryForAChild` | may the avatar's couple have a child |
 | Finds | `OpenFinds` | uncovers up to five |
 | Finds | `Hire` | a recruit joins |
 | Finds | `Capture` | a captive is kept |
@@ -166,7 +170,8 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Captives | `CaptiveWonOver` | Epithets |
 | Captives | `CaptiveTrained`, `ThrallMade` | Records |
 | Captives | `CaptiveTrainedSome`, `ConversionWaits`, `SentToPens` | the screens only |
-| Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | Records |
+| Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildLost` | Records |
+| Relations | `WeddingDue`, `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
 | Finds | `Opened`, `ChestOpened`, `RareFound`, `UnitHired`, `UnitCaptured` | Records |
 | Finds | `FindCame`, `FirstFind`, `UnitTurnedAway`, `UnitTiredOfWaiting`, `LootGiven` | the screens only |
 | Quests | `QuestEnded`, `CheckDone` | Epithets, Records |
@@ -271,6 +276,8 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Needs | `MeetFree` | Events |
 | Captives | `AddObedience` | Events |
 | Relations | `BecomeTied` | Events |
+| Relations | `Marry` | Events |
+| Relations | `ChildGoesOn` | Events |
 | Finds | `AddCovered` | Prestige, Events |
 | Quests | `AddCard` | Events |
 | Factions | `AddFavour` | Events |

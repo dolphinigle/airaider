@@ -105,12 +105,14 @@ The designer: "player (avatar) can also get married and player can choose their 
 
 ## What the engine must do
 
+**For the implementor: this page is the why, the module pages are the how.** Tables, commands, facts and tests: [Relations.md](v6-modules/Relations.md) (nearly all of it), [Units.md](v6-modules/Units.md) "A child of two mercs", [Events.md](v6-modules/Events.md) parts 5 and 10, [Quests.md](v6-modules/Quests.md) `Send`, [Views.md](v6-modules/Views.md) (the buttons and the switch).
+
 1. **Kin check** in one place, asked by romance, weddings, pregnancy, the Love Interest button, the casting of every event, and the facts the AI is given. A test tries every tie of the tree, step-family and those who knew the child as a baby included, and must find none that can pair up.
 2. **Pregnancy as a state of a couple:** mother, father, the week it began; the weekly chance; the limit: one couple of mercs and the avatar's own.
-3. **The count of weeks:** birth at +9, first birthday at +12 more, return at +60 to 120 more, kept in the save, each put into the event queue on its week.
+3. **The count of weeks:** birth at +9, first birthday at +12 more, return at +60 to 120 more, kept in the save, each put into the event queue on its week, and counted from the week the event before was shown.
 4. **The bonus** to chemistry and opinion while pregnant, and the smaller one that stays.
 5. **Off quests** in the last 3 weeks, said on her card.
-6. **The child rolled at the birth** (gender, people, attributes, skills, traits: the birth event needs the first two), kept off every list until the return.
+6. **The child rolled when the pregnancy is shown,** while both parents are sure to be here (gender, people, attributes, skills, traits: the birth event needs the first two), kept off every list until the return.
 7. **A unit made from leans** by the same code that makes a recruit from a ticket; on the family tree at once.
 8. **The parents' cards** say that a child is growing up, and with whom.
 9. **What happens when a parent leaves,** as above.
