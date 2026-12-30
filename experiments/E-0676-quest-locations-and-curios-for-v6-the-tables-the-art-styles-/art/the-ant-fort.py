@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Soldier dressed as an ant": ('A tired woman with chin-length blonde hair in a homemade ant costume, with wire feelers on its hood and iron pot lids on her back, slumped on a wooden crate.', "A woman with chin-length blonde hair sits on the crate in her soldier's shirt and trousers, laughing, the head of the ant costume under her arm.", None),
+ "Soldier dressed as an ant": ("A broad-shouldered, middle-aged woman soldier with a square jaw, wrinkles round her eyes and long grey-streaked hair, sitting tired on a wooden crate. Over her soldier's shirt and trousers she wears a homemade ant shell of iron pot lids on her back, and she holds the ant's head with wire feelers on her knee.", "The broad-shouldered, middle-aged woman soldier with a square jaw and long grey-streaked hair stands laughing in her soldier's shirt and trousers, one foot on the crate, the ant's head under her arm.", None),
  "Ants' sugar woman": ('A sly, lean dragonkin man in a sugar-dusted waistcoat, with false feelers on his headband, sitting on a barrel of sugar and stirring a big pot of golden syrup.', 'A lean dragonkin man in a waistcoat sits on the sugar barrel looking sour, his hands bound, wound round and round with white kitchen string like a ham.', None),
 }
