@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Postman with worn boots": ("A wolfkin woman, tall and long-legged, in a postwoman's blue coat, sitting sadly on her full letter bag, her toes looking out of her worn-out boots.", "A wolfkin woman in a postwoman's blue coat sits on the letter bag with a big grin and holds up her mended boots.", None),
+ "Postman with worn boots": ("A wolfkin woman of about forty, tall and broad-hipped with a full figure, a mature face and long dark hair in a bun, in a postwoman's buttoned blue coat, sitting sadly on her full letter bag, her toes looking out of her worn-out boots.", "The wolfkin woman of about forty, with a mature face and long dark hair in a bun, in her postwoman's buttoned blue coat, sits on the letter bag with a big grin and holds up her mended boots.", None),
  "Green lamp lighter": ("A giggling, petite woman with wild blonde curls, in a corpse-caller's black robe and skull hat, on a short ladder, filling a crooked street lamp with glowing green oil.", 'A petite woman with wild blonde curls, in a black robe, stands tied to the lamp post with rope, her wrists bound and the oil can on her head like a hat.', 2.1),
 }

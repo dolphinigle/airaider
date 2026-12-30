@@ -108,21 +108,24 @@ def draw(n, I):
         o = subprocess.run(['bash', 'draw.sh', i], capture_output=True, text=True); k = os.path.exists(f'raw/pics/{i}.png'); bad[0] = 0 if k else bad[0] + 1; print(round(time.time() - t0), (o.stdout.strip() or o.stderr)[:300], flush=True)
     with TX(n) as x: list(x.map(go, todo))
     print('STOPPED: three in a row brought nothing' if bad[0] >= 3 else 'done', flush=True)
-def look(I):   # Haiku's look (watch.py's question, twice before it is a fault), a free description, a clear background -> raw/play/check/other.json
-    import watch as W, artprompt as AP, set1; W.X.sheet_of = lambda p: p; os.makedirs('raw/play/check', exist_ok=True); f = 'raw/play/check/other.json'; S = json.load(open(f)) if os.path.exists(f) else {}
-    from pic import PIC; mt = lambda i: os.path.getmtime(PIC(f'raw/pics/{i}.png')); T = [(i, R) for i, R in sheets().items() if (not I or i[:4] in I or i in I) and os.path.exists(PIC(f'raw/pics/{i}.png')) and S.get(i, {}).get('when') != mt(i)]
+AGE = 'This is a figure in the big-headed miniature style of a mobile game, in which every adult has a big head and a short body. Judge only by face, build and clothes: would a player take this person for a grown adult, or could it be a teenager or a child? Think shortly. The last line is one word: ADULT, UNCLEAR, CHILDLIKE, or NOBODY when no person can be seen.'
+def look(I):   # Haiku's look (watch.py's question, twice before it is a fault), a free description, every person's age (pictures 1a to 2b), a clear background -> raw/play/check/other.json, saved after each sheet
+    import watch as W, artprompt as AP, set1; from PIL import Image; from pic import PIC
+    W.X.sheet_of = lambda p: p; os.makedirs('raw/play/check', exist_ok=True); f = 'raw/play/check/other.json'; S = json.load(open(f)) if os.path.exists(f) else {}; L = threading.Lock(); C = TX(int(os.environ.get('SLOTS', 8)))
+    mt = lambda i: os.path.getmtime(PIC(f'raw/pics/{i}.png')); T = [(i, R) for i, R in sheets().items() if (not I or i[:4] in I or i in I) and os.path.exists(PIC(f'raw/pics/{i}.png')) and S.get(i, {}).get('when') != mt(i)]; last = lambda a: a.strip().splitlines()[-1].strip(' *.')
+    def old(i, k):   # a second look only when the first is not sure
+        im = Image.open(f'raw/cuts/{i}-{k}.png').convert('RGBA'); b = Image.new('RGBA', im.size, (214, 220, 218, 255)); b.alpha_composite(im); g = f'raw/play/check/{i}-{k}.jpg'; b.convert('RGB').save(g, quality=92); a = last(W.ask(AGE, g))
+        return a if a in ('ADULT', 'NOBODY') else a + ' ' + last(W.ask(AGE, g))
     def go(x):
-        i, R = x; D = [json.load(open(f"{O}/{r['id']}.json")) for r in R]
+        i, R = x
         try:
-            v = W.look(i, dict(rooms=[], curios=[dict(name=d['name'], picture=i, words=dict(before=AP.kin(d['before_art']), after=AP.kin(d['after_art']))) for d in D]))
-            free = W.ask('Describe what is drawn here in two short sentences, the left and the right picture of each row; say for each person whether it is a man or a woman. Then one sentence: what would strike a player as wrong, ugly or distorted? Say "nothing" if nothing does.', f'raw/play/check/{i}.jpg')
-        except Exception as e: return i, None, repr(e)[:200]
-        return i, dict(look=v, free=free.strip(), clear=set1.clear(i), when=mt(i)), ''
-    with TX(4) as x:
-        for i, v, e in x.map(go, T):
-            if v: S[i] = v; print(i, '| clear' if v['clear'] else '| BACKGROUND PAINTED', '|', v['look'][:400], '|', v['free'][:900], flush=True)
-            else: print('ERR', i, e, flush=True)
-    json.dump(S, open(f, 'w'), indent=1, ensure_ascii=False)
+            D = [json.load(open(f"{O}/{r['id']}.json")) for r in R]; W.stage.cut(i); K = [f'{k}{s}' for k in range(1, len(R) + 1) for s in 'ab']; J = f'raw/play/check/{i}.jpg'; W.K.grey(Image.open(PIC(f'raw/pics/{i}.png')).convert('RGBA')).save(J, quality=90)
+            A = {k: C.submit(old, i, k) for k in K}; V = C.submit(W.look, i, dict(rooms=[], curios=[dict(name=d['name'], picture=i, words=dict(before=AP.kin(d['before_art']), after=AP.kin(d['after_art']))) for d in D]))
+            Z = C.submit(W.ask, 'Describe what is drawn here in two short sentences, the left and the right picture of each row; say for each person whether it is a man or a woman. Then one sentence: what would strike a player as wrong, ugly or distorted? Say "nothing" if nothing does.', J)
+            v = dict(age={k: a.result() for k, a in A.items()}, look=V.result(), free=Z.result().strip(), clear=set1.clear(i), when=mt(i))
+        except Exception as e: print('ERR', i, repr(e)[:200], flush=True); return
+        with L: S[i] = v; json.dump(S, open(f + '.part', 'w'), indent=1, ensure_ascii=False); os.replace(f + '.part', f); print(i, 'clear' if v['clear'] else 'BACKGROUND PAINTED', '|', {k: a for k, a in v['age'].items() if a not in ('ADULT', 'NOBODY')} or 'all adult', '|', v['look'][:300], flush=True)
+    with TX(4) as x: list(x.map(go, T))
 def q(t): return json.dumps(t, ensure_ascii=False)
 def put():
     F = collections.defaultdict(list); [F[r['file']].append(r) for r in rows() if have(r)]; n = 0

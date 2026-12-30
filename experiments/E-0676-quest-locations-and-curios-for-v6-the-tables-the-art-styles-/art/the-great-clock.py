@@ -31,6 +31,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Man dressed as cuckoo": ('A strong, fit woman with a chestnut ponytail in a homemade cuckoo costume of feathers, sitting tired on a stool. One hand is on her sore throat, the other waves for help.', 'A strong, fit woman with a chestnut ponytail stands laughing in shirt and trousers, a feathered cuckoo costume in a heap beside the stool next to her.', None),
+ "Man dressed as cuckoo": ('A tall, strong woman of about forty with a square jaw, laugh lines and chestnut hair greying at the temples, sitting tired on a stool in a work shirt and trousers, with a homemade cloak and hood of cuckoo feathers over them. One hand is on her sore throat, the other waves for help.', 'The tall, strong woman of about forty, with laugh lines and chestnut hair greying at the temples, stands laughing in a work shirt and trousers, the feathered cuckoo cloak in a heap beside the stool next to her.', None),
  "Stern clock keeper": ('A stern, beautiful woman with a tight dark bun and a high-collared black dress on a high-backed chair, winding up a red-eyed clockwork soldier with a key.', 'A stern, beautiful woman with a dark bun and a high-collared black dress sits tied to a high-backed chair with thick rope, looking sourly at the clockwork soldier beside her, whose eyes are dark.', 1.0),
 }

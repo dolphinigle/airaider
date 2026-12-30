@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Windmill fighter": ("A handsome, broad-shouldered man with curly brown hair in dented knight's armour, sitting on the ground with a bent lance and a bump on his head, glaring angrily upwards.", 'He sits up straight in his dented armour with shining eyes and salutes with his bent lance.', None),
- "Fake giant slayer": ("A beautiful, slim dragonkin woman in shiny golden armour, leaning on a tall wagon wheel. Vainly she shows off a giant's tooth of yellow cheese, full of holes.", 'She stands with spread arms, roped to the wagon wheel by both wrists, and pouts. The cheese tooth lies on the ground.', None),
+ "Fake giant slayer": ("A beautiful, slim dragonkin woman in shiny golden armour, leaning on a wagon wheel as tall as she is. Vainly she shows off a giant's tooth of yellow cheese, full of holes.", 'She stands with spread arms in front of the same wagon wheel, as tall as she is, roped to it by both wrists, and pouts. The cheese tooth lies on the ground.', None),
 }
