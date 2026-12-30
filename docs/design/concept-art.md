@@ -409,7 +409,7 @@ The screen after End Week, for v6, designed from scratch and settled on a clicka
 - **Middle:** who reached a new level, as big cards with the skills that rose (pt 2155); who only raised a skill, as smaller cards in their own panel (pt 2157); who is held back, with what is missing. Nothing on who is close to a level (pt 2157).
 - **Right:** the quest, only if there was one: its picture, the squad with an MVP tag, an injured merc in a red frame with the weeks, the gold and prize; "Lost" is marked, a win is not (pts 2160, 2162, 2164); the side quests done, what was given and the gold for it (pt 2160); in a company with thralls, Control against Defiance with their changes (pt 2153) and the captives for sale (those in training stand in the lessons' row, pt 3438); the goods running out, with the cause in pictures.
 - **Bottom:** every production building with its good and the week's net, made less used (pt 2160), and Next Week.
-- **Comments:** mercs and thralls speak beside the facts, on the quest too, at most four a week (pts 2146, 2166).
+- **Comments:** mercs and thralls speak beside the facts, on the quest too, at most four a week (pts 2146, 2166). All show from the start and are heard in turn, the speaker's face moving, as in the paper (pt 3890; to try: https://claude.ai/artifact/JzhwVgJ5YqH6fAQAX7Kns2 #turns).
 
 | File | Shows |
 |---|---|
