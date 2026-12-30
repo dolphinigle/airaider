@@ -28,3 +28,8 @@ C = {
 "Giant frog": ("A green frog as big as a cart, whipping its long red tongue far out of its mouth.", "The giant frog sits there puzzled, with a big knot in its tongue.", 1.2),
 "Beavers' wall": ("A high wall of gnawed sticks and wet mud, closing the whole way.", "There is a wide gap in the wall, between two heaps of sticks and mud.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Soaked knight": ('An orc woman, tall and athletic, with a long wet braid and heavy, dripping armour, sitting shivering on a driftwood log and pouring water out of her boot.', 'She sits on the log with both boots on and a big grin, her sword over her shoulder.', None),
+ "Fish poacher": ('A wolfkin man, lean and strong, in a linen shirt, trousers and high waxed boots, kneeling beside a heap of fishing net and slyly counting stolen fish into a basket.', 'He sits scowling beside the basket, wrapped tightly in his own net, his roped hands sticking out.', None),
+}

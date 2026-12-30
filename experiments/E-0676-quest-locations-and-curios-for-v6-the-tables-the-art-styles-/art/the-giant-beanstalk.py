@@ -28,3 +28,8 @@ C = {
 "Curling bean tendril": ("A green bean tendril as thick as an arm, shooting up out of the ground and curling into a loop at its tip like a snare.", "The green tendril has wound itself tightly around a tall wooden bean pole.", 1.7),
 "High garden gate": ("A closed wooden garden gate between two thick posts, twice as high as a person, its iron latch at the very top.", "The wooden gate stands wide open between its two posts.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Farmer without a cow": ("A strong, handsome man with a short brown beard, in a patched farm shirt and trousers, sitting on a milking stool and sadly holding up an empty cow's halter.", 'He sits on the milking stool with a wide grin, his sleeves rolled up and the halter thrown over his shoulder.', None),
+ "Magic bean seller": ("A sly catfolk woman in a checked coat and long skirt, sitting on a giant's ball of red yarn and counting gold coins, a pouch of glowing beans at her belt.", 'She sits on the giant ball of red yarn with a sour face, wound up in the yarn from her shoulders to her knees.', 1.5),
+}

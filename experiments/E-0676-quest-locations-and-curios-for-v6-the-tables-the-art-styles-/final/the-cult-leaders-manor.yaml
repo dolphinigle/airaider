@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Hedge animal garden, Manor drive]
   after: He sits there laughing, a travel bag on his back and the shears stuck in the heap of leaves.
+  other:
+    sex: woman
+    name: "Tired gardener"
+    concept: "A catfolk woman with huge hedge shears, sitting worn out on a heap of cut leaves."
+    skills:
+    - "helps her with the last hedge, and she asks to come along"
+    - "tells her that there is more to life than hedges"
+    after: "She sits there laughing, a travel bag on her back and the shears stuck in the heap of leaves."
 - name: Rich noble
   concept: A man in a curled wig, velvet and gold rings in a gilded armchair, signing a big cheque for the cult with a feather pen.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Blue salon, Candlelit dining room]
   after: He sits tied to the armchair with rope, his wrists bound with his own silk scarf and his wig crooked.
   classic: rich noble who pays the enemy; tied to a chair
+  other:
+    sex: woman
+    name: "Rich noble"
+    concept: "A woman in a tall curled wig, a velvet gown and gold rings in a gilded armchair, signing a big cheque for the cult with a feather pen."
+    skills:
+    - "talks her into signing a confession instead"
+    - "roars at her to stay in her seat"
+    after: "She sits tied to the armchair with rope, her wrists bound with her own silk scarf and her wig crooked."
 - name: Dragon scale screen
   concept: A folding screen as tall as a person, covered all over with real dragon scales that glitter like green emeralds.
   kind: thing

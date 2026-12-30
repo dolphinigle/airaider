@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: ["Merfolk's seaweed fields", Giant anemone hills]
   after: She leans on the bare pole with a big grin, the hat on the back of her head and seaweed around her boots.
+  other:
+    sex: man
+    name: "Living scarecrow"
+    concept: "A catfolk man tied to a pole with seaweed ropes, in an old straw hat, to scare the fish from the merfolk's fields."
+    skills:
+    - "cuts the seaweed ropes with sharp scissors"
+    - "knows sailors' knots and undoes the wet ropes"
+    after: "He leans on the bare pole with a big grin, the hat on the back of his head and seaweed around his boots."
 - name: Air hose cutter
   concept: "A grinning orc woman with a big knife, cutting through a diver's air hose, a heap of stolen diving helmets beside her."
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Tunnel of air, Edge of the deep]
   after: She sits beside the heap with roped hands, her sour face looking out through the window of a locked diving helmet.
+  other:
+    sex: man
+    name: "Air hose cutter"
+    concept: "A grinning orc man with a big knife, cutting through a diver's air hose, a heap of stolen diving helmets beside him."
+    skills:
+    - "creeps up and claps a diving helmet over his head"
+    - "asks to see how one of the helmets looks on him, and locks it"
+    after: "He sits beside the heap with roped hands, his sour face looking out through the window of a locked diving helmet."
 - name: Rock of rainbow scales
   concept: A rough rock where a giant fish has rubbed itself, covered with glittering scales as big as shields in all the colours of the rainbow.
   kind: thing

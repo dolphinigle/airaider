@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Dead farmyard, Black cabbage field]
   after: "He sits in the trough in clean soapy water, shining and laughing, with a towel around his neck."
+  other:
+    sex: woman
+    name: "Stinking pig farmer"
+    concept: "A strong orc farmer woman stuck in a wooden trough of dung, flies all around her, holding her nose and waving to the squad for help."
+    skills:
+    - "mixes a soap that is even stronger than her smell"
+    - "scrubs her with wild mint and pine needles"
+    after: "She sits in the trough in clean soapy water, shining and laughing, with a towel around her neck."
 - name: Looter at a cupboard
   concept: "A catfolk man with a full sack, leaning deep into a tall kitchen cupboard to take the last silver spoon."
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Boarded-up cottage, Mouldy bakery]
   after: "The cupboard is locked, and his sour face and his roped hands look out through the heart-shaped hole in its door."
   classic: looter; locked in own chest or cupboard
+  other:
+    sex: woman
+    name: "Looter at a cupboard"
+    concept: "A catfolk woman with a full sack, leaning deep into a tall kitchen cupboard to take the last silver spoon."
+    skills:
+    - "creeps up, pushes her in and turns the key"
+    - "bets that she does not fit into the cupboard, and she climbs in to prove it"
+    after: "The cupboard is locked, and her sour face and her roped hands look out through the heart-shaped hole in its door."
 - name: "Glowing bread dough"
   concept: "A baker's wooden trough brimming with magic bread dough, which glows softly golden and sparkles as if it were full of stars."
   kind: thing

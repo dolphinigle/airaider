@@ -28,3 +28,8 @@ C = {
 "Living whip": ("A long black leather whip on an iron stand, alive like a snake, lashing out with its hissing tip.", "The whip hangs down from its iron stand, limp and dead.", 1.4, "figure"),
 "Soul toll collector": ("A red-skinned demon woman with horns before a high, shut, red iron gate, holding out an empty glass jar.", "The red iron gate stands wide open, and the demon woman smiles at a small light in her jar.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Demon's contract": ('A frightened orc man with a black topknot at a small table, stretching one hand out for help. A long, glowing red paper contract winds itself around his other arm like a snake.', 'An orc man with a black topknot sits at a small table, laughing, the two halves of the torn, dull paper on the table before him.', None),
+ "Warlock with a list": ('A grinning, beautiful witch with long black hair, in a purple robe behind a small wooden stand, a long, trailing paper list in one hand, iron shackles in the other.', 'A beautiful witch, a woman with long black hair, in a purple robe, stands wrapped in her own paper list from her feet to her chin, her hands bound, with a very sour face.', None),
+}

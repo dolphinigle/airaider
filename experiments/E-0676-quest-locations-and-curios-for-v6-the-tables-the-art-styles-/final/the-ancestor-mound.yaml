@@ -101,6 +101,14 @@ curios:
   rooms: [Drum room, Top of the mound]
   after: He leans on the silent drum with a blissful smile, the drumsticks on the ground and the little ghosts gone.
   classic: war drum
+  other:
+    sex: woman
+    name: "Drummer who cannot stop"
+    concept: "A dead tired woman beating a big war drum, looking around for help, while two angry little ancestor ghosts pull at her ears."
+    skills:
+    - "sends the ancestors to sleep with a blessing, so that she can stop"
+    - "drums along and brings the beat slowly to its end"
+    after: "She leans on the silent drum with a blissful smile, the drumsticks on the ground and the little ghosts gone."
 - name: Thief with twenty necklaces
   concept: A man in black with twenty necklaces around his neck, pulling one more out of a big burial jar, a wooden mask beside him.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Room of face jars, Wall of painted masks]
   after: He kneels at the jar with roped hands, the wooden mask tied over his face back to front, so that he sees nothing.
   classic: jewel thief
+  other:
+    sex: woman
+    name: "Thief with twenty necklaces"
+    concept: "A woman in black with twenty necklaces around her neck, pulling one more out of a big burial jar, a wooden mask beside her."
+    skills:
+    - "sneaks up and claps the mask over her eyes"
+    - "lets the dead speak out of the jar, and she gives up in terror"
+    after: "She kneels at the jar with roped hands, the wooden mask tied over her face back to front, so that she sees nothing."
 - name: Pipe of glowing crystals
   concept: A carved stone pipe as long as a boat on two forked posts, its bowl heaped with glittering blue crystals that glow like embers.
   kind: thing

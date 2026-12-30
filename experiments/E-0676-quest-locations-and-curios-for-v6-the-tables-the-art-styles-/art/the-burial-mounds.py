@@ -28,3 +28,8 @@ C = {
 "Toppling standing stone": ("A grey standing stone, higher than a person, tipping over with a heavy swing, the earth torn open around its foot.", "The grey stone stands upright and still, its foot packed round with heavy stones.", 1.5),
 "Shield wall": ("Three skeleton warriors in rusty helmets, standing shoulder to shoulder, their big round wooden shields locked into one wall, spears over the top.", "The skeleton warriors stand aside with lowered shields, a wide gap between them.", None),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Hired mourner": ('A beautiful, curvy woman with chestnut curls in a black mourning dress and veil, kneeling with half an onion in her hand. Her eyes are dry, and she shrugs helplessly.', 'A beautiful, curvy woman in a black mourning dress sits on the ground laughing with wet cheeks, her black veil thrown back, the half onion lying beside her.', 0.75),
+ "Cauldron scraper": ('A dragonkin woman, slim and nimble, in a work shirt and leather apron, a burning candle on her hat, bending over the rim of a huge bronze cauldron and greedily scraping off its silver with a knife.', 'A dragonkin woman sits in a huge bronze cauldron, only her sour face and her roped hands above the rim. The candle on her hat is out.', 1.1),
+}

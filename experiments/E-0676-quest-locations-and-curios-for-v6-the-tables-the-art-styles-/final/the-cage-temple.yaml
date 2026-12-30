@@ -79,6 +79,14 @@ curios:
   rooms: [Court of caged gods, "Slavers' painted bedroom"]
   after: He stands in the open door of the cage with a thankful smile and a walking staff in his hand.
   classic: prisoner in a cage
+  other:
+    sex: woman
+    name: "Priestess in a cage"
+    concept: "An elf priestess in a white robe, kneeling in a round iron cage and stretching one hand out to the squad for help."
+    skills:
+    - "prays with her until the lock falls open"
+    - "saws through the lock of the cage"
+    after: "She stands in the open door of the cage with a thankful smile and a walking staff in her hand."
 - name: Kidnapper with a cup
   concept: A smiling woman in a pilgrim's cloak beside a stone block, offering a cup of wine, hiding a sack and iron shackles behind her back.
   kind: person
@@ -89,6 +97,14 @@ curios:
   rooms: [Olive tree steps, Clay offerings room]
   after: She sits yawning and cross against the block, chained to it by an iron collar, her wrists bound with her own rope.
   classic: kidnapper; iron collar and chain
+  other:
+    sex: man
+    name: "Kidnapper with a cup"
+    concept: "A smiling man in a pilgrim's cloak beside a stone block, offering a cup of wine, hiding a sack and iron shackles behind his back."
+    skills:
+    - "smells the sleeping drops in the wine, and makes him drink it himself"
+    - "swaps his cup for the other one while he blinks"
+    after: "He sits yawning and cross against the block, chained to it by an iron collar, his wrists bound with his own rope."
 - name: Giant marble foot
   concept: A giant marble foot, broken off a statue, with pilgrims' gold coins stuck between its toes.
   kind: thing

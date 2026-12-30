@@ -28,3 +28,8 @@ C = {
 "Cannon on a ramp": ("A heavy black cannon on wheels, rolling wildly to and fro on an icy wooden ramp that is curved like a bowl.", "The cannon stands still on the icy ramp, two thick wooden wedges under its wheels.", 1.2),
 "Wall of suitcases": ("A high wall of seized leather trunks, suitcases and round hat boxes, stacked tightly on top of each other.", "A wide gap leads between two high stacks of trunks and suitcases.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Traveller without a stamp": ('A weary dragonkin woman in a long travel coat, snow on her hat and shoulders, sitting on her trunk with a tall stack of papers in her arms.', 'She sits on her trunk and laughs, free of snow, her papers flying up in the air.', None),
+ "Army messenger": ("A handsome elf man in an army's blue cape on a small sledge, one foot bare, hiding a letter with a big red seal in his empty boot.", 'He sits on his sledge with a sour face, roped from shoulders to knees, his hands tied, one foot still bare.', None),
+}

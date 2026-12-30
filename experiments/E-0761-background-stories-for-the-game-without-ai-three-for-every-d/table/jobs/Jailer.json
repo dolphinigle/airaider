@@ -1,0 +1,2852 @@
+{
+"aesthete": {
+"mw": [
+"court executioner",
+"thrall trainer"
+],
+"mm": [
+"torturer",
+"tower jailer"
+],
+"cw": [
+"thrall mistress",
+"inquisitor"
+],
+"cm": [
+"headsman",
+"house overseer"
+]
+},
+"affably evil": {
+"mw": [
+"interrogator",
+"thrall mistress"
+],
+"mm": [
+"hangman",
+"hostage keeper"
+],
+"cw": [
+"torturer",
+"prison governess"
+],
+"cm": [
+"kidnapper",
+"prison warden"
+]
+},
+"airhead": {
+"mw": [
+"turnkey",
+"plantation overseer"
+],
+"mm": [
+"prison wagon driver",
+"pillory keeper"
+],
+"cw": [
+"night jailer",
+"thrall market overseer"
+],
+"cm": [
+"prison guard",
+"thrall pen keeper"
+]
+},
+"aloof prince": {
+"mm": [
+"tower jailer",
+"court executioner"
+],
+"cm": [
+"prison governor",
+"inquisitor"
+]
+},
+"ambitious": {
+"mw": [
+"prison governess",
+"thrall taker"
+],
+"mm": [
+"thrall overseer",
+"press-gang leader"
+],
+"cw": [
+"turnkey",
+"dock overseer"
+],
+"cm": [
+"prison camp commander",
+"debtors' prison warden"
+]
+},
+"ancient one": {
+"mw": [
+"demon jailer",
+"headswoman"
+],
+"mm": [
+"dungeon keeper",
+"galley overseer"
+],
+"cw": [
+"tower jailer",
+"inquisitor"
+],
+"cm": [
+"curse executioner",
+"thrall master"
+]
+},
+"bad boy": {
+"mm": [
+"arena jailer",
+"runaway hunter"
+],
+"cm": [
+"galley overseer",
+"turnkey"
+]
+},
+"bard": {
+"mw": [
+"hangwoman",
+"prison wagon driver"
+],
+"mm": [
+"galley overseer",
+"night jailer"
+],
+"cw": [
+"pillory keeper",
+"chain-gang overseer"
+],
+"cm": [
+"thrall auctioneer",
+"thrall driver"
+]
+},
+"beast friend": {
+"mw": [
+"runaway hunter",
+"monster jailer"
+],
+"mm": [
+"thrall driver",
+"dungeon keeper"
+],
+"cw": [
+"prison wagon driver",
+"thrall pen keeper"
+],
+"cm": [
+"arena jailer",
+"prisoner escort"
+]
+},
+"berserker": {
+"mw": [
+"executioner",
+"pit jailer"
+],
+"mm": [
+"headsman",
+"mine overseer"
+],
+"cw": [
+"thrall taker",
+"demon jailer"
+],
+"cm": [
+"arena jailer",
+"flogger"
+]
+},
+"big brother": {
+"mm": [
+"chain-gang overseer",
+"jailer"
+],
+"cm": [
+"thrall trainer",
+"prisoner escort"
+]
+},
+"bimbo": {
+"mw": [
+"thrall mistress",
+"pillory keeper"
+],
+"cw": [
+"prison governess",
+"thrall market overseer"
+]
+},
+"blind loyalist": {
+"mw": [
+"prison guard",
+"court executioner"
+],
+"mm": [
+"flogger",
+"prison camp guard"
+],
+"cw": [
+"inquisitor",
+"thrall overseer"
+],
+"cm": [
+"hangman",
+"tower jailer"
+]
+},
+"blood knight": {
+"mw": [
+"arena jailer",
+"prison camp commander"
+],
+"mm": [
+"thrall taker",
+"pit jailer"
+],
+"cw": [
+"headswoman",
+"runaway hunter"
+],
+"cm": [
+"monster jailer",
+"press-gang leader"
+]
+},
+"blunt": {
+"mw": [
+"interrogator",
+"chain-gang overseer"
+],
+"mm": [
+"headsman",
+"thrall market overseer"
+],
+"cw": [
+"hangwoman",
+"prison matron"
+],
+"cm": [
+"jailer",
+"thrall trainer"
+]
+},
+"boisterous bruiser": {
+"mw": [
+"pit jailer",
+"press-gang leader"
+],
+"mm": [
+"prison guard",
+"thrall taker"
+],
+"cw": [
+"galley overseer",
+"arena jailer"
+],
+"cm": [
+"dock overseer",
+"flogger"
+]
+},
+"born leader": {
+"mw": [
+"prison camp commander",
+"galley overseer"
+],
+"mm": [
+"prison warden",
+"thrall taker"
+],
+"cw": [
+"prison-ship warden",
+"mine overseer"
+],
+"cm": [
+"chain-gang overseer",
+"inquisitor"
+]
+},
+"braggart": {
+"mw": [
+"thief-taker",
+"press-gang leader"
+],
+"mm": [
+"runaway hunter",
+"headsman"
+],
+"cw": [
+"monster jailer",
+"thrall mistress"
+],
+"cm": [
+"thrall taker",
+"arena jailer"
+]
+},
+"brainwashed": {
+"mw": [
+"inquisitor",
+"prison camp guard"
+],
+"mm": [
+"court executioner",
+"house overseer"
+],
+"cw": [
+"thrall trainer",
+"temple jailer"
+],
+"cm": [
+"torturer",
+"mage jailer"
+]
+},
+"bully": {
+"mw": [
+"thrall overseer",
+"turnkey"
+],
+"mm": [
+"pit jailer",
+"press-gang leader"
+],
+"cw": [
+"prison matron",
+"flogger"
+],
+"cm": [
+"galley overseer",
+"prison guard"
+]
+},
+"by-the-book": {
+"mw": [
+"prison clerk",
+"hangwoman"
+],
+"mm": [
+"prison warden",
+"prisoner escort"
+],
+"cw": [
+"thrall market overseer",
+"turnkey"
+],
+"cm": [
+"court executioner",
+"workhouse master"
+]
+},
+"casanova": {
+"mw": [
+"prison-ship warden",
+"prisoner escort"
+],
+"mm": [
+"tower jailer",
+"thrall market overseer"
+],
+"cw": [
+"hostage keeper",
+"headswoman"
+],
+"cm": [
+"prison wagon driver",
+"thrall master"
+]
+},
+"chatterbox": {
+"mw": [
+"interrogator",
+"night jailer"
+],
+"mm": [
+"hangman",
+"prison wagon driver"
+],
+"cw": [
+"turnkey",
+"pillory keeper"
+],
+"cm": [
+"inquisitor",
+"thrall driver"
+]
+},
+"chuunibyou": {
+"mw": [
+"dungeon keeper",
+"curse executioner"
+],
+"mm": [
+"demon jailer",
+"witch hunter"
+],
+"cw": [
+"torturer",
+"night jailer"
+],
+"cm": [
+"headsman",
+"mage jailer"
+]
+},
+"chuunibyou hero": {
+"mw": [
+"monster jailer",
+"thief-taker"
+],
+"mm": [
+"mage jailer",
+"galley overseer"
+],
+"cw": [
+"demon jailer",
+"runaway hunter"
+],
+"cm": [
+"dungeon keeper",
+"prisoner escort"
+]
+},
+"chuunibyou villain": {
+"mw": [
+"torturer",
+"thrall mistress"
+],
+"mm": [
+"dungeon keeper",
+"executioner"
+],
+"cw": [
+"inquisitor",
+"monster jailer"
+],
+"cm": [
+"thrall master",
+"hangman"
+]
+},
+"cloudcuckoolander": {
+"mw": [
+"madhouse keeper",
+"executioner"
+],
+"mm": [
+"mage jailer",
+"pillory keeper"
+],
+"cw": [
+"temple jailer",
+"thrall driver"
+],
+"cm": [
+"night jailer",
+"chain-gang overseer"
+]
+},
+"consummate professional": {
+"mw": [
+"headswoman",
+"prisoner escort"
+],
+"mm": [
+"ransom collector",
+"prison-ship warden"
+],
+"cw": [
+"thrall trainer",
+"court executioner"
+],
+"cm": [
+"hangman",
+"runaway hunter"
+]
+},
+"control freak": {
+"mw": [
+"prison matron",
+"prison clerk"
+],
+"mm": [
+"thrall market overseer",
+"turnkey"
+],
+"cw": [
+"house overseer",
+"prison camp commander"
+],
+"cm": [
+"mine overseer",
+"hangman"
+]
+},
+"cool guy/girl": {
+"mw": [
+"runaway hunter",
+"headswoman"
+],
+"mm": [
+"thief-taker",
+"night jailer"
+],
+"cw": [
+"prison camp commander",
+"mage jailer"
+],
+"cm": [
+"arena jailer",
+"prison-ship warden"
+]
+},
+"country soul": {
+"mw": [
+"thrall pen keeper",
+"plantation overseer"
+],
+"mm": [
+"prison wagon driver",
+"hangman"
+],
+"cw": [
+"thrall driver",
+"pillory keeper"
+],
+"cm": [
+"quarry overseer",
+"prison guard"
+]
+},
+"coward": {
+"mw": [
+"monster jailer",
+"thrall overseer"
+],
+"mm": [
+"executioner",
+"pit jailer"
+],
+"cw": [
+"prison clerk",
+"prisoner escort"
+],
+"cm": [
+"thrall pen keeper",
+"night jailer"
+]
+},
+"crusader": {
+"mw": [
+"inquisitor",
+"prison camp commander"
+],
+"mm": [
+"demon jailer",
+"headsman"
+],
+"cw": [
+"temple jailer",
+"witch hunter"
+],
+"cm": [
+"army interrogator",
+"galley overseer"
+]
+},
+"crybaby": {
+"mw": [
+"executioner",
+"tower jailer"
+],
+"mm": [
+"torturer",
+"thrall pen keeper"
+],
+"cw": [
+"prison matron",
+"hangwoman"
+],
+"cm": [
+"flogger",
+"hostage keeper"
+]
+},
+"curmudgeon": {
+"mw": [
+"turnkey",
+"plantation overseer"
+],
+"mm": [
+"dungeon keeper",
+"hangman"
+],
+"cw": [
+"workhouse mistress",
+"interrogator"
+],
+"cm": [
+"pillory keeper",
+"quarry overseer"
+]
+},
+"cynic": {
+"mw": [
+"interrogator",
+"thrall market overseer"
+],
+"mm": [
+"prison warden",
+"runaway hunter"
+],
+"cw": [
+"thief-taker",
+"workhouse mistress"
+],
+"cm": [
+"thrall overseer",
+"hangman"
+]
+},
+"daddy": {
+"mm": [
+"prison warden",
+"headsman"
+],
+"cm": [
+"thrall master",
+"jailer"
+]
+},
+"dandere": {
+"mw": [
+"night jailer",
+"headswoman"
+],
+"mm": [
+"interrogator",
+"thrall pen keeper"
+],
+"cw": [
+"prison clerk",
+"thrall trainer"
+],
+"cm": [
+"tower jailer",
+"executioner"
+]
+},
+"deadpan snarker": {
+"mw": [
+"hangwoman",
+"prison clerk"
+],
+"mm": [
+"torturer",
+"prison wagon driver"
+],
+"cw": [
+"interrogator",
+"debtors' prison warden"
+],
+"cm": [
+"turnkey",
+"thrall market overseer"
+]
+},
+"death seeker": {
+"mw": [
+"demon jailer",
+"runaway hunter"
+],
+"mm": [
+"monster jailer",
+"hangman"
+],
+"cw": [
+"executioner",
+"mine overseer"
+],
+"cm": [
+"pit jailer",
+"prison camp guard"
+]
+},
+"delinquent": {
+"mw": [
+"flogger",
+"press-gang leader"
+],
+"mm": [
+"kidnapper",
+"dock overseer"
+],
+"cw": [
+"chain-gang overseer",
+"night jailer"
+],
+"cm": [
+"turnkey",
+"runaway hunter"
+]
+},
+"deredere": {
+"mw": [
+"jailer",
+"headswoman"
+],
+"mm": [
+"prisoner escort",
+"thrall trainer"
+],
+"cw": [
+"pillory keeper",
+"thrall pen keeper"
+],
+"cm": [
+"hangman",
+"prison wagon driver"
+]
+},
+"disciplinarian": {
+"mw": [
+"prison matron",
+"galley overseer"
+],
+"mm": [
+"prison camp commander",
+"thrall trainer"
+],
+"cw": [
+"flogger",
+"prison governess"
+],
+"cm": [
+"chain-gang overseer",
+"workhouse master"
+]
+},
+"doormat": {
+"mw": [
+"thrall mistress",
+"turnkey"
+],
+"mm": [
+"prison clerk",
+"dock overseer"
+],
+"cw": [
+"thrall pen keeper",
+"flogger"
+],
+"cm": [
+"thrall overseer",
+"prison guard"
+]
+},
+"drunkard": {
+"mw": [
+"night jailer",
+"thrall taker"
+],
+"mm": [
+"headsman",
+"jailer"
+],
+"cw": [
+"hangwoman",
+"dock overseer"
+],
+"cm": [
+"press-gang leader",
+"dungeon keeper"
+]
+},
+"dumb muscle": {
+"mw": [
+"pit jailer",
+"dock overseer"
+],
+"mm": [
+"flogger",
+"prison guard"
+],
+"cw": [
+"thrall taker",
+"turnkey"
+],
+"cm": [
+"headsman",
+"quarry overseer"
+]
+},
+"earnest rookie": {
+"mw": [
+"prison guard",
+"thief-taker"
+],
+"mm": [
+"hangman",
+"turnkey"
+],
+"cw": [
+"prison clerk",
+"galley overseer"
+],
+"cm": [
+"prisoner escort",
+"jailer"
+]
+},
+"empty one": {
+"mw": [
+"executioner",
+"thrall market overseer"
+],
+"mm": [
+"madhouse keeper",
+"tower jailer"
+],
+"cw": [
+"temple jailer",
+"headswoman"
+],
+"cm": [
+"torturer",
+"prisoner escort"
+]
+},
+"envious one": {
+"mw": [
+"tower jailer",
+"thrall overseer"
+],
+"mm": [
+"hangman",
+"prison camp guard"
+],
+"cw": [
+"court executioner",
+"thrall pen keeper"
+],
+"cm": [
+"thief-taker",
+"house overseer"
+]
+},
+"femme fatale": {
+"mw": [
+"interrogator",
+"thrall mistress"
+],
+"cw": [
+"thief-taker",
+"mage jailer"
+]
+},
+"flatterer": {
+"mw": [
+"hostage keeper",
+"torturer"
+],
+"mm": [
+"tower jailer",
+"thrall overseer"
+],
+"cw": [
+"court executioner",
+"thrall market overseer"
+],
+"cm": [
+"prison governor",
+"interrogator"
+]
+},
+"foodie": {
+"mw": [
+"tower jailer",
+"galley overseer"
+],
+"mm": [
+"workhouse master",
+"plantation overseer"
+],
+"cw": [
+"hostage keeper",
+"thrall pen keeper"
+],
+"cm": [
+"prison-ship warden",
+"thrall master"
+]
+},
+"free spirit": {
+"mw": [
+"turnkey",
+"thrall driver"
+],
+"mm": [
+"runaway hunter",
+"dungeon keeper"
+],
+"cw": [
+"prison wagon driver",
+"temple jailer"
+],
+"cm": [
+"prison camp guard",
+"prison warden"
+]
+},
+"freeloader": {
+"mw": [
+"debtors' prison warden",
+"thief-taker"
+],
+"mm": [
+"hostage keeper",
+"thrall overseer"
+],
+"cw": [
+"thrall mistress",
+"madhouse keeper"
+],
+"cm": [
+"house overseer",
+"prison wagon driver"
+]
+},
+"gambler": {
+"mw": [
+"dungeon keeper",
+"thrall taker"
+],
+"mm": [
+"ransom collector",
+"hangman"
+],
+"cw": [
+"thrall mistress",
+"arena jailer"
+],
+"cm": [
+"debtors' prison warden",
+"galley overseer"
+]
+},
+"genius": {
+"mw": [
+"interrogator",
+"mage jailer"
+],
+"mm": [
+"thief-taker",
+"prison governor"
+],
+"cw": [
+"inquisitor",
+"mine overseer"
+],
+"cm": [
+"prison clerk",
+"prison-ship warden"
+]
+},
+"genki": {
+"mw": [
+"runaway hunter",
+"press-gang leader"
+],
+"mm": [
+"galley overseer",
+"turnkey"
+],
+"cw": [
+"headswoman",
+"thrall trainer"
+],
+"cm": [
+"thrall driver",
+"prison camp guard"
+]
+},
+"gentle giant": {
+"mw": [
+"headswoman",
+"thrall pen keeper"
+],
+"mm": [
+"jailer",
+"executioner"
+],
+"cw": [
+"pit jailer",
+"thrall overseer"
+],
+"cm": [
+"torturer",
+"monster jailer"
+]
+},
+"gentleman": {
+"mm": [
+"inquisitor",
+"hostage keeper"
+],
+"cm": [
+"hangman",
+"prison governor"
+]
+},
+"glutton": {
+"mw": [
+"prison matron",
+"thrall pen keeper"
+],
+"mm": [
+"tower jailer",
+"chain-gang overseer"
+],
+"cw": [
+"dungeon keeper",
+"plantation overseer"
+],
+"cm": [
+"prison guard",
+"headsman"
+]
+},
+"grump": {
+"mw": [
+"dungeon keeper",
+"thrall driver"
+],
+"mm": [
+"turnkey",
+"quarry overseer"
+],
+"cw": [
+"dock overseer",
+"jailer"
+],
+"cm": [
+"hangman",
+"prison wagon driver"
+]
+},
+"gyaru": {
+"mw": [
+"prison guard",
+"thrall mistress"
+],
+"cw": [
+"house overseer",
+"thrall market overseer"
+]
+},
+"hajidere": {
+"mw": [
+"thrall trainer",
+"prison guard"
+],
+"mm": [
+"court executioner",
+"house overseer"
+],
+"cw": [
+"prisoner escort",
+"tower jailer"
+],
+"cm": [
+"thrall master",
+"prison clerk"
+]
+},
+"haunted veteran": {
+"mw": [
+"army interrogator",
+"prisoner escort"
+],
+"mm": [
+"prison camp guard",
+"headsman"
+],
+"cw": [
+"prison camp commander",
+"runaway hunter"
+],
+"cm": [
+"quarry overseer",
+"night jailer"
+]
+},
+"heartless sellsword": {
+"mw": [
+"thrall taker",
+"prisoner escort"
+],
+"mm": [
+"executioner",
+"runaway hunter"
+],
+"cw": [
+"kidnapper",
+"prison-ship warden"
+],
+"cm": [
+"press-gang leader",
+"mine overseer"
+]
+},
+"hero worshipper": {
+"mw": [
+"tower jailer",
+"headswoman"
+],
+"mm": [
+"thief-taker",
+"prison camp guard"
+],
+"cw": [
+"arena jailer",
+"inquisitor"
+],
+"cm": [
+"hostage keeper",
+"prisoner escort"
+]
+},
+"himbo": {
+"mm": [
+"arena jailer",
+"thrall trainer"
+],
+"cm": [
+"executioner",
+"prison guard"
+]
+},
+"himedere": {
+"mw": [
+"thrall mistress",
+"tower jailer"
+],
+"cw": [
+"prison governess",
+"plantation overseer"
+]
+},
+"hinedere": {
+"mw": [
+"inquisitor",
+"workhouse mistress"
+],
+"mm": [
+"thrall overseer",
+"hangman"
+],
+"cw": [
+"headswoman",
+"debtors' prison warden"
+],
+"cm": [
+"prison governor",
+"pit jailer"
+]
+},
+"honor-bound": {
+"mw": [
+"hostage keeper",
+"mage jailer"
+],
+"mm": [
+"temple jailer",
+"prisoner escort"
+],
+"cw": [
+"prison warden",
+"prison camp guard"
+],
+"cm": [
+"headsman",
+"thrall master"
+]
+},
+"hot-blooded": {
+"mw": [
+"thief-taker",
+"chain-gang overseer"
+],
+"mm": [
+"thrall taker",
+"prison guard"
+],
+"cw": [
+"galley overseer",
+"inquisitor"
+],
+"cm": [
+"arena jailer",
+"runaway hunter"
+]
+},
+"hothead": {
+"mw": [
+"pit jailer",
+"quarry overseer"
+],
+"mm": [
+"dock overseer",
+"prison guard"
+],
+"cw": [
+"thrall trainer",
+"prison-ship warden"
+],
+"cm": [
+"flogger",
+"press-gang leader"
+]
+},
+"ice queen/king": {
+"mw": [
+"prison governess",
+"headswoman"
+],
+"mm": [
+"court executioner",
+"thrall master"
+],
+"cw": [
+"thrall mistress",
+"interrogator"
+],
+"cm": [
+"prison warden",
+"inquisitor"
+]
+},
+"idealist": {
+"mw": [
+"prison warden",
+"thrall overseer"
+],
+"mm": [
+"jailer",
+"inquisitor"
+],
+"cw": [
+"workhouse mistress",
+"hangwoman"
+],
+"cm": [
+"prison governor",
+"chain-gang overseer"
+]
+},
+"innocent": {
+"mw": [
+"dungeon keeper",
+"prison clerk"
+],
+"mm": [
+"prison guard",
+"thief-taker"
+],
+"cw": [
+"thrall pen keeper",
+"turnkey"
+],
+"cm": [
+"pillory keeper",
+"house overseer"
+]
+},
+"inudere": {
+"mw": [
+"runaway hunter",
+"turnkey"
+],
+"mm": [
+"thrall overseer",
+"night jailer"
+],
+"cw": [
+"prison guard",
+"thrall trainer"
+],
+"cm": [
+"tower jailer",
+"prisoner escort"
+]
+},
+"jaded": {
+"mw": [
+"pillory keeper",
+"prison-ship warden"
+],
+"mm": [
+"thrall market overseer",
+"headsman"
+],
+"cw": [
+"thrall mistress",
+"hangwoman"
+],
+"cm": [
+"inquisitor",
+"jailer"
+]
+},
+"jerk": {
+"mw": [
+"jailer",
+"dock overseer"
+],
+"mm": [
+"debtors' prison warden",
+"quarry overseer"
+],
+"cw": [
+"thrall overseer",
+"prison matron"
+],
+"cm": [
+"turnkey",
+"flogger"
+]
+},
+"joker": {
+"mw": [
+"dungeon keeper",
+"hangwoman"
+],
+"mm": [
+"madhouse keeper",
+"chain-gang overseer"
+],
+"cw": [
+"pillory keeper",
+"demon jailer"
+],
+"cm": [
+"arena jailer",
+"interrogator"
+]
+},
+"kamidere": {
+"mw": [
+"thrall mistress",
+"court executioner"
+],
+"mm": [
+"prison governor",
+"temple jailer"
+],
+"cw": [
+"demon jailer",
+"galley overseer"
+],
+"cm": [
+"inquisitor",
+"thrall market overseer"
+]
+},
+"kanedere": {
+"mw": [
+"ransom collector",
+"thrall market overseer"
+],
+"mm": [
+"hostage keeper",
+"press-gang leader"
+],
+"cw": [
+"debtors' prison warden",
+"plantation overseer"
+],
+"cm": [
+"thrall master",
+"turnkey"
+]
+},
+"kekkondere": {
+"mw": [
+"jailer",
+"thief-taker"
+],
+"mm": [
+"tower jailer",
+"thrall overseer"
+],
+"cw": [
+"headswoman",
+"hostage keeper"
+],
+"cm": [
+"house overseer",
+"thrall taker"
+]
+},
+"klutz": {
+"mw": [
+"executioner",
+"turnkey"
+],
+"mm": [
+"thrall pen keeper",
+"prison wagon driver"
+],
+"cw": [
+"prison guard",
+"brander"
+],
+"cm": [
+"hangman",
+"galley overseer"
+]
+},
+"knight in shining armor": {
+"mw": [
+"tower jailer",
+"thief-taker"
+],
+"mm": [
+"prison warden",
+"arena jailer"
+],
+"cw": [
+"demon jailer",
+"headswoman"
+],
+"cm": [
+"prisoner escort",
+"thrall overseer"
+]
+},
+"knight templar": {
+"mw": [
+"inquisitor",
+"prison warden"
+],
+"mm": [
+"executioner",
+"temple jailer"
+],
+"cw": [
+"witch hunter",
+"torturer"
+],
+"cm": [
+"mage jailer",
+"hangman"
+]
+},
+"know-it-all": {
+"mw": [
+"interrogator",
+"mine overseer"
+],
+"mm": [
+"headsman",
+"prison clerk"
+],
+"cw": [
+"turnkey",
+"thrall trainer"
+],
+"cm": [
+"torturer",
+"prison-ship warden"
+]
+},
+"kuudere": {
+"mw": [
+"executioner",
+"night jailer"
+],
+"mm": [
+"interrogator",
+"thrall overseer"
+],
+"cw": [
+"prison warden",
+"prisoner escort"
+],
+"cm": [
+"tower jailer",
+"runaway hunter"
+]
+},
+"laid-back": {
+"mw": [
+"jailer",
+"galley overseer"
+],
+"mm": [
+"night jailer",
+"thrall taker"
+],
+"cw": [
+"plantation overseer",
+"debtors' prison warden"
+],
+"cm": [
+"prison wagon driver",
+"headsman"
+]
+},
+"lecher": {
+"mw": [
+"prison matron",
+"thrall market overseer"
+],
+"mm": [
+"thrall master",
+"pillory keeper"
+],
+"cw": [
+"arena jailer",
+"galley overseer"
+],
+"cm": [
+"turnkey",
+"thrall trainer"
+]
+},
+"lone wolf": {
+"mw": [
+"runaway hunter",
+"tower jailer"
+],
+"mm": [
+"headsman",
+"night jailer"
+],
+"cw": [
+"thief-taker",
+"pit jailer"
+],
+"cm": [
+"hangman",
+"prison camp guard"
+]
+},
+"loose cannon": {
+"mw": [
+"press-gang leader",
+"demon jailer"
+],
+"mm": [
+"dock overseer",
+"prison warden"
+],
+"cw": [
+"flogger",
+"thrall driver"
+],
+"cm": [
+"monster jailer",
+"thrall taker"
+]
+},
+"loyal retainer": {
+"mw": [
+"court executioner",
+"hostage keeper"
+],
+"mm": [
+"dungeon keeper",
+"house overseer"
+],
+"cw": [
+"tower jailer",
+"interrogator"
+],
+"cm": [
+"flogger",
+"prisoner escort"
+]
+},
+"lusty": {
+"mw": [
+"thrall mistress",
+"headswoman"
+],
+"mm": [
+"galley overseer",
+"thrall auctioneer"
+],
+"cw": [
+"dock overseer",
+"prison matron"
+],
+"cm": [
+"thrall trainer",
+"hangman"
+]
+},
+"mad scientist": {
+"mw": [
+"torturer",
+"madhouse keeper"
+],
+"mm": [
+"monster jailer",
+"curse executioner"
+],
+"cw": [
+"interrogator",
+"mage jailer"
+],
+"cm": [
+"dungeon keeper",
+"mine overseer"
+]
+},
+"manipulator": {
+"mw": [
+"prison warden",
+"interrogator"
+],
+"mm": [
+"inquisitor",
+"thrall trainer"
+],
+"cw": [
+"hostage keeper",
+"thrall mistress"
+],
+"cm": [
+"ransom collector",
+"thief-taker"
+]
+},
+"masochist": {
+"mw": [
+"flogger",
+"mine overseer"
+],
+"mm": [
+"pit jailer",
+"thrall master"
+],
+"cw": [
+"torturer",
+"chain-gang overseer"
+],
+"cm": [
+"quarry overseer",
+"monster jailer"
+]
+},
+"mercenary professional": {
+"mw": [
+"prison camp guard",
+"headswoman"
+],
+"mm": [
+"thrall taker",
+"hostage keeper"
+],
+"cw": [
+"runaway hunter",
+"army interrogator"
+],
+"cm": [
+"executioner",
+"prisoner escort"
+]
+},
+"miser": {
+"mw": [
+"debtors' prison warden",
+"hangwoman"
+],
+"mm": [
+"thrall market overseer",
+"prison clerk"
+],
+"cw": [
+"workhouse mistress",
+"ransom collector"
+],
+"cm": [
+"prison warden",
+"plantation overseer"
+]
+},
+"mood swinger": {
+"mw": [
+"thrall overseer",
+"pillory keeper"
+],
+"mm": [
+"interrogator",
+"galley overseer"
+],
+"cw": [
+"madhouse keeper",
+"thrall taker"
+],
+"cm": [
+"press-gang leader",
+"prison camp guard"
+]
+},
+"mysterious": {
+"mw": [
+"temple jailer",
+"thief-taker"
+],
+"mm": [
+"headsman",
+"mage jailer"
+],
+"cw": [
+"curse executioner",
+"prison-ship warden"
+],
+"cm": [
+"night jailer",
+"inquisitor"
+]
+},
+"narcissist": {
+"mw": [
+"headswoman",
+"thrall trainer"
+],
+"mm": [
+"court executioner",
+"arena jailer"
+],
+"cw": [
+"thrall mistress",
+"prison warden"
+],
+"cm": [
+"prison governor",
+"thrall market overseer"
+]
+},
+"nemuidere": {
+"mw": [
+"night jailer",
+"madhouse keeper"
+],
+"mm": [
+"turnkey",
+"pillory keeper"
+],
+"cw": [
+"prison wagon driver",
+"hangwoman"
+],
+"cm": [
+"galley overseer",
+"tower jailer"
+]
+},
+"nerd": {
+"mw": [
+"prison clerk",
+"demon jailer"
+],
+"mm": [
+"monster jailer",
+"hangman"
+],
+"cw": [
+"mage jailer",
+"headswoman"
+],
+"cm": [
+"turnkey",
+"inquisitor"
+]
+},
+"nervous wreck": {
+"mw": [
+"jailer",
+"prison clerk"
+],
+"mm": [
+"demon jailer",
+"chain-gang overseer"
+],
+"cw": [
+"night jailer",
+"executioner"
+],
+"cm": [
+"prison-ship warden",
+"arena jailer"
+]
+},
+"nice guy/girl": {
+"mw": [
+"torturer",
+"workhouse mistress"
+],
+"mm": [
+"jailer",
+"thrall driver"
+],
+"cw": [
+"thrall overseer",
+"hangwoman"
+],
+"cm": [
+"thrall pen keeper",
+"executioner"
+]
+},
+"obsessive": {
+"mw": [
+"runaway hunter",
+"dungeon keeper"
+],
+"mm": [
+"mage jailer",
+"torturer"
+],
+"cw": [
+"inquisitor",
+"prison clerk"
+],
+"cm": [
+"hangman",
+"thrall trainer"
+]
+},
+"ojou-sama": {
+"mw": [
+"prison governess",
+"thrall mistress"
+],
+"cw": [
+"prison camp commander",
+"plantation overseer"
+]
+},
+"old hand": {
+"mw": [
+"prison guard",
+"headswoman"
+],
+"mm": [
+"turnkey",
+"thrall overseer"
+],
+"cw": [
+"workhouse mistress",
+"runaway hunter"
+],
+"cm": [
+"hangman",
+"mine overseer"
+]
+},
+"onee-san": {
+"mw": [
+"prison matron",
+"thrall trainer"
+],
+"cw": [
+"thrall mistress",
+"jailer"
+]
+},
+"opportunist": {
+"mw": [
+"thrall taker",
+"debtors' prison warden"
+],
+"mm": [
+"thief-taker",
+"prison clerk"
+],
+"cw": [
+"thrall market overseer",
+"kidnapper"
+],
+"cm": [
+"hostage keeper",
+"press-gang leader"
+]
+},
+"outsider": {
+"mw": [
+"demon jailer",
+"thrall driver"
+],
+"mm": [
+"temple jailer",
+"headsman"
+],
+"cw": [
+"hangwoman",
+"thrall overseer"
+],
+"cm": [
+"inquisitor",
+"dock overseer"
+]
+},
+"paper tiger": {
+"mw": [
+"galley overseer",
+"flogger"
+],
+"mm": [
+"pit jailer",
+"thrall master"
+],
+"cw": [
+"chain-gang overseer",
+"arena jailer"
+],
+"cm": [
+"quarry overseer",
+"prison camp commander"
+]
+},
+"paranoid": {
+"mw": [
+"turnkey",
+"inquisitor"
+],
+"mm": [
+"prison warden",
+"prisoner escort"
+],
+"cw": [
+"tower jailer",
+"thrall overseer"
+],
+"cm": [
+"mage jailer",
+"thrall driver"
+]
+},
+"penitent": {
+"mw": [
+"thrall taker",
+"executioner"
+],
+"mm": [
+"torturer",
+"galley overseer"
+],
+"cw": [
+"inquisitor",
+"brander"
+],
+"cm": [
+"headsman",
+"workhouse master"
+]
+},
+"perfectionist": {
+"mw": [
+"headswoman",
+"thrall trainer"
+],
+"mm": [
+"hangman",
+"prison warden"
+],
+"cw": [
+"court executioner",
+"house overseer"
+],
+"cm": [
+"torturer",
+"turnkey"
+]
+},
+"proud warrior": {
+"mw": [
+"arena jailer",
+"headswoman"
+],
+"mm": [
+"thrall taker",
+"prison camp commander"
+],
+"cw": [
+"runaway hunter",
+"demon jailer"
+],
+"cm": [
+"quarry overseer",
+"hostage keeper"
+]
+},
+"psycho": {
+"mw": [
+"torturer",
+"thrall driver"
+],
+"mm": [
+"executioner",
+"dungeon keeper"
+],
+"cw": [
+"madhouse keeper",
+"headswoman"
+],
+"cm": [
+"interrogator",
+"thrall taker"
+]
+},
+"queen bee": {
+"mw": [
+"prison matron",
+"thrall market overseer"
+],
+"cw": [
+"thrall mistress",
+"prison-ship warden"
+]
+},
+"recluse": {
+"mw": [
+"tower jailer",
+"hangwoman"
+],
+"mm": [
+"dungeon keeper",
+"inquisitor"
+],
+"cw": [
+"night jailer",
+"curse executioner"
+],
+"cm": [
+"headsman",
+"prison clerk"
+]
+},
+"reformed villain": {
+"mw": [
+"thrall mistress",
+"inquisitor"
+],
+"mm": [
+"torturer",
+"thrall taker"
+],
+"cw": [
+"prison warden",
+"demon jailer"
+],
+"cm": [
+"thrall master",
+"flogger"
+]
+},
+"reluctant hero": {
+"mw": [
+"house overseer",
+"prisoner escort"
+],
+"mm": [
+"hangman",
+"thief-taker"
+],
+"cw": [
+"prison guard",
+"plantation overseer"
+],
+"cm": [
+"prison-ship warden",
+"monster jailer"
+]
+},
+"rival": {
+"mw": [
+"thief-taker",
+"chain-gang overseer"
+],
+"mm": [
+"headsman",
+"galley overseer"
+],
+"cw": [
+"arena jailer",
+"thrall trainer"
+],
+"cm": [
+"runaway hunter",
+"press-gang leader"
+]
+},
+"rogue": {
+"mw": [
+"turnkey",
+"thief-taker"
+],
+"mm": [
+"debtors' prison warden",
+"thrall taker"
+],
+"cw": [
+"kidnapper",
+"dock overseer"
+],
+"cm": [
+"pillory keeper",
+"hangman"
+]
+},
+"rookie": {
+"mw": [
+"torturer",
+"thrall pen keeper"
+],
+"mm": [
+"dock overseer",
+"jailer"
+],
+"cw": [
+"thrall overseer",
+"turnkey"
+],
+"cm": [
+"prison camp guard",
+"prison wagon driver"
+]
+},
+"ruthless pragmatist": {
+"mw": [
+"prison camp commander",
+"interrogator"
+],
+"mm": [
+"mine overseer",
+"hangman"
+],
+"cw": [
+"thrall taker",
+"prison warden"
+],
+"cm": [
+"galley overseer",
+"torturer"
+]
+},
+"sadist": {
+"mw": [
+"thrall trainer",
+"torturer"
+],
+"mm": [
+"flogger",
+"dungeon keeper"
+],
+"cw": [
+"interrogator",
+"pillory keeper"
+],
+"cm": [
+"thrall overseer",
+"executioner"
+]
+},
+"saint": {
+"mw": [
+"jailer",
+"inquisitor"
+],
+"mm": [
+"thrall master",
+"hangman"
+],
+"cw": [
+"executioner",
+"madhouse keeper"
+],
+"cm": [
+"temple jailer",
+"chain-gang overseer"
+]
+},
+"scary softie": {
+"mw": [
+"dungeon keeper",
+"headswoman"
+],
+"mm": [
+"torturer",
+"thrall pen keeper"
+],
+"cw": [
+"pit jailer",
+"workhouse mistress"
+],
+"cm": [
+"executioner",
+"jailer"
+]
+},
+"schemer": {
+"mw": [
+"inquisitor",
+"hostage keeper"
+],
+"mm": [
+"prison governor",
+"thief-taker"
+],
+"cw": [
+"interrogator",
+"thrall market overseer"
+],
+"cm": [
+"tower jailer",
+"thrall master"
+]
+},
+"secret pervert": {
+"mw": [
+"prison matron",
+"inquisitor"
+],
+"mm": [
+"thrall trainer",
+"court executioner"
+],
+"cw": [
+"thrall mistress",
+"prison clerk"
+],
+"cm": [
+"dungeon keeper",
+"interrogator"
+]
+},
+"shameless flirt": {
+"mw": [
+"house overseer",
+"interrogator"
+],
+"mm": [
+"prisoner escort",
+"thrall market overseer"
+],
+"cw": [
+"prison guard",
+"hangwoman"
+],
+"cm": [
+"hostage keeper",
+"galley overseer"
+]
+},
+"showman": {
+"mw": [
+"executioner",
+"arena jailer"
+],
+"mm": [
+"hangman",
+"thrall market overseer"
+],
+"cw": [
+"headswoman",
+"thrall mistress"
+],
+"cm": [
+"pillory keeper",
+"thief-taker"
+]
+},
+"shrinking violet": {
+"mw": [
+"prison clerk",
+"chain-gang overseer"
+],
+"mm": [
+"night jailer",
+"hangman"
+],
+"cw": [
+"house overseer",
+"thrall pen keeper"
+],
+"cm": [
+"turnkey",
+"headsman"
+]
+},
+"shundere": {
+"mw": [
+"night jailer",
+"thrall overseer"
+],
+"mm": [
+"tower jailer",
+"thrall pen keeper"
+],
+"cw": [
+"jailer",
+"prison wagon driver"
+],
+"cm": [
+"prison camp guard",
+"pillory keeper"
+]
+},
+"silent protector": {
+"mw": [
+"prison guard",
+"thrall driver"
+],
+"mm": [
+"headsman",
+"thrall pen keeper"
+],
+"cw": [
+"night jailer",
+"court executioner"
+],
+"cm": [
+"prison-ship warden",
+"runaway hunter"
+]
+},
+"slacker": {
+"mw": [
+"chain-gang overseer",
+"turnkey"
+],
+"mm": [
+"prison guard",
+"thrall pen keeper"
+],
+"cw": [
+"plantation overseer",
+"tower jailer"
+],
+"cm": [
+"mine overseer",
+"night jailer"
+]
+},
+"smooth talker": {
+"mw": [
+"interrogator",
+"press-gang leader"
+],
+"mm": [
+"hostage keeper",
+"inquisitor"
+],
+"cw": [
+"ransom collector",
+"thrall market overseer"
+],
+"cm": [
+"prison warden",
+"thrall taker"
+]
+},
+"smug": {
+"mw": [
+"inquisitor",
+"thrall mistress"
+],
+"mm": [
+"mage jailer",
+"dungeon keeper"
+],
+"cw": [
+"turnkey",
+"prison camp commander"
+],
+"cm": [
+"court executioner",
+"prison governor"
+]
+},
+"smug tease": {
+"mw": [
+"thrall trainer",
+"prison governess"
+],
+"mm": [
+"thrall master",
+"pillory keeper"
+],
+"cw": [
+"torturer",
+"prison guard"
+],
+"cm": [
+"dungeon keeper",
+"thief-taker"
+]
+},
+"snob": {
+"mw": [
+"court executioner",
+"house overseer"
+],
+"mm": [
+"tower jailer",
+"thrall market overseer"
+],
+"cw": [
+"prison governess",
+"inquisitor"
+],
+"cm": [
+"headsman",
+"debtors' prison warden"
+]
+},
+"soft-hearted sellsword": {
+"mw": [
+"madhouse keeper",
+"prison camp guard"
+],
+"mm": [
+"prisoner escort",
+"thrall overseer"
+],
+"cw": [
+"thrall taker",
+"jailer"
+],
+"cm": [
+"debtors' prison warden",
+"hostage keeper"
+]
+},
+"sourpuss": {
+"mw": [
+"prison warden",
+"hangwoman"
+],
+"mm": [
+"temple jailer",
+"galley overseer"
+],
+"cw": [
+"workhouse mistress",
+"inquisitor"
+],
+"cm": [
+"debtors' prison warden",
+"dock overseer"
+]
+},
+"spendthrift": {
+"mw": [
+"thrall mistress",
+"thief-taker"
+],
+"mm": [
+"headsman",
+"press-gang leader"
+],
+"cw": [
+"debtors' prison warden",
+"thrall taker"
+],
+"cm": [
+"thrall market overseer",
+"kidnapper"
+]
+},
+"spoiled rich": {
+"mw": [
+"thrall mistress",
+"prison clerk"
+],
+"mm": [
+"prison governor",
+"chain-gang overseer"
+],
+"cw": [
+"plantation overseer",
+"thrall auctioneer"
+],
+"cm": [
+"thrall master",
+"workhouse master"
+]
+},
+"stepford smiler": {
+"mw": [
+"prison matron",
+"executioner"
+],
+"mm": [
+"torturer",
+"prison-ship warden"
+],
+"cw": [
+"thrall trainer",
+"hangwoman"
+],
+"cm": [
+"jailer",
+"thrall market overseer"
+]
+},
+"superstitious": {
+"mw": [
+"curse executioner",
+"prison guard"
+],
+"mm": [
+"hangman",
+"mine overseer"
+],
+"cw": [
+"dungeon keeper",
+"galley overseer"
+],
+"cm": [
+"mage jailer",
+"headsman"
+]
+},
+"sweetheart": {
+"mw": [
+"thrall overseer",
+"jailer"
+],
+"mm": [
+"executioner",
+"prison wagon driver"
+],
+"cw": [
+"thrall pen keeper",
+"interrogator"
+],
+"cm": [
+"dungeon keeper",
+"flogger"
+]
+},
+"team mom/dad": {
+"mw": [
+"prison matron",
+"chain-gang overseer"
+],
+"mm": [
+"galley overseer",
+"jailer"
+],
+"cw": [
+"headswoman",
+"thrall pen keeper"
+],
+"cm": [
+"workhouse master",
+"thrall driver"
+]
+},
+"tease": {
+"mw": [
+"prison guard",
+"pillory keeper"
+],
+"mm": [
+"turnkey",
+"thrall trainer"
+],
+"cw": [
+"prison governess",
+"thrall overseer"
+],
+"cm": [
+"interrogator",
+"galley overseer"
+]
+},
+"the reliable one": {
+"mw": [
+"prison-ship warden",
+"quarry overseer"
+],
+"mm": [
+"prison guard",
+"dock overseer"
+],
+"cw": [
+"prisoner escort",
+"jailer"
+],
+"cm": [
+"hangman",
+"thrall overseer"
+]
+},
+"the stoic": {
+"mw": [
+"headswoman",
+"quarry overseer"
+],
+"mm": [
+"mage jailer",
+"prison camp guard"
+],
+"cw": [
+"executioner",
+"thrall driver"
+],
+"cm": [
+"prison warden",
+"galley overseer"
+]
+},
+"thrill-seeker": {
+"mw": [
+"monster jailer",
+"runaway hunter"
+],
+"mm": [
+"thrall taker",
+"demon jailer"
+],
+"cw": [
+"thief-taker",
+"prison-ship warden"
+],
+"cm": [
+"pit jailer",
+"press-gang leader"
+]
+},
+"tomboy": {
+"mw": [
+"runaway hunter",
+"pit jailer"
+],
+"cw": [
+"galley overseer",
+"prison guard"
+]
+},
+"tough survivor": {
+"mw": [
+"mine overseer",
+"thief-taker"
+],
+"mm": [
+"runaway hunter",
+"prison-ship warden"
+],
+"cw": [
+"prison camp guard",
+"thrall taker"
+],
+"cm": [
+"galley overseer",
+"workhouse master"
+]
+},
+"trickster": {
+"mw": [
+"dungeon keeper",
+"thrall market overseer"
+],
+"mm": [
+"pillory keeper",
+"hangman"
+],
+"cw": [
+"turnkey",
+"thrall trainer"
+],
+"cm": [
+"madhouse keeper",
+"prison wagon driver"
+]
+},
+"tsundere": {
+"mw": [
+"thrall mistress",
+"prison guard"
+],
+"mm": [
+"dungeon keeper",
+"runaway hunter"
+],
+"cw": [
+"house overseer",
+"interrogator"
+],
+"cm": [
+"prison camp guard",
+"thrall overseer"
+]
+},
+"two-faced": {
+"mw": [
+"interrogator",
+"prison matron"
+],
+"mm": [
+"thrall market overseer",
+"inquisitor"
+],
+"cw": [
+"thrall overseer",
+"hostage keeper"
+],
+"cm": [
+"tower jailer",
+"kidnapper"
+]
+},
+"vengeful": {
+"mw": [
+"thief-taker",
+"executioner"
+],
+"mm": [
+"inquisitor",
+"press-gang leader"
+],
+"cw": [
+"torturer",
+"runaway hunter"
+],
+"cm": [
+"headsman",
+"prison camp commander"
+]
+},
+"wild barbarian": {
+"mw": [
+"thrall taker",
+"flogger"
+],
+"mm": [
+"headsman",
+"thrall trainer"
+],
+"cw": [
+"monster jailer",
+"chain-gang overseer"
+],
+"cm": [
+"thrall driver",
+"prison warden"
+]
+},
+"workaholic": {
+"mw": [
+"prison warden",
+"mine overseer"
+],
+"mm": [
+"prison clerk",
+"dock overseer"
+],
+"cw": [
+"hangwoman",
+"chain-gang overseer"
+],
+"cm": [
+"turnkey",
+"plantation overseer"
+]
+},
+"yamato nadeshiko": {
+"mw": [
+"tower jailer",
+"headswoman"
+],
+"cw": [
+"hostage keeper",
+"thrall trainer"
+]
+},
+"yandere": {
+"mw": [
+"jailer",
+"runaway hunter"
+],
+"mm": [
+"dungeon keeper",
+"thrall trainer"
+],
+"cw": [
+"tower jailer",
+"torturer"
+],
+"cm": [
+"thrall master",
+"kidnapper"
+]
+},
+"yottadere": {
+"mw": [
+"prison guard",
+"galley overseer"
+],
+"mm": [
+"jailer",
+"press-gang leader"
+],
+"cw": [
+"prison matron",
+"thrall driver"
+],
+"cm": [
+"night jailer",
+"thrall taker"
+]
+},
+"zealot": {
+"mw": [
+"temple jailer",
+"torturer"
+],
+"mm": [
+"inquisitor",
+"galley overseer"
+],
+"cw": [
+"prison warden",
+"headswoman"
+],
+"cm": [
+"demon jailer",
+"interrogator"
+]
+},
+"zen master": {
+"mw": [
+"executioner",
+"jailer"
+],
+"mm": [
+"quarry overseer",
+"tower jailer"
+],
+"cw": [
+"hangwoman",
+"thrall trainer"
+],
+"cm": [
+"temple jailer",
+"thrall overseer"
+]
+}
+}

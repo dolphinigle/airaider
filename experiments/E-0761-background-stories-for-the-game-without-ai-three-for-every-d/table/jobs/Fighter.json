@@ -1,0 +1,2852 @@
+{
+"aesthete": {
+"mw": [
+"sword dancer",
+"disc thrower"
+],
+"mm": [
+"show fencer",
+"mud wrestler"
+],
+"cw": [
+"fencing mistress",
+"arena queen"
+],
+"cm": [
+"bullfighter",
+"javelin thrower"
+]
+},
+"affably evil": {
+"mw": [
+"pit mistress",
+"knife thrower"
+],
+"mm": [
+"hired duelist",
+"wrestling teacher"
+],
+"cw": [
+"pistol duelist",
+"arena mage"
+],
+"cm": [
+"dart thrower",
+"fight referee"
+]
+},
+"airhead": {
+"mw": [
+"javelin thrower",
+"show wrestler"
+],
+"mm": [
+"net fighter",
+"tournament archer"
+],
+"cw": [
+"charioteer",
+"sparring partner"
+],
+"cm": [
+"axe thrower",
+"mud wrestler"
+]
+},
+"aloof prince": {
+"mm": [
+"fencing master",
+"arena champion"
+],
+"cm": [
+"duelist",
+"tournament archer"
+]
+},
+"ambitious": {
+"mw": [
+"prizefighter",
+"royal champion"
+],
+"mm": [
+"pit fighter",
+"pistol duelist"
+],
+"cw": [
+"village champion",
+"fencing mistress"
+],
+"cm": [
+"pit master",
+"jouster"
+]
+},
+"ancient one": {
+"mw": [
+"martial arts teacher",
+"spear thrower"
+],
+"mm": [
+"drunken master",
+"clan champion"
+],
+"cw": [
+"arena mage",
+"stone thrower"
+],
+"cm": [
+"wrestler",
+"weapons teacher"
+]
+},
+"bad boy": {
+"mm": [
+"pistol duelist",
+"pit fighter"
+],
+"cm": [
+"knife thrower",
+"prizefighter"
+]
+},
+"bard": {
+"mw": [
+"sword dancer",
+"slinger"
+],
+"mm": [
+"stick fighter",
+"arena champion"
+],
+"cw": [
+"show wrestler",
+"duelist"
+],
+"cm": [
+"berserker",
+"show fencer"
+]
+},
+"beast friend": {
+"mw": [
+"bullfighter",
+"martial artist"
+],
+"mm": [
+"bear wrestler",
+"charioteer"
+],
+"cw": [
+"beast fighter",
+"archery teacher"
+],
+"cm": [
+"mounted gladiator",
+"axe thrower"
+]
+},
+"berserker": {
+"mw": [
+"berserker",
+"fencing mistress"
+],
+"mm": [
+"gladiator",
+"sparring partner"
+],
+"cw": [
+"pit fighter",
+"axe thrower"
+],
+"cm": [
+"clan champion",
+"boxing teacher"
+]
+},
+"big brother": {
+"mm": [
+"wrestling teacher",
+"snowball fighter"
+],
+"cm": [
+"boxer",
+"pit trainer"
+]
+},
+"bimbo": {
+"mw": [
+"show wrestler",
+"javelin thrower"
+],
+"cw": [
+"arena queen",
+"archery teacher"
+]
+},
+"blind loyalist": {
+"mw": [
+"royal champion",
+"sparring partner"
+],
+"mm": [
+"trial champion",
+"staff fighter"
+],
+"cw": [
+"shield fighter",
+"duelist's second"
+],
+"cm": [
+"berserker",
+"hired duelist"
+]
+},
+"blood knight": {
+"mw": [
+"duelist",
+"beast fighter"
+],
+"mm": [
+"pit fighter",
+"trial champion"
+],
+"cw": [
+"berserker",
+"kickboxer"
+],
+"cm": [
+"arena champion",
+"knife fighter"
+]
+},
+"blunt": {
+"mw": [
+"pit trainer",
+"trial champion"
+],
+"mm": [
+"boxer",
+"fencing master"
+],
+"cw": [
+"hammer thrower",
+"fight referee"
+],
+"cm": [
+"show wrestler",
+"stick fighter"
+]
+},
+"boisterous bruiser": {
+"mw": [
+"wrestler",
+"axe thrower"
+],
+"mm": [
+"prizefighter",
+"hammer fighter"
+],
+"cw": [
+"arm wrestler",
+"gladiator"
+],
+"cm": [
+"drunken master",
+"stone thrower"
+]
+},
+"born leader": {
+"mw": [
+"gladiator",
+"clan champion"
+],
+"mm": [
+"pit trainer",
+"charioteer"
+],
+"cw": [
+"martial arts teacher",
+"arena queen"
+],
+"cm": [
+"shield fighter",
+"wrestling teacher"
+]
+},
+"braggart": {
+"mw": [
+"pistol duelist",
+"bear wrestler"
+],
+"mm": [
+"bullfighter",
+"arena champion"
+],
+"cw": [
+"knife thrower",
+"prizefighter"
+],
+"cm": [
+"duelist",
+"beast fighter"
+]
+},
+"brainwashed": {
+"mw": [
+"arena queen",
+"masked wrestler"
+],
+"mm": [
+"berserker",
+"show fencer"
+],
+"cw": [
+"martial artist",
+"royal champion"
+],
+"cm": [
+"pit fighter",
+"arena archer"
+]
+},
+"bully": {
+"mw": [
+"pit trainer",
+"kickboxer"
+],
+"mm": [
+"wrestler",
+"whip fighter"
+],
+"cw": [
+"pit mistress",
+"stone thrower"
+],
+"cm": [
+"boxer",
+"weapons teacher"
+]
+},
+"by-the-book": {
+"mw": [
+"fight referee",
+"tournament archer"
+],
+"mm": [
+"duelist's second",
+"boxing teacher"
+],
+"cw": [
+"fencing mistress",
+"sumo wrestler"
+],
+"cm": [
+"trial champion",
+"net fighter"
+]
+},
+"casanova": {
+"mw": [
+"duelist",
+"charioteer"
+],
+"mm": [
+"bullfighter",
+"fencing master"
+],
+"cw": [
+"knife thrower",
+"show wrestler"
+],
+"cm": [
+"pistol duelist",
+"jouster"
+]
+},
+"chatterbox": {
+"mw": [
+"sparring partner",
+"tournament archer"
+],
+"mm": [
+"fairground boxer",
+"archery teacher"
+],
+"cw": [
+"net fighter",
+"fencing mistress"
+],
+"cm": [
+"pit trainer",
+"fight referee"
+]
+},
+"chuunibyou": {
+"mw": [
+"arena mage",
+"stick fighter"
+],
+"mm": [
+"masked wrestler",
+"duelist"
+],
+"cw": [
+"martial artist",
+"dart thrower"
+],
+"cm": [
+"sword dancer",
+"sparring partner"
+]
+},
+"chuunibyou hero": {
+"mw": [
+"masked avenger",
+"spear thrower"
+],
+"mm": [
+"jouster",
+"martial artist"
+],
+"cw": [
+"trial champion",
+"slinger"
+],
+"cm": [
+"gladiator",
+"village champion"
+]
+},
+"chuunibyou villain": {
+"mw": [
+"show wrestler",
+"duelist"
+],
+"mm": [
+"arena mage",
+"pit master"
+],
+"cw": [
+"masked wrestler",
+"whip fighter"
+],
+"cm": [
+"show fencer",
+"berserker"
+]
+},
+"cloudcuckoolander": {
+"mw": [
+"drunken master",
+"disc thrower"
+],
+"mm": [
+"kite fighter",
+"horseshoe thrower"
+],
+"cw": [
+"snowball fighter",
+"pistol duelist"
+],
+"cm": [
+"martial artist",
+"stone thrower"
+]
+},
+"consummate professional": {
+"mw": [
+"hired duelist",
+"boxing teacher"
+],
+"mm": [
+"knife thrower",
+"fight referee"
+],
+"cw": [
+"pit trainer",
+"crossbow champion"
+],
+"cm": [
+"fencing master",
+"prizefighter"
+]
+},
+"control freak": {
+"mw": [
+"pit mistress",
+"fencing mistress"
+],
+"mm": [
+"weapons teacher",
+"tournament archer"
+],
+"cw": [
+"knife thrower",
+"martial arts teacher"
+],
+"cm": [
+"charioteer",
+"boxing teacher"
+]
+},
+"cool guy/girl": {
+"mw": [
+"kickboxer",
+"crossbow champion"
+],
+"mm": [
+"duelist",
+"axe thrower"
+],
+"cw": [
+"pistol duelist",
+"bullfighter"
+],
+"cm": [
+"martial artist",
+"javelin thrower"
+]
+},
+"country soul": {
+"mw": [
+"village champion",
+"axe thrower"
+],
+"mm": [
+"belt wrestler",
+"slinger"
+],
+"cw": [
+"horseshoe thrower",
+"boxer"
+],
+"cm": [
+"bullfighter",
+"stick fighter"
+]
+},
+"coward": {
+"mw": [
+"gladiator",
+"archery teacher"
+],
+"mm": [
+"hired duelist",
+"sparring partner"
+],
+"cw": [
+"masked wrestler",
+"trial champion"
+],
+"cm": [
+"net fighter",
+"bear wrestler"
+]
+},
+"crusader": {
+"mw": [
+"trial champion",
+"pit fighter"
+],
+"mm": [
+"gladiator",
+"staff fighter"
+],
+"cw": [
+"jouster",
+"wrestler"
+],
+"cm": [
+"spear thrower",
+"hammer fighter"
+]
+},
+"crybaby": {
+"mw": [
+"boxer",
+"sword dancer"
+],
+"mm": [
+"sumo wrestler",
+"duelist's second"
+],
+"cw": [
+"berserker",
+"wrestling teacher"
+],
+"cm": [
+"show wrestler",
+"tournament archer"
+]
+},
+"curmudgeon": {
+"mw": [
+"fencing mistress",
+"arm wrestler"
+],
+"mm": [
+"pit trainer",
+"jouster"
+],
+"cw": [
+"weapons teacher",
+"drunken master"
+],
+"cm": [
+"gladiator",
+"horseshoe thrower"
+]
+},
+"cynic": {
+"mw": [
+"pit fighter",
+"trial champion"
+],
+"mm": [
+"hired duelist",
+"show wrestler"
+],
+"cw": [
+"arena queen",
+"pistol duelist"
+],
+"cm": [
+"fight referee",
+"prizefighter"
+]
+},
+"daddy": {
+"mm": [
+"pit trainer",
+"axe thrower"
+],
+"cm": [
+"boxing teacher",
+"arena champion"
+]
+},
+"dandere": {
+"mw": [
+"tournament archer",
+"masked wrestler"
+],
+"mm": [
+"martial artist",
+"axe thrower"
+],
+"cw": [
+"sword dancer",
+"slinger"
+],
+"cm": [
+"wrestler",
+"fencing master"
+]
+},
+"deadpan snarker": {
+"mw": [
+"duelist's second",
+"net fighter"
+],
+"mm": [
+"knife thrower",
+"boxing teacher"
+],
+"cw": [
+"show fencer",
+"pit trainer"
+],
+"cm": [
+"fight referee",
+"archery teacher"
+]
+},
+"death seeker": {
+"mw": [
+"pistol duelist",
+"bullfighter"
+],
+"mm": [
+"berserker",
+"trial champion"
+],
+"cw": [
+"beast fighter",
+"duelist"
+],
+"cm": [
+"gladiator",
+"bear wrestler"
+]
+},
+"delinquent": {
+"mw": [
+"pit fighter",
+"stick fighter"
+],
+"mm": [
+"kickboxer",
+"slinger"
+],
+"cw": [
+"mud wrestler",
+"knife fighter"
+],
+"cm": [
+"prizefighter",
+"charioteer"
+]
+},
+"deredere": {
+"mw": [
+"show wrestler",
+"archery teacher"
+],
+"mm": [
+"belt wrestler",
+"boxing teacher"
+],
+"cw": [
+"boxer",
+"javelin thrower"
+],
+"cm": [
+"sumo wrestler",
+"show fencer"
+]
+},
+"disciplinarian": {
+"mw": [
+"martial arts teacher",
+"arena queen"
+],
+"mm": [
+"fencing master",
+"wrestler"
+],
+"cw": [
+"pit trainer",
+"javelin thrower"
+],
+"cm": [
+"staff fighter",
+"archery teacher"
+]
+},
+"doormat": {
+"mw": [
+"sparring partner",
+"net fighter"
+],
+"mm": [
+"wrestling teacher",
+"duelist's second"
+],
+"cw": [
+"royal champion",
+"fairground boxer"
+],
+"cm": [
+"mud wrestler",
+"knife thrower"
+]
+},
+"drunkard": {
+"mw": [
+"drunken master",
+"axe thrower"
+],
+"mm": [
+"fairground boxer",
+"fencing master"
+],
+"cw": [
+"arm wrestler",
+"horseshoe thrower"
+],
+"cm": [
+"dart thrower",
+"mud wrestler"
+]
+},
+"dumb muscle": {
+"mw": [
+"hammer thrower",
+"pit fighter"
+],
+"mm": [
+"bear wrestler",
+"royal champion"
+],
+"cw": [
+"sumo wrestler",
+"hammer fighter"
+],
+"cm": [
+"arm wrestler",
+"boxer"
+]
+},
+"earnest rookie": {
+"mw": [
+"boxer",
+"gladiator"
+],
+"mm": [
+"sparring partner",
+"javelin thrower"
+],
+"cw": [
+"wrestler",
+"show fencer"
+],
+"cm": [
+"martial artist",
+"net fighter"
+]
+},
+"empty one": {
+"mw": [
+"knife thrower",
+"berserker"
+],
+"mm": [
+"hired duelist",
+"masked wrestler"
+],
+"cw": [
+"show fencer",
+"martial artist"
+],
+"cm": [
+"bullfighter",
+"crossbow champion"
+]
+},
+"envious one": {
+"mw": [
+"fencing mistress",
+"show wrestler"
+],
+"mm": [
+"net fighter",
+"tournament archer"
+],
+"cw": [
+"sparring partner",
+"sword dancer"
+],
+"cm": [
+"prizefighter",
+"clan champion"
+]
+},
+"femme fatale": {
+"mw": [
+"pistol duelist",
+"pit mistress"
+],
+"cw": [
+"knife thrower",
+"whip fighter"
+]
+},
+"flatterer": {
+"mw": [
+"fencing mistress",
+"show wrestler"
+],
+"mm": [
+"sparring partner",
+"royal champion"
+],
+"cw": [
+"duelist's second",
+"pit trainer"
+],
+"cm": [
+"archery teacher",
+"fight referee"
+]
+},
+"foodie": {
+"mw": [
+"sumo wrestler",
+"crossbow champion"
+],
+"mm": [
+"prizefighter",
+"bullfighter"
+],
+"cw": [
+"village champion",
+"axe thrower"
+],
+"cm": [
+"drunken master",
+"belt wrestler"
+]
+},
+"free spirit": {
+"mw": [
+"fairground boxer",
+"slinger"
+],
+"mm": [
+"knife thrower",
+"stick fighter"
+],
+"cw": [
+"charioteer",
+"martial artist"
+],
+"cm": [
+"sword dancer",
+"kite fighter"
+]
+},
+"freeloader": {
+"mw": [
+"drunken master",
+"royal champion"
+],
+"mm": [
+"show wrestler",
+"weapons teacher"
+],
+"cw": [
+"arm wrestler",
+"pistol duelist"
+],
+"cm": [
+"sparring partner",
+"dart thrower"
+]
+},
+"gambler": {
+"mw": [
+"pistol duelist",
+"charioteer"
+],
+"mm": [
+"pit master",
+"arm wrestler"
+],
+"cw": [
+"dart thrower",
+"boxer"
+],
+"cm": [
+"pit fighter",
+"horseshoe thrower"
+]
+},
+"genius": {
+"mw": [
+"fencing mistress",
+"arena mage"
+],
+"mm": [
+"net fighter",
+"martial artist"
+],
+"cw": [
+"crossbow champion",
+"stick fighter"
+],
+"cm": [
+"duelist",
+"pit trainer"
+]
+},
+"genki": {
+"mw": [
+"kickboxer",
+"disc thrower"
+],
+"mm": [
+"charioteer",
+"stick fighter"
+],
+"cw": [
+"snowball fighter",
+"sword dancer"
+],
+"cm": [
+"wrestler",
+"axe thrower"
+]
+},
+"gentle giant": {
+"mw": [
+"wrestler",
+"archery teacher"
+],
+"mm": [
+"sumo wrestler",
+"hammer thrower"
+],
+"cw": [
+"stone thrower",
+"sparring partner"
+],
+"cm": [
+"fairground boxer",
+"bear wrestler"
+]
+},
+"gentleman": {
+"mm": [
+"fencing master",
+"prizefighter"
+],
+"cm": [
+"pistol duelist",
+"jouster"
+]
+},
+"glutton": {
+"mw": [
+"prizefighter",
+"hammer thrower"
+],
+"mm": [
+"sumo wrestler",
+"village champion"
+],
+"cw": [
+"belt wrestler",
+"charioteer"
+],
+"cm": [
+"arena champion",
+"drunken master"
+]
+},
+"grump": {
+"mw": [
+"pit trainer",
+"sword dancer"
+],
+"mm": [
+"weapons teacher",
+"stone thrower"
+],
+"cw": [
+"boxing teacher",
+"axe thrower"
+],
+"cm": [
+"masked wrestler",
+"trial champion"
+]
+},
+"gyaru": {
+"mw": [
+"kickboxer",
+"arena queen"
+],
+"cw": [
+"show wrestler",
+"tournament archer"
+]
+},
+"hajidere": {
+"mw": [
+"arena queen",
+"archery teacher"
+],
+"mm": [
+"bullfighter",
+"martial artist"
+],
+"cw": [
+"knife thrower",
+"belt wrestler"
+],
+"cm": [
+"show wrestler",
+"royal champion"
+]
+},
+"haunted veteran": {
+"mw": [
+"gladiator",
+"weapons teacher"
+],
+"mm": [
+"crossbow champion",
+"pit fighter"
+],
+"cw": [
+"staff fighter",
+"beast fighter"
+],
+"cm": [
+"fencing master",
+"berserker"
+]
+},
+"heartless sellsword": {
+"mw": [
+"hired duelist",
+"prizefighter"
+],
+"mm": [
+"trial champion",
+"pit trainer"
+],
+"cw": [
+"pit fighter",
+"crossbow champion"
+],
+"cm": [
+"gladiator",
+"pistol duelist"
+]
+},
+"hero worshipper": {
+"mw": [
+"sparring partner",
+"shield fighter"
+],
+"mm": [
+"masked avenger",
+"stick fighter"
+],
+"cw": [
+"martial artist",
+"jouster"
+],
+"cm": [
+"duelist's second",
+"boxer"
+]
+},
+"himbo": {
+"mm": [
+"gladiator",
+"fencing master"
+],
+"cm": [
+"wrestler",
+"disc thrower"
+]
+},
+"himedere": {
+"mw": [
+"fencing mistress",
+"mud wrestler"
+],
+"cw": [
+"arena queen",
+"tournament archer"
+]
+},
+"hinedere": {
+"mw": [
+"pit fighter",
+"archery teacher"
+],
+"mm": [
+"duelist",
+"pit trainer"
+],
+"cw": [
+"show fencer",
+"stone thrower"
+],
+"cm": [
+"masked avenger",
+"fairground boxer"
+]
+},
+"honor-bound": {
+"mw": [
+"clan champion",
+"boxer"
+],
+"mm": [
+"trial champion",
+"martial artist"
+],
+"cw": [
+"royal champion",
+"belt wrestler"
+],
+"cm": [
+"duelist",
+"gladiator"
+]
+},
+"hot-blooded": {
+"mw": [
+"boxer",
+"javelin thrower"
+],
+"mm": [
+"berserker",
+"bullfighter"
+],
+"cw": [
+"hammer fighter",
+"duelist"
+],
+"cm": [
+"kickboxer",
+"clan champion"
+]
+},
+"hothead": {
+"mw": [
+"duelist",
+"arm wrestler"
+],
+"mm": [
+"pistol duelist",
+"boxing teacher"
+],
+"cw": [
+"fight referee",
+"axe thrower"
+],
+"cm": [
+"pit fighter",
+"jouster"
+]
+},
+"ice queen/king": {
+"mw": [
+"arena queen",
+"pistol duelist"
+],
+"mm": [
+"fencing master",
+"pit master"
+],
+"cw": [
+"crossbow champion",
+"show wrestler"
+],
+"cm": [
+"arena mage",
+"duelist"
+]
+},
+"idealist": {
+"mw": [
+"trial champion",
+"pit trainer"
+],
+"mm": [
+"martial arts teacher",
+"slinger"
+],
+"cw": [
+"village champion",
+"fencing mistress"
+],
+"cm": [
+"masked avenger",
+"staff fighter"
+]
+},
+"innocent": {
+"mw": [
+"wrestler",
+"slinger"
+],
+"mm": [
+"horseshoe thrower",
+"tournament archer"
+],
+"cw": [
+"show wrestler",
+"stick fighter"
+],
+"cm": [
+"village champion",
+"net fighter"
+]
+},
+"inudere": {
+"mw": [
+"sparring partner",
+"axe thrower"
+],
+"mm": [
+"royal champion",
+"wrestler"
+],
+"cw": [
+"duelist's second",
+"disc thrower"
+],
+"cm": [
+"boxer",
+"charioteer"
+]
+},
+"jaded": {
+"mw": [
+"arena queen",
+"knife thrower"
+],
+"mm": [
+"bullfighter",
+"pit master"
+],
+"cw": [
+"hired duelist",
+"drunken master"
+],
+"cm": [
+"show wrestler",
+"weapons teacher"
+]
+},
+"jerk": {
+"mw": [
+"kickboxer",
+"fencing mistress"
+],
+"mm": [
+"arena champion",
+"archery teacher"
+],
+"cw": [
+"pit trainer",
+"mud wrestler"
+],
+"cm": [
+"prizefighter",
+"crossbow champion"
+]
+},
+"joker": {
+"mw": [
+"snowball fighter",
+"wrestler"
+],
+"mm": [
+"show fencer",
+"drunken master"
+],
+"cw": [
+"net fighter",
+"sparring partner"
+],
+"cm": [
+"knife thrower",
+"fairground boxer"
+]
+},
+"kamidere": {
+"mw": [
+"arena queen",
+"martial artist"
+],
+"mm": [
+"charioteer",
+"royal champion"
+],
+"cw": [
+"arena mage",
+"sumo wrestler"
+],
+"cm": [
+"show wrestler",
+"disc thrower"
+]
+},
+"kanedere": {
+"mw": [
+"prizefighter",
+"hired duelist"
+],
+"mm": [
+"pit master",
+"javelin thrower"
+],
+"cw": [
+"pit fighter",
+"fencing mistress"
+],
+"cm": [
+"arm wrestler",
+"trial champion"
+]
+},
+"kekkondere": {
+"mw": [
+"archery teacher",
+"bolas thrower"
+],
+"mm": [
+"village champion",
+"jouster"
+],
+"cw": [
+"wrestler",
+"pistol duelist"
+],
+"cm": [
+"duelist's second",
+"belt wrestler"
+]
+},
+"klutz": {
+"mw": [
+"knife thrower",
+"sumo wrestler"
+],
+"mm": [
+"sword dancer",
+"dart thrower"
+],
+"cw": [
+"net fighter",
+"fencing mistress"
+],
+"cm": [
+"hammer thrower",
+"martial artist"
+]
+},
+"knight in shining armor": {
+"mw": [
+"jouster",
+"wrestler"
+],
+"mm": [
+"trial champion",
+"boxer"
+],
+"cw": [
+"duelist",
+"shield fighter"
+],
+"cm": [
+"masked avenger",
+"fencing master"
+]
+},
+"knight templar": {
+"mw": [
+"trial champion",
+"martial arts teacher"
+],
+"mm": [
+"fight referee",
+"berserker"
+],
+"cw": [
+"masked avenger",
+"hammer fighter"
+],
+"cm": [
+"staff fighter",
+"pit trainer"
+]
+},
+"know-it-all": {
+"mw": [
+"weapons teacher",
+"dart thrower"
+],
+"mm": [
+"fencing master",
+"axe thrower"
+],
+"cw": [
+"archery teacher",
+"net fighter"
+],
+"cm": [
+"fight referee",
+"martial artist"
+]
+},
+"kuudere": {
+"mw": [
+"crossbow champion",
+"sparring partner"
+],
+"mm": [
+"staff fighter",
+"pit trainer"
+],
+"cw": [
+"dart thrower",
+"kickboxer"
+],
+"cm": [
+"knife fighter",
+"tournament archer"
+]
+},
+"laid-back": {
+"mw": [
+"drunken master",
+"javelin thrower"
+],
+"mm": [
+"sumo wrestler",
+"fencing master"
+],
+"cw": [
+"horseshoe thrower",
+"martial artist"
+],
+"cm": [
+"wrestler",
+"slinger"
+]
+},
+"lecher": {
+"mw": [
+"pit trainer",
+"show fencer"
+],
+"mm": [
+"mud wrestler",
+"archery teacher"
+],
+"cw": [
+"knife thrower",
+"wrestling teacher"
+],
+"cm": [
+"fencing master",
+"prizefighter"
+]
+},
+"lone wolf": {
+"mw": [
+"pit fighter",
+"crossbow champion"
+],
+"mm": [
+"knife fighter",
+"masked wrestler"
+],
+"cw": [
+"hired duelist",
+"axe thrower"
+],
+"cm": [
+"martial artist",
+"bear wrestler"
+]
+},
+"loose cannon": {
+"mw": [
+"berserker",
+"pistol duelist"
+],
+"mm": [
+"axe thrower",
+"charioteer"
+],
+"cw": [
+"boxer",
+"arena mage"
+],
+"cm": [
+"hammer fighter",
+"bullfighter"
+]
+},
+"loyal retainer": {
+"mw": [
+"duelist's second",
+"shield fighter"
+],
+"mm": [
+"royal champion",
+"sparring partner"
+],
+"cw": [
+"clan champion",
+"weapons teacher"
+],
+"cm": [
+"trial champion",
+"staff fighter"
+]
+},
+"lusty": {
+"mw": [
+"wrestler",
+"bullfighter"
+],
+"mm": [
+"arena champion",
+"drunken master"
+],
+"cw": [
+"sword dancer",
+"arm wrestler"
+],
+"cm": [
+"bear wrestler",
+"fairground boxer"
+]
+},
+"mad scientist": {
+"mw": [
+"arena mage",
+"pit trainer"
+],
+"mm": [
+"pistol duelist",
+"drunken master"
+],
+"cw": [
+"weapons teacher",
+"beast fighter"
+],
+"cm": [
+"crossbow champion",
+"hammer thrower"
+]
+},
+"manipulator": {
+"mw": [
+"pit mistress",
+"duelist"
+],
+"mm": [
+"show wrestler",
+"fencing master"
+],
+"cw": [
+"arena mage",
+"fight referee"
+],
+"cm": [
+"hired duelist",
+"boxing teacher"
+]
+},
+"masochist": {
+"mw": [
+"sparring partner",
+"bullfighter"
+],
+"mm": [
+"pit fighter",
+"bear wrestler"
+],
+"cw": [
+"boxer",
+"martial artist"
+],
+"cm": [
+"sumo wrestler",
+"beast fighter"
+]
+},
+"mercenary professional": {
+"mw": [
+"trial champion",
+"wrestler"
+],
+"mm": [
+"hired duelist",
+"boxer"
+],
+"cw": [
+"prizefighter",
+"javelin thrower"
+],
+"cm": [
+"pit trainer",
+"staff fighter"
+]
+},
+"miser": {
+"mw": [
+"prizefighter",
+"archery teacher"
+],
+"mm": [
+"pit master",
+"hired duelist"
+],
+"cw": [
+"arm wrestler",
+"stick fighter"
+],
+"cm": [
+"fencing master",
+"stone thrower"
+]
+},
+"mood swinger": {
+"mw": [
+"show wrestler",
+"hammer thrower"
+],
+"mm": [
+"berserker",
+"archery teacher"
+],
+"cw": [
+"pit trainer",
+"sword dancer"
+],
+"cm": [
+"bullfighter",
+"boxer"
+]
+},
+"mysterious": {
+"mw": [
+"masked wrestler",
+"knife thrower"
+],
+"mm": [
+"duelist",
+"arena mage"
+],
+"cw": [
+"sword dancer",
+"whip fighter"
+],
+"cm": [
+"masked avenger",
+"martial arts teacher"
+]
+},
+"narcissist": {
+"mw": [
+"arena queen",
+"show fencer"
+],
+"mm": [
+"bullfighter",
+"jouster"
+],
+"cw": [
+"sword dancer",
+"prizefighter"
+],
+"cm": [
+"gladiator",
+"charioteer"
+]
+},
+"nemuidere": {
+"mw": [
+"tournament archer",
+"sumo wrestler"
+],
+"mm": [
+"drunken master",
+"horseshoe thrower"
+],
+"cw": [
+"martial artist",
+"crossbow champion"
+],
+"cm": [
+"belt wrestler",
+"stone thrower"
+]
+},
+"nerd": {
+"mw": [
+"weapons teacher",
+"disc thrower"
+],
+"mm": [
+"crossbow champion",
+"sparring partner"
+],
+"cw": [
+"fencing mistress",
+"slinger"
+],
+"cm": [
+"martial artist",
+"jouster"
+]
+},
+"nervous wreck": {
+"mw": [
+"knife thrower",
+"gladiator"
+],
+"mm": [
+"duelist's second",
+"fairground boxer"
+],
+"cw": [
+"beast fighter",
+"fight referee"
+],
+"cm": [
+"bullfighter",
+"pistol duelist"
+]
+},
+"nice guy/girl": {
+"mw": [
+"boxing teacher",
+"axe thrower"
+],
+"mm": [
+"wrestler",
+"javelin thrower"
+],
+"cw": [
+"net fighter",
+"village champion"
+],
+"cm": [
+"horseshoe thrower",
+"sparring partner"
+]
+},
+"obsessive": {
+"mw": [
+"duelist",
+"dart thrower"
+],
+"mm": [
+"martial artist",
+"crossbow champion"
+],
+"cw": [
+"knife thrower",
+"pit trainer"
+],
+"cm": [
+"fencing master",
+"arm wrestler"
+]
+},
+"ojou-sama": {
+"mw": [
+"fencing mistress",
+"jouster"
+],
+"cw": [
+"duelist",
+"show wrestler"
+]
+},
+"old hand": {
+"mw": [
+"pit trainer",
+"javelin thrower"
+],
+"mm": [
+"gladiator",
+"fencing master"
+],
+"cw": [
+"wrestling teacher",
+"axe thrower"
+],
+"cm": [
+"prizefighter",
+"weapons teacher"
+]
+},
+"onee-san": {
+"mw": [
+"wrestling teacher",
+"sword dancer"
+],
+"cw": [
+"pit trainer",
+"pistol duelist"
+]
+},
+"opportunist": {
+"mw": [
+"net fighter",
+"hired duelist"
+],
+"mm": [
+"fight referee",
+"charioteer"
+],
+"cw": [
+"pit mistress",
+"tournament archer"
+],
+"cm": [
+"masked wrestler",
+"royal champion"
+]
+},
+"outsider": {
+"mw": [
+"martial artist",
+"bolas thrower"
+],
+"mm": [
+"sumo wrestler",
+"show fencer"
+],
+"cw": [
+"kickboxer",
+"gladiator"
+],
+"cm": [
+"spear thrower",
+"belt wrestler"
+]
+},
+"paper tiger": {
+"mw": [
+"pit trainer",
+"pistol duelist"
+],
+"mm": [
+"masked wrestler",
+"clan champion"
+],
+"cw": [
+"berserker",
+"show fencer"
+],
+"cm": [
+"arena champion",
+"fairground boxer"
+]
+},
+"paranoid": {
+"mw": [
+"shield fighter",
+"duelist"
+],
+"mm": [
+"knife fighter",
+"royal champion"
+],
+"cw": [
+"arena queen",
+"sparring partner"
+],
+"cm": [
+"pit master",
+"crossbow champion"
+]
+},
+"penitent": {
+"mw": [
+"prizefighter",
+"martial arts teacher"
+],
+"mm": [
+"duelist",
+"wrestling teacher"
+],
+"cw": [
+"pit fighter",
+"staff fighter"
+],
+"cm": [
+"berserker",
+"trial champion"
+]
+},
+"perfectionist": {
+"mw": [
+"sword dancer",
+"kickboxer"
+],
+"mm": [
+"tournament archer",
+"fencing master"
+],
+"cw": [
+"knife thrower",
+"boxing teacher"
+],
+"cm": [
+"bullfighter",
+"martial artist"
+]
+},
+"proud warrior": {
+"mw": [
+"clan champion",
+"wrestler"
+],
+"mm": [
+"arena champion",
+"duelist"
+],
+"cw": [
+"gladiator",
+"tournament archer"
+],
+"cm": [
+"boxer",
+"spear thrower"
+]
+},
+"psycho": {
+"mw": [
+"knife thrower",
+"berserker"
+],
+"mm": [
+"pit fighter",
+"show fencer"
+],
+"cw": [
+"whip fighter",
+"boxer"
+],
+"cm": [
+"beast fighter",
+"axe thrower"
+]
+},
+"queen bee": {
+"mw": [
+"pit mistress",
+"charioteer"
+],
+"cw": [
+"arena queen",
+"fencing mistress"
+]
+},
+"recluse": {
+"mw": [
+"masked wrestler",
+"tournament archer"
+],
+"mm": [
+"staff fighter",
+"weapons teacher"
+],
+"cw": [
+"martial artist",
+"axe thrower"
+],
+"cm": [
+"bear wrestler",
+"slinger"
+]
+},
+"reformed villain": {
+"mw": [
+"pit mistress",
+"boxing teacher"
+],
+"mm": [
+"show wrestler",
+"hired duelist"
+],
+"cw": [
+"knife fighter",
+"trial champion"
+],
+"cm": [
+"pit fighter",
+"fencing master"
+]
+},
+"reluctant hero": {
+"mw": [
+"village champion",
+"gladiator"
+],
+"mm": [
+"stick fighter",
+"trial champion"
+],
+"cw": [
+"axe thrower",
+"shield fighter"
+],
+"cm": [
+"clan champion",
+"wrestler"
+]
+},
+"rival": {
+"mw": [
+"duelist",
+"arm wrestler"
+],
+"mm": [
+"boxer",
+"tournament archer"
+],
+"cw": [
+"charioteer",
+"martial artist"
+],
+"cm": [
+"fencing master",
+"axe thrower"
+]
+},
+"rogue": {
+"mw": [
+"knife thrower",
+"pit fighter"
+],
+"mm": [
+"show fencer",
+"fairground boxer"
+],
+"cw": [
+"net fighter",
+"pistol duelist"
+],
+"cm": [
+"masked avenger",
+"dart thrower"
+]
+},
+"rookie": {
+"mw": [
+"net fighter",
+"boxer"
+],
+"mm": [
+"wrestler",
+"duelist's second"
+],
+"cw": [
+"gladiator",
+"axe thrower"
+],
+"cm": [
+"sparring partner",
+"bullfighter"
+]
+},
+"ruthless pragmatist": {
+"mw": [
+"pit fighter",
+"pistol duelist"
+],
+"mm": [
+"net fighter",
+"pit trainer"
+],
+"cw": [
+"hired duelist",
+"beast fighter"
+],
+"cm": [
+"knife fighter",
+"arena champion"
+]
+},
+"sadist": {
+"mw": [
+"whip fighter",
+"fencing mistress"
+],
+"mm": [
+"pit trainer",
+"knife thrower"
+],
+"cw": [
+"martial arts teacher",
+"bullfighter"
+],
+"cm": [
+"dart thrower",
+"wrestler"
+]
+},
+"saint": {
+"mw": [
+"staff fighter",
+"gladiator"
+],
+"mm": [
+"prizefighter",
+"trial champion"
+],
+"cw": [
+"wrestler",
+"archery teacher"
+],
+"cm": [
+"martial arts teacher",
+"shield fighter"
+]
+},
+"scary softie": {
+"mw": [
+"berserker",
+"archery teacher"
+],
+"mm": [
+"bear wrestler",
+"boxing teacher"
+],
+"cw": [
+"pit fighter",
+"sword dancer"
+],
+"cm": [
+"masked wrestler",
+"beast fighter"
+]
+},
+"schemer": {
+"mw": [
+"pit mistress",
+"show fencer"
+],
+"mm": [
+"net fighter",
+"fight referee"
+],
+"cw": [
+"fencing mistress",
+"arm wrestler"
+],
+"cm": [
+"charioteer",
+"duelist's second"
+]
+},
+"secret pervert": {
+"mw": [
+"fencing mistress",
+"wrestler"
+],
+"mm": [
+"fight referee",
+"martial arts teacher"
+],
+"cw": [
+"jouster",
+"sparring partner"
+],
+"cm": [
+"mud wrestler",
+"stick fighter"
+]
+},
+"shameless flirt": {
+"mw": [
+"sword dancer",
+"arm wrestler"
+],
+"mm": [
+"bullfighter",
+"knife thrower"
+],
+"cw": [
+"snowball fighter",
+"boxer"
+],
+"cm": [
+"archery teacher",
+"mud wrestler"
+]
+},
+"showman": {
+"mw": [
+"knife thrower",
+"arena queen"
+],
+"mm": [
+"show wrestler",
+"jouster"
+],
+"cw": [
+"bullfighter",
+"trick shooter"
+],
+"cm": [
+"sword dancer",
+"prizefighter"
+]
+},
+"shrinking violet": {
+"mw": [
+"masked wrestler",
+"slinger"
+],
+"mm": [
+"axe thrower",
+"gladiator"
+],
+"cw": [
+"arena queen",
+"duelist's second"
+],
+"cm": [
+"sumo wrestler",
+"crossbow champion"
+]
+},
+"shundere": {
+"mw": [
+"sparring partner",
+"tournament archer"
+],
+"mm": [
+"net fighter",
+"fairground boxer"
+],
+"cw": [
+"sword dancer",
+"javelin thrower"
+],
+"cm": [
+"stone thrower",
+"show fencer"
+]
+},
+"silent protector": {
+"mw": [
+"shield fighter",
+"boxing teacher"
+],
+"mm": [
+"martial artist",
+"duelist's second"
+],
+"cw": [
+"masked avenger",
+"wrestler"
+],
+"cm": [
+"staff fighter",
+"pit trainer"
+]
+},
+"slacker": {
+"mw": [
+"sparring partner",
+"pistol duelist"
+],
+"mm": [
+"pit master",
+"stone thrower"
+],
+"cw": [
+"show wrestler",
+"fencing mistress"
+],
+"cm": [
+"royal champion",
+"drunken master"
+]
+},
+"smooth talker": {
+"mw": [
+"hired duelist",
+"show wrestler"
+],
+"mm": [
+"pit master",
+"pistol duelist"
+],
+"cw": [
+"trial champion",
+"duelist's second"
+],
+"cm": [
+"fairground boxer",
+"fencing master"
+]
+},
+"smug": {
+"mw": [
+"duelist",
+"drunken master"
+],
+"mm": [
+"arena mage",
+"trick shooter"
+],
+"cw": [
+"crossbow champion",
+"arena queen"
+],
+"cm": [
+"net fighter",
+"fencing master"
+]
+},
+"smug tease": {
+"mw": [
+"fencing mistress",
+"kickboxer"
+],
+"mm": [
+"bullfighter",
+"sparring partner"
+],
+"cw": [
+"net fighter",
+"archery teacher"
+],
+"cm": [
+"duelist",
+"arm wrestler"
+]
+},
+"snob": {
+"mw": [
+"duelist",
+"fight referee"
+],
+"mm": [
+"jouster",
+"disc thrower"
+],
+"cw": [
+"royal champion",
+"fairground boxer"
+],
+"cm": [
+"fencing master",
+"mud wrestler"
+]
+},
+"soft-hearted sellsword": {
+"mw": [
+"pit fighter",
+"trial champion"
+],
+"mm": [
+"prizefighter",
+"crossbow champion"
+],
+"cw": [
+"hired duelist",
+"boxing teacher"
+],
+"cm": [
+"gladiator",
+"axe thrower"
+]
+},
+"sourpuss": {
+"mw": [
+"fight referee",
+"sword dancer"
+],
+"mm": [
+"show wrestler",
+"fencing master"
+],
+"cw": [
+"drunken master",
+"weapons teacher"
+],
+"cm": [
+"arena champion",
+"horseshoe thrower"
+]
+},
+"spendthrift": {
+"mw": [
+"prizefighter",
+"charioteer"
+],
+"mm": [
+"arena champion",
+"hired duelist"
+],
+"cw": [
+"pit mistress",
+"show wrestler"
+],
+"cm": [
+"bullfighter",
+"arm wrestler"
+]
+},
+"spoiled rich": {
+"mw": [
+"pistol duelist",
+"mud wrestler"
+],
+"mm": [
+"fencing master",
+"gladiator"
+],
+"cw": [
+"tournament archer",
+"pit fighter"
+],
+"cm": [
+"jouster",
+"snowball fighter"
+]
+},
+"stepford smiler": {
+"mw": [
+"show wrestler",
+"martial artist"
+],
+"mm": [
+"fairground boxer",
+"knife thrower"
+],
+"cw": [
+"sword dancer",
+"boxer"
+],
+"cm": [
+"show fencer",
+"pit trainer"
+]
+},
+"superstitious": {
+"mw": [
+"gladiator",
+"dart thrower"
+],
+"mm": [
+"charioteer",
+"horseshoe thrower"
+],
+"cw": [
+"bullfighter",
+"tournament archer"
+],
+"cm": [
+"sumo wrestler",
+"pistol duelist"
+]
+},
+"sweetheart": {
+"mw": [
+"wrestler",
+"axe thrower"
+],
+"mm": [
+"village champion",
+"pit trainer"
+],
+"cw": [
+"boxing teacher",
+"net fighter"
+],
+"cm": [
+"kickboxer",
+"show fencer"
+]
+},
+"team mom/dad": {
+"mw": [
+"pit trainer",
+"village champion"
+],
+"mm": [
+"wrestling teacher",
+"axe thrower"
+],
+"cw": [
+"stick fighter",
+"martial arts teacher"
+],
+"cm": [
+"sumo wrestler",
+"archery teacher"
+]
+},
+"tease": {
+"mw": [
+"kickboxer",
+"knife thrower"
+],
+"mm": [
+"sparring partner",
+"dart thrower"
+],
+"cw": [
+"fairground boxer",
+"snowball fighter"
+],
+"cm": [
+"net fighter",
+"boxing teacher"
+]
+},
+"the reliable one": {
+"mw": [
+"shield fighter",
+"boxer"
+],
+"mm": [
+"duelist's second",
+"gladiator"
+],
+"cw": [
+"pit trainer",
+"axe thrower"
+],
+"cm": [
+"wrestler",
+"crossbow champion"
+]
+},
+"the stoic": {
+"mw": [
+"martial artist",
+"javelin thrower"
+],
+"mm": [
+"pit fighter",
+"sword dancer"
+],
+"cw": [
+"sumo wrestler",
+"shield fighter"
+],
+"cm": [
+"gladiator",
+"staff fighter"
+]
+},
+"thrill-seeker": {
+"mw": [
+"bullfighter",
+"pistol duelist"
+],
+"mm": [
+"beast fighter",
+"kickboxer"
+],
+"cw": [
+"charioteer",
+"pit fighter"
+],
+"cm": [
+"bear wrestler",
+"jouster"
+]
+},
+"tomboy": {
+"mw": [
+"wrestler",
+"slinger"
+],
+"cw": [
+"boxer",
+"stick fighter"
+]
+},
+"tough survivor": {
+"mw": [
+"pit fighter",
+"spear thrower"
+],
+"mm": [
+"gladiator",
+"prizefighter"
+],
+"cw": [
+"beast fighter",
+"axe thrower"
+],
+"cm": [
+"knife fighter",
+"belt wrestler"
+]
+},
+"trickster": {
+"mw": [
+"net fighter",
+"show fencer"
+],
+"mm": [
+"drunken master",
+"knife thrower"
+],
+"cw": [
+"masked wrestler",
+"trick shooter"
+],
+"cm": [
+"snowball fighter",
+"stick fighter"
+]
+},
+"tsundere": {
+"mw": [
+"fencing mistress",
+"boxer"
+],
+"mm": [
+"pit trainer",
+"javelin thrower"
+],
+"cw": [
+"kickboxer",
+"tournament archer"
+],
+"cm": [
+"duelist",
+"sparring partner"
+]
+},
+"two-faced": {
+"mw": [
+"show wrestler",
+"hired duelist"
+],
+"mm": [
+"pit master",
+"martial artist"
+],
+"cw": [
+"fencing mistress",
+"net fighter"
+],
+"cm": [
+"masked wrestler",
+"fight referee"
+]
+},
+"vengeful": {
+"mw": [
+"duelist",
+"pit fighter"
+],
+"mm": [
+"masked avenger",
+"axe thrower"
+],
+"cw": [
+"arena queen",
+"knife thrower"
+],
+"cm": [
+"pistol duelist",
+"boxer"
+]
+},
+"wild barbarian": {
+"mw": [
+"berserker",
+"bear wrestler"
+],
+"mm": [
+"axe thrower",
+"royal champion"
+],
+"cw": [
+"clan champion",
+"fencing mistress"
+],
+"cm": [
+"gladiator",
+"stone thrower"
+]
+},
+"workaholic": {
+"mw": [
+"pit trainer",
+"crossbow champion"
+],
+"mm": [
+"boxer",
+"weapons teacher"
+],
+"cw": [
+"sparring partner",
+"hammer thrower"
+],
+"cm": [
+"martial artist",
+"wrestling teacher"
+]
+},
+"yamato nadeshiko": {
+"mw": [
+"sword dancer",
+"sumo wrestler"
+],
+"cw": [
+"martial arts teacher",
+"tournament archer"
+]
+},
+"yandere": {
+"mw": [
+"knife thrower",
+"royal champion"
+],
+"mm": [
+"duelist",
+"sparring partner"
+],
+"cw": [
+"net fighter",
+"boxer"
+],
+"cm": [
+"berserker",
+"tournament archer"
+]
+},
+"yottadere": {
+"mw": [
+"drunken master",
+"wrestler"
+],
+"mm": [
+"arm wrestler",
+"fairground boxer"
+],
+"cw": [
+"dart thrower",
+"pit trainer"
+],
+"cm": [
+"axe thrower",
+"prizefighter"
+]
+},
+"zealot": {
+"mw": [
+"trial champion",
+"berserker"
+],
+"mm": [
+"martial arts teacher",
+"pit fighter"
+],
+"cw": [
+"staff fighter",
+"gladiator"
+],
+"cm": [
+"hammer fighter",
+"weapons teacher"
+]
+},
+"zen master": {
+"mw": [
+"archery teacher",
+"belt wrestler"
+],
+"mm": [
+"martial artist",
+"stone thrower"
+],
+"cw": [
+"drunken master",
+"fencing mistress"
+],
+"cm": [
+"staff fighter",
+"sumo wrestler"
+]
+}
+}

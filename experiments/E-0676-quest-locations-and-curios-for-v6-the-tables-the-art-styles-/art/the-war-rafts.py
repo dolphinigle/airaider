@@ -28,3 +28,8 @@ C = {
 "Busy tar painter": ("An orc woman with a long brush and a steaming bucket, slapping boiling black tar wildly around her, thick drops flying.", "She calmly paints a thick log black and does not look up.", None),
 "Tipped-up raft": ("A broken raft of thick, roped logs, tipped up on its side like a high wall.", "The mended raft lies flat on the ground like a broad wooden road.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "River guide at the oar": ('A strong, tanned human man with sun-bleached curly hair, in a sleeveless shirt and trousers, roped with many knots to a long steering oar in a wooden stand.', 'The tanned human man with sun-bleached curly hair, in a sleeveless shirt and trousers, stands beside a long steering oar in a wooden stand, free and smiling, the ropes at his feet and a travel bag on his back.', 2.0),
+ "Village traitor": ("An elegant human woman with pinned-up dark hair, in a mayor's fine coat and gold chain, leaning on a short mast. With a sly smile she marks red rings on a map.", "The human woman with pinned-up dark hair, in a mayor's fine coat and gold chain, sits roped to the foot of a short mast, her wrists tied, her own map on her head as a paper hat.", 2.0),
+}

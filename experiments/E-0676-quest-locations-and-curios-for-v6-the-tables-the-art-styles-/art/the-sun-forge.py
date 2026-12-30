@@ -29,3 +29,8 @@ C = {
 "Kicking anvil": ("An old black anvil on four short iron legs with hooves, bucking and kicking out hard, sparks under its feet.", "The anvil stands still with its hooves together, its top polished and shining.", .9),
 "Wall of sunlight": ("Two tall brass posts set with round lenses, a solid wall of white-hot sunlight burning between them.", "The two brass posts stand there dark, with nothing at all between them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Blacksmith without a forge": ('A wolfkin woman, tall and strong, in a singed leather apron over a shirt and trousers, a little smoke rising from her, sitting sadly with both arms around her anvil.', 'A tall, strong wolfkin woman in a singed leather apron over a shirt and trousers stands grinning with an anvil under one arm and a hammer in her belt.', None),
+ "Sunlight thief": ('A sly human woman with a sleek black bob, in dark glasses, a fitted jacket and trousers, kneeling at a bowl of glowing liquid sunlight and filling it into glass jars.', 'A sly human woman with a sleek black bob, in a fitted jacket and trousers, kneels with one horseshoe bent tightly around her wrists and another around her ankles, her dark glasses crooked.', None),
+}

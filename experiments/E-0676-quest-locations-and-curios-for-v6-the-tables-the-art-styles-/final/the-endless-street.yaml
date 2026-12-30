@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Crooked lamp street, Corridor of front doors]
   after: He sits on the letter bag with a big grin and holds up his mended boots.
+  other:
+    sex: woman
+    name: "Postwoman with worn boots"
+    concept: "A wolfkin woman in a postwoman's blue coat, sitting on her full letter bag, her toes looking out of her worn-out boots."
+    skills:
+    - "nails thick new soles under her boots, so that she can leave this street at last"
+    - "sews her boots up with thick thread and gives them new soles"
+    after: "She sits on the letter bag with a big grin and holds up her mended boots."
 - name: Green lamp lighter
   concept: "A giggling corpse-caller man in a black robe and skull hat, on a short ladder, filling a crooked street lamp with glowing green oil."
   kind: person
@@ -110,6 +118,14 @@ curios:
   holds: [captive]
   rooms: [Leaning house lane, Broken-off street]
   after: "He stands tied to his own lamp post with rope, his wrists bound and the oil can on his head like a hat."
+  other:
+    sex: woman
+    name: "Green lamp lighter"
+    concept: "A giggling corpse-caller woman in a black robe and skull hat, on a short ladder, filling a crooked street lamp with glowing green oil."
+    skills:
+    - "roars at her until she climbs down with her hands up"
+    - "shoots the oil can out of her hand, and she gives up"
+    after: "She stands tied to her own lamp post with rope, her wrists bound and the oil can on her head like a hat."
 - name: Fallen green lamp
   concept: "The big iron head of a street lamp lying on a heap of cobbles, its thick glass still glowing green."
   kind: thing

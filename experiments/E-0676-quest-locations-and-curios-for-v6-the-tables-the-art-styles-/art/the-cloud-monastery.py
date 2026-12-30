@@ -28,3 +28,8 @@ C = {
 "Monk on a post": ("A lean monk standing on one leg on a chest-high wooden post, hitting out right and left with a very long bamboo stick.", "He stands on the ground before the wooden post and bows low, the bamboo stick lying at his feet.", 2.4),
 "Gate of prayer wheels": ("A closed white wooden gate between two stone posts, with seven golden prayer wheels set into it in a row.", "The white gate stands wide open between its posts, all its golden prayer wheels turning.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Wandering monk": ('A strong, beautiful nun with a long black braid under a straw hat, sitting on her bundle with a long staff and looking sadly at her bare toes through the holes in her worn sandals.', 'A strong nun with a long black braid under a straw hat stands laughing in whole new sandals, her bundle on her back and the staff over her shoulder.', None),
+ "Gold letter thief": ("A slender elf woman with copper-red hair in a stolen, hooded nun's robe, kneeling over a big holy book and cutting out its golden letters with scissors.", "An elf woman with copper-red hair in a nun's robe kneels beside a big holy book, blindfolded and gagged with white cloth, her hands tied with the cord of her robe.", None),
+}

@@ -102,6 +102,14 @@ curios:
   rooms: [Dripping tavern, Market on barrels]
   after: He stands there beaming, with a packed travel bag on his back and a frying pan over his shoulder.
   classic: cook who wants adventure
+  other:
+    sex: woman
+    name: "Cook with a ladle"
+    concept: "A tall, strong woman in a cook's apron, a ladle for a sword and a pot lid for a shield, begging the squad on one knee."
+    skills:
+    - "fights a practice round with her, and she does well"
+    - "tells her that every company needs a brave cook"
+    after: "She stands there beaming, with a packed travel bag on her back and a frying pan over her shoulder."
 - name: Crooked plumber
   concept: A sly woman in a leather apron, secretly sawing holes in an upright drain pipe, a big wheelbarrow of tools beside her.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: ["Plumber's workshop", Courtyard of gutters]
   after: She sits tied up in her own wheelbarrow, her hands and feet roped, and looks very annoyed.
   classic: tied up in a wheelbarrow
+  other:
+    sex: man
+    name: "Crooked plumber"
+    concept: "A sly man in a leather apron, secretly sawing holes in an upright drain pipe, a big wheelbarrow of tools beside him."
+    skills:
+    - "roars at him so suddenly that he falls into the wheelbarrow"
+    - "creeps up and tips him into his own wheelbarrow"
+    after: "He sits tied up in his own wheelbarrow, his hands and feet roped, and looks very annoyed."
 - name: Dried-up slime
   concept: A big slime, dried hard like old glue on top of an iron stove, with a bright blue core shining in its middle.
   kind: thing

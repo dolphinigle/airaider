@@ -287,12 +287,14 @@ The unit's page ends with a story read after one sentence that is already there,
 4. **The jobs come from the people of the unit table first** (E-0710, their titles without the person, weapon or animal); a new one only for clearly another kind of story. Nothing odd, nothing modern, no school, no orphanage.
 5. **As often as it is common in such a world:** the classics up to about 30 times in a background, a less common one about 10, an unusual one 3 to 5. Never spread evenly: a poorhouse cook is not as common as an innkeeper. Never the same job twice for one archetype in a background.
 6. **It suits the archetype,** as the job they were made for or as the last one they should have.
-7. **The story:** says the job near its start as something that is over ("She used to ..."); then one particular thing that happened in that job, which went as it did because they are that kind of person, shown and never named; plain words, 25 to 45 of them.
+7. **The story: believable and simple, like RimWorld's** (point 3970: "rimworld backstory is much simpler. we awim for believability"). Two plain full sentences or so: the job, what the days in it were like, and what the person was like at it because they are that kind of person (shown, never named). **No twist, no gag, no punchline, seldom a single incident.** Then the last sentence (8), an ordinary reason. 40 to 55 words in all. **Never a formula:** not "She used to be a cook who ..." every time. The standard, waiting for the designer: E-0761 `hand20.txt`. Rejected before it: incidents with a punchline, one-line portraits, and well-told stories that each end on a twist.
 8. **The end:** a merc's says why they look for a new company, growing out of the story and in ever new words. A captive's capture is a line of its own, shown only when somebody else caught them: Captive Market, faction, Prestige, request; not for a quest or an event (point 3959).
 9. **The job becomes the background as the card shows it:** "Soldier: city guard" (point 3956).
 10. **Check a table against the unit table** (E-0761 `compare.py`): which of its jobs are there, which are new, and how common each is in both.
 
-Writers: E-0761 `jobs.py` (the table), `story.py` (the stories).
+11. **One writer for a whole archetype** ("so they know how to roleplay it properly", point 3969): it reads the archetype's whole entry in [archetypes.md](archetypes.md), never a short summary or the name alone, and writes all backgrounds of that person in one conversation. **The same for a story typed by hand:** read the entry first.
+
+Writers: E-0761 `jobs.py` and `mend.py` (the table), `actor.py` (the stories; `stories.py` is the old way).
 
 ## 5. Measuring
 

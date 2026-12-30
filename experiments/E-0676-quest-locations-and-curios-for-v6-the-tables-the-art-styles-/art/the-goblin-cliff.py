@@ -28,3 +28,8 @@ C = {
 "Goblins' boot wheel": ("A tall wooden wheel with six old boots on its spokes, whirling round and kicking out. A gleeful green goblin man turns its crank.", "The boot wheel stands still. The goblin beside it stares at the broken crank in his hand.", 1.5),
 "Broken bathtub lift": ("A huge bathtub on torn ropes, crashed down on its side between the two tall wooden posts of its frame, filling the whole gap.", "The bathtub hangs level on four tight ropes high up under its frame. The way between the posts is free.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman in a net": ('A lean, athletic catfolk man in his prime, in climbing clothes, caught in a net that hangs from a wooden tripod, his arms crossed, his expression annoyed.', 'A lean, athletic catfolk man in climbing clothes stands laughing under a wooden tripod, his climbing rope over his shoulder, the net in a heap at his feet.', 1.9),
+ "Arrow seller": ('A smug, beautiful human woman with long blonde curls, in a fine fur hat and coat, sitting on the edge of a tall lidded basket full of arrows and holding up a handful for sale.', 'A human woman with long blonde curls and a fur hat sits in a tall basket under its tied-down lid, only her sour face and her bound hands looking out.', None),
+}

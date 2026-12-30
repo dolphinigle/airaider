@@ -28,3 +28,8 @@ C = {
 "Monk with candle snuffer": ("A sleepy monk with half-closed eyes, swinging a heavy brass candle snuffer as big as a bucket down on a long pole, a tall candle beside him.", "The monk stands there wide awake and smiling, his big brass snuffer sitting on the tall candle beside him.", None),
 "Boat stuck in a gate": ("A wooden fishing boat stuck fast in a stone gateway, wedged in from side to side, seaweed hanging from its planks.", "The boat lies in two halves, one at each post of the stone gateway, and the way between them is free.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman counting sand": ('A tired catfolk man, lean and handsome, in a plain grey tunic and trousers, at a heap of sand, counting the grains into a glass jar with tweezers and looking up with pleading eyes.', 'A lean, handsome catfolk man in a plain grey tunic and trousers sits on top of a heap of sand and laughs, a glass jar turned over beside him.', None),
+ "Feather seller": ('A sly, pretty woman with red curls, a laced bodice and a long skirt, with a tray of white feathers, a half-bald, angry goose under her arm.', 'A woman with red curls, a laced bodice and a long skirt stands with her neck and both wrists locked in a wooden yoke, a half-bald goose sitting proudly at her feet.', None),
+}

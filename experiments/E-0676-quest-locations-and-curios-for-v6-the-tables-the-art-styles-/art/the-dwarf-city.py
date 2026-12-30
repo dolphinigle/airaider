@@ -28,3 +28,8 @@ C = {
 "Hopping rock drill": ("A brass steam drill on three iron legs, hopping about and hammering its long point down, chips of stone and steam flying.", "The steam drill stands still with bent legs, a last little cloud of steam above it.", 1.3),
 "Giant padlock": ("A double iron gate between two stone posts, held shut by one padlock as big as a person.", "The giant padlock lies open on the ground, and both wings of the iron gate stand wide open between the posts.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Smith without a forge": ("A strong orc man with a braided black beard, in a shirt, trousers and a smith's leather apron, sitting sadly on a cold anvil with his hammer in his lap.", "A strong orc man with a braided black beard and a smith's leather apron sits up straight on an anvil with a broad grin, his shirt sleeves rolled up and a hammer over his shoulder.", None),
+ "Mine cart thief": ("A sly, handsome man with brown curls and a miner's lamp on his head, sitting in an iron mine cart on a heap of stolen silver plates and hugging some to his chest.", "A handsome man with tousled brown curls, a miner's lamp on his head and a sour face sits in an iron mine cart full of silver plates, his roped wrists tied to its edge.", 1.1),
+}

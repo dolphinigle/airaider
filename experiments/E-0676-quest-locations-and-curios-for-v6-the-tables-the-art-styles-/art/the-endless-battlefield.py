@@ -28,3 +28,8 @@ C = {
 "Knight in backwards helmet": ("A man in old knight's armour, his helmet stuck on back to front, hitting out blindly all around him with a blunt sword.", "He leans on his sword and looks out of his open helmet with a very red face.", None),
 "Thicket of pikes": ("Hundreds of long pikes and broken shields, stuck into each other as densely as a high thorn hedge.", "A wide way leads through the thicket of pikes and shields.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Deserter with white flag": ('A tired, strongly built dragonkin man in a torn blue coat, sitting on his helmet. He waves a white handkerchief on a stick and smiles hopefully.', 'He sits there grinning, the stick over his shoulder, the handkerchief tied to its end as a travel bundle.', None),
+ "Proud flag bearer": ("A proud human man with a square jaw and a curled black moustache, in an officer's blue coat, sitting on a drum with a huge army flag in his fist and shouting orders.", 'He sits on the drum, rolled up in his own flag from neck to knees and tied with its cord, red with anger.', None),
+}

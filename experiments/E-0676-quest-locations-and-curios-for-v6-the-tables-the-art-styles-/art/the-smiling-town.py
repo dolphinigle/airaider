@@ -28,3 +28,8 @@ C = {
 "Neighbour with garden tools": ("A smiling woman with a silver collar, handing out sharp rakes and shears. Two blank-eyed, smiling men in collars already raise theirs like weapons.", "All three kneel happily around a big pot of roses, the rakes and shears lying beside them.", None),
 "Smile inspector": ("A big dragonkin man in a guard's uniform and a silver collar before a closed white gate between two posts. He smiles perfectly and points at his teeth.", "The white gate stands wide open between its posts, and he salutes beside it with an empty smile.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man with a false smile": ('A wolfkin woman in a neat blue dress and a flowery apron, with worried, pleading eyes. She holds a painted wooden smile on a stick before her mouth.', 'She grins with all her real teeth, in a neat blue dress and a flowery apron, the wooden smile broken in two at her feet.', None),
+ "Lucky necklace seller": ('A slick, pretty woman with black curls, in a checked coat, standing between the shafts of a wooden handcart full of glowing silver collars. With an oily smile she holds one out like a necklace.', 'She stands between the shafts like a donkey, her wrists roped to them and a carrot in her mouth, and rolls her eyes.', None),
+}

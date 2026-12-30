@@ -100,6 +100,14 @@ curios:
   rooms: ["Old pilgrims' camp", Statues of one life]
   after: He stands tall and laughs, his hands on his golden belt, and the cup lies empty at his feet.
   classic: old champion
+  other:
+    sex: woman
+    name: "Old champion"
+    concept: "A strong, handsome old woman with a thick white braid and a golden champion belt, sitting over a full cup and not daring to drink."
+    skills:
+    - "fights a round with her, and she wins without any magic water"
+    - "tells her that the company needs exactly what she has learned"
+    after: "She stands tall and laughs, her hands on her golden belt, and the cup lies empty at her feet."
 - name: Man with false beard
   concept: "A sly man in a doctor's coat beside a table of little bottles, his long white false beard hanging half off his chin."
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Quiet birch road, Birches with mirrors]
   after: He kneels beside his table with a sour face, his wrists tied together with his own long false beard.
   classic: quack doctor
+  other:
+    sex: woman
+    name: "Woman with false beard"
+    concept: "A sly woman in a doctor's coat beside a table of little bottles, her long white false beard hanging half off her chin."
+    skills:
+    - "tastes her cure for old age, and it is only pond water"
+    - "roars at her until she confesses that she sells pond water"
+    after: "She kneels beside her table with a sour face, her wrists tied together with her own long false beard."
 - name: Crust of glowing salt
   concept: A broken marble bowl on a stone foot, thickly crusted with glowing blue salt where the magic water has dried.
   kind: thing

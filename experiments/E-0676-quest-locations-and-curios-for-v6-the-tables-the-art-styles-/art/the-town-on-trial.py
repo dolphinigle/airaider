@@ -28,3 +28,8 @@ C = {
 "Goat on trial": ("An angry black goat in a broken wooden dock, ramming out with its big horns, splinters flying.", "The goat lies in what is left of the dock with half-closed eyes, chewing calmly.", 1.2),
 "Heap of brooms": ("A huge heap of brooms, black cauldrons and pointed hats, tangled together.", "The heap of brooms and cauldrons is parted in two, with a clean path between.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman in the stocks": ('A catfolk man, lean and strong, in a patched shirt and trousers, sitting with both feet locked in wooden stocks, a squashed tomato on his head, defiantly sticking out his tongue.', 'He sits on top of the open stocks, swinging his feet and laughing.', None),
+ "Corrupt judge": ("A dragonkin woman in a judge's black robe and a curly white wig, elegant, sitting in a high carved chair and greedily counting coins from a bulging bag.", 'She sits sourly in her high chair, her hands tied with a red bell rope, her wig back to front over her eyes.', 1.4),
+}

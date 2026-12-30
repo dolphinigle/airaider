@@ -28,3 +28,8 @@ C = {
 "Snow bear in armour": ("A white bear in leather armour, rearing up and slashing with its claws, a spiked iron collar cutting tightly into its neck.", "The white bear lies on its belly, chin on its paws and neck free, the open collar beside it.", 1.9),
 "Wall of ice": ("A thick wall of clear ice between two dark rocks, a dozen broken axes stuck in it.", "The wall of ice has a wide gap in it down to the ground, broken lumps lying beside the two rocks.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman frozen in ice": ("A dragonkin man in a traveller's coat, frozen up to his neck in a block of clear ice and calling for help.", 'He stands dripping and laughing in a puddle, both arms stretched up high.', 1.7),
+ "Looter in sleeping bag": ('A graceful elf woman with a long dark plait, in white furs, sitting in a thick fur sleeping bag and greedily counting a heap of silver cups.', 'She sits laced up to her chin in the sleeping bag like a caterpillar, sour, her roped hands sticking out at the top.', None),
+}

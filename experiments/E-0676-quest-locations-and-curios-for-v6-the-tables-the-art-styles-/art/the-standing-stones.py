@@ -28,3 +28,8 @@ C = {
 "Angry wicker man": ("A giant man woven out of willow rods, scowling and swinging his thick woven arms.", "Only a heap of loose willow rods is left, with his woven head on top.", 2.1),
 "Bonfire stack": ("A high stack of heavy logs and brushwood, built up like a wall for a great fire, with dry straw stuffed between.", "The wood lies in two heaps, with a wide path between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Cultist who wants out": ('A slender, nervous woman with freckles and short copper hair, in a red hooded robe, sitting on a packed suitcase and biting her nails.', 'The slender woman with freckles and short copper hair sits on the suitcase in a plain blouse and long skirt and laughs, the red robe thrown on the ground.', None),
+ "Sign painter": ('A tall, strong wolfkin man in a red hooded robe, painting red spirals on a waist-high stone with a thick brush. A pot of red paint stands beside him.', 'The tall, strong wolfkin man in the red hooded robe kneels beside the waist-high stone with red spirals on it, his wrists roped together and his own hood tied down over his face.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Boaster with a hammer": ("A boastful orc man at a tall strength game with a bell at its top, swinging a huge wooden hammer far back behind him.", "He stares up at the bell with his mouth open, the hammer on the ground beside him.", 1.7),
 "Collapsed silk tent": ("A big striped silk tent that has fallen down, a high tangle of silk, ropes and broken poles.", "The striped tent stands upright again, open at both ends, and one can walk straight through it.", 1.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sword for hire": ('A strong orc man with a shaved head and a short brown beard, in a leather jerkin and trousers, a sword on his back, yawning on a crate beside a wooden sign with a painted sword and coin.', 'A strong orc man with a shaved head and a short brown beard, in a leather jerkin and trousers, a sword on his back, sits up on a crate with a wide grin and a full purse in his hand, a wooden sign with a painted sword and coin lying broken on the ground.', None),
+ "Pickpocket with long sleeves": ('A slim, sly, pretty woman with short black hair, in a silk robe with very long, wide sleeves, sitting on a barrel and pulling one stolen purse after another out of them.', 'A slim woman with short black hair, in a silk robe with very long, wide sleeves, sits on a barrel and sulks, her hands caught in her own two sleeves, which are knotted tightly together.', None),
+}

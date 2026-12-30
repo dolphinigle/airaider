@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: [Row of book carts, War horse shade, Prayer tent]
   after: She stands there smiling, her shield on her back and the book held tightly under her arm.
+  other:
+    sex: man
+    name: "Reading knight"
+    concept: "A frightened man in white armour and round glasses, hiding behind his shield with a half-burned book and waving to the squad for help."
+    skills:
+    - "knows the book and tells him how the burned chapters end"
+    - "offers him a place in a company where nobody burns books"
+    after: "He stands there smiling, his shield on his back and the book held tightly under his arm."
 - name: Book burner
   concept: A stout woman with soot on her face, happily shovelling books from a heap into an iron fire basket.
   kind: person
@@ -108,6 +116,14 @@ curios:
   rooms: [Row of book carts, Field kitchen]
   after: She kneels beside the heap of books with a cloth hood over her head and her wrists roped together.
   classic: hood over the head
+  other:
+    sex: man
+    name: "Book burner"
+    concept: "A burly man with soot on his face, happily shovelling books from a heap into an iron fire basket."
+    skills:
+    - "sneaks up behind him and pulls a hood over his head"
+    - "roars at him to drop the shovel and kneel, and puts a hood on him"
+    after: "He kneels beside the heap of books with a cloth hood over his head and his wrists roped together."
 - name: Heap of magic ash
   concept: A heap of ash from burned magic books, as high as a person, glittering in every colour of the rainbow.
   kind: thing

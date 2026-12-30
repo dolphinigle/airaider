@@ -28,3 +28,8 @@ C = {
 "Cactus who wants hugs": ("A round green cactus with a friendly face, lunging forward with its two thorny arms wide open for a hug.", "The round cactus hugs a fat red cushion with its eyes closed, and smiles.", 1.2),
 "Two-headed meat eater": ("A meat-eating plant with two thick necks growing far apart, its two huge open mouths full of teeth meeting between them.", "Both mouths of the meat-eating plant are shut tight, and the two necks lean far apart, with a wide gap between them.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a jug plant": ("A giant green plant shaped like a jug, with a wet, worried woman with short black curls in it, in a desert traveller's tunic, only her head and arms above its edge.", "The jug plant lies on its side, and she stands beside it in a desert traveller's tunic and trousers, dripping wet and grinning.", 1.5),
+ "Sunbathing plant keeper": ("A dragonkin woman in a short linen top and skirt, dozing on her back in warm sand between robbed travellers' bags, stolen necklaces around her neck and slices of cucumber on her eyes.", 'Only her angry head sticks out of a firm heap of sand, one slice of cucumber still on her forehead.', 0.4),
+}

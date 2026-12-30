@@ -28,3 +28,8 @@ C = {
 "Archer with foggy glasses": ("A cheerful archer in thick, foggy glasses, shooting arrow after arrow in every direction. Some of them are stuck in his own hat.", "He laughs with clear, shining glasses, his bow on his back and all his arrows in their quiver.", None),
 "Two polite knights": ("Two knights in polished armour, stuck side by side in a narrow gate between two wooden posts. Both bow deeply, each waving the other forward.", "They stand one beside each post of the gate, still bowing to each other. The gate between them is free.", 1.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Adventurer nobody picked": ('A tall, strong, shy dragonkin woman in patched travelling clothes, sitting all alone and sad on a long empty bench, a packed rucksack at her feet.', 'She sits on the bench beaming with both thumbs up, the rucksack on her back.', None),
+ "Impostor knight": ("A tall, strong orc woman with a black braid and a crooked false moustache, squeezed into a silver knight's armour far too small for her, bowing with great elegance.", 'She stands there sourly, her iron gloves chained together, a ball and chain at her foot. The false moustache lies on the ground.', None),
+}

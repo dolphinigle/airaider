@@ -28,3 +28,8 @@ C = {
 "Dancing dagger": ("A curved dagger with a purple glow, dancing in the air by itself over a small wooden altar and slashing wildly.", "The dagger sticks in the top of the wooden altar up to its handle.", 1.6),
 "Magic barrier": ("A high, shimmering wall of purple light between two stone posts carved with glowing signs.", "The two stone posts stand alone, dark, with nothing between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Three-armed warlock": ('An elf woman with long black hair in a purple robe, quarrelling with the red clawed third arm that grows from her shoulder and pulls her ear.', 'She smiles with relief and shakes hands with her own red third arm.', None),
+ "Summoner with chalk": ('A wolfkin woman in a purple robe and a tall pointed hat, kneeling and drawing a glowing magic circle around herself with chalk.', 'She kneels in the smudged circle, her hands roped behind her and her tall hat pulled down to her sour mouth.', None),
+}

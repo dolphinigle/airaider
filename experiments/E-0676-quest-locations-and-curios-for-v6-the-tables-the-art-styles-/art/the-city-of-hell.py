@@ -29,3 +29,8 @@ C = {
 "Wild revolving door": ("A revolving door of black iron, whirling like mad, each of its heavy wings set with sharp iron horns.", "The black iron door stands still, one wide opening turned towards the path.", 2.0),
 "Gate of iron forks": ("A gate of giant three-pointed iron forks, planted side by side in a tight row.", "Of the middle forks only short stumps are left, a wide gap between the iron forks that still stand.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Soul banker": ('An elf woman with sleek silver hair, in a top hat, a fine tailcoat and trousers, greedily counting glowing souls in bottles, beside an iron post with a chain and collar.', 'An elf woman with sleek silver hair, in a fine tailcoat and trousers, stands chained to an iron post by a collar, her hands bound and her top hat crushed, looking very bored.', None),
+ "Servant with a suitcase": ("A wolfkin woman in a servant's red jacket and black skirt, sitting sadly on her suitcase and staring at one last glowing red word on her hand.", "A wolfkin woman in a servant's red jacket and black skirt stands with a suitcase on her shoulder and holds up her bare hand with a big laugh.", None),
+}

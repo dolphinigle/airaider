@@ -28,3 +28,8 @@ C = {
 "Tile-throwing monk": ("A fierce dragonkin woman in a red monk's robe beside a tall stack of stone tiles, hurling one of them.", "She bows low with her hands together. All the tiles in the stack are broken in two.", None),
 "Door with a claw lock": ("A red double door in a stone frame, shut tight, with golden dragons on it. Its big golden keyhole has the shape of a dragon's claw.", "Both red doors stand wide open, with a claw sticking in the keyhole.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Half-shaven novice": ("A strong, fit, beautiful woman in an orange nun's robe, one half of her head shaved, long chestnut hair on the other. She looks unhappily at a razor in her hand.", 'A strong, fit woman in plain farm clothes stands with a huge grin, one half of her head shaved, long chestnut hair on the other, an orange robe on the ground.', None),
+ "Thieving priestess": ('A dragonkin man, a broad-shouldered priest in red and gold silk, kneeling beside a stone post and hiding stolen coins in his wide sleeve.', 'A dragonkin man, a priest in red and gold silk, kneels chained to a stone post by an iron collar, his wrists in irons and coins on the ground.', 1.1),
+}

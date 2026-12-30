@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: [Howling rock, Wall of dens]
   after: She sits on the rock with a big grin, a travel bag over her shoulder and the bone in her belt.
+  other:
+    sex: man
+    name: "Man raised by wolves"
+    concept: "A lonely wild-haired man in wolf furs, crouching on a low rock beside a gnawed bone and stretching out a hand to the squad."
+    skills:
+    - "shows him that the company is a pack too, with a place for him"
+    - "gives him the first hot meal of his life, and he wants more"
+    after: "He sits on the rock with a big grin, a travel bag over his shoulder and the bone in his belt."
 - name: Wolf trainer
   concept: A broad orc man in a studded leather coat, sitting on a bench and lacing up the thick padded sleeve that his wolves may bite.
   kind: person
@@ -112,6 +120,14 @@ curios:
   after: He sulks on the bench, both his arms laced up to the elbows in the one padded sleeve, like in a muff.
   picture: q013-c1-2
   words: {title: "A broad orc man on a bench.", before: "a broad, grown green-skinned orc man with short tusks, a shaved head and a grey beard, in a long black leather coat full of iron studs, sitting on a plain wooden bench. On his one arm he wears an enormously thick, padded, tooth-marked sleeve of brown leather, as fat as a pillow, and with his other hand he pulls its laces tight, humming contentedly.", after: "the same man with the same face and coat, sitting on the same bench and sulking, both his arms stuck from the two ends into the one thick padded sleeve, like hands in a muff, the laces wound around his wrists and tied in a tight knot."}
+  other:
+    sex: woman
+    name: "Wolf trainer"
+    concept: "A strong orc woman in a studded leather coat, sitting on a bench and lacing up the thick padded sleeve that her wolves may bite."
+    skills:
+    - "creeps up, pulls the sleeve over both her hands and laces it shut"
+    - "growls like the leader of the pack until she puts both her hands into the sleeve"
+    after: "She sulks on the bench, both her arms laced up to the elbows in the one padded sleeve, like in a muff."
 - name: White wolf pelt
   concept: The snow-white pelt of a giant wolf, stretched on a wooden frame higher than a person.
   kind: thing

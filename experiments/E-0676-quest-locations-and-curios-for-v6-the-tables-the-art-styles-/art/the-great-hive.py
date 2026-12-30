@@ -28,3 +28,8 @@ C = {
 "Bee on guard": ("A big stern bee, taller than a person, with a black head like a helmet, jabbing its long sting forward like a sword.", "The big bee stands politely aside, its sting pulled in and one leg raised in a greeting.", 1.2),
 "Sealed wax door": ("A six-sided door of thick yellow wax in a heavy frame of brown wax, sealed shut all the way round.", "The yellow wax door has a wide hole in it, big enough to walk through.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Singing drunk mercenary": ('A broad-shouldered wolfkin man in his prime, in dented steel armour, sitting on the ground with a huge clay mead jug in his arms and singing to it with closed eyes.', 'A broad-shouldered wolfkin man in dented steel armour stands up straight beside the huge clay mead jug, wide awake, one hand at his brow in a salute.', None),
+ "Honey thief": ('A masked catfolk woman in a dark jacket and trousers, leaning into an open cell in a tall block of golden honeycomb, a dripping sack of stolen honey on her back.', 'A masked catfolk woman in a dark jacket is stuck in a golden wax cell up to her chest, her hands tied in front of her, honey in her hair, looking sour.', 1.6),
+}

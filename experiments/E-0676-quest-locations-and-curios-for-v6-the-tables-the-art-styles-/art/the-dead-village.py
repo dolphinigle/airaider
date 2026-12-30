@@ -28,3 +28,8 @@ C = {
 "Zombie in the well": ("An old stone well covered in green slime. A dripping zombie climbs out of it, clawing far out with both hands.", "The well is quiet and empty, with only two muddy hand prints on its slimy edge.", 1.3),
 "Wagon on its side": ("A big wooden farm wagon lying on its side, barrels, chairs and an iron stove spilled out of it in a heap.", "The wagon stands loaded on its wheels again, turned to the side, a free way beside it.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Stinking pig farmer": ("An orc woman, strong and beautiful, with thick black braids, in a farmer's shirt and dungarees, stuck in a wooden trough of thick brown muck, flies all around her. She holds her nose and waves desperately.", "An orc woman with thick black braids, in a farmer's shirt and dungarees, sits in the trough in clean soapy water, shining and laughing, a towel around her neck.", 1.1),
+ "Looter at a cupboard": ('A catfolk woman, slim and nimble, in a patched vest and trousers, with a sack full of silver plates, leaning deep into a tall kitchen cupboard and reaching for a last silver spoon.', 'A tall kitchen cupboard, locked. The sour face and roped hands of a catfolk woman look out through the heart-shaped hole in its door.', 1.8),
+}

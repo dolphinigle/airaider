@@ -28,3 +28,8 @@ C = {
 "Living statue": ("A half-melted bronze statue of a warrior on a stone base, come to life with glowing eyes and swinging its big fist.", "The bronze warrior stands stiff on its base, its arm hanging down and its eyes dark.", 1.9, "figure"),
 "Melted archway": ("A stone archway closed by a thick curtain of melted grey stone, run down like wax.", "The stone curtain in the archway has a big hole in it, high enough to walk through.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man under rubble": ("A dusty, strong woman with short red curls, in a shirt and builder's apron, stuck up to her waist under a heap of stones, her chin resting glumly in her hand.", "A dusty, strong woman with short red curls, in a shirt and builder's apron, sits on top of a heap of stones, laughing and showing off her strong arms.", 0.9),
+ "Looter with silver lump": ('A grinning wolfkin man, broad-shouldered, in a patched vest and trousers, with a full sack on his back, dragging away a big lump of silver candlesticks melted together.', 'A wolfkin man, broad-shouldered, in a patched vest and trousers, sits sulking beside a big lump of melted silver candlesticks, both his wrists chained to one of them.', None),
+}

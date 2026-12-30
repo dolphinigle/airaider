@@ -28,3 +28,8 @@ C = {
 "Eager zombie undertaker": ("A beaming zombie undertaker in a black top hat with a measuring tape, leaning over an open coffin and reaching out greedily with both arms.", "He sits on the edge of the coffin and planes a loose board, deep in his work.", 1.1),
 "Wall of coffins": ("Heavy black coffins stacked up into a high, solid wall.", "The wall of black coffins has a wide gap in it, broken boards lying around.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman with toe tag": ('An elf man with a long copper braid and an athletic build, in travelling clothes, sitting barefoot on a stone table and puzzling over the name tag on his own toe.', 'An elf man with a long copper braid and an athletic build, in travelling clothes, sits on the stone table with his boots on, laughing and waving the name tag.', 1.5),
+ "Gravedigger with price tags": ("A sly, pretty woman with a loose auburn bun, in a muddy gravedigger's coat, sitting on a coffin with two grey feet sticking out of it. She ties a price tag to one big toe.", 'A woman sits on the coffin wrapped in bandages like a mummy, arms and all, only her pretty, sour face showing.', 1.3),
+}

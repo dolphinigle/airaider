@@ -28,3 +28,8 @@ C = {
 "Crate with claws": ("A big wooden crate with two round holes, two long, striped, furry arms slashing out of them with sharp claws.", "The two striped paws hang down limply out of the holes of the crate, their claws drawn in.", 1.2, "figure"),
 "Stuck revolving door": ("A carved revolving door in a round wooden frame, a stuffed giraffe jammed tight in it, its long neck sticking out.", "The stuffed giraffe stands beside the round frame, and the way through the door is free.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man holding up a vase": ('A tall, strong orc woman with a long black braid, a sleeveless red tunic and trousers, shaking arms and a pleading look, holding a huge painted porcelain vase above her head and about to drop it.', 'An orc woman with a long black braid and a red tunic shakes out her arms with a relieved smile, the huge painted porcelain vase standing safely beside her.', 1.5),
+ "Lady who buys stolen crowns": ('A haughty, handsome lord with a trim brown moustache, in a silk coat and a huge feathered hat, sitting on a velvet stool. He holds a bidding paddle, three golden crowns in his lap.', 'A haughty man, a lord with a trim brown moustache, in a silk coat, sits with his nose in the air and his huge feathered hat crooked, his wrists in irons, the bidding paddle hung around his neck.', None),
+}

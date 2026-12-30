@@ -28,3 +28,8 @@ C = {
 "Giant scorpion": ("A red scorpion as big as a horse, its claws spread, stabbing down with its dripping sting.", "A thick leather bag is tied over the scorpion's sting, and its claws hang down.", 1.5),
 "Armadillo in the gap": ("A giant armadillo rolled up into an armoured ball, stuck fast between two red rocks and plugging the whole gap.", "The gap between the two red rocks is free. The armadillo stands beside it on short legs, sniffing.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Miner under fallen rocks": ("A dragonkin man, broad and strong, in a miner's helmet and leather vest, stuck up to his waist under fallen red rocks and stretching out a hand for help.", "He stands laughing beside the red rocks in his miner's helmet, his pickaxe over his shoulder and a travel bag on his back.", 0.8),
+ "False guide": ("A catfolk woman, slender and slyly smiling, in a guide's blue scarf, blouse and trousers, sitting against a boulder and drawing maps, a pile of rolled maps beside her.", 'She sits in her blue scarf, chained to the boulder by her waist and both wrists, her smile gone, the maps out of her reach.', None),
+}

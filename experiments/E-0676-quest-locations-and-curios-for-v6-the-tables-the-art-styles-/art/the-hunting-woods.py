@@ -28,3 +28,8 @@ C = {
 "Snapping bear trap": ("An iron bear trap as wide as a cart wheel, its rusty toothed jaws snapping shut by themselves again and again.", "The rusty jaws of the bear trap are clamped around a thick branch and lie still.", .7),
 "Giant molehill": ("A huge fresh brown molehill pushed up between two birch trunks, filling the whole gap.", "A clear path leads right through the brown earth between the two birch trunks.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Hurt forest ranger": ("An elf man with long chestnut hair tied back, in a green ranger's cloak, sitting in pain against a mossy log with one boot off and a badly swollen ankle.", 'He sits smiling against the mossy log in his green cloak, his ankle neatly splinted, his bow over his shoulder and his bag packed.', None),
+ "Big-game hunter": ('A vain, beautiful woman with red curls, a big feathered hat and a hunting jacket, laughing between a wooden post hung with horns and a cage full of frightened rabbits.', 'She stands roped to her own post from her shoulders to her knees, the long feather on her hat drooping. The cage is open and empty.', None),
+}

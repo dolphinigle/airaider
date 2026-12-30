@@ -28,3 +28,8 @@ C = {
 "Iron-eating beast": ("A scaly brown beast as big as a boar, snapping forward with strong iron-grey teeth. A sword with bites taken out of it lies before its feet.", "The scaly beast sits on its thick tail and happily chews a lump of old iron, the bitten sword beside it.", .9),
 "Gate of grinding gears": ("Two giant iron gears turning against each other between two brass posts, filling the whole gap with their grinding teeth.", "The gears stand still, raised by a thick root stuck between their teeth, with room to walk through below.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man at a crank": ('A muscular orc woman with short black hair, in a sleeveless top and trousers, dripping with sweat, leaning tiredly on the crank of a tall brass machine.', 'A muscular orc woman with short black hair, in a sleeveless top and trousers, stands beside a tall brass machine with a huge grin, its broken-off crank over her shoulder.', None),
+ "Mad inventor": ('A handsome, lanky man with wild blond hair standing on end and a burnt white coat, laughing madly over a small brass machine on a stand, which smokes and sparks.', 'A lanky man with wild blond hair and a burnt white coat sits offended beside a dead little brass machine, his wrists in irons and a big iron ball chained to his ankle.', None),
+}

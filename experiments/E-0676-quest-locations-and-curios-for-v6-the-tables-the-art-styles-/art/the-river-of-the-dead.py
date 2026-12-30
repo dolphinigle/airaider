@@ -28,3 +28,8 @@ C = {
 "Death at a chessboard": ("Death, a tall skeleton in a black hooded cloak, sitting at a small chess table and swinging his scythe in a wide stroke before him.", "He sits at the chess table scratching his skull, the scythe lying on the ground.", None),
 "Ferryman who wants a coin": ("A tall skeleton ferryman in a dark hooded robe between two stone posts. His long oar bars the way between them, and he holds out one bony hand, open and empty.", "The skeleton ferryman stands aside at one stone post, his oar upright, his bony hand closed around a coin.", 1.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Harper with broken strings": ('An elf man with long dark hair, in a green tunic, sitting sadly on a stone with a wooden harp in his lap, its strings snapped and curling.', 'An elf man with long dark hair, in a green tunic, sits on the stone and plays the mended harp with closed eyes and a smile.', None),
+ "Coin thief": ('A wolfkin man, lean and strong, in dark clothes with wet sleeves, kneeling at a big stone bowl full of old silver coins and greedily scooping them into his bag.', 'A wolfkin man, lean and strong, in dark clothes with wet sleeves, kneels at the full stone bowl, sour, a cork life ring stuck tightly around his arms, his wrists roped.', 0.8),
+}

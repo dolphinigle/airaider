@@ -28,3 +28,8 @@ C = {
 "Poisoned rose": ("A giant dark red rose in a silver pot, whipping its long stem about. The stem is full of long thorns that drip green poison.", "The rose stands quietly in its silver pot with a smooth green stem, without a single thorn.", 1.4),
 "Stuck round table": ("A huge round oak table standing on its edge, jammed tight in a white stone doorway and filling it from side to side.", "The white stone doorway is free, the round table leaning beside it.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Princess with straw knight": ("A lively, handsome prince in a blue silk ball suit and a knight's helmet beside a battered straw knight. He holds out his broken fire poker with a pleading look.", 'He laughs with a real sword raised high beside the straw knight. The broken fire poker lies at his feet.', None),
+ "Evil royal adviser": ('A cold, handsome man with sleek auburn hair, in black velvet, with a thin smile, sitting at a small desk and stamping a big golden seal on one paper scroll after another.', 'He sits sourly at his desk, his hands and waist tied to the chair with red ribbon, a big wax seal on the knot.', None),
+}

@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Bulging castle yard, Kitchen of copper moulds]
   after: She salutes with a big grin, her mop over her shoulder like a spear.
+  other:
+    sex: man
+    name: "Castle servant with mop"
+    concept: "An elf man in a servant's waistcoat and a soldier's helmet, leaning on his mop, tired from fighting the slimes alone."
+    skills:
+    - "praises his courage and gives him a place in the squad"
+    - "promises him that he will never have to scrub a floor again"
+    after: "He salutes with a big grin, his mop over his shoulder like a spear."
 - name: Slime trainer
   concept: An orc man in a red circus coat, holding a hoop for slimes to jump through, his feet up on the open castle stocks.
   kind: person
@@ -111,6 +119,14 @@ curios:
   after: He sits with both feet locked in the stocks, his hands roped together and his own hoop around his neck.
   picture: q178-c1-2
   words: {title: "An orc man behind a pair of stocks.", before: "a grown, stout orc man with green skin, short tusks and a curled black moustache, in a red circus coat with golden braid, white trousers and black boots, sitting on a low stool behind wooden foot stocks: two thick boards with two half-round holes, held by two short posts, the upper board swung up. His feet rest comfortably in the open notches of the lower board, and he grins and holds up a hoop wound with red ribbon.", after: "the same man with the same face, moustache and clothes, sitting on the same stool, both boards of the same stocks shut and locked around his ankles, his wrists tied together in front of him with rope, his own ribboned hoop hanging around his neck, looking glum."}
+  other:
+    sex: woman
+    name: "Slime trainer"
+    concept: "An orc woman in a red circus coat, holding a hoop for slimes to jump through, her feet up on the open castle stocks."
+    skills:
+    - "creeps up and snaps the stocks shut around her ankles"
+    - "gives the order like a ringmaster, and she locks her own feet in"
+    after: "She sits with both feet locked in the stocks, her hands roped together and her own hoop around her neck."
 - name: Silver bars in jelly
   concept: A tall block of hard, clear green jelly, with thick bars of pure silver shining inside it.
   kind: thing

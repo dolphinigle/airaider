@@ -28,3 +28,8 @@ C = {
 "Slapping cactus": ("A tall purple cactus with round, flat leaves like paddles, all of them slapping wildly about with their long prickles.", "The purple cactus stands still, every leaf wrapped in thick cloth and hanging down.", 1.7),
 "Bone gate": ("A high double gate of giant bones between two posts with skulls on top, tied shut with dozens of leather straps.", "Both wings of the bone gate stand wide open between the posts, cut straps hanging from them.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Cultist with painted eye": ('An elf man, handsome, with long silver hair and a purple cult robe, kneeling at a bucket of water. Unhappily he scrubs with a wet cloth at the big eye painted on his forehead.', 'He kneels beside the bucket with a clean forehead and a bright smile, his purple hood thrown back.', None),
+ "Star stone thief": ('A sly, slim orc woman with a long black braid and a dusty coat, kneeling at a big open sack and stuffing it with glowing purple stones.', 'She sits tied up in the sack to her neck, hands and all, with a sour face. The purple stones lie around her.', None),
+}

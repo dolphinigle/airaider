@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Seaweed deck, Rotten cargo hold, "Ship doctor's cabin"]
   after: He sits on top of the coil of rope with a relieved grin, his travel bag over his shoulder.
+  other:
+    sex: woman
+    name: "Stowaway on wrong ship"
+    concept: "A frightened wolfkin woman peeping with wide eyes out of a chest-high coil of thick rope, one hand stretched out to the squad."
+    skills:
+    - "tells her that the squad is alive, and will take her along"
+    - "offers her good pay and a crew that still breathes"
+    after: "She sits on top of the coil of rope with a relieved grin, her travel bag over her shoulder."
 - name: Looter in a captain's coat
   concept: A catfolk woman in a dead captain's hat and coat, sitting at the stump of a mast and pulling golden rings off a skeleton's hand.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: ["Passengers' dining room", Hammock deck]
   after: She sits there furious, roped to the stump of the mast by her waist and her wrists, the hat down over one eye, the skeleton beside her.
   classic: tied to a mast
+  other:
+    sex: man
+    name: "Looter in a captain's coat"
+    concept: "A catfolk man in a dead captain's hat and coat, sitting at the stump of a mast and pulling golden rings off a skeleton's hand."
+    skills:
+    - "pushes him against the mast and ties him fast"
+    - "roars at him to put his arms around the mast behind him"
+    after: "He sits there furious, roped to the stump of the mast by his waist and his wrists, the hat down over one eye, the skeleton beside him."
 - name: Moonlight sail
   concept: A torn sail on a broken wooden frame, its cloth as thin as mist and glowing like moonlight.
   kind: thing

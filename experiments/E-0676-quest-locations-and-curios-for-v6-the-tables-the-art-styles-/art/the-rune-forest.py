@@ -28,3 +28,8 @@ C = {
 "Hopping log": ("A thick log with a glowing blue rune on it, hopping along on its end and thumping down hard, clods of earth flying up.", "The log lies still on its side, a bare patch where the rune was.", 1.3),
 "Gate with rune wheels": ("A gate of thick logs between two posts, locked by three wooden wheels with runes around their edges.", "The gate stands wide open between its two posts.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Carver with frozen boots": ('A woman with a brown bun, in a linen shirt, trousers and leather apron, a chisel in her hand, standing on a flat glowing rune stone. Both her boots are frozen fast in a lump of ice.', 'She stands on the flat stone and laughs, her boots free and dripping, her chisel raised high.', None),
+ "Rune-caller at a stump": ('A woman with blue painted arms and long loose black hair, a rune-caller with an evil grin, kneeling at a tree stump. She nails a straw doll in little armour to it.', 'She kneels at the stump with a sour face, its thick roots wound tightly around her wrists and ankles.', None),
+}

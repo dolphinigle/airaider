@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Baptism chapel, Barred side chapels]
   after: She sits upright with a fierce smile, a clean bandage on her arm and both hands on her sword.
+  other:
+    sex: man
+    name: "Wounded cathedral knight"
+    concept: "A man in dented silver armour, sitting on a church bench with a bleeding arm and his head bowed."
+    skills:
+    - "cleans the wound and bandages his arm"
+    - "tells him that the cathedral will be free tonight, while his arm is bandaged"
+    after: "He sits upright with a fierce smile, a clean bandage on his arm and both hands on his sword."
 - name: Statue breaker
   concept: An orc woman with a hammer and a chisel, cutting the face off a small stone saint.
   kind: person
@@ -110,6 +118,14 @@ curios:
   after: She kneels beside the saint with a sour face, her wrists roped and a red banner wound tightly around her arms.
   picture: q039-c1-2
   words: {title: "An orc woman beside a small stone saint.", before: "a strong, grown green-skinned orc woman with short tusks and dark brown hair in a thick plait, in a red tunic, a leather apron and boots, grey with stone dust. She stands bent over a small stone figure of a robed, bearded saint, which reaches up to her chest, and with hammer and chisel cuts at its face, half of which is already flat. Chips of stone lie on the ground.", after: "the same woman with the same face, plait and clothes, kneeling beside the same half-faced stone saint, looking sour, her wrists tied together in front of her with rope and a long red cloth banner wound tightly around her upper body and arms. The hammer and chisel lie on the ground."}
+  other:
+    sex: man
+    name: "Statue breaker"
+    concept: "An orc man with a hammer and a chisel, cutting the face off a small stone saint."
+    skills:
+    - "stands as still as a statue, then suddenly speaks to him"
+    - "roars like the wrath of heaven"
+    after: "He kneels beside the saint with a sour face, his wrists roped and a red banner wound tightly around his arms."
 - name: Old blue window
   concept: A tall church window of magic blue glass, glowing and sparkling like one huge sapphire, standing in a wooden frame.
   kind: thing

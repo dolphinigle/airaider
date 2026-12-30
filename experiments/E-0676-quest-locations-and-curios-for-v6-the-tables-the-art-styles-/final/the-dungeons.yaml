@@ -101,6 +101,14 @@ curios:
   rooms: [Coal cellar, Key room, Arrivals hall]
   after: She sits on the block with a broad grin and a packed travel bag on her knees.
   classic: executioner who quit
+  other:
+    sex: man
+    name: "Executioner who quit"
+    concept: "A huge orc man in an executioner's black leather, sitting on the chopping block beside his broken axe, crying and reaching out for help."
+    skills:
+    - "tells him that such strong arms can also protect people"
+    - "offers him honest work for better pay"
+    after: "He sits on the block with a broad grin and a packed travel bag on his knees."
 - name: False prisoner
   concept: An elf man in prisoner's rags and shiny new boots, sitting on a stool and secretly writing down all he hears.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Visiting room, Row of cells, Rope workshop]
   after: He sits on the stool with a scowl, shackled hand and foot, his notebook on the floor.
   classic: shackled hand and foot
+  other:
+    sex: woman
+    name: "False prisoner"
+    concept: "An elf woman in prisoner's rags and shiny new boots, sitting on a stool and secretly writing down all she hears."
+    skills:
+    - "points at her new boots and roars at her until she gives up"
+    - "tells her that real prisoners wear shackles, and she puts them on herself"
+    after: "She sits on the stool with a scowl, shackled hand and foot, her notebook on the floor."
 - name: Star iron shackles
   concept: A wooden stand with a pair of huge shackles of rare star iron, glowing deep blue and glittering like the night sky.
   kind: thing

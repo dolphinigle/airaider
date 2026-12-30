@@ -5,7 +5,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from write import people
 from pilot3 import A, BG
-H = os.path.dirname(os.path.abspath(__file__)); T = H + '/table/jobs'; os.makedirs(T, exist_ok=True); os.makedirs(H + '/raw/jobs', exist_ok=True)
+H = os.path.dirname(os.path.abspath(__file__)); T = H + '/raw/jobs/table'; os.makedirs(T, exist_ok=True)  # out of git's reach while it runs (a pull once removed the emptied folder); --keep copies it to table/jobs
 FOLK = r"^(Nordic|Slavic|European|Roman|Mediterranean|Desert|Island|Indian|Tribal|Japanese|Chinese|Korean|Elf|Orc|Wolfkin|Catkin|Dragonkin|Arab|African|Persian|Egyptian|Greek|Viking|Celtic|Mongol|Steppe)\s+"
 NOTE = {'Freed Thrall': "**For this background the job is the work they did as a thrall,** such as \"quarry thrall\", \"kitchen thrall\", \"galley rower\" or \"palace dancer\": any trade, also those of the other backgrounds. Its own people in the table are few, so think of the rest yourself.\n",
         'Apprentice': "**For this background the job is what they were learning,** such as \"baker's apprentice\", \"novice mage\" or \"medical student\": any trade, also those of the other backgrounds. They are all grown up.\n"}
@@ -41,10 +41,14 @@ def ask(b):
     f = f'{T}/{b}.json'
     if not os.path.exists(f):
         u = prompt(b); open(f'{H}/raw/jobs/{b}.txt', 'w').write(u)
-        r = subprocess.run([os.path.expanduser('~/.local/bin/claude'), '-p', '--model', 'claude-opus-5-6', '--effort', 'medium', '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config'], input=u, capture_output=True, text=True, cwd=tempfile.gettempdir())
-        d = json.loads(r.stdout); open(f'{H}/raw/jobs/{b}.out', 'w').write(d['result'])
-        R = {x['a']: {k: x[k] for k in KEYS if k in x} for x in (json.loads(l) for l in d['result'].splitlines() if l.startswith('{'))}
-        json.dump(R, open(f, 'w'), indent=0, ensure_ascii=False); print(b, len(R), 'rows', d['usage']['output_tokens'], 'tokens', f"${d['total_cost_usd']:.2f}", f"{d['duration_ms'] / 1000:.0f} s", flush=True)
+        o = f'{H}/raw/jobs/{b}.out'; note = 'from the saved answer'
+        if not os.path.exists(o):
+            r = subprocess.run([os.path.expanduser('~/.local/bin/claude'), '-p', '--model', 'claude-opus-5-6', '--effort', 'medium', '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config'], input=u, capture_output=True, text=True, cwd=tempfile.gettempdir())
+            d = json.loads(r.stdout)
+            if d.get('is_error'): raise RuntimeError(d['result'][:200])
+            open(o, 'w').write(d['result']); note = f"{d['usage']['output_tokens']} tokens ${d['total_cost_usd']:.2f} {d['duration_ms'] / 1000:.0f} s"
+        R = {x['a']: {k: x[k] for k in KEYS if k in x} for x in (json.loads(l) for l in open(o).read().splitlines() if l.startswith('{'))}
+        json.dump(R, open(f, 'w'), indent=0, ensure_ascii=False); print(b, len(R), 'rows', note, flush=True)
     return json.load(open(f))
 def check(b, R):
     J = Counter(j.lower() for r in R.values() for k in r for j in r[k]); bad = [a for a in A if a not in R or sorted(R[a]) != sorted(keys(a)) or any(len(v) != 2 for v in R[a].values())]
@@ -52,6 +56,13 @@ def check(b, R):
     print(f"{b}: {sum(J.values())} jobs, {len(J)} different; used most: {J.most_common(12)}; once: {sum(v == 1 for v in J.values())}; over 30: {[j for j, v in J.items() if v > 30]}; rows missing or wrong: {bad}; a job twice in a row: {len(twice)} {twice[:6]}; over 4 words: {[j for j in J if len(j.split()) > 4][:6]}")
 if __name__ == '__main__':
     B = [x for x in sys.argv[1:] if x[0] != '-'] or list(BG)
-    with ThreadPoolExecutor(4) as ex: R = dict(zip(B, ex.map(ask, B)))
+    def safe(b):
+        for k in range(3):
+            try: return ask(b)
+            except Exception as x: print(b, 'failed', k, str(x)[:200], flush=True)
+    with ThreadPoolExecutor(4) as ex: R = dict(zip(B, ex.map(safe, B)))
+    print('not written:', [b for b in B if not R[b]]); B = [b for b in B if R[b]]
+    if '--keep' in sys.argv:
+        os.makedirs(H + '/table/jobs', exist_ok=True); [json.dump(R[b], open(f'{H}/table/jobs/{b}.json', 'w'), indent=0, ensure_ascii=False) for b in B]
     for b in B: check(b, R[b])
     print('ALL DONE', len(B))

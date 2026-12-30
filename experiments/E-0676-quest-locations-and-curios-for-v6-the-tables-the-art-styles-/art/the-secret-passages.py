@@ -28,3 +28,8 @@ C = {
 "Dancing marble courtier": ("A smiling courtier of white marble, come to life in a wild waltz, whirling round with wide, grabbing arms and flying coat tails.", "The marble courtier stands quite still in a polite bow, one hand on his chest.", 1.0),
 "Portrait with a password": ("A tall golden frame, closed like a door between two brick posts. The painted duchess in it leans out in her blue gown, strict, one finger raised.", "The golden frame has swung open like a door on its post, the duchess smiling in it. The gap between the brick posts is free.", 2.0, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Lost footman": ("A slender catfolk woman in a blue palace maid's dress with a white apron, sitting on the ground covered in cobwebs, a tray with a bowl of soup on her knees. She looks lost and miserable.", "She sits there grinning in her blue maid's dress and wears the silver tray on her arm like a shield. The soup bowl is empty.", None),
+ "Spy with listening horn": ('A lean, handsome elf man in a grey velvet doublet, his long brown hair tied back, on a stool, listening with a sly smile at a big brass horn on a stand and writing in a notebook.', 'He sits on the stool with his wrists roped to the brass horn, a cloth tied over his mouth, and rolls his eyes.', None),
+}

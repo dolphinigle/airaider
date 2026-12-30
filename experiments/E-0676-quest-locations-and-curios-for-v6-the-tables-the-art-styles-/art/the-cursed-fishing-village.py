@@ -28,3 +28,8 @@ C = {
 "Thing in the water barrel": ("An old water barrel with six yellow eyes glowing under its lifted lid. A long tentacle with a hook at its tip lashes out of it.", "The lid sits firmly on the old water barrel, and nothing looks out.", 1.4),
 "Wall of nets": ("Dozens of old fishing nets hung one over another between two tall wooden posts, a thick, wet wall of slimy rope and seaweed.", "The two posts stand with a wide gap between them. Rags of net hang down from each.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Fisherman with scales": ('A beautiful fisherwoman with a long red braid and a yellow raincoat, sitting on a crate, one sleeve rolled up. She stares in horror at the green fish scales that grow on her bare arm.', 'She sits laughing on the crate and holds up her clean, bare arm. A little heap of green scales lies at her feet.', None),
+ "Deep ones' helper": ('A grinning, handsome man with a short black beard, in a fine wet coat and heavy golden jewels shaped like fish, cutting a brown fishing net to pieces with a big knife.', 'He sits wrapped up tightly in the brown fishing net, his hands roped together and his face sour.', None),
+}

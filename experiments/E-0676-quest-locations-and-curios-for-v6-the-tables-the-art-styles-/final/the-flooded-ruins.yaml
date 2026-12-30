@@ -102,6 +102,14 @@ curios:
   holds: [recruit]
   rooms: [Jelly-capped columns, Dripping aqueduct]
   after: She stands beside the two empty buckets in high new boots, beaming, a travel bag in her hand.
+  other:
+    sex: man
+    name: "Archer in two buckets"
+    concept: "A catfolk man with a bow on his back, wobbling with each foot in a wooden bucket and waving to the squad for help."
+    skills:
+    - "sews him a pair of high boots out of waxed leather"
+    - "hands him a pair of the company's high boots and promises him dry roads"
+    after: "He stands beside the two empty buckets in high new boots, beaming, a travel bag in his hand."
 - name: Temple looter
   concept: A sly elf man hammering together a diving barrel with a round glass window, stolen temple silver at his feet.
   kind: person
@@ -112,6 +120,14 @@ curios:
   rooms: [Camp on the roof, Flooded temple hall]
   after: He is stuck in his own barrel, with only his sour face and his roped hands looking out at the top.
   classic: in a barrel with the head out
+  other:
+    sex: woman
+    name: "Temple looter"
+    concept: "A sly elf woman hammering together a diving barrel with a round glass window, stolen temple silver at her feet."
+    skills:
+    - "creeps up and pulls the barrel over her from behind"
+    - "doubts that anyone fits into it, and she climbs in to prove it"
+    after: "She is stuck in her own barrel, with only her sour face and her roped hands looking out at the top."
 - name: Rainbow jelly dripstone
   concept: A pointed pillar of hard jelly, taller than a person, that has dripped together in red, yellow, green and blue layers.
   kind: thing

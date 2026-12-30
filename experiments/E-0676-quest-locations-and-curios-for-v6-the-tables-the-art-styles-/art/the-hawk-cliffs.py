@@ -28,3 +28,8 @@ C = {
 "Man with wooden wings": ("A wolfkin man with big homemade wings of wood and cloth strapped to his arms, flapping them wildly with a hopeful grin.", "He sits on the ground with folded wooden wings and waits patiently, his chin on his hand.", None),
 "Giant nest": ("A giant hawk's nest of whole branches, piled up like a wall and wedged tight between two tall rocks.", "The nest is pulled apart into two heaps of branches, one at each rock, with an open gap between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Catfolk hawk tamer": ("A slender catfolk woman in a linen blouse and a hawk tamer's leather vest, sadly holding up her thick leather glove with no hawk on it.", "A slender catfolk woman in a linen blouse and a hawk tamer's leather vest beams with pride, a small brown hawk sitting on her thick leather glove.", None),
+ "Hawk mistress": ('A stern, broad-shouldered wolfkin man in a dark leather coat with hawk feathers in his long tied-back hair, sitting on a stool and sewing a tiny leather hood.', 'A broad-shouldered wolfkin man in a dark leather coat, with hawk feathers in his long tied-back hair, sits on a stool blindfolded and gagged with cloth, his hands tied with rope, tiny leather hoods in his lap.', None),
+}

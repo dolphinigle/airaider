@@ -28,3 +28,8 @@ C = {
 "Club-tailed dinosaur": ("A dinosaur covered with thick bony plates, swinging the heavy bone club at the end of its tail.", "The plated dinosaur lies on its belly with its eyes closed, its club tail flat on the ground.", 1.2),
 "Neck across the way": ("A huge long-necked dinosaur lying behind two rocks, its thick neck stretched low between them and filling the whole gap.", "The dinosaur holds its long neck high up in the air, and the way between the two rocks is free.", 1.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman up a tree": ("A big, muscular orc man in explorer's clothes, clinging to the top of a short palm. A lizard no bigger than a cat waits at its foot and looks up.", 'He leans against the foot of the palm with a sheepish grin, his bag over his shoulder. The lizard is gone.', 2.2),
+ "Lizard worshipper": ('A dragonkin woman in a crown of feathers and a long wrapped robe, kneeling before a clay lizard idol with a curved knife raised. A frightened chicken lies tied up beside her.', 'She kneels there wrapped in green vines up to her chin, her wrists bound. The chicken sits free on her crooked crown.', None),
+}

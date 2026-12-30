@@ -101,6 +101,14 @@ curios:
   holds: [recruit]
   rooms: ["Old prince's bath", Cave beach]
   after: He stands there as blue as before, showing off his muscles with a proud grin.
+  other:
+    sex: woman
+    name: "Bright blue woman"
+    concept: "A muscular woman in a short bathing top and trunks, sitting on a stone and looking sadly at her arms, for the glowing water has dyed her bright blue."
+    skills:
+    - "tells her that every enemy will run from a blue warrior"
+    - "draws her as a blue heroine, and she finds herself splendid"
+    after: "She stands there as blue as before, showing off her muscles with a proud grin."
 - name: Smuggler with coconuts
   concept: A catfolk man kneeling between two rows of hollow coconuts, filling them with stolen pearls and gluing them shut.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Cave harbour, Low sea arch]
   after: He kneels there with both hands glued into one coconut and his arms roped to his sides, his ears flat.
   classic: smuggler
+  other:
+    sex: woman
+    name: "Smuggler with coconuts"
+    concept: "A catfolk woman kneeling between two rows of hollow coconuts, filling them with stolen pearls and gluing them shut."
+    skills:
+    - "creeps up and claps the sticky coconut shut around her hands"
+    - "asks her to show how well her glue holds, and her hands are stuck"
+    after: "She kneels there with both hands glued into one coconut and her arms roped to her sides, her ears flat."
 - name: Violet coral fan
   concept: A violet coral shaped like an open peacock's tail, wider than a person's stretched arms, its edge glowing in the dark.
   kind: thing

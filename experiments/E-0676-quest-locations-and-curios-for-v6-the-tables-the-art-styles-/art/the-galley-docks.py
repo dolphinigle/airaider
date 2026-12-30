@@ -28,3 +28,8 @@ C = {
 "Spiked boarding bridge": ("A wooden boarding bridge on a tall post, slamming down on its rope, a long iron spike under its tip.", "The wooden bridge lies still beside its post, its spike stuck deep in the ground.", 2.0),
 "Wall of cages": ("A wall of iron cages, stacked two high and chained together, all of them padlocked.", "One of the lowest cages in the wall stands open, front and back, a way straight through it.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Galley rower": ('An orc woman, tall, fit and beautiful, with strong arms and a red ponytail, in a short linen top and trousers, sitting bent and tired on a wooden rowing bench, one foot chained to it.', 'An orc woman, tall, fit and beautiful, with strong arms and a red ponytail, in a short linen top and trousers, stands beside a wooden rowing bench with a wide grin, an oar over her shoulder, the broken chain on the ground.', None),
+ "Slave trader": ('A wolfkin man, tall and in his prime, in rich furs and gold chains, sitting on a small iron cage and ticking off a long paper list with a cold smile.', 'A wolfkin man, tall and in his prime, in rich furs and gold chains, sits on a small iron cage with a sour face, shackled hand and foot, a price tag around his neck.', None),
+}

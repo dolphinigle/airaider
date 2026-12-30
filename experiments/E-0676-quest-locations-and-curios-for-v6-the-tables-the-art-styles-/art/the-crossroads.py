@@ -28,3 +28,8 @@ C = {
 "Rattlesnake in a boot": ("A big rattlesnake darting out of an old leather boot with its fangs bared and its rattle raised.", "The old leather boot is laced up to the top, and only the tip of a rattle sticks out.", .6),
 "Scarecrows arm in arm": ("Five straw scarecrows in black hats, standing arm in arm in a tight row, their eyes glowing red.", "Three heaps of straw and three black hats lie in a wide gap between the last two scarecrows.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Knight without trousers": ('A human woman, a fit knight with a blonde braid, sitting on a milestone, in shining armour above and striped knee-length bloomers below, blushing and waving for help.', 'A human woman, a fit knight with a blonde braid, stands proudly in shining armour and a checked kilt, one hand on her hip.', None),
+ "Soul salesman": ('A smiling human woman with a neat black bob, in a loud checked jacket and skirt, beside a huge open trunk full of glowing contracts, holding one out with a golden pen.', 'A human woman with a neat black bob is strapped into a huge upright trunk like a coat, with only her sour face and her roped hands sticking out.', None),
+}

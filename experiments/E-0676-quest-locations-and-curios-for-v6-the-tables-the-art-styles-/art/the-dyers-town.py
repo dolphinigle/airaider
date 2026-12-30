@@ -28,3 +28,8 @@ C = {
 "Snapping giant scissors": ("Giant iron scissors standing upright on their handles by themselves, snapping their long, sharp blades.", "The giant scissors stand on their handles, shut and stiff.", 1.2),
 "Gate with seven colours": ("A locked iron street gate between two stone posts, with seven big round buttons in seven bright colours, all mixed up, on it.", "The iron gate stands wide open between its posts, and all seven buttons are pressed in.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Strong washerwoman": ('A tall, handsome man with mighty arms, short blond hair and a rolled-up linen shirt, sunk up to his chest in a mountain of wet, coloured washing and stretching out one hand for help.', 'A tall man with mighty arms, short blond hair, a rolled-up linen shirt and trousers stands before a mountain of wet, coloured washing with a big grin, flexing one arm, a wet sock on his head.', 1.2),
+ "Vain cloth thief": ('A dragonkin woman in a fitted tunic and long skirt, posing proudly with a stolen violet cloth as a cloak, a heap of other fine cloths at her feet.', 'A dragonkin woman stands wrapped in a violet cloth from her neck to her ankles, roped around, her hands tied inside it, with an offended face.', None),
+}

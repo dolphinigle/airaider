@@ -28,3 +28,8 @@ C = {
 "Statue moved by ivy": ("A stone statue of a knight, living ivy wound around his arms like puppet strings, swinging his stone sword in a wide sweep.", "The stone knight stands still with his sword lowered, the ivy in a heap at his feet.", 1.4, "figure"),
 "Fallen street tree": ("A huge fallen tree lying there like a wall, half a stone balcony and a garden bench caught in its branches.", "The trunk of the fallen tree has a wide gap in it, a neat stack of logs beside it.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Treasure hunter": ('A strong dragonkin man in a leather vest, with rope and shovel on his back, sitting dismayed on a broken column. A fat snail eats the last corner of his map.', 'He sits on the broken column grinning, a new map rolled up under his arm and the shovel over his shoulder.', None),
+ "Statue head thief": ('A sly, lean wolfkin man in a dark waistcoat and trousers, bending deep into a big wicker basket and hiding the marble heads of statues in it, one more under his arm.', 'The lid of the wicker basket is tied down with thick rope, his two angry eyes looking out from under it.', 1.2),
+}

@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: ["Drum makers' court", Great hide temple front]
   after: He stands laughing in the open drum with a lute on his back and his arms in the air.
+  other:
+    sex: woman
+    name: "Woman in a drum"
+    concept: "A big standing drum with a tear in its skin, and the desperate face of a wolfkin woman looking out, her hands over her ears."
+    skills:
+    - "cuts the skin open neatly along the edge"
+    - "loosens the ropes and lifts the skin off"
+    after: "She stands laughing in the open drum with a lute on her back and her arms in the air."
 - name: Blood-shaman on a drum
   concept: An orc woman with a crown of bones, sitting on a small drum and painting red signs on her arms, a carrying yoke beside her.
   kind: person
@@ -110,6 +118,14 @@ curios:
   classic: wooden yoke
   picture: q319-c1-2
   words: {title: "An orc woman with a crown of bones on a drum.", before: "a grown, athletic orc woman with green skin, small tusks, long black hair and a crown of small white bones, in a dark red wrapped dress with bone beads, sitting on a small round drum and painting red signs of rings and lines on her forearm with one finger, with a dark smile. A wooden carrying yoke with a little drum on a cord at each end leans against the drum beside her.", after: "the same woman with the same face, hair, bone crown and dress, kneeling with a furious look in front of the same drum. The wooden yoke lies across her shoulders, her wrists are tied to its two ends with rope, and a little drum dangles from each end."}
+  other:
+    sex: man
+    name: "Blood-shaman on a drum"
+    concept: "An orc man with a crown of bones, sitting on a small drum and painting red signs on his arms, a carrying yoke beside him."
+    skills:
+    - "creeps up and lays the yoke on him from behind"
+    - "takes the power out of his signs with holy light, and he gives up"
+    after: "He kneels with the yoke across his shoulders and his wrists roped to its ends, a little drum dangling from each side."
 - name: Dragon-skin drum
   concept: A round black drum covered with blue dragon skin that shimmers like water.
   kind: thing

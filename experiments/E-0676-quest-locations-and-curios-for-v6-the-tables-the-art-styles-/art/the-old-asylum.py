@@ -28,3 +28,8 @@ C = {
 "Chair with iron arms": ("A doctor's iron chair with six long mechanical arms, reaching out with snapping pincers, saws and needles.", "All six iron arms hang down limp around the chair.", 1.7),
 "Gate full of tentacles": ("An iron gate between two brick posts, held shut by thick violet tentacles that are wound all around its bars.", "The iron gate stands wide open between its brick posts, with no tentacles left on its bars.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man without a memory": ("A beautiful elf woman in a grey patient's shirt and trousers, her head bandaged, sitting on a stool. She puzzles over the fine sword on her knees and scratches her head.", 'She sits up straight on the stool with a proud smile and holds the fine sword up high.', None),
+ "Quack doctor": ("A smug, beautiful woman with pinned-up red hair, in a doctor's white coat, sitting on a crate and painting herself a diploma with a golden seal. Six more lie beside her.", 'She sulks on the crate in a tight white straitjacket, her arms strapped around her, her red hair coming loose. Her diplomas lie scattered on the ground.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Devil with a trumpet": ("A handsome red-skinned devil in a red suit with small horns, a contract under his arm, blowing a golden trumpet with all his might.", "He sits on the ground with his head in his hands, the contract crumpled and the trumpet lying beside him.", None),
 "Giant roll of paper": ("A giant roll of cream-coloured paper lying on its side, thicker than a person is tall, tied with red ribbon.", "The giant paper roll lies there in two pieces, with a wide gap between them.", 1.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Forger with ten pens": ("A lean catfolk man in a clerk's waistcoat with ten pens stuck in his tousled hair, grinning slyly at a desk as he copies a signature, a heap of forged papers beside him.", "A lean catfolk man in a clerk's waistcoat, with ten pens stuck in his tousled hair, sits on his chair, wrapped in rope from his shoulders to his knees, with a blot of ink on his sulky face.", None),
+ "Man bound by a contract": ('A dragonkin woman in a white blouse and long dark skirt, wrapped tightly in a long paper contract whose glowing golden words bind her arms, straining to get free.', 'A dragonkin woman in a white blouse and long dark skirt stands with her arms spread wide, laughing, the torn dark contract around her feet.', None),
+}

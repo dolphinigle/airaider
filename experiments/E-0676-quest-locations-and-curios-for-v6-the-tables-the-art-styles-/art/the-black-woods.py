@@ -28,3 +28,8 @@ C = {
 "Chained werewolf": ("A snarling grey werewolf with red eyes, leaping forward on a long chain from an iron post and slashing with its claws.", "The werewolf lies curled up at the foot of the post, its ears flat and its claws tucked in.", 1.4),
 "Coach stuck in mud": ("A tall black hunting coach with silver bats on its doors, without horses, sunk up to the axles in a heap of mud.", "The coach stands turned to the side on its muddy wheels, with plenty of room to walk past.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Sorry werewolf": ('A tall, russet-furred werewolf woman in a torn blouse and skirt, sitting on a log with drooping ears, ashamed, chicken feathers all around her.', 'The russet-furred werewolf woman sits up straight on the log with pricked ears, a toothy smile and a travel bag on her back, in a torn blouse and skirt.', None),
+ "Vampires' huntress": ('A cold, handsome elf man with long black hair, in a red hunting coat, bite marks on his neck, sitting on a crate and polishing a round brass horn as big as a wheel.', 'The elf man with long black hair sits on the crate in his red coat with a sour face, the brass horn jammed tightly around his arms and his wrists roped together.', None),
+}

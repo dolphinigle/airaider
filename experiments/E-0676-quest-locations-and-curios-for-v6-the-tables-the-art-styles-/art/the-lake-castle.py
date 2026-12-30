@@ -28,3 +28,8 @@ C = {
 "Armour full of crayfish": ("A rusty suit of armour hung with waterweed. Giant red crayfish lunge out of its visor and gloves with wide open, snapping claws.", "The rusty armour stands empty, a wooden bucket full of crayfish beside it.", 1.2),
 "Wall of rowing boats": ("Six wooden rowing boats piled up into a high wall between two stone posts, wound with a heavy iron chain.", "The boats lie in two heaps, one beside each stone post, with a wide open gap between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man with swan's wing": ("A beautiful woman with long black hair and a simple white dress, sitting sadly on a rock. One of her arms is still a big white swan's wing.", 'She sits laughing on the rock and looks at her two good hands, white feathers all around her.', None),
+ "Royal swan counter": ('A stiff, elegant woman with pinned-up blonde hair, a white velvet gown and a hat like a swan, peering haughtily through a spyglass, a long paper list in her other hand.', 'She stands stiff and offended, her hands roped together, the swan hat pulled down over her eyes.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Ghost monk on skates": ("A fat, see-through ghost monk on ice skates, racing along out of control with wildly waving arms and a startled face.", "He stands firmly on his skates, holding on to the back of a wooden chair, and beams.", None),
 "Singing gate": ("A closed golden gate between two stone pillars, covered with little golden angel faces, all singing with wide open mouths.", "The golden gate stands wide open between its pillars. All the angel faces have their mouths shut.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Lady with snow knight": ('A lonely orc man, handsome and broad-shouldered, with a black topknot and silver armour, kneeling with tears in his eyes beside a knight built out of snow, with twigs for arms.', 'A handsome, broad-shouldered orc man with a black topknot, in silver armour, stands beside a knight built out of snow, a travel bag on his back, and shakes its twig hand goodbye with a smile.', 1.1),
+ "Priest with a fake ghost": ("A sly, pretty human woman with red curls in a hooded priestess's robe, grinning. She holds up a stick with a white bed sheet on it, two scary eyes painted on the cloth.", "A human woman in a hooded priestess's robe stands with hanging shoulders, her hands roped, her hood tied down over her face, a few red curls showing below it. A white bed sheet with two scary painted eyes lies at her feet.", None),
+}

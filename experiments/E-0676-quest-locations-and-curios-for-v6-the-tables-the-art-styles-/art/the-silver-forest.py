@@ -28,3 +28,8 @@ C = {
 "Angry unicorn": ("An angry snow-white unicorn, stabbing with its long horn, two pierced wooden shields already stuck on it.", "The unicorn stands there calmly with its head high and its eyes half closed, the two pierced shields at its feet.", 1.5),
 "Gate of marble wings": ("Two closed marble wings, twice as high as a person, standing upright between two white stones like a gate, a heavy stone bolt across them.", "The two marble wings stand wide open, and the stone bolt lies on the ground.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Dragonkin behind a tree": ('A huge dragonkin woman, strong and fit, in a leather top and trousers, with an axe, hiding in fear behind a far too thin white tree and waving for help.', 'A huge dragonkin woman, strong and fit, in a leather top and trousers, stands beside a thin white tree with a big toothy grin and an axe over her shoulder.', 2.0),
+ "Leaf thief": ('A sly wolfkin man in his prime, broad-shouldered, in dark leather, stuffing shining silver leaves into a fat sack with both hands.', 'A broad-shouldered wolfkin man in his prime, in dark leather, sits on the ground with a sour face, his roped hands tied to the neck of his own fat sack of silver leaves.', None),
+}

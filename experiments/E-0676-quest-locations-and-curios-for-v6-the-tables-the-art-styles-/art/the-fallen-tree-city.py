@@ -28,3 +28,8 @@ C = {
 "Whirling giant seed": ("A maple seed as big as a cart, whirling on its tip like a top, its long wing sweeping around it.", "The giant seed stands stuck in the ground up to its middle, its long wing quite still.", 1.5),
 "Door with wooden owl": ("A shut green wooden door in its own carved frame. On top sits a big carved owl come to life, looking down sternly with one wing raised.", "The green door stands wide open in its frame, and the wooden owl looks away, offended.", 2.2, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Exiled elf lady": ('An elf man with long chestnut hair, a lord in a torn velvet court coat, by a small fire, roasting a mushroom on his silver sceptre. He waves with a hopeful smile.', 'He sits by the fire in his torn court coat with a big smile, the sceptre over his shoulder and a packed bag beside him.', None),
+ "Bark picture thief": ('A dragonkin man, broad-shouldered, in dark leathers, peeling a sheet of old painted bark as big as a carpet off a carved wooden post.', 'He stands there rolled up in the painted bark with a rope around it, only his cross face and his boots showing.', 1.5),
+}

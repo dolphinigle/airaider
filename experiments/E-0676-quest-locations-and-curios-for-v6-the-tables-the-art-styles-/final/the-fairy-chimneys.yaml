@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: ["Shoemakers' cave", "Carpet makers' cave"]
   after: He has thrown the needle away and stretches his big arms with a happy grin.
+  other:
+    sex: woman
+    name: "Orc sewing tiny shoes"
+    concept: "A tall, strong orc woman at a low bench, sewing a shoe as small as her thumb, with a big heap of them still to do."
+    skills:
+    - "helps her with the last hundred pairs, so that her debt to the fairies is paid"
+    - "tells her that hands like hers were made for better things"
+    after: "She has thrown the needle away and stretches her strong arms with a happy grin."
 - name: Tail in a cupboard
   concept: A big painted cupboard with a thief hiding in it, his striped catfolk tail sticking out between the closed doors.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: ["Carpet makers' cave", Ladder chimney]
   after: A chain holds the doors nearly shut, and his sour face and roped hands look out through the gap.
   classic: locked in own chest or cupboard
+  other:
+    sex: woman
+    name: "Tail in a cupboard"
+    concept: "A big painted cupboard with a thief hiding in it, her striped catfolk tail sticking out between the closed doors."
+    skills:
+    - "creeps up and winds a chain around the cupboard before she notices"
+    - "roars at her to put her hands out, and chains the doors"
+    after: "A chain holds the doors nearly shut, and her sour face and roped hands look out through the gap."
 - name: Rock with a crystal cap
   concept: A thin rock twice as high as a person, its pointed cap made of clear pink crystal.
   kind: thing

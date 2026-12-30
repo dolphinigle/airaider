@@ -102,6 +102,15 @@ curios:
   rooms: ["Warlocks' bedroom", Purple grass garden]
   after: He smiles with relief and shakes hands with his own red arm.
   classic: warlock
+  other:
+    sex: woman
+    name: "Three-armed witch"
+    concept: "An elf woman in a purple robe, quarrelling with the red clawed third arm that grows from her shoulder and pulls her ear."
+    skills:
+    - "settles the quarrel between her and the arm"
+    - "drives the evil out of the arm, so that it obeys her"
+    - "drills the arm like a new recruit until it obeys her"
+    after: "She smiles with relief and shakes hands with her own red arm."
 - name: Summoner with chalk
   concept: A wolfkin man in a purple robe and a tall pointed hat, kneeling and drawing a magic circle around himself with chalk.
   kind: person
@@ -111,6 +120,14 @@ curios:
   holds: [captive]
   rooms: [Summoning circle, Black wax hall]
   after: He kneels in the smudged circle, his hands roped behind him and his tall hat pulled down to his sour mouth.
+  other:
+    sex: woman
+    name: "Summoner with chalk"
+    concept: "A wolfkin woman in a purple robe and a tall pointed hat, kneeling and drawing a magic circle around herself with chalk."
+    skills:
+    - "tells her that her circle is wrong, and grabs her while she checks it"
+    - "creeps up behind her and pulls her hat down over her eyes"
+    after: "She kneels in the smudged circle, her hands roped behind her and her tall hat pulled down to her sour mouth."
 - name: Hourglass of purple sand
   concept: An hourglass as tall as a person in an iron frame, full of purple sand that glows and glitters like crushed jewels.
   kind: thing

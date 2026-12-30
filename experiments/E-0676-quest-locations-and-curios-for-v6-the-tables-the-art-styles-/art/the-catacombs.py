@@ -28,3 +28,8 @@ C = {
 "Bone spider": ("A spider as big as a horse, put together from skulls and long arm bones, stabbing down with its sharp front legs.", "Only a still heap of skulls and long bones is left.", 1.4, "figure"),
 "Heap of fallen skulls": ("A heap of hundreds of skulls and bones, slid down into one bank higher than a person, without a gap.", "The skulls stand stacked in two neat walls, with a clear path between them.", 1.5),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man tangled in thread": ('An elf woman with a long blonde braid, in a green travelling dress and boots, sitting on the ground, hopelessly tangled up from head to foot in a long red thread.', 'An elf woman with a long blonde braid, in a green travelling dress, sits there free and smiling, a big neat ball of red thread in her lap.', 0.7),
+ "Necromancer stealing skulls": ('A pale, handsome man with sleek black hair and a pointed beard, in a black robe with necklaces of small bones, kneeling and stuffing skulls into a big basket with a wicked grin.', 'A lean man in a black robe with necklaces of small bones sits beside the basket of skulls, a cloth bag tied over his head, his roped hands in his lap.', 0.8),
+}

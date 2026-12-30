@@ -28,3 +28,8 @@ C = {
 "Falling hammer": ("An iron hammer as big as a barrel in a tall timber frame, crashing down with flying sparks.", "The hammer hangs still at the top of its frame, a thick wooden beam wedged under it.", 2.3),
 "Gate of blades": ("A gate between two iron posts, welded together from hundreds of swords, with a big iron lock.", "The gate of swords stands wide open, its broken lock on the ground.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Travelling blacksmith": ('A muscular dragonkin woman in a short top, trousers and leather apron, sitting beside a handcart with an iron anvil on it, one hand wrapped in a rag. She looks hopeful.', 'The muscular dragonkin woman in a short top, trousers and leather apron stands between the shafts of a handcart with an iron anvil on it, ready to go, with a wide smile.', None),
+ "Shackle buyer": ('A rich, handsome human man with slick black hair, in a velvet coat with a fur collar, sitting at an anvil. He tests one iron shackle after another from a heap, with a cold smile.', 'The human man with slick black hair, in a velvet coat with a fur collar, sits at an anvil with a sour face, his wrists locked in shackles that are chained to its foot.', None),
+}

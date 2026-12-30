@@ -28,3 +28,8 @@ C = {
 "Drumsticks without a drummer": ("Two enchanted drumsticks as long as arms, flying by themselves above a big burst drum and beating down wildly.", "The two drumsticks lie quietly on their big drum, which has a fine new skin.", 1.6),
 "Row of stubborn totems": ("Four living wooden totems with grumpy painted animal faces, standing shoulder to shoulder like a wall.", "The four totems stand two and two, a wide gap between the pairs.", 1.8, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Lost barbarian": ("A huge, sweating man with a braided red beard, in a barbarian's thick white bear fur, sitting on a snow sledge and wiping his forehead.", 'The huge man with the braided red beard stands there laughing, one foot on a snow sledge, a big axe over his shoulder, the white bear fur tied around his hips over trousers.', None),
+ "False voice of a totem": ('A beautiful woman with long, loose blonde hair, in a cloak of chicken feathers, crouching behind a small painted totem and speaking through a tube into its hollow mouth.', 'The woman with long blonde hair and a cloak of chicken feathers sits tied with her back against a small painted totem, her wrists roped before her and her face sour.', 1.2),
+}

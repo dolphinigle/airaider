@@ -28,3 +28,8 @@ C = {
 "Zombie pit digger": ("A big zombie in a mound of earth up to his hips, slinging heavy stones through the air with his shovel.", "He sits on the mound of earth with a lunch tin on his knees, the shovel put aside.", 1.4),
 "Fence of zombie arms": ("Dozens of long grey zombie arms growing up out of the ground in a high row, their hands clasped tightly into one fence.", "The grey arms hang down limply to both sides, with a wide open gap between them.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Paladin with a shovel": ("A tired, dusty dragonkin man, tall and broad-shouldered, in a paladin's white and golden armour, leaning on a shovel and holding his aching back.", "A tall, broad-shouldered dragonkin man in a paladin's white and golden armour stands up straight with a brave smile, a shovel over his shoulder.", None),
+ "Thief with pliers": ('A lean, handsome orc man with a black topknot, a leather waistcoat and big iron pliers, sitting on the edge of a wheelbarrow and dropping gold teeth into a glass jar.', 'A lean orc man with a black topknot and a leather waistcoat lies tied up in a wheelbarrow with his boots in the air, his wrists roped and his face furious.', None),
+}

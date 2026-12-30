@@ -101,6 +101,14 @@ curios:
   rooms: [Silver boat landing, White lake stairs]
   after: He winks with a finger on his lips, a travel bag over his shoulder and no crown to be seen.
   classic: prince in disguise
+  other:
+    sex: woman
+    name: "Princess in boatman's clothes"
+    concept: "A beautiful princess in a patched boatman's shirt and trousers, her small crown half hidden in her travel bag, begging the squad to take her along."
+    skills:
+    - "knows her face from the coins, and promises to keep her secret"
+    - "offers her a false name, good pay and a real adventure"
+    after: "She winks with a finger on her lips, a travel bag over her shoulder and no crown to be seen."
 - name: Black swan dancer
   concept: A proud fairy woman in a black feather dress, on the tips of her toes, with a long red silk ribbon to catch travellers with.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: ["Dancers' practice hall", Feather cloak room]
   after: She stands wrapped in her own red ribbon from her shoulders to her knees, arms and all, with a big bow and a cross face.
   classic: dancer
+  other:
+    sex: man
+    name: "Black swan dancer"
+    concept: "A proud fairy man in a black feather doublet, on the tips of his toes, with a long red silk ribbon to catch travellers with."
+    skills:
+    - "spins him in a dance until the ribbon is wound around him"
+    - "grabs the end of the ribbon and runs around him with it"
+    after: "He stands wrapped in his own red ribbon from his shoulders to his knees, arms and all, with a big bow and a cross face."
 - name: Nest of silver feathers
   concept: An empty swan's nest as big as a cart, lined with long feathers of shining silver.
   kind: thing

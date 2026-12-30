@@ -28,3 +28,8 @@ C = {
 "Yak under a carpet": ("A big black yak with a blue carpet hanging over its head and eyes, butting wildly with its horns.", "The black yak stands there chewing calmly, the blue carpet over its back like a fine saddle cloth.", 1.2),
 "Toll keeper at a gate": ("A broad, stern woman in a fur hat and a thick coat, standing with folded arms before a closed red and white gate of thick beams between two posts.", "The red and white gate stands wide open, and she waves the way through with her fur hat in her hand.", 1.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Overloaded porter": ('A strong wolfkin man in his prime, in a rough wool vest and trousers, on his knees under a swaying tower of roped bales three times his own size, tied to his back.', 'A strong wolfkin man in a rough wool vest and trousers kneels stretching his arms with a happy smile, a tall tower of roped bales standing beside him.', 1.8),
+ "Robbers' spy on a carpet": ('A catfolk woman in a dark silk tunic and trousers, lying on her belly on a spread blue carpet and spying through a brass spyglass, a notebook beside her.', 'A catfolk woman lies rolled up in a blue carpet with a rope around it, only her cross face and her roped hands looking out.', None),
+}

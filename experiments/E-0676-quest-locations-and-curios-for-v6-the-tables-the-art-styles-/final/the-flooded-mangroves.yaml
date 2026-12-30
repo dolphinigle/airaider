@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Crab basket yard, Low-tide mud flat]
   after: He stands laughing beside the open trap, with bits of wicker in his hair and the sausage in his mouth.
+  other:
+    sex: woman
+    name: "Orc in a crab trap"
+    concept: "A big orc woman squeezed into a giant wicker crab trap, her knees at her ears and the bait, a sausage, in her hand."
+    skills:
+    - "knows how such traps work and opens the trick door from outside"
+    - "bends the wicker bars apart and pulls her out"
+    after: "She stands laughing beside the open trap, with bits of wicker in her hair and the half-eaten sausage held up in her hand."
 - name: Thief on stilts
   concept: An elf man standing on two high stilts, a sack of silver spoons over his shoulder, to steal from the huts on the roots.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Huts on the roots, Oyster shell bank]
   after: He sits on the ground with a muddy, sour face, his wrists roped together and his ankles tied to his own two stilts.
+  other:
+    sex: woman
+    name: "Thief on stilts"
+    concept: "An elf woman standing on two high stilts, a sack of silver spoons over her shoulder, to steal from the huts on the roots."
+    skills:
+    - "roars so loudly that she falls off her stilts"
+    - "knocks one of the stilts away, and she falls into the mud"
+    after: "She sits on the ground with a muddy, sour face, her wrists roped together and her ankles tied to her own two stilts."
 - name: Bush of golden beetles
   concept: "A round leafy bush as high as a person's chest, covered all over with big beetles whose wings are shining pure gold."
   kind: thing

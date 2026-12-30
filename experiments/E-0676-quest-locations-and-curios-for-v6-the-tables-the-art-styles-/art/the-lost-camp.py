@@ -28,3 +28,8 @@ C = {
 "Snowman with claws": ("A big, scowling snowman in an explorer's fur hat, slashing out wildly with long claws of icicles.", "Only a heap of snow is left, the fur hat on top.", 1.3),
 "Avalanche heap": ("A high heap of fresh snow, broken pines and half a wooden sledge sticking out of it.", "A clear, open path leads through the middle of the heap, high snow on each side of it.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Snow-blind huntress": ('A broad-shouldered elf man with a blond braid, in white furs, sitting helplessly on a wooden sledge, a bandage over his eyes, a bow across his knees.', 'A broad-shouldered elf man with a blond braid, in white furs, sits on a wooden sledge with bright open eyes and a big smile, a bandage in his hand.', None),
+ "Robber in five coats": ("A greedy dragonkin woman in five thick fur coats, one over the other, hardly able to move her arms. She kneels over an explorer's open pack and rummages in it.", 'A dragonkin woman in five thick fur coats, one over the other, kneels there like a parcel, tied up with rope from her shoulders to her knees, with a cross face.', None),
+}

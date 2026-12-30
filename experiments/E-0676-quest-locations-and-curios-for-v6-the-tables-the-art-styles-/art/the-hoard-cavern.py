@@ -28,3 +28,8 @@ C = {
 "Chest that bites": ("A wooden treasure chest come to life, leaping forward with long sharp teeth in its open lid and a thick red tongue.", "Two leather belts hold the lid of the chest shut, the tip of the red tongue hanging out.", .8, "figure"),
 "Golden barred gate": ("A gate of thick golden bars with a heavy lock, between two stone posts.", "The golden bars are bent wide apart, with an opening big enough to walk through.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man turned to gold": ('A wolfkin woman, a tall, athletic warrior in armour, turned into solid, shining gold. Only one hand is still alive and waves for help.', 'A wolfkin woman, a tall, athletic warrior in armour, stands there alive and laughing, with thin flakes of gold around her feet.', None),
+ "Thief with three crowns": ('An elf woman with a long black braid, in dark clothes, kneeling with three crowns on her head and filling her own boots with gold coins.', 'An elf woman with a long black braid, in dark clothes, kneels barefoot and sour, a thick golden chain wound around her chest and wrists, three crowns still on her head.', None),
+}

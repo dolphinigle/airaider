@@ -79,6 +79,14 @@ curios:
   holds: [recruit]
   rooms: ["Fire dancers' court", Hall of small flames]
   after: She stands on tiptoe beside the drum with a neat white bandage on her foot and both arms high in the air.
+  other:
+    sex: man
+    name: "Limping fire dancer"
+    concept: "A wolfkin man in wide red dancing trousers, sitting on a drum and blowing on his burnt bare foot."
+    skills:
+    - "cools the burn with ointment and bandages it"
+    - "ties up his foot and tells him that the company needs quick feet like his"
+    after: "He stands on tiptoe beside the drum with a neat white bandage on his foot and both arms high in the air."
 - name: Praying fire priest
   concept: A dragonkin man in a red robe, kneeling with closed eyes before a small bowl of coals, iron shackles for sinners at his belt.
   kind: person
@@ -89,6 +97,14 @@ curios:
   rooms: [Claw altar room, Room of dead fires]
   after: He kneels there with open eyes and a stony face, shackled hand and foot with his own iron shackles.
   classic: cultist at prayer; shackled hand and foot
+  other:
+    sex: woman
+    name: "Praying fire priestess"
+    concept: "A dragonkin woman in a red robe, kneeling with closed eyes before a small bowl of coals, iron shackles for sinners at her belt."
+    skills:
+    - "creeps up and snaps her own shackles shut on her"
+    - "prays beside her so beautifully that she does not notice the shackles closing"
+    after: "She kneels there with open eyes and a stony face, shackled hand and foot with her own iron shackles."
 - name: Kettle of melted gold
   concept: A black iron kettle full of glowing melted gold on a small coal fire, with a long ladle and golden drips down its side.
   kind: thing

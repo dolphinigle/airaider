@@ -79,6 +79,14 @@ curios:
   holds: [recruit]
   rooms: [Torn net garden, Eaten cornfield]
   after: He stands beside the plough with a broad smile, the harness thrown over his shoulder and his sleeves rolled up.
+  other:
+    sex: woman
+    name: "Farmer in a harness"
+    concept: "A tall, strong wolfkin woman, a farmer, sitting in the harness of her own plough, staring sadly at her empty hands."
+    skills:
+    - "tells her that she can fight the locusts instead of feeding them"
+    - "offers her good pay until her land is green again"
+    after: "She stands beside the plough with a broad smile, the harness thrown over her shoulder and her sleeves rolled up."
 - name: Greedy seed dealer
   concept: A smug woman in a fine green coat, sitting on a wheelbarrow full of seed sacks and biting on a gold coin.
   kind: person
@@ -91,6 +99,14 @@ curios:
   classic: tied up in a wheelbarrow
   picture: q127-c1-1
   words: {title: "A smug woman on a wheelbarrow of seed sacks.", before: "a grown, plump human woman with red cheeks and brown hair in a tight bun, in a fine green coat with a fur collar, sitting on a wooden wheelbarrow loaded with fat, full grey sacks, golden seeds running out of one. With a smug smile she bites on a gold coin to test it.", after: "the same woman with the same face and hair, sitting in the same wheelbarrow, stuffed up to her neck into one big grey sack, so that only her head with the bun looks out, a thick rope around the sack tied to both handles of the wheelbarrow, looking furious."}
+  other:
+    sex: man
+    name: "Greedy seed dealer"
+    concept: "A smug man in a fine green coat, sitting on a wheelbarrow full of seed sacks and biting on a gold coin."
+    skills:
+    - "reads his account book aloud, and he cannot talk his way out"
+    - "roars at him to sit still while he is tied up"
+    after: "He sits in the wheelbarrow, stuffed up to his neck into one of his own sacks and roped to the handles."
 - name: Mayor buying locusts
   concept: A tired mayor at a small table with a heap of gold coins, a big empty basket for dead locusts beside him.
   kind: person

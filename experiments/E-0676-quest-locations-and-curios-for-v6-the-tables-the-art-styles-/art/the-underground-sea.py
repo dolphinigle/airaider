@@ -28,3 +28,8 @@ C = {
 "Fisher with a net": ("A proud merfolk man on a rock, throwing a wide fishing net with stone weights, which flies open in the air.", "He stands on his rock laughing and holds up a net full of shining fish.", 1.7),
 "Ferryman who wants a shell": ("A broad merfolk man on his flat black boat, which lies there like a barrier. He holds out one open hand and points at the gap in his shell necklace.", "He wears a full necklace with a new white shell, his boat turned lengthwise, and waves with a smile.", 1.4),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Castaway with returned letters": ('An elf man in a ragged shirt and trousers, with wild blond hair, sitting sadly in a big heap of glass bottles, each with a rolled letter in it.', 'He stands laughing beside the heap of glass bottles in his ragged shirt and trousers, with a packed bundle on his back.', None),
+ "Lying cave guide": ('A smiling, handsome man with dark curls and a lantern, hiding a club behind his back, a heap of stolen hats, boots and purses behind him.', 'He stands there with roped hands and a sour face, his own lantern hanging around his neck.', None),
+}

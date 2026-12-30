@@ -100,6 +100,14 @@ curios:
   rooms: [Swaying courtyard, Tied-down dining room]
   after: He stands proudly beside his humming machine and holds up one clean, whole plate.
   classic: inventor with a broken machine
+  other:
+    sex: woman
+    name: "Dishwasher inventor"
+    concept: "A wolfkin woman in goggles, covered in foam, sitting sadly between broken plates beside the dishwashing machine that she has invented."
+    skills:
+    - "shows her which wheel turns the wrong way and mends it with her"
+    - "tells her that the company needs her ideas, and she mends it at once"
+    after: "She stands proudly beside her humming machine and holds up one clean, whole plate."
 - name: Fortress driver
   concept: A dragonkin woman in a long red coat, lounging in a leather driver's seat with many belts, her boots up on its levers.
   kind: person
@@ -109,6 +117,14 @@ curios:
   holds: [captive]
   rooms: [Lever and gear room, Throwing arm deck]
   after: She sits strapped into her own seat from her shoulders to her boots, her hands roped together and her face red with anger.
+  other:
+    sex: man
+    name: "Fortress driver"
+    concept: "A dragonkin man in a long red coat, lounging in a leather driver's seat with many belts, his boots up on its levers."
+    skills:
+    - "creeps up from behind and buckles all the belts tight"
+    - "roars at him until he straps himself in"
+    after: "He sits strapped into his own seat from his shoulders to his boots, his hands roped together and his face red with anger."
 - name: Broken crystal gear
   concept: A cracked gear wheel cut from one single violet crystal, as high as a person, on a short iron axle.
   kind: thing

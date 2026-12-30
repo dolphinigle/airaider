@@ -99,6 +99,14 @@ curios:
   holds: [recruit]
   rooms: [Wine press room, Buried street]
   after: He stands laughing and dusty in a low ring of loose bricks, his arms stretched out.
+  other:
+    sex: woman
+    name: "Walled-in woman"
+    concept: "A square pillar of fresh bricks with a hole in its front, and the worried face of a woman looking out."
+    skills:
+    - "breaks the wall down with a pickaxe"
+    - "takes the bricks out one by one before the mortar is hard"
+    after: "She stands laughing and dusty in a low ring of loose bricks, her arms stretched out."
 - name: Vampires' butler
   concept: A stiff man in a black tailcoat with a cruel smile, pouring blood into crystal glasses for the vampires, beside an open, empty barrel.
   kind: person
@@ -109,6 +117,14 @@ curios:
   rooms: [Great wine cellar, Bottle vault]
   after: He stands in the barrel, with only his sour face and his roped hands looking out over its edge.
   classic: vampire's servant; in a barrel with the head out
+  other:
+    sex: woman
+    name: "Vampires' housekeeper"
+    concept: "A stiff woman in a black housekeeper's dress with a cruel smile, pouring blood into crystal glasses for the vampires, beside an open, empty barrel."
+    skills:
+    - "orders her into the barrel, and out of habit she obeys"
+    - "roars at her until she climbs into the barrel herself"
+    after: "She stands in the barrel, with only her sour face and her roped hands looking out over its edge."
 - name: Red cellar mushrooms
   concept: A heap of rotten wine crates overgrown with fat mushrooms, which glow and sparkle like red jewels.
   kind: thing

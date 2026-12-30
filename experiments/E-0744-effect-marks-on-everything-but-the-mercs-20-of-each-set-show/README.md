@@ -101,4 +101,5 @@ The designer asked for the flag of the Terrace of broken weapons to sway, and fo
 
 ## Next
 
+- **The 721 new curios (the other sex, point 3966), once folder 1 says they are finished:** E-0676 `points.json` `[place][first version's name].other` = `{sheet, before, after}` (553 have the first version's name, so never by their own name); texts in `final/<place>.yaml` `other:` (name, concept, skills, after; the skills' names are the first version's, same order); cuts `raw/cuts/<sheet>a.webp`, `b.webp`. A set of its own in `mark.py` `pick()`, ids by `sheet`; the first version's marks stay as they are. **The texts are read by Opus here** (points 3925, 3927), not by Haiku as `curio2.py` `say()` still does; Haiku looks at the pictures.
 - When a set is finished: 20 by chance shown, then all marks into the one data form with `light` (v6-todo B35).

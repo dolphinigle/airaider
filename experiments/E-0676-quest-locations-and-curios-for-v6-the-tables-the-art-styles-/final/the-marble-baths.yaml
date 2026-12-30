@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Snowy bath road, Hot spring]
   after: "She sits on the rock rosy and grinning, wrapped in a blanket, with the ice axe over her shoulder."
+  other:
+    sex: man
+    name: "Half-frozen climber"
+    concept: "A wolfkin man with a rope and an ice axe, white with frost and shivering on a rock, who came to free his brother."
+    skills:
+    - "rubs his hands and feet warm and wraps him in a blanket"
+    - "gives him a blanket and promises that they will free his brother together"
+    after: "He sits on the rock rosy and grinning, wrapped in a blanket, with the ice axe over his shoulder."
 - name: Spy in the curtain
   concept: "A golden stand with a purple curtain, a sly catfolk man peeping out of its folds with a notebook in his hand."
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Massage room, Perfume store]
   after: "He stands before the bare stand, rolled up in the curtain like a sausage and tied with golden cord, only his annoyed face looking out."
   classic: wrapped in own curtain or flag
+  other:
+    sex: woman
+    name: "Spy in the curtain"
+    concept: "A golden stand with a purple curtain, a sly catfolk woman peeping out of its folds with a notebook in her hand."
+    skills:
+    - "creeps up, winds the curtain around her and ties it shut"
+    - "roars so suddenly that she tangles herself up in the curtain, then ties it shut"
+    after: "She stands before the bare stand, rolled up in the curtain like a sausage and tied with golden cord, only her annoyed face looking out."
 - name: Purple salt chimney
   concept: "A steaming chimney of rock as high as a person, covered all over with shining purple salt crystals."
   kind: thing

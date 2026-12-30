@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: [Straight tent street, Shirt-drying pines, Obstacle course]
   after: She sits there with a wide grin, her army pack on her back and the brush behind her ear.
+  other:
+    sex: man
+    name: "Pine cone painter"
+    concept: "A big orc man in a soldier's shirt before a mountain of pine cones, a brush of white paint in his hand, looking up pleadingly."
+    skills:
+    - "tells him that the company needs his fists and not his brush"
+    - "offers him work that makes sense, and better pay"
+    after: "He sits there with a wide grin, his army pack on his back and the brush behind his ear."
 - name: Army cook
   concept: A proud catfolk man in a cook's apron over his blue uniform, leaning on a thick wooden post and tasting his soup from a ladle.
   kind: person
@@ -108,6 +116,14 @@ curios:
   rooms: [Kettle row, Supply tent]
   after: He stands tied to the post with thick rope, his hands behind it, his face sour and the ladle stuck in his belt.
   classic: enemy cook; tied to a post
+  other:
+    sex: woman
+    name: "Army cook"
+    concept: "A proud catfolk woman in a cook's apron over her blue uniform, leaning on a thick wooden post and tasting her soup from a ladle."
+    skills:
+    - "creeps up behind the post and ropes her to it"
+    - "tells her that it needs salt, and ropes her to the post while she tastes it again"
+    after: "She stands tied to the post with thick rope, her hands behind it, her face sour and the ladle stuck in her belt."
 - name: Amber pine stump
   concept: The wide stump of a very old pine, with lumps of shining golden amber as big as fists stuck in its cracks.
   kind: thing

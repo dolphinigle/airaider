@@ -28,3 +28,8 @@ C = {
 "Angry elf poet": ("An elf man in blue velvet beside a tall reading desk, red with anger, hurling heavy inkpots. Black ink splashes through the air.", "He stands by his desk with one hand on his heart, bowing deeply, his inkpots in a neat row.", None),
 "Swan gate": ("A high gate made of two white stone swans, their long necks wound tightly around each other.", "The two stone swans stand apart with raised heads, a wide open way between them.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Bored guest": ('A tall, strong warrior woman with cropped blonde hair, a flowery silk robe far too small for her over shirt and trousers, sitting over a tiny teacup. Her chin on her fist, she is dying of boredom.', 'She sits there beaming in her flowery silk robe over shirt and trousers, the silk sleeves torn off and her old sword on her knees.', None),
+ "Druid with a vine": ('An elf man in a robe of leaves, a tall druid with long golden hair and a cold smile. From his hand a flowering vine darts out like a snake, ready to tie somebody up.', 'He is wrapped in his own flowering vine from his shoulders to his knees, wrists and all, with a very sour face.', None),
+}

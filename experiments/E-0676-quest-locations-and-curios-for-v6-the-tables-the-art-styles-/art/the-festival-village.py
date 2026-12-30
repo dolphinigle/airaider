@@ -28,3 +28,8 @@ C = {
 "Spirit stag": ("A great stag made of moss, leaves and light, pawing the ground, its head down and its sharp antlers pointed forward to charge.", "The stag stands calm with its head high, white flowers open all along its antlers.", 1.5),
 "Wall of roses": ("A high, thick wall of wild roses with long sharp thorns, grown between two old posts.", "The wall of roses has a wide gap in it, big enough to walk through.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Village wrestler": ('A tall, strong woman with blonde braids, a short linen top, trousers and a crown of flowers, standing with folded arms in a ring of rope and looking around for an opponent.', 'The tall, strong woman with blonde braids, a short linen top, trousers and a crown of flowers stands there grinning, a packed travel bag over her shoulder.', None),
+ "Drunk druid": ("A tall woman with wild red curls, green body paint, a short brown cloth top and skirt and a druid's crown of leaves, snoring against an ale barrel, a mug in her hand.", 'The red-haired woman in green body paint, a short brown top and skirt sits against the barrel awake and sour, chained to it by an iron collar, her wrists in irons.', None),
+}

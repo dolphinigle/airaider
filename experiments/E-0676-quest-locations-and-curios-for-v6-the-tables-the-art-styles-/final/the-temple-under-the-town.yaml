@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Joined cellars, Cellar with a hole]
   after: She grins, the frying pan over her shoulder and a travel bag on her back.
+  other:
+    sex: man
+    name: "Angry cellar owner"
+    concept: "A cross catfolk man in an apron, a frying pan in one hand, holding one ear shut and waving to the squad for help."
+    skills:
+    - "asks him to help them throw the cult out"
+    - "promises him good pay and a quiet cellar"
+    after: "He grins, the frying pan over his shoulder and a travel bag on his back."
 - name: Praying cultist
   concept: A man in a red robe, kneeling at a wooden prayer bench with his eyes closed and his hands folded.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Hidden shrine, Old town crypt]
   after: He kneels there with an annoyed face, his folded hands roped together and tied to the bench.
   classic: cultist at prayer
+  other:
+    sex: woman
+    name: "Praying cultist"
+    concept: "A woman in a red robe, kneeling at a wooden prayer bench with her eyes closed and her hands folded."
+    skills:
+    - "creeps up and ties her folded hands together"
+    - "says the prayer along with her, and ties her hands at the last word"
+    after: "She kneels there with an annoyed face, her folded hands roped together and tied to the bench."
 - name: Horned demon skull
   concept: A huge black demon skull on an iron stand, its two long curved horns made of glittering red ruby.
   kind: thing

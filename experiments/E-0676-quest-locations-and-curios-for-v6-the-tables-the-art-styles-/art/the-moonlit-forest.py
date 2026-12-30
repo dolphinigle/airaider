@@ -28,3 +28,8 @@ C = {
 "Werewolf in torn suit": ("A huge, snarling werewolf in the rags of a fine suit, chained between two stone posts, slashing with his long claws.", "A friendly, embarrassed man in rags sits between the two posts and waves, the chains lying loose around him.", 1.6),
 "Curtain of darkness": ("A heavy curtain of thick, pitch black darkness, hanging between two white trees and filling the whole gap.", "The darkness is tied back to both white trees like an open curtain, with a free gap between them.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Guard waiting for sunrise": ("A worn-out orc woman with a loose black ponytail, in a night guard's coat, covered in cobwebs. She clings to her long spear and stretches out one hand for help.", "An orc woman with a loose black ponytail, in a night guard's coat, stands up straight with a happy grin and no cobwebs, a long spear over her shoulder with a bundle on its end.", None),
+ "Werewolf trophy hunter": ('A vain, beautiful human woman with pinned-up red hair, in a white hunting suit, nailing grey wolf tails around a big round trophy board on a stand. The board has a hole for a head.', 'A human woman with pinned-up red hair, in a white hunting suit, kneels with roped hands and a very sour face, her own head sticking out of the hole in a big round trophy board with grey wolf tails nailed around it.', None),
+}

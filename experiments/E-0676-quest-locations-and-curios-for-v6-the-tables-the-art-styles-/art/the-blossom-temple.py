@@ -28,3 +28,8 @@ C = {
 "Pushy temple deer": ("A temple stag with a red neckerchief beside an empty bowl, its head lowered, ramming angrily with its sharp antlers.", "The stag lies there with folded legs and chews, crumbs all over its nose.", 1.4),
 "Gate of paper charms": ("A wooden double gate between two red posts, pasted shut with hundreds of yellow paper charms. Red magic squiggles glow on all of them.", "The gate stands wide open between its posts, the paper charms in a dull heap on the ground.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Hungry wandering monk": ('A tall, strong, beautiful orc woman, a nun in a patched robe, with prayer beads as big as apples. Sadly she turns her empty rice bowl upside down over her open hand.', "A tall, strong orc woman in a patched nun's robe and big prayer beads sits there beaming, the rice bowl on her head like a cap and a travel bag on her back.", None),
+ "Offering box thief": ('A lean, handsome catfolk man in a temple robe with very long sleeves, kneeling. He hugs a wooden offering box with both arms and shakes it, a greedy look on his face.', 'A lean catfolk man in a temple robe kneels hugging a wooden offering box, his long sleeves knotted behind it and his wrists roped, with a sour face.', None),
+}

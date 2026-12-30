@@ -28,3 +28,8 @@ C = {
 "Rabbit with wolf's teeth": ("A fluffy white rabbit as big as a pony, snapping with the wide, sharp-toothed jaws of a wolf.", "The white rabbit lies there with its mouth shut and its ears hanging down, fluffy and harmless.", 1.0),
 "Door with coloured pipes": ("An iron door in a heavy iron frame, locked by glass pipes full of red, blue and yellow liquid that run all over it.", "The iron door stands wide open in its frame, its glass pipes broken and empty.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Invisible assistant": ("A woman's white coat, gloves and round glasses with nobody inside them, sitting on a stool as if worn by a person and waving for help.", 'A beautiful dark-skinned woman with long black curls, in a white coat and round glasses, sits on a stool, beaming at her own hands.', None),
+ "Poisoner": ('A dragonkin woman in an elegant black dress with long sleeves, sitting at a small table and dripping green poison onto a plate of chocolates with a thin smile.', 'A dragonkin woman in an elegant black dress sits at her table with a sour face, her hands bound, a long leather hose wound around her chest.', None),
+}

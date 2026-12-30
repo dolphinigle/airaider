@@ -28,3 +28,8 @@ C = {
 "Dyer with long paddle": ("A sweating woman in a splashed apron, stirring a wooden tub of blue dye so wildly that her paddle, as long as an oar, whirls all around her.", "She leans on her paddle, which stands still in the tub, and wipes her forehead.", None),
 "Fallen drying frames": ("High wooden drying frames, fallen into one big tangle with wet coloured cloth.", "The wooden frames and the wet cloth lie in two heaps, with a clear path between them.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Elf as clothes line": ('A beautiful elf woman with a long blonde braid, in a tunic and trousers, standing stiffly with outstretched arms, wet coloured cloths hanging from both of them, looking around for help.', 'A beautiful elf woman with a long blonde braid, in a tunic and trousers, stands laughing and rolling her shoulders, a red cloth around her neck, other coloured cloths in a pile beside her.', None),
+ "Fake medicine seller": ('A sly, pretty woman with auburn locks, in a top hat, a long scarf and a striped skirt, sitting on a trunk and secretly filling medicine bottles with green slime from a dirty bucket.', 'A woman with auburn locks, in a top hat and a striped skirt, sits on her trunk with a red face, her hands roped together, her own scarf tied over her mouth.', None),
+}

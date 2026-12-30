@@ -80,6 +80,14 @@ curios:
   holds: [recruit]
   rooms: [Dressing-up room, Waiting cellar, Sale papers office]
   after: He stands on the crate with a proud smile, and the price tag lies torn on the ground.
+  other:
+    sex: woman
+    name: "False princess"
+    concept: "A catfolk woman in a princess's costume and a paper crown, sitting on a crate with a price tag around her neck."
+    skills:
+    - "buys her for the price of a coffee and sets her free"
+    - "teaches her to play a princess so well that she can walk out with the squad"
+    after: "She stands on the crate with a proud smile, and the price tag lies torn on the ground."
 - name: Pillory seller
   concept: An elf woman in a merchant's apron, proudly showing off a brand-new wooden pillory.
   kind: person
@@ -90,6 +98,14 @@ curios:
   rooms: [Street of lock shops, Weighing yard]
   after: She stands locked in her own pillory by her neck and both wrists, with a very sour face.
   classic: pillory
+  other:
+    sex: man
+    name: "Pillory seller"
+    concept: "An elf man in a merchant's apron, proudly showing off a brand-new wooden pillory."
+    skills:
+    - "asks him to show how well it fits, and closes it"
+    - "creeps up while he looks through the big hole, and shuts it"
+    after: "He stands locked in his own pillory by his neck and both wrists, with a very sour face."
 - name: Weighing chair
   concept: A big scale with a heavy iron chair on one side and a pan of gold high in the air on the other.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Wax-spitting brass head": ("A big brass head on a pillar, scowling, its mouth wide open, spitting a stream of boiling red wax.", "The mouth of the brass head is firmly plugged with wood, one last red drop of wax hanging on its chin.", 1.6),
 "Clerk with too many forms": ("A pale clerk, a thin man in black at a small desk, walled in by a high, solid wall of piled-up paper forms.", "The forms stand in neat stacks, a wide gap between them. The clerk stands beside the gap and waves with his stamp.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Priest with an empty cup": ("A tired, beautiful woman in a nun's black robe, her veil pushed back from her blonde hair, sitting on a stack of black books and staring sadly into an empty wine cup.", "She sits up straight on the stack of black books in her nun's robe, her sleeves rolled up, with a confident smile, the cup upside down beside her.", None),
+ "Lady with a scraper": ('An elegant elf man in a fine velvet coat at a small desk, secretly scraping lines out of a black book with a little knife. A big roll of red tape lies beside it.', 'He sits at the desk in his velvet coat, wrapped in red tape up to his shoulders, his wrists tied in a neat bow, and pouts.', None),
+}

@@ -28,3 +28,8 @@ C = {
 "Kicking sleeper": ("A huge wolfkin man, snoring with an angry frown in a fur hammock between two wooden posts, both legs kicking wildly out of it.", "He sleeps quietly with a smile, both legs in the hammock.", 1.4),
 "Antler gate guard": ("A closed gate of locked antlers between two posts. A huge wolfkin man stands before it with one hand behind his ear and a stern look.", "He stands aside with a deep bow, and the gate of antlers is wide open.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Bored arm-wrestling champion": ('A wolfkin man with huge arms and broad shoulders, in a leather vest and trousers, his elbow on a tree stump, his hand open for a match, yawning.', 'A wolfkin man in a leather vest and trousers stands beside a tree stump with a wide grin, one arm bent to show its muscles, a travel bag on his back.', None),
+ "False wolfkin": ('A sly, handsome human man with a thin moustache, in hides, with crooked false wolf ears on a band and a fox tail on a string. He hides three fat purses behind his back.', 'Only the sour face and roped hands of a human man with a thin moustache look out of a rolled-up painted tent hide, his false wolf ears over one eye.', None),
+}

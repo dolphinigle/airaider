@@ -98,6 +98,14 @@ curios:
   holds: [recruit]
   rooms: [Lightning-struck wood, Hill of iron rods]
   after: She sits there with a wild grin and one fist up, her hair still standing on end.
+  other:
+    sex: man
+    name: "Man struck by lightning"
+    concept: "A dazed man in smoking leather armour, sitting on a stone with every hair standing on end and a bent sword."
+    skills:
+    - "puts a cool ointment on his burns and makes him drink"
+    - "says that somebody so hard to kill belongs in the company"
+    after: "He sits there with a wild grin and one fist up, his hair still standing on end."
 - name: Priestess with a knife
   concept: A grim priestess with lightning painted on her face, sharpening a crooked sacrifice knife beside her wooden yoke and two buckets.
   kind: person
@@ -108,6 +116,14 @@ curios:
   rooms: [Rain court, Temple front]
   after: She sits there furious, the yoke across her shoulders and both her wrists tied to it, the buckets tipped over and the knife gone.
   classic: wooden yoke
+  other:
+    sex: man
+    name: "Priest with a knife"
+    concept: "A grim priest with lightning painted on his face, sharpening a crooked sacrifice knife beside his wooden yoke and two buckets."
+    skills:
+    - "creeps up and lays the yoke over his shoulders before he can turn round"
+    - "speaks to him in a voice of thunder, and he obeys and puts the yoke on himself"
+    after: "He sits there furious, the yoke across his shoulders and both his wrists tied to it, the buckets tipped over and the knife gone."
 - name: Crate of bottled lightning
   concept: A wooden crate full of straw and a dozen small green bottles, a tiny bolt of lightning flickering in every one.
   kind: thing

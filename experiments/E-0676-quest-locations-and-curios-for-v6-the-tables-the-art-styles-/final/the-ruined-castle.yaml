@@ -101,6 +101,14 @@ curios:
   rooms: [Broken gatehouse, Split tower]
   after: She kneels on one knee before the column with her sword held upright, smiling and ready.
   classic: wounded knight
+  other:
+    sex: man
+    name: "Wounded knight"
+    concept: "A fair-haired knight, a tall man, sitting against a broken column in badly dented armour, too weak to stand up."
+    skills:
+    - "cleans his wounds and gives him something for the pain"
+    - "hammers his armour straight, so that he can breathe and move again"
+    after: "He kneels on one knee before the column with his sword held upright, smiling and ready."
 - name: False king
   concept: A smug man in a curtain cloak and a paper crown, sitting on the bench of the castle stocks with a box of stolen taxes.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Castle hill, Ivy courtyard]
   after: He sits on the bench, wrists and ankles locked in the stocks, the paper crown down over one eye.
   classic: stocks
+  other:
+    sex: woman
+    name: "False queen"
+    concept: "A smug woman in a curtain cloak and a paper crown, sitting on the bench of the castle stocks with a box of stolen taxes."
+    skills:
+    - "arrests her in the name of the real queen"
+    - "roars at her to put her own hands and feet into the stocks"
+    after: "She sits on the bench, wrists and ankles locked in the stocks, the paper crown down over one eye."
 - name: Dragon claw in a wall
   concept: A dragon's claw as long as a person, gleaming black with veins of glowing gold, stuck in a broken block of castle wall.
   kind: thing

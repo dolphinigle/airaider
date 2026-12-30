@@ -28,3 +28,8 @@ C = {
 "Barrel with two legs": ("A wooden barrel running wildly on two bare legs, a smuggler hidden inside it.", "The barrel stands still on the ground, two frightened eyes looking out under its lid.", 1.0),
 "Rock made of cloth": ("A big grey rock filling the gap between two real ones. It is only painted cloth on a wooden frame, with a patch sewn on it and a wooden strut showing.", "The painted cloth lies on the ground between the two rocks, and the wooden frame stands empty and open.", 1.9),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tied customs officer": ("A broad-shouldered dragonkin man in a smart blue officer's coat, tied to a wooden post with thick rope and very angry about it.", "He stands free at the wooden post in his smart blue officer's coat, rolling up his sleeves with a grim smile, the ropes at his feet.", None),
+ "Smuggler": ("A catfolk woman in a striped blouse, a red neckerchief and wide sailor's trousers, a cutlass at her belt, stuffing straw and bottles into a big open barrel.", 'She is stuck in the big barrel, only her grumpy head and her roped hands sticking out over the edge, straw in her hair.', None),
+}

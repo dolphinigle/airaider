@@ -28,3 +28,8 @@ C = {
 "Shield-biting warrior": ("A wild, bearded man in a grey wolf skin, biting the edge of his wooden shield and swinging his fist.", "He sits there quietly with the chewed shield on his knees, looking a little ashamed.", None),
 "Door with a hammer bolt": ("A black wooden double door in its frame, held shut by a huge iron bolt shaped like a hammer.", "Both doors stand wide open in the frame, the great bolt lying on the ground.", 2.3),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman struck by lightning": ('A dazed, clean-shaven man in smoking, scorched leather armour, sitting on a stone. Every brown hair on his head stands on end, and he holds a bent sword.', 'He sits there with a wild grin and one fist up, his hair still standing on end.', None),
+ "Priestess with a knife": ('A grim man with a shaved head, in a black robe, a priest with lightning painted on his face, sharpening a crooked knife. Beside him lie a wooden yoke and two buckets.', 'He sits there furious, the yoke across his shoulders and both wrists roped to it. The buckets are tipped over.', None),
+}

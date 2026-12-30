@@ -28,3 +28,8 @@ C = {
 "Traveller-shaking bandit": ("A huge orc woman in patched leathers, shaking a merchant upside down with one hand so that his coins fall out. Her other hand grabs forward for the next one.", "She sits on a stone with her chin in her hands, very disappointed. The merchant is gone.", None),
 "Rockslide": ("A high pile of fallen grey rocks, broken pines and a crushed wooden cart, filling the whole way.", "A clear path leads through between two low piles of grey rock and broken pines.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Robbed knight": ("A shivering wolfkin woman in a knight's helmet and a short linen undershirt, standing in a big wooden barrel that hangs from rope straps over her shoulders.", "She stands beaming beside the empty wooden barrel in a warm red coat and trousers, the knight's helmet under her arm.", None),
+ "Highwaywoman": ('A handsome elf man with short dark hair, in a black half-mask and a long coat, a dagger in his belt, sitting on a heavy wooden ox yoke and counting stolen rings.', 'He kneels there annoyed in his black half-mask and long coat, his neck and both wrists locked in the wooden ox yoke, the rings on the ground.', None),
+}

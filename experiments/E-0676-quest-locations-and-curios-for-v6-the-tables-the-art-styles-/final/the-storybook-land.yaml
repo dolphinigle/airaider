@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Half-drawn town, Inside a painting]
   after: She sits there laughing in full colour, with red hair, green clothes and rosy cheeks.
+  other:
+    sex: man
+    name: "Man without colours"
+    concept: "An elf warrior man, all black and white like an unpainted drawing, sitting sadly beside an open box of paints."
+    skills:
+    - "paints him in, from his hair down to his boots"
+    - "gives him all his colours back with a spell"
+    after: "He sits there laughing in full colour, with golden hair, green clothes and rosy cheeks."
 - name: Wicked queen
   concept: A beautiful, cold queen in purple with a high paper crown, dipping red apples into a small pot of green poison.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Pop-up forest, Cardboard village]
   after: She stands rolled up in a big sheet of paper tied with ribbon, only her furious face and her roped hands looking out.
   classic: wicked queen
+  other:
+    sex: man
+    name: "Wicked king"
+    concept: "A handsome, cold king in purple with a high paper crown, dipping red apples into a small pot of green poison."
+    skills:
+    - "unrolls a big sheet that is only for the fairest of all, and rolls him up in it"
+    - "paints an apple on a big sheet, so real that he steps up to pick it, and rolls him up in it"
+    after: "He stands rolled up in a big sheet of paper tied with ribbon, only his furious face and his roped hands looking out."
 - name: Rainbow pencil
   concept: A giant pencil, twice as high as a person, standing in a wooden block, its point one huge jewel that glitters in all colours.
   kind: thing

@@ -100,6 +100,14 @@ curios:
   rooms: [Boar rope pens, Steppe river bend]
   after: She stands there with the saddle over her shoulder, swinging her lasso and grinning.
   classic: animal tamer
+  other:
+    sex: man
+    name: "Horse tamer without horses"
+    concept: "A wolfkin man with a lasso, sitting beside an empty saddle and a cut rope, for the orcs have stolen his horses."
+    skills:
+    - "promises that they will get his horses back together"
+    - "offers him good pay and a horse of his own"
+    after: "He stands there with the saddle over his shoulder, swinging his lasso and grinning."
 - name: Thirsty tribute collector
   concept: An orc man in black iron armour, lying belly down over a barrel and sucking sour milk out of it through a straw.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Sour milk tent, Saddle wrestling ring]
   after: He still lies over the barrel, his wrists and ankles roped together under it and the straw just out of reach.
   classic: tied over a saddle or barrel
+  other:
+    sex: woman
+    name: "Thirsty tribute collector"
+    concept: "An orc woman in black iron armour, lying belly down over a barrel and sucking sour milk out of it through a straw."
+    skills:
+    - "creeps up and ties her to the barrel while she drinks"
+    - "roars at her to stay exactly where she is"
+    after: "She still lies over the barrel, her wrists and ankles roped together under it and the straw just out of reach."
 - name: Giant snake's rattle
   concept: The dried rattle of a giant grass snake, as high as a person, made of thick rings that glow like amber.
   kind: thing

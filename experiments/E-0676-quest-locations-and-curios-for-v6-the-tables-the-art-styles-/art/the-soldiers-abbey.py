@@ -28,3 +28,8 @@ C = {
 "Eager army dentist": ("An orc woman in a white apron beside an empty dentist's chair, grinning eagerly and snapping with huge pliers.", "She sits in the dentist's chair herself, bored, the huge pliers in her lap.", None),
 "Silent gatekeeper": ("An old man in a monk's robe sitting before a closed iron gate between two stone posts, its key in his lap, one finger on his lips.", "The iron gate between its stone posts stands wide open. He sits beside it and waves with a friendly smile.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Unhappy monk": ("A tall, strong wolfkin woman in a brown nun's robe on a bench, a heap of dirty blue uniforms on her lap. She squeezes her prayer beads and looks up for help.", "She sits on the bench in her brown nun's robe with a wide grin and one fist raised, a travel bag beside her, the dirty uniforms thrown on the ground.", None),
+ "False monk": ("An elf woman with blonde curls, kneeling on a prayer bench in a hooded nun's robe far too short, her blue uniform trousers and black army boots showing under it.", "She kneels there in the short nun's robe with the hood tied shut over her whole face, her wrists roped together and her shoulders drooping.", None),
+}

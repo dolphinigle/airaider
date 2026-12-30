@@ -28,3 +28,8 @@ C = {
 "Lord playing ball": ("An elegant lord in blue silk and white stockings with a mean smile, whacking heavy wooden balls low and hard with a long mallet.", "He leans on his mallet with a sour face, the wooden balls in a neat row at his feet.", None),
 "Antler gate": ("A high gate between two stone posts, made of hundreds of antlers locked tightly into one another.", "Both antler wings of the gate stand wide open between the stone posts.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Huntress who never shoots": ("A wolfkin man, strong and broad-shouldered, in a green hunter's coat, sitting on his packed bag, his bow beside him. He has one arm around a big stag and waves cheerfully.", 'He stands laughing with his bow and bag on his back, and gives the stag a pat.', 1.2),
+ "Poacher": ('A sly catfolk woman in a ragged green hood, leather bodice and patched trousers, sitting against a tree stump and plucking a pheasant. Bow and snares lie beside her.', 'She sits against the stump with feathers all over her and a sour face, both arms roped backwards around it.', None),
+}

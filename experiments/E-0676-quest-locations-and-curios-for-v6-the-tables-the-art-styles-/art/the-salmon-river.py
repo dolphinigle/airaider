@@ -28,3 +28,8 @@ C = {
 "Canoe with legs": ("A long wooden canoe upside down on two legs: a wolfkin man carries it over his head, hidden down to his chest, and charges blindly forward.", "The canoe lies on the ground, and the wolfkin man stands beside it and wipes his forehead.", 1.1),
 "Fallen river tree": ("A huge fallen spruce with thick green branches, a smashed canoe caught in them. Its torn roots stand up at one end.", "The spruce lies in two pieces, with a gap between them wide enough to walk through.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Lonely river hermit": ('A strong, beautiful human woman with very long, wild blonde hair, in a plain wool dress and a cloak of fish skins, kneeling beside her packed bundle, her hands clasped, pleading.', 'A strong human woman with very long, wild blonde hair, in a plain wool dress and a cloak of fish skins, sits beaming, a bundle on a stick over her shoulder and a smoked salmon in her belt.', None),
+ "Catfolk salmon thief": ('A tall, slim catfolk man in a long buttoned coat with a very innocent smile. Silver fish tails stick out of his collar, sleeves and pockets.', 'A tall, slim catfolk man in a long buttoned coat sits wrapped tightly in a fishing net, his hands tied, sulking, a heap of salmon beside him.', None),
+}

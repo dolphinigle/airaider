@@ -28,3 +28,8 @@ C = {
 "Spinning training dummy": ("A wooden training dummy spinning wildly on its post, two iron balls whirling from its arms on long chains.", "The wooden dummy stands still, its two iron balls hanging straight down.", 1.3, "figure"),
 "Wall of old shields": ("A high wall of rusty old shields, nailed together between two stone pillars.", "The middle shields lie on the ground, with a wide gap in the wall between the pillars.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tired gladiator": ("A dragonkin man, lean and athletic, in gladiator's leather, slumped on a stone bench, one shoulder bandaged, his helmet in his lap, looking up for help.", "A dragonkin man, lean and athletic, in gladiator's leather, one shoulder bandaged, stands before a stone bench with a broad smile, his helmet under his arm and his sword held high.", None),
+ "Arena boss": ('A big orc man with a shaved head and a short black beard, in a gold-trimmed toga, sitting on a stone block and polishing iron balls on chains with a cloth, a whip in his belt.', 'A big orc man with a shaved head and a short black beard, in a gold-trimmed toga, sits on a stone block, red with anger, his arms chained tightly around the biggest iron ball in his lap.', None),
+}

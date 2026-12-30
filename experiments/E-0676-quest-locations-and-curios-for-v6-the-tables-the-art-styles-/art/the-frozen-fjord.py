@@ -28,3 +28,8 @@ C = {
 "Narwhal in an ice heap": ("A narwhal stuck in a heap of broken ice, only its head and shoulders free, stabbing its long sharp horn forward like a lance.", "The narwhal rests its chin on the broken ice and squints at the big cork on the tip of its horn.", 1.1),
 "Boat in an ice wall": ("A wall of blue ice, twice as high as a person, a wooden rowing boat frozen upright into its middle like a door.", "The rowing boat lies in front of the wall of ice, which has a hole as big as a door in its middle.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman with an ice saw": ('A tired, broad-shouldered man with a short blond beard, in a fur vest, sitting on his little wooden boat, which is frozen into a block of ice, a long ice saw on his knees.', 'He stands in front of the frozen boat in his fur vest with a big grin, the saw over his shoulder and a travel bag on his back.', 1.6),
+ "Bottle post spy": ('A sly dragonkin man in a fur hat and a long winter coat, sitting on an upturned bucket at a round hole in the ice. Rolled notes in little bottles are tied to his fishing line.', 'He sits on the bucket in his long winter coat with his hands roped together, the fur hat down over his eyes and his mouth sulky.', None),
+}

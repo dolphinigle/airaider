@@ -28,3 +28,8 @@ C = {
 "Pit under leaves": ("A low mound of earth, sharp wooden stakes stabbing up through its cover of leaves and branches.", "The mound is flat, firm earth, the leafy branches lying in a heap on it.", .7),
 "Willow fence": ("A high fence of living willow branches with green leaves, woven tightly without a gap between two thick willow trunks.", "The willow fence has a wide gap in it, loose branches on the ground.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Ranger with dug-up traps": ("An elf man in ranger's green, broad-shouldered, with long silver-blond hair, sitting worn out on the ground, a spade in his lap, beside a man-high heap of rusty iron traps.", "An elf man in ranger's green, with long silver-blond hair, sits on top of a heap of rusty iron traps, laughing, his bow over his shoulder and a travel bag on his back.", 1.1),
+ "Trapper with bird whistles": ("A catfolk woman in trapper's leathers, athletic, with a short ponytail and snare ropes on her belt, sitting on a tree stump and blowing one of a row of wooden bird whistles.", "A catfolk woman in trapper's leathers, with a short ponytail, sits tied to a tree stump with her own snare ropes, hands and feet, a wooden whistle stuck in her sour mouth.", None),
+}

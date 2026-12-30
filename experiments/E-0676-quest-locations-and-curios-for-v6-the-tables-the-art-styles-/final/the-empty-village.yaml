@@ -101,6 +101,14 @@ curios:
   after: She stands there with a determined smile, her sleeves rolled up and a travel bag on her back.
   picture: q217-c1-2
   words: {title: "A strong wolfkin woman with wax in her ears.", before: "a strong, broad-shouldered grown wolfkin woman with a woman's face, light skin, brown wolf ears, a bushy brown tail and short brown hair, in a linen shirt, a brown waistcoat, a long skirt and thick leather gloves, a coil of bell rope at her belt. Thick lumps of yellow wax fill both her ears; she scratches her head and looks around, puzzled.", after: "the same woman with the same face, ears, tail and clothes, her ears clean and pricked up, standing firmly with a determined smile, the sleeves of her shirt rolled up over strong arms, the gloves tucked in her belt and a full travel bag on her back."}
+  other:
+    sex: man
+    name: "Half-deaf bell ringer"
+    concept: "A strong wolfkin man in a bell ringer's leather gloves, wax in both ears, wondering where everybody has gone."
+    skills:
+    - "takes the wax out of his ears and tells him everything"
+    - "acts out for him how the fairies led everybody away"
+    after: "He stands there with a determined smile, his sleeves rolled up and a travel bag on his back."
 - name: Uninvited dinner guest
   concept: A woman with golden curls and a full thief's sack, sitting at a little table and eating up somebody else's dinner.
   kind: person
@@ -111,6 +119,14 @@ curios:
   rooms: [Cottage with dinner ready, Tavern of full mugs]
   after: She sits tied to the chair with a long tablecloth, her hands behind it, a napkin round her neck and her face sour.
   classic: tied to a chair
+  other:
+    sex: man
+    name: "Uninvited dinner guest"
+    concept: "A handsome man with golden curls and a full thief's sack, sitting at a little table and eating up somebody else's dinner."
+    skills:
+    - "serves him three more helpings, until he is too full to run away"
+    - "roars at him to put his hands behind the chair"
+    after: "He sits tied to the chair with a long tablecloth, his hands behind it, a napkin round his neck and his face sour."
 - name: Wooden villager
   concept: A life-size farmer on a stool, carved out of pale fairy wood that glows and glitters like silver from head to foot.
   kind: thing

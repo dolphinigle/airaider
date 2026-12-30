@@ -101,6 +101,14 @@ curios:
   rooms: [Flooded craters, Old poppy battlefield, Endless trench]
   after: She sits there grinning, the stick over her shoulder and the handkerchief tied to its end as a travel bundle.
   classic: deserter
+  other:
+    sex: man
+    name: "Deserter with white flag"
+    concept: "A tired dragonkin man in a torn blue coat, sitting on his helmet, waving a white handkerchief on a stick and smiling hopefully."
+    skills:
+    - "accepts his surrender and offers him paid work"
+    - "tells him what year it is, and he never wants to hear of this war again"
+    after: "He sits there grinning, the stick over his shoulder and the handkerchief tied to its end as a travel bundle."
 - name: Proud flag bearer
   concept: A proud woman in an officer's blue coat, sitting on a drum with a huge army flag in her fist and shouting orders.
   kind: person
@@ -113,6 +121,14 @@ curios:
   classic: wrapped in own curtain or flag
   picture: q190-c1-2
   words: {title: "A woman officer with a flag, sitting on a drum.", before: "a proud grown human woman with a long blonde braid and a sharp, haughty face, in an officer's blue coat with golden braid, white trousers and high boots, sitting on a big round army drum. She holds the pole of a huge red and white flag upright in one fist, the cloth hanging down behind her, points forward with the other hand and shouts orders.", after: "the same woman with the same face and braid, sitting on the same drum, wrapped round and round in her own red and white flag from her neck to her knees like a roll of cloth, tied with its golden cord around her arms, only her head and her boots free, her face red with anger, the bare flagpole lying at the foot of the drum."}
+  other:
+    sex: man
+    name: "Proud flag bearer"
+    concept: "A proud man in an officer's blue coat, sitting on a drum with a huge army flag in his fist and shouting orders."
+    skills:
+    - "roars at him to hold still while his flag is wound around him"
+    - "grabs one end of the flag and runs around him with it"
+    after: "He sits on the drum, rolled up in his own flag from his neck to his knees and tied with its cord, red with anger."
 - name: Stopped explosion
   concept: An explosion that stopped halfway, standing there like a tree of hard, glowing orange glass.
   kind: thing

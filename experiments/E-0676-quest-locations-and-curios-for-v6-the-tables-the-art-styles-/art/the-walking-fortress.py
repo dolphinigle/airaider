@@ -28,3 +28,8 @@ C = {
 "Kicking stone leg": ("A huge stone leg hanging in an iron frame and kicking out hard, bolts rattling loose.", "The stone leg hangs straight down in its iron frame.", 2.1),
 "Glowing rune door": ("A heavy stone door in a thick stone frame, covered all over with angry red glowing runes.", "The stone door stands wide open in its frame, its runes glowing a calm blue.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Dishwasher inventor": ('A wolfkin woman in goggles and a leather work apron over a shirt and trousers, covered in foam, sitting sadly between broken plates. Beside her rattles a brass and wood dishwashing machine full of brushes.', 'A wolfkin woman in goggles and a leather work apron over a shirt and trousers stands proudly beside a brass and wood dishwashing machine and holds up one clean, whole plate.', None),
+ "Fortress driver": ("A dragonkin man, tall and strong, in a long red coat, lounging in a leather driver's seat with many belts. His boots are up on its levers.", "A dragonkin man, tall and strong, in a long red coat, sits strapped into a leather driver's seat from his shoulders to his boots, his hands roped together, red with anger.", None),
+}

@@ -28,3 +28,8 @@ C = {
 "Waking gargoyle": ("A horned stone gargoyle on a stone base, just waking up with glowing yellow eyes. One arm is already alive and slashes far out with long claws.", "The horned gargoyle crouches on its base, all grey stone again, its eyes dark and its claw stiff.", 1.6, "figure"),
 "Angel in the doorway": ("A stone angel kneeling in an open stone archway, her great wings spread across it like a closed gate.", "The stone angel kneels at one post of the archway, her wings folded on her back, and the arch is open.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman in a gargoyle's arms": ("A wolfkin man, strong and broad-shouldered, in a warrior's armour, held tightly around the waist by a sleeping stone gargoyle. His feet dangle in the air, and he looks very bored.", "The gargoyle's stone arms stand wide open. The wolfkin man in armour sits on its knee, stretching and laughing.", 1.5),
+ "Gargoyle keeper": ('An orc man with a neat short beard, in a grey church robe, lovingly brushing the pointed teeth of a small, growling stone gargoyle with a long brush.', 'The orc man in the grey church robe sits back to back with the stone gargoyle, a rope wound around them both, his wrists tied and the brush in its mouth.', None),
+}

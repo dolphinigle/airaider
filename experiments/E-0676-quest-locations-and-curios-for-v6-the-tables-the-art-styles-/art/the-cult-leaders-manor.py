@@ -28,3 +28,8 @@ C = {
 "Meat-eating plant": ("A huge green plant in a painted pot, its long stem bent forward. Its red mouth, full of long teeth, snaps and drips.", "The plant's red mouth is shut tight, and its head hangs down limply over the pot.", 1.7),
 "Hedge bear": ("A giant bear clipped out of one thick green hedge, its leafy arms spread wide and its mouth open in a roar.", "The hedge bear still stands there, with a round archway through its belly, big enough to walk through.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Tired gardener": ("A catfolk woman, slim and pretty, in a gardener's green apron over a blouse and trousers, sitting worn out on a heap of cut leaves with huge hedge shears in her hands.", 'The catfolk woman in the green apron sits laughing on the heap of leaves, a travel bag on her back. The shears stick upright in the leaves.', None),
+ "Rich noble": ('A rich, beautiful woman in a tall curled white wig, a velvet gown and golden rings, sitting in a gilded armchair. With a feather pen she signs a big cheque, a red demon mask on her knee.', 'The rich woman in the velvet gown sits tied to the gilded armchair with rope, her wrists bound with a silk scarf, her tall white wig crooked.', None),
+}

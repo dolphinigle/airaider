@@ -28,3 +28,8 @@ C = {
 "Angry flying broom": ("A flying broom sweeping wildly through the air above a tin bucket, its bristles on end, dust whirling around it.", "The broom stands quietly in the tin bucket with drooping bristles.", 1.3),
 "Riddle door": ("A round wooden door, shut tight in a stone frame, with a big, stern bronze face on it, its mouth open to speak.", "The round door stands wide open in its stone frame, and the bronze face looks surprised.", 2.0, "thing"),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in a mirror": ('A tall golden mirror on two feet. Inside its glass a wolfkin woman in a travelling dress, short cloak and boots knocks and calls for help.', 'A wolfkin woman in a travelling dress, short cloak and boots stands before an empty golden mirror on two feet, stretching both arms with a big smile.', 1.5),
+ "Burglar in a birdcage": ('An elf man, slim, with a black ponytail, in close-fitting black clothes and a mask, kneeling in the open door of a giant golden birdcage and picking the jewels off its bars.', 'An elf man with a black ponytail, in close-fitting black clothes and a mask, sits sulking on the perch of a giant golden birdcage behind its locked door, his wrists roped together.', 1.7),
+}

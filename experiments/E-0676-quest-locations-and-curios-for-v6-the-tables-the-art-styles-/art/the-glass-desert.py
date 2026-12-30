@@ -28,3 +28,8 @@ C = {
 "Glass tumbleweed": ("A round tumbleweed of long, sharp green glass thorns, rolling along with splinters flying from it.", "The tumbleweed lies still, tied up tightly in a thick cloth.", 1.0),
 "Row of glass spikes": ("A row of tall, sharp green glass spikes, standing as close together as a fence.", "The row of glass spikes has a wide gap in it, with short broken stumps and splinters on the ground.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Thirsty traveller": ('An elf man with long copper-red hair, in white desert clothes, sitting on his pack with dry lips and drooping shoulders, an empty water bag in his lap.', 'An elf man with long copper-red hair, in white desert clothes, sits up straight on his pack, laughing, and holds up a full, dripping water bag.', None),
+ "Thief in a sand heap": ('A catfolk woman in dark clothes, standing up to her waist in a heap of sand and burying a sack of stolen silver cups.', 'A catfolk woman buried in a heap of sand, only her sour face and her roped hands looking out of it.', 0.9),
+}

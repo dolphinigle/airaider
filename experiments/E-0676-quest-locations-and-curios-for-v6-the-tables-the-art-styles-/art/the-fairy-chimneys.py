@@ -28,3 +28,8 @@ C = {
 "Redcap with a sickle": ("An ugly old man in a blood-red cap and iron boots, no higher than a person's waist, grinning and slashing low with a big sickle.", "He crouches on the ground with his red cap pulled down over his ears, the sickle lying beside him.", .55),
 "Too narrow gap": ("Two fat, pointed pale rocks standing so close together that only a cat could squeeze through between them.", "The two pointed rocks have a gap as wide as a door between them, with rubble at their feet.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Orc sewing tiny shoes": ('An orc woman, tall, strong and beautiful, with a thick black braid, hunched at a low bench and sewing a shoe as small as her thumb. A big heap of tiny shoe leather is still to do.', 'An orc woman with a thick black braid stretches her strong arms with a happy grin, the needle thrown away and the bench empty.', None),
+ "Tail in a cupboard": ("A big painted cupboard with its doors closed, a long striped cat's tail sticking out between them.", 'A chain holds the cupboard doors nearly shut. The sour face and roped hands of a catfolk woman look out through the gap.', 1.2),
+}

@@ -28,3 +28,8 @@ C = {
 "Swinging well pole": ("A long well pole on a forked post, swinging round wildly, a heavy stone tied to its end.", "The long pole hangs still on its forked post, tied to a peg in the ground, the stone hanging down.", 2.0),
 "Camels across the way": ("Three big camels lying side by side, close together, chewing lazily with half-closed eyes.", "Two of the big camels still lie there chewing, with a wide gap between them.", 1.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Last fort guard": ('A strong orc woman with a long braid, in a faded blue coat in a striped sentry box, buried in sand up to her chest and reaching out for help.', 'She leans out of the striped sentry box and laughs, the sand kicked away and her army pack on her back.', 1.4),
+ "Card cheat": ('A dashing catfolk man in a blue coat, sitting on an iron ball chained to his ankle. He plays cards on a barrel, aces sticking out of both his sleeves.', 'He sits on the iron ball with a sour face, chained to it by his ankle, his wrists in irons, his aces on the ground.', None),
+}

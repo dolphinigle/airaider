@@ -28,3 +28,8 @@ C = {
 "Bloodsucking moth": ("A dark red moth as tall as a person, stabbing its long, pointed trunk forward like a spear.", "The dark red moth sits there sleepily with folded wings, its trunk rolled up like a snail shell.", 1.1),
 "Door with four torches": ("A round stone door in a stone frame, with four unlit torches on it. Below each torch is carved a different moon, from a thin sickle to a full disc.", "All four torches burn, and the round door has rolled aside from the open frame.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Keeper of the last candle": ("A tired elf woman with long silver-blonde hair, in a dark blue guard's cloak, kneeling with both hands around one last tiny candle flame.", "An elf woman with long silver-blonde hair, in a dark blue guard's cloak, stands stretching her back and smiling, the candle burning tall and bright in front of her.", None),
+ "Priest with a silk spool": ("A beautiful woman with short dark hair, in priestess's robes with false moth feelers and a big fur collar, winding white silk onto a wooden spool as high as her waist.", 'A woman with short dark hair and false moth feelers stands beside the empty wooden spool with bound hands, wrapped in white silk from her ankles to her chin, looking sour.', None),
+}

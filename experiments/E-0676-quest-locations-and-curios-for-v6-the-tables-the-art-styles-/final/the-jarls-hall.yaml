@@ -100,6 +100,14 @@ curios:
   rooms: [Hall steps, Log wall gate]
   after: He sits on his bag playing his lute with a cheeky grin, his hair clean.
   classic: bard
+  other:
+    sex: woman
+    name: "Thrown-out bard"
+    concept: "A sad elf woman sitting on her travel bag, a lute on her knees and porridge in her hair, looking up at the squad."
+    skills:
+    - "sings her rude song about the Jarl with her and wipes the porridge off"
+    - "hands her a towel and says that this company likes rude songs"
+    after: "She sits on her bag playing her lute with a cheeky grin, her hair clean."
 - name: Stocks keeper
   concept: A smug woman in the Jarl's blue coat, resting on the bench of her wooden stocks and eating an apple.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Meeting ring, Grass roof lane]
   after: She sits in her own stocks with locked ankles and roped hands, the bitten apple just out of her reach.
   classic: stocks
+  other:
+    sex: man
+    name: "Stocks keeper"
+    concept: "A smug man in the Jarl's blue coat, resting on the bench of his wooden stocks and eating an apple."
+    skills:
+    - "sneaks up and claps the stocks shut over his ankles"
+    - "asks him very politely to show how the stocks work"
+    after: "He sits in his own stocks with locked ankles and roped hands, the bitten apple just out of his reach."
 - name: Giant elk antlers
   concept: A pair of shed elk antlers, wider than a cart, shining from end to end like polished silver.
   kind: thing

@@ -28,3 +28,8 @@ C = {
 "Slamming barrier": ("A striped barrier pole on a post, crashing up and down on its broken hinge, a heavy iron weight on its end.", "The striped pole stands straight up on its post, quite still.", 1.8),
 "Paving stone barricade": ("A high barricade of torn-up paving stones, shop boards and a bent iron street lamp.", "A clear way leads between two heaps of paving stones, the bent street lamp on top of one of them.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Man in false beard": ('An elf woman with a long red braid and a crooked false beard, crouching behind a post with a wanted poster of her own face, her hands folded, begging.', 'She sits there grinning with a smooth chin and a long red braid, a travel bag on her back. The false beard hangs on the post.', 1.3),
+ "Spy with a loaf": ('A woman with short black hair in a long coat on the bench of open wooden stocks, looking through a spyglass that is hidden in a long loaf of bread.', 'She sits in a long coat with both ankles locked in the stocks, her hands roped together, her loaf under her arm and a sour face under short black hair.', None),
+}

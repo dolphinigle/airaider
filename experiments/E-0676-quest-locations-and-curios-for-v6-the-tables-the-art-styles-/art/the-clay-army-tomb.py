@@ -28,3 +28,8 @@ C = {
 "Waking clay warrior": ("A cracked clay warrior in painted eastern armour, his eyes glowing, swinging his bronze sword in a wide stroke.", "The clay warrior stands stiff and still, his eyes shut and his sword lowered.", 1.1, "figure"),
 "Heap of broken soldiers": ("A high heap of broken painted clay soldiers, all arms, legs, helmets and heads, piled up like a wall.", "Patched clay soldiers stand upright in two neat lines, with a wide open way between them.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Forgotten statue model": ('A broad-shouldered, handsome catfolk man in eastern armour, standing stiffly on a low wooden stand like a statue. He sweats, and his eyes beg for help.', 'A broad-shouldered catfolk man in eastern armour sits on the edge of a low wooden stand, laughing and stretching out his legs.', None),
+ "Clay head forger": ('A sly dragonkin woman in a paint-stained smock, sitting and painting the face of a clay head. The big hollow body of a clay soldier hangs from a small wooden crane right above her.', 'A dragonkin woman is stuck in the hollow body of a clay soldier, her own sour face on top. Her roped hands stick out in front.', 1.9),
+}

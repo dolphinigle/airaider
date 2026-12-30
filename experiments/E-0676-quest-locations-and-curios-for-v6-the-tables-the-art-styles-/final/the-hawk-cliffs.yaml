@@ -103,6 +103,14 @@ curios:
   classic: animal tamer
   picture: q342-c1-2
   words: {title: "A catfolk man with a hawk tamer's glove.", before: "a slim, grown catfolk man with a furry, orange-striped cat's face, cat's ears and a long striped tail, in a brown leather hawk tamer's vest with feathers at the shoulder, a white shirt and high boots. He stands with hanging ears and sad eyes and holds up one arm in a thick, long, empty leather glove.", after: "the same man with the same striped face, vest and boots, standing in the same place, his chest out and beaming with pride, his ears pricked. On his raised leather glove sits a small brown hawk with folded wings."}
+  other:
+    sex: woman
+    name: "Catfolk hawk tamer"
+    concept: "A catfolk woman in a hawk tamer's leather vest, sadly holding up her empty glove, for no hawk will come to a cat."
+    skills:
+    - "fries bacon for her glove, and a hawk comes to it at last"
+    - "whistles like a hawk until one comes down to her glove"
+    after: "She beams with pride, a small brown hawk sitting on her glove."
 - name: Hawk mistress
   concept: A stern wolfkin woman with hawk feathers in her hair, sitting on a stool and sewing tiny leather hoods for her hawks.
   kind: person
@@ -113,6 +121,14 @@ curios:
   rooms: ["Hood maker's hut", Wall of hawk nests]
   after: She sits on the stool, blindfolded and gagged with cloth, her hands tied and the tiny hoods in her lap.
   classic: blindfold and cloth gag
+  other:
+    sex: man
+    name: "Hawk master"
+    concept: "A stern wolfkin man with hawk feathers in his hair, sitting on a stool and sewing tiny leather hoods for his hawks."
+    skills:
+    - "sneaks up and ties a cloth over his eyes, as he does with his hawks"
+    - "orders a blindfold for a very big hawk, and asks him to try it on"
+    after: "He sits on the stool, blindfolded and gagged with cloth, his hands tied and the tiny hoods in his lap."
 - name: Giant feather roof
   concept: A giant hawk's striped feather, as long as a boat, tied across two tall posts as a roof, a small bench under it.
   kind: thing

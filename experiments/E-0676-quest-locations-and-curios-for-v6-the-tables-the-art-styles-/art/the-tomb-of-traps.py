@@ -28,3 +28,8 @@ C = {
 "Stone reaper": ("A hooded stone reaper on a round turning plate, swinging a huge steel scythe in a wide sweep.", "The stone reaper stands still with an empty wooden handle, the steel blade lying at his feet.", 1.7, "figure"),
 "Door with scales": ("A shut stone door in a heavy frame, big bronze scales fixed beside it. A stone heart weighs down one pan, and the other is empty.", "The stone door stands open in its frame, and the two pans of the bronze scales hang level.", 2.1),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman on a trap plate": ('A catfolk man, broad-shouldered, in a rolled-up linen shirt, standing stiffly on a square stone plate that has sunk under his foot. Both arms spread, sweating, he does not dare to move.', 'The broad-shouldered catfolk man in a rolled-up linen shirt stands beside the square stone plate and laughs, wiping the sweat off his forehead.', None),
+ "Trap maker": ('A sly, handsome man with black curls and a full tool belt, crouching under a heavy iron cage propped up on a stick. He lays out a gold coin as bait.', 'The iron cage has dropped over a man with black curls, and he sits in it with a sour face, his wrists tied to its bars.', 1.3),
+}

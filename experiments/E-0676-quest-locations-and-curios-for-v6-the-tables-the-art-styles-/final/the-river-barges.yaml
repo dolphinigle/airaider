@@ -102,6 +102,14 @@ curios:
   rooms: ["Thralls' sleeping hold", Kitchen barge, Silk hold]
   after: "She stands up in the basket with a bare neck and a cheeky grin, holding the lid like a shield."
   classic: runaway thrall
+  other:
+    sex: man
+    name: "Runaway thrall"
+    concept: "A catfolk man peeping out of a big round basket, its lid on his head like a hat, a dark silver collar around his neck."
+    skills:
+    - "cuts the collar off with pincers"
+    - "offers him good pay and a new life, and he pulls the dead collar off"
+    after: "He stands up in the basket with a bare neck and a cheeky grin, holding the lid like a shield."
 - name: Drum master
   concept: A broad-shouldered orc woman in purple and gold, beating a great drum and cracking a whip to drive the rowing thralls.
   kind: person
@@ -111,6 +119,14 @@ curios:
   holds: [captive]
   rooms: [Rowing deck, Barge bow]
   after: "She stands stuck in her own drum up to her armpits, her hands roped together in front of her, and snorts."
+  other:
+    sex: man
+    name: "Drum master"
+    concept: "A burly orc man in purple and gold, beating a great drum and cracking a whip to drive the rowing thralls."
+    skills:
+    - "drops the drum over him, so that he is stuck, and ropes his hands"
+    - "roars until he climbs into the drum himself and holds out his hands"
+    after: "He stands stuck in his own drum up to his armpits, his hands roped together in front of him, and snorts."
 - name: Giant river mussel
   concept: "A black mussel as big as a chest in a wooden tub, a little open, with purple pearls shining inside."
   kind: thing

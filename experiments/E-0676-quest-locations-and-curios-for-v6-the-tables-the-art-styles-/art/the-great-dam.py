@@ -28,3 +28,8 @@ C = {
 "Wild pump handle": ("An iron water pump, its long handle beating wildly up and down by itself and splashing water about.", "The long handle of the iron pump is tied down fast, and only a few drops fall from its spout.", 1.2),
 "Workers' turnstile": ("An iron turnstile with thick arms between two posts, closing the whole way. A big brass time clock with a glowing red lamp on top is joined to one post.", "The arms of the turnstile are folded down between the posts, and the lamp on the brass time clock is green.", 1.6),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Stuck diver": ('A tall, athletic woman in a heavy diving suit, sitting on a crate and pulling with both hands at her round brass helmet.', 'A tall, athletic woman in a heavy diving suit sits on a crate with a red, laughing face and wild blonde hair, a round brass helmet in her lap.', None),
+ "Saboteur with a fuse": ('A big orc woman with a long red braid, a leather jacket and trousers, a sooty face and a nasty grin, sitting on a small powder barrel with a huge coil of fuse on her knees.', 'A big orc woman with a long red braid, a leather jacket and trousers and a sooty, sour face sits on a small powder barrel, wound up in her own fuse from her chest to her knees.', None),
+}

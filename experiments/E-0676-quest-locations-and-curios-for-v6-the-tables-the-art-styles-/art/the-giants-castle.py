@@ -28,3 +28,8 @@ C = {
 "Snapping clothes peg": ("A giant's wooden clothes peg as long as a person, its jaws snapping open and shut fiercely like a crocodile's.", "The clothes peg lies still, a thick wooden wedge stuck between its open jaws.", .9),
 "Giant's cork": ("A stone archway stopped up tightly with a giant's bottle cork, higher than a person.", "The stone archway is open, the giant cork lying on its side behind it.", 1.8),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Woman under a glass": ("A tall, strong man with a short beard, in warrior's leather, sitting locked up under a giant's upturned drinking glass, both hands flat against it.", "A tall, strong man with a short beard, in warrior's leather, stands laughing in a ring of broken glass and stretches his arms.", 1.5),
+ "Giant ring thief": ("A sly elf woman with short silver hair, in a black mask and dark clothes, rolling away a giant's golden ring that reaches up to her knees.", "An elf woman with short silver hair, in a black mask and dark clothes, stands with a sour face, a giant's golden ring jammed tight around her arms and waist, her wrists roped.", None),
+}

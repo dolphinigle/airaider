@@ -101,6 +101,14 @@ curios:
   rooms: [Ice bridge, Frozen waterfall hall]
   after: She stands in a puddle with a few bits of ice around her feet, rosy and laughing, with both fists raised.
   classic: person frozen in ice
+  other:
+    sex: man
+    name: "Man frozen in ice"
+    concept: "A tall warrior man frozen up to his shoulders in a block of ice, with blue lips and an angry face."
+    skills:
+    - "melts the ice with a red-hot iron"
+    - "thaws him with a gentle fire spell"
+    after: "He stands in a puddle with a few bits of ice around his feet, rosy and laughing, with both fists raised."
 - name: Silver thief
   concept: A dragonkin man in a big fur coat, chiselling silver goblets out of a block of ice, a bulging sack of stolen silver beside him.
   kind: person
@@ -110,6 +118,14 @@ curios:
   holds: [captive]
   rooms: [Ice quarry, Frozen kitchen]
   after: He kneels there grumbling, his fur coat on back to front and its long sleeves knotted behind him like a straitjacket.
+  other:
+    sex: woman
+    name: "Silver thief"
+    concept: "A dragonkin woman in a big fur coat, chiselling silver goblets out of a block of ice, a bulging sack of stolen silver beside her."
+    skills:
+    - "roars at her to drop the chisel"
+    - "promises her hot soup if she gives herself up, for she is very cold"
+    after: "She kneels there grumbling, her fur coat on back to front and its long sleeves knotted behind her like a straitjacket."
 - name: Lamp post with frost roses
   concept: A black iron lamp post overgrown with big roses of pale blue frost crystal, which sparkle like diamonds.
   kind: thing

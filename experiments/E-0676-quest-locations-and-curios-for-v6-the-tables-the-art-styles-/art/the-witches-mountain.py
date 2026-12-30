@@ -28,3 +28,8 @@ C = {
 "Winged monkey": ("A snarling grey monkey with bat wings and a tiny pointed hat, flapping in the air and hurling heavy stones.", "The grey monkey sits there with folded wings and empty paws, a heavy stone on the ground.", 1.5),
 "Witch at the gate": ("A closed gate of twisted black thorns between two rocks. An old witch in a pointed hat sits on a stool before it and holds up one hand to forbid the way.", "The gate of thorns stands wide open between its rocks, and the old witch waves with a grin.", 2.0),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Witch with a toad": ('A grinning handsome warlock, a human man with a short black beard, in a pointed hat and dark robe beside a lantern post, a fat toad on his arm, dripping green poison onto a red apple.', 'A warlock, a human man with a short black beard, stands roped to the lantern post in a dark robe, his hands bound and his face sour, the toad on top of his pointed hat.', 1.9),
+ "Orc with a broken broom": ('A tall, strong orc woman with a thick braid, in a patched dress and a pointed hat that is much too small, sitting sadly between the two halves of her broken broom.', 'An orc woman with a thick braid, in a patched dress and a tiny pointed hat, stands laughing with a travel bag on her back and the two halves of the broom under one arm.', None),
+}

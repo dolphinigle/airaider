@@ -28,3 +28,8 @@ C = {
 "Walking scarecrow": ("A ragged scarecrow with burning eyes, striding away from its empty post and slashing wildly with a rusty sickle in each straw hand.", "The scarecrow hangs limp on its post with dark eyes, and the two sickles lie on the ground.", 1.8, "figure"),
 "Wall of black corn": ("A solid wall of black corn, its stalks as thick as arms and grown tightly together.", "The wall of black corn has a wide gap in it, cut black stalks lying on the ground.", 2.2),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Unpaid reaper": ('A strong, friendly orc man with a short brown beard, a rolled-up linen shirt and a big scythe, sitting on a heap of mown corn and holding his empty purse upside down.', 'A strong orc man with a short brown beard and a rolled-up linen shirt stands on a heap of mown corn with a wide grin, a big scythe over his shoulder.', None),
+ "Woman watering a grave": ("A grinning elf man with long chestnut hair, in a warlock's black robe, watering a small grave with a can. A grey hand grows out of it. Beside him stands an empty scarecrow post.", "An elf man with long chestnut hair, in a warlock's black robe, stands roped to a scarecrow post with a sour face, his wrists tied and straw sticking out of his sleeves.", 1.8),
+}

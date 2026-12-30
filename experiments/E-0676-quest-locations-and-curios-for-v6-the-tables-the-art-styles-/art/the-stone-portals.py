@@ -28,3 +28,8 @@ C = {
 "Stabbing flying key": ("A big iron key as long as an arm, flying point first through the air and jabbing wildly, with a trail of sparks.", "The iron key sticks in a big old padlock on the ground and does not move.", 1.0),
 "Honest guard and lying guard": ("Two grown fairy men, knights, one in white armour and one in black, filling a narrow stone gate with their shields side by side. They point in opposite directions.", "The two knights stand apart with a free way between them through the gate, both pointing in the same direction.", 1.7),
 }
+# The other sex of the recruit and the captive (other.py), by the first version's name
+O = {
+ "Warrior from the stone age": ('A strong, handsome man in furs and mammoth bones, with a braided black beard, a stone axe in his belt. He holds a lit lantern upside down and beckons with a curious smile.', 'A strong, handsome man in furs and mammoth bones, with a braided black beard, stands there with a broad grin, holding a lit lantern up high like a treasure.', None),
+ "Fairy playing hide-and-seek": ("A fairy woman in a lady's bright silk gown, with long copper curls, a dozen stolen purses on her belt, counting with her face in her arms against a standing stone.", 'A fairy woman in a bright silk gown, with long copper curls, sits at the foot of a standing stone, tied to it with a rope around her chest and wrists, and rolls her eyes.', 1.3),
+}

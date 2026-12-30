@@ -7,7 +7,7 @@ STEPS = [('done', 'Demo', '20 people with their sounds, and the layered attacks.
  ('done', 'Fill in the old ones: all 10,902 mercs, thralls, enemies and envoys', 'Everybody who already has poses gets their sounds written into the pose tables. The picks come from the reading in step 2, with the names of the finished list.'),
  ('done', 'Fill in the rest: curios, rooms, places, decorations and lands', 'The same, into their own tables.'),
  ('now', 'The recordings', 'Each sound on the list: we have it, we find it in a free library, or we make it.')]
-NEXT = [('Hear the first twenty.', 'Under “Recordings”.'), ('Then the rest, in groups.', 'The most used first.')]
+NEXT = [('Three animals to download.', 'Cow, gulls and elephant; a better owl and a purring cat too if you like.'), ('Then they are cut and filed.', 'The other 460 sounds are in the game’s folder.')]
 P, A = 'people', 'ambience'
 KINDS = [('Mercs and thralls', '6,222', 'Attack, work, now and then ambience at leisure', 'Elf shipwright: she whacks a mallet onto an iron to close a spurting crack', [('Attack', 'heavy swing, stab, metal with wood, normal'), ('Work', 'hammer on metal, normal'), ('Beside it', 'trickle or fountain'), ('Leisure', 'quiet')]),
  ('Envoys', '72', 'The same as mercs', 'Dragonkin knight in black plate: she lets a long contract fall open', [('Attack', 'heavy swing, chop, metal with cloth, loud'), ('Work', 'page or letter unfolded, soft'), ('Leisure', 'quiet')]),

@@ -104,6 +104,14 @@ curios:
   rooms: [Bottom of the ship, Golden lion gun deck]
   after: She stands beside the open irons, stretching her legs and grinning.
   classic: mutineer
+  other:
+    sex: man
+    name: "Hungry mutineer"
+    concept: "A broad-shouldered orc man sitting with his ankles in irons on a long bar, for asking for biscuits without worms."
+    skills:
+    - "strikes the irons open with hammer and chisel"
+    - "picks the lock of the irons"
+    after: "He stands beside the open irons, stretching his legs and grinning."
 - name: Officer at the cake
   concept: A woman in a blue officer's coat, secretly eating the admiral's birthday cake off its little table with both hands.
   kind: person
@@ -113,6 +121,14 @@ curios:
   holds: [captive]
   rooms: [Swinging table deck, "Officers' corridor"]
   after: She sits beside the ruined cake with cream on her nose, her wrists in irons that are chained to the leg of the little table.
+  other:
+    sex: man
+    name: "Officer at the cake"
+    concept: "A man in a blue officer's coat, secretly eating the admiral's birthday cake off its little table with both hands."
+    skills:
+    - "shouts \"Attention!\" like the admiral, and he stands stiff while he is put in irons"
+    - "roars at him until he drops the cake and holds out his hands"
+    after: "He sits beside the ruined cake with cream on his nose, his wrists in irons that are chained to the leg of the little table."
 - name: Blue mast fire
   concept: The broken top of a mast in a heap of rope, magic blue flames on it, frozen hard and sparkling like crystal.
   kind: thing

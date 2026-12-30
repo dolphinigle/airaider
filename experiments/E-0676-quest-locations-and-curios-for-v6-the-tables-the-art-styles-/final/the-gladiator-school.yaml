@@ -82,6 +82,14 @@ curios:
   classic: gladiator
   picture: q166-c1-1
   words: {title: "A dragonkin woman on a bench.", before: "a grown, muscular dragonkin woman with a woman's face, two short red horns, dark red scales on her arms, a scaled red tail and short copper hair, in a gladiator's brown leather armour with a skirt of straps and high sandals, sitting on a low stone bench. A white bandage is wound around one shoulder, a bronze helmet with a red crest lies in her lap, and she looks up tiredly, asking for help.", after: "the same woman with the same face, horns, scales and armour, standing upright in front of the same bench with a broad smile, the bronze helmet under one arm, a short sword held high in her other hand, the same white bandage around her shoulder."}
+  other:
+    sex: man
+    name: "Tired gladiator"
+    concept: "A dragonkin man in gladiator's leather on a bench, one shoulder bandaged, his helmet in his lap, looking up at the squad for help."
+    skills:
+    - "asks him to fight for friends instead"
+    - "treats the old wound in his shoulder, so that he can lift a sword again"
+    after: "He stands before the bench with his helmet under his arm, a broad smile and his sword held high."
 - name: Arena boss
   concept: A big orc woman in a gold-trimmed toga, sitting on a stone block and polishing the iron balls for her fighters' feet.
   kind: person
@@ -92,6 +100,14 @@ curios:
   rooms: [Practice weapon room, Scratched colonnade]
   after: She sits there red with anger, her arms chained tightly around the biggest iron ball in her lap.
   classic: arena boss; ball and chain
+  other:
+    sex: man
+    name: "Arena boss"
+    concept: "A big orc man in a gold-trimmed toga, sitting on a stone block and polishing the iron balls for his fighters' feet."
+    skills:
+    - "roars at him until he drops his cloth and gives up"
+    - "bets him that he cannot lift the biggest ball, and chains him to it"
+    after: "He sits there red with anger, his arms chained tightly around the biggest iron ball in his lap."
 - name: Champion's golden dumb-bell
   concept: A dumb-bell on two stone rests, its two balls of solid gold as big as pumpkins, which nobody has lifted since the last champion.
   kind: thing

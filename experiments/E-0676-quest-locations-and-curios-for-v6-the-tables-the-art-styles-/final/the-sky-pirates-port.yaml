@@ -100,6 +100,14 @@ curios:
   holds: [recruit]
   rooms: [Airship gatehouse, Propeller yard]
   after: He stands beside his machine with its straight propeller, both thumbs up and a big grin on his face.
+  other:
+    sex: woman
+    name: "Crashed pilot"
+    concept: "A catfolk woman in goggles and a leather jacket, sitting sadly beside her small flying machine with its bent propeller."
+    skills:
+    - "carves a new propeller and fits it"
+    - "hammers the propeller straight again"
+    after: "She stands beside her machine with its straight propeller, both thumbs up and a big grin on her face."
 - name: Mutineer
   concept: A vain man with a curled moustache at the foot of a short mast, trying on a captain's hat that is far too big.
   kind: person
@@ -110,6 +118,14 @@ curios:
   rooms: [Airship deck, Sail loft]
   after: He stands tied to the mast with rope from his shoulders to his knees, the big hat down over one angry eye.
   classic: mutineer
+  other:
+    sex: woman
+    name: "Mutineer"
+    concept: "A vain woman with long black curls at the foot of a short mast, trying on a captain's hat that is far too big."
+    skills:
+    - "plays the whole cheering crew, and ties her to the mast while she salutes"
+    - "barks at her to stand to attention at the mast, and ties her to it"
+    after: "She stands tied to the mast with rope from her shoulders to her knees, the big hat down over one angry eye."
 - name: Star in a net
   concept: A small shining star caught in a fishing net, which hangs smoking on a wooden frame.
   kind: thing
