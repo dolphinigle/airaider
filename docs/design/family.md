@@ -98,9 +98,9 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Birth | man or woman × people, of the child | 18 |
 | First birthday, the child is sent away | people of the child | 9 |
 | Return | man or woman × people, of the child | 18 |
-| Wedding | one set for everybody, the player included; the usual four stories: two men, two women, a man and a woman, a woman and a man (point 4007) | open |
+| Wedding | one event for everybody, the player included (point 4007): n0134 "the wedding", 20 stories | written |
 
-**126 events for the children, and the weddings; none written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
+**The 126 events for the children are not written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
 
 ## What the engine must do
 

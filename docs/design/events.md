@@ -296,7 +296,7 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 
 #### Weddings, pregnancy, birth and the child's return (v6, points 3998, 4001, 4007)
 
-**The core document: [family.md](family.md).** QUEUED events, set off by the count of weeks, never by the roll: 81 for a pregnancy (father's people × mother's people), 18 for a birth, 9 for the first birthday (the child is sent to their own people's land), 18 for the return as a grown merc of 20; and the wedding, one set for every couple, the player's too. **Marriage is for mercs only, never a thrall.** **Kin never have romance: no event that makes lovers or needs a couple is cast with two people who are kin, and never with the avatar.**
+**The core document: [family.md](family.md).** QUEUED events, set off by the count of weeks, never by the roll: 81 for a pregnancy (father's people × mother's people), 18 for a birth, 9 for the first birthday (the child is sent to their own people's land), 18 for the return as a grown merc of 20; and the wedding, one event for every couple, the player's too (n0134, 20 stories, written). **Marriage is for mercs only, never a thrall.** **Kin never have romance: no event that makes lovers or needs a couple is cast with two people who are kin, and never with the avatar.**
 
 ---
 

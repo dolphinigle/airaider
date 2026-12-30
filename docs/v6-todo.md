@@ -92,7 +92,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C48 | **Switches for the rooms' shading in the fort screen:** whole room, borders only, off | FT-137 (pt 2660) |
 | C49 | **The game on the designer's Windows PC over the home network, with our AI server running on this PC** | accepted (pts 3935, 3943, 3948), to build in step 2; the throwaway trial worked (E-0760): [v6-build.md](design/v6-build.md) section 10a |
 | C51 | **Pregnancy, birth, the first birthday and the child's return:** 126 events to write (81, 18, 9, 18), the rules built with Relations | [family.md](design/family.md) (pts 3998, 4001, FT-181) |
-| C52 | **The player's own marriage:** Love Interest and Propose on a merc's card, never a random romance; the same gender too; weddings use the mercs' own wedding event, still to be written | [family.md](design/family.md) (pts 4001, 4006, 4007, FT-182) |
+| C52 | **The player's own marriage:** Love Interest and Propose on a merc's card, never a random romance; the same gender too; weddings use the mercs' own wedding event (n0134) | [family.md](design/family.md) (pts 4001, 4006, 4007, FT-182) |
 | C53 | **Character creation: every flavor text of the avatar can be changed freely** (background, name, sexual orientation, body type and so on); no points, no stats | [new-company.md](design/new-company.md) (pt 3996) |
 
 ### To release
