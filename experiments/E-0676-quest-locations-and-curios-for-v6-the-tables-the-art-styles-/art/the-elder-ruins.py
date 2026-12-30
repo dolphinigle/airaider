@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Woman afraid to sleep": ("A frightened, worn-out dragonkin man, lean and fit, in dusty explorer's clothes, sitting on his pack with dark rings under his eyes. He props both eyes open with two matches.", 'He stands beside his pack, stretching both arms and laughing with bright eyes. The two matches lie on the ground.', None),
+ "Woman afraid to sleep": ("A frightened, worn-out dragonkin man, lean and fit, in dusty explorer's clothes, sitting on his pack with dark rings under his eyes. He props both eyes open with two matches. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.", 'He stands beside his pack, stretching both arms and laughing with bright eyes. The two matches lie on the ground. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.', None),
  "Priest with a big hood": ('A beautiful woman with pale blonde curls, in a black robe with a very big hood, kneeling on a purple cushion. She raises her arms in prayer with a mad smile, and green mist creeps around her knees.', 'She kneels on the cushion with drooping shoulders, the hood tied shut over her whole face and her wrists roped together.', None),
 }

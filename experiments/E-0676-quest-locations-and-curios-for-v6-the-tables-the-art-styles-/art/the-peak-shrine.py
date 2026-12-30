@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Lonely hermit": ("A fit, broad-shouldered man with a long dark beard, in a hermit's patched robe, sitting at a small board game, waving and pointing hopefully at the empty cushion across from him.", 'The broad-shouldered man with the long dark beard stands there laughing in his patched robe, a travel bag over his shoulder and the board game under his arm.', None),
- "False pilgrim": ("A sly, beautiful woman with a long black braid, in a pilgrim's cloak, kneeling at a life-size wooden donkey and picking the silver bells off its harness.", "The woman with the long black braid sits backwards on the life-size wooden donkey in her pilgrim's cloak, her face sour, her hands roped to its tail.", 1.3),
+ "False pilgrim": ("A sly, beautiful woman with a long black braid, in a pilgrim's cloak, kneeling at a life-size wooden donkey and picking the silver bells off its harness.", "The woman with the long black braid sits backwards on the life-size wooden donkey in her pilgrim's cloak, her face sour, both her wrists tied with thick rope to the donkey's wooden tail in front of her.", 1.3),
 }

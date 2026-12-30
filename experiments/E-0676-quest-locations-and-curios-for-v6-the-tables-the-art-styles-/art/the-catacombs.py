@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Man tangled in thread": ('An elf woman with a long blonde braid, in a green travelling dress and boots, sitting on the ground, hopelessly tangled up from head to foot in a long red thread.', 'An elf woman with a long blonde braid, in a green travelling dress, sits there free and smiling, a big neat ball of red thread in her lap.', 0.7),
+ "Man tangled in thread": ('An elf woman with a long blonde braid, in a green travelling dress and boots, sitting on the ground, hopelessly tangled up from head to foot in a long red thread. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.', 'An elf woman with a long blonde braid, in a green travelling dress, sits there free and smiling, a big neat ball of red thread in her lap. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.', 0.7),
  "Necromancer stealing skulls": ('A pale, handsome man with sleek black hair and a pointed beard, in a black robe with necklaces of small bones, kneeling and stuffing skulls into a big basket with a wicked grin.', 'A lean man in a black robe with necklaces of small bones sits beside the basket of skulls, a cloth bag tied over his head, his roped hands in his lap.', 0.8),
 }

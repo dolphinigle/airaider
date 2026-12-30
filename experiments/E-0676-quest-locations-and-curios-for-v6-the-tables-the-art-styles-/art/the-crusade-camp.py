@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Reading knight": ('A frightened, handsome man with curly brown hair, in white armour and round glasses, crouching behind his shield. He hugs a half-burned book and waves for help.', 'He stands there smiling in his white armour and round glasses, his shield on his back, the book held tightly under his arm.', None),
+ "Reading knight": ('A frightened, handsome man with curly brown hair, in white armour and round glasses, crouching behind his shield. He hugs a half-burned book and waves for help. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.', 'He stands there smiling in his white armour and round glasses, his shield on his back, the book held tightly under his arm. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.', None),
  "Book burner": ('A burly man with rolled-up sleeves and a white apron, soot on his face, happily shovelling books from a heap into a burning iron fire basket.', 'He kneels beside the heap of books in his white apron, a cloth hood over his head, his wrists roped together.', None),
 }

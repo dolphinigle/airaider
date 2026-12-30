@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Walled-in man": ('A square pillar of fresh bricks with a hole in it, the worried, pretty face of a woman with red curls looking out.', 'A pretty woman with red curls, in a plain green dress, stands laughing and dusty in a low ring of loose bricks, her arms stretched out.', 1.3),
+ "Walled-in man": ('A square pillar of fresh bricks with a big hole in it. The worried face of a pretty woman of about forty-five looks out, with greying red curls, strong cheekbones and wrinkles round her eyes.', 'The pretty woman of about forty-five with greying red curls, strong cheekbones and laugh lines, in a plain green dress, stands laughing and dusty in a low ring of loose bricks, her arms stretched out.', 1.3),
  "Vampires' butler": ('A stiff, beautiful woman in a high-collared black dress, dark hair in a tight bun, bite marks on her neck, smiling cruelly, pouring blood from a decanter into crystal glasses. An open, empty barrel stands beside her.', 'A woman with dark hair in a tight bun stands in the barrel, only her sour face and her roped hands looking out over its edge.', None),
 }

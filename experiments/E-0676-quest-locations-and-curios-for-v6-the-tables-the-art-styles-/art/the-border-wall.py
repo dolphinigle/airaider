@@ -31,5 +31,5 @@ C = {
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
  "Traveller without a stamp": ('A weary dragonkin woman in a long travel coat, snow on her hat and shoulders, sitting on her trunk with a tall stack of papers in her arms.', 'She sits on her trunk and laughs, free of snow, her papers flying up in the air.', None),
- "Army messenger": ("A handsome elf man in an army's blue cape on a small sledge, one foot bare, hiding a letter with a big red seal in his empty boot.", 'He sits on his sledge with a sour face, roped from shoulders to knees, his hands tied, one foot still bare.', None),
+ "Army messenger": ("A handsome, broad-shouldered elf man of about forty-five with a short dark beard and lines in his face, in an army's blue cape on a small sledge, one foot bare, hiding a letter with a big red seal in his empty boot.", 'The broad-shouldered elf man of about forty-five with the short dark beard and blue cape sits on his sledge with a sour face, roped from shoulders to knees, his hands tied, one foot still bare.', None),
 }

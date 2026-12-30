@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Castle maid with mop": ("An elf man, slim and handsome, in a servant's waistcoat, rolled-up shirt sleeves and a soldier's helmet, splashed with green slime, leaning on his mop, worn out.", "A slim, handsome elf man in a servant's waistcoat, rolled-up shirt sleeves and a soldier's helmet salutes with a big grin, his mop over his shoulder like a spear.", None),
+ "Castle maid with mop": ("An elf man, slim and handsome, in a servant's waistcoat, rolled-up shirt sleeves and a soldier's helmet, splashed with green slime, leaning on his mop, worn out. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth, broad shoulders.", "A slim, handsome elf man in a servant's waistcoat, rolled-up shirt sleeves and a soldier's helmet salutes with a big grin, his mop over his shoulder like a spear. He is plainly a man of about forty: a long face with a square jaw and stubble, narrow eyes and lines beside the mouth.", None),
  "Slime trainer": ('An orc woman with a long black braid, in a red circus coat and trousers, on a bench, holding out a hoop for a small green slime to jump through, her feet up on open wooden stocks.', 'An orc woman with a long black braid, in a red circus coat and trousers, sits on a bench with both feet locked in wooden stocks, her hands roped together and her own hoop around her neck.', None),
 }

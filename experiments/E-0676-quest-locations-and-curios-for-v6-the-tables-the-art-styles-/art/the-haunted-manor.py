@@ -30,6 +30,6 @@ C = {
 }
 # The other sex of the recruit and the captive (other.py), by the first version's name
 O = {
- "Watchman under a sheet": ("A tall, strong wolfkin woman in a watchman's coat, sitting huddled and trembling under a white bed sheet, only her frightened face peeping out.", "A tall, strong wolfkin woman in a watchman's coat sits up straight and grins, a lantern held high, a white bed sheet around her shoulders like a cape.", None),
+ "Watchman under a sheet": ("A tall, strong wolfkin woman in a watchman's coat, sitting huddled and trembling under a white bed sheet, only her frightened face peeping out. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines, a tall, grown-up build.", "A tall, strong wolfkin woman in a watchman's coat sits up straight and grins, a lantern held high, a white bed sheet around her shoulders like a cape. She is plainly a woman of about forty: a long face with strong cheekbones and chin, narrow eyes and laugh lines.", None),
  "Ghost caller": ('A proud, handsome human man with slick black hair, in black velvet with lace cuffs and a very long pearl necklace, kneeling at a low table. He calls pale mist with a ghostly face out of a crystal ball.', 'A handsome human man with slick black hair, in black velvet with lace cuffs, kneels at a low table with an offended face, his arms and wrists wound up tightly in his own long pearl necklace.', 1.1),
 }
