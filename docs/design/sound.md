@@ -97,7 +97,7 @@ What the designer settled while the system was made; they decide any new case (*
 
 1. **Interface and content are two things.** The interface is one small set, the same everywhere; only content sounds like what it is (3910).
 2. **Two pools.** Ambience is simply there and runs on without a gap until one leaves; an effect is what somebody does, and ends (3911, 3932).
-3. **An attack is layers, never one sound for each combination:** how it starts, how it lands, what the weapon is made of, the element, what is struck (3912). An element has several sounds and each is shared by several blows; it is never one per weapon (3920).
+3. **An attack is layers, never one sound for each combination:** how it starts, how it lands, what the weapon is made of, the element, what is struck when that is an enemy (3912, 3947). An element has several sounds and each is shared by several blows; it is never one per weapon (3920).
 4. **Sound effects are never human noises.** Talk, laughter, sighs, gasps, snoring, licking belong to the voices (3928).
 5. **Quiet is the normal state.** A person sounds in the attack and at work; leisure is mostly quiet and otherwise ambience; all other pictures are silent (3929). When nothing near fits, silence beats a wrong sound (*Claude's*).
 6. **Loudness is part of the pick:** soft, normal or loud, by the person's size, force and tool (3930).
@@ -130,7 +130,7 @@ Each thing is asked once, for all its sounds together.
 
 | Kind | Pool | How many | What Opus says for each | Today |
 |---|---|---|---|---|
-| **Mercs and thralls** | effects; leisure is ambience | 6,212 | the attack (its layers) and the work; how loud each of the two is: soft, normal or loud (point 3930); leisure is ambience, mostly quiet (a flute, a toy water wheel); every other picture has none (point 3929); what a blow on them sounds like | a word from a closed list of 45 (E-0738) |
+| **Mercs and thralls** | effects; leisure is ambience | 6,212 | the attack (its layers) and the work; how loud each of the two is: soft, normal or loud (point 3930); leisure is ambience, mostly quiet (a flute, a toy water wheel); every other picture has none (point 3929); nothing for a blow on them (point 3947) | a word from a closed list of 45 (E-0738) |
 | **Enemies** | effects | 4,608 | the attack; what they are made of when struck; what kind of cry | words from closed lists; cries are library sounds until B36 |
 | **Envoys** | effects | 72 | as mercs | closed list |
 | **Curios** | both: waiting is ambience, the rest effects | 4,680 with 9,393 actions | what it sounds like while it waits, if anything; each skill's work on it; how it gives way; how it goes wrong; what is heard afterwards | v5's curios only, 16 materials and 20 actions |
@@ -155,7 +155,7 @@ Never one sound for every combination: the layers play together (the designer: "
 |---|---|---|---|
 | **Weapon** | the swing, then the landing | Opus, once for each person and enemy: "sword" brings both | the whoosh of a sword, the cut |
 | **Element** | on the landing, short and on top; plain Physical has none | the game, from the attack's element | a crack of ice |
-| **Body** | on the landing | Opus, for the one who is struck: what they are made of | rattling bone |
+| **Body** | on the landing | Opus, for each enemy: what it is made of. **Mercs and thralls have none** (point 3947): a blow on them is heard by its weapon and element, and by their voice | rattling bone |
 
 - **An element has several sounds, and each is shared by several blows** (the designer: "you want multiple fire effects but one fire can be used by several", point 3920). *Claude's five:* quick (cut, chop, claw, bite, slap, punch), piercing (stab, small shots, stings), big (smash, burst, out of the ground), snapping (whips, nets), long (beams, waves, curses). Louder and deeper on a heavy blow, by the rules under "Fights".
 - **Opus never names an element for a weapon:** a relic or an ability can change it during play.
@@ -240,7 +240,6 @@ A merc or thrall drawn anew in play brings new sounds: "since unit arts can be r
 | Field | From which list |
 |---|---|
 | attack: `start`, `blow`, `touches`, `along` (none to two), `loud` | how it starts, blow, material, material, loudness |
-| `struck`: what a blow on their chest meets | material |
 | `work`, `work loud` | effects, loudness |
 | `work beside`, `leisure`, mostly empty | ambience |
 
@@ -250,7 +249,7 @@ A merc or thrall drawn anew in play brings new sounds: "since unit arts can be r
 2. After small letters, trimmed spaces and a leading "new: " taken off, it does.
 3. The **table of other names** has it: every name the AI made up in the full reading, with the listed name it was joined to (in E-0758 `pose-sounds.json`, which ships with the lists). "Whisk beating in a bowl" is "stirring liquid".
 4. A listed name is spelled almost the same (`name()` in E-0758 `pose_sounds.py`: 95% alike for sounds, 88% for the short fixed lists).
-5. **The stand-in.** Attack: `start`, `blow` and `touches` that suit the weapon's skill, `loud` normal. `struck`: cloth. Work, beside and leisure: silence.
+5. **The stand-in.** Attack: `start`, `blow` and `touches` that suit the weapon's skill, `loud` normal. Work, beside and leisure: silence.
 
 So a wrong name never stops the game and never plays something by chance. A name that reached step 5 goes into the log, so that the table can grow.
 
@@ -337,7 +336,7 @@ Each unit sounds like **its own look**, so two enemies of one type can differ. A
 | A close blow | `swing-<weapon>` 0.16 to 0.2 s before it lands: a whoosh is loudest about 0.1 s in, so it peaks just before the blow |
 | A shot or throw | `swing-<weapon>` as it leaves |
 | A spell | `cast-<element>` as it leaves |
-| It lands | `land-<weapon>` (a spell `land-spell-<element>`), with `body-<body>` of the one struck; blocked: `hit-metal` in place of the body |
+| It lands | `land-<weapon>` (a spell `land-spell-<element>`), with `body-<body>` when an enemy is struck (none for a merc or thrall, point 3947); blocked: `hit-metal` in place of the body |
 | It misses | `miss` alone |
 | It does nothing (immune) | silence |
 | A critical hit | `crit` over the landing |

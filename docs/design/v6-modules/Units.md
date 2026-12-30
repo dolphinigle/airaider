@@ -65,7 +65,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `SetDisposition` | not a thrall | set again |
 | `SetWords` | captive; over its length | set again; clear gives the written ones back |
 | `SetVoice` | captive | set again |
-| `SetSounds` (attack, struck, work, beside, leisure, loudness; 3939) | captive; a name not in its list ([sound.md](../sound.md) "The finished lists") | set again; clear gives the written ones back |
+| `SetSounds` (attack, work, beside, leisure, loudness; 3939, 3947) | captive; a name not in its list ([sound.md](../sound.md) "The finished lists") | set again; clear gives the written ones back |
 | `KeepLook`, `DropLook` | no drawn look waits | no: the old picture stays only if it was the cast's |
 | `AskLook`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice` | captive; one is already running for them; `AskSheet`: no kept splash. *Credit and connection are the session's to check* | `Drop` in Asks |
 | `SetOrientations` | | set again |

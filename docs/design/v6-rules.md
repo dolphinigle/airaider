@@ -126,6 +126,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Whenever something the AI makes in the game is designed, look first at how we make that thing ourselves, and copy those rules as closely as possible. For example, the AI’s poses follow our own rules for poses.** (3746)
 - **When the AI writes new poses for somebody, it picks their sounds in the same answer, from the finished list. The game turns every name into a listed one; what it cannot place becomes a plain sound that suits the weapon, or silence.** *v5: Two words, for the weapon and the armour.* (3920, 3934)
 - **The player can change the sounds of a merc’s or thrall’s pictures: attack, work and leisure, picked from the game’s own sounds, sorted into categories.** (3939)
+- **What a blow meets (bone, wood, metal) is heard on enemies only. A merc or thrall who is hit gives no sound of their own body, only their voice.** (3947)
 
 ## Words, numbers and settings
 
