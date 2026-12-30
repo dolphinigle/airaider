@@ -133,7 +133,7 @@ apply(state, command)         a refusal with its reason, or the new state and wh
 
 ### Effects, sound, music
 
-As written: [particles.md](particles.md) section 7 (one player for all effects), [effect-points.md](effect-points.md), [sound.md](sound.md), [music.md](music.md). They follow what happened and never decide anything.
+As written: [particles.md](particles.md) section 7 (one player for all effects), [effect-points.md](effect-points.md), [sound.md](sound.md), [music.md](music.md). They follow what happened and never decide anything. **Voices** are Ogg Vorbis in `v6/voices`, one folder a person, with `index.json` ([voices.md](voices.md) section 10); which clip a written line takes: E-0754 `final/`.
 
 ## 8. The systems
 
