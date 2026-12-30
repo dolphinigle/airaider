@@ -1,7 +1,7 @@
 """The 171 family events (docs/design/family.md "The events"; D-1103 points 4001 to 4011). -> table/family/
 python3 family_events.py deal | RUN=1 python3 family_events.py write pilot | read pilot | show pilot ; art: plan | prompts, drawn by family_draw.sh
 Ids until they join the list: fp (pregnancy), fb (birth), fy (first birthday), fr (return), fw (wedding) and a number."""
-import collections, itertools, json, os, re, sys, time
+import collections, glob, itertools, json, os, re, sys, time
 import category as C, guide
 from llm import ask, lines
 O = 'table/family/'; rd = C.rd; J = lambda f: json.load(open(f)); dump = lambda f, x: json.dump(x, open(f, 'w'), ensure_ascii=False, indent=1)
@@ -44,8 +44,9 @@ The peoples, and where most of them live:
 {ABOUT}
 '''
 SYS = lambda: 'You write the events of a fantasy game about a company of mercenaries. They are read once on a small card, by players for whom English may be a second language.\n\n' + guide.text()
-def told():  # the twenty weddings that exist, so that these are others
-    return '\n'.join(f"- {c['title']}: {c['text']}" for e in rd('table/final/one.jsonl') if e['id'] == 'n0134' for c in e['cards'])
+def told(kinds, but=()):  # the stories of these kinds that exist, so that the new ones are others
+    L = [('fw', c['title'], c['text']) for e in rd('table/final/one.jsonl') if e['id'] == 'n0134' for c in e['cards']] + [(c['id'][:2], c['title'], c['text']) for f in sorted(glob.glob(O + '*.jsonl')) for c in rd(f) if (c['id'], c['v']) not in but]
+    return '\n'.join(f'- {a}: {b}' for k, a, b in L if k in kinds)
 def fault(c, E):
     t = c['text']; n = len(t.split()); k = c['id'][:2]; f = []
     if not (38 if k == 'fy' else 28 if k == 'fr' else 22) <= n <= (62 if k == 'fy' else 52 if k == 'fr' else 44): f.append(f'{n} words')
@@ -55,7 +56,7 @@ def fault(c, E):
     return f
 def write(name, only=''):  # only: the kinds to write again, 'fy,fr'
     S = [e for e in J(f'{O}{name}-in.json') if not only or e['id'][:2] in only.split(',')]; E = {e['id']: e for e in S}; t0 = time.time()
-    q = RULES + '\nWeddings that are told already; yours are others:\n' + told() + '\n\nThe events:\n' + '\n'.join(f"{e['id']} | {e['kind']} | {e['facts']} | stories: " + '; '.join(f'{v}: {w}' for v, w in enumerate(e['who'], 1)) for e in S) + '''
+    q = RULES + '\nTold already; yours are other incidents, and share no title with these:\n' + told({e['id'][:2] for e in S}, {(e['id'], v) for e in S for v in range(1, 5)}) + '\n\nThe events:\n' + '\n'.join(f"{e['id']} | {e['kind']} | {e['facts']} | stories: " + '; '.join(f'{v}: {w}' for v, w in enumerate(e['who'], 1)) for e in S) + '''
 
 First think of three different incidents for every story, from the people in it, and take the one that a player would tell a friend about and believe at once. Then answer with one JSON line a story, in order, nothing else. "sprites" is what each of {A} and {B} who stands in the text does on the screen: rest, talk, surprised, celebrate, sad, work, walk, leisure or idle.
 {"id":"fp01","v":1,"title":"...","text":"...","sprites":{"A":"celebrate","B":"talk"}}'''
@@ -73,6 +74,32 @@ One JSON line a card: {"id":"..","v":1,"clear":5,"sense":5,"warm":5,"fault":""}
 def show(name):
     S = {e['id']: e for e in J(f'{O}{name}-in.json')}
     for c in rd(f'{O}{name}.jsonl'): print(f"{c['id']}.{c['v']} [{S[c['id']]['facts']}] {c['title']}: {c['text']} {c['sprites']}")
+def rest():  # the 161 after the pilot, in tables that one writer writes in one go
+    P = {e['id'] for e in J(O + 'pilot-in.json')}; R = [e for e in J(O + 'deal.json') if e['id'] not in P]; W = [e for e in R if e['id'][:2] == 'fw']; T = {'a1': [e for e in R if e['id'][:2] == 'fp'], 'a2': [e for e in R if e['id'][:2] in ('fb', 'fy', 'fr')], **{f'w{k + 1}': W[k::4] for k in range(4)}}
+    for n, L in T.items(): dump(f'{O}{n}-in.json', L); print(n, len(L), 'events', sum(len(e['who']) for e in L), 'stories')
+def twins(names):  # stories of one kind that turn on the same thing: a reader sees all of them side by side; the later one goes back
+    out = {}; new = {(c['id'], c['v']) for n in names for c in rd(f'{O}{n}.jsonl')}
+    for ks in (('fp',), ('fb', 'fy', 'fr'), ('fw',)):
+        L = [(f"{c['id']}.{c['v']}", c) for f in sorted(glob.glob(O + '*.jsonl')) for c in rd(f) if c['id'][:2] in ks]
+        if not any((c['id'], c['v']) in new for _, c in L): continue
+        t, _ = ask('You look for repeats among the stories of a game. Answer only with JSON lines.', 'Below are all the stories of one kind. A player reads several of them in one game. Find the pairs that are the same story told twice: the same incident, the same joke, or the same object doing the same job. The same kind of day, the same people or the same ending is no repeat. One JSON line a pair, the clearest first, {"a":"fw01.2","b":"fw07.1","same":"a few words"}. Nothing where there is none.\n\n' + '\n'.join(f"{i} | {c['title']}: {c['text']}" for i, c in L), 'medium', writes=False)
+        pos = {i: k for k, (i, _) in enumerate(L)}
+        for x in lines(t):
+            if x.get('a') in pos and x.get('b') in pos:
+                a, b = sorted((x['a'], x['b']), key=pos.get)
+                for z in (b, a):
+                    if (z[:4], int(z[5:])) in new and z not in out: out[z] = 'the same as "' + L[pos[a if z == b else b]][1]['title'] + '": ' + str(x.get('same')); break
+    dump(O + 'twins.json', out); print(len(out), 'twins'); return out
+def mend(*names):  # what a reader marked 3 or less, what is a twin and what code found, written once more
+    TW = twins(names)
+    for name in names:
+        S = {e['id']: e for e in J(f'{O}{name}-in.json')}; L = rd(f'{O}{name}.jsonl'); V = {(v['id'], v['v']): v for v in J(f'{O}{name}-read.json')}; W = {}
+        for c in L:
+            k = c['id'], c['v']; v = V.get(k, {}); r = '; '.join(filter(None, [', '.join(fault(c, S)), TW.get(f'{k[0]}.{k[1]}'), v.get('fault') if min(v.get(m, 5) for m in ('clear', 'sense', 'warm')) <= 3 else '']))
+            if r: W[k] = r
+        if not W: print(name, 'nothing to mend'); continue
+        q = RULES + '\nTold already; yours are other incidents, and share no title with these:\n' + told({i[:2] for i, _ in W}, set(W)) + '\n\nThese stories did not work. Write each once more: with another incident where it repeats one, with the fault gone where only the words were at fault.\n' + '\n'.join(f"{c['id']} v{c['v']} | {S[c['id']]['kind']} | {S[c['id']]['facts']} | {S[c['id']]['who'][c['v'] - 1]} | fault: {W[c['id'], c['v']]} | {c['title']}: {c['text']}" for c in L if (c['id'], c['v']) in W) + '\n\nOne JSON line a story, nothing else: {"id":"fp01","v":1,"title":"...","text":"...","sprites":{"A":"celebrate","B":"talk"}}'
+        N = {(c['id'], c['v']): c for c in lines(ask(SYS(), q, 'medium')[0]) if (c.get('id'), c.get('v')) in W}; L = [N.get((c['id'], c['v']), c) for c in L]; open(f'{O}{name}.jsonl', 'w').writelines(json.dumps(c, ensure_ascii=False) + '\n' for c in L); print(name, len(W), 'to mend,', len(N), 'written; left by code', [(c['id'], c['v'], fault(c, S)) for c in L if fault(c, S)], flush=True)
 PICK = {'fp43': 1, 'fp36': 1, 'fb06': 2, 'fb10': 1, 'fy08': 1, 'fy03': 1, 'fr09': 1, 'fr14': 1, 'fw38': 3, 'fw10': 2}  # the one drawn of each in the pilot
 NOTE = '''
 These are the family events: the warmest moments of the game, so "tone" is "heartwarming" for every one of them. Everybody is fully dressed. Here the facts of each event are given, and they are strict: the peoples named there are the peoples in the picture.

@@ -5,7 +5,7 @@
 ## Two rules that never bend
 
 1. **No incest, in anything** (the designer: "per steam guidelines no incest"). Two people who are kin of any degree on the family tree (parent, child, sibling, half-sibling, grandparent, uncle, aunt, nephew, niece, cousin and further) never have romance, a wedding or a pregnancy. *Claude's reading:* the same for step-family, **and a child who came home never pairs with anybody who was in the company when they were a baby,** the avatar included. It holds everywhere: the roll for romance; **every event that makes two people lovers or needs a couple (the game never casts kin in it; 72 such events now)**; the Love Interest button; what the AI writes and says (kin are told to it as family, and never flirt); written texts and pictures.
-2. **Everybody who is a unit is an adult.** A child is never a unit, a sprite, a face or a name on a list while growing up. In the pictures of the birth and the first birthday it is a baby wrapped up in somebody's arms, and nothing more. The child comes home at 20 years of age, years that were really lived.
+2. **Everybody who is a unit is an adult.** A child is never a unit, a sprite, a face or a name on a list while growing up. **The family events are the one exception to the rule that no event has a child in it** (the designer, 4017: "this kind of events is the EXCEPTION to the no children rule"): in the texts and the pictures of the birth and the first birthday it is a baby, wrapped up in somebody's arms, and nothing more. The child comes home at 20 years of age, years that were really lived.
 
 ## The steps
 
@@ -101,7 +101,7 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Return | man or woman × people, of the child | 18 |
 | Wedding | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
 
-**171 events, not written yet.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
+**171 events; ten are written, drawn and accepted (4017), the other 161 are being written.** They are written as every event is ([prompts.md](prompts.md), [events.md](events.md)), with a pilot first. In a birth, a birthday or a return the event fixes only the child's people; the other parent may be of any people, and the story must fit that.
 
 ## What the engine must do
 
