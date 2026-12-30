@@ -1,4 +1,4 @@
-"""Fetch the library files this experiment uses (E-0729 fetch.py): python3 fetch.py. The list: one piece of a file name a line; the Sonniss packs come from the archive on Google Drive, `bsb NNNN` from bigsoundbank.com (CC0)."""
+"""Fetch the library files this experiment uses (E-0729 fetch.py): python3 fetch.py. The list: one piece of a file name a line; the Sonniss packs come from the archive on Google Drive, `bsb NNNN` from bigsoundbank.com (CC0; since 2026-12-30 by hand only)."""
 import concurrent.futures as cf, subprocess, sys
 from pathlib import Path
 H = Path(__file__).resolve().parent; T = H.parents[1] / 'tools/art-archive'; sys.path.insert(0, str(T)); import cold, drive
@@ -11,9 +11,6 @@ for w in want:
     take.update(m)
 todo = [p for p in take if not (H / 'raw/lib' / p).is_file()]; print(len(take), 'files,', len(todo), 'to fetch,', sum(take[p] for p in todo) // 10**6, 'MB')
 drive.copy(todo, f"arch:{drive.BASE}/{d['name']}", H / 'raw/lib')
-def bsb(n):
-    for k in ('flac', 'ogg'):
-        f = H / f'raw/bsb/{n}.{k}'
-        if f.is_file() or subprocess.run(['curl', '-sf', '-m', '60', '-A', 'Mozilla/5.0', '-o', str(f), f'https://bigsoundbank.com/UPLOAD/{k}/{n}.{k}']).returncode == 0: return
-    print('no', n)
-with cf.ThreadPoolExecutor(6) as ex: list(ex.map(bsb, [w.split()[1] for w in want if w.startswith('bsb ')]))
+# bigsoundbank.com asks AI helpers and scripts not to fetch its audio files (robots.txt and ai.txt, read 2026-12-30): a person adds the sounds to the favourites of a free account and downloads one zip. So this only says what is missing.
+miss = [n for n in (w.split()[1] for w in want if w.startswith('bsb ')) if not any((H / f'raw/bsb/{n}.{k}').is_file() for k in ('flac', 'ogg'))]
+if miss: print('to download by hand:', *[f'https://bigsoundbank.com/s{n}.html' for n in miss], sep='\n  ')

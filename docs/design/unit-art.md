@@ -518,7 +518,7 @@ The four face lines are written with the poses, after the character table, from 
 
 ## 8. The sprite sheet
 
-**To draw the rest of the table, or add a new character: follow [E-0646 HOWTO.md](../../experiments/E-0646-v6-sprite-concepts-and-art-lines-for-the-whole-unit-table/HOWTO.md)** (the commands, the checks, the rules a line must keep; the designer, 2026-12-24: "add clear instrucitons how to write for the rest later").
+**To draw the rest of the table, or add a new character: follow [E-0646 HOWTO.md](../../experiments/E-0646-v6-sprite-concepts-and-art-lines-for-the-whole-unit-table/HOWTO.md)** (the commands, the checks, the rules a line must keep; the designer, 2026-12-24: "add clear instrucitons how to write for the rest later"). The writer of the lines gives the sounds in the same answer ([sound.md](sound.md) "Made while the game runs").
 
 - **Finish** follows [Shaded Mini G and the shared Idle B instruction](art.md#prompt-lines) (pts 1797, 1802, 1923, E-0586, E-0608). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).

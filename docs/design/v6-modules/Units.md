@@ -65,7 +65,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `SetDisposition` | not a thrall | set again |
 | `SetWords` | captive; over its length | set again; clear gives the written ones back |
 | `SetVoice` | captive | set again |
-| `SetSounds` (attack, struck, work, beside, leisure, loudness; 3939) | captive; a name not in its list ([sound.md](../sound.md) "The finished lists") | set again; clear gives the written ones back |
+| `SetSounds` (attack, work, beside, leisure, loudness; 3939, 3947) | captive; a name not in its list ([sound.md](../sound.md) "The finished lists") | set again; clear gives the written ones back |
 | `KeepLook`, `DropLook` | no drawn look waits | no: the old picture stays only if it was the cast's |
 | `AskLook`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice` | captive; one is already running for them; `AskSheet`: no kept splash. *Credit and connection are the session's to check* | `Drop` in Asks |
 | `SetOrientations` | | set again |
@@ -158,7 +158,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Moves, mods, passives, styles, elements | what each does in a fight | `v5/src/engine/fight` data, `docs/design/combat.md` |
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
 | Injuries | five kinds, attribute, four names each | `content.ts` `INJURY_KINDS` |
-| Biographies | **missing:** `data/pools/bios.json` holds examples only | B22, FT-172 |
+| Biographies without AI (3959): the look's own line, then a story for each archetype, background, gender, and merc or captive. The story brings its style, the exact job, which becomes the background as shown ("Soldier: city guard", 3956). A merc's ends with why they look for a new company; a captive's has a separate captured line, shown by the `From` of the find | **being written;** the content check refuses a combination without a story | B22, FT-172, E-0761 |
 | Lines of the 13 new archetypes and five dispositions | **missing** in part | B37 |
 
 **Trait shifts** (points of an attribute; mercs.md "Traits"):

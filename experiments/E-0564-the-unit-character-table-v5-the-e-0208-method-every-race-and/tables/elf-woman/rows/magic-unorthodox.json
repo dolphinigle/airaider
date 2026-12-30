@@ -142,5 +142,41 @@
   "kit": "razor-fine enchanted crimson threads that glow faintly, running from her gloved fingers, with three small wooden spools at her belt",
   "variant": "enchanted threads",
   "work": "Tailoring: weaver and embroiderer who works fine patterned cloth at the loom"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Elf silver-knife head maid",
+  "archetypeFamily": "kuudere",
+  "twist": "A serene elf head maid who keeps a flawless house and fights with a cloud of enchanted silver knives.",
+  "personality": "serene, precise, dutiful, unshakable, quietly caring",
+  "expression": "a calm, composed gaze with softly closed lips",
+  "face": "a flawless adult elf face with cool porcelain-fair skin, a smooth oval outline, high cheekbones, a slim straight nose and soft pale-rose lips; pointed ears with tiny sapphire drop earrings; long, straight, gleaming silver hair falling to the waist, with neat full bangs and a slim braid across the crown like a band; cool ice-blue eyes with long dark lashes",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth porcelain-fair skin, long legs and graceful hands",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted head maid's dress",
+  "clothes": "a closely fitted midnight blue satin maid's dress with a crisp white collar, a white-edged keyhole neckline and a corset waist laced in bright sapphire ribbon, short puffed sleeves with white cuffs, a full skirt to mid-thigh lined in sapphire silk over layered white petticoats, a small ruffled white apron tied behind in a large sapphire satin bow, a white lace headband, white gloves to the wrist, sheer white stockings with sapphire ribbon garters and polished midnight blue heeled ankle boots",
+  "palette": [
+   [
+    "midnight blue",
+    "#1b2552"
+   ],
+   [
+    "maid white",
+    "#f6f8fc"
+   ],
+   [
+    "bright sapphire",
+    "#2456e6"
+   ]
+  ],
+  "kit": "a dozen slender enchanted silver throwing knives that hang in the air around her with a sapphire-blue gleam",
+  "variant": "floating silver knives",
+  "work": "Mage: enchants silver blades and keeps the spell stores in perfect order in the Mage Tower"
  }
 ]

@@ -89,6 +89,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **There are 360 places, each with its own rooms, curios and one kind of enemy.** *v5: Also 360, about half of them other places, with several kinds of enemy each.* (2703)
 - **There are 36 kinds of enemy. The Fae take the place of Unknown: they resist Spirit and are weak to Physical. Elven Woods resist Frost and are weak to Fire. Greenskins have no weakness, and raid the fort.** *v5: Unknown is a kind, and five kinds raid.* (2697, 2701)
 - **The success chance shown before a quest is worked out for the squad that fits that quest, and it counts the skill checks. It must be cheap to work out and never cause lag.** An estimate is enough: neither the squad nor the number has to be the best possible. “Auto” sends that same squad, so the card and the button agree. *v5: The strongest squad by Power, all checks passed. It lags.* (3125, 3740, 3749)
+- **A weapon’s sweep goes the way marked in the picture’s data, usually over the head, never simply the shorter way round.** (3954; [particles.md](particles.md), “Which way a swing goes”)
 - **There are two buttons: “Skip battle” skips the battle being watched, “Skip quest” goes to the end of the quest.** *v5: Only the second.* (3507, 3740)
 - **A faction’s envoy speaks to the squad when its quest starts, and one merc answers.** The quests that ordinary people give have no envoy, so they start without this. (3712, 3722)
 
@@ -126,6 +127,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Whenever something the AI makes in the game is designed, look first at how we make that thing ourselves, and copy those rules as closely as possible. For example, the AI’s poses follow our own rules for poses.** (3746)
 - **When the AI writes new poses for somebody, it picks their sounds in the same answer, from the finished list. The game turns every name into a listed one; what it cannot place becomes a plain sound that suits the weapon, or silence.** *v5: Two words, for the weapon and the armour.* (3920, 3934)
 - **The player can change the sounds of a merc’s or thrall’s pictures: attack, work and leisure, picked from the game’s own sounds, sorted into categories.** (3939)
+- **What a blow meets (bone, wood, metal) is heard on enemies only. A merc or thrall who is hit gives no sound of their own body, only their voice.** (3947)
 
 ## Words, numbers and settings
 

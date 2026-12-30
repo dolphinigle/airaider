@@ -814,6 +814,18 @@ Accepted (point 3412; E-0720). The working mock is the guide (twelve pictures of
 - **The price is a range** with the ink drop and nothing behind it (pt 3409). *Claude's stand-ins:* all the numbers.
 - *Claude's:* v5's speech samples are the "When you visit" lines; the avatar's title shows only on the player's own character; the other 300 moments of [archetypes.md](archetypes.md) are not edited here and follow the archetype. A captive (silent, never redrawn) is not in the mock.
 
+#### The sounds of the figures (made as a mock, waits for the designer's word; points 3939, 3940, 3947)
+
+Mock: [Character, sounds](https://claude.ai/artifact/WmeqfX3LFpx8Y8XiiU9eT9), code E-0720 `mock/look-sound/`; the lists and how they play: [sound.md](sound.md) Part B. On the page Figures; the recorded voice stays on the page Voice. *All below is Claude's.*
+
+- **Browsing:** the work, the free time and the attack name their sound in a strip over the figure; a press plays it and the figure moves with it. Ambience runs until the next press. Nothing to hear says "No sound".
+- **Edit:** the strip gets a pencil and opens a sheet. **Work:** an effect, how loud (soft, normal, loud), and one ambience beside it or none. **Free time:** one ambience or none. **Attack:** how it starts, how it lands, what it is made of, how loud. "Made of" shows only for the blows whose material is heard (smash, slap, thump, lash, wrap, burst, swarm).
+- **Not here:** the element, which the game adds; what rattles along; what a hit on them sounds like, which only enemies have.
+- **Picking:** the 19 categories stay in sight at the left, each with a picture, the open one's sounds beside them, 18 a page; a press plays a sound and marks it. A search field looks through all of them. The attack's words stand in their groups, all in sight, and a press plays the whole attack.
+- **Free and at once:** no AI, no price, no old beside new. "Back to the game's sounds" appears once something is changed, for that figure alone.
+- New poses from the AI bring new sounds when the new figures are kept; a redraw of the same poses keeps the player's.
+- *In the mock only:* 151 of the 385 names play the nearest clip we have (`raw/look-sound/stand-ins.json`).
+
 ### The Roster: notes for the v6 implementor
 
 ![The Roster](../img/concept-art/roster-guide/01-painted.jpg)

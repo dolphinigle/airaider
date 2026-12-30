@@ -199,5 +199,45 @@
   "heritage": "chinese",
   "skin": "light tan",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-6",
+  "name": "Chinese moon-elixir maker",
+  "archetypeFamily": "aloof prince",
+  "twist": "A beautiful, aloof Chinese elixir maker who pours glowing elixirs from flask to flask and hardly looks up at his admirers.",
+  "personality": "aloof, graceful, proud, focused, reserved",
+  "expression": "a cool, serene look with lowered eyes and closed lips",
+  "face": "a Chinese face, a beautiful adult man's, with smooth fair skin, a slim high-bridged nose, elegant high cheekbones, a fine clean-shaven jaw and softly curved lips; very long, straight moon-silver hair falling to the waist, its upper half bound in a small knot with a plain silver hairpin; long, upswept violet-grey eyes under slender dark brows",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs; smooth fair skin at the throat, collarbones and hands",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "flowing hanfu robes",
+  "clothes": "flowing pale jade silk hanfu robes crossed at the chest, the collar resting low enough to show his throat and collarbones, long wide sleeves lined in moon silver, a broad twilight-plum silk sash wound close around his narrow waist, a sheer moon-silver outer robe falling in light folds to the ankles, slim twilight-plum silk shoes",
+  "palette": [
+   [
+    "pale jade",
+    "#b7dcc8"
+   ],
+   [
+    "moon silver",
+    "#d9dee8"
+   ],
+   [
+    "twilight plum",
+    "#4b3a6b"
+   ]
+  ],
+  "kit": "two slim long-necked glass flasks of softly glowing pale blue elixir and a small silver funnel",
+  "variant": "long-necked elixir flasks",
+  "work": "Alchemy: mixes and pours healing elixirs in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

@@ -1,12 +1,11 @@
 SOUNDS. One more field, last: "sounds". The game plays a sound with the blow, with the work and now and then in a free hour, and you pick them from the sentences you have just written. Write the pictures first, as if there were no sounds; a picture is never changed to get one.
 
-"sounds": {"attack": {"start": "", "blow": "", "touches": "", "along": [], "loud": ""}, "struck": "", "work": "", "work loud": "", "work beside": "", "leisure": ""}
+"sounds": {"attack": {"start": "", "blow": "", "touches": "", "along": [], "loud": ""}, "work": "", "work loud": "", "work beside": "", "leisure": ""}
 
 Every name comes from the lists below, spelled exactly as it stands there. When nothing there is near what one would really hear, "" is the right answer: silence is better than a wrong sound, and quiet is normal.
 Never a noise of a human mouth or throat: another system gives people their voices.
 
 - "attack", in layers; the game adds the element (fire, frost) and the body of the enemy by itself. "start": how it leaves, from START. "blow": how it lands, from BLOW. "touches": what the part that touches the enemy is made of, from MATERIAL, "" for pure light or force. "along": 0 to 2 more from MATERIAL that rattle or slosh along, mostly [].
-- "struck": what a blow to this person's own chest meets, from MATERIAL: the armour or thick clothes if worn, else flesh.
 - "work": the one main sound of the job, from SOUNDS. "a" and "b" alternate, one stroke of the job: name the sound of that stroke. Work is nearly always heard.
 - "work beside": from AMBIENCE, only when something in the work pictures sounds even if the person did nothing (a fire, a pot on the boil, an animal). Mostly "".
 - "leisure": from AMBIENCE, what softly goes on sounding there: an instrument being played, running water, a fire, an animal. Mostly "": writing, sewing, carving, eating have none.

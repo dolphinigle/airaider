@@ -185,5 +185,42 @@
   "work": "Athletics: saws trunks into planks and leads the work songs",
   "lowerGarment": "",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Wolfkin retired-mercenary woodcutter",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet wolfkin who lost his whole mercenary company, put down his sword and now fells trees with one great axe.",
+  "personality": "quiet, steady, solitary, gentle, loyal",
+  "expression": "a calm, faraway look with a closed mouth and soft, sad eyes",
+  "face": "a handsome adult German shepherd's face, lean and well proportioned, with deep mahogany-brown fur, a black mask over the muzzle and around the eyes, tall upright black ears, thick black hair growing out of his crown fur, swept back and tied in a short low tail with a few strands loose over the brow, deep amber eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; a furry build in deep mahogany-brown fur with a black back and shoulders, a pale fawn furry chest and stomach, a long, full black-and-mahogany shepherd's tail",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted roll-neck knitted jumper",
+  "clothes": "a tight dark red ribbed wool jumper with a soft rolled neck, stretched close over his chest, shoulders and arms, long sleeves down to the wrist, its hem ending at the waist, snug storm-grey wool trousers fitted to his thighs, a broad pine-green leather belt with a plain iron buckle, tall pine-green leather boots laced to below the knee",
+  "palette": [
+   [
+    "dark red",
+    "#8a1c2c"
+   ],
+   [
+    "storm grey",
+    "#6f757e"
+   ],
+   [
+    "pine green",
+    "#2f5a44"
+   ]
+  ],
+  "kit": "one great double-bitted felling axe with a long, worn ash handle and a pine-green leather grip",
+  "variant": "great double-bitted felling axe",
+  "work": "Athletics: fells trees and chops the trunks into logs for the Work Yard",
+  "mark": ""
  }
 ]

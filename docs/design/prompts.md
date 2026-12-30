@@ -271,9 +271,28 @@ Pools that feed pictures (thrall looks, expressions, work poses) are the art doc
 
 A new archetype, background, foe type, fighting style, good, relic kind, location type, temperament or trade gets its own lines in every pool keyed by that kind, before it ships. Add it to its data file (`archetypes.json`, `content.ts`, `foes.json`, `locations.json`, `ledger.json`); the specs read their keys from there. Then, from `v5`, for each pool the registry keys by that kind: `npx tsx ../tools/pools.mts write <pool> '^<key>$' --nothink`, read it with `show <pool> 20 '^<key>$'`, and `merge <pool>`. `list` shows every pool with a key unwritten. A key with no lines deals nothing and shows nothing offline.
 
+**A new background or archetype needs its background stories for every combination it makes** (archetype, background, gender, merc or captive) before it ships (D-1103 point 3959; writer: E-0761 `story.py`). A new way for a captive to come only has to say whether the captured line shows (v6-modules Finds.md, `From`).
+
 ## 4c. Seeding a story (E-0543, D-1103 point 1628)
 
 For a text that tells what happened to someone, deal **who they are** (the facts the engine rolled) and **a loose theme of three vague parts** (what happened; who or what it involved; how it turned out), each from its own list of 500, and ask for a one-line summary before the text in the same call. Loose keywords alone came back as a list, fixed story beats as a stitched drama, and whole ready-made situations did not fit the person; a fourth part, or a part that is a whole sentence, is quoted back. "As a game wiki would write it" gives plain words.
+
+## 4d. Background stories for the game without AI: how they are made (accepted, D-1103 point 3962)
+
+The unit's page ends with a story read after one sentence that is already there, the picture's own line ("Jasper is an eager Slavic apprentice ranger who ..."), which is used unchanged.
+
+1. **A story belongs to who the person is:** archetype (never the disposition), background, gender, and merc or captive. Two for each combination: 47,880 (points 3953 to 3960).
+2. **First the table of jobs, then the stories.** One table answers one question ([tables.md](tables.md)): which two old jobs. One writer call plans one whole background, 1,260 jobs side by side; code only counts.
+3. **A job is what somebody answers when asked what they do:** "city guard", "innkeeper", "ship's cook". Not too particular: a museum's, a wedding's and a cheese cellar's guard are all a guard ("wedding guard for example is just wtf"). It is another job only when the life is another one. The story adds the particular place.
+4. **The jobs come from the people of the unit table first** (E-0710, their titles without the person, weapon or animal); a new one only for clearly another kind of story. Nothing odd, nothing modern, no school, no orphanage.
+5. **As often as it is common in such a world:** the classics up to about 30 times in a background, a less common one about 10, an unusual one 3 to 5. Never spread evenly: a poorhouse cook is not as common as an innkeeper. Never the same job twice for one archetype in a background.
+6. **It suits the archetype,** as the job they were made for or as the last one they should have.
+7. **The story:** says the job near its start as something that is over ("She used to ..."); then one particular thing that happened in that job, which went as it did because they are that kind of person, shown and never named; plain words, 25 to 45 of them.
+8. **The end:** a merc's says why they look for a new company, growing out of the story and in ever new words. A captive's capture is a line of its own, shown only when somebody else caught them: Captive Market, faction, Prestige, request; not for a quest or an event (point 3959).
+9. **The job becomes the background as the card shows it:** "Soldier: city guard" (point 3956).
+10. **Check a table against the unit table** (E-0761 `compare.py`): which of its jobs are there, which are new, and how common each is in both.
+
+Writers: E-0761 `jobs.py` (the table), `story.py` (the stories).
 
 ## 5. Measuring
 

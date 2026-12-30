@@ -1,0 +1,702 @@
+[
+ {
+  "case": "every name listed: nothing changes",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": []
+ },
+ {
+  "case": "capitals and spaces",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "  Hammer On Metal ",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "sounds: Hammer On Metal = hammer on metal"
+  ]
+ },
+ {
+  "case": "new: before a listed name",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "new: sawing wood",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "sawing wood",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "sounds: new: sawing wood = sawing wood"
+  ]
+ },
+ {
+  "case": "a joined name",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "flare",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "fire flares up",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "sounds: flare = fire flares up"
+  ]
+ },
+ {
+  "case": "two letters wrong",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hamer on metall",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "",
+   "work loud": "",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "sounds: hamer on metall = None"
+  ]
+ },
+ {
+  "case": "one letter wrong",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metl",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "sounds: hammer on metl = hammer on metal"
+  ]
+ },
+ {
+  "case": "unknown work: silence, and no loudness",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "zzz qqq",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "",
+   "work loud": "",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "sounds: zzz qqq = None"
+  ]
+ },
+ {
+  "case": "an effect given as ambience",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": "plucked strings"
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": "lute or harp"
+  },
+  "log": [
+   "ambience: plucked strings = lute or harp"
+  ]
+ },
+ {
+  "case": "unknown ambience: silence",
+  "skill": "",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "qqq",
+   "leisure": "zzz"
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "ambience: qqq = None",
+   "ambience: zzz = None"
+  ]
+ },
+ {
+  "case": "swing",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "start: swing = light swing"
+  ]
+ },
+ {
+  "case": "steel",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "steel",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "material: steel = metal"
+  ]
+ },
+ {
+  "case": "light or force: touches stays empty",
+  "skill": "Magic",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": []
+ },
+ {
+  "case": "nothing usable in the attack, Melee",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "zzz",
+    "blow": "",
+    "touches": "qqq",
+    "along": [],
+    "loud": "huge"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "start: zzz = None",
+   "material: qqq = None"
+  ]
+ },
+ {
+  "case": "nothing usable in the attack, Ranged",
+  "skill": "Ranged",
+  "answer": {
+   "attack": {
+    "start": "zzz",
+    "blow": "",
+    "touches": "qqq",
+    "along": [],
+    "loud": "huge"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "throw",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "start: zzz = None",
+   "material: qqq = None"
+  ]
+ },
+ {
+  "case": "nothing usable in the attack, Magic",
+  "skill": "Magic",
+  "answer": {
+   "attack": {
+    "start": "zzz",
+    "blow": "",
+    "touches": "qqq",
+    "along": [],
+    "loud": "huge"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "gather",
+    "blow": "burst",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "start: zzz = None",
+   "material: qqq = None"
+  ]
+ },
+ {
+  "case": "nothing usable in the attack, Spirit",
+  "skill": "Spirit",
+  "answer": {
+   "attack": {
+    "start": "zzz",
+    "blow": "",
+    "touches": "qqq",
+    "along": [],
+    "loud": "huge"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "gather",
+    "blow": "touch",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "start: zzz = None",
+   "material: qqq = None"
+  ]
+ },
+ {
+  "case": "nothing usable in the attack, no fighter",
+  "skill": "",
+  "answer": {
+   "attack": {
+    "start": "zzz",
+    "blow": "",
+    "touches": "qqq",
+    "along": [],
+    "loud": "huge"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "thump",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "start: zzz = None",
+   "material: qqq = None"
+  ]
+ },
+ {
+  "case": "three things along, one unknown, one twice",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [
+     "cloth",
+     "zzz",
+     "cloth",
+     "coins",
+     "leather"
+    ],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [
+     "cloth",
+     "coins"
+    ],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": [
+   "material: zzz = None"
+  ]
+ },
+ {
+  "case": "along as one word",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": "cloth",
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": []
+ },
+ {
+  "case": "quiet work",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "",
+   "work loud": "",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": []
+ },
+ {
+  "case": "unknown loudness",
+  "skill": "Melee",
+  "answer": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "very loud",
+   "work beside": "",
+   "leisure": ""
+  },
+  "stored": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  },
+  "log": []
+ }
+]

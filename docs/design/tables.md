@@ -40,6 +40,7 @@ Read this before designing or filling ANY content table (places, curios, units, 
 | Events | What happens, and why? | {A} was about to give all her savings to a wandering holy man, and {B}, who trusts nobody, pulled off his false beard. |
 | Relics | What object is it? | Stuffed Bear: a small, floppy brown cloth bear with round ears, one black button eye and one big red one, a worn cream belly and a neat patch on its knee. |
 | Icons | What one thing is drawn? | Deceitful: a green snake, coiled, its tongue out. |
+| Old jobs for background stories | What did this person answer when asked what they do? Never too particular ([prompts.md](prompts.md) 4d) | Soldier, trickster: bell ringer, crossbow soldier. |
 | Curios | What do I see, and what would I do with it? | *Sample shown with this guide:* a cage of thick logs with an angry red-haired fighter inside, holding the bars. |
 
 **Not a concept:**

@@ -21,7 +21,7 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | `Worth` | for a relic and a chest: the gold it was dealt for | Decides what is made of it |
 | `Leans` | list of (skill or people or gender or body trait, star for a skill, strength) | The card shows them; they were thrown |
 | `Level` | the level it was found at | A captive's level; a chest's contents |
-| `From` | quest and place, building, faction, Prestige, event, request | The card says where it comes from (2685) |
+| `From` | quest and place, building, faction, Prestige, event, request | The card says where it comes from (2685); for a captive it also decides whether the biography shows how they were captured: yes from the Captive Market, a faction, Prestige, a request; no from a quest or an event. **A new source has to say which** (3959) |
 | `Week` | when it came | Order on the page |
 | `Unit` or `Relic` | the id of the person or relic already made behind the cover | Their picture and texts must be ready before anybody opens it |
 | `Picture` | which of the three chest pictures of that star | Picked when won, and kept |

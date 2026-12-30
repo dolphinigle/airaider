@@ -181,6 +181,8 @@ The designer, verbatim: "IDEA (dont implement yet): some event should involve ce
 
 ## FT-020 — The Contracts Office's leans
 
+**DROPPED (2026-12-30, D-1103 point 3944), the designer:** "contract office lean is deprecatd."
+
 **Status:** designer idea, later · **Reported:** 2026-11-19 (D-1066 point 4, D-1068)
 
 The designer, verbatim: "eventually we also want to add leans to contract offices." Leans like the War Room's targeting and the Inn's and the Captive Market's notices (D-1068), on the Contracts Office's board (which offers it deals). Not designed.

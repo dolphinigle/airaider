@@ -1,0 +1,194 @@
+{
+ "dragonkin-man/smithing-6": {
+  "id": "smithing-6",
+  "plan": "breathing fire along his greatsword, hammer crashing down mid-grin",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He slams his hammer onto the glowing greatsword blade across his anvil, sparks bursting, fire curling from his crooked grin, his face turned to the viewer, eyes on the viewer.",
+  "place": "On a sultry summer night, in an open-fronted stone smithy on a steep castle street.",
+  "out": "low-slung coal-black leather trousers laced up the outer seams with ember-orange cord, a wide coal-black belt with a heavy molten-gold buckle, one long coal-black forge glove on his left arm, a broad molten-gold band on his bare right arm, heavy coal-black buckled boots, his chest bare",
+  "kit": "a huge unfinished greatsword blade, edge glowing orange, and a square-headed hammer",
+  "look": "glossy crimson scales, smoky black chin, throat, chest and belly, long polished black horns swept back, short black crown spines, molten-gold eyes, black tail plates",
+  "faces": [
+   "a lazy, knowing half-grin",
+   "a fanged grin, smoke curling out",
+   "bared fangs, flames between them",
+   "jaw dropped, fire puffed out"
+  ]
+ },
+ "wolfkin-man/athletics-6": {
+  "id": "athletics-6",
+  "plan": "Felling a great pine, chips flying, eyes soft",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He swings his great axe sideways deep into a huge pine, wood chips bursting, his calm, sad-eyed face turned to the viewer, eyes on the viewer.",
+  "place": "Early on a misty autumn morning, in a tall pine forest beside a mossy stone wall.",
+  "out": "a tight dark red ribbed wool jumper, closed to the soft rolled neck, long sleeves, snug storm-grey wool trousers, broad pine-green leather belt with iron buckle, tall laced pine-green leather boots",
+  "kit": "one great double-bitted felling axe, long worn ash handle",
+  "look": "deep mahogany-brown fur, black back and shoulders, pale fawn chest and belly, black mask over muzzle and eyes, black hair in a short low tail, deep amber eyes",
+  "faces": [
+   "a calm, faraway look",
+   "a small, shy, closed-mouth smile",
+   "a silent, flat-eared stare",
+   "ears up, old grief showing"
+  ]
+ },
+ "westerner-man/leadership-6": {
+  "id": "leadership-6",
+  "plan": "offering you your own carved soldier across the war map",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He leans across his war map, offering the viewer one small carved soldier with a charming half-smile, eyes on the viewer",
+  "place": "In the blue hour before dawn, in a candlelit stone farmhouse with low timber beams.",
+  "out": "a tight midnight blue double-breasted waistcoat with silver buttons, a close white silk shirt with long sleeves, a white cravat closed to the neck, claret breeches, midnight blue knee boots with claret tops",
+  "kit": "a parchment war map, brass dividers, carved wooden soldiers",
+  "look": "fair skin, thick dark-gold hair combed back in a smooth wave, a short trimmed dark-gold beard, clear grey eyes, high cheekbones",
+  "faces": [
+   "a poised, attentive half-smile",
+   "a warm, welcoming smile",
+   "an icily polite, level stare",
+   "composure slipping, lips parted"
+  ]
+ },
+ "southerner-man/survival-6": {
+  "id": "survival-6",
+  "name": "Island castaway",
+  "plan": "Two sticks, sudden fire, no hurry at all",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He kneels, rubbing two fire sticks hard as flames leap from the tinder, smiling faintly, his face and eyes on the viewer",
+  "place": "At blue dusk, with storm clouds far off, on a tiny coral islet beside a driftwood shelter.",
+  "out": "a sleeveless driftwood-brown hide vest laced tight with ember-red cord, sail-white canvas trousers rolled to the knee, an ember-red cord belt and wrist braid, bare feet",
+  "kit": "two wooden fire sticks, coconut-fibre tinder, a small pearly shell knife",
+  "look": "warm sun-browned skin, thick wavy black hair to the jaw with the top in a loose knot, short black stubble, relaxed hazel-green eyes",
+  "faces": [
+   "relaxed eyes, faint smile",
+   "a slow, warm, sleepy grin",
+   "a still, flat, patient stare",
+   "one slow blink, lips parted"
+  ]
+ },
+ "easterner-man/alchemy-6": {
+  "id": "alchemy-6",
+  "plan": "Pouring a glowing crescent of elixir, barely glancing up",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He sweeps glowing elixir from flask to flask in a crescent, his cool face turned to the viewer, eyes on the viewer.",
+  "place": "On a clear full-moon night, in a timber alchemy loft with a great round window.",
+  "out": "flowing pale jade silk hanfu robes crossed below the collarbones, long wide silver-lined sleeves, a broad plum silk sash, a sheer moon-silver outer robe falling to the ankles, plum silk shoes",
+  "kit": "two slim flasks of glowing blue elixir, silver funnel",
+  "look": "fair skin, waist-long straight moon-silver hair, upper half in a small knot with a silver hairpin, long violet-grey eyes, slender dark brows",
+  "faces": [
+   "serene, lowered eyes, closed lips",
+   "a faint, reluctant, moonlit smile",
+   "an icy glance, chin lifted",
+   "lashes flown up, lips parted"
+  ]
+ },
+ "elf-woman/magic-unorthodox-5": {
+  "id": "magic-unorthodox-5",
+  "plan": "a flawless curtsy before a fan of floating knives",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She sinks into a flawless curtsy, silver knives fanned in the air behind her, her calm face and eyes on the viewer.",
+  "place": "In early morning light, in a mage tower's round stone storeroom with perfectly ordered shelves.",
+  "out": "a fitted midnight blue satin maid's dress, white collar, keyhole neckline, sapphire-laced corset waist, short puffed sleeves, full mid-thigh skirt over white petticoats, ruffled white apron with a sapphire bow, white lace headband, white gloves, sheer white stockings, dark blue heeled ankle boots",
+  "kit": "a dozen slender silver throwing knives, floating, gleaming sapphire blue",
+  "look": "cool porcelain-fair skin, straight gleaming silver hair to the waist with neat full bangs and a slim crown braid, ice-blue eyes, dark lashes, pale-rose lips",
+  "ears": "pointed ear tips peeking out of the hair, sapphire drop earrings",
+  "faces": [
+   "serene gaze, softly closed lips",
+   "eyes softening, a barely-there smile",
+   "an icy, unblinking, polite stare",
+   "one slow blink, lips just parted"
+  ]
+ },
+ "dragonkin-woman/holy-5": {
+  "id": "holy-5",
+  "plan": "One backhand ring of her bell settles the case",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She swings her golden bell in a sweeping backhand, rings of holy light bursting outward, smiling coolly down at the viewer.",
+  "place": "In mid-morning light, in a round domed stone shrine with tall bronze doors.",
+  "out": "a white judge's coat with gold lapels and emerald lining, caped over her shoulders on a gold chain, a strapless emerald satin gown with boned bodice and thigh-slit long skirt, a wide gold belt, long white gloves, gold heels",
+  "kit": "a large golden handbell with a white enamelled handle",
+  "look": "porcelain-fair skin, hip-long platinum-blond curls in a high tail, emerald slit-pupilled eyes, coral lips, gold-tipped ivory horns, a heavy ivory-scaled, gold-plated dragon tail",
+  "faces": [
+   "lowered eyelids, faint superior smile",
+   "chin high, rich gloating smile",
+   "icy glare, lips pressed thin",
+   "wide slit eyes, affronted gasp"
+  ]
+ },
+ "northerner-woman/blood-5": {
+  "id": "blood-5",
+  "plan": "Grand curtsy while her petal storm shreds the arrows",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She sinks into a grand court curtsy while her petals slice arrows from the air, smiling faintly, eyes on the viewer.",
+  "place": "At red sunset, in light snow, on the stone roof terrace of a mage tower.",
+  "out": "a deep red velvet off-shoulder ball gown, its fitted bodice embroidered with green rose vines, floor-length petal-folded skirt slit over blush silk layers, long blush silk gloves, garnet choker and drop earrings, red laced heels",
+  "kit": "a swirling storm of razor-sharp, glowing crimson rose petals",
+  "look": "very pale skin, light freckles across the nose, copper-red hair in a thick braided crown, the rest straight down her back, large grey-green eyes, rose-red lips",
+  "faces": [
+   "a lofty, faint smile",
+   "a radiant, queenly smile",
+   "an icy, unforgiving glare",
+   "wide eyes, parted red lips"
+  ]
+ },
+ "southerner-woman/doctor-6": {
+  "id": "doctor-6",
+  "plan": "Pounding your medicine furiously, blushing because she stayed all night",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She kneels pounding her brass mortar, bright green powder bursting up, her blushing, scolding face turned to the viewer, eyes on the viewer.",
+  "place": "Just before dawn, in a domed mud-brick sickroom with shelves of clay jars.",
+  "out": "a fitted teal ankle-length dress with pistachio embroidery at the collar, sleeves buttoned at the elbow, slim pistachio-green trousers, a wide pomegranate-red sash, a loose red scarf and pointed red slippers",
+  "kit": "a heavy brass mortar and pestle, small medicine bottles at her sash",
+  "look": "sun-bronzed skin, sleek chestnut-brown hair in a high waist-long tail, two long face-framing strands, fierce light-green kohl-lined eyes, small gold crescent earrings",
+  "faces": [
+   "a stern, faintly blushing pout",
+   "a proud smile, quickly hidden",
+   "a red-cheeked, sharp-tongued scolding",
+   "wide-eyed, flustered, blushing to the ears"
+  ]
+ },
+ "westerner-woman/firearm-5": {
+  "id": "firearm-5",
+  "plan": "duchess fires six barrels at once, smiling sweetly",
+  "kind": "movement",
+  "shape": "draw or aim",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She fires all six barrels at once over the railing in one blast, smiling sweetly, her face and eyes on the viewer",
+  "place": "On a clear, moonless night, atop a timber watchtower high above a sleeping camp.",
+  "out": "a floor-length black lace gown fully lined in opaque emerald silk, pearl-silver sweetheart neckline, off-shoulder long lace sleeves, side-slit trailing skirt, black stockings, black satin heels, emerald velvet choker, black pistol belt",
+  "kit": "a heavy silver-mounted flintlock pistol with six clustered barrels",
+  "look": "fair skin, fine lines of fifty, silver hair in a soft upswept twist, one long loose wave, deep hazel eyes, plum-red lips, emerald earrings",
+  "faces": [
+   "a slow, knowing smile",
+   "a warm, crinkle-eyed laugh",
+   "a sweet smile, icy eyes",
+   "parted lips, delighted wide eyes"
+  ]
+ }
+}

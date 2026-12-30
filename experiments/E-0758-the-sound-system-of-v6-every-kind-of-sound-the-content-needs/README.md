@@ -56,6 +56,31 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 
 ## Next
 
-- **Step 3, in work (30 December):** the sound question of the pose writer is `pose-sounds.md` (made by `pose_sounds.py make` from `list.json`), the lists, other names and stand-ins `pose-sounds.json`, the check `pose_sounds.py check()`. E-0646 `table.py` puts it behind `art.md`, so new people get their sounds in the same answer. Tried on ten people posed afresh, one a call (`ten.py`, `raw/ten.json`): all ten came whole, 7 to 13 seconds each. **Waits for the designer:** ten new mercs, `new10.md` (point 3942).
+- **Steps 4 and 5, done (30 December):** `fill.py` → `sounds/<kind>.json`, 20,907 things by id, every sound name a listed one. From the full reading of the same day, whose reader found 7 of 250 wrong; 14 people looked at again by chance: right but for cymbals ("great bell or gong") and shadow fists on a crystal ("tapping glass").
+- **On a cheap writer, as the game has** (30 December, `cheap.py`, `raw/cheap.json`): Haiku and Sonnet for gpt-6-luna, ten people, poses with sounds and sounds alone: 40 of 40 whole at the first try, 4 names from outside the lists; Haiku leaves more silent and once made an archer's shot a thrust. `pose-sounds-cases.json`: 21 cases for v6's own check.
+- **Step 3, done and accepted (30 December, point 3955):** the sound question of the pose writer is `pose-sounds.md` (made by `pose_sounds.py make` from `list.json`), the lists, other names and stand-ins `pose-sounds.json`, the check `pose_sounds.py check()`. E-0646 `table.py` puts it behind `art.md`, so new people get their sounds in the same answer. Tried on ten people posed afresh, one a call (`ten.py`, `raw/ten.json`): all ten came whole, 7 to 13 seconds each. **Waits for the designer:** the ten new mercs (points 3942, 3945, 3946): the concepts `new10.md`, written out by the usual briefs with `new10.py rows | splash | poses` into `new10/` (looks, big picture, twelve poses and the sounds in one answer; all ten whole). **Accepted as concepts, then drawn the same day (point 3949):** rows, poses and sounds are in the tables; ten splashes and ten sheets on Codex (E-0710; one splash drawn twice, for a steel thermos); cut, marked and swaying by E-0738 `add.sh`, 140 figures, none clipped. One mark was wrong and mended by hand in E-0737 `raw2` (the elixir maker's sleeve tip stood on the robe behind him, so he struck from behind the skeleton): a flexible weapon whose tip lies behind the hand in the attack picture is worth a check in the big run. `new10_show.py` makes the page with everything moving: https://claude.ai/artifact/5KyzYaPNqHe6ApGj7Kfe4E. The designer: "they look fine" (point 3955). **How to add people like this again:** `new10.py rows | splash | poses | install | prompts`, `draw.sh` in E-0710, `new10.py sheets`, `new10.py people`, `add.sh`, `new10_show.py`; from yes to the page about 25 minutes.
 
-B40's steps 3 to 6: the pose writer's prompt picks from `list.json` (try it on 10 new people), the picks of `final.py` go into the pose tables (show 20 by chance) and into the tables of curios, rooms, places, decorations and lands, then the recordings (`raw/own.json`: what we seem to have). Folder 4's running read of the enemies must end before E-0738's prompts change.
+**B40's step 6, the recordings: all of them, this session's only job (point 3957).** *The plan is Claude's.*
+
+| What | How many | Where we stand |
+|---|---|---|
+| Effects of the list | 174 | with ambience: 229 seem owned by file name, 82 to find, 12 to make (`raw/own.json`, `own.py`); nothing listened to |
+| Ambience of the list | 148 | must loop without a gap, or come back now and then |
+| Attack: `start` | 21 | v5 has swings, bow, gun and others (E-0610) |
+| Attack: `blow` | 20 | v5 has landings by weapon |
+| Attack: materials struck (`touches`, and an enemy's body: `struck`, `under`) | 23 | v5 has 9 bodies |
+| Attack: materials that rattle along (`along`) | 23 | none |
+| In the air | 6 | none |
+| Elements: cast, hold, linger, five hits; plain magic 5, bleeding 1, poison 2 | 48 | v5 has a cast and a landing for each |
+| Cries of enemies | 21 kinds | v5's stay until B36 |
+
+1. **Collect:** for each sound up to three candidates from what we have (game clips, the Sonniss library in the archive with `hunt.py` and `fetch.py`, Kenney) or CC0 pages (bigsoundbank.com, `bsb NNNN`). Free recordings only (point 1955). Claude cannot hear: choose by name and measure (length, loudness, gaps, one hit or many).
+2. **Cut and level** them as E-0729 `make.py`, `mix_work.py` do: one act, no dead air at the front, ambience as a seamless loop.
+3. **The page:** the most used first (`raw/uses.json`), in groups by category, a press plays it, the designer marks what is wrong; the attack layers are heard together, as an attack. Rounds stay on one page: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c5mNq5. Listening pages stay private (the Sonniss licence).
+4. **To make** (12, and what nothing free fits): built from others first; a paid service (FT-180) only on the designer's word.
+5. **Into the game:** Ogg in the assets repo (`v6/sound`), one table name → file, takes and how it plays; the build check that every listed name has one.
+
+**The first group of 20 is up (30 December):** the tab "Recordings" of the page above; **the designer trusts the choice and won't listen first (point 3961): all the rest is cut now**, what is missing goes on their download list. How it is made:
+- `recipes.py`: what each sound should be like and the files to look in; `cut.py`: finds the separate acts in each file, scores them and cuts up to three takes, or the steadiest stretch as a loop; `listen.py`: the tab, built by E-0757 `page.py`.
+- **Claude cannot hear, so a small model listens** (`ears.py`: CLAP, runs here in `raw/ears/venv`): how well a recording fits a text. It knew frying, thunder, a snake and a harp at once and missed a bell: a help for choosing, no judge. `index` and `find 'text'` search the whole library by sound.
+- **Where recordings may come from** (checked 30 December): our archive on Drive (3,564 files), Kenney. **BigSoundBank asks AI helpers not to fetch its audio files** (its robots.txt and ai.txt), though the sounds stay free to use: what we still lack goes on one list of links, the designer adds them to the favourites of a free account and gets one zip. The Sonniss download server (whose list of 7,145 more recordings is E-0405 `sonniss-cd.tsv`) now stops programs with a check too: the designer's browser can still fetch the bundles.
