@@ -135,50 +135,6 @@
   "kind": "thrall",
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
-  "id": "thrall-survival-4",
-  "name": "Wolfkin army-scout thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A silent, broken wolfkin army scout who finds every trail and no longer asks where it leads.",
-  "personality": "silent, weary, obedient, observant",
-  "expression": "a distant, empty gaze, lips closed",
-  "face": "a beautiful, tired adult woman's face with sallow light-brown skin, shadows under the eyes, a long straight nose, a soft wide jaw and pale lips; hollow golden eyes; dull brown hair hanging loose and uneven to the chest; grey-brown wolf ears drooping sideways",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm marching legs; sallow light-brown skin, one arm bare; a limp grey-brown wolf tail",
-  "mark": "",
-  "heightCm": 169,
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted infantry scout's jacket",
-  "clothes": "a threadbare lichen-green scout's jacket buttoned to a standing collar and belted at the waist, darker patches where the insignia were cut off, the right sleeve missing to leave the arm bare, mud-brown thick wool leggings darned at the knees, faded grey cloth gaiters over battered marching boots",
-  "palette": [
-   [
-    "lichen green",
-    "#7c8765"
-   ],
-   [
-    "mud",
-    "#5f5142"
-   ],
-   [
-    "faded grey",
-    "#999a95"
-   ]
-  ],
-  "kit": "a small bundle of gathered firewood tied with twine",
-  "variant": "firewood bundle",
-  "work": "Survival: scouts the woods for herbs, game trails and dry kindling",
-  "disposition": "Broken will",
-  "before": "An army scout whose whole company was lost",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "Coarse rope binds her wrists together in front with a short lead trailing from the knot, and a thin dark iron collar circles her neck.",
-  "jobPiece": "a bundle of gathered firewood",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-survival",
-  "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-5",
   "name": "Wolfkin pearl-diver thrall",
   "archetypeFamily": "idol / diva",

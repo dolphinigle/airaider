@@ -103,7 +103,7 @@ none = [p for p in itertools.combinations(T, 2) if opp[p[0]] != p[1] and not any
 rows = sorted(A.values(), key=lambda a: a['name'])
 (H/'data.json').write_text(json.dumps(dict(rows=rows, fit=fit, none=none, pairs=PAIRS, disp=disp, dwho={d: DOC['thrall: '+d]['who'] for d in disp}), ensure_ascii=False, indent=1))
 # the accepted result: the game's data for v6, and the table at the end of the core document
-PICK = ['Perfectly trained', 'Gagged defiant', 'Gagged obedient', 'Seasoned']; art = json.loads((H/'dispositions.json').read_text())
+PICK = ['Perfectly trained', 'Seasoned']; art = json.loads((H/'dispositions.json').read_text())
 (R/'docs/design/archetypes-data.json').write_text(json.dumps(dict(
     _note='v6: made by E-0746 build.py; the texts are archetypes.md. A merc rolls its traits; its first archetype matches two of them when one does, else one; never one with a clash or the opposite of an own trait. The first archetype gives the disposition as a thrall.',
     pairs=PAIRS, archetypes=[dict(name=a['name'], who=a['who'], gender=a['gender'], races=a['races'], traits=a['traits'], clashes=a['clashes'], disposition=a['thrall'], why=a['move']) for a in rows],
@@ -117,7 +117,7 @@ t += '\n\n'+mark+"""
 
 - **The traits** are the first things you would say about the person, two to four each, never more; each trait leads to 16 to 30 archetypes. They decide who can get an archetype: the game tries to find a first archetype that matches two of a merc's traits; when none does, it deals one that matches one. It never goes to a merc with a trait under "Never with", or with the opposite of one of its own traits.
 - **As a thrall:** what being locked up does to this person, never how they talk. That is how a new archetype gets its disposition too.
-- **Four dispositions come only when the player picks them:** Perfectly trained, Gagged defiant, Gagged obedient, Seasoned.
+- **Two dispositions come only when the player picks them:** Perfectly trained and Seasoned.
 
 | Archetype | Traits | Never with | As a thrall | Why |
 |---|---|---|---|---|

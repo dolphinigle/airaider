@@ -139,51 +139,6 @@
   "kind": "thrall",
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
-  "id": "thrall-animal-handling-4",
-  "name": "Dragonkin horse-master thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A hushed dragonkin horse master who lost his homeland and brushes the mares without a word.",
-  "personality": "silent, gentle-handed, grieving, obedient",
-  "expression": "a blank, distant look with lowered eyes",
-  "face": "a long, noble dragon face with glossy dark red scales, near black along the long, straight, horse-like snout, a dun throat, strong cheekbones and a heavy jaw, smooth sides to his head, no ears, long black horns sweeping low behind his head and worn smooth, no head hair: low spines like a clipped mane over his crown, empty dark-brown eyes under heavy lids",
-  "body": "bara",
-  "bodyText": "towering bara build with massive shoulders, a powerful scaled chest and sculpted abs, glossy dark red scales with a dun chest and belly, a long dark-red tail with a black tuft",
-  "mark": "",
-  "heightCm": 196,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long coat cut from a dull-blue horse blanket, flecked with hay, wrapped across his broad chest to the knee and tied shut with a tan rope at the waist, long frayed sleeves over his wrists, loose dark bay trousers with ragged hems, bare clawed feet",
-  "palette": [
-   [
-    "dull blue",
-    "#5f6e7e"
-   ],
-   [
-    "rope tan",
-    "#b09a74"
-   ],
-   [
-    "dark bay",
-    "#54392c"
-   ]
-  ],
-  "kit": "a wooden grooming brush with stiff bristles",
-  "variant": "grooming brush",
-  "work": "Animal Handling: grooms, feeds and beds down the horses in the stable",
-  "disposition": "Broken will",
-  "before": "The horse master of a conquered steppe kingdom",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "very light",
-  "restraint": "A single frayed cord is knotted round his left ankle.",
-  "jobPiece": "a grooming brush",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-animal-handling",
-  "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-5",
   "name": "Dragonkin menagerie-hand thrall",
   "archetypeFamily": "hero otaku",

@@ -112,7 +112,7 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 | **Splash** | the look lines | a picture of 1024 × 1024 with four faces | none: the old picture |
 | **Sheet of figures** | the **kept** splash, the 14 poses | a picture of 1280 × 1008 | none: the old figures |
 | *A step of the sheet, on the server, no request of its own:* **measured,** two questions at the same time (3924), each a call for each of the three rows | the cut sheet, with what the words say is in each picture | one: height, 13 places on the body, hands; the other: where the effects are, what moves | the numbers of a cast figure of that body *(Claude's)* |
-| **A voice, made** | a description, or age, keywords and personality | a voice | none: one of the 383 sets |
+| **A voice, made** | a description, or age, keywords and personality | a voice | none: one of the 377 sets |
 | **A voice, recorded** | the voice, words and noises for each kind of clip | the clips | none |
 
 The order is portrait written, splash, *keep*, figures written, sheet (with its measuring), *keep*: each asks for the next only when the one before is kept ([live-pictures.md](../live-pictures.md)).

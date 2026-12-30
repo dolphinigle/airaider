@@ -191,53 +191,5 @@
   "restraint": "A hinged dark iron collar is joined by a chain down the front of his breastplate to an iron manacle on each wrist, and a barred iron muzzle hangs loose on its rawhide strap just below the collar, leaving his face clear.",
   "jobPiece": "a short braided riding crop",
   "keepsake": "a dull ruby cufflink pinned to his black padded sleeve"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-intimidation",
-  "job": "Intimidation (top skill of a thrall)",
-  "id": "thrall-intimidation-5",
-  "name": "European fortress-sentry thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A hollow European fortress sentry who guards the cells silently and still hears the old siege.",
-  "personality": "silent, hollow, dutiful, gentle underneath",
-  "expression": "a vacant, faraway look",
-  "face": "a European face with fair skin, a strong jaw, a straight blunt nose and tired shadows under deep-set, vacant blue eyes; shorn light brown hair growing out unevenly; a patchy light brown beard; a smooth healed burn scar covers one cheek and the jaw below it, where no beard grows",
-  "body": "bara",
-  "bodyText": "towering bara build, very broad shoulders, a deep chest and sculpted abs, one huge fair-skinned arm bare",
-  "mark": "face scar: a healed burn over one cheek and the jaw",
-  "heightCm": 189,
-  "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "infantry, ragged coat",
-  "clothes": "a faded grey-blue infantry coat, scorched brown along the hem and tight across the chest, dull brass buttons hanging by threads, the right sleeve ripped away to bare the whole arm, muddy scorched-brown wool trousers and cracked marching boots",
-  "palette": [
-   [
-    "grey blue",
-    "#62718a"
-   ],
-   [
-    "scorched brown",
-    "#56453a"
-   ],
-   [
-    "dull brass",
-    "#a08646"
-   ]
-  ],
-  "kit": "a heavy iron-capped oak bar for a cell door",
-  "variant": "cell-door bar",
-  "work": "Intimidation: the thrall master's cell guard, whose silent size keeps the captives quiet",
-  "heritage": "european",
-  "skin": "fair",
-  "dress": "western",
-  "disposition": "Broken will",
-  "before": "A sentry who outlived his fortress's long siege",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "He wears a rough iron cuff on each wrist joined by a short chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a heavy oak cell-door bar",
-  "keepsake": "a bent brass regimental button on a cord round his neck"
  }
 ]

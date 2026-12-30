@@ -462,49 +462,5 @@
   "jobPiece": "a brass net gun",
   "keepsake": "",
   "work": "Animal Handling: keeper, feeds the zoo's rare beasts by hand and gives the other keepers orders"
- },
- "thrall-dark-3": {
-  "kind": "thrall",
-  "group": "thrall-dark",
-  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
-  "id": "thrall-dark-3",
-  "name": "Catkin fallen-rebel thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A broken catkin rebel who once led uprisings and now casts slow, dark shadow whenever she is told.",
-  "personality": "broken, quiet, obedient, weary, gentle",
-  "expression": "lowered, tired eyes with lips barely parted",
-  "face": "a striking, hollow-cheeked adult face with light beige skin, a strong straight nose, a defined jaw and soft, pale lips; chestnut hair cut unevenly to the shoulders, loose strands over heavy moss-green eyes with slit pupils; low-drooping russet cat ears",
-  "body": "slender",
-  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth light beige skin over fine collarbones and one bare shoulder; a slim russet tail hanging low",
-  "mark": "",
-  "heightCm": 171,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a close-fitting rebel jacket of washed ink-blue sackcloth, its buttons gone, lapped across the bust and tied snugly at the narrow waist with strips of dust-grey cloth, the wide collar slipping off one shoulder; a ragged dust-grey underskirt to the calves with a torn, uneven hem; worn grey cloth shoes",
-  "palette": [
-   [
-    "washed ink blue",
-    "#46536b"
-   ],
-   [
-    "dust grey",
-    "#8d8981"
-   ],
-   [
-    "faded poppy red",
-    "#b0564a"
-   ]
-  ],
-  "kit": "slow black snow of soft shadow falling in fine flakes from her cupped hands",
-  "variant": "black shadow snow",
-  "disposition": "Broken will",
-  "before": "A rebel leader who raised five towns against their lord",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "falling black shadow snow",
-  "keepsake": "a faded poppy-red rebel armband on her left arm",
-  "work": "Mage: lets her shadow snow settle over glowing enchanted relics until their wild magic goes quiet"
  }
 }

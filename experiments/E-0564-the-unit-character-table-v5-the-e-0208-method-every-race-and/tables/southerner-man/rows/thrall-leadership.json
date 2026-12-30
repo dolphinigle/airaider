@@ -100,55 +100,6 @@
   "kind": "thrall",
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
-  "id": "thrall-leadership-3",
-  "name": "Tribal war-band captain thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A grave Tribal war-band captain who sets the day's work quietly and no longer gives battle orders.",
-  "personality": "quiet, weary, dutiful, hollow, fair",
-  "expression": "a tired, distant one-eyed stare, mouth set and still",
-  "face": "a Tribal face, dark brown skin, a broad nose, high wide cheekbones, a heavy lined brow, grey-streaked short locs tied back at the nape, greying stubble along a strong square jaw, one tired dark brown right eye, the left eye scarred shut by an old spear cut",
-  "body": "bara",
-  "bodyText": "a huge, heavily sculpted build, a massive dark brown chest, hard ridged abs, thick heavy arms and thighs",
-  "mark": "eye: his left eye scarred shut by an old spear cut",
-  "heightCm": 187,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long frayed dusty grey-brown goat-hair tunic to the knees with a high round neck, its long sleeves torn ragged at the elbow, belted snug at the waist with a plain dull brown hide strap, ash-grey cloth wrapped round both shins, bare feet",
-  "palette": [
-   [
-    "goat hair",
-    "#8e7d68"
-   ],
-   [
-    "dull hide",
-    "#6d5440"
-   ],
-   [
-    "ash",
-    "#8a867f"
-   ]
-  ],
-  "kit": "a carved wooden tally board notched with rows of tally strokes",
-  "variant": "carved wooden tally board",
-  "work": "Leadership: setting the work gangs' daily tasks and tallying them as camp steward",
-  "heritage": "tribal",
-  "skin": "brown",
-  "dress": "southern",
-  "disposition": "Broken will",
-  "before": "A war-band captain who lost every warrior in one battle",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "carved wooden tally board",
-  "keepsake": "",
-  "lowerGarment": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-leadership",
-  "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-4",
   "name": "Indian palace-guard captain thrall",
   "archetypeFamily": "stoic warrior",

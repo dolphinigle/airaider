@@ -9879,42 +9879,6 @@
   }
  },
  {
-  "id": "thrall-spirit-3",
-  "concept": {
-   "idle": "lets pale wind swing the chime from her fingers",
-   "sad": "lets the chime trail in the dust",
-   "leisure": "spins a maple seed on a curl of wind",
-   "rest": "sleeps while the wind tugs her shawl higher",
-   "talk": "lifts one roped hand, wind carrying her words",
-   "angry": "turns slowly, dust whirling up round bare feet",
-   "surprised": "spins tangled in her torn shawl and braids",
-   "celebrate": "leans back into the wind, braids streaming upward",
-   "work": "coaxing a faint wind from bone chimes",
-   "walk": "carries the chime low in both roped hands",
-   "blow": "whips the chime round, loosing a howling gale"
-  },
-  "art": {
-   "who": "Elf woman, tall, lean and sun-bronzed, with waist-long dull-gold braids and loose hair, a feather-fringed grey shawl, roped wrists and a feathered bone bullroarer.",
-   "idle": "She lets the pale wind turn the bone bullroarer hanging from her raised fingers, gazing far away.",
-   "sad": "She stands with drooping head and shoulders, letting the bullroarer trail in the dust.",
-   "leisure": "She spins a maple seed on a curl of wind above her open palm, faintly smiling.",
-   "rest": "She sleeps curled up on her side while the wind tugs her shawl over her shoulder.",
-   "talk": "She lifts one roped hand to the right and speaks softly, braids drifting on the wind.",
-   "angry": "She glares sternly over her shoulder, dust whirling up round her bare feet, braids rising.",
-   "surprised": "She spins on one foot, tangled in her torn shawl and flying braids, breathless.",
-   "torn": "the shawl ripped into long streamers, still wrapped across the chest, the skirt split to the thigh",
-   "celebrate": "She leans back into the wind with open hands, braids streaming upward, smiling and free.",
-   "a": "She stands by a small stone shrine, bullroarer drawn low to one hip in both hands, downcast.",
-   "b": "She whirls the bullroarer up high across the small shrine, feathers streaming in the wind, downcast.",
-   "other": "",
-   "windup": "She coils away to the left, the bullroarer drawn back high in both roped hands, sternly focused.",
-   "attack": "She whirls the bullroarer out to the right with both roped hands, braids and shawl streaming.",
-   "carry": "Bullroarer hanging low from both roped hands",
-   "swing": "none",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-spirit-4",
   "concept": {
    "idle": "boops her own nose with the bell stick",
@@ -10234,42 +10198,6 @@
    "windup": "She coils away to the left on one bare foot, the twisted wet sheet drawn back high, grinning.",
    "attack": "She spins into the blow, smacking the twisted wet sheet far out to the right, laughing.",
    "carry": "Heaped linen basket on head, right hand steadying",
-   "swing": "left",
-   "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-tailoring-3",
-  "concept": {
-   "idle": "stands sentry, torn banner folded over her forearm",
-   "sad": "holds the banner's torn edge against closed eyes",
-   "leisure": "plays a soldier's tin whistle, eyes far away",
-   "rest": "sleeps sitting upright, banner tucked to her chin",
-   "talk": "opens one palm slowly, eyes on the ground",
-   "angry": "stares coldly, planting the banner between them",
-   "surprised": "drops to one knee, banner shielding torn tunic",
-   "celebrate": "lifts the banner high, eyes closed, barely smiling",
-   "work": "sews a patch onto worn tent cloth",
-   "walk": "bears the rolled banner on her right shoulder",
-   "blow": "snares with the banner, then drives an elbow"
-  },
-  "art": {
-   "who": "Tall, lean, pale elf woman with straight dark-teal hair to the ribs, shadowed grey eyes and a great torn crimson banner.",
-   "idle": "She stands straight as a sentry, the torn banner folded over her forearm, gazing far away.",
-   "sad": "She kneels and presses the torn edge of the banner to her closed eyes, grieving quietly.",
-   "leisure": "She sits on a small drum, playing a tin whistle, her eyes distant and gentle.",
-   "rest": "She sleeps sitting upright with her knees drawn up, the banner tucked to her chin.",
-   "talk": "She slowly opens one empty palm to the right, her weary eyes on the ground.",
-   "angry": "She plants the banner's pole upright before her with both hands and stares coldly past it.",
-   "surprised": "She drops to one knee, clutching the banner in front of her like a shield, eyes wide.",
-   "torn": "tunic ripped from hem to thigh, one sleeve torn away, the neck slipping off one shoulder",
-   "celebrate": "She lifts the banner high overhead in both hands, eyes closed, barely smiling.",
-   "a": "She kneels over a small heap of tent cloth, pushing her needle into its patch, hollow-eyed.",
-   "b": "She kneels upright and draws the needle high, the thread taut from the patched tent cloth, hollow-eyed.",
-   "other": "",
-   "windup": "She twists back to the left, the banner gathered high behind her in both hands, grimly calm.",
-   "attack": "She lunges right, yanking the stretched banner back with one hand and driving her elbow forward, cold-eyed.",
-   "carry": "Rolled crimson banner on the right shoulder",
    "swing": "left",
    "grip": "both hands"
   }

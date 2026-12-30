@@ -93,52 +93,6 @@
   "kind": "thrall",
   "group": "thrall-spirit",
   "job": "Spirit (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-spirit-3",
-  "name": "Orc war-shaman thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A hollow, quiet orc war shaman whose grey raven spirit still follows him through every bout.",
-  "personality": "hollow, quiet, obedient, numb",
-  "expression": "an empty, far-off stare, mouth slack and still",
-  "face": "a broad, heavy-boned adult orc face with dusky slate-green skin, a thick low brow, a wide flat-bridged nose and a blunt square jaw under rough black stubble; chipped, uneven tusks; ragged black hair falling over the brow to the eyes; the left eye scarred shut by an old slash, the right eye dull dark brown",
-  "body": "bara",
-  "bodyText": "sculpted heavy muscle, a broad deep chest, hard abs and thick arms, dusky slate-green skin",
-  "mark": "eye: left eye scarred shut by an old slash",
-  "heightCm": 192,
-  "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "side-open tabard over bare flanks",
-  "clothes": "a scuffed, faded ash-blue wool shaman's tabard cut short at the waist, hanging front and back and open down both sides to bare his flanks and ribs, patched at one shoulder, frayed raven-black stitching at the hem, fitted dull-brown wool breeches worn thin at the knees, a plain raven-black cord belt with nothing hanging from it, bare feet",
-  "palette": [
-   [
-    "faded ash blue",
-    "#6f7f8e"
-   ],
-   [
-    "dull brown",
-    "#5b4a3d"
-   ],
-   [
-    "raven black",
-    "#2a2a2f"
-   ]
-  ],
-  "kit": "a small fan of black raven feathers bound with cord, with a grey raven spirit of soft smoke-grey light",
-  "variant": "feather fan and raven spirit",
-  "work": "Survival: launderer, wrings a wet sheet over the tub, watching the water run out",
-  "disposition": "Broken will",
-  "before": "A war shaman who read omens for a warband",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "rough dark iron manacles on both thick wrists, joined by a long slack chain hanging in a low loop, no collar",
-  "jobPiece": "a small fan of black raven feathers",
-  "keepsake": "a single black raven feather on a cord at his neck",
-  "lowerGarment": "fitted dull-brown wool breeches worn thin at the knees"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-spirit",
-  "job": "Spirit (top skill of a combat thrall: a gladiator)",
   "id": "thrall-spirit-4",
   "name": "Orc fox-shaman thrall",
   "archetypeFamily": "earnest rookie",

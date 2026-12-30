@@ -91,50 +91,6 @@
   "kind": "thrall",
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
-  "id": "thrall-tailoring-3",
-  "name": "Elf regimental banner-maker thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A hollow-eyed elf banner maker who mends old cloth and no longer speaks of her regiment.",
-  "personality": "silent, weary, gentle, withdrawn",
-  "expression": "a tired, distant gaze, lips closed",
-  "face": "a beautiful, careworn adult elf face with pale skin, pointed ears held low, sharp high cheekbones, slightly hollow cheeks and a fine narrow nose; tired grey eyes with faint shadows beneath; lank dark-teal hair parted in the middle and hanging straight to the ribs",
-  "body": "slender",
-  "bodyText": "tall and lean, long legs, a narrow waist, a soldier's light muscle in the shoulders and forearms, smooth pale skin",
-  "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a shapeless threadbare-grey wool tunic hanging straight to the shins, with long loose sleeves, a wide plain neck and darned elbows, under a faded-olive blanket shawl worn thin and fraying, wrapped round the shoulders and tied in front, the ankles bare above flat grey cloth shoes",
-  "palette": [
-   [
-    "threadbare grey",
-    "#918d86"
-   ],
-   [
-    "faded olive",
-    "#6a6a4d"
-   ],
-   [
-    "old crimson",
-    "#85393c"
-   ]
-  ],
-  "kit": "a torn old-crimson banner cloth with no device on it, a threaded needle pinned in its edge",
-  "variant": "torn banner cloth",
-  "work": "Tailoring: patches and darns worn banners, blankets and tent cloth at the tailor's shop",
-  "disposition": "Broken will",
-  "before": "A banner maker who marched with an elf regiment",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "light",
-  "restraint": "A plain dark iron cuff on each ankle, with no chain between them.",
-  "jobPiece": "torn banner cloth with needle and thread",
-  "keepsake": "a narrow strip of old crimson banner tied round her left wrist"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-tailoring",
-  "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-4",
   "name": "Elf opera-star costumer thrall",
   "archetypeFamily": "idol / diva",

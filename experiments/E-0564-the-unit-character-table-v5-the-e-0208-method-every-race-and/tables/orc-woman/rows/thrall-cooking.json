@@ -174,49 +174,5 @@
   "restraint": "none",
   "jobPiece": "a string of smoked sausages",
   "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-cooking",
-  "job": "Cooking (top skill of a thrall)",
-  "id": "thrall-cooking-5",
-  "name": "Orc army-cook thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A hollow-eyed orc army cook who lost her regiment and stirs the soup without speaking.",
-  "personality": "silent, weary, obedient, gentle",
-  "expression": "an empty, faraway stare with a slack, closed mouth",
-  "face": "a strong adult orc face with slate-green skin, a wide square jaw, a blunt flat-bridged nose, deep shadows under dull blue eyes, straight heavy brows, two thick short tusks, long pointed ears; iron-grey hair hanging limp and loose to the shoulders, parted unevenly",
-  "body": "plump",
-  "bodyText": "chubby and soft all over, with plump arms, a full bust, a thick soft waist, wide hips and full thighs; slate-green skin",
-  "mark": "",
-  "heightCm": 181,
-  "clothingFamily": "",
-  "clothingSubtype": "belted blanket jerkin",
-  "clothes": "a sleeveless jerkin cut from an army-drab blanket with one faded rust stripe, belted snug with a wide rust cloth band, over a close knee-length linen shift with sleeves cut short and frayed; bare upper arms and calves, old drab foot wraps",
-  "palette": [
-   [
-    "army drab",
-    "#6c6a52"
-   ],
-   [
-    "rust",
-    "#8a5238"
-   ],
-   [
-    "linen",
-    "#c3b79c"
-   ]
-  ],
-  "kit": "a large iron soup ladle",
-  "variant": "large soup ladle",
-  "work": "Cooking: tends the big soup cauldron in the kitchen and fills the bowls in the mess hall",
-  "disposition": "Broken will",
-  "before": "An army cook whose regiment never came back",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "light",
-  "restraint": "A hinged iron collar of rough dark metal closes round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a large soup ladle",
-  "keepsake": ""
  }
 ]

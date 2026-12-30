@@ -3,53 +3,6 @@
   "kind": "thrall",
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
-  "id": "thrall-mining-1",
-  "name": "Nordic mine-rescue captain thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A silent Nordic mine-rescue captain who lost her crew and now loads coal without hope.",
-  "personality": "silent, grieving, dutiful, gentle",
-  "expression": "empty, distant stare, lips slightly parted",
-  "face": "a Nordic face, adult and finely boned, pallid fair skin with a smudge of coal dust, high broad cheekbones over hollow cheeks, a straight nose, tired shadows under empty pale blue eyes, dull ash-blond hair, long, loose and tangled, falling past her shoulders",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, pallid fair skin, coal-dusted forearms",
-  "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a loose coal-dark blanket-wool tunic falling to the shins, drooping shoulder seams, wide elbow-length sleeves, a ragged neckline where the hood was torn away, a faded orange band stitched round the frayed hem, dust-grey cloth wraps on her feet",
-  "palette": [
-   [
-    "coal",
-    "#3C3B3D"
-   ],
-   [
-    "dust grey",
-    "#86827B"
-   ],
-   [
-    "faded orange",
-    "#A8714A"
-   ]
-  ],
-  "kit": "a deep wicker basket of coal",
-  "variant": "coal basket",
-  "work": "Mining: loads and carries coal in the mine",
-  "heritage": "nordic",
-  "skin": "fair",
-  "dress": "northern",
-  "disposition": "Broken will",
-  "before": "A mine-rescue captain who lost her crew",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "Rough dark iron fetters on both ankles joined by a short chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a wicker coal basket",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-mining",
-  "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-2",
   "name": "Slavic malachite-digger thrall",
   "archetypeFamily": "genki",

@@ -144,53 +144,6 @@
   "kind": "thrall",
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
-  "id": "thrall-survival-4",
-  "name": "Indian army-scout thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A grave Indian former army scout who still sets fine snares but rarely lifts her eyes.",
-  "personality": "grave, quiet, watchful, weary, skilled",
-  "expression": "tired downcast eyes, a still closed mouth",
-  "face": "an Indian face with warm brown skin, high sharp cheekbones, deep-set tired dark eyes under straight dark brows, a long straight nose and full lips held still; long black hair in a single heavy braid down her back, the left side of her head shaved short",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm brown shoulders and bare brown arms",
-  "mark": "",
-  "heightCm": 166,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a frayed dun cotton sleeveless kurta to mid-thigh, torn open to the breastbone over a snug wrapped dull olive cotton breast band, its side slits ragged, loose dull olive cloth leggings wrapped and tied at the calves, bare brown arms, bare feet",
-  "palette": [
-   [
-    "dun",
-    "#9c8a6a"
-   ],
-   [
-    "dull olive",
-    "#646c4e"
-   ],
-   [
-    "faded scarlet",
-    "#9a3f38"
-   ]
-  ],
-  "kit": "a string of game birds and a looped snare of fine cord",
-  "variant": "snare and game birds",
-  "work": "Survival: setting snares and bringing in game birds for the camp kitchen",
-  "heritage": "indian",
-  "skin": "brown",
-  "dress": "southern",
-  "disposition": "Broken will",
-  "before": "Scouted the hill passes for a royal army",
-  "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "very light",
-  "restraint": "A plain rough hide cord tied round one wrist.",
-  "jobPiece": "a string of game birds",
-  "keepsake": "a frayed faded scarlet scout's armband tied round her upper arm"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-survival",
-  "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-5",
   "name": "Mediterranean sponge-diver thrall",
   "archetypeFamily": "ruthless pragmatist",

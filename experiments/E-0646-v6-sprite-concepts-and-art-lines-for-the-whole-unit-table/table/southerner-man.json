@@ -8005,42 +8005,6 @@
   }
  },
  {
-  "id": "thrall-leadership-3",
-  "concept": {
-   "idle": "runs his thumb down the tally board's notches",
-   "sad": "presses the tally board against his forehead",
-   "leisure": "hums into a small clay ocarina, eye shut",
-   "rest": "sleeps seated, forehead sunk on folded forearms",
-   "talk": "holds out the board, finger on one notch",
-   "angry": "stabs the notching knife upright into his board",
-   "surprised": "lifts the board like a shield, tunic ripping",
-   "celebrate": "knocks an old war rhythm on the board",
-   "work": "cuts tally strokes into a wooden board",
-   "walk": "board under left arm, small knife in right",
-   "blow": "chops down with the tally board's edge"
-  },
-  "art": {
-   "who": "Huge, heavily muscled tribal war captain, a dark brown man with grey-streaked tied locs, a scarred-shut left eye and a long ragged goat-hair tunic.",
-   "idle": "He runs his thumb slowly down the notches of his upright tally board, weary and distant.",
-   "sad": "He stands hunched, pressing the tally board to his forehead with both hands, grieving silently.",
-   "leisure": "He hums into a small clay ocarina cupped in his big hands, eye shut, calm.",
-   "rest": "He sleeps sitting with his knees drawn up, forehead sunk on his folded forearms.",
-   "talk": "He holds out the tally board and points at one notch, gravely explaining it.",
-   "angry": "He stabs the notching knife into the top of his upright tally board, jaw set.",
-   "surprised": "He rears back behind the tally board, raised like a shield, startled, his tunic ripping.",
-   "torn": "the tunic ripped open across the chest and up one thigh, one sleeve gone",
-   "celebrate": "He holds the tally board to his chest and lifts one open palm skyward, smiling faintly.",
-   "a": "He holds the tally board against his chest, a small knife set at its top edge, grave.",
-   "b": "He draws the small knife firmly down the tally board, head bent low over it, quietly grave.",
-   "other": "",
-   "windup": "He leans back to the left, the tally board raised high behind his head, grim.",
-   "attack": "He lunges right and chops the tally board's edge down at full reach, teeth clenched.",
-   "carry": "Tally board under left arm, knife in right",
-   "swing": "right",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-leadership-4",
   "concept": {
    "idle": "twirls one moustache tip, cane held upright",
@@ -9332,42 +9296,6 @@
    "windup": "He twists far to the left, holding the crossbow by its stirrup high behind him, smiling eagerly.",
    "attack": "He swings the crossbow by its stirrup to the right at full reach, grinning, his body flung after it.",
    "carry": "Crossbow on the right shoulder, left hand waving",
-   "swing": "none",
-   "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-ranged-5",
-  "concept": {
-   "idle": "stands petal-dusted, musket levelled at nothing",
-   "sad": "lets black powder trickle away between his fingers",
-   "leisure": "blows one low note across his powder-measure",
-   "rest": "sleeps sitting, coat over head, musket between knees",
-   "talk": "speaks to the ground, turning a musket ball",
-   "angry": "rams the ramrod home slowly, never blinking",
-   "surprised": "staggers, coat in ribbons, catching his powder-measure",
-   "celebrate": "fires one shot skyward, watching the smoke drift",
-   "work": "carrying a candle flame on his musket",
-   "walk": "musket on left shoulder, right hand holding chain",
-   "blow": "drives the brass-inlaid stock into the jaw"
-  },
-  "art": {
-   "who": "Desert man with deep brown skin, heavy and broad, long loose grey-streaked black hair, long faded-green coat, chain round his shoulders, long-barrelled musket",
-   "idle": "He stands very still, aiming his long musket at nothing, petals on his shoulders, his gaze empty.",
-   "sad": "He kneels with bowed head, letting black powder trickle from his fist to the ground.",
-   "leisure": "He leans on his upright musket, blowing across the top of his brass powder-measure, eyes closed.",
-   "rest": "He sleeps sitting with his coat pulled over his head, the musket upright between his knees.",
-   "talk": "He speaks quietly to someone on the right, eyes on the ground, turning a musket ball in his fingers.",
-   "angry": "He pushes the ramrod slowly down his upright musket with a stiff arm, staring coldly ahead.",
-   "surprised": "He doubles over his musket held crosswise, coat hanging in tatters, his empty eyes suddenly awake.",
-   "torn": "long coat ripped into ribbons and open across the chest, one trouser leg torn to the thigh",
-   "celebrate": "He holds his musket straight up in one hand, calmly watching its smoke drift away.",
-   "a": "He holds his long musket level at his shoulder, a small lit candle standing on its barrel, hollow-eyed.",
-   "b": "He lowers the level musket to his hip, the candle still upright and burning, blank-faced.",
-   "other": "",
-   "windup": "He turns far to the left, musket drawn back in both hands, its stock high behind his shoulder.",
-   "attack": "He lunges to the right, driving the musket's stock forward at jaw height with both hands, his face empty.",
-   "carry": "Musket on the left shoulder, right hand holding his chain",
    "swing": "none",
    "grip": "both hands"
   }

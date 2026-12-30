@@ -93,51 +93,6 @@
   "kind": "thrall",
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
-  "id": "thrall-lore-3",
-  "name": "Elf court-notary thrall",
-  "archetypeFamily": "penitent",
-  "twist": "A guilt-ridden elf notary who once lied in court and now copies true records without rest.",
-  "personality": "remorseful, humble, honest, tireless",
-  "expression": "a sorrowful, downcast look with softly parted lips",
-  "face": "a gaunt but handsome mature elf face with pale skin, pointed ears, limp long grey-brown hair parted in the middle, an untrimmed grey-brown beard, downcast pale-grey eyes with fine lines beside them, hollow cheeks under high cheekbones and a fine aquiline nose",
-  "body": "mature",
-  "bodyText": "a mature, rangy build, pale skin, broad shoulders gone spare, long firm arms, strong veined hands",
-  "mark": "",
-  "heightCm": 183,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long loose faded-mourning-violet shift to the ankles with frayed dust-coloured patches at the knees, a dust-grey hooded shawl with the hood down round his shoulders, a candle-wax-cream cloth strip as a belt, and bare feet",
-  "palette": [
-   [
-    "mourning violet",
-    "#655a70"
-   ],
-   [
-    "dust",
-    "#a69b8b"
-   ],
-   [
-    "candle wax",
-    "#d9cba4"
-   ]
-  ],
-  "kit": "a short stack of thick old record books with blank covers, tied with twine",
-  "variant": "record books",
-  "work": "Lore: scribe, copying the household's records in the library",
-  "disposition": "Broken will",
-  "before": "A city notary who lied in court",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "light",
-  "restraint": "A separate cuff of thick coiled rope round each wrist, not joined to each other.",
-  "jobPiece": "a short stack of old record books with blank covers",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-lore",
-  "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-4",
   "name": "Elf language-teacher thrall",
   "archetypeFamily": "ancient sage",

@@ -7,7 +7,7 @@
 - **Model:** Gemini 3.8 Flash TTS, `gemini-3.8-flash-tts`. Not OpenAI, not Gemini 3.1 (section 2).
 - **Three texts make a clip:** the **description** of the voice (once a person), the **words**, the **direction** (often none).
 - **The personality goes into the description, the feeling into the words, and the direction stays as short as it can be.**
-- **50 clips a set, 25 kinds of noise, 383 sets:** about $8 for everything until 31 December 2026, twice that after.
+- **50 clips a set, 25 kinds of noise, 377 sets** (383 until point 4044 took out Broken will and the two gagged dispositions, him and her: those six are not needed any more): about $8 for everything until 31 December 2026, twice that after.
 - **Always through Batch.** One set first, heard by the designer, then many.
 
 ## 2. The model
@@ -94,7 +94,7 @@ One set for every personality and disposition, him and her.
 | **Work very well** | rich and intimate ("very very good"); resonant (it sounds cheerful), full-voiced, excitable, animated, soft-spoken; vocal fry ("great"; write "a touch of vocal fry") |
 | **Work too** | textured (the rough voice, in place of hoarse and gravelly), commanding, firm; hard-hitting ("decent") |
 | **Work best: a whole character** | "ara, ara" (velvety, mellow, amused, gently teasing), the noble lady's "Ohohoho!" ("stupid well"), sleepy and tipsy ("amazing"), old and crackly ("stupid well") |
-| **Only half** | sing-song; a gagged "Mmph!" |
+| **Only half** | sing-song; a muffled "Mmph!" |
 | **Do not work** | hoarse, gravelly, throaty; mumbling (better as a direction) |
 | **The same thing** | slow and unhurried |
 | **Good in a whole voice** (point 3859) | robotic; the personality after the keywords |

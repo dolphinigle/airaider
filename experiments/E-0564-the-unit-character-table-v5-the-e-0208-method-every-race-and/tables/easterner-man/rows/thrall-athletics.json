@@ -100,54 +100,6 @@
   "kind": "thrall",
   "group": "thrall-athletics",
   "job": "Athletics (top skill of a thrall)",
-  "id": "thrall-athletics-3",
-  "name": "Chinese signal-tower guard thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A hollow Chinese signal-tower guard who hauls water all day and no longer looks up.",
-  "personality": "silent, hollow, weary, gentle",
-  "expression": "a lowered, empty gaze with slightly parted lips",
-  "face": "a Chinese face with pale skin, a long fine-boned handsome face, high cheekbones over faintly hollow cheeks, a slim straight nose, dull grey-brown eyes with tired shadows under them, long loose ash-black hair falling over his cheeks",
-  "body": "lean",
-  "bodyText": "a lean, wiry build with pale skin, sharp collarbones, a flat defined chest and belly, long sinewy arms",
-  "mark": "",
-  "heightCm": 176,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "covered blanket coat",
-  "clothes": "a loose smoke-grey blanket coat wrapped across the chest and falling to the shins, its long frayed sleeves hanging past the wrists, faded-rust patches at the shoulder and hem, a plain ash cloth belt, loose ash trousers, feet wrapped in ash cloth strips, his collarbones showing at the neck",
-  "palette": [
-   [
-    "smoke grey",
-    "#77777a"
-   ],
-   [
-    "ash",
-    "#a6a39b"
-   ],
-   [
-    "faded rust",
-    "#8e5f4b"
-   ]
-  ],
-  "kit": "a wooden water bucket with a rope handle",
-  "variant": "wooden water bucket",
-  "work": "Athletics: hauls water from the well for the Work Yard",
-  "heritage": "chinese",
-  "skin": "pale",
-  "dress": "eastern",
-  "disposition": "Broken will",
-  "before": "A signal-tower guard whose border post fell",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "very light",
-  "restraint": "A single rough cord is knotted round his left wrist.",
-  "jobPiece": "a full wooden water bucket",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-athletics",
-  "job": "Athletics (top skill of a thrall)",
   "id": "thrall-athletics-4",
   "name": "Korean tug-of-war champion thrall",
   "archetypeFamily": "rival",
