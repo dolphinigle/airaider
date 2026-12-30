@@ -15,6 +15,11 @@ Change each story so that a reader sees at once that magic does it, with as few 
 One JSON line a story, all of them, nothing else: {"id":"e0181-1","title":"...","text":"..."}
 
 '''
+def put_in():  # called by finalize.py after retro_apply.py, which writes e3880 anew
+    N = json.load(open('table/dispo/brainwashed.json')); p = 'table/final/four.jsonl'; L = [json.loads(l) for l in open(p)]; n = 0
+    for e in L:
+        for c in e['cards']: n += bool(x := N.get(f"{e['id']}-{c['v']}")); c.update(x or {})
+    open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L); print(n, 'stories of the brainwashed are magic')
 if __name__ == '__main__':
     t, _ = ask('You write the events of a fantasy game about a company of mercenaries. They are read once on a small card, by players for whom English may be a second language.\n\n' + guide.text(), Q + '\n'.join(f"{i} | outcome: {e.get('effect') or 'the captive becomes our thrall today'} | {c['title']}: {c['text']}" for i, (e, c) in S.items()), 'medium')
     N = {x['id']: {'title': x['title'], 'text': x['text']} for x in lines(t) if x.get('id') in S}

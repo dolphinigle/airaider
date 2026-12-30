@@ -117,4 +117,5 @@ if __name__ == '__main__':
     import titles; titles.put_in()  # a men-only story never says She in its title, a women-only one never He
     import heads; heads.put_in()  # the fixed words before a minor event's title (D-1103 point 3439); last
     subprocess.run([sys.executable, 'retro_apply.py', 'apply'], check=True, stdout=subprocess.DEVNULL)  # 785 goods events give something else (D-1103 points 3979, 3984); left out until 2026-12-31, a new run lost them
+    import brainwashed; brainwashed.put_in()  # Brainwashed is a spell (D-1103 point 4045)
     subprocess.run([sys.executable, 'weights.py'], check=True, stdout=subprocess.DEVNULL)  # how likely each random event is (points 3984, 3985)
