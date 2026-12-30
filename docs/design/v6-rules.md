@@ -38,7 +38,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **New dispositions: Protector (speaks up for the other thralls, takes the blame), Snitch (tells on them), Oathbound, Repentant, Seasoned. Captured noble is now Still in charge: acts as if you were the thrall. Willing is out.** (2776, 2777, 3813)
 - **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps: None, Fewer, Default, More and Lots, for each orientation. *v5: Fixed.* (436, 3739) A change counts only for people who come later. (3847)
 - **The player can see who likes whom, on the unit’s page or in a popup of it: friends, rivals, lovers, family, and how they feel about each other: one opinion, the same both ways (3863). The model is RimWorld’s social list.** *v5: Nowhere in one place.* (3845)
-- **A captive says one line when revealed, by the personality they would have as a thrall, their main skill and their gender.** *v5: Captives are silent.* (3847, 3899)
+- **A captive says one line when revealed, by the personality they would have as a thrall, their main skill or fighting style, and their gender.** *v5: Captives are silent.* (3847, 3899, 3902)
 - **A merc has one or two archetypes, and their order matters: the first one is the dominant one.** So A × B is another person than B × A, with another name. The first gives the voice and the lines *(Claude’s reading)*. *v5: The AI picks the one that leads the voice; the order means nothing.* (3793)
 - **An event makes two people friends, rivals or lovers only when they are at least halfway there; then they are it at once.** *v5: Any two.* (3863)
 

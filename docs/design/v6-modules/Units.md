@@ -35,7 +35,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Table `Injury`:** unit, kind (arm, leg, head, face, chest), star in half stars, which of its four names, the week. Its number gives the age.
 
-**Table `Attack`,** by unit: skill, star it was dealt at, style, element, move, mods, passive, weapon's name, attack's name, improvised or not. One a person; captives have none until they are won over or enthralled: dealt then, by `ChangeStanding`, as an `Unseen` part of the step.
+**Table `Attack`,** by unit: skill, star it was dealt at, style, element, move, mods, passive, weapon's name, attack's name, improvised or not. One a person, dealt when they are made, a captive's too, as in v5 (3902).
 
 **Table `Words`,** by unit: biography, a few words on who they are, way of speaking, own instructions for pictures, the 17 look lines and four faces, 14 poses, three colours, and the lines for each moment. Each entry carries **who wrote it:** `Written` (ours), `AI`, `Player`. *The player's own are never overwritten.*
 
@@ -232,8 +232,8 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 **Standing**
 
 - **A captive becomes a thrall:** the first archetype's disposition; Perfectly trained, Gagged defiant, Gagged obedient and Seasoned only when the player picks them (3817). *An aesthete becomes Dramatic.*
-- Changing standing keeps name, look, attributes, skills, stars, XP, traits and injuries.
-- **A captive says one line when revealed,** nothing else (3847): by the disposition they would get as a thrall, main skill and gender (3899), `experiments/E-0756…/lines.json`, its expression in `voices.json` beside it. *A Defiant cook, her: that one line, on the reveal and on Who stays.*
+- Changing standing keeps name, look, attributes, skills, stars, XP, traits, fighting style, attack and injuries.
+- **A captive says one line when revealed,** nothing else (3847): by the disposition they would get as a thrall, main skill or fighting style and gender (3899, 3902), `experiments/E-0756…/lines.json`, its expression in `voices.json` beside it. *A Defiant cook, her: that one line, on the reveal and on Who stays.*
 - **The avatar** draws no wage, has +2 Morale, is never dismissed and never leaves (904, 911).
 - **Leaving:** at End week. Until then bed or cell, job and relic stay theirs (2197). Nothing is paid.
 
