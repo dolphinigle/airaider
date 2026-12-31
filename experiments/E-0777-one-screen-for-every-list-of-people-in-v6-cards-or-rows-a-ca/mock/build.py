@@ -1,11 +1,18 @@
-"""One screen for every list of people -> raw/play/. nice python3 mock/build.py [code]   'code': only the code. Nothing is drawn: people, icons and top bar are E-0776's page (so the Roster's), captives E-0723's, their figures v6's own sprites, rooms E-0691, signs E-0685."""
+"""Cards in the accepted lists -> raw/play/. nice python3 mock/build.py [code]   'code': only the code. The Roster and the captive list ARE the accepted mocks (E-0773 raw/play), only patched here: their rows, filters, right cards and foot stay as they are; mock/cards.js adds the cards. The Mail Room is E-0776's. Nothing is drawn: figures are v6's own sprites, rooms E-0691, signs E-0685."""
 import base64, glob, io, json, os, re, shutil, sys; from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/play/'; os.makedirs(O, exist_ok=True); T = lambda f: open(f).read()
-H = X('0776'); P = H + 'raw/play/'
-for f in ('art.js', 'frame.css', 'room-art.js', 'room-splash.js', 'spectral.woff2', 'memories.jpg'): shutil.copy(P + f, O + f)
-shutil.copy(H + 'raw/pics/letters-2.png', 'raw/letters-2.png'); shutil.copy(H + 'mock/room.css', O + 'room.css')
-shutil.copy(H + 'raw/play/letters-2.jpg', O + 'letters-2.jpg')
-for f in ('index.html', 'people.html', 'people.css', 'people.js'): shutil.copy('mock/' + f, O + f) if os.path.exists('mock/' + f) else None
+P, M = X('0773') + 'raw/play/', X('0776') + 'raw/play/'
+for f in ('roster-art.js', 'roster-data.js', 'captives-art.js', 'captives-data.js', 'captives-splash.js', 'conv.js', 'roster.css', 'captives.css', 'mw.woff2', 'mwi.woff2', 'sans.woff2'): shutil.copy(P + f, O + f)
+for f in ('art.js', 'art-mats.js', 'costs.js', 'ups.js', 'frame.css', 'room.css', 'room.js', 'room.html', 'room-art.js', 'room-splash.js', 'spectral.woff2', 'memories.jpg', 'letters-2.jpg'): shutil.copy(M + f, O + f)
+for f in ('index.html', 'cards.js', 'cards.css'): shutil.copy('mock/' + f, O + f)
+def patch(f, *ab):
+    s = T(P + f)
+    for a, b, n in ab: assert s.count(a) == n, (f, s.count(a), a); s = s.replace(a, b)
+    open(O + f, 'w').write(s)
+for f in ('roster', 'captives'): patch(f + '.html', ('</head>', '<link rel="stylesheet" href="cards.css"></head>', 1), (f'<script src="{f}.js">', f'<script src="cards-art.js"></script><script src="cards.js"></script><script src="{f}.js">', 1))
+KEYS = ("$('.rw[aria-pressed=true]').scrollIntoView", "$('.rw[aria-pressed=true],.pcd[aria-pressed=true]').scrollIntoView", 1)
+patch('roster.js', ('L.map(row)', 'L.map(ROWS ? row : person)', 1), ('<div class="sc">', '<div class="sc ${ROWS ? \'\' : \'cds\'}">', 1), ('<div class="sl">${HOW.map(', '<div class="sl">${tabs()}${HOW.slice(1).map(', 1), ('<div id="K">', '<div id="K" class="k-${u.t ? \'pass\' : \'form\'}">', 1), ("<button class=\"so\" data-t", "${toggle()}<button class=\"so\" data-t", 1), ('${xp(u)}</div></div></button>', '${xp(u)}${caught(u)}</div></div></button>', 1), KEYS)
+patch('captives.js', ('L.map(row)', 'L.map(ROWS ? row : captive)', 1), ('<div class="sc">', '<div class="sc ${ROWS ? \'\' : \'cds\'}">', 1), ("e.target.closest('.rw')", "e.target.closest('.rw,.pcd')", 1), ('<div id="K"><div class="sp', '<div id="K" class="k-writ"><div class="sp', 1), ("<button class=\"so\" data-t", "${toggle()}<button class=\"so\" data-t", 1), ('${stat(u)}</div></div></div><div class="bt">', '${stat(u)}${caught(u)}</div></div></div><div class="bt">', 1), KEYS)
 if 'code' in sys.argv: sys.exit()
 A = {}; slug = lambda s: s.lower().replace(' ', '-').replace("'", '-').replace('’', '-')
 def put(k, im, q=86): b = io.BytesIO(); im.save(b, 'WEBP', quality=q, method=4); A[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
@@ -25,14 +32,4 @@ for r in rooms | {'prison'}:
     if not f: print('no room', r); continue
     im = Image.open(f).convert('RGB'); im.thumbnail((900, 700), Image.LANCZOS); put('room-' + r, im, 84)
     if r != 'prison': A['sign-' + r] = 'data:image/webp;base64,' + base64.b64encode(open(f"{X('0685')}mock/play/i/s-{r}.webp", 'rb').read()).decode()
-# the captives' faces, strips, traits and buttons, under names of their own
-for k, v in re.findall(r'"([\w-]+)":\s*"(data:[^"]+)"', T(R + 'captives-art.js')):
-    if re.match(r'f\d+$', k): A['c' + k] = v
-    elif k.startswith(('ws-captive', 'tr-')) or k in ('thrall', 'merc', 'letgo', 'sell', 'gold', 'obedience', 'weeks', 'captive', 'pens'): A[k if k.startswith('ws-') else 'c-' + k] = v
-for k, v in re.findall(r'"(\d+)":\s*"data:image/\w+;base64,([^"]+)"', T(R + 'captives-splash.js')): im = Image.open(io.BytesIO(base64.b64decode(v))).convert('RGB'); im.thumbnail((700, 940), Image.LANCZOS); put('cs' + k, im, 82)
-# the painted stamps of the accepted letters: E-0776 raw/pics/letters-2.png, places found in stamps()
-W = json.load(open(X('0670') + 'where.json'))
-for k, n in {'terror': 'Company numbers / Terror', 'cards': 'Menus and layers / Paper', 'rows': 'Menus and layers / Roster', 'gold': 'Company numbers / Gold', 'cal': 'Time / Calendar', 'mem': 'Menus and layers / Memories'}.items():
-    if n not in W: print('no icon', n); continue
-    im = Image.open(f"{X('0670')}raw/cut/{W[n]}.webp").convert('RGBA'); im = im.crop(im.getbbox()); im.thumbnail((96, 96), Image.LANCZOS); put('i-' + k, im)
-open(O + 'people-art.js', 'w').write('Object.assign(window.ART??={},' + json.dumps(A) + ');\nwindow.FIG=' + json.dumps(Z) + ';window.CD=' + json.dumps(C, ensure_ascii=False) + ';\n'); print(len(A), os.path.getsize(O + 'people-art.js') >> 10, 'KB')
+open(O + 'cards-art.js', 'w').write('window.ART2=' + json.dumps(A) + ';\nwindow.FIG=' + json.dumps(Z) + ';\n'); print(len(A), os.path.getsize(O + 'cards-art.js') >> 10, 'KB')
