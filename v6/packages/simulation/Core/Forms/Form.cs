@@ -16,13 +16,14 @@ internal static class Form
         UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow,
         RespectRequiredConstructorParameters = true,
         RespectNullableAnnotations = true,
-        DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingDefault,
+        IgnoreReadOnlyProperties = true, // what a row works out itself isn't written
         Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping, // ä stays ä: these are files, no web pages
         Converters =
         {
             new JsonStringEnumConverter(JsonNamingPolicy.KebabCaseLower, allowIntegerValues: false),
             new FormOfAmount(), new FormOfShare(), new FormOfPrices(), new FormOfTold(all),
             new FormsOfKinds(all),
+            new FormsOfTables(),
             new Generic(typeof(Id<>), typeof(FormOfId<>)), new Generic(typeof(Key<>), typeof(FormOfKey<>)),
             new Generic(typeof(Role<>), typeof(FormOfRole<>), all), new Generic(typeof(Seq<>), typeof(FormOfSeq<>)),
         },

@@ -18,7 +18,7 @@ public sealed class FormTests
     [Fact]
     public void ARowOfContentIsReadAndWrittenTheSameAgain()
     {
-        const string Written = """{"key":"kitchen","price":1500,"rate":14860,"is":"at-least","needs":["farm"],"who":3,"cost":{"pays":{"gold":1500,"wood":421},"holds":{"prestige":1000}}}""";
+        const string Written = """{"key":"kitchen","price":1500,"rate":14860,"is":"at-least","needs":["farm"],"who":3,"cost":{"pays":{"gold":1500,"wood":421},"holds":{"prestige":1000}},"about":null}""";
         Row row = Read<Row>(Written);
         Assert.Equal(new(Game.KitchenDef, Amount.Of(15), new(14_860), Comparison.AtLeast, ["farm"], Game.Ann)
         {

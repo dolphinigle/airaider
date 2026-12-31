@@ -58,7 +58,7 @@ What made v5 hard to work with, and its answer here:
 | `Amount`, `Share`, `Rounding` | Whole numbers: hundredths, and hundred-thousandths. Rounding stands in one place: half away from zero, and by name the two exceptions, down to a whole (what spoils) and up to a tenth (a battle item's goods). **`Power(share, exponent)`** is here too, in whole numbers, for the few rules that need one (the best of 11.86 throws). Every other root, power or logarithm is a written-out table in content, made by the balance paper: never worked out in the game *(Claude's)* |
 | `Dice` | Thrown from the game's seed, a purpose, a subject and a count. The state keeps no dice, so no system can disturb another's. The count comes from the state (the week, the third reroll). **Test dice** are a second kind, for the success chance only (below) |
 | `Line` | A text's key and what goes into it |
-| `Save` | Writes and reads any state. No module writes code for saving; it only names its kinds of facts and effects |
+| `Save` | Writes and reads any state. No module writes code for saving; a kind of fact, effect or whom has the name of its type, in saves as in content. Texts are always sorted letter by letter, never by the computer's language (`Rules` refuses to start otherwise) |
 
 **The rules of the core:**
 
