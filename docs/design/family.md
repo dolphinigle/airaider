@@ -29,7 +29,7 @@
 
 ### The rituals of same-sex couples (points 4257 to 4272; the words are *Claude's*)
 
-Two of one people do the ritual of their people; for two peoples the writer picks one of their two, or one of those for any couple. The list with births and pictures: E-0553 `table/family/rituals.json`; the page: https://claude.ai/artifact/SGHq5hT13hw5wMnYKscZr9. Naked people are seen from behind, or something in front hides them; no sex act; the baby is only in the birth.
+Two of one people do the ritual of their people; for two peoples the writer picks one of their two, or one of those for any couple. The list with births and pictures: E-0553 `table/family/rituals.json`; the page: https://claude.ai/artifact/SGHq5hT13hw5wMnYKscZr9. Naked people are seen from behind, or something in front hides them; no sex act; the baby is only in the birth. **A ritual's picture is made to be HOT first of all** (the designer, 4273: "theyre pregnancy ritual after all between willing married couple"): the art concept starts from the two bodies and how they hold each other, then the place.
 
 | People | Ritual | How the baby comes |
 |---|---|---|
@@ -37,7 +37,7 @@ Two of one people do the ritual of their people; for two peoples the writer pick
 | Northerner | **The hot spring in the snow:** They sit in the old gods' steaming spring all night, almost naked, and hold each other close. | the baby lies beside the spring on a white fur. |
 | Westerner | **The bed of roses:** They spend the night in an enchanted castle, on a bed covered with rose petals. | in their own room stands a cradle with a curtain of roses. They draw it aside, and there is the baby. |
 | Easterner | **The shining bamboo:** The moon only blesses lovers. So they undress each other in the bamboo forest and make love under the full moon. In the morning one bamboo shines. | they cut the shining bamboo open, and the baby is inside. |
-| Southerner | **The statue on the beach:** They make love on the beach at night, under the moon, in front of the old statue of the sea goddess. The waves carry their clothes away, and the statue smiles. | the statue holds the baby in its stone arms. |
+| Southerner | **The statue on the beach:** They make love on the beach at night, under the moon, in front of the old statue of the sea goddess. The waves carry their clothes away, and the statue smiles. | the tide leaves a big clam at the statue's feet. It opens, and the baby is inside. |
 | Wolfkin | **The love bite:** Wolfkin choose their mate with a bite. They chase each other naked through the forest under the full moon, and whoever is caught gets a love bite on the neck. | a great white wolf carries a basket with the baby to our gate. |
 | Catfolk | **The temple of the goddess of love:** They make love all night in the temple of the goddess of love, as an offering to her. In the morning they lie naked on top of each other, too tired to get up. | the priestess of the temple comes to our gate with the baby. |
 | Dragonkin | **The tribute to the dragon god:** The dragon god wants a tribute of gold. They come to his altar with nothing on but gold jewels, and he makes them lay down every single piece. | the dragon god flies down to our fort and lays the baby in their arms. |
