@@ -50,7 +50,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | Command | Refused when | Costs | Back |
 |---|---|---|---|
 | `PickQuest(quest or none)` | not on the board | nothing | yes |
-| `Seat(unit, place 1 to 3)` | captive; laid up by 3 injuries (1422); about to give birth (Relations' `OffQuests`; also for Auto and `FittingSquad`); on a loan or otherwise away; no such place in this quest | nothing. They leave their job for the week, not for good | yes |
+| `Seat(unit, place 1 to 3)` | captive; laid up by 3 injuries (1422); on a loan or otherwise away; no such place in this quest | nothing. They leave their job for the week, not for good | yes |
 | `BringBack(unit)`, `MoveInSquad(unit, place)`, `ClearSquad` | not in the squad | | yes |
 | `AutoSquad` | nobody can go | nothing. Fills the empty places only | yes |
 | `Pack(unit, item, from another of the squad, or none)`: with *from*, it is taken from them and they get what this one had, in one step (2969) | Arsenal's item not unlocked; not their class; a second Map or rope (one of each a quest); the goods for the whole pack aren't there | shown in goods, taken when the squad leaves | `Unpack(unit)` |

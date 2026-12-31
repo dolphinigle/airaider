@@ -618,7 +618,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | the player names their own child (4033; `NameChild`) | on the opened birth event, under the story: two boxes with the rolled name, a die beside them; the story changes with them. Afterwards on the avatar's card, beside "grows up in ..." |
 | who retired and who was called back: until End week | the stamp RETIRES with "Stay"; in the Mail Room "Comes back next week" with "Take back"; both are small lines on End the week? |
 | on vacation | the hammock beside the name wherever they are shown (4154) |
-| pregnant, child away, off quests ([family.md](family.md)) | a line under the name on the unit's page and row, as "in a lesson, 2 weeks"; the squad picker's reason |
+| pregnant, child away ([family.md](family.md)) | a line under the name on the unit's page and row, as "in a lesson, 2 weeks" |
 
 ### D. Screens nobody has drawn
 

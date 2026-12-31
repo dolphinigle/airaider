@@ -206,7 +206,7 @@ Numbers worked out by hand from the code.
 - Test: limit 5; four mercs and three thralls with seats: 5.5, half too much; End week waits. One thrall off: 5.0. A merc of the four goes on a quest: still 5.0.
 - Too many people never stops anybody from joining (D-0839).
 
-**An expecting merc works as always;** only quests are closed to her in the last three weeks (Relations' `OffQuests`; [family.md](../family.md)). No row in `Duty`.
+**An expecting merc works and goes on quests as always** (4283; [family.md](../family.md)). No row in `Duty`.
 
 **Beds.** (manpower.ts:221; 1014) A merc needs a bed (4 a Dormitory), a thrall a cell (4 a Prison), a captive a pen (Captives counts those). Test: one Dormitory, four mercs: none free.
 
