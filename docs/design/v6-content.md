@@ -124,7 +124,7 @@ All go to `text/en/`. "Files" = how many the kind is split into.
 | Background stories | Units | 47,880 (9.4 MB) | E-0761 `final/<Background>.json` | 38 | ready |
 | Names of two archetypes | Units | 26,952 | E-0743 `names.json` | 1 | ready |
 | Captives' words at the reveal | Units | 2,668 | E-0756 `lines.json` | 1 | ready |
-| People's names | Units | 49,720; five made peoples by parts | `v5:data/names/human.json`, `generators.json` | 1 | ready |
+| People's names | Units | 52,591; five made peoples by parts | E-0418 `lists/`: the 33 files `northern-`, `western-`, `eastern-`, `southern-…-men`, `-women`, `-family`, and `generators.json` (4200; not v5's) | 1 | ready |
 | Names of attacks | Units | 6,450 first, 83,988 second words | `v5:data/pools/move-modifiers.json`, `move-actions.json` | 1 | ready |
 | Names of foes and bosses | Fight | 35,572; 3,938; 3,600 | `v5:data/pools/foe-names.json`, `boss-names.json`, `boss-descriptors.json`; Fae E-0654 `names/fae.json` | 1 | ready: Unknown's lists give way to the Fae's |
 | Epithets' names | Epithets | 572,664 (9.2 MB) | E-0714 `final/` 4 files | 4 | partly: part 7 |
@@ -257,6 +257,7 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 ```
 
 - `about` holds what the AI needs to write or draw this person again: name ("Catkin syrup brewer"), twist, kit, face, body, clothes, mark, the pose lines.
+- A human look also has `heritage`: Nordic, Slavic, European, Roman, Japanese, Chinese, Korean, Desert, Island, Tribal, Beach, Indian or Mediterranean, read from its name or face (every one has it); the person's name follows it (Units, step 16).
 - "catkin" stays in the key; the people is *Catfolk*. Group names shorten the styles (`thrall-blood`, `two-handed-heavy`): `for` and `skill` or `style` are read from E-0564's fields, never from the key. The five old groups `thrall-melee`, `-ranged`, `-magic`, `-spirit`, `-natural-weapons` fit any style of their class.
 - **Points and marks** of its 14 poses (hands, feet, held things, what glows) are written by machine: not in this row but in the picture's own data file ([v6-media.md](v6-media.md)). The form: [particles.md](particles.md) section 8.
 
