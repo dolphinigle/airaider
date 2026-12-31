@@ -57,7 +57,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B43 | **A birth or first birthday with one parent gone** has no story: both show both parents (4027, 4028) | small news lines | the step goes on without an event ([Relations](design/v6-modules/Relations.md) part 12); more stories only if the designer wants them |
 | B44 | **Events with goods or needs that no longer exist** (wands, winterwear; a need of the other side), and a "land in danger" that names no land | about 40 events | to do, with C46 |
-| B46 | **Badges and banners for what lies on the quests:** drawn are Blood Moon and Dread Fog | 5 of 7 | to draw |
+| B46 | **Badges for what lies on the quests:** all seven drawn as one set (E-0670 `conditions.py`); the banner is one plain cloth in the badge's colour, with the game's text | 7 | waits for the designer's look |
 | B47 | **Which events are meant to have no picture:** no list says | 1,548 stories, most of them small news | to settle, folder 2 |
 | B48 | **Sounds for the other sex of the recruit and captive curios** | 721 | small, any session |
 
