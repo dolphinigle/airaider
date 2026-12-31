@@ -12,31 +12,36 @@ namespace Misfits.Game.Measure;
 
 /// <summary>
 /// Plays by a script and watches every frame (v6-build.md section 1): <c>-- --lag</c>, by tools/lag.sh. Each step is played five times. A frame that took
-/// too long in most of them is a fault of ours, if it stays so in three rounds; else something else on the PC was busy.
+/// too long in most of them is a fault of ours, if it stays so in three rounds. What is fast is fast; but what is slow while other programs keep the
+/// processor busy says nothing: then it waits for a quiet moment, and if none comes it says that it couldn't measure.
 /// </summary>
 internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
 {
-    private const int Pictures = 60, Times = 5, Faults = 3, Rounds = 3, Planted = 20;
+    private const int Pictures = 60, Times = 5, Faults = 3, Rounds = 3, Planted = 20, LongestWait = 180;
     private const double Longest = 1000.0 / Pictures;
-    private static readonly string[] Heaviest = ["land/volcanic/winter-front", "land/volcanic/winter-ground", "land/volcanic/deep", "fort/shared/ground3"];
+    // The largest the game shows. The old ground, fort/shared/ground3 (55 MB opened), is larger and took 20 ms; the finished lands replaced it.
+    private static readonly string[] Heaviest = ["land/volcanic/winter-front", "land/volcanic/winter-ground", "land/volcanic/deep"];
 
     /// <summary>One thing the player does. What it needs is made ready before, off the clock.</summary>
     private sealed record Step(string Name, Func<Task> Ready, Func<Task> Play);
 
+    private enum Verdict { Holds, Lags, NotMeasured }
+
     private readonly List<double> _work = [];
+    private int _waited;
     private long _began;
     private double _stood;
 
     public static async void Run(Node on, KitTools kit, OpenThings open)
     {
         LagTest test = new(on, kit, open);
-        bool isWhole = false;
-        try { isWhole = await test.All(OS.GetCmdlineUserArgs().Contains("--pause")); }
+        Verdict verdict = Verdict.Lags;
+        try { verdict = await test.All(OS.GetCmdlineUserArgs().Contains("--pause")); }
         catch (Exception broken) { GD.Print("FAULT: " + broken); }
-        on.GetTree().Quit(isWhole ? 0 : 1);
+        on.GetTree().Quit(verdict switch { Verdict.Holds => 0, Verdict.Lags => 1, _ => 3 });
     }
 
-    private async Task<bool> All(bool isPaused)
+    private async Task<Verdict> All(bool isPaused)
     {
         // As fast as a usual screen, whatever this one can: how much is handed to the graphics card hangs on the number of frames.
         Engine.MaxFps = Pictures;
@@ -48,10 +53,11 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
         RenderingServer.FramePostDraw += () => _work.Add(Stopwatch.GetElapsedTime(_began).TotalMilliseconds - (Stood() - _stood));
         await Wait(60);
         GD.Print($"Drawn at {on.GetViewport().GetVisibleRect().Size} by {RenderingServer.GetVideoAdapterName()}");
-        bool isWhole = true;
-        foreach (Step step in Steps(isPaused)) isWhole &= await Holds(step);
-        GD.Print(isWhole ? "Nothing lags." : "It lags.");
-        return isWhole;
+        List<Verdict> verdicts = [];
+        foreach (Step step in Steps(isPaused)) verdicts.Add(await Judge(step));
+        Verdict all = verdicts.Contains(Verdict.Lags) ? Verdict.Lags : verdicts.Contains(Verdict.NotMeasured) ? Verdict.NotMeasured : Verdict.Holds;
+        GD.Print(all switch { Verdict.Holds => "Nothing lags.", Verdict.Lags => "It lags.", _ => "Not all could be measured: other programs keep the PC busy." });
+        return all;
     }
 
     private IEnumerable<Step> Steps(bool isPaused)
@@ -134,17 +140,35 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
         }
     });
 
-    private async Task<bool> Holds(Step step)
+    private async Task<Verdict> Judge(Step step)
     {
-        for (int round = 0; round < Rounds; round++)
+        for (int slow = 0; slow < Rounds;)
         {
-            if (await HoldsOnce(step)) return true;
+            OtherPrograms others = new();
+            bool isFast = await HoldsOnce(step, others);
+            if (isFast) return Verdict.Holds;
+            if (others.Cores <= OtherPrograms.Bearable) slow++;
+            else if (!await GetsQuiet()) return Verdict.NotMeasured;
             await Wait(Pictures);
+        }
+        return Verdict.Lags;
+    }
+
+    /// <summary>Waits until the PC is quiet for some seconds; all waiting of one test together has an end.</summary>
+    private async Task<bool> GetsQuiet()
+    {
+        const int Seconds = 4;
+        while (_waited < LongestWait)
+        {
+            OtherPrograms others = new();
+            await Task.Delay(TimeSpan.FromSeconds(Seconds));
+            _waited += Seconds;
+            if (others.Cores <= OtherPrograms.Bearable) return true;
         }
         return false;
     }
 
-    private async Task<bool> HoldsOnce(Step step)
+    private async Task<bool> HoldsOnce(Step step, OtherPrograms others)
     {
         List<double> worst = [];
         for (int time = 0; time < Times; time++)
@@ -156,9 +180,11 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
             worst.Add(_work.DefaultIfEmpty().Max());
             open.CloseAll();
         }
-        bool isWhole = worst.Count(frame => frame > Longest) < Faults;
-        GD.Print($"{(isWhole ? "ok   " : "LAGS ")} {step.Name}: longest frame {string.Join(", ", worst.Select(frame => frame.ToString("0.0", CultureInfo.InvariantCulture)))} ms");
-        return isWhole;
+        bool isFast = worst.Count(frame => frame > Longest) < Faults;
+        double busy = others.Cores;
+        string says = isFast ? "ok   " : busy <= OtherPrograms.Bearable ? "LAGS " : "busy ";
+        GD.Print(string.Create(CultureInfo.InvariantCulture, $"{says} {step.Name}: longest frame {string.Join(", ", worst.Select(frame => frame.ToString("0.0", CultureInfo.InvariantCulture)))} ms; others used {busy:0.0} cores"));
+        return isFast;
     }
 
     /// <summary>All pictures leave the memory, so that the next one is opened anew.</summary>

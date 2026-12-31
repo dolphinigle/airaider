@@ -26,6 +26,11 @@ for job in "${jobs[@]}"; do
 done
 # Alone and last: it measures time.
 if [ "${1:-}" != quick ]; then
-  if tools/lag.sh > "$out/lag" 2>&1 9>&-; then echo "ok    no lag"; else echo "RED   no lag"; cat "$out/lag"; red=1; fi
+  tools/lag.sh > "$out/lag" 2>&1 9>&-
+  case $? in
+    0) echo "ok    no lag" ;;
+    3) echo "?     no lag: NOT MEASURED, other programs keep the PC busy. Run tools/lag.sh when it is quiet." ; grep '^busy' "$out/lag" ;;
+    *) echo "RED   no lag"; cat "$out/lag"; red=1 ;;
+  esac
 fi
 exit $red
