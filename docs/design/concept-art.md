@@ -611,6 +611,8 @@ Of 1920 x 1080:
 
 ![The building tree](../img/concept-art/screens/build-2-building-tree.jpg)
 
+**The layout changed on 31 December (point 4168, accepted): 55 buildings.** The Mail Room and the Holiday Room stand behind the Hostel, beside the Training Hall: `screens/build-2-building-tree-layout.jpg` (the mock) has the right places; the painting above keeps the look until it is painted again (v6-todo A13).
+
 Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), tabs "Building tree" and "Built" (E-0685 `mock/play/`: places, lines and labels in `game.js` `TREE`, `LINES`, `LABEL`; what opens what in `data.js`, corrected from v5 by points 2798 and 2802).
 
 - **The sign's colour is its state** (pt 2818): built = full colour with its tier in a round seal (big Roman numeral, the tier's colour); can be built = sepia, pale like an old photograph; locked behind another building = greyscale with a padlock. A building the player can have several of (Dormitory, Prison) is in colour once one stands. The game tints one picture; no other marks, no legend (pt 2813).
