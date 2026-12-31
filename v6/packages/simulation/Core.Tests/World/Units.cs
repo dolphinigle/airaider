@@ -21,6 +21,7 @@ internal sealed class UnitsModule : Module
     {
         to.Part(Units);
         to.Fact<UnitLeft>();
+        to.Called(reading => reading.Of(Units).Keys, (reading, unit) => reading.Row(Units, unit)?.Name ?? "somebody who left");
         to.Command<Hire>((_, _) => null, (change, hire) =>
         {
             Id<Unit> id = change.NewId<Unit>();

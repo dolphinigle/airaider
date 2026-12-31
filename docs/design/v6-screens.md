@@ -549,6 +549,8 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 5. **After a command** come the facts it told, one a line, then the page again.
 6. **Numbers are rounded as on the screen;** `exact` prints them whole, for tests.
 
+**It stands since 2.7** in `apps/cli`: `Printer` (any value), `WordReader` (typed words to values; a person by name, or `Ann#3` where two are called so), `Page`, `TextGame`. **A new screen is one line in `GamePages`:** `Page.Of("unit", UnitView)`, with `.Also("Chance", …)` for a slow number. **A view gives its buttons as `Choice`s** anywhere in it: in a row they stand in the row. **A view of something that is gone is null,** and the page says so. What a thing with a number is called, its module says with `to.Called(...)`.
+
 | Exception | In the text game |
 |---|---|
 | Played scenes: leaving, mid-quest, homecoming, reveal, new tier | their facts as lines, in the order the playback would play them; `log` prints every blow |

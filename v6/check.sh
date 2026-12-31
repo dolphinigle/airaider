@@ -13,7 +13,7 @@ dotnet build Misfits.sln -v q -clp:NoSummary -m:2 9>&-
 
 jobs=()
 beside() { local name=$1; shift; ("$@" > "$out/$name" 2>&1 9>&-) & jobs+=("$!:$name"); }
-for tests in $(find packages tools -name '*.Tests.csproj' -exec basename {} .csproj \; | sort); do
+for tests in $(find packages tools apps -name '*.Tests.csproj' -exec basename {} .csproj \; | sort); do
   beside "$tests" dotnet ".build/bin/$tests/debug/Misfits.$tests.dll" -noLogo
 done
 beside "the content" dotnet .build/bin/Check/debug/Misfits.Check.dll .

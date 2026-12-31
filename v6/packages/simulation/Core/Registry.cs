@@ -23,6 +23,7 @@ public sealed class Registry
     private readonly List<IRole> _roles = [];
     private readonly Dictionary<Type, Func<Reading, Said, Said>> _said = [];
     private readonly Dictionary<string, (Type Def, Func<Reading, string, Said> Name)> _named = [];
+    private readonly Dictionary<Type, Called> _called = [];
 
     internal Registry()
     {
@@ -101,6 +102,10 @@ public sealed class Registry
     public void Named<TDef>(string kind, Func<Reading, Key<TDef>, Said> name) where TDef : class, IRow<TDef> =>
         _named.Add(kind, (typeof(TDef), (reading, key) => name(reading, new(key))));
 
+    /// <summary>What the things of this kind are called, and which there are: a person by their name, a room by its building.</summary>
+    public void Called<T>(Func<Reading, IEnumerable<Id<T>>> all, Func<Reading, Id<T>, Said> name) =>
+        _called.Add(typeof(T), new(reading => all(reading).Cast<IId>(), (reading, id) => name(reading, (Id<T>)id)));
+
     public void Condition<T>(Func<Reading, T, Cast, bool> holds) where T : Condition
     {
         Kind(typeof(T));
@@ -143,6 +148,7 @@ public sealed class Registry
     internal IRole? RoleNamed(Type kind, string name) => _roles.FirstOrDefault(role => role.Of == kind && role.Name == name);
     internal Func<Reading, Said, Said> SayerOf(Type said) => Added(_said, said, "how to say");
     internal Func<Reading, string, Said>? NamerOf(string kind) => _named.TryGetValue(kind, out var named) ? named.Name : null;
+    internal Called CalledOf(Type kind) => Added(_called, kind, "what it is called:");
     internal bool IsNamed(string kind, string key) => _named.TryGetValue(kind, out var named) && ContentOf(named.Def).Has(key);
     internal Stat? StatNamed(string name) => _stats.GetValueOrDefault(name);
     internal Type? KindNamed(string name) => _kinds.GetValueOrDefault(name);
@@ -163,5 +169,7 @@ public sealed class Registry
         return list;
     }
 }
+
+internal sealed record Called(Func<Reading, IEnumerable<IId>> All, Func<Reading, IId, Said> Name);
 
 internal sealed record CommandOf(List<Func<Reading, Command, Refusal?>> Checks, Func<Command, Step> StepOf, Func<Reading, Command, Cost> CostOf);
