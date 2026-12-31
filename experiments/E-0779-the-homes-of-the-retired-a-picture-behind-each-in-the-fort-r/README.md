@@ -23,12 +23,13 @@ The designer (D-1103 point 4197): the 43 homes get pictures in the same style as
 ## Result
 
 - **Bakery and Farm drawn, 2026-12-31** (`raw/pics/`), Haiku looked: the middle is free, no writing, no people, the place is known in both cuts, the person stands out.
-- **The designer: "a little too "far"", "very close by to the unit" (4201).** The Farm drawn again from very close: the person fills three quarters of the height, the red door and the mill wheel right beside them and cut by the edges; the door stands a step or two back and looks right for its distance (Haiku). The first Farm is kept as `farm-1-far.png`. Waits for the designer.
+- **The designer: "a little too "far"", "very close by to the unit" (4201).** The Farm drawn again from very close: the person fills three quarters of the height, the red door and the mill wheel right beside them and cut by the edges; the door stands a step or two back and looks right for its distance (Haiku). The first Farm is kept as `farm-1-far.png`. The designer: "yes much better" (4202).
+- **All 43 rows are written for the close view**; a fresh Opus reader found 8 faults, mended (things high up fall outside so close a picture). The town hall is known by big golden scales, not its clock.
 - The people look laid on (no shadow under them): the game puts a soft shadow under the sprite (*Claude's*, for v6).
 - Page, second tab: https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx#homes
 
 ## Next
 
-1. The designer looks at the close Farm. **Once they like it: the other 42 rows are rewritten for the close view** (a doorstep or a corner, not a whole village), read by a fresh reader and shown; their yes goes into `art-table.json` as `approved`.
+1. The designer looks at the 43 rewritten rows; their yes goes into `art-table.json` as `approved`.
 2. From 6 January 2027, 11:09 (Codex was at 99% on 31 December), on the designer's word: the rest, 42 drawings with the Bakery again, about a minute each.
 3. *Claude's idea, open:* the same empty picture also serves the newspaper's event of retiring, which saves 43 pictures.
