@@ -217,7 +217,7 @@ None of them is a home step.
 
 ## 12. Doesn't fit yet
 
-- **A new tier's event has no star, and the paper's size now hangs on it.** The 342 stories of a new Prestige tier have none; the family's events have theirs now (4031). *Smallest mend:* one field in those rows. Which: part 13.
+- **A new Prestige tier is an event in the paper like any other** (4075), queued, its size by its star like all. Its 342 rows have no star yet: the import gives them 4★, as a birth or wedding has *(Claude's, one number; the designer may change it)*.
 - **A goal's step may ask for "enough food before the winter".** No source says how much is enough. To be set with the goal's text.
 - **The week's tiny story of one worker (1461)** gives a mood, so it isn't Records'. If it stays, it belongs to Events. See part 13.
 
@@ -225,6 +225,6 @@ None of them is a home step.
 
 ## 13. Questions for the designer
 
-**How big a new Prestige tier stands in the paper: the designer sets it** (4030: "leave it to me"). One field in its rows; nothing waits for it. *(Settled: the family's events: return 5★, birth and wedding 4★, pregnancy and first birthday 3★, 4031.)*
+None. *(Settled: the family's events: return 5★, birth and wedding 4★, pregnancy and first birthday 3★, 4031.)*
 
 *(Settled: The week's tiny story goes: "i think just remove … nobody seems to read those", 1889.)*
