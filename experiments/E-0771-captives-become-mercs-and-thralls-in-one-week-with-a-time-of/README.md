@@ -31,8 +31,44 @@ On the page and in point 4091, with what is still Claude's. 54 goals in all, 202
 
 Accepted by the designer on 31 December 2026 (point 4099) and written into the design pages; the rule lives in `docs/design/v6-modules/Captives.md` part 10.
 
+## For the events session
+
+v6-todo B59 (point 4103). The rule in full: `docs/design/v6-modules/Captives.md` part 10.
+
+**What changed**
+
+| | Before | Now |
+|---|---|---|
+| Captive to merc | weeks of talking in the Exercise Yard (also called the Pit), by a merc with Leadership | **one week in the Training Hall,** by a merc with Leadership |
+| Captive to thrall | one week in the Exercise Yard, Intimidation | the same |
+| Afterwards | nothing | **they recover for weeks:** half of their work and of their Morale or Terror is lost at first and comes back slowly. Rare captives need longer, a good teacher makes it shorter, some traits change it |
+| Epithet Count to Ten | a wrathful person won over a 5★ captive as a merc | a wrathful person converted a 5★ captive to a merc **who needs 10 weeks or less to recover** |
+| Epithet Already Friends | none | **new:** the same by a gregarious person |
+
+**1. Fix: Count to Ten, e5640, all four stories.** They say it took weeks, one says "the Pit". Each story may stay as it is but for that:
+
+| Story | Wrong now |
+|---|---|
+| 1, The Quarrel Ended | "stayed calm for weeks" |
+| 2, Beside Her at the Oath | "It took {A} weeks of talking" |
+| 3, Quiet in the Pit | the title; "For weeks she heard him talk quietly" |
+| 4, His Letter Home | "won over by weeks of talking" |
+
+Right: one week, in the Training Hall. The row's `needs` gets the new deed. The pictures can stay if they show no Exercise Yard: look at story 3's.
+
+**2. Make: Already Friends, one main event for a merc.** An epithet's event like the others (epithets.md "For the event writer"): four stories (men only; women only; man with women; woman with men), four pictures, no reward, the first time in a game. {A} is a merc, the teacher.
+- The deed: "A gregarious person converted a 5★ captive to a merc who needs 10 weeks or less to recover."
+- What is also true: gregarious; it took one week in the Training Hall; the new merc was our captive until this week.
+- The story must work with any name, as the company gives {A} the name here.
+- It comes from Captives' fact `CaptiveWonOver` (teacher, weeks to recover).
+
+**3. Look through the finished stories** for others that tell of winning a captive over in weeks, or in the Exercise Yard or the Pit, and mend those the same way. A first word search ("won over", "win over", "the Pit" beside a captive or prisoner) over the final list found only e5640; a look at the stories with "prisoner" or "captive" and a merc who joins would settle it.
+
+**4. Propose events that make a recovery longer or shorter** (v6-todo C59; the designer: "add several events that make this period longer/shorter"). {A} is a merc or thrall who is recovering. The effect: so many weeks more or fewer. The list to the designer first, then the stories. No row in events.md's list of effects has a value for it yet; folder 3 works it out once the wanted sizes are known.
+
+**How texts about thralls sound** (point 4094): plain, saying what happens, as RimWorld does.
+
 ## Next
 
-- **Remind the designer of the events that make the recovery longer or shorter** (v6-todo C59).
-- How it looks: v6-todo A9. Names, stories, woodcuts, decorations: B58.
+- B58 (names, woodcuts, decorations) and then A9 (how it looks): folder 3.
 - Balance: `P.captives.resistance`, `winOverMult`, `slope`, `minShare` go; what a recovery costs goes into the next pass (balancer-todo).
