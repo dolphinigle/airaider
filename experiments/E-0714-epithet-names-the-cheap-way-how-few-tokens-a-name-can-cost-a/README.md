@@ -64,4 +64,4 @@ The designer: "ok go and make the epithet lines." The same two scripts, `--peopl
 - **The totals now:** 383 people (34 dispositions, 68 with the gender); `thralls.json` 93,568 names, `thralls-once.json` 8,840; 527,008 by skill in all, none missing.
 - **Checked:** no gap, no worn word, the `mend.txt` list, and a wider list of doubtful words read by eye; eight names replaced by hand (seven that could be taken in a sexual way, one that spoke of age). About 180 names read by chance.
 - `fill` also closed one gap each for the men of death seeker and curmudgeon.
-- The designer has been shown about 20 by chance and has not judged them.
+- **Accepted** on 20 shown by chance: "epithet names are good." (point 4052).
