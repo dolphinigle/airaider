@@ -16,6 +16,7 @@ SAMPLES = [('ojou-sama', 'w', 'noodle cook', 'A haughty lady who learns that coo
  ('shrinking violet', 'm', 'tax collector', 'A shy man who hates asking people for money.'),
  ('workaholic', 'w', 'blacksmith', 'A hard worker who is at the forge from morning to night.'),
  ('genki', 'w', 'innkeeper', 'A cheerful woman who runs a busy inn.')]
+KID = re.compile(r"\b(child(ren|hood)?|kids?|orphans?|cradles?|bab(y|ies)|boys?|girls?|sons?|daughters?|toddlers?|teen\w*|cubs?|puppies|kittens?|foals?|lambs?|calf|calves|chicks|mothers?)\b", re.I)
 POSE = dict(work='at the craft of their best skill, with its tools: a cook at the pot, a smith at the anvil, a leader giving orders', leisure='enjoying a hobby of their own', rest='sitting or dozing, worn out and comfortable', talk='on their feet, in the middle of a sentence', walk='walking along', celebrate='cheering, a moment of triumph', idle='standing quietly', angry='cross, telling somebody off', attack='striking with their weapon')
 def file(a): return a.replace(' ', '_').replace('/', '~')
 def lives(a):

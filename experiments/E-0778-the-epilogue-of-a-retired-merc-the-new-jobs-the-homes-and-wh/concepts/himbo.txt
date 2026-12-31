@@ -1,0 +1,126 @@
+m | Melee | low | 1 | wrestling coach @ Fighting school | A strong, cheerful man who loves teaching beginners how to wrestle. | work
+m | Melee | low | 2 | bouncer @ Tavern | A friendly bouncer who would much rather make friends than throw people out. | talk
+m | Melee | low | 3 | caravan guard @ Caravan | A happy guard who never knows where the caravan is going and doesn’t mind. | walk
+m | Melee | high | 1 | wrestling coach @ Fighting school | A famous wrestling coach who can show every hold but cannot explain any. | work
+m | Melee | high | 2 | arena champion @ Arena | A handsome champion who loves the cheering and likes everybody he fights. | celebrate
+m | Melee | high | 3 | weaponsmith @ Workshop | A great fighter who makes excellent swords because he knows how they should feel. | idle
+m | Ranged | low | 1 | trick archer @ Circus | A cheerful archer who is just happy when the crowd has fun. | attack
+m | Ranged | low | 2 | falconer @ Beast yard | A simple man who loves his falcons and talks to them all day. | talk
+m | Ranged | low | 3 | caravan guard @ Caravan | A good-hearted guard who helps everyone in the caravan with their loads. | walk
+m | Ranged | high | 1 | arena champion @ Arena | A champion archer who never gets nervous, because he never thinks about losing. | celebrate
+m | Ranged | high | 2 | trick archer @ Circus | A famous archer whom people come to see for his looks as well. | attack
+m | Ranged | high | 3 | falconer @ Beast yard | A master falconer who is patient and gentle with even the wildest birds. | idle
+m | Magic | low | 1 | furnace mage @ Workshop | A strong man who keeps the furnace hot and likes being warm. | work
+m | Magic | low | 2 | stage magician @ Circus | A happy magician who is as amazed by his magic as the audience. | celebrate
+m | Magic | low | 3 | village wizard @ Village | A kind village wizard who helps everybody, with magic or with his arms. | walk
+m | Magic | high | 1 | furnace mage @ Workshop | A brilliant fire mage who has no idea how his magic works. | work
+m | Magic | high | 2 | stage magician @ Theatre | A famous, handsome magician who enjoys every single evening on stage. | celebrate
+m | Magic | high | 3 | golem maker @ Laboratory | A great golem maker who treats his golems as good friends. | talk
+m | Spirit | low | 1 | bell ringer @ Temple | A strong man who loves ringing the big bells as loud as he can. | celebrate
+m | Spirit | low | 2 | druid @ Sacred grove | A happy druid who feels at home among the trees and hugs them. | idle
+m | Spirit | low | 3 | pilgrim @ Open road | A cheerful pilgrim who often gets lost and enjoys the walk anyway. | walk
+m | Spirit | high | 1 | cult leader @ Old ruins | A sunny man with many followers, who thinks they are all just friends. | talk
+m | Spirit | high | 2 | druid @ Sacred grove | A great druid who finds deep peace easily, because his head is empty. | rest
+m | Spirit | high | 3 | exorcist @ Graveyard | A famous exorcist who is so kind to ghosts that they leave in peace. | work
+m | Leadership | low | 1 | dock foreman @ Harbour | A foreman who carries most of the cargo himself because he likes helping. | walk
+m | Leadership | low | 2 | farm overseer @ Farm | A cheerful overseer who praises his farmhands all day long. | talk
+m | Leadership | low | 3 | ringmaster @ Circus | A loud, happy ringmaster who enjoys the show more than anyone. | work
+m | Leadership | high | 1 | arena trainer @ Arena | A great trainer whose fighters win because he believes in every one of them. | work
+m | Leadership | high | 2 | mine foreman @ Mining town | A respected foreman who always goes first when one of his miners needs help. | walk
+m | Leadership | high | 3 | ringmaster @ Circus | A famous ringmaster whose circus stays together because everyone there loves him. | celebrate
+m | Negotiation | low | 1 | flower seller @ Market | A handsome flower seller who has a kind word for every customer. | talk
+m | Negotiation | low | 2 | barkeep @ Tavern | A friendly barkeep who listens to people’s troubles without understanding much of them. | idle
+m | Negotiation | low | 3 | market trader @ Market | An honest trader who tells customers exactly what is wrong with his goods. | work
+m | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who makes every guest feel like an old friend. | talk
+m | Negotiation | high | 2 | matchmaker @ Town house | A great matchmaker who simply says out loud who likes whom. | work
+m | Negotiation | high | 3 | mine owner @ Mining town | A rich mine owner who does well because everybody trusts him. | walk
+m | Intimidation | low | 1 | bouncer @ Tavern | A huge bouncer who keeps the peace just by standing at the door. | idle
+m | Intimidation | low | 2 | gatekeeper @ Castle | A big gatekeeper who looks strict but greets everyone who comes by. | talk
+m | Intimidation | low | 3 | arena announcer @ Arena | A very loud man who loves cheering for both sides in the arena. | celebrate
+m | Intimidation | high | 1 | arena trainer @ Arena | A huge trainer who scares new fighters until they find out how nice he is. | work
+m | Intimidation | high | 2 | beast tamer @ Circus | A famous beast tamer who is never afraid, because danger doesn’t occur to him. | work
+m | Intimidation | high | 3 | mine foreman @ Mining town | A foreman with a mighty voice who only gets angry when someone is careless. | angry
+m | Roguery | low | 1 | pirate @ Ship | A cheerful pirate who likes the sea and his crew more than the robbing. | leisure
+m | Roguery | low | 2 | stage magician @ Circus | A magician who happily shows everybody how his tricks are done. | talk
+m | Roguery | low | 3 | gem hunter @ Mining town | A happy gem hunter who picks up every stone that is shiny. | walk
+m | Roguery | high | 1 | stage magician @ Circus | A master of quick hands whom nobody suspects, because he looks so simple. | work
+m | Roguery | high | 2 | pirate @ Ship | A famous pirate who is so friendly that people don’t mind being robbed. | celebrate
+m | Roguery | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who walks into every trap and laughs about it. | walk
+m | Lore | low | 1 | postmaster @ Post station | A helpful postmaster who likes bringing people their letters himself. | walk
+m | Lore | low | 2 | treasure hunter @ Old ruins | A treasure hunter who enjoys the search and is never sad to find nothing. | leisure
+m | Lore | low | 3 | archaeologist @ Old ruins | A strong man who loves digging and asks what everything is. | talk
+m | Lore | high | 1 | archaeologist @ Old ruins | A famous archaeologist who finds great things because he simply keeps digging. | celebrate
+m | Lore | high | 2 | monster scholar @ Beast yard | A monster scholar who knows so much because he makes friends with the monsters. | work
+m | Lore | high | 3 | explorer @ Ship | A great explorer who sails off happily without asking where to. | idle
+m | Doctor | low | 1 | masseur @ Hot spring | A masseur with strong hands who likes it when people feel better. | work
+m | Doctor | low | 2 | nurse @ House of healing | A sunny nurse who carries the patients around and cheers them up. | walk
+m | Doctor | low | 3 | animal doctor @ Farm | A gentle animal doctor who gets on better with cows than with books. | work
+m | Doctor | high | 1 | masseur @ Hot spring | A famous, handsome masseur whom guests travel a long way to see. | work
+m | Doctor | high | 2 | mountain rescuer @ Mountain hut | A brave rescuer who runs out to help before anyone finishes asking. | walk
+m | Doctor | high | 3 | animal doctor @ Farm | A great animal doctor who stays with a sick animal all night. | rest
+m | Alchemy | low | 1 | brewer @ Tavern | A cheerful brewer who likes making beer for his friends. | work
+m | Alchemy | low | 2 | food taster @ Castle | A happy food taster who enjoys the meals and forgets about the poison. | leisure
+m | Alchemy | low | 3 | perfume maker @ Shop | A perfume maker who honestly thinks that all his customers smell nice already. | talk
+m | Alchemy | high | 1 | winemaker @ Terraced hill | A great winemaker who can only say that his wine tastes good. | idle
+m | Alchemy | high | 2 | brewer @ Tavern | A famous brewer who gives away too much beer because he is generous. | celebrate
+m | Alchemy | high | 3 | firework maker @ Laboratory | A master firework maker who loves everything that is loud and bright. | celebrate
+m | Athletics | low | 1 | strongman @ Circus | A strongman who is delighted that lifting things is a real job. | work
+m | Athletics | low | 2 | artist’s model @ Art studio | A gorgeous model who doesn’t mind standing still and thinking of nothing. | idle
+m | Athletics | low | 3 | coconut picker @ Fishing village | A happy coconut picker who enjoys climbing in the sun all day. | walk
+m | Athletics | high | 1 | strongman @ Circus | The strongest man in the world, who is still friendly to everyone. | work
+m | Athletics | high | 2 | surfer @ Fishing village | A famous surfer who has sun, sea and no worries at all. | leisure
+m | Athletics | high | 3 | masseur @ Hot spring | A mighty masseur who had to learn to use less of his strength. | talk
+m | Survival | low | 1 | fisher @ Fishing village | A fisherman who is happy to sit by the water with an empty head. | rest
+m | Survival | low | 2 | mountain guide @ Mountain hut | A friendly guide who ends up carrying everyone’s bags up the mountain. | walk
+m | Survival | low | 3 | reindeer herder @ Nomad camp | A cheerful herder who likes his reindeer and never feels the cold. | idle
+m | Survival | high | 1 | griffin keeper @ Beast yard | A great griffin keeper who trusts his griffins completely, and they trust him. | talk
+m | Survival | high | 2 | mountain guide @ Mountain hut | A famous guide who never leaves anyone behind on the mountain. | walk
+m | Survival | high | 3 | monster hunter @ Village | A famous monster hunter who does it because people need help. | attack
+m | Nature | low | 1 | coconut picker @ Fishing village | A simple man who picks coconuts and shares them with the whole village. | talk
+m | Nature | low | 2 | miller @ Farm | A strong miller who likes carrying the heavy sacks for the farmers. | walk
+m | Nature | low | 3 | flower seller @ Market | A flower seller who gives flowers to anyone who looks sad. | idle
+m | Nature | high | 1 | gardener @ Manor | A great gardener who doesn’t know the names of his flowers but loves them. | work
+m | Nature | high | 2 | falconer @ Beast yard | A famous falconer who is happiest outside, watching his birds fly. | leisure
+m | Nature | high | 3 | winemaker @ Terraced hill | A great winemaker who enjoys the harvest and the feast that comes after. | celebrate
+m | Animal Handling | low | 1 | farrier @ Ranch | A strong, gentle farrier who holds the horses’ legs without any trouble. | work
+m | Animal Handling | low | 2 | cattle breeder @ Farm | A happy cattle breeder who is proud of his big, strong bulls. | idle
+m | Animal Handling | low | 3 | dog trainer @ Village | A playful dog trainer who has as much fun as the dogs. | leisure
+m | Animal Handling | high | 1 | beast tamer @ Circus | A famous beast tamer who tames wild beasts by being nice to them. | work
+m | Animal Handling | high | 2 | dog trainer @ Village | A great dog trainer who understands dogs because he is much like them. | work
+m | Animal Handling | high | 3 | riding teacher @ Ranch | A famous riding teacher whose cheerful praise takes away his students’ fear. | talk
+m | Cooking | low | 1 | bath keeper @ Hot spring | A cheerful bath keeper who likes a place where nobody needs a shirt. | idle
+m | Cooking | low | 2 | baker @ Bakery | A strong baker who enjoys kneading dough and feeding people. | work
+m | Cooking | low | 3 | barkeep @ Tavern | A kind barkeep who cooks for his guests and often forgets the bill. | talk
+m | Cooking | high | 1 | baker @ Bakery | A master baker who loves giving people bread to make them happy. | work
+m | Cooking | high | 2 | ship’s cook @ Ship | A great ship’s cook who keeps the whole crew full and cheerful. | work
+m | Cooking | high | 3 | cake maker @ Bakery | A famous cake maker with big hands who makes very delicate cakes. | celebrate
+m | Mining | low | 1 | quarry worker @ Mining town | A strong man who likes breaking big stones into small ones. | work
+m | Mining | low | 2 | builder @ Village | A helpful builder who starts working before he knows what they are building. | walk
+m | Mining | low | 3 | miner @ Mining town | A cheerful miner who keeps up everyone’s spirits down in the dark. | talk
+m | Mining | high | 1 | tunnel builder @ Mining town | A great tunnel builder who digs very well once someone points the way. | work
+m | Mining | high | 2 | stonemason @ Workshop | A master stonemason who works hard all day and sleeps very well. | rest
+m | Mining | high | 3 | sculptor @ Art studio | A famous sculptor who has no idea what people see in his statues. | idle
+m | Smithing | low | 1 | blacksmith @ Village | A village blacksmith who repairs things for everyone and enjoys the company. | work
+m | Smithing | low | 2 | farrier @ Ranch | A cheerful farrier who tells every horse how beautiful it is. | talk
+m | Smithing | low | 3 | nail and horseshoe maker @ Village | A simple man who is content to make the same nails every day. | work
+m | Smithing | high | 1 | blacksmith @ Workshop | A famous blacksmith who is strong, tireless and glad to be asked for anything. | work
+m | Smithing | high | 2 | furnace mage @ Workshop | A great furnace mage who gladly does the hot work nobody else can stand. | idle
+m | Smithing | high | 3 | bell founder @ Workshop | A master bell founder who likes his bells big and loud. | celebrate
+m | Crafting | low | 1 | builder @ Village | A good builder who is glad when his neighbours have a solid roof. | work
+m | Crafting | low | 2 | boat builder @ Fishing village | A boat builder who likes trying out the boats as much as building them. | leisure
+m | Crafting | low | 3 | carpenter @ Village | A friendly carpenter who sometimes breaks things because he is too strong. | work
+m | Crafting | high | 1 | carpenter @ Village | A great carpenter who stays in a small village because his friends live there. | talk
+m | Crafting | high | 2 | stonemason @ Workshop | A master stonemason who lifts the heavy blocks by himself and enjoys it. | work
+m | Crafting | high | 3 | toymaker @ Shop | A famous toymaker who loves playing with the toys he makes. | leisure
+m | Tailoring | low | 1 | flag and sail maker @ Harbour | A strong man who sews heavy sails and likes watching the ships leave. | idle
+m | Tailoring | low | 2 | net mender @ Fishing village | A net mender who enjoys quiet, easy work in the sun with his friends. | work
+m | Tailoring | low | 3 | tailor @ Shop | A cheerful tailor who makes good shirts but never wears one himself. | work
+m | Tailoring | high | 1 | flag and sail maker @ Fishing village | A famous sail maker who is proud that his sails bring people home safely. | work
+m | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who loves the plays but never follows the story. | celebrate
+m | Tailoring | high | 3 | dressmaker to the rich @ Shop | A famous dressmaker whose rich customers love his honest compliments. | talk
+m | Artistry | low | 1 | artist’s model @ Art studio | A handsome model who is happy to be useful just by being looked at. | idle
+m | Artistry | low | 2 | clown @ Circus | A happy clown who laughs along even when he doesn’t get the joke. | work
+m | Artistry | low | 3 | dancer @ Theatre | A big, cheerful dancer who forgets the steps and keeps on dancing. | work
+m | Artistry | high | 1 | juggler @ Circus | A great juggler who does it best when he doesn’t think. | work
+m | Artistry | high | 2 | dancer @ Theatre | A famous dancer who is beautiful to watch and lifts his partners with ease. | work
+m | Artistry | high | 3 | sculptor @ Art studio | A great sculptor who makes statues of his friends because he likes them. | work
