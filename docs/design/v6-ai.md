@@ -27,12 +27,13 @@
 | **Recruit's card** | who somebody is: past, archetypes, life story, greeting, first lines | somebody is made, unseen; the three of the start, words only; a child of ours comes home | Units | the rolled picks; the stories of [prompts.md](prompts.md) 4d; the archetype's lines (E-0684) | Names and descriptions | yes, in Units | 6 s, 17 s |
 | **Attack** | the move, the weapon's and the attack's name | an attack is dealt | Units | the first pick; the written names (E-0479; 3596) | Names and descriptions | yes, in Units | 3 s, 19 s |
 | **Thrall's words** | way of speaking, greeting, lines | making a thrall is decided; the disposition changes | Units | the disposition's lines (E-0684) | What your people say | yes, in Units | 3 s, 7 s |
-| **On the quest, before** and **after** | talk at each room; names of foes and boss | the squad leaves | Quests | lines by archetype and moment (E-0684); written foe names | Quest stories | as long as the quest is shown | 6 s, 12 s (v5: both in one call; v6 sends two) |
-| **Comments of the week** | up to four remarks | the week is worked out | Records | the archetype's lines | What your people say | as long as the week's page can be opened | 4 s, 10 s |
+| **On the quest** | all talk, before and after each room and at the end; names of foes and boss: one call | the week is worked out | Quests | lines by archetype and moment (E-0684); written foe names | Quest stories | as long as the quest is shown | 6 s, 12 s |
+| **Comments of the week** | all in one call: up to four remarks in the report, two under the newspaper's small news, one on the year | the week is worked out | Records | the archetype's lines | What your people say | as long as the week's page can be opened | 4 s, 10 s |
 | **An event told** | title, text and a comment that fit its people | the event is chosen | Events | the event's own story (E-0553) | Quest stories | as long as its paper can be opened | 3 s, 4 s |
 | **An epithet's name** | one to four words | it is earned, once a week | Epithets | written names (E-0714) | Names and descriptions | yes, in Epithets | 2 s, 4 s |
 | **A new Prestige tier** | what 5 to 8 mercs say at the new painting (2764, 2768) | a tier is reached for the first time | Prestige | the archetype's lines for each tier (E-0684, group "prestige") | What your people say | until the celebration was seen | not measured |
 
+- **One call for all that belongs together** (4218): one quest, one week's comments, one event with its comment, one person. A new use first asks whether it fits into one of these calls; it gets its own only when it has nothing to do with them (1889).
 - **One switch for each group of uses, three in all,** as on the accepted page (FT-086, 3476).
 - **Every other line in the game is the written one,** with the AI on too. *(Claude's reading: Asks lists no other kind. The lines a merc's card or a thrall's words bring stand in place of the archetype's for those moments.)*
 - **Before Begin nothing is asked** (2902).
@@ -62,8 +63,8 @@ v5's requests: `v5/src/engine/text/ai.ts`, `v5/src/ai/prompts/`, `v5/server/`.
 |---|---|---|
 | `recruit` | kept; without the goods for the room and what they are for: the game deals those | [Asks](v6-modules/Asks.md); [Needs](v6-modules/Needs.md) part 11 *(Claude's)* |
 | `abilities` | kept: Attack | Asks |
-| `run` | kept: On the quest, before and after | Asks |
-| `report` | kept: Comments of the week | Asks; 2146, 2166 |
+| `run` | kept: On the quest, one call | Asks |
+| `report` | kept: Comments of the week, the paper's too | Asks; 2146, 2166 |
 | `event` | kept: An event told | 1484, 1889; the general line of every new event is made for it ([events.md](events.md), Phase 1) |
 | `epithet`, `thrall` | kept | Asks |
 | `quest` (titles, hooks) | gone: 7,740 written texts, E-0683 | 2598; Quests part 11 |
@@ -440,7 +441,7 @@ The refusals fall on 9 to 12 and 15 December. They were free. But if Medium stil
 
 ### To measure
 
-1. Every text with v6's recipes on Luna; the quest's two halves as two calls; the Prestige tier's lines.
+1. Every text with v6's recipes on Luna; the Prestige tier's lines.
 2. The three rows of a sheet read by Luna: the questions were only ever tried on Haiku (unit-redraw.md section 5; E-0759).
 3. The sounds on Luna: the ten people of E-0758 `ten.py` (sound.md).
 4. How often each quality refuses, twenty looks each.

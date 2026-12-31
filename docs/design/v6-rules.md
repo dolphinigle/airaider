@@ -135,6 +135,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 - **The game is whole without the AI: everything the AI would write also exists written beforehand.** *v5: It plays without the AI, on short stock lines.* (893, 2769)
 - **The AI is paid with AI credit, bought in packs of $5, $10, $20, $40 and $100. The player can’t use a key of their own.** (3479)
+- **One call writes everything that belongs together, as in v5:** a quest's whole talk, before and after each room; all comments of a week, the report's and the newspaper's small news'. An event's title, text and comment are one call, a person's whole card another. What has nothing to do with each other gets its own call (an epithet). (4218; 765, 1889)
 - **Every spoken line has an expression, which picks the short sound the speaker makes (and the face and the pose, *Claude's*). Lines written beforehand got theirs from Haiku; when the AI writes a line in the game, it gives the expression with it.** *v5: The face picks the sound.* (3879)
 - **Where several people comment (the paper, the week's report), every comment shows from the start, and each time you open it one of them at random speaks: their face moves while their sound plays.** (3890, 3894) **In quests and other conversations one speaks at a time, seen large, their bubble popping out.** (3891)
 - **The AI's uses have three switches in the settings: quest stories, what your people say, names and descriptions.** What the player asks for by a button (a look, a voice) needs none. (3476; FT-086)
