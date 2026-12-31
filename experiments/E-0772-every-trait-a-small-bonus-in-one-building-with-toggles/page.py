@@ -11,7 +11,7 @@ def row(b):
 rows=''.join(f'<h3>{c}</h3>'+''.join(row(b) for b in ks.split()) for c,ks in CAT)
 share=lambda g_,t:S['have'].get(f'{g_}|{t.split(",")[0]}',0)
 groups=''
-note={'Background':'Everybody has exactly one. Today a background does nothing.','Personality':'Everybody has one to three. One that raises an attribute always helps in a building that uses that attribute. Every production building has one or two.','Mood':'Three people in ten have one.','Mark':'Two people in five have one.'}
+note={'Background':'Everybody has exactly one. Today a background does nothing.','Personality':'Everybody has one to three. One that raises an attribute always helps in a building that uses that attribute. The 24 stand in 24 different buildings.','Mood':'Three people in ten have one.','Mark':'Two people in five have one.'}
 for g_ in dict.fromkeys(t[0] for t in T):
     X=[t for t in T if t[0]==g_]; now=any(t[4] for t in X)
     groups+=f'<h3>{g_} ({len(X)})</h3><p>{note[g_]}</p><table class=stack><thead><tr><th>Trait<th>+10% work in<th>Why{"<th>What it does today" if now else ""}<th>People who have it</thead><tbody>'+''.join(f'<tr><td><b>{e(t[1])}</b><td>{e(B[t[2]][0])}<td>{e(t[3])}{"<td>"+e(t[4]) if now else ""}<td>{pc(share(*t[:2]))}' for t in X)+'</table>'
@@ -32,7 +32,7 @@ table{{width:100%;border-collapse:collapse}}th{{text-align:start;font-size:14px;
 @media(max-width:700px){{.k{{grid-template-columns:repeat(2,minmax(0,1fr))}}.r{{grid-template-columns:minmax(0,1fr) 120px}}.r .ch{{grid-row:2;grid-column:1/-1}}}}
 @media(max-width:600px){{.stack thead{{display:none}}.stack tr{{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}}.stack td,.stack td:nth-child(n){{display:flow-root;width:auto;border:0;padding:3px 0;padding-inline-start:9em}}.stack td::before{{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;color:var(--soft)}}}}
 </style></head><body>
-<header><h1>Every trait helps in one building</h1><p>First suggestion: a trait gives its owner +10% on their own work in one building that fits it. A Patient merc works better on the Farm. Several fitting traits add up. It works for mercs and thralls alike.</p>
+<header><h1>Every trait helps in one building</h1><p>First suggestion: a trait gives its owner +10% on their own work in one building that fits it. A Quiet merc works better in the Reading Room. Several fitting traits add up. It works for mercs and thralls alike.</p>
 <div class=k><div><b>{len(T)}</b>traits with a bonus</div><div><b>32 of 32</b>buildings covered, by {min(K)} to {max(K)} traits each</div><div><b>{S["somewhere"]*100:.0f}%</b>of people have a bonus in a building they have the skill for</div><div><b>+{A["avg"]:.1f}%</b>work on average, if you never look at it</div></div></header>
 <main><h2>The buildings with toggles, and who works better there</h2>
 <p class=key><span class=c>Filled</span> is who they are: personality, mood, mark. <span>Outlined</span> is their background, what they were before. The bar shows how many of the people who have the skill for the building also have a bonus there.</p>

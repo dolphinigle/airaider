@@ -16,32 +16,32 @@ def g(name, text):
     for l in text.strip().split('\n'):
         t, b, why, *now = [x.strip() for x in l.split('|')]; assert b in B, l; T.append((name, t, b, why, now[0] if now else ''))
 g('Personality','''
-Brave|quarry|First into the dark tunnel.|STR +1, DEX −1
-Craven|hunter|Hears every twig snap.|DEX +1, STR −1
+Brave|arena|Never steps back in front of a crowd.|STR +1, DEX −1
+Craven|guard|Hears every footstep in the dark.|DEX +1, STR −1
 Calm|cook|Stays calm when ten pots boil over.|CON +1, STR −1
-Wrathful|smithy|Takes it out on the anvil.|STR +1, CON −1
+Wrathful|whip|Puts their temper to use.|STR +1, CON −1
 Humble|farm|No job is too muddy.|CON +1, CHA −1
 Proud|studio|Signs every piece.|CHA +1, CON −1
-Patient|farm|Never digs up a seed to look at it.|CON +1, DEX −1
-Reckless|wood|Saws fast, and still has ten fingers.|DEX +1, CON −1
-Gregarious|studio|Paints everybody they meet.|CHA +1, INT −1
-Quiet|mage|Can study one spell all day.|INT +1, CHA −1
-Kind|pasture|Animals trust them.|CHA +1, STR −1
-Cruel|smithy|Likes to make things that hurt.|STR +1, CHA −1
-Stubborn|quarry|The rock gives up first.|STR +1, INT −1
+Patient|garden|Can wait years for a tree.|CON +1, DEX −1
+Reckless|dock|First up the mast in a storm.|DEX +1, CON −1
+Gregarious|guild|Knows everybody by name.|CHA +1, INT −1
+Quiet|library|Never has to be told to whisper.|INT +1, CHA −1
+Kind|pens|Animals trust them.|CHA +1, STR −1
+Cruel|torture|Enjoys the work.|STR +1, CHA −1
+Stubborn|obey|Never gives in first.|STR +1, INT −1
 Fickle|alchemy|Always wants to try something new.|INT +1, STR −1
 Zealous|yard|Works until they drop.|CON +1, INT −1
 Cynical|herbs|Believes in no cure they haven’t tested.|INT +1, CON −1
-Chaste|scribe|Nothing distracts them from the page.|INT +1, DEX −1
-Lustful|sewing|Knows what looks good on a body.|DEX +1, INT −1
-Honest|shrine|Means every prayer.|CHA +1, DEX −1
-Deceitful|brew|Nobody knows what is really in the barrel.|DEX +1, CHA −1
+Chaste|mage|Nothing distracts them from a spell.|INT +1, DEX −1
+Lustful|parlor|Flirts with every guest.|DEX +1, INT −1
+Honest|envoy|Factions can trust what they say.|CHA +1, DEX −1
+Deceitful|sewing|Hides every bad seam.|DEX +1, CHA −1
 Temperate|brew|Doesn’t drink the stock.|wage −20%, squad’s quest gold −5%
-Greedy|alchemy|Is still trying to make gold.|wage +20%, squad’s quest gold +5%
-Diligent|sewing|Never skips a stitch.|+10% work everywhere, Morale −1
+Greedy|museum|Can smell buried treasure.|wage +20%, squad’s quest gold +5%
+Diligent|armory|Oils every blade, every day.|+10% work everywhere, Morale −1
 Lazy|pasture|The animals do most of the work.|−10% work everywhere, Morale +1''')
 g('Mood','''
-Depressive|studio|Paints beautiful, sad pictures.|Morale −2
+Depressive|smithy|The hammer drowns out everything else.|Morale −2
 Pessimist|wood|Measures everything three times.|Morale −1
 Optimist|hunter|Sure that something is in the next trap.|Morale +1
 Sanguine|shrine|Gives everybody hope.|Morale +2''')
@@ -91,10 +91,10 @@ NONE = [('Body','Strong, Weak, Tough, Frail, Nimble, Clumsy, Clever, Dim, Handso
 FIGHT = ['Melee','Ranged','Magic','Spirit']
 ATTR = {**dict.fromkeys(['Melee','Mining','Intimidation','Smithing'],'STR'),**dict.fromkeys(['Ranged','Crafting','Tailoring','Survival','Roguery'],'DEX'),**dict.fromkeys(['Magic','Lore','Doctor','Alchemy'],'INT'),**dict.fromkeys(['Spirit','Artistry','Negotiation','Leadership','Animal Handling'],'CHA'),**dict.fromkeys(['Nature','Athletics','Cooking'],'CON')}
 PROD = [b for c, ks in CAT if c in ('Gatherers', 'Workshops') for b in ks.split()]
-# the designer, 2026-12-31: a personality's building always uses the attribute it raises; the personalities are spread across the production buildings (one or two each)
+# the designer, 2026-12-31: a personality's building always uses the attribute it raises; the personalities are spread across ALL buildings with toggles, never two in one
 for g_, t, b, w, now in T:
     if g_ == 'Personality':
         a = ATTR.get(B[b][3]); up = [x[:3] for x in now.split(', ') if x[3:5] == ' +' and x[:3].isupper()]
-        assert b in PROD and (not up or a in up), (t, B[b][0], a, now)
-for b in PROD: assert 1 <= sum(t[2] == b and t[0] == 'Personality' for t in T) <= 2, b
+        assert not up or a in up, (t, B[b][0], a, now)
+for b in B: assert sum(t[2] == b and t[0] == 'Personality' for t in T) <= 1 and sum(t[2] == b for t in T) >= 2, b
 for b in B: assert any(t[2] == b and t[0] == 'Background' for t in T), b

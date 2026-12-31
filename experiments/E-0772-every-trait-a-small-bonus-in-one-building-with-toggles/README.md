@@ -19,15 +19,15 @@ The designer, 2026-12-31: "i think we should give each trait a minor bonus effec
 - `traits.py`: the one source. The 32 buildings with toggles (points 2562, 2564: the Thrall Exercise Yard is left out, as for relics) and 68 traits (115 at first; race and fighting style are out by point 4090, body traits by 4097), each with its building, why, and what it does today.
 - The bonus is on the holder's own work (`UnitWork`, as a relic's building effect and Diligent), bonuses add up, mercs and thralls alike. *Claude's.*
 - Without one: race, fighting style (4090), body traits (4097), orientation, the avatar trait. Body type is no trait (3938).
-- A personality trait that raises an attribute stands in a building whose job uses it (point 4092), and all 24 in the 16 production buildings, one or two in each (4097); `traits.py` checks both.
+- A personality trait that raises an attribute stands in a building whose job uses it (point 4092), and the 24 stand in 24 different buildings of the 32 (4098, not only production as 4097 said); `traits.py` checks both.
 - `python3 -B sim.py 200000` (about 20 s, seed 7): people rolled by [Units.md](../../docs/design/v6-modules/Units.md) part 10, backgrounds from [backgrounds.md](../../docs/design/backgrounds.md) -> `stats.json`. The four fighting skills evenly.
 - `python3 -B page.py` -> `page/index.html`; `node look.mjs` through E-0674 `heavy.sh`. Page: https://claude.ai/artifact/63HspHNw9PmhqRKzogqM1b
 
 ## Result
 
-- 32 of 32 buildings, by 1 to 4 traits each; every one by a background.
-- Production buildings: of those with the skill 22% have a bonus there, +2.3% work on average, +5.6% with the best fitting of three. All others: 12%, +1.2%, +2.3%.
-- All together: 69% of people have a bonus in a building they have the skill for; 16%, +1.7%, +3.9%. Lowest: Dock 1%, Exhibit Room and Weapon Room 2% (their background rarely has the skill). Highest: Alchemy Lab 34%.
+- 32 of 32 buildings, by 2 or 3 traits each: 30 by a background and a trait of personality, mood or mark (some two backgrounds), the Quarry and the Scribe's Room by two backgrounds.
+- 69% of people have a bonus in a building they have the skill for. Of those with the skill for a building 16% have one there: from 9% (Dock) to 28% (Alchemy Lab), most 13 to 16%.
+- Average +1.7% work (production buildings 1.6, the others 1.7); the best fitting of three people +4.1%; +20% or more: 0.6%.
 - The first round, with race and style: 81%, 23%, +2.5%, +5.9%.
 
 ## Verdict
