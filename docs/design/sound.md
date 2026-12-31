@@ -131,7 +131,7 @@ Each thing is asked once, for all its sounds together.
 | Kind | Pool | How many | What Opus says for each | Today |
 |---|---|---|---|---|
 | **Mercs and thralls** | effects; leisure is ambience | 6,212 | the attack (its layers) and the work; how loud each of the two is: soft, normal or loud (point 3930); leisure is ambience, mostly quiet (a flute, a toy water wheel); every other picture has none (point 3929); nothing for a blow on them (point 3947) | a word from a closed list of 45 (E-0738) |
-| **Enemies** | effects | 4,608 | the attack; what they are made of when struck; what kind of cry | words from closed lists; still to make: a cry and a fall for each of the 21 kinds |
+| **Enemies** | effects | 4,608 | the attack; what they are made of when struck; what kind of cry | words from closed lists; a cry and a fall for each kind, done |
 | **Envoys** | effects | 72 | as mercs | closed list |
 | **Curios** | both: waiting is ambience, the rest effects | 4,680 with 9,393 actions | what it sounds like while it waits, if anything; each skill's work on it; how it gives way; how it goes wrong; what is heard afterwards | v5's curios only, 16 materials and 20 actions |
 | **Quest rooms** | ambience; the step is an effect | 4,320 | a step on its ground; up to 3 things heard in it | v5's rooms only |
@@ -421,7 +421,7 @@ Each unit sounds like **its own look**, so two enemies of one type can differ. A
 
 | Moment | Sound |
 |---|---|
-| The fight opens | one enemy, once: the first one's battle cry, or the boss's threat in its place ([voices.md](voices.md) section 11); creatures `voice-<voice>-cry` |
+| The fight opens | one enemy, once: `cry/<kind>` of the first one, or of the boss in its fight (points 4116, 4120) |
 | A close blow | `swing-<weapon>` 0.16 to 0.2 s before it lands: a whoosh is loudest about 0.1 s in, so it peaks just before the blow |
 | A shot or throw | `swing-<weapon>` as it leaves |
 | A spell | `cast-<element>` as it leaves |
@@ -430,7 +430,7 @@ Each unit sounds like **its own look**, so two enemies of one type can differ. A
 | It does nothing (immune) | silence |
 | A critical hit | `crit` over the landing |
 | A heavy hit on an enemy | *in v6 nothing more* (point 4101): the weapon and the body are enough |
-| An enemy falls, from a blow or from poison | once the blow's freeze is over: the fall of its kind, a sound effect shared by all of that kind, never words (point 4101; to make, today `voice-<voice>-hurt` at pitch × 0.86), and the body once more (volume 0.8, pitch × 0.9). A boss adds `boss-death` |
+| An enemy falls, from a blow or from poison | once the blow's freeze is over: `fall/<kind>` (point 4120), and the body once more (volume 0.8, pitch × 0.9). A boss adds `boss-death` |
 | A merc falls | `merc-downed` |
 | Help and harm | `heal`, `ward`, `buff`, `debuff-weaken`, `debuff-stun`, `debuff-mark`, `debuff-poison` (any harm over time) as the blow leaves them. A move that heals or shields sounds only when it struck nobody. A battle item plays `heal`, `buff`, `ward` or `bomb` |
 | A thrown weapon on several enemies | `bomb` in place of its landing |
@@ -441,10 +441,10 @@ Each unit sounds like **its own look**, so two enemies of one type can differ. A
 - **Force is volume:** a big blow lands at 1, a medium one at 0.85, a small one at 0.7. **Big** (also what "heavy" and "big move" mean here): it takes 30% of the struck unit's full HP, or is a critical hit on a weakness, or kills an elite, the boss or the last enemy. **Medium:** 15%, a critical hit, a weakness, any other kill, a boss's blow, or a rule that fires. **Small:** the rest.
 - **Bigger is lower:** the pitch of a unit's weapon, body and voice is × (180 / height in cm) ^ 0.6, kept between 0.72 and 1.25.
 - **Mercs keep their own recorded voice:** `hurt` on half the blows that reach them (never a miss), `attack` on three in ten of their own blows. A blow on several counts its first target only.
-- **Enemies that are men or women** open the fight with their type's own voice (B36) and fall with a wordless cry shared by all (point 4101). Until these are recorded they borrow a merc's (`attack`, `hurt`).
+- **An enemy's kind of cry** is the word `cry` in E-0758 `sounds/enemies.json` (21 kinds). Without one it is a person: `man` or `woman`; but orc men and ogres `brute`, goblins, kobolds, redcaps and pixies `imp` *(Claude's)*. The recordings: assets `v6/sound/cry` and `fall`, made by E-0758 `recipes.py` (`CRIES`) and `cries.py`.
 - **What counts as a spell** is the attack as drawn, not the class: a focus (staff, orb, book) always casts, so do a cast with bare hands or through a held weapon, and a breath. A caster who shoots a bow or throws plays that weapon.
 - **When the attack is plainly another weapon** the drawn weapon's shape decides: a far-reaching word (bow, crossbow, gun, throw, flask, net) on a close blow, a close one on a shot (song and machine can be both), or `spell` on a plain blow. Shapes to words: blade → blade, haft → blunt, point → spear, flexible → whip, launcher → bow, thrown → throw, shield → slam, unarmed → fists, natural → claws, companion → bite, focus → blunt. The same map serves a unit with no word.
-- **No body word:** the enemy type's material, else flesh. **No voice word:** `kill` as it falls (`boss-death` for the boss), and as the fight opens `cry-man` for a type that is people, `cry-monster` for any other.
+- **No body word:** the enemy type's material, else flesh.
 
 ## Recorded voices
 

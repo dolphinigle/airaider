@@ -32,6 +32,8 @@ Point 4082: list what is left of the voices, put it into the core document, show
 
 - **The table of 58 with words: rejected (point 4116).** Cries without words instead; `cries.py` made 8 in voices already there, `cpage.py` puts them beside 8 library recordings (orc, troll, demon and warrior packs already on the disk) on the same page.
 
+- **Sound effects chosen (point 4120).** The enemies' cries and falls are E-0758's now (`recipes.py` `CRIES`, `cries.py`): 46 sounds, 74 recordings. `enemies.txt`, `etable.py`, `epage.py` and the enemy part of `record.py` and `ogg.py` stay as the rejected try.
+
 ## Next
 
-The designer's word on Gemini or sound effects for the enemies' cries -> the envoys: Haiku over the 6,300 lines, one faction as a pilot.
+The envoys: Haiku over the 6,300 lines, one faction as a pilot.
