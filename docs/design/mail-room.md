@@ -32,7 +32,7 @@
 ## For the builder *(Claude's)*
 
 - Until End week a retirement can be taken back, as a dismissal can (2197). The avatar never retires.
-- While retired they use nothing: no bed, needs, wage, manpower, no place in events or counts. Their person and all rows that belong to them are kept. **Relations drops a leaver's pairs today; for a retired merc it must keep them.** Cutting contact is then an ordinary leaving.
+- While retired they use nothing: no bed, needs, wage, manpower, no place in events or counts (events may tell of "a retired friend" who writes, never by name: 4164). Their person and all rows that belong to them are kept. **Relations drops a leaver's pairs today; for a retired merc it must keep them.** Cutting contact is then an ordinary leaving.
 - For those who stay it feels as a dismissal does today. A child on the way goes along with the parent, as today.
 - Nobody works in the building, and it has no toggles.
 
@@ -42,6 +42,7 @@
 |---|---|
 | Its place in the plan of v6 | folder 1, in 2.0: the building (Fort), retire, call back, cut contact (Units), pairs kept (Relations), the mood and the first Morale (Needs), who counts as new (Events), the first date and the return (Records), the screen, the two buttons, the "They're back!" moment (Views) |
 | Balance | on paper: price of the building and its tiers, cheap at tier 1; Prestige held; what tiers 5 and 6 give, with FT-072 |
+| Its events (4164) | written: built 1, random 4. **Its six tier-ups wait for the names and the look of tiers 2 to 4** (folder 2). Letters and visits of the retired: probably one for each home, once the list of homes stands |
 | Concepts, one sentence a tier | in E-0648 `tiers.txt`, shown to the designer first ([place-art.md](place-art.md)) |
 | Pictures | the room at tiers 1 to 4, its two woodcuts, its icon, the mood's icon if moods have one |
 | Texts | the epilogues (B60); what the building is; what a merc says when they retire and when they come back |

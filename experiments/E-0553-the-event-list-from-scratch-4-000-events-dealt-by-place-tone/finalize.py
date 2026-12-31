@@ -123,5 +123,6 @@ if __name__ == '__main__':
     import late_in; late_in.put_in()  # the first-win stories and the avatar's two (D-1103 point 3964)
     import disasters_in; disasters_in.put_in()  # the 69 big disasters take a whole need's or building's goods (D-1103 point 4084)
     import pairs_in; pairs_in.put_in()  # the 215 small pair events, e7873 to e8087 (D-1103 point 4136)
+    import rooms_in; rooms_in.put_in()  # the Holiday Room's and the Mail Room's events, e8088 on (D-1103 point 4164)
     import poses; poses.put_in()  # every named person has a sprite pose (D-1103 point 4080)
     subprocess.run([sys.executable, 'weights.py'], check=True, stdout=subprocess.DEVNULL)  # how likely each random event is (points 3984, 3985)
