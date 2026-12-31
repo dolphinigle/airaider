@@ -31,7 +31,10 @@ internal static class Order
     [
         Hidden(AsksModule.RoundBegins),
         // The quest
+        Home(QuestsModule.SquadLeaves),
         Home(TrainingModule.SeatLessons),
+        new(QuestsModule.Rooms, IsAtHome: false),
+        Hidden(QuestsModule.SquadHome),
         // The week at home
         new(reading => reading.Run(), IsAtHome: true),
         Hidden(RelicsModule.Combine),
@@ -45,6 +48,7 @@ internal static class Order
         Home(NeedsModule.PayWages),
         Home(WorkModule.Learn),
         Home(TrainingModule.LessonsPay),
+        Hidden(QuestsModule.QuestLearned),
         Home(TrainingModule.LessonsEnd),
         Home(UnitsModule.LeaversGo),
         Home(FindsModule.WaitingLeave),

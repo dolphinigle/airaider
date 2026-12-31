@@ -1,5 +1,4 @@
 using Misfits.Core;
-using Misfits.Items;
 
 namespace Misfits.Modules;
 
@@ -10,8 +9,7 @@ namespace Misfits.Modules;
 internal sealed class NotBuiltYet : Module
 {
     private static readonly string[] Numbers =
-        ["QuestGold", "EscapeGap",
-         "LeadsSquad"];
+        ["EscapeGap"];
 
     public override void Add(Registry to)
     {
@@ -20,7 +18,6 @@ internal sealed class NotBuiltYet : Module
         to.Says<GivesPrestige>();
         to.Says<EarnsPrestige>();
         to.Says<KeepsRetired>();
-        to.Says<HelpsAtChecks>();
         to.Says<SellsGoods>();
         to.Says<SellsInWinter>();
         to.Says<DealsRequests>();

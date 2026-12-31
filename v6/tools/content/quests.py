@@ -80,7 +80,7 @@ def conditions():
 
 def shapes():
     """What a quest of each difficulty is like, and how quests are dealt (Quests.md rules 1 to 21)."""
-    quest, foes, loot = PARAMS['quest'], PARAMS['foes'], PARAMS['loot']
+    quest, foes, loot, friends = PARAMS['quest'], PARAMS['foes'], PARAMS['loot'], PARAMS['relations']['effects']
     every = lambda pair: list(range(pair[0], pair[1] + 1))
     elites = {'easy': 0, 'medium': foes['mediumElite'], 'hard': 1, 'nightmare': 1}
     mods = {'hard': ['counter'], 'nightmare': ['counter', 'elite']}
@@ -96,6 +96,8 @@ def shapes():
     write_rows('quests/numbers.json', [{'key': 'quests', 'cards': hundredths(3), 'bigFrom': hundredths(quest['squadManpower']), 'peoplesOften': share(quest['factionFoeWeight']),
                                         'chance': dict(zip(('from', 'until'), map(share, foes['questRoll']))), 'prizeMost': share(quest['prizeCap']), 'alwaysPrizeFrom': 'mythic', 'prizeGold': share(quest['prizeGold']),
                                         'gates': share(quest['checkFailChance']), 'wounds': share(quest['woundShare']), 'askedSkill': PARAMS['factions']['leanWeight'], 'oddAsks': share(PARAMS['factionDeals']['weirdCheckLean']),
+                                        'check': {'atItsLevel': share(quest['checkAt']), 'eachLevelMore': share(quest['checkSlope']), 'least': share(quest['checkClamp'][0]), 'most': share(quest['checkClamp'][1])},
+                                        'friend': share(friends['friendDamage']), 'rival': share(friends['rivalDamage']), 'rest': share(PARAMS['fight']['healAfterFight']), 'woundsCost': share(PARAMS['roster']['injuryCapShare']),
                                         'canBeWanted': ['recruit', 'captive', 'relic', 'goods']}], expect=1)
 
 

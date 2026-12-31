@@ -35,7 +35,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 **Part `Plan`:** quest id or none; the squad, up to three units in order; for each a battle item or none. With every pick Quests also writes the `Duty` *planned* in Work, marked when the squad is full; so Work and Trade know of it. `SquadLeaves` empties it: a full squad is copied into `Walk`, any other is let go.
 
-**Part `Walk`:** only from the squad's leaving until the next board: quest, squad and items as they left, room reached, HP of each, items used up, the buff for the next fight, what is banked, who used which skill, checks and fights so far, how it ended, who fell. *Why kept: each room is one step of the week, and the next room needs it.*
+**Part `Walk`:** from the squad's leaving until the next board: the card as it was, the squad with HP, battle item and how many wounds each had, rooms behind them, the strength for the next fight, gold and loot found, who used which skill, how each check went, a summary of each fight, how it ended. *Why kept: each room is one step of the week, and the next room needs it; until the next board it answers what content asks about the last quest.*
 
 **Part `Reach`:** yes once 5 manpower were in use; then easy quests take two for good (rule 4).
 
@@ -82,7 +82,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 
 **Effects** for the shared language: `AddCard` (weeks, at home or not, against whom, at most how hard, a sure reward; the event's own words are its name), `BeginQuestCondition` (weeks, of what, extra favour). A wound is Units' `Wound`.
 
-**Conditions,** all about the last quest, whose `Walk` stands until the new board: `QuestWas` (somebody went, won, lost), `QuestWasAt` (place), `QuestWasAgainst` (enemy), `QuestWeatherWas`; `WasInSquad`, `FellOnQuest` (a person). And `SquadIsPlanned` (a quest is picked; the squad is full), for goals.
+**Conditions,** all about the last quest, whose `Walk` stands until the new board: `QuestWas` (somebody went; or besides, won or lost, how hard, at home), `QuestWasAt` (place), `QuestWasAgainst` (enemy), `QuestWeatherWas`; `WasInSquad`, `FellOnQuest` (a person). And `SquadIsPlanned` (a quest is picked; the squad is full), for goals.
 
 *(Claude's)* **A wish and an order are plain data.** Quests knows no faction, no raid and no event; it doesn't know who asked.
 
@@ -91,14 +91,13 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 | Tells | With |
 |---|---|
 | `BoardDealt` | the new cards: id, budget, the number of the wish each came from. Factions hears it and stamps its deals |
-| `SquadLeft` | quest, squad, items, who carries which wounds; for a client with an envoy: the scene, each line with who says it and its expression (rule 34) |
+| `SquadLeft` | the card, the squad with HP, items and wounds; whose item stayed at home. The envoy's scene (rule 34) comes with the talk |
 | `RoomEntered` | room |
-| `CheckDone` | unit, skill, chance, passed, the quest's difficulty, what was at stake, prize with its rarity, curio |
-| `CurioMet` | curio, place |
-| `FightEnded` | the record (Fight), kinds and archetypes beaten, who fell |
-| `UnitHurt` | who, wound (Units tells the wound itself) |
-| `PrizeFound`, `TreasureFound` | loot |
-| `QuestEnded` | won, failed at a check, wiped out, stalled; quest, origin, for which faction, place, enemy, difficulty, conditions, leader beaten; gold home and why; loot; the squad, with the wounds and battle items each had at the start; **for each fight** a summary for each person: foes struck down, with which skill or style, HP left, who still stood, who fell in which order and by what (blow or poison); **the last blow on the boss:** whose, its kind (blow or poison), the boss's HP before it |
+| `CheckDone` | the card, the room with its curio and what was at stake, who tried, skill, chance, passed, HP of each after it |
+| `CurioMet` | curio, place. Not in a fight at home: the raiders' things are no discovery *(Claude's)* |
+| `FightEnded` | what went into the fight, the record (Fight), HP of each once they have rested |
+| `PrizeFound`, `TreasureFound` | loot; gold. Who is wounded, Units tells (`Wounded`) |
+| `QuestEnded` | the whole `Walk`: card, how it ended (won, a check shut them out, wiped out, stalled), loot, the squad as it left, checks; **for each fight** a summary for each person: foes struck down and by what (blow, poison, striking back, bomb), the skill they fought with, HP left, who fell in which order and by what; **the last blow on the boss:** whose, its kind, the boss's HP before it. Beside it the gold that came home and why |
 | `QuestWon` | quest, place, its conditions. After `QuestEnded` |
 | `QuestGone` | a card is off the board: won, lost, left to its last week, removed |
 
@@ -110,9 +109,9 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 |---|---|---|---|
 | (`WorldLevel` stands in [Finds](Finds.md) part 6: finds need it too) | | | |
 | `BoardCards` | 3 | | War Room from tier 2: 4 |
-| `QuestGold` (whom: quest) | 100% of the gold brought home | not under 0 | each Charisma point of the squad from 10: 1%; Greedy +5%, Temperate −5%; own conditions (rule 7); Events (this week's quest pays more or less, or is harder and pays more) (`chaGold`, `traitGold`) |
+| `QuestGold` (whom: quest, or one of its squad) | 100% of the gold brought home | not under 0 | each Charisma point of the squad from 10: 1%; Greedy +5%, Temperate −5%; own conditions (rule 7); Events (this week's quest pays more or less, or is harder and pays more). Before they leave it is worked out for the squad that is planned |
 | `FoeHp` (whom: quest) | 100% | | own conditions (rule 7); Events (this week's quest is harder) |
-| `LeadsSquad` (whom: unit) | 0%: what this one's being there adds to the damage of **the others** in the squad | | a relic's Squad leader |
+| `LeadsSquad` (whom: unit) | 100%: what **the others** in the squad do because this one is there | | a relic's Squad leader |
 
 *(Claude's)* **No `Stat`,** since nobody but Quests has a say in them: the reward (the conditions' shares are in the budget as the card is dealt), the HP they start with (rule 7), a check's chance (rule 24), the 15% after a fight. **An event that makes this week's quest harder for more pay** comes when the card and its loot are dealt: it raises `FoeHp` and `QuestGold`.
 
@@ -121,6 +120,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 | Value | How |
 |---|---|
 | `SquadFactors(quest, squad)` | what each fighter's damage is multiplied with, and why: friend +1%, rival +3% (Relations' `HasFriendAmong`, `HasRivalAmong`), the others' `LeadsSquad`, the odd rule. Works for any squad, picked or only tried; handed to Fight as data, never a bonus |
+| `CheckChance(unit, skill, level, pack)` | rule 24 |
 | `Chance(quest, squad)` | won and hurt, rules 38 to 45. Slow: an `Ask` of the session, never waited for; until it is there the last one stands, marked. It alone is given Core's test dice, by quest, squad and number of the run |
 | `FittingSquad(quest)` | rule 39; the card's number and Auto use this one |
 | `GoesFor(check, squad)` | rule 23 |
@@ -254,11 +254,13 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
 *Test:* hard, h 0.75, 300 max HP: Injure costs 33.75. The fight a Healing or Strengthen belongs to has h more foe HP, so a pass makes up for it.
 28. **A fight** is Fight's (`Run`). Won: its gold is banked, then everybody gets 15% of max HP back. *Test:* 26 of 50 left: 33.5.
-29. **Who falls** is wounded once for each fall, stands up after a won fight with 1 HP, then gets the 15%. (D-0305, D-0324)
+29. **Who is down when a fight ends** is wounded once, stands up after a won fight with 1 HP, then gets the 15%. (D-0305, D-0324)
 30. **All down, the fight too long (240 s) or a Gate failed: the quest is lost and over.** What was banked stays theirs, gold and loot. (D-0561)
 31. **Nobody dies.** (D-0305)
 32. **How bad a wound:** the highest star whose fee is at most two thirds × (1 − 1 ÷ mult) of the budget. (`dealtStar`) *Test:* 812, medium: two thirds × 0.592 = 39.5% = 320 gold; 3★ costs 280, 3½★ 543: 3★. Somebody with three wounds takes no more. (1422)
 33. **Home:** gold × `QuestGold`; loot to its owners; people at full HP, wounds stay. *Test:* Charisma 12, 10, 14 and one Greedy: + 6% + 5%: 487 → 541.
+*(34 and 34a, the talk, are a task of their own: v6-work 5.6a.)*
+
 34. **The envoy** speaks as the squad sets out and one merc of the squad answers, by their archetype; a quest from ordinary people has none. (3712, 3722) Which Merc answers is thrown *(Claude's)*. Envoy and faction come with the wish as data. **They speak one after the other, and each line is heard** (3891), the envoy's too, by its expression (FT-178, later than 3881; [voices.md](../voices.md) section 11). The shout as they leave (3324) and the words at the homecoming are the same kind of scene: who says what, with which expression.
 34a. **Who speaks on the way, and about what** (v5 `quest/dialogue.ts`, `quest/moments.ts`; D-0358, 153, 312, 1072, 1155; flavor only). Worked out from the finished walk; which of several is picked is thrown for show and moves no luck. The words: the archetype's lines of that moment (E-0684; the groups are `units/moments.json` in [v6-content.md](../v6-content.md)).
 
@@ -276,6 +278,8 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
 36. **They stand beside the ordinary ones** until their last week, one try. A raid or runaway is at most medium. (1513) Difficulty else: the hardest the War Room has open, never nightmare (501).
 37. **At home** the rooms are the fort's own, by chance, each once while there are enough (887). The curios are those of a place of that enemy, as in v5: the raiders' own things. There is no way back.
+
+**Against v5** *(tested)*: 250 squads that v5's own code took through quests of one to three fights with every hazard. With the same outcome of each fight and check, ours have the same HP, strength and gold after every room, and end the same way; a wound has as many stars at 36 budgets.
 
 **The success chance** (3125, 3740, 3749; v6-build section 5)
 

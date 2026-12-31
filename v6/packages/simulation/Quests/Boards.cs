@@ -63,7 +63,7 @@ public static class Boards
 
     internal static void Add(Registry to)
     {
-        to.Called<Quest>(reading => reading.Board().Select(quest => quest.Id), (reading, id) => reading.Quest(id) is { } quest ? quest.Says ?? reading.NameOf(quest.Place) : Line.Of("quests/gone"));
+        to.Called<Quest>(reading => reading.Board().Select(quest => quest.Id), (reading, id) => reading.Quest(id) is { } quest ? reading.CalledOf(quest) : Line.Of("quests/gone"));
         to.Effect<AddCard>((change, add, _, why) => change.AddCard(new(add.IsAtHome ? Origin.AtHome : Origin.Outside, add.Weeks) { AtMost = add.AtMost, Loot = add.Loot, Says = why, Wish = QuestWish.None with { Against = add.Against } }));
         to.Check<AddCard>((_, add) => add.Weeks < 1 ? ["it stands at least a week."] : []);
     }
@@ -90,6 +90,7 @@ public static class Boards
         placing.MakeSure(cards.ToSeq());
         Seq<CardDealt> dealt = cards.Select(card => Put(change, card) is var id ? new CardDealt(id, change.Now.Quest(id)!.Budget, card.Number) : null!).ToSeq();
         change.Set(QuestState.Wishes, Wishes.None);
+        change.Set(QuestState.Walk, new(null));
         change.Tell(new BoardDealt(dealt));
     }
 

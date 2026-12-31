@@ -35,7 +35,12 @@ public sealed record QuestShape(
     public bool HasGates { get; init; }
 }
 
-/// <summary>How quests are dealt.</summary>
+/// <summary>How likely somebody passes a check.</summary>
+/// <param name="AtItsLevel">Whoever is of the quest's level.</param>
+/// <param name="EachLevelMore">For each time that level more, or less.</param>
+public sealed record CheckNumbers(Share AtItsLevel, Share EachLevelMore, Share Least, Share Most);
+
+/// <summary>How quests are dealt, and what holds on the way.</summary>
 /// <param name="Cards">On a board, before the War Room adds to it.</param>
 /// <param name="BigFrom">Once so much manpower was at work, the company is big enough for bigger easy quests.</param>
 /// <param name="PeoplesOften">A people of the map is the enemy so often beside any other.</param>
@@ -47,6 +52,10 @@ public sealed record QuestShape(
 /// <param name="Wounds">And so many wound whoever fails.</param>
 /// <param name="AskedSkill">A skill the client leans to weighs so many times as much.</param>
 /// <param name="OddAsks">How often a check of an odd quest asks for the skill it needs.</param>
+/// <param name="Friend">So much harder hits whoever has a friend in the squad.</param>
+/// <param name="Rival">And whoever wants to show a rival.</param>
+/// <param name="Rest">So much of all their HP everybody gets back after a fight that is won.</param>
+/// <param name="WoundsCost">Treating a wound costs at most so much of what the quest is worth beyond the squad's work.</param>
 /// <param name="CanBeWanted">What the player can tell the War Room to look for, or not to.</param>
 public sealed record QuestNumbers(
     Key<QuestNumbers> Key,
@@ -61,4 +70,9 @@ public sealed record QuestNumbers(
     Share Wounds,
     int AskedSkill,
     Share OddAsks,
+    CheckNumbers Check,
+    Share Friend,
+    Share Rival,
+    Share Rest,
+    Share WoundsCost,
     Seq<Key<LootRow>> CanBeWanted) : IRow<QuestNumbers>;

@@ -1,0 +1,41 @@
+using Misfits.Core;
+using Misfits.Fight;
+using Misfits.Units;
+
+namespace Misfits.Quests;
+
+/// <summary>Somebody went on a quest this week; or besides, it was won, or lost.</summary>
+public sealed record QuestWas : Condition
+{
+    public bool? Won { get; init; }
+    public Key<Difficulty>? Difficulty { get; init; }
+    /// <summary>They came to us.</summary>
+    public bool? AtHome { get; init; }
+}
+
+public sealed record QuestWasAt(Key<Place> Place) : Condition;
+
+public sealed record QuestWasAgainst(Key<EnemyKind> Enemy) : Condition;
+
+public sealed record QuestWeatherWas(Key<Weather> Weather) : Condition;
+
+public sealed record WasInSquad(Role<Id<Unit>> Who) : Condition;
+
+/// <summary>In a fight of it they were down at the end.</summary>
+public sealed record FellOnQuest(Role<Id<Unit>> Who) : Condition;
+
+/// <summary>What content can ask about this week's quest, until the next board is dealt.</summary>
+internal static class WalkConditions
+{
+    public static void Add(Registry to)
+    {
+        to.Condition<QuestWas>((reading, asked, _) => reading.WalkNow() is { End: not null } walk && (asked.Won ?? walk.IsWon) == walk.IsWon
+            && (asked.Difficulty ?? walk.Quest.Difficulty) == walk.Quest.Difficulty && (asked.AtHome is not { } atHome || atHome == (walk.Quest.Origin == Origin.AtHome)));
+        // A fight at home was at no place of the map, whosever things lay about.
+        to.Condition<QuestWasAt>((reading, asked, _) => reading.WalkNow()?.Quest is { Origin: not Origin.AtHome } quest && quest.Place == asked.Place);
+        to.Condition<QuestWasAgainst>((reading, asked, _) => reading.WalkNow()?.Quest is { } quest && reading.EnemyOf(quest) == asked.Enemy);
+        to.Condition<QuestWeatherWas>((reading, asked, _) => reading.WalkNow()?.Quest.Weather == asked.Weather);
+        to.Condition<WasInSquad>((reading, asked, cast) => reading.WalkNow()?.Has(cast.Who(asked.Who)) == true);
+        to.Condition<FellOnQuest>((reading, asked, cast) => reading.WalkNow()?.Fights.Any(fight => fight.Squad.Any(one => one.Unit == cast.Who(asked.Who) && one.Fell is not null)) == true);
+    }
+}

@@ -9,5 +9,6 @@
     <ProjectReference Include="../Items/Items.csproj" />
     <ProjectReference Include="../Fight/Fight.csproj" />
     <ProjectReference Include="../Finds/Finds.csproj" />
+    <ProjectReference Include="../Relations/Relations.csproj" />
   </ItemGroup>
 </Project>

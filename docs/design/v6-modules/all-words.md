@@ -197,7 +197,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Quests | `QuestWon` | Factions, Prestige |
 | Quests | `QuestGone` | Factions, Events |
 | Quests | `BoardDealt` | Factions |
-| Quests | `SquadLeft`, `RoomEntered`, `UnitHurt`, `PrizeFound`, `TreasureFound` | the screens only |
+| Quests | `SquadLeft`, `RoomEntered`, `PrizeFound`, `TreasureFound` | the screens only |
 | Factions | `FirstReady`, `RelationBrews`, `RelationDue`, `RelationOver` | Events |
 | Factions | `RelationBegan` | Trade |
 | Factions | `BlueprintCame` | Prestige, Records |
@@ -254,7 +254,7 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Quests | `BoardCards` | 3 | Fort (War Room, tier 2) |
 | Quests | `QuestGold` | 100% | Quests (Charisma, conditions); Units (traits); Events (pays more; harder for more) |
 | Quests | `FoeHp` | 100% | Quests (conditions); Events (this week's quest is harder) |
-| Quests | `LeadsSquad` | 0% | Relics (Squad leader) |
+| Quests | `LeadsSquad` | 100% | Relics (Squad leader) |
 | Factions | `DealOdds` | 1 of 4 a card, 1 of 9 a request, by favour | nobody today |
 | Trade | `RequestBonus` | by the week's level and the office's Effectiveness | nobody today |
 | Prestige | `PrestigeMade` | 10 for each WP | nobody today |

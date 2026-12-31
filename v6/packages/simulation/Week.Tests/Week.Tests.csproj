@@ -13,6 +13,7 @@
     <ProjectReference Include="../Training/Training.csproj" />
     <ProjectReference Include="../Relations/Relations.csproj" />
     <ProjectReference Include="../Week/Week.csproj" />
+    <ProjectReference Include="../Quests/Quests.csproj" />
     <ProjectReference Include="../TestCompany/TestCompany.csproj" />
     <ProjectReference Include="../Testing/Testing.csproj" />
   </ItemGroup>

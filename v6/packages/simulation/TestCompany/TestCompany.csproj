@@ -16,6 +16,7 @@
     <ProjectReference Include="../Relics/Relics.csproj" />
     <ProjectReference Include="../Needs/Needs.csproj" />
     <ProjectReference Include="../Fight/Fight.csproj" />
+    <ProjectReference Include="../Relations/Relations.csproj" />
     <ProjectReference Include="../Quests/Quests.csproj" />
     <ProjectReference Include="../Modules/Modules.csproj" />
     <ProjectReference Include="../Testing/Testing.csproj" />

@@ -53,5 +53,6 @@ internal static class QuestState
     public static readonly Pen<Plan> Plan = new("quest-plan", 1, Quests.Plan.None);
     public static readonly Pen<Orders> Orders = new("war-room", 1, Quests.Orders.None);
     public static readonly Pen<Wishes> Wishes = new("quest-wishes", 1, Quests.Wishes.None);
+    public static readonly Pen<LastWalk> Walk = new("quest-walk", 1, new(null));
     public static readonly Pen<Reach> Reach = new("quest-reach", 1, new(IsBig: false));
 }

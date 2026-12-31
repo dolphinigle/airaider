@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Items;
+using Misfits.Quests;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
@@ -39,6 +40,7 @@ public sealed class FullFortTests
         {
             (MostOfAWeek, game => game.Now.Forecast()),
             (MostOfAWeek, game => game.Must(new EndWeek())),
+            (MostOfAWeek, WithAQuest),
             (MostOfAClick, game => game.Now.Choices(game.Now.Mercs()[0])),
             (MostOfAClick, game => game.Now.Candidates(Company.Cook)),
             (MostOfAClick, game => game.Now.Choices(new Item(new("book-of-any-skill"), Company.Stars(3)))),
@@ -64,5 +66,11 @@ public sealed class FullFortTests
             Assert.Equal(before, game.Now.Forecast());
             Assert.Equal(saved, game.Saved());
         }
+    }
+
+    private static void WithAQuest(TestGame game)
+    {
+        FullFort.PlanTheHardest(game);
+        Assert.Single(game.Must(new EndWeek()).OfType<QuestEnded>());
     }
 }

@@ -171,6 +171,12 @@ public static class FullFort
                 });
         });
         game.Do(QuestsModule.DealBoard);
+        PlanTheHardest(game);
+    }
+
+    /// <summary>The hardest quest of the week, with a full squad and as many battle items as there are goods for.</summary>
+    public static void PlanTheHardest(TestGame game)
+    {
         game.Must(new PickQuest(game.Now.Board()[^1].Id));
         foreach (Id<Unit> unit in game.Now.Mercs().Skip(OnVacation))
             if (game.Now.PlanNow().Squad.Count < game.Now.PlannedQuest()!.Size && game.Now.WhyAway(unit) is null && game.Now.WhyNotGo(unit) is null) game.Must(new PutInSquad(unit, game.Now.PlannedQuest()!.Size));
