@@ -10,7 +10,7 @@ for l in open(H+'/../../docs/design/backgrounds.md'):
     if m: BG[m[1]]=[s.strip() for s in m[2].split('|')[2].split(',')]
 assert len(BG)==38 and {t for g_,t,*_ in T if g_=='Background'}==set(BG), len(BG)
 WHERE={(g_,t.split(',')[0]):b for g_,t,b,*_ in T}; group=lambda n:[t.split(',')[0] for g_,t,*_ in T if g_==n]
-PAIRS=[tuple(group('Personality')[i:i+2]) for i in range(0,24,2)]; BODY=[tuple(group('Body')[i:i+2]) for i in range(0,10,2)]
+PAIRS=[tuple(group('Personality')[i:i+2]) for i in range(0,24,2)]
 pick=lambda ws:R.choices([a for a,_ in ws],[b for _,b in ws])[0]
 STAR=[(1.5+i/2,.4**i) for i in range(8)]
 def person():
@@ -21,8 +21,6 @@ def person():
     else: bg=pick([(b,4 if k>1 else 1) for b,k in fit.items() if k])
     P=[('Background',bg)]
     P+=[('Personality',R.choice(p)) for p in R.sample(PAIRS,pick([(1,25),(2,50),(3,25)]))]
-    P+=[('Body',R.choice(p)) for p in R.sample(BODY,pick([(0,70),(1,25),(2,4),(3,1)]))]
-    if (h:=R.random())<.4: P.append(('Body','Tall' if h<.2 else 'Short'))
     if R.random()<.4: P.append(('Mark',R.choice(group('Mark'))))
     if R.random()<.3: P.append(('Mood',R.choice(group('Mood'))))
     return S,P
@@ -38,6 +36,7 @@ def best(L,k):
 out={'n':N,'perPerson':m(total),'somewhere':m([u>0 for u in usable]),'two':m([u>1 for u in usable]),'have':{f'{a}|{b}':c/N for (a,b),c in have.items()},
  'b':{b:{'any':m([x>0 for x in L]),'avg':m(L)*10,'two':m([x>1 for x in L]),'three':m([x>2 for x in L]),'best3':best(L,3)*10,'bg':m([x>0 for x in noBG[b]])} for b,L in hits.items()}}
 A=[x for L in hits.values() for x in L]; out['all']={'any':m([x>0 for x in A]),'avg':m(A)*10,'two':m([x>1 for x in A]),'three':m([x>2 for x in A]),'best3':m([v['best3'] for v in out['b'].values()])}
+for k,X in (('prod',PROD),('rest',[b for b in B if b not in PROD])): L=[x for b in X for x in hits[b]]; out[k]={'any':m([x>0 for x in L]),'avg':m(L)*10,'best3':m([out['b'][b]['best3'] for b in X])}
 json.dump(out,open(H+'/stats.json','w'),indent=1)
 if __name__=='__main__':
     print({k:v for k,v in out.items() if k not in('b','have')})

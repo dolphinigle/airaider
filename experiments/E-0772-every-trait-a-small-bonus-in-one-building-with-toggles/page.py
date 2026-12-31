@@ -2,7 +2,7 @@
 import json, os, html, collections
 from traits import *
 H=os.path.dirname(os.path.abspath(__file__)); S=json.load(open(H+'/stats.json')); e=html.escape; pc=lambda x:f'{x*100:.0f}%' if x>=.1 or x==0 else f'{x*100:.1f}%'
-CH=('Personality','Mood','Body','Mark'); by=collections.defaultdict(list); [by[t[2]].append(t) for t in T]
+CH=('Personality','Mood','Mark'); by=collections.defaultdict(list); [by[t[2]].append(t) for t in T]
 top=max(v['any'] for v in S['b'].values()); K=[len(by[b]) for b in B]; lo=min(S['b'],key=lambda b:S['b'][b]['any']); hi=max(S['b'],key=lambda b:S['b'][b]['any'])
 def row(b):
     n,l,w,sk=B[b]; v=S['b'][b]
@@ -11,7 +11,7 @@ def row(b):
 rows=''.join(f'<h3>{c}</h3>'+''.join(row(b) for b in ks.split()) for c,ks in CAT)
 share=lambda g_,t:S['have'].get(f'{g_}|{t.split(",")[0]}',0)
 groups=''
-note={'Background':'Everybody has exactly one. Today a background does nothing.','Personality':'Everybody has one to three. One that raises an attribute always helps in a building that uses that attribute.','Mood':'Three people in ten have one.','Body':'Three people in ten have one or more, and two in five are tall or short. The same rule: Strong helps where strength is used.','Mark':'Two people in five have one.'}
+note={'Background':'Everybody has exactly one. Today a background does nothing.','Personality':'Everybody has one to three. One that raises an attribute always helps in a building that uses that attribute. Every production building has one or two.','Mood':'Three people in ten have one.','Mark':'Two people in five have one.'}
 for g_ in dict.fromkeys(t[0] for t in T):
     X=[t for t in T if t[0]==g_]; now=any(t[4] for t in X)
     groups+=f'<h3>{g_} ({len(X)})</h3><p>{note[g_]}</p><table class=stack><thead><tr><th>Trait<th>+10% work in<th>Why{"<th>What it does today" if now else ""}<th>People who have it</thead><tbody>'+''.join(f'<tr><td><b>{e(t[1])}</b><td>{e(B[t[2]][0])}<td>{e(t[3])}{"<td>"+e(t[4]) if now else ""}<td>{pc(share(*t[:2]))}' for t in X)+'</table>'
@@ -32,16 +32,18 @@ table{{width:100%;border-collapse:collapse}}th{{text-align:start;font-size:14px;
 @media(max-width:700px){{.k{{grid-template-columns:repeat(2,minmax(0,1fr))}}.r{{grid-template-columns:minmax(0,1fr) 120px}}.r .ch{{grid-row:2;grid-column:1/-1}}}}
 @media(max-width:600px){{.stack thead{{display:none}}.stack tr{{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}}.stack td,.stack td:nth-child(n){{display:flow-root;width:auto;border:0;padding:3px 0;padding-inline-start:9em}}.stack td::before{{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;color:var(--soft)}}}}
 </style></head><body>
-<header><h1>Every trait helps in one building</h1><p>First suggestion: a trait gives its owner +10% on their own work in one building that fits it. A Quiet merc works better in the Reading Room. Several fitting traits add up. It works for mercs and thralls alike.</p>
+<header><h1>Every trait helps in one building</h1><p>First suggestion: a trait gives its owner +10% on their own work in one building that fits it. A Patient merc works better on the Farm. Several fitting traits add up. It works for mercs and thralls alike.</p>
 <div class=k><div><b>{len(T)}</b>traits with a bonus</div><div><b>32 of 32</b>buildings covered, by {min(K)} to {max(K)} traits each</div><div><b>{S["somewhere"]*100:.0f}%</b>of people have a bonus in a building they have the skill for</div><div><b>+{A["avg"]:.1f}%</b>work on average, if you never look at it</div></div></header>
 <main><h2>The buildings with toggles, and who works better there</h2>
-<p class=key><span class=c>Filled</span> is who they are: personality, mood, body, mark. <span>Outlined</span> is their background, what they were before. The bar shows how many of the people who have the skill for the building also have a bonus there.</p>
+<p class=key><span class=c>Filled</span> is who they are: personality, mood, mark. <span>Outlined</span> is their background, what they were before. The bar shows how many of the people who have the skill for the building also have a bonus there.</p>
 {rows}
 <p style="margin-top:18px">The Thrall Exercise Yard is the 33rd building with toggles. I left it out, as you did for the relics.</p>
 <h2>What it does to the balance</h2>
 <table class=stack><thead><tr><th>Who works there<th>Extra work<th>How to read it</thead><tbody>
 <tr><td><b>Anybody with the skill</b><td>+{A["avg"]:.1f}%<td>{A["any"]*100:.0f} in 100 have a bonus. {A["two"]*100:.1f} in 100 have +20% or more.
 <tr><td><b>The best fitting of three</b><td>+{A["best3"]:.1f}%<td>You have three people with the skill and pick by trait.
+<tr><td><b>In production buildings</b><td>+{S["prod"]["avg"]:.1f}%<td>Gatherers and workshops: {S["prod"]["any"]*100:.0f} in 100 have a bonus. +{S["prod"]["best3"]:.1f}% with the best of three.
+<tr><td><b>In all other buildings</b><td>+{S["rest"]["avg"]:.1f}%<td>{S["rest"]["any"]*100:.0f} in 100 have a bonus. +{S["rest"]["best3"]:.1f}% with the best of three.
 <tr><td><b>For comparison</b><td>+12%<td>A relic with a 2★ bonus for that building.</table>
 <p style="margin-top:14px">Least often: {e(B[lo][0])}, {pc(S["b"][lo]["any"])}. Most often: {e(B[hi][0])}, {pc(S["b"][hi]["any"])}. Counted on {S["n"]:,} people rolled by v6’s rules. A person has {S["perPerson"]:.1f} of these traits on average.</p>
 <h2>All traits</h2>{groups}
