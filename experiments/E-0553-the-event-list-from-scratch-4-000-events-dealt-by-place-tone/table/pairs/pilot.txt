@@ -1,0 +1,26 @@
+# personality A | kind A | personality B | kind B | extra | side | effect
+brave | any | humble | any |  | good | {A} gains XP
+Stories Under the Stars | Brave {A} and modest {B} lay on the roof, looked at the stars and talked about old battles. {B} had fought in far more battles than he likes to admit, and {A} learned a lot. | talk | talk
+Drying Their Boots | {A}, who is afraid of nothing, and modest {B} dried their boots by the fire and talked about sword fighting. {B} mentioned a trick of hers as if it were nothing, and {A} has learned it. | surprised | talk
+A Walk Along the Wall | Brave {A} and humble {B} walked along the wall and talked about wolves. {B} said that she knew very little about them, but {A} learned a lot from her. | walk | walk
+Knives and Turnips | {A}, always the first into a fight, peeled turnips with modest {B} and talked about knives. He quietly showed her a better grip, and {A} is better with a knife now. | work | work
+quiet | any | diligent | any | sewing room | good | our {sewing room} makes more this week
+Not One Word | Quiet {A} and hard-working {B} sat in our {sewing room} all evening and sewed. Neither of them said a word, and our {sewing room} makes a little more this week. | work | work
+Threading Needles | {A}, who hardly ever speaks, threaded needles in our {sewing room} while tireless {B} sewed one sheet after another. Nobody disturbed them, and our {sewing room} makes a little more this week. | work | work
+Rain on the Window | Silent {A} and busy {B} cut cloth in our {sewing room} and listened to the rain. They were done early and simply cut some more, so our {sewing room} makes a little more this week. | work | work
+Folding Cloth | Quiet {A} and diligent {B} folded cloth in our {sewing room} until it was dark. She does not like to talk and he does not like to stop, so our {sewing room} makes a little more this week. | work | work
+patient | any | greedy | any |  | good | + gold
+The Old Coats | Patient {A} and greedy {B} went through the pockets of a pile of old coats and talked about money. They found a few coins, and we have a little more gold. | work | celebrate
+The Button Box | Patient {A} and greedy {B} sat at the window and sorted a big box of old buttons. Three of them were silver, and we sold them for a little gold. | work | work
+A Slow Sweep | Patient {A} swept the hall, board by board, and greedy {B} kept him company and looked into every crack. She found some lost coins, and we have a little more gold. | work | celebrate
+The Tangled Chain | {A}, who has all the patience in the world, untangled an old silver chain while greedy {B} sat and watched. He knew just what it was worth, and we sold it for a little gold. | work | idle
+lazy | merc | calm | merc |  | bad | the mercs' hygiene goods are used up faster this week
+A Long Bath | Lazy {A} and calm {B} lay in the hot bath and talked about clouds until their fingers were wrinkled. They do it every day now, and our soap is being used up faster this week. | rest | rest
+Feet in Warm Water | {A}, too lazy to stand, and calm {B} sat with their feet in warm water and talked about soup. They kept adding soap and taking fresh towels, and we are using up more of both this week. | rest | talk
+Soap Bubbles | Lazy {A} and calm {B} sat on the stairs, blew soap bubbles and watched them float away. It takes a lot of soap, and ours is being used up faster this week. | leisure | leisure
+Under Warm Towels | Lazy {A} and calm {B} lay under warm towels after a bath and said nothing for an hour. Now they want fresh ones every day, and our soap and towels are being used up faster this week. | rest | rest
+zealous | merc | fickle | any |  | bad | - gold
+One More Wish | Devout {A} and fickle {B} sat by the well and threw in coins to make a wish. {B} kept changing his, {A} paid for every new one, and we have a little less gold. | idle | talk
+Another Candle | Devout {A} and fickle {B} lit a candle and talked about the gods. {B} had a new favourite god every few minutes, each one got a candle, and all those candles cost us a little gold. | talk | talk
+A Ribbon for the Book | Devout {A} and fickle {B} looked at ribbons for his prayer book. {B} liked a different colour every time, so {A} bought them all, and we have a little less gold. | idle | talk
+Asking the Gods | Devout {A} and fickle {B} sat in the hall and flipped coins to ask the gods about the weather. {B} had a new question every minute, a lot of coins rolled under the floorboards, and we have a little less gold. | leisure | talk
