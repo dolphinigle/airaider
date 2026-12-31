@@ -439,8 +439,8 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 | **Dialog** | the general dialog | question, list, name, settings; red, gold, blue; three widths | section 2, "The general dialog" | have: `docs/img/concept-art/dialog-strips/` |
 | **Popup** | a sheet over a darkened screen | one to three sizes; with Back | a good and the 22 other kinds of [popups.md](popups.md), goal, story, step of Prestige | paper; its carvings: have, `docs/img/concept-art/popup-strips/` |
 | **Page** | the frame of a page: title, tabs, cross or back arrow | with carved strips or without; on the oak gallery | all pages | strips: have |
-| **Tabs** | the parts of a page | open, closed, with a number, locked | buildings, Market, goals, Character | C37, drawn after 6 January (E-0783, sheet `parts`) |
-| **List** | rows or cards that are recycled; keeps its place | rows, cards, pages with arrows; empty says so | section 2, "What is recycled" | scroll bar: C37, drawn after 6 January (E-0783, sheet `parts`) |
+| **Tabs** | the parts of a page | open, closed, with a number, locked | buildings, Market, goals, Character | have: `v6/apps/game/kit` |
+| **List** | rows or cards that are recycled; keeps its place | rows, cards, pages with arrows; empty says so | section 2, "What is recycled" | scroll bar: have: `v6/apps/game/kit` |
 | **Picture** | a place for a picture that the loader fills | waiting (quiet paper, no jump in size), there, missing | all | code |
 | **Working** | that something is being worked out | a small hourglass on the old answer; on a whole page a turning one | gauges, teaching, AI | have: E-0670, "Time / Grace weeks" |
 | **Toast** | one short line at the edge | good, bad, plain; several wait in a row | all | paper |

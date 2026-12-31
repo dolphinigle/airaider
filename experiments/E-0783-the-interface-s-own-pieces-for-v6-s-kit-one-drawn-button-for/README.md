@@ -2,10 +2,10 @@
 id: E-0783
 title: The interface's own pieces for v6's Kit: one drawn button for every state, then tabs, field, switch, scroll bar and paper
 date: 2026-12-31
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Which pieces must be drawn for the first part of the Kit, and does one black-and-white button serve every state and colour?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Three sheets, 18 pieces, all in v6/apps/game/kit; one black and white drawing serves every state and length"  # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -30,7 +30,7 @@ Which pieces does the first part of v6's Kit need ([v6-screens.md](../../docs/de
 
 ## Setup
 
-`prompts/<sheet>.txt`, drawn by `./draw.sh <sheet>` on the Codex subscription, one call a sheet, no reference picture. `python3 cut.py buttons button-long button-short button-round` cuts the pieces out (lossless WebP with exact alpha, `raw/cut`, with the width of the corners in `pieces.json`); `python3 show.py` puts the states together as the game will, in `raw/show/buttons.png`.
+`prompts/<sheet>.txt`, drawn by `./draw.sh <sheet>` on the Codex subscription, one call a sheet, no reference picture. `python3 cut.py` cuts the pieces out (lossless WebP with exact alpha, `raw/cut`, with the width of the corners in `pieces.json`); `python3 show.py` puts the states together as the game will, in `raw/show/buttons.png`.
 
 ## Result
 
@@ -41,14 +41,16 @@ Which pieces does the first part of v6's Kit need ([v6-screens.md](../../docs/de
 - The round one has no leaves, as asked, and so looks like a cousin of the others. Left for the designer.
 - On the round one "at rest" and "under the pointer" are hard to tell apart: *Claude's:* the Kit moves it as well (1 px up, 2 down when pressed).
 
-**It was drawn after the designer had said at 01:05, to folder 2, that nothing is drawn on Codex until its reset (point 4244);** this folder had not read that yet. `parts` and `marks` were begun at 01:25 and stopped at once when it had; nothing came of them.
+**It was drawn after the designer had said at 01:05, to folder 2, that nothing is drawn on Codex until its reset (point 4244);** this folder had not read that yet. `parts` and `marks` were begun at 01:25 and stopped at once when it had.
+
+**`parts` and `marks`, 01:28,** after the designer's word "you can draw on codex until it refuses" (point 4249): 38 seconds each, at the first call, nothing refused. A fresh look (Haiku): all there, one hand, no stray marks; the lens and the funnel are hollow, as such signs are. The tab's legs end unevenly: `cut.py` trims them. The three cuts of the scroll handle are a piece of their own (`scroll-grip`), so the handle can be any length. Put together: `raw/show/parts.png` (`show_parts.py`).
 
 ## Verdict
 
-One black and white drawing serves every state, colour and length. The rest waits for the reset.
+One black and white drawing serves every state, colour and length. All 18 pieces are in the game's `kit`.
 
 ## Next
 
-1. The designer looks at the button later (point 4247). A page to try it: `python3 page.py` makes `raw/page/`, to be published; move over, press, type a word.
-2. **From 6 January, 11:09, when the designer says Codex has reset:** `./draw.sh parts` and `./draw.sh marks`; cut: `cut.py parts tab field switch knob scroll-bar scroll-handle`, `cut.py marks cross arrow plus minus tick sort funnel glass`.
-3. The button is in `v6/apps/game/kit/` already; the others follow into `v6/apps/game/kit/` as ordinary files of the project, lossless (v6-media.md section 1), with `pieces.json`; the PNG originals to the archive (`/cleanup`).
+1. The designer looks later (point 4247): `python3 page.py` makes a page to try the button.
+2. The three PNG originals (`raw/pics`) to the archive with the next `/cleanup`.
+3. Another piece: a prompt beside the others, its names in `SHEETS` of `cut.py`, then `draw.sh`, `cut.py`, and the files into `v6/apps/game/kit/`.

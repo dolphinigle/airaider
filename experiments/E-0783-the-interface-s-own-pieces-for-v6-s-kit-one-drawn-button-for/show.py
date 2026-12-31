@@ -24,7 +24,7 @@ font = lambda size, weight: (lambda f: (f.set_variation_by_axes([18, 100, weight
 def frame(name, wide, high):
     """Corners keep their shape, the plain sides between them are stretched."""
     p = Image.open(f'raw/cut/{name}.webp'); s = high / p.height; k = PIECES[name]
-    if name == 'button-round': return p.resize((high, high), Image.LANCZOS)
+    if name in ('button-round', 'knob'): return p.resize((wide, high), Image.LANCZOS)
     cx = k['cornerX']; tx = round(cx * s); out = Image.new('RGBA', (wide, high))
     for box, x, w in (((0, 0, cx, p.height), 0, tx), ((cx, 0, p.width - cx, p.height), tx, wide - 2 * tx), ((p.width - cx, 0, p.width, p.height), wide - tx, tx)):
         out.paste(p.crop(box).resize((w, high), Image.LANCZOS), (x, 0))
