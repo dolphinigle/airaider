@@ -19,7 +19,7 @@ public sealed record AboutLook(string Name, string Kit, string Face, string Body
 /// <summary>The words of the people that are too many to hold open. Each is taken from the disk when it is asked for.</summary>
 public sealed class PeopleWords(string contentFolder, string language)
 {
-    internal const string Lines = "units/lines", Stories = "units/stories", PairNames = "units/pair-names", CaptiveWords = "units/captive-words", AboutLooks = "units/looks";
+    internal const string Lines = "units/lines", Stories = "units/stories", PairNames = "units/pair-names", CaptiveWords = "units/captive-words", AboutLooks = "units/looks", AttackWords = "units/attack-words", BeforeAttacks = AttackWords + "/before";
 
     private readonly BigWords _words = new(contentFolder, language);
     private readonly BigWords _about = new(contentFolder, BigWords.About);
@@ -42,6 +42,43 @@ public sealed class PeopleWords(string contentFolder, string language)
     public string? NameOf(Key<Archetype> first, Key<Archetype> second, Gender gender) =>
         _words.Find<Dictionary<string, string>>($"{PairNames}/{first}", second.Name)?.GetValueOrDefault(NameOf(gender));
 
+    /// <summary>What somebody could say now: the player's own lines, or the AI's, before those of everybody like them.</summary>
+    /// <param name="does">The skill or style, at a moment with other lines for each.</param>
+    public Seq<SpokenLine> LinesOf(Reading reading, Id<Unit> unit, Moment moment, string? does = null)
+    {
+        Unit who = reading.Unit(unit);
+        if (reading.OwnWordsOf(unit).Lines.GetValueOrDefault(moment.Key) is { } own) return own.Says.Select(line => new SpokenLine(line, null)).ToSeq();
+        return who.Standing == Standing.Thrall ? LinesOf(reading.DispositionOf(unit), who.Gender, moment, does) : LinesOf(who.Archetypes[0], who.Gender, moment, does);
+    }
+
+    /// <summary>The life of theirs that was dealt, with what their background is shown as. The end is empty where the player knows it.</summary>
+    public LifeStory? StoryOf(Reading reading, Id<Unit> unit)
+    {
+        Unit who = reading.Unit(unit);
+        Seq<LifeStory> stories = StoriesOf(who.Background, who.FirstArchetype, who.Gender, who.MadeAs == Standing.Captive);
+        return stories.Count == 0 ? null : who.HasStoryEnd ? stories[who.Story] : stories[who.Story] with { End = "" };
+    }
+
+    /// <summary>"Fearless Rank Breaker": a word for who does it or for one of its mods, and one for the move in this style. Whoever is no fighter has no name for it.</summary>
+    public string? AttackNameOf(Reading reading, Id<Unit> unit)
+    {
+        Attack attack = reading.AttackOf(unit);
+        if (reading.OwnWordsOf(unit).Texts.GetValueOrDefault(OwnText.Attack) is { } own) return own.Says;
+        if (attack.Style is not { } style || _words.Find<string[]>($"{AttackWords}/{style}", attack.Move.Name) is not { } names) return null;
+        (int left, string name) = Picked(attack.Naming, names);
+        string[] sources =
+        [
+            .. attack.Mods.Where(mod => !reading.Def(mod).BringsElement).Select(mod => BeforeKey("mods", mod)),
+            .. attack.Passive is { } passive ? [BeforeKey("passives", passive)] : Array.Empty<string>(),
+            .. reading.Unit(unit).Traits.Where(trait => reading.Def(trait).Group == TraitGroup.Personality).Select(trait => BeforeKey("traits", trait)),
+        ];
+        if (sources.Length == 0) return name;
+        (left, string source) = Picked(left, sources);
+        // Never "Bone Bone Breaker".
+        string[] fitting = [.. (_words.Find<string[]>(BeforeAttacks, source) ?? []).Where(word => !WordsIn(word).Intersect(WordsIn(name)).Any())];
+        return fitting.Length == 0 ? name : $"{Picked(left, fitting).Picked} {name}";
+    }
+
     public AboutLook? About(Look look) => look.Key.Name.Split('/') is [var people, var name] ? _about.Find<AboutLook>($"{AboutLooks}/{people}", name) : null;
 
     internal static string FileOf(Key<Archetype> archetype) => $"{Lines}/{archetype}";
@@ -50,6 +87,13 @@ public sealed class PeopleWords(string contentFolder, string language)
     internal static string LineKey(Moment moment, string? does) => moment.By == LinesBy.Voice ? moment.Key.Name : $"{moment.Key}/{does}";
     internal static string StoryKey(Key<Archetype> archetype, Gender gender, bool isCaptive) => $"{archetype}/{(isCaptive ? "captive" : "merc")}/{NameOf(gender)}";
     internal static SpokenLine ToLine(string[] line) => new(line[0], line.Length > 1 ? new(line[1]) : null);
+
+    internal static string BeforeKey<TDef>(string kind, Key<TDef> key) => $"{kind}/{key}";
+
+    /// <summary>One number picks several times, each time with what is left of it.</summary>
+    private static (int Left, string Picked) Picked(int number, string[] from) => (number / from.Length, from[number % from.Length]);
+
+    private static IEnumerable<string> WordsIn(string name) => name.ToLowerInvariant().Split(' ', '-');
 
     private Seq<SpokenLine> Spoken(string file, Gender gender, Moment moment, string? does) =>
         (_words.Find<Dictionary<string, string[][]>>(file, LineKey(moment, does))?.GetValueOrDefault(NameOf(gender)) ?? []).Select(ToLine).ToSeq();

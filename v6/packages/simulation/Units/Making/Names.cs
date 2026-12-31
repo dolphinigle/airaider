@@ -19,7 +19,7 @@ public static class Names
         (NameList list, string? given) = ofPeople.OrderBy(list => list != wanted).Select(list => (list, Given: Unused(list))).FirstOrDefault(one => one.Given is not null, (wanted, null));
         given ??= dice.Pick([.. wanted.Given.For(gender).SelectMany(source => source.Names)]);
         FullName name = new(given, family ?? FamilyName(list));
-        change.Set(UnitState.Names, used.With(name));
+        change.UseName(name);
         return (name, list.Key);
 
         string? Unused(NameList list)
@@ -37,7 +37,12 @@ public static class Names
         }
     }
 
-    private static UsedNames With(this UsedNames used, FullName name) => new(
-        used.Given.Contains(name.Given, StringComparer.OrdinalIgnoreCase) ? used.Given : [.. used.Given, name.Given],
-        [.. used.Family.Where(family => !family.Equals(name.Family, StringComparison.OrdinalIgnoreCase)), name.Family]);
+    /// <summary>A name somebody has now, also one the player gave: nobody else gets it.</summary>
+    internal static void UseName(this Change change, FullName name)
+    {
+        UsedNames used = change.Now.Of(UnitState.Names.Part);
+        change.Set(UnitState.Names, new(
+            used.Given.Contains(name.Given, StringComparer.OrdinalIgnoreCase) ? used.Given : [.. used.Given, name.Given],
+            [.. used.Family.Where(family => !family.Equals(name.Family, StringComparison.OrdinalIgnoreCase)), .. name.Family.Length > 0 ? [name.Family] : Array.Empty<string>()]));
+    }
 }

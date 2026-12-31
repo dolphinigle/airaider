@@ -36,6 +36,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 | `Disposition` | key, thralls only | from the first archetype; the player can change it |
 | `BodyType`, `Height` | key, centimetres | from the look's row (D-1212), since the picture shows them; the player can change both |
 | `Look` | key of a look in the cast. A drawn look lies over it, in `Drawn` | kept for good (D-0911) |
+| `FirstArchetype`, `Story`, `HasStoryEnd` | the archetype they were made with, which of its stories is theirs, and whether the last sentence is told | kept for good: another archetype brings no other life *(Claude's)* |
 | `Voice` | only the player's own pick *(Claude's)*; a made one lies over it, in `Drawn` | without a pick it is worked out: the first archetype's, for a captive or thrall the disposition's. So a voice recorded later is heard at once, and a change of archetype or standing needs no second step |
 | `Joined` | the week they came to us, as whatever they were then; never changes | how long they are here; Relations asks for it |
 | `StandingSince` | the week they became what they are now: set when they join, and anew with every `StandingChanged`; coming back from retirement leaves it alone | **the date everybody has (4127):** a merc "Joined" or, once a captive, "Converted"; a thrall "Enthralled"; a captive "Captive since". Captives are sorted by it. "Converted" when it is later than `Joined` *(Claude's)* |
@@ -46,9 +47,9 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Table `Injury`:** unit, kind (arm, leg, head, face, chest), star in half stars, which of its four names, the week. Its number gives the age.
 
-**Table `Attack`,** by unit: skill, star it was dealt at, style, element, move, mods, passive, weapon's name, attack's name, improvised or not. One a person, dealt when they are made, a captive's too, as in v5 (3902).
+**Table `Attack`,** by unit: skill, star it was dealt at, style, element, move, mods, passive, improvised or not, and `Naming`: one number thrown with it, out of which `packages/content` picks its name (part 9, "Attack names"), so no word of a language is in the state *(Claude's)*. One a person, dealt when they are made, a captive's too, as in v5 (3902).
 
-**Table `Words`,** by unit: biography, a few words on who they are, way of speaking, own instructions for pictures, the 17 look lines and four faces, 14 poses, three colours, what the background is shown as, the names of weapon and attack, and the lines for each moment. Each entry carries **who wrote it:** `Written` (ours), `AI`, `Player`. *The player's own are never overwritten.*
+**Table `Words`,** by unit: biography, a few words on who they are, way of speaking, own instructions for pictures, the 17 look lines and four faces, 14 poses, three colours, what the background is shown as, the names of weapon and attack, and the lines for each moment. Each entry carries **who wrote it:** `Ai` or `Player`. *The player's own are never overwritten.* What we wrote is not in the state: no entry means "as the game has it for everybody like them" *(Claude's)*. The texts are rows of content (`units/own-texts`: life story, who they are, way of speaking, shown as, weapon, attack, title), each with its longest length; the words for pictures come with 3.6a.
 
 **Table `Drawn`,** by unit, only who has something drawn or made *(Claude's)*: for portrait, figures and voice each the number of the one **kept** and of the one **waiting** beside the old, or none. So a new portrait can stand with the old figures. `KeepLook` puts the waiting one in the kept one's place, `DropLook` forgets it. A figure or face is taken from the kept one, else from the cast's `Look`; also when the file is missing on this PC.
 
@@ -61,9 +62,9 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 | `work beside`, `leisure` | an ambience |
 
 - **`OfTheLook`:** a drawn look's own sounds. They came with its poses, wait with its figures and go with them. A look of the cast has its sounds in the content, not here.
-- **`Player`:** what the player picked, each of the three figures (attack, work, leisure) by itself. Empty: the game's.
+- **`Player`:** what the player picked (`OwnSounds`), each of the three figures (attack, work, leisure) by itself. Empty: the game's.
 
-**Table `Supported`,** by unit: `Now`, the level their Morale or Terror carries, and `Next`, the one it will carry after this week. Needs, which stands above, writes both through `SetSupported`; Units only reads them for skills, HP and XP. No row, no limit: captives have none.
+**Table `Carried`,** by unit: `Now`, the level their Morale or Terror carries, and `Next`, the one it will carry after this week. Needs, which stands above, writes both through `SetCarried`; Units only reads them for skills, HP and XP. No row, no limit: captives have none.
 
 **Table `Leaving`:** unit, way (dismissed, let go, retires). Taken back until End week.
 
@@ -71,7 +72,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Part `PeopleSettings`:** the seven steps of each orientation (Almost none, Far fewer, Fewer, Default, More, Lots, Extreme; 4077), and `Shown`: men, women or both in the game's pictures (273, 3845). In the state and not in the profile, because both change what is rolled. *(Claude's)* `Shown` stands here and not in Quests, which only reads it for its curios and enemies: a child's gender needs it too, and Units can't ask Quests.
 
-**What stays of whom.** *Retired:* everything. *Gone:* `Unit`, `Skill`, `Attack`, `Words`, and of `Drawn` the kept splash and faces, all that their page shows; `Injury`, `Sounds`, `Supported` and the drawn figures go. *Turned away or tired of waiting:* `Gone` too, since the report and the memories may name them. Only somebody `Unmet` whom nobody ever saw (a child nobody waits for) goes whole.
+**What stays of whom.** *Retired:* everything. *Gone:* `Unit`, `Skill`, `Attack`, `Words`, and of `Drawn` the kept splash and faces, all that their page shows; `Injury`, `Sounds`, `Carried` and the drawn figures go. *Turned away or tired of waiting:* `Gone` too, since the report and the memories may name them. Only somebody `Unmet` whom nobody ever saw (a child nobody waits for) goes whole.
 
 **Forgotten: only who has no link left** (4239). Once a year Records gives the list of those to whom nothing leads any more (its part 8), and `Forget` takes their rows out and tells `UnitForgotten`; whoever keeps a row of theirs drops it. Their name stays in `Names`. Nobody here and nobody retired is ever on that list.
 
@@ -90,13 +91,13 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `Stay` | not leaving | |
 | *Retiring* | *is Retirement's command; it writes the `Leaving` row here* | `Stay` |
 | `Rename` | empty; over 24 letters | rename again |
-| `SetTitle` | not the avatar (914); over its length | set again |
-| `SetBody`, `SetHeight`, `SetBackgroundShown` | captive; over its length | set again |
-| `SetArchetypes` | captive; none or more than two; the same twice; clashes with the other | set again |
+| `SetBody`, `SetHeight` | captive; a body their gender hasn't; a height no look of their people and gender has | set again |
+| `SetArchetypes` | captive; none or more than two; the same twice; one that isn't for their people or gender. Two that clash may stand together: the player's word *(Claude's; as v5)* | set again |
 | `SetDisposition` | not a thrall | set again |
-| `SetWords` | captive; over its length | set again; clear gives the written ones back |
+| `SetText` (one of `units/own-texts`: life story, who they are, way of speaking, what the background is shown as, weapon, attack, title) | captive; over its length; the title of anybody but the avatar (914) | set again; empty gives the written one back |
+| `SetLines` of one moment | captive; a moment they never speak at; over four, or one over its length | set again; none gives the written ones back |
 | `SetVoice` | captive | set again |
-| `SetSounds` of one figure (3940, 3977): attack (`start`, `blow`, `touches`, `loud`), work (`work`, `work loud`, `work beside`) or `leisure` | captive; a name that isn't in that field's list; `touches` with a blow whose material isn't heard; a loudness for silent work | set again; clear ("Back to the game's sounds") gives that figure the look's own back |
+| `SetAttackSounds`, `SetWorkSounds`, `SetLeisureSound` (3940, 3977): attack (`start`, `blow`, `touches`, `loud`), work (`work`, `work loud`, `work beside`) or `leisure` | captive; a name that isn't in that field's list; `touches` with a blow whose material isn't heard | set again; clear ("Back to the game's sounds") gives that figure the look's own back |
 | `WearLook(first or drawn)` *(Claude's)* | nothing drawn is kept | set again: free, the drawn one stays kept |
 | `KeepLook`, `DropLook` | no drawn look waits | no: the old picture stays only if it was the cast's |
 | `AskLook` (the portrait's lines), `AskPoses` (all fourteen figures' lines), `AskPose` (one), `AskSplash`, `AskSheet`, `AskVoice` | captive; one is already running for them; `AskSheet`: no kept splash. *Credit and connection are the session's to check* | `Drop` in Asks |
@@ -108,6 +109,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 - A captive is not on the Character screen, so none of the above can be changed on them *(Claude's; v5 allows it)*. They are never drawn again (1055).
 - New archetypes bring their own lines and voice; the player's own lines stay (3412). Picture and life story stay too (1202; the story *Claude's*).
 - **Sounds are free and at once:** no AI, no price (3977). The element is added by the game and can't be picked, `along` neither. There is no sound for a blow on them: only enemies have one (3947).
+- A name is given and family name, together at most 24 letters; the family name may be empty.
 - `SetHeight` scales the sprite and can give or take Tall and Short.
 - An edit never changes attributes, skills or stars.
 
@@ -126,24 +128,21 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `GiveXp(change, unit, skill, xp, source)` | Work, Training, Quests, Items, Events, Trade (loans) | part 10 |
 | `Wound(change, unit, injury)` | Quests | one injury |
 | `Heal(change, injury, by whom or none)` | Work (Infirmary: the Doctor), Items | whole, or some stars less. `Healed` says by whom |
-| `SetSupported(change, unit, now, next)` | Needs | |
+| `SetCarried(change, unit, now, next)` | Needs | |
 | `SetLeaving(change, unit, way)` | Retirement | as `Dismiss` does |
 | `Return(change, unit)` | Retirement | `Retired` becomes `Merc` again: `BackSince` is the coming week, `WeeksAway` grows, `LeftIn` and `LeftBy` are empty again; tells `UnitJoined` from *retirement* |
 | `LeaversGo(change)` | Week | part 8 |
 | `Forget(change, units)` | Records, once a year | their rows go; refused for anybody here, retired or `Unmet` |
 | `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack` | Items | the owner of the items decides who may |
-| `AddTrait`, `DropTrait` | `SetHeight` here (Tall, Short); no module above today | takes the opposite away first |
 | `DealName(dice, race, gender, lists, family)` | Factions (envoys, leaders: `lists` empty, so any of their people's, by size), Relations (kin: the family's list and name) | from the same used names |
 
-**Effects** it adds to the shared language: `Wound`, `Heal`, `GiveXp`, `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack`.
+**Effects** of the shared language: `Wound`, `Heal`, `GiveXp`, `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack`. The calls are there; each becomes a word of content with the first module whose content says it (Items 3.10, Events) *(Claude's)*.
 
-**Conditions:** `StandingIs` (merc, thrall, captive); `HasSkill` (which or any, star, level, how many of them); `HasTrait` (body, personality, mood, mark; it also takes a body type, which is a field and no trait); `HasBackground` (the real one, never what it is shown as); `HasDisposition`; `IsOfPeople` (race); `HasStars` (a skill of so many stars); `HasMasteredSkill` (at its star's cap); `IsHurt`; `JustLevelledUp`; `LevelAtLeast`; `IsNew` (here under 4 weeks); `HereForWeeks` (`WeeksWithUs`); `OnlyOneOfTheirPeople`; `PeopleHere` (how many of a standing or a people live here). *(Readings of v5 `events/list/when.ts`.)*
+**Conditions:** `StandingIs` (merc, thrall, captive); `HasSkill` (for a named person: with Items, 3.10); `HasTrait` (body, personality, mood, mark); `HasBody` (the body type, a field and no trait); `HasBackground` (the real one, never what it is shown as); `HasDisposition`; `IsOfPeople` (race); `HasStars` (a skill of so many stars); `HasMasteredSkill` (at its star's cap); `IsHurt`; `JustLevelledUp`; `LevelAtLeast`; `IsNew` (here under 4 weeks); `HereForWeeks` (`WeeksWithUs`); `OnlyOneOfTheirPeople`; `PeopleHere` (how many of a standing, a people or a skill live here). *(Readings of v5 `events/list/when.ts`.)*
 
 ## 5. Facts
 
-**Tells:** `UnitJoined` (standing, from where: the start, hired, captured, born here, **retirement** ...), `UnitLeft` (cause: dismissed, let go, sold, escaped, hunger, **retired**, contact cut ...), `StandingChanged` (from, to), `LeavingSet`, `LeavingTakenBack`, `XpGained` (skill, how much, from what), `SkillLevelRose`, `LevelRose`, `SkillAdded`, `SkillForgotten`, `StarChanged`, `Wounded`, `LaidUp`, `Healed` (by a bed or an item), `AttackDealt`, `TraitChanged`, `ArchetypesChanged`, `LookChanged`, `Renamed`.
-
-`LookChanged` also when only sounds changed.
+**Tells:** `UnitJoined` (standing, from where: the start, hired, captured, born here, **retirement** ...), `UnitLeft` (cause: dismissed, let go, sold, escaped, hunger, **retired**, contact cut ...), `StandingChanged` (from, to), `LeavingSet`, `LeavingTakenBack`, `XpGained` (skill, how much, from what), `SkillLevelRose`, `LevelRose`, `SkillAdded`, `SkillForgotten`, `StarChanged`, `Wounded`, `LaidUp`, `Healed` (by a bed or an item), `AttributeMoved`, `AttackDealt`, `TraitChanged`. **What only a screen would hear is no fact** *(Claude's)*: a new name, archetype, body, text or sound is in the state, and the screens are worked out from it.
 
 **Hears:** Asks `Answered` for the kinds it registered: the recruit's card, the attack's names, the thrall's words, the look, the splash, the sheet, the voice.
 
@@ -155,9 +154,8 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 |---|---|---|---|
 | `Attribute` | attribute as born, less injuries | none above | Relics (one, all five); the attack's passive (+1) |
 | `BornAttribute` | the rolled number | none | race (±1), body and personality traits (±1, Very ±2). *These are bonuses somebody brings along (`GivesTo`): looked up only for whom a number is worked out, so they hold for whoever is not met yet or gone, and cost nothing for all the others* |
-| `SkillLevel` | the lower of own level and `Supported` | never under 0 | Relics (one skill, all skills), then the shares of part 10 |
+| `SkillLevel` | the lower of own level and `Carried` | never under 0 | Relics (one skill, all skills), then the shares of part 10 |
 | `Hp` | part 10 | | Relics; class steps; battle items (Fight) |
-| `SkillXp` | the XP a week of work or a quest gives | | nobody; the ×4 of part 10 is a rule of its own |
 | `Growth` | 100%: whether they learn at all | | Vacation (*times* 0). At 0 no XP of any kind is taken, and a full bar waits, also when Morale would carry the next level (4167) |
 
 Traits also give bonuses to numbers above Units. They are plain bonus rows on the trait: `UnitWork` (Work), `Wage` and `TraitMood` (Needs), `QuestGold` (Quests), `Damage`, `Cooldown` and `Crit` (Fight).
@@ -169,7 +167,7 @@ Traits also give bonuses to numbers above Units. They are plain bonus rows on th
 - `StarCap`, `LevelNow` (lower of level and supported), `EffectiveSkill`, `AttributesNow` with reasons, `HpMax`.
 - `AttackNow`; `FightSkill`; `FightLevel`: the order wherever fighters stand in a row. There is no Power (2414).
 - `IsLaidUp`: three injuries. `WorstInjury`: highest star, then oldest. `Fee` of an injury.
-- `LinesFor(unit, moment)`: player's own, else the AI's, else the first archetype's written ones for skill, gender and moment.
+- `LinesOf(unit, moment)` *(in `packages/content`, which holds the written ones)*: player's own, else the AI's, else the first archetype's written ones for skill, gender and moment.
 - `SoundsOf(unit)`: for each of the three figures the player's, else the drawn look's, else the cast look's.
 - `Biography`: part 10, "The life story".
 - `PairName`: name of the two archetypes in this order.
@@ -208,7 +206,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Strengths of a lean (6) | word, chance: 100, 99, 95, 80, 75, 40% | `P.tickets.strength` |
 | How common an orientation is (7) | word, weight (4077) | part 10, step 12 |
 | Moves (29; v5's "abilities"), mods, passives, styles, elements | what each does in a fight, as a list of parts that Fight knows ([Fight.md](Fight.md) part 9) | `v5/src/engine/fight` data, `docs/design/combat.md` |
-| Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
+| Attack names: "Fearless Rank Breaker" | the move in this style (34,967), and a word before it for a personality trait, a mod or the passive of theirs (6,450); never a word that is in both; the player's own instead. Made by `tools/content/describing.py` | `data/pools/move-actions.json`, `move-modifiers.json`; the rule: v5 `engine/names/moves.ts` |
 | Injuries | five kinds, attribute, four names each | `content.ts` `INJURY_KINDS` |
 | Life stories, two for each archetype, background, gender, and merc or captive: 47,880 (3999) | job, story, last sentence | `experiments/E-0761…/final/<Background>.json` (`mw`, `mm`, `cw`, `cm`: merc or captive, woman or man) |
 | What a captive says when revealed: 2,668 | disposition, main skill or style, gender | `experiments/E-0756…/lines.json`, expressions in `voices.json` |
@@ -380,7 +378,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 
 **The life story** (3956, 3959, 3960, 3999; [prompts.md](../prompts.md) 4d)
 
-- `Biography` = the look's own line, the story, the last sentence. The player's or the AI's text takes the place of the whole.
+- The life story (`StoryOf`, in `packages/content`) = the look's own line, the story, the last sentence. The player's or the AI's text takes the place of the whole.
 - **Which story:** archetype (the first, never the disposition), background, gender, merc or captive as they were made. One of two, by dice. It stays when standing or archetype changes.
 - **Its job is what the background is shown as.** *Soldier: city guard.*
 - **The last sentence:** a merc's says why they look for a new company. A captive's says how they were caught: shown only if somebody else caught them (`From`: Captive Market, faction, Prestige, request), not after a quest or an event.

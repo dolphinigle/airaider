@@ -12,6 +12,9 @@ namespace Misfits.Units;
 /// <param name="Tall">And among the tallest.</param>
 /// <param name="Mods">On an attack, by its star.</param>
 /// <param name="Stories">How many life stories are written for each kind of person.</param>
+/// <param name="LongestName">Letters of given and family name together.</param>
+/// <param name="MostLines">So many the player may write for one moment.</param>
+/// <param name="LongestLine">Letters.</param>
 /// <param name="NewForWeeks">So long somebody is new here.</param>
 public sealed record UnitNumbers(
     Key<UnitNumbers> Key,
@@ -28,6 +31,9 @@ public sealed record UnitNumbers(
     Key<Trait> Tall,
     ImmutableSortedDictionary<Star, ImmutableSortedDictionary<int, int>> Mods,
     int Stories,
+    int LongestName,
+    int MostLines,
+    int LongestLine,
     int NewForWeeks) : IRow<UnitNumbers>;
 
 /// <param name="Skills">So many of the best skills it may go with.</param>

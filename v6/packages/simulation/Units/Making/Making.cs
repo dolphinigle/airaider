@@ -11,14 +11,14 @@ public static class Making
         (Id<Unit> id, Dice dice) = Begin(change);
         Promises promised = Promises.That(change.Now, dice, order.Leans);
         Inborn inborn = Birth.Throw(change.Now, dice, promised);
-        return Finish(change, dice, id, order.As, order.From, inborn, promised.Background, ticket: null);
+        return Finish(change, dice, id, order, inborn, promised.Background, ticket: null);
     }
 
     /// <summary>A child comes home: what stands on the ticket is as it was, the rest is dealt now.</summary>
     public static Id<Unit> Make(this Change change, Ticket ticket, Line from)
     {
         (Id<Unit> id, Dice dice) = Begin(change);
-        return Finish(change, dice, id, Standing.Merc, from, ticket.Inborn, background: null, ticket);
+        return Finish(change, dice, id, new(Standing.Merc, from) { WeKnowTheRest = true }, ticket.Inborn, background: null, ticket);
     }
 
     private static (Id<Unit>, Dice) Begin(Change change)
@@ -27,14 +27,14 @@ public static class Making
         return (id, change.Dice("somebody new", id.Number));
     }
 
-    private static Id<Unit> Finish(Change change, Dice dice, Id<Unit> id, Standing madeAs, Line from, Inborn inborn, Key<Background>? background, Ticket? ticket)
+    private static Id<Unit> Finish(Change change, Dice dice, Id<Unit> id, Order order, Inborn inborn, Key<Background>? background, Ticket? ticket)
     {
         Reading now = change.Now;
         Key<Skill> main = MainSkills.Of(now, dice, inborn);
         Key<Background> was = background ?? Characters.Background(now, dice, inborn.Skills, main, alwaysSuits: ticket is not null);
         Attack attack = Attacks.Deal(now, dice, inborn, main, was);
         Key<Archetype> archetype = Characters.Archetype(now, dice, inborn);
-        LookWanted wanted = new(LookGroup.Of(inborn, madeAs, main, attack.Style), archetype);
+        LookWanted wanted = new(LookGroup.Of(inborn, order.As, main, attack.Style), archetype);
         Look look = ticket is null ? Casting.LookFor(now, wanted, background) : Casting.LookOfItsOwn(now, wanted, ticket.NameList);
         (FullName name, Key<NameList> list) = ticket is null ? change.DealName(dice, inborn.People, inborn.Gender, look.Heritage is { } heritage ? now.Def(heritage).Lists : []) : (ticket.Name, ticket.NameList);
 
@@ -44,18 +44,20 @@ public static class Making
         {
             Id = id,
             Standing = Standing.Unmet,
-            MadeAs = madeAs,
+            MadeAs = order.As,
             Name = name,
             NameList = list,
-            From = from,
+            From = order.From,
             People = inborn.People,
             Gender = inborn.Gender,
             Attributes = inborn.Attributes,
-            Traits = [.. inborn.Traits, .. Heightened(now, look)],
+            Traits = [.. inborn.Traits, .. HeightTrait(now, look.People, look.Gender, look.Height) is { } height ? [height] : Array.Empty<Key<Trait>>()],
             MainSkill = main,
             OtherStyle = attack.Style is null ? null : Attacks.OtherStyle(now, dice, inborn, main, was),
             Background = was,
             Story = dice.Below(now.The<UnitNumbers>().Stories),
+            HasStoryEnd = !order.WeKnowTheRest,
+            FirstArchetype = archetype,
             Archetypes = [archetype],
             Look = look.Key,
             Body = look.Body,
@@ -64,10 +66,10 @@ public static class Making
         return id;
     }
 
-    private static IEnumerable<Key<Trait>> Heightened(Reading reading, Look look)
+    /// <summary>Short, Tall or nothing worth a word, among their own people and gender.</summary>
+    internal static Key<Trait>? HeightTrait(Reading reading, Key<People> people, Gender gender, int height)
     {
-        Heights heights = reading.Defs<Heights>().Single(one => one.People == look.People && one.Gender == look.Gender);
-        if (look.Height <= heights.ShortUpTo) return [reading.The<UnitNumbers>().Short];
-        return look.Height >= heights.TallFrom ? [reading.The<UnitNumbers>().Tall] : [];
+        Heights heights = reading.HeightsOf(people, gender);
+        return height <= heights.ShortUpTo ? reading.The<UnitNumbers>().Short : height >= heights.TallFrom ? reading.The<UnitNumbers>().Tall : null;
     }
 }

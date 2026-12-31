@@ -16,13 +16,12 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Units | `LetGo` | a captive leaves at End week |
 | Units | `Stay` | takes either back, and a retirement |
 | Units | `Rename` | another name |
-| Units | `SetTitle` | a title of their own |
 | Units | `SetBody` | the body that is drawn |
 | Units | `SetHeight` | the height; may give or take Tall and Short |
-| Units | `SetBackgroundShown` | what their background is called |
 | Units | `SetArchetypes` | one or two archetypes |
 | Units | `SetDisposition` | a thrall's disposition |
-| Units | `SetWords` | biography, lines, way of speaking, names of weapon and attack |
+| Units | `SetText` | life story, way of speaking, names of weapon and attack, what the background is called, the avatar's title |
+| Units | `SetLines` | what they say at one moment |
 | Units | `SetVoice` | the voice |
 | Units | `KeepLook` | takes the drawn picture |
 | Units | `WearLook` | the first look or the drawn one |
@@ -33,7 +32,9 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Units | `AskSplash` | has the splash drawn |
 | Units | `AskSheet` | has the figures drawn |
 | Units | `AskVoice` | has the lines spoken |
-| Units | `SetSounds` | the sounds of attack, work and leisure |
+| Units | `SetAttackSounds` | how their attack sounds |
+| Units | `SetWorkSounds` | how their work sounds |
+| Units | `SetLeisureSound` | how their free time sounds |
 | Units | `SetOrientations` | how common each orientation is |
 | Units | `SetShownPeople` | men or women in the game's pictures |
 | Fort | `OpenPlace` | digs or builds a new place |
@@ -160,7 +161,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Units | `XpGained`, `SkillLevelRose`, `LevelRose`, `SkillAdded`, `StarChanged`, `Wounded` | Records |
 | Units | `LeavingSet` | Records (a retirement) |
 | Units | `LeavingTakenBack` | Retirement |
-| Units | `SkillForgotten`, `AttackDealt`, `ArchetypesChanged`, `LookChanged`, `Renamed` | the screens only |
+| Units | `SkillForgotten`, `AttributeMoved`, `AttackDealt` | the screens only |
 | Fort | `BuildingBuilt` | Work, Items, Factions, Trade, Prestige, Events, Records |
 | Fort | `TierRaised` | Prestige, Records |
 | Fort | `RoomDemolished` | Work |
@@ -229,9 +230,8 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Stock | `Keeping` | 100%; spoiling is divided by it | Fort (Warehouse, Guild Vaults) |
 | Units | `Attribute` | as born, less injuries | Relics; Units (the attack's passive) |
 | Units | `BornAttribute` | the rolled number | Units (race, traits) |
-| Units | `SkillLevel` | own level or `Supported`, the lower | Relics |
+| Units | `SkillLevel` | own level or `Carried`, the lower | Relics |
 | Units | `Hp` | 50 a WP | Relics; Units (class steps); Fight (battle items) |
-| Units | `SkillXp` | the XP of a week of work or a quest | nobody today |
 | Units | `Growth` | 100%; at 0 nobody learns or rises | Vacation (*times* 0) |
 | Work | `UnitWork` | 1 + 0.5 × (level − 1) | Units (traits); Relics (a building); Relations (friend, rival; heavily pregnant, *times*); Events; Captives (recovering, *times*) |
 | Work | `Effectiveness` | 100% of a building | Fort (tiers, gold levels, T5); Work (toggles); Prestige (own bonus) |
@@ -320,8 +320,9 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Stock | `RunsLow` | Events |
 | Stock | `HasPile` | Events |
 | Units | `StandingIs` | Events |
-| Units | `HasSkill` | Items, Events |
+| Units | `HasSkill` | Items |
 | Units | `HasTrait` | Events |
+| Units | `HasBody` | Events |
 | Units | `HasBackground` | Events |
 | Units | `HasDisposition` | Events |
 | Units | `IsOfPeople` | Events |

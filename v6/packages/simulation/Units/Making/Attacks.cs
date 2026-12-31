@@ -5,6 +5,9 @@ namespace Misfits.Units;
 /// <summary>What somebody fights with. A fighter's comes from their main skill; whoever is none makes do with the class of their main skill's attribute.</summary>
 internal static class Attacks
 {
+    /// <summary>More than there are names, so each of them can come.</summary>
+    private const int ManyNames = 1_000_000_000;
+
     public static Attack Deal(Reading reading, Dice dice, Inborn who, Key<Skill> main, Key<Background> background)
     {
         Skill skill = reading.Def(main);
@@ -26,6 +29,7 @@ internal static class Attacks
         DamageKind[] elements = [.. reading.Defs<DamageKind>().Where(kind => kind.IsMagic)];
         Attack attack = new(fightsAs.Key, star, move.Key, [])
         {
+            Naming = dice.Below(ManyNames),
             Style = style?.Key,
             Element = fightsAs.Element == Element.Always ? style?.Damage ?? dice.Pick(elements).Key : null,
         };

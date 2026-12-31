@@ -32,6 +32,10 @@ public sealed record Unit
     public required Key<Background> Background { get; init; }
     /// <summary>Which of the stories written for people like them is theirs, from 0.</summary>
     public required int Story { get; init; }
+    /// <summary>What they were made with. Their life story is of it, whatever archetype the player gives them.</summary>
+    public required Key<Archetype> FirstArchetype { get; init; }
+    /// <summary>It says at its end why they look for a company, or who caught them. Not where the player was there: whom we caught, who was born here.</summary>
+    public required bool HasStoryEnd { get; init; }
     /// <summary>One or two; the first leads.</summary>
     public required Seq<Key<Archetype>> Archetypes { get; init; }
     /// <summary>How a thrall bears it. Nobody else has one yet.</summary>
@@ -40,6 +44,8 @@ public sealed record Unit
     public required Key<Body> Body { get; init; }
     /// <summary>In centimetres.</summary>
     public required int Height { get; init; }
+    /// <summary>The one the player picked. None: that of who they are.</summary>
+    public Key<Voice>? Voice { get; init; }
 
     /// <summary>The week their level last rose.</summary>
     public int? LevelRoseIn { get; init; }
@@ -72,8 +78,23 @@ public sealed record Attack(Key<Skill> Class, Star Star, Key<Move> Move, Seq<Key
     /// <summary>None: the damage of its class.</summary>
     public Key<DamageKind>? Element { get; init; }
     public Key<Passive>? Passive { get; init; }
+    /// <summary>Thrown with it: which of all the names written for such attacks it has.</summary>
+    public int Naming { get; init; }
 
     public bool IsImprovised => Style is null;
+}
+
+/// <summary>Who wrote something about somebody. What the player wrote nobody writes over.</summary>
+public enum Writer { Ai, Player }
+
+public sealed record WrittenText(string Says, Writer By);
+
+public sealed record WrittenLines(Seq<string> Says, Writer By);
+
+/// <summary>What is written about one person alone. What isn't here is as the game has it for everybody like them.</summary>
+public sealed record OwnWords(ImmutableSortedDictionary<Key<OwnText>, WrittenText> Texts, ImmutableSortedDictionary<Key<Moment>, WrittenLines> Lines)
+{
+    public static readonly OwnWords None = new(ImmutableSortedDictionary<Key<OwnText>, WrittenText>.Empty, ImmutableSortedDictionary<Key<Moment>, WrittenLines>.Empty);
 }
 
 /// <summary>The level somebody's Morale or Terror carries, and the one it will carry after this week. The module that counts them writes it.</summary>
@@ -99,6 +120,8 @@ internal static class UnitState
     public static readonly TablePen<Id<Unit>, Unit> Units = new("units", 1);
     public static readonly TablePen<Id<Unit>, ImmutableSortedDictionary<Key<Skill>, OwnSkill>> Skills = new("unit-skills", 1);
     public static readonly TablePen<Id<Unit>, Attack> Attacks = new("unit-attacks", 1);
+    public static readonly TablePen<Id<Unit>, OwnWords> Words = new("unit-words", 1);
+    public static readonly TablePen<Id<Unit>, OwnSounds> Sounds = new("unit-sounds", 1);
     public static readonly TablePen<Id<Injury>, Injury> Injuries = new("injuries", 1);
     public static readonly TablePen<Id<Unit>, Carried> Carried = new("carried", 1);
     public static readonly TablePen<Id<Unit>, Leaving> Leaving = new("leaving", 1);

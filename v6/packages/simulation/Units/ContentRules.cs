@@ -30,6 +30,7 @@ internal static class ContentRules
     private static IEnumerable<string> OfNumbers(Reading reading, UnitNumbers numbers)
     {
         if (!Star.All.SequenceEqual(numbers.Mods.Keys)) yield return "\"mods\" needs a row for each star.";
+        if (reading.Find(OwnText.Attack) is null) yield return $"what somebody calls their attack needs the text '{OwnText.Attack}'.";
         if (reading.Defs<Skill>().Max(skill => skill.LeastStar) > numbers.Stars.Keys.Last()) yield return "some skill needs more stars than are ever thrown.";
         foreach (TraitGroup group in numbers.Traits.SelectMany(odds => odds.Groups).GroupBy(group => group).Where(group => group.Count() > 1).Select(group => group.Key)) yield return $"{group} is thrown twice.";
         foreach (Key<Trait> height in new[] { numbers.Short, numbers.Tall })

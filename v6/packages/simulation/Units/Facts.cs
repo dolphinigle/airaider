@@ -31,6 +31,9 @@ public sealed record SkillForgotten(Id<Unit> Unit, Key<Skill> Skill) : Fact;
 
 public sealed record AttributeMoved(Id<Unit> Unit, Key<AttributeKind> Up, Key<AttributeKind> Down) : Fact;
 
+/// <summary>One of the two, or both: from Short to Tall.</summary>
+public sealed record TraitChanged(Id<Unit> Unit, Key<Trait>? Lost, Key<Trait>? Got) : Fact;
+
 public sealed record AttackDealt(Id<Unit> Unit) : Fact;
 
 public sealed record Wounded(Id<Unit> Unit, Injury Wound) : Fact;

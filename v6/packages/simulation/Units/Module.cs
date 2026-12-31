@@ -30,6 +30,7 @@ public sealed class UnitsModule : Module
         AddFacts(to);
         Asking.Add(to);
         Orders.Add(to);
+        Describing.Add(to);
         ContentRules.Add(to);
         LookRules.Add(to);
         VoiceRules.Add(to);
@@ -63,6 +64,7 @@ public sealed class UnitsModule : Module
         to.Content<Noise>("units/noises");
         to.Content<Voice>("units/voices");
         to.Content<Moment>("units/moments");
+        to.Content<OwnText>("units/own-texts");
         to.Numbers<UnitNumbers>("units/numbers");
         to.Numbers<GrowthNumbers>("units/growth");
         to.Numbers<WoundNumbers>("units/wounds");
@@ -75,6 +77,8 @@ public sealed class UnitsModule : Module
         to.Part(UnitState.Units.Table);
         to.Part(UnitState.Skills.Table);
         to.Part(UnitState.Attacks.Table);
+        to.Part(UnitState.Words.Table);
+        to.Part(UnitState.Sounds.Table);
         to.Part(UnitState.Injuries.Table);
         to.Part(UnitState.Carried.Table);
         to.Part(UnitState.Leaving.Table);
@@ -118,6 +122,7 @@ public sealed class UnitsModule : Module
         to.Fact<SkillAdded>();
         to.Fact<SkillForgotten>();
         to.Fact<AttributeMoved>();
+        to.Fact<TraitChanged>();
         to.Fact<AttackDealt>();
         to.Fact<Wounded>();
         to.Fact<LaidUp>();

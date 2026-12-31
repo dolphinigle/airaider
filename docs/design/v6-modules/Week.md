@@ -60,7 +60,7 @@ None.
 
 | # | Step | Module | Dice | Home | Why here |
 |---|---|---|---|---|---|
-| 1 | `ForeseeSpirits`: the level each unit will carry after this week (`LevelsNextWeek`) is written into Units' `Supported` | Needs | no | **yes** | First of all: lessons use the higher of this week's and next week's level (1088) |
+| 1 | `ForeseeSpirits`: the level each unit will carry after this week (`LevelsNextWeek`) is written into Units' `Carried` | Needs | no | **yes** | First of all: lessons use the higher of this week's and next week's level (1088) |
 | 2 | `SquadLeaves`: a full squad's `Duty` rows turn from *planned* to *on a quest*, the goods of its battle items are taken. A squad that isn't full is let go | Quests | no | **yes** | Before everything at home, so that nobody works at home and is on the quest too, and the squad's goods go first, as they were promised to it (D-0993) |
 | 3 | `SeatLessons`: teacher and pupil of each lesson get a `Duty` (also without a quest) | Training | no | **yes** | After 2: who is on the quest or on loan can't teach. Before the work, where their seats stand empty |
 | 4 | `RoomPlayed`, one step a room: checks, fights, wounds | Quests, with Fight | **yes** | no | Before everything at home, since its gold can pay the week's fees and wages |
@@ -81,7 +81,7 @@ None.
 | 12 | `CountIdle`: who of the idle is on vacation (Vacation); then `Use`: needs and dreads draw their goods | Vacation, Needs | no | **yes** | After 6 and 8; `CountIdle` first, since who is on vacation uses 90% less |
 | 13 | `CountHunger`: hunger and thirst are counted; whoever was short three weeks in a row leaves, one a week at most | Needs | no | **yes** | Straight after 12. Before the wages: who leaves draws none |
 | 14 | `PeopleMeet`: friends, rivals, couples; whose wedding, birth, first birthday or return falls in the coming week; their moods | Relations | **yes** | no | After the quest and the work (who was together), before Morale, so the moods count now |
-| 15 | `SetSpirits`: Morale and Terror; from them the level each unit may use (Units' `SetSupported`) | Needs | no | **yes** | After 11, 12 and 14. Before 17 to 19, which it limits |
+| 15 | `SetSpirits`: Morale and Terror; from them the level each unit may use (Units' `SetCarried`) | Needs | no | **yes** | After 11, 12 and 14. Before 17 to 19, which it limits |
 | 16 | `PayWages`, into debt if need be | Needs | no | **yes** | After all income of the week but the loans |
 | 17 | `Learn`: what people learned at work | Work | no | **yes** | After 15: a skill rises only as far as the new Morale allows |
 | 18 | `LessonsPay`: what the pupils learned | Training | no | **yes** | the same |

@@ -17,6 +17,8 @@ public sealed record FigureSound(Key<FigureSound> Key, FigurePart Part, string C
     /// <summary>The game's sound; none is silence.</summary>
     public string? Sound { get; init; }
     public Key<FigureSoundGroup>? Group { get; init; }
+    /// <summary>A blow of which one hears what the weapon is made of.</summary>
+    public bool HearsMaterial { get; init; }
     /// <summary>It comes back every now and then instead of running on.</summary>
     public bool NowAndThen { get; init; }
 }
@@ -41,6 +43,19 @@ public sealed record LookSounds(AttackSounds Attack)
     public Key<FigureSound>? WorkBeside { get; init; }
     public Key<FigureSound>? Leisure { get; init; }
 }
+
+/// <summary>What the player picked for somebody, each figure by itself. None: the look's.</summary>
+public sealed record OwnSounds
+{
+    public AttackSounds? Attack { get; init; }
+    public WorkSounds? Work { get; init; }
+    public LeisureSound? Leisure { get; init; }
+}
+
+/// <summary>Both can be silent.</summary>
+public sealed record WorkSounds(Key<FigureSound>? Work, Loudness Loud, Key<FigureSound>? Beside);
+
+public sealed record LeisureSound(Key<FigureSound>? Sound);
 
 /// <summary>The attack of whoever the AI gave none.</summary>
 public sealed record StandInSounds(Key<StandInSounds> Key, AttackSounds Attack) : IRow<StandInSounds>

@@ -7,6 +7,7 @@ ROSTER, TICKETS, FIGHT = V5['params']['roster'], V5['params']['tickets'], V5['pa
 
 BODY_TRAITS = [[0, 70], [1, 25], [2, 4], [3, 1]]  # Point 2914: up to three, for everybody. v5's list stops at two.
 STORIES = 2  # Point 3999: two for each kind of person.
+LONGEST_NAME, MOST_LINES, LONGEST_LINE = 24, 4, 200  # Units.md part 3.
 NEW_FOR_WEEKS = 4  # Units.md part 4, IsNew.
 NAMES = {'guaranteed': 'Guaranteed', 'nearSure': 'Near sure', 'veryLikely': 'Very likely', 'likely': 'Likely', 'probably': 'Probably', 'maybe': 'Maybe'}
 # Point 4077: what the share of an orientation counts for, against the others. Whole numbers: 3 is a hundredth, 300 is as it is.
@@ -50,7 +51,7 @@ def numbers():
         ],
         'stronger': share(ROSTER['veryLooksChance']), 'short': 'short', 'tall': 'tall',
         'mods': [[star(stars), [one for one in each(odds) if one[1]]] for stars, odds in sorted(FIGHT['modOdds'].items(), key=lambda one: float(one[0]))],
-        'stories': STORIES, 'newForWeeks': NEW_FOR_WEEKS,
+        'stories': STORIES, 'longestName': LONGEST_NAME, 'mostLines': MOST_LINES, 'longestLine': LONGEST_LINE, 'newForWeeks': NEW_FOR_WEEKS,
     }], expect=1)
 
 

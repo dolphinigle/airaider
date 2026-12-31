@@ -118,7 +118,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `disposition` 572 | a thrall's | 31 | Units `HasDisposition` |
 | `people` 454, `have_people` 39 | race of `A`; any here | 9 | Units `IsOfPeople`, `PeopleHere` |
 | `job` 607 | works at | 42 buildings | Work `WorksIn` |
-| `have_skill` 21 | anybody of ours, merc or thrall, knows it; nobody is named | 21 skills | Units `HasSkill`, in anybody |
+| `have_skill` 21 | anybody of ours, merc or thrall, knows it; nobody is named | 21 skills | Units `PeopleHere` with the skill |
 | `life` 222 | in the squad, new here, no work this week, on a loan, in a lesson, has a job; high or low spirits; levelled up, master of a skill, five stars, first kill; badly hurt, knocked down on the quest; a year here, only one of their people; escaped; still recovering from having been our captive (12 rows, 4110, 4118) | 19 | Quests `WasInSquad`, `FellOnQuest`; Units `IsNew`, `HereForWeeks`, `JustLevelledUp`, `HasMasteredSkill`, `HasStars`, `IsHurt`, `OnlyOneOfTheirPeople`; Work `HasJob`, `IsAwayFor` (a loan); Training `IsInLesson`; Needs `SpiritsAre`; Epithets `FirstKillJustNow`; Captives `IsRecovering`; own `JustEscaped` |
 | `epithet` 272 | was earned, first time | the 107, some by skill or people | Epithets `HasEpithet` |
 | `bond` 143 | `A` and `B` are | friends, best friends, rivals, sworn enemies, lovers, engaged, married, exes, siblings, parent and grown child | Relations `AreTied` |
