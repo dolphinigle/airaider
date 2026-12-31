@@ -34,7 +34,7 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | `WeeksLeft` | 3, 2, 1 |
 | `Marked` | turned away (the button says Dismiss for a recruit, Let go for a captive); they leave at End week |
 
-**Part `Wish`:** the recruit building's notice and the Captive Market's: one skill, one people or gender each, or none.
+**Part `Wish`:** the recruit building's notice and the Captive Market's: one skill or none; any number of peoples and of genders, or none; whether it works on all recruits or only this building's (rule 15; 4149).
 
 **Not kept:** the gold a find is worth (rule 17), the chance of a lean (its strength says it), the star of a person (Units knows).
 
@@ -47,7 +47,7 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | `Capture(unit)` | they don't wait; no free pen | nothing | no |
 | `TurnAway(one or several units)`: all shown can be marked at once | they don't wait; marked already | nothing | yes, until End week |
 | `UndoTurnAway(one or several units)` | not marked | nothing | |
-| `SetWish(building, skill / people / gender, or none)` | the upgrade for the notice isn't built (`UpgradeIsBought`). Factions forbids a people whose blueprint is missing | nothing | yes, by setting it again |
+| `SetWish(building, skill or none, peoples, genders, for all recruits or not)` | the upgrade for the notice isn't built (`UpgradeIsBought`). Factions forbids a people whose blueprint is missing | nothing | yes, by setting it again |
 
 - Recruits, captives, relics and chests can be mixed among the five. (2956)
 - **A chest needs no Warehouse.** (3845) A relic opens without a Reliquary too; only wearing it needs one.

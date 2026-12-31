@@ -25,6 +25,7 @@
    - **each background and personality trait helps in one building** (4102), and the traits' share in the efficiency table with the new prices of gold levels (4105, 4109);
    - **the dates** joined, converted, enthralled, captive since; captives newest first (4127);
    - **the big disasters** that take half or 90% of a need's or a building's goods (4131);
+   - **eleven small things from v5** that no page named (4149): [v6-rules.md](v6-rules.md), last group; each already stands at its screen in v6-screens.md, but not in a task: 3.12 (saves), 3.15, 3.16, 3.17, 5.9, 5.10, the Options page;
    - **voices of the envoys, cries of the enemies, grunts at the curios** (4101, 4120, 4123).
 2. **Take each through the whole plan:** rule, module page, [all-words.md](v6-modules/all-words.md), content table, screen, pictures and sounds, AI, balance. Mend what is missing or still says the old thing.
 3. **Give each a task:** a row of its own or a line in one that is there, with its proof. Then look at the order, at what can go side by side (section 8) and at tasks grown too big.
@@ -76,7 +77,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 3.12 | **Week:** the list of steps, End week, the forecast | | the forecast and the real week agree wherever no dice fall |
 | 3.13 | **The full fort,** made by a script | 3.12 | the lag test runs on it with every change from here on |
 | 3.14 | **The Kit, second part** | from 3.4 on | screens 3 "Second" |
-| 3.15 | **Screens A:** the fort with camera, rooms, people at work; dragging; goods bar; top bar; the sounds of the fort by how near the camera is, and its music by season (C26) | after 3.12 | beside their pictures; no lag in the full fort |
+| 3.15 | **Screens A:** the fort with camera, rooms, people at work (who stands where: [place-art.md](place-art.md#who-stands-in-a-room)); dragging; goods bar; top bar; the sounds of the fort by how near the camera is, and its music by season (C26) | after 3.12 | beside their pictures; no lag in the full fort |
 | 3.16 | **Screens B:** Build (with the warning when nobody can work there, C9), Jobs, Toggles, data view, building tree | 3.15 | the same |
 | 3.17 | **Screens C:** the buildings' pages with their right descriptions and workplace icons (C10, C22), goods list and page, a good's popup | 3.15 | the same |
 | 3.18 | **Screens D:** Roster, a unit's page, Morale, Terror, relics, Inventory, Character without drawing | 3.15 | the same |
