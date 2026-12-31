@@ -142,5 +142,41 @@
   "kit": "a small brass candle dish with one lit candle, and five little teardrop-shaped candle-flame sprites floating around it",
   "variant": "candle-flame sprites",
   "work": "Alchemy: blends scented lamp oils and warming salves"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Catkin white-coal stoker",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet catkin camp stoker who fights with white-hot coals and warms everyone's tents without a word.",
+  "personality": "cool, silent, observant, dependable, secretly caring",
+  "expression": "a blank, level gaze with closed lips",
+  "face": "a finely cut, narrow adult face with pale beige skin, smooth flat cheeks, a slim straight nose and a small, well-shaped mouth; pale amber eyes with slit pupils under straight, thin brows; very straight blue-black hair in a low, waist-long tail; cream cat ears with dark smoky tips",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth pale beige skin, a long cream cat tail with a dark smoky tip",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "stoker's jacket and wide pleated trousers",
+  "clothes": "a short, boxy iron-brown stoker's jacket of thick wool, double-breasted with two rows of dark horn buttons and a closed stand collar, ending at the narrow waist above wide, high-waisted ice-blue trousers in crisp pleats to the ankle, sulphur-yellow leather gloves and plain iron-brown ankle boots",
+  "palette": [
+   [
+    "iron brown",
+    "#5a4238"
+   ],
+   [
+    "ice blue",
+    "#b9dcea"
+   ],
+   [
+    "sulphur yellow",
+    "#c9d64a"
+   ]
+  ],
+  "kit": "a pair of long iron tongs and a handful of white-hot coals floating in the air around her",
+  "variant": "tongs and white-hot coals",
+  "work": "Smithing: stokes the forge fires and keeps them at an even heat for the smiths"
  }
 ]

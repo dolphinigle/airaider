@@ -42,5 +42,49 @@
   "jobPiece": "a pair of short iron batons",
   "keepsake": "",
   "work": "Gladiator: recites a love verse to her opponent, then disarms them with both batons"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-3",
+  "name": "Elf court-champion thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An honourable elf duellist who lost fairly, gave her word and keeps it, fighting with rapier and dagger.",
+  "personality": "honourable, true to her word, upright, composed, gallant",
+  "expression": "a steady, open gaze with a proudly lifted chin",
+  "face": "a noble, beautiful adult elf face with golden-brown skin, pointed ears, high cheekbones, a slender straight nose and firm, well-shaped lips; cornflower-blue hair in a neat braided crown with a few soft strands at the temples; clear hazel eyes under level brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth golden-brown skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "court champion's shirt, waistcoat and divided skirt",
+  "clothes": "a court champion's loose chalk-white linen shirt with full sleeves gathered at the wrists and a soft open collar; a long faded-ochre waistcoat, buttoned down the front and shaped at the waist; a wide, ankle-length sage-green divided skirt, neatly mended along the hem; scuffed flat ochre hide boots",
+  "palette": [
+   [
+    "faded ochre",
+    "#b8924a"
+   ],
+   [
+    "chalk white",
+    "#e4dfd2"
+   ],
+   [
+    "sage green",
+    "#7f9a78"
+   ]
+  ],
+  "kit": "a slim rapier with a worn swept steel hilt and a matching straight parrying dagger",
+  "variant": "slim rapier and parrying dagger",
+  "disposition": "Oathbound",
+  "before": "A court champion who fought duels for the wrongly accused",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a slim rapier and parrying dagger",
+  "keepsake": "a sage-green silk ribbon tied round her sword arm",
+  "work": "Gladiator: salutes each opponent, then wins the bout with clean, fair rapier touches"
  }
 ]

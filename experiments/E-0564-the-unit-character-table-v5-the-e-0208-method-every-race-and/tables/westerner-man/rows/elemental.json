@@ -160,5 +160,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Roman contract storm mage",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A reliable Roman contract mage who raises sandstorms and hard rain exactly as agreed, without any grudge.",
+  "personality": "professional, reliable, detached, calm, fair",
+  "expression": "a composed, businesslike look with a faint courteous nod",
+  "face": "a Roman face, fair weathered skin, a straight, high-bridged nose, a broad forehead, a strong square jaw under a short trimmed beard, firm well-cut lips, steady grey eyes under level dark brows, close-cropped dark brown hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, fair skin weathered at the neck and hands",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "closed dune-ridged breastplate",
+  "clothes": "a closed, waist-length sand-gold breastplate shaped to his massive chest and ridged in long curving lines like wind-blown dunes, thick brick-red quilted sleeves down to the wrists, a low brick-red quilted collar, a plain dark brown leather belt, straight storm-indigo wool trousers and sturdy dark brown boots",
+  "palette": [
+   [
+    "sand gold",
+    "#e3c48a"
+   ],
+   [
+    "storm indigo",
+    "#3a3fa8"
+   ],
+   [
+    "brick red",
+    "#9c3b1e"
+   ]
+  ],
+  "kit": "a tall, swirling wall of golden sand and a dense sheet of hard, driving rain",
+  "variant": "sand walls and driving rain",
+  "work": "negotiation: agrees fair prices and clear terms with the merchants at the trading post",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

@@ -106,7 +106,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 
 | Kind → file | Owner | Rows | Where now | Form | The converter changes | State |
 |---|---|---|---|---|---|---|
-| Looks → `units/looks.jsonl` | Units | 6,186 | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,522) and E-0707 `tables/<race-gender>/rows/` (664); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: 328 new; marks (B32) |
+| Looks → `units/looks.jsonl` | Units | 6,511 (the 325 of E-0763 have no sprite sheet yet) | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,768) and E-0707 `tables/<race-gender>/rows/` (743); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: 328 new; marks (B32) |
 | Enemies → `fight/enemies.jsonl` | Fight | 4,608 (36 × 128) | E-0654 `table/<kind>.json`; sounds E-0758 `sounds/enemies.json` | json | key `<kind>-<class>-<rank>-<letter>`; keep sex, who, member | partly: marks |
 | Envoys → `factions/envoys.json` | Factions | 72 | `assets:envoys/envoys.json`, `sprites.json`; sounds E-0758 `sounds/envoys.json` | json | | partly: marks, voices (B39) |
 | Voices → `units/voices.json` | Units | 133 of 377 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18, B37) |
@@ -365,7 +365,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | 4 | `units`: skills, peoples, traits, backgrounds, archetypes, dispositions, injuries | 21, 9, 38, 165, 34; both ends of the 12 pairs; each archetype's disposition exists and is none of the four that are only picked |
 | 5 | `fight`, `items`, `relics`, `finds` | 36 kinds, 16 classes, 29 abilities; 22 battle items; 66 and 2,112; every loot row's thing exists |
 | 6 | `map`, `factions`, `places` | 44, 360, 9; 4,320 and 4,680; ten rooms with a fight or curio and two with a boss a place; each of the 13 things in every place |
-| 7 | `looks` | 6,186 in all six sources; left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every name in `suits` exists |
+| 7 | `looks` | 6,186 in all six sources (31 December; since then 6,511, and the 325 new ones wait for their sheets and backgrounds); left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every name in `suits` exists |
 | 8 | `enemies`, `envoys`, `voices`, `sounds` | 4,608 (128 a kind), 72; 50 clips a set; every sound named in a row is in `sounds.json` |
 | 9 | `texts`: lines with faces, stories, names, quest texts, envoys' words | the counts of part 2; as many faces as lines; a story for every archetype, background, gender, merc and captive |
 | 10 | `events`, `fame`, `news` | 6,519 + 369, 342, 747; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left |

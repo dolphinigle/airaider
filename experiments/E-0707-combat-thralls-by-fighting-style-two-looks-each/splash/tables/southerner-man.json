@@ -763,5 +763,65 @@
    "single blink, lips barely parted"
   ],
   "ears": ""
+ },
+ {
+  "id": "thrall-bow-3",
+  "plan": "Two handlers barely hold him back while he shoots",
+  "kind": "movement",
+  "shape": "draw or aim",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He strains forward against his taut back chain, iron bow fully drawn, a spare arrow in his bared teeth, wild eyes on the viewer.",
+  "place": "Under a hot copper evening sky, on a stone ramp into the arena, two guards hauling back his chain.",
+  "out": "a cracked black hide half chest guard over his left shoulder and pec, abs bare, a short faded mustard wool pleated war kilt, a dried-crimson cloth belt, battered black hide sandals",
+  "res": "a spiked iron collar, an open iron muzzle hanging below his chin, rough chains round both shoulders to a back ring",
+  "kit": "a short spiked iron bow, a black hide quiver",
+  "look": "sun-tanned skin, short jagged henna-orange hair, bright yellow-green eyes under low slanting dark brows, lean hawkish nose, rough dark stubble",
+  "faces": [
+   "restless glare, jaw grinding",
+   "savage grin, all teeth",
+   "snapping bite, nose wrinkled",
+   "wide eyes, snarl frozen half-open"
+  ]
+ },
+ {
+  "id": "thrall-faith-3",
+  "plan": "Ordering his guards to rearrange his cell",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He stands tall and points his glowing whisk to where his bed must go, chin high, brows raised, eyes on the viewer.",
+  "place": "In mid-morning light, in a round stone tower cell, two flustered guards lifting his straw bed.",
+  "out": "a floor-length faded raspberry high priest's cloak closed with tarnished silver clasps, a tall stiff fan-shaped collar behind his head, a loose worn-cream robe to the ankles, cream cloth slippers, a silver garnet ring",
+  "res": "a broad, smooth iron cuff round each wrist, with no chain between them",
+  "kit": "a long white yak-tail whisk, silver-handled, trailing pale light",
+  "look": "deep brown skin, thick black collar-length hair swept back in high waves, white temple streaks, grand upturned moustache, shaved chin, piercing light hazel eyes",
+  "faces": [
+   "chin high, brows expectantly raised",
+   "gracious nod, moustache lifting smugly",
+   "icy stare down his nose",
+   "affronted blink, moustache bristling"
+  ]
+ },
+ {
+  "id": "thrall-frost-3",
+  "plan": "Fitting his old key to an ice-carved farmhouse",
+  "kind": "quiet",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "away",
+  "pose": "He stands bent over a small farmhouse carved from ice, fitting his old iron key to its door, jaw clenched, eyes lowered to it.",
+  "place": "By cold lantern light, in a vaulted stone ice cellar, chained thralls stacking ice blocks behind.",
+  "out": "a short checked field wrap in faded teal and barley, patched with clay rust and knotted at one hip, matted barley-coloured fleece wraps round both forearms, bare chest, bare feet",
+  "res": "a smooth, plain iron collar round his thick neck, and rough iron cuffs joined by a long chain",
+  "kit": "an old iron key, his ice-bladed sickle beside the carving",
+  "look": "rich brown skin, black cornrows ending in a short knot, heavy side whiskers joined to a moustache, bare chin, deep-set dark hazel eyes",
+  "faces": [
+   "heavy-browed stare, jaw set",
+   "grudging half-smile, eyes still hard",
+   "cold accusing glare, nostrils wide",
+   "brows lifted, old hurt showing"
+  ]
  }
 ]

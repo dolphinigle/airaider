@@ -160,5 +160,45 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "European court jeweller",
+  "archetypeFamily": "aloof prince",
+  "twist": "A frosty European court jeweller who throws silver daggers of his own making and lets nobody near.",
+  "personality": "cold, proud, guarded, exact, lonely",
+  "expression": "an icy, level stare with the chin raised",
+  "face": "a handsome mature European face with pale, finely lined skin, dark brown hair with silver temples brushed straight back from a high forehead, ice-blue eyes under sharp dark brows, a long narrow nose, hollow cheeks and a clean-shaven, chiselled jaw",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, pale, finely lined skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose velvet houppelande",
+  "clothes": "a loose knee-length sapphire velvet houppelande with a plain round neckline, falling in deep soft folds from the broad shoulders, wide funnel sleeves lined with frost-mint silk, a slim belt of silver links worn low on the hips, smooth cool-lilac hose and pointed sapphire leather shoes",
+  "palette": [
+   [
+    "sapphire",
+    "#2440a8"
+   ],
+   [
+    "frost mint",
+    "#bff0e0"
+   ],
+   [
+    "cool lilac",
+    "#b594e6"
+   ]
+  ],
+  "kit": "a matched set of slim silver throwing daggers, each with a small pale jewel in the pommel",
+  "variant": "slim jewelled silver throwing daggers",
+  "work": "Smithing: casts silver fittings and sets jewels into sword hilts at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

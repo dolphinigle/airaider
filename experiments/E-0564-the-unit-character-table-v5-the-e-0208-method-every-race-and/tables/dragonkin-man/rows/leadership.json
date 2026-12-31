@@ -184,5 +184,42 @@
   "kit": "a small iron-bound wooden pay chest and a roll of house plans drawn as simple ink pictures",
   "variant": "pay chest and plans",
   "work": "leadership: steward who pays the company's wages and assigns its living quarters"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Dragonkin untamed march leader",
+  "archetypeFamily": "wild barbarian",
+  "twist": "An untamed dragonkin march leader who guides recruits by scent and weather and obeys no written order.",
+  "personality": "wild, instinctive, fearless, restless, protective",
+  "expression": "hungry, half-wild grin, alert unblinking eyes",
+  "face": "a fierce, handsome dragon face with a long, heavy snout crossed by three healed claw lines, matt moss-green scales with dark bands, buff jaw and throat, heavy weathered sabre-curved dragon horns raked back, smooth sides, no ears, no head hair, ice-blue eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, matt moss-green scales with dark bands across the arms and back, buff scaled chest and abs, a thick dark-banded tail with a ragged crest along the top",
+  "mark": "big face scar: three healed claw lines across the snout",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide loincloth with fringed thigh-high leggings",
+  "clothes": "bare scaled chest and shoulders, a curved captain's gorget enamelled in raw ochre at the base of the throat, a snug glacier-blue hide loincloth laced at both hips, thigh-high cream suede leggings with long fringe down the outer seams, bare clawed feet",
+  "palette": [
+   [
+    "glacier blue",
+    "#4fa3c7"
+   ],
+   [
+    "suede cream",
+    "#e9dfc8"
+   ],
+   [
+    "raw ochre",
+    "#c98a2c"
+   ]
+  ],
+  "kit": "a burning pitch torch and a bundle of plain blue and ochre trail-marking cloths",
+  "variant": "pitch torch and trail cloths",
+  "work": "leadership: drill trainer who teaches new recruits to march, find trails and read the weather"
  }
 ]

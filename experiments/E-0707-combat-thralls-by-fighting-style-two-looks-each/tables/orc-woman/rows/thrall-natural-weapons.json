@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Orc fairground strongwoman thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An unbothered orc whose inborn stone-hard skin stops every blow, and who shrugs at chains and crowds alike.",
+  "personality": "unruffled, easy-going, dry, sturdy, hard to impress",
+  "expression": "half-lidded, unimpressed eyes and a faint lopsided smile",
+  "face": "a good-looking, easy adult orc face with sage-green skin, a clean square chin, a short straight nose, a wide mouth and two short, stout tusks; pointed ears; half-lidded dark brown eyes under thick sandy brows; tousled sandy-blonde hair in a loose shag to the shoulders",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, sage-green skin turning to rough granite grey over the fists, forearms and shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-buckled hide halter jerkin with fitted hose",
+  "clothes": "a scuffed, faded aubergine hide halter jerkin, tight from neck to hip and buckled at one side, its back cut bare to the waist, the hide worn pale along the seams; skin-tight old-cream canvas hose, patched at one knee and frayed at the ankles; bare arms, bare feet",
+  "palette": [
+   [
+    "faded aubergine",
+    "#6a4a63"
+   ],
+   [
+    "old cream",
+    "#e3d8bd"
+   ],
+   [
+    "granite grey",
+    "#85878a"
+   ]
+  ],
+  "kit": "her own heavy stone fists, the inborn skin hardened to rough grey granite",
+  "variant": "stone-hard skin and fists",
+  "disposition": "Unruffled",
+  "before": "A fairground strongwoman who took punches for coins",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar sits loosely round her neck.",
+  "jobPiece": "her bare stone fists",
+  "keepsake": "",
+  "work": "Gladiator: lets challengers break wooden clubs on her stone shoulders before a cheering crowd"
+ }
+]

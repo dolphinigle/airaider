@@ -455,5 +455,81 @@
    "flared nostrils, tusks thrust out",
    "a grand, theatrical gasp"
   ]
+ },
+ {
+  "id": "faith-5",
+  "plan": "tipsy whirl with the flying wine jar",
+  "kind": "movement",
+  "shape": "turn",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She reels in a drunken spin, whirling the wine jar round her on its rope, smiling crookedly, her face and eyes on the viewer.",
+  "place": "In a red autumn sunset, on a terraced vineyard below an old stone castle.",
+  "out": "a crumpled, ankle-length altar-white halter robe in heavy linen, stained with claret wine, a high neckband above a cleavage window, bare back, one side slit to mid-thigh, a thick cork-tan rope belt hung with tin cups, flat cork-tan sandals",
+  "kit": "a big round clay wine jar, softly glowing, on rope",
+  "look": "dusky olive-green skin, a wine-red flush across the cheeks, small smooth tusks, pointed ears, very long, straight slate-blue hair slipping from a loose low knot, heavy-lidded honey-gold eyes",
+  "faces": [
+   "flushed, drowsy, crooked sly smile",
+   "flushed, rosy, squinting tipsy laugh",
+   "flushed, wobbly pout, narrowed eyes",
+   "flushed, blinking, suddenly almost sober"
+  ]
+ },
+ {
+  "id": "holy-5",
+  "plan": "cleaving a siege ram while lecturing you",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She cleaves a wooden siege ram apart with one wide axe swing, scolding mid-blow, her face turned to the viewer, eyes on the viewer.",
+  "place": "On a dusty, bright morning, inside a castle gatehouse with splintered oak doors.",
+  "out": "antique dark pewter tournament plate, a closed, ridged breastplate shut over chest and belly, a bell-shaped steel skirt to the knee, puffed burnt-saffron sleeves, pewter gauntlets, midnight-prune collar and hose, pewter greaves, pointed steel shoes",
+  "kit": "a broad dark-hafted battle axe, its edge shining golden sunlight",
+  "look": "muted olive-green skin, faint lines at the eyes, small neat tusks, pointed ears, iron-grey hair in a thick, tight crown braid, sharp hazel eyes",
+  "faces": [
+   "one brow raised, lips pressed",
+   "a grudging, approving half-smile",
+   "a scolding, tusk-baring snap",
+   "brows high, scandalised open mouth"
+  ]
+ },
+ {
+  "id": "lore-6",
+  "plan": "Lounging on a bed of broken treaties",
+  "kind": "attitude",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She lounges on a great heap of broken treaty scrolls, dangling one by its ribbon, with a tired half-smile, her face and eyes on the viewer",
+  "place": "On a gloomy, wet noon, in a domed stone records hall with tall wooden pigeonholes.",
+  "out": "a rumpled faded-violet wool tailcoat open over a fitted, buttoned tobacco waistcoat fully covering her breasts, a loose pale-verdigris neckcloth, slim ink-violet trousers, worn tobacco leather ankle boots",
+  "kit": "old treaty scrolls with broken wax seals and faded ribbons",
+  "look": "dusky grey-olive skin, long careless dark brown hair half tied back, weary amber eyes with light shadows beneath, slim neat tusks, long pointed ears",
+  "faces": [
+   "a weary, doubting half-smile",
+   "a dry, crooked smirk",
+   "a cold, let-down stare",
+   "raised brows, disbelief gone sour"
+  ]
+ },
+ {
+  "id": "polearm-5",
+  "plan": "Proposing mid-thrust, defending their future home",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She drives her spear through a raider's shield while holding out a gold armband to the viewer, beaming and blushing, her face and eyes on the viewer",
+  "place": "On a bright late afternoon, in the flower garden of a newly built timber cottage.",
+  "out": "a fitted coral soft hide dress to the knee, closed over the bust with a straight neckline, embroidered with marigold-gold flowers, laced down both sides, a deep-violet sash, soft deep-violet hide boots",
+  "kit": "a long coral-corded spear with a broad heart-shaped steel blade",
+  "look": "warm leaf-green skin, rosy cheeks, cinnamon-brown hair in one thick side braid wound with gold rings, bright amber eyes, bold brown brows, short white tusks",
+  "faces": [
+   "a certain, rosy little smile",
+   "beaming, blushing, eyes sparkling",
+   "flushed glare, tusks bared",
+   "scarlet cheeks, mouth hanging open"
+  ]
  }
 ]

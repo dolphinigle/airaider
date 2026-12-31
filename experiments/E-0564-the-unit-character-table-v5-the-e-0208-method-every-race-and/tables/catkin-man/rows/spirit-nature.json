@@ -147,5 +147,42 @@
   "kit": "a slim, chest-high blue heron spirit with softly glowing white plumes and water rippling at its feet",
   "variant": "heron spirit",
   "work": "Survival: catches river fish and gathers waterside herbs for the hunting lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Catkin parrot-spirit druid",
+  "archetypeFamily": "joker",
+  "twist": "A gleeful catkin druid whose glowing parrot spirit mimics enemy officers and sends their soldiers the wrong way.",
+  "personality": "prankish, inventive, cheerful, good-natured",
+  "expression": "lips pressed tight, bursting with held-back laughter",
+  "face": "a handsome adult tuxedo house cat's face, glossy black fur with a white muzzle and chin, a small black nose, pointed ears, long white whiskers and bright leaf-green eyes; short tousled black hair growing out of his crown fur, with one white forelock",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs; glossy black fur with a white furry chest, a long slim black tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "two-coloured laced hide suit",
+  "clothes": "a close-laced sleeveless hide suit fitted to every line of his lean body from collarbone to ankle, the left half macaw blue and the right half lemon yellow, dark plum laces down both sides, a short ruffled collar of dark plum feathers, bare arms and bare black paws",
+  "palette": [
+   [
+    "macaw blue",
+    "#2a7de1"
+   ],
+   [
+    "lemon",
+    "#f4e04d"
+   ],
+   [
+    "dark plum",
+    "#4a2f45"
+   ]
+  ],
+  "kit": "a large glowing parrot spirit with macaw-blue and lemon plumes that mimics any voice it hears",
+  "variant": "voice-mimicking parrot spirit",
+  "work": "Artistry: performs juggling, tricks and comic voices for the evening crowd in the tavern"
  }
 ]

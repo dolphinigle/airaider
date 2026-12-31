@@ -147,5 +147,42 @@
   "variant": "war scythe",
   "work": "Mining: cuts stone blocks and hauls coal from deep seams",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-5",
+  "name": "Wolfkin candelabrum supper-house host",
+  "archetypeFamily": "gentleman",
+  "twist": "A gracious wolfkin supper-house owner who welcomes every guest warmly and kills with a heavy silver candelabrum.",
+  "personality": "affable, ruthless, courteous, generous, remorseless",
+  "expression": "a warm host's smile, perfectly calm cold eyes",
+  "face": "a distinguished, handsome adult wolf's face with warm silver-grey fur, a smooth white muzzle, a broad black nose, cold pale blue eyes under elegant dark brows, a strong jaw, upright well-groomed ears; glossy black hair growing out of his crown fur, slicked straight back between them",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms; warm silver-grey fur, brushed and glossy, a white furry chest and belly, a full silver-grey tail",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug belted velvet dinner jacket",
+  "clothes": "a snug smoked-salmon velvet dinner jacket, wrapped shut and belted with a black silk sash over his round belly, its sleeves tight on his thick arms, a wide black silk collar framing a pearl-grey neckcloth, smooth pearl-grey gloves, fitted black trousers and polished black shoes",
+  "palette": [
+   [
+    "smoked salmon",
+    "#e58f78"
+   ],
+   [
+    "silk black",
+    "#1f1b22"
+   ],
+   [
+    "pearl grey",
+    "#c9c8cc"
+   ]
+  ],
+  "kit": "a heavy, long-stemmed silver candelabrum with three lit candles and a thick iron foot, balanced like a mace",
+  "variant": "iron-footed silver candelabrum",
+  "work": "Lore: keeps the bar, pours the wine and remembers what every guest says",
+  "mark": ""
  }
 ]

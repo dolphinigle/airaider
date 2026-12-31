@@ -154,5 +154,44 @@
   "heritage": "korean",
   "skin": "tan",
   "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Korean quicksand mage",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive Korean sand mage who disarms soldiers with a smile while quicksand takes their boots.",
+  "personality": "seductive, patient, cunning, dangerous",
+  "expression": "slow inviting smile, heavy-lidded gaze",
+  "face": "a Korean face, a grown woman's, with sun-tanned skin, high sculpted cheekbones, a slim straight nose and full rosewood-painted lips; sultry dark green eyes, long and heavy-lidded, under smooth tapering brows; mahogany hair in long glossy curls gathered over one shoulder",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth sun-tanned skin on the bare shoulders, sides and long legs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-legged satin one-piece, ringed open sides",
+  "clothes": "a topaz satin one-piece with a low neckline, lined and closely fitted, its open sides joined by small gold rings from ribs to waist, the satin solid and full over the hips and seat, the arms and legs bare, a long rosewood silk scarf wound round one wrist, flat smoky-olive sandals laced at the ankle",
+  "palette": [
+   [
+    "topaz",
+    "#c98a2b"
+   ],
+   [
+    "rosewood",
+    "#7a2f3a"
+   ],
+   [
+    "smoky olive",
+    "#4a4a2a"
+   ]
+  ],
+  "kit": "a slow swirl of sinking golden quicksand and ribbons of warm, sand-laden desert wind",
+  "variant": "sinking quicksand and warm desert wind",
+  "work": "Roguery: charms wealthy guests as a courtier at the Salon",
+  "heritage": "korean",
+  "skin": "tan",
+  "dress": "southern"
  }
 ]

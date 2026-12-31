@@ -146,5 +146,42 @@
   "variant": "carved oak flatbow",
   "work": "Crafting: carves bowls, ladles and tool handles in the woodshop",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-5",
+  "name": "Wolfkin sharp-tongued antler-bow archer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A rude, sharp-tongued wolfkin archer who insults friend and enemy alike and never misses with his antler bow.",
+  "personality": "rude, defensive, sharp-tongued, proud, lonely",
+  "expression": "curled lip, narrowed eyes, looking down his nose",
+  "face": "a strikingly handsome adult husky's face with black fur, a crisp white muzzle and two white brow spots, a slim straight snout, pale ice-blue eyes rimmed in black, sharp upright ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, black fur with a crisp white furry chest and belly, a thick curled black tail with a white underside",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "hunting tunic with diamond chest opening",
+  "clothes": "a close-fitting cold-turquoise hunting tunic with a stiff upturned collar, a large diamond-shaped opening baring his white-furred chest and abs from collarbone to navel, long tight sleeves ending in dark-maroon feathered cuffs, an antler-grey belt, slim dark-maroon hide trousers, laced antler-grey boots",
+  "palette": [
+   [
+    "cold turquoise",
+    "#35b5b0"
+   ],
+   [
+    "dark maroon",
+    "#6b1630"
+   ],
+   [
+    "antler grey",
+    "#b9ad98"
+   ]
+  ],
+  "kit": "a deeply recurved bow of pale grey antler, and a dark-maroon hip quiver of turquoise-feathered arrows",
+  "variant": "recurved antler bow",
+  "work": "Intimidation: oversees the thralls at their labour and scolds the idle back to work",
+  "mark": ""
  }
 ]

@@ -142,5 +142,41 @@
   "kit": "an ancient glaive with a broad crescent-moon blade of pale, time-darkened steel, a worn bronze collar and a dark cherrywood shaft",
   "variant": "crescent-bladed glaive",
   "work": "lore: curator who tends the company's old relics and records where each one came from"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "Wolfkin backsword dragoon",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, grinning wolfkin dragoon who handles her long blade beautifully while openly admiring every handsome body.",
+  "personality": "lecherous, shameless, merry, bold, unrepentant",
+  "expression": "flushed, hungry grin, eyes wandering openly",
+  "face": "a grown woman's diamond-shaped face with sun-tanned skin and a constant flush over the cheeks, a short straight nose and a full lower lip; warm hazel eyes; chestnut hair in tousled shoulder-length waves falling over one eye; chestnut wolf ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; sun-tanned skin with a warm flush at the collarbones; a chestnut brush of a wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "dragoon coat worn as a dress",
+  "clothes": "a thigh-length burnt-apricot dragoon coat worn as a dress, close at the waist with a flared skirt, unbuttoned to the cleavage, ink-navy frogging across the front, a navy collar and turned-back navy cuffs, a wide raspberry sash, bare thighs and tall ink-navy riding boots",
+  "palette": [
+   [
+    "burnt apricot",
+    "#e08a4a"
+   ],
+   [
+    "ink navy",
+    "#1d2740"
+   ],
+   [
+    "raspberry",
+    "#c42a5e"
+   ]
+  ],
+  "kit": "a long two-handed backsword with a polished steel basket hilt, a navy leather grip and a navy scabbard",
+  "variant": "long basket-hilted two-handed backsword",
+  "work": "roguery: courtier who flirts with the salon's guests and keeps them in good spirits"
  }
 ]

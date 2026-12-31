@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Roman billy-goat herder",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Roman goatherd who complains about everything and never fails anyone, fighting beside her great horned goat.",
+  "personality": "grumpy, dependable, stubborn, blunt, secretly caring",
+  "expression": "a deep scowl with a pushed-out lower lip",
+  "face": "a Roman face, grown, strong and handsome; ruddy fair skin, a strong high-bridged nose, broad cheekbones, a firm chin and a full lower lip; dark hazel eyes under thick, low brows; thick dark brown curls chopped at the jaw",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, ruddy fair skin on her throat and hands",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close-cut felt coat-dress with leggings",
+  "clothes": "a heather-mauve felt coat-dress cut close from shoulder to hip and ending at the knee, hooked shut down the front from a small standing collar, with long tight sleeves and cloudberry-orange woven braid along every edge; a narrow peat-brown leather belt, snug peat-brown wool leggings and sturdy peat-brown hide boots",
+  "palette": [
+   [
+    "heather mauve",
+    "#9a7fb8"
+   ],
+   [
+    "cloudberry orange",
+    "#f08c2e"
+   ],
+   [
+    "peat brown",
+    "#4a3528"
+   ]
+  ],
+  "kit": "a powerful grown billy goat, shaggy and cream-coated, with great curved horns and a cloudberry-orange woven collar",
+  "variant": "great horned billy goat",
+  "work": "Animal Handling: milks the goats, trims their hooves and feeds the livestock in the barn",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "northern"
  }
 ]

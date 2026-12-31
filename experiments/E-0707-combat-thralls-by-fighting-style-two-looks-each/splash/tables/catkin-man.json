@@ -803,5 +803,65 @@
    "smirk fades, eyes fully open",
    "one lid lifts, head tilts"
   ]
+ },
+ {
+  "id": "thrall-holy-3",
+  "plan": "Pouring healing light over a wounded arm through bars",
+  "kind": "attitude",
+  "shape": "cast",
+  "low": false,
+  "eyes": "away",
+  "pose": "He stands wearily at the cell bars, pouring golden light from his pitcher over a gladiator's wounded outstretched arm, his heavy-lidded eyes lowered to it",
+  "place": "In the blue hour before sunrise, in a low vaulted cell passage with iron bars.",
+  "out": "a skin-close, hip-length healer's coat-tunic of washed-rose cloth, long tight sleeves, front gaping open from chest to navel, a limp old-linen collar, threadbare faded-slate hose, bare paws",
+  "res": "",
+  "kit": "a dented tin pitcher pouring liquid golden light",
+  "look": "black panther, soft black fur, smoky-brown muzzle, chest and belly, tousled chin-length dark-plum hair over his brow, dim pale-amber eyes",
+  "faces": [
+   "head bowed, eyes behind hair",
+   "brow smoothing, wet eyes crinkling faintly",
+   "face turned aside, eyes shut",
+   "head jerked up, brows knotted high"
+  ]
+ },
+ {
+  "id": "thrall-lightning-3",
+  "plan": "Lounging in the hanging punishment cage like a hammock",
+  "kind": "quiet",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He lies back blissfully in a swinging iron punishment cage, one leg dangling out, the crackling amber globe on his chest, drowsy eyes on the viewer",
+  "place": "In a violet evening thunderstorm, high above the hold's walled stone courtyard.",
+  "out": "a sleeveless, ankle-length, skin-close one-piece of faded spruce-green knitted wool, a wide old-cream ribbed waistband, knees worn through, dull-copper darning, a raw amber drop on a copper-brown neck cord, bare paws",
+  "res": "a single thin cord of plaited straw tied round his left ankle",
+  "kit": "a large polished golden amber globe, crackling with static",
+  "look": "black panther, sleek deep black fur, smoky-grey muzzle, chest and belly, shoulder-length wavy honey-blond hair swept back, clear sea-green eyes",
+  "faces": [
+   "head lolling back, drowsy half-smile",
+   "huge blissful yawn, tongue curling",
+   "head tilted, pitying sidelong look",
+   "cheek fur static-puffed, delighted grin"
+  ]
+ },
+ {
+  "id": "thrall-natural-weapons-3",
+  "plan": "His heavy tail dams the flood while cellmates sleep dry",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits in the cell doorway, his heavy tail laid as a dam against the rainwater, tired eyes level on the viewer",
+  "place": "On a stormy night, in a stone gladiator cell, thralls asleep on dry straw.",
+  "out": "a worn, closed, sleeveless jerkin of big faded petrol-blue hide scales, some missing, patched dull-barley knee breeches, a mud-brown hide belt, a faded-red rope wristband",
+  "res": "a broad, dark iron collar closed with flat, heavy rivets, no chain on it",
+  "kit": "a tin bowl of porridge in one hand",
+  "look": "dark honey tiger fur with broad russet stripes, cream muzzle, chest and belly, short rough brown hair, dusky pink nose, moss-green eyes",
+  "faces": [
+   "level tired eyes, jaw set",
+   "slow blink, one mouth corner lifting",
+   "ears flat, jaw clamped, silent stare",
+   "ears up, jaw finally slack"
+  ]
  }
 ]

@@ -142,5 +142,41 @@
   "kit": "a shoulder-high three-tined iron pitchfork, and a great fawn mastiff with a dark muzzle and a broad leather collar",
   "variant": "mastiff and pitchfork",
   "work": "Nature: ploughs, sows and brings in the hay and vegetables on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Catkin dragon-sworn lizard keeper",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming, joyful catkin who swears a dark dragon sleeps inside her and fights beside a huge monitor lizard.",
+  "personality": "grandiose, imaginative, sincere, brave, loyal",
+  "expression": "blazing eyes and a triumphant, fanged grin",
+  "face": "warm tan skin, a bold, angular adult face with a defined jaw, a slim high-bridged nose and a wide mouth with small fangs; bright yellow-green eyes with slit pupils under strong slanting brows; crimson hair in long jagged layers to the waist, swept off the brow; sooty black cat ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; warm tan skin, a smooth bare back, a long sooty black cat tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless wide-legged halter one-piece",
+  "clothes": "a venom-green halter one-piece of heavy silk, fastened at the neck by a high ash-grey collar band, with a keyhole neckline and a fully bare back, fitted to the hips and falling into wide flowing trouser legs, a jagged-edged oxblood waist-cape hanging behind from a broad oxblood leather belt, ash-grey wrist wraps and pointed oxblood boots",
+  "palette": [
+   [
+    "venom green",
+    "#7fbf2a"
+   ],
+   [
+    "oxblood",
+    "#5e1420"
+   ],
+   [
+    "ash grey",
+    "#a9a7a3"
+   ]
+  ],
+  "kit": "a huge grown black monitor lizard in a horned oxblood leather harness with a sturdy grip",
+  "variant": "black monitor lizard in horned harness",
+  "work": "Artistry: performs grand dragon tales with song and drum for the evening crowd"
  }
 ]

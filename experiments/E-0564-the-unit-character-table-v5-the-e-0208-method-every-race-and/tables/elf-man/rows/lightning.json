@@ -146,5 +146,42 @@
   "kit": "a compact hand-cranked engine of copper coils and a spinning glass globe full of lightning, with a folding wooden stool-pack to carry it",
   "variant": "glass-globe engine",
   "work": "Crafting: carves wooden gears and clock cases in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Elf turncoat storm mage",
+  "archetypeFamily": "ambitious",
+  "twist": "A charming elf storm mage who serves whichever lord is winning and turns his lightning with the wind.",
+  "personality": "opportunistic, charming, observant, disloyal, quick-witted",
+  "expression": "a bright, agreeable smile with darting eyes",
+  "face": "olive-gold skin, pointed ears, a handsome, fine-cut adult face with a slim straight nose, high cheekbones and a smooth, clean-shaven jaw; sandy silver hair, chin-length and swept to one side; quick light-blue eyes under slanting silver brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth olive-gold skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted court mage's coat with sashes",
+  "clothes": "a quicksilver court mage's coat of smooth wool, cut tight over the chest and arms and drawn in at the waist, hip-length, buttoned to a high collar, two rival houses' sashes crossed over the chest, one magenta, one signal yellow, close dark grey breeches, polished black knee boots",
+  "palette": [
+   [
+    "quicksilver",
+    "#aeb8c4"
+   ],
+   [
+    "house magenta",
+    "#d81e78"
+   ],
+   [
+    "signal yellow",
+    "#f0d818"
+   ]
+  ],
+  "kit": "a shoulder-high copper lightning rod topped with a turning weathervane arrow, blue-white sparks jumping along it",
+  "variant": "copper weathervane lightning rod",
+  "work": "Negotiation: brokers deals between rival merchants and wins the company better prices"
  }
 ]

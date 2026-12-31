@@ -146,5 +146,42 @@
   "kit": "two short, broad practice sabres with blunted steel blades and plain brass knuckle guards",
   "variant": "short practice sabres",
   "work": "Mining: breaks ore and loads the carts at the company mine"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-5",
+  "name": "Elf falchion jester",
+  "archetypeFamily": "joker",
+  "twist": "A clowning elf jester who fights with two belled falchions and watches anxiously to see who laughs.",
+  "personality": "funny, playful, quick, generous, secretly insecure",
+  "expression": "a huge comic grin under slightly worried eyes",
+  "face": "a handsome, lively adult elf face with fair skin and a rosy nose, pointed ears, candy-pink hair in two short upswept tufts and shaggy behind, bright turquoise eyes, mobile pink brows, high cheekbones, a wide mouth, a strong clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; smooth fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "open swallowtail bolero with tumbling shorts",
+  "clothes": "a tiny lime satin bolero, open over a bare chest and cropped above the ribs in front, with two very long swallowtails falling behind to the calves, candy-pink braces over the bare torso, plain snug fool's-violet tumbling shorts, bare legs, soft violet tumbler's shoes",
+  "palette": [
+   [
+    "lime",
+    "#b4e61e"
+   ],
+   [
+    "fool's violet",
+    "#3a22a0"
+   ],
+   [
+    "candy pink",
+    "#ff8cc0"
+   ]
+  ],
+  "kit": "a pair of short, broad curved falchions with round brass bells on the pommels",
+  "variant": "paired belled falchions",
+  "work": "Artistry: juggles, tumbles and clowns for the evening crowd at the tavern"
  }
 ]

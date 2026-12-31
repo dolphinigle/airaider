@@ -154,5 +154,44 @@
   "heritage": "nordic",
   "skin": "fair",
   "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Slavic holy-light sellsword",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold Slavic sellsword who rents out her holy light by the day and cares for nobody.",
+  "personality": "cold, detached, professional, unsentimental",
+  "expression": "a flat, bored stare, mouth unsmiling",
+  "face": "a Slavic face, a grown woman in her thirties, cool fair skin, wide sculpted cheekbones, a straight narrow nose, a clean strong jaw and full pale lips, heavy-lidded pale grey eyes under straight dark brows, chin-length ash-brown hair combed straight back",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, cool fair skin on her bare shoulder and arm",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered leather sheath dress",
+  "clothes": "a one-shouldered dark aubergine leather sheath dress moulded close down to the knee, one long tight sleeve to the wrist, the other shoulder and arm bare, sulphur-yellow stitching along the neckline and seams, a broad belt of linked lead-grey iron rings, tall aubergine leather boots with lead-grey buckles",
+  "palette": [
+   [
+    "dark aubergine",
+    "#45284f"
+   ],
+   [
+    "sulphur yellow",
+    "#d9cf3a"
+   ],
+   [
+    "lead grey",
+    "#7f868c"
+   ]
+  ],
+  "kit": "a broad single-edged messer, its edge burning white with holy light, and a tied sulphur-yellow coin purse",
+  "variant": "white-burning messer",
+  "work": "negotiation: broker who settles hiring contracts and prices for the company",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "orcish"
  }
 ]

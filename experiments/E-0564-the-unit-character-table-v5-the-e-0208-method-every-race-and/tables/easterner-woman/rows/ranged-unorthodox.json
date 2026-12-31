@@ -154,5 +154,47 @@
   "heritage": "korean",
   "skin": "tan",
   "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Chinese sleeve-dart assassin",
+  "archetypeFamily": "brainwashed",
+  "twist": "A blankly smiling Chinese assassin who serves a secret sect and fires sleeve darts at every order.",
+  "personality": "obedient, blank, calm, deadly, faintly lost",
+  "expression": "a fixed, gentle smile with empty, faraway eyes",
+  "face": "a Chinese face, a grown woman with light tan skin, a slim, finely cut jaw, smooth high cheekbones, a straight slender nose and soft rose lips; wide, dull lavender eyes; silver-blue hair in a sleek, blunt jaw-length bob with a straight fringe",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, with smooth light tan skin on her slim hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted sect jacket and slim trousers",
+  "clothes": "a tight milk-white sect jacket, closed up to its high collar and ending at the hip, with coral piping along the slanted front and seams; wide dart sleeves falling loose over the wrists; a narrow lacquer-black belt, slim lacquer-black trousers to the ankle and flat black cloth shoes",
+  "palette": [
+   [
+    "milk white",
+    "#f3efe6"
+   ],
+   [
+    "coral",
+    "#ee7560"
+   ],
+   [
+    "lacquer black",
+    "#1d1c20"
+   ]
+  ],
+  "kit": "a spring-driven sleeve-dart launcher strapped to each wrist and a flat black case of slim steel darts",
+  "variant": "spring-driven sleeve-dart launchers on both wrists",
+  "work": "doctor: rolls bandages and measures out medicines in the infirmary exactly as she is told",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "eastern",
+  "transform": "",
+  "form": "",
+  "animal": ""
  }
 ]

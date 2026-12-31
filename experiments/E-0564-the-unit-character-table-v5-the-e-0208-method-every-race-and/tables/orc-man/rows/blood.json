@@ -146,5 +146,42 @@
   "kit": "a broad black-edged longsword whose blade glows deep crimson, wisps of red light streaming into it",
   "variant": "strength-drinking crimson sword",
   "work": "Survival: hunts and traps game to feed the company and cures the hides"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Orc burden-carrying blood mage",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A soft-hearted orc blood mage who never says no and carries everybody's burdens with a worried smile.",
+  "personality": "yielding, helpful, anxious to please, tender, overworked",
+  "expression": "apologetic smile, brows raised in worry",
+  "face": "warm clay-brown orc skin, a wide, handsome adult face with strong cheekbones and a broad, rounded nose, small blunt ivory tusks, pointed ears, large, drooping brown eyes under thick ash-blond brows, ash-blond hair in soft short curls, a full short ash-blond beard",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, smooth warm clay-brown skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare torso with scarves and waist apron",
+  "clothes": "a thick heap of friends' scarves and folded cloaks in powder pink, acorn brown and warm crimson piled around his neck, bare chest, middle and back, a wide acorn-brown waist apron with overfull pockets, short powder-pink breeches ending above the knee, worn acorn-brown leather ankle shoes",
+  "palette": [
+   [
+    "powder pink",
+    "#eab4b8"
+   ],
+   [
+    "acorn brown",
+    "#7a5230"
+   ],
+   [
+    "warm crimson",
+    "#b3243a"
+   ]
+  ],
+  "kit": "a wide, soft shawl of glowing warm crimson light that shelters whoever is near him",
+  "variant": "sheltering shawl of warm crimson light",
+  "work": "Doctor: washes the sick and carries their meals and clean linen in the infirmary"
  }
 ]

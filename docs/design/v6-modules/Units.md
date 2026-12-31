@@ -175,7 +175,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Dispositions (34) | who, only when picked | the same file |
 | Pair names | two archetypes in order, name for man or woman | `experiments/E-0743…/names.json` (26,952) |
 | Archetype lines, each with its expression (3879) | moment, skill or style, gender, lines; the expressions in the same order | `experiments/E-0684…/final/`; `experiments/E-0754…/final/` |
-| Looks (6,186 today, 325 more are coming: E-0763) | race, gender, group, pictures, its own line ("… is an eager Slavic apprentice ranger who …"), background, body type, height, sounds of attack, work and leisure | cast tables E-0564 and E-0707; backgrounds `experiments/E-0710…/backgrounds/map.json`; sounds `experiments/E-0758…/sounds/people.json` |
+| Looks (6,511) | race, gender, group, pictures, its own line ("… is an eager Slavic apprentice ranger who …"), background, body type, height, sounds of attack, work and leisure | cast tables E-0564 and E-0707; backgrounds `experiments/E-0710…/backgrounds/map.json`; sounds `experiments/E-0758…/sounds/people.json` |
 | Who gets which look, a row a group (1,620) | for each look its archetypes, in a thrall's group its dispositions | `docs/design/look-likes/likes.jsonl` |
 | How well each look suits each of them, 0 to 4 | a grade for each look of the group | `docs/design/look-likes/grades.jsonl` |
 | Sounds a figure can have | lists for each field, other names, stand-ins; the category of each | `experiments/E-0758…/pose-sounds.json`, `list.json` |

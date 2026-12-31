@@ -158,5 +158,45 @@
   "heritage": "korean",
   "skin": "fair",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Chinese extravagant shield swordsman",
+  "archetypeFamily": "aesthete",
+  "twist": "An impulsive Chinese swordsman who buys every beautiful thing he sees and is always sheepishly out of money.",
+  "personality": "extravagant, impulsive, generous, sheepish",
+  "expression": "a sheepish smile, eyes caught by something shiny",
+  "face": "a Chinese face with fair skin, a slim adult jaw, clean-shaven, fine cheekbones, a narrow high-bridged nose, a wide expressive mouth, soft grey-green eyes under slender arched brows, glossy blue-black hair in loose chin-length curls held by several jewelled pins",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare shoulders, separate silk sleeves",
+  "clothes": "a close bright-jade brocade top cut straight across below his bare shoulders, separate flowing vermilion silk sleeves tied at the upper arms, too many new silk sashes in pale gold, vermilion and jade wound round his narrow waist, slim pale-gold trousers, soft vermilion slippers and rings on every finger",
+  "palette": [
+   [
+    "bright jade",
+    "#1fae8c"
+   ],
+   [
+    "vermilion",
+    "#f0472e"
+   ],
+   [
+    "pale gold",
+    "#f3dc8c"
+   ]
+  ],
+  "kit": "a slim short sword with a carved jade hilt and a small round shield inlaid with pearl",
+  "variant": "jade-hilted short sword, pearl-inlaid shield",
+  "work": "Negotiation: trader who picks out fine silks, jewels and porcelain and sells them to rich customers",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "southern"
  }
 ]

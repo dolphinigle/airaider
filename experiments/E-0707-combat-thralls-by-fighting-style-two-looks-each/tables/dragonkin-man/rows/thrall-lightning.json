@@ -43,5 +43,50 @@
   "jobPiece": "a storm kite on a silk line",
   "keepsake": "a strip of blue kite ribbon tied round his bare right upper arm",
   "work": "Mage: draws lightning down his kite line to charge the tower's storm crystals"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Magic (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Dragonkin palace-doorkeeper thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning dragonkin doorkeeper who guards any door his master names with a great key of crackling lightning.",
+  "personality": "blindly loyal, unquestioning, obedient, steadfast, content",
+  "expression": "a proud, trusting gaze, chin high, completely certain",
+  "face": "a noble, handsome adult dragon face with glossy deep-teal scales, a cream jaw and throat, a broad, blunt, heavy snout and warm amber eyes; medium-long smooth dragon horns raked straight back; smooth sides to his head, no ears; no head hair: smooth scales over his crown",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; glossy deep-teal scales, a cream chest and belly, a thick, smooth deep-teal tail",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted doorkeeper's doublet and hose",
+  "clothes": "a worn faded-raspberry wool doorkeeper's doublet hooked tight over his massive chest and narrow waist, its seams straining, with slashed butter-yellow puffs at the shoulders, close sleeves darned at the elbows, and snug, faded pewter-grey hose moulded to his thick thighs",
+  "palette": [
+   [
+    "faded raspberry",
+    "#a84a62"
+   ],
+   [
+    "worn butter",
+    "#dcc27a"
+   ],
+   [
+    "pewter grey",
+    "#7d8087"
+   ]
+  ],
+  "kit": "a forearm-long brass gate key that throws crackling lightning bolts from its teeth",
+  "variant": "lightning gate key",
+  "work": "Leadership: steward, receives the household's visitors and shows each one to the right room",
+  "disposition": "Blind loyalty",
+  "before": "A palace doorkeeper who obeyed one lord without question",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a great brass gate key crackling with lightning",
+  "keepsake": ""
  }
 ]

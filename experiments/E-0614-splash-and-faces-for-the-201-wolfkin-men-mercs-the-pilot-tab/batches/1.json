@@ -438,5 +438,159 @@
    "a frosty, polite glare",
    "aghast wide eyes, lips pressed tight"
   ]
+ },
+ {
+  "id": "bow-5",
+  "plan": "Rude archer caught gently smoothing an arrow's feathers",
+  "kind": "quiet",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He kneels alone beside his antler bow, gently smoothing an arrow's turquoise feathers, his lip curled and his narrowed eyes on the viewer.",
+  "place": "On a cold, clear evening, beside a lone dead tree on a stony heath.",
+  "out": "a close-fitting cold-turquoise hunting tunic, stiff upturned collar, large diamond opening over his bare chest and abs, long tight sleeves, dark-maroon feathered cuffs, antler-grey belt, dark-maroon hide trousers, laced grey boots",
+  "kit": "a recurved pale antler bow, maroon hip quiver of turquoise-feathered arrows",
+  "look": "black husky fur, white muzzle and two brow spots, white furry chest and belly, sleek crown without hair, black-rimmed pale ice-blue eyes, curled tail",
+  "faces": [
+   "a withering, down-the-nose look",
+   "a grudging, lopsided sneer",
+   "a wrinkled-muzzle, spitting snarl",
+   "a stung, unguarded stare"
+  ]
+ },
+ {
+  "id": "doctor-6",
+  "plan": "Smuggler doctor vaults the border gate with forbidden medicines",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He vaults over a guarded toll gate, his case of medicine bottles unrolling behind him, flashing a crooked fanged grin at the viewer.",
+  "place": "On a clear, moonlit night, at a stone border bridge with a wooden toll gate.",
+  "out": "a fitted peacock-blue physician's tunic plunging open to the belt over his bare chest and abs, long slashed sleeves lined in apricot, wide black-cherry leather belt, black-cherry trousers and ankle boots",
+  "kit": "an unrolled hide case of small stoppered bottles, a curved needle",
+  "look": "ash-brown wolf fur, cream muzzle, cream furry chest and belly, short straw-blond mohawk, bold golden-yellow eyes, thick dark brows, dark-tipped ears",
+  "faces": [
+   "fake innocence, one brow cocked",
+   "a sly wink, tongue on fang",
+   "grin gone, eyes narrowed to slits",
+   "caught out, ears shot up, wincing"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "faith-5",
+  "plan": "Proud pilgrim hoists his vow stone one-handed, daring you",
+  "kind": "attitude",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He holds his huge vow stone high overhead in one hand and beckons with the other, smirking, his eyes on the viewer.",
+  "place": "At scorching noon, at the top of a long bare stone stair cut into a cliff above the sea.",
+  "out": "a thick twisted magenta vow rope slung across his bare chest and knotted at the hip, snug short deep-jade trunks with a woven waistband, pale-sky shin wraps, bare paws",
+  "kit": "a heavy spiral-carved round stone, glowing sky blue, rope grip",
+  "look": "red-russet wolf fur, white muzzle, white furry chest and belly, spiky swept-up dark brown hair, fierce golden-orange eyes, white-tipped russet tail",
+  "faces": [
+   "nose high, already keeping score",
+   "panting laugh, tongue out, victorious",
+   "flushed ears, teeth grinding, nostrils flared",
+   "smirk dropped, one ear drooping"
+  ]
+ },
+ {
+  "id": "firearm-5",
+  "plan": "Blushing signalman fires a flare while hiding behind his hat",
+  "kind": "attitude",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He fires a coral flare straight up into the sky while hiding his burning blush behind his floppy hat, wide eyes peeking at the viewer",
+  "place": "At deep blue dusk, on a stone lighthouse balcony above a busy harbour.",
+  "out": "a loose knee-length signal-coral oilskin smock buttoned to the throat, long sleeves, a wide lavender-grey sailor collar, roomy ink-blue wool trousers, dark sea boots and a big floppy ink-blue felt hat",
+  "kit": "a short brass flintlock flare gun and coral paper cartridges",
+  "look": "plush pale cream fur, white muzzle, chest and belly, soft grey ears, fluffy light-brown curls, wide dark-blue eyes, a deep blush across the cheeks",
+  "faces": [
+   "a shy, sideways half-grin",
+   "a giggling, bright red grin",
+   "a flustered, blushing huff",
+   "scarlet cheeks, muzzle hanging open"
+  ]
+ },
+ {
+  "id": "holy-5",
+  "plan": "Laughing berserker hula-hoops his razor halo through flying arrows",
+  "kind": "movement",
+  "shape": "turn",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He whirls his giant halo round his waist like a hoop, slicing arrows apart, laughing wildly, his eyes on the viewer.",
+  "place": "On a bright, frosty noon, in a roofless ruined temple with broken columns.",
+  "out": "a ragged plain ivory choir vestment with a coral wave pattern along the hem cut at mid-thigh, off one shoulder, open to the navel, coral lining, wide sleeves, pale mint waist cord, snug mint shorts, bare legs and paws",
+  "kit": "an oversized hoop-wide halo of solid golden light, razor-bright outer edge",
+  "look": "snow-white wolf fur, white furry chest and belly, black nose, wild tufted black hair, wide pale mint eyes rimmed dark grey, pale grey ears",
+  "faces": [
+   "a tilted, unblinking smile",
+   "a huge, tongue-out cackle",
+   "a grin gone rigid",
+   "a thrilled, gaping stare"
+  ]
+ },
+ {
+  "id": "lore-6",
+  "plan": "Roaring curator dives flat to save a falling urn",
+  "kind": "movement",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He slides on his belly across the floor, catching a falling urn just in time, roaring furiously, eyes on the viewer",
+  "place": "On a bright morning, in a domed marble gallery with shelves of old pottery.",
+  "out": "a tangerine wool scholar's gown tied by its sleeves round his waist, a sleeveless pale-aqua linen shirt burst open over his bare chest, wine-dark breeches, belt and laced ankle boots",
+  "kit": "an ancient painted urn and a slim wooden glue brush",
+  "look": "coal-black fur, smoky grey muzzle, chest and belly, wild copper hair in a messy topknot, blazing sea-blue eyes, ears flushed pink inside",
+  "faces": [
+   "a simmering, bristling scowl",
+   "a loud, fangy, forgiving grin",
+   "roaring, ears burning pink",
+   "jaw dropped, ears bolt upright"
+  ]
+ },
+ {
+  "id": "nature-6",
+  "plan": "Know-all scholar whirls from his rhubarb to correct you",
+  "kind": "movement",
+  "shape": "turn",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He spins round from the rhubarb bed, whipping his soil rod up like a teacher's pointer, earth flying, smirking at the viewer.",
+  "place": "On a bright, breezy spring morning, among tall rhubarb rows in an old stone college garden.",
+  "out": "a skin-tight rhubarb-pink tunic, closed to the neck, long sleeves, a short leaf-green cape with a brass leaf pin, fitted cream knee breeches, cream stockings, brown buckled shoes",
+  "kit": "a slim notched brass soil rod, belt seed pouches",
+  "look": "amber-red fox fur, dark brown shoulders, clean white muzzle, white furry chest and belly, dark-tipped ears, white-tipped tail, neat side-parted chestnut hair, bright green eyes",
+  "faces": [
+   "one brow raised, politely doubtful",
+   "a smug, told-you-so fox grin",
+   "ears back, a scandalised scholar's glare",
+   "ears bolt upright, proven wrong"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "polearm-5",
+  "plan": "Elegant tormentor halts his needle just before you flinch",
+  "kind": "attitude",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He holds his long pike levelled, its needle point stopped just short of the viewer, smiling slowly, his half-closed eyes savouring the viewer",
+  "place": "Late on a moonlit night, in a black-and-white tiled hall with tall iron-barred windows.",
+  "out": "a skin-close pale-lilac brocade coat-dress, its high collar closed to the neck, falling to the knee, deep side slits lined in poison green, long oxblood gloves and slim oxblood knee boots",
+  "kit": "a slender black-lacquered pike with a long steel needle",
+  "look": "glossy black fur, dark grey muzzle, chest and belly, long smooth silver hair in a low tail, half-closed wine-red eyes with dark lashes",
+  "faces": [
+   "a patient, heavy-lidded gaze",
+   "a slow, velvety, pleased smile",
+   "a soft smile, icy eyes",
+   "one ear flicked, lips parted"
+  ]
  }
 ]

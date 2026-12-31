@@ -142,5 +142,41 @@
   "kit": "bare hands in beige cloth wraps that leave the fingers free for gripping",
   "variant": "grappling holds",
   "work": "crafting: twists and splices strong hemp rope in the crafting workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Orc armoured kick-fighter",
+  "archetypeFamily": "reluctant hero",
+  "twist": "An anxious orc fighter who trembles before every bout, expects disaster and defends herself with frantic armoured kicks.",
+  "personality": "anxious, trembling, pessimistic, well-meaning, enduring",
+  "expression": "worried brows, darting eyes and a bitten lower lip",
+  "face": "pale grey-mint skin, a delicate oval adult face with soft cheekbones, a slim nose and full lips, small slender tusks, long pointed ears, wide pale-violet eyes with faint shadows beneath, blue-black hair in a messy chin-length bob, the fringe falling over one eye",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth pale grey-mint skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "banded cuirass with plated hip skirt",
+  "clothes": "a sleek closed pale-steel cuirass of narrow overlapping bands shaped to the bust and waist, a short hip skirt of steel plates over a dusty-lilac wool skirt to mid-thigh, ink-navy leather belt and straps, tall pale-steel greaves with knee guards over ink-navy boots; shoulders, arms and a band of thigh are bare",
+  "palette": [
+   [
+    "pale steel",
+    "#a5b0b8"
+   ],
+   [
+    "dusty lilac",
+    "#a58bb5"
+   ],
+   [
+    "ink navy",
+    "#232a45"
+   ]
+  ],
+  "kit": "bare hands and tall steel-plated greaves with ridged shins and reinforced toe caps",
+  "variant": "panicked high kicks in steel-plated greaves",
+  "work": "alchemy: mixes calming salves and checks every batch twice in the alchemy workshop"
  }
 ]

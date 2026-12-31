@@ -158,5 +158,45 @@
   "heritage": "beach",
   "skin": "brown",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Mediterranean octopus-spirit sea druid",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A tight-fisted Mediterranean sea druid who counts every coin while his glowing octopus spirit grips the purses.",
+  "personality": "stingy, shrewd, anxious, practical, stubborn",
+  "expression": "a suspicious frown, lips pressed, silently counting",
+  "face": "a Mediterranean face with olive skin, a strong straight nose, sharp black-brown eyes under thick frowning brows, firm pressed lips, a heavy handsome jaw with a rough black beard, short dark hair cut badly and unevenly by his own hand",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, sun-warmed olive skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open patched coat",
+  "clothes": "a threadbare olive-drab coat covered in mismatched patches of copper-brown and faded octopus-pink cloth, far too small to close over his bare chest and hard abs, sleeves tight on his thick arms, old worn breeches tied at the waist with rope, bare feet",
+  "palette": [
+   [
+    "threadbare olive",
+    "#77753c"
+   ],
+   [
+    "octopus pink",
+    "#f27fa5"
+   ],
+   [
+    "copper coin",
+    "#b5622f"
+   ]
+  ],
+  "kit": "a glowing pink dog-sized octopus spirit with small leather coin purses gripped in its tentacles",
+  "variant": "glowing dog-sized octopus spirit",
+  "work": "Negotiation: trader who haggles over the company's supplies and counts every coin",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

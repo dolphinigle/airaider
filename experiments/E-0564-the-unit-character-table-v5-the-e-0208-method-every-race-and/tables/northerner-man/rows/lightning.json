@@ -163,5 +163,46 @@
   "skin": "fair",
   "dress": "northern",
   "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Nordic storm-wire sapper",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt Nordic sapper who sends lightning through steel wire and always chooses the surest way to win.",
+  "personality": "ruthless, practical, blunt, calm, unsentimental",
+  "expression": "level, unmoved stare, mouth set",
+  "face": "a hard, handsome Nordic face with cool fair skin, flat high cheekbones, a long straight nose, a strong cleft chin and a clean-shaven, squared jaw; iron-blond hair, short at the sides and brushed flat back; hard pale grey eyes under low, straight brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, cool fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-necked tunic with cutaway flanks",
+  "clothes": "a thick, high-necked, sleeveless sapper-grey tunic with both flanks cut away from armpit to hip, baring his ribs and hard waist, mustard hide straps buckled across the open sides, long mustard hide gauntlets to above the elbow with spark-blue stitching, fitted sapper-grey wool trousers, heavy dark grey boots",
+  "palette": [
+   [
+    "sapper grey",
+    "#5b6167"
+   ],
+   [
+    "mustard hide",
+    "#b98a2e"
+   ],
+   [
+    "spark blue",
+    "#8fd0f2"
+   ]
+  ],
+  "kit": "coiled steel wire snares with wooden grips, pale blue lightning running along the loops",
+  "variant": "lightning-charged steel wire snares",
+  "work": "Mining: cuts stone, digs tunnels and props them safely in the mine",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
  }
 ]

@@ -437,5 +437,81 @@
    "a flat, unimpressed look",
    "one hooded eye opened wider"
   ]
+ },
+ {
+  "id": "animal-companion-5",
+  "plan": "Towed dreamily through a battle by his furious swan",
+  "kind": "movement",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He is towed through a battle by his scarf in his charging swan's bill, smiling dreamily, face turned to the viewer",
+  "place": "On a bright, breezy afternoon, in a poppy meadow where two armies are clashing.",
+  "out": "a snug robin's-egg blue knitted wool jumper worn inside out with raised seams, closed to the neck, long sleeves, a long buttercup-yellow scarf, tight cocoa-brown wool breeches, soft cocoa leather ankle boots",
+  "kit": "a large, fierce black swan with a bright red bill",
+  "look": "cinnamon-and-white house cat fur, white muzzle, chest and belly, small pink nose, fluffy tousled cinnamon hair, soft aqua eyes, white tail tip",
+  "faces": [
+   "a faraway, cloud-watching gaze",
+   "a sleepy, round-cheeked beam",
+   "a puffed-cheek, forgetful frown",
+   "a slow, blinking \"oh\""
+  ]
+ },
+ {
+  "id": "dark-5",
+  "plan": "Tossing back the locket, keeping the jewels",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He flings a small locket back to its owner, his shadow whip snatching jewels behind, a crooked guilty smile at the viewer",
+  "place": "On a windy, moonlit night, on the roof of a wooden coach on a forest road.",
+  "out": "a closed deep-indigo studded leather riding coat buckled from hip to collar, a tangerine neckerchief, a low indigo three-cornered hat with a pale-lime feather, dark breeches, black gloves, tall black boots",
+  "kit": "a long smoky whip of living shadow with a leather grip",
+  "look": "warm grey-tan puma fur, white muzzle edged in dark brown, white chest, dusky pink nose, wavy dark-chestnut hair tied back, mint-green eyes",
+  "faces": [
+   "a sidelong, weighing glance",
+   "a crooked, slightly guilty grin",
+   "narrowed eyes, one fang bared",
+   "caught red-handed, ears flat"
+  ]
+ },
+ {
+  "id": "doctor-6",
+  "plan": "Rolling in stinging nettles like a cat in catnip",
+  "kind": "attitude",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sprawls blissfully on his back in deep nettles, hugging a stinging bundle, flushed face to the viewer, eyes on the viewer.",
+  "place": "On a dewy summer morning, in an overgrown nettle bed behind a stone infirmary.",
+  "out": "a short raw-pink linen healer's apron tied at the neck, sides and arms bare, a broad tight nettle-green leather waist cinch, snug iodine-brown knee breeches, bare paws",
+  "kit": "tied fresh nettle bundles, a wide clay jar of red salve",
+  "look": "thick white fur with heavy black stripes, white furry chest and belly, white muzzle, deep pink nose, rosy cheeks, ice-blue eyes, black-ringed tail",
+  "faces": [
+   "a dreamy, glassy-eyed smile",
+   "melting bliss, tongue tip out",
+   "a flushed, fang-baring pout",
+   "ears up, a delighted gasp"
+  ]
+ },
+ {
+  "id": "weapon-and-shield-5",
+  "plan": "Surfing down the manor steps on his own shield",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He surfs down the steps standing on his round targe, broadsword flung wide, winking through a blush, his eyes on the viewer.",
+  "place": "On a sunny spring noon, on the broad stone garden steps of a country manor.",
+  "out": "a waist-short cherry-red satin doublet with slashed pale-pink-lined sleeves, laced loosely with pink cord across a wide open chest, tight pale-pink breeches, a narrow cherry-red belt, tall cherry-red boots with brass buckles",
+  "kit": "a brass basket-hilted broadsword and a round brass-edged targe",
+  "look": "silky black fur with a warm brown sheen, dark cocoa muzzle, chest and belly, sparkling golden-green eyes, long sleek black tail",
+  "faces": [
+   "a lazy, inviting half-smile",
+   "a bold wink, cheeks blushing",
+   "a wounded, flat-eared huff",
+   "wide-eyed, blushing to the ears"
+  ]
  }
 ]

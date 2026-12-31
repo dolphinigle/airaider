@@ -142,5 +142,41 @@
   "kit": "a shoulder-high pale ash staff with a spiral head that holds a small swirl of cloud, rain, sparks and sunlight",
   "variant": "swirling weather staff",
   "work": "Animal Handling: feeds and washes the sheep at the pasture"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Elf mud-and-gale battle mage",
+  "archetypeFamily": "delinquent",
+  "twist": "A sneering elf battle mage who knocks people down with mud, wind and stones and laughs at them.",
+  "personality": "mean, mocking, domineering, touchy, insecure",
+  "expression": "a nasty, lopsided sneer, looking down her nose",
+  "face": "a bold adult elf face with bronzed skin, pointed ears, wide sharp cheekbones, a strong straight nose, a square chin and full curling lips; mustard-blonde hair in a high tight tail with a heavy side fringe; hard bright-green eyes under dark angled brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; bronzed skin all over",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "tight battle mage's jacket and skirt",
+  "clothes": "a tight brick-red battle mage's jacket buttoned to a short stand collar and cut close at the waist, with broad sulphur-yellow facings and sleeves rolled above the elbow to bare her forearms, a slim slate-grey wool skirt to just above the knee, a plain dark slate belt and heavy slate-grey leather boots with thick soles",
+  "palette": [
+   [
+    "brick red",
+    "#a63a2b"
+   ],
+   [
+    "sulphur yellow",
+    "#e3cf3f"
+   ],
+   [
+    "slate grey",
+    "#4e5763"
+   ]
+  ],
+  "kit": "a shoving gust of pale wind that carries thick clods of wet mud and fist-sized flying stones",
+  "variant": "shoving gusts, mud and stones",
+  "work": "Intimidation: barks at new recruits and toughens them up at the Training Pit"
  }
 ]

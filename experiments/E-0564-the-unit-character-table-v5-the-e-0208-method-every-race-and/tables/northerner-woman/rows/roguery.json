@@ -193,5 +193,44 @@
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Slavic Salon sword dancer",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A starry-eyed Slavic sword dancer who charms the Salon and copies her admired captain in everything.",
+  "personality": "admiring, eager, devoted, earnest",
+  "expression": "shining wide eyes, an eager smile and flushed cheeks",
+  "face": "a Slavic face, fair rosy skin, a grown oval face with high wide cheekbones, a softly upturned nose, full cherry-pink lips, bright grey-green eyes with long lashes, bouncy shoulder-length strawberry-blonde hair, half pinned back with a cherry ribbon",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, fair rosy skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "parade breastplate over dance skirt",
+  "clothes": "a closed ivory-enamelled parade breastplate like her captain's, shaped close to the waist and edged in cherry red, over a warm-ivory silk blouse with full sleeves gathered at the wrists; a swirling calf-length pistachio dance skirt, a short cherry half-cape fastened at one shoulder, soft ivory leather dancing boots",
+  "palette": [
+   [
+    "pistachio",
+    "#b5cf8f"
+   ],
+   [
+    "cherry red",
+    "#b3203a"
+   ],
+   [
+    "warm ivory",
+    "#f3ead6"
+   ]
+  ],
+  "kit": "a slim blunted dancing sabre with an ivory grip and a cherry silk tassel",
+  "variant": "blunted dancing sabre",
+  "work": "Roguery: the Salon's sword dancer, delighting noble guests with graceful dances and winning their favour",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
  }
 ]

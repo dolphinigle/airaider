@@ -42,5 +42,49 @@
   "jobPiece": "a frosted drinking horn",
   "keepsake": "small brass ice tongs on a cord round her neck",
   "work": "Mage: cools overheated spell crystals with long icy breaths from her drinking horn"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-3",
+  "name": "Orc sea-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "An upright orc sea captain who keeps her word of surrender and fights with freezing sea spray.",
+  "personality": "honourable, dignified, courteous, dutiful, unbroken",
+  "expression": "a steady, open gaze with a level chin and a calm closed mouth",
+  "face": "a striking, fine-boned adult orc face with cool sea-green skin, high cheekbones, a long straight nose, firm shapely lips and two slim, neat lower tusks; pointed ears; clear light-blue eyes under level dark brows; straight plum-brown hair in a high, tight tail to the shoulder blades",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth cool sea-green skin over bare toned arms and straight shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless waistcoat-bodice of faded tar-red sailcloth, V-necked and hooked snug down the front to the narrow waist, its old tears neatly mended with salt-white sail thread, over narrow sea-slate canvas trousers patched at the knees and fitted close along the legs, with plain worn slate cloth shoes",
+  "palette": [
+   [
+    "faded tar red",
+    "#8f4a3c"
+   ],
+   [
+    "salt white",
+    "#d9d4c5"
+   ],
+   [
+    "dull sea slate",
+    "#4f626b"
+   ]
+  ],
+  "kit": "a long ash boat hook with an iron tip, rimed with ice and trailing freezing sea spray",
+  "variant": "iced boat hook focus",
+  "disposition": "Oathbound",
+  "before": "A sea captain, beaten fairly, who bought her crew's freedom",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits close round her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "an iron-tipped boat hook",
+  "keepsake": "a tarnished silver captain's whistle on a cord",
+  "work": "Mage: freezes sea water into clean, even ice blocks for the tower's cold store"
  }
 ]

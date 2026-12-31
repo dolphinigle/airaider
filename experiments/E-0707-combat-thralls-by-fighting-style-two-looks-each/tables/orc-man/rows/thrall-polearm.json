@@ -89,5 +89,50 @@
   "jobPiece": "beaked pole hammer",
   "keepsake": "",
   "work": "Gladiator: blocks the way with his pole hammer and insults every challenger"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Orc roof-thatcher thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A homesick orc thatcher who fights quietly with a long curved blade, his heart always in his village.",
+  "personality": "homesick, wistful, faithful, quiet, uncomplaining",
+  "expression": "a distant upward gaze with a soft, half-forgotten smile",
+  "face": "soft lichen-green skin, a gentle, handsome adult face with a straight broad nose, a wide soft mouth and a strong rounded jaw under light russet stubble, small smooth tusks, loose shoulder-length russet waves half tied back, deep-blue eyes under long lashes, pointed ears",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, soft lichen-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a knee-length smock of faded-periwinkle homespun, torn open from the throat down to his round belly and baring his heavy chest, very full sleeves gathered at the wrists, a dull-straw patch on one shoulder, an earth-umber cloth belt tied low, a frayed hem, bare calves and feet",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#8088b0"
+   ],
+   [
+    "dull straw",
+    "#c2ab6c"
+   ],
+   [
+    "earth umber",
+    "#5a4636"
+   ]
+  ],
+  "kit": "a long-shafted thatcher's knife with a broad, curved single-edged blade and a worn wooden shaft",
+  "variant": "long-shafted thatcher's knife",
+  "disposition": "Longing",
+  "before": "A roof thatcher in a quiet moorland village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A short frayed rope is tied round his bare left ankle, its loose end hanging free.",
+  "jobPiece": "long-shafted thatcher's knife",
+  "keepsake": "a small ring of plaited golden straw on a cord",
+  "work": "Gladiator: fights with slow, sweeping cuts and helps beaten opponents back to their feet"
  }
 ]

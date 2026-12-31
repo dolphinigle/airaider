@@ -678,5 +678,65 @@
    "jaw set, teeth bared",
    "eyes wide, smirk gone"
   ]
+ },
+ {
+  "id": "thrall-holy-3",
+  "plan": "Politely tolling for a rival who is still alive",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She stands perfectly straight, gently tolling her glowing handbell before her chest, smiling courteously, her face turned to the viewer, eyes on the viewer.",
+  "place": "On a foggy morning, in the thralls' walled burial yard of low grassy mounds with small round river stones on them, a huge chained gladiator backing away from an open grave.",
+  "out": "a tight, faded mulberry wool livery coat to the knee, buttoned shut with bronze bell-shaped buttons, sleeves torn off, frayed cream collar, worn bronze-brown hose, scuffed flat hide shoes",
+  "res": "a riveted iron collar, a rough iron chain looped round both shoulders and under the armpits, a separate iron cuff on each wrist",
+  "kit": "a heavy bronze handbell sending out rings of white light",
+  "look": "smooth pale fair skin, honey-gold hair in a neat braided crown with loose strands at the nape, calm very dark brown eyes, high cheekbones",
+  "faces": [
+   "head tilted, listening, faintly pitying",
+   "eyes closed, savouring a note",
+   "chin lowered, lips pursed, staring",
+   "brows barely raised, lips parted"
+  ]
+ },
+ {
+  "id": "thrall-lightning-3",
+  "plan": "Hula-hooping lightning to light the locked tower's lamps",
+  "kind": "movement",
+  "shape": "turn",
+  "low": false,
+  "eyes": "away",
+  "pose": "She whirls the great crackling copper hoop round her waist, arms flung high, singing with a dimpled smile, her eyes raised to the lamps.",
+  "place": "Late at night, in a round stone lamp tower with barred windows, tired collared thralls singing along, a guard's hair standing on end.",
+  "out": "a long, loose knitted wool coat in faded melon and washed teal stripes, worn open over a roomy soft-cream wool dress with a round neck and mended hem, brown hide ankle boots",
+  "res": "",
+  "kit": "a great copper hoop ringed with crackling blue-white lightning",
+  "look": "warm fair skin, springy dark brown curls piled up in a faded melon headscarf, shining tired hazel eyes, dimples, a robin-blue ribbon round one wrist",
+  "faces": [
+   "sleepy lids, brave lopsided smile",
+   "head back, laughing, cheeks rosy",
+   "lips pressed tight, wet eyes flashing",
+   "eyes huge, startled giggle escaping"
+  ]
+ },
+ {
+  "id": "thrall-melee-unorthodox-3",
+  "plan": "Guarding her stolen mutton atop a heap of smashed shields",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She crouches over her iron anchor, clutching a stolen mutton leg near her chin, snarling, her face turned to the viewer, eyes on the viewer.",
+  "place": "After the evening bout, in a torchlit stone vault under the arena, on a heap of smashed shields, guards keeping back with long poles.",
+  "out": "a thick, gouged shark-grey sharkskin cuirass, closed armour laced shut over chest and belly with black cord, one heavy shoulder guard, ragged faded-orange breeches shredded below the knee, low black hide boots",
+  "res": "a hinged dark iron collar joined by a short iron chain to a manacle on each wrist, a rawhide muzzle hanging under her chin",
+  "kit": "a roast mutton leg, a small rusty iron anchor beneath her",
+  "look": "wind-reddened fair skin, matted copper-red hair hacked unevenly at the shoulders and falling over her brow, wild pale green eyes, thick copper brows",
+  "faces": [
+   "head low, sniffing, eyes narrowed",
+   "tongue in cheek, wrecker's smirk",
+   "teeth snapping, neck straining forward",
+   "frozen stare, nostrils flared wide"
+  ]
  }
 ]

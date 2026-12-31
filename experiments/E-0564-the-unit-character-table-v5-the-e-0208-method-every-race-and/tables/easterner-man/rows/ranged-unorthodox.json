@@ -158,5 +158,45 @@
   "heritage": "korean",
   "skin": "light tan",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Chinese whirling-diabolo trickster",
+  "archetypeFamily": "sly rogue",
+  "twist": "A straight-faced Chinese trickster who fights with a whirling diabolo and always looks perfectly innocent after his pranks.",
+  "personality": "prankish, sly, composed, kind-hearted",
+  "expression": "wide innocent eyes, lips pressed over a smirk",
+  "face": "a Chinese face with fair skin, smooth high cheekbones, a neat straight nose, soft straight brows, well-shaped lips and a clean-shaven, defined adult jaw; silky pale ash brown hair, ear-length and parted in the middle, large clear hazel eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "patchwork tunic with diamond cutouts",
+  "clothes": "a close-fitting hip-length tunic of periwinkle and butter-yellow diamond patchwork, several diamonds cut out to show bare skin over the chest and abs, a high tomato-red collar, long fitted sleeves, a narrow tomato-red sash, trim periwinkle trousers, soft butter-yellow ankle boots",
+  "palette": [
+   [
+    "periwinkle",
+    "#7f8cf0"
+   ],
+   [
+    "tomato red",
+    "#e8452c"
+   ],
+   [
+    "butter yellow",
+    "#f7e08a"
+   ]
+  ],
+  "kit": "a heavy brass-rimmed diabolo on a strong cord strung between two wooden hand sticks",
+  "variant": "brass-rimmed war diabolo",
+  "work": "Artistry: juggles and performs straight-faced conjuring tricks for the company's evening shows",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

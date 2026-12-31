@@ -154,5 +154,44 @@
   "heritage": "nordic",
   "skin": "ruddy fair",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Nordic lightning-cane heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Nordic heiress who commands lightning with her silver-tipped cane and never leaves her soldiers behind.",
+  "personality": "haughty, elegant, commanding, demanding, loyal",
+  "expression": "a proud closed-lip smile, one brow raised, chin lifted",
+  "face": "a Nordic face, long and adult, fair cool skin flushed light pink, broad high cheekbones, a high-bridged nose, a small firm chin; large bright sea-blue eyes under fine pale brows; hip-length platinum hair in heavy spiral ringlets, half pinned up with an ultramarine ribbon",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, fair cool skin with a light pink flush",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-laced promenade dress, short bustled skirt",
+  "clothes": "a vivid ultramarine taffeta promenade dress with a low square neckline, the sides open from underarm to hip and laced with pale citron ribbon, a crisp bustled skirt to mid-thigh with a pale citron underlayer, long black-cherry gloves past the elbow, black-cherry stockings and heeled, laced ankle boots",
+  "palette": [
+   [
+    "vivid ultramarine",
+    "#2b3fd0"
+   ],
+   [
+    "pale citron",
+    "#d9ec8c"
+   ],
+   [
+    "black cherry",
+    "#561c2e"
+   ]
+  ],
+  "kit": "a slim black-cherry lacquered promenade cane, round silver handle, forked lightning leaping from its long silver tip",
+  "variant": "silver-tipped lightning cane",
+  "work": "leadership: steward who sees that every soldier is housed, fed and paid",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

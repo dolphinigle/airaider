@@ -154,5 +154,44 @@
   "heritage": "slavic",
   "skin": "fair",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Slavic gilded-shield beauty",
+  "archetypeFamily": "aesthete",
+  "twist": "A vain Slavic beauty who fights with estoc and gilded shield to be admired by everyone.",
+  "personality": "vain, self-adoring, charming, attention-hungry",
+  "expression": "a dreamy, self-satisfied smile, chin tilted to be admired",
+  "face": "a Slavic face, a grown woman's, with flawless creamy fair skin, high rounded cheekbones, a small straight nose and full rose-pink lips; long-lashed violet-blue eyes under fine arched copper brows; waist-long rose-copper hair in glossy sculpted waves swept over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, flawless creamy fair skin on her shoulders and arms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "satin battle gown with cleavage window",
+  "clothes": "a pearl-pink satin battle gown fitted firmly to the waist, with a cleavage window edged in antique gold and bare shoulders, one gilded leaf-shaped pauldron, a wide peacock-blue silk sash, a flowing ankle-length skirt split to mid-thigh, slim gilded forearm guards, pearl-pink heeled boots with gilded leaf shin plates",
+  "palette": [
+   [
+    "pearl pink",
+    "#eec3c8"
+   ],
+   [
+    "antique gold",
+    "#c39a45"
+   ],
+   [
+    "peacock blue",
+    "#14607a"
+   ]
+  ],
+  "kit": "a slim gilded estoc and a tall oval gilded shield with a raised fan of peacock-blue enamel feathers",
+  "variant": "gilded estoc, tall oval shield",
+  "work": "roguery: charms wealthy guests as the admired courtier of the Salon",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "elven"
  }
 ]

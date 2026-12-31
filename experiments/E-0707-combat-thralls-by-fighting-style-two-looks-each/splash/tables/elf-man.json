@@ -754,5 +754,110 @@
    "lip curled, insulted glare",
    "affronted gasp, head drawn back"
   ]
+ },
+ {
+  "id": "thrall-dual-wield-3",
+  "plan": "Gladiator combs his hair with his toothed dagger, guards blushing",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits lounging, combing his long side tail with his toothed dagger, smiling warmly, his face turned to the viewer, eyes on the viewer",
+  "place": "On a bright, dusty morning, on the tailboard of an iron-barred prison wagon, blushing guards waiting.",
+  "out": "a cropped, frayed bolero of faded poppy-red rags with long loose sleeves, open over his bare chest and held by one thin cord, and snug, worn sand-grey trousers, low on the hips, frayed at the ankles; bare feet",
+  "res": "a rough dark iron cuff round each wrist, the two joined by a long loose chain",
+  "kit": "one toothed steel dagger as a comb, its twin beside",
+  "look": "warm brown skin, long straight glossy dark cherry-brown hair in a low side tail tied with a worn deep-teal silk ribbon, laughing sea-blue eyes, clean-shaven",
+  "ears": "pointed ears",
+  "faces": [
+   "warm smile, one eyebrow raised",
+   "head-tilted laugh, eyes sparkling",
+   "charming smile gone, eyes narrowed",
+   "lashes wide, flirty line forgotten"
+  ]
+ },
+ {
+  "id": "thrall-holy-3",
+  "plan": "Snitch lights up a napping thrall, hiding his own theft",
+  "kind": "attitude",
+  "shape": "cast",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He points a thin beam of golden light at a thrall napping in a wheelbarrow, hiding a stolen pastry behind his back, smiling slyly, eyes on the viewer",
+  "place": "On a dull, cold morning, in the hold's walled coal yard, shackled thralls shovelling behind.",
+  "out": "an oversized, worn dusty-lemon homespun shirt loose to his knees, slipping off his shoulders, long frayed buttoned cuffs, a large limp faded sea-blue neck bow, baggy ash-violet trousers gathered at the ankles, worn flat cloth shoes",
+  "res": "a thin, soft rawhide collar round his neck",
+  "kit": "a golden light beam from one fingertip, a stolen pastry",
+  "look": "golden-tan skin, smooth pale lavender chin-length hair, side-parted and tucked behind one ear, large pale-gold eyes, thin arched brows, slim upturned nose",
+  "ears": "pointed ears",
+  "faces": [
+   "sidelong glance, sugary little smile",
+   "flattered blush, wide fawning beam",
+   "pinched nose, tattling pout",
+   "caught out, frozen guilty grin"
+  ]
+ },
+ {
+  "id": "thrall-lightning-3",
+  "plan": "Drowsy giant yawns while his thundercloud waters the pumpkins",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He stretches both huge arms high overhead in a great yawn, his wrist chain pulled taut between them, his sleepy eyes on the viewer",
+  "place": "Just after sunrise, in the hold's walled pumpkin garden, an overseer fleeing a tiny lightning bolt.",
+  "out": "a stretched, worn slate-lilac homespun sleeping shirt tight on his massive chest and arms, sagging open at the collarbones, half tucked into baggy washed-sand trousers with a thunder-blue cord, rolled at the ankles, bare feet",
+  "res": "rough iron cuffs on both wrists joined by a long chain, and a plain riveted iron collar, smooth at the front",
+  "kit": "a small dark-blue thundercloud raining gently beside him",
+  "look": "light brown skin, thick blue-grey neck-length hair, slept-on and flattened at one side, pale violet eyes under heavy lids, strong square clean-shaven jaw",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "head tilted, mild untroubled half-smile",
+   "eyes shut, deep rumbling laugh",
+   "smile gone, level stormy stare",
+   "brows lifted, mouth softly rounded"
+  ]
+ },
+ {
+  "id": "thrall-natural-weapons-3",
+  "plan": "Courteous schemer has his venomous claws filed by a guard",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits elegantly on a low stool, graciously offering his venomous claws to a sweating guard with a file, smiling politely, narrow eyes on the viewer",
+  "place": "Before the evening fights, in a whitewashed holding cell under the arena, lit by oil lamps.",
+  "out": "a close, worn, tarnished old-gold homespun tunic closed to a small upright collar, long tight sleeves pointed over the hands, ink-green darns at elbows and ribs, slim frayed ink-green trousers, dull-bone cloth foot wraps",
+  "res": "rough dark iron cuffs on both wrists joined by a short chain, and a thin rawhide collar tied round his neck",
+  "kit": "his own long dark claws, wet with venom",
+  "look": "olive skin, sleek jet-black collarbone-length hair, centre-parted, with one coral-red streak, yellow-gold slit-pupilled eyes, sharp cheekbones, small fangs",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "closed-lip smile, measuring eyes",
+   "narrowed eyes, one fang showing",
+   "smile gone, icy slit pupils",
+   "one brow twitching, smile held stiffly"
+  ]
+ },
+ {
+  "id": "thrall-two-handed-heavy-3",
+  "plan": "Serene woodcutter has split the punishment stocks into firewood",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits on the split punishment stocks, hands folded in prayer atop his upright maul, smiling peacefully, eyes on the viewer",
+  "place": "On a frosty, sunny morning, in a walled prison yard, ragged captives grinning, guards gaping.",
+  "out": "a worn, wide oat-wool tunic falling to mid-calf, long open sleeves baring strong forearms, moss-green patches, a faded clay-rose cowl, plain rope sandals",
+  "res": "",
+  "kit": "a huge splitting maul, blunt iron wedge head, pale ash haft",
+  "look": "deep brown skin, long thin chestnut rope-like locks loosely gathered behind, a short soft chestnut beard, calm leaf-green eyes, thick relaxed brows",
+  "ears": "pointed ears",
+  "faces": [
+   "soft smile, clear untroubled gaze",
+   "eyes closed, warm grateful smile",
+   "sad steady eyes, smile gone",
+   "brows lifted, lips softly parted"
+  ]
  }
 ]

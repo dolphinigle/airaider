@@ -147,5 +147,42 @@
   "variant": "healing palms and sun-disc staff",
   "work": "Doctor: sets bones and dresses wounds in the infirmary",
   "lowerGarment": "fitted low-slung cream linen trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Elf golden-veil healer",
+  "archetypeFamily": "lecher",
+  "twist": "A solemn, saintly elf healer who lowers his eyes modestly and steals long looks at every handsome patient.",
+  "personality": "outwardly saintly, secretly lustful, soft-spoken, dignified, guilty",
+  "expression": "pious calm, eyes sliding sideways, lip bitten",
+  "face": "a beautiful, solemn adult elf face with bronzed skin, pointed ears, high cheekbones, a long straight nose, a smooth firm jaw and soft full lips; deep sea-blue eyes under long black lashes; black hair, loose and wavy, falling to the waist",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, bronzed skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "buttoned hip-length cape over tunic",
+  "clothes": "a stiff hip-length powder-blue cape buttoned in one neat row up to the chin, with a hidden scarlet lining, sitting square on his strong shoulders over a straight old-gold tunic with long sleeves, loose old-gold trousers and plain soft powder-blue shoes, only the face and hands bare",
+  "palette": [
+   [
+    "powder blue",
+    "#a9c6e0"
+   ],
+   [
+    "scarlet",
+    "#c8202f"
+   ],
+   [
+    "old gold",
+    "#b8923e"
+   ]
+  ],
+  "kit": "long, thin veils of golden healing light drifting in the air around him",
+  "variant": "drifting golden healing veils",
+  "work": "Doctor: bathes recovering patients and rubs warm oil into sore muscles at the bathhouse"
  }
 ]

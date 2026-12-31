@@ -764,5 +764,107 @@
    "muzzle wrinkles, ears pinned flat",
    "head jerks back, mouth ajar"
   ]
+ },
+ {
+  "id": "thrall-dual-wield-3",
+  "plan": "bursting between two gladiators to shield an old thrall",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He bursts between two attacking gladiators, slamming a buckler into each, wrist rope snapping taut across his chest, his fearless eyes on the viewer.",
+  "place": "On a snowy noon, on a white-dusted arena floor, a frightened old thrall sheltering behind him.",
+  "out": "a faded tomato-red wool shirt stretched tight, singed cuffs, one smoke-stained cream chest band, worn slate breeches with patched knees, slate cloth belt, bare paws",
+  "res": "a broad flat plain rawhide collar, and rough hemp rope bound round each wrist, joined by a long rope",
+  "kit": "two small round iron bucklers with sharpened blade edges",
+  "look": "sand-beige fur, clean white muzzle, cheeks, chest and belly, white-tipped sand tail, short thick auburn hair brushed back, deep-blue eyes",
+  "faces": [
+   "steady stare, mouth reassuringly set",
+   "warm open grin, ears high",
+   "bared fangs, brows slammed down",
+   "ears shot up, jaw dropped"
+  ]
+ },
+ {
+  "id": "thrall-firearm-3",
+  "plan": "knocked flat by his perfect shot, hoping for praise",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits where the recoil dropped him, hugging his smoking rampart gun across his lap, smiling up shyly, hopeful eyes on the viewer.",
+  "place": "On a crisp noon, on an arena's sand, collared thralls carrying off a shattered target.",
+  "out": "a faded spring-green knitted waistcoat buttoned to the top, a tight yellowed-cream linen shirt with long darned sleeves, patched worn-chestnut wool breeches, scuffed chestnut ankle boots",
+  "res": "a plain rough rope belt knotted round his waist over the waistcoat, one small blank wooden tag hanging at the hip",
+  "kit": "a long, heavy flintlock rampart gun, its thick iron barrel smoking",
+  "look": "red-gold fur, paler gold chest and belly, black muzzle, black-tipped ears, neat dark brown hair over his brow, warm hazel eyes, feathery red-gold tail",
+  "faces": [
+   "ears low, patient upward look",
+   "shy beam, ears melting sideways",
+   "wounded pout, brows pinched",
+   "ears flat, muzzle tucked down"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-frost-3",
+  "plan": "Letting it snow on the tower yard for one homesick minute",
+  "kind": "quiet",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "away",
+  "pose": "He stands holding his pine bough over his own head like a roof, snow drifting down on him alone, smiling sadly, faraway eyes raised.",
+  "place": "On a hot summer noon, in a mage tower's walled yard, sweating collared thralls hauling crates.",
+  "out": "broad faded gentian-blue braces embroidered with cream flowers over his bare chest, snug short dull-moss felt breeches, slouching matted-cream knitted calf warmers, bare paws",
+  "res": "a broad, flat, plain iron collar round his neck, with no chain",
+  "kit": "a snow-laden pine bough, an old iron key on his wrist ribbon",
+  "look": "glossy black fur, white throat and furry white chest, full black tail, long wavy ash-blond hair, soft grey-green eyes with long dark lashes",
+  "faces": [
+   "faraway gaze, soft half-smile",
+   "misty eyes, small tender smile",
+   "ears low, hurt silent frown",
+   "lashes wide, muzzle softly parted"
+  ]
+ },
+ {
+  "id": "thrall-lightning-3",
+  "plan": "hurling lightning back at the storm, chained to the tower",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He hurls his lightning javelin up at the storm, back chain snapping taut, fangs bared, his face turned to the viewer, glaring at the viewer.",
+  "place": "At night, in a wild thunderstorm, on a stone tower roof among copper rods, guards cowering behind.",
+  "out": "snug short ragged duelling breeches in dull-turquoise and faded-plum stripes with a high laced waistband, torn old-bone stockings with plum stripes, one slid to the ankle, bare chest and arms",
+  "res": "a dark chain round both shoulders to a back ring, chained to an iron post, thick iron wrist cuffs, a hinged iron collar",
+  "kit": "a long crackling javelin of pure blue-white lightning",
+  "look": "copper-red fur, cream muzzle, throat and chest, copper belly, cream-tipped tail, wild static-lifted shoulder-length white hair, blazing emerald-green eyes, long white fangs",
+  "faces": [
+   "head cocked, tongue testing fang",
+   "nose wrinkled, tongue out, jeering",
+   "ears pinned, jaws snapping sparks",
+   "indignant gape, ears blown back"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-two-handed-heavy-3",
+  "plan": "turning the mill himself so the old ox rests",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He leans his whole weight into the mill beam in the old ox's place, sweating, calm, his tired, steady eyes on the viewer.",
+  "place": "In grey early morning, in a round stone mill house, an old ox dozing in the straw.",
+  "out": "snug short trousers cut from an old bone-linen quilted coat, a dull-copper patch on the right thigh, frayed hems, a wide faded-violet sash flat under his bare round belly, bare chest, bare paws",
+  "res": "one thick riveted iron collar, smooth and plain, round his neck",
+  "kit": "the heavy wooden beam of a turning millstone",
+  "look": "dark mahogany fur, tan muzzle, throat, chest and belly, short thick swept-back silver-grey hair, steady deep-amber eyes under heavy level brows",
+  "faces": [
+   "heavy lids, ears hanging sideways",
+   "cheeks bunched, tongue tip out",
+   "head lowered ramlike, nostrils flared",
+   "jaw hanging, one ear flopped"
+  ]
  }
 ]

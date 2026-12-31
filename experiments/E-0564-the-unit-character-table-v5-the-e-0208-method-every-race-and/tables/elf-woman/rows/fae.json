@@ -142,5 +142,41 @@
   "kit": "living briar vines with red roses and white blossoms that coil from a thorned wooden bracelet on her wrist",
   "variant": "living briar vines",
   "work": "Nature: prunes the berry canes and lays the thorn hedges round the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-5",
+  "name": "Elf fairy-hornet avenger",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A vengeful elf who sends fairy hornets after the lords who ruined her family and forgives nobody.",
+  "personality": "vengeful, bitter, relentless, sharp-tongued, passionate",
+  "expression": "a burning, hateful stare with a thin, bitter smile",
+  "face": "a fierce, beautiful adult elf face with warm brown skin, pointed ears, high cheekbones, a proud high-bridged nose, a tapered jaw and full lips; raven-black hair slicked back into a low knot, two long loose strands framing the face; burnt-orange eyes under sharp black brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; warm brown skin all over",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "moulded court guard's coat-dress",
+  "clothes": "a dried-blood wool court guard's coat-dress with long sleeves and firm squared shoulders, moulded to the figure from collar to knee and closed by a slanting row of hornet-orange buttons from shoulder to hip, a pale-verdigris silk neckcloth folded at the throat, deep turned-back verdigris cuffs, opaque dark red stockings and polished dark red heeled ankle boots",
+  "palette": [
+   [
+    "dried blood",
+    "#6b1420"
+   ],
+   [
+    "hornet orange",
+    "#f07a1a"
+   ],
+   [
+    "pale verdigris",
+    "#5fa79a"
+   ]
+  ],
+  "kit": "a swarm of thumb-sized glowing orange fairy hornets with long stings and pale verdigris wings",
+  "variant": "glowing fairy hornet swarm",
+  "work": "Lore: copies land deeds and old court records as the company's scribe"
  }
 ]

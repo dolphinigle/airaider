@@ -154,5 +154,44 @@
   "heritage": "beach",
   "skin": "brown",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Tribal princess shield fighter",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Tribal shield fighter who demands to be treated as a princess and blushes at real kindness.",
+  "personality": "demanding, proud, easily flustered, secretly tender",
+  "expression": "chin high, a commanding pout, cheeks turning pink",
+  "face": "a Tribal face, smooth brown skin, dark brown ringlets to the waist, half pinned up with pearls, large dark brown eyes under fine curved brows, an elegant adult face with high cheekbones, a softly rounded nose and full, sharply bowed lips",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth brown shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapless princess gown with a very short skirt",
+  "clothes": "a strapless princess gown with a firm petal-pink bodice closely beaded with white pearls in tribal patterns, a very short puffed ruby skirt gathered full at the waist, bare shoulders, arms and legs, a tiara of pearl and ruby beads, flat pearl-white leather sandals strapped at the ankle",
+  "palette": [
+   [
+    "petal pink",
+    "#f2a0bf"
+   ],
+   [
+    "ruby",
+    "#b3123f"
+   ],
+   [
+    "pearl white",
+    "#f6efe6"
+   ]
+  ],
+  "kit": "a slim straight short sword and a heart-shaped hide shield edged with pearl-white beads",
+  "variant": "short sword and heart-shaped hide shield",
+  "work": "Roguery: receives guests in the Salon as its proudest courtier",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

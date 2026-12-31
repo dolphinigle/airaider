@@ -158,5 +158,45 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-5",
+  "name": "Roman ice-breath mage",
+  "archetypeFamily": "genki",
+  "twist": "A talkative Roman frost mage who chatters through every battle while his breath turns into flying ice.",
+  "personality": "talkative, cheerful, friendly, excitable, scatterbrained",
+  "expression": "mouth open mid-sentence, bright laughing eyes",
+  "face": "a handsome Roman face, fair skin with cold-pinked cheeks, a strong straight nose, full lips, a broad clean-shaven jaw with a dimpled chin; light brown hair in bouncy round curls tumbling over the brow; sparkling blue eyes under thick, lively brows",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; fair skin, pinked by cold at the shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest, scarf and short breeches",
+  "clothes": "a huge persimmon scarf in thick chunky knit, wound once round his neck with its long ends hanging down his back, over a completely bare chest and stomach; short aqua wool breeches fitted close at the hips and cuffed with white fur above the knee, tall snow-white fur boots",
+  "palette": [
+   [
+    "persimmon",
+    "#ee6c3a"
+   ],
+   [
+    "aqua",
+    "#7fd6d8"
+   ],
+   [
+    "snow white",
+    "#f7fafc"
+   ]
+  ],
+  "kit": "freezing breath that turns into a flurry of sharp flying ice shards, no weapon",
+  "variant": "freezing breath, flying ice shards",
+  "work": "Cooking: stirs the soup pots and serves supper to everyone in the mess hall",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "northern"
  }
 ]

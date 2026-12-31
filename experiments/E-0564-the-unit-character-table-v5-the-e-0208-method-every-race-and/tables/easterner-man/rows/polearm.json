@@ -159,5 +159,45 @@
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Chinese guandao gate guard",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A dry, unimpressed Chinese gate guard who comments flatly on every disaster while holding the line with his guandao.",
+  "personality": "deadpan, sarcastic, steady, quietly amused",
+  "expression": "flat stare, one eyebrow slightly raised",
+  "face": "a Chinese face with light tan skin, a long heavy jaw under short full stubble, a straight broad-bridged nose, strong cheekbones, half-lidded dark grey eyes and thick level brows, one set slightly higher; greying black hair tied in a loose low knot",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, light tan skin on the neck and hands",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "closed mountain-scale coat",
+  "clothes": "a plain pewter coat of interlocking mountain-shaped scales, closed over chest and belly and falling to the knees, laced with dull mustard cord, plain pewter shoulder guards, a broad mustard belt drawn tight at the waist, padded dusty-wine sleeves bound into pewter forearm guards, dusty-wine trousers, black cloth boots",
+  "palette": [
+   [
+    "pewter",
+    "#7d8288"
+   ],
+   [
+    "dull mustard",
+    "#a08a2e"
+   ],
+   [
+    "dusty wine",
+    "#7a3146"
+   ]
+  ],
+  "kit": "a heavy guandao with a broad curved steel blade, a plain pewter collar and a dusty-wine shaft",
+  "variant": "broad-bladed guandao",
+  "work": "Lore: barkeep who pours the drinks and hears out everyone's troubles",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
  }
 ]

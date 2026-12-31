@@ -147,5 +147,42 @@
   "kit": "a wide golden offering bowl filled with soft pink-gold light that swells with his chant",
   "variant": "golden offering bowl",
   "work": "Leadership: recruits new hands for the company with warm, persuasive speeches"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Elf novice temple knight",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A newly sworn elf temple knight who watches the older knights closely and copies each prayer a little late.",
+  "personality": "inexperienced, unsure, attentive, honest, willing",
+  "expression": "an uncertain smile, eyes glancing sideways for help",
+  "face": "a handsome, open young adult elf face with warm brown skin, pointed ears, large violet eyes with thick lashes, soft wheat-blond brows, a straight nose, full lips, a firm clean-shaven jaw, long wheat-blond hair in a loose, lopsided braid over one shoulder",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; smooth warm brown skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail hauberk with novice's tabard",
+  "clothes": "a borrowed grey-steel mail hauberk with sleeves to the wrist, its overlong hem folded up and pinned at mid-thigh, a crisp bright-turquoise novice's tabard fitted over the broad chest, a lemon-yellow vow sash tied tight at the narrow waist, close grey wool hose, plain steel greaves over grey leather boots",
+  "palette": [
+   [
+    "bright turquoise",
+    "#17b3b5"
+   ],
+   [
+    "grey steel",
+    "#7d8791"
+   ],
+   [
+    "vow lemon",
+    "#f6e04c"
+   ]
+  ],
+  "kit": "a shoulder-high ceremonial bronze halberd hung with small vow rings, its blade glowing with soft lemon-gold blessing",
+  "variant": "ceremonial ringed halberd",
+  "work": "Doctor: carries water, changes bandages and sits with the sick at the infirmary"
  }
 ]

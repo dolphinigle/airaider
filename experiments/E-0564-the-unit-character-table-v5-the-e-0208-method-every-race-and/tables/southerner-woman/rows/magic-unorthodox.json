@@ -154,5 +154,44 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Desert lodestone survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened Desert battlefield survivor who trusts few and fights with scrap iron pulled by her enchanted lodestone.",
+  "personality": "tough, wary, resourceful, stubborn, self-reliant",
+  "expression": "a hard, watchful look, jaw set",
+  "face": "a Desert face, rich brown skin, pale green eyes under straight dark brows, a strong high-bridged nose, lean high cheekbones, firm full lips, dusty dark-brown thick hair to the shoulder, the top tied back in a rough knot",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; brown skin on one bare arm and shoulder and her bare thighs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "patched one-sleeved wool bodysuit",
+  "clothes": "a close-fitting one-sleeved bodysuit of faded-turquoise wool, the other shoulder and arm bare, its short legs ending high on bare thighs, large burnt-clay wool patches sewn over the ribs and one side, a wide hide belt with an iron buckle, high soot-grey leather boots",
+  "palette": [
+   [
+    "faded turquoise",
+    "#6aa8a0"
+   ],
+   [
+    "burnt clay",
+    "#b4532f"
+   ],
+   [
+    "soot grey",
+    "#4b4a4e"
+   ]
+  ],
+  "kit": "an old, dark enchanted lodestone with jagged scrap iron whirling around it as shields and blows",
+  "variant": "lodestone and scrap iron",
+  "work": "crafting: mending buckets, carts and tool handles from salvaged parts in the workshop",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Japanese castle-hairdresser thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A resigned Japanese hairdresser who fights with his own living hair and no longer hopes for anything.",
+  "personality": "resigned, quiet, gentle, tired",
+  "expression": "an empty half-smile with heavy-lidded eyes looking past you",
+  "face": "a Japanese face with very fair skin, a long narrow jaw, a slim straight nose and a soft, finely cut mouth; dim lilac-grey eyes under thin level brows; straight, loose, knee-length black hair fading to dull silver at the ends; clean-shaven",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, very fair skin all over",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sheer summer coat",
+  "clothes": "a limp knee-length coat of sheer washed ink-green summer gauze, hanging open from neck to hem over his bare chest and stomach, its wide sleeves worn thin and its dull-lilac edging frayed; loose pale-ash trousers sitting low on the waist under a narrow dull-lilac cord; flat straw sandals",
+  "palette": [
+   [
+    "washed ink green",
+    "#4f6a5e"
+   ],
+   [
+    "pale ash",
+    "#c9c7be"
+   ],
+   [
+    "dull lilac",
+    "#8f7f9c"
+   ]
+  ],
+  "kit": "his own knee-length living hair, which lashes like whips and grips like ropes",
+  "variant": "living hair, lashing and gripping like whips",
+  "work": "Roguery: courtier, combs and pins up the hair of noble guests with quiet, careful hands",
+  "heritage": "japanese",
+  "skin": "very fair",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A castle hairdresser whose noble house was destroyed",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "his own long living hair",
+  "keepsake": ""
+ }
+]

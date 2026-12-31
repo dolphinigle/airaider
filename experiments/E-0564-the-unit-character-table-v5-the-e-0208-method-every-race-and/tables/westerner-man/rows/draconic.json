@@ -158,5 +158,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "European dawn-dragon peacemaker",
+  "archetypeFamily": "nice guy",
+  "twist": "A hopeful European who offers every enemy peace first, his shining dawn dragon spirit standing beside him.",
+  "personality": "idealistic, hopeful, trusting, generous, stubborn",
+  "expression": "a warm, open smile with shining, hopeful eyes",
+  "face": "a handsome European face with fair skin and light freckles across a straight nose, high cheekbones, a broad clean-shaven jaw and a softly cleft chin; short, wind-tousled golden-brown hair; clear blue eyes under straight golden-brown brows",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, fair skin lightly freckled over the shoulders",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight banded jersey, high-waisted trousers",
+  "clothes": "a tight long-sleeved dawn-pink knitted jersey that follows his massive chest, abs and arms, one broad sunrise-yellow band running straight across the chest, high-waisted cornflower-blue wool trousers fitted over the thighs and buttoned down the front, and soft cornflower-blue ankle boots; only his face, neck and hands show",
+  "palette": [
+   [
+    "dawn pink",
+    "#f58aa0"
+   ],
+   [
+    "cornflower",
+    "#3f6fe0"
+   ],
+   [
+    "sunrise yellow",
+    "#ffd45c"
+   ]
+  ],
+  "kit": "a grown dawn dragon spirit the size of a hound, its pink and gold scales shining softly",
+  "variant": "hound-sized dawn dragon spirit",
+  "work": "Doctor: nurses the sick and wounded back to health in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

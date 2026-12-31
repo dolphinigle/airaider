@@ -203,5 +203,46 @@
   "skin": "fair",
   "dress": "northern",
   "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Nordic devoted tonic physician",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted Nordic physician who mixes medicine for one beloved patient and coldly ignores everybody else.",
+  "personality": "obsessive, tender, possessive, patient, cold to others",
+  "expression": "adoring fixed smile, wide unblinking eyes",
+  "face": "a beautiful adult Nordic face with porcelain-fair skin, high fine cheekbones, a slim straight nose and a narrow, clean-shaven jaw; long pale strawberry-blond hair in a loose braid over one shoulder; wide pale green eyes under thin, soft brows",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, porcelain-fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "ribbon-bound silk crossover top",
+  "clothes": "an ivory silk crossover top fitted tight to his slim chest and waist, close petal-pink silk sleeves, cherry-red ribbon wound far too many times around the waist and both wrists and tied in small bows, close-fitting ivory silk trousers, soft petal-pink cloth slippers",
+  "palette": [
+   [
+    "ivory",
+    "#f3ece0"
+   ],
+   [
+    "petal pink",
+    "#e8a7b4"
+   ],
+   [
+    "cherry red",
+    "#b3203a"
+   ]
+  ],
+  "kit": "a small glass bottle of glowing ruby-red tonic and a long-handled silver spoon",
+  "variant": "ruby tonic bottle and silver spoon",
+  "work": "Doctor: mixes tonics and spoon-feeds them to his chosen patient in the infirmary",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "none"
  }
 ]

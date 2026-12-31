@@ -199,5 +199,45 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Roman artichoke grower",
+  "archetypeFamily": "kuudere",
+  "twist": "A blank-faced Roman artichoke grower who feels nothing, works without pause and answers everyone in one flat voice.",
+  "personality": "empty, calm, detached, tireless, harmless",
+  "expression": "completely blank, lips closed, eyes still and unblinking",
+  "face": "a strikingly handsome Roman face with smooth fair skin, a straight high-bridged nose, sculpted cheekbones, full closed lips and a heavy clean-shaven jaw; black hair cropped close and even; pale grey-green eyes under heavy, straight black brows",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "skin-close knit shirt, canvas half-apron",
+  "clothes": "a skin-close artichoke-green knitted shirt with a square neckline and short sleeves tight round his thick upper arms, following every line of his chest and abs, a plain bone canvas half-apron tied at the waist, fitted thistle-violet breeches, bone wool stockings and sturdy dark work shoes; his forearms bare",
+  "palette": [
+   [
+    "artichoke green",
+    "#8fa98a"
+   ],
+   [
+    "thistle violet",
+    "#8a3fb0"
+   ],
+   [
+    "bone",
+    "#e9e2d0"
+   ]
+  ],
+  "kit": "a short hooked artichoke knife and a tall wicker back-basket full of green artichokes",
+  "variant": "hooked artichoke knife",
+  "work": "Nature: plants, cuts and gathers the artichokes in the farm fields",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

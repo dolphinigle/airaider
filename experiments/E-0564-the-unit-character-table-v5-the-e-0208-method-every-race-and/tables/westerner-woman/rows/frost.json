@@ -154,5 +154,44 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-5",
+  "name": "European black-ice frost mage",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A solemn, theatrical European who swears an ancient winter sleeps in her wrapped left arm and hurls black ice.",
+  "personality": "dramatic, solemn, imaginative, proud, earnest",
+  "expression": "an intense stare with a grave, secretive half-smile",
+  "face": "a European face, adult and striking, pale skin, a pointed chin, fine high cheekbones, a slim straight nose and finely cut lips; intense grey-blue eyes under dark slanting brows; chestnut hair in a sleek slanted bob falling over one eye",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth pale skin on her bare right arm and shoulder",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sleeveless knee-length silk qipao",
+  "clothes": "a sleeveless ink-blue silk qipao cut close from its high collar to the knee, piped in frost lilac and fastened aslant with cord-orange knot buttons, a short side slit; the left arm bound from knuckles to shoulder in frost-lilac cloth and knotted orange cord, the right bare; soft ink-blue ankle boots",
+  "palette": [
+   [
+    "ink blue",
+    "#20263a"
+   ],
+   [
+    "frost lilac",
+    "#cdbdf0"
+   ],
+   [
+    "cord orange",
+    "#e07a2c"
+   ]
+  ],
+  "kit": "jagged shards of black ice conjured from her cloth-wrapped left arm, trailing pale lilac mist",
+  "variant": "black ice from a cloth-wrapped arm",
+  "work": "artistry: performs solemn winter legends and dramatic songs for the evening crowd",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

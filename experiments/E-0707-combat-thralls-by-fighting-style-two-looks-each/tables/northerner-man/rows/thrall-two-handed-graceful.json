@@ -96,5 +96,54 @@
   "jobPiece": "long two-handed falchion",
   "keepsake": "",
   "work": "Gladiator: cuts rows of rolled straw mats cleanly before his bout begins"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-3",
+  "name": "Slavic estate-heir thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A bitter Slavic heir who swings his slender glaive as if every opponent had robbed him.",
+  "personality": "resentful, bitter, proud, unforgiving, sharp",
+  "expression": "a burning, accusing stare with lips pressed tight",
+  "face": "a strikingly handsome adult Slavic face with pale skin, wide sharp cheekbones, a slim straight nose, full lips and a hard clean-shaven jaw; hard dark-green eyes under sharply angled auburn brows; long loose auburn hair falling across half the face",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, pale skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-chested mourning tunic with chains",
+  "clothes": "a fitted mourning-charcoal wool tunic to the hip, frayed at the cuffs and hem, open to the navel over his bare chest and abs and held by two tarnished silver chains, long close sleeves, a narrow bitter-rowan belt, slim charcoal trousers patched in rowan at one knee, scuffed black boots",
+  "palette": [
+   [
+    "mourning charcoal",
+    "#3b3a41"
+   ],
+   [
+    "bitter rowan",
+    "#8e3a34"
+   ],
+   [
+    "tarnished silver",
+    "#a3a39c"
+   ]
+  ],
+  "kit": "a long glaive with a slender leaf-shaped blade and a smooth dark wooden shaft",
+  "variant": "slender leaf-bladed glaive",
+  "work": "Gladiator: fights proud challengers before the crowd and never forgives a lost round",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Resentful",
+  "before": "An heir whose family estate was seized",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, the two joined by a short iron chain, and a thin hammered iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "long leaf-bladed glaive",
+  "keepsake": "a silver family ring on a cord round the neck"
  }
 ]

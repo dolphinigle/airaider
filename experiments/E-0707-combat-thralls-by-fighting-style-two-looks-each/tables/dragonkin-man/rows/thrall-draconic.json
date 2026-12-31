@@ -88,5 +88,50 @@
   "jobPiece": "a broad lavender dragon spirit",
   "keepsake": "a round carved cheese stamp on a butter-yellow ribbon",
   "work": "Priest: offers fresh milk and cheese at the altar beside his gentle dragon spirit"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-3",
+  "name": "Dragonkin graveyard-keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent, withdrawn dragonkin who fights beside a skeletal dragon spirit and gives nobody a word or glance.",
+  "personality": "cold, withdrawn, silent, self-controlled, unreachable",
+  "expression": "a blank, distant stare, jaw still, mouth closed",
+  "face": "a stern, striking adult dragon face with matt black-green scales, a bone-grey jaw and throat, a long, heavy, square-ended snout, a strong still jaw, pale silver eyes; heavy sabre-curved dragon horns with pale tips; smooth sides to his head, no ears; no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; matt black-green scales, a bone-grey chest and belly, a thick black-green tail with a row of pale spikes",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short, close-wrapped loincloth of frayed ash-lilac burial linen, held by a flat bone-coloured waistband with nothing hanging from it, its edges stained grave-soil brown, one long matching ash-lilac cloth wrap wound up his left arm from the palm to the shoulder, his chest, belly, thighs and clawed feet bare",
+  "palette": [
+   [
+    "ash lilac",
+    "#9c93a6"
+   ],
+   [
+    "bone",
+    "#d3cab5"
+   ],
+   [
+    "grave-soil brown",
+    "#51443d"
+   ]
+  ],
+  "kit": "a grown, tiger-sized dragon spirit of bare white bones lit from within by cold green light",
+  "variant": "skeletal dragon spirit",
+  "disposition": "Cold",
+  "before": "A dragon-graveyard keeper who lived alone for many years",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Iron fetters joined by a short chain are locked round his ankles, and a broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a skeletal dragon spirit",
+  "keepsake": "",
+  "work": "Priest: tends the shrine's graves in silence, his skeletal dragon spirit beside him"
  }
 ]

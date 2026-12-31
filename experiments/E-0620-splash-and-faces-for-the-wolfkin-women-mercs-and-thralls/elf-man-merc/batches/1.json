@@ -458,5 +458,85 @@
    "blue eyes stern, small mouth tight",
    "ears drooping, hands-to-cheeks gasp"
   ]
+ },
+ {
+  "id": "animal-handling-6",
+  "plan": "Ferret keeper robbed by his own ferrets, laughing",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits sprawled against grain sacks, laughing at himself as one ferret steals his scarf and another raids his pocket, eyes on the viewer",
+  "place": "On a sunny mid-morning, on the plank floor of an old stone granary barn.",
+  "out": "a tight sleeveless tangerine wool tunic with rows of buttoned pockets, long cocoa suede gloves, a mint neck scarf, fitted cocoa wool trousers, cocoa ankle boots",
+  "kit": "two sleek ferrets and a slatted wooden carrying box",
+  "look": "bronzed skin, shaggy sun-bleached caramel hair half tied in a small knot, mischievous green eyes, thick caramel brows, light stubble, one dimple",
+  "ears": "pointed ears",
+  "faces": [
+   "a sidelong look, one brow up",
+   "a dimpled, helpless belly laugh",
+   "a mock-offended squint, jaw out",
+   "a yelp melting into laughter"
+  ]
+ },
+ {
+  "id": "doctor-6",
+  "plan": "Boastful doctor bandages a soldier with a swordsman's flourish",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He whips a long linen bandage round a laughing soldier's arm like a duelling sabre, beaming proudly, his face and eyes on the viewer",
+  "place": "On a sunny afternoon, in an old stone coach house lined with cots.",
+  "out": "a gleaming gilded parade cuirass, shut over chest and belly, a mint-green shirt closed to the neck with sleeves rolled to the elbow, a wide royal-blue shoulder sash with rows of plain gold medals, royal-blue breeches, polished tall black boots",
+  "kit": "an open gilded medicine chest of bottles and bandage rolls",
+  "look": "tanned older skin, laugh lines, bright blue eyes, cleft chin, large curled steel-grey moustache, steel-grey hair in a grand swept-back wave",
+  "ears": "pointed ears",
+  "faces": [
+   "a noble, chin-up hero's gaze",
+   "a beaming, moustache-lifting grin",
+   "a puffed-up, red-cheeked huff",
+   "a frozen smile, eyes darting sideways"
+  ]
+ },
+ {
+  "id": "faith-5",
+  "plan": "Novice left standing after every other knight has knelt",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He stands alone among rows of kneeling knights, hugging his halberd, with an uncertain smile, his eyes on the viewer for help",
+  "place": "On a bright morning, in a tall stone temple hall with coloured glass windows.",
+  "out": "a closed grey-steel mail hauberk to mid-thigh with long sleeves, a bright-turquoise tabard, a lemon-yellow sash, grey wool hose, steel greaves, grey leather boots",
+  "kit": "a shoulder-high bronze halberd, small rings, blade glowing lemon-gold",
+  "look": "warm brown skin, long wheat-blond hair in a loose, lopsided braid over one shoulder, large violet eyes, thick lashes, soft blond brows, clean-shaven",
+  "ears": "pointed ears",
+  "faces": [
+   "a lost, sideways glance",
+   "a surprised, lopsided laugh",
+   "knitted brows, trembling chin",
+   "eyes screwed shut, wincing"
+  ]
+ },
+ {
+  "id": "holy-5",
+  "plan": "Saintly healer carries a wounded knight, blushing",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He strides up the steps carrying a wounded armoured knight in his arms, solemn but blushing, his guilty eyes on the viewer",
+  "place": "On a mild, bright late morning, on the garden steps of a white stone hospital.",
+  "out": "a stiff hip-length powder-blue cape buttoned to the chin, scarlet lining, a straight old-gold tunic with long sleeves, loose old-gold trousers falling to the ankles, soft powder-blue shoes",
+  "kit": "long, thin veils of golden healing light drifting around him",
+  "look": "bronzed skin, black hair, loose and wavy, falling to the waist, deep sea-blue eyes under long black lashes, soft full lips",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "pious calm, lowered lashes",
+   "a small, guilty, blushing smile",
+   "a saintly, wounded frown",
+   "wide eyes, caught staring, scarlet"
+  ]
  }
 ]

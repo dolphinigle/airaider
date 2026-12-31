@@ -163,5 +163,46 @@
   "dress": "northern",
   "bodyHair": "standard",
   "lowerGarment": ""
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Nordic silver-fox strategist",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A charming Nordic schemer who plans every fight far ahead and lets his silver fox strike last.",
+  "personality": "scheming, charming, patient, observant, secretly fond",
+  "expression": "knowing half-smile, one eyebrow raised",
+  "face": "a sly, handsome Nordic face with fair skin and faint freckles, long angled cheekbones, a narrow high-bridged nose, a tapered clean-shaven jaw and a well-cut mouth; sleek copper hair in a low tail; narrow grey-green eyes under arched copper brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin with faint freckles over the shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted sleeveless velvet coat",
+  "clothes": "a sleeveless, knee-length deep-petrol velvet coat cut close at the chest and waist and fastened to the collar with small rose-copper clasps, full pale-lilac silk sleeves gathered at the wrists, a belt of linked rose-copper leaves, slim deep-petrol trousers, tall soft boots with rose-copper leaf trim",
+  "palette": [
+   [
+    "deep petrol",
+    "#0f3f4a"
+   ],
+   [
+    "rose copper",
+    "#c77a5c"
+   ],
+   [
+    "pale lilac",
+    "#cfc0e0"
+   ]
+  ],
+  "kit": "a large, full-grown black-silver fox with amber eyes, a thick white-tipped tail and a slim rose-copper collar",
+  "variant": "large grown black-silver fox",
+  "work": "Roguery: courtier who charms guests and wins their favour at the Salon",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven",
+  "bodyHair": "none"
  }
 ]

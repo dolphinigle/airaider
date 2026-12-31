@@ -142,5 +142,41 @@
   "kit": "a stack of oversized, weighted iron horseshoes with sharpened outer rims, hung from belt hooks",
   "variant": "weighted iron horseshoes",
   "work": "Athletics: hauls water and stacks split logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Orc meteor goddess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic orc who knows she is a goddess, hurls burning meteor stones and calmly grants mortals her mercy.",
+  "personality": "godlike, solemn, commanding, generous, distant",
+  "expression": "a calm, all-knowing downward gaze with a faint smile",
+  "face": "a majestic, sculpted adult orc face with deep blue-green skin, high broad cheekbones, a long straight nose, full serene lips and two long polished ivory tusks rising over the upper lip, luminous pale-silver eyes under high arched brows, a strong wide jaw, short pointed ears, a vast cloud of snow-white curls to the waist",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth, deep blue-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "pleated halter top and hip wrap",
+  "clothes": "a finely pleated cosmic-violet silk halter top gathered at a broad neckband, a bare midriff, a low matching hip wrap split at both sides and edged in comet vermilion, a sheer starlight-blue scarf floating around the shoulders, a slim silver star diadem, bare arms and legs, flat silver-laced sandals",
+  "palette": [
+   [
+    "cosmic violet",
+    "#6a35b8"
+   ],
+   [
+    "starlight ice blue",
+    "#bfe3ee"
+   ],
+   [
+    "comet vermilion",
+    "#e2472f"
+   ]
+  ],
+  "kit": "a handful of fist-sized black meteor stones, each trailing bright red fire",
+  "variant": "burning meteor stones",
+  "work": "Leadership: serves as the camp's steward, hears requests and settles quarrels with calm, final judgements"
  }
 ]

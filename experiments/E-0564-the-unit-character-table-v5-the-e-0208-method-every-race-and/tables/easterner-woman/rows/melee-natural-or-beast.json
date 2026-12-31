@@ -166,5 +166,47 @@
   "transform": "a real, long golden dragon without wings, with a pale cream belly, two swept-back bronze horns, a flowing crimson mane and bright golden eyes",
   "form": "animal",
   "animal": "Golden dragon"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-5",
+  "name": "Japanese living-hair fighter",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy, eager Japanese who fights with her living hair and keeps tripping over it.",
+  "personality": "clumsy, eager, kind, apologetic",
+  "expression": "a flustered, open-mouthed smile with apologetic brows",
+  "face": "a Japanese face, a grown woman with light, sun-warmed skin, a soft oval shape, high cheekbones, a small rounded nose and full lips; round violet-blue eyes under slanting brows; russet-brown hair, thick and ankle-length, loosely tied with red ribbons",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, with light, sun-warmed skin on her hands and smooth bare calves",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "knitted one-piece with a capelet",
+  "clothes": "a cream one-piece of fine ribbed knit, skin-close from its round neckline to the knee, with long fitted sleeves and a row of tomato-red front buttons done up crookedly; a short periwinkle wool capelet tied at the collar with a cream cord; bare calves and flat periwinkle felt ankle boots",
+  "palette": [
+   [
+    "periwinkle",
+    "#8a93dc"
+   ],
+   [
+    "cream",
+    "#f4ead2"
+   ],
+   [
+    "tomato red",
+    "#d9482f"
+   ]
+  ],
+  "kit": "bare hands and her own ankle-length living hair, loosely tied with red ribbons",
+  "variant": "inborn living hair, whipping and grabbing locks",
+  "work": "Tailoring: winds wool, mends shirts and hangs the company's laundry with help from her hair",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western",
+  "transform": "herself with her russet-brown hair grown huge and alive, its thick locks whipping and grabbing like many strong arms, the red ribbons still tied in it",
+  "form": "partial",
+  "animal": "Living hair"
  }
 ]

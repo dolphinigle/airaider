@@ -159,5 +159,45 @@
   "heritage": "indian",
   "skin": "brown",
   "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Beach islander spring-guardian stone mage",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A solemn Beach guardian who swore to protect one spring and keeps his word with stone and water.",
+  "personality": "honourable, steadfast, serious, selfless, truthful",
+  "expression": "grave steady eyes, quiet resolve",
+  "face": "a Beach islander face, Polynesian, brown skin, high wide cheekbones, a strong broad nose, grave deep-set dark grey eyes under level brows, thick dark brown hair swept straight back to the nape, a short full dark brown beard along a square jaw",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, warm brown skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "enamelled full plate",
+  "clothes": "smooth full plate armour enamelled in spring turquoise from neck to foot, ripple rings engraved across the broad breastplate, wet-stone-grey steel at the edges and joints, plates shaped close to his thick arms and thighs, an oath-maroon ribbon tied round one upper arm",
+  "palette": [
+   [
+    "spring turquoise",
+    "#2fa7b5"
+   ],
+   [
+    "wet stone grey",
+    "#8b9496"
+   ],
+   [
+    "oath maroon",
+    "#5e1f2b"
+   ]
+  ],
+  "kit": "smooth grey standing stones raised from the ground and a rushing stream of clear spring water",
+  "variant": "standing stones and rushing spring water",
+  "work": "Mining: cutting stone blocks in the quarry and lining the company's wells",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "western"
  }
 ]

@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "European red-flood berserker mage",
+  "archetypeFamily": "berserker",
+  "twist": "A wild-eyed European who laughs through her battle frenzy, drowning the field in red floodwater and shrieking wind.",
+  "personality": "frenzied, reckless, unstoppable, forgetful, quiet afterwards",
+  "expression": "huge staring eyes and a wide, breathless battle grin",
+  "face": "a European face, adult and heart-shaped, with pale fair skin flushed high on the cheeks; a short straight nose and full lips; wide bright green eyes under thin arched brows; long dark-honey hair, loose, wet and tangled, falling across one eye",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; pale fair skin, flushed at the throat",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "waist-shaped velvet brigandine",
+  "clothes": "a closed storm-violet velvet brigandine, shaped to the waist and flared to mid-thigh, set with close rows of steel rivets and laced down both sides in sharp willow green; torn flood-red linen sleeves with ragged ends, close-fitting dark violet wool breeches and tall black leather boots with steel buckles",
+  "palette": [
+   [
+    "storm violet",
+    "#5b35d6"
+   ],
+   [
+    "flood red",
+    "#a80f24"
+   ],
+   [
+    "sharp willow green",
+    "#b6dc2c"
+   ]
+  ],
+  "kit": "a roaring surge of red floodwater and a pale, shrieking ribbon of cutting wind",
+  "variant": "roaring red floodwater and cutting wind",
+  "work": "tailoring: washes the company's laundry in churning water and dries it with warm wind",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

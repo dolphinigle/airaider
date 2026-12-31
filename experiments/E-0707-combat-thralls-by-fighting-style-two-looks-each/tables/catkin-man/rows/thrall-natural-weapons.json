@@ -89,5 +89,50 @@
   "keepsake": "",
   "work": "Gladiator: leaps over his rivals' heads and looks up for praise",
   "lowerGarment": "snug spruce-green wool knee breeches with a straw-coloured patch on one thigh"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Catkin dyke-builder thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "An unbreakable catkin dyke builder who takes every blow, asks for nothing and answers with his heavy tail.",
+  "personality": "enduring, patient, stubborn, undemanding",
+  "expression": "level, tired eyes and a firmly set jaw",
+  "face": "a rugged, handsome adult golden tabby tiger face, dark honey fur with broad russet stripes, a cream muzzle and chin, a dusky pink nose, rounded ears, steady moss-green eyes; short rough brown hair growing out of his crown fur between the ears",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, dark honey fur with broad russet stripes, a cream furry chest, a long, very heavy striped tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless hide-scale jerkin",
+  "clothes": "a closed, sleeveless jerkin of big overlapping hide scales in faded petrol blue, moulded over his broad chest and round belly, several scales missing, both furry arms bare; snug dull-barley breeches ending below the knee, patched and stained mud brown at the hems, a plain mud-brown hide belt, bare paws",
+  "palette": [
+   [
+    "faded petrol blue",
+    "#3f6470"
+   ],
+   [
+    "dull barley",
+    "#c9b27c"
+   ],
+   [
+    "mud brown",
+    "#5b4534"
+   ]
+  ],
+  "kit": "no weapon, his own long, heavy tail, lashing and tripping like a whip",
+  "variant": "whipping heavy tail",
+  "disposition": "Enduring",
+  "before": "A dyke builder who held back the winter floods",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a broad, dark iron collar, closed with a few flat, heavy rivets, with no chain on it.",
+  "jobPiece": "his own heavy tail",
+  "keepsake": "a wristband plaited from faded-red dyke rope",
+  "work": "Gladiator: stands firm under every blow, then sweeps his rivals off their feet"
  }
 ]

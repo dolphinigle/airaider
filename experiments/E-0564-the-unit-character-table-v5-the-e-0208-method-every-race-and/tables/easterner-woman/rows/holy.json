@@ -154,5 +154,44 @@
   "heritage": "chinese",
   "skin": "light tan",
   "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Korean silver-tongued light mage",
+  "archetypeFamily": "schemer",
+  "twist": "A silver-tongued Korean light mage who talks enemies into surrender before drawing her shining rapier.",
+  "personality": "persuasive, confident, flirtatious, quick-witted",
+  "expression": "an easy, winning smile with one brow raised",
+  "face": "a Korean face, a grown woman in her late twenties with fair, warm-toned skin, a sleek, tapered face with a clean jawline, a high straight nose and curved claret lips; long amber eyes under sleek arched brows; caramel hair, short and wavy, swept to one side",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; fair, warm-toned skin at her throat and collarbones",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "patterned silk coat with low neckline",
+  "clothes": "a cornflower-blue silk coat patterned with apricot-gold pomegranates, cut to a low open neckline edged in apricot gold, wrapped firmly shut at the waist by a broad deep-claret sash, fitted sleeves flaring at the wrist, thigh-length skirts split at both sides over slim claret trousers, pointed apricot-gold ankle boots",
+  "palette": [
+   [
+    "cornflower blue",
+    "#5b8def"
+   ],
+   [
+    "apricot gold",
+    "#f2b866"
+   ],
+   [
+    "deep claret",
+    "#5e1830"
+   ]
+  ],
+  "kit": "a slim rapier with a blade of golden light and a curled gold hilt, its empty claret scabbard at her sash",
+  "variant": "slim rapier of golden light",
+  "work": "negotiation: brokers contracts and talks buyers and sellers into a fair-sounding price",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "catfolk"
  }
 ]

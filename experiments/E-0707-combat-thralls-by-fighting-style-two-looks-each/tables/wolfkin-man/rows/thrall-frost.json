@@ -89,5 +89,50 @@
   "lowerGarment": "fitted knee-length breeches sewn from glacier-blue and off-white wool blanket squares, snug over the hips and thighs",
   "work": "Mage: breathes frost over raw crystals until they harden into wand tips",
   "mark": "tattoo: broad indigo tribal bands over chest and arms"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-3",
+  "name": "Wolfkin mountain hut-keeper thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A wistful wolfkin mountain man who calls down snow with a pine bough, his thoughts always at home.",
+  "personality": "homesick, quiet, gentle, uncomplaining, dreamy",
+  "expression": "a faraway gaze, a soft, sad half-smile",
+  "face": "a beautiful, soulful adult wolf's face with glossy black fur, a slim black muzzle, a white throat, soft grey-green eyes with long dark lashes, upright black ears; long wavy ash-blond hair growing out of his crown fur and falling loose past his shoulders",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, glossy black fur with a white furry chest, a full black tail",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with village braces and short breeches",
+  "clothes": "broad faded gentian-blue village braces embroidered with matted-cream flowers over his bare chest, back and abs, snug short dull-moss felt breeches with a flat waistband and one mended side seam, thick matted-cream knitted calf warmers slouching down to the ankles, arms and thighs bare, bare paws",
+  "palette": [
+   [
+    "faded gentian blue",
+    "#6c7fa8"
+   ],
+   [
+    "matted cream",
+    "#ddd3bd"
+   ],
+   [
+    "dull moss",
+    "#6f7650"
+   ]
+  ],
+  "kit": "a snow-laden green pine bough that sheds soft flurries of glittering snowflakes",
+  "variant": "snow-laden pine bough",
+  "work": "Mage: packs the tower's delicate potions in fresh snow to keep them cold",
+  "disposition": "Longing",
+  "before": "A keeper of a travellers' hut on a high pass",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, flat iron collar sits round his neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "snow-laden pine bough",
+  "keepsake": "an old iron house key on a faded blue ribbon round his wrist",
+  "mark": ""
  }
 ]

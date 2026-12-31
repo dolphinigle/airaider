@@ -42,5 +42,49 @@
   "jobPiece": "a heavy iron splitting wedge",
   "keepsake": "",
   "work": "Marksman: hurls iron wedges deep into oak targets and grumbles after every hit"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-3",
+  "name": "Orc temple-musician thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene orc temple musician who throws ringing bronze cymbals and prays for captives and captors alike.",
+  "personality": "serene, devout, forgiving, patient, unafraid",
+  "expression": "a soft closed-mouth smile with calm, lowered eyes",
+  "face": "a lovely, gentle adult orc face with light celadon-green skin, smooth rounded cheekbones, a small low-bridged nose, soft full lips and two tiny polished tusks; pointed ears; tranquil violet-grey eyes; silver-rose hair in one thick, loose braid down to the hips",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth light celadon-green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple musician's robe-jacket with pleated trousers",
+  "clothes": "a temple musician's loose misty-teal robe-jacket, crossed over at the front, its very wide sleeves neatly mended and faded at the cuffs, drawn in at the waist by a broad bronze-brown sash; full pleated rice-cream trousers to the ankle, the hems worn thin; flat straw sandals",
+  "palette": [
+   [
+    "misty teal",
+    "#7fb0ad"
+   ],
+   [
+    "rice cream",
+    "#eee4cb"
+   ],
+   [
+    "cymbal bronze",
+    "#a8762f"
+   ]
+  ],
+  "kit": "a pair of broad bronze cymbals with sharpened rims and teal cloth hand loops",
+  "variant": "sharp-rimmed bronze cymbals",
+  "disposition": "Serene",
+  "before": "A mountain temple musician who played the dawn prayers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of bronze cymbals",
+  "keepsake": "",
+  "work": "Marksman: opens each tournament with a ringing prayer, then cuts hanging ribbons with thrown cymbals"
  }
 ]

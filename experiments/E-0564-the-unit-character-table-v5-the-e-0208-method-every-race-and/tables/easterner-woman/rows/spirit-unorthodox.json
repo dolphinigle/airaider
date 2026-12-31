@@ -154,5 +154,44 @@
   "heritage": "japanese",
   "skin": "fair",
   "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-5",
+  "name": "Chinese haunted-key thief",
+  "archetypeFamily": "trickster",
+  "twist": "A light-fingered Chinese thief who opens any lock with haunted keys and robs only the rich.",
+  "personality": "roguish, quick, charming, secretly conscientious",
+  "expression": "a crooked half-smile and a sly sideways glance",
+  "face": "a Chinese face with light tan skin, a lean adult shape with sharp cheekbones and a narrow chin, a slim, slightly upturned nose and a wide, mobile mouth; narrow bright green eyes under angled brows; ash-lilac hair, choppy and chin-length, tucked behind one ear",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, light tan skin on her bare shoulders and arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned suede corset with laced breeches",
+  "clothes": "a boned slate-blue suede corset laced firmly up the front, shoulders and arms bare, skin-close charcoal breeches laced down the outer thighs, two long slate-blue swallow-tails lined in marigold hanging from the back of the waist, a slim charcoal belt, soft charcoal knee boots with folded cuffs",
+  "palette": [
+   [
+    "slate blue",
+    "#4f6b8c"
+   ],
+   [
+    "marigold",
+    "#eba42c"
+   ],
+   [
+    "charcoal",
+    "#2e2f35"
+   ]
+  ],
+  "kit": "a large iron ring of old haunted keys, with a few thumb-sized key ghosts glowing pale marigold around it",
+  "variant": "ring of haunted keys",
+  "work": "Roguery: charms wealthy guests as a witty courtier in the Salon",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "western"
  }
 ]

@@ -148,5 +148,42 @@
   "variant": "four-element orrery",
   "work": "Leadership: sets the company's duty rota and enforces it",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Wolfkin panicky steam-and-wind mage",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A trembling wolfkin who expects disaster everywhere and fights with panicky bursts of wind and scalding steam.",
+  "personality": "nervous, fretful, jumpy, pessimistic, soft-hearted",
+  "expression": "huge worried eyes, bitten lower lip, ears flattened sideways",
+  "face": "a handsome adult wolf's face with cinnamon-brown fur, a cream muzzle and cream brows, a black nose and huge, worried moss-green eyes; rumpled chin-length black hair growing out of his crown fur, pushed back behind his ears, the ears clear",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; cinnamon-brown fur with a cream furry chest and stomach, a thick, bristling cinnamon tail",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "enamelled splint cuirass, quilted sleeves",
+  "clothes": "a snug hip-length splint cuirass of pistachio-enamelled steel strips, shaped to his massive chest and abs, closed to the throat and double-buckled at the shoulders and down both sides; thick quilted burnt-sienna sleeves to the wrist, tight ink-violet breeches, a plain leather belt and sturdy laced brown boots",
+  "palette": [
+   [
+    "pistachio",
+    "#b5d99c"
+   ],
+   [
+    "burnt sienna",
+    "#b4532a"
+   ],
+   [
+    "ink violet",
+    "#3a2a5c"
+   ]
+  ],
+  "kit": "a short wooden staff topped with a spinning brass wind-arrow, sudden whirlwinds and bursts of white steam",
+  "variant": "wind-arrow staff, whirlwinds and steam",
+  "work": "Animal handling: feeds and grooms the sheep and frets over every cough",
+  "mark": ""
  }
 ]

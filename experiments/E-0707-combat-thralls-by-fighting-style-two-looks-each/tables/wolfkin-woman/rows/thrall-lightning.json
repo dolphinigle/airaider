@@ -86,5 +86,49 @@
   "jobPiece": "a sparking amber comb",
   "keepsake": "",
   "work": "Mage: charges storm crystals by combing static sparks into them with her amber comb"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Wolfkin city-banker thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A flattering wolfkin banker who smiles at every guard, counts every door and fights with a lightning-charged abacus.",
+  "personality": "calculating, flattering, patient, observant, hungry for power",
+  "expression": "a warm, flattering smile with narrow, measuring eyes",
+  "face": "a sleek, long adult face with light tan skin, sharp high cheekbones, a narrow, elegant nose, a pointed chin and smooth, curving lips; narrow copper eyes under thin arched brows; slate-blue hair, side-parted and smoothed into a low coiled knot; neat slate-blue wolf ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth light tan skin, a slim, neat slate-blue wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, bell-shaped cape-coat cut from old dull bottle-green curtains, falling from neat shoulders to the hips, its open round neck and front fastened with copper cord ties, the curtain hem faded and uneven, over a full parchment sackcloth skirt to the ankles with one long mended seam; flat bottle-green cloth shoes",
+  "palette": [
+   [
+    "dull bottle green",
+    "#3f5a48"
+   ],
+   [
+    "parchment",
+    "#d8c9a3"
+   ],
+   [
+    "copper",
+    "#b06a3c"
+   ]
+  ],
+  "kit": "a wooden-framed abacus with rows of polished copper beads, blue-white lightning crackling between them",
+  "variant": "lightning magic, copper-beaded abacus",
+  "disposition": "Schemer",
+  "before": "A city banker who quietly owned half the council",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle is locked round each wrist, the two joined by a short chain, and a thin hammered iron collar, its front smooth and plain all the way round, sits at her neck.",
+  "jobPiece": "a copper-beaded abacus crackling with lightning",
+  "keepsake": "",
+  "work": "Mage: counts the tower's storm crystals and charges each one with sparks from her abacus"
  }
 ]

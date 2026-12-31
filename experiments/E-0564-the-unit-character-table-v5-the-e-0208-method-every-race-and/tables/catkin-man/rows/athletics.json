@@ -185,5 +185,42 @@
   "variant": "timber hooks",
   "work": "athletics: carries and stacks timber at the Work Yard",
   "lowerGarment": "close-fitting sand-tan wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Catkin white tiger road paver",
+  "archetypeFamily": "lecher",
+  "twist": "A smooth, charming catkin road paver who swears true love to somebody new at every street he builds.",
+  "personality": "romantic, charming, fickle, confident",
+  "expression": "a smouldering gaze with a slow, tender smile",
+  "face": "a handsome adult white tiger's face with creamy white fur and curved black stripes, a white muzzle, a pink nose, rounded ears; glossy black hair growing out of his crown fur and slicked straight back between the ears; warm honey eyes with heavy lids and dark lashes",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms; creamy white fur with curved black stripes, a soft white furry chest, a thick white tail ringed in black",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "heart-shaped chest window",
+  "clothes": "a snug deep-orchid cotton work shirt stretched over his heavy shoulders and round belly, a large heart-shaped window cut in the front to bare his furry chest, sleeves rolled above the thick forearms, an apricot silk neckerchief knotted at the throat, fitted dark-pine breeches, sturdy dark-pine leather boots",
+  "palette": [
+   [
+    "deep orchid",
+    "#7b2d8e"
+   ],
+   [
+    "apricot",
+    "#f7b27a"
+   ],
+   [
+    "dark pine",
+    "#1f4a3c"
+   ]
+  ],
+  "kit": "a paviour's heavy iron-shod wooden rammer with two side handles and a stack of grey cobblestones",
+  "variant": "paviour's rammer",
+  "work": "athletics: shapes cobblestones and rams them flat for paving at the Work Yard"
  }
 ]

@@ -44,5 +44,50 @@
   "keepsake": "",
   "work": "Gladiator: stops charging arena beasts with his spear and waves to the stands",
   "lowerGarment": "snug bark-brown breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Dragonkin gate-guard thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary, low-voiced dragonkin gate guard who fights with a heavy bardiche and stopped expecting anything long ago.",
+  "personality": "resigned, weary, quiet, dry, undemanding",
+  "expression": "a heavy-lidded, tired gaze, mouth flat, no hope left",
+  "face": "a rugged, handsome adult dragon face with matt burnt-orange scales, a charcoal jaw and throat, a massive, square, blunt snout, a heavy brow, pale grey-green eyes; long smooth black dragon horns raked straight back, one tip snapped; smooth sides, no ears; no head hair",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms; matt burnt-orange scales, a charcoal chest and belly, a thick burnt-orange tail ridged like a crocodile's",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ankle-length wrap robe cut from an old striped awning, broad faded stripes of washed aqua and old cream running down its length, a high collar crossed at the throat, wide frayed sleeves, closed over his chest and round belly and tied with a flat rope-brown cloth belt, bare clawed feet",
+  "palette": [
+   [
+    "washed aqua",
+    "#8db3b0"
+   ],
+   [
+    "old cream",
+    "#ddd1b6"
+   ],
+   [
+    "rope brown",
+    "#6b4f38"
+   ]
+  ],
+  "kit": "a heavy bardiche with a long, curved, nicked axe blade on a plain dark wooden shaft",
+  "variant": "bardiche",
+  "disposition": "Resigned",
+  "before": "A gate guard whose town slowly emptied and was abandoned",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is wrapped round each of his wrists and joined by a short slack length, and a hinged iron collar sits round his neck with a short chain hanging from its front.",
+  "jobPiece": "long-bladed bardiche",
+  "keepsake": "",
+  "work": "Gladiator: holds the arena gate against each challenger with slow, heavy bardiche swings"
  }
 ]

@@ -89,5 +89,50 @@
   "keepsake": "a frayed end of old bell rope tied round his left wrist",
   "mark": "",
   "work": "Mage: charges the tower's storage crystals with lightning, one bell stroke at a time"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Wolfkin storm-duellist thrall",
+  "archetypeFamily": "rival",
+  "twist": "A proud, rebellious wolfkin storm mage who hurls javelins of lightning and refuses to accept that he lost.",
+  "personality": "defiant, proud, stubborn, competitive, fearless",
+  "expression": "a furious glare, chin high, teeth bared in contempt",
+  "face": "a sharp, strikingly handsome adult wolf's face with copper-red fur, a cream muzzle and throat, blazing emerald-green eyes under slanted dark brows, long white fangs, tall copper ears; wild shoulder-length white hair growing out of his crown fur, its strands lifted by static",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, copper-red fur with a cream furry chest, a bristling copper-red tail with a cream tip",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug short duelling breeches in dull-turquoise and faded-plum stripes, one hem ripped, with a high close waistband whose old-bone lacing has snapped, torn old-bone stockings with faded-plum stripes, one slid down to the ankle, his claws showing through the ragged toes; chest, back, arms and thighs bare",
+  "palette": [
+   [
+    "dull turquoise",
+    "#4f8f8c"
+   ],
+   [
+    "faded plum",
+    "#6d4660"
+   ],
+   [
+    "old bone",
+    "#cfc2a5"
+   ]
+  ],
+  "kit": "a long crackling javelin of pure blue-white lightning, small sparks snapping along its whole length",
+  "variant": "javelin of pure lightning",
+  "work": "Mage: charges the tower's tall copper rods with lightning, determined to outdo every other mage",
+  "disposition": "Defiant",
+  "before": "A champion mage duellist who was captured in an ambush",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark chain loops round each shoulder and through each armpit, taut against his bare chest, meeting at an iron ring between his shoulder blades, with a thick iron cuff on each wrist and a hinged iron collar round his neck.",
+  "jobPiece": "javelin of pure lightning",
+  "keepsake": "",
+  "mark": ""
  }
 ]

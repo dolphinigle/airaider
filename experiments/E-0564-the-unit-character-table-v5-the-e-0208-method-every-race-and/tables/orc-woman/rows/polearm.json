@@ -142,5 +142,41 @@
   "kit": "a long ash spear with a broad leaf-shaped bronze head, a bronze butt spike and a cobalt-wrapped grip",
   "variant": "long bronze spear",
   "work": "Athletics: chopping and splitting logs for the Work Yard's timber stacks"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Orc betrothal spearwoman",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A bold orc spearwoman who proposes marriage at first meeting and fights fiercely for the home she has planned.",
+  "personality": "marriage-minded, forward, certain, devoted, impatient",
+  "expression": "an eager, beaming grin with a blush and utterly certain eyes",
+  "face": "a radiant adult orc face with warm leaf-green skin and rosy cheeks, pointed ears and short, pointed white tusks; a softly tapered jaw, a small straight nose, full lips, bright amber eyes under bold brown brows; cinnamon-brown hair in one thick side braid wound with gold rings",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth warm leaf-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced embroidered hide dress",
+  "clothes": "a betrothal-coral soft hide dress fitted to every curve, embroidered with marigold-gold flowers along the straight neckline and hem, laced close down both sides to the knee, a deep-violet sash carrying a pair of matching gold wedding armbands, soft deep-violet hide boots; shoulders and arms are bare",
+  "palette": [
+   [
+    "betrothal coral",
+    "#ee6f5e"
+   ],
+   [
+    "deep violet",
+    "#4b2f7f"
+   ],
+   [
+    "marigold gold",
+    "#e8a92e"
+   ]
+  ],
+  "kit": "a long spear with a broad heart-shaped steel blade, its dark shaft bound in coral betrothal cords",
+  "variant": "heart-bladed betrothal spear",
+  "work": "Tailoring: weaves and embroiders blankets, table linen and festive clothes at the loom"
  }
 ]

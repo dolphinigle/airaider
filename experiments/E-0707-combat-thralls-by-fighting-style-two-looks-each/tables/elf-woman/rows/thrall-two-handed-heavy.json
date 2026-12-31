@@ -42,5 +42,49 @@
   "jobPiece": "a huge two-handed falchion",
   "keepsake": "",
   "work": "Gladiator: cleaves opponents' heavy shields in two before the Colosseum crowd"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-3",
+  "name": "Elf ice-breaker thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A contented elf ice breaker who swings a spiked great mace, glad of warmth, food and company.",
+  "personality": "contented, settled, grateful, sociable, unambitious",
+  "expression": "a snug, well-fed smile with relaxed, half-closed eyes",
+  "face": "a soft, lovely adult elf face with warmly glowing light brown skin, pointed ears, full cheeks over a rounded jaw, a gently upturned nose and plump lips; cream-white hair, long and fluffy, in one thick, loose side braid with a soft side-swept fringe; deep blue eyes",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, light brown skin with a warm glow",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick quilted halter top in faded marigold, patched at one side and tied at the nape, its lower edge frayed above a bare midriff; short dull-teal quilted shorts with worn seams and a plain cord at the waist; slouching warm-oatmeal knitted leg warmers from knee to ankle; shoulders, arms, thighs and feet bare",
+  "palette": [
+   [
+    "faded marigold",
+    "#c99a45"
+   ],
+   [
+    "dull teal",
+    "#4f7d7c"
+   ],
+   [
+    "warm oatmeal",
+    "#cfc0a4"
+   ]
+  ],
+  "kit": "a long two-handed great mace with a spiked iron head and a smooth-worn ash haft",
+  "variant": "two-handed spiked great mace",
+  "disposition": "Content in slavery",
+  "before": "A lone ice breaker on a frozen, empty river",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long spiked great mace",
+  "keepsake": "",
+  "work": "Gladiator: knocks armoured opponents flat with slow, heavy swings, then helps them up"
  }
 ]

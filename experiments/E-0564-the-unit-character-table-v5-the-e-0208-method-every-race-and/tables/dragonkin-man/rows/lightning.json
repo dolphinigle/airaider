@@ -148,5 +148,42 @@
   "kit": "warm peach-white static glowing and crackling over his bare muscles, no weapon",
   "variant": "glowing body static",
   "work": "Athletics: saws tree trunks and stacks heavy timber in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Dragonkin two-handed lightning broker",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A warm, big-bellied dragonkin who offers everyone friendly golden sparks while cruel lightning waits in his other hand.",
+  "personality": "two-faced, charming, warm-voiced, spiteful, watchful",
+  "expression": "a broad, friendly smile under cold, measuring eyes",
+  "face": "a handsome adult dragon face with glossy peacock-teal scales, a cream jaw and throat, a deep, square snout, short thick dragon horns swept flat along the skull, smooth sides to his head, no ears, no head hair: smooth scales over his crown, pale violet eyes",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, glossy peacock-teal scales all over, a smooth cream scaled chest and belly, a thick teal tail with a row of short dark spikes",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "half cream, half spiked black plate",
+  "clothes": "a rounded cream-enamelled breastplate shut over his chest and belly, one smooth cream pauldron with that arm in a plain cream sleeve, the other shoulder and whole arm in black spiked plate down to a gauntlet, a broad apricot sash round the waist, fitted black trousers and cream greaves",
+  "palette": [
+   [
+    "warm cream",
+    "#f3e3c3"
+   ],
+   [
+    "spiked-plate black",
+    "#221d2b"
+   ],
+   [
+    "apricot",
+    "#ee9a5b"
+   ]
+  ],
+  "kit": "soft golden sparks for the bare cream-side hand, forked violet lightning for the black gauntlet",
+  "variant": "golden sparks and violet lightning",
+  "work": "Negotiation: brokers deals between visiting merchants and wins their trust with friendly talk"
  }
 ]

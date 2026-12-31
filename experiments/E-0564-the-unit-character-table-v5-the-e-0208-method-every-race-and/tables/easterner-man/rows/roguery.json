@@ -199,5 +199,45 @@
   "heritage": "japanese",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Chinese Salon pain devotee",
+  "archetypeFamily": "zealot",
+  "twist": "A devoted Chinese courtier who enjoys pain, invites strict treatment from Salon guests and thanks them with shining eyes.",
+  "personality": "pain-loving, devoted, intense, polite",
+  "expression": "deeply flushed, a bitten lip and grateful, shining eyes",
+  "face": "a Chinese face with fair skin deeply flushed over high cheekbones, a fine straight nose, full lips, a clean strong jaw and shining dark rose-brown eyes with long lashes; blue-black hair in one long smooth braid, loose strands at the temples",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; fair skin that flushes easily",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "belted high-collared silk shirt",
+  "clothes": "a skintight black-cherry silk shirt with long tight sleeves and a buckled high collar, moulded to the chest and abs, three broad hide belts with pale steel-blue iron buckles cinched hard around the waist, hot-scarlet cord wound round both forearms, close-fitting black-cherry trousers and tall iron-buckled hide boots",
+  "palette": [
+   [
+    "black cherry",
+    "#4a0f23"
+   ],
+   [
+    "hot scarlet",
+    "#ff2e3f"
+   ],
+   [
+    "pale steel blue",
+    "#a9c4dc"
+   ]
+  ],
+  "kit": "a slim black leather riding crop laid on a pale steel-blue velvet cushion with scarlet tassels",
+  "variant": "riding crop on a cushion",
+  "work": "Roguery: Salon courtier who entertains strict guests with devoted manners and intense, courtly flattery",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "orcish"
  }
 ]

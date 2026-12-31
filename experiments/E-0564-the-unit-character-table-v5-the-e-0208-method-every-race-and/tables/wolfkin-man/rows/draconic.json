@@ -149,5 +149,42 @@
   "work": "Mining: cuts coal and breaks the hardest rock faces",
   "lowerGarment": "tight charcoal wool breeches",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "Wolfkin clumsy dragon-spirit guardsman",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A clumsy, warm-hearted wolfkin who tries his very best while his patient dragon spirit keeps him standing.",
+  "personality": "clumsy, eager, kind, apologetic, persistent",
+  "expression": "sheepish smile, ears back, cheeks flushed",
+  "face": "a sweet, handsome adult wolf face with sand-gold fur and a cream muzzle, a long broad muzzle, a heavy jaw with a short brown beard, cheeks warm with a flush, kind sky-blue eyes under soft brown brows; a shaggy brown mop of hair growing out of his crown fur and falling between his ears",
+  "body": "chubby",
+  "bodyText": "a chubby build, the chubby guy archetype: soft thick arms, a plump chest, a thick soft waist, a soft, gently rounded belly, soft full thighs, no visible muscle, fluffy sand-gold fur with a cream furry chest and belly, a bushy sand-gold tail",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "puffy quilted jack",
+  "clothes": "a puffy apricot quilted jack buttoned shut from neck to hip over his soft, rounded belly, apricot shoulder pads sitting crooked on their teal laces, warm-cream shirt sleeves showing at the arms, roomy warm-cream trousers with big dragon-teal patches on both knees, and soft brown leather boots",
+  "palette": [
+   [
+    "apricot",
+    "#f3a765"
+   ],
+   [
+    "dragon teal",
+    "#2b9a96"
+   ],
+   [
+    "warm cream",
+    "#f8ecd2"
+   ]
+  ],
+  "kit": "a grown, hound-sized translucent teal dragon spirit with calm eyes, small swept-back horns and a sturdy back",
+  "variant": "grown hound-sized teal dragon spirit",
+  "work": "Athletics: hauls water and stacks firewood in the Work Yard",
+  "mark": ""
  }
 ]

@@ -158,5 +158,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Roman caracal charmer",
+  "archetypeFamily": "sly rogue",
+  "twist": "A charming Roman who befriends everyone, mocks them afterwards and lets his purring caracal strike from behind.",
+  "personality": "two-faced, charming, gossiping, false, adaptable",
+  "expression": "a dazzling, friendly smile with a cold sideways glance",
+  "face": "a strikingly handsome Roman face with smooth fair skin, a slim high-bridged nose, sharp cheekbones, curved full lips and a fine clean-shaven jaw; glossy black waves swept to one side; light green eyes under sleek, arched black brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "two-coloured silk tunic, oval chest opening",
+  "clothes": "a close thigh-length silk tunic split down the middle into two colours, one half bright coral and the other midnight blue, with long fitted sleeves and a silver-edged oval opening from collarbone to navel that bares his chest and abs, close midnight-blue hose and soft midnight ankle boots with silver buckles",
+  "palette": [
+   [
+    "bright coral",
+    "#ff7a66"
+   ],
+   [
+    "midnight blue",
+    "#1d2350"
+   ],
+   [
+    "pale silver",
+    "#cfd3da"
+   ]
+  ],
+  "kit": "a sleek, grown tawny caracal with long black-tufted ears and a slim silver collar",
+  "variant": "sleek grown caracal",
+  "work": "Roguery: the Salon's courtier, flattering guests and trading in court gossip",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

@@ -94,5 +94,53 @@
   "jobPiece": "knotted vow cords",
   "keepsake": "",
   "work": "Priest: ties a knot in the shrine's cords for every vow people make"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-3",
+  "name": "Indian high-priest thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A lordly Indian high priest who shields fighters with his sacred whisk and gives his own guards orders.",
+  "personality": "commanding, haughty, self-assured, impatient, protective",
+  "expression": "chin high, brows raised, waiting to be obeyed",
+  "face": "an Indian face, deep brown skin, thick black hair with a broad white streak at each temple, swept back in high waves to the collar, a grand upturned moustache, a shaved chin, piercing light hazel eyes, a strong high-bridged nose",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, deep brown skin on his strong neck and large hands",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high priest's cloak over a robe",
+  "clothes": "a floor-length high priest's cloak in faded raspberry, hung from his very broad shoulders and closed down the front with tarnished silver clasps, its tall stiff fan-shaped collar standing behind his head, its hem scuffed and threadbare; under it a loose worn-cream robe to the ankles; flat cream cloth slippers",
+  "palette": [
+   [
+    "faded raspberry",
+    "#a03a5c"
+   ],
+   [
+    "worn cream",
+    "#dccfb4"
+   ],
+   [
+    "tarnished silver",
+    "#8f9196"
+   ]
+  ],
+  "kit": "a long white yak-tail whisk with a silver handle, soft pale shielding light trailing from its hair",
+  "variant": "white yak-tail whisk with a silver handle",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Still in charge",
+  "before": "A high priest who ruled a rich temple town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of broad, smooth iron cuffs, one round each wrist, with no chain between them, worn like a lord's bracelets.",
+  "jobPiece": "white yak-tail whisk",
+  "keepsake": "a heavy silver ring of office with a dark garnet",
+  "work": "Priest: leads the shrine's blessings and tells every visitor where to stand"
  }
 ]

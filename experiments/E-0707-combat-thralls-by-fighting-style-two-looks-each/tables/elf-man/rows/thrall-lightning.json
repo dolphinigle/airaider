@@ -44,5 +44,50 @@
   "keepsake": "",
   "work": "Mage: threads lightning through silver wire to charge rows of storm crystals evenly",
   "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Elf weather-watcher thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A big, drowsy elf storm mage who shrugs at captivity and lets his thundercloud do the fighting.",
+  "personality": "unruffled, easygoing, drowsy, good-humoured, fearless",
+  "expression": "a sleepy, untroubled half-smile with heavy eyelids",
+  "face": "a broad, handsome adult elf face with light brown skin, pointed ears, a strong square jaw, a straight nose and a full, relaxed mouth, clean-shaven; thick blue-grey hair to the neck, slept-on and flattened at one side; pale violet eyes under heavy lids",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, light brown skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a stretched slate-lilac homespun sleeping shirt clinging to his massive chest and thick upper arms, its sagging neckline showing his collarbones and the top of his chest, the hem half tucked into baggy washed-sand trousers tied with a thunder-blue cord and rolled at the ankles, bare feet",
+  "palette": [
+   [
+    "slate lilac",
+    "#8a86a6"
+   ],
+   [
+    "washed sand",
+    "#c2b08c"
+   ],
+   [
+    "thunder blue",
+    "#3d4a66"
+   ]
+  ],
+  "kit": "a small, floating dark-blue thundercloud that throws forks of lightning",
+  "variant": "floating thundercloud",
+  "disposition": "Unruffled",
+  "before": "A mountain weather watcher who slept through most storms",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron cuffs sit on both wrists, joined by a long slack chain, and a plain riveted iron collar rests round his neck, its front smooth all the way round.",
+  "jobPiece": "a small floating thundercloud",
+  "keepsake": "",
+  "work": "Nature: gardener, lets his small thundercloud rain gently over the vegetable beds"
  }
 ]

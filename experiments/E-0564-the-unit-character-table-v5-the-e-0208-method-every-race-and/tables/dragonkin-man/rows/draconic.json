@@ -147,5 +147,42 @@
   "kit": "a dead dragon's echoing roar, seen as rippling rings of violet ghost light, called up through the skull mask",
   "variant": "dead dragon's roar",
   "work": "tailoring: cuts and stitches hides and mends burial shrouds in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "Dragonkin swift-spirit rogue",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-eyed, charming dragonkin who spots every lucky chance first and sends his swift dragon spirit to seize it.",
+  "personality": "opportunistic, alert, quick, charming, shameless",
+  "expression": "bright, hungry eyes and a quick, delighted grin",
+  "face": "a handsome adult dragon's face with glossy azure-blue scales, a cream jaw and throat, a sleek, medium-long snout with a wide, mobile mouth, slim smooth dragon horns raked back to sharp white tips, smooth sides to his head, no ears, no head hair, bright gold eyes",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs; glossy azure-blue scales with a cream chest and belly, a long azure-blue tail with a spade tip",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "slanting cutout jersey",
+  "clothes": "a close tangerine jersey with long sleeves, cut with one broad slanting opening from the left shoulder to the right hip that bares his scaled chest and abs, a powder-blue sash wound flat around the waist, snug dark-olive breeches and soft dark-olive leather boots",
+  "palette": [
+   [
+    "tangerine",
+    "#f0702c"
+   ],
+   [
+    "powder blue",
+    "#a9cbe8"
+   ],
+   [
+    "dark olive",
+    "#45472a"
+   ]
+  ],
+  "kit": "a grown, hound-sized dragon spirit, sleek and magpie black-and-white, with long snatching claws, at his side",
+  "variant": "swift magpie-coloured dragon spirit",
+  "work": "negotiation: broker who spots good bargains early and closes them at the trading post"
  }
 ]

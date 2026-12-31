@@ -142,5 +142,41 @@
   "kit": "a small, round, fluffy white storm cloud that floats beside her and crackles with soft yellow lightning",
   "variant": "crackling static cloud",
   "work": "Nature: waters and tends the vegetable beds on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Orc jarred-lightning mage",
+  "archetypeFamily": "gruff grump",
+  "twist": "A stingy orc storm mage who keeps her lightning locked in jars and hates to spend a spark.",
+  "personality": "stingy, possessive, thrifty, distrustful",
+  "expression": "greedy glittering eyes, thin tight-lipped smile",
+  "face": "an elegant adult orc face with pale sage skin, fine sharp cheekbones, a long narrow nose and thin, well-cut lips; slim ivory tusks; bright copper eyes under straight dark brows; pointed ears; straight ash-violet hair cut bluntly at the collar, tied back with plain string",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth pale sage skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized threadbare velvet robe",
+  "clothes": "a once-grand, oversized floor-length robe in dull-teal velvet, threadbare at the elbows and neatly darned in spark-lemon thread, with a high stiff collar and long wide sleeves, drawn in at the narrow waist by an iron chain belt hung with small padlocks, and worn iron-grey leather shoes",
+  "palette": [
+   [
+    "threadbare teal",
+    "#3f6664"
+   ],
+   [
+    "padlock iron",
+    "#4b4d52"
+   ],
+   [
+    "spark lemon",
+    "#f0e36a"
+   ]
+  ],
+  "kit": "stoppered glass jars of crackling lemon-yellow lightning, kept in a padlocked iron carrying cage",
+  "variant": "jars of captive lightning",
+  "work": "Negotiation: trader who buys cheap, sells dear and counts every coin twice"
  }
 ]

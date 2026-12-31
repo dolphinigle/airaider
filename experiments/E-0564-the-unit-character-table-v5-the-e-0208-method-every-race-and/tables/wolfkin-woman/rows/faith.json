@@ -142,5 +142,41 @@
   "kit": "a shoulder-high iron staff hung with small relic cases and yellow vow ribbons, glowing faintly with her whispered vows",
   "variant": "relic-hung iron staff",
   "work": "Mining: breaks and hauls building stone in the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Wolfkin self-adoring priestess",
+  "archetypeFamily": "aesthete",
+  "twist": "A vain wolfkin priestess who believes heaven made her its masterpiece and prays to be admired.",
+  "personality": "vain, self-adoring, theatrical, charming, needy",
+  "expression": "an adoring smile meant for herself under lowered lashes",
+  "face": "an oval adult face with glowing golden skin, a small fine nose, high cheekbones and full rose lips; violet eyes under long, thick lashes; honey-gold hair in silky hip-length waves threaded with pearls; neat honey-gold wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; glowing golden skin on her bare back and shoulder; a brushed, glossy honey-gold wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "backless one-sleeved satin gown",
+  "clothes": "a backless rose-gold satin gown, skin-close from neckline to hip and falling smoothly to the floor, one long tight sleeve and the other arm bare, a broad jewelled collar set with opals, a fanned bright-orchid silk train lined in opal blue, and rose-gold heeled sandals",
+  "palette": [
+   [
+    "rose gold",
+    "#d99a86"
+   ],
+   [
+    "opal blue",
+    "#a9d8e6"
+   ],
+   [
+    "bright orchid",
+    "#b02fb0"
+   ]
+  ],
+  "kit": "a jewelled flask of anointing oil, and a radiant glow that answers her self-praising prayers",
+  "variant": "jewelled anointing-oil flask",
+  "work": "Artistry: sings grand hymns and takes the leading part in the company's evening shows"
  }
 ]

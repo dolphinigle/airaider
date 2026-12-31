@@ -178,5 +178,41 @@
   "kit": "a small songbook with a plain gilded cover and a rose-gold ribbon marker",
   "variant": "gilded songbook",
   "work": "Roguery: sings for the Salon's guests and charms them with song and conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Wolfkin wild Salon dancer",
+  "archetypeFamily": "berserker",
+  "twist": "A restless, burning-eyed wolfkin who whirls through wild Salon dances and is ashamed of her blind rages.",
+  "personality": "frenzied when roused, restless, intense, ashamed, tightly restrained",
+  "expression": "wide, burning eyes and lips pressed tightly shut",
+  "face": "an adult face with light olive skin, wide cheekbones, a short straight nose and full lips; wide, burning red-orange eyes under thick ash-brown brows; ash-brown hair in a huge wild mane to the waist, half tied back with red cord; ash-brown wolf ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; light olive skin; a thick ash-brown wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close wool dance dress",
+  "clothes": "a close-fitted pale-seafoam wool dance dress to mid-calf, cut smooth from a high round neckline through the waist, long tight sleeves ending in ragged deep-plum cuffs, a blood-red sash wound tight around the waist, deep-plum stockings and soft plum leather dance shoes",
+  "palette": [
+   [
+    "pale seafoam",
+    "#8fcfb4"
+   ],
+   [
+    "blood red",
+    "#b0101f"
+   ],
+   [
+    "deep plum",
+    "#3a1a4a"
+   ]
+  ],
+  "kit": "a long blood-red silk dance scarf with fringed ends",
+  "variant": "long dance scarf",
+  "work": "Roguery: dances wild, whirling solos for the Salon's guests and draws them into the dance"
  }
 ]

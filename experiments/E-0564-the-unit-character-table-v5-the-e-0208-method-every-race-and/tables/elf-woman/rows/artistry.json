@@ -178,5 +178,41 @@
   "kit": "four stitched leather juggling balls in teal and tangerine, and a tambourine with brass jingles",
   "variant": "juggling balls, tambourine",
   "work": "Artistry: juggles and performs comic songs to entertain the company"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-6",
+  "name": "Elf hardened sword-swallower",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened elf sword-swallower who has outlasted hunger and hard winters and performs calmly for her supper.",
+  "personality": "hardy, wary, self-reliant, dry, stubborn",
+  "expression": "a level, tired stare with a tight half-smile",
+  "face": "a striking, lean adult elf face with pointed ears, weather-tanned skin, hollow cheeks, a strong straight nose and a firm, well-cut mouth; ash-brown hair cut unevenly at the jaw, half tied up with string; shadowed pale grey eyes under straight brows",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, weather-tanned skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-fitted patchwork blanket coat",
+  "clothes": "a closed, heavy ankle-length coat pieced from worn heather and mustard blankets, the large patches joined with thick dark pine stitching, cut skin-close along the arms, chest and waist to the hips and falling straight below; a high folded collar, a knotted rope belt, dark pine fingerless mitts and scuffed dark pine boots bound with cord",
+  "palette": [
+   [
+    "faded heather",
+    "#b0708f"
+   ],
+   [
+    "old mustard",
+    "#c9a227"
+   ],
+   [
+    "dark pine",
+    "#21473c"
+   ]
+  ],
+  "kit": "one slim old swallowing sword with a long, blunt, polished blade and a worn cord-wrapped grip",
+  "variant": "slim swallowing sword",
+  "work": "Artistry: performs sword-swallowing for the evening crowd in return for her supper"
  }
 ]

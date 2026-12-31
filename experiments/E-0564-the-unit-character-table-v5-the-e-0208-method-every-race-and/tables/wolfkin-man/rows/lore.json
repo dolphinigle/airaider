@@ -183,5 +183,42 @@
   "variant": "copper shaker cup",
   "work": "Lore: serves drinks and gathers rumours at the tavern",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-6",
+  "name": "Wolfkin hot-tempered urn curator",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A short-tempered wolfkin curator who mends ancient urns with great care and explodes at every careless visitor.",
+  "personality": "hot-tempered, loud, passionate, quick to forgive",
+  "expression": "bared teeth, bristling brows, flushed ears",
+  "face": "a fierce, handsome adult wolf face with coal-black fur and a smoky grey muzzle; blazing sea-blue eyes under thick bristling brows, tall ears flushed pink inside; wild copper hair growing out of his crown fur, tied up in a messy topknot with loose strands",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, coal-black fur with a smoky grey furry chest, a thick black tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "burst-open shirt, gown at the waist",
+  "clothes": "a tangerine wool scholar's gown knotted by its sleeves low around his waist and hanging open at the front, a sleeveless pale-aqua linen shirt burst open over his bare smoky grey furry chest and sculpted abs, close-fitting wine-dark breeches, a wine-dark leather belt and laced ankle boots",
+  "palette": [
+   [
+    "tangerine",
+    "#f0701f"
+   ],
+   [
+    "pale aqua",
+    "#a9dfe0"
+   ],
+   [
+    "wine dark",
+    "#5a1730"
+   ]
+  ],
+  "kit": "an ancient painted urn with fine mended cracks, and a slim wooden glue brush",
+  "variant": "ancient painted urn and glue brush",
+  "work": "Lore: mends ancient urns and looks after the museum's old pottery",
+  "mark": ""
  }
 ]

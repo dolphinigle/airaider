@@ -142,5 +142,41 @@
   "kit": "thick curved shield walls of cloudy blue-white ice raised by her magic, with frost gathering on her iron gauntlets and no weapon",
   "variant": "ice shield walls",
   "work": "Mining: stone cutter who splits rock with frost and shores up weak tunnels with ice"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-5",
+  "name": "Elf hailstone striker",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty elf who bats hailstones at the enemy with an ice club and laughs off every bruise.",
+  "personality": "sporty, rough-and-tumble, fearless, frank, easily embarrassed",
+  "expression": "a broad, easy grin with bright, eager eyes",
+  "face": "a fresh, handsome adult elf face with sun-tanned skin, freckles across a straight nose, high cheekbones, a clean strong jaw and a wide mouth; vivid blue eyes under straight mint-green brows; a tousled mint-green bob tucked behind her pointed ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth sun-tanned skin on bare arms, sides and thighs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "open-sided jersey over chest band",
+  "clothes": "a loose thigh-length sleeveless lemon-yellow jersey of soft knitted wool, open down both sides and held at the waist by ice-blue cords, over a snug poppy-red chest band and short fitted poppy-red breeches, ice-blue and white striped stockings to above the knee, and sturdy ice-blue leather boots with thick white fur cuffs",
+  "palette": [
+   [
+    "lemon yellow",
+    "#f2de5a"
+   ],
+   [
+    "poppy red",
+    "#d8402f"
+   ],
+   [
+    "ice blue",
+    "#a9dcee"
+   ]
+  ],
+  "kit": "a long, thick club of clear blue ice with a red cloth-wrapped grip, and several fist-sized hailstones",
+  "variant": "ice bat and hailstones",
+  "work": "Survival: hunts game and catches fish through the ice for the company"
  }
 ]

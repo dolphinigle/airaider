@@ -183,5 +183,42 @@
   "kit": "a green leather household ledger with a plain cover and a great ring of polished brass house keys",
   "variant": "ledger and house keys",
   "work": "Leadership: steward, directs the household staff, receives guests and keeps the great house in order"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Elf ribbon-pinning recruiter",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An adoring elf recruiter who pins a ribbon on every newcomer and praises his captain's brave deeds.",
+  "personality": "adoring, eager, loyal, brave, impressionable",
+  "expression": "shining eyes and a breathless, admiring smile",
+  "face": "warm brown skin, honey-brown hair short at the sides and thick and wavy on top, wide gold-green eyes with long dark lashes, soft arched brows, a slim straight nose, full lips, high cheekbones, a smooth, finely cut adult jaw, pointed ears",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, warm brown skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "waist-length recruiter's jacket",
+  "clothes": "a neat raspberry recruiter's jacket ending at the waist, buttoned close over his slim chest, with a short standing collar and sky-blue piping along the seams and cuffs, a broad deep-navy sash wound flat around the waist, slim deep-navy trousers, polished deep-navy ankle boots",
+  "palette": [
+   [
+    "raspberry",
+    "#d42a5e"
+   ],
+   [
+    "deep navy",
+    "#1f2a5c"
+   ],
+   [
+    "sky blue",
+    "#7cc4ee"
+   ]
+  ],
+  "kit": "a shallow wooden tray of raspberry and sky-blue ribbon cockades for new recruits",
+  "variant": "tray of ribbon cockades",
+  "work": "Leadership: recruiter, welcomes volunteers, signs them on and pins on their first ribbon"
  }
 ]

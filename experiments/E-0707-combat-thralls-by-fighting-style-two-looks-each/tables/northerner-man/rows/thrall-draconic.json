@@ -97,5 +97,54 @@
   "keepsake": "a smooth blue sea-glass bead on a cord round the left wrist",
   "work": "Priest: blesses bowls of sea water with his dragon's cool, misty breath",
   "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-3",
+  "name": "Nordic dairyman thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A worried, gentle Nordic who takes the blame for every captive, his broad-winged chestnut dragon sheltering them.",
+  "personality": "protective, self-sacrificing, gentle, anxious, brave when needed",
+  "expression": "anxious brows over soft but determined eyes",
+  "face": "a warm, handsome adult Nordic face with rosy fair skin, broad cheekbones, a sturdy rounded nose and a wide strong jaw; deep blue eyes under thick soft brows; soft wavy light-brown hair to the nape, a short rounded light-brown beard",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, rosy fair skin under thick light-brown hair on the chest and belly",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cropped faded-teal linen shirt with short loose sleeves, open at the neck and knotted under the chest, its ragged edge leaving his hairy belly bare, loose washed-sand trousers rolled to mid-calf with a dull-rust patch on one thigh, a dull-rust cloth belt, bare feet",
+  "palette": [
+   [
+    "faded teal",
+    "#5f8a8c"
+   ],
+   [
+    "washed sand",
+    "#cdb98f"
+   ],
+   [
+    "dull rust",
+    "#9a5a3c"
+   ]
+  ],
+  "kit": "a sturdy, full-grown chestnut dragon spirit, tiger-sized, with broad sheltering wings and warm glowing eyes",
+  "variant": "broad-winged chestnut dragon spirit",
+  "work": "Priest: comforts frightened visitors under his dragon's wings and prays for their safety",
+  "heritage": "nordic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Protector",
+  "before": "A dairyman who hid runaway thralls in his barn",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A broad hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "broad-winged chestnut dragon spirit",
+  "keepsake": "a small copper cowbell on a cord round the neck"
  }
 ]

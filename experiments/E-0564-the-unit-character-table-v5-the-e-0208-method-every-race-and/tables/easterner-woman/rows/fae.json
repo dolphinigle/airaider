@@ -154,5 +154,44 @@
   "heritage": "korean",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-5",
+  "name": "Japanese fairy-mist guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Japanese guardian who hides her comrades in fairy mist and stands watch outside it.",
+  "personality": "protective, silent, vigilant, selfless",
+  "expression": "steady guarded gaze, firm closed mouth",
+  "face": "a Japanese adult woman's face with light tan skin, a strong oval shape, a clean firm jaw, a straight high-bridged nose and well-shaped, closed lips; level steel-blue eyes under straight dark brows; smoky navy hair, thick and shoulder-length, half tied back",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, light tan skin, straight shoulders and steady, capable hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "long mail coat with a surcoat",
+  "clothes": "a calf-length, long-sleeved coat of blackened mail drawn in at the waist by a black leather belt, a high mail collar closed at the throat, a long heather-purple wool surcoat edged in wisp aqua, one tall black iron shoulder guard, black hide gloves and sturdy fur-lined black boots",
+  "palette": [
+   [
+    "black iron",
+    "#3b3f45"
+   ],
+   [
+    "wisp aqua",
+    "#8fe0d0"
+   ],
+   [
+    "heather purple",
+    "#8d6a8f"
+   ]
+  ],
+  "kit": "a drifting veil of pale aqua fairy mist, with three small glowing will-o'-the-wisps that keep guard",
+  "variant": "concealing fairy mist, guardian will-o'-the-wisps",
+  "work": "Doctor: watches over the wounded and changes their dressings in the infirmary",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "northern"
  }
 ]

@@ -204,5 +204,46 @@
   "skin": "fair",
   "dress": "western",
   "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Nordic wary wine-taster courtier",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A suspicious Nordic courtier who tastes every cup first, watches every door and trusts very few guests.",
+  "personality": "paranoid, watchful, guarded, sharp, quietly protective",
+  "expression": "a narrowed sidelong look, jaw tight",
+  "face": "a Nordic face, a handsome older man with pale, finely lined skin, high broad cheekbones, a long straight nose and a firm jaw; dark-blond hair streaked with silver and combed back, a short pointed beard, low straight brows over wary ice-blue eyes",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, pale, finely lined skin with a light dusting of dark-blond and silver hair on the chest",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "breastplate under a velvet evening coat",
+  "clothes": "a dark steel breastplate closed over his chest and belly with a high steel gorget, fitted under a trim bitter-chocolate velvet evening coat cut close at the shoulders and waist, antique mint silk cuffs turned back at the wrists, slim chocolate velvet breeches, dark stockings, polished brown shoes with steel buckles",
+  "palette": [
+   [
+    "dark steel",
+    "#555c63"
+   ],
+   [
+    "bitter chocolate",
+    "#4b3228"
+   ],
+   [
+    "antique mint",
+    "#a9c7ae"
+   ]
+  ],
+  "kit": "a small shallow silver tasting cup and a locked, steel-bound wooden wine casket",
+  "variant": "silver tasting cup and locked wine casket",
+  "work": "Roguery: Salon courtier who tastes and pours the wine and keeps important guests safe",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "western",
+  "bodyHair": "light"
  }
 ]

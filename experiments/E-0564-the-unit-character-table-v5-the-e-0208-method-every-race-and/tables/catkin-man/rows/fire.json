@@ -146,5 +146,42 @@
   "kit": "long, silky ribbons of glowing embers that coil from his gold finger rings",
   "variant": "coiling ember ribbons",
   "work": "alchemy: blends warming massage oils and scented soaps in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Catkin flame-petal prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "A perfectly correct, distant catkin prince whose falling flame petals keep everybody a few steps away.",
+  "personality": "distant, proud, correct, secretly lonely",
+  "expression": "a cool, averted gaze with a still, unsmiling mouth",
+  "face": "an elegant, handsome adult orange tiger's face with pale copper-orange fur and fine black stripes, a white muzzle, a slim straight nose, rounded ears; long, straight wine-black hair growing out of his crown fur and tied low at the nape; cool grey eyes under fine dark brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; sleek pale copper-orange fur with fine black stripes, a white furry chest, a long tail ringed in black",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "slim high-crossed silk wrap robe",
+  "clothes": "a slim ankle-length wrap robe of ink-teal silk, crossed high at the throat and cut close along his strong shoulders, chest and narrow waist, long narrow sleeves with cool-lilac lining showing at the cuffs, a broad stiff flame-amber sash around the waist, flat ink-teal silk shoes",
+  "palette": [
+   [
+    "ink teal",
+    "#12495e"
+   ],
+   [
+    "flame amber",
+    "#ff9a2e"
+   ],
+   [
+    "cool lilac",
+    "#c9b6e4"
+   ]
+  ],
+  "kit": "a drifting ring of golden flame petals that fall slowly through the air around him",
+  "variant": "falling flame petals",
+  "work": "lore: copies old chronicles and letters in a faultless hand as a scribe"
  }
 ]

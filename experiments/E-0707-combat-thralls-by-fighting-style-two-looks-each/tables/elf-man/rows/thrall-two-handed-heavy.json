@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-3",
+  "name": "Elf mountain-woodcutter thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A serene elf woodcutter who fights calmly with a great maul and prays for captives and guards alike.",
+  "personality": "serene, prayerful, forgiving, unafraid, free at heart",
+  "expression": "a soft, peaceful smile with a clear and untroubled gaze",
+  "face": "a noble, gentle adult elf face with deep brown skin, pointed ears, high cheekbones, a broad straight nose and full lips; a short soft chestnut beard; chestnut hair in many long, thin rope-like locks, loosely gathered behind; calm leaf-green eyes under thick, relaxed brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, deep brown skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide oat-wool tunic falling to mid-calf, its soft cloth resting on his broad chest, long open sleeves that show his strong forearms, moss-green patches sewn at the hem and one side, a deep faded clay-rose cowl lying in folds on his shoulders, plain rope sandals",
+  "palette": [
+   [
+    "oat wool",
+    "#d3c4a1"
+   ],
+   [
+    "faded clay rose",
+    "#b07a68"
+   ],
+   [
+    "soft moss",
+    "#7c8a5a"
+   ]
+  ],
+  "kit": "a huge long-hafted splitting maul with a blunt iron wedge head and a pale ash haft",
+  "variant": "splitting maul",
+  "disposition": "Serene",
+  "before": "A mountain woodcutter who kept an open shelter for travellers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long-hafted splitting maul",
+  "keepsake": "",
+  "work": "Athletics: woodcutter, splits thick logs at an easy pace and stacks them neatly"
+ }
+]

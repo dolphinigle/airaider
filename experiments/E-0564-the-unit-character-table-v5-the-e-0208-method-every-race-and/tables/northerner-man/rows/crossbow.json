@@ -163,5 +163,46 @@
   "dress": "catfolk",
   "bodyHair": "none",
   "lowerGarment": "fitted burnt-plum wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "Slavic pellet-crossbow huntsman",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A quiet, bashful Slavic huntsman who shoots his pellet crossbow perfectly and speaks only to trusted friends.",
+  "personality": "shy, quiet, kind, attentive, loyal once trusting",
+  "expression": "bashful glance, lips parted to speak",
+  "face": "a Slavic face with fair skin, pink cheeks, wide cheekbones, a straight, softly rounded nose and a broad, handsome jaw; gentle hazel-green eyes under thick flaxen brows; fluffy flaxen hair falling over the ears and a soft, full flaxen beard",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle; fair skin under thick flaxen hair on the chest and stomach",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "felt poncho over a roll-neck",
+  "clothes": "a wide fawn felt poncho falling from his broad shoulders to the thighs, its edge woven in a rowan-red pattern, a thick milk-white wool roll-neck pulled chin-high, its heavy sleeves showing at the forearms, plain fawn-brown wool trousers and sturdy brown leather boots with rowan-red laces",
+  "palette": [
+   [
+    "fawn",
+    "#b78f63"
+   ],
+   [
+    "milk white",
+    "#f0e8d8"
+   ],
+   [
+    "rowan red",
+    "#b8402f"
+   ]
+  ],
+  "kit": "a light wooden pellet crossbow with a double string, a leather belt pouch of round stone pellets",
+  "variant": "light stone-pellet crossbow",
+  "work": "Animal handling: feeds, milks and grooms the camp's goats and cattle in the barn",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
  }
 ]

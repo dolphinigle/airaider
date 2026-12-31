@@ -163,5 +163,46 @@
   "skin": "pale",
   "dress": "elven",
   "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Slavic music-box enchanter",
+  "archetypeFamily": "nice guy",
+  "twist": "A painfully shy Slavic whose enchanted music box lulls enemies to sleep while he hopes nobody notices him.",
+  "personality": "timid, self-effacing, gentle, helpful, easily flustered",
+  "expression": "blushing, lowered eyes, small unsure smile",
+  "face": "a Slavic face with pale skin and pink cheeks, wide smooth cheekbones, a soft straight nose, a broad handsome jaw and gentle full lips; large dark-grey eyes with thick lashes; soft dark ash-brown hair, its long fringe half over his eyes; clean-shaven",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; pale skin with a light dusting of dark ash-brown hair on the chest",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized knitted wool coat",
+  "clothes": "an oversized knee-length heather-rose knitted wool coat, soft and thick over his very broad shoulders, sleeves falling past the knuckles, a deep ink-teal shawl collar turned up around his jaw, large primrose wooden buttons down the front, straight ink-teal wool trousers and soft brown leather ankle boots",
+  "palette": [
+   [
+    "heather rose",
+    "#c98a9c"
+   ],
+   [
+    "ink teal",
+    "#1f4a55"
+   ],
+   [
+    "primrose",
+    "#f2df8e"
+   ]
+  ],
+  "kit": "a small enchanted wooden music box with a brass crank, spreading drowsy golden notes",
+  "variant": "enchanted music box",
+  "work": "Crafting: carves and polishes small wooden boxes, bowls and spoons in the woodworking shop",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "light"
  }
 ]

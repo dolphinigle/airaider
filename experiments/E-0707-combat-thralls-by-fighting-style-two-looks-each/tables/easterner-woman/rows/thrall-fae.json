@@ -92,5 +92,52 @@
   "restraint": "A rough hide cuff tied with cord sits round each ankle, the two not joined.",
   "jobPiece": "a straw rope of folded paper charms",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-3",
+  "name": "Chinese river-admiral thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A high-handed Chinese admiral who gives her captors orders and commands jewel-beetle fairies like a fleet.",
+  "personality": "commanding, self-assured, demanding, dignified, impatient",
+  "expression": "an expectant stare, chin raised, one brow lifted",
+  "face": "a Chinese face, a grown woman's, fair skin, a strong angular jaw, high wide cheekbones, a straight high-bridged nose and firm wine-red lips; piercing pale gold eyes under bold dark brows; sleek shoulder-length blue-black hair with one white lock, swept straight back from the forehead",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; fair skin, straight shoulders and a long neck",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "buttoned naval tailcoat",
+  "clothes": "a faded claret naval tailcoat, double-breasted and buttoned right up to its high stiff collar, cut close to the narrow waist, with tarnished gold epaulettes, dulled gold buttons and long frayed tails, over slim, scuffed ivory trousers that follow the length of her legs, and worn dark claret ankle boots",
+  "palette": [
+   [
+    "faded claret",
+    "#7d3b45"
+   ],
+   [
+    "worn ivory",
+    "#ddd3bd"
+   ],
+   [
+    "tarnished gold",
+    "#a58a4a"
+   ]
+  ],
+  "kit": "a squadron of thumb-sized jewel-beetle fairies with glossy green-gold wing cases, flying in neat ranks",
+  "variant": "jewel-beetle fairies",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Still in charge",
+  "before": "An admiral who commanded a great river fleet",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a rough, dark iron cuff on each wrist over her coat sleeves, the two not joined.",
+  "jobPiece": "ranks of jewel-beetle fairies",
+  "keepsake": "a brass bosun's whistle on a sea-green cord",
+  "work": "Priest: directs the shrine's processions while her beetle fairies light the lamps in order"
  }
 ]

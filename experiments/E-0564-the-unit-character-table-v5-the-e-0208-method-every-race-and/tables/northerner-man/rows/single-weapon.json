@@ -164,5 +164,46 @@
   "dress": "northern",
   "bodyHair": "light",
   "lowerGarment": "fitted oak-brown wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-5",
+  "name": "Slavic gilded-mace spendthrift",
+  "archetypeFamily": "showman",
+  "twist": "An extravagant Slavic who fights with a gilded mace and spends all his pay on finery and friends.",
+  "personality": "extravagant, generous, carefree, sociable, reckless with money",
+  "expression": "a delighted, open-handed, beaming smile",
+  "face": "a Slavic face with glowing fair skin, high wide cheekbones, a straight, slightly broad nose, a strong clean jaw and full lips under a neat curled moustache; long glossy red-chestnut waves past the shoulders, arched brows and lively blue eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, glowing fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "silk trunks with an ermine stole",
+  "clothes": "a white ermine stole with black-tipped tails hanging open over his bare chest, heaped rich gold necklaces of many lengths across his pecs, short fitted amethyst silk trunks with a narrow gold waistband, broad gold cuffs at both wrists, bare legs, soft amethyst slippers edged in gold",
+  "palette": [
+   [
+    "ermine white",
+    "#f7f3ec"
+   ],
+   [
+    "amethyst",
+    "#8a3fa8"
+   ],
+   [
+    "rich gold",
+    "#d9ad33"
+   ]
+  ],
+  "kit": "a one-handed flanged mace, gilded from head to pommel, with an amethyst silk-wrapped grip",
+  "variant": "gilded flanged mace",
+  "work": "Negotiation: buys and sells silks, furs and jewellery with the merchants at the market",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "catfolk",
+  "bodyHair": "none"
  }
 ]

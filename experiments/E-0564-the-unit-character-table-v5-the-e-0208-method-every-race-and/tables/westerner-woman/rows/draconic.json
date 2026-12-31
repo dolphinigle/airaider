@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "European ash-dragon pact fighter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A dry, cynical European who expects the worst of everyone and fights with her pact dragon's ash-grey fire.",
+  "personality": "cynical, dry, guarded, clear-headed, stubborn",
+  "expression": "crooked half-smile, one doubting raised eyebrow",
+  "face": "a European face with cool fair skin, a long narrow nose, lean cheeks, a fine-cut jaw and a wide, thin-lipped mouth; tired blue eyes under straight dark-blond brows; shaggy dark-gold hair to the shoulders, with uneven strands falling across the forehead",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, cool fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "scale-cut hide cuirass",
+  "clothes": "a close cuirass of thick black-green hide cut in overlapping scales, shaped to her bust and narrow waist and buckled shut down the front, a sulphur-yellow high collar, black-green hide shoulder caps and bracers over fitted ash-rose padded sleeves, slim ash-rose breeches, a plain black-green belt and tall black-green hide boots; no helmet",
+  "palette": [
+   [
+    "black-green",
+    "#1f3d33"
+   ],
+   [
+    "sulphur yellow",
+    "#dcc93a"
+   ],
+   [
+    "ash rose",
+    "#c79aa0"
+   ]
+  ],
+  "kit": "a lean smoke-grey dragon spirit the size of a wolfhound, with pale ash-grey fire in its jaws",
+  "variant": "lean smoke-grey dragon spirit, ash fire",
+  "work": "negotiation: bargains over the company's contracts as its broker and checks every term for tricks",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "dragonkin"
  }
 ]

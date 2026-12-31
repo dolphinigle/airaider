@@ -158,5 +158,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "European light-bow healer",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smug, teasing European who heals comrades with arrows of golden light and makes them blush on purpose.",
+  "personality": "smug, teasing, playful, calculating, self-assured",
+  "expression": "slow, knowing smirk, one brow raised, half-lowered lashes",
+  "face": "a European face with clear fair skin, a fine straight nose, high cheekbones, full curved lips and a sharp clean-shaven jaw; bright green eyes under long lashes and arched brows; sleek honey-blond hair to the jaw, one side tucked behind the ear",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, clear fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered velvet top and hose",
+  "clothes": "a hip-length, one-shouldered lemon-yellow velvet top cut skin-close to the slim chest and waist, a single long tight sleeve with its coral-pink lining turned back at the cuff, the other shoulder and arm bare, a narrow coral belt, skin-close blackcurrant hose, slim blackcurrant ankle boots",
+  "palette": [
+   [
+    "lemon sherbet",
+    "#f7ec7a"
+   ],
+   [
+    "blackcurrant",
+    "#3a1238"
+   ],
+   [
+    "coral pink",
+    "#ff7f7a"
+   ]
+  ],
+  "kit": "a slim bow of pure golden light and a few glowing golden healing arrows",
+  "variant": "golden light bow, healing arrows",
+  "work": "roguery: courtier who charms and flatters noble guests in the Salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

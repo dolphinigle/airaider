@@ -154,5 +154,44 @@
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Nordic relic bearer",
+  "archetypeFamily": "brat",
+  "twist": "A rude, mocking Nordic relic bearer who insults friend and enemy alike before every prayer.",
+  "personality": "rude, mocking, sharp-tongued, defensive",
+  "expression": "a curled lip and a scornful sideways look, one brow cocked",
+  "face": "a Nordic face, grown and sharply cut, with fair cool skin, light freckles, high angular cheekbones, a narrow straight nose, a pointed chin and full pale-rose lips; narrow steel-blue eyes under straight ash brows; choppy, messy jaw-length ice-blond hair with a jagged fringe",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, fair cool skin with lightly freckled shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter temple tunic with bare back",
+  "clothes": "a thigh-length rust suede halter temple tunic, fitted through the waist, with a high neckband, a neat cleavage window and a fully bare back; a narrow dark bottle-green leather belt, pale lilac cloth prayer bands wound from wrist to elbow, tall bottle-green leather boots to above the knee; bare shoulders and upper thighs show",
+  "palette": [
+   [
+    "rust orange",
+    "#c8551f"
+   ],
+   [
+    "pale lilac",
+    "#b59ad0"
+   ],
+   [
+    "dark bottle green",
+    "#1f3b34"
+   ]
+  ],
+  "kit": "a silver relic hand mounted on a short iron rod, and sharp, grudging prayers",
+  "variant": "silver relic hand",
+  "work": "intimidation: serves as thrall master, humbling proud captives with scorn and a sharp tongue",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
  }
 ]

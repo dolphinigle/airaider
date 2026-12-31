@@ -86,5 +86,49 @@
   "jobPiece": "long swallow-tailed glaive",
   "keepsake": "",
   "work": "Gladiator: turns her glaive in slow, wide circles until her challengers tire"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-3",
+  "name": "Wolfkin highland-champion thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A defiant wolfkin highland swordswoman who swings her slender claymore gracefully and will not bow to anyone.",
+  "personality": "defiant, proud, fiery, stubborn, fearless",
+  "expression": "a mocking sneer with blazing eyes and one bared fang",
+  "face": "a fierce, beautiful adult face with fair, wind-flushed skin, sharp cheekbones, a narrow high-bridged nose and a wide, curling mouth; pale ice-green eyes under slanted black brows; windblown raven-black hair to the ribs, one thin braid beside the face; black wolf ears, one held low",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, fair, wind-flushed skin on her bare arms and shoulders; a lean black wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn length of faded cobalt-and-mustard plaid thrown over one shoulder and belted at her narrow waist; beneath it a thin linen-grey shift, sleeveless, its low neckline showing cleavage; the plaid falls into a ragged skirt split to mid-thigh over one long bare leg",
+  "palette": [
+   [
+    "faded cobalt",
+    "#42609c"
+   ],
+   [
+    "dull mustard",
+    "#b8953e"
+   ],
+   [
+    "linen grey",
+    "#bdb8aa"
+   ]
+  ],
+  "kit": "a slender two-handed claymore with a long straight blade and a clover-tipped guard",
+  "variant": "slender two-handed claymore with a clover-tipped guard",
+  "disposition": "Defiant",
+  "before": "A highland clan champion who refused to kneel",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "An iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, a riveted iron collar trails a short broken chain, and iron manacles close round both wrists, joined by a long chain.",
+  "jobPiece": "a slender two-handed claymore",
+  "keepsake": "a pewter clan brooch",
+  "work": "Gladiator: meets every challenger head-on and answers the jeering crowd with a sneer"
  }
 ]

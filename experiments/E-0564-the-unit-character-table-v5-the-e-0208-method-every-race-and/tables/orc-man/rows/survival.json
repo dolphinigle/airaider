@@ -185,5 +185,42 @@
   "variant": "shellfish knife",
   "work": "Survival: dives for oysters, mussels and fish for the hunting lodge",
   "lowerGarment": "snug deep-blue cotton diving fundoshi with no front flap"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "Orc bird-catcher",
+  "archetypeFamily": "brainwashed",
+  "twist": "An always-smiling orc bird-catcher who works neatly, agrees pleasantly and never shows what he feels.",
+  "personality": "pleasant, hollow, obedient, neat, secretly exhausted",
+  "expression": "a perfect fixed smile with empty, motionless eyes",
+  "face": "smooth mint-green skin, a flawless, symmetrical, handsome adult face with a clean-shaven square chin, smooth cheeks and a neat straight nose, short pale blond hair perfectly combed from a side parting, still light-blue eyes, small even white tusks, trim pointed ears",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth mint-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-midriff linen jacket",
+  "clothes": "a spotless canary-yellow linen jacket with bottle-green piping and a neat turned-down collar, buttoned only across the chest and falling open below to bare his midriff and sculpted abs, sharply pressed lilac trousers, a narrow bottle-green belt, polished bottle-green ankle boots",
+  "palette": [
+   [
+    "canary yellow",
+    "#ffdf2e"
+   ],
+   [
+    "lilac",
+    "#b79be0"
+   ],
+   [
+    "bottle green",
+    "#17402f"
+   ]
+  ],
+  "kit": "a domed wicker birdcage holding two small songbirds, and a fine-meshed catching net on a short wooden handle",
+  "variant": "wicker birdcage and catching net",
+  "work": "Survival: catches quail, pigeons and wild ducks for the hunting lodge"
  }
 ]

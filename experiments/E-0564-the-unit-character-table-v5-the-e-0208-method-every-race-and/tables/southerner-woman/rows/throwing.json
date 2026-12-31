@@ -154,5 +154,44 @@
   "heritage": "indian",
   "skin": "tanned",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Mediterranean golden-apple thrower",
+  "archetypeFamily": "aesthete",
+  "twist": "A vain Mediterranean beauty who throws heavy gilded apples and needs every eye on the field admiring her.",
+  "personality": "vain, self-adoring, attention-hungry, glamorous, confident",
+  "expression": "a dazzling self-satisfied smile, lashes lowered",
+  "face": "a Mediterranean face, glowing olive skin, bright blue-green eyes under long dark lashes, a straight classical nose, high rounded cheekbones, full rose lips, golden-bronze hair in glossy curls to the waist under a gold laurel band",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth olive shoulders, arms and bare back",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped gown with a bare back",
+  "clothes": "a floor-length draped gown of flame-scarlet silk, its plunging structured bodice lined in shell-pink silk, the back bare to the waist, one high slit up the side of the skirt, a wide belt of gold laurel leaves around the waist, flat gold-strapped sandals",
+  "palette": [
+   [
+    "flame scarlet",
+    "#e03a2a"
+   ],
+   [
+    "laurel gold",
+    "#e8b93c"
+   ],
+   [
+    "shell pink",
+    "#f7cfc7"
+   ]
+  ],
+  "kit": "a handful of heavy, solid gilded apples made for throwing",
+  "variant": "gilded throwing apples",
+  "work": "roguery: hostess in the Salon, charming wealthy guests and enjoying their praise",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

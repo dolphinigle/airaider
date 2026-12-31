@@ -178,5 +178,41 @@
   "kit": "a curved wooden bow saw with a steel blade and a small folding sawhorse",
   "variant": "curved bow saw",
   "work": "Athletics: saws and bundles kindling for the camp's fires in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Wolfkin firewood splitter",
+  "archetypeFamily": "aesthete",
+  "twist": "An elegant wolfkin who splits firewood with a gilded hatchet and cannot forgive an ugly woodpile.",
+  "personality": "refined, fastidious, critical, dramatic, graceful",
+  "expression": "pained, delicate frown with the chin lifted in judgement",
+  "face": "an adult wolfkin woman's face with light olive human skin, a long refined shape, high sculpted cheekbones, a narrow high-bridged nose and a full, finely cut mouth; heavy-lidded grey-violet eyes under slim arched brows; silver-lilac hair in long, loose waves tied over one shoulder with a silk ribbon; slim, upright silver-lilac wolf ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; light olive skin, a long neck and fine collarbones; a slender, plumed silver-lilac wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-V silk shirt with a corset-belt and trousers",
+  "clothes": "a flowing ivory silk shirt with full sleeves gathered at the wrist, open in a deep V down to a fitted celadon corset-belt laced at the front, high-waisted black-cherry trousers cut close along the leg, and polished black-cherry knee boots; throat, collarbones and the centre of the chest bare",
+  "palette": [
+   [
+    "ivory",
+    "#f4eddc"
+   ],
+   [
+    "celadon",
+    "#9cc3a5"
+   ],
+   [
+    "black cherry",
+    "#4a1626"
+   ]
+  ],
+  "kit": "a gilt-handled splitting hatchet with a polished steel head and a small, artfully stacked pile of split firewood",
+  "variant": "gilt-handled splitting hatchet",
+  "work": "Athletics: splits firewood and stacks it in neat, even piles for the Work Yard"
  }
 ]

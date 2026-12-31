@@ -744,5 +744,128 @@
    "lowered brows, judging glare",
    "stiffened chin, scandalised stare"
   ]
+ },
+ {
+  "id": "thrall-crossbow-3",
+  "plan": "Ordered to shoot, she shot the trainer's hat",
+  "kind": "attitude",
+  "shape": "turn",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She turns from the target with the heavy crossbow on her shoulder, lip curled in mockery, glaring, her eyes on the viewer.",
+  "place": "On a hot, bright afternoon, in a walled shooting yard, a hatless trainer gaping at his hat pinned to the straw target.",
+  "out": "a faded scarlet canvas bustier with two broad straps crossed over the shoulders, short fitted tar-black breeches, a wide tar-black sash with a large tarnished brass buckle, bare midriff, bare feet",
+  "res": "thick iron bracers on both forearms joined by a long chain, a riveted iron collar with a short broken chain, an iron fetter on her right ankle",
+  "kit": "a heavy ship's crossbow with tarnished brass fittings",
+  "look": "sun-tanned skin, sun-bleached golden-blonde hair in wild shoulder-length waves swept back, blazing dark brown eyes, slanting dark brows, a wide full mouth",
+  "faces": [
+   "one eye narrowed, taking aim",
+   "tongue in cheek, scornful smirk",
+   "head lowered, snarling through hair",
+   "head jerked back, nostrils wide"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-dark-3",
+  "plan": "Ripping a failed curse in two while its makers cower",
+  "kind": "movement",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She stands ripping a green smoke serpent in two, snarling, her face turned to the viewer, eyes on the viewer",
+  "place": "At midnight, chained to a stone spell cellar's wall, robed mages cowering behind barrels.",
+  "out": "a ragged charcoal sackcloth dress, its thick cloth closed up to the collarbones and covering the whole chest and hips, one broad shoulder strap, sides tied with rust-brown cloth strips, jagged hem at mid-thigh, bare legs, bare feet",
+  "res": "a spiked iron collar, an open rawhide muzzle hanging at her throat, a dark iron chain round each shoulder",
+  "kit": "snapping black shadow jaws with jagged teeth around both fists",
+  "look": "rich brown skin, henna-red hair in a huge tangled mane to the waist, burning yellow-amber eyes, thick low black brows, full dark lips",
+  "faces": [
+   "low brows, lip twitching, glaring",
+   "wolfish sneer, all teeth, eyes blazing",
+   "roaring wide, nose wrinkled, wild-eyed",
+   "snarl frozen, head jerked back"
+  ]
+ },
+ {
+  "id": "thrall-faith-3",
+  "plan": "Taking the blame for the crumb-covered pie thieves",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She stands before the guilty captives, one hand raised to take the blame, shield at her side, chin high, her eyes on the viewer.",
+  "place": "In morning light, in a stone pantry passage, ragged captives behind her with pie crumbs on their chins.",
+  "out": "a sleeveless washed-coral cotton shirt with a deep open neck, tucked into a long ash-white blanket skirt with a fringed hem and one side slit, a broad dull-teal sash, bare feet",
+  "res": "rough dark iron manacles on both wrists, joined by a long chain, and a broad flat plain iron collar",
+  "kit": "a broad wooden prayer shield hung with knotted cords",
+  "look": "glowing brown skin, ochre-red hair in long thick twists swept over one shoulder, steady dark brown eyes, arched brows, high sculpted cheekbones",
+  "faces": [
+   "chin raised, steady warm eyes",
+   "broad motherly smile, eyes crinkled",
+   "jaw set, commanding stare",
+   "brows high, lips pressed tight"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-natural-weapons-3",
+  "plan": "The shipwrecker's glow now guides a boat safely in",
+  "kind": "attitude",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "away",
+  "pose": "She holds her glowing arm high as a guiding light, hair whipping in the wind, face sorrowful, her wet eyes on the incoming boat.",
+  "place": "On a stormy night, on the company's guarded timber jetty, roped thralls rowing a boat in through the waves.",
+  "out": "a driftwood-grey sackcloth shift with a wide neckline and open sides, over a dull sea-green underwrap bound firmly round the chest and hips, a hemp-brown rope belt, a frayed mid-thigh hem, bare feet",
+  "res": "a coarse hemp cord knotted round her right wrist, its long end tied to a jetty post",
+  "kit": "a cold blue-green glow shining from her bare hands and arms",
+  "look": "sun-tanned skin, waist-long straight heavy blue-black hair parted in the middle, deep green eyes with long dark lashes, wide smooth cheekbones, a short rounded nose",
+  "faces": [
+   "earnest upward look, brows knitted",
+   "relieved sigh, tears spilling over",
+   "eyes shut tight, chin trembling",
+   "face ashen, lips forming \"no\""
+  ]
+ },
+ {
+  "id": "thrall-polearm-3",
+  "plan": "Wheeling her drunken jailer home to her own prison",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She pushes her snoring, drunken jailer home in a wheelbarrow, back straight, head high, perfectly dignified, her eyes on the viewer.",
+  "place": "At frosty daybreak, at the open iron gate of the thrall hold, an empty road behind her.",
+  "out": "a sleeveless dull-emerald horse-blanket surcoat, laced closed from its upright collar to the hip with cream cord, split skirts to the knee, camel-cream trousers bound at the calves, worn flat hide boots, a faded garnet armband",
+  "res": "",
+  "kit": "a wooden wheelbarrow, her broad-bladed partisan laid across it",
+  "look": "warm brown skin, deep chestnut hair in one thick smooth rope twist over the shoulder, clear green eyes, straight dark brows, a proud arched nose",
+  "faces": [
+   "chin high, parade-ground straight face",
+   "lips pressed, fighting a laugh",
+   "one brow raised, withering disappointment",
+   "mouth ajar, composure quickly regathered"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-throwing-3",
+  "plan": "Hearing home in a seashell, in an unfinished ferry",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "She sits in a half-built ferry boat, a small spiral seashell held to her ear, smiling faintly, her eyes on the far moonlit water.",
+  "place": "At moonrise, in a locked timber boat shed, silver water beyond its barred river gate.",
+  "out": "a faded periwinkle cotton sundress with thin shoulder straps, a gathered neckline and a fitted waist, very short, a sun-bleached cream petticoat with a scalloped edge under its frayed hem, bare feet",
+  "res": "a thin hemp cord knotted round her left ankle, its other end tied to the boat's wooden rib",
+  "kit": "a small spiral seashell on a blue thread",
+  "look": "warm olive skin, light ash-brown hair in a waist-long loose plait coming undone in soft strands, dreamy wide-set sea-grey eyes, rosy lips",
+  "faces": [
+   "head tilted, listening for waves",
+   "eyes closed, sun-warmed smile",
+   "brows pinched, lower lip pushed out",
+   "rapid blinks, cheeks flushed pink"
+  ]
  }
 ]

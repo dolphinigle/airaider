@@ -88,5 +88,50 @@
   "jobPiece": "forward-curving gladiator's sword",
   "keepsake": "",
   "work": "Gladiator: recreates the winning sword strokes of famous champions for the crowd"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-3",
+  "name": "Orc court-interpreter thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A courteous orc court interpreter who fights with a slim smallsword and quietly remembers everything his guards say.",
+  "personality": "calculating, courteous, patient, attentive, secretive",
+  "expression": "a polite closed-lipped smile, eyes sliding sideways, listening",
+  "face": "cool grey-jade skin, a refined, handsome adult face with high cheekbones, a long narrow nose and a clean tapered jaw, slim polished tusks, black hair in a smooth low knot at the nape, a thin neat moustache, pointed ears, pale gold eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth cool grey-jade skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "envoy's draped mantle over a long loose tunic, worn",
+  "clothes": "a long faded-teal envoy's mantle draped over one strong shoulder and arm, its worn edge trimmed with frayed tarnished-silver braid, over a loose ankle-length pearl-grey tunic with a plain round neckline and straight sleeves ending just above the wrists, thin at the elbows, flat scuffed grey cloth shoes",
+  "palette": [
+   [
+    "faded teal",
+    "#4f7a7c"
+   ],
+   [
+    "pearl grey",
+    "#c4c2ba"
+   ],
+   [
+    "tarnished silver",
+    "#8b8d8a"
+   ]
+  ],
+  "kit": "a slim straight smallsword with a pierced shell guard and a worn wire-wrapped grip",
+  "variant": "shell-guard smallsword",
+  "disposition": "Schemer",
+  "before": "An interpreter at a mountain king's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears one narrow rawhide band tied round his left wrist.",
+  "jobPiece": "slim shell-guard smallsword",
+  "keepsake": "",
+  "work": "Gladiator: fences with neat, courteous strokes while he studies his opponent's habits"
  }
 ]

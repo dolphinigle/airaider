@@ -43,5 +43,50 @@
   "keepsake": "a small brass coach-horn charm on a cord round his neck",
   "mark": "",
   "work": "Marksman: blasts clay jugs off a rolling cart as it passes"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-3",
+  "name": "Wolfkin estate gun-loader thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "An obedient, soft-hearted wolfkin who fires a heavy rampart gun on command and hopes to be praised.",
+  "personality": "obedient, mild, eager to please, trusting",
+  "expression": "a hopeful upward look, a small shy smile, ears lowered",
+  "face": "a gentle, handsome adult Leonberger's face with red-gold fur, a black muzzle and black nose, big warm hazel eyes under soft dark brows, lowered red-gold ears with black tips; soft dark brown hair growing out of his crown fur, combed neatly down over his brow",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, red-gold fur with a paler gold furry chest, a long feathery red-gold tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted waistcoat over a shirt",
+  "clothes": "a faded spring-green knitted waistcoat buttoned right up and straining across his chest, over a tight yellowed-cream linen shirt with long close sleeves and neatly darned cuffs, fitted worn-chestnut wool breeches patched at one knee, scuffed chestnut hide ankle boots",
+  "palette": [
+   [
+    "faded spring green",
+    "#93ad72"
+   ],
+   [
+    "yellowed cream",
+    "#e6d9b4"
+   ],
+   [
+    "worn chestnut",
+    "#7a5138"
+   ]
+  ],
+  "kit": "a long, heavy flintlock rampart gun with a thick iron barrel and a worn chestnut-wood stock",
+  "variant": "long, heavy flintlock rampart gun",
+  "work": "Marksman: cleans and loads the tournament guns, then lays them out neatly for the shooters",
+  "disposition": "Docile",
+  "before": "A gun loader on a nobleman's hunting estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rough rope belt is knotted round his waist over the waistcoat, with one small blank wooden tag hanging from it at the hip.",
+  "jobPiece": "heavy flintlock rampart gun",
+  "keepsake": "",
+  "mark": ""
  }
 ]

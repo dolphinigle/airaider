@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Nordic castle-footman thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A two-faced Nordic with a deafening shriek who betrays his fellow captives to win small favours.",
+  "personality": "treacherous, ingratiating, cowardly, self-serving, watchful",
+  "expression": "an ingratiating smile, eyes sliding sideways",
+  "face": "a handsome, clearly adult Nordic face of a man in his thirties, with smooth fair skin, high sharp cheekbones, a slim straight nose and a narrow clean-shaven jaw; narrow sea-green eyes under fine pale brows; sleek pale-gold hair to the jaw, tucked behind one ear",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, smooth fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a suspiciously clean faded-primrose linen shirt with narrow sleeves, frayed at the cuffs and tied snug at the waist with its own tails, close-fitting mouse-grey breeches worn thin at the knees, a soft dull-apricot neckcloth neatly knotted at the throat, bare feet",
+  "palette": [
+   [
+    "faded primrose",
+    "#d8c87a"
+   ],
+   [
+    "mouse grey",
+    "#8b8680"
+   ],
+   [
+    "dull apricot",
+    "#cf9468"
+   ]
+  ],
+  "kit": "his own piercing shriek, bursting out in rings of force, his hands empty",
+  "variant": "piercing shriek",
+  "work": "Negotiation: barkeep, pours ale with a smile and listens for secrets worth selling",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Snitch",
+  "before": "A castle footman who sold household secrets",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "his own piercing shriek",
+  "keepsake": ""
+ }
+]

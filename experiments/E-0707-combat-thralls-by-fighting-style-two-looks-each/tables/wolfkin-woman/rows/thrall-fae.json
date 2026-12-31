@@ -86,5 +86,49 @@
   "jobPiece": "a round silver hand mirror",
   "keepsake": "",
   "work": "Priest: hears both sides of a quarrel and leads them in a prayer of peace"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-3",
+  "name": "Wolfkin wine-seller thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A roguish, flirtatious wolfkin wine seller who courts guards and fairies alike with her glowing enchanted wine.",
+  "personality": "charming, flirtatious, roguish, confident, warm",
+  "expression": "a bold wink with a crooked, inviting grin",
+  "face": "a handsome, lively adult face with deep brown skin, broad cheekbones, a rounded nose, a clean jaw and full lips; warm gold eyes under thick, expressive brows; blue-black hair in a short, tousled crop with one loose curl over the brow; blue-black wolf ears, one tipped sideways",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth deep brown skin, a thick, swaying blue-black wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-open knotted shirt with side-laced trousers",
+  "clothes": "a faded marigold satin shirt knotted firmly under the bust and open low at the neck, its loose sleeves pushed to the elbow and frayed at the cuffs, the midriff bare, over long dull-aubergine trousers fitted at the hips and laced open down the outer legs with pale mint cord; scuffed aubergine ankle boots",
+  "palette": [
+   [
+    "faded marigold",
+    "#d9a441"
+   ],
+   [
+    "dull aubergine",
+    "#4b2a4f"
+   ],
+   [
+    "pale mint",
+    "#b9e0cf"
+   ]
+  ],
+  "kit": "a dented silver goblet of glowing pale mint fairy wine, tiny vine-leaf-winged fairies rising from it",
+  "variant": "vine-leaf fairies, silver wine goblet",
+  "disposition": "Charmer",
+  "before": "A travelling wine seller welcomed at every roadside inn",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A slim rawhide collar, tied at the side with a thin cord, sits loosely round her neck.",
+  "jobPiece": "a dented silver goblet of glowing wine",
+  "keepsake": "",
+  "work": "Priest: pours glowing offering wine at the shrine and charms visitors into leaving gifts"
  }
 ]
