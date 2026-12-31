@@ -4,7 +4,7 @@ m | Melee | low | 3 | caravan guard @ Caravan | A businesslike man who is happy 
 m | Melee | high | 1 | monster hunter @ Village | A famous monster hunter who names a high price and then waives it. | talk
 m | Melee | high | 2 | masked avenger @ Town house | A great fighter who protects the poor and tells nobody about it. | attack
 m | Melee | high | 3 | weaponsmith @ Workshop | A master of weapons who likes making them more than using them. | idle
-m | Ranged | low | 1 | monster hunter @ Village | A good shot who keeps the monsters away from the village children. | attack
+m | Ranged | low | 1 | monster hunter @ Village | A good shot who keeps the monsters away from the village. | attack
 m | Ranged | low | 2 | caravan guard @ Caravan | A gruff guard who also looks after travellers who cannot pay. | walk
 m | Ranged | low | 3 | bowyer @ Workshop | A gruff man who makes good, plain bows and enjoys the quiet. | work
 m | Ranged | high | 1 | monster hunter @ Village | A famous hunter who takes the jobs that nobody else will do for the pay. | attack
@@ -110,7 +110,7 @@ m | Crafting | low | 1 | builder @ Village | A gruff builder who likes to see a 
 m | Crafting | low | 2 | toymaker @ Shop | A gruff man who loves making toys but would never admit it. | work
 m | Crafting | low | 3 | carpenter @ Village | A carpenter who is happy with plain work and a quiet life. | work
 m | Crafting | high | 1 | carpenter @ Village | A master carpenter who secretly fixes things for his neighbours. | work
-m | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who makes sure poor children get toys too. | idle
+m | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who makes sure poor families get toys too. | idle
 m | Crafting | high | 3 | bowyer @ Workshop | A famous bow maker who has more orders than he can manage. | rest
 m | Tailoring | low | 1 | shoemaker @ Village | A shoemaker who cannot bear to see anybody go barefoot. | work
 m | Tailoring | low | 2 | clothes mender @ Village | A gruff man who is surprised how much he likes sewing. | work
@@ -119,7 +119,7 @@ m | Tailoring | high | 1 | tailor @ Workshop | A famous tailor who does not flat
 m | Tailoring | high | 2 | flag and sail maker @ Fishing village | A master sail maker who wants every fisherman to come home safely. | work
 m | Tailoring | high | 3 | weaver @ Village | A famous weaver who gives blankets away and denies it. | work
 m | Artistry | low | 1 | tattooist @ Art studio | A gruff tattooist who is very careful not to hurt his customers. | work
-m | Artistry | low | 2 | puppeteer @ Market | A gruff puppeteer who lets children watch without paying. | talk
+m | Artistry | low | 2 | puppeteer @ Market | A gruff puppeteer who lets poor people watch without paying. | talk
 m | Artistry | low | 3 | goldsmith @ Workshop | A goldsmith who makes cheap wedding rings for poor couples. | work
 m | Artistry | high | 1 | goldsmith @ Workshop | A famous goldsmith who asks rich customers for very high prices. | talk
 m | Artistry | high | 2 | cake maker @ Bakery | A famous cake maker with a rough manner and a soft heart. | work
@@ -133,7 +133,7 @@ w | Melee | high | 3 | wrestling coach @ Fighting school | A famous coach who is
 w | Ranged | low | 1 | monster hunter @ Village | A good shot who risks her life for people who can pay very little. | attack
 w | Ranged | low | 2 | caravan guard @ Caravan | A gruff guard who likes the road and gets fond of the travellers. | walk
 w | Ranged | low | 3 | night watchman @ Town house | A woman who guards the street at night so that others sleep well. | walk
-w | Ranged | high | 1 | monster hunter @ Village | A famous hunter who comes to any village where children are in danger. | walk
+w | Ranged | high | 1 | monster hunter @ Village | A famous hunter who comes to any village that cannot pay. | walk
 w | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who likes exact work and clear prices. | work
 w | Ranged | high | 3 | captain of the guard @ Castle | A strict captain who cares about her guards and hides it. | angry
 w | Magic | low | 1 | curse breaker @ Town house | A businesslike curse breaker who charges less when the client is sad. | talk
@@ -219,7 +219,7 @@ w | Cooking | low | 2 | innkeeper @ Tavern | A gruff innkeeper who always has a 
 w | Cooking | low | 3 | noodle cook @ Market | A brisk noodle cook who enjoys the busy market. | work
 w | Cooking | high | 1 | baker @ Bakery | A famous baker who feeds the poor of her town every day. | work
 w | Cooking | high | 2 | innkeeper @ Tavern | A famous innkeeper who works hard and is proud of her good food. | work
-w | Cooking | high | 3 | sweet maker @ Shop | A famous sweet maker who cannot say no to a child. | idle
+w | Cooking | high | 3 | sweet maker @ Shop | A famous sweet maker who cannot say no to anybody. | idle
 w | Mining | low | 1 | builder @ Village | A practical builder who is glad to build things instead of fighting. | walk
 w | Mining | low | 2 | treasure hunter @ Open road | A treasure hunter who never keeps her money for long. | walk
 w | Mining | low | 3 | mine foreman @ Mining town | A tough foreman who argues with the owner for better pay for her miners. | angry
@@ -246,7 +246,7 @@ w | Tailoring | high | 2 | weaver @ Village | A master weaver who is happy with 
 w | Tailoring | high | 3 | dressmaker to the rich @ Shop | A famous dressmaker who finally takes money easily, because her customers are rich. | talk
 w | Artistry | low | 1 | goldsmith @ Workshop | A goldsmith who repairs old family jewellery and is moved by it. | work
 w | Artistry | low | 2 | theatre owner @ Theatre | A theatre owner who lets poor people in for free and earns little. | idle
-w | Artistry | low | 3 | puppeteer @ Market | A gruff puppeteer who loves to hear the children laugh. | celebrate
-w | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who bakes for the rich and spoils poor children. | work
+w | Artistry | low | 3 | puppeteer @ Market | A gruff puppeteer who loves to hear people laugh. | celebrate
+w | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who bakes for the rich and spoils the poor. | work
 w | Artistry | high | 2 | instrument maker @ Workshop | A famous instrument maker who helps poor musicians get a good instrument. | idle
 w | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist who says little and does beautiful work. | work
