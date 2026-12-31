@@ -25,11 +25,13 @@ It notes the deeds people do as they do them, and once a week, when the week end
 | `HealedWounds` | places of 5★ wounds healed since their last quest | the end of their next quest |
 | `FirstKill` | the week they first struck down a foe; no epithet's, but events ask for it | for good |
 
+**`Began`, by unit:** the week `Deeds` began.
+
 **Table `Earned`, by unit:** a list of (epithet, week, name). **`Picked`:** the one the player chose, or nothing.
 
 **Part `Kinds`:** epithet → the first person to earn it and the week, in this game. Kept, since that person may leave: "once" stays used up, and the Guild Hall goes on counting it (FT-149).
 
-*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall, for a child of ours the week they come home: `BestStarOnArrival` is what they come with, the twenty years count from then. Who goes from thrall to merc keeps `Deeds` and `Earned`. When somebody leaves, both rows go and their names are free again; **who retires keeps both,** wears their name on, earns nothing and counts nothing until they are back, and the weeks away don't count for the twenty years *(Claude's)*.
+*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall, for a child of ours the week they come home: `BestStarOnArrival` is what they come with, the twenty years count from then (`Began`). Who goes from thrall to merc keeps `Deeds` and `Earned`. When somebody leaves, `Deeds` goes and their names are free again; **`Earned` and `Picked` stay for good,** so their page, an old paper and a memory still say the name. **Who retires keeps all,** wears their name on, which stays taken, earns nothing and counts nothing until they are back, and the weeks away don't count for the twenty years *(Claude's)*.
 
 ## 3. Commands
 

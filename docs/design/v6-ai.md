@@ -36,7 +36,7 @@
 | **A new Prestige tier** | what 5 to 8 mercs say at the new painting (2764, 2768) | a tier is reached for the first time | Prestige | the archetype's lines for each tier (E-0684, group "prestige") | What your people say | until the celebration was seen | not measured |
 
 - **One call for all that belongs together** (4218): one quest, one week's comments, one event with its comment, one person. A new use first asks whether it fits into one of these calls; it gets its own only when it has nothing to do with them (1889).
-- **The switch of the two on retirement is Claude's choice.** Taken back before End week: the epilogue is kept unseen, and used if they retire later *(Claude's)*.
+- **The switch of the two on retirement is Claude's choice.** Taken back before End week: the epilogue is kept unseen, and used if they retire later *(Claude's)*. A return taken back closes its request.
 - **One switch for each group of uses, three in all,** as on the accepted page (FT-086, 3476).
 - **Every other line in the game is the written one,** with the AI on too. *(Claude's reading: Asks lists no other kind. The lines a merc's card or a thrall's words bring stand in place of the archetype's for those moments.)*
 - **Before Begin nothing is asked** (2902).

@@ -32,7 +32,7 @@ It listens to everything and remembers what will be told: this week in the repor
 
 | Field | What |
 |---|---|
-| `Front` | the event or events of the week, a retirement or a return among them (it points at Retirement's `Epilogue`): story, picture, text, what it brought, stars; a MUST marked for the stamp. Or "none" |
+| `Front` | the event or events of the week, a retirement or a return among them (it points at Retirement's `Told`, which stays for good): story, picture, text, what it brought, stars; a MUST marked for the stamp. Or "none" |
 | `Drawings` | the paper's own engravings of this week, by place: in the middle part, and for spare room at the right, in order (part 10) |
 | `News` | the small news with the telling that was chosen |
 | `Comments` | who said what, with the line's expression (3879), on the paper and in the report |
@@ -79,25 +79,29 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 |---|---|---|---|---|
 | Quests `QuestEnded` | won or lost, boss beaten, the first of its difficulty | last week's quest | quest | dealt, taken |
 | Quests `CheckDone` | | | | checks |
-| Units `UnitJoined`, `UnitLeft` | joined, captured, left, sold, escaped; **retired, came back: with the number of the week whose paper tells it** *(Claude's)* | if important; never for a retirement or a return, which are the front | | |
+| Units `UnitJoined`, `UnitLeft` | joined, captured, left, sold, escaped; from *the start*: `founded`; a child who comes home: with their parents; **retired, came back: with the number of the week whose paper tells it** *(Claude's)* | if important; never for a retirement or a return, which are the front. **Contact cut:** nothing, neither a row nor news | | |
 | Relations `CloseTo` | the same thing's row for each who was close, with what they were | | | |
 | Captives `ThrallMade`, `CaptiveWonOver`, `SentToPens`, `Recovered` | became a thrall, won over, back to the pens | if important | MADE THRALL | |
-| Units `Wounded`, `Healed` | yes | a wound from 2★ up | wounds | wounds |
+| Units `Wounded`, `Healed` | yes; healed with the Doctor, if there was one | a wound from 2★ up | wounds | wounds |
 | Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | level 5, 10, 15, 20 and every one after; the company's first at 10 and 20; a new star; a new skill | | new levels, skill rises | |
 | Units `XpGained` | | | | XP |
 | Work `Worked`, `Made` | the company's first of a good | | the strip of buildings | work |
 | Fort `BuildingBuilt`, `TierRaised` | | yes | | |
 | Relations `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | all from good friend and sworn enemy up; not a new friend or rival, not trouble | good and best friends, sworn enemies, love, break-ups. A wedding is the week's event (4011) and no small news beside it | | |
 | Relations `ChildLost` | | yes: "their child went away with them" before the first birthday, "nobody is left here for their child to come home to" after it *(Claude's)* | | |
-| Trade `GoodsDelivered`, `LoanWorked`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | sold | side quest done | side quests, captives, gold | loan gold |
+| Trade `GoodsDelivered`, `LoanWorked`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | sold; lent | side quest done | side quests, captives, gold | loan gold |
+| Finds `UnitHired`, `UnitCaptured` | who brought them: the Recruiter, or the squad | | | |
+| Relations `ChildBorn` | both parents | | | |
+| Events `UnitCaughtAgain` | the runaway and the squad | | | |
+| own `CloseWeek` | every ten years with us; in a year's last week its awards | | | |
 | Finds `RareFound` | | if important | | |
 | Epithets `EpithetEarned` | yes | only when not the first (3305) | | |
 | Prestige `RungReached`, `TierLost`, `TierRegained` | | the two last | next prize | |
-| Events `EventCame` | if it names somebody | it is the front | | |
+| Events `EventCame` | if it names somebody and no other kind of memory covers it (a wedding, a birth, an epithet, a raid ... has its own) | it is the front | | |
 | Factions `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
 | Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
 | Training `LessonGiven`, `LessonFinished`; `LessonBegan` for a goal | finished: pupil and teacher | | learned | |
-| Vacation `WasOnVacation`; Retirement `UnitCalledBack` | for the two goals only | | | |
+| Vacation `WasOnVacation`; Units `UnitJoined` from *retirement* | the first for its goal only; the second for its goal too | | | |
 | Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
 | Stock `Spoiled`, `RanOut`, `FellInDebt`; Needs `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | | | gold by source, Morale, goods running out | |
 
@@ -166,10 +170,13 @@ None of them is a home step.
 | 2★ | 60% | three `advert` |
 | 3★, 4★ | all of it; 4★ with a black headline | none |
 | **a merc retires, or is back** (3★) | all of it: picture, one line of facts, on retiring the letter as the button; a comment by somebody who stays | none |
-| the same beside a MUST, or both at once | half and half | none |
+| the same beside a MUST | half and half | none |
+| **one retires and one is back** | half and half, as one story "One leaves, one returns": each half has its home, line and comment; the letter's button on the half of who retires | none |
+| both beside a MUST | the MUST one half, the two together the other: one title, two small homes, the button | none |
+| any of them beside two MUST | the two MUST half and half, the retired and the returned as a band under them: one line each, the button *(Claude's)* | none |
 | 5★ | the whole page left of the right column, the small news on it | none |
 | two MUST | half and half | none |
-| the special edition | the year; with a MUST the event, the year as a band under it | none |
+| the special edition | the year; with a MUST, or somebody retired or back, that as above, the year as a band under it | none |
 
 - **For spare room at the right, under Coming Up,** two `advert` and two `news` are chosen each week, in order *(how many: Claude's)*. The screen prints as many as fit, none on a full page.
 - **Which: by dice among those not used yet.** All chosen count as used, printed or not *(Claude's: else the state would hang on the size of the screen)*. They are kept in the week's row, so an old paper looks as it did.

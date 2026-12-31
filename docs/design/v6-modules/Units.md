@@ -18,7 +18,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 |---|---|---|
 | `Standing` | here: `Merc`, `Captive`, `Thrall`; not here: `Unmet`, `Retired`, `Gone` | `Unmet`: made already, waiting unopened in Finds, or a child of ours whose return waits its turn (Relations). `Retired`: Retirement keeps track of them and can call them back. `Gone`: dismissed, let go, sold, escaped, left hungry, contact cut |
 | `LeftIn`, `LeftBy` | week and cause, once they left | the card, the memories, the family tree |
-| `BackSince` | the week they last came back from retirement, or none | "came back"; when they may retire again |
+| `BackSince` | the first week they are here again after retiring, or none | "came back"; when they may retire again |
 | `WeeksAway` | weeks spent retired, all together | so that `WeeksWithUs` counts only the time here *(Claude's)* |
 | `Avatar` | yes or no | the player's own merc |
 | `Name`, `FamilyName` | text | rolled; the player can change it. The family name ties kin |
@@ -34,7 +34,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 | `Look` | key of a look in the cast. A drawn look lies over it, in `Drawn` | kept for good (D-0911) |
 | `Voice` | key of a voice set; a made one lies over it, in `Drawn` | the first archetype's, for a thrall the disposition's; the player can pick another |
 | `Joined` | the week they came to us, as whatever they were then; never changes | how long they are here; Relations asks for it |
-| `StandingSince` | the week they became what they are now: set with `UnitJoined`, and anew with every `StandingChanged` | **the date everybody has (4127):** a merc "Joined" or, once a captive, "Converted"; a thrall "Enthralled"; a captive "Captive since". Captives are sorted by it. "Converted" when it is later than `Joined` *(Claude's)* |
+| `StandingSince` | the week they became what they are now: set when they join, and anew with every `StandingChanged`; coming back from retirement leaves it alone | **the date everybody has (4127):** a merc "Joined" or, once a captive, "Converted"; a thrall "Enthralled"; a captive "Captive since". Captives are sorted by it. "Converted" when it is later than `Joined` *(Claude's)* |
 | `LevelRoseIn` | the week their level last rose | events ask for it (`JustLevelledUp`) |
 | `From` | a `Line`: where they come from | 2685 |
 
@@ -67,13 +67,13 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Part `PeopleSettings`:** the seven steps of each orientation (Almost none, Far fewer, Fewer, Default, More, Lots, Extreme; 4077), and `Shown`: men, women or both in the game's pictures (273, 3845). In the state and not in the profile, because both change what is rolled. *(Claude's)* `Shown` stands here and not in Quests, which only reads it for its curios and enemies: a child's gender needs it too, and Units can't ask Quests.
 
-**What stays of whom.** *Retired:* everything. *Gone:* the `Unit` row, `Skill`, and of `Drawn` the kept face; `Words`, `Attack`, `Injury`, `Sounds`, `Supported` go, since no page shows them again. *Unmet* and never taken in (turned away, tired of waiting): the row goes whole, as they never were one of us.
+**What stays of whom.** *Retired:* everything. *Gone:* `Unit`, `Skill`, `Attack`, `Words`, and of `Drawn` the kept splash and faces, all that their page shows; `Injury`, `Sounds`, `Supported` and the drawn figures go. *Turned away or tired of waiting:* `Gone` too, since the report and the memories may name them. Only somebody `Unmet` whom nobody ever saw (a child nobody waits for) goes whole.
 
 Not here: Morale, wage, hunger (Needs); job, bed, away (Work); relic (Relics); Obedience (Captives); friends and love (Relations); epithets (Epithets); the epilogue of a retired one (Retirement).
 
 ## 3. Commands
 
-All are free. All but `Dismiss` and `LetGo` happen at once.
+All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused for somebody who isn't here,** retired or gone *(Claude's)*.
 
 | Command | Refused when | Taking back |
 |---|---|---|
@@ -114,13 +114,13 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `Rewrite(change, unit, field, value)` | NewGame, before Begin, for the avatar only | a flavor text or word of the avatar: part 10, "The avatar's flavor" |
 | `Join(change, unit, standing)` | Finds, NewGame, Relations (a child who comes home) | met and taken in |
 | `ChangeStanding(change, unit, standing)` | Captives | captive to thrall or merc, thrall to captive |
-| `Leave(change, unit, cause)` | Needs (hunger, thirst), Trade (sold, handed over), Events (escaped), Finds (turned away), Relations (a child nobody waits for), Retirement (contact cut) | `Gone` at once. For somebody still `Unmet` the row just goes: no `UnitLeft`, as they never were one of us |
+| `Leave(change, unit, cause)` | Needs (hunger, thirst), Trade (sold, handed over), Events (escaped), Finds (turned away), Relations (a child nobody waits for), Retirement (contact cut) | `Gone` at once. For somebody still `Unmet` no `UnitLeft` is told, as they never were one of us |
 | `GiveXp(change, unit, skill, xp, source)` | Work, Training, Quests, Items, Events, Trade (loans) | part 10 |
 | `Wound(change, unit, injury)` | Quests | one injury |
-| `Heal(change, injury)` | Work (Infirmary), Items | whole, or some stars less |
+| `Heal(change, injury, by whom or none)` | Work (Infirmary: the Doctor), Items | whole, or some stars less. `Healed` says by whom |
 | `SetSupported(change, unit, now, next)` | Needs | |
 | `SetLeaving(change, unit, way)` | Retirement | as `Dismiss` does |
-| `Return(change, unit)` | Retirement | `Retired` becomes `Merc` again: `BackSince`, `WeeksAway`; tells `UnitJoined` from *retirement* |
+| `Return(change, unit)` | Retirement | `Retired` becomes `Merc` again: `BackSince` is the coming week, `WeeksAway` grows, `LeftIn` and `LeftBy` are empty again; tells `UnitJoined` from *retirement* |
 | `LeaversGo(change)` | Week | part 8 |
 | `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack` | Items | the owner of the items decides who may |
 | `AddTrait`, `DropTrait` | `SetHeight` here (Tall, Short); no module above today | takes the opposite away first |
@@ -155,7 +155,7 @@ Traits also give bonuses to numbers above Units. They are plain bonus rows on th
 
 ## 7. Worked out
 
-- `Here`: mercs, captives, thralls. `WeeksWithUs`: weeks since `Joined`, less `WeeksAway`.
+- `Here`: mercs, captives, thralls. `WeeksWithUs`: weeks since `Joined`, less `WeeksAway`; for whoever isn't here, up to `LeftIn`.
 - `Level`: the highest skill level (D-1094 point 33). `Star`: the best skill's star.
 - `StarCap`, `LevelNow` (lower of level and supported), `EffectiveSkill`, `AttributesNow` with reasons, `HpMax`.
 - `AttackNow`; `FightSkill`; `FightLevel`: the order wherever fighters stand in a row. There is no Power (2414).
@@ -199,7 +199,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
 | Injuries | five kinds, attribute, four names each | `content.ts` `INJURY_KINDS` |
 | Life stories, two for each archetype, background, gender, and merc or captive: 47,880 (3999) | job, story, last sentence | `experiments/E-0761…/final/<Background>.json` (`mw`, `mm`, `cw`, `cm`: merc or captive, woman or man) |
-| What a captive says when revealed: 2,760 | disposition, main skill or style, gender | `experiments/E-0756…/lines.json`, expressions in `voices.json` |
+| What a captive says when revealed: 2,668 | disposition, main skill or style, gender | `experiments/E-0756…/lines.json`, expressions in `voices.json` |
 
 **The content check** refuses *(Claude's)*: a look in no group or in two; a group where an archetype that people and gender can have, or a disposition, stands not exactly once; a look without background, body, height or sounds; a combination without two stories. **No code counts looks, voices, archetypes or dispositions:** a group has 2 to 9 looks today, and any number is right.
 
@@ -404,8 +404,8 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 - **A captive says one line when revealed,** nothing else (3847): by the disposition they would get as a thrall, main skill or fighting style and gender (3899, 3902), `experiments/E-0756…/lines.json`, its expression in `voices.json` beside it. *A Defiant cook, her: that one line, on the reveal and on Who stays.*
 - **The avatar** draws no wage, has +2 Morale, is never dismissed and never leaves (904, 911).
 - **Leaving:** at End week. Until then bed or cell, job and relic stay theirs (2197). Nothing is paid.
-- **Retired** (4156 to 4233): out of `Here`, everything kept. *Test:* a level 12 orc with an arm wound, a given name, a drawn look and two epithets retires in week 50 and is back in week 90: every field of `Unit`, `Skill`, `Injury`, `Attack`, `Words`, `Drawn`, `Sounds` is as it was but `BackSince` 90 and `WeeksAway` 40; `Joined` is the old week, so they are not new.
-- **Gone.** *Test:* dismissed in week 60: from 61 on no list, count or whom finds them; the memory of a friend of week 30 still shows name and face; the save has no `Words` of theirs.
+- **Retired** (4156 to 4233): out of `Here`, everything kept. *Test:* a level 12 orc with an arm wound, a given name, a drawn look and two epithets retires in week 50 and is called back in week 90: every field of `Unit`, `Skill`, `Injury`, `Attack`, `Words`, `Drawn`, `Sounds` is as it was but `BackSince` 91 and `WeeksAway` 40; `Joined` is the old week, so they are not new.
+- **Gone.** *Test:* dismissed in week 60: from 61 on no list, count or whom finds them; the memory of a friend of week 30 still shows name and face; their page shows life story and attack, without a button; the save has no `Sounds` and no wounds of theirs. *Test:* a recruit tired of waiting: the report of that week still names them, in any later year.
 - **A long game stays small.** *Test:* the full fort after forty years: 2,000 gone, 100 retired; the save and a week's time grow by no more than the full fort allows (v6-build.md section 11). *(Numbers: Claude's.)*
 
 **Looks**

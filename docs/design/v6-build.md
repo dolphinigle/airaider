@@ -240,8 +240,8 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 |---|---|---|---|
 | 1 | **The foundations and the plan** *(the foundations are done; the plan is section 14)* | The design of the modules, classes and shared languages: [v6-foundations.md](v6-foundations.md), proved by a sketch | Everything in section 14 stands, and the designer says go (3856) |
 | 2 | **The core** | `Core`, the content check, the session, saving, the text game, the picture loader, the pieces of the screens, the forbidden names, the lag test | A made-up small module runs through all of it, from content to screen to save |
-| 3 | **The fort and its people** | Calendar, Stock, Units, Fort, Work, Items, Relics, Needs; their screens; the full fort | Weeks run at home; the full fort has no lag |
-| 4 | **Life in it** | Training, Captives, Relations | The same, with these |
+| 3 | **The fort and its people** | Calendar, Stock, Units, Fort, Work, Items, Relics, Vacation, Needs; their screens; the full fort | Weeks run at home; the full fort has no lag |
+| 4 | **Life in it** | Training, Captives, Relations, Retirement | The same, with these |
 | 5 | **Quests** | Fight, Finds, Quests; the walk, fights with their effects, Fortune | A squad goes out and brings something back |
 | 6 | **The world** | Factions, Trade, Epithets, Prestige, Events, Records; the map, the paper, raids | All of v5, with v6's rules. **The designer plays** |
 | 7 | **Beginning and finishing** | Title, new company, goals' screens, Journal, options; balance, weather, decorations, polish, all content in | Testers play |
@@ -269,7 +269,7 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 
 ## 14. What is planned before the first code
 
-**No code of the game before this list is done and the designer says go** (3856); how that starts: [v6-go.md](../v6-go.md) (4079). *The list is Claude's.* **The whole plan on one page, for the designer (31 December 2026):** https://claude.ai/artifact/9ABymdigqLAq1HvsQuwrR3
+**No code of the game before this list is done and the designer says go** (3856); how that starts: [v6-go.md](../v6-go.md) (4079). *The list is Claude's.* **The whole plan on one page, for the designer (31 December 2026):** https://claude.ai/artifact/DeBPrvFs9L7QUoW5TSDT6U
 
 | | Plan | It answers | Where |
 |---|---|---|---|

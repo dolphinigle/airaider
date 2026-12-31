@@ -23,9 +23,9 @@ A place holds one merc or two thralls. Free halves are worked out.
 
 | Command | Refused when | Back |
 |---|---|---|
-| `GiveVacation(unit, place)`, or `inPlaceOf` somebody | the building doesn't stand; not idle; a thrall without *Thralls Welcome*; the place is full and nobody is named to go; a merc into half a place | swap again |
+| `GiveVacation(unit, place)`, or `inPlaceOf` somebody: a merc in place of a thrall sends both thralls of that place out | the building doesn't stand; not idle; a thrall without *Thralls Welcome*; the place is full and nobody is named to go; a merc into half a place | swap again |
 
-Free, at once. Whoever is swapped out stays idle, and keeps their weeks.
+Free, at once. Whoever is swapped out stays idle, and keeps their weeks. Any other row for that place goes, also of somebody who has a job now *(Claude's)*.
 
 ## 4. Calls
 
@@ -52,7 +52,7 @@ None. **Gives** Units' `Growth` *times* 0 to whoever is on vacation.
 
 `Places`: who is in each place **now**. First everybody with a row in `Place` who is still idle; then the free places go to the others who are idle: the longest first, equal the lower number, thralls only with *Thralls Welcome*; a thrall takes an open half before a whole place; a merc who finds only a half is passed over. The same function shows it while planning and is written down at the week's end, so what is seen is what comes.
 
-Somebody who gets a job loses the place in this list at once; is the job taken away again before End week, they have it back.
+Somebody who gets a job loses the place in this list at once; is the job taken away again before End week, they have it back, unless it was given to somebody else by hand. *Test:* Ann has place 2 and gets a job; Bob is given place 2; Ann loses the job: Bob keeps it.
 
 ## 8. In the week
 

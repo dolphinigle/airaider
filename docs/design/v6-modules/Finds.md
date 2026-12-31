@@ -78,7 +78,7 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | `Opened` | the finds, in the order to show them, with everything on each card (rule 21) |
 | `ChestOpened` | its contents |
 | `RareFound` | who or what, star; rule 22 |
-| `UnitHired`, `UnitCaptured`, `UnitTurnedAway`, `UnitTiredOfWaiting` | unit |
+| `UnitHired`, `UnitCaptured`, `UnitTurnedAway`, `UnitTiredOfWaiting` | unit; the first two also who brought them: the Recruiter, or the squad |
 | `LootGiven` | list, from |
 
 **Hears:** nothing it must act on. Finds is always called.
@@ -174,12 +174,12 @@ Inside a word, between it and its plusses, by the base chances (`P.loot.base`: C
 
 21. **At most five at once.** Order of the show: everything under 4★ together, then each 4★, then each 5★. A single card can be opened alone. (2356, 2956; concept-art.md) The order comes with the fact, so both games show the same.
 22. **Rare enough for a big moment:** a find of 2★ or more when it comes home; a person or relic of 4★ or more when opened. (`P.finds`)
-23. **A relic is simply ours** when opened. A recruit or captive goes to `Waiting`. **Nothing is decided at the opening.** A captive says one line, on the reveal and again on Who stays (3847, 3902): by the disposition they would have as a thrall, their main skill or fighting style, and sex; with its expression. [Units.md](Units.md) has the rule, E-0756 the 2,760 lines. *Which one it is stands with the unit; Finds only says that it is the moment.*
+23. **A relic is simply ours** when opened. A recruit or captive goes to `Waiting`. **Nothing is decided at the opening.** A captive says one line, on the reveal and again on Who stays (3847, 3902): by the disposition they would have as a thrall, their main skill or fighting style, and sex; with its expression. [Units.md](Units.md) has the rule, E-0756 the 2,668 lines. *Which one it is stands with the unit; Finds only says that it is the moment.*
 24. **The card shows** star, leans with their chance, and where it comes from; never a level. (2957, 2685)
 
 **Who stays**
 
-25. **They wait three weeks:** the week they were opened and two more. (`P.roster.metWeeks`) *Test:* opened in week 10: they go at the end of week 12.
+25. **They wait three weeks:** the week they were opened and two more. (`P.roster.metWeeks`) *Test:* opened in week 10: they go at the end of week 12. Units keeps who they were (4233).
 26. **Dismissed or let go: they leave when the week ends,** and until then it can be undone. (2197)
 27. **A unit not taken in counts for nothing:** no bed, no manpower, no food, no Prestige, no relations. *Test:* the forecast is the same before and after opening a recruit.
 

@@ -2,7 +2,7 @@
 
 > Written by `experiments/E-0696-*/doc.py` from its `paths.py`: change that file and run it again, never this page.
 
-**Status: ACCEPTED (2026-12-27, D-1103 point 3058; the designer: "it looks fine now").** For v6, Early Access (FT-132). **The words are accepted too (point 3088, E-0701).** The menu is called "Goals" (3077). How it looks: [concept-art.md](concept-art.md); to click: https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv. They stand in place of a tutorial, and pay points for making your own character; the 106 achievements are a list of their own (3723).
+**Status: ACCEPTED (2026-12-27, D-1103 point 3058; the designer: "it looks fine now").** For v6, Early Access (FT-132). **The words are accepted too (point 3088, E-0701).** The menu is called "Goals" (3077). How it looks: [concept-art.md](concept-art.md); to click: https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv. They stand in place of a tutorial, and pay points for making your own character; the 107 achievements are a list of their own (3723).
 
 ## The rules
 

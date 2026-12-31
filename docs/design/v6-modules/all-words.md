@@ -172,8 +172,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Work | `JobLeft`, `ToggleStarved`, `TileStarved`, `DutyBegan`, `DutyEnded` | the screens only |
 | Work | `TreatmentUnpaid` | Records |
 | Vacation | `WasOnVacation` | Records |
-| Retirement | `UnitCalledBack` | Records |
-| Retirement | `CalledOff`, `ContactCut` | the screens only |
+| Retirement | `UnitCalledBack`, `CalledOff`, `ContactCut` | the screens only |
 | Items | `ItemGained` | Prestige |
 | Items | `ItemUsed` | Epithets, Records |
 | Items | `ItemSold` | the screens only |
@@ -188,7 +187,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Captives | `CaptiveTrained`, `ThrallMade` | Records |
 | Captives | `Recovered`, `SentToPens` | Records |
 | Captives | `CaptiveTrainedSome` | the screens only |
-| Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildLost`, `CloseTo` | Records |
+| Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildBorn`, `ChildLost`, `CloseTo` | Records |
 | Relations | `WeddingDue`, `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
 | Finds | `Opened`, `ChestOpened`, `RareFound`, `UnitHired`, `UnitCaptured` | Records |
 | Finds | `FindCame`, `FirstFind`, `UnitTurnedAway`, `LootGiven` | the screens only |
