@@ -254,7 +254,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 
 **The avatar is never in a romance by itself** (4001, FT-182; [family.md](../family.md) "The player's own marriage"): 0 in the roll above, never "made up", engaged or wed by the week, and `BecomeTied` lovers refuses them. Only the player's Propose sets it, straight from none to married: never lovers or engaged. That couple is left out of "Trouble and break-up" below, at any opinion; it ends only when the spouse leaves the company. The Love Interest and the spouse are 0 for everybody else. *Test:* 350 weeks without Propose, many seeds: the avatar's `Romance` is none in every week.
 
-**Orientation** is a trait of the unit; Units rolls and keeps it. Straight 90, bisexual 5, gay 4, asexual 1 in a hundred (437). The player chooses None, Fewer, Default, More or Lots for each (3739); a change counts only for people who come later (3847). The steps stand in Units' `PeopleSettings`.
+**Orientation** is a trait of the unit; Units rolls and keeps it. Straight 90, bisexual 5, gay 4, asexual 1 in a hundred (437). The player chooses one of seven steps for each: Almost none, Far fewer, Fewer, Default, More, Lots, Extreme (3739, 4077); a change counts only for people who come later (3847). The steps stand in Units' `PeopleSettings`.
 
 **Trouble and break-up** (448, `P.relations.breakup`)
 
@@ -392,7 +392,7 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 |---|---|---|
 | Shown only as a row on the card | The whole list, on the unit's page or a popup of it | 3845 |
 | A merc and a thrall may marry | Only two mercs may; a merc and a thrall can be lovers | 4008 |
-| Orientation has fixed shares | Five steps for each, in the settings | 436, 3739, 3847 |
+| Orientation has fixed shares | Seven steps for each, in the settings | 436, 3739, 3847, 4077 |
 | Married by the week's step, a notice in the paper | Married by an event of the queue, the same for mercs and the player | 4007, 4011 |
 | The avatar falls in love like anybody | Only by the player's Propose | 4001, 4006 |
 | No children | Pregnancy, birth, first birthday, return | 3997 to 4013 |
