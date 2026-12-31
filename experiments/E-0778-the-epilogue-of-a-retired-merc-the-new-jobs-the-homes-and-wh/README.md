@@ -30,3 +30,9 @@ Page: https://claude.ai/artifact/GVKWLFLFSLYjczu3BtQpkU (slug `7d6d4f5d-33f5-48e
 ## Next
 
 The two lists are final (4185). Three letters by hand, `letters.txt`: the tone is accepted (4187). **Now: the table of who gets which life,** `lives.py` (each call holds every archetype's whole entry), into `lives/`. **The table is made: 39,690 lives, none missing, none outside the lists;** Claude answers for it that they make sense (4193). **Now: a concept for each life (4194), `concepts.py`,** all archetypes being written (`concepts.py all`, log `raw/concepts/all.log`; what is there is skipped, so start it again after a stop). About 14 plain words each, most purely ordinary, one in ten with a turn (4207, 4211), and the pose of the sprite (4204). Dropped on the way: finished little stories with clever details (`raw/concepts/try1` to `try3`). The first try asked for even counts and for a man and a woman to differ, and gave a gentle giant an executioner's post; now "it suits who they are" comes before everything, they may share jobs, and every part has 8 jobs or more to choose from. Then the plan in [epilogue.md](../../docs/design/epilogue.md), "The plan": nothing is written before their go.
+
+**Next, in this order (31 December, evening):**
+1. When `concepts.py all` has ended: every archetype there, none missing; the lines about young people or animals mended by hand; the jobs that do not suit (smuggler for the saints and the honor-bound man); a sample of about 100 read against the entries.
+2. A few whole letters by the real writer, from the concepts: the archetype's whole entry in the prompt (asserted), a retired MERCENARY (4188 to 4190), plain, `letters.txt` as the accepted tone (4187). Shown to the designer before any more is written.
+3. The mock of the epilogue's screen: offered to the designer, not answered yet. Mock first, then painted whole.
+
