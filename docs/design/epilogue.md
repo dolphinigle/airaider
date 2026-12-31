@@ -505,7 +505,7 @@
 | 7 | What I do now | a row of table 4, written from its concept | 39,690 | **being written** (E-0778 `bulk.py`, 4224) |
 | 8 | Memories of your fort | archetype, gender, kind of memory, version | 30,240 | **being written** (E-0778 `bulk.py`, 4224) |
 | 9 | **Newspaper titles** (the designer, 4212) | a job, five general titles: "{name} Retires and Takes Up Farming" | 1,310 | **written** (E-0778 `titles.py`, `titles.txt`), **accepted** (4221) |
-| 9b | Newspaper titles for coming back (4221) | a job they leave, five general titles: "{name} Leaves the Farm and Rejoins the Company" | 1,310 | written (`titles-back.txt`) |
+| 9b | Newspaper titles for coming back (4221) | a job they leave, five general titles: "{name} Leaves the Farm and Rejoins the Company" | 1,310 | **written** (`titles-back.txt`), **accepted** (4250) |
 | 9c | Merc comments on retiring and coming back (4222, 4245): six moments | archetype, gender, moment: three lines | about 6,500 | **being written** (E-0684, group `retire`) |
 | 10 | Home pictures: what each shows | a home, one picture for the event and the Mail Room (4203) | 43 | **written** ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md)); drawn from 6 January 2027 |
 | 11 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
