@@ -15,7 +15,6 @@ Left:
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
-| A10 | **Popups** ([popups.md](design/popups.md)): every popup and all eleven wood carvings accepted (points 4124 to 4137), in the mock https://claude.ai/artifact/4hsse3ustefb9sGWib29af (E-0774); **the 36 enemy type icons are drawn** (E-0774 `types/`) | the designer's look at the icons |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
@@ -66,7 +65,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 **For the implementor: start with the architecture, not with a screen or an effect** (the designer, pt 3800). *The steps are Claude's, from the records they name.*
 
-0. **Before the go: plan again with the features settled after the plan** (pt 4133), once A10 is accepted: [v6-work.md](design/v6-work.md) section 1a.
+0. **Before the go: plan again with the features settled after the plan** (pt 4133); the popups it waited for are done (pt 4140): [v6-work.md](design/v6-work.md) section 1a.
 1. **Read [v6-build.md](design/v6-build.md)** (approved, pt 3848): the parts, how nothing lags, the data, the checks, the order of the seven steps. It rests on [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) and [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md). Then [v6-rules.md](design/v6-rules.md) (the rules) and [concept-art.md](design/concept-art.md) (the screens).
 2. **Read [v6-foundations.md](design/v6-foundations.md)** (pt 3849): the modules, the classes, the shared languages, how a new thing is added. **Build the core first** (step 2), with its lag test; the biggest possible fort comes with step 3. **No vertical slice** (the designer, pt 3842).
 3. **Then the rows below, one system at a time,** in its order; the AI server beside them, since the AI is in on release day (pt 3842). The effects (C42) are one system like the others: [particles.md](design/particles.md) section 7.

@@ -17,10 +17,10 @@
 
 ## 1a. Before the go: 2.0, plan again
 
-**The designer, 31 December 2026 (4133): "add a key step before go to re-plan based on the new features."** The plan was finished that day, and more was settled after it. Rules and module pages were mostly brought up to date each time; the tasks here were not. **It begins when the popups are accepted (v6-todo A10) and writes no code.** *How it is done is Claude's:*
+**The designer, 31 December 2026 (4133): "add a key step before go to re-plan based on the new features."** The plan was finished that day, and more was settled after it. Rules and module pages were mostly brought up to date each time; the tasks here were not. **The popups it waited for are accepted (4140), so it can begin; it writes no code.** *How it is done is Claude's:*
 
 1. **List what is new:** every point of D-1103 from 4075 on, and every row of v6-todo.md without a task here. Known so far:
-   - **the popups** ([popups.md](popups.md)): about twenty kinds and their wood carvings; only a good's popup has a task (3.17);
+   - **the popups** ([popups.md](popups.md)): 23 kinds, their eleven wood carvings, the 36 enemy types' icons, and which press opens the page at once (4137); only a good's popup has a task (3.17);
    - **converting a captive in one week, then recovering** (4088 to 4099), its lists and rows (4117, 4119), its goals, epithet and recovery events (4096 to 4122);
    - **each background and personality trait helps in one building** (4102), and the traits' share in the efficiency table with the new prices of gold levels (4105, 4109);
    - **the dates** joined, converted, enthralled, captive since; captives newest first (4127);

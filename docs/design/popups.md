@@ -1,6 +1,8 @@
 # Popups: the core document
 
-**Every thing in v6 that opens a popup when it is pressed, what stands on each, and the one look they share.** Asked for by the designer (D-1103 point 4121: "pls create a core popup document explainng what are all things we want cliabkle"). **The list is accepted** (point 4124: "the rest are good"), and so are the popups of the mock.
+**Every thing in v6 that opens a popup when it is pressed, what stands on each, and the one look they share.** Asked for by the designer (D-1103 point 4121: "pls create a core popup document explainng what are all things we want cliabkle"). **All of it is accepted** (points 4124 to 4140): the list, the popups of the mock, the eleven carvings and the 36 enemy type icons.
+
+**The pictures,** should the mock be gone: `docs/img/concept-art/popup-guide/` (trait, attribute, skill, kind of damage, building, enemy, enemy type), `popup-strips/` (carvings), `enemy-type-icons/` (one file a type).
 
 **To click:** [the popups](https://claude.ai/artifact/4hsse3ustefb9sGWib29af) (trait, attribute, skill, person; code in [E-0774](../../experiments/E-0774-a-trait-s-popup-for-v6-what-a-trait-does-where-it-helps-and-/README.md) `mock/`) and [a good](https://claude.ai/artifact/EXhuc9FJegHpeyQ9E2k7Fj) (E-0731).
 
@@ -47,8 +49,8 @@
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
 | **A merc, thrall or captive,** where a face only speaks or is listed: comments in the paper and the report, stories, Relations, Calendar, "who has it" in a popup, a goal, a squad in the news | everybody | **the first page of their own page, the same screen, nearly full size** (4128), with the total of Morale or Terror but not what makes it. Button: their page | laurel, chain or bars in their rarity's colour | have |
-| **An enemy,** in a fight, on a quest's notice, in the news | 36 kinds, 20 classes | **like a person's, nearly full screen** (4132): its splash with name, level, kind, class, elite or boss; on the paper its figure, HP, damage, place in the line, ability, changes of its attack; what it is weak to and what it resists; the quest's mods; a line about its kind | enemy | have |
-| **An enemy type** ("Zombies"): its icon at each fight on a quest's route, on an enemy's popup, in a kind of damage's | 36, **the nine peoples of the factions too, apart from the faction** (4135) | what it is weak to and what it resists; the classes most of them fight as; who of ours deals the damage it is weak to, sorted and marked as for a kind of damage | enemy | have |
+| **An enemy,** in a fight, on a quest's notice, in the news | 36 kinds, 20 classes | **like a person's, nearly full screen** (4132): its splash with name, level, kind, class, elite or boss; on the paper its figure, HP, damage, place in the line, ability, changes of its attack; what it is weak to and what it resists; the quest's mods; a line about its kind. **Its type's icon and name, under its own name, open the enemy type's popup** (4140) | enemy | have |
+| **An enemy type** ("Zombies"): its icon at each fight on a quest's route, on an enemy's popup, in a kind of damage's | 36, **the nine peoples of the factions too, apart from the faction** (4135) | what it is weak to and what it resists; the classes most of them fight as; who of ours deals the damage it is weak to, sorted and marked as for a kind of damage. Icons: `enemy-type-icons/`, a head each, never the faction's emblem | enemy | have |
 
 ### What a person is
 
