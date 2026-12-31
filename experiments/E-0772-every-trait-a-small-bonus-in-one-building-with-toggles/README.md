@@ -16,26 +16,26 @@ The designer, 2026-12-31: "i think we should give each trait a minor bonus effec
 
 ## Setup
 
-- `traits.py`: the one source. The 32 buildings with toggles (points 2562, 2564: the Thrall Exercise Yard is left out, as for relics) and 68 traits (115 at first; race and fighting style are out by point 4090, body traits by 4097), each with its building, why, and what it does today.
+- `traits.py`: the one source. The 32 buildings with toggles (points 2562, 2564: the Thrall Exercise Yard is left out, as for relics) and 62 traits (115 at first; race and fighting style are out by point 4090, body traits by 4097, moods and marks by 4102), each with its building, why, and what it does today.
 - The bonus is on the holder's own work (`UnitWork`, as a relic's building effect and Diligent), bonuses add up, mercs and thralls alike. *Claude's.*
-- Without one: race, fighting style (4090), body traits (4097), orientation, the avatar trait. Body type is no trait (3938).
+- Without one: race, fighting style (4090), body traits (4097), moods and marks (4102), orientation, the avatar trait. Body type is no trait (3938).
 - A personality trait that raises an attribute stands in a building whose job uses it (point 4092), and the 24 stand in 24 different buildings of the 32 (4098, not only production as 4097 said); `traits.py` checks both.
 - `python3 -B sim.py 200000` (about 20 s, seed 7): people rolled by [Units.md](../../docs/design/v6-modules/Units.md) part 10, backgrounds from [backgrounds.md](../../docs/design/backgrounds.md) -> `stats.json`. The four fighting skills evenly.
 - `python3 -B page.py` -> `page/index.html`; `node look.mjs` through E-0674 `heavy.sh`. Page: https://claude.ai/artifact/63HspHNw9PmhqRKzogqM1b
 
 ## Result
 
-- 32 of 32 buildings, by 2 or 3 traits each: 30 by a background and a trait of personality, mood or mark (some two backgrounds), the Quarry and the Scribe's Room by two backgrounds.
-- 69% of people have a bonus in a building they have the skill for. Of those with the skill for a building 16% have one there: from 9% (Dock) to 28% (Alchemy Lab), most 13 to 16%.
-- Average +1.7% work (production buildings 1.6, the others 1.7); the best fitting of three people +4.1%; +20% or more: 0.6%.
+- 32 of 32 buildings, by 1 to 3 traits each; every one by a background, 24 by a personality trait.
+- 58% of people have a bonus in a building they have the skill for. Of those with the skill for a building 12% have one there: from 2% (Training Hall, Weapon Room) to 28% (Alchemy Lab), most 13 to 16%.
+- Average +1.2% work (production buildings +1.5%); the best fitting of three people +3.6% (+3.8%); +20% or more: 0.4%.
 - The first round, with race and style: 81%, 23%, +2.5%, +5.9%.
 
 ## Verdict
 
-Waits for the designer.
+**ACCEPTED: the matches** (point 4102: "the rest good"). They stand in Units.md part 9. The efficiency table waits.
 
 ## Next
 
-**Asked, waits:** where the average +2.5% comes from in balance.md's split (R17). Proposed: a trait's +10% counts as efficiency points of the worker's share, as a toggle; 2.5 points at every level; at Lv 21 out of the gold levels (50 to 47.5), at Lv 1 to 16 the targets rise to 2.5 / 12.5 / 52.5 / 117.5 (as point 1348 did); R21 ("traits should not be in the table") changes for these.
+**Ruled (point 4105):** traits 1 / 2 / 3 / 4 / 5% in the split, gold levels 40 and relics 40 at Lv 21. **Waits: the gold levels' prices** (300 / 600 / 900 / 1,200, then 2,000 + 20 Prestige, doubling). `trial.json`: the core table today and with these numbers, from a copy of `tools/balance` with EFF, RELICS, RELIC_SHARE, GOLD_LEVELS and GOLD_LEVEL_GOLD changed. On the yes: the tunables with a TRAITS source in the split (`derive.mjs`, `rules.mjs` R2, R16, R17, R20, R21, R72), `--doc`, the rules' text, Fort.md, Prestige.md, v6-rules.md ("from the sixth on" becomes the fifth); the relics' sizes. The +10% is a share of the person's own work.
 
-On a yes: a point in D-1103, the trait table in Units.md, "a background does nothing" there and in mercs.md and backgrounds.md, v6-rules.md; the balance paper takes the +2 to 5%.
+The page's second tab shows the efficiency table, the proposal and the core balancing table, read from balance.md.

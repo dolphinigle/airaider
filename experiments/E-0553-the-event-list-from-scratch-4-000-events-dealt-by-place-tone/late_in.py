@@ -15,3 +15,12 @@ def put_in():
             if e['id'] == a['id']: e['avatar_cards'] = [{**{q: v for q, v in c.items() if q != 'avatar'}, 'new': 1} for c in a['cards']]; k += 1
         open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L)
     assert k == 1, k; print('first-win stories in:', n, '; stories for the avatar in:', len(a['cards']))
+    captives()
+def captives():  # a captive is converted in one week (D-1103 point 4099, v6-todo B59): Count to Ten mended, Already Friends new; its four have no picture yet (`new`)
+    D = json.load(open('table/extra/captives.json')); p = 'table/final/four.jsonl'; L = [json.loads(l) for l in open(p)]; E = {e['id']: e for e in L}; F = D['fix']; b = E[F['id']]; first = b['needs'].split(': ')[0]
+    b['needs'] = f"{first}: {F['deed']}"
+    for c in b['cards']: c.update(F['cards'][str(c['v'])])
+    for x in D['new']:
+        if x['id'] in E: continue
+        L.append({**b, 'id': x['id'], 'src': f"epithet/{x['thing']}|merc", 'thing': x['thing'], 'needs': f"{first}: {x['deed']}", 'when': [{**w, 'is': x['thing']} if w['t'] == 'epithet' else w for w in b['when']], 'cards': [{**c, 'new': 1} for c in x['cards']]})
+    open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L); print('Count to Ten mended; new epithet events:', len(D['new']))

@@ -21,8 +21,6 @@ def person():
     else: bg=pick([(b,4 if k>1 else 1) for b,k in fit.items() if k])
     P=[('Background',bg)]
     P+=[('Personality',R.choice(p)) for p in R.sample(PAIRS,pick([(1,25),(2,50),(3,25)]))]
-    if R.random()<.4: P.append(('Mark',R.choice(group('Mark'))))
-    if R.random()<.3: P.append(('Mood',R.choice(group('Mood'))))
     return S,P
 hits=collections.defaultdict(list); usable=[]; total=[]; noBG=collections.defaultdict(list); have=collections.Counter()
 for _ in range(N):

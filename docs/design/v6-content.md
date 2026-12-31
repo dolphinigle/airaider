@@ -166,12 +166,13 @@ Rows as the converter writes them, from today's data. `…` = left out here.
 ```json
 {"key": "brave", "kind": "personality", "opposite": "craven",
  "bonuses": [{"stat": "BornAttribute", "of": "strength", "plus": 100},
-             {"stat": "BornAttribute", "of": "dexterity", "plus": -100}]}
+             {"stat": "BornAttribute", "of": "dexterity", "plus": -100},
+             {"stat": "UnitWork", "in": "colosseum", "share": 10000}]}
 {"key": "temperate", "kind": "personality", "opposite": "greedy",
  "bonuses": [{"stat": "Wage", "share": -20000}, {"stat": "QuestGold", "whom": "their-squad", "share": -5000}]}
 ```
 
-One file for the kinds `people`, `body`, `looks`, `mark`, `personality`, `mood`, `orientation`. A background is a file of its own. **Body type is no trait** (3938): it is a field of the look, and `HasTrait` may ask for it ([Units.md](v6-modules/Units.md)). Handsome and Beautiful are one key with a word for a man and a woman.
+One file for the kinds `people`, `body`, `looks`, `mark`, `personality`, `mood`, `orientation`. A background is a file of its own; it has the same `bonuses`. Each background and personality trait has one `UnitWork` row, +10% in its building (4102; [Units.md](v6-modules/Units.md) part 9). **Body type is no trait** (3938): it is a field of the look, and `HasTrait` may ask for it ([Units.md](v6-modules/Units.md)). Handsome and Beautiful are one key with a word for a man and a woman.
 
 ### A relic effect, and a relic
 

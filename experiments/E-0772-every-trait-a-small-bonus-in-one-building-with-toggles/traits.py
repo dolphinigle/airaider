@@ -1,4 +1,4 @@
-"""Every trait of v6 and the one building where it gives +10% of its holder's own work (first suggestion, 2026-12-31). One source for sim.py and page.py."""
+"""Every trait of v6 and the one building where it gives +10% of its holder's own work (accepted 2026-12-31, D-1103). One source for sim.py and page.py."""
 # key: v6 first name, later name, worker, skill
 B = {'library':('Reading Room','Library','Librarian','Lore'),'arena':('Arena','Colosseum','Gladiator','Melee'),'parlor':('Parlor','Salon','Courtier','Roguery'),
 'range':('Archery Range','Tournament Grounds','Marksman','Ranged'),'museum':('Exhibit Room','Museum','Archaeologist','Mining'),'garden':('Garden','Crystal Garden','Gardener','Nature'),
@@ -38,16 +38,8 @@ Honest|envoy|Factions can trust what they say.|CHA +1, DEX −1
 Deceitful|sewing|Hides every bad seam.|DEX +1, CHA −1
 Temperate|brew|Doesn’t drink the stock.|wage −20%, squad’s quest gold −5%
 Greedy|museum|Can smell buried treasure.|wage +20%, squad’s quest gold +5%
-Diligent|armory|Oils every blade, every day.|+10% work everywhere, Morale −1
+Diligent|quarry|Still digging when everybody else has stopped.|+10% work everywhere, Morale −1
 Lazy|pasture|The animals do most of the work.|−10% work everywhere, Morale +1''')
-g('Mood','''
-Depressive|smithy|The hammer drowns out everything else.|Morale −2
-Pessimist|wood|Measures everything three times.|Morale −1
-Optimist|hunter|Sure that something is in the next trap.|Morale +1
-Sanguine|shrine|Gives everybody hope.|Morale +2''')
-g('Mark','''
-Sharp-eyed|range|Sees the target better than anybody.|critical hits +5%
-Scarred|train|Every scar is a lesson.|nothing''')
 g('Background','''
 Soldier|guard|Stood guard for years.
 Officer|obey|Used to being obeyed.
@@ -68,7 +60,7 @@ Laborer|yard|This is their trade.
 Freed Thrall|quarry|Swung a pick for years, now for themselves.
 Smith|smithy|This is their trade.
 Craftsman|wood|This is their trade.
-Engineer|quarry|Knows how to hold up a tunnel.
+Engineer|wood|Builds anything from a drawing.
 Tailor|sewing|This is their trade.
 Cook|cook|This is their trade.
 Attendant|sewing|Mended the whole household’s clothes.
@@ -85,9 +77,9 @@ Shaman|garden|Talks to the plants.
 Noble|guild|Born to run a great hall.
 Official|scribe|Has filled in every form there is.
 Courtier|parlor|This is their trade.
-Entertainer|pens|Teaches the animals tricks.
+Entertainer|studio|Knows what people like to look at.
 Artist|studio|This is their trade.''')
-NONE = [('Body','Strong, Weak, Tough, Frail, Nimble, Clumsy, Clever, Dim, Handsome or Beautiful, Ugly, Tall, Short','Your call.'),('Race','Northern, Western, Eastern and Southern human, wolfkin, catfolk, elf, dragonkin, orc','Your call.'),('Fighting style','All 26, such as Polearm, Bow, Fire, Holy','Your call.'),('Orientation','Straight, Bisexual, Gay, Asexual','Who somebody loves shouldn’t make them better at a job.'),('The avatar','Your own merc','Has +2 Morale already, and gets the bonuses of all their other traits.')]
+NONE = [('Mood','Depressive, Pessimist, Optimist, Sanguine','Your call.'),('Mark','Sharp-eyed, Scarred','Your call.'),('Body','Strong, Weak, Tough, Frail, Nimble, Clumsy, Clever, Dim, Handsome or Beautiful, Ugly, Tall, Short','Your call.'),('Race','Northern, Western, Eastern and Southern human, wolfkin, catfolk, elf, dragonkin, orc','Your call.'),('Fighting style','All 26, such as Polearm, Bow, Fire, Holy','Your call.'),('Orientation','Straight, Bisexual, Gay, Asexual','Who somebody loves shouldn’t make them better at a job.'),('The avatar','Your own merc','Has +2 Morale already, and gets the bonuses of all their other traits.')]
 FIGHT = ['Melee','Ranged','Magic','Spirit']
 ATTR = {**dict.fromkeys(['Melee','Mining','Intimidation','Smithing'],'STR'),**dict.fromkeys(['Ranged','Crafting','Tailoring','Survival','Roguery'],'DEX'),**dict.fromkeys(['Magic','Lore','Doctor','Alchemy'],'INT'),**dict.fromkeys(['Spirit','Artistry','Negotiation','Leadership','Animal Handling'],'CHA'),**dict.fromkeys(['Nature','Athletics','Cooking'],'CON')}
 PROD = [b for c, ks in CAT if c in ('Gatherers', 'Workshops') for b in ks.split()]
@@ -96,5 +88,5 @@ for g_, t, b, w, now in T:
     if g_ == 'Personality':
         a = ATTR.get(B[b][3]); up = [x[:3] for x in now.split(', ') if x[3:5] == ' +' and x[:3].isupper()]
         assert not up or a in up, (t, B[b][0], a, now)
-for b in B: assert sum(t[2] == b and t[0] == 'Personality' for t in T) <= 1 and sum(t[2] == b for t in T) >= 2, b
+for b in B: assert sum(t[2] == b and t[0] == 'Personality' for t in T) <= 1, b
 for b in B: assert any(t[2] == b and t[0] == 'Background' for t in T), b
