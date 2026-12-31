@@ -35,7 +35,7 @@
 | Done | A unit answers an order | A short speech bubble by its card after it is moved or sent | `drag-guide/06-dropped.jpg` | Shown with dragging a unit (pt 3286, E-0713); one sent on a quest answers the same way (Claude's reading) | App.tsx:318 |
 | Done | Tooltip | The small dark note at the pointer | `screens/quest-3-early-board.jpg` |  | icons.tsx:167 |
 | Needs none | Waiting | "Writing the squad's lines", up to 20 seconds; "Writing next week"; the AI is off or cannot be reached |  | No more concept art needed (pt 3308) | Tray.tsx:48, Report.tsx:639, Run.tsx:396 |
-| Needs none | Icon key | A popup that lists every icon |  | v6's icons say their name when pointed at (Claude's reading) | icons.tsx:217 |
+| Needs none | Icon key | A popup that lists every icon |  | v6's icons say their name when pointed at (pt 4121) | icons.tsx:217 |
 | Needs none | AI log | A table of prompts and answers |  | A developer's tool | ai-log.tsx:23 |
 
 ## The fort

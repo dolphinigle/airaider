@@ -1,4 +1,4 @@
-"""Every trait of v6 with all it does, from the settled rules: Units.md part 9 (attributes, wage, Morale, fights, the building), Relations.md part 10 (getting on, love), Captives.md part 9 (recovering). The flavor lines are Claude's. One source for build.py."""
+"""Every trait of v6 with all it does, from the settled rules: Units.md part 9 (attributes, wage, Morale, fights, the building), Relations.md part 10 (clashing, love). The flavor lines are Claude's. One source for build.py."""
 import glob, sys, os
 H = os.path.dirname(os.path.abspath(__file__)); R = H + '/../../../'
 sys.path.insert(0, glob.glob(R + 'experiments/E-0772*')[0])
@@ -146,9 +146,6 @@ SHIFT.update({'Strong': 'STR +1', 'Weak': 'STR −1', 'Tough': 'CON +1', 'Frail'
 gd = lambda v: 1 if v[0] == '+' else -1
 MOR = dict(Depressive=-10, Pessimist=-5, Optimist=5, Sanguine=10, Diligent=-5, Lazy=5, Avatar=10)
 pc = lambda n: f'+{n}%' if n > 0 else f'−{-n}%'
-WEEKS = dict(Stubborn=(50, 50), Fickle=(-50, -50), Proud=(25, 50), Humble=(-25, -50), Zealous=(25, 25), Cynical=(-25, -25))
-LOST = dict(Lazy=50, Diligent=-50, Deceitful=25, Honest=-25, Reckless=25, Patient=-25)
-MOOD = dict(Wrathful=(50, 25), Calm=(-50, -25), Craven=(25, -50), Brave=(-25, 50), Cruel=(25, 25), Kind=(-25, -25))
 LOOK = {'Handsome': 10, 'Beautiful': 10, 'Very Handsome': 20, 'Very Beautiful': 20, 'Ugly': -10, 'Very Ugly': -20}
 BREAK = dict(Fickle=50, Wrathful=50, Lustful=50, Deceitful=50, Patient=-33, Calm=-33, Honest=-33, Chaste=-33)
 def rows(t):
@@ -157,7 +154,7 @@ def rows(t):
     for s in [x for x in SHIFT.get(t, '').split(', ') if x[:3] in AT]: add('Attributes', 'at-' + s[:3].lower(), AT[s[:3]], '', s[4:], gd(s[4:]))
     if t in ('Diligent', 'Lazy'): v = '+10%' if t == 'Diligent' else '−10%'; add('Work', 'work', 'Every job', '', v, gd(v))
     if t in WHERE: b, why = WHERE[t]; add('Work', 'b-' + b, W.B[b][0], '' if why == 'This is their trade.' else why, '+10%', 1, 'b')
-    if t in MOR: add('Morale and gold', 'morale', 'Morale', 'of what their next level needs', pc(MOR[t]), gd(pc(MOR[t])))
+    if t in MOR: add('Morale and gold', 'morale', 'Morale', '', pc(MOR[t]), gd(pc(MOR[t])))
     if t == 'Temperate': add('Morale and gold', 'wage', 'Wage', '', '−20%', 1); add('Morale and gold', 'gold', 'Gold from quests', 'for the whole squad', '−5%', -1)
     if t == 'Greedy': add('Morale and gold', 'wage', 'Wage', '', '+20%', -1); add('Morale and gold', 'gold', 'Gold from quests', 'for the whole squad', '+5%', 1)
     if t == 'Avatar': add('Morale and gold', 'wage', 'Wage', '', 'none', 1); add('In the company', 'merc', 'Never leaves', 'and can’t be sent away', '', 0); add('In the company', 'lovers', 'Marries only when you say so', '', '', 0)
@@ -174,12 +171,7 @@ def rows(t):
     if t == 'Asexual': add('With others', 'lovers', 'Falls in love', '', '⅒ as often', 0)
     if t in ('Straight', 'Gay', 'Bisexual'): add('With others', 'lovers', 'Falls in love with', '', {'Straight': 'the other sex', 'Gay': 'their own sex', 'Bisexual': 'women and men'}[t], 0)
     if t in BREAK: add('With others', 'broke', 'Breaks up', '', f'{abs(BREAK[t])}% ' + ('more' if BREAK[t] > 0 else 'less') + ' often', -gd(pc(BREAK[t])))
-    if k == 'Personality': add('With others', 'friends', 'Gets on with', '', '', 0, 't', t); add('With others', 'rivals', 'Clashes with', '', '', 0, 't', OPP[t])
-    if k in ('Background', 'People'): add('With others', 'friends', 'Gets on a little better with', '', '', 0, 't', t)
-    two = lambda a, b: [[pc(a), -gd(pc(a))], [pc(b), -gd(pc(b))]]
-    if t in WEEKS: add('Won over or made a thrall', 'weeks', 'Weeks to recover', '', two(*WEEKS[t]), 0, '2')
-    if t in LOST: add('Won over or made a thrall', 'work', 'Work lost', 'at first', two(LOST[t], LOST[t]), 0, '2')
-    if t in MOOD: add('Won over or made a thrall', 'morale', 'Morale or Terror lost', 'at first', two(*MOOD[t]), 0, '2')
+    if k == 'Personality': add('With others', 'rivals', 'Clashes with', '', '', 0, 't', OPP[t])
     return o
 ALL = {t: dict(k=KIND[t], f=F[t], b=WHERE[t][0] if t in WHERE else '', o=OPP.get(t, ''), R=rows(t)) for t in KIND}
 if __name__ == '__main__':

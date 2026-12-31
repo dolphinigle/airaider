@@ -15,7 +15,7 @@ Left:
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
-| A10 | **A trait's popup:** press any trait anywhere and it opens, as a good's does ([A good's popup](design/concept-art.md#a-goods-popup-notes-for-the-v6-implementor)). *Claude's, on it:* what the trait is, what it changes (attribute, wage, Morale), the building where it gives +10% work, its opposite, who in the company has it | mock waits for the designer: https://claude.ai/artifact/4hsse3ustefb9sGWib29af (E-0774; pt 4104) |
+| A10 | **Popups** ([popups.md](design/popups.md): the whole list, one look): a trait's, an attribute's, a skill's, a person's are in the mock https://claude.ai/artifact/4hsse3ustefb9sGWib29af (E-0774); **twelve wood carvings to draw** (its last table) | waits for the designer (pts 4104, 4121): the mock, and yes to the carvings |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
