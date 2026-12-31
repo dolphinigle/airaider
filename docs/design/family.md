@@ -24,7 +24,7 @@
 - **Only two mercs can marry** (4008, the designer: "marriage is mercs only, cannot merc x thrall or thrall x thrall"). A merc and a thrall may be lovers and no more; two thralls have no romance.
 - **Same-sex couples have no children, for now** (the designer). Thralls and captives have none (*Claude's*).
 - **Quests** (*Claude's*): she works on as always, and stays off quests in the last 3 weeks.
-- **If a parent leaves the company** (*Claude's*): a pregnant merc who leaves takes the pregnancy with her. A child who was sent away still comes home to the parent who is here, divorced or not; with both gone, nobody comes.
+- **If a parent leaves the company before the first birthday, the birth or the birthday is cancelled** (the designer, point 4064: "if parent gone the birth/birthday is cancelled"), and with it the child (*Claude's reading*): nobody returns later. *Claude's:* a child who was sent away already still comes home to the parent who is here, divorced or not; with both gone, nobody comes.
 
 ### Where each people sends its children (*Claude's proposal*)
 
@@ -122,8 +122,7 @@ The designer (4032, 4033): "the baby is ROLLED on birth and has to be stored som
 
 | When | What happens | What is stored, and where |
 |---|---|---|
-| **The pregnancy is shown** | What each parent passes on is copied: people, attributes, skills with stars, traits, family name. The father may leave before the birth, and nothing would be left to roll from | `FromMother`, `FromFather` in the couple's row of Relations' `Children` |
-| **Birth** | **The one roll:** gender, people, every attribute's coin, every 50% lean of a skill or trait, the name. What came through goes on **the child's ticket**; the copies of the parents are thrown away | `Ticket` in the same row. In `Kin`, the family tree: a person with name, gender, people, mother and father, and so brother, half-sister, grandchild, niece, cousin of everybody it follows for |
+| **Birth** | **The one roll:** gender, people, every attribute's coin, every 50% lean of a skill or trait, the name. What came through goes on **the child's ticket**. Both parents are here, or there is no birth | `Ticket` in the same row. In `Kin`, the family tree: a person with name, gender, people, mother and father, and so brother, half-sister, grandchild, niece, cousin of everybody it follows for |
 | **First birthday, the years away** | Nothing is rolled again. No unit exists: no bed, no wage, in no list or count | the same row, the next week |
 | **Return** | Units makes the merc as from a recruit's ticket, **each thing on it at 100%:** that gender, people, attributes, skills at those stars, traits. Only what the ticket leaves open is rolled as for anybody: the other skills and traits, background, archetypes, look, voice, life story | a unit; their person in `Kin` gets the unit's id, so every tie of the tree holds from the first day. The row in `Children` goes |
 

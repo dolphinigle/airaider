@@ -120,7 +120,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 | 7.4 | **Drawing and voices** (S5: part 7, D, E, F): Character whole, AI credit | a look drawn, kept, thrown away, saved; a voice too |
 | 7.5 | **Weather, seasons, night, ships and birds (C21); decorations with their converter and Decorate (C41); animations (C12)** | beside their notes; no lag |
 | 7.6 | **Balance** (v6-todo C25) | [balance.md](balance.md)'s own proofs |
-| 7.7 | **All content in:** what was still growing (converters run once more), the gaps B43, B47 and B48, every finished picture in its pack (C28), last words of the screens | the check is green, no yellow without a reason |
+| 7.7 | **All content in:** what was still growing (converters run once more), the gap B48, every finished picture in its pack (C28), last words of the screens | the check is green, no yellow without a reason |
 | 7.8 | **Older saves open; packs as Steam wants them** | a save of an older build; one changed picture sends under 5 MB |
 | 7.9 | **Steam** (S6: part 7, G; C31, C32)**:** account, sign-in, payment, page, trailer, demo, the questions on AI and age, terms and privacy policy | a real purchase of our own |
 | 7.10 | **Testers play** | the designer says it is good |

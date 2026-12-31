@@ -46,7 +46,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Only two mercs can marry. A merc and a thrall can be lovers, two thralls never.** *v5: A merc and a thrall could marry.* (4007, 4008)
 - **Nobody is ever a couple with their own family, step-family, or a child they knew as a baby.** One check for everything: the week, the events, the buttons, the AI. (3998, 4001)
 - **The player’s own character is never in a romance the player did not choose.** The player names a merc as Love Interest, and once they are friends proposes: straight to the wedding, the same gender too, no lovers, no break-up, no divorce. *v5: The avatar fell in love like anybody.* (4001, 4006)
-- **A married man and woman can have a child, who is sent away at one and comes home at 20 as a merc of level 1:** pregnancy, birth, first birthday, return, each an event of the queue. One couple of mercs at a time, and the player’s own beside it, only while “Try for a child” is on. *v5: No children.* (3997 to 4013) All of it: [family.md](family.md).
+- **A married man and woman can have a child, who is sent away at one and comes home at 20 as a merc of level 1:** pregnancy, birth, first birthday, return, each an event of the queue. One couple of mercs at a time, and the player’s own beside it, only while “Try for a child” is on. If a parent leaves before the first birthday, the birth or birthday is cancelled. *v5: No children.* (3997 to 4013, 4064) All of it: [family.md](family.md).
 
 ## Buildings and Prestige
 

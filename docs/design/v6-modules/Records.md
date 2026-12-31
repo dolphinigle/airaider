@@ -84,7 +84,7 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Work `Worked`, `Made` | | | the strip of buildings | work |
 | Fort `BuildingBuilt`, `TierRaised` | | yes | | |
 | Relations `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | all but a new friend or rival (3484) | good and best friends, sworn enemies, love, break-ups. A wedding is the week's event (4011) and no small news beside it | | |
-| Relations `ChildLost` | yes | yes: "nobody is left here for their child to come home to" *(Claude's)* | | |
+| Relations `ChildLost` | yes | yes: "their child went away with them" before the first birthday, "nobody is left here for their child to come home to" after it *(Claude's)* | | |
 | Trade `GoodsDelivered`, `LoanWorked`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | sold | side quest done | side quests, captives, gold | loan gold |
 | Finds `RareFound` | yes | if important | | |
 | Epithets `EpithetEarned` | yes | only when not the first (3305) | | |
