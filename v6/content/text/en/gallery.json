@@ -1,0 +1,63 @@
+{
+  "button": {
+    "plain": "Rename",
+    "main": "Make a thrall",
+    "loss": "Dismiss",
+    "long": "Send them all home for the week"
+  },
+  "state": {
+    "rest": "At rest",
+    "under": "Under the pointer",
+    "pressed": "Pressed",
+    "impossible": "Not possible",
+    "working": "Working"
+  },
+  "why": {
+    "nobody": "Nobody works here.",
+    "gold": "You need 40 more gold."
+  },
+  "words": {
+    "sizes": "The Smithy makes tools",
+    "long-name": "Hildegard Featherstonehaugh of the Lower Marshes",
+    "flavor": "The jester laughs, the jester weeps, and the bells ring either way."
+  },
+  "tab": {
+    "work": "Work",
+    "people": "People",
+    "upgrades": "Upgrades"
+  },
+  "row": "Row {number}",
+  "empty": "Nobody is here yet.",
+  "sign": {
+    "more": "More",
+    "less": "Less",
+    "yes": "Yes",
+    "sort": "Sort",
+    "filter": "Filter",
+    "search": "Search"
+  },
+  "choice": {
+    "easy": "Easy",
+    "normal": "Normal",
+    "hard": "Hard"
+  },
+  "toast": {
+    "good": "The Smithy is built.",
+    "bad": "A thrall has no bed.",
+    "plain": "The map has a new place."
+  },
+  "ask": {
+    "title": "Dismiss Fenn?",
+    "says": "Fenn leaves the company for good.",
+    "stays": "Keep Fenn"
+  },
+  "popup": {
+    "name": "Brave",
+    "kind": "Personality",
+    "gives": "Morale",
+    "helps": "Helps in the Training Hall",
+    "other": "Cowardly",
+    "to-page": "Open the Training Hall"
+  },
+  "page": "Smithy"
+}
