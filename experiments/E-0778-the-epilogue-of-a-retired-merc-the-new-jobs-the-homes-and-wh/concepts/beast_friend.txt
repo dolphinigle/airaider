@@ -1,0 +1,252 @@
+m | Melee | low | 1 | retiree @ Ranch | A gentle man who is glad to swap fighting for looking after horses. | walk
+m | Melee | low | 2 | caravan guard @ Caravan | A kind guard who cares most about keeping the caravan’s animals safe. | walk
+m | Melee | low | 3 | night watchman @ Town house | A night watchman who likes the quiet rounds with his dog. | walk
+m | Melee | high | 1 | retiree @ Ranch | A famous fighter who gives old war horses a peaceful home. | idle
+m | Melee | high | 2 | captain of the guard @ Castle | A gentle captain who understands the guard horses better than the guards. | talk
+m | Melee | high | 3 | sword teacher @ Fighting school | A great sword teacher who is as patient with pupils as with animals. | work
+m | Ranged | low | 1 | falconer @ Beast yard | A happy man who spends his days outside with his falcons. | idle
+m | Ranged | low | 2 | forest warden @ Cabin in the woods | A forest warden who protects the wild animals and knows them all. | walk
+m | Ranged | low | 3 | caravan guard @ Caravan | A caravan guard who enjoys the road because the animals keep him company. | talk
+m | Ranged | high | 1 | falconer @ Beast yard | A famous falconer whose birds trust him completely. | talk
+m | Ranged | high | 2 | retiree @ Ranch | A master archer who has put his bow away and only watches the birds now. | idle
+m | Ranged | high | 3 | archery teacher @ Fighting school | A great archery teacher who will not let anyone shoot at animals. | angry
+m | Magic | low | 1 | stage magician @ Circus | A small-time magician who loves doing his act together with his animals. | work
+m | Magic | low | 2 | village wizard @ Village | A village wizard who mostly uses his magic to help people’s animals. | work
+m | Magic | low | 3 | retiree @ Ranch | A man with a little magic who lives quietly among his many animals. | rest
+m | Magic | high | 1 | stage magician @ Circus | A famous magician who thinks his animals deserve the applause. | celebrate
+m | Magic | high | 2 | wizard @ Wizard’s tower | A great wizard whose tower is full of animals he took in. | talk
+m | Magic | high | 3 | flying carpet weaver @ Caravan | A master carpet weaver who makes flying safe and comfortable for animals. | work
+m | Spirit | low | 1 | druid @ Sacred grove | A gentle druid who feels at home among the animals of the grove. | idle
+m | Spirit | low | 2 | shaman @ Nomad camp | A shaman who prays for the health of the camp’s herds. | work
+m | Spirit | low | 3 | hermit @ Cabin in the woods | A hermit who never feels alone because the forest animals visit him. | talk
+m | Spirit | high | 1 | druid @ Sacred grove | A revered druid who teaches people to respect every living creature. | talk
+m | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who speaks with animal spirits as with old friends. | work
+m | Spirit | high | 3 | hermit @ Cabin in the woods | A famous holy man who is easier with animals than with his visitors. | idle
+m | Leadership | low | 1 | caravan leader @ Nomad camp | A caravan leader who always stops when the animals need rest. | rest
+m | Leadership | low | 2 | ringmaster @ Circus | A cheerful ringmaster of a small circus that feels like a family. | work
+m | Leadership | low | 3 | farm overseer @ Farm | A kind overseer who finds the farm animals easier than the workers. | talk
+m | Leadership | high | 1 | ringmaster @ Circus | A famous ringmaster whose circus is known for treating its animals well. | celebrate
+m | Leadership | high | 2 | retiree @ Ranch | A former leader who is happy to have only animals to look after. | leisure
+m | Leadership | high | 3 | village elder @ Village | A respected elder who has slowly learned to understand people as well. | talk
+m | Negotiation | low | 1 | postmaster @ Post station | A friendly postmaster who takes good care of the tired post horses. | idle
+m | Negotiation | low | 2 | market trader @ Market | A market trader who makes friends with customers through their animals. | talk
+m | Negotiation | low | 3 | toll collector @ Post station | A toll collector who enjoys meeting all the animals that pass by. | talk
+m | Negotiation | high | 1 | caravan trader @ Caravan | A rich trader who spends his profits on comfort for his camels. | walk
+m | Negotiation | high | 2 | retiree @ Ranch | A master negotiator who now uses his skill to rescue badly kept animals. | talk
+m | Negotiation | high | 3 | innkeeper @ Tavern | A famous innkeeper who welcomes animals as warmly as their owners. | talk
+m | Intimidation | low | 1 | ringmaster @ Circus | A ringmaster with a big voice who is very soft behind the curtain. | work
+m | Intimidation | low | 2 | toll collector @ Post station | A gentle toll collector who gets strict when travellers overload their horses. | angry
+m | Intimidation | low | 3 | retiree @ Ranch | A man who is glad he no longer has to scare anyone. | rest
+m | Intimidation | high | 1 | beast tamer @ Beast yard | A great tamer who calms dangerous beasts by understanding their fear. | work
+m | Intimidation | high | 2 | retiree @ Ranch | A once feared man who gives a home to animals others are afraid of. | leisure
+m | Intimidation | high | 3 | ringmaster @ Circus | A famous ringmaster who commands the whole crowd but never shouts at an animal. | work
+m | Roguery | low | 1 | stage magician @ Circus | A simple trickster whose animals often spoil his tricks, and he does not mind. | leisure
+m | Roguery | low | 2 | retiree @ Ranch | A former rogue who enjoys an honest life with his animals. | walk
+m | Roguery | low | 3 | treasure hunter @ Open road | A treasure hunter who finds little but loves travelling with his dog. | walk
+m | Roguery | high | 1 | stage magician @ Circus | A master of tricks who loves making people happy with his animals. | celebrate
+m | Roguery | high | 2 | retiree @ Ranch | A master thief who used to steal mistreated animals and now looks after them. | idle
+m | Roguery | high | 3 | treasure hunter @ Open road | A famous treasure hunter who gives his riches away to help animals. | walk
+m | Lore | low | 1 | postmaster @ Post station | A postmaster who knows every horse by name but mixes up the people. | talk
+m | Lore | low | 2 | storyteller @ Nomad camp | A storyteller who tells the camp stories about animals. | work
+m | Lore | low | 3 | wanderer @ Open road | A curious wanderer who wants to meet every kind of animal. | walk
+m | Lore | high | 1 | monster scholar @ Beast yard | A leading scholar who shows that monsters are just misunderstood animals. | work
+m | Lore | high | 2 | retiree @ Ranch | A learned man who is writing down everything he knows about animals. | leisure
+m | Lore | high | 3 | wanderer @ Open road | A famous expert on animals who still prefers the road to a study. | walk
+m | Doctor | low | 1 | animal doctor @ Ranch | A gentle animal doctor who is happy in his work. | work
+m | Doctor | low | 2 | herbalist @ Swamp hut | A swamp herbalist who looks after sick wild animals. | work
+m | Doctor | low | 3 | village healer @ Village | A village healer who calms nervous patients the way he calms animals. | talk
+m | Doctor | high | 1 | animal doctor @ Ranch | A world-famous animal doctor who finds it hard when he cannot save one. | rest
+m | Doctor | high | 2 | herbalist @ Garden cottage | A master herbalist who lets animals live freely in his garden. | leisure
+m | Doctor | high | 3 | mountain rescuer @ Mountain hut | A famous rescuer who saves lives together with his dogs. | walk
+m | Alchemy | low | 1 | herbalist @ Swamp hut | A herbalist who likes the swamp for its frogs, birds and quiet. | walk
+m | Alchemy | low | 2 | retiree @ Ranch | A man who still mixes simple remedies for his own old animals. | work
+m | Alchemy | low | 3 | potion maker @ Swamp hut | A potion maker who sells simple potions for pets and farm animals. | work
+m | Alchemy | high | 1 | herbalist @ Swamp hut | A master herbalist who learned about healing plants by watching animals. | idle
+m | Alchemy | high | 2 | potion maker @ Swamp hut | A famous potion maker who refuses to test anything on animals. | work
+m | Alchemy | high | 3 | retiree @ Ranch | A great alchemist who is happier feeding animals than he was making potions. | leisure
+m | Athletics | low | 1 | messenger @ Post station | A messenger who often runs beside his horse to spare it. | walk
+m | Athletics | low | 2 | woodcutter @ Cabin in the woods | A woodcutter who leaves the trees where animals live. | work
+m | Athletics | low | 3 | retiree @ Ranch | An active man who goes on long walks with his dogs every day. | walk
+m | Athletics | high | 1 | retiree @ Ranch | A great athlete whose animals keep him busy all day long. | rest
+m | Athletics | high | 2 | mountain rescuer @ Mountain hut | A top climber who also goes out to save animals lost in the mountains. | celebrate
+m | Athletics | high | 3 | wanderer @ Open road | A tireless walker who is followed by more and more stray animals. | walk
+m | Survival | low | 1 | reindeer herder @ Nomad camp | A reindeer herder who loves following his herd through the seasons. | walk
+m | Survival | low | 2 | truffle hunter @ Cabin in the woods | A truffle hunter who lets his pig eat too many of the truffles. | talk
+m | Survival | low | 3 | caravan leader @ Nomad camp | A caravan leader who trusts his animals to find the right way. | walk
+m | Survival | high | 1 | griffin keeper @ Beast yard | A master griffin keeper who treats griffins like big, friendly dogs. | talk
+m | Survival | high | 2 | dragon keeper @ Cave home | A famous dragon keeper who has made a real home with his dragon. | rest
+m | Survival | high | 3 | hermit @ Cabin in the woods | A master of the wild who lives among wolves and bears without fear. | idle
+m | Nature | low | 1 | falconer @ Beast yard | A falconer who is sad when his birds go, but always lets them. | idle
+m | Nature | low | 2 | truffle hunter @ Cabin in the woods | A truffle hunter who enjoys quiet days in the woods with his dog. | walk
+m | Nature | low | 3 | date grower @ Nomad camp | A date grower who gladly shares his harvest with the camels. | work
+m | Nature | high | 1 | falconer @ Beast yard | A great falconer who nurses injured wild birds until they can fly again. | idle
+m | Nature | high | 2 | druid @ Sacred grove | A great druid who keeps the forest safe for its animals. | work
+m | Nature | high | 3 | retiree @ Ranch | A nature expert who has turned his land into a home for wild animals. | walk
+m | Animal Handling | low | 1 | dog trainer @ Beast yard | A dog trainer who trains with praise and never with punishment. | work
+m | Animal Handling | low | 2 | animal doctor @ Ranch | An animal doctor who often forgets to ask for his payment. | work
+m | Animal Handling | low | 3 | horse breeder @ Ranch | A horse breeder who finds it very hard to sell his horses. | idle
+m | Animal Handling | high | 1 | animal doctor @ Ranch | A master animal doctor whom even the most frightened animals trust. | work
+m | Animal Handling | high | 2 | griffin keeper @ Beast yard | A famous griffin keeper who gets bitten sometimes and is never angry about it. | work
+m | Animal Handling | high | 3 | dog trainer @ Village | A famous dog trainer who finds that the owners need more training. | talk
+m | Cooking | low | 1 | cheese maker @ Ranch | A cheese maker who is proud of his happy goats. | work
+m | Cooking | low | 2 | retiree @ Ranch | A man who likes cooking for his animals as much as for himself. | work
+m | Cooking | low | 3 | innkeeper @ Tavern | A soft-hearted innkeeper who feeds every stray that comes to his door. | talk
+m | Cooking | high | 1 | cheese maker @ Ranch | A famous cheese maker who says good cheese comes from well-loved cows. | talk
+m | Cooking | high | 2 | retiree @ Ranch | A great cook who no longer cooks meat because he loves animals. | work
+m | Cooking | high | 3 | innkeeper @ Tavern | A master cook whose inn is always full of guests and pets. | work
+m | Mining | low | 1 | gem hunter @ Cave home | A gem hunter who shares his cave with bats and likes their company. | talk
+m | Mining | low | 2 | gold digger @ Open road | A gold digger who is content with little gold and a good mule. | walk
+m | Mining | low | 3 | sculptor @ Art studio | A simple sculptor who carves people’s pets in stone. | work
+m | Mining | high | 1 | gem hunter @ Cave home | A top gem hunter who never digs where animals are sleeping. | work
+m | Mining | high | 2 | treasure hunter @ Open road | A famous treasure hunter who relies on his animals to find the right spot. | celebrate
+m | Mining | high | 3 | sculptor @ Art studio | A great sculptor whose stone animals look alive because he knows them so well. | work
+m | Smithing | low | 1 | farrier @ Ranch | A gentle farrier who keeps nervous horses calm while he shoes them. | work
+m | Smithing | low | 2 | nail and horseshoe maker @ Village | A horseshoe maker who is happy to make something useful for horses. | work
+m | Smithing | low | 3 | tinker @ Open road | A tinker who travels slowly from village to village with his donkey. | walk
+m | Smithing | high | 1 | blacksmith @ Village | A master blacksmith who would rather make horseshoes than swords. | work
+m | Smithing | high | 2 | enchanter @ Workshop | A great enchanter who makes magic collars that keep animals safe. | work
+m | Smithing | high | 3 | retiree @ Ranch | A great smith who enjoys the peace of the stable after the noisy forge. | rest
+m | Crafting | low | 1 | bowyer @ Cabin in the woods | A bowyer who hopes his bows are used only for target practice. | work
+m | Crafting | low | 2 | retiree @ Ranch | A handy man who keeps building more shelters for his animals. | work
+m | Crafting | low | 3 | toymaker @ Workshop | A toymaker who makes simple wooden animals and gives each one a name. | work
+m | Crafting | high | 1 | toymaker @ Workshop | A famous toymaker who also makes toys for dogs and cats. | leisure
+m | Crafting | high | 2 | bowyer @ Cabin in the woods | A master bowyer who loves his quiet work with animals all around him. | work
+m | Crafting | high | 3 | retiree @ Ranch | A master craftsman who has given his animals better houses than his own. | rest
+m | Tailoring | low | 1 | weaver @ Village | A weaver who makes warm blankets for horses and dogs. | work
+m | Tailoring | low | 2 | flying carpet weaver @ Caravan | A carpet weaver who loves the caravan life because of the camels. | talk
+m | Tailoring | low | 3 | retiree @ Ranch | A man who keeps a few sheep and knits with their wool. | leisure
+m | Tailoring | high | 1 | weaver @ Village | A famous weaver who uses only wool from sheep he knows. | work
+m | Tailoring | high | 2 | flying carpet weaver @ Caravan | A master weaver who talks to his flying carpets as if they were animals. | talk
+m | Tailoring | high | 3 | retiree @ Ranch | A great tailor who does not mind animal hair on all his clothes now. | leisure
+m | Artistry | low | 1 | musician @ Nomad camp | A musician who plays to keep the herds calm at night. | work
+m | Artistry | low | 2 | clown @ Circus | A happy clown whose best partner is his dog. | work
+m | Artistry | low | 3 | painter @ Art studio | A modest painter who makes a living from pictures of people’s animals. | work
+m | Artistry | high | 1 | juggler @ Circus | A star juggler who is happiest when his animals join the act. | celebrate
+m | Artistry | high | 2 | painter @ Art studio | A famous animal painter who finds people much harder to paint. | work
+m | Artistry | high | 3 | musician @ Nomad camp | A great musician who learned his songs from birds and other animals. | work
+w | Melee | low | 1 | retiree @ Ranch | A woman who left fighting because she hated seeing horses get hurt. | idle
+w | Melee | low | 2 | caravan guard @ Caravan | A cheerful guard who gets along with every camel in the caravan. | talk
+w | Melee | low | 3 | gatekeeper @ Castle | A friendly gatekeeper who always greets the horses before their riders. | talk
+w | Melee | high | 1 | retiree @ Ranch | A great warrior who now leads a gentle life with her old horse. | walk
+w | Melee | high | 2 | sword teacher @ Fighting school | A master of the sword who teaches her pupils to win without cruelty. | work
+w | Melee | high | 3 | masked avenger @ Town house | A kind woman who secretly fights people who are cruel to animals. | attack
+w | Ranged | low | 1 | falconer @ Beast yard | A falconer who loves her birds, even the difficult ones. | talk
+w | Ranged | low | 2 | forest warden @ Sacred grove | A gentle warden who gets very angry with poachers. | angry
+w | Ranged | low | 3 | retiree @ Ranch | A woman who is happy to look after a few animals and rest. | rest
+w | Ranged | high | 1 | falconer @ Beast yard | A famous falconer who cares more about her birds than about noble guests. | idle
+w | Ranged | high | 2 | trick archer @ Circus | A star archer who performs on horseback and shares the glory with her horse. | attack
+w | Ranged | high | 3 | retiree @ Ranch | A great archer who will never aim at a living thing again. | leisure
+w | Magic | low | 1 | witch @ Swamp hut | A friendly swamp witch who lives with far too many cats. | rest
+w | Magic | low | 2 | stage magician @ Circus | A small-time magician who enjoys circus life mostly for the animals. | leisure
+w | Magic | low | 3 | village wizard @ Village | A village wizard who is often called to find lost animals. | walk
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who protects all the creatures of the swamp. | work
+w | Magic | high | 2 | stage magician @ Circus | A famous magician who fills the ring with magical animals. | work
+w | Magic | high | 3 | retiree @ Ranch | A great magician who uses her power to make her animals comfortable. | work
+w | Spirit | low | 1 | druid @ Sacred grove | A young druid who greets every animal in the grove each morning. | talk
+w | Spirit | low | 2 | shaman @ Nomad camp | A shaman who comforts people when their animals die. | talk
+w | Spirit | low | 3 | ghost keeper @ Graveyard | A kind ghost keeper who looks after the ghosts of lonely animals. | work
+w | Spirit | high | 1 | druid @ Sacred grove | A revered druid to whom wild animals come for help. | work
+w | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who tells people what their animals feel. | talk
+w | Spirit | high | 3 | pilgrim @ Open road | A holy woman who travels to bless animals everywhere. | walk
+w | Leadership | low | 1 | ringmaster @ Circus | A ringmaster who lets her animals do only what they enjoy. | work
+w | Leadership | low | 2 | caravan leader @ Nomad camp | A caravan leader who cannot leave a stray animal behind. | walk
+w | Leadership | low | 3 | farm overseer @ Farm | A happy overseer who looks after the whole farm like a big family. | work
+w | Leadership | high | 1 | ringmaster @ Circus | A famous ringmaster who leads people well after learning it from animals. | celebrate
+w | Leadership | high | 2 | lord @ Manor | A kind lady of the manor who fills her grand house with animals. | idle
+w | Leadership | high | 3 | retiree @ Ranch | A great leader who enjoys a simple life where only the horses need her. | leisure
+w | Negotiation | low | 1 | postmaster @ Post station | A postmaster who makes sure no horse is sent out tired. | angry
+w | Negotiation | low | 2 | flower seller @ Garden cottage | A flower seller whose animals keep eating the flowers, and she lets them. | talk
+w | Negotiation | low | 3 | retiree @ Ranch | A friendly woman who finds good homes for unwanted animals. | talk
+w | Negotiation | high | 1 | caravan trader @ Caravan | A famous trader who wins people over by being kind to their animals. | work
+w | Negotiation | high | 2 | innkeeper @ Tavern | A renowned innkeeper who gives the best beds to the animals. | talk
+w | Negotiation | high | 3 | matchmaker @ Town house | A top matchmaker who judges people by how they treat animals. | talk
+w | Intimidation | low | 1 | ringmaster @ Circus | A gentle ringmaster who is stern only when the crowd frightens her animals. | angry
+w | Intimidation | low | 2 | toll collector @ Post station | A toll collector who is not at all scary, but her big dog is. | idle
+w | Intimidation | low | 3 | gatekeeper @ Castle | A gatekeeper who enjoys guarding the gate with the castle dogs. | idle
+w | Intimidation | high | 1 | beast tamer @ Circus | A star beast tamer who works without a whip. | work
+w | Intimidation | high | 2 | retiree @ Ranch | A once feared woman who now only scolds people who mistreat animals. | angry
+w | Intimidation | high | 3 | detective @ Town house | A great detective who can read guilty people the way she reads animals. | talk
+w | Roguery | low | 1 | stage magician @ Circus | A magician who does small tricks and lets her rabbit be the star. | work
+w | Roguery | low | 2 | retiree @ Ranch | A former thief who spends her days spoiling her animals. | leisure
+w | Roguery | low | 3 | treasure hunter @ Open road | A treasure hunter who is more excited about new animals than about gold. | celebrate
+w | Roguery | high | 1 | stage magician @ Circus | A famous trickster who is completely honest once the show is over. | talk
+w | Roguery | high | 2 | gem hunter @ Cave home | A brilliant gem hunter who gets past cave beasts by befriending them. | walk
+w | Roguery | high | 3 | detective @ Town house | A famous detective who solves her cases with the help of her dog. | walk
+w | Lore | low | 1 | postmaster @ Post station | A postmaster who has come to like the travellers as well as their horses. | talk
+w | Lore | low | 2 | novelist @ Garden cottage | A novelist who writes gentle books told by animals. | work
+w | Lore | low | 3 | retiree @ Ranch | A woman who enjoys reading aloud to her animals. | leisure
+w | Lore | high | 1 | monster scholar @ Beast yard | A famous monster scholar who loves the creatures she studies. | work
+w | Lore | high | 2 | retiree @ Ranch | A great scholar who gave up her books to live with animals. | rest
+w | Lore | high | 3 | explorer @ Open road | A famous explorer who discovers new animals and gives them their names. | celebrate
+w | Doctor | low | 1 | animal doctor @ Ranch | An animal doctor who keeps the patients nobody comes back for. | work
+w | Doctor | low | 2 | herbalist @ Garden cottage | A herbalist who makes gentle cures for people and their pets. | work
+w | Doctor | low | 3 | ship’s doctor @ Ship | A ship’s doctor who also takes care of the ship’s cats. | work
+w | Doctor | high | 1 | animal doctor @ Farm | A leading animal doctor who loves working with ordinary farm animals. | work
+w | Doctor | high | 2 | herbalist @ Swamp hut | A famous healer whose swamp hut is always full of sick animals. | rest
+w | Doctor | high | 3 | mountain rescuer @ Mountain hut | A great rescuer who thinks an animal’s life counts as much as a person’s. | walk
+w | Alchemy | low | 1 | witch @ Swamp hut | A harmless witch who happily chats with her toads while she brews. | work
+w | Alchemy | low | 2 | herbalist @ Garden cottage | A herbalist who enjoys a quiet life with her garden and her animals. | leisure
+w | Alchemy | low | 3 | retiree @ Ranch | A woman who lives simply and makes ointment for her horses. | work
+w | Alchemy | high | 1 | witch @ Swamp hut | A great witch who brews a potion that lets people understand animals. | celebrate
+w | Alchemy | high | 2 | herbalist @ Garden cottage | A master herbalist who is known everywhere for her animal medicines. | work
+w | Alchemy | high | 3 | winemaker @ Terraced hill | A famous winemaker who lets sheep and geese look after her vineyard. | walk
+w | Athletics | low | 1 | messenger @ Post station | A messenger who is often late because she stops for every animal. | walk
+w | Athletics | low | 2 | mountain guide @ Mountain hut | A mountain guide who loves showing people the wild goats and eagles. | talk
+w | Athletics | low | 3 | acrobat @ Circus | An acrobat who performs on horseback and trusts her horse completely. | work
+w | Athletics | high | 1 | mountain rescuer @ Mountain hut | A tireless rescuer who takes good care of her rescue dogs. | rest
+w | Athletics | high | 2 | wanderer @ Open road | A great runner who travels the world on foot beside her horse. | walk
+w | Athletics | high | 3 | pearl diver @ Fishing village | A top pearl diver who loves swimming with seals and dolphins. | leisure
+w | Survival | low | 1 | reindeer herder @ Nomad camp | A reindeer herder who knows each of her reindeer by name. | talk
+w | Survival | low | 2 | truffle hunter @ Cabin in the woods | A truffle hunter who gives her pig all the credit. | celebrate
+w | Survival | low | 3 | hermit @ Cabin in the woods | A happy hermit who shares her cabin with whatever animal is cold. | rest
+w | Survival | high | 1 | dragon keeper @ Beast yard | A famous dragon keeper who sees gentle creatures where others see monsters. | talk
+w | Survival | high | 2 | griffin keeper @ Beast yard | A great griffin keeper who prepares her griffins for a life in the wild. | work
+w | Survival | high | 3 | wanderer @ Open road | A master of the wild who follows the great herds. | walk
+w | Nature | low | 1 | bird keeper @ Sacred grove | A bird keeper who is cheerful from the first birdsong to the evening. | celebrate
+w | Nature | low | 2 | falconer @ Beast yard | A falconer who patiently wins the trust of shy birds. | idle
+w | Nature | low | 3 | druid @ Sacred grove | A druid who takes care of a small grove and its animals. | work
+w | Nature | high | 1 | falconer @ Beast yard | A master falconer who understands wild birds better than anyone else. | talk
+w | Nature | high | 2 | druid @ Sacred grove | A great druid who helps people and wild animals live in peace. | talk
+w | Nature | high | 3 | herbalist @ Garden cottage | A famous herbalist who grows her garden for bees, birds and hedgehogs. | work
+w | Animal Handling | low | 1 | animal doctor @ Ranch | An animal doctor who comforts the animals first and the owners second. | talk
+w | Animal Handling | low | 2 | bird keeper @ Sacred grove | A bird keeper who leaves the cages open, and the birds stay. | work
+w | Animal Handling | low | 3 | pig breeder @ Farm | A pig breeder who loves her pigs too much to have them slaughtered. | work
+w | Animal Handling | high | 1 | dragon keeper @ Cave home | A great dragon keeper who talks to her dragons like small dogs. | talk
+w | Animal Handling | high | 2 | animal doctor @ Village | A famous animal doctor who prefers village pets to royal horses. | work
+w | Animal Handling | high | 3 | griffin keeper @ Beast yard | A master griffin keeper who loves her work and is always tired. | rest
+w | Cooking | low | 1 | cheese maker @ Farm | A cheese maker who enjoys milking time more than making the cheese. | talk
+w | Cooking | low | 2 | ship’s cook @ Ship | A cheerful ship’s cook who secretly feeds the ship’s rats. | work
+w | Cooking | low | 3 | innkeeper @ Tavern | An innkeeper who likes her guests, especially those who bring a dog. | talk
+w | Cooking | high | 1 | cheese maker @ Farm | A master cheese maker who thanks her cows for her success. | work
+w | Cooking | high | 2 | retiree @ Ranch | A great cook whose only guests now are animals and a few friends. | work
+w | Cooking | high | 3 | sweet maker @ Shop | A famous sweet maker who also makes treats for dogs and horses. | work
+w | Mining | low | 1 | retiree @ Ranch | A former miner who gives old mine ponies a life in the sun. | walk
+w | Mining | low | 2 | gem hunter @ Cave home | A gem hunter who likes the cave animals more than the gems. | leisure
+w | Mining | low | 3 | miner @ Mining town | A miner who takes care of the ponies that work underground. | talk
+w | Mining | high | 1 | gem hunter @ Cave home | A famous gem hunter who lives happily in a cave with a bear. | rest
+w | Mining | high | 2 | sculptor @ Art studio | A great sculptor who makes monuments to brave and faithful animals. | work
+w | Mining | high | 3 | retiree @ Ranch | A master miner who is glad to work with animals instead of stone. | idle
+w | Smithing | low | 1 | farrier @ Ranch | A farrier who loves her work because she meets so many horses. | work
+w | Smithing | low | 2 | nail and horseshoe maker @ Village | A horseshoe maker who takes great care that every shoe fits. | work
+w | Smithing | low | 3 | retiree @ Ranch | A former smith who still shoes her own horses and enjoys it. | work
+w | Smithing | high | 1 | blacksmith @ Village | A famous blacksmith who refuses to make traps and spurs. | angry
+w | Smithing | high | 2 | bell founder @ Workshop | A great bell founder who likes making cow bells best. | work
+w | Smithing | high | 3 | retiree @ Ranch | A great smith who has all the time she wants for her horses. | leisure
+w | Crafting | low | 1 | lighthouse keeper @ Harbour | A lighthouse keeper who is not lonely because of the gulls and seals. | idle
+w | Crafting | low | 2 | retiree @ Ranch | A woman who spends her days mending fences and stables for her animals. | work
+w | Crafting | low | 3 | potter @ Village | A village potter who makes good bowls for people and their animals. | work
+w | Crafting | high | 1 | toymaker @ Workshop | A famous toymaker whose toy animals teach people to be kind to real ones. | work
+w | Crafting | high | 2 | carpenter @ Village | A master carpenter who is known for her fine stables and kennels. | work
+w | Crafting | high | 3 | retiree @ Ranch | A master maker who builds things that help lame animals walk again. | work
+w | Tailoring | low | 1 | weaver @ Village | A weaver who works happily with a cat on her lap. | work
+w | Tailoring | low | 2 | net mender @ Fishing village | A net mender who works at the shore among the village cats. | work
+w | Tailoring | low | 3 | flying carpet weaver @ Caravan | A carpet weaver who is still learning to like the customers, not just their animals. | talk
+w | Tailoring | high | 1 | weaver @ Village | A famous weaver who keeps her own sheep and lets them grow old. | leisure
+w | Tailoring | high | 2 | flying carpet weaver @ Caravan | A famous carpet weaver who loves flying alongside the birds. | celebrate
+w | Tailoring | high | 3 | tapestry weaver @ Workshop | A great tapestry weaver who puts animals into every picture. | work
+w | Artistry | low | 1 | storyteller @ Nomad camp | A lively storyteller who gives every animal its own voice. | work
+w | Artistry | low | 2 | retiree @ Ranch | A woman who sings to her animals and needs no other audience. | work
+w | Artistry | low | 3 | juggler @ Circus | A juggler who is happy with small crowds and good animal company. | work
+w | Artistry | high | 1 | juggler @ Circus | A star juggler who goes straight from the applause to the stables. | walk
+w | Artistry | high | 2 | sculptor @ Art studio | A famous sculptor who is patient with animals that will not sit still. | work
+w | Artistry | high | 3 | musician @ Nomad camp | A great musician whose music draws both people and animals to her. | work

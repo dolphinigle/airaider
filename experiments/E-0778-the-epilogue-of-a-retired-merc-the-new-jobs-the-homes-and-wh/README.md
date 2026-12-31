@@ -19,6 +19,7 @@ The designer wants the homes and jobs settled first, since every home costs two 
 - `jobs.txt`, `homes.txt`: the two lists, the source. Change them here only.
 - `sources.txt`: which name in the lists each of our jobs comes from, and what became of the 269 jobs of the unit table.
 - `python3 build.py`: checks (every home has a job, every skill has jobs at both levels, every source exists), writes both lists into [epilogue.md](../../docs/design/epilogue.md) and the page's data. `build.py check` only checks.
+- `letters.py` (the letters' writer), `titles.py` (newspaper titles), `page_letters.py` (puts both on the page).
 - `page/index.html`; `../E-0674-*/heavy.sh node look.mjs` (overflow, errors, pictures), then `python3 check.py` (Haiku looks). To put it online: copy to `raw/page/`, then `publish_files`.
 
 Page: https://claude.ai/artifact/GVKWLFLFSLYjczu3BtQpkU (slug `7d6d4f5d-33f5-48eb-9155-3518fbcf84fd`).
@@ -33,6 +34,6 @@ The two lists are final (4185). Three letters by hand, `letters.txt`: the tone i
 
 **Next, in this order (31 December, evening):**
 1. When `concepts.py all` has ended: every archetype there, none missing; the lines about young people or animals mended by hand; the jobs that do not suit (smuggler for the saints and the honor-bound man); a sample of about 100 read against the entries.
-2. A few whole letters by the real writer, from the concepts: the archetype's whole entry in the prompt (asserted), a retired MERCENARY (4188 to 4190), plain, `letters.txt` as the accepted tone (4187). Shown to the designer before any more is written.
-3. The mock of the epilogue's screen: offered to the designer, not answered yet. Mock first, then painted whole.
-
+2. **Whole letters by the real writer: made, `letters.py` (`raw/letters/try1`, `try2`), wait for the designer** (page, tab "Five new letters"). Five kinds of person, 78 texts each: 0 wrong, plain, each its own voice. To mend in the prompt before the big run: the same first ideas come to every writer (a spare bed, "if you are in trouble, send for me", a seat kept at supper). Nothing more is written before their word.
+3. **The newspaper titles: written, `titles.py`, `titles.txt`,** five for each of the 262 jobs (4212); wait for the designer.
+4. The mock of the epilogue's screen is another session's (4212). Not ours.

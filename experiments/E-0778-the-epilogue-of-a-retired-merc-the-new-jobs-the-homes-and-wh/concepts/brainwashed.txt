@@ -1,0 +1,252 @@
+m | Melee | low | 1 | gatekeeper @ Castle | An obedient man who guards a gate and is content to be told whom to let in. | idle
+m | Melee | low | 2 | night watchman @ Town hall | A spellbound man who finds that quiet nights give him time for his own thoughts. | walk
+m | Melee | low | 3 | retiree @ Garden cottage | A man who always took orders and must now decide for himself what to do each day. | idle
+m | Melee | high | 1 | retiree @ Fishing village | A great fighter who is glad that nobody orders him to fight any more. | rest
+m | Melee | high | 2 | captain of the guard @ Castle | A famous swordsman who obeys his king perfectly but finds it strange to give orders himself. | talk
+m | Melee | high | 3 | weaponsmith @ Workshop | A master fighter who makes fine swords and likes making them more than using them. | idle
+m | Ranged | low | 1 | gatekeeper @ Castle | A blank, pleasant man who smiles at everybody who comes through the gate. | idle
+m | Ranged | low | 2 | beacon keeper @ Mountain hut | A man under a spell who has one simple order, to keep the fire burning. | idle
+m | Ranged | low | 3 | forest warden @ Sacred grove | A spellbound man who walks the forest and feels most like himself among the trees. | walk
+m | Ranged | high | 1 | bowyer @ Cabin in the woods | A master archer who makes bows alone and slowly learns what he himself likes. | idle
+m | Ranged | high | 2 | falconer @ Castle | An obedient man who trains the king’s falcons and envies them a little for flying free. | idle
+m | Ranged | high | 3 | retiree @ Fishing village | A famous archer who has put down his bow and enjoys watching the rain on the sea. | leisure
+m | Magic | low | 1 | curse breaker @ Graveyard | A man under a spell who frees others from curses but cannot free himself. | work
+m | Magic | low | 2 | flying carpet weaver @ Shop | An obedient man who weaves flying carpets just as his customers order them. | work
+m | Magic | low | 3 | retiree @ Garden cottage | A spellbound man who finds out in retirement that he likes looking after flowers. | leisure
+m | Magic | high | 1 | curse breaker @ Graveyard | A great curse breaker who is slowly learning how to lift his own spell. | work
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A quiet man who studies the stars and feels a wonder that is his own. | idle
+m | Magic | high | 3 | retiree @ Garden cottage | A great mage whose old spell grows weaker now that his life is peaceful. | rest
+m | Spirit | low | 1 | curse breaker @ Town house | A gentle, blank man who helps cursed people because he knows how it feels. | work
+m | Spirit | low | 2 | monk @ Temple | An obedient man who is at ease in a temple where everybody follows rules. | work
+m | Spirit | low | 3 | hermit @ Cabin in the woods | A spellbound man who lives alone so that nobody can give him orders. | idle
+m | Spirit | high | 1 | curse breaker @ Town house | A famous curse breaker who works calmly and never minds when it hurts him. | work
+m | Spirit | high | 2 | pilgrim @ Open road | A holy man who walks from temple to temple looking for the person he used to be. | walk
+m | Spirit | high | 3 | tea master @ Terraced hill | A calm, empty man whose silent tea ceremony gives great peace to his guests. | idle
+m | Leadership | low | 1 | farm overseer @ Terraced hill | A man used to obeying who now has to tell farm workers what to do. | work
+m | Leadership | low | 2 | night watch sergeant @ Town hall | A dutiful man who passes on orders to the night watch and never questions them. | work
+m | Leadership | low | 3 | retiree @ Garden cottage | A man under a spell who is relieved that nobody waits for his orders now. | rest
+m | Leadership | high | 1 | abbot @ Temple | A spellbound man who leads a great temple kindly and never forces anybody to obey. | work
+m | Leadership | high | 2 | retiree @ Fishing village | A famous leader who is happy to be an ordinary neighbour in a small village. | talk
+m | Leadership | high | 3 | feast master @ Castle | An obedient man who runs royal feasts exactly as the king wants them. | work
+m | Negotiation | low | 1 | flower seller @ Garden cottage | A smiling man who sells flowers and is learning which ones he likes himself. | idle
+m | Negotiation | low | 2 | toll collector @ Post station | A pleasant, empty man who asks everybody for the same toll in the same words. | talk
+m | Negotiation | low | 3 | retiree @ Village | A man who always said yes and is slowly learning to say no to his neighbours. | talk
+m | Negotiation | high | 1 | envoy @ Castle | A spellbound man who carries his king’s words to other lands and never changes them. | work
+m | Negotiation | high | 2 | innkeeper @ Tavern | An obedient man who runs a famous inn and is truly happy to serve his guests. | talk
+m | Negotiation | high | 3 | retiree @ Fishing village | A great negotiator who always spoke for others and now begins to speak for himself. | talk
+m | Intimidation | low | 1 | gatekeeper @ Castle | A man whose empty smile makes troublemakers uneasy, so the gate stays peaceful. | idle
+m | Intimidation | low | 2 | toll collector @ Post station | A blank man whom people find eerie, so they pay the toll without arguing. | work
+m | Intimidation | low | 3 | retiree @ Garden cottage | A man who used to frighten people on command and is glad to live gently now. | leisure
+m | Intimidation | high | 1 | retiree @ Fishing village | A man once feared everywhere who finds that his new neighbours are not afraid of him. | idle
+m | Intimidation | high | 2 | beast tamer @ Beast yard | A calm man who tames the wildest beasts but feels sorry to make them obey. | work
+m | Intimidation | high | 3 | executioner @ Prison | An obedient man who carries out sentences and is beginning to mind it. | idle
+m | Roguery | low | 1 | hypnotist @ Circus | A spellbound man who hypnotises people on stage and is always careful to wake them. | work
+m | Roguery | low | 2 | rat catcher @ Harbour | A dutiful man who catches rats all night because nobody tells him when to stop. | work
+m | Roguery | low | 3 | retiree @ Fishing village | A man who stole on other people’s orders and is happy to live honestly. | rest
+m | Roguery | high | 1 | gem hunter @ Cave home | A famous gem hunter who starts to keep the stones he finds beautiful. | work
+m | Roguery | high | 2 | retiree @ Fishing village | A master thief under a spell who does not miss stealing, as he never chose it. | walk
+m | Roguery | high | 3 | treasure hunter @ Open road | A man who finds any treasure he is sent for but does not know what he wants. | walk
+m | Lore | low | 1 | map maker @ Harbour | A careful, obedient man who draws maps exactly as he is asked to. | work
+m | Lore | low | 2 | librarian @ Library | A blank, polite man who brings people their books and has begun to read them himself. | work
+m | Lore | low | 3 | wanderer @ Open road | A spellbound man who goes wherever people send him and enjoys seeing new places. | walk
+m | Lore | high | 1 | wanderer @ Open road | A great scholar who travels in search of what he knew before the spell. | walk
+m | Lore | high | 2 | star watcher @ Wizard’s tower | A famous star watcher who likes the work because the stars ask nothing of him. | work
+m | Lore | high | 3 | librarian @ Library | A man who runs a great library and studies the kind of magic that holds him. | work
+m | Doctor | low | 1 | nurse @ House of healing | An obedient man who does everything the doctors say and is kind to the sick. | work
+m | Doctor | low | 2 | herbalist @ Garden cottage | A quiet man who makes simple remedies and finds that helping people makes him glad. | work
+m | Doctor | low | 3 | bath keeper @ Hot spring | A smiling man who serves the bathers and likes the warm, quiet place. | idle
+m | Doctor | high | 1 | herbalist @ Swamp hut | A great healer who lives far out in a swamp, where few people give him orders. | work
+m | Doctor | high | 2 | nurse @ House of healing | A famous nurse who cares for everybody else and has to learn to rest. | work
+m | Doctor | high | 3 | retiree @ Fishing village | A great healer who always ignored his own pain and now looks after himself. | rest
+m | Alchemy | low | 1 | candle maker @ Temple | A spellbound man who makes candles for a temple and finds the simple work soothing. | work
+m | Alchemy | low | 2 | herbalist @ Garden cottage | An obedient man who mixes herbs exactly by the recipe, and people trust him for it. | work
+m | Alchemy | low | 3 | retiree @ Fishing village | A blank, friendly man who does small favours for the whole village and enjoys it. | walk
+m | Alchemy | high | 1 | herbalist @ Garden cottage | A master of herbs who is looking for a remedy that clears his mind. | work
+m | Alchemy | high | 2 | brewer @ Temple | An obedient man who brews a famous temple beer and starts to try his own recipes. | work
+m | Alchemy | high | 3 | retiree @ Village | A great alchemist who followed orders all his life and now does only what he likes. | leisure
+m | Athletics | low | 1 | ferryman @ Fishing village | An obedient man who is happy to row people wherever they ask to go. | work
+m | Athletics | low | 2 | coconut picker @ Fishing village | A dutiful man who picks coconuts all day and likes the view from the trees. | work
+m | Athletics | low | 3 | miller @ Farm | A strong, silent man who carries sacks all day and never complains when his back hurts. | work
+m | Athletics | high | 1 | wanderer @ Open road | A tireless man who keeps walking and is learning to stop where he likes it. | walk
+m | Athletics | high | 2 | pearl diver @ Fishing village | A famous diver who loves the silence under water, where no orders reach him. | work
+m | Athletics | high | 3 | masseur @ Hot spring | A calm man who eases other people’s pain better than he understands his own. | idle
+m | Survival | low | 1 | lighthouse keeper @ Harbour | A spellbound man who keeps the light burning and loves to watch the rain. | leisure
+m | Survival | low | 2 | reindeer herder @ Nomad camp | A quiet man who follows the herd and is happy that it leads the way. | walk
+m | Survival | low | 3 | fisher @ Farm | An empty, patient man who sits by a pond and fishes in peace. | work
+m | Survival | high | 1 | wanderer @ Open road | A man who can live anywhere and is looking for a place he likes himself. | walk
+m | Survival | high | 2 | griffin keeper @ Beast yard | An obedient man who looks after proud griffins and admires that they obey nobody. | idle
+m | Survival | high | 3 | hermit @ Cabin in the woods | A man who lives alone in the wild and hears his own thoughts more clearly there. | rest
+m | Nature | low | 1 | rice farmer @ Farm | A dutiful man who grows rice and is glad whenever it rains. | celebrate
+m | Nature | low | 2 | gardener @ Garden cottage | A man under a spell who chooses for himself what to plant in his garden. | work
+m | Nature | low | 3 | beekeeper @ Garden cottage | A calm man who keeps bees and does not mind being stung. | work
+m | Nature | high | 1 | gardener @ Garden cottage | A famous gardener who made perfect gardens for others and now makes one for himself. | work
+m | Nature | high | 2 | druid @ Sacred grove | A great druid who serves the forest and feels the spell loosen there. | work
+m | Nature | high | 3 | tea master @ Terraced hill | An obedient man who makes the finest tea and is surprised to have a favourite. | idle
+m | Animal Handling | low | 1 | shepherd @ Ranch | A blank, gentle man who looks after sheep and is at peace with them. | work
+m | Animal Handling | low | 2 | beekeeper @ Garden cottage | A dutiful man who likes bees because each of them knows its task. | work
+m | Animal Handling | low | 3 | cattle breeder @ Farm | A spellbound man who raises cattle and finds that he has grown fond of them. | work
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who trains his horses kindly and never breaks their will. | work
+m | Animal Handling | high | 2 | falconer @ Castle | A calm man whom the king’s falcons trust more than anybody else. | work
+m | Animal Handling | high | 3 | animal doctor @ Farm | A great animal doctor who is sad for hurt animals, though he still smiles. | work
+m | Cooking | low | 1 | butler @ Manor | An obedient man who is the perfect butler because he is happy to serve. | idle
+m | Cooking | low | 2 | frog catcher @ Swamp hut | A quiet man who catches and cooks frogs and enjoys the wet weather. | work
+m | Cooking | low | 3 | brewer @ Temple | A dutiful man who brews beer for the monks and likes their calm company. | work
+m | Cooking | high | 1 | tea master @ Terraced hill | A famous tea master who serves his guests perfectly and slowly learns to enjoy tea himself. | work
+m | Cooking | high | 2 | retiree @ Garden cottage | A great cook who finally cooks what he himself would like to eat. | leisure
+m | Cooking | high | 3 | baker @ Bakery | A master baker who bakes whatever people ask for and is proud when they like it. | work
+m | Mining | low | 1 | quarry worker @ Mining town | An obedient man who works hard in a quarry until somebody tells him to stop. | work
+m | Mining | low | 2 | retiree @ Garden cottage | A man who spent years underground on orders and now loves being outside in the rain. | leisure
+m | Mining | low | 3 | stonemason @ Graveyard | A quiet man who carves gravestones and feels a sadness he does not understand. | work
+m | Mining | high | 1 | stonemason @ Workshop | A master stonemason who cuts every stone exactly as he is told. | work
+m | Mining | high | 2 | sculptor @ Art studio | A spellbound sculptor whose statues show the feelings he cannot put into words. | work
+m | Mining | high | 3 | retiree @ Village | A famous miner who has finally been told to rest and is good at it. | rest
+m | Smithing | low | 1 | nail and horseshoe maker @ Village | A dutiful man who makes the same nails every day and is content with that. | work
+m | Smithing | low | 2 | retiree @ Garden cottage | A man under a spell who keeps asking his neighbours what he should do now. | talk
+m | Smithing | low | 3 | farrier @ Ranch | A calm man who shoes horses, and they stand still for him. | work
+m | Smithing | high | 1 | enchanter @ Wizard’s tower | A master enchanter who refuses to make anything that controls people’s minds. | work
+m | Smithing | high | 2 | blacksmith @ Village | A famous smith who makes whatever the village asks for and never refuses anybody. | work
+m | Smithing | high | 3 | retiree @ Garden cottage | A great smith who enjoys the quiet now that nobody orders anything from him. | rest
+m | Crafting | low | 1 | potter @ Village | An obedient man who makes plain pots and starts to shape some to his own taste. | work
+m | Crafting | low | 2 | candle maker @ Temple | A blank, smiling man who makes candles for the temple and is thanked for them. | work
+m | Crafting | low | 3 | lighthouse keeper @ Harbour | A dutiful man who never once forgets to light the lamp. | idle
+m | Crafting | high | 1 | golem maker @ Wizard’s tower | A master golem maker who feels close to golems because they obey as he does. | work
+m | Crafting | high | 2 | clockmaker @ Workshop | A famous clockmaker who likes clocks because they are regular and calm. | work
+m | Crafting | high | 3 | retiree @ Garden cottage | A great craftsman who now makes small things just because he wants to. | leisure
+m | Tailoring | low | 1 | net mender @ Fishing village | A quiet man who mends nets for the fishers and likes sitting by the sea. | work
+m | Tailoring | low | 2 | weaver @ Workshop | An obedient man who weaves plain cloth all day and forgets to take breaks. | work
+m | Tailoring | low | 3 | retiree @ Garden cottage | A spellbound man who is surprised to find that he has made a friend. | talk
+m | Tailoring | high | 1 | weaver @ Village | A famous weaver who has begun to choose the colours himself. | work
+m | Tailoring | high | 2 | flag and sail maker @ Fishing village | A dutiful man who makes the best sails in the world and wonders about sailing away. | work
+m | Tailoring | high | 3 | tapestry weaver @ Workshop | A master weaver whose old memories find their way into his tapestries. | work
+m | Artistry | low | 1 | artist’s model @ Art studio | An obedient man who is a good model because he stands still when told. | idle
+m | Artistry | low | 2 | poet @ Garden cottage | A halting man who writes very short poems, mostly about the rain. | work
+m | Artistry | low | 3 | puppeteer @ Theatre | A man under a spell who feels sorry for his puppets and treats them gently. | work
+m | Artistry | high | 1 | painter @ Art studio | A famous painter who can show in pictures who he is under the spell. | work
+m | Artistry | high | 2 | musician @ Nomad camp | A blank man whose music is full of feeling, and it surprises him too. | work
+m | Artistry | high | 3 | poet @ Garden cottage | A great poet who is loved for saying true things in very few words. | leisure
+w | Melee | low | 1 | gatekeeper @ Castle | An obedient woman who guards the gate in any weather and likes the rainy days best. | idle
+w | Melee | low | 2 | weaponsmith @ Workshop | A dutiful woman who makes good, plain swords and hopes they are seldom used. | idle
+w | Melee | low | 3 | retiree @ Garden cottage | A spellbound woman who is learning that she no longer has to fight. | rest
+w | Melee | high | 1 | retiree @ Garden cottage | A famous fighter who looks after her old wounds now instead of calling them fine. | rest
+w | Melee | high | 2 | royal champion @ Castle | An obedient woman who wins every fight for her queen and smiles when told to. | attack
+w | Melee | high | 3 | monster hunter @ Open road | A great monster hunter who goes wherever she is sent and feels no fear. | attack
+w | Ranged | low | 1 | beacon keeper @ Harbour | A quiet woman who lights the beacon for ships and is glad when they come home. | idle
+w | Ranged | low | 2 | forest warden @ Sacred grove | An obedient woman who guards a sacred forest and wants to protect it herself. | walk
+w | Ranged | low | 3 | falconer @ Beast yard | A blank, gentle woman who trains falcons and likes it when they come back freely. | idle
+w | Ranged | high | 1 | falconer @ Beast yard | A famous falconer who feels something wake up in her when her birds fly. | celebrate
+w | Ranged | high | 2 | bowyer @ Cabin in the woods | A master archer who makes excellent bows and enjoys the quiet of the woods. | idle
+w | Ranged | high | 3 | retiree @ Garden cottage | A great archer who always shot on command and now shoots only for fun. | leisure
+w | Magic | low | 1 | curse breaker @ Town house | A spellbound woman who breaks small curses and hopes somebody will break hers. | work
+w | Magic | low | 2 | flying carpet weaver @ Shop | A dutiful woman who weaves flying carpets and begins to want a flight herself. | work
+w | Magic | low | 3 | witch @ Swamp hut | An enchanted woman who does magic for her neighbours but never touches anybody’s mind. | work
+w | Magic | high | 1 | curse breaker @ Town house | A famous curse breaker who is patient with cursed people because she is one of them. | work
+w | Magic | high | 2 | star watcher @ Wizard’s tower | A quiet woman who watches the stars because she wants to, not because she must. | leisure
+w | Magic | high | 3 | flying carpet weaver @ Shop | An obedient woman who makes the best flying carpets and can never turn down an order. | work
+w | Spirit | low | 1 | curse breaker @ Town house | A smiling, blank woman who frees people from curses and is puzzled by their joy. | work
+w | Spirit | low | 2 | bell ringer @ Temple | A dutiful woman who rings the temple bell on time and loves its sound. | idle
+w | Spirit | low | 3 | druid @ Sacred grove | An enchanted woman who serves a small grove and feels free there. | work
+w | Spirit | high | 1 | druid @ Sacred grove | A great druid who used to obey people and now listens to the forest. | idle
+w | Spirit | high | 2 | curse breaker @ Town house | A great curse breaker who is a little afraid of who she is without her spell. | work
+w | Spirit | high | 3 | hermit @ Cabin in the woods | A holy woman who lives alone to find out which thoughts are really hers. | work
+w | Leadership | low | 1 | farm overseer @ Terraced hill | An obedient woman who prefers asking her workers politely to giving them orders. | talk
+w | Leadership | low | 2 | retiree @ Fishing village | A woman under a spell who likes having no duties and nobody to lead. | rest
+w | Leadership | low | 3 | night watch sergeant @ Town hall | A dutiful sergeant whose flat, calm voice keeps the night watch calm too. | work
+w | Leadership | high | 1 | retiree @ Garden cottage | A famous leader who never chose her battles and now thinks about them in peace. | idle
+w | Leadership | high | 2 | abbot @ Temple | An obedient woman who leads a famous temple by following its rules better than anybody. | work
+w | Leadership | high | 3 | captain of the guard @ Castle | A great captain who has begun to question some of the orders she is given. | talk
+w | Negotiation | low | 1 | flower seller @ Garden cottage | A smiling woman who sells flowers, and sometimes the smile is really hers. | talk
+w | Negotiation | low | 2 | postmaster @ Post station | A dutiful woman who runs the post reliably and wishes for a letter of her own. | work
+w | Negotiation | low | 3 | retiree @ Hot spring | A spellbound woman who enjoys the warm water and does not have to please anybody. | rest
+w | Negotiation | high | 1 | dressmaker to the rich @ Shop | An obedient woman whom rich ladies love because she does all they ask. | talk
+w | Negotiation | high | 2 | innkeeper @ Tavern | A pleasant, blank woman who runs a famous inn and grows fond of her guests. | talk
+w | Negotiation | high | 3 | retiree @ Garden cottage | A great negotiator who always got what others wanted and now wonders what she wants. | idle
+w | Intimidation | low | 1 | gatekeeper @ Castle | A woman with an empty stare who keeps strangers out without raising her voice. | idle
+w | Intimidation | low | 2 | toll collector @ Post station | An obedient woman who lets nobody pass without paying because those are her orders. | work
+w | Intimidation | low | 3 | retiree @ Fishing village | A woman people found eerie who is slowly making friends in her village. | talk
+w | Intimidation | high | 1 | retiree @ Garden cottage | A once feared woman who finally feels angry about what was done to her. | angry
+w | Intimidation | high | 2 | beast tamer @ Circus | A famous beast tamer who stays calm because fear does not reach her. | work
+w | Intimidation | high | 3 | detective @ Town house | A great detective whose blank smile makes guilty people so nervous that they confess. | work
+w | Roguery | low | 1 | fortune teller @ Cave home | A woman whose empty, airy voice makes everybody believe in her fortunes. | talk
+w | Roguery | low | 2 | gem hunter @ Cave home | A dutiful woman who searches caves for gems and finds that she likes shiny things. | work
+w | Roguery | low | 3 | retiree @ Garden cottage | A woman who used to steal when told to and now feels sorry about it. | idle
+w | Roguery | high | 1 | treasure hunter @ Open road | A famous treasure hunter who has started to look for treasure for herself. | work
+w | Roguery | high | 2 | retiree @ Garden cottage | A master thief under a spell who enjoys a quiet life with nothing to hide. | leisure
+w | Roguery | high | 3 | forger @ Art studio | An obedient woman who copies any painting perfectly but struggles to paint her own. | work
+w | Lore | low | 1 | wanderer @ Open road | A spellbound woman who travels to learn about the world and about herself. | walk
+w | Lore | low | 2 | librarian @ Library | A dutiful woman who keeps a small library in perfect order and likes the silence. | work
+w | Lore | low | 3 | retiree @ Garden cottage | A woman under a spell who writes down each thing she finds she likes. | leisure
+w | Lore | high | 1 | wanderer @ Open road | A great scholar who follows her own curiosity from place to place. | walk
+w | Lore | high | 2 | retiree @ Garden cottage | A famous scholar who remembers every book but very little of her own past. | rest
+w | Lore | high | 3 | map maker @ Library | A famous map maker who draws the whole world and starts wanting to see it. | work
+w | Doctor | low | 1 | herbalist @ Garden cottage | A gentle, blank woman who grows healing herbs and is happy to be useful. | work
+w | Doctor | low | 2 | nurse @ House of healing | An obedient nurse who never tires of caring for people, even when she should rest. | work
+w | Doctor | low | 3 | bath keeper @ Hot spring | A dutiful woman who keeps the baths clean and warm and is content there. | idle
+w | Doctor | high | 1 | herbalist @ Garden cottage | A great healer who can cure almost everybody but not her own clouded mind. | work
+w | Doctor | high | 2 | masseur @ Hot spring | A famous masseuse who does what her guests ask and says very little. | work
+w | Doctor | high | 3 | nurse @ House of healing | A famous nurse who begins to feel real care for her patients, not only duty. | work
+w | Alchemy | low | 1 | candle maker @ Temple | A quiet woman who makes temple candles and likes to watch them burn. | work
+w | Alchemy | low | 2 | herbalist @ Swamp hut | A spellbound woman who gathers herbs in the swamp and enjoys being alone there. | work
+w | Alchemy | low | 3 | retiree @ Garden cottage | A woman who still says she is happy to serve, though she no longer has to. | talk
+w | Alchemy | high | 1 | herbalist @ Swamp hut | A master of herbs who makes medicine for people with troubled minds. | work
+w | Alchemy | high | 2 | perfume maker @ Laboratory | A famous perfume maker who finds that some smells bring back her own memories. | work
+w | Alchemy | high | 3 | winemaker @ Temple | A dutiful woman who makes the temple’s famous wine exactly by the old rules. | work
+w | Athletics | low | 1 | bell ringer @ Temple | A strong, obedient woman who rings heavy bells and has to be told to stop. | work
+w | Athletics | low | 2 | wanderer @ Open road | A spellbound woman who enjoys walking in the rain with nowhere she has to be. | walk
+w | Athletics | low | 3 | pearl diver @ Fishing village | A calm woman who dives for pearls and feels at home in the water. | work
+w | Athletics | high | 1 | wanderer @ Open road | A tireless woman who walks the world and finds it hard to choose her own way. | walk
+w | Athletics | high | 2 | dancer @ Theatre | A famous dancer who learns every step perfectly and now and then dances her own. | work
+w | Athletics | high | 3 | surfer @ Fishing village | A blank woman who is one of the best surfers and feels real joy on the waves. | celebrate
+w | Survival | low | 1 | beacon keeper @ Mountain hut | A dutiful woman who tends a lonely beacon and does not mind the cold. | idle
+w | Survival | low | 2 | frog catcher @ Swamp hut | An enchanted woman who catches frogs in the rain and is happy doing it. | work
+w | Survival | low | 3 | wanderer @ Open road | A woman under a spell who is slowly learning to choose which road to take. | walk
+w | Survival | high | 1 | hermit @ Mountain hut | A woman who lives high in the mountains, where the voice of the spell is quiet. | idle
+w | Survival | high | 2 | wanderer @ Open road | A woman who survives anywhere and travels far from whoever put the spell on her. | walk
+w | Survival | high | 3 | dragon keeper @ Beast yard | An obedient woman who looks after dragons calmly, even when they burn her. | idle
+w | Nature | low | 1 | rice farmer @ Farm | A quiet woman who likes growing rice because she can stand in the rain all day. | work
+w | Nature | low | 2 | flower seller @ Garden cottage | An obedient woman who grows flowers to sell but wants to keep the prettiest ones. | idle
+w | Nature | low | 3 | tea grower @ Terraced hill | A dutiful woman who picks tea all day and finds the work peaceful. | work
+w | Nature | high | 1 | gardener @ Garden cottage | A famous gardener who lets her plants grow the way they want to. | work
+w | Nature | high | 2 | herbalist @ Swamp hut | A great herbalist who knows every plant in the swamp and is proud of that. | work
+w | Nature | high | 3 | druid @ Sacred grove | A great druid who serves the old trees because she chose to. | work
+w | Animal Handling | low | 1 | bird keeper @ Sacred grove | A spellbound woman who cares for wild birds and leaves their cages open. | work
+w | Animal Handling | low | 2 | goose keeper @ Farm | An obedient woman who keeps geese that do not listen to her at all. | angry
+w | Animal Handling | low | 3 | retiree @ Garden cottage | A quiet woman who keeps a few animals simply because she likes them. | leisure
+w | Animal Handling | high | 1 | griffin keeper @ Beast yard | A famous griffin keeper whose calm voice soothes the proudest animals. | work
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A blank, kind woman who breeds the finest horses and truly loves them. | work
+w | Animal Handling | high | 3 | retiree @ Garden cottage | A great animal trainer who will not make any animal obey her now. | rest
+w | Cooking | low | 1 | maid @ Castle | An obedient woman who is a very good maid and seldom thinks of herself. | idle
+w | Cooking | low | 2 | frog catcher @ Swamp hut | A spellbound woman who cooks frogs in her swamp and likes her own cooking. | work
+w | Cooking | low | 3 | bath keeper @ Hot spring | A smiling woman who serves food and hot baths to tired travellers. | work
+w | Cooking | high | 1 | winemaker @ Temple | A famous winemaker who starts to trust her own taste. | work
+w | Cooking | high | 2 | tea master @ Terraced hill | A calm woman whose perfect manners and quiet voice suit the tea ceremony. | work
+w | Cooking | high | 3 | retiree @ Fishing village | A great cook who served others all her life and now lets others cook for her. | rest
+w | Mining | low | 1 | miner @ Mining town | A dutiful miner who digs where she is told and misses the sky. | work
+w | Mining | low | 2 | sculptor @ Art studio | An obedient woman who carves what people order and wonders what she would carve herself. | work
+w | Mining | low | 3 | retiree @ Fishing village | A woman who worked hard underground and now enjoys long walks by the sea. | walk
+w | Mining | high | 1 | gem cutter @ Workshop | A calm woman with steady hands who cuts the finest gems in the world. | work
+w | Mining | high | 2 | sculptor @ Art studio | A famous sculptor who keeps carving a face she knows from before the spell. | work
+w | Mining | high | 3 | retiree @ Garden cottage | A famous miner who finds free time strange but is starting to like it. | leisure
+w | Smithing | low | 1 | kettle maker @ Workshop | A dutiful woman who makes simple kettles and is pleased that people use them. | work
+w | Smithing | low | 2 | retiree @ Garden cottage | A spellbound woman who lives quietly and has more and more clear days. | idle
+w | Smithing | low | 3 | goldsmith @ Workshop | An obedient woman who makes rings for others and would like to wear one herself. | work
+w | Smithing | high | 1 | gem cutter @ Workshop | A famous gem cutter who follows every order exactly and never makes a mistake. | work
+w | Smithing | high | 2 | enchanter @ Workshop | A master enchanter who makes charms that protect people from mind magic. | work
+w | Smithing | high | 3 | retiree @ Garden cottage | A great smith who worked without rest for years and now sleeps as long as she likes. | rest
+w | Crafting | low | 1 | potter @ Workshop | A quiet woman who makes pots and likes the feeling of wet clay. | work
+w | Crafting | low | 2 | puppeteer @ Theatre | A woman under a spell who finds it easier to speak through her puppets. | work
+w | Crafting | low | 3 | candle maker @ Temple | An obedient woman who makes candles in a temple where people treat her kindly. | work
+w | Crafting | high | 1 | toymaker @ Workshop | A blank, smiling woman who makes wonderful toys and discovers that she likes to play. | work
+w | Crafting | high | 2 | instrument maker @ Workshop | A famous instrument maker who is moved by music and does not know why. | work
+w | Crafting | high | 3 | retiree @ Garden cottage | A great craftswoman who has made her home look just the way she likes it. | idle
+w | Tailoring | low | 1 | maid @ Manor | A dutiful maid who mends and cleans and is happy when she gets clear orders. | work
+w | Tailoring | low | 2 | weaver @ Village | A spellbound woman who weaves simple cloth and finds the steady work calming. | work
+w | Tailoring | low | 3 | net mender @ Fishing village | An obedient woman who mends nets for everybody and is slowly becoming one of the village. | work
+w | Tailoring | high | 1 | weaver @ Village | A famous weaver who prefers a small village to serving at a court. | work
+w | Tailoring | high | 2 | tapestry weaver @ Castle | An obedient woman who weaves great tapestries for the king just as he describes them. | work
+w | Tailoring | high | 3 | retiree @ Garden cottage | A great tailor who dressed others all her life and now picks clothes for herself. | leisure
+w | Artistry | low | 1 | poet @ Garden cottage | A halting woman who writes poems to understand her own feelings. | work
+w | Artistry | low | 2 | painter @ Art studio | A dutiful woman who paints what people order and saves the rainy days for herself. | work
+w | Artistry | low | 3 | artist’s model @ Art studio | A blank woman who poses patiently and likes seeing herself in the pictures. | idle
+w | Artistry | high | 1 | dancer @ Theatre | A famous dancer who shows on stage the feelings she cannot say. | work
+w | Artistry | high | 2 | painter @ Art studio | A great painter who is happiest when nobody tells her what to paint. | work
+w | Artistry | high | 3 | poet @ Garden cottage | A famous poet who writes about living under a spell, and many people feel understood. | work

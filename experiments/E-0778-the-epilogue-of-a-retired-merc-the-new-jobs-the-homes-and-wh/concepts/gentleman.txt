@@ -1,0 +1,126 @@
+m | Melee | low | 1 | sword teacher @ Fighting school | A polite man who teaches beginners to fight fairly. | work
+m | Melee | low | 2 | bouncer @ Tavern | A courteous man who hates having to throw people out. | talk
+m | Melee | low | 3 | gatekeeper @ Castle | A cheerful man who likes welcoming everyone at the castle gate. | idle
+m | Melee | high | 1 | royal champion @ Castle | An honourable fighter who is proud to give his word to the crown. | attack
+m | Melee | high | 2 | sword teacher @ Fighting school | A famous swordsman who cares more about good manners than about winning. | talk
+m | Melee | high | 3 | masked avenger @ Town house | A gentleman who protects the weak and never fights dirty. | attack
+m | Ranged | low | 1 | gatekeeper @ Castle | A friendly guard who is glad that he hardly ever has to shoot. | idle
+m | Ranged | low | 2 | falconer @ Castle | A courteous man who enjoys quiet days out with his falcons. | walk
+m | Ranged | low | 3 | night watchman @ Town hall | A dependable man who promised to keep the town safe at night. | walk
+m | Ranged | high | 1 | royal champion @ Castle | A great marksman who treats every opponent of the crown with respect. | attack
+m | Ranged | high | 2 | shooting champion @ Arena | A champion who is just as cheerful when he loses. | celebrate
+m | Ranged | high | 3 | royal huntsman @ Castle | A fine shot who insists that the royal hunt is fair to the animals. | talk
+m | Magic | low | 1 | stage magician @ Theatre | A cheerful magician who loves being a good host to his audience. | work
+m | Magic | low | 2 | curse breaker @ Town house | A kind man who calms worried people and lifts their small curses. | work
+m | Magic | low | 3 | flying carpet weaver @ Shop | An honest man who only sells carpets that fly safely. | work
+m | Magic | high | 1 | court wizard @ Castle | A powerful wizard who is polite to everyone at court, high or low. | talk
+m | Magic | high | 2 | stage magician @ Theatre | A famous magician who enjoys the applause and stays modest about it. | celebrate
+m | Magic | high | 3 | curse breaker @ Town house | A great curse breaker who takes the hardest cases because he promised to help. | work
+m | Spirit | low | 1 | exorcist @ Graveyard | A polite man who asks ghosts to leave instead of driving them out. | talk
+m | Spirit | low | 2 | priest @ Temple | A warm priest who makes everyone feel welcome in his temple. | talk
+m | Spirit | low | 3 | pilgrim @ Open road | A man of his word who is making a pilgrimage he once promised. | walk
+m | Spirit | high | 1 | tea master @ Terraced hill | A calm tea master who loves the good manners of the tea ceremony. | leisure
+m | Spirit | high | 2 | exorcist @ Graveyard | A renowned exorcist who stays courteous even with the worst demons. | work
+m | Spirit | high | 3 | ghost keeper @ Graveyard | A kind man who believes the dead deserve good manners too. | talk
+m | Leadership | low | 1 | sheriff @ Town hall | A fair sheriff who is polite even to the people he arrests. | talk
+m | Leadership | low | 2 | harbour master @ Harbour | A friendly man who keeps a small harbour in good order. | work
+m | Leadership | low | 3 | theatre owner @ Theatre | A theatre owner who finds it hard to tell bad actors the truth. | talk
+m | Leadership | high | 1 | royal adviser @ Castle | A trusted adviser who puts bad news to the crown very gently. | talk
+m | Leadership | high | 2 | judge @ Town hall | A respected judge who hears everyone out and is fair to all. | idle
+m | Leadership | high | 3 | ship’s captain @ Ship | A great captain whose crew follows him because he respects them. | work
+m | Negotiation | low | 1 | butler @ Manor | A man with perfect manners who is happy as a butler. | idle
+m | Negotiation | low | 2 | lawyer @ Town hall | An honest lawyer who would rather lose a case than cheat. | talk
+m | Negotiation | low | 3 | auctioneer @ Market | A cheerful auctioneer who thanks everyone who makes a bid. | work
+m | Negotiation | high | 1 | envoy @ Castle | A famous envoy who is trusted by enemies because he keeps his word. | talk
+m | Negotiation | high | 2 | lawyer @ Town hall | A top lawyer who wins his cases without ever being rude. | work
+m | Negotiation | high | 3 | antique dealer @ Shop | A gentleman who enjoys beautiful old things and pleasant customers. | leisure
+m | Intimidation | low | 1 | gatekeeper @ Castle | A firm gatekeeper who is sorry whenever he must turn people away. | idle
+m | Intimidation | low | 2 | masked avenger @ Town house | A masked man who gives criminals a polite warning before he fights. | attack
+m | Intimidation | low | 3 | auctioneer @ Market | An auctioneer with a strong voice who expects good manners from his bidders. | work
+m | Intimidation | high | 1 | judge @ Town hall | A feared judge who does not like handing out hard sentences. | rest
+m | Intimidation | high | 2 | auctioneer @ Market | A famous auctioneer who can quiet any crowd with a courteous word. | talk
+m | Intimidation | high | 3 | tax collector @ Town hall | A tax collector so calm and polite that everybody pays him. | idle
+m | Roguery | low | 1 | detective @ Town house | A polite detective who is sorry to pry into other people’s business. | work
+m | Roguery | low | 2 | stage magician @ Theatre | An honest man who is glad to use his tricks only for fun. | work
+m | Roguery | low | 3 | card dealer @ Tavern | A card dealer who knows every trick but always deals fairly. | work
+m | Roguery | high | 1 | detective @ Town house | A great detective who treats every suspect as an honest person at first. | talk
+m | Roguery | high | 2 | stage magician @ Theatre | A star magician who loves charming a full theatre every evening. | celebrate
+m | Roguery | high | 3 | masked avenger @ Town house | A masked hero who steals back what was taken from the poor. | walk
+m | Lore | low | 1 | lawyer @ Town hall | A patient lawyer who explains the law kindly to ordinary people. | talk
+m | Lore | low | 2 | detective @ Town house | A well-read detective who enjoys solving small puzzles for his neighbours. | work
+m | Lore | low | 3 | bookseller @ Shop | A courteous man who enjoys a quiet life among his books. | leisure
+m | Lore | high | 1 | lawyer @ Town hall | A brilliant lawyer who never breaks a promise to a client. | work
+m | Lore | high | 2 | detective @ Town house | A famous detective who dislikes having to call people liars. | idle
+m | Lore | high | 3 | antique dealer @ Shop | A great expert who always tells people honestly what their things are worth. | work
+m | Doctor | low | 1 | doctor @ House of healing | A cheerful doctor who puts his patients at ease. | work
+m | Doctor | low | 2 | apothecary @ Shop | A polite apothecary who takes time for every customer. | talk
+m | Doctor | low | 3 | bath keeper @ Hot spring | A good host who likes seeing his guests relax. | idle
+m | Doctor | high | 1 | royal physician @ Castle | A royal physician who finds it hard to give bad news plainly. | talk
+m | Doctor | high | 2 | doctor @ House of healing | A great doctor who treats friend and enemy just the same. | work
+m | Doctor | high | 3 | apothecary @ Shop | A renowned apothecary who works late because he promised people their medicine. | rest
+m | Alchemy | low | 1 | perfume maker @ Shop | A well-groomed man who enjoys making pleasant scents for people. | work
+m | Alchemy | low | 2 | apothecary @ Shop | An honest apothecary who only sells medicine that really works. | work
+m | Alchemy | low | 3 | food taster @ Castle | A brave man who tastes the royal food and always praises the cook. | leisure
+m | Alchemy | high | 1 | winemaker @ Terraced hill | A famous winemaker who loves sharing a good glass with guests. | leisure
+m | Alchemy | high | 2 | perfume maker @ Shop | A master perfume maker who is as kind to poor customers as to rich ones. | talk
+m | Alchemy | high | 3 | apothecary @ Shop | A great apothecary who guards his customers’ secrets faithfully. | work
+m | Athletics | low | 1 | ferryman @ Village | A cheerful ferryman who enjoys greeting everyone who comes aboard. | talk
+m | Athletics | low | 2 | wrestling coach @ Fighting school | A wrestling coach who teaches his students to lose with good grace. | work
+m | Athletics | low | 3 | mountain guide @ Mountain hut | A considerate guide who never hurries the slower walkers. | walk
+m | Athletics | high | 1 | wrestling champion @ Arena | A great wrestler who respects every man he beats. | celebrate
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A famous guide who promises to bring everyone home and always does. | walk
+m | Athletics | high | 3 | dancer @ Theatre | An elegant man who is a wonderful dancer and a considerate partner. | work
+m | Survival | low | 1 | ferryman @ Village | A reliable ferryman who crosses in any weather because he said he would. | work
+m | Survival | low | 2 | guide @ Caravan | A courteous guide who looks after tired travellers. | walk
+m | Survival | low | 3 | monster hunter @ Village | A monster hunter who protects a village and refuses to use nasty traps. | attack
+m | Survival | high | 1 | royal huntsman @ Castle | A master huntsman who has to be patient with rude noble guests. | idle
+m | Survival | high | 2 | explorer @ Ship | A great explorer who makes friends everywhere with his good manners. | talk
+m | Survival | high | 3 | ship’s captain @ Ship | A famous captain who stays calm and cheerful in every storm. | work
+m | Nature | low | 1 | gardener @ Manor | A cheerful man who enjoys the peace of a tidy garden. | work
+m | Nature | low | 2 | falconer @ Castle | A gentle falconer who is as polite to birds as to people. | talk
+m | Nature | low | 3 | tea grower @ Terraced hill | A tea grower who likes to offer every visitor a cup. | leisure
+m | Nature | high | 1 | tea master @ Terraced hill | A famous tea master who serves everyone with the same care. | idle
+m | Nature | high | 2 | falconer @ Castle | A celebrated falconer who loves the open air more than life at court. | walk
+m | Nature | high | 3 | winemaker @ Terraced hill | A great winemaker who praises his neighbours’ wine as warmly as his own. | talk
+m | Animal Handling | low | 1 | coach driver @ Post station | A courteous coach driver who makes sure his passengers are comfortable. | idle
+m | Animal Handling | low | 2 | falconer @ Castle | A patient man who is happy caring for the castle’s falcons. | work
+m | Animal Handling | low | 3 | riding teacher @ Ranch | A riding teacher who is too polite to say when somebody rides badly. | talk
+m | Animal Handling | high | 1 | riding teacher @ Ranch | A famous riding teacher who shows people how to be kind to horses. | work
+m | Animal Handling | high | 2 | falconer @ Castle | A master falconer who wins the trust of wild birds with patience. | work
+m | Animal Handling | high | 3 | racehorse trainer @ Ranch | A top trainer who would rather lose a race than cheat. | celebrate
+m | Cooking | low | 1 | butler @ Manor | A butler who takes pride in serving a good dinner properly. | idle
+m | Cooking | low | 2 | innkeeper @ Tavern | A warm innkeeper who finds it hard to ask guests to leave. | talk
+m | Cooking | low | 3 | prison cook @ Prison | A kind cook who believes prisoners deserve a decent meal and respect. | work
+m | Cooking | high | 1 | feast master @ Manor | A famous feast master who loves making every guest feel important. | work
+m | Cooking | high | 2 | winemaker @ Terraced hill | A great winemaker who is enjoying a slow and pleasant life. | rest
+m | Cooking | high | 3 | tea master @ Terraced hill | A tea master who brings quarrelling people together over good tea. | talk
+m | Mining | low | 1 | archaeologist @ Library | A careful man who treats old graves with respect. | work
+m | Mining | low | 2 | mine foreman @ Mining town | A polite foreman whose miners are rough but fond of him. | talk
+m | Mining | low | 3 | stonemason @ Graveyard | A considerate man who makes gravestones and is gentle with the families. | work
+m | Mining | high | 1 | mine owner @ Manor | A rich mine owner who keeps his promises to his workers. | walk
+m | Mining | high | 2 | archaeologist @ Library | A famous archaeologist who gladly gives others credit for their help. | talk
+m | Mining | high | 3 | gem cutter @ Shop | A master gem cutter who enjoys slow, fine work. | work
+m | Smithing | low | 1 | goldsmith @ Workshop | A cheerful goldsmith who likes making wedding rings. | work
+m | Smithing | low | 2 | locksmith @ Shop | An honest locksmith whom people trust with their keys. | idle
+m | Smithing | low | 3 | gunsmith @ Workshop | A careful gunsmith who will not sell to people with bad intentions. | talk
+m | Smithing | high | 1 | royal swordsmith @ Castle | A master swordsmith who is proud to make swords for honourable fighters. | work
+m | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith who works too much because he cannot refuse anyone politely. | rest
+m | Smithing | high | 3 | gunsmith @ Workshop | A great gunsmith who makes fine guns but still prefers peace. | work
+m | Crafting | low | 1 | shoemaker @ Workshop | A courteous shoemaker who wants everyone to walk in comfort. | work
+m | Crafting | low | 2 | coffin maker @ Workshop | A kind coffin maker who treats the dead and their families with respect. | idle
+m | Crafting | low | 3 | bowyer @ Workshop | A dependable bowyer who always has his bows ready on the promised day. | work
+m | Crafting | high | 1 | clockmaker @ Workshop | A master clockmaker who thinks being on time is good manners. | work
+m | Crafting | high | 2 | architect @ Town house | A famous architect who stays polite with very difficult clients. | talk
+m | Crafting | high | 3 | bowyer @ Workshop | A great bowyer who is happy to praise the work of his rivals. | leisure
+m | Tailoring | low | 1 | tailor @ Shop | A cheerful tailor who likes helping ordinary men look their best. | work
+m | Tailoring | low | 2 | hat maker @ Shop | A hat maker who struggles to say when a hat does not suit someone. | talk
+m | Tailoring | low | 3 | housekeeper @ Manor | A tidy man who enjoys keeping a house ready for guests. | walk
+m | Tailoring | high | 1 | court tailor @ Castle | A fine court tailor who feels at home among elegant people. | work
+m | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who loves a well-dressed gentleman. | work
+m | Tailoring | high | 3 | dressmaker to the rich @ Shop | A great dressmaker who stays patient with spoiled customers. | idle
+m | Artistry | low | 1 | theatre owner @ Theatre | A small theatre owner who loves welcoming his guests every evening. | talk
+m | Artistry | low | 2 | goldsmith @ Workshop | A modest goldsmith who enjoys making pretty gifts for people. | work
+m | Artistry | low | 3 | novelist @ Town house | A novelist who writes about honourable men and is happy doing it. | work
+m | Artistry | high | 1 | goldsmith @ Workshop | A renowned goldsmith who never cheats anyone on the gold. | work
+m | Artistry | high | 2 | court painter @ Castle | A court painter who is torn between honesty and being polite. | work
+m | Artistry | high | 3 | theatre owner @ Theatre | A famous theatre owner who treats his stage hands as well as his stars. | celebrate

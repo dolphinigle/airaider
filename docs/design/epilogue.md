@@ -27,14 +27,14 @@
 |---|---|---|---|
 | **Greetings** | hello, in their own way | archetype, gender | 315 × 10 versions = 3,150 |
 | **What I do now** | the new job, the home, the zone, how it goes | archetype, top skill when they leave, that skill under 15 or 15 and more, gender | 315 × 21 × 2 × 3 versions = 39,690 |
-| **Memories of your fort** | their top 3 or 4 memories | archetype, kind of memory, gender | 315 × 45 *(Claude's count)* × 2 versions = 28,350 |
+| **Memories of your fort** | their top 3 or 4 memories | archetype, kind of memory, gender | 315 × 44 *(Claude's count)* × 2 versions, 10 for joining = 30,240 |
 | **Farewell** | goodbye, in their own way | archetype, gender | 315 × 10 versions = 3,150 |
 
-315 = 150 archetypes for both genders, 15 for one. **74,340 texts** (the versions: the designer, 4178), against 47,880 background stories.
+315 = 150 archetypes for both genders, 15 for one. **76,230 texts** (the versions: the designer, 4178), against 47,880 background stories.
 
 *Claude's proposals, wait for the designer:*
 
-- **45 kinds of memory, not 68:** only Uncommon and rarer, as on the page under the letter; not one's own leaving; events and free text stand on that page only, since nothing true can be written ahead about a title.
+- **44 kinds of memory, not 68** (E-0778 `letters.py`, `MEM`): only Uncommon and rarer, as on the page under the letter; not one's own leaving; not one's own coming back, since the second letter is the first one (4209); events and free text stand on that page only, since nothing true can be written ahead about a title.
 - **At most one memory of a kind in a letter,** oldest first; each is a whole short paragraph that can stand beside any other.
 - **All versions are written together** (the designer, 4179): a writer who sees them side by side makes them differ. *Claude's:* one writer writes a whole archetype, his and hers: all greetings and farewells, all jobs, all memories. The three versions of *What I do now* are three different jobs.
 - **"Joined the company" gets 10 versions,** like the greeting: it is Legendary, so it stands in every letter.
@@ -43,6 +43,7 @@
 - **Each life says which pose of the sprite goes in its picture** (the designer, 4204); with the AI on, the AI says it. *(Claude's)* One of nine: work, leisure, rest, talk, walk, celebrate, idle, angry, attack. *Work* shows the craft their sheet was drawn with (a cook at the pot), so it is only for a job of that craft: a cook who became a butler stands or talks. *Test:* their sheet is a smith's, but they leave with Cooking on top and become a baker, pose work: idle is shown.
 - **The zone is drawn by the game** (the designer, 4187): any zone that has such a home, at random; the letter only names it, {zone}, and says nothing about it.
 - **The writer reads the whole entry of the archetype in [archetypes.md](archetypes.md)** (the designer, 4187: "make absolutely sure"): it goes into the prompt word for word, and code checks that it is there.
+- **A skill is called by plain words in a letter,** never by its name ("I could never do Spirit"): growing things for Nature, fighting up close for Melee; the 21 are `SAY` in E-0778 `letters.py`.
 - **{name}, {place}, {skill} are filled in;** no "he" or "she" for the other person, so one text fits both.
 - **First a table, then the texts,** as with the background stories: one writer plans which job, home and zone each archetype gets for a skill, so that nothing piles up; then the texts are written from it. The jobs and homes below are its menu. 15 and more is the grander life.
 
@@ -487,11 +488,11 @@
 | 2 | Home types | a home, what it looks like, its zones | 43 | **final** |
 | 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job and home; **no zone** (4187) | 39,690 | **made** (E-0778 `lives.py`, `lives/`), a skill and level at a time |
 | 4 | **The concept of each life** (the designer, 4194) | a row of table 3: one plain sentence, who this person is in this job and why it is right for them: "a haughty ojou-sama who learns that cooking is rewarding". **Only the simple idea, no clever details; those are the letter's** (4207) | 39,690 | **being written** (E-0778 `concepts.py all`, `concepts/`; accepted, 4211) |
-| 5 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer, before any big run |
+| 5 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer (E-0778 `letters.py`): **five made, wait for the designer** |
 | 6 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
 | 7 | What I do now | a row of table 4, written from its concept | 39,690 | the same run |
-| 8 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
-| 9 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 6 to 8 |
+| 8 | Memories of your fort | archetype, gender, kind of memory, version | 30,240 | the same run |
+| 9 | **Newspaper titles** (the designer, 4212) | a job, five general titles: "{name} Retires and Takes Up Farming" | 1,310 | **written** (E-0778 `titles.py`, `titles.txt`); wait for the designer |
 | 10 | Home pictures: what each shows | a home, one picture for the event and the Mail Room (4203) | 43 | **written** ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md)); drawn from 6 January 2027 |
 | 11 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
 
@@ -503,12 +504,12 @@
 
 - **When:** the merc leaves at End week ([mail-room.md](mail-room.md)); the epilogue is made then, once, and kept on them as it was written, with its job, home, zone and pose. The newspaper and their letter in the Mail Room show that same one.
 - **Retiring a second time uses the same epilogue again** (the designer, 4209): the same letter, job, home, zone and pose; nothing is drawn or written anew, by the AI neither. So it stays on them while they are back at the fort. *Test:* a baker comes back, serves 16 weeks more, retires: a baker in the same bakery, the same letter; only the Memories page under it has grown.
-- **AI off, in this order:** the life, one of three by archetype, gender, best skill and that skill under 15 or 15+; the zone, any that has such a home; a greeting and a farewell, one of ten each; three or four memories, the rarest first, one of a kind, shown from the oldest; one of two texts for each. Then {name}, {place}, {skill}, {zone} are filled in.
+- **AI off, in this order:** the life, one of three by archetype, gender, best skill and that skill under 15 or 15+; the zone, any that has such a home; a greeting and a farewell, one of ten each; three or four memories, the rarest first, one of a kind, shown from the oldest; one of two texts for each. Then {name}, {place}, {skill}, {zone} are filled in. The newspaper's title: one of the job's five (4212), with the name in.
 - **AI on:** one call gives job, home (one of the 43), zone, pose and the whole letter. No answer in time, or a home that is not on the list: the way above.
 - **The tables:** jobs and homes (E-0778 `jobs.txt`, `homes.txt`), lives (`lives/`), then the concepts with the pose (`concepts/`, only for the writer; the game needs the pose), then the texts.
-- **Not there yet:** the texts (plan, rows 4 to 9), the pictures, and the concept picture of the epilogue's screen. The screen shows a letter and, under it, the Memories page that is already designed, its filter set to Uncommon and rarer.
+- **Not there yet:** the texts (plan, rows 4 to 8), the pictures, and the concept picture of the epilogue's screen. The screen shows a letter and, under it, the Memories page that is already designed, its filter set to Uncommon and rarer.
 
 ## Still to design
 
-- The epilogue's own screen: no concept picture yet.
+- The epilogue's own screen: another session makes the mock (4212).
 - The picture when they come back (4164: the same place or an alternate one); letters and visits afterwards: written, one event a home (4199; E-0553 `table/homes/`).
