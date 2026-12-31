@@ -1,0 +1,29 @@
+# Playing v6 on the other PC
+
+**Once:** on the Windows PC open **http://192.168.68.84:8610**, press *Download the starter* and put `PlayFortMisfits.exe` on the desktop. Windows warns the first time, because the file is ours and not from a shop: *More info*, then *Run anyway*. If the browser holds the download back: *Keep*.
+
+**From then on:** double-click it. It fetches what changed since the last time and starts the newest build. The small window beside the game belongs to it and closes with it.
+
+- **The build before:** double-click *Play the build before*. It appears beside the starter once there are two builds.
+- **Which build it is** stands in the game at the bottom right (0.6.0, 0.6.1 ...). Say that number when something is wrong.
+- **Saves, error reports and logs** come to this PC by themselves while you play.
+- **The Linux PC off, or not in the network:** the starter says so and starts the newest build it has.
+- **Something is broken for good:** delete the folder `%LOCALAPPDATA%\FortMisfits` and start again; it fetches everything anew. Saves lie elsewhere (`%APPDATA%\FortMisfits`) and stay.
+
+---
+
+## For the builders
+
+**`v6/tools/release/release.sh` makes a build and puts it up:** the checks, Windows and Linux, a start of the Linux one, up, then the number is raised by one for the next. It wants everything in `v6/` committed, and stops at the first fault, with nothing put up. A build that has a fault after all: delete its folder in `airaider-data/releases/builds`, and the one before is the newest again.
+
+| What | Where |
+|---|---|
+| The number | `<Version>` in `v6/Directory.Build.props`, the only place. In the game: `BuildNumber.Short` for the player, `BuildNumber.Full` with the commit for saves and error reports |
+| The builds, the newest two | `/mnt/work/airaider/airaider-data/releases/builds/<number>/windows` and `linux` (the Linux one starts from there: `FortMisfits`) |
+| What came back from the other PC | `airaider-data/releases/from/<its name>/saves`, `reports`, `logs` |
+| Who gives them out | the service `airaider-v6-home`, port 8610, the home network only (`systemctl --user status airaider-v6-home`) |
+| The code | `v6/tools/release`: `Builds` (a build as a list of files and pieces), `Home` (this PC), `Starter` (the other one), `Release.Tests` |
+
+- **What the game must keep to:** it writes saves into `user://saves` and error reports into `user://reports`; only these and Godot's own `logs` are sent home. It never writes into its own folder: two builds share the files that are the same.
+- **Packs:** files are compared in pieces of 4 MB at the same place, so a pack that only grows at its end costs little to fetch.
+- **Another address of this PC:** `Addresses` in `Starter/Program.cs`, and the first line of this page.

@@ -176,7 +176,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 
 ## 9. Saves and versions
 
-- **Every build has a number,** shown in the game, in every save and in every error report.
+- **Every build has a number,** shown in the game, in every save and in every error report. It stands in one place and is raised with each new build: [v6-play.md](../v6-play.md).
 - **A save holds:** the number of its form, the build, the content it was played with, the state, the frozen answers of the AI, and which drawn pictures belong to it. Written beside the old one, then swapped; the last good one is kept. Besides it the starts of the last three weeks stay as automatic saves (1288, 4149). **Saving is possible only on the fort's own screen** (4074), so no save lies in the middle of a week. *Claude's:* the game saves by itself when End Week is pressed and when the player is back on the fort; who closes it in between goes on from the first of these and sees the same quest end the same way, as the dice hang on the seed.
 - **What stays across all games is a file of its own:** finished goals, achievements, points, the Journal's collections, won decorations, settings. A broken company never takes it along.
 - **Older saves open** from the first public build on: each change of the form brings its step from the one before, tested on real old saves. Before that, no old save needs to open.
@@ -212,6 +212,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 - **It always uses real AI** (3943), with our keys, which never leave this PC. *Claude's:* the automatic tests don't ask the server; they use written answers inside the game (section 10).
 - **A public build knows only the public address;** the test key and the test shop are not in it.
 - **What this can't prove:** Steam's login and payment, the way over the internet, many players at once.
+- **It stands: [v6-play.md](../v6-play.md)** (task 2.10): one command builds, checks and puts up; one double click plays.
 - **When:** a throwaway trial worked on 30 December 2026 ([E-0760](../../experiments/E-0760-throwaway-a-windows-game-built-on-this-linux-pc-and-started-/README.md)); the real starter, written from scratch, in step 2, with the first thing that draws; the server from step 3, as section 12 says.
 - **Later:** Steam's beta branch takes the starter's place; the game itself doesn't change.
 - **We ship for Windows and Linux** (4071, replaces 3948), no Mac version. *Claude's:* one command builds both from the same code, and the build fails if the game's own DLL is missing from either (E-0760); every check that can differ by system (the start, saving, files, speed) is done on both, Linux on this PC and Windows on the designer's; file names keep to small letters, since Linux tells them from capitals and Windows doesn't; the Linux version runs in Steam's own Linux surroundings, tried once Steam opens.

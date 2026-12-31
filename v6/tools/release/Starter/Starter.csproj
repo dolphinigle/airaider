@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- One file that needs nothing installed: release.sh publishes it for Windows. -->
+    <AssemblyName>PlayFortMisfits</AssemblyName>
+    <SelfContained Condition="'$(RuntimeIdentifier)' != ''">true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <PublishTrimmed>true</PublishTrimmed>
+    <DebugType>embedded</DebugType>
+    <!-- Only for the two calls in HardLink.cs, which the compiler writes out itself. -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Misfits.Release.Tests" />
+    <ProjectReference Include="../Builds/Builds.csproj" />
+  </ItemGroup>
+</Project>
