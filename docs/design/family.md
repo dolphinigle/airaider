@@ -63,7 +63,7 @@ A divorce needs an opinion below 0.
 
 | | How |
 |---|---|
-| **Man or woman** | even chance, or by the player's own setting for gender where there is one |
+| **Man or woman** | even chance, or by the player's own setting for gender where there is one; **two men always have a son, two women a daughter** (the designer, 4270) |
 | **People** | a coin flip between the father's and the mother's |
 | **Attributes** | a coin flip between the father's and the mother's, for each one |
 | **Skills** | every skill of both parents is a lean of 50%. A lean that applies gives the skill at that parent's star or better, as on a recruit's ticket ([mercs.md](mercs.md), "Rolling a merc's skills"). *Claude's:* a skill that both have gets two tries, the higher star first; two parents have about seven skills together, so about three and a half are passed on, as many as a usual merc has. Whatever is left is rolled as for anybody |
