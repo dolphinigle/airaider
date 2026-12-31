@@ -125,7 +125,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `building` 348, `opens` 24, `switch` 99 | stands, opens now, a toggle is on | 55, 4, toggles | Fort `BuildingStands`, `ToggleIsOn`; own `BuildingJustOpened` |
 | `have_thralls` 49, `many_thralls` 77, `captives_in_training` 55 | | | Units `PeopleHere`; Captives `HoldsCaptives` (in training) |
 | `stock` 47, `gold` 25 | low, high; rich, nearly broke | goods | Stock `RunsLow`, `HasPile`; Needs `IsRich`, `IsNearlyBroke` |
-| `use` 109, `need` 41 | a need is met with this good; goes well or badly | | Needs `GoodIsUsed`, `NeedIs` |
+| `use` 109, `need` 41 | a need is met with this good; goes well or badly | | Needs `GoodIsUsed`, `NeedWasMet`, `NeedWasMissed` |
 | `quest` 194, `quest_at` 360, `quest_against` 83 | this week's, won, lost; the place; the enemy | 360, 27 | Quests `QuestWas`, `QuestWasAt`, `QuestWasAgainst` |
 | `season` 240 | | 4 | Calendar `SeasonIs` |
 | `weather` 22 | where this week's quest was | 11 | Quests `QuestWeatherWas` |
@@ -145,8 +145,8 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 |---|---|---|
 | `good` 2,053, `gold` 768 | up or down; one named good | Stock `Gain`, `TakeUpTo` |
 | `work` 720, `output` 504 | a week's work or output, up or down | own `BonusForAWhile` on Work's `UnitWork` or `OutputTimes` |
-| `need` 680 | free, faster, slower | Needs `MeetFree`; own `BonusForAWhile` on Needs' `Takes` |
-| `morale` 592, `terror` 156; `mood` 1,272 of the family events, with points and weeks in the row | a mood for one, both, mercs, thralls, squad, the parents | Needs `GiveMood` |
+| `need` 680 | free, faster, slower | Needs `MeetsFree`; own `BonusForAWhile` on Needs' `Takes` |
+| `morale` 592, `terror` 156; `mood` 1,272 of the family events, with points and weeks in the row | a mood for one, both, mercs, thralls, squad, the parents | Needs `GivesMood` |
 | `bond` 427 | become friends, lovers, rivals | Relations `BecomeTied` |
 | the family events | a wedding; a child's next stage | Relations `Marry`, `ChildGoesOn` |
 | `xp` 218, `training` 36 | skill XP: in the skill the row names, for everybody who knows it (21 rows, `who: skill`), else in the main skill of whoever it names *(main skill: Claude's)*; captives' training sooner or later | Units `GiveXp`, Captives `AddObedience` |

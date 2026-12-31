@@ -143,7 +143,7 @@ None. The order is code: it is the one thing in the game that is a sequence of c
 
 **The forecast gives no future away.** Test: run it, change only the seed: it is the same. (No dice.)
 
-**Morale limits what is learned in the same week.** Test: a merc's skill waits at level 9 because their Morale only carried 9; this week it rises to 38, which carries level 10 (`P.morale.forLevel`): the skill reaches 10 this week. (`SetSpirits` before `Learn`; v5 "settleSkills".)
+**Morale limits what is learned in the same week.** Test: a merc's skill waits at level 9 because their Morale only carried 9; this week it rises to 39, which carries level 10 (`P.morale.forLevel`): the skill reaches 10 this week. (`SetSpirits` before `Learn`; v5 "settleSkills".)
 
 **The year's first week.** Weeks of play begin in week 2 of spring (`P.calendar.startAt` 2), a year has 16 (2001). So play week 16 is week 1 of Year 2: (16 + 2 − 2) ÷ 16 = 1 rest 0. Test: in `EventsCome` of the turn from 15 to 16 only a MUST comes, the queue keeps its first, no random event is thrown (3419, 3434).
 

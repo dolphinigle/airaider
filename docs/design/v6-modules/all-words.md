@@ -247,7 +247,7 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Needs | `Takes` | the portion of a good | Relics (Thrifty); Events |
 | Needs | `ByDifficulty` | 100%, multiplied after `Takes` | NewGame |
 | Needs | `Control` | 4 × the work of the Control buildings | nobody today |
-| Needs | `Wage` | 0.29 × work at their level | Units (traits) |
+| Needs | `Wage` | 0.27 × work at their level | Units (traits) |
 | Training | `LessonXp` | 10 × the teacher's work | nobody today |
 | Captives | `ConversionWork` | the teacher's work in Intimidation or Leadership | nobody today |
 | Fight | `Damage` | by level and attack | Relics; Units (Tall, Short); Fight (Whetstone) |
@@ -282,8 +282,8 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Units | `GiveXp` | Events |
 | Fort | `Win` | Records |
 | Items | `GiveItem` | Events |
-| Needs | `GiveMood` | Events |
-| Needs | `MeetFree` | Events |
+| Needs | `GivesMood` | Events |
+| Needs | `MeetsFree` | Events |
 | Captives | `AddObedience` | Events |
 | Captives | `MoveRecovery` | Events |
 | Relations | `BecomeTied` | Events |
@@ -341,8 +341,8 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Retirement | `SomebodyRetired`, `RetiredLivesIn` | Events |
 | Relics | `HoldsThing` | nobody today |
 | Relics | `EffectHelpsHolder` | Epithets |
-| Needs | `SpiritsAre` | Events |
-| Needs | `NeedIs` | Events |
+| Needs | `SpiritsAreLow` | Events |
+| Needs | `NeedWasMet`, `NeedWasMissed` | Events |
 | Needs | `NeedIsServed` | Records |
 | Needs | `GoodIsUsed` | Events |
 | Needs | `GoodIsOff` | Records |
