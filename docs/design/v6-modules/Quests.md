@@ -137,7 +137,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | `QuestLearned` | XP, rule 35 | Morale | no | no |
 | `DealBoard` | conditions whose last week is over go; old cards go, new ones come; `Walk` and `Wishes` emptied | the event, wars, wishes | yes | no |
 
-**The lines on the way** *(Claude's)*: `SquadLeaves` asks Asks for those before each room, `SquadHome` for those after (it knows by then what happened). The written stand-ins are dealt at the same moment, an `Unseen` part of `SquadLeaves`, which is a home step. The card is gone before the player has seen the first room, so the lines hang on the week and not on the card: Quests closes them as the next board is dealt a week later.
+**The lines on the way** *(Claude's)*: `SquadHome` asks Asks once for all of them, before and after each room and at the end (it knows by then what happened; 4218). The player sees the first room only after the whole week is worked out, so nothing comes later for it. The written stand-ins are dealt in `SquadLeaves`, an `Unseen` part of that home step. The card is gone before the player has seen the first room, so the lines hang on the week and not on the card: Quests closes them as the next board is dealt a week later.
 
 **Dice** *(Claude's)*: board: purpose `board`, subject week and card number. So another card's dice never move when one is added. A check: purpose `check`, subject quest and room.
 
