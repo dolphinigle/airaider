@@ -1,6 +1,6 @@
 # The Mail Room: mercs retire, and can be called back
 
-**A new building for v6, asked for by the designer on 31 December 2026 (D-1103 points 4156, 4157).** A merc who has served long enough retires instead of being dismissed; the fort keeps writing to them and can call them back. *(Claude's)* marks what Claude proposed; the designer saw it and raised no objection.
+**A new building for v6, asked for by the designer on 31 December 2026 (D-1103 points 4156, 4157, 4159).** A merc who has served long enough retires instead of being dismissed; the fort keeps writing to them and can call them back. *(Claude's)* marks what Claude proposed; the designer saw it and raised no objection.
 
 **Beside the [Holiday Room](holiday-room.md):** a vacation is for somebody needed again soon; retirement is for somebody not needed now whom the player doesn't want to lose.
 
@@ -15,7 +15,7 @@
 - **Calling back takes a week:** they arrive the next week. Free, but needs a free bed *(Claude's)*.
 - **They walk in as themselves,** with a small "They're back!" moment, not as a hooded unknown *(Claude's; the designer's first idea was an unknown with a fixed person in it)*.
 - **They keep what they had and are never treated as a newcomer, in events above all.** *(Claude's list)* Level, skills, stars, traits, look, name, epithets, friends, rivals, marriage, family, memories, the date they first joined. Their relic stays in the fort when they retire.
-- **No loss of work, only a mood that fades: "Came back from retirement".** Its size *(Claude's)*: 33 points over 12 weeks, the same for everybody. *Test:* at level 5, who needs 12 Morale: −4 at first, −2 after 6 weeks, gone after 12.
+- **No loss of work, only a mood that fades: "Came back from retirement".** It is severe (the designer, 4159): at first half of the Morale their level needs (50 points), fading evenly over 16 weeks. The same for everybody *(Claude's)*. *Test:* at level 5, who needs 12 Morale: −6 at first, −3 after 8 weeks, gone after 16. At level 21, who needs 172: −86 at first, which carries level 16.
 - **They start with the Morale of their old level,** less that mood *(Claude's)*. A newcomer starts at 0 and works at level 1 for a week; they must not.
 - **Thralls can't retire** *(Claude's answer to the designer's question)*: a thrall sent back to the pens keeps who they are and costs nothing there.
 
