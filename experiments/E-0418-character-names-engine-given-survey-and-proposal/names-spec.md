@@ -79,6 +79,8 @@ glance: wolfkin carry a pack compound (Frostpelt), Northern humans a real surnam
 
 ## 3a. Making a non-human name (round 5, points 762-763)
 
+**In v6 the game doesn't make them: it deals from finished lists** (`lists/made/`, with each source's share), which hold all this generator can make (README, round 6; *Claude's*). The rules below made them.
+
 The five non-human races make their given and family names at deal time; the human races stay on their real-name lists.
 
 1. **A source by the list's shares:** elves draw a word compound (Quickstag) one time in five; dragonkin and orcs a lua-namegen join
