@@ -4,13 +4,14 @@ using Misfits.Core;
 
 namespace Misfits.Content;
 
-/// <summary>The content folder on the disk: rows, numbers and scenarios. The words lie beside them and are read by Texts.</summary>
+/// <summary>The content folder on the disk: rows, numbers and scenarios. The words lie beside them and are read by Texts and BigWords.</summary>
 public static class ContentFolder
 {
-    public const string Texts = "text", Scenarios = "scenarios";
+    public const string Texts = "text", Big = "big", Scenarios = "scenarios";
+    private static readonly string[] NoRows = [Texts + "/", Big + "/", Scenarios + "/"];
 
     public static ContentFiles Read(string folder, string? scenario = null) => new(
-        Files(folder, path => !path.StartsWith(Texts + "/", StringComparison.Ordinal) && !path.StartsWith(Scenarios + "/", StringComparison.Ordinal)),
+        Files(folder, path => !NoRows.Any(other => path.StartsWith(other, StringComparison.Ordinal))),
         scenario is null ? ContentFiles.None.Scenario : Files(Path.Combine(folder, Scenarios, scenario), _ => true));
 
     /// <summary>Another number when any row or number is another: a save says which content it was played with.</summary>
