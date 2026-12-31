@@ -15,6 +15,9 @@ public static class Amounts
         where price.What == what
         select price.HowMuch));
 
+    /// <summary>All of which there is something, or was last week.</summary>
+    public static Seq<Holding> Everything(this Reading reading) => reading.Of(StockState.Held.Table).Keys.Union(reading.Of(StockState.LastWeek.Table).Keys).Order().ToSeq();
+
     public static Amount Held(this Reading reading, Holding what) => reading.Row(StockState.Held.Table, what)?.Amount ?? Amount.Zero;
 
     /// <summary>Of what is held. It may be more than that: Prestige is counted anew each week.</summary>

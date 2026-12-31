@@ -1,0 +1,61 @@
+using Misfits.Calendar;
+using Misfits.Core;
+using Misfits.Needs;
+using Misfits.Relics;
+using Misfits.Stock;
+using Misfits.Training;
+using Misfits.Units;
+using Misfits.Vacation;
+using Misfits.Work;
+
+namespace Misfits.Week;
+
+/// <summary>
+/// The order of a week. Why each line stands where it stands: docs/design/v6-modules/Week.md part 8. A new system gets its line here, and
+/// nothing else in this module.
+/// </summary>
+internal static class Order
+{
+    /// <param name="Steps">Asked for when its turn comes, as they may hang on what came before.</param>
+    /// <param name="IsAtHome">It throws no dice and doesn't hang on how the quest ended, so the player may see it beforehand.</param>
+    private sealed record Turn(Func<Reading, IEnumerable<Step>> Steps, bool IsAtHome);
+
+    private static readonly Turn ForeseeSpirits = Home(new Step("spirits foreseen", change => change.ForeseeSpirits(change.Now.LevelsNextWeek())));
+
+    private static readonly Turn[] AfterForeseeing =
+    [
+        // The quest
+        Home(TrainingModule.SeatLessons),
+        // The week at home
+        new(reading => reading.Run(), IsAtHome: true),
+        Hidden(RelicsModule.Combine),
+        Home(VacationModule.CountIdle),
+        Home(NeedsModule.Use),
+        Home(NeedsModule.CountHunger),
+        Home(NeedsModule.SetSpirits),
+        Home(NeedsModule.PayWages),
+        Home(WorkModule.Learn),
+        Home(TrainingModule.LessonsPay),
+        Home(TrainingModule.LessonsEnd),
+        Home(UnitsModule.LeaversGo),
+        Home(StockModule.GoodsSpoil),
+        Hidden(new("the week is over", change => change.Tell(new WeekEnded(change.Now.Week())))),
+        // The next one
+        Hidden(CalendarModule.WeekTurns),
+        Hidden(WorkModule.EndDuties),
+        Hidden(new("a week begins", change => change.Tell(new WeekBegan(change.Now.Week())))),
+    ];
+
+    public static IEnumerable<Step> All(Reading reading) => StepsOf(reading, [ForeseeSpirits, .. AfterForeseeing]);
+
+    public static IEnumerable<Step> AtHome(Reading reading) => StepsOf(reading, [ForeseeSpirits, .. AfterForeseeing.Where(turn => turn.IsAtHome)]);
+
+    /// <summary>For working out what the first step of all wants to know.</summary>
+    public static IEnumerable<Step> AtHomeUnforeseen(Reading reading) => StepsOf(reading, AfterForeseeing.Where(turn => turn.IsAtHome));
+
+    private static IEnumerable<Step> StepsOf(Reading reading, IEnumerable<Turn> turns) => turns.SelectMany(turn => turn.Steps(reading));
+
+    private static Turn Home(Step step) => new(_ => [step], IsAtHome: true);
+
+    private static Turn Hidden(Step step) => new(_ => [step], IsAtHome: false);
+}

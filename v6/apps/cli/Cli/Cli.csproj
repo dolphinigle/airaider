@@ -4,6 +4,8 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../../../packages/simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../../packages/simulation/Calendar/Calendar.csproj" />
+    <ProjectReference Include="../../../packages/simulation/Week/Week.csproj" />
     <ProjectReference Include="../../../packages/simulation/Modules/Modules.csproj" />
     <ProjectReference Include="../../../packages/content/Content/Content.csproj" />
     <ProjectReference Include="../../../packages/session/Session/Session.csproj" />

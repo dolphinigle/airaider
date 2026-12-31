@@ -4,7 +4,7 @@ The order of a week, from the press on End Week to the first morning of the next
 
 Uses: all modules above it in the foundations' table.
 
-**Sources:** v5 `engine/week/index.ts` (`endWeek`, `resolveWeek`, `startNextWeek`, `projectHome`), `week/prep.ts`, `week/plan.ts`; [v6-foundations.md](../v6-foundations.md) sections 2 and 3; [v6-rules.md](../v6-rules.md); [events.md](../events.md) "When an event comes"; [concept-art.md](../concept-art.md) "End the week?". "(n)" is a point of D-1103, FT a note of [future-todo.md](../../future-todo.md). *(Claude's)* marks what I settled for the builder.
+**Sources:** v5 `engine/week/index.ts` (`endWeek`, `resolveWeek`, `startNextWeek`, `projectHome`), `week/prep.ts`, `week/plan.ts`; [v6-foundations.md](../v6-foundations.md) sections 2 and 3; [v6-rules.md](../v6-rules.md); [events.md](../events.md) "When an event comes"; [concept-art.md](../concept-art.md) "End the week?". "(n)" is a point of D-1103, FT a note of [future-todo.md](../../future-todo.md). *(Claude's)* marks what I settled for the builder. **Built** (task 3.12): `v6/packages/simulation/Week`; the list in part 8 holds in code (`Order.cs`) the lines whose systems stand, each new system adds its own.
 
 ## 1. In one sentence
 
@@ -28,9 +28,9 @@ Nothing in the state. It owns the list in part 8 and three derived values (part 
 
 | Call | Gives | Asked by |
 |---|---|---|
-| `Forecast` | What this week will bring at home, if nothing is changed: every fact of the steps marked **home** in part 8, and the values after them (stock, gold, Prestige, Morale) | Views (End the week?, the goods bar, a good's popup, building pages, the Market's "Running short") |
+| `Forecast` | What this week will bring at home, if nothing is changed: every fact of the steps marked **home** in part 8 (Morale and Terror stand in `SpiritsSet`), and for everything held (goods, gold, Prestige) what there is after it and the week's page of its book | Views (End the week?, the goods bar, a good's popup, building pages, the Market's "Running short") |
 | `LevelsNextWeek` | The level each unit's Morale or Terror will carry after this week: the home steps run once, with next week's level taken as this week's *(v5 projects it the same way, 1088)* | own step 1, which hands it to Needs; Views (Teaching) |
-| `EndOfWeek` | The troubles for "End the week?", the worst first. Each module works out its own (Units: who leaves; Work: `WithoutJob`; Quests: a squad that isn't full, a packed battle item whose goods have since been used for something else ...); Week only orders them | Views |
+| `EndOfWeek` *(comes with its screen, task 3.19)* | The troubles for "End the week?", the worst first. Each module works out its own (Units: who leaves; Work: `WithoutJob`; Quests: a squad that isn't full, a packed battle item whose goods have since been used for something else ...); Week only orders them | Views |
 
 Condition and effect: none.
 
@@ -139,7 +139,7 @@ None. The order is code: it is the one thing in the game that is a sequence of c
 
 **The toggle goes first.** Test: 6 wood; a toggle takes 4, the needs want 5. The toggle runs, the needs get 2. (2866)
 
-**Forecast and week agree.** Test: a fort with no quest, no combinator, no relation at work: the forecast's stock and gold after `GoodsSpoil` are the real ones at the same place, for a hundred random forts. *This is the most important test of the module.*
+**Forecast and week agree.** Test: a fort with no quest, no combinator, no relation at work: the forecast's facts, stock and gold are the real ones up to `WeekEnded`, for a hundred random weeks: 25 forts put together by chance, somebody pressing whatever can be pressed, four weeks each. Every fact and every pile must be the same. *This is the most important test of the module.*
 
 **The forecast gives no future away.** Test: run it, change only the seed: it is the same. (No dice.)
 

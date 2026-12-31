@@ -1,0 +1,122 @@
+using Misfits.Calendar;
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Needs;
+using Misfits.Stock;
+using Misfits.TestCompany;
+using Misfits.Testing;
+using Misfits.Units;
+using Misfits.Work;
+using Xunit;
+using static Misfits.TestCompany.Company;
+
+namespace Misfits.Week.Tests;
+
+public sealed class WeekTests
+{
+    private static readonly Key<BuildingKind> MessHall = new("mess-hall");
+
+    public static TheoryData<int> Companies => [.. Enumerable.Range(1, 25)];
+
+    /// <summary>The most important test of the module: a hundred weeks.</summary>
+    [Theory]
+    [MemberData(nameof(Companies))]
+    public void TheWeekComesAsForeseen(int number)
+    {
+        PlayedByChance company = new(number);
+        for (int week = 0; week < 4; week++)
+        {
+            company.PlayAWeek();
+            Forecast foreseen = company.Game.Now.Forecast();
+            Seq<Fact> told = company.Game.Must(new EndWeek());
+            Assert.Equal(foreseen.Told, told.TakeWhile(fact => fact is not WeekEnded));
+            Assert.Equal(foreseen.Stock, company.Game.Now.Everything().Select(what => new Outlook(what, company.Game.Now.Held(what), company.Game.Now.LastWeek(what))));
+        }
+    }
+
+    [Fact]
+    public void TheForecastChangesNothing()
+    {
+        PlayedByChance company = new(number: 3);
+        company.PlayAWeek();
+        Forecast first = company.Game.Now.Forecast();
+        Assert.NotEmpty(first.Told);
+        Assert.Equal((1, first), (company.Game.Now.Week(), company.Game.Now.Forecast()));
+    }
+
+    [Fact]
+    public void WhatCostsGoldComesBeforeGoldShrinks()
+    {
+        TestGame game = Company.New();
+        Id<Unit>[] paid = [.. Enumerable.Range(0, 10).Select(_ => game.JoinsPlain(Standing.Merc, "lore", 21))];
+        game.Hold(("gold", 570));
+        game.Must(new EndWeek());
+        // 570 - 30 of wages = 540; 2.3% of it is 12.42, in whole gold 12. The other way round it would be 527.
+        Assert.Equal((10, Much(528)), (paid.Length, game.Held("gold")));
+    }
+
+    [Fact]
+    public void WhatIsMadeThisWeekFeedsThisWeek()
+    {
+        TestGame game = Company.New(MessHall, Farm);
+        Id<Unit> farmer = game.JoinsPlain(Standing.Merc, "nature", 1);
+        game.Must(new GiveJob(farmer, Farmer));
+        Key<Recipe> vegetables = game.Now.Unlocked(Farm).First(recipe => recipe.Makes.Name == "vegetables").Key;
+        game.Must(new Paint(Farm, 0, vegetables));
+        game.Hold(("vegetables", 0), ("water", 5), ("wood", 5));
+        Seq<Fact> told = game.Must(new EndWeek());
+        Assert.DoesNotContain(told, fact => fact is WentHungry or NeedShort);
+        Assert.Equal(Much(5.25 - 1), game.Held("vegetables"));
+    }
+
+    [Fact]
+    public void ASkillRisesAsFarAsTheMoraleOfThisWeekAllows()
+    {
+        TestGame game = Company.New(Farm);
+        Id<Unit> farmer = game.JoinsPlain(Standing.Merc, "nature", 3);
+        game.Must(new GiveJob(farmer, Farmer));
+        game.Must(new Paint(Farm, 0, game.Now.Unlocked(Farm)[0].Key));
+        game.Do(change => change.SetCarried(farmer, 2, 2));
+        // Rations and going without clothes: next to nothing, so nobody learns above level 1.
+        Assert.Equal([(farmer, 1)], game.Now.LevelsNextWeek());
+        Seq<Fact> told = game.Must(new EndWeek());
+        Assert.Equal(Unlearned.AboveCarried, told.OfType<XpGained>().Single(xp => xp.Unit == farmer).Why);
+        game.Do(change => change.GiveMood(farmer, new("my-love"), Amount.Of(900), weeks: 5));
+        Assert.True(game.Now.LevelsNextWeek()[0].Level >= 3);
+        Assert.Equal(Unlearned.None, game.Must(new EndWeek()).OfType<XpGained>().Single(xp => xp.Unit == farmer).Why);
+    }
+
+    [Fact]
+    public void WhoeverIsDismissedWorksTheWeekAndIsPaid()
+    {
+        TestGame game = Company.New(Farm);
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "nature", 5);
+        game.Must(new GiveJob(ann, Farmer));
+        game.Must(new Paint(Farm, 0, game.Now.Unlocked(Farm)[0].Key));
+        game.Hold(("gold", 10));
+        game.Do(change => change.SetLeaving(ann, Departure.Dismissed));
+        Seq<Fact> told = game.Must(new EndWeek());
+        Assert.Contains(told, fact => fact is XpGained xp && xp.Unit == ann);
+        Assert.Contains(new WagesPaid(Amount.Of(1)), told);
+        Assert.False(game.Now.IsHere(ann));
+        Assert.Null(game.Now.SeatOf(ann));
+    }
+
+    [Fact]
+    public void TooManyAtWorkAreTheOneThingItWaitsFor()
+    {
+        TestGame game = Company.New(Farm, Kitchen, Smithy, Torture, Watchtower);
+        Assert.Null(game.Refused(new EndWeek()));
+        Seat[] seats = [Farmer, Cook, Torturer, Laborer, Overseer, new(Smithy, "smith")];
+        foreach (Seat seat in seats) game.Must(new GiveJob(game.JoinsPlain(Standing.Merc, game.Now.JobOf(seat)!.Skill!.Value.Name, 1), seat));
+        Assert.Equal((Much(1), "week/too-many-at-work"), (game.Now.OverManpower(), game.Refused(new EndWeek())));
+    }
+
+    [Fact]
+    public void TheNextWeekBeginsWhenThisOneIsOver()
+    {
+        TestGame game = Company.New();
+        Seq<Fact> told = game.Must(new EndWeek());
+        Assert.Equal((new WeekEnded(1), new WeekBegan(2), 2), (told.OfType<WeekEnded>().Single(), told[^1], game.Now.Week()));
+    }
+}

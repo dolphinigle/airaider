@@ -139,7 +139,7 @@ public sealed class SpiritsTests
     {
         TestGame game = Company.New();
         Id<Unit> ann = game.JoinsPlain(Standing.Merc, "lore", 5);
-        game.Do(change => change.ForeseeSpirits(new Dictionary<Id<Unit>, int> { [ann] = 4 }));
+        game.Do(change => change.ForeseeSpirits([(ann, 4)]));
         Assert.Equal((int.MaxValue, 4), (game.Now.CarriedLevel(ann), game.Now.CarriedNextWeek(ann)));
     }
 

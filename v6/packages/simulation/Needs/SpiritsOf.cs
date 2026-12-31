@@ -23,10 +23,11 @@ public static class SpiritsOf
         : reading.NeededFor(reading.Unit(unit).Standing, level + 1) - reading.SpiritsNow(unit).Points;
 
     /// <summary>Everybody will be carried by so much after this week. Whoever teaches and learns counts on it already.</summary>
-    public static void ForeseeSpirits(this Change change, IReadOnlyDictionary<Id<Unit>, int> levels)
+    public static void ForeseeSpirits(this Change change, Seq<(Id<Unit> Unit, int Level)> levels)
     {
-        foreach (Id<Unit> unit in change.Now.Mercs().Concat(change.Now.Thralls()))
-            if (levels.TryGetValue(unit, out int next)) change.SetCarried(unit, change.Now.CarriedLevel(unit), next);
+        foreach ((Id<Unit> unit, int level) in levels)
+            // Who is still a captive now may be one of them by then.
+            if (change.Now.Unit(unit).Standing is Standing.Merc or Standing.Thrall) change.SetCarried(unit, change.Now.CarriedLevel(unit), level);
     }
 
     internal static void Set(Change change)

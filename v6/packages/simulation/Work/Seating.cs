@@ -87,7 +87,7 @@ public static class Seating
         to.Condition<WorksIn>((reading, asked, cast) => reading.SeatOf(cast.Who(asked.Who))?.Building == asked.Building);
     }
 
-    internal static Job? JobOf(this Reading reading, Seat seat) => reading.Def(seat.Building).Jobs.FirstOrDefault(job => job.Name == seat.Job);
+    public static Job? JobOf(this Reading reading, Seat seat) => reading.Def(seat.Building).Jobs.FirstOrDefault(job => job.Name == seat.Job);
 
     private static Refusal? WhyNotGive(Reading reading, GiveJob give)
     {
