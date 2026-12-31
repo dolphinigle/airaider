@@ -1,6 +1,6 @@
 # The pictures of the Holiday Room and the Mail Room: what, and how to draw them
 
-**Planned, not drawn** (the designer, D-1103 point 4191; v6-todo B61). *All rows are Claude's.* The designer's page of the names and pictures is linked in the [README](../README.md). **Every picture joins a finished set and is drawn by that set's own words, pictures to go by, cutter and checks,** so that it looks like the rest.
+**Start on 6 January with [E-0779 RESUME.md](../../E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/RESUME.md); this page is the detail.** Planned, not drawn (the designer, D-1103 point 4191; v6-todo B61); accepted (4196, 4201, 4203). *All rows are Claude's.* The designer's page of the names and pictures is linked in the [README](../README.md). **Every picture joins a finished set and is drawn by that set's own words, pictures to go by, cutter and checks,** so that it looks like the rest.
 
 **27 drawings on Codex, no money,** about 95 seconds each, six at a time: some 15 minutes with the looks. From 6 January 2027, 11:09.
 
@@ -21,9 +21,9 @@
 
 ## Before drawing
 
-1. The designer says yes to the names and rows. Their words go into D-1103 as a point, and into `art-table.json` under `approved`; `go.sh` refuses without them.
+1. The designer said yes to the names and rows (`art-table.json`, `approved`; 4203): done.
 2. **After a change to a row:** `python3 pictures/make.py` (prompts and the measure pictures again), then `python3 pictures/page.py` (the designer's page).
-3. **The names, once agreed, go into the home tables:** E-0648 `tiers.txt`, `upgrades.txt`, `slots.tsv`, `cast.txt` (both rows empty) and `rooms.txt`; E-0691 `layouts.txt`, `layouts-below.txt`. Then `sheet.py` and `build.py` in E-0648, which write place-art.md and place-rooms.md; they and `carvings.py`, `export_icons.py`, `rest.py` count 53 buildings: make it 55. Tell folder 2: its 12 tier-up events wait for this.
+3. **Before cutting (drawing does not need it), the rows go into the home tables,** each from the file of the same kind here (`names.txt` into `tiers.txt`, the others by the same name), behind the Common Room's: E-0648 `tiers.txt`, `upgrades.txt`, `slots.tsv`, `cast.txt` (both rows empty) and `rooms.txt`; E-0691 `layouts.txt`, `layouts-below.txt`. Then `sheet.py` and `build.py` in E-0648, which write place-art.md and place-rooms.md; they and `carvings.py`, `export_icons.py`, `rest.py` count 53 buildings: make it 55. Tell folder 2: its 12 tier-up events wait for this.
 
 ## Drawing
 

@@ -30,5 +30,4 @@ The designer (D-1103 point 4197): the 43 homes get pictures in the same style as
 
 ## Next
 
-1. From 6 January 2027, 11:09, on Codex: the other 42 with the Bakery again, about a minute each (`draw.sh <home> raw/plan/person.png`; the gate is open, 4203). A few first, shown, then the rest. Haiku looks at each.
-2. The same picture, empty, is the newspaper event's (4203).
+**[RESUME.md](RESUME.md): from 6 January 2027, 11:09, step by step,** the two new buildings too (4206).
