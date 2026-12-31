@@ -1,0 +1,14 @@
+"""Whole letters put together by chance as the game does it, from texts/ and ends/. python3 sample.py [how many] [seed]"""
+import glob, json, random, re, sys
+from letters import FILL, WHO, MEM
+n, seed = (int(x) for x in (sys.argv[1:] + ['6', '1'][len(sys.argv) - 1:])[:2]); R = random.Random(seed)
+Z = ['Western Kingdom', 'Northern Jarldom', 'Eastern Empire']; N = ['Silvan', 'Brakka', 'Rusk', 'Liswen', 'Tamsin', 'Odo', 'Dagg', 'Hild']
+for f in R.sample(sorted(glob.glob('ends/*.json')), n):
+    B = json.load(open(f)); f = f.replace('ends/', 'texts/'); T = json.load(open(f)); g = R.choice(sorted({t[0] for t in T})); T = [t for t in T if t[0] == g]; names = R.sample(N, 8)
+    def fill(t): v = {k: R.choice(x) for k, x in FILL.items()} | dict(name=names.pop(), zone=R.choice(Z)); return re.sub(r'\{(\w+)\}', lambda m: v[m[1]], t)
+    one = lambda p: R.choice([t for t in T if p(t)]); life = one(lambda t: t[1][0] in 'LH'); s, lv, _, job, pose = life[2].split('|')
+    kinds = R.sample(['best-friends', 'love', 'married', 'raid', 'won-nightmare', 'lost-nightmare', 'first-hard', 'level', 'level-high', 'new-skill', 'star', 'award', 'years', 'epithet', 'retired-close', 'left-close', 'made-up', 'first-good', 'caught-squad', 'enemies'], R.choice([2, 3])); kinds.sort(key=lambda k: list(MEM).index(k))
+    print(f'\n== {f[6:-5]}, {WHO[g]}: {job} ({s}, {lv}, pose {pose})')
+    own = next(b for b in B if b[:2] == [g, life[1]]); common = [t[3] for t in T if t[1][0] == 'G'] + [b[2] for b in B if b[0] == g and b[1][0] == 'C']
+    hello = R.choice([own[2], R.choice(common)])
+    for t in [[0, 0, 0, hello], life, one(lambda t: t[1][0] == 'J')] + [one(lambda t: t[2] == k) for k in kinds] + [[0, 0, 0, own[3]]]: print(fill(t[3]))

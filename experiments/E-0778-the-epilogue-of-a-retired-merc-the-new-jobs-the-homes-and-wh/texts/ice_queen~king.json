@@ -1,0 +1,2906 @@
+[
+[
+"m",
+"G1",
+"greeting",
+"To the company. I am alive and in good health. That was going to be your first question."
+],
+[
+"m",
+"G2",
+"greeting",
+"This is a letter from me. Read it aloud once, so that nobody has to borrow it."
+],
+[
+"m",
+"G3",
+"greeting",
+"To the leader, and to those who still live at the fort. I had an hour free."
+],
+[
+"m",
+"G4",
+"greeting",
+"Good day. I said that I would not write. I have changed my mind. Do not make anything of it."
+],
+[
+"m",
+"G5",
+"greeting",
+"To everyone at the fort. Whoever is reading this out, do not do my voice."
+],
+[
+"m",
+"G6",
+"greeting",
+"Good evening. It is late here, the work is done, and I was thinking about you."
+],
+[
+"m",
+"G7",
+"greeting",
+"You did not expect a letter from me. I did not expect to write one. Here it is."
+],
+[
+"m",
+"G8",
+"greeting",
+"I am writing to all of you at once. I do not intend to write the same thing eleven times."
+],
+[
+"m",
+"G9",
+"greeting",
+"I hope that you are all well. I do mean that. Now to the rest."
+],
+[
+"m",
+"G10",
+"greeting",
+"Somebody told me that you ask after me. You could have asked me. I am well."
+],
+[
+"m",
+"J1",
+"joined",
+"On my first day you held out your hand to me, and I did not take it. You said that was fine and showed me where the well was."
+],
+[
+"m",
+"J2",
+"joined",
+"When I joined, I asked for a room of my own. There was none. I slept in a room with five others and learned who snores. I still know."
+],
+[
+"m",
+"J3",
+"joined",
+"I joined for the pay, and I told you so. You asked if there was anything else I wanted. I said quiet. You laughed, and I nearly left again."
+],
+[
+"m",
+"J4",
+"joined",
+"In my first week with the company somebody sat down beside me at every meal. I moved each time. Then they stopped. I had not expected to mind."
+],
+[
+"m",
+"J5",
+"joined",
+"I signed your contract standing up. I meant to stay with the company until spring. When spring came I said nothing about it, and nobody asked."
+],
+[
+"m",
+"J6",
+"joined",
+"On the day I joined, people asked me where I came from and whether I had a wife. I answered the first question. Then I went to look at the stables."
+],
+[
+"m",
+"J7",
+"joined",
+"You gave a supper for me when I joined. I ate, said thank you and went to bed before the singing. I could hear it through the floor. It was bad."
+],
+[
+"m",
+"J8",
+"joined",
+"I joined you with one bag. Somebody carried it upstairs for me without asking. I took it down again and carried it up myself. I was not a pleasant man that day."
+],
+[
+"m",
+"J9",
+"joined",
+"You tried me out in the yard before you took me on. I beat two of your people and did not help them up. The second one told me that was rude. It was."
+],
+[
+"m",
+"J10",
+"joined",
+"I had left three companies before yours, each time because people began to ask me things. When I joined you I expected the same. You did ask. I stayed anyway."
+],
+[
+"m",
+"M1a",
+"founded",
+"I was there in the first week, when we founded the company. There were few of us and one fire, so I had to sit close to people. I got used to it."
+],
+[
+"m",
+"M1b",
+"founded",
+"I founded the company with you and a few others. People think we were all friends from the start. We were not. You and I talked about money and the roof."
+],
+[
+"m",
+"M2a",
+"captured",
+"You took me captive at {place}, long before I worked for you. I would not tell you my name for days. Somebody brought me water anyway and did not ask again."
+],
+[
+"m",
+"M2b",
+"captured",
+"Long before I was one of you, you captured me at {place}. I was angry for a long time. I had seen you coming and thought that you were nobody."
+],
+[
+"m",
+"M3a",
+"thrall",
+"I was your thrall before I was a mercenary. When you paid me my first wages, people waited for me to be grateful. I counted the coins and said that they were correct."
+],
+[
+"m",
+"M3b",
+"thrall",
+"For a time I was a thrall at the fort. I carried water for people I later fought beside. Some of them were ashamed of it afterwards. I told them to stop apologising."
+],
+[
+"m",
+"M4a",
+"pens",
+"I was a thrall, and then you put me back among the captives. You gave no reason, and I was too proud to ask. I did want to know."
+],
+[
+"m",
+"M4b",
+"pens",
+"You once put me back among the captives, after I had been a thrall for a while. The others there had kept my old place by the wall. I had never talked to them."
+],
+[
+"m",
+"M5a",
+"won-over",
+"I was your captive, and then you offered me a place as a mercenary. I let you wait two days for my answer. I had decided in the first minute."
+],
+[
+"m",
+"M5b",
+"won-over",
+"When I went from captive to mercenary, the man who had guarded me wanted to drink with me. I refused. He had been decent to me, and I should have told him so."
+],
+[
+"m",
+"M6a",
+"captured-squad",
+"On the quest to {place} our squad took {name} captive. It was I who did it. {name} called me heartless all the way back. {name} was also limping, so I walked slower."
+],
+[
+"m",
+"M6b",
+"captured-squad",
+"I took {name} captive when our squad was at {place}. I said to put the weapon down, and {name} did. I was relieved. People think that I enjoyed that part of the work."
+],
+[
+"m",
+"M7a",
+"left-close",
+"{name} left the company, and I was told at breakfast. We had been close. I finished eating, and then I cleaned the whole stable. It was not my turn."
+],
+[
+"m",
+"M7b",
+"left-close",
+"When {name} left the company, I did not come to the gate. I let it be known that I was busy. {name} was close to me and will have known that I was not."
+],
+[
+"m",
+"M8a",
+"sold-close",
+"You sold {name}. You knew that we were close, and you did it. I went on working for you, and I was correct with you. I have not forgiven it."
+],
+[
+"m",
+"M8b",
+"sold-close",
+"After you sold {name}, people came to tell me that they were sorry. I sent them away. {name} was one of the few people I ever really talked to."
+],
+[
+"m",
+"M9a",
+"escaped-close",
+"{name} escaped from the fort and did not tell me beforehand. We were close, and I took it badly. I think now that {name} wanted to keep me out of trouble."
+],
+[
+"m",
+"M9b",
+"escaped-close",
+"When {name} escaped from the fort, you asked me three times whether I had known. I had not. {name} was close to me, and I was worried. Nobody asked about that."
+],
+[
+"m",
+"M10a",
+"retired-close",
+"{name} retired before I did. I said that the fort would be quieter, and it was. We had been close for a long time, and I did not like it at all."
+],
+[
+"m",
+"M10b",
+"retired-close",
+"When {name} retired, I helped to load the cart. We were close, but we did not say much. I had checked the wheels the night before, and I did mention that."
+],
+[
+"m",
+"M11a",
+"returned-close",
+"{name} retired, and it took me most of a year to get used to it. Then {name} came back to the company. I was glad. I was also annoyed about the year."
+],
+[
+"m",
+"M11b",
+"returned-close",
+"When {name} came back to us out of retirement, everybody ran into the yard. I stayed at the window. We are close, and {name} knew where to look for me."
+],
+[
+"m",
+"M12a",
+"caught",
+"I ran away from the fort once, when I was not yet a free man. You caught me by the river. I said that I was out for a walk. I was wet to the neck."
+],
+[
+"m",
+"M12b",
+"caught",
+"Back when you held me against my will, I ran away, and you caught me again. I had one night alone in the woods in between. It was cold, and I slept very well."
+],
+[
+"m",
+"M13a",
+"caught-squad",
+"{name} ran away from the fort, and you sent me, because I am hard to talk round. {name} tried for a whole day. I brought {name} back, but I did listen."
+],
+[
+"m",
+"M13b",
+"caught-squad",
+"When {name} ran away, I was the one sent out to bring {name} back, and I did. We shared my bread on the road. I left that out when I reported to you."
+],
+[
+"m",
+"M14a",
+"won-nightmare",
+"We won a Nightmare quest at {place}. Afterwards the whole squad stood there hugging, and somebody pulled me in. I allowed it for a moment. I was very tired."
+],
+[
+"m",
+"M14b",
+"won-nightmare",
+"Before the Nightmare quest at {place} I said that two of our squad were not ready. We won, and I was wrong about both. I told them so on the way home."
+],
+[
+"m",
+"M15a",
+"lost-nightmare",
+"We lost the Nightmare quest at {place}. On the way back the squad wanted to talk about it, and I told them to be quiet. I think now that they needed to talk."
+],
+[
+"m",
+"M15b",
+"lost-nightmare",
+"I was in the squad that lost the Nightmare quest at {place}. People said that nobody could blame us. I was slow at the start, and I know it. I still go over it."
+],
+[
+"m",
+"M16a",
+"raid",
+"When the fort was raided, I held the stairs with two others. One of them was frightened and kept talking to me. Normally I would have stopped that. This time I answered."
+],
+[
+"m",
+"M16b",
+"raid",
+"I helped to defend the fort in the raid. I was angrier than I had expected. I had always told people that it was only the place where I got my pay."
+],
+[
+"m",
+"M17a",
+"first-easy",
+"The company’s first quest was an easy one, at {place}, and we won it. The squad sang all the way home. I walked a little ahead. I could still hear them."
+],
+[
+"m",
+"M17b",
+"first-easy",
+"I was in the squad that won our very first quest, at {place}. It was easy, and I said so several times. I had not slept the night before. I did not say that."
+],
+[
+"m",
+"M18a",
+"first-medium",
+"We won our first Medium quest at {place}. I had a cut on my arm and bandaged it myself, badly. One of the squad did it again while I was asleep. I never found out who."
+],
+[
+"m",
+"M18b",
+"first-medium",
+"At {place} we won the company’s first Medium quest. By then the squad knew that I need room on my left, and they gave it to me. I had only told them once."
+],
+[
+"m",
+"M19a",
+"first-hard",
+"We won the company’s first Hard quest at {place}. That evening I sat with the squad, because I was too tired to go anywhere else. They told long stories. I stayed until the end."
+],
+[
+"m",
+"M19b",
+"first-hard",
+"I was at {place} when the company won its first Hard quest. One of the squad thanked me for saving his life. I told him to clean his sword. I could have done better."
+],
+[
+"m",
+"M20a",
+"first-nightmare",
+"I was at {place} when we won our first Nightmare quest. I was afraid there. Nobody in the squad noticed, and I was pleased about that. I can tell you now."
+],
+[
+"m",
+"M20b",
+"first-nightmare",
+"After our squad won the first Nightmare quest, at {place}, everybody wanted to shake my hand. I went to brush the horses instead. Then the squad came to help. There were only four horses."
+],
+[
+"m",
+"M21a",
+"best-friends",
+"{name} became my best friend. I did nothing to help it along. I was rude for months, and {name} kept asking me how I had slept. In the end I said, badly."
+],
+[
+"m",
+"M21b",
+"best-friends",
+"{name} and I became best friends at the fort. I once told {name} about somebody I knew before, and how it ended. {name} said that it was a pity and passed me the salt."
+],
+[
+"m",
+"M22a",
+"enemies",
+"{name} and I became sworn enemies the night {name} told the whole table that I was only lonely. I do not discuss such things at supper. I have not spoken to {name} since."
+],
+[
+"m",
+"M22b",
+"enemies",
+"You all know that {name} and I are sworn enemies. Some of you asked me to end it, and I will not. You may tell {name} that I am in good health."
+],
+[
+"m",
+"M23a",
+"love",
+"I fell in love with {name}. I had decided years before that I would not do that again. I was so short with {name} for weeks that people thought we had quarrelled."
+],
+[
+"m",
+"M23b",
+"love",
+"It took me a long time to see that I was in love with {name}. I could tell those footsteps from all the others on the stairs. I thought I simply had good ears."
+],
+[
+"m",
+"M24a",
+"broke-up",
+"{name} and I broke up. Afterwards I asked you for the night watch, so that we would not meet. You gave it to me and did not ask why. I was grateful for that."
+],
+[
+"m",
+"M24b",
+"broke-up",
+"When {name} and I broke up, I was told that talking to me was hard work. I have thought about it since. It is true. I did not enjoy hearing it."
+],
+[
+"m",
+"M25a",
+"made-up",
+"{name} and I had broken up, and later we made up. I was the one who went and knocked. I had prepared what to say and forgot half of it. {name} waited."
+],
+[
+"m",
+"M25b",
+"made-up",
+"After we broke up, {name} and I did not speak all winter. Then we made up. People told me that I was easier to work with after that. Nobody had complained before."
+],
+[
+"m",
+"M26a",
+"engaged",
+"I got engaged to {name} at the fort. I asked so quietly that {name} did not hear it, and I had to ask again. The second time was worse. The answer was yes."
+],
+[
+"m",
+"M26b",
+"engaged",
+"When {name} and I got engaged, I told nobody. {name} told everybody before noon. People stopped me on the stairs all day to congratulate me. I said thank you each time."
+],
+[
+"m",
+"M27a",
+"divorced",
+"{name} and I were divorced. We divided our things in one evening, and we were both polite. I gave {name} the good blanket. I was cold that winter, and I did not mention it."
+],
+[
+"m",
+"M27b",
+"divorced",
+"After {name} and I were divorced, some of you said that you had seen it coming. I had not. I know that I am not easy to tell things to. You could have tried."
+],
+[
+"m",
+"M28a",
+"married",
+"I married {name}. I had asked for a short wedding with four guests. {name} wanted all of you there, so all of you were there. I danced once. That was agreed beforehand."
+],
+[
+"m",
+"M28b",
+"married",
+"On the day I married {name} my hands were shaking. {name} saw it and held them. I do not like that in front of people. That day I did not mind."
+],
+[
+"m",
+"M29a",
+"birth",
+"{name} and I had a child. I had never held one before. Somebody said that I held it like a shield. The child was asleep, so I went on doing it that way."
+],
+[
+"m",
+"M29b",
+"birth",
+"On the night our child was born, {name} slept and I sat up. The child had hold of my finger. I could have pulled it away. I sat there until it was light."
+],
+[
+"m",
+"M30a",
+"kin-captive",
+"I was brought to the fort as a captive, and {name}, of my own family, was living there. I acted as if we had never met. {name} came straight over and said hello."
+],
+[
+"m",
+"M30b",
+"kin-captive",
+"When you brought me in as a captive, {name} was already living at the fort. We are family. I had not written home for years, and {name} asked me about that first."
+],
+[
+"m",
+"M31a",
+"kin-captive-close",
+"One day a squad brought in a captive, and it was {name}, from my own family. I went down that night and gave {name} my supper. We did not talk much. We never did."
+],
+[
+"m",
+"M31b",
+"kin-captive-close",
+"When {name} was brought in as a captive, I had to tell you that we were family. You had not known that I had any. I asked you to be decent, and you were."
+],
+[
+"m",
+"M32a",
+"kin-found",
+"I found out that {name} is family. I did not know what to say, so I said that I had work to do. The next day I went back and asked some questions."
+],
+[
+"m",
+"M32b",
+"kin-found",
+"It turned out that {name} and I are family. The others said that we have the same frown. I had not wanted any more family. Now {name} asks how I am, and I answer."
+],
+[
+"m",
+"M33a",
+"child-home",
+"One of my parents served in the company, and when I was grown I came to the fort and joined too. People told me stories I had not heard at home. I remember all of them."
+],
+[
+"m",
+"M33b",
+"child-home",
+"I grew up with a parent who had served in the company, and later I joined as well. The old hands had expected somebody more cheerful. They told me so on the first evening."
+],
+[
+"m",
+"M34a",
+"child-home-parent",
+"{name}, my own child, was grown up and came to the fort to join the company. I said that I would make no exceptions. Then I checked {name}’s armour every morning for a month."
+],
+[
+"m",
+"M34b",
+"child-home-parent",
+"When my child {name} was grown and joined the company, the others asked what I had been like at home. I was in the next room. {name} said that I used to sing."
+],
+[
+"m",
+"M35a",
+"level",
+"I became good at {skill} at the fort. I was bad at it for a long time first, and some of you saw that. Nobody laughed. I would have remembered."
+],
+[
+"m",
+"M35b",
+"level",
+"At the fort I became good at {skill}. Somebody told me so at supper, and I said that I knew. I had not known. I was pleased about it for several days."
+],
+[
+"m",
+"M36a",
+"level-high",
+"I am one of the best in the world at {skill} now. When that got about, strangers came to the fort to meet me, and you sent them away for me. Thank you for that."
+],
+[
+"m",
+"M36b",
+"level-high",
+"I became one of the best in the world at {skill}. I worked at it on the evenings when you all went to the tavern. You always asked me along. I could have gone sometimes."
+],
+[
+"m",
+"M37a",
+"level-first",
+"I was the first in the company to become really good at {skill}. After that people came to me with questions. I gave them short answers, and they came back with more questions."
+],
+[
+"m",
+"M37b",
+"level-first",
+"Nobody in the company was really good at {skill} before me. I liked being the only one. When somebody else began to get good at it, I was unfriendly for a week."
+],
+[
+"m",
+"M38a",
+"star",
+"We found out that I have more talent for {skill} than anybody had thought. You were very excited about it. I did not know where to look, so I went for a walk."
+],
+[
+"m",
+"M38b",
+"star",
+"It came out at the fort that I have a talent for {skill}, much more than anybody had guessed. I had been sure that I knew myself. I was in a bad mood all day."
+],
+[
+"m",
+"M39a",
+"new-skill",
+"I learned {skill} at the fort. I had never been able to do it, and I used to say that it did not interest me. That was not true. I had wanted to for years."
+],
+[
+"m",
+"M39b",
+"new-skill",
+"I could never do it before, but with you I learned {skill}. I had to ask for help nearly every day, and I dislike asking. People were patient with me."
+],
+[
+"m",
+"M40a",
+"award",
+"At the end of one year I won an award: {award}. I had to stand in front while you all clapped. I looked at the back wall until it was over. I was proud, though."
+],
+[
+"m",
+"M40b",
+"award",
+"One year, at the very end of it, you gave me {award}. I said that somebody else had earned it more. You thought that I was being modest. I am not modest. I meant it."
+],
+[
+"m",
+"M41a",
+"years",
+"I was with the company for {years} years. At first I kept a packed bag under my bed, in case I wanted to go. Later I needed the bag for apples."
+],
+[
+"m",
+"M41b",
+"years",
+"I spent {years} years with the company. In that time I learned when all your birthdays are. I never said anything, because then you would have asked for mine. It is in autumn."
+],
+[
+"m",
+"M42a",
+"epithet",
+"You all call me “{epithet}”. When I first earned that name, I did not answer to it. People went on using it, and one day I turned round. They were very pleased with themselves."
+],
+[
+"m",
+"M42b",
+"epithet",
+"I earned a name of honour with you, “{epithet}”, and now everybody uses it. I said that I did not care for it. Once a stranger got it wrong, and I corrected him."
+],
+[
+"m",
+"M43a",
+"first-good",
+"I made the company’s first {good}, in the fort’s workshops. I told everybody to keep their hands off. Then I stayed nearby to hear what they said about it."
+],
+[
+"m",
+"M43b",
+"first-good",
+"The company’s first {good} was my work. I was in the workshops until late for it. There was a small mistake, and nobody saw it, so I showed you. You said it was fine."
+],
+[
+"m",
+"F1",
+"farewell",
+"That is all. I would like to hear how you are. One page is enough."
+],
+[
+"m",
+"F2",
+"farewell",
+"I left early in the morning, before you were up, so that nobody would make a speech. So I will say it here. Goodbye."
+],
+[
+"m",
+"F3",
+"farewell",
+"If you visit, do not come all at once. Two of you at a time is what I can manage."
+],
+[
+"m",
+"F4",
+"farewell",
+"I do not miss the noise. I do miss some of you. I will not say who, because you would tell them."
+],
+[
+"m",
+"F5",
+"farewell",
+"You do not have to answer this. If you do, I will read it."
+],
+[
+"m",
+"F6",
+"farewell",
+"I was not kind to all of you. Most of you were kind to me. I did notice it. Goodbye."
+],
+[
+"m",
+"F7",
+"farewell",
+"I had some things to tell you, and now you know them. Do not pass this letter around the tavern. Keep well."
+],
+[
+"m",
+"F8",
+"farewell",
+"Be careful on the roads. I would take it badly if something happened to one of you. That is all I have to say."
+],
+[
+"m",
+"F9",
+"farewell",
+"This is longer than I meant it to be. I will stop here and go to bed. Good night to all of you."
+],
+[
+"m",
+"F10",
+"farewell",
+"My regards to everyone, and also to the ones I did not get on with. There were several. I hope they are well."
+],
+[
+"m",
+"L1",
+"Melee|low|1|gatekeeper @ Castle|idle",
+"I keep the gate of a castle in the {zone}. I ask people their name and their business, and then I decide. Most of them may come in. Some may not, and they argue. I have a sword for the ones who argue too long. I like the work."
+],
+[
+"m",
+"L2",
+"Melee|low|2|executioner @ Prison|idle",
+"I am the executioner at a prison in the {zone}. There is not much to do, a few days in the year. The rest of the time I keep the axe sharp and sweep my yard. It has to be done properly, and I do it properly. I sleep well. People ask me that."
+],
+[
+"m",
+"L3",
+"Melee|low|3|monster hunter @ Open road|attack",
+"I hunt monsters for pay, on the roads in the {zone}. A village sends word, I go there, kill the thing and move on. Young men keep offering to come with me. I tell them no. I work faster alone, and I only have to cook for one."
+],
+[
+"m",
+"L4",
+"Ranged|low|1|beacon keeper @ Mountain hut|idle",
+"I keep a signal fire on a mountain in the {zone}. When there is trouble at the border, I light it. I have my bow here for wolves, and I shoot a hare now and then. A trader comes up with flour once a month. We talk about flour. The rest of the time I am alone, and I like that."
+],
+[
+"m",
+"L5",
+"Ranged|low|2|falconer @ Castle|idle",
+"I look after the falcons at a castle in the {zone}. I take them out in the morning, and I shoot small game for them when they catch too little. They do not like to be stroked, and I do not try. The lord does, and he has the scratches."
+],
+[
+"m",
+"L6",
+"Ranged|low|3|hunter @ Cabin in the woods|walk",
+"I hunt deer and hares in the {zone} and live in a cabin in the woods. On market day I sell the meat in the village. The butcher always asks me to stay for a beer. I take my money and go home. The walk is two hours, and I like it."
+],
+[
+"m",
+"L7",
+"Magic|low|1|wizard @ Wizard’s tower|rest",
+"I am a wizard now, and I have a tower in the {zone}. People from the villages pay me to mend their wells and keep hail off the fields. They ring a bell at the bottom, and I come down. Nobody else lives here. I read until late, and nobody asks when I will put out the lamp."
+],
+[
+"m",
+"L8",
+"Magic|low|2|enchanter @ Workshop|work",
+"I have a workshop in the {zone}, where I put enchantments on things. Lamps that do not go out, mostly, and boots that stay dry. It is slow work, and one wrong word spoils a week. Customers like to talk while I do it. I have asked them to wait outside."
+],
+[
+"m",
+"L9",
+"Magic|low|3|curse breaker @ Graveyard|work",
+"I break curses at an old graveyard in the {zone}. Some graves were cursed against thieves, and now the families cannot visit. I take the curse off, stone by stone. It is quiet work and I am good at it. People want to embrace me afterwards. I ask them to pay the clerk."
+],
+[
+"m",
+"L10",
+"Spirit|low|1|hermit @ Mountain hut|idle",
+"I live by myself in a hut on a mountain in the {zone}. I pray in the morning, chop wood and grow some cabbage. Now and then somebody climbs up for a blessing and leaves bread or oil. I give the blessing. Then I am alone again. I have been here a good while, and I like it."
+],
+[
+"m",
+"L11",
+"Spirit|low|2|exorcist @ Graveyard|work",
+"I am the exorcist of a graveyard in the {zone}. When a ghost troubles people, I go to it in the evening and tell it to leave. It usually does. I do not shout, and I do not need the bells that other exorcists use. The village pays me by the ghost."
+],
+[
+"m",
+"L12",
+"Spirit|low|3|curse breaker @ Town house|talk",
+"I have a house in a small town in the {zone}, and people with curses come to me there. I pray over them until the curse is gone. It can take all day. They cry a good deal, and I am no use for that. I have put out a pile of handkerchiefs."
+],
+[
+"m",
+"L13",
+"Leadership|low|1|harbour master @ Harbour|work",
+"I am the harbour master of a small harbour in the {zone}. I tell the boats where to tie up, and I write down what they bring. The fishermen used to leave their nets all over the quay. Now they hang them up. They complain about me in the tavern, and they do as I say."
+],
+[
+"m",
+"L14",
+"Leadership|low|2|sheriff @ Town hall|walk",
+"I am the sheriff of a small town in the {zone}. It is mostly stolen hens and fights on market day. I have a desk in the town hall and two deputies. I have no friends here, so nobody expects a favour. The mayor paid his fine like everyone else. He was surprised."
+],
+[
+"m",
+"L15",
+"Leadership|low|3|drill sergeant @ Castle|work",
+"I train the new soldiers at a castle in the {zone}. We start at dawn, with marching, and then spears. The sergeant before me shouted all day. I speak quietly, and they have to be quiet too if they want to hear me. They are slow this year, but they are getting better."
+],
+[
+"m",
+"L16",
+"Negotiation|low|1|tax collector @ Town hall|work",
+"I collect the taxes for a town in the {zone}. I go through the books with people, and we agree on what they owe and by when. If the harvest was bad, I give them longer. They still do not like to see me. It does not trouble me. I like it when the sums are right."
+],
+[
+"m",
+"L17",
+"Negotiation|low|2|pawnbroker @ Shop|talk",
+"I have a pawnshop in the {zone}. People bring me rings, clocks and good coats, and I name a price. I name it once. They like to tell me first why they need the money. I look at the clock instead. The price is fair, and most of them take it."
+],
+[
+"m",
+"L18",
+"Negotiation|low|3|landlord @ Manor|idle",
+"I am a landlord in the {zone}. I have an old manor and let the rooms to nine tenants. The rent is due on the first. If a roof leaks, I have it mended the same week. They invite me to their suppers, and I decline in writing. None of them has moved out yet."
+],
+[
+"m",
+"L19",
+"Intimidation|low|1|tax collector @ Town hall|work",
+"I collect taxes for the town hall of a small place in the {zone}. I knock, I say the sum, and I stand there. People find the money very quickly. One woman pays me through the window. I am home by noon most days, and I have the afternoon to myself."
+],
+[
+"m",
+"L20",
+"Intimidation|low|2|gatekeeper @ Castle|angry",
+"I am gatekeeper at a small castle in the {zone}. Peddlers come, and singers, and cousins of the lord whom he does not want to see. I look at them and tell them to go home. They go. I admit that I look forward to the singers."
+],
+[
+"m",
+"L21",
+"Intimidation|low|3|debt collector @ Town house|walk",
+"I collect debts for the merchants of a town in the {zone}. I have never had to threaten anyone. I sit down in the kitchen and wait, and after a while they fetch the money. I do not take tools or beds. I live in a narrow house near the market. The neighbours are very polite."
+],
+[
+"m",
+"L22",
+"Roguery|low|1|detective @ Town house|walk",
+"I am a detective in a town in the {zone}. I follow people, open a lock when I have to, and find out who took what. Clients often send me a helper. I send the helper back. I work from my own house, and I have changed the lock twice this year."
+],
+[
+"m",
+"L23",
+"Roguery|low|2|card dealer @ Tavern|work",
+"I deal cards at a tavern in the {zone}. I see every trick that people try, and I put the card back on the table and go on. They watch my face to find out who is winning. It does not help them. The work is easy. The tavern is too loud, but nobody talks to the dealer."
+],
+[
+"m",
+"L24",
+"Roguery|low|3|hypnotist @ Theatre|talk",
+"I work in a theatre in the {zone}, as a hypnotist. I ask for somebody from the audience, I tell them they are a goose, and they believe it. Everybody laughs. I do not think much of people who come forward for that. There are always more than I can use. It pays well."
+],
+[
+"m",
+"L25",
+"Lore|low|1|lawyer @ Town hall|talk",
+"I am a lawyer now, at the town hall of a small place in the {zone}. It is mostly fences and wills. I read the papers, and if a client is going to lose, I say so on the first day. Some of them shout at me and leave. Several have come back."
+],
+[
+"m",
+"L26",
+"Lore|low|2|archaeologist @ Library|work",
+"I am an archaeologist and work in a library in the {zone}. I study a people who died out a thousand years ago. I have their pots here, and their letters, which are mostly about grain. I can read nearly all of it now. I like them. I would not have wanted to live next door to them."
+],
+[
+"m",
+"L27",
+"Lore|low|3|detective @ Town house|work",
+"I am a detective in a small town in the {zone}. People come to my house and tell me what has gone missing. I ask some questions and look things up, and I usually know by evening. Often they have lost it themselves. I charge the same for that."
+],
+[
+"m",
+"L28",
+"Doctor|low|1|doctor @ House of healing|work",
+"I am a doctor in a house of healing in the {zone}. I set bones, treat fevers and pull teeth when I must. The patients say that I have cold hands and never smile. The nurses do the smiling. I look in on the bad cases at night, when they are asleep."
+],
+[
+"m",
+"L29",
+"Doctor|low|2|apothecary @ House of healing|work",
+"I make the medicines at a house of healing in the {zone}. I weigh the powders, roll the pills and write on each bottle how much to take. I do it all at one table with my back to the room. It must be exact, and I like that. The nurses leave me notes."
+],
+[
+"m",
+"L30",
+"Doctor|low|3|herbalist @ Swamp hut|idle",
+"I gather herbs in a swamp in the {zone}, and I live there too, in a hut on posts. I dry them and make salves for fever and bad skin. Sick people do come, and I treat them. People who are only curious turn back at the mud. I bought good boots."
+],
+[
+"m",
+"L31",
+"Alchemy|low|1|potion maker @ Laboratory|angry",
+"I make potions in a small laboratory in the {zone}. They are for coughs, for sleep and for sore joints. Every week somebody asks me for a love potion, and I say no. They offer me more money, and I say no again. I have put up a sign. The cough potion sells best."
+],
+[
+"m",
+"L32",
+"Alchemy|low|2|perfume maker @ Laboratory|work",
+"I make perfume now. I have a laboratory in the {zone}, with a great many small bottles. I boil down roses, resin and orange peel, and it takes weeks to get one right. People buy it for their wives. I made one this spring that I think is very good. It is on my shelf."
+],
+[
+"m",
+"L33",
+"Alchemy|low|3|moonshiner @ Cabin in the woods|rest",
+"I live in a cabin in the woods in the {zone} and make strong drink from plums and rye. A man with a cart comes for the barrels and does not ask questions. I keep one bottle back from each batch and drink it by myself in the evenings. Slowly. It is better than what we had at the tavern."
+],
+[
+"m",
+"L34",
+"Athletics|low|1|artist’s model @ Art studio|idle",
+"I am an artist’s model, in a studio in the {zone}. I stand on a box for hours with one arm raised, and people draw me. It is harder on the shoulders than you would think. They may look as long as they like. If they want the arm moved, they tell me, and I move it."
+],
+[
+"m",
+"L35",
+"Athletics|low|2|mountain guide @ Mountain hut|walk",
+"I take travellers over a mountain in the {zone}. I have a hut halfway up where we sleep. I walk in front, and I tell them where to put their feet. They want to know the names of all the peaks. I tell them to save their breath. So far everybody has got across."
+],
+[
+"m",
+"L36",
+"Athletics|low|3|gravekeeper @ Graveyard|work",
+"I look after a graveyard in the {zone}. I dig the graves, cut the grass and carry the stones when they have sunk. My back is still good, so it goes quickly. Visitors speak quietly here, or not at all. I have had no work that suited me better."
+],
+[
+"m",
+"L37",
+"Survival|low|1|hermit @ Mountain hut|work",
+"I live alone on a mountain in the {zone}. I built the hut myself. I catch fish, trap hares and sell a few furs in autumn to buy salt. I need nobody for any of it, and I am proud of that. I had a fever in winter, and I managed that alone too."
+],
+[
+"m",
+"L38",
+"Survival|low|2|hunter @ Cabin in the woods|walk",
+"I am a hunter in the {zone}, and I have a cabin in the woods. I sell furs and meat. Winter is the best time. The tracks are easy to read, and nobody comes to pick mushrooms or get lost. In summer I have to talk to people nearly every week."
+],
+[
+"m",
+"L39",
+"Survival|low|3|beacon keeper @ Mountain hut|work",
+"I keep a fire burning on a mountain in the {zone}, so that travellers can find the pass in snow. I cut the wood in summer and sit up with the fire in winter. In the morning I see them going down on the other side, very small. I count them. I do not go down to meet them."
+],
+[
+"m",
+"L40",
+"Nature|low|1|forest warden @ Cabin in the woods|angry",
+"I am the warden of a forest in the {zone}. I live there in a cabin, mark the sick trees and see that nobody cuts wood or sets traps. I also send away people who have come for a picnic. They leave bones and paper. The badgers are doing well this year."
+],
+[
+"m",
+"L41",
+"Nature|low|2|falconer @ Castle|idle",
+"I keep the falcons at a castle in the {zone}. I feed them, fly them and look after their feathers. They come back for the meat, and not because they are fond of me. I find that restful. The castle also has eleven dogs. I stay out of that yard."
+],
+[
+"m",
+"L42",
+"Nature|low|3|potion maker @ Laboratory|work",
+"I make potions in the {zone}, simple ones, for stomach aches and burns. I grow the herbs behind the laboratory and pick them early, before the sun is on them. Then I boil them down and fill the bottles. Every day is much the same. I had thought that I might get bored. I have not."
+],
+[
+"m",
+"L43",
+"Animal Handling|low|1|falconer @ Castle|work",
+"I train falcons at a castle in the {zone}. A new bird will not eat from my hand for days, so I sit in the dark with it and wait. I do not talk. In the end it eats. People at the castle say that I have no patience. They mean with them."
+],
+[
+"m",
+"L44",
+"Animal Handling|low|2|reindeer herder @ Nomad camp|walk",
+"I have a herd of reindeer in the {zone}. We move with the snow, and I put my tent up a little way from the other tents in the camp. The reindeer make a clicking sound when they walk, and otherwise it is quiet. I sell milk and hides. The cold does not bother me."
+],
+[
+"m",
+"L45",
+"Animal Handling|low|3|horse breeder @ Ranch|work",
+"I breed horses on a ranch in the {zone}. Buyers come in spring, and I tell them what the horse can do and what it costs. The stable hands think that I am hard on the horses. I bring the old mare an apple at night, after they have gone home. Do not write to them about it."
+],
+[
+"m",
+"L46",
+"Cooking|low|1|butler @ Manor|idle",
+"I am the butler of a manor in the {zone}. I run the kitchen, cook when there are guests, and serve at table. Everything is hot, and it is on time. The family would like to know more about me. I tell them that dinner is ready. The youngest daughter is forty and still tries."
+],
+[
+"m",
+"L47",
+"Cooking|low|2|butcher @ Shop|work",
+"I have a butcher’s shop in the {zone}. I cut the meat, I make sausages on Thursdays, and I tell people what it costs. They would like to talk about the weather. There is a queue, so I do not. My sausages are good. I use more pepper than the man before me."
+],
+[
+"m",
+"L48",
+"Cooking|low|3|cheese maker @ Farm|work",
+"I make cheese on a farm in the {zone}. The farmer’s wife brings me the milk, and after that I am down in the cellar by myself. I turn every cheese and rub it with salt. It is cold there, and nobody stays long. I like it very much. I eat too much cheese."
+],
+[
+"m",
+"L49",
+"Mining|low|1|gem hunter @ Cave home|work",
+"I look for gems in the {zone}. I live in a cave, at the front, where it is dry, and I dig at the back. Most days I find nothing. I put out the lamp when I rest, and then it is completely dark and still. A dealer comes twice a year. I found a good green one in May."
+],
+[
+"m",
+"L50",
+"Mining|low|2|stonemason @ Graveyard|work",
+"I make gravestones in the {zone}. I cut the stone myself and work in a shed at the graveyard. A name, two dates, straight letters. The families often cry, and I do not know what to tell them. I ask how the name is spelled. I take care that the stones do not lean."
+],
+[
+"m",
+"L51",
+"Mining|low|3|archaeologist @ Library|leisure",
+"I dig up old stones in the {zone} and bring them to the library, where I have a room. I clean them, draw them and write down where they lay. Most are from walls. A few have writing on them. The librarian wants me to give talks to visitors. I would rather dig."
+],
+[
+"m",
+"L52",
+"Smithing|low|1|weaponsmith @ Castle|work",
+"I make swords for the guards of a castle in the {zone}. They are plain swords, and they hold. The young guards ask for lions on the handle, and I tell them no. The forge is hot, and nobody can talk over the hammer. I look at each blade again after a year."
+],
+[
+"m",
+"L53",
+"Smithing|low|2|enchanter @ Wizard’s tower|work",
+"I make rings and blades in the {zone} and put magic into them while the metal is hot. I have the forge at the bottom of an old tower. If somebody comes in at the wrong moment, I have to melt it all down again. So I lock the door in the morning. Orders go in the box."
+],
+[
+"m",
+"L54",
+"Smithing|low|3|locksmith @ Workshop|work",
+"I am a locksmith and have a workshop in the {zone}. I make locks for shops, chests and front doors, and I make them strong. People often say that they trust their neighbours. I sell them a lock anyway. I have four on my own door. It takes a while to get in when it rains."
+],
+[
+"m",
+"L55",
+"Crafting|low|1|stonemason @ Graveyard|work",
+"I am the stonemason at a graveyard in the {zone}. I mend the old walls and put up new stones. I set my bench at the far end, behind the yews, because people do not walk there. I hear birds and my own chisel. The priest waves to me from the path. I nod."
+],
+[
+"m",
+"L56",
+"Crafting|low|2|lighthouse keeper @ Harbour|idle",
+"I keep a lighthouse in the {zone}, on a rock outside the harbour. I light the lamp at dusk, clean the glass and mend whatever the salt has eaten. There is always something. The supply boat comes on Mondays if the sea is calm. Often it is not, and I do not mind."
+],
+[
+"m",
+"L57",
+"Crafting|low|3|bowyer @ Cabin in the woods|work",
+"I make bows in the {zone}, in a cabin in the woods. I choose the yew myself, and it has to dry for years, so I am using wood that the last man left. I make about two bows a month. Hunters come for them. They try the bow outside, they pay, and it is quiet again."
+],
+[
+"m",
+"L58",
+"Tailoring|low|1|weaver @ Workshop|work",
+"I am a weaver now. I have a workshop in the {zone} with one loom, and I make plain wool cloth, grey and dark blue. The tailor in the village takes all of it. I start early and do not notice the time. I sleep better than I did at the fort."
+],
+[
+"m",
+"L59",
+"Tailoring|low|2|tailor @ Workshop|work",
+"I have a tailor’s workshop in the {zone}. I make coats and trousers for the people of the town. I must stand close to them with the tape, so I look at the numbers and nothing else. They ask me if they have grown fatter. I read them the number. The coats fit well, and they last."
+],
+[
+"m",
+"L60",
+"Tailoring|low|3|housekeeper @ Manor|walk",
+"I keep house at a manor in the {zone}. I have six maids and a great many curtains, and I do the mending myself, because they make the stitches too big. There is no dust, and nobody runs on the stairs. The family wears felt slippers now. They asked if they had to. Yes."
+],
+[
+"m",
+"L61",
+"Artistry|low|1|sculptor @ Art studio|work",
+"I make statues in the {zone}. I have a studio with a high window, and I work in white marble. They are mostly women looking away, for gardens and stairs. People say that they are beautiful and that they would not like to be alone with them. They buy them. I sell four or five a year."
+],
+[
+"m",
+"L62",
+"Artistry|low|2|goldsmith @ Workshop|work",
+"I am a goldsmith in the {zone}. Most of what I make in my workshop is wedding rings. The couples hold hands while they choose, and it takes them a long time. I do not believe in it, and I do not tell them so. I make the rings strong. That part I can do."
+],
+[
+"m",
+"L63",
+"Artistry|low|3|artist’s model @ Art studio|idle",
+"I sit for painters now, at a studio in the {zone}. I stand still and say nothing, and they pay me by the hour. I draw a little myself, so I know what they need from the light. I have been two kings and a dead man. The dead man was the most comfortable."
+],
+[
+"m",
+"H1",
+"Melee|high|1|royal champion @ Castle|attack",
+"I am the royal champion in the {zone}. When somebody challenges the crown, I go out and fight him, and so far I have won. The rest of the year I train in the castle yard. The queen likes to thank me in front of the court. I have asked her to stop."
+],
+[
+"m",
+"H2",
+"Melee|high|2|executioner @ Prison|idle",
+"I am the executioner of the great prison in the {zone}. I am well known for it, and other cities send for me. I do it with one stroke, so nobody suffers longer than they must. People cross the street when they see me. I can do my shopping very quickly."
+],
+[
+"m",
+"H3",
+"Melee|high|3|monster hunter @ Open road|walk",
+"I still hunt monsters, in the {zone} now, and only the ones that nobody else will take. My name has got about. If I stay until morning, there is a feast and somebody makes a speech. So I take my pay at night and walk on. I sleep in barns, mostly. It suits me."
+],
+[
+"m",
+"H4",
+"Ranged|high|1|royal huntsman @ Cabin in the woods|angry",
+"I lead the royal hunt in the {zone}. I find the deer, place the archers and shoot when they have all missed. The court comes along in good hats and talks the whole time. The deer hear it a mile off. Afterwards I go back to my cabin in the woods, and I am glad of it."
+],
+[
+"m",
+"H5",
+"Ranged|high|2|royal champion @ Arena|attack",
+"I shoot for the crown in the great arena in the {zone}. Archers come from everywhere to beat me, and nobody has done it yet. The people shout my name, and I wait until they have finished, because it disturbs the next shot. I practise every morning when the seats are empty. I like that better."
+],
+[
+"m",
+"H6",
+"Ranged|high|3|falconer @ Castle|idle",
+"I am master falconer at a royal castle in the {zone}. Other falconers travel a long way to see how I do it. I have spent four months on one difficult bird and never been angry with it. I had an assistant for nine days. I am told that I was hard on him."
+],
+[
+"m",
+"H7",
+"Magic|high|1|wizard @ Wizard’s tower|angry",
+"I have a tower in the {zone}, and I am a wizard whom kings write to. I turn storms and close up things that should not have been opened. Every week somebody stands at the bottom and wants to be my pupil. I say no from the window. One of them has been coming since autumn."
+],
+[
+"m",
+"H8",
+"Magic|high|2|necromancer @ Graveyard|work",
+"I am a necromancer now, and well known. I live at a large graveyard in the {zone}. Families and courts pay me to wake the dead, ask one question and let them lie down again. The dead answer and do not ask anything back. I find them easy to work with. The living bring me cake."
+],
+[
+"m",
+"H9",
+"Magic|high|3|star watcher @ Wizard’s tower|idle",
+"I watch the stars from a tower in the {zone}. I use magic to see further than the glass can, and I have found eleven that nobody had written down. Scholars write to me about them. I like how far away they are. They wanted to name one after me, and I gave it a number."
+],
+[
+"m",
+"H10",
+"Spirit|high|1|hermit @ Mountain hut|angry",
+"I am a hermit, on a mountain in the {zone}. I came up here to pray and to be alone. Then people began to say that I am holy, and now they climb up every day in summer. I bless them and send them down. I have not mended the path. They come anyway."
+],
+[
+"m",
+"H11",
+"Spirit|high|2|necromancer @ Graveyard|idle",
+"I call back the dead at a graveyard in the {zone}. People come from far away for it, because I am good, and they get an hour with somebody they miss. There is one I could call for myself. You know that I was close to somebody once. I will not do it. I have plenty of work."
+],
+[
+"m",
+"H12",
+"Spirit|high|3|exorcist @ Graveyard|work",
+"I drive out ghosts in the {zone}, and I live at the old graveyard there. Cities send for me when their own exorcists have given up. The ghosts scream, or they tell me how unjustly they died. I let them finish and then I send them off. I am not afraid of them. I sleep there without a lamp."
+],
+[
+"m",
+"H13",
+"Leadership|high|1|judge @ Town hall|talk",
+"I am the high judge in the {zone}. I sit in the town hall and hear both sides, and then I decide. People weep in front of me, and some of them do it very well. I give them time and a glass of water, and I judge the case as it is. I think that I am fair. I check."
+],
+[
+"m",
+"H14",
+"Leadership|high|2|lord @ Castle|idle",
+"I am a lord now. I have a castle in the {zone} and a good deal of land. I have had the bridges mended, and the granaries are full. My council wants me to marry and puts a new portrait on my desk each month. I send it back with a polite letter. The bridges interest me more."
+],
+[
+"m",
+"H15",
+"Leadership|high|3|prison warden @ Prison|work",
+"I am the warden of the largest prison in the {zone}. There are six hundred prisoners and ninety guards, and all of them do what I say the first time. I do not have anybody beaten. I walk through every corridor at the same hour each day. It is well run. I had good practice with your captives."
+],
+[
+"m",
+"H16",
+"Negotiation|high|1|tax collector @ Town hall|work",
+"I am the chief tax collector in the {zone}. I deal with the dukes and the big merchants. They offer me wine, then money, and then they tell me about their poor health. I wait and name the sum again. They all pay in the end. I send the wine back unopened. Some of it looked good."
+],
+[
+"m",
+"H17",
+"Negotiation|high|2|banker @ Town hall|work",
+"I run the bank in the {zone}. It has half of the town hall, and kings borrow from it. They tell me about their honour, and I ask to see their books. I have been right about nearly all of them. I read the accounts myself every evening, with the door shut. It is the best part of the day."
+],
+[
+"m",
+"H18",
+"Negotiation|high|3|mine owner @ Manor|rest",
+"I own three silver mines in the {zone}. I bought them cheaply and sell the silver at a good price, because I can wait longer than the buyers. I live in a manor with twenty rooms and use two of them. In the evening I can hear the clock in the hall. I am used to it now."
+],
+[
+"m",
+"H19",
+"Intimidation|high|1|judge @ Town hall|work",
+"I am the highest judge in the {zone}. When I come into the town hall, everybody stops talking. I hear the case and give my ruling once, and nobody has asked me to think it over for a long time. The clerks are afraid of me too. I would not mind if they told me when my collar is crooked."
+],
+[
+"m",
+"H20",
+"Intimidation|high|2|executioner @ Prison|idle",
+"I am the executioner at the royal prison in the {zone}. People are frightened of my name, and mothers use it. I do not mind. I read every sentence myself before I do anything, to see that it is signed and that it is the right man. Twice it was not. I am proud of those two."
+],
+[
+"m",
+"H21",
+"Intimidation|high|3|debt collector @ Town house|angry",
+"I collect the debts that nobody else can collect, in the {zone}. Banks hire me. I have a town house and a brown coat that people seem to know. They begin with their excuses when I am still on the stairs. I hold up my hand and tell them the sum. A baron ran from me. He came back."
+],
+[
+"m",
+"H22",
+"Roguery|high|1|crime lord @ Manor|idle",
+"I run the thieves and smugglers in the {zone}. I expect you have heard. I live in a manor, and people come to me for permission. Nobody sits next to me, and nobody knows which room I sleep in. I pay on time, and I do not allow killing. You should lock up your silver all the same."
+],
+[
+"m",
+"H23",
+"Roguery|high|2|gambler @ Tavern|work",
+"I play cards for a living, in the {zone}. I have a table at the back of the big tavern, and rich people travel there to lose to me. They look at my face all evening for a sign. I also watch their hands. I win nearly always. I drink water, and I go to bed at two."
+],
+[
+"m",
+"H24",
+"Roguery|high|3|gem hunter @ Cave home|leisure",
+"I hunt for gems in the {zone}, in the deep caves, and in old vaults where I have to get past the locks and traps. The best stones in three crowns are mine. I live down there too. I went four weeks this winter without hearing a voice. I came up because I had no more candles."
+],
+[
+"m",
+"H25",
+"Lore|high|1|judge @ Town hall|work",
+"I am a judge at the high court in the {zone}. It sits in the town hall. I know the old laws better than anybody living, and other judges write to me when they are stuck. I have ruled against people I liked. I did not let them see it. On Sundays I read old cases. I enjoy that."
+],
+[
+"m",
+"H26",
+"Lore|high|2|star watcher @ Wizard’s tower|work",
+"I study the stars in the {zone}. I have a tower, a very large glass and forty years of notes from the man before me. I have corrected most of them. Sailors use my tables now. I work from dusk until dawn, and nobody is awake to disturb me. When it is cloudy I am in a bad mood."
+],
+[
+"m",
+"H27",
+"Lore|high|3|lawyer @ Town hall|walk",
+"I am a lawyer in the {zone}, and by now a famous one. I plead at the town hall, and people come early to get a seat. I win, because I read everything, and the others do not. The clients always want to take me to supper afterwards. I go home and have eggs."
+],
+[
+"m",
+"H28",
+"Doctor|high|1|surgeon @ House of healing|work",
+"I am a surgeon at the great house of healing in the {zone}. They bring me the people whom nobody else dares to cut open. My hands do not shake. I learn the name afterwards, when it has gone well. The students think that I feel nothing. That is not quite right, but it is useful during the work."
+],
+[
+"m",
+"H29",
+"Doctor|high|2|royal physician @ Castle|talk",
+"I am the royal physician in the {zone}, and I live at the castle. The king eats too much and does not walk enough. I tell him so every morning, and I have had the pastries taken away. He shouts. I wait and then I take his pulse. His knees are much better than last year."
+],
+[
+"m",
+"H30",
+"Doctor|high|3|apothecary @ House of healing|work",
+"I make medicines at a house of healing in the {zone}. Doctors from other countries order from me, because mine work. I hand them out through a small window and say how many drops. Then I ask the nurses how the patients are. I tell them that it is for my records. I do not keep such records."
+],
+[
+"m",
+"H31",
+"Alchemy|high|1|alchemist @ Laboratory|work",
+"I am an alchemist and have a laboratory in the {zone}. I can turn lead into gold, though it costs nearly as much as it brings. The universities all want to send somebody to watch. I do not let anyone in, not even to clean. I sweep it myself on Saturdays. The smell is bad, but I am used to it."
+],
+[
+"m",
+"H32",
+"Alchemy|high|2|winemaker @ Terraced hill|idle",
+"I have a vineyard on a terraced hill in the {zone}, and I make the wine that they drink at court. People tell me that it is the best they ever had. I thank them. This year’s is a little too sharp, and nobody has said so. I will pick four days later next time."
+],
+[
+"m",
+"H33",
+"Alchemy|high|3|potion maker @ Laboratory|work",
+"I make potions in a laboratory in the {zone}. They are known everywhere now, and there are more orders than I can fill. I wash the bottles, cook, pour and write the labels, all of it myself. People tell me to hire somebody. I tried it, and he stirred the wrong way. I work until midnight. I like it."
+],
+[
+"m",
+"H34",
+"Athletics|high|1|pearl diver @ Fishing village|rest",
+"I dive for pearls in the {zone}, from a fishing village. I go deeper than anybody else, and I can stay down longer. The big pearls go to queens. It is cold down there and there is no sound at all, and I am always a little sorry to come up. The fishermen have stopped asking if I am all right."
+],
+[
+"m",
+"H35",
+"Athletics|high|2|wanderer @ Open road|walk",
+"I walk now. I have crossed whole countries on foot, and people have heard of me and pay me to carry letters over the high passes. At the moment I am in the {zone}. I stay three nights in a place at most. After that people start to keep a cup for you. My knees are still good."
+],
+[
+"m",
+"H36",
+"Athletics|high|3|dancer @ Theatre|work",
+"I am a dancer at the great theatre in the {zone}. I expect that surprises you. It is good footwork, and I always had that. The house is full every night. They have offered me many partners, and I dance alone. It is in my contract. My feet look terrible, and I am happy with the work."
+],
+[
+"m",
+"H37",
+"Survival|high|1|hermit @ Mountain hut|idle",
+"I live on a mountain in the {zone}, higher up than anyone else in the world. People have measured it. There are no trees here, so I carry the wood up on my back. I melt snow and eat dried goat. A man tried to settle a little higher last year. He lasted until October."
+],
+[
+"m",
+"H38",
+"Survival|high|2|royal huntsman @ Cabin in the woods|rest",
+"I am the royal huntsman in the {zone}. I track the game, and I bring the king’s party home when they are lost, which is often. They gave me a room at court with a painted ceiling. I slept there once. I have a cabin in the woods, and the messengers know the way by now."
+],
+[
+"m",
+"H39",
+"Survival|high|3|monster hunter @ Open road|attack",
+"I hunt the large monsters in the {zone}. People know my name in every village along the road. I sleep outside, eat what I catch and sew up my own cuts. A farmer’s wife wanted to look at my shoulder last month. I said that it was nothing. It was not nothing, but it has healed."
+],
+[
+"m",
+"H40",
+"Nature|high|1|falconer @ Castle|talk",
+"I breed and keep falcons at a castle in the {zone}. They are said to be the finest anywhere, and dukes come to ask for one. I watch how a duke stands and whether he can be quiet. Most of them cannot. I send them away, and they complain to the king. He is still waiting for his."
+],
+[
+"m",
+"H41",
+"Nature|high|2|rare flower breeder @ Terraced hill|work",
+"I breed rare flowers on a terraced hill in the {zone}. I have a blue lily that grows nowhere else, and people pay a great deal for it. I carry the pots in before the frost, one at a time. I have been told that I speak to them. I do. I am short with the buyers."
+],
+[
+"m",
+"H42",
+"Nature|high|3|potion maker @ Laboratory|talk",
+"I make potions in the {zone}, from plants that I grow and gather myself. They are sold in every port now. In my laboratory I serve kings and washerwomen at the same counter for the same price. They all find me unfriendly. The washerwomen say it to my face. I prefer that."
+],
+[
+"m",
+"H43",
+"Animal Handling|high|1|falconer @ Castle|leisure",
+"I am master falconer at a castle in the {zone}. I have trained birds for four kings. There are thirty here, and I treat them all alike, except for one old grey female who cannot hunt any more. She sits in my room. I should have given her away long ago. She likes liver, and I buy it for her."
+],
+[
+"m",
+"H44",
+"Animal Handling|high|2|dragon keeper @ Cave home|idle",
+"I keep dragons now, five of them, in the {zone}. I live in the cave next to theirs. I feed them sheep, scrape their scales and know when to step back. There are not many people who can do it. Nobody comes to visit without a good reason. The post is left under a stone at the bottom of the hill."
+],
+[
+"m",
+"H45",
+"Animal Handling|high|3|horse breeder @ Ranch|angry",
+"I breed horses on a ranch in the {zone}. They have won every big race for three years. People come with a lot of money, and I watch how they walk up to the horse. If I do not like it, I do not sell. A prince offered me double. I sold that horse to a postman."
+],
+[
+"m",
+"H46",
+"Cooking|high|1|winemaker @ Terraced hill|walk",
+"I make wine on a terraced hill in the {zone}. I taste the grapes every day before the harvest, and I decide by that and nothing else. The great houses all buy it. The town is a day away, and I go twice a year. Then the wine lies in the barrel, and I wait. I am good at that."
+],
+[
+"m",
+"H47",
+"Cooking|high|2|tea master @ Terraced hill|work",
+"I am a tea master in the {zone}. I grow the tea on a terraced hill, and I prepare it for guests who have waited months to come. I ask them not to speak. It takes an hour, and they hear the water and the wind. Some of them cannot bear it and begin to giggle. They may finish their cup outside."
+],
+[
+"m",
+"H48",
+"Cooking|high|3|palace cook @ Castle|work",
+"I am head cook at the palace castle in the {zone}. I have thirty cooks, and nobody speaks unless something is burning. The food is the best in the country, and I taste every plate before it goes up. I hear that the cooks talk about me in the yard. I leave the window open. They do me quite well."
+],
+[
+"m",
+"H49",
+"Mining|high|1|mine owner @ Manor|talk",
+"I own the largest iron mine in the {zone}. I know the rock, so I go down every week and look at the props myself. I am hard about the rules. The pay is good, and it is on time. At New Year the miners sent a singing choir to my manor. I listened to one song and shut the door."
+],
+[
+"m",
+"H50",
+"Mining|high|2|gem cutter @ Workshop|work",
+"I cut gems in a workshop in the {zone}. I know from the raw rock what is inside, and people send me the stones that they are afraid to spoil. One cut can take me a week of looking. When it is finished it is cold and clear and has no mistake in it. I do not like to hand them over."
+],
+[
+"m",
+"H51",
+"Mining|high|3|sculptor @ Art studio|work",
+"I am a sculptor, and my statues stand in most of the big cities. I have a studio in the {zone}, and I choose each block at the quarry myself. I have seen what people look like when they pose, and it changes every minute. The stone stays as I leave it. I am covered in dust, and content."
+],
+[
+"m",
+"H52",
+"Smithing|high|1|gem cutter @ Workshop|angry",
+"I cut gems and set them, in a workshop in the {zone}. I make my own tools, and crowns are sent to me for repair. I do not make anything for weddings. It says so on the door, and they still ask. I made such a ring once, for myself to give. I do not want to do it again."
+],
+[
+"m",
+"H53",
+"Smithing|high|2|royal swordsmith @ Castle|work",
+"I am the royal swordsmith in the {zone}. I have a forge at the castle, and I make about twelve swords a year. The king has one and so do his generals. People ask me who the best smith in the world is. I tell them to look at the swords. It is me, but I do not say it."
+],
+[
+"m",
+"H54",
+"Smithing|high|3|enchanter @ Wizard’s tower|idle",
+"I am an enchanter now. I live in a tower in the {zone} and make swords and armour with magic forged into them. Every king wants one. It takes as long as it takes, and I do not hurry for a crown. A general has been waiting in the village for six weeks. I hear that he has taken up fishing."
+],
+[
+"m",
+"H55",
+"Crafting|high|1|golem maker @ Wizard’s tower|work",
+"I build golems in a tower in the {zone}. They are made of clay and iron, and cities buy them to carry stone and guard gates. They do what I tell them and stop three steps away from me. I set it to three steps. I have two for the housework. They are bad at beds."
+],
+[
+"m",
+"H56",
+"Crafting|high|2|clockmaker @ Workshop|work",
+"I am a clockmaker and have a workshop in the {zone}. The clocks in most of the great cathedrals are mine. They lose less than a second in a month. I like taking one apart, because there is always a reason why it stopped. With people I could never find it. I have sixty clocks here, and they all strike together."
+],
+[
+"m",
+"H57",
+"Crafting|high|3|stonemason @ Graveyard|talk",
+"I build tombs in the {zone}. I live and work at the big graveyard, and kings order theirs from me while they are still alive. They want to be shown taller, and they want “beloved” on the stone. I ask who loved them. Then we agree on just the name. The tombs are very well built."
+],
+[
+"m",
+"H58",
+"Tailoring|high|1|court tailor @ Castle|talk",
+"I am the court tailor in the {zone}, and I have rooms in the castle. I dress the king and anyone else who can get an appointment. If yellow makes a countess look ill, I tell her. She cries, and then she wears green and gets compliments. I have not been wrong yet. I still make my own shirts too."
+],
+[
+"m",
+"H59",
+"Tailoring|high|2|tapestry weaver @ Castle|work",
+"I weave tapestries for a castle in the {zone}. I am on the third year of one that will cover a whole wall. There is a forest in it, with no people. The queen asked for people. I work alone in the north tower, and my food is put outside the door. I expect to need two more years."
+],
+[
+"m",
+"H60",
+"Tailoring|high|3|dressmaker to the rich @ Town house|idle",
+"I make dresses in the {zone}, for ladies with a great deal of money. They come to my town house, and I tell them to stand straight and not to speak. I am not polite to them. The ruder I am, the more dresses they order, and some of them send me flowers. I do not understand it. The dresses are excellent."
+],
+[
+"m",
+"H61",
+"Artistry|high|1|sculptor @ Art studio|work",
+"I am a sculptor in the {zone}. I have a large studio, and there are statues of mine in palaces. They are gods and queens, and people say that they all have the same face. It is true. It is somebody I knew before I came to you. I start with another face, and it comes out like that."
+],
+[
+"m",
+"H62",
+"Artistry|high|2|goldsmith @ Workshop|work",
+"I am a goldsmith in the {zone}. I made the crown they use there now. My workshop gets more letters than I can read, and I take four or five pieces a year. I say no to anything with hearts or initials. A merchant wanted a golden bathtub. I did not answer that one. I have time to work properly."
+],
+[
+"m",
+"H63",
+"Artistry|high|3|musician @ Theatre|work",
+"I play the violin at the great theatre in the {zone}. The hall is always full. I play for two hours, and people in the front rows cry, and sometimes I am not far from it myself. Then I put the violin away. They want to talk to me about it afterwards. I leave by the back door."
+],
+[
+"w",
+"G1",
+"greeting",
+"I have been asked twice to write to you. I do not like being asked a third time. So."
+],
+[
+"w",
+"G2",
+"greeting",
+"To the company at the fort. The ink is good and my hand is steady. You need not worry."
+],
+[
+"w",
+"G3",
+"greeting",
+"I am told that you still talk about me. Then you may as well have it from me directly."
+],
+[
+"w",
+"G4",
+"greeting",
+"Good morning. I take it that you are all at breakfast and that nobody has washed yet."
+],
+[
+"w",
+"G5",
+"greeting",
+"This is for the leader first, and then for the rest of you. Please keep to that order."
+],
+[
+"w",
+"G6",
+"greeting",
+"It has been some time. I kept count of the months, but I will not tell you the number."
+],
+[
+"w",
+"G7",
+"greeting",
+"I started this letter on Monday and threw it away. This is the second one. It will have to do."
+],
+[
+"w",
+"G8",
+"greeting",
+"Comrades. I never called you that when I lived with you. I looked it up, and it is correct."
+],
+[
+"w",
+"G9",
+"greeting",
+"I am sitting by myself, and nobody is talking. I thought that I would write to you."
+],
+[
+"w",
+"G10",
+"greeting",
+"You will know my handwriting. For those who do not, I am the one who never came to the games."
+],
+[
+"w",
+"J1",
+"joined",
+"When I joined, one of you tried to help me off my horse. I got down on the other side. I landed in a puddle, and everybody was careful not to look."
+],
+[
+"w",
+"J2",
+"joined",
+"I came to the fort to join you in heavy snow. You had all gone out to clear the road for me. I asked why it was not finished."
+],
+[
+"w",
+"J3",
+"joined",
+"On the day I joined the company I told you my rules. No visits to my room, no nicknames, no questions. You wrote them down. I had not expected you to take me seriously."
+],
+[
+"w",
+"J4",
+"joined",
+"On my first evening as a mercenary three men told me that I would be prettier if I smiled. I looked at them until they went away. After that I had a good first week."
+],
+[
+"w",
+"J5",
+"joined",
+"I joined because the last company had broken up and I needed work. I told you that it was for the time being. I went on saying it for quite long."
+],
+[
+"w",
+"J6",
+"joined",
+"When I joined, you gave me a cup with my name painted on it. The name was spelled wrong. I drank from it for as long as I was there. I should have told you."
+],
+[
+"w",
+"J7",
+"joined",
+"You asked me on my first day what I was good at. I gave you a list. You asked what I was bad at. I said company, and you took me on."
+],
+[
+"w",
+"J8",
+"joined",
+"I had only been with the company two days when I fell ill. People came in with soup, one after another. I turned my face to the wall. I did eat the soup."
+],
+[
+"w",
+"J9",
+"joined",
+"I joined you in the autumn. The fort dog followed me about from the first day, and I told it to go. It was the only one who did not listen."
+],
+[
+"w",
+"J10",
+"joined",
+"Before I joined, I watched your fort from the hill for a whole afternoon. I wanted to see how you treated each other. Then I came down and asked about the pay."
+],
+[
+"w",
+"M1a",
+"founded",
+"I was one of those who founded the company. In the first week it rained in everywhere, and we had one dry corner. I gave it up to the flour and slept in the wet."
+],
+[
+"w",
+"M1b",
+"founded",
+"We were only a handful when we founded the company. Somebody wanted us to swear an oath with our hands together. I said that a contract would do. I wrote it out that evening."
+],
+[
+"w",
+"M2a",
+"captured",
+"You captured me at {place}, long before I ever fought for you. You apologised for the rope. I had never been captured by polite people before, and I did not trust it."
+],
+[
+"w",
+"M2b",
+"captured",
+"You took me captive once, at {place}, years before I joined. One of you put a cloak over me on the cart. I threw it off. It snowed, and I was sorry about that."
+],
+[
+"w",
+"M3a",
+"thrall",
+"I was a thrall in the company before I was a mercenary. I scrubbed your floors, and I scrubbed them well. I still see it when somebody leaves the corners out."
+],
+[
+"w",
+"M3b",
+"thrall",
+"Before I fought for you, I was your thrall. Nobody expects a thrall to make conversation, and I got used to that. As a mercenary I suddenly had to say good morning."
+],
+[
+"w",
+"M4a",
+"pens",
+"I was a thrall for a time, and then you sent me back to the captives. I had just got the laundry in order. I heard later that it all went grey."
+],
+[
+"w",
+"M4b",
+"pens",
+"You took me from the thralls and put me back with the captives. I walked there by myself and shut the door behind me. I did not want anybody to do it for me."
+],
+[
+"w",
+"M5a",
+"won-over",
+"I was a captive, and you made me a mercenary. On the first morning I waited for somebody to unlock my door. It had been open all night. I was late for breakfast."
+],
+[
+"w",
+"M5b",
+"won-over",
+"You let me out of the cells and gave me a place in the company. My first watch was over the other captives. I found that hard, and I asked for a different one."
+],
+[
+"w",
+"M6a",
+"captured-squad",
+"I caught {name} at {place}, when I was there with a squad. {name} tried to charm me the whole way to the fort. I have heard better. I told {name} to mind the step."
+],
+[
+"w",
+"M6b",
+"captured-squad",
+"At {place} our squad was sent in, and I took {name} captive. {name} was shaking. I said that nobody would be hurt, and I made sure of it. The others looked at me strangely."
+],
+[
+"w",
+"M7a",
+"left-close",
+"{name} left the company. We had been close, and I had been asked for my opinion. I said that it was a sensible plan. I ought to have said that I was against it."
+],
+[
+"w",
+"M7b",
+"left-close",
+"When {name} left, I got a letter from the road every week. We are close. I answered the third one. The first two are here, and I have not opened them yet."
+],
+[
+"w",
+"M8a",
+"sold-close",
+"{name} was close to me, and you sold {name}. That night I took my things out of the common room and moved to the far tower. You never asked why. I think you knew."
+],
+[
+"w",
+"M8b",
+"sold-close",
+"You sold {name}, who was close to me. I asked where to, and I wrote it down. I sent money there every month. You may as well know that now."
+],
+[
+"w",
+"M9a",
+"escaped-close",
+"{name} was close to me and escaped from the fort at night. I heard steps under my window. I thought that I knew them, and I lay there and did not call anyone."
+],
+[
+"w",
+"M9b",
+"escaped-close",
+"The day {name} escaped, I said at supper that it was stupid to run in winter. We were close. I left the table early and looked at the snow for tracks."
+],
+[
+"w",
+"M10a",
+"retired-close",
+"{name} was close to me and retired first. I was asked to say a few words at the supper. I said four. {name} laughed so much that I was nearly offended."
+],
+[
+"w",
+"M10b",
+"retired-close",
+"After {name} retired, I had nobody left to be silent with. We had been close, and we used to sit on the wall in the evenings. I went on sitting there. It was dull."
+],
+[
+"w",
+"M11a",
+"returned-close",
+"{name} retired and then came back to the company after all. We are close, so I was allowed to say that it was foolish. Then I carried the bags in."
+],
+[
+"w",
+"M11b",
+"returned-close",
+"I had been close to {name}, and I had put that away when {name} retired. Then {name} came back to the company. I was unfriendly for three days, until I was sure about it."
+],
+[
+"w",
+"M12a",
+"caught",
+"I ran away from the fort before I was ever a mercenary, and you caught me again. I had planned it for weeks. I had not planned for one of you being out picking mushrooms."
+],
+[
+"w",
+"M12b",
+"caught",
+"In my time as your prisoner I got away from the fort once. You brought me back the next day. Nobody hit me. I had been ready for it, and I did not know what to do."
+],
+[
+"w",
+"M13a",
+"caught-squad",
+"{name} had run away from the fort, and I was sent after {name}. I found the place on the second day. I let {name} sleep until morning, and then we went back."
+],
+[
+"w",
+"M13b",
+"caught-squad",
+"I brought {name} back after {name} ran away from the fort. {name} asked me on the road whether I had ever wanted to run. I said yes. I do not know why I said it."
+],
+[
+"w",
+"M14a",
+"won-nightmare",
+"My squad won a Nightmare quest at {place}. We had to share one tent the night before, five of us. I lay awake and was furious. I also was not cold, for once."
+],
+[
+"w",
+"M14b",
+"won-nightmare",
+"We won the Nightmare quest at {place}. One of the squad fell behind, and I went back. I told everybody that I had dropped my glove. I had both gloves on."
+],
+[
+"w",
+"M15a",
+"lost-nightmare",
+"We lost at {place}, on a Nightmare quest. I had to be carried out, by people I had not said a kind word to all month. I have thought about that often."
+],
+[
+"w",
+"M15b",
+"lost-nightmare",
+"After my squad lost the Nightmare quest at {place}, I went to my room and did not come out for two days. Somebody kept leaving apples at the door. I ate them all."
+],
+[
+"w",
+"M16a",
+"raid",
+"They came over the wall at night when they raided the fort. I defended it in my nightdress and one boot. Nobody has ever mentioned it to me, and that was wise."
+],
+[
+"w",
+"M16b",
+"raid",
+"In the raid on the fort I was at the west gate with a sword. I counted all of you afterwards, twice, from up on the wall. You were all there. I went to bed."
+],
+[
+"w",
+"M17a",
+"first-easy",
+"We won the company’s first quest, at {place}. It was very easy. The squad wanted to carry me on their shoulders afterwards. I said that whoever tried would lose a hand."
+],
+[
+"w",
+"M17b",
+"first-easy",
+"The first quest the company ever won was a small one at {place}, and I was in the squad. We got lost on the way there. I had the map. I have never admitted that."
+],
+[
+"w",
+"M18a",
+"first-medium",
+"I was in the squad that won our first Medium quest, at {place}. On the way home we stopped at an inn, and they ordered for me. It was what I like. I had never told them."
+],
+[
+"w",
+"M18b",
+"first-medium",
+"The company won its first Medium quest at {place}. I had argued against the plan the whole evening before. It was a good plan. I said so to the leader, with nobody else in the room."
+],
+[
+"w",
+"M19a",
+"first-hard",
+"At {place} my squad won the first Hard quest for the company. My hair had come down and there was mud in it. Someone combed it out for me. I sat still and said nothing."
+],
+[
+"w",
+"M19b",
+"first-hard",
+"We won the first Hard quest the company ever had, at {place}. I got the squad across the ice there, one by one, holding hands. I do not hold hands. It was necessary."
+],
+[
+"w",
+"M20a",
+"first-nightmare",
+"The first Nightmare quest we won was at {place}. When it was over I went behind a rock and cried. I told the squad that it was the smoke. There was no smoke."
+],
+[
+"w",
+"M20b",
+"first-nightmare",
+"My squad won the company’s first Nightmare quest, at {place}. You had a painter come and paint us. I am the one at the edge, looking out of the picture. It is a good likeness."
+],
+[
+"w",
+"M21a",
+"best-friends",
+"{name} is my best friend. It took two years. {name} talks and I listen, and when I have had enough I hold up my hand. {name} has never been hurt by it."
+],
+[
+"w",
+"M21b",
+"best-friends",
+"{name} and I became best friends in the winter when we both had a cough and nobody else came near us. I had meant to go back to normal in spring. I did not."
+],
+[
+"w",
+"M22a",
+"enemies",
+"{name} read a letter of mine that had been left on a table. We have been sworn enemies from that day. {name} was sorry, and I know it. It does not change anything."
+],
+[
+"w",
+"M22b",
+"enemies",
+"{name} and I became sworn enemies at the fort. We never shouted. I left every room that {name} came into, for months. It was tiring, and I saw very little of the fire."
+],
+[
+"w",
+"M23a",
+"love",
+"I fell in love with {name}. I noticed it when I caught myself laughing in the armoury, alone, about something {name} had said. I was very alarmed. I stayed in my room that evening."
+],
+[
+"w",
+"M23b",
+"love",
+"For a whole summer I was in love with {name} and told nobody. I gave {name} the worst jobs, so that it would not show. {name} did them well, and that did not help."
+],
+[
+"w",
+"M24a",
+"broke-up",
+"I broke up with {name}. {name} had asked me what I was thinking, once too often. It was a fair question. I did not want to answer it, and so I ended things."
+],
+[
+"w",
+"M24b",
+"broke-up",
+"{name} and I broke up in the kitchen while the bread was baking. We both stayed to take it out. Then I went up. I could not eat that bread, and it was good bread."
+],
+[
+"w",
+"M25a",
+"made-up",
+"I had broken up with {name}, and we made up again. {name} had kept my gloves the whole time and gave them back to me. I do not say sorry easily. I said it."
+],
+[
+"w",
+"M25b",
+"made-up",
+"{name} and I broke up and then made up, and the whole fort had something to say about it. Somebody had won a bet. I found out who, and I asked for half."
+],
+[
+"w",
+"M26a",
+"engaged",
+"{name} asked me to marry. I said that I would think about it and left the room. I came back after a few minutes and said yes. So then we were engaged."
+],
+[
+"w",
+"M26b",
+"engaged",
+"When I got engaged to {name}, I would not wear the ring at first. I said that it was in the way of the sword. I had it on a string round my neck."
+],
+[
+"w",
+"M27a",
+"divorced",
+"I was married to {name}, and then we were divorced. I moved back into my old room. It had the same crack in the ceiling. I had told everyone I would be glad of it."
+],
+[
+"w",
+"M27b",
+"divorced",
+"{name} and I were divorced. People stopped talking when I came in, and they were very gentle with me. I could not stand that. One of you simply asked me to pass the butter."
+],
+[
+"w",
+"M28a",
+"married",
+"{name} and I got married at the fort. I walked in alone, because I did not want to be led. Halfway I forgot which foot came next. {name} saw it and came to meet me."
+],
+[
+"w",
+"M28b",
+"married",
+"On the evening I married {name} there was a long speech about how I had melted. I had not melted. I had got married. I would like that to be understood."
+],
+[
+"w",
+"M29a",
+"birth",
+"{name} and I had a child. Everybody at the fort wanted to hold the baby, and I had a line drawn on the floor. By the second week nobody was minding the line, including me."
+],
+[
+"w",
+"M29b",
+"birth",
+"I was not a soft woman, and then I had a child with {name}. The child cried whenever I left the room. I was used to people being relieved. I came back in every time."
+],
+[
+"w",
+"M30a",
+"kin-captive",
+"I came to the fort in chains, and there was {name}, one of my own family, eating an apple. I had not wanted anyone at home to hear of it. By evening they all knew."
+],
+[
+"w",
+"M30b",
+"kin-captive",
+"I had been taken captive, and at the fort I met {name}, who is family and lived there already. We had not parted well. {name} brought me clean stockings. I put them on."
+],
+[
+"w",
+"M31a",
+"kin-captive-close",
+"{name} and I are family, and one morning {name} was led into the fort as a captive. {name} called my name across the yard. I had told people that I had no family."
+],
+[
+"w",
+"M31b",
+"kin-captive-close",
+"You brought in {name} as a captive without knowing that we were family. I asked for the guard duty that night. We played draughts through the bars. {name} still cheats."
+],
+[
+"w",
+"M32a",
+"kin-found",
+"I learned at the fort that {name} is family. I had been quite sharp with {name} until then. I was sharp with {name} afterwards too, but I began to save the good pears."
+],
+[
+"w",
+"M32b",
+"kin-found",
+"{name} is family. We found it out by accident, over an old brooch. {name} hugged me before I could step back. I stood there with my arms down and thought about our grandmother."
+],
+[
+"w",
+"M33a",
+"child-home",
+"My mother or father was in the company, depending on whom you ask; I will say a parent. I grew up and joined too. You all said that I had the same walk. I changed it."
+],
+[
+"w",
+"M33b",
+"child-home",
+"A parent of mine had fought for the company, and when I was old enough I joined it as well. I found our name cut into a bench. I used to sit there."
+],
+[
+"w",
+"M34a",
+"child-home-parent",
+"{name} is my child and is grown up, and came to the fort to join the company. In front of the others I was to be called by my rank. {name} called me Mama."
+],
+[
+"w",
+"M34b",
+"child-home-parent",
+"My own child, {name}, joined the company as a grown mercenary. When {name} went on the first quest, I said goodbye at the gate and went in. I watched the road from upstairs."
+],
+[
+"w",
+"M35a",
+"level",
+"I became good at {skill} when I was with you. One of you taught me and never once praised me. I had asked for that. Towards the end I would have liked to hear something."
+],
+[
+"w",
+"M35b",
+"level",
+"I got good at {skill} at the fort. It began in a bad winter, when I wanted something to think about in the evenings. By spring I was good, and I felt better too."
+],
+[
+"w",
+"M36a",
+"level-high",
+"There are perhaps three people in the world who are as good at {skill} as I am. I have written to them. We send each other corrections. I look forward to that post."
+],
+[
+"w",
+"M36b",
+"level-high",
+"I became one of the best in the world at {skill}, and I was with you when it happened. You baked a cake. I said that it was unnecessary. I had two pieces."
+],
+[
+"w",
+"M37a",
+"level-first",
+"I was the first of us to become really good at {skill}. You kept showing me to visitors. I told you that I was not a horse. You did it less after that."
+],
+[
+"w",
+"M37b",
+"level-first",
+"Before me the company had nobody who was really good at {skill}. I had learned it alone. Later I showed the others how, so that they would have it easier. I was not a gentle teacher."
+],
+[
+"w",
+"M38a",
+"star",
+"One of you told me that I had a talent for {skill}, much more than people thought. I said that flattery did not work on me. Then I tried it, and it was true."
+],
+[
+"w",
+"M38b",
+"star",
+"Nobody had thought that I had much talent for {skill}. Then we found out how much I had. I was offended that you were all so surprised. I was surprised as well."
+],
+[
+"w",
+"M39a",
+"new-skill",
+"I had never been able to do it, but at the fort I learned {skill}. The first time it went right I looked round to see if anybody had seen. Nobody had. I did it again."
+],
+[
+"w",
+"M39b",
+"new-skill",
+"I learned {skill} with you, from nothing. I was the worst of everyone there, and I am not used to that. I told the others to stop encouraging me. They only did it more quietly."
+],
+[
+"w",
+"M40a",
+"award",
+"I was given an award for the year: {award}. You all stood up. I had prepared one sentence, and I could not get it out, so I nodded and sat down again."
+],
+[
+"w",
+"M40b",
+"award",
+"One year {award} went to me. I told you all that I did not care about awards. The year after, somebody else won one, and I found that I did care. I congratulated them."
+],
+[
+"w",
+"M41a",
+"years",
+"For {years} years I lived at the fort with you. I had the same seat by the window all that time, and nobody else ever sat in it. I noticed that rather late."
+],
+[
+"w",
+"M41b",
+"years",
+"It was {years} years in all that I was with the company. I had told myself not to get used to anybody. I still wake up at the hour when your cook drops the pans."
+],
+[
+"w",
+"M42a",
+"epithet",
+"You gave me a name of honour, and everybody calls me “{epithet}”. I had expected people to call me something worse. I know what some of them used before that. The walls are thin."
+],
+[
+"w",
+"M42b",
+"epithet",
+"I am called “{epithet}” now, wherever I go. I earned that name with you. Strangers say it with a bow. You used to shout it across the yard when the bath was free."
+],
+[
+"w",
+"M43a",
+"first-good",
+"It was I who made the company’s first {good}, down in the workshops. I burned my thumb on the way and swore. Some of you had thought that I did not know such words."
+],
+[
+"w",
+"M43b",
+"first-good",
+"I made the first {good} that the company ever had. You wanted to drink to it in the workshop. I let you, for as long as it took me to put the tools away."
+],
+[
+"w",
+"F1",
+"farewell",
+"I have nothing more to report. Go back to your work. I was glad to have this hour with you."
+],
+[
+"w",
+"F2",
+"farewell",
+"I am sending no kisses. Somebody will ask, so I am saying it now. Goodbye to all of you."
+],
+[
+"w",
+"F3",
+"farewell",
+"You were good people to work with. I never said it while I was there. I am saying it once."
+],
+[
+"w",
+"F4",
+"farewell",
+"Do not send anybody to see if I am lonely. I am not. A letter would be all right."
+],
+[
+"w",
+"F5",
+"farewell",
+"If you write back, please leave out the drawings. No. You can put them in."
+],
+[
+"w",
+"F6",
+"farewell",
+"The candle is nearly down and my hand is cold. I will close now. Look after each other."
+],
+[
+"w",
+"F7",
+"farewell",
+"I think about you more often than I had planned. You do not need to do anything about it. Goodbye."
+],
+[
+"w",
+"F8",
+"farewell",
+"Tell the leader to sleep more. I could always see the light from my window. Good night."
+],
+[
+"w",
+"F9",
+"farewell",
+"Someone is going to cry over this letter. I know who. Give that person a handkerchief, and then burn the letter."
+],
+[
+"w",
+"F10",
+"farewell",
+"I will write again next year, at about this time. You do not have to wait for it. Until then."
+],
+[
+"w",
+"L1",
+"Melee|low|1|gatekeeper @ Castle|idle",
+"I am gatekeeper at a castle in the {zone}. I stand in the archway with my sword and a list from the steward. Whoever is on the list may pass. The others tell me that they know somebody inside. I have heard it so often that I no longer lift my head. My feet get cold, but it is a decent post."
+],
+[
+"w",
+"L2",
+"Melee|low|2|executioner @ Prison|idle",
+"I am an executioner at a prison in the {zone}. It is a small one, and there may be three in a year. I look at the person when I do it. I think that somebody should. Before that I bring them what they want to eat. The rest of the week I repair the locks and feed the prison cat."
+],
+[
+"w",
+"L3",
+"Melee|low|3|monster hunter @ Open road|walk",
+"I go from village to village in the {zone} and kill what is eating the sheep. It is mostly trolls. I am paid by the head. Afterwards they put tables out and want me to sit in the middle. I ask for bread and ham to take along, and I am gone before the fiddler comes."
+],
+[
+"w",
+"L4",
+"Ranged|low|1|falconer @ Castle|idle",
+"I fly the falcons for a castle in the {zone}. I still use my bow every day, because I shoot pigeons to feed them. They look down on everybody, and they do it well. We got used to each other within a week. When guests come to see them, the birds turn their backs. I did not teach them that."
+],
+[
+"w",
+"L5",
+"Ranged|low|2|beacon keeper @ Mountain hut|rest",
+"I look after a signal fire high up in the {zone}. There is snow at my hut for nine months. I keep the wood dry, and I have a bow for the wolves. If I see smoke in the south, I light the fire, and the next post lights theirs. I have never met the woman there. We are both punctual."
+],
+[
+"w",
+"L6",
+"Ranged|low|3|gatekeeper @ Castle|attack",
+"I guard a castle gate in the {zone}, from the top of it. When a stranger comes up the road, I put an arrow into the ground in front of him. Then he stops and we can talk. I have to call down a little, but nobody breathes on me. The arrows can be used again."
+],
+[
+"w",
+"L7",
+"Magic|low|1|wizard @ Wizard’s tower|work",
+"I study magic in the {zone}, in a small tower with a bad roof. I sell charms against mice and damp to pay for the books. A widow takes them to market for me. Last week I froze the pond by mistake, and the neighbours came to complain. I did not open. I thawed it the next morning."
+],
+[
+"w",
+"L8",
+"Magic|low|2|witch @ Swamp hut|idle",
+"I am a witch now. My hut is in a swamp in the {zone}. The villagers bring me eggs and butter so that I will not turn their milk. I never have turned anybody’s milk. I take warts off, and I find lost cows. They run the last part of the way home. I must say that I like it."
+],
+[
+"w",
+"L9",
+"Magic|low|3|curse breaker @ Graveyard|talk",
+"I break curses in the {zone}. I work at the graveyard, because most of the curses come from there. People arrive with a crooked hand or a voice that is not theirs. It takes me a few minutes. Then I tell them that it is done and that they can go home. I have a good lunch break."
+],
+[
+"w",
+"L10",
+"Spirit|low|1|hermit @ Mountain hut|rest",
+"I live in the {zone} now, by myself, in a hut near the top of a mountain. I pray a good deal. I keep two goats and make candles for the chapel in the valley. I wanted to be alone for years, and I thought that it might disappoint me. It does not. The goats are quite enough."
+],
+[
+"w",
+"L11",
+"Spirit|low|2|exorcist @ Graveyard|talk",
+"I send ghosts away in the {zone}. The parish gave me the small house by the graveyard for it. Most of them are still waiting for somebody. I tell them that nobody is coming and that it is time. Some need to be told three evenings in a row. I do not get angry. I know how long it can take."
+],
+[
+"w",
+"L12",
+"Spirit|low|3|monk @ Temple|work",
+"I am a monk at a temple in the {zone}. We get up at four, sit in the hall for two hours, and then I sweep the leaves. Nobody speaks before noon. After noon hardly anybody does either. They think here that I find it easy because I am very wise. I have not corrected them."
+],
+[
+"w",
+"L13",
+"Leadership|low|1|sheriff @ Town hall|talk",
+"I am the sheriff in a small town in the {zone}. When there is a fight, I walk in and stand there, and it usually stops. I have a room in the town hall with one cell. On Saturdays it holds the same two brothers. I give them water and a blanket, and I do not give them a talk."
+],
+[
+"w",
+"L14",
+"Leadership|low|2|harbour master @ Harbour|angry",
+"I run a harbour in the {zone}. It is not large, eleven berths and a crane. The sailors are big and drunk, and they call each other terrible things. When I come along the quay with my book, they take their caps off. One of them once called me darling. His ship waited four days for a berth."
+],
+[
+"w",
+"L15",
+"Leadership|low|3|theatre owner @ Theatre|work",
+"I own a theatre in the {zone}. It has two hundred seats, and I fill most of them. I choose the plays, I pay the actors on Fridays, and I tell them when they are bad. After a first night they drink and kiss each other until morning. I count the takings and go up to bed."
+],
+[
+"w",
+"L16",
+"Negotiation|low|1|lawyer @ Town hall|work",
+"I am a lawyer in a little town in the {zone}. Farmers come to me at the town hall about water and boundary stones. I get both of them into one room, and I tell each what he will get. They say that it is an outrage. By four o’clock they have usually signed. I like the quiet after that."
+],
+[
+"w",
+"L17",
+"Negotiation|low|2|tax collector @ Town hall|walk",
+"I am the tax collector for some villages in the {zone}. I go round with a mule and an account book. I explain what the money is for, and I let them pay in parts if they ask. They still call me names when I leave. I was called worse by people I liked. The mule is the friendly one."
+],
+[
+"w",
+"L18",
+"Negotiation|low|3|landlord @ Manor|idle",
+"I let rooms now, in an old manor in the {zone}. I have the top floor, and the tenants have the rest. We settled the rents over one afternoon, and they are fair. On feast days I hear them dancing below me. They always send a plate up. I put the clean plate back on the stairs in the morning."
+],
+[
+"w",
+"L19",
+"Intimidation|low|1|tax collector @ Town hall|idle",
+"I collect taxes in the {zone}. I sit at a desk in the town hall on Tuesdays, and people come in and put the money down. If it is not enough, I look at them. Then they find the rest in another pocket. I do not know what they see. I am usually thinking about lunch."
+],
+[
+"w",
+"L20",
+"Intimidation|low|2|toll collector @ Post station|work",
+"I take the toll at a post station in the {zone}. It is two coins for a rider and five for a wagon. The drivers tell me about the roads and their mothers-in-law. I hold my hand out until the coins are in it. Nobody has driven through without paying since I came. In between I read."
+],
+[
+"w",
+"L21",
+"Intimidation|low|3|executioner @ Prison|rest",
+"I am the executioner for a small prison in the {zone}. Most prisoners confess when they are shown to me, so there is not much for me to do. In the inn I always have a bench to myself, even on market day. I can put my coat on it. The innkeeper’s wife brings my fish without a word."
+],
+[
+"w",
+"L22",
+"Roguery|low|1|card dealer @ Tavern|work",
+"I deal cards in a tavern in the {zone}. I can tell who has an extra ace by how he sits. Every evening one of the men asks what time I finish. I tell him that it is his turn. I have been given eleven roses this month. They go to the woman in the kitchen, who likes them."
+],
+[
+"w",
+"L23",
+"Roguery|low|2|hypnotist @ Theatre|work",
+"I am a hypnotist at a theatre in the {zone}. I tell people to close their eyes, and they do. The owner says that it is my voice. I have not changed anything about it. I talk to them just as I used to talk to you, and they fall asleep. I try not to think about that."
+],
+[
+"w",
+"L24",
+"Roguery|low|3|gem hunter @ Cave home|work",
+"I live in a cave in the {zone} and look for gems. I am thin enough for the cracks where other people get stuck, and I know how to be quiet around whatever sleeps there. I sell a handful every season. I have a proper bed, a stove and good wine down here. It is much nicer than you are imagining."
+],
+[
+"w",
+"L25",
+"Lore|low|1|lawyer @ Town hall|work",
+"I practise law in the {zone}, at the town hall of a small place. I write contracts and tell people what is in the ones they have already signed. The law says what it says, and it is the same the next day. I find that pleasant. My clients would like it to have a heart. I show them the page."
+],
+[
+"w",
+"L26",
+"Lore|low|2|librarian @ Library|angry",
+"I am the librarian in a small town in the {zone}. I know where every book is, and I know who has bent the corners. When somebody whispers, I put down my pen. That is generally enough. The students are frightened of me, but they come to me when they cannot find something. I always find it. I have a small bell too."
+],
+[
+"w",
+"L27",
+"Lore|low|3|relic dealer @ Shop|talk",
+"I have a shop in the {zone} where I sell relics. Helmets, saints’ fingers, old coins. I know which are real, and I say so. People bring me things of their grandmother’s and tell me what they meant to her. I tell them what century it is. I do not keep anything for myself. It would only need dusting."
+],
+[
+"w",
+"L28",
+"Doctor|low|1|doctor @ House of healing|talk",
+"I am a doctor in the {zone}, at a small house of healing. If it will hurt, I say that it will hurt. If they are going to die, I say that too, when they ask. I had thought that people would go to somebody nicer. They wait on the steps before we open. I have had to get more benches."
+],
+[
+"w",
+"L29",
+"Doctor|low|2|apothecary @ House of healing|work",
+"I give out the medicine at a house of healing in the {zone}. Two spoons, before meals, no wine. I make them say it back to me. They tell me that it tastes horrible, and I say yes. Those who do what I tell them get well, mostly. The ones who do not come back, and we begin again."
+],
+[
+"w",
+"L30",
+"Doctor|low|3|animal doctor @ Ranch|work",
+"I am an animal doctor on a ranch in the {zone}. I see to hooves, bad teeth and difficult births. The farmers stand behind me and give me advice, and I send them out. I talk to the cows. It helps them to keep still. If a farmer tells you that I sang to one, it was a long night."
+],
+[
+"w",
+"L31",
+"Alchemy|low|1|witch @ Swamp hut|work",
+"I brew in a swamp in the {zone}. I suppose I am a witch, since everybody says so. I make lamp oil, sleeping drops and something for rats. A woman with a flat boat fetches it on the first of the month. The frogs are loud in May, and otherwise there is only the kettle. I am content here."
+],
+[
+"w",
+"L32",
+"Alchemy|low|2|perfume maker @ Laboratory|leisure",
+"I make perfume in the {zone}. I have a small laboratory with a stone floor, which keeps it cool. I do not make anything sweet. Mine smell of rain, or mint, or clean linen. I wear the one with juniper. A customer asked who I wear it for. It is for me. I like to smell it on my scarf."
+],
+[
+"w",
+"L33",
+"Alchemy|low|3|potion maker @ Laboratory|work",
+"I make potions in the {zone}, for headaches and tired eyes, and one that gets ink out of cloth. The laboratory is behind a bakery, so it is warm. I put the bottles on a shelf in the yard, and people leave the money in a tin. It is always right. Some weeks I see nobody but the cat."
+],
+[
+"w",
+"L34",
+"Athletics|low|1|artist’s model @ Art studio|idle",
+"I am a model in an art studio in the {zone}. It is drawing classes mostly, twelve people and a stove. You have to hold a pose without shaking, and my legs are good for that from the marches. They stare at me. People did that before too, and nobody paid me. One of them makes my nose too long every week."
+],
+[
+"w",
+"L35",
+"Athletics|low|2|dancer @ Theatre|walk",
+"I dance at a theatre in the {zone}. I am in the second row, on the left. We do two shows on Sundays. I am never late, and I have not missed a step since spring. When the curtain is down, I put on my coat and go. The others think that I am proud. I am, and also my feet hurt."
+],
+[
+"w",
+"L36",
+"Athletics|low|3|gravekeeper @ Graveyard|idle",
+"I am the gravekeeper in a village in the {zone}. I dig, I rake the gravel, and I push the big gate shut at dusk. It is good heavy work, and I sleep well from it. A widower comes on Wednesdays with flowers. We nod to each other. In winter the ground is like iron, and I need a fire on it first."
+],
+[
+"w",
+"L37",
+"Survival|low|1|hermit @ Mountain hut|idle",
+"I live alone on a mountain in the {zone}. I built the stove, I know which roots to eat, and I need nothing. In the evening I can see the lights of a village. I look at them while I wash up. I have given some of the houses names. That is only to pass the time."
+],
+[
+"w",
+"L38",
+"Survival|low|2|trapper @ Cabin in the woods|work",
+"I trap marten and fox in the {zone} and live in a cabin in the woods. The snow was over the door this year, and I got out through the roof. The nearest neighbour is half a day off. He put up a flag for me to wave if I needed help. I used it to patch the window."
+],
+[
+"w",
+"L39",
+"Survival|low|3|lighthouse keeper @ Harbour|idle",
+"I keep a lighthouse in the {zone}. The big ships go by outside, and I write down their names and the time. They do not stop, because there is nothing here but rocks. I fish from the steps and collect rainwater. When there is a storm, I stay up and watch until they are all past. Then I can sleep."
+],
+[
+"w",
+"L40",
+"Nature|low|1|potion maker @ Swamp hut|work",
+"I live in a hut in a swamp in the {zone} and make potions out of what grows here. Bogbean for the stomach, willow for pain. I go out early with a basket and high boots. You must know where to step, and I am the only one who does. The mosquitoes took some getting used to."
+],
+[
+"w",
+"L41",
+"Nature|low|2|falconer @ Castle|idle",
+"I look after falcons at a castle in the {zone}. When one is sick, I know which herb to put in the meat. When it is well, it forgets me again at once. I admire that. Every time I let one go, it could simply fly away. I stand on the wall and watch it. So far they have come back."
+],
+[
+"w",
+"L42",
+"Nature|low|3|gardener @ Manor|angry",
+"I am the gardener of a manor in the {zone}. I have four lawns, a pear walk and a great many box hedges. There are gravel paths, and I expect people to use them. The master of the house cut across the grass last week. I looked at him until he went back and walked round. The pears are excellent this year."
+],
+[
+"w",
+"L43",
+"Animal Handling|low|1|reindeer herder @ Nomad camp|work",
+"I herd reindeer in the {zone}, with some families who live in tents. They sing in the evenings, and I sit with the herd. The reindeer lie down around me when the wind is bad, and it is warmer than any stove. They do not mean anything by it. I have learned to milk them with gloves on."
+],
+[
+"w",
+"L44",
+"Animal Handling|low|2|falconer @ Castle|work",
+"I train the falcons for a castle in the {zone}. I have six, and they have to come at the first whistle. If one dawdles, it goes to the back and eats last. They know that. At the spring show they flew better than the birds from the capital. I told them that it was acceptable. I gave them quail."
+],
+[
+"w",
+"L45",
+"Animal Handling|low|3|snake charmer @ Market|work",
+"I charm snakes on a market in the {zone}. I have four, and I play the flute, and they come up out of the basket. They cannot hear the flute. They watch my hand. People stand in a wide ring and nobody pushes. It is the only place on the market where one can breathe. The large one sleeps on my feet."
+],
+[
+"w",
+"L46",
+"Cooking|low|1|housekeeper @ Manor|talk",
+"I am the housekeeper of a manor in the {zone}. I plan the meals, keep the keys and cook on Sundays. The jam is labelled by year. The maids call me the Frost, and they think that I do not know. When one of them has a bad day, there is pudding. I do not say what it is for."
+],
+[
+"w",
+"L47",
+"Cooking|low|2|butcher @ Shop|work",
+"I am a butcher in the {zone}. I have a shop with a marble counter, and I keep my knives very sharp. People tell me what they want, and they have it before they have finished the sentence. Husbands ask me how to cook it. Hot pan, not long, leave it alone. I have told the whole street by now."
+],
+[
+"w",
+"L48",
+"Cooking|low|3|food taster @ Castle|idle",
+"I taste the food at a castle in the {zone}. I try everything before the lord does, and then we wait. I can cook, so I know what ought to be in a sauce and what ought not. In two years I have found one poison and a lot of bad fish. The cook does not greet me. I eat very well."
+],
+[
+"w",
+"L49",
+"Mining|low|1|sculptor @ Art studio|work",
+"I am a sculptor in the {zone}. I work in granite, which most people do not like, because it takes so long. I break the blocks out myself. I make troughs, lions for gateposts, and now and then a saint. My studio is cold and full of dust, and visitors soon remember that they have to go. I hum while I work."
+],
+[
+"w",
+"L50",
+"Mining|low|2|gem hunter @ Cave home|angry",
+"I dig for gems in the {zone}. I live in the cave where I found the first ones. Other diggers have come by and suggested that we should work together. I asked them what I would get out of it. I have small garnets, mostly, and I keep them in jam jars. I have also hung up a curtain. It looks quite nice."
+],
+[
+"w",
+"L51",
+"Mining|low|3|archaeologist @ Library|work",
+"I study old tombs in the {zone}. In summer I dig down to them, and in winter I sit in the library and write about it. There is a queen I am fond of. She was buried with a comb, two dogs and nobody else. It is very peaceful down there. I bring sandwiches, and I put everything back properly."
+],
+[
+"w",
+"L52",
+"Smithing|low|1|goldsmith @ Workshop|work",
+"I am a goldsmith in the {zone}. I make earrings, clasps and chains in a small workshop, and I am good at thin wire. Customers notice that I wear nothing myself. I had a ring from somebody once, and I melted it down. It made a nice pair of buttons. I sold them at a good price."
+],
+[
+"w",
+"L53",
+"Smithing|low|2|enchanter @ Wizard’s tower|work",
+"I put frost into blades in the {zone}. I rent the bottom of a wizard’s tower for it. The steel has to be white hot, and then the cold goes in all at once. There is a loud crack, and the wizard upstairs drops something. Fishmongers buy my knives, because the fish stays fresh. I had not thought of that."
+],
+[
+"w",
+"L54",
+"Smithing|low|3|weaponsmith @ Castle|angry",
+"I am the weaponsmith of a castle in the {zone}. I mend spearheads and make a few good axes. My forge is the warmest place there, so the soldiers used to come and lean on things. I gave each of them a broom. Now they hand their swords in at the door and leave. I get twice as much done."
+],
+[
+"w",
+"L55",
+"Crafting|low|1|lighthouse keeper @ Harbour|rest",
+"I am the keeper of a lighthouse in the {zone}. I built a new winding gear for the lamp, and it runs well. I go up at sunset and wind it every three hours. When the fishermen go out, I go to bed. We have met on the path. They say good morning, and I say good night. It is a good arrangement."
+],
+[
+"w",
+"L56",
+"Crafting|low|2|glassblower @ Workshop|work",
+"I blow glass in the {zone}. I make tumblers, window panes and jars, clear ones, with no colour and no swirls. It is so hot in the workshop that I tie my hair up and wear an old shirt. You would not know me. If I breathe wrong, the glass is spoiled. The inn ordered sixty tumblers. They break a lot there."
+],
+[
+"w",
+"L57",
+"Crafting|low|3|stonemason @ Graveyard|idle",
+"I cut gravestones in the {zone}. My yard is at the side of the graveyard. People come and cannot say what they want on the stone. I give them a stool and go on working until they can. Sometimes that is an hour. I do not charge for it, and I do not remark on it. I have learned to carve ivy."
+],
+[
+"w",
+"L58",
+"Tailoring|low|1|housekeeper @ Manor|walk",
+"I keep a large house in the {zone}. It is a manor with forty rooms, and one old gentleman lives in it. I air the rooms, mend the linen and wind the clocks. We meet at eleven, and he asks if everything is in order. It is. I walk through the long gallery in the evening. I like my own footsteps there."
+],
+[
+"w",
+"L59",
+"Tailoring|low|2|weaver @ Workshop|work",
+"I weave table linen in a workshop in the {zone}. White on white, with a small border. I start at seven, I stop at noon for soup, and at five I cover the loom. The threads lie straight, and at the end of the day one can see what has been done. I do not have much more to tell you. I am well."
+],
+[
+"w",
+"L60",
+"Tailoring|low|3|tailor @ Shop|talk",
+"I have a tailor’s shop in the {zone}. I make dresses, coats and good trousers that last. A customer turned in front of the mirror and asked if it made her look young. I said that it made her look warm. She bought it, and she has sent me her sisters. I do my hems by hand, in the evening."
+],
+[
+"w",
+"L61",
+"Artistry|low|1|singer @ Theatre|work",
+"I sing at a theatre in the {zone}. I have a grey dress and a stool, and there is a man at the piano. I sing about people who did not come back. The audience asks for those. Afterwards somebody always wants to know if it was true. I say that it is a song. I drink warm water with honey now."
+],
+[
+"w",
+"L62",
+"Artistry|low|2|sculptor @ Art studio|work",
+"I am a sculptor and have a small studio in the {zone}. I make garden figures and portraits in clay and marble. In the evening I sit among them with my tea. They have good faces, and none of them wants to know how my day was. I sell them when the rent is due. I am sorry about some of them."
+],
+[
+"w",
+"L63",
+"Artistry|low|3|artist’s model @ Art studio|talk",
+"I pose for painters at a studio in the {zone}. I paint a little too, so I tell them when the shadow is wrong. They pay for three hours. At the end of it they wash their brushes and ask me to dinner. I say no. One of them has asked nine times. I have soup at home, and a book."
+],
+[
+"w",
+"H1",
+"Melee|high|1|royal champion @ Castle|angry",
+"I am the royal champion in the {zone}. I live at the castle and fight whoever insults the king. It does not take long. Then there are the men who want to marry me. The last one asked for a duel first, to impress me. He is walking again. It has been peaceful since then."
+],
+[
+"w",
+"H2",
+"Melee|high|2|arena champion @ Arena|attack",
+"I fight in the arena in the {zone}, and I have not lost there yet. It is all blunt swords and rules, much safer than what we did. The admirers are the difficult part. They wait at the gate with poems. I have the groom read them, and he says that some are not bad. I go home through the stables."
+],
+[
+"w",
+"H3",
+"Melee|high|3|executioner @ Prison|attack",
+"I am the executioner at the high prison in the {zone}. Condemned people have asked to be sent to me, because they have heard that I am quick. I tell them where to kneel, and it is over before they have finished their breath. I do not talk about it at supper. In my free time I grow beans."
+],
+[
+"w",
+"H4",
+"Ranged|high|1|shooting champion @ Arena|attack",
+"I am a shooting champion now. I shoot in the arena in the {zone}, at coins and apple stalks and once at a candle in the wind. I have won nine years’ worth of cups in two. They ask me to smile for the crowd. I am thinking about the next arrow. The cups are useful for pens."
+],
+[
+"w",
+"H5",
+"Ranged|high|2|royal huntsman @ Cabin in the woods|walk",
+"I am the royal huntswoman in the {zone}. The court hunts on Thursdays, with trumpets, and we catch nothing. On Friday I go out by myself at first light and bring back what the kitchen needs. The king is told that it was his. I have a good cabin in the woods and a very old hound."
+],
+[
+"w",
+"H6",
+"Ranged|high|3|royal champion @ Castle|idle",
+"I am the champion of the queen in the {zone}. I stand behind her with my bow when she receives people, and I have stopped two of them. Nobody at the castle knows what to say to me. At dances I am up on the gallery, where I can see every hand. She nods to me before she sits down. I nod back."
+],
+[
+"w",
+"H7",
+"Magic|high|1|archmage @ Wizard’s tower|idle",
+"I am an archmage in the {zone}. I have the tallest tower, and I hold the sea back from three cities. The other wizards bow and then walk backwards until they reach the stairs. I have not asked for that. One dropped his hat, and it has been on my landing since March. He could simply come and get it."
+],
+[
+"w",
+"H8",
+"Magic|high|2|witch @ Swamp hut|angry",
+"I am the witch from the swamp in the {zone}. They know of me at every court. I can call fog, stop a plague and talk to eels. And then somebody rows out for two days to ask me to make a man love her. I tell her to row home. They leave good cheese behind, sometimes. I eat it."
+],
+[
+"w",
+"H9",
+"Magic|high|3|necromancer @ Graveyard|work",
+"I raise the dead in the {zone}, and there is nobody living who does it better. I have a stone house at the edge of the graveyard. The dead come when they are called, they stand straight, and they do not interrupt. Afterwards they go back and pull the earth over themselves. I have had guests who did not shut the door."
+],
+[
+"w",
+"H10",
+"Spirit|high|1|hermit @ Mountain hut|talk",
+"I live on a mountain in the {zone} and people think that I am wise. Kings send messengers up to ask me things. I tell them yes, or no, or that they know it already. They are disappointed after such a climb. I give them barley water, and they go down before dark. Most of them did know it already."
+],
+[
+"w",
+"H11",
+"Spirit|high|2|necromancer @ Graveyard|angry",
+"I am a necromancer in the {zone}, with a chapel at the graveyard and a waiting list. I call the dead for families who have something to settle. They have ten minutes, and many of them use nine for crying. I have begun to tell them beforehand to write their questions down. It goes better now. I hold the paper for them."
+],
+[
+"w",
+"H12",
+"Spirit|high|3|high priest @ Temple|work",
+"I am the high priest of a great temple in the {zone}. I am up before the bells, and I speak to a thousand people on holy days. They kiss the hem of my robe. Then they step back, and I walk to my room alone. I have sent three priests away for laziness. I pray for you on Thursdays, by name."
+],
+[
+"w",
+"H13",
+"Leadership|high|1|lord @ Castle|idle",
+"I am a great lady now. I have a castle in the {zone} and eleven villages, and I rule them by myself. In the afternoon I ride out and look at the mills. Dukes come and propose to me. I give them lunch and send them home. My niece will have it all one day. She is thirty and sensible."
+],
+[
+"w",
+"H14",
+"Leadership|high|2|judge @ Town hall|work",
+"I am a judge in the {zone}, and my rulings are copied in other countries. I let everybody speak until they have nothing left. It can take days, and the town hall has hard chairs. They think that I am made of wood. I have brought a cushion. Then I say what will be done, and that is what is done."
+],
+[
+"w",
+"H15",
+"Leadership|high|3|governor @ Castle|work",
+"I govern a province in the {zone}, from the castle. The roads are safe, and the wells are clean. I know that they do not love me, for I have heard the song about me. It has six verses and the tune is good. I have not forbidden it. They do what I order, and they sing it on the way."
+],
+[
+"w",
+"H16",
+"Negotiation|high|1|lawyer @ Town hall|talk",
+"I am a lawyer in the {zone}, and I end marriages. I do it at the town hall, at a long table, and everybody important has sat there. I ask them who gets the house, the dogs and the silver. They shout, and I sharpen my pencil. I am always sent the difficult ones. I have never tried to talk anybody out of it."
+],
+[
+"w",
+"H17",
+"Negotiation|high|2|banker @ Town hall|work",
+"I am head of the great bank in the {zone}. I have an office in the town hall with a very long carpet, so I can see them coming. They want money for ships and wars. I say no about forty times a week. When I say yes, people tell each other in the street. It was a baker, last time."
+],
+[
+"w",
+"H18",
+"Negotiation|high|3|mine owner @ Manor|angry",
+"I own copper mines in the {zone}. I bargained for the first with my savings from the fort, and now there are seven. I also have a manor and a great many suitors. They look at the ceilings while they tell me about my eyes. I ask them what colour my eyes are. I get on very well with the foremen."
+],
+[
+"w",
+"H19",
+"Intimidation|high|1|prison warden @ Prison|walk",
+"I am the warden of a prison in the {zone}, the one for people whom other prisons could not hold. They work, they wash, and they are silent when I walk past. I have forbidden the whip and the dark cell. A new guard thought I would not notice. He works elsewhere now. The prisoners are still afraid of me."
+],
+[
+"w",
+"H20",
+"Intimidation|high|2|judge @ Town hall|work",
+"I am the chief judge in the {zone}. When my shoes can be heard in the corridor of the town hall, the talking stops, and by the time I sit down one could hear a moth. Hardened men tell me the truth before I have asked. I did have a hiccup in there once. Nobody laughed."
+],
+[
+"w",
+"H21",
+"Intimidation|high|3|crime lord @ Manor|talk",
+"I run the docks and the gambling in the {zone}. From a manor, with a very nice staircase. I expect you will not approve. I have never raised my voice at anybody. If somebody has cheated me, I ask him to sit down and I pour him tea. He cannot hold the cup. It is good tea, and it is only tea."
+],
+[
+"w",
+"H22",
+"Roguery|high|1|crime lord @ Manor|idle",
+"I am the head of the smugglers in the {zone}. I have a manor and sixty people who work for me, and none of them knows more than a third of anything. Somebody sold me once, somebody I had trusted with all of it. So now I keep the plans in my head. It gives me headaches, but the business is doing well."
+],
+[
+"w",
+"H23",
+"Roguery|high|2|spy @ Castle|walk",
+"I am a spy now. I may tell you, because I have already left the castle where they would mind. At present I am in the {zone}, and I am somebody’s cousin. I learn their songs and their secrets, and then I go, and it does not trouble me. This time they have a parrot. I am trying not to teach it anything."
+],
+[
+"w",
+"H24",
+"Roguery|high|3|thief @ Town house|work",
+"I am a thief. I live in a pretty town house in the {zone}, and the neighbours think that I am a widow. I have taken things from two treasuries and a locked museum, always by myself. Partners talk. I put a dropped earring back in its case once, because it was not on my list. I keep my work tidy."
+],
+[
+"w",
+"H25",
+"Lore|high|1|judge @ Town hall|rest",
+"I am a judge in the {zone}, at the highest court. I read until midnight, and by morning I know what the law says. It was not easy last week. I gave the ruling in my usual voice, and nobody at the town hall noticed anything. I walked round the pond a few times. I would decide the same way again."
+],
+[
+"w",
+"H26",
+"Lore|high|2|star watcher @ Wizard’s tower|work",
+"I have a tower in the {zone} and watch the stars. I worked out when the great comet comes back, and it did come, on the evening I had said. They are cold and very far off, and I feel at home with them. I lie on the roof in two coats. The academy sent me a medal. I use it as a weight."
+],
+[
+"w",
+"H27",
+"Lore|high|3|antique dealer @ Shop|idle",
+"I have an antique shop in the {zone}. There is no sign, and collectors come from across the sea. I show them a vase and see how they pick it up. If they ask the price first, it is not for sale. An old cook with no money loved a blue bowl more than anybody had. I let her pay in soup."
+],
+[
+"w",
+"H28",
+"Doctor|high|1|surgeon @ House of healing|work",
+"I am a surgeon in the {zone}. People are carried over the mountains to our house of healing so that I can operate on them. I know their livers and their lungs, and I ask not to be told the rest. Later they want to show me their families. I send the nurse. I have enough to remember."
+],
+[
+"w",
+"H29",
+"Doctor|high|2|hospital head @ House of healing|walk",
+"I am head of the great house of healing in the {zone}. I have two hundred beds. I walk through at six, and by then the sheets are straight and the doctors are awake. They are afraid of me until something goes badly wrong. Then I hear them running down the corridor and calling for me. I am generally already dressed."
+],
+[
+"w",
+"H30",
+"Doctor|high|3|mountain rescuer @ Mountain hut|angry",
+"I bring people down from a mountain in the {zone} when the snow has caught them. I have a hut, a sledge and two old dogs. Doctors come to learn from me how to thaw a foot. While I do it, I tell the people how stupid they were. I lost nobody this winter. I was pleased."
+],
+[
+"w",
+"H31",
+"Alchemy|high|1|witch @ Swamp hut|idle",
+"I am a witch in the {zone}, out in the swamp. People come from every country with a broken heart, and I can mend it. It takes seven herbs and one night, and in the morning they are hungry. They have asked me why I do not take it myself. I say that I dislike the taste. I have never tasted it."
+],
+[
+"w",
+"H32",
+"Alchemy|high|2|perfume maker @ Laboratory|work",
+"I make perfumes in the {zone}. My laboratory sends them to every court, and they do what people hope for. I have been to four weddings that were blamed on me. I do not wear any when I am out. I smell of soap, and I am left alone on the coach. I am working on one with pepper."
+],
+[
+"w",
+"H33",
+"Alchemy|high|3|alchemist @ Laboratory|angry",
+"I am an alchemist in the {zone}. I have found how to dissolve gold and how to get it back again. The duke pays for my laboratory, and he sends me an assistant every few months. The last one whistled. The one before was very eager. I write them good references. I like to hear the flask when it begins to boil."
+],
+[
+"w",
+"H34",
+"Athletics|high|1|dancer @ Theatre|work",
+"I am a dancer at the great theatre in the {zone}. People travel for days to see me. I practise from seven until noon, and in the evening the house is full. Then the flowers come, whole carts of them, and I send them back. Somebody sent a pot of chives once. I kept that. I have it with eggs."
+],
+[
+"w",
+"H35",
+"Athletics|high|2|pearl diver @ Fishing village|walk",
+"I dive for pearls in the {zone}. I live in a fishing village there. The other divers stop where it gets dark, and I go on down. I go alone, so that I need not look after anybody. I have found black pearls as big as grapes. Afterwards the village women dry my hair. I let them."
+],
+[
+"w",
+"H36",
+"Athletics|high|3|acrobat @ Circus|work",
+"I am an acrobat with the big circus in the {zone}. I walk the high rope and turn over twice in the air, without a net. People buy tickets a year ahead. From up there they are all hats. It is quiet, and nobody can follow me. The clowns invite me to breakfast every day, and I have been to one."
+],
+[
+"w",
+"H37",
+"Survival|high|1|hermit @ Mountain hut|leisure",
+"I live on a bare mountain in the {zone} where they said that nothing could live. I have been here for some winters now. I found water under the ice, and I grow moss and a sort of turnip in a warm crack. Explorers have written a book about me. They got the turnip wrong. It is very peaceful."
+],
+[
+"w",
+"H38",
+"Survival|high|2|ship’s captain @ Ship|talk",
+"I am the captain of a ship in the {zone}. We go where the ice is, and I have never lost one of the crew. They sail with me for that reason, and not for my conversation. I eat in my cabin. I hear them laughing through the wall, and I know all their voices. The cook sends me the crisp bits."
+],
+[
+"w",
+"H39",
+"Survival|high|3|dragon keeper @ Cave home|angry",
+"I look after three dragons in the {zone}, wild ones, whom everybody else had given up on. I live in a cave beside them. When they breathe fire, I step to the left and wait. A knight came to help me, and I turned him round by the shoulders. They are used to me. My eyebrows are growing back."
+],
+[
+"w",
+"H40",
+"Nature|high|1|falconer @ Castle|walk",
+"I am falconer at a castle in the {zone}. People write books about how I do it. The lords get up at ten, so I am out on the ridge by four, with two of the birds. We wait for the light, and nobody speaks to me. It is the best part of the day. After that there are visitors."
+],
+[
+"w",
+"H41",
+"Nature|high|2|rare flower breeder @ Terraced hill|work",
+"I breed flowers on a terraced hill in the {zone}. I have a white rose that opens in the frost, and nobody else has managed that. I work on the north side, where it is coldest. Visitors come in furs and stay for a few minutes. I am out there all day. My fingers are blue, and I am content."
+],
+[
+"w",
+"H42",
+"Nature|high|3|potion maker @ Swamp hut|idle",
+"I make potions in the {zone}. People say that there are none better. My hut is a full day’s walk into the swamp, and I chose it for that. Whoever has only a cold turns round halfway. The others really need me, and I help them. They have to take off their boots first."
+],
+[
+"w",
+"H43",
+"Animal Handling|high|1|falconer @ Castle|leisure",
+"I have the royal falcons in the {zone}. I live at the castle, up among them, and I am supposed to be the best there is. I sleep with the shutters open, and they go in and out over my head. I would not do that with a person in the room. They have never told me anything that was not so."
+],
+[
+"w",
+"H44",
+"Animal Handling|high|2|snake charmer @ Circus|work",
+"I am with a circus in the {zone}. I come on last, with nine snakes, and my picture is on the posters. I lie down, and they move over me slowly, and nobody in the tent makes a sound. They are calm, and so am I. The other artists do not visit my wagon. The snakes are asleep by ten."
+],
+[
+"w",
+"H45",
+"Animal Handling|high|3|dragon keeper @ Cave home|rest",
+"I keep the king’s dragons in the {zone}. There are eight of them, and I live in the cave next door. I feed them, and I treat their burns and mine. I did not mean to have a favourite. The green one waits for me in the morning and will not eat before I come. I get up earlier now."
+],
+[
+"w",
+"H46",
+"Cooking|high|1|winemaker @ Terraced hill|leisure",
+"I make white wine on a terraced hill in the {zone}. It is cold and very dry, and emperors order it. I pick the grapes late, after the first frost, and I taste every barrel myself. Some guests pull a face at the first sip. I do not sweeten it for them. I have a glass with my fish."
+],
+[
+"w",
+"H47",
+"Cooking|high|2|palace cook @ Castle|angry",
+"I am cook at the palace in the {zone}, in the old castle kitchen. I have cooked for five kings at one table. If a sauce has split, it goes out of the window, and the pan after it. The king wished to come down and praise the duck. I had him told that we were busy. The duck was a little dry."
+],
+[
+"w",
+"H48",
+"Cooking|high|3|tea master @ Terraced hill|work",
+"I am a tea master in the {zone}. I have a small house on a terraced hill, and ministers take their shoes off to come in. I warm the bowl, I pour, I turn it once. Everything has its place, and there is nothing to discuss. I did it badly for years before I did it well. I have a cup alone at four."
+],
+[
+"w",
+"H49",
+"Mining|high|1|mine owner @ Manor|talk",
+"I own gold mines in the {zone}. I decide where we dig. The engineers bring drawings to my manor and ask me why there and not here. I tell them to dig. I have been right each time, and they have stopped asking. I tasted the rock, if you want to know. I would not tell them that."
+],
+[
+"w",
+"H50",
+"Mining|high|2|gem cutter @ Workshop|work",
+"I am a gem cutter in the {zone}. The big blue one in the emperor’s hat is mine. I have never made a wrong cut. People know that, and they stand in my workshop holding their breath, so I send them out. I used to break stones from the wall, and I learned there how they split. My lunch gets cold very often."
+],
+[
+"w",
+"H51",
+"Mining|high|3|sculptor @ Art studio|work",
+"I am a sculptor in the {zone}. I carve cliffs, mostly, and smaller things in my studio when it rains. There is a mountain now with a face on it that I made. Some people have called it a wonder, and some want it removed. I read neither. My sister cuts them out for me and puts them in a box. My wrists ache."
+],
+[
+"w",
+"H52",
+"Smithing|high|1|gem cutter @ Workshop|work",
+"I cut diamonds in the {zone}. I make my own wheels and tools, because nobody else makes them fine enough. Queens come to my workshop, and I am told that I look at the stone and forget to greet them. That is true. I have a large one on the bench now. I should have sent it off weeks ago."
+],
+[
+"w",
+"H53",
+"Smithing|high|2|enchanter @ Wizard’s tower|talk",
+"I am an enchanter in the {zone}. I have a forge in a tower and I make shields that nothing gets through. Every smith under forty wants to work beside me. They send me samples. I send them back with the mistakes marked, and I say no. Two of them have become quite good that way. I still say no."
+],
+[
+"w",
+"H54",
+"Smithing|high|3|gunsmith @ Workshop|work",
+"I make guns. My workshop is in the {zone}, and generals wait two years for a rifle of mine. It hits a plate from across a valley. I thought of our work when I designed it, and how close we always had to stand. I test them on the hill behind the house. The neighbour’s cows no longer look up."
+],
+[
+"w",
+"H55",
+"Crafting|high|1|golem maker @ Wizard’s tower|work",
+"I live in a tower in the {zone} and make golems. Mine can climb stairs and carry an egg, and no one else’s can. I have fourteen here. They fetch the wood and light the lamps, and in the evening they stand along the wall. I say good night to them. It is only so that they know to stop working."
+],
+[
+"w",
+"H56",
+"Crafting|high|2|architect @ Town house|work",
+"I am an architect in the {zone}. I have built two fortresses, a bridge and the new city wall. I live in a town house that I drew myself. From the street you see a wall and one small door. Inside there is a courtyard with a fig tree. Nobody has seen it, and they all ask. I am telling you about the tree."
+],
+[
+"w",
+"H57",
+"Crafting|high|3|clockmaker @ Workshop|angry",
+"I am a clockmaker in the {zone}. I made the clock that the whole city goes by. My workshop opens at eight. At one minute past I turn the key, and it does not matter who is outside. An archduke stood there in the rain. The next day he was early. I have mended his watch, and he has no excuse now."
+],
+[
+"w",
+"H58",
+"Tailoring|high|1|dressmaker to the rich @ Town house|work",
+"I make wedding dresses in the {zone}. The richest brides come to my town house for them, and they wait a year. I pin the hem, and they tell me about him. I ask them to stand still. They want to know what I would wear myself. I would not. The lace takes me a month, and I enjoy that."
+],
+[
+"w",
+"H59",
+"Tailoring|high|2|tapestry weaver @ Castle|work",
+"I weave in a room at the castle in the {zone}. My tapestries hang in throne rooms, and this one is of the sea. I have asked for the door to stay shut, and it does. They slide notes under it. There are forty blues, and I have to dye half of them again. I eat at the loom. I am very content."
+],
+[
+"w",
+"H60",
+"Tailoring|high|3|court tailor @ Castle|idle",
+"I am the court tailor in the {zone}. The whole castle dresses to please me, and it seldom works. I stand by the door before a ball and look them over. Last week a marshal went back up and changed his trousers, and I had only blinked. I sew for the queen myself. She has good shoulders and does not fidget."
+],
+[
+"w",
+"H61",
+"Artistry|high|1|opera singer @ Theatre|work",
+"I sing at the opera in the {zone}. I am told that people sell their horses to hear me. They stand up and throw things, and they weep, and I bow twice. There is a guard at my dressing room. Afterwards I take the pins out of my hair and it is very still in there. I have an egg and go to sleep."
+],
+[
+"w",
+"H62",
+"Artistry|high|2|sculptor @ Art studio|work",
+"I carve ice in winter and white stone in summer, in the {zone}. The emperor has my swans for his new year’s feast. They last until about midnight. People ask me if that makes me sad, and I say that they were ordered for one evening. The studio cannot be heated, of course. I wear three pairs of stockings."
+],
+[
+"w",
+"H63",
+"Artistry|high|3|court painter @ Art studio|work",
+"I am the court painter in the {zone}. Everybody of rank has sat in my studio. If there is a wart, I paint the wart. Many of them are angry when they see it, and they hang it up all the same. I have painted myself as well. I look tired in it, and rather strict. It is a good picture."
+]
+]
