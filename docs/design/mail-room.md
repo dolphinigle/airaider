@@ -9,6 +9,7 @@
 - **Names** *(Claude's)***:** Mail Room (tiers 1 to 3), Post Office (tiers 4 to 6). A mail theme is the designer's.
 - **It keeps track of 10 retired mercs at tier 1, 20 at tier 2, 30 at tier 3, 100 at tier 4.**
 - **Only mercs with 16 weeks in the company can retire;** anybody else is dismissed, for good. The weeks count from the day they joined *(Claude's; the designer said "after 16 weeks of work")*.
+- **Retiring takes the week: they leave at End week, not at once** (the designer, 4157). Until then they keep their job, bed and relic, as with a dismissal *(Claude's)*.
 - **Without the building there is only dismissal** *(Claude's)*. The button says which of the two it is.
 - **When it is full, the player either dismisses the merc for good or cuts contact with one of the retired,** who is then gone for good.
 - **Calling back takes a week:** they arrive the next week. Free, but needs a free bed *(Claude's)*.
@@ -20,7 +21,7 @@
 
 ## For the builder *(Claude's)*
 
-- Retiring happens at End week, like a dismissal (2197), and can be taken back until then. The avatar never retires.
+- Until End week a retirement can be taken back, as a dismissal can (2197). The avatar never retires.
 - While retired they use nothing: no bed, needs, wage, manpower, no place in events or counts. Their person and all rows that belong to them are kept. **Relations drops a leaver's pairs today; for a retired merc it must keep them.** Cutting contact is then an ordinary leaving.
 - For those who stay it feels as a dismissal does today. A child on the way goes along with the parent, as today.
 - Nobody works in the building, and it has no toggles.
