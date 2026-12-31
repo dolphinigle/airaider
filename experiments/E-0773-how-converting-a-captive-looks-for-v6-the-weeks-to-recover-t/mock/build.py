@@ -21,7 +21,7 @@ for f in ('art.js', 'splash.js', 'mw.woff2'): shutil.copy(B + f, O + ('teach-' +
 s = T(X('0663') + 'mock/play/others.js'); TR = {p['n'].split(' ')[0]: [t[1] for t in p['traits']] for p in json.loads(s[s.index('[{'):s.rindex(']') + 1]) if p.get('kind') == 'captive'}
 s = T(B + 'data.js'); D = json.loads(s[s.index('{'):s.rindex('}') + 1])
 BS = P + 'better-screens/'; dat = lambda f: (lambda s: json.loads(s[s.index('{'):s.rindex('}') + 1]))(T(BS + f)); ro, ca = dat('roster-data.js'), dat('captives-data.js'); SEE = {u['n']: u for u in ro['U'] + ca['U']}
-for u in D['U']:   # everybody's traits and attributes, as on the Roster and the captive list (the designer, point 4115)
+for u in D['U']:   # everybody's traits and attributes, as on the Roster and the captive list (the designer, point 4117)
     w = SEE[u['n']]; u['tp'] = [t[1] for t in w['tr']]; u['at'] = [v if isinstance(v, int) else v[0] + v[1] for v in w['at']]
     if u['t'] == 2: u['tr'] = TR[u['n']]
 arts = {}
