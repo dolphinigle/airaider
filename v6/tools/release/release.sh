@@ -30,7 +30,7 @@ packs=/mnt/work/airaider/airaider-data/v6-packs; mkdir -p "$packs"
 dotnet .build/bin/Packer/release/Misfits.Packer.dll pack tools/media/sets.json "$packs" --only tools/release/packs.txt 9>&-
 for system in windows linux; do cp -r content "$made/$system/content"; mkdir "$made/$system/packs"; cp "$packs"/* "$made/$system/packs"; done
 # Without a screen: Godot shows some faults in a window even when it runs headless.
-env -u DISPLAY -u WAYLAND_DISPLAY "$made/linux/FortMisfits" --headless --quit-after 2 9>&- > "$PWD/.build/release-start.log" 2>&1 || true
+env -u DISPLAY -u WAYLAND_DISPLAY timeout 120 "$made/linux/FortMisfits" --headless -- --once 9>&- > "$PWD/.build/release-start.log" 2>&1 || true
 grep "Fort Misfits $version+" .build/release-start.log && ! grep -E "ERROR|Unhandled" .build/release-start.log || stop "the game does not start, or has another number."
 
 dotnet publish tools/release/Starter -r win-x64 -v q -o "$made-starter" 9>&-

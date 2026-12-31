@@ -59,7 +59,10 @@ public sealed partial class Main : Control
             ground.AddChild(fort);
             fort.Show(HandMadeFort.Page());
         }
+        // For release.sh: a finished build shows that it opens and has every picture it needs.
+        while (asked.Contains("--once") && !pictures.IsComplete) await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
         GD.Print($"Fort Misfits {BuildNumber.Full} is open.");
+        if (asked.Contains("--once")) GetTree().Quit();
         if (asked.Contains("--measure"))
             AddChild(new Measuring());
     }
