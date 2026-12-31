@@ -298,7 +298,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | **Factions** | a faction's favour with the company, a standing, in debt; two factions' relation, each of the six shapes (War, Military alliance, Trade war, Trade alliance, Cold war, Intelligence alliance); a unit whose people's faction is in one (point 1488, the designer: "btw also add faction relationship as possible trigger too") |
 | **Captives and thralls** | held, how many, a conversion running, an escape |
 | **Somebody has retired** | at least one retired merc is kept in the [Mail Room](mail-room.md); the story calls them "a retired friend", never he or she, and never says what they do now, since their epilogue decides that (point 4164) |
-| **A retired merc, by home** | a merc kept in the Mail Room whose epilogue gave them this home, one of the 43 of [epilogue.md](epilogue.md) (point 4199). One event a home, 1★ to 3★: {A} is that merc, by name, healthy and happy, and writes, visits, invites us or sends something. Never what their job is; the story must be possible for every job of that home |
+| **A retired merc, by home** | a merc kept in the Mail Room whose epilogue gave them this home, one of the 43 of [epilogue.md](epilogue.md) (point 4199). One event a home, 1★ to 3★: {A} is that merc, by name, healthy and happy, and writes, visits, invites us or sends something. Never what their job is; the story must be possible for every job of that home. **Never purely bad (point 4217): a cost always comes with something good,** Morale up for example; so too every other event about a retired friend |
 | **Chains** | an earlier event remembered in the chronicle (a feud that grows, a couple who marry) |
 
 #### Life events, weddings among them

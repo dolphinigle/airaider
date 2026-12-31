@@ -1,0 +1,162 @@
+{
+"r05-1": [
+"Only One More Ride",
+"{B} visited {A} on the ranch where he lives now, and they rode over one hill after the other until dark. {B} can hardly sit down and works less this week, but his Morale is up.",
+"walk rest"
+],
+"r05-2": [
+"A Foal in the Night",
+"{B} visited {A} on the ranch where she lives now, just when a foal was born. They sat with it in the straw for three nights. {B} is tired and works less this week, but her Morale is up.",
+"rest rest"
+],
+"r05-3": [
+"He Counted the Sheep",
+"{A} asked {B} to help him count the sheep on the ranch where he lives now. It took three days, because she always fell asleep and they laughed too much. She works less this week, but her Morale is up.",
+"work rest"
+],
+"r05-4": [
+"A Horse Who Liked Him",
+"{B} visited {A} on the ranch where she lives now, and a young horse followed him home. He brought it back, and it followed him again. He works less this week, but his Morale is up.",
+"celebrate walk"
+],
+"r14-1": [
+"They Ate It All",
+"{A} lives by the sea now, and sent us a big box of fish. The men ate until they could not move, and now they all smell of it. Our soap is used up faster this week, but Morale is up.",
+"talk"
+],
+"r14-2": [
+"A Real Fish Soup",
+"{A} came from the fishing village where she lives now, and cooked a big fish soup for us. Everybody loved it, but now we all smell of fish. Our soap is used up faster this week, but Morale is up.",
+"work"
+],
+"r14-3": [
+"A Hug from the Sea",
+"{A} came to us straight from the boats of the village where he lives now, and hugged everybody, {B} first. Now we all smell of fish. Our soap is used up faster this week, but Morale is up.",
+"celebrate surprised"
+],
+"r14-4": [
+"She Taught Us to Swim",
+"{A} taught {B} and all our other mercs to swim at the fishing village where she lives now. They came home happy and full of sand. Our soap and towels are used up faster this week, but Morale is up.",
+"talk celebrate"
+],
+"r18-1": [
+"A Chair for His House",
+"Our men brought {A} a big chair for his narrow house in town. It got stuck in the door, and everybody laughed. We paid for a new door, so we have a little less gold, but Morale is up.",
+"celebrate"
+],
+"r18-2": [
+"She Knows Every Shop",
+"{B} visited {A} in the town house where she lives now, and {A} showed her every shop in the street. {B} brought back a present for each of us. We have a little less gold, but Morale is up.",
+"walk celebrate"
+],
+"r18-3": [
+"Seats for the Whole Company",
+"There is a small theatre in the street where {A} lives in town now. He took {B} there, and she bought seats for the whole company. We have a little less gold, but Morale is up.",
+"talk celebrate"
+],
+"r18-4": [
+"Twelve for Supper",
+"{A} wrote from her house in town that {B} could bring a few friends to supper. He brought eleven, and we paid for the food. We have a little less gold, but they sang all night, and Morale is up.",
+"surprised celebrate"
+],
+"r22-1": [
+"A Round after Each Story",
+"{A} lives in a tavern now, and came to us for the evening. He told his best stories, and after each one he called for another round. Our drink is used up faster this week, but Morale is up.",
+"talk"
+],
+"r22-2": [
+"How to Pour Properly",
+"{A} lives in a tavern now. She watched the women fill their cups, shook her head, and showed them how full a cup should really be. Our drink is used up faster this week, but Morale is up.",
+"talk"
+],
+"r22-3": [
+"No Cup Stays Empty",
+"{A} came from the tavern where he lives now, and filled every empty cup he saw. {B} emptied hers nine times to be polite. Our drink is used up faster this week, but Morale is up.",
+"work rest"
+],
+"r22-4": [
+"Our Table Is Still Free",
+"{A} always keeps a table free for us in the tavern where she lives now. Our mercs were so happy about it that they drink to her every evening. Our drink is used up faster this week, but Morale is up.",
+"talk"
+],
+"r29-1": [
+"We Did Not Read It",
+"{A} sent us a healing potion and a beer powder from the laboratory where he lives now. We did not read his note, and the beer foamed everywhere. Our {brewhouse} makes less this week, but we have the potion.",
+"talk"
+],
+"r29-2": [
+"It Is Quite Safe",
+"{A} came from the laboratory where she lives now, with a machine to stir our beer. It threw the beer at the walls. Our {brewhouse} makes less this week, but she gave us a healing potion to say sorry.",
+"surprised"
+],
+"r29-3": [
+"The Beer Is Green",
+"{A} visited us from the laboratory where he lives now, and washed his bottles in our {brewhouse}. {B} saw the beer turn green. Our {brewhouse} makes less this week, but he gave us a healing potion to say sorry.",
+"work surprised"
+],
+"r29-4": [
+"He Took the Wrong One",
+"{A} gave {B} a healing potion and a bottle of soap from the laboratory where she lives now. He wanted to improve our beer, and poured in the soap. Our {brewhouse} makes less this week, but we still have the potion.",
+"talk surprised"
+],
+"r36-1": [
+"It Only Eats Hay",
+"{A} lives at a yard of beasts now, and lent our men a giant boar to ride. He said that it only eats hay, but it found our kitchen. Our food is used up faster this week, but Morale is up.",
+"talk"
+],
+"r36-2": [
+"Just a Small Griffin",
+"{A} visited us from the yard of beasts where she lives now, with a young griffin on a rope. The women fed it all day, because it looked hungry. Our food is used up faster this week, but Morale is up.",
+"walk"
+],
+"r36-3": [
+"It Followed Her Home",
+"{B} gave a sausage to a young griffin at the yard of beasts where {A} lives now, and it followed her home. He let us keep it for a week. Our food is used up faster, but Morale is up.",
+"talk surprised"
+],
+"r36-4": [
+"A Birthday for a Boar",
+"{A} lives at a yard of beasts now, and brought her giant boar to us on its birthday. {B} baked it a cake, and it ate five more. Our food is used up faster this week, but Morale is up.",
+"celebrate work"
+],
+"r38-1": [
+"Not a Quiet Night",
+"The dead got up in the graveyard where {A} lives now. He is well, and wrote to us how to fight them, so our mercs learned a lot. For two weeks skeletons are stronger, and quests against them pay more.",
+"talk"
+],
+"r38-2": [
+"They Knocked at Her Door",
+"Skeletons knocked at the house by the graves where {A} lives now. She chased them away, and then showed our mercs how, and they learned a lot. For two weeks skeletons are stronger, and quests against them pay more.",
+"angry"
+],
+"r38-3": [
+"Back to Back until Morning",
+"Skeletons came into the house by the graves where {A} lives now. He and {B} beat them all, and then taught our mercs a lot. For two weeks skeletons are stronger, and quests against them pay more.",
+"attack attack"
+],
+"r38-4": [
+"An Army Walked Past",
+"An army of skeletons walked past the house by the graves where {A} lives now. She and {B} studied it from the window, and taught our mercs a lot. For two weeks skeletons are stronger, and quests against them pay more.",
+"surprised surprised"
+],
+"r40-1": [
+"A Cup with a Crest",
+"{A} lives with bandits behind a waterfall now, and sent us a bag of gold and a silver cup. A count saw his own crest on the cup. His faction likes us less now, but we have more gold.",
+"talk"
+],
+"r40-2": [
+"She Pays Her Debts",
+"{A} lives with bandits behind a waterfall now. She came to pay back some gold that we had lent her, just when a countess was visiting us. The countess's faction likes us less now, but we have more gold.",
+"talk"
+],
+"r40-3": [
+"Good at Cards",
+"{B} visited {A} in the bandit camp behind a waterfall where he lives now, and won a bag of gold at cards. Soldiers saw her come out, all wet. Their faction likes us less now, but we have more gold.",
+"surprised celebrate"
+],
+"r40-4": [
+"That Is My Horse",
+"{A} came from the bandit camp where she lives now, on a fine horse, and gave {B} a bag of gold for us. It was an envoy's horse. The envoy's faction likes us less now, but we have more gold.",
+"talk surprised"
+]
+}

@@ -408,7 +408,7 @@
   "row": "Buildings where nobody works",
   "thing": "Mail Room, where the letters of our retired mercs arrive",
   "star": 1,
-  "side": "bad",
+  "side": "good",
   "needs": "our {mail room} stands and at least one of our mercs has retired",
   "when": [
    {
@@ -419,12 +419,17 @@
     "t": "retired"
    }
   ],
-  "general": "We send something to somebody who has retired, and it costs more than we thought.",
-  "effect": "- a little gold",
+  "general": "We send something to somebody who has retired, and it costs more than we thought, but it makes us happy as well.",
+  "effect": "Morale up for all mercs; - a little gold",
   "does": [
    {
     "t": "gold",
     "by": "down"
+   },
+   {
+    "t": "morale",
+    "who": "mercs",
+    "by": "up"
    }
   ],
   "cards": [
@@ -432,7 +437,7 @@
     "v": 1,
     "who": "men",
     "title": "A Pipe or a Hat?",
-    "text": "Our men wanted to send a present to a friend who has retired. Some chose a pipe and others chose a warm hat, so our {mail room} sent both. We have a little less gold now.",
+    "text": "Our men wanted to send a present to a friend who has retired. Some chose a pipe and others chose a warm hat, so our {mail room} sent both. We have a little less gold, but Morale is up.",
     "sprites": {
      "all": "talk"
     }
@@ -441,7 +446,7 @@
     "v": 2,
     "who": "women",
     "title": "Fast, Before It Is Dry",
-    "text": "The women baked a cake for a retired friend and brought it to our {mail room}. It had to get there before it was dry, so they sent it with the fastest rider. That cost us a little gold.",
+    "text": "The women baked a cake for a retired friend. Our {mail room} sent it with the fastest rider, so that it would still be fresh. We have a little less gold, but Morale is up.",
     "sprites": {
      "all": "walk"
     }
@@ -450,7 +455,7 @@
     "v": 3,
     "who": "men and women",
     "title": "Everybody Put Something In",
-    "text": "Everybody put something into a parcel for a friend who has retired. In the end two mercs had to carry it out of our {mail room}. A heavy parcel costs more, and we have a little less gold.",
+    "text": "Everybody put something into a parcel for a friend who has retired, and two mercs had to carry it out of our {mail room}. We paid for its weight and have a little less gold, but Morale is up.",
     "sprites": {
      "all": "work"
     }
@@ -459,9 +464,9 @@
     "v": 4,
     "who": "men and women",
     "title": "It Came Back Again",
-    "text": "Our letter to a retired friend came back to our {mail room} three times, because the messenger could not read where it should go. Then somebody else wrote it. We paid every time, and we have a little less gold.",
+    "text": "Our letter to a retired friend came back to our {mail room} three times. At last it got there, and the answer made everybody laugh. We paid every time and have a little less gold, but Morale is up.",
     "sprites": {
-     "all": "sad"
+     "all": "celebrate"
     }
    }
   ]
@@ -472,7 +477,7 @@
   "row": "Buildings where nobody works",
   "thing": "Mail Room, where the letters of our retired mercs arrive",
   "star": 2,
-  "side": "bad",
+  "side": "good",
   "needs": "our {mail room} stands and at least one of our mercs has retired",
   "when": [
    {
@@ -483,13 +488,18 @@
     "t": "retired"
    }
   ],
-  "general": "A letter between us and somebody who has retired gets us into trouble, and a faction likes us less.",
-  "effect": "favour down with one faction",
+  "general": "A letter between us and somebody who has retired gets us into trouble, and a faction likes us less, but it makes us happy as well.",
+  "effect": "Morale up for all mercs; favour down with one faction",
   "does": [
    {
     "t": "favour",
     "f": "any",
     "by": "down"
+   },
+   {
+    "t": "morale",
+    "who": "mercs",
+    "by": "up"
    }
   ],
   "cards": [
@@ -497,7 +507,7 @@
     "v": 1,
     "who": "men",
     "title": "A Duke in the Rain",
-    "text": "A letter from a retired friend came to our {mail room}, and all our men ran there to hear it. Even the guards left the gate, where a duke stood knocking in the rain. His faction likes us less now.",
+    "text": "A letter from a retired friend came to our {mail room}, and all our men ran to hear it, even the guards. A duke stood knocking in the rain. His faction likes us less now, but Morale is up.",
     "sprites": {
      "all": "celebrate"
     }
@@ -506,7 +516,7 @@
     "v": 2,
     "who": "women",
     "title": "Only Her Best Friend",
-    "text": "A retired friend wrote to our {mail room} about a countess and her secret love. The women promised to tell nobody, and each told only her best friend. Now the whole country knows it, and the countess's faction likes us less.",
+    "text": "A retired friend wrote to our {mail room} about a countess's secret love. Each woman told only her best friend, and now the whole country is laughing. The countess's faction likes us less, but Morale is up.",
     "sprites": {
      "all": "talk"
     }
@@ -515,7 +525,7 @@
     "v": 3,
     "who": "men and women",
     "title": "Two Letters Stuck Together",
-    "text": "Two letters stuck together in our {mail room}. One thanked a lord for his gift, and the other told a retired friend how ugly the gift is. The lord got both, and his faction likes us less now.",
+    "text": "Two letters stuck together in our {mail room}, and a lord read what we wrote to a retired friend about his ugly gift. We are still laughing about it. His faction likes us less now, but Morale is up.",
     "sprites": {
      "all": "surprised"
     }
@@ -524,7 +534,7 @@
     "v": 4,
     "who": "men and women",
     "title": "Hung Up to Dry",
-    "text": "A merc painted a funny picture of an ambassador for a retired friend, and hung it up in our {mail room} to dry. The ambassador visited us that day and saw it. Nobody laughed, and that faction likes us less now.",
+    "text": "A merc painted a funny picture of an ambassador for a retired friend, and hung it up in our {mail room} to dry. The ambassador saw it. That faction likes us less now, but we laughed for days, and Morale is up.",
     "sprites": {
      "all": "surprised"
     }

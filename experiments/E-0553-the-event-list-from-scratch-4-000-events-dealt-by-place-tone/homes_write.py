@@ -227,10 +227,18 @@ ev('Open road', 2, 'good', {'t': 'enemy_pay', 'foe': 'bandits'}, 'quests against
 ('Marks on the Milestones', '{A} is always on the road now, and he scratches a small mark for us on the milestones. {B} can read them, and this one said that there were bandits. The merchants there pay well, so this week quests against bandits pay more.', 'work surprised'),
 ('She Walked with Him', '{B} met {A} on the road where she lives now, and they walked together for a day. She showed him three carts that bandits had robbed. Their owners want them caught, and this week quests against bandits pay more.', 'walk walk'))
 if __name__ == '__main__':
-    for f in ('mend2', 'mend1'):  # what two cold readers mended, then the ones too close to stories we had
+    for f in ('mend2', 'mend1', 'mend3'):  # what two cold readers mended, the ones too close to stories we had, the eight events that had only a bad effect
         for i, (t, x, *p) in json.load(open(f'table/homes/{f}.json')).items():
             c = R[int(i[1:3]) - 1]['cards'][int(i[4]) - 1]; c['title'], c['text'] = t, x
             if p: c['sprites'] = {a: b for a, b in zip('AB', p[0].split())}
+    M = {'t': 'morale', 'who': 'mercs', 'by': 'up'}; UP = 'Morale up for all mercs'  # no event of a retired merc is only bad (D-1103 point 4217): the cost stays, something good comes with it
+    for i, (d, t) in {'r05': ({'t': 'morale', 'who': 'B', 'by': 'up'}, "{B}'s Morale up"), 'r14': (M, UP), 'r18': (M, UP), 'r22': (M, UP), 'r29': ({'t': 'potion'}, 'a healing potion'), 'r36': (M, UP), 'r38': ({'t': 'xp', 'who': 'mercs'}, 'the mercs gain a lot of XP'), 'r40': ({'t': 'gold', 'by': 'up'}, '+ gold')}.items():
+        e = R[int(i[1:]) - 1]; e['side'] = 'good'; e['does'].append(d); e['effect'] = t + '; ' + e['effect']; e['general'] = e['general'].rstrip('.') + ', but it does us good as well.'
+    for e in R:  # who is needed, by the final texts
+        b = any('{B}' in c['title'] + c['text'] for c in e['cards']); N = '; {B} is one of our mercs'; K = {'t': 'kind', 'u': 'B', 'is': 'merc'}
+        if b != (N in e['needs']): print('now', 'with' if b else 'without', '{B}:', e['id'], e['home'])
+        e['needs'] = e['needs'].replace(N, ''); h = f"home: {e['home']}"; e['needs'] = e['needs'].replace(h, h + N) if b else e['needs']; e['when'] = [w for w in e['when'] if w != K]; b and e['when'].insert(1, K)
+        for c in e['cards']: c['who'] = WHO[c['v'] - 1] if b else WHO[c['v'] - 1].split(',')[0]
     os.makedirs('table/homes', exist_ok=True); json.dump(R, open('table/homes/homes.json', 'w'), ensure_ascii=False, indent=1); H = [l.split(' | ')[0] for l in open([d for d in os.listdir('..') if d.startswith('E-0778')][0].join(['../', '/homes.txt'])) if ' | ' in l and l[0] != '#']; X = {}
     for g in ('four', 'one', 'fame'):
         for l in open(f'table/final/{g}.jsonl'):
