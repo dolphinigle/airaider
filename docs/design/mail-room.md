@@ -27,7 +27,7 @@
 - **Its goal, "Old friends"** (4161): build the Mail Room; retire a merc; rehire a retired merc. It opens when 6 manpower is first **in use** ([goals.md](goals.md)).
 - **The word is "rehire"** (the designer's); "calling back" on this page is the same thing.
 - **An epilogue for everybody who retires** (4164, 4165): what they do afterwards. By the AI when it is on; else one written ahead. The newspaper opens it, and it stands on their card here *(the card is Claude's)*. v6-todo B60.
-- **Its screen:** [E-0776](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md), a mock. **The retired have a page of their own (4168): a cute little post office where everybody is a letter** with a picture of their new life (their sprite on a backdrop) in the portrait's place, and all their data beside it. Being painted.
+- **Its screen:** [E-0776](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md), a mock. **The retired have a page of their own (4168): a cute little post office where everybody is a letter** with a picture of their new life (their sprite on a backdrop) in the portrait's place, and all their data beside it. Painted once (E-0776), waiting for the designer.
 
 ## For the builder *(Claude's)*
 
