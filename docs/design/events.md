@@ -227,7 +227,7 @@ D-0406's rules still bind the list: no permanent loss, nothing taken before the 
 
 ### Every trigger
 
-**For the build, the parts of a trigger in the list (`when`):** each part has `t` (its kind) and `u` (A or B); all parts must be true. Two things to know (D-1103 points 4066, 4081): a part `any_of` holds a list `of`, and one of them is enough (a calm merc or an unruffled thrall); and a person with no `kind` part may be a merc or a thrall.
+**For the build, the parts of a trigger in the list (`when`):** each part has `t` (its kind) and `u` (A or B); all parts must be true. Two things to know (D-1103 points 4066, 4081): a part `any_of` holds a list `of`, and one of them is enough (a calm merc or an unruffled thrall); and a person with no `kind` part may be a merc or a thrall. Four of the epithet stories cannot be the player's own character: an event with `avatar_cards` (e5719) shows those when {A} is the avatar, instead of its `cards` (point 4084).
 
 **How triggers combine.** Your rule: "pls note pairs etc should be more flxexible. eg traits doesnt have to be clashing. but ing eneral keep to MAX three required trigger. for example: a clumsy merc at kitchen is 2 triggers."
 
