@@ -14,8 +14,8 @@ A module of its own, so that Work, Needs and Units stay as they are: Needs asks 
 
 | Table | Fields | Why kept |
 |---|---|---|
-| **`IdleSince`**, by unit | week | who has been idle longest can't be seen from the state |
-| **`Place`**, by unit | number of the place (1 to 5), since which week | who has one keeps it until they get something to do or the player swaps |
+| **`Idle`**, by unit | the first week of it | who has been idle longest can't be seen from the state |
+| **`Stay`**, by unit | number of the place (1 to 5), since which week | who has one keeps it until they get something to do or the player swaps |
 
 A place holds one merc or two thralls. Free halves are worked out.
 
@@ -25,13 +25,14 @@ A place holds one merc or two thralls. Free halves are worked out.
 |---|---|---|
 | `GiveVacation(unit, place)`, or `inPlaceOf` somebody: a merc in place of a thrall sends both thralls of that place out | the building doesn't stand; not idle; a thrall without *Thralls Welcome*; the place is full and nobody is named to go; a merc into half a place | swap again |
 
-Free, at once. Whoever is swapped out stays idle, and keeps their weeks. Any other row for that place goes, also of somebody who has a job now *(Claude's)*.
+Free, at once. Whoever is swapped out stays idle, and keeps their weeks. Any other row for that place goes, also of somebody who has a job now *(Claude's)*. Everybody else keeps the place they were seen in *(Claude's)*: *test:* two places, Ann and Bob in them, Cid waits. Cid in Ann's place: Ann is out and Bob keeps his, though Ann was idle longer.
 
 ## 4. Calls
 
 | Call | Who asks |
 |---|---|
 | `IsIdle(unit)`, `IdleWeeks(unit)` | Views |
+| `OnVacation()`: who is in which place; `VacationPlaces()` | Views |
 | `IsOnVacation(unit)` | Needs (Defiance), Events, Views |
 | `UseShare(unit)`: 10% on vacation; 75% for everybody else idle once tier 6 stands; else 100% | Needs |
 | `CountIdle(change)` | Week |
@@ -42,7 +43,7 @@ Condition: `OnVacation`. Effect: none.
 
 **Tells:** `WasOnVacation(unit, weeks)`, once a week for each. Records needs it for the goal.
 
-**Hears:** Units `UnitJoined` and `StandingChanged` (idle from this week on), `UnitLeft` (both rows go).
+**Hears:** Units `UnitLeft` (both rows go). *Whoever is new needs no row: without one they are idle since this week (Claude's).*
 
 ## 6. Numbers others may raise
 
@@ -50,7 +51,7 @@ None. **Gives** Units' `Growth` *times* 0 to whoever is on vacation.
 
 ## 7. Worked out
 
-`Places`: who is in each place **now**. First everybody with a row in `Place` who is still idle; then the free places go to the others who are idle: the longest first, equal the lower number, thralls only with *Thralls Welcome*; a thrall takes an open half before a whole place; a merc who finds only a half is passed over. The same function shows it while planning and is written down at the week's end, so what is seen is what comes.
+`OnVacation`: who is in each place **now**. First everybody with a row in `Stay` who is still idle; then the free places go to the others who are idle: the longest first, equal the lower number, thralls only with *Thralls Welcome*; a thrall takes an open half before a whole place; a merc who finds only a half is passed over. The same function shows it while planning and is written down at the week's end, so what is seen is what comes.
 
 Somebody who gets a job loses the place in this list at once; is the job taken away again before End week, they have it back, unless it was given to somebody else by hand. *Test:* Ann has place 2 and gets a job; Bob is given place 2; Ann loses the job: Bob keeps it.
 
@@ -58,13 +59,13 @@ Somebody who gets a job loses the place in this list at once; is the job taken a
 
 | Step | Before it | Dice | Home |
 |---|---|---|---|
-| **`CountIdle`,** straight before Needs' `Use`: `Places` is written into `Place`, the fact is told; who isn't idle loses their `IdleSince`, who is new to it gets this week | the conversions (a new merc is idle too) and the lessons' and squads' `Duty` rows | no | yes |
+| **`CountIdle`,** straight before Needs' `Use`: what `OnVacation` shows is written into `Stay`, the fact is told; who isn't idle loses their `Idle`, who is new to it gets this week | the conversions (a new merc is idle too) and the lessons' and squads' `Duty` rows | no | yes |
 
 From here to the end of the learning nothing changes who is idle, so needs, Morale, wages and learning all see the same.
 
 ## 9. Content
 
-Abilities in the building's rows (Fort): *gives a vacation place* (tiers 1 to 5, one each), *thralls may come too* (the upgrade), *idle people use 25% less* (tier 6). `VacationNumbers`, one row: 10%, 75%.
+Abilities in the building's rows (Fort): *gives a vacation place* (tiers 1 to 5, one each), *thralls may come too* (the upgrade), *idle people use 25% less* (tier 6). `VacationNumbers`, one row: 10%, 75% (`content/vacation/numbers.json`, written by hand).
 
 ## 10. Rules and tests
 
@@ -80,7 +81,7 @@ Abilities in the building's rows (Fort): *gives a vacation place* (tiers 1 to 5,
 
 ## 11. Changed from v5
 
-New.
+New. Code: `v6/packages/simulation/Vacation`.
 
 ## 12. Doesn't fit yet
 

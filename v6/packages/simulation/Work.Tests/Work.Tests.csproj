@@ -6,7 +6,7 @@
     <ProjectReference Include="../Units/Units.csproj" />
     <ProjectReference Include="../Fort/Fort.csproj" />
     <ProjectReference Include="../Work/Work.csproj" />
-    <ProjectReference Include="../Modules/Modules.csproj" />
+    <ProjectReference Include="../TestCompany/TestCompany.csproj" />
     <ProjectReference Include="../Testing/Testing.csproj" />
   </ItemGroup>
 </Project>

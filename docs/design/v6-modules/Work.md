@@ -13,7 +13,7 @@ Who works where, who is away and why, who sleeps where; and what the buildings m
 | Table | Fields | Why kept |
 |---|---|---|
 | **`Seat`**, by unit | building, the job's name there | the player's choice. One job each. It stays while somebody is away |
-| **`Duty`**, by unit | kind: *planned* (with a mark whether the squad is full), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; its last week, or none (until it is ended); of the teacher in a lesson the building, the skill taught and whether toggles count them | written by the modules above. While there is a row, the seat is empty; only *planned* leaves it filled until the squad is full |
+| **`Duty`**, by unit | kind: *planned* (with a mark whether the squad is full), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; its last week, or none (until it is ended); of the teacher in a lesson the building and the skill taught | written by the modules above. While there is a row, the seat is empty; only *planned* leaves it filled until the squad is full |
 | **`Bed`**, by unit | for a merc or for a thrall | which merc has a bed, which thrall a cell, and which captive or retired merc has one held. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
 | **`Paint`**, by building and tile | the recipe on this tile, or none | the player's choice, or Auto's |
 | **`Plan`**, by building and good | make until (a number, or none); only with Auto II: lower limit, priority 1 to 3 | the player's |

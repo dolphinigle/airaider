@@ -1,8 +1,9 @@
 using Misfits.Core;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
 using Xunit;
-using static Misfits.Work.Tests.WorkGame;
+using static Misfits.TestCompany.Company;
 
 namespace Misfits.Work.Tests;
 
@@ -77,7 +78,7 @@ public sealed class AbsenceTests
     {
         TestGame game = New(Farm);
         Id<Unit> ann = game.Joins(Standing.Merc);
-        Duty lesson = new(DutyKind.InLesson, Until: 3) { Teaches = new(new("training-ground"), new("melee"), WithToggles: false) };
+        Duty lesson = new(DutyKind.InLesson, Until: 3) { Teaches = new(new("training-ground"), new("melee")) };
         game.Must(new GiveJob(ann, Farmer));
         game.Do(change => change.SetDuty(ann, lesson));
         game.SaveAndLoad();

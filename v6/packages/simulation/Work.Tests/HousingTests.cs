@@ -1,9 +1,10 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
 using Xunit;
-using static Misfits.Work.Tests.WorkGame;
+using static Misfits.TestCompany.Company;
 
 namespace Misfits.Work.Tests;
 

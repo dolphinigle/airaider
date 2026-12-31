@@ -26,7 +26,7 @@ Seq<Fault> Look()
 IEnumerable<(string File, string Text)> Code() =>
     from place in new[] { "packages", "apps" }
     from file in Directory.EnumerateFiles(Path.Combine(v6, place), "*.cs", SearchOption.AllDirectories).Order(StringComparer.Ordinal)
-    where !file.Contains(".Tests", StringComparison.Ordinal) && !file.Contains(".godot", StringComparison.Ordinal)
+    where !file.Contains(".Tests", StringComparison.Ordinal) && !file.Contains($"{Path.DirectorySeparatorChar}Test", StringComparison.Ordinal) && !file.Contains(".godot", StringComparison.Ordinal)
     select (Path.GetRelativePath(v6, file), File.ReadAllText(file));
 
 // Every key that stood in a released build: a save may hold it.

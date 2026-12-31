@@ -31,8 +31,7 @@ public sealed record Duty(DutyKind Kind, int? Until = null)
     public bool IsAway => Kind != DutyKind.Planned || IsSquadFull;
 }
 
-/// <param name="WithToggles">Whether what the building's toggles give helps them.</param>
-public sealed record Teaching(Key<BuildingKind> Building, Key<Skill> Skill, bool WithToggles);
+public sealed record Teaching(Key<BuildingKind> Building, Key<Skill> Skill);
 
 /// <summary>A bed of a dormitory or a cell of a prison. It has no number: nothing hangs on which it is.</summary>
 /// <param name="For">Merc or Thrall. It can be held for somebody who isn't one yet.</param>

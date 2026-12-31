@@ -1,9 +1,10 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
 using Xunit;
-using static Misfits.Work.Tests.WorkGame;
+using static Misfits.TestCompany.Company;
 
 namespace Misfits.Work.Tests;
 
@@ -98,7 +99,7 @@ public sealed class SeatingTests
         Id<Unit> ann = game.Joins(Standing.Merc);
         Key<BuildingKind> hall = new("training-ground");
         game.Must(new GiveJob(ann, Farmer));
-        game.Do(change => change.SetDuty(ann, new(DutyKind.InLesson, Until: 1) { Teaches = new(hall, new("melee"), WithToggles: true) }));
+        game.Do(change => change.SetDuty(ann, new(DutyKind.InLesson, Until: 1) { Teaches = new(hall, new("melee")) }));
         Assert.Equal((0, 1), (game.Now.Workers(Farm).Count, game.Now.Workers(hall).Count));
     }
 

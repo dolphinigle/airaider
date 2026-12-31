@@ -4,11 +4,12 @@ using Misfits.Fort;
 using Misfits.Modules;
 using Misfits.Testing;
 using Misfits.Units;
+using Misfits.Work;
 
-namespace Misfits.Work.Tests;
+namespace Misfits.TestCompany;
 
 /// <summary>A fort with a dormitory and a prison, and people who can do what a test needs.</summary>
-internal static class WorkGame
+public static class Company
 {
     public static readonly Key<BuildingKind> Dormitory = new("dormitory"), Prison = new("prison"), Farm = new("farm"), Kitchen = new("kitchen"), Smithy = new("smithy"), Torture = new("torture-chamber"),
         WorkYard = new("work-yard"), Colosseum = new("colosseum"), Watchtower = new("watchtower");

@@ -19,13 +19,6 @@ internal sealed record Teaches(Standing Whom, int Places) : Ability;
 internal sealed record HoldsCaptives(int Each) : Ability;
 internal sealed record TrainsCaptives : Ability;
 
-// Vacation
-/// <summary>How many places there are at each tier.</summary>
-internal sealed record GivesVacation(Seq<int> ByTier) : Ability;
-internal sealed record TakesThrallsOnVacation : Ability;
-/// <summary>From this tier on, whoever is idle and not on vacation uses less as well.</summary>
-internal sealed record SparesTheIdle(int FromTier) : Ability;
-
 // Retirement
 /// <summary>How many of those who retired it keeps track of, at each tier.</summary>
 internal sealed record KeepsRetired(Seq<int> ByTier) : Ability;

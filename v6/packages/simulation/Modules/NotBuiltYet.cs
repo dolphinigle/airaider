@@ -23,9 +23,6 @@ internal sealed class NotBuiltYet : Module
         to.Says<Teaches>();
         to.Says<HoldsCaptives>();
         to.Says<TrainsCaptives>();
-        to.Says<GivesVacation>();
-        to.Says<TakesThrallsOnVacation>();
-        to.Says<SparesTheIdle>();
         to.Says<KeepsRetired>();
         to.Says<FindsRecruits>();
         to.Says<FindsCaptives>();
