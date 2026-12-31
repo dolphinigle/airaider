@@ -1135,7 +1135,7 @@
   "second": "Suite",
   "what": "Our people without a job go on vacation here.",
   "where": "any",
-  "tiers": [],
+  "tiers": ["Holiday Room", "Restful Holiday Room", "Splendid Holiday Room", "Suite", "Royal Suite", "Enchanted Suite"],
   "switches": {}
  },
  {
@@ -1144,7 +1144,7 @@
   "second": "Post Office",
   "what": "Mercs who have retired stay in touch with us by letter.",
   "where": "any",
-  "tiers": [],
+  "tiers": ["Mail Room", "Trusty Mail Room", "Swift Mail Room", "Post Office", "Royal Post Office", "Magic Post Office"],
   "switches": {}
  }
 ]

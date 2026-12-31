@@ -1,5 +1,7 @@
 # E-0418: the name lists (round 5: about 1,000 or more per race and gender; the non-human races made in the game)
 
+> **Round 6 changed these lists (31 December 2026, D-1103 point 4200): the counts below are round 5's. What changed: `../README.md` "Round 6".** The island group is gone; desert and Mediterranean are new.
+
 Built by `scripts/build-lists.mjs` (filters in `scripts/filters.mjs`, non-human drafts in `scripts/seeds.mjs`, family-name parts in
 `scripts/compounds.mjs`) from sources fetched by `scripts/fetch-wikidata.mjs`, `scripts/wikt.mjs`, `scripts/fetch-r3.mjs` and `scripts/fetch-r4.mjs` into
 `raw/` (not committed). One JSON array of names per file. The dealing rules and the rebuild steps: `../names-spec.md`.
