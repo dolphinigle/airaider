@@ -161,7 +161,7 @@ Texts: Asks, part 9. What the player may type: [Units](v6-modules/Units.md) part
     "comment": { "who": "A", "text": "Glad the pots held more.", "expression": "Pleased" } },
   "used": { "in": 419, "remembered": 0, "out": 61 }, "charge": 72, "balance": 1648210 }
 ```
-72 millionths are 0.018 credits; it took 2.8 seconds. *v5 gave a face; v6 gives one of the expressions (3879). The balance is made up.*
+If one of `people` is the avatar, theirs has `"you": true`, and the text says "you" to them (4286). 72 millionths are 0.018 credits; it took 2.8 seconds. *v5 gave a face; v6 gives one of the expressions (3879). The balance is made up.*
 
 ### Example: a drawing
 
