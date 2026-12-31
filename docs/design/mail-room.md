@@ -1,0 +1,36 @@
+# The Mail Room: mercs retire, and can be called back
+
+**A new building for v6, asked for by the designer on 31 December 2026 (D-1103 points 4156, 4157).** A merc who has served long enough retires instead of being dismissed; the fort keeps writing to them and can call them back. *(Claude's)* marks what Claude proposed; the designer saw it and raised no objection.
+
+**Beside the [Holiday Room](holiday-room.md):** a vacation is for somebody needed again soon; retirement is for somebody not needed now whom the player doesn't want to lose.
+
+## The rule
+
+- **Names** *(Claude's)***:** Mail Room (tiers 1 to 3), Post Office (tiers 4 to 6). A mail theme is the designer's.
+- **It keeps track of 10 retired mercs at tier 1, 20 at tier 2, 30 at tier 3, 100 at tier 4.**
+- **Only mercs with 16 weeks in the company can retire;** anybody else is dismissed, for good. The weeks count from the day they joined *(Claude's; the designer said "after 16 weeks of work")*.
+- **Without the building there is only dismissal** *(Claude's)*. The button says which of the two it is.
+- **When it is full, the player either dismisses the merc for good or cuts contact with one of the retired,** who is then gone for good.
+- **Calling back takes a week:** they arrive the next week. Free, but needs a free bed *(Claude's)*.
+- **They walk in as themselves,** with a small "They're back!" moment, not as a hooded unknown *(Claude's; the designer's first idea was an unknown with a fixed person in it)*.
+- **They keep what they had and are never treated as a newcomer, in events above all.** *(Claude's list)* Level, skills, stars, traits, look, name, epithets, friends, rivals, marriage, family, memories, the date they first joined. Their relic stays in the fort when they retire.
+- **No loss of work, only a mood that fades: "Came back from retirement".** Its size *(Claude's)*: 33 points over 12 weeks, the same for everybody. *Test:* at level 5, who needs 12 Morale: −4 at first, −2 after 6 weeks, gone after 12.
+- **They start with the Morale of their old level,** less that mood *(Claude's)*. A newcomer starts at 0 and works at level 1 for a week; they must not.
+- **Thralls can't retire** *(Claude's answer to the designer's question)*: a thrall sent back to the pens keeps who they are and costs nothing there.
+
+## For the builder *(Claude's)*
+
+- Retiring happens at End week, like a dismissal (2197), and can be taken back until then. The avatar never retires.
+- While retired they use nothing: no bed, needs, wage, manpower, no place in events or counts. Their person and all rows that belong to them are kept. **Relations drops a leaver's pairs today; for a retired merc it must keep them.** Cutting contact is then an ordinary leaving.
+- For those who stay it feels as a dismissal does today. A child on the way goes along with the parent, as today.
+- Nobody works in the building, and it has no toggles.
+
+## Still to make
+
+| What | Note |
+|---|---|
+| Its place in the plan of v6 | folder 1, in 2.0: the building (Fort), retire, call back, cut contact (Units), pairs kept (Relations), the mood and the first Morale (Needs), who counts as new (Events), the first date and the return (Records), the screen, the two buttons, the "They're back!" moment (Views) |
+| Balance | on paper: price of the building and its tiers, cheap at tier 1; Prestige held; what tiers 5 and 6 give, with FT-072 |
+| Concepts, one sentence a tier | in E-0648 `tiers.txt`, shown to the designer first ([place-art.md](place-art.md)) |
+| Pictures | the room at tiers 1 to 4, its two woodcuts, its icon, the mood's icon if moods have one |
+| Texts | what the building is; what a merc says when they retire and when they come back |
