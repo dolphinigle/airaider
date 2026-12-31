@@ -55,7 +55,7 @@ public sealed class FormTests
     [Fact]
     public void ALineKeepsWhatGoesIntoIt()
     {
-        Line line = Line.Of("work.full", ("room", Line.Of("kitchen.name")), ("name", "Änn"), ("seats", Amount.Of(2)), ("share", Share.Percent(3)));
+        Line line = Line.Of("work/full", ("room", Line.Of("kitchen.name")), ("name", "Änn"), ("seats", Amount.Of(2)), ("share", Share.Percent(3)));
         Assert.Contains("Änn", Write(line));
         Assert.Equal(line, Read<Line>(Write(line)));
     }

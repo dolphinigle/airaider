@@ -40,5 +40,5 @@ internal sealed class UnitsModule : Module
         change.Tell(new UnitLeft(unit));
     }
 
-    private static Refusal? MustBeHere(Reading reading, Id<Unit> unit) => reading.Row(Units, unit) is null ? Refusal.Because("units.nobody") : null;
+    private static Refusal? MustBeHere(Reading reading, Id<Unit> unit) => reading.Row(Units, unit) is null ? Refusal.Because("units/nobody") : null;
 }

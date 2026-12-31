@@ -72,7 +72,7 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 | **Homes of the retired** | 43 | the fort rooms' size | one drawn, 42 from 6 January (B61, C55's session) | `A/homes` when done; E-0779 | drawing | E-0778 `homes.txt`: zones, and where the figure stands |
 | **Icons of enemy types; carvings of the popups** | 36; 11 | small; 112 wide | done | `R/docs/img/concept-art/enemy-type-icons`, `popup-strips` | a home | none: named by kind |
 | **Goals; treasure chests; papers of a new tier; carved strips; foyers of the reveal** | 55, 2 more with B61; 36; 24; 108, 2 more; 34 | up to 2048 × 2048 | WebP, about 38 MB | `R/docs/img/concept-art/`: `goals`, `lootbox/boxes`, `prestige`, `merc/strips` and `building-strips` and `dialog-strips`, `opening/samples` | a home. Which foyers are final: six (E-0744 `hall/`) | `boxes.json`; `hall.json` |
-| **The interface's own pieces** | not counted | | not drawn yet | | C37 of v6-todo; with it the letter: open envelope, letter paper with its airmail edge, the stamp's frame, the wax heart (4216, 4228) | |
+| **The interface's own pieces** | 18 for the Kit's first part: buttons, tab, field, switch, scroll bar, signs | up to 1471 × 376 | lossless WebP, 0.5 MB | `v6/apps/game/kit`; [E-0783](../../experiments/E-0783-the-interface-s-own-pieces-for-v6-s-kit-one-drawn-button-for/README.md) | later parts of the Kit draw their own (C37); the letter: open envelope, letter paper with its airmail edge, the stamp's frame, the wax heart (4216, 4228) | `pieces.json`: size, and how wide the corners are; between them a frame may be stretched |
 
 **The events still missing *(est.)*:** the tables hold about 33,500 stories, and every one gets a picture of its own in the end (4065): × 607 KB = 20.4 GB. Without one today: 1,790 new stories (C55), 937 older ones, and the rest of the men-only and women-only ones (B25). Drawing stands still until the designer says so.
 
@@ -134,7 +134,7 @@ The build prints this table with every version and stops when a set grew by more
 | Two event versions in place of four | about 9 GB | the picture no longer fits who is in the story, and men or women alone can't be chosen (C27) |
 | The men-only and women-only pictures as a free extra download on Steam | about 9 GB, for those who don't take it | the same, until they take it |
 | WebP at quality 90 | events about 5 GB; every picture set above about 8 GB | against the rule of quality 95 (3726) |
-| WebP at quality 85 | events about 8.5 GB; every picture set above about 14.5 GB | the same; nobody has looked at it yet |
+| WebP at quality 85 | events about 8.5 GB; every picture set above about 14.5 GB | the same; nobody has looked at it yet. 95 stays for now, decided before release (4248, v6-todo C61) |
 | Half the music at home | 0.7 GB | repeats sooner |
 
 **Quality, measured 1 January 2027** (Pillow, method 4, 12 pictures by chance a set, against quality 95; the events from their PNGs, the rest from the WebP files we have): events 75% of the size at 90 and 59% at 85; people's splashes 79 and 60; enemies' splashes 78 and 58; quest rooms 81 and 63; curios and figures about 84 and 70. Likeness of 30 events by VMAF (the best it gives is 97.4): 96.5 at 90, 95.7 at 85, 95.0 at 80. AVIF as alike as WebP 80 to 85 takes about 41% of today's size, but its opening in Godot was not tried. The packer could do it, with the files of quality 95 kept as they are *(Claude's)*.

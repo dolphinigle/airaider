@@ -3,4 +3,8 @@
     <ProjectReference Include="../../simulation/Core/Core.csproj" />
     <ProjectReference Include="../Session/Session.csproj" />
   </ItemGroup>
+  <!-- The tiny made-up game of the core's tests is played here too. -->
+  <ItemGroup>
+    <Compile Include="../../simulation/Core.Tests/World/*.cs" LinkBase="World" />
+  </ItemGroup>
 </Project>

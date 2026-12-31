@@ -150,6 +150,7 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 - **A reference is a `Key<T>`,** so the check before each build finds every dead one by itself, in every table, also in tables made later. **The kind a key points at is declared in the lowest module that must name it,** also when the row and its fields belong to one higher up: Stock's favour names a faction, and so does the Embassy's recipe in Work, though the factions' rows are Factions' *(Claude's)*.
 - **What a building, trait or item can do is a list of abilities in its row,** each a small record a module knows (`Heals`, `Teaches`, `Opens the inventory`). **No name of content stands in code.** A check looks for it.
 - Content is read once at the start and never changes while the game runs.
+- **Three places** *(Claude's)*: `Core` turns files into rows and checks them, without knowing of a disk; `packages/content` reads the folder, holds the words (`Texts`) and says a `Line` in them (`Teller`); `packages/simulation/Modules` is the one list of all modules.
 
 ## 6. Around the simulation
 
@@ -159,6 +160,13 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 | `apps/cli` | reads a command, prints a view | Uses the session only |
 | `apps/game` | `Screen<TView>`: gets a view, draws it, and is called again only when that view is another. `Kit`: the pieces of paper, buttons, cards. `Pictures`: the loader. `Playback`: plays facts (a quest, a fight, the week), sorted by scene and not by time, since it has the whole week before it starts; it also hears each accepted command, for some have a sound and no fact. **Dice for show** (which comment is heard, which greeting) are the app's own, never the game's. The app also takes the painting of the fort at `TierReached` and keeps it beside the save | A screen reads its view and sends commands. It works nothing out |
 | `services/ai` | the server | Knows only the forms of the requests |
+
+**How a session works** *(Claude's, 2.6)*: commands run on the caller's thread; two workers stand beside it, one for slow answers, one for weeks and files. A screen asks `Moment` once a picture: another number, and something may look different.
+- **The week:** `BeginWeek` saves and starts working it out; `Week` is empty until it is there, then the playback shows it; `ArriveHome` makes its end the game. Until then every command and save is refused.
+- **What is saved without asking:** before and after each week, on leaving, and with a command once a minute has passed, so a crash costs a minute. The three starts of weeks besides.
+- **A save opened with other content** is looked through once: a key that leads nowhere refuses it with its name, instead of breaking in the middle.
+- **An error** in a command, a week or an answer is thrown once and leaves the game as it was. `Report` writes down the start of the week and every command since, with the broken one, and `PlayAgain` plays it.
+- **What enters the Profile** the modules say with a `ProfileRule`: this fact, these names.
 
 One step of inheritance is allowed, where a frame calls us back: `Module`, `Screen`. Everything else is put together from parts.
 

@@ -1,6 +1,6 @@
 namespace Misfits.Core.Tests.World;
 
-internal sealed record BuildingDef(string Skill, int Seats, string Makes);
+internal sealed record BuildingDef(Key<BuildingDef> Key, string Skill, int Seats, string Makes) : IRow<BuildingDef>;
 
 internal sealed record Room(Id<Room> Id, Key<BuildingDef> Building, int Tier);
 
@@ -12,7 +12,7 @@ internal sealed record EarnGold(int Pieces) : Command;
 /// <summary>Gets the gold that is missing, then builds: two commands in one.</summary>
 internal sealed record EarnAndBuild(Key<BuildingDef> Building, int Pieces) : Command;
 
-internal sealed class FortModule(IEnumerable<(string Key, BuildingDef Row)> buildings) : Module
+internal sealed class FortModule : Module
 {
     public const int Price = 10;
     private static readonly TablePen<Id<Room>, Room> Pen = new("rooms", 1);
@@ -24,11 +24,11 @@ internal sealed class FortModule(IEnumerable<(string Key, BuildingDef Row)> buil
     {
         to.Part(Rooms);
         to.Part(Gold);
-        to.Content(System.Collections.Immutable.ImmutableSortedDictionary.ToImmutableSortedDictionary(buildings, b => new Key<BuildingDef>(b.Key), b => b.Row));
+        to.Content<BuildingDef>("fort/buildings");
         to.Command<EarnGold>(
-            (_, earn) => earn.Pieces <= 0 ? Refusal.Because("fort.nothing-to-earn") : null,
+            (_, earn) => earn.Pieces <= 0 ? Refusal.Because("fort/nothing-to-earn") : null,
             (change, earn) => Earn(change, earn.Pieces));
-        to.Command<Build>((reading, _) => reading.Of(Gold).Pieces < Price ? Refusal.Because("fort.too-poor") : null, (change, build) =>
+        to.Command<Build>((reading, _) => reading.Of(Gold).Pieces < Price ? Refusal.Because("fort/too-poor") : null, (change, build) =>
         {
             Id<Room> id = change.NewId<Room>();
             change.Set(GoldPen, new(change.Now.Of(Gold).Pieces - Price));
@@ -36,7 +36,7 @@ internal sealed class FortModule(IEnumerable<(string Key, BuildingDef Row)> buil
         });
         to.Together<EarnAndBuild>((_, both) => [new EarnGold(both.Pieces), new Build(both.Building)]);
         to.Command<Demolish>(
-            (reading, demolish) => reading.Row(Rooms, demolish.Room) is null ? Refusal.Because("fort.no-room") : null,
+            (reading, demolish) => reading.Row(Rooms, demolish.Room) is null ? Refusal.Because("fort/no-room") : null,
             (change, demolish) => change.Drop(Pen, demolish.Room));
     }
 

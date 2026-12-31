@@ -11,7 +11,7 @@ public sealed class ChangeTests
     public void ARefusalGivesItsReasonAndChangesNothing()
     {
         GameState before = _game.State;
-        Assert.Equal(Refusal.Because("work.no-skill", ("skill", "smithing")), _game.Do(new GiveJob(Game.Ann, Game.Smithy)).Refused);
+        Assert.Equal(Refusal.Because("work/no-skill", ("skill", "smithing")), _game.Do(new GiveJob(Game.Ann, Game.Smithy)).Refused);
         Assert.Same(before, _game.State);
     }
 
@@ -19,7 +19,7 @@ public sealed class ChangeTests
     public void AHigherSystemCanForbidALowerOnesCommand()
     {
         _game.Must(new GiveJob(Game.Ann, Game.Kitchen));
-        Assert.Equal("work.still-used", _game.Do(new Demolish(Game.Kitchen)).Refused?.Why.Key);
+        Assert.Equal("work/still-used", _game.Do(new Demolish(Game.Kitchen)).Refused?.Why.Key);
         _game.Must(new Dismiss(Game.Ann));
         _game.Must(new Demolish(Game.Kitchen));
     }
@@ -49,7 +49,7 @@ public sealed class ChangeTests
     {
         Assert.Equal(
             [new(new Dismiss(Game.Ann), Cost.Nothing, null), new(new GiveJob(Game.Ann, Game.Kitchen), Cost.Nothing, null),
-                new(new GiveJob(Game.Ann, Game.Smithy), Cost.Nothing, Refusal.Because("work.no-skill", ("skill", "smithing")))],
+                new(new GiveJob(Game.Ann, Game.Smithy), Cost.Nothing, Refusal.Because("work/no-skill", ("skill", "smithing")))],
             _game.Reading.Choices(Game.Ann));
     }
 
@@ -57,9 +57,9 @@ public sealed class ChangeTests
     public void TwoCommandsInOneHappenBothOrNeither()
     {
         GameState poor = _game.State;
-        Assert.Equal("fort.too-poor", _game.Do(new Build(Game.KitchenDef)).Refused?.Why.Key);
-        Assert.Equal("fort.too-poor", _game.Do(new EarnAndBuild(Game.KitchenDef, FortModule.Price - 1)).Refused?.Why.Key);
-        Assert.Equal("fort.nothing-to-earn", _game.Do(new EarnAndBuild(Game.KitchenDef, 0)).Refused?.Why.Key);
+        Assert.Equal("fort/too-poor", _game.Do(new Build(Game.KitchenDef)).Refused?.Why.Key);
+        Assert.Equal("fort/too-poor", _game.Do(new EarnAndBuild(Game.KitchenDef, FortModule.Price - 1)).Refused?.Why.Key);
+        Assert.Equal("fort/nothing-to-earn", _game.Do(new EarnAndBuild(Game.KitchenDef, 0)).Refused?.Why.Key);
         Assert.Same(poor, _game.State);
         _game.Must(new EarnAndBuild(Game.KitchenDef, FortModule.Price));
         Assert.Equal(3, _game.Reading.Of(FortModule.Rooms).Count);

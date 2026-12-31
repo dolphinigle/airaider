@@ -103,6 +103,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C32 | **Terms and a privacy policy,** for the accounts and the AI credit | the same |
 | C33 | **Other people play it** before it is sold | the same |
 | C44 | **Versions and version numbers, in place before the first build goes on Steam** | the designer, FT-177. *Claude's reading:* every build has its own number, shown in the game and named in every crash report; every save says which version made it, and an older save still opens after an update ([D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md), "Saving, updates and release checks") |
+| C61 | **Before release, decide: do the pictures stay at WebP quality 95, or go down to 90 or 85?** The game is about 42.6 GB at 95 (events 20.4), about 34 at 90, about 28 at 85 | the designer, pt 4248: 95 is fine for now. First a page with the same pictures at 95, 90 and 85 side by side. Done while packing, nothing drawn again: [v6-media.md](design/v6-media.md), "Quality, measured" |
 
 ### After Early Access
 

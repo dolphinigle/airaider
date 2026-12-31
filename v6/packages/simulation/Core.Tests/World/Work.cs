@@ -43,15 +43,15 @@ internal sealed class WorkModule : Module
         to.Command<GiveJob>(CanWork, (change, give) => change.Put(Pen, give.Unit, new(give.Unit, give.Room)));
         to.Offer<Id<Unit>>((reading, unit) => reading.Of(FortModule.Rooms).Keys.Select(room => new GiveJob(unit, room)));
         to.Hear<UnitLeft>((change, left) => change.Drop(Pen, left.Unit));
-        to.Forbid<Demolish>((reading, demolish) => reading.At(ByRoom, demolish.Room).Count > 0 ? Refusal.Because("work.still-used") : null);
+        to.Forbid<Demolish>((reading, demolish) => reading.At(ByRoom, demolish.Room).Count > 0 ? Refusal.Because("work/still-used") : null);
     }
 
     private static Refusal? CanWork(Reading reading, GiveJob give)
     {
-        if (reading.Row(UnitsModule.Units, give.Unit) is not { } unit || reading.Row(FortModule.Rooms, give.Room) is not { } room) return Refusal.Because("work.gone");
+        if (reading.Row(UnitsModule.Units, give.Unit) is not { } unit || reading.Row(FortModule.Rooms, give.Room) is not { } room) return Refusal.Because("work/gone");
         BuildingDef building = reading.Def(room.Building);
-        if (!unit.Skills.ContainsKey(building.Skill)) return Refusal.Because("work.no-skill", ("skill", building.Skill));
-        return reading.At(ByRoom, give.Room).Count >= building.Seats ? Refusal.Because("work.full") : null;
+        if (!unit.Skills.ContainsKey(building.Skill)) return Refusal.Because("work/no-skill", ("skill", building.Skill));
+        return reading.At(ByRoom, give.Room).Count >= building.Seats ? Refusal.Because("work/full") : null;
     }
 
     private sealed record Extra(int Each);

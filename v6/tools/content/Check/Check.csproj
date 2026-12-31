@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../packages/simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../../packages/simulation/Modules/Modules.csproj" />
+    <ProjectReference Include="../../../packages/content/Content/Content.csproj" />
+  </ItemGroup>
+</Project>
