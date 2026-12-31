@@ -35,12 +35,14 @@ def read(k):
         done = {json.loads(l)['id'] for l in open(out)} if os.path.exists(out) else set(); L = sorted(i for i in S if i not in done); random.Random(int(k) * 10 + turn).shuffle(L); B = [L[j:j + 100] for j in range(0, len(L), 100)]; print(len(L), 'stories', len(B), 'batches', flush=True)
         if not L: break
         with cf.ThreadPoolExecutor(5) as p: list(p.map(one, B))
+PLACE = re.compile(r'torture|whipping|discipline', re.I)  # point 4059
 def why(i, x):  # the designer's rules, one read
     e = S[i][0]; k = wh(e, 'kind'); cr = {w['u'] for w in e.get('when') or [] if w.get('is') == 'cruel' and w.get('u')}; f = []
     if x['how'] in ('mild', 'harsh') and x['by'] == 'merc' and not any(k.get(u) != 'thrall' for u in cr): f.append('merc')
     if x['how'] == 'harsh' and (x['who'] == 'woman' or x['helpless']): f.append('woman or helpless')
     if x['brand'] == 'done': f.append('brand')
     if x['eww'] and x['how'] in ('mild', 'harsh'): f.append('eww')
+    if x['how'] in ('mild', 'harsh') and x['by'] in ('merc', 'guard') and not cr and not PLACE.search(f"{e['thing']} {e.get('needs')} {e['row']}"): f.append('no reason')
     return f
 def join():
     A, B = ({x['id']: x for x in map(json.loads, open(f'raw/cruel/all{k}.jsonl'))} for k in '12'); C = collections.Counter; R = {}
