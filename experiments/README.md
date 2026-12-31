@@ -653,4 +653,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0775](E-0775-the-name-of-the-music-the-fight-bars-and-a-person-s-memories/) | the name of the music, the fight bars and a person's memories for v6, drawn over the concept art | research | done | "Accepted: the place of the music name, the fight bars, and memories with their page; the whole feature is docs/design/memories.md" | 2026-12-31 |
 | [E-0776](E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/) | "Inside the Holiday Room and the Mail Room: their screens as a mock, their goals, and the building tree with both" | lab | running |  | 2026-12-31 |
 | [E-0777](E-0777-one-screen-for-every-list-of-people-in-v6-cards-or-rows-a-ca/) | One screen for every list of people in v6: cards or rows, a card of its own kind for mercs, thralls, captives and the retired | lab | running |  | 2026-12-31 |
+| [E-0778](E-0778-the-epilogue-of-a-retired-merc-the-new-jobs-the-homes-and-wh/) | "The epilogue of a retired merc: the new jobs, the homes and what is written" | research | running |  | 2026-12-31 |
 <!-- index:end -->

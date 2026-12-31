@@ -1,0 +1,32 @@
+---
+id: E-0778
+title: "The epilogue of a retired merc: the new jobs, the homes and what is written"
+date: 2026-12-31
+status: running           # planned | running | done | abandoned
+type: research                 # sim | playtest | lab | judge | research
+question: Which new jobs and which homes can a retired merc get, and what has to be written so that everybody has a good letter without AI?
+verdict:
+decisions: [D-1103]       # points 4171 to 4181
+commit:
+---
+
+## Question
+
+The designer wants the homes and jobs settled first, since every home costs two pictures and every text is written from them. Their word settles it.
+
+## Setup
+
+- `jobs.txt`, `homes.txt`: the two lists, the source. Change them here only.
+- `sources.txt`: which name in the lists each of our jobs comes from, and what became of the 269 jobs of the unit table.
+- `python3 build.py`: checks (every home has a job, every skill has jobs at both levels, every source exists), writes both lists into [epilogue.md](../../docs/design/epilogue.md) and the page's data. `build.py check` only checks.
+- `page/index.html`; `../E-0674-*/heavy.sh node look.mjs` (overflow, errors, pictures), then `python3 check.py` (Haiku looks). To put it online: copy to `raw/page/`, then `publish_files`.
+
+Page: https://claude.ai/artifact/GVKWLFLFSLYjczu3BtQpkU (slug `7d6d4f5d-33f5-48eb-9155-3518fbcf84fd`).
+
+## Result
+
+262 jobs, 53 homes. 77 jobs have the same name in the unit table's 269, 127 in the 3,066 job names of the background stories (E-0761), 53 are one of either under a plainer or grander name, 5 are new (retiree, rich idler, mine owner, shipowner, magic teacher). Of the 269, 77 are in by name, 110 are merged into one of ours, 82 are left out, most of them fighters. Fewest jobs for a skill: 6 (Ranged under 15).
+
+## Next
+
+The designer's changes to the two lists. Then the plan in [epilogue.md](../../docs/design/epilogue.md), "The plan": nothing is written before their go.
