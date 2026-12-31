@@ -1,0 +1,142 @@
+[
+ {
+  "id": "dragonkin-woman/thrall-blood-3",
+  "who": "Dragonkin woman, slim and firmly toned, deep brown skin, rough white jaw-length hair, raked iron-grey horns with one snapped tip, spiked grey tail",
+  "idle": "She leans hard forward against the taut chain at her back, one fang bared in defiance.",
+  "sad": "She squats and scratches a mountain skyline into the dirt with one finger, homesick.",
+  "leisure": "She sits cross-legged, whistling through a grass blade held between her thumbs, eyes peacefully closed.",
+  "rest": "She sleeps sitting upright, her chain wrapped round one raised fist, still frowning.",
+  "talk": "She flicks her broken collar chain at someone off to the right, chin high, refusing.",
+  "angry": "She bites down on her own iron wrist cuff, tail lashing, furious.",
+  "surprised": "She is jerked backward by her chain, boots skidding, arms flying forward, eyes wide.",
+  "torn": "one long sleeve ripped open, the skirt's side and the hose in tatters",
+  "celebrate": "She stands on her heaped chain, one fist raised high, grinning fiercely.",
+  "a": "She bends low at a narrow storeroom door, both hands gripping a glowing crimson thorn vine, scowling.",
+  "b": "She leans back at the narrow storeroom door, both hands hauling the glowing crimson thorn vine high, scowling.",
+  "other": "",
+  "windup": "She coils away to the left, a glowing crimson thorn vine drawn high behind her, glaring.",
+  "attack": "She lunges far to the right, whipping the crimson thorn vine low across the ground, fang bared.",
+  "carry": "Long iron chain dragging from her back",
+  "swing": "both",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "lash",
+    "touches": "",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "rope pulled tight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "flute or pipes"
+  }
+ },
+ {
+  "id": "dragonkin-woman/thrall-animal-companion-3",
+  "who": "Dragonkin woman, tall and willowy, porcelain skin, high loose coils of black hair with wine-red ends, curved black horns, crested violet tail, black-maned lion",
+  "idle": "She lifts her empty tin bowl high beside her solemn seated lion, nobly suffering.",
+  "sad": "She sinks into her spread skirts, the back of one wrist against her brow, weeping.",
+  "leisure": "She rehearses a graceful faint, peeking at her reflection in the tin bowl, quite pleased.",
+  "rest": "She naps sitting against her lying lion, its black mane drawn over her like a blanket.",
+  "talk": "She holds up her lion's paw, counting her sorrows on its claws for someone off right.",
+  "angry": "She turns her back with her nose high, deeply wounded, while her lion snarls.",
+  "surprised": "She swoons backward across her startled lion, one arm flung out, mouth wide open.",
+  "torn": "the long skirt in tatters to the thigh, both lace sleeves in shreds",
+  "celebrate": "She flings both torn lace sleeves high, head thrown back, weeping happily.",
+  "a": "She sings softly behind a small stand of candles, hands clasped to her chest, the flames low.",
+  "b": "She sings out behind the small stand of candles, arms flung wide, the flames leaping tall.",
+  "other": "",
+  "windup": "She twists away to the left, tin bowl drawn back high, her lion crouched to spring.",
+  "attack": "She swings the tin bowl far out to the right, wailing, her lion lunging beside her.",
+  "carry": "Tin bowl on right hip, left hand on lion's mane",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "fire flares up",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-woman/thrall-melee-unorthodox-3",
+  "who": "Dragonkin woman, curvy hourglass build, golden olive skin, long sleek rose-gold hair parted deep on one side, polished dark red horns, smooth red tail",
+  "idle": "She chalks the tip of her upright cue, one brow raised, smiling slowly at the viewer.",
+  "sad": "She squats and rolls one lone billiard ball under a fingertip, gazing down wistfully.",
+  "leisure": "She walks a billiard ball across the knuckles of one outstretched hand, quietly amused.",
+  "rest": "She dozes sitting, her cheek on a billiard ball atop her drawn-up knees, smiling faintly.",
+  "talk": "She walks two fingers up her upright cue, sweetly bargaining with someone off to the right.",
+  "angry": "She grinds blue chalk to dust in her raised fist, staring coldly, her smile gone.",
+  "surprised": "She clutches her slipping satin dress to her chest, blushing, as her cue clatters away.",
+  "torn": "the long sleeve torn off, the skirt ripped high along one thigh",
+  "celebrate": "She strums her cue like a lute, hips swaying, laughing with a wink.",
+  "a": "She blows a kiss with her left hand, cue held back low in her right, as the fighter charges.",
+  "b": "Her left hand still at the kiss, she sweeps the cue low with her right, and the fighter tumbles headlong.",
+  "other": "fighter",
+  "windup": "She coils back to the left, cue drawn high past her cheek, one eye narrowed in aim.",
+  "attack": "She lunges low to the right, driving the cue straight out like a break shot, smirking.",
+  "carry": "Cue across both shoulders, wrists draped over it",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "stumble and fall",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-woman/thrall-ranged-unorthodox-3",
+  "who": "Dragonkin woman, voluptuous with wide hips, light brown skin, one thick waist-length dark green braid, short brown horns, plated bronze-green tail, chained manacles",
+  "idle": "She bows her head over her upright air gun, a lit candle beside her, quietly sorrowful.",
+  "sad": "She kneels with her forehead resting on her manacled fists, eyes shut in remorse.",
+  "leisure": "She gently guides a moth away from her candle flame with one cupped hand, smiling faintly.",
+  "rest": "She sits winding a soft rag beneath one manacle, shoulders slumped, tired and patient.",
+  "talk": "She offers her air gun flat on both palms to someone off right, head humbly bowed.",
+  "angry": "She wrenches the copper air gun apart into two pieces, jaw clenched, disgusted with it.",
+  "surprised": "She drops to one knee, curling round her lit candle to shield it, eyes stricken.",
+  "torn": "one long sleeve and the shawl collar ripped, the gown split to the thigh",
+  "celebrate": "She lifts her lit candle high in both hands, face raised at last, softly smiling.",
+  "a": "She leans into her levelled copper air gun, aiming at a lit candle on a thin stand, solemn.",
+  "b": "She rocks back, the copper air gun kicked up high, the candle on the thin stand smoking, solemn.",
+  "other": "",
+  "windup": "She coils away to the left, the copper air gun hugged upright in both hands, eyes lowered.",
+  "attack": "She rams the air gun's copper butt backward, far out to the right, eyes lowered in sorrow.",
+  "carry": "Air gun on right shoulder, lit candle in left hand",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "steam or air puffs out",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

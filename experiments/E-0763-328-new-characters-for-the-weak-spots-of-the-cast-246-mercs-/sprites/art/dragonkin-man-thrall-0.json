@@ -1,0 +1,178 @@
+[
+ {
+  "id": "dragonkin-man/thrall-holy-3",
+  "who": "Dragonkin man, athletic and narrow-waisted, glossy cobalt-blue scales, apricot belly plates, raked-back horns, long silver hair tied low, silver-tufted tail, cuffed wrists",
+  "idle": "He slides one golden bead across his abacus with a claw tip, smiling pleasantly.",
+  "sad": "He kneels and tilts his abacus, watching every golden bead slide back, shoulders sinking.",
+  "leisure": "He sits folding a tiny paper bird from a receipt, tongue tip out, quietly pleased.",
+  "rest": "He kneels back on his heels, sipping soup from a bowl in both cuffed hands.",
+  "talk": "He leans forward courteously, offering one glowing bead between finger and thumb.",
+  "angry": "He sweeps every bead of his abacus aside with one hard stroke, coldly unsmiling.",
+  "surprised": "He reels back on one foot, clutching the abacus to his ripped waistcoat, golden beads scattering.",
+  "torn": "waistcoat ripped open down one side, one trouser leg torn to the thigh",
+  "celebrate": "He bows low with cuffed hands folded, golden beads circling his horns, smiling slyly.",
+  "a": "He leans back, both cuffed hands raised in blessing over a coin and abacus on a small chest.",
+  "b": "He leans in, both cuffed hands flicking a bead across the abacus beside the coin, smiling.",
+  "other": "",
+  "windup": "He coils back to the left, abacus drawn high over his shoulder in both hands, eyes narrowed.",
+  "attack": "He lunges far right, snapping the abacus forward in both hands, golden beads shooting out.",
+  "carry": "Abacus tucked under left arm, cuffed hands folded",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "swarm",
+    "touches": "",
+    "along": [
+     "wood"
+    ],
+    "loud": "normal"
+   },
+   "work": "small piece clicks into place",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-man/thrall-polearm-3",
+  "who": "Dragonkin man, heavy and round-bellied with big shoulders, matt burnt-orange scales, charcoal jaw, black horns with one snapped tip, thick ridged tail, roped wrists",
+  "idle": "He holds his bardiche slanted across his belly while two pigeons squabble on the shaft, unmoved.",
+  "sad": "He squats, holding out crumbs on both roped palms to nobody, his head hanging.",
+  "leisure": "He sits hunched over a tiny paper pigeon, folding its wing with thick fingers, absorbed.",
+  "rest": "He sits slumped, elbows propped on his round belly, chewing a stale crust, half asleep.",
+  "talk": "He lifts one roped hand halfway in a tired wave, already letting it droop.",
+  "angry": "He winds the slack wrist rope tight round one fist, horns lowered, staring dead level.",
+  "surprised": "He stumbles back, belly out, wrist rope tangled in his ripped robe, chin folds bunched.",
+  "torn": "robe ripped open over chest and belly, one long sleeve hanging off",
+  "celebrate": "He lifts one flapping pigeon overhead in both roped hands with a tired little nod.",
+  "a": "He raises the level bardiche overhead like a gate bar, weary, as the challenger crouches to dash under.",
+  "b": "He drops the level bardiche to his waist, weary, and the challenger reels back, arms flung up.",
+  "other": "challenger",
+  "windup": "He leans far back to the left, bardiche hoisted upright over his shoulder in both hands, weary.",
+  "attack": "He falls forward belly-first to the right, the bardiche chopping down at full reach.",
+  "carry": "Bardiche on right shoulder, both roped hands holding it",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-man/thrall-lightning-3",
+  "who": "Dragonkin man, towering and massively muscled, glossy deep-teal scales, cream jaw, smooth raked-back horns, thick smooth tail, raspberry doublet with butter-yellow shoulder puffs",
+  "idle": "He stands wide as a door, the great key held crosswise over his chest, chin proudly high.",
+  "sad": "He sits polishing his dull, sparkless key with one darned sleeve, head bowed low.",
+  "leisure": "He squats before a small doll's house, swinging its tiny door with one claw, delighted.",
+  "rest": "He sits back against a narrow door, soaking his swollen feet in a small tub, contented.",
+  "talk": "He announces a guest, chest out, one arm sweeping grandly aside, the key upright at his shoulder.",
+  "angry": "He rams his key sideways like a door bolt, snout lowered, glaring.",
+  "surprised": "He jolts back as his doublet hooks burst, holding the key over his torn hose, jaw dropped.",
+  "torn": "doublet burst open over the chest, one shoulder puff hanging, hose torn at the thighs",
+  "celebrate": "He polishes his doublet hooks with one sleeve, chest swelling, tail raised high, beaming.",
+  "a": "He grips the key stuck in a small dull crystal on a stand, elbows high, leaning back.",
+  "b": "He leans in and wrenches the key round in the small crystal, now shining, elbows low, proud.",
+  "other": "",
+  "windup": "He coils back to the left, the crackling key raised high behind him, glaring.",
+  "attack": "He lunges far right, ramming the key forward and twisting it, lightning bursting from its teeth.",
+  "carry": "Key upright in right hand like a mace",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "burst",
+    "touches": "",
+    "along": [
+     "metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-man/thrall-draconic-3",
+  "who": "Dragonkin man, towering and massively muscled, matt black-green scales, bone-grey chest, sabre-curved pale-tipped horns, spiked tail, ash-lilac loincloth, iron collar and ankle fetters",
+  "idle": "He stands motionless, one palm resting on the skull of his skeletal dragon sitting close, staring far away.",
+  "sad": "He sits hunched inside the ribs of his curled skeletal dragon, his back turned to us.",
+  "leisure": "He sits cross-legged, fitting tiny bird bones together into a wing, eyes softened.",
+  "rest": "He sits on his heels, pouring rainwater from a bowl over his soil-stained arm, calm.",
+  "talk": "He raises one flat palm in refusal, face blank, while his skeletal dragon opens its jaw beside him.",
+  "angry": "He rises slowly from a crouch, fetter chain taut, both fists closing, silver eyes narrowed.",
+  "surprised": "He staggers in his torn loincloth, his skeletal dragon's wing curving round to shield him.",
+  "torn": "loincloth hem in tatters, arm wrap hanging in ribbons, hips covered",
+  "celebrate": "He bends and presses his forehead to his skeletal dragon's bony snout, eyes closed, tender.",
+  "a": "He kneels at a small mossy gravestone, scrub brush pushed up to its top, arm stretched, solemn.",
+  "b": "He kneels at the small mossy gravestone, scrub brush dragged down to its foot, back bent, solemn.",
+  "other": "",
+  "windup": "He coils back to the left, right arm drawn high, his skeletal dragon crouched tight behind him.",
+  "attack": "He sweeps his right arm out to the right, his skeletal dragon lunging past him, jaws wide.",
+  "carry": "Scrub brush in right hand, left on dragon's neck",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "bite",
+    "touches": "bone",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "dry brushing or sweeping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-man/thrall-magic-unorthodox-3",
+  "who": "Dragonkin man, athletic and narrow-waisted, glossy coral-red scales, pale lemon belly plates, slim low-lying horns, finned coral tail, ruffled pale-violet satin shirt, large spiral seashell",
+  "idle": "He smothers his ringing seashell under his ruffled collar with both arms, smiling sweetly, eyes sideways.",
+  "sad": "He hunches on his heels round his dull seashell, shaking it beside his head, forlornly hopeful.",
+  "leisure": "He peeps through the keyhole in a big biscuit while nibbling its edge, thrilled.",
+  "rest": "He sits on a low stool, soaking his sore feet in his big upturned seashell, blissful.",
+  "talk": "He leans in on tiptoe, holding out his seashell's opening for a listener, simpering.",
+  "angry": "He hisses at his seashell and jams his thumb into its opening, horns ducked low.",
+  "surprised": "He shrinks on one leg behind his raised seashell, satin shirt in ribbons, gulping.",
+  "torn": "satin shirt in ribbons across the chest, one breeches leg ripped to the thigh",
+  "celebrate": "He dances on tiptoe, seashell held high with music ringing out of it, tail curling, gleeful.",
+  "a": "He leans back from a small seashell on a stool, a cork raised high in one hand, whispering.",
+  "b": "He leans down hard, pressing the cork into the small seashell on the stool, smug.",
+  "other": "",
+  "windup": "He coils back to the left, seashell hugged high at his shoulder, one hand covering its mouth.",
+  "attack": "He lunges far right, thrusting out the uncovered seashell in both hands, huge sound waves blasting from it.",
+  "carry": "Seashell hugged to belly, right hand muffling it",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "ring",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cork squeaks in tight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "id": "westerner-woman/thrall-lightning-3",
+  "who": "Roman woman, curvy hourglass build, dark brown curls piled in a melon headscarf, long striped wool coat, great copper hoop crackling with lightning",
+  "idle": "She twirls the crackling copper hoop round her waist, singing happily with her arms out wide.",
+  "sad": "She sits hugging her headscarf to her cheek, humming softly, the dark hoop leaning on her.",
+  "leisure": "She sits plucking a small copper ring like a harp, smiling dreamily at the sound.",
+  "rest": "She dozes sitting inside her upright hoop, back against one side, boots up on the other.",
+  "talk": "She leans out through her upright hoop, chatting warmly to somebody off to the right.",
+  "angry": "She grips the hoop before her like a ship's wheel, shouting, lightning spitting outward.",
+  "surprised": "She tumbles headlong through her own hoop, curls flying, startled and giggling.",
+  "torn": "one coat sleeve ripped off, coat hem in tatters, dress split up one thigh",
+  "celebrate": "She skips through her great hoop like a jump rope, knees high, laughing.",
+  "a": "She reaches up to the top of a small copper hoop on its stand, singing, its lamp dim.",
+  "b": "She sweeps her hand down the small copper hoop on its stand, singing, its lamp bright.",
+  "other": "",
+  "windup": "She leans far back to the left, the great hoop raised high in both hands, grinning bravely.",
+  "attack": "She lunges far to the right, slamming the great hoop down flat with both hands, singing out.",
+  "carry": "Copper hoop slung over the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "lute or harp"
+  }
+ },
+ {
+  "id": "westerner-woman/thrall-melee-unorthodox-3",
+  "who": "European woman, voluptuous bombshell build, matted copper-red hair hacked at the shoulders, grey sharkskin cuirass, iron collar chained to both wrists, small rusty anchor",
+  "idle": "She crouches on top of her iron anchor, tearing at a mutton leg and glaring at the viewer.",
+  "sad": "She squats with her arms round her upright anchor, glumly gnawing a bare bone.",
+  "leisure": "She squats and cracks a big crab claw between her teeth, grinning.",
+  "rest": "She snores slumped belly-down over her upright anchor, a mutton bone dangling from one fist.",
+  "talk": "She leans in growling at somebody off to the right, her neck chain clenched between her teeth.",
+  "angry": "She crouches low and pounds the ground with both chained fists, spitting with rage.",
+  "surprised": "She lands on all fours, back arched like a cat, snarling in shock.",
+  "torn": "cuirass lacing burst at the belly, shoulder guard split, breeches shredded to the thigh",
+  "celebrate": "She stands astride her planted anchor, chest out, howling at the sky in triumph.",
+  "a": "She leans over a small plank barricade, her anchor hooked on its top in both fists, snarling.",
+  "b": "She throws her weight back, wrenching the small plank barricade down with the hooked anchor, snarling.",
+  "other": "",
+  "windup": "She twists far to the left, hauling the anchor back upright in both fists, teeth bared.",
+  "attack": "She lunges far to the right, swinging the anchor from the hip with both fists, roaring.",
+  "carry": "Anchor dragged along behind her by both fists",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "wood breaks",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-woman/thrall-holy-3",
+  "who": "European woman, tall willowy build, honey-gold braided crown, sleeveless mulberry livery coat to the knee, iron chain round both shoulders, heavy bronze handbell",
+  "idle": "She stands very straight, slowly polishing her handbell's rim with her thumb, smiling politely at the viewer.",
+  "sad": "She bows over her dull handbell, breathing on it and searching for her reflection.",
+  "leisure": "She watches a coin spin on top of her upturned handbell, quietly amused.",
+  "rest": "She sits slumped on a low stool, rubbing her shoulder under the chain, the handbell between her feet.",
+  "talk": "She tilts her head and raises one finger for silence, smiling politely, her handbell held low.",
+  "angry": "She points the mouth of her handbell straight out at arm's length, cold and unblinking.",
+  "surprised": "She reels back on one heel, hugging the handbell tight, her calm gone.",
+  "torn": "livery coat ripped open at the waist, its skirt in ribbons, one hose leg torn",
+  "celebrate": "She sinks into a deep curtsy, ringing her handbell high above her head, smiling sweetly.",
+  "a": "She stretches up tall, both hands high on the rope of a small shrine bell, praying solemnly.",
+  "b": "She bends low, both hands pulling down the rope of the small shrine bell, praying solemnly.",
+  "other": "",
+  "windup": "She turns calmly away to the left, the handbell drawn back high across her body, smiling.",
+  "attack": "She steps far to the right, striking backhanded with the heavy handbell at full reach, smiling politely.",
+  "carry": "Handbell mouth-down in right hand, left behind back",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "great bell or gong",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

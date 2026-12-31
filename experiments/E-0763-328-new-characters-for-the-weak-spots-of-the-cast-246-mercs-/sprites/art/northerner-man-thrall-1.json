@@ -1,0 +1,140 @@
+[
+ {
+  "id": "northerner-man/thrall-two-handed-graceful-3",
+  "who": "A pale Slavic man, athletic and hard-muscled, long loose auburn hair over half his face, open charcoal tunic, iron collar, short-chained wrist manacles, slender glaive.",
+  "idle": "He leans on his upright glaive, biting the cord of his silver ring, glaring sideways.",
+  "sad": "He crouches and draws a small manor house in the dust with one fingertip.",
+  "leisure": "He engraves a crest on a silver spoon held close, smirking with bitter pride.",
+  "rest": "He slumps on a low stool, cooling his chafed wrists against his glaive's blade, eyes closed.",
+  "talk": "He thrusts both manacled wrists forward, chain dangling, accusing someone with a burning stare.",
+  "angry": "He gouges a name into his upright glaive's shaft with a nail, lips pressed white.",
+  "surprised": "He drops to one knee, tunic chains snapping, hair flying, insulted and shocked.",
+  "torn": "the tunic ripped off one shoulder and down the side, one trouser leg torn open",
+  "celebrate": "He holds his silver ring high in both chained hands, chin up, fiercely proud.",
+  "a": "He hooks his glaive low behind the challenger's ankle, and the challenger wobbles, arms flung wide.",
+  "b": "He yanks his glaive up high, and the challenger topples backwards, feet in the air.",
+  "other": "challenger",
+  "windup": "He coils back to the left, glaive raised high over his shoulder in both hands, seething.",
+  "attack": "He lunges far right, slashing the glaive down to ankle height with both hands, glaring.",
+  "carry": "Glaive held low in both chained hands",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "stumble and fall",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/thrall-natural-weapons-3",
+  "who": "A thin, wiry Nordic man in his thirties, narrow shoulders, long limbs, sleek jaw-length pale-gold hair, primrose shirt tied at the waist, apricot neckcloth, bare feet.",
+  "idle": "He nibbles his chicken leg, shoulders hunched around it, glancing slyly sideways.",
+  "sad": "He sits hunched, turning a bare chicken bone in limp fingers, staring at it miserably.",
+  "leisure": "He presses his ear to a cup against a narrow wooden post, smirking on tiptoe.",
+  "rest": "He sits with one foot pulled up high, blowing on his sore toes and wincing.",
+  "talk": "He bows forward, smoothing an invisible lapel with dainty fingers, smiling far too sweetly.",
+  "angry": "He shrieks through hands cupped like claws, bent forward, his neckcloth blown out sideways.",
+  "surprised": "He drops to all fours, back arched like a scared cat, hair bristling.",
+  "torn": "the shirt ripped open down the back and one sleeve, one breeches leg in tatters",
+  "celebrate": "He pulls his shirt collar open and catches a falling coin in it, grinning greedily.",
+  "a": "He dangles a full mug high out of reach, smiling slyly, while the drinker stretches for it.",
+  "b": "He lowers the full mug and leans his ear in, while the drinker whispers behind one hand.",
+  "other": "drinker",
+  "windup": "He rears back to the left, both clawed hands raised high, drawing a huge breath.",
+  "attack": "He pounces far right, shrieking wide-mouthed and raking down with both clawed hands.",
+  "carry": "Chicken leg hidden behind back, left hand",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "claw",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "liquid sloshing",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/thrall-dark-3",
+  "who": "A fair-skinned Nordic man, athletic and strong-shouldered, dark-ash high ponytail, short ash beard, dented pewter half-plate missing one shoulder guard, white half cape, smoking black gauntlet.",
+  "idle": "He stands tall, holding his ring of iron keys over his heart, chin proudly high.",
+  "sad": "He stands with bowed head, watching a small ring of darkness shrink around his feet.",
+  "leisure": "He taps a slow tune on iron keys hanging from a small wooden frame, smiling faintly.",
+  "rest": "He kneels on one knee, wiping his sweaty brow with his half cape, worn out.",
+  "talk": "He lays his bare hand flat on his breastplate, swearing an oath with a level gaze.",
+  "angry": "He stands behind a line of darkness on the ground, pointing down at it, staring coldly.",
+  "surprised": "He skids back on one knee, hair flying loose, eyes wide, chin still up.",
+  "torn": "the breastplate split open across the chest, the half cape in shreds, one sleeve torn away",
+  "celebrate": "He thrusts his black gauntlet skyward, a ring of darkness circling the fist, smiling proudly.",
+  "a": "He holds a glowing charm up high on its cord above a small pool of darkness, watching calmly.",
+  "b": "He leans down and dips the glowing charm on its cord into the small pool of darkness.",
+  "other": "",
+  "windup": "He twists back to the left, a blade of darkness held upright behind him in one hand.",
+  "attack": "He lunges far right, slicing the blade of darkness upward at full stretch, calm and stern.",
+  "carry": "Iron keys muffled in the black gauntlet",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "cut",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "spell humming",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "metal clinking"
+  }
+ },
+ {
+  "id": "northerner-man/thrall-spirit-unorthodox-3",
+  "who": "A towering, massively muscled Slavic man, one thick wheat-brown braid, short full beard, ochre sackcloth jacket with padded violet-grey shoulder, iron wrist cuffs, bare feet, oak coffin lid.",
+  "idle": "He stands behind his upright coffin lid, both hands folded on top, patient and steady.",
+  "sad": "He sits with his head bowed low while a pale ghost hand strokes his hair.",
+  "leisure": "He shapes a tiny horse from black bread between his huge fingers, eyes creasing softly.",
+  "rest": "He sits against his upright coffin lid, dunking black bread in a tin bowl, sleepy.",
+  "talk": "He bends to his upright coffin lid and knocks on it softly, speaking gravely.",
+  "angry": "He slams the coffin lid upright on the ground and looms behind it, jaw locked.",
+  "surprised": "He skids backwards, bracing behind his tilted coffin lid, braid flying, brows raised.",
+  "torn": "both jacket sleeves torn off, the jacket front ripped open, one trouser leg in rags",
+  "celebrate": "He lifts the coffin lid high overhead, pale ghost hands waving around it, smiling quietly.",
+  "a": "He stands behind a small low bier, holding a white shroud up high in both hands, solemn.",
+  "b": "He bows low behind the small bier, laying the white shroud flat over it with both hands.",
+  "other": "",
+  "windup": "He leans far back to the left, hauling the coffin lid upright against his shoulder, jaw set.",
+  "attack": "He rams the coffin lid far right with both hands, pale ghost hands pushing beside his.",
+  "carry": "Coffin lid on the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "cloth rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

@@ -1,0 +1,144 @@
+[
+ {
+  "id": "southerner-man/draconic-5",
+  "who": "Beach Islander man, athletic and tanned, dark hair combed hard to one side, spiked black cropped jacket, bare abs, red-striped spiny reef dragon",
+  "idle": "He plucks the tip of one of his dragon's fanned spines, looking coldly down his nose.",
+  "sad": "He sits back to back with his dragon, chin sunk on his chest, lonely.",
+  "leisure": "He paints his dragon's claws lime with a tiny brush, glancing warily over his shoulder.",
+  "rest": "He sits cross-legged, chewing dried squid while his dragon tugs at the other end.",
+  "talk": "He flicks an insult off his fingertips with a sneer, his dragon yawning beside him.",
+  "angry": "He spits sideways and yanks his collar buckle tighter, glaring, his dragon bristling beside him.",
+  "surprised": "He shoves his dragon behind him and reels back, eyes wide, his clothes in tatters.",
+  "torn": "jacket ripped open down the front, trousers torn off to ragged shorts",
+  "celebrate": "He crouches to scratch his dragon's chin, hiding his own smile behind his other hand.",
+  "a": "Dragon tucked under one arm, he lifts its tail high above a small shrine drum, sneering.",
+  "b": "Dragon tucked under one arm, he smacks its tail down onto the small shrine drum, sneering.",
+  "other": "",
+  "windup": "He coils back to the left, gripping the tail of the dragon reared high on his back.",
+  "attack": "He rams his spiked shoulder far to the right, his dragon lunging over his head, jaws snapping.",
+  "carry": "Dragon draped over both shoulders, right thumb in belt",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "bite",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "drum beat",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-man/ranged-unorthodox-5",
+  "who": "Mediterranean man, athletic with powerful bare arms, heavy dark moustache, squared short hair, sleeveless violet uniform with pale cross-belts, long rope lasso",
+  "idle": "He stands at stiff attention, chin high, one fist on the coiled lasso at his hip.",
+  "sad": "He salutes an empty lasso loop lying on the ground, his head bowed in grief.",
+  "leisure": "He skips rope with his lasso, knees high and back straight, counting sternly.",
+  "rest": "He sits bolt upright on a drum, slurping hot soup from a bowl, moustache dripping.",
+  "talk": "He points along the winding rope he has laid out as a marching route, explaining sternly.",
+  "angry": "He leans far forward and bellows, hands clasped behind his back, moustache bristling.",
+  "surprised": "He hops on one booted foot, clutching his bare one, shocked, his uniform in shreds.",
+  "torn": "jacket ripped open across the chest, breeches shredded to the thighs, one boot gone",
+  "celebrate": "He tosses his lasso skyward with both arms flung up, bellowing a proud hurrah.",
+  "a": "He leans forward holding the slack lasso, its loop round a guard who lounges asleep.",
+  "b": "He leans back and hauls the lasso tight, jerking the startled guard up onto his toes.",
+  "other": "lazy guard",
+  "windup": "He coils back to the left, whirling the lasso loop high overhead with both hands, glaring.",
+  "attack": "He hauls the taut lasso in with both hands and kicks his boot far out to the right.",
+  "carry": "Coiled lasso over the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "punch",
+    "touches": "leather",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "rope pulled tight",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-man/cooking-6",
+  "who": "Beach Islander man, huge and burly, long black hair curtaining half his face, short beard, floppy-collared peach smock, green apron, carved melons",
+  "idle": "He peeks shyly over a half-carved melon flower, blushing, his small knife paused against it.",
+  "sad": "He holds up a melon rind carved into one big falling tear, his shoulders drooping.",
+  "leisure": "He whittles a radish into a tiny mouse, holding it close to his nose, smiling tenderly.",
+  "rest": "He sits with legs sprawled, his whole face buried in a huge melon wedge, blissful.",
+  "talk": "He shyly holds out a melon slice carved with a big smile, hiding behind his hair.",
+  "angry": "He turns his broad back on us and crushes a melon rind in one fist, sulking.",
+  "surprised": "He slips on a melon rind, arms flailing and one leg flying up, eyes huge.",
+  "torn": "trousers split wide along both thighs, smock burst open, collar popped loose",
+  "celebrate": "He tosses melon-rind petals high over his own head with both hands, blushing happily.",
+  "a": "He sets his small knife to the top of a melon flower on a block, quietly absorbed.",
+  "b": "He draws his small knife down the melon flower on the block, a long rind curling off.",
+  "other": "",
+  "windup": "He twists away to the left, hoisting a melon knotted in his apron high with both hands.",
+  "attack": "He swings the melon in his knotted apron far out to the right, eyes shyly averted.",
+  "carry": "A melon under each arm, knife in apron",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "food",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "knife slicing something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-man/lightning-5",
+  "who": "Indian man, towering and massively muscled, glossy black waved hair, white-and-rose dancer's tunic and flared pleated skirt, violet shoulder fringe, stacked ankle bells",
+  "idle": "He balances on one foot in a dance pose, raised ankle bells sparking, smiling with tired eyes.",
+  "sad": "He sits slumped, pushing the corners of his mouth into a smile with two fingertips.",
+  "leisure": "He holds one ankle bell to his ear and flicks it with a finger, listening closely.",
+  "rest": "He sits with legs folded, massaging his sore cheeks with both hands, eyes closed, weary.",
+  "talk": "He tells a story with curling dancer's hands, head tilted, smiling politely.",
+  "angry": "He clenches his skirt pleats in both fists, smile frozen, shoulder fringe spitting sparks.",
+  "surprised": "He folds over a blow to the belly, still smiling, his eyes wide and lost.",
+  "torn": "tunic burst open over the chest, one shoulder fringe hanging, skirt ripped to the thigh",
+  "celebrate": "He drums his heels in a fast stamping dance, arms high, ankle bells sparking, beaming.",
+  "a": "He lifts one belled foot high beside a small dim crystal, arms spread, smiling.",
+  "b": "He stamps the belled foot down beside the small crystal, now glowing bright, arms dipping, smiling.",
+  "other": "",
+  "windup": "He coils back to the left on one foot, sparking belled leg drawn up, both hands high.",
+  "attack": "He kicks high and far to the right, lightning whipping off his ankle bells, smiling emptily.",
+  "carry": "Palms pressed together at the chest, hands empty",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "bell",
+    "blow": "lash",
+    "touches": "",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "tambourine",
+   "work loud": "normal",
+   "work beside": "electric hum and crackle",
+   "leisure": "small bell"
+  }
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "westerner-man/thrall-frost-3",
+  "who": "European man, huge burly bear build with a barrel chest, grand dark-gold side whiskers joined to a moustache, faded white admiral's coat worn as cape, iron collar",
+  "idle": "He stands with the frosting trumpet propped on his hip, one brow raised, waiting expectantly.",
+  "sad": "He lowers the curled hand he was peering through like a telescope, shoulders sinking, forlorn.",
+  "leisure": "He steers an imaginary ship, gripping an upright barrel lid like its wheel, beaming proudly.",
+  "rest": "He sits on a small keg, daintily dipping a ship's rusk in broth, little finger raised.",
+  "talk": "He points firmly at the deck to be scrubbed, chin high, calmly giving orders.",
+  "angry": "He stamps a frozen puddle to splinters, bellowing and pointing the way overboard.",
+  "surprised": "He sinks to one knee, still saluting stiffly, affronted, his coat and breeches in tatters.",
+  "torn": "coat in ragged strips, waistcoat burst open over the chest, breeches ripped at both thighs",
+  "celebrate": "He fires his trumpet straight up in salute, ice pennants unfurling overhead, laughing heartily.",
+  "a": "He rears back beside a small stone basin of sloshing water, trumpet raised high, drawing breath.",
+  "b": "He bends over the small stone basin, barking through the lowered trumpet, its water frozen solid.",
+  "other": "",
+  "windup": "He twists far back to the left, both hands holding the trumpet high behind his shoulder, glaring.",
+  "attack": "He swings the trumpet out at full reach with both hands, bellowing out a cannonball of ice.",
+  "carry": "Trumpet under left arm, right hand behind back",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "smash",
+    "touches": "ice",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "water freezes, frost crackles",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/thrall-lightning-3",
+  "who": "Roman man, towering and massively muscled, copper-brown half-tied hair, short dense beard, long faded marigold coat, two waist-high iron stakes, ankles joined by a short chain",
+  "idle": "He leans calmly on one upright iron stake, watching small sparks circle the other beside him.",
+  "sad": "He sits slumped back against his two upright stakes, head bowed, their last sparks fading.",
+  "leisure": "He sits plaiting green vine tendrils into a little basket, quietly absorbed and content.",
+  "rest": "He sits on an upturned grape basket, wearily rubbing his cuffed ankles with crushed vine leaves.",
+  "talk": "He holds out a bunch of grapes on his open palm, gently explaining something.",
+  "angry": "He grinds an iron stake into the earth with both hands, silently seething, sparks spitting.",
+  "surprised": "He hugs an upright iron stake, blinking and agape, as lightning shreds his coat.",
+  "torn": "coat shredded off both shoulders and chest, trousers ripped open along one thigh",
+  "celebrate": "He lifts both stakes overhead, golden sparks strung between them like festival lights, grinning shyly.",
+  "a": "He holds one iron stake high above a small earth mound, catching a lightning bolt, squinting.",
+  "b": "He drives the iron stake down into the small earth mound, sparks sinking away, steady.",
+  "other": "",
+  "windup": "He leans far back to the left, an iron stake raised high in each fist, grim.",
+  "attack": "He stabs one stake into the ground and thrusts the other far out, hurling lightning.",
+  "carry": "Both iron stakes bundled over the left shoulder",
+  "swing": "right",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "sear",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/thrall-melee-unorthodox-3",
+  "who": "European man, athletic and narrow-waisted, near-black braid over one shoulder, stubbled square jaw, thorn-embossed pewter half-plate with one shoulder bare of armour, great rusted bear trap on a chain",
+  "idle": "He stands proudly, dangling the open bear trap by its chain from one fist, glaring sidelong.",
+  "sad": "He tries to push his broken signet ring onto his finger, crestfallen that it no longer fits.",
+  "leisure": "He cracks walnuts in the jaws of his bear trap, smirking with cold satisfaction.",
+  "rest": "He sleeps sitting bolt upright on a stool, arms folded, boots propped on the closed trap.",
+  "talk": "He thrusts out his signet ring at arm's length, haughtily demanding that it be kissed.",
+  "angry": "He holds up the bear trap as it snaps a stick in two, staring coldly.",
+  "surprised": "He clutches half a broken breastplate to his bared chest, shrinking back, lips parted in shock.",
+  "torn": "breastplate split in half, quilted sleeves in rags, breeches ripped at both thighs",
+  "celebrate": "He raises a goblet high and presses his signet ring against it, smirking vengefully.",
+  "a": "He whirls the bear trap overhead on its chain as a rival gladiator raises a sword.",
+  "b": "He yanks the chain low, the trap wrenching the sword away, the rival gladiator stumbling forward.",
+  "other": "rival gladiator",
+  "windup": "He arches back to the left, both hands heaving the open trap high behind him, teeth bared.",
+  "attack": "He slams the chained trap down far in front with both hands, its iron jaws snapping shut.",
+  "carry": "Bear trap on back, chain round right forearm",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "bite",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "jaws or trap snap shut",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "jaws or shears snapping"
+  }
+ }
+]

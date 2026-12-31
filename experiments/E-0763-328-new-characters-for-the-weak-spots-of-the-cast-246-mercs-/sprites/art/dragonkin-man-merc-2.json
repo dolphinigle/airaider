@@ -1,0 +1,142 @@
+[
+ {
+  "id": "dragonkin-man/lightning-5",
+  "who": "Heavy, big-bellied dragonkin man, glossy peacock-teal scales, cream belly, short dark swept-flat horns, one arm in black spiked plate, thick spiked tail",
+  "idle": "He strokes his smooth chin, gauntlet claws drumming on his hip, smiling with cold eyes.",
+  "sad": "He hunches over his open palm, where a golden spark has died into smoke.",
+  "leisure": "He makes two silk cocoons dance on crackling threads between his hands, quietly amused.",
+  "rest": "He dozes sitting upright on a silk bale, big belly propped on his folded arms.",
+  "talk": "He warmly offers a golden spark, hiding a violet one behind his back.",
+  "angry": "He keeps smiling sweetly while the contract in his raised gauntlet scorches and curls.",
+  "surprised": "His own lightning jumps back at him, and he hops, clutching his smoking trousers.",
+  "torn": "one trouser leg, the cream sleeve and one end of the apricot sash",
+  "celebrate": "He bounces his big belly with both hands, laughing, golden sparks popping off it.",
+  "a": "He bends over a tin beetle on a low stool, his crackling gauntlet raised high.",
+  "b": "He bends over the tin beetle on the low stool, his gauntlet jabbing lightning into it.",
+  "other": "",
+  "windup": "He offers a friendly handshake, leaning far back, lightning gathering in the gauntlet high behind him.",
+  "attack": "He lunges with his whole weight, hurling forked lightning from his outstretched gauntlet, grinning spitefully.",
+  "carry": "Cream hand on belly, gauntlet behind the back",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "sear",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "electric hum and crackle"
+  }
+ },
+ {
+  "id": "dragonkin-man/spirit-unorthodox-5",
+  "who": "Athletic dragonkin man, glossy black scales, bright orange jaw, orange-tipped upcurved horns and hooked tail, indigo skeleton-painted suit, wide mint tasselled collar",
+  "idle": "He lifts the lid of his box a crack, winking as one little ghost peeks out.",
+  "sad": "He sits winding the crank of his open, empty box, tail drooping, hopelessly disappointed.",
+  "leisure": "He balances the box's big bouncing spring on his nose, oil can in hand, delighted.",
+  "rest": "He sleeps folded into his open box, legs and tail dangling over the edge.",
+  "talk": "He tells a joke with a grand gesture while a ghost behind him mimes the punchline.",
+  "angry": "He stuffs a struggling ghost back into his box with one foot, cheeks puffed.",
+  "surprised": "He leaps straight up from his box as its lid snaps at his tail.",
+  "torn": "one long sleeve, one trouser leg and a side of the mint collar",
+  "celebrate": "He rides a swelling ghost like a bucking pony, one arm thrown high, whooping.",
+  "a": "He squats behind his open box, holding a candy far out to a small ghost.",
+  "b": "He squats behind his open box, dangling the candy over it, the small ghost diving after.",
+  "other": "",
+  "windup": "He twists far back, hugging the rattling box high at his shoulder, holding its lid shut.",
+  "attack": "He lunges and thrusts the open box forward, ghosts springing out headfirst, laughing wildly.",
+  "carry": "Closed haunted box under the left arm",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "crossbow",
+    "blow": "thump",
+    "touches": "spirit",
+    "along": [
+     "wood"
+    ],
+    "loud": "normal"
+   },
+   "work": "",
+   "work loud": "",
+   "work beside": "ghostly moan",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-man/elemental-5",
+  "who": "Towering, massively muscled dragonkin man, matt soft-lilac scales, white jaw, short angled-back horns, white-finned tail, buttercup padded jack, bare clawed feet",
+  "idle": "He steadies a wobbling little waterspout on the tip of his staff, holding his breath.",
+  "sad": "He sits in a puddle, wringing out his tail fin with both hands, miserable.",
+  "leisure": "He guides a paper boat up his small waterspout with one finger, beaming with pride.",
+  "rest": "He sleeps face down, slumped over a barrel, a tiny waterspout dribbling on his back.",
+  "talk": "He eagerly sketches his next plan in the air with both dripping hands.",
+  "angry": "He bends and dunks his steaming head into his own waterspout, fists clenched.",
+  "surprised": "He tumbles heels over head inside his own waterspout, limbs flying, utterly shocked.",
+  "torn": "one side of the padded jack, one breeches leg and an ankle wrap",
+  "celebrate": "He hugs his staff and spins on one foot under his own rain, overjoyed.",
+  "a": "He leans far back, hauling his staff through the glowing whirlpool in a small barrel.",
+  "b": "He leans far forward, shoving his staff through the glowing whirlpool in the small barrel.",
+  "other": "",
+  "windup": "He bends far back, heaving a huge waterspout overhead in both hands like a boulder.",
+  "attack": "He throws his whole body forward, slamming the huge waterspout down with both hands, roaring.",
+  "carry": "Staff on right shoulder, small waterspout trailing behind",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "splash",
+    "touches": "liquid",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "liquid sloshing",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "trickle or fountain"
+  }
+ },
+ {
+  "id": "dragonkin-man/nature-6",
+  "who": "Athletic dragonkin man, matt clay-orange scales, white jaw, slim straight raked-back horns, evenly plated tail, leek-green buttoned field suit, soft-lilac gloves",
+  "idle": "He stands very straight, plucking one speck of soil off his spotless glove, frowning.",
+  "sad": "He stands with hanging head and arms, his marking line lying tangled around his boots.",
+  "leisure": "He irons a handkerchief on a small crate with a flat stone, deeply content.",
+  "rest": "He sleeps sitting rigidly upright on a crate, his boots neatly paired beside him.",
+  "talk": "He measures out his point between two flat hands, stern and very exact.",
+  "angry": "He slams a crooked peg back into the soil with both hands, teeth clenched.",
+  "surprised": "He recoils from his own muddy glove, held out at arm's length, horrified.",
+  "torn": "one long sleeve, one trouser leg and the suit open across the abs",
+  "celebrate": "He hugs one perfect tall leek to his chest and allows himself a tiny hop.",
+  "a": "He kneels at a small mound of soil, lifting a leek seedling high in both hands.",
+  "b": "He kneels at the small mound of soil, firmly pressing the leek seedling in with both hands.",
+  "other": "",
+  "windup": "He leans far back, whirling a wooden peg on its white line high behind him.",
+  "attack": "He lunges at full stretch, cracking the peg down on the end of its taut line.",
+  "carry": "Upright dibber in right hand, line on elbow",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

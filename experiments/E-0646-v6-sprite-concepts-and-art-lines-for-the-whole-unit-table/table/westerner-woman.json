@@ -11063,5 +11063,940 @@
    "swing": "none",
    "grip": "left hand"
   }
+ },
+ {
+  "id": "animal-companion-5",
+  "concept": {
+   "idle": "picks burrs from her goat's beard, pouting",
+   "sad": "lets the goat chew her sleeve, not caring",
+   "leisure": "plays reed pipes, frowning at every note",
+   "rest": "snores back to back with her seated goat",
+   "talk": "counts complaints along the goat's horn ridges",
+   "angry": "yells at her goat, both stubbornly locking foreheads",
+   "surprised": "hangs by her ripped coat-dress from goat's horn",
+   "celebrate": "rides her goat backwards, arms folded, smirking",
+   "work": "hammers a horned wooden charm onto a post",
+   "walk": "one hand on the goat's horn, fist swinging",
+   "blow": "rams shoulder-first beside her butting goat"
+  },
+  "art": {
+   "who": "Roman woman, curvy hourglass build, dark brown curls chopped at the jaw, heather-mauve felt coat-dress with orange braid, with a shaggy cream billy goat",
+   "idle": "She picks burrs from her great goat's beard, pouting, while it lifts its chin contentedly.",
+   "sad": "She slumps beside her goat, staring at the ground while it chews her sleeve.",
+   "leisure": "She plays reed pipes, frowning hard at every note, her goat listening beside her.",
+   "rest": "She sits snoring back to back with her seated goat, arms folded, head tipped back.",
+   "talk": "She grumbles, counting her complaints with one finger along the ridges of her goat's horn.",
+   "angry": "She locks foreheads with her goat, both pushing and glaring, fists clenched behind her.",
+   "surprised": "She dangles from her goat's horn by her ripped coat-dress, kicking, wide-eyed.",
+   "torn": "the coat-dress ripped up the back, one sleeve torn off, the leggings split at the knee",
+   "celebrate": "She dances back to back with her prancing goat, arms folded, smirking as if it were nothing.",
+   "a": "She raises a mallet high over a horned wooden charm on a short post, scowling.",
+   "b": "She bends in and strikes the mallet onto the horned wooden charm on the short post.",
+   "other": "",
+   "windup": "She leans back to the left, gripping the horn of her rearing goat, shoulder cocked, scowling.",
+   "attack": "She rams shoulder-first to the right, gripping the horn of her goat as it butts.",
+   "carry": "Left hand on the goat's horn",
+   "swing": "right",
+   "grip": "left hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "smash",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "flute or pipes"
+  }
+ },
+ {
+  "id": "animal-handling-6",
+  "concept": {
+   "idle": "ties a dinner napkin round her hyena's neck",
+   "sad": "lets a hyena lick her ungloved hand, eyes lowered",
+   "leisure": "feeds a snapping potted flytrap with tweezers",
+   "rest": "nibbles a dainty supper off her meat tongs",
+   "talk": "welcomes with open palm, tongs behind her back",
+   "angry": "snaps her tongs shut an inch from your nose",
+   "surprised": "fends off with tongs, dress ripped, pearl buttons popping",
+   "celebrate": "laughs hyena-loud, glove too late over her mouth",
+   "work": "lifts meat in tongs, making a hyena beg",
+   "walk": "tongs on one shoulder, coiled leads in other hand",
+   "blow": "cracks both braided leads down like twin whips"
+  },
+  "art": {
+   "who": "European woman, voluptuous bombshell build, glossy mahogany side-swept chignon, close pistachio hide riding dress with pearl buttons, long mulberry gloves, long silver meat tongs",
+   "idle": "She ties a dinner napkin round the neck of a small sitting hyena, smiling graciously.",
+   "sad": "She lowers her eyes while a small hyena gently licks her bare hand.",
+   "leisure": "She feeds a morsel to a snapping potted flytrap with tweezers, fondly amused.",
+   "rest": "She sits cross-legged on a stool, nibbling a dainty morsel off her long tongs, content.",
+   "talk": "She welcomes somebody with an open palm, hiding her long tongs behind her back, smiling sweetly.",
+   "angry": "She snaps her long tongs shut right at the viewer, her eyes wide and murderous.",
+   "surprised": "She leans back and fends something off with her long tongs, gasping as pearl buttons fly.",
+   "torn": "dress ripped at one shoulder and split up the thigh, one long glove in shreds",
+   "celebrate": "She throws her head back laughing, one gloved hand rising too late to hide her teeth.",
+   "a": "She holds a slab of meat high in her long tongs above a small begging hyena, smiling.",
+   "b": "She lowers the slab of meat in her long tongs into the small begging hyena's jaws, smiling.",
+   "other": "",
+   "windup": "She twists away to the left, both braided leads swept up high behind her, smiling coldly.",
+   "attack": "She lunges to the right and cracks both braided leads down like whips, smiling coldly.",
+   "carry": "Tongs on right shoulder, leads in left hand",
+   "swing": "left",
+   "grip": "one weapon in each hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "lash",
+    "touches": "leather",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "jaws or trap snap shut",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "jaws or shears snapping"
+  }
+ },
+ {
+  "id": "crossbow-5",
+  "concept": {
+   "idle": "squeezes an invisible globe, crossbow on her hip",
+   "sad": "winds her white lock round one finger, sniffling",
+   "leisure": "feeds a baby bat milk from a thimble",
+   "rest": "sits airing blistered heels, fanning them with coat-tails",
+   "talk": "proclaims her dark reign, one sleeve swept wide",
+   "angry": "stamps one heel, shaking a fist at heaven",
+   "surprised": "dangles, torn gown pinned up by her own bolt",
+   "celebrate": "cackles skyward, sleeves spread like bat wings",
+   "work": "looms over the parapet, then tosses down buns",
+   "walk": "crossbow on one shoulder, free hand swishing coat-tails",
+   "blow": "rakes the crossbow's thorny limbs across like claws"
+  },
+  "art": {
+   "who": "European woman, curvy hourglass build, porcelain skin, hip-length straight black hair with one white lock, high-collared black tailcoat gown, batwing sleeves, magenta sash",
+   "idle": "She squeezes an invisible globe in one raised hand, crossbow on her hip, smirking.",
+   "sad": "She winds her white lock round one finger, shoulders drooping, sniffling.",
+   "leisure": "She cradles a tiny bat and feeds it milk from a thimble, smiling tenderly.",
+   "rest": "She sits on a low stool, boots off, fanning her blistered heels with her coat-tails, wincing.",
+   "talk": "She proclaims her dark reign, one batwing sleeve swept wide, chin high, gloating.",
+   "angry": "She stamps one heel and shakes her fist at the sky, scowling with wounded pride.",
+   "surprised": "She dangles from a wooden post, her torn coat-tails pinned up by her own bolt, aghast.",
+   "torn": "One batwing sleeve, a coat-tail and the side of the front skirt",
+   "celebrate": "She cackles at the sky, both sleeves spread wide like bat wings.",
+   "a": "She looms over a small stone parapet, a bun raised high behind her head, smirking wickedly.",
+   "b": "She bends low over the small stone parapet, arm flung down, tossing the bun, smiling warmly.",
+   "other": "",
+   "windup": "She twists far back to the left, thorny crossbow raised high in both hands, smirking.",
+   "attack": "She lunges to the right, raking the thorny crossbow across like claws with both hands, gloating.",
+   "carry": "Crossbow on the right shoulder, coat-tails in left hand",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "claw",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "soft thing drops",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "bats"
+  }
+ },
+ {
+  "id": "dark-5",
+  "concept": {
+   "idle": "salutes smartly, shadow hound sitting to heel",
+   "sad": "holds out an untouched platter, hound's ears flat",
+   "leisure": "plays tug-of-war with her hound, sock in teeth",
+   "rest": "sprawls flat, panting in time with her hound",
+   "talk": "bounces on her toes, reporting, hand shot up",
+   "angry": "stomps, shaking the silver platter, cheeks puffed",
+   "surprised": "dangles from the hound's jaws by her torn jacket",
+   "celebrate": "chases her hound in circles, side tails flying",
+   "work": "ladles glowing potion into bottles on her platter",
+   "walk": "silver platter held high, hound trotting alongside",
+   "blow": "flings one arm forward, shadow hound lunging jaws-first"
+  },
+  "art": {
+   "who": "European woman, curvy hourglass build, fluffy auburn-brown hair in two low side tails, caramel footman's jacket, black breeches, with a black shadow hound",
+   "idle": "She salutes smartly, chest out and beaming, her shadow hound sitting proudly at her heel.",
+   "sad": "She holds out an untouched dinner platter, crestfallen, her shadow hound's ears drooping beside her.",
+   "leisure": "She plays tug-of-war with her shadow hound, a sock between her teeth, eyes laughing.",
+   "rest": "She lies on her back, boots propped on her shadow hound, both panting happily.",
+   "talk": "She bounces on her toes, one hand shot up, bursting to give her report.",
+   "angry": "She stomps one boot and shakes the silver platter overhead, cheeks puffed out.",
+   "surprised": "She dangles by the back of her torn jacket from her shadow hound's jaws, startled.",
+   "torn": "the jacket's back and one sleeve ripped, the breeches split along one thigh",
+   "celebrate": "She chases her shadow hound in a tight circle, arms out, side tails flying, laughing.",
+   "a": "She dips a ladle into a small glowing cauldron, a platter of bottles in her left hand.",
+   "b": "She pours the glowing ladle into a bottle on the platter, the small cauldron beside her.",
+   "other": "",
+   "windup": "She leans far back to the left, right arm raised, her shadow hound crouched to spring.",
+   "attack": "She flings her right arm forward, her shadow hound leaping out to the right jaws-first.",
+   "carry": "Silver platter held high in the right hand",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "bite",
+    "touches": "spirit",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "pouring water",
+   "work loud": "soft",
+   "work beside": "thick bubbling",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "doctor-6",
+  "concept": {
+   "idle": "grins, scooping amber salve with two bare fingers",
+   "sad": "curls up small beneath her owl-feather cape",
+   "leisure": "trades hoots with an owlet on her fist",
+   "rest": "scratches her back against a tree like a bear",
+   "talk": "slaps her own shoulder, showing where it hurts",
+   "angry": "beats her chest with both fists, roaring",
+   "surprised": "somersaults backward, clutching torn wraps, owl feathers bursting",
+   "celebrate": "smears salve warpaint across her cheeks, cackling",
+   "work": "kneads moss into a yelping soldier's thigh",
+   "walk": "salve horn slung on shoulder, moss pouch swinging in hand",
+   "blow": "jumps up, kicking out with both feet"
+  },
+  "art": {
+   "who": "European mountain woman, slim, firm, sporty build, long tangled dark-gold mane with beaded braids, violet chest wraps, green loincloth panels, owl-feather half-cape",
+   "idle": "She scoops amber salve from her horn with two bare fingers, grinning widely.",
+   "sad": "She sits hugging her knees, huddled small beneath her owl-feather cape, looking lost.",
+   "leisure": "She hoots with pursed lips at a fluffy owlet perched on her raised fist, delighted.",
+   "rest": "She squats against a narrow tree trunk, scratching her back on it like a bear, blissful.",
+   "talk": "She slaps her own shoulder to show where it hurts, leaning in with a blunt grin.",
+   "angry": "She beats her chest with both fists, roaring, jaw thrust forward.",
+   "surprised": "She somersaults backward, clutching her torn chest wraps, owl feathers bursting everywhere, half laughing.",
+   "torn": "The feather cape, one long loincloth panel and the outer chest strips",
+   "celebrate": "She smears salve across her cheeks like warpaint with both hands, cackling.",
+   "a": "She rears up, both hands full of moss above the wounded woman's thigh, grinning.",
+   "b": "She throws her weight down, kneading the moss into the wounded woman's thigh, who arches back yelping.",
+   "other": "wounded woman",
+   "windup": "She crouches deep, leaning far to the left, both fists drawn back, ready to spring, grinning.",
+   "attack": "She flies through the air to the right, kicking straight out with both feet, laughing.",
+   "carry": "Horn slung on left shoulder, pouch in right hand",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "kneading or squeezing something wet",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "owl"
+  }
+ },
+ {
+  "id": "draconic-5",
+  "concept": {
+   "idle": "leans on her dragon, doubting a crooked contract",
+   "sad": "writes a name in ash, then smudges it",
+   "leisure": "hides her playing cards from her peeking dragon",
+   "rest": "toasts bread over her dragon's yawning mouth",
+   "talk": "flips a coin, shrugging one shoulder",
+   "angry": "exhales grey smoke through her nose, eyes narrowed",
+   "surprised": "yanks her dragon's wing across her split cuirass",
+   "celebrate": "bumps fists with her dragon's raised claw",
+   "work": "sweeps ash off the altar, dragon sneezes it back",
+   "walk": "thumbs hooked in belt, dragon slinking alongside",
+   "blow": "snaps her fingers, dragon spewing ash-grey fire"
+  },
+  "art": {
+   "who": "European woman, tall willowy build, shaggy shoulder-length dark-gold hair, black-green scaled cuirass, high yellow collar, ash-rose sleeves, with a wolfhound-sized smoke-grey dragon",
+   "idle": "She leans an elbow on her sitting dragon, holding up a crooked contract, one brow raised.",
+   "sad": "She kneels and smudges out a name written in ash with her palm, eyes lowered.",
+   "leisure": "She hugs her playing cards to her chest, away from her dragon peeking over her shoulder.",
+   "rest": "She sits cross-legged, toasting bread on a fork over her dragon's yawning mouth, half-smiling.",
+   "talk": "She flips a coin with her thumb and shrugs one shoulder, smiling crookedly.",
+   "angry": "She folds her arms and blows grey smoke from her nose, eyes narrowed.",
+   "surprised": "She yanks her dragon's wing across her split cuirass, eyebrows up, smirk gone.",
+   "torn": "The cuirass split down one side, one padded sleeve and one breeches leg",
+   "celebrate": "She bumps fists with her rearing dragon's raised claw, grinning crookedly.",
+   "a": "She leans over a small stone altar, sweeping ash off with a hand brush, dragon behind it.",
+   "b": "She jerks back from the small stone altar, hand brush raised, as the dragon sneezes ash back.",
+   "other": "",
+   "windup": "She leans far back to the left, fingers raised high to snap, her dragon coiled beside her.",
+   "attack": "She lunges to the right, snapping her fingers at full reach, her dragon's jaws thrust wide open.",
+   "carry": "Empty hands, thumbs hooked in belt, dragon alongside",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "breath",
+    "blow": "sear",
+    "touches": "fire",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "dry brushing or sweeping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elemental-5",
+  "concept": {
+   "idle": "coils red floodwater around one outstretched arm",
+   "sad": "sits in a shrinking red puddle, staring emptily",
+   "leisure": "blows low notes across a half-filled bottle",
+   "rest": "floats asleep on her back in shallow floodwater",
+   "talk": "asks what happened, pointing at herself, blinking",
+   "angry": "screams as hair and water whip straight upward",
+   "surprised": "coughs up a fish, brigandine burst, sleeves shredded",
+   "celebrate": "stomps red puddles, arms flung wide, laughing",
+   "work": "stomps in a tub, red water churning into potion",
+   "walk": "wind ribbon trailing from one hand, water from other",
+   "blow": "hurls a red wave overarm with both hands"
+  },
+  "art": {
+   "who": "European woman, curvy hourglass build, long wet tangled dark-honey hair across one eye, storm-violet velvet brigandine, ragged flood-red sleeves, swirling red floodwater",
+   "idle": "She lets red floodwater coil around her outstretched arm, watching it with a breathless grin.",
+   "sad": "She sits hugging her knees in a small red puddle, staring emptily into the distance.",
+   "leisure": "She sits cross-legged and blows across the top of a half-filled bottle, calm and dreamy.",
+   "rest": "She floats asleep on her back in shallow red water, boots propped on a curling wave.",
+   "talk": "She points at herself and blinks, asking somebody what just happened, completely lost.",
+   "angry": "She screams with clenched fists as her hair and red water whip straight upward.",
+   "surprised": "She doubles over and coughs up a small fish, her eyes huge with shock.",
+   "torn": "brigandine burst open down both sides, both red sleeves shredded, breeches ripped at one thigh",
+   "celebrate": "She stomps in a red puddle, arms flung wide, laughing wildly at the splashes.",
+   "a": "She stands in a small wooden tub of red potion, one knee pulled up high, grinning.",
+   "b": "She stomps her foot down in the small wooden tub, red potion splashing up, grinning.",
+   "other": "",
+   "windup": "She bends far back to the left, both hands hauling a red wave high overhead, grinning.",
+   "attack": "She throws herself to the right, hurling the red wave from both hands, laughing madly.",
+   "carry": "Wind trails from left hand, water from right",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "wave",
+    "touches": "liquid",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "splash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "flute or pipes"
+  }
+ },
+ {
+  "id": "frost-5",
+  "concept": {
+   "idle": "sweeps her fringe aside, black ice circling her fist",
+   "sad": "cradles her wrapped arm like a sleeping child",
+   "leisure": "pens grand spell names in a tiny book",
+   "rest": "slurps hot noodles one-handed, fringe in the bowl",
+   "talk": "warns you back, right hand restraining her wrapped arm",
+   "angry": "bites the orange cord, slowly unwinding the cloth",
+   "surprised": "skids on her own black ice, silk ripped",
+   "celebrate": "thrusts her wrapped fist skyward, black snowflakes falling",
+   "work": "dips a crystal in mist, lifts it frosted",
+   "walk": "right hand clasping the wrapped arm across her chest",
+   "blow": "rips a black icicle upward like an uppercut"
+  },
+  "art": {
+   "who": "European woman, curvy hourglass build, sleek slanted chestnut bob over one eye, ink-blue sleeveless silk qipao, left arm wrapped in frost-lilac cloth",
+   "idle": "She sweeps the fringe from her hidden eye, black ice shards circling her wrapped fist.",
+   "sad": "She cradles her wrapped arm against her chest, head bowed over it, grieving.",
+   "leisure": "She writes in a tiny book with a grand flourish of the pen, secretly proud.",
+   "rest": "She sits cross-legged, slurping hot noodles one-handed, her fringe hanging into the bowl.",
+   "talk": "She gravely warns somebody back, her right hand wrestling down her rising wrapped arm.",
+   "angry": "She bites the orange cord and pulls the cloth off her arm, glaring.",
+   "surprised": "She skids on a patch of black ice, arms flailing, one leg flying up, aghast.",
+   "torn": "the qipao's side ripped open to the thigh, its hem in tatters, the collar hanging loose",
+   "celebrate": "She thrusts her wrapped fist at the sky, solemnly triumphant, as black snowflakes fall.",
+   "a": "She bends over a small cauldron of lilac mist, dipping a clear crystal in with tongs.",
+   "b": "She stands tall over the small cauldron, lifting the crystal high in the tongs, frosted black.",
+   "other": "",
+   "windup": "She coils low to the left, a jagged black icicle upright in her wrapped fist.",
+   "attack": "She lunges far to the right, ripping the black icicle upward in a fierce uppercut.",
+   "carry": "Right hand clasping the wrapped left arm",
+   "swing": "none",
+   "grip": "left hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "stab",
+    "touches": "ice",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "water freezes, frost crackles",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "leadership-6",
+  "concept": {
+   "idle": "taps a rolled scroll on her shoulder, unimpressed",
+   "sad": "slides off her signet ring, studying the bare finger",
+   "leisure": "plays both sides of a pocket draughts board, yawning",
+   "rest": "dozes, cheek on fist, scroll unrolling off her knee",
+   "talk": "waves you on to the point, eyelids drooping",
+   "angry": "sweeps every scroll off her lap, eyes shut",
+   "surprised": "staggers, tangled in unrolling scrolls, robe slit hip-high",
+   "celebrate": "ties a celadon ribbon bow in her hair, smirking",
+   "work": "bonks two quarrelling petitioners with a rolled scroll",
+   "walk": "scrolls under one arm, other hand in her sleeve",
+   "blow": "cracks a rolled scroll upward under a chin"
+  },
+  "art": {
+   "who": "Roman woman of fifty, tall and graceful, lined face, loosely pinned silver-grey hair, long ash-plum silk robe with wide sleeves, brass-yellow sash, rolled scrolls",
+   "idle": "She taps a rolled scroll on her shoulder, one hip out, thoroughly unimpressed.",
+   "sad": "She holds her signet ring in one hand and studies her bare finger, head bowed.",
+   "leisure": "She plays both sides of a pocket draughts board, yawning behind her hand.",
+   "rest": "She dozes in a chair, cheek on her fist, a scroll unrolling off her knee.",
+   "talk": "She waves the speaker on to the point with a limp hand, eyelids drooping.",
+   "angry": "She sits and sweeps every scroll off her lap with one arm, eyes shut.",
+   "surprised": "She staggers on one foot, tangled in unrolling scrolls, one brow raised high.",
+   "torn": "robe slit up one side to the hip, one wide sleeve ripped off",
+   "celebrate": "She ties a celadon ribbon in a bow in her hair with both hands, smirking.",
+   "a": "She raises a rolled scroll high above two petitioners, who tug at each other's collars, and sighs wearily.",
+   "b": "She bonks the two petitioners on their heads with the rolled scroll, and they duck apart, clutching their heads.",
+   "other": "petitioners",
+   "windup": "She leans far back, the rolled scroll upright behind her shoulder, looking bored.",
+   "attack": "She lunges and cracks the rolled scroll upward at full reach, eyelids still drooping.",
+   "carry": "Scrolls under left arm, right hand in her sleeve",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "slap",
+    "touches": "paper",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "dull thump on a body",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "lightning-5",
+  "concept": {
+   "idle": "applauds daintily beside her cheek, sparks popping",
+   "sad": "stares at one faint spark between limp gloves",
+   "leisure": "peeps through tiny opera glasses, nibbling a sweet",
+   "rest": "naps, cheek on folded gloves, curls crackling with static",
+   "talk": "gushes praise, silver palms pressed to both cheeks",
+   "angry": "claps very slowly, sweet smile twitching",
+   "surprised": "freezes mid-clap, hem torn, bow sash slipping",
+   "celebrate": "leaps up clapping overhead, lightning crackling between palms",
+   "work": "rubs an amber rod between gloves until it crackles",
+   "walk": "gloved hands clasped eagerly under her chin",
+   "blow": "claps both palms forward, shooting forked lightning"
+  },
+  "art": {
+   "who": "European woman, tall and willowy, jaw-length honey-brown curls, short guava-pink silk dress, huge teal bow sash with gold bells, teal gloves with silver palms",
+   "idle": "She applauds daintily beside her cheek, tiny sparks popping, with an eager, watchful smile.",
+   "sad": "She stands drooping, staring at one faint spark between her limp gloves.",
+   "leisure": "She peeps through tiny opera glasses while nibbling a sweet, utterly delighted.",
+   "rest": "She sits napping with her cheek on her folded gloves, curls standing up with static.",
+   "talk": "She leans forward gushing praise, both silver palms pressed to her cheeks, starstruck.",
+   "angry": "She claps very slowly, chin high, her sweet smile twitching.",
+   "surprised": "She freezes mid-clap on one leg, knees knocking, with a fixed smile and panicked eyes.",
+   "torn": "ruffled hem ripped up one thigh, one sleeve torn open, bow sash slipping loose",
+   "celebrate": "She leaps up, clapping high overhead with lightning crackling between her palms, beaming.",
+   "a": "She holds an upright amber rod between her gloves, rubbing low at its bottom end, watching eagerly.",
+   "b": "She rubs her gloves up to the top of the upright amber rod, sparks crackling, thrilled.",
+   "other": "",
+   "windup": "She leans far back, arms flung wide behind her, lightning gathering in both silver palms.",
+   "attack": "She lunges and claps both palms together at full reach, forked lightning shooting out, beaming nervously.",
+   "carry": "Gloved hands clasped eagerly under her chin",
+   "swing": "none",
+   "grip": "one weapon in each hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "sear",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "magic-unorthodox-5",
+  "concept": {
+   "idle": "floats belly-down on feathers, hugging a pillow",
+   "sad": "hugs her knees under one drooping, giant feather",
+   "leisure": "blows one feather up, chasing it with her nose",
+   "rest": "sleeps curled in midair inside her feathers",
+   "talk": "loses her thread mid-sentence, needle circling vaguely",
+   "angry": "punches a pillow plump, yawning sulkily",
+   "surprised": "tumbles off her cloud, clutching her torn smock",
+   "celebrate": "bounces high off her feather cloud, stockinged legs kicking",
+   "work": "beats a plump pillow, golden dream-dust puffing out",
+   "walk": "pillow under one arm, loose feathers trailing",
+   "blow": "flops down from above, pillow first, feathers bursting"
+  },
+  "art": {
+   "who": "European woman, curvy hourglass build, long loose honey-gold braid, pale-lavender smock with ballooning sleeves, white quilted apron, cloud of large white feathers",
+   "idle": "She floats belly-down on her feather cloud, hugging a pillow and smiling dreamily.",
+   "sad": "She sits hugging her knees under one giant, drooping feather, quietly forlorn.",
+   "leisure": "On tiptoe, she blows a feather up and chases it happily with her nose.",
+   "rest": "She sleeps slumped over her floating feather cloud, arms and braid dangling, smiling blissfully.",
+   "talk": "She loses her thread mid-sentence, gazing upward while her sewing needle circles vaguely.",
+   "angry": "She punches the pillow in her arm plump, yawning sulkily.",
+   "surprised": "She tumbles backward off her feather cloud, legs in the air, clutching her torn smock.",
+   "torn": "one ballooning sleeve ripped off, smock hem and apron torn to the thigh",
+   "celebrate": "She bounces high off her feather cloud, arms flung up, stockinged legs kicking with joy.",
+   "a": "She swings a wicker beater high above a plump pillow on a small stool, smiling cheerfully.",
+   "b": "She brings the wicker beater down into the plump pillow on the small stool, golden dust puffing out.",
+   "other": "",
+   "windup": "Floating high on her feathers, she arches back with a huge pillow raised overhead, smiling sleepily.",
+   "attack": "She flops down to the right full length, pillow first in outstretched arms, feathers bursting out.",
+   "carry": "Plump pillow under the left arm",
+   "swing": "right",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "thump",
+    "touches": "cloth",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "patting something soft",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-5",
+  "concept": {
+   "idle": "counts the keys at her belt, glaring sidelong",
+   "sad": "shakes an upturned purse, one button falling out",
+   "leisure": "melts candle stubs together into one new candle",
+   "rest": "soaks her tired gold claws in a borrowed bucket",
+   "talk": "rubs gold thumb and finger, naming her terms",
+   "angry": "rakes gold claws down a slate, lips tight",
+   "surprised": "lunges after spilled coins, gown ripped to the hip",
+   "celebrate": "bites a won coin, then grins despite herself",
+   "work": "turns a big key in the pilloried thrall's padlock",
+   "walk": "one claw covering her keys, other clutching shawl",
+   "blow": "drives one gold claw straight ahead, fingers spread"
+  },
+  "art": {
+   "who": "Roman woman, tall and willowy, black braids coiled over the ears, long high-bridged nose, long verdigris gown, brown shawl, solid gold clawed hands and forearms",
+   "idle": "She counts the keys at her belt with one gold claw, glaring sidelong.",
+   "sad": "She shakes an upturned purse, and only one button falls out, leaving her crestfallen.",
+   "leisure": "She melts candle stubs together into one new candle, hunched close and thriftily pleased.",
+   "rest": "She sits slumped on a low stool, soaking her tired gold claws in a bucket.",
+   "talk": "She leans in shrewdly, rubbing gold thumb and finger together to name her price.",
+   "angry": "She rakes her gold claws down an upright slate, lips pressed tight.",
+   "surprised": "She lunges after spilled coins, both gold claws grabbing at the air, appalled.",
+   "torn": "gown ripped up one side to the hip, shawl torn in half, one stocking shredded",
+   "celebrate": "Up on tiptoe, she bites a gold coin and grins despite herself.",
+   "a": "She fits a big key upright into the padlock of a small pillory, where the thrall strains upward.",
+   "b": "She cranks the big key over in the padlock of the small pillory, smirking thinly as the thrall sags.",
+   "other": "thrall",
+   "windup": "She coils back, one gold claw drawn high behind her head, eyes narrowed.",
+   "attack": "She lunges and drives one gold claw straight ahead, fingers spread, glaring icily.",
+   "carry": "Right claw covering her keys, left clutching her shawl",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "claw",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "lock clicks",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "polearm-5",
+  "concept": {
+   "idle": "poses against her glaive, twirling a curl",
+   "sad": "hides a tiny pimple behind both hands, sniffling",
+   "leisure": "tries a butterfly as a living hair clip",
+   "rest": "sleeps prettily, glaive's pink tassel across her eyes",
+   "talk": "giggles behind her fingertips, bangles sliding down",
+   "angry": "swats her own tangled curls with a hairbrush",
+   "surprised": "hides behind her sheer hip scarf, halter torn",
+   "celebrate": "blows kisses two-handed through a shower of petals",
+   "work": "holds a mirror up, making a thrall admire her",
+   "walk": "glaive over one shoulder, free hand waving",
+   "blow": "twirls for admirers, glaive's butt clonking somebody behind"
+  },
+  "art": {
+   "who": "Roman woman, voluptuous build, huge bouncy honey-blonde curls, bubblegum-pink satin halter top and bottoms, sheer turquoise hip scarf, gilded glaive with pink tassel",
+   "idle": "She poses with one hip against her upright glaive, twirling a curl around her finger, beaming.",
+   "sad": "She hides a tiny pimple behind both hands, shoulders hunched, sniffling with wet eyes.",
+   "leisure": "She holds perfectly still, delighted, setting a live butterfly in her curls like a clip.",
+   "rest": "She sits asleep, hugging her upright glaive, its long pink tassel draped across her eyes.",
+   "talk": "She giggles behind her fingertips, one hip out, gold bangles sliding down her arm.",
+   "angry": "She swats at her own hopelessly tangled curls with a hairbrush, stamping and pouting.",
+   "surprised": "She shrinks back, holding her sheer hip scarf up in front of her, mouth wide open.",
+   "torn": "one halter strap snapped, the hip scarf ripped in half, chest and hips still covered",
+   "celebrate": "She blows kisses with both hands, one foot kicked up, in a shower of petals.",
+   "a": "She holds a hand mirror low at her hip, pouting at a kneeling thrall who droops.",
+   "b": "She lifts the hand mirror high, adoring herself, as the kneeling thrall straightens up and claps.",
+   "other": "thrall",
+   "windup": "She twirls to the left, glaive raised high in both hands, smiling for her admirers.",
+   "attack": "She still beams back to the left while the glaive's butt swings far out right.",
+   "carry": "Glaive on the right shoulder",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "clapping hands",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "single-weapon-5",
+  "concept": {
+   "idle": "dabs wet eyes on her sleeve, mace ready",
+   "sad": "wrings a soaked handkerchief into a puddle",
+   "leisure": "bandages a toy bear's paw, kissing it better",
+   "rest": "sleeps hugging her mace, one tear still rolling",
+   "talk": "pleads with clasped hands, blinking back tears",
+   "angry": "stamps and sobs, mace shaking in both fists",
+   "surprised": "blocks with her mace haft, raspberry side-lacing burst open",
+   "celebrate": "jumps up and down sobbing, mace waving overhead",
+   "work": "scolds a pilloried thrall tearfully, then pats his cheek",
+   "walk": "mace at her belt, handkerchief to her nose",
+   "blow": "swings the mace sideways, eyes shut, tears flying"
+  },
+  "art": {
+   "who": "European woman, curvy hourglass build, auburn hair in two low buns, wet blue-green eyes, raindrop-blue tunic with wide cream collar, small steel flanged mace",
+   "idle": "She dabs her wet eyes on her sleeve, the mace held ready in her other hand.",
+   "sad": "She hunches over and wrings a soaked handkerchief into a puddle, weeping.",
+   "leisure": "She bandages a toy bear's paw and kisses it better, tender and teary.",
+   "rest": "She sits asleep hugging her upright mace, cheek against it, one tear still rolling.",
+   "talk": "She leans forward pleading with clasped hands, bravely blinking back tears.",
+   "angry": "She stamps her foot and sobs furiously, the mace shaking in both fists.",
+   "surprised": "She reels back, blocking with the haft of her mace in both hands, gasping tearfully.",
+   "torn": "side-lacing burst open from waist to hip, one sleeve torn off, hose ripped",
+   "celebrate": "She jumps up sobbing for joy, waving her mace high overhead.",
+   "a": "She raises a scolding finger high at the thrall in a small pillory, who cringes with buckling knees.",
+   "b": "She leans in and tearfully pats the cheek of the thrall in the small pillory, who sags in relief.",
+   "other": "thrall",
+   "windup": "She twists far back with the mace high behind her shoulder, eyes squeezed shut, sobbing.",
+   "attack": "She swings the mace sideways at full reach, eyes squeezed shut, tears flying behind her.",
+   "carry": "Mace at her belt, handkerchief in right hand at her nose",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "spirit-nature-5",
+  "concept": {
+   "idle": "sits enthroned on her glowing frog, chin high",
+   "sad": "holds out her hand for a kiss nobody gives",
+   "leisure": "paints a lily pad with her own royal portrait",
+   "rest": "sleeps on her frog's back, reed crown slipping",
+   "talk": "commands with a cattail sceptre, cheeks glowing pink",
+   "angry": "puffs her cheeks beside her equally puffed frog",
+   "surprised": "lands seated in marsh mud, torn train overhead",
+   "celebrate": "crowns her frog with her own reed crown",
+   "work": "knights a carved frog charm with a reed",
+   "walk": "lifts her train in one hand, frog hopping behind",
+   "blow": "points imperiously, her frog's tongue lashing out"
+  },
+  "art": {
+   "who": "Roman woman, tall and willowy, chin-length dark brown waves under a golden reed crown, one-shouldered iris-purple dress, waterlily-pink train, hound-sized glowing orange frog spirit",
+   "idle": "She sits enthroned on her glowing frog, chin high, looking down her nose at the viewer.",
+   "sad": "She holds out her hand for a kiss that nobody gives, her proud face crumbling.",
+   "leisure": "She kneels and paints her own crowned portrait on a big lily pad, very pleased.",
+   "rest": "She naps slumped astride her glowing frog, her reed crown slipping over one eye.",
+   "talk": "She gives orders with a cattail held out like a sceptre, haughty and blushing.",
+   "angry": "She puffs out her cheeks, fists on hips, beside her equally puffed-up glowing frog.",
+   "surprised": "She sits in a splat of marsh mud, her torn train flopping over her head, shocked.",
+   "torn": "train ripped loose, skirt split up one thigh, orange side laces snapped at the waist",
+   "celebrate": "She bends to set her own reed crown on her glowing frog's head, beaming with delight.",
+   "a": "She raises a long reed upright above a small carved frog on a low stump, solemn as a queen.",
+   "b": "She taps the long reed down on the small carved frog on the low stump, solemn as a queen.",
+   "other": "",
+   "windup": "She leans far back to the left, right hand raised high, her glowing frog crouching with bulging cheeks.",
+   "attack": "She lunges and points imperiously to the right as her glowing frog's long tongue lashes out.",
+   "carry": "Left hand lifts train, glowing frog hops behind",
+   "swing": "right",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "lash",
+    "touches": "spirit",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "knocking on wood",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "survival-6",
+  "concept": {
+   "idle": "offers a cord ring, trap on her arm",
+   "sad": "sits beside two supper bowls, one still untouched",
+   "leisure": "waltzes a little straw groom on her palm",
+   "rest": "sleeps against a trap, veil for a blanket",
+   "talk": "holds out a covered supper dish, chattering adoringly",
+   "angry": "strangles her own rose crown, petals dropping",
+   "surprised": "clutches her lace veil over her ripped gown",
+   "celebrate": "tosses her rose crown like a bridal bouquet",
+   "work": "yanks a cord, dropping the trap on a pheasant",
+   "walk": "one wicker trap in each hand, ribbons trailing",
+   "blow": "whirls a wicker trap on its cord, smashing"
+  },
+  "art": {
+   "who": "European woman, voluptuous build, long chestnut waves under a crown of white roses, ivory halter gown with a big bluebell bow, short lace veil",
+   "idle": "She dreamily holds out a tiny ring of cord, a wicker trap hanging from her arm.",
+   "sad": "She sits hugging her knees beside two supper bowls, one empty, one still full, heartbroken.",
+   "leisure": "She waltzes on tiptoe with a little straw groom standing on her palm, lovesick.",
+   "rest": "She sits asleep against a domed wicker trap, her veil spread over her like a blanket.",
+   "talk": "She leans forward, holding out a covered supper dish with both hands, chattering adoringly.",
+   "angry": "She strangles her own rose crown in both fists, petals dropping, jealous and seething.",
+   "surprised": "She stumbles back, clutching her lace veil over her ripped gown, gasping and blushing.",
+   "torn": "the long skirt ripped to the thigh, the silk bow hanging in shreds, the veil tattered",
+   "celebrate": "She tosses her rose crown over her shoulder like a bridal bouquet, overjoyed.",
+   "a": "She leans back holding a cord taut, a small wicker trap hanging above a pecking pheasant.",
+   "b": "She lunges forward letting the cord go slack, the small wicker trap dropped over the pheasant.",
+   "other": "",
+   "windup": "She twists away to the left, whirling a wicker trap high on its cord, smiling sweetly.",
+   "attack": "She flings herself to the right, smashing the wicker trap down at the cord's full length.",
+   "carry": "One wicker trap hanging from each hand",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wooden thing drops",
+   "work loud": "normal",
+   "work beside": "wings",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "two-handed-heavy-5",
+  "concept": {
+   "idle": "pinches a speck off her axe blade, disgusted",
+   "sad": "hides a patched glove behind her back, eyes lowered",
+   "leisure": "paints an extra crown on her family crest",
+   "rest": "slumps against her axe haft, dabbing her brow",
+   "talk": "sniffs a perfumed handkerchief between two cutting remarks",
+   "angry": "snaps her lorgnette shut and turns her nose away",
+   "surprised": "clutches her toppling updo, coat seams split, ruff dangling",
+   "celebrate": "raises a crystal glass, little finger perfectly crooked",
+   "work": "powders a pilloried thrall's face with a huge puff",
+   "walk": "axe on one shoulder, lorgnette held in other hand",
+   "blow": "pivots on one heel, great axe sweeping knee-high"
+  },
+  "art": {
+   "who": "European woman, voluptuous build, powdered fair skin, tall chestnut updo pinned with pearls, puce velvet court coat, mint neck ruff, pale breeches",
+   "idle": "She pinches a speck off the blade of her upright great axe, disgusted.",
+   "sad": "She hides a patched glove behind her back, head bowed, eyes lowered in shame.",
+   "leisure": "She paints an extra crown on her small family crest with a fine brush, smugly pleased.",
+   "rest": "She slumps against her upright great axe, dabbing her brow with a handkerchief, worn out.",
+   "talk": "She sniffs a perfumed handkerchief and flicks her other hand dismissively, nose lifted.",
+   "angry": "She snaps her gold lorgnette shut and turns her nose away with an icy sneer.",
+   "surprised": "She clutches her toppling updo with both hands, coat seams split, ruff dangling, mortified.",
+   "torn": "Coat shoulder and side seams, one breeches knee, the neck ruff hanging loose",
+   "celebrate": "She raises a crystal glass high, little finger crooked, with a grudging, proud smile.",
+   "a": "She draws a huge powder puff back high, sneering, as the pilloried woman cringes away.",
+   "b": "She plants the huge powder puff in the pilloried woman's face, who kicks up and sneezes.",
+   "other": "pilloried woman",
+   "windup": "She coils to the left on one heel, great axe drawn back high in both hands, sneering.",
+   "attack": "She pivots on one heel, sweeping the great axe knee-high to the right with both hands.",
+   "carry": "Great axe on right shoulder, lorgnette in left hand",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "unarmed-5",
+  "concept": {
+   "idle": "draws one long glove taut to the elbow",
+   "sad": "lays her bare hand inside an empty glove's palm",
+   "leisure": "straightens a tiny tin legion with a ruler",
+   "rest": "sleeps bolt upright, arms folded, coat still immaculate",
+   "talk": "halts somebody at arm's length, palm out, speaking",
+   "angry": "crushes a tin soldier flat inside one fist",
+   "surprised": "holds her slashed coat closed, one glove torn away",
+   "celebrate": "allows herself three soundless claps, gloves barely touching",
+   "work": "slaps an empty glove across a pilloried thrall's cheek",
+   "walk": "both gloved hands clasped behind her back",
+   "blow": "swings one gloved backhand without even looking"
+  },
+  "art": {
+   "who": "Roman woman, tall and willowy with long legs, sleek black low tail, spotless frost-lavender knee-length officer's coat, long glacier-cyan gloves to the elbow",
+   "idle": "She draws one long glove taut up to her elbow, coldly eyeing the viewer.",
+   "sad": "She lays her bare hand in the palm of an empty glove, gazing down, lonely.",
+   "leisure": "She kneels over a row of tiny tin soldiers, straightening them with a ruler, coolly exacting.",
+   "rest": "She sleeps bolt upright on a small stool, arms folded, proud even in her dreams.",
+   "talk": "She stops somebody at arm's length with one raised gloved palm, speaking icily.",
+   "angry": "She crushes a tin soldier in one raised fist, glaring with narrowed eyes.",
+   "surprised": "She clutches her slashed coat closed with one bare arm, stiff and deeply affronted.",
+   "torn": "coat slashed at one shoulder and up the thigh, one sleeve and glove torn away",
+   "celebrate": "She claps with only her gloved fingertips, chin high, allowing herself a faint smile.",
+   "a": "She draws an empty glove far back over her shoulder, coldly facing a cringing prisoner in a small pillory.",
+   "b": "She slaps the empty glove across the prisoner's cheek, and the prisoner in the small pillory buckles sideways.",
+   "other": "pilloried prisoner",
+   "windup": "She coils away to the left, her right gloved hand drawn back high, her face bored.",
+   "attack": "She swings a gloved backhand far out to the right, coldly looking the other way.",
+   "carry": "Both gloved hands clasped behind her back",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "slap",
+    "touches": "leather",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cloth snaps in the air",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "weapon-and-shield-5",
+  "concept": {
+   "idle": "pats her belly, pot-lid held out hopefully",
+   "sad": "scrapes her spoon round the empty pot-lid",
+   "leisure": "licks a honey spoon, hugging the jar",
+   "rest": "slumps on her rump, pot-lid cooling her forehead",
+   "talk": "sniffs the air mid-sentence, asking what's for supper",
+   "angry": "clutches her last pie away, growling, cheeks stuffed",
+   "surprised": "peeps over her raised pot-lid, shirt and cuirass burst",
+   "celebrate": "spins her pot-lid on the cudgel's tip",
+   "work": "eats a pilloried thrall's dinner, spoon by spoon",
+   "walk": "pot-lid slung on back, cudgel dragging behind",
+   "blow": "bashes pot-lid first, whole belly behind it"
+  },
+  "art": {
+   "who": "European woman, chubby and soft with full dimpled cheeks, half-fallen light brown topknot, duck-teal leather cuirass, pumpkin neckerchief, knobbed cudgel, dented iron pot-lid buckler",
+   "idle": "She pats her round belly and holds out her pot-lid like an empty plate, smiling hopefully.",
+   "sad": "She scrapes a spoon round her empty pot-lid, pouting and hungry.",
+   "leisure": "She sits hugging a big honey jar and licks the spoon, blissfully happy.",
+   "rest": "She slumps on her rump, legs sprawled, dozing with the pot-lid resting on her forehead.",
+   "talk": "She sniffs the air with one finger raised, eagerly asking somebody what's for supper.",
+   "angry": "She hugs her last pie away from the viewer, growling with stuffed cheeks.",
+   "surprised": "She peeps over her raised pot-lid with wide-open eyes, knees knocking together.",
+   "torn": "cuirass burst at the sides, one plum sleeve ripped off, breeches torn at one thigh",
+   "celebrate": "She spins her pot-lid on the tip of her upright cudgel, grinning with dimples.",
+   "a": "She dips a spoon into her bowl, smiling, while a prisoner in a small pillory strains towards it.",
+   "b": "She pops the spoon into her mouth, bowl in hand, while the prisoner in the small pillory sags.",
+   "other": "pilloried prisoner",
+   "windup": "She rocks far back to the left, both hands hauling the pot-lid up high, cheeks puffed.",
+   "attack": "She bashes the pot-lid out to the right with both hands, her whole belly behind it, grinning.",
+   "carry": "Right hand drags cudgel, pot-lid on back",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "dishes clink",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
  }
 ]

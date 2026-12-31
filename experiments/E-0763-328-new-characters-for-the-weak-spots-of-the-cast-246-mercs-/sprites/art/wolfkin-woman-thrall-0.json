@@ -1,0 +1,145 @@
+[
+ {
+  "id": "wolfkin-woman/thrall-fae-3",
+  "who": "Wolfkin woman, curvy hourglass build, deep brown skin, tousled short blue-black hair, wolf ears with one tipped, thick swaying tail, glowing mint goblet",
+  "idle": "She blows a slow kiss across the rim of her glowing goblet, winking warmly.",
+  "sad": "She bows her head, ears drooping, while a tiny fairy dries her lashes with a leaf.",
+  "leisure": "She twirls a tiny dancing fairy on one raised fingertip, watching it with delight.",
+  "rest": "She sits slumped fast asleep, hugging the big goblet, two tiny fairies snoring inside it.",
+  "talk": "She holds out the goblet to the right, whispering a flirty secret behind her other hand.",
+  "angry": "She flicks glowing wine off her fingertips with a sharp snap, her stare ice cold.",
+  "surprised": "She claps the goblet over her torn shirt, blushing, while tiny fairies tug her trousers up.",
+  "torn": "shirt front ripped open below the bust, one sleeve gone, one trouser leg in shreds",
+  "celebrate": "She clinks her raised goblet with a tiny fairy holding a thimble, laughing, tail swishing high.",
+  "a": "She stretches tall, tipping the goblet high overhead, glowing wine streaming into the small shrine bowl.",
+  "b": "She bends low, tipping the goblet just above the small shrine bowl, the last glowing wine dripping.",
+  "other": "",
+  "windup": "She coils away to the left, the goblet drawn back high behind her, grinning wickedly.",
+  "attack": "She lunges far to the right, driving the goblet's foot upward at full reach, winking.",
+  "carry": "Glowing goblet balanced on the right palm",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [
+     "liquid"
+    ],
+    "loud": "normal"
+   },
+   "work": "pouring water",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "bright shimmer"
+  }
+ },
+ {
+  "id": "wolfkin-woman/thrall-two-handed-graceful-3",
+  "who": "Wolfkin woman, tall and willowy, fair skin, long windblown black hair, black wolf ears and lean tail, cobalt-and-mustard plaid, slender claymore, long wrist chain",
+  "idle": "She holds her claymore upright, a flung cabbage speared on its tip, sneering up at it.",
+  "sad": "She stands hunched with the plaid pulled over her head, gripping it shut under her chin.",
+  "leisure": "She sits braiding purple heather into her one thin plait, chain pooled in her lap, quietly proud.",
+  "rest": "She squats against her upright claymore, gnawing a big cabbage, tired but stubborn.",
+  "talk": "She cups a hand behind her wolf ear, leaning right, and mockingly answers the jeers.",
+  "angry": "She kicks a cabbage hard to the right, snarling, her long chain whipping around her.",
+  "surprised": "She staggers back against her upright claymore, clinging to it on buckling legs, teeth gritted.",
+  "torn": "plaid ripped from the shoulder, shift torn at the waist, skirt split into rags",
+  "celebrate": "She dances on tiptoe over her claymore laid on the ground, arms arched high, fiercely happy.",
+  "a": "She leans in low, her long wrist chain looped slack around the ankle of the female challenger.",
+  "b": "She leans far back, yanking the wrist chain taut, and the female challenger topples backward, arms flailing.",
+  "other": "female challenger",
+  "windup": "She coils to the left on bent legs, the claymore drawn back upright behind her shoulder, sneering.",
+  "attack": "She lunges right on tiptoe, sweeping the claymore upward at full reach, her chain streaming behind.",
+  "carry": "Claymore on right shoulder, chain in left fist",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "keys or chain jingle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/thrall-throwing-3",
+  "who": "Wolfkin woman, curvy hourglass build, sun-browned skin, untidy pale aqua bun, drooping wolf ears, fluffy aqua tail, short sailcloth dress, bare feet, oyster knife",
+  "idle": "She flips her short oyster knife in the air without looking, half asleep on her feet.",
+  "sad": "She hangs on her belly over a small barrel, listlessly spinning one knife on the ground.",
+  "leisure": "She sits cross-legged, slowly squeezing a lemon over an open oyster, blissfully content.",
+  "rest": "She dozes on her back, legs up on a barrel, an oyster shell over each eye.",
+  "talk": "She shrugs lazily toward the right, waving half an oyster as she makes her point.",
+  "angry": "She stands over her knife, stuck upright between her bare toes, staring coldly without a blink.",
+  "surprised": "She topples backward with arms flung wide, one leg kicking up, her knives scattering around her.",
+  "torn": "sack dress ripped at one shoulder and up the side, hem hanging in long strips",
+  "celebrate": "She clacks two oyster shells together overhead like castanets, hips swaying, smiling lazily.",
+  "a": "She leans back, knife raised beside her ear, eyeing an oyster shell dangling from a small post.",
+  "b": "She leans forward, throwing arm stretched out, her knife stuck in the oyster shell on the small post.",
+  "other": "",
+  "windup": "She leans back to the left, yawning, the short knife raised high behind her head, handle forward.",
+  "attack": "She steps far to the right, rapping the knife's handle forward at full reach, still sleepy-eyed.",
+  "carry": "Knife belt over left shoulder, oyster in right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/thrall-lightning-3",
+  "who": "Wolfkin woman, tall and willowy, light tan skin, smooth slate-blue coiled hair, neat wolf ears, slim tail, wide bottle-green cape-coat, chained wrists, copper-beaded abacus",
+  "idle": "She slides one bead along her abacus, glancing sideways with a sly, measuring smile.",
+  "sad": "She turns out her empty skirt pocket with chained hands and watches one last button fall.",
+  "leisure": "She bites the rim of a gold coin held in both chained hands, eyes gleaming greedily.",
+  "rest": "She kneels over a small rain puddle, soaking her manacled wrists, eyes closed in relief.",
+  "talk": "She steeples her chained fingers and tilts her head to the right, sweetly proposing a deal.",
+  "angry": "She snaps a rod of her abacus in two, beads flying, fangs bared.",
+  "surprised": "She ducks behind her raised abacus, peeking through its rods in alarm, tail puffed up.",
+  "torn": "cape-coat ripped off one shoulder and ragged at the hem, skirt split to the thigh",
+  "celebrate": "She strums her upright abacus like a harp, head thrown back in triumph, sparks dancing.",
+  "a": "She leans back, the sparking abacus drawn up to her shoulder, before a dull crystal on a stand.",
+  "b": "She leans forward, the abacus thrust out, a spark leaping into the now glowing crystal on its stand.",
+  "other": "",
+  "windup": "She twists away to the left, the abacus raised high beside her head in both chained hands.",
+  "attack": "She lunges right, ramming the abacus forward at full reach with both chained hands, grinning fiercely.",
+  "carry": "Abacus hugged to her chest with both hands",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "coins",
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

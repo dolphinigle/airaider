@@ -1,0 +1,144 @@
+[
+ {
+  "id": "southerner-woman/doctor-7",
+  "who": "A Polynesian beach islander woman, curvy hourglass build, long wine-black waves over one eye, venom-green corset, bustled black skirt, long mauve gloves, silver dropper.",
+  "idle": "She twirls the slim silver dropper beside her slow, inviting smile.",
+  "sad": "She wipes the dark paint from her lips with one gloved hand, eyes lowered.",
+  "leisure": "She stretches out one arm and lets a small scorpion stroll along it, charmed.",
+  "rest": "She sprawls back against a short palm stump, lazily sipping from a glass phial.",
+  "talk": "She tilts her head and traces a bite mark on her bared neck, purring.",
+  "angry": "She drips venom onto a wilting rose held at arm's length, smiling coldly.",
+  "surprised": "She lands hard on her bustle, legs flying up, biting the silver dropper in shock.",
+  "torn": "corset split down one side, skirt ripped to the thigh, one glove in shreds",
+  "celebrate": "She raises a glass phial high in a toast and blows a kiss.",
+  "a": "She bends over the seated patient, pressing the silver dropper to the patient's bitten, stiffly outstretched arm.",
+  "b": "She straightens and lifts the filled silver dropper high, smiling, as the seated patient slumps back relieved.",
+  "other": "patient",
+  "windup": "She coils back to the left, the silver dropper raised high like a scorpion's sting.",
+  "attack": "She lunges far to the right, jabbing the silver dropper like a stinger, skirt sweeping behind.",
+  "carry": "Silver dropper between two fingers, right hand",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [
+     "glass"
+    ],
+    "loud": "soft"
+   },
+   "work": "liquid squirting",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/faith-5",
+  "who": "A Polynesian beach islander woman, voluptuous bombshell build, long chestnut waves in a low side tail, green and violet silk tabard, big golden charm ring.",
+  "idle": "She holds up her big charm ring and picks out one charm with a wink.",
+  "sad": "She hangs her head through the big charm ring, chin drooping over its rim, gloomy.",
+  "leisure": "She flips a coin high off her thumb, grinning at her own certain win.",
+  "rest": "She lounges inside her upright charm ring, legs dangling over the rim, contentedly chewing sugarcane.",
+  "talk": "She holds out two rival charms, one in each hand, smiling like a merchant.",
+  "angry": "She yanks a charm off her big ring with a hard tug, cheeks puffed.",
+  "surprised": "She teeters on one foot, arms pinned inside her own charm ring, grimacing.",
+  "torn": "tabard ripped open at both sides, its cords snapped, sash hanging in strips",
+  "celebrate": "She sways her hips with both arms up, the charm ring whirling round her waist.",
+  "a": "She lifts the wooden box of fortune sticks high beside her ear, grinning in suspense.",
+  "b": "She shakes the wooden box down low, and one long fortune stick leaps out, delighting her.",
+  "other": "",
+  "windup": "She twists far to the left, hauling the heavy charm ring back over her shoulder two-handed.",
+  "attack": "She swings the heavy charm ring sideways to the right at full stretch, grinning cheekily.",
+  "carry": "Big charm ring over the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "bones or wooden beads rattle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "coins"
+  }
+ },
+ {
+  "id": "southerner-woman/unarmed-5",
+  "who": "A Mediterranean woman in her mid-twenties, tall and willowy, shoulder-length wavy brown hair, cornflower-blue tunic, crooked red belt, big new boxing gloves.",
+  "idle": "She holds up both boxing gloves, their laces knotted together, smiling hopefully for help.",
+  "sad": "She hugs both boxing gloves to her chest, her chin sunk between them.",
+  "leisure": "She copies a punch from the small boxing manual open in her other hand, puzzled.",
+  "rest": "She naps slumped over a small barrel, her cheek on her lumpy boxing gloves.",
+  "talk": "She stretches one boxing glove high like a pupil with a question, eager and unsure.",
+  "angry": "She thumps her boxing gloves together, cheeks puffed, trying hard to look fierce.",
+  "surprised": "She spins dizzily on one foot, both boxing gloves flung wide, eyes huge.",
+  "torn": "tunic ripped at shoulder and waist, trousers in tatters to the thigh",
+  "celebrate": "She jumps with both boxing gloves up, her belt undone and her trousers slipping, beaming.",
+  "a": "She leans in and wags one boxing glove at the flinching prisoner in the pillory, rulebook open.",
+  "b": "She leans back to check the open rulebook, glove on the page, the pilloried prisoner sagging.",
+  "other": "prisoner",
+  "windup": "She winds up far to the left, right boxing glove cocked high behind her, eyes squeezed shut.",
+  "attack": "She throws a wild straight right punch, toppling forward after it, eyes squeezed shut.",
+  "carry": "Boxing gloves round her neck by tangled laces",
+  "swing": "both",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "leather",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "paper or cards rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/ranged-unorthodox-5",
+  "who": "A Tribal woman, slim, toned and athletic, hip-length copper-brown braids, iron brow band, cream cuirass, crimson half-cape, falling tears, iron shackles on chains.",
+  "idle": "She holds out a pair of open iron shackles, calm and certain, tears falling.",
+  "sad": "She kneels with bowed head, catching her falling tears in an open iron shackle.",
+  "leisure": "She feeds a baby bird nestled in the folds of her half-cape, smiling through tears.",
+  "rest": "She sleeps on her side, draped over a boulder under her half-cape, still weeping.",
+  "talk": "She dangles a small key from one hand and holds out open shackles, solemn and tearful.",
+  "angry": "She slowly clicks an iron shackle shut in front of her, staring mercilessly through tears.",
+  "surprised": "She staggers back, clasping her split cuirass closed with both arms, eyes wide.",
+  "torn": "cuirass split down one side, half-cape in shreds, skirt ripped at the thigh",
+  "celebrate": "She opens both arms to the sky, half-cape billowing, with a blessed, tearful smile.",
+  "a": "She leans out over a low parapet block, hurling an iron shackle down on its chain, stern.",
+  "b": "She leans back behind the low parapet block, hauling the iron shackle up by its chain, tearful.",
+  "other": "",
+  "windup": "She leans far back to the left, whirling the chained shackles high overhead, tears flying.",
+  "attack": "She lunges to the right, hurling the shackles out to the full length of their chain, merciless.",
+  "carry": "Shackles over right shoulder, chain wound round fist",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "keys or chain jingle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "songbirds"
+  }
+ }
+]

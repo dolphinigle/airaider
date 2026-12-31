@@ -1,0 +1,140 @@
+[
+ {
+  "id": "wolfkin-man/magic-unorthodox-5",
+  "who": "Wolfkin man, towering and massively muscled, steel-grey fur, left eye scarred shut, lead-grey full plate, cobalt half-cape, three floating ruby and cobalt glass shields",
+  "idle": "He stands guard, calm and unmoving, while three stained-glass shields circle slowly around him.",
+  "sad": "He presses his gauntlet against a floating cobalt glass shield and gazes through it, lost and lonely.",
+  "leisure": "He sits and carefully joins chips of coloured glass into a tiny bird, quietly absorbed.",
+  "rest": "He sleeps sitting upright, his three glass shields closed around him like a small shelter.",
+  "talk": "He speaks silently in hand signs, one gauntlet laid over his heart, earnest and calm.",
+  "angry": "He stands dead still and glares while his glass shields grind edge against edge before him.",
+  "surprised": "He reels backwards through flying splinters of coloured glass, clutching his torn half-cape round his hips.",
+  "torn": "breastplate broken open over his chest, thigh plates gone, half-cape ragged round his hips",
+  "celebrate": "He juggles his three glass shields high overhead, straight-faced, his heavy tail wagging wildly.",
+  "a": "He lifts a ruby glass pane high above a small dark lantern on a stand, concentrating.",
+  "b": "He bends down and presses the ruby glass pane into the small lantern, which glows red.",
+  "other": "",
+  "windup": "He crouches on a tilted floating glass shield, right elbow drawn back high, ready to spring.",
+  "attack": "He flies off the floating glass shield, driving his armoured right elbow forward with his whole weight.",
+  "carry": "Hands clasped behind back, three shields floating behind",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "metal",
+    "along": [
+     "glass"
+    ],
+    "loud": "loud"
+   },
+   "work": "small piece clicks into place",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "glass tinkling"
+  }
+ },
+ {
+  "id": "wolfkin-man/polearm-5",
+  "who": "Wolfkin man, athletic and narrow-waisted, glossy black fur, long silver hair in a low tail, pale-lilac slit coat-dress, oxblood gloves and boots, needle pike",
+  "idle": "He leans curled round his upright pike, slowly stroking its lacquered shaft with a pleased smile.",
+  "sad": "He slowly peels off one long glove and lets it fall, looking away, weary and hollow.",
+  "leisure": "He lounges on a stool, spearing candied cherries from a small bowl with a silver hairpin, delighted.",
+  "rest": "He sits with his boots off, brushing the dust from his long tail, drowsy and content.",
+  "talk": "He leans in with a velvety smile, one gloved finger raised as if tilting up a chin.",
+  "angry": "He stalks forward, dragging his pike's needle across the stone floor behind him, his stare icy.",
+  "surprised": "He swings off his feet round his planted pike, startled, his coat-dress ripping up to the hip.",
+  "torn": "coat-dress split open down the chest and ripped hip-high, one long glove shredded",
+  "celebrate": "He sinks into a deep curtsy, spreading the green-lined slits of his coat-dress wide, smiling smugly.",
+  "a": "He holds a long plume up high, smiling, while the pilloried man stiffens and curls his bare toes.",
+  "b": "He bends and sweeps the long plume down the pilloried man's bare sole, and the pilloried man writhes laughing.",
+  "other": "pilloried man",
+  "windup": "He turns his back to the foe, coiled low, both hands drawing the pike up high before him.",
+  "attack": "He stabs the pike backwards under his own arm at full stretch, smiling over his shoulder.",
+  "carry": "Pike upright in right hand, left smoothing hair",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "dry brushing or sweeping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/negotiation-6",
+  "who": "Young adult wolfkin man, towering and massively muscled, silver-grey husky fur, white belly, tiny iris-blue jacket, big coral neck bow, a string of sample boots",
+  "idle": "He holds out one shining boot with a hopeful smile, the other boots strung over his shoulder.",
+  "sad": "He kneels and slowly ties his unsold boots back onto their string, ears drooping.",
+  "leisure": "He sits and walks two tiny shoes along his big thigh with his fingers, grinning.",
+  "rest": "He sleeps sitting on the ground, hugging a tall boot, his cheek pillowed on its top.",
+  "talk": "He bends a boot double in both hands to show off its supple sole, beaming eagerly.",
+  "angry": "He stands on one leg and yanks his own bootlace so hard it snaps, pouting stubbornly.",
+  "surprised": "He staggers back gaping as his jacket bursts open and sample boots fly round his ears.",
+  "torn": "jacket burst at the shoulders and chest, breeches ripped open along both thighs",
+  "celebrate": "He claps two boots together high overhead, wearing them on his hands and laughing.",
+  "a": "He crouches and holds a tall boot at the toes of a seated customer, who stretches out one leg.",
+  "b": "He leans in and shoves the tall boot up the leg of the seated customer, who tips backwards.",
+  "other": "customer",
+  "windup": "He leans far back, one heavy boot raised high, his left hand gripping the boots on his shoulder.",
+  "attack": "He lunges forward and stamps his heavy boot heel down hard, left hand gripping the boots on his shoulder.",
+  "carry": "Boot string over left shoulder, right hand guarding purse",
+  "swing": "none",
+  "grip": "left hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "punch",
+    "touches": "leather",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "leather or basket creaking",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/bow-5",
+  "who": "Wolfkin man, athletic and narrow-waisted, black husky fur, white chest and brow spots, curled tail, turquoise tunic with diamond chest opening, pale antler bow",
+  "idle": "He sights down the length of an arrow at the viewer, one eye shut, sneering.",
+  "sad": "He holds an arrow close and whispers into its turquoise feathers, ears low and sorry.",
+  "leisure": "He sits nose to beak with a jackdaw on his fist, teaching it rude words with a smirk.",
+  "rest": "He sleeps sitting against his upright bow, hunched round the quiver in his arms, still sneering.",
+  "talk": "He flicks an arrow dismissively away from himself, rolling his eyes, one hand on his hip.",
+  "angry": "He flips up his stiff collar with both hands, smiling coldly with all his teeth bare.",
+  "surprised": "He stumbles over his own spilling arrows, arms flung wide, his clothes slashed, his face stunned.",
+  "torn": "tunic slashed open from chest to waist, one sleeve hanging, trousers slit along the thigh",
+  "celebrate": "He thrusts his antler bow at the sky, chest puffed out, crowing like a rooster.",
+  "a": "He rears back behind a short piece of parapet, chest swelling, both hands cupped round his muzzle.",
+  "b": "He leans far out over the short piece of parapet, yelling furiously through his cupped hands.",
+  "other": "",
+  "windup": "He leans far back, antler bow raised in his left hand, hauling the arrow and string back with his teeth.",
+  "attack": "He lunges forward, antler bow thrust out in his left hand, jaws snapping open as the arrow flies.",
+  "carry": "Bow in left hand, right hand on quiver",
+  "swing": "none",
+  "grip": "left hand",
+  "sounds": {
+   "attack": {
+    "start": "bow",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "",
+   "work loud": "",
+   "work beside": "",
+   "leisure": "crows"
+  }
+ }
+]

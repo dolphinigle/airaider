@@ -1,0 +1,178 @@
+[
+ {
+  "id": "wolfkin-man/thrall-firearm-3",
+  "who": "Wolfkin man, towering and hugely muscled, red-gold fur, neat dark brown hair, spring-green knitted waistcoat, long feathery tail, long heavy flintlock rampart gun",
+  "idle": "He cradles the long rampart gun steeply across both arms, gazing up hopefully for an order.",
+  "sad": "He hugs his own elbows and scuffs the ground with one boot, ears drooping.",
+  "leisure": "He tenderly strokes a fluffy caterpillar crawling along his raised finger, smiling in wonder.",
+  "rest": "He dozes sitting up, hugging his upright gun, his feathery tail pulled over his nose.",
+  "talk": "He shyly raises one finger to speak, clutching the wooden tag at his hip.",
+  "angry": "He turns the wooden tag at his hip face down, hurt and glaring, muzzle quivering.",
+  "surprised": "The smoking gun's recoil flips him heels over head, buttons flying off his waistcoat.",
+  "torn": "Waistcoat burst open, shirt split across the chest, breeches ripped at one thigh",
+  "celebrate": "He bows his head low and pats it himself with one big hand, beaming.",
+  "a": "He draws the long ramrod high out of the muzzle of his upright gun, concentrating.",
+  "b": "He rams the long ramrod deep down the muzzle of his upright gun, concentrating.",
+  "other": "",
+  "windup": "He leans far back, heaving the heavy gun upright high behind him, wincing in apology.",
+  "attack": "He lunges and drops the heavy iron barrel down far in front of him, cringing in apology.",
+  "carry": "Rampart gun across both shoulders, wrists draped over",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "scraping metal",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/thrall-frost-3",
+  "who": "Wolfkin man, athletic and narrow-waisted, glossy black fur with white furry chest, long wavy ash-blond hair, blue flowered braces, snow-laden pine bough",
+  "idle": "He holds the snowy pine bough over his head like a roof, gazing dreamily far away.",
+  "sad": "He turns his old iron key in the empty air before him, head bowed, wistful.",
+  "leisure": "He kneels and peeks through the little door of a tiny snow hut, smiling tenderly.",
+  "rest": "He sits cross-legged and eats a little heap of snow from his palm, dreamy and tired.",
+  "talk": "He slowly traces mountain peaks in the air with one fingertip, wistful and far away.",
+  "angry": "He turns his back, hunched shoulders bristling with frost spikes, glancing round coldly.",
+  "surprised": "He slips on a patch of ice, legs flying up, one brace snapping loose, startled.",
+  "torn": "One brace snapped, breeches ripped up one thigh, one calf warmer unravelling",
+  "celebrate": "He tosses snow high with both hands and catches flakes on his tongue, blissful.",
+  "a": "He kneels, lifting both hands full of snow above a potion bottle in a small snow heap.",
+  "b": "He kneels, patting the snow down with both hands around the potion bottle, gentle and careful.",
+  "other": "",
+  "windup": "He coils far back, the snowy pine bough raised high behind him in both hands, solemn.",
+  "attack": "He lunges and sweeps the pine bough low and far forward, flinging up an icy gust.",
+  "carry": "Snowy pine bough on the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "wave",
+    "touches": "ice",
+    "along": [
+     "leaves"
+    ],
+    "loud": "normal"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/thrall-lightning-3",
+  "who": "Wolfkin man, athletic and hard-muscled, copper-red fur, wild static-lifted white hair, turquoise and plum striped breeches, dark chain round the shoulders, crackling lightning javelin",
+  "idle": "He plants his crackling javelin upright, chin high, straining proudly against the taut chain behind him.",
+  "sad": "He sits with his back to us, snapping feeble sparks between his fingers, shoulders slumped.",
+  "leisure": "He makes a copper coin hover between his sparking palms, smirking with fascination.",
+  "rest": "He sits slouched against his iron post and licks one scorched palm, sulking.",
+  "talk": "He levels one crackling finger at somebody, chin high, hotly demanding a rematch.",
+  "angry": "He wrenches at his iron collar with both fists, white mane sparking upright, snarling.",
+  "surprised": "His chain jerks him backward off his feet, hair exploding outward, breeches ripping, outraged.",
+  "torn": "Breeches ripped open along both thighs, both stockings in shreds",
+  "celebrate": "He bites a lightning bolt in half with his fangs, grinning in wild triumph.",
+  "a": "He rears back before a short copper rod, both sparking palms raised high, fangs bared.",
+  "b": "He slams both sparking palms onto the short copper rod, leaning in hard, fangs bared.",
+  "other": "",
+  "windup": "He coils far back, the lightning javelin raised high behind him, chain hanging slack, glaring.",
+  "attack": "He hurls the lightning javelin overarm at full stretch, chain snapping straight behind him, roaring.",
+  "carry": "Javelin low in right fist, left hauling chain",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "stab",
+    "touches": "",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "electric hum and crackle"
+  }
+ },
+ {
+  "id": "wolfkin-man/thrall-two-handed-heavy-3",
+  "who": "Wolfkin man, heavy and muscular with a round belly, dark mahogany fur, swept-back silver-grey hair, wide violet sash, thick iron collar, ram-headed maul",
+  "idle": "He bars the way, holding the ram-headed maul level before his belly, calm and unmovable.",
+  "sad": "He slowly rubs the maul's ram behind its horns, head bent, tired and gentle.",
+  "leisure": "He blows millet chaff off his open palm and watches it drift away, peaceful.",
+  "rest": "He sits against his upright maul and scoops cold porridge from a small bowl, weary.",
+  "talk": "He scratches under his iron collar and murmurs a few quiet words to somebody.",
+  "angry": "He presses his brow against the ram on his raised maul, nostrils flaring, glowering.",
+  "surprised": "He staggers back, arms flung wide, trousers bursting, his sash slipping round his knees.",
+  "torn": "Trousers burst open at both thighs, sash torn and slipped to the knees",
+  "celebrate": "He hangs his violet sash over the horns of his upright maul, smiling quietly.",
+  "a": "He reaches the maul forward, its horns hooked over the shield of a dark rival gladiator.",
+  "b": "He hauls the maul back, tearing the shield away as the dark rival gladiator stumbles forward.",
+  "other": "rival gladiator",
+  "windup": "He twists far back, the ram-headed maul drawn up high behind him in both hands, steady.",
+  "attack": "He swings the ram-headed maul sideways like a slamming gate, his whole weight behind it.",
+  "carry": "Maul dragged behind him by the right hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "heavy metal clank",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/thrall-dual-wield-3",
+  "who": "Wolfkin man, towering and hugely muscled, sand-beige fur, white muzzle, short auburn hair, tight tomato-red shirt, two small blade-edged iron bucklers, roped wrists",
+  "idle": "He rests one buckler over his heart and holds the other low before him, protective and steady.",
+  "sad": "He stares at his singed cuff, a buckler hanging loose from his other hand, sorrowful.",
+  "leisure": "He hums into a blade of grass held between his thumbs, cheeks puffed, merry.",
+  "rest": "He dozes upright on one knee, both bucklers still raised before him, head nodding.",
+  "talk": "He calls out a warning, one buckler cupped beside his mouth, urgent and brave.",
+  "angry": "He clashes both bucklers together before his chest, roaring over the rims.",
+  "surprised": "He drops to one knee, tangled in his own wrist rope, breeches ripping, jaw dropped.",
+  "torn": "Shirt torn open across the chest, one sleeve gone, breeches ripped at the thigh",
+  "celebrate": "He beats one buckler on the other above his head like a fire bell, laughing.",
+  "a": "He braces with both bucklers spread wide as a dark spear gladiator thrusts at him, fearless.",
+  "b": "He snaps both bucklers crosswise around the spear, jolting the dark spear gladiator to a halt.",
+  "other": "spear gladiator",
+  "windup": "He twists far back, both bucklers drawn up high behind him, rope trailing, fiercely set.",
+  "attack": "He spins into a deep lunge, both buckler edges slashing far forward, rope whipping behind him.",
+  "carry": "Bucklers on both forearms, rope over right shoulder",
+  "swing": "both",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "heavy metal clank",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

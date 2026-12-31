@@ -1,0 +1,176 @@
+[
+ {
+  "id": "westerner-man/elemental-5",
+  "who": "Roman man, towering and massively muscled, very broad shoulders, close-cropped dark brown hair, short trimmed beard, ridged sand-gold breastplate, brick-red quilted sleeves",
+  "idle": "He calmly holds out his open hand for a handshake, a tiny sandstorm circling behind him.",
+  "sad": "He stands with bowed head under his own small rain cloud, holding his collar up.",
+  "leisure": "He squats by a tiny dune garden, trickling golden sand from his fist, quietly absorbed.",
+  "rest": "He sits heavily on a round cushion of sand, contentedly drinking rainwater from a bowl.",
+  "talk": "He leans in and tilts one open hand, haggling evenly, the other hand on his belt.",
+  "angry": "He raises one flat hand to say stop, coldly frowning, a dark sandstorm rising behind him.",
+  "surprised": "His own sandstorm blows him backward as he clutches his shredded trousers, wide-eyed.",
+  "torn": "trousers ripped to ragged shorts, both quilted sleeves torn open to the shoulder",
+  "celebrate": "He proudly holds up a finished contract and stamps it, sparkling raindrops falling all round him.",
+  "a": "He holds a fluffy little rain cloud high in both hands above a big glass bottle.",
+  "b": "He leans down hard and squeezes the little rain cloud into the big glass bottle with both hands.",
+  "other": "",
+  "windup": "He twists away to the left, both open palms drawn back high, sand and rain gathering round them.",
+  "attack": "He lunges far to the right and claps both palms together, crushing sand and rain between them.",
+  "carry": "Rolled contract under the left arm",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "wave",
+    "touches": "earth",
+    "along": [
+     "liquid"
+    ],
+    "loud": "normal"
+   },
+   "work": "kneading or squeezing something wet",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "pebbles or dust trickling"
+  }
+ },
+ {
+  "id": "westerner-man/blood-6",
+  "who": "European man, heavy and muscular with a big round belly, tousled sandy-brown curls, short round beard, cherry-red kitchen tabard, butter-yellow shirt",
+  "idle": "He tosses a soft ball of glowing crimson dough from palm to palm, grinning hungrily.",
+  "sad": "He stands slumped with the limp crimson dough draped over his head and shoulders, pouting.",
+  "leisure": "He lifts an open spice jar to his nose and sniffs dreamily, more jars in his arm.",
+  "rest": "He kneels slumped over a big pillowy mound of crimson dough, cheek sunk in it, blissfully asleep.",
+  "talk": "He tears his glowing dough in two and heartily offers one half to the right.",
+  "angry": "He wrings a long twist of crimson dough hard between both fists, beet-red and bristling.",
+  "surprised": "He stumbles back, hiding his bare belly behind a stretched sheet of crimson dough, blushing.",
+  "torn": "tabard and shirt ripped wide open over the belly, one sleeve in rags",
+  "celebrate": "He spins a wide flat round of crimson dough high on one fingertip, dancing on one foot.",
+  "a": "He leans back at a small table, the rune-carved rolling pin pulled close on the crimson dough.",
+  "b": "He leans far over the small table, pushing the rune-carved rolling pin to the crimson dough's far edge.",
+  "other": "",
+  "windup": "He leans far back to the left, hauling a huge stretched lump of crimson dough high overhead.",
+  "attack": "He throws his whole belly forward and slams the long stretched crimson dough down far to the right.",
+  "carry": "Big crimson dough slung over the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "thump",
+    "touches": "slime",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "kneading or squeezing something wet",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/frost-5",
+  "who": "Roman man, towering and massively muscled, bare chest, bouncy light brown curls, clean-shaven, huge persimmon knit scarf, short aqua breeches, white fur boots",
+  "idle": "He chatters happily with one hand waving, snowflakes tumbling out of his open mouth.",
+  "sad": "He droops his shoulders and watches one tiny snowflake fall from his lips to his palm.",
+  "leisure": "He tugs at a big frozen-juice icicle with his tongue stuck fast to it, eyes crossed.",
+  "rest": "He sits slumped asleep, cheek on his fist, still mumbling, small icicles hanging from his lips.",
+  "talk": "He holds up both scarf ends as two hand puppets and makes them chat, laughing.",
+  "angry": "He leans forward and scolds with a wagging finger, spitting tiny hailstones, cheeks puffed.",
+  "surprised": "He jolts up on his toes as one huge ice cube pops from his mouth, eyes wide.",
+  "torn": "breeches ripped high up both thighs, hips covered, scarf hanging in long tatters",
+  "celebrate": "He spreads both arms wide under his own snowfall, catching flakes on his tongue, delighted.",
+  "a": "He leans back over two knee-high crystal towers, sucking in a huge breath, cheeks round.",
+  "b": "He bends low and blows a bridge of frost between the two knee-high crystal towers.",
+  "other": "",
+  "windup": "He rears far back to the left, both fists drawn back, chest swollen with a giant breath.",
+  "attack": "He lunges far to the right, arms flung back, blasting sharp ice shards from his wide-open mouth.",
+  "carry": "Nothing carried, both hands gesturing, scarf ends streaming",
+  "swing": "both",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "breath",
+    "blow": "swarm",
+    "touches": "ice",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "water freezes, frost crackles",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/fae-5",
+  "who": "Older Roman man, solid and strong, iron-grey hair combed flat, long aquiline nose, long mulberry coat with a broad verdigris moth-wing collar, tall pale staff",
+  "idle": "He stands stiffly with his staff planted, one finger to his pursed lips, hushing everyone.",
+  "sad": "He stoops and sweeps his fallen green dust into a tiny heap with a small brush.",
+  "leisure": "He holds an open, empty music box to his ear, eyes closed, blissful in the silence.",
+  "rest": "He sits hunched on a milestone, pressing both temples with his fingers, staff against his shoulder.",
+  "talk": "He sourly reads aloud from a very long paper list that trails down to the ground.",
+  "angry": "He points sternly away to the right and snaps the fingers of his other hand, lips tight.",
+  "surprised": "He crouches perched on top of his upright staff, clinging on tight, scandalised.",
+  "torn": "long coat shredded to ribbons below the sash, one sleeve torn off",
+  "celebrate": "He holds out one flat palm where a tiny fairy dances, and grudgingly almost smiles.",
+  "a": "He bends to a small bell on a stand, a felt strip looped loosely round its clapper.",
+  "b": "He leans back and pulls the felt strip tight round the small bell's clapper with both hands.",
+  "other": "",
+  "windup": "He coils away to the left, the tall staff drawn back upright in both hands, scowling.",
+  "attack": "He lunges far to the right and raps the staff's tip forward, green dust bursting from it.",
+  "carry": "Staff upright in right hand, left covering ear",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "earth"
+    ],
+    "loud": "normal"
+   },
+   "work": "cloth tied or wrapped",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/throwing-5",
+  "who": "Older European man, solid and strong, dark brown hair with silver temples brushed back, clean-shaven, knee-length sapphire velvet robe with wide funnel sleeves, silver daggers",
+  "idle": "He holds a silver dagger up close and coldly inspects its jewel through a small loupe.",
+  "sad": "He gently closes a small box holding two rings, head bowed, lonely.",
+  "leisure": "He turns a cut crystal before a candle, rainbows falling across him, quietly enchanted.",
+  "rest": "He dozes upright in a high-backed chair, chin sunk, one silver dagger still raised in his hand.",
+  "talk": "He coolly presents a big gem balanced on his dagger's tip, chin raised, naming his price.",
+  "angry": "He grinds a flawed gem under his pointed shoe, looking down his nose at it.",
+  "surprised": "He recoils and throws up one wide funnel sleeve before his face, blushing.",
+  "torn": "velvet robe slashed to ribbons at chest and skirt, other sleeve torn off",
+  "celebrate": "He pins a big jewelled brooch on his own chest, chin high, with a small proud smile.",
+  "a": "He coldly raises a silver dagger high in his right hand above a thrall dawdling on a sack.",
+  "b": "His right arm swings down, the silver dagger stuck beside the foot of the thrall, who leaps up.",
+  "other": "thrall",
+  "windup": "He twists away to the left, three jewelled daggers fanned in his right hand, raised high behind him.",
+  "attack": "He lunges far to the right, wide sleeve streaming, flicking three jewelled daggers from his right hand.",
+  "carry": "Daggers fanned in right hand, left behind back",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "blade stabs into straw",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

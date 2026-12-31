@@ -1,0 +1,138 @@
+[
+ {
+  "id": "wolfkin-man/lore-6",
+  "who": "Wolfkin man, towering and hugely muscled, coal-black fur with smoky grey chest, wild copper topknot, tangerine gown tied round his waist, ancient painted urn",
+  "idle": "He hugs a mended urn tenderly to his chest, glue brush behind his ear, scowling at the viewer.",
+  "sad": "He kneels and sweeps pottery dust into his palm with the glue brush, shoulders sagging.",
+  "leisure": "He sits cross-legged, shaping a tiny pinch pot from wet clay in his huge hands, utterly absorbed.",
+  "rest": "He sits slumped against his big urn, picking dried glue off his fingers with a huge yawn.",
+  "talk": "He holds up the urn and jabs his glue brush at a hairline crack, lecturing hotly.",
+  "angry": "He roars straight down into the empty urn, gripping it in both hands, ears burning pink.",
+  "surprised": "He stumbles back, clutching the urn before his hips, jaw dropped and ears bolt upright.",
+  "torn": "Breeches burst wide open at both thighs, shirt in shreds, hips covered",
+  "celebrate": "He drains a big mended bowl with his head thrown back, one fist punching the air.",
+  "a": "He lifts a curved shard high above the gap in a small urn, glue brush between his teeth.",
+  "b": "He leans in and presses the shard into the gap in the small urn, glue brush between his teeth.",
+  "other": "",
+  "windup": "He twists away to the left, urn tucked under his left arm, right fist cocked high, snarling.",
+  "attack": "He lunges far to the right with a huge right punch, urn safe under his left arm, roaring.",
+  "carry": "Urn on the left shoulder, glue brush between teeth",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "small piece clicks into place",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/holy-5",
+  "who": "Wolfkin man, thin, wiry and long-limbed, snow-white fur, wild tufted black hair, ragged open ivory vestment with coral lining, giant hoop-wide golden halo",
+  "idle": "He leans out through his upright giant halo, head tilted, smiling at the viewer without blinking.",
+  "sad": "He sits hunched with the dimmed halo hanging slumped round his neck, his smile gone.",
+  "leisure": "He slices an apple paper-thin on the edge of his upright halo, tongue out in delight.",
+  "rest": "He hangs folded over his floating halo like washing, arms and legs dangling, fast asleep.",
+  "talk": "He leans far too close to the right, whispering with a wide grin, hands politely folded.",
+  "angry": "He runs his thumb slowly along the edge of his upright halo, unsmiling, staring coldly.",
+  "surprised": "He hops back holding the halo round his hips with both hands, gaping in thrilled shock.",
+  "torn": "Vestment sliced into ribbons, one sleeve gone, shorts nicked, hips covered",
+  "celebrate": "He spins the giant halo on one raised foot, arms flung wide, cackling with his tongue out.",
+  "a": "He bends low and dunks a wooden charm into a small basin of holy water, grinning.",
+  "b": "He stretches up and flicks the wet wooden charm skyward over the small basin, water flying, grinning.",
+  "other": "",
+  "windup": "He coils away to the left, the giant halo drawn back low in both hands, grinning wildly.",
+  "attack": "He slashes the halo's edge upward to the right with both hands, whole body flung after it, laughing.",
+  "carry": "Upright halo rolling along under the right paw",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "splash",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/firearm-5",
+  "who": "Wolfkin man, huge and burly like a bear, plush pale cream fur, coral oilskin smock, big floppy ink-blue hat, short brass flare gun",
+  "idle": "He peeks shyly over the floppy hat held to his blushing face, flare gun dangling low.",
+  "sad": "He wrings his floppy hat in both hands, head bowed, ears drooping, sniffling.",
+  "leisure": "He sits hunched over a bottle, easing a tiny ship into its neck with great care.",
+  "rest": "He sits slouched on a fat coil of rope, munching a pickled herring, eyes half shut.",
+  "talk": "He spells out his words with both arms flung wide like signal flags, giggling and blushing.",
+  "angry": "He slams the breech of his flare gun shut with his palm, huffing and blushing furiously.",
+  "surprised": "He lands flat on his bottom, legs in the air, the misfired flare gun smoking in his hand.",
+  "torn": "Smock blown to rags across chest and belly, one trouser leg torn off, hips covered",
+  "celebrate": "He twirls on one foot with his flare gun held out, a coral flare trail ringing him, beaming.",
+  "a": "He pulls the lever of a small signal lantern down, its shutter closed, peering out keenly.",
+  "b": "He pushes the lever of the small signal lantern up, its shutter open and shining, peering out keenly.",
+  "other": "",
+  "windup": "He leans away to the left, flare gun drawn back high in his right hand, hat pulled over his blush.",
+  "attack": "He fires the flare gun at full reach to the right, the recoil flinging his big body backward.",
+  "carry": "Flare gun on the right shoulder, left hand clutching hat",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gun",
+    "blow": "burst",
+    "touches": "fire",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "metal gate or lid opens",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/nature-6",
+  "who": "Wolfkin man like a red fox, athletic and narrow-waisted, white-tipped tail, neat chestnut hair, rhubarb-pink tunic, short leaf-green cape, slim brass soil rod",
+  "idle": "He raises one correcting finger at the viewer, soil rod tucked under his arm, one brow up.",
+  "sad": "He kneels and strokes a wilted rhubarb stalk lying across his palm, ears and tail drooping.",
+  "leisure": "He sits cross-legged, dipping a raw rhubarb stalk into a honey pot, happily crunching another bite.",
+  "rest": "He dozes on his feet, chin propped on his upright soil rod, one correcting finger still raised.",
+  "talk": "He holds out a pinch of soil between his fingertips and lectures over it, smug and exact.",
+  "angry": "He snaps a rhubarb stalk in two with both hands, still lecturing, ears flat back.",
+  "surprised": "He sits plopped in a split seed sack, legs kicked up, seeds spilling, ears bolt upright.",
+  "torn": "Breeches burst open at both thighs, tunic split down the chest, hips covered",
+  "celebrate": "He struts with a huge rhubarb leaf for a crown, soil rod held up like a sceptre.",
+  "a": "He pulls the soil rod up high out of a small mound of earth with both hands, brow raised.",
+  "b": "He leans down and pushes the soil rod deep into the small mound of earth with both hands.",
+  "other": "",
+  "windup": "He leans back to the left, the brass rod raised high behind his head in his right hand, smirking.",
+  "attack": "He lunges far to the right and raps the brass rod down smartly with his right hand, smirking.",
+  "carry": "Soil rod as a cane in the right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "spade into earth",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

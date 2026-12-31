@@ -1,0 +1,176 @@
+[
+ {
+  "id": "easterner-man/lightning-5",
+  "who": "A Japanese man, towering and massively muscled, with neat ash-brown hair, a short chin beard, three layered aprons and a crackling twig broom.",
+  "idle": "He bows a little, hugging his crackling broom to his chest with an eager, tired smile.",
+  "sad": "He wrings the hem of his apron in both fists, crying big tears onto it.",
+  "leisure": "He secretly nibbles a sweet bean cake held in both hands, eyes closed in bliss.",
+  "rest": "He sits nodding off on an upturned bucket, still drying a bowl with a cloth.",
+  "talk": "He dries his hands on his apron and nods eagerly to somebody on the right.",
+  "angry": "He scrubs a bowl furiously with a rag, smiling through clenched teeth.",
+  "surprised": "He catches falling bowls in both hands and on one raised foot, gasping in panic.",
+  "torn": "the robe ripped wide open across the chest, both sleeves in shreds",
+  "celebrate": "He flings all three aprons high into the air, laughing with relief, finally free.",
+  "a": "He stretches up and presses a rag on top of a big grimy, glowing crystal ball.",
+  "b": "He bends low and drags the rag down the side of the big grimy, glowing crystal ball.",
+  "other": "",
+  "windup": "He twists far back to the left, the crackling broom raised high in both hands.",
+  "attack": "He lunges and sweeps the crackling broom low and far to the right, anxiously eager.",
+  "carry": "Broom on right shoulder, bowls on left palm",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "wave",
+    "touches": "",
+    "along": [
+     "leaves"
+    ],
+    "loud": "normal"
+   },
+   "work": "polishing with a cloth",
+   "work loud": "soft",
+   "work beside": "low magic hum",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/holy-5",
+  "who": "A Japanese man, athletic and hard-muscled, with wild jaw-length black hair, light stubble, a candy-pink quilted gambeson and floating golden needles.",
+  "idle": "He lifts one corner of his mouth with a golden light needle, his brows still sad.",
+  "sad": "He stares curiously at his own tear, balanced on one raised fingertip.",
+  "leisure": "He holds up a small wooden mask and copies its wide grin, eyes unblinking.",
+  "rest": "He lies, legs up on a stool, while golden needles stitch a glowing blanket over him.",
+  "talk": "He tilts his head and asks a question, a floating golden needle pointing at his heart.",
+  "angry": "He pushes his brows down into a frown with both thumbs, his mouth perfectly calm.",
+  "surprised": "He pokes a finger out through a big hole in his gambeson, mouth perfectly round.",
+  "torn": "the gambeson burst open across chest and belly, one sleeve hanging off",
+  "celebrate": "He jumps with both arms thrown straight up, his face perfectly blank.",
+  "a": "He bends low over a wooden charm in his left hand, pushing a golden needle in.",
+  "b": "He leans back, pulling the golden needle high on its glowing thread from the wooden charm.",
+  "other": "",
+  "windup": "He coils back to the left, golden needles fanned between the fingers of his raised hand.",
+  "attack": "He lunges and flicks his right hand open, golden needles shooting far to the right, blank-faced.",
+  "carry": "Empty hands, golden needles trailing behind him",
+  "swing": "both",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "swarm",
+    "touches": "",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "thread pulled through cloth",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/leadership-6",
+  "who": "A Japanese man, towering and massively muscled, with high-swept blond hair, a scarred cheek, a long white coat and a large conch horn.",
+  "idle": "He leans on his upright wooden sword with both hands, chin thrust out, smirking.",
+  "sad": "He presses a torn headband to his brow with both fists, head bowed in grief.",
+  "leisure": "He tattoos a crooked star onto his own forearm with a needle, grinning proudly.",
+  "rest": "He sits slumped asleep, snoring into the great conch horn in his lap.",
+  "talk": "He squats low, forearms on his knees, growling encouragement to somebody on the right.",
+  "angry": "He taps his own stuck-out jaw with one finger, daring somebody to hit him.",
+  "surprised": "He reels backward on one heel, arms flailing, his coat blown inside out, jaw hanging.",
+  "torn": "the undershirt split down the chest, the coat hem and one trouser leg ripped",
+  "celebrate": "He flexes one huge arm and kisses his own bicep, eyes shut with pride.",
+  "a": "He stands tall, arms stretched forward, beside a wobbling adult recruit standing the same way.",
+  "b": "He drops into a deep squat, arms stretched forward, beside the adult recruit squatting shakily.",
+  "other": "adult recruit",
+  "windup": "He rears back to the left, wooden sword high behind his head in both hands.",
+  "attack": "He smashes the wooden sword down far to the right, its blade snapping into splinters, snarling.",
+  "carry": "Wooden sword across both shoulders, wrists hooked over",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cloth rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/draconic-5",
+  "who": "A Japanese man, athletic with bare muscled arms, shaggy black hair, stubble, dark fur shoulders, a green jack and a hound-sized copper dragon.",
+  "idle": "He shoves a copper coin into his small dragon's open mouth, looking away and blushing.",
+  "sad": "He hides his face in his fur collar while his small dragon tugs at his belt.",
+  "leisure": "He sits hunched over a small rag doll, sewing it and glancing guiltily aside.",
+  "rest": "He sits against his dragon, gruffly holding out the bigger half of a dumpling to it.",
+  "talk": "He mutters excuses to somebody on the right, nudging his dragon behind his leg, blushing.",
+  "angry": "He hurls his coin pouch at the ground, glowering, coins bouncing up.",
+  "surprised": "He dangles by the belt from his flying dragon's jaws, arms and legs kicking, eyes wide.",
+  "torn": "the jack ripped open down the front, one trouser leg in rags",
+  "celebrate": "He hoists his dragon high overhead in both hands, grinning with all his heart.",
+  "a": "He raises a mallet high over the chisel on a wooden charm, his dragon beside him.",
+  "b": "He strikes the mallet down on the chisel, his dragon puffing shavings off the wooden charm.",
+  "other": "",
+  "windup": "He coils back to the left, right elbow drawn up high, sheathed in glowing copper scales.",
+  "attack": "He throws his whole body to the right, ramming his copper-scaled right elbow forward, teeth clenched.",
+  "carry": "Left fist on coin pouches, dragon at heel",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "metal",
+    "along": [
+     "coins"
+    ],
+    "loud": "normal"
+   },
+   "work": "hammer on wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/spirit-nature-5",
+  "who": "A Korean man, older, solid and handsome, with swept-back black hair, silver temples, a short beard, a web-embroidered shoulder cape and a glowing cat-sized spider.",
+  "idle": "He strokes the glowing spider on his forearm, smiling knowingly, his open compass in that hand.",
+  "sad": "He gazes down at a small collapsed palace of web drooping over both palms.",
+  "leisure": "He sits plucking a glowing web strung like a small harp, his spider perched on top.",
+  "rest": "He sits soaking his feet in a small tub while his spider rubs his shoulders.",
+  "talk": "He frames a grand view between both raised hands, smiling warmly at somebody on the right.",
+  "angry": "He snaps the compass lid shut in one fist, still smiling, his eyes cold.",
+  "surprised": "He swings by both hands from a single web thread, legs flying, blinking in alarm.",
+  "torn": "the coat and shoulder cape in long ribbons, one trouser leg split",
+  "celebrate": "He clinks a small wine cup against his spider's raised leg, laughing warmly.",
+  "a": "He turns a big round wooden charm far left, his spider winding silver thread onto it.",
+  "b": "He turns the big round wooden charm far right, his spider winding silver thread onto it.",
+  "other": "",
+  "windup": "He coils back left, right arm raised high behind him, the glowing spider crouched on it.",
+  "attack": "He lunges and flings his right arm forward, the glowing spider leaping off to the right.",
+  "carry": "Open compass in right palm, spider on shoulder",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "bite",
+    "touches": "spirit",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "thread winding on a spool",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "lute or harp"
+  }
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "orc-man/thrall-magic-unorthodox-3",
+  "who": "Orc man, athletic and narrow-waisted, pale ash-jade skin, one long ivory-white plait, straight ankle-length lavender-grey coat, great two-pronged steel tuning fork",
+  "idle": "He gazes out between the two prongs of his upright tuning fork, cold and far away.",
+  "sad": "He stretches one hand after a last pale ring of sound drifting away, quietly lost.",
+  "leisure": "He hums over a metal plate on his palm, watching its sand form a star.",
+  "rest": "He sleeps sitting against his upright tuning fork, his long plait wound over both ears.",
+  "talk": "He speaks coldly past someone, the upright tuning fork planted at arm's length as a barrier.",
+  "angry": "He holds the ringing fork to a drinking glass and shatters it, his face ice cold.",
+  "surprised": "He clamps both hands over his ears and doubles up, wincing, his coat burst open.",
+  "torn": "the long felt coat burst open down the chest, one sleeve and the hem ripped",
+  "celebrate": "He holds the ringing fork high, eyes closed, his long plait swaying to its note.",
+  "a": "He swings a small mallet back from a crystal bell on a stand, one fingertip raised, listening.",
+  "b": "He taps the crystal bell on its stand with the small mallet, one fingertip stilling its rim.",
+  "other": "",
+  "windup": "He coils far to the left, the great tuning fork drawn back upright in both hands.",
+  "attack": "He lunges far to the right, ramming the ringing fork forward with both hands, coldly calm.",
+  "carry": "Tuning fork upright in the right fist",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "ring",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "tapping glass",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "low magic hum"
+  }
+ },
+ {
+  "id": "orc-man/thrall-dark-3",
+  "who": "Towering, massively muscled orc man, dark pewter-green skin, shaved head with one long black tail of hair, iron collar, chained wrists, tiger-sized black shadow spider",
+  "idle": "He threads a needle with chained hands, smiling faintly, his huge shadow spider looming over him.",
+  "sad": "He sits hugging his knees beneath the lowered belly of his huge spider, staring at nothing.",
+  "leisure": "He embroiders a violet spider onto the guard's cloak spread over his knees, quietly pleased.",
+  "rest": "He sits sipping soup from a bowl while his spider holds up his chain with one leg.",
+  "talk": "He politely counts off the rules on his fingers, smiling faintly, his spider crouched behind him.",
+  "angry": "He slowly stitches shut the mouth of a small cloth guard doll, staring coldly.",
+  "surprised": "He dangles by both chained hands from a thick spider thread, startled, his shirt in rags.",
+  "torn": "the black shirt in rags across chest and belly, one trouser leg ripped to the knee",
+  "celebrate": "His spider hoists his chained wrists high from behind like a champion's, and he smiles calmly.",
+  "a": "He raises both chained hands, his spider hanging high above a cursed mask on a stand.",
+  "b": "He lowers both chained hands, his spider now down on the cursed mask, wrapping it in dark web.",
+  "other": "",
+  "windup": "He twists far left, both chained fists hauling a shadow thread back high, his spider crouched low.",
+  "attack": "He throws himself right, yanking the shadow thread forward with both fists as his spider pounces ahead.",
+  "carry": "Guard's cloak folded over both chained wrists",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "bite",
+    "touches": "shell",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "cloth tied or wrapped",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "orc-man/thrall-firearm-3",
+  "who": "Towering, massively muscled orc man, basil-green skin, wild hacked burnt-orange mane and sideburns, long ivory tusks, iron collar, chained wrists and ankles, heavy axe-bladed pistol",
+  "idle": "He lifts his axe-pistol to his lips and blows off the smoke, chin high and proud.",
+  "sad": "He sits with his back turned, mane hanging over his face, the axe-pistol dropped beside him.",
+  "leisure": "He toots a little goat horn in his chained hands, cheeks bulging, thoroughly enjoying himself.",
+  "rest": "He snores flat on his back, mouth open, both fettered feet propped up on a rock.",
+  "talk": "He jerks his chin defiantly at someone, jeering, the broken chain swinging from his collar.",
+  "angry": "He glares over a written order skewered on the axe blade of his pistol, teeth bared.",
+  "surprised": "He hops on one fettered foot, chained hands thrown up, shocked, his shirt ripping wide open.",
+  "torn": "the orange shirt ripped wide open from collar to belt, one breeches knee torn",
+  "celebrate": "He headbutts the air, bellowing with joy, mane flying and chained fists clenched.",
+  "a": "He flings a small wooden shield just overhead, chained hands at his chest, axe-pistol in his right.",
+  "b": "He thrusts the axe-pistol straight up in his right hand, blasting the wooden shield overhead to splinters.",
+  "other": "",
+  "windup": "He rears back to the left, the axe-pistol raised high overhead in both hands, snarling.",
+  "attack": "He hurls himself right, chopping the pistol's axe blade down at full reach with both hands.",
+  "carry": "Axe-pistol in the right fist, left gripping chain",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "gunshot",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": "horn far off"
+  }
+ },
+ {
+  "id": "orc-man/thrall-polearm-3",
+  "who": "Heavy, muscular orc man with a round belly, soft lichen-green skin, loose russet waves, open periwinkle smock, frayed ankle rope, long-shafted knife with broad curved blade",
+  "idle": "He leans his cheek on his upright long knife, smiling wistfully at a swallow on its tip.",
+  "sad": "He squats under a handful of thatch held overhead like a roof, staring sadly far away.",
+  "leisure": "He thatches a tiny straw roof onto the shell of a snail on his palm, smiling tenderly.",
+  "rest": "He sits on a low ledge, legs dangling, dreamily eating bread and an onion.",
+  "talk": "He slants both hands together into a roof, wistfully describing his home to someone.",
+  "angry": "He turns his broad back and looks over his shoulder, hurt, gripping his straw ring.",
+  "surprised": "He slides backward as if off a roof, arms and legs flying, startled, his smock ripped.",
+  "torn": "the smock ripped off one shoulder and open to the belt, one sleeve in shreds",
+  "celebrate": "He tosses armfuls of loose straw high into the air like confetti, laughing softly.",
+  "a": "He bends low and clasps the hand of a beaten gladiator sprawled on the ground, smiling gently.",
+  "b": "He leans back and hauls the beaten gladiator up onto his feet by the hand, smiling gently.",
+  "other": "beaten gladiator",
+  "windup": "He coils far to the left, the long knife drawn back high in both hands, quietly determined.",
+  "attack": "He reaps a wide low arc to the right with the long knife, both hands outstretched, smock billowing.",
+  "carry": "Long knife on the right shoulder",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cloth rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]
