@@ -19,7 +19,7 @@ The designer's rule is D-1103 point 4088, verbatim there. The page fills in what
 By hand, on paper. The page: https://claude.ai/artifact/CRV1MJhBTWGo7SKmHt3WbJ, source `page/index.html` (its two pictures are the accepted tier 1 rooms).
 
 - **Work by level:** the core table's merc work, 1 to 38.5 (`P.captives.defiance`).
-- **Weeks (point 4091):** by the captive's stars 1 to 5★ in half steps 4, 8, 12, 16, 24, 32, 48, 64, 80, × 8^(−(level − 1) ÷ 20), up to a whole week, at least 1: the row is the highest level whose work the trainer reaches. Then × each trait, up again. The table of 21 × 9 is made by `base` in `page/index.html`, the two trait tables are `WAY` there.
+- **Weeks (points 4091, 4093):** by the captive's stars 1 to 5★ in half steps 8, 12, 16, 24, 32, 48, 64, 96, 128, × 8^(−(level − 1) ÷ 20), up to a whole week, at least 1: the row is the highest level whose work the trainer reaches. Then × each trait, up again. The table of 21 × 9 is made by `base` in `page/index.html`, the two trait tables are `WAY` there.
 - **Work lost** = 50% × each trait, at most all; **mood** = −50% of the need of their own level × each trait. Both shrink evenly to nothing over the weeks.
 - Dropped on the way: a straight curve, 25% a star, added percents held at ±75% (4089), traits Quiet, Gregarious, Greedy, Temperate.
 

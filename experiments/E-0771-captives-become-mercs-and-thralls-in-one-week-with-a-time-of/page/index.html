@@ -92,21 +92,20 @@ tr.on{background:var(--mercbg)}td.col,th.col{font-weight:700;color:var(--ink)}tr
 <h3 style="margin-top:34px">Captive to merc</h3><div class="two" id="g1"></div>
 <h3 style="margin-top:34px">Captive to thrall</h3><div class="two" id="g2"></div>
 <h3 style="margin-top:34px">Having thralls</h3><div class="two" id="g3"></div>
-<ul style="margin-top:24px;max-width:75ch"><li>There are 54 goals instead of 51. Each pays 3 points, so all of them reach 202 instead of 193.</li><li>4 weeks is possible in the middle of the game: a 2★ needs a level 12 trainer’s work, a 1½★ only level 8. So neither goal is marked as hard.</li><li>The three new goals each need a woodcut and a decoration to win. I propose those once the goals are fine.</li></ul>
+<ul style="margin-top:24px;max-width:75ch"><li>There are 54 goals instead of 51. Each pays 3 points, so all of them reach 202 instead of 193.</li><li>4 weeks takes a level 12 trainer’s work for a 1½★, level 15 for a 2★ and level 21 for a 3★. So both recovery goals are marked as hard.</li><li>The three new goals each need a woodcut and a decoration to win. I propose those once the goals are fine.</li></ul>
 </div></section>
 
 <section class="band panel" id="changes"><div class="in"><h2>What changes elsewhere</h2><div id="chl"></div></div></section>
 
 <section class="band" id="ask"><div class="in"><h2>Still mine: fine, or change?</h2>
 <div class="ask">
-<div><h3>1. Your nine numbers</h3><p>I read 4, 8, 12, 16, 24, 32, 48, 64, 80 as the weeks with the worst trainer. The best trainer brings each down to an eighth: 1 week for a 1★, 10 for a 5★.</p></div>
-<div><h3>2. The goal names</h3><p><b>Changing sides</b> and <b>One of us</b> for mercs, <b>Introduction to thralls</b> and <b>A new master</b> for thralls.</p></div>
-<div><h3>3. Count to Ten: 10 weeks or less</h3><p>It fits the name, and it is hard for a 5★.</p></div>
+<div><h3>1. The goal names</h3><p><b>Changing sides</b> and <b>One of us</b> for mercs, <b>Introduction to thralls</b> and <b>A new master</b> for thralls.</p></div>
+<div><h3>2. Count to Ten: 20 weeks or less</h3><p>A 5★ now needs 16 weeks even with the best trainer, so 10 would only work with the right traits.</p></div>
 </div></div></section>
 <script>
 {
 const WP=[1,1.52,2.05,2.6,3.18,3.85,4.63,5.52,6.54,7.7,9,10.42,11.96,13.71,15.77,18.27,21.38,25.08,29.26,33.8,38.5];
-const SW=[4,8,12,16,24,32,48,64,80],up=x=>Math.ceil(x-1e-9),$=i=>document.getElementById(i),on=new Set(['Stubborn']);
+const SW=[8,12,16,24,32,48,64,96,128],up=x=>Math.ceil(x-1e-9),$=i=>document.getElementById(i),on=new Set(['Stubborn']);
 const base=(i,h)=>Math.max(1,up(SW[h]*Math.pow(8,-i/20)));
 const WAY={
 merc:[['How long it takes','the weeks',[['Stubborn','Fickle',50,'holds on to the old life','forgets it in a week'],['Proud','Humble',25,'cannot accept having been caught','never thought much of themselves'],['Zealous','Cynical',25,'still believes in the old cause','one company is like another']]],
@@ -123,7 +122,7 @@ $('chips').innerHTML=T.flatMap(t=>t[2].flatMap(([p,q])=>[p,q])).map(n=>`<button 
 const draw=()=>{T=WAY[way];$('wm').setAttribute('aria-pressed',way==='merc');$('wt').setAttribute('aria-pressed',way==='thrall');$('mt').textContent=way==='merc'?'Morale':'Terror';const i=$('lv').value-1,st=+$('st').value,h9=(st-1)*2,w=Math.max(1,up(base(i,h9)*mul(0))),lost=.5*mul(1),N=Math.max(32,w);
 $('lvn').textContent=i+1;$('wp').textContent=WP[i]+' work';$('stn').textContent=String(st).replace('.5','½')+'★';$('w').textContent=w;$('wk').textContent=Math.max(0,Math.round(100-100*lost));$('md').textContent=Math.round(50*mul(2));
 let all=0,h='';for(let k=0;k<N;k++){const v=k<w?Math.max(0,1-lost*(1-k/w)):1;all+=1-v;h+=`<i class="${k<w?'':'full'}" style="height:${v*100}%"></i>`}
-$('bw').innerHTML=h;$('last').textContent=N;const n=Math.max(1,Math.round(all));$('lost').textContent=`Over that time they lose about ${n} week${n>1?'s’':'’s'} worth of their own work.`;
+$('bw').innerHTML=h;$('bw').style.gap=N>48?0:'2px';$('last').textContent=N;const n=Math.max(1,Math.round(all));$('lost').textContent=`Over that time they lose about ${n} week${n>1?'s’':'’s'} worth of their own work.`;
 document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',on.has(b.dataset.t)));
 document.querySelectorAll('#tables tr[data-i]').forEach(t=>t.classList.toggle('on',+t.dataset.i===i));
 for(const c of document.querySelectorAll('#tables tr'))[...c.cells].forEach((d,n)=>d.classList.toggle('col',n===h9+2))};
@@ -137,10 +136,10 @@ goals('g0',[
 ['Runaways','Appears the first time somebody runs away. Any order.','Captives and thralls can run away. You have three weeks to catch them.',[['Catch a captive or thrall who ran away'],['Buy an upgrade against escapes','The Torture Room, Whipping Yard and Guard Post have one each.']]]]);
 goals('g1',[
 ['Changing sides','After “The first captive”. Appears when you take in your first captive. In order.','A captive can leave the cell and join your company as a merc. It takes one week.',[['Build the Training Hall'],['Assign a merc to convert a captive to a merc','Choose a trainer with Leadership in the Training Hall.'],['Wait a week for the conversion to complete']],'New.'],
-['One of us','After “Changing sides”. Any order.','Mercs who were your captives need time to get over their captivity and make new friends. Until then they are unhappy and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer.',[['Have a converted merc who has fully recovered'],['Convert a captive to a merc who needs 4 weeks or less to recover','You see the weeks before you start.']],'New.']]);
+['One of us (hard)','After “Changing sides”. Any order.','Mercs who were your captives need time to get over their captivity and make new friends. Until then they are unhappy and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer.',[['Have a converted merc who has fully recovered'],['Convert a captive to a merc who needs 4 weeks or less to recover','You see the weeks before you start.']],'New.']]);
 goals('g2',[
 ['Introduction to thralls','After “The first captive”. Appears when you take in your first captive. In order.','Thralls are completely optional: you can play the whole game with only mercs. A thrall takes half the manpower of a merc, gets no wage and uses fewer goods, but needs Thrallmasters to be kept under control.',[['Build the Thrall Exercise Yard'],['Assign a merc to convert a captive to a thrall','Choose a trainer with Intimidation in the Thrall Exercise Yard.'],['Wait a week for the conversion to complete']],'Changed, was “The first thrall”.'],
-['A new master','After “Introduction to thralls”. Any order.','New thralls still dream of freedom, and need time to learn who their master is. Until then they fear you less and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer.',[['Have a thrall who has fully recovered'],['Convert a captive to a thrall who needs 4 weeks or less to recover','You see the weeks before you start.'],['Convert a thrall back into a captive','Use “Back to the pens” on the thrall’s page. It needs a free pen.']],'New.']]);
+['A new master (hard)','After “Introduction to thralls”. Any order.','New thralls still dream of freedom, and need time to learn who their master is. Until then they fear you less and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer.',[['Have a thrall who has fully recovered'],['Convert a captive to a thrall who needs 4 weeks or less to recover','You see the weeks before you start.'],['Convert a thrall back into a captive','Use “Back to the pens” on the thrall’s page. It needs a free pen.']],'New.']]);
 goals('g3',[
 ['Under control','After “Introduction to thralls”. Appears when you have your first thrall.','Every thrall has Defiance, which grows with their level. If it is higher than your Control, Terror falls.',[['Build any Control building','Build the Torture Room, Whipping Yard or Guard Post.'],['Assign a worker to a Control building']]],
 ['More Control','After “Under control”. Any order.','More thralls mean more Defiance, so you need more Control.',[['Buy a toggle for a Control building'],['Build a second Control building'],['Assign a worker to the second Control building']]],
@@ -153,9 +152,9 @@ $('chl').innerHTML=[
 ['Toggles','The toggles of the two buildings now also count in a week whose only lesson turns a captive into a thrall. Until now they rested then, since the work didn’t matter.'],
 ['No free bed or cell','The conversion can’t be started. Until now it could, and they waited in the building for a place.'],
 ['Thrall sent back, then turned again','It starts anew, with the new trainer’s weeks.'],
-['The epithet Count to Ten','A wrathful person converts a 5★ captive who needs 10 weeks or less to recover. That takes the very best trainer, or a captive with helpful traits. Its line: “Wrathful. They stayed calm for a whole week.”'],
+['The epithet Count to Ten','A wrathful person converts a 5★ captive who needs 20 weeks or less to recover. That takes a level 19 trainer’s work, or less if the captive has helpful traits. Its line: “Wrathful. They stayed calm for a whole week.”'],
 ['Events','Any event that speeds up a conversion shortens the recovery instead. I check their stories for “weeks of talking”.'],
-['Balance','With a level 6 trainer, a 2★ loses about 2 weeks of work, a 5★ about 12. It goes into the balance pass that is planned anyway.']
+['Balance','With a level 6 trainer, a 2★ loses about 3 weeks of work, a 5★ about 20. It goes into the balance pass that is planned anyway.']
 ].map(c=>`<div class="ch"><b>${c[0]}</b><span>${c[1]}</span></div>`).join('');
 draw();
 }
