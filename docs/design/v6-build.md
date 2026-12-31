@@ -245,7 +245,7 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 **Beside it:**
 
 - **The AI server,** from step 3 on, by a session of its own; it joins the game in steps 5 and 6, credit and drawing in step 7.
-- **Steam:** account and papers early, since they take weeks and the credit can't be tested without them. The page, the pictures and the trailer from step 6 on.
+- **Steam:** the papers for the account are handed in (30 December 2026, 3858); the check may take until about March 2027. The credit can't be tested with Steam before. The page, the pictures and the trailer from step 6 on.
 
 **How the sessions share the work:** steps 1 and 2 are one session's. After them, a session takes a whole module: its rules, its text version, its screens, its tests. Nobody changes another's system; they ask for a new call. A system is finished when the checks of section 11 pass, not before.
 
@@ -276,3 +276,4 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 | 5 | **Pictures, sound, effects** *(done 2026-12-31)* | names, packs, what is loaded when, how big the game gets | [v6-media.md](v6-media.md) |
 | 6 | **The AI server** *(done 2026-12-31)* | the form of each request, credit, what happens when it is late or off | [v6-ai.md](v6-ai.md) |
 | 7 | **The work** *(done 2026-12-31)* | the tasks in their order, each small enough for one session, each with its proof | [v6-work.md](v6-work.md) |
+| 8 | **Planning again, with what was settled after the plan** *(to do, once the popups are accepted; 4133)* | whether every new feature has its rule, its page, its screen and its task | [v6-work.md](v6-work.md) section 1a |
