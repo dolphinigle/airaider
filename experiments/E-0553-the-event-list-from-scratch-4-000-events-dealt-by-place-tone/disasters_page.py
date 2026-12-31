@@ -4,11 +4,11 @@ from PIL import Image
 import buildings
 O = 'raw/disasters/page/'; shutil.rmtree(O, ignore_errors=True); os.makedirs(O + 'pics'); P = '/mnt/work/airaider/airaider-events/pics/'; e = html.escape
 E = {x['id']: x for x in map(json.loads, open('table/final/four.jsonl'))}; WHO = ['men only', 'women only', 'man, with women', 'woman, with men']; N = {1: 'Tomas', 2: 'Ingrid', 3: 'Tomas', 4: 'Ingrid'}
-S = [('e4283', 'Food', 'we have a Dock', 'a quarter of all our food goods', 'Before: the Dock made far less for a week.'),
-     ('e1605', 'Clothing', 'any week', 'half of all our clothing goods', 'Before: only cloaks.'),
-     ('e1308', 'The thralls\u2019 discipline', 'we have at least one thrall', 'half of all goods for the thralls\u2019 discipline: chains, ropes, cages and the like', 'Before: only chains.'),
-     ('e4467', 'Smithy', 'we have a Smithy', 'half of all goods made at the Smithy, and it makes half as much for two weeks', 'Before: this week\u2019s quest had stronger foes and paid more.'),
-     ('e1212', 'Studio', 'we have a Studio and a proud merc', 'a quarter of all goods made at the Studio, and it makes a quarter less for a week', 'Before: only jewelry.')]
+S = [('e4283', 'Food', 'we have a Dock', 'half of all our food goods', 'Before: the Dock made far less for a week.'),
+     ('e1605', 'Clothing', 'any week', '90% of all our clothing goods', 'Before: only cloaks.'),
+     ('e1308', 'The thralls\u2019 discipline', 'we have at least one thrall', '90% of all goods for the thralls\u2019 discipline: chains, ropes, cages and the like', 'Before: only chains.'),
+     ('e4467', 'Smithy', 'we have a Smithy', '90% of all goods made at the Smithy, and it makes half as much for two weeks', 'Before: this week\u2019s quest had stronger foes and paid more.'),
+     ('e1212', 'Studio', 'we have a Studio and a proud merc', 'half of all goods made at the Studio, and it makes a quarter less for a week', 'Before: only jewelry.')]
 def fill(s, v): return e(buildings.show(s).replace('{A}', N[v]))
 def story(i, c):
     v = c['v']; t = fill(c['title'], v); m = Image.open(f'{P}{i}-{v}.webp').convert('RGB'); m.thumbnail((1200, 800)); m.save(f'{O}pics/{i}-{v}.webp', quality=82)

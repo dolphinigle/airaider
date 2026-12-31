@@ -18,13 +18,13 @@ def put_in():
     p = 'table/final/four.jsonl'; L = [json.loads(l) for l in open(p)]; S, P = stories(), plan(); assert set(S) == set(P) and all(len(v) == 4 for v in S.values()), set(S) ^ set(P)
     for e in L:
         if e['id'] not in P: continue
-        g, k = P[e['id']]; much = {4: 'a quarter', 5: 'half'}[e['star']]; needs = '' if e['needs'] == 'any week' else e['needs']; add = None
+        g, k = P[e['id']]; much = {4: 'half', 5: 'nearly all'}[e['star']]; pc = {4: 'half', 5: '90%'}[e['star']]; needs = '' if e['needs'] == 'any week' else e['needs']; add = None
         if g == 'need':
-            thr = k.startswith('thralls: '); n = k.removeprefix('thralls: '); who = 'thralls' if thr else 'mercs'; e['general'] = f"{cause(e)}, and it costs us {much} of our {WHAT[n] if not (thr and n == 'food') else 'food'}{' for the thralls' if thr else ''}."
-            e['effect'] = f"- {much} of all goods for the {who}' need {n}"; e['does'] = [dict(t='need_goods', who=who, need=n, by='down')]
+            thr = k.startswith('thralls: '); n = k.removeprefix('thralls: '); who = 'thralls' if thr else 'mercs'; e['general'] = f"{cause(e)}, and it costs us {much}{' of' if e['star'] == 4 else ''} our {WHAT[n] if not (thr and n == 'food') else 'food'}{' for the thralls' if thr else ''}."
+            e['effect'] = f"- {pc} of all goods for the {who}' need {n}"; e['does'] = [dict(t='need_goods', who=who, need=n, by='down')]
             if thr: add = ({'t': 'have_thralls'}, 'we have at least one thrall')
         else:
-            e['general'] = f"{cause(e)}, and it costs us {much} of everything in our {{{k}}}."; e['effect'] = f"- {much} of all goods made at our {{{k}}}; our {{{k}}} makes {'a quarter less for a week' if e['star'] == 4 else 'half as much for two weeks'}"
+            e['general'] = f"{cause(e)}, and it costs us {much + ' of' if e['star'] == 4 else 'nearly'} everything in our {{{k}}}."; e['effect'] = f"- {pc} of all goods made at our {{{k}}}; our {{{k}}} makes {'a quarter less for a week' if e['star'] == 4 else 'half as much for two weeks'}"
             e['does'] = [{'t': 'building_goods', 'is': k, 'by': 'down'}, {'t': 'output', 'is': k, 'by': 'down'}]
             if not any(w['t'] in ('building', 'job') and w['is'] == k for w in e['when']): add = ({'t': 'building', 'is': k}, f'our {{{k}}} stands')
         if add: e['when'] = e['when'] + [add[0]]; needs = '; '.join(filter(None, [needs, add[1]]))
