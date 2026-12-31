@@ -52,18 +52,25 @@ def tags():
         g, w = (max(a[i]['g'], b[i]['g']), a[i]['why'] or b[i]['why']) if (a[i]['g'] > 0) == (b[i]['g'] > 0) else (c[i]['g'], c[i]['why'])
         if g: T[i] = {'g': g, 'why': w}
     return T
-def put_in():  # called last by finalize.py
-    T = json.load(open('table/cruel/tags.json')); n = collections.Counter()
+def put_in():  # called by finalize.py just before weights.py: the tags, and the stories the designer took out (table/cruel/out.json, D-1103) go to removed.jsonl
+    T = json.load(open('table/cruel/tags.json')); X = json.load(open('table/cruel/out.json')); OUT = set(X['out']) - set(X['keep']); n = collections.Counter(); gone = []
     for f in ('four', 'one'):
-        p = f'table/final/{f}.jsonl'; L = [json.loads(l) for l in open(p)]
+        p = f'table/final/{f}.jsonl'; L = [json.loads(l) for l in open(p)]; N = []
         for e in L:
-            e.pop('cruel', None); k = 0
-            for j, c in enumerate(e['cards'], 1):
-                c.pop('cruel', None); x = T.get(f"{e['id']}-{c.get('v') or j}")
+            e.pop('cruel', None); sid = [f"{e['id']}-{c.get('v') or j}" for j, c in enumerate(e['cards'], 1)]
+            if OUT & set(sid):
+                for i, c in zip(sid, e['cards']): c.setdefault('v', int(i.rsplit('-', 1)[1]))  # the number is the picture's name, so it stays when a story before it goes
+                a = [c for i, c in zip(sid, e['cards']) if i in OUT]; gone.append({**e, 'cards': a}); e['cards'] = [c for i, c in zip(sid, e['cards']) if i not in OUT]; sid = [i for i in sid if i not in OUT]; n['stories out'] += len(a)
+                if not e['cards']: n['events out'] += 1; continue
+            k = 0
+            for i, c in zip(sid, e['cards']):
+                c.pop('cruel', None); x = T.get(i)
                 if x: c['cruel'] = x['g']; k += 1
-            if k: e['cruel'] = 'all' if k == len(e['cards']) else 'some'; n[e['cruel']] += 1; n['stories'] += k
-        open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L)
-    print('cruelty tags:', dict(n))
+            if k: e['cruel'] = 'all' if k == len(e['cards']) else 'some'; n[e['cruel']] += 1; n['tagged stories'] += k
+            N.append(e)
+        open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in N)
+    if n['stories out'] >= len(OUT): open('table/cruel/removed.jsonl', 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in gone)
+    print('cruelty:', dict(n))
 if __name__ == '__main__':
     m = sys.argv[1]; S = stories()
     if m == 'read': L = list(S); random.Random(int(sys.argv[2])).shuffle(L); run(L, f'{O}read{sys.argv[2]}.jsonl', int(sys.argv[3]) if len(sys.argv) > 3 else None)
