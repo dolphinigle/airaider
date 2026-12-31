@@ -147,5 +147,42 @@
   "kit": "a set of heavy iron juggling balls painted green, tomato red and lilac",
   "variant": "iron juggling balls",
   "work": "artistry: juggles and performs comic tricks for guests in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Catkin lion hammer crusader",
+  "archetypeFamily": "zealot",
+  "twist": "A devout, fearless catkin crusader who prays aloud and hurls blessed hammers at the enemies of his faith.",
+  "personality": "devout, brave, righteous, serene",
+  "expression": "an uplifted, burning gaze with a calm, firm mouth",
+  "face": "a noble, handsome adult lion's face with deep golden fur, a cream muzzle and chin, a straight nose and rounded ears; a long dark-brown mane woven into thick braids and tied back behind his neck; shining amber eyes under straight dark brows",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; short deep golden fur, a cream furry chest and stomach, a long golden tail with a dark-brown tuft",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "knee-length mail with crusader tabard",
+  "clothes": "a burnished silver mail coat reaching the knee, close over his huge chest and arms, square steel plates on both shoulders, a broad crusade-violet tabard with one pale-gold star on the chest, belted at the waist with violet leather, steel greaves over dark violet boots",
+  "palette": [
+   [
+    "burnished silver",
+    "#b9c0c8"
+   ],
+   [
+    "crusade violet",
+    "#5a2ca0"
+   ],
+   [
+    "star gold",
+    "#ffe27a"
+   ]
+  ],
+  "kit": "a set of short, blessed steel throwing hammers with violet-wrapped grips and a faint pale-gold glow",
+  "variant": "blessed throwing hammers",
+  "work": "doctor: washes wounds and changes bandages for the sick in the infirmary"
  }
 ]

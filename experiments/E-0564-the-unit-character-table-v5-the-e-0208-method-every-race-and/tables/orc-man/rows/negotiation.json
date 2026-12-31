@@ -183,5 +183,42 @@
   "kit": "a crate of torches, coiled rope, iron rations and small lanterns, and a notched wooden tally stick",
   "variant": "dungeon supplies and tally stick",
   "work": "Negotiation: keeps the general store at the trading post, selling rope, torches and rations at fair prices"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-6",
+  "name": "Orc lock merchant",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obsessively devoted orc lock merchant who bargains sweetly for his beloved captain and threatens every rival.",
+  "personality": "obsessive, adoring, jealous, sweet-voiced, dangerous",
+  "expression": "a tender smile with a wide, unblinking, adoring stare",
+  "face": "pale sage-green skin, a beautiful, strong-jawed adult face with high cheekbones, a straight nose and full lips, long, loose, very straight wine-red hair with a blunt fringe, large rose-pink eyes under dark lashes, slim pointed ears, slender polished white tusks",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth pale sage-green skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "satin shirt with heart-shaped chest window",
+  "clothes": "a fitted, high-necked ink-burgundy satin shirt with both shoulders cut bare and a heart-shaped window over his massive chest, long sleeves ending in blush-rose cuffs, a pale steel padlock at the throat, close-cut ink-burgundy trousers, a slim steel-buckled belt, polished dark burgundy boots",
+  "palette": [
+   [
+    "ink burgundy",
+    "#3d0f20"
+   ],
+   [
+    "blush rose",
+    "#e58fa5"
+   ],
+   [
+    "pale steel",
+    "#c3ccd6"
+   ]
+  ],
+  "kit": "a handful of heart-shaped steel padlocks and a big ring of matching heart-topped keys",
+  "variant": "heart-shaped padlocks and keys",
+  "work": "Negotiation: lock merchant, selling padlocks, keys and strongboxes at the trading post"
  }
 ]

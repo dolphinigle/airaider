@@ -712,5 +712,68 @@
    "pursed lips, disappointed motherly stare",
    "eyes wide, laugh caught short"
   ]
+ },
+ {
+  "id": "thrall-draconic-3",
+  "plan": "her dragon has fetched the guard's keys, she only smiles",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She sits in the curve of her dragon, chin on her chained hands, smiling slowly, her cold eyes on the viewer.",
+  "place": "Deep at night, in a vaulted stone cell, a terrified guard backing away outside the bars.",
+  "out": "old washed-plum burial cloth, crossed firmly over the bust into a narrow halter top knotted behind the neck, a tattered short plum skirt bound at the waist with an old-bone linen strip, bare midriff, bare feet",
+  "res": "a broad riveted iron collar, iron cuffs chained close to it by short dark chains, iron ankle fetters chained to a wall ring",
+  "kit": "a tiger-sized skeletal dragon, violet fire inside, keys in its teeth",
+  "look": "very pale, cool skin, sharp high cheekbones, bottle-green hair, sleek, straight and thigh-long with a centre parting, pale yellow eyes under thin arched brows",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "polite hostess smile, wide unblinking eyes",
+   "eyes shut sweetly, toothy closed grin",
+   "pitying pout, brows raised, icy glare",
+   "smile frozen crooked, eyes darting sideways"
+  ]
+ },
+ {
+  "id": "thrall-dual-wield-3",
+  "plan": "handing her rapier back after the bout, as promised",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She proudly offers her rapier hilt-first to a waiting guard, chin lifted, her face turned to the viewer, steady eyes on the viewer.",
+  "place": "In late golden light, at the arena's barred weapon store, chained gladiators queuing behind.",
+  "out": "a loose, faded chalk-white linen shirt with full sleeves, a long buttoned faded-ochre waistcoat, a wide ankle-length sage-green divided skirt with a mended hem, scuffed flat ochre boots, a sage-green ribbon round one arm",
+  "res": "",
+  "kit": "a slim swept-hilt rapier and a straight parrying dagger",
+  "look": "golden-brown skin, high cheekbones, cornflower-blue hair in a neat braided crown with soft strands at the temples, clear hazel eyes under level brows",
+  "ears": "pointed ears",
+  "faces": [
+   "steady gaze, chin proudly lifted",
+   "warm smile, gracious nod",
+   "level brows, cold formal stare",
+   "lips parted, composure barely held"
+  ]
+ },
+ {
+  "id": "thrall-two-handed-heavy-3",
+  "plan": "flattening an armoured gladiator without dropping her bun",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "away",
+  "pose": "She swings her great mace wide, bowling an armoured gladiator over, a bun between her smiling teeth, her sleepy eyes on him.",
+  "place": "On a mild, hazy afternoon, in a sandy stone arena, chained fighters eating behind the barred gate.",
+  "out": "a thick quilted halter top in faded, patched marigold with a frayed edge above a bare midriff, short worn dull-teal quilted shorts with a cord at the waist, slouching oatmeal knitted leg warmers, bare feet",
+  "res": "",
+  "kit": "a long two-handed great mace with a spiked iron head",
+  "look": "glowing light brown skin, full cheeks, cream-white fluffy long hair in one thick loose side braid with a side-swept fringe, deep blue eyes",
+  "ears": "pointed ears",
+  "faces": [
+   "snug smile, half-closed eyes",
+   "rosy full cheeks, blissful beam",
+   "puffed cheeks, sulky sleepy pout",
+   "round eyes, mouth forgetting to chew"
+  ]
  }
 ]

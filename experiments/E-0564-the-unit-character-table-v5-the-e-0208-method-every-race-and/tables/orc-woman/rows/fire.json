@@ -142,5 +142,41 @@
   "kit": "spinning knee-high wheels of lava-orange fire and a short iron charcoal rake hooked to the belt",
   "variant": "rolling fire wheels",
   "work": "mining: digs and hauls coal from the seams for the camp's forges"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Orc fire-line mercenary",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed orc mercenary who lays exact lines of fire, honours every contract and holds no grudges.",
+  "personality": "professional, composed, courteous, reliable",
+  "expression": "a level, polite gaze with a calm, closed mouth",
+  "face": "cool jade-green skin, a refined oval adult face with smooth cheekbones, a slim straight nose and well-shaped closed lips, two small even tusks, pointed ears, neat straight brows over steady grey eyes, dark copper hair with a side parting in a smooth, low rolled knot",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth, cool jade-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted pinafore dress over crisp shirt",
+  "clothes": "a close-fitted knee-length pinafore dress of smoke-mauve wool with a square neckline and a neatly seamed waist, over a crisp graphite shirt with a buttoned collar and full sleeves held by dark garters above the elbows, a flame-yellow neckcloth, a slim graphite belt, dark stockings and polished laced ankle boots",
+  "palette": [
+   [
+    "smoke mauve",
+    "#8e7f96"
+   ],
+   [
+    "graphite",
+    "#3b3e44"
+   ],
+   [
+    "flame yellow",
+    "#f2b632"
+   ]
+  ],
+  "kit": "a straight iron rod that draws thin, exact lines of fire, and a sealed contract tube at the belt",
+  "variant": "line-drawing iron fire rod",
+  "work": "negotiation: brokers fair contracts and agrees prices with clients at the trading house"
  }
 ]

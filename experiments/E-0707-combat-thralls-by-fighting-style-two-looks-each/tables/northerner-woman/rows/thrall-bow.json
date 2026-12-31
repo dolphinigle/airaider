@@ -92,5 +92,52 @@
   "restraint": "none",
   "jobPiece": "her hazel bow and small quiver",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-3",
+  "name": "Nordic gate-archer thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A sweet-smiling Nordic archer who tells the guards everything and lets other captives take the blame.",
+  "personality": "sly, two-faced, ingratiating, cowardly, self-serving",
+  "expression": "a sweet false smile, eyes sliding sideways",
+  "face": "a Nordic face, a grown woman's, with fair, smooth skin and a faint pink flush, high cheekbones, a slim straight nose and soft curved lips; sleek apricot-blonde hair in a chest-long low side tail, a long side-swept fringe half veiling one eye; narrow, watchful grey-green eyes",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, fair, smooth skin with a faint pink flush on the bare arms and thighs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "splint cuirass, worn down",
+  "clothes": "a closed, sleeveless cuirass of upright dull-iron splints riveted on frayed faded-raspberry cloth, shaped close to bust and waist, the iron scuffed and a few rivets replaced with pale-straw cord, over a short split faded-raspberry skirt with a worn pale-straw hem, bare thighs and scuffed knee-high hide boots",
+  "palette": [
+   [
+    "faded raspberry",
+    "#a3566a"
+   ],
+   [
+    "dull iron",
+    "#74787d"
+   ],
+   [
+    "pale straw",
+    "#d9c792"
+   ]
+  ],
+  "kit": "a slim yew watchman's bow with dark horn tips, and a narrow hide quiver of straw-fletched arrows",
+  "variant": "horn-tipped yew watchman's bow",
+  "work": "Marksman: splits thin willow wands with neat, careful shots to please the stewards",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Snitch",
+  "before": "A jarl's gate archer who informed on her own watch",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hinged collar of dark iron circles her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "her yew watchman's bow and narrow quiver",
+  "keepsake": ""
  }
 ]

@@ -147,5 +147,42 @@
   "kit": "a winged war spear with a broad leaf-shaped steel blade, two short side wings and a yellow-wrapped ash shaft",
   "variant": "winged war spear",
   "work": "Athletics: chops, saws and stacks heavy logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Orc voulge dungeon scout",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A jittery orc dungeon scout who prods ahead with his long voulge, certain that something terrible is waiting.",
+  "personality": "nervous, gloomy, jumpy, careful, kind",
+  "expression": "darting wide eyes, worried brows and a tense, crooked mouth",
+  "face": "a fine-boned, handsome adult orc face with pale blue-green skin, high cheekbones, a long straight nose and a narrow clean-shaven jaw; small slim white tusks; pointed ears; large copper eyes with tired shadows; plum-black hair in loose chin-length waves tucked behind his ears",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, smooth pale blue-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded-leather coat with oversized hood",
+  "clothes": "a hip-length pistachio studded-leather coat with small dark walnut studs, buttoned shut to the throat one hole askew, an oversized hood lined in raspberry, long sleeves gripped in his fists, a narrow dark walnut belt, fitted dark walnut wool breeches, soft walnut leather knee boots",
+  "palette": [
+   [
+    "pistachio",
+    "#a9c77a"
+   ],
+   [
+    "raspberry",
+    "#a82a55"
+   ],
+   [
+    "dark walnut",
+    "#3f2a20"
+   ]
+  ],
+  "kit": "a long voulge with a narrow cleaver-like blade and a thin probing tip on a walnut shaft",
+  "variant": "long-bladed prodding voulge",
+  "work": "Mining: checks the tunnel props and listens for loose rock before the others dig"
  }
 ]

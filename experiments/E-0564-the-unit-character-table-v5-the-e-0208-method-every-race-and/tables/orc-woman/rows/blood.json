@@ -142,5 +142,41 @@
   "kit": "a beating heart-shaped crimson light the size of an apple, trailing one thin red thread",
   "variant": "beating heart-light",
   "work": "Alchemy: blends rose soaps, scented oils and salves in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Orc blood-chain wanderer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solitary orc wanderer who fights with a crimson light chain and insists she needs nobody.",
+  "personality": "solitary, proud, guarded, quietly loyal",
+  "expression": "a guarded, distant stare with closed lips",
+  "face": "dark slate-green skin, a lean adult face with a clean strong jaw, hollow cheeks and a straight narrow nose, two slim sharp tusks at firm closed lips, long pointed ears, cold silver eyes, windblown ash-white hair to the shoulders with a long fringe over one eye",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; smooth dark slate-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded hooded suede coat",
+  "clothes": "a sleeveless calf-length coat of wolf-grey suede moulded close to the body, fastened with small iron hooks from the hip up to a deep hood, split at both sides over bare thighs, with short fitted wolf-grey suede shorts beneath that fully cover the hips, a long crimson wool scarf at the neck, bare arms, tall storm-blue leather boots",
+  "palette": [
+   [
+    "wolf grey",
+    "#8b8f96"
+   ],
+   [
+    "crimson",
+    "#a3182c"
+   ],
+   [
+    "storm blue",
+    "#3d5f8c"
+   ]
+  ],
+  "kit": "a long chain of glowing crimson light from her open palm, and a small rolled bedroll",
+  "variant": "crimson light chain",
+  "work": "Survival: tracks and hunts game alone and brings back meat and hides for the camp stores"
  }
 ]

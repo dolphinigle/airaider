@@ -43,5 +43,50 @@
   "jobPiece": "a goat's-foot lever crossbow",
   "keepsake": "",
   "work": "Marksman: knocks wooden apples off a turning wheel with blunt bolts"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-3",
+  "name": "Orc falconer thrall",
+  "archetypeFamily": "rival",
+  "twist": "A bitter orc falconer who shoots his crossbow as if every bolt were meant for his captors.",
+  "personality": "resentful, bitter, proud, unforgiving, sharp-eyed",
+  "expression": "a hard accusing stare, lips pressed tight",
+  "face": "deep bronze-green skin, a fierce, handsome adult face with a strong high-bridged nose, hard cheekbones and a heavy clean-shaven jaw, thick straight tusks, copper-brown hair in tight rows braided back to the nape, long pointed ears, low copper brows, fierce orange eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, deep bronze-green skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close dull-rust sackcloth jerkin laced down both sides with lichen-grey cord, pulled snug over his massive chest and waist, frayed at the hem, one thick arm bare to the shoulder, the other in a long scarred dark-peat hide falconer's sleeve, fitted lichen-grey trousers with patched knees, dark-peat cloth foot wraps",
+  "palette": [
+   [
+    "dull rust",
+    "#8f4b32"
+   ],
+   [
+    "lichen grey",
+    "#9a9d84"
+   ],
+   [
+    "dark peat",
+    "#3b2e25"
+   ]
+  ],
+  "kit": "a belt-hook crossbow with black ram-horn limbs and a plain dark wooden stock",
+  "variant": "belt-hook horn crossbow",
+  "disposition": "Resentful",
+  "before": "A falcon breeder cheated out of his birds and land",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron manacle on each wrist, the two joined by one long chain, and a broad iron collar closed with plain round rivets, with no ring or chain on it.",
+  "jobPiece": "belt-hook crossbow with ram-horn limbs",
+  "keepsake": "a small brass falcon bell on a cord",
+  "work": "Marksman: shoots swinging feathered lures out of the air without a single miss"
  }
 ]

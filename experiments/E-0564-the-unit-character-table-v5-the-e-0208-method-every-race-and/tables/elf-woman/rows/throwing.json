@@ -142,5 +142,41 @@
   "kit": "a bundle of slim ash war javelins with leaf-shaped bronze heads and red throwing cords, held in a leather strap",
   "variant": "bronze war javelins",
   "work": "Smithing: forges spearheads and armour plates at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Elf steel-rose thrower",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A commanding elf beauty who throws steel roses and is sweet to everyone who obeys her.",
+  "personality": "bossy, popular, sugary, proud, secretly lonely",
+  "expression": "a sweet, superior smile with one raised brow",
+  "face": "a glamorous adult elf face with pointed ears, smooth golden skin, sculpted cheekbones, a fine straight nose and full dark-cherry lips; glossy burgundy hair in deep waves swept over one shoulder to the waist; heavy-lidded magenta eyes under high arched brows",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth golden skin on her bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "satin bra top, briefs and overskirt",
+  "clothes": "a boned black-cherry satin bra top piped in bright gold, matching opaque high-waisted briefs with a row of small gold buttons, a long black-cherry overskirt fully open at the front and falling to the ankles behind, a thick powder-lilac fur stole draped round the upper arms, a bright gold choker and black-cherry heeled shoes; midriff and legs bare",
+  "palette": [
+   [
+    "black cherry",
+    "#5c0f33"
+   ],
+   [
+    "powder lilac",
+    "#cbb2ec"
+   ],
+   [
+    "bright gold",
+    "#e8b923"
+   ]
+  ],
+  "kit": "a bouquet of polished steel roses with sharp thorned stems and razor-edged petals, weighted for throwing",
+  "variant": "thorned steel roses",
+  "work": "Roguery: courtier who charms the Salon's guests and decides who sits beside whom"
  }
 ]

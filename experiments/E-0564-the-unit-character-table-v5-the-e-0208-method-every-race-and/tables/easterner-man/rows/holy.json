@@ -159,5 +159,45 @@
   "heritage": "korean",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Japanese light-needle healer",
+  "archetypeFamily": "kuudere",
+  "twist": "A rugged Japanese healer who feels nothing, studies people closely and answers them with slightly wrong expressions.",
+  "personality": "empty, observant, curious, harmless",
+  "expression": "head tilted, smiling mouth under mismatched sad brows",
+  "face": "a Japanese face with light tan skin, a rugged square jaw under light stubble, a strong straight nose, firm lips and thick dark brows; wild, thick black hair to the jaw, still light brown eyes that hardly blink",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, light tan skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "quilted padded gambeson",
+  "clothes": "a cheerful candy-pink padded gambeson shut to the chin, quilted in narrow slanting rows and shaped to his broad shoulders and narrow waist, pale-lime piping along the seams and hem, soot-brown hide sleeves and gloves, fitted soot-brown trousers, plain soot-brown hide boots",
+  "palette": [
+   [
+    "candy pink",
+    "#f58fb0"
+   ],
+   [
+    "soot brown",
+    "#2e1d18"
+   ],
+   [
+    "pale lime",
+    "#d3ea8a"
+   ]
+  ],
+  "kit": "long, thin needles of golden light trailing bright threads that stitch wounds",
+  "variant": "long needles of golden light",
+  "work": "Doctor: watches over the sick in the infirmary and notes every small change",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "western"
  }
 ]

@@ -29,6 +29,16 @@ F = {
  'easterner-man~thrall-two-handed-heavy-3': [('a huge iron-bound threshing flail, its beater stuck', 'a huge threshing flail: a long pole, a short iron chain at its end, and a thick iron-bound wooden beater swinging from the chain'), ('He tugs his huge flail out of the hole he smashed in the floorboards', 'He tugs at the long pole of his huge flail, the chain pulled taut, its beater stuck in the hole he smashed in the floorboards')],
  'orc-woman~lightning-5': [('into an open glass jar', 'into a wide open glass jar in her hand, its iron lid in her other hand')],
 }
+# the same in the rows (field, was, is), for join.py; the two Eastern women's are changed in rows/ already
+ROWS = {
+ 'wolfkin-man/draconic-5': [('face', 'full round cheeks warm with a flush', 'a long broad muzzle, a heavy jaw with a short brown beard, cheeks warm with a flush'), ('bodyText', 'full round cheeks, ', '')],
+ 'southerner-woman/thrall-dark-3': [('clothes', 'one ripped charcoal sackcloth dress hanging from a single broad shoulder strap', 'one ripped charcoal sackcloth dress of thick cloth, closed up to the collarbones over chest and hips, with a single broad shoulder strap'), ('clothes', 'jagged high-thigh hem', 'jagged hem at mid-thigh')],
+ 'orc-woman/throwing-5': [('face', 'two slender, polished tusks', 'two long polished ivory tusks rising over the upper lip'), ('face', 'long pointed ears', 'a strong wide jaw, short pointed ears')],
+ 'dragonkin-man/thrall-holy-3': [('bodyText', 'a pale apricot chest and belly', 'broad ridged pale apricot belly plates from throat to waist')],
+ 'dragonkin-man/thrall-magic-unorthodox-3': [('bodyText', 'a pale lemon chest and belly', 'broad ridged pale lemon belly plates from throat to waist')],
+ 'easterner-man/thrall-two-handed-heavy-3': [('kit', 'its long wooden pole and heavy beater bound with iron', 'a long pole, a short iron chain and a thick iron-bound wooden beater swinging from it')],
+ 'wolfkin-man/holy-5': [('clothes', 'wide sleeves and hem', 'wide sleeves and hem, a coral wave pattern along the hem')],
+}
 if __name__ == '__main__':
     for i, L in F.items():
         f = f'{H}/prompts/{i}.txt'; t = open(f).read()

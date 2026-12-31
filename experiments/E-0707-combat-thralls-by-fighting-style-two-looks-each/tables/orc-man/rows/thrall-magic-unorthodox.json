@@ -89,5 +89,50 @@
   "jobPiece": "enchanted paintbrush with living paint",
   "keepsake": "",
   "work": "Mage: paints birds that leave the canvas and carry messages"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-3",
+  "name": "Orc instrument-tuner thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold orc sound mage who strikes his great tuning fork, does his work and shares nothing.",
+  "personality": "cold, withdrawn, silent, exact, unreachable",
+  "expression": "a blank distant gaze, mouth still and closed",
+  "face": "pale ash-jade skin, a beautiful, severe adult face with sharp cheekbones, a straight slender nose and a smooth clean-shaven jaw, short even tusks, ivory-white hair in one severe low plait to the waist, pointed ears, fine white brows, pale grey eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, pale ash-jade skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "straight ankle-length felt coat, worn thin",
+  "clothes": "a straight ankle-length coat of faded lavender-grey felt, worn thin at the elbows, closed from neck to hem with hidden fastenings, a high plain neck, clean lines falling from his strong shoulders, long narrow sleeves ending at the wrists, a slim yellowed-ivory binding along the hem and cuffs, scuffed dull-steel cloth shoes",
+  "palette": [
+   [
+    "faded lavender grey",
+    "#a7a3b5"
+   ],
+   [
+    "dull steel",
+    "#6d7580"
+   ],
+   [
+    "yellowed ivory",
+    "#ddd5bd"
+   ]
+  ],
+  "kit": "a large two-pronged steel tuning fork sending out rippling rings of pale sound",
+  "variant": "great steel tuning fork",
+  "disposition": "Cold",
+  "before": "An instrument tuner in a royal concert hall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears one smooth, plain hide band round his right wrist, just below the cuff.",
+  "jobPiece": "large steel tuning fork",
+  "keepsake": "",
+  "work": "Mage: tunes the tower's crystal bells until every enchanted note rings true"
  }
 ]

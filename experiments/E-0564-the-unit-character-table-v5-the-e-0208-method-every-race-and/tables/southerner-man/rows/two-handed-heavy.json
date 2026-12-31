@@ -159,5 +159,45 @@
   "heritage": "desert",
   "skin": "brown",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-5",
+  "name": "Tribal lotus great-hammer strategist",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gracious, giant Tribal strategist who plans ten moves ahead and finishes each plan with his great hammer.",
+  "personality": "calculating, gracious, patient, fond, ambitious",
+  "expression": "serene knowing smile, half-closed eyes",
+  "face": "a Tribal face, deep brown skin, black hair in fine narrow braids gathered into a smooth low knot, narrow golden-brown eyes under sleek arched brows, high wide cheekbones, a strong straight nose, full lips, a slim pointed chin beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth deep brown skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "closed robe and wide-shouldered over-vest",
+  "clothes": "a stiff, wide-shouldered burnished-copper brocade over-vest reaching the hips, worn on a closed pale-celadon robe with a neat crossed collar and long straight sleeves, a flat deep-plum cloth belt, wide pleated deep-plum trousers falling to the ankle, black cloth boots",
+  "palette": [
+   [
+    "burnished copper",
+    "#a3522a"
+   ],
+   [
+    "pale celadon",
+    "#b9d8b8"
+   ],
+   [
+    "deep plum",
+    "#4a1f45"
+   ]
+  ],
+  "kit": "a long-hafted two-handed great hammer with a heavy copper head shaped like a lotus bud",
+  "variant": "lotus-bud great hammer",
+  "work": "Negotiation: settling long supply contracts with the merchants",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "eastern"
  }
 ]

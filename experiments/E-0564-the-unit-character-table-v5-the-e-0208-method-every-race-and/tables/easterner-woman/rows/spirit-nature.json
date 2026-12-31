@@ -154,5 +154,44 @@
   "heritage": "japanese",
   "skin": "light tan",
   "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Japanese willow-spirit penitent",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Japanese shaman, once an army officer, who serves a willow spirit to repay old wrongs.",
+  "personality": "remorseful, dutiful, humble, silent",
+  "expression": "lowered eyes, quiet grief and closed lips",
+  "face": "a Japanese face, adult and finely drawn, with pale fair skin, a long oval shape, high delicate cheekbones, a slim straight nose and pale, closed lips; downcast grey-green eyes with long lashes under straight, thin brows; dark moss-brown hair, long and straight, tied low with plain cord",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; pale fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "military",
+  "clothingSubtype": "long buttoned officer's coat",
+  "clothes": "a long ash-violet wool officer's coat buttoned to the chin, cut straight through the shoulders and narrow at the waist, darker patches showing where the badges were removed, belted with a willow-green cord wound twice and knotted at the side, the skirts falling to mid-calf over slim soft-black trousers and plain soft-black boots",
+  "palette": [
+   [
+    "ash violet",
+    "#6f6678"
+   ],
+   [
+    "willow green",
+    "#9fb56a"
+   ],
+   [
+    "soft black",
+    "#2c2a2e"
+   ]
+  ],
+  "kit": "a weeping willow spirit of pale green light with long, sweeping, glowing branches",
+  "variant": "weeping willow spirit",
+  "work": "Nature: plants young trees and tends the orchard rows on the farm",
+  "heritage": "japanese",
+  "skin": "pale fair",
+  "dress": "eastern"
  }
 ]

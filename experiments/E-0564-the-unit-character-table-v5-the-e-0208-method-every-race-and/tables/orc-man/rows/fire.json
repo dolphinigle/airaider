@@ -146,5 +146,42 @@
   "kit": "a steady white kiln fire in the open palm, a small round clay jar glowing within it, wooden shaping tools on the belt",
   "variant": "white kiln fire",
   "work": "crafting: shapes and fires sturdy bowls, jars and cups beside the woodenware in the crafting workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Orc black-flame mage",
+  "archetypeFamily": "zealot",
+  "twist": "A grandly dramatic orc fire mage who believes he is the chosen hero and solemnly unleashes black flames.",
+  "personality": "theatrical, solemn, self-important, utterly sincere, self-sacrificing",
+  "expression": "a brooding, fateful stare with a faint knowing smile",
+  "face": "a striking, fine-cut adult orc face with cool pine-green skin, a sharp clean-shaven jaw, a narrow straight nose, black hair in long jagged layers to the collar with one vermilion forelock, one gold eye and one crimson eye, slim sharp tusks",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth cool pine-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "slim lacquered plate, one arm unarmoured",
+  "clothes": "slim aubergine lacquered plate shaped close to his chest and narrow waist, closed to a tall flared collar and edged in pale gold, the left arm fully plated, the right arm unarmoured and bound from shoulder to knuckles in vermilion cloth wraps, a ragged aubergine half-cape, slender plated boots",
+  "palette": [
+   [
+    "aubergine",
+    "#3a1844"
+   ],
+   [
+    "vermilion",
+    "#f0482c"
+   ],
+   [
+    "pale gold",
+    "#f0d890"
+   ]
+  ],
+  "kit": "black flames with bright vermilion edges pouring from his cloth-wrapped right arm and open hand",
+  "variant": "black flames with vermilion edges",
+  "work": "artistry: performs grand fire shows and heroic tales for the evening crowd"
  }
 ]

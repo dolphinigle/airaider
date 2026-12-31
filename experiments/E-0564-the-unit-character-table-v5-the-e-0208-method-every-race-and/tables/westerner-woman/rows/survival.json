@@ -193,5 +193,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "European pheasant trapper",
+  "archetypeFamily": "yandere",
+  "twist": "A lovestruck European pheasant trapper who plans her wedding after one greeting and brings her chosen one supper daily.",
+  "personality": "lovestruck, possessive, devoted, capable, relentless",
+  "expression": "dreamy, adoring, unblinking smile",
+  "face": "a European woman's face with glowing fair skin, blushing cheeks, a heart-shaped outline, a small straight nose and full rose-pink lips; wide violet-blue eyes under soft curved brows; long chestnut waves falling to the waist under a crown of white wild roses",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, a smooth bare back and rounded shoulders, glowing fair skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter gown with thigh split",
+  "clothes": "a bridal-ivory doeskin halter gown with a closed neck, fitted over the bust and waist, the back bare to the waist above a big bluebell silk bow, the long skirt split at one side to mid-thigh, a short ivory lace veil falling behind her hair, and laced copper-brown leather boots to the knee",
+  "palette": [
+   [
+    "bridal ivory",
+    "#f5eedf"
+   ],
+   [
+    "bluebell",
+    "#5a4fcf"
+   ],
+   [
+    "pheasant copper",
+    "#b5652b"
+   ]
+  ],
+  "kit": "two small domed wicker pheasant traps tied with bluebell ribbons and a coil of thin cord",
+  "variant": "ribboned wicker pheasant traps",
+  "work": "Survival: traps pheasants and other game birds for the kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

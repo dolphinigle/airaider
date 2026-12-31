@@ -146,5 +146,42 @@
   "kit": "a floating broad-bladed sword of hardened crimson light",
   "variant": "hardened crimson sword",
   "work": "Smithing: forges and tempers sword blades for the company at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Elf spell-devouring blood mage",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A gruff, insatiable elf who guards his plate jealously and devours enemy spells with jaws of crimson light.",
+  "personality": "gluttonous, possessive over food, gruff, loyal, haunted by old hunger",
+  "expression": "a wary, possessive glare, one cheek full, chewing",
+  "face": "a rugged, handsome adult elf face with tawny olive skin, pointed ears, a strong square jaw under heavy dark stubble and a broad straight nose; hungry pale-gold eyes under heavy brows; dark wine-red hair, thick and shoulder-length, pushed roughly back",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, tawny olive skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless long coat",
+  "clothes": "a sleeveless ankle-length bilberry wool coat, open from collar to hem over his bare chest and round belly, with big bulging crust-tan food pockets on both sides, a wide cranberry sash wound around the waist under the belly, fitted bilberry trousers and sturdy crust-tan leather boots",
+  "palette": [
+   [
+    "bilberry",
+    "#34407f"
+   ],
+   [
+    "toasted crust",
+    "#c98a4b"
+   ],
+   [
+    "cranberry",
+    "#b5173f"
+   ]
+  ],
+  "kit": "great floating jaws of glowing crimson light that bite down on enemy spells and swallow them",
+  "variant": "floating crimson spell-eating jaws",
+  "work": "Cooking: simmers thick stews and guards the larder in the company's mess hall"
  }
 ]

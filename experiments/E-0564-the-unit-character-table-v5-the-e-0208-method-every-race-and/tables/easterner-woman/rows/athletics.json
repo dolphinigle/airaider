@@ -193,5 +193,44 @@
   "heritage": "korean",
   "skin": "fair",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Chinese bark peeler",
+  "archetypeFamily": "yandere",
+  "twist": "A sweetly obsessive Chinese who strips bark from logs and smiles only for her one beloved.",
+  "personality": "obsessive, devoted, jealous, sweet-voiced",
+  "expression": "a tender, fixed smile and an unblinking, adoring stare",
+  "face": "a Chinese face, a grown woman in her late twenties; fair skin flushed at the cheeks, a smooth oval face with a neat, narrow chin, a delicate low-bridged nose and soft, curved lips; wide honey-gold eyes under thin, level brows; wine-red hair in two low, loose braids",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced wool overdress with linen sleeves",
+  "clothes": "a snug knee-length rose-red wool overdress, sleeveless and closely cut over the hips, laced at the waist with a dark bark-brown cord, over a pale-lilac linen shirt with a modest round neck and tight sleeves embroidered with small rose-red flowers from shoulder to wrist, dark bark-brown wool stockings and sturdy laced leather ankle boots",
+  "palette": [
+   [
+    "rose red",
+    "#d84a5c"
+   ],
+   [
+    "pale lilac",
+    "#cdb9e0"
+   ],
+   [
+    "dark bark",
+    "#4a3026"
+   ]
+  ],
+  "kit": "a broad steel bark-peeling drawknife with two worn wooden handles",
+  "variant": "two-handled bark-peeling drawknife",
+  "work": "Athletics: strips the bark from fresh logs in the Work Yard",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "northern"
  }
 ]

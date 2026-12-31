@@ -193,5 +193,44 @@
   "heritage": "korean",
   "skin": "fair",
   "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Japanese weeping Salon hostess",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender-hearted Japanese Salon hostess who weeps at every love song and comforts guests through her tears.",
+  "personality": "tearful, affectionate, sentimental, resilient",
+  "expression": "brimming eyes, a pink nose and a trembling smile",
+  "face": "a Japanese face, adult and softly rounded, with fair, rosy skin, smooth full cheeks, a small pink-tipped nose and soft full lips; large, wet blue-grey eyes with long damp lashes under gentle brows; pale strawberry hair in long soft waves, half pinned up",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; fair, rosy skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "loose hostess's kimono gown with apron",
+  "clothes": "a loose rain-blue hostess's kimono gown in soft matt silk, crossed neatly at the neck, with wide sleeves falling past the wrists and a long skirt to the ankles, a high apricot sash tied firmly under the bust, a raspberry apron cut in overlapping petal shapes over the skirt, white split-toed socks and flat sandals",
+  "palette": [
+   [
+    "rain blue",
+    "#4f7396"
+   ],
+   [
+    "apricot",
+    "#f2b48c"
+   ],
+   [
+    "raspberry",
+    "#c9476f"
+   ]
+  ],
+  "kit": "a few embroidered silk handkerchiefs and a round wicker basket of fresh roses",
+  "variant": "silk handkerchiefs and a basket of roses",
+  "work": "Roguery: comfort hostess of the Salon, giving roses to the guests and consoling the heartbroken",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

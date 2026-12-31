@@ -146,5 +146,42 @@
   "kit": "two great round iron hand seals with plain broken-ring faces, wreathed in black curse smoke",
   "variant": "curse-dark great seals",
   "work": "intimidation: thrall master who keeps order among the thralls with quiet authority"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "Orc shadow-tangled mage",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A big, clumsy orc shadow mage who tangles himself in his own spells and eagerly tries again.",
+  "personality": "clumsy, eager, well-meaning, stubborn, easily flustered",
+  "expression": "wide-eyed, sheepish grin after a mistake",
+  "face": "bright fern-green orc skin, a broad, handsome adult face with a strong rounded jaw, a wide straight nose and a dimpled chin, short thick ivory tusks, pointed ears, round hazel eyes under thick brows, short, thick honey-brown hair flattened on one side",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, smooth bright fern-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "outgrown wizard's robe over hose",
+  "clothes": "an outgrown persimmon wool wizard's robe straining over his big chest and round belly, fastened crookedly so one side of the collar sits higher, the hem reaching only to his knees, snug midnight-violet hose with pale-mint patches at the knees and thighs, soft midnight-violet ankle boots",
+  "palette": [
+   [
+    "persimmon",
+    "#e2703a"
+   ],
+   [
+    "midnight violet",
+    "#2f2550"
+   ],
+   [
+    "pale mint",
+    "#bfe0cf"
+   ]
+  ],
+  "kit": "looping lassos of midnight-violet shadow with pale-mint edges that tangle around his own arms",
+  "variant": "tangling lassos of shadow",
+  "work": "lore: scribe who copies the company's records and patiently redoes each blotted page"
  }
 ]

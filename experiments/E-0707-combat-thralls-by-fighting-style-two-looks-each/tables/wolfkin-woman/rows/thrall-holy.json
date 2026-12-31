@@ -86,5 +86,49 @@
   "jobPiece": "floating shields of coloured light",
   "keepsake": "",
   "work": "Priest: raises panes of gentle coloured light over the sick while they pray"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-3",
+  "name": "Wolfkin tragic-reciter thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated wolfkin tragic reciter who laments her fate aloud to the stands beneath great shining wings of light.",
+  "personality": "theatrical, self-pitying, eloquent, passionate, hungry for applause",
+  "expression": "a tearful, upturned gaze with lips parted in lament",
+  "face": "a dramatic, oval adult face with rich brown skin, high sculpted cheekbones, a slim straight nose and full, finely curved lips; large turquoise eyes with wet black lashes; cream-white hair in long, heavy ringlets swept over one shoulder; cream-white wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth rich brown skin, a long, silky cream-white wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked stage gown with slashed sleeves and a front slit",
+  "clothes": "a faded carmine high-waisted stage gown of heavy worn velvet, with a low square neckline, a fitted band under the bust, huge slashed sleeves trailing to the floor with torn edges, and a front slit over a frayed antique-cream underskirt; smoky-violet lining in the sleeves and flat smoky-violet slippers",
+  "palette": [
+   [
+    "faded carmine",
+    "#b5485a"
+   ],
+   [
+    "antique cream",
+    "#e9dcc0"
+   ],
+   [
+    "smoky violet",
+    "#6a5878"
+   ]
+  ],
+  "kit": "wide wings of shining golden holy light behind her, shedding slow, falling radiant feathers",
+  "variant": "wings of holy light, radiant feathers",
+  "disposition": "Dramatic",
+  "before": "A famous reciter whose sorrowful verses filled great theatres",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wide wings of holy light",
+  "keepsake": "",
+  "work": "Priest: recites sorrowful prayers aloud for mourners beneath her soft, shining wings"
  }
 ]

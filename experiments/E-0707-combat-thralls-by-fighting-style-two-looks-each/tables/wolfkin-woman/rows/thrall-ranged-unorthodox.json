@@ -42,5 +42,49 @@
   "jobPiece": "a long braided lasso",
   "keepsake": "a red silk rosette from her horse's bridle, pinned at her shoulder strap",
   "work": "Marksman: ropes moving targets at full gallop and bows for the applause"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-3",
+  "name": "Wolfkin well-owner thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A bitter wolfkin well owner who hurls her heavy iron grapnel in cold silence and forgives nobody.",
+  "personality": "resentful, bitter, unforgiving, silent, hard-working",
+  "expression": "a cold, accusing stare with the jaw clenched hard",
+  "face": "a strong, angular adult face with bronze skin, a square jaw, flat high cheekbones, a straight, firm nose and a wide, set mouth; storm-grey eyes under low, straight brows; ash-blonde hair in a jagged, jaw-length cut falling across one brow; ash-blonde wolf ears with dark edges",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; smooth bronze skin, a rough ash-blonde wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close-fitting clay-brown sacking dress to the knee with a square neckline, one long sleeve torn open along the forearm and the other arm bare, rust-coloured patches at the hip and hem, a wide rawhide belt pulling it tight at the waist, darned dull-blue stockings and flat clay-brown shoes",
+  "palette": [
+   [
+    "clay brown",
+    "#7d5f48"
+   ],
+   [
+    "dull blue",
+    "#4f6480"
+   ],
+   [
+    "rust",
+    "#9a4f32"
+   ]
+  ],
+  "kit": "a heavy four-clawed iron well grapnel tied to a long, thick coil of rope",
+  "variant": "four-clawed iron grapnel on a rope",
+  "disposition": "Resentful",
+  "before": "A well owner whose land was seized by creditors",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "One rough iron chain runs over one shoulder and under the other arm, close across her chest and back, with a broad riveted iron collar, its front smooth and plain, round her neck and a separate iron cuff locked round each wrist.",
+  "jobPiece": "a four-clawed iron well grapnel on a long rope",
+  "keepsake": "",
+  "work": "Marksman: hooks distant swinging targets with her grapnel and drags them down without a word"
  }
 ]

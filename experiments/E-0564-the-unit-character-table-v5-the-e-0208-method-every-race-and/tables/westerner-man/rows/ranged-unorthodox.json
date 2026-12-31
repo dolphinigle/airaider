@@ -159,5 +159,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "European beacon runner",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A passionate European beacon runner who hurls burning darts and always runs first towards danger.",
+  "personality": "passionate, brave, impulsive, loud, self-sacrificing",
+  "expression": "a fierce open grin with blazing, eager eyes",
+  "face": "a European face with fair, wind-flushed skin, high cheekbones, a straight nose with a slightly upturned tip and a clean-shaven, strong jaw; vivid green eyes under thick, slanted blond brows; long dark blond hair in a high, loose tail with strands blown free",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin flushed by wind on the shoulders and chest",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a battle skirt",
+  "clothes": "a fully bare chest and abs; one long saddle-tan leather throwing sleeve on the right arm, painted with flame-orange tongues of fire and buckled at the shoulder; a short pleated cobalt battle skirt ending high on the thighs under a plain broad saddle-tan belt; light saddle-tan ankle boots with cobalt laces",
+  "palette": [
+   [
+    "beacon cobalt",
+    "#1f4fc4"
+   ],
+   [
+    "flame orange",
+    "#f26a1b"
+   ],
+   [
+    "saddle tan",
+    "#b98552"
+   ]
+  ],
+  "kit": "a notched wooden spear-thrower and a leather quiver of long darts with burning tips",
+  "variant": "spear-thrower and burning darts",
+  "work": "athletics: chops firewood and hauls the heavy loads across the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

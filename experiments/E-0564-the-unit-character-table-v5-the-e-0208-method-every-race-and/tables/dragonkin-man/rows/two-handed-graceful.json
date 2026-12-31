@@ -147,5 +147,42 @@
   "kit": "a two-handed longsword with a wavy flame-shaped blade, a plain steel crossguard and a deep-aqua cloth-wrapped grip",
   "variant": "flame-bladed longsword",
   "work": "tailoring: washes, presses and mends the company's clothes in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "Dragonkin nagamaki charmer",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sweet-talking dragonkin who courts rich admirers, fights elegantly for their presents and loves every generous one sincerely.",
+  "personality": "money-loving, affectionate, honest, charming, spoiled",
+  "expression": "a tender, lovestruck smile, eyes weighing your jewels",
+  "face": "a handsome adult dragon face with glossy cherry-red scales, an ivory jaw and throat, a long, strong snout, long smooth dragon horns raked back to sharp ivory tips, a smooth head with no ears, long glossy black hair falling over one shoulder, bright green eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, glossy cherry-red scales all over, a smooth ivory scaled chest and belly, a long cherry-red tail with a silky black tuft",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with pearls and short breeches",
+  "clothes": "three long pearl strands draped in deep loops across his bare ivory-scaled chest, snug emerald velvet breeches cut short at mid-thigh with a smooth high waistband, one long deep rose satin glove drawn up past the elbow, the other arm bare, bare thighs and calves, bare clawed feet",
+  "palette": [
+   [
+    "emerald velvet",
+    "#0f7a55"
+   ],
+   [
+    "pearl",
+    "#f1e9dc"
+   ],
+   [
+    "deep rose",
+    "#c93a68"
+   ]
+  ],
+  "kit": "a nagamaki with a long curved blade, a long silk-wrapped hilt and a pearl tassel",
+  "variant": "nagamaki",
+  "work": "Roguery: courtier at the Salon who charms wealthy guests with compliments and dancing"
  }
 ]

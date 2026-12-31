@@ -86,5 +86,49 @@
   "jobPiece": "two bottles of monster spells",
   "keepsake": "",
   "work": "Mage: bottles the breath and bubbles of captured monsters for the tower's spell stores"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-3",
+  "name": "Orc storm-caller thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A defiant orc storm-caller who throws roaring whirlwinds, glares at every master and never admits defeat.",
+  "personality": "defiant, proud, stubborn, fearless, freedom-loving",
+  "expression": "a burning glare, chin raised, teeth bared in scorn",
+  "face": "a proud, striking adult orc face with deep jade skin, high wide cheekbones, a straight strong nose, full lips and two sharp, neat tusks; pointed ears; blazing gold eyes under arched black brows; a huge windswept mane of jet-black hair with one broad white streak",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth deep jade skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dusty-ochre halter dress cut from old tent canvas, its neckline torn low over deep cleavage and loosely roped shut with straw-coloured cord, thunder-slate patches at the waist and hips, a ragged skirt split to mid-thigh on one side, bare shoulders and back, bare feet",
+  "palette": [
+   [
+    "dusty ochre",
+    "#a98744"
+   ],
+   [
+    "thunder slate",
+    "#4a5260"
+   ],
+   [
+    "rope straw",
+    "#cbb98a"
+   ]
+  ],
+  "kit": "bare hands, with two roaring slate-grey whirlwinds full of flying gravel",
+  "variant": "gravel whirlwinds",
+  "disposition": "Defiant",
+  "before": "A plains clan storm-caller beaten in a border war",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, rough dark iron collar is chained to an iron cuff on each wrist, and an iron fetter sits on each ankle with a short chain between them.",
+  "jobPiece": "a roaring whirlwind of gravel",
+  "keepsake": "",
+  "work": "Mage: fills the tower's storm jars with captured wind and glares at every master"
  }
 ]

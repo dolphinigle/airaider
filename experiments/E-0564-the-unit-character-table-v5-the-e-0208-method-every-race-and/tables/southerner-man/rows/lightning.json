@@ -159,5 +159,45 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Indian thunder-bell festival dancer",
+  "archetypeFamily": "brainwashed",
+  "twist": "An always-smiling Indian festival dancer whose ankle bells crack with thunder while his tired eyes never smile.",
+  "personality": "cheerful outside, empty inside, polite, obliging, brittle",
+  "expression": "a perfect fixed smile under tired, distant eyes",
+  "face": "an Indian face, rich brown skin, large dark eyes with long lashes, faintly shadowed beneath, a straight high-bridged nose, high cheekbones, full lips, a strong clean-shaven jaw, black hair in perfect glossy waves set close to the head",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, rich brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "festival dancer's pleated tunic",
+  "clothes": "a spotless festival-white dancer's tunic with bright rose borders, fitted close across his massive chest and waist, flaring into a pleated white-and-rose skirt to the knee, a thick electric-violet fringe along both shoulders, stacked rows of small ankle bells on both legs, bare feet",
+  "palette": [
+   [
+    "festival white",
+    "#faf6f2"
+   ],
+   [
+    "bright rose",
+    "#ee5a8f"
+   ],
+   [
+    "electric violet",
+    "#5a35d6"
+   ]
+  ],
+  "kit": "stacked rows of ankle bells crackling with violet lightning and thunder",
+  "variant": "thunder-striking ankle bells",
+  "work": "Artistry: dances the festival dances for the company's evening hall",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

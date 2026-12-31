@@ -148,5 +148,42 @@
   "variant": "painted war boomerang",
   "work": "Lore: looks after the museum's old masks and their stories",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Wolfkin plumb-weight surveyor",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A correct, disciplined wolfkin surveyor who hurls brass plumb weights on measured cords and follows every rule exactly.",
+  "personality": "rule-bound, disciplined, reliable, stiff, careful",
+  "expression": "level stare, closed mouth, very straight ears",
+  "face": "a handsome adult German shepherd's face with black-and-tan fur, a long, clean-lined dark muzzle and a firm jaw; steady hazel eyes under straight tan brows, tall, very straight black ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, black-and-tan fur with a tan furry chest, a full dark tail",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "close-cut one-piece surveyor's uniform",
+  "clothes": "a close-cut pale-lavender wool one-piece surveyor's uniform moulded to his chest, narrow waist and thighs, fastened from collar to hip by a slanting row of mulberry toggles, a short mulberry shoulder cape, a plain brass-yellow armband, a slim mulberry belt and polished mulberry ankle boots",
+  "palette": [
+   [
+    "pale lavender",
+    "#cdbdf0"
+   ],
+   [
+    "mulberry",
+    "#7a2352"
+   ],
+   [
+    "brass yellow",
+    "#e3b02f"
+   ]
+  ],
+  "kit": "a set of heavy, pointed brass plumb weights on long measured cords knotted at even lengths",
+  "variant": "brass plumb weights on measured cords",
+  "work": "Crafting: measures and saws planks and beams to exact lengths at the workshop",
+  "mark": ""
  }
 ]

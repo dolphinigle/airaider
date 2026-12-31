@@ -46,5 +46,53 @@
   "jobPiece": "silver sherbet cup",
   "keepsake": "",
   "work": "Mage: chills the potion jars with a slow pour of frost"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-3",
+  "name": "Tribal barley-farmer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A bitter Tribal highland farmer who swings an ice-bladed sickle and glares at everyone who profited.",
+  "personality": "resentful, bitter, unforgiving, proud, hard-working",
+  "expression": "cold accusing glare, jaw clenched hard",
+  "face": "a Tribal face, rich brown skin, black hair in thick cornrows ending in a short knot, heavy side whiskers joined to a moustache, a bare strong chin, deep-set dark hazel eyes, thick low brows, a broad straight nose, wide cheekbones",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, rich brown skin on bare chest, shoulders and legs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short field wrap",
+  "clothes": "bare chest and shoulders; a short checked field wrap in faded teal and barley, hitched up high on his thick thighs and knotted at one hip, its cloth thin and patched with clay rust; thick matted barley-coloured fleece wraps round both forearms, tied with clay-rust cord; bare feet",
+  "palette": [
+   [
+    "faded field teal",
+    "#3f6a68"
+   ],
+   [
+    "barley",
+    "#c2a56a"
+   ],
+   [
+    "clay rust",
+    "#8a4a35"
+   ]
+  ],
+  "kit": "a worn wooden-handled harvest sickle with a long curved blade of clear, frosty ice",
+  "variant": "harvest sickle with a long ice blade",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resentful",
+  "before": "A highland barley farmer whose land was stolen",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron cuffs on both wrists are joined by a long chain, and an iron collar, riveted shut at the back, sits round his thick neck, its front smooth and plain.",
+  "jobPiece": "harvest sickle with an ice blade",
+  "keepsake": "the old iron key of his stolen farmhouse on a cord",
+  "work": "Mage: freezes water into heavy blocks and cuts them to size for the tower's cold store"
  }
 ]

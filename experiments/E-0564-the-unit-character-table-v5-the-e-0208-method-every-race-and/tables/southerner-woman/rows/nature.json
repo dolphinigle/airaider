@@ -193,5 +193,44 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Desert ditch digger",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy Desert ditch digger who opens locked water channels without permission and fights hard for her gang.",
+  "personality": "rebellious, rough, loyal, hot-tempered, secretly kind",
+  "expression": "a cocky sideways smirk, chin pushed forward",
+  "face": "a Desert face, tanned skin, a strong high-bridged nose, high cheekbones, a firm square chin, full lips, bold grey eyes under thick straight brows, plum-red hair in long shaggy layers pulled into a rough half-tail, a choppy fringe",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; tanned bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter two-piece with tied work coat",
+  "clothes": "a hot-magenta cotton halter two-piece, the top tied behind the neck and the low-cut bottoms knotted at both sides, bare midriff and bare legs, an oversized faded-khaki work coat tied round the hips by its sleeves, heavy brown boots with channel-blue laces",
+  "palette": [
+   [
+    "hot magenta",
+    "#d6277f"
+   ],
+   [
+    "faded khaki",
+    "#a89a68"
+   ],
+   [
+    "channel blue",
+    "#3c8fc0"
+   ]
+  ],
+  "kit": "a long-handled irrigation shovel and a heavy iron sluice key",
+  "variant": "irrigation shovel and sluice key",
+  "work": "Nature: digs and clears the farm's irrigation ditches and opens the water channels",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
  }
 ]

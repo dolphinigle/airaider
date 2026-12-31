@@ -178,5 +178,41 @@
   "kit": "a small silver tray with one stoppered red medicine bottle with a blank label, and a polished silver spoon",
   "variant": "bedside medicine",
   "work": "Doctor: prepares and gives each dose of medicine in the infirmary and watches over long recoveries"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Catkin tincture-mixing physician",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive catkin physician who mixes stronger medicines every day to beat one celebrated fellow doctor.",
+  "personality": "competitive, driven, proud, quick-tempered, skilled",
+  "expression": "a challenging grin with one brow raised",
+  "face": "a vivid, diamond-shaped adult face with warm brown skin, sharp cheekbones, a slightly arched nose and full lips; bright lime-green eyes with slit pupils under strongly angled brows; glossy burgundy hair in a sleek high ponytail; calico cat ears patched in white, black and orange",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth warm brown skin, bare shoulders and arms, a calico cat tail in white, black and orange",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "keyhole physician's dress with laced sides",
+  "clothes": "a sleeveless ink-navy physician's dress of firm cotton with a high collar, a keyhole neckline and a fitted bodice, both sides open from the ribs to the hips and crossed with laces, a knee-length skirt lined in bright tangerine, a wide fresh-mint sash at the waist and low ink-navy leather shoes",
+  "palette": [
+   [
+    "ink navy",
+    "#1c2747"
+   ],
+   [
+    "tangerine",
+    "#f47b20"
+   ],
+   [
+    "fresh mint",
+    "#a9e2c6"
+   ]
+  ],
+  "kit": "a brass pill press with a turning handle and a wooden rack of stoppered tincture bottles with blank labels",
+  "variant": "pill press and tinctures",
+  "work": "Doctor: presses pills and mixes strong tinctures for the sick in the infirmary"
  }
 ]

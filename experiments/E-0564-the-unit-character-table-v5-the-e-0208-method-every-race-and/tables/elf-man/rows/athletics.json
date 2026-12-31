@@ -185,5 +185,42 @@
   "kit": "a long two-man saw and a wooden tally stick cut with plain notches",
   "variant": "two-man saw",
   "work": "Athletics: saws logs and runs the labour crews of the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Elf silver-tongued brick carrier",
+  "archetypeFamily": "sly rogue",
+  "twist": "A silver-tongued elf brick carrier who charms every stranger at the wall into gladly sharing his load.",
+  "personality": "persuasive, charming, confident, crafty, easygoing",
+  "expression": "a warm, knowing smile with one raised eyebrow",
+  "face": "a deep golden-brown adult elf face with pointed ears, glossy black-brown hair in a loose side-swept wave, a thin neat moustache, warm honey eyes, dark arched brows, a straight, strong nose, full lips and a chiselled jaw with a cleft chin",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, deep golden-brown skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless waistcoat on bare skin",
+  "clothes": "a plum-rose waistcoat buttoned on bare skin with a row of copper buttons, cut low at the neck and snug over the chest and waist, its back left fully open but for one narrow strap, bare arms, high-waisted dove-grey trousers fitted close over the hips and thighs, copper-brown leather work boots",
+  "palette": [
+   [
+    "plum rose",
+    "#a8476f"
+   ],
+   [
+    "dove grey",
+    "#a9adb0"
+   ],
+   [
+    "copper",
+    "#b8703a"
+   ]
+  ],
+  "kit": "a long-handled wooden brick hod stacked with a neat load of red bricks",
+  "variant": "wooden brick hod",
+  "work": "Athletics: carries bricks and mortar to the wall builders for the Work Yard"
  }
 ]

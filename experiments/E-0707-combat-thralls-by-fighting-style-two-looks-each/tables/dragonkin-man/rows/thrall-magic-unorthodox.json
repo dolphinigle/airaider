@@ -43,5 +43,50 @@
   "jobPiece": "a cluster of glowing glass beads",
   "keepsake": "a string of three coloured glass beads round one wrist",
   "work": "Mage: fills clear glass beads with small spells for the household's charms"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-3",
+  "name": "Dragonkin palace-footman thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "An ingratiating dragonkin echo mage who catches whispers in seashells and tells on his fellow captives for favours.",
+  "personality": "tale-bearing, ingratiating, nervous, self-serving, soft-spoken",
+  "expression": "a sugary half-smile, eyes sliding sideways to listen",
+  "face": "a sleek, handsome adult dragon face with glossy coral-red scales, a pale lemon jaw and throat, a medium-long, smoothly tapered snout, fine high cheekbones, light green eyes; slim smooth dragon horns lying low along the skull; smooth sides to his head, no ears; no head hair",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy coral-red scales, broad ridged pale lemon belly plates from throat to waist, a medium coral tail with a low fin along the top",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, footman's satin shirt with bare shoulders and back",
+  "clothes": "a threadbare pale-violet satin footman's shirt, close along his waist, both shoulders and the whole back cut bare, a limp ruffled collar, a wide keyhole opening over his scaled chest, tarnished-gilt braid at the frayed cuffs, tucked into snug oyster-grey breeches worn thin at the knees, bare clawed feet",
+  "palette": [
+   [
+    "faded violet",
+    "#a58fc0"
+   ],
+   [
+    "oyster grey",
+    "#c9c3b6"
+   ],
+   [
+    "tarnished gilt",
+    "#a98a4a"
+   ]
+  ],
+  "kit": "a few large spiral seashells that catch whispers and throw them back as ringing blasts",
+  "variant": "whisper-catching spiral seashells",
+  "disposition": "Snitch",
+  "before": "A palace footman who sold his fellow servants' secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin, soft hide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a large spiral seashell",
+  "keepsake": "",
+  "work": "Mage: stores voices and messages in enchanted seashells for the household"
  }
 ]

@@ -146,5 +146,42 @@
   "kit": "a long wavy-bladed black flamberge with a thorned pale-gold crossguard and a purple-wrapped grip",
   "variant": "black flamberge",
   "work": "Intimidation: thrall master, keeps the camp's thralls in line"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "Elf slim-sabre swordsman",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tall, apologetic elf who fights beautifully with a slim two-handed sabre and steps back before anyone can thank him.",
+  "personality": "self-effacing, timid, gentle, helpful, graceful",
+  "expression": "worried brows, an apologetic half-smile, eyes turned away",
+  "face": "freckled light brown skin; pointed ears; rust-brown hair in short, soft, close curls, the forehead clear; pale green eyes under soft, slanting brows; a straight nose, a clean-shaven, well-cut jaw and a gentle, full mouth; a tender, handsome adult face",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, light brown skin with freckles over the shoulders",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "wide wool shawl over loose tunic",
+  "clothes": "a wide, soft-periwinkle wool shawl wrapped around both broad shoulders and across the chest, over a loose pale-apricot linen tunic falling to the knees with long plain sleeves, straight dark-olive trousers and simple dark-olive leather ankle boots",
+  "palette": [
+   [
+    "soft periwinkle",
+    "#8c9be8"
+   ],
+   [
+    "pale apricot",
+    "#f0b48c"
+   ],
+   [
+    "dark olive",
+    "#5a5a2e"
+   ]
+  ],
+  "kit": "a plain, slim two-handed sabre with a long, gently curved steel blade and a cloth-wrapped hilt",
+  "variant": "slim two-handed sabre",
+  "work": "Tailoring: mends torn cloaks and folds the company's clean laundry"
  }
 ]

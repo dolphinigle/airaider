@@ -160,5 +160,45 @@
   "skin": "olive",
   "dress": "orcish",
   "lowerGarment": "snug iron-blue wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-5",
+  "name": "Beach islander twin-spear recruit",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A newly signed Beach recruit who fights with two short spears and politely asks everyone what comes next.",
+  "personality": "inexperienced, curious, polite, unsure, willing",
+  "expression": "wide-eyed, uncertain half-smile, about to ask something",
+  "face": "a Beach islander face, Polynesian, clearly a grown man in his mid-twenties, tanned skin, a broad soft nose dusted with freckles, wide cheekbones, full lips, a clean-shaven, strong square adult jaw, large sea-green eyes under straight dark brows, black hair freshly cropped short with a soft uneven fringe",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth tanned skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry recruit's tunic, fitted",
+  "clothes": "a brand-new mint-green long-sleeved recruit's tunic buttoned to the collar and pulled tight across the chest, overlong aubergine cuffs turned back at the wrists, a crooked canary-yellow forage cap, a plain aubergine belt, fitted aubergine breeches, stiff new black boots",
+  "palette": [
+   [
+    "mint green",
+    "#86dcae"
+   ],
+   [
+    "aubergine",
+    "#43204a"
+   ],
+   [
+    "canary yellow",
+    "#f4d13a"
+   ]
+  ],
+  "kit": "a matched pair of short thrusting spears with broad steel blades and plain ash shafts",
+  "variant": "paired short broad-bladed spears",
+  "work": "Athletics: chopping firewood, hauling water and stacking logs in the Work Yard",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "western"
  }
 ]

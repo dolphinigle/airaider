@@ -158,5 +158,45 @@
   "heritage": "indian",
   "skin": "brown",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "Beach islander shadow-boulder wrestler",
+  "archetypeFamily": "golden himbo",
+  "twist": "A huge, simple Beach man who shoves a giant ball of darkness at any problem and grins proudly.",
+  "personality": "simple, proud, helpful, good-humoured, stubborn",
+  "expression": "a wide proud grin, slightly puzzled brows",
+  "face": "a Beach islander face, warm brown skin, sun-bleached yellow hair in a short flat brush cut, round dark brown eyes under thick straight brows, a broad straight nose, full lips, high wide cheekbones, a heavy clean-shaven jaw with a dimpled chin",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, warm sun-browned skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "low-scooped knitted wrestling suit",
+  "clothes": "a tight one-piece night-violet knitted wrestling suit cut high on the thighs, thin shoulder straps, the front scooped down to the navel to bare his brown chest and upper abs, bright hot-pink edges at every opening, foam-white cloth wraps around both wrists, bare feet",
+  "palette": [
+   [
+    "night violet",
+    "#3b1d6e"
+   ],
+   [
+    "hot pink",
+    "#ff4f9a"
+   ],
+   [
+    "foam white",
+    "#d7f0e8"
+   ]
+  ],
+  "kit": "a giant rolling boulder of solid shadow, its dark surface smoking violet at the edges",
+  "variant": "giant rolling shadow boulder",
+  "work": "Athletics: hauling water barrels and stacking heavy logs in the work yard",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

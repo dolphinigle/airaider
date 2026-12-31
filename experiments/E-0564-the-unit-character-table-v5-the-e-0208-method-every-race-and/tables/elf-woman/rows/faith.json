@@ -142,5 +142,41 @@
   "kit": "a thick, closed prayer book in plain dark violet leather with iron corners and a locked clasp, fixed to a long iron chain whose links glow with sulphur-yellow light",
   "variant": "chained prayer book",
   "work": "Intimidation: disciplines unruly captives as a thrall master"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Elf temple runaway",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy elf temple runaway who growls her prayers, swings a giant incense stick and defends her friends.",
+  "personality": "rebellious, rowdy, defiant, loyal, rough-spoken",
+  "expression": "a cocky, toothy grin with a challenging scowl",
+  "face": "a bold, striking adult elf face with warm brown skin, pointed ears, high cheekbones, a strong straight nose and a wide, full mouth; fierce golden eyes under thick slanted scarlet brows; fluffy scarlet hair in a short, messy high tail with loose spikes at the brow",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth warm brown skin on bare shoulders, arms and midriff",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "stole halter with baggy trousers",
+  "clothes": "a long turmeric-yellow temple stole of thick cotton, crossed in front and knotted behind the neck into a firm halter, a bare midriff, low-slung baggy temple-black trousers gathered at the ankles, thick peony-pink cords wound round the hips and tied at the ankles, and flat black cloth shoes",
+  "palette": [
+   [
+    "turmeric yellow",
+    "#dba21c"
+   ],
+   [
+    "temple black",
+    "#242026"
+   ],
+   [
+    "peony pink",
+    "#e84f9c"
+   ]
+  ],
+  "kit": "a staff-long, club-thick stick of temple incense, its tip smouldering with a golden glow and curling smoke",
+  "variant": "giant smouldering incense stick",
+  "work": "Athletics: chops firewood and hauls water in the work yard"
  }
 ]

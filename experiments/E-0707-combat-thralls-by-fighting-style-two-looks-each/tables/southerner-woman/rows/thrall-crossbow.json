@@ -45,5 +45,52 @@
   "jobPiece": "a long wooden forest crossbow",
   "keepsake": "",
   "work": "Marksman: waits out every rival, then pins the farthest target with one bolt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-3",
+  "name": "Island beach-corsair thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A defiant Beach corsair who shoots a heavy ship's crossbow and answers every order with a glare.",
+  "personality": "defiant, proud, fiery, stubborn, unbroken",
+  "expression": "an angry glare, a mocking curl of the lip",
+  "face": "a Polynesian beach islander face, sun-tanned skin, a sharp diamond shape with wide cheekbones and a pointed chin, a small straight nose, slanting dark brows, a wide full mouth; sun-bleached golden-blonde hair in wild shoulder-length waves swept back; blazing dark brown eyes",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, sun-tanned skin on the bare midriff, shoulders and legs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "corsair bustier and short breeches",
+  "clothes": "a faded scarlet canvas bustier, scuffed at the seams, with two broad straps crossed over the shoulders, a bare midriff, short fitted tar-black breeches ending high on the thigh, a wide tar-black sash round the waist closed by a large tarnished brass buckle, bare legs and bare feet",
+  "palette": [
+   [
+    "faded scarlet",
+    "#b5423a"
+   ],
+   [
+    "tar black",
+    "#2c2a2b"
+   ],
+   [
+    "tarnished brass",
+    "#a88a4a"
+   ]
+  ],
+  "kit": "a heavy ship's crossbow with a shortened stock, tarnished brass fittings and thick iron-headed bolts",
+  "variant": "heavy ship's crossbow with a shortened stock",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A corsair boarding captain who fought to the last deck",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rough iron bracers close round both forearms, joined by a long chain, a riveted iron collar sits round her neck with a short broken chain hanging from it, and a single iron fetter closes round her right ankle.",
+  "jobPiece": "a heavy ship's crossbow",
+  "keepsake": "",
+  "work": "Marksman: splits every target dead centre, then glares at whoever ordered the shot"
  }
 ]

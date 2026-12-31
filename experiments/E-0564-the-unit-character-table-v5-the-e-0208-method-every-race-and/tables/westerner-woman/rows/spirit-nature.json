@@ -154,5 +154,44 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Roman frog-spirit marsh shaman",
+  "archetypeFamily": "tsundere",
+  "twist": "A bossy Roman marsh shaman who insists she is a princess, commands a glowing frog spirit and blushes at kindness.",
+  "personality": "demanding, proud, bossy, easily flustered, lonely",
+  "expression": "an imperious stare over hotly blushing cheeks",
+  "face": "a Roman face, adult and finely cut, with fair skin that flushes quickly; a proud arched nose, a lifted chin and full lips; large grey-green eyes under dark sweeping brows; thick dark brown waves cut at the chin under a woven golden reed crown",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; fair skin, quick to flush on the bare shoulder and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered dress with laced open sides",
+  "clothes": "a long marsh-iris purple linen dress draped from one shoulder, the other shoulder bare, both sides open from ribs to waist and laced with frog-orange cord, the skirt falling smoothly to the ankle; a trailing waterlily-pink cloth train fastened at the back of the waist, and flat frog-orange leather sandals",
+  "palette": [
+   [
+    "marsh iris",
+    "#5b3fa0"
+   ],
+   [
+    "waterlily pink",
+    "#f2c4cf"
+   ],
+   [
+    "frog orange",
+    "#ee7a22"
+   ]
+  ],
+  "kit": "a great frog spirit of glowing orange light, as big as a large hound",
+  "variant": "great glowing orange frog spirit",
+  "work": "roguery: receives noble guests at the Salon and charms them with grand court manners",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven"
  }
 ]

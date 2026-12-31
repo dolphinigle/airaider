@@ -90,5 +90,50 @@
   "lowerGarment": "snug faded-amber wool harvest breeches fitted smooth across the front and cut at the knee",
   "work": "Gladiator: hooks weapons out of his opponents' hands with two quick sickles",
   "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-3",
+  "name": "Wolfkin fire-watch captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave, protective wolfkin who fights with two blade-edged bucklers and always steps in front of weaker captives.",
+  "personality": "protective, brave, selfless, outspoken, warm",
+  "expression": "firm, fearless stare, brows drawn, mouth set and reassuring",
+  "face": "a noble, handsome adult wolf face with sand-beige fur, a clean white muzzle and white cheeks, steady deep-blue eyes under strong drawn brows, upright sand ears with white inner fur; short thick auburn hair growing out of his crown fur, brushed back between the ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; sand-beige fur, a white furry chest and belly, a bushy sand tail with a white tip",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fire-watch shirt straining over the chest with close breeches",
+  "clothes": "a faded tomato-red wool fire-watch shirt stretched tight over his huge chest and upper arms, its cuffs singed dark, one broad smoke-stained cream band sewn straight across the chest, tucked into close worn-slate breeches with patched knees, a plain slate cloth belt, bare paws",
+  "palette": [
+   [
+    "faded tomato red",
+    "#b5533f"
+   ],
+   [
+    "smoke-stained cream",
+    "#ddcfae"
+   ],
+   [
+    "worn slate",
+    "#59636d"
+   ]
+  ],
+  "kit": "a matched pair of small round iron bucklers with sharpened blade edges and dented centre bosses",
+  "variant": "paired blade-edged bucklers",
+  "disposition": "Protector",
+  "before": "A town fire-watch captain who carried people from burning houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough hemp rope is bound round each of his wrists, with a long slack rope running between them, and a broad flat rawhide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "paired blade-edged iron bucklers",
+  "keepsake": "a small brass whistle on a cord",
+  "work": "Gladiator: shields weaker fighters on the sand and drives attackers back with both bucklers",
+  "mark": ""
  }
 ]

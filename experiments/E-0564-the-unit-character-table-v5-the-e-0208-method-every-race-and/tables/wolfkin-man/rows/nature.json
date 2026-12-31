@@ -185,5 +185,42 @@
   "variant": "living-wood sickle",
   "work": "Nature: sows and reaps the garden beds and revives failing crops",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Wolfkin fox rhubarb scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A clever wolfkin rhubarb grower who tests every bed with his soil rod and corrects everyone he meets.",
+  "personality": "know-it-all, clever, exact, smug, helpful",
+  "expression": "one brow raised, about to correct you",
+  "face": "a handsome adult fox's face with amber-red fur, a clean white muzzle, a slender snout with a neat black nose, sharp bright green eyes under fine dark brows, large upright dark-tipped ears; neat chestnut hair growing out of his crown fur, combed into a tidy side parting",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; amber-red fur with dark brown shoulders, a white furry chest and stomach, a thick white-tipped fox's tail",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "skin-close tunic, short scholar's cape",
+  "clothes": "a skin-close, long-sleeved rhubarb-pink tunic that follows every line of his chest, arms and abs, a short leaf-green scholar's cape pinned neatly at the collar with a small brass leaf, fitted cream knee breeches, a slim brown belt, cream stockings and polished brown buckled shoes",
+  "palette": [
+   [
+    "leaf green",
+    "#4f8a3c"
+   ],
+   [
+    "rhubarb pink",
+    "#c9486b"
+   ],
+   [
+    "cream",
+    "#f4ead0"
+   ]
+  ],
+  "kit": "a slim brass soil-testing rod with notched rings, and a row of small cloth seed pouches at his belt",
+  "variant": "brass soil-testing rod",
+  "work": "Nature: tests and feeds the soil and grows rhubarb in the garden beds",
+  "mark": ""
  }
 ]

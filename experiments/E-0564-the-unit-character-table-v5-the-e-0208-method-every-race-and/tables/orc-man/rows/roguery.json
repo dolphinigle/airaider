@@ -184,5 +184,42 @@
   "kit": "two lidded wooden bowls of black and white game stones and a small wooden game board",
   "variant": "game stones",
   "work": "Roguery: Salon courtier who plays board games with noble guests and hears their troubles"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Orc hair-combing courtier",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly orc courtier who combs guests' hair with great care and insists he hardly likes them.",
+  "personality": "prickly, proud, secretly caring, attentive, quick to deny",
+  "expression": "cross scowl over hotly blushing cheeks",
+  "face": "smoky jade skin, a sharp, handsome adult face with high cheekbones, a slim high-bridged nose and a tapered clean-shaven jaw, short pointed white tusks, long pointed ears, burnt-orange eyes under dark slanted brows, blue-black hair in one long, perfect fishtail braid",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth smoky jade skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "silk jacket with teardrop opening",
+  "clothes": "a hip-length poppy-red silk jacket closed at the throat with a small turquoise clasp, a long teardrop opening edged in turquoise baring his chest and abs down to the navel, fitted long sleeves with turquoise cuffs, slim dark-aubergine trousers, soft dark-aubergine leather shoes",
+  "palette": [
+   [
+    "poppy red",
+    "#ea2f2a"
+   ],
+   [
+    "turquoise",
+    "#35c4c0"
+   ],
+   [
+    "dark aubergine",
+    "#2a1230"
+   ]
+  ],
+  "kit": "a carved ivory comb and a small turquoise glass bottle of hair oil",
+  "variant": "ivory comb and hair oil",
+  "work": "Roguery: Salon courtier who combs, oils and braids the guests' hair"
  }
 ]

@@ -186,5 +186,42 @@
   "variant": "salt pick",
   "work": "Mining: cuts rock salt from the seams for the company's kitchen and stores",
   "lowerGarment": "tight rosewood wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-6",
+  "name": "Dragonkin flattering gem miner",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A big, anxious dragonkin gem miner who praises everybody important and offers them his best stones.",
+  "personality": "flattering, eager to please, anxious, soft-spoken, generous",
+  "expression": "sugary, admiring smile with nervous eyes",
+  "face": "a broad, handsome adult dragon face with a wide, gently sloping, full snout, matt garnet-red scales, a cream jaw and throat, broad bull horns with polished tips, smooth sides to his head, no ears, no head hair: smooth scales over his crown, soft brown eyes",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, matt garnet-red scales, cream scaled chest and belly, a heavy garnet-red tail with smooth rounded plates along the top",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "roomy moleskin miner's coat",
+  "clothes": "roomy knee-length pistachio-green moleskin miner's coat buttoned over his broad chest and middle, wide turned-back cobalt-blue cuffs, deep gem-filled pockets at both hips, a shell-pink silk scarf knotted softly at the throat, straight cobalt-blue wool trousers, sturdy brown leather boots",
+  "palette": [
+   [
+    "pistachio green",
+    "#b5d66b"
+   ],
+   [
+    "cobalt blue",
+    "#2546a8"
+   ],
+   [
+    "shell pink",
+    "#f7c4d2"
+   ]
+  ],
+  "kit": "a light, slim-headed gem pick and a velvet pouch of polished stones",
+  "variant": "light gem pick and stone pouch",
+  "work": "Mining: picks gems from the seams and sorts the finest stones for the company's buyers"
  }
 ]

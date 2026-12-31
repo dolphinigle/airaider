@@ -92,5 +92,52 @@
   "jobPiece": "butterflies of crimson light",
   "keepsake": "a black lacquered hair comb with a red camellia, worn above one ear",
   "work": "Mage: sends crimson butterflies to carry power between the spell circles"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-3",
+  "name": "Korean matchmaker thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A flirtatious Korean matchmaker who sweet-talks every guard and fights with a spray of crimson light needles.",
+  "personality": "charming, flirtatious, persuasive, playful, quick-witted",
+  "expression": "a playful wink with a warm, coaxing smile",
+  "face": "a Korean face, an adult woman with fair, peach-toned skin, high rounded cheekbones, a neat straight nose and full coral lips; sparkling olive-green eyes under soft arched brows; cinnamon-brown hair in a high, bouncy ponytail with curled ends, loose strands at the cheeks",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; fair, peach-toned skin, smooth shoulders and shapely calves",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close-fitted striped cotton dress",
+  "clothes": "a close calf-length cotton dress in broad slanting stripes of faded watermelon pink and worn cream, with a wide boat neck, snug long sleeves darned at the elbows and a seamed bodice following the waist and hips, a large bottle-green bow tied at one hip, flat cream cloth shoes",
+  "palette": [
+   [
+    "faded watermelon pink",
+    "#cf7078"
+   ],
+   [
+    "worn cream",
+    "#eadfc8"
+   ],
+   [
+    "bottle green",
+    "#3f6650"
+   ]
+  ],
+  "kit": "a spray of long, slender needles of glowing crimson light, hovering above her open palm",
+  "variant": "crimson needle magic",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A town matchmaker who arranged weddings for wealthy families",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin, soft rawhide collar, its front smooth and plain all the way round.",
+  "jobPiece": "long needles of crimson light",
+  "keepsake": "a green glass hairpin",
+  "work": "Mage: pairs spell ingredients that suit each other and binds them with crimson needles"
  }
 ]

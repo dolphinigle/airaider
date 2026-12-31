@@ -96,5 +96,54 @@
   "restraint": "none",
   "jobPiece": "great silver fairy key",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-3",
+  "name": "Slavic pit-guard thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A violent Slavic pit guard who hits first and thinks later, swinging a fairy-cursed blackthorn club.",
+  "personality": "violent, impulsive, savage, fearless, quick to bite",
+  "expression": "a furious wide grin with clenched teeth and lowered brows",
+  "face": "a ruggedly handsome adult Slavic face with wind-reddened fair skin, broad cheekbones, a strong flat-bridged nose and a heavy jaw; pale blue eyes under thick low brows; chocolate-brown hair in tight braided rows to the nape, a thick forked brown beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, wind-reddened fair skin with a light dusting of brown hair on the chest",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a one-sleeved dull-plum sackcloth tunic to the hip, its whole right side torn off, baring the right shoulder, flank and half the chest, a long frayed left sleeve, a lichen-yellow cloth sash wound tight at the waist, rough bark-brown trousers ripped at both knees, bark-brown foot wraps",
+  "palette": [
+   [
+    "dull plum",
+    "#6b4a63"
+   ],
+   [
+    "lichen yellow",
+    "#b0a35a"
+   ],
+   [
+    "bark brown",
+    "#4d3f35"
+   ]
+  ],
+  "kit": "a heavy knotted blackthorn club with blunt thorns, wreathed in crackling violet fairy sparks",
+  "variant": "fairy-cursed blackthorn club",
+  "work": "Priest: guards the shrine's offerings and throws out anyone who troubles the worshippers",
+  "heritage": "slavic",
+  "skin": "fair, wind-reddened",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Violent",
+  "before": "A pit guard dismissed for beating his own captain",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to meet at a ring between the shoulder blades, with a heavy iron collar round his neck and a rawhide muzzle hanging loose at his throat.",
+  "jobPiece": "knotted blackthorn club with violet fairy sparks",
+  "keepsake": ""
  }
 ]

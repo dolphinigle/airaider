@@ -154,5 +154,44 @@
   "heritage": "chinese",
   "skin": "light tan",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Korean lorgnette lightning mage",
+  "archetypeFamily": "aesthete",
+  "twist": "A snobbish Korean lightning mage who inspects everyone through her long-handled lorgnette and strikes whoever falls short.",
+  "personality": "snobbish, critical, fashionable, sharp-eyed, secretly insecure",
+  "expression": "one brow arched, lips pursed in faint distaste",
+  "face": "a Korean face, adult and chic, with light tan skin, a narrow angular shape, sculpted cheekbones, a slender straight nose and small, full lips in deep oxblood; sharp, upturned amber-brown eyes under thin, high brows; plum-black hair, short and glossy, set in sculpted waves close to the cheeks",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; light tan skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "narrow gown with keyhole and slit",
+  "clothes": "a narrow floor-length iris-violet taffeta gown, sleeveless and firmly boned through the bodice, with a tall stiff pale-lemon lace collar framing the neck, a neat cleavage keyhole below it, one slit to mid-thigh, long oxblood silk gloves to above the elbow and pointed oxblood heeled shoes",
+  "palette": [
+   [
+    "iris violet",
+    "#6a54b8"
+   ],
+   [
+    "oxblood",
+    "#6b1f2a"
+   ],
+   [
+    "pale lemon",
+    "#f3e79a"
+   ]
+  ],
+  "kit": "a long-handled lorgnette in oxblood enamel, its twin lenses throwing thin, precise threads of pale lightning",
+  "variant": "long-handled lorgnette, thin precise lightning",
+  "work": "Negotiation: appraises silks, jewels and fine art for the company's trader",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "western"
  }
 ]

@@ -765,5 +765,105 @@
    "snout open, blinking honestly"
   ],
   "ears": ""
+ },
+ {
+  "id": "thrall-draconic-3",
+  "plan": "tenderly scrubbing his skeletal dragon's skull, face still blank",
+  "kind": "quiet",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "away",
+  "pose": "He kneels scrubbing the skull his skeletal dragon spirit lays across his thigh, his stern face blank, eyes lowered to the bones",
+  "place": "Late at night, in a candlelit stone burial vault, shelves of clay urns along its walls behind a locked iron gate.",
+  "out": "a short, close-wrapped loincloth of frayed, soil-stained ash-lilac linen, a flat bone-coloured waistband, a matching cloth wrap wound up his left arm",
+  "res": "a broad, flat, plain iron collar, and iron fetters round his ankles joined by a short chain",
+  "kit": "a scrub brush and a tiger-sized, green-glowing skeletal dragon",
+  "look": "matt black-green scales, bone-grey jaw, throat, chest and belly, pale silver eyes, sabre-curved dark horns with pale tips, pale tail spikes, no hair",
+  "faces": [
+   "distant stare, jaw still",
+   "eyes softened, mouth still closed",
+   "silver eyes narrowed, horns lowered",
+   "eyes wider, snout lifted, silent"
+  ]
+ },
+ {
+  "id": "thrall-holy-3",
+  "plan": "blessing us sweetly while a golden bead picks his cuffs",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He kneels upright holding his glowing abacus, smiling politely with his eyes on the viewer, while one golden bead slips into his cuff's keyhole",
+  "place": "On a candlelit evening, in a small stone shrine behind an iron grille, a guard looking away.",
+  "out": "a long sleeveless waistcoat of faded-persimmon silk, open in a narrow slit over the apricot belly plates down to a frayed old-ivory sash, slit at both sides, dark-walnut piping, slim old-ivory trousers, worn dark-walnut cloth slippers",
+  "res": "hinged iron cuffs joined by a short chain on his wrists, and a thin, plain hammered iron collar",
+  "kit": "a walnut abacus with floating beads of golden light",
+  "look": "glossy cobalt-blue scales, pale apricot jaw, throat, chest and belly, hazel-gold eyes, long polished raked-back horns, long silver hair tied low, silver-tufted tail",
+  "faces": [
+   "head bowed graciously, eyes sliding sideways",
+   "tongue tip out, one fang gleaming",
+   "chin raised, nostrils thin, lips pursed",
+   "jaw ajar mid-count, pupils huge"
+  ]
+ },
+ {
+  "id": "thrall-lightning-3",
+  "plan": "proudly guarding a door whose walls are gone",
+  "kind": "attitude",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He blocks a lone standing door with his whole body, crackling key thrust out sideways, chin high, his proud eyes on the viewer",
+  "place": "On a dusty afternoon, amid a torn-down stone barracks, chained thralls carting away its rubble.",
+  "out": "a worn faded-raspberry wool doorkeeper's doublet hooked shut tight over chest and belly, slashed butter-yellow shoulder puffs, close long sleeves darned at the elbows, snug faded pewter-grey hose",
+  "res": "",
+  "kit": "a forearm-long brass gate key crackling with lightning",
+  "look": "glossy deep-teal scales, cream jaw and throat, cream chest and belly, warm amber eyes, smooth raked-back horns, thick smooth teal tail, no hair",
+  "faces": [
+   "chin high, trusting amber gaze",
+   "beaming snout, chest-swelling pride",
+   "blunt snout lowered, immovable glare",
+   "jaw drops, eyes seeking orders"
+  ]
+ },
+ {
+  "id": "thrall-magic-unorthodox-3",
+  "plan": "tiptoeing off, smothering the seashell that blurts his secrets",
+  "kind": "movement",
+  "shape": "walk",
+  "low": false,
+  "eyes": "away",
+  "pose": "He tiptoes away hugging a blaring seashell tight against his chest, smiling sweetly in panic, his eyes sliding sideways to the thralls behind",
+  "place": "On a breezy grey morning, in a walled laundry yard, chained thralls glaring between wet sheets.",
+  "out": "a threadbare pale-violet satin footman's shirt with bare shoulders and back, a limp ruffled collar, an open keyhole over the lemon scales and tarnished-gilt cuffs, snug worn oyster-grey breeches, bare clawed feet",
+  "res": "a thin, soft, plain hide collar round his neck",
+  "kit": "a large spiral seashell bursting with ringing sound waves",
+  "look": "glossy coral-red scales, pale lemon jaw, throat, chest and belly, light green eyes, slim smooth horns lying low, coral tail with a low fin, no hair",
+  "faces": [
+   "sugary half-smile, eyes sliding sideways",
+   "simpering grin, head tilted close",
+   "tight smile, nostrils pinched white",
+   "caught-out gulp, horns ducked low"
+  ]
+ },
+ {
+  "id": "thrall-polearm-3",
+  "plan": "pigeons have moved in on the weary gate guard",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits slumped with his upright bardiche while pigeons roost on his horns, shoulders and blade, his flat, tired eyes on the viewer",
+  "place": "At noon, in a shady stone gateway under the arena stands, the iron gate shut behind.",
+  "out": "an ankle-length wrap robe of faded washed-aqua and old-cream stripes, high collar crossed at the throat, wide frayed long sleeves, closed over chest and round belly, a flat rope-brown cloth belt, bare clawed feet",
+  "res": "rough rope round each wrist joined by a short slack length, and a hinged iron collar with a short hanging chain",
+  "kit": "a heavy long-bladed bardiche with a nicked edge",
+  "look": "matt burnt-orange scales, charcoal jaw, throat, chest and belly, pale grey-green eyes, long black raked-back horns, one tip snapped, ridged orange tail, no hair",
+  "faces": [
+   "blunt snout sagging, gaze far off",
+   "eyes closed, long contented nose-sigh",
+   "horns lowered, underbite jutting, stare dead level",
+   "head jerked back, chin folds bunched"
+  ]
  }
 ]

@@ -142,5 +142,41 @@
   "kit": "a slim, shoulder-high silver staff with weighted steel ends and long rose and night-blue silk ribbons fixed at both tips",
   "variant": "weighted ribbon staff",
   "work": "Artistry: sings and dances as the headline performer at the company's shows"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-5",
+  "name": "Wolfkin dungeon-key warden",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome wolfkin dungeon warden who fights with a giant iron key and hides how easily tears soften her.",
+  "personality": "frightening, gruff, soft-hearted, easily embarrassed, protective",
+  "expression": "a killer's glare and clenched jaw, with a worried softness in the eyes",
+  "face": "a long adult face with deep umber-brown skin, sharp cheekbones, a straight nose and full lips; icy blue-white eyes rimmed with dark kohl under low, straight black brows; iron-grey hair in a severe, sleek high ponytail to the waist; iron-grey wolf ears with black tips",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; deep umber-brown skin; a long, thick iron-grey wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "studded leather bikini under an open warden's coat",
+  "clothes": "a studded petrol-black leather bikini with a firm halter top and rusted-iron rings at the sides of the briefs, bare midriff and legs, a floor-length sleeveless petrol-black warden's coat with a high collar, worn open to show its powder-pink satin lining, and black leather ankle boots with rusted-iron buckles",
+  "palette": [
+   [
+    "petrol black",
+    "#14262b"
+   ],
+   [
+    "powder pink",
+    "#f0b8c4"
+   ],
+   [
+    "rusted iron",
+    "#8a4b2e"
+   ]
+  ],
+  "kit": "a giant two-handed iron dungeon key, rusted brown, with a long shaft and a heavy toothed end",
+  "variant": "giant iron dungeon key",
+  "work": "Intimidation: keeps the thralls in order with a glare and sees that each one is fed"
  }
 ]

@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-5",
+  "name": "European flanged-mace fighter",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A tender, tearful European who weeps through every fight and still wins it with her flanged mace.",
+  "personality": "tearful, tender, sensitive, brave, persistent",
+  "expression": "brimming eyes, trembling lip, flushed nose",
+  "face": "a European face, adult and delicate, with fair skin, a pink straight nose and pink cheeks, soft high cheekbones, a full lower lip and fine, worried brows; large wet blue-green eyes with damp dark lashes; soft auburn hair in two loose low buns at the nape",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, firm arms, fair skin flushed pink at the nose and cheeks",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced wool sheath tunic with hose",
+  "clothes": "a raindrop-blue wool sheath tunic to mid-thigh, laced tight down both sides with raspberry cord so it follows her bust, waist and hips, long close sleeves, a wide cream linen collar lying over the shoulders, a narrow raspberry leather belt, close opaque cream hose and raspberry leather ankle boots",
+  "palette": [
+   [
+    "raindrop blue",
+    "#7fa6c9"
+   ],
+   [
+    "cream",
+    "#f4ead6"
+   ],
+   [
+    "raspberry",
+    "#b5375b"
+   ]
+  ],
+  "kit": "a small steel flanged mace with a short dark-wood haft and a raspberry leather grip",
+  "variant": "small flanged mace",
+  "work": "doctor: washes wounds, changes bandages and comforts the injured in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

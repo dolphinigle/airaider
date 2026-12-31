@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "European dream-feather bedmaker",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy, smiling European featherbed maker whose enchanted down feathers float her along and put enemies to sleep.",
+  "personality": "dreamy, cheerful, forgetful, trusting, gentle",
+  "expression": "a vague, happy smile with faraway eyes",
+  "face": "a European face, adult and softly lovely; peachy fair skin, rounded cheekbones, a small straight nose and full peach-pink lips; wide, faraway hazel eyes under light arched brows; feathery honey-gold hair in a loose, slipping braid down to her waist",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, peachy fair skin on her throat and collarbones",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "bedmaker's smock-dress with quilted apron",
+  "clothes": "a loose pale-lavender cotton bedmaker's smock-dress to mid-calf, with a wide, softly gathered neckline and ballooning sleeves caught at the wrists with nectarine ribbons; a quilted down-white apron tied snugly at the waist with a broad nectarine ribbon bow behind; down-white stockings and soft pale-lavender cloth shoes",
+  "palette": [
+   [
+    "pale lavender",
+    "#d9b3f0"
+   ],
+   [
+    "down white",
+    "#fbf3df"
+   ],
+   [
+    "nectarine",
+    "#f59a3c"
+   ]
+  ],
+  "kit": "a drifting cloud of large enchanted white down feathers, softly glowing and shedding sleepy golden dust",
+  "variant": "enchanted dream feathers",
+  "work": "tailoring: sews and stuffs featherbeds, quilts and pillows in the needle room",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

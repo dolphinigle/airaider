@@ -185,5 +185,42 @@
   "kit": "a long-spouted copper watering can and a shallow wooden tray of strawberries",
   "variant": "watering can",
   "work": "Nature: waters, weeds and picks the garden's strawberry beds"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Dragonkin leek grower",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A tense, caring dragonkin leek grower who plants perfectly straight rows and lets nobody else touch them.",
+  "personality": "controlling, exacting, tidy, tense, caring",
+  "expression": "a tight-lipped frown with eyes that check everything",
+  "face": "a clean-cut, handsome adult face with matt clay-orange scales, a white jaw and throat, a long, straight, firm-lined snout, neat level brow ridges, slim, perfectly straight dragon horns raked back, smooth sides to his head, no ears, no head hair, ice-grey eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; matt clay-orange scales, a white-scaled chest and belly, a clay-orange tail with one even row of small plates",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted one-piece field suit",
+  "clothes": "a leek-green one-piece field suit of sturdy cotton, buttoned to the chin with a straight row of white buttons, cut close over the chest, waist and thighs, sharply pressed creases down the sleeves and legs, a crisp white collar edge and cuffs, spotless soft-lilac gloves, clean white boots",
+  "palette": [
+   [
+    "leek green",
+    "#4f8a3c"
+   ],
+   [
+    "soft lilac",
+    "#b7a0d6"
+   ],
+   [
+    "pressed white",
+    "#f6f6f1"
+   ]
+  ],
+  "kit": "a smooth pointed wooden planting dibber and a taut white marking line tied between two wooden pegs",
+  "variant": "planting dibber and marking line",
+  "work": "Nature: plants, weeds and lifts the farm's leeks in perfectly straight rows"
  }
 ]

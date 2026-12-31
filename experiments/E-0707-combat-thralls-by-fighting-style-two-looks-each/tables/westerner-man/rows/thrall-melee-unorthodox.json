@@ -47,5 +47,53 @@
   "keepsake": "",
   "work": "Gladiator: swings his copper kettle in slow, heavy circles to knock shields aside",
   "lowerGarment": "snug butter-yellow wool breeches with a patched knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-3",
+  "name": "European robbed-baron thrall",
+  "archetypeFamily": "rival",
+  "twist": "A bitter European baron who swings an iron bear trap on a chain and glares at every captor.",
+  "personality": "resentful, bitter, proud, unforgiving, relentless",
+  "expression": "a burning sidelong glare, jaw clenched hard",
+  "face": "a European face, pale fair skin, long near-black brown hair in one rough braid over the shoulder, dark stubble along a hard square jaw, high sharp cheekbones, a straight narrow nose, low straight dark brows, fierce amber-hazel eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, pale fair skin over the arms and chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "battered thorn-embossed half-plate with one shoulder plate missing, western dress",
+  "clothes": "a rust-bitten pewter half-plate embossed with thorn branches, closed to the throat and shaped close to his chest and narrow waist, one shoulder plate missing, torn raw-red quilted sleeves, fitted dull-mustard wool breeches, dented pewter greaves over scuffed dark boots",
+  "palette": [
+   [
+    "rusted pewter",
+    "#7d7a75"
+   ],
+   [
+    "raw red",
+    "#8e2f2b"
+   ],
+   [
+    "dull mustard",
+    "#a88a3a"
+   ]
+  ],
+  "kit": "a great iron bear trap with rusted jagged jaws, fixed to a long heavy chain",
+  "variant": "great iron bear trap on a chain",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A forest baron robbed of his lands by his brother",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, with a thick iron manacle on each wrist and a riveted iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "an iron bear trap on a chain",
+  "keepsake": "a broken gold signet ring on a mustard cord",
+  "work": "Gladiator: whirls his iron bear trap on its chain to catch shields and blades and wrench them away"
  }
 ]

@@ -178,5 +178,41 @@
   "kit": "a long-handled casting ladle and hinged spoon moulds, with a few finished pewter cups",
   "variant": "casting ladle",
   "work": "Smithing: melts and casts pewter spoons, cups and plates for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-6",
+  "name": "Wolfkin heiress silversmith",
+  "archetypeFamily": "brat",
+  "twist": "A pampered wolfkin heiress who hammers fine silver tableware and is sincerely surprised that smiths carry their own coal.",
+  "personality": "spoiled, sheltered, well-meaning, demanding, easily astonished",
+  "expression": "raised brows and parted lips in polite astonishment",
+  "face": "a lovely oval adult face with porcelain skin, soft high cheekbones, a dainty straight nose and full cherry-tinted lips; wide sky-blue eyes under fine arched brows; pale strawberry-blonde hair in long, perfect ringlets with a cherry satin bow; silky cream wolf ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; flawless porcelain skin with smooth bare shoulders; a silky, well-combed cream wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered ball gown with pinned-up skirt",
+  "clothes": "a periwinkle taffeta ball gown with a firmly boned bodice, a low neckline and small puffed sleeves set below her bare shoulders, its full skirt pinned up in swags over layered cream petticoats to mid-calf, a cream silk forge apron tied with cherry ribbons, cream stockings and cherry satin heeled shoes",
+  "palette": [
+   [
+    "periwinkle",
+    "#8e9be6"
+   ],
+   [
+    "cream",
+    "#f6efe0"
+   ],
+   [
+    "cherry",
+    "#b8264a"
+   ]
+  ],
+  "kit": "a small, brightly polished silversmith's hammer and a round-bellied silver teapot",
+  "variant": "silversmith's hammer and teapot",
+  "work": "Smithing: hammers and polishes silver teapots, trays and tableware at the forge"
  }
 ]

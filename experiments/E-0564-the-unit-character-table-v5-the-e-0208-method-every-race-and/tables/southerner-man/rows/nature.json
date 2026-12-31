@@ -200,5 +200,45 @@
   "skin": "brown",
   "dress": "southern",
   "lowerGarment": ""
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Desert cactus-fruit grower",
+  "archetypeFamily": "bad boy",
+  "twist": "A grinning Desert cactus-fruit grower who ignores every rule and charms everybody who was warned about him.",
+  "personality": "charming, rebellious, cheeky, fearless, warm underneath",
+  "expression": "a crooked grin, one eyebrow raised",
+  "face": "a Desert face, tanned golden skin, black shoulder-length waves pushed back by hand, bright light green eyes under strong slanted brows, a slim black moustache, a high-bridged nose, lean cheeks, a sharp stubble-free jaw, one gold earring",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, sun-tanned golden skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "torn half-open shirt off one shoulder",
+  "clothes": "a cactus-green cotton shirt with one sleeve torn away, slipped off that bare tanned shoulder and half unbuttoned over his chest, its hem tucked loosely into tight night-blue trousers splashed with prickly-pear magenta stains, a plain dark leather belt, scuffed brown ankle boots",
+  "palette": [
+   [
+    "cactus green",
+    "#4f8f3a"
+   ],
+   [
+    "prickly-pear magenta",
+    "#c9186b"
+   ],
+   [
+    "night blue",
+    "#27335a"
+   ]
+  ],
+  "kit": "long wooden cactus tongs in one hand, gripping a ripe magenta prickly pear, and a short curved fruit knife in the other",
+  "variant": "long wooden cactus tongs and knife",
+  "work": "Nature: picking prickly pears and trimming cactus rows on the farm",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
  }
 ]

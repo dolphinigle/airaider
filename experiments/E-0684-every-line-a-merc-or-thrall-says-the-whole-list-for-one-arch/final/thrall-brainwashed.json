@@ -5,7 +5,7 @@
 "man": [
 "Who carries the water now? I...should.",
 "Come back for me. When I'm...mended.",
-"Heal...ing. Heal fast. You said...heal."
+"Sick...bed. Leave the door open."
 ],
 "woman": [
 "Am I broken? Can you...mend me?",
@@ -16,8 +16,8 @@
 "prestige/Tier 2 | Almost nobody knows them yet": {
 "man": [
 "First pain...ting. I look until told.",
-"Few of us. Few. I...counted.",
-"Will more come? I'll...hold the door."
+"Will more come? I'll...hold the door.",
+"It says clap. I...clap."
 ],
 "woman": [
 "Nobody knows us. Nobody...knows me.",
@@ -32,9 +32,9 @@
 "A few eyes. On us. ...On us."
 ],
 "woman": [
-"Some...one noticed. I smiled back.",
 "A few know us. Is few...good?",
-"Neigh...bours. I will wave. Which hand?"
+"Neigh...bours. I will wave. Which hand?",
+"Some...one said good morning. My mouth answered."
 ]
 },
 "prestige/Tier 4 | Their name is said in the nearest village": {
@@ -68,45 +68,45 @@
 "A day away, someone said...friend."
 ],
 "woman": [
-"One day a...way. Is home further?",
 "Send me there. One day. I'll...walk.",
-"So far. Who...told them?"
+"So far. Who...told them?",
+"A day off...someone knows my name?"
 ]
 },
 "prestige/Tier 7 | The whole district knows them": {
 "man": [
-"Dis...trict. District. I can say it.",
 "All the district. I'll...open the gate wide.",
-"Some...one here may know me."
+"Some...one here may know me.",
+"So many voices. They reach me...late."
 ],
 "woman": [
-"Whole dis...trict. I will smile at all.",
 "Was my house...in this district?",
-"Every...one here knows. Every...one."
+"Every...one here knows. Every...one.",
+"So many people. Please...talk slowly."
 ]
 },
 "prestige/Tier 8 | A good name: people trust them": {
 "man": [
 "Trust us. Yes. I tell...no one.",
-"They gave me a box. I didn't...look.",
-"Good name. Keep it...clean. I'll help."
+"Good name. Keep it...clean. I'll help.",
+"They trust us. My mouth...promised already."
 ],
 "woman": [
-"Give me their things. I'll...hold still.",
 "Trust. Warm word. Say it...again.",
-"People trust us. I won't...drop any."
+"People trust us. I won't...drop any.",
+"They tell us secrets. I forget...them. Good."
 ]
 },
 "prestige/Tier 9 | Respected": {
 "man": [
 "No one laughs now. It is...quiet.",
 "Hats off. For us. Do I...hold them?",
-"No one pushes me now. No...one."
+"They wait for our answer. I...wait too."
 ],
 "woman": [
 "They're seri...ous now. Do I stop smiling?",
-"They said please. To...me.",
-"Some...one listened to me. I had...nothing."
+"Some...one listened to me. I had...nothing.",
+"They bow. I bow. We...don't stop."
 ]
 },
 "prestige/Tier 10 | Popular": {
@@ -135,14 +135,14 @@
 },
 "prestige/Tier 12 | People of rank deal with them": {
 "man": [
-"A lord gave an order. I...looked at you.",
 "Im...portant people. I'll breathe quietly.",
-"Lords know us. Was one...mine, before?"
+"Lords know us. Was one...mine, before?",
+"A lord's hand. Cold. I felt it...later."
 ],
 "woman": [
-"Lords come. I look...down. Down.",
 "A lady asked what I think. I...nodded.",
-"Do lords get told...too?"
+"Do lords get told...too?",
+"A great lady's perfume. I almost...woke."
 ]
 },
 "prestige/Tier 13 | Every town of the province knows them": {
@@ -171,14 +171,14 @@
 },
 "prestige/Tier 15 | Celebrated wherever they go": {
 "man": [
-"They cheer. My hands clap. I...let them.",
 "They shout for us. Is it...anger?",
-"They wanted a dance. I did every...one."
+"They wanted a dance. I did every...one.",
+"They shook my hand. It's still...shaking."
 ],
 "woman": [
 "They cheer. I cheer. Who...for?",
-"They gave me flowers. I...said yes.",
-"Everywhere they sing. I hum. I...hum."
+"Everywhere they sing. I hum. I...hum.",
+"Some...one hugged me. It arrived slowly. Warm."
 ]
 },
 "prestige/Tier 16 | The great of the land praise them": {
@@ -197,7 +197,7 @@
 "man": [
 "Shi...ning. All shining. I won't touch.",
 "Splen...did. Did my hands do this?",
-"Finest com...pany. And I am in it?"
+"Like dream...ing. Am I awake?"
 ],
 "woman": [
 "Splen...did hall. May I stand here?",
@@ -232,13 +232,13 @@
 "prestige/Tier 20 | Living legends": {
 "man": [
 "Le...gends. Us. My knees shake.",
-"Liv...ing legend. Do I still sleep below?",
-"You're a legend. I'll stand...behind you."
+"You're a legend. I'll stand...behind you.",
+"A song about us. I knew...one. Gone."
 ],
 "woman": [
 "Le...gend. Living. Yes. I am living.",
-"Do legends re...member things? I don't.",
-"I am a legend. What do I...do?"
+"I am a legend. What do I...do?",
+"Will they tell my name? Find it...first."
 ]
 },
 "prestige/Tier 21 | Greater than any company there ever was": {
@@ -279,21 +279,21 @@
 },
 "out/The leader's shout | The front one, as they march": {
 "man": [
-"March. March. Please...march.",
 "I walk. You walk. ...Now!",
-"Legs, every...body! Legs!"
+"Legs, every...body! Legs!",
+"March. The spell pulls. Come...on."
 ],
 "woman": [
-"For...ward. All of you. Forward.",
 "My voice was...big once. March!",
-"Follow my back. My...back."
+"Follow my back. My...back.",
+"Walk. Don't think. Just...walk."
 ]
 },
 "out/It could get rough | Some risk of getting hurt": {
 "man": [
-"Could get bad. Let them hit...me.",
 "Rough, maybe. My hands are...wet.",
-"Careful out there. Please. Care...ful."
+"Careful out there. Please. Care...ful.",
+"It may hurt. I'll feel it...tonight."
 ],
 "woman": [
 "Might be rough. Get be...hind me.",
@@ -304,8 +304,8 @@
 "out/Somebody will likely get hurt": {
 "man": [
 "Wounds, probably. I won't cry...out.",
-"Likely one falls. I'll...fetch them.",
-"Guard your side. Please. Your...side."
+"Guard your side. Please. Your...side.",
+"If I'm hit, tell me. I'm...slow."
 ],
 "woman": [
 "Blood, likely. My knees...shake.",
@@ -320,9 +320,9 @@
 "We all know. One...wound. We know."
 ],
 "woman": [
-"I counted us. One gets...hurt. One.",
 "It's cer...tain. Blood. Still we go.",
-"If you bleed, tell me. Tell...me."
+"If you bleed, tell me. Tell...me.",
+"One gets hurt. Let it be...the sleeper."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -358,14 +358,14 @@
 "woman": [
 "This job fits. My arms...remember.",
 "Use me today. I...fit.",
-"I know how. Who...taught me?"
+"I know this. The sleeper...knows this."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "My blows won't...work. What then?",
-"No use there. I'm no...use.",
-"Bad job for me. Please...help."
+"Bad job for me. Please...help.",
+"Wrong job. Even the spell...slows."
 ],
 "woman": [
 "It won't hurt them. I'll hit...anyway.",
@@ -377,7 +377,7 @@
 "man": [
 "The client asked. I can. I...can.",
 "I'll do it right. Will they...watch?",
-"Who taught me this? The client...wants it."
+"My way. I knew it be...fore."
 ],
 "woman": [
 "Done just so. I do...just so.",
@@ -389,31 +389,31 @@
 "man": [
 "Only my folk? I still...count?",
 "From my land? Yes. I'm...from there.",
-"My home...land, they said. Say its name."
+"They want us. One of us is...sleeping."
 ],
 "woman": [
 "Only my people may go. I...may go.",
 "The client wants my homeland. I have...little left.",
-"Will they speak like me? Like...before?"
+"My people. I almost...woke up."
 ]
 },
 "out/The client wants a skill I lack": {
 "man": [
 "The client's way is...strange. I'll try.",
 "Can't do it. Please, some...body else.",
-"Not that way. I can't. For...give me."
+"Show me once. Then I...try."
 ],
 "woman": [
 "That way isn't in me. I...searched.",
-"You do it first. I'll...copy you.",
-"Not able. Not...able. Still going."
+"Not able. Not...able. Still going.",
+"Their way? My head is...fog."
 ]
 },
 "out/The client wants other people": {
 "man": [
-"I'm the wrong kind. Still...useful.",
 "Not their kind. Will they send me...back?",
-"They want others. You said go. Go...ing."
+"They want others. You said go. Go...ing.",
+"Not me they want. I'll stand...back."
 ],
 "woman": [
 "Wrong people. I am...wrong people. Sorry.",
@@ -428,9 +428,9 @@
 "Order me to...hit. I've never."
 ],
 "woman": [
-"Fighting wasn't put in. Only my...trade.",
 "If they hit me, what do I...do?",
-"My arms know tools. Not...fighting. Tools."
+"My arms know tools. Not...fighting. Tools.",
+"I can't fight. The spell says...walk."
 ]
 },
 "out/A job for my own people": {
@@ -442,19 +442,19 @@
 "woman": [
 "My own folk. What do I...call them?",
 "For home. I remember...the bread there.",
-"Will they know me? My own...people?"
+"Home asks. The spell got...quiet."
 ]
 },
 "out/A job for my people's enemies": {
 "man": [
 "I used to spit at...them. Now, work.",
-"Our client fought my folk. I...serve.",
-"My folk would curse me. I...go."
+"My folk would curse me. I...go.",
+"Their job. Some...one in me growls."
 ],
 "woman": [
 "My people's enemies. I should feel...something.",
 "This hurts home. I obey. It...hurts.",
-"Against my home. My teeth...are tight."
+"We help them? My mouth said...yes."
 ]
 },
 "out/Taking a side in a conflict": {
@@ -478,7 +478,7 @@
 "woman": [
 "Was it always like this...outside?",
 "Bad week. Do we still...go? Yes.",
-"Something is wrong. Wrong. My skin...says so."
+"Wrong out there. Like a bad...dream."
 ]
 },
 "out/The enemies are very tough": {
@@ -513,20 +513,20 @@
 ],
 "woman": [
 "In my bag. For you. For...all.",
-"Did I pack right? It's use...ful.",
-"I packed something. Say when. I'll...give it."
+"I packed something. Say when. I'll...give it.",
+"I packed it asleep. It's...useful."
 ]
 },
 "out/The fort is attacked | A raid at home": {
 "man": [
 "The fort. Protect the...fort.",
-"This fort feeds me. Get...out!",
-"They came here. Why...here?"
+"They came here. Why...here?",
+"They're here. The spell says...up. Up."
 ],
 "woman": [
-"Not inside. Not...inside. Go away.",
 "Do I fight here? At...home?",
-"Enemies. Here. My cell is...here."
+"Enemies. Here. My cell is...here.",
+"Noise. At our walls. It's...real?"
 ]
 },
 "lands/Wilderness": {
@@ -537,8 +537,8 @@
 ],
 "woman": [
 "Trees. More...trees. All good.",
-"No path. Which foot...first?",
-"I picked ber...ries once. Was that me?"
+"I picked ber...ries once. Was that me?",
+"Green. Soft. Am I...awake?"
 ]
 },
 "lands/Mountains": {
@@ -568,8 +568,8 @@
 "lands/Waterside": {
 "man": [
 "It moves. Nobody or...dered it.",
-"Fish. I used to...gut fish. Yes?",
-"Shh, shh. The water says...shh."
+"Shh, shh. The water says...shh.",
+"Water. It hums...my note."
 ],
 "woman": [
 "Water. Can I...swim?",
@@ -672,8 +672,8 @@
 "foes/Beasts": {
 "man": [
 "Here, beasts. Bite me...first. Me.",
-"I fed a dog. I...think. Dog.",
-"No run...ning. Beasts chase. No running."
+"No run...ning. Beasts chase. No running.",
+"Go home, beasts. Go...home."
 ],
 "woman": [
 "Growl...ing. Is that for me?",
@@ -684,8 +684,8 @@
 "foes/Celestials": {
 "man": [
 "Heaven is cross. Sor...ry. Sorry.",
-"Shi...ning ones. I am clean inside. Clean.",
-"Feathers. I will...sweep them. After."
+"Feathers. I will...sweep them. After.",
+"So bright. The sleeper...blinked."
 ],
 "woman": [
 "Wings. Pret...ty. Do we hurt them?",
@@ -696,13 +696,13 @@
 "foes/Constructs": {
 "man": [
 "Who winds them? Who...winds me?",
-"Tick. Tick. My head...ticks too.",
-"They move. No...body said move."
+"They move. No...body said move.",
+"Tick. Tick. It's louder than...my spell."
 ],
 "woman": [
 "Hit the met...al. Yes. Hit.",
 "Emp...ty inside. I know empty.",
-"Do the wheels...hurt them?"
+"Gears. My foot...keeps time."
 ]
 },
 "foes/Cultists": {
@@ -724,9 +724,9 @@
 "Horns. I stay here. I...stay."
 ],
 "woman": [
-"Horns. Big...horns. Do I go first?",
 "They are ang...ry. How is that done?",
-"Happy to...fight. Demons. Happy."
+"Happy to...fight. Demons. Happy.",
+"De...mons. The hum got louder."
 ]
 },
 "foes/Devils": {
@@ -736,9 +736,9 @@
 "Ask the leader, devil. Not...me."
 ],
 "woman": [
-"Be pleas...ant, they said. Hello, devil.",
 "No bar...gain. I own nothing. Nothing.",
-"Kind voice. Dev...il. Kind voice. Stop."
+"Kind voice. Dev...il. Kind voice. Stop.",
+"Devil. Something already...has my head."
 ]
 },
 "foes/Dragons": {
@@ -756,13 +756,13 @@
 "foes/Eldritch": {
 "man": [
 "It whispers. I say...yes. No. No.",
-"I felt this. When they...emptied me.",
-"Wet arms. Don't touch...the squad."
+"Wet arms. Don't touch...the squad.",
+"Too many eyes. One sees...the sleeper."
 ],
 "woman": [
-"Eyes. Eyes. I can...look. It's fine.",
 "It wants in my head. There's...room.",
-"Your heads hurt? Mine is...quiet."
+"Your heads hurt? Mine is...quiet.",
+"The spell is scared. It...shakes."
 ]
 },
 "foes/Ensorcelled thralls": {
@@ -786,14 +786,14 @@
 "woman": [
 "A game? What are...the rules?",
 "They laugh. I laugh...too. Ha. Ha.",
-"Fair...ies. Do not take me."
+"Fairies. Am I...awake? Am I?"
 ]
 },
 "foes/Gargoyles": {
 "man": [
 "Go back up. Up on...the roof.",
-"I carried stones. Heavy. These...walk.",
-"Stone, and it wakes. Who...woke it?"
+"Stone, and it wakes. Who...woke it?",
+"Statues. Stand still. Stand...still."
 ],
 "woman": [
 "Stone. It moved. Sta...tues do not move.",
@@ -805,7 +805,7 @@
 "man": [
 "I see through them. See...through. Oh.",
 "Are you lost? I am...not lost.",
-"Wail...ing. It wants somebody. Not me."
+"They float. I float...too."
 ],
 "woman": [
 "They cry. I can...not cry.",
@@ -816,13 +816,13 @@
 "foes/Golems": {
 "man": [
 "Golem. Who is your...leader?",
-"It never rests. I rest...a little.",
-"We both...work, golem. Both work."
+"We both...work, golem. Both work.",
+"Runes move you. Some...thing moves me."
 ],
 "woman": [
 "It o...beys. Good. Good golem.",
 "Go...lem. Stop. ...It does not stop.",
-"Who made it? Were they...pleased?"
+"Golem. Does yours...hum too?"
 ]
 },
 "foes/Greenskins": {
@@ -839,14 +839,14 @@
 },
 "foes/Inquisitors": {
 "man": [
-"My head is clean. Look. Clean...ed.",
 "Con...fess. I confess. What do I say?",
-"They are so sure. I am...sure too."
+"They are so sure. I am...sure too.",
+"Holy ones. Can you...wake me?"
 ],
 "woman": [
 "Guil...ty. Yes. I am guilty. ...Of what?",
 "No witch. No...witch here.",
-"I was good. They said...good girl."
+"Yes, there is a spell. Don't...burn it."
 ]
 },
 "foes/Insects": {
@@ -869,8 +869,8 @@
 ],
 "woman": [
 "Fins. Scales. Do they...breathe up here?",
-"Salt. They smell of...salt. Nice.",
-"Mermen. The sea scared me. Still...does."
+"Mermen. The sea scared me. Still...does.",
+"Mermen. I had a...shell once."
 ]
 },
 "foes/Plants": {
@@ -901,24 +901,24 @@
 "man": [
 "Did you...sell me? I forget.",
 "Sla...vers. My hands shake. Why?",
-"Already taken. I am...already taken."
+"You catch people. I will...catch you."
 ],
 "woman": [
 "Slavers. I want...to hit. I want.",
-"Do I go...back with them? No?",
-"Do not...sell the squad. Do not."
+"Do not...sell the squad. Do not.",
+"Run, any...body they caught. Run."
 ]
 },
 "foes/Slimes": {
 "man": [
 "No face. How does it...smile?",
 "Soft. Like in...my head.",
-"Did it eat some...body? Look inside."
+"Slime. Where is the...middle?"
 ],
 "woman": [
 "It swallows. Give me...your hand.",
-"Is slime...hungry? Always hungry?",
-"Burns. It burns. I still...serve."
+"Burns. It burns. I still...serve.",
+"It wob...bles. Stay back, squad."
 ]
 },
 "foes/Soldiers": {
@@ -940,9 +940,9 @@
 "Must I hit...spirits? Sorry. Sorry."
 ],
 "woman": [
-"Spir...its. Somebody taught me...a prayer.",
 "Do not be angry. Do not...be.",
-"Are you sad...spirits? Am I?"
+"Are you sad...spirits? Am I?",
+"We walk soft...ly, spirits. Let us by."
 ]
 },
 "foes/Tribesmen": {
@@ -959,21 +959,21 @@
 },
 "foes/Vampires": {
 "man": [
-"Those eyes. I must not...look.",
 "Blood? You may...have mine. No?",
-"Soft voices. I obey...soft voices. Help."
+"Soft voices. I obey...soft voices. Help.",
+"My blood hums, vampire. You won't...like it."
 ],
 "woman": [
 "Do not call me, vampire. I would...come.",
 "Hold my hand. Vam...pires. Hold it.",
-"So old. Do they...forget too?"
+"No room, vampire. The spell...got here first."
 ]
 },
 "foes/Zombies": {
 "man": [
 "Is any...one in there?",
-"Bad smell. I smile. Bad...smell.",
-"Fall down, dead ones. You...may."
+"Fall down, dead ones. You...may.",
+"That smell. Even I...smell that."
 ],
 "woman": [
 "Slow. I am...slow too.",
@@ -1007,14 +1007,14 @@
 },
 "foes/Eastern Empire": {
 "man": [
-"So still. Who emptied...them?",
 "Em...pire. They stand well. Stand well.",
-"Face is calm. Hands...are not."
+"Face is calm. Hands...are not.",
+"Nobody told me...wait. I go."
 ],
 "woman": [
-"They were taught. I was...taught.",
 "Em...pire. Do they choose? Do they?",
-"Nobody pushes. Nobody...trips. Good guards."
+"Nobody pushes. Nobody...trips. Good guards.",
+"Such straight lines. I'll go...through."
 ]
 },
 "foes/Southern Isles": {
@@ -1026,7 +1026,7 @@
 "woman": [
 "Harp...oons. They reach far. Far.",
 "Do not wave, islanders. I wave...back.",
-"Islanders sing. I knew...one song."
+"Curved swords. Like the...moon. Careful."
 ]
 },
 "foes/Wolfkin Tribes": {
@@ -1081,12 +1081,12 @@
 "man": [
 "So loud. My head...rings.",
 "Orcs take. I let...go? No?",
-"Strong orcs. They said I...am strong."
+"Orcs. The spell pushes. I...go."
 ],
 "woman": [
 "Orcs grab. I will...bite.",
-"Hor...de. How many is...a horde?",
-"Take nothing, orcs. It is...Master's."
+"Take nothing, orcs. It is...Master's.",
+"Big orcs. My feet...go anyway."
 ]
 },
 "boss/Bandits": {
@@ -1105,7 +1105,7 @@
 "man": [
 "Stay. Good beast. Please...stay.",
 "Hungry, big one? I have...bread.",
-"My hand wants to...pat it."
+"Can you smell it, beast? The...spell?"
 ],
 "woman": [
 "Nobody owns it. No...body.",
@@ -1127,9 +1127,9 @@
 },
 "boss/Constructs": {
 "man": [
-"Tick...tick. Is it that? Or me?",
 "They fix machines. Can they fix...me?",
-"Don't put wheels in me. Please...don't."
+"Don't put wheels in me. Please...don't.",
+"Great machine. I hum...too. Listen."
 ],
 "woman": [
 "Did somebody build...me, too?",
@@ -1152,8 +1152,8 @@
 "boss/Demons": {
 "man": [
 "Not the squad, demon. Not...them.",
-"Salt. Demons hate...salt. Who said that?",
-"I should scream. De...mon. I should."
+"I should scream. De...mon. I should.",
+"My knees know. Big de...mon."
 ],
 "woman": [
 "De...mon. Heart is fast. Why?",
@@ -1163,14 +1163,14 @@
 },
 "boss/Devils": {
 "man": [
-"Po...lite. They were polite, too. Before.",
 "Thank you, devil. No. Thank...you.",
-"Did I sell you something? What...was it?"
+"Did I sell you something? What...was it?",
+"My mouth will say yes. Cover...it."
 ],
 "woman": [
 "Should I...curtsey? Should I?",
-"My soul? Look. Is it...there?",
-"No wishes. I have no...wishes."
+"No wishes. I have no...wishes.",
+"You want my name? I have...half."
 ]
 },
 "boss/Dragons": {
@@ -1188,8 +1188,8 @@
 "boss/Eldritch": {
 "man": [
 "How many is it? One? ...One?",
-"This feeling. When I went...empty. This.",
-"I forgot it. I'm still...looking at it."
+"I forgot it. I'm still...looking at it.",
+"The spell looked. Now it...hides."
 ],
 "woman": [
 "Look away, squad. I can...look.",
@@ -1211,21 +1211,21 @@
 },
 "boss/Fae": {
 "man": [
-"No games, fairy. I lose...games.",
 "You play with people. Peo...ple break.",
-"Fairy food. I ate it? Did...I?"
+"Fairy food. I ate it? Did...I?",
+"Fairy. Your magic tickles...mine."
 ],
 "woman": [
 "Pret...ty. Cold. Pretty and cold.",
-"Are you bored? I am never...bored.",
-"Don't make me dance. No...dancing."
+"Don't make me dance. No...dancing.",
+"Don't put me to sleep. I am...already."
 ]
 },
 "boss/Gargoyles": {
 "man": [
-"They put me in corners, too. Sta...tue.",
 "Old stone. Who carved...you? Good work.",
-"Hammer. We need a...hammer. For stone."
+"Hammer. We need a...hammer. For stone.",
+"Big statue. Mind your...heads, squad."
 ],
 "woman": [
 "Good...day, old one. Good day.",
@@ -1278,7 +1278,7 @@
 "woman": [
 "Witch? Don't know. I don't...know.",
 "Ask me. I say...yes. Always yes.",
-"My head was cleaned. Is that...sin?"
+"You judged us. So...fast."
 ]
 },
 "boss/Insects": {
@@ -1307,9 +1307,9 @@
 },
 "boss/Plants": {
 "man": [
-"Green one. Happy to...cut you.",
 "The plants obey you. Good...plants.",
-"Smells like a gar...den. Whose garden?"
+"Smells like a gar...den. Whose garden?",
+"Which stem is...you? I'll pull it."
 ],
 "woman": [
 "You grew all this? All...this?",
@@ -1325,8 +1325,8 @@
 ],
 "woman": [
 "Did they keep their...names?",
-"Do the dead get...sleep?",
-"Dead. Not dead. Which...am I?"
+"Dead. Not dead. Which...am I?",
+"You call, bones come. I feel...it pull."
 ]
 },
 "boss/Slavers": {
@@ -1405,7 +1405,7 @@
 "man": [
 "They walk like me. Walk...like me.",
 "Who woke you? Somebody...woke me.",
-"Happy to dig. Dig the grave...after."
+"Don't raise me after. I'm...tired."
 ],
 "woman": [
 "Not my head. Please. Not...my head.",
@@ -1415,14 +1415,14 @@
 },
 "boss/Northern Jarldom": {
 "man": [
-"The Jarl said win. They told me...win.",
 "Jarl's best. I'll be...good too.",
-"Happy to fight the North. Fight...the North."
+"Happy to fight the North. Fight...the North.",
+"Jarl's fighter. My feet walk...to you."
 ],
 "woman": [
 "You want to win. I want...want?",
-"Snow. I re...member snow.",
-"Will your Jarl...miss you?"
+"Will your Jarl...miss you?",
+"You came far. I came...far. Where from?"
 ]
 },
 "boss/Western Kingdom": {
@@ -1439,14 +1439,14 @@
 },
 "boss/Eastern Empire": {
 "man": [
-"So calm, Imperial. Did they...wipe you too?",
 "Does your Empress say...smile?",
-"I am calm too. My hands are...not."
+"I am calm too. My hands are...not.",
+"You don't hurry. I can't...hurry."
 ],
 "woman": [
 "No hurry. No...hurry. Now?",
-"The Empress's best. I am...worried.",
-"Your Empress chose you. Were you...glad?"
+"Your Empress chose you. Were you...glad?",
+"Empress's best. The spell sent...me."
 ]
 },
 "boss/Southern Isles": {
@@ -1477,12 +1477,12 @@
 "man": [
 "No coins, cat. Only...hands.",
 "Nice cat. Happy to...fight you.",
-"No trade, cat. They said...fight."
+"What does waking cost, cat? How...much?"
 ],
 "woman": [
-"How much am I, cat? How...much?",
 "The Bazaar. Loud. I was...lost.",
-"Don't write me down, cat. Don't...write."
+"Don't write me down, cat. Don't...write.",
+"My price? Some...body knows. Not me."
 ]
 },
 "boss/Elven Woods": {
@@ -1513,7 +1513,7 @@
 "man": [
 "Strong orc. Happy to stand...in front.",
 "You wanted to fight, orc? Want...ed?",
-"Did they cheer you, orc? All...of them?"
+"Champion. Hit hard. Maybe I...wake."
 ],
 "woman": [
 "I'm scared, orc. I can't stop...smiling.",
@@ -1535,9 +1535,9 @@
 },
 "after/Nobody was hurt": {
 "man": [
-"No band...ages today. None.",
 "Nobody cried out. I was...listening.",
-"Nothing hurts. Is that...allowed?"
+"Nothing hurts. Is that...allowed?",
+"All stand...ing. I looked twice."
 ],
 "woman": [
 "No...body hurt. Nobody hurt.",
@@ -1559,9 +1559,9 @@
 },
 "after/It took very long": {
 "man": [
-"Still the same...day? Is it?",
 "Water. For them first. Wa...ter.",
-"I forget how this fight...began."
+"I forget how this fight...began.",
+"So long. I dreamed...in the middle."
 ],
 "woman": [
 "Tired. Is this...tired?",
@@ -1648,9 +1648,9 @@
 "I am on your side, {n}. Good...side."
 ],
 "woman": [
-"An...other. Another. Another. {n}.",
 "Do not stop, {n}. It is...pretty.",
-"Who or...dered so many, {n}?"
+"Who or...dered so many, {n}?",
+"{n} goes so fast. I see it...late."
 ]
 },
 "after/I felled several at once": {
@@ -1661,8 +1661,8 @@
 ],
 "woman": [
 "One go. Ma...ny down.",
-"Down to...gether. They are not alone.",
-"Count them for me. I...can't. So many."
+"Count them for me. I...can't. So many.",
+"They fell. Like...apples. All of them."
 ]
 },
 "after/I hit them all": {
@@ -1673,15 +1673,15 @@
 ],
 "woman": [
 "I did not choose. I hit...all.",
-"They all turned to me. Hel...lo.",
-"So many cries. I did...that."
+"So many cries. I did...that.",
+"The spell wanted everyone. Some still...stand."
 ]
 },
 "after/A perfect hit | It felled the enemy": {
 "man": [
-"Who taught me that hit? ...Who?",
 "Just there. Just...there. Down.",
-"It was easy. Why was it...easy?"
+"It was easy. Why was it...easy?",
+"The spell pulled. I let it. ...Perfect."
 ],
 "woman": [
 "Per...fect. Was that me?",
@@ -1705,7 +1705,7 @@
 "man": [
 "Was it me? From be...fore? Me?",
 "It kept work...ing while I was busy.",
-"Weak. Weak...er. Then they fell."
+"Fell now? I hit...them long ago."
 ],
 "woman": [
 "It kept hurt...ing them. It kept on.",
@@ -1729,12 +1729,12 @@
 "man": [
 "Ow. I am still...in here.",
 "I made a sound. Was that...me?",
-"Not there. Please. Not...there again."
+"Big hit. Here comes...the hurt. Ow."
 ],
 "woman": [
-"It hurts. I am still...glad.",
 "Why do my eyes...water?",
-"They hit so well. I saw...white."
+"They hit so well. I saw...white.",
+"The hum stopped. Only...hurt. Ow."
 ]
 },
 "after/I took a huge blow": {
@@ -1751,14 +1751,14 @@
 },
 "after/Torv shielded me": {
 "man": [
-"I will re...member this, {n}. I will try.",
 "Stay near, {n}. I was...scared.",
-"Thank you, {n}. Are we...friends?"
+"Thank you, {n}. Are we...friends?",
+"My feet stuck, {n}. You...came."
 ],
 "woman": [
-"Why, {n}? It was on...ly me.",
 "{n} stopped it. For me. For...me.",
-"Nobody ordered you, {n}. You just...did."
+"Nobody ordered you, {n}. You just...did.",
+"Only wind touched me, {n}. Only...wind."
 ]
 },
 "after/Torv healed me": {
@@ -1770,7 +1770,7 @@
 "woman": [
 "I was go...ing, {n}. Now I am not.",
 "Mend...ed. Happy to serve, {n}.",
-"{n}, may I keep this feel...ing?"
+"Don't go yet, {n}. Mend me a...bit more."
 ]
 },
 "after/What I packed helped": {
@@ -1782,7 +1782,7 @@
 "woman": [
 "I chose it. I...chose something.",
 "It helped. I packed it. Me.",
-"Use...ful. It is useful, like me."
+"My hand packed it. How did it...know?"
 ]
 },
 "after/We ran | Beaten, or it could not be won": {
@@ -1816,16 +1816,16 @@
 "Who will mend them? We won. Who...mends?"
 ],
 "woman": [
-"We won. There is...blood. Why?",
 "Let me car...ry the hurt ones.",
-"Won. But they are hurt. Cold...inside me."
+"Won. But they are hurt. Cold...inside me.",
+"We won. Who is hurt? Is it...me?"
 ]
 },
 "home/It failed": {
 "man": [
 "We did not win. I tried. I...tried.",
-"We failed. I will train. All...night.",
-"I did as told. We still...lost."
+"I did as told. We still...lost.",
+"The spell said win. We...didn't."
 ],
 "woman": [
 "We lost. Do I...cry now?",
@@ -1847,9 +1847,9 @@
 },
 "home/The boss fell easily | I did it": {
 "man": [
-"Was I a sol...dier? Their leader fell fast.",
 "You said fight. Their lead...er is down.",
-"Their leader is beaten. Say well...done. Please."
+"Their leader is beaten. Say well...done. Please.",
+"Their leader fell. The spell hard...ly hummed."
 ],
 "woman": [
 "Their chief fell. I did...that. Me.",
@@ -1876,9 +1876,9 @@
 "I shouted at their leader. I never...shout."
 ],
 "woman": [
-"Their leader is down. Can I...stop now?",
 "Hit. Hit. Hit. Then...their chief fell.",
-"I was a...fraid. Their chief was strong."
+"I was a...fraid. Their chief was strong.",
+"Their leader fell. My arms...kept going."
 ]
 },
 "home/The boss was hard | Torv did it": {
@@ -1900,9 +1900,9 @@
 "Eyes shut. I still see...their leader."
 ],
 "woman": [
-"Hit their chief. Nothing. Hit again. Noth...ing.",
 "Do we go back? Their chief...frightens me.",
-"Sor...ry. Their leader beat us. Sorry."
+"Sor...ry. Their leader beat us. Sorry.",
+"The spell pushed. Their chief...pushed harder."
 ]
 },
 "home/Torv did most of the fighting": {
@@ -1968,8 +1968,8 @@
 "home/I nearly died": {
 "man": [
 "I saw my brother. I was near...ly dead.",
-"Who would do my work? I nearly...died.",
-"I was...afraid. Dying. That was mine. Afraid."
+"I was...afraid. Dying. That was mine. Afraid.",
+"Nearly died. The hum went...quiet. So quiet."
 ],
 "woman": [
 "It went dark. Then I...came back.",
@@ -1986,7 +1986,7 @@
 "woman": [
 "{n} nearly died. My chest...went tight.",
 "Don't die, {n}. Do not...die.",
-"I called for {n}. So loud. Was that...me?"
+"{n}. You almost died. I almost...woke."
 ]
 },
 "home/All the pay": {
@@ -2010,14 +2010,14 @@
 "woman": [
 "Some pay. Not all. Not...all.",
 "The pay is short. Did I...drop some?",
-"They kept some pay. Is that...right?"
+"Pay is missing. The spell...doesn't mind."
 ]
 },
 "home/No pay": {
 "man": [
 "They did not pay. That is wrong. I...think.",
 "I waited for the pay. Wait...ed. None.",
-"Is it my fault? There is...no pay."
+"No pay. I'll eat...less. A bit less."
 ],
 "woman": [
 "No pay. My bag is...empty. See.",
@@ -2044,9 +2044,9 @@
 "It was in my bag. It help...ed us."
 ],
 "woman": [
-"Who taught me...to pack that?",
 "It was use...ful. I was useful.",
-"Pack it again. Same bag. Same...pocket."
+"Pack it again. Same bag. Same...pocket.",
+"Someone in me...knew to pack it."
 ]
 },
 "home/I never needed what I packed": {
@@ -2063,9 +2063,9 @@
 },
 "home/Packed it and got hurt anyway": {
 "man": [
-"I'll pack it again. Even if...it hurts.",
 "Wrong one? I packed the...wrong one?",
-"Hurt got past it. Right...past."
+"Hurt got past it. Right...past.",
+"Packed it. The spell forgot to...use it."
 ],
 "woman": [
 "It did not stop the...hurt. Why?",
@@ -2082,7 +2082,7 @@
 "woman": [
 "It was hard. I did it. I...did.",
 "No fighting. Just me. It...worked.",
-"Have I done that be...fore? It was easy."
+"Tricky. The spell let go. I...did it."
 ]
 },
 "home/Torv did well on the way": {
@@ -2099,9 +2099,9 @@
 },
 "home/I failed on the way": {
 "man": [
-"Scold me. Then I'll...learn. I did it badly.",
 "Send some...body else. I spoiled it.",
-"I wanted to help. I made it...worse."
+"I wanted to help. I made it...worse.",
+"It was tricky. I'm too...slow. Sorry."
 ],
 "woman": [
 "Wrong. I did it...wrong. Wrong.",
@@ -2113,7 +2113,7 @@
 "man": [
 "I'll help you fix it, {n}. Fix...it.",
 "Try again, {n}. I can...wait.",
-"You tried, {n}. I saw you...try."
+"I saw, {n}. I'll forget it. I for...get."
 ],
 "woman": [
 "Don't be sad, {n}. I get things...wrong.",
@@ -2148,25 +2148,25 @@
 "week/My training is done": {
 "man": [
 "Fin...ished. I can serve better.",
-"Last lesson. I bowed. I...bowed.",
-"All learnt. Put it to...use."
+"All learnt. Put it to...use.",
+"Les...sons done. My head is full. Warm."
 ],
 "woman": [
-"Lessons...done. What comes next?",
 "I learnt it. It stayed...in.",
-"Test me. I am rea...dy."
+"Test me. I am rea...dy.",
+"Lessons over. I still hear...teacher. Far off."
 ]
 },
 "week/A week of lessons": {
 "man": [
 "Was I wrong? I will learn...harder.",
-"Lesson to...morrow? I will be early.",
-"Learn...ing. Learning to serve."
+"Learn...ing. Learning to serve.",
+"I nod...ded all week. The spell nods."
 ],
 "woman": [
 "Teacher says, re...peat. I repeat.",
 "More lessons? I like...lessons.",
-"It all goes in. There is...room."
+"I knew this lesson. Be...fore. Did I?"
 ]
 },
 "week/I taught somebody": {
@@ -2176,9 +2176,9 @@
 "Teach...ing. Glad to teach."
 ],
 "woman": [
-"I taught. Me. I...taught.",
 "Was I a teacher...before?",
-"Repeat after me. Re...peat. Good."
+"Repeat after me. Re...peat. Good.",
+"I taught. The words came...from somewhere."
 ]
 },
 "week/A week of work": {
@@ -2195,9 +2195,9 @@
 },
 "week/A week without a job": {
 "man": [
-"Nobody called. I listened. Nobody...called.",
 "My hands are clean. Too...clean.",
-"Let me serve. Let me...serve."
+"Let me serve. Let me...serve.",
+"No one said go. My feet...listen."
 ],
 "woman": [
 "No orders. No...orders.",
@@ -2209,7 +2209,7 @@
 "man": [
 "They served me. That is back...wards.",
 "I kept the bed warm. Sor...ry.",
-"I got up. They put me...back."
+"Sick...bed. I dreamt I was awake."
 ],
 "woman": [
 "I lay still. I was...good.",
@@ -2243,21 +2243,21 @@
 },
 "week/A better mood | A thrall's fear went down": {
 "man": [
-"My shoulders came down. By them...selves.",
 "Glad to serve. Today I...mean it.",
-"Guard laughed. I laughed. Ha...ha."
+"Guard laughed. I laughed. Ha...ha.",
+"You came near. I did not...shrink."
 ],
 "woman": [
-"You came near. I did not...shake.",
 "Guard is...kind? Guard is kind.",
-"Less afraid. Less...afraid."
+"Less afraid. Less...afraid.",
+"My hands un...curled. I didn't tell them."
 ]
 },
 "week/A worse mood | A thrall's fear went up": {
 "man": [
-"I serve. I serve. Do not...shout.",
-"Did I look at you? Sor...ry.",
-"Please. What do you...want? Say."
+"Please. What do you...want? Say.",
+"The spell says smile. I am...scared.",
+"Do not shout. I o...bey. I obey."
 ],
 "woman": [
 "Boots. I hear...boots.",
@@ -2284,21 +2284,21 @@
 "I can serve with...out. I can."
 ],
 "woman": [
-"The nice thing is...gone.",
 "Was it mine? It felt...mine.",
-"Will it come back? I can...wait."
+"Will it come back? I can...wait.",
+"I miss it. I can...miss things?"
 ]
 },
 "week/Nothing for their discipline | The goods ran out": {
 "man": [
-"I ducked. Nobody hit. I...ducked.",
 "Quiet week. Do I still...serve?",
-"Did the guard for...get me?"
+"Did the guard for...get me?",
+"No one was hard on us. ...Odd."
 ],
 "woman": [
-"Be strict. I get...lost.",
 "I kept the rules. All a...lone.",
-"Nobody was cross. Is it a...test?"
+"No one was stern. I...slept deep.",
+"Is it o...ver? Or only late?"
 ]
 },
 "week/Something new to eat | The first time": {
@@ -2327,14 +2327,14 @@
 },
 "week/Something new for their discipline | Harder work, more guards": {
 "man": [
-"It hurts more. I serve...more.",
 "I will get used. Used...to it.",
-"The old way worked. It...worked. On me."
+"It is harder. I feel it...late.",
+"Will it hurt? Tell me...slowly."
 ],
 "woman": [
 "Hard...er now. I obey. I obey.",
-"Was I bad? I tried to be...good.",
-"Show me the new rule. I...learn."
+"Show me the new rule. I...learn.",
+"It is harder. The spell says...bear it."
 ]
 },
 "week/We ran out of something": {
@@ -2356,28 +2356,28 @@
 "I can have none. None is fine."
 ],
 "woman": [
-"I counted it. Twice. Still...few.",
 "Use half. Half...of half.",
-"Will you be cross when it's...gone?"
+"Will you be cross when it's...gone?",
+"Nearly gone. Like my name. Near...ly."
 ]
 },
 "week/A new building": {
 "man": [
-"Tell me its name. I will re...peat it.",
 "New walls. Good walls. Good.",
-"There was grass here. Where did...it go?"
+"There was grass here. Where did...it go?",
+"I walk...ed in. The dream got bigger."
 ],
 "woman": [
-"So new. No...body cried in it yet.",
 "Walk in first. I fol...low.",
-"It echoes. Hello. Hel...lo."
+"It echoes. Hello. Hel...lo.",
+"New build...ing. The spell walks me round."
 ]
 },
 "week/A building got better": {
 "man": [
 "Big...ger. I am glad. It is bigger.",
 "Was the old one...wrong?",
-"Made bet...ter. They did that to me."
+"Different now. My feet still...go the old way."
 ],
 "woman": [
 "My old spot is gone. Find...another.",
@@ -2392,16 +2392,16 @@
 "Don't laugh at it. Plea...se don't."
 ],
 "woman": [
-"Nobody showed me. It came...out.",
 "Keep it near you. Is that...all right?",
-"Can I make it a...gain? Again?"
+"Can I make it a...gain? Again?",
+"I woke, and it was...made."
 ]
 },
 "week/We finished somebody's order": {
 "man": [
 "Is the cli...ent happy? Then I am.",
-"Sent. All...sent. Good.",
-"They got it. Did they smi...le?"
+"They got it. Did they smi...le?",
+"All done. The spell goes...quiet."
 ],
 "woman": [
 "It is gone now. My hands...feel empty.",
@@ -2416,16 +2416,16 @@
 "Some...body found. That is nice. Nice."
 ],
 "woman": [
-"Let them stay. It is warm...here.",
 "Would they like...quiet people?",
-"Someone may come. I stand...nicely."
+"Someone may come. I stand...nicely.",
+"Some...one new. Could they wake me?"
 ]
 },
 "week/We took a captive": {
 "man": [
 "Do not cry in there. Smile. Smile.",
-"The cage is loud...at first. Then quiet.",
-"New cap...tive. Sit still. It is easy."
+"New cap...tive. Sit still. It is easy.",
+"If they shout, I hear...it late."
 ],
 "woman": [
 "I sat in there. I re...member the floor.",
@@ -2440,9 +2440,9 @@
 "Someone hid it. Should we...ask them?"
 ],
 "woman": [
-"Nobody wiped it clean. Do...not wipe it.",
 "Did it sleep...all that time?",
-"I feel I know it. I do...not."
+"I feel I know it. I do...not.",
+"Does it hum? I...hum too."
 ]
 },
 "week/A rare recruit": {
@@ -2460,8 +2460,8 @@
 "week/A rare captive": {
 "man": [
 "Worth so much. Do...they know?",
-"Leave their mind in. Leave...it in.",
-"Pre...cious. Careful with that one."
+"Pre...cious. Careful with that one.",
+"A for...tune. May I look at them?"
 ],
 "woman": [
 "Was I...worth some? A little?",
@@ -2496,8 +2496,8 @@
 "week/Somebody joined us": {
 "man": [
 "The new one asked about me. I...smiled.",
-"Do I obey the new one...too?",
-"They shook my arm. Up. Down. Nice."
+"They shook my arm. Up. Down. Nice.",
+"New voice. It came through the...fog."
 ],
 "woman": [
 "Welcome. Wel...come. Was that right?",
@@ -2513,8 +2513,8 @@
 ],
 "woman": [
 "Stand by me. Watch my hands. Like...this.",
-"It is hard at first. Then it is...nothing.",
-"Give them my blan...ket. Nights are cold."
+"Give them my blan...ket. Nights are cold.",
+"Are they a...wake in there? That's harder."
 ]
 },
 "week/Somebody left us": {
@@ -2543,21 +2543,21 @@
 },
 "week/Somebody was sold | A thrall or captive": {
 "man": [
-"Sold. That is...allowed. Sold.",
 "Am I next? I will stand...straight.",
-"I smiled when they went. My hands...shook."
+"I smiled when they went. My hands...shook.",
+"They knew my name. Now who...does?"
 ],
 "woman": [
 "It is quiet at night. One less...breathing.",
-"They would have learned. They would...have.",
-"How much was it? No. I do...not ask."
+"How much was it? No. I do...not ask.",
+"They went. The spell let me...cry."
 ]
 },
 "week/Somebody escaped": {
 "man": [
 "They ran. My legs...did not.",
 "Es...caped. I say it quietly. Escaped.",
-"They said come. I said...good night."
+"Gone. The sleeper wanted...to follow."
 ],
 "woman": [
 "Are you angry? I stayed. I...stayed.",
@@ -2569,7 +2569,7 @@
 "man": [
 "{n} is my friend. My...friend.",
 "What do friends do, {n}? Tell me.",
-"{n} says I can stop smi...ling."
+"{n} talks to the one...underneath."
 ],
 "woman": [
 "{n} does not call me...doll.",
@@ -2584,9 +2584,9 @@
 "Is it heavy, {n}? I...carry."
 ],
 "woman": [
-"{n} asks what I like. Nobody...asks.",
 "Best friend, {n}? Is that...me?",
-"Sit with me, {n}. Sit. Stay."
+"Sit with me, {n}. Sit. Stay.",
+"I forget things, {n}. Not...you."
 ]
 },
 "week/Torv is my rival": {
@@ -2603,14 +2603,14 @@
 },
 "week/Torv is my enemy": {
 "man": [
-"Not happy. Not near {n}. Not...happy.",
 "Do not touch me, {n}. Do...not.",
-"Mas...ter. Not beside {n}. Not there."
+"Mas...ter. Not beside {n}. Not there.",
+"The spell smiles at {n}. I do...not."
 ],
 "woman": [
-"{n} is near. My hands...close.",
 "Go a...way, {n}. Away.",
-"{n} calls me doll. Not...doll."
+"{n} calls me doll. Not...doll.",
+"{n} is near. The hum goes...sharp."
 ]
 },
 "week/Torv and I drifted apart": {
@@ -2627,9 +2627,9 @@
 },
 "week/Torv and I made peace": {
 "man": [
-"I forget the quarrel, {n}. You...too?",
 "Good. {n}. Good a...gain.",
-"Walk with me, {n}? Like...before?"
+"Walk with me, {n}? Like...before?",
+"Sor...ry, {n}. We both said it."
 ],
 "woman": [
 "{n} is not angry. Not...angry. Good.",
@@ -2639,9 +2639,9 @@
 },
 "week/Torv and I are in love": {
 "man": [
-"{n} chose me. Chose...me.",
 "Happy. Really hap...py. {n}.",
-"I think of {n}. All day. All...day."
+"I think of {n}. All day. All...day.",
+"This is not the spell, {n}. It's...me."
 ],
 "woman": [
 "{n} kissed me. More. More...please.",
@@ -2653,12 +2653,12 @@
 "man": [
 "We fought a...gain. {n} and I.",
 "Stay, {n}. Be loud. But...stay.",
-"{n} wants me to choose. Choose...what?"
+"{n} wants me awake. I...try."
 ],
 "woman": [
-"Which answer is...right, {n}?",
 "{n} says stop smiling. I can't...stop.",
-"Don't be an...gry, {n}. Please. Please."
+"Don't be an...gry, {n}. Please. Please.",
+"My mouth said yes to {n}. Wrong...yes."
 ]
 },
 "week/Torv and I broke up": {
@@ -2677,7 +2677,7 @@
 "man": [
 "{n} wants me. Still...wants me.",
 "Was I a...lone long, {n}?",
-"{n} said yes. I said...yes. Yes."
+"{n} is back. The dream is...warm."
 ],
 "woman": [
 "{n} came back. Back...to me.",
@@ -2718,7 +2718,7 @@
 "woman": [
 "Some...thing happened. Is it good?",
 "Everyone is loud. Do I...smile?",
-"So much. My head is...full."
+"Was it real? Or did I...dream it?"
 ]
 },
 "week/A long event is over": {
@@ -2748,8 +2748,8 @@
 "week/Summer comes": {
 "man": [
 "Bees. Sum...mer bees. I like them.",
-"Too hot to think. Good. Sum...mer.",
-"The stone is warm now. I...lean."
+"The stone is warm now. I...lean.",
+"I smell hay. I knew...a field."
 ],
 "woman": [
 "Sum...mer. The sun is loud.",
@@ -2766,7 +2766,7 @@
 "woman": [
 "Au...tumn. Someone called me in. Who?",
 "Autumn. I want an ap...ple.",
-"The leaves let go. Does it...hurt?"
+"Smoke. Wet leaves. I knew...a house."
 ]
 },
 "week/Winter comes": {
@@ -2789,8 +2789,8 @@
 ],
 "woman": [
 "New things. New...things. For us?",
-"Do I...thank them? Who?",
-"No one paid. Is that...allowed?"
+"No one paid. Is that...allowed?",
+"Where do they go? Point. I'll...carry."
 ]
 },
 "paper/Goods stolen or spoiled": {
@@ -2807,9 +2807,9 @@
 },
 "paper/Gold came in": {
 "man": [
-"Coins. So...pretty. Pretty.",
 "Nobody worked for it. I...will work.",
-"You are rich...er. Do I clap?"
+"You are rich...er. Do I clap?",
+"Gold. It shines through the...dream."
 ],
 "woman": [
 "Gold. It is...yours. All yours.",
@@ -2819,9 +2819,9 @@
 },
 "paper/Gold stolen": {
 "man": [
-"Coins gone. I will work...more.",
 "Who took your coins? I...find them.",
-"Money lost. My chest feels...tight."
+"Money lost. My chest feels...tight.",
+"Are you sad? The gold was...pretty."
 ],
 "woman": [
 "Less gold. Are you...angry?",
@@ -2833,12 +2833,12 @@
 "man": [
 "They will make plenty. I...clap. Clap.",
 "So much made. Did they...sleep? They should.",
-"They did well. I say it...again. Well."
+"So much work. Is it...a spell?"
 ],
 "woman": [
 "They make more. More is...good. Good.",
-"Do they need...one more? Send me.",
-"So much made. I can...carry it."
+"So much made. I can...carry it.",
+"Good work. I felt glad. It...came through."
 ]
 },
 "paper/A building does badly": {
@@ -2849,8 +2849,8 @@
 ],
 "woman": [
 "They made less. Do not...shout.",
-"Is it broken? I was...broken.",
-"So little made. Are their hands...cold?"
+"So little made. Are their hands...cold?",
+"Slow in there. I am slow...too."
 ]
 },
 "paper/Somebody works better": {
@@ -2862,19 +2862,19 @@
 "woman": [
 "So quick. So...quick. Do they rest?",
 "Did you...order that? They obey well.",
-"They did well. Give them...bread."
+"They hum at work. Like my...spell."
 ]
 },
 "paper/Somebody works worse": {
 "man": [
 "Are they ill? They work...badly.",
-"Show them again. Slow...ly. Then again.",
-"Their hands are slow. Rub them...warm."
+"Their hands are slow. Rub them...warm.",
+"Are they dream...ing? I know that."
 ],
 "woman": [
-"So slow. Are they...empty too?",
-"Don't fix them. Fixing...hurts.",
-"They forgot how? I forget...too."
+"They forgot how? I forget...too.",
+"Slow week. Is it a spell...too?",
+"Don't be angry. They'll come back...slowly."
 ]
 },
 "paper/A whole group works better": {
@@ -2896,16 +2896,16 @@
 "Slow every...where. I worry."
 ],
 "woman": [
-"All slow. All of...them. Why?",
 "Did I make them...sad?",
-"They are tired. What is...tired?"
+"They are tired. What is...tired?",
+"Every...one is dreaming. Not just me."
 ]
 },
 "paper/Something is free this week | A need costs nothing": {
 "man": [
-"Really free? Nobody gets...hit?",
 "I take one. Only...one. It's free.",
-"You keep your coins. Good. That's...good."
+"You keep your coins. Good. That's...good.",
+"Free this week. My mouth said...thanks."
 ],
 "woman": [
 "It costs nothing. Noth...ing. May I?",
@@ -2927,9 +2927,9 @@
 },
 "paper/We use more this week": {
 "man": [
-"Will there be some to...morrow? Some?",
 "I can scrape the...barrels. I scrape well.",
-"We must save. Must...save."
+"We must save. Must...save.",
+"The stores shrink. The spell eats no...thing."
 ],
 "woman": [
 "It goes fast. So...fast.",
@@ -2945,8 +2945,8 @@
 ],
 "woman": [
 "More gold for jobs. Send...me.",
-"They pay more. You are...pleased? Good.",
-"Is the job...harder? They pay more."
+"Is the job...harder? They pay more.",
+"More coins. They sound...far away."
 ]
 },
 "paper/Quests pay worse": {
@@ -2970,31 +2970,31 @@
 "woman": [
 "Strong ones out there. I feel...no fear.",
 "Bring them back. Bring them...all back.",
-"They are stronger. Do they...smile?"
+"More loot. More...blood. I don't like it."
 ]
 },
 "paper/The squad starts out weak | Fog, bad air, no sleep": {
 "man": [
 "Feed the squad first. Feed...them.",
 "Weary squad. I am...afraid. A little.",
-"If they drop, I...drag them home."
+"Wake them gently. Gent...ly. Then go."
 ],
 "woman": [
 "They go out tired. That is...wrong. Wrong?",
 "Rest first. Then...go. Rest first.",
-"Don't let them...fall. Don't."
+"Tired squad. I'll carry...their bags."
 ]
 },
 "paper/A useful gift | A potion or something to learn from": {
 "man": [
 "A gift. Do we...bow? I bow.",
 "Use...ful gift. I am useful too.",
-"They gave you this. They like...you."
+"A gift. I felt that. It's...warm."
 ],
 "woman": [
 "A gift. For...us. Who is kind?",
-"A gift. I was given...too. Given.",
-"Who gets to use it? I can...wait."
+"Who gets to use it? I can...wait.",
+"I had a gift once. What...was it?"
 ]
 },
 "paper/Somebody learned a lot": {
@@ -3011,21 +3011,21 @@
 },
 "paper/A lesson went faster": {
 "man": [
-"Quick lessons. Mine had a...bell. A bell.",
 "Lessons go well. Can I...sit in?",
-"Soon they know it. Then they...teach me."
+"So quick. The words reach me...later.",
+"They learn a...wake. That must help."
 ],
 "woman": [
-"Lessons. I had...lessons. I don't remember.",
 "Be gentle. Not so...fast. Gentle.",
-"They said I was...stubborn. I learned slow."
+"Learned already? Tell me. Slow...ly.",
+"I knew letters. A, B... Gone."
 ]
 },
 "paper/A stranger at the gate | A recruit": {
 "man": [
 "They want to join. Say...yes. Please.",
 "A stranger. My neck goes...cold. Why?",
-"I show them the fort. Glad to...serve."
+"Do they know me? Ask...them."
 ],
 "woman": [
 "They came by themselves? By...themselves?",
@@ -3041,15 +3041,15 @@
 ],
 "woman": [
 "New ones. Do they...cry? I did.",
-"Be good, new ones. It hurts...less.",
-"Leave their heads...alone. Leave them."
+"Leave their heads...alone. Leave them.",
+"Tell the new ones. Nights get...softer."
 ]
 },
 "paper/An old thing turned up | A relic": {
 "man": [
-"I will carry it. Care...fully.",
 "Old. Old. I knew...something old.",
-"So old. Who did it...obey?"
+"So old. Who did it...obey?",
+"Old thing. Is it a...sleep too?"
 ],
 "woman": [
 "It is old. Is it...tired?",
@@ -3060,13 +3060,13 @@
 "paper/A box turned up | A lootbox": {
 "man": [
 "Some...thing inside. Some...thing.",
-"Is it empty? Empty is...fine.",
-"I will not look. Will not."
+"I will not look. Will not.",
+"A box. Dark in there. Like...me."
 ],
 "woman": [
 "A box. Who...shut it?",
 "Closed. I know...closed.",
-"Say open. I will...open."
+"The box hums. No. That's...me."
 ]
 },
 "paper/People came to join us": {
@@ -3076,9 +3076,9 @@
 "Did I come...by that gate?"
 ],
 "woman": [
-"So many. Are there...beds?",
 "They asked to come. They...asked.",
-"New ones, stand by me. I am...quiet."
+"New ones, stand by me. I am...quiet.",
+"Did something pull...their feet too?"
 ]
 },
 "paper/A captive may escape": {
@@ -3102,7 +3102,7 @@
 "woman": [
 "They sit. I sit. All...sit.",
 "The cells say good night now. Good...night.",
-"No kicking the doors now. I...slept."
+"Quiet cells. I hear the spell...better."
 ]
 },
 "paper/Captives obey worse": {
@@ -3114,7 +3114,7 @@
 "woman": [
 "Hush. Hush in there. Hush...now.",
 "They said no. Can you...say no?",
-"Don't break them. Please. Don't...break them."
+"The cells are a...wake. So awake."
 ]
 },
 "paper/A faction likes us more": {
@@ -3136,9 +3136,9 @@
 "Sorry, big land. Sor...ry."
 ],
 "woman": [
-"They liked us. Where did...it go?",
 "Send them flowers. Yel...low ones.",
-"Big land. Cold...now. Cold."
+"Big land. Cold...now. Cold.",
+"They're cross. It sounds...so far."
 ]
 },
 "paper/Factions at war": {
@@ -3160,16 +3160,16 @@
 "Please. Do not...stop."
 ],
 "woman": [
-"They said my name. Nice...ly.",
 "Some...body laughed. I laughed too.",
-"It is warm. People are...warm."
+"It is warm. People are...warm.",
+"Good mood. It got in. Even...here."
 ]
 },
 "paper/Everybody is in a bad mood": {
 "man": [
 "Sad fa...ces. I will smile more.",
-"Tell them to be happy. I listened.",
-"Is it my smile? I can...turn away."
+"Is it my smile? I can...turn away.",
+"Every...one sighs. I hear it late."
 ],
 "woman": [
 "Who hurt them? Who...hurt them?",
@@ -3186,7 +3186,7 @@
 "woman": [
 "We are...scared. Why are we?",
 "Someone held my arm. Held...tight.",
-"Footsteps. We all...stop talking."
+"The fear comes late. It...comes."
 ]
 },
 "paper/The thralls are calm": {
@@ -3197,8 +3197,8 @@
 ],
 "woman": [
 "Speak soft...ly again. It helps.",
-"One of us laughed. A real...one.",
-"I don't hide my bread now. Not...now."
+"I don't hide my bread now. Not...now.",
+"Less fear. The spell is...lighter."
 ]
 },
 "paper/Two became close": {
@@ -3229,24 +3229,24 @@
 "man": [
 "Nobody told them to? They...wanted?",
 "Wed...ding. I clap. I clap.",
-"For ever. They said...for ever."
+"I danced once. My feet...know it."
 ],
 "woman": [
-"Mar...ried. It is a good word.",
 "I cried. Is that...allowed?",
-"They kissed. I looked...down."
+"They kissed. I looked...down.",
+"A wedding song. I knew...the end."
 ]
 },
 "paper/An extra quest": {
 "man": [
 "One more job. Point. I...go.",
 "Ano...ther job. Yes. Yes.",
-"I will carry the bags. Happy to."
+"Another one. The spell says...yes."
 ],
 "woman": [
-"One more. Am I...going?",
 "We are wanted. Want...ed. Nice.",
-"Someone else needs help. Some...one."
+"Someone else needs help. Some...one.",
+"One more. My foot...went already."
 ]
 },
 "paper/Good news about me | It happened to them": {
@@ -3269,8 +3269,8 @@
 ],
 "woman": [
 "I will stay in...my cell.",
-"They will whisper. I...hear them.",
-"Read it again. Is that...me?"
+"Read it again. Is that...me?",
+"Bad. About me. I'll feel it...tomorrow."
 ]
 },
 "paper/Good news | Anything else": {
@@ -3281,8 +3281,8 @@
 ],
 "woman": [
 "Good news. Good. Is it...ours?",
-"Good. Nobody sad...tonight.",
-"Good news. I told...the wall."
+"Good news. I told...the wall.",
+"Good news. Some...one in me jumped."
 ]
 },
 "paper/Bad news | Anything else": {
@@ -3294,7 +3294,7 @@
 "woman": [
 "Read no more. No...more.",
 "Bad. How bad? Is it...big?",
-"I am here. Still...here."
+"Bad news. It stings...slowly."
 ]
 }
 },
@@ -3302,9 +3302,9 @@
 "Nature": {
 "man": {
 "You look in on them | On their own page": [
-"Is it...raining? I like rain.",
 "You came. The beans...came up too.",
-"I was quiet. Like a seed. Qui...et."
+"I was quiet. Like a seed. Qui...et.",
+"The rain called. No. It was...you."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Worms. Good worms. Good...worms.",
@@ -3329,21 +3329,21 @@
 "You look in on them | On their own page": [
 "Will there be...frost? I worry.",
 "I saved you seeds. For you. For...you.",
-"Stay. Things grow when...you stay."
+"Thyme. I smelled thyme. Then you...came."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Snails came. I let them...eat.",
 "For cramps, raspberry leaf. Rasp...berry leaf."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"Which row first? Which...row?",
 "I'll wa...ter. Every morning. Every morning.",
-"Thumb in the soil. Thumb...in. Yes."
+"Thumb in the soil. Thumb...in. Yes.",
+"The spell says sow. I...sow."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"I will go. I'll pick...nettles there.",
 "I'll follow. I'll step over...the flowers.",
-"Is it far? Moss shows...north."
+"Is it far? Moss shows...north.",
+"The road hums. I'll bring...mint."
 ],
 "Given a relic | They get it to wear or use": [
 "Can it live...outside? Near the herbs?",
@@ -3364,13 +3364,13 @@
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Car...ry. Yes. Carry.",
-"Chop. Stack. Chop. That is...good.",
-"Say when to stop. I don't...stop."
+"Say when to stop. I don't...stop.",
+"Wood. Split. Stack. The hum...counts."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Put the bags...on me. All bags.",
 "Far is fine. Far is...fine.",
-"Do I run...or walk?"
+"My legs heard you. They're...going."
 ],
 "Given a relic | They get it to wear or use": [
 "It's light. Is it...for me?",
@@ -3398,8 +3398,8 @@
 "I don't get tired. Send...me. Yes."
 ],
 "Given a relic | They get it to wear or use": [
-"Carry it where? Oh. It...stays with me?",
-"Who had this? Were they...strong too?"
+"Who had this? Were they...strong too?",
+"I'll carry it. Even...asleep, I'll carry it."
 ]
 }
 },
@@ -3422,7 +3422,7 @@
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Who stirs...when I'm gone?",
 "You say go. I go. I'll...cook there.",
-"Will they be hungry there? I'll bring...bread."
+"The spell says go. The pot...comes."
 ],
 "Given a relic | They get it to wear or use": [
 "It is not...food. Thank you.",
@@ -3447,7 +3447,7 @@
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I'll follow. I'll carry the on...ions.",
 "Back before sup...per? Before supper.",
-"I'll look for herbs there. Green...ones."
+"Salt. I'll pack salt. Go...ing. Salt."
 ],
 "Given a relic | They get it to wear or use": [
 "Is it for soup? No? ...No.",
@@ -3494,7 +3494,7 @@
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Planks. Yes. How ma...ny planks?",
 "Measure first. Then cut. Mea...sure first.",
-"I'll twist rope. Twist...ing. All day."
+"Wood smells like...a house I knew."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I'll go. My saw...goes too.",
@@ -3541,7 +3541,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "Small stitches. Small. I am...proud?",
-"I sewed a flower. Whose flow...er?"
+"The needle goes. I drift...behind it."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Give me the shirts. All...the shirts.",
@@ -3564,7 +3564,7 @@
 "You look in on them | On their own page": [
 "Mas...ter. The dark was quiet.",
 "Did I dig...enough? Did I?",
-"You came. Is there more...rock?"
+"Your voice came down...a long tunnel."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Cop...per. Tin. I know those names.",
@@ -3572,8 +3572,8 @@
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Show me the wall. I...begin.",
-"Big rocks for me. Big...rocks.",
-"Down. Down. It is cool...there."
+"Down. Down. It is cool...there.",
+"Stone hums too. We'll hum...together."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Pick is clean. We can...leave.",
@@ -3582,7 +3582,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Not ore. I may...keep it?",
-"Did it come from the...ground?"
+"This is old. Older than...my sleep."
 ]
 },
 "woman": {
@@ -3598,7 +3598,7 @@
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Dig. Yes. How...deep?",
 "I dig until you say...stop.",
-"I dug be...fore. I think. I dug."
+"The spell pulls down. I...dig down."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "So much sky. I will...go.",
@@ -3702,7 +3702,7 @@
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Pour. Listen. Nod. I can...do it.",
 "Guests. I will be po...lite. Very polite.",
-"If they shout, I smile. I...smile."
+"My mouth talks well. I'll...let it."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I will ask them nice...ly. Twice.",
@@ -3710,8 +3710,8 @@
 "Your words. I will carry your...words."
 ],
 "Given a relic | They get it to wear or use": [
-"What do I give...back?",
-"I knew prices. This has no...number."
+"I knew prices. This has no...number.",
+"No bargain? You just...give it?"
 ]
 }
 },
@@ -3719,8 +3719,8 @@
 "man": {
 "You look in on them | On their own page": [
 "Re...port. No trouble. No trouble.",
-"You lead well. I...watch you.",
-"They asked me. I said...ask Master."
+"They asked me. I said...ask Master.",
+"All here. I counted. All...but me."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Left foot first. Left...foot. Always.",
@@ -3754,7 +3754,7 @@
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "I say it. They do...it. Yes.",
 "Stand straight. Breathe. Is that the les...son?",
-"I lead them. You lead...me."
+"Your words go in. They come...out."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Every...body comes back. Is that the order?",
@@ -3772,7 +3772,7 @@
 "You look in on them | On their own page": [
 "Mas...ter. I keep my voice...small.",
 "Was I loud? I was...asleep.",
-"Don't be afraid. Don't be a...fraid."
+"People go quiet. The spell...never does."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Some...one hid. Do I look for them?",
@@ -3804,9 +3804,9 @@
 "I used to shout. What...about?"
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"Frigh...ten. Yes. With the smile?",
 "I will stare. I will not...blink.",
-"Do we stop when they...cry?"
+"Do we stop when they...cry?",
+"Be fright...ening. The spell knows a face."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I go. They look at me. They...stop.",
@@ -3822,23 +3822,23 @@
 "Lore": {
 "man": {
 "You look in on them | On their own page": [
-"Is my read...ing good? Is it?",
 "Mas...ter. You came. Ask me a date.",
-"I read one page. All...day. One page."
+"I read one page. All...day. One page.",
+"You spoke. I lost...my line."
 ],
 "Everyday remark | Now and then, in the fort": [
 "So many kings. I remember...them. Only them.",
 "Ink smells...nice. Ink smells nice."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"Which page? Tell me which...page.",
 "Read...ing. Glad to serve.",
-"No mistakes. You want no...mistakes."
+"No mistakes. You want no...mistakes.",
+"Copy. The quill goes. I...watch it."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"Will there be writing? I can...read.",
 "Go...ing. The maps are in me.",
-"Strange words, I read them...for you."
+"Strange words, I read them...for you.",
+"An old word woke up. I'll...bring it."
 ],
 "Given a relic | They get it to wear or use": [
 "Old. It is old. I...like old.",
@@ -3853,12 +3853,12 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "Some...one wrote in the margin. Was it...me?",
-"Dust on the maps. I blow. I...blow."
+"This word means wake. I can't...say it."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"A to Z. Then A...again.",
 "I turn pages soft...ly. Softly.",
-"Books. Yes. Happy to...books."
+"Books. Yes. Happy to...books.",
+"I'll copy it. Even the...blots."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Is it far? Maps make it...small.",
@@ -3880,12 +3880,12 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "Red, then hit. Red, then...hit.",
-"Someone taught me hammers. Who...was it?"
+"The hammer rings. Some...one turns over."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "How many swords? I make...that many.",
-"Strike. Turn. Strike. I re...member.",
-"Sharp for you. All...sharp."
+"Sharp for you. All...sharp.",
+"The spell lifts the hammer. I...aim."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Go...ing. The whetstone comes too.",
@@ -3893,8 +3893,8 @@
 "Are the swords sharp? I check. Then...go."
 ],
 "Given a relic | They get it to wear or use": [
-"May I pol...ish it? May I?",
-"Not my work. Bet...ter than mine."
+"Not my work. Bet...ter than mine.",
+"This was made slow...ly. I can tell."
 ]
 },
 "woman": {
@@ -3904,8 +3904,8 @@
 "You look in. The iron is...well."
 ],
 "Everyday remark | Now and then, in the fort": [
-"Too heavy, they said. I...carried it.",
-"Sparks. Pret...ty. Sparks."
+"Sparks. Pret...ty. Sparks.",
+"The anvil sings. I knew...that song."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "I feed the fire. I...feed it.",
@@ -3932,7 +3932,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "Locks click. I like...the click.",
-"Quiet feet. Who taught me...quiet feet?"
+"My fingers opened it. I was...asleep."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "My hands know tricks. Ask my...hands.",
@@ -3941,12 +3941,12 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Go...ing. Quiet. Very quiet.",
-"Which door? I o...pen it.",
-"They trust my smile. I...go now."
+"They trust my smile. I...go now.",
+"The spell walks soft. I walk...soft."
 ],
 "Given a relic | They get it to wear or use": [
 "Mine? I did not...take it?",
-"It stays in my hand. It...stays."
+"The spell says keep. My fingers...stay."
 ]
 },
 "woman": {
@@ -3984,12 +3984,12 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "I hum. The horses lis...ten. I hum.",
-"Warm nose. In my hand. Warm...nose."
+"The dog barks. It wakes me...almost."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Do they have names? I learn...names.",
 "Beasts. Glad to...serve beasts.",
-"They follow me. I fol...low you."
+"The spell likes animals. It goes...quiet."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "You whistle. I...go.",
@@ -3998,14 +3998,14 @@
 ],
 "Given a relic | They get it to wear or use": [
 "It does not breathe. I...checked.",
-"Did I do good? Is this for...good?"
+"It won't run off? I...stay too."
 ]
 },
 "woman": {
 "You look in on them | On their own page": [
-"Mas...ter. The dogs like you. I...like you.",
 "I stayed. You said stay. I...stayed.",
-"Are you hungry? The goats...are."
+"Are you hungry? The goats...are.",
+"The horses know I'm asleep. They're...kind."
 ],
 "Everyday remark | Now and then, in the fort": [
 "The calf cried. Its mother...came.",
@@ -4017,9 +4017,9 @@
 "May I sleep near them? May...I?"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"Go...ing. Like a good horse.",
 "If beasts come, I stand...still.",
-"I know the way to the stable. I...return."
+"I know the way to the stable. I...return.",
+"Go...ing. Horses follow me. I follow...you."
 ],
 "Given a relic | They get it to wear or use": [
 "Does it need feed...ing? No. ...No?",
@@ -4040,8 +4040,8 @@
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Who is sick? I go...to them.",
-"Ban...dages. Yes. Bandages.",
-"You said heal. I...heal."
+"You said heal. I...heal.",
+"Count the drops. The spell...counts too."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Some...one will bleed. I come.",
@@ -4060,8 +4060,8 @@
 "Sit. Rest. Happy to...look after you."
 ],
 "Everyday remark | Now and then, in the fort": [
-"The fever went down. I am...glad. Glad.",
-"Boil the cloth. Boil it...again."
+"Boil the cloth. Boil it...again.",
+"Fever dreams end. Mine is...long."
 ],
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "The sick. Yes. Happy to...nurse.",
@@ -4071,7 +4071,7 @@
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Go...ing. I have clean cloth.",
 "How many will be hurt? I...pack more.",
-"Salve. Splints. Me. Happy to...go."
+"Shout if it hurts. Sound comes...slowly."
 ],
 "Given a relic | They get it to wear or use": [
 "Is it clean? I will...wash it.",
@@ -4107,9 +4107,9 @@
 },
 "woman": {
 "You look in on them | On their own page": [
-"I know recipes. Not...who taught me.",
 "Is there a potion...for me?",
-"Mas...ter. I count drops."
+"Mas...ter. I count drops.",
+"Careful. Fumes. Or is it...the spell?"
 ],
 "Everyday remark | Now and then, in the fort": [
 "Blue, then heat. Blue...then heat.",
@@ -4123,11 +4123,11 @@
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Which pow...der? You choose.",
 "Walk soft. Glass. Walk...soft.",
-"Yes. I'll bring the one that...bangs."
+"Sleeping drops, I'll bring. Not...for me."
 ],
 "Given a relic | They get it to wear or use": [
-"I will not melt it. Pro...mise.",
-"A high shelf. Far from the a...cid."
+"A high shelf. Far from the a...cid.",
+"Don't let me dissolve it. Say...don't."
 ]
 }
 },
@@ -4201,7 +4201,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Like an egg. I hold it like...an egg.",
-"Mas...ter. What if I squeeze?"
+"My arms want to lift. I...wait."
 ]
 },
 "woman": {
@@ -4212,7 +4212,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "Lift. Drop. Lift. Good...day.",
-"They said, too heavy. I...lifted."
+"The weight pulls. The spell...pulls too."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Point at them. I will...swing.",
@@ -4234,7 +4234,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "There is music. No...there is not.",
-"They said, like a leaf. A...leaf."
+"The blade turns. I turn...after it."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "They lunge. I am not...there.",
@@ -4248,9 +4248,9 @@
 },
 "woman": {
 "You look in on them | On their own page": [
-"Who taught me to turn? Was it...you?",
 "My feet move at night. Sor...ry.",
-"Turn. Step. Bow. Mas...ter."
+"Turn. Step. Bow. Mas...ter.",
+"There's music. You don't...hear it?"
 ],
 "Everyday remark | Now and then, in the fort": [
 "They clap. I bow. Why...clap?",
@@ -4281,18 +4281,18 @@
 "Sent on a quest | Put in the squad; lent to a client too": [
 "If they ride, I kneel. And...hold.",
 "Who walks behind me? I go...slow.",
-"One long step. Then they...stop."
+"The spell holds one end. I...go."
 ],
 "Given a relic | They get it to wear or use": [
-"I stand beside it. Is that...serving?",
-"Nobody touches it. No...body. Only Master?"
+"Nobody touches it. No...body. Only Master?",
+"For me? The spell hums...lower."
 ]
 },
 "woman": {
 "You look in on them | On their own page": [
 "Halt. No. Mas...ter may pass.",
 "Come near. I hold the point...up.",
-"I guard here. Nobody...told me."
+"You're inside my reach. It feels...warm."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Feet still. Point...out.",
@@ -4300,8 +4300,8 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Keep them far. Far. I...will.",
-"Yes. Are the doors low...there?",
-"Go...ing. Mind the long end."
+"Go...ing. Mind the long end.",
+"Walk beside me. Not in front. Be...side."
 ],
 "Given a relic | They get it to wear or use": [
 "What is it for? I will...learn.",
@@ -4327,18 +4327,18 @@
 ],
 "Given a relic | They get it to wear or use": [
 "I will guard it. Guard...it.",
-"For me? I only...stop blows."
+"My shield arm came up. For...it."
 ]
 },
 "woman": {
 "You look in on them | On their own page": [
-"Nobody hit me to...day. Is that right?",
 "You are not hurt? Good. ...Good.",
-"I prac...tised standing still."
+"I prac...tised standing still.",
+"Some...one knocked. On my shield? In me?"
 ],
 "Everyday remark | Now and then, in the fort": [
 "This strap fits me. Who...fitted it?",
-"They say I stand well. Stand...well."
+"Blows land far away. Far...away. Thud."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Yes. Nobody gets...past.",
@@ -4405,9 +4405,9 @@
 "I dreamed of a sword. Only...a sword."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"One wea...pon. It is enough.",
 "Will you be pleased? I will fight...well.",
-"I will go close. Very...close."
+"I will go close. Very...close.",
+"One arm fights. The other...dreams."
 ],
 "Given a relic | They get it to wear or use": [
 "Is this a wea...pon? Do I swing?",
@@ -4422,7 +4422,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "Wrist loose. Some...one always said that.",
-"I won a bout. They did not...smile."
+"My blade stops before I...think stop."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Do they know I am com...ing?",
@@ -4443,8 +4443,8 @@
 "Squeeze my arm. Is it...strong enough?"
 ],
 "Everyday remark | Now and then, in the fort": [
-"The sack never hits back. Kind...sack.",
-"Someone flinched. I only...waved."
+"Someone flinched. I only...waved.",
+"My fists sleep last. After...me."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "No wea...pon. Only me. Going.",
@@ -4469,7 +4469,7 @@
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Do I hold them? Or break...them?",
 "I must get close. Close. Un...derstood.",
-"Yes. Knuckles are...ready."
+"My elbow knows the way. I...follow."
 ],
 "Given a relic | They get it to wear or use": [
 "My fingers shake. They ne...ver shake.",
@@ -4481,8 +4481,8 @@
 "man": {
 "You look in on them | On their own page": [
 "I was good. I mauled no...body.",
-"You came close. They never...come close.",
-"Am I a beast? Some...one said so."
+"Am I a beast? Some...one said so.",
+"I dreamed I ran. Was I...running?"
 ],
 "Everyday remark | Now and then, in the fort": [
 "I woke up sharp. Al...ways sharp.",
@@ -4501,8 +4501,8 @@
 "woman": {
 "You look in on them | On their own page": [
 "I heard your steps. I knew...them.",
-"Am I still your good...one?",
-"The wild part is asleep. A...sleep."
+"The wild part is asleep. A...sleep.",
+"Mas...ter. I smelled you in my dream."
 ],
 "Everyday remark | Now and then, in the fort": [
 "I had a pack. I think. A...pack.",
@@ -4543,8 +4543,8 @@
 "woman": {
 "You look in on them | On their own page": [
 "Mas...ter. No beast today. Only me.",
-"You came. The beast...knows you.",
-"Should I...change? For you?"
+"Should I...change? For you?",
+"The beast is under the spell...too."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Woke on the floor. Curled...up.",
@@ -4578,15 +4578,15 @@
 "Do they laugh there? It still...works."
 ],
 "Given a relic | They get it to wear or use": [
-"What is it for? Tell...me. Tell me.",
-"It goes be...side my other one."
+"It goes be...side my other one.",
+"My fingers like it. They told...me."
 ]
 },
 "woman": {
 "You look in on them | On their own page": [
 "Mas...ter. Is my weapon...wrong?",
-"Good...day. Shall I hit something?",
-"You look. Every...body looks at it."
+"You look. Every...body looks at it.",
+"The spell picked it. I only...hold."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Used it before. For some...thing else.",
@@ -4615,9 +4615,9 @@
 "I aim at no...thing. It is calm."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"High place. Put me...high. I see.",
 "Happy to serve. From...back there.",
-"Breathe out. Let go. I re...member."
+"Breathe out. Let go. I re...member.",
+"The string pulls me. I go...after."
 ],
 "Given a relic | They get it to wear or use": [
 "Long ago. That is...far. Very far.",
@@ -4631,8 +4631,8 @@
 "Shall I watch the road? I can...watch."
 ],
 "Everyday remark | Now and then, in the fort": [
-"Some...one taught me the bow. Who?",
-"Missed one. Still smi...ling."
+"Missed one. Still smi...ling.",
+"My finger let go. Then...I did."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Bow. Arrows. Bow. Arrows. Go...ing.",
@@ -4668,9 +4668,9 @@
 },
 "woman": {
 "You look in on them | On their own page": [
-"Do I load? Or...rest?",
 "Mas...ter. The crossbow is clean. Clean.",
-"Still here. Where you...left me."
+"Still here. Where you...left me.",
+"Click. I woke. No. Only...a click."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Click. That is the...good sound.",
@@ -4682,8 +4682,8 @@
 "Say shoot. I shoot. Say...stop."
 ],
 "Given a relic | They get it to wear or use": [
-"Giv...en. To me. It was given.",
-"Does this...wind up?"
+"Does this...wind up?",
+"I wind slowly. I thank you...slowly."
 ]
 }
 },
@@ -4692,20 +4692,20 @@
 "You look in on them | On their own page": [
 "Elbow hurts. Still hap...py.",
 "Happy to serve. Near or...far.",
-"I put them away. All a...way."
+"You speak. It lands...late."
 ],
 "Everyday remark | Now and then, in the fort": [
-"One is lost. I look. I...look.",
-"The post has many holes. My...holes."
+"The post has many holes. My...holes.",
+"My arm throws. I watch it...go."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Happy to go. The belt is...full.",
 "One for each. One for...each.",
-"They duck. I throw...low. Low."
+"My arm says go. I go...too."
 ],
 "Given a relic | They get it to wear or use": [
 "Light? Heavy? I feel it. ...Thank you.",
-"Put it down soft...ly. I learn."
+"Where does it go? Show...me. There?"
 ]
 },
 "woman": {
@@ -4724,8 +4724,8 @@
 "If I throw all...what then?"
 ],
 "Given a relic | They get it to wear or use": [
-"This stays. I do not...fetch it.",
-"Throw...no. Hold. I hold it."
+"Throw...no. Hold. I hold it.",
+"All I have flies off. This...stays."
 ]
 }
 },
@@ -4757,8 +4757,8 @@
 "Did I miss? Did I...miss?"
 ],
 "Everyday remark | Now and then, in the fort": [
-"They cover their ears. I...wave.",
-"I hum while load...ing. Which song?"
+"I hum while load...ing. Which song?",
+"The bang comes late. Soft...and late."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "They will hear me com...ing.",
@@ -4780,7 +4780,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "Not a bow. Not a...bow. It hits.",
-"They ask, what is it? It's...mine."
+"I let go. Far off...it knocks."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "The strange thing...comes too. Yes.",
@@ -4803,9 +4803,9 @@
 "I hit a leaf. The same...leaf."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
-"No sword, please. I have...this.",
 "Do I bring it back? And...me?",
-"Show me one. I hit...that one."
+"Show me one. I hit...that one.",
+"The spell looks far. I look...far."
 ],
 "Given a relic | They get it to wear or use": [
 "My aim...ing hand holds it. Careful.",
@@ -4846,8 +4846,8 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Is it wood? Wood is...easy.",
-"Yes. The fire wants...out too.",
-"Put me in front. Fire goes...front."
+"Put me in front. Fire goes...front.",
+"The spell is warm. The fire...warmer."
 ],
 "Given a relic | They get it to wear or use": [
 "Not for burn...ing. Say it again.",
@@ -4873,18 +4873,18 @@
 ],
 "Given a relic | They get it to wear or use": [
 "If it frosts, I wipe. I...wipe.",
-"Mine? I hold it in...a cloth."
+"Thank you. It is warm...or I am."
 ]
 },
 "woman": {
 "You look in on them | On their own page": [
 "Did you slip? There is...ice.",
-"Have you a fever? I have...hands.",
-"Shake my hand? No? ...No."
+"Shake my hand? No? ...No.",
+"Is it winter? It is...in here."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Made a snow...flake. Then another. Another.",
-"They said, cold woman. Yes. Cold...woman."
+"Snow. A sledge. Who...pulled it?"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Tell them gloves. Gloves. I am...coming.",
@@ -4900,9 +4900,9 @@
 "Magic: Lightning": {
 "man": {
 "You look in on them | On their own page": [
-"My teeth hum. Do yours...hum?",
 "Not too near. It...jumps.",
-"Twitch...ed all night. I am well."
+"Twitch...ed all night. I am well.",
+"Thunder woke me. Al...most."
 ],
 "Everyday remark | Now and then, in the fort": [
 "White flash. Then no...thoughts. Nice.",
@@ -4926,7 +4926,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "They ask me for thun...der. At supper.",
-"Each flash, I for...get my supper."
+"It cracked. I heard it...after."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Keep them dry. Wet is...bad.",
@@ -5010,7 +5010,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "Thunder. Was that...me?",
-"I was afraid of storms. I...think."
+"Which one comes today? I only...call."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Go...ing. The wind comes too.",
@@ -5019,7 +5019,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "No rain on it. No...rain.",
-"For me? My hands went...warm."
+"The spell says thank you. I...too."
 ]
 }
 },
@@ -5027,8 +5027,8 @@
 "man": {
 "You look in on them | On their own page": [
 "I am dizzy. It is...nice.",
-"Cold. I am cold. It's...only blood.",
-"Sit with me. The room is...turning."
+"Sit with me. The room is...turning.",
+"The cut stings now. It is...yesterday's."
 ],
 "Everyday remark | Now and then, in the fort": [
 "Soup makes blood. I eat my...soup.",
@@ -5036,8 +5036,8 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Much blood? Or a lit...tle?",
-"I ate well. I can...bleed.",
-"Go now? The knife is...sharp."
+"Go now? The knife is...sharp.",
+"Some bandage. Then I follow. I...follow."
 ],
 "Given a relic | They get it to wear or use": [
 "I will cut far from it. Far...away.",
@@ -5060,8 +5060,8 @@
 "I will bleed. Only for...you."
 ],
 "Given a relic | They get it to wear or use": [
-"For me? My fin...gers shake.",
-"No blood on it. I will be...careful."
+"No blood on it. I will be...careful.",
+"My heart jumped. Was that...me?"
 ]
 }
 },
@@ -5098,8 +5098,8 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Go...ing. My strange magic. Coming too.",
-"Now? I will. I know...how.",
-"Tell them not to laugh. Then I...go."
+"Tell them not to laugh. Then I...go.",
+"One spell holds me. I take...mine."
 ],
 "Given a relic | They get it to wear or use": [
 "Strange. Like my ma...gic. I like it.",
@@ -5112,7 +5112,7 @@
 "You look in on them | On their own page": [
 "The fairies are cross. Not with...you.",
 "They like you. The fai...ries. I do too.",
-"They flew off. Will they come...back?"
+"Mas...ter. A fairy shouted wake up. Why?"
 ],
 "Everyday remark | Now and then, in the fort": [
 "A crumb for the fairies. One...crumb.",
@@ -5136,7 +5136,7 @@
 ],
 "Everyday remark | Now and then, in the fort": [
 "A button. For the fair...ies. Good button.",
-"The fairies call me emp...ty. Am I?"
+"A fairy pulled my ear. I felt...nothing."
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Gifts first. Then we go. Then...go.",
@@ -5209,7 +5209,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Thank you. The spirits...like it.",
-"I will show the birds. Slow...ly."
+"The spirits go round it. Slow...round."
 ]
 },
 "woman": {
@@ -5229,7 +5229,7 @@
 ],
 "Given a relic | They get it to wear or use": [
 "Was it...a tree once?",
-"Old. Old like...the hills. Mine?"
+"It sleeps too. Like me. Like...seeds."
 ]
 }
 },
@@ -5241,13 +5241,13 @@
 "You visit me. Gods be...praised."
 ],
 "Everyday remark | Now and then, in the fort": [
-"I forgot a god. Which...god?",
-"My people prayed at...dawn. I think."
+"My people prayed at...dawn. I think.",
+"I knelt. When did I...kneel?"
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "You send me. The gods...nod.",
-"Yes. I will pray on the...road.",
-"If I fall, the gods...catch me."
+"If I fall, the gods...catch me.",
+"One prayer. Then my feet...go."
 ],
 "Given a relic | They get it to wear or use": [
 "A gift. Like on...the altar.",
@@ -5257,8 +5257,8 @@
 "woman": {
 "You look in on them | On their own page": [
 "My god...dess has your eyes. I think.",
-"I prayed for you. Just...now.",
-"May I light a can...dle? Just one?"
+"May I light a can...dle? Just one?",
+"I pray. The end is...gone."
 ],
 "Everyday remark | Now and then, in the fort": [
 "The old songs. My mouth...knows them.",
@@ -5267,11 +5267,11 @@
 "Sent on a quest | Put in the squad; lent to a client too": [
 "I bow. I go. I...serve.",
 "Go...ing. I'll sing the road song.",
-"Is there a shrine there? I'd...kneel."
+"My goddess walks slow. So...do I."
 ],
 "Given a relic | They get it to wear or use": [
 "What do I...offer back?",
-"This is holy. Is it? I'll...whisper."
+"My knees bent. Is it...holy?"
 ]
 }
 },
@@ -5330,19 +5330,19 @@
 ],
 "Sent on a quest | Put in the squad; lent to a client too": [
 "Two of us...go. Good.",
-"Come, friend. We are...sent.",
-"Where you say. We...both go."
+"Where you say. We...both go.",
+"The spell says go. My friend...hears it."
 ],
 "Given a relic | They get it to wear or use": [
 "Ours? Ours. Thank...you.",
-"We guard this. All...night."
+"I dream of it. My friend here...guards."
 ]
 },
 "woman": {
 "You look in on them | On their own page": [
-"Do we serve...well? Both of us?",
 "We wait...ed. We like waiting.",
-"Is it a walk? We like...walks."
+"Is it a walk? We like...walks.",
+"My friend here nudged me. I al...most woke."
 ],
 "Everyday remark | Now and then, in the fort": [
 "My friend here blinks. I blink...back.",
@@ -5383,8 +5383,8 @@
 "woman": {
 "You look in on them | On their own page": [
 "Mas...ter. The spirits... see you.",
-"One spirit knows me. I... do not.",
-"Is it you? Or... a spirit?"
+"Is it you? Or... a spirit?",
+"The spell is quiet. The spirits...are not."
 ],
 "Everyday remark | Now and then, in the fort": [
 "It looks wrong. They come. They... come.",
@@ -5396,24 +5396,24 @@
 "Yes. I will call. They will... help."
 ],
 "Given a relic | They get it to wear or use": [
-"Old. Some...body is still in it.",
-"For me? I keep it. I... keep."
+"For me? I keep it. I... keep.",
+"Thank you. The spirits came...to look."
 ]
 }
 },
 "Melee": {
 "man": {
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"Fists. Yes. Fists... up.",
 "Will they cheer? I'll wave. I'll...wave.",
-"Elbow. Knee. I will re...member. Elbow. Knee."
+"Elbow. Knee. I will re...member. Elbow. Knee.",
+"Say hit. Say stop. Say...stop loudly."
 ]
 },
 "woman": {
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Who do I... hit? Show me.",
-"They said, be gentle. Now... hit?",
-"Fight...ing. Yes. I will smile."
+"Fight...ing. Yes. I will smile.",
+"When do I fall down? Tell...me."
 ]
 }
 },
@@ -5429,23 +5429,23 @@
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Aim. Let go. Aim. Let... go.",
 "Is the tar...get bad?",
-"Somebody taught me to aim. Who... was it?"
+"The world is far. The target...near."
 ]
 }
 },
 "Magic": {
 "man": {
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"Spells. Put them in. There is... room.",
 "Is this the magic... that forgets?",
-"Ma...gic. I touch when you... say touch."
+"Ma...gic. I touch when you... say touch.",
+"More magic? There is some...in me."
 ]
 },
 "woman": {
 "Put to work | By the skill of that job; a lesson and teaching too": [
-"Ma...gic. It was in my head once.",
 "Will it glow? I... like glowing.",
-"You say the spell. I... say it too."
+"You say the spell. I... say it too.",
+"My spell likes the tower. It...purrs."
 ]
 }
 },
@@ -5453,15 +5453,15 @@
 "man": {
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "I knew a prayer. It... stops halfway.",
-"Spirits. Do I... bow? Bow...ing.",
-"Shrine. Yes. I will be... quiet."
+"Shrine. Yes. I will be... quiet.",
+"Can spirits see who...sleeps in me?"
 ]
 },
 "woman": {
 "Put to work | By the skill of that job; a lesson and teaching too": [
 "Pray...ing. Who is listening?",
 "I kneel. I stay. I... stay.",
-"What do I pray for? You... choose."
+"Spirits whisper. So does my...spell."
 ]
 }
 }

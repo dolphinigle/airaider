@@ -88,5 +88,50 @@
   "jobPiece": "great open hands of golden light",
   "keepsake": "",
   "work": "Priest: carries the sick to the altar in his great hands of light"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-3",
+  "name": "Dragonkin temple-treasurer thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A perfectly polite dragonkin treasurer who fights with an abacus of golden light and quietly calculates his escape.",
+  "personality": "scheming, courteous, patient, observant, secretive",
+  "expression": "a pleasant closed-lipped smile, narrowed eyes quietly counting",
+  "face": "a refined, handsome adult dragon face with glossy cobalt-blue scales, a pale apricot jaw and throat, a medium-long, elegant snout, a clean jawline, hazel-gold eyes; long polished dragon horns raked straight back; smooth sides to his head, no ears; long silver hair tied low",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy cobalt-blue scales, broad ridged pale apricot belly plates from throat to waist, a long cobalt tail with a silver fur tuft",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, long sleeveless silk treasurer's waistcoat",
+  "clothes": "a long sleeveless treasurer's waistcoat of faded-persimmon silk, its neckline plunging over his bare scaled chest to a frayed old-ivory sash, slit high at both sides, narrow dark-walnut piping along the scuffed edges, one darned seam at the shoulder, slim old-ivory trousers and worn dark-walnut cloth slippers",
+  "palette": [
+   [
+    "faded persimmon",
+    "#c9774f"
+   ],
+   [
+    "old ivory",
+    "#e4d9bd"
+   ],
+   [
+    "dark walnut",
+    "#4d382c"
+   ]
+  ],
+  "kit": "a walnut abacus whose beads of golden light fly out as bolts and shields",
+  "variant": "abacus of golden light",
+  "disposition": "Schemer",
+  "before": "A temple treasurer who quietly owned half the town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Hinged iron cuffs joined by a short chain hold his wrists, and a thin hammered iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "walnut abacus with beads of golden light",
+  "keepsake": "",
+  "work": "Priest: counts the shrine's offerings on his glowing abacus and politely blesses each giver"
  }
 ]

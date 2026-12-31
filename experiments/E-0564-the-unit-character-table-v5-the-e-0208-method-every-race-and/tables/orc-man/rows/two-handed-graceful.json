@@ -146,5 +146,42 @@
   "kit": "a long, gently curved two-handed sabre with a bronze disc guard, an indigo-wrapped grip and an indigo scabbard",
   "variant": "long two-handed sabre",
   "work": "Leadership: drill trainer who teaches new recruits at the training hall"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "Orc acid-longsword alchemist",
+  "archetypeFamily": "genius scientist",
+  "twist": "A wild-eyed old orc alchemist who tests his acid-filled longsword in elegant duels and beams at every result.",
+  "personality": "obsessive, brilliant, reckless, gleeful, tireless",
+  "expression": "a manic, delighted grin, eyes blazing",
+  "face": "weathered olive-green skin, a long, striking older face with a high forehead, sharp cheekbones and a thin straight nose, narrow copper-capped tusks, long pointed ears, bright yellow eyes, a short pointed silver-white beard, silver-white hair swept wildly upward with lime-stained tips",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, weathered olive-green skin with fine lines of age",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide fencing suit",
+  "clothes": "a lavender-grey hide fencing suit, tight over his firm chest, arms and legs and laced shut from throat to ankle with copper-orange cord, slim copper tubing along both long sleeves, acid-lime splash stains across the chest and thighs, a narrow copper-buckled belt, close lavender-grey hide boots",
+  "palette": [
+   [
+    "lavender grey",
+    "#8f88a3"
+   ],
+   [
+    "acid lime",
+    "#b8d92f"
+   ],
+   [
+    "copper orange",
+    "#c8642c"
+   ]
+  ],
+  "kit": "a two-handed longsword with a copper hilt and a hollow glass blade bubbling with glowing lime acid",
+  "variant": "acid-filled glass longsword",
+  "work": "Alchemy: brews and tests strong acids, oils and salves in the alchemy workshop"
  }
 ]

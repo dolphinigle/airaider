@@ -159,5 +159,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-5",
+  "name": "Roman ghost-urn avenger",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A burning-eyed Roman avenger who carries his murdered family's urn and sends their ghosts after the killers.",
+  "personality": "vengeful, driven, bitter, patient, unforgiving",
+  "expression": "a cold, fixed glare with a clenched jaw",
+  "face": "a Roman face with fair skin, a strong high-bridged nose, hard cheekbones and a square clean-shaven jaw; burning hazel eyes under low, straight black brows; black hair hacked roughly short; a healed burn scar along the left jaw and neck",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin",
+  "mark": "big face scar: a healed burn along the left jaw and neck",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "steel scale cuirass with mourning cloak",
+  "clothes": "a heat-violet steel scale cuirass closed to the neck and shaped to his hard chest and narrow waist, a torn soot-black mourning cloak hanging from both shoulders, a broad ember-orange leather belt, a short soot-black wool tunic beneath, fitted black breeches, plain black steel greaves over strapped boots",
+  "palette": [
+   [
+    "heat violet",
+    "#5a2f8f"
+   ],
+   [
+    "soot black",
+    "#17130f"
+   ],
+   [
+    "ember orange",
+    "#e0481a"
+   ]
+  ],
+  "kit": "a lidded bronze funeral urn, with the pale, ember-eyed ghosts of his murdered kin pouring out of it",
+  "variant": "funeral urn, vengeful kin ghosts",
+  "work": "athletics: splits logs and stacks firewood without a break in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

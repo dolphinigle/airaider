@@ -46,5 +46,53 @@
   "jobPiece": "long palmwood hunting bow",
   "keepsake": "a small blue feather tied in his hair",
   "work": "Marksman: shoots small wooden birds off high perches for his household's honour"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-3",
+  "name": "Desert garrison-archer thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A vicious Desert archer who shoots, punches and bites before anybody has finished speaking.",
+  "personality": "violent, reckless, hot-tempered, fearless, blunt",
+  "expression": "bared teeth, wild stare, ready to lunge",
+  "face": "a Desert face, sun-tanned skin, henna-orange hair, short, jagged and unevenly hacked, bright yellow-green eyes under low slanting dark brows, a lean hawkish nose, sharp cheekbones, a hard angular jaw with rough dark stubble",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, sun-tanned skin on bare chest, arms and thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "half chest guard with a war kilt",
+  "clothes": "a cracked black hide half chest guard strapped over his left shoulder and pec, its edges split and scuffed, the rest of his chest and his abs bare; a short pleated war kilt in faded mustard wool, frayed at the hem, on a dried-crimson cloth belt; battered black hide sandals",
+  "palette": [
+   [
+    "faded mustard",
+    "#b08d2e"
+   ],
+   [
+    "cracked black",
+    "#2a2628"
+   ],
+   [
+    "dried crimson",
+    "#7a2526"
+   ]
+  ],
+  "kit": "a short iron bow with spiked tips and a scuffed black hide quiver of heavy arrows",
+  "variant": "short iron bow with spiked tips",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Violent",
+  "before": "A garrison archer jailed for beating his own officers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, a spiked iron collar sits round his neck, and an open iron muzzle hangs unfastened below his chin.",
+  "jobPiece": "short iron bow with spiked tips",
+  "keepsake": "",
+  "work": "Marksman: shoots fast, savage rounds at straw targets for a roaring tournament crowd"
  }
 ]

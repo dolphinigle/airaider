@@ -88,5 +88,50 @@
   "jobPiece": "paired hedge-laying billhooks",
   "keepsake": "a dull berry-red kerchief tied round the neck",
   "work": "Gladiator: hooks weapons out of his opponents' hands and carefully gives them back"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-3",
+  "name": "Elf matchmaker thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A flirtatious elf with two toothed daggers who openly admires guards and opponents and talks them round.",
+  "personality": "charming, flirtatious, persuasive, playful, quick-witted",
+  "expression": "a warm, inviting smile with lingering eyes, one eyebrow raised",
+  "face": "warm brown skin, pointed ears; long, straight, glossy dark cherry-brown hair in a low side tail over one shoulder; laughing sea-blue eyes with long lashes under dark arched brows; a chiselled clean-shaven adult face with high cheekbones and a full, curved mouth",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, warm brown skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cropped bolero of faded-poppy homespun, its hem frayed, with long loose sleeves, hanging open and held by one thin cord across his bare chest; bare sculpted midriff; snug sand-grey homespun trousers sitting low on the hips, worn thin at the knees and frayed at the ankles; bare feet",
+  "palette": [
+   [
+    "faded poppy",
+    "#c4553f"
+   ],
+   [
+    "sand grey",
+    "#a89f8e"
+   ],
+   [
+    "worn deep teal",
+    "#2f5a5e"
+   ]
+  ],
+  "kit": "a matched pair of toothed swordbreaker daggers with deep-notched steel blades and plain worn grips",
+  "variant": "paired swordbreaker daggers",
+  "disposition": "Charmer",
+  "before": "A travelling matchmaker who talked his way through jealous duels",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes round each of his wrists, the two joined by a long loose chain, and his neck is bare.",
+  "jobPiece": "paired toothed swordbreaker daggers",
+  "keepsake": "a worn deep-teal silk ribbon tied round his hair",
+  "work": "Gladiator: catches his opponents' blades in the arena and charms them and the crowd"
  }
 ]

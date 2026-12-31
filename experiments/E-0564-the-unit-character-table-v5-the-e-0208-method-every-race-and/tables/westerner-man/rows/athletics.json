@@ -200,5 +200,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Roman gravel hauler",
+  "archetypeFamily": "ambitious",
+  "twist": "An affectionate Roman gravel hauler who adores his employer openly, and adores him most on payday.",
+  "personality": "money-loving, affectionate, frank, charming, hard-working",
+  "expression": "an adoring grin, eyes brightest at the sight of payment",
+  "face": "a striking Roman face with fair, sun-flushed skin, short oiled black curls, small gold hoop earrings in both ears, lively green eyes under thick black brows, a proud aquiline nose, a full curved mouth and a clean-shaven, tapered jaw",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin flushed by the sun",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped work shirt, bare midriff",
+  "clothes": "a boxy short-sleeved lapis-blue cotton work shirt cropped at the lower ribs, leaving the abs and narrow waist bare, a gold sash wrapped low around the hips and fringed with small gold coins, fitted wine-red cotton trousers tapering to the ankle, sturdy wine-red leather work shoes with gold stitching",
+  "palette": [
+   [
+    "lapis",
+    "#2447b8"
+   ],
+   [
+    "coin gold",
+    "#f4c63a"
+   ],
+   [
+    "wine",
+    "#7a1838"
+   ]
+  ],
+  "kit": "a heavy iron-wheeled wooden wheelbarrow full of gravel and a broad long-handled shovel",
+  "variant": "heavy iron-wheeled wheelbarrow and shovel",
+  "work": "Athletics: shovels and carts gravel for paths and foundations at the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "catfolk"
  }
 ]

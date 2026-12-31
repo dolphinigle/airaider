@@ -158,5 +158,45 @@
   "heritage": "indian",
   "skin": "tanned",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Mediterranean lasso drill sergeant",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A stern Mediterranean drill sergeant who ropes stragglers and enemies with his lasso and always marches first.",
+  "personality": "strict, orderly, fair, tireless, demanding",
+  "expression": "a hard, level stare, chin high, mouth firm",
+  "face": "a Mediterranean face, olive skin, steel-blue eyes under straight dark brows, a strong Roman nose, a heavy trimmed dark brown moustache over a firm mouth, a square cleft chin, dark brown hair clipped very short and squared",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, olive skin on bare, powerful arms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "sleeveless buttoned uniform jacket",
+  "clothes": "a sleeveless waist-length sergeant's-violet uniform jacket buttoned to the throat, cut close to his chest and narrow waist, bronze epaulettes shaped like overlapping dragon scales above bare arms, pale-lemon cross-belts over the chest, full violet riding breeches tucked into tall polished dark boots",
+  "palette": [
+   [
+    "sergeant's violet",
+    "#4b2a7a"
+   ],
+   [
+    "scale bronze",
+    "#b87a35"
+   ],
+   [
+    "pale lemon",
+    "#f3ee9a"
+   ]
+  ],
+  "kit": "a long coiled war lasso of stout rope with small bronze weights along the loop",
+  "variant": "weighted war lasso",
+  "work": "Leadership: drill trainer teaching recruits to march and keep the line",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "dragonkin"
  }
 ]

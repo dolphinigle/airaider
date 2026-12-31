@@ -142,5 +142,41 @@
   "kit": "a straight silver longsword with a plain cross-guard, its blade wreathed in blazing gold light, and a dark blue scabbard at the belt",
   "variant": "blazing silver longsword",
   "work": "Mining: cuts silver ore from the deep seams and shores up the tunnels"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Catkin golden-hand light mage",
+  "archetypeFamily": "sadist",
+  "twist": "A sneering, imposing catkin light mage who crushes weaker fighters to their knees with a giant golden hand.",
+  "personality": "domineering, mocking, proud, tough, secretly afraid of looking weak",
+  "expression": "a contemptuous smirk, chin raised, eyes looking down",
+  "face": "deep brown skin, a striking adult face with high, sculpted cheekbones, a straight broad nose, a strong jaw and full dark lips; hard gold eyes with slit pupils under sharply arched brows; hip-length platinum hair, perfectly straight with a blunt fringe; sleek black cat ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth deep brown skin, a long sleek black cat tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "plunging coat-gown over a corset",
+  "clothes": "a floor-length burnt amber velvet coat-gown with huge stiff shoulders, long tight sleeves and a gleaming ice-white satin lining, its neckline plunging open over a boned jet-black corset, closed at the waist by a wide black belt, the skirt slit on one side to mid-thigh, black stockings and high-heeled black leather boots",
+  "palette": [
+   [
+    "burnt amber",
+    "#b8691b"
+   ],
+   [
+    "jet black",
+    "#17151a"
+   ],
+   [
+    "ice white",
+    "#eaf2f5"
+   ]
+  ],
+  "kit": "one jewelled gold glove that commands a giant crushing hand of radiant golden light",
+  "variant": "jewelled glove and giant light hand",
+  "work": "Intimidation: breaks in unruly thralls as the hard trainer of the Training Pit"
  }
 ]

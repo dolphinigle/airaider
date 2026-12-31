@@ -741,5 +741,146 @@
    "trembling lip, jaw firmly set",
    "huge aqua eyes, curls shaking"
   ]
+ },
+ {
+  "id": "thrall-crossbow-3",
+  "plan": "Told to shoot the falcon, he calls it down",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He flings his sleeved arm high as a wild falcon lands on it, crossbow lowered, his hard accusing stare on the viewer.",
+  "place": "Under dark storm clouds, in a spiked timber shooting yard with feathered lures on poles.",
+  "out": "a snug dull-rust sackcloth jerkin laced down both sides with grey cord, frayed at the hem, one arm bare, one long scarred dark-brown hide falconer's sleeve, patched lichen-grey trousers, dark cloth foot wraps",
+  "res": "a broad riveted iron collar, and a rough iron manacle on each wrist, joined by one long chain",
+  "kit": "a crossbow with black ram-horn limbs, and a falcon",
+  "look": "deep bronze-green skin, copper-brown hair in tight rows braided back to the nape, thick straight tusks, low copper brows, fierce orange eyes",
+  "faces": [
+   "sidelong hawk's glance, jaw grinding",
+   "eyes warm, mouth stays bitter",
+   "one eye narrowed, taking aim",
+   "head snapped round, nostrils flared"
+  ]
+ },
+ {
+  "id": "thrall-dark-3",
+  "plan": "Mending quietly with thread from his shadow spider",
+  "kind": "attitude",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He bites off the shadow thread from a mended cloak, his huge spider looming behind, his calm, unblinking eyes on the viewer.",
+  "place": "At midnight, in a candlelit relic crypt behind iron bars, old chests sealed in dark webs.",
+  "out": "a sleeveless high-necked shirt of dull-black sacking, skin-close, its old tears sewn shut with faded-violet thread, narrow slate-grey trousers down to the ankles, a flat dull-black cloth belt, bare feet",
+  "res": "a broad iron collar, manacles joined by a short chain, and a chain looped round both shoulders and armpits",
+  "kit": "a needle, a guard's cloak, a tiger-sized black shadow spider",
+  "look": "dark pewter-green skin, shaved head with one long black tail of hair from the crown, slim pointed tusks, thin arched brows, pale white-gold eyes",
+  "faces": [
+   "head bowed politely, eyes lifted",
+   "silent laugh, slim tusks bared",
+   "serene face, one eyelid twitching",
+   "smile frozen, eyes flicking sideways"
+  ]
+ },
+ {
+  "id": "thrall-firearm-3",
+  "plan": "Ordered to fire a salute, he shoots the master's statue",
+  "kind": "movement",
+  "shape": "draw or aim",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He fires his axe-pistol sideways, bursting the statue's head, chin raised and teeth bared, his furious face turned to the viewer, eyes on the viewer.",
+  "place": "On a windy, sunny morning, in the master's walled garden, guards diving behind clipped hedges.",
+  "out": "a faded burnt-orange homespun shirt, tall collar fastened at the throat, three long slashes baring his chest and abs, split sleeves, a scorched-cream cloth belt, snug pine-grey breeches with a patched knee, bare calves and feet",
+  "res": "an iron collar with a short broken chain, iron bracers joined by a short chain, chained iron ankle fetters",
+  "kit": "a heavy flintlock pistol with an axe blade underneath",
+  "look": "strong basil-green skin, a thick, unevenly hacked mane of burnt-orange hair, bushy sideburns, long strong ivory tusks, blazing amber eyes",
+  "faces": [
+   "eyes rolled, contemptuous snort",
+   "jeering grin, tongue against tusk",
+   "head lowered, snarling like a bull",
+   "brows shot up, disbelieving scoff"
+  ]
+ },
+ {
+  "id": "thrall-magic-unorthodox-3",
+  "plan": "One struck note stops the whole barracks brawl",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He strikes his great tuning fork and pale rings of sound burst outward, his face blank, his distant eyes on the viewer.",
+  "place": "In the evening, in a brick thrall dormitory with barred arches, collared brawlers frozen mid-punch behind.",
+  "out": "a straight coat of faded lavender-grey felt, worn thin at the elbows, closed from the high neck to the ankles, long narrow sleeves, yellowed-ivory binding at hem and cuffs, scuffed dull-grey cloth shoes",
+  "res": "a smooth plain hide band round his right wrist",
+  "kit": "a large two-pronged steel tuning fork, ringing",
+  "look": "pale ash-jade skin, ivory-white hair in one severe low plait to the waist, short even tusks, fine white brows, pale grey eyes",
+  "faces": [
+   "head tilted, listening past you",
+   "one mouth corner softens",
+   "wincing as at sour notes",
+   "grey eyes refocus, lips part"
+  ]
+ },
+ {
+  "id": "thrall-polearm-3",
+  "plan": "Swallow lands on his blade, the bout must wait",
+  "kind": "quiet",
+  "shape": "lean",
+  "low": false,
+  "eyes": "away",
+  "pose": "He leans his cheek on his upright long knife, smiling wistfully, his eyes lifted to a swallow perched on its blade tip",
+  "place": "On a mild spring morning, on a timber arena's sand, his shackled opponent and the crowd hushed.",
+  "out": "a worn, faded periwinkle knee-length smock torn open to his round belly, full sleeves gathered at the wrists, a dull-straw shoulder patch, a low earth-brown cloth belt, a frayed hem, and a small plaited straw ring on a neck cord",
+  "res": "a short frayed rope tied round his bare left ankle, its loose end trailing free",
+  "kit": "a long-shafted thatcher's knife with a broad curved blade",
+  "look": "soft lichen-green skin, loose shoulder-length russet waves half tied back, light russet stubble, deep-blue eyes under long lashes, small smooth tusks, pointed ears",
+  "faces": [
+   "distant upward gaze, half-forgotten smile",
+   "misty eyes, slow homesick smile",
+   "hurt frown, lips pressed quiet",
+   "lashes wide, soft mouth fallen open"
+  ]
+ },
+ {
+  "id": "thrall-single-weapon-3",
+  "plan": "Courteous sword salute while his huge opponent roars",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "away",
+  "pose": "He holds his smallsword upright before his chest in a courteous salute, smiling politely, his eyes sliding sideways to the huge opponent roaring behind him.",
+  "place": "On a rainy night, on the torchlit wet sand of a small walled arena, guards watching above.",
+  "out": "a long faded-teal mantle with frayed tarnished-silver braid draped over one shoulder and arm, a loose, worn pearl-grey tunic closed to the neck and falling to the ankles, long straight sleeves, flat scuffed grey cloth shoes",
+  "res": "one narrow rawhide band tied round his left wrist",
+  "kit": "a slim straight smallsword with a pierced shell guard",
+  "look": "cool grey-jade skin, black hair in a smooth low knot at the nape, a thin neat moustache, pale gold eyes, slim polished tusks, pointed ears",
+  "faces": [
+   "polite closed smile, sidelong eyes",
+   "narrowed gold eyes, one-sided smirk",
+   "frozen courteous smile, icy stare",
+   "smile slips, eyes dart sideways"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-two-handed-heavy-3",
+  "plan": "Hiding behind his hammer from a kindly honey bun",
+  "kind": "attitude",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "away",
+  "pose": "He shrinks behind his upright barrel hammer, hugging it like a shield, lip trembling, his wide eyes on the offered honey bun.",
+  "place": "On a bright winter noon, in a barred barrel-maker's workshop, a smiling old collared thrall offering a bun.",
+  "out": "three frayed sackcloth shirts in faded cornflower blue and oatmeal, layered to the hips, wide sleeves pushed up, a knitted dull-raspberry cap with long ear flaps, baggy oatmeal trousers with blue-patched knees, oatmeal foot wraps",
+  "res": "a rough hide collar with a dull iron buckle round his bare neck",
+  "kit": "a huge two-handed hammer with an iron-hooped barrel head",
+  "look": "soft fern-grey skin, fluffy mouse-brown hair with a fringe into his eyes, short soft beard, short rounded tusks, big round pale-blue eyes",
+  "faces": [
+   "peeking up through his fringe",
+   "startled giggle, round nose scrunched",
+   "cheeks puffed red, glancing away",
+   "flinching sideways, one eye shut"
+  ]
  }
 ]

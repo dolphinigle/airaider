@@ -158,5 +158,45 @@
   "heritage": "korean",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Chinese reckless blood mage",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A reckless Chinese blood mage who throws bursting crimson light before he thinks and grins sheepishly afterwards.",
+  "personality": "impulsive, reckless, warm-hearted, loud",
+  "expression": "wild wide eyes and an excited open-mouthed grin",
+  "face": "a Chinese face with light tan skin, a firm angular jaw, clean-shaven, a short straight nose, strong cheekbones, bright ember-orange eyes under thick upswept brows, dark cherry-red hair in short wild spikes with one thin braid at the nape",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, light tan skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with flame-like silk ruff",
+  "clothes": "a wide ruff of ragged marigold silk strips standing up like flames around his neck and shoulders, a completely bare chest and stomach, a broad crimson cloth wrap tied tight round the waist, tight slate-teal breeches cropped below the knee, marigold cloth bands at the wrists and flat slate-teal cloth shoes",
+  "palette": [
+   [
+    "marigold",
+    "#f2b705"
+   ],
+   [
+    "crimson",
+    "#c4162e"
+   ],
+   [
+    "slate teal",
+    "#1f3f4a"
+   ]
+  ],
+  "kit": "three fist-sized orbs of crimson light, crackling and ready to burst, floating above his open palms",
+  "variant": "bursting crimson orbs",
+  "work": "Athletics: splits logs and hauls water at full speed in the work yard",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
  }
 ]

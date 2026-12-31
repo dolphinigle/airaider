@@ -142,5 +142,41 @@
   "kit": "a great golden eagle wearing a mustard leather hood with a small claret plume and leather jesses, and a feathered lure on a cord at her hip",
   "variant": "golden eagle",
   "work": "Animal Handling: keeps the hawk mews, feeding, grooming and training the camp's hunting birds"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Dragonkin cassowary fighter",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A reckless dragonkin who leaps before she thinks and fights beside a cassowary as explosive as herself.",
+  "personality": "reckless, impulsive, fearless, warm, quickly sorry",
+  "expression": "a wild, open grin with blazing eyes",
+  "face": "clear warm brown skin; an angular adult face with wide cheekbones, a short upturned nose, a broad mouth and dark brows; vivid yellow slit-pupilled eyes; thick, choppy bright turquoise hair to the shoulders, windblown in every direction; short, sharp matt black horns raked back",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; clear warm brown skin; a heavy cobalt dragon tail covered in scales, thick at the base, with a row of orange-tipped spikes along the top",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "single wound cloth with side-knotted skirt",
+  "clothes": "one long flame-orange cloth striped in soot black, wound firmly round the chest as a broad strapless band, crossing the bare waist in one diagonal sash and wrapping into a short skirt knotted at one side, bare shoulders, arms and legs, cobalt cloth ankle wraps and flat soot-black leather sandals",
+  "palette": [
+   [
+    "flame orange",
+    "#f2601d"
+   ],
+   [
+    "cassowary cobalt",
+    "#1f4fc4"
+   ],
+   [
+    "soot black",
+    "#26242a"
+   ]
+  ],
+  "kit": "a grown cassowary with a tall horn crest, a cobalt neck and long claws; no weapon in hand",
+  "variant": "grown cassowary with a tall horn crest",
+  "work": "Athletics: chops firewood, hauls water and stacks heavy logs in the Work Yard"
  }
 ]

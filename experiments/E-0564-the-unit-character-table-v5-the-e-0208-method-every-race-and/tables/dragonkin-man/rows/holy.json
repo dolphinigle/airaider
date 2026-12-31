@@ -147,5 +147,42 @@
   "kit": "three floating round seals of golden light, each a plain sunburst shape, and a small olive-gold seal stamp",
   "variant": "golden blessing seals",
   "work": "lore: keeps the company's records and copies its charters as a scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Dragonkin light-axe barbarian",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A battle-hungry dragonkin who swings a great axe of golden light and laughs happily at strong enemies.",
+  "personality": "battle-loving, fearless, joyful, reckless, without grudges",
+  "expression": "a wild, delighted grin, eyes blazing for a fight",
+  "face": "a fierce, handsome adult dragon face with glossy blood-red scales, a black jaw and throat, a massive, blunt snout, heavy straight dragon horns raked back, the left tip snapped, smooth sides to his head, no ears, no head hair, burning gold eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, glossy blood-red scales all over, a black scaled chest and belly, two healed slashes crossing over his chest, a thick blood-red tail with heavy black plates",
+  "mark": "big body scar: two healed slashes crossing over his chest",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with plate arm and kilt",
+  "clothes": "a bare scaled chest and belly, one huge sky-blue enamelled plate arm from shoulder to fingertips, strapped at the shoulder with gold buckles, the other arm bare, a short torn pine-green wool war kilt with a ragged edge, a broad gold-buckled pine-green belt, bare thighs and clawed feet",
+  "palette": [
+   [
+    "enamel sky blue",
+    "#8fd0f0"
+   ],
+   [
+    "holy gold",
+    "#f2b722"
+   ],
+   [
+    "pine green",
+    "#1f5c40"
+   ]
+  ],
+  "kit": "a great axe with a thick dark wooden haft and a broad blade of golden light",
+  "variant": "golden light great axe",
+  "work": "Intimidation: trains fighters at the Training Pit and spars with the strongest of them"
  }
 ]

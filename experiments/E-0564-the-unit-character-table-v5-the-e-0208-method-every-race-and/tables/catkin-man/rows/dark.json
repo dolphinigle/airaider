@@ -146,5 +146,42 @@
   "kit": "a heavy cloak of living darkness that flows from his shoulders like smoke, with faint pale stars inside it",
   "variant": "living darkness cloak",
   "work": "nature: digs the beds and tends the hedges and night-blooming flowers in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "Catkin shadow-whip highwayman",
+  "archetypeFamily": "sly rogue",
+  "twist": "A roguish catkin highwayman who disarms rich travellers with a shadow whip and returns whatever they truly need.",
+  "personality": "light-fingered, daring, warm, guilty at heart",
+  "expression": "a crooked half-smile with slightly guilty eyes",
+  "face": "a handsome adult puma's face with warm grey-tan fur, a white muzzle edged in dark brown, a dusky pink nose, small rounded ears, quick mint-green eyes, wavy dark-chestnut hair growing out of his crown fur between the ears and tied at the nape",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; short, warm grey-tan fur, a white furry chest and a long grey-tan tail with a dark brown tip",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded leather riding coat",
+  "clothes": "a closed deep-indigo studded leather riding coat to mid-thigh, buckled snugly from hip to collar and fitted close over his chest and trim waist, a tangerine neckerchief, a low indigo three-cornered hat with a pale-lime feather and gaps for his ears, fitted dark breeches, black riding gloves and tall black boots",
+  "palette": [
+   [
+    "deep indigo",
+    "#2c2a72"
+   ],
+   [
+    "tangerine",
+    "#f07a2a"
+   ],
+   [
+    "pale lime",
+    "#d4ec7a"
+   ]
+  ],
+  "kit": "a long whip of living shadow that curls like smoke from a plain dark leather grip",
+  "variant": "long whip of living shadow",
+  "work": "negotiation: brokers fair prices between rich merchants and poor buyers at the trading post"
  }
 ]

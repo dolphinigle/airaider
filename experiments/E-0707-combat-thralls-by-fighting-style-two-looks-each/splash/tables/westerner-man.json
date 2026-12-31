@@ -743,5 +743,66 @@
    "brow furrowed, unpractised heavy scowl",
    "jaw dropped, brows under curls"
   ]
+ },
+ {
+  "id": "thrall-frost-3",
+  "plan": "Freezing the cellar basins, a guard salutes by mistake",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He sweeps his trumpet out like a commander's baton, ice bursting from it, shouting an order, chin high, eyes on the viewer.",
+  "place": "Early morning, in a vaulted stone cold-store cellar with water basins, a confused guard saluting behind.",
+  "out": "a battered, faded salt-white admiral's coat worn like a cape, frayed copper epaulettes, a damson wool waistcoat buttoned to the neck, a worn-copper sash, white breeches with patched knees, scuffed dark knee boots",
+  "res": "a broad, flat, smooth iron collar closed round his neck over the high waistcoat collar, with no chain",
+  "kit": "a dented brass speaking trumpet pouring ice and freezing mist",
+  "look": "fair, wind-reddened skin, thick dark-gold hair brushed back, grand side whiskers joined to a full moustache, bare square chin, bright blue eyes",
+  "faces": [
+   "one brow raised, chin high",
+   "booming laugh, whiskers lifted",
+   "red-cheeked bellow, glaring down",
+   "affronted stare, moustache bristling"
+  ]
+ },
+ {
+  "id": "thrall-lightning-3",
+  "plan": "Tying his secret little vine to a lightning stake",
+  "kind": "quiet",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "away",
+  "pose": "He kneels, gently tying a small green vine to one of his crackling iron stakes, calm and tired, his eyes lowered to its leaves.",
+  "place": "At dusk after a thunderstorm, in a narrow prison yard with wet stone walls and barred windows.",
+  "out": "a loose, battered vineyard coat of faded marigold canvas, buttoned down the front and falling to the calves, a slate-grey shoulder yoke, chestnut elbow patches, sleeves rolled to the elbows, chestnut wool trousers, worn brown ankle shoes",
+  "res": "a thin rawhide cord collar tied round his neck, and a rough iron cuff on each ankle, joined by one short chain",
+  "kit": "two waist-high iron stakes, pale gold lightning between them",
+  "look": "fair, weathered skin, dark copper-brown shoulder-length hair half tied back, short dense beard, long high-bridged nose, deep-set soft grey eyes",
+  "faces": [
+   "head tilted, squinting as if weather-reading",
+   "chin tucked, shy lopsided grin, ruddy cheeks",
+   "nostrils flared, one eye narrowed, lips pursed",
+   "head jerked back, blinking, mouth agape"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-melee-unorthodox-3",
+  "plan": "Wrenching a rival's shield away with his bear trap",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He wrenches away a rival's shield with his swinging bear trap, jaw clenched, face to the viewer, glaring sidelong at the viewer",
+  "place": "At dusk, in falling snow, in a small torchlit arena ringed by spiked timber walls.",
+  "out": "a rust-bitten pewter half-plate embossed with thorn branches, closed armour shut over chest and belly to the throat, one shoulder plate missing, torn raw-red quilted long sleeves, faded mustard wool breeches, dented pewter greaves, scuffed dark boots, a broken gold signet ring on a mustard cord",
+  "res": "a plain riveted iron collar, a rough dark chain looped round each shoulder, and a thick iron manacle on each wrist",
+  "kit": "a great rusted iron bear trap on a long chain",
+  "look": "pale fair skin, long near-black brown hair in one rough braid over the shoulder, dark stubble on a hard square jaw, fierce amber-hazel eyes",
+  "faces": [
+   "sidelong glare, jaw set",
+   "cold, crooked, vengeful smirk",
+   "teeth bared, amber eyes blazing",
+   "glare broken, lips parted"
+  ]
  }
 ]

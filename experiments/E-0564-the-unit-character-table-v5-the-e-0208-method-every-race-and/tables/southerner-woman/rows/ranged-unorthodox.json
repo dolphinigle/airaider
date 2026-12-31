@@ -154,5 +154,44 @@
   "heritage": "beach",
   "skin": "brown",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Tribal shackle-throwing oath-knight",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A righteous Tribal oath-knight who hurls iron shackles at wrongdoers and punishes them with tears in her eyes.",
+  "personality": "righteous, certain, merciless, sorrowful, devout",
+  "expression": "a calm, certain gaze through falling tears",
+  "face": "a Tribal face, warm brown skin, copper-brown hair in thin braids to the hips, parted in the middle under a plain iron brow band, light amber eyes with thick lashes, straight solemn brows, sculpted cheekbones, a broad straight nose, full still lips",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; smooth warm brown arms and legs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "flame-embossed boiled-leather cuirass, pleated skirt",
+  "clothes": "a temple-cream boiled-leather cuirass shut to the throat and shaped close to the waist, embossed with crimson flames rising from the hem, a crimson half-cape fastened over one shoulder with an iron clasp, a short pleated cream skirt, bare legs, cream leather ankle boots with iron buckles",
+  "palette": [
+   [
+    "temple cream",
+    "#f0e4c4"
+   ],
+   [
+    "crimson",
+    "#b3202e"
+   ],
+   [
+    "shackle iron",
+    "#5a5f66"
+   ]
+  ],
+  "kit": "several pairs of heavy iron shackles on short weighted chains, made to be thrown spinning",
+  "variant": "weighted throwing shackles",
+  "work": "Intimidation: thrall master who judges offenders and locks them in the pillory",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "western"
  }
 ]

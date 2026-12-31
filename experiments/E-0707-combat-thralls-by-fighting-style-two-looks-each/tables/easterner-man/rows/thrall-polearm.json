@@ -46,5 +46,53 @@
   "restraint": "none",
   "jobPiece": "a barbed catch pole",
   "keepsake": "a white sleeve cord from his old uniform"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Korean ice-cutter thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold Korean ice cutter who fights with a saw-bladed polearm and answers every kindness with silence.",
+  "personality": "cold, closed, silent, hard-working",
+  "expression": "blank, distant eyes that look straight through you, the mouth unmoving",
+  "face": "a Korean face with fair, wind-flushed skin, a long narrow shape, high flat cheekbones, a slim straight nose and thin, still lips; flat pale brown single-lidded eyes; blue-black hair in a heavy straight fringe to the brows and a long thin low tail",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, fair skin flushed by the wind at the throat and hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug, thigh-length quilted jacket in faded blackberry, frayed at the hem and tied at the side with a cloth ribbon, fitted close to his narrow waist; its slim sleeves bound from wrist to elbow with frost-white rag strips; tight washed-teal trousers with mended knees; worn straw-lined hide boots",
+  "palette": [
+   [
+    "faded blackberry",
+    "#5b4460"
+   ],
+   [
+    "frost white",
+    "#dfe5e6"
+   ],
+   [
+    "washed teal",
+    "#5f8a8c"
+   ]
+  ],
+  "kit": "a man-high pole of pale worn wood with a long, saw-toothed ice-cutting blade of dull steel",
+  "variant": "saw-toothed ice-cutting blade",
+  "work": "Gladiator: wears armed opponents down in silence with long, exact sweeps of the blade",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "An ice cutter who worked alone on a frozen river",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope tied round each wrist with a long slack length between them, and a hinged dark iron collar with a short chain hanging loose from its front.",
+  "jobPiece": "a saw-bladed ice cutter's polearm",
+  "keepsake": ""
  }
 ]

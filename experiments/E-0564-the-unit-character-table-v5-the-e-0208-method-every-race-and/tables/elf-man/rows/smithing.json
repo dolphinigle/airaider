@@ -186,5 +186,42 @@
   "variant": "tinker's hammer",
   "work": "Smithing: mends kettles, pots and pans at the forge",
   "lowerGarment": ""
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-6",
+  "name": "Elf shackle smith",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A pleasant, tidy elf who forges perfect shackles and quietly enjoys watching people squirm as he fits them.",
+  "personality": "cruel, patient, tidy, polite, amused",
+  "expression": "a soft, cruel smile and a half-lidded stare",
+  "face": "porcelain-pale skin, pointed ears, sleek blood-orange hair cut to the jaw and tucked behind both ears, pale yellow-green eyes under heavy lids, thin, precise brows, a long narrow nose, hollow cheeks, thin well-shaped lips and a sharp clean-shaven chin",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, porcelain-pale skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back and arms, high-collared apron",
+  "clothes": "a spotless, narrow arsenic-green hide apron falling straight to the ankles, its high collar buckled at the nape with polished steel, the back and arms left bare, long plum-black leather gloves reaching above the elbow, slim black trousers and plain, well-brushed black boots",
+  "palette": [
+   [
+    "arsenic green",
+    "#8fd14f"
+   ],
+   [
+    "plum black",
+    "#2b1330"
+   ],
+   [
+    "polished steel",
+    "#c3cfdc"
+   ]
+  ],
+  "kit": "long steel shackle tongs in one hand and a small rivet hammer in the other",
+  "variant": "shackle tongs and rivet hammer",
+  "work": "Smithing: forges shackles and chains at the forge and rivets them on to fit"
  }
 ]

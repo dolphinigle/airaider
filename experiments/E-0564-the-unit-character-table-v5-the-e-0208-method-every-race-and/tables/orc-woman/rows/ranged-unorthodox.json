@@ -142,5 +142,41 @@
   "kit": "a bundle of four heavy, hand-carved wooden throwing clubs with thick knobbed heads and cord-wrapped grips, in a leather strap",
   "variant": "wooden throwing clubs",
   "work": "crafting: saws and planes planks and carves bowls, handles and buckets in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Orc bellows-gun organ tuner",
+  "archetypeFamily": "gruff grump",
+  "twist": "A sour orc, once an organ tuner, who shoots a bellows gun and finds fault with everything.",
+  "personality": "sour, fussy, joyless, sharp-eared",
+  "expression": "a pained wince with a wrinkled nose and a mouth turned down",
+  "face": "an adult orc woman's elegant, angular face with greyish sage skin, a long narrow nose, fine cheekbones and full, downturned lips with two small, straight tusks; dull green eyes under thin, pinched brows, long pointed ears; mushroom-blonde hair combed flat into one tight, low tail",
+  "body": "thick",
+  "bodyText": "a thick build, the thick-thighs archetype: full strong thighs, wide hips, a clear waist, a flat stomach; smooth greyish sage skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "tight buttoned tunic and knee breeches",
+  "clothes": "a tight, sleeveless pickle-green wool tunic with a neat row of small buttons from collar to hip, cut close at the waist, over a mauve-grey shirt with full sleeves gathered into buttoned cuffs; narrow vinegar-yellow knee breeches fitted snugly over the thighs, dark stockings and plain, polished buckled shoes",
+  "palette": [
+   [
+    "pickle green",
+    "#66752c"
+   ],
+   [
+    "mauve grey",
+    "#9a8a98"
+   ],
+   [
+    "vinegar yellow",
+    "#d8c56a"
+   ]
+  ],
+  "kit": "a shoulder bellows gun with a leather bellows and a tin organ-pipe barrel, and a pouch of iron pellets",
+  "variant": "organ-pipe bellows gun",
+  "work": "smithing: files and fits small metal parts at the forge and rejects any that ring false"
  }
 ]

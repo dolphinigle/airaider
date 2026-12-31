@@ -142,5 +142,41 @@
   "kit": "a sturdy, broad-limbed ash flatbow with a rust-red leather grip and a large belt quiver of blue-feathered arrows",
   "variant": "ash flatbow",
   "work": "crafting: saws and planes planks and twists strong rope in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-5",
+  "name": "Wolfkin royal longbow archer",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic wolfkin archer who calls her comrades loyal subjects and loses her voice when one is kind.",
+  "personality": "regal, haughty, self-important, easily flustered, secretly tender",
+  "expression": "a cool royal stare down her nose with a faint flush",
+  "face": "an adult, regal face with golden-tan skin, high cheekbones, a slim arched nose and a faint flush; violet eyes; burgundy hair in a thick braid wound round her head, the rest falling in soft waves to the waist; burgundy wolf ears with cream tips",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth golden-tan skin, a full, brushed burgundy wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked court gown with short front",
+  "clothes": "a jade-mint silk court gown with a low square bodice fitted to the waist, slashed puffed sleeves showing imperial violet, a fanned collar of bright gold lace, a skirt cut to mid-thigh in front and falling behind into a long violet-lined train, bare legs and gold heeled court shoes",
+  "palette": [
+   [
+    "jade mint",
+    "#6fd6a6"
+   ],
+   [
+    "imperial violet",
+    "#35186e"
+   ],
+   [
+    "bright gold",
+    "#e2b02e"
+   ]
+  ],
+  "kit": "a tall violet-lacquered longbow inlaid with pearl and a gold-trimmed quiver of mint-feathered arrows",
+  "variant": "pearl-inlaid lacquered longbow",
+  "work": "negotiation: receives visiting merchants in state and settles the company's prices at the trading house"
  }
 ]

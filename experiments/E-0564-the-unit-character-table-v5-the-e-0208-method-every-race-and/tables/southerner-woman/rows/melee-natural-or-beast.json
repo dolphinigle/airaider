@@ -166,5 +166,44 @@
   "transform": "a real, big spotted hyena with a bristling mane, the bead collar round its neck",
   "form": "animal",
   "animal": "Spotted hyena"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-5",
+  "name": "Indian thorn fighter",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Indian fighter who insists everything was done better before and strikes with long inborn thorns.",
+  "personality": "grumpy, old-fashioned, blunt, experienced, caring underneath",
+  "expression": "a sour sidelong look, lips pressed tight",
+  "face": "an Indian face, rich brown skin, handsome in her late forties with fine lines at the eyes, large deep-set dark brown eyes under strong arched brows, a proud straight nose, full lips, a sleek steel-grey blunt bob to the chin, parted in the middle",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth brown skin, firm bare forearms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "velvet blouse and narrow wrapped skirt",
+  "clothes": "an old-fashioned tamarind-brown velvet blouse, high-necked and closely fitted, with tight elbow-length sleeves, a narrow pickle-lime cotton skirt wrapped smoothly to the ankle, a dusty-pink paisley shawl pinned at one shoulder with a plain brass brooch, tamarind-brown leather sandals",
+  "palette": [
+   [
+    "tamarind brown",
+    "#6b3a26"
+   ],
+   [
+    "pickle lime",
+    "#b7bf3c"
+   ],
+   [
+    "dusty pink",
+    "#d9a3b0"
+   ]
+  ],
+  "kit": "bare hands; long, hard brown thorns that spring from her forearms and knuckles",
+  "variant": "inborn forearm and knuckle thorns",
+  "work": "cooking: pickles limes and simmers tamarind chutney for the mess hall the old way",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

@@ -142,5 +142,41 @@
   "kit": "long, curved blades of clear magical ice formed under her boots, razor-sharp along the edge",
   "variant": "ice-blade boots",
   "work": "artistry: performs skating dances with spins and leaps for the company's evening shows"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-5",
+  "name": "Wolfkin gun-silencing war veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A steady wolfkin war veteran who freezes enemy guns silent and still flinches at sudden noise.",
+  "personality": "haunted, steady, watchful, weary, protective",
+  "expression": "a tired, distant stare with the jaw held tight",
+  "face": "a strong adult face with warm brown skin, high cheekbones, a rounded nose, full lips and a firm jaw; pale blue eyes under straight black brows; black wavy hair cut to the chin with one white streak in front; black wolf ears with white tips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; warm brown skin; a heavy black wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "short field jacket and narrow skirt",
+  "clothes": "a waist-short dark-iron wool field jacket with a stand collar, buttoned tight with plain iron buttons, a long narrow frozen-lake-blue wool skirt split in front to the knee over tall, worn black leather army boots, a washed-out poppy-pink wool scarf wound at the neck, and dark-iron wool gloves",
+  "palette": [
+   [
+    "dark iron",
+    "#3b4148"
+   ],
+   [
+    "washed-out poppy pink",
+    "#d9808a"
+   ],
+   [
+    "frozen-lake blue",
+    "#4f9aa6"
+   ]
+  ],
+  "kit": "a creeping white hoarfrost from her hands that jams guns and blades and muffles their sound",
+  "variant": "silencing hoarfrost",
+  "work": "Nature: tends the quiet vegetable beds and covers the seedlings on cold nights"
  }
 ]

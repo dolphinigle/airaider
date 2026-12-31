@@ -147,5 +147,42 @@
   "kit": "a stolen fairy lantern of twisted black twigs and glass with a bright firefly-yellow will-o'-wisp inside, and a small wine flask at his belt",
   "variant": "will-o'-wisp lantern",
   "work": "Roguery: charms guests as a roguish courtier and pours their wine at the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-5",
+  "name": "Catkin fairy-war survivor",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim, steady catkin survivor of a fairy war who sends enemies to sleep with glowing silver poppies.",
+  "personality": "steady, grim, watchful, sleepless",
+  "expression": "a tired, distant stare with a tight jaw",
+  "face": "a ruggedly handsome adult puma's face with plain ash-tawny fur, a white muzzle edged in dark brown, a long straight nose, a square jaw, small rounded ears, shadowed blue-grey eyes under heavy brows, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; plain ash-tawny fur, a white furry chest and a long, thick ash-tawny tail tipped in dark brown",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "weathered half-plate with silver poppies",
+  "clothes": "weathered verdigris-green half-plate closed to the neck, the breastplate shaped to his firm chest and narrow waist, silver poppies growing from old dents in the breast and shoulder plates, faded poppy-red padded sleeves, green plated gauntlets, a dark leather belt, fitted dark grey trousers, green knee plates and worn leather boots",
+  "palette": [
+   [
+    "verdigris green",
+    "#5f8f5a"
+   ],
+   [
+    "faded poppy red",
+    "#c2553d"
+   ],
+   [
+    "poppy silver",
+    "#d3dae0"
+   ]
+  ],
+  "kit": "a handful of glowing silver sleep-poppies on long stems, shedding a fine shimmer of drowsy silver pollen",
+  "variant": "glowing silver sleep-poppies",
+  "work": "Alchemy: brews poppy sleeping draughts and soothing syrups in the alchemy workshop"
  }
 ]

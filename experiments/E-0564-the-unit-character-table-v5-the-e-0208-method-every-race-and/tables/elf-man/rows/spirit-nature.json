@@ -146,5 +146,42 @@
   "kit": "a bright red fox spirit with a white-tipped tail and a short crooked hawthorn wand",
   "variant": "red fox spirit",
   "work": "Roguery: entertains the Salon's guests with flattery, gossip and playful court charm"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Elf porcupine-spirit druid",
+  "archetypeFamily": "zealot",
+  "twist": "A blissful elf druid who welcomes every blow and wrestles gladly with his bristling porcupine spirit.",
+  "personality": "pain-loving, eager, devoted, tireless, serene",
+  "expression": "a flushed, blissful smile, breathing hard",
+  "face": "a bold, handsome adult elf face with sun-browned skin, pointed ears, a wide clean-shaven jaw, strong cheekbones, a straight nose and full lips; heavy-lidded amber eyes under thick dark green brows; moss-green hair, shoulder-length, damp and swept back",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, sun-browned skin with three broad pale claw lines across the chest",
+  "mark": "big body scar: three broad pale claw lines across the chest",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "vine harness with short hide wrap",
+  "clothes": "tight knotted nettle-green vines crossing his bare chest like a harness and tied behind the back, a short quill-black hide wrap fastened low around the hips and edged in thistle magenta, abs, arms and thick thighs bare, quill-black hide wraps around the shins and feet",
+  "palette": [
+   [
+    "nettle green",
+    "#3fa535"
+   ],
+   [
+    "thistle magenta",
+    "#b5358c"
+   ],
+   [
+    "quill black",
+    "#241f26"
+   ]
+  ],
+  "kit": "a glowing porcupine spirit, dog-sized and stout, with long bristling quills of light",
+  "variant": "glowing porcupine spirit",
+  "work": "Athletics: splits firewood and hauls heavy logs all day at the work yard"
  }
 ]

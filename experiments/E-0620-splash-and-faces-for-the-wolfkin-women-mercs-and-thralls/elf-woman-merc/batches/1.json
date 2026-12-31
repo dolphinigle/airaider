@@ -498,5 +498,85 @@
    "an icy, unblinking, polite stare",
    "one slow blink, lips just parted"
   ]
+ },
+ {
+  "id": "bow-5",
+  "plan": "leaping to snatch a stranger's bridal bouquet mid-air",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leaps high to snatch a flying bridal bouquet, bow in her other hand, blushing with joy, her face turned to the viewer.",
+  "place": "On a sunny late-spring noon, outside a small village hall decked with flowers.",
+  "out": "a rose-red wrap dress crossed snugly over the chest, fluttering elbow sleeves, a tiered skirt covering her thighs, a big butter-yellow sash bow, blue ribbon hems, a yellow suede bracer, rose-red ankle boots",
+  "kit": "a carved cherrywood bow, a yellow quiver of heart-headed arrows",
+  "look": "fair rosy skin, apricot-blonde hair in a low braided bun with loose curls and small blue flowers, wide leaf-green eyes, full pink lips",
+  "ears": "pointed ears",
+  "faces": [
+   "a dreamy, faraway blush",
+   "a teary, just-proposed-to beam",
+   "a jealous, puffed-cheek glare",
+   "a scarlet, wide-eyed gasp"
+  ]
+ },
+ {
+  "id": "doctor-6",
+  "plan": "drowsing in the sickbed, sharing the last dose",
+  "kind": "quiet",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She lies cosily along an empty sickbed, hugging her brandy bottle and offering a small cup, grinning rosily, sleepy eyes on the viewer.",
+  "place": "On a snowy night, in an infirmary attic with a patchwork bed and drying herbs.",
+  "out": "a rumpled knee-length pistachio linen physician's coat slipping off both shoulders, a plum-purple bodice laced firmly shut, a short brandy-orange wool skirt to mid-thigh, a plum belt with a pouch, plum-purple stockings, brown buckled shoes",
+  "kit": "a round bottle of amber herb brandy, a pewter cup",
+  "look": "fair skin flushed across the nose and cheeks, grape-purple curls in a slipping side bun with loose ringlets at the neck, sleepy amber eyes",
+  "ears": "pointed ears",
+  "faces": [
+   "a rosy, half-asleep smile",
+   "a flushed, hiccuping laugh",
+   "a red-cheeked, wobbly pout",
+   "a flushed, suddenly sober blink"
+  ]
+ },
+ {
+  "id": "faith-5",
+  "plan": "growling a prayer astride a stone guardian lion",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She sits astride a stone lion, smoking incense stick on her shoulder, one hand raised in prayer, grinning defiantly at the viewer.",
+  "place": "On a hazy afternoon, at a mossy roadside shrine under tall cedar trees.",
+  "out": "a turmeric-yellow cotton stole crossed over the chest into a firm halter, bare midriff, baggy black trousers gathered at the ankles, peony-pink hip cords, flat black cloth shoes",
+  "kit": "a staff-long, club-thick incense stick, its tip smouldering gold",
+  "look": "warm brown skin, fluffy scarlet hair in a short, messy high tail with loose spikes at the brow, thick slanted scarlet brows, fierce golden eyes",
+  "ears": "pointed ears",
+  "faces": [
+   "one eye shut, grumbling a prayer",
+   "scrunched nose, tongue stuck out",
+   "puffed cheeks, a boiling red flush",
+   "a guilty wince, caught skipping prayers"
+  ]
+ },
+ {
+  "id": "survival-6",
+  "plan": "raising a caught viper like an empress's sceptre",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She sweeps a coiling viper high overhead on her forked staff, cape flying, laughing in wicked triumph, her face turned to the viewer.",
+  "place": "At violet dusk, under ragged clouds, on a peat bog with dark pools and dead trees.",
+  "out": "a sweeping black cape with a stiff high collar and venom-violet lining, a short blood-orange snakescale leather sheath dress covering bust to upper thigh, long violet gloves, thigh-high black leather boots, a black circlet with two short curved horns",
+  "kit": "a forked snake-catching staff, a lidded wicker basket, a violet-banded viper",
+  "look": "pale violet-grey skin, straight white hair to the hips with black ends and a blunt fringe, gleaming crimson eyes, dark-plum lips",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "heavy-lidded, imperial, awaiting your kneeling",
+   "melting, doting eyes, cooing lips",
+   "a wronged monarch's quivering pout",
+   "crossed eyes, a tiny squeak"
+  ]
  }
 ]

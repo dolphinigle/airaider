@@ -199,5 +199,45 @@
   "skin": "brown",
   "dress": "orcish",
   "lowerGarment": "tight rough tan hide shorts"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Indian cobra-venom antidote maker",
+  "archetypeFamily": "free spirit",
+  "twist": "A daring Indian antidote maker who milks deadly cobras barehanded and laughs at every narrow escape.",
+  "personality": "daring, restless, lively, quick, generous",
+  "expression": "breathless open grin, pupils wide with excitement",
+  "face": "an Indian face, tanned golden-brown skin, windblown black hair, collar-length and layered, gleaming light brown eyes under straight dark brows, a slim high-bridged nose, sharp cheekbones, a clean-cut jaw with light stubble, a wide mobile mouth",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, tanned golden-brown skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short hip wrap",
+  "clothes": "bare chest crossed from shoulder to hip by a broad turquoise leather strap holding a row of small glass antidote vials, a short cobra-yellow cotton wrap patterned with dark umber snake scales, knotted at one hip and ending at mid-thigh, bare legs, dark umber leather sandals",
+  "palette": [
+   [
+    "cobra yellow",
+    "#f0c91e"
+   ],
+   [
+    "turquoise",
+    "#1fb0a8"
+   ],
+   [
+    "dark umber",
+    "#4a2c1c"
+   ]
+  ],
+  "kit": "a live hooded cobra, a small venom glass and stoppered antidote vials",
+  "variant": "live cobra, venom glass",
+  "work": "Doctor: milking snake venom and brewing antidotes for the infirmary",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
  }
 ]

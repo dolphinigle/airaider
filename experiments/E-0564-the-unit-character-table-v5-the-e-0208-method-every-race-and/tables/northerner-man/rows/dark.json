@@ -162,5 +162,46 @@
   "skin": "fair",
   "dress": "northern",
   "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "Slavic black-star champion",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A grandly dramatic Slavic, certain he is the chosen one, who calls down black stars to protect everyone.",
+  "personality": "dramatic, self-important, sincere, brave, self-sacrificing",
+  "expression": "solemn, fateful stare, chin raised, proud small smile",
+  "face": "a Slavic face, rosy fair skin, high sculpted cheekbones, a proud straight nose, a strong clean-shaven jaw with a firm chin, bright violet-blue eyes under bold straight brows, thick honey-blond hair to the jaw, swept dramatically over one eye",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, rosy fair skin with a light dusting of honey-blond chest hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "clinging velvet star tunic",
+  "clothes": "a long-sleeved ultramarine velvet tunic clinging to every muscle from its high flared collar to the hips, a huge star-white star across the chest, one cerise enamelled steel gauntlet on the right hand, the left hand bare, close-fitting star-white breeches, tall ultramarine leather boots with cerise cuffs",
+  "palette": [
+   [
+    "ultramarine",
+    "#2b2f9e"
+   ],
+   [
+    "star white",
+    "#eef0f6"
+   ],
+   [
+    "cerise",
+    "#d42a5b"
+   ]
+  ],
+  "kit": "a ring of black stars with pale glowing edges that circle him and crash down like comets",
+  "variant": "falling black stars",
+  "work": "Artistry: performs grand heroic tales and songs for the evening crowd",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "western",
+  "bodyHair": "light"
  }
 ]

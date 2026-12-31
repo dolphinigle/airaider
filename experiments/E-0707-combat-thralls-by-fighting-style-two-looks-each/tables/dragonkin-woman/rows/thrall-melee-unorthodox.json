@@ -86,5 +86,49 @@
   "jobPiece": "a thick iron-ended ship's rope",
   "keepsake": "",
   "work": "Gladiator: lashes shields aside with her heavy rope and practises each stroke afterwards"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-3",
+  "name": "Dragonkin billiard-hustler thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A silver-tongued dragonkin billiard player who flirts with every guard for favours and fights with her heavy cue.",
+  "personality": "charming, flirtatious, persuasive, playful, calculating",
+  "expression": "a slow, warm smile with one brow raised and half-lidded eyes",
+  "face": "a striking adult face with clear golden olive skin, high cheekbones, a slim straight nose and full lips; bright green slit-pupilled eyes; long, sleek rose-gold hair parted deep on one side and tucked behind one ear; slim polished dark red horns curving up and back",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; clear golden olive skin, a heavy dark red dragon tail covered in smooth scales, thick at the base",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-sleeved satin dress with laced waist cutouts",
+  "clothes": "a fitted long dress of faded felt-green satin, scuffed and mended at the hem, with one long sleeve and the other shoulder bare; cutouts at both sides of the waist laced with dulled raspberry cord, a slit to mid-thigh showing the worn ivory lining; flat raspberry cloth shoes",
+  "palette": [
+   [
+    "faded felt green",
+    "#5d8764"
+   ],
+   [
+    "worn ivory",
+    "#ddd2b8"
+   ],
+   [
+    "dulled raspberry",
+    "#a24a66"
+   ]
+  ],
+  "kit": "a long, heavy wooden billiard cue with a thick brass butt",
+  "variant": "brass-butted billiard cue",
+  "disposition": "Charmer",
+  "before": "A billiard hustler who charmed rich nobles out of fortunes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a heavy brass-butted billiard cue",
+  "keepsake": "",
+  "work": "Gladiator: charms the crowd with a smile, then trips and strikes fighters with her cue"
  }
 ]

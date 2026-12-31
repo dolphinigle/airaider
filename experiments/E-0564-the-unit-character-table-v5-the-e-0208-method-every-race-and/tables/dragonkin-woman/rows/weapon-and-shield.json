@@ -142,5 +142,41 @@
   "kit": "a tall white oval shield with a plain bronze rim and a blunt, smooth-headed bronze mace",
   "variant": "oval shield, blunt mace",
   "work": "Doctor: washes and binds the patients' wounds and changes their dressings in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Dragonkin rapier-and-buckler duellist",
+  "archetypeFamily": "schemer",
+  "twist": "A sweetly domineering dragonkin who fights with rapier and shell buckler and expects the whole company to obey.",
+  "personality": "domineering, charming, sharp-eyed, proud, secretly lonely",
+  "expression": "a sweet smile with cool, judging eyes",
+  "face": "clear deep brown skin; a smooth, full-cheeked adult face with a pointed chin, a rounded nose and plush lips; cool violet slit-pupilled eyes under sleek arched brows; big glossy honey-blonde curls swept over one shoulder; polished black sabre-curved horns with gold tips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; clear deep brown skin; a heavy black dragon tail covered in glossy scales, thick at the base, with a neat crest along the top",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "velvet coat-dress with diamond neckline opening",
+  "clothes": "a lacquer-black velvet coat-dress with a high closed collar, a wide diamond-shaped opening at the neckline below it, a bare back, long close sleeves, a nipped waist fastened with honey-gold buttons, a full-length skirt slit to mid-thigh at both sides over deep magenta lining, and black heeled boots",
+  "palette": [
+   [
+    "lacquer black",
+    "#1f1a22"
+   ],
+   [
+    "honey gold",
+    "#d9a021"
+   ],
+   [
+    "deep magenta",
+    "#b0127e"
+   ]
+  ],
+  "kit": "a slender court rapier with a jewelled gold hilt and a small scalloped shell-shaped buckler in honey gold",
+  "variant": "jewelled court rapier, shell buckler",
+  "work": "Leadership: runs the household as steward, handing out the day's duties and checking each one"
  }
 ]

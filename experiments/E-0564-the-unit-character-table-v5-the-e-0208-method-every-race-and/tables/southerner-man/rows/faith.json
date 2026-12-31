@@ -158,5 +158,45 @@
   "heritage": "indian",
   "skin": "brown",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Desert holy-oil confessor",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A velvet-voiced Desert confessor who blesses every soldier with holy oil and gently steers them all.",
+  "personality": "manipulative, charming, patient, perceptive, calm",
+  "expression": "a tender half-smile, eyes measuring you closely",
+  "face": "a Desert face, smooth brown skin, long black hair drawn back in a smooth low tail, dark green eyes under low lids with thick lashes, sleek arched brows, a long straight nose, high cheekbones, a clean-shaven tapered jaw, full soft lips",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth warm brown skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "clinging silk wrap tunic",
+  "clothes": "a clinging cerise silk wrap tunic to the hip with a softly draped collar and long close sleeves, the thin cloth showing the lines of his chest and shoulders, a wide oil-gold sash wound flat around his narrow waist, narrow pale-lilac trousers, slim cerise leather shoes",
+  "palette": [
+   [
+    "cerise",
+    "#b01e5a"
+   ],
+   [
+    "oil gold",
+    "#c9b24a"
+   ],
+   [
+    "pale lilac",
+    "#cfc3e0"
+   ]
+  ],
+  "kit": "a slender silver flask of anointing oil, the golden drops glowing with a soft ward of light",
+  "variant": "anointing oil in a silver flask",
+  "work": "Negotiation: talking buyers and rivals into good terms as the company's broker",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "western"
  }
 ]

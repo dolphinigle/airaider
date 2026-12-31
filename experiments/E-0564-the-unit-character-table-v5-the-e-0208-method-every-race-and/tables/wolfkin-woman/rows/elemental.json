@@ -142,5 +142,41 @@
   "kit": "a wobbling blue toad's bubble and a curling red serpent's breath of fire that trade places in a burst of steam",
   "variant": "swapped toad and serpent spells",
   "work": "Cooking: boils the soups and steams the dumplings in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Wolfkin geyser-stamping battle mage",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery wolfkin who stamps roaring geysers from the ground and charges in with her whole heart.",
+  "personality": "passionate, fearless, impulsive, loud, warm-hearted",
+  "expression": "a fierce, blazing grin with brows drawn down",
+  "face": "bronze skin, an adult face with a firm angular jaw, a bold straight nose and a wide mouth; blazing gold eyes under thick wine-red brows; wine-red hair in a wild, waist-long spiky mane held back by a spring-blue headband; wine-red wolf ears",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; smooth bronze skin, a bristling wine-red wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "laced hide bikini with hip-cape",
+  "clothes": "a basalt-grey hide bikini, its firm banded top and snug low-cut bottom both laced with hot-spring-blue cord, the arms, midriff and legs bare; a long vermilion hip-cape open at the front and falling to the calves behind, one vermilion shoulder guard of hardened hide, and heavy basalt-grey boots",
+  "palette": [
+   [
+    "vermilion",
+    "#e0452a"
+   ],
+   [
+    "basalt grey",
+    "#3a3f4a"
+   ],
+   [
+    "hot-spring blue",
+    "#8fd8ea"
+   ]
+  ],
+  "kit": "roaring geysers of hot spring water, white steam and broken stone, stamped up from the earth",
+  "variant": "water, steam and stone geysers",
+  "work": "Doctor: heats the great tubs and scrubs tired mercenaries clean in the bathhouse"
  }
 ]

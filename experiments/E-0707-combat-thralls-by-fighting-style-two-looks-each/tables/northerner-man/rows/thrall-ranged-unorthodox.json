@@ -97,5 +97,54 @@
   "jobPiece": "lead-weighted throwing net",
   "keepsake": "",
   "work": "Marksman: casts his weighted net over running straw dummies, one after another"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-3",
+  "name": "Nordic salt-raker thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A tireless Nordic who hurls a huge iron ball on a chain and proudly asks for heavier work.",
+  "personality": "hardy, eager for strictness, tireless, proud, fervent",
+  "expression": "a tired, proud grin with bright, grateful eyes",
+  "face": "a rugged Nordic face with ruddy fair skin, broad cheekbones, a strong straight nose and a square jaw; bright turquoise-blue eyes under thick sandy brows; sandy hair in two tight braids close along the head; a short sandy chin beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, ruddy fair skin with a light dusting of sandy chest hair",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "bare chest, shoulders and upper abs, a broad dull-coral cloth band wound flat round the lower belly with its ends tucked in, snug faded-periwinkle canvas breeches hacked off in a ragged edge above the knee, mended with chalk-grey patches on the outer thighs, bare calves and feet",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#7d86b5"
+   ],
+   [
+    "dull coral",
+    "#c9786a"
+   ],
+   [
+    "chalk grey",
+    "#c4c1b8"
+   ]
+  ],
+  "kit": "a huge, heavy iron throwing ball on a long, dark chain",
+  "variant": "chained iron throwing ball",
+  "work": "Athletics: hauls the heaviest water barrels across the work yard and asks for another load",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Masochistic",
+  "before": "A salt-pan raker who always asked for double shifts",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy, rough iron bracer covers each forearm, the two joined by a long dark chain, and a wide, weighted iron collar sits round his neck.",
+  "jobPiece": "heavy iron throwing ball on a long chain",
+  "keepsake": ""
  }
 ]

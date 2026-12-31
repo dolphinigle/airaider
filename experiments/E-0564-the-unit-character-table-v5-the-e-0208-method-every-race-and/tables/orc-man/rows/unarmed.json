@@ -149,5 +149,42 @@
   "kit": "no weapon, only his huge bare open hands",
   "variant": "open-handed shoves",
   "work": "Athletics: carries crates and stacks logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Orc teasing wrestler",
+  "archetypeFamily": "lecher",
+  "twist": "A smug, flirtatious orc wrestler who dodges lazily, trips opponents with his legs and enjoys their blushes.",
+  "personality": "smug, teasing, flirtatious, playful, confident",
+  "expression": "a knowing, half-lidded smirk with one brow raised",
+  "face": "a sly, very handsome adult orc face with golden-green skin, peach-blond hair tousled on top with short sides, violet eyes with long dark lashes, high cheekbones, a slim straight nose, full lips, a clean-shaven tapered jaw and small, neat white tusks",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, long strong legs, smooth golden-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-piece wrestling suit, plunging front",
+  "clothes": "a fitted one-piece wrestling suit in orchid-violet satin, sleeveless and plunging to the navel over his bare chest and abs, one shoulder strap slipped down his arm, full-length soft black legs, lemon-lime edging along the neckline, straps and side seams, bare feet",
+  "palette": [
+   [
+    "orchid violet",
+    "#a24bd0"
+   ],
+   [
+    "soft black",
+    "#17151c"
+   ],
+   [
+    "lemon lime",
+    "#d7ec4a"
+   ]
+  ],
+  "kit": "no weapon, only his long, quick legs for sweeps, trips and scissor takedowns",
+  "variant": "leg sweeps and scissor takedowns",
+  "work": "Roguery: charms and flatters the guests as a courtier in the Salon"
  }
 ]

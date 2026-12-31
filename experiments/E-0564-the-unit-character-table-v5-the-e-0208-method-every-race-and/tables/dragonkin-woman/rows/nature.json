@@ -179,5 +179,41 @@
   "kit": "a wooden hand harrow with iron teeth and a broad hide shoulder strap",
   "variant": "hand harrow",
   "work": "Nature: harrows the soil by hand, then sows and harvests the farm's maize"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Dragonkin golden-peach orchard mistress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A serenely arrogant dragonkin who waters golden peach orchards and rewards everyone who worships her as a goddess.",
+  "personality": "godlike, certain, commanding, generous to worshippers",
+  "expression": "a serene downward gaze with a faint, gracious smile",
+  "face": "clear bronze skin; a long, regal adult face, high cheekbones, a slender nose and full lips; pale gold slit-pupilled eyes; perfectly straight sapphire-blue hair, centre-parted, hip-length, under a gold leaf circlet; tall, slim polished gold horns sweeping up and back like a crown",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; clear bronze skin; a heavy sapphire dragon tail covered in smooth scales, thick at the base",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut gilded leaf leotard with train",
+  "clothes": "a high-cut leotard of overlapping gilded peach leaves, fitted close from neck to hip, a tall stiff collar of gold leaves, one long close ripe-apricot silk sleeve with the other arm bare, a floor-length apricot train falling behind from the waist and lined in deep orchard teal, bare legs and flat gold sandals",
+  "palette": [
+   [
+    "ripe apricot",
+    "#f0a064"
+   ],
+   [
+    "leaf gold",
+    "#c99a2e"
+   ],
+   [
+    "deep orchard teal",
+    "#17565a"
+   ]
+  ],
+  "kit": "a gilded long-spouted watering urn and a small gold basket of ripe golden peaches",
+  "variant": "gilded watering urn, golden peaches",
+  "work": "Nature: waters and prunes the farm's peach trees and picks the ripe fruit"
  }
 ]

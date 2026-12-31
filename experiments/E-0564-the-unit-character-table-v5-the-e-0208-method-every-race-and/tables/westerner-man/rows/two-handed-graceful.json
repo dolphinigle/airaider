@@ -159,5 +159,45 @@
   "skin": "fair",
   "dress": "southern",
   "lowerGarment": "fitted sun-gold cotton trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "European rearguard longblade",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A disillusioned European longblade fighter who scorns his comrades' every mistake and always covers their retreat.",
+  "personality": "scornful, disappointed, blunt, proud, dependable",
+  "expression": "weary contempt with one corner of the mouth curled",
+  "face": "a European face with fair, thickly freckled skin, a long narrow nose, lean cheeks and a sharp chin under short copper stubble; cool light brown eyes beneath low, straight copper brows; untidy bright copper hair to the ears, falling across his forehead",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, fair skin thickly freckled on the shoulders and arms",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "diamond-quilted padded jack",
+  "clothes": "a thick, thigh-length pale lavender padded jack quilted in large diamonds, buttoned shut to a high collar and belted at his narrow waist, wide hanging sleeves open to show their burnt-sienna lining, close ink-green shirt sleeves beneath, slim ink-green hose and soft burnt-sienna leather boots",
+  "palette": [
+   [
+    "pale lavender",
+    "#a9a3d6"
+   ],
+   [
+    "burnt sienna",
+    "#a8471f"
+   ],
+   [
+    "ink green",
+    "#12382f"
+   ]
+  ],
+  "kit": "a slim two-handed messer, a long single-edged sword with a plain riveted wooden grip",
+  "variant": "slim two-handed messer",
+  "work": "intimidation: Training Pit trainer who bluntly points out every mistake until it is mended",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

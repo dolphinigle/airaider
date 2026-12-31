@@ -199,5 +199,45 @@
   "skin": "light tan",
   "dress": "wolfkin",
   "lowerGarment": "fitted oat-gold wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-7",
+  "name": "Korean silk-goat comber",
+  "archetypeFamily": "sly rogue",
+  "twist": "An affectionate, money-loving Korean who combs precious silk-fleeced goats and saves his sweetest smiles for paying customers.",
+  "personality": "greedy, affectionate, honest, charming",
+  "expression": "adoring smile, eyes bright at a purse",
+  "face": "a Korean face with fair skin, a slim tapered jaw, high soft cheekbones, a neat straight nose, a wide sweet mouth and warm golden-brown eyes under fine brows; silky honey-brown hair to the shoulders, half pinned up with a gold hairpin; clean-shaven",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, fair skin on the neck and hands",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted sleeveless brocade coat",
+  "clothes": "close-fitting sleeveless rose-copper brocade coat to the knee, cut tight along his slim chest and narrow waist with a smooth hidden front closing, a thick pale-champagne goat-fleece collar, tight bottle-green sleeves to the wrist, slim bottle-green trousers, soft champagne leather ankle boots",
+  "palette": [
+   [
+    "rose copper",
+    "#d9776a"
+   ],
+   [
+    "bottle green",
+    "#12402f"
+   ],
+   [
+    "pale champagne",
+    "#f2e2b8"
+   ]
+  ],
+  "kit": "a long-toothed wooden fleece comb and a fat bottle-green coin purse",
+  "variant": "fleece comb and coin purse",
+  "work": "Animal Handling: combs, shears and feeds the silk-fleeced goats in the livestock pens",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

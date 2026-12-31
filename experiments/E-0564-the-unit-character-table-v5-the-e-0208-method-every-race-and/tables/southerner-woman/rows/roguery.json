@@ -193,5 +193,44 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Desert rosewater companion",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Desert Salon companion who serves rosewater with perfect calm and stands by her friends without a word.",
+  "personality": "stoic, composed, loyal, reserved, dependable",
+  "expression": "a still, level gaze, closed lips",
+  "face": "a Desert face, fair skin with a warm undertone, a long graceful jaw, a fine high-bridged nose, calm almond-shaped grey eyes under straight dark brows, full soft lips, dark brown hair with a blunt fringe and a long straight low tail",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth fair skin, slim fair hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "long closed silk qipao",
+  "clothes": "an ankle-length ink-teal silk qipao cut close from shoulder to knee, with long fitted sleeves and a closed high collar, pearl-grey piping along the collar, cuffs and side closing, a slanting row of citron knot buttons, flat pearl-grey silk slippers",
+  "palette": [
+   [
+    "ink teal",
+    "#12454a"
+   ],
+   [
+    "pearl grey",
+    "#cfd3d8"
+   ],
+   [
+    "citron",
+    "#d9c93a"
+   ]
+  ],
+  "kit": "a slender silver rosewater ewer and a matching silver hand basin",
+  "variant": "rosewater ewer and hand basin",
+  "work": "Roguery: Salon companion, serving rosewater to guests and keeping them quiet, courteous company",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

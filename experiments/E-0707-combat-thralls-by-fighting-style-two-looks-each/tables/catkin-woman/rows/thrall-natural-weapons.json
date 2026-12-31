@@ -86,5 +86,49 @@
   "jobPiece": "her own curved toe claws",
   "keepsake": "",
   "work": "Gladiator: leaps clean over her rivals and kicks them down from behind"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Catkin crypt-guard thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A remote catkin crypt guard who stills her opponents with an inborn stare and gives nobody a word.",
+  "personality": "cold, silent, distant, exact, unreachable",
+  "expression": "an empty, level stare with closed lips",
+  "face": "a narrow adult face with deep bronze skin, sharp high cheekbones, a long straight nose and the tips of two ivory fangs at her closed lips; coldly glowing pale silver eyes with slit pupils; smoke-white hair in a blunt chin-length bob; snow leopard ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth deep bronze skin on her bare waist and one thigh; a very thick, spotted snow leopard tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull verdigris sackcloth top, close to the body, with long narrow sleeves and a high neck, torn off in a ragged edge below the ribs; the waist bare; narrow charcoal sackcloth trousers tied with a bone-grey cord, one thigh ripped wide open, the hems frayed; feet bare",
+  "palette": [
+   [
+    "dull verdigris",
+    "#6c8778"
+   ],
+   [
+    "charcoal",
+    "#35383d"
+   ],
+   [
+    "bone grey",
+    "#c4beb1"
+   ]
+  ],
+  "kit": "an inborn paralysing stare from her glowing silver eyes and her own long ivory fangs, no other weapon",
+  "variant": "paralysing stare and long fangs",
+  "disposition": "Cold",
+  "before": "A night guard in a royal mountain crypt",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff sits on each ankle, the two joined by a short chain, and an iron collar, riveted shut at the back, closes round her neck, its front smooth and plain.",
+  "jobPiece": "her own glowing stare and long fangs",
+  "keepsake": "",
+  "work": "Gladiator: stills her rival with one long stare and ends the bout in silence"
  }
 ]

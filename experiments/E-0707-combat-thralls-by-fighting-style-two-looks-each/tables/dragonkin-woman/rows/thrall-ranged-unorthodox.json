@@ -42,5 +42,49 @@
   "jobPiece": "her whipcord and iron spinning tops",
   "keepsake": "",
   "work": "Marksman: whips spinning tops across a long table to knock down rows of wooden pegs"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-3",
+  "name": "Dragonkin royal-assassin thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A repentant dragonkin assassin who fires her silent air gun without pride and accepts captivity as deserved.",
+  "personality": "repentant, humble, quiet, dutiful, sorrowful",
+  "expression": "sad, steady eyes with a bowed head and closed lips",
+  "face": "a noble adult face with clear light brown skin, an arched nose and full lips; soft gold eyes with slit pupils; dark forest-green hair in one thick, loose braid over the shoulder to the waist; short, smooth dark brown horns raked closely back",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; clear light brown skin, a heavy bronze-green dragon tail covered in scales, thick at the base, with broad plates along the top",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight, ankle-length coat-gown of undyed bone sackcloth, closed high at the throat and fastened down the front with small cloth knots, a wide faded-umber shawl collar over the shoulders, its long sleeves bound at the wrists with dull-wine cord; a narrow dull-wine cloth belt and plain umber cloth shoes",
+  "palette": [
+   [
+    "undyed bone",
+    "#cbbfa6"
+   ],
+   [
+    "faded umber",
+    "#75543d"
+   ],
+   [
+    "dull wine",
+    "#74404a"
+   ]
+  ],
+  "kit": "a long copper air gun with a round air flask under the barrel and a plain wooden stock",
+  "variant": "copper air gun",
+  "disposition": "Repentant",
+  "before": "A royal assassin who shot an innocent man",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle sits on each wrist, the two joined by a long chain, and a thin rawhide cord collar is tied round her neck.",
+  "jobPiece": "her long copper air gun",
+  "keepsake": "",
+  "work": "Marksman: snuffs out rows of candles with silent puffs of air, taking no bows"
  }
 ]

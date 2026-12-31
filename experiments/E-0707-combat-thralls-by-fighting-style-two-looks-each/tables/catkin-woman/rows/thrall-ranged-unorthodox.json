@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-3",
+  "name": "Catkin estate-owner thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "An imperious catkin estate owner who fires weighted nets at her opponents and treats her captors as her servants.",
+  "personality": "commanding, entitled, unshakable, impatient, generous to good workers",
+  "expression": "a cool, expectant look down her nose",
+  "face": "a stately adult face with light brown skin, a long, slightly arched nose, high cheekbones and firm, full lips; pale turquoise eyes with slit pupils under thin arched brows; jet-black hair in a high, smooth rolled chignon with a sharp widow's peak; tortoiseshell cat ears",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth light brown skin on her collarbones and one thigh; a sleek tortoiseshell tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet sheath dress with a fur stole",
+  "clothes": "a faded persimmon velvet sheath dress, close from bust to ankle, with a square neckline over a firm, lined bodice and a slit to mid-thigh, the velvet rubbed bare at the hips and seams; a moulting black fur stole, long scuffed cream gloves past the elbow and worn black heeled shoes",
+  "palette": [
+   [
+    "faded persimmon",
+    "#c06a42"
+   ],
+   [
+    "soft black",
+    "#2b2729"
+   ],
+   [
+    "worn cream",
+    "#d8ccb2"
+   ]
+  ],
+  "kit": "a bell-mouthed brass net gun with a walnut stock, loaded with a weighted net",
+  "variant": "brass net gun",
+  "disposition": "Still in charge",
+  "before": "A landowner who netted wild beasts for her private menagerie",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a brass net gun",
+  "keepsake": "",
+  "work": "Animal Handling: keeper, feeds the zoo's rare beasts by hand and gives the other keepers orders"
+ }
+]

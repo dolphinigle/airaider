@@ -184,5 +184,42 @@
   "kit": "only his bare claws and jaws",
   "variant": "bare claws and jaws",
   "work": "pillories: keeps the locked thralls meek"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-6",
+  "name": "Dragonkin devoted bear-hug wrestler",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A devoted, eager dragonkin wrestler who follows his favourite comrade everywhere and fights hardest to earn his praise.",
+  "personality": "devoted, eager, affectionate, trusting, tireless",
+  "expression": "hopeful, shining eyes and a huge eager smile",
+  "face": "an open, handsome adult dragon face with a broad, rounded, sturdy snout and a strong jaw, glossy chestnut-brown scales, a cream muzzle and throat, short sturdy smooth dragon horns tipped back, smooth sides to his head, no ears, a shaggy tawny mop of hair, big hazel eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, glossy chestnut-brown scales, cream scaled chest and abs, a thick, smooth chestnut-brown tail with a tawny tuft",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless quilted wrestling vest",
+  "clothes": "a thick tomato-red quilted wrestling vest laced shut from waist to collarbone and shaped to his big chest, aubergine leather grip straps across the shoulders and round the waist, bare arms, a clear sky-blue neckerchief, sky-blue cloth wraps on the hands, fitted aubergine wool breeches, bare clawed feet",
+  "palette": [
+   [
+    "tomato red",
+    "#e5482d"
+   ],
+   [
+    "clear sky blue",
+    "#9fdcf5"
+   ],
+   [
+    "aubergine",
+    "#3d2352"
+   ]
+  ],
+  "kit": "bare-knuckle strength alone, his big hands wrapped in sky-blue cloth",
+  "variant": "bear-hug lifts and headlong tackles",
+  "work": "animal handling: feeds, brushes and walks the company's hounds at the kennels"
  }
 ]

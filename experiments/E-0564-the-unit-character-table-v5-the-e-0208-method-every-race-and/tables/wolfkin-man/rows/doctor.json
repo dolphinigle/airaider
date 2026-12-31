@@ -183,5 +183,42 @@
   "variant": "splints",
   "work": "Doctor: splints broken limbs and keeps the infirmary night watch",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Wolfkin medicine-smuggling doctor",
+  "archetypeFamily": "bad boy",
+  "twist": "A grinning wolfkin doctor who smuggles forbidden medicines past every guard and has no respect for rules.",
+  "personality": "rebellious, charming, reckless, cocky, loyal to patients",
+  "expression": "crooked fanged grin, bold stare, chin tipped up",
+  "face": "a roguish, handsome adult wolf's face with ash-brown fur and a cream muzzle, a strong jaw, a broad straight snout, bold golden-yellow eyes under thick dark brows, upright dark-tipped ears; a short straw-blond mohawk crest growing out of his crown fur",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, ash-brown fur with a cream furry chest and belly, a bushy ash-brown tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "plunging physician's tunic, slashed sleeves",
+  "clothes": "a fitted peacock-blue physician's tunic with a neckline plunging to the belt over his bare cream-furred chest and abs, long sleeves slashed from shoulder to wrist so the hot apricot lining and his thick arms show, a wide black-cherry leather belt, close black-cherry trousers, black-cherry ankle boots",
+  "palette": [
+   [
+    "peacock blue",
+    "#12708f"
+   ],
+   [
+    "hot apricot",
+    "#ff9e57"
+   ],
+   [
+    "black cherry",
+    "#3d0f1f"
+   ]
+  ],
+  "kit": "an unrolled hide case of small stoppered bottles of smuggled medicine, and a curved stitching needle",
+  "variant": "smuggled medicine case, stitching needle",
+  "work": "Doctor: stitches wounds and doses hard cases with rare medicines at the infirmary",
+  "mark": ""
  }
 ]

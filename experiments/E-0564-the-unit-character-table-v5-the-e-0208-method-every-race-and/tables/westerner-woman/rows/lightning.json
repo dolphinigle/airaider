@@ -154,5 +154,44 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "European theatre applauder",
+  "archetypeFamily": "schemer",
+  "twist": "A fawning European theatre applauder who praises anyone important and claps lightning from her silver-palmed gloves.",
+  "personality": "flattering, eager to please, charming, observant, secretly fearful",
+  "expression": "an eager, admiring smile with nervous, watchful eyes",
+  "face": "a European woman's adult face with peachy fair skin, a soft pointed chin, a small upturned nose, smooth high cheekbones and glossy full lips; round hazel eyes with long curled lashes; honey-brown curls cut to the jaw, a teal ribbon tied at one side",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, peachy fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "shoulder-cutout silk dress with bow train",
+  "clothes": "a guava-pink silk dress with a fitted, softly gathered bodice, cutouts baring both shoulders, close sleeves to the wrist and a short ruffled hem in front, a broad thunder-teal sash tied behind in a huge bow whose long train falls to the heels, sewn with small honey-gold bells, sheer pale stockings and teal heeled slippers",
+  "palette": [
+   [
+    "guava pink",
+    "#ee7f7a"
+   ],
+   [
+    "thunder teal",
+    "#1f6a75"
+   ],
+   [
+    "honey gold",
+    "#e3b04b"
+   ]
+  ],
+  "kit": "thin teal silk gloves with polished silver palms, forked lightning cracking from every clap",
+  "variant": "silver-palmed clapping gloves",
+  "work": "roguery: charms and flatters important guests as a courtier of the salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
  }
 ]

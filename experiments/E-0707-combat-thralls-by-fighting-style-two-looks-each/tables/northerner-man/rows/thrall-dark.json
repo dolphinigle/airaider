@@ -47,5 +47,54 @@
   "jobPiece": "a black cave crystal",
   "keepsake": "",
   "work": "Mage: draws stray curses out of old relics into his black crystal"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-3",
+  "name": "Nordic lord's-champion thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "An honourable Nordic champion who duels inside a ring of darkness and always keeps his given word.",
+  "personality": "honourable, dignified, truthful, disciplined, calm",
+  "expression": "a level, proud gaze with the chin held high",
+  "face": "a noble, handsome adult Nordic face with cool fair skin, high broad cheekbones, a straight high-bridged nose and a firm square chin; clear grey-blue eyes under straight dark-ash brows; long dark-ash hair in a neat high tail, a close-trimmed ash beard",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, cool fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "fluted half-plate with a half cape",
+  "clothes": "a closed half-plate of fluted, tarnished pewter steel, dented across the breastplate and shaped close to his chest and waist, the left shoulder guard missing, a short faded-white half cape frayed at its edge, padded dull-mulberry arming sleeves, fitted mulberry hose, scuffed pewter knee guards, worn grey boots",
+  "palette": [
+   [
+    "tarnished pewter",
+    "#7d8288"
+   ],
+   [
+    "faded white",
+    "#dcd8cc"
+   ],
+   [
+    "dull mulberry",
+    "#6b3a52"
+   ]
+  ],
+  "kit": "a black steel challenge gauntlet trailing dark smoke, which raises a duelling ring of darkness",
+  "variant": "black challenge gauntlet",
+  "work": "Mage: tests warding charms inside his ring of darkness and reports each result truthfully",
+  "heritage": "nordic",
+  "skin": "fair, cool",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Oathbound",
+  "before": "A lord's champion who lost a fair duel",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "black challenge gauntlet",
+  "keepsake": "a white champion's ribbon tied round the left upper arm"
  }
 ]

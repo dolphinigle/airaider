@@ -142,5 +142,41 @@
   "kit": "a moss-gold message satchel closed with two plain wax seals, and a string of fairy favour tokens, gold acorns and lilac glass beads, that burst into shimmering leaf glamour",
   "variant": "favour-token glamour",
   "work": "negotiation: brokers trade deals between merchants at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-5",
+  "name": "Wolfkin fairy-road toll keeper",
+  "archetypeFamily": "gruff grump",
+  "twist": "A cantankerous wolfkin toll keeper of the fairy road who fights with enchanted coins and lectures everyone on proper manners.",
+  "personality": "cantankerous, old-fashioned, stubborn, experienced, secretly caring",
+  "expression": "pursed lips with one brow raised in disapproval",
+  "face": "a handsome mature face with olive-brown skin, a firm square chin, a strong straight nose and full lips; sharp dark-blue eyes under thick arched brows; salt-and-pepper hair in thick, loose waves brushed back to the shoulders; dark wolf ears with silver edges",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth olive-brown skin; a heavy grey-black wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "bronze disc armour over long-sleeved mail",
+  "clothes": "old-fashioned tarnished-bronze disc armour, closed at the throat and sides, with one great round chest plate shaped to her figure and smaller discs at the shoulders, over a long-sleeved mail shirt; a pale lichen-green sash wound firmly at the waist, a full ankle-length damson wool skirt and sturdy dark leather boots",
+  "palette": [
+   [
+    "tarnished bronze",
+    "#8f7440"
+   ],
+   [
+    "damson",
+    "#5b2c4c"
+   ],
+   [
+    "pale lichen",
+    "#c3cfa0"
+   ]
+  ],
+  "kit": "a handful of large, worn fairy toll coins that raise glowing pale-green gates of light",
+  "variant": "gate-raising toll coins",
+  "work": "leadership: runs the household as steward, keeping the stores, the duties and the table manners in order"
  }
 ]

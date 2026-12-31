@@ -159,5 +159,45 @@
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Japanese storm-broom house servant",
+  "archetypeFamily": "nice guy",
+  "twist": "An overworked Japanese house servant who cannot refuse any chore and sweeps crackling lightning over enemies with his broom.",
+  "personality": "obliging, anxious, hard-working, kind",
+  "expression": "strained eager smile, worried brows, tired eyes",
+  "face": "a Japanese face with light tan skin, a strong rounded jaw, a straight nose, tired soft green eyes and thick brows drawn up in worry; a short ash-brown chin beard; short ash-brown hair neatly side-combed, with strands slipping loose over the forehead",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, light tan skin on the neck and bare forearms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "servant's robe with layered aprons",
+  "clothes": "roomy servant-teal robe crossed at the chest and falling straight to the shins, three different work aprons tied one over another at the waist, a long buttercream one, a shorter dusty-rose one and a small teal pocketed one, wide sleeves bound back with cream cord off his thick forearms, plain cloth shoes",
+  "palette": [
+   [
+    "servant teal",
+    "#2f7f86"
+   ],
+   [
+    "buttercream",
+    "#f3e3b5"
+   ],
+   [
+    "dusty rose",
+    "#d58a94"
+   ]
+  ],
+  "kit": "a long twig broom with a plain wooden handle, low waves of blue-white lightning crackling from its bristles",
+  "variant": "broom-swept lightning waves",
+  "work": "Cooking: cooks, serves and washes up in the mess hall",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
  }
 ]

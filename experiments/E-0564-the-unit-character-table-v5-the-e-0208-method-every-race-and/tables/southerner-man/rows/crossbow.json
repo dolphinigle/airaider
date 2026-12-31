@@ -159,5 +159,45 @@
   "skin": "tanned",
   "dress": "catfolk",
   "lowerGarment": "tight black wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "Tribal saw-bolt crossbow fiend",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A gleeful, unhinged Tribal crossbowman who giggles as his saw-toothed bolts fly and obeys only the captain.",
+  "personality": "unhinged, playful, cruel, unpredictable, oddly obedient",
+  "expression": "a huge manic grin, wild unblinking eyes",
+  "face": "a Tribal face, brown skin, sharp high cheekbones, a broad straight nose, a strong clean-shaven jaw, wide yellow-brown eyes with tiny pupils, a huge manic grin of white teeth, bone-white dyed twists standing up in every direction",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, brown skin with bold paint across the chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapped sleeves and fur shorts",
+  "clothes": "two long ragged blood-red cloth sleeves from shoulder to wrist, joined by black leather straps across his bare painted chest, bare hard abs, tight wolf-black fur shorts laced up the sides with toxic-violet cord, bare thighs and bare feet",
+  "palette": [
+   [
+    "blood red",
+    "#c4122f"
+   ],
+   [
+    "wolf black",
+    "#1b1a1d"
+   ],
+   [
+    "toxic violet",
+    "#9a3fe0"
+   ]
+  ],
+  "kit": "a heavy crossbow with jagged bone limbs and a hide quiver of saw-toothed bolts",
+  "variant": "jagged bone-limbed crossbow, saw-toothed bolts",
+  "work": "Intimidation: scaring unruly thralls into obedience for the thrall master",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
  }
 ]

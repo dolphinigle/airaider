@@ -147,5 +147,42 @@
   "kit": "fists wrapped in white cloth for boxing, a frayed purple ringside towel",
   "variant": "cloth-wrapped boxing",
   "work": "Intimidation: trains new fighters in the Training Pit and keeps them in line"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Elf pressure-hold wrestler",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A warm, confiding elf wrestler who makes each opponent believe that yielding was his own idea.",
+  "personality": "manipulative, perceptive, patient, reassuring, secretive",
+  "expression": "a warm, confiding smile with a steady, searching gaze",
+  "face": "dusky violet-brown skin, pointed ears, a smooth, refined adult face with a softly squared, clean-shaven jaw, a long straight nose and full lips; midnight-blue hair, short, smooth and brushed neatly to one side; pale jade eyes under low, even brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth dusky violet-brown skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-necked silk fighting suit",
+  "clothes": "a mist-blue silk fighting suit closed to the throat with small knotted black-plum buttons, fitted close to the chest, waist and thighs, long sleeves slit from shoulder to wrist and lined in black plum, a thin jade cord tied at the waist, slim ankle-tied trouser legs, flat black-plum cloth shoes",
+  "palette": [
+   [
+    "mist blue",
+    "#9fb6d9"
+   ],
+   [
+    "black plum",
+    "#3b1238"
+   ],
+   [
+    "jade",
+    "#2fa97c"
+   ]
+  ],
+  "kit": "bare hands, trained in two-finger pressure holds and smooth guiding throws",
+  "variant": "two-finger pressure holds and guiding throws",
+  "work": "Roguery: charms guests into sharing their secrets as a courtier in the Salon"
  }
 ]

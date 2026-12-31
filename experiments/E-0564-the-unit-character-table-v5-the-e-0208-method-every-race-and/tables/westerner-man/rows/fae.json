@@ -158,5 +158,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-5",
+  "name": "Roman fairy-court usher",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A sour Roman usher of the fairy court who hushes enemies with glamour and finds everything too loud.",
+  "personality": "sour, fussy, complaining, exact, dependable",
+  "expression": "a pained frown, lips pursed, one brow twitching",
+  "face": "a Roman face with fair, lined skin, a long aquiline nose, firm cheekbones, a strong clean-shaven jaw and a well-cut mouth; dark blue eyes under heavy black brows; short iron-grey hair combed flat from a high forehead",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, fair skin lined at the neck and hands",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "usher's coat with moth-wing collar",
+  "clothes": "a loose, calf-length deep mulberry wool usher's coat fastened down one side with small cloth-covered buttons, a broad verdigris collar shaped like spread moth wings lying flat over the shoulders, a pale straw silk sash tied at the waist, plain mulberry trousers, polished dark mulberry shoes",
+  "palette": [
+   [
+    "deep mulberry",
+    "#5a1f45"
+   ],
+   [
+    "verdigris",
+    "#4fae95"
+   ],
+   [
+    "pale straw",
+    "#e8dca0"
+   ]
+  ],
+  "kit": "a tall, shoulder-high usher's staff of pale wood, shedding soft verdigris glamour dust that silences all sound",
+  "variant": "usher's staff, silencing glamour dust",
+  "work": "leadership: steward who checks the household lists and keeps the staff in order",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven"
  }
 ]

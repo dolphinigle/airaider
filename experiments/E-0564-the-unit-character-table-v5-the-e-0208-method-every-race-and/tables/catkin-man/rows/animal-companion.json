@@ -147,5 +147,42 @@
   "kit": "a bristling, big-tusked boar in riveted iron head and shoulder plates, and a broad-bladed hand axe",
   "variant": "armoured boar",
   "work": "nature: turns the soil and grows root crops on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Catkin black-swan wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A dreamy, smiling catkin who wanders wherever his fierce black swan leads and forgets there is a fight.",
+  "personality": "dreamy, forgetful, sweet, carefree",
+  "expression": "a faraway smile, head in the clouds",
+  "face": "a handsome adult house cat's face with cinnamon-and-white fur, a white muzzle, full round cheeks, a small pink nose, round, soft aqua eyes, upright cinnamon ears, fluffy cinnamon hair, tousled and falling over his brow between the ears",
+  "body": "chubby",
+  "bodyText": "a chubby build, the chubby guy archetype: full round cheeks, soft thick arms, a plump chest, a thick soft waist, a soft, gently rounded belly, soft full thighs, no visible muscle; soft cinnamon fur, white furry chest and belly, a long fluffy cinnamon tail with a white tip",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knitted jumper, tight breeches",
+  "clothes": "a snug robin's-egg blue knitted wool jumper worn inside out, its raised seams showing along the shoulders and sides, stretched close over his plump chest and soft belly, a long, loose buttercup-yellow scarf around the neck, tight cocoa-brown wool breeches close on his full thighs, soft cocoa leather ankle boots",
+  "palette": [
+   [
+    "robin's-egg blue",
+    "#7fcfd0"
+   ],
+   [
+    "buttercup",
+    "#f6cf4a"
+   ],
+   [
+    "cocoa",
+    "#6e4a38"
+   ]
+  ],
+  "kit": "a large, fierce, full-grown black swan with a bright red bill and glossy ruffled wings",
+  "variant": "large grown black swan",
+  "work": "animal handling: feeds and grooms the geese, ducks and swans at the livestock barn"
  }
 ]

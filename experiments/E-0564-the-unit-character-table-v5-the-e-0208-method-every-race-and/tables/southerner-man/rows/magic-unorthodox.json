@@ -158,5 +158,45 @@
   "heritage": "beach",
   "skin": "tanned",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Mediterranean glass-eye mage",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A suspicious Mediterranean glass mage whose floating glass eyes watch every door, friend and stranger for him.",
+  "personality": "suspicious, tense, watchful, sharp-tongued, careful",
+  "expression": "a narrowed sideways look, jaw tight, never relaxed",
+  "face": "a Mediterranean face, olive skin, black chin-length hair tucked behind the ears with one uneven lock in front, pale grey sleepless eyes under low dark brows, a narrow high-bridged nose, sharp cheekbones, a lean clean-shaven jaw, a thin wry mouth",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth olive skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "quilted silk suit with padlocks",
+  "clothes": "a burnt-amber quilted silk suit fitted tight from chin to ankles, its fine diamond stitching following his chest, abs and thighs, long close sleeves to the wrist, a slanted row of small lead-grey iron padlocks fastening it from shoulder to hip, soft lead-grey ankle boots",
+  "palette": [
+   [
+    "burnt amber",
+    "#c46a12"
+   ],
+   [
+    "cobalt glass",
+    "#1746e0"
+   ],
+   [
+    "lead grey",
+    "#4a4d57"
+   ]
+  ],
+  "kit": "a loose ring of floating cobalt glass eyes, each with a pale iris, and a short iron glassblowing pipe",
+  "variant": "floating cobalt glass eyes",
+  "work": "Crafting: blowing glass bottles, lamp globes and window panes in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

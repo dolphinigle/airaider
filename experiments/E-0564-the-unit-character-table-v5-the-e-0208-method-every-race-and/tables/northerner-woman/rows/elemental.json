@@ -154,5 +154,44 @@
   "heritage": "nordic",
   "skin": "fair, freckled",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Nordic black-sand storm avenger",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A vengeful Nordic who lost her home to raiders and hunts them with black sand and storm.",
+  "personality": "vengeful, relentless, bitter, brooding",
+  "expression": "a burning glare under lowered brows, jaw set",
+  "face": "a Nordic face, a grown woman's, with pale wind-chapped skin, high angular cheekbones, a strong straight nose and a full, hard-set mouth, fierce pale green eyes under dark ash brows, long loose smoke-ash hair tangled by the wind, a heavy fringe falling beside one eye",
+  "body": "thick",
+  "bodyText": "a thick build, the thick-thighs archetype: full strong thighs, wide hips, a clear waist, a flat stomach, pale skin wind-chapped at the hands and throat",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapped hide-band tunic with leggings",
+  "clothes": "a long-sleeved tunic of overlapping black hide bands strapped tight around the body from the collar to mid-thigh, small dark iron buckles down one side, a torn blood-red wool half-cloak hanging from one shoulder, close-fitting storm-teal wool leggings, black hide boots bound with cord to the knee",
+  "palette": [
+   [
+    "black sand",
+    "#1c1b20"
+   ],
+   [
+    "blood red",
+    "#c2202c"
+   ],
+   [
+    "storm teal",
+    "#2f8a86"
+   ]
+  ],
+  "kit": "bare-handed elemental magic: a whirling stream of black sand, a lash of seawater and a howling gale",
+  "variant": "black sand, seawater, gale",
+  "work": "survival: tracks and hunts game and cures the hides for the stores",
+  "heritage": "nordic",
+  "skin": "fair, wind-chapped",
+  "dress": "northern"
  }
 ]

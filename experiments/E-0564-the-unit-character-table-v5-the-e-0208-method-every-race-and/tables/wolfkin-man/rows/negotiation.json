@@ -183,5 +183,42 @@
   "variant": "hand scales and spices",
   "work": "Negotiation: runs the market stall and sells spices at fair prices",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-6",
+  "name": "Wolfkin novice boot seller",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hard-working young wolfkin boot seller, new to trading, who takes every refusal bravely and tries again.",
+  "personality": "earnest, hopeful, hard-working, inexperienced, stubborn",
+  "expression": "bright determined eyes, slightly nervous smile",
+  "face": "a handsome young adult husky's face, lean and well proportioned, with silver-grey fur, a crisp white muzzle and white brow spots, a black nose, bright ice-blue eyes and upright grey ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; silver-grey fur with a white furry chest and stomach, a full silver-grey tail with a white underside",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, undersized market jacket",
+  "clothes": "a brand-new iris-blue wool market jacket, waist-length and too small, stretched tight over his shoulders and arms, only its top button closed so it parts over his bare furry abs; a big coral neck bow, fitted pale-lime breeches, a plain leather belt and well-polished brown boots",
+  "palette": [
+   [
+    "iris blue",
+    "#5b52d6"
+   ],
+   [
+    "coral",
+    "#f98a7a"
+   ],
+   [
+    "pale lime",
+    "#dff09a"
+   ]
+  ],
+  "kit": "a string of sample boots in different leathers, tied by their laces, and a small leather coin purse",
+  "variant": "string of sample boots, small purse",
+  "work": "Negotiation: sells boots at the market stall and learns to bargain",
+  "mark": ""
  }
 ]

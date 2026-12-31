@@ -147,5 +147,42 @@
   "variant": "giant living-ink brush",
   "work": "Lore: copies and illustrates old books in the library",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Wolfkin stained-glass shield guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, watchful wolfkin who guards his friends with floating stained-glass shields and never leaves his post.",
+  "personality": "protective, silent, watchful, selfless, steadfast",
+  "expression": "calm, unsmiling, one steady, watchful eye",
+  "face": "a rugged, handsome adult wolf's face with steel-grey fur, a pale grey muzzle, a strong straight snout and tall upright ears; a steady pale-gold right eye, the left eye scarred shut by one clean old slash; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; dense steel-grey fur with a pale grey furry chest, a heavy steel-grey tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate set with ruby glass",
+  "clothes": "closed full plate in matt lead grey, its breastplate moulded to his massive chest and narrowing at the waist, broad rounded shoulder plates set with panes of ruby glass, plated gauntlets, thigh plates and greaves; a long cobalt half-cape hanging from one shoulder to the calf; only his head and tail show",
+  "palette": [
+   [
+    "lead grey",
+    "#5b6068"
+   ],
+   [
+    "ruby glass",
+    "#b3173a"
+   ],
+   [
+    "cobalt",
+    "#2447a8"
+   ]
+  ],
+  "kit": "three floating stained-glass shields in lead frames, their ruby and cobalt panes glowing softly in plain patterns",
+  "variant": "floating stained-glass shields",
+  "work": "Doctor: keeps the night watch over the wounded in the infirmary",
+  "mark": "damaged eye: left eye scarred shut by one clean old slash"
  }
 ]

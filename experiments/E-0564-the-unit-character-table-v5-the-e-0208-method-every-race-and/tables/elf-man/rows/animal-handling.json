@@ -183,5 +183,42 @@
   "kit": "a wide long-toothed wooden yak comb and a bulging sack of combed wool",
   "variant": "yak comb, wool sack",
   "work": "Animal Handling: combs, milks and feeds the woolly yaks at the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-6",
+  "name": "Elf ferret keeper",
+  "archetypeFamily": "bad boy",
+  "twist": "A playful elf ferret keeper who pokes fun at everyone he likes and laughs hardest at himself.",
+  "personality": "teasing, playful, affectionate, cheeky, considerate",
+  "expression": "a cheeky sidelong grin, one eyebrow raised",
+  "face": "a roguishly handsome adult elf face with bronzed skin, pointed ears, mischievous green eyes, thick caramel brows, a strong straight nose, a dimple beside the mouth, light stubble over a broad jaw, sun-bleached caramel hair, shaggy and half tied in a small knot",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; smooth bronzed skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight sleeveless pocketed tunic",
+  "clothes": "a tight sleeveless tangerine wool tunic to the hip, stretched over the massive chest and abs, with rows of deep buttoned pockets down the front, long cocoa suede handling gloves to above the elbow, a soft mint scarf knotted at the neck, fitted cocoa wool trousers, sturdy cocoa ankle boots",
+  "palette": [
+   [
+    "tangerine",
+    "#ea8434"
+   ],
+   [
+    "cocoa",
+    "#54382b"
+   ],
+   [
+    "mint",
+    "#a5dcc0"
+   ]
+  ],
+  "kit": "two sleek grown ferrets and a slatted wooden carrying box with a leather strap",
+  "variant": "ferrets and carrying box",
+  "work": "Animal Handling: feeds, brushes and trains the ferrets that clear rats from the barns"
  }
 ]

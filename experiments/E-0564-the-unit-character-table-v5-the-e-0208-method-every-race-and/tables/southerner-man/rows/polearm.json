@@ -158,5 +158,45 @@
   "heritage": "indian",
   "skin": "brown",
   "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Tribal gilded-ranseur gambler",
+  "archetypeFamily": "sly rogue",
+  "twist": "A silver-haired Tribal spearman who bets on every fight and wagers his gilded ranseur with a smile.",
+  "personality": "daring, charming, restless, lucky, carefree",
+  "expression": "bright-eyed smile, thrilled by the risk",
+  "face": "a Tribal face, rich brown skin, high wide cheekbones, a broad straight nose, full smiling lips, lively amber-brown eyes with deep laugh lines, silver-grey hair in short neat twists, a clipped silver goatee on a strong jaw",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, rich brown skin over a broad bare chest and strong arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with silk wrap trousers",
+  "clothes": "bare chest under a loose scarlet silk scarf knotted at the neck, low-slung mint silk wrap trousers slit up both sides to show his strong brown legs and gathered at the ankles, a wide coin-gold sash wound around the hips, soft scarlet slippers",
+  "palette": [
+   [
+    "lucky scarlet",
+    "#e0283c"
+   ],
+   [
+    "mint",
+    "#a9dcc0"
+   ],
+   [
+    "coin gold",
+    "#f2c230"
+   ]
+  ],
+  "kit": "a gilded three-pointed ranseur on a long dark wooden shaft, and a lucky gold coin",
+  "variant": "gilded three-pointed ranseur, a lucky coin",
+  "work": "Negotiation: haggling with traders and brokering the company's deals at the market",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "catfolk"
  }
 ]

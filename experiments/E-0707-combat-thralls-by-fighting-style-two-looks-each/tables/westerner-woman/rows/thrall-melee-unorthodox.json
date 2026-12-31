@@ -92,5 +92,52 @@
   "jobPiece": "weighted chimney brush on a rope",
   "keepsake": "",
   "work": "Gladiator: swings her weighted brush in wide circles and jokes with the crowd"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-3",
+  "name": "European ship-wrecker thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A savage European ship wrecker who strikes before she thinks and swings an iron anchor at anyone near.",
+  "personality": "violent, savage, impulsive, fearless, untamed",
+  "expression": "a furious snarl with bared teeth and a wild stare",
+  "face": "a European face with wind-reddened fair skin, broad cheekbones, a strong jaw, a short straight nose and full lips; wild pale green eyes under thick copper brows; matted copper-red hair hacked unevenly at the shoulders, falling over her brow",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, wind-reddened fair skin on her bare arms and calves",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "laced sharkskin cuirass with ragged breeches",
+  "clothes": "a thick shark-grey sharkskin cuirass, gouged and salt-worn, shaped to the bust and waist and laced shut with tar-black cord down to the hip, one heavy shoulder guard still in place and the other torn away, over ragged faded-orange breeches ending in shreds below the knee, and low tar-black hide boots",
+  "palette": [
+   [
+    "shark grey",
+    "#5f7480"
+   ],
+   [
+    "faded signal orange",
+    "#c8643a"
+   ],
+   [
+    "tar black",
+    "#25211f"
+   ]
+  ],
+  "kit": "a small iron ship's anchor, rust-pitted and blunt-fluked, on a short heavy chain",
+  "variant": "ship's anchor on a chain",
+  "heritage": "european",
+  "skin": "fair, wind-reddened",
+  "dress": "western",
+  "disposition": "Violent",
+  "before": "A coastal wrecker who fought her own crew for plunder",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged dark iron collar sits round her neck, joined by a short iron chain to the iron manacle on each wrist, and a rawhide muzzle hangs pulled down under her chin, leaving her mouth free.",
+  "jobPiece": "a small iron ship's anchor on a short chain",
+  "keepsake": "",
+  "work": "Gladiator: smashes shields and barricades with her anchor while the crowd roars"
  }
 ]

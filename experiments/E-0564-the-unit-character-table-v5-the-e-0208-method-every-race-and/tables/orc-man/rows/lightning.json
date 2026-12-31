@@ -148,5 +148,42 @@
   "variant": "fingertip rings",
   "work": "Negotiation: brokers supply contracts for the company with merchants",
   "lowerGarment": "fitted cream wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Orc ball-lightning mage",
+  "archetypeFamily": "gentle giant",
+  "twist": "A shy, silent orc storm mage who guides glowing ball lightning and speaks only to trusted friends.",
+  "personality": "shy, quiet, gentle, observant, warm once trusted",
+  "expression": "a lowered gaze with a faint blush, lips just parted",
+  "face": "a broad, softly handsome adult orc face with dark moss-green skin, a rounded clean-shaven jaw, a straight wide nose, full lips, short smooth white tusks, pointed ears, pale gold eyes, and straight blue-grey hair cut to the jaw, falling over one eye",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth dark moss-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose quilted wrap robe",
+  "clothes": "a loose thunder-teal quilted wrap robe falling from his huge shoulders to the ankles, crossed over the chest and tied with a wide pale-lemon cloth sash, wide bell sleeves covering his hands, a tall, soft cloud-pink funnel collar around the neck, soft cloud-pink cloth boots",
+  "palette": [
+   [
+    "thunder teal",
+    "#1f5660"
+   ],
+   [
+    "cloud pink",
+    "#e3b9c6"
+   ],
+   [
+    "pale lemon",
+    "#f3eba0"
+   ]
+  ],
+  "kit": "a few slow, floating globes of pale-lemon ball lightning with small, soft sparks",
+  "variant": "slow, floating ball lightning",
+  "work": "Animal handling: feeds, brushes and calms the nervous horses in the stables"
  }
 ]

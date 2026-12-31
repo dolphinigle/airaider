@@ -193,5 +193,44 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "European mountain healer",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A wild, laughing European mountain healer who hates walls and rules and packs wounds with her bare hands.",
+  "personality": "wild, fearless, blunt, hearty, restless",
+  "expression": "a wide, toothy, untamed grin",
+  "face": "a European face with sun-flushed fair skin, broad high cheekbones, a short straight nose, full lips and strong untamed brows; bright green eyes; a long, tangled dark-gold mane falling past the shoulders, with thin beaded braids scattered through it",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, sun-flushed fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed linen halter with loincloth panels",
+  "clothes": "broad strips of gentian-violet linen crossed firmly over the chest and tied behind the neck as a halter, a bare midriff, long lichen-green loincloth panels front and back knotted at both hips, a russet owl-feather half-cape over one shoulder, a braided leather hip cord with bone beads, bare legs and hide ankle wraps",
+  "palette": [
+   [
+    "gentian violet",
+    "#4a3fc0"
+   ],
+   [
+    "lichen green",
+    "#c9dc3a"
+   ],
+   [
+    "owl russet",
+    "#8a4a22"
+   ]
+  ],
+  "kit": "a stoppered horn of amber pine-pitch salve and a hide pouch of clean moss dressings",
+  "variant": "pine-pitch salve horn",
+  "work": "Doctor: wound healer of the infirmary, packs deep wounds with moss and salve",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
  }
 ]

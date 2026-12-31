@@ -184,5 +184,42 @@
   "kit": "a long wooden lily rake and a round floating basket of white and pink water lilies",
   "variant": "lily rake",
   "work": "Nature: grows water lilies in the garden ponds"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Orc swaggering cherry grower",
+  "archetypeFamily": "showman",
+  "twist": "A swaggering orc cherry grower who claims every great feat as his own and slips away from danger.",
+  "personality": "boastful, charming, cowardly, vain, good-humoured",
+  "expression": "a huge, self-satisfied grin with one brow cocked",
+  "face": "a striking, roguishly handsome adult orc face with rich grass-green skin, high cheekbones, a strong straight nose, a sharp narrow jawline beard, gleaming white tusks, pointed ears, bright green eyes under thick arched brows, and mahogany hair in glossy shoulder-length ringlets",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth rich grass-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with low tight breeches",
+  "clothes": "a wide black-cherry felt hat with a curling apple-green plume, a fully bare chest and arms, tight blossom-pink breeches sitting low on the hips, a broad black-cherry leather belt with an oversized polished brass buckle, tall black-cherry boots with turned-down tops and apple-green laces",
+  "palette": [
+   [
+    "blossom pink",
+    "#f4a9c0"
+   ],
+   [
+    "black cherry",
+    "#5e0f2a"
+   ],
+   [
+    "apple green",
+    "#8fca3c"
+   ]
+  ],
+  "kit": "a three-legged wooden orchard ladder and a wicker basket brimming with dark red cherries",
+  "variant": "orchard ladder and cherry basket",
+  "work": "Nature: prunes the cherry trees and picks the ripe fruit in the orchard"
  }
 ]

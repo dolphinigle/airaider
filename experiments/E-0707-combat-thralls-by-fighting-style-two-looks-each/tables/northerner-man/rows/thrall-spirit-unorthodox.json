@@ -47,5 +47,54 @@
   "jobPiece": "haunted road shovel with pale ghosts",
   "keepsake": "a smooth moss-green pebble with a hole, on a cord round his neck",
   "work": "Priest: lays the stone path to the shrine and politely passes on what the wayside spirits say"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-3",
+  "name": "Slavic coffin-bearer thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An unbroken Slavic coffin bearer who stands firm behind a haunted oak lid and never complains.",
+  "personality": "enduring, patient, quiet, undemanding, unbreakable",
+  "expression": "tired, steady eyes and a firmly set jaw",
+  "face": "a ruggedly handsome Slavic face with weathered fair skin, wide high cheekbones, a broad straight nose and a heavy jaw; deep-set grey eyes under level brows; wheat-brown hair in one thick braid down the back; a short full wheat-brown beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, weathered fair skin under thick wheat-brown chest and body hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a high-necked, hip-length bearer's jacket of frayed dull-ochre sackcloth, closed down the front with bone-coloured cloth ties and broad across the chest, one shoulder thickly padded in violet-grey cloth for carrying, long sleeves worn thin at the elbows, loose violet-grey trousers with ragged hems, bare feet",
+  "palette": [
+   [
+    "dull ochre",
+    "#9a8447"
+   ],
+   [
+    "violet grey",
+    "#77708a"
+   ],
+   [
+    "bone",
+    "#d8cfb8"
+   ]
+  ],
+  "kit": "a haunted oak coffin lid carried as a shield, pale ghost hands around it",
+  "variant": "haunted coffin-lid shield",
+  "work": "Priest: carries the dead to the shrine and keeps a quiet watch beside them",
+  "heritage": "slavic",
+  "skin": "fair, weathered",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Enduring",
+  "before": "A coffin bearer who buried a whole plague town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough iron cuff sits round each wrist, with no chain between them.",
+  "jobPiece": "haunted oak coffin lid with pale ghost hands",
+  "keepsake": "a worn copper coin on a cord round the neck"
  }
 ]

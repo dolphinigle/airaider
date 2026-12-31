@@ -164,5 +164,46 @@
   "skin": "fair, ruddy",
   "dress": "northern",
   "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Nordic volcanic-ash elementalist",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A fearless, weary Nordic who walks into every battle first, wrapped in volcanic ash and burning stone.",
+  "personality": "fearless, weary, detached, quiet, dryly honest",
+  "expression": "an empty, calm gaze with a faint, tired smile",
+  "face": "a Nordic face with weathered fair skin, broad high cheekbones, a strong straight nose and a heavy jaw, an old pale burn from cheek to jaw on the left side; loose silver-ash hair to the shoulders, a short rough beard, deep-set faded blue eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, weathered fair skin under thick silver-ash chest and body hair",
+  "mark": "big face scar: an old pale burn from cheek to jaw",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "stone-slab cuirass with one shoulder plate",
+  "clothes": "a closed, waist-length cuirass of rough obsidian-green slabs fitted over his chest and abs, the seams between them bright sulphur yellow, one massive obsidian-green shoulder plate on the right side, both thick arms bare, loose ash-mauve wool trousers on a broad dark leather belt, heavy dark leather boots",
+  "palette": [
+   [
+    "obsidian green",
+    "#23382f"
+   ],
+   [
+    "sulphur yellow",
+    "#dccb3c"
+   ],
+   [
+    "ash mauve",
+    "#a58d96"
+   ]
+  ],
+  "kit": "a swirling wind of grey volcanic ash carrying several hot stones with glowing sulphur-yellow cracks",
+  "variant": "volcanic ash wind and hot stones",
+  "work": "Mining: breaks stone and hauls ore from the deepest, hottest tunnels of the mine",
+  "heritage": "nordic",
+  "skin": "weathered fair",
+  "dress": "northern",
+  "bodyHair": "standard"
  }
 ]

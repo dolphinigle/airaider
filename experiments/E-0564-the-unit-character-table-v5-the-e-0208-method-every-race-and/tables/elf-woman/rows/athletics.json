@@ -178,5 +178,41 @@
   "kit": "a canvas log sling filled with cut logs and a short iron stacking hook with a wooden grip",
   "variant": "log sling and hook",
   "work": "Athletics: carries and stacks cut logs at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Elf timber hewer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold elf hired hand who squares timber with an adze and does nothing without pay.",
+  "personality": "mercenary, unfeeling, efficient, blunt, detached",
+  "expression": "a flat, bored stare without any warmth",
+  "face": "a cool, sculpted adult elf face with ash-grey skin, pointed ears, long high cheekbones, a narrow straight nose, a clean jaw and unsmiling pale lips; steel-blue hair combed off the forehead into one tight low braid to the waist; near-black, heavy-lidded eyes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth ash-grey skin all over",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapped hide tunic with leggings",
+  "clothes": "a sleeveless cold-jade hide tunic with a high closed neck, strapped tight down both sides with narrow ink-violet leather straps and ending at mid-thigh, skintight ink-violet leggings, a low-slung belt hung with heavy coin-gold leather purses at both hips, ink-violet work gloves and plain flat ink-violet boots to the knee; her arms and shoulders are bare",
+  "palette": [
+   [
+    "cold jade",
+    "#4fae8c"
+   ],
+   [
+    "ink violet",
+    "#2c2350"
+   ],
+   [
+    "coin gold",
+    "#d8ae3a"
+   ]
+  ],
+  "kit": "a long-handled timber adze with a broad, curved steel blade and a smooth ash-wood shaft",
+  "variant": "long-handled timber adze",
+  "work": "Athletics: squares rough logs into straight building beams at the Work Yard"
  }
 ]

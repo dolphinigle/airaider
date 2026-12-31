@@ -42,5 +42,49 @@
   "jobPiece": "a pair of crescent-curved swords",
   "keepsake": "",
   "work": "Gladiator: races her partner to beat the most opponents in every bout"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-3",
+  "name": "Orc mercenary-captain thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A guilt-ridden orc swordswoman who wields paired blunted blades and believes she has earned every hard day.",
+  "personality": "remorseful, humble, accepting, gentle, self-punishing",
+  "expression": "lowered, sorrowful eyes, lips pressed in quiet regret",
+  "face": "a beautiful, melancholy adult orc face with muted moss-green skin, a soft oval jaw, a slim straight nose, full lips and two small, smooth tusks; pointed ears; soft grey-blue eyes under long lashes; long, loose dull-wine hair falling forward over half her face",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, muted moss-green skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow, sleeveless knee-length sheath of soot-brown blanket wool, cut close over bust, waist and hips, its long seams closed with coarse white stitches, split at one hip to show the thigh, the armholes and hem frayed, a round neckline, bare arms, bare feet",
+  "palette": [
+   [
+    "soot brown",
+    "#55473d"
+   ],
+   [
+    "coarse white",
+    "#d8d0bf"
+   ],
+   [
+    "tarnished silver",
+    "#8f9296"
+   ]
+  ],
+  "kit": "a matched pair of short, straight broadswords with dull grey blades, their edges filed blunt",
+  "variant": "paired blunted broadswords",
+  "disposition": "Repentant",
+  "before": "A mercenary captain who burned a surrendered village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is tied round her waist, with a small carved wooden tag hanging at one side.",
+  "jobPiece": "a pair of blunted short broadswords",
+  "keepsake": "a tarnished silver captain's brooch",
+  "work": "Gladiator: fights without wounding anyone and helps each beaten opponent back up"
  }
 ]

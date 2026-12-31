@@ -232,5 +232,44 @@
   "heritage": "desert",
   "skin": "tanned",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-7",
+  "name": "Beach islander poison doctor",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive Beach poison doctor who cures any venom and gets whatever she wants with one slow smile.",
+  "personality": "seductive, dangerous, confident, calculating, elegant",
+  "expression": "a slow half-smile, inviting heavy-lidded eyes",
+  "face": "a Beach islander face with Polynesian features, smooth brown skin, high wide cheekbones, a softly rounded nose, full wine-dark lips, heavy-lidded green-hazel eyes under finely arched brows, wine-black hair in long glossy waves swept low over one eye",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth brown bare shoulders and collarbones",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "strapless corset with high-front bustled skirt",
+  "clothes": "a strapless venom-green satin corset bodice laced up the back, a pearly black silk skirt gathered into a bustle behind and raised high in front over dark stockings, long smoky-mauve satin gloves past the elbow, a narrow black leather belt of small glass phials, black heeled ankle boots",
+  "palette": [
+   [
+    "venom green",
+    "#7fbf4d"
+   ],
+   [
+    "black pearl",
+    "#26242b"
+   ],
+   [
+    "smoky mauve",
+    "#a987a3"
+   ]
+  ],
+  "kit": "a belt of small glass antidote phials and a slim silver dropper",
+  "variant": "antidote phials and silver dropper",
+  "work": "Doctor: mixes antidotes and treats bites, stings and poisonings in the infirmary",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "western"
  }
 ]

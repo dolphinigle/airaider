@@ -178,5 +178,41 @@
   "kit": "a short lantern pole, a coil of climbing rope with an iron hook, a roll of trap tools and a bulging treasure sack",
   "variant": "lantern pole and climbing rope",
   "work": "Survival: climbs into the caves and ruins beyond the camp and brings back rare herbs, hides and buried finds"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "Elf viper catcher",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose elf snake catcher who proclaims herself the coming dark empress and handles every viper gently.",
+  "personality": "grandiose, theatrical, villainous, harmless, soft-hearted",
+  "expression": "a wicked, triumphant grin with a lifted chin",
+  "face": "a regal adult elf face with pale violet-grey skin, pointed ears, steep high cheekbones, a slim arched nose and full dark-plum lips; straight white hair to the hips with black ends and a blunt fringe; gleaming crimson eyes under thin black brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth pale violet-grey skin all over",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "costume",
+  "clothingSubtype": "dark empress cape and sheath dress",
+  "clothes": "a sweeping overlord-black cape with a stiff high collar and a venom-violet lining, a short blood-orange leather sheath dress stamped with snakescales and fitted close from bust to upper thigh, long venom-violet gloves above the elbow, thigh-high black leather boots and a slim black circlet with two short curved horns",
+  "palette": [
+   [
+    "overlord black",
+    "#1b1720"
+   ],
+   [
+    "venom violet",
+    "#7a35b8"
+   ],
+   [
+    "blood orange",
+    "#d9431e"
+   ]
+  ],
+  "kit": "a shoulder-high forked snake-catching staff and a lidded wicker snake basket with a violet-banded viper peering out",
+  "variant": "forked snake-catching staff",
+  "work": "Survival: catches wild vipers and milks their venom for the camp's medicines"
  }
 ]

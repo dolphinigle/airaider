@@ -147,5 +147,42 @@
   "kit": "one great mace with a rough grey stone head bound in iron bands, a thick wooden haft and a turquoise-dyed leather grip",
   "variant": "stone-headed mace",
   "work": "survival: hunter who brings in big game and cures the hides at the hunting lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-5",
+  "name": "Orc war-hammer fighter",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly, talkative orc war-hammer fighter who blushes and loses every word when somebody praises him.",
+  "personality": "friendly, chatty, modest, easily embarrassed, dependable",
+  "expression": "bashful half-smile, eyes darting away, deep blush",
+  "face": "light olive-green skin flushed over the cheeks and pointed ears, a handsome adult face with a strong clean-shaven jaw, a straight nose and full lips, neat medium ivory tusks, grey-green eyes under soft auburn brows, dark auburn hair in a short low tail",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth light olive-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug felt jerkin and breeches",
+  "clothes": "a snug waist-length cornflower-blue felt jerkin buttoned shut and shaped to his huge chest and abs, short tight sleeves gripping his upper arms, a tall apricot collar reaching his blushing jaw, forearms bare, a plain dark leather belt, close-fitting bottle-green breeches, bottle-green knee boots",
+  "palette": [
+   [
+    "cornflower",
+    "#4f7fe0"
+   ],
+   [
+    "apricot",
+    "#f9b36b"
+   ],
+   [
+    "bottle green",
+    "#123f2c"
+   ]
+  ],
+  "kit": "a one-handed war hammer with a flat steel face, a curved back beak and an apricot-wrapped grip",
+  "variant": "one-handed beaked war hammer",
+  "work": "negotiation: trader who chats with customers and sells the company's goods at fair prices"
  }
 ]

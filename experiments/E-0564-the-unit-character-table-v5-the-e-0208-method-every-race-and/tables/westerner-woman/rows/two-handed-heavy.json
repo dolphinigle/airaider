@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-5",
+  "name": "European great-axe gentlewoman",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A snobbish European gentlewoman who judges everyone's breeding at a glance and swings a silver-inlaid great axe.",
+  "personality": "snobbish, critical, refined, vain, secretly insecure",
+  "expression": "nose lifted, one brow disdainfully raised",
+  "face": "a European face with powdered fair skin, a slender heart shape, a slim arched nose, high smooth cheekbones and a small full rose mouth; cool hazel eyes under fine arched brows; chestnut hair in a tall updo pinned with pearls",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth powdered fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded court coat with tight breeches",
+  "clothes": "a puce velvet court coat moulded close from shoulder to waist and fastened with old-gold buttons, cut away at the hips over skintight pale mint breeches, white stockings gartered below the knee, a crisp pale mint ruff at the throat, fitted old-gold gloves and heeled puce court shoes with gold buckles",
+  "palette": [
+   [
+    "puce",
+    "#8e3f5c"
+   ],
+   [
+    "pale mint",
+    "#bfeee0"
+   ],
+   [
+    "old gold",
+    "#c79a2e"
+   ]
+  ],
+  "kit": "a two-handed parade great axe with a broad crescent blade inlaid with silver scrollwork and a dark haft",
+  "variant": "silver-inlaid parade great axe",
+  "work": "lore: scribe, keeps the records of noble families and corrects their pedigrees",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

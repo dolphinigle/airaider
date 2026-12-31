@@ -193,5 +193,44 @@
   "heritage": "japanese",
   "skin": "light tan",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-6",
+  "name": "Chinese pack-donkey keeper",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cynical Chinese former dragoon who tends the army's pack donkeys and trusts them more than people.",
+  "personality": "cynical, disillusioned, dry, dependable, guarded",
+  "expression": "sour half-smile, one doubting raised eyebrow",
+  "face": "a Chinese face, a grown woman's, with tanned skin, an angular shape, lean cheeks, a narrow straight nose and a wry, well-cut mouth; tired, narrow dark brown eyes under sharply arched brows; straight black hair, short and tousled, with longer strands falling along the cheeks",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, tanned skin, a straight cavalry back and firm rider's legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "half-open dragoon's jacket with tight breeches",
+  "clothes": "a waist-length drab-mustard wool dragoon's jacket with the collar turned down, plain brass buttons and cocoa cuffs, half unbuttoned over a brick-pink cotton shirt open at the throat, tight cocoa-brown riding breeches, a plain leather belt and scuffed knee-high cocoa riding boots",
+  "palette": [
+   [
+    "drab mustard",
+    "#a8893f"
+   ],
+   [
+    "cocoa brown",
+    "#4b342b"
+   ],
+   [
+    "brick pink",
+    "#b9665a"
+   ]
+  ],
+  "kit": "a short wooden hay fork and a rope donkey halter; coiled leather pack straps over one shoulder",
+  "variant": "wooden hay fork, donkey halter and pack straps",
+  "work": "Animal Handling: feeds, brushes and harnesses the army's pack donkeys",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "western"
  }
 ]

@@ -86,5 +86,49 @@
   "jobPiece": "floating hearts of crimson light",
   "keepsake": "",
   "work": "Mage: fills small glass charms with warm, glowing hearts of crimson light"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-3",
+  "name": "Dragonkin mountain-rebel thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A defiant dragonkin mountain rebel who fights with thorned crimson light and glares at everyone who commands her.",
+  "personality": "defiant, proud, angry, stubborn, brave",
+  "expression": "a hard glare with one fang bared and the chin raised",
+  "face": "a striking adult face with clear deep brown skin, sharp cheekbones, full lips and a small fang; red-orange eyes with slit pupils; bright white hair in a rough, jaw-length shag swept off the brow; matt iron-grey horns raked straight back, one tip snapped",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; clear deep brown skin, a heavy iron-grey dragon tail covered in scales, thick at the base, with a row of short spikes",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced wool sheath dress with hose",
+  "clothes": "a close-fitting sheath of scuffed, faded-ochre wool jersey to mid-thigh, laced down one side with washed brick-red cord, its long sleeves worn thin at the elbows and one shoulder torn bare; snug, darned hose of dull violet-black wool and flat, battered brick-red ankle boots",
+  "palette": [
+   [
+    "faded ochre",
+    "#b08a3e"
+   ],
+   [
+    "dull violet-black",
+    "#3a3342"
+   ],
+   [
+    "washed brick red",
+    "#96493f"
+   ]
+  ],
+  "kit": "long, thorned vines of glowing crimson light rising from her open palm",
+  "variant": "thorned crimson vines",
+  "disposition": "Defiant",
+  "before": "A mountain guide who led raids to free captives",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, an iron cuff is locked on each wrist, and a hinged iron collar with a short broken chain sits round her neck.",
+  "jobPiece": "thorned vines of crimson light",
+  "keepsake": "",
+  "work": "Mage: grows thorned vines of crimson light to seal the tower's storeroom doors, scowling throughout"
  }
 ]

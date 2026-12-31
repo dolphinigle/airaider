@@ -238,5 +238,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-7",
+  "name": "European storm captain",
+  "archetypeFamily": "showman",
+  "twist": "A reckless European storm captain who trains recruits on the highest walls and always climbs first, laughing.",
+  "personality": "thrill-seeking, fearless, restless, exuberant, inspiring",
+  "expression": "wild delighted grin, wide exhilarated eyes",
+  "face": "a dashing European face with fair, wind-flushed skin, a bold straight nose, high cheekbones and a strong square jaw under light chestnut stubble; a windswept shoulder-length mane of chestnut hair swept back from the brow; bright blue-green eyes under arched brows",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; fair skin, wind-flushed at the neck",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "painted steel half-plate, short cape",
+  "clothes": "closed bright steel half-plate shaped to his huge chest and narrowing at the waist, one broad signal-yellow band painted diagonally across the breastplate, rounded steel shoulder and upper-arm plates, a short raspberry cape to the small of the back, fitted raspberry breeches, snug brown leather climbing gloves, soft-soled brown knee boots",
+  "palette": [
+   [
+    "signal yellow",
+    "#ffd21f"
+   ],
+   [
+    "raspberry",
+    "#b3265a"
+   ],
+   [
+    "bright steel",
+    "#b8bec6"
+   ]
+  ],
+  "kit": "a three-hooked iron grapnel on a long coil of climbing rope, and a brass whistle on a cord",
+  "variant": "grapnel, climbing rope and brass whistle",
+  "work": "Leadership: drill trainer, teaching recruits to climb ropes and ladders in the drill yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

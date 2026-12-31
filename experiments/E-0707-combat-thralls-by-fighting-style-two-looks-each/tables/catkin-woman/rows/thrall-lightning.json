@@ -42,5 +42,49 @@
   "jobPiece": "two dark lodestones",
   "keepsake": "",
   "work": "Mage: charges copper warding rods with small, steady sparks from her lodestones"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Catkin royal-spy thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A flirtatious catkin spy who fights with lightning from her silver pipe and playfully charms every guard.",
+  "personality": "charming, flirtatious, playful, quick-witted, always planning",
+  "expression": "half-lidded eyes and a slow, knowing smile",
+  "face": "a glamorous adult face with caramel skin, a softly squared jaw, a small rounded nose and full, curving lips; half-lidded warm green eyes with slit pupils; honey-gold hair in long loose waves falling over one eye; leopard-spotted cat ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth caramel skin on her bare shoulders, arms and midriff; a long leopard-spotted tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "boned bandeau with a short wrap skirt",
+  "clothes": "a faded cyan satin bandeau, boned and lined, with a dull gold edge worn thin; a short, lined wrap skirt in the same satin, slung low on the hips and trimmed with sparse dull-gold fringe; sagging soft-black stockings with small ladders and scuffed black cloth slippers; shoulders, arms and midriff bare",
+  "palette": [
+   [
+    "faded cyan",
+    "#5fa9b3"
+   ],
+   [
+    "dull gold",
+    "#b8964a"
+   ],
+   [
+    "soft black",
+    "#2c2a30"
+   ]
+  ],
+  "kit": "a long silver pipe breathing small dark thunderclouds, with thin lightning curling through them",
+  "variant": "silver thundercloud pipe",
+  "disposition": "Charmer",
+  "before": "A royal spy who charmed secrets out of generals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin silk cord is tied in a bow round her left wrist.",
+  "jobPiece": "a long silver pipe",
+  "keepsake": "",
+  "work": "Mage: fills glass jars with small thunderclouds from her pipe while sweetly questioning the other mages"
  }
 ]

@@ -154,5 +154,44 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "European pot-lid buckler freeloader",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A cosy, shameless European who eats at everyone's table and repays them by blocking blows with a pot-lid buckler.",
+  "personality": "freeloading, friendly, lazy, shameless, good-natured",
+  "expression": "sleepy, hungry, disarming smile",
+  "face": "a European face with rosy fair skin, a round shape, full dimpled cheeks, a short button nose and soft wide lips; warm brown eyes with heavy, drowsy lids; tousled light brown hair in a half-fallen topknot, loose locks around the cheeks and neck",
+  "body": "plump",
+  "bodyText": "a chubby build, the chubby innkeeper archetype: full round cheeks, soft plump arms, a full bust, a thick soft waist, wide hips, full thighs, little visible muscle, rosy fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "borrowed boiled-leather cuirass, let-out side lacing",
+  "clothes": "a borrowed duck-teal boiled-leather cuirass shaped over the bust and closed in front, its side lacing let out wide over a plum linen shirt with loose, full sleeves, a pumpkin neckerchief knotted at the throat, a broad brown belt, snug plum wool breeches and soft brown boots turned down at the calf",
+  "palette": [
+   [
+    "duck teal",
+    "#3f9fa0"
+   ],
+   [
+    "plum",
+    "#6a2b5e"
+   ],
+   [
+    "pumpkin",
+    "#d9702b"
+   ]
+  ],
+  "kit": "a knobbed oak cudgel and a round buckler made from a dented iron pot lid",
+  "variant": "oak cudgel and pot-lid buckler",
+  "work": "cooking: tastes the stews and ladles out supper in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]
