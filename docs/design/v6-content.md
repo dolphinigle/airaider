@@ -400,15 +400,15 @@ It runs on the result of all layers, in seconds, and names file, line and row. *
 
 ## 7. Missing or contradictory today
 
-Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B36, B37, B39, B41, C1, C2, C28, C46. **Below only what no list has.**
+Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B36, B37, B39, B41, C1, C2, C28. **Below only what no list has.**
 
 | | What | Who | How big |
 |---|---|---|---|
 | 1 | *Done 31 December 2026:* the epithet names of Protector, Snitch and Still in charge (E-0714) | | |
 | 2 | **The conditions of 86 epithets and 171 goal steps,** and when each goal unlocks and appears: only sentences today | the implementor, with Epithets and Records | by hand, from the sentences |
 | 3 | **369 queued events and 747 small news have no conditions.** What brings them is only in `row` and `thing` ("Orc Horde / recruit20", "Wolfkin Tribes + Orc Horde + trade war", "5★") | the implementor: a list `row` → fact, 47 kinds of row (43 of them small news) | converter 10 |
-| 4 | **29 events name goods that are gone:** wands, fine wands, winterwear (e0345, e1047, e1151, e1471, e1993, e2082 …) | the writer of the events | 29 rows: another good, the text with it |
-| 5 | **Needs of the wrong side,** and other odd words: the last three rows of the table in part 3 | the writer of the events | 10 rows |
+| 4 | *Not mended, minor (point 4063): the import leaves such an event out (Claude's).* **29 events name goods that are gone:** wands, fine wands, winterwear (e0345, e1047, e1151, e1471, e1993, e2082 …) | the writer of the events | 29 rows: another good, the text with it |
+| 5 | *The same (point 4063).* **Needs of the wrong side,** and other odd words: the last three rows of the table in part 3 | the writer of the events | 10 rows |
 | 6 | **Five "must" events have a captive in the cast** (e0059, e1045, e2496, e3853, e5104: a captive runs away), though Events.md says "No captive" | Events.md | the cast allows `captive`, for escapes only |
 | 7 | **Goal p4** can't be finished before prestige tiers 22 to 25 exist | nobody: "A great name" stays as it is; its last steps can't be reached at Early Access (3845) | the check lets this one pass by name |
 | 8 | **Goal n2,** "Store enough food before winter": enough is nowhere measured | [Records.md](v6-modules/Records.md) | one number |

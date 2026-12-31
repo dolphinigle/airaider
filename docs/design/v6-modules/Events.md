@@ -255,6 +255,8 @@ Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopen
 
 ## 12. Doesn't fit yet
 
+**The texts are not mended: "minor event. ignore." (the designer, 4063).** *Claude's:* so the import leaves out what can't happen or gives nothing (1, and the goods and needs that are gone: [v6-content.md](../v6-content.md) part 7, 4 and 5), about 45 of the more than 7,000 events; the numbers of 2 and 3 are set when Needs and the balance are built.
+
 1. **"On a loan" can't be true when events come** (5 rows). Loans end with the old week, and the new week's aren't given yet. *Smallest mend:* these five ask who was lent out in the week that ended, and Work keeps last week's `Duty` rows one week longer.
 2. **"High spirits" has no measure** (6 rows). No source says from which Morale or Terror on. *Smallest mend:* one number in Needs, set with the texts of those events.
 3. **"This week's quest has stronger foes and pays more" has no size** (8 rows): rule 12 has none, and no source either. To be set at the balancing.
