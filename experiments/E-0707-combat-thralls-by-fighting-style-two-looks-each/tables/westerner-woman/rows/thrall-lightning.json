@@ -92,5 +92,52 @@
   "restraint": "A plain, rough dark iron ring sits round each ankle, the two not joined.",
   "jobPiece": "lightning-charged copper nails",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Roman hoop-maker thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hopeful Roman hoop maker who sings through hard nights and spins lightning round a great copper hoop.",
+  "personality": "cheerful, resilient, warm, brave, privately tired",
+  "expression": "a bright singing smile under slightly tired eyes",
+  "face": "a Roman face with warm fair skin, a high-bridged nose, dimpled cheeks and a wide, generous adult mouth; shining hazel eyes, slightly tired at the corners; springy dark brown curls piled up in a melon headscarf, loose at the temples",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, warm fair skin on her throat and capable hands",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long striped knitted coat over a loose wool dress",
+  "clothes": "a long, loose knitted wool coat to the calf in uneven stripes of faded melon and washed teal, worn open, with wide sleeves and darned elbows, over a roomy soft-cream wool dress with a round neck and a mended hem, a faded melon headscarf knotted round her hair, and worn brown hide ankle boots",
+  "palette": [
+   [
+    "faded melon",
+    "#e39a78"
+   ],
+   [
+    "washed teal",
+    "#5e9a98"
+   ],
+   [
+    "soft cream",
+    "#efe4c8"
+   ]
+  ],
+  "kit": "a great copper hoop, wider than her shoulders, ringed all the way round with crackling blue-white lightning",
+  "variant": "great copper hoop",
+  "heritage": "roman",
+  "skin": "fair, warm",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A barrel-hoop maker who sang at every village harvest",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a great copper hoop",
+  "keepsake": "a robin-blue ribbon tied round one wrist",
+  "work": "Mage: spins captured lightning round copper hoops to power the tower's lamps, singing as she works"
  }
 ]

@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Roman gloved officer",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A cold, proud Roman officer who keeps everyone at arm's length and ends fights with one gloved backhand.",
+  "personality": "cold, proud, distant, controlled, exacting",
+  "expression": "an icy, level stare with unsmiling closed lips",
+  "face": "a Roman face with cool ivory skin, a long elegant oval shape, a fine high-bridged nose, sharp cheekbones and finely cut pale rose lips; pale grey eyes under level black brows; straight black hair, centre-parted, in a sleek low tail",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; cool ivory skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "high-collared officer's coat",
+  "clothes": "a spotless frost-lavender wool officer's coat, cut close at the waist and buttoned to a high collar, its skirts falling to the knee, with dark aubergine facings, cuffs and shoulder straps; long glacier-cyan leather gloves to the elbow, narrow dark aubergine breeches and polished black knee boots",
+  "palette": [
+   [
+    "frost lavender",
+    "#c9c6ea"
+   ],
+   [
+    "dark aubergine",
+    "#3a1640"
+   ],
+   [
+    "glacier cyan",
+    "#58c4dc"
+   ]
+  ],
+  "kit": "no weapon, only long glacier-cyan leather gloves with firmly stitched knuckles",
+  "variant": "gloved backhands and exact parries",
+  "work": "leadership: drills the new recruits and inspects their ranks, boots and buttons",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

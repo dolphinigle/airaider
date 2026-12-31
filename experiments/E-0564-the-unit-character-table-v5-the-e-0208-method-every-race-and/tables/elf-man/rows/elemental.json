@@ -146,5 +146,42 @@
   "kit": "a small raincloud, a curl of breeze, a little flame and a few floating stones",
   "variant": "raincloud and four elements",
   "work": "Nature: waters and tends the vegetable beds on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Elf gaming-wheel elementalist",
+  "archetypeFamily": "free spirit",
+  "twist": "A thrill-hungry elf mage who stakes everything on one spin and fights with water or stone.",
+  "personality": "reckless, thrill-loving, carefree, charming, cheerful in defeat",
+  "expression": "a breathless, daring grin with wide, glittering eyes",
+  "face": "a striking, fine-boned adult elf face with deep brown skin, pointed ears, high cheekbones, a slim straight nose, a sharp clean jaw and full lips; vivid emerald eyes under sleek arched brows; white-blond hair in tousled, jaw-length loose waves, clean-shaven",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, deep brown skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece velvet suit, laced bare back",
+  "clothes": "a one-piece persimmon velvet suit cut close from neck to ankle, with a high collar and long legs, the back left bare to the waist and laced across with pale silver cord, a single long bright-emerald glove reaching above one elbow, slim persimmon velvet ankle boots",
+  "palette": [
+   [
+    "persimmon",
+    "#e2572b"
+   ],
+   [
+    "pale silver",
+    "#cdd3d8"
+   ],
+   [
+    "bright emerald",
+    "#12a05a"
+   ]
+  ],
+  "kit": "a small painted gaming wheel, with whirling rings of water and stone",
+  "variant": "gaming wheel, water and stone rings",
+  "work": "Artistry: performs juggling and spinning-wheel tricks for the evening crowd"
  }
 ]

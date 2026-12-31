@@ -200,5 +200,45 @@
   "skin": "brown",
   "dress": "orcish",
   "lowerGarment": "tight ember-red quilted wool breeches to mid-calf"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-6",
+  "name": "Beach Islander melon-flower fruit carver",
+  "archetypeFamily": "gentle giant",
+  "twist": "A tongue-tied Beach fruit carver who cuts melons into flowers and blushes whenever anyone speaks to him.",
+  "personality": "shy, quiet, tender, observant, loyal",
+  "expression": "deep blush, glancing sideways, lips pressed shut",
+  "face": "a Beach Islander face, warm brown skin, long straight black hair falling like a curtain over one side of his face, a short soft black beard, downcast dark hazel eyes under thick gentle brows, high round cheekbones, full lips",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, warm brown skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose tall-collared pullover smock",
+  "clothes": "a loose hip-length melon-peach cotton pullover smock with full sleeves gathered at the wrists, its tall floppy collar hiding his chin, a melon-leaf-green linen apron tied at the waist over it, wide blueberry trousers falling straight to the ankle, plain woven sandals",
+  "palette": [
+   [
+    "melon peach",
+    "#f3b8a2"
+   ],
+   [
+    "blueberry",
+    "#3a3f78"
+   ],
+   [
+    "melon-leaf green",
+    "#6f8a3c"
+   ]
+  ],
+  "kit": "a small curved fruit knife and ripe melons carved into open flowers",
+  "variant": "curved fruit knife",
+  "work": "Cooking: carves fruit and dresses the platters for the mess hall",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

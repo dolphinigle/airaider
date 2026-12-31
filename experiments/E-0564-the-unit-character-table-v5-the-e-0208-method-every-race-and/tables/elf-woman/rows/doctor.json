@@ -178,5 +178,41 @@
   "kit": "a small gilded wooden medicine chest with brass corner caps, a carrying handle and a plain carved leaf emblem on the lid, filled with stoppered glass vials and rolled linen",
   "variant": "gilded medicine chest",
   "work": "Doctor: tends the wounded in the infirmary and doses them with medicines"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Elf tipsy brandy doctor",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A merry, tipsy elf doctor who treats every ailment with herb brandy and always pours herself one too.",
+  "personality": "boozy, sociable, easy-going, generous, careless",
+  "expression": "a tipsy, rosy grin with half-closed eyes",
+  "face": "a pretty, full-lipped adult elf face with pointed ears, fair skin flushed across the nose and cheeks, a softly rounded jaw and a short, slightly upturned nose; grape-purple curls in a slipping side bun, with loose ringlets at the neck; sleepy amber eyes with heavy lashes",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, fair skin with a warm flush on her bare shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder coat over laced bodice",
+  "clothes": "a rumpled pistachio linen physician's coat, knee-length and unbuttoned, sliding off both shoulders with its sleeves pushed up to the elbows; under it a low-cut plum-purple bodice laced firmly up the front and a short brandy-orange wool skirt to mid-thigh, a loose plum-purple belt with a small pouch, plum-purple stockings and worn brown buckled shoes",
+  "palette": [
+   [
+    "pistachio",
+    "#c6e39a"
+   ],
+   [
+    "plum purple",
+    "#7a2fa0"
+   ],
+   [
+    "brandy orange",
+    "#e0701c"
+   ]
+  ],
+  "kit": "a round-bellied glass bottle of amber herb brandy with sprigs steeping inside, and a small pewter medicine cup",
+  "variant": "herb brandy, medicine cup",
+  "work": "Doctor: steeps herb brandies for the infirmary and pours the patients their doses"
  }
 ]

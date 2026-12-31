@@ -92,5 +92,52 @@
   "restraint": "A single thin red cord is tied round her left wrist.",
   "jobPiece": "a slim crescent-bladed halberd",
   "keepsake": "a silver anklet with a tiny fan-shaped charm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Desert guard-captain thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An honourable Desert guard captain who fights with a broad partisan and always keeps her given word.",
+  "personality": "honourable, disciplined, truthful, dignified, dutiful",
+  "expression": "clear direct gaze, calm closed lips, head high",
+  "face": "a Desert face, warm brown skin, deep chestnut hair in one thick smooth rope twist over the shoulder, clear green eyes under straight dark brows, a proud arched nose, high rounded cheekbones, firm full lips, a clean-cut jaw",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, warm brown skin on smooth, firm bare arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless surcoat cut from a dull-emerald horse blanket, laced close down the front from its upright collar to the hip with camel-cream cord, its frayed split skirts falling to the knee over camel-cream trousers bound snug to the calves with cloth strips, worn flat hide boots",
+  "palette": [
+   [
+    "dull emerald",
+    "#3f6b55"
+   ],
+   [
+    "camel cream",
+    "#d8c3a0"
+   ],
+   [
+    "faded garnet",
+    "#8c4248"
+   ]
+  ],
+  "kit": "a head-high, broad-bladed partisan with a faded garnet tassel below the blade",
+  "variant": "broad-bladed partisan",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Oathbound",
+  "before": "A desert emir's guard captain who yielded in single combat",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a broad-bladed partisan",
+  "keepsake": "a faded garnet company armband round her upper arm",
+  "work": "Gladiator: salutes each rival, fights strictly by the rules and spares all who yield"
  }
 ]

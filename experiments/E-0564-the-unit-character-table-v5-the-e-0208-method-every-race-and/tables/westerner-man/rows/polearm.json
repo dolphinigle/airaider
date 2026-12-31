@@ -158,5 +158,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "European court halberdier",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smooth European court halberdier who praises every commander, agrees with everything and hides his fear beautifully.",
+  "personality": "flattering, eager to please, smooth, cowardly, attentive",
+  "expression": "a bright, admiring smile with slightly anxious eyes",
+  "face": "a handsome European face with fair, rosy skin, glossy chestnut hair curled to the chin, a small pointed chestnut beard under a neat moustache, warm blue eyes with long lashes, a slim straight nose, high cheekbones and finely arched brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "buttoned court guard's coat",
+  "clothes": "a royal-violet wool court guard's coat, buttoned from throat to waist and tailored close over the chest, short flared skirts at the hip, puffed upper sleeves slashed with marigold silk, a broad cream lace collar and lace cuffs, fitted violet breeches, cream stockings with marigold garters, polished black buckled shoes",
+  "palette": [
+   [
+    "royal violet",
+    "#5b3a9e"
+   ],
+   [
+    "marigold",
+    "#f0a52b"
+   ],
+   [
+    "lace cream",
+    "#f6ecd6"
+   ]
+  ],
+  "kit": "a court spontoon with an engraved, gilded leaf-shaped blade, small curled side lugs and a dark polished shaft",
+  "variant": "engraved gilded court spontoon",
+  "work": "Roguery: courtier who charms noble guests with compliments and pleasant talk in the Salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

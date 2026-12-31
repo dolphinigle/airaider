@@ -86,5 +86,49 @@
   "jobPiece": "a grown crocodile",
   "keepsake": "",
   "work": "Priest: guards the offering table in silence, her crocodile lying before the altar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-3",
+  "name": "Dragonkin funeral-mourner thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A dramatic dragonkin mourner who laments her captivity aloud and fights beside her great black-maned lion.",
+  "personality": "dramatic, eloquent, vain, passionate, easily hurt",
+  "expression": "tear-bright eyes with raised brows and trembling lips",
+  "face": "a refined, beautiful adult face with clear porcelain skin, a narrow high-bridged nose and soft, curved lips; pale aqua eyes with slit pupils; jet-black hair with wine-red ends in high, loose coils, long tendrils round the face; slim polished black horns curving up and back",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; clear porcelain skin, a heavy dark violet dragon tail covered in scales, thick at the base, with a tall crest along the top",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered gown with open back and slit skirt",
+  "clothes": "a faded violet-black funeral gown of worn crape, fitted to the waist, with bare shoulders, a straight firm neckline and an open back; torn, trailing lace sleeves tied at the upper arms with washed-crimson ribbon; a long skirt with a frayed hem, slit to mid-thigh, and a tarnished-silver sash",
+  "palette": [
+   [
+    "faded violet-black",
+    "#43364d"
+   ],
+   [
+    "tarnished silver",
+    "#a7a4a0"
+   ],
+   [
+    "washed crimson",
+    "#9c4648"
+   ]
+  ],
+  "kit": "a large grown lion with a tawny coat, a thick black mane and a plain rope collar",
+  "variant": "grown black-maned lion",
+  "disposition": "Dramatic",
+  "before": "A hired mourner who wept beautifully at noble funerals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits round her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a grown black-maned lion",
+  "keepsake": "",
+  "work": "Priest: leads the funeral songs at the shrine and lights candles for the dead"
  }
 ]

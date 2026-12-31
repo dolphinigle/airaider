@@ -184,5 +184,42 @@
   "kit": "a long, thick sail needle with waxed red twine, a leather sailmaker's palm guard, and a roll of torn canvas",
   "variant": "sail needle and palm",
   "work": "Tailoring: sews and patches sails, tents and wagon covers for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-6",
+  "name": "Elf uniform tailor",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "An unsentimental elf uniform tailor who strips coats from the fallen and cuts them down for the living.",
+  "personality": "cold, efficient, unsentimental, decisive, calm",
+  "expression": "a flat, measuring stare, mouth unmoving",
+  "face": "a severe, strikingly handsome adult elf face with cool dark brown skin, pointed ears, steel-blue eyes under low level brows, broad cheekbones, a straight broad-bridged nose, full firm lips, a square clean-shaven jaw, gunmetal-grey hair cropped at the sides, flat and straight on top",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; smooth cool dark brown skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close tunic pieced from army coats",
+  "clothes": "a close hip-length wool tunic pieced from salvaged cavalry-blue, brick-rust and dull khaki army coats in large clean panels, one exact seam running straight down the front, shaped tight to the chest and narrow waist, a low stand collar, long fitted sleeves, slim khaki army trousers, plain dark boots",
+  "palette": [
+   [
+    "cavalry blue",
+    "#5f86b8"
+   ],
+   [
+    "brick rust",
+    "#a8452c"
+   ],
+   [
+    "dull khaki",
+    "#9c9468"
+   ]
+  ],
+  "kit": "a small hooked steel seam knife in one hand and a flat piece of white tailor's chalk in the other",
+  "variant": "hooked seam knife, chalk",
+  "work": "Tailoring: unpicks salvaged army coats and recuts them as uniforms for the company"
  }
 ]

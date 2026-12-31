@@ -86,5 +86,49 @@
   "jobPiece": "a ring of floating ghost candles",
   "keepsake": "",
   "work": "Priest: lights a candle for each mourner's dead and passes on only true messages"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-3",
+  "name": "Wolfkin clan-speaker thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave wolfkin clan speaker who steps forward for every captive with her ancestors' ghost wolves beside her.",
+  "personality": "protective, brave, outspoken, self-sacrificing, warm",
+  "expression": "a steady, challenging look with her chin raised",
+  "face": "a striking, broad-boned adult face with deep brown skin, high full cheekbones, a strong straight nose and wide, generous lips; bright amber eyes under bold arched brows; dark chestnut hair in two thick braids falling to the waist; chestnut wolf ears with grey tips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth deep brown skin; a broad, heavy chestnut wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ankle-length dress sewn from an old brick-red wool blanket, with full sleeves frayed at the wrists and a patched, uneven hem; a broad fringed oat shawl crossed over the chest and tucked in at the waist, where a smoke-blue cord belt draws the heavy cloth in above the hips",
+  "palette": [
+   [
+    "brick red",
+    "#9c4a38"
+   ],
+   [
+    "oat",
+    "#d8c8a4"
+   ],
+   [
+    "smoke blue",
+    "#6f8796"
+   ]
+  ],
+  "kit": "a wooden staff topped with a wolf skull; two smoke-blue ancestral ghost wolves",
+  "variant": "wolf-skull staff and ancestral ghost wolves",
+  "disposition": "Protector",
+  "before": "A clan speaker who gave herself up for her people",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A heavy cuff of rough dark iron is locked round each wrist, with no chain between the two.",
+  "jobPiece": "a wolf-skull staff",
+  "keepsake": "a carved bone clan bead",
+  "work": "Priest: speaks the prayers for captives and calls their ancestors to comfort them"
  }
 ]

@@ -142,5 +142,41 @@
   "kit": "a tall dark bronze staff topped with a crackling ball of fire, and two open books floating beside her, burning without being consumed",
   "variant": "archmage's fire staff and floating books",
   "work": "Lore: copies and corrects old spell manuscripts as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Elf beacon guard",
+  "archetypeFamily": "penitent",
+  "twist": "A guilt-ridden elf who once deserted her beacon post and now guards the camp's fire every night.",
+  "personality": "repentant, dutiful, humble, watchful, hard on herself",
+  "expression": "lowered, guilty eyes with a small, apologetic smile",
+  "face": "a soft, lovely adult elf face with warm brown skin, high cheekbones, a slim straight nose, full lips and a small rounded chin; tired dark-green eyes with long lashes; honey-blonde hair in a short, feathery crop with a soft fringe, pointed ears showing",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth warm brown skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "beacon guard's belted tunic",
+  "clothes": "a beacon guard's roomy knee-length tunic of weathered-blue wool, with darker patches on the chest and sleeves where the rank badges were cut away, a wide limewash-cream linen collar open at the throat, a broad beacon-orange cloth belt drawn in at the waist, limewash-cream leggings and worn brown leather boots",
+  "palette": [
+   [
+    "weathered blue",
+    "#5f86ad"
+   ],
+   [
+    "limewash cream",
+    "#e6dcbc"
+   ],
+   [
+    "beacon orange",
+    "#f0852a"
+   ]
+  ],
+  "kit": "an iron beacon basket of burning coals on a hooped handle, throwing blazing orange signal fireballs",
+  "variant": "iron beacon basket",
+  "work": "Smithing: tends the forge fire and keeps the coals hot for the smiths"
  }
 ]

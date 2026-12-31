@@ -45,5 +45,52 @@
   "jobPiece": "a long blessed flower garland",
   "keepsake": "",
   "work": "Priest: hangs fresh garlands on the altar and whispers a prayer over each"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-3",
+  "name": "Tribal shrine-priestess thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave Tribal priestess who shelters weaker captives behind her blessed shield and takes their punishment herself.",
+  "personality": "protective, brave, selfless, outspoken, warm",
+  "expression": "a steady challenging look, chin raised, jaw firm",
+  "face": "a Tribal face, glowing brown skin, a long regal shape with high sculpted cheekbones, a straight nose with softly flared nostrils, full lips and a firm jaw; ochre-red hair in long thick twists swept over one shoulder; steady dark brown eyes under arched brows",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, glowing brown skin on bare arms and a long proud neck",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless washed-coral cotton shirt with a deep open neck and frayed armholes, tucked into a long ash-white blanket skirt with a fringed hem and one side slit to mid-thigh, a broad dull-teal sash wound snugly round the waist and knotted at the side, bare feet",
+  "palette": [
+   [
+    "washed coral",
+    "#b8705f"
+   ],
+   [
+    "ash white",
+    "#cfc8ba"
+   ],
+   [
+    "dull teal",
+    "#4f7a78"
+   ]
+  ],
+  "kit": "a broad blessed wooden prayer shield, its rim hung with rows of knotted vow cords",
+  "variant": "broad wooden prayer shield hung with knotted vow cords",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Protector",
+  "before": "A village shrine priestess who sheltered runaways from slavers",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a long chain, and a broad flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a broad wooden prayer shield",
+  "keepsake": "",
+  "work": "Priest: blesses the weary at the altar and ties a vow cord for each"
  }
 ]

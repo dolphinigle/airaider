@@ -158,5 +158,45 @@
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Korean gong-wave mage",
+  "archetypeFamily": "golden himbo",
+  "twist": "A blunt, slow-thinking Korean who pushes down walls and doors with the ringing waves of his enchanted gong.",
+  "personality": "simple, blunt, strong, proud, helpful",
+  "expression": "a slow, proud grin under a puzzled brow",
+  "face": "a Korean face with light tan skin, a heavy brow, a broad flat nose, wide cheekbones, a big square clean-shaven jaw and small dark brown single-lidded eyes under thick straight brows; black hair cropped very short",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms; warm light tan skin, the big arms bare",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "strapped sleeveless suede jerkin",
+  "clothes": "a chocolate-brown suede sleeveless jerkin with a low collar, buckled tight round the chest and round belly by three broad ice-blue leather straps, snug warm-coral wool breeches tucked into heavy chocolate-brown boots with pale fur cuffs, and ice-blue cloth wraps around the knuckles and wrists; the thick arms are bare",
+  "palette": [
+   [
+    "chocolate brown",
+    "#4a2c1d"
+   ],
+   [
+    "ice blue",
+    "#a9dcf0"
+   ],
+   [
+    "warm coral",
+    "#ff6f52"
+   ]
+  ],
+  "kit": "a broad enchanted bronze gong struck with his cloth-wrapped fist, sending out pushing rings of ice-blue sound",
+  "variant": "fist-struck enchanted gong",
+  "work": "Athletics: hauls logs and splits firewood in the Work Yard",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "northern"
  }
 ]

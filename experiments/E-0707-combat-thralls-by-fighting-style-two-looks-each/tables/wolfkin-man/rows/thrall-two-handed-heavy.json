@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-3",
+  "name": "Wolfkin gate-guard thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "An unbreakable wolfkin gate guard who fights with a ram-headed maul and quietly lives through each day.",
+  "personality": "enduring, patient, quiet, tough, undemanding",
+  "expression": "tired, steady eyes, a calm closed mouth, level brows",
+  "face": "a rugged, handsome adult wolf's face with dark mahogany fur, a tan muzzle and throat, a broad black nose, steady deep-amber eyes under heavy level brows, upright mahogany ears; short thick silver-grey hair growing out of his crown fur, swept back between the ears",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, dark mahogany fur with a tan furry chest and belly, a thick mahogany tail",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug short trousers cut from an old bone-linen quilted coat, the diamond stitching still showing, one dull-copper patch on the right thigh and both hems frayed, a wide faded-violet sash wound flat under his bare round belly with its ends tucked in; chest, back, arms and lower legs bare, bare paws",
+  "palette": [
+   [
+    "faded violet",
+    "#75668c"
+   ],
+   [
+    "bone linen",
+    "#d3c7aa"
+   ],
+   [
+    "dull copper",
+    "#9a6a4a"
+   ]
+  ],
+  "kit": "a huge long-hafted maul whose striking end is a heavy bronze ram's head with curled horns",
+  "variant": "bronze ram-headed maul",
+  "work": "Animal Handling: herder, carries feed and water to the old oxen every morning without a word",
+  "disposition": "Enduring",
+  "before": "A gate guard who held out through a long siege",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "One thick riveted iron collar closes round his neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "bronze ram-headed maul",
+  "keepsake": "",
+  "mark": ""
+ }
+]

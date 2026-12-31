@@ -199,5 +199,45 @@
   "heritage": "japanese",
   "skin": "fair",
   "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Japanese watermelon grower",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool Japanese watermelon grower who bets his whole field on one throw of dice and never blinks.",
+  "personality": "risk-loving, unshakable, quiet, proud, fair in defeat",
+  "expression": "an unreadable calm, burning eyes, one corner of the mouth smiling",
+  "face": "a Japanese face with fair skin, high cheekbones, a straight narrow nose, a firm clean-shaven jaw and burning dark gold single-lidded eyes under level brows; sleek violet-black hair slicked back, one loose strand falling over the brow",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; smooth-toned fair skin over the bare chest and arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with split-colour knee breeches",
+  "clothes": "a short collar of big rind-lime dice beads sitting close around the neck, the chest, abs and arms bare, snug cotton knee breeches split down the middle, one leg midnight violet and the other melon red, a flat violet waistband with nothing hanging from it, bare calves and plain straw sandals",
+  "palette": [
+   [
+    "midnight violet",
+    "#2a1b4a"
+   ],
+   [
+    "melon red",
+    "#f0475a"
+   ],
+   [
+    "rind lime",
+    "#9fd45a"
+   ]
+  ],
+  "kit": "a curved melon knife and a bamboo dice cup in his hands, a striped watermelon on the ground at his feet",
+  "variant": "melon knife and dice cup",
+  "work": "Nature: grows, cuts and stacks watermelons for the farm",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

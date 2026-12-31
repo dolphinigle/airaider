@@ -154,5 +154,44 @@
   "heritage": "indian",
   "skin": "tanned",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Mediterranean boxing recruit",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "An eager Mediterranean recruit in her mid-twenties, brand new to boxing, who asks about everything and tries hard.",
+  "personality": "inexperienced, eager, curious, unsure, honest",
+  "expression": "questioning raised brows and a hopeful, uncertain smile",
+  "face": "a Mediterranean face, clearly adult, smooth olive skin, defined cheekbones, a straight high-bridged nose, soft full lips, hazel eyes under dark arched brows, warm brown waves to the shoulder, pinned back plainly at one side",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth olive skin on her neck and forearms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "new recruit's tunic and trousers",
+  "clothes": "a brand-new cornflower-blue linen recruit's tunic, well fitted through the shoulders and waist, short-sleeved and still stiff with fold creases, a tomato-red cloth belt tied crooked at the waist, loose oat-coloured linen trousers gathered at the ankle, plain flat hide shoes",
+  "palette": [
+   [
+    "cornflower blue",
+    "#6b93d6"
+   ],
+   [
+    "oat",
+    "#e3d3ae"
+   ],
+   [
+    "tomato red",
+    "#d9492f"
+   ]
+  ],
+  "kit": "a pair of brand-new padded leather boxing gloves, the laces done up wrong",
+  "variant": "new padded boxing gloves",
+  "work": "doctor: fetching water, clean linen and salves in the infirmary, learning as she goes",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

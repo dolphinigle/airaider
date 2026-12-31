@@ -43,5 +43,50 @@
   "restraint": "He wears one rough dark iron cuff on his bare left ankle, with no chain on it.",
   "jobPiece": "a long flintlock rifle with a spyglass sight",
   "keepsake": "a small round glass lens on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-3",
+  "name": "Orc mountain-guard thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "An unbroken orc mountain guard who fires an axe-pistol and glares at every master who commands him.",
+  "personality": "defiant, proud, fiery, stubborn, brave",
+  "expression": "a furious level glare with raised chin and bared teeth",
+  "face": "strong basil-green skin, a bold, rugged adult face with a wide straight nose, fierce slanted brows, hard cheekbones and a heavy square chin, long strong ivory tusks, a thick, unevenly hacked mane of burnt-orange hair, bushy sideburns, blazing amber eyes, pointed ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, strong basil-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a burnt-orange homespun shirt with its tall collar still fastened at the throat, three long slashes across the front baring his massive chest and abs, sleeves split open from shoulder to wrist, a scorched-cream cloth belt, pine-grey breeches snug on the thighs with a scorched-cream patch at one knee, bare calves and feet",
+  "palette": [
+   [
+    "burnt orange",
+    "#b5562a"
+   ],
+   [
+    "pine grey",
+    "#56635a"
+   ],
+   [
+    "scorched cream",
+    "#cbb792"
+   ]
+  ],
+  "kit": "a heavy flintlock pistol with a broad axe blade fixed under its barrel",
+  "variant": "flintlock axe-pistol",
+  "disposition": "Defiant",
+  "before": "A mountain pass guard who fought an invading army",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "He wears thick dark iron bracers on both forearms, joined by a short chain, a riveted iron collar over his shirt collar with a short broken chain hanging from its front, and rough iron fetters round both bare ankles, joined by a short chain.",
+  "jobPiece": "a heavy flintlock axe-pistol",
+  "keepsake": "",
+  "work": "Marksman: shatters wooden shields thrown high overhead, one loud, angry shot for each"
  }
 ]

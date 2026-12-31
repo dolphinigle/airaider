@@ -183,5 +183,42 @@
   "kit": "a small brass fever lamp with a pale jade-green flame and a slim closed lancet case",
   "variant": "fever lamp",
   "work": "Doctor: keeps the night watch over fever patients in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Elf parade physician",
+  "archetypeFamily": "showman",
+  "twist": "A boastful elf physician who tells grand battle stories and treats the wounded safely behind the lines.",
+  "personality": "boastful, cowardly, charming, theatrical, kind to patients",
+  "expression": "proud, beaming smile with a nervous sideways glance",
+  "face": "a tanned, handsome older elf face, pointed ears, laugh lines around bright blue eyes, a strong cleft chin, a bold straight nose, full arched grey brows, a large curled steel-grey moustache, steel-grey hair in a grand swept-back wave",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, broad chest and shoulders, thick forearms, tanned skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "parade cuirass",
+  "clothes": "gleaming, never-scratched gilded parade cuirass moulded to the broad chest and trim waist, closed over an infirmary-mint doctor's shirt with full sleeves rolled to the elbow, wide royal-blue shoulder sash pinned with rows of plain gold medals, fitted royal-blue breeches, polished tall black boots",
+  "palette": [
+   [
+    "parade gold",
+    "#d0942a"
+   ],
+   [
+    "royal blue",
+    "#2447b8"
+   ],
+   [
+    "infirmary mint",
+    "#b9e3cc"
+   ]
+  ],
+  "kit": "a gilded wooden medicine chest with small stoppered bottles and neat rolls of clean linen bandage",
+  "variant": "gilded medicine chest and bandages",
+  "work": "Doctor: cleans and bandages wounds in the infirmary and cheers the patients with battle stories"
  }
 ]

@@ -142,5 +142,41 @@
   "kit": "a plain yew longbow as tall as she is, with horn tips and a chestnut leather grip, and a belt quiver of long peach-fletched arrows",
   "variant": "tall yew longbow",
   "work": "Nature: gardener who tends the herb beds and bean rows and shows new hands how to plant"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-5",
+  "name": "Elf lovestruck archer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving elf archer who dreams aloud of her wedding and guards her chosen beloved with a bow.",
+  "personality": "marriage-minded, adoring, hasty, hopeful, devoted",
+  "expression": "a dreamy, blushing smile, already completely in love",
+  "face": "a lovely adult elf face with pointed ears, fair rosy skin, soft high cheekbones, a small straight nose and full pink lips; apricot-blonde hair in a low braided bun with loose curls and small blue flowers; wide leaf-green eyes with long lashes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth fair rosy skin on her bare back and forearms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "wrap dress with heart-shaped open back",
+  "clothes": "a rose-red wrap dress crossed snugly over the bodice, with a heart-shaped open back, fluttering elbow sleeves and a tiered skirt slit to mid-thigh; a big butter-yellow sash bow tied at the waist, thin forget-me-not blue ribbon along the hems, a butter-yellow suede bracer and rose-red ankle boots with blue laces",
+  "palette": [
+   [
+    "rose red",
+    "#e0436a"
+   ],
+   [
+    "butter yellow",
+    "#f7dc7e"
+   ],
+   [
+    "forget-me-not blue",
+    "#5f8ff0"
+   ]
+  ],
+  "kit": "a cherrywood bow carved as two entwined branches, and a butter-yellow hip quiver of arrows with heart-shaped heads",
+  "variant": "entwined cherrywood bow",
+  "work": "Tailoring: sews and embroiders fine linen and dresses at the needle table"
  }
 ]

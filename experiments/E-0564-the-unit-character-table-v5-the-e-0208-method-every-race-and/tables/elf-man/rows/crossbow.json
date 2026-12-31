@@ -146,5 +146,42 @@
   "kit": "a heavy military crossbow with a steel bow and brass-fitted dark stock, and a squared belt case of matched bolts",
   "variant": "steel military crossbow",
   "work": "Smithing: forges bolt heads and fits steel parts in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "Elf flower-bow protector",
+  "archetypeFamily": "nice guy",
+  "twist": "A big, loving elf crossbowman who greets everyone with open arms and covers his friends without fail.",
+  "personality": "affectionate, open-hearted, cheerful, trusting, protective",
+  "expression": "a beaming smile with warm cheeks and crinkled eyes",
+  "face": "fair, pink-cheeked skin, pointed ears, a broad, handsome adult face with a strong wide jaw, a straight, sturdy nose and thick red brows; fluffy strawberry-red hair to the ears; a big, soft red beard; warm brown eyes",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, fair, pink-flushed skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "wrapped leather-petal coat",
+  "clothes": "a thigh-length wrapped coat of overlapping coral leather petals, layered thick over the chest and shoulders, crossed shut and tied with a broad sky-turquoise sash, a fluffy cream fleece collar, thick cream wool sleeves, snug brown breeches, sturdy brown boots with turned-down fleece tops",
+  "palette": [
+   [
+    "bright coral",
+    "#f0705c"
+   ],
+   [
+    "fleece cream",
+    "#f3e6cf"
+   ],
+   [
+    "sky turquoise",
+    "#5cc3cf"
+   ]
+  ],
+  "kit": "a broad heavy crossbow, its pale stock painted with coral and turquoise flowers, and a fleece-lined bolt case",
+  "variant": "broad flower-painted heavy crossbow",
+  "work": "Animal Handling: shears the sheep and milks the goats in the company's barn"
  }
 ]

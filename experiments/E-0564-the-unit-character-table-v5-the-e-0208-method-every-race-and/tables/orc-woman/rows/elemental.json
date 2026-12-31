@@ -142,5 +142,41 @@
   "kit": "a thick coil of blue-green river water and a few squared blocks of floating stone, with a plain wooden mason's mallet at her belt",
   "variant": "river water, shaped stone",
   "work": "Athletics: hauls water and stacks heavy logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Orc sinkhole war mage",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold orc war mage who buries enemies in sinkholes and chalk dust because it works fastest.",
+  "personality": "ruthless, practical, unsentimental, efficient",
+  "expression": "a flat, measuring stare, no smile",
+  "face": "clay-brown green skin, a lean, striking adult face with high sharp cheekbones, a narrow straight nose and firm full lips, small neat pointed tusks, long pointed ears, pale ice-green eyes under straight dark brows, straight dark red hair cut to a sharp jaw-length line and swept back",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth clay-brown green skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned corset-coat with cutaway tails",
+  "clothes": "a boned chalk-white satin corset-coat, laced tight down the back and closed to the collarbone, cut away at the front into long tails that fall to the calves, skin-tight pit-brown breeches, long pit-brown gloves past the elbow, an acid-lime dust scarf wound around the neck, tall pit-brown boots",
+  "palette": [
+   [
+    "chalk white",
+    "#e6e2d6"
+   ],
+   [
+    "pit brown",
+    "#2e2620"
+   ],
+   [
+    "acid lime",
+    "#b9c334"
+   ]
+  ],
+  "kit": "a thick, choking cloud of white chalk dust and a small sinkhole of crumbling earth, both moved by her magic",
+  "variant": "choking chalk dust and sudden sinkholes",
+  "work": "Mining: opens new shafts in the stone quarry and brings down loose rock safely"
  }
 ]

@@ -166,5 +166,44 @@
   "transform": "a real, huge brown bear, the green ribbon round its neck",
   "form": "animal",
   "animal": "Brown bear"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-5",
+  "name": "Roman gold-handed pawnbroker",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A miserly Roman pawnbroker who grudges every candle and fights with bare hands that harden into gold.",
+  "personality": "miserly, suspicious, shrewd, stubborn, tireless",
+  "expression": "narrowed, counting eyes and tightly pressed lips",
+  "face": "a Roman face with cool ivory skin, a long high-bridged nose, fine hollow cheeks, a slim jaw and thin, sharply angled brows; sharp amber eyes with dark lashes; black hair in a severe centre parting, two flat braids coiled over the ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, cool ivory skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high-necked wool gown with knotted shawl",
+  "clothes": "a straight, loose verdigris wool gown falling to the ankle, high-necked and long-sleeved, its plain cuffs turned back to the elbow, a walnut-brown wool shawl knotted tight over the chest, a narrow walnut leather belt with a heavy ring of coin-gold keys, thick brown stockings and flat, much-mended leather shoes",
+  "palette": [
+   [
+    "verdigris",
+    "#4f8a7b"
+   ],
+   [
+    "walnut brown",
+    "#6b5443"
+   ],
+   [
+    "coin gold",
+    "#d2a63c"
+   ]
+  ],
+  "kit": "bare hands with an inborn golden touch, hands and forearms hardening into solid gold claws",
+  "variant": "golden touch claws",
+  "work": "negotiation: values pawned goods and haggles over every coin as the company's broker",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

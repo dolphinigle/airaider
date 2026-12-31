@@ -158,5 +158,45 @@
   "heritage": "tribal",
   "skin": "tanned",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Desert lamp-tray healer",
+  "archetypeFamily": "reluctant hero",
+  "twist": "An overworked, obliging Desert healer who says yes to everyone and carries warm healing lights on a tray.",
+  "personality": "obliging, timid, kind, tired, self-effacing",
+  "expression": "an apologetic smile under worried, upturned brows",
+  "face": "a Desert face, tanned skin, soft light brown hair flopping over his forehead, a short fuzzy light brown beard along a strong jaw, round grey-green eyes, a little tired, under thick upturned brows, a high-bridged nose, a gentle full mouth",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, warm tanned skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest under short work apron",
+  "clothes": "a short pale-pistachio cotton work apron on thin neck straps, cut narrow so his bare chest, heavy shoulders and round belly show at both sides, tied at the back with a lamp-gold cord, snug dusk-mauve knee breeches fitted over thick thighs, bare calves, bare feet",
+  "palette": [
+   [
+    "pale pistachio",
+    "#bfe3a0"
+   ],
+   [
+    "dusk mauve",
+    "#9a5f8f"
+   ],
+   [
+    "lamp gold",
+    "#ffd568"
+   ]
+  ],
+  "kit": "a round brass tray crowded with small, warm, glowing golden healing lights",
+  "variant": "tray of glowing healing lights",
+  "work": "Doctor: carries medicines and fresh bandages to every bed in the infirmary",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
  }
 ]

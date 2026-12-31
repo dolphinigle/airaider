@@ -193,5 +193,44 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-6",
+  "name": "Desert snake charmer",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A jaded Desert snake charmer who plays flawlessly from habit and is impressed by nothing any more.",
+  "personality": "jaded, weary, unimpressed, dry, skilled",
+  "expression": "bored half-closed eyes and a flat mouth",
+  "face": "a Desert face, warm tanned skin, heavy-lidded green eyes with smudged kohl, a long straight nose, full unsmiling lips, a fine angular jaw, dark auburn hair in a long loose fraying braid, a heavy fringe swept to one side",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth tanned skin, one shoulder showing warm above the robe",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet leotard under an open robe",
+  "clothes": "a fitted dusty-violet velvet leotard with long sleeves and a wide scooped neck, dark stockings, an open floor-length robe of tarnished-silver silk with loose flowing sleeves, slipped off one shoulder, a burnt-copper silk sash wound around the waist, soft dark slippers",
+  "palette": [
+   [
+    "dusty violet",
+    "#7c6a8c"
+   ],
+   [
+    "tarnished silver",
+    "#a8a79f"
+   ],
+   [
+    "burnt copper",
+    "#b0623a"
+   ]
+  ],
+  "kit": "a polished gourd flute and a large, calm brown cobra",
+  "variant": "gourd flute and cobra",
+  "work": "Artistry: charming her cobra with the flute for the tavern crowd",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "elven"
  }
 ]

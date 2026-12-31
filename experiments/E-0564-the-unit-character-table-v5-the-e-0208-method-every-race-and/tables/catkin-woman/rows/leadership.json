@@ -178,5 +178,41 @@
   "kit": "a slim black wooden training baton with a silver cap, and a small silver whistle on a cyan cord",
   "variant": "training baton, whistle",
   "work": "Leadership: drill trainer, teaches recruits their stance, footwork and formation"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Catkin storming-party leader",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken catkin storming-party leader who goes over every wall first in a red fury, ashamed afterwards.",
+  "personality": "frenzied in battle, fearless, soft-spoken, restrained, ashamed of her rage",
+  "expression": "a wild, red-glinting stare with bared teeth",
+  "face": "a fierce, beautiful adult face with light olive skin, broad cheekbones, a firm angular jaw and a short straight nose; wild pale grey eyes with slit pupils and a red glint; ash-brown hair bursting loose from tight coiled braids, wild strands around the face; tufted lynx-grey ears",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms, light olive skin, a short, thick lynx-grey tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "loose marshal's dress with slashed skirt",
+  "clothes": "a loose willow-green wool marshal's dress with long sleeves and a row of plain horn buttons, its oat-coloured collar torn open at the throat, the full calf-length skirt slashed all around to show rust-red pleats beneath, a broad brown leather belt drawing it in at the waist and sturdy laced brown boots",
+  "palette": [
+   [
+    "willow green",
+    "#8fa56b"
+   ],
+   [
+    "oat",
+    "#e4d8bd"
+   ],
+   [
+    "rust red",
+    "#97331f"
+   ]
+  ],
+  "kit": "a heavy iron-bound wooden storming mallet and a leather belt hung with iron climbing spikes",
+  "variant": "storming mallet, climbing spikes",
+  "work": "Leadership: drill trainer, teaches recruits to raise ladders, climb walls and keep together"
  }
 ]

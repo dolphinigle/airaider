@@ -94,5 +94,53 @@
   "jobPiece": "a pair of sparking copper armbands",
   "keepsake": "",
   "work": "Mage: charges rows of copper storm jars, one careful spark at a time"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Roman vineyard-warden thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A patient Roman vineyard warden who draws lightning onto iron stakes and quietly outlasts every hard day.",
+  "personality": "enduring, patient, quiet, steady, unbroken",
+  "expression": "calm, tired eyes and a firmly closed mouth",
+  "face": "a Roman face with fair, weathered skin, a long high-bridged nose, strong cheekbones and faint lines at the eyes; dark copper-brown hair to the shoulders, half tied back; a short dense beard along a wide jaw; deep-set soft grey eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; fair skin, weathered at the neck, forearms and hands",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "vineyard warden's coat",
+  "clothes": "a loose calf-length vineyard warden's coat of faded marigold canvas, buttoned down the front, a slate-grey yoke broad across the shoulders, small loops for vine ties along the chest, chestnut-brown patches on the elbows, sleeves rolled over thick forearms, plain chestnut wool trousers, worn brown ankle shoes",
+  "palette": [
+   [
+    "faded marigold",
+    "#c9963f"
+   ],
+   [
+    "slate",
+    "#56606b"
+   ],
+   [
+    "chestnut brown",
+    "#6a4430"
+   ]
+  ],
+  "kit": "a pair of waist-high iron vineyard stakes with pointed tips, pale gold lightning crackling between them",
+  "variant": "lightning-drawing iron vineyard stakes",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A storm warden who kept lightning off hillside vines",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff closes on each ankle, the two joined by one short chain, and a thin rawhide cord collar is tied round his neck.",
+  "jobPiece": "a pair of iron vineyard stakes",
+  "keepsake": "",
+  "work": "Mage: grounds stray lightning safely through iron stakes, hour after patient hour"
  }
 ]

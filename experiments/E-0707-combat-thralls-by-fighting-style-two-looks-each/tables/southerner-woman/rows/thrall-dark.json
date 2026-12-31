@@ -92,5 +92,52 @@
   "jobPiece": "a long brass-hooked curtain pole",
   "keepsake": "",
   "work": "Mage: smothers stray spell flames under calm darkness as soon as she is told"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-3",
+  "name": "Indian border-raider thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A savage Indian curse fighter who attacks first with snapping jaws of shadow and snarls at everybody.",
+  "personality": "violent, savage, impulsive, fearless, untamed",
+  "expression": "bared teeth, wild glaring eyes, brows low",
+  "face": "an Indian face, rich brown skin, a long heart shape with sharp cheekbones, a slim high-bridged nose, thick low brows, full dark lips; henna-red hair in a huge tangled mane to the waist; burning yellow-amber eyes under heavy black lashes",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, rich brown skin on bare shoulders, flanks and long legs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "one ripped charcoal sackcloth dress of thick cloth, closed up to the collarbones over chest and hips, with a single broad shoulder strap, both sides torn open and tied across the bare skin with dried-rust cloth strips, frayed dirty-bone threads along the slanting neckline, a jagged hem at mid-thigh, bare legs and bare feet",
+  "palette": [
+   [
+    "charcoal",
+    "#35302f"
+   ],
+   [
+    "dried rust",
+    "#8a3f2c"
+   ],
+   [
+    "dirty bone",
+    "#b9aa90"
+   ]
+  ],
+  "kit": "snapping jaws of black shadow around both her fists, with long jagged shadow teeth",
+  "variant": "snapping jaws of black shadow around her fists",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Violent",
+  "before": "A border raider feared in every hill village",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, a spiked iron collar sits round her neck, and a loose rawhide muzzle hangs open at her throat.",
+  "jobPiece": "snapping jaws of black shadow",
+  "keepsake": "",
+  "work": "Mage: tears failed curses apart with her shadow jaws before they can spread"
  }
 ]

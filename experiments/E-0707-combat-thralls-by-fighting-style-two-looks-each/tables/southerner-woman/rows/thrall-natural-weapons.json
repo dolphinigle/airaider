@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Beach islander shipwrecker thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Beach shipwrecker who fights with her stinging inborn sea-glow and accepts captivity as a just punishment.",
+  "personality": "remorseful, humble, sorrowful, sincere, accepting",
+  "expression": "lowered wet eyes, quiet ashamed mouth",
+  "face": "a Pacific beach islander face, sun-tanned skin, waist-long blue-black hair, straight, heavy and parted in the middle, deep green eyes with long dark lashes, softly arched brows, a short rounded nose, wide smooth cheekbones, a full lower lip",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth sun-tanned skin on bare shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a driftwood-grey sackcloth shift with a wide neckline slipping low over the shoulders, its sides open from underarm to hip over a dull sea-green underwrap bound firmly round the chest and hips, a hemp-brown rope belt knotted at the waist, a frayed hem at mid-thigh, bare feet",
+  "palette": [
+   [
+    "driftwood grey",
+    "#9a9084"
+   ],
+   [
+    "dull sea green",
+    "#58766a"
+   ],
+   [
+    "hemp brown",
+    "#7d6346"
+   ]
+  ],
+  "kit": "bare hands and arms with an inborn cold blue-green glow that dazzles and stings like a jellyfish",
+  "variant": "stinging blue-green sea-glow",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Repentant",
+  "before": "A shipwrecker who lured merchant vessels onto the reef",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A coarse hemp cord is knotted round her right wrist.",
+  "jobPiece": "",
+  "keepsake": "",
+  "work": "Gladiator: dazzles armed rivals with her glow and stops the moment they yield"
+ }
+]

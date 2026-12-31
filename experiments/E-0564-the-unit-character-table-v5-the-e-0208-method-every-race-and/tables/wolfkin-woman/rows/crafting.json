@@ -178,5 +178,41 @@
   "kit": "a fine-bladed marquetry saw and a shallow tray of rare wood veneers",
   "variant": "marquetry saw",
   "work": "Crafting: cuts and lays wood inlay for gaming tables in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-6",
+  "name": "Wolfkin arrow maker",
+  "archetypeFamily": "genki",
+  "twist": "A laughing wolfkin arrow maker who glues feathers at top speed and sprints to the archers with every bundle.",
+  "personality": "energetic, cheerful, restless, loud, generous",
+  "expression": "a huge open grin with bright, eager eyes",
+  "face": "a lively adult face with warm brown skin, high rounded cheekbones, a slim nose and a wide, full mouth; bright teal eyes; strawberry-pink hair in a short, fluffy, curly bob pushed back by a lemon band; upright strawberry-pink wolf ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; smooth warm brown skin; a bushy strawberry-pink wolf tail with a white tip",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "quartered guild tabard with cropped breeches",
+  "clothes": "a loose hip-length guild tabard quartered in plain lemon and sky blue over a billowing goose-white linen shirt with full sleeves gathered at the wrist, a wide leather belt stuffed with white goose feathers, full sky-blue breeches cropped below the knee, bare calves and flat lemon leather shoes",
+  "palette": [
+   [
+    "lemon",
+    "#f2d43c"
+   ],
+   [
+    "sky blue",
+    "#5fb4e6"
+   ],
+   [
+    "goose white",
+    "#f4f1e8"
+   ]
+  ],
+  "kit": "a small fletching knife and a bundle of arrow shafts; white goose feathers ready in her belt",
+  "variant": "fletching knife and goose feathers",
+  "work": "Crafting: cuts, glues and binds goose feathers onto arrow shafts in the workshop"
  }
 ]

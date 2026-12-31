@@ -742,5 +742,108 @@
    "puffed cheeks, mock-lion growl",
    "jaw dropped, brows flying up"
   ]
+ },
+ {
+  "id": "thrall-fire-3",
+  "plan": "Flying volley kick blasts a fireball past the furnaces",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He flies sideways through the air, volleying a blazing fireball with a furious kick, scowling, his face and eyes locked on the viewer",
+  "place": "At night, in a round stone furnace room under a tower, chained stokers ducking.",
+  "out": "a short faded-raspberry player's tunic, its laced neckline burst open to the navel, sleeves ripped off at the shoulder; a wide worn-white sash; charred-blue calf-length trousers with singed hems; scuffed dark cloth shoes",
+  "res": "a thick riveted iron collar, iron cuffs on both wrists chained up close to it, and a rough iron band on each upper arm",
+  "kit": "a blazing fireball as big as a kickball",
+  "look": "Chinese, light tan skin; sand-blond hair with dark roots, cropped very short; bright hazel eyes, low thick dark brows; strong crooked nose; clean-shaven",
+  "faces": [
+   "chin jutting, lower lip pushed out",
+   "crooked smirk, tongue in cheek",
+   "nose wrinkled, teeth bared, flushed",
+   "brows shoot up, guilty wince"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-natural-weapons-3",
+  "plan": "Living hair serves as the barracks washing line",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "He sits slumped on an upturned washtub, his living hair stretched wide as washing lines, half-smiling emptily, eyes gazing past the viewer",
+  "place": "On a breezy noon, in a walled yard between thrall huts, a guard watching.",
+  "out": "a limp knee-length coat of sheer washed ink-green gauze, hanging open over his bare chest and stomach, wide worn sleeves, frayed dull-lilac edging; loose pale-ash trousers under a narrow dull-lilac cord; flat straw sandals",
+  "res": "",
+  "kit": "thralls' wet rags hanging from his outstretched living hair",
+  "look": "Japanese, very fair skin; straight, loose, knee-length black hair fading to dull silver at the ends; dim lilac-grey heavy-lidded eyes; clean-shaven",
+  "faces": [
+   "head lolling, gaze drifting past",
+   "eyes closed, one corner upturned",
+   "polite smile gone, brows pinched",
+   "sidelong glance, half-smile forgotten"
+  ]
+ },
+ {
+  "id": "thrall-polearm-3",
+  "plan": "Silently sawing the ice around his overseer",
+  "kind": "attitude",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He saws the last gap of an ice circle around his panicking overseer, his face blank, his distant eyes on the viewer",
+  "place": "On a clear, freezing morning, on the hold's frozen moat, roped thralls dragging ice blocks.",
+  "out": "a snug thigh-length quilted jacket in faded blackberry, closed and tied at the side with a cloth ribbon, frayed hem, slim sleeves bound in frost-white rag strips; tight washed-teal trousers with mended knees; worn straw-lined hide boots",
+  "res": "a hinged dark iron collar with a short chain hanging from its front, and rough rope joining both wrists with long slack",
+  "kit": "a man-high pole with a long saw-toothed ice blade",
+  "look": "Korean, fair wind-flushed skin; blue-black hair, a heavy straight fringe to the brows, a long thin low tail; flat pale brown single-lidded eyes",
+  "faces": [
+   "eyes fixed far beyond you",
+   "face turned aside, cheeks pinker",
+   "head tilted, nostrils faintly flared",
+   "head drawn back, brows hidden"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-throwing-3",
+  "plan": "Knocking down chestnuts for the whole chain gang",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He hurls an iron scale weight up into a chestnut tree, his face turned to the viewer, eyes on the viewer, smiling ashamedly",
+  "place": "On a golden autumn afternoon, at a forest roadside, chained thralls catching falling chestnuts.",
+  "out": "a loose calf-length robe of faded leek-green cotton, crossed over the chest, tied at the side with dull-brick cloth ties, wide cuffs turned back, big chalk-blue patches, frayed hem; plain straw sandals",
+  "res": "a flat hinged iron collar with a smooth plain front, and thick rope hobbles joining both ankles by a short length",
+  "kit": "a ring-topped iron scale weight, a small grain sack",
+  "look": "Chinese, fair skin; dark honey-blond hair combed straight back into a small tight bun; steady dark brown eyes, straight full brows; clean-shaven",
+  "faces": [
+   "earnest eyes, humble closed mouth",
+   "ashamed half-smile, gaze dropping",
+   "stern brows, lips pressed inward",
+   "stricken eyes, head bowed back"
+  ]
+ },
+ {
+  "ears": "",
+  "id": "thrall-two-handed-heavy-3",
+  "plan": "Praised once, he smashed his flail through the floor",
+  "kind": "attitude",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He tugs at the long pole of his huge flail, the chain pulled taut, its beater stuck in the hole he smashed in the floorboards, blushing deeply, eyes peeking up at the viewer",
+  "place": "On a dusty harvest morning, in a barred timber threshing barn, chained sack carriers laughing.",
+  "out": "an oversized knee-length smock of faded barley-gold hemp, closed to the chin by a big folded collar, overlong sleeves, dull-plum patches; a washed sky-grey cloth belt with a small sky-blue pouch; matching leg wraps; worn straw shoes",
+  "res": "",
+  "kit": "a huge threshing flail: a long pole, a short iron chain at its end, and a thick iron-bound wooden beater swinging from the chain",
+  "look": "Chinese, light tan skin; thick walnut-brown hair, a long fringe over one eye, a short low tail; soft hazel eyes, thick gentle brows; clean-shaven",
+  "faces": [
+   "glancing sideways from behind fringe",
+   "eyes squeezed shut, bitten-back grin",
+   "lips pressed tight, eyes watering",
+   "one eye peeping over collar"
+  ]
  }
 ]

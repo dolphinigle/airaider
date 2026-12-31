@@ -44,5 +44,50 @@
   "keepsake": "",
   "lowerGarment": "snug knee-length faded sky-blue breeches",
   "work": "Priest: spreads his golden wings over kneeling visitors to heal their aches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-3",
+  "name": "Elf palace-attendant thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A fawning elf light mage who points out other captives' faults to the guards and hides his own.",
+  "personality": "tattling, fawning, cowardly, nosy, hungry for favour",
+  "expression": "a sly, eager-to-please smile and a sidelong, accusing glance",
+  "face": "a pretty, sly adult elf face with golden-tan skin, pointed ears, a narrow chin, a slim upturned nose and a wide mouth; smooth pale lavender hair, chin-length, parted at one side and tucked behind one ear; large pale-gold eyes under thin arched brows",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, golden-tan skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized dusty-lemon homespun shirt hanging loose to his knees, its shoulder seams slipping down his slim arms, a large limp faded sea-blue bow tied at the neck, long buttoned cuffs frayed at the edges, baggy ash-violet trousers gathered at the ankles, worn flat cloth shoes",
+  "palette": [
+   [
+    "dusty lemon",
+    "#cdbb6a"
+   ],
+   [
+    "ash violet",
+    "#77697f"
+   ],
+   [
+    "faded sea blue",
+    "#5f8797"
+   ]
+  ],
+  "kit": "thin, piercing beams of golden light from the tip of his pointing finger",
+  "variant": "piercing light beams",
+  "disposition": "Snitch",
+  "before": "A palace corridor attendant who reported every whisper to the chamberlain",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin, soft rawhide collar sits round his neck.",
+  "jobPiece": "thin beams of golden light",
+  "keepsake": "",
+  "work": "Leadership: steward, marks tally strokes for finished chores and reports the slow workers"
  }
 ]

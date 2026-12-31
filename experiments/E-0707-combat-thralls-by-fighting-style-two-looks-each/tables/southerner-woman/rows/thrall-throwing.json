@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-3",
+  "name": "Mediterranean ferry-keeper thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A homesick Mediterranean islander who throws sharp-edged sea stones and gazes quietly toward the distant shore.",
+  "personality": "homesick, dreamy, gentle, quiet, uncomplaining",
+  "expression": "a far-off gaze, lips softly parted",
+  "face": "a Mediterranean face, warm olive skin, a soft oval shape, a slender nose with a faint curve, light feathery brows, full rosy lips; light ash-brown hair in a waist-long loose plait coming undone in soft strands; dreamy, wide-set sea-grey eyes",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth warm olive skin on her bare back, arms and legs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "very short open-backed sundress",
+  "clothes": "a faded periwinkle cotton sundress cut very short, with thin shoulder straps, a softly gathered neckline and a low open back, fitted at the waist and flaring lightly below, the scalloped edge of a sun-bleached cream petticoat showing under its frayed hem, bare legs and bare feet",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#8d97c4"
+   ],
+   [
+    "sun-bleached cream",
+    "#e6dbc2"
+   ],
+   [
+    "soft sea blue",
+    "#5f8fa3"
+   ]
+  ],
+  "kit": "a handful of flat blue sea stones, their edges ground thin and sharp for throwing",
+  "variant": "flat blue sea stones with sharpened edges",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Longing",
+  "before": "A ferry keeper on a small sunny island",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is knotted round her left ankle.",
+  "jobPiece": "a flat sharp-edged blue sea stone",
+  "keepsake": "a small spiral seashell on a blue thread",
+  "work": "Crafting: boatwright, planes new ferry oars smooth, quietly dreaming of open water"
+ }
+]

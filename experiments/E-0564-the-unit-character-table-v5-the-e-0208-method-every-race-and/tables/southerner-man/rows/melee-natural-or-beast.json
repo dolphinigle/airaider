@@ -171,5 +171,45 @@
   "lowerGarment": "tattered shark-blue fitted swim breeches",
   "form": "feral",
   "animal": "Shark"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-5",
+  "name": "Mediterranean stone-fisted rock scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "An excitable Mediterranean rock scholar whose bare fists turn to stone and who happily explains every mineral.",
+  "personality": "enthusiastic, clever, talkative, absent-minded, friendly",
+  "expression": "beaming, eyes shining behind round spectacles",
+  "face": "a Mediterranean face, light olive skin, messy chestnut curls sticking up on one side, big bright brown eyes behind round spectacles, a straight strong nose, expressive dark brows, clean-shaven round cheeks, a wide friendly mouth",
+  "body": "chubby",
+  "bodyText": "a chubby build, the chubby guy archetype: full round cheeks, soft thick arms, a plump chest, a thick soft waist, a soft, gently rounded belly, soft full thighs, no visible muscle, smooth light olive skin",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "belted scholar's tunic and shoulder cape",
+  "clothes": "a roomy apricot wool scholar's tunic falling to the hips, belted in plain brown leather, a short crystal-violet academy shoulder cape fastened at the throat with a small round clasp, baggy malachite-green knee breeches, pale stockings slipping down his calves, buckled brown shoes",
+  "palette": [
+   [
+    "apricot",
+    "#f4b27a"
+   ],
+   [
+    "crystal violet",
+    "#8c5fc4"
+   ],
+   [
+    "malachite",
+    "#2f8f6b"
+   ]
+  ],
+  "kit": "his own bare fists, hardened to stone and studded with violet crystals",
+  "variant": "stone-hardened crystal fists",
+  "work": "Mining: sorting and grading the ores and gems from the mine",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
  }
 ]

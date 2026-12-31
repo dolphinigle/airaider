@@ -185,5 +185,42 @@
   "kit": "a slim case of fine gold acupuncture needles and a small lacquered medicine chest with many drawers",
   "variant": "acupuncture needles",
   "work": "Doctor: treats pain and lasting illness with needles and measured medicines in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Catkin nettle-salve healer",
+  "archetypeFamily": "zealot",
+  "twist": "A blissful catkin healer who gladly tries every burning salve and stinging nettle on himself first.",
+  "personality": "pain-loving, eager, tireless, devoted",
+  "expression": "a flushed, blissful smile with half-closed eyes",
+  "face": "a handsome adult white tiger's face, thick white fur with heavy black stripes, a white muzzle, a deep pink nose, a rosy flush over the cheeks, small rounded ears and glassy ice-blue eyes; short thick fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle; thick white fur with heavy black stripes, a white furry chest, a thick black-ringed tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-backed apron with waist cinch",
+  "clothes": "a short raw-pink linen healer's apron worn straight on his bare fur, its bib tied at the neck, his back, sides and massive arms bare, a broad nettle-green leather waist cinch laced very tight over it, snug iodine-brown breeches to the knee, bare paws",
+  "palette": [
+   [
+    "nettle green",
+    "#4f9a35"
+   ],
+   [
+    "raw pink",
+    "#f2a0b0"
+   ],
+   [
+    "iodine brown",
+    "#7a3b1a"
+   ]
+  ],
+  "kit": "tied bundles of fresh stinging nettles and a wide clay jar of burning red salve",
+  "variant": "stinging nettles and burning salve",
+  "work": "Doctor: prepares warming salves and nettle rubs for stiff, aching patients in the infirmary"
  }
 ]

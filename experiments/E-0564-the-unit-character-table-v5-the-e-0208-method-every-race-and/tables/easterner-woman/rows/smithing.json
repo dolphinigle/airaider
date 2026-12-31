@@ -193,5 +193,44 @@
   "heritage": "japanese",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-6",
+  "name": "Chinese tipsy axe smith",
+  "archetypeFamily": "lusty",
+  "twist": "A tipsy, affectionate Chinese axe smith who hammers cheerfully, hugs everyone and sobers instantly when danger comes.",
+  "personality": "tipsy, loving, bawdy, fiercely loyal",
+  "expression": "deep flush, hazy loving grin",
+  "face": "a Chinese face, a grown woman's, with fair skin deeply flushed across the cheeks and nose, a soft full oval shape, a rounded nose and a wide, generous mouth; glassy, narrow dark brown eyes under loose curved brows; straight glossy black hair slipping in long strands from a loose, high bun",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, fair skin flushed pink at the collarbones and firm smith's forearms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked blouse with a forge skirt",
+  "clothes": "a low round-necked apple-green cotton blouse, fully lined, its full sleeves tied up above the elbow, tucked into a high-waisted chestnut hide forge skirt that falls to mid-calf, a wide peony-pink sash knotted at the side, a peony-pink headscarf tied over her curls, sturdy laced chestnut boots",
+  "palette": [
+   [
+    "apple green",
+    "#8fbf3f"
+   ],
+   [
+    "peony pink",
+    "#d8628f"
+   ],
+   [
+    "chestnut brown",
+    "#5a3322"
+   ]
+  ],
+  "kit": "a heavy axe-head forging hammer and a newly forged bearded axe head; a round wine gourd hanging from her sash",
+  "variant": "axe-head forging hammer, wine gourd",
+  "work": "Smithing: forges and hardens axe heads for fighters and woodcutters at the forge",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

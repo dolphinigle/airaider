@@ -163,5 +163,46 @@
   "skin": "pale",
   "dress": "dragonkin",
   "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Nordic charm-blessing shrine keeper",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Nordic shrine keeper who blesses protective charms for everyone and angrily denies caring about them.",
+  "personality": "prickly, easily embarrassed, blunt, secretly caring, devoted",
+  "expression": "scowling and blushing, eyes turned aside",
+  "face": "a Nordic face with fair, freckled skin, high cheekbones flushed pink, a short straight nose and a strong square jaw; bright blue eyes under low copper brows; short, bristly flame-red hair and a close-trimmed red beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; fair, freckled skin with a light dusting of red hair on the chest",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-strapped shrine tabard, clinging shirt",
+  "clothes": "a damson wool shrine tabard strapped close at both sides over his massive chest and waist, a clinging frost-blue ribbed shirt stretched over his thick arms and shoulders, rows of knotted butter-yellow charm cords hanging from both shoulders, fitted dark damson trousers and soft brown leather boots",
+  "palette": [
+   [
+    "damson",
+    "#5f3352"
+   ],
+   [
+    "butter yellow",
+    "#ecd58a"
+   ],
+   [
+    "frost blue",
+    "#a9c9dc"
+   ]
+  ],
+  "kit": "a cluster of small handmade wooden charms on butter-yellow cords, glowing softly with his blessing",
+  "variant": "handmade blessed charms on cords",
+  "work": "Tailoring: braids cord and mends the company's torn shirts and cloaks in the tailor's workshop",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "bodyHair": "light"
  }
 ]

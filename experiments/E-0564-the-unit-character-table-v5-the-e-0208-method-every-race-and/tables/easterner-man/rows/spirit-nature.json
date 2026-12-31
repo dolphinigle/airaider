@@ -158,5 +158,45 @@
   "heritage": "japanese",
   "skin": "light tan",
   "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Korean spider-spirit geomancer",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A charming older Korean geomancer who advises lords where to build, always to his own gain, beside his spider spirit.",
+  "personality": "manipulative, charming, patient, perceptive",
+  "expression": "warm, knowing smile, eyes measuring you",
+  "face": "a Korean face with fair, finely lined skin, high cheekbones, a straight refined nose and a firm jaw; black hair with silver temples swept back from the brow, a trimmed moustache and short beard, warm amber eyes under smooth dark brows",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, fair, finely lined skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "side-fastened campaign coat with cape",
+  "clothes": "a warm cocoa campaign coat fastened down one side, cut close over the chest and flaring to the knee with a flash of bright cobalt lining, a broad cocoa shoulder cape embroidered with silver-mint webs, a plain cocoa belt, dark cocoa trousers, tall polished boots",
+  "palette": [
+   [
+    "warm cocoa",
+    "#5a3424"
+   ],
+   [
+    "silver mint",
+    "#cfe6dc"
+   ],
+   [
+    "bright cobalt",
+    "#2f5fe0"
+   ]
+  ],
+  "kit": "a glowing cat-sized spider spirit with fine threads of light, and a round brass geomancer's compass",
+  "variant": "spider spirit",
+  "work": "Negotiation: brokers land and building deals for the company, with a share for himself",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

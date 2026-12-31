@@ -158,5 +158,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Roman wall-shattering singer",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A short-tempered Roman singer whose enchanted roar shatters walls and whose anger is gone a minute later.",
+  "personality": "hot-tempered, loud, touchy, honest, quickly forgiving",
+  "expression": "a flushed scowl with flared nostrils, about to shout",
+  "face": "a handsome Roman face, fair skin that flushes red over the cheeks, wild, thick dark auburn curls, a short full beard along a heavy square jaw, blazing hazel eyes under strong brows, a bold high-bridged nose, a wide full mouth",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, fair skin flushed red at the neck and chest",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "stage tunic with chest window",
+  "clothes": "a fitted hip-length poppy-red stage tunic with a big round window baring his chest, edged all round in hot-pink ruffles, short sleeves split to the shoulder and lined in hot pink, a plain inky-indigo belt, close-fitting inky-indigo breeches and low poppy-red leather boots",
+  "palette": [
+   [
+    "poppy red",
+    "#ee2f1f"
+   ],
+   [
+    "hot pink",
+    "#ff8fb0"
+   ],
+   [
+    "inky indigo",
+    "#1d1f5e"
+   ]
+  ],
+  "kit": "an enchanted roar that spreads in visible red and pink rings of sound and cracks stone",
+  "variant": "wall-shattering voice magic",
+  "work": "Artistry: sings loud, stirring songs for the evening crowd on the stage",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

@@ -184,5 +184,42 @@
   "kit": "a bearded hand axe and a coil of braided snare cords",
   "variant": "hand axe and snares",
   "work": "Survival: sets snares for hares and dresses their hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "Elf marsh wildfowler",
+  "archetypeFamily": "smiling schemer",
+  "twist": "An agreeable elf wildfowler who sides warmly with whoever is present and betrays their secrets at the next campfire.",
+  "personality": "false, agreeable, charming, gossiping, unsure of himself",
+  "expression": "a warm, open smile with a sharp sideways glance",
+  "face": "a golden-skinned adult elf face with pointed ears, smooth long rose-brown hair coiled in a low knot at one side, light grey eyes with a slight upward tilt, slim brows, a fine high-bridged nose, a wide, mobile mouth and a tapered clean-shaven jaw",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, golden skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "roomy calf-length linen kaftan",
+  "clothes": "a roomy duck-egg blue linen kaftan falling to the calf in soft, light folds, closed at the front with a small neat collar, broad dark-violet cuffs turned back from slim wrists, loose reed-russet trousers tucked into soft reed-russet leather wading boots",
+  "palette": [
+   [
+    "duck-egg blue",
+    "#a2d9d3"
+   ],
+   [
+    "dark violet",
+    "#48286c"
+   ],
+   [
+    "reed russet",
+    "#b8642c"
+   ]
+  ],
+  "kit": "a pair of painted wooden decoy ducks and a folded net of knotted reed cord",
+  "variant": "decoy ducks and reed net",
+  "work": "Survival: lures and nets wild ducks and geese for the kitchen"
  }
 ]

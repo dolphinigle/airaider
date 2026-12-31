@@ -193,5 +193,44 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-6",
+  "name": "European zoo mistress",
+  "archetypeFamily": "schemer",
+  "twist": "A gracious, ruthless European zoo mistress who greets every guest warmly and feeds her hyenas with perfect calm.",
+  "personality": "courteous, ruthless, warm-mannered, patient, dangerous",
+  "expression": "a warm hostess's smile with cold eyes",
+  "face": "a European face with smooth ivory skin, softly rounded cheeks, a neat firm chin, a slightly aquiline nose and full mulberry lips; cold pale green eyes under tapered dark brows; glossy mahogany hair in a sleek side-swept chignon",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth ivory skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded hide riding dress",
+  "clothes": "a pistachio hide riding dress moulded close to the body from a high burnt-saffron collar down to the knee, fastened along the front with a single line of small pearl buttons; long, smooth mulberry leather gloves past the elbow, a slim burnt-saffron belt and heeled mulberry riding boots",
+  "palette": [
+   [
+    "pistachio",
+    "#b4e07a"
+   ],
+   [
+    "mulberry",
+    "#7a0f4c"
+   ],
+   [
+    "burnt saffron",
+    "#e08a1e"
+   ]
+  ],
+  "kit": "long silver meat tongs and a pair of braided mulberry leather hyena leads",
+  "variant": "silver meat tongs, hyena leads",
+  "work": "animal handling: feeds, trains and keeps the hyenas and other strange beasts at the zoo",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

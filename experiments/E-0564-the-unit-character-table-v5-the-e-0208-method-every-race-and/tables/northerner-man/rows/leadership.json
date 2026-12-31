@@ -203,5 +203,46 @@
   "skin": "pale",
   "dress": "dragonkin",
   "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Slavic mead-hall captain",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A tipsy, affectionate Slavic captain who welcomes every recruit with mead and sobers instantly when one is hurt.",
+  "personality": "affectionate, tipsy, merry, generous, protective",
+  "expression": "flushed, loving, slightly drunken grin",
+  "face": "a handsome Slavic face with ruddy fair skin, flushed full cheeks, wide cheekbones, a broad rounded nose and deep laugh lines; tousled auburn curls falling over the forehead, a full curly auburn beard, warm grey-green eyes under thick auburn brows",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, ruddy fair skin with thick auburn hair over the chest, belly and forearms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug quilted captain's doublet",
+  "clothes": "a snug pear-green quilted captain's doublet, buttoned one hole wrong and stretched over his big chest and round belly, foam-cream cords looped at the shoulders, a broad blueberry officer's sash around the waist, sleeves pushed up over hairy forearms, fitted blueberry wool trousers, brown leather boots with folded tops",
+  "palette": [
+   [
+    "pear green",
+    "#a3b83a"
+   ],
+   [
+    "blueberry",
+    "#2e3570"
+   ],
+   [
+    "foam cream",
+    "#f5e8c4"
+   ]
+  ],
+  "kit": "a big wooden tankard of foaming mead and a brass muster bell with a wooden handle",
+  "variant": "mead tankard and brass muster bell",
+  "work": "Leadership: recruiter who welcomes newcomers and signs them on over a shared drink",
+  "heritage": "slavic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "standard"
  }
 ]

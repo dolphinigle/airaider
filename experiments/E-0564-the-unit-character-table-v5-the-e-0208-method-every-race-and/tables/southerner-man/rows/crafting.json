@@ -199,5 +199,45 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-6",
+  "name": "Beach islander shell-comb carver",
+  "archetypeFamily": "lecher",
+  "twist": "A silver-tongued Beach comb carver who makes a perfect comb for every sweetheart and leaves by morning.",
+  "personality": "romantic, flirtatious, smooth, fickle, confident",
+  "expression": "slow inviting smile, soft lowered gaze",
+  "face": "a Beach islander face, Polynesian, tanned golden skin, smooth high cheekbones, a softly rounded nose, full curved lips, a clean-shaven fine jaw, honey-brown eyes with heavy lashes, sun-bleached dark-gold hair in one loose long braid over the shoulder",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, tanned golden skin showing through sheer cloth",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer closed tunic",
+  "clothes": "a sheer blush-pink gauze tunic closed at the throat with a small tortoiseshell button, his sculpted chest and abs showing through the thin cloth, long trailing sleeves, fitted deep-teal breeches with fine leaf stitching down the seams, a slim tortoiseshell-brown belt, soft deep-teal ankle boots",
+  "palette": [
+   [
+    "blush pink",
+    "#f2a9b4"
+   ],
+   [
+    "deep teal",
+    "#0f5257"
+   ],
+   [
+    "tortoiseshell",
+    "#8a4b1e"
+   ]
+  ],
+  "kit": "a fine-toothed comb saw and a few polished tortoiseshell combs",
+  "variant": "fine comb saw, shell combs",
+  "work": "Crafting: saws, carves and polishes combs and small woodenware in the workshop",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "elven"
  }
 ]

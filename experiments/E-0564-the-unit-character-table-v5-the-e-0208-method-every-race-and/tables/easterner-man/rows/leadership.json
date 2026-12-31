@@ -198,5 +198,45 @@
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Japanese rebel drill trainer",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious Japanese drill trainer who takes the outcasts nobody wanted and defies every officer for them.",
+  "personality": "defiant, rough, proud, fiercely loyal",
+  "expression": "chin up, a hard glare and a crooked smirk",
+  "face": "a Japanese face with light tan skin, a hard square jaw, high cheekbones, a strong straight nose, a healed slash scar from the left cheekbone to the jaw, narrow dark brown eyes under sharp angled brows, brassy blond hair swept high off the brow, shaved sides",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, light tan skin",
+  "mark": "face scar: healed slash from left cheekbone to jaw",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "long regimental coat worn open",
+  "clothes": "a shin-length chalk-white regimental coat with the collar turned up and an acid-lime lining, thrown open over a tight oxblood undershirt that stretches across his huge chest and abs, a wide oxblood cloth belt, very wide chalk-white trousers gathered at the ankles and heavy oxblood boots",
+  "palette": [
+   [
+    "chalk white",
+    "#f1eee6"
+   ],
+   [
+    "oxblood",
+    "#5c1522"
+   ],
+   [
+    "acid lime",
+    "#b9dc2e"
+   ]
+  ],
+  "kit": "a large conch signal horn on an acid-lime cord and a worn wooden training sword",
+  "variant": "conch horn and training sword",
+  "work": "Leadership: drill trainer, turns the recruits other officers rejected into one loyal squad",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
  }
 ]

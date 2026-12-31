@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "European shadow-hound footwoman",
+  "archetypeFamily": "sweetheart",
+  "twist": "An eager, devoted European footwoman who follows her captain everywhere and sends her shadow hound to earn praise.",
+  "personality": "devoted, eager, affectionate, loyal, easily delighted",
+  "expression": "shining, hopeful eyes and an eager, open smile",
+  "face": "a European face, adult, pretty and open; rosy fair skin with light freckles over the cheeks, a softly squared jaw, a short straight nose and a wide, full mouth; big brown eyes under soft brows; fluffy auburn-brown hair in two low, floppy side tails",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, rosy fair skin with light freckles on the cheeks",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "tight footman's jacket with fitted breeches",
+  "clothes": "a caramel wool footman's jacket cut tight to the waist, with a short standing collar, long close sleeves and rows of black braid across the buttoned front; a soft sky-blue neckcloth tied at the throat, high-waisted fitted black breeches with a slim caramel side stripe, and polished black leather knee boots",
+  "palette": [
+   [
+    "caramel",
+    "#b9783f"
+   ],
+   [
+    "shadow black",
+    "#1f1c22"
+   ],
+   [
+    "sky blue",
+    "#8cc4e8"
+   ]
+  ],
+  "kit": "a full-grown, bounding hound of living black shadow with smoky edges and bright sky-blue eyes",
+  "variant": "bounding shadow hound",
+  "work": "Cooking: carries dishes from the kitchen and serves the tables in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

@@ -160,5 +160,45 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "European sundew-spirit druid",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A patient, courteous European druid who smiles while his glowing sundew spirit slowly tightens around struggling enemies.",
+  "personality": "cruel, patient, tidy, courteous, attentive",
+  "expression": "a soft, delighted smile with unblinking, interested eyes",
+  "face": "a European face with pale fair skin, fine high cheekbones, a slim straight nose, a long clean-shaven jaw and thin, curved lips; pale grey eyes under smooth level brows; sleek dark gold hair parted in the centre and falling to the jaw",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, pale fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose robe with leaf-cut hem",
+  "clothes": "a loose floor-length celery-green linen robe falling straight from the shoulders to a hem cut in pointed leaves, a high plain collar, wide sleeves neatly pinned back at the elbows with small wooden pins to show their carmine lining, a thin bark-brown cord belt, soft bark-brown shoes",
+  "palette": [
+   [
+    "celery green",
+    "#c9d6a3"
+   ],
+   [
+    "sundew carmine",
+    "#b3224f"
+   ],
+   [
+    "bark brown",
+    "#3d2b22"
+   ]
+  ],
+  "kit": "a giant glowing sundew spirit, its long carmine tendrils tipped with shining drops of sticky light",
+  "variant": "giant sundew spirit",
+  "work": "Intimidation: trains new thralls with quiet, courteous strictness at the Training Pit",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
  }
 ]

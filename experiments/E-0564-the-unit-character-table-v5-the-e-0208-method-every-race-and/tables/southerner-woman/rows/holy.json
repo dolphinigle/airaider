@@ -154,5 +154,44 @@
   "heritage": "tribal",
   "skin": "brown",
   "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Indian radiant-parasol dowager",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A grand Indian dowager who commands her great house in battle and shelters it beneath a radiant parasol.",
+  "personality": "haughty, commanding, gracious, dutiful, brave",
+  "expression": "a cool, lofty smile with lowered lashes",
+  "face": "an Indian face, rich brown skin, a stately, beautiful woman in her early fifties, dark mahogany hair with broad silver streaks in a high rolled updo hung with fine gold chains, light brown eyes with fine lines at the corners, a long elegant nose, full lips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth rich brown shoulders, arms and back",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered draped gown, bare back",
+  "clothes": "a bright turquoise silk gown draped in soft folds from one shoulder, leaving the other shoulder, both arms and the whole back bare, gathered close at the waist by a broad sun-gold belt and falling to the floor, a long sweeping royal-plum silk train behind, flat gold sandals",
+  "palette": [
+   [
+    "bright turquoise",
+    "#4fb6c2"
+   ],
+   [
+    "sun gold",
+    "#f0b92f"
+   ],
+   [
+    "royal plum",
+    "#5c1f3d"
+   ]
+  ],
+  "kit": "a royal-plum parasol with a deep gold fringe, casting a dome of warm holy light",
+  "variant": "gold-fringed radiant parasol",
+  "work": "leadership: steward who runs the company's household and gives everyone their duties",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

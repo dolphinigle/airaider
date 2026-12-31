@@ -158,5 +158,45 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "European runaway castle guard",
+  "archetypeFamily": "sly rogue",
+  "twist": "A grinning European runaway castle guard who laughs at every order and shoots a cut-down garrison crossbow.",
+  "personality": "rebellious, cocky, charming, reckless, shameless",
+  "expression": "lazy crooked grin, daring half-lidded eyes",
+  "face": "a roguishly handsome European face with fair, sun-reddened skin, a strong slightly crooked nose, broad cheekbones and a heavy jaw; dark red-brown hair slicked back over shaved sides, a rough full beard, hazel eyes under thick slanted brows, gold hoops in both ears",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle; fair skin reddened by sun across the shoulders",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest with a bolt strap",
+  "clothes": "a bare chest and stomach crossed by one broad tar-black leather strap holding a row of short crossbow bolts, low-slung tar-black breeches fitted close over his heavy thighs, a wide hot magenta silk sash knotted at one hip, bright gold hoop earrings, bare arms, worn black leather ankle boots",
+  "palette": [
+   [
+    "hot magenta",
+    "#c21e78"
+   ],
+   [
+    "tar black",
+    "#1c1a1d"
+   ],
+   [
+    "hoop gold",
+    "#e0b040"
+   ]
+  ],
+  "kit": "a cut-down garrison crossbow with a shortened stock, painted magenta, and a chest strap of short bolts",
+  "variant": "cut-down garrison crossbow painted magenta",
+  "work": "roguery: charms the wealthy guests as a courtier in the salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern"
  }
 ]

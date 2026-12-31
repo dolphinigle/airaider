@@ -154,5 +154,44 @@
   "heritage": "japanese",
   "skin": "tanned",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Korean temple incense heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A pampered Korean temple heiress who burns costly sacred incense and is politely amazed by ordinary hardship.",
+  "personality": "spoiled, sheltered, generous, easily surprised",
+  "expression": "raised brows and parted lips in polite, pampered surprise",
+  "face": "a Korean face, adult and lovely, fair, dewy skin, a smooth oval shape with high soft cheekbones, a delicate straight nose, glossy pink lips, large round hazel eyes, honey-brown hair in a thick crown braid set with pearl pins, loose lengths falling behind",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, fair, dewy skin at her throat and hands",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered brocade ceremonial robe",
+  "clothes": "a layered ceremonial robe of heavy lychee-pink brocade, crossed and closed at the chest under a broad pearl-sewn collar, huge wide sleeves lined in jade mint, a bright gold sash tied high to mark the waist, full skirts falling to a long trailing hem, pink silk slippers",
+  "palette": [
+   [
+    "lychee pink",
+    "#d9788f"
+   ],
+   [
+    "jade mint",
+    "#a9d6bd"
+   ],
+   [
+    "bright gold",
+    "#d8a93a"
+   ]
+  ],
+  "kit": "a long-handled gold incense burner with a pierced lid, trailing ribbons of fragrant, softly glowing smoke",
+  "variant": "long-handled gold incense burner",
+  "work": "artistry: plays the long silk-stringed zither and sings for the evening guests",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

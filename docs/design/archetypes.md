@@ -849,7 +849,7 @@ One or two a week. By what the event does.
 
 ### brainwashed
 
-**Who:** Somebody took their will apart long ago and left a smile in its place. Now and then something of their own looks out, and they do not know what to do with it.
+**Who:** Under a spell. Somebody took hold of their mind with magic long ago, and nobody ever lifted it, so they do as they are told and smile. It is wearing thin: now and then something of their own looks out, and they do not know what to do with it.
 
 **Talks:** Flat and halting, in very short pieces, words split by pauses. Falls back on a few stock phrases, "I obey", "I am happy to serve".
 
@@ -861,7 +861,7 @@ One or two a week. By what the event does.
 - Before a fight: "Tell me...when to stop."
 - Hurt: "It hurts. That is...fine."
 - A win: "We have...won. I will smile now."
-- At the fort: "I like...the rain. Is that...allowed?"
+- At the fort: "I like...the rain. That is me. Not...the spell."
 
 ### reformed villain
 
@@ -3672,7 +3672,7 @@ One or two a week. By what the event does.
 | boisterous bruiser | Wrathful, Gregarious, Brave, Reckless | Quiet, Craven | Defiant | Loves a good fight, and you just gave them one every day |
 | born leader | Brave, Calm, Diligent | Craven, Lazy | Protector | Carries the worries of everyone in the cells |
 | braggart | Proud, Deceitful, Craven, Gregarious | Humble, Quiet | Snitch | Was always behind the wagon, and now somebody else can take the blame |
-| brainwashed | Calm, Quiet, Zealous | Cynical, Wrathful | Brainwashed | The will was gone and the smile fixed before the capture |
+| brainwashed | Calm, Quiet, Zealous | Cynical, Wrathful | Brainwashed | They were under the spell before the capture, and still are |
 | bully | Cruel, Wrathful, Craven | Kind, Humble | Violent | Made small again, and hits so nobody dares think it |
 | by-the-book | Diligent, Stubborn, Temperate, Honest | Fickle, Reckless, Deceitful | Docile | Follows the rules given, and these are the rules now |
 | casanova | Lustful, Fickle, Gregarious, Deceitful | Chaste, Quiet | Charmer | One more town, one more heart, and this one has keys |

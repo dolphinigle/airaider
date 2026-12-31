@@ -183,5 +183,42 @@
   "variant": "pipe, lens and notebook",
   "work": "Roguery: keeps company with nobles at the Salon and draws out their secrets by listening",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Wolfkin sugared-pear courtier",
+  "archetypeFamily": "nice guy",
+  "twist": "A trusting, wide-eyed wolfkin courtier who offers sugared pears to every guest and believes every word they say.",
+  "personality": "innocent, trusting, affectionate, sincere",
+  "expression": "big round eyes, open delighted smile",
+  "face": "a sweet, handsome adult malamute's face with fluffy soft grey fur, a broad white muzzle and white brows, big round warm-brown eyes, a soft black nose, thick upright ears with white insides; plush short fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, fluffy soft grey fur with a white furry chest and belly, a thick plumed grey tail",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug velvet court tunic, neck ribbon",
+  "clothes": "a hip-length blossom-pink velvet tunic, snug over his broad chest and firm middle, with long close sleeves and turned-back pear-green cuffs, a big sky-blue silk ribbon tied in a bow at the neck, a narrow pear-green belt, fitted cream trousers, soft sky-blue court shoes",
+  "palette": [
+   [
+    "blossom pink",
+    "#f4b6c8"
+   ],
+   [
+    "sky blue",
+    "#5fb4e6"
+   ],
+   [
+    "pear green",
+    "#b7cf5a"
+   ]
+  ],
+  "kit": "a round silver tray of small sugared pears, with a pair of silver serving tongs",
+  "variant": "silver tray of sugared pears",
+  "work": "Roguery: welcomes guests at the Salon with sweets and kind company",
+  "mark": ""
  }
 ]

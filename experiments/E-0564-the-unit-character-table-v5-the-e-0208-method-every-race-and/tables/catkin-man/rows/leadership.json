@@ -184,5 +184,42 @@
   "kit": "a shoulder-high gold staff topped with a hooded snake with green glass eyes, and a heavy gold seal ring",
   "variant": "snake staff and seal ring",
   "work": "Leadership: steward, runs the household staff, appointments and guest lists in the great hall"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Catkin battle-hungry drill captain",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken catkin drill captain who longs for real battle and gladly fights whole squads of recruits alone.",
+  "personality": "battle-hungry, fearless, soft-spoken, without grudges",
+  "expression": "a hungry, burning stare with a slow fanged smile",
+  "face": "a handsome adult tiger's face with dark blood-orange fur and thick black stripes, a white muzzle, rounded ears, pale ice-blue eyes, one broad pale slash down the left cheek to the jaw, long wild black hair growing from his crown, tied in a high topknot",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; dark blood-orange fur with thick black stripes, a white furry chest and a long, heavy black-ringed tail",
+  "mark": "face: one broad pale slash down the left cheek to the jaw",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "gouged enamelled full plate",
+  "clothes": "deeply gouged bone-yellow enamelled full plate with bare gunmetal showing in every gash, the breastplate moulded to his massive chest and closed at a gunmetal collar, broad rounded shoulder plates, heavy gauntlets, plated legs and boots, a wide hot-magenta sash wound tight around his waist and knotted at the left hip",
+  "palette": [
+   [
+    "bone yellow",
+    "#e3d3a0"
+   ],
+   [
+    "gunmetal",
+    "#4a5058"
+   ],
+   [
+    "hot magenta",
+    "#c42a7c"
+   ]
+  ],
+  "kit": "a long training glaive with a broad blunted steel blade and a worn dark wooden shaft",
+  "variant": "long blunted training glaive",
+  "work": "Leadership: drill trainer, spars alone against whole squads of recruits in the drill yard"
  }
 ]

@@ -143,5 +143,41 @@
   "kit": "a creeping ivy spirit of glowing green vines with small pale flowers",
   "variant": "ivy spirit",
   "work": "Nature: trains and prunes the garden's climbing beans, grapes and roses"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Dragonkin rooster-spirit brawler",
+  "archetypeFamily": "tomboy",
+  "twist": "A boisterous dragonkin shaman who brawls beside her glowing rooster spirit and buys drinks for the losers.",
+  "personality": "boisterous, brawling, hearty, friendly, generous",
+  "expression": "a huge, laughing grin with her chin up",
+  "face": "clear ruddy tan skin; a broad, merry adult face with apple cheeks, a square chin and a sturdy nose; bright blue slit-pupilled eyes; straw-blonde hair in two thick, messy braids tied with red rooster feathers; short, thick cream horns curving up and back",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; clear ruddy tan skin; a heavy brick-red dragon tail covered in scales, thick at the base, with broad plates along the top",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder shirt with feather-fringed kilt",
+  "clothes": "a loose foam-cream linen shirt with a low gathered neckline, slipping off one shoulder, sleeves rolled to the elbow, tucked into a broad grape-violet sash; a knee-length barn-red wool kilt with a fringe of rooster feathers along the hem, cream cloth wraps round the fists, and sturdy brown leather boots",
+  "palette": [
+   [
+    "barn red",
+    "#a8372c"
+   ],
+   [
+    "foam cream",
+    "#f3e4c3"
+   ],
+   [
+    "grape violet",
+    "#6b3fa0"
+   ]
+  ],
+  "kit": "a glowing ember-gold fighting rooster spirit with a long, flame-bright tail and sharp spurs; bare wrapped fists",
+  "variant": "fighting rooster spirit",
+  "work": "Lore: keeps the tavern bar, pours the ale and tells the company old stories"
  }
 ]

@@ -89,5 +89,50 @@
   "jobPiece": "two brass hand mirrors",
   "keepsake": "",
   "work": "Priest: dances before the altar, scattering blessed sunlight over the worshippers with his mirrors"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-3",
+  "name": "Catkin fever-healer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A quiet catkin healer who stopped hoping long ago and still pours healing light for every wounded fighter.",
+  "personality": "resigned, quiet, gentle, without expectations",
+  "expression": "a lowered, empty gaze and a faint, tired mouth",
+  "face": "a fine-featured, handsome adult black panther face, soft black fur with a smoky-brown muzzle, a dark nose, dim pale-amber eyes under heavy lids; tousled chin-length dark-plum hair growing out of his crown fur and hanging over his brow, the rounded ears clear",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, soft black fur, a smoky-brown furry chest, a slim black tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted healer's coat-tunic with hose",
+  "clothes": "a skin-close healer's coat-tunic of washed-rose cloth, ending at the hip, its long sleeves tight over his arms, the hooks missing from chest to navel so the front gapes over his furry chest and abs, a limp old-linen collar; threadbare faded-slate hose, close on the thighs and thin at the knees, bare paws",
+  "palette": [
+   [
+    "washed rose",
+    "#b98a8c"
+   ],
+   [
+    "faded slate",
+    "#6b7078"
+   ],
+   [
+    "old linen",
+    "#d8cdb8"
+   ]
+  ],
+  "kit": "a dented tin pitcher with a curved handle, pouring a stream of liquid golden light",
+  "variant": "pitcher of liquid light",
+  "disposition": "Resigned",
+  "before": "A night healer in a fever hospital nobody left",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a dented tin pitcher",
+  "keepsake": "",
+  "work": "Priest: pours healing light over the sick at the shrine, one after another, without a word"
  }
 ]

@@ -146,5 +146,42 @@
   "variant": "blessed bread",
   "work": "Cooking: bakes the morning bread and serves supper",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Wolfkin vow-stone pilgrim challenger",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive wolfkin pilgrim who swings a sacred vow stone and must outdo every other believer.",
+  "personality": "competitive, proud, tireless, hot-tempered, devout",
+  "expression": "challenging smirk, chin up, eyes locked on you",
+  "face": "a bold, handsome adult wolf's face with red-russet fur, a crisp white muzzle, a straight snout with a dark nose, fierce golden-orange eyes under sharp slanted brows, tall russet ears with white insides; short, spiky dark brown hair growing out of his crown fur, swept upward",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; short red-russet fur, a white furry chest and stomach, a bushy russet tail with a white tip",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest, vow rope and short trunks",
+  "clothes": "a thick twisted magenta vow rope slung over one shoulder and across his bare white-furred chest, knotted at the opposite hip, snug short deep-jade trunks with a flat woven waistband, pale-sky cloth wraps wound from ankle to knee, bare paws; his arms, chest, abs and thighs all show",
+  "palette": [
+   [
+    "vow magenta",
+    "#d12c86"
+   ],
+   [
+    "deep jade",
+    "#0f6b4a"
+   ],
+   [
+    "pale sky",
+    "#a9d4ee"
+   ]
+  ],
+  "kit": "a heavy round vow stone carved with plain spirals, glowing faintly sky blue, on a short thick rope grip",
+  "variant": "rope-gripped vow stone",
+  "work": "Athletics: hauls water and stacks logs in the Work Yard, always racing the others",
+  "mark": ""
  }
 ]

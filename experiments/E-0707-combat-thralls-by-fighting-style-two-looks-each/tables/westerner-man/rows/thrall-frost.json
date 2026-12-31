@@ -94,5 +94,53 @@
   "jobPiece": "a frosted bronze water jug",
   "keepsake": "",
   "work": "Mage: pours soft snow over overheated spell crystals until they cool"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-3",
+  "name": "European fleet-admiral thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding European admiral whose shouted orders turn to ice and who treats his captors as his crew.",
+  "personality": "commanding, self-assured, impatient, dignified, unbothered",
+  "expression": "an expectant look with one brow raised and the chin high",
+  "face": "a European face with fair, wind-reddened skin, a strong straight nose, broad cheekbones and a heavy square bare chin; thick dark-gold hair brushed back from a high brow; grand side whiskers joined to a full moustache; commanding bright blue eyes",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle; fair skin, wind-reddened at the neck and hands",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval admiral's coat worn as a cape",
+  "clothes": "a battered salt-white admiral's coat worn cape-like over the shoulders, its copper epaulettes frayed and tarnished, a tight high-collared waistcoat of faded damson wool buttoned over his barrel chest, a broad worn-copper sash round the waist, fitted white breeches with patched knees, scuffed dark knee boots",
+  "palette": [
+   [
+    "salt white",
+    "#e4dfd0"
+   ],
+   [
+    "worn copper",
+    "#a8683c"
+   ],
+   [
+    "faded damson",
+    "#6b4560"
+   ]
+  ],
+  "kit": "a dented brass speaking trumpet, pale ice and freezing mist pouring from its wide frosted bell",
+  "variant": "ice-breathing brass speaking trumpet",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Still in charge",
+  "before": "An admiral who commanded a northern war fleet",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar closes round his neck over the high waistcoat collar, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a brass speaking trumpet that breathes ice",
+  "keepsake": "",
+  "work": "Mage: freezes the tower's cold-store basins solid with loud, crisp orders"
  }
 ]

@@ -178,5 +178,41 @@
   "kit": "a cut-glass decanter of dark red wine and a heavy old iron cellar key on a velvet ribbon",
   "variant": "decanter and key",
   "work": "Lore: barkeep who runs the wine cellar and gathers old stories and secrets from the guests"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-6",
+  "name": "Orc treaty archivist",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A jaded orc archivist who files broken treaties and expects every new promise to fail.",
+  "personality": "cynical, jaded, dry, disappointed",
+  "expression": "a tired half-smile with one doubting eyebrow raised",
+  "face": "a handsome adult orc face with dusky grey-olive skin, a long narrow shape, high cheekbones, a fine aquiline nose, slim neat tusks, long pointed ears, weary amber eyes with light shadows beneath, and long, careless dark brown hair, half tied back",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth dusky grey-olive skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open tailcoat over low-buttoned waistcoat",
+  "clothes": "a rumpled faded-ink-violet wool tailcoat hanging open over a fitted, low-buttoned tobacco waistcoat, its fronts lying close and fully covering the breasts, a loosened pale-verdigris neckcloth trailing at the throat, slim ink-violet trousers and worn tobacco leather ankle boots; the collarbones and a modest V of skin below them show",
+  "palette": [
+   [
+    "faded ink violet",
+    "#4b4170"
+   ],
+   [
+    "tobacco",
+    "#94622f"
+   ],
+   [
+    "pale verdigris",
+    "#8fbfae"
+   ]
+  ],
+  "kit": "a corded bundle of old treaty scrolls with broken wax seals and trailing faded ribbons",
+  "variant": "bundle of treaty scrolls with broken wax seals",
+  "work": "Lore: scribe who sorts and files old treaties and contracts in the archive"
  }
 ]

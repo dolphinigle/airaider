@@ -185,5 +185,42 @@
   "kit": "a man-high iron tower shield and a spiked mace",
   "variant": "tower shield, spiked mace",
   "work": "pillories: keeps the locked thralls meek"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-6",
+  "name": "Dragonkin crescent-shield duellist",
+  "archetypeFamily": "bad boy",
+  "twist": "A playful, smug dragonkin who taps opponents with his sword's flat side and sweetly praises each failed attack.",
+  "personality": "teasing, smug, playful, quick, unhurried",
+  "expression": "a lazy, knowing grin with laughing eyes and the head tilted",
+  "face": "a roguishly handsome adult dragon face with glossy emerald-green scales, a white jaw and throat, a strong, medium-long snout with a squared chin, slim polished dragon horns sweeping up and back, smooth sides to his head, no ears, short dark-red hair swept back, pale gold eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy emerald-green scales, a white scaled chest and belly, an emerald-green tail with a low crest of spikes",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped knit shirt, bare midriff",
+  "clothes": "a high-necked cerulean knit shirt with long tight sleeves, stretched over his chest and cropped at the ribs, his scaled abs and waist bare below it, low-slung wine-red hose fitted close to the hips and legs, a broad shell-pink leather sword belt, wine-red ankle boots",
+  "palette": [
+   [
+    "cerulean",
+    "#1f8fe0"
+   ],
+   [
+    "wine red",
+    "#6e1730"
+   ],
+   [
+    "shell pink",
+    "#f6c6cf"
+   ]
+  ],
+  "kit": "a slim steel sidesword with a curved guard, and a light crescent-shaped shield in cerulean with a steel rim",
+  "variant": "sidesword, crescent shield",
+  "work": "Roguery: courtier who teases and charms the wealthy guests at the Salon"
  }
 ]

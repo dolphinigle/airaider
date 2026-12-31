@@ -158,5 +158,45 @@
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-5",
+  "name": "Korean blushing cudgel fighter",
+  "archetypeFamily": "lecher",
+  "twist": "A lustful Korean cudgel fighter who cannot stop staring at handsome men and blushes whenever they catch him.",
+  "personality": "lustful, bashful, warm, honest, brave",
+  "expression": "a burning blush, eyes sliding down, a guilty bitten smile",
+  "face": "a Korean face with fair, easily reddened skin, a strong rounded jaw, clean-shaven, a straight nose with a soft tip, full lips, round dark brown eyes under thick straight brows, soft black hair cut short with a side-swept fringe",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, fair skin that flushes pink across the chest",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, fitted riding coat",
+  "clothes": "a fitted kingfisher-teal riding coat held by one button at the waist, its wide dark-cherry lapels framing a bare chest, sleeves close over his thick arms, dark-cherry turned-back cuffs, snug shell-pink riding breeches and tall dark-cherry boots; the pecs and upper abs show between the lapels",
+  "palette": [
+   [
+    "kingfisher teal",
+    "#0f9aa0"
+   ],
+   [
+    "dark cherry",
+    "#5a1024"
+   ],
+   [
+    "shell pink",
+    "#f6c9c0"
+   ]
+  ],
+  "kit": "a stout six-sided hardwood cudgel with a polished copper cap and a dark-cherry leather grip",
+  "variant": "six-sided copper-capped cudgel",
+  "work": "Doctor: heats the baths and scrubs the backs of tired mercenaries in the bathhouse",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

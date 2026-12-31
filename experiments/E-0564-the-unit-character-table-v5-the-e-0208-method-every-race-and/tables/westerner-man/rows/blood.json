@@ -199,5 +199,45 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-6",
+  "name": "European crimson-dough blood mage",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly European blood mage who kneads crimson light like dough and shares its strength with hungry friends.",
+  "personality": "food-loving, jolly, generous, hearty, contented",
+  "expression": "a wide, hungry grin with rosy, dimpled cheeks",
+  "face": "a handsome European face with rosy fair skin, a broad straight nose, full dimpled cheeks and a strong wide jaw under a short round sandy-brown beard; tousled sandy-brown curls; merry blue eyes under thick, soft brows",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "kitchen tabard over balloon-sleeved shirt",
+  "clothes": "a wide cherry-red kitchen tabard over chest and belly, tied at both hips with broad cloth bows, worn over a roomy butter-yellow linen shirt with full balloon sleeves gathered at the wrists, loose plum wool trousers and sturdy plum leather shoes; only his face, neck and hands show",
+  "palette": [
+   [
+    "cherry red",
+    "#c2203a"
+   ],
+   [
+    "butter yellow",
+    "#f5dd8c"
+   ],
+   [
+    "plum jam",
+    "#6d2a55"
+   ]
+  ],
+  "kit": "a big, soft mass of glowing crimson light, kneaded and stretching like bread dough",
+  "variant": "kneaded crimson light dough",
+  "work": "Cooking: kneads the bread and cooks hearty stews in the company kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

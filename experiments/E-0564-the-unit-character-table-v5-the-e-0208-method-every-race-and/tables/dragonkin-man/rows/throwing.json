@@ -149,5 +149,42 @@
   "variant": "weighted iron horseshoes",
   "work": "cooking: mess-hall cook who ladles out stew and fresh bread to the company",
   "lowerGarment": "snug oat wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Dragonkin three-bladed knife thrower",
+  "archetypeFamily": "narcissist",
+  "twist": "A smug dragonkin who throws three-bladed knives and considers himself the cleverest man in the company.",
+  "personality": "smug, self-satisfied, quick-tongued, stubborn, stylish",
+  "expression": "a knowing smirk with one brow raised and the chin held high",
+  "face": "a striking adult dragon face with glossy snow-white scales, a charcoal lower jaw, a straight, strong, square-tipped snout, high cheek ridges, slim upswept dragon horns with black tips, smooth sides to his head, no ears, no head hair, cool amber eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy snow-white scales, a smooth snow-white tail with a charcoal blade tip",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "embossed leather cuirass with half-cape",
+  "clothes": "a fitted chartreuse leather cuirass shaped to his chest and abs and buckled shut at the sides, a gold laurel embossed across the breast, a high pointed collar, a short lacquer-black half-cape over one shoulder, close black sleeves, fitted black trousers and polished black boots with gold buckles",
+  "palette": [
+   [
+    "chartreuse",
+    "#b5c92e"
+   ],
+   [
+    "lacquer black",
+    "#1d1d22"
+   ],
+   [
+    "laurel gold",
+    "#cf9f35"
+   ]
+  ],
+  "kit": "a set of large three-bladed steel throwing knives with black-wrapped centres and a flat black leather case",
+  "variant": "large three-bladed throwing knives",
+  "work": "lore: curator who explains the finest old pieces to visitors at the museum"
  }
 ]

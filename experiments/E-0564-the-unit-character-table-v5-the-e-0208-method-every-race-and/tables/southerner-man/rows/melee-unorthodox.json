@@ -160,5 +160,45 @@
   "heritage": "indian",
   "skin": "brown",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-5",
+  "name": "Tribal long-whip etiquette master",
+  "archetypeFamily": "gentleman",
+  "twist": "A faultlessly proper Tribal etiquette master who fights with a long whip and blushes at his own thoughts.",
+  "personality": "proper, controlled, polite, secretly lustful, easily flustered",
+  "expression": "a stern, composed face betrayed by a deep flush",
+  "face": "a Tribal face, warm brown skin with a deep flush across high wide cheekbones, a broad straight nose, full firm lips, a fine clean-shaven jaw, dark eyes behind a thin gold monocle, very short black hair with a razor-straight side parting",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, warm brown skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight high-collared long tunic",
+  "clothes": "a tight mulberry long tunic with a high stiff collar, buttoned to the chin with a straight row of small ivory buttons, following every line of his flat chest and narrow waist, spotless ivory gloves, narrow cool-grey trousers pressed to a sharp crease, polished dark shoes",
+  "palette": [
+   [
+    "mulberry",
+    "#7d2450"
+   ],
+   [
+    "ivory",
+    "#f6f0e0"
+   ],
+   [
+    "cool grey",
+    "#8d939c"
+   ]
+  ],
+  "kit": "a long braided leather whip with a slim, neatly wrapped grip",
+  "variant": "long braided leather whip",
+  "work": "Roguery: the Salon's courtier, teaching guests fine manners and courtly charm",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

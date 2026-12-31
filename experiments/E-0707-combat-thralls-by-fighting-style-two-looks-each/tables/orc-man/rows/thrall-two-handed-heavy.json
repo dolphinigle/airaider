@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-3",
+  "name": "Orc barrel-maker thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A frightened orc barrel maker who hides behind his enormous hammer and flinches at every kind word.",
+  "personality": "fearful, jumpy, mistrustful, gentle, obedient",
+  "expression": "wide anxious eyes, worried brows and a trembling lip",
+  "face": "soft fern-grey skin, a broad, gentle, handsome adult face with a rounded nose, full cheeks and a sturdy jaw, short rounded tusks, fluffy mouse-brown hair with a fringe into his eyes, a short soft beard, big round pale-blue eyes",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, soft fern-grey skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "three frayed sackcloth shirts in faded cornflower blue and oatmeal, layered to the hips, their uneven hems showing one below another, loose open necklines, wide sleeves pushed up over his massive forearms, a knitted dull-raspberry cap with long ear flaps, baggy oatmeal trousers with blue-patched knees, oatmeal cloth foot wraps",
+  "palette": [
+   [
+    "faded cornflower blue",
+    "#6f86a0"
+   ],
+   [
+    "oatmeal",
+    "#cdbf9f"
+   ],
+   [
+    "dull raspberry",
+    "#96546a"
+   ]
+  ],
+  "kit": "a huge two-handed hammer with an iron-hooped oak barrel for its head and a thick wooden haft",
+  "variant": "barrel-headed great hammer",
+  "disposition": "Fearful",
+  "before": "A barrel maker in a quiet wine village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "He wears one rough hide collar round his bare neck, fastened with a dull iron buckle.",
+  "jobPiece": "barrel-headed two-handed hammer",
+  "keepsake": "",
+  "work": "Crafting: crafter, fits oak staves into buckets and taps the iron hoops down gently"
+ }
+]

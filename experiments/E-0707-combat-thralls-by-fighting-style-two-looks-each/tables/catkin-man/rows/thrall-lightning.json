@@ -43,5 +43,50 @@
   "jobPiece": "a long narrow peat spade",
   "keepsake": "",
   "work": "Mage: charges rows of copper storm jars gently, one small spark at a time"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Catkin amber-polisher thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A peaceful catkin amber polisher who fights with a crackling amber globe and lets no prison trouble him.",
+  "personality": "serene, unafraid, forgiving, patient, warm",
+  "expression": "peaceful half-closed eyes and a faint, untroubled smile",
+  "face": "a beautiful, calm adult black panther face, deep black fur with a smoky-grey muzzle, a black nose, clear sea-green eyes; shoulder-length wavy honey-blond hair growing out of his crown fur, swept back behind the rounded ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, sleek deep black fur, a smoky-grey furry chest, a long black tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sleeveless knitted one-piece, open back",
+  "clothes": "a sleeveless, ankle-length one-piece of faded spruce-green knitted wool, stretched skin-close over his chest, abs and thighs, its back scooped deep to the waist, a wide old-cream ribbed band hugging his middle, both knees worn through to the black fur, dull-copper darning along the seams, arms and paws bare",
+  "palette": [
+   [
+    "faded spruce",
+    "#4f7263"
+   ],
+   [
+    "old cream",
+    "#d9cdb0"
+   ],
+   [
+    "dull copper",
+    "#a5683f"
+   ]
+  ],
+  "kit": "a large, smoothly polished globe of clear golden amber, crackling with golden static",
+  "variant": "polished amber globe",
+  "disposition": "Serene",
+  "before": "An amber polisher in a quiet workshop by the sea",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord of plaited straw is tied round his left ankle.",
+  "jobPiece": "a large polished amber globe",
+  "keepsake": "a small raw amber drop on a copper-brown cord round his neck",
+  "work": "Mage: rubs amber globes with wool until they hold a steady golden charge"
  }
 ]

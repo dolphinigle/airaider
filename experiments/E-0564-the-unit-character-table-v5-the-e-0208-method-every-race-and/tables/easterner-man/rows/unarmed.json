@@ -159,5 +159,45 @@
   "skin": "light tan",
   "dress": "eastern",
   "lowerGarment": "a thick violet wrestling loincloth wound in broad flat folds round the waist and snug between the legs with nothing hanging from it"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Korean white-gloved gentleman fighter",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty Korean gentleman fighter who judges everyone's manners and defeats them with gloved slaps and wrist throws.",
+  "personality": "snobbish, refined, scornful, secretly insecure",
+  "expression": "one raised brow, looking down his nose",
+  "face": "a Korean face with fair, clear skin, a long refined shape, a high straight nose, fine arched brows and a clean-shaven, elegant jaw; straight ash silver hair cut to the chin with an exact side parting, cold grey-violet eyes",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, fair, clear skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long loose frock coat",
+  "clothes": "a long, loose powder-lilac frock coat falling in clean folds to the calves, wide claret cuffs turned back at the wrists, a full ivory lace neckcloth folded high at the throat, straight ivory trousers, polished claret shoes, spotless white gloves",
+  "palette": [
+   [
+    "powder lilac",
+    "#cbbbe0"
+   ],
+   [
+    "claret",
+    "#6d1530"
+   ],
+   [
+    "ivory",
+    "#f4eedd"
+   ]
+  ],
+  "kit": "a pair of spotless white gloves on empty hands, no weapon",
+  "variant": "gloved backhand slaps and wrist throws",
+  "work": "Roguery: receives noble guests at the Salon and corrects the other courtiers' manners",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

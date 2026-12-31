@@ -163,5 +163,46 @@
   "skin": "ruddy fair",
   "dress": "wolfkin",
   "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-6",
+  "name": "Slavic disdainful buckler officer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A disdainful Slavic with war pick and buckler who scorns his whole company and always arrives to shield them.",
+  "personality": "disdainful, bitter, proud, sharp-tongued, dependable",
+  "expression": "a curled lip, looking down his nose",
+  "face": "a Slavic face with pale skin, sharp high cheekbones, a long high-bridged nose, a lean, clean-shaven jaw and a finely cut mouth; sleek black hair parted at the side and falling to the cheekbone, slim black brows over cold amber-grey eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, pale, even skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "sleeveless officer's surcoat with gorget",
+  "clothes": "a sleeveless ash-violet officer's surcoat cut close to his narrow waist and falling to the knee, its bone-white lapels buttoned back with old brass buttons, an old brass gorget at the throat, full bone-white shirt sleeves gathered at the wrists, a slim black belt, fitted ash-violet breeches, tall black riding boots",
+  "palette": [
+   [
+    "ash violet",
+    "#8a819b"
+   ],
+   [
+    "bone white",
+    "#ece5d6"
+   ],
+   [
+    "old brass",
+    "#b08b3c"
+   ]
+  ],
+  "kit": "a one-handed steel war pick with a long curved spike and a small round steel buckler",
+  "variant": "war pick and steel buckler",
+  "work": "Leadership: steward who keeps the company's duty rosters and sharply corrects every careless mistake",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
  }
 ]

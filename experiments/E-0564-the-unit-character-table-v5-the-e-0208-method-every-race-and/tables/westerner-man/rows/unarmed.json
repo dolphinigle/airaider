@@ -161,5 +161,45 @@
   "skin": "fair",
   "dress": "western",
   "lowerGarment": "a plain short aqua linen loincloth wrapped close around the hips"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "European joint-lock fighter",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A kind but controlling European joint-lock fighter who pins opponents neatly and must have everything in order.",
+  "personality": "controlling, tidy, watchful, kind, restless",
+  "expression": "a tight, polite smile with eyes that check everything",
+  "face": "a clean-cut, handsome European face with fair, even-toned skin, short medium brown hair combed into an exact side parting, sharp grey eyes under level brown brows, a slender straight nose, neat thin lips and a smooth, clearly cut jaw",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair, even-toned skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "crossed jacket and pleated hakama",
+  "clothes": "a crisp citron-yellow cotton jacket crossed neatly over the chest and tucked in flat, its wide sleeves tied back with powder-blue cord to bare the strong forearms, long ink-violet hakama with sharp knife pleats tied at the narrow waist in an even knot, white split-toed socks and flat straw sandals",
+  "palette": [
+   [
+    "citron",
+    "#d8e03a"
+   ],
+   [
+    "ink violet",
+    "#35245e"
+   ],
+   [
+    "powder blue",
+    "#a9c8f0"
+   ]
+  ],
+  "kit": "no weapon, only his bare hands for exact joint locks and pins",
+  "variant": "precise joint locks and pins",
+  "work": "leadership: steward who keeps the stores, rosters and rooms in perfect order",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

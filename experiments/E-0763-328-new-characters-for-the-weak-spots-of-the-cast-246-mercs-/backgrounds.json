@@ -1,0 +1,1302 @@
+{
+"catkin-man/animal-companion-5": [
+"Traveler",
+2
+],
+"catkin-man/fae-5": [
+"Soldier",
+1
+],
+"catkin-man/melee-natural-or-beast-5": [
+"Fighter",
+1
+],
+"catkin-man/thrall-natural-weapons-3": [
+"Laborer",
+2
+],
+"catkin-woman/animal-companion-5": [
+"Beast Handler",
+2
+],
+"catkin-woman/faith-5": [
+"Fighter",
+1
+],
+"catkin-woman/thrall-lightning-3": [
+"Assassin",
+2
+],
+"dragonkin-man/draconic-5": [
+"Thief",
+2
+],
+"dragonkin-man/lightning-5": [
+"Merchant",
+2
+],
+"dragonkin-man/thrall-draconic-3": [
+"Laborer",
+1
+],
+"dragonkin-man/thrall-polearm-3": [
+"Soldier",
+2
+],
+"dragonkin-man/weapon-and-shield-6": [
+"Fighter",
+2
+],
+"dragonkin-woman/spirit-nature-5": [
+"Shaman",
+2
+],
+"dragonkin-woman/thrall-ranged-unorthodox-3": [
+"Assassin",
+2
+],
+"easterner-man/draconic-5": [
+"Mercenary",
+2
+],
+"easterner-man/magic-unorthodox-5": [
+"Wizard",
+2
+],
+"easterner-man/roguery-6": [
+"Courtier",
+2
+],
+"easterner-man/thrall-natural-weapons-3": [
+"Attendant",
+2
+],
+"easterner-man/unarmed-5": [
+"Fighter",
+2
+],
+"easterner-woman/elemental-5": [
+"Wizard",
+2
+],
+"easterner-woman/leadership-6": [
+"Officer",
+1
+],
+"easterner-woman/roguery-6": [
+"Courtier",
+2
+],
+"easterner-woman/thrall-blood-3": [
+"Merchant",
+2
+],
+"elf-man/blood-5": [
+"Wizard",
+2
+],
+"elf-man/elemental-5": [
+"Wizard",
+2
+],
+"elf-man/lightning-5": [
+"Wizard",
+2
+],
+"elf-man/survival-6": [
+"Hunter",
+2
+],
+"elf-man/thrall-lightning-3": [
+"Wizard",
+2
+],
+"elf-man/unarmed-5": [
+"Fighter",
+2
+],
+"elf-woman/doctor-6": [
+"Healer",
+2
+],
+"elf-woman/fire-5": [
+"Soldier",
+2
+],
+"elf-woman/thrall-dual-wield-3": [
+"Fighter",
+2
+],
+"northerner-man/animal-handling-6": [
+"Beast Handler",
+2
+],
+"northerner-man/elemental-5": [
+"Wizard",
+2
+],
+"northerner-man/lightning-5": [
+"Engineer",
+2
+],
+"northerner-man/thrall-dark-3": [
+"Knight",
+1
+],
+"northerner-man/thrall-ranged-unorthodox-3": [
+"Laborer",
+2
+],
+"northerner-man/weapon-and-shield-6": [
+"Officer",
+2
+],
+"northerner-woman/lightning-5": [
+"Noble",
+2
+],
+"orc-man/blood-5": [
+"Wizard",
+2
+],
+"orc-man/lightning-5": [
+"Wizard",
+2
+],
+"orc-man/roguery-6": [
+"Courtier",
+2
+],
+"orc-man/thrall-dark-3": [
+"Assassin",
+2
+],
+"orc-man/thrall-single-weapon-3": [
+"Scholar",
+2
+],
+"orc-man/unarmed-5": [
+"Fighter",
+2
+],
+"orc-woman/elemental-5": [
+"Wizard",
+2
+],
+"orc-woman/lightning-5": [
+"Wizard",
+2
+],
+"orc-woman/ranged-unorthodox-5": [
+"Craftsman",
+2
+],
+"orc-woman/thrall-frost-3": [
+"Sailor",
+2
+],
+"orc-woman/unarmed-5": [
+"Fighter",
+2
+],
+"southerner-man/dark-5": [
+"Fighter",
+2
+],
+"southerner-man/elemental-5": [
+"Knight",
+1
+],
+"southerner-man/lightning-5": [
+"Entertainer",
+2
+],
+"southerner-man/melee-unorthodox-5": [
+"Scholar",
+1
+],
+"southerner-man/spirit-nature-5": [
+"Shaman",
+2
+],
+"southerner-man/two-handed-heavy-5": [
+"Scholar",
+2
+],
+"southerner-woman/holy-5": [
+"Noble",
+2
+],
+"southerner-woman/ranged-unorthodox-5": [
+"Knight",
+2
+],
+"southerner-woman/thrall-faith-3": [
+"Priest",
+2
+],
+"southerner-woman/throwing-5": [
+"Fighter",
+1
+],
+"westerner-man/athletics-6": [
+"Laborer",
+2
+],
+"westerner-man/elemental-5": [
+"Wizard",
+2
+],
+"westerner-man/leadership-7": [
+"Officer",
+2
+],
+"westerner-man/ranged-unorthodox-5": [
+"Soldier",
+1
+],
+"westerner-man/thrall-lightning-3": [
+"Farmer",
+1
+],
+"westerner-man/unarmed-5": [
+"Fighter",
+2
+],
+"westerner-woman/dark-5": [
+"Attendant",
+2
+],
+"westerner-woman/frost-5": [
+"Wizard",
+2
+],
+"westerner-woman/melee-natural-or-beast-5": [
+"Merchant",
+2
+],
+"westerner-woman/survival-6": [
+"Hunter",
+2
+],
+"westerner-woman/two-handed-heavy-5": [
+"Noble",
+2
+],
+"wolfkin-man/bow-5": [
+"Hunter",
+1
+],
+"wolfkin-man/faith-5": [
+"Traveler",
+1
+],
+"wolfkin-man/lore-6": [
+"Scholar",
+2
+],
+"wolfkin-man/negotiation-6": [
+"Merchant",
+2
+],
+"wolfkin-man/thrall-dual-wield-3": [
+"Officer",
+2
+],
+"wolfkin-man/thrall-two-handed-heavy-3": [
+"Soldier",
+2
+],
+"wolfkin-woman/elemental-5": [
+"Wizard",
+2
+],
+"wolfkin-woman/frost-5": [
+"Soldier",
+2
+],
+"wolfkin-woman/spirit-unorthodox-5": [
+"Artist",
+1
+],
+"wolfkin-woman/thrall-ranged-unorthodox-3": [
+"Farmer",
+1
+],
+"wolfkin-woman/two-handed-graceful-5": [
+"Soldier",
+2
+],
+"catkin-man/athletics-6": [
+"Laborer",
+2
+],
+"catkin-man/fire-5": [
+"Noble",
+2
+],
+"catkin-man/spirit-nature-5": [
+"Shaman",
+2
+],
+"catkin-man/throwing-5": [
+"Knight",
+2
+],
+"catkin-woman/blood-5": [
+"Noble",
+2
+],
+"catkin-woman/fire-5": [
+"Laborer",
+1
+],
+"catkin-woman/thrall-natural-weapons-3": [
+"Soldier",
+2
+],
+"dragonkin-man/elemental-5": [
+"Apprentice",
+2
+],
+"dragonkin-man/mining-6": [
+"Laborer",
+2
+],
+"dragonkin-man/thrall-holy-3": [
+"Official",
+1
+],
+"dragonkin-man/throwing-5": [
+"Fighter",
+2
+],
+"dragonkin-woman/animal-companion-5": [
+"Fighter",
+1
+],
+"dragonkin-woman/thrall-animal-companion-3": [
+"Entertainer",
+1
+],
+"dragonkin-woman/weapon-and-shield-5": [
+"Fighter",
+2
+],
+"easterner-man/holy-5": [
+"Healer",
+2
+],
+"easterner-man/nature-6": [
+"Farmer",
+2
+],
+"easterner-man/single-weapon-5": [
+"Fighter",
+2
+],
+"easterner-man/thrall-polearm-3": [
+"Laborer",
+2
+],
+"easterner-man/weapon-and-shield-5": [
+"Traveler",
+1
+],
+"easterner-woman/fae-5": [
+"Soldier",
+2
+],
+"easterner-woman/lightning-5": [
+"Wizard",
+2
+],
+"easterner-woman/smithing-6": [
+"Smith",
+2
+],
+"easterner-woman/thrall-fae-3": [
+"Officer",
+2
+],
+"elf-man/crossbow-5": [
+"Soldier",
+2
+],
+"elf-man/faith-5": [
+"Knight",
+2
+],
+"elf-man/ranged-unorthodox-5": [
+"Mercenary",
+1
+],
+"elf-man/tailoring-6": [
+"Tailor",
+2
+],
+"elf-man/thrall-natural-weapons-3": [
+"Soldier",
+2
+],
+"elf-woman/artistry-6": [
+"Entertainer",
+2
+],
+"elf-woman/elemental-5": [
+"Wizard",
+2
+],
+"elf-woman/frost-5": [
+"Entertainer",
+1
+],
+"elf-woman/thrall-two-handed-heavy-3": [
+"Laborer",
+2
+],
+"northerner-man/crossbow-5": [
+"Hunter",
+2
+],
+"northerner-man/faith-5": [
+"Priest",
+2
+],
+"northerner-man/magic-unorthodox-5": [
+"Wizard",
+2
+],
+"northerner-man/thrall-draconic-3": [
+"Beast Handler",
+2
+],
+"northerner-man/thrall-single-weapon-3": [
+"Soldier",
+1
+],
+"northerner-woman/elemental-5": [
+"Wizard",
+1
+],
+"northerner-woman/roguery-6": [
+"Entertainer",
+2
+],
+"orc-man/dark-5": [
+"Wizard",
+2
+],
+"orc-man/nature-6": [
+"Farmer",
+2
+],
+"orc-man/single-weapon-5": [
+"Fighter",
+1
+],
+"orc-man/thrall-firearm-3": [
+"Soldier",
+2
+],
+"orc-man/thrall-two-handed-heavy-3": [
+"Craftsman",
+2
+],
+"orc-woman/athletics-6": [
+"Laborer",
+2
+],
+"orc-woman/faith-5": [
+"Priest",
+2
+],
+"orc-woman/lore-6": [
+"Scholar",
+2
+],
+"orc-woman/spirit-nature-5": [
+"Shaman",
+2
+],
+"orc-woman/thrall-natural-weapons-3": [
+"Entertainer",
+2
+],
+"southerner-man/cooking-6": [
+"Cook",
+2
+],
+"southerner-man/doctor-6": [
+"Healer",
+2
+],
+"southerner-man/faith-5": [
+"Priest",
+2
+],
+"southerner-man/lore-6": [
+"Scholar",
+2
+],
+"southerner-man/nature-6": [
+"Farmer",
+2
+],
+"southerner-man/thrall-bow-3": [
+"Soldier",
+2
+],
+"southerner-woman/artistry-6": [
+"Entertainer",
+2
+],
+"southerner-woman/magic-unorthodox-5": [
+"Soldier",
+1
+],
+"southerner-woman/roguery-6": [
+"Courtier",
+2
+],
+"southerner-woman/thrall-natural-weapons-3": [
+"Outlaw",
+2
+],
+"southerner-woman/unarmed-5": [
+"Apprentice",
+2
+],
+"westerner-man/blood-6": [
+"Wizard",
+2
+],
+"westerner-man/fae-5": [
+"Attendant",
+1
+],
+"westerner-man/magic-unorthodox-5": [
+"Entertainer",
+2
+],
+"westerner-man/spirit-nature-5": [
+"Shaman",
+2
+],
+"westerner-man/thrall-melee-unorthodox-3": [
+"Noble",
+2
+],
+"westerner-woman/animal-companion-5": [
+"Beast Handler",
+2
+],
+"westerner-woman/doctor-6": [
+"Healer",
+2
+],
+"westerner-woman/leadership-6": [
+"Official",
+2
+],
+"westerner-woman/polearm-5": [
+"Courtier",
+2
+],
+"westerner-woman/thrall-holy-3": [
+"Priest",
+1
+],
+"westerner-woman/unarmed-5": [
+"Officer",
+2
+],
+"wolfkin-man/doctor-6": [
+"Healer",
+2
+],
+"wolfkin-man/firearm-5": [
+"Sailor",
+1
+],
+"wolfkin-man/magic-unorthodox-5": [
+"Soldier",
+2
+],
+"wolfkin-man/polearm-5": [
+"Jailer",
+2
+],
+"wolfkin-man/thrall-firearm-3": [
+"Hunter",
+1
+],
+"wolfkin-woman/athletics-6": [
+"Laborer",
+2
+],
+"wolfkin-woman/fae-5": [
+"Official",
+2
+],
+"wolfkin-woman/melee-unorthodox-5": [
+"Jailer",
+2
+],
+"wolfkin-woman/thrall-fae-3": [
+"Merchant",
+2
+],
+"wolfkin-woman/thrall-spirit-unorthodox-3": [
+"Shaman",
+2
+],
+"catkin-man/dark-5": [
+"Outlaw",
+2
+],
+"catkin-man/leadership-6": [
+"Officer",
+2
+],
+"catkin-man/thrall-holy-3": [
+"Healer",
+2
+],
+"catkin-man/two-handed-graceful-5": [
+"Traveler",
+1
+],
+"catkin-woman/crossbow-5": [
+"Knight",
+2
+],
+"catkin-woman/holy-5": [
+"Wizard",
+2
+],
+"catkin-woman/thrall-polearm-3": [
+"Soldier",
+2
+],
+"dragonkin-man/holy-5": [
+"Nomad",
+2
+],
+"dragonkin-man/nature-6": [
+"Farmer",
+2
+],
+"dragonkin-man/thrall-lightning-3": [
+"Soldier",
+2
+],
+"dragonkin-man/two-handed-graceful-5": [
+"Courtier",
+2
+],
+"dragonkin-woman/faith-5": [
+"Priest",
+2
+],
+"dragonkin-woman/thrall-blood-3": [
+"Outlaw",
+2
+],
+"easterner-man/animal-handling-7": [
+"Beast Handler",
+2
+],
+"easterner-man/leadership-6": [
+"Officer",
+2
+],
+"easterner-man/polearm-5": [
+"Soldier",
+2
+],
+"easterner-man/spirit-nature-5": [
+"Shaman",
+1
+],
+"easterner-man/thrall-throwing-3": [
+"Merchant",
+2
+],
+"easterner-woman/animal-handling-6": [
+"Beast Handler",
+2
+],
+"easterner-woman/faith-5": [
+"Priest",
+1
+],
+"easterner-woman/melee-natural-or-beast-5": [
+"Fighter",
+1
+],
+"easterner-woman/spirit-nature-5": [
+"Shaman",
+2
+],
+"elf-man/animal-handling-6": [
+"Beast Handler",
+2
+],
+"elf-man/doctor-6": [
+"Healer",
+2
+],
+"elf-man/holy-5": [
+"Healer",
+2
+],
+"elf-man/smithing-6": [
+"Smith",
+2
+],
+"elf-man/thrall-dual-wield-3": [
+"Merchant",
+2
+],
+"elf-man/thrall-two-handed-heavy-3": [
+"Laborer",
+2
+],
+"elf-woman/athletics-6": [
+"Laborer",
+2
+],
+"elf-woman/fae-5": [
+"Outlaw",
+1
+],
+"elf-woman/survival-6": [
+"Hunter",
+2
+],
+"elf-woman/throwing-5": [
+"Fighter",
+1
+],
+"northerner-man/dark-5": [
+"Knight",
+1
+],
+"northerner-man/holy-5": [
+"Healer",
+2
+],
+"northerner-man/roguery-6": [
+"Courtier",
+2
+],
+"northerner-man/thrall-fae-3": [
+"Soldier",
+2
+],
+"northerner-man/thrall-spirit-unorthodox-3": [
+"Laborer",
+2
+],
+"northerner-woman/faith-5": [
+"Priest",
+2
+],
+"northerner-woman/thrall-bow-3": [
+"Soldier",
+2
+],
+"orc-man/fire-5": [
+"Wizard",
+2
+],
+"orc-man/negotiation-6": [
+"Merchant",
+2
+],
+"orc-man/survival-6": [
+"Hunter",
+2
+],
+"orc-man/thrall-magic-unorthodox-3": [
+"Craftsman",
+1
+],
+"orc-man/throwing-5": [
+"Noble",
+2
+],
+"orc-woman/blood-5": [
+"Traveler",
+2
+],
+"orc-woman/fire-5": [
+"Mercenary",
+2
+],
+"orc-woman/magic-unorthodox-5": [
+"Mercenary",
+2
+],
+"orc-woman/thrall-dual-wield-3": [
+"Mercenary",
+2
+],
+"orc-woman/thrall-throwing-3": [
+"Entertainer",
+2
+],
+"southerner-man/crafting-6": [
+"Craftsman",
+2
+],
+"southerner-man/draconic-5": [
+"Beast Handler",
+2
+],
+"southerner-man/fire-5": [
+"Wizard",
+2
+],
+"southerner-man/magic-unorthodox-5": [
+"Wizard",
+2
+],
+"southerner-man/polearm-5": [
+"Thief",
+2
+],
+"southerner-man/thrall-faith-3": [
+"Priest",
+2
+],
+"southerner-woman/doctor-7": [
+"Healer",
+2
+],
+"southerner-woman/melee-natural-or-beast-5": [
+"Fighter",
+1
+],
+"southerner-woman/thrall-crossbow-3": [
+"Sailor",
+2
+],
+"southerner-woman/thrall-polearm-3": [
+"Officer",
+2
+],
+"southerner-woman/weapon-and-shield-5": [
+"Noble",
+1
+],
+"westerner-man/crossbow-5": [
+"Soldier",
+2
+],
+"westerner-man/frost-5": [
+"Wizard",
+2
+],
+"westerner-man/nature-6": [
+"Farmer",
+2
+],
+"westerner-man/spirit-unorthodox-5": [
+"Shaman",
+1
+],
+"westerner-man/throwing-5": [
+"Smith",
+2
+],
+"westerner-woman/animal-handling-6": [
+"Beast Handler",
+2
+],
+"westerner-woman/draconic-5": [
+"Witch",
+1
+],
+"westerner-woman/lightning-5": [
+"Entertainer",
+1
+],
+"westerner-woman/single-weapon-5": [
+"Fighter",
+1
+],
+"westerner-woman/thrall-lightning-3": [
+"Craftsman",
+1
+],
+"westerner-woman/weapon-and-shield-5": [
+"Traveler",
+1
+],
+"wolfkin-man/draconic-5": [
+"Soldier",
+2
+],
+"wolfkin-man/holy-5": [
+"Fighter",
+2
+],
+"wolfkin-man/melee-unorthodox-5": [
+"Cook",
+2
+],
+"wolfkin-man/ranged-unorthodox-5": [
+"Engineer",
+2
+],
+"wolfkin-man/thrall-frost-3": [
+"Attendant",
+1
+],
+"wolfkin-woman/bow-5": [
+"Soldier",
+1
+],
+"wolfkin-woman/faith-5": [
+"Priest",
+2
+],
+"wolfkin-woman/roguery-6": [
+"Entertainer",
+2
+],
+"wolfkin-woman/thrall-holy-3": [
+"Entertainer",
+2
+],
+"wolfkin-woman/thrall-throwing-3": [
+"Merchant",
+2
+],
+"catkin-man/doctor-6": [
+"Healer",
+2
+],
+"catkin-man/magic-unorthodox-5": [
+"Wizard",
+2
+],
+"catkin-man/thrall-lightning-3": [
+"Craftsman",
+2
+],
+"catkin-man/weapon-and-shield-5": [
+"Fighter",
+1
+],
+"catkin-woman/doctor-6": [
+"Healer",
+2
+],
+"catkin-woman/leadership-6": [
+"Officer",
+2
+],
+"catkin-woman/thrall-ranged-unorthodox-3": [
+"Noble",
+2
+],
+"dragonkin-man/leadership-6": [
+"Officer",
+2
+],
+"dragonkin-man/spirit-unorthodox-5": [
+"Shaman",
+1
+],
+"dragonkin-man/thrall-magic-unorthodox-3": [
+"Attendant",
+2
+],
+"dragonkin-man/unarmed-6": [
+"Fighter",
+2
+],
+"dragonkin-woman/nature-6": [
+"Farmer",
+2
+],
+"dragonkin-woman/thrall-melee-unorthodox-3": [
+"Thief",
+2
+],
+"easterner-man/blood-5": [
+"Wizard",
+2
+],
+"easterner-man/lightning-5": [
+"Attendant",
+2
+],
+"easterner-man/ranged-unorthodox-5": [
+"Entertainer",
+2
+],
+"easterner-man/thrall-fire-3": [
+"Entertainer",
+1
+],
+"easterner-man/thrall-two-handed-heavy-3": [
+"Farmer",
+2
+],
+"easterner-woman/athletics-6": [
+"Laborer",
+2
+],
+"easterner-woman/holy-5": [
+"Wizard",
+2
+],
+"easterner-woman/ranged-unorthodox-5": [
+"Assassin",
+2
+],
+"easterner-woman/spirit-unorthodox-5": [
+"Thief",
+2
+],
+"elf-man/athletics-6": [
+"Laborer",
+2
+],
+"elf-man/dual-wield-5": [
+"Entertainer",
+2
+],
+"elf-man/leadership-6": [
+"Officer",
+2
+],
+"elf-man/spirit-nature-5": [
+"Shaman",
+2
+],
+"elf-man/thrall-holy-3": [
+"Attendant",
+2
+],
+"elf-man/two-handed-graceful-5": [
+"Traveler",
+1
+],
+"elf-woman/bow-5": [
+"Soldier",
+2
+],
+"elf-woman/faith-5": [
+"Priest",
+1
+],
+"elf-woman/thrall-draconic-3": [
+"Beast Handler",
+1
+],
+"northerner-man/animal-companion-5": [
+"Scholar",
+2
+],
+"northerner-man/doctor-6": [
+"Healer",
+2
+],
+"northerner-man/leadership-6": [
+"Officer",
+2
+],
+"northerner-man/single-weapon-5": [
+"Mercenary",
+1
+],
+"northerner-man/thrall-natural-weapons-3": [
+"Attendant",
+2
+],
+"northerner-man/thrall-two-handed-graceful-3": [
+"Noble",
+2
+],
+"northerner-woman/holy-5": [
+"Mercenary",
+2
+],
+"northerner-woman/weapon-and-shield-5": [
+"Fighter",
+1
+],
+"orc-man/leadership-6": [
+"Officer",
+2
+],
+"orc-man/polearm-5": [
+"Soldier",
+2
+],
+"orc-man/thrall-crossbow-3": [
+"Beast Handler",
+2
+],
+"orc-man/thrall-polearm-3": [
+"Laborer",
+2
+],
+"orc-man/two-handed-graceful-5": [
+"Scientist",
+2
+],
+"orc-woman/cooking-6": [
+"Cook",
+2
+],
+"orc-woman/holy-5": [
+"Knight",
+2
+],
+"orc-woman/polearm-5": [
+"Soldier",
+1
+],
+"orc-woman/thrall-elemental-3": [
+"Shaman",
+1
+],
+"orc-woman/throwing-5": [
+"Noble",
+2
+],
+"southerner-man/crossbow-5": [
+"Soldier",
+2
+],
+"southerner-man/dual-wield-5": [
+"Soldier",
+2
+],
+"southerner-man/holy-5": [
+"Healer",
+2
+],
+"southerner-man/melee-natural-or-beast-5": [
+"Scholar",
+2
+],
+"southerner-man/ranged-unorthodox-5": [
+"Officer",
+2
+],
+"southerner-man/thrall-frost-3": [
+"Farmer",
+2
+],
+"southerner-woman/faith-5": [
+"Priest",
+2
+],
+"southerner-woman/nature-6": [
+"Laborer",
+2
+],
+"southerner-woman/thrall-dark-3": [
+"Outlaw",
+2
+],
+"southerner-woman/thrall-throwing-3": [
+"Sailor",
+2
+],
+"westerner-man/animal-companion-5": [
+"Beast Handler",
+2
+],
+"westerner-man/draconic-5": [
+"Knight",
+1
+],
+"westerner-man/holy-5": [
+"Healer",
+2
+],
+"westerner-man/polearm-5": [
+"Soldier",
+2
+],
+"westerner-man/thrall-frost-3": [
+"Officer",
+2
+],
+"westerner-man/two-handed-graceful-5": [
+"Soldier",
+2
+],
+"westerner-woman/crossbow-5": [
+"Noble",
+1
+],
+"westerner-woman/elemental-5": [
+"Wizard",
+2
+],
+"westerner-woman/magic-unorthodox-5": [
+"Tailor",
+1
+],
+"westerner-woman/spirit-nature-5": [
+"Shaman",
+2
+],
+"westerner-woman/thrall-melee-unorthodox-3": [
+"Outlaw",
+2
+],
+"wolfkin-man/blood-5": [
+"Wizard",
+2
+],
+"wolfkin-man/elemental-5": [
+"Wizard",
+2
+],
+"wolfkin-man/leadership-6": [
+"Officer",
+2
+],
+"wolfkin-man/nature-6": [
+"Farmer",
+2
+],
+"wolfkin-man/roguery-6": [
+"Courtier",
+2
+],
+"wolfkin-man/thrall-lightning-3": [
+"Fighter",
+2
+],
+"wolfkin-woman/crafting-6": [
+"Craftsman",
+2
+],
+"wolfkin-woman/fire-5": [
+"Outlaw",
+2
+],
+"wolfkin-woman/smithing-6": [
+"Smith",
+2
+],
+"wolfkin-woman/thrall-lightning-3": [
+"Merchant",
+2
+],
+"wolfkin-woman/thrall-two-handed-graceful-3": [
+"Fighter",
+2
+]
+}

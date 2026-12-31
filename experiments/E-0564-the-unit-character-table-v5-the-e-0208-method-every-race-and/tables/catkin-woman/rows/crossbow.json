@@ -142,5 +142,41 @@
   "kit": "a heavy hunting crossbow with a horn-and-wood bow and an antler-inlaid stock, a hide quiver of broad boar bolts, a sheathed hunting knife",
   "variant": "heavy hunting crossbow",
   "work": "Survival: hunts boar and deer and dresses the hides at the hunting lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "Catkin dragon-crossbow champion",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A bold catkin who believes she is the chosen hero and shields everyone with her great crossbow.",
+  "personality": "heroic, grandiose, brave, selfless, utterly sincere",
+  "expression": "blazing eyes and a proud, fearless smile",
+  "face": "a striking long oval adult face with freckled tan skin, high cheekbones, a straight narrow nose and a firm chin; vivid green eyes with slit pupils under bold, lifted brows; bright turquoise hair, windswept and layered to the shoulders; golden-sand cat ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, freckled tan skin, bare arms and thighs, a sleek golden-sand cat tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "skin-close sleeveless knight's surcoat",
+  "clothes": "a sleeveless lemon-yellow knight's surcoat cut skin-close from the shoulders to the hips, a high gilded collar closed with a lion-head clasp, long front and back panels falling to the knee and leaving the thighs bare at the sides, tall chestnut leather boots and a long ultramarine-violet cape",
+  "palette": [
+   [
+    "lemon yellow",
+    "#f5d63d"
+   ],
+   [
+    "ultramarine violet",
+    "#5b4be0"
+   ],
+   [
+    "chestnut",
+    "#7a3b1e"
+   ]
+  ],
+  "kit": "a big dragon-hunting crossbow with a gilded lion-head stock, a chestnut leather case of long, heavy bolts",
+  "variant": "dragon-hunting crossbow",
+  "work": "Artistry: sings rousing ballads of heroes and dragons for the castle's guests"
  }
 ]

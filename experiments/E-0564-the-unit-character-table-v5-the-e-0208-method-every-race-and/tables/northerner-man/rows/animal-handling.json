@@ -205,5 +205,46 @@
   "dress": "southern",
   "bodyHair": "none",
   "lowerGarment": "a short wrapped lagoon blue cotton loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-6",
+  "name": "Slavic peacock keeper",
+  "archetypeFamily": "lecher",
+  "twist": "A shamelessly flirtatious Slavic peacock keeper who compliments everyone he meets as he feeds his splendid birds.",
+  "personality": "flirtatious, confident, playful, harmless, good-humoured",
+  "expression": "an inviting smile under lowered lashes",
+  "face": "a Slavic face with soft pink-fair skin, full round cheeks with deep dimples, a short straight nose and full, well-shaped lips; long-lashed grey eyes under smooth arched brows; glossy honey-ash hair in loose waves to the jaw; clean-shaven",
+  "body": "chubby",
+  "bodyText": "a chubby build, the chubby guy archetype: full round cheeks, soft thick arms, a plump chest, a thick soft waist, a soft, gently rounded belly, soft full thighs, no visible muscle; soft pink-fair skin with a light dusting of honey-ash hair on the chest",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder silk wrap blouse",
+  "clothes": "a peacock blue silk wrap blouse slipped off both shoulders to bare his plump upper chest, with full sleeves gathered at the wrists; a wide lime gold sash wound around his soft waist, draped blush pink cotton trousers gathered at the ankles, and flat lime gold leather slippers",
+  "palette": [
+   [
+    "peacock blue",
+    "#1f4fb0"
+   ],
+   [
+    "lime gold",
+    "#c9d23a"
+   ],
+   [
+    "blush pink",
+    "#f3b8c4"
+   ]
+  ],
+  "kit": "a round woven basket of golden grain, and one long, shimmering peacock plume",
+  "variant": "grain basket and peacock plume",
+  "work": "Animal Handling: feeds the peacocks, grooms their long tails and cleans their aviary at the zoo",
+  "heritage": "slavic",
+  "skin": "pink-fair",
+  "dress": "southern",
+  "bodyHair": "light"
  }
 ]

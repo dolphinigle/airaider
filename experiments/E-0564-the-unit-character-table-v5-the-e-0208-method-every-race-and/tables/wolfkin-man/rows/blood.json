@@ -147,5 +147,42 @@
   "variant": "crimson light shield",
   "work": "Alchemy: brews calming tonics and healing salves",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Wolfkin crimson-wing blood runner",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful, tireless wolfkin blood mage who races through battle on crimson light wings and cheers everyone on.",
+  "personality": "energetic, cheerful, loud, friendly, restless",
+  "expression": "huge open smile, sparkling eyes, ears high",
+  "face": "a handsome, sunny adult wolf face with honey-tan fur, a clean white muzzle with a black nose, small white brow spots, bright sparkling leaf-green eyes, tall upright ears; bouncy spiked cream-blond hair growing out of his crown fur, swept up between his clear ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, honey-tan fur with a white furry chest and stomach, a big fluffy honey-tan tail with a cream tip",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "pleated runner's kilt and racing sash",
+  "clothes": "a short pleated lime runner's kilt sitting low on his hips and ending high on his thick thighs, a broad watermelon-red racing sash crossing his otherwise bare chest from shoulder to hip and knotted there with long fluttering tails, bare arms, snug bright white cloth wraps around his shins, bare paws",
+  "palette": [
+   [
+    "runner's lime",
+    "#a8d62f"
+   ],
+   [
+    "watermelon red",
+    "#f0506a"
+   ],
+   [
+    "bright white",
+    "#fbfbf7"
+   ]
+  ],
+  "kit": "two pairs of small feathered wings of glowing crimson light, one pair at his wrists and one at his ankles",
+  "variant": "crimson light wings at wrists and ankles",
+  "work": "Athletics: hauls water and stacks logs at the Work Yard, cheering the others on",
+  "mark": ""
  }
 ]

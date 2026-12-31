@@ -48,5 +48,54 @@
   "keepsake": "",
   "lowerGarment": "a snug moss-brown wool breechclout with torn edges",
   "work": "Gladiator: splits shields with his axe once the rage takes him"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-3",
+  "name": "Nordic hall-warrior thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning Nordic hall warrior with a broad seax who agrees with his master in absolutely everything.",
+  "personality": "blindly loyal, obedient, admiring, certain, eager",
+  "expression": "wide, trusting eyes and a proud, agreeing smile",
+  "face": "a handsome Nordic face with fair skin, pink cheeks, broad cheekbones, a short straight nose and a strong shaven chin; round pale-blue eyes; copper-gold hair combed in a tidy side part; a big, brushed copper-gold walrus moustache",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, fair skin with a light dusting of copper-gold chest hair",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "splint armour, upright brass splints",
+  "clothes": "a battered cuirass of scrubbed-brass splints riveted upright round chest and belly, several missing and showing the old-cream linen shirt beneath, full dull-russet wool sleeves patched at the elbows, a wide brass-buckled belt, straight dull-russet trousers and scuffed hide boots",
+  "palette": [
+   [
+    "scrubbed brass",
+    "#b79a4e"
+   ],
+   [
+    "old cream",
+    "#e2d8bf"
+   ],
+   [
+    "dull russet",
+    "#8f5238"
+   ]
+  ],
+  "kit": "a long, broad-bladed seax with a plain wooden grip",
+  "variant": "long broad seax",
+  "work": "Leadership: steward, carries out his master's every order in the hall and nods at each one",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Blind loyalty",
+  "before": "A chieftain's sworn hall companion who cheered every plan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A smooth iron collar, polished bright, sits round his neck, its front plain all the way round.",
+  "jobPiece": "long broad-bladed seax",
+  "keepsake": ""
  }
 ]

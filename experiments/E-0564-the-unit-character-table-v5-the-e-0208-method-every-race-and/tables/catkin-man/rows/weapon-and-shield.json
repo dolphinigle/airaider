@@ -147,5 +147,42 @@
   "kit": "a one-handed steel war hammer and a battered oval shield with faded blue paint and a dented iron rim",
   "variant": "war hammer, oval shield",
   "work": "doctor: changes dressings and tends the wounded in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Catkin broadsword-and-targe gallant",
+  "archetypeFamily": "lecher",
+  "twist": "A winking catkin swordsman who flirts over his shield with friend and foe and blushes when answered.",
+  "personality": "flirty, playful, harmless, easily flustered",
+  "expression": "a bold wink above a spreading blush",
+  "face": "a handsome adult black panther's face with silky black fur that catches a warm brown sheen, a dark cocoa muzzle, high cheekbones and a strong jaw, neat rounded ears, sparkling golden-green eyes under lively brows, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; silky black fur with a warm brown sheen, a dark cocoa furry chest and a long sleek black tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-laced short satin doublet",
+  "clothes": "a waist-short cherry-red satin doublet with slashed sleeves showing a pale-pink lining, laced loosely with pink cord across a wide open chest that bares his sleek black fur, tight pale-pink breeches, a narrow cherry-red belt with a polished brass buckle, tall cherry-red leather boots with brass buckles",
+  "palette": [
+   [
+    "cherry",
+    "#d0214b"
+   ],
+   [
+    "pale pink",
+    "#f4c3cb"
+   ],
+   [
+    "polished brass",
+    "#c79a3f"
+   ]
+  ],
+  "kit": "a basket-hilted broadsword with a polished brass guard and a round targe with a scalloped brass edge",
+  "variant": "basket-hilted broadsword, scallop-edged round targe",
+  "work": "roguery: charms the guests with compliments and sweet talk as a courtier at the Salon"
  }
 ]

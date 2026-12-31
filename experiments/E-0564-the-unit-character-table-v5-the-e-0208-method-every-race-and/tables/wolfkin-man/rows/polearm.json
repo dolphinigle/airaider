@@ -147,5 +147,42 @@
   "work": "Survival: hunts boar for meat and cures the hides",
   "lowerGarment": "a short fitted boar-hide loincloth in dark bristled brown",
   "mark": "tattoo: swirling orange tribal bands round belly and upper arms"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Wolfkin needle-pike tormentor",
+  "archetypeFamily": "sadistic villain",
+  "twist": "An elegant, cruel wolfkin who fights patiently with a needle-pointed pike and savours every flinch he causes.",
+  "personality": "sadistic, patient, tidy, charming, cruel",
+  "expression": "slow pleased smile, half-closed attentive eyes",
+  "face": "a beautiful, refined adult wolf's face with glossy black fur, a dark grey muzzle, a long slim snout, half-closed wine-red eyes with dark lashes and tall pointed black ears; long smooth silver hair growing out of his crown fur, tied in a low tail, the ears clear",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; glossy black fur with a dark grey furry chest, a long, smoothly brushed black tail",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "brocade coat-dress with side slits",
+  "clothes": "a skin-close pale-lilac brocade coat-dress ending at the knee, its high collar closed at the throat, tracing his chest, abs and narrow waist, with deep side slits lined in poison green that show his black-furred thighs; long tight oxblood gloves to above the elbow and slim oxblood knee boots",
+  "palette": [
+   [
+    "pale lilac",
+    "#cfc0e8"
+   ],
+   [
+    "poison green",
+    "#8fbf1f"
+   ],
+   [
+    "oxblood",
+    "#5c0f1c"
+   ]
+  ],
+  "kit": "a slender shoulder-high awl pike with a long steel needle point, a small round guard and a black lacquered shaft",
+  "variant": "needle-pointed awl pike",
+  "work": "Intimidation: breaks in stubborn new thralls with a soft voice and endless patience",
+  "mark": ""
  }
 ]

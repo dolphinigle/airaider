@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-3",
+  "name": "Chinese grain-merchant thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A repentant Chinese grain merchant who throws iron scale weights, gives his comforts away and accepts no thanks.",
+  "personality": "repentant, honest, generous, strict with himself",
+  "expression": "earnest, ashamed eyes with a humble, closed-mouth half-smile",
+  "face": "a Chinese face with fair skin, a strong square chin, a straight high-bridged nose and broad smooth cheekbones; steady dark brown eyes under straight full brows; dark honey-blond hair combed straight back into a small tight bun; clean-shaven",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin on the neck, forearms and calves",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose calf-length robe of faded leek-green cotton, crossed over the chest and tied at the side with dull-brick cloth ties, its wide cuffs turned back over strong forearms, big chalk-blue patches at the shoulder, hip and skirt, the hem frayed; plain straw sandals",
+  "palette": [
+   [
+    "faded leek green",
+    "#6f8a5a"
+   ],
+   [
+    "chalk blue",
+    "#a9bccb"
+   ],
+   [
+    "dull brick",
+    "#96523f"
+   ]
+  ],
+  "kit": "heavy iron scale weights with ring tops, with more in a small, rough grain sack",
+  "variant": "heavy iron scale weights with ring tops",
+  "work": "Negotiation: trader, weighs out grain for buyers and always gives the full measure",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Repentant",
+  "before": "A grain merchant who sold short measures through a famine",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Thick rope hobbles both ankles, wound round each one with a short length between them, and a flat hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy iron scale weight with a ring top",
+  "keepsake": "a small dented brass scale pan on a cord"
+ }
+]

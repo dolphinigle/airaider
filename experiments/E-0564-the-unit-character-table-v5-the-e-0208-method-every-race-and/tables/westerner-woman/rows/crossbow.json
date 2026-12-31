@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "European thorn-crossbow villainess",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A gloating but kind-hearted European who vows to rule the world in darkness with her thorn-carved crossbow.",
+  "personality": "theatrical, boastful, dramatic, soft-hearted, proud",
+  "expression": "a triumphant villain's smirk, chin raised",
+  "face": "a European face with porcelain skin, a heart-shaped outline, a slim straight nose, sweeping high-arched brows and full dark lips; gleaming red-brown eyes with thick black lashes; straight black hair falling to the hips, one white lock running down beside the face",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth porcelain skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "satin tailcoat gown with chest opening",
+  "clothes": "a black satin tailcoat gown closely fitted to the waist, with wide batwing sleeves and a pointed opening at the chest, a high stiff collar, long split tails lined in poison-green silk, a broad magenta sash wound at the waist, a black satin front skirt to the knee, sheer black stockings and pointed black heeled boots",
+  "palette": [
+   [
+    "batwing black",
+    "#17131c"
+   ],
+   [
+    "poison green",
+    "#7be04a"
+   ],
+   [
+    "wicked magenta",
+    "#d0308f"
+   ]
+  ],
+  "kit": "a black wooden crossbow carved all over with thorns, and a slim black quiver of green-feathered bolts",
+  "variant": "thorn-carved black crossbow",
+  "work": "artistry: sings villains' ballads and performs dramatic tales on the tavern stage",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

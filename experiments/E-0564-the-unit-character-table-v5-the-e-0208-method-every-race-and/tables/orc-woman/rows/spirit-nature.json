@@ -142,5 +142,41 @@
   "kit": "a broad, dog-sized tortoise spirit with a glowing mossy shell dotted with tiny flowers, a wooden bowl of seeds",
   "variant": "tortoise spirit",
   "work": "Nature: plants and tends the vegetable beds in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Orc sunflower-spirit shaman",
+  "archetypeFamily": "sweetheart",
+  "twist": "An always-smiling orc shaman whose glowing sunflower spirit shields everyone while she hides her own sorrow.",
+  "personality": "ever-smiling, polite, pleasant, secretly sad",
+  "expression": "a perfect, fixed smile with sad, empty eyes",
+  "face": "smooth spring-green skin, a soft oval adult face with a small straight nose, a delicate chin and full rosy lips, two tiny polished white tusks, pointed ears, large dark teal eyes under neat curved brows, glossy chestnut hair in perfect rolled waves to the shoulders, held by a turquoise band",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth spring-green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wool dress with flared skirt",
+  "clothes": "a spotless, pressed primrose wool dress with a neat round collar and long slim sleeves, fitted close from the collar to the hips, then opening into a crisp flared skirt to just below the knee, a wide turquoise sash tied in a large bow at the waist, seed-brown stockings and polished seed-brown buttoned ankle boots",
+  "palette": [
+   [
+    "primrose",
+    "#f6e27a"
+   ],
+   [
+    "turquoise",
+    "#3fb5b0"
+   ],
+   [
+    "seed brown",
+    "#5a3a22"
+   ]
+  ],
+  "kit": "a glowing sunflower spirit as tall as her shoulder, its broad golden petals curving outward like a shield",
+  "variant": "glowing sunflower spirit with sheltering petals",
+  "work": "Cooking: serves hot meals in the mess hall and greets everyone politely"
  }
 ]

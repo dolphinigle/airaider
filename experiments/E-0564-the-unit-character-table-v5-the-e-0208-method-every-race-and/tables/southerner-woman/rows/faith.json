@@ -154,5 +154,44 @@
   "heritage": "desert",
   "skin": "brown",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Beach Island many-shrines priestess",
+  "archetypeFamily": "schemer",
+  "twist": "A charming Beach priestess who carries every shrine's charms and prays warmly for whichever side is winning.",
+  "personality": "opportunistic, charming, quick-witted, disloyal, cheerful",
+  "expression": "a warm smile, eyes already measuring the winner",
+  "face": "a Beach face, Polynesian islander features, warm tanned skin, sun-lightened chestnut hair in long loose waves gathered into a low side tail, bright hazel eyes with a slight upward tilt, softly arched brows, rounded cheekbones, a small straight nose, full smiling lips",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs; smooth sun-tanned shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "side-corded silk tabard over a leotard",
+  "clothes": "a sleeveless silk tabard patterned in peridot green and orchid violet, ending at mid-thigh, its sides open from shoulder to hem and corded in pale gold over a high-cut orchid-violet leotard, a pale gold sash sewn with small bells knotted at the waist, bare arms and legs, soft violet slippers",
+  "palette": [
+   [
+    "peridot green",
+    "#a9c437"
+   ],
+   [
+    "orchid violet",
+    "#8a3fa0"
+   ],
+   [
+    "pale gold",
+    "#ecd28a"
+   ]
+  ],
+  "kit": "a big pale gold ring strung with the holy charms of many shrines, and quick warm blessings",
+  "variant": "ring of many shrines' charms",
+  "work": "Negotiation: trades charms and brokers bargains with visiting merchants",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "catfolk"
  }
 ]

@@ -142,5 +142,41 @@
   "kit": "gold claw-shaped finger rings that send out great spirals of red-gold fire edged in violet",
   "variant": "spiralling violet-edged fire",
   "work": "lore: copies out old sagas and royal legends as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Wolfkin arsonist for hire",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A bored, drawling wolfkin arsonist for hire who burns camps and bridges and yawns at the ashes.",
+  "personality": "heartless, mercenary, bored, blunt, remorseless",
+  "expression": "a heavy-lidded, bored stare with a faint cold smirk",
+  "face": "an adult wolfkin woman's face with pale olive skin, a lean, angular shape, sharp cheekbones, a long straight nose and a thin, elegant mouth; cold light-grey eyes under dark lashes; straight ash-white hair slicked back behind the ears to the nape; narrow ash-white wolf ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; pale olive skin; a sleek ash-white wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "slashed mercenary doublet with striped hose",
+  "clothes": "a fitted, waist-length mercenary doublet in bone and soot-black panels, buttoned to a short standing collar, its puffed sleeves slashed to show verdigris-green lining; tight hose striped in bone and black, a narrow black sword belt, a flat black beret with one green feather, and close black leather knee boots",
+  "palette": [
+   [
+    "bone",
+    "#d9cfb6"
+   ],
+   [
+    "soot black",
+    "#1f1d20"
+   ],
+   [
+    "verdigris green",
+    "#2f9c80"
+   ]
+  ],
+  "kit": "a long, slow-burning matchcord that throws snaking lines of orange fire from its lit end",
+  "variant": "fire-snaking matchcord",
+  "work": "intimidation: keeps the thralls at their tasks with blunt orders and a cold stare"
  }
 ]

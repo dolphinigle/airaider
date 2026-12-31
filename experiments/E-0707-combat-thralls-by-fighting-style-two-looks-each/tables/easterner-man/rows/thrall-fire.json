@@ -95,5 +95,53 @@
   "jobPiece": "long iron casting ladle",
   "keepsake": "",
   "work": "Mage: pours molten bronze into carved moulds to make flawless spell seals"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-3",
+  "name": "Chinese kickball-champion thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A violent Chinese kickball champion who kicks blazing fireballs at people first and only thinks about it afterwards.",
+  "personality": "violent, hot-headed, impatient, fearless",
+  "expression": "a furious scowl with a clenched jaw and eyes locked on you",
+  "face": "a Chinese face with light tan skin, a wide hard jaw, a strong crooked nose and sharp cheekbones; bright hazel eyes under low, thick dark brows; sand-blond hair with dark roots, cropped very short; a full lower lip; clean-shaven",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, light tan skin on the bare chest, arms and calves",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, player's tunic burst open to the navel",
+  "clothes": "a short faded-raspberry player's tunic, its laced neckline burst open to the navel over his chest and abs, the torn cords dangling, its short sleeves ripped back to the shoulder; a wide worn-white sash wound flat round the waist; charred-blue calf-length trousers with singed hems; scuffed dark cloth shoes",
+  "palette": [
+   [
+    "faded raspberry",
+    "#a8405f"
+   ],
+   [
+    "worn white",
+    "#e4ddd0"
+   ],
+   [
+    "charred blue",
+    "#2c3544"
+   ]
+  ],
+  "kit": "fire magic: blazing fireballs as big as a kickball, driven by his kicks",
+  "variant": "blazing fireballs driven by his kicks",
+  "work": "Mage: kicks fireballs into the tower's cold furnaces until every one of them roars",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Violent",
+  "before": "A kickball champion banned for beating rival players",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick riveted iron collar sits round his neck, a rough dark iron cuff on each wrist is chained up close to it by a short, taut chain, and a rough iron band grips each flexed upper arm.",
+  "jobPiece": "a blazing fireball at his foot",
+  "keepsake": ""
  }
 ]

@@ -160,5 +160,45 @@
   "heritage": "indian",
   "skin": "brown",
   "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Desert falling-fire mage",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm, hollow-eyed Desert fire mage who catches falling fire in his bare hands and fears nothing.",
+  "personality": "fearless, detached, quiet, weary, gentle",
+  "expression": "an empty, calm gaze with a faint, indifferent smile",
+  "face": "a Desert face, deep brown skin, still pale amber eyes set deep in hollow sockets, a long high-bridged nose, sharp cheekbones, a finely cut mouth, a clean-shaven narrow jaw, long straight hair faded to ash grey, loose to the waist",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, deep brown skin, a broad pale starburst scar over the heart",
+  "mark": "body scar: a broad pale starburst scar over the heart",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless high-necked sleeveless top",
+  "clothes": "a high-necked sleeveless charred-violet linen top, close over the flat chest and fully open at the back, a hole burnt through over the heart with glowing ember-orange edges, baring the pale scar beneath, loose ash-white linen trousers low on the hips, bare feet",
+  "palette": [
+   [
+    "charred violet",
+    "#3a2a44"
+   ],
+   [
+    "ash white",
+    "#dcd8d0"
+   ],
+   [
+    "ember orange",
+    "#ff7a1a"
+   ]
+  ],
+  "kit": "a rain of small white-hot falling flames, caught in his bare hands",
+  "variant": "rain of white-hot falling fire",
+  "work": "Doctor: warms the baths and tends the sick in the bathhouse",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
  }
 ]

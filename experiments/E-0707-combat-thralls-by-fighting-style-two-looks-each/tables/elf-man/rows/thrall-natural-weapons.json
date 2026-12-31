@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Elf envoy's-bodyguard thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A gentlemanly, calculating elf who fights with his own venomous claws and politely studies every guard.",
+  "personality": "scheming, courteous, patient, observant, dangerous when crossed",
+  "expression": "a polite closed-lip smile with narrow, measuring eyes",
+  "face": "a refined, dangerous adult elf face with olive skin, pointed ears, sharp cheekbones, a long straight nose and a narrow clean-shaven jaw; sleek jet-black hair, centre-parted, falling to the collarbones, with one coral-red streak; yellow-gold eyes with slit pupils; small fangs",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, olive skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close tarnished old-gold homespun tunic following his lean chest and narrow waist, closed up to a small upright collar, tight sleeves ending in points over the backs of his hands, neat ink-green darns at the elbows and ribs, slim ink-green trousers with frayed hems, dull-bone cloth foot wraps",
+  "palette": [
+   [
+    "tarnished old gold",
+    "#a38a3e"
+   ],
+   [
+    "ink green",
+    "#24382f"
+   ],
+   [
+    "dull bone",
+    "#cfc5ad"
+   ]
+  ],
+  "kit": "his own long, dark claws wet with venom, and small sharp fangs",
+  "variant": "venomous claws",
+  "disposition": "Schemer",
+  "before": "An envoy's well-mannered bodyguard who never needed a weapon",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs sit on both wrists, joined by a short chain, and a thin rawhide collar is tied round his neck.",
+  "jobPiece": "his own dark venomous claws",
+  "keepsake": "",
+  "work": "Alchemy: brewer, drips venom from one claw into a flask for numbing salve"
+ }
+]

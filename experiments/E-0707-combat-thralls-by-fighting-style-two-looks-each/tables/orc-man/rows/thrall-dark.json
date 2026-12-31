@@ -88,5 +88,50 @@
   "jobPiece": "heavy chains of black shadow",
   "keepsake": "",
   "work": "Mage: lifts old curses from heirlooms and binds them in shadow chains"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-3",
+  "name": "Orc assassin thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A patient orc assassin who behaves perfectly while his great shadow spider waits silently behind him.",
+  "personality": "menacing, patient, controlled, watchful, soft-spoken",
+  "expression": "a calm, unblinking stare with a faint closed-lipped smile",
+  "face": "dark pewter-green skin, a sharply cut, handsome adult face with high cheekbones, a narrow straight nose, thin arched brows and a clean-shaven chiselled jaw, slim pointed tusks, a shaved head with one long black tail of hair from the crown, pale white-gold eyes, pointed ears",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth dark pewter-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless high-necked shirt of dull-black sacking, skin-close over his huge chest and hard stomach, every old tear neatly sewn shut with faded-violet thread, his thick arms bare to the shoulder, narrow cold-slate trousers following his thighs down to the ankles, a flat dull-black cloth belt, bare feet",
+  "palette": [
+   [
+    "dull black",
+    "#232126"
+   ],
+   [
+    "faded violet",
+    "#6b4f86"
+   ],
+   [
+    "cold slate",
+    "#596069"
+   ]
+  ],
+  "kit": "no weapon, only his dark magic: a tiger-sized spider made of living black shadow",
+  "variant": "tiger-sized shadow spider",
+  "disposition": "Menacing",
+  "before": "A hired killer feared in every mountain city",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, a broad, smooth iron collar sits round his neck, and rough iron manacles joined by a short chain hold his wrists.",
+  "jobPiece": "a tiger-sized spider of living shadow",
+  "keepsake": "",
+  "work": "Mage: has his shadow spider spin dark webs that seal dangerous relics shut"
  }
 ]

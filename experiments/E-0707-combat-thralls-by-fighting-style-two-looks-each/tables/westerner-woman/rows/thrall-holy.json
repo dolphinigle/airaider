@@ -45,5 +45,52 @@
   "jobPiece": "a golden sun disc",
   "keepsake": "",
   "work": "Priest: warms tired worshippers' aching backs with soft sunlight from her golden disc"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-3",
+  "name": "European bell-ringer thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A menacing European bell-ringer who smiles politely, never hurries and lets her shining handbell toll for each opponent.",
+  "personality": "menacing, polite, patient, obedient, quietly cruel",
+  "expression": "a small courteous smile under calm eyes that never blink",
+  "face": "a European face with smooth pale fair skin, a long oval adult shape, high cheekbones, a slim straight nose and soft full lips; calm, very dark brown eyes under level brows; honey-gold hair in a neat braided crown, a few fine strands loose at the nape",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, smooth pale fair skin on her bare arms and shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "sleeveless fitted livery coat with narrow hose",
+  "clothes": "a tight knee-length livery coat in faded mulberry wool, cut close at the waist and hips and buttoned down the front with small bell-shaped bronze buttons, both sleeves torn off at the shoulder, with a frayed tallow-cream collar, over narrow bronze-brown hose worn thin at the knees and scuffed flat hide shoes",
+  "palette": [
+   [
+    "faded mulberry",
+    "#7a4a62"
+   ],
+   [
+    "tallow cream",
+    "#e0d2ae"
+   ],
+   [
+    "dull bronze",
+    "#7d6238"
+   ]
+  ],
+  "kit": "a heavy bronze handbell with a dark wooden grip that rings out rings of white holy light",
+  "variant": "heavy bronze handbell",
+  "heritage": "european",
+  "skin": "fair, pale",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A cathedral bell-ringer who tolled the hour of every hanging",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round both shoulders and through the armpits to an iron ring between her shoulder blades, with a plain riveted iron collar round her neck and a separate iron cuff on each wrist.",
+  "jobPiece": "a heavy bronze handbell",
+  "keepsake": "",
+  "work": "Priest: tolls the shrine bell for the dead and leads the slow funeral prayers"
  }
 ]

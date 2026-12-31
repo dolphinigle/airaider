@@ -178,5 +178,41 @@
   "kit": "a giant wooden rolling pin and a stack of deep pie tins",
   "variant": "giant rolling pin",
   "work": "Cooking: bakes meat pies for the kitchen and the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-6",
+  "name": "Orc onion-soup cook",
+  "archetypeFamily": "dandere",
+  "twist": "A big, tearful orc who cooks onion soup for the whole camp and weeps over every kind word.",
+  "personality": "tearful, tender, easily moved, persevering",
+  "expression": "a wobbly smile with a trembling lip and shining tears",
+  "face": "light apple-green skin with a pink-tinged nose, a soft, wide-cheeked adult face with a rounded jaw, a short upturned nose and a full, trembling lower lip, small neat rounded tusks, huge wet blue eyes with long dark lashes under upslanted caramel brows, fluffy caramel hair in two low, thick bunches behind the shoulders",
+  "body": "muscular",
+  "bodyText": "a muscular build, the amazon archetype: clean, clearly visible muscle on the arms and legs, defined abs, a sexy, feminine figure; tall and broad-shouldered, light apple-green skin",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "loose cook's smock",
+  "clothes": "a loose clear sky-blue cook's smock to the knee with a wide scooped neck and short sleeves, a frilled apron-white apron tied in a big bow at the waist, a large red-onion purple handkerchief tucked in the belt, and flat brown leather shoes; strong bare forearms and calves show",
+  "palette": [
+   [
+    "clear sky blue",
+    "#6fb4e6"
+   ],
+   [
+    "apron white",
+    "#f7f5ef"
+   ],
+   [
+    "red-onion purple",
+    "#8a2d62"
+   ]
+  ],
+  "kit": "a broad onion knife and a deep iron onion-soup pot with two handles",
+  "variant": "broad onion knife",
+  "work": "Cooking: chops the onions and simmers the soup for the mess hall"
  }
 ]

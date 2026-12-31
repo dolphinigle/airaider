@@ -159,5 +159,45 @@
   "heritage": "chinese",
   "skin": "light tan",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "Japanese copper-dragon sellsword",
+  "archetypeFamily": "tsundere",
+  "twist": "A gruff Japanese hireling who talks only of money, yet lets his copper dragon spirit guard the poor for free.",
+  "personality": "gruff, soft-hearted, embarrassed, dependable",
+  "expression": "a sideways scowl with a faint blush",
+  "face": "a Japanese face with light tan skin, a strong angular jaw under rough stubble, a straight nose, a faint blush over the cheekbones and narrow steel-blue eyes under thick, low brows; shaggy charcoal-black hair falling to the nape",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; light tan skin, the muscled arms bare",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless studded hide jack",
+  "clothes": "a bright lichen-green sleeveless hide jack, closed to the throat, shaped to the chest and waist and set with burnt-copper studs, shaggy black-plum fur over both shoulders, a broad belt with several flat coin pouches, fitted black-plum hide trousers, copper-buckled wrist guards and fur-topped boots; the arms are bare",
+  "palette": [
+   [
+    "bright lichen",
+    "#a9c23f"
+   ],
+   [
+    "burnt copper",
+    "#b8541f"
+   ],
+   [
+    "black plum",
+    "#3a1f33"
+   ]
+  ],
+  "kit": "a hound-sized dragon spirit with round, coin-like copper scales and watchful bright eyes",
+  "variant": "coin-scaled copper dragon spirit",
+  "work": "Negotiation: haggles over hire fees and supply prices as the camp's broker",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "wolfkin"
  }
 ]

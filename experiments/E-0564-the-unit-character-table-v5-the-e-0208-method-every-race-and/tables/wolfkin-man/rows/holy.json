@@ -147,5 +147,42 @@
   "variant": "light-edged training sword",
   "work": "Smithing: pumps the bellows, hammers nails and polishes plate",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Wolfkin laughing halo berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A wild, grinning wolfkin who fights with a razor-bright halo and laughs happily through the worst battles.",
+  "personality": "unhinged, gleeful, unpredictable, oddly polite",
+  "expression": "wide bright grin, unblinking eyes, head tilted",
+  "face": "a striking adult wolf's face with snow-white fur, a slim white muzzle and a black nose, wide pale mint eyes rimmed in dark grey, tall pale grey ears; wild, uneven black hair growing out of his crown fur, sticking out in tufts between and behind the ears",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs; snow-white fur all over, a soft white furry chest, a long ragged white tail",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "hacked-off choir vestment, open to the navel",
+  "clothes": "an ivory choir vestment hacked off raggedly at mid-thigh, slipping off one shoulder and open to the navel over his white-furred chest, its hot coral lining flashing at the collar, wide sleeves and hem, a coral wave pattern along the hem, a pale mint cord tied round the waist, snug pale mint shorts beneath, bare legs and bare paws",
+  "palette": [
+   [
+    "vestment ivory",
+    "#f3ead6"
+   ],
+   [
+    "hot coral",
+    "#ff6451"
+   ],
+   [
+    "pale mint",
+    "#a9dcc3"
+   ]
+  ],
+  "kit": "an oversized shining halo of solid golden light, wide as a hoop, with a razor-bright outer edge",
+  "variant": "halo hoop-blade",
+  "work": "Artistry: sings old choir songs and juggles shining rings for the tavern crowd",
+  "mark": ""
  }
 ]

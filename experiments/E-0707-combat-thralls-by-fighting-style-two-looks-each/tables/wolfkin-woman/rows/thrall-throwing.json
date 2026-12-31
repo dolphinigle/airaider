@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Ranged (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-3",
+  "name": "Wolfkin oyster-seller thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An unbothered wolfkin oyster seller who shrugs at captivity and flicks her short knives without hurry.",
+  "personality": "unruffled, easy-going, dry, unhurried, content",
+  "expression": "half-lidded eyes and a faint, lazy smile",
+  "face": "a lovely, relaxed adult face with sun-browned skin, a softly rounded jaw, a small straight nose and a full lower lip; sleepy dark-brown eyes with long lashes; pale aqua hair in a loose, untidy bun with long strands slipping down; pale aqua wolf ears, drooping slightly",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, sun-browned skin on her bare arms and legs; a fluffy pale aqua wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short sack dress cut from old oyster-grey sailcloth, sleeveless, with a low scooped neck showing cleavage and a frayed hem at the upper thigh; its open sides laced with seaweed-green cord from below the bust, over strips of bare waist and, lower down, the faded salmon cloth shorts that cover her hips; legs and feet bare",
+  "palette": [
+   [
+    "oyster grey",
+    "#b9b5a8"
+   ],
+   [
+    "seaweed green",
+    "#5b6b45"
+   ],
+   [
+    "faded salmon",
+    "#d98f78"
+   ]
+  ],
+  "kit": "a belt of short, broad oyster knives with blunt-tipped steel blades and plain wooden handles",
+  "variant": "belt of short, broad oyster knives",
+  "disposition": "Unruffled",
+  "before": "An oyster seller with a quiet stall by the harbour",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short, broad oyster knife",
+  "keepsake": "",
+  "work": "Cooking: cook, shucks oysters and guts fish for the mess hall at her own slow pace"
+ }
+]

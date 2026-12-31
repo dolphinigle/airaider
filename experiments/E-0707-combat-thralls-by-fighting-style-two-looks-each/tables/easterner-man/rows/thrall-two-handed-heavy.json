@@ -46,5 +46,53 @@
   "jobPiece": "a huge iron-studded war club",
   "keepsake": "",
   "work": "Gladiator: breaks shield lines with his war club and commands the losing side to victory"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-3",
+  "name": "Chinese barley-thresher thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A shy, powerful Chinese barley thresher who swings a huge iron-bound flail and blushes when anybody speaks to him.",
+  "personality": "shy, kind, grateful, easily flustered",
+  "expression": "a deep blush, eyes peeking up and a tiny, uncertain smile",
+  "face": "a Chinese face with light tan skin, a broad, strong jaw, a straight rounded nose, full lips and wide cheekbones; soft hazel eyes under thick, gentle brows; thick walnut-brown hair with a long fringe over one eye and a short low tail; clean-shaven",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, light tan skin all over",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized knee-length smock of faded barley-gold hemp hanging from his huge shoulders, its big folded collar pulled up to his chin, its overlong sleeves falling over his knuckles, dull-plum patches on the chest, elbow and hem; a washed sky-grey cloth belt and matching leg wraps; worn straw shoes",
+  "palette": [
+   [
+    "faded barley gold",
+    "#d0b272"
+   ],
+   [
+    "dull plum",
+    "#6f4a62"
+   ],
+   [
+    "washed sky grey",
+    "#9fb0b8"
+   ]
+  ],
+  "kit": "a huge two-handed threshing flail, a long pole, a short iron chain and a thick iron-bound wooden beater swinging from it",
+  "variant": "huge two-handed iron-bound threshing flail",
+  "work": "Nature: farmer, threshes the barley harvest and carries the full sacks to the barn",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "A barley thresher from a lonely hill farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a huge iron-bound threshing flail",
+  "keepsake": "a small sky-blue cloth pouch at his belt"
  }
 ]

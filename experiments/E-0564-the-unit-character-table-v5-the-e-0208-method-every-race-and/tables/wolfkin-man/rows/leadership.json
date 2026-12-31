@@ -184,5 +184,42 @@
   "variant": "key ring",
   "work": "Leadership: hands out rooms and chores and settles quarrels",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Wolfkin light-fingered captain",
+  "archetypeFamily": "sly rogue",
+  "twist": "A light-fingered wolfkin captain who fills his recruits' purses from rich officers' pockets with an easy smile.",
+  "personality": "roguish, quick, charming, generous, secretly conscientious",
+  "expression": "lazy half-smile, one eye glinting under his hair",
+  "face": "a rakish, handsome adult wolf's face with dark brown fur and a tan muzzle, a long straight snout, sly copper-orange eyes under slanting brows, tall upright ears; tousled black hair growing out of his crown fur, its loose bangs falling over one eye",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, dark brown fur with a tan furry chest and belly, a full dark brown tail",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "off-shoulder silk-knit shirt, captain's sash",
+  "clothes": "a skin-close long-sleeved shirt of orchid-violet silk knit, clinging to his pecs and abs and pulled off one shoulder, a fringed brass epaulette strapped onto the bare shoulder, a broad dark-olive captain's sash wound flat around the waist, close-fitted dark-olive breeches, tall dark brown riding boots with brass buckles",
+  "palette": [
+   [
+    "orchid violet",
+    "#9a4fc0"
+   ],
+   [
+    "dark olive",
+    "#4b4d1c"
+   ],
+   [
+    "brass",
+    "#d9b441"
+   ]
+  ],
+  "kit": "a plump leather recruiting purse with a brass clasp, and a ring of slim lockpicks",
+  "variant": "recruiting purse and lockpicks",
+  "work": "Leadership: signs on new recruits and pays out their first wages",
+  "mark": ""
  }
 ]

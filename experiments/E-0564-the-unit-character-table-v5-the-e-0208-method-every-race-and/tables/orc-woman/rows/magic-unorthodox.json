@@ -142,5 +142,41 @@
   "kit": "a swarm of enchanted cut emeralds and topazes that fly and flash with sharp light, with a gold jewel casket on a chain",
   "variant": "enchanted flying jewels",
   "work": "Tailoring: seamstress who cuts, fits and embroiders fine clothes in the tailor's shop"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Orc potion-flask sellsword",
+  "archetypeFamily": "scary softie",
+  "twist": "A gruff orc sellsword who fights with magic potions, demands payment and always gives the money back.",
+  "personality": "soft-hearted, gruff, generous, embarrassed",
+  "expression": "stern scowl with softening, guilty eyes",
+  "face": "a striking adult orc face with medium fern-green skin, a strong square jaw, a short straight nose and a full lower lip; sturdy white tusks; warm brown eyes under heavy, low brows; pointed ears; dark auburn hair in a rough, heavy side tail with loose strands",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth medium fern-green skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-legged one-piece with hip cape",
+  "clothes": "a fitted slate-lilac one-piece in sturdy matt cloth with a low neckline, an open back and bare legs, two bottle-green leather potion belts crossed over the hips with loops for flasks, a short burnt-coral hip cape open at the front, and tall bottle-green leather boots with folded cuffs",
+  "palette": [
+   [
+    "slate lilac",
+    "#7d7896"
+   ],
+   [
+    "burnt coral",
+    "#d9644a"
+   ],
+   [
+    "bottle green",
+    "#1f5a45"
+   ]
+  ],
+  "kit": "round glass throwing flasks of glowing coral and green potion, and a flat, empty leather coin purse",
+  "variant": "thrown glowing potion flasks",
+  "work": "Animal handling: feeds and grooms the livestock, and sits up with the sick ones"
  }
 ]

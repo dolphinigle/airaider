@@ -159,5 +159,45 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "Beach islander reef-dragon caller",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A rude Beach dragon-caller who insults everyone first while his spiny reef dragon guards their backs.",
+  "personality": "rude, sharp, proud, guarded, secretly lonely",
+  "expression": "curled lip, cold look down his nose",
+  "face": "a Beach islander face, Polynesian, tanned skin, high sharp cheekbones, a strong straight nose, a full scornful mouth, a clean-shaven hard jaw, hard sea-green eyes under low dark brows, dark brown hair long on top and combed hard to one side, sides clipped",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth tanned skin over the bare stomach",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped spiked jacket, bare abs",
+  "clothes": "a long-sleeved iron-black hide jacket shut to the throat with iron buckles and cropped short under the chest, rows of heavy iron spikes on both shoulders, bare sculpted abs and waist, fitted acid-lime trousers on a broad iron-black belt, heavy iron-black boots",
+  "palette": [
+   [
+    "acid lime",
+    "#b5d61f"
+   ],
+   [
+    "iron black",
+    "#25282b"
+   ],
+   [
+    "lionfish red",
+    "#b8321f"
+   ]
+  ],
+  "kit": "a hound-sized reef dragon spirit in lionfish-red stripes with long fanned spines",
+  "variant": "hound-sized spiny reef dragon spirit",
+  "work": "Intimidation: keeps the thralls in line with a cold stare and a sharp tongue",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "orcish"
  }
 ]

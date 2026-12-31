@@ -184,5 +184,42 @@
   "kit": "a long white parade baton with a gold ball head and peacock green tassels",
   "variant": "tasselled parade baton",
   "work": "Leadership: drill trainer, teaching the columns to march in step and keeping their spirits high"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Orc suspicious watch commander",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A suspicious orc watch commander who checks every lock, guards his orders and trusts nobody's kindness.",
+  "personality": "suspicious, guarded, sharp, sleepless, grudgingly protective",
+  "expression": "a narrowed, sidelong stare with a clenched jaw",
+  "face": "a lean, hard-edged, handsome adult orc face with ash-green skin, black hair cropped short with grey temples, dark stubble, sharp green eyes under low angular brows, a narrow high-bridged nose, medium ivory tusks and a long healed slash from cheek to ear",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, ash-green skin",
+  "mark": "big face scar: a long healed slash from cheek to ear",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "brigandine with padded sleeves and short cape",
+  "clothes": "a tarnished-mustard brigandine shaped close to the chest and narrow waist, double-buckled shut up to the chin, padded brick-pink sleeves buckled at the wrists, a short petrol-blue wool cape pulled close around the shoulders, fitted petrol-blue breeches, dark leather gloves and tall dark leather boots",
+  "palette": [
+   [
+    "tarnished mustard",
+    "#a8902a"
+   ],
+   [
+    "petrol blue",
+    "#0e4c66"
+   ],
+   [
+    "brick pink",
+    "#c9776a"
+   ]
+  ],
+  "kit": "a locked, flat leather orders case with an iron clasp and a shuttered iron lantern",
+  "variant": "locked orders case and shuttered lantern",
+  "work": "Leadership: steward, setting the night watches, checking the locks and keeping the company's sealed orders"
  }
 ]

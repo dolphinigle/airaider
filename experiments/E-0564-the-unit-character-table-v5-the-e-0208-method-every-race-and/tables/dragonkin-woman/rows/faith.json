@@ -142,5 +142,41 @@
   "kit": "a shoulder-high dark iron staff topped with one thick saffron wax candle burning with a tall, steady holy flame",
   "variant": "candle staff",
   "work": "Smithing: rivets, fits and repairs breastplates in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Dragonkin love-shrine priestess",
+  "archetypeFamily": "lusty",
+  "twist": "A lusty dragonkin priestess of a love shrine who fights with a blessed vow cord and flirts loudly.",
+  "personality": "lusty, merry, frank, warm-hearted, unashamed",
+  "expression": "hot flush, inviting open smile, hungry half-lidded eyes",
+  "face": "a sultry heart-shaped adult face with deep warm brown skin, a hot flush over the cheeks and nose, a full wide mouth and bright rose-pink slit-pupilled eyes; very long cinnamon-red hair in thick tousled waves slipping from a loose high knot; polished olive-green horns sweeping back to sharp points",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; clear deep warm brown skin, a heavy olive-green dragon tail covered in smooth scales, thick at the base, with a neat crest along the top",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "side-laced silk slip dress",
+  "clothes": "a very short hot rose-red silk slip dress on thin shoulder straps, with a plunging neckline, both sides cut open from underarm to hip and crossed with pale lilac lacing, a pale lilac silk hem, olive ribbons wound and tied around both bare thighs, and flat olive ribbon-tied sandals",
+  "palette": [
+   [
+    "hot rose red",
+    "#dc1e50"
+   ],
+   [
+    "pale lilac",
+    "#cdb6f2"
+   ],
+   [
+    "olive leaf",
+    "#5c6b2a"
+   ]
+  ],
+  "kit": "a long, thick red silk vow cord, blessed at the shrine, weighted at both ends with heavy bronze knots",
+  "variant": "weighted silk vow cord",
+  "work": "Doctor: runs the bathhouse, warming the pools and rubbing scented oil into sore backs"
  }
 ]

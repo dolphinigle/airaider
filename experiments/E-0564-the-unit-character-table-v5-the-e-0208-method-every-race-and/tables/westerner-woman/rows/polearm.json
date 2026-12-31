@@ -154,5 +154,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Roman gilded-glaive beauty",
+  "archetypeFamily": "airhead",
+  "twist": "A gorgeous, empty-headed Roman who loves compliments and pretty things and twirls her gilded glaive for admirers.",
+  "personality": "sweet, vain, simple, flirtatious, fun-loving",
+  "expression": "dazzling blank smile, fluttering lashes",
+  "face": "a Roman face with golden fair skin, a soft oval shape, a small straight nose, rounded cheekbones and full glossy pink lips; big aquamarine eyes under long dark lashes; huge bouncy honey-blonde curls falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth golden fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "jewelled satin halter two-piece",
+  "clothes": "a jewelled bubblegum-pink satin halter two-piece, its gathered top edged with small turquoise stones and its low-cut bottoms clasped at the hips with bright gold rings, a sheer turquoise hip scarf tied low on one side, stacked gold bangles on both wrists and flat gold sandals; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "bubblegum pink",
+    "#ff7fb5"
+   ],
+   [
+    "turquoise",
+    "#2fc4c0"
+   ],
+   [
+    "bright gold",
+    "#f0c04a"
+   ]
+  ],
+  "kit": "a gilded glaive with a slim curved blade and a long pink silk tassel below it",
+  "variant": "gilded glaive with pink tassel",
+  "work": "artistry: dances with bright ribbons and sings simple love songs on the tavern stage",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
  }
 ]

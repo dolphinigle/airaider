@@ -146,5 +146,42 @@
   "kit": "three small obedient storms, each the size of an apple: one of rain, one of wind and one of lightning",
   "variant": "small tame storms",
   "work": "Roguery: courtier at the Salon who charms noble guests with compliments and smooth conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Dragonkin waterspout beginner",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "An eager, fired-up dragonkin beginner who wrestles with his wobbling waterspout and gets up after every fall.",
+  "personality": "earnest, hard-working, fiery, stubborn, hopeful",
+  "expression": "wide, determined eyes, jaw set, slightly nervous",
+  "face": "an open, handsome adult dragon face with matt soft-lilac scales, a white jaw and throat, a short, strong, straight snout, short sturdy smooth dragon horns angled back, smooth sides to his head, no ears, no head hair, bright green eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, matt soft-lilac scales all over, a white scaled chest and belly, a sturdy lilac tail with a white fin at the tip",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless padded jack",
+  "clothes": "a thick sleeveless buttercup padded jack, quilted in straight rows and laced tight down the front over his broad chest, its hem dark and soaked with water, sea-green leather practice forearm guards, bare shoulders and upper arms, close chalk-white breeches, sea-green cloth ankle wraps, bare clawed feet",
+  "palette": [
+   [
+    "buttercup",
+    "#f3cf4a"
+   ],
+   [
+    "sea green",
+    "#2f9c86"
+   ],
+   [
+    "chalk white",
+    "#f2f2ec"
+   ]
+  ],
+  "kit": "a plain wooden practice staff and the wobbling waterspout it guides",
+  "variant": "staff-guided waterspout",
+  "work": "Athletics: hauls water and fills the barrels and troughs in the Work Yard"
  }
 ]

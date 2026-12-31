@@ -142,5 +142,41 @@
   "kit": "no weapon; warm white-gold healing light glowing from her bare, open hands",
   "variant": "bare-handed healing light",
   "work": "Lore: copies and repairs old chronicles as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Orc battle-axe paladin",
+  "archetypeFamily": "old hand",
+  "twist": "A cranky orc paladin who swings a shining battle axe and complains that nobody does things properly now.",
+  "personality": "cranky, old-fashioned, critical, dependable",
+  "expression": "one brow raised, lips pressed in disapproval",
+  "face": "a handsome adult orc face with muted olive-green skin, faint lines at the eyes, high cheekbones, a straight narrow nose and full lips; small neat tusks; sharp hazel eyes under dark arched brows; pointed ears; iron-grey hair in a thick, tight crown braid",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips, smooth muted olive-green skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "antique tournament plate with steel skirt",
+  "clothes": "antique tournament plate in dark pewter, a closed, ridged breastplate shaped in to a narrow waist, a wide bell-shaped steel skirt to the knee, big puffed burnt-saffron cloth sleeves gathered into pewter gauntlets, a midnight-prune arming collar and hose, plain pewter greaves and pointed steel shoes",
+  "palette": [
+   [
+    "dark pewter",
+    "#6f7378"
+   ],
+   [
+    "burnt saffron",
+    "#c2701f"
+   ],
+   [
+    "midnight prune",
+    "#2e1f3d"
+   ]
+  ],
+  "kit": "a broad-bladed battle axe with a dark wooden haft, its edge shining with clear golden sunlight",
+  "variant": "broad battle axe with a sunlit edge",
+  "work": "Smithing: inspects and mends armour in the armoury, redoing every badly set rivet"
  }
 ]

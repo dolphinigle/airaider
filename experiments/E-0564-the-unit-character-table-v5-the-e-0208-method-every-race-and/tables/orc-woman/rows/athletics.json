@@ -178,5 +178,41 @@
   "kit": "a big iron crane hook on a wooden pulley block with a length of hoisting rope",
   "variant": "crane hook and pulley",
   "work": "Athletics: runs the loading crane and stacks barrels in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Orc brick-hod carrier",
+  "archetypeFamily": "trickster",
+  "twist": "A joking orc hod carrier who laughs at herself first and always checks that everybody else laughed.",
+  "personality": "joking, self-mocking, sociable, eager to be liked, secretly insecure",
+  "expression": "a wide laughing grin with a hopeful sideways glance",
+  "face": "warm pea-green skin, a round, pretty adult face with full dimpled cheeks and a soft chin, a short rounded nose, a gap between her front teeth, two short tusks, pointed ears, bright hazel eyes, chocolate-brown hair in a short, bouncy curled crop",
+  "body": "plump",
+  "bodyText": "a chubby build, the chubby innkeeper archetype: full round cheeks, soft plump arms, a full bust, a thick soft waist, wide hips, full thighs, little visible muscle, smooth warm pea-green skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-necked wrap work dress",
+  "clothes": "a tangerine linen wrap work dress with a deep V neckline and sleeves rolled above the elbow, one side of the skirt hitched up into a broad juicy-plum sash, a floppy cap-yellow cloth cap, sturdy plum leather ankle boots; cleavage, forearms and one leg to above the knee show",
+  "palette": [
+   [
+    "tangerine",
+    "#f08a2c"
+   ],
+   [
+    "juicy plum",
+    "#6c2f63"
+   ],
+   [
+    "cap yellow",
+    "#f5d14b"
+   ]
+  ],
+  "kit": "a wooden brick hod on a stout pole, loaded with neatly stacked red bricks",
+  "variant": "loaded wooden brick hod",
+  "work": "Athletics: carries bricks and mortar to the builders in the Work Yard"
  }
 ]

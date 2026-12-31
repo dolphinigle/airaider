@@ -146,5 +146,42 @@
   "kit": "a long, slim silver flute that is also a blowpipe, and a flat black thigh case of thin darts with venom-yellow tips",
   "variant": "silver blow-flute",
   "work": "Artistry: plays the flute for the evening shows in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Elf gold-coin slinger",
+  "archetypeFamily": "daddy",
+  "twist": "A lavish elf who slings gold coins at his enemies and buys the whole company supper afterwards.",
+  "personality": "extravagant, generous, careless with money, merry, warm",
+  "expression": "a broad, carefree smile with sparkling eyes",
+  "face": "golden-tan skin, pointed ears, a handsome mature face with a strong jaw, a straight nose and fine lines at the eyes; dark blond hair greying in long loose waves; a trimmed, greying beard; bright sea-green eyes under thick brows",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, warm golden-tan skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open brocade coat, bare chest",
+  "clothes": "a lavish knee-length peacock-cyan brocade coat with coin-gold patterning, a deep flamingo-pink fur collar and wide turned-back cuffs, hanging open over a bare chest hung with layered gold chains, a broad coin-gold satin sash at the waist, fitted dark cyan breeches, soft gold-buckled tan boots",
+  "palette": [
+   [
+    "peacock cyan",
+    "#0f8fb0"
+   ],
+   [
+    "coin gold",
+    "#f0b429"
+   ],
+   [
+    "flamingo pink",
+    "#ff8fa3"
+   ]
+  ],
+  "kit": "a jewelled leather sling with gold-tipped cords and a fat purse full of heavy gold coins",
+  "variant": "jewelled sling and gold coins",
+  "work": "Leadership: welcomes and signs up new fighters as the company's recruiter"
  }
 ]

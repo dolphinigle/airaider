@@ -146,5 +146,42 @@
   "kit": "an elegant black steel zweihander with a long flame-shaped blade, a horned champagne-gold crossguard and a dark red gem in its pommel",
   "variant": "black flame-bladed zweihander",
   "work": "Negotiation: brokers the company's contracts and supply deals with merchants at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "Catkin golden tiger dao swordsman",
+  "archetypeFamily": "golden himbo",
+  "twist": "A big, happy catkin swordsman who swings his long blade beautifully and helps before hearing the question.",
+  "personality": "cheerful, simple, helpful, loyal",
+  "expression": "a huge open smile with bright, blank eyes",
+  "face": "a handsome adult golden tabby tiger's face, strawberry-gold fur with soft cinnamon stripes, a white muzzle and chin, a strong jaw, a pink nose, rounded ears and big sky-blue eyes; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; strawberry-gold fur with cinnamon stripes, a white furry chest, a thick cinnamon-ringed tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter tabard over training trousers",
+  "clothes": "a narrow hip-length coral halter tabard tied behind his neck, covering only the middle of his chest and stomach and leaving his striped flanks, shoulders and back bare, loose knee-length turquoise training trousers with a drawstring waist, shell-white cloth wraps around both wrists, bare paws",
+  "palette": [
+   [
+    "turquoise",
+    "#2fb8b3"
+   ],
+   [
+    "coral",
+    "#f2765f"
+   ],
+   [
+    "shell white",
+    "#f6efe4"
+   ]
+  ],
+  "kit": "a long two-handed dao with a broad curved blade, a shell-white wrapped grip and a steel ring pommel",
+  "variant": "long ring-pommel dao",
+  "work": "Athletics: chops firewood, hauls water and stacks heavy logs in the Work Yard"
  }
 ]

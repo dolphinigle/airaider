@@ -438,5 +438,205 @@
    "a scarlet, sputtering scowl",
    "crimson to the ear tips"
   ]
+ },
+ {
+  "id": "blood-5",
+  "plan": "Jealous cook bars the larder with crimson jaws",
+  "kind": "attitude",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He bars the larder doorway with one thick arm, gnawing a huge ham bone, glaring at the viewer, giant crimson jaws snarling behind him",
+  "place": "At midnight, by lamplight, in the doorway of a stone larder hung with hams and onions.",
+  "out": "a sleeveless ankle-length bilberry wool coat, open over his bare chest and round belly, bulging crust-tan pockets, a wide cranberry waist sash, fitted bilberry trousers, crust-tan leather boots",
+  "kit": "great floating jaws of glowing crimson light",
+  "look": "tawny olive skin, thick dark wine-red hair, shoulder-length, pushed roughly back, hungry pale-gold eyes, heavy brows, heavy dark stubble",
+  "ears": "pointed ears",
+  "faces": [
+   "a wary glare, one cheek full",
+   "a greasy, blissful, full-mouthed grin",
+   "bared teeth, a guard-dog scowl",
+   "mid-chew freeze, haunted eyes"
+  ]
+ },
+ {
+  "id": "crossbow-5",
+  "plan": "Big flower-bow protector opens his arms for your hug",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He kneels with both massive arms thrown wide open for a hug, sheep crowding round him, beaming with crinkled eyes on the viewer",
+  "place": "On a fresh spring morning, at the open gate of a drystone sheepfold.",
+  "out": "a closed thigh-length wrapped coat of overlapping coral leather petals, sky-turquoise sash, cream fleece collar, thick cream wool sleeves, brown breeches, brown boots with fleece tops",
+  "kit": "a broad flower-painted crossbow slung on his back",
+  "look": "fair, pink-cheeked skin, fluffy strawberry-red hair to the ears, a big soft red beard, warm brown eyes, thick red brows",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "soft puppy eyes, head tilted",
+   "happy tears, wobbling smile",
+   "lowered head, snorting like a bull",
+   "ears drooping, lip quivering"
+  ]
+ },
+ {
+  "id": "dual-wield-5",
+  "plan": "Jester wobbles downhill on a runaway ale barrel",
+  "kind": "movement",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He runs wildly on top of a rolling ale barrel, both falchions flailing for balance, grinning hugely with worried eyes on the viewer",
+  "place": "On a clear summer dusk, on a steep village street between half-timbered houses.",
+  "out": "a tiny lime satin bolero, open over a bare chest, two long swallowtails falling behind to the calves, candy-pink braces, snug plain violet tumbling shorts, bare legs, soft violet tumbler's shoes",
+  "kit": "two short, broad curved falchions with round brass bells on the pommels",
+  "look": "fair skin, a rosy nose, candy-pink hair in two short upswept tufts and shaggy behind, bright turquoise eyes, mobile pink brows",
+  "ears": "pointed ears",
+  "faces": [
+   "a hopeful grin, anxious brows",
+   "a huge laugh, rosy nose scrunched",
+   "a puffed-cheek comic scowl, hurt eyes",
+   "a frozen grin, brows shooting up"
+  ]
+ },
+ {
+  "id": "leadership-6",
+  "plan": "Starry-eyed recruiter leans in to pin your first ribbon",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He leans eagerly toward the viewer to pin on a bright ribbon cockade, smiling breathlessly, his shining eyes on the viewer",
+  "place": "On a breezy, sunny morning, on broad stone harbour steps below moored wooden sailing ships.",
+  "out": "a neat, close-fitting raspberry jacket ending at the waist, buttoned to a short standing collar, long sleeves, sky-blue piping, a broad deep-navy sash, slim deep-navy trousers, polished deep-navy ankle boots",
+  "kit": "a shallow wooden tray of raspberry and sky-blue ribbon cockades",
+  "look": "warm brown skin, honey-brown hair short at the sides and thick and wavy on top, wide gold-green eyes, long dark lashes, clean-shaven",
+  "ears": "pointed ears",
+  "faces": [
+   "chin up, proud little smile",
+   "a dreamy, lovestruck sigh",
+   "puffed cheeks, scandalised glare",
+   "bitten lip, brimming eyes"
+  ]
+ },
+ {
+  "id": "ranged-unorthodox-5",
+  "plan": "Lavish slinger blasts pirates with a fortune in gold",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He whips his sling forward, blasting a glittering burst of gold coins at boarding pirates, laughing merrily, his face turned to the viewer",
+  "place": "In golden late-afternoon sun, on the wooden deck of a merchant sailing ship.",
+  "out": "a knee-length peacock-cyan brocade coat with gold patterning and flamingo-pink fur collar, open over a bare chest with gold chains, gold sash, dark cyan breeches, tan boots",
+  "kit": "a jewelled leather sling and a fat purse of gold",
+  "look": "golden-tan skin, dark blond hair greying in long loose waves, a trimmed greying beard, bright sea-green eyes, thick brows, fine lines at the eyes",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "a warm, welcoming half-smile",
+   "crinkle-eyed, roaring belly laugh",
+   "flushed cheeks, a wounded, thunderous scowl",
+   "brows sky-high, smile frozen crooked"
+  ]
+ },
+ {
+  "id": "smithing-6",
+  "plan": "Riveting a squirming giant brigand's shackle shut, savouring it",
+  "kind": "movement",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He kneels, hammering the last rivet into a squirming giant brigand's ankle shackle, sparks flying, smiling cruelly, eyes on the viewer.",
+  "place": "On a rainy noon, in a spotless whitewashed stone fitting room beside a gatehouse.",
+  "out": "a spotless, narrow arsenic-green hide apron closed to the neck, falling to the ankles, bare back and arms, long plum-black leather gloves above the elbow, slim black trousers, brushed black boots",
+  "kit": "long steel shackle tongs and a small rivet hammer",
+  "look": "porcelain-pale skin, sleek blood-orange hair cut to the jaw and tucked back, pale yellow-green eyes under heavy lids, thin precise brows, sharp clean-shaven chin",
+  "ears": "pointed ears",
+  "faces": [
+   "a polite, half-lidded, measuring stare",
+   "a soft, cruel, savouring smile",
+   "a frozen smile, icy eyes",
+   "heavy lids snapped wide, lips parted"
+  ]
+ },
+ {
+  "id": "spirit-nature-5",
+  "plan": "Blissfully catching his charging porcupine spirit against his chest",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He catches his charging porcupine spirit full against his chest, light quills bursting everywhere, his blissful, flushed face turned to the viewer, eyes on the viewer",
+  "place": "At golden sunset, after rain, in a forest clearing among high stacks of split firewood.",
+  "out": "tight knotted nettle-green vines crossing his bare chest like a harness, a short quill-black hide wrap around the hips edged in thistle magenta, quill-black hide wraps around shins and feet",
+  "kit": "a stout, dog-sized glowing porcupine spirit with long light quills",
+  "look": "sun-browned skin, damp moss-green shoulder-length hair swept back, heavy-lidded amber eyes, dark green brows, three broad pale claw lines across the chest",
+  "ears": "pointed ears",
+  "faces": [
+   "serene, heavy-lidded half-smile",
+   "flushed, breathless bliss",
+   "eager grin, burning eyes",
+   "delighted gasp, deep blush"
+  ]
+ },
+ {
+  "id": "tailoring-6",
+  "plan": "Uniform tailor rips a dead man's coat apart",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He rips a salvaged army coat open along its seam with his hooked knife, threads flying, his flat stare on the viewer",
+  "place": "On a cold grey afternoon, in an open stone cart shed heaped with old coats.",
+  "out": "a close hip-length wool tunic in large panels of cavalry blue, brick rust and dull khaki, low stand collar, long sleeves, slim khaki trousers, dark boots",
+  "kit": "a small hooked steel seam knife and white tailor's chalk",
+  "look": "cool dark brown skin, gunmetal-grey hair cropped at the sides and flat on top, steel-blue eyes, low level brows, full lips, clean-shaven",
+  "ears": "pointed ears",
+  "faces": [
+   "head tilted, one eye narrowed",
+   "one mouth corner barely lifted",
+   "a curled lip, dead eyes",
+   "one brow up, lips parted"
+  ]
+ },
+ {
+  "id": "two-handed-graceful-5",
+  "plan": "Beautiful sabre cut splits a spear, with an apology",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "away",
+  "pose": "He sweeps his slim sabre through a bandit's spear in one flowing cut, smiling apologetically, his eyes shyly turned away from the viewer",
+  "place": "On a spring afternoon, in light rain, on a covered timber bridge over a brook.",
+  "out": "a wide soft-periwinkle wool shawl wrapped around the shoulders and chest, a loose pale-apricot linen tunic closed to the neck, falling to the knees, long sleeves, straight dark-olive trousers, dark-olive leather ankle boots",
+  "kit": "a plain, slim two-handed sabre with a gently curved blade",
+  "look": "freckled light brown skin, rust-brown hair in short, soft, close curls, forehead clear, pale green eyes under slanting brows, clean-shaven",
+  "ears": "pointed ears",
+  "faces": [
+   "worried brows, lowered eyes",
+   "small, bashful half-smile",
+   "trembling lip, pained frown",
+   "wide eyes, silent \"sorry\""
+  ]
+ },
+ {
+  "id": "unarmed-5",
+  "plan": "Two fingers fold a giant knight, ever so kindly",
+  "kind": "attitude",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He holds a huge armoured knight down on his knees with just two fingers, smiling warmly and confidingly, eyes on the viewer",
+  "place": "Late in the evening, in a palace winter garden with potted orange trees.",
+  "out": "a fitted mist-blue silk fighting suit closed to the throat with black-plum buttons, long slit sleeves lined in plum, a jade waist cord, ankle-tied trouser legs, plum cloth shoes",
+  "kit": "only his bare hands",
+  "look": "dusky violet-brown skin, short smooth midnight-blue hair brushed neatly to one side, pale jade eyes, low even brows, full lips, clean-shaven",
+  "ears": "pointed ears",
+  "faces": [
+   "a soft smile, searching eyes",
+   "a secret-sharing smile, head tilted",
+   "a kind smile, cold eyes",
+   "a smile paused, eyes sharpened"
+  ]
  }
 ]

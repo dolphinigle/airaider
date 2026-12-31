@@ -163,5 +163,46 @@
   "skin": "fair, rosy",
   "dress": "northern",
   "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Slavic bell-ringing healer",
+  "archetypeFamily": "joker",
+  "twist": "A teasing Slavic healer who pokes fun at every patient while his shining bell closes their wounds.",
+  "personality": "teasing, playful, warm, quick-witted, considerate",
+  "expression": "mischievous grin, one eye winking",
+  "face": "a Slavic face, rosy fair skin, broad high cheekbones, a strong straight nose with a rounded tip, deep laugh lines, sparkling green eyes under thick expressive black brows, thick black curls tumbling over the forehead, a full, bushy black beard",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, rosy fair skin under thick black chest and belly hair, hairy forearms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short vestment with keyhole window",
+  "clothes": "a short cloud-white wool vestment to mid-thigh, a wide keyhole window baring his broad hairy chest, marigold edging around the window, hem and short wide sleeves, a watermelon-pink sash tied snugly around his solid middle, fitted cloud-white trousers, soft tan leather boots with marigold laces",
+  "palette": [
+   [
+    "cloud white",
+    "#f5f3ea"
+   ],
+   [
+    "marigold",
+    "#eda52a"
+   ],
+   [
+    "watermelon pink",
+    "#e0566a"
+   ]
+  ],
+  "kit": "a polished golden hand bell with a wooden handle, ringing out waves of golden light",
+  "variant": "healing hand bell",
+  "work": "Doctor: healer, cleans wounds, changes dressings and cheers up the sick in the infirmary",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "standard"
  }
 ]

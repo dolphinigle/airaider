@@ -193,5 +193,44 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Roman former governor",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A jaded Roman former governor who has seen every wonder and settles the company's petitions out of tired habit.",
+  "personality": "jaded, weary, dry, competent, unshakable",
+  "expression": "half-lidded, unimpressed, faintly tired gaze",
+  "face": "a Roman face, a mature beauty of fifty, fair skin with fine lines at the eyes and beside the mouth, a proud arched nose, hollowed cheeks, heavy-lidded dark eyes, long straight silver-grey hair loosely pinned up with strands slipping free",
+  "body": "mature",
+  "bodyText": "a mature woman of fifty, the mature lady archetype, whose face shows it: lines at the eyes, lines beside the mouth; then her own figure, tall and graceful with a full bust, a soft waist and long legs, fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose wide-sleeved silk robe",
+  "clothes": "a long, loose ash-plum silk robe crossed over the chest and falling in heavy folds to the ankles, wide hanging sleeves that show their celadon lining, a celadon under-collar at the neck, a broad brass-yellow sash wound at the waist and tied flat, and soft ash-plum silk slippers",
+  "palette": [
+   [
+    "ash plum",
+    "#6f5a78"
+   ],
+   [
+    "celadon",
+    "#b7d3c0"
+   ],
+   [
+    "tarnished brass",
+    "#b9a03c"
+   ]
+  ],
+  "kit": "a heavy old brass signet ring and a bundle of rolled petition scrolls tied with celadon ribbon",
+  "variant": "signet ring, petition scrolls",
+  "work": "Leadership: steward, hears the company's petitions, settles its disputes and seals each decision",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "eastern"
  }
 ]

@@ -148,5 +148,42 @@
   "kit": "round glass bombs filled with glowing orange powder, stoppered with black wax and short fuses, and a brass pair of measuring dividers",
   "variant": "glass powder bombs",
   "work": "alchemy: distils lamp oils and mixes cleaning potions in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Orc war-club prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "A reserved orc prince who hurls polished ebony war clubs with faultless manners and lets nobody come close.",
+  "personality": "distant, correct, dignified, lonely, polite",
+  "expression": "a level gaze past everyone, mouth closed and composed",
+  "face": "a noble, handsome adult orc face with deep jade-green skin, a long strong jaw, clean-shaven cheeks, high broad cheekbones, a proud straight nose, black hair in a high, tightly coiled topknot with a gold pin, dark amber eyes, smooth upright ivory tusks",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth deep jade-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "enamelled half-plate with brocade train",
+  "clothes": "ivory-enamelled half-plate shaped to his massive chest and closed to a tall neck guard, broad ivory shoulder plates over bare upper arms, ivory forearm guards with ebony edging, a floor-length coral brocade train falling behind from the waist, fitted ebony breeches, ivory greaves over ebony boots",
+  "palette": [
+   [
+    "ivory",
+    "#f0e6d0"
+   ],
+   [
+    "coral",
+    "#f0725c"
+   ],
+   [
+    "ebony",
+    "#1e1a1c"
+   ]
+  ],
+  "kit": "a matched set of polished, weighted ebony throwing clubs with rounded heads and ivory-inlaid grips",
+  "variant": "weighted ebony throwing clubs",
+  "work": "leadership: steward, receiving guests and keeping the company's household in perfect order"
  }
 ]

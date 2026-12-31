@@ -86,5 +86,49 @@
   "jobPiece": "a slim awl pike",
   "keepsake": "",
   "work": "Gladiator: thrusts her awl pike at a rival, copying the champion's favourite attack"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-3",
+  "name": "Catkin parade-guard thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A melodramatic catkin palace parade guard who laments every scratch aloud and fights beautifully with her gilded poleaxe.",
+  "personality": "dramatic, vain, expressive, passionate, easily wounded",
+  "expression": "tear-bright eyes, a trembling lip and a nobly raised chin",
+  "face": "a noble oval adult face with light olive skin, a high-bridged nose and full lips; large, tear-bright sea-blue eyes with slit pupils; raspberry-red hair piled high and half fallen, one thick wavy lock over her bare shoulder; cream cat ears with dark brown tips",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; smooth light olive skin on one bare shoulder and arm; a cream tail with a dark brown tip",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "satin parade suit with a keyhole neckline and laced sides",
+  "clothes": "a faded flamingo satin parade suit fitted close from chest to ankle, with a keyhole neckline in a firm, lined bodice and smoke-blue lacing down both sides, one enormous torn puffed sleeve, the other shoulder and arm bare, a limp old-lace ruff at the throat, scuffed smoke-blue ankle boots",
+  "palette": [
+   [
+    "faded flamingo",
+    "#d48a84"
+   ],
+   [
+    "smoke blue",
+    "#5b6c7f"
+   ],
+   [
+    "old lace ivory",
+    "#dfd3bb"
+   ]
+  ],
+  "kit": "a slender gilded parade poleaxe with a frayed smoke-blue tassel below the blade",
+  "variant": "gilded parade poleaxe",
+  "disposition": "Dramatic",
+  "before": "A palace guard who led the royal parades",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rope cuff is tied round each wrist, the two joined by a short rope, and a thin hammered iron collar sits round her neck just above the ruff.",
+  "jobPiece": "a gilded parade poleaxe",
+  "keepsake": "",
+  "work": "Gladiator: fights graceful show bouts with sweeping poleaxe turns and bows deeply to the crowd"
  }
 ]
