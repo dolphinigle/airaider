@@ -17,5 +17,5 @@ def put_in():
     for f, L in (('four.jsonl', four), ('one.jsonl', one)): open(F + f, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L)
     print('Holiday Room and Mail Room events in:', ids)
 def twins():
-    import pairs_in as P; P.events = lambda: [{**e, 'src': ('homes/' if e['id'][0] == 'r' else 'rooms/') + e['id']} for e in (json.load(open(sys.argv[3])) if len(sys.argv) > 3 else rooms())]; P.twins()
+    import pairs_in as P; P.events = lambda: [{**e, 'src': {'r': 'homes/', 'p': 'past/'}.get(e['id'][0], 'rooms/') + e['id']} for e in (json.load(open(sys.argv[3])) if len(sys.argv) > 3 else rooms())]; P.twins()
 if __name__ == '__main__': globals()[sys.argv[1]]()

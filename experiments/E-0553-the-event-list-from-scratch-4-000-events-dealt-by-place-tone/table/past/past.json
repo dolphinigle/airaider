@@ -1,0 +1,1990 @@
+[
+ {
+  "id": "p01",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "A merc from another mercenary company still has its habits, and gets more done.",
+  "effect": "{A} works more this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "A",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Paid by the Day",
+    "text": "In {A}'s old mercenary company, nobody was paid for a day without work. We do it differently, but he still starts before breakfast. He gets more done than usual this week.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "Always at a Quick Step",
+    "text": "{A} marched all day with her old mercenary company, and never learned to walk slowly. She carries everything across our yard at the same quick step. She gets more done than usual this week.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "He Slept on the Ground",
+    "text": "In his old mercenary company, {A} slept on the ground for years. He told a woman here that our beds are too soft to stay in, and went to work. He gets more done than usual this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Packed Like a Camp",
+    "text": "{A}'s old mercenary company could pack up its whole camp in minutes. She put her tools in order the same way, and a man beside her asked her how. She gets more done than usual this week.",
+    "sprites": {
+     "A": "work"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p02",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "Something from the days in another mercenary company brings us a little gold.",
+  "effect": "+ a little gold",
+  "does": [
+   {
+    "t": "gold",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Somebody Wanted the Coat",
+    "text": "{A} still had the coat of his old mercenary company, with holes in both sleeves. A collector at the market had looked for that very coat for years. We have a little more gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "A Guard for One Day",
+    "text": "A merchant was afraid to cross the woods alone. {A} had guarded many carts with her old mercenary company, so she rode along for a day. We have a little more gold.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "She Had Kept the Change",
+    "text": "{A}'s old mercenary company once paid an innkeeper with a gold coin, and forgot the change. This week she saw {A} again, and gave it to him. We have a little more gold.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "One Night at the Barn",
+    "text": "A farmer asked {A} what it would cost to guard his barn for one night. She knew a fair price from her old mercenary company, and he paid it gladly. We have a little more gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p03",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company; {B} is any other merc or thrall",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "A merc shows somebody a thing that was learned in another mercenary company.",
+  "effect": "{B} gains XP",
+  "does": [
+   {
+    "t": "xp",
+    "who": "B"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man, {B} a man",
+    "title": "Awake at the Smallest Sound",
+    "text": "{A} learned in his old mercenary company to wake at the smallest sound. He wanted to teach {B}, so he crept up on him every night until {B} woke in time. {B} learned a lot from it.",
+    "sprites": {
+     "A": "walk",
+     "B": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman, {B} a woman",
+    "title": "The Knot That Never Slips",
+    "text": "{A} watched {B} tie up a heavy pack, and showed her the knot of her old mercenary company. {B} practised it until she could do it with her eyes closed. She learned something useful.",
+    "sprites": {
+     "A": "talk",
+     "B": "work"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man, {B} a woman",
+    "title": "Three Riders, One Lame Horse",
+    "text": "{A} often followed tracks with his old mercenary company. On the road he showed {B} some: three riders, and one of the horses was lame. She found the next ones herself, and learned a lot.",
+    "sprites": {
+     "A": "talk",
+     "B": "idle"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman, {B} a man",
+    "title": "Where to Stand",
+    "text": "{B} asked {A} how she had come through so many fights with her old mercenary company. She took him out to the yard and showed him where to stand, and where never to. He learned a lot.",
+    "sprites": {
+     "A": "talk",
+     "B": "idle"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p04",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company; our squad went on a quest this week",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   },
+   {
+    "t": "quest",
+    "is": "this week"
+   }
+  ],
+  "general": "A merc from another mercenary company knows clients and contracts.",
+  "effect": "this week's quest pays a little more",
+  "does": [
+   {
+    "t": "quest_pay",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "A Plan on the Table",
+    "text": "{A} had done such jobs with his old mercenary company, so he drew this week's client a good plan. The client had worried for days, and was very relieved. This week's quest pays a little more.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "And the Horses?",
+    "text": "{A} knew from her old mercenary company what clients always forget. When this week's contract was ready, she asked who would pay for the horses. The client had to agree, and the quest pays a little more.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "She Had Called It Easy",
+    "text": "This week's client said that the quest was easy. {A} knew that word from his old mercenary company, and asked her some more questions. She blushed, and now it pays a little more.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "He Remembered Her",
+    "text": "This week's client had once hired {A}'s old mercenary company, and remembered how well she had looked after him. He was glad to see her again. This week's quest pays a little more.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p05",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company; we have the {smithy}",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   },
+   {
+    "t": "building",
+    "is": "smithy"
+   }
+  ],
+  "general": "What a merc learned in another mercenary company helps our {smithy}.",
+  "effect": "our {smithy} makes more this week",
+  "does": [
+   {
+    "t": "output",
+    "is": "smithy",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "All the Small Repairs",
+    "text": "In his old mercenary company, {A} mended everybody's gear by the campfire. This week he does all the small repairs for our {smithy}, so it has time for the big things. It makes more this week.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "Buckles Break First",
+    "text": "{A} told our {smithy} what always broke first in her old mercenary company: the buckles. Now the women there make a whole box of them at once, and save a lot of time. Our {smithy} makes more this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "A Smithy on a Wagon",
+    "text": "{A}'s old mercenary company had its smithy on a wagon, with every tool in reach. He hung up the tools in our {smithy} the same way, and the smith thanked him. She makes more this week.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "She Knew a Coal Seller",
+    "text": "{A}'s old mercenary company knew a man who never sold bad coal. She took our smith to meet him, and now the fire in our {smithy} burns much hotter. It makes more this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p06",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a thrall who was in a mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "thrall"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "A thrall who was in a mercenary company once is used to a busy camp.",
+  "effect": "{A} works more this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "A",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "A Tidy Camp",
+    "text": "Our thrall {A} was in a mercenary company once, and never liked an untidy camp. He swept the thralls' room, hung up every cup, and slept better than ever. He works more this week.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "A Song for the Road",
+    "text": "Our thrall {A} was in a mercenary company once, and still knows all its marching songs. She sings them while she carries the wood, and the others sing along. She works more this week.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "The Guard Knew Him",
+    "text": "One of our guards was once in the same mercenary company as our thrall {A}. She brings him a cup of beer every evening now, and they talk about the old days. He works more this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Harder Work, Please",
+    "text": "Our thrall {A} marched with a mercenary company once, and sitting still makes her restless. She asked the guard for harder work, and he was glad to find her some. She works more this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p07",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "The days in another mercenary company leave a merc tired or sore this week.",
+  "effect": "{A} works less this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "A",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Until the Last Candle",
+    "text": "Two men from {A}'s old mercenary company slept at our fort this week. Every night they talked with him until the last candle was out, and then in the dark. {A} is very tired, and works less this week.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Old Wound",
+    "text": "{A} brought an old wound with her from another mercenary company. Most of the time she forgets it, but this week it aches again. She cannot lift anything heavy, and works less.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "One More Race Uphill",
+    "text": "In his old mercenary company, {A} always raced one woman to the top of every hill. She visited him this week, and they raced again. He won, but he can hardly walk, and works less this week.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "She Ran to Wave",
+    "text": "{A} saw her old mercenary company march past on the other side of the river. She ran along the bank until a man waved back, and twisted her ankle. She works less this week.",
+    "sprites": {
+     "A": "walk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p08",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "A merc keeps up the customs and the friends of another mercenary company, and we drink more.",
+  "effect": "the mercs' drink is used up faster this week",
+  "does": [
+   {
+    "t": "need",
+    "who": "mercs",
+    "need": "drink",
+    "is": "faster"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Nine Thirsty Friends",
+    "text": "Nine men from {A}'s old mercenary company asked if they could sleep in our stable. He invited them to supper as well, and they were very thirsty. Our drink is used up faster this week.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "A Cup for Each Name",
+    "text": "Once a year, {A} drinks to everybody who was in her old mercenary company with her. It is a long list, and the other women helped her with it. Our drink is used up faster this week.",
+    "sprites": {
+     "A": "leisure"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Hot, with Honey",
+    "text": "{A} showed the mercs how his old mercenary company drank its beer: hot, with honey. One woman asked for a second cup, and then they all did. Our drink is used up faster this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Who Saved Whom?",
+    "text": "Two men from {A}'s old mercenary company visited her, and argued about who had saved whom in a battle. She filled their cups, and they began again every evening. Our drink is used up faster this week.",
+    "sprites": {
+     "A": "work"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p09",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "Something from the days in another mercenary company costs us a little gold.",
+  "effect": "- a little gold",
+  "does": [
+   {
+    "t": "gold",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Innkeeper's Best Table",
+    "text": "{A}'s old mercenary company once broke an innkeeper's best table, and never paid for it. Today he recognised {A}, who was ashamed and asked us for the money. We have a little less gold.",
+    "sprites": {
+     "A": "sad"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Mule She Owed",
+    "text": "{A}'s old mercenary company once borrowed a farmer's mule, and lost it. {A} had promised her a new one, and today they met at the market. We bought the mule, and have a little less gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "The Old Captain's Boots",
+    "text": "The captain of {A}'s old mercenary company came to our gate with holes in her boots. She was always good to him, so he asked us to buy her new ones. We have a little less gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "She Trusted the Rope Maker",
+    "text": "{A} bought all the rope for her old mercenary company from the same man, so she did not look at it closely today. It was rotten, and we had to buy more. We have a little less gold.",
+    "sprites": {
+     "A": "surprised"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p10",
+  "thing": "mercenary",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a thrall who was in a mercenary company; we have the {cookhouse}",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "thrall"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   },
+   {
+    "t": "building",
+    "is": "cookhouse"
+   }
+  ],
+  "general": "A thrall who was in a mercenary company once keeps the people in our {cookhouse} from their work.",
+  "effect": "our {cookhouse} makes less this week",
+  "does": [
+   {
+    "t": "output",
+    "is": "cookhouse",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Dice on a Flour Sack",
+    "text": "Our thrall {A} was in a mercenary company once, and knows a good dice game. He taught it to the men in our {cookhouse}, and now they play it on a flour sack. Our {cookhouse} makes less this week.",
+    "sprites": {
+     "A": "leisure"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "Stories over the Dough",
+    "text": "Our thrall {A} was in a mercenary company once, and the women in our {cookhouse} love her stories. They stop kneading whenever a story gets exciting. Our {cookhouse} makes less this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Bread on Hot Stones",
+    "text": "Our thrall {A} baked bread on hot stones when he was in a mercenary company. The cook asked him to show her, and a stone burst in her oven. Our {cookhouse} makes less this week.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "He Dreams of the Road",
+    "text": "Our thrall {A} told the cook about her years in a mercenary company. Now he stands at the window with a spoon in his hand, and dreams of the road. Our {cookhouse} makes less this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p11",
+  "thing": "mercenary",
+  "star": 2,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "Somebody whom a merc knows from another mercenary company joins us.",
+  "effect": "a recruit",
+  "does": [
+   {
+    "t": "recruit"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Drummer Walked Nine Days",
+    "text": "{A}'s old mercenary company broke up, and its drummer had nowhere to go. The drummer heard that {A} was with us, and walked for nine days to find him. We have a new recruit.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "Back with Tent and Horse",
+    "text": "A friend from {A}'s old mercenary company came to visit her for one evening. The friend saw how we live here, left, and came back the next day with a tent and a horse. We have a new recruit.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "The Hand from the River",
+    "text": "A stranger once pulled {A} out of a river, when he was in another mercenary company. Today that stranger asked for work at our gate. {A} told our captain, and she said yes at once. We have a new recruit.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Best on the Other Side",
+    "text": "{A} knew the stranger at our gate. They had fought on different sides when she was in another mercenary company, and nobody there fought better than this stranger. Our captain made his offer at once. We have a new recruit.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p12",
+  "thing": "mercenary",
+  "star": 2,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "A merc finds a criminal whom another mercenary company was looking for.",
+  "effect": "a captive",
+  "does": [
+   {
+    "t": "captive"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Thief Sold Socks",
+    "text": "Years ago, a thief ran away with all the pay of {A}'s old mercenary company. Today {A} saw the thief selling socks at the market, and held on until our guards came. We have a new captive.",
+    "sprites": {
+     "A": "angry"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "She Knew That Laugh",
+    "text": "A traitor once sold {A}'s old mercenary company to the enemy, and was never found. In a crowded inn, {A} heard that laugh again. She and our women blocked every door. We have a new captive.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "The Robber Asked the Way",
+    "text": "{A}'s old mercenary company hunted one robber all summer. Today that robber asked him the way, and did not recognise him. He and a woman of ours led the robber to our gate. We have a new captive.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Nobody Near the Cart",
+    "text": "A cart lay on a bridge with a broken wheel, and nobody was near it. {A} knew that trap from her old mercenary company. She took two of our men and looked under the bridge. We have a new captive.",
+    "sprites": {
+     "A": "walk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p13",
+  "thing": "mercenary",
+  "star": 2,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "What a merc knows from another mercenary company is worth gold to somebody.",
+  "effect": "+ gold",
+  "does": [
+   {
+    "t": "gold",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Two Brothers and a Mill",
+    "text": "Two brothers fought over a mill, and each wanted to hire {A} against the other. He had seen how such a war ends in his old mercenary company, and made them share it. Both of them paid us.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "Every Weak Spot",
+    "text": "A rich lady was afraid that her castle would be attacked. {A} had stormed castles with another mercenary company, so she walked around it with her and showed her every weak spot. The lady paid us well.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Sold as a Blanket",
+    "text": "{A}'s old mercenary company lost its flag in a battle. This week a woman at a market sold it to him as a blanket, for one coin. His old captain was overjoyed, and paid us gold for it.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Three Days to the Fair",
+    "text": "{A} knew every road to the coast from her old mercenary company. A merchant was late for a great fair, and she led his ten wagons there in three days. He sold everything, and paid us well.",
+    "sprites": {
+     "A": "walk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p14",
+  "thing": "mercenary",
+  "star": 2,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "Through another mercenary company we get a book about fighting.",
+  "effect": "a book that teaches Melee",
+  "does": [
+   {
+    "t": "skill_item",
+    "skill": "Melee"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Sergeant's Notebook",
+    "text": "The sergeant of {A}'s old mercenary company wrote down everything he knew about swords. He is too old to fight now, so he sent the notebook to {A}. We have a book that teaches Melee.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "A Coat for a Book",
+    "text": "{A} met a friend from her old mercenary company who was poor and cold, and owned only a book about swords. {A} gave her a warm coat, and got the book in return. We have a book that teaches Melee.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Still Under the Floor",
+    "text": "{A} once spent a winter in a ruined tower with his old mercenary company. He went back there with a woman of ours, and his hidden book still lay under the floor. We have a book that teaches Melee.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "The Knife He Borrowed",
+    "text": "Years ago, {A} lent her best knife to a man in her old mercenary company, and he lost it. This week he came to say sorry, and gave her his own book. We have a book that teaches Melee.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p15",
+  "thing": "mercenary",
+  "star": 2,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "Somebody who knows a merc from another mercenary company brings us a job.",
+  "effect": "an extra quest on our board that brings gold",
+  "does": [
+   {
+    "t": "extra_quest",
+    "reward": "gold"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Baron Wanted Him",
+    "text": "A baron once hired {A}'s old mercenary company, and never forgot how well {A} fought. He needs help again, and wants him and nobody else. There is an extra quest on our board, for good gold.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Countess Rode Here Herself",
+    "text": "A countess wrote to {A}'s old mercenary company for help, but it had broken up. Then she heard that {A} was with us, and rode here herself. There is an extra quest on our board, for good gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Back to the Village",
+    "text": "Years ago, {A}'s old mercenary company left a village before the job was done, and he was always sorry about it. This week a woman from there asked again. There is an extra quest on our board, for good gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Her Name in His Pocket",
+    "text": "{A} once brought a merchant safely over the mountains with her old mercenary company. He wrote down her name, and now he is in trouble again. There is an extra quest on our board, for good gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p16",
+  "thing": "mercenary",
+  "star": 2,
+  "side": "bad",
+  "needs": "{A} is a merc who was in another mercenary company; our squad went on a quest this week",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   },
+   {
+    "t": "quest",
+    "is": "this week"
+   }
+  ],
+  "general": "Another mercenary company from a merc's past makes this week's client pay less.",
+  "effect": "this week's quest pays less",
+  "does": [
+   {
+    "t": "quest_pay",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Man on His Wall",
+    "text": "This week's client knew {A}'s face. {A} had once climbed over his wall in a war, with another mercenary company. He needs us too much to send us away, but this week's quest pays less.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "They Asked for Less",
+    "text": "This week's client also asked {A}'s old mercenary company, and it wanted less gold than we did. {A} warned her how badly they work, but she only saw the price. This week's quest pays less.",
+    "sprites": {
+     "A": "angry"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Only Two People",
+    "text": "{A} told this week's client that his old mercenary company had once done such a job with only two people. She liked that very much, and wants to pay for two. This week's quest pays less.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "A Promise in Writing",
+    "text": "Years ago, {A}'s old mercenary company promised this week's client a lower price for his next job. He still had the paper, with {A}'s name on it, and she keeps her word. This week's quest pays less.",
+    "sprites": {
+     "A": "sad"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p17",
+  "thing": "mercenary",
+  "star": 2,
+  "side": "bad",
+  "needs": "{A} is a merc who was in another mercenary company; our squad went on a quest this week",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   },
+   {
+    "t": "quest",
+    "is": "this week"
+   }
+  ],
+  "general": "A merc's old mercenary company has already failed at this week's quest, and the enemy is ready now.",
+  "effect": "this week's quest has stronger foes and pays more",
+  "does": [
+   {
+    "t": "quest_harder"
+   },
+   {
+    "t": "quest_pay",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "They Had Tried It First",
+    "text": "{A} heard that his old mercenary company had tried this week's quest a month ago, and failed. The enemy has been on guard ever since. The foes are stronger, and the client pays more.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "An Empty Camp",
+    "text": "Near this week's quest, {A} found a camp that her old mercenary company had left in a great hurry. Our women asked the client about it. The foes are stronger than she had told us, and she pays more.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "She Went Pale",
+    "text": "This week's client asked {A} which company he had been in before us. When she heard the name, she went pale, because that company had failed at this very quest. The foes are stronger, and she pays more.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "He Rode All Night",
+    "text": "A man from {A}'s old mercenary company rode all night to warn her. They had tried this week's quest and lost, and he told her everything he had seen. The foes are stronger, and the client pays more.",
+    "sprites": {
+     "A": "idle"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p18",
+  "thing": "mercenary",
+  "star": 3,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "A merc finishes something that another mercenary company once had to give up.",
+  "effect": "an unknown relic",
+  "does": [
+   {
+    "t": "relic"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Three Days in the Swamp",
+    "text": "Years ago, {A}'s old mercenary company lost a wagon full of temple treasure in a swamp. He went back with ropes and six of our men, and they pulled for three days. They brought home an unknown relic.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Temple Still Waited",
+    "text": "Years ago, {A}'s old mercenary company promised a temple to drive the monsters from its mountain, but it was too weak. This week she went back with our women, and they did it. The priestess gave them an unknown relic.",
+    "sprites": {
+     "A": "attack"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Seven Pieces of a Map",
+    "text": "When {A}'s old mercenary company broke up, seven friends shared its treasure map, a piece for each. He visited them all, and a woman of ours put the pieces together. The map led them to an unknown relic.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Guarding the General's Grave",
+    "text": "Grave robbers had found the secret grave of the general of {A}'s old mercenary company. She rode there with our men, and drove them off after a long fight. The general's family gave her an unknown relic.",
+    "sprites": {
+     "A": "attack"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p19",
+  "thing": "mercenary",
+  "star": 3,
+  "side": "good",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "A merc's old mercenary company trains with ours.",
+  "effect": "all mercs gain a lot of XP",
+  "does": [
+   {
+    "t": "xp",
+    "who": "mercs"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "A Battle Every Day",
+    "text": "{A}'s old mercenary company camped beside our fort for a week, two hundred men. He talked both captains into a mock battle every day. We lost the first and won the last, and all our mercs learned a great deal.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Famous General Came",
+    "text": "The general of {A}'s old mercenary company is famous, and never teaches strangers. For {A} she came to our fort, and trained us from morning to night for a week. All our mercs learned a great deal.",
+    "sprites": {
+     "A": "idle"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "They Climbed In at Night",
+    "text": "{A} said that our fort was not safe at night. His old mercenary company proved it, and stood in our captain's room before she woke up. They trained us for a week, and all our mercs learned a great deal.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Nobody Fought for the Bridge",
+    "text": "Two towns wanted the same bridge. One hired us, and the other hired {A}'s old mercenary company. She and its captain made the towns talk, and he trained with us for a week. All our mercs learned a great deal.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p20",
+  "thing": "mercenary",
+  "star": 3,
+  "side": "bad",
+  "needs": "{A} is a merc who was in another mercenary company",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "mercenary"
+   }
+  ],
+  "general": "A faction finds out that a merc of ours once fought against it with another mercenary company.",
+  "effect": "one faction likes us much less",
+  "does": [
+   {
+    "t": "favour",
+    "f": "any",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Envoy Knew the Scar",
+    "text": "In an old war, {A}'s mercenary company burned a faction's whole harbor. This week its envoy saw the scar on {A}'s face, and knew who he was. We did not send {A} away, and that faction likes us much less.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "Her Face in the Painting",
+    "text": "An ambassador showed us a painting of the worst battle that her people ever lost. In the middle, among the mercenaries on the other side, stood {A}. That faction likes us much less now.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "He Had Opened the Gate",
+    "text": "In an old war, {A} opened a city's gate at night for his mercenary company. This week a countess from that city was our guest, and recognised him. She left at once, and her faction likes us much less.",
+    "sprites": {
+     "A": "sad"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Forty Riders for a Banner",
+    "text": "{A} once took a prince's banner in battle, with another mercenary company. This week he sent forty riders to get it back, but she had sold it long ago. His faction likes us much less now.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p21",
+  "thing": "shaman",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a merc who was a shaman; we have the {farm}",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   },
+   {
+    "t": "building",
+    "is": "farm"
+   }
+  ],
+  "general": "A merc who was a shaman gets on well with the spirits at our {farm}.",
+  "effect": "our {farm} makes more this week",
+  "does": [
+   {
+    "t": "output",
+    "is": "farm",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "He Asked the Field",
+    "text": "{A}, once a shaman, sat down in our {farm} and asked the spirit of the field what it wanted. It only wanted one corner for wild flowers. It got one, and our {farm} makes more this week.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "Milk for the Field Spirit",
+    "text": "{A}, who used to be a shaman, leaves a bowl of milk at our {farm} every evening. The women there did not believe in it, but every morning the bowl is empty. Our {farm} makes more this week.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "A Guest in the Scarecrow",
+    "text": "{A} was a shaman once, and asked a friendly spirit to live in the scarecrow at our {farm}. The farmer says good morning to it, and no crow dares to come near her field. Our {farm} makes more this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Singing to the Beans",
+    "text": "{A}, once a shaman, sings to the spirits of the plants at our {farm}. The man who works there has learned the song, and now they sing it together. Our {farm} makes more this week.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p22",
+  "thing": "shaman",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a merc or a thrall who was a shaman; {B} is any other merc or thrall",
+  "when": [
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   }
+  ],
+  "general": "Somebody who was a shaman helps another with a small worry, and that one gets more done.",
+  "effect": "{B} works more this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "B",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man, {B} a man",
+    "title": "The Dream about the Stairs",
+    "text": "{B} dreamed every night that he fell down the stairs. {A}, once a shaman, sang to the dream until it left him alone. {B} sleeps well again, and works more this week.",
+    "sprites": {
+     "A": "talk",
+     "B": "celebrate"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman, {B} a woman",
+    "title": "A Stone for Her Pocket",
+    "text": "{B} had made one mistake after another. {A}, who used to be a shaman, whispered to a smooth stone and put it into her pocket. {B} is sure that it helps her, and she works more this week.",
+    "sprites": {
+     "A": "talk",
+     "B": "work"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man, {B} a woman",
+    "title": "What the Smoke Said",
+    "text": "{B} had too much to do, and did not know where to start. {A}, who was a shaman once, watched the smoke of the kitchen fire, and told her what to do first. She works more this week.",
+    "sprites": {
+     "A": "idle",
+     "B": "work"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman, {B} a man",
+    "title": "He Thanked His Tools",
+    "text": "{A}, once a shaman, told {B} that old tools have spirits, and like to be thanked. So he cleans his tools every evening now, and thanks them. They work better, and he works more this week.",
+    "sprites": {
+     "A": "talk",
+     "B": "work"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p23",
+  "thing": "shaman",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a merc who was a shaman",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   }
+  ],
+  "general": "Somebody needs a shaman for a small thing, and pays us a little.",
+  "effect": "+ a little gold",
+  "does": [
+   {
+    "t": "gold",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Mill Had Seen It",
+    "text": "A miller had lost his keys. {A}, who used to be a shaman, asked the spirit of the mill, and it had seen them fall behind the flour. The miller was glad, and we have a little more gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "A Name for the Calf",
+    "text": "A farmer wanted a blessing for her first calf. {A}, once a shaman, blessed it and gave it a name as well, and it licked her hand. We have a little more gold.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "A Table at the Fair",
+    "text": "{A} was a shaman once, and can see a little of what is coming. He sat at the fair for a day, and many women came to ask him about their future. We have a little more gold.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "The Ghost Took the Attic",
+    "text": "Nobody wanted to sleep in an innkeeper's best room, because of a ghost. {A}, who used to be a shaman, asked it to move to the attic, and it did. He paid her, and we have a little more gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p24",
+  "thing": "shaman",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a merc or a thrall who was a shaman",
+  "when": [
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   }
+  ],
+  "general": "Somebody who was a shaman still hears the spirits, and gets no rest.",
+  "effect": "{A} works less this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "A",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "A Lonely Old Ghost",
+    "text": "{A} used to be a shaman, and an old ghost found out that he can hear him. Now the ghost comes every night to tell him about his life. {A} hardly sleeps, and works less this week.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Owl Kept Talking",
+    "text": "{A}, once a shaman, still understands what owls say. One of them sat at her window and talked for three nights. She is very tired, and works less this week.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Too Long among the Spirits",
+    "text": "{A} was a shaman once, and visited the spirits in a dream. He stayed too long, and a woman had to wake him with cold water. He is still dizzy, and works less this week.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Soup on the Fourth Day",
+    "text": "{A} used to be a shaman, and once a year she eats nothing for three days, to hear the spirits better. A man brought her soup on the fourth day. She is still weak, and works less this week.",
+    "sprites": {
+     "A": "rest"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p25",
+  "thing": "shaman",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a merc who was a shaman",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   }
+  ],
+  "general": "A merc who was a shaman gives the spirits something to drink, and the others join in.",
+  "effect": "the mercs' drink is used up faster this week",
+  "does": [
+   {
+    "t": "need",
+    "who": "mercs",
+    "need": "drink",
+    "is": "faster"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Beer for the House Spirit",
+    "text": "{A}, once a shaman, pours a cup of beer for the spirit of the house every evening. The other men like the custom, and each of them pours one too. Our drink is used up faster this week.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "Their Grandmothers Can Hear It",
+    "text": "{A}, who used to be a shaman, told the women that their grandmothers can hear a toast. So they drank to every grandmother they could think of. Our drink is used up faster this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Brandy on the Fire",
+    "text": "{A} was a shaman once. He poured a little brandy on the fire, and told a woman her future from the flames. Then all her friends wanted to know theirs. Our drink is used up faster this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "The Innkeeper's Ghost",
+    "text": "{A}, who used to be a shaman, invited the ghost of an old innkeeper to supper. He told wonderful stories until morning, and the men filled their cups again for each one. Our drink is used up faster this week.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p26",
+  "thing": "shaman",
+  "star": 2,
+  "side": "good",
+  "needs": "{A} is a merc who was a shaman",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   }
+  ],
+  "general": "The spirits, or what a former shaman can do, bring somebody to us.",
+  "effect": "a recruit",
+  "does": [
+   {
+    "t": "recruit"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Crow Knew the Way",
+    "text": "A lost traveler followed a crow for two days, and it flew straight to {A}, who used to be a shaman. He fed them both. The traveler believes that it was a sign, and we have a new recruit.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "One Long Night of Singing",
+    "text": "A traveler had not slept well for a year, because of a curse. {A}, once a shaman, sang until morning, and the curse was gone. The traveler did not want to leave her again. We have a new recruit.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Expected at Midnight",
+    "text": "{A}, once a shaman, saw a stranger with a red scarf in the fire, and told our captain. She kept the gate open. The stranger came at midnight, and supper was ready. We have a new recruit.",
+    "sprites": {
+     "A": "idle"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "The Cards Said Stay",
+    "text": "A traveler could not choose between two roads, and asked {A}, who used to be a shaman, to read the cards. They said to stay here. Our captain had a free bed, and offered it. We have a new recruit.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p27",
+  "thing": "shaman",
+  "star": 2,
+  "side": "good",
+  "needs": "{A} is a merc who was a shaman",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   }
+  ],
+  "general": "A book about the spirits finds its way to a former shaman.",
+  "effect": "a book that teaches Spirit",
+  "does": [
+   {
+    "t": "skill_item",
+    "skill": "Spirit"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "For the Best Pupil",
+    "text": "The old man who taught {A} to be a shaman cannot see well any more, and can no longer read his own book. He sent it to {A}, his best pupil. We have a book that teaches Spirit.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Tree Opened Again",
+    "text": "When {A} was a shaman, she hid her book in a hollow tree, and the tree grew around it. This week she sat there and asked for it all night, and it opened. We have a book that teaches Spirit.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "The Whispering Book",
+    "text": "A bookseller was afraid of a book that whispered at night. {A}, once a shaman, listened to it, and said that it only wanted to be read. She gave it to him. We have a book that teaches Spirit.",
+    "sprites": {
+     "A": "idle"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "He Had Never Met One",
+    "text": "A scholar had read about spirits all his life, but had never met one. {A}, once a shaman, let him sit beside her while she talked with three. He thanked her with a book that teaches Spirit.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p28",
+  "thing": "shaman",
+  "star": 2,
+  "side": "bad",
+  "needs": "{A} is a merc who was a shaman; we have the {woodshop}",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   },
+   {
+    "t": "building",
+    "is": "woodshop"
+   }
+  ],
+  "general": "A former shaman finds spirits in our {woodshop}, and the work has to wait.",
+  "effect": "our {woodshop} makes less this week",
+  "does": [
+   {
+    "t": "output",
+    "is": "woodshop",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Somebody Lived in the Oak",
+    "text": "Our {woodshop} had bought a huge old oak. {A}, once a shaman, laid his hand on it, and felt that a spirit still lived inside. The men carried it back to the forest. Our {woodshop} makes less this week.",
+    "sprites": {
+     "A": "idle"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Saws Would Not Cut",
+    "text": "All the saws in our {woodshop} got stuck. {A}, who used to be a shaman, found out that the spirits of the wood were angry, and it took her four days to calm them. Our {woodshop} makes less this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "A Cold Little Wind",
+    "text": "{A}, once a shaman, let a cold little wind spirit live in our {woodshop}. It blows the sawdust into everybody's eyes, and the woman in charge had to stop the saws. Our {woodshop} makes less this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "The Smoke Stayed for Days",
+    "text": "{A}, who used to be a shaman, burned herbs in our {woodshop} to drive out a bad spirit. It left, but so did all the men, and the smoke stayed for days. Our {woodshop} makes less this week.",
+    "sprites": {
+     "A": "surprised"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p29",
+  "thing": "shaman",
+  "star": 3,
+  "side": "good",
+  "needs": "{A} is a merc who was a shaman",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   }
+  ],
+  "general": "A former shaman helps a great spirit, and is given something from the old times.",
+  "effect": "an unknown relic",
+  "does": [
+   {
+    "t": "relic"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Island Drifted Away",
+    "text": "An island with a whole village on it had begun to drift out to sea. {A}, once a shaman, dived down and talked with the turtle spirit that carries it. It swam back, and gave him an unknown relic.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Lake Called Her",
+    "text": "{A} was a shaman once, and the spirit of a great lake called her in a dream. It was sick from old nets and wrecks. Our women cleaned it for two weeks, and it gave {A} an unknown relic.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "The White Wolf",
+    "text": "A huge white wolf led {A}, once a shaman, and a woman of ours to a mountain temple. It was a spirit, trapped there for centuries. He sang until it was free, and it gave them an unknown relic.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "She Told Their General",
+    "text": "An army of ghosts marched through a town every night. {A}, once a shaman, told its general that the war was over. They all put down their weapons, and he gave her an unknown relic.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p30",
+  "thing": "shaman",
+  "star": 3,
+  "side": "good",
+  "needs": "{A} is a merc who was a shaman",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "shaman"
+   }
+  ],
+  "general": "A former shaman saves a whole place from an angry or unhappy spirit, and we are paid a lot of gold.",
+  "effect": "+ a lot of gold",
+  "does": [
+   {
+    "t": "gold",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The River Was Homesick",
+    "text": "A city had moved its river, and now it flooded the streets every week. {A}, once a shaman, asked it why. It missed its old place, so the city let it go back, and paid us a lot of gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "The Bells Would Not Ring",
+    "text": "The bells of a great temple had stopped ringing. {A}, who used to be a shaman, climbed the tower and made peace with the spirit of the bells. The high priestess paid us a lot of gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "The Screaming Mine",
+    "text": "A silver mine had screamed for a month, and all the miners had run away. {A}, once a shaman, led a frightened spirit out into the light. The woman who owns the mine paid us a lot of gold.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "The Duke's Loud Ancestors",
+    "text": "The ghosts of a duke's ancestors had fought in his palace for a year, and nobody could live there. {A}, who used to be a shaman, made them sit down and talk. The duke paid us a lot of gold.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ }
+]
