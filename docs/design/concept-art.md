@@ -508,6 +508,9 @@ Of 1920 x 1080:
 
 - **Every workplace shows its building's own finished icon** (point 3703: "the workplace icons should all be fixed"): the v6 set, E-0670 `where.json`, group "Buildings", on every screen that names a workplace (the unit's page, the Roster, Jobs, the reports ...). The pictures here often show an old, a wrong or a made-up one, also for buildings that share a sign: the unit's page has the Captive Classroom's sign for the Broker's Hall, which has none of its own yet.
 - **The pictures are concept art, not a fixed direction** (pt 3713): "for ALL concept arts, take them as concept arts not fixed direction". They show the look and what is on a screen; where two of them disagree, one rule holds for the whole game, not each picture's own.
+- **Never cut a piece out of a concept picture; have it drawn properly for the game** (pt 4191). The implementor decides which decorated parts a screen needs (frames, borders, bars, seals, stamps, clips, ribbons, corners, woodcuts, wood carvings) and has each drawn on Codex as a piece of its own; the concept picture is only what it should look like.
+  - **Woodcuts and carvings are drawn in black and white, and the game puts the colour behind them** (pt 4191), so that one drawing serves every tier, rarity and faction. *Claude's:* pure black on pure white, flat, no grey; the white becomes see-through or takes the ground's colour, the black the ink's. The buildings' background woodcuts and carved strips are made this way already ([woodcuts.md](woodcuts.md), [wood-carvings.md](wood-carvings.md)).
+  - *Claude's:* draw what belongs together on one sheet, so that it is one hand; a frame or bar as corners and a stretch that repeats, so that it fits every size; larger than it is shown (4K); with a see-through ground where it is not black and white.
 - **One set of buttons in every menu** (pt 3713): the same shape, colours and states everywhere. The black buttons of some pictures (the unit's page, the reveals) are not to be built.
 - **One paper** (pt 3713): the same paper colour on every sheet, card and report. The pictures differ because they were painted apart.
 - **Code it properly: reusable, maintainable and EFFICIENT** (pt 3713). A thing that stands on several screens (a unit's card, a good, a button, a sheet, a list of people) is one piece used everywhere.
@@ -612,7 +615,7 @@ Of 1920 x 1080:
 
 ![The building tree](../img/concept-art/screens/build-2-building-tree.jpg)
 
-**The layout changed on 31 December (point 4168, accepted): 55 buildings.** The Mail Room and the Holiday Room stand behind the Hostel, beside the Training Hall: `screens/build-2-building-tree-layout.jpg` (the mock) has the right places; the painting above keeps the look until it is painted again (v6-todo A13).
+**The layout changed on 31 December (point 4168, accepted): 55 buildings.** The Mail Room and the Holiday Room stand behind the Hostel, beside the Training Hall: `screens/build-2-building-tree-layout.jpg` (the mock) has the right places; the painting above has the look. **It is not painted again** (pt 4191): build it with the painting's look and the mock's places, lines and names, the two new signs included.
 
 Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), tabs "Building tree" and "Built" (E-0685 `mock/play/`: places, lines and labels in `game.js` `TREE`, `LINES`, `LABEL`; what opens what in `data.js`, corrected from v5 by points 2798 and 2802).
 
@@ -957,7 +960,7 @@ Accepted (point 4167; E-0776; the rule: [holiday-room.md](holiday-room.md)). **T
 
 *Claude's, accepted with the mock:*
 - **Who is on vacation stands in the room** in their leisure pose, and has a big card at the right with their weeks away. A place of a later tier shows its numeral.
-- **Four short facts over the cards:** −90% goods, Morale stays, Wage is paid, Can't level.
+- **Three short facts over the cards:** −90% goods, Wage is paid, Can't level. Nothing about Morale: it moves as anybody's (4192).
 - **Under the room: everybody else who is idle,** with their weeks. Press or drag one onto a card to swap (02). A thrall wears a padlock until *Thralls Welcome* is bought; then two share one place as half cards (03).
 - *Standing in:* the room's picture (the Common Room), the carved strip, the prices, the tier names between.
 

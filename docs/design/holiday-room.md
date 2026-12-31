@@ -12,7 +12,7 @@
 - **Only mercs at first.** *Thralls Welcome*, bought at tier 2, lets thralls in.
 - **On vacation:**
   - they use 90% less of every need (4156; 95% before): a merc 0.10 of a good instead of 1.00 (0.02 WP instead of 0.19), a thrall 0.13 instead of 1.29;
-  - their Morale or Terror is as if they had got everything, so they come back at the level they left;
+  - **their Morale moves as anybody's does, up and down** (4192): a need counts as met when they get that small portion. If the stock has not even that, they miss the need and lose what a worker would. *Test:* a merc wants 0.10 of an ale. Got: Drink gives its full 1.90 points. Half of it: 0.95. None, and no other drink: −1.90. *(Claude's:* a thrall's Terror likewise, by the same tables as every thrall's);
   - **they can't level:** no XP from anything, and no level-up either, even for somebody whose bar is full and only waits for Morale; that level waits until they are back (4167; the full bar is *Claude's reading*). *Test:* 3★ Cooking at 5, bar full, Morale now enough for 6: on vacation they stay 5; the first week after it they are 6;
   - a thrall's Defiance doesn't count;
   - a merc still gets their wage.
@@ -32,7 +32,7 @@
 - Nobody works in the room, and it has no toggles.
 - Who is chosen stays until they get something to do or the player swaps them. Equally long idle: the first by number. No dice, so the forecast and the week agree.
 - An odd half slot stays free when only mercs are waiting.
-- The 90% comes last, as a factor of its own after thrift, events and difficulty, never added to their shares. *Test:* a merc on Normal (75%): 1.00 × 0.75 × 0.10 = 0.075, so 0.08 of a good. A thrall on Hard without other shares, at a full Control share: 1.29 × 0.95 × 0.10 = 0.12.
+- The 90% comes last, as a factor of its own after thrift, events and difficulty, never added to their shares. It makes the portion smaller, not the points, as thrift does. *Test:* a merc on Normal (75%): 1.00 × 0.75 × 0.10 = 0.075, so 0.08 of a good. A thrall on Hard without other shares, at a full Control share: 1.29 × 0.95 × 0.10 = 0.12.
 - Those on vacation may stand in the room in their leisure pose; every merc and thrall has one.
 
 ## Still to make
@@ -42,6 +42,6 @@
 | Its place in the plan of v6 | folder 1, in 2.0: the building and its upgrade (Fort), who is idle and who has a slot (Work), use, Defiance and Morale (Needs), no XP (Units), the room's screen and the icon (Views) |
 | Balance | on paper: price of the building, its tiers and *Thralls Welcome*; Prestige held |
 | Its events (4164) | written: built 1, random 4, somebody on vacation 3. **Its six tier-ups wait for the names and the look of tiers 2 to 4** (one is written, folder 2) |
-| Concepts, one sentence a tier | in E-0648 `tiers.txt`, shown to the designer first ([place-art.md](place-art.md)) |
+| Concepts, one sentence a tier | *proposed, waits for the designer:* names, rooms and every small picture on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx); how they will be drawn: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |
 | Pictures | the room at tiers 1 to 4, its two woodcuts, its icon (v6-todo B61) |
 | Its short text, and what the upgrade says | with the concepts |
