@@ -16,6 +16,7 @@ Left:
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
 | A9 | **How converting a captive looks:** before you start, how many weeks they will need, the two penalties (work, Morale or Terror) and which traits change each; afterwards the same on the unit's own page, with the weeks left. Both ways, merc and thrall | **folder 3, next after B58** (pts 4095, 4099); changes the teaching screen, the captive's page and the unit's page in [concept-art.md](design/concept-art.md) |
+| A10 | **A trait's popup:** press any trait anywhere and it opens, as a good's does ([A good's popup](design/concept-art.md#a-goods-popup-notes-for-the-v6-implementor)). *Claude's, on it:* what the trait is, what it changes (attribute, wage, Morale), the building where it gives +10% work, its opposite, who in the company has it | to do: a mock first (pt 4104) |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
