@@ -507,6 +507,8 @@ Of 1920 x 1080:
 - **Any good's icon, anywhere, opens "A good's popup"** (pt 3713; so also in the building tree and the full goods list).
 - **The rooms inside the building pictures are not the latest ones** (pt 3713): use the finished rooms, [place-rooms.md](place-rooms.md).
 
+- **What opens a popup when pressed, and what stands on it: [popups.md](popups.md)** (pt 4121). Every icon says its name when the pointer rests on it.
+
 ### The top bar, on every screen
 
 **Accepted (D-1103 points 2715, 2732; points 2656 to 2729):** "ok the top bar looks good now". Above an ordinary week, below a busy one:

@@ -1,0 +1,85 @@
+[
+ {
+  "id": "e0978-4",
+  "fault": "The story says the men cheered, but the plan has no man in it and the crowd behind would be painted as women only.",
+  "set": {
+   "people": [
+    [
+     "Ilyrae, the new merc",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "a cheering merc at the table",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "another cheering merc, cup raised",
+     "orc",
+     "man",
+     "musclegut",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e7866-4",
+  "fault": "The story says all the men laughed, but the boaster is the only man in the plan and those laughing behind would be painted as women.",
+  "set": {
+   "people": [
+    [
+     "Samira, the new merc",
+     "catfolk",
+     "woman",
+     "slender",
+     "black panther, long black hair"
+    ],
+    [
+     "the boasting merc",
+     "northerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "a laughing merc at the boaster's table",
+     "orc",
+     "man",
+     "musclegut",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e7872-4",
+  "fault": "The guard is a man, but the story does not say the guard's sex and the cast makes everybody else a woman.",
+  "set": {
+   "people": [
+    [
+     "Orroth, the new thrall, just woken",
+     "dragonkin",
+     "man",
+     "bear",
+     "teal dragon, tail with fins"
+    ],
+    [
+     "the guard with a lantern",
+     "northerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

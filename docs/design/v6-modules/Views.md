@@ -28,7 +28,8 @@ For every screen there is one view: a plain value put together from the modules'
 |---|---|---|---|
 | Top bar | week and season, next raid; Prestige tier, gold, free Prestige with the way to the next prize; manpower, Morale; Terror, captives, Control against Defiance; injured, about to leave | Calendar, Events, Prestige, Stock, Work, Needs, Units, Captives, Week (forecast) | opens |
 | A good's popup | stock, weeks it lasts, who makes and uses it, its chain | Stock, Work, Needs, Fort, Trade, Week (forecast) | opens; it only informs (3658) |
-| A trait's popup (4104) | what it is, what it changes, the building it helps in, its opposite, who has it | Units, Fort | opens; it only informs |
+| A trait's popup (4104) | what it is, what it changes, the building it helps in, what it clashes with, who has it | Units, Fort | opens; it only informs |
+| Every other popup (4121) | [popups.md](../popups.md) has the list and what is on each | the module that owns the thing | opens; it only informs |
 | Left menu | every place with its number (how many wait), its lock and what opens it | Fort, Finds, Quests, Trade, Records, Factions, Prestige | opens |
 | A prize, wherever one is won | the loot card and what it is for | the module that owns the thing | |
 | A unit's card | the same facts everywhere | Units, Needs, Relics, Work, Relations, Epithets | opens |

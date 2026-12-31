@@ -26,5 +26,9 @@ def captives():  # a captive is converted in one week (D-1103 point 4099, v6-tod
     E = {e['id']: e for e in L}
     for i, (u, needs, effect, does) in D['recover'].items():  # events of newcomers that now change a recovery; the stories stay (D-1103 points 4106, 4108, 4110)
         E[i].update(needs=needs, effect=effect, does=does); life = {'t': 'life', 'u': u[1], 'is': 'recovering'}; life in E[i]['when'] or E[i]['when'].append(life)
+    for i, r in D['recover_cards'].items():  # two stories that leaned on people from outside, written anew (point 4115); their old pictures no longer fit
+        E[i]['general'] = r['general']
+        for c in E[i]['cards']:
+            if str(c['v']) in r['cards']: c.update(r['cards'][str(c['v'])], new=1)
     L += [e for e in D['events'] if e['id'] not in E]
     open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L); print('Count to Ten mended; new epithet events:', len(D['new']))
