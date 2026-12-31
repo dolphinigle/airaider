@@ -506,7 +506,7 @@
 | 8 | Memories of your fort | archetype, gender, kind of memory, version | 30,240 | **being written** (E-0778 `bulk.py`, 4224) |
 | 9 | **Newspaper titles** (the designer, 4212) | a job, five general titles: "{name} Retires and Takes Up Farming" | 1,310 | **written** (E-0778 `titles.py`, `titles.txt`), **accepted** (4221) |
 | 9b | Newspaper titles for coming back (4221) | a job they leave, five general titles: "{name} Leaves the Farm and Rejoins the Company" | 1,310 | written (`titles-back.txt`) |
-| 9c | Merc comments on retiring and coming back (4222) | archetype, gender, moment: three lines | about 8,600 | being tried (E-0684, group `retire`) |
+| 9c | Merc comments on retiring and coming back (4222, 4245): six moments | archetype, gender, moment: three lines | about 6,500 | **being written** (E-0684, group `retire`) |
 | 10 | Home pictures: what each shows | a home, one picture for the event and the Mail Room (4203) | 43 | **written** ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md)); drawn from 6 January 2027 |
 | 11 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
 
@@ -520,6 +520,7 @@
 - **Retiring a second time uses the same epilogue again** (the designer, 4209): the same letter, job, home, zone and pose; nothing is drawn or written anew, by the AI neither. So it stays on them while they are back at the fort. *Test:* a baker comes back, serves 16 weeks more, retires: a baker in the same bakery, the same letter; only the Memories page under it has grown.
 - **AI off, in this order:** the life, one of three by archetype, gender, best skill and that skill under 15 or 15+; the zone, any that has such a home; a greeting and a farewell, one of ten each; three or four memories, the rarest first, one of a kind, shown from the oldest; one of two texts for each. Then {name}, {place}, {skill}, {zone} are filled in. The newspaper's title: one of the job's five (4212), with the name in; on coming back one of the five of the job they leave (4221).
 - **AI on:** titles, letter and comments are the AI's (4223). One call gives job, home (one of the 43), zone, pose and the whole letter. No answer in time, or a home that is not on the list: the way above.
+- **Who comments in the paper** on somebody retiring or coming back (the designer, 4245): somebody close to them (partner, family, best friend) with the lines for that, else a comrade who gets on with them; never somebody who cannot stand them. *Test:* Dagg retires, only a sworn enemy is left at the fort: no comment. The retiree's own words stand there too.
 - **The tables:** jobs and homes (E-0778 `jobs.txt`, `homes.txt`), lives (`lives/`), then the concepts with the pose (`concepts/`, only for the writer; the game needs the pose), then the texts.
 - **Not there yet:** the texts (plan, rows 4 to 8) and the homes' pictures. The screen is accepted: "The paper on that day" above.
 
