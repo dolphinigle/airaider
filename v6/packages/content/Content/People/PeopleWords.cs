@@ -24,11 +24,10 @@ public sealed class PeopleWords(string contentFolder, string language)
     private readonly BigWords _words = new(contentFolder, language);
     private readonly BigWords _about = new(contentFolder, BigWords.About);
 
-    /// <summary>What they could say now. {B} is the other person of the moment.</summary>
+    /// <summary>What everybody who speaks like this could say now. {B} is the other person of the moment.</summary>
     /// <param name="does">The skill or style, at a moment with other lines for each.</param>
-    public Seq<SpokenLine> LinesOf(Key<Archetype> archetype, Gender gender, Moment moment, string? does = null) => Spoken(FileOf(archetype), gender, moment, does);
-
-    public Seq<SpokenLine> LinesOf(Key<Disposition> disposition, Gender gender, Moment moment, string? does = null) => Spoken(FileOf(disposition), gender, moment, does);
+    public Seq<SpokenLine> LinesOf(Tongue tongue, Gender gender, Moment moment, string? does = null) =>
+        (_words.Find<Dictionary<string, string[][]>>(FileOf(tongue), LineKey(moment, does))?.GetValueOrDefault(NameOf(gender)) ?? []).Select(ToLine).ToSeq();
 
     /// <summary>The one line of a captive as they are uncovered.</summary>
     public SpokenLine? CaptiveSays(Key<Disposition> disposition, Gender gender, string does) =>
@@ -46,9 +45,8 @@ public sealed class PeopleWords(string contentFolder, string language)
     /// <param name="does">The skill or style, at a moment with other lines for each.</param>
     public Seq<SpokenLine> LinesOf(Reading reading, Id<Unit> unit, Moment moment, string? does = null)
     {
-        Unit who = reading.Unit(unit);
         if (reading.OwnWordsOf(unit).Lines.GetValueOrDefault(moment.Key) is { } own) return own.Says.Select(line => new SpokenLine(line, null)).ToSeq();
-        return who.Standing == Standing.Thrall ? LinesOf(reading.DispositionOf(unit), who.Gender, moment, does) : LinesOf(who.Archetypes[0], who.Gender, moment, does);
+        return LinesOf(reading.TongueOf(unit), reading.Unit(unit).Gender, moment, does);
     }
 
     /// <summary>The life of theirs that was dealt, with what their background is shown as. The end is empty where the player knows it.</summary>
@@ -83,6 +81,7 @@ public sealed class PeopleWords(string contentFolder, string language)
 
     internal static string FileOf(Key<Archetype> archetype) => $"{Lines}/{archetype}";
     internal static string FileOf(Key<Disposition> disposition) => $"{Lines}/thrall-{disposition}";
+    internal static string FileOf(Tongue tongue) => tongue.Disposition is { } disposition ? FileOf(disposition) : FileOf(tongue.Archetype!.Value);
     internal static string NameOf(Gender gender) => gender == Gender.Man ? "man" : "woman";
     internal static string LineKey(Moment moment, string? does) => moment.By == LinesBy.Voice ? moment.Key.Name : $"{moment.Key}/{does}";
     internal static string StoryKey(Key<Archetype> archetype, Gender gender, bool isCaptive) => $"{archetype}/{(isCaptive ? "captive" : "merc")}/{NameOf(gender)}";
@@ -94,7 +93,4 @@ public sealed class PeopleWords(string contentFolder, string language)
     private static (int Left, string Picked) Picked(int number, string[] from) => (number / from.Length, from[number % from.Length]);
 
     private static IEnumerable<string> WordsIn(string name) => name.ToLowerInvariant().Split(' ', '-');
-
-    private Seq<SpokenLine> Spoken(string file, Gender gender, Moment moment, string? does) =>
-        (_words.Find<Dictionary<string, string[][]>>(file, LineKey(moment, does))?.GetValueOrDefault(NameOf(gender)) ?? []).Select(ToLine).ToSeq();
 }

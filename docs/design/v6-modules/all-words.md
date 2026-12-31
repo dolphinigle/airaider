@@ -171,7 +171,6 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Work | `JobLeft`, `ToggleStarved`, `TileStarved`, `DutyBegan`, `DutyEnded` | the screens only |
 | Work | `TreatmentUnpaid` | Records |
 | Vacation | `WasOnVacation` | Records |
-| Retirement | `UnitCalledBack`, `CalledOff`, `ContactCut` | the screens only |
 | Items | `ItemGained` | Prestige |
 | Items | `ItemUsed` | Epithets, Records |
 | Items | `ItemSold` | the screens only |
@@ -398,7 +397,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 21 | `LoansPaid` | Trade | no | yes |
 | 22 | `ThreatsSettled` | Events | no | no |
 | 23 | `LeaversGo` | Units | no | yes |
-| 24 | `ComeBack` | Retirement | no | no |
+| 24 | `ComeBack` | Retirement | only for another speaker | no |
 | 25 | `WaitingLeave` | Finds | no | yes |
 | 26 | `GoodsSpoil` | Stock | no | yes |
 | 27 | `FavourDecays` | Factions | no | yes |

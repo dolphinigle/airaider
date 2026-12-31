@@ -45,8 +45,8 @@ public sealed class SkillsTests : Going
     [Fact]
     public void WhoIsAlongMatters()
     {
-        _game.Are(_ann, _bob, Status.Friends);
-        _game.Are(_ann, _cid, Status.Rivals);
+        _game.Are(_ann, _bob, new() { Status = Status.Friends });
+        _game.Are(_ann, _cid, new() { Status = Status.Rivals });
         Assert.Equal(["101.000%, 103.000%", "101.000%", "103.000%"], Factors(_card, _ann, _bob, _cid));
         Assert.Equal([""], Factors(_card, _ann));
         Quest odd = _card with { Odd = new(Share.Percent(60), Share.Percent(375)) { Skill = Cooking } };

@@ -25,6 +25,7 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `lines.py` (after `voices.py`) | moments, noises; every line and what a captive says (`big/en/`) | E-0684, E-0754, E-0756 |
 | `stories.py` | life stories, names of two archetypes (`big/en/`) | E-0761, E-0743 |
 | `people_names.py` | lists of names, heritages | E-0418 `lists/` |
+| `retirement.py` (after `units.py`, `factions.py`) | the homes and jobs of the retired, who may lead which life, what a letter tells; every text of the letters (`big/en/`) | E-0778 |
 | `needs.py` (after `fort.py`) | needs, what meets them, comforts, moods | v5's lists, Relations.md, Captives.md, Retirement.md |
 
 - `rows.py` is what they share; `big_words.py` writes the words that are never held open. `names/` holds the few words and keys no source gives.

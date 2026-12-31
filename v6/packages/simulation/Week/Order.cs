@@ -7,6 +7,7 @@ using Misfits.Needs;
 using Misfits.Quests;
 using Misfits.Relations;
 using Misfits.Relics;
+using Misfits.Retirement;
 using Misfits.Stock;
 using Misfits.Training;
 using Misfits.Units;
@@ -51,6 +52,7 @@ internal static class Order
         Hidden(QuestsModule.QuestLearned),
         Home(TrainingModule.LessonsEnd),
         Home(UnitsModule.LeaversGo),
+        Hidden(RetirementModule.ComeBack),
         Home(FindsModule.WaitingLeave),
         Home(StockModule.GoodsSpoil),
         Hidden(new("the week is over", change => change.Tell(new WeekEnded(change.Now.Week())))),

@@ -31,6 +31,9 @@ public sealed record AllOf(Standing Standing) : Whom;
 /// <summary>Somebody in a text, by whatever they are called when it is read. It holds also when they have left.</summary>
 public sealed record Somebody(Id<Unit> Unit) : Said;
 
+/// <summary>Whose lines somebody speaks: a merc those of their first archetype, a thrall those of how they bear it.</summary>
+public sealed record Tongue(Key<Archetype>? Archetype, Key<Disposition>? Disposition);
+
 public readonly record struct AttributeOf(Id<Unit> Unit, Key<AttributeKind> Attribute);
 
 /// <summary>Who there is. A list, a count or a condition means those who are here; whoever wants the others asks for them by name.</summary>
@@ -97,6 +100,10 @@ public static class Nature
 
     /// <summary>How they bear being a captive or thrall, or would.</summary>
     public static Key<Disposition> DispositionOf(this Reading reading, Id<Unit> unit) => reading.Unit(unit) is var who && who.Disposition is { } own ? own : reading.Def(who.Archetypes[0]).Disposition;
+
+    /// <summary>As they speak today. What was said and is kept is kept with it, since both can change.</summary>
+    public static Tongue TongueOf(this Reading reading, Id<Unit> unit) =>
+        reading.Unit(unit) is { Standing: Standing.Thrall } ? new(Archetype: null, reading.DispositionOf(unit)) : new(reading.Unit(unit).Archetypes[0], Disposition: null);
 
     /// <summary>What every bonus of their people, traits, background and attack says. It is theirs wherever they are.</summary>
     internal static IEnumerable<Bonus> Brings(Reading reading, Stat stat, OneUnit one)

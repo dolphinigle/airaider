@@ -18,6 +18,7 @@
     <ProjectReference Include="../Relations/Relations.csproj" />
     <ProjectReference Include="../Quests/Quests.csproj" />
     <ProjectReference Include="../Factions/Factions.csproj" />
+    <ProjectReference Include="../Retirement/Retirement.csproj" />
     <ProjectReference Include="../Week/Week.csproj" />
   </ItemGroup>
 </Project>

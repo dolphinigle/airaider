@@ -11,10 +11,6 @@ internal sealed record GivesPrestige(Seq<Amount> ByTier) : Ability;
 internal sealed record EarnsPrestige(Counted Counts) : Ability;
 internal enum Counted { Epithets, EnemiesBeaten, PlacesWon, CuriosMet, GoodsMade, Blueprints, TraitsMet, ItemsGained, PrestigeInUse, MoraleOrTerror }
 
-// Retirement
-/// <summary>How many of those who retired it keeps track of, at each tier.</summary>
-internal sealed record KeepsRetired(Seq<int> ByTier) : Ability;
-
 // Trade
 /// <summary>Goods up to its own tier.</summary>
 internal sealed record SellsGoods : Ability;

@@ -7,16 +7,17 @@ namespace Misfits.Relations;
 /// <param name="Tie">Only of a relative.</param>
 public sealed record Closeness(Bond? Bond, Key<Tie>? Tie);
 
-internal static class CloseOnes
+public static class CloseOnes
 {
     /// <summary>Somebody goes or comes back: what they are to each who is close is told, before anything of it changes.</summary>
-    public static void Tell(Change change, Id<Unit> unit)
+    internal static void Tell(Change change, Id<Unit> unit)
     {
         foreach (Id<Unit> other in change.Now.Company())
-            if (other != unit && What(change.Now, unit, other) is { } close) change.Tell(new CloseTo(unit, other, close));
+            if (other != unit && change.Now.ClosenessOf(unit, other) is { } close) change.Tell(new CloseTo(unit, other, close));
     }
 
-    private static Closeness? What(Reading reading, Id<Unit> unit, Id<Unit> to)
+    /// <summary>None: they aren't close.</summary>
+    public static Closeness? ClosenessOf(this Reading reading, Id<Unit> unit, Id<Unit> to)
     {
         Pair pair = reading.PairAt(unit, to);
         Bond? couple = pair.Romance?.Stage switch

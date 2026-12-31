@@ -20,7 +20,7 @@ public enum SkillGroup { Combat, Common, Special }
 /// <summary>Whether an attack of this class is of an element: fire, frost.</summary>
 public enum Element { Never, Sometimes, Always }
 
-[Words("name")]
+[Words("name", "doing")]
 public sealed record Skill(Key<Skill> Key, SkillGroup Group, Key<AttributeKind> Attribute) : IRow<Skill>
 {
     /// <summary>Nobody has it with fewer.</summary>

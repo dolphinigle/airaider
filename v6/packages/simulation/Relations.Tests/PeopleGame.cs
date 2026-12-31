@@ -43,16 +43,6 @@ internal static class PeopleGame
         change.All(RelationState.Kin, ImmutableSortedDictionary<Id<Person>, Person>.Empty);
     });
 
-    public static void Are(this TestGame game, Id<Unit> a, Id<Unit> b, Pair pair) => game.Do(change => change.PutPair(a, b, pair));
-
-    /// <summary>A meeting this week that brings their opinion to exactly this.</summary>
-    public static void Think(this TestGame game, Id<Unit> a, Id<Unit> b, int opinion) => game.Do(change =>
-    {
-        Pair pair = change.Now.PairAt(a, b) with { Meetings = [] };
-        change.PutPair(a, b, pair);
-        change.PutPair(a, b, pair with { Meetings = [new(change.Now.Week(), Amount.Of(opinion) - change.Now.OpinionOf(a, b), MetAt.Event)] });
-    });
-
     public static Pair Lovers(this TestGame game, int since = 0, RomanceStage stage = RomanceStage.Lovers) => new() { Status = Status.Friends, Romance = new(stage, game.Now.Week() - since) };
 
     public static bool Feels(this TestGame game, Id<Unit> unit, string mood) => game.Now.MoodsNow(unit).Any(one => one.Kind.Name == mood);

@@ -27,7 +27,7 @@ public sealed record Described(
     public Key<Disposition>? Disposition { get; init; }
 }
 
-internal static class Describer
+public static class Describer
 {
     public static Described Describe(this Reading reading, Id<Unit> unit)
     {
@@ -43,7 +43,7 @@ internal static class Describer
     }
 
     /// <summary>Those of their own texts that are wanted, in their order.</summary>
-    public static Seq<Written> WrittenOf(this Reading reading, Id<Unit> unit, Func<OwnText, Writer, bool> which) => reading.OwnWordsOf(unit).Texts
+    internal static Seq<Written> WrittenOf(this Reading reading, Id<Unit> unit, Func<OwnText, Writer, bool> which) => reading.OwnWordsOf(unit).Texts
         .Select(own => (Text: reading.Def(own.Key), Own: own.Value)).Where(one => which(one.Text, one.Own.By))
         .OrderBy(one => one.Text.Order).Select(one => new Written(one.Text.Key, one.Own.Says)).ToSeq();
 }

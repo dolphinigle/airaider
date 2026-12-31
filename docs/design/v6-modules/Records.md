@@ -32,7 +32,7 @@ It listens to everything and remembers what will be told: this week in the repor
 
 | Field | What |
 |---|---|
-| `Front` | the event or events of the week, a retirement or a return among them (it points at Retirement's `Told`, which stays for good): story, picture, text, what it brought, stars; a MUST marked for the stamp. Or "none" |
+| `Front` | the event or events of the week, a retirement or a return among them (it points at Retirement's `RetirementNews`, which stays for good): story, picture, text, what it brought, stars; a MUST marked for the stamp. Or "none" |
 | `Drawings` | the paper's own engravings of this week, by place: in the middle part, and for spare room at the right, in order (part 10) |
 | `News` | the small news with the telling that was chosen |
 | `Comments` | who said what, with the line's expression (3879), on the paper and in the report |
@@ -105,7 +105,7 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
 | Stock `Spoiled`, `RanOut`, `FellInDebt`; Needs `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | | | gold by source, Morale, goods running out | |
 
-**When a merc is to retire** Records hands Retirement their memories (`WriteEpilogue`): for the letter each row's kind of the 44 a letter knows, the rarest first, with names, places and skills; for the AI the lines as the page shows them. Nothing is written into `History` yet: they may still stay.
+**When a merc is to retire** Records hands Retirement their memories (`WriteEpilogue`): for the letter each row's kind of the 44 a letter knows, the oldest first, how rare it is, with names, places and skills (a skill by its text `doing`); `level-first-20` goes as `level-first`, `years-20` as `years`; for the AI the lines as the page shows them. Nothing is written into `History` yet: they may still stay.
 
 ## 6. Numbers others may raise
 

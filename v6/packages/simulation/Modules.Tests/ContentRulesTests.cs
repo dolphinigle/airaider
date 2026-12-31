@@ -53,6 +53,17 @@ public sealed partial class ContentRulesTests
     public void AMistakeAboutPeopleIsFoundInItsRow(string file, string row, string right, string wrong, string says) => AMistakeIsFoundInItsRow(file, row, right, wrong, says);
 
     [Theory]
+    [InlineData("retirement/numbers", "retirement", "\"leastMemories\": 3", "\"leastMemories\": 6", "a letter tells at least as much as it may.")]
+    [InlineData("retirement/numbers", "retirement", "retire/i-am-back", "skill/greeting", "what is said at skill/greeting can't depend on a skill.")]
+    [InlineData("retirement/homes", "bandit-hideout", "[\"wolfkin-tribes\", \"western-kingdom\", \"elven-woods\", \"orc-horde\", \"southern-isles\"]", "[]", "no country has such a home.")]
+    [InlineData("retirement/jobs", "abbot", "[\"temple\"]", "[]", "it has no home.")]
+    [InlineData("retirement/memories", "award", "\"versions\": 2", "\"versions\": 0", "nothing is written for it.")]
+    [InlineData("retirement/voices", "aesthete/man", "\"greetings\": 30", "\"greetings\": 0", "it has no greeting that goes with any life.")]
+    [InlineData("retirement/voices", "aesthete/man", "{\"job\": \"perfume-maker\", \"home\": \"laboratory\"", "{\"job\": \"perfume-maker\", \"home\": \"tavern\"", "no perfume-maker lives in a tavern.")]
+    [InlineData("fort/buildings", "mail-room", "[10, 20, 30, 100]", "[10, 0]", "it says how many it keeps track of at each tier.")]
+    public void AMistakeAboutTheRetiredIsFoundInItsRow(string file, string row, string right, string wrong, string says) => AMistakeIsFoundInItsRow(file, row, right, wrong, says);
+
+    [Theory]
     // Quests
     [InlineData("quests/places", "the-robbers-woods", "\"country\": \"elven-woods\"", "\"country\": \"orc-horde\"", "spider-woods lies in another country.")]
     [InlineData("quests/places", "the-robbers-woods", "\"picture\": \"q001\"", "\"picture\": \"q321\"", "another place has the same pictures.")]

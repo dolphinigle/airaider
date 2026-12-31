@@ -1,4 +1,6 @@
 using Misfits.Core;
+using Misfits.Retirement;
+using Misfits.Units;
 
 namespace Misfits.Modules;
 
@@ -17,7 +19,6 @@ internal sealed class NotBuiltYet : Module
 
         to.Says<GivesPrestige>();
         to.Says<EarnsPrestige>();
-        to.Says<KeepsRetired>();
         to.Says<SellsGoods>();
         to.Says<SellsInWinter>();
         to.Says<DealsRequests>();
@@ -25,6 +26,12 @@ internal sealed class NotBuiltYet : Module
         to.Says<OpensCaptiveRequests>();
         to.Says<SellsCaptives>();
         to.Says<MeetsFactions>();
+
+        // Records knows what they lived through; until then a letter tells no memory.
+        to.Hear<LeavingSet>((change, leaving) =>
+        {
+            if (leaving.By == Departure.Retired) change.WriteEpilogue(leaving.Unit, []);
+        });
 
         void Number(string name) => to.Stat(new Stat<string, Amount>(name, (_, _) => []));
     }

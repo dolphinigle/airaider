@@ -32,14 +32,14 @@ public sealed class PeopleWordsTests : IDisposable
     public void SomebodySpeaksByMomentAndByWhatTheyDo()
     {
         PeopleWords words = new(_folder, "en");
-        Seq<SpokenLine> hired = words.LinesOf(new Key<Archetype>("bard"), Gender.Man, Moment("orders/hired"));
+        Seq<SpokenLine> hired = words.LinesOf(Merc("bard"), Gender.Man, Moment("orders/hired"));
         Assert.Contains(hired, line => line.Says == "Really? I had a whole sad ballad ready for a no!" && line.Expression == new Key<Noise>("surprised"));
 
-        SpokenLine greeting = Assert.Single(words.LinesOf(new Key<Archetype>("bard"), Gender.Man, Moment("skill/greeting"), "nature"));
+        SpokenLine greeting = Assert.Single(words.LinesOf(Merc("bard"), Gender.Man, Moment("skill/greeting"), "nature"));
         Assert.StartsWith("Is your soil clay?", greeting.Says, StringComparison.Ordinal);
-        Assert.All(words.LinesOf(new Key<Archetype>("bard"), Gender.Woman, Moment("skill/put-to-work"), "melee"), line => Assert.Null(line.Expression));
-        Assert.NotEmpty(words.LinesOf(new Key<Disposition>("shy"), Gender.Woman, Moment("week/healed")));
-        Assert.Empty(words.LinesOf(new Key<Archetype>("nobody"), Gender.Woman, Moment("week/healed")));
+        Assert.All(words.LinesOf(Merc("bard"), Gender.Woman, Moment("skill/put-to-work"), "melee"), line => Assert.Null(line.Expression));
+        Assert.NotEmpty(words.LinesOf(new Tongue(null, new("shy")), Gender.Woman, Moment("week/healed")));
+        Assert.Empty(words.LinesOf(Merc("nobody"), Gender.Woman, Moment("week/healed")));
     }
 
     [Fact]
@@ -91,7 +91,7 @@ public sealed class PeopleWordsTests : IDisposable
             change.ChangeStanding(unit, Standing.Thrall);
         });
         Unit who = game.Now.Unit(unit);
-        Assert.Equal(words.LinesOf(who.Disposition!.Value, who.Gender, Moment("week/healed")), words.LinesOf(game.Now, unit, Moment("week/healed")));
+        Assert.Equal(words.LinesOf(new Tongue(null, who.Disposition), who.Gender, Moment("week/healed")), words.LinesOf(game.Now, unit, Moment("week/healed")));
         game.Must(new SetLines(unit, new("week/healed"), ["Good as new."]));
         Assert.Equal([new SpokenLine("Good as new.", null)], words.LinesOf(game.Now, unit, Moment("week/healed")));
 
@@ -131,6 +131,8 @@ public sealed class PeopleWordsTests : IDisposable
         File.Copy(PathOf("en/units/lines/bard"), PathOf("en/units/lines/barde"));
         Assert.Contains(PeopleWordsCheck.Of(Few, _folder, "en"), fault => fault is { File: "big/en/units/lines/barde.json", What: "Nobody has these words." });
     }
+
+    private static Tongue Merc(string archetype) => new(new(archetype), null);
 
     private Moment Moment(string key) => _reading.Def(new Key<Moment>(key));
 

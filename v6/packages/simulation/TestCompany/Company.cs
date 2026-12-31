@@ -3,7 +3,6 @@ using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Modules;
-using Misfits.Relations;
 using Misfits.Stock;
 using Misfits.Testing;
 using Misfits.Units;
@@ -120,9 +119,6 @@ public static class Company
 
     /// <summary>These traits and no others.</summary>
     public static void IsOnly(this TestGame game, Id<Unit> unit, params string[] traits) => game.Becomes(unit, who => who with { Traits = traits.Select(trait => new Key<Trait>(trait)).ToSeq() });
-
-    /// <summary>However it came to that: friends, rivals.</summary>
-    public static void Are(this TestGame game, Id<Unit> a, Id<Unit> b, Status status) => game.Do(change => change.PutPair(a, b, change.Now.PairAt(a, b) with { Status = status }));
 
     /// <summary>One more skill, at exactly this level.</summary>
     public static void Knows(this TestGame game, Id<Unit> unit, string skill, int level) =>

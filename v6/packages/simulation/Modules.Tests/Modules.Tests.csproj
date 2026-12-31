@@ -6,6 +6,10 @@
     <ProjectReference Include="../Units/Units.csproj" />
     <ProjectReference Include="../Fight/Fight.csproj" />
     <ProjectReference Include="../Quests/Quests.csproj" />
+    <ProjectReference Include="../Factions/Factions.csproj" />
+    <ProjectReference Include="../Retirement/Retirement.csproj" />
+    <ProjectReference Include="../Calendar/Calendar.csproj" />
+    <ProjectReference Include="../TestCompany/TestCompany.csproj" />
     <ProjectReference Include="../Fort/Fort.csproj" />
     <ProjectReference Include="../../content/Content/Content.csproj" />
   </ItemGroup>

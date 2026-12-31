@@ -55,7 +55,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | `ExpectingDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Relations | that event, by the peoples rule 10 names. Effect `ChildGoesOn` |
 | `QuestGone` | Quests | a threat's card was won, lost or left |
 
-**Not by hearing:** who retired and who came back is asked of Retirement (`NewsOfWeek`) in `EventsCome`. It never enters the queue.
+**Not by hearing:** who retired and who came back is asked of Retirement (`NewsOfRetirement`) in `EventsCome`. It never enters the queue.
 
 ## 6. Numbers others may raise
 
@@ -100,7 +100,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 |---|---|---|
 | `final/four.jsonl` | 7,337 (1 January 2027): 91 must, 356 queued, 6,890 random; the category events, disasters, recovery, pairs, homes and the two new buildings are in it | id, slot, star, good or bad, conditions (`when`), effects (`does`), four stories; `weight` *(comes with the import, rule 8)* |
 | `final/one.jsonl`, queued part | 1,118: 749 of the family (pregnancy, birth, first birthday, return, wedding), 369 of brewing, starts and ends between factions, first times and *may raid* | the same with one or two stories |
-| **Retired; came back** | 2 rows of our own, no list: 3★ for every purpose (4214). Title, letter and comments come from Retirement's `Told` and `Epilogue`; the picture is the home with the merc's own sprite in it | |
+| **Retired; came back** | 2 rows of our own, no list: 3★ for every purpose (4214). Title, letter and comments come from Retirement's `RetirementNews` and `Epilogue`; the picture is the home with the merc's own sprite in it | |
 | `final/fame.jsonl` | 342: tiers 2 to 20 × 9 countries × kind faction or other | tier, country, stories |
 | `final/one.jsonl`, small news | 758 | **Records'**, not here |
 | Sizes by star | below | today in v5 `data/events-list.json` |

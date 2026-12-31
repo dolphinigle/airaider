@@ -90,7 +90,7 @@ None.
 | 21 | `LoansPaid`: the loans end, the fee and what was learned there | Trade | no | **yes** | v5's place, after the wages |
 | 22 | `ThreatsSettled`: raids, debt collectors and runaways whose time is over, or that were met and lost; a runaway not caught is gone | Events | no | no | Hangs on the quest. The raid's harm comes next week as its event (3433) |
 | 23 | `LeaversGo`: whoever was dismissed, let go or retires leaves | Units | no | **yes** | They keep bed, job and relic until End week (2197). *Claude's:* so they work this last week, eat and draw their wage, and only then go. Nobody gains by dismissing early or late |
-| 24 | `ComeBack`: the retired merc who was called back is one of us again, in the bed held for them; who retired and who came back is noted for the paper | Retirement | no | no | After 23, so that both stand in one place for 38. After needs and wages: they live here from the next week on (4157) |
+| 24 | `ComeBack`: the retired merc who was called back is one of us again, in the bed held for them; who retired and who came back is noted for the paper; has somebody left who was to say something about it, another speaks | Retirement | only for that | no | After 23, so that both stand in one place for 38. After needs and wages: they live here from the next week on (4157) |
 | 25 | `WaitingLeave`: recruits and captives nobody took in for three weeks go | Finds | no | **yes** | v5 `metWeekEnd`, `P.roster.metWeeks` |
 | 26 | `GoodsSpoil`: goods and gold, then the book is closed | Stock | no | **yes** | On what the week left over; so everything the week needs is taken before |
 | 27 | `FavourDecays` | Factions | no | **yes** | With the other spoiling. After 10, which pays favour |

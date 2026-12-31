@@ -94,7 +94,7 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Items** | the inventory, battle items | Stock, Units, Fort |
 | **Relics** | relics, who holds them, the combinator | Calendar, Stock, Units, Fort, Work, Items |
 | **Vacation** | who is idle since when, who has a place in the Holiday Room, how much less they use | Calendar, Units, Fort, Work |
-| **Retirement** | who retires, who is called back, the epilogue: new job, home, letter | Calendar, Asks, Units, Fort, Work |
+| **Retirement** | who retires, who is called back, the epilogue: new job, home, letter | Calendar, Asks, Units, Fort, Work, Relations, Factions |
 | **Needs** | needs, dreads, Morale, Terror, wages, hunger | Calendar, Stock, Units, Fort, Work, Vacation |
 | **Training** | lessons | Calendar, Units, Fort, Work |
 | **Captives** | Obedience, converting, their price | Stock, Units, Fort, Work, Needs, Training |

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Skills, peoples, traits, backgrounds, bodies, archetypes, dispositions and wounds, out of v5 and the design pages."""
+import ast
 import json
+import re
 import runpy
 import sys
 
@@ -36,7 +38,11 @@ def skills():
         {'key': key(name), 'group': group(name), 'attribute': ATTRIBUTES[WORDS['SKILL_ATTR'][name]], 'leastStar': WORDS['SKILL_MIN_STAR'].get(name),
          'element': {'Magic': 'always', 'Melee': 'sometimes', 'Ranged': 'sometimes'}.get(name)}
         for name in WORDS['ALL_SKILLS']], expect=21)
-    write_words('units/skills.json', {key(name): {'name': name} for name in WORDS['ALL_SKILLS']})
+    # "I am good at treating wounds": how a letter calls it (E-0778), never by its name.
+    def listed(file, begins):
+        return ast.literal_eval(re.search(rf"^{re.escape(begins)}.*?(\['.*?'\])\)*$", (experiment('E-0778') / file).read_text(), re.MULTILINE).group(1))
+    doing = dict(zip(listed('lists.py', 'SKILLS ='), listed('letters.py', 'SAY ='), strict=True))
+    write_words('units/skills.json', {key(name): {'name': name, 'doing': doing[name]} for name in WORDS['ALL_SKILLS']})
 
 
 def injuries():
