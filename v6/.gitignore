@@ -1,5 +1,7 @@
 .build/
 .godot/
 *.import
+# How these are read is our choice, not Godot's: as plain images.
+!apps/game/Kit/drawn/*.import
 *.uid
 *.csproj.old

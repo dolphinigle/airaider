@@ -83,7 +83,8 @@ What relics give are bonuses with a worked-out size, on numbers of other modules
 | Thrifty | `Takes` | Needs |
 | Morale | `Morale`, or `Dread` for a thrall | Needs |
 | HP | `Hp` | Units |
-| Damage; Prodigy fighter, only on who has no fighting skill | `Damage` | Fight |
+| Damage | `Damage` | Fight |
+| Prodigy fighter | `ImprovisedDamage`, which only who has no fighting skill has | Fight |
 | Squad leader | `LeadsSquad` | Quests, which hands it to the fight for the others in the squad |
 
 ## 7. Worked out
@@ -106,9 +107,9 @@ Nothing on it, or one: the step does nothing. It costs no gold (1118), so nothin
 
 | Table | Fields | Today |
 |---|---|---|
-| Effects (66) | what it raises, size a star, Value star it opens at, weight, whom it can serve | E-0660 `README.md` "START HERE"; `P.relic.size` |
-| Things (2,112) | effect, star (2, 3, 4, 5), 1 to 8, type, name, story, picture, hidden tag | E-0660 `table.json`; pictures `v6/relics/EFFECT-STAR-N.webp` in the assets repo |
-| Value stars | five amounts | `P.relic.valueRows` 22, 166, 387, 786, 8,792 |
+| Effects (66) | Value star it opens at, weight; what it raises and by how much a star (`balance.json`) | E-0660 `README.md` "START HERE"; `P.relic.size` |
+| Things (2,112) | effect, star (2, 3, 4, 5), hidden tag (34); in words name, kind, story. The key is the picture's name | E-0660 `table.json`; pictures `v6/relics/EFFECT-STAR-N.webp` in the assets repo |
+| Value stars | five amounts | `P.relic.valueRows` 22, 169, 395, 800, 8,792 |
 | How many effects | by star | `P.relic.count` |
 | Odds by rarity | | the treasure chest's, `P.loot.base`, `boxTopIr` |
 
@@ -120,7 +121,7 @@ Nothing on it, or one: the step does nothing. It costs no gold (1118), so nothin
 | 2★ | each of 32 buildings: those with toggles, without the Exercise Yard (2562, 2564) | +6% of their own work there | who may work there |
 | 3★ | each of the five attributes | +0.5 | all |
 | 3★ | Damage; HP | +4% each | mercs |
-| 4★ | Morale | +1.4 Morale; a thrall +1.15 Terror | all |
+| 4★ | Morale | +1.43 Morale; a thrall +1.48 Terror: 1.17 on the paper's scale ÷ 0.79 ([Needs.md](Needs.md) "Terror") | all |
 | 4★ | Thrifty | −6% goods used, never past −90% | all |
 | 4★ | All skills | +0.3 level | all |
 | 4★ | All attributes | +0.3 | all |
@@ -136,7 +137,7 @@ Nothing on it, or one: the step does nothing. It costs no gold (1118), so nothin
 3. **Weight** of an effect at a star: the odds of its rarity in a treasure chest of the relic's star × the kind's weight. Its rarity is 2 × (star − 1) steps: 1★ Common, each half star one step. **All kinds weigh 1, buildings ½** (`kindWeight` 16 ÷ 32), so the 32 together come as often as 16 skills. Damage, HP, Morale and Thrifty have no lowest star and no lower odds of their own (2561).
 4. **The thing:** the effect with the highest star decides, tied: the rarest. A half star uses the star below, 1★ uses 2★. One of its eight, even (2595). A thing the fort already has may come again.
 
-- *Value 400 reaches 387, not 786: Value 3★. Skills, buildings, attributes, Damage and HP may come; Morale can't.*
+- *Value 400 reaches 395, not 800: Value 3★. Skills, buildings, attributes, Damage and HP may come; Morale can't.*
 - *Value 10 is under 22: still 1★, so skills only.*
 - *A 2½★ relic with Doctor 2½★ and Smithy 1★: it is a "Doctor, 2★" thing.*
 

@@ -63,6 +63,12 @@ internal sealed class FormOfSeq<T> : JsonConverter<Seq<T>>
     }
 }
 
+internal sealed class FormOfHolding : JsonConverter<Holding>
+{
+    public override Holding Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => new(reader.GetString()!);
+    public override void Write(Utf8JsonWriter writer, Holding value, JsonSerializerOptions options) => writer.WriteStringValue(value.Name);
+}
+
 /// <summary>Prices as {"gold": 1500, "wood": 421}.</summary>
 internal sealed class FormOfPrices : JsonConverter<Seq<Price>>
 {

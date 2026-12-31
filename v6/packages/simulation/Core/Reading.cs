@@ -53,6 +53,12 @@ public sealed class Reading
     /// <summary>A row of content. It never changes while the game runs, so it isn't noted.</summary>
     public TDef Def<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => _rules.Content<TDef>().Row(key);
 
+    /// <summary>The same, or nothing where there is no such row.</summary>
+    public TDef? Find<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => _rules.Content<TDef>().Find(key);
+
+    /// <summary>The single numbers of a system.</summary>
+    public TDef The<TDef>() where TDef : class, IRow<TDef> => _rules.Content<TDef>().Only;
+
     /// <summary>All rows of a kind, by their key.</summary>
     public Seq<TDef> Defs<TDef>() where TDef : class, IRow<TDef> => _rules.Content<TDef>().Rows;
 

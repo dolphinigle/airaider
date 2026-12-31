@@ -52,7 +52,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | `RelationBrews`, `RelationDue`, `RelationOver` | Factions | brewing, start, end |
 | `EpithetEarned`, the first of its kind in this game | Epithets | that epithet's event |
 | `WeddingDue` | Relations | the wedding of these two, by their two peoples (45); the player's own to the front of the queue. Effect `Marry` |
-| `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Relations | that event, by the peoples rule 10 names. Effect `ChildGoesOn` |
+| `ExpectingDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Relations | that event, by the peoples rule 10 names. Effect `ChildGoesOn` |
 | `QuestGone` | Quests | a threat's card was won, lost or left |
 
 **Not by hearing:** who retired and who came back is asked of Retirement (`NewsOfWeek`) in `EventsCome`. It never enters the queue.
@@ -194,12 +194,13 @@ Every worked example is worked out by hand from the code, the list and its numbe
    | | Chosen by | Stories | `A`, `B` |
    |---|---|---|---|
    | Pregnancy | people of the father × of the mother | 2, by dice (4022) | father, mother |
-   | Birth | peoples of the father × the mother × the child, 153 (4027) | 1; for a girl or a boy by its row | father, mother |
-   | First birthday | the same three, 153 (4028) | 1 | father, mother |
+| Ritual, in the pregnancy's place for two of one sex (4259, 4264) | the two peoples, in either order | 1 for two men, 1 for two women | as at the wedding |
+   | Birth | peoples of the father × the mother × the child, 153 (4027) | 1; for a girl or a boy by its row. **Two men, two women: a story of their own each, which goes on with their ritual** | father, mother; two of one sex as at the wedding |
+   | First birthday | the same three, 153 (4028) | the same | the same |
    | Return | people of one parent × of the child: of the two parents, one by dice; if one has left, the other (4025) | the same | that parent |
    | Wedding | the two peoples, in either order | 4, by the sexes, as above | `A` is the one of the event's first people; both of one people: the lower id *(Claude's)* |
 
-   `{C}` is the child's given name: the birth's story says it already, and it exists, since the baby is rolled just before `BirthDue` is told (4032). **At a birth of the avatar's child the opened event has the two name boxes** (Relations' `NameChild`, 4033); `{C}` follows what is typed, in the story and in every line about it. No child is ever cast or stands as a figure. *Test:* an orc man marries an elf woman: event `fw42`, elf and orc; so she is `A`, and the story is the 4th.
+   `{C}` is the child's given name: the birth's story says it already, and it exists, since the baby is rolled just before `BirthDue` is told (4032). **At a birth of the avatar's child the opened event has the two name boxes** (Relations' `NameChild`, 4033); `{C}` follows what is typed, in the story and in every line about it. No child is ever cast or stands as a figure. *The stories for two of one sex (about 414) are folder 2's, being written. Until a story is there, the check of content names the hole; the rule never falls back to a story of a man and a woman.* *Test:* an orc man marries an elf woman: event `fw42`, elf and orc; so she is `A`, and the story is the 4th.
 
    Which story of a new tier comes hangs on the country the fort stands in and whether its faction likes us (3322, FT-128).
 

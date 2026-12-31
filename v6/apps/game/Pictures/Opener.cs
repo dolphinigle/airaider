@@ -4,8 +4,8 @@ using Misfits.Media;
 
 namespace Misfits.Game.Pictures;
 
-/// <summary>A picture that is ready to be handed to the graphics card.</summary>
-internal readonly record struct Opened(Copy Copy, Image? Image, long Bytes);
+/// <summary>A picture that lies on the graphics card; none when its file is broken.</summary>
+internal readonly record struct Opened(Copy Copy, Texture2D? Texture, long Bytes);
 
 /// <summary>Reads and opens pictures beside the game. It always takes what is wanted most now, so nothing has to be called back.</summary>
 internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
@@ -50,11 +50,13 @@ internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
     {
         while (Next() is { } copy)
         {
-            var image = Open(files, copy);
+            using var image = Open(files, copy);
             var bytes = image is null ? 0 : 4L * image.GetWidth() * image.GetHeight();
+            // Handed over from here, not in a frame: there a layer of land (25 MB) or the rock under the fort (55 MB) would cost one or two.
+            var texture = image is null ? null : ImageTexture.CreateFromImage(image);
             lock (_lock)
                 _waiting += bytes;
-            _done.Enqueue(new Opened(copy, image, bytes));
+            _done.Enqueue(new Opened(copy, texture, bytes));
         }
     }
 

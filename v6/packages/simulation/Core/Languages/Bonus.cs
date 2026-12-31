@@ -3,6 +3,9 @@ namespace Misfits.Core;
 /// <summary>Whom a bonus touches. Each module adds the kinds it knows: one unit, all rooms.</summary>
 public abstract record Whom;
 
+/// <summary>Stands for everything, where a number is only there once: how fast goods spoil.</summary>
+public sealed record WholeGame : Whom;
+
 /// <summary>
 /// One thing that raises or lowers a number. Plus is in the number's own parts (hundredths, or hundred-thousandths where it is a share).
 /// Shares of all bonuses are added up before they count; Times multiplies what comes out, for the few that say so ("on vacation nobody learns").
@@ -45,9 +48,14 @@ public abstract class Stat
     }
 
     public string Name { get; }
+    /// <summary>There is only one of it, so whoever gives a bonus need not say whom it touches.</summary>
+    internal bool IsOfGame { get; init; }
     internal Index<(Whom Whom, string? Of), Bonus> Bonuses { get; }
     /// <summary>The kind of content its "of" names, or none.</summary>
     internal abstract Type? OfWhat { get; }
+
+    public static Stat<TheGame, TNumber> OfGame<TNumber>(string name) where TNumber : struct, IWhole<TNumber> =>
+        new(name, (_, _) => [new WholeGame()]) { IsOfGame = true };
 }
 
 /// <summary>Its owner says which "whoms" mean a subject: for a room, all rooms and each unit working in it.</summary>
@@ -97,10 +105,14 @@ public static class Bonuses
         return new(TNumber.FromParts(Rounding.Divide(number, below)), why);
     }
 
+    /// <summary>The same for a number there is only one of.</summary>
+    public static Sum<TNumber> Raise<TNumber>(this Reading reading, Stat<TheGame, TNumber> stat, TNumber basis) where TNumber : struct, IWhole<TNumber> =>
+        reading.Raise(stat, default, basis);
+
     /// <summary>The rows that raise this number, as bonuses of one giver.</summary>
     public static IEnumerable<Bonus> Give(this Reading reading, Stat stat, Seq<BonusRow> rows, Line why, Whom whom, Cast cast, Share size) => rows
         .Where(row => row.Stat == stat.Name && reading.Holds(row.When, cast))
-        .Select(row => new Bonus(why, row.Whom ?? whom) { Of = row.Of, Plus = Rounding.Divide((Int128)row.Plus * size.Parts, Share.Whole), Share = row.Share * size });
+        .Select(row => new Bonus(why, row.Whom ?? (stat.IsOfGame ? new WholeGame() : whom)) { Of = row.Of, Plus = Rounding.Divide((Int128)row.Plus * size.Parts, Share.Whole), Share = row.Share * size });
 
     private static Seq<Bonus> On<TSubject, TNumber>(Reading reading, Stat<TSubject, TNumber> stat, TSubject subject)
         where TSubject : notnull where TNumber : struct, IWhole<TNumber>

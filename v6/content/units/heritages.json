@@ -1,0 +1,15 @@
+[
+  {"key": "beach", "people": "southerner", "lists": ["polynesian"]},
+  {"key": "chinese", "people": "easterner", "lists": ["chinese"]},
+  {"key": "desert", "people": "southerner", "lists": ["desert", "persian"]},
+  {"key": "european", "people": "westerner", "lists": ["castle"]},
+  {"key": "indian", "people": "southerner", "lists": ["desert", "persian"]},
+  {"key": "island", "people": "southerner", "lists": ["polynesian"]},
+  {"key": "japanese", "people": "easterner", "lists": ["japanese"]},
+  {"key": "korean", "people": "easterner", "lists": ["korean"]},
+  {"key": "mediterranean", "people": "southerner", "lists": ["mediterranean"]},
+  {"key": "nordic", "people": "northerner", "lists": ["nordic"]},
+  {"key": "roman", "people": "westerner", "lists": ["romangreek"]},
+  {"key": "slavic", "people": "northerner", "lists": ["slavic"]},
+  {"key": "tribal", "people": "southerner", "lists": ["polynesian"]}
+]

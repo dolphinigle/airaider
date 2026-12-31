@@ -84,7 +84,8 @@ The moments v5 picks out for the player (a sweep, a save, a last blow, somebody 
 
 | `Stat` | Basis | Limits | Who raises it today |
 |---|---|---|---|
-| `Damage` (whom: unit) | rule 3 | none | relic Damage, relic Prodigy fighter (only who has no fighting skill); Tall +5%, Short −5% (`P.fight.traits`); Whetstone +15% |
+| `Damage` (whom: unit) | rule 3 | none | relic Damage; Tall +5%, Short −5% (`P.fight.traits`); Whetstone +15% |
+| `ImprovisedDamage` (whom: unit): what somebody without a fighting skill deals of a fighter's damage | ⅔ | none | relic Prodigy fighter: +10% of it a star, so at 5★ all of it |
 | `Cooldown` (whom: unit) | rule 4 | none | Tall +5% |
 | `Crit` (whom: unit) | 5% (`P.fight.critChance`) | 0 to 100% | Sharp-eyed +5%, Keen +10% |
 

@@ -189,7 +189,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Captives | `Recovered`, `SentToPens` | Records |
 | Captives | `CaptiveTrainedSome` | the screens only |
 | Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildBorn`, `ChildLost`, `CloseTo` | Records |
-| Relations | `WeddingDue`, `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
+| Relations | `WeddingDue`, `ExpectingDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
 | Finds | `Opened`, `ChestOpened`, `RareFound`, `UnitHired`, `UnitCaptured` | Records |
 | Finds | `FindCame`, `FirstFind`, `UnitTurnedAway`, `LootGiven` | the screens only |
 | Finds | `UnitTiredOfWaiting` | Records |
@@ -251,6 +251,7 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Training | `LessonXp` | 10 × the teacher's work | nobody today |
 | Captives | `ConversionWork` | the teacher's work in Intimidation or Leadership | nobody today |
 | Fight | `Damage` | by level and attack | Relics; Units (Tall, Short); Fight (Whetstone) |
+| Fight | `ImprovisedDamage` | ⅔ of a fighter's, only asked of who has no fighting skill | Relics (Prodigy fighter) |
 | Fight | `Cooldown` | the attack's | Units (Tall) |
 | Fight | `Crit` | 5% | Units (Sharp-eyed); Fight (Keen) |
 | Quests | `WorldLevel` | 1 | Prestige (tier) |
@@ -413,7 +414,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 23 | `LeaversGo` | Units | no | yes |
 | 24 | `ComeBack` | Retirement | no | no |
 | 25 | `WaitingLeave` | Finds | no | yes |
-| 26 | `Spoil`, then `CloseBook` | Stock | no | yes |
+| 26 | `GoodsSpoil` | Stock | no | yes |
 | 27 | `FavourDecays` | Factions | no | yes |
 | 28 | `LanesFill` | Factions | yes | no |
 | 29 | `RelationsMove` | Factions | yes | no |
@@ -422,7 +423,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 32 | `RequestsLapse` | Trade | no | no |
 | 33 | `CloseWeek` | Records | yes | no |
 | 34 | `RunningOver` | Events | no | no |
-| 35 | `Turn` | Calendar | no | no |
+| 35 | `WeekTurns` | Calendar | no | no |
 | 36 | `EndDuties` | Work | no | no |
 | 37 | `ThreatsComing` | Events | yes | no |
 | 38 | `EventsCome` | Events | yes | no |

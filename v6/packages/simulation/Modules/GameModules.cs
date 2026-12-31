@@ -1,10 +1,15 @@
 using Misfits.Calendar;
+using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Fort;
+using Misfits.Items;
 using Misfits.Needs;
+using Misfits.Relations;
+using Misfits.Relics;
 using Misfits.Stock;
 using Misfits.Units;
+using Misfits.Work;
 
 namespace Misfits.Modules;
 
@@ -13,6 +18,7 @@ public static class GameModules
 {
     public static IEnumerable<Module> All() =>
     [
-        new CalendarModule(), new StockModule(), new UnitsModule(), new FightModule(), new FortModule(), new NeedsModule(), new NotBuiltYet(),
+        new CalendarModule(), new StockModule(), new UnitsModule(), new FightModule(), new FortModule(), new WorkModule(), new ItemsModule(), new RelicsModule(), new NeedsModule(),
+        new CaptivesModule(), new RelationsModule(), new NotBuiltYet(),
     ];
 }

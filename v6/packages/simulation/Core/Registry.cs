@@ -29,7 +29,7 @@ public sealed class Registry
     internal Registry()
     {
         Part(LastId.Pen.Part);
-        foreach (Type own in new[] { typeof(AnyOf), typeof(Not), typeof(Told), typeof(Word), typeof(Number), typeof(Percentage), typeof(Phrase) }) Kind(own);
+        foreach (Type own in new[] { typeof(WholeGame), typeof(AnyOf), typeof(Not), typeof(Told), typeof(Word), typeof(Number), typeof(Percentage), typeof(Phrase) }) Kind(own);
     }
 
     internal ImmutableArray<Part> Parts => [.. _parts.Values];
@@ -135,12 +135,10 @@ public sealed class Registry
     }
 
     /// <summary>A kind of content and its file, without the ending: "fort/buildings".</summary>
-    public void Content<TDef>(string path) where TDef : class, IRow<TDef>
-    {
-        ContentKind<TDef> kind = new(path);
-        if (!_files.TryAdd(path, kind)) throw new InvalidOperationException($"Two kinds of content lie in {path}.");
-        _content.Add(typeof(TDef), kind);
-    }
+    public void Content<TDef>(string path) where TDef : class, IRow<TDef> => Content(new ContentKind<TDef>(path));
+
+    /// <summary>The single numbers of a system ("how fast goods spoil"): one row, whose fields say what each is.</summary>
+    public void Numbers<TDef>(string path) where TDef : class, IRow<TDef> => Content(new ContentKind<TDef>(path, isSingle: true));
 
     /// <summary>What can be wrong with a value or a row of content that its form can't say. It runs before each build, not in the game.</summary>
     public void Check<T>(Func<Reading, T, IEnumerable<string>> faults) where T : notnull => ListFor(_checks, typeof(T)).Add((reading, value) => faults(reading, (T)value));
@@ -168,6 +166,12 @@ public sealed class Registry
     private void Kind(Type type)
     {
         if (!_kinds.TryAdd(type.Name, type)) throw new InvalidOperationException($"Two things are called {type.Name}.");
+    }
+
+    private void Content(ContentKind kind)
+    {
+        if (!_files.TryAdd(kind.Path, kind)) throw new InvalidOperationException($"Two kinds of content lie in {kind.Path}.");
+        _content.Add(kind.Def, kind);
     }
 
     private static T Added<T>(Dictionary<Type, T> all, Type type, string what) =>

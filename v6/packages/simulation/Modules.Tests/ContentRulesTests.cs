@@ -1,6 +1,8 @@
 using System.Text;
-using Misfits.Content;
+using System.Text.Json;
 using Misfits.Core;
+using Misfits.Testing;
+using Misfits.Units;
 using Xunit;
 
 namespace Misfits.Modules.Tests;
@@ -8,15 +10,38 @@ namespace Misfits.Modules.Tests;
 /// <summary>The game's own content with one mistake in it: each rule finds its own.</summary>
 public sealed class ContentRulesTests
 {
-    private static readonly ContentFiles Right = ContentFolder.Read(Folder());
+    private static readonly ContentFiles Right = WithFewLooks(TestGame.Content, "catkin-man/", "northerner-man/");
 
     [Theory]
-    // Units
     [InlineData("units/traits", "brave", "\"opposite\": \"craven\"", "\"opposite\": \"kind\"", "its opposite kind has another one.")]
     [InlineData("units/bodies", "beefy", "\"ofMan\"", "\"about\"", "about")]
     [InlineData("units/attack/moves", "cleave", "\"reach\": \"front-and-next\"", "\"reach\": \"front\"", "\"hitOnNext\" is for a move")]
     [InlineData("units/attack/styles", "melee/polearm", "\"class\": \"melee\"", "\"class\": \"cooking\"", "cooking is not for fighting.")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"body\": \"chubby\"", "\"body\": \"curvy\"", "the body curvy is not for a Man.")]
+    [InlineData("units/looks", "northerner-man/bow-1", "\"heritage\": \"nordic\"", "\"heritage\": \"roman\"", "\"heritage\" must be one of the northerner's")]
+    [InlineData("units/looks", "northerner-man/bow-1", ", \"heritage\": \"nordic\"", "", "\"heritage\" must be one of the northerner's")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"skill\": \"alchemy\"", "\"skill\": \"melee\"", "melee is for fighting: it needs a style.")]
+    [InlineData("units/looks", "northerner-man/bow-1", "\"style\": \"ranged/bow\"", "\"style\": \"melee/natural-weapons\"", "no northerner fights as melee/natural-weapons.")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"skill\": \"alchemy\", ", "", "it has a skill or a style, one of them.")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"height\": 182", "\"height\": 282", "282 cm is outside")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "#4b4fa8", "4b4fa8", "a colour is written #4b4fa8.")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"blow\": \"blow/smash\"", "\"blow\": \"start/bow\"", "start/bow is no sound for Blow.")]
+    [InlineData("units/looks", "catkin-man/thrall-alchemy-1", "\"for\": \"thrall\"", "\"for\": \"merc\"", "a merc's look goes by")]
+    [InlineData("units/look-grades", "catkin-man/alchemy", "\"aesthete\": \"11020\"", "\"aesthete\": \"11520\"", "aesthete needs a grade from 0 to 4")]
+    [InlineData("units/look-grades", "catkin-man/alchemy", "\"aesthete\": \"11020\", ", "", "it doesn't grade everybody")]
+    [InlineData("units/look-grades", "catkin-man/alchemy", "[\"catkin-man/alchemy-1\", ", "[", "its looks are not those of one group")]
+    [InlineData("units/heights", "catkin-man", "\"shortUpTo\": 178", "\"shortUpTo\": 192", "its four heights must rise.")]
+    [InlineData("units/heritages", "desert", "[\"desert\", \"persian\"]", "[\"desert\", \"nordic\"]", "the list nordic is of another people.")]
+    [InlineData("units/names", "polynesian", "\"share\": 100000", "\"share\": 90000", "don't make a whole.")]
+    [InlineData("units/voices", "bard/man", "\"agreeing\": 2, ", "", "it has no clip agreeing.")]
+    [InlineData("units/voices", "bard/man", "\"gender\": \"man\"", "\"gender\": \"woman\"", "there is another one for the same people.")]
+    [InlineData("units/moments", "orders/hired", "[\"merc\"]", "[\"captive\"]", "it is for mercs, thralls or both.")]
+    [InlineData("units/figure-sounds", "blow/chop", "\"group\": \"sharp\", ", "", "a sound has a group; silence has neither.")]
+    public void AMistakeAboutPeopleIsFoundInItsRow(string file, string row, string right, string wrong, string says) => AMistakeIsFoundInItsRow(file, row, right, wrong, says);
+
+    [Theory]
     // Fort
+    [InlineData("fort/numbers", "fort", "\"goldPerFloor\": 1000", "\"goldPerFloor\": 0", "no place is given away.")]
     [InlineData("fort/buildings", "smithy", "\"needs\": [[\"mine\"]]", "\"needs\": [[\"smithy\"]]", "nobody can ever build it")]
     [InlineData("fort/buildings", "infirmary", "\"name\": \"patient\"", "\"name\": \"doctor\"", "two of its jobs have the same name.")]
     [InlineData("fort/buildings", "war-room", "\"fromTiers\": [{\"tier\": 2", "\"fromTiers\": [{\"tier\": 7", "it never reaches tier 7")]
@@ -29,17 +54,73 @@ public sealed class ContentRulesTests
     [InlineData("needs/needs", "food", "\"whose\": \"merc\"", "\"whose\": \"captive\"", "only mercs and thralls have needs.")]
     [InlineData("needs/items", "food/bread", "\"tier\": 3", "\"tier\": 2", "is of another tier")]
     [InlineData("needs/comforts", "rugs", "\"key\": \"rugs\"", "\"key\": \"carpets\"", "there is no stock/goods/carpets")]
+    // Work
+    [InlineData("work/recipes", "alchemy-lab/bombs", "\"building\": \"alchemy-lab\"", "\"building\": \"market\"", "market makes no goods.")]
+    [InlineData("work/recipes", "alchemy-lab/bombs", "\"unlockedBy\": \"alchemy-lab/bombs\"", "\"unlockedBy\": \"alchemy-lab/acid\"", "alchemy-lab/acid unlocks something else.")]
+    [InlineData("work/recipes", "alchemy-lab/bombs", "\"from\": [\"pottery\", ", "\"from\": [", "it is made of 2 goods and takes 3.")]
+    [InlineData("work/recipes", "alchemy-lab/acid/mushrooms", "\"order\": 2", "\"order\": 1", "another recipe has the same turn.")]
+    [InlineData("fort/buildings", "market", "{\"SellsGoods\": {}}", "{\"MakesGoods\": {}}", "it can make nothing when it is built.")]
+    // Items
+    [InlineData("items/items", "attribute-trade", "\"stars\": []", "\"stars\": [1, 2]", "it comes in 2 stars and has 1 worths.")]
+    [InlineData("items/battle-items", "blinding-smoke", "\"goods\": [\"dark-essence\", \"bombs\"]", "\"goods\": []", "it takes no goods.")]
+    [InlineData("items/battle-items", "blinding-smoke", "\"onlyFor\": \"ranged\"", "\"onlyFor\": \"cooking\"", "cooking is not for fighting.")]
+    [InlineData("items/battle-items", "blinding-smoke", "\"tier\": 4", "\"tier\": 3", "is of another tier")]
+    [InlineData("fort/upgrades", "arsenal/t5", "\"needsBlueprint\": true", "\"needsBlueprint\": false", "no battle item comes with it.")]
+    // Relics
+    [InlineData("relics/relics", "alchemy-2-1", "\"star\": 2", "\"star\": 1", "relics have 2 to 5 whole stars.")]
+    // Captives
+    [InlineData("captives/recovery", "level-5", "\"teacherLevel\": 5", "\"teacherLevel\": 4", "two rows have the same level.")]
+    [InlineData("captives/recovery", "level-21", "\"teacherLevel\": 21", "\"teacherLevel\": 23", "the level below is missing.")]
+    [InlineData("captives/recovery", "level-21", "\"weeks\": [1, ", "\"weeks\": [0, ", "it needs whole weeks for each of the nine stars.")]
+    [InlineData("captives/traits", "brave/merc", "\"becomes\": \"merc\"", "\"becomes\": \"captive\"", "captives become mercs or thralls.")]
+    [InlineData("captives/traits", "brave/merc", "\"trait\": \"brave\"", "\"trait\": \"calm\"", "another row says what calm does.")]
+    // Relations
+    [InlineData("relations/traits", "chaste", "\"trait\": \"chaste\"", "\"trait\": \"calm\"", "another row says what calm does.")]
     public void AMistakeIsFoundInItsRow(string file, string row, string right, string wrong, string says)
     {
-        Seq<Fault> faults = ContentCheck.Of(With($"{file}.json", $"\"key\": \"{row}\"", right, wrong), GameModules.All());
-        Assert.Contains(faults, fault => fault.File == $"{file}.json" && fault.What.Contains(says, StringComparison.Ordinal));
+        string path = Right.Base.Keys.Single(one => Path.ChangeExtension(one, null) == file);
+        Seq<Fault> faults = ContentCheck.Of(With(path, $"\"key\": \"{row}\"", right, wrong), GameModules.All());
+        Assert.Contains(faults, fault => fault.File == path && fault.What.Contains(says, StringComparison.Ordinal));
     }
 
+    [Fact]
+    public void WhoeverCanBeMadeHasALook() => Assert.Contains(
+        ContentCheck.Of(Right, GameModules.All()), fault => fault.Row == "elf" && fault.What == "there is no look for a Merc (Woman) of cooking.");
+
+    [Fact]
+    public void ALookThatDoesSomethingElseIsMissedInItsGroup() => Assert.Contains(
+        ContentCheck.Of(With("units/looks.jsonl", "\"key\": \"catkin-man/thrall-spirit-1\"", "\"style\": \"spirit/nature\"", "\"style\": \"spirit/fae\""), GameModules.All()),
+        fault => fault.File == "units/look-grades.jsonl" && fault.What.Contains("those of one group", StringComparison.Ordinal));
+
+    [Fact]
+    public void WhatAFigureSoundsLikeIsInTheSoundTable()
+    {
+        Rules rules = new(Right, GameModules.All());
+        using JsonDocument table = JsonDocument.Parse(Right.Base["sound/sounds.json"]);
+        HashSet<string?> sounds = [.. table.RootElement.EnumerateArray().Select(row => row.GetProperty("key").GetString())];
+        Assert.DoesNotContain(rules.Read(rules.Start(0)).Defs<FigureSound>(), sound => sound.Sound is not null && !sounds.Contains(sound.Sound));
+    }
+
+    [Fact]
+    public void EachClassHasItsStandIn() => Assert.Contains(
+        ContentCheck.Of(With("units/stand-in-sounds.json", "\"key\": \"magic\"", "\"class\": \"magic\", ", ""), GameModules.All()),
+        fault => fault.Row == "magic" && fault.What.Contains("stand-in-sounds", StringComparison.Ordinal));
+
     [Theory]
-    [InlineData("\"wood\": 368", "\"wool-sock\": 368", "which is neither gold, prestige nor a good.")]
-    [InlineData("\"wood\": 368", "\"wood\": 0", "it costs 0.00 wood.")]
+    [InlineData("\"wood\": 368", "\"wool-sock\": 368", "wool-sock is neither gold, prestige nor a good.")]
+    [InlineData("\"wood\": 368", "\"wood\": 0", "0.00 wood is no price and no gift.")]
     public void APriceNobodyCanPayIsFound(string right, string wrong, string says) =>
         Assert.Contains(ContentCheck.Of(With(ContentFiles.Balance, "\"fort/buildings/farm\"", right, wrong), GameModules.All()), fault => fault.Row == "farm" && fault.What.Contains(says, StringComparison.Ordinal));
+
+    [Theory]
+    [InlineData("work/recipes.json", "\"unlockedBy\": \"alchemy-lab/bombs\"", "\"unlockedBy\": null", "alchemy-lab/bombs", "no recipe comes with it.")]
+    [InlineData("relics/relics.jsonl", "\"effect\": \"alchemy\", \"star\": 2", "\"effect\": \"alchemy\", \"star\": 3", "alchemy", "there is no relic for it at 2 stars.")]
+    public void WhatIsMissingIsSaidWhereItIsMissed(string file, string right, string wrong, string row, string says)
+    {
+        string before = Encoding.UTF8.GetString(Right.Base[file].Span);
+        Assert.Contains(right, before);
+        Assert.Contains(ContentCheck.Of(With(file, before.Replace(right, wrong)), GameModules.All()), fault => fault.Row == row && fault.What == says);
+    }
 
     /// <summary>The line of one row, changed.</summary>
     private static ContentFiles With(string file, string row, string right, string wrong)
@@ -49,13 +130,18 @@ public sealed class ContentRulesTests
         Assert.True(at >= 0, $"{row} is not in {file}.");
         Assert.Contains(right, lines[at]);
         lines[at] = lines[at].Replace(right, wrong);
-        return Right with { Base = new Dictionary<string, ReadOnlyMemory<byte>>(Right.Base) { [file] = Encoding.UTF8.GetBytes(string.Join('\n', lines)) } };
+        return With(file, string.Join('\n', lines));
     }
 
-    private static string Folder()
+    private static ContentFiles With(string file, string text) =>
+        Right with { Base = new Dictionary<string, ReadOnlyMemory<byte>>(Right.Base) { [file] = Encoding.UTF8.GetBytes(text) } };
+
+    /// <summary>Each mistake is looked for on its own, and with all looks there that would take minutes. The check before each build has them all.</summary>
+    private static ContentFiles WithFewLooks(ContentFiles all, params string[] ofWhom)
     {
-        DirectoryInfo? here = new(AppContext.BaseDirectory);
-        while (here is not null && !File.Exists(Path.Combine(here.FullName, "Misfits.sln"))) here = here.Parent;
-        return Path.Combine(here!.FullName, "content");
+        Dictionary<string, ReadOnlyMemory<byte>> files = new(all.Base);
+        foreach (string file in new[] { "units/looks.jsonl", "units/look-grades.jsonl" })
+            files[file] = Encoding.UTF8.GetBytes(string.Join('\n', Encoding.UTF8.GetString(files[file].Span).Split('\n').Where(line => ofWhom.Any(who => line.StartsWith($"{{\"key\": \"{who}", StringComparison.Ordinal)))));
+        return all with { Base = files };
     }
 }

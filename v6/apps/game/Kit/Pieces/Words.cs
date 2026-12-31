@@ -6,13 +6,15 @@ namespace Misfits.Game.Kit.Pieces;
 /// <summary>Live text. Where a name is too long for its place it gets smaller, then breaks into lines; it is never cut.</summary>
 public sealed partial class Words : Control
 {
-    private const int Smallest = 13;
+    private const int Smallest = 13, MostWidths = 5000;
+    private static readonly Dictionary<(string, TextSize, Weight), float> Widths = [];
     private const float LeastBeforeBreaking = .72f;
     private readonly TextParagraph _set = new();
     private readonly TextSize _size;
     private readonly Weight _weight;
     private string _text;
     private int _shown;
+    private (string Text, int Size) _isSet;
     private float _needs;
 
     /// <summary>Text that is already in the player's words: a name they typed, a number.</summary>
@@ -45,7 +47,15 @@ public sealed partial class Words : Control
         }
     }
 
-    public static float WidthOf(string text, TextSize size, Weight weight) => MathF.Ceiling(Type.Of(weight).GetStringSize(text, HorizontalAlignment.Left, -1, (int)size).X) + 1;
+    public static float WidthOf(string text, TextSize size, Weight weight) =>
+        Widths.TryGetValue((text, size, weight), out float known) ? known : Remember((text, size, weight), MathF.Ceiling(Type.Of(weight).GetStringSize(text, HorizontalAlignment.Left, -1, (int)size).X) + 1);
+
+    private static float Remember((string, TextSize, Weight) of, float width)
+    {
+        // The same words are asked for again and again; names and numbers come and go.
+        if (Widths.Count > MostWidths) Widths.Clear();
+        return Widths[of] = width;
+    }
 
     public override Vector2 _GetMinimumSize()
     {
@@ -80,10 +90,13 @@ public sealed partial class Words : Control
         QueueRedraw();
     }
 
+    /// <summary>Shaping the letters is the dear part, so another width alone only breaks the lines anew.</summary>
     private void Set(int size, float width)
     {
-        _set.Clear();
         _set.Width = width <= 0 ? -1 : width;
+        if (_isSet == (_text, size)) return;
+        _isSet = (_text, size);
+        _set.Clear();
         _set.Alignment = Align;
         _set.BreakFlags = TextServer.LineBreakFlag.Mandatory | TextServer.LineBreakFlag.WordBound | TextServer.LineBreakFlag.Adaptive;
         _set.AddString(_text, Type.Of(_weight, IsSlanted), size);

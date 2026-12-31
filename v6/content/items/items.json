@@ -1,0 +1,18 @@
+[
+  {"key": "add-craft-skill", "order": 5, "stars": [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "add-fighting-skill", "order": 6, "stars": [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "attribute-trade", "order": 11, "stars": []},
+  {"key": "book-of-any-skill", "order": 10, "stars": [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "book-of-random-skill", "order": 9, "stars": [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "book-of-skill", "order": 8, "stars": [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5], "namesSkill": "always"},
+  {"key": "exalt-orb", "order": 16, "stars": [2, 2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "forget-skill", "order": 14, "stars": []},
+  {"key": "healing-potion", "order": 12, "stars": [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "new-attack", "order": 13, "stars": []},
+  {"key": "raise-any-skill", "order": 2, "stars": [2, 2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "raise-main-skill", "order": 3, "stars": [2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "raise-skill", "order": 1, "stars": [2.5, 3, 3.5, 4, 4.5, 5], "namesSkill": "always"},
+  {"key": "reroll-orb", "order": 15, "stars": [2, 2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "risky-new-skill", "order": 7, "stars": [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]},
+  {"key": "risky-star", "order": 4, "stars": [2.5, 3, 3.5, 4, 4.5, 5], "namesSkill": "sometimes"}
+]

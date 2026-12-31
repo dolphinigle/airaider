@@ -28,6 +28,7 @@ public sealed class GuardsTests
         Assert.Throws<ArgumentException>(() => new Derived<int, IEnumerable<int>>("lazy", (_, _) => []));
         Assert.Throws<ArgumentException>(() => new Derived<int, View>("a list inside a view", (_, _) => new(1, [])));
         Assert.Throws<ArgumentException>(() => new Derived<int, Seq<View>>("deeper", (_, _) => []));
+        _ = new Derived<int, (Key<View>, Id<View>)>("what only points at one", (_, _) => default);
     }
 
     [Fact]

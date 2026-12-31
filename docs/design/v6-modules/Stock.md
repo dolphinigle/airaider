@@ -10,14 +10,13 @@ It does not know what an amount is for. How Prestige is earned stands in Prestig
 
 ## 2. Owns
 
-**An amount's name** (`Holding`): gold, Prestige, a good (key), or the favour of a faction (key). One type for all four, so a `Cost` can name any of them.
+**An amount's name** (`Holding`): gold, Prestige, a good (key), or the favour of a faction (comes with Factions). One type for all, so a `Cost` can name any of them.
 
 | Table, part | Fields | Why kept |
 |---|---|---|
 | **Table `Held`**, by `Holding` | `Amount`, hundredths. Gold is always whole | the thing itself. No row is 0 |
-| **Table `SetAside`**, by its number | what, how much, `Kind`, for whom (a `Line`) | who holds what can't be worked out from the sum |
-| **Table `Book`**, by `Holding` and week (this one, the last one) | `Made`, `Used`, `Wanted` in hundredths | Work's Auto and the forecast need a whole week's use, which nothing else remembers |
-| **Table `Entry`**, by number, this week and the last | what, how much (plus or minus), who (`Line`), how much was wanted | the "why" list of a good. Two weeks, then it goes *(Claude's)* |
+| **Table `SetAside`**, by its number | `Kind`, what and how much (one or more), for whom (a `Line`) | who holds what can't be worked out from the sum |
+| **Tables `ThisWeek`, `LastWeek`**, by `Holding`: a `BookPage` | `Made`, `Used`, `Wanted`; and every `Entry` (how much more or less, and why) | Work's Auto and the forecast need a whole week's use, which nothing else remembers; the entries are the "why" list of a good. Two weeks, then they go *(Claude's)* |
 
 **The two kinds of `SetAside`:**
 
@@ -30,23 +29,33 @@ So `Free` = held − in use, and may be below 0 for Prestige: that is the shortf
 
 ## 3. Commands
 
-None. A purchase is the command of the module that sells. Stock only checks and pays its cost.
+None. A purchase is the command of the module that sells, added with Stock's `to.Sells(check, price, why, run)`: what the button shows is what is checked, and what is checked is what is paid.
 
 ## 4. Calls
 
+**On a `Reading`:** `Held`, `InUse`, `Free`, `HeldShare`, `WorthInGold(good)`, and
+
 | Call | Who asks | What |
 |---|---|---|
-| `Lacks(cost)` | every command's check | what is missing: a list of (holding, needed, free). Empty: it can be paid. This is the one `Refusal` "short of" |
-| `Pay(change, cost, why)` | every command | takes gold and goods, sets the Prestige part aside as `InUse`; gives back that row's number |
-| `Gain(change, holding, amount, why)` | Work, Items, Relics, Finds, Quests, Trade, Events | more |
-| `Take(change, holding, amount, why)` | Work, Needs, Quests (battle items) | exactly this much; a mistake of the program if it isn't there |
-| `TakeUpTo(change, holding, amount, why)` | Needs, Events (raid, debt) | what there is, at most this much; says how much it got |
-| `Want(change, good, amount)` | Needs, Work | notes what would have been used if there had been enough |
-| `Owe(change, gold, why)` | Needs (wages) | the only call that takes gold below 0 |
-| `Promise(change, amounts, for whom)`, `Return(change, number)`, `Deliver(change, number)` | Trade | set goods aside; put them back; let them go for good |
-| `Release(change, number)` | Fort | the Prestige is free again |
-| `Set(change, holding, amount)` | Prestige (counted anew each week), Factions (favour), NewGame | Prestige may be set lower than what is in use; favour may go below 0 |
-| `Spoil(change)`, `CloseBook(change)` | Week | part 8 |
+| `Lacks(cost)` | the screens, `BuyMissing` | what is missing: a list of (what, needed, free). Empty: it can be paid |
+| `CantPay(cost)` | every command's check | the one `Refusal` "Short of bread, wood", or nothing |
+
+**On a `Change`:**
+
+| Call | Who asks | What |
+|---|---|---|
+| `Pay(cost, why)` | every command | takes gold and goods, sets the Prestige part aside as `InUse`; gives back that row's number |
+| `Release(number)` | Fort | the Prestige is free again |
+| `Gain(what, amount, why)` | Items, Relics, Finds, Quests, Trade, Events | more |
+| `Make(good, amount, why)` | Work | the same, and it counts as made |
+| `Use(good, amount, wanted, why)` | Work, Needs | takes it, counts it as used, and notes what would have been used if there had been enough |
+| `Take(what, amount, why)` | Quests (battle items), Trade | exactly this much; a mistake of the program if it isn't there |
+| `TakeUpTo(what, amount, why)` | Events (raid, debt) | what there is, at most this much; says how much it got |
+| `Owe(gold, why)` | Needs (wages) | the only call that takes gold below 0 |
+| `Promise(amounts, for whom)`, `TakeBack(number)`, `Deliver(number)` | Trade | set goods aside; put them back; let them go for good |
+| `SetHeld(what, amount)` | Prestige (counted anew each week), Factions (favour), NewGame | Prestige may be set lower than what is in use; favour may go below 0 |
+
+**A step:** `GoodsSpoil` (part 8).
 
 **The language `Cost`** (Stock alone): a list of `pays` (gold, goods) and `holds` (Prestige). In content it is written out whole. Nothing works out a price from a tier in code, except the few that grow by a rule (a floor, a room, a tile, a gold level: Fort). *(Claude's: the balance tool writes the rows.)*
 
@@ -54,7 +63,7 @@ None. A purchase is the command of the module that sells. Stock only checks and 
 
 ## 5. Facts
 
-**Tells:** `Spoiled(list, gold)`, `RanOut(good)` when a good falls to 0 in the week's run, `FellInDebt`. Not every plus and minus: those are `Entry` rows. *(Claude's: a fact a payment would be thousands in a year.)*
+**Tells:** `Spoiled(list, the gold in it)`, `RanOut(good)` when work or needs use the last of it, `FellInDebt`. Not every plus and minus: those are entries of the book. *(Claude's: a fact a payment would be thousands in a year.)*
 
 Records hears all three.
 
@@ -70,11 +79,9 @@ The spoiling rate is **divided** by it: with 150% a third less spoils.
 
 ## 7. Worked out
 
-- `Held(holding)`, `InUse(holding)`, `Free(holding)`.
 - `HeldShare`: Prestige held ÷ in use, at most 100%; 100% when nothing is in use. Needs asks it; whether a week of grace covers it, Prestige decides.
 - `SpoilRate(holding)`, `WillSpoil(holding)`: with today's stock, for the details.
-- `Why(good)`: this week's entries in order, for the goods bar.
-- `UseOfLastWeek(good)`: the greater of `Used` and `Wanted` (1232: a short good's use stops at what was there, so its demand is what was wanted).
+- `ThisWeek(good)`, `LastWeek(good)`: the page of the book, with its entries in order for the goods bar. **How much of a good is needed is `Wanted`,** never less than `Used` (1232: a short good's use stops at what was there).
 
 **Not here:** "lasts 3 weeks" and "buy a week more" come from Week's forecast, in Views.
 
@@ -82,8 +89,7 @@ The spoiling rate is **divided** by it: with 150% a third less spoils.
 
 | Step | Before it | Dice |
 |---|---|---|
-| **`Spoil`:** goods spoil, then gold shrinks | all work, needs, wages, pay, deliveries | no |
-| **`CloseBook`:** this week becomes the last one, a new one begins *(Claude's: in the same step, after the spoiling)* | the same | no |
+| **`GoodsSpoil`:** goods and gold, then the book is closed: this week becomes the last one, a new one begins *(Claude's: in one step)* | all work, needs, wages, pay, deliveries | no |
 
 What factions send after it (`LanesFill`) is in the new week's book and doesn't spoil today.
 
@@ -92,7 +98,7 @@ What factions send after it (`LanesFill`) is in the new week's book and doesn't 
 | Table | Fields | Today | Path in v6 |
 |---|---|---|---|
 | `Good`, 121 rows | name, tier 1 to 4, perishable or not, is it food, does it wear out instead of being eaten, worth in WP, look | [goods.txt](../goods.txt); `v5/src/engine/data/ledger.json` (`goods`), `balance.json` (`value`) | `content/stock/goods` |
-| `StockNumbers`, 1 row | gold shrinks 2.3%, goods 0.575%, perishable 3.45%; 10 gold a WP | `P.base.decay`, `P.base.wpToGold` | the same folder |
+| `StockNumbers`, 1 row | gold shrinks 2.3%, goods 0.575%, perishable 3.45%; 10 gold a WP; "runs low" 2 weeks, "a pile" 20 | `P.base.decay`, `P.base.wpToGold` | `content/stock/numbers` |
 
 - Every good is worth 0.19 WP today, so 1.90 gold. Keep the field: it is rebalanced.
 - Perishable: vegetables, grain, fruit, eggs, milk, meat, fish, mushrooms, tea, gruel, soup, meal, bread, cheese, feast, roast, sweets, juice, grog, mead, beer, wine, mulled wine, liqueur.
@@ -138,7 +144,7 @@ All numbers worked out by hand from the code.
 
 **The why list adds up.** Test: after any week, for each good: last week's amount + all its entries = this week's amount, to the hundredth.
 
-**Order of ids.** `Spoil` goes through the goods by key, so the same game gives the same list.
+**Order of ids.** `GoodsSpoil` goes through the goods by key, so the same game gives the same list.
 
 ## 11. Changed from v5
 

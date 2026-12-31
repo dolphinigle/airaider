@@ -1,0 +1,134 @@
+using Misfits.Core;
+using Misfits.Stock;
+
+namespace Misfits.Fort;
+
+/// <summary>What stands where, and how it gets there.</summary>
+public static class Constructing
+{
+    /// <summary>The start of a fort: the ground is open, the gate in the middle of it, the others from the left, and the last one upstairs beside the gate.</summary>
+    public static void Found(this Change change, Seq<Key<BuildingKind>> buildings)
+    {
+        FortNumbers fort = change.Now.The<FortNumbers>();
+        foreach (int column in Enumerable.Range(0, fort.Columns)) change.OpenUp(new(column, Spot.Ground));
+        Key<BuildingKind>[] others = [.. buildings.Where(kind => change.Now.Def(kind).Stands != Stands.InTheMiddle)];
+        foreach (Key<BuildingKind> gate in buildings.Except(others)) change.Place(gate, tier: 1, new(fort.Middle, Spot.Ground));
+        for (int number = 0; number < others.Length; number++)
+            change.Place(others[number], tier: 1, number == others.Length - 1 ? new(fort.Middle - 1, Spot.Ground + 1) : new(number < fort.Middle ? number : number + 1, Spot.Ground));
+    }
+
+    /// <summary>Puts it there without a price, and opens the place for it.</summary>
+    public static void Place(this Change change, Key<BuildingKind> building, int tier, Spot where)
+    {
+        change.OpenUp(where);
+        if (WhyNotThere(change.Now, building, where) is { } no) throw new InvalidOperationException($"{building} at {where}: {no.Why.Key}.");
+        change.Put(FortState.Places, where, new(building));
+        if (change.Now.Standing(building) is null) change.Put(FortState.Buildings, building, new(building, tier, Holds: []));
+    }
+
+    /// <summary>Where it could be put now, the nearest to the ground first.</summary>
+    public static Seq<Spot> PlacesFor(this Reading reading, Key<BuildingKind> building) => reading.OpenPlaces()
+        .Where(where => WhyNotThere(reading, building, where) is null)
+        .OrderBy(where => Math.Abs(where.Floor)).ThenByDescending(where => where.Floor).ThenBy(where => where.Column)
+        .ToSeq();
+
+    internal static void Add(Registry to)
+    {
+        to.Sells<Build>(WhyNotBuild, (reading, build) => reading.Def(build.Building).Build, (reading, build) => Why(reading, "fort/built", build.Building), (change, build, held) =>
+        {
+            change.Put(FortState.Places, build.Where, new(build.Building));
+            change.Put(FortState.Buildings, build.Building, new(build.Building, Tier: 1, Holding(held)));
+            change.Tell(new BuildingBuilt(build.Building, build.Where));
+        });
+        to.Sells<AddRoom>(WhyNotAdd, (reading, add) => NextRoomOf(reading, add.Building)?.Cost ?? Cost.Nothing, (reading, add) => Why(reading, "fort/new-room", add.Building), (change, add, _) =>
+        {
+            change.Put(FortState.Places, add.Where, new(add.Building));
+            change.Tell(new RoomAdded(add.Building, add.Where));
+        });
+        to.Command<Demolish>(WhyNotDemolish, (change, demolish) =>
+        {
+            Key<BuildingKind> building = change.Now.BuildingAt(demolish.Room)!.Value;
+            change.Put(FortState.Places, demolish.Room, new(Building: null));
+            change.Tell(new RoomDemolished(building, demolish.Room));
+        });
+        to.Command<MoveBuilding>(WhyNotMove, (change, move) =>
+        {
+            (Key<BuildingKind> moved, Key<BuildingKind>? other) = (change.Now.BuildingAt(move.From)!.Value, change.Now.BuildingAt(move.To));
+            change.Put(FortState.Places, move.To, new(moved));
+            change.Put(FortState.Places, move.From, new(other));
+            change.Tell(new BuildingMoved(moved, move.From, move.To));
+        });
+        to.Sells<RaiseTier>(WhyNotRaise, (reading, raise) => NextTierOf(reading, raise.Building)?.Cost ?? Cost.Nothing, (reading, raise) => Why(reading, "fort/next-tier", raise.Building), (change, raise, held) =>
+        {
+            Building building = change.Now.Standing(raise.Building)!;
+            change.Put(FortState.Buildings, raise.Building, building with { Tier = building.Tier + 1, Holds = [.. building.Holds, .. Holding(held)] });
+            change.Tell(new TierRaised(raise.Building, building.Tier + 1));
+        });
+        to.Offer<Key<BuildingKind>>((_, building) => [new RaiseTier(building)]);
+    }
+
+    private static Refusal? WhyNotBuild(Reading reading, Build build)
+    {
+        if (reading.Standing(build.Building) is not null) return Refusal.Because("fort/stands-already", ("building", reading.BuildingName(build.Building)));
+        foreach (Seq<Key<BuildingKind>> anyOf in reading.Def(build.Building).Needs)
+            if (!anyOf.Any(needed => reading.Standing(needed) is not null))
+                return Refusal.Because("fort/needs-first", ("buildings", anyOf.Select(reading.BuildingName).Aggregate((first, next) => Line.Of("fort/or", ("first", first), ("next", next)))));
+        return WhyNotThere(reading, build.Building, build.Where);
+    }
+
+    private static Refusal? WhyNotAdd(Reading reading, AddRoom add)
+    {
+        if (reading.Standing(add.Building) is not { } building) return Refusal.Because("fort/not-built");
+        if (NextRoomOf(reading, add.Building) is not { } room) return Refusal.Because("fort/one-room-only");
+        return building.Tier < room.Tier ? Refusal.Because("fort/needs-tier", ("tier", Amount.Of(room.Tier))) : WhyNotThere(reading, add.Building, add.Where);
+    }
+
+    /// <summary>Why it can't be put on this place, whatever it costs.</summary>
+    private static Refusal? WhyNotThere(Reading reading, Key<BuildingKind> building, Spot where) =>
+        !reading.IsOpen(where) ? Refusal.Because("fort/not-open")
+        : reading.BuildingAt(where) is { } other ? Refusal.Because("fort/something-stands-there", ("building", reading.BuildingName(other)))
+        : WhyNotAllowed(reading, building, where);
+
+    private static Refusal? WhyNotDemolish(Reading reading, Demolish demolish)
+    {
+        if (reading.BuildingAt(demolish.Room) is not { } building) return Refusal.Because("fort/nothing-there");
+        if (reading.FurtherRooms(building) is null) return Refusal.Because("fort/stays-for-good", ("building", reading.BuildingName(building)));
+        return reading.RoomsOf(building).Count == 1 ? Refusal.Because("fort/last-room", ("building", reading.BuildingName(building))) : null;
+    }
+
+    private static Refusal? WhyNotMove(Reading reading, MoveBuilding move)
+    {
+        if (reading.BuildingAt(move.From) is not { } moved) return Refusal.Because("fort/nothing-there");
+        if (!reading.IsOpen(move.To)) return Refusal.Because("fort/not-open");
+        Key<BuildingKind>? other = reading.BuildingAt(move.To);
+        if (moved == other) return Refusal.Because("fort/stands-there-already", ("building", reading.BuildingName(moved)));
+        return WhyNotAllowed(reading, moved, move.To) ?? (other is { } there ? WhyNotAllowed(reading, there, move.From) : null);
+    }
+
+    private static Refusal? WhyNotRaise(Reading reading, RaiseTier raise) =>
+        reading.Standing(raise.Building) is null ? Refusal.Because("fort/not-built") : NextTierOf(reading, raise.Building) is null ? Refusal.Because("fort/highest-tier") : null;
+
+    private static (int Tier, Cost Cost)? NextTierOf(Reading reading, Key<BuildingKind> building) =>
+        reading.Standing(building) is { } standing && reading.Def(building) is var kind && standing.Tier < kind.HighestTier ? (standing.Tier + 1, kind.Raise[standing.Tier - 1]) : null;
+
+    /// <summary>The tier the building must have for it, and its price. The second room is the first further one.</summary>
+    private static (int Tier, Cost Cost)? NextRoomOf(Reading reading, Key<BuildingKind> building) =>
+        reading.FurtherRooms(building) is { } room && reading.RoomsOf(building).Count is var further and > 0 ? (room.TierOf(further), room.CostOf(further)) : null;
+
+    private static Refusal? WhyNotAllowed(Reading reading, Key<BuildingKind> building, Spot where)
+    {
+        (bool isAllowed, string only) = reading.Def(building).Stands switch
+        {
+            Stands.OnGround => (where.Floor == Spot.Ground, "fort/on-ground-only"),
+            Stands.BelowGround => (where.Floor < Spot.Ground, "fort/below-ground-only"),
+            Stands.OnGroundOrBelow => (where.Floor <= Spot.Ground, "fort/not-upstairs"),
+            Stands.InTheMiddle => (where == new Spot(reading.The<FortNumbers>().Middle, Spot.Ground), "fort/in-the-middle-only"),
+            _ => (true, ""),
+        };
+        return isAllowed ? null : new(Line.Of(only, ("building", reading.BuildingName(building))));
+    }
+
+    private static Line Why(Reading reading, string text, Key<BuildingKind> building) => Line.Of(text, ("building", reading.BuildingName(building)));
+
+    private static Seq<Id<SetAside>> Holding(Id<SetAside>? held) => held is { } id ? [id] : [];
+}

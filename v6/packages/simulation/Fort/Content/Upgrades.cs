@@ -45,6 +45,14 @@ public sealed record UpgradeKind(Key<UpgradeKind> Key, Key<BuildingKind> Buildin
     public bool HasOwnName => Group is UpgradeGroup.WorkToggle or UpgradeGroup.NeedToggle || Group == UpgradeGroup.Special && !NeedsBlueprint;
     public IEnumerable<string> Words => HasOwnName ? ["name"] : [];
 
+    /// <summary>Past the last price that is written, a room goes on getting dearer as the rooms before it did; anything else costs the same again.</summary>
+    /// <param name="copy">Counted from 1.</param>
+    public Cost CostOf(int copy)
+    {
+        if (copy <= Costs.Count) return Costs[copy - 1];
+        return Group == UpgradeGroup.Room ? new() { Pays = Costs[^1].Pays.Select(price => price with { HowMuch = new(Rounding.Divide((Int128)price.HowMuch.Hundredths * copy, Costs.Count)) }).ToSeq() } : Costs[^1];
+    }
+
     /// <param name="copy">Counted from 1.</param>
     public int TierOf(int copy) => copy <= 1 || LaterTiers.Count == 0 ? Tier : LaterTiers[Math.Min(copy - 2, LaterTiers.Count - 1)];
 }

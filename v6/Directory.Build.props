@@ -16,6 +16,8 @@
     <!-- IDE0055 (the format) is only checked in a build when documentation is made; 1591 would ask for a comment on everything. -->
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
+    <!-- Also while building it: the lag test and the simulations should run the code the player gets. -->
+    <Optimize>true</Optimize>
     <!-- A module sees only the modules its own project file names. -->
     <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
     <IsTest Condition="$(MSBuildProjectName.EndsWith('.Tests'))">true</IsTest>

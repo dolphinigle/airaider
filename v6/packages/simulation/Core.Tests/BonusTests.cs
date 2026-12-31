@@ -51,7 +51,7 @@ public sealed class BonusTests
     [Fact]
     public void TheSizeOfABonusMayItselfBeRaised()
     {
-        Game game = WithCookInKitchen(new BonusRow("Strength") { Share = Share.Percent(50), Whom = new AllRooms(), When = [new HasSkill(LanguageModule.A, "smithing")] });
+        Game game = WithCookInKitchen(new BonusRow("Strength") { Share = Share.Percent(50), When = [new HasSkill(LanguageModule.A, "smithing")] });
         game.Must(new SetGift(new(Line.Of("gift"), new AllRooms()) { Share = Share.Percent(10) }));
         Assert.Equal(new(1150), game.Reading.Raise(LanguageModule.Output, Game.Kitchen, Ten).Total);
     }

@@ -113,7 +113,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | Call | Who asks | What |
 |---|---|---|
 | `Make(change, order, dice)` | Finds, NewGame, Relations (a child) | a new person, `Unmet`, from an order: standing, star promises, leans, race, gender, background, family; or a child's ticket, on which everything is at 100% (part 10) |
-| `WhatIsPassedOn(unit)`; `RollChild(mother's, father's, dice)` | Relations: both at the birth | what a parent passes on; the child's ticket (part 10, "A child of two mercs"). Neither makes a unit |
+| `WhatIsPassedOn(unit)`; `RollChild(one parent's, the other's, dice)` | Relations: both at the birth | what a parent passes on; the child's ticket (part 10, "A child of two mercs"). Neither makes a unit |
 | `AskThrallWords(change, unit)` | Captives, as `MakeThrall` begins; own `SetDisposition` | the AI is asked for the thrall's way of speaking and lines; until then the disposition's stand in |
 | `MakeFrom(change, list)` | NewGame | one built from points |
 | `Rewrite(change, unit, field, value)` | NewGame, before Begin, for the avatar only | a flavor text or word of the avatar: part 10, "The avatar's flavor" |
@@ -207,7 +207,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Life stories, two for each archetype, background, gender, and merc or captive: 47,880 (3999) | job, story, last sentence | `experiments/E-0761…/final/<Background>.json` (`mw`, `mm`, `cw`, `cm`: merc or captive, woman or man) |
 | What a captive says when revealed: 2,668 | disposition, main skill or style, gender | `experiments/E-0756…/lines.json`, expressions in `voices.json` |
 
-**The content check** refuses *(Claude's)*: a look in no group or in two; a group where an archetype that people and gender can have, or a disposition, stands not exactly once; a look without background, body, height or sounds; a combination without two stories. **No code counts looks, voices, archetypes or dispositions:** a group has 2 to 9 looks today, and any number is right.
+**The content check** refuses *(Claude's)*: a look in no group or in two; a group where an archetype that people and gender can have, or a disposition, stands not exactly once; a look without background, body, height or sounds; a combination without two stories; a moment without a line for a voice and gender; a pair of archetypes without a name; words that belong to nobody. *(Stands since 1 January: `LookRules`, `VoiceRules`, and `PeopleWordsCheck` for the big words.)* **No code counts looks, voices, archetypes or dispositions:** a group has 2 to 9 looks today, and any number is right.
 
 **The lines and expressions of Protector, Snitch, Still in charge and Enduring** are written (2026-12-31, `thrall-protector`, `thrall-snitch`, `thrall-still-in-charge`, `thrall-enduring`); only their voices are missing (B37).
 
@@ -342,14 +342,14 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 
     *Test:* 1,100 people of one people and gender in one game: no given name twice. Every human look has a heritage of this table, every list named here exists.
 
-**A child of two mercs** (3998, 4001; [family.md](../family.md) "Who the child is"): **rolled at the birth into a ticket** (4032), made into a merc at the return. At the birth the same steps in the same order, but
+**A child of two mercs** (3998, 4001; two of one sex too, 4257; [family.md](../family.md) "Who the child is"): **rolled at the birth into a ticket** (4032), made into a merc at the return. At the birth the same steps in the same order, but
 
-- 2: each attribute is the father's or the mother's own rolled number, by a coin (`Attributes`, before race, traits, injuries and relics, so nothing counts twice).
+- 2: each attribute is one or the other parent's own rolled number, by a coin (`Attributes`, before race, traits, injuries and relics, so nothing counts twice).
 - 3: the people by a coin between the two; gender even, or the only one the player shows.
 - 4, 5: every skill with a star of both parents is a lean of 50% at that parent's star; one that both have gets two throws, the higher star first. If more came through than step 4 threw, they all stay (7 at most, the highest); if fewer, the rest is thrown as for anybody.
 - 8: always a background that fits; never the 10% that fit none.
 - 10, 11: every body trait, mark, personality and mood of both parents is a lean of 50%; of two opposites a coin takes one; never more than step 10 and 11 allow. What is still open is thrown as for anybody. *(Claude's)* Not Scarred: nobody is born with it. Orientation is thrown as for anybody.
-- 16: a given name of the child's own people and gender, never one used in this game, from the `NameList` of the parent whose people it has (3); the family name of the father or the mother, by a coin. The player may change it for a child of the avatar (Relations' `NameChild`).
+- 16: a given name of the child's own people and gender, never one used in this game, from the `NameList` of the parent whose people it has (3); the family name of one of the two parents, by a coin. The player may change it for a child of the avatar (Relations' `NameChild`).
 - Level 1, whatever the parents are.
 - **The rest is rolled at the return** (4033): Relations hands the ticket to `Make` just before `ReturnDue`: gender, people, attributes, skills, traits and name stand on it at 100%, and steps 4 to 15 only fill what it leaves open, as for anybody. No throw of step 4 to 11 can take away or lower what is on the ticket. **Look** *(Claude's)*: one nobody in the company has, for a human of the heritage of its name if one is free: the table's for their first archetype if it is free, else the free one of the group with the best grade for it, tied the first; none is free: the table's, as for anybody. Now also the AI is asked for their card.
 - **Their life story** *(Claude's)*: one of a merc's two, **without its last sentence,** which says why a stranger looks for a company. They lived those twenty years for real, so a former trade is right; `From` says "born here, child of Ann and Bob". So no story has to be written for them.

@@ -50,9 +50,18 @@ internal sealed class Balance
         return all.ToString();
     }
 
-    public IEnumerable<Fault> NotWanted() =>
+    /// <summary>What stands under a row of these kinds and is asked for by none.</summary>
+    public IEnumerable<Fault> NotWanted(IEnumerable<ContentKind> kinds) =>
         from one in _numbers
+        where kinds.Any(kind => IsOf(kind, one.Key))
         from field in one.Value.Fields.Keys
         where !_taken.Contains($"{one.Key} {field}")
         select new Fault(ContentFiles.Balance, one.Value.Line, one.Key, $"No row wants '{field}'.");
+
+    /// <summary>What belongs to nothing the game has.</summary>
+    public IEnumerable<Fault> OfNoKind(IEnumerable<ContentKind> kinds) => _numbers
+        .Where(one => !kinds.Any(kind => IsOf(kind, one.Key)))
+        .Select(one => new Fault(ContentFiles.Balance, one.Value.Line, one.Key, "There is no such kind of content."));
+
+    private static bool IsOf(ContentKind kind, string row) => row.StartsWith(kind.Path + "/", StringComparison.Ordinal);
 }

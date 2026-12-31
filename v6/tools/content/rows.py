@@ -1,4 +1,5 @@
 """What every converter shares: how a key is made, and how rows, words and balance numbers are written. See README.md."""
+import collections
 import json
 import re
 import sys
@@ -49,7 +50,7 @@ def without_empty(row, may_be_empty=()):
 def write_rows(path, rows, expect, may_be_empty=()):
     """The whole file anew: a row a line, sorted by key, the same bytes each time."""
     keys = [row['key'] for row in rows]
-    twice = sorted({one for one in keys if keys.count(one) > 1})
+    twice = sorted(one for one, count in collections.Counter(keys).items() if count > 1)
     if twice:
         stop(f'{path}: twice {twice}')
     if len(rows) != expect:
