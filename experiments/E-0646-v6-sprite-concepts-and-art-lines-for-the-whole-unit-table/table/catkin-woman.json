@@ -10942,5 +10942,401 @@
    "swing": "none",
    "grip": "right hand"
   }
+ },
+ {
+  "id": "animal-companion-5",
+  "concept": {
+   "idle": "rests an elbow on her lizard, grinning fangs",
+   "sad": "droops over her lizard's neck, horned harness unbuckled",
+   "leisure": "tries dragon horns on her patient lizard",
+   "rest": "sprawls belly-up along her lizard's back, snoring smoke-rings",
+   "talk": "lifts her lizard's chin, introducing him grandly",
+   "angry": "leaps onto her lizard's back, pointing doom",
+   "surprised": "dangles from her lizard's jaws by torn silk",
+   "celebrate": "flaps her waist-cape like wings, roaring skyward",
+   "work": "ties a wooden scale charm onto her lizard's horn",
+   "walk": "one hand on harness, lizard striding alongside",
+   "blow": "rides her lizard's lunge, claws raking forward"
+  },
+  "art": {
+   "who": "Catkin woman, hourglass build, tan skin, jagged waist-length crimson hair, black cat ears and tail, venom-green halter suit with wide trousers, oxblood waist-cape, big black monitor lizard",
+   "idle": "She rests an elbow on the head of her upright-sitting lizard, grinning with all her fangs.",
+   "sad": "She droops over her sitting lizard's neck, its unbuckled horned harness dangling from her hand.",
+   "leisure": "She holds a pair of dragon horns on her patient lizard's head, giggling with delight.",
+   "rest": "She sprawls belly-up on her curled lizard's back, legs dangling, snoring a smoke ring.",
+   "talk": "She lifts her sitting lizard's chin with one hand and presents him grandly with the other.",
+   "angry": "She stands on her crouching lizard's back, pointing ahead with a furious, fanged snarl.",
+   "surprised": "She dangles from her rearing lizard's jaws by her torn waist-cape, limbs flailing, gasping.",
+   "torn": "the waist-cape is ripped ragged, both wide silk trouser legs torn to the thigh",
+   "celebrate": "She spreads her waist-cape like dragon wings and roars at the sky, up on tiptoe.",
+   "a": "She holds a wooden charm on a cord high above the horn of her sitting lizard's harness, grinning.",
+   "b": "She leans back and pulls the wooden charm's cord tight round the horn of her sitting lizard's harness.",
+   "other": "",
+   "windup": "Astride her rearing lizard, she leans far back to the left, right hand clawed high behind her.",
+   "attack": "She lunges far to the right beside her leaping lizard, raking her right hand forward like claws.",
+   "carry": "Left hand on the walking lizard's harness",
+   "swing": "right",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "claw",
+    "touches": "bone",
+    "along": [
+     "leather"
+    ],
+    "loud": "normal"
+   },
+   "work": "rope pulled tight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "blood-5",
+  "concept": {
+   "idle": "offers a floating gem as a generous tip",
+   "sad": "hides under her huge untied taffeta bow",
+   "leisure": "dresses a gem in a tiny lace bonnet",
+   "rest": "holds out one aching foot for unboots",
+   "talk": "rings a tiny handbell, asking ever so sweetly",
+   "angry": "throws her jewelled comb down, awaiting its return",
+   "surprised": "peeks over her burst suitcase, sleeves in rags",
+   "celebrate": "hugs one giant gem, twirling, bow tails flying",
+   "work": "pricks a dull crystal, crimson light floods it",
+   "walk": "holds a lace parasol, gems trailing behind her",
+   "blow": "flings a fan of gems, eyes shut tight"
+  },
+  "art": {
+   "who": "Catkin woman, hourglass build, light brown skin, hip-length rose-gold waves, fluffy silver-blue cat ears and plumed tail, periwinkle leotard, huge raspberry back bow, floating crimson gems",
+   "idle": "She graciously offers us a floating crimson gem over her open palm, smiling sweetly.",
+   "sad": "She sits hugging her knees under her huge untied taffeta bow, peeping out with a pout.",
+   "leisure": "She ties a tiny lace bonnet onto a big crimson gem in her lap, delighted.",
+   "rest": "She slumps on an upright suitcase, holding out one booted foot to be unlaced, weary.",
+   "talk": "She rings a tiny handbell and tilts her head, asking ever so sweetly.",
+   "angry": "She has thrown her jewelled comb down and holds out an open hand for it, cheeks puffed.",
+   "surprised": "She peeks over her burst suitcase, clutching its lid, eyes wide with astonishment.",
+   "torn": "both long sleeves are in rags, the huge taffeta bow ripped and drooping",
+   "celebrate": "She twirls on tiptoe hugging one giant crimson gem, bow tails flying, beaming.",
+   "a": "She lifts a long silver needle high above a dull crystal on a small stand, wincing.",
+   "b": "She leans in and pricks the crystal on its stand with the silver needle, crimson light filling it.",
+   "other": "",
+   "windup": "She twists away to the left, a fan of crimson gems held high behind her, eyes squeezed shut.",
+   "attack": "She flings the fan of crimson gems far to the right, toppling after them, eyes squeezed shut.",
+   "carry": "Open lace parasol in the right hand",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "swarm",
+    "touches": "glass",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "tapping glass",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "crossbow-5",
+  "concept": {
+   "idle": "plants crossbow upright, cape flung back, gazing afar",
+   "sad": "salutes a setting sun, chin wobbling, cape limp",
+   "leisure": "poses heroically for her own tiny clay statue",
+   "rest": "sleeps saluting, flat on her spread cape",
+   "talk": "swears an oath, hand on her lion clasp",
+   "angry": "hurls her gauntlet-sized lion clasp down, challenging evil",
+   "surprised": "hangs by her cape from a stuck bolt, surcoat ripped",
+   "celebrate": "kneels to be knighted, beaming, head bowed",
+   "work": "hoists a lion banner, thralls' heads turning up",
+   "walk": "crossbow on her shoulder, fist on her heart",
+   "blow": "fires a giant bolt, recoil lifting her boots"
+  },
+  "art": {
+   "who": "Catkin woman, tall and willowy, freckled tan skin, windswept turquoise hair, golden-sand cat ears and tail, lemon-yellow surcoat, long violet cape, great lion-head crossbow",
+   "idle": "She stands with her great crossbow planted upright, cape flung back, gazing nobly into the distance.",
+   "sad": "She salutes with a wobbling chin, her crossbow lowered and her cape hanging limp.",
+   "leisure": "She strikes a grand hero's pose while shaping a tiny clay statue of herself.",
+   "rest": "She sleeps on her spread cape, boots propped up on her crossbow, still saluting.",
+   "talk": "She swears a solemn oath, one hand on her lion clasp, the other raised high.",
+   "angry": "She hurls her big lion clasp to the ground and points ahead, glaring in challenge.",
+   "surprised": "She dangles by her cape from a giant bolt stuck high in a post, kicking and gasping.",
+   "torn": "the cape is ripped ragged, the surcoat's long front and back panels in tatters",
+   "celebrate": "She kneels on one knee beside her upright crossbow, head bowed, beaming like a new knight.",
+   "a": "She holds a lion banner low in both hands, a weary thrall slumping beside her.",
+   "b": "She thrusts the lion banner high in both hands, the thrall beside her straightening and looking up.",
+   "other": "woman thrall",
+   "windup": "She leans far back to the left, the loaded crossbow heaved up high in both hands, eyes blazing.",
+   "attack": "She fires a giant bolt to the right, leaning into the shot as the recoil lifts her boots.",
+   "carry": "Crossbow on the right shoulder, left fist on heart",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "crossbow",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "cloth snaps in the air",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "doctor-6",
+  "concept": {
+   "idle": "swirls a tincture bottle, one brow raised",
+   "sad": "turns her rival's portrait to face away",
+   "leisure": "throws darts at her rival's portrait",
+   "rest": "tests her own pick-me-up, tail shooting straight",
+   "talk": "taps a pill bottle's label, daring any doubt",
+   "angry": "shreds a rival's prescription with her teeth",
+   "surprised": "reels from an exploding flask, dress lacing burst",
+   "celebrate": "pops tincture corks from both fists, cackling",
+   "work": "cranks the pill press, pill hits patient's tongue",
+   "walk": "bottle rack on her back, pill press underarm",
+   "blow": "swings the brass pill press by its handle"
+  },
+  "art": {
+   "who": "Catkin woman with an hourglass build, a sleek high burgundy ponytail, calico ears and tail, a navy dress with a mint sash and a brass pill press.",
+   "idle": "She swirls a tincture bottle beside her face, one brow raised, grinning in challenge.",
+   "sad": "She turns her rival's framed portrait to face away, shoulders sunken and tail limp.",
+   "leisure": "She throws a dart at her rival's small portrait on a stand, one eye shut, smug.",
+   "rest": "She sits slumped on a stool, sipping her own tincture, startled as her tail shoots straight up.",
+   "talk": "She holds out a pill bottle to the right and taps its label, daring any doubt.",
+   "angry": "She shreds a rival's prescription with her teeth, tugging it with both fists, ears flat.",
+   "surprised": "She reels backwards from her bursting flask, arms flung wide, eyes huge.",
+   "torn": "The side lacing is burst open, the skirt ripped and the sash in shreds.",
+   "celebrate": "She thrusts a tincture bottle up in each fist, corks popping off, cackling.",
+   "a": "She holds the small pill press's crank up high, the patient leaning in with tongue out.",
+   "b": "She yanks the small pill press's crank down, the patient jolting back, pill on her tongue.",
+   "other": "patient",
+   "windup": "She coils back, the brass pill press hoisted high behind her by its handle, grinning fiercely.",
+   "attack": "She swings the brass pill press by its handle, flung out at full stretch, triumphant.",
+   "carry": "Bottle rack on back, pill press under right arm",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "crank and gears",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "faith-5",
+  "concept": {
+   "idle": "hugs her great bell against one hip, laughing",
+   "sad": "sits inside her upturned bell, only ears showing",
+   "leisure": "juggles three little jingle bells",
+   "rest": "cools her flushed cheek against the bronze bell",
+   "talk": "throws both arms wide, inviting a hug",
+   "angry": "roars into her bell's mouth, making it boom",
+   "surprised": "tumbles backwards over her bell, bikini ribbons torn",
+   "celebrate": "dances with the bell worn as a hat",
+   "work": "headbutts the shrine bell, wooden charms jump",
+   "walk": "bell on one shoulder, free hand waving",
+   "blow": "whirls the bell round on its cobalt rope"
+  },
+  "art": {
+   "who": "Catkin woman, voluptuous and strong-shouldered, with wild waist-long dark brown curls, ginger tabby ears, a thick ringed tail and a great bronze bell.",
+   "idle": "She hugs her great bronze bell against one hip, laughing warmly at the viewer.",
+   "sad": "She sits deep inside her upturned bell, only her drooping cat ears showing.",
+   "leisure": "She juggles three little jingle bells in a high arc, watching them with delight.",
+   "rest": "She kneels slumped around her standing bell, flushed cheek squashed against the cool bronze, blissful.",
+   "talk": "She throws both arms wide towards the right, beaming, inviting somebody into a huge hug.",
+   "angry": "She lifts her bell sideways to her face and roars into its mouth, tail bristling.",
+   "surprised": "She tumbles backwards over her bell, boots in the air, gaping with delight, ribbons flying.",
+   "torn": "The belt ribbons, one boot top and the lower edge of the halter are ripped.",
+   "celebrate": "She dances on one leg with the great bell worn as a hat, arms flung out.",
+   "a": "She leans far back before a small framed shrine bell hung with wooden charms, grinning.",
+   "b": "She headbutts the small framed shrine bell, its wooden charms jumping, grinning.",
+   "other": "",
+   "windup": "She coils far back, the bronze bell swinging high behind her on its rope, laughing.",
+   "attack": "She throws herself forward, the bronze bell flying far out on its taut rope, roaring gleefully.",
+   "carry": "Great bronze bell on the right shoulder",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "great bell or gong",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": "small bell"
+  }
+ },
+ {
+  "id": "fire-5",
+  "concept": {
+   "idle": "holds a white-hot coal in tongs, unblinking",
+   "sad": "cups one dying coal, blowing without a glow",
+   "leisure": "irons a tiny doll's blanket with a coal",
+   "rest": "sits against her coal bucket, steaming wet socks",
+   "talk": "writes one glowing word midair with a coal",
+   "angry": "crushes a coal in her yellow glove, staring",
+   "surprised": "sits in spilled coals, jacket burnt to lace",
+   "celebrate": "juggles coals with tongs, tail tip curling",
+   "work": "pumps a bellows, crystal furnace flaring white",
+   "walk": "tongs on shoulder, coal bucket in other hand",
+   "blow": "snaps the tongs forward, hurling a white coal"
+  },
+  "art": {
+   "who": "Catkin woman, tall and willowy, with straight blue-black hair in a waist-long tail, cream ears, a smoky-tipped cream tail, wide ice-blue trousers and long iron tongs.",
+   "idle": "She holds up a white-hot coal in her long tongs and gazes at it, unblinking.",
+   "sad": "She crouches over one dying coal in her cupped gloves, blowing on it in vain.",
+   "leisure": "She irons a tiny doll's blanket with a hot coal held in tongs, gravely careful.",
+   "rest": "She sits barefoot against her coal bucket, holding steaming wet socks over it, half asleep.",
+   "talk": "She calmly writes one short glowing word in the air to the right with a coal.",
+   "angry": "She crushes a glowing coal in her raised yellow glove, staring coldly.",
+   "surprised": "She sits in spilled coals, legs sprawled, ears bolt upright, her face perfectly blank.",
+   "torn": "The jacket is burnt to lacy holes, one sleeve gone, the trouser legs ragged.",
+   "celebrate": "She juggles glowing coals with her tongs, poised on one leg, tail tip curling happily.",
+   "a": "She pulls the bellows handle up high beside a small crystal furnace glowing dimly.",
+   "b": "She leans hard down on the bellows handle, the small crystal furnace flaring white.",
+   "other": "",
+   "windup": "She twists away, long tongs drawn back high with one white-hot coal in their grip.",
+   "attack": "She lunges and snaps the long tongs forward, a white-hot coal shooting from their tips.",
+   "carry": "Tongs on right shoulder, coal bucket in left hand",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "burst",
+    "touches": "stone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "steam or air puffs out",
+   "work loud": "normal",
+   "work beside": "furnace or great fire",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "holy-5",
+  "concept": {
+   "idle": "rests her boot on the giant golden knuckles",
+   "sad": "hides her trembling gloved hand under her coat",
+   "leisure": "has the giant hand scratch behind her ears",
+   "rest": "soaks her sore gloveless hand in a helmet",
+   "talk": "pinches finger and thumb, showing somebody's tiny worth",
+   "angry": "drums giant golden fingers, cracking the ground",
+   "surprised": "cowers behind giant golden fingers, coat-gown in strips",
+   "celebrate": "lounges in the giant golden palm, legs crossed",
+   "work": "presses her glowing palm down onto wooden charm",
+   "walk": "gloved hand on hip, other trailing coat hem",
+   "blow": "swats sideways, giant golden hand slapping along"
+  },
+  "art": {
+   "who": "Catkin woman, voluptuous, deep brown skin, hip-length platinum hair with blunt fringe, black cat ears and tail, huge-shouldered amber coat-gown, jewelled gold glove",
+   "idle": "She rests one boot on the knuckles of a giant golden fist, smirking down at us.",
+   "sad": "She turns away hunched, hiding her trembling gloved hand under her coat, ears flattened.",
+   "leisure": "She leans back blissfully while a giant golden hand scratches her behind the ears.",
+   "rest": "She sits slumped on a stool, soaking her sore bare hand in an upturned helmet.",
+   "talk": "She bends forward, finger and thumb almost touching, mocking somebody's tiny worth.",
+   "angry": "She glares with folded arms while a giant golden hand drums its fingers, cracking the ground.",
+   "surprised": "She cowers behind the fingers of a giant golden hand, peeking out in shock.",
+   "torn": "the coat-gown hangs in long strips, one huge shoulder and the skirt ripped",
+   "celebrate": "She lounges in the palm of an upright giant golden hand, legs crossed, laughing proudly.",
+   "a": "She raises her glowing gloved palm high above a wooden charm on a small stand, chin lifted.",
+   "b": "She leans down hard, her glowing gloved palm pressed flat on the wooden charm on its stand.",
+   "other": "",
+   "windup": "She twists far to the left, gloved hand drawn back high, a giant golden hand rising behind it.",
+   "attack": "She swats her gloved hand far to the right, the giant golden hand slapping along, sneering.",
+   "carry": "Gloved right hand on hip, left trailing coat hem",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "slap",
+    "touches": "",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "holy light rings",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "leadership-6",
+  "concept": {
+   "idle": "hides a shy smile behind her mallet's head",
+   "sad": "tries fitting two broken brick halves back together",
+   "leisure": "knits a tiny woollen cosy for her climbing spike",
+   "rest": "rebraids her burst hair, slumped against her mallet",
+   "talk": "speaks softly, fidgeting with a horn button",
+   "angry": "rips her collar wider, hair bursting from braids",
+   "surprised": "sits in fallen bricks, dress split, mallet head gone",
+   "celebrate": "slides down a ladder's rails, laughing out loud",
+   "work": "heaves a ladder upright with a recruit",
+   "walk": "drags the mallet behind her, head lowered",
+   "blow": "leaps off a ladder rung, mallet plunging overhead"
+  },
+  "art": {
+   "who": "Catkin woman, slim and athletic, with ash-brown hair bursting from coiled braids, tufted lynx-grey ears, a short thick tail and a heavy storming mallet.",
+   "idle": "She hugs her upright mallet, hiding a shy smile behind its huge head.",
+   "sad": "She kneels and tries to fit two broken brick halves back together, ears drooping with shame.",
+   "leisure": "She knits a tiny woollen cosy around her iron climbing spike, smiling secretly.",
+   "rest": "She sits slumped against her upright mallet, sleepily rebraiding her burst hair.",
+   "talk": "She speaks softly towards the right, fidgeting with a horn button, shoulders drawn up shyly.",
+   "angry": "She rips her collar wider with both fists, snarling, hair bursting from its braids.",
+   "surprised": "She sits stunned among fallen bricks, clutching the bare handle of her headless mallet.",
+   "torn": "The skirt is split up one thigh, one sleeve torn off, the collar ripped wide.",
+   "celebrate": "She slides down an upright ladder with her boots on its rails, laughing out loud.",
+   "a": "She heaves a short ladder halfway up from the ground, the recruit crouching low beneath it.",
+   "b": "She heaves the short ladder fully upright, the recruit stretching on tiptoe to push it.",
+   "other": "recruit",
+   "windup": "She crouches high on a short ladder, mallet drawn far back overhead, teeth bared.",
+   "attack": "She leaps off the short ladder, slamming the mallet down far ahead in wild fury.",
+   "carry": "Mallet dragged behind in the right hand",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
  }
 ]

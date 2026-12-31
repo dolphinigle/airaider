@@ -1,0 +1,174 @@
+[
+ {
+  "id": "orc-woman/thrall-natural-weapons-3",
+  "who": "orc woman, slim, firm and sporty, sage-green skin turning to grey granite on shoulders, forearms and fists, tousled sandy-blonde shag, two short tusks",
+  "idle": "She bites into her red apple, lazily scratching one granite shoulder, sleepy-eyed and unimpressed.",
+  "sad": "She sits hunched, staring past the unbitten apple forgotten in her drooping granite fist.",
+  "leisure": "She sits cross-legged, chalking noughts and crosses on her own granite forearm, quietly amused.",
+  "rest": "She sleeps flat on her back on bare rocks, calves up on a boulder, apple on her belly.",
+  "talk": "She knocks on her raised granite forearm with her knuckles, dryly making her point.",
+  "angry": "She has set her apple down on a rock and rolls her granite shoulders loose, glaring coldly.",
+  "surprised": "She twists round to stare at a crack in her granite shoulder, blinking, her jerkin in shreds.",
+  "torn": "jerkin shredded at the midriff and side, hose ripped wide at both thighs",
+  "celebrate": "She takes a sweeping bow, the apple balanced on her head, with a lopsided grin.",
+  "a": "She bites her apple, one granite shoulder offered, while a challenger heaves a wooden club high overhead.",
+  "b": "She shrugs that shoulder up, still chewing, as the challenger's club bursts into splinters on it.",
+  "other": "challenger",
+  "windup": "She leans far back to the left, one granite fist hoisted high overhead, looking bored.",
+  "attack": "She drops her whole weight to the right behind one granite fist, hammering it down, half smiling.",
+  "carry": "Red apple tossed in the right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "stone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wood breaks",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "orc-woman/thrall-throwing-3",
+  "who": "orc woman, curvy hourglass build, light celadon-green skin, one thick silver-rose braid down to the hips, very wide long sleeves, broad bronze cymbals, tiny tusks",
+  "idle": "She brushes the rims of her two cymbals together by her ear, listening with a serene smile.",
+  "sad": "She kneels, bowed low over both cymbals laid face down before her, eyes closed in sorrow.",
+  "leisure": "She kneels holding an upturned cymbal of water, delighted by the sparrow splashing in it.",
+  "rest": "She sleeps kneeling, tipped sideways onto a low stool, her thick braid pillowed under her cheek.",
+  "talk": "She hushes one raised cymbal with her fingertips and speaks gently over its rim.",
+  "angry": "She presses a shivering cymbal flat against her chest with both arms, her gaze stern and steady.",
+  "surprised": "She arches back on her toes, sleeves flying in ribbons, gasping as a cymbal rolls away.",
+  "torn": "both wide sleeves in ribbons, trousers torn open along one thigh",
+  "celebrate": "She crashes both cymbals together high overhead, wide sleeves sliding down, singing with joy.",
+  "a": "She coils back with a cymbal drawn to her hip, calmly eyeing a small bell on a post.",
+  "b": "She stretches forward, arm flung out, the cymbal's edge striking the small bell, which tips on its post.",
+  "other": "",
+  "windup": "She twists far to the left, one cymbal drawn back high in her billowing sleeve, calm-faced.",
+  "attack": "She lunges far to the right, slinging the cymbal edge-on from her fingertips, sleeve streaming behind.",
+  "carry": "Both cymbals hugged flat under the left arm",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "cut",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "small bell",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "songbirds"
+  }
+ },
+ {
+  "id": "orc-woman/thrall-elemental-3",
+  "who": "orc woman, voluptuous build, deep jade skin, huge windswept black mane with one broad white streak, two sharp tusks, iron collar chained to both wrist cuffs, fettered ankles",
+  "idle": "She leans far back on a swirling gust of wind, arms crossed, chin raised in defiance.",
+  "sad": "She reaches up for a small passing cloud, her wrist chain pulled taut, eyes full of longing.",
+  "leisure": "She sits making a stream of dandelion fluff loop through her chain links, secretly charmed.",
+  "rest": "She slumps back against a boulder, panting, a small swirling breeze lifting the mane off her face.",
+  "talk": "She cups both hands round her mouth, leaning forward and shouting through the wind in her mane.",
+  "angry": "She strains both collar chains taut with her fists, teeth bared, gravel whipping round her.",
+  "surprised": "She spins on her toes like a top, chains wrapping round her, mane flying, wide-eyed.",
+  "torn": "skirt shredded to the upper thighs, dress ripped open at the midriff",
+  "celebrate": "She rides on top of a small whirlwind, fettered feet dangling, laughing with her head thrown back.",
+  "a": "She rears back, both hands on the rim of a waist-high clay jar, sucking in a swirl of wind.",
+  "b": "She bends over the waist-high clay jar, both hands on its rim, blowing a gale down its neck.",
+  "other": "",
+  "windup": "She coils to the left, both chained hands gathering a whirl of gravel at her shoulder, snarling.",
+  "attack": "She throws herself to the right, shoving a roaring gravel twister from both palms, chains flying.",
+  "carry": "Collar chains gathered in both fists",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "wave",
+    "touches": "earth",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "wind blowing",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "breeze"
+  }
+ },
+ {
+  "id": "orc-woman/thrall-dual-wield-3",
+  "who": "orc woman, curvy hourglass build, muted moss-green skin, long loose dull-wine hair falling over half her face, small tusks, narrow brown sheath dress, two short broadswords",
+  "idle": "She stands with her palms resting on her two sword hilts, peeking shyly through her hair.",
+  "sad": "She kneels, clasping the small wooden tag to her forehead with both hands, eyes squeezed shut.",
+  "leisure": "She crouches over a large beetle on her palm, tenderly splinting its leg with a straw.",
+  "rest": "She sits back on her heels, humbly nibbling a dry crust, the other half saved on a cloth.",
+  "talk": "She holds out one sword hilt first, head bowed, speaking softly and earnestly.",
+  "angry": "She wrings the end of her rope belt in both fists, biting her lip, shoulders hunched.",
+  "surprised": "She clutches her split dress together with both hands, blushing, as her two swords tumble down.",
+  "torn": "dress split up one thigh and torn open at the waist",
+  "celebrate": "She hugs both swords upright to her chest, smiling bashfully behind her hair.",
+  "a": "She braces with a blunt sword low in each hand while a gladiator heaves an axe overhead.",
+  "b": "She thrusts both swords up crossed, catching the axe between them as the gladiator bears down.",
+  "other": "gladiator",
+  "windup": "She twists away to the left, both swords drawn back high side by side, face full of regret.",
+  "attack": "She swings both flat blades together far to the right, eyes squeezed shut, hair streaming behind.",
+  "carry": "Both swords hanging from belt, hands clasped low",
+  "swing": "none",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "swords clash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "orc-woman/thrall-frost-3",
+  "who": "orc woman, tall and willowy with long legs, cool sea-green skin, plum-brown hair in a high tight tail, two slim tusks, thin iron collar, long boat hook",
+  "idle": "She stands with feet braced wide, boat hook planted upright beside her, gazing steadily ahead.",
+  "sad": "She kneels at a small puddle, watching a tiny melting ice ship drift from her fingers.",
+  "leisure": "She grips a round barrel lid before her and steers it like a ship's wheel, eyes shining.",
+  "rest": "She sits bolt upright on a barrel, fast asleep, her upright boat hook tucked in one arm.",
+  "talk": "She bows slightly with one arm sweeping wide in welcome, boat hook upright, smiling courteously.",
+  "angry": "She stands rigid, hands clasped behind her back, her icy breath falling as hail, eyes cold.",
+  "surprised": "She skids down a small curl of ice, arms flung up, bodice hooks popping, brows raised.",
+  "torn": "bodice torn open at the midriff, trousers ripped wide at both thighs",
+  "celebrate": "She salutes crisply, boat hook upright at her side, beaming under a fountain of snowflakes.",
+  "a": "She leans over a small wooden tub, dipping her boat hook onto an ice block in the water.",
+  "b": "She leans back, hauling the dripping ice block up out of the small tub on her boat hook.",
+  "other": "",
+  "windup": "She coils to the left, the boat hook drawn back high in both hands, calm and focused.",
+  "attack": "She lunges far to the right, sweeping the boat hook low, ice spreading under its iron tip.",
+  "carry": "Boat hook on right shoulder, left hand behind",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "splash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

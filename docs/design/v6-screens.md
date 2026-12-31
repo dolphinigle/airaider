@@ -176,7 +176,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 **Opening story** · step 7 · `screens/start-8-opening-story` · [The title screen, a new company and its opening story](concept-art.md#the-title-screen-a-new-company-and-its-opening-story-notes-for-the-v6-implementor)
 - **Reads:** the scenario's text with the company's name. **Sends:** nothing.
 
-**Menu, Save, Load** · step 2 · `screens/dialog-5-menu`, `screens/dialog-3-load` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
+**Menu, Save, Load** · step 2 · *Save can be pressed only when the fort's own screen is what stands behind the menu (4074); else it is grey and says so* · `screens/dialog-5-menu`, `screens/dialog-3-load` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
 - **Reads:** the session: a row a save with fort, name, day, week, gold, mercs, version; automatic ones marked. **Sends:** nothing: the session's own doing. **Full:** the list is recycled; the pictures of the forts come from the loader.
 
 **Options** · step 2 the box, 7 whole · `screens/dialog-4-options` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
@@ -579,7 +579,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `EventEffectOver`, `RelationEnded`, `PrestigeShort` | the top bar (Prestige in red); the Embassy; nothing for an event's effect, which shows its last week where it works |
 | what works now from an event of some weeks: a need used up slower, a building that makes more | *no screen lists it.* A small sign beside the thing it changes, and in that number's why-list |
 | `RelationBegan`, wars and alliances of the factions | the newspaper; then a small sign at both pennants on the Embassy (the seven signs are drawn: E-0670, group Factions), with the weeks left on the opened faction |
-| the seven things that lie on quests for some weeks (Quests' `ConditionsNow`) | a small badge on the notice and a banner as the quest starts; five of the seven badges are still to draw ([Quests](v6-modules/Quests.md) part 12) |
+| the seven things that lie on quests for some weeks (Quests' `ConditionsNow`) | a small badge on the notice and a banner as the quest starts; the seven badges: E-0670 `where.json` ([Quests](v6-modules/Quests.md) part 12) |
 | the player names their own child (4033) | on the opened birth event, under the story: two boxes with the rolled name, a die beside them; the story changes with them. Afterwards on the avatar's card, beside "grows up in ..." |
 | pregnant, child away, off quests ([family.md](family.md)) | a line under the name on the unit's page and row, as "in a lesson, 2 weeks"; the squad picker's reason |
 

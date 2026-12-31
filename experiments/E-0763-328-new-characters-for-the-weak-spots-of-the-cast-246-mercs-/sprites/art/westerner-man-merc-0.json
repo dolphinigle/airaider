@@ -1,0 +1,174 @@
+[
+ {
+  "id": "westerner-man/magic-unorthodox-5",
+  "who": "Roman man, towering and massively muscled, wild dark auburn curls, short full beard, poppy-red stage tunic with a round window baring his chest",
+  "idle": "He holds a humming pink ring of sound between his palms, simmering but fascinated.",
+  "sad": "He sits slumped and lets one tiny, drooping pink ring fall from his pouting lips.",
+  "leisure": "He holds up a tiny cage and sings tenderly to the cricket inside.",
+  "rest": "He sits with a scarf wrapped round his throat, head tipped back, gargling honey water.",
+  "talk": "He leans in to the right, both hands cupped round his mouth, straining to whisper.",
+  "angry": "He bellows at the wine cup in his fist until it shatters, scarlet with rage.",
+  "surprised": "He claps both hands over his mouth, knees knocking, sheepish in his shredded tunic.",
+  "torn": "tunic shredded at chest and sleeves, breeches ripped open along one thigh",
+  "celebrate": "He drops to one knee, arms flung wide, holding a triumphant top note.",
+  "a": "He leans far back over a dull crystal on a small stand, arms drawn in, breathing deep.",
+  "b": "He leans over the crystal on its small stand, arms spread, singing it into blazing light.",
+  "other": "",
+  "windup": "He rears back to the left, chest swelling, both fists pulled up high, scowling.",
+  "attack": "He hurls his whole chest to the right, arms flung back, roaring out a huge red ring.",
+  "carry": "Nothing, right fist thumping his chest",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "ring",
+    "touches": "",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "holy light rings",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "crickets"
+  }
+ },
+ {
+  "id": "westerner-man/unarmed-5",
+  "who": "European man, athletic and narrow-waisted, exact side parting in short brown hair, citron-yellow crossed jacket with tied-back sleeves, long ink-violet pleated hakama",
+  "idle": "He smooths his side parting with one palm, politely checking the viewer's buttons.",
+  "sad": "He stands with one sleeve cord trailing undone from his hand, staring past it, lost.",
+  "leisure": "He kneels over a little tray, sorting coloured buttons by size with quiet satisfaction.",
+  "rest": "He kneels with a bitten rice ball in one hand, fussily brushing crumbs off his knees.",
+  "talk": "He folds a paper square neatly while explaining the rules to the right, smiling tightly.",
+  "angry": "He twists a stick into a perfect arm lock until it splinters, lips pressed tight.",
+  "surprised": "He rolls backward over one shoulder, legs in the air, staring in stiff scandal.",
+  "torn": "one jacket side and sleeve ripped away, hakama split up to the thigh",
+  "celebrate": "He proudly shakes his own hand high before his chest, nodding with tidy satisfaction.",
+  "a": "He raises a comb high over the thrall in a small pillory, who cringes on tiptoe.",
+  "b": "He draws the comb down through the hair of the thrall in the small pillory, whose knees buckle.",
+  "other": "thrall",
+  "windup": "He sinks back to the left, right palm cocked behind his shoulder, watching coolly.",
+  "attack": "He lunges far to the right, driving his right palm heel upward at full reach.",
+  "carry": "Nothing, empty hands clasped behind his back",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "dry brushing or sweeping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/spirit-nature-5",
+  "who": "European man, thin and long-limbed, sleek jaw-length dark gold hair, celery-green robe with leaf-pointed hem, a glowing sundew spirit with carmine tendrils",
+  "idle": "He strokes a glowing sundew tendril curling round his wrist, smiling softly.",
+  "sad": "He bends to dab the dew from the sundew's drooping leaf with a handkerchief, smile gone.",
+  "leisure": "He feeds the tiny flytrap potted in a thimble with silver tweezers, hushed with delight.",
+  "rest": "He sleeps upright, cocooned in the sundew's folded leaf with only his peaceful face showing.",
+  "talk": "He bows slightly to the right, hands folded, head tilted, asking after someone's health.",
+  "angry": "He leans close to the viewer, smiling thinly, unblinking, sundew tendrils rising behind him.",
+  "surprised": "He hangs stuck in his own sundew's gluey tendrils, tugging one arm free, blinking politely.",
+  "torn": "robe ripped open at the chest and one shoulder, hem torn to the thigh",
+  "celebrate": "He claps softly beneath his cheek as the sundew bursts into bloom above him.",
+  "a": "He holds a big wooden charm to his chest, pulling its red cord out to arm's length.",
+  "b": "He holds the big wooden charm to his chest, winding the red cord tight around it.",
+  "other": "",
+  "windup": "He leans away to the left, right hand raised, the sundew's great leaf rearing high behind him.",
+  "attack": "He curtsies low, right arm sweeping out, as the sundew's great leaf slaps down far right.",
+  "carry": "A sundew tendril in the right hand, like a leash",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "slap",
+    "touches": "leaves",
+    "along": [
+     "slime"
+    ],
+    "loud": "normal"
+   },
+   "work": "cloth tied or wrapped",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/draconic-5",
+  "who": "European man, towering and massively muscled, tousled golden-brown hair, tight dawn-pink jersey with a yellow chest band, hound-sized pink-gold dragon at his side",
+  "idle": "He kneels and ties a white ribbon round his dragon's horn, smiling warmly.",
+  "sad": "He folds his refused white flag into a small square, shoulders drooping, hurt.",
+  "leisure": "He holds up a folded paper dove while his dragon nudges it airborne, both enchanted.",
+  "rest": "He sits on the ground, laughing, in a tug-of-war with his dragon over his last cheese.",
+  "talk": "He holds out an olive branch to the right, eyebrows raised, pleading hopefully.",
+  "angry": "He jams his white flag into the ground with both hands, jaw set stubbornly.",
+  "surprised": "He tumbles backward into his dragon's spread wings, arms and legs flying, worried.",
+  "torn": "jersey in shreds across chest and one shoulder, one trouser leg ripped open",
+  "celebrate": "He leaps high beside his leaping dragon, one fist in the air, beaming.",
+  "a": "He reaches up to a small sacred tree, looping a wooden charm's cord over its branch.",
+  "b": "He pulls the wooden charm's cord down tight, bending the small sacred tree's branch, smiling.",
+  "other": "",
+  "windup": "He crouches far back to the left, both hands gripping his hovering dragon's tail overhead.",
+  "attack": "He swings far out to the right by his dragon's tail, kicking with both heels.",
+  "carry": "Nothing, left hand waving, dragon trotting beside him",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "leather",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "rope pulled tight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/polearm-5",
+  "who": "European man, athletic, chin-length chestnut curls, small pointed beard and moustache, royal-violet coat with marigold-slashed sleeves, broad lace collar, gilded leaf-bladed spontoon",
+  "idle": "He bows low with his spontoon upright beside him, peeking up anxiously for the viewer's approval.",
+  "sad": "He plucks tufts of marigold silk from his slashed sleeve, smiling miserably.",
+  "leisure": "He kneels before a tiny portrait in his hand, rehearsing compliments, hand on heart.",
+  "rest": "He squats hidden under his turned-up lace collar, nervously nibbling a marzipan.",
+  "talk": "He gasps in admiration to the right, both hands framing someone's brilliance, spontoon in his elbow.",
+  "angry": "He smiles harder and harder, strangling the upright spontoon's shaft with both hands.",
+  "surprised": "He perches on a small stool, knees pressed together, clutching his garters, smile frozen in terror.",
+  "torn": "coat split open down the chest, one sleeve torn off, breeches ripped at the thigh",
+  "celebrate": "He applauds high overhead, beaming adoringly, the upright spontoon clamped between his knees.",
+  "a": "He bows politely, lifting the top plank of a small pillory above the thrall, who shrinks back.",
+  "b": "He bows deeper, pressing the small pillory's top plank shut on the thrall, who sags.",
+  "other": "thrall",
+  "windup": "He shrinks back to the left, spontoon drawn up high in both hands, smiling in terror.",
+  "attack": "He thrusts the spontoon to the right at full stretch with both hands, face turned away.",
+  "carry": "Spontoon upright in the right hand",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "lid or door slams",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

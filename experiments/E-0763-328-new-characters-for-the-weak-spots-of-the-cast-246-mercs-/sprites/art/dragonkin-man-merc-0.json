@@ -1,0 +1,140 @@
+[
+ {
+  "id": "dragonkin-man/leadership-6",
+  "who": "Dragonkin man, towering and massively muscled, matt moss-green banded scales, buff chest, dark sabre-curved horns, ragged-crested tail, cream fringed leggings, burning torch",
+  "idle": "He holds the burning torch high and watches its smoke drift, nostrils wide, alert.",
+  "sad": "He howls softly up at the sky, the torch drooping from his hand.",
+  "leisure": "He squats and gnaws the bark off a stick, tail thumping happily.",
+  "rest": "He sits beside his planted torch, one foot pulled up, licking its sore sole.",
+  "talk": "He sniffs a pinch of soil and points onward to the right, grinning hungrily.",
+  "angry": "He drops to all fours, fangs bared, tail crest bristling, torch clenched in one fist.",
+  "surprised": "He lands hard on his tail, leggings in shreds, swatting at sparks, eyes wide.",
+  "torn": "both cream leggings ripped to ribbons, trail cloths in tatters, loincloth whole",
+  "celebrate": "He leaps high through a swirl of blue trail cloths, arms wide, grinning wildly.",
+  "a": "He dips the dark recruit's finger into a small water bowl, the recruit stooping, puzzled.",
+  "b": "He pulls the dark recruit's wet finger high into the wind, the recruit on tiptoe.",
+  "other": "recruit",
+  "windup": "He crouches low, coiled back to the left, the torch drawn high behind him, grinning.",
+  "attack": "He pounces far to the right, swiping the burning torch like a claw, fangs bared.",
+  "carry": "Low torch in right hand, cloths over shoulder",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "fire"
+    ],
+    "loud": "normal"
+   },
+   "work": "splash",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "chewing or gnawing"
+  }
+ },
+ {
+  "id": "dragonkin-man/holy-5",
+  "who": "Dragonkin man, towering and massively muscled, glossy blood-red scales, black chest with crossed scars, snapped left horn, one huge sky-blue plate arm, green war kilt",
+  "idle": "He beckons a challenger closer with one plated finger, golden axe upright beside him, grinning.",
+  "sad": "He sits hunched over his golden axe, staring into its dim, flickering blade.",
+  "leisure": "He arm-wrestles his own plated arm on a small barrel, cheering for both sides.",
+  "rest": "He lies on his back, legs propped up on a boulder, chuckling and out of breath.",
+  "talk": "He traces the crossed scars on his chest with one claw, smiling fondly while talking.",
+  "angry": "He snaps a thick wooden club in two over his knee, fangs bared.",
+  "surprised": "He skids backward on his heels, kilt in rags, arms flung wide, laughing in amazement.",
+  "torn": "the green war kilt ripped to rags, the broad belt split, hips covered",
+  "celebrate": "He hurls the golden axe spinning overhead and reaches up to catch it, roaring with laughter.",
+  "a": "He raises the golden axe high over a small wooden charm on a chopping block, grinning.",
+  "b": "He brings the golden axe down into the small wooden charm on the chopping block, grinning.",
+  "other": "",
+  "windup": "He leans far back to the left, plated hand grabbing forward, golden axe upright behind him.",
+  "attack": "He lunges far to the right, chopping the golden axe upward with one hand, laughing.",
+  "carry": "Great axe dragged behind in the right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "axe into wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-man/draconic-5",
+  "who": "Dragonkin man, thin and wiry with long limbs, glossy azure-blue scales, raked-back horns, spade-tipped tail, tangerine jersey, with a hound-sized black-and-white dragon spirit",
+  "idle": "He scratches his dragon spirit's chin while hiding its gold ring behind his back, grinning.",
+  "sad": "He sits slumped against his drooping dragon spirit, both sighing with their heads hanging.",
+  "leisure": "He squats over two racing snails, a handful of cherries ready, eagerly cheering one on.",
+  "rest": "He slumps back against his curled dragon spirit, knees up, panting with his tongue out.",
+  "talk": "He plucks a gold coin out of thin air at arm's length, grinning shamelessly.",
+  "angry": "He tugs a gold goblet away from his hissing dragon spirit, heels dug in, scowling.",
+  "surprised": "He dangles by his torn breeches from his flying dragon spirit's claws, limbs flailing, stunned.",
+  "torn": "the tangerine jersey ripped wide open, breeches split down both legs, hips covered",
+  "celebrate": "He tosses gold rings onto his dragon spirit's upright tail, one leg kicked up, delighted.",
+  "a": "He dangles a small charm above the dark pilgrim's open pocket, winking, the pilgrim bowed in prayer.",
+  "b": "He pushes the small charm deep into the dark pilgrim's pocket, winking, the pilgrim jolting upright.",
+  "other": "pilgrim",
+  "windup": "He crouches back to the left, his dragon spirit coiled high on his raised arm, grinning.",
+  "attack": "He slides feet first far to the right, flinging his dragon spirit ahead, claws grabbing low.",
+  "carry": "Dragon spirit draped around both shoulders",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "claw",
+    "touches": "spirit",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cloth rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-man/throwing-5",
+  "who": "Dragonkin man, athletic with strong shoulders and narrow waist, glossy snow-white scales, charcoal jaw, black-tipped upswept horns, chartreuse cuirass, black half-cape, three-bladed knives",
+  "idle": "He spins a three-bladed knife on one raised claw, chin high, smirking at the viewer.",
+  "sad": "He turns his back and pulls his half-cape tightly around himself, head hanging.",
+  "leisure": "He sits playing pocket chess against himself, applauding his own move with a smug smile.",
+  "rest": "He dozes upright on a low plinth, legs crossed, arms folded, still smirking.",
+  "talk": "He taps his temple with the round hub of his three-bladed knife, explaining smugly.",
+  "angry": "He claps his flat knife case shut under one arm, counting insults on his claws, sneering.",
+  "surprised": "He clutches his split cuirass, one trouser leg pinned to the ground by his own knife, aghast.",
+  "torn": "the chartreuse cuirass split open, half-cape in shreds, one trouser leg ripped, hips covered",
+  "celebrate": "He strikes a heroic statue pose on top of his knife case, three-bladed knife held aloft.",
+  "a": "He holds the three-bladed knife up to one eye, peering out between its blades, smirking.",
+  "b": "He sweeps the three-bladed knife down at arm's length, pointing sharply below, smirking.",
+  "other": "",
+  "windup": "He twists far back to the left, the three-bladed knife drawn high across his shoulder, smirking.",
+  "attack": "He flings the three-bladed knife backhand to the right at full stretch, smugly looking away.",
+  "carry": "Flat black knife case under the left arm",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

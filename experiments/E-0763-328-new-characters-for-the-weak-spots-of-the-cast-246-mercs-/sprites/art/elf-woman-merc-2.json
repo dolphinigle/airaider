@@ -1,0 +1,104 @@
+[
+ {
+  "id": "elf-woman/frost-5",
+  "who": "elf woman, tall and willowy, sun-tanned, with pointed ears, a tousled mint-green bob, loose lemon-yellow jersey, striped stockings and thick blue ice club",
+  "idle": "She bounces a hailstone on the end of her ice club, grinning broadly.",
+  "sad": "She stands slumped over her club, listlessly rolling a hailstone between her boots.",
+  "leisure": "She crouches low and flicks a little ice marble into a ring, eagerly focused.",
+  "rest": "She sits slumped against her upright ice club, happily crunching a hailstone, cheeks bulging.",
+  "talk": "She retells her greatest hit, pointing far off with her ice club, eyes shining.",
+  "angry": "She crushes a hailstone to dripping slush in her raised fist, glaring hotly.",
+  "surprised": "She topples backward with flailing arms, a hailstone stuck in her wide-open mouth.",
+  "torn": "the yellow jersey in shreds, one stocking and one breeches leg ripped open",
+  "celebrate": "She runs a victory lap, arms spread wide, her jersey pulled up over her head.",
+  "a": "She dunks a glowing crystal with long tongs into a small tub of frost, eagerly watching.",
+  "b": "She lifts the crystal high out of the small tub with the long tongs, thickly iced.",
+  "other": "",
+  "windup": "She coils far back to the left, the ice club upright behind her shoulder, grinning.",
+  "attack": "She swings the ice club upward to the right at full stretch, laughing fiercely.",
+  "carry": "Ice club across her shoulders, both wrists draped over",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "ice",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "water freezes, frost crackles",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-woman/artistry-6",
+  "who": "elf woman, slim and toned, weather-tanned, with hollow cheeks, uneven jaw-length ash-brown hair, a long heather and mustard patchwork coat and slim long sword",
+  "idle": "She holds the long sword upright against her throat and belly, measuring it with a dry half-smile.",
+  "sad": "She pulls her rope belt one knot tighter round her empty belly, head hanging.",
+  "leisure": "She sucks a barley sugar on a stick, eyes closed, savouring it.",
+  "rest": "She sits asleep with her knees up, collar over her chin, mitts tucked into her sleeves.",
+  "talk": "She taps her stretched throat with two fingers, explaining dryly, the sword upright beside her.",
+  "angry": "She bites a hard crust in two, tearing it away with her fist, staring coldly.",
+  "surprised": "She doubles over coughing, one hand at her throat, eyes wide, the sword slipping away.",
+  "torn": "the patchwork coat ripped open down one side, one sleeve and the hem in tatters",
+  "celebrate": "She lifts a whole roast chicken high on the tip of her sword, smiling proudly.",
+  "a": "She tips her head back and holds the long sword point down high above her open mouth.",
+  "b": "She tips her head back, the long sword lowered down her throat to the grip, perfectly calm.",
+  "other": "",
+  "windup": "She twists far back to the left, the sword raised upright in both hands, glaring stubbornly.",
+  "attack": "She whacks the flat of the sword sidelong to the right, lunging with a set jaw.",
+  "carry": "Sword on the right shoulder, loaf bundle hanging from it",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "sword drawn",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-woman/fae-5",
+  "who": "elf woman, curvy hourglass build, warm brown skin, raven-black low knot with two long loose strands, dark red knee-length coat-dress, glowing orange fairy hornets",
+  "idle": "She straightens her silk neckcloth with a thin, bitter smile, glowing hornets circling her shoulders.",
+  "sad": "She holds a broken family seal against her cheek, head bowed, her hornets drooping round her.",
+  "leisure": "She feeds a glowing hornet honey from a tiny spoon, smiling tenderly.",
+  "rest": "She sits on a low stool, wearily unlacing one boot, hornets keeping guard around her.",
+  "talk": "She holds up a crumpled deed and jabs its seal with one finger, bitterly accusing.",
+  "angry": "She slowly tears a lord's painted portrait in two, staring with burning hatred.",
+  "surprised": "She clasps her ripped coat to herself, recoiling wide-eyed, hornets swirling in panic.",
+  "torn": "one sleeve torn off, the coat ripped at the shoulder and up one thigh",
+  "celebrate": "She grinds her heel into a lord's fallen banner, dancing with arms raised, smiling triumphantly.",
+  "a": "She holds up a wooden charm, her other hand raised high with glowing hornets gathered above it.",
+  "b": "She holds up the wooden charm, her other hand swept down, hornets burning a rune into it.",
+  "other": "",
+  "windup": "She twists away to the left, right hand drawn back high, hornets crowding into her cuff.",
+  "attack": "She lashes a backhand far out to the right, hornets bursting from her cuff, eyes blazing.",
+  "carry": "Hands clasped behind her, hornets trailing in file",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "insects",
+    "touches": "shell",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "flame hisses out",
+   "work loud": "soft",
+   "work beside": "bees",
+   "leisure": "bees"
+  }
+ }
+]

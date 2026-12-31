@@ -10993,5 +10993,301 @@
    "swing": "right",
    "grip": "one weapon in each hand"
   }
+ },
+ {
+  "id": "elemental-5",
+  "concept": {
+   "idle": "lets black sand circle her clenched fist",
+   "sad": "shapes her lost house in sand, watches it crumble",
+   "leisure": "listens to waves swirling in a cupped hand",
+   "rest": "wrings seawater from her wool half-cloak, shoulders sagging",
+   "talk": "draws raiders' longships in hovering sand, naming each",
+   "angry": "stalks forward, sand rising into jagged wolf teeth",
+   "surprised": "skids backward, tunic bands snapped, sand shielding her",
+   "celebrate": "crushes a sand longship between her palms, grinning bitterly",
+   "work": "spins molten black sand into a glass orb",
+   "walk": "bare hands low, black sand trailing from fingers",
+   "blow": "hauls a seawater wave over, crashing it down"
+  },
+  "art": {
+   "who": "Nordic northerner woman, thick strong thighs and clear waist, long wind-tangled smoke-ash hair with a heavy fringe, black hide-band tunic, torn blood-red half-cloak, bare hands commanding black sand",
+   "idle": "She holds up one clenched fist and broods while black sand circles slowly round it.",
+   "sad": "She kneels over a little house of black sand crumbling between her hands, eyes wet.",
+   "leisure": "She holds a small swirl of seawater to her ear in a cupped hand, listening wistfully.",
+   "rest": "She sits slumped on a boulder, wearily wringing seawater out of her red half-cloak.",
+   "talk": "She points grimly at a small longship of black sand hovering above her other palm.",
+   "angry": "She stalks forward with bared teeth, black sand rising behind her as jagged wolf jaws.",
+   "surprised": "She skids backward, startled, tunic bands snapping loose, black sand swirling up before her as a shield.",
+   "torn": "the tunic bands at the shoulder and stomach, one legging, the half-cloak",
+   "celebrate": "She crushes a small longship of black sand between her palms, grinning bitterly.",
+   "a": "She lifts both hands high, drawing a glowing ribbon of molten black sand up from a small glass orb.",
+   "b": "She sweeps both hands down low, winding the glowing ribbon of molten black sand around the small glass orb.",
+   "other": "",
+   "windup": "She leans far back to the left, hauling a curling seawater wave up overhead with both hands.",
+   "attack": "She hurls herself forward, both hands flung down to the right, crashing the seawater wave down, snarling.",
+   "carry": "Black sand trailing from both low bare hands",
+   "swing": "both",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "wave",
+    "touches": "liquid",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "pouring grain or sand",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "waves on a shore"
+  }
+ },
+ {
+  "id": "faith-5",
+  "concept": {
+   "idle": "scratches her back with the silver relic hand",
+   "sad": "holds the relic hand's cold fingers",
+   "leisure": "flicks dried peas off the relic's silver thumb",
+   "rest": "snores open-mouthed, relic hand propping her chin",
+   "talk": "wags the relic's silver finger, mocking someone's sermon",
+   "angry": "bangs the relic rod against her boot, snarling",
+   "surprised": "yelps, relic hand snagged in her ripped halter tunic",
+   "celebrate": "slaps herself a high five with the relic",
+   "work": "dunks relic hand in holy water, flicks pilgrims' candles",
+   "walk": "relic rod across her nape, wrists hooked over",
+   "blow": "slaps wide with the silver relic hand"
+  },
+  "art": {
+   "who": "Nordic woman, slim, toned and sporty, choppy jaw-length ice-blond hair, short rust halter tunic, a silver relic hand on a short iron rod",
+   "idle": "She scratches her bare back with the silver relic hand, squirming with smug relief.",
+   "sad": "She hugs the relic rod close and holds its cold silver fingers, head hanging.",
+   "leisure": "She squats and flicks dried peas off the relic's silver thumb, grinning cheekily.",
+   "rest": "She sits cross-legged, snoring open-mouthed, her chin propped on the upright silver relic hand.",
+   "talk": "She wags the silver relic hand like a preacher, one hand on her hip, sneering.",
+   "angry": "She stands on one leg and bangs the relic rod against her raised boot, snarling.",
+   "surprised": "She yelps and hops, the silver relic hand snagged in her ripped halter tunic.",
+   "torn": "tunic ripped up one side, hem in shreds, one forearm wrap trailing loose",
+   "celebrate": "She leaps and slaps herself a high five with the silver relic hand, laughing.",
+   "a": "She bends and dunks the silver relic hand into a small candle-ringed stone font, smirking.",
+   "b": "She flicks the dripping silver relic hand up high over the small candle-ringed stone font, smirking.",
+   "other": "",
+   "windup": "She twists far back to the left, the silver relic hand raised high behind her, sneering.",
+   "attack": "She slaps wide to the right with the silver relic hand at full stretch, tongue out.",
+   "carry": "Relic rod across nape, both wrists hooked over",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "slap",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "splash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "holy-5",
+  "concept": {
+   "idle": "weighs the yellow purse, glowing messer on shoulder",
+   "sad": "pushes one coin away with a single fingertip",
+   "leisure": "builds a neat tower of coins, unblinking",
+   "rest": "soaks her sword hand in a steaming bowl",
+   "talk": "tilts her hand back and forth, haggling flatly",
+   "angry": "tears a contract in half, face perfectly blank",
+   "surprised": "bends backward under the blow, leather dress seams bursting",
+   "celebrate": "bites a gold coin, one corner smirking",
+   "work": "stamps glowing sunmarks into wooden charms, palm down",
+   "walk": "messer low in one hand, purse tossed in other",
+   "blow": "chops down one-handed, white light splitting the air"
+  },
+  "art": {
+   "who": "Slavic woman, voluptuous with wide hips, chin-length ash-brown hair combed straight back, one-shouldered dark aubergine leather dress, broad white-glowing messer, yellow purse",
+   "idle": "She weighs a yellow purse in one palm, glowing messer on her shoulder, looking bored.",
+   "sad": "She sits hunched over a small table, pushing one coin away with a single fingertip.",
+   "leisure": "She crouches over a tall, neat tower of coins, adding one more with an unblinking stare.",
+   "rest": "She slumps on a stool, soaking her sword hand in a steaming bowl on her lap.",
+   "talk": "She tilts her flat hand back and forth, purse in the other, haggling with a bored stare.",
+   "angry": "She tears a long contract in half, arms wide apart, her face perfectly blank.",
+   "surprised": "She bends backward from a blow, messer flung wide, leather dress bursting at the seams.",
+   "torn": "side seam split up to the thigh, long sleeve ripped open, one boot gaping",
+   "celebrate": "She bites a gold coin, purse held high, one corner of her mouth smirking.",
+   "a": "She raises her glowing palm high above a round wooden charm on a small block, bored.",
+   "b": "She leans in and presses her glowing palm flat onto the wooden charm on the small block, bored.",
+   "other": "",
+   "windup": "She leans back to the left, messer raised high overhead in one hand, coldly calm.",
+   "attack": "She chops the messer down far to the right, purse swinging out behind her, icy-eyed.",
+   "carry": "Messer low in right hand, left tossing purse",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [
+     "coins"
+    ],
+    "loud": "normal"
+   },
+   "work": "holy light rings",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "coins"
+  }
+ },
+ {
+  "id": "lightning-5",
+  "concept": {
+   "idle": "twirls one ringlet round the crackling cane tip",
+   "sad": "folds the soldiers' banner into a small, neat square",
+   "leisure": "pins a tin medal on a toy soldier",
+   "rest": "sits upright on a drum, dozing, ringlets drooping",
+   "talk": "points the cane at someone, demanding an answer",
+   "angry": "snaps the cane under a chin, smiling icily",
+   "surprised": "lands seated in her burst bustle, bodice laces snapped",
+   "celebrate": "throws her ultramarine hair ribbon to her cheering soldiers",
+   "work": "taps empty crystals with her cane, each lighting up",
+   "walk": "cane swung smartly, soldiers' furled banner under arm",
+   "blow": "fences forward, forked lightning bursting off cane tip"
+  },
+  "art": {
+   "who": "Nordic woman, tall and willowy with long legs, hip-length platinum spiral ringlets with a blue ribbon, bustled ultramarine dress, slim black-cherry cane with silver tip",
+   "idle": "She twirls one long ringlet round the crackling tip of her cane, smiling proudly.",
+   "sad": "She folds a soldiers' banner into a small, neat square against her chest, head bowed.",
+   "leisure": "She kneels and pins a tiny tin medal on a wooden toy soldier, smiling fondly.",
+   "rest": "She sits upright on a drum, dozing with both hands on her cane, ringlets drooping.",
+   "talk": "She points her cane straight ahead, one hand on her hip, haughtily demanding an answer.",
+   "angry": "She leans in and snaps her cane up at chin height, smiling icily.",
+   "surprised": "She lands on her seat in her burst bustle, legs flying up, utterly shocked.",
+   "torn": "bustle burst open, bodice side laces snapped, one stocking ripped, chest and hips covered",
+   "celebrate": "She flings her long ultramarine hair ribbon high into the air, cane raised, beaming.",
+   "a": "She lifts her cane high above a dark crystal on a small stand, one brow raised.",
+   "b": "She taps the crystal on the small stand with her cane tip and it glows.",
+   "other": "",
+   "windup": "She leans far back to the left, cane drawn high behind her head, eyes narrowed.",
+   "attack": "She lunges far to the right like a fencer, cane at full stretch, ringlets streaming behind.",
+   "carry": "Cane in right hand, furled banner under left arm",
+   "swing": "right",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "tapping glass",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "roguery-6",
+  "concept": {
+   "idle": "salutes with tasselled sabre, copying her captain's stance",
+   "sad": "unpicks the cherry tassel's silk, lower lip trembling",
+   "leisure": "practises her captain's signature with a big quill",
+   "rest": "sleeps at attention against a wall, saluting crookedly",
+   "talk": "clasps both hands under her chin, begging eagerly",
+   "angry": "copies the captain's stern frown, fists on hips",
+   "surprised": "whirls round dizzily, half-cape tangled overhead, skirt in ribbons",
+   "celebrate": "marches on the spot, knees high, fist pumping",
+   "work": "balances sabre on her head, curtsying to noble",
+   "walk": "sabre at shoulder, free arm swinging parade-high",
+   "blow": "high-kicks the chin, then raps down the sabre hilt"
+  },
+  "art": {
+   "who": "Slavic northerner woman, curvy hourglass build, bouncy shoulder-length strawberry-blonde hair with a cherry ribbon, ivory breastplate, short cherry half-cape, full pistachio skirt, slim tasselled sabre",
+   "idle": "She salutes with her tasselled sabre upright before her face, chest proudly out, eyes shining.",
+   "sad": "She picks the silk threads out of her sabre's cherry tassel, lower lip trembling.",
+   "leisure": "She practises a grand, looping signature on a parchment with an enormous quill, utterly absorbed.",
+   "rest": "She sleeps standing stiffly against a wall, one hand still raised in a crooked salute.",
+   "talk": "She leans eagerly to the right, both hands clasped under her chin, begging starry-eyed.",
+   "angry": "She plants her fists on her hips and puts on a stern captain's frown, chin wobbling.",
+   "surprised": "She whirls round dizzily with her half-cape tangled over her head, her skirt flying in ribbons.",
+   "torn": "the full skirt in ribbons to the thighs, both long sleeves, the half-cape",
+   "celebrate": "She marches on the spot with one knee high, pumping her fist in the air, beaming.",
+   "a": "She stands tall with the sabre balanced flat on her head, arms spread, before a leaning, curious noblewoman.",
+   "b": "She sinks into a deep curtsy, sabre still balanced flat on her head, as the noblewoman throws up her hands.",
+   "other": "noblewoman",
+   "windup": "She leans far back in a high kick, sabre raised hilt-first above her head, beaming.",
+   "attack": "She throws herself forward to the right and raps the sabre's hilt down hard, cheeks glowing.",
+   "carry": "Sabre upright at the right shoulder",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cloth rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "weapon-and-shield-5",
+  "concept": {
+   "idle": "fans the peacock shield behind her hip, preening",
+   "sad": "breathes on her shield, wipes her reflection away",
+   "leisure": "tickles her own chin with a peacock feather",
+   "rest": "sleeps under her propped shield, hair carefully fanned out",
+   "talk": "presents her best profile, fingertips on collarbone",
+   "angry": "gasps, hand to brow, hair flung back in outrage",
+   "surprised": "saves her hair with both hands, satin gown shredding",
+   "celebrate": "blows kisses to all sides, hip thrown out",
+   "work": "makes pilloried thrall hold up her mirror, nodding",
+   "walk": "estoc twirled like a parasol, shield on arm",
+   "blow": "dazzles with tilted shield, then lunges estoc-first"
+  },
+  "art": {
+   "who": "Slavic northerner woman, voluptuous with wide hips, waist-long glossy rose-copper hair over one shoulder, pearl-pink satin gown, tall oval gilded peacock-feather shield, slim gilded estoc",
+   "idle": "She fans the peacock shield out behind her hip like a tail, preening dreamily.",
+   "sad": "She breathes on her gilded shield and wipes her own reflection away, pouting.",
+   "leisure": "She tickles her own lifted chin with a long peacock feather, blissfully pleased.",
+   "rest": "She dozes sitting under her propped-up shield, her long hair fanned neatly over her knees.",
+   "talk": "She turns her best profile to the right, fingertips on her collarbone, smiling charmingly.",
+   "angry": "She gasps in outrage, one hand to her brow, her long hair flung back.",
+   "surprised": "She clutches her precious hair with both hands, scandalised, while her satin gown flies to shreds.",
+   "torn": "the long skirt up one thigh, the sash, the bodice at the waist",
+   "celebrate": "She blows a big kiss with one arm flung wide, hip thrown out, beaming.",
+   "a": "Comb high in her hair, she admires herself in the hand mirror a straining pilloried woman holds up.",
+   "b": "Comb drawn down to her hair's ends, she nods at the mirror the drooping pilloried woman holds.",
+   "other": "pilloried woman",
+   "windup": "She leans far back behind her tilted, dazzling shield, estoc drawn back high, smiling sweetly.",
+   "attack": "She lunges deep to the right, estoc thrust out at full stretch, shield flung behind her, beaming.",
+   "carry": "Estoc on right shoulder, shield on left arm",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "dry brushing or sweeping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
  }
 ]

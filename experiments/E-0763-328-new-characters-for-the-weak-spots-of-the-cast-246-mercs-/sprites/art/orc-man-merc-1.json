@@ -1,0 +1,174 @@
+[
+ {
+  "id": "orc-man/dark-5",
+  "who": "Orc man, heavy musclegut build with a round belly, bright fern-green skin, flattened honey-brown hair, outgrown persimmon robe, violet shadow lassos with mint edges",
+  "idle": "He tugs his wrist out of his own shadow lasso, grinning sheepishly at the viewer.",
+  "sad": "He picks at his crooked buttons, head hanging, the shadow lasso limp at his feet.",
+  "leisure": "He swings a round blob of shadow like a yo-yo, tongue poking out in concentration.",
+  "rest": "He sits slurping stew from a bowl, his spoon arm tangled in shadow loops, content.",
+  "talk": "He explains eagerly to the right, both hands raised and knotted together by shadow loops.",
+  "angry": "He stamps hard on his own wriggling shadow lasso, fists clenched, tusks jutting stubbornly.",
+  "surprised": "He bounces on his round belly, arms and legs flung up, eyes huge with shock.",
+  "torn": "robe split wide open at both shoulders and the belly, one sleeve gone",
+  "celebrate": "He punches the air, laughing, a big floppy hat of shadow slipping over his eyes.",
+  "a": "He leans forward, arms stretched out, his shadow lasso looped round a small floating crystal.",
+  "b": "He leans far back, hauling the lasso in, the small crystal bumping against his round belly.",
+  "other": "",
+  "windup": "He leans far back to the left, whirling the shadow lasso high overhead, one ankle caught in it.",
+  "attack": "He belly-flops through the air to the right, flinging the shadow lasso out ahead, wide-eyed.",
+  "carry": "Coiled shadow lasso on the left shoulder",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "thump",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "spell humming",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "low magic hum"
+  }
+ },
+ {
+  "id": "orc-man/polearm-5",
+  "who": "Orc man, thin and wiry with long limbs, pale blue-green skin, plum-black chin-length waves, pistachio coat with oversized raspberry-lined hood, long voulge",
+  "idle": "He leans well back and prods a suspicious floor tile with the tip of his voulge.",
+  "sad": "He pulls his big hood down to his chin with both hands, hunched and gloomy.",
+  "leisure": "He holds out one long sleeve, smiling shyly as a small cave cricket tickles it.",
+  "rest": "He sits asleep with both eyes wide open, back stiff, the voulge across his knees.",
+  "talk": "He whispers a warning to the right, one floppy sleeve raised high to show something huge.",
+  "angry": "He stamps one foot and shakes both floppy sleeves in the air, cornered and furious.",
+  "surprised": "He clings with arms and legs high up his upright voulge, eyes huge with terror.",
+  "torn": "coat in shreds, hood half ripped off, one breeches leg torn open",
+  "celebrate": "He slides down his upright voulge, one arm flung out, laughing with wobbly relief.",
+  "a": "He stretches forward, poking the lock of a small pillory with his voulge, the thrall in it sagging.",
+  "b": "He jerks back in fright, voulge snatched away from the pillory lock, the thrall in it looking up.",
+  "other": "thrall",
+  "windup": "He coils back to the left, voulge drawn back high in both hands, peeking nervously ahead.",
+  "attack": "He lunges far to the right, stabbing the voulge out full length, face turned away in dread.",
+  "carry": "Voulge held low ahead in both hands",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "tapping metal",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "crickets"
+  }
+ },
+ {
+  "id": "orc-man/two-handed-graceful-5",
+  "who": "Older orc man, solid strong build, weathered olive-green skin, wild upswept silver-white hair with lime tips, pointed beard, lavender-grey fencing suit, glass longsword of lime acid",
+  "idle": "He holds his glass longsword upright before his face, admiring the rising bubbles with delight.",
+  "sad": "He sits slumped over his upright longsword, watching one last bubble rise in the dull glass.",
+  "leisure": "He etches a tiny rose into a small copper plate with a dripping glass rod, enchanted.",
+  "rest": "He sits back with his bare feet up on his boots, drinking soup from a round flask.",
+  "talk": "He waves a half-dissolved boot to the right as proof, one finger raised, beaming.",
+  "angry": "He shakes his longsword in both fists until the acid froths over, copper tusks gritted.",
+  "surprised": "He clutches at his bursting suit laces, knees knocking, copper tubes squirting in every direction.",
+  "torn": "fencing suit burst open down the chest, one sleeve and one trouser leg shredded",
+  "celebrate": "He hops on one leg, scribbling the result on his own sleeve, cackling with joy.",
+  "a": "He holds his longsword upright over a small smoking copper plate, the pilloried thrall behind it craning to see.",
+  "b": "He tips his longsword down, acid dripping onto the small copper plate, the pilloried thrall shrinking back.",
+  "other": "thrall",
+  "windup": "He coils elegantly back to the left, longsword drawn high behind him in both hands, grinning madly.",
+  "attack": "He lunges low and long to the right, thrusting the longsword out with both hands, eyes blazing.",
+  "carry": "Longsword upright before him in both hands",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "glass",
+    "along": [
+     "liquid"
+    ],
+    "loud": "normal"
+   },
+   "work": "acid fizzes",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "fizzing brew"
+  }
+ },
+ {
+  "id": "orc-man/blood-5",
+  "who": "Orc man, huge burly bear build, warm clay-brown skin, ash-blond curls and full beard, bare chest, heap of pink and crimson scarves, wide brown apron",
+  "idle": "He totters under a tall, tilting stack of parcels in his arms, smiling an apology.",
+  "sad": "He wrings his apron in both hands, chin sunk deep in his scarves, close to tears.",
+  "leisure": "He sews a button onto a tiny sock, holding it close to his face, tenderly absorbed.",
+  "rest": "He dozes on his feet, head nodding, a heap of folded laundry still in his arms.",
+  "talk": "He holds both arms out wide to the right, offering to carry everything, smiling worriedly.",
+  "angry": "He puffs out his cheeks, trembling all over, both fists balled up in his apron.",
+  "surprised": "He bends to catch everything spilling from his apron pockets, knees together, gasping guiltily.",
+  "torn": "scarves and apron in rags, breeches ripped at both thighs",
+  "celebrate": "He hugs himself tightly in his glowing crimson shawl, up on his toes, weeping happily.",
+  "a": "He pulls a glowing crimson ribbon high out of a small potion flask, brows raised in care.",
+  "b": "He bends over the small potion flask and pushes the cork down hard, cheeks puffed.",
+  "other": "",
+  "windup": "He twists back to the left, the glowing crimson shawl swung up high behind him in both hands.",
+  "attack": "He throws his whole weight to the right, slamming the glowing shawl down in both hands, wincing in apology.",
+  "carry": "Bundles piled on his back, kettle in right hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "wrap",
+    "touches": "cloth",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cork squeaks in tight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "orc-man/single-weapon-5",
+  "who": "Orc man, towering and very muscular, light olive-green skin with blushing cheeks, dark auburn low tail, cornflower-blue jerkin with tall apricot collar, one-handed war hammer",
+  "idle": "He scratches the back of his blushing neck, hammer hanging loose, glancing bashfully aside.",
+  "sad": "He stands with drooping shoulders, one hand half raised to chat, sighing at the ground.",
+  "leisure": "He balances a fairground token on the flat face of his hammer, delighted with himself.",
+  "rest": "He kneels asleep, cheek on his folded arms, on top of his upended hammer.",
+  "talk": "He chatters away to the right, counting off his many cousins on his fingers, beaming.",
+  "angry": "He yanks his tall collar open with both hands, steam puffing from his scarlet ears.",
+  "surprised": "He ducks his scarlet face into his tall collar, shoulders hunched, jerkin buttons flying off.",
+  "torn": "jerkin burst open over the chest, both sleeves split, one breeches knee ripped",
+  "celebrate": "He shoots one fist straight up, hammer swinging low, laughing with a deep blush.",
+  "a": "He raises his hammer high over the wedge of a small pillory, the thrall in it cringing.",
+  "b": "He brings his hammer down on the wedge of the small pillory, the thrall in it jolting upright.",
+  "other": "thrall",
+  "windup": "He leans back to the left, hammer raised high behind his head, biting his lip bashfully.",
+  "attack": "He lunges to the right and smashes his hammer straight down at arm's length, blushing fiercely.",
+  "carry": "War hammer hung at the belt, left hand waving",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

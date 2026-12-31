@@ -1,0 +1,140 @@
+[
+ {
+  "id": "westerner-man/ranged-unorthodox-5",
+  "who": "European man, athletic and hard-muscled, long dark blond hair in a high loose tail, one flame-painted leather sleeve, short cobalt battle skirt",
+  "idle": "He bounces on his toes, twirling a burning dart, grinning and eager to be off.",
+  "sad": "He sits hunched on his quiver, wind-blown hair hiding his tears.",
+  "leisure": "He toasts a chestnut on his dart over a tiny campfire, fanning his burnt tongue.",
+  "rest": "He jogs on the spot, one knee high, gulping happily from a tipped-up waterskin.",
+  "talk": "He points far off with a burning dart, shouting the news over his shoulder, thrilled.",
+  "angry": "He stamps furiously on his own smoking boot laces, fists clenched, roaring.",
+  "surprised": "He hurtles backward over his toppled quiver, legs in the air, mouth agape.",
+  "torn": "the battle skirt in tatters at the hem, the leather sleeve ripped open",
+  "celebrate": "He leaps with one arm flung high as his dart bursts into fireworks above him.",
+  "a": "He hauls the handle of a big standing bellows up high beside a small beacon basket, grinning.",
+  "b": "He throws his weight down on the bellows handle, flames leaping from the small beacon basket.",
+  "other": "",
+  "windup": "He leans far back, the burning dart cocked in the spear-thrower behind his head, grinning fiercely.",
+  "attack": "He lunges forward, whipping the spear-thrower down at full reach as the burning dart flies off.",
+  "carry": "Spear-thrower on left shoulder, lit dart raised right",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "steam or air puffs out",
+   "work loud": "normal",
+   "work beside": "hearth or campfire",
+   "leisure": "hearth or campfire"
+  }
+ },
+ {
+  "id": "westerner-man/leadership-7",
+  "who": "European man, towering and massively muscled, windswept shoulder-length chestnut hair and stubble, bright steel half-plate with a yellow diagonal band, short raspberry cape",
+  "idle": "He swings the grapnel in lazy circles at his side, gazing up with a longing grin.",
+  "sad": "He sits slumped among slack coils of rope, his brass whistle dangling from his fingers.",
+  "leisure": "He wobbles along a low tightrope between two pegs, arms spread wide, delighted.",
+  "rest": "He naps in a small rope hammock, one leg dangling over the side, smiling.",
+  "talk": "He leans far out from a hanging rope by one hand, boots planted, chatting cheerfully.",
+  "angry": "He blasts his brass whistle with scarlet cheeks, one arm slashing down.",
+  "surprised": "He dangles upside down from a rope by one ankle, arms flailing, blinking in shock.",
+  "torn": "the half-plate burst open over the chest, the cape shredded, one breeches leg ripped",
+  "celebrate": "He vaults onto a low piece of wall, cape spread like wings, laughing at the sky.",
+  "a": "He steadies a short ladder with one hand, the other sweeping low, as the recruit clings to it.",
+  "b": "He steadies the short ladder, his other arm flung high, laughing, as the recruit reaches up.",
+  "other": "recruit",
+  "windup": "He coils far back, whirling the grapnel high behind his head on its rope, grinning wildly.",
+  "attack": "He lunges, flinging the grapnel out to full reach, its rope snapping taut, laughing.",
+  "carry": "Rope coiled across chest, grapnel in right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "rope creaking"
+  }
+ },
+ {
+  "id": "westerner-man/athletics-6",
+  "who": "Roman man, athletic and hard-muscled, short oiled black curls, gold hoop earrings, cropped lapis-blue shirt, gold coin-fringed sash, wine-red trousers",
+  "idle": "He leans on his loaded wheelbarrow, one ankle crossed over the other, blowing a kiss.",
+  "sad": "He stands with both empty pockets pulled inside out, shoulders drooping, lip trembling.",
+  "leisure": "He sits on his upturned wheelbarrow, kissing a gold coin, a little pile in his lap.",
+  "rest": "He sleeps on his back in his emptied wheelbarrow, legs dangling over the front, smiling.",
+  "talk": "He leans forward with one cupped palm held out, sweetly fluttering his lashes.",
+  "angry": "He stands with arms crossed beside his tipped-over barrow and its spilled gravel, pouting.",
+  "surprised": "He rides backwards in his runaway wheelbarrow, legs kicking up, clutching the rims, jaw dropped.",
+  "torn": "both trouser legs ripped open along the thighs, one shirt sleeve torn off",
+  "celebrate": "He shimmies with his arms overhead, hips swung wide, sash coins flying, beaming.",
+  "a": "He lifts a heavy wooden rammer high over a small patch of gravel path, cheerful.",
+  "b": "He slams the wooden rammer down flat on the small patch of gravel path, bending low.",
+  "other": "",
+  "windup": "He twists far back, a heaped shovel of gravel drawn up behind his shoulder, smirking.",
+  "attack": "He lunges and swings the shovel out at full reach, gravel spraying off it, grinning.",
+  "carry": "Full wheelbarrow pushed ahead with both hands",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "swarm",
+    "touches": "stone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "heavy thump on earth",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "coins"
+  }
+ },
+ {
+  "id": "westerner-man/spirit-unorthodox-5",
+  "who": "Roman man, athletic build, roughly hacked short black hair, burn scar on the left jaw, dark violet scale cuirass, torn black cloak, bronze urn",
+  "idle": "He cradles the bronze urn against his chest, glaring coldly, one small ghost peering over its rim.",
+  "sad": "He kneels, reaching for a small ghost's hand, his fingers closing on mist.",
+  "leisure": "He sits on the ground, gently rocking a small ghost child on a wooden horse.",
+  "rest": "He dozes sitting up, arms and cloak wrapped round the urn, one ghost watching over him.",
+  "talk": "He tips open the urn's lid, a pale ghost rising from it to point an accusing finger.",
+  "angry": "He presses the rattling urn's lid down with his whole weight, teeth bared.",
+  "surprised": "He reels backward, arms thrown wide, ghosts spilling from the toppling urn, eyes stricken.",
+  "torn": "the scale cuirass burst open at the chest, the cloak and tunic hem in shreds",
+  "celebrate": "He strikes one fist to the sky, urn under his arm, ghosts swirling up around him.",
+  "a": "He raises a pinch of incense high above a small bronze bowl on a stand, solemn.",
+  "b": "He bows and casts the incense into the small bronze bowl, ghostly smoke curling up.",
+  "other": "",
+  "windup": "He twists far back, the open urn hauled up behind his shoulder, ghosts stirring, jaw clenched.",
+  "attack": "He swings the open urn out at full reach, roaring ghosts bursting from its mouth, eyes blazing.",
+  "carry": "Urn held against left hip under his cloak",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "wave",
+    "touches": "spirit",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "pouring grain or sand",
+   "work loud": "soft",
+   "work beside": "embers ticking",
+   "leisure": "wood creaking"
+  }
+ }
+]

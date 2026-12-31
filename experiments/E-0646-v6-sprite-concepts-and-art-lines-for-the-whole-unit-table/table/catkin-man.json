@@ -10906,5 +10906,652 @@
    "swing": "left",
    "grip": "right hand"
   }
+ },
+ {
+  "id": "animal-companion-5",
+  "concept": {
+   "idle": "lets the swan tug his scarf, smiling skyward",
+   "sad": "buries his face beneath the swan's black wing",
+   "leisure": "blows dandelion fluff off the swan's bill",
+   "rest": "naps mid-bite, bun halfway to his mouth",
+   "talk": "loses his sentence, finger following a cloud",
+   "angry": "puffs his cheeks while the swan hisses",
+   "surprised": "clutches his unravelling jumper, yarn round the swan",
+   "celebrate": "flaps his arms, honking along with the swan",
+   "work": "ladles shrine water over the swan's bowed head",
+   "walk": "scarf in the swan's bill, arms dangling loose",
+   "blow": "swings the swan round by scarf, bill first"
+  },
+  "art": {
+   "who": "Catkin man, house cat, chubby and round-cheeked, cinnamon-and-white fur, tousled hair, fluffy white-tipped tail, long yellow scarf, large black swan with red bill",
+   "idle": "He lets his black swan tug him along by the scarf, smiling dreamily at the sky.",
+   "sad": "He kneels and buries his face beneath the swan's black wing, shoulders drooping.",
+   "leisure": "He crouches and softly blows dandelion fluff off the swan's bill, cheeks round, delighted.",
+   "rest": "He dozes sitting against his swan, a bitten bun halfway to his open mouth.",
+   "talk": "He loses his sentence, one finger drifting up after a passing cloud, smiling absently.",
+   "angry": "He puffs out his cheeks, fists balled, while the swan hisses with spread wings.",
+   "surprised": "He clutches his unravelling jumper with a startled \"oh\", its yarn tangled round the flapping swan.",
+   "torn": "jumper unravelled up to the ribs and off one shoulder, breeches ripped at the thighs",
+   "celebrate": "He flaps both arms like wings, honking happily at the sky beside his honking swan.",
+   "a": "He lifts a full ladle high above the swan's bowed head beside a small stone basin, smiling.",
+   "b": "He tips the ladle low over the swan's bowed head beside a small stone basin, water streaming, smiling.",
+   "other": "",
+   "windup": "He leans far back to the left, both hands hauling the swan up behind him by the scarf.",
+   "attack": "He swings the swan far out to the right on the taut scarf, bill first, beaming.",
+   "carry": "Scarf end in the leading swan's bill",
+   "swing": "both",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "flap",
+    "blow": "stab",
+    "touches": "bone",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "pouring water",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "athletics-6",
+  "concept": {
+   "idle": "offers a heart-shaped cobblestone on one open palm",
+   "sad": "hugs his heart-shaped cobblestone, lip trembling",
+   "leisure": "plucks a daisy's petals, hoping for love",
+   "rest": "sleeps hugging his rammer, lips puckered for kissing",
+   "talk": "murmurs sweetly, kissing the back of your unseen hand",
+   "angry": "cracks a cobblestone between his two bare palms",
+   "surprised": "holds his neckerchief over torn breeches, winking weakly",
+   "celebrate": "dips his rammer backward for a tango kiss",
+   "work": "lifts the rammer high, thumps one cobblestone flat",
+   "walk": "rammer on left shoulder, rose twirling in right hand",
+   "blow": "swings the rammer sideways like a croquet mallet"
+  },
+  "art": {
+   "who": "Catkin white tiger man, big and heavy with a round belly, black-striped creamy fur, slicked-back black hair, orchid shirt with a heart-shaped chest window",
+   "idle": "He offers a heart-shaped cobblestone on one open palm, with a slow, tender smile.",
+   "sad": "He hugs his heart-shaped cobblestone tightly to his chest, lip trembling, heartbroken.",
+   "leisure": "He plucks the petals off a daisy one by one, dreamily hoping for love.",
+   "rest": "He sits asleep on stacked cobblestones, hugging his upright rammer, lips puckered for a kiss.",
+   "talk": "He bows low, one hand on his heart, kissing the air above his outstretched palm.",
+   "angry": "He cracks a cobblestone in two between his bare palms, glowering like a wounded lover.",
+   "surprised": "He holds his neckerchief over his torn breeches like a tiny apron, winking weakly.",
+   "torn": "the shirt in strips off one shoulder, the breeches ripped open along both thighs",
+   "celebrate": "He dips his rammer backward over one arm like a tango partner, about to kiss it.",
+   "a": "He lifts the upright rammer high with both hands above one raised cobblestone, smiling proudly.",
+   "b": "He thumps the upright rammer down onto the one cobblestone with both hands, bending low, smiling proudly.",
+   "other": "",
+   "windup": "He twists far back to the left, the rammer raised high behind him in both hands, smouldering.",
+   "attack": "He swings the rammer sideways far to the right like a croquet mallet, grinning.",
+   "carry": "Rammer on left shoulder, rose in right hand",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "stone set down hard",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dark-5",
+  "concept": {
+   "idle": "tips his hat, shadow whip curling behind him",
+   "sad": "gazes into a stranger's locket, hat pressed to chest",
+   "leisure": "feeds a sugar lump to a stray foal",
+   "rest": "dozes in a hammock knotted from his shadow whip",
+   "talk": "dangles a stolen necklace, asking whose it is",
+   "angry": "wrings the whip's grip, shadow boiling around his boots",
+   "surprised": "drops an armful of loot, coat ripped open",
+   "celebrate": "swings his hat round on the whip's tip",
+   "work": "whips a floating crystal, shadow coiling inside it",
+   "walk": "coiled whip in left hand, right hand pocketing something",
+   "blow": "snares a wrist with the whip, knees the belly"
+  },
+  "art": {
+   "who": "Catkin man, puma, athletic and narrow-waisted, grey-tan fur, dark-tipped tail, tied-back chestnut hair, three-cornered hat with lime feather, smoky shadow whip",
+   "idle": "He tips his hat with a crooked smile, the shadow whip curling lazily up behind him.",
+   "sad": "He gazes into a stranger's open locket, hat pressed to his chest, full of guilt.",
+   "leisure": "He bends to feed a sugar lump to a small stray pony, smiling warmly.",
+   "rest": "He dozes sitting in a hanging loop knotted from his shadow whip, hat over his eyes.",
+   "talk": "He dangles a stolen necklace from one finger, asking whose it is with a guilty grin.",
+   "angry": "He wrings the whip's grip in both fists, fang bared, shadow boiling around his boots.",
+   "surprised": "He drops an armful of stolen jewels, coat ripped open, caught red-handed with ears flat.",
+   "torn": "riding coat ripped open to the waist, one sleeve gone, breeches slashed at the thighs",
+   "celebrate": "He swings his hat round high overhead on the whip's tip, laughing.",
+   "a": "He draws the shadow whip back high over his shoulder, eyeing a small floating crystal.",
+   "b": "He cracks the shadow whip forward around the small floating crystal, shadow coiling inside it.",
+   "other": "",
+   "windup": "He coils away to the left, shadow whip drawn back high in his right hand, eyes narrowed.",
+   "attack": "He yanks the taut shadow whip in and drives his knee hard to the right, fang bared.",
+   "carry": "Coiled whip in left hand, right hand pocketing",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "whip crack",
+   "work loud": "normal",
+   "work beside": "low magic hum",
+   "leisure": "horses"
+  }
+ },
+ {
+  "id": "doctor-6",
+  "concept": {
+   "idle": "rubs a nettle bundle against his flushed cheek",
+   "sad": "lets a wilted nettle droop over his nose",
+   "leisure": "nibbles a fiery red pepper, toes curling",
+   "rest": "snores face down, nettles laid across his back",
+   "talk": "offers a salve-dipped finger, pointing at himself",
+   "angry": "slams the lid on, hugging his jar away",
+   "surprised": "tumbles into his own nettles, apron shredded, moaning blissfully",
+   "celebrate": "flings nettles overhead, dancing beneath the stinging shower",
+   "work": "slaps nettles down a grown patient's stiff back",
+   "walk": "salve jar under one arm, nettles over shoulder",
+   "blow": "claps two salve-smeared paws over both their ears"
+  },
+  "art": {
+   "who": "Catkin man, white tiger, huge and burly with a barrel chest, black-striped white fur, ringed tail, short pink healer's apron, green nettle bundles",
+   "idle": "He rubs a nettle bundle against his flushed cheek, eyes half closed in bliss.",
+   "sad": "He sits slumped with one wilted nettle drooping over his nose, ears low, pouting.",
+   "leisure": "He nibbles a fiery red pepper, toes curling, flushed and delighted.",
+   "rest": "He snores face down, draped over a low barrel, nettles laid across his broad back.",
+   "talk": "He holds out a finger dipped in red salve and points eagerly at himself.",
+   "angry": "He slams the lid on his salve jar and hugs it away, pouting with bared fangs.",
+   "surprised": "He tumbles backward into his own nettles, apron shredded, gasping with delight.",
+   "torn": "apron shredded to a few strips, waist cinch burst open, breeches ragged at the thighs",
+   "celebrate": "He flings nettles overhead and dances on one foot beneath the stinging shower, overjoyed.",
+   "a": "He raises a nettle bundle high above the back of a patient slumped over a stool, smiling eagerly.",
+   "b": "He slaps the nettle bundle down on the back of the patient, who arches up off the stool.",
+   "other": "patient",
+   "windup": "He rears back to the left, both salve-smeared paws flung wide open, grinning.",
+   "attack": "He lunges far to the right, clapping both salve-smeared paws together at arm's length, grinning.",
+   "carry": "Salve jar under left arm, nettles over right shoulder",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "slap",
+    "touches": "flesh",
+    "along": [
+     "slime"
+    ],
+    "loud": "normal"
+   },
+   "work": "leaves rustling",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "fae-5",
+  "concept": {
+   "idle": "holds one glowing poppy upright like a watch-candle",
+   "sad": "watches silver petals drop off one bare stem",
+   "leisure": "plays solitary cat's cradle with a bootlace",
+   "rest": "sits against his pack, forcing one eye open",
+   "talk": "points two fingers at his own sleepless eyes",
+   "angry": "slams his visorless helmet on, jaw locked",
+   "surprised": "shields his face, breastplate bursting into loose petals",
+   "celebrate": "finally unclenches his jaw, breathing out, shoulders dropping",
+   "work": "shaves a wooden poppy charm with a small knife",
+   "walk": "carries poppies over one shoulder like a pike",
+   "blow": "thrashes a poppy bundle across a face, pollen bursting"
+  },
+  "art": {
+   "who": "Catkin puma man, athletic and muscular, plain ash-tawny fur, no head hair, weathered green half-plate with silver poppies growing from its dents, thick dark-tipped tail",
+   "idle": "He holds one long glowing poppy upright before him like a candle, keeping a tired watch.",
+   "sad": "He watches the last silver petals drop off one bare poppy stem, head bowed.",
+   "leisure": "He plays cat's cradle alone with a bootlace, frowning at the web between his hands.",
+   "rest": "He sits slumped against his pack, holding one sleepy eye open with two fingers.",
+   "talk": "He leans in and points two fingers at his own sleepless eyes, grimly warning.",
+   "angry": "He slams an open-faced helmet onto his head with both hands, jaw locked.",
+   "surprised": "He shields his face with both arms as his breastplate bursts into loose silver petals.",
+   "torn": "the breastplate burst open over chest and belly, one padded sleeve ripped away",
+   "celebrate": "He tips his face to the sky, arms hanging loose, breathing out with a relieved smile.",
+   "a": "He sets a small knife at the top of a wooden poppy, elbow high, calm and grim.",
+   "b": "He pushes the small knife down the wooden poppy, a long shaving curling off, calm and grim.",
+   "other": "",
+   "windup": "He coils back to the left, a bundle of glowing poppies raised high behind him, jaw tight.",
+   "attack": "He thrashes the bundle of glowing poppies far out to the right, silver pollen bursting from it.",
+   "carry": "Long glowing poppies over the right shoulder",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "slap",
+    "touches": "leaves",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "whittling wood",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "fire-5",
+  "concept": {
+   "idle": "catches one flame petal on his writing brush",
+   "sad": "reaches out, then withdraws his burning hand",
+   "leisure": "folds a paper crane, sleeves pinned neatly back",
+   "rest": "sips tea kneeling, eyelids drooping, back still straight",
+   "talk": "raises one halting palm, face turned politely aside",
+   "angry": "snaps his writing brush in two, petals flaring white",
+   "surprised": "snatches his burning robe shut, hair ribbon snapping loose",
+   "celebrate": "hides a smile behind his sleeve, petals swirling high",
+   "work": "brushes a glowing sign onto a paper lantern",
+   "walk": "brush upright in right hand, left hand behind back",
+   "blow": "flicks his sleeve, hurling a blazing petal storm"
+  },
+  "art": {
+   "who": "An athletic tiger catkin man with pale copper-orange striped fur, long wine-black hair tied low, an ink-teal silk robe and a broad amber sash",
+   "idle": "He catches one falling flame petal on the tip of his writing brush, cool and still.",
+   "sad": "He draws his burning hand back against his chest, still gazing longingly off to the right.",
+   "leisure": "He kneels upright, folding a small paper crane with great care, his sleeves pinned back.",
+   "rest": "He kneels with a perfectly straight back, sipping tea, his eyelids drooping with sleep.",
+   "talk": "He stands very straight, raising one halting palm to somebody, his face turned politely aside.",
+   "angry": "He snaps his writing brush in two with both hands, icy, flame petals flaring white around him.",
+   "surprised": "He snatches his burning robe shut over his chest, shocked, his long hair flying loose.",
+   "torn": "robe burnt off one shoulder, one sleeve gone, skirt burnt open to the thigh",
+   "celebrate": "He hides a small smile behind his raised sleeve while flame petals swirl high around him.",
+   "a": "He kneels, steadying a small paper lantern, his brush raised high to begin a glowing sign, calm.",
+   "b": "He kneels, steadying the small paper lantern, his brush swept down to finish the glowing sign, calm.",
+   "other": "",
+   "windup": "He twists away to the left, right sleeve swept back high, flame petals gathering around it.",
+   "attack": "He lunges and flings his right sleeve far to the right, blazing petals storming off it.",
+   "carry": "Writing brush upright in the right hand",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "swarm",
+    "touches": "",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "wet paintbrush strokes",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "paper and pages"
+  }
+ },
+ {
+  "id": "leadership-6",
+  "concept": {
+   "idle": "beckons you closer with one gauntleted finger, glaive ready",
+   "sad": "sits among empty training helmets, chin on fists",
+   "leisure": "paints tiny faces on wooden toy soldiers",
+   "rest": "sleeps smiling, fists still boxing in his dream",
+   "talk": "leans down on his glaive, politely requesting a fight",
+   "angry": "grinds the glaive's butt into cracking earth, whispering",
+   "surprised": "bursts from shattering breastplate, laughing, sash clutched low",
+   "celebrate": "hugs an armful of dented helmets, purring",
+   "work": "blocks two charging recruits with his glaive's shaft",
+   "walk": "glaive on right shoulder, dented helmets in left",
+   "blow": "sweeps the glaive in one huge waist-high circle"
+  },
+  "art": {
+   "who": "A towering, massively muscled tiger catkin man with blood-orange striped fur, a wild black topknot, bone-yellow full plate and a hot-magenta sash",
+   "idle": "He beckons you closer with one gauntleted finger, glaive ready, smiling slowly and hungrily.",
+   "sad": "He sits hunched among a few empty training helmets, chin on both fists, lonely.",
+   "leisure": "He sits bent over a tiny wooden toy soldier, painting its face with great tenderness.",
+   "rest": "He sleeps slumped on a low stool, smiling, both fists still boxing in his dream.",
+   "talk": "He leans down on his upright glaive, one open hand politely inviting somebody to fight.",
+   "angry": "He grinds the butt of his upright glaive into the cracking earth, whispering through bared fangs.",
+   "surprised": "He bursts out of his shattering breastplate, laughing with delight, one hand clutching his sash low.",
+   "torn": "breastplate shattered off chest and belly, one shoulder plate gone, thigh plates split",
+   "celebrate": "He hugs a big armful of dented helmets to his chest, purring with closed eyes.",
+   "a": "He leans back, blocking two grown recruits with his level glaive shaft as they charge into it, grinning.",
+   "b": "He shoves the level glaive shaft forward, grinning, and the two grown recruits topple over backwards.",
+   "other": "two grown recruits",
+   "windup": "He coils far to the left, glaive drawn back high in both hands, eyes burning.",
+   "attack": "He sweeps the glaive waist-high to the right at full reach, smiling with bared fangs.",
+   "carry": "Glaive on right shoulder, dented helmets in left",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "dull thump on a body",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "magic-unorthodox-5",
+  "concept": {
+   "idle": "dangles silver shears from one finger, thread drifting",
+   "sad": "ties a thread to nobody, holding its end",
+   "leisure": "embroiders a tiny skull on a handkerchief",
+   "rest": "slumps over a boulder like discarded laundry",
+   "talk": "measures out a short thread between two hands",
+   "angry": "slowly pulls his shawl's hem apart, thread by thread",
+   "surprised": "looks down, unimpressed, at his gown's smoking, gaping hole",
+   "celebrate": "twirls one finger, giving a single flat cheer",
+   "work": "draws glowing thread from a crystal, winds the spool",
+   "walk": "trails one long thread behind, shears at hip",
+   "blow": "loops threads wide, then yanks them brutally tight"
+  },
+  "art": {
+   "who": "Catkin tiger man, athletic and muscular, charcoal fur with pale silver stripes, long silver-white hair over one eye, long periwinkle gown, silver-ringed tail",
+   "idle": "He dangles silver shears from one finger while a glowing thread drifts round him, bored.",
+   "sad": "He holds up the loose end of a glowing thread tied to nobody, quietly lonely.",
+   "leisure": "He embroiders a tiny skull on a handkerchief, needle pulled high, dryly content.",
+   "rest": "He hangs face down over a round boulder like discarded laundry, arms and tail dangling.",
+   "talk": "He measures out a very short glowing thread between his two hands, matter-of-fact.",
+   "angry": "He slowly pulls his shawl's hem apart, one long thread stretched taut, with a weary sneer.",
+   "surprised": "He holds his gown open and looks down at its huge smoking hole, unimpressed.",
+   "torn": "the gown burnt wide open over chest and belly, one long sleeve torn off",
+   "celebrate": "He twirls one raised finger in the air, giving a flat, bored little cheer.",
+   "a": "He pulls a glowing thread high out of a small crystal, spool in his other hand, bored.",
+   "b": "He winds the glowing thread down onto the spool, bent over the small crystal, bored.",
+   "other": "",
+   "windup": "He leans far back to the left, whirling wide loops of glowing thread overhead with both hands.",
+   "attack": "He lunges far to the right, yanking the loops of glowing thread brutally tight with both hands.",
+   "carry": "One long glowing thread trailing from the right hand",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "wrap",
+    "touches": "rope",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "thread winding on a spool",
+   "work loud": "soft",
+   "work beside": "low magic hum",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-5",
+  "concept": {
+   "idle": "polishes his long claw on his lilac jabot",
+   "sad": "sits on his closed rulebook, spotted tail drooping",
+   "leisure": "corrects a cheap novel's margins with red ink",
+   "rest": "soaks his overworked claw in a teacup",
+   "talk": "ticks off your mistakes along his spotted tail",
+   "angry": "covers his eyes, groaning at such dreadful footwork",
+   "surprised": "gapes at his rulebook, waistcoat and breeches slashed open",
+   "celebrate": "pats himself on the back, bowing to all sides",
+   "work": "tilts a pilloried thrall's chin up, wags his claw",
+   "walk": "hands clasped behind back, rulebook tucked under arm",
+   "blow": "hooks a collar with one claw, flips them over"
+  },
+  "art": {
+   "who": "A towering, muscular snow leopard catkin man with silver rosetted fur, dark spectacle-like eye rings, a moss-gold waistcoat, lilac jabot and very long thick tail",
+   "idle": "He polishes his long forefinger claw on his lilac jabot, one brow raised, very smug.",
+   "sad": "He sits slumped on his big closed rulebook, silent, his long spotted tail drooping.",
+   "leisure": "He sits with a cheap novel, gleefully correcting its margins with a pen and red ink.",
+   "rest": "He slouches on a stool, blissfully soaking his one long claw in a tiny teacup.",
+   "talk": "He holds up his long spotted tail and counts off somebody's mistakes along it, lecturing smugly.",
+   "angry": "He covers his eyes with one hand, head thrown back, groaning at such dreadful footwork.",
+   "surprised": "He gapes at his open rulebook, speechless, fur on end, his clothes slashed open.",
+   "torn": "waistcoat slashed open down the chest, one sleeve gone, breeches ripped along both thighs",
+   "celebrate": "He takes a deep bow and pats himself on the back, gloating with closed eyes.",
+   "a": "He tilts up the chin of a grown thrall in a small pillory, his long claw raised high, lecturing.",
+   "b": "He holds up the grown thrall's chin and wags his claw down at the nose; the pilloried thrall squirms.",
+   "other": "grown thrall",
+   "windup": "He coils back to the left, right hand drawn high, one long claw hooked, smirking.",
+   "attack": "He lunges far to the right, hooking his one long claw through the air, triumphantly smug.",
+   "carry": "Rulebook under left arm, hands clasped behind back",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "claw",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "spirit-nature-5",
+  "concept": {
+   "idle": "clamps the parrot's beak shut, smothering a laugh",
+   "sad": "wears the drooping parrot like a wet hat",
+   "leisure": "blows a duck call, parrot quacking back",
+   "rest": "sleeps under the parrot's spread wing, both snoring",
+   "talk": "mouths words behind his paw, parrot speaking them",
+   "angry": "stamps, parrot shouting his insults for him",
+   "surprised": "leaps into the parrot's claws, hide suit split open",
+   "celebrate": "rolls on his back, kicking, wheezing with laughter",
+   "work": "threads a bright parrot feather onto a wooden charm",
+   "walk": "paws behind his head, parrot riding one shoulder",
+   "blow": "taps their far shoulder, then kicks their rump"
+  },
+  "art": {
+   "who": "A thin, wiry black-and-white tuxedo catkin man with a white forelock, a half blue, half yellow hide suit and a big glowing parrot spirit",
+   "idle": "He clamps the glowing parrot's beak shut with one paw, smothering his own laugh with the other.",
+   "sad": "He stands slumped, the glowing parrot lying limp over his head, its wings drooping past his ears.",
+   "leisure": "He sits blowing a duck call with puffed cheeks while the glowing parrot quacks back at him.",
+   "rest": "He sleeps sitting, knees up, under the spread wing of his glowing parrot, both snoring open-mouthed.",
+   "talk": "He mouths words slyly behind one paw while the glowing parrot on his shoulder squawks them out.",
+   "angry": "He stamps his foot, arms folded, while the glowing parrot on his head screams with spread wings.",
+   "surprised": "He leaps up into the claws of his flapping glowing parrot and dangles there, wide-eyed.",
+   "torn": "hide suit split open down the chest, one leg ripped away to the thigh",
+   "celebrate": "He rolls on his back, both legs kicking high, holding his belly and crying with laughter.",
+   "a": "He kneels, a wooden charm in his left paw, poking a corded bright feather into it, tongue out.",
+   "b": "He kneels, the wooden charm in his left paw, pulling the feather's cord through high overhead, pleased.",
+   "other": "",
+   "windup": "He leans far back on one leg, kicking paw cocked, parrot raised high on his right hand.",
+   "attack": "He kicks far out to the right, laughing, the parrot diving forward off his right hand.",
+   "carry": "Glowing parrot on left shoulder, paws behind head",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "flap",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "thread pulled through cloth",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "parrot"
+  }
+ },
+ {
+  "id": "throwing-5",
+  "concept": {
+   "idle": "raises a glowing hammer to his brow in blessing",
+   "sad": "kneels over a hammer whose glow has died",
+   "leisure": "sings from a tiny hymnal, one hand conducting",
+   "rest": "breaks a loaf, murmuring grace with eyes closed",
+   "talk": "holds out a hammer, bidding you swear on it",
+   "angry": "roars a sermon, pounding hammer into open palm",
+   "surprised": "flies backward, tabard and mail torn, clutching one hammer",
+   "celebrate": "lifts both arms to heaven, happy tears streaming",
+   "work": "bounces a hammer off the watchtower's alarm bell",
+   "walk": "hammer in each fist, swinging like church censers",
+   "blow": "spins once and hurls a hammer overarm"
+  },
+  "art": {
+   "who": "Catkin man, lion, towering and very broad-shouldered, golden fur, dark-brown braided mane, tufted tail, silver mail with violet star tabard, short glowing hammers",
+   "idle": "He raises a glowing hammer to his brow in blessing, eyes closed, serene.",
+   "sad": "He kneels with bowed head over a hammer whose glow has died, cradling it in both hands.",
+   "leisure": "He sings from a tiny hymnal, chin high, one hand conducting grandly.",
+   "rest": "He sits cross-legged breaking a loaf in both hands, murmuring grace with eyes closed.",
+   "talk": "He holds out a glowing hammer flat on both palms, solemnly asking for an oath.",
+   "angry": "He roars a sermon, fangs bared, pounding a hammer into his open palm.",
+   "surprised": "He flies backward off his feet, braids whipping, clutching one hammer, stunned in mid-prayer.",
+   "torn": "tabard ripped to ribbons, mail burst open across the chest, one sleeve torn away",
+   "celebrate": "He lifts both arms and his glowing hammer to heaven, happy tears streaming.",
+   "a": "He draws a hammer back high behind his shoulder beside a small alarm bell on a post, resolute.",
+   "b": "He slams the hammer against the small alarm bell on its post, tilting it, resolute.",
+   "other": "",
+   "windup": "He twists away to the left in mid-spin, glowing hammer high behind his head, praying aloud.",
+   "attack": "He hurls himself to the right, the glowing hammer just leaving his outstretched hand, eyes burning.",
+   "carry": "A glowing hammer hanging from each fist",
+   "swing": "both",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "great bell or gong",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "two-handed-graceful-5",
+  "concept": {
+   "idle": "raises a paw to volunteer, dao on shoulder",
+   "sad": "hugs his own thick tail, blinking big wet eyes",
+   "leisure": "balances a butterfly on his pink nose, cross-eyed",
+   "rest": "gulps from a bucket, water down his chest",
+   "talk": "nods eagerly, already rolling up his wrist wraps",
+   "angry": "tries to growl, nose scrunched, fists balled",
+   "surprised": "spins like a top, tabard slashed, trousers in ribbons",
+   "celebrate": "spins his dao overhead like a festival ribbon",
+   "work": "scrubs a pilloried grown thrall's face with soapsuds",
+   "walk": "dao across both shoulders, wrists draped over it",
+   "blow": "whirls the dao in a wide, waist-high crescent"
+  },
+  "art": {
+   "who": "A towering, hugely muscled tiger catkin man with strawberry-gold striped fur, big sky-blue eyes, a narrow coral tabard and loose turquoise trousers",
+   "idle": "He stretches one paw high to volunteer, dao on his shoulder, beaming with perked ears.",
+   "sad": "He sits hugging his own thick tail to his chest, blinking big wet eyes.",
+   "leisure": "He sits very still, cross-eyed with delight at the butterfly on the tip of his nose.",
+   "rest": "He sits back and gulps from a raised bucket, water running happily down his chest.",
+   "talk": "He leans forward, nodding eagerly at somebody, already rolling up his wrist wraps to help.",
+   "angry": "He tries hard to growl, nose scrunched, both fists balled, tail puffed up thick.",
+   "surprised": "He spins round on one paw, arms flung wide, dizzy and wide-eyed, his clothes flying in ribbons.",
+   "torn": "tabard slashed to one hanging strip, trousers in ribbons up to the thighs",
+   "celebrate": "He dances on one paw, whirling his dao overhead with both hands, laughing out loud.",
+   "a": "He lifts a dripping soapy brush high, beaming, while the grown thrall in a small pillory shrinks back.",
+   "b": "He scrubs the grown thrall's face with the soapy brush, beaming, while the thrall kicks in the small pillory.",
+   "other": "grown thrall",
+   "windup": "He coils round to the left, dao drawn back high in both hands, grinning with excitement.",
+   "attack": "He whirls the dao waist-high to the right with both hands at full stretch, beaming.",
+   "carry": "Dao across both shoulders, wrists draped over it",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wet scrubbing",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "weapon-and-shield-5",
+  "concept": {
+   "idle": "winks over the rim of his targe",
+   "sad": "traces a heart on his targe, ears drooping",
+   "leisure": "practises winks in a tiny hand mirror",
+   "rest": "fans himself with his targe, one boot off",
+   "talk": "twirls a doublet lace round one finger, murmuring",
+   "angry": "turns up his nose, arms folded, ears flat",
+   "surprised": "hides torn breeches behind his targe, blushing to the ears",
+   "celebrate": "spins on his targe like a top, boots up",
+   "work": "powders a pilloried man's nose, then blows a kiss",
+   "walk": "targe slung on his back, broadsword twirling loosely",
+   "blow": "blows a kiss, then punches with the brass basket-hilt"
+  },
+  "art": {
+   "who": "Catkin black cat man, athletic and muscular, silky black fur, golden-green eyes, open cherry-red satin doublet, tight pale-pink breeches, tall red boots, long sleek tail",
+   "idle": "He winks over the rim of his raised round targe, blushing, tail curled playfully.",
+   "sad": "He traces a heart on his round targe with one finger, ears drooping.",
+   "leisure": "He practises a bold wink in a tiny hand mirror, one hand on his hip.",
+   "rest": "He slouches on a low stool, one boot off, fanning himself with his round targe.",
+   "talk": "He leans in, twirling a doublet lace round one finger, murmuring with a flirty half-smile.",
+   "angry": "He turns up his nose, arms folded, ears flat, in a wounded huff.",
+   "surprised": "He hides his torn breeches behind his round targe, knees together, blushing to the ears.",
+   "torn": "the doublet split off one shoulder, the breeches ripped open down both thighs",
+   "celebrate": "He sits spinning on his round targe like a top, boots kicked high, laughing.",
+   "a": "He dabs a powder puff on the pilloried man's nose, smiling, while the pilloried man cringes.",
+   "b": "He draws the powder puff back and blows a kiss, while the pilloried man recoils, kicking.",
+   "other": "pilloried man",
+   "windup": "He coils back to the left, broadsword upright behind him, blowing a kiss with his free hand.",
+   "attack": "He lunges far to the right, punching with the brass basket-hilt of his broadsword, winking.",
+   "carry": "Broadsword in right hand, targe on the back",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
  }
 ]

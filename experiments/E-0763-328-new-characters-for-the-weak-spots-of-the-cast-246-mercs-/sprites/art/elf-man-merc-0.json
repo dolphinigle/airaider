@@ -1,0 +1,174 @@
+[
+ {
+  "id": "elf-man/spirit-nature-5",
+  "who": "Elf man, towering and hugely muscled, damp moss-green hair, pointed ears, vine harness on a bare scarred chest, stout glowing porcupine spirit",
+  "idle": "He hugs his bristling porcupine spirit tight against his chest, smiling in flushed bliss.",
+  "sad": "He kneels with open arms behind his porcupine, which sulkily turns its back on him.",
+  "leisure": "He sits cross-legged, eyes closed in delight, while the porcupine on his shoulders combs his hair.",
+  "rest": "He kneels slumped over his porcupine, fast asleep, his cheek pillowed on its quills, smiling.",
+  "talk": "He pats his scarred chest and leans forward eagerly, inviting a punch.",
+  "angry": "He wrenches the vines across his chest tight with both fists, glaring coldly.",
+  "surprised": "He folds forward round a blow to the belly, hide wrap ripped, gasping in delight.",
+  "torn": "the hide wrap ripped up one thigh, chest vines snapped and dangling",
+  "celebrate": "He tosses the porcupine high overhead and bares his chest to catch it, laughing.",
+  "a": "He kneels at a small stone, a long quill raised high over a wooden charm.",
+  "b": "He kneels at the small stone, pressing the long quill down into the wooden charm.",
+  "other": "",
+  "windup": "He leans far back to the left, arms flung wide, the porcupine bristling on his chest.",
+  "attack": "He lunges to the right and slams both arms shut in a crushing, quill-bristling bear hug.",
+  "carry": "Porcupine spirit slung across both shoulders, held by both hands",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "thump",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "scraping wood or leather",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/leadership-6",
+  "who": "Elf man, slender and youthful adult, thick wavy honey-brown hair, pointed ears, short raspberry jacket, shallow wooden tray of raspberry and sky-blue ribbon cockades",
+  "idle": "He holds out a ribbon cockade above his tray, smiling with breathless, shining eyes.",
+  "sad": "He salutes stiffly, the tray hugged to his chest, his eyes brimming with tears.",
+  "leisure": "He sits hugging his knees, sighing dreamily over a small portrait in an open locket.",
+  "rest": "He sits slumped over his tray, asleep with his cheek on a pile of cockades, smiling.",
+  "talk": "He lunges like a swordsman, thrusting a long ribbon as his blade, breathless with admiration.",
+  "angry": "He snatches a cockade back against his chest, cheeks puffed, glaring in outrage.",
+  "surprised": "He ducks behind his raised tray, jacket bursting at the seams, cockades flying, wide-eyed.",
+  "torn": "jacket seams split open at shoulder and side, one trouser leg ripped",
+  "celebrate": "He leaps high with a cockade between his teeth, both fists in the air, overjoyed.",
+  "a": "He draws a cockade back in his hand, beaming at the volunteer, who stands stiffly to attention.",
+  "b": "He presses the cockade onto the chest of the volunteer, who swells up proudly, chin high.",
+  "other": "adult volunteer",
+  "windup": "He twists far to the left, the ribbon tray drawn back high in both hands, determined.",
+  "attack": "He swings the tray edge-on to the right at full stretch, ribbons flying everywhere.",
+  "carry": "Ribbon tray held before him in both hands",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/doctor-6",
+  "who": "Older elf man, solid and broad, huge curled steel-grey moustache, swept-back grey hair, pointed ears, gilded cuirass, blue sash of medals, gilded medicine chest",
+  "idle": "He buffs the medals on his sash with a loose bandage end, beaming proudly.",
+  "sad": "He kneels at his open medicine chest, laying his medals away inside, moustache drooping.",
+  "leisure": "He crouches over his closed medicine chest, staging a battle with little cork soldiers, thrilled.",
+  "rest": "He sits snoring against his medicine chest, his moustache tied up in a bandage.",
+  "talk": "He gallops on an imaginary horse, brandishing a bandage roll like a sabre, gloriously proud.",
+  "angry": "He raps his gilded cuirass with his knuckles, chest puffed out, huffing with indignation.",
+  "surprised": "He cowers behind the open lid of his medicine chest, shirt in tatters, peeking out.",
+  "torn": "shirt sleeves in tatters, sash ripped through, breeches torn at one thigh",
+  "celebrate": "He poses like a hero's statue, one boot on his medicine chest, bandage roll held high.",
+  "a": "He dabs the seated soldier's brow with a cloth, tweezers raised high like a sabre; the soldier leans back.",
+  "b": "He dabs the seated soldier's brow, tweezers thrust forward like a sabre; the soldier rocks with laughter.",
+  "other": "wounded soldier",
+  "windup": "He leans away to the left, whirling a long bandage lasso high overhead, eyes squeezed shut.",
+  "attack": "He flings the bandage lasso out to the right at full stretch, eyes still squeezed shut.",
+  "carry": "Medicine chest under left arm, right hand twirling moustache",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "wrap",
+    "touches": "cloth",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/ranged-unorthodox-5",
+  "who": "Older elf man, solid and strong, long wavy greying blond hair, trimmed beard, peacock-cyan brocade coat with pink fur collar, gold chains, jewelled sling, fat purse",
+  "idle": "He lazily swings his jewelled sling, gold coins glittering between his fingers, smiling warmly.",
+  "sad": "He sits with one boot off, dropping his last gold coin into it, crestfallen.",
+  "leisure": "He sits pushing a gold coin into a fresh bread roll, grinning like a prankster.",
+  "rest": "He sits slumped over his fat purse, hugging it like a pillow, snoring happily.",
+  "talk": "He pats his fat purse and grandly waves a long bill away, smiling warmly.",
+  "angry": "He snaps the gold chain round his neck in one fist, scowling like thunder.",
+  "surprised": "He staggers back, gold chains bursting, clutching his fat purse in front of his hips, startled.",
+  "torn": "brocade coat split at shoulder and hem, breeches ripped along one thigh",
+  "celebrate": "He hoists a towering platter of roast goose overhead in both hands, roaring with joy.",
+  "a": "He leans back behind a low tower parapet, a fistful of gold coins raised high, merry.",
+  "b": "He leans out over the low tower parapet, tossing the gold coins down with an open hand.",
+  "other": "",
+  "windup": "He coils back to the left, whirling the coin-filled jewelled sling high behind him, grinning.",
+  "attack": "He whips the jewelled sling out to the right, blasting a burst of gold coins, laughing.",
+  "carry": "Sling over right shoulder, purse dangling from left finger",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "swarm",
+    "touches": "coins",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "small things scatter on the floor",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/blood-5",
+  "who": "Elf man, heavy and muscular with a round bare belly, rough dark wine-red hair, stubble, pointed ears, long sleeveless bilberry coat, floating glowing crimson jaws",
+  "idle": "He gnaws a huge ham bone, glaring sideways at the crimson jaws begging beside him.",
+  "sad": "He hunches over, hiding a crust of bread inside his sash, his eyes haunted.",
+  "leisure": "He squats and toasts cheese on a long fork over his glowing crimson jaws, greedily content.",
+  "rest": "He sleeps sitting inside his dim, wide-open crimson jaws, clutching a ham bone like a doll.",
+  "talk": "He grudgingly holds out half a pie, hugging the other half close, frowning.",
+  "angry": "He hunches over his full plate, teeth bared, the crimson jaws snarling above him.",
+  "surprised": "He stumbles back in shredded clothes, clutching a rescued loaf to his belly, eyes wide.",
+  "torn": "coat shredded to ribbons at the hem, trousers ripped open at both thighs",
+  "celebrate": "He throws a whole roast chicken up to his gaping crimson jaws, grinning with a full mouth.",
+  "a": "He stirs a small bubbling cauldron with a ham bone, leaning back and pulling it towards him.",
+  "b": "He stirs the small bubbling cauldron with the ham bone, leaning in and pushing it away.",
+  "other": "",
+  "windup": "He rears back to the left, hands spread wide apart, the crimson jaws gaping above him.",
+  "attack": "He lunges to the right and claps his hands shut, the crimson jaws chomping down ahead.",
+  "carry": "Ham bone on right shoulder, left hand guarding pocket",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "bite",
+    "touches": "",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "stirring liquid",
+   "work loud": "normal",
+   "work beside": "pot boiling",
+   "leisure": "frying and sizzling"
+  }
+ }
+]

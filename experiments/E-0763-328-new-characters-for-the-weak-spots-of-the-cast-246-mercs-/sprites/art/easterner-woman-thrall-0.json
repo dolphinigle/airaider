@@ -1,0 +1,70 @@
+[
+ {
+  "id": "easterner-woman/thrall-blood-3",
+  "who": "Korean woman, curvy hourglass build, high bouncy cinnamon ponytail with a green glass hairpin, slanting pink-and-cream striped dress, big bottle-green hip bow, rawhide collar",
+  "idle": "She winks over a fan of crimson light needles held beside her cheek.",
+  "sad": "She kneels, holding up two broken ends of crimson thread that won't tie, pouting tearfully.",
+  "leisure": "She crouches and makes two little acorn dolls bow and kiss, giggling.",
+  "rest": "She sits asleep, hugging a tall rolled blanket like a sweetheart, smiling blissfully.",
+  "talk": "She leans to the right, hooking her two little fingers together, with a coaxing smile.",
+  "angry": "She pouts and scolds, one fist on her hip, jabbing a crimson needle forward.",
+  "surprised": "She spins off balance, tangled in her own crimson threads, blushing and speechless.",
+  "torn": "the skirt ripped open to one thigh, one long sleeve torn off",
+  "celebrate": "She kicks up one leg, arms linked with two small dancing straw scarecrows, laughing.",
+  "a": "She holds two little potion bottles together on a stool, pulling a threaded crimson needle up high.",
+  "b": "She holds the two little potion bottles together on the stool, pushing the threaded crimson needle down between them.",
+  "other": "",
+  "windup": "She twists far back to the left, a spray of threaded crimson needles raised high, smiling slyly.",
+  "attack": "She lunges far to the right, flinging the threaded crimson needles from her outstretched hand, winking.",
+  "carry": "Skirt hem in the left hand, needles trailing behind",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "swarm",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "thread pulled through cloth",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-woman/thrall-fae-3",
+  "who": "Chinese woman, tall and willowy, sleek swept-back blue-black hair with one white lock, faded claret naval tailcoat, gold epaulettes, ivory trousers, separate iron wrist cuffs",
+  "idle": "She inspects a neat row of green-gold jewel beetles along her raised forearm, one brow lifted.",
+  "sad": "She kneels and salutes a tiny empty leaf boat on a puddle, lips pressed tight.",
+  "leisure": "She sits on a crate, polishing a jewel beetle's shell with her coat cuff, quietly proud.",
+  "rest": "She naps bolt upright on a small barrel, arms folded, beetles holding her coat closed.",
+  "talk": "She dictates orders to the right, a jewel beetle perched on her raised fingertip, chin high.",
+  "angry": "She tears a written order in two, teeth bared, her beetles snapping into a straight rank.",
+  "surprised": "She topples backward, one arm still pointing, jaw dropped, while beetles haul her up by the collar.",
+  "torn": "the coat tails in shreds, one sleeve split open, one trouser leg ripped to the thigh",
+  "celebrate": "She conducts a looping fly-past of jewel beetles with both arms high, smiling smugly.",
+  "a": "She raises two small signal flags high above her head, beetles hovering round a small shrine lamp.",
+  "b": "She snaps the two small signal flags down to the right, beetles lighting the small shrine lamp.",
+  "other": "",
+  "windup": "She leans far back to the left, one arm raised straight up, beetles massed behind it, glaring.",
+  "attack": "She lunges and chops her arm down to the right, launching a broadside of beetles, barking the order.",
+  "carry": "Cuffed wrists clasped behind her back, beetles following",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "flap",
+    "blow": "insects",
+    "touches": "shell",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cloth snaps in the air",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

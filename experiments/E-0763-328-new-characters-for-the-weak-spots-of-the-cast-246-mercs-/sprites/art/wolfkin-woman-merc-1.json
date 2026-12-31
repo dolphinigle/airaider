@@ -1,0 +1,142 @@
+[
+ {
+  "id": "wolfkin-woman/crafting-6",
+  "who": "Wolfkin woman, tall and willowy, warm brown skin, fluffy curly strawberry-pink bob with a lemon band, upright wolf ears, bushy white-tipped tail, lemon-and-blue tabard",
+  "idle": "She hugs a fresh bundle of arrows to her chest, feathers in her hair, grinning.",
+  "sad": "She smooths one bent goose feather between her fingers, ears drooping, close to tears.",
+  "leisure": "She crouches over two racing snails, cheering the slower one on with a raised fist.",
+  "rest": "She sits barefoot beside her kicked-off shoes, gobbling a pear, flushed and out of breath.",
+  "talk": "She waves a half-feathered arrow about, chattering happily with her whole body.",
+  "angry": "She yanks at the feathers glued to her fingers, growling, tail bristling.",
+  "surprised": "She hops on one leg in shock, her torn tabard stuck fast to an arrow.",
+  "torn": "tabard ripped open down one side, one shirt sleeve and one breeches leg torn away",
+  "celebrate": "She sprints for joy, holding an arrow bundle high overhead, feathers flying behind her.",
+  "a": "She holds an arrow shaft upright, her small knife at the top of its feather, grinning.",
+  "b": "She holds the same arrow shaft upright, her small knife swept down to the bottom, white fluff bursting out.",
+  "other": "",
+  "windup": "She twists far back to the left, a tied arrow bundle raised behind her like a club, grinning.",
+  "attack": "She swings the tied arrow bundle far out to the right like a club, laughing wildly.",
+  "carry": "Arrow bundle on the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "knife slicing something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/athletics-6",
+  "who": "Wolfkin woman, tall, slender and long-necked, light olive skin, long wavy silver-lilac hair tied over one shoulder, slim wolf ears, plumed tail, ivory silk shirt",
+  "idle": "She inspects a split log at arm's length, her gilded hatchet lowered, one eyebrow raised.",
+  "sad": "She sits stroking a crooked, knotty log in her lap, full of pity.",
+  "leisure": "She kneels, placing the last cinnamon stick on a tiny perfect woodpile, holding her breath.",
+  "rest": "She sits back on a chopping block, fanning her flushed neck with a thin wood shingle.",
+  "talk": "She points out a flaw with the gilded handle of her hatchet, chin high, pained.",
+  "angry": "She kicks a small messy woodpile flat, chin high, glaring icily.",
+  "surprised": "She shrinks behind two log halves held up in front of her, scandalised, ears flat.",
+  "torn": "both silk sleeves in shreds, shirt ripped at the waist, one trouser leg torn open",
+  "celebrate": "She sets a big silk bow on top of her neat little woodpile with a proud flourish.",
+  "a": "She raises her hatchet high overhead above a short log standing on a block, frowning critically.",
+  "b": "She brings her hatchet down into the block, the short log now two perfectly even halves.",
+  "other": "",
+  "windup": "She leans far back to the left, her hatchet drawn high behind her head, coldly disdainful.",
+  "attack": "She lunges to the right and chops her hatchet straight down at full reach, teeth bared.",
+  "carry": "Hatchet in the right elbow crook, ribboned kindling bundle dangling from the left hand",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "axe into wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/roguery-6",
+  "who": "Wolfkin woman, curvy hourglass build, light olive skin, huge wild ash-brown mane to the waist, wolf ears, thick tail, pale-seafoam dance dress, long blood-red scarf",
+  "idle": "She winds her long red scarf tight around both fists, lips pressed shut, eyes burning.",
+  "sad": "She presses her wild mane flat with both hands, ears down, ashamed and near tears.",
+  "leisure": "She taps a small tambourine against her swaying hip, lost in the rhythm.",
+  "rest": "She sits slumped forward on a low stool, wringing sweat from her red scarf, exhausted.",
+  "talk": "She leans in to speak, one hand gripping her own restless wrist, tense and earnest.",
+  "angry": "She bites down on her red scarf and pulls it taut with both fists, shaking with rage.",
+  "surprised": "She spins off balance, tangled in her own long red scarf, eyes wide with shock.",
+  "torn": "dress skirt ripped to the thigh, one sleeve torn off, stockings in tatters",
+  "celebrate": "She leaps in a full split, her red scarf streaming overhead, smiling breathlessly.",
+  "a": "She arches back with her red scarf flung high overhead while a guest sits clapping on a stool.",
+  "b": "She stamps and whips her red scarf down low while the guest leaps up from the stool, arms high.",
+  "other": "female guest",
+  "windup": "She coils back to the left, both clawed hands raised high behind her head, eyes blazing.",
+  "attack": "She hurls herself to the right, raking both clawed hands down in a blind, snarling frenzy.",
+  "carry": "Red scarf over both shoulders, fingers drumming her thighs",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "claw",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "jump and land",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/spirit-unorthodox-5",
+  "who": "Wolfkin woman, curvy hourglass build, cool brown skin, dull-gold hair in a low netted knot, flat wolf ears, mustard velvet corset-jacket, withered wreaths with pale ghostly hands",
+  "idle": "She stands with a withered wreath on each forearm, pale ghostly hands drooping from them, thoroughly bored.",
+  "sad": "She wears her own funeral wreath round her neck, gazing down at its blank ribbon, forlorn.",
+  "leisure": "She bends over a tiny potted yew, trimming it with silver snips, quietly content.",
+  "rest": "She lies coffin-stiff, legs up on a small flower cart, wreath on her chest, one eye open.",
+  "talk": "She measures out a coffin's length between her two flat palms, dry and matter-of-fact.",
+  "angry": "She snaps a withered rose stem in two with both fists, staring coldly sidelong.",
+  "surprised": "She jolts upright, pale ghostly hands from her wreaths hurrying to cover her torn velvet jacket.",
+  "torn": "velvet jacket split at the waist and one shoulder, one sleeve gone, breeches ripped at the thigh",
+  "celebrate": "She taps one finger on her palm, sour-faced, while ghostly hands applaud wildly all around her.",
+  "a": "She holds a wreath high over a small gravestone, its ghostly hands reaching for two unlit candles.",
+  "b": "She bows and lays the wreath on the small gravestone, its ghostly hands lighting the two candles.",
+  "other": "",
+  "windup": "She leans far back to the left, a wreath raised high behind her head, ghostly hands spread wide.",
+  "attack": "She lunges and jams the wreath down far to the right, its ghostly hands clapping together, sour-faced.",
+  "carry": "Wreaths stacked on the right shoulder, left finger plugging one ear",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "wrap",
+    "touches": "leaves",
+    "along": [
+     "spirit"
+    ],
+    "loud": "normal"
+   },
+   "work": "leaves rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "jaws or shears snapping"
+  }
+ }
+]

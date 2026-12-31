@@ -1,0 +1,176 @@
+[
+ {
+  "id": "northerner-man/elemental-5",
+  "who": "Towering, massively muscled Nordic man, loose shoulder-length silver-ash hair, short rough beard, obsidian-green stone cuirass, one huge right shoulder plate, grey ash swirling round him",
+  "idle": "He stands with slumped shoulders, hot glowing stones slowly orbiting him, smiling faintly and tiredly.",
+  "sad": "He stands with bowed head and hanging arms while grey ash settles over him.",
+  "leisure": "He squats, cupping a tiny green fern in a handful of warm ash, quietly pleased.",
+  "rest": "He sleeps sitting against a warm, faintly smoking boulder, his head tipped back on it.",
+  "talk": "He shrugs with one palm held out, ash trickling through his fingers, dryly amused.",
+  "angry": "He bursts a glowing stone in his raised fist, head lowered, teeth bared.",
+  "surprised": "He skids backward on his heels, arms flung wide, his weary eyes suddenly wide awake.",
+  "torn": "stone cuirass cracked open down the chest, trousers scorched ragged to the thighs",
+  "celebrate": "He skips a glowing stone across a small puddle, one leg kicked up, chuckling tiredly.",
+  "a": "He leans back, both fists raised high above a glowing lump of lava on a low stone.",
+  "b": "He leans in, both fists sunk deep into the glowing lump of lava on the low stone.",
+  "other": "",
+  "windup": "He coils far back to the left, a glowing stone raised high in his fist, ash whirling.",
+  "attack": "He rams shoulder first to the right through whirling ash, the glowing stone in his fist, fearless.",
+  "carry": "Smoking boulder dragged behind by the left hand",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "smash",
+    "touches": "stone",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "kneading or squeezing something wet",
+   "work loud": "normal",
+   "work beside": "lava",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/crossbow-5",
+  "who": "Huge, burly Slavic man with a barrel chest, fluffy flaxen hair, full soft flaxen beard, wide fawn felt poncho with rowan-red edge, light wooden pellet crossbow",
+  "idle": "He shyly offers a sprig of red rowan berries, hiding his crossbow behind his back.",
+  "sad": "He sits with his poncho pulled over his knees like a tent, only his sad face showing.",
+  "leisure": "He sits threading red rowan berries onto a huge necklace fit for a cow, happily absorbed.",
+  "rest": "He sits cross-legged with a big bowl of warm milk, a white moustache on his lip, content.",
+  "talk": "He leans over to murmur behind one hand, bashfully holding out a clover in the other.",
+  "angry": "He plants himself wide and slowly presses one pellet into his crossbow, staring coldly ahead.",
+  "surprised": "He yanks his shredded poncho down over his ripped trousers, knees together, brows shot up.",
+  "torn": "poncho shredded at the hem, one wool sleeve ripped off, trousers torn at the thighs",
+  "celebrate": "He hoists a small shaggy red calf high overhead, laughing with crinkled eyes.",
+  "a": "He leans back, hauling on the crossbow's string, eyeing a wooden bucket on the low parapet.",
+  "b": "He leans in and pings a pellet from the crossbow off the wooden bucket on the low parapet.",
+  "other": "",
+  "windup": "He leans far back to the left, the crossbow held upright by his shoulder, quietly focused.",
+  "attack": "He lunges to the right and shoots the crossbow at full stretch, calm and certain.",
+  "carry": "Crossbow slung on back, both hands gripping its strap",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "crossbow",
+    "blow": "smash",
+    "touches": "clay",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "bowstring",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/roguery-6",
+  "who": "Solid, handsome older Nordic man, silver-streaked dark-blond hair combed back, short pointed beard, steel breastplate and high gorget under a chocolate velvet coat with mint cuffs",
+  "idle": "He sniffs at his small silver tasting cup, his eyes sliding sideways in suspicion.",
+  "sad": "He tips out a second silver cup, clutching his own to his chest, head bowed.",
+  "leisure": "He sits holding an old cork under his nose, eyes closed, more corks lined up on his casket.",
+  "rest": "He dozes slumped on his steel-bound wine casket, one suspicious eye still open.",
+  "talk": "He covers his silver cup with a flat palm and leans forward, warning quietly.",
+  "angry": "He jabs a corkscrew down into the lid of his wine casket, glaring icily.",
+  "surprised": "He topples backward over his wine casket, legs in the air, wide-eyed, lips pressed shut.",
+  "torn": "velvet coat split at the shoulders, one sleeve hanging off, breeches ripped at the thighs",
+  "celebrate": "He lifts his best bottle high out of the open casket with a guarded half-smile.",
+  "a": "He holds one goblet over the small table, another behind his back, as the guest stretches.",
+  "b": "He swings the hidden goblet over the small table, hiding the first, as the guest reaches.",
+  "other": "guest",
+  "windup": "He leans far back to the left, cheeks bulging with wine, the silver cup raised high.",
+  "attack": "He spits a jet of wine to the right and drives his knee forward, cup in hand.",
+  "carry": "Casket under left arm, right hand on lock",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "spray",
+    "blow": "punch",
+    "touches": "cloth",
+    "along": [
+     "liquid"
+    ],
+    "loud": "normal"
+   },
+   "work": "dishes clink",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/magic-unorthodox-5",
+  "who": "Towering, very broad Slavic man, clean-shaven, long dark ash-brown fringe over his eyes, oversized heather-rose knitted coat with overlong sleeves, tiny wooden music box",
+  "idle": "He hunches over his tiny music box, cranking it and peeking shyly through his fringe.",
+  "sad": "He holds the silent music box to his ear, shoulders drooping, frowning with a trembling lip.",
+  "leisure": "He squats and feeds a tiny snail a lettuce leaf from his long sleeve, smiling softly.",
+  "rest": "He has nodded off sitting up, the open music box in his lap, smiling faintly.",
+  "talk": "He holds the music box out at arm's length to answer for him, blushing behind his collar.",
+  "angry": "He glares through his fringe, cranking the music box far too fast, elbows flying.",
+  "surprised": "He hides his scarlet face behind torn sleeves, knees pressed together, one huge eye peeking out.",
+  "torn": "knitted coat unravelled off one shoulder, both sleeves ripped, trousers torn at the knees",
+  "celebrate": "He claps with his floppy sleeve ends above his head, beaming down at the ground.",
+  "a": "He leans back, holding a glowing golden note high above an open box on a small stool.",
+  "b": "He leans in, pressing the glowing golden note down into the open box on the small stool.",
+  "other": "",
+  "windup": "He twists far back to the left, the music box swinging high inside his long sleeve.",
+  "attack": "He whips his long sleeve out to the right, the music box heavy in its end, eyes squeezed shut.",
+  "carry": "Music box cupped to chest in both hands",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "small piece clicks into place",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/faith-5",
+  "who": "Towering, massively muscled Nordic man, freckled, short bristly flame-red hair, close-trimmed red beard, damson shrine tabard over a tight frost-blue shirt, glowing wooden charms on yellow cords",
+  "idle": "He hides a glowing charm behind his broad back, scowling and blushing, his face turned aside.",
+  "sad": "He turns half away, cupping one dimmed charm in both hands, close to tears.",
+  "leisure": "He sits scolding a stray kitten with a raised finger while tickling its belly, blushing.",
+  "rest": "He sleeps sitting slumped against his heap of charms, one thick arm wrapped round it.",
+  "talk": "He thrusts out a glowing charm while scratching his neck, looking stubbornly away.",
+  "angry": "He kicks a small wooden offering box, fists clenched, shouting up at the sky.",
+  "surprised": "He trips over his fallen tabard, arms flailing, blushing to the ears.",
+  "torn": "tabard fallen round his ankles, shirt split across the chest, trousers shredded below the hips",
+  "celebrate": "He punches the air with a glowing charm, blushing furiously as he notices himself.",
+  "a": "He leans in, looping a charm's yellow cord loosely round the thick rope on a small shrine post.",
+  "b": "He leans far back, tugging the charm's yellow cord tight on the small shrine post, scowling.",
+  "other": "",
+  "windup": "He coils far back to the left, a glowing charm raised high in his hand, teeth bared.",
+  "attack": "He lunges to the right and slams the glowing charm forward with his flat palm, blushing angrily.",
+  "carry": "Charm cords looped over the right fist",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "slap",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "rope pulled tight",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "cats purring"
+  }
+ }
+]

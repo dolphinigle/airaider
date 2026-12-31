@@ -4,6 +4,19 @@
 
 The heart of it (section 2) is written and running as a small sketch: [foundations](../../experiments/E-0750-planning-the-plan-for-v6-what-the-usual-steps-of-game-making/foundations) (`run.sh`). It is there to prove the design; the real code is written anew. A fresh architect tried to break the first version with some twenty awkward rules of the game; what they found is mended here and tested there.
 
+## 0. The principle above all: the code stays easy to maintain
+
+**The designer's own (D-1103 points 3849, 4073).** It goes for every task from the first to the last, and after release. *What it means is Claude's:*
+
+- **Whoever comes next understands a module from its page and its folder,** without reading its neighbours. Each session starts with no memory of the one before.
+- **A change is made in one place.** When a small change needs many, the structure is mended first, then the change is made (section 9 says how many places each kind may touch).
+- **Simple before clever, less before more.** Nothing is built for a need that nobody has yet. What is no longer used is deleted the same day.
+- **No patch over a fault:** its cause is mended, with a test that would have caught it.
+- **"Later" is not a plan.** A task isn't finished while it leaves something half done, a copy, or a special case with one name in it.
+- **Being faster done is never a reason** to break one of these. Only "nothing lags" weighs as much; where the two pull apart, the quick part is kept small, behind a plain call, with a line that says why.
+
+Who checks it: section 8, and the fresh reader after each step, who asks this first.
+
 ## 1. The five decisions
 
 1. **The state is plain data and never changes in place.** A change makes a new state that shares everything untouched.
@@ -41,7 +54,7 @@ What made v5 hard to work with, and its answer here:
 | `Rules` | All modules together, and the four calls: `Start`, `Get` a view, `Choices`, `Apply`; with `If` for previews |
 | `Seq<T>`, `Index<TKey, TValue>` | A list that equals another when its rows do; a table sorted by something, for picking from |
 | `Id<T>`, `Key<T>` | Points at a thing in the game; at a row of content. A unit's id can't be used as a room's |
-| `Amount`, `Share`, `Rounding` | Whole numbers: hundredths, and hundred-thousandths. Rounding stands in one place: half away from zero, and by name the two exceptions, down to a whole (what spoils) and up to a tenth (a battle item's goods) |
+| `Amount`, `Share`, `Rounding` | Whole numbers: hundredths, and hundred-thousandths. Rounding stands in one place: half away from zero, and by name the two exceptions, down to a whole (what spoils) and up to a tenth (a battle item's goods). **`Power(share, exponent)`** is here too, in whole numbers, for the few rules that need one (the best of 11.86 throws). Every other root, power or logarithm is a written-out table in content, made by the balance paper: never worked out in the game *(Claude's)* |
 | `Dice` | Thrown from the game's seed, a purpose, a subject and a count. The state keeps no dice, so no system can disturb another's. The count comes from the state (the week, the third reroll). **Test dice** are a second kind, for the success chance only (below) |
 | `Line` | A text's key and what goes into it |
 | `Save` | Writes and reads any state. No module writes code for saving; it only names its kinds of facts and effects |
@@ -78,7 +91,7 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Fort** | tiles, rooms, tiers, toggles, decorations | Stock |
 | **Work** | jobs, **who is away this week and why** (`Duty`), who sleeps where, manpower, recipes, what is made | Calendar, Stock, Units, Fort |
 | **Items** | the inventory, battle items | Stock, Units, Fort |
-| **Relics** | relics, who holds them, the combinator | Calendar, Stock, Units, Fort |
+| **Relics** | relics, who holds them, the combinator | Calendar, Stock, Units, Fort, Work |
 | **Needs** | needs, dreads, Morale, Terror, wages, hunger | Calendar, Stock, Units, Fort, Work |
 | **Training** | lessons | Calendar, Units, Fort, Work |
 | **Captives** | Obedience, converting, their price | Stock, Units, Fort, Work, Training |
@@ -102,7 +115,7 @@ Each may use the ones above it in this table, and only those named in its projec
 
 **What goes on for many weeks** (a child, a wedding, a war between two factions, a raid) **is a row of its owner with its stage and its next week.** The owner tells the fact when it is due. Events lets it wait in the queue, asks the owner once more when its turn comes (`StillDue`), shows it and calls the owner back, and only that call moves the row on. So the owner knows nothing of newspapers, Events nothing of pregnancies, and a full queue delays a birth but never loses or doubles it. The worked example over 125 weeks: [Relations.md](v6-modules/Relations.md) part 10. Later chains (a unit's own story, an ending) are built the same way.
 
-**The week is one command.** `EndWeek` plays the quest to its end, then the week, then deals the next one, all at once in the background. The screens go on showing the old state and play the facts one after another; at the end they move to the new state. A save made meanwhile holds the state before End week, **the finished new state with its facts,** and how far the player has watched; so an update of the game in between never gives another ending than the one half seen. While the new state is still being worked out, it holds the old one and the command. So watching, skipping and loading in the middle of a quest are the same thing seen at another speed.
+**The week is one command.** `EndWeek` plays the quest to its end, then the week, then deals the next one, all at once in the background. The screens go on showing the old state and play the facts one after another; at the end they move to the new state. **Nothing can be saved meanwhile: only on the fort's own screen** (4074). So watching and skipping are the same thing seen at another speed, and a save never needs to know how far somebody had watched.
 
 **The job stays when somebody is away.** The squad, a loan, a lesson and an escape each write a `Duty` in Work; the seat stands empty for that week, and afterwards the unit is back at its job. A squad still being picked has one too, of the kind *planned*, so that Work and Trade know of it without knowing Quests.
 

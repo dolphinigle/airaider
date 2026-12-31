@@ -1,0 +1,142 @@
+[
+ {
+  "id": "elf-man/dual-wield-5",
+  "who": "elf man, athletic and muscular, fair skin, pointed ears, candy-pink hair in two upswept tufts, rosy nose, long lime swallowtails, two belled falchions",
+  "idle": "He jingles the bell of one falchion beside his pointed ear, grinning hopefully at the viewer.",
+  "sad": "He pushes his drooping mouth up into a smile with two fingers, shoulders sagging.",
+  "leisure": "He pulls a ridiculous face at his own reflection in his falchion's shiny upright blade.",
+  "rest": "He slumps on a low stool, both bare feet soaking in one huge ale tankard, blissful.",
+  "talk": "Wearing one silly hat, he argues hotly with a second hat held up on his hand.",
+  "angry": "He stamps on his own long swallowtails with fists clenched and cheeks puffed, hurt and furious.",
+  "surprised": "He tumbles backward in mid-somersault, legs over his head, his grin frozen in shock.",
+  "torn": "bolero in shreds, one swallowtail ripped off, one brace snapped, shorts still held up",
+  "celebrate": "He bounces high off his bottom, clicking both heels together in the air, laughing hugely.",
+  "a": "He leans in behind a pilloried thrall, both belled falchions held low, grinning in mischief.",
+  "b": "He throws both jingling falchions up beside the pilloried thrall's ears, and the thrall jolts onto tiptoe.",
+  "other": "pilloried thrall",
+  "windup": "He tips far back to the left on one leg, both falchions high overhead, ready to cartwheel.",
+  "attack": "He flies out of a cartwheel to the right, chopping both falchions down together, grinning wildly.",
+  "carry": "One falchion bouncing on each shoulder",
+  "swing": "none",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "small bell",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/tailoring-6",
+  "who": "elf man, athletic and strong-shouldered, dark brown skin, pointed ears, flat-topped gunmetal-grey hair, patchwork tunic of blue, rust and khaki, small hooked knife",
+  "idle": "He tests his hooked knife on a loose thread pulled taut from his cuff, coldly measuring.",
+  "sad": "He stands with his chalk stopped halfway round an empty coat sleeve, head bowed.",
+  "leisure": "He folds a paper sewing pattern into a large sharp-beaked crane, calmly absorbed.",
+  "rest": "He sits on a bundle of coats, hardtack between his teeth, picking threads off his tunic.",
+  "talk": "He holds up two big coat buttons, one in each hand, coldly demanding a choice.",
+  "angry": "He shaves his stick of chalk to falling dust with the hooked knife, lip curled.",
+  "surprised": "He reels back, snatching at his own torn-off sleeve as it flies away, one brow up.",
+  "torn": "tunic split along its seams into hanging colour panels, one sleeve gone, trousers whole",
+  "celebrate": "He snaps his collar up with both hands and gives one curt, satisfied nod.",
+  "a": "He bends over an army coat on a small tailor's dummy, hooking his knife into the shoulder seam.",
+  "b": "He leans back and rips the coat's sleeve off the small tailor's dummy, threads flying from his knife.",
+  "other": "",
+  "windup": "He coils back to the left, the hooked knife drawn high behind his head, staring coldly.",
+  "attack": "He lunges right, hooking the knife down at full reach as his knee drives up, unmoved.",
+  "carry": "Seam knife in right hand, coats over left shoulder",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "cloth tears",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/survival-6",
+  "who": "elf man, slender and graceful, golden skin, pointed ears, long rose-brown hair in a low side knot, roomy pale blue kaftan, two painted decoy ducks",
+  "idle": "He whispers behind his hand into a wooden decoy duck's ear, glancing slyly sideways.",
+  "sad": "He sits hugging both decoy ducks to his chest, his chin sunk between their heads.",
+  "leisure": "He paints long eyelashes on a wooden decoy duck with a fine brush, charmed by it.",
+  "rest": "He dozes sitting sunk in his heaped net, a decoy duck as his pillow, smiling faintly.",
+  "talk": "He holds up two decoy ducks beak to beak and makes them gossip, grinning with delight.",
+  "angry": "He wrings a decoy duck's wooden neck with both hands, his sweet smile gone stiff.",
+  "surprised": "He trips backward, tangled in his own net, arms flung out, gulping with darting eyes.",
+  "torn": "kaftan in long shreds, one broad sleeve torn off, trousers ripped at the knees",
+  "celebrate": "He hugs two decoy ducks up to his face, kissing one on the beak, overjoyed.",
+  "a": "He leans back with the net spread high in both hands above a small wild duck, smiling sweetly.",
+  "b": "He bends forward and hauls in the net, now down over the small flapping duck, smiling sweetly.",
+  "other": "",
+  "windup": "He twists far round to the left, the gathered net swung up high behind him, smiling falsely.",
+  "attack": "He lunges right and flings the net wide open at full reach, its cord tight in his hands.",
+  "carry": "Net over left shoulder, decoys dangling from right hand",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "wrap",
+    "touches": "rope",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "fan or wings flapping",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/elemental-5",
+  "who": "elf man, slender and long-legged, deep brown skin, pointed ear tips, tousled jaw-length white-blond hair, close persimmon velvet suit, one long emerald glove, small painted gaming wheel",
+  "idle": "He holds up his painted gaming wheel and blows a lucky kiss across its rim, eyes glittering.",
+  "sad": "He sits hugging his knees under his own small raincloud, wheel lying flat beside him, smiling ruefully.",
+  "leisure": "He races two big water droplets down his raised emerald-gloved arm, watching breathlessly.",
+  "rest": "He floats asleep in a hovering bubble of water, slumped back with his legs dangling, blissful.",
+  "talk": "He holds out his painted wheel and taps one colour, daring someone to bet, half smiling.",
+  "angry": "He slams his palm against the spinning wheel and stops it dead, glaring recklessly.",
+  "surprised": "He skids backward on his heels, arms wheeling, laughing in wide-eyed delight.",
+  "torn": "velvet suit split at chest, sleeve and thigh, held by its last silver laces",
+  "celebrate": "He blows a kiss up at the wheel he has just tossed skyward, arms flung wide, thrilled.",
+  "a": "He bends over a small water basin, dunking a dull stone in it with both hands, eager.",
+  "b": "He straightens over the small water basin, lifting the stone high in both hands, now glowing, amazed.",
+  "other": "",
+  "windup": "He coils away to the left, the spinning wheel held high behind him, a boulder rising beside it.",
+  "attack": "He throws himself right, thrusting the wheel out at full reach as the boulder shoots from it, grinning.",
+  "carry": "Wheel rolling beside him under his left hand",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "smash",
+    "touches": "stone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "splash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

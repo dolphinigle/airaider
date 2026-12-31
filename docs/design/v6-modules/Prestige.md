@@ -155,7 +155,7 @@ Every worked example is worked out by hand from v5's code and numbers.
 **Held**
 
 1. **Held is counted anew every week and never saved up:** what the Gate gives, and what the ten Prestige buildings made this week; the sum rounded down. (D-0292, 1826) **A building: 10 for each WP of the work done there.** Nobody at work, nothing. (D-0665, D-0666; `buildingPerW`) **The Gate: 10 / 20 / 30 / 40 by its tier.** (2738) Owning buildings, upgrades or relics gives none. (D-0363, D-0606, 1260) *Test:* one Librarian with Lore 3 does 1 + 0.5 × 2 = 2.00 WP, with no Effectiveness: 20 + the Gate's 10 = 30.
-2. **"Held at home" is the same with everybody at their job;** the higher of the two counts for the rungs reached, so for the ladder's manpower, the tier and raids: a week on a quest costs none of them. (609, D-1076) *Test:* held 46 with all at home; that Librarian on the quest: held 26, at home 46.
+2. **"Held at home" is the same with everybody at their job** (Work's `OutputAtHome`)**;** the higher of the two counts for the rungs reached, so for the ladder's manpower, the tier and raids: a week on a quest costs none of them. (609, D-1076) *Test:* held 46 with all at home; that Librarian on the quest: held 26, at home 46.
 
 **In use**
 

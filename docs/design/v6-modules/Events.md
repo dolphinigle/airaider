@@ -197,7 +197,7 @@ Every worked example is worked out by hand from the code, the list and its numbe
 
 **How much**
 
-11. **1★ to 5★ are worth 3 / 6 / 12 / 25 / 50% of the company's week.** The week C in WP: 11 / 85.5 / 283.5 / 859 at level 3 / 9 / 14 / 19 and between them along straight lines on a log scale (v5 `list/give.ts` `companyWeekAt`); the level is that of the world. Gold × 10; goods ÷ the good's value; favour ÷ 0.5. *Test:* level 9: 1★ gold 85.5 × 3% × 10 = 25.65, so 26; 2★ favour 5.13 ÷ 0.5 = 10; 2★ goods 5.13 ÷ 0.19 = 27. Level 14: 3★ gold 340.
+11. **1★ to 5★ are worth 3 / 6 / 12 / 25 / 50% of the company's week.** The week C in WP: 11 / 85.5 / 283.5 / 859 at level 3 / 9 / 14 / 19 and between them along straight lines on a log scale, as a table of one row a level in content (v5 `list/give.ts` `companyWeekAt`); the level is that of the world. Gold × 10; goods ÷ the good's value; favour ÷ 0.5. *Test:* level 9: 1★ gold 85.5 × 3% × 10 = 25.65, so 26; 2★ favour 5.13 ÷ 0.5 = 10; 2★ goods 5.13 ÷ 0.19 = 27. Level 14: 3★ gold 340.
 12. **What acts for a time has a size by star,** below. *(The table worked out in v5 from rule 11's shares; it stands, 3863. About 30 new texts from 3★ up say "this week" where the effect lasts longer: the words are to be mended, C46.)*
 
 | | 1★ | 2★ | 3★ | 4★ | 5★ |
@@ -254,6 +254,8 @@ Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopen
 - Weddings, pregnancy, birth, first birthday and return are events (4001 to 4017).
 
 ## 12. Doesn't fit yet
+
+**The texts are not mended: "minor event. ignore." (the designer, 4063).** *Claude's:* so the import leaves out what can't happen or gives nothing (1, and the goods and needs that are gone: [v6-content.md](../v6-content.md) part 7, 4 and 5), about 45 of the more than 7,000 events; the numbers of 2 and 3 are set when Needs and the balance are built.
 
 1. **"On a loan" can't be true when events come** (5 rows). Loans end with the old week, and the new week's aren't given yet. *Smallest mend:* these five ask who was lent out in the week that ended, and Work keeps last week's `Duty` rows one week longer.
 2. **"High spirits" has no measure** (6 rows). No source says from which Morale or Terror on. *Smallest mend:* one number in Needs, set with the texts of those events.

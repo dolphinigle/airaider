@@ -1,0 +1,106 @@
+[
+ {
+  "id": "southerner-woman/thrall-polearm-3",
+  "who": "Desert guard captain woman, curvy hourglass build, warm brown skin, thick chestnut rope twist over one shoulder, dull-emerald sleeveless surcoat, broad-bladed partisan, wooden wheelbarrow",
+  "idle": "She stands tall beside her upright partisan, palm on her heart, gazing calmly ahead.",
+  "sad": "She leans heavily on her upright partisan, pressing her garnet armband to her lips, eyes closed.",
+  "leisure": "She sits plaiting a cream cord halter, its end looped round her raised boot, quietly content.",
+  "rest": "She naps sitting bolt upright in her wheelbarrow, arms folded, perfectly dignified.",
+  "talk": "She gives her solemn word, one hand laid flat on the blade of her upright partisan.",
+  "angry": "She tugs her upright collar straight with both hands, chin high, glaring coldly.",
+  "surprised": "She tumbles backward into her wheelbarrow, boots in the air, surcoat ripped, utterly startled.",
+  "torn": "surcoat ripped at one shoulder and the waist, one trouser leg torn open",
+  "celebrate": "She whirls her empty wheelbarrow round on its wheel, lips pressed tight against a laugh.",
+  "a": "She holds her partisan upright in her right hand, calmly facing a rival with a raised sword.",
+  "b": "She pins the rival's sword to the ground with her partisan, offering the kneeling rival her left hand.",
+  "other": "rival",
+  "windup": "She coils back to the left, partisan drawn high behind her in both hands, eyes steady.",
+  "attack": "She lunges far to the right behind her levelled partisan, back leg ramrod straight, fiercely focused.",
+  "carry": "Wheelbarrow pushed with both hands, partisan across it",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "swords clash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/thrall-natural-weapons-3",
+  "who": "Beach islander woman, tall and willowy, sun-tanned, waist-long straight blue-black hair, ragged driftwood-grey sackcloth shift, hemp cord on her right wrist, blue-green glowing hands and arms",
+  "idle": "She holds one glowing arm high like a lighthouse, her sorrowful eyes lowered.",
+  "sad": "She hugs her glowing hands beneath her long hair to hide them, head bowed, weeping.",
+  "leisure": "She sits mending a toy boat's little sail by the glow of her fingertip, gently absorbed.",
+  "rest": "She kneels slumped over a small rock pool, both glowing arms trailing in the water, eyes closed.",
+  "talk": "She holds out her corded right wrist, touching the knot, humbly admitting everything.",
+  "angry": "She clenches both fists behind her back, white light flaring round them, jaw set.",
+  "surprised": "She shrinks back, hugging her torn shift close, the glow on her arms flickering out.",
+  "torn": "sackcloth shift ripped at one shoulder and the side, hem in tatters, underwrap whole",
+  "celebrate": "She sways on tiptoe, drawing big glowing loops in the air, smiling through tears.",
+  "a": "She gathers her glowing palms close to her chest as a rival charges with a raised sword.",
+  "b": "She thrusts both glowing palms forward, and the dazzled rival reels back, shielding her eyes.",
+  "other": "rival",
+  "windup": "She coils away to the left, her glowing right arm curled high behind her head, sorrowful.",
+  "attack": "She lashes her glowing right arm far out to the right like a tentacle, wrist cord streaming.",
+  "carry": "Coiled wrist cord in the left hand",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "lash",
+    "touches": "flesh",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "spell humming",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/thrall-throwing-3",
+  "who": "Mediterranean islander woman, curvy hourglass build, olive skin, waist-long loose ash-brown plait, short faded periwinkle sundress over a cream petticoat, bare feet, ankle cord, small spiral seashell",
+  "idle": "She rolls a smooth sea stone in her palm, gazing dreamily far away.",
+  "sad": "She sits winding her ankle cord round her little seashell, head drooping, homesick.",
+  "leisure": "She threads a daisy into her long loose plait, smiling softly to herself.",
+  "rest": "She kneels dozing against a small barrel, head on folded arms, seashell by her ear, plait undone.",
+  "talk": "She holds out her seashell on an open palm, shyly inviting someone to listen.",
+  "angry": "She turns her back, squeezing a sea stone hard in one fist, pouting over her shoulder.",
+  "surprised": "She crouches small, clutching her torn sundress to her chest with both fists, blinking and blushing.",
+  "torn": "sundress ripped at one strap and the waist, petticoat torn up one thigh",
+  "celebrate": "She kisses her seashell with eyes closed, one bare foot kicked up behind her in joy.",
+  "a": "She leans back, a flat sea stone drawn behind her in her right hand, eyeing a small hanging ring.",
+  "b": "She leans forward, right arm swept out, the flat sea stone flying through the small hanging ring.",
+  "other": "",
+  "windup": "Down on one knee, she twists left, both hands full of sea stones drawn back over her shoulder.",
+  "attack": "She surges up to the right, both arms flung wide open, sharp sea stones fanning out ahead.",
+  "carry": "Seashell on its thread in the right hand, stones cradled in the left arm",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "swarm",
+    "touches": "stone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

@@ -22,7 +22,7 @@ Nothing in the state. It owns the list in part 8 and three derived values (part 
 
 - **A quest is picked, but the squad is not full:** the week ends without a quest, and nobody leaves (v5 `endWeek`). The page "End the week?" says so first of all.
 - It runs in the background, on a reader of its own. The screens show the old state and play its facts one after another (foundations, section 3).
-- While it plays, no other command of the player's is taken. *(Claude's)* Answers of the AI go in, onto the new state. The save made meanwhile holds the state before it, the commands since (this one and those answers), and how far the player has watched.
+- While it plays, no other command of the player's is taken. *(Claude's)* Answers of the AI go in, onto the new state. Nothing can be saved until the player is back on the fort (4074). First of all `EndWeek` calls Asks' `NextRound`.
 
 ## 4. Calls
 
@@ -98,13 +98,13 @@ None.
 | 29 | `RelationsMove`: wars and pacts end, come due, begin to brew | Factions | **yes** | no | Before next week's quests and requests, which follow from them |
 | 30 | `StandingChecked`: new steps of favour, debts | Factions | no | no | After all that moves favour; what is new goes into the events' queue before 38 looks at it |
 | 31 | `Check`: epithets, everybody at once | Epithets | **yes** (which written name) | no | Once a week, at its end (3731): after everything that can earn one |
-| 32 | `CloseWeek`: the report, the year's counts | Records | **yes** (who speaks) | no | Last: it tells all of the above. A step of its own though Records mostly listens: only now is the week whole |
+| 32 | `RequestsLapse`: requests whose last week this was go | Trade | no | no | Still the old week; their places are free for 42 |
+| 33 | `CloseWeek`: the report, the year's counts | Records | **yes** (who speaks) | no | Last: it tells all of the above. A step of its own though Records mostly listens: only now is the week whole |
 
 ### C. The next one
 
 | # | Step | Module | Dice | Home | Why here |
 |---|---|---|---|---|---|
-| 33 | `RequestsLapse`: requests whose last week this was go | Trade | no | no | Still the old week; their places are free for 42 |
 | 34 | `RunningOver`: effects of events whose last week this was end. What lies on the quests ends in 40 | Events | no | no | After everything that reads them |
 | 35 | `Turn`: number, season | Calendar | no | no | What follows belongs to the new week |
 | 36 | `EndDuties`: `Duty` rows that are over end | Work | no | no | By the new week's number, so after 35. Before 37: who is back can be chosen again |

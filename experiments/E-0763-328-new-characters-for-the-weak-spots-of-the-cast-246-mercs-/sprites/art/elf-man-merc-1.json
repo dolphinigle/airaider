@@ -1,0 +1,174 @@
+[
+ {
+  "id": "elf-man/crossbow-5",
+  "who": "Huge, burly bear of an elf man, big soft red beard, fluffy strawberry-red hair, coat of coral leather petals, flower-painted crossbow",
+  "idle": "He cradles a sleepy lamb in one arm, his flowered crossbow upright beside him, beaming.",
+  "sad": "He holds his arms open for a hug that nobody gives, shoulders sinking, lip quivering.",
+  "leisure": "He sits hugging his upright crossbow and paints a new flower on it, blissfully absorbed.",
+  "rest": "He sleeps on his side draped over a hay bale, lambs heaped against him, smiling.",
+  "talk": "He reaches out one big hand at shoulder height, the other on his heart, beaming warmly.",
+  "angry": "He plants himself with his massive arms spread wide like a wall, snorting like a bull.",
+  "surprised": "He hunches over, hugging torn coat petals to his bare belly, blushing and wide-eyed.",
+  "torn": "Petal coat ripped open over the belly, one wool sleeve gone, breeches torn at the thigh",
+  "celebrate": "He bounces on his toes with a bleating sheep across his broad shoulders, laughing.",
+  "a": "He bends low and slides both arms under a dozing thrall on the ground, smiling tenderly.",
+  "b": "He stands upright, cradling the dozing thrall high against his chest, smiling tenderly.",
+  "other": "dozing thrall",
+  "windup": "He leans far back to the left, both arms flung wide open for a hug, grinning.",
+  "attack": "He lunges far to the right and claps both arms shut in a crushing bear hug.",
+  "carry": "Crossbow slung across his back, both hands waving",
+  "swing": "both",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "thump",
+    "touches": "cloth",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cloth rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/lightning-5",
+  "who": "Athletic elf man, sandy silver chin-length hair swept to one side, quicksilver court coat, crossed magenta and yellow sashes, copper lightning rod with weathervane arrow",
+  "idle": "He holds up one wet finger to test the wind, leaning on his upright rod, smiling slyly.",
+  "sad": "He stands with head bowed, a loose sash end in each hand, looking lost between them.",
+  "leisure": "He flips a coin and peeks at it under his hand, grinning like a cheat.",
+  "rest": "He naps on his feet, dangling limply from his upright rod by his hooked coat collar.",
+  "talk": "He turns the arrow on his upright rod with one fingertip, smiling charmingly with a raised brow.",
+  "angry": "He rips one sash off over his head, sneering, his hair standing on end.",
+  "surprised": "He clings with arms and legs to his bent rod, hair on end, eyes wide.",
+  "torn": "Court coat torn open over chest and one shoulder, both sashes blown off, one breeches leg ripped",
+  "celebrate": "He bows low with a flourish, waving one sash high like a winner's flag, winking.",
+  "a": "He thrusts his rod high with both hands, a small lightning bolt caught on its arrow.",
+  "b": "He pushes the rod down with both hands, coiling the lightning bolt into a jar at his feet.",
+  "other": "",
+  "windup": "He twists away to the left, the rod drawn back high in both hands, smiling slyly.",
+  "attack": "He lunges far to the right, jabbing the rod's arrow tip forward with both hands, grinning.",
+  "carry": "Upright rod in right hand, left smoothing his sashes",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/unarmed-5",
+  "who": "Athletic elf man, dusky violet-brown skin, short smooth midnight-blue hair, pointed ears, fitted mist-blue silk fighting suit with long plum-lined slit sleeves, bare hands",
+  "idle": "He beckons gently with two fingers, his other hand behind his back, smiling warmly at the viewer.",
+  "sad": "He clasps his own hand against his chest, as if comforting someone, head bowed.",
+  "leisure": "He eases a tight rosebud open with patient fingertips, holding it close, quietly smiling.",
+  "rest": "He sleeps sitting cross-legged, chin sunk, two fingers resting on his own wrist, smiling.",
+  "talk": "He reaches out to tilt a chin up with two fingers, leaning in with a confiding smile.",
+  "angry": "He pats the air at cheek height with a flat hand, smiling kindly with icy eyes.",
+  "surprised": "He dangles from a tall post by his snagged waist cord, limbs flailing, eyes wide.",
+  "torn": "Silk suit ripped open across the chest, one long sleeve gone, one trouser leg split to the thigh",
+  "celebrate": "He bows deeply, one arm sweeping aside to offer the glory to someone else, smiling.",
+  "a": "He stretches one arm out, finger pointing at a thrall who hesitates beside a small open pillory.",
+  "b": "He crooks that finger back to his chest, and the thrall meekly shuts himself in the pillory.",
+  "other": "thrall",
+  "windup": "He coils back to the left, two stiff fingers of his right hand drawn back by his ear.",
+  "attack": "He steps deep to the right, driving two stiff fingers forward at full reach, smiling calmly.",
+  "carry": "Hands tucked together inside his long sleeves",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "lid or door slams",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/smithing-6",
+  "who": "Thin, wiry elf man, porcelain-pale skin, sleek jaw-length blood-orange hair, narrow ankle-long arsenic-green apron, bare arms, long plum-black gloves, long steel shackle tongs",
+  "idle": "He dangles a knotted measuring cord towards the viewer, long tongs on his shoulder, smiling coolly.",
+  "sad": "He files at a flawed chain link held close to his face, shoulders sunken.",
+  "leisure": "He dangles a tiny chain ring over a beetle on his glove, smiling cruelly.",
+  "rest": "He sleeps on his back, straight legs propped on an anvil, gloves folded on his chest.",
+  "talk": "He holds out finger and thumb curved like a cuff, bending forward with a polite, measuring stare.",
+  "angry": "He flicks one speck off his spotless apron, standing stiffly upright, eyes icy.",
+  "surprised": "He clutches his slashed apron to himself like a slipping bath towel, knees together, lips parted.",
+  "torn": "Apron slashed to ribbons and hanging off, one long glove shredded, one trouser leg ripped at the thigh",
+  "celebrate": "He rattles a new chain beside his ear, head tilted back, eyes closed, savouring the sound.",
+  "a": "He kneels with his long tongs wide open round the ankle cuff of a squirming brigand.",
+  "b": "He leans in and squeezes the tongs shut on the squirming brigand's ankle cuff, smiling cruelly.",
+  "other": "brigand",
+  "windup": "He coils back to the left, swinging an open shackle on its chain high behind him.",
+  "attack": "He lunges low to the right, flinging the shackle out on its taut chain, smiling cruelly.",
+  "carry": "Tongs on right shoulder, hammer in left hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "bite",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "heavy metal clank",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/holy-5",
+  "who": "Athletic elf man, bronzed skin, loose wavy black hair to the waist, stiff powder-blue cape with scarlet lining, old-gold tunic, drifting veils of golden light",
+  "idle": "He folds his hands in prayer, head bowed, peeking at the viewer through his lashes.",
+  "sad": "He presses his palms together over a dying golden glow, head bowed, his veils drooping.",
+  "leisure": "He holds a knight's lost steel gauntlet to his nose with both hands, blushing dreamily.",
+  "rest": "He sleeps slung in a hammock of golden veils, legs up, long hair spilling down.",
+  "talk": "He preaches with one finger raised, solemn, while his eyes stray sideways and he blushes.",
+  "angry": "He buttons his cape up to the chin with both hands, turning away with a sidelong glare.",
+  "surprised": "He wraps golden veils round himself with both arms, knees together, scarlet to the ears.",
+  "torn": "Cape torn half away, tunic ripped open over the chest, one trouser leg split to the thigh",
+  "celebrate": "He lifts his folded hands high to heaven, sneaking a delighted wink at the viewer.",
+  "a": "He holds a small wooden charm at his waist and draws a golden thread of light high up.",
+  "b": "He sweeps the golden thread down and round the small wooden charm at his waist, solemnly.",
+  "other": "",
+  "windup": "He sinks low to the left in prayer, his glowing right palm drawn back, eyes closed.",
+  "attack": "He springs up to the right, thrusting his glowing right palm far forward, veils streaming behind.",
+  "carry": "Palms pressed together, veils trailing from his wrists",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "touch",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "spell humming",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

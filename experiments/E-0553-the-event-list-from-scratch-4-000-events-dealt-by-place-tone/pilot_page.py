@@ -1,29 +1,25 @@
-"""The pilot of the v6 places: four events with their pictures, and twelve more events at random to read -> /mnt/work/airaider-splash/pages/events-pilot/ (index.html, ID.webp). python3 pilot_page.py"""
-import glob, html, json, os, random, re
-from PIL import Image
-import event_places as P
-O = '/mnt/work/airaider-splash/pages/events-pilot/'; os.makedirs(O, exist_ok=True); e = html.escape; F = {x['id']: x for x in P.rd('table/final/four.jsonl')}
-PIC = ['e1548-4', 'e5363-4', 'e5364-4', 'e0215-4']; NEW = {'e5363': ('Our fort', 'Greenskins', ''), 'e5364': ('The enemy: Fae', 'Fae', '')}
-css = re.search(r'<style>(.*?)@media', open(glob.glob('../E-0654*/page/three.html')[0]).read(), re.S).group(1)
-def slot(t):  # {arena} is the building's name in the game; the page shows it plainly
-    return re.sub(r'\{([^{}|]+)(\|[^{}]*)?\}', lambda m: m[1], t)
-def head(i):
-    x = F[i]; n, foe, look = NEW.get(i) or (P.T[i]['name'], P.T[i]['enemy'], P.T[i]['concept'])
-    return f'<h2>{e(n)}</h2><p class="lead">Enemy: {e(foe)}. {"★" * x["star"]}. Comes when: {e(slot(x["needs"]))}. Effect: <b>{e(slot(x["effect"]))}</b>.{" The place: " + e(look) if look else ""}</p>'
-def card(c, pic=''): return f'<article class="c{" pic" if pic else ""}">{pic}<h3>{e(slot(c["title"]))} <span>{e(c["who"])}</span></h3><p>{e(slot(c["text"]))}</p></article>'
-a = b = ''
-for s in PIC:
-    i, v = s.split('-'); src = f'raw/pics/PL-{s}.png'; Image.open(src).convert('RGB').save(f'{O}{s}.webp', quality=92, method=4); C = F[i]['cards']; c = C[int(v) - 1]
-    a += head(i) + card(c, f'<button class="big" aria-label="Enlarge {e(c["title"])}"><img src="{s}.webp" alt="{e(c["title"])}" width="1536" height="1024"></button>') + '<div class="g">' + ''.join(card(x) for x in C if x is not c) + '</div>'
-for i in random.Random(2742).sample([i for i in P.WHOLE if i not in {s[:5] for s in PIC}], 12): b += head(i) + '<div class="g four">' + ''.join(map(card, F[i]['cards'])) + '</div>'
-page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Events at the new places: pilot</title>
-<meta name="claude:search" content="Four pilot events with pictures at the new quest places, and twelve more events to read: mermaid lagoon with a crocodile merc, a greenskin raid, a fae lord, the moon palace.">
-<style>{css}
-.g{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 44px}}.g.four{{grid-template-columns:repeat(4,minmax(0,1fr))}}.c{{border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 22%,transparent);border-radius:8px;padding:12px 14px}}.c h3{{margin:0 0 6px;font:700 1.1rem/1.25 "Alegreya Sans","Segoe UI",sans-serif}}main h2{{margin-top:18px}}.c h3 span{{font-weight:400;font-size:.8rem;opacity:.75}}.c p{{margin:0;line-height:1.5}}.pic{{max-width:1100px}}.pic h3{{margin-top:12px}}.big{{display:block;min-height:0;border-radius:6px;width:100%;padding:0;border:0;background:none;cursor:zoom-in}}.big img{{display:block;width:100%;height:auto;border-radius:6px}}
-dialog{{border:0;padding:0;background:#000;max-width:100vw;max-height:100vh}}dialog::backdrop{{background:rgba(0,0,0,.85)}}dialog img{{display:block;max-width:98vw;max-height:96vh;width:auto;height:auto;cursor:zoom-out}}
-@media(max-width:900px){{.g,.g.four{{grid-template-columns:1fr 1fr}}}}@media(max-width:560px){{.g,.g.four{{grid-template-columns:1fr}}}}</style></head><body><header><div class="w"><h1>Events at the new places: pilot</h1><p class="lead">Four events with one picture each, drawn from the story under it. The event's other three stories are below it.</p>
-<div role="tablist"><button role="tab" id="t-a" aria-controls="a" aria-selected="true">Four with pictures</button><button role="tab" id="t-b" aria-controls="b" aria-selected="false">Twelve more to read</button></div></div></header><main class="w">
-<section role="tabpanel" id="a" aria-labelledby="t-a">{a}</section><section role="tabpanel" id="b" aria-labelledby="t-b" hidden><p class="lead">Picked at random from the 181 events that were written whole.</p>{b}</section></main>
-<dialog aria-label="Picture"><img alt=""></dialog>
-<script>const T=[...document.querySelectorAll('[role=tab]')];T.forEach(t=>t.onclick=()=>T.forEach(u=>{{const on=u===t;u.setAttribute('aria-selected',on);document.getElementById(u.getAttribute('aria-controls')).hidden=!on}}));const d=document.querySelector('dialog'),m=d.querySelector('img');document.querySelectorAll('.big').forEach(b=>b.onclick=()=>{{const i=b.querySelector('img');m.src=i.src;m.alt=i.alt;d.showModal()}});d.onclick=()=>d.close()</script></body></html>'''
-open(O + 'index.html', 'w').write(page); print(len(page), 'letters', os.listdir(O))
+"""The 10 new stories of the pilot with their stars, and the target moods by star (events.md, "The mix"): python3 pilot_page.py -> raw/cruel/pilot/index.html"""
+import html, json, os, re, collections
+import gentle as g
+e = html.escape; N = {'A': ('Tomas', 'Ingrid'), 'B': ('Pavel', 'Maren')}
+MOOD = {'e1874-2': 'Grim', 'e3780-1': 'Wry', 'e2377-1': 'Fierce', 'e0710-1': 'Grim', 'e4528-3': 'Funny', 'e4513-1': 'Rowdy', 'e4761-3': 'Wry', 'e0063-3': 'Funny', 'e1321-1': 'Calm', 'e2069-2': 'Menacing'}  # Claude's, by hand
+R = {x['id']: x for x in map(json.loads, open('raw/cruel/pilot10.jsonl'))}; assert set(R) == set(MOOD)
+def fill(s, c):
+    m = {u: N[u][w == 'woman'] for u, w in re.findall(r'\{([AB])\} an? (?:\w+ )?(man|woman)\b', c.get('who') or '')}; return e(re.sub(r'\{([^}]+)\}', r'\1', re.sub(r'\{([AB])\}', lambda q: m.get(q[1], N[q[1]][0]), s)))
+def story(i):
+    x, c = g.T[i]; f = lambda s: fill(s, c); s = R[i]
+    return f'<article><p class="star" aria-label="{x["star"]} star">{"★" * x["star"]}<span>{MOOD[i]}</span></p><h3>{f(s["title"])}</h3><p>{f(s["text"])}</p><p class="dim">When: {f(g.needs(x))}<br>Effect: {f(x.get("effect") or "")}</p></article>'
+rows = [[y.strip() for y in l.strip().strip('|').split('|')] for l in open('../../docs/design/events.md') if re.match(r'\| (Warm|Fun|Quiet|Heat|Glory|Danger|Strange|Dark) \|', l) and l.count('%') == 5]; assert len(rows) == 24
+num = lambda r: [int(v.rstrip('%')) for v in r[3:8]]; F = collections.OrderedDict(); [F.setdefault(r[0], []).append(r) for r in rows]; tot = [sum(num(r)[k] for r in rows) for k in range(5)]; print('column sums', tot)
+cell = lambda v: f'<td style="--v:{v}">{v}%</td>'; body = ''
+for fam, L in F.items():
+    s = [sum(num(r)[k] for r in L) for k in range(5)]; body += f'<tr class="fam"><th scope="row">{fam}</th><td class="t"></td>{"".join(f"<td>{v}%</td>" for v in s)}</tr>' + ''.join(f'<tr><th scope="row">{r[1]}</th><td class="t">{e(r[2])}</td>{"".join(map(cell, num(r)))}</tr>' for r in L)
+css = ''':root{color-scheme:light dark;--bg:light-dark(#fff,#17130f);--ink:light-dark(#1d1712,#f3ece4);--dim:light-dark(#665a4f,#b5a89a);--line:light-dark(#ddd3c8,#3d352d);--p:light-dark(#a3231f,#f0827c);--heat:light-dark(#e2a13a,#a06a14)}:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Red Hat Text",system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:36px 20px 90px}h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.15;text-wrap:balance}h1{font-size:42px;margin:0 0 12px}h2{font-size:28px;margin:56px 0 10px}h3{font-size:21px;margin:4px 0 6px}p{max-width:68ch;margin:0 0 10px}.dim{color:var(--dim);font-size:15px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:30px 40px;margin-top:22px}article{border-top:2px solid var(--ink);padding-top:12px}.star{color:var(--p);font-size:20px;margin:0}.star span{color:var(--dim);font-size:15px;margin-left:12px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:640px;font-variant-numeric:tabular-nums}th,td{padding:7px 12px;text-align:right;border-bottom:1px solid var(--line)}th[scope=row],.t{text-align:left}th[scope=row]{font-weight:400;padding-left:18px}.t{color:var(--dim);font-size:15px}thead th{font-weight:600;border-bottom:2px solid var(--ink)}thead th:first-child{text-align:left}tr:not(.fam) td[style]{background:color-mix(in srgb,var(--heat) calc(var(--v)*4%),transparent)}.fam th,.fam td{font-weight:700!important;padding-top:18px;border-bottom:1px solid var(--ink)}.fam th[scope=row]{padding-left:0}ul{padding-left:22px}li{max-width:68ch;margin-bottom:8px}@media(max-width:600px){h1{font-size:34px}}'''
+S = collections.Counter(g.T[i][0]['star'] for i in g.PILOT); need = collections.Counter(x['star'] for x, _ in g.T.values()); print(S, need)
+D = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ten new stories, and the target moods</title><meta name="claude:search" content="Ten pilot event stories of a fantasy mercenary game with their stars, and how often each mood should come at each star."><link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600;700&display=swap" rel="stylesheet"><style>{css}</style></head><body><main>
+<h1>Ten new stories</h1><p>Written by the new rules, one from each kind of change. The mood beside the stars is my own reading. No pictures yet.</p><div class="cards">{''.join(story(i) for i in sorted(g.PILOT, key=lambda i: (g.T[i][0]['star'], g.PILOT.index(i))))}</div>
+<h2>The target moods by star</h2><p>How many of the events of each star should have each mood. It is a guide, never a quota: the idea comes first. Darker cells are the more common moods.</p><div class="wrap"><table><thead><tr><th>Mood</th><th class="t">What it feels like</th><th>1★</th><th>2★</th><th>3★</th><th>4★</th><th>5★</th></tr></thead><tbody>{body}</tbody></table></div>
+<h2>What came after this table</h2><ul><li>You asked for heartwarming events at around 30% of the random 1★ events with simple triggers. We added 760 for that. The table still has the older aim, Tender at 7% of 1★.</li><li>At every star, 60% of the events are good for us and 40% bad.</li><li>All 1★ events are slices of life, in any mood.</li></ul></main></body></html>'''
+os.makedirs('raw/cruel/pilot', exist_ok=True); open('raw/cruel/pilot/index.html', 'w').write(D); print(len(D) // 1024, 'KB', len(re.findall(r'\{[AB]\}', D))); print({f: [sum(num(r)[k] for r in L) for k in range(5)] for f, L in F.items()}); print([(i, g.T[i][0]['star']) for i in g.PILOT])

@@ -1,0 +1,140 @@
+[
+ {
+  "id": "catkin-woman/thrall-ranged-unorthodox-3",
+  "who": "A catkin woman, curvy hourglass build, light brown skin, high black rolled chignon, tortoiseshell cat ears and sleek tail, persimmon velvet dress, long cream gloves.",
+  "idle": "She shoulders the brass net gun and holds out an open palm, coolly awaiting service.",
+  "sad": "She turns her back and winds the black fur stole tight around herself, head bowed.",
+  "leisure": "She dangles a silver fish by its tail and nibbles it, eyes closed with pleasure.",
+  "rest": "She sits on a low stool rubbing one sore foot, her shoe in her lap.",
+  "talk": "She counts off orders on her gloved fingers, chin high and impatient.",
+  "angry": "She slowly peels off one long glove, staring icily down her nose.",
+  "surprised": "She clutches her split dress together with both arms, shocked, her chignon toppling sideways.",
+  "torn": "The velvet dress is split along one side and the stole is ripped in two",
+  "celebrate": "She tosses a fat coin purse high with a flourish, smiling graciously.",
+  "a": "She leans in and aims the brass net gun at a small straw dummy, coolly focused.",
+  "b": "She rocks back, the brass net gun kicked upward, a weighted net draped over the small straw dummy.",
+  "other": "",
+  "windup": "She twists far back to the left, the brass net gun raised high in both hands, glaring.",
+  "attack": "She swings the brass net gun far out to the right with both hands, lunging, teeth bared.",
+  "carry": "Net gun on right shoulder, stole trailing from left hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "steam or air puffs out",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "catkin-woman/thrall-polearm-3",
+  "who": "A catkin woman, curvy hourglass build, light olive skin, piled raspberry-red wavy hair, cream ears and tail with brown tips, pink satin parade suit, one huge puffed sleeve.",
+  "idle": "She hugs her upright gilded poleaxe and points out a scratch on its blade, nobly suffering.",
+  "sad": "She kneels and weeps into the blue tassel of her upright poleaxe.",
+  "leisure": "She admires her profile in a small hand mirror held up in both roped hands, delighted.",
+  "rest": "She sleeps slumped back against a straw bale, both roped wrists across her brow.",
+  "talk": "She presses both roped hands to her heart and declaims, chin raised, eyes brimming with tears.",
+  "angry": "She stamps one boot and thrusts out her scratched elbow, glaring with a quivering lip.",
+  "surprised": "She swoons backward on one leg, both roped hands catching her ripped bodice.",
+  "torn": "The satin bodice, the huge puffed sleeve and one trouser leg are torn",
+  "celebrate": "She hugs a huge armful of roses to her chest, sobbing happily.",
+  "a": "She stands tall, the gilded poleaxe raised high in both hands, as the rival gladiator reels backward.",
+  "b": "She bows deeply, the gilded poleaxe swept low in both hands, the rival gladiator sprawled flat.",
+  "other": "rival gladiator",
+  "windup": "She whirls to the left, the gilded poleaxe high behind her in both hands, chin proud.",
+  "attack": "She chops the gilded poleaxe down far to the right with both hands, lunging, crying out passionately.",
+  "carry": "Gilded poleaxe upright before her in both hands",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "catkin-woman/thrall-lightning-3",
+  "who": "A catkin woman, voluptuous bombshell build, caramel skin, long honey-gold waves over one eye, leopard-spotted ears and long tail, cyan satin bandeau and short wrap skirt.",
+  "idle": "She twirls the long silver pipe between her fingers, sparks circling her hand, smiling knowingly.",
+  "sad": "She kneels, chin in hand, watching a tiny raincloud drizzle into her glass jar.",
+  "leisure": "She crouches and teases a tiny mouse made of sparks with her tail tip, grinning.",
+  "rest": "She dozes sitting, arms and tail wrapped around her softly glowing jar, cheek on its lid.",
+  "talk": "She whispers behind her silver pipe and beckons with one finger, eyes half closed.",
+  "angry": "She smiles sweetly while crushing a crackling spark in her raised fist.",
+  "surprised": "She holds up her torn bandeau with both arms, wide-eyed, her hair standing on end.",
+  "torn": "The satin bandeau, the wrap skirt and one stocking are torn",
+  "celebrate": "She blows heart-shaped smoke rings from her silver pipe, kicking up one slipper behind her.",
+  "a": "She puffs a small thundercloud through her pipe into a jar on a stool, cork raised high.",
+  "b": "She leans down and presses the cork into the jar on the stool, pipe between her smiling lips.",
+  "other": "",
+  "windup": "She leans far back to the left, drawing a deep breath, the silver pipe raised in her right hand.",
+  "attack": "She lunges to the right and blows hard through the long silver pipe, eyes gleaming.",
+  "carry": "Pipe in right hand, jar on left hip",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "sear",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cork squeaks in tight",
+   "work loud": "soft",
+   "work beside": "electric hum and crackle",
+   "leisure": "electric hum and crackle"
+  }
+ },
+ {
+  "id": "catkin-woman/thrall-natural-weapons-3",
+  "who": "A catkin woman, tall and willowy, deep bronze skin, blunt smoke-white bob, glowing silver eyes, very thick spotted snow leopard tail, cropped verdigris top, chained bare ankles.",
+  "idle": "She stands perfectly still, hands folded, her silver eyes glowing in an empty face.",
+  "sad": "She sits with her knees drawn up, hugging her thick tail and hiding her face in it.",
+  "leisure": "She balances a small bird's skull on one raised fingertip, studying it calmly.",
+  "rest": "She sleeps sitting bolt upright on a stone block, her thick tail wrapped over her chained feet.",
+  "talk": "She lays one finger on her closed lips, staring coldly ahead.",
+  "angry": "She slowly bares her long fangs, head lowered, silver eyes blazing, tail lashing.",
+  "surprised": "She drops to all fours, back arched, thick tail bristling, eyes wide with shock.",
+  "torn": "The sackcloth top, one long sleeve and both trouser legs are shredded",
+  "celebrate": "She stands with eyes shut and chin lifted, her thick tail curling high behind her, quietly content.",
+  "a": "She stands tall with one palm raised high, staring coldly as the rival gladiator charges at her.",
+  "b": "She leans in with her palm pressed low, staring coldly as the rival gladiator sinks to her knees.",
+  "other": "rival gladiator",
+  "windup": "She coils back to the left on her chained feet, both hands drawn back, fangs bared.",
+  "attack": "She springs off both chained feet to the right, hands grasping forward, fangs biting down fiercely.",
+  "carry": "Nothing, both hands clasped behind her back",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "bite",
+    "touches": "bone",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "bag or body flops down",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

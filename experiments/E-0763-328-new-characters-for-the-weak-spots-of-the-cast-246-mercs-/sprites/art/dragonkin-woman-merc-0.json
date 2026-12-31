@@ -1,0 +1,176 @@
+[
+ {
+  "id": "dragonkin-woman/weapon-and-shield-5",
+  "who": "Dragonkin woman, voluptuous, deep brown skin, big honey-blonde curls over one shoulder, black gold-tipped horns, heavy black tail, slender rapier, small golden shell buckler",
+  "idle": "She points her rapier at the floor before her, smiling sweetly, waiting to be obeyed.",
+  "sad": "She turns a second wine glass upside down on a little table, quiet and lonely.",
+  "leisure": "She flicks one toy soldier out of its neat row on a small table, coolly amused.",
+  "rest": "She sits slumped on a stool, eating grapes from the upturned buckler in her lap.",
+  "talk": "She reaches out to flick away dust with two fingers, sweetly giving orders.",
+  "angry": "She bends her rapier into a tight bow between both hands, smiling icily.",
+  "surprised": "She has landed bottom-first in her buckler, legs in the air, curls tumbled, utterly astonished.",
+  "torn": "one long velvet sleeve, one shoulder and the side of the long skirt",
+  "celebrate": "She holds up a honey cake speared on her rapier, beaming proudly.",
+  "a": "She raises her rapier high like a conductor's baton while the pilloried woman stretches up, wailing.",
+  "b": "She sweeps her rapier down low like a conductor's baton while the pilloried woman sags, sobbing.",
+  "other": "pilloried woman",
+  "windup": "She coils back to the left behind her buckler, rapier drawn back high, smiling coldly.",
+  "attack": "She sweeps the buckler aside and lunges far to the right, rapier stabbing at full stretch.",
+  "carry": "Rapier as right-hand cane, buckler on hip",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-woman/faith-5",
+  "who": "Dragonkin woman, hourglass build, warm brown skin, very long cinnamon-red waves in a loose high knot, swept-back olive horns, heavy olive tail, thick red silk cord",
+  "idle": "She beckons with a loop of her red cord, winking, one hip cocked.",
+  "sad": "She watches the lovers' knot in her red cord slip open between her hands, heartbroken.",
+  "leisure": "She plucks the petals off a daisy, peeking ahead with a sly, hopeful grin.",
+  "rest": "She sleeps on her back, legs propped on a big cushion, hugging her coiled cord, smiling.",
+  "talk": "She hooks her two little fingers together in front of her, merrily explaining love.",
+  "angry": "She yanks her high hair knot loose with both hands, glaring hotly, waves tumbling down.",
+  "surprised": "She hops on one foot, hopelessly tangled in her own red cord, blushing and delighted.",
+  "torn": "one thin strap, the side lacing and the short silk hem",
+  "celebrate": "She skips rope with her long red cord, high in the air, laughing loudly.",
+  "a": "She holds a little wooden charm out at arm's length, lips puckered, eyeing it fondly.",
+  "b": "She pulls the little wooden charm in to her lips and kisses it, glowing rosy.",
+  "other": "",
+  "windup": "She leans far back to the left, whirling the bronze-knotted end of her cord high overhead.",
+  "attack": "She flings herself forward, slamming the cord's bronze knot down far to the right, grinning fiercely.",
+  "carry": "Red cord draped shawl-like over both shoulders",
+  "swing": "both",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "holy light rings",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-woman/nature-6",
+  "who": "Dragonkin woman, tall and willowy, bronze skin, hip-length straight sapphire hair, gold leaf circlet, tall gold horns, heavy sapphire tail, long apricot train, gilded long-spouted urn",
+  "idle": "She tips one single drop from her urn's long spout, gazing serenely down at it.",
+  "sad": "She bends over a withered peach twig in a pot, watering it drop by drop.",
+  "leisure": "She carves her own likeness into a big peach stone, admiring it at arm's length.",
+  "rest": "She sits on a low stump, trickling water from her urn over her bare feet, relieved.",
+  "talk": "She holds out a golden peach on one languid hand, chin high, graciously granting it.",
+  "angry": "She lifts her long train clear of the ground with one hand, staring down in cold disgust.",
+  "surprised": "She staggers, drenched by the urn tipped over her own head, gilded leaves scattering, regal lips agape.",
+  "torn": "the long silk sleeve, the floor-length train and some gilded leaves at the waist",
+  "celebrate": "She tosses golden peaches high into the air, arms flung wide, smiling like a goddess.",
+  "a": "She holds out her train like a basket, one hand raised high above a small peach tree.",
+  "b": "She taps the small peach tree's bough, and ripe peaches drop into her held-out train.",
+  "other": "",
+  "windup": "She twists far to the left, hauling the heavy urn back high by its long spout.",
+  "attack": "She swings the heavy urn by its spout far out to the right, coldly certain.",
+  "carry": "Urn on the right shoulder, hand steadying it",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [
+     "liquid"
+    ],
+    "loud": "normal"
+   },
+   "work": "soft thing drops",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "dragonkin-woman/animal-companion-5",
+  "who": "Dragonkin woman, hourglass build, warm brown skin, choppy turquoise hair, short black horns, heavy cobalt tail with orange-tipped spikes, striped orange wrap, beside a tall-crested cassowary",
+  "idle": "She bounces on her toes, scratching her cassowary's neck, grinning and itching to go.",
+  "sad": "She tugs her fringe down over her eyes, sorry, while her cassowary nudges her elbow.",
+  "leisure": "She cheers on two big beetles racing along her outstretched forearm, thrilled.",
+  "rest": "She sits with one foot pulled up on her knee, picking thorns from its sole, wincing.",
+  "talk": "She acts out a huge leap with one hand flying over the other, eyes blazing.",
+  "angry": "She stamps one foot and hisses, her cassowary stamping and hissing in step beside her.",
+  "surprised": "She flips head over heels above her cassowary's crest, arms and tail flailing, wide-eyed.",
+  "torn": "the hanging sash end, the skirt's hem and one ankle wrap",
+  "celebrate": "She and her cassowary leap up and bump chests in mid-air, wildly happy.",
+  "a": "She crouches low under a slim shrine post, a wooden charm in her raised hand, grinning.",
+  "b": "She springs straight up beside the slim shrine post, hanging the wooden charm on its top.",
+  "other": "",
+  "windup": "She crouches back to the left, fists drawn up, her cassowary rearing beside her, both ready to spring.",
+  "attack": "She flies to the right in a full-stretch kick, her cassowary kicking its claws out beside her.",
+  "carry": "Right hand on the walking cassowary's back",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "leather",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "jump and land",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "ants and beetles clicking"
+  }
+ },
+ {
+  "id": "dragonkin-woman/spirit-nature-5",
+  "who": "Dragonkin woman, voluptuous, ruddy tan skin, two thick straw-blonde braids with red feathers, short cream horns, heavy brick-red tail, feather-fringed red kilt, glowing ember-gold rooster spirit",
+  "idle": "She hitches up her broad sash with both hands, chin up, her rooster spirit strutting behind.",
+  "sad": "She slumps over her ale keg, chin on her arms, her rooster spirit patting her head.",
+  "leisure": "She toots a little wooden rooster whistle she has just carved, cheeks round, knife in hand.",
+  "rest": "She sits snoring with her arms round her ale keg, her rooster spirit roosting on top.",
+  "talk": "She slaps her knee, roaring with laughter in the middle of her own joke.",
+  "angry": "She puffs out her chest, fists clenched, her rooster spirit flaring its wings wide behind her.",
+  "surprised": "She doubles over, cheeks puffed and eyes popping, braids flung forward, red feathers flying everywhere.",
+  "torn": "one rolled sleeve, the shirt's side below the bust and the kilt's hem",
+  "celebrate": "She stomps a rooster dance, elbows flapping like wings, one knee high, laughing.",
+  "a": "She raises both fists high above an upright shrine drum, laughing.",
+  "b": "She thumps both fists down on the upright shrine drum, laughing.",
+  "other": "",
+  "windup": "She winds up a huge punch far back to the left, her rooster spirit curling round her fist.",
+  "attack": "She hurls a haymaker far to the right, her rooster spirit blazing round her fist.",
+  "carry": "Keg under right arm, rooster spirit strutting alongside",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "drum beat",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": "flute or pipes"
+  }
+ }
+]

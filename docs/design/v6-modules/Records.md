@@ -36,7 +36,7 @@ It listens to everything and remembers what will be told: this week in the repor
 | `Comments` | who said what, with the line's expression (3879), on the paper and in the report |
 | `Sums` | gold by where it came from and went; Prestige, average Morale, average Terror, Control, Defiance at the week's end; made and used for each good; how many went hungry *(Claude's: for the goal "nobody hungry all winter")* |
 | `Quest` | place, squad, won or lost, most valuable, wounds, gold, prizes; or none |
-| `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned (a lesson from which level to which), was lent out, became a thrall; what was sold; **who was held back by Morale:** the unit, the skill, the Morale needed (2155). **In one small line each, left out first when the page is full:** a request that ran out, a newcomer who got tired of waiting, a lesson or conversion that waited, a treatment nobody could pay *(Claude's)* |
+| `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned (a lesson from which level to which), was lent out, became a thrall; what was sold; **who was held back by Morale:** the unit, the skill, the Morale needed (2155). **In one small line each, left out first when the page is full:** a newcomer who got tired of waiting, a lesson or conversion that waited, a treatment nobody could pay *(Claude's)* |
 
 **Table `Year`, by year and unit:** seven sums: damage dealt, damage taken, work done, skill checks passed, XP gained, wounds, gold from being lent out. *(Claude's)* Kept as sums; the awards are worked out from them.
 
@@ -84,15 +84,16 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Work `Worked`, `Made` | | | the strip of buildings | work |
 | Fort `BuildingBuilt`, `TierRaised` | | yes | | |
 | Relations `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | all but a new friend or rival (3484) | good and best friends, sworn enemies, love, break-ups. A wedding is the week's event (4011) and no small news beside it | | |
-| Relations `ChildLost` | yes | yes: "nobody is left here for their child to come home to" *(Claude's)* | | |
+| Relations `ChildLost` | yes | yes: "their child went away with them" before the first birthday, "nobody is left here for their child to come home to" after it *(Claude's)* | | |
 | Trade `GoodsDelivered`, `LoanWorked`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | sold | side quest done | side quests, captives, gold | loan gold |
 | Finds `RareFound` | yes | if important | | |
 | Epithets `EpithetEarned` | yes | only when not the first (3305) | | |
 | Prestige `RungReached`, `TierLost`, `TierRegained` | | the two last | next prize | |
 | Events `EventCame` | yes | it is the front | | |
-| Factions `WorkStopped`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
+| Factions `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
 | Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
 | Training `LessonGiven`, `LessonFinished` | | | learned | |
+| Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Captives `ConversionWaits`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
 | Stock `Spoiled`, `RanOut`, `FellInDebt`; Needs `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | | | gold by source, Morale, goods running out | |
 
 ## 6. Numbers others may raise
@@ -216,7 +217,7 @@ None of them is a home step.
 
 ## 12. Doesn't fit yet
 
-- **A new tier's event has no star, and the paper's size now hangs on it.** The 342 stories of a new Prestige tier have none; the family's events have theirs now (4031). *Smallest mend:* one field in those rows. Which: part 13.
+- **A new Prestige tier is an event in the paper like any other** (4075), queued, its size by its star like all. Its 342 rows have no star yet: the import gives them 4★, as a birth or wedding has *(Claude's, one number; the designer may change it)*.
 - **A goal's step may ask for "enough food before the winter".** No source says how much is enough. To be set with the goal's text.
 - **The week's tiny story of one worker (1461)** gives a mood, so it isn't Records'. If it stays, it belongs to Events. See part 13.
 
@@ -224,6 +225,6 @@ None of them is a home step.
 
 ## 13. Questions for the designer
 
-**How big a new Prestige tier stands in the paper: the designer sets it** (4030: "leave it to me"). One field in its rows; nothing waits for it. *(Settled: the family's events: return 5★, birth and wedding 4★, pregnancy and first birthday 3★, 4031.)*
+None. *(Settled: the family's events: return 5★, birth and wedding 4★, pregnancy and first birthday 3★, 4031.)*
 
 *(Settled: The week's tiny story goes: "i think just remove … nobody seems to read those", 1889.)*

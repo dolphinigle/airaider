@@ -1,0 +1,142 @@
+[
+ {
+  "id": "northerner-man/thrall-ranged-unorthodox-3",
+  "who": "Nordic man, towering and hugely muscled, bare-chested, two tight sandy braids, short chin beard, iron collar, chained bracers, huge iron ball on a chain",
+  "idle": "He balances his huge iron ball high on one palm, grinning with tired pride.",
+  "sad": "He stands bowed, pressing both iron bracers to his eyes, his beard trembling.",
+  "leisure": "He sits on his iron ball, blissfully licking a big salt crystal.",
+  "rest": "He slumps against his iron ball, pressing a chunk of river ice to his sore shoulder.",
+  "talk": "He pats the iron ball on his hip and eagerly holds up two fingers.",
+  "angry": "He stamps one foot on the iron ball and yanks its chain upward, scowling, insulted.",
+  "surprised": "He folds over the iron ball slamming into his belly, feet off the ground, blinking wide.",
+  "torn": "both breeches legs ripped to the upper thigh, belly band in shreds, hips covered",
+  "celebrate": "He skips rope with the long chain between his bracers, knees high, laughing.",
+  "a": "He squats low, hugging a brimming water barrel between his knees, grinning with effort.",
+  "b": "He stands tall, the same brimming water barrel hoisted onto his shoulder, grinning proudly.",
+  "other": "",
+  "windup": "He leans far back to the left, the iron ball tucked against his neck, grinning fiercely.",
+  "attack": "He lunges right and shoves the iron ball off his outstretched hand, its chain streaming behind.",
+  "carry": "Iron ball on the right shoulder, chain hanging",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "liquid sloshing",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/thrall-fae-3",
+  "who": "Slavic man, towering and hugely muscled, dark braided rows, thick forked brown beard, half-bare chest, iron collar, shoulder chains, knotted club with violet sparks",
+  "idle": "He grinds the head of his sparking club into his palm, grinning, itching for a fight.",
+  "sad": "He sits facing a narrow stone wall, thumping it glumly with his forehead.",
+  "leisure": "He squats and cracks a big marrow bone between his back teeth, savagely happy.",
+  "rest": "He sleeps sitting up, legs sprawled, snarling, hugging his club like a doll.",
+  "talk": "He leans in and shakes a fist as if gripping somebody's collar, growling.",
+  "angry": "He rips the long sleeve off his own tunic, roaring with rage.",
+  "surprised": "He reels backward on one heel, arms flung wide, teeth bared, his tunic bursting to rags.",
+  "torn": "tunic burst open to the sash, sleeve in ribbons, one trouser leg split to the thigh",
+  "celebrate": "He headbutts an empty ale keg to splinters between his hands, grinning wildly.",
+  "a": "He swings the grown troublemaker back by the belt, the troublemaker dangling and flailing, teeth clenched.",
+  "b": "He flings the grown troublemaker forward by the belt, the troublemaker tumbling headfirst, grinning furiously.",
+  "other": "grown troublemaker",
+  "windup": "He twists far to the left, the sparking club cocked high behind his shoulder, teeth bared.",
+  "attack": "He swings the sparking club sidelong to the right at full stretch, teeth snapping.",
+  "carry": "Club dragged behind in the right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "stumble and fall",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "chewing or gnawing"
+  }
+ },
+ {
+  "id": "northerner-man/thrall-single-weapon-3",
+  "who": "Nordic man, heavy and muscular with a round belly, copper-gold side part, big walrus moustache, brass splint cuirass, polished iron collar, broad seax, fur slippers",
+  "idle": "He stands proudly at attention, seax on his shoulder, fur slippers tucked under one arm.",
+  "sad": "He kneels and holds one fur slipper to his cheek, his moustache drooping.",
+  "leisure": "He sits brushing a fur slipper on his knee with a tiny comb, beaming with devotion.",
+  "rest": "He sleeps sitting like a faithful hound, the fur slippers hugged under his chin.",
+  "talk": "He thumps his breastplate and raises one finger, eagerly agreeing.",
+  "angry": "He puffs himself up, crimson-faced, his broad seax half drawn from its sheath.",
+  "surprised": "He topples forward onto his round belly, arms and legs in the air, brass splints flying.",
+  "torn": "half the brass splints gone, shirt ripped open over one shoulder, one sleeve torn off",
+  "celebrate": "He marches with one knee high, raising a fur slipper overhead like a trophy, beaming.",
+  "a": "He raises his seax across his chest, eyes wide, as the gladiator lunges with a sword.",
+  "b": "He sweeps his seax outward, beaming, knocking the sword aside as the gladiator reels back.",
+  "other": "rival gladiator",
+  "windup": "He crouches, leaning back to the left, the broad seax raised high behind his head.",
+  "attack": "He leaps to the right and hacks the broad seax down, both feet off the ground.",
+  "carry": "Fur slippers on the left palm, seax belted",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "swords clash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/thrall-draconic-3",
+  "who": "Nordic man, huge, burly and hairy-chested, wavy light-brown hair, short beard, bare belly, iron collar, copper cowbell, big cheese wheel, broad-winged chestnut dragon",
+  "idle": "He hugs his big cheese wheel under his dragon's sheltering wing, anxious but steady.",
+  "sad": "He sits hunched and guilty, hugging his knees, his dragon's chin resting on his head.",
+  "leisure": "He sits churning butter in a small jar between his knees, humming contentedly.",
+  "rest": "He sleeps leaning back on his sitting dragon's belly, hugging its tail like a pillow.",
+  "talk": "He holds out a broken piece of cheese, stooping gently to coax somebody closer.",
+  "angry": "He clenches both fists, tearful and trembling, his dragon rearing up behind him.",
+  "surprised": "He curls himself around his cheese wheel, wincing, one foot lifted, his cowbell flying up.",
+  "torn": "shirt ripped off one shoulder and down the back, one trouser leg torn to the thigh",
+  "celebrate": "He swings from his upright dragon's neck, legs flying out, laughing with relief.",
+  "a": "He lifts his dragon's wing high beside the grown pilgrim, who cowers, his eyes kind.",
+  "b": "He folds his dragon's wing snugly round the grown pilgrim, who sinks against it, smiling softly.",
+  "other": "grown pilgrim",
+  "windup": "He leans back to the left, cheese wheel swung high behind him, his dragon crouching ready.",
+  "attack": "He lunges low to the right, bowling the cheese wheel away, his dragon bounding after it.",
+  "carry": "Cheese on right shoulder, left hand on cowbell",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "thump",
+    "touches": "food",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "fan or wings flapping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "id": "northerner-woman/thrall-bow-3",
+  "who": "Nordic woman, curvy hourglass build, long apricot-blonde low side tail, fringe veiling one eye, dark iron collar, splint cuirass, short raspberry skirt, slim yew bow",
+  "idle": "She hides her bow behind her back and points sideways at somebody else, smiling sweetly.",
+  "sad": "She stands hunched, wringing her long side tail in both hands, peeking up for pity.",
+  "leisure": "She leans in to a narrow plank wall, eavesdropping through a drinking horn, grinning slyly.",
+  "rest": "She sits on a low stool, rubbing salve under her iron collar, wincing.",
+  "talk": "She leans to the right and tattles behind her raised bow hand, eyes sliding sideways.",
+  "angry": "She yanks her long fringe aside and hisses through her teeth, her bow clenched low.",
+  "surprised": "She cowers behind her raised quiver, arrows spilling out of it, peeking over in fright.",
+  "torn": "cuirass splints cracked open at the waist, skirt ripped up one thigh, one boot split",
+  "celebrate": "She claps daintily with just her fingertips, turning her head aside to hide a smug smirk.",
+  "a": "She draws her bow fully, carefully aiming an arrow at a thin upright willow wand close by.",
+  "b": "She has just loosed her bow, and the arrow splits the thin upright willow wand in two.",
+  "other": "",
+  "windup": "She coils back to the left, one knee pulled high, an arrow raised overhead like a dagger.",
+  "attack": "She lunges far to the right, stamping down hard and jabbing the arrow downward, grinning spitefully.",
+  "carry": "Bow behind back, left hand; right touches fringe",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "stamp",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "bowstring",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

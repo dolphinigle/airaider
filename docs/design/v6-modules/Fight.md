@@ -109,13 +109,13 @@ No step of its own. Quests runs it inside its walk (`RoomPlayed`). **Dice:** pur
 | Table | Fields | Today |
 |---|---|---|
 | Abilities, 29 | id, name, whom it reaches (front; front and next; two; all), speed (slow, normal, quick), share of the hit, second share, what else it does, whom it may belong to | v5 `data/foes.json` `abilities` with `FOE_RULES` in `fight/abilities.ts` |
-| Archetypes, 16 | name, class, how well it stands in each place, how much of its budget is HP, its abilities | `data/foes.json` `archetypes` |
+| Archetypes, 20 | name, class, how well it stands in each place, how much of its budget is HP, its abilities | [enemy-classes.json](../enemy-classes.json) `classes` |
 | Our classes' abilities | class, abilities | `data/foes.json` `mercPools` |
 | Ability mods | name, on which abilities, for foes too or not, what it does with its size | `P.foes.abilityMods`, `modFits` in `abilities.ts` |
 | Starred foe mods, 5 | Tough, Resistant, Strong, Fast, Poisonous | `P.foes.starCurve` |
 | Counter mods, 12 | name, what it does with its size, which item answers it | `P.fight.counter`, `P.foes.length`; Enemy Mods page |
 | Elite mods, 4 | name, its size, its size when answered | `P.items.elite` |
-| Enemy kinds, 36 | name, resists, weak to, people or not, how it leans to each archetype, raider or not | [enemy-types.md](../enemy-types.md) (resist, weak); leans in `data/foes.json` `types` (the Fae take Unknown's until they have their own, *Claude's*) |
+| Enemy kinds, 36 | name, resists, weak to, people or not, how it leans to each archetype, raider or not | [enemy-types.md](../enemy-types.md) (resist, weak); leans in [enemy-classes.json](../enemy-classes.json) `kinds` |
 | Foe names | by kind and archetype | v5's lists; Fae in E-0654 `names/fae.json` |
 | Damage types, 6 | Physical, Fire, Frost, Lightning, Dark, Spirit | |
 
@@ -192,7 +192,7 @@ The item that answers also gives the squad × 1.8225 damage. (`t4Gain`) Only its
 **Making the foes** (R93 to R101; `fight/foes.ts`)
 
 26. **1 to 3 foes, each number equally likely.** (310)
-27. **The leader** (elite or boss) stands where its archetype is strongest; the other places are filled by how well an archetype stands there times how the kind leans to it.
+27. **The leader** (elite or boss) stands where its archetype is strongest; the other places are filled by how well an archetype stands there times how the kind leans to it: rare 1, medium 1.5, common 2 (4060). A class the kind leaves out has 0: it is never dealt, as leader neither. *Test:* 10,000 lines of each kind hold its 16 classes and no other.
 28. **Ability** by chance from the archetype's list; number of ability mods by the table for 1★ (normal), 2★ (elite), 3★ (boss) (`P.fight.modOdds`); each from the seven a foe may have, none twice. (141)
 29. **Starred mods:** an elite one (in an easy quest always Tough), a boss Tough and in hard and nightmare one more. Stars: easy 1; medium 1 to 1½; hard 2½ to 3½; nightmare 3½ to 4½. Size = 1.2 + 1.8 × ((★ − 1) ÷ 4)². *Test:* 3★: 1.65.
 30. **The fight's budget** = squad size × what an ordinary merc of that level does in a second (with the relic, mods and items they should have by then, `P.foes.eLevels`) × the length: 10 s, an easy leader 12, a boss 20 × the quest's own chance (0.95 to 1.05; the reward moves with it). Easy: × 0.8 to 1 on top.

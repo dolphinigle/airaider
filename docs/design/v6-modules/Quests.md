@@ -153,7 +153,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | Difficulties, 4 | mult, fights, checks, hazard size, pack, gold share, length, stars of foe mods | `P.quest`, `P.foes`, `P.loot.questGold` |
 | Mixes, 7 | name, difficulties, what opens it | v5 `quest/board.ts:48` |
 | Hazards, 6 | rule 27, as effects | |
-| Quest conditions, 7 | name, of what, what each changes, one line of text, badge, banner | rule 7. Drawn: Blood Moon and Dread Fog ([concept-art.md](../concept-art.md) "The mid-quest screen"), and the badge on a card in `screens/quest-4-complications.jpg` |
+| Quest conditions, 7 | name, of what, what each changes, one line of text, badge, banner | rule 7. Badges: E-0670 `where.json`, all seven; how it looks on the screen: Blood Moon and Dread Fog ([concept-art.md](../concept-art.md) "The mid-quest screen"), and the badge on a card in `screens/quest-4-complications.jpg` |
 | Quest texts | place, who asks, text | E-0683 `quest-texts.jsonl`, 7,740 |
 | Envoys' first words; what a merc answers | place, faction, line; archetype, line with its expression | E-0725 `lines.json`; E-0684 `final/`, expressions E-0754 `final/` |
 | Wound stars and their fees | | Units; `roster/injury.ts` |
@@ -193,7 +193,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
    Sources: [events.md](../events.md), rows 12, 13, 41 to 43 (3971, 3974, 3989). *The numbers of the enemy on the rise and of the bounty stand in no source; Claude's: as a land in danger and as a land's good week, until the balancer sets them. That the rise has a sure card is Claude's too: else most weeks nobody would notice it.*
    - **A card takes on what runs when it is dealt, and keeps it until it goes** *(Claude's; v5 stamped it on the card too)*. So a nightmare from last week stays as it was, and one dealt under a Blood Moon keeps it. Several add up as every `Stat` does. *Test:* a Blood Moon, and the card lies in the land in danger: foes 100 + 40 + 25 = 165%, reward 165%.
-   - **The sure card** *(how: Claude's)*: is there no ordinary card that fits, one moves there: the first that serves no other condition. For a land or country it gets a place there; for an enemy one of its ten places. It keeps difficulty, wish and pay. Each week again, as long as the condition runs. Oldest condition first; when no card is left to move, the youngest goes without. *Test:* three cards, none on the coast, none against vampires; a danger on the grey coast and a bounty on vampires: the first card moves to the coast, the second to the vampires.
+   - **The sure card** *(how: Claude's)*: is there no ordinary card that fits, one moves there: the first that serves no other condition and whose wish the new place's enemy fulfils (a war's quest stays with its enemy); is there none, the condition goes without this week. For a land or country it gets a place there; for an enemy one of its ten places. It keeps difficulty, wish and pay. Each week again, as long as the condition runs. Oldest condition first; when no card is left to move, the youngest goes without. *Test:* three cards, none on the coast, none against vampires; a danger on the grey coast and a bounty on vampires: the first card moves to the coast, the second to the vampires.
    - **A card at home** (a raid) takes what lies on all quests and on its enemy, never what lies on a land or country *(Claude's)*.
    - **What the texts promise is what the card shows:** the reward on the notice has the shares in it already.
 8. **Fights and checks:**
@@ -220,10 +220,10 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 **The checks**
 
 16. **The prize's curio** is the one of the place that holds that kind of thing.
-17. **Other checks are hazards.** Hard and nightmare: 15% the quest ends (**Gate**). All: 15% **Wound**. Else evenly Healing (only after a fight), Injure, Strengthen, Weaken. A Gate that the fitting squad passes less than half the time is dealt again as something else. (212, 216; `checkFailChance`, `gateMinChance`)
+17. **Other checks are hazards.** Hard and nightmare: 15% the quest ends (**Gate**). All: 15% **Wound**. Else evenly Healing (only after a fight), Injure, Strengthen, Weaken. **Who could pass it is never asked** (4074; v5 dealt a Gate again that its squad passed less than half the time). (212, 216; `checkFailChance`)
 18. *(Claude's)* **No kind of hazard twice in one quest,** as a place has one curio for each. **The curio that holds a recruit or a captive has a version for each sex** (3965, 3966; the other sex of the 721 is being drawn, E-0676): the one that is switched on is dealt, and with both on one of the two by dice *(by dice: Claude's)*. Another curio with a person of the sex switched off is passed over (3845) for another hazard, or for a prize the curio with gold. The setting is Units' (`PeopleSettings`, `Shown`); it is read when a card is dealt, and covers the enemies too (273): of a kind's pictures only those of the sex that is switched on are dealt; a kind without one keeps what it has.
 19. **Size h:** medium 0.5, hard 0.75, nightmare 1, each ± 0.1. If Strengthen or Weaken comes right before the boss, it is made smaller so that it matters as much (`bossShare`). *Test:* medium, h 0.5 before the boss of a two-fight quest: 0.097.
-20. **Which skill:** one of the curio's; first those the fitting squad passes with 25% or more, else somebody at home does, else any; among them one not yet used in this quest. A wish's skills weigh 5; an odd quest asks for its skill three times in four. (1064, 1122)
+20. **Which skill:** one of the curio's by chance, one not yet used in this quest first. **Never by what the company can do** (4074, replaces 1064: v5 leaned to skills its squad passes). The chance on the card tells the player whom the quest suits. A wish's skills weigh 5; an odd quest asks for its skill three times in four. (1064, 1122)
 
 **The items**
 
@@ -275,7 +275,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 **The success chance** (3125, 3740, 3749; v6-build section 5)
 
 38. **Won means: every fight won and no Gate failed.** A lost prize doesn't count against it.
-39. **The squad it is worked out for** *(Claude's, after v6-build)*: each unit gets a quick score: HP × damage a second against this enemy (weak × 2, resist × ½, half through Ethereal for Melee and Ranged, a third less with no fighting skill, the odd rule). People in the Infirmary come last. Take the best six, and the best at each check. Every squad of the right size from these with a Merc in it plays the quest once *on average* (Fight, "Average"). The one that comes furthest, then with most HP left, then fewest wounds, then the lowest ids. **Card and Auto use this one.** Places a player has filled stay; Auto fills the rest the same way.
+39. **The squad it is worked out for** *(Claude's, after v6-build)*: each unit gets a quick score: HP × damage a second against this enemy (weak × 2, resist × ½, half through Ethereal for Melee and Ranged, a third less with no fighting skill, the odd rule). People in the Infirmary come last. Take the best six, and the best at each check. Every squad of the right size from these with a Merc in it plays the quest once *on average* (Fight, "Average"). The one that comes furthest, then with most HP left, then fewest wounds, then the lowest ids. **Card and Auto use this one.** *The dealing of a quest never asks for it* (4074). Places a player has filled stay; Auto fills the rest the same way.
 40. **Order in the squad:** Melee at the front, the one with most HP first; Ranged last. *(Claude's: the place bonuses say so.)*
 41. **Is it clear?** The average quest once more with foes 1.5 times as strong: still won: **safe**. With foes at two thirds: still lost: **hopeless**. Else **close**. *(E-0750: at 1.5 times, squads win 2% on average, 25% at most; at two thirds 95%; 80 of 90 quests lie outside.)*
 42. **Only close ones get test fights,** the whole quest with test dice: 24, and if they neither all won nor all lost, up to 64 (`oddsFirstRuns`, `oddsRuns`; off by 4 points on average). In between the number is shown as still being worked out.
@@ -297,7 +297,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
 ## 12. Doesn't fit yet
 
-1. **Five of the seven conditions have no badge and banner of their own.** Drawn are Blood Moon and Dread Fog; the badges in `quest-4` name things of the old list ("Blizzard over the north", "Favourable Omens"). *Smallest mend:* five small round badges; the banner is one cloth in a colour of its own with the game's text on it.
+1. **The seven conditions' badges are drawn as one set** (E-0670 `where.json`, "Quest conditions / …"; accepted, point 4061). The banner is one torn cloth for all, with the game's text and the badge on it, in the badge's colour *(Claude's)*: land in danger dark red, good week pale blue, enemy on the rise orange, bounty dark green, faction's region violet, Blood Moon dark red with the red moon, Dread Fog blue-grey.
 2. **"Material" in the curio files** means relic. The import renames it once.
 3. **v5's regions** (north, dry lands ...) are groups of its own biomes. The new map has 44 lands with a biome each. Events must name its regions by those.
 

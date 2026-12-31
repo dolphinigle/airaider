@@ -1,0 +1,172 @@
+[
+ {
+  "id": "westerner-man/crossbow-5",
+  "who": "European man, huge and burly with a barrel chest, slicked-back red-brown hair, full beard, bolt strap across his bare chest, hot magenta sash",
+  "idle": "He gives a lazy salute with the wrong hand, crossbow on his shoulder, grinning crookedly.",
+  "sad": "He squats and scratches a little castle gate into the dust with a bolt, wistful.",
+  "leisure": "He shoots his crossbow straight up one-handed, the bolt piercing a tossed pretzel, delighted.",
+  "rest": "He lounges against his bundled bolt strap, boots crossed high on a barrel, smirking drowsily.",
+  "talk": "He lounges on one elbow against thin air, jerking his thumb back over his shoulder, grinning.",
+  "angry": "He rips off his bolt strap and flings it away, bolts flying, roaring with rage.",
+  "surprised": "He yelps and lurches forward, a bolt pinning the seat of his breeches to a post.",
+  "torn": "both breeches legs ripped wide open, the sash in rags, hips covered",
+  "celebrate": "He goose-steps with one leg kicked high, twirling the crossbow overhead like a baton, laughing.",
+  "a": "He heaves the crank of a small post-mounted crossbow up high with both hands, grinning.",
+  "b": "He shoves the crank of the small post-mounted crossbow down low with both hands, grinning.",
+  "other": "",
+  "windup": "He leans far back to the left, one foot raised to stomp, crossbow hoisted stock-up overhead.",
+  "attack": "He stomps down and clubs the crossbow's stock far out to the right, grinning wildly.",
+  "carry": "Crossbow on right shoulder, left thumb in sash",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wooden crank or winch",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/animal-companion-5",
+  "who": "Roman man, athletic with a narrow waist, glossy black side-swept waves, half coral, half midnight-blue tunic open over his abs, a tawny caracal beside him",
+  "idle": "He scratches the chin of his caracal, which stretches up against his thigh, smiling sideways.",
+  "sad": "He crouches and holds out a treat, crestfallen, while his caracal turns its back on him.",
+  "leisure": "He struts with chest puffed and nose in the air, mocking, his caracal strutting behind.",
+  "rest": "He sits on a boulder soaking his bare feet in a brook, his caracal pawing for fish.",
+  "talk": "He leans in with a hand cupped to his ear, smiling sweetly, coaxing out a secret.",
+  "angry": "He smiles icily and strokes the hissing, bristling caracal in his arms.",
+  "surprised": "He lands sitting on his caracal's tail, gasping, as the cat shoots up screeching.",
+  "torn": "the tunic slashed off one shoulder and across the stomach, one sleeve hanging",
+  "celebrate": "He rises on one toe, hands cupping invisible cheeks, and kisses the air with a flourish.",
+  "a": "He leans back from a wooden mask on a small stand, paintbrush raised high, smiling slyly.",
+  "b": "He leans in and sweeps the paintbrush across the wooden mask's smile on its small stand.",
+  "other": "",
+  "windup": "He sways far back to the left, arms flung wide in welcome, his caracal coiled behind him.",
+  "attack": "He lunges right into a sweeping embrace, smiling coldly, as his caracal leaps past his shoulder, claws out.",
+  "carry": "Right hand trailing on the heeling caracal's back",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "claw",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wet paintbrush strokes",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/holy-5",
+  "who": "European man, slender and long-legged, sleek jaw-length honey-blond hair, one-shouldered lemon-yellow velvet top, dark hose, a slim bow of golden light",
+  "idle": "He tucks his hair behind his ear with the tip of a glowing arrow, smirking.",
+  "sad": "He sits hugging his knees, gazing at a fading golden arrow between his fingers.",
+  "leisure": "He plucks the petals off a daisy and smirks knowingly at the last one.",
+  "rest": "He sits on a rock, hose rolled up, dangling his bare feet in a brook, content.",
+  "talk": "He draws a glowing heart in the air with one fingertip, smirking teasingly.",
+  "angry": "He crushes a glowing arrow in his raised fist until its light dies, coldly unsmiling.",
+  "surprised": "He stumbles, tangled in his own glowing bowstring, blushing with his lips parted.",
+  "torn": "the velvet top ripped open across chest and stomach, its long sleeve in shreds",
+  "celebrate": "He shoots a glowing arrow straight up, golden hearts showering down round him, beaming.",
+  "a": "He stretches up on tiptoe and touches a glowing arrow to a tall candle's wick, smirking.",
+  "b": "He leans back from the tall candle and lowers the glowing arrow to his hip, smirking.",
+  "other": "",
+  "windup": "He leans far back to the left, the light bow upright and fully drawn, smirking.",
+  "attack": "He looses the golden arrow, bow arm thrust far out to the right, winking.",
+  "carry": "Bow over bare shoulder, left hand on hip",
+  "swing": "right",
+  "grip": "left hand",
+  "sounds": {
+   "attack": {
+    "start": "bow",
+    "blow": "stab",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "holy light rings",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/nature-6",
+  "who": "Roman man, towering and massively muscled, close-cropped black hair, heavy straight brows, blank face, tight artichoke-green shirt, bone half-apron, wicker back-basket",
+  "idle": "He holds up one fat artichoke in one hand and his hooked knife in the other, unblinking.",
+  "sad": "He stands with head bowed over a wilted artichoke seedling dangling from his hand, blank-faced.",
+  "leisure": "He bends down to a tall purple artichoke flower, nose touching it, staring blankly.",
+  "rest": "He sits on his upturned basket, chewing a raw artichoke leaf by leaf, blank-faced.",
+  "talk": "He points off to the right with an artichoke at arm's length, completely blank-faced.",
+  "angry": "He tears the leaves off an artichoke, a heap of them at his feet, staring coldly.",
+  "surprised": "He topples backwards stiff as a plank, blank-faced, artichokes raining from his basket.",
+  "torn": "the knitted shirt shredded open across the chest, one breeches leg ripped",
+  "celebrate": "He sticks a big purple thistle bloom in his hair, standing stiffly to attention, deadpan.",
+  "a": "He bends down and hooks his knife under a fat artichoke on a low plant, blank-faced.",
+  "b": "He straightens over the low plant and drops the artichoke over his shoulder into his basket, blank-faced.",
+  "other": "",
+  "windup": "He twists far back to the left, the hooked knife upright behind his shoulder, blank-faced.",
+  "attack": "He lunges right and hooks the knife upward at full reach, as if harvesting, blank-faced.",
+  "carry": "Full basket on back, knife in right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "blade slices through stalks",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/two-handed-graceful-5",
+  "who": "European man, thin and wiry, freckled, untidy bright copper hair and stubble, pale lavender quilted jack with wide hanging sleeves, a long slim two-handed messer",
+  "idle": "He drags a comrade's dropped pack behind him by its strap, sneering wearily.",
+  "sad": "He kneels at a small grave marker, scraping its letters clean with his thumbnail, grieving.",
+  "leisure": "He scribbles corrections into a fencing manual with a stub of charcoal, snorting with scorn.",
+  "rest": "He sits with one ankle on his knee, boots off, grumpily picking burrs from his hose.",
+  "talk": "He holds up a badly bent sword and counts off its owner's blunders, sneering.",
+  "angry": "He yanks one arm back as if hauling a straggler by the collar, bellowing over his shoulder.",
+  "surprised": "He trips over a dropped shield, arms flailing, eyes wide with shock.",
+  "torn": "the quilted jack slashed open down the chest, one hanging sleeve ripped off",
+  "celebrate": "He ruffles his own copper hair and hides a laugh behind his wide sleeve.",
+  "a": "He sets his chalk high on the board above the pilloried thrall, who rears back, pleading.",
+  "b": "He drags the chalk down the board, sneering, and the pilloried thrall sags in shame.",
+  "other": "pilloried thrall",
+  "windup": "He coils far back to the left, the messer upright behind his shoulder, glaring with contempt.",
+  "attack": "He slices the messer upward to the right at full stretch, one heel sliding back, sneering.",
+  "carry": "Messer trailing low behind in right hand",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "chalk on slate",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

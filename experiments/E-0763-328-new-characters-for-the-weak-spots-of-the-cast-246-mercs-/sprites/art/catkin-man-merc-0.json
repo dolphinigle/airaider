@@ -1,0 +1,174 @@
+[
+ {
+  "id": "catkin-man/leadership-6",
+  "who": "A towering, massively muscled tiger catkin man with blood-orange striped fur, a wild black topknot, bone-yellow full plate and a hot-magenta sash",
+  "idle": "He beckons you closer with one gauntleted finger, glaive ready, smiling slowly and hungrily.",
+  "sad": "He sits hunched among a few empty training helmets, chin on both fists, lonely.",
+  "leisure": "He sits bent over a tiny wooden toy soldier, painting its face with great tenderness.",
+  "rest": "He sleeps slumped on a low stool, smiling, both fists still boxing in his dream.",
+  "talk": "He leans down on his upright glaive, one open hand politely inviting somebody to fight.",
+  "angry": "He grinds the butt of his upright glaive into the cracking earth, whispering through bared fangs.",
+  "surprised": "He bursts out of his shattering breastplate, laughing with delight, one hand clutching his sash low.",
+  "torn": "breastplate shattered off chest and belly, one shoulder plate gone, thigh plates split",
+  "celebrate": "He hugs a big armful of dented helmets to his chest, purring with closed eyes.",
+  "a": "He leans back, blocking two grown recruits with his level glaive shaft as they charge into it, grinning.",
+  "b": "He shoves the level glaive shaft forward, grinning, and the two grown recruits topple over backwards.",
+  "other": "two grown recruits",
+  "windup": "He coils far to the left, glaive drawn back high in both hands, eyes burning.",
+  "attack": "He sweeps the glaive waist-high to the right at full reach, smiling with bared fangs.",
+  "carry": "Glaive on right shoulder, dented helmets in left",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "dull thump on a body",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "catkin-man/spirit-nature-5",
+  "who": "A thin, wiry black-and-white tuxedo catkin man with a white forelock, a half blue, half yellow hide suit and a big glowing parrot spirit",
+  "idle": "He clamps the glowing parrot's beak shut with one paw, smothering his own laugh with the other.",
+  "sad": "He stands slumped, the glowing parrot lying limp over his head, its wings drooping past his ears.",
+  "leisure": "He sits blowing a duck call with puffed cheeks while the glowing parrot quacks back at him.",
+  "rest": "He sleeps sitting, knees up, under the spread wing of his glowing parrot, both snoring open-mouthed.",
+  "talk": "He mouths words slyly behind one paw while the glowing parrot on his shoulder squawks them out.",
+  "angry": "He stamps his foot, arms folded, while the glowing parrot on his head screams with spread wings.",
+  "surprised": "He leaps up into the claws of his flapping glowing parrot and dangles there, wide-eyed.",
+  "torn": "hide suit split open down the chest, one leg ripped away to the thigh",
+  "celebrate": "He rolls on his back, both legs kicking high, holding his belly and crying with laughter.",
+  "a": "He kneels, a wooden charm in his left paw, poking a corded bright feather into it, tongue out.",
+  "b": "He kneels, the wooden charm in his left paw, pulling the feather's cord through high overhead, pleased.",
+  "other": "",
+  "windup": "He leans far back on one leg, kicking paw cocked, parrot raised high on his right hand.",
+  "attack": "He kicks far out to the right, laughing, the parrot diving forward off his right hand.",
+  "carry": "Glowing parrot on left shoulder, paws behind head",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "flap",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "thread pulled through cloth",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "parrot"
+  }
+ },
+ {
+  "id": "catkin-man/fire-5",
+  "who": "An athletic tiger catkin man with pale copper-orange striped fur, long wine-black hair tied low, an ink-teal silk robe and a broad amber sash",
+  "idle": "He catches one falling flame petal on the tip of his writing brush, cool and still.",
+  "sad": "He draws his burning hand back against his chest, still gazing longingly off to the right.",
+  "leisure": "He kneels upright, folding a small paper crane with great care, his sleeves pinned back.",
+  "rest": "He kneels with a perfectly straight back, sipping tea, his eyelids drooping with sleep.",
+  "talk": "He stands very straight, raising one halting palm to somebody, his face turned politely aside.",
+  "angry": "He snaps his writing brush in two with both hands, icy, flame petals flaring white around him.",
+  "surprised": "He snatches his burning robe shut over his chest, shocked, his long hair flying loose.",
+  "torn": "robe burnt off one shoulder, one sleeve gone, skirt burnt open to the thigh",
+  "celebrate": "He hides a small smile behind his raised sleeve while flame petals swirl high around him.",
+  "a": "He kneels, steadying a small paper lantern, his brush raised high to begin a glowing sign, calm.",
+  "b": "He kneels, steadying the small paper lantern, his brush swept down to finish the glowing sign, calm.",
+  "other": "",
+  "windup": "He twists away to the left, right sleeve swept back high, flame petals gathering around it.",
+  "attack": "He lunges and flings his right sleeve far to the right, blazing petals storming off it.",
+  "carry": "Writing brush upright in the right hand",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "swarm",
+    "touches": "",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "wet paintbrush strokes",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "paper and pages"
+  }
+ },
+ {
+  "id": "catkin-man/two-handed-graceful-5",
+  "who": "A towering, hugely muscled tiger catkin man with strawberry-gold striped fur, big sky-blue eyes, a narrow coral tabard and loose turquoise trousers",
+  "idle": "He stretches one paw high to volunteer, dao on his shoulder, beaming with perked ears.",
+  "sad": "He sits hugging his own thick tail to his chest, blinking big wet eyes.",
+  "leisure": "He sits very still, cross-eyed with delight at the butterfly on the tip of his nose.",
+  "rest": "He sits back and gulps from a raised bucket, water running happily down his chest.",
+  "talk": "He leans forward, nodding eagerly at somebody, already rolling up his wrist wraps to help.",
+  "angry": "He tries hard to growl, nose scrunched, both fists balled, tail puffed up thick.",
+  "surprised": "He spins round on one paw, arms flung wide, dizzy and wide-eyed, his clothes flying in ribbons.",
+  "torn": "tabard slashed to one hanging strip, trousers in ribbons up to the thighs",
+  "celebrate": "He dances on one paw, whirling his dao overhead with both hands, laughing out loud.",
+  "a": "He lifts a dripping soapy brush high, beaming, while the grown thrall in a small pillory shrinks back.",
+  "b": "He scrubs the grown thrall's face with the soapy brush, beaming, while the thrall kicks in the small pillory.",
+  "other": "grown thrall",
+  "windup": "He coils round to the left, dao drawn back high in both hands, grinning with excitement.",
+  "attack": "He whirls the dao waist-high to the right with both hands at full stretch, beaming.",
+  "carry": "Dao across both shoulders, wrists draped over it",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wet scrubbing",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "catkin-man/melee-natural-or-beast-5",
+  "who": "A towering, muscular snow leopard catkin man with silver rosetted fur, dark spectacle-like eye rings, a moss-gold waistcoat, lilac jabot and very long thick tail",
+  "idle": "He polishes his long forefinger claw on his lilac jabot, one brow raised, very smug.",
+  "sad": "He sits slumped on his big closed rulebook, silent, his long spotted tail drooping.",
+  "leisure": "He sits with a cheap novel, gleefully correcting its margins with a pen and red ink.",
+  "rest": "He slouches on a stool, blissfully soaking his one long claw in a tiny teacup.",
+  "talk": "He holds up his long spotted tail and counts off somebody's mistakes along it, lecturing smugly.",
+  "angry": "He covers his eyes with one hand, head thrown back, groaning at such dreadful footwork.",
+  "surprised": "He gapes at his open rulebook, speechless, fur on end, his clothes slashed open.",
+  "torn": "waistcoat slashed open down the chest, one sleeve gone, breeches ripped along both thighs",
+  "celebrate": "He takes a deep bow and pats himself on the back, gloating with closed eyes.",
+  "a": "He tilts up the chin of a grown thrall in a small pillory, his long claw raised high, lecturing.",
+  "b": "He holds up the grown thrall's chin and wags his claw down at the nose; the pilloried thrall squirms.",
+  "other": "grown thrall",
+  "windup": "He coils back to the left, right hand drawn high, one long claw hooked, smirking.",
+  "attack": "He lunges far to the right, hooking his one long claw through the air, triumphantly smug.",
+  "carry": "Rulebook under left arm, hands clasped behind back",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "claw",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

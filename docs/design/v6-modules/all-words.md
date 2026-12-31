@@ -153,7 +153,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Units | `TraitChanged` | Prestige |
 | Units | `XpGained`, `SkillLevelRose`, `LevelRose`, `SkillAdded`, `StarChanged`, `Wounded` | Records |
 | Units | `LeavingSet`, `LeavingTakenBack`, `SkillForgotten`, `AttackDealt`, `ArchetypesChanged`, `LookChanged`, `Renamed` | the screens only |
-| Fort | `BuildingBuilt` | Items, Factions, Trade, Prestige, Events, Records |
+| Fort | `BuildingBuilt` | Work, Items, Factions, Trade, Prestige, Events, Records |
 | Fort | `TierRaised` | Prestige, Records |
 | Fort | `RoomDemolished` | Work |
 | Fort | `TilesBought`, `AutoBought` | Work, Records |
@@ -162,7 +162,8 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Fort | `PlaceClosed`, `ToggleUndone`, `DecorationWon`, `DecorationPutUp` | the screens only |
 | Work | `GoodFirstMade` | Prestige |
 | Work | `JobGiven`, `TilePainted`, `Made`, `Worked`, `Treated` | Records |
-| Work | `JobLeft`, `ToggleStarved`, `TileStarved`, `TreatmentUnpaid`, `DutyBegan`, `DutyEnded` | the screens only |
+| Work | `JobLeft`, `ToggleStarved`, `TileStarved`, `DutyBegan`, `DutyEnded` | the screens only |
+| Work | `TreatmentUnpaid` | Records |
 | Items | `ItemGained` | Prestige |
 | Items | `ItemUsed` | Epithets, Records |
 | Items | `ItemSold` | the screens only |
@@ -171,14 +172,17 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Needs | `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | Records |
 | Training | `LessonStopped` | Captives |
 | Training | `LessonGiven`, `LessonFinished` | Records |
-| Training | `LessonBegan`, `LessonWaited` | the screens only |
+| Training | `LessonWaited` | Records |
+| Training | `LessonBegan` | the screens only |
 | Captives | `CaptiveWonOver` | Epithets |
 | Captives | `CaptiveTrained`, `ThrallMade` | Records |
-| Captives | `CaptiveTrainedSome`, `ConversionWaits`, `SentToPens` | the screens only |
+| Captives | `ConversionWaits` | Records |
+| Captives | `CaptiveTrainedSome`, `SentToPens` | the screens only |
 | Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildLost` | Records |
 | Relations | `WeddingDue`, `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
 | Finds | `Opened`, `ChestOpened`, `RareFound`, `UnitHired`, `UnitCaptured` | Records |
-| Finds | `FindCame`, `FirstFind`, `UnitTurnedAway`, `UnitTiredOfWaiting`, `LootGiven` | the screens only |
+| Finds | `FindCame`, `FirstFind`, `UnitTurnedAway`, `LootGiven` | the screens only |
+| Finds | `UnitTiredOfWaiting` | Records |
 | Quests | `QuestEnded`, `CheckDone` | Epithets, Records |
 | Quests | `FightEnded` | Prestige, Records |
 | Quests | `CurioMet` | Prestige |
@@ -402,8 +406,8 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 29 | `RelationsMove` | Factions | yes | no |
 | 30 | `StandingChecked` | Factions | no | no |
 | 31 | `Check` | Epithets | yes | no |
-| 32 | `CloseWeek` | Records | yes | no |
-| 33 | `RequestsLapse` | Trade | no | no |
+| 32 | `RequestsLapse` | Trade | no | no |
+| 33 | `CloseWeek` | Records | yes | no |
 | 34 | `RunningOver` | Events | no | no |
 | 35 | `Turn` | Calendar | no | no |
 | 36 | `EndDuties` | Work | no | no |

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "wolfkin-woman/thrall-spirit-unorthodox-3",
+  "who": "Wolfkin woman, voluptuous, deep brown skin, two waist-long chestnut braids, grey-tipped wolf ears, broad heavy chestnut tail, wolf-skull staff, iron wrist cuffs",
+  "idle": "She stands tall with her wolf-skull staff planted, one hand on her heart, calmly proud.",
+  "sad": "She kneels with bowed head, tying one more knot into her long shawl fringe, grieving.",
+  "leisure": "She leans back to throw a stick, laughing, as a small ghost wolf pup bounces beside her.",
+  "rest": "She sits cross-legged, tearing flatbread and warmly offering the crust to a small ghost wolf.",
+  "talk": "She steps forward and holds out a bone bead on her open palm, earnest and warm.",
+  "angry": "She strikes her two iron wrist cuffs together before her chest, shouting fearlessly.",
+  "surprised": "She throws both arms wide like a living shield, braced and gasping in shock.",
+  "torn": "One long sleeve, the shawl and the skirt up one thigh",
+  "celebrate": "She howls joyfully at the sky, one arm around a ghost wolf howling beside her.",
+  "a": "She bends low over a small smoking prayer bowl, both hands cupped around the thin smoke.",
+  "b": "She stands over the small prayer bowl, both arms raised high, lifting the smoke into a wolf.",
+  "other": "",
+  "windup": "She coils back to the left, wolf-skull staff drawn back high in both hands, glaring fiercely.",
+  "attack": "She lunges far to the right, thrusting the staff, a ghost wolf leaping from its skull.",
+  "carry": "Staff in right hand, left on ghost wolf",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "bite",
+    "touches": "spirit",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "spell humming",
+   "work loud": "soft",
+   "work beside": "embers ticking",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/thrall-ranged-unorthodox-3",
+  "who": "Wolfkin woman, slim and toned, bronze skin, jagged jaw-length ash-blonde hair, wolf ears and rough tail, iron collar, chain across her chest, four-clawed grapnel",
+  "idle": "She slowly coils thick rope around her forearm, the iron grapnel hanging below, staring coldly.",
+  "sad": "She leans over a small stone well, dropping a pebble and listening with one ear, forlorn.",
+  "leisure": "She slowly sips clear water from a long wooden dipper, eyes closed, at peace for once.",
+  "rest": "She sits slumped on an upturned bucket, pressing the cold iron grapnel to her sore shoulder.",
+  "talk": "She points the iron grapnel accusingly at arm's length, one claw forward, cold and bitter.",
+  "angry": "She wrings the thick rope between both fists until its strands pop, fangs bared.",
+  "surprised": "The taut rope yanks her off her feet as she clings to it, wide-eyed.",
+  "torn": "The skirt up one hip, the long sleeve and one stocking",
+  "celebrate": "She sits astride a toppled wooden target, grapnel propped on her knee, allowing half a smile.",
+  "a": "She leans forward holding the slack rope, her grapnel hooked over a small upright wooden target.",
+  "b": "She throws her whole weight back on the taut rope, the small hooked wooden target tipping over.",
+  "other": "",
+  "windup": "She leans far back to the left, whirling the grapnel high overhead on its rope, jaw clenched.",
+  "attack": "She hurls her whole body forward, slamming the grapnel down far to the right on its rope.",
+  "carry": "Coiled rope on left shoulder, grapnel in right hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "rope"
+    ],
+    "loud": "loud"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/thrall-holy-3",
+  "who": "Wolfkin woman, voluptuous, rich brown skin, long heavy cream-white ringlets, cream wolf ears and silky tail, faded carmine velvet gown, wide golden wings of light",
+  "idle": "She holds her empty tin bowl up at arm's length and addresses it with noble sorrow.",
+  "sad": "She kneels, tearfully gathering her own fallen glowing feathers into her tin bowl.",
+  "leisure": "She pulls a grand tragic face into a cracked hand mirror, one hand flung to her brow.",
+  "rest": "She dozes sitting up, wrapped in her own dimmed golden wings like a blanket.",
+  "talk": "She sinks into a deep curtsey, holding out her empty bowl and pleading with tearful eyes.",
+  "angry": "She hurls her tin bowl to the ground, wings bristling like blades, glaring as if betrayed.",
+  "surprised": "She swoons backward, one hand to her brow, gasping, as glowing feathers fly off her wings.",
+  "torn": "Both huge velvet sleeves and the gown's skirt up one thigh",
+  "celebrate": "She cups both hands behind her wolf ears, leaning out and beaming for louder applause.",
+  "a": "She bows over a tall mourning candle, hands clasped, her shining wings folded close around her.",
+  "b": "She lifts her face and open arms beside the tall mourning candle, reciting, shining wings spread wide.",
+  "other": "",
+  "windup": "She twists away to the left, bowl clutched close, one shining wing drawn back high.",
+  "attack": "She spins round, bowl in hand, one huge shining wing sweeping far out to the right.",
+  "carry": "Bowl in right hand, gown hem in left",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "flap",
+    "blow": "slap",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "fan or wings flapping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

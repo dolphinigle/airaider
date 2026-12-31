@@ -1,0 +1,106 @@
+[
+ {
+  "id": "elf-woman/thrall-two-handed-heavy-3",
+  "who": "elf woman, voluptuous with wide hips, light brown skin, thick cream-white side braid, pointed ears, marigold halter top, slouching leg warmers, spiked great mace",
+  "idle": "She leans cosily on her upright great mace, munching a bun, sleepy and content.",
+  "sad": "She hugs the shaft of her upright mace, a bun forgotten in one hand, downcast.",
+  "leisure": "She sits cross-legged, toasting a bun on a stick over a candle stub, blissful.",
+  "rest": "She dozes sitting against her mace head, knees drawn up, leg warmers pulled over her toes.",
+  "talk": "She breaks a bun in two and holds out the bigger half, chatting warmly.",
+  "angry": "She sits heavily on her mace head, arms folded, sulking and refusing to budge.",
+  "surprised": "She staggers back with round eyes, a bun popping from her mouth, her halter strap snapping.",
+  "torn": "one halter strap snapped, halter hem shredded, one side of the shorts ripped",
+  "celebrate": "She hoists a towering platter of buns high on her mace head, beaming with joy.",
+  "a": "She draws the great mace far back in both hands, smiling, while a dark shield-bearer braces.",
+  "b": "She swings the great mace sideways into the shield, smiling, and the dark shield-bearer skids backwards.",
+  "other": "shield-bearer",
+  "windup": "She leans far back to the left, the great mace upright on her shoulder, smiling sleepily.",
+  "attack": "She topples forward with the great mace as it crashes down far to the right.",
+  "carry": "Great mace on the right shoulder, buns in the left hand",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "heavy metal clank",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-woman/thrall-dual-wield-3",
+  "who": "elf woman, hourglass build, golden-brown skin, cornflower-blue braided crown, pointed ears, long ochre waistcoat, wide sage-green divided skirt, slim rapier and dagger",
+  "idle": "She stands tall and presents her rapier hilt-first across her forearm, calm and proud.",
+  "sad": "She holds her rapier out hilt-first to empty air, head bowed, quietly sorrowful.",
+  "leisure": "She fences a drifting feather with the tip of her dagger, light-footed and amused.",
+  "rest": "She kneels upright, asleep, hands folded over the crossguard of her standing rapier.",
+  "talk": "She raises her bare right palm to swear an oath, earnest and upright.",
+  "angry": "She turns her back and slams her rapier home in its scabbard, glaring coldly over her shoulder.",
+  "surprised": "She catches herself on her bending rapier, startled, her waistcoat slashed wide open.",
+  "torn": "waistcoat slashed open, one shirt sleeve hanging loose, skirt ripped up one thigh",
+  "celebrate": "She catches her spinning dagger behind her back, rapier raised high, smiling gallantly.",
+  "a": "She holds her rapier upright before her face, saluting a dark gladiator who stands on guard.",
+  "b": "She stretches out her rapier and taps the breastplate of the dark gladiator, who throws up both hands.",
+  "other": "gladiator",
+  "windup": "She twists far away to the left, rapier drawn back upright, dagger held close, coolly intent.",
+  "attack": "She spins in and punches her rapier's swept hilt far out to the right, dagger trailing behind.",
+  "carry": "Sheathed rapier steadied by the left hand, dagger at the right hip",
+  "swing": "right",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "tapping metal",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-woman/thrall-draconic-3",
+  "who": "tall willowy elf woman, very pale, thigh-long sleek bottle-green hair, tattered plum wrap, iron collar with cuffs chained close to it, small skeletal dragon with violet fire inside",
+  "idle": "She strokes the jaw of her skeletal dragon, its skull resting on her shoulder, smiling coldly.",
+  "sad": "She bows her head behind a curtain of hair, her skeletal dragon drooping beside her, its fire dim.",
+  "leisure": "She taps her skeletal dragon's ribs with two small bones like a xylophone, wickedly amused.",
+  "rest": "She sits asleep inside her skeletal dragon's ribcage, chained hands folded beneath her chin.",
+  "talk": "She politely presents her skeletal dragon's wide-open jaws beside her, smiling like a hostess.",
+  "angry": "She snaps a small bone between her fingertips under her chin, smiling with icy eyes.",
+  "surprised": "She clutches her torn wrap to her chest, aghast, as her skeletal dragon collapses into loose bones.",
+  "torn": "wrap ripped at the midriff, skirt shredded up one thigh, waist strip hanging loose",
+  "celebrate": "She claps daintily with her fingertips under her chin, gleeful, while her skeletal dragon rears up behind her.",
+  "a": "She raises one finger beside her collar, smiling, her skeletal dragon crouching before a dark gladiator.",
+  "b": "She crooks the finger, smiling, and her skeletal dragon pounces, pinning the dark gladiator flat.",
+  "other": "gladiator",
+  "windup": "She leans back to the left, chained hands at her collar, her skeletal dragon coiled high behind her.",
+  "attack": "She bows politely as her skeletal dragon lunges past her far to the right, jaws biting.",
+  "carry": "Cuffed hands folded at the collar, dragon carrying keys",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "bite",
+    "touches": "bone",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "bones or wooden beads rattle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "bones clacking"
+  }
+ }
+]

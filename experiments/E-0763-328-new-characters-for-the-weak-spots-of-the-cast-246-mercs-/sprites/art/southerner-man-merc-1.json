@@ -1,0 +1,138 @@
+[
+ {
+  "id": "southerner-man/melee-unorthodox-5",
+  "who": "Southerner man, thin and wiry with long limbs, razor-straight side parting, gold monocle, high-collared mulberry tunic, ivory gloves and a long braided whip",
+  "idle": "He stands ramrod straight, stiffly offering a cut rose, whip trailing, stern but blushing.",
+  "sad": "He stands perfectly straight with his face to a wall, monocle fogged over, miserable.",
+  "leisure": "He peeks wide-eyed into a small romance novel behind his raised glove, blushing guiltily.",
+  "rest": "He naps bolt upright on a stool, monocle in, the coiled whip on his lap.",
+  "talk": "He primly recites a rule, one finger raised, his other fingertips at his collar.",
+  "angry": "He slowly peels off one ivory glove by the fingertips, glaring frostily at the viewer.",
+  "surprised": "He clutches his ripped tunic shut with both hands, blushing crimson, his monocle flying off.",
+  "torn": "The tunic ripped open down the chest, one sleeve and one trouser knee torn",
+  "celebrate": "He claps his gloved hands in tiny claps under his chin, beaming with glowing cheeks.",
+  "a": "He lifts the whip handle high, sternly conducting, and the pilloried thrall throws his head up.",
+  "b": "He sweeps the whip handle down low, sternly conducting, and the pilloried thrall hangs his head.",
+  "other": "pilloried thrall",
+  "windup": "He coils far back to the left, the long whip drawn high behind him, coldly composed.",
+  "attack": "He lunges far to the right, the long whip lashing out and its looped tip snapping skyward.",
+  "carry": "Coiled whip tucked under the left arm",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "lash",
+    "touches": "leather",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "paper and pages"
+  }
+ },
+ {
+  "id": "southerner-man/faith-5",
+  "who": "Southerner man, athletic and muscular with a narrow waist, long black low tail, clinging cerise silk wrap tunic, wide gold sash and slender silver oil flask",
+  "idle": "He trickles glowing oil from his flask onto two fingertips, watching the viewer with a tender half-smile.",
+  "sad": "He stands with bowed head, blotting golden oil tears with the end of his sash.",
+  "leisure": "He kneels over a small bowl of water, dripping in oil and studying the golden shapes.",
+  "rest": "He sleeps on his side on a short bench, legs propped up, flask under his cheek.",
+  "talk": "He reaches out two gentle fingers as if lifting a chin, whispering with a tender smile.",
+  "angry": "He slowly pours the oil out onto the ground, staring coldly at the viewer.",
+  "surprised": "He staggers back clutching the slipping silk at his hips, his long sash flying loose.",
+  "torn": "The tunic ripped open across the chest, one sleeve gone, one trouser leg torn",
+  "celebrate": "He raises his flask high in a toast, golden oil arcing overhead, smiling warmly.",
+  "a": "He reaches up to the top of an upright carved wooden charm with oily fingers, flask in his other hand.",
+  "b": "He bends low, his oily fingers now at the foot of the carved wooden charm, flask in his other hand.",
+  "other": "",
+  "windup": "He twists away to the left, the glowing oil flask drawn back high, eyes narrowed calmly.",
+  "attack": "He sweeps the flask far out to the right, flinging a wide lash of glowing golden oil.",
+  "carry": "Silver flask held to heart in left hand",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "splash",
+    "touches": "liquid",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "kneading or squeezing something wet",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "drips"
+  }
+ },
+ {
+  "id": "southerner-man/nature-6",
+  "who": "Southerner man, athletic and muscular, black shoulder-length waves, slim moustache, gold earring, half-open cactus-green shirt off one shoulder, long wooden cactus tongs",
+  "idle": "He holds out a prickly pear in his long tongs, winking at the viewer with a crooked grin.",
+  "sad": "He sits slumped against his small fruit crate, tongs lying across his lap, his grin gone.",
+  "leisure": "He trims his moustache with tiny scissors, admiring himself in the raised blade of his fruit knife.",
+  "rest": "He sits back against a basket, legs sprawled, lazily sucking a split cactus fruit.",
+  "talk": "He leans in to share a secret behind one hand, the other on his belt, grinning.",
+  "angry": "He holds up a prickly pear stabbed clean through on his fruit knife, smirking tightly.",
+  "surprised": "He leaps up clutching his rump, stuck with cactus spines, his grin frozen.",
+  "torn": "The shirt ripped open to the waist, the trousers split along both thighs, hips covered",
+  "celebrate": "He stamps a proud heel-clicking dance, arms high, a cactus flower between his teeth.",
+  "a": "He leans in over a small cactus, closing his long tongs around a prickly pear, grinning.",
+  "b": "He leans back from the small cactus, the prickly pear twisted free and held high in his tongs.",
+  "other": "",
+  "windup": "He coils back to the left, a spiny cactus pad gripped in his raised tongs, smirking.",
+  "attack": "He whips the tongs far out to the right, the spiny cactus pad flying off their tips.",
+  "carry": "Tongs on right shoulder, fruit knife in left",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "slap",
+    "touches": "leaves",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "small thing plucked off",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-man/dark-5",
+  "who": "Southerner man, towering and massively muscled, sun-bleached yellow flat brush cut, heavy dimpled chin, night-violet wrestling suit with hot-pink edges, giant smoking shadow boulder",
+  "idle": "He leans one elbow on his chest-high shadow boulder, chin up, grinning proudly at the viewer.",
+  "sad": "He sits hunched, hugging his shadow boulder, now shrunk to a plum-sized ball, lips trembling.",
+  "leisure": "He squats with his big hands locked together, casting a barking dog shadow on a small screen, delighted.",
+  "rest": "He sleeps belly-down over his shadow boulder, arms and legs dangling, smiling contentedly.",
+  "talk": "He knocks on the shadow boulder beside him, proudly proving that it is solid.",
+  "angry": "He stretches a band of shadow between both fists until it rips, teeth gritted.",
+  "surprised": "He staggers bow-legged, arms flung wide, one strap snapped, his grin stuck halfway.",
+  "torn": "One strap snapped, the suit ripped across the belly and ribs, hips covered",
+  "celebrate": "He leaps and heads his shadow boulder into the air, arms spread, laughing.",
+  "a": "He lifts a floppy sheet of shadow high overhead with both hands above a low block, grinning.",
+  "b": "He bends over the low block, slapping the floppy sheet of shadow flat with both hands, grinning.",
+  "other": "",
+  "windup": "He crouches back to the left, hugging the shadow boulder up against his shoulder, teeth gritted.",
+  "attack": "He throws his whole body to the right, ramming the shadow boulder forward with his shoulder, grinning.",
+  "carry": "Right hand rolling the shadow boulder beside him",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "smash",
+    "touches": "stone",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "cloth snaps in the air",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

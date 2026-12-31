@@ -46,7 +46,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Only two mercs can marry. A merc and a thrall can be lovers, two thralls never.** *v5: A merc and a thrall could marry.* (4007, 4008)
 - **Nobody is ever a couple with their own family, step-family, or a child they knew as a baby.** One check for everything: the week, the events, the buttons, the AI. (3998, 4001)
 - **The player’s own character is never in a romance the player did not choose.** The player names a merc as Love Interest, and once they are friends proposes: straight to the wedding, the same gender too, no lovers, no break-up, no divorce. *v5: The avatar fell in love like anybody.* (4001, 4006)
-- **A married man and woman can have a child, who is sent away at one and comes home at 20 as a merc of level 1:** pregnancy, birth, first birthday, return, each an event of the queue. One couple of mercs at a time, and the player’s own beside it, only while “Try for a child” is on. *v5: No children.* (3997 to 4013) All of it: [family.md](family.md).
+- **A married man and woman can have a child, who is sent away at one and comes home at 20 as a merc of level 1:** pregnancy, birth, first birthday, return, each an event of the queue. One couple of mercs at a time, and the player’s own beside it, only while “Try for a child” is on. If a parent leaves before the first birthday, the birth or birthday is cancelled. *v5: No children.* (3997 to 4013, 4064) All of it: [family.md](family.md).
 
 ## Buildings and Prestige
 
@@ -94,8 +94,10 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 - **There are 360 places, each with its own rooms, curios and one kind of enemy.** *v5: Also 360, about half of them other places, with several kinds of enemy each.* (2703)
 - **There are 36 kinds of enemy. The Fae take the place of Unknown: they resist Spirit and are weak to Physical. Elven Woods resist Frost and are weak to Fire. Greenskins have no weakness, and raid the fort.** *v5: Unknown is a kind, and five kinds raid.* (2697, 2701)
+- **Enemies have 20 classes: Berserker, Artillerist, Summoner and Monk are new, the Witch is the Witch / Shaman. Each kind has 16 of them, and its common classes come twice as often as its rare ones.** *v5: 16 classes, every kind has all, common ones three times as often.* (2262, 4060; [enemy-types.md](enemy-types.md))
 - **The success chance shown before a quest is worked out for the squad that fits that quest, and it counts the skill checks. It must be cheap to work out and never cause lag.** An estimate is enough: neither the squad nor the number has to be the best possible. “Auto” sends that same squad, so the card and the button agree. *v5: The strongest squad by Power, all checks passed. It lags.* (3125, 3740, 3749)
 - **A weapon’s sweep goes the way marked in the picture’s data, usually over the head, never simply the shorter way round.** (3954; [particles.md](particles.md), “Which way a swing goes”)
+- **A quest’s checks are dealt without looking at who could pass them.** Which skill is asked hangs on the curio, the faction and chance only. *v5: Leans to skills the squad can pass, and deals a Gate again that it would likely fail.* (4074, replaces 1064)
 - **There are two buttons: “Skip battle” skips the battle being watched, “Skip quest” goes to the end of the quest.** *v5: Only the second.* (3507, 3740)
 - **A faction’s envoy speaks to the squad when its quest starts, and one merc answers.** The quests that ordinary people give have no envoy, so they start without this. (3712, 3722)
 
@@ -149,6 +151,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Hanging cloth sways: flags, sails, washing. Curtains and chains never do. The wind indoors is faint at most; light outdoors, breeze where it is windy, strong in a windstorm. On people only what is big and hangs free: a tail, a cape, long loose hair.** (3901, 3906, 3921)
 - **The Gate has no painted flags: the player's flag hangs there.** (3908)
 - **Through the Gate and the Port the player sees the real weather, hour and season.** (3916, 3927)
+- **The game can be saved only on the fort’s own screen,** not while a quest or the end of a week is playing. (4074)
 
 ## Already in v5, and staying
 

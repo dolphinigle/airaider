@@ -1,0 +1,180 @@
+[
+ {
+  "id": "easterner-man/unarmed-5",
+  "who": "Slender Korean gentleman, narrow shoulders and long legs, chin-length ash silver hair, long loose powder-lilac frock coat, lace neckcloth, spotless white gloves",
+  "idle": "He inspects his white-gloved fingertip for dust at arm's length, one brow raised.",
+  "sad": "He stands with bowed head, holding one empty white glove as if holding hands.",
+  "leisure": "He sniffs a single long-stemmed white rose and grants it a small approving nod.",
+  "rest": "He sits primly on a stool, eating a plain bun with knife and fork.",
+  "talk": "He introduces himself with a slight bow, fingertips on his lace neckcloth, looking down his nose.",
+  "angry": "He flings his glove to the ground, chin high and eyes shut, deeply insulted.",
+  "surprised": "He recoils and stares in horror at his one bare hand, his coat in shreds.",
+  "torn": "frock coat ripped open at one shoulder, one sleeve gone, coat skirts in ribbons",
+  "celebrate": "He dances a minuet alone on pointed toe, one arm curved high, smiling unguardedly.",
+  "a": "He leans over a thrall in a small pillory, holding a big white napkin open wide.",
+  "b": "He leans back and pulls the napkin tight round the neck of the stiffening thrall.",
+  "other": "thrall",
+  "windup": "He coils back to the left, his open right hand raised high, coldly scornful.",
+  "attack": "He lunges far right, right hand whipping down in a sweeping wrist throw, nose in the air.",
+  "carry": "Left hand behind his back, right lifting coat hem",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "thump",
+    "touches": "cloth",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cloth tied or wrapped",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/nature-6",
+  "who": "Athletic Japanese man, strong bare chest and narrow waist, slicked-back violet-black hair, collar of big lime-green dice beads, breeches half violet, half melon red",
+  "idle": "He rolls one big die across his knuckles, half-smiling and unblinking.",
+  "sad": "He kneels and shelters a small withered melon vine under his hand, quietly grieving.",
+  "leisure": "He crouches over a tall, wobbly tower of dice, adding one more with held breath.",
+  "rest": "He sits dozing upright, hugging a big watermelon on his lap, cheek pillowed on it.",
+  "talk": "He holds out two dice on his open palm, offering a wager with a half-smile.",
+  "angry": "He crushes a die to powder between two fingers at arm's length, his stare burning.",
+  "surprised": "He is knocked back on one heel, dice beads bursting from his collar, still unblinking.",
+  "torn": "bead collar snapped, breeches ripped open along one thigh, other leg in tatters",
+  "celebrate": "He raises a big slice of watermelon high in a quiet, proud toast.",
+  "a": "He raises the curved melon knife high above a whole watermelon on a low block, calm.",
+  "b": "He has brought the curved melon knife down, the watermelon split in two on the low block.",
+  "other": "",
+  "windup": "He twists away to the left, the bamboo dice cup drawn back high, coolly certain.",
+  "attack": "He lunges far right and slams the dice cup forward mouth-first, eyes burning.",
+  "carry": "Watermelon under the left arm, dice cup at waistband",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "bone"
+    ],
+    "loud": "normal"
+   },
+   "work": "pumpkin or melon bursts",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/polearm-5",
+  "who": "Towering, massively muscled Chinese man, very broad shoulders, greying black hair in a loose low knot, stubble, pewter mountain-scale coat, mustard belt, heavy guandao",
+  "idle": "He bars the way with his upright guandao, other palm held out flat, utterly unimpressed.",
+  "sad": "He leans back on his upright guandao, gloomily watching a single leaf fall.",
+  "leisure": "He cracks melon seeds from a small bag, flicking the shells over his shoulder, faintly amused.",
+  "rest": "He sleeps slumped on his feet, chin propped on his upright guandao, eyes half open.",
+  "talk": "He jerks a thumb over his shoulder at some disaster behind him, reporting it flatly.",
+  "angry": "He claps slowly with big heavy hands, glaring from under lowered brows, his guandao against his shoulder.",
+  "surprised": "He lands on his seat, legs in the air, eyes wide, pewter scales raining round him.",
+  "torn": "scale coat burst open over the chest, one sleeve ripped off, trouser knees torn",
+  "celebrate": "He gives one small thumbs-up, his other fist to his mouth, swallowing a chuckle.",
+  "a": "He rests one palm on the head of a thrall rising stubbornly behind a small pillory, bored.",
+  "b": "He leans in and pushes the thrall's head down onto the small pillory with one palm, bored.",
+  "other": "thrall",
+  "windup": "He twists far to the left, the guandao drawn back upright in both hands, bored.",
+  "attack": "He swats the guandao's broad flat sideways to the far right, whole body behind it, deadpan.",
+  "carry": "Guandao upright on right shoulder, left thumb in belt",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/ranged-unorthodox-5",
+  "who": "Athletic Chinese man, strong shoulders and narrow waist, ear-length pale ash brown hair, periwinkle and yellow diamond patchwork tunic, high red collar, brass-rimmed diabolo",
+  "idle": "He spins the diabolo on its cord behind his back, gazing out with wide innocent eyes.",
+  "sad": "He stands tangled in his hopelessly knotted diabolo cord, picking at one knot, crestfallen.",
+  "leisure": "He blows a big soap bubble through a small ring, cross-eyed as it settles on his nose.",
+  "rest": "He squats with a half-eaten dumpling in both hands, cheeks bulging, looking perfectly innocent.",
+  "talk": "He shows two empty palms with a prim, wronged look, the diabolo peeking from his sleeve.",
+  "angry": "He snaps the diabolo cord taut between its two sticks before his chest, lips thin.",
+  "surprised": "He reels on one leg as his own diabolo bounces off his head, eyes huge.",
+  "torn": "patchwork tunic ripped open across the chest, one sleeve hanging, one trouser leg shredded",
+  "celebrate": "He balances the whirling diabolo on the tip of his nose, arms spread wide, deadpan.",
+  "a": "He holds a stick high, a fake spider dangling on its string above a dozing thrall.",
+  "b": "He dips the stick low, the fake spider landing on the thrall, who jumps in fright.",
+  "other": "thrall",
+  "windup": "He coils to the left, both sticks drawn back high, the diabolo whirling on its cord.",
+  "attack": "He lunges low to the right, whipping the diabolo out at ankle height on its cord, straight-faced.",
+  "carry": "Diabolo rolling ahead on its cord, both hands",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "soft thing drops",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/animal-handling-7",
+  "who": "Thin, wiry Korean man, shoulder-length honey-brown hair half pinned up, sleeveless rose-copper brocade coat, thick champagne fleece collar, long-toothed wooden comb, fat green purse",
+  "idle": "He hugs his fat coin purse to his cheek, comb in his other hand, smiling adoringly.",
+  "sad": "He holds up his long wooden comb and touches the gap of a broken tooth, pouting.",
+  "leisure": "He ties a big fleece ribbon round the neck of his fat purse, beaming fondly.",
+  "rest": "He sleeps on his back, legs up on a hay bale, his purse tied to his toe.",
+  "talk": "He holds up three fingers for the price and winks, comb tucked under his arm.",
+  "angry": "He jabs his comb forward and thrusts out his other palm, demanding payment, furious.",
+  "surprised": "He curls round his fat purse to shield it, one knee up, his smile frozen.",
+  "torn": "brocade coat hanging in shreds, fleece collar half torn off, one sleeve split",
+  "celebrate": "He tosses coins high overhead and catches them in his spread coat skirts, overjoyed.",
+  "a": "He reaches forward and sets his long-toothed comb to a small silk goat's shoulder, smiling tenderly.",
+  "b": "He leans back, the comb drawn along the small silk goat's flank, fleece streaming off it.",
+  "other": "",
+  "windup": "He leans far back to the left, the long-toothed comb raised high behind him, glaring.",
+  "attack": "He lunges to the right and rakes the long-toothed comb down at full stretch, teeth bared.",
+  "carry": "Comb on the right shoulder, left hand patting purse",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "claw",
+    "touches": "wood",
+    "along": [
+     "coins"
+    ],
+    "loud": "normal"
+   },
+   "work": "dry brushing or sweeping",
+   "work loud": "soft",
+   "work beside": "sheep and goats",
+   "leisure": ""
+  }
+ }
+]

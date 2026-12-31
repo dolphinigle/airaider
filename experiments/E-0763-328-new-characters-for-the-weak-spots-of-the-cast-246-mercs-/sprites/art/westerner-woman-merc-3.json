@@ -1,0 +1,138 @@
+[
+ {
+  "id": "westerner-woman/crossbow-5",
+  "who": "European woman, curvy hourglass build, porcelain skin, hip-length straight black hair with one white lock, high-collared black tailcoat gown, batwing sleeves, magenta sash",
+  "idle": "She squeezes an invisible globe in one raised hand, crossbow on her hip, smirking.",
+  "sad": "She winds her white lock round one finger, shoulders drooping, sniffling.",
+  "leisure": "She cradles a baby bat and feeds it milk from a thimble, smiling tenderly.",
+  "rest": "She sits on a low stool, boots off, fanning her blistered heels with her coat-tails, wincing.",
+  "talk": "She proclaims her dark reign, one batwing sleeve swept wide, chin high, gloating.",
+  "angry": "She stamps one heel and shakes her fist at the sky, scowling with wounded pride.",
+  "surprised": "She dangles from a wooden post, her torn coat-tails pinned up by her own bolt, aghast.",
+  "torn": "One batwing sleeve, a coat-tail and the side of the front skirt",
+  "celebrate": "She cackles at the sky, both sleeves spread wide like bat wings.",
+  "a": "She looms over a small stone parapet, a bun raised high behind her head, smirking wickedly.",
+  "b": "She bends low over the small stone parapet, arm flung down, tossing the bun, smiling warmly.",
+  "other": "",
+  "windup": "She twists far back to the left, thorny crossbow raised high in both hands, smirking.",
+  "attack": "She lunges to the right, raking the thorny crossbow across like claws with both hands, gloating.",
+  "carry": "Crossbow on the right shoulder, coat-tails in left hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "claw",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "soft thing drops",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "bats"
+  }
+ },
+ {
+  "id": "westerner-woman/two-handed-heavy-5",
+  "who": "European woman, voluptuous build, powdered fair skin, tall chestnut updo pinned with pearls, puce velvet court coat, mint neck ruff, pale breeches",
+  "idle": "She pinches a speck off the blade of her upright great axe, disgusted.",
+  "sad": "She hides a patched glove behind her back, head bowed, eyes lowered in shame.",
+  "leisure": "She paints an extra crown on her small family crest with a fine brush, smugly pleased.",
+  "rest": "She slumps against her upright great axe, dabbing her brow with a handkerchief, worn out.",
+  "talk": "She sniffs a perfumed handkerchief and flicks her other hand dismissively, nose lifted.",
+  "angry": "She snaps her gold lorgnette shut and turns her nose away with an icy sneer.",
+  "surprised": "She clutches her toppling updo with both hands, coat seams split, ruff dangling, mortified.",
+  "torn": "Coat shoulder and side seams, one breeches knee, the neck ruff hanging loose",
+  "celebrate": "She raises a crystal glass high, little finger crooked, with a grudging, proud smile.",
+  "a": "She draws a huge powder puff back high, sneering, as the pilloried woman cringes away.",
+  "b": "She plants the huge powder puff in the pilloried woman's face, who kicks up and sneezes.",
+  "other": "pilloried woman",
+  "windup": "She coils to the left on one heel, great axe drawn back high in both hands, sneering.",
+  "attack": "She pivots on one heel, sweeping the great axe knee-high to the right with both hands.",
+  "carry": "Great axe on right shoulder, lorgnette in left hand",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-woman/doctor-6",
+  "who": "European mountain woman, slim, firm, sporty build, long tangled dark-gold mane with beaded braids, violet chest wraps, green loincloth panels, owl-feather half-cape",
+  "idle": "She scoops amber salve from her horn with two bare fingers, grinning widely.",
+  "sad": "She sits hugging her knees, huddled small beneath her owl-feather cape, looking lost.",
+  "leisure": "She hoots with pursed lips at a fluffy owlet perched on her raised fist, delighted.",
+  "rest": "She squats against a narrow tree trunk, scratching her back on it like a bear, blissful.",
+  "talk": "She slaps her own shoulder to show where it hurts, leaning in with a blunt grin.",
+  "angry": "She beats her chest with both fists, roaring, jaw thrust forward.",
+  "surprised": "She somersaults backward, clutching her torn chest wraps, owl feathers bursting everywhere, half laughing.",
+  "torn": "The feather cape, one long loincloth panel and the outer chest strips",
+  "celebrate": "She smears salve across her cheeks like warpaint with both hands, cackling.",
+  "a": "She rears up, both hands full of moss above the wounded woman's thigh, grinning.",
+  "b": "She throws her weight down, kneading the moss into the wounded woman's thigh, who arches back yelping.",
+  "other": "wounded woman",
+  "windup": "She crouches deep, leaning far to the left, both fists drawn back, ready to spring, grinning.",
+  "attack": "She flies through the air to the right, kicking straight out with both feet, laughing.",
+  "carry": "Horn slung on left shoulder, pouch in right hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "kneading or squeezing something wet",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "owl"
+  }
+ },
+ {
+  "id": "westerner-woman/draconic-5",
+  "who": "European woman, tall willowy build, shaggy shoulder-length dark-gold hair, black-green scaled cuirass, high yellow collar, ash-rose sleeves, with a wolfhound-sized smoke-grey dragon",
+  "idle": "She leans an elbow on her sitting dragon, holding up a crooked contract, one brow raised.",
+  "sad": "She kneels and smudges out a name written in ash with her palm, eyes lowered.",
+  "leisure": "She hugs her playing cards to her chest, away from her dragon peeking over her shoulder.",
+  "rest": "She sits cross-legged, toasting bread on a fork over her dragon's yawning mouth, half-smiling.",
+  "talk": "She flips a coin with her thumb and shrugs one shoulder, smiling crookedly.",
+  "angry": "She folds her arms and blows grey smoke from her nose, eyes narrowed.",
+  "surprised": "She yanks her dragon's wing across her split cuirass, eyebrows up, smirk gone.",
+  "torn": "The cuirass split down one side, one padded sleeve and one breeches leg",
+  "celebrate": "She bumps fists with her rearing dragon's raised claw, grinning crookedly.",
+  "a": "She leans over a small stone altar, sweeping ash off with a hand brush, dragon behind it.",
+  "b": "She jerks back from the small stone altar, hand brush raised, as the dragon sneezes ash back.",
+  "other": "",
+  "windup": "She leans far back to the left, fingers raised high to snap, her dragon coiled beside her.",
+  "attack": "She lunges to the right, snapping her fingers at full reach, her dragon's jaws thrust wide open.",
+  "carry": "Empty hands, thumbs hooked in belt, dragon alongside",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "breath",
+    "blow": "sear",
+    "touches": "fire",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "dry brushing or sweeping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

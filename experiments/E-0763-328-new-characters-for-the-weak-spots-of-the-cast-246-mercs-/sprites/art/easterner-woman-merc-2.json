@@ -1,0 +1,144 @@
+[
+ {
+  "id": "easterner-woman/smithing-6",
+  "who": "Chinese woman, voluptuous with strong forearms, flushed cheeks, loose high black bun, peony-pink headscarf and sash, green blouse, heavy hammer, round wine gourd",
+  "idle": "She leans on her upright hammer, raising her wine gourd with a hazy, loving smile.",
+  "sad": "She cradles an unfinished axe head in both hands, tearfully telling it her troubles.",
+  "leisure": "She balances a full wine cup on her forehead, arms spread wide, giggling.",
+  "rest": "She snores, draped belly-down over her small anvil, the wine gourd dribbling from her hand.",
+  "talk": "She toasts to the right with her gourd, other arm flung wide, laughing mid-story.",
+  "angry": "Suddenly cold sober, she pours her wine on the ground and raises her hammer, glaring.",
+  "surprised": "She hiccups and topples backward, one leg kicked up, catching her flying gourd.",
+  "torn": "one blouse sleeve ripped off, blouse torn at the waist, skirt split up one thigh",
+  "celebrate": "She hugs her small anvil to her chest, heaving it off the ground, laughing.",
+  "a": "She raises her hammer high over a glowing axe head on a small anvil, hips swaying.",
+  "b": "She slams her hammer down on the glowing axe head on the small anvil, grinning.",
+  "other": "",
+  "windup": "She staggers into a spin, twisted far to the left, hammer upright behind her shoulder.",
+  "attack": "She swings the hammer up to the right in a huge uppercut, tipsy and fierce.",
+  "carry": "Hammer on the right shoulder, gourd at sash",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "liquid"
+    ],
+    "loud": "loud"
+   },
+   "work": "hammer on metal",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-woman/fae-5",
+  "who": "Japanese woman, curvy and straight-shouldered, shoulder-length smoky navy hair, heather-purple surcoat over black mail, one tall iron shoulder guard, pale aqua mist veil",
+  "idle": "She stands guard, a veil of mist draped over one forearm, calm and watchful.",
+  "sad": "She cradles an empty helmet, head bowed over the three wisps huddled inside.",
+  "leisure": "She blows mist off her palm into tiny drifting sheep, counting them on one finger.",
+  "rest": "She dozes upright on one knee, chin sunk, three wisps keeping watch around her head.",
+  "talk": "She holds the mist aside like a curtain, nodding silently to someone on the right.",
+  "angry": "She strides out of boiling mist, both fists lowered, glaring under dark brows.",
+  "surprised": "She reels back, sweeping the mist round herself like a shield, brows shot up.",
+  "torn": "mail coat ripped open at the side and thigh, surcoat in tatters, one sleeve gone",
+  "celebrate": "She raises her open glove as three wisps settle on it, quietly smiling.",
+  "a": "She draws a ribbon of mist high above a small wooden charm on a low stand.",
+  "b": "She presses the ribbon of mist down round the small wooden charm, now glowing.",
+  "other": "",
+  "windup": "She coils far to the left, hauling the mist veil high behind her with both hands.",
+  "attack": "She charges to the right, ramming her iron shoulder guard through the trailing mist.",
+  "carry": "Mist veil trailing behind from the left hand",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "thump",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "spell humming",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-woman/ranged-unorthodox-5",
+  "who": "Chinese woman, tall and willowy, blunt silver-blue bob with straight fringe, milk-white jacket with wide loose sleeves, slim black trousers, spring dart launchers on wrists",
+  "idle": "She stands with her hands folded in her wide sleeves, one dart tip showing, smiling emptily.",
+  "sad": "She studies a single tear on her raised fingertip, head tilted, faintly lost.",
+  "leisure": "She flaps her wide sleeves on tiptoe, copying the butterfly in front of her.",
+  "rest": "She sits against a short wall, knees drawn up, asleep with her eyes wide open.",
+  "talk": "She recites from memory to the right, one palm held flat, smiling blankly.",
+  "angry": "She crushes a teacup in one outstretched hand, smiling pleasantly, one eyelid twitching.",
+  "surprised": "She rocks back on one heel, tilting her puzzled head at her bared wrist launcher.",
+  "torn": "one wide sleeve shredded to the shoulder, jacket ripped at the waist, one trouser leg torn",
+  "celebrate": "She throws both arms up, a paper streamer popping from each wrist launcher, smiling mildly.",
+  "a": "She leans back behind a short stone parapet, spyglass aimed high, smiling blankly.",
+  "b": "She bends forward over the short stone parapet, spyglass aimed low, smiling blankly.",
+  "other": "",
+  "windup": "She leans far back to the left, one sleeve raised high as if waving, smiling gently.",
+  "attack": "She lunges to the right, arm at full stretch, a dart shooting from her sleeve.",
+  "carry": "Flat dart case under the left arm",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "crossbow",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "",
+   "work loud": "",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-woman/roguery-6",
+  "who": "Japanese woman, voluptuous, long wavy pale strawberry hair half pinned up, teary eyes, rain-blue kimono gown, raspberry petal-shaped apron, round basket of roses",
+  "idle": "She hugs her rose basket, dabbing one wet eye with a handkerchief, smiling tenderly.",
+  "sad": "She bows over a wilting rose in a little pot, watering it with her tears.",
+  "leisure": "She holds a tiny playing music box to her cheek, swaying and weeping blissfully.",
+  "rest": "She kneels slumped over her rose basket, asleep cheek-down in the petals, smiling through tears.",
+  "talk": "She offers her handkerchief to the right, sobbing as she talks, one hand on her heart.",
+  "angry": "She stamps her foot and tears a rose to shreds, bawling furiously.",
+  "surprised": "She stumbles back with a gasp, clutching her ripped silk close, rose petals bursting around her.",
+  "torn": "gown slipped off one shoulder, one long sleeve ripped away, skirt split to the thigh",
+  "celebrate": "She squeezes a huge bouquet in both arms, kissing the blooms through happy tears.",
+  "a": "She holds a sagging heartbroken guest against her shoulder, one hand raised to pat, weeping.",
+  "b": "She pats the back of the heartbroken guest, who clings tightly to her shoulder, sobbing.",
+  "other": "heartbroken guest",
+  "windup": "She leans far back to the left, a long wet handkerchief swung high behind her, sobbing.",
+  "attack": "She lunges to the right, snapping the wet handkerchief out at full stretch, tears flying.",
+  "carry": "Rose basket on left elbow, handkerchief in right",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "lash",
+    "touches": "cloth",
+    "along": [
+     "liquid"
+    ],
+    "loud": "soft"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "music box or fair organ"
+  }
+ }
+]

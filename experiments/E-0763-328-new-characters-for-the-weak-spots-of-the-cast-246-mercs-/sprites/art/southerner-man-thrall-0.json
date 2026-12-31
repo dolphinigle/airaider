@@ -1,0 +1,108 @@
+[
+ {
+  "id": "southerner-man/thrall-faith-3",
+  "who": "Indian man, towering and massively muscled, black hair swept back in high waves, grand upturned moustache, tall stiff fan-shaped collar, long white yak-tail whisk",
+  "idle": "He points his glowing whisk at the spot where you must stand, brows raised expectantly.",
+  "sad": "He stands with bowed head, combing tangles from his limp whisk with his fingers.",
+  "leisure": "He sternly orders the snail on his open palm to hurry up, pointing the way.",
+  "rest": "He lounges on a low stool, one slippered foot held out, waiting haughtily for a foot rub.",
+  "talk": "He sweeps one arm wide, showing everyone their places, chin high and impatient.",
+  "angry": "He counts down on three raised fingers, glaring down his nose, his moustache bristling.",
+  "surprised": "He reels back and peers out of his collapsed collar, blinking, affronted, his robe in shreds.",
+  "torn": "robe ripped open across the chest and one thigh, cloak in tatters, hips covered",
+  "celebrate": "He grandly holds out his garnet ring to be kissed, head thrown back, smiling smugly.",
+  "a": "He raises the whisk high above the bowed head of a kneeling visitor, solemn and lordly.",
+  "b": "He sweeps the whisk down over the kneeling visitor, who bows even lower, solemn and lordly.",
+  "other": "kneeling visitor",
+  "windup": "He leans far back to the left, whirling the whisk high overhead, glaring coldly.",
+  "attack": "He lunges to the right and lashes the whisk's long tail out at full reach, commanding and fierce.",
+  "carry": "Whisk upright in right hand, left lifting hem",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "lash",
+    "touches": "rope",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-man/thrall-frost-3",
+  "who": "Tribal highland man, huge and burly with a barrel chest, black cornrows in a short knot, heavy side whiskers, fleece forearm wraps, long-chained iron cuffs",
+  "idle": "He hugs a small farmhouse carved from ice under one arm, glaring at anyone who comes near.",
+  "sad": "He turns his old iron key in a lock that is not there, shoulders sunk, eyes lowered.",
+  "leisure": "He plaits barley straws into a small harvest knot, bent closely over it, almost content.",
+  "rest": "He sits on a low stool gnawing flatbread, sore bare feet propped on an ice block, grumpy.",
+  "talk": "He holds out his old iron key and taps its worn teeth, bitter and accusing.",
+  "angry": "He slowly crushes a block of ice between his palms, jaw clenched, staring coldly.",
+  "surprised": "He staggers back, snatching at his falling field wrap, his gasp a cloud of frost.",
+  "torn": "field wrap ripped up one thigh, both fleece forearm wraps in shreds, hips covered",
+  "celebrate": "He hoists a frosted barley sheaf high over his head with both hands, finally grinning.",
+  "a": "He lifts both hands high, drawing a wobbling column of water up from a small trough, grim.",
+  "b": "He presses both hands down over the small trough, where the water now stands as a square ice block, grim.",
+  "other": "",
+  "windup": "He twists far to the left, the ice-bladed sickle drawn back high, chain swinging, glaring with hatred.",
+  "attack": "He lunges low to the right, reaping with the ice-bladed sickle at full stretch, teeth clenched.",
+  "carry": "Sickle over right shoulder, chain in left fist",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "cut",
+    "touches": "ice",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "water freezes, frost crackles",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-man/thrall-bow-3",
+  "who": "Desert man, athletic and hard-muscled, short jagged henna-orange hair, spiked iron collar with a hanging open muzzle, chained shoulders, mustard kilt, spiked iron bow",
+  "idle": "He gnaws on an arrow shaft like a dog, his spiked bow half drawn, eyes restless.",
+  "sad": "He squats with his back to us, sulkily snapping arrows into tiny pieces.",
+  "leisure": "He leans forward and spits date stones at a beetle on the ground, cackling.",
+  "rest": "He sleeps sitting up, curled over his drawn-up knees, teeth clamped on his spiked bow.",
+  "talk": "He leans in and jabs an arrow at the other's face, rudely interrupting.",
+  "angry": "He kicks his own quiver into the air, arrows flying everywhere, snarling.",
+  "surprised": "He tumbles backward with legs in the air, wide-eyed, still snapping his teeth.",
+  "torn": "war kilt ripped to ragged strips, chest guard split and hanging, hips covered",
+  "celebrate": "He shakes the torn-off head of a straw target in his raised fist, grinning savagely.",
+  "a": "He leans back with the spiked bow fully drawn, aiming at a small straw target, teeth bared.",
+  "b": "He leans forward, string hand flung back, his arrow stuck in the small straw target, teeth bared.",
+  "other": "",
+  "windup": "He coils back to the left like a beast, the spiked bow drawn back high, teeth bared.",
+  "attack": "He leaps to the right, hooking the spiked bow out at full reach, jaws wide to bite.",
+  "carry": "Bow low in left fist, right clawing arrows",
+  "swing": "none",
+  "grip": "left hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "bite",
+    "touches": "bone",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "bowstring",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

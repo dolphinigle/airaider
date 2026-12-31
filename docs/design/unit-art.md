@@ -804,7 +804,7 @@ Everything above holds for enemies except as the table "Who follows what" and th
 | Magic | **Hexer**: weakens and slows the squad; **Area Damage Wizard**: hits everyone; **Single Target Wizard**: one big bolt; **Frontline Mage**: elemental blade in front; **Summoner**: fights through what it calls up |
 | Spirit | **Support Mage**: buffs, shields, small heals; **Witch / Shaman**: marks, burns, curses; **Paladin**: tank who heals and lifts the line; **Animal Master**: fights through its animal; **Monk**: bare-handed, fast, heals itself |
 
-**Each faction keeps 16:** the concept writer leaves out one of each class, the one that makes least sense there (pt 2265). v5 keeps its own sixteen.
+**Each faction keeps 16:** the concept writer leaves out one of each class, the one that makes least sense there (pt 2265). v5 keeps its own sixteen. What each does in a fight and how often a kind brings it: [enemy-types.md](enemy-types.md).
 
 **Drawing the ones that are left** waits for the final phase, on the designer's word (pt 2402): the steps are in E-0654 [HOWTO.md](../../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/HOWTO.md).
 

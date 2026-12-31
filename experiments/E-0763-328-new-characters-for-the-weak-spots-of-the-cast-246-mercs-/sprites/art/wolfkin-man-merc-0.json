@@ -1,0 +1,174 @@
+[
+ {
+  "id": "wolfkin-man/faith-5",
+  "who": "Athletic wolfkin man, red-russet fur, white furry chest and belly, spiky dark brown hair, magenta vow rope across his chest, huge round glowing sky-blue stone",
+  "idle": "He balances the glowing vow stone on one shoulder and beckons you closer, smirking.",
+  "sad": "He sits slumped back against his dull vow stone, hugging one knee, one ear drooping.",
+  "leisure": "He kneels upright, hurriedly threading prayer beads beside a small running sandglass, grinning.",
+  "rest": "He hangs belly-down over his big vow stone, arms and legs dangling, panting happily.",
+  "talk": "He draws a line on the ground with one toe and points at it, smirking.",
+  "angry": "He bites down hard on his magenta vow rope and pulls it taut, furious.",
+  "surprised": "He clutches his slipping trunks with both hands as his vow rope flies loose, shocked.",
+  "torn": "the magenta vow rope snapped, the jade trunks ripped at the sides, the shin wraps in ribbons",
+  "celebrate": "He points straight up to heaven and jabs a thumb at his own chest, laughing.",
+  "a": "He kneels at a low stone slab, vow stone pulled back to his knees, incense ahead.",
+  "b": "He kneels at the same slab, leaning far forward, vow stone pushed over the crushed incense.",
+  "other": "",
+  "windup": "He leans far back to the left, whirling the vow stone high overhead, snarling.",
+  "attack": "He throws himself to the right, slamming the vow stone straight down to the ground, roaring.",
+  "carry": "Vow stone on the raised flat right palm",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "stone",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "scraping stone",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "sand running through glass"
+  }
+ },
+ {
+  "id": "wolfkin-man/elemental-5",
+  "who": "Towering, broad, muscular wolfkin man, cinnamon-brown fur, rumpled chin-length black hair, huge worried green eyes, pistachio steel cuirass, short staff with a brass wind-arrow",
+  "idle": "He clutches his staff tight to his chest, watching the wind-arrow spin, biting his lip.",
+  "sad": "He pushes the stilled wind-arrow of his staff round with one finger, sighing.",
+  "leisure": "He holds a little dumpling in the steam rising from his upright staff, hopeful.",
+  "rest": "He sits asleep with his knees drawn up, gripping his own ears, frowning.",
+  "talk": "He leans right, one hand tugging at the air, the other pointing behind him, frantic.",
+  "angry": "He shrieks with his eyes shut, gripping his staff, a whirlwind lifting his hair straight up.",
+  "surprised": "He tumbles backwards onto his tail, legs up, breeches in shreds, staff flying, howling.",
+  "torn": "the ink-violet breeches ripped to short ragged shorts, the long quilted sleeves in tatters",
+  "celebrate": "He hugs a small, perfectly calm sheep to his chest, sobbing with relief.",
+  "a": "He holds a steaming flask at arm's length, cork raised high in his other hand, cringing.",
+  "b": "He holds the same flask at arm's length and pushes the cork in, head turned away.",
+  "other": "",
+  "windup": "He twists away to the left, staff drawn back high in both hands, terrified.",
+  "attack": "He lunges far to the right, thrusting the staff low with both hands, yelling, eyes shut.",
+  "carry": "Staff held out ahead, left hand gripping tail",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "wave",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cork squeaks in tight",
+   "work loud": "soft",
+   "work beside": "steam hissing",
+   "leisure": "steam hissing"
+  }
+ },
+ {
+  "id": "wolfkin-man/blood-5",
+  "who": "Towering, broad, muscular wolfkin man, honey-tan fur, spiked cream-blond hair, lime pleated kilt, long red sash, small glowing crimson wings at wrists and ankles",
+  "idle": "He jogs on the spot, knees high, wrist wings fluttering, beaming at you.",
+  "sad": "He sits and gently strokes the drooping, dimmed wing on his wrist, pouting.",
+  "leisure": "He skips over a looping rope of crimson light, high off the ground, laughing.",
+  "rest": "He sleeps on his back, legs up against a boulder, paws running in the air, smiling.",
+  "talk": "He bounces on tiptoe, one open palm raised to the right for a high five, grinning.",
+  "angry": "He stomps in a tight circle, fists balled, crimson wings buzzing, cheeks puffed.",
+  "surprised": "He skids along on his tail, legs up, kilt shredded, crimson wings sputtering, jaw dropped.",
+  "torn": "the pleated kilt and the red sash in shreds, the snug lime shorts whole",
+  "celebrate": "He runs with both arms up, his red sash streaming overhead like a banner, laughing.",
+  "a": "He stands wide, holding a glowing crimson flask high over one shoulder in both hands, grinning.",
+  "b": "He stands wide, swinging the same glowing crimson flask down to his knees in both hands.",
+  "other": "",
+  "windup": "He crouches back to the left, one knee coiled, wrist wings raised high behind him, grinning.",
+  "attack": "He flies far to the right knee first, arms flung back, ankle wings blazing, whooping.",
+  "carry": "Empty hands swinging high, wrist wings beating",
+  "swing": "both",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "liquid sloshing",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/draconic-5",
+  "who": "Chubby, soft-bellied wolfkin man, sand-gold fur, shaggy brown hair and short beard, puffy apricot quilted jack, with a hound-sized translucent teal dragon spirit",
+  "idle": "He waves shyly at you while his teal dragon steadies his elbow, smiling sheepishly.",
+  "sad": "He kneels and hides his face in his dragon's neck, hugging it tight, miserable.",
+  "leisure": "He tosses a berry high for his dragon to snap out of the air, beaming.",
+  "rest": "He sits fast asleep, slumped forward, his dragon's snout propping up his chin, snoring.",
+  "talk": "He scratches his neck, stammering to the right, his dragon stretching up to his ear.",
+  "angry": "He sits where he fell, legs sprawled, shaking one fist high, cheeks puffed and wobbly.",
+  "surprised": "He sits tangled in his torn jack, his dragon spread across his lap, yelping.",
+  "torn": "the apricot jack burst open and hanging in strips, the cream trousers ripped at both thighs",
+  "celebrate": "He claps his hands overhead so hard that his shoulder pads bounce, beaming.",
+  "a": "He stands by a small stone fire bowl, swinging one log back in both hands, nervous.",
+  "b": "He stands by the same fire bowl, tossing the log in with both hands, flinching.",
+  "other": "",
+  "windup": "He teeters back to the left, elbows drawn up high, his dragon braced behind him, gulping.",
+  "attack": "He topples far to the right, both elbows first, his dragon shoving his back, yelping.",
+  "carry": "Empty hands out wide, dragon nudging his back",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "cloth",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wooden thing drops",
+   "work loud": "normal",
+   "work beside": "hearth or campfire",
+   "leisure": "chewing or gnawing"
+  }
+ },
+ {
+  "id": "wolfkin-man/doctor-6",
+  "who": "Towering, broad, muscular wolfkin man, ash-brown fur, short straw-blond mohawk, peacock-blue tunic open to the belt, hide case of small medicine bottles",
+  "idle": "He flips a small medicine bottle into the air, hide case over one shoulder, smirking.",
+  "sad": "He squats, staring through a small empty bottle held up to the light, ears low.",
+  "leisure": "He sits cross-legged, embroidering a rude word on a cloth with his curved needle, snickering.",
+  "rest": "He dozes on a stretcher propped steeply upright, his hide case drawn over him, smirking.",
+  "talk": "He holds his tunic flap open to the right, showing rows of hidden bottles, winking.",
+  "angry": "He plants one boot on a crate and slowly threads his curved needle, glaring at you.",
+  "surprised": "He ducks behind his unrolled bottle case, trousers in shreds, ears shot up, wincing.",
+  "torn": "the black-cherry trousers ripped to ragged shorts, one long tunic sleeve torn off",
+  "celebrate": "He slides in on his knees, leaning back, swigging from a small bottle, triumphant.",
+  "a": "He bends over the seated patient's shoulder, pushing the curved needle in, the patient clenching up.",
+  "b": "He pulls the long thread high above the seated patient's shoulder, the patient arching back.",
+  "other": "patient",
+  "windup": "He coils back to the left, one stoppered bottle raised high behind his head, fangs bared.",
+  "attack": "He lunges far to the right, smashing the bottle down into a cloud of fumes, grinning.",
+  "carry": "Hide case under left arm, needle between teeth",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "burst",
+    "touches": "glass",
+    "along": [
+     "liquid"
+    ],
+    "loud": "normal"
+   },
+   "work": "thread pulled through cloth",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

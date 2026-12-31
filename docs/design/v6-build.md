@@ -9,6 +9,7 @@
 - **No vertical slice** (3842): the whole game is built, system by system.
 - **No lag comes from a solid structure** (3848), not from repairs afterwards.
 - **Foundations first; clean code, reuse and easy maintenance decide** (3849), not when something can be played. Which modules and classes there are: **[v6-foundations.md](v6-foundations.md).**
+- **The code stays easy to maintain,** above all else but lag (4073): [v6-foundations.md](v6-foundations.md) section 0.
 - **The AI is in on release day** (3842), so its server is built beside the game, not after it.
 
 It fills in [D-1230](../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) (what runs where) and [D-1268](../decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) (nothing lags).
@@ -172,7 +173,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 ## 9. Saves and versions
 
 - **Every build has a number,** shown in the game, in every save and in every error report.
-- **A save holds:** the number of its form, the build, the content it was played with, the state (in the middle of a week that is being watched: the old and the new one, with the facts between them), the frozen answers of the AI, and which drawn pictures belong to it. Written beside the old one, then swapped; the last good one is kept.
+- **A save holds:** the number of its form, the build, the content it was played with, the state, the frozen answers of the AI, and which drawn pictures belong to it. Written beside the old one, then swapped; the last good one is kept. **Saving is possible only on the fort's own screen** (4074), so no save lies in the middle of a week. *Claude's:* the game saves by itself when End Week is pressed and when the player is back on the fort; who closes it in between goes on from the first of these and sees the same quest end the same way, as the dice hang on the seed.
 - **What stays across all games is a file of its own:** finished goals, achievements, points, the Journal's collections, won decorations, settings. A broken company never takes it along.
 - **Older saves open** from the first public build on: each change of the form brings its step from the one before, tested on real old saves. Before that, no old save needs to open.
 - **An error report** carries the build, the seed and the last commands, so the error can be played again.
@@ -209,7 +210,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 - **What this can't prove:** Steam's login and payment, the way over the internet, many players at once.
 - **When:** a throwaway trial worked on 30 December 2026 ([E-0760](../../experiments/E-0760-throwaway-a-windows-game-built-on-this-linux-pc-and-started-/README.md)); the real starter, written from scratch, in step 2, with the first thing that draws; the server from step 3, as section 12 says.
 - **Later:** Steam's beta branch takes the starter's place; the game itself doesn't change.
-- **We ship Windows only, for now** (3948). No Linux or Mac version of our own; the Linux build is only our tool here. *Claude's:* so every check that can differ by system (the start, saving, files, speed) is also done on the Windows PC, and the build fails if the game's own DLL is missing from it (E-0760).
+- **We ship for Windows and Linux** (4071, replaces 3948), no Mac version. *Claude's:* one command builds both from the same code, and the build fails if the game's own DLL is missing from either (E-0760); every check that can differ by system (the start, saving, files, speed) is done on both, Linux on this PC and Windows on the designer's; file names keep to small letters, since Linux tells them from capitals and Windows doesn't; the Linux version runs in Steam's own Linux surroundings, tried once Steam opens.
 
 ## 11. How it is checked
 
@@ -259,11 +260,12 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 | Godot's screens can't look like the accepted pictures | The hardest one is tried first, in step 2: the fort with its paper sheets |
 | Sessions build the same thing twice, or against each other | One owner a system; the borders are enforced by the build |
 | Old and new rules get mixed up | v6-rules.md wins; each of its lines has a test that names it |
+| **The disk is too full for the packed game** (31 December: 39 GB free on `/mnt/work`, the packs need about 42 beside their sources) | **The implementor may make room** (4072): finished originals go to Google Drive by the way of [archive.md](../archive.md) (`/cleanup`: copied, compared, then removed). Never the only copy of anything, nothing a running job reads. Look at the free space before 2.9 packs the first set |
 | The AI server isn't ready for the release | It begins in step 3; the game is whole without it, for testing |
 
 ## 14. What is planned before the first code
 
-**No code of the game before this list is done and the designer says go** (3856). *The list is Claude's.*
+**No code of the game before this list is done and the designer says go** (3856). *The list is Claude's.* **The whole plan on one page, for the designer (31 December 2026):** https://claude.ai/artifact/9ABymdigqLAq1HvsQuwrR3
 
 | | Plan | It answers | Where |
 |---|---|---|---|

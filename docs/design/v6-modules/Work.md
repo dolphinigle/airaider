@@ -73,6 +73,7 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 | `Healed` | Units | without injuries left, leaves the Patient bed |
 | `RoomDemolished` | Fort | those who slept there move over; four beds are free by then |
 | `RoomAdded` | Fort | whoever has no bed gets one |
+| `BuildingBuilt` | Fort | a production building's first two tiles get its starting goods in turn, each by its cheapest recipe (v5 tiles.ts `startTiles`); the Embassy's stay empty |
 | `TilesBought` | Fort | each new tile gets the last painted tile's recipe, else the building's first (tiles.ts `lastGood`); the Embassy's stay empty |
 | `AutoBought` | Fort | the building goes on Auto at once (1256) |
 
@@ -100,6 +101,7 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 - `Wasted(building)`: work no tile takes; `MissingTiles`: how many more tiles would take work, by building, with the gold (the "End the week?" page).
 - `AtWork`: manpower in use; `OverManpower`: how much too much.
 - `StaffWork(building)`, with reasons.
+- `OutputAtHome(building)`: what it would put out this week if nobody were away: everybody at their seat, toggles as they ran, the rest as in `Done`. Prestige's "held at home" asks for it *(Claude's)*.
 
 ## 8. In the week
 
@@ -171,7 +173,7 @@ Numbers worked out by hand from the code.
 | 3 | 35% | +70% |
 | 4 | 45% | +90% |
 
-- **The work it counts on:** at a production building what its tiles take without any toggle; elsewhere what its people put out before Effectiveness. At the training buildings without teachers whose only lessons make a thrall (1428).
+- **The work it counts on:** at a production building what its tiles take without any toggle, on Auto by a trial plan painted as if no toggle ran (v5 wp.ts `tilePlan`; the real painting comes after the toggles); elsewhere what its people put out before Effectiveness. At the training buildings without teachers whose only lessons make a thrall (1428).
 - All or nothing, each on its own. No work, no use.
 
 > Test: the Farm, tier 2, farmer 2.00, two tiles, Fertilizing at step 2. Takes 0.25 × 2 ÷ 0.19 = **2.63 fertilizer**. Effectiveness 100 + 10 + 50 = 160%: 8.40 a tile, **16.80 vegetables** instead of 11.54. With 2.62 fertilizer: it doesn't run, none is taken, 11.54.

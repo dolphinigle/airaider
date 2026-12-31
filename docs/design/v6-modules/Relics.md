@@ -1,6 +1,6 @@
 # Relics
 
-Uses: Core, Calendar, Stock, Units, Fort. Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`. "E-0660" is `experiments/E-0660-relic-subtypes-for-v6-the-table-of-concrete-things-and-four-/`.
+Uses: Core, Calendar, Stock, Units, Fort, Work (the holder's job, for `EffectHelpsHolder`). Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`. "E-0660" is `experiments/E-0660-relic-subtypes-for-v6-the-table-of-concrete-things-and-four-/`.
 
 ## 1. In one sentence
 

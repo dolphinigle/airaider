@@ -1,0 +1,140 @@
+[
+ {
+  "id": "northerner-man/holy-5",
+  "who": "A Slavic man, huge and burly like a bear, with thick black curls, a full bushy black beard, hairy chest and golden hand bell.",
+  "idle": "He balances the golden bell on one raised fingertip and winks at the viewer.",
+  "sad": "He hugs the silent bell tight against his chest, head hanging, his grin gone.",
+  "leisure": "He balances a wooden spoon on his nose, arms spread wide, thoroughly amused.",
+  "rest": "He snores on his back, legs up on a stool, the bell on his round belly.",
+  "talk": "He mimics a patient's limp, bent over with a hand on his hip, grinning cheekily.",
+  "angry": "He wags the golden bell like a scolding finger, fist on his hip, brows bristling.",
+  "surprised": "He topples backward with one leg kicked high, the bell stuck on his foot, astonished.",
+  "torn": "The vestment is ripped open to the sash, one sleeve gone, one trouser leg split",
+  "celebrate": "He slides in on his knees, leaning back, the golden bell held high, roaring with joy.",
+  "a": "He hugs a squat bronze shrine bell and rubs its top with his bushy beard, grinning.",
+  "b": "He hugs the same squat bronze shrine bell and rubs its rim with his bushy beard, grinning.",
+  "other": "",
+  "windup": "He leans far back to the left, golden bell raised high behind his head, grinning wickedly.",
+  "attack": "He lunges far to the right and claps the golden bell down mouth first, laughing.",
+  "carry": "Golden bell slung over the right shoulder",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "polishing with a cloth",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/weapon-and-shield-6",
+  "who": "A pale, athletic Slavic man with sleek black side-parted hair, a long ash-violet officer's surcoat, a steel war pick and a small round buckler.",
+  "idle": "He flicks lint off his lapel with the tip of his war pick, looking down his nose.",
+  "sad": "He hangs his brass gorget on a bare wooden post, head bowed, shoulders sunken.",
+  "leisure": "He corrects a love poem with red chalk, holding the sheet at arm's length, disgusted.",
+  "rest": "He sits on a camp stool, eating hard biscuit off his buckler with a fork, haughty.",
+  "talk": "He pinches the bridge of his nose and waves away excuses with the other hand, weary.",
+  "angry": "He scrubs his buckler furiously with a cloth, hunched over it, lip curled in silence.",
+  "surprised": "He doubles over behind his tiny buckler, coat tails flying apart, his sneer gone.",
+  "torn": "The surcoat is split up the back, one shirt sleeve gone, breeches shredded at the thighs",
+  "celebrate": "He applauds slowly, fingertips tapping his raised buckler, a grudging half-smirk escaping him.",
+  "a": "He holds his war pick low under the drooping chin of a pilloried man, sneering.",
+  "b": "He lifts the pilloried man's chin high with his war pick, stretching him onto tiptoe, sneering.",
+  "other": "pilloried man",
+  "windup": "He coils back to the left behind his buckler, war pick raised high behind him, coldly scornful.",
+  "attack": "He lunges far right behind his punching buckler and hooks the war pick down, teeth bared.",
+  "carry": "War pick on right shoulder, buckler on belt",
+  "swing": "left",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-man/single-weapon-5",
+  "who": "A towering, massively muscled Slavic man with long red-chestnut waves, a curled moustache, a white ermine stole, heaped gold necklaces and a gilded mace.",
+  "idle": "He lets a long amethyst silk stream from his raised hand, gilded mace on his shoulder, beaming.",
+  "sad": "He turns his empty purse inside out and watches a single moth flutter away, crestfallen.",
+  "leisure": "He kneels and dresses a small pug in his gold necklaces, utterly delighted.",
+  "rest": "He lounges on a cushioned stool, soaking his feet in a gilded punch bowl, blissful.",
+  "talk": "He holds out a gold necklace, insisting, his other hand on his heart, smiling warmly.",
+  "angry": "He points his gilded mace in accusation, leaning in, moustache bristling.",
+  "surprised": "He clutches his torn trunks, knees together, as his necklaces burst and beads fly everywhere.",
+  "torn": "The stole is ripped in half, the trunks torn up one thigh, one slipper burst",
+  "celebrate": "He dances on tiptoe, holding out armfuls of gold necklaces to give away, overjoyed.",
+  "a": "He raises his gilded mace above the tall hat of a pilloried man, grinning merrily.",
+  "b": "He bops the pilloried man's tall hat down over his eyes with the mace, grinning merrily.",
+  "other": "pilloried man",
+  "windup": "He twists far round to the left, gilded mace drawn back high, smiling recklessly.",
+  "attack": "He whirls round and smashes the gilded mace backhanded far to the right, hair flying, exhilarated.",
+  "carry": "Mace on right shoulder, silk trailing from left hand",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "coins"
+    ],
+    "loud": "normal"
+   },
+   "work": "dull thump on a body",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "metal clinking"
+  }
+ },
+ {
+  "id": "northerner-man/dark-5",
+  "who": "A towering, massively muscled Slavic man with honey-blond hair over one eye, an ultramarine tunic with a huge white star, and one cerise steel gauntlet.",
+  "idle": "He holds a black star aloft on his gauntleted fingertips, chin raised, solemn and proud.",
+  "sad": "He sinks to one knee, head bowed, his black stars lying dull on the ground around him.",
+  "leisure": "He writes his own legend in a thick book with an enormous quill, deeply moved.",
+  "rest": "He sprawls starfish-like over a round boulder, one dim black star on his forehead, exhausted.",
+  "talk": "He points at the star on his chest, other arm flung wide, announcing his destiny.",
+  "angry": "He stabs a gauntleted finger skyward at a black eclipsed sun, snarling with righteous fury.",
+  "surprised": "He arches backward in mid-air, arms and legs flung out, black stars scattering, stunned.",
+  "torn": "The tunic is torn wide open across the star, one sleeve gone, breeches ripped at the knees",
+  "celebrate": "He poses like a heroic statue on top of a big black star, gauntlet raised, triumphant.",
+  "a": "He raises a hammer high over a small black star amulet on a little anvil, solemn.",
+  "b": "He brings the hammer down on the small black star amulet on the little anvil, solemn.",
+  "other": "",
+  "windup": "He rears back to the left, a black star held high behind him in his gauntlet, fateful.",
+  "attack": "He throws himself far right, hurling the black star down from his outstretched gauntlet, roaring.",
+  "carry": "Right gauntlet on heart, black stars trailing behind",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "burst",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on metal",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]
