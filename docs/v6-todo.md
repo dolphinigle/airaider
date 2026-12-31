@@ -57,10 +57,8 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B43 | **A birth or first birthday with one parent gone** has no story: both show both parents (4027, 4028) | small news lines | the step goes on without an event ([Relations](design/v6-modules/Relations.md) part 12); more stories only if the designer wants them |
 | B44 | **Events with goods or needs that no longer exist** (wands, winterwear; a need of the other side), and a "land in danger" that names no land | about 40 events | to do, with C46 |
-| B46 | **Badges and banners for what lies on the quests:** drawn are Blood Moon and Dread Fog | 5 of 7 | to draw |
 | B47 | **Which events are meant to have no picture:** no list says | 1,548 stories, most of them small news | to settle, folder 2 |
 | B48 | **Sounds for the other sex of the recruit and captive curios** | 721 | small, any session |
-| B56 | **The foes' rules know 16 classes, their pictures 20** (pt 2262): Berserker, Artillerist, Summoner and Monk have no HP, places or abilities; and 94 pairs of enemy and class that the rules can deal have no picture (a Balanced Fighter among the Beasts) | 4 classes; leans of 35 enemies (the Fae have theirs) | to do before the fights are built (v6-build.md, step 5); [Fight](design/v6-modules/Fight.md) part 12 |
 
 ## C. Future work
 

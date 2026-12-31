@@ -54,13 +54,58 @@ Who each enemy is, what it wants and how it lives, with every kind of enemy in i
 | Western Kingdom | An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank. | Physical | Storm |
 | Wolfkin Tribes | Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them. | Frost | Physical |
 
-## How the Fae lean to the classes
+## The 20 classes, and how often each kind brings them
 
-*Claude's (31 December 2026).* As in v5's `foes.json` `types`: 1 is rare, 3 is common. They fight with tricks and glamour more than with force. 0: the class the Fae leave out, with no picture (E-0654 `draft/fae.json`).
+**The data: [enemy-classes.json](enemy-classes.json)** (point 4060); v5's `foes.json` has only the old 16. **The leaning is mild** (the designer: "rare is only half as common as common"): common 2, medium 1.5, rare 1; v5 had 3, 2, 1. **0: the class that kind leaves out,** one in each of the four groups (point 2262), since it has no picture; it is never dealt. Which class leans where is *Claude's*, the 16 old ones as in v5.
 
-| Lean | Classes |
-|---|---|
-| 3 | Rogue (the pixies), Hexer |
-| 2 | Guardian (the gate knights and trolls), Balanced Fighter, Shooter, Alchemist, Area Damage Wizard, Frontline Mage, Summoner, Support Mage (the satyrs' music), Witch / Shaman |
-| 1 | Berserker, Sniper, Thrower, Monk, Animal Master |
-| 0 | Heavyweight, Artillerist, Single Target Wizard, Paladin |
+**The four new classes** (*Claude's;* only abilities the game has already):
+
+| Class | Group | Stands | HP share | Abilities |
+|---|---|---|---|---|
+| Berserker | Melee | front | 25% | Berserk, Heavy Attack, Cleave |
+| Artillerist | Ranged | back | 25% | Slow Area Attack, Area Attack |
+| Summoner | Magic | middle and back | 35% | Quick Attack, Double Attack, DoT, Weaken |
+| Monk | Spirit | front | 55% | Quick Attack, Self Heal, Stun |
+
+They are foes' classes only: what a merc's own class can learn stays as it was.
+
+| Enemy | Common | Medium | Never |
+|---|---|---|---|
+| Bandits | Rogue, Balanced Fighter, Shooter | Heavyweight, Berserker, Sniper, Thrower, Alchemist | Guardian, Artillerist, Summoner, Paladin |
+| Beasts | Heavyweight, Rogue, Berserker | Guardian, Animal Master | Balanced Fighter, Artillerist, Single Target Wizard, Paladin |
+| Catfolk Bazaar | Rogue, Alchemist, Hexer | Balanced Fighter, Sniper, Shooter, Thrower, Summoner, Witch / Shaman, Monk | Berserker, Artillerist, Single Target Wizard, Paladin |
+| Celestials | Guardian, Support Mage, Paladin | Balanced Fighter, Sniper, Shooter, Area Damage Wizard, Single Target Wizard, Frontline Mage, Summoner, Monk | Berserker, Alchemist, Hexer, Witch / Shaman |
+| Constructs | Guardian, Heavyweight, Shooter, Artillerist | Balanced Fighter, Sniper, Thrower, Single Target Wizard, Frontline Mage, Summoner | Berserker, Alchemist, Hexer, Witch / Shaman |
+| Cultists | Hexer, Summoner, Witch / Shaman | Rogue, Berserker, Alchemist, Area Damage Wizard, Single Target Wizard, Support Mage | Balanced Fighter, Artillerist, Frontline Mage, Monk |
+| Demons | Heavyweight, Berserker, Frontline Mage | Rogue, Area Damage Wizard, Summoner, Witch / Shaman | Balanced Fighter, Artillerist, Single Target Wizard, Paladin |
+| Devils | Rogue, Hexer, Summoner, Witch / Shaman | Balanced Fighter, Thrower, Alchemist, Area Damage Wizard, Frontline Mage | Berserker, Artillerist, Single Target Wizard, Monk |
+| Dragon Throne | Guardian, Heavyweight, Frontline Mage, Paladin | Balanced Fighter, Artillerist, Area Damage Wizard, Single Target Wizard, Support Mage | Rogue, Sniper, Summoner, Animal Master |
+| Dragons | Heavyweight, Area Damage Wizard | Balanced Fighter, Shooter, Artillerist, Single Target Wizard, Frontline Mage | Berserker, Sniper, Summoner, Monk |
+| Eastern Empire | Alchemist, Artillerist, Area Damage Wizard, Single Target Wizard, Support Mage, Monk | Guardian, Balanced Fighter, Sniper, Shooter, Hexer, Summoner | Berserker, Thrower, Frontline Mage, Animal Master |
+| Eldritch | Sniper, Hexer, Area Damage Wizard, Single Target Wizard, Summoner | Rogue, Witch / Shaman | Berserker, Alchemist, Frontline Mage, Paladin |
+| Elven Woods | Sniper, Shooter, Support Mage, Animal Master | Rogue, Area Damage Wizard, Summoner | Berserker, Artillerist, Single Target Wizard, Monk |
+| Ensorcelled thralls | Balanced Fighter | Guardian, Heavyweight, Berserker, Shooter, Thrower, Monk | Rogue, Artillerist, Frontline Mage, Paladin |
+| Fae | Rogue, Hexer | Guardian, Balanced Fighter, Shooter, Alchemist, Area Damage Wizard, Frontline Mage, Summoner, Support Mage, Witch / Shaman | Heavyweight, Artillerist, Single Target Wizard, Paladin |
+| Gargoyles | Guardian, Heavyweight, Paladin | Balanced Fighter, Thrower, Frontline Mage, Monk | Berserker, Alchemist, Summoner, Animal Master |
+| Ghosts | Rogue, Hexer, Witch / Shaman | Area Damage Wizard, Single Target Wizard, Summoner, Support Mage | Heavyweight, Alchemist, Frontline Mage, Animal Master |
+| Golems | Guardian, Heavyweight, Thrower | Balanced Fighter, Berserker, Artillerist, Frontline Mage, Summoner, Support Mage, Monk | Rogue, Shooter, Hexer, Animal Master |
+| Greenskins | Heavyweight, Berserker | Rogue, Shooter, Thrower, Alchemist, Artillerist, Witch / Shaman, Animal Master | Balanced Fighter, Sniper, Single Target Wizard, Paladin |
+| Inquisitors | Frontline Mage, Paladin | Guardian, Balanced Fighter, Berserker, Sniper, Single Target Wizard, Support Mage, Monk | Rogue, Thrower, Summoner, Animal Master |
+| Insects | Rogue, Alchemist | Guardian, Heavyweight, Balanced Fighter, Shooter, Summoner | Berserker, Artillerist, Frontline Mage, Paladin |
+| Mermen | Balanced Fighter, Thrower | Berserker, Shooter, Frontline Mage, Support Mage, Witch / Shaman, Animal Master | Rogue, Artillerist, Summoner, Paladin |
+| Northern Jarldom | Guardian, Heavyweight, Balanced Fighter, Berserker, Thrower, Animal Master | Support Mage | Rogue, Alchemist, Summoner, Paladin |
+| Orc Horde | Heavyweight, Balanced Fighter, Berserker, Thrower | Guardian, Artillerist, Witch / Shaman, Animal Master | Rogue, Alchemist, Single Target Wizard, Paladin |
+| Plants | Guardian, Alchemist | Shooter, Thrower, Artillerist, Summoner, Support Mage, Witch / Shaman | Rogue, Sniper, Frontline Mage, Monk |
+| Skeletons | Guardian, Balanced Fighter, Shooter, Summoner | Heavyweight, Sniper, Area Damage Wizard, Single Target Wizard, Witch / Shaman, Animal Master | Rogue, Alchemist, Hexer, Monk |
+| Slavers | Balanced Fighter, Berserker, Thrower, Animal Master | Guardian, Rogue, Shooter, Alchemist, Hexer, Witch / Shaman, Monk | Heavyweight, Artillerist, Summoner, Paladin |
+| Slimes | Guardian, Alchemist | Heavyweight, Rogue, Balanced Fighter, Thrower, Artillerist, Area Damage Wizard, Summoner | Berserker, Sniper, Single Target Wizard, Animal Master |
+| Soldiers | Guardian, Balanced Fighter, Shooter, Artillerist | Heavyweight, Sniper, Thrower, Support Mage, Paladin | Berserker, Alchemist, Summoner, Witch / Shaman |
+| Southern Isles | Balanced Fighter, Shooter, Thrower, Artillerist | Rogue, Berserker, Summoner, Support Mage, Witch / Shaman | Heavyweight, Alchemist, Single Target Wizard, Paladin |
+| Spirits | Summoner, Support Mage, Animal Master | Rogue, Hexer, Area Damage Wizard, Single Target Wizard, Witch / Shaman, Monk | Berserker, Artillerist, Frontline Mage, Paladin |
+| Tribesmen | Balanced Fighter, Berserker, Thrower, Animal Master | Heavyweight, Shooter, Summoner, Support Mage, Witch / Shaman, Monk | Rogue, Artillerist, Single Target Wizard, Paladin |
+| Vampires | Rogue, Summoner, Witch / Shaman | Balanced Fighter, Berserker, Hexer, Single Target Wizard, Frontline Mage, Animal Master | Heavyweight, Artillerist, Area Damage Wizard, Paladin |
+| Western Kingdom | Guardian, Balanced Fighter, Shooter, Paladin | Heavyweight, Sniper, Artillerist, Single Target Wizard, Frontline Mage, Support Mage | Berserker, Thrower, Hexer, Monk |
+| Wolfkin Tribes | Rogue, Berserker, Shooter, Thrower, Animal Master | Balanced Fighter, Sniper, Summoner, Witch / Shaman | Heavyweight, Artillerist, Frontline Mage, Paladin |
+| Zombies | Heavyweight, Balanced Fighter, Summoner, Witch / Shaman | Guardian, Thrower, Alchemist, Hexer | Berserker, Shooter, Frontline Mage, Paladin |
+
+Every other class is rare for that enemy.

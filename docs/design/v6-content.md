@@ -77,8 +77,8 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Backgrounds → `units/backgrounds.json` | Units | 38 | `docs/design/backgrounds.md`; its source E-0710 `backgrounds/defs.txt` | md | | ready |
 | Archetypes, dispositions → `units/archetypes.json`, `units/dispositions.json` | Units | 165; 34 | `docs/design/archetypes-data.json` | json | keys; "ancient one" only for elves and dragonkin stays a field | ready |
 | Styles, abilities, their mods, passives, damage kinds → `units/attack/*.json`; the foes' own mods → `fight/foe-mods.json` | Units, which deals each person's attack; the foes' mods Fight *(Claude's)* | 29 styles; 29 abilities; 14 mods + the element, 5 passives; 6. Fight: 5 + 12 + 4 | `v5:data/foes.json` (`abilities`), `v5:fight/abilities.ts` (`FOE_RULES`), `v5:data/content.ts`, `P.foes`, `P.fight.counter`, `P.items.elite` | json, ts | rule and sizes joined into parts ([Fight.md](v6-modules/Fight.md) part 9); Chaos → Dark | ready |
-| Foe classes → `fight/archetypes.json` | Fight | 20 | `v5:data/foes.json` (`archetypes`), 16 | json | Witch → Witch / Shaman | partly: four new ones (B56) |
-| Enemy kinds → `fight/enemy-kinds.json` | Fight | 36 | resist and weak `docs/design/enemy-types.md`; leans `v5:data/foes.json` (`types`), the Fae's on the page | md, json | Unknown → Fae; the page wins over v5 where they differ | partly: the leans of the other 35 to the four new classes (B56) |
+| Foe classes → `fight/archetypes.json` | Fight | 20 | `docs/design/enemy-classes.json` (`classes`) | json | | ready |
+| Enemy kinds → `fight/enemy-kinds.json` | Fight | 36 | resist and weak `docs/design/enemy-types.md`; leans `docs/design/enemy-classes.json` (`kinds`) | md, json | Unknown → Fae; the page wins over v5 where they differ | ready |
 | Battle items, items → `items/*.json` | Items | 22; 16 | `v5:data/battleItems.ts`; `v5:inventory/index.ts` (`FAMILIES`), `P.loot.itemLevel` | ts | what each does as effects | ready |
 | Relic effects, relics → `relics/effects.json`, `relics/relics.jsonl` | Relics | 66; 2,112 | E-0660 `table.json` | json | 24 of the 32 building effects have the tier 1 name (`mages-study`) → the building's key; `picture` keeps the old one | ready |
 | Rarities, loot rows, difficulties of loot → `finds/*.json` | Finds | 13; 20; 4 | `P.loot`, `P.tickets` | ts | `item:raise:best:3` → an effect | ready |
@@ -363,7 +363,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | 2 | `goods`, `recipes` | 121 and 142; no good without a recipe; each input exists |
 | 3 | `buildings`, `upgrades`, `needs`, `comforts` | 53; 195 + 108 + 41; each good that can be made has its upgrade; the tree reaches every building from the four of the start |
 | 4 | `units`: skills, peoples, traits, backgrounds, archetypes, dispositions, injuries | 21, 9, 38, 165, 34; both ends of the 12 pairs; each archetype's disposition exists and is none of the four that are only picked |
-| 5 | `fight`, `items`, `relics`, `finds` | 36 kinds, 16 classes, 29 abilities; 22 battle items; 66 and 2,112; every loot row's thing exists |
+| 5 | `fight`, `items`, `relics`, `finds` | 36 kinds, 20 classes, 29 abilities; a kind's weight is 0 exactly where it has no picture; 22 battle items; 66 and 2,112; every loot row's thing exists |
 | 6 | `map`, `factions`, `places` | 44, 360, 9; 4,320 and 4,680; ten rooms with a fight or curio and two with a boss a place; each of the 13 things in every place |
 | 7 | `looks` | 6,186 in all six sources (31 December; since then 6,511, and the 325 new ones wait for their sheets and backgrounds); left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every name in `suits` exists |
 | 8 | `enemies`, `envoys`, `voices`, `sounds` | 4,608 (128 a kind), 72; 50 clips a set; every sound named in a row is in `sounds.json` |

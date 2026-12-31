@@ -579,7 +579,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `EventEffectOver`, `RelationEnded`, `PrestigeShort` | the top bar (Prestige in red); the Embassy; nothing for an event's effect, which shows its last week where it works |
 | what works now from an event of some weeks: a need used up slower, a building that makes more | *no screen lists it.* A small sign beside the thing it changes, and in that number's why-list |
 | `RelationBegan`, wars and alliances of the factions | the newspaper; then a small sign at both pennants on the Embassy (the seven signs are drawn: E-0670, group Factions), with the weeks left on the opened faction |
-| the seven things that lie on quests for some weeks (Quests' `ConditionsNow`) | a small badge on the notice and a banner as the quest starts; five of the seven badges are still to draw ([Quests](v6-modules/Quests.md) part 12) |
+| the seven things that lie on quests for some weeks (Quests' `ConditionsNow`) | a small badge on the notice and a banner as the quest starts; the seven badges: E-0670 `where.json` ([Quests](v6-modules/Quests.md) part 12) |
 | the player names their own child (4033) | on the opened birth event, under the story: two boxes with the rolled name, a die beside them; the story changes with them. Afterwards on the avatar's card, beside "grows up in ..." |
 | pregnant, child away, off quests ([family.md](family.md)) | a line under the name on the unit's page and row, as "in a lesson, 2 weeks"; the squad picker's reason |
 

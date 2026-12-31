@@ -153,7 +153,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 | Difficulties, 4 | mult, fights, checks, hazard size, pack, gold share, length, stars of foe mods | `P.quest`, `P.foes`, `P.loot.questGold` |
 | Mixes, 7 | name, difficulties, what opens it | v5 `quest/board.ts:48` |
 | Hazards, 6 | rule 27, as effects | |
-| Quest conditions, 7 | name, of what, what each changes, one line of text, badge, banner | rule 7. Drawn: Blood Moon and Dread Fog ([concept-art.md](../concept-art.md) "The mid-quest screen"), and the badge on a card in `screens/quest-4-complications.jpg` |
+| Quest conditions, 7 | name, of what, what each changes, one line of text, badge, banner | rule 7. Badges: E-0670 `where.json`, all seven; how it looks on the screen: Blood Moon and Dread Fog ([concept-art.md](../concept-art.md) "The mid-quest screen"), and the badge on a card in `screens/quest-4-complications.jpg` |
 | Quest texts | place, who asks, text | E-0683 `quest-texts.jsonl`, 7,740 |
 | Envoys' first words; what a merc answers | place, faction, line; archetype, line with its expression | E-0725 `lines.json`; E-0684 `final/`, expressions E-0754 `final/` |
 | Wound stars and their fees | | Units; `roster/injury.ts` |
@@ -297,7 +297,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
 ## 12. Doesn't fit yet
 
-1. **Five of the seven conditions have no badge and banner of their own.** Drawn are Blood Moon and Dread Fog; the badges in `quest-4` name things of the old list ("Blizzard over the north", "Favourable Omens"). *Smallest mend:* five small round badges; the banner is one cloth in a colour of its own with the game's text on it.
+1. **The seven conditions' badges are drawn as one set** (E-0670 `where.json`, "Quest conditions / …"; accepted, point 4061). The banner is one torn cloth for all, with the game's text and the badge on it, in the badge's colour *(Claude's)*: land in danger dark red, good week pale blue, enemy on the rise orange, bounty dark green, faction's region violet, Blood Moon dark red with the red moon, Dread Fog blue-grey.
 2. **"Material" in the curio files** means relic. The import renames it once.
 3. **v5's regions** (north, dry lands ...) are groups of its own biomes. The new map has 44 lands with a biome each. Events must name its regions by those.
 
