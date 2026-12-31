@@ -17,7 +17,8 @@ public static class Server
 
     public static WebApplication On(Store store, IPAddress address, int port)
     {
-        var building = WebApplication.CreateSlimBuilder();
+        // Its own folder, not the one it was started from: the framework watches all that lies below.
+        var building = WebApplication.CreateSlimBuilder(new WebApplicationOptions { ContentRootPath = AppContext.BaseDirectory });
         building.Logging.SetMinimumLevel(LogLevel.Warning);
         building.WebHost.ConfigureKestrel(server =>
         {

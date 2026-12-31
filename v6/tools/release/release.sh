@@ -35,6 +35,7 @@ rm -rf "$store/program"; mv "$made-program" "$store/program"
 dotnet "$store/program/Misfits.Home.dll" put "$store" "$version" "$made" 9>&-
 cp tools/release/home.service ~/.config/systemd/user/$service.service
 systemctl --user daemon-reload; systemctl --user enable -q $service; systemctl --user restart $service
+curl -s --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:8610/newest | grep -q "\"$version\"" || stop "$version is built, but nobody gives it out: journalctl --user -u $service"
 
 next=${version%.*}.$((${version##*.} + 1))
 sed -i "s|<Version>$version</Version>|<Version>$next</Version>|" Directory.Build.props
