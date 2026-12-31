@@ -61,7 +61,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | Full goods list | panel | *the goods bar's heading* |
 | Goods page | page | left menu |
 | A good's popup, its chain | popup | any good's icon anywhere (3713) |
-| A trait's popup | popup | any trait anywhere (4104); its look: v6-todo A10 |
+| A trait's, an attribute's, a skill's, a person's popup, and every other | popup | their icon or face anywhere (4104, 4121): the whole list, [popups.md](popups.md) |
 | Data view | dress | layer switch |
 | Build layer | dress | left menu "Build"; a goal's step; "Build one first" on other pages |
 | Building tree | page | *a button on the Build layer's shelf* |
@@ -410,7 +410,7 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 | **Tooltip** | a name, a sentence, where a number comes from | one; at the pointer, never outside the screen | all | paper |
 | **Why-list** | the reasons somebody can't, or the parts of a sum | one reason in line; several in the tooltip | all buttons, seats, Morale, prices | code |
 | **Dialog** | the general dialog | question, list, name, settings; red, gold, blue; three widths | section 2, "The general dialog" | have: `docs/img/concept-art/dialog-strips/` |
-| **Popup** | a sheet over a darkened screen | one to three sizes; with Back | a good, trait, goal, story, step of Prestige | paper |
+| **Popup** | a sheet over a darkened screen | one to three sizes; with Back | a good, trait, person, goal, story, step of Prestige: [popups.md](popups.md) | paper; its carvings |
 | **Page** | the frame of a page: title, tabs, cross or back arrow | with carved strips or without; on the oak gallery | all pages | strips: have |
 | **Tabs** | the parts of a page | open, closed, with a number, locked | buildings, Market, goals, Character | C37 |
 | **List** | rows or cards that are recycled; keeps its place | rows, cards, pages with arrows; empty says so | section 2, "What is recycled" | scroll bar: C37 |

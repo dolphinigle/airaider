@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: playtest                 # sim | playtest | lab | judge | research
 question: What should the popup look like that a trait opens, so that a player sees at once what the trait does and who has it?
 verdict:                  # one line, filled in when done: the answer
-decisions: [D-1103]             # point 4104
+decisions: [D-1103]             # points 4104, 4121
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -14,18 +14,22 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 D-1103 point 4104: every trait can be clicked and opens a popup, as a good's does (E-0731, E-0742). To-do A10 asks for a mock first.
 
+Point 4121 widened it: attributes, skills and people too, and a core document of all popups, [popups.md](../../docs/design/popups.md).
+
 ## Setup
 
 From this folder:
 
-- `mock/data.py`: all 124 traits with everything they do, from the settled rules only: Units.md part 9 (attributes, wage, Morale, fights, the building of E-0772), Relations.md part 10 (getting on, love, breaking up), Captives.md part 9 (recovering). The flavor lines are *Claude's*. `python3 -B mock/data.py` counts and checks them.
-- `python3 -B mock/build.py`: the page into `raw/page` (10 files, pictures packed in three scripts).
-- `NICE=5 timeout 110 ../E-0674-*/heavy.sh node mock/look.mjs brave all`: opens and measures all 124, then takes the named pictures into `raw/look`; `python3 -B mock/ask.py brave`: Haiku looks for faults in them.
+- `mock/data.py`: all 124 traits with everything they do, from the settled rules only: Units.md part 9 (attributes, wage, Morale, fights, the building of E-0772), Relations.md part 10 (clashing, love, breaking up). The flavor lines are *Claude's*. `python3 -B mock/data.py` counts and checks them.
+- `python3 -B mock/build.py`: the page into `raw/page` (11 files, pictures packed in four scripts); it also turns popups.md into the page's list.
+- `NICE=5 timeout 110 ../E-0674-*/heavy.sh node mock/look.mjs t-brave u-silvan all`: opens and measures all 198, then takes the named pictures into `raw/look`; `python3 -B mock/ask.py t-brave`: Haiku looks for faults in them.
 - The example company is the Roster's 48 people (E-0715). *In the mock only:* five workplaces moved, orientations, who the avatar is, which buildings stand.
 
 ## Result
 
-Round 1, waiting for the designer: https://claude.ai/artifact/4hsse3ustefb9sGWib29af (slug `1e0084b7-e6dc-42fb-973a-b8d3cac7fa68`).
+Page: https://claude.ai/artifact/4hsse3ustefb9sGWib29af (slug `1e0084b7-e6dc-42fb-973a-b8d3cac7fa68`).
+
+Round 1:
 
 - **It is the good's popup:** same paper, head, cards and Back. The carving at its sides is that of the building the trait helps in; leaves for a trait with none.
 - **Left, what it does, by kind:** attributes, work, Morale and gold, in a fight, with others, won over or made a thrall. Good is green, bad is red, whatever the sign. A building that does not stand yet is the grey dashed card.
@@ -34,3 +38,5 @@ Round 1, waiting for the designer: https://claude.ai/artifact/4hsse3ustefb9sGWib
 - **All kinds open:** personality, background, body, marks, mood, people, fighting style, orientation, the avatar. Not man or woman, and not the body type (no trait, 3938).
 
 Measured: every popup fits (898 of 1,080 at most, Straight with 43 people), nothing cut. Haiku: no sign hides a face or a name; the "not built" card's words were pale (darkened) and one label wrapped (shortened).
+
+Round 2 (point 4121), waiting for the designer: no headings over the two columns, no "Gets on with", nothing about converted captives, no split by workplace, "Morale" alone; one carving for all traits (the dialog's leaves stand in until it is drawn). New: an attribute (what a point gives, the skills, the best twelve), a skill (attribute, buildings, who has it), a person (the whole splash and the facts of the Roster's right card). Everything in a popup opens the next, with Back. The core document is the page's first button.
