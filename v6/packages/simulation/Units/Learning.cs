@@ -76,6 +76,9 @@ public static class Learning
             if (own.Level < now && own.Xp >= change.Now.XpToRise(own.Level)) change.PutSkill(unit, skill, new(own.Star, own.Level + 1, own.Xp - change.Now.XpToRise(own.Level)));
     }
 
+    /// <summary>Nothing limits them any more: a captive has neither Morale nor Terror.</summary>
+    public static void DropCarried(this Change change, Id<Unit> unit) => change.Drop(UnitState.Carried, unit);
+
     /// <summary>The one place where a skill changes, so whoever rises by it is told so.</summary>
     internal static void PutSkill(this Change change, Id<Unit> unit, Key<Skill> skill, OwnSkill own)
     {

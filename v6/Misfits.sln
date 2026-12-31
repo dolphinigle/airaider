@@ -119,6 +119,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Training", "packages\simula
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Training.Tests", "packages\simulation\Training.Tests\Training.Tests.csproj", "{46A8EFF0-C5B9-45A4-A179-5041B6FE27B5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Needs.Tests", "packages\simulation\Needs.Tests\Needs.Tests.csproj", "{69AA01FF-98CD-47FB-83D9-91753F7B4C31}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -681,6 +683,18 @@ Global
 		{46A8EFF0-C5B9-45A4-A179-5041B6FE27B5}.Release|x64.Build.0 = Release|Any CPU
 		{46A8EFF0-C5B9-45A4-A179-5041B6FE27B5}.Release|x86.ActiveCfg = Release|Any CPU
 		{46A8EFF0-C5B9-45A4-A179-5041B6FE27B5}.Release|x86.Build.0 = Release|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Debug|x64.Build.0 = Debug|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Debug|x86.Build.0 = Debug|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Release|x64.ActiveCfg = Release|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Release|x64.Build.0 = Release|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Release|x86.ActiveCfg = Release|Any CPU
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -741,5 +755,6 @@ Global
 		{D5387448-03E4-42E7-B5E6-64ED64E3D529} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
 		{EB011361-D1C8-4BCE-865A-89A2FEDE5488} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
 		{46A8EFF0-C5B9-45A4-A179-5041B6FE27B5} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
+		{69AA01FF-98CD-47FB-83D9-91753F7B4C31} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
 	EndGlobalSection
 EndGlobal

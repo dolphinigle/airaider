@@ -47,7 +47,7 @@ public sealed class Derived<TKey, TValue> : Derived where TKey : notnull
     private void CanBeCompared(Type type, HashSet<Type> seen)
     {
         // A key or an id only points at a row: what is in that row doesn't count.
-        if (type == typeof(string) || typeof(IKey).IsAssignableFrom(type) || typeof(IId).IsAssignableFrom(type) || !seen.Add(type)) return;
+        if (type == typeof(string) || typeof(IKey).IsAssignableFrom(type) || typeof(IId).IsAssignableFrom(type) || IsRowOfTheContent(type) || !seen.Add(type)) return;
         if (typeof(IEnumerable).IsAssignableFrom(type) && !IsSeq(type) && !IsRowOfTheState(type))
             throw new ArgumentException($"'{Name}' gives a {type.Name}: a derived list is a Seq.");
         foreach (Type inside in type.GetGenericArguments()) CanBeCompared(inside, seen);
@@ -56,6 +56,9 @@ public sealed class Derived<TKey, TValue> : Derived where TKey : notnull
     }
 
     private static bool IsSeq(Type type) => type.IsGenericType && type.GetGenericTypeDefinition() == typeof(Seq<>);
+
+    // It never changes, so it is always the same object.
+    private static bool IsRowOfTheContent(Type type) => type.GetInterfaces().Any(one => one.IsGenericType && one.GetGenericTypeDefinition() == typeof(IRow<>));
 
     // A row that hasn't changed is the same object, so what lies in it is too.
     private static bool IsRowOfTheState(Type type) => type.Namespace == "System.Collections.Immutable";

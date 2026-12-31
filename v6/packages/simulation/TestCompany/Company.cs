@@ -70,7 +70,7 @@ public static class Company
         change.Tell(stands ? new RoomAdded(building, where) : new BuildingBuilt(building, where));
     }
 
-    /// <summary>Somebody who joins now, with these skills.</summary>
+    /// <summary>Somebody who joins now, with these skills, and in the best of spirits: they work at whatever level they have.</summary>
     public static Id<Unit> Joins(this TestGame game, Standing standing, params string[] skills)
     {
         Id<Unit> unit = default;
@@ -79,6 +79,7 @@ public static class Company
             unit = change.Make(new(standing == Standing.Merc ? Standing.Merc : Standing.Captive, Line.Of("test/from")) { Leans = skills.Select(skill => (Lean)new SkillLean(Surely, new(skill), Star.Lowest)).ToSeq() });
             change.Join(unit, standing, standing == Standing.Merc ? Arrival.Hired : Arrival.Captured);
         });
+        game.Do(change => change.SetCarried(unit, int.MaxValue, int.MaxValue));
         return unit;
     }
 

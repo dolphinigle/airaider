@@ -1,0 +1,105 @@
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.TestCompany;
+using Misfits.Testing;
+using Misfits.Units;
+using Xunit;
+using static Misfits.Needs.Tests.NeedGame;
+using static Misfits.TestCompany.Company;
+
+namespace Misfits.Needs.Tests;
+
+public sealed class AccessTests
+{
+    private static readonly GoodFor MercsFruit = new(Standing.Merc, Fruit), MercsVegetables = new(Standing.Merc, Vegetables);
+
+    private readonly TestGame _game = Company.With(MessHall, 2, FruitBasket);
+    private readonly Id<Unit> _ann, _bea;
+
+    public AccessTests()
+    {
+        _ann = _game.JoinsPlain(Standing.Merc, "lore", 1);
+        _bea = _game.JoinsPlain(Standing.Merc, "lore", 1);
+    }
+
+    [Fact]
+    public void TheLastGoodOfABasicNeedStays()
+    {
+        _game.Must(new SetServing(MercsFruit, ServedTo.Nobody));
+        Assert.False(_game.Now.Gets(_ann, Fruit));
+        Assert.Equal("needs/last-of-basic", _game.Refused(new Tick(_ann, Vegetables, IsOn: false)));
+        _game.Must(new Tick(_ann, Fruit, IsOn: true));
+        Assert.Equal(new ServingRule(ServedTo.Custom, NewcomersToo: false), _game.Now.RuleFor(MercsFruit));
+        _game.Must(new Tick(_ann, Vegetables, IsOn: false));
+        Assert.Equal((false, true, true, false), (_game.Now.Gets(_ann, Vegetables), _game.Now.Gets(_ann, Fruit), _game.Now.Gets(_bea, Vegetables), _game.Now.Gets(_bea, Fruit)));
+        // Newcomers: vegetables, as before; no fruit.
+        Id<Unit> bob = _game.JoinsPlain(Standing.Merc, "lore", 1);
+        Assert.Equal((true, false), (_game.Now.Gets(bob, Vegetables), _game.Now.Gets(bob, Fruit)));
+    }
+
+    [Fact]
+    public void WhatNobodyGetsGoesAsSoonAsThereIsAnother()
+    {
+        _game.Must(new Tick(_ann, Fruit, IsOn: false));
+        _game.Must(new SetServing(MercsVegetables, ServedTo.Nobody));
+        Assert.Equal((true, false), (_game.Now.Gets(_ann, Vegetables), _game.Now.Gets(_bea, Vegetables)));
+        PageLine line = _game.Now.PageOf(Food)[0];
+        Assert.Equal((Vegetables, 1), (line.Item.Good, line.Getting));
+        Assert.Equal([_ann], line.Keep);
+        _game.Must(new Tick(_ann, Fruit, IsOn: true));
+        Assert.False(_game.Now.Gets(_ann, Vegetables));
+        _game.Must(new SetServing(MercsVegetables, ServedTo.Everyone));
+        Assert.True(_game.Now.Gets(_ann, Vegetables));
+    }
+
+    [Fact]
+    public void WhenAllTheyWereGivenIsOffTheFirstIsGivenAllTheSame()
+    {
+        _game.Must(new Tick(_ann, Vegetables, IsOn: false));
+        _game.Must(new Switch(FruitBasket, IsOn: false));
+        Assert.True(_game.Now.Gets(_ann, Vegetables));
+        Assert.Equal("needs/not-served", _game.Refused(new Tick(_ann, Fruit, IsOn: false)));
+        Assert.Equal("needs/not-served", _game.Refused(new SetServing(MercsFruit, ServedTo.Nobody)));
+    }
+
+    [Fact]
+    public void OnlyWhereSomeHaveItNewcomersAreAsked()
+    {
+        Assert.Equal("needs/same-for-all", _game.Refused(new SetNewcomers(MercsFruit, GetIt: false)));
+        _game.Must(new SetServing(MercsFruit, ServedTo.Custom));
+        Assert.True(_game.Now.RuleFor(MercsFruit).NewcomersToo);
+        _game.Must(new SetNewcomers(MercsFruit, GetIt: false));
+        Assert.False(_game.Now.Gets(_game.JoinsPlain(Standing.Merc, "lore", 1), Fruit));
+        Assert.True(_game.Now.Gets(_ann, Fruit));
+    }
+
+    [Fact]
+    public void ThrallsHaveNothingTheyMustKeep()
+    {
+        Id<Unit> dag = _game.JoinsPlain(Standing.Thrall, "lore", 1);
+        _game.Stands((ThrallMess, 1));
+        foreach (NeedItem item in _game.Now.ItemsFor(new("thrall-food"))) _game.Must(new Tick(dag, item.Good, IsOn: false));
+        Assert.Empty(_game.Now.BasketsOf(dag).Single(basket => basket.Need.Key.Name == "thrall-food").Portions);
+        Assert.True(_game.Now.Gets(_ann, Vegetables));
+        Assert.Equal("needs/has-none", _game.Refused(new Tick(_game.Joins(Standing.Captive), Vegetables, IsOn: false)));
+    }
+
+    [Fact]
+    public void WhatTheConditionsAsk()
+    {
+        Assert.True(Holds(new NeedIsServed(Food)));
+        Assert.False(Holds(new NeedIsServed(Drink)));
+        Assert.True(Holds(new GoodIsUsed(Food, Fruit)));
+        Assert.False(Holds(new NeedWasMet(Food)));
+        _game.Hold(("vegetables", 9), ("fruit", 9));
+        _game.EatAndFeel();
+        Assert.True(Holds(new NeedWasMet(Food)));
+        Assert.True(Holds(new NeedWasMissed(Drink)));
+        _game.Must(new SetServing(MercsFruit, ServedTo.Nobody));
+        Assert.True(Holds(new GoodIsOff(Food, Fruit)));
+        Assert.False(Holds(new SpiritsAreLow(UnitsModule.A)));
+        Assert.False(Holds(new IsRich()));
+
+        bool Holds(Condition condition) => _game.Now.Holds([condition], Cast.Nobody.With(UnitsModule.A, _ann));
+    }
+}

@@ -22,10 +22,12 @@ public static class Effort
     /// <summary>With its reasons: a level above the first adds half of what anybody gets done.</summary>
     public static Sum<Amount> WorkIn(this Reading reading, Id<Unit> unit, Key<BuildingKind> building, Key<Skill> skill)
     {
-        WorkNumbers numbers = reading.The<WorkNumbers>();
-        Amount work = numbers.Least + numbers.EachLevel * (reading.WorkingLevel(unit, skill).Total - Amount.Of(1)).AsShare();
-        return reading.Raise(WorkModule.UnitWork, new(unit, building), work > numbers.Least ? work : numbers.Least);
+        Amount work = reading.WorkAt(reading.WorkingLevel(unit, skill).Total), least = reading.The<WorkNumbers>().Least;
+        return reading.Raise(WorkModule.UnitWork, new(unit, building), work > least ? work : least);
     }
+
+    /// <summary>What anybody of this level gets done in a week, before anything else counts.</summary>
+    public static Amount WorkAt(this Reading reading, Amount level) => reading.The<WorkNumbers>() is var numbers ? numbers.Least + numbers.EachLevel * (level - Amount.Of(1)).AsShare() : default;
 
     /// <summary>What they would put out there. The building's toggles are not counted: whether they run hangs on all who are there.</summary>
     public static Amount WorkOf(this Reading reading, Id<Unit> unit, Key<BuildingKind> building, Key<Skill> skill) =>

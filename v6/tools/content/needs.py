@@ -2,10 +2,11 @@
 """Needs and what meets them, comforts and moods: v5's tables, with the moods of docs/design that v5 has not."""
 import json
 
-from rows import CONTENT, hundredths, key, stop, v5, write_balance, write_rows, write_words
+from rows import CONTENT, hundredths, key, share, stop, v5, write_balance, write_rows, write_words
 
 V5 = v5()
 NAMES = {'ThrallFood': 'Thrall food'}  # Mercs and thralls both need food; each side has its own.
+LEAVES_AS = {'Food': 'hungry', 'Drink': 'thirsty'}
 RATIONS = {'Food', 'Drink', 'Hygiene', 'ThrallFood', 'Discipline'}  # Needs.md part 10, "Before a need's building stands".
 
 
@@ -14,7 +15,7 @@ def needs():
     missed = V5['params']['morale']['unmetPenalty']
     write_rows('needs/needs.json', [
         {'key': key(NAMES.get(need['need'], need['need'])), 'order': order, 'whose': 'thrall' if need['thralls'] else 'merc', 'isBasic': need['basic'],
-         'makesLeave': need['leaves'], 'hasRations': need['need'] in RATIONS} for order, need in enumerate(of_v5, 1)], expect=10)
+         'leavesAs': LEAVES_AS[need['need']] if need['leaves'] else None, 'isExtra': need['need'] == 'Quarters', 'hasRations': need['need'] in RATIONS} for order, need in enumerate(of_v5, 1)], expect=10)
     write_words('needs/needs.json', {key(NAMES.get(need['need'], need['need'])): {'name': 'Food' if need['need'] == 'ThrallFood' else need['need']} for need in of_v5})
     write_balance('needs/needs', {key(NAMES.get(need['need'], need['need'])): {'missed': hundredths(missed.get(need['need'], 0))} for need in of_v5})
 
@@ -72,6 +73,28 @@ def moods():
     write_words('needs/moods.json', words)
 
 
+def numbers():
+    params = V5['params']
+    morale, food, captives, moods_of_v5 = params['morale'], params['food'], params['captives'], params['moodlets']
+    if len(set(morale['levelWp'])) > 1 or len(set(morale['dreadLevelWp'])) > 1:
+        stop('a portion is no longer the same at every tier')
+    # Terror's table and what thralls get are both shown on the scale of Morale (point 1328).
+    scale = 1 / morale['thrallWeight']
+
+    def side(work, table, times):
+        return {'portion': share(work), 'points': hundredths(morale['pointsPerWp'] * work * times), 'forLevel': [hundredths(points * times) for points in table[1:]]}
+
+    write_rows('needs/numbers.json', [{
+        'key': 'needs', 'traitShare': share(morale['traitShare']), 'moodShare': share(moods_of_v5['pointShare']), 'avatarMood': hundredths(morale['traitMorale']['Avatar']),
+        'fed': share(food['fedShare']), 'leaveAfter': food['leaveAt'], 'leaveEachWeek': food['leavePerWeek'], 'onReturn': key('Came back from retirement'),
+        'richWeeks': 20, 'brokeWeeks': 1}], expect=1)  # v5's events/list/when.ts
+    write_balance('needs/numbers', {'needs': {
+        'mercs': side(morale['levelWp'][0], morale['forLevel'], 1), 'thralls': side(morale['dreadLevelWp'][0], morale['terrorForLevel'], scale),
+        'pointsForWork': hundredths(morale['pointsPerWp']), 'thrallCounts': share(morale['thrallWeight']),
+        'controlForWork': hundredths(captives['controlPerWp']), 'defiance': [hundredths(points) for points in captives['defiance'][1:]],
+        'wageForWork': hundredths(params['roster']['wagePerW'])}})
+
+
 if __name__ == '__main__':
-    for convert in (needs, items, comforts, moods):
+    for convert in (needs, items, comforts, moods, numbers):
         convert()

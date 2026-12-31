@@ -1,0 +1,26 @@
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Units;
+
+namespace Misfits.Needs;
+
+/// <summary>The few things that are somebody's very own: one good of each tier, dealt once and kept for life.</summary>
+public static class Comforts
+{
+    public static Seq<Comfort> ComfortsOf(this Reading reading, Id<Unit> unit) => (reading.Row(NeedState.OwnThings.Table, unit)?.Comforts ?? []).Select(reading.Def).ToSeq();
+
+    /// <summary>Those they are given now: once the fort provides for that tier.</summary>
+    internal static IEnumerable<Comfort> ComfortsGiven(this Reading reading, Id<Unit> unit, Key<Need> need) => reading.BuildingFor(need) is var building
+        ? reading.ComfortsOf(unit).Where(comfort => reading.Able<OwnComforts>().Any(able => able.Building.Kind == building && able.Ability.Tier == comfort.Tier)) : [];
+
+    /// <summary>Nobody sees beforehand what it will be, so nothing they show may hang on it: that is why whoever comes at the end of a week has them from the next one on.</summary>
+    internal static void Deal(Change change, Id<Unit> unit)
+    {
+        if (change.Now.Row(NeedState.OwnThings.Table, unit) is not null) return;
+        change.Unseen(unseen =>
+        {
+            Dice dice = unseen.Dice("own comforts", unit.Number);
+            unseen.Put(NeedState.OwnThings, unit, new(unseen.Now.Defs<Comfort>().GroupBy(comfort => comfort.Tier).OrderBy(tier => tier.Key).Select(tier => dice.Pick([.. tier]).Key).ToSeq()));
+        });
+    }
+}

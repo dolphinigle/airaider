@@ -34,7 +34,7 @@ public static class Upgrading
     public static int Seats(this Reading reading, Key<BuildingKind> building, Job job) => reading.Standing(building) is null ? 0
         : job.Seats + reading.UpgradesOf(building).Where(upgrade => reading.Def(upgrade.Kind).Job == job.Name).Sum(upgrade => upgrade.Copies);
 
-    public static Said UpgradeName(this Reading reading, Key<UpgradeKind> upgrade)
+    public static Line UpgradeName(this Reading reading, Key<UpgradeKind> upgrade)
     {
         UpgradeKind kind = reading.Def(upgrade);
         if (kind.HasOwnName) return reading.NameOf(upgrade);

@@ -1,0 +1,27 @@
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Units;
+using Misfits.Vacation;
+using Misfits.Work;
+
+namespace Misfits.Needs;
+
+/// <summary>How far the thralls are kept in line. Where they are not, they fear less, and take less of what would make them.</summary>
+public static class Keeping
+{
+    /// <summary>What the people who watch over the thralls get done.</summary>
+    public static Amount Control(this Reading reading) => reading.Control(hasWorked: false);
+
+    /// <summary>Of all thralls but those on vacation, each by the level they have, also if their Terror doesn't carry it.</summary>
+    public static Amount Defiance(this Reading reading) => reading.Thralls().Where(unit => !reading.IsOnVacation(unit)).Aggregate(Amount.Zero, (sum, unit) => sum + reading.DefianceAt(reading.LevelOf(unit)));
+
+    public static Amount DefianceAt(this Reading reading, int level) => reading.The<NeedNumbers>().Defiance is var levels ? levels[Math.Min(level, levels.Count) - 1] : default;
+
+    public static Share ControlShare(this Reading reading) => reading.ControlShare(hasWorked: false);
+
+    internal static Share ControlShare(this Reading reading, bool hasWorked) => (Control: reading.Control(hasWorked), Defiance: reading.Defiance()) is var (control, defiance) && control >= defiance ? Share.All
+        : new(Rounding.Divide((Int128)control.Hundredths * Share.Whole, defiance.Hundredths));
+
+    private static Amount Control(this Reading reading, bool hasWorked) => reading.Able<GivesControl>()
+        .Aggregate(Amount.Zero, (sum, able) => sum + (hasWorked ? reading.Output(able.Building.Kind) : reading.TurnOf(able.Building.Kind)?.Output ?? Amount.Zero)) * reading.The<NeedNumbers>().ControlForWork.AsShare();
+}

@@ -12,6 +12,8 @@ internal static class ContentRules
         to.Check<Need>(OfNeed);
         to.Check<NeedItem>(OfItem);
         to.Check<UpgradeKind>(OfUpgrade);
+        to.Check<NeedNumbers>(OfNumbers);
+        to.Check<MoodKind>((_, mood) => mood is { Always: not null, Points: not 0 } ? ["it has points, and the same for everybody besides."] : []);
     }
 
     private static IEnumerable<string> OfNeed(Reading reading, Need need)
@@ -19,6 +21,16 @@ internal static class ContentRules
         if (need.Whose is not (Standing.Merc or Standing.Thrall)) yield return "only mercs and thralls have needs.";
         if (Buildings(reading, need.Key).Count() != 1) yield return "one building has to serve it.";
         if (!reading.Defs<NeedItem>().Any(item => item.Need == need.Key && item.Upgrade is null)) yield return "nothing meets it before an upgrade is bought.";
+    }
+
+    private static IEnumerable<string> OfNumbers(Reading reading, NeedNumbers numbers)
+    {
+        foreach (Standing whose in new[] { Standing.Merc, Standing.Thrall })
+        {
+            Seq<Amount> levels = numbers.Of(whose).ForLevel;
+            if (levels.Count == 0 || levels[0] != Amount.Zero || !levels.Order().SequenceEqual(levels)) yield return $"what carries the levels of a {whose} begins at nothing and rises.";
+        }
+        if (numbers.Defiance.Count == 0) yield return "\"defiance\" needs a number for level 1.";
     }
 
     private static IEnumerable<string> OfItem(Reading reading, NeedItem item)
