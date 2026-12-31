@@ -18,6 +18,8 @@ public sealed record FoeClass(Key<FoeClass> Key, Key<Skill> Class, Seq<int> Plac
 {
     /// <summary>The hit of a move where it is another than everybody's.</summary>
     public ImmutableSortedDictionary<Key<Move>, Share> Hits { get; init; } = ImmutableSortedDictionary<Key<Move>, Share>.Empty;
+
+    public Share HitOf(Move move) => Hits.GetValueOrDefault(move.Key, move.Hit);
 }
 
 /// <summary>Bandits, vampires, the Orc Horde: who is met in one place.</summary>

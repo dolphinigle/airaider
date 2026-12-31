@@ -124,6 +124,13 @@ public static class Company
     public static void Knows(this TestGame game, Id<Unit> unit, string skill, int level) =>
         game.Do(change => change.Put(UnitState.Skills, unit, change.Now.SkillsOf(unit).SetItem(new(skill), new(Star.Highest, level, Amount.Zero))));
 
+    /// <summary>With this attack and nothing else in a fight. Without a style they are no fighter, and make do with their main skill.</summary>
+    public static void FightsWith(this TestGame game, Id<Unit> unit, Attack attack, string? mainSkill = null) => game.Do(change =>
+    {
+        change.Put(UnitState.Attacks, unit, attack);
+        if (mainSkill is not null) change.Put(UnitState.Units, unit, change.Now.Unit(unit) with { MainSkill = new(mainSkill) });
+    });
+
     /// <summary>The same without this skill.</summary>
     public static Id<Unit> JoinsWithout(this TestGame game, Standing standing, string skill)
     {

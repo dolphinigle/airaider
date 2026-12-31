@@ -1,12 +1,27 @@
 using Misfits.Core;
+using Misfits.Units;
 
 namespace Misfits.Fight;
 
 /// <summary>A fight from its start to its end. It holds nothing: fighters and foes go in, a record of blows comes out.</summary>
 public sealed class FightModule : Module
 {
+    /// <summary>What somebody does in a second, before their move and its mods.</summary>
+    public static readonly Stat<Id<Unit>, Amount> Damage = new("Damage", (_, unit) => [new OneUnit(unit)]);
+    /// <summary>How much of everything is left to who has no skill for fighting.</summary>
+    public static readonly Stat<Id<Unit>, Share> ImprovisedDamage = new("ImprovisedDamage", (_, unit) => [new OneUnit(unit)]);
+    /// <summary>From one act to the next.</summary>
+    public static readonly Stat<Id<Unit>, Time> Cooldown = new("Cooldown", (_, unit) => [new OneUnit(unit)]);
+    public static readonly Stat<Id<Unit>, Share> Crit = new("Crit", (_, unit) => [new OneUnit(unit)]);
+
     public override void Add(Registry to)
     {
+        to.Stat(Damage);
+        to.Stat(ImprovisedDamage);
+        to.Stat(Cooldown);
+        to.Stat(Crit);
+        to.Numbers<FightNumbers>("fight/numbers");
+        to.Numbers<ExpectedNumbers>("fight/expected");
         SayMoves(to);
         SayFoes(to);
         to.Content<Difficulty>("fight/difficulties");

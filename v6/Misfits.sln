@@ -137,6 +137,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Asks.Tests", "packages\simu
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Relations.Tests", "packages\simulation\Relations.Tests\Relations.Tests.csproj", "{8F47D38D-1EF8-4C59-9CEF-7D52C06BFA81}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fight.Tests", "packages\simulation\Fight.Tests\Fight.Tests.csproj", "{1BE863F6-7192-4F52-9632-F3FDCC854BE5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -807,6 +809,18 @@ Global
 		{8F47D38D-1EF8-4C59-9CEF-7D52C06BFA81}.Release|x64.Build.0 = Release|Any CPU
 		{8F47D38D-1EF8-4C59-9CEF-7D52C06BFA81}.Release|x86.ActiveCfg = Release|Any CPU
 		{8F47D38D-1EF8-4C59-9CEF-7D52C06BFA81}.Release|x86.Build.0 = Release|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Debug|x64.Build.0 = Debug|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Debug|x86.Build.0 = Debug|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Release|x64.ActiveCfg = Release|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Release|x64.Build.0 = Release|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Release|x86.ActiveCfg = Release|Any CPU
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -876,5 +890,6 @@ Global
 		{D64D51AB-5D91-4B15-9239-5197462E9FE3} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
 		{7E629912-B78B-4B1A-8E5F-F83A1357BA4E} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
 		{8F47D38D-1EF8-4C59-9CEF-7D52C06BFA81} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
+		{1BE863F6-7192-4F52-9632-F3FDCC854BE5} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
 	EndGlobalSection
 EndGlobal

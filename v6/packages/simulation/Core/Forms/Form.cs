@@ -22,7 +22,7 @@ internal static class Form
         Converters =
         {
             new JsonStringEnumConverter(JsonNamingPolicy.KebabCaseLower, allowIntegerValues: false),
-            new FormOfAmount(), new FormOfShare(), new FormOfStar(), new FormOfHolding(), new FormOfPrices(), new FormOfTold(all),
+            new FormsOfWholes(), new FormOfStar(), new FormOfHolding(), new FormOfPrices(), new FormOfTold(all),
             new FormsOfKinds(all),
             new FormsOfTables(),
             new Generic(typeof(Id<>), typeof(FormOfId<>)), new Generic(typeof(Key<>), typeof(FormOfKey<>)),

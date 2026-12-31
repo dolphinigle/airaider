@@ -46,7 +46,7 @@ def small_tables():
     write_rows('quests/weathers.json', [{'key': one, 'heard': sound(None, f'wx-{one}') if one != 'clear' else None} for one in WEATHERS], expect=13)
     write_words('quests/weathers.json', {one: {'name': name} for one, name in WEATHERS.items()})
     mults = PARAMS['quest']['mult']
-    write_rows('fight/difficulties.json', [{'key': one, 'order': order} for order, one in enumerate(sorted(mults, key=mults.get), 1)], expect=4)
+    write_rows('fight/difficulties.json', [{'key': one, 'order': order, 'items': share(PARAMS['foes']['pack'][one] - 1)} for order, one in enumerate(sorted(mults, key=mults.get), 1)], expect=4)
     write_words('fight/difficulties.json', {one: {'name': one.capitalize()} for one in mults})
     # Quests.md rule 1: "| Light hard; Hard | medium, hard; two medium, hard | Hard Quests |". v5 quest/board.ts has the same.
     mixes = [('Easy', 'easy', []), ('Light medium', 'medium', ['medium']), ('Medium', 'medium', ['medium'] * 2), ('Light hard', 'hard', ['medium', 'hard']), ('Hard', 'hard', ['medium', 'medium', 'hard']),

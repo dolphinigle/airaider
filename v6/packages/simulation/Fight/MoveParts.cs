@@ -4,7 +4,8 @@ using Misfits.Units;
 namespace Misfits.Fight;
 
 // What a move or a mod can do beside its hit. Sizes are shares of the hit where they hurt, heal or block, else of what they change.
-// What is done to a foe is done to each the move hits. "For" is how long, in cooldowns of who does it.
+// A move does it to each foe it hits, a mod to the first only; but poison to each, and of a mod it is a share of what that very blow does.
+// "For" is how long, in cooldowns of who does it.
 
 // To foes
 public sealed record KnocksBack(Share Size) : MovePart;

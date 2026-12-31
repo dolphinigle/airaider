@@ -4,7 +4,7 @@ import json
 import re
 
 from big_words import write_big
-from rows import CONTENT, DESIGN, REPO, experiment, key, share, stop, v5, without_empty, write_rows, write_words
+from rows import CONTENT, DESIGN, REPO, experiment, hundredths, key, share, stop, v5, without_empty, write_rows, write_words
 
 V5 = v5()
 WORDS, PARAMS = V5['content'], V5['params']
@@ -120,6 +120,18 @@ def names():
     print(f'{count} names of foes and bosses')
 
 
+def numbers():
+    """Fight.md parts 6, 10 and rule 42; v5's P.fight and P.foes."""
+    fight, foes, ms = PARAMS['fight'], PARAMS['foes'], lambda seconds: round(seconds * 1000)
+    write_rows('fight/numbers.json', [{
+        'key': 'fight', 'damage': hundredths(fight['wpDps']), 'damageEachLevel': share(0.5), 'improvised': share(2 / 3), 'cooldown': ms(foes['cooldown']), 'slow': share(foes['slowCd']), 'quick': share(foes['quickCd']),
+        'opening': share(fight['opening']), 'criticalChance': share(fight['critChance']), 'critical': share(fight['critMult']), 'weak': share(fight['typeWeak']), 'resisted': share(fight['typeResist']),
+        'places': {key(name): [share(one) for one in places] for name, places in fight['place'].items()}, 'damageOf': {'magic': 'fire', 'melee': 'physical', 'ranged': 'physical', 'spirit': 'spirit'}, 'helpsItselfOnly': 'spirit',
+        'hurtsFor': foes['dotSeconds'], 'harderFrom': ms(fight['clockAt']), 'harderFromWithBoss': ms(fight['clockBoss']), 'harderEachSecond': share(fight['clockRate']), 'end': ms(fight['hardStop']), 'beat': ms(fight['dt']),
+        'leastHit': hundredths(1), 'bigBlow': share(0.3), 'mediumBlow': share(0.15)}], expect=1)
+    write_rows('fight/expected.json', [{'key': 'fight', 'levels': foes['eLevels'], 'relic': [share(one) for one in foes['relic']], 'mods': [share(one) for one in foes['mods']], 'modWorth': share(foes['modWorth'])}], expect=1)
+
+
 if __name__ == '__main__':
-    for convert in (classes, mods, kinds, enemies, names):
+    for convert in (numbers, classes, mods, kinds, enemies, names):
         convert()

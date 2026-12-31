@@ -1,6 +1,6 @@
 [
-  {"key": "easy", "order": 1},
-  {"key": "hard", "order": 3},
-  {"key": "medium", "order": 2},
-  {"key": "nightmare", "order": 4}
+  {"key": "easy", "order": 1, "items": 0},
+  {"key": "hard", "order": 3, "items": 37500},
+  {"key": "medium", "order": 2, "items": 15000},
+  {"key": "nightmare", "order": 4, "items": 77188}
 ]

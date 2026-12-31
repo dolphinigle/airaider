@@ -93,10 +93,12 @@ public static class Bonuses
     /// All plusses first, then all shares together, then what multiplies; rounded once. Below zero no share counts, or "10% more" would make a
     /// bad number worse.
     /// </summary>
-    public static Sum<TNumber> Raise<TSubject, TNumber>(this Reading reading, Stat<TSubject, TNumber> stat, TSubject subject, TNumber basis)
+    /// <param name="besides">What would count too, were it so: an item somebody is only tried with.</param>
+    public static Sum<TNumber> Raise<TSubject, TNumber>(this Reading reading, Stat<TSubject, TNumber> stat, TSubject subject, TNumber basis, Seq<Bonus>? besides = null)
         where TSubject : notnull where TNumber : struct, IWhole<TNumber>
     {
         Seq<Bonus> why = On(reading, stat, subject);
+        if (besides is { Count: > 0 }) why = [.. why, .. besides];
         Int128 number = basis.Parts, below = 1;
         Share shares = Share.All;
         foreach (Bonus bonus in why)

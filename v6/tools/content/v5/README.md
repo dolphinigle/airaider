@@ -6,6 +6,6 @@ How it was made, 1 January 2027: a copy of `v5/` in `/mnt/work/airaider/airaider
 
     V5=$copy $copy/node_modules/.bin/tsx dump.mts > lists.json
 
-`weeks.mts` lets that copy plan 240 weeks of goods; Work's tests compare ours with them.
+`weeks.mts` lets that copy plan 240 weeks of goods; Work's tests compare ours with them. `fights.mts` lets it fight 600 fights, for Fight's tests.
 
 The copy stays: later tasks of v6 let it play and compare week by week.

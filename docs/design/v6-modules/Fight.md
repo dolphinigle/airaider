@@ -4,7 +4,7 @@ One battle between a squad of up to three and up to three foes.
 
 Uses: Core, Units, Items.
 
-**Sources:** v5 `engine/fight/sim.ts`, `index.ts`, `foes.ts`, `edge.ts`, `steps.ts`, `abilities.ts`; numbers in `params.ts` `P.fight`, `P.foes`, `P.items`; [combat.md](../combat.md), [damage-types.md](../damage-types.md), [enemy-types.md](../enemy-types.md), [v6-build.md](../v6-build.md) section 5; [v6-rules.md](../v6-rules.md). "(n)" is a point of D-1103, "R99" a rule of [balance.md](../balance.md). *(Claude's)* marks what I settled for the builder. All examples are worked out by hand from v5's code, not run.
+**Sources:** v5 `engine/fight/sim.ts`, `index.ts`, `foes.ts`, `edge.ts`, `steps.ts`, `abilities.ts`; numbers in `params.ts` `P.fight`, `P.foes`, `P.items`; [combat.md](../combat.md), [damage-types.md](../damage-types.md), [enemy-types.md](../enemy-types.md), [v6-build.md](../v6-build.md) section 5; [v6-rules.md](../v6-rules.md). "(n)" is a point of D-1103, "R99" a rule of [balance.md](../balance.md). *(Claude's)* marks what I settled for the builder. **Built** (`v6/packages/simulation/Fight`), all but the making of foes (rules 26 to 34) and the signs on a card (41). 600 fights thrown at random and fought by v5's own code go the same way in ours, to the tenth of a second and the hit point (`V5FightsTests`; `tools/content/v5/fights.mts`).
 
 ## 1. In one sentence
 
@@ -14,27 +14,12 @@ Fighters and foes go in, a whole battle is worked out at once, and a record of e
 
 **Nothing in the state.** A fight's foes stand on the quest's room (Quests), a unit's HP between two fights on the walk (Quests), wounds with Units.
 
-What goes in and out is plain data:
+What goes in and out is plain data (`Battles/Bout.cs`, `Battles/Blows.cs`):
 
-**`Fighter`** (one of ours, built by `Fighter(unit, …)`, part 4)
-
-| Field | What |
-|---|---|
-| `Unit`, `Class` | id; Melee, Ranged, Magic, Spirit |
-| `Hp`, `MaxHp` | hundredths |
-| `Hit`, `Damage` a second | hundredths, before the ability's share |
-| `Cooldown` | whole milliseconds |
-| `Crit` | a share |
-| `Ability`, `Mods` | rows of content |
-| `Element` | one of the six types |
-| `Improvised` | no fighting skill |
-| `Item` | the battle item's row, or none |
-
-**`Foe`** (kept by Quests from the day the card is dealt): kind, archetype, version (normal, elite, boss), ability, mods, starred mods with their stars, max HP and hit, timer in milliseconds, name, which of its drawn versions, what share of damage it takes (Resistant).
-
-**`Bout`** (the frame): the fighters in order, the foes in order, the difficulty, the counter mod and elite mod or none, each fighter's damage factors with their reasons (Quests' `SquadFactors`: friend, rival, squad leader, the odd quest's answer, a Strengthen or Weaken before it) and the foes' HP factor (Quests' `FoeHp`), what has been spent already this quest, and how luck is taken (part 10, rule 40).
-
-**`Record`** (out): won, wiped out or stalled; length; the list of blows; each fighter's HP, down or not, item spent; damage dealt, taken and healed by each. The screens play it, the report and the epithets read it. It is a fact, so the state keeps none of it beyond what Quests writes down. **It carries every number a screen or a sound needs** (part 5), so nobody works out a share, a threshold or a last blow a second time.
+- **`Fighter`,** one of ours: class, HP and max HP, the hit at 100%, damage a second, cooldown, chance of a critical hit, move, mods, element; how much of an effect they bring about (less than all without a skill for fighting); the battle item, and whether it is used up already; and the **factors** Quests hands in, each with its reason (friend, rival, squad leader, the odd quest's answer).
+- **`Foe`,** kept by Quests from the day the card is dealt: class, rank (normal, elite, boss), move, mods, starred mods with their stars, max HP, hit, cooldown, what it takes of a hit (Resistant), how poisonous it is, which of those drawn it is, which name it has.
+- **`Bout`:** the squad front to back, the foes, their kind, the difficulty, the quest's level, the mods on every foe (counter and elite), and Quests' factor on the foes' HP. The luck comes beside it (rule 40).
+- **`BattleRecord`,** out: won, wiped out or stalled; the length; the list of blows; how each of ours came out: HP, down or not, item used up, damage dealt and taken, healed with what they blocked for others. It is a fact, so the state keeps none of it beyond what Quests writes down. **It carries every number a screen or a sound needs** (part 5), so nobody works out a share, a threshold or a last blow a second time.
 
 ## 3. Commands
 
@@ -44,10 +29,11 @@ None. The player picks squad, order and items before; that belongs to Quests.
 
 | Call | Does | Asked by |
 |---|---|---|
-| `Fighter(unit, item, hp)` | Builds one fighter from Units and Items. It looks at no `Duty` and no picked squad, so it serves a squad that is only being tried | Quests, Views |
+| `FighterOf(unit, item)` | Builds one fighter from Units and Items, with all their HP. It looks at no `Duty` and no picked squad, so it serves a squad that is only being tried | Quests, Views |
 | `DealFoes(dice, kind, level, difficulty, place in the quest)` | A fight's foes, by rules 26 to 34 | Quests, when it deals a card |
-| `Run(bout)` → `Record` | The battle | Quests |
-| `Average(bout, foe strength)` → won or not, HP left | The same battle without luck, for the success chance | Quests |
+| `Fight(bout, luck)` → `BattleRecord` | The battle with all its blows | Quests |
+| `TryFight(bout, luck)` | The same without the list of blows: for the success chance with `Luck.Average` | Quests |
+| `ExpectedBonus(difficulty, level)` | What an ordinary squad has more than its skill by then | Fight, Quests |
 | `Match(unit, quest facts)` | The signs "good against" and "bad against" on a card, each with its reason | Views |
 
 *(Claude's)* **The making of foes belongs here,** not in Quests: it needs every number a battle needs, and must change with them.
@@ -58,18 +44,17 @@ Fight itself tells nothing to the game: it returns the record, and Quests tells 
 
 | Blow | With |
 |---|---|
-| `Began` | who stands where, HP and max HP, each foe's version (normal, elite, boss), mods |
+| `Began` | the `Bout` itself, so who everybody is and what they bring; HP and max HP of each |
 | `Acted` | who, ability, its element, critical or not. **For each one struck, the first struck first:** damage, HP before and after, weak or resisted, how much a block took off, whether it was the kill, **its force** (rule 42). What else it did (rules 11 to 20): on whom, how much, for how long |
 | `Healed`, `Shielded` | who, by whom or by which item, how much, HP after |
-| `Ticked` | burning, poison, Regenerating: who, by whom, how much, HP after; the kill, if it was one |
-| `Struck back` | Spikes, Thorns, Mirrored: who, whom, how much, HP after |
-| `Fell`, `Rose`, `Stood up again` | who, by whose blow or which poison (Undying; Smelling salts) |
-| `ModBroken` | an item of the squad takes the foes' mod away or down: whose item, which mod, on which foes (`midquest-12`). It comes right after `Began`; for the three skins with the first bomb |
-| `Bomb` | whose, damage to each, HP after |
+| `Ticked` | burning and poison, all of one second together: who, by whom most, how much, HP after; the kill, if it was one (Regenerating is a `Healed` without a "by") |
+| `StruckBack` | Spikes, Thorns, Mirrored: who, whom, how much, HP after |
+| `Fell`, `Rose`, `StoodUp` | who, by whose blow or which poison (Undying; Smelling salts) |
+| `ModBroken` | an item of the squad takes the foes' mod away or down: whose item, which mod, on which foes (`midquest-12`). It comes right after `Began`, for the three skins too |
+| `BombThrown` | whose, damage to each, HP after |
 | `ClockStarted` | foes begin to hit harder |
-| `Ended` | how, the sums of each fighter |
 
-Each has its time in milliseconds. **Playback needs nothing else;** Skip battle jumps to `Ended` (3507).
+Each has its time in milliseconds. **What an act leads to is told after it,** in order: a block, a heal, a fall. **Playback needs nothing else;** Skip battle jumps to how it came out (3507).
 
 - **What is not in it, because the pictures know it:** which way a swing goes (the mark in the attacker's picture; 3954, [particles.md](../particles.md) "Which way a swing goes"), where a blow leaves and lands on the figure, the words for weapon, body and voice ([sound.md](../sound.md) "Fights"). They hang on the look, not on the fight.
 - **Which clip of several is heard,** and whether a merc cries out this time, is the player's machine's own chance, never the game's dice *(Claude's)*.
@@ -97,7 +82,7 @@ Max HP is a `Stat` of Units, `Hp` (50 a WP, Constitution +1% a point from 10); a
 
 | Value | How |
 |---|---|
-| `Fighter` of a unit | rules 1 to 6; the unit's page shows damage a second, cooldown and hit from it |
+| `FighterOf` a unit | rules 1 to 6; the unit's page shows damage a second, cooldown and hit from it |
 | `Match` | rule 41 |
 | `Length`, `Strength` of a foe line | only for the balance's own checks |
 
@@ -132,7 +117,7 @@ No step of its own. Quests runs it inside its walk (`RoomPlayed`). **Dice:** pur
 2. **Which skill they fight with:** their fighting skill; without one, their main other skill, at a third less for everything they do: hits, heals, blocks and the size of every other effect. (3334; v5 half) *Test:* Lv 1 with a fighting skill hits for 10; without one, 10 × 2/3 = 6.67.
 3. **Damage a second** = 5 × WP of that skill's level × bonuses. (`P.fight.wpDps`) *Test:* Lv 11: 30.
 4. **Cooldown:** 2 seconds; slow abilities × 2, quick ones × 0.5; then Quick × 0.917, Heavy × 1.5, Tall × 1.05. (`P.foes.cooldown`, `slowCd`, `quickCd`) *Test:* an ordinary Attack with Quick: 1,834 ms.
-5. **Hit** = damage a second × cooldown, × 1.1 Potent, × 1.68 Heavy, × 1.1 with a mod that changes the element; at least 1. *Test:* Lv 11, Attack: 30 × 2 = 60.
+5. **Hit** = damage a second × the move's cooldown (before Quick, Heavy and Tall: these three only change how often), × 1.1 Potent, × 1.68 Heavy, × 1.1 with a mod that changes the element; at least 1. *Test:* Lv 11, Attack: 30 × 2 = 60.
 6. **The type** of the hit: the element mod's; else a Magic unit's own element, Spirit for a Spirit unit, Physical for the rest. (damage-types.md)
 
 **The run of time**
@@ -149,11 +134,11 @@ No step of its own. Quests runs it inside its walk (`RoomPlayed`). **Dice:** pur
 13. **Weak ×2, resists × 0.5.** (746; `typeWeak`, `typeResist`) *Test:* Frost, hit 60, on Elven Woods soldiers: 30; Fire: 120. Physical on the Fae: 120.
 14. **A critical hit** does double. (`P.fight.critMult`) It is thrown once an act, for all it hits. Ours have 5% and more; a foe only the 10% of the mod Keen.
 15. **Execute and Berserk:** more by 0.9 × the share of HP the target (or the user itself) has lost. The mods Executioner and Berserking: 0.22. *Test:* Execute 77 on a foe at half HP: 77 × 1.45 = 111.65.
-16. **Burning and poison:** the ability's second share, paid in three equal parts at the next three whole seconds. The mod Poisonous adds its share of the hit the same way. (`dotSeconds`) *Test:* hit 60, 44.4%: 26.64, so 8.88 three times.
+16. **Burning and poison:** the ability's second share, paid in three equal parts at the next three whole seconds. The mod Poisonous adds its share of what the blow did the same way. (`dotSeconds`) *Test:* hit 60, 44.4%: 26.64, so 8.88 three times.
 17. **Push back:** the target is ready later, by 10% of the user's cooldown. **Weak:** hits 15% less. **Mark:** takes 10% more. Both last one cooldown of the user, in real time. The mods Stunning and Weakening do the same to the front one, Weakening for three quarters of a cooldown.
 18. **For one's own side:** Block takes 20% of the user's damage in one cooldown off the next hit (Wall 40%); Brace makes the next hit 10% smaller; Heal the most hurt; Ward shields the front; Rally brings the others' next act nearer by 10% of the cooldown; Inspire gives all others, Empower the front one, +15% damage for one cooldown of the user. **A Spirit fighter is never helped by another; they help themselves.** (D-0556) Sizes: `data/foes.json`.
 19. **Spikes:** the first blow the user takes, wherever they stand, after its own act is given back at 35% of its hit.
-20. **Nobody dodges.** (108)
+20. **Nobody dodges.** (108) **A foe that is killed still hurts who strikes it** by Thorns and Mirrored; Spikes only if it lives. A block put on top of a friend's stays the friend's, for "healed". (as v5)
 
 **The clock**
 
@@ -218,7 +203,7 @@ The item that answers also gives the squad × 1.8225 damage. (`t4Gain`) Only its
 
 36. **A rallied ally whose turn has passed** in this moment acts one tenth later, as in v5.
 37. **Whole tenths stay on purpose.** Without them the foes' numbers (rule 32) would need new sums, since they count the wasted part of each tenth.
-38. **Test of the whole:** the same fight with every tenth looked at and with jumps gives the same record, for a thousand fights over all mods. This is Fight's most important test.
+38. **Test of the whole:** the same fight with every tenth looked at and with jumps gives the same record, for 600 fights over all moves, mods and items (only what a foe regenerates is told in smaller bits). This is Fight's most important test.
 39. **Same in, same out:** the same bout and dice give the same record on every computer.
 
 **The success chance** (what Fight gives to it; the rest in [Quests.md](Quests.md) part 10, "The success chance")

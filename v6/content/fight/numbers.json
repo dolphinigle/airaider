@@ -1,0 +1,3 @@
+[
+  {"key": "fight", "damage": 500, "damageEachLevel": 50000, "improvised": 66667, "cooldown": 2000, "slow": 200000, "quick": 50000, "opening": 66667, "criticalChance": 5000, "critical": 200000, "weak": 200000, "resisted": 50000, "places": {"melee": [10000, 0, -10000], "ranged": [-10000, 0, 10000]}, "damageOf": {"magic": "fire", "melee": "physical", "ranged": "physical", "spirit": "spirit"}, "helpsItselfOnly": "spirit", "hurtsFor": 3, "harderFrom": 30000, "harderFromWithBoss": 40000, "harderEachSecond": 9000, "end": 240000, "beat": 100, "leastHit": 100, "bigBlow": 30000, "mediumBlow": 15000}
+]

@@ -10,8 +10,8 @@ namespace Misfits.Modules;
 internal sealed class NotBuiltYet : Module
 {
     private static readonly string[] Numbers =
-        ["QuestGold", "Damage", "Cooldown", "Crit", "BoardCards", "EscapeGap",
-         "LeadsSquad", "ImprovisedDamage"];
+        ["QuestGold", "BoardCards", "EscapeGap",
+         "LeadsSquad"];
 
     public override void Add(Registry to)
     {

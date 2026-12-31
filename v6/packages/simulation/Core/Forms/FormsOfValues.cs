@@ -3,16 +3,18 @@ using System.Text.Json.Serialization;
 
 namespace Misfits.Core;
 
-internal sealed class FormOfAmount : JsonConverter<Amount>
+/// <summary>Amounts, shares and whatever else is kept in whole parts: written as those.</summary>
+internal sealed class FormsOfWholes : JsonConverterFactory
 {
-    public override Amount Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => new(reader.GetInt64());
-    public override void Write(Utf8JsonWriter writer, Amount value, JsonSerializerOptions options) => writer.WriteNumberValue(value.Hundredths);
+    public override bool CanConvert(Type type) => type.IsValueType && type.GetInterfaces().Any(one => one.IsGenericType && one.GetGenericTypeDefinition() == typeof(IWhole<>));
+
+    public override JsonConverter CreateConverter(Type type, JsonSerializerOptions options) => (JsonConverter)Activator.CreateInstance(typeof(FormOfWhole<>).MakeGenericType(type))!;
 }
 
-internal sealed class FormOfShare : JsonConverter<Share>
+internal sealed class FormOfWhole<T> : JsonConverter<T> where T : struct, IWhole<T>
 {
-    public override Share Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => new(reader.GetInt64());
-    public override void Write(Utf8JsonWriter writer, Share value, JsonSerializerOptions options) => writer.WriteNumberValue(value.Parts);
+    public override T Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => T.FromParts(reader.GetInt64());
+    public override void Write(Utf8JsonWriter writer, T value, JsonSerializerOptions options) => writer.WriteNumberValue(value.Parts);
 }
 
 /// <summary>Stars as people write them: 3, or 3.5.</summary>
