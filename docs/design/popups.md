@@ -18,14 +18,14 @@
 
 ## All things that open one
 
-"Look": **have** = accepted; **new** = in the mock since point 4130, waits for the designer.
+"Look": **have** = accepted; **new** = made anew for point 4132, waits for the designer.
 
 ### People
 
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
 | **A merc, thrall or captive,** where a face only speaks or is listed: comments in the paper and the report, stories, Relations, Calendar, "who has it" in a popup, a goal, a squad in the news | everybody | **the first page of their own page, the same screen, nearly full size** (4128), with the total of Morale or Terror but not what makes it. Button: their page | laurel, chain or bars in their rarity's colour | have |
-| **An enemy,** in a fight, on a quest's notice, in the news | 36 kinds, 20 classes | kind, class, level, HP, attack; what it is weak to and what it resists; its mods | enemy | new |
+| **An enemy,** in a fight, on a quest's notice, in the news | 36 kinds, 20 classes | **like a person's, nearly full screen** (4132): its splash with name, level, kind, class, elite or boss; on the paper its figure, HP, damage, place in the line, ability, changes of its attack; what it is weak to and what it resists; the quest's mods; a line about its kind | enemy | new |
 
 ### What a person is
 
@@ -34,19 +34,19 @@
 | **An attribute** | 5 | what a point of it gives; the skills that use it; who has the most | attribute | have |
 | **A skill** | 21 | its attribute; **every** building that works with it, the needs' too (Cooking: Cookhouse and Mess Hall), "mercs only" where it is so; who has it, best first | skill | have |
 | **A trait:** personality, background, body, mark, mood, people, fighting style, orientation, the avatar. Not man or woman, not the body type | 124 | what it changes; the building it helps in; what it clashes with; who has it | trait | have |
-| **An injury** | 5 kinds | the attribute it takes and how much; the fee; the weeks to heal; who has it | injury | new |
-| **A mood** ("Got married", "Taken prisoner") | 31 | how much Morale, for how many weeks more, what brings it | mood | new |
-| **An epithet** | 107 | the deed that earns it; who has it | the town criers (have) | new |
+| **An injury** | 5 kinds | the attribute it takes and how much; the fee; the weeks to heal; who has it | injury | have |
+| **A mood** ("Got married", "Taken prisoner") | 31 | how much Morale, for how many weeks more, what brings it | mood | have |
+| **An epithet** | 107 | the deed that earns it; who has it | the town criers (have) | have |
 
 ### Fighting
 
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
-| **An attack's ability** ("Cleave") | 29 | what it does, in one sentence with its numbers; who has it | fighting | new |
-| **A mod of an attack** ("Keen", "Heavy") | 14 | what it changes; who has it | fighting | new |
-| **A kind of damage** (Fire, Frost ...) | 6 | which enemies are weak to it and which resist it; who deals it | fighting | new |
-| **A mod of an enemy** ("Vampiric") | 16 | what it does; the battle item that beats it | enemy | new |
-| **A battle item** | 22 | what it does; the good it is made of; how many there are | that of the Arsenal (have) | new |
+| **An attack's ability** ("Cleave") | 29 | what it does, in one sentence with its numbers; who has it | fighting | have |
+| **A mod of an attack** ("Keen", "Heavy") | 14 | what it changes; who has it | fighting | have |
+| **A kind of damage** (Fire, Frost ...) | 6 | which enemies are weak to it and which resist it; who deals it, **by the level of the skill they fight with, its icon at the face; "improvised" under who has no fighting skill** (4132; the same for abilities and changes of an attack) | fighting | new |
+| **A mod of an enemy** ("Vampiric") | 16 | what it does; the battle item that beats it | enemy | have |
+| **A battle item** | 22 | what it does; the good it is made of; how many there are | that of the Arsenal (have) | have |
 
 ### Goods and things
 
@@ -54,23 +54,23 @@
 |---|---|---|---|---|
 | **A good** | 121 | the week as a sum, every use, its chain | its building's (have) | have: E-0731, E-0742 |
 | **A relic** | 2,112 | picture, story, bonuses; who wears it. Button: Relics | the jewels in its rarity's colour (have) | have: the relic card |
-| **An item** (star, orb, potion) | 16 kinds | what it does; how many there are. Button: Inventory | item | new |
-| **A decoration** | 161 | picture large; what it was given for; where it stands | decoration | new |
+| **An item** (star, orb, potion) | 16 kinds | what it does; how many there are. Button: Inventory | item | have |
+| **A decoration** | 161 | picture large; what it was given for; where it stands | decoration | have |
 
 ### The fort
 
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
-| **A building,** where only its icon or name stands: on a person's card, in a story, in another popup | 53 | what it is; tier; who works there; what it makes or gives; its toggles. Button: its page | its own (have) | new |
-| **A toggle or an upgrade** | 344 | what it gives; the good it takes; its price while not bought | its building's (have) | new |
-| **A need** (Food, Baths ...) | 10 | what serves it, what is missing; how many people get it. Button: Morale or Terror | its building's (have) | new |
+| **A building,** where only its icon or name stands: on a person's card, in a story, in another popup | 53 | what it is; tier; who works there; what it makes or gives; its toggles. **One that produces** (4132): each good it makes and its total a week, each good it uses (toggles too) with the stock and the weeks it lasts and the total, all workers' work, Effectiveness, tiles at work. Button: its page | its own (have) | new |
+| **A toggle or an upgrade** | 344 | what it gives; the good it takes; its price while not bought | its building's (have) | have |
+| **A need** (Food, Baths ...) | 10 | what serves it, what is missing; how many people get it. Button: Morale or Terror | its building's (have) | have |
 
 ### The world
 
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
-| **A faction** | 9 | favour and what the next step brings; its people; what it likes to give; its enemy; its relations now. Button: Embassy | faction | new |
-| **A condition on a quest** ("Blood Moon") | 7 | what it changes; how long it lasts; the quests it lies on | omen | new |
+| **A faction** | 9 | favour and what the next step brings; its people; what it likes to give; its enemy; its relations now. Button: Embassy | faction | have |
+| **A condition on a quest** ("Blood Moon") | 7 | what it changes; how long it lasts; the quests it lies on | omen | have |
 
 ## What opens none
 
