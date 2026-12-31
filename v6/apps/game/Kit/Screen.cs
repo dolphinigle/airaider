@@ -13,6 +13,9 @@ public abstract partial class Screen<TView> : Control where TView : class
     /// <summary>What it shows now.</summary>
     protected TView View => _view ?? throw new InvalidOperationException($"{GetType().Name} has been given no view yet.");
 
+    /// <summary>It may get its size before it has anything to show.</summary>
+    protected bool HasView => _view is not null;
+
     /// <summary>To be called after every command, with the view as it is then.</summary>
     /// <returns>Whether it had to be drawn.</returns>
     public bool Show(TView view)

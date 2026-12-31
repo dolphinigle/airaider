@@ -2,5 +2,6 @@
   <ItemGroup>
     <ProjectReference Include="../Misfits.csproj" />
     <ProjectReference Include="../../../packages/simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../../tools/media/Media/Media.csproj" />
   </ItemGroup>
 </Project>

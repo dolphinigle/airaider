@@ -1,0 +1,75 @@
+{
+  "end-week": "End Week",
+  "people": "People",
+  "not-yet": "This page isn't built yet",
+  "bar": {
+    "week": "Week {week}",
+    "weeks": "{weeks} wk",
+    "calendar": "Calendar",
+    "raid": "Weeks until the next raid",
+    "tier": "Prestige tier",
+    "gold": "Gold",
+    "prestige": "Free Prestige, weeks of grace, way to the next reward",
+    "manpower": "Manpower in use",
+    "morale": "Morale of the mercenaries",
+    "terror": "Terror of the thralls",
+    "captives": "Captives, places in the Prison",
+    "held": "Control holds against the thralls' Defiance",
+    "not-held": "The thralls' Defiance is stronger than your Control",
+    "injured": "Injured",
+    "leaving": "Will leave soon",
+    "menu": "Menu"
+  },
+  "menu": {
+    "build": "Build",
+    "goods": "Goods",
+    "quests": "Quests",
+    "people": "People",
+    "goals": "Goals",
+    "newspaper": "Newspaper",
+    "captives": "Captives",
+    "mail-room": "Mail Room",
+    "teaching": "Teaching",
+    "fortune": "Fortune",
+    "market": "Market",
+    "inventory": "Inventory",
+    "relics": "Relics",
+    "embassy": "Embassy",
+    "war-room": "War Room",
+    "journal": "Journal"
+  },
+  "opens": {
+    "mail-room": "Opens when someone has retired",
+    "building": "Build the {building} first"
+  },
+  "layer": {
+    "rooms": "Rooms",
+    "data": "How well each room runs",
+    "jobs": "Jobs",
+    "toggles": "Switches",
+    "decorate": "Decorate"
+  },
+  "goods": {
+    "press": "Press to see each good",
+    "close-all": "Close all",
+    "open-all": "Open all",
+    "out": "None left",
+    "short": "{stock} left, a week needs {needed}"
+  },
+  "filter": {
+    "mercs": "Mercenaries",
+    "thralls": "Thralls",
+    "idle": "Idle",
+    "hurt": "Injured",
+    "melee": "Best at melee",
+    "ranged": "Best at ranged",
+    "magic": "Best at magic",
+    "crafts": "Best at crafts"
+  },
+  "tray": {
+    "one-row": "One row of cards",
+    "no-row": "Hide the cards",
+    "two-rows": "Two rows of cards",
+    "more": "More people"
+  }
+}

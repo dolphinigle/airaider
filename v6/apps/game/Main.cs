@@ -1,5 +1,8 @@
 using Godot;
 using Misfits.Content;
+using Misfits.Core;
+using Misfits.Game.Fort;
+using Misfits.Game.Fort.Page;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
@@ -29,22 +32,32 @@ public sealed partial class Main : Control
         KitTools kit = new(book, pictures, tips, sound => sounds.Play(sound));
 
         string? piece = After(asked, Kit + "=");
-        OpenThings open = new(new Control(), kit.Sound);
+        Control ground = new();
+        OpenThings open = new(ground, kit.Sound);
         foreach (Node part in new Node[] { pictures, sounds, open, toasts, tips }) AddChild(part);
         MoveChild(GetNode("BuildNumber"), -1);
         GetNode<Label>("BuildNumber").Text = BuildNumber.Short;
 
         Saves saves = new(ProjectSettings.GlobalizePath("user://saves"));
-        await WarmUp.Of(this, kit, saves);
+        await WarmUp.Of(this, kit, media, saves);
 
-        if (piece is not null) KitGallery.Open(this, kit, open, toasts, piece, After(asked, "--pictures="));
+        if (piece is not null) KitGallery.Open(this, kit, media, open, toasts, piece, After(asked, "--pictures="));
         else if (asked.Contains("--try")) KitTrial.Run(this, kit, open);
-        else if (asked.Contains("--lag")) LagTest.Run(this, kit, open);
+        else if (asked.Contains("--lag")) LagTest.Run(this, kit, media, open);
         else
         {
             SaveBoxes boxes = new(kit, open, saves, _ => { }, TimeProvider.System);
-            // Until there is a game to open, Escape gives what works without one.
-            open.EscapeOnGround += () => MenuBox.Open(kit, open, boxes, new("", CanSave: false, _ => { }, open.CloseAll));
+            void Menu() => MenuBox.Open(kit, open, boxes, new("", CanSave: false, _ => { }, open.CloseAll));
+            open.EscapeOnGround += Menu;
+            // Until there is a game to open, the ground is the fort made by hand (3.15 gives the true one).
+            FortPage fort = new(kit, media, to =>
+            {
+                if (to == Goes.Menu) Menu();
+                else toasts.Say(kit, Line.Of("fort-page/not-yet"), Tone.Plain);
+            });
+            fort.SetAnchorsPreset(LayoutPreset.FullRect);
+            ground.AddChild(fort);
+            fort.Show(HandMadeFort.Page());
         }
         GD.Print($"Fort Misfits {BuildNumber.Full} is open.");
         if (asked.Contains("--measure"))

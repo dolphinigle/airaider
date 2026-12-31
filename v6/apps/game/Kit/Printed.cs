@@ -1,0 +1,32 @@
+using Godot;
+
+namespace Misfits.Game.Kit;
+
+/// <summary>The interface's pieces in colour (Kit/printed): the things of the top bar, the unit cards. They are drawn as they are; what is written on them is live text.</summary>
+public static class Printed
+{
+    private const string Folder = "res://Kit/printed/";
+    private static readonly string[] Names =
+    [
+        "bar", "leaf", "shield", "coin", "gem", "sun", "pair", "chain", "cage", "swords", "plaster", "sad", "wheel",
+        "card-1", "card-1h", "card-2", "card-2h", "card-3", "card-3h", "card-4", "card-4h", "card-5",
+    ];
+    private static readonly Dictionary<string, Texture2D> Made = [];
+
+    public static Texture2D Of(string name) => Made.TryGetValue(name, out Texture2D? made) ? made : Made[name] = Read(name);
+
+    /// <summary>All of them beside the game, before the first is asked for.</summary>
+    public static async Task ReadAll()
+    {
+        Texture2D[] all = await Task.WhenAll(Names.Select(name => Task.Run(() => Read(name))));
+        foreach ((string name, Texture2D printed) in Names.Zip(all)) Made.TryAdd(name, printed);
+    }
+
+    // Large enough for a 4K screen; its smaller copies keep it clean on a small one.
+    private static ImageTexture Read(string name)
+    {
+        using Image printed = GD.Load<Image>($"{Folder}{name}.webp");
+        printed.GenerateMipmaps();
+        return ImageTexture.CreateFromImage(printed);
+    }
+}

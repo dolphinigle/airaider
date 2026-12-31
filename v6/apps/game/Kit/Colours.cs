@@ -12,7 +12,10 @@ public static class Colours
         Paper = Of(0xf1e6cc), Card = Of(0xfbf4e2), Sunk = Of(0xe0cfac), Ink = Of(0x342216), Faint = Of(0x6c5e4a),
         Good = Of(0x2f7a4f), Bad = Of(0xa3332b),
         Dark = Of(0x1b110b, .9f), OnDark = Of(0xf6eedc), Gilt = Of(0xd9b56a),
-        Behind = Of(0x0d0806, .66f), Focus = Of(0xd08a1e), Shadow = Of(0x23201b, .35f);
+        Behind = Of(0x0d0806, .66f), Focus = Of(0xd08a1e), Shadow = Of(0x23201b, .35f),
+        // Over the painted fort: the see-through shade, the words on it, and good, bad, short and out there.
+        Shade = Of(0x0f0a14, .84f), Plate = Of(0x1a1216, .9f), GoodOnDark = Of(0x8fdc5a), BadOnDark = Of(0xff8a70), ShortOnDark = Of(0xffc23d), OutOnDark = Of(0xff6a55), Lit = Of(0xffb84d),
+        Iron = Of(0x8b8a90), Prestige = Of(0x66247a), PrestigeSoon = Of(0xc280d6);
 
     public static readonly Print
         Rest = new(Card, Ink, Ink), Under = new(Of(0xfffcf2), Of(0x7a4a1e), Ink), Pressed = new(Of(0xdecba4), Ink, Ink), Impossible = new(Paper, Of(0x9e8e74), Faint),

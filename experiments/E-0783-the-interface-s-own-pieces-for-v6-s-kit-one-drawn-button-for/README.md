@@ -51,6 +51,8 @@ One black and white drawing serves every state, colour and length. All 18 pieces
 
 **The wooden board, 01:41:** the accepted board of E-0669 has "Next Week" painted into it, and words are live text. One call with that picture attached, 45 seconds: the same board, empty (`prompts/board.txt`, `cut_board.py`). A fresh look (Haiku): no letters, no leftover, both branches whole.
 
+**`bar`, the top bar's twelve things and its paper, 1 January:** one call. The first version had been cut out of E-0673's concept picture, against point 4191; so they were drawn for the game, with that picture attached for the look only. A fresh look (Haiku): all twelve whole, in order, no letters, the shield empty. `python3 cut_fort.py` puts them into `v6/apps/game/Kit/printed`, together with the nine empty unit cards, which are pieces of their own already (E-0669).
+
 ## Next
 
 1. The designer looks later (point 4247): `python3 page.py` makes a page to try the button.

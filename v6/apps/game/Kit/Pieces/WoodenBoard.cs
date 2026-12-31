@@ -10,11 +10,12 @@ public sealed partial class WoodenBoard : Pressable
     private static ImageTexture? _board;
     private readonly string _words;
 
-    public WoodenBoard(KitTools kit, Line words, Action does) : base(kit, does)
+    /// <param name="wide">How wide it is; its height follows.</param>
+    public WoodenBoard(KitTools kit, Line words, Action does, float wide = Wide) : base(kit, does)
     {
         _words = kit.Book.Say(words);
         _board ??= WithSmallerCopies();
-        CustomMinimumSize = new(Wide, MathF.Round(Wide * _board.GetHeight() / _board.GetWidth()));
+        CustomMinimumSize = new(wide, MathF.Round(wide * _board.GetHeight() / _board.GetWidth()));
         (SizeFlagsHorizontal, SizeFlagsVertical) = (SizeFlags.ShrinkCenter, SizeFlags.ShrinkCenter);
         TextureFilter = TextureFilterEnum.LinearWithMipmaps;
     }

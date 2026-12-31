@@ -2,11 +2,14 @@ using System.Diagnostics;
 using System.Globalization;
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Fort;
+using Misfits.Game.Fort.Page;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
+using Misfits.Media;
 
 namespace Misfits.Game.Measure;
 
@@ -15,7 +18,7 @@ namespace Misfits.Game.Measure;
 /// too long in most of them is a fault of ours, if it stays so in three rounds. What is fast is fast; but what is slow while other programs keep the
 /// processor busy says nothing: then it waits for a quiet moment, and if none comes it says that it couldn't measure.
 /// </summary>
-internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
+internal sealed class LagTest(Node on, KitTools kit, IMediaSource media, OpenThings open)
 {
     private const int Pictures = 60, Times = 5, Faults = 3, Rounds = 3, Planted = 20, LongestWait = 180;
     private const double Longest = 1000.0 / Pictures;
@@ -32,9 +35,9 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
     private long _began;
     private double _stood;
 
-    public static async void Run(Node on, KitTools kit, OpenThings open)
+    public static async void Run(Node on, KitTools kit, IMediaSource media, OpenThings open)
     {
-        LagTest test = new(on, kit, open);
+        LagTest test = new(on, kit, media, open);
         Verdict verdict = Verdict.Lags;
         try { verdict = await test.All(OS.GetCmdlineUserArgs().Contains("--pause")); }
         catch (Exception broken) { GD.Print("FAULT: " + broken); }
@@ -69,6 +72,8 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
             yield return Menu();
             yield return Buttons();
             yield return LongList();
+            yield return FortChanges();
+            yield return FortMoves();
             foreach (string heavy in Heaviest) yield return ComesIn(heavy);
         }
     }
@@ -103,6 +108,50 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
         open.CloseAll();
         await Wait(5);
     });
+
+    /// <summary>The fort's page stands from the beginning to the end of a game. What happens on it is that something changes; here everything does at once.</summary>
+    private Step FortChanges()
+    {
+        FortPage? fort = null;
+        FortPageView one = HandMadeFort.Page(), other = HandMadeFort.Page(Season.Winter);
+        other = other with { Tray = other.Tray with { Cards = [.. other.Tray.Cards.Reverse()] }, Goods = new([.. other.Goods.Makers.Reverse()]) };
+        return new("everything on the fort's page changes", async () =>
+        {
+            fort = OpenFort();
+            while (!kit.Pictures.IsComplete) await Wait(1);
+        }, async () =>
+        {
+            fort!.Show(other);
+            await Wait(40);
+            fort.Show(one);
+            await Wait(40);
+        });
+    }
+
+    private Step FortMoves()
+    {
+        FortStage? stage = null;
+        return new("the camera goes from end to end of the fort, near and far", async () =>
+        {
+            stage = OpenFort().Stage;
+            while (!kit.Pictures.IsComplete) await Wait(1);
+        }, async () =>
+        {
+            for (int frame = 0; frame < 120; frame++)
+            {
+                stage!.LookAt(new(frame * 65, 1200 - frame * 35), .5f - .4f * MathF.Sin(MathF.PI * frame / 120));
+                await Wait(1);
+            }
+        });
+    }
+
+    private FortPage OpenFort()
+    {
+        FortPage fort = new(kit, media, _ => { });
+        open.Open(fort, Layer.Page);
+        fort.Show(HandMadeFort.Page());
+        return fort;
+    }
 
     private Step LongList()
     {

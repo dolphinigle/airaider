@@ -45,6 +45,14 @@
       { "folder": "assets/fort/rooms", "files": "(.+)\\.webp", "key": "fort/rooms/$1", "small": true },
       { "folder": "assets/fort", "files": "((?:cloth|shared|t\\d|increase-tier)/.+)\\.webp", "key": "fort/$1" }
     ] },
+    // Where things are on the fort's and the lands' pictures; made with them, never by hand.
+    { "set": "places", "group": "fort", "from": [
+      { "folder": "assets/fort", "files": "(t\\d|shared)/kit\\.json", "key": "places/fort/$1" },
+      { "folder": "assets/fort/rooms", "files": "(rooms)\\.json", "key": "places/fort/$1" },
+      { "folder": "assets/decorations", "files": "(decorations)\\.json", "key": "places/$1" },
+      { "folder": "assets/flag", "files": "(flags)\\.json", "key": "places/$1" },
+      { "folder": "assets/land", "files": "(lands)\\.json", "key": "places/$1" }
+    ] },
     { "set": "land", "group": "land", "from": [
       { "folder": "assets/land", "files": "(.+)\\.webp", "key": "land/$1" }
     ] },

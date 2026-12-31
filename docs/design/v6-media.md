@@ -56,6 +56,8 @@ The sheets the curios were cut from (`q…-c…-…`, `q…-w…`, `q…-o…` i
 | **Lands** | 14 lands, 228 files, and the clouds | mostly 3840 × 1300 to 1663 | 272.2 | `land` | `lands.json`, `effects.json` |
 | **The company's flag** | 100 emblems, 300 patterns, the pole and 8 test pictures of the cloth in motion | up to 960 × 640 | 3.9 | `flag` | `flags.json` |
 
+**Where things are on these pictures** (`kit.json`, `rooms.json`, `decorations.json`, `flags.json`, `lands.json`) is the set `places` (`places/fort/t3`, `places/lands`); the marks of figures are the set `marks`.
+
 Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md), after release).
 
 ### The paper, events and small pictures

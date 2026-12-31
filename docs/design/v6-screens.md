@@ -209,6 +209,8 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Moves:** people work, walk, rest; the camera; flames, flag, weather ([land-and-sky.md](land-and-sky.md), [particles.md](particles.md)); the four building animations.
 - **Full:** 105 places and 50 people drawn; two rows of 27 cards. Rooms outside the camera don't animate *(Claude's)*.
 
+- **Stands since 2.12,** still, with a fort made by hand: `v6/apps/game/Fort` (`FortStage` the fort with its camera, `Page/FortPage` everything over it). **For 3.15:** fill `FortPageView` from the rules instead of `HandMadeFort`, and send what `Goes` and the cards say. *Claude's:* the camera begins at the ground with the first cellar, not with the whole fort (five rooms wide and up to twenty high, it would be tiny); the round button "Rooms" goes there, pressed again it shows everything. Each room has a small name plate that keeps its size. The Mail Room's sign in the menu is a stand-in (`paper-and-events/story`). **What is quick already:** what a fort looks like is worked out beside the game (`FortDrawing`), and only what changed is made anew: give `FortPage.Show` the whole new view each time. The fort at rest costs about 5 ms a frame; when people begin to move, look at that first.
+
 **Goods bar** · step 3 · `screens/fort-7-goods-bar`, `screens/fort-8-goods-bar-late`, `screens/fort-9-goods-bar-all-open` · [The fort screen](concept-art.md#the-fort-screen-6)
 - **Reads:** a row a building that makes goods: stock, week's change; its goods with marks out, short; on hover stock, need, weeks. **Sends:** nothing. **Full:** 121 goods, 16 buildings; it never scrolls.
 

@@ -1,8 +1,11 @@
 using Godot;
+using Misfits.Game.Fort;
+using Misfits.Game.Fort.Page;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Screens;
+using Misfits.Media;
 using Misfits.Session;
 
 namespace Misfits.Game;
@@ -16,9 +19,9 @@ internal static class WarmUp
     private const int Times = 2, FramesEach = 2;
 
     /// <param name="own">The player's saves: their rows are warmed as well, if there are any.</param>
-    public static async Task Of(Control main, KitTools kit, Saves own)
+    public static async Task Of(Control main, KitTools kit, IMediaSource media, Saves own)
     {
-        await Drawn.ReadAll();
+        await Task.WhenAll(Drawn.ReadAll(), Printed.ReadAll());
         KitTools silent = kit with { Sound = _ => { } };
         OpenThings behind = new(new Control(), silent.Sound) { ProcessMode = Node.ProcessModeEnum.Disabled };
         main.AddChild(behind);
@@ -30,6 +33,9 @@ internal static class WarmUp
             behind.Open(new AllPieces(silent, isButtons: false), Layer.Page);
             MenuBox.Open(silent, behind, saves, new("", CanSave: true, _ => { }, () => { }));
             saves.OpenLoad(isInGame: true);
+            FortPage fort = new(silent, media, _ => { });
+            behind.Open(fort, Layer.Page);
+            fort.Show(HandMadeFort.Page());
             for (int frame = 0; frame < FramesEach; frame++) await main.ToSignal(main.GetTree(), SceneTree.SignalName.ProcessFrame);
             behind.CloseAll();
         }
