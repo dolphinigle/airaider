@@ -7,11 +7,11 @@ top=max(v['any'] for v in S['b'].values()); K=[len(by[b]) for b in B]; lo=min(S[
 def row(b):
     n,l,w,sk=B[b]; v=S['b'][b]
     chips=''.join(f'<span class="{"c" if t[0] in CH else "o"}">{e(t[1].split(",")[0])}</span>' for t in sorted(by[b],key=lambda t:t[0] not in CH))
-    return f'<div class=r><div><b>{e(n)}</b><small>{e(w)}, {"the skill they teach" if sk=="any" else e(sk)}</small></div><div class=ch>{chips}</div><div class=bar title="workers with a bonus"><i style="width:{v["any"]/top*56:.1f}%"></i><em>{pc(v["any"])}</em></div></div>'
+    return f'<div class=r><div><b>{e(n)}</b><small>{e(w)}, {"the skill they teach" if sk=="any" else e(sk)+" ("+ATTR[sk]+")"}</small></div><div class=ch>{chips}</div><div class=bar title="workers with a bonus"><i style="width:{v["any"]/top*56:.1f}%"></i><em>{pc(v["any"])}</em></div></div>'
 rows=''.join(f'<h3>{c}</h3>'+''.join(row(b) for b in ks.split()) for c,ks in CAT)
 share=lambda g_,t:S['have'].get(f'{g_}|{t.split(",")[0]}',0)
 groups=''
-note={'Background':'Everybody has exactly one. Today a background does nothing.','Personality':'Everybody has one to three.','Mood':'Three people in ten have one.','Body':'Three people in ten have one or more, and two in five are tall or short.','Mark':'Two people in five have one.'}
+note={'Background':'Everybody has exactly one. Today a background does nothing.','Personality':'Everybody has one to three. One that raises an attribute always helps in a building that uses that attribute.','Mood':'Three people in ten have one.','Body':'Three people in ten have one or more, and two in five are tall or short. The same rule: Strong helps where strength is used.','Mark':'Two people in five have one.'}
 for g_ in dict.fromkeys(t[0] for t in T):
     X=[t for t in T if t[0]==g_]; now=any(t[4] for t in X)
     groups+=f'<h3>{g_} ({len(X)})</h3><p>{note[g_]}</p><table class=stack><thead><tr><th>Trait<th>+10% work in<th>Why{"<th>What it does today" if now else ""}<th>People who have it</thead><tbody>'+''.join(f'<tr><td><b>{e(t[1])}</b><td>{e(B[t[2]][0])}<td>{e(t[3])}{"<td>"+e(t[4]) if now else ""}<td>{pc(share(*t[:2]))}' for t in X)+'</table>'
