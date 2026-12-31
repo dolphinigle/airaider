@@ -3596,6 +3596,78 @@
 "Get angry. It's warmer than crying.",
 "I know how this feels. Eat something anyway."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"The paper printed where {n} lives. My enemies can read.",
+"Nobody took {n} from me. {n} chose. It still hurts.",
+"Let {n} be happy. I'll do the hating."
+],
+"woman": [
+"I'd nearly stopped hunting, for {n}. Nearly.",
+"{n} is well out of what I'm going to do.",
+"Send somebody to check on {n}. I've lost enough."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"How does {n} just stop? I couldn't.",
+"{n} was watching for the scar too. Who will now?",
+"{n} walked away clean. I envy that."
+],
+"woman": [
+"I let {n} stand behind me. I don't allow that often.",
+"{n} never wronged me. I'll remember that.",
+"What does {n} think about at night, with nobody to hunt?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Did anyone follow you here, {n}?",
+"Something I lost came back. Come here, {n}.",
+"If they come for me, {n}, you run. Promise."
+],
+"woman": [
+"Tonight I won't say the names, {n}. Just yours.",
+"You were safe out there, {n}. Now I'll worry.",
+"Ask me what comes after, {n}. I might know now."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did you hear any of my names out there, {n}?",
+"Those I lose don't come back. {n} did.",
+"What fills a day out there, {n}? I only know hunting."
+],
+"woman": [
+"Did anyone out there wrong you, {n}? I'll help.",
+"I'm still hunting, {n}. You haven't missed the end.",
+"Now you're back, {n}, learn the names. In case I fall."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I never planned for this part.",
+"If a man with a scar comes asking, send word.",
+"You all dealt fairly with me. I won't forget it."
+],
+"woman": [
+"I burned the names. I still know them.",
+"I gave them enough years. I'm keeping the rest.",
+"Let them wonder where I went. Let them sleep badly."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Any word of the scarred man while I was gone?",
+"Give me time. I'm still checking every doorway here.",
+"I'm back. Whoever wronged me should worry."
+],
+"woman": [
+"I had a good life there. So does he, somewhere.",
+"Over there, nobody knew what I'd sworn. I miss that.",
+"I'm back. I trust slowly. Give me a while."
+]
 }
 },
 "own": {

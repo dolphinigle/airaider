@@ -3596,6 +3596,78 @@
 "I need something small to do properly. Anything.",
 "Don't hide the worst part. I'll only guess."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Don't straighten {n}'s chair. Leave it crooked.",
+"Only {n} could tell me a thing was finished.",
+"I never found one fault in {n}."
+],
+"woman": [
+"I corrected {n} too often. I'd take it all back.",
+"{n} knew how hard I am on myself.",
+"I only ever showed {n} my botched work. Who sees it now?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Nobody stacked firewood as straight as {n}.",
+"Somebody tell {n} to measure everything twice.",
+"{n} did things properly. Well, nearly."
+],
+"woman": [
+"I'd finally got {n} marching in step. Sigh.",
+"{n} let me fix things. Few people do.",
+"Our line's uneven without {n}. Everyone, a hair left."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I wrote you better letters, {n}. I never sent those.",
+"{n} is back. I can't find anything wrong with it.",
+"Say it's good enough, {n}. I only believe you."
+],
+"woman": [
+"I counted the days, {n}. Then I counted again.",
+"I'll find less fault this time, {n}. I mean it.",
+"Your letters had mistakes, {n}. I kept them all."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did you pick up bad habits out there, {n}?",
+"Good. Nobody filled {n}'s place properly.",
+"{n}, I hope you still tie a decent knot."
+],
+"woman": [
+"Be honest, {n}. Has my work slipped?",
+"Train with me, {n}. We'll start from the very beginning.",
+"Some things got crooked while you were gone, {n}. Sorry."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Let me walk out again. That was clumsy.",
+"I'm leaving things unfinished. It hurts.",
+"I did good work here. There, I've said it."
+],
+"woman": [
+"I had a farewell speech. It isn't ready.",
+"You all put up with me. I did notice.",
+"I could have done better by you. I'm sorry."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Don't watch me work yet. I'm sloppy.",
+"I said yes without thinking it over. Me!",
+"Somebody's moved everything here a hair to the left."
+],
+"woman": [
+"Was I really good enough to ask back?",
+"My old mistakes are still here. I'll start with those.",
+"Nobody there complained about my work. Only me."
+]
 }
 },
 "own": {

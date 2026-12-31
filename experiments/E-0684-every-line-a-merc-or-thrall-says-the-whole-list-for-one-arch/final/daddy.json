@@ -2098,6 +2098,48 @@
 "We've had worse, and I'm still here.",
 "Be sad today, kiddo. We'll fix it tomorrow."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I caught myself waiting up for {n}.",
+"Somebody hold on to me for once. {n} left.",
+"I haven't slept since {n} left. Don't you copy me."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I hope {n} goes to bed on time now.",
+"{n} did well here. I should've said it more.",
+"Did {n} take a warm blanket? Did anybody check?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Come here, {n}. I'm not letting go first.",
+"I worried about you every night, {n}. Every one.",
+"Did you sleep well out there, {n}? I didn't here."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Good. {n}'s back where I can keep an eye out.",
+"Did anybody look after you out there, {n}?",
+"Early nights again, {n}. You know my rules."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Lamps out early, all of you. I'll know.",
+"Who'll check you're all in at night? Promise me somebody will.",
+"One big hug, everybody, then I'm off."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Line up. Let me see who's been skipping sleep.",
+"I kept waking up out there to check on you lot.",
+"You managed fine without me. That stings a little."
+]
 }
 },
 "own": {

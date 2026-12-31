@@ -3596,6 +3596,78 @@
 "I keep thinking I could've helped. Could I have?",
 "Give me your chores today. Go and have a cry."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always knew when my yes meant no.",
+"I nearly asked {n} not to go. I kept quiet.",
+"Tonight I'm mending nothing. I'm writing to {n}."
+],
+"woman": [
+"Who hears my own troubles now, without {n}?",
+"Got any odd jobs? I keep thinking of {n}.",
+"I cheered {n} on. Then I cried."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n}'s chores? I'll do them. I don't mind.",
+"If anything breaks at {n}'s, I'll go and mend it.",
+"Did {n} get enough to eat for the road?"
+],
+"woman": [
+"Who was close to {n}? I'll look in on them.",
+"Good for {n}. I'm so pleased.",
+"I hope somebody's being kind to {n} over there."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"What do you miss already, {n}? I'll try and make one.",
+"Tell me what you need, {n}. Then ask about me.",
+"I fibbed in my letters, {n}. I missed you badly."
+],
+"woman": [
+"I'm asking for one evening off. {n}'s back.",
+"I fixed your wobbly stool, {n}. Twice.",
+"Come here, {n}. I can stop being cheerful now."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Your bed creaked, {n}. I've seen to it.",
+"Who haven't you met yet, {n}? I'll introduce you.",
+"{n}, did you say yes just to be nice? I would."
+],
+"woman": [
+"First night back's the odd one, {n}. Knock if you can't sleep.",
+"Sore feet, {n}? I've got a salve.",
+"Settle in first, {n}. I've done your chores this week."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"If I look back, I'll stay and do the dishes.",
+"No, no, I can manage my own bags.",
+"Be nice to the new ones for me."
+],
+"woman": [
+"Who'll look in on the quiet ones now?",
+"Keep my tools. You'll need them.",
+"I've never done a thing just for me before."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"What's broken since I went? I'll get my hammer.",
+"You're kind to ask. I'm a bit lost, actually.",
+"Who's new here? I'd like to meet you."
+],
+"woman": [
+"I found my chairs a good home before I came.",
+"Don't move for me. I'll sleep anywhere.",
+"Part of me's still at my old place. It'll catch up."
+]
 }
 },
 "own": {

@@ -2098,6 +2098,48 @@
 "Very well. Sleeves up, everyone, mine included.",
 "I wanted to cry. I straightened the chairs instead."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"woman": [
+"Who will dare to scold me, now {n} has gone?",
+"Nobody sits in {n}'s chair. That is an order.",
+"I permitted {n} to go. I did not enjoy it."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"woman": [
+"Has {n} any servants there? Somebody ought to check.",
+"I would have hired trumpets for {n}'s farewell.",
+"Should {n} need a reference, I write beautifully."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"woman": [
+"{n}! Never retire again. I forbid it.",
+"I very nearly ran to you, {n}. Imagine!",
+"Nobody dared tease me while you were gone, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"woman": [
+"Ohohoho! {n} couldn't resist my company after all.",
+"Did they treat you properly out there, {n}?",
+"{n}, you may stand beside me again."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"woman": [
+"You have served me well. All of you.",
+"I had lessons in curtseying. None in goodbyes.",
+"They raised me to be decorative. Here, I was useful."
+]
+},
+"retire/I'm back from retirement": {
+"woman": [
+"I have returned. Backs straight!",
+"Who has been giving the orders in my absence?",
+"I was somebody there, you know. Do be kind."
+]
 }
 },
 "own": {

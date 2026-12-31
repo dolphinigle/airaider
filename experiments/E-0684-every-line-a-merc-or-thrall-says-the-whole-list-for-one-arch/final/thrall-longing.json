@@ -3296,6 +3296,54 @@
 "In our village, the neighbours came and just sat.",
 "I'll say our evening prayer for you all."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I looked out for {n} this morning. Only the road.",
+"That's {n} on the stairs. No... Sorry.",
+"Would somebody read me {n}'s letter, when it comes?"
+],
+"woman": [
+"I'm afraid I'll forget {n}'s voice too.",
+"Tonight I'll hum the tune {n} liked. Quietly.",
+"I hope {n} sleeps. First nights somewhere new are hard."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Can {n} see water from there, I wonder?",
+"{n} let me finish my stories about the river.",
+"{n} always wished me good morning. I'll notice, tomorrow."
+],
+"woman": [
+"{n} asked me what our bread tasted like. Nobody asks that.",
+"I keep looking down the road after {n}. Sorry.",
+"My mother would've kept {n}'s place at the table tonight."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"That's your step, {n}. I'd know it anywhere.",
+"Say something, {n}. Anything. I missed your voice.",
+"I don't need the window tonight. {n} is here."
+],
+"woman": [
+"I dreamt this, {n}. Please don't let me wake.",
+"I still talked to you at night, {n}. Sorry.",
+"Tonight I'll sing you the ferry song, {n}. All of it."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"What could you hear at night there, {n}?",
+"So the road brings people back, too. Hello, {n}.",
+"I heard {n}'s voice and forgot where I was. Sorry."
+],
+"woman": [
+"You may wake and not know where you are, {n}. It passes.",
+"Did people sing where you were, {n}?",
+"{n}'s here again. Somebody out there must be missing them."
+]
 }
 },
 "own": {

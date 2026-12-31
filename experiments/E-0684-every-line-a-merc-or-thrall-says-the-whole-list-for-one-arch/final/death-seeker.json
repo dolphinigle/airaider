@@ -3596,6 +3596,78 @@
 "I expected worse. I always do.",
 "Anybody frightened? Stand behind me."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I'd have died for {n}. Now what?",
+"{n} will outlive me now. Good.",
+"If I fall, tell {n} it was quick."
+],
+"woman": [
+"{n} left, and it hurts. That's new.",
+"If I see spring, I'll visit {n}.",
+"I never planned on being here after {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} walked out alive. It can be done, then.",
+"Put me down for {n}'s jobs. The bad ones.",
+"No grave for {n}. I'm glad."
+],
+"woman": [
+"{n} has plans for next year. Imagine.",
+"Was {n} ever scared? I never asked.",
+"I won't have to cover {n}'s retreat now."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You were out of danger, {n}. Why come back?",
+"I'm still alive, {n}. I'm surprised too.",
+"I'd settled on never seeing you again, {n}."
+],
+"woman": [
+"{n}'s back. I caught myself wanting tomorrow.",
+"I got careless without you, {n}. More careless.",
+"I'm happy, {n}. It's a bit annoying."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You were out of it, {n}. Are you sure?",
+"I'll go in first, {n}. You find your feet.",
+"Leave the worst jobs to me, {n}."
+],
+"woman": [
+"Still alive, {n}? Me too. Odd.",
+"{n} had a way out, and came back. Hm.",
+"Good. I fight easier beside {n}."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"If it ever looks hopeless, send for me.",
+"Somebody else take the front. I'm off.",
+"I looked for my last fight here. Never found it."
+],
+"woman": [
+"I think I want to get old. Goodbye.",
+"None of you got me killed. Thanks, I suppose.",
+"Leaving scares me. Fighting never did."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Nobody tried to kill me out there. I noticed.",
+"Put me at the front. I remember that part.",
+"I made plans out there. I miss them."
+],
+"woman": [
+"I'd nearly got the hang of living. Oh well.",
+"I haven't unpacked. If I last, I will.",
+"Any bad jobs going? I'm out of practice."
+]
 }
 },
 "own": {

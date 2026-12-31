@@ -3596,6 +3596,78 @@
 "Go to bed, leader. I'll see to things down here.",
 "I moan about everything. This one I mean."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Bah. Who do I grumble to, with {n} gone?",
+"{n} had better write. Long letters, and often.",
+"Nobody takes {n}'s seat."
+],
+"woman": [
+"Too quiet here without {n}. Never thought I'd complain of that.",
+"Bah. Only {n} ever noticed when my knee was bad.",
+"Don't fuss over me. Find out if {n} arrived safely."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Bah. Just when I'd got used to {n}.",
+"So who's doing {n}'s share now? Fine. Me.",
+"{n} put up with my moaning. Not many do."
+],
+"woman": [
+"I hope {n}'s new bed beats ours. Lumpy things.",
+"If {n} needs anything heavy carried, I suppose I'll go.",
+"Hmph. I'd have picked someone else to lose, not {n}."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Yes, I cried when {n} came back. What of it?",
+"I've mended your bed, {n}. It wobbled. Don't mention it.",
+"Bah. Don't you go off again, {n}. My nerves won't stand it."
+],
+"woman": [
+"You got {n} back for me. Hmph. Thank you.",
+"Did you eat properly out there, {n}? I doubt it.",
+"Bah. Now I'll worry about {n} on every job again."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n} can march with me. I've had worse company.",
+"Bah. Couldn't you let {n} have some peace?",
+"Need a hand settling in, {n}? Ask before my knee stiffens."
+],
+"woman": [
+"Good, it's {n}. I'm tired of explaining things to newcomers.",
+"I hope you asked for more money, {n}.",
+"I saved your old blanket, {n}. The moths wanted it."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Bah. No speeches. I'm off.",
+"I've oiled the gate. It's somebody else's turn from now on.",
+"Don't all stand about in the draught. Go in."
+],
+"woman": [
+"Write if you're in trouble. I'll moan, but I'll come.",
+"No hugging. Oh, bah. Quickly, then.",
+"I left you a list of everything that needs mending."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked, I came. Don't make a fuss.",
+"Bah. I'd only just got comfortable out there.",
+"I can't sleep yet. I'd forgotten how loud you all are."
+],
+"woman": [
+"What's broken since I left? Show me the worst.",
+"Bah. Somebody's moved everything since I lived here.",
+"I miss my own bed already. Where do you need me?"
+]
 }
 },
 "own": {

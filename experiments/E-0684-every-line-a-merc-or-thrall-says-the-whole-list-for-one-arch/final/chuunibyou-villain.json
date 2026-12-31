@@ -3596,6 +3596,78 @@
 "I only plot pretend disasters. I don't like this kind.",
 "Fate, you've made an enemy of me! That was mean."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Darkness, watch over {n}. And see that they eat breakfast.",
+"Half the world still goes to {n}. I swore it.",
+"I cried over {n}, minions. My cursed eye started it."
+],
+"woman": [
+"Who hears my evil plans first, now {n} has gone?",
+"Whoever troubles {n} out there will face my shadow legions!",
+"The throne beside mine stays {n}'s."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Mwahaha! {n} has escaped my reign! I'm honestly glad for them.",
+"I should have made {n} a general.",
+"Does {n} know they can still call on my dark powers?"
+],
+"woman": [
+"{n} was a good minion. I never said so.",
+"One sinister cheer for {n}, minions! Nice and loud!",
+"My dark army feels smaller without {n}."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n} is back! Be nice to them, minions, or be cursed!",
+"I practised a cold stare for you, {n}. I can't do it.",
+"Rule beside me again, {n}."
+],
+"woman": [
+"My dark heart is making silly noises, {n}. You're really back!",
+"Was anyone unkind to you out there, {n}? I'll curse them.",
+"You brought {n} back to me. Your lands are safe forever."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I've got a new evil laugh, {n}. Will you listen?",
+"My summoning spell worked, {n}! Or did the leader just ask?",
+"Your rank awaits, {n}. Minion, first class."
+],
+"woman": [
+"Halt, {n}! Swear yourself to darkness again! Then go and rest.",
+"I never crossed you off my list of minions, {n}.",
+"Tremble, world! We've got {n} again!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My dark throne is yours now. Mind the wobbly leg.",
+"If a cat comes by, minions, feed it in my name.",
+"I'll spare this fort. Always."
+],
+"woman": [
+"Here's my last curse on you all. Stay warm and safe.",
+"You're free now, my minions. Please look after each other.",
+"My dark reign here ends. You never told me to smile. Thanks."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Mwahaha! The dark lord has returned! Does anyone still remember me?",
+"My cursed eye has seen ordinary life. It was rather nice.",
+"You summoned me. I'm a little nervous."
+],
+"woman": [
+"From retirement I rise! Um, where do my things go?",
+"Line up, minions old and new! I must learn your names.",
+"My evil laugh got rusty out there."
+]
 }
 },
 "own": {

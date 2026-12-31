@@ -3596,6 +3596,78 @@
 "I've got a little put by. Really. Have it.",
 "Oh, that's awful. I'm sending out for hot pies."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I still buy two of everything. {n} isn't even here!",
+"I'm sending {n} a present every single week!",
+"Which shops has {n} got now? I must know!"
+],
+"woman": [
+"I'd swap all my lovely things for {n}.",
+"{n} always talked me out of the worst hats.",
+"I found the sweetest little teapot, and no {n} to show!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I still owe {n} for the boots!",
+"I've ordered {n} a lamp. It's shaped like a goose!",
+"{n} always lent me a little by the tenth."
+],
+"woman": [
+"Let's all buy {n} something huge!",
+"{n} did my haggling. Now I'll pay full price!",
+"Will {n} get us a discount at the new job?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I kept buying you presents, {n}. Come and see!",
+"{n}'s home! Cake for everybody, I'm buying!",
+"Let me treat you tonight, {n}. Please let me."
+],
+"woman": [
+"Stay this time, {n}. You can have my best rug.",
+"I've got so many new things to show you, {n}!",
+"Hold my purse again, {n}. I only trust you."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Quick, {n} needs a coming home present!",
+"Did you bring all your nice things back, {n}?",
+"I never bought you that pie, {n}. Let's go now!"
+],
+"woman": [
+"Were there any good shops out there, {n}?",
+"Need a new pillow, {n}? I know just the shop.",
+"Come out with us on payday, {n}, like before!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Share out my lamps, everyone! I'll buy new ones.",
+"I'm off! I've got a home to fill!",
+"Please, somebody, keep buying them all cake when I'm gone."
+],
+"woman": [
+"My own home, and I haven't bought one cushion yet!",
+"I loved buying you all things. I'll miss that most.",
+"If a parcel comes for me, please send it on."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back, and I've brought presents! Do you still like me?",
+"I'd just bought a new bed there. Then you asked.",
+"Is my favourite hat shop still open?"
+],
+"woman": [
+"Did my parcels keep coming while I was gone?",
+"I'll buy a new rug. Then I'll feel at home again.",
+"Is payday still the same day?"
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "We'll all still be here tomorrow, won't we?",
 "Oh... I'll leave my door open, if someone can't sleep."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I kept waving long after {n} was out of sight.",
+"Oh. {n} always noticed when I was low.",
+"Please say {n} won't forget me."
+],
+"woman": [
+"Could you say good night to me? {n} always did.",
+"Every footstep, I look up. It's never {n}.",
+"Oh, {n}... Out of everybody, you liked me."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} used to nod at me. Every single morning.",
+"Oh. I never told {n} they cheered me up.",
+"One less person to say hello. Goodbye, {n}."
+],
+"woman": [
+"{n} laughed at something I said once. I was so happy.",
+"Should I write to {n}? They might not want it.",
+"Oh... It's a bit greyer without {n}."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}? Oh. It's really you.",
+"I'd stopped hoping, {n}. I'm sorry I did.",
+"Let me cry a little, {n}. It's the good sort."
+],
+"woman": [
+"You gave all that up, {n}? Are you sure?",
+"I still told you about my day, {n}. Every evening.",
+"Oh. {n}'s back. Somebody will ask how I slept."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n} is back. Today isn't so bad, then.",
+"I should've said a better goodbye, {n}. I'm sorry.",
+"So people do come back. {n} did."
+],
+"woman": [
+"I was sad when you left, {n}. Nobody asked.",
+"Sit with me later, {n}? Only if you'd like to.",
+"Was it lonely out there, {n}? It is here, sometimes."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I was sad here. I'll still miss it.",
+"You were kind to me once. I won't forget it.",
+"Will anybody notice I'm gone?"
+],
+"woman": [
+"Write to me. Even one line would do.",
+"Oh... I didn't expect to cry this much.",
+"Don't give my corner away too quickly, please."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Oh. You really wanted me back? Me?",
+"I practised saying hello again, all the way here. Hello.",
+"I'm back. Could somebody be pleased? Just a little?"
+],
+"woman": [
+"I gave up my home. Please be glad I'm here.",
+"I'd hoped to come back more cheerful. Sorry.",
+"Oh... Two people were glad I'm back. I counted."
+]
 }
 },
 "own": {

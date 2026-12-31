@@ -2098,6 +2098,48 @@
 "Are you all okay? Come and find me.",
 "I wish I could've kept this one off you."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Anyone picks on {n} out there, I'm coming.",
+"I still look round to check {n}'s behind me.",
+"I joked too much. Does {n} know I'm proud?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Good for {n}! I'm proud as anything.",
+"{n} could take my teasing. I'll miss that.",
+"I still owe {n} a punch on the shoulder."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Come here, {n}. That hair needs messing up.",
+"I'm meant to be the tough one, {n}. Hug me.",
+"Stay behind me on the first job, {n}. Please."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Feels strange, {n}? Stick with me this week.",
+"Go easy on {n}, you lot. Let them settle in.",
+"Out of practice, {n}? Spar with me, I'll be gentle."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Come here, all of you. Last hair ruffle.",
+"Any trouble, send for me. I'll come running.",
+"Your big brother's off. Look out for each other."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Your big brother's back. Be patient with me, eh?",
+"I worried about you all, every night out there.",
+"Show me what's changed, buddy. I'll follow you."
+]
 }
 },
 "own": {

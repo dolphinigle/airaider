@@ -3296,6 +3296,54 @@
 "Oh, leader, what will become of us?",
 "I wailed so loudly the guard came running."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Catch me, somebody! {n} has left the fort!",
+"{n} always stayed to the end of my speeches.",
+"Oh, {n}! My cell has never been so wide!"
+],
+"woman": [
+"Who will gasp for me, now {n} has retired?",
+"Please, let me say {n}'s name once more. Oh, {n}!",
+"{n} has retired, and they say I'm overdoing it!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} has retired! Oh, let me sit down!",
+"{n} applauded me once. I'll treasure it forever!",
+"May {n} make a grand entrance in that new home!"
+],
+"woman": [
+"{n} stopped at my cell to listen. Noble soul!",
+"May I wave at the road for {n}? Please?",
+"Honour and peace for {n}! Oh, I'm weeping!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Hold me up, my knees are going!",
+"You're real, {n}! Let me weep on your shoulder!",
+"The sun shines in my cell again! {n} is home!"
+],
+"woman": [
+"{n}! I said your name to the wall every night!",
+"Don't move, {n}! Let me look and look!",
+"I've wept rivers, {n}. Now come here!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n} returns! Oh, what an entrance!",
+"{n}, you must hear how I've suffered since you retired!",
+"I mourned you for days, {n}! And here you stand!"
+],
+"woman": [
+"{n}, a merc once more! I'm quite overcome!",
+"Back, {n}, and nobody warned me? I've no speech ready!",
+"{n} is back! Pinch me, somebody! Gently!"
+]
 }
 },
 "own": {

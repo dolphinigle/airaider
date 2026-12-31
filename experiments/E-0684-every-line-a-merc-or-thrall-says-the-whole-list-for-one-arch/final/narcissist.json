@@ -3596,6 +3596,78 @@
 "I won't sleep now, and it'll show.",
 "Sit with me. Look at me, not the news."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I cried over {n} and never checked my reflection.",
+"Somebody paint me for {n}. Quickly, while I'm sad.",
+"Say I'm lovely. {n} always did."
+],
+"woman": [
+"Nobody looks at me the way {n} did.",
+"{n} has seen me blotchy. Only {n}.",
+"Come and admire me, somebody. {n} can't."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Who'll stand on my plainer side, now {n}'s retired?",
+"I do hope {n} describes me properly to people.",
+"{n} always smiled when I posed. Kindly, I think."
+],
+"woman": [
+"{n} gave up seeing me every day? How brave.",
+"When {n} writes, read me the parts about me.",
+"Did {n} get a last good look at me?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Have I changed, {n}? Please say no.",
+"{n}'s back! See how I'm glowing?",
+"I felt half faded without you, {n}."
+],
+"woman": [
+"You look wonderful, {n}. Yes, you. I noticed.",
+"Don't retire again, {n}. Worry gives me wrinkles.",
+"{n}'s back, and I've forgotten my mirror all day."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Back for another look, {n}? Take your time.",
+"Notice anything, {n}? I've improved.",
+"Good, {n}'s back. The others were running out of compliments."
+],
+"woman": [
+"Did they have anyone like me there, {n}?",
+"{n}! Say I haven't aged a day.",
+"I'd have come back for me too, {n}."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Take one last look. I'll hold still.",
+"Hang my portrait where the light's good.",
+"Don't cry, everyone. Well, a little."
+],
+"woman": [
+"I'll walk out slowly, so you can all watch.",
+"Which of you will miss looking at me most?",
+"You always noticed me. Thank you."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Is my old mirror still here? I feel strange.",
+"I'm back! Why isn't everybody staring?",
+"I practised my smile all the way here."
+],
+"woman": [
+"You asked for me. Me! Say it again.",
+"I left admirers behind for this. Be generous, please.",
+"I'd like a bed with flattering morning light again."
+]
 }
 },
 "own": {

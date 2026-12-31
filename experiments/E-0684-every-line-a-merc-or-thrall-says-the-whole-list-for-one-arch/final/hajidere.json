@@ -3596,6 +3596,78 @@
 "I'm not running off today. Not from this.",
 "What do you need? Ask me. Anything! W-well, nearly!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I never managed to say what {n} means to... n-never mind!",
+"I'm writing to {n}. Four pages, and I've crossed out the feelings.",
+"{n} always finished my sentences. Now I just... um."
+],
+"woman": [
+"{n} knows who I blush for. N-nobody write and ask!",
+"Who'll fetch me back when I run off, without {n}?",
+"N-no hugs! I'll cry about {n}!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} praised me, and I ran off. I never said thanks!",
+"I'm happy for {n}. There, I said a feeling! Bye!",
+"If {n} can start a new life, I can say... g-good morning!"
+],
+"woman": [
+"{n} was easy to talk to. I hardly stammered at all!",
+"You won't retire too, will you? N-not that I'd... {n} just did!",
+"D-do you think {n} would like a letter from me?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! You're... I'm... oh, help!",
+"I wrote you letters, {n}. N-no, you can't read them now!",
+"You got {n} back? I could k-kiss... I could cook you dinner!"
+],
+"woman": [
+"Quick hug, {n}, before I go red!",
+"Nobody talk to me about {n} today. I'll only squeak.",
+"My knees went all silly when I heard your voice, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Good to see you, {n}! N-no, no hugging! A nod's fine!",
+"D-don't print that I'm pleased about {n}! Oh... go on, print it.",
+"Need help settling in, {n}? I'm free. N-not eager, just free!"
+],
+"woman": [
+"Your letters were lovely, {n}. I-I only read them twice!",
+"I'm not smiling, {n}! It's... wind!",
+"{n} said yes to you? I'd say... oh, is that the time?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Say anything nice and I'll never get through that gate.",
+"I've l-liked you since... since breakfast! Goodbye!",
+"Walk me a little way? M-my bag's heavy, that's all!"
+],
+"woman": [
+"Could I shake your hand? J-just for a normal length of time!",
+"You're the best... fort! Bye, fort!",
+"Where I'm going, nobody knows how easily I blush. Yet."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked, and I'd packed before... I took ages deciding! Ages!",
+"I'm homesick for two places now. S-sorry, was that too much?",
+"S-so many hellos! Can I go?"
+],
+"woman": [
+"My other job went well. They kept praising me. It was awful!",
+"I'd stopped blushing, out there. Now look!",
+"I gave up a home for y-your... for the work!"
+]
 }
 },
 "own": {

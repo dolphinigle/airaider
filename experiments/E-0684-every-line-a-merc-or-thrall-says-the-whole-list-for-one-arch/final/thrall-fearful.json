@@ -3296,6 +3296,54 @@
 "Does this change things for us in the cells?",
 "Don't send me out there. Not this week."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Did {n} retire because of me? Am I in trouble?",
+"Nobody followed {n}, did they? They got there safe?",
+"I keep jumping up, thinking it's {n}. It never is."
+],
+"woman": [
+"What if {n} forgets my face?",
+"I could sleep when {n} was here. Now I just listen.",
+"If {n} writes, can I hear it? I'll be quiet!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Nobody's cross with {n} for retiring? Not even a bit?",
+"A new job? What if they shout at {n}?",
+"Don't put somebody loud in {n}'s place. I'd shake all day."
+],
+"woman": [
+"I'd almost got brave around {n}. Now they've retired.",
+"Does {n}'s work come to me now? I'll be quick!",
+"I never thanked {n}. Was that bad of me?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! I heard you coming back and nearly hid!",
+"You brought {n} back? For nothing? What's the catch?",
+"Was it wrong to hope, {n}? I hoped so hard."
+],
+"woman": [
+"I thought something had got you, {n}! Nothing got you?",
+"Can I work near {n} today? Just near?",
+"{n}? Say something. I need to be sure it's you."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Oh! {n}! I thought I was seeing a ghost!",
+"It's only {n}. I was scared it'd be somebody new.",
+"Did somebody frighten you out there, {n}?"
+],
+"woman": [
+"I know {n}'s voice. That's one less to be scared of.",
+"{n}'s back and nobody's shouting. Is that good?",
+"You came back, {n}? Weren't you scared?"
+]
 }
 },
 "own": {

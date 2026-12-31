@@ -3296,6 +3296,54 @@
 "Do you need me up? I'm up.",
 "Leave it till morning, leader. It'll keep."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Huh. {n} left, and I can't sleep.",
+"I'm glad for {n}. Just slow today.",
+"I miss {n}. It'll ease up. Probably."
+],
+"woman": [
+"Tell {n} I'm eating fine. They'll worry.",
+"Never fussed over anyone. Then {n} retired.",
+"It's {n}'s laugh I miss."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired? Huh. Nice.",
+"Slept right through {n} leaving. Wish I'd waved.",
+"I'll miss {n}. Never once told me to hurry."
+],
+"woman": [
+"{n} used to nod at me through the bars.",
+"If anyone writes to {n}, say hey from me.",
+"Retired. Yeah, that suits {n}."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Oh, hey, {n}. I really missed you.",
+"Come by my cell later, {n}. No hurry.",
+"{n}'s back. I'll sleep like a log tonight."
+],
+"woman": [
+"You asked {n} back? Thanks. I mean that.",
+"There you are, {n}.",
+"Huh. My heart's going fast, {n}. You're back."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}'s back? Huh. That's nice.",
+"Same old cell, {n}. Drop by sometime.",
+"Easy, {n}. Unpack tomorrow."
+],
+"woman": [
+"You didn't miss much, {n}. It's been fine.",
+"I'd just got used to you being gone, {n}.",
+"Good. {n} always has time for a chat."
+]
 }
 },
 "own": {

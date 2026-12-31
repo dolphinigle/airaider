@@ -3596,6 +3596,78 @@
 "I'll keep the others cheerful. You can frown with me.",
 "I was afraid of this. I didn't like to say."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Happy for {n}, truly! ...How dare they leave me here.",
+"I never said one mean word about {n}. Not one.",
+"{n} heard me at my nastiest and still sat with me."
+],
+"woman": [
+"Lovely news about {n}! ...I could scream.",
+"Say something nasty about {n}. Go on. I dare you.",
+"I hope {n} knows which sweet things I meant."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Good for {n}! ...They'd better not be happier than me.",
+"Did {n} say anything about me before they left?",
+"Darling {n}, gone! ...Now, what did we really think?"
+],
+"woman": [
+"Lucky {n}. ...No, I'm pleased.",
+"{n} kept my secrets. I kept most of theirs.",
+"Dear, dear {n}! ...That laugh went right through me, though."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I can stop smiling now. {n}'s home.",
+"{n}! I said horrible things when you left. Forgive me.",
+"Lovely to see you, {n}! ...No, really. I mean this one."
+],
+"woman": [
+"Everyone's thrilled, {n}! ...Can they go away now?",
+"I'll be kinder this time, {n}. To you, anyway.",
+"Sit close, {n}. You won't believe how they've been."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}'s back? ...Oh no. What did I say about them?",
+"Retirement suited you, {n}! ...Didn't last, did it?",
+"Quick, {n}, sit with me before they get to you."
+],
+"woman": [
+"Any scandal out there, {n}?",
+"{n}, you angel, you're back! ...There goes the good chair.",
+"If you heard I called you a quitter, {n}, I didn't."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Please be nice about me after I've gone.",
+"Whatever you heard I said, I'm sorry. Goodbye.",
+"I'll miss you all! ...Well, most of you. ...Some."
+],
+"woman": [
+"I'm off. You can start talking about me now.",
+"Nobody at my new job knows what I'm like. Good.",
+"Lovely fort! Lovely company! ...Get me out of here."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"So lovely to be back! ...What have I done?",
+"What did you all say about me? I can take it.",
+"I praised you all out there. ...Nearly all."
+],
+"woman": [
+"I've missed you all! ...Did I? I think I did.",
+"Hello again, my loves! ...Who are half of these?",
+"I'm back, darlings! Quick, who can't we stand now?"
+]
 }
 },
 "own": {

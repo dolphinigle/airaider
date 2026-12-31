@@ -3596,6 +3596,78 @@
 "Next time, wake me, however late such news comes.",
 "I am sorry. I wish I could have spared you this."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Forgive me. I keep turning to speak to {n}.",
+"May I have leave to visit {n} one day?",
+"With respect, I am not myself without {n}."
+],
+"woman": [
+"My oath keeps me here. My heart went with {n}.",
+"Did {n} eat before the road? I forgot to ask.",
+"I was raised not to weep. Forgive me, {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I was proud to stand beside {n}.",
+"With respect, don't fill {n}'s place in haste.",
+"I never thanked {n} properly. I regret that."
+],
+"woman": [
+"{n} owes us nothing. Let everyone remember that.",
+"If {n} ever needs help, send me.",
+"A life without orders... I wonder how {n} finds it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Forgive me, {n}. I prayed for this.",
+"You asked {n} back, my liege. I never dared.",
+"I did my work without you, {n}. Only that."
+],
+"woman": [
+"With respect, {n}, you gave up too much.",
+"Stay near me today, {n}. I ask nothing else.",
+"I wanted to beg you to stay, {n}. I should have."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You were needed and you came, {n}. I respect that.",
+"With respect, let {n} sleep late this week.",
+"If you left anything unsettled there, {n}, I will help."
+],
+"woman": [
+"You owed us nothing, {n}, and still you came.",
+"Whatever has changed here, {n}, ask me.",
+"I rest easier with {n} among us again."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Please eat properly. I won't be there to ask.",
+"If you are in danger, send for me.",
+"Release me from my oath, my liege, and I will go."
+],
+"woman": [
+"Whom do I rise for tomorrow? Myself, I suppose.",
+"I never lied to you. I leave glad of that.",
+"See that our leader sleeps. Be firm about it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I had learnt to please myself. Be patient with me.",
+"Have you been sleeping, my liege? The truth, please.",
+"I never took back my oath."
+],
+"woman": [
+"Nobody gave me orders there. It troubled me at first.",
+"I left a good life for this. Please remember it.",
+"Even there, I woke listening for your call."
+]
 }
 },
 "own": {

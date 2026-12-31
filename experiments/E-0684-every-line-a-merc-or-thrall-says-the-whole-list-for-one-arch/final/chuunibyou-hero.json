@@ -3596,6 +3596,78 @@
 "Infinite Courage, rise! Come on. Rise. Please.",
 "Is this when the hero turns up? Then here I am!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Twin Comet Strike needs two people. Come back, {n}!",
+"A hero doesn't cry! {n} would've believed me.",
+"I saved {n} the best seat again."
+],
+"woman": [
+"Shadow Step! {n} always pretended they couldn't see me.",
+"Guard my secret weakness out there, {n}! It's moths.",
+"World first, {n}! Then I'm moving in with you!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I salute you, {n}! Was it this hand?",
+"Should {n} need rescuing, I'll run there! I'll need a map.",
+"{n} ducked so well for my Whirlwind Kick."
+],
+"woman": [
+"I swore to protect {n}! Does that still count from here?",
+"Go forth, {n}! Eat breakfast!",
+"I never showed {n} my final form."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Back to back again, {n}! I've had nobody behind me.",
+"I sensed your return, {n}! All right, I hoped.",
+"Twin Comet Strike, {n}! You do remember your half?"
+],
+"woman": [
+"Radiant Embrace! Don't you dare dodge it, {n}!",
+"Eternal Oath Seal! Little finger, {n}. Promise you'll stay.",
+"I've new poses since you left, {n}! Only you may see me wobble."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I foresaw your return, {n}! I even wrote it down.",
+"{n}! Our duel isn't over! Unpack first, though.",
+"You came back like a true hero, {n}! I'm taking notes."
+],
+"woman": [
+"{n} is back! Form up! I'm still in the middle!",
+"Did they sing about us out there, {n}? About me?",
+"Fear nothing, {n}! I'll show you where the spoons are now."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Don't weep for me, my friends! Well, a little.",
+"If evil comes, shout for me! Shout really loudly.",
+"I leave you my secret scrolls! They're under the bed."
+],
+"woman": [
+"A new legend begins! Did I pack a lunch?",
+"I was a hero here, wasn't I? Just say yes.",
+"Guard this fort with your lives! And water my plant!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I did my poses out there. Nobody knew what they were.",
+"Hero's Return! I rehearsed that all the way here.",
+"You called for a hero! You did mean me?"
+],
+"woman": [
+"Out there I had to whisper my attacks. Moonlight Fang!",
+"I've come back to protect you all! Sorry, who are you?",
+"Thunder Lily Strike! Is that still mine, or did somebody take it?"
+]
 }
 },
 "own": {

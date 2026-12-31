@@ -3296,6 +3296,54 @@
 "Bad. How bad? Is it...big?",
 "Bad news. It stings...slowly."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} left. It reaches me...slowly.",
+"My feet went...after {n}. They turned back.",
+"Say it...again. {n} re...tired?"
+],
+"woman": [
+"Tell {n}...I'm still in here.",
+"My mouth says...fine. {n} left. Not fine.",
+"Wet...face. Is it for {n}?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} left. No voice...told them to?",
+"My hand waves...late. Good...bye, {n}.",
+"{n} was...kind. I keep that."
+],
+"woman": [
+"If {n} writes...read it slowly. Please.",
+"New work...for {n}. Hands learn. Hands learn.",
+"Be well...{n}. Be well."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Am I awake...{n}? You're back.",
+"Stay near...{n}. The fog is thinner.",
+"{n} is back. My mouth...knew first."
+],
+"woman": [
+"Something jumped...inside. {n} is back.",
+"Keep talking...{n}. I'm coming up. Slowly.",
+"I dreamed this...{n}. You came home."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"It said come...{n}? You came. Like me.",
+"Does your old home...hum, {n}? Here hums.",
+"Good. {n} is...back. Good."
+],
+"woman": [
+"My face smiles...always. This one's yours, {n}.",
+"Were you gone...long, {n}? Days melt.",
+"{n} again. The one asleep...knows that step."
+]
 }
 },
 "own": {

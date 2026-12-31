@@ -3596,6 +3596,78 @@
 "Will it get...worse?",
 "...I'll be brave about it. Tomorrow."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"...I had so much left to say to {n}.",
+"...The grey horse misses {n} too.",
+"{n} spoke up for me. Always."
+],
+"woman": [
+"...With {n}, I was never the quiet one.",
+"I whispered goodbye. Did {n} hear it?",
+"...No {n} today."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I waved to {n}. Quite a big wave.",
+"Did {n} know I liked them?",
+"...{n} was gentle with the horses."
+],
+"woman": [
+"I'd nearly started talking to {n}.",
+"...Good for {n}. I clapped. Softly.",
+"{n} always waited for my answer."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Can we go somewhere quiet, {n}? Just us.",
+"The mare heard all about you, {n}.",
+"...Not here, {n}. I'll cry."
+],
+"woman": [
+"...{n}'s back. I ran. Everyone saw.",
+"...It's you, {n}. Really you.",
+"{n}, can I start talking? I mightn't stop."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I meant to write, {n}. ...I got shy.",
+"The horses remember you, {n}. I asked them.",
+"...Is it strange, being back, {n}?"
+],
+"woman": [
+"...This time I'll say good morning, {n}.",
+"Too many greetings, {n}? The stable's quiet.",
+"Do you remember me, {n}? I hardly spoke."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"...Thank you for always waiting for my words.",
+"I'll write. I'm braver on paper.",
+"...Well. I'm going."
+],
+"woman": [
+"I left you a letter. Read it alone.",
+"...Everyone's looking. Goodbye.",
+"Talk to the horses for me. They're used to it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"The grey horse still knows me. I checked.",
+"...Is my corner taken?",
+"...I talked to you, back there. Out loud."
+],
+"woman": [
+"...I'm shy again. Sorry.",
+"Do I say hello to everyone? One by one?",
+"...Can I sit with you? Just this week."
+]
 }
 },
 "own": {

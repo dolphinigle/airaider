@@ -3296,6 +3296,54 @@
 "I am sorry. I did not expect to be, but I am.",
 "You were steady the day you beat me. Be steady now."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} left with honour. I would want nothing less for them.",
+"I promised myself not to weep for {n}. I am trying.",
+"Should {n} write, read it to me. I ask only that."
+],
+"woman": [
+"{n} would want me standing straight. So I stand.",
+"{n} owes this fort nothing now. I am proud of them.",
+"Whoever meets {n} out there, be worthy of them."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} did all they swore to do. I honour that.",
+"{n} spoke to me as an equal. Few do.",
+"A fair comrade, {n}. I wish them well."
+],
+"woman": [
+"I came here a captive. Still, I am sorry {n} left.",
+"May people deal fairly with {n} out there.",
+"I never thanked {n} properly. That sits badly with me."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"My cell feels less narrow, now {n} is back.",
+"Ask more of me today. {n} is back and I am strong.",
+"Talk all evening, {n}. I have had enough silence."
+],
+"woman": [
+"I never asked for {n} back. I only hoped.",
+"One oath I broke, {n}. I swore not to miss you.",
+"They call me cold. Let them see me welcome {n} back."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You were called and you came, {n}. That is honourable.",
+"If you have things to carry, {n}, I am here.",
+"I stand easier with {n} here again."
+],
+"woman": [
+"{n}, I still owe you a favour. Name it.",
+"Was your word good enough for them out there, {n}?",
+"Your place stood empty, {n}. I did not like it."
+]
 }
 },
 "own": {

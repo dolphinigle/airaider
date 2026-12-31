@@ -3596,6 +3596,78 @@
 "Who did this? No. Don't tell me.",
 "Stay back a bit. I'm angry for us."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} is safe from me now. Good.",
+"I never hurt {n}. Did I?",
+"Who brings me back now, without {n}?"
+],
+"woman": [
+"I remember every day with {n}. Every one.",
+"{n} got out whole. I'm holding on to that.",
+"I want to roar. I miss {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Did I ever say sorry to {n}?",
+"{n} wasn't scared of me. I liked that.",
+"No more blood for {n}. Good."
+],
+"woman": [
+"{n} can sleep without my shouting now.",
+"I probably owe {n} for some bruises.",
+"Lucky {n}. I'd not know how to leave."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}? Really you? Say something.",
+"Never put {n} within my reach.",
+"My hands quit shaking. {n}'s home."
+],
+"woman": [
+"Hold my hands, {n}. Tight.",
+"You came back near me, {n}? Knowing me?",
+"{n}'s back. This, I'll remember."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Still not afraid of me, {n}?",
+"Good, {n}. You know to keep clear.",
+"Warn the new ones about me, {n}."
+],
+"woman": [
+"I'm no better, {n}. Mind yourself.",
+"{n}'s back. One who doesn't stare at me.",
+"If I ever hit you, {n}, I'm sorry."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"What if it comes with me?",
+"Whoever I hurt here, I'm sorry.",
+"You took me in. Knowing what I am."
+],
+"woman": [
+"Remember my fights for me. I can't.",
+"I want one whole year I'll remember.",
+"Nobody there knows what I do. Good."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Did you want me back? Or it?",
+"Who's new here? They need warning about me.",
+"I slept whole nights, away from here."
+],
+"woman": [
+"Don't crowd me. I've only just come back.",
+"Out there, I remembered every single day.",
+"One day back, and I'm itching again."
+]
 }
 },
 "own": {

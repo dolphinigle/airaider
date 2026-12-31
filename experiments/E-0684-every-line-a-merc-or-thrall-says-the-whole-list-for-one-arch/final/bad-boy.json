@@ -2098,6 +2098,48 @@
 "I've run from worse. I'm not running now.",
 "That stung. Keep it quiet, I've a reputation."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Ask about {n} and I'll only start flirting.",
+"I should've hidden {n}'s boots.",
+"{n} never fell for the grin. I miss that."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} went honest on me. Shame.",
+"Who'll cover for me now? {n} was good at it.",
+"I'll break in at {n}'s new place. Just to visit."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You came back, {n}. Mine usually don't.",
+"I behaved while you were gone, {n}. Awful.",
+"Next time you leave, {n}, steal me too."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Back for more trouble, {n}? Good.",
+"You got away clean, {n}. What went wrong?",
+"Anyone who bothers {n} this week answers to me."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Nobody's chasing me out this time. Feels odd.",
+"Don't cry, gorgeous. You'll start me off.",
+"Who'll you scold now? I'll miss that."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I went honest for a while. Nearly suited me.",
+"Go on, scold me. Then I'll feel at home.",
+"I gave up a good thing for you. Don't gloat."
+]
 }
 },
 "own": {

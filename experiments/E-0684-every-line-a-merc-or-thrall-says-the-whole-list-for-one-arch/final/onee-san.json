@@ -2098,6 +2098,48 @@
 "I'll worry about it. You go and eat something.",
 "My, what a gloomy page. Who needs a hug first?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"woman": [
+"Only {n} ever knew when I was pretending to be calm.",
+"{n} had better write to me first.",
+"Sit with me, sweetie. I'm no good at missing {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"woman": [
+"Sad about {n}, sweetie? My shoulder is free.",
+"My, {n} has really gone and grown up on me.",
+"I do hope {n} remembers to eat properly."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"woman": [
+"Hold my hand, {n}. I'm not as calm as I look.",
+"Come here. Bringing {n} back deserves a very long pat.",
+"{n}, you're not leaving my side tonight."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"woman": [
+"Be gentle with {n} this week. Only I may tease them.",
+"My, my. {n} couldn't stay away from me after all.",
+"If you feel lost here again, {n}, come and find me."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"woman": [
+"No crying, now. Come here, one last pat on the head.",
+"I was always the reliable girl. Now somebody may spoil me.",
+"Be good while I'm gone, sweetie. I'll know if you aren't."
+]
+},
+"retire/I'm back from retirement": {
+"woman": [
+"Did you miss me? Say it slowly.",
+"I gave up a whole life for you. Spoil me.",
+"Retirement was lovely, but I kept wondering who'd got hurt, sweetie."
+]
 }
 },
 "own": {

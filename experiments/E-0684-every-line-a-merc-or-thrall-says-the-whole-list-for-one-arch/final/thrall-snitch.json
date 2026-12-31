@@ -3296,6 +3296,54 @@
 "Someone knew before you did. Ask the nervous one.",
 "I'm sorry. I'd have warned you, but they've stopped telling me things."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I never told on {n}. Not once. Ask the guards.",
+"Who do I whisper to now, with {n} gone?",
+"The far cell laughed about {n} leaving. Remember that."
+],
+"woman": [
+"Two of them heard me crying over {n}. They told everyone.",
+"If {n} writes, tell me. I'll tell you what the guards say.",
+"Nobody saves me a place, now {n}'s left."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} always heard me out. The night guard just walks off.",
+"Two of them want {n}'s old bed. Shall I say which?",
+"Pity about {n}. The cook doesn't think so."
+],
+"woman": [
+"I liked {n}. Don't tell the cells, they'd use it.",
+"{n} warned me when the cells were angry. Will you, now?",
+"Good for {n}. The one by the door only sulked."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Come here, quick. I've saved you everything they said.",
+"You asked {n} back. I'll find out anything you want for that.",
+"The guard bet against you, {n}. I never did."
+],
+"woman": [
+"{n}'s back, and the whole row is jealous of me. Good.",
+"You're back, {n}! Don't believe what they say about me.",
+"I was so lonely, {n}. That's their fault, all of them."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Good to see you, {n}. Careful, the cook's been moaning about you.",
+"{n}, what have the guards told you since you got back?",
+"Somebody's been at your old bunk, {n}. I know who."
+],
+"woman": [
+"I stuck up for you, {n}. The one opposite me didn't.",
+"Nice having {n} back. Two of them don't agree, you know.",
+"You missed plenty, {n}. Bring a blanket and I'll tell you."
+]
 }
 },
 "own": {

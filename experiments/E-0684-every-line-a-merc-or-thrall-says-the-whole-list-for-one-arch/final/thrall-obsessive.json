@@ -3296,6 +3296,54 @@
 "Is this why you were so quiet with me?",
 "You're still here. Then I can bear it."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"When is {n} coming back? Tell me the day.",
+"Who gets {n}'s evenings now? I want a name.",
+"Has {n} asked about me yet?"
+],
+"woman": [
+"I've counted the hours since {n} left. I can't stop.",
+"You'd still come to me, wouldn't you? {n} can't now.",
+"They all say I cling. {n} never did, and now {n}'s retired."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"You won't retire too, will you? Not like {n}?",
+"Will you go and see {n}? How long for?",
+"I liked {n}. They never took you away from me."
+],
+"woman": [
+"{n} used to tell me where you were. Who will now?",
+"Are you sad about {n}? Would you be, about me?",
+"{n} was nice to me. Not like you are, though."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Did you think of me, {n}? At night too?",
+"You're not leaving again, {n}. Say it.",
+"Who did you talk to out there, {n}? Did you like them?"
+],
+"woman": [
+"Talk to me, {n}. I was starting to lose your voice.",
+"They all want {n} now. I was first.",
+"I told the wall you'd come back, {n}. Each night."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You asked {n} to come back. What did you say, exactly?",
+"{n}'s back. That's nice. You still have time for me?",
+"Did the leader write to you, {n}? Often?"
+],
+"woman": [
+"Hello, {n}. Tell the leader I've been good.",
+"Better you than somebody new, {n}. The leader likes new ones.",
+"Greet {n}, then come to me."
+]
 }
 },
 "own": {

@@ -3296,6 +3296,54 @@
 "Am I meant to be sorry for you?",
 "I didn't smile. I wanted to."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Don't you say {n}'s name to me.",
+"You had {n} all day. I got scraps.",
+"Print this. {n} was worth ten of you."
+],
+"woman": [
+"Now {n} as well. What's left to lose?",
+"I'm not angry with {n}. Only with you.",
+"I counted on {n}. Stupid of me."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never looked down at me. You do.",
+"I suppose I get {n}'s chores now.",
+"Damn it, {n}. Now it's just this lot."
+],
+"woman": [
+"I keep a list. {n} was never on it.",
+"You'll miss {n}. Good.",
+"Of all of you, why did {n} have to go?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You want thanks for {n}? Keep waiting.",
+"Who wronged you out there, {n}? Tell me.",
+"If {n} gets hurt now, I'm blaming you."
+],
+"woman": [
+"I hate this place less with you here, {n}.",
+"{n}'s back. Fine. You did one thing right.",
+"You want {n} for jobs. I just want {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}. Good. Somebody I can stand.",
+"They'll work you to the bone again, {n}.",
+"You ask {n} nicely. Me, you order."
+],
+"woman": [
+"So {n} missed this lot? I wouldn't.",
+"Did you tell anyone how I live, {n}?",
+"Sit down, {n}. I've new grudges to tell you."
+]
 }
 },
 "own": {

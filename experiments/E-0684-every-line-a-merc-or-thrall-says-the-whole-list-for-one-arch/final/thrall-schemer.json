@@ -3296,6 +3296,54 @@
 "Does this change anything for us in the cells?",
 "I'm still here, leader. What do you need?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I counted on {n} every day. Who's left?",
+"Which day do letters come? I'd gladly fetch {n}'s.",
+"{n} told me everything. Will you, now?"
+],
+"woman": [
+"I never wanted anything from {n}. Strange, isn't it?",
+"I miss {n}. Does it show?",
+"You'd tell me if {n} wrote to you, wouldn't you?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Good for {n}. Did they hand in their keys?",
+"{n} always wished me good morning. Who will now?",
+"I owed {n} a favour. May I still return it?"
+],
+"woman": [
+"I'd just learned {n}'s footsteps. What a pity.",
+"I could clear out {n}'s things. Shall I start today?",
+"When you write to {n}, would you add my regards?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I remembered everything for you, {n}. Where shall I start?",
+"{n}, you're back. Are you staying this time?",
+"You brought {n} back. What can I do for you?"
+],
+"woman": [
+"Just talk, {n}. I won't ask a single question.",
+"Where have they put you, {n}? Is it near me?",
+"I'd know your step anywhere, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Good to see you, {n}. What did they promise you?",
+"How are the roads these days, {n}?",
+"{n}'s back? I'll have to count again."
+],
+"woman": [
+"Welcome back, {n}. Do you still sleep soundly?",
+"{n} came back when you asked. Does everyone?",
+"You were always decent to me, {n}. Is that still so?"
+]
 }
 },
 "own": {

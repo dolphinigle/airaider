@@ -3596,6 +3596,78 @@
 "Who needs talking round? Send me.",
 "No blaming anybody until we've heard it all. Agreed?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I'd have paid double to keep {n} here.",
+"Old enemies will ask after {n}. What do I say?",
+"I never could bargain with {n}. I just gave in."
+],
+"woman": [
+"{n} finished properly. I'm proud, and I'm miserable.",
+"I should've told {n} they came before any contract.",
+"I can haggle over anything. Not over losing {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I'd sign up beside {n} again any day.",
+"If {n} needs a good word, send people to me.",
+"Does {n} know we'd help them, no charge?"
+],
+"woman": [
+"{n} saw the contract out. That's how it's done.",
+"Half our old enemies would shake {n}'s hand.",
+"Pity. {n} was easy to work with."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"No terms between us, {n}. Just come here.",
+"Did they deal honestly with you out there, {n}?",
+"I'd have matched any offer to get you back, {n}."
+],
+"woman": [
+"How long did you sign for, {n}? Say it's long.",
+"Don't ask me to haggle today. {n}'s home.",
+"You owe me a long evening, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Same arrangement, {n}? You watch my back, I watch yours.",
+"Let's shake on it, {n}. We're colleagues again.",
+"{n} knows the work. That saves us all trouble."
+],
+"woman": [
+"Did you get it all in writing, {n}?",
+"Did you leave your other job on good terms, {n}?",
+"{n}, I'll tell you which enemies we drink with now."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My brother wanted a hero. I just finished my jobs.",
+"Anyone I ever fought is welcome to visit me.",
+"Please cross my name off the roll yourself."
+],
+"woman": [
+"You always dealt straight with me. Thank you.",
+"Do I owe anybody a coin? Speak up before I go.",
+"This was only meant to be business. I'll miss you."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Which of our old enemies are friends now?",
+"New contract, same signature. Bear with me a while.",
+"Go through the house rules again. I'll keep them."
+],
+"woman": [
+"It was a decent offer. I still lost sleep over it.",
+"Don't go easy on me. I signed for full work.",
+"Is my handshake still good here?"
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "I've had worse winters, with less company.",
 "Don't sit up by yourself over it."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I work alone. {n} didn't count.",
+"How far is {n}'s place, on foot?",
+"{n} knew when to say nothing."
+],
+"woman": [
+"I told {n} I'd manage. I lied.",
+"Only {n} could sit that close to me.",
+"Send me somewhere far. {n}'s retired."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never asked where I'd been.",
+"I never thanked {n}. Should have.",
+"{n} could keep up. Few can."
+],
+"woman": [
+"{n} went their own way. I respect that.",
+"I might pass by {n}'s. Won't stay long.",
+"Who'll let me scout ahead? {n} did."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I nearly came after you, {n}.",
+"Walk with me, {n}. Not behind. Beside.",
+"I'm on your next job, {n}. Don't argue."
+],
+"woman": [
+"I hated the quiet, {n}. Me.",
+"Find someone else tonight. {n}'s back.",
+"I didn't manage, {n}. Tell nobody."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Back, {n}? I'd have stayed gone.",
+"Need somewhere quiet, {n}? I know a spot.",
+"You can scout with me, {n}. Sometimes."
+],
+"woman": [
+"They'll all crowd you, {n}. I won't.",
+"Share my fire, {n}. Just tonight.",
+"Did you miss this lot, {n}? Honestly?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm retiring. Don't wait up.",
+"Who gets my corner? Pick someone decent.",
+"Don't thank me. I'm off."
+],
+"woman": [
+"I meant to go without telling anyone.",
+"You let me be. I'm grateful.",
+"Nobody follow me. I mean it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I managed out there. Mostly.",
+"No fuss. I'm back, that's all.",
+"Some nights I looked for your fire."
+],
+"woman": [
+"You asked. I'd half packed already.",
+"I'd begun talking to the crows out there.",
+"If I wander off tonight, I'll come back."
+]
 }
 },
 "own": {

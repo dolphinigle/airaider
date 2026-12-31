@@ -3596,6 +3596,78 @@
 "Thank you for not hiding it from us, leader.",
 "Give me the hardest duty this week. I insist."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"My promises to {n} still stand. Every one.",
+"I owe {n} more than I ever said.",
+"Speak well of {n}, or answer to me."
+],
+"woman": [
+"{n} always trusted my word. I'll miss that.",
+"I'm bound to be glad for {n}. I'm trying.",
+"Grant me leave to visit {n}. I'll return, I swear."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never broke their word to me.",
+"Did {n} leave any debts here? I'll settle them.",
+"Whoever hires {n} is getting somebody honourable."
+],
+"woman": [
+"A handshake was enough between {n} and me.",
+"I'd vouch for {n} anywhere.",
+"{n} is released from duty. I can't imagine it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"What did you give up, {n}? I'll make amends.",
+"I missed you, {n}. I'd sworn not to write it.",
+"Ask something of me, {n}. Anything."
+],
+"woman": [
+"I won't make you swear to stay, {n}. I'd like to.",
+"Stand beside me again, {n}. I ask it formally.",
+"{n} is under my protection."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"What were you promised, {n}? I'll see you get it.",
+"{n} had every right to refuse. I respect this.",
+"Your hand, {n}. Let's do this properly."
+],
+"woman": [
+"Whatever I owed you, {n}, I still owe.",
+"Did you leave anything unfinished there, {n}? I'd help.",
+"I'd trust {n} with my word and my back."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My debts are paid. I checked twice.",
+"Release me properly. I need to hear the words.",
+"It was an honour to be held to my word."
+],
+"woman": [
+"Am I truly free to go? It feels wrong.",
+"Strike my name out yourself. I can't.",
+"I said I'd leave today. So I must."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Do my old vows stand, or do I swear anew?",
+"I gave proper notice there. It still troubles me.",
+"You asked. I couldn't honourably say no."
+],
+"woman": [
+"I was my own master there. I wasn't good at it.",
+"I've signed again. My hand wasn't steady.",
+"Does my word still count here?"
+]
 }
 },
 "own": {

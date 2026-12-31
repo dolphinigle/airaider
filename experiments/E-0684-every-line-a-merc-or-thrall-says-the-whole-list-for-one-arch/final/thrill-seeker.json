@@ -3596,6 +3596,78 @@
 "Tell me the worst bit. I won't shut my eyes.",
 "We've landed badly. Up we get, all of us."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I only trusted {n} with my rope.",
+"{n} left, and my stomach dropped. Not the good way.",
+"I'm climbing something tall tonight. I miss {n}."
+],
+"woman": [
+"Somebody dare me, quick! I keep thinking about {n}.",
+"{n} always knew which roof to find me on.",
+"I watched {n} leave from the highest ledge."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired? On purpose?",
+"I still owe {n} a race along the wall.",
+"A whole new life! {n}'s braver than me."
+],
+"woman": [
+"Let's visit {n}! I know a terrible shortcut.",
+"Can you see {n}'s new home from the tower roof?",
+"I wanted one more storm with {n}."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Nothing scared me like you leaving, {n}.",
+"{n}! Quick, up the tower, tell me everything!",
+"My heart's pounding, {n}, and I'm only standing here."
+],
+"woman": [
+"I took sillier risks without you, {n}. Sorry.",
+"I've found a ledge just for us two, {n}.",
+"Stay close, {n}. I'll even keep off the roof."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did you miss nearly dying, {n}?",
+"I've found a worse way up the tower, {n}.",
+"Good, {n}'s back. Somebody who'll hold the ladder."
+],
+"woman": [
+"Next bad cliff, {n}, you're with me.",
+"Coming back takes nerve, {n}. I like that.",
+"{n}, come and help me see what's down the well!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm leaving, and my knees are shaking. Lovely!",
+"Men like me don't often live to retire. Look!",
+"Please don't mend the wobbly steps. I loved those."
+],
+"woman": [
+"Can I leave over the wall?",
+"No idea what happens to me next. Isn't that wonderful?",
+"I never saw what's under the cellar. Go and look!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Is the tower still slippery?",
+"I slept too well out there. It worried me.",
+"I gave up a whole life. My legs are trembling."
+],
+"woman": [
+"Nobody out there dared me to do anything.",
+"They all said I'd settle down. I did try!",
+"I used to know every loose tile here."
+]
 }
 },
 "own": {

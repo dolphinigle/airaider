@@ -3296,6 +3296,54 @@
 "Come and get warm. It's worse when you're cold.",
 "I had bad news alone before. This is easier."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Why would {n} go? We're so snug here.",
+"Nobody says goodnight to me like {n} did.",
+"I always sleep well here. Not since {n} left."
+],
+"woman": [
+"Has {n} got enough blankets there?",
+"I had all I wanted here. Then {n} left.",
+"I'd have given {n} my bread to stay."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} had a good bed here. Why leave it?",
+"Shall I air {n}'s blanket for the next one?",
+"{n} could've stayed here forever. Did nobody tell them?"
+],
+"woman": [
+"{n} went out the gate? On purpose?",
+"It's hard out there. {n} is braver than me.",
+"I'll think of {n} when the porridge comes round."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You're back, {n}. Now I've got everything.",
+"I ate, {n}, but nothing tasted of much.",
+"Did they feed you enough, {n}? Tell me honestly."
+],
+"woman": [
+"Have half my bread, {n}. Go on.",
+"I listened for your step every night, {n}.",
+"See, {n}? It's nicest here, with us."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Take my blanket tonight, {n}. I'm warm enough.",
+"It feels full again with {n} here.",
+"Nobody feeds you like our cook, do they, {n}?"
+],
+"woman": [
+"Did you sleep badly out there, {n}?",
+"Stay put now, {n}. We've got it good.",
+"I did worry about you, {n}, outside these walls."
+]
 }
 },
 "own": {

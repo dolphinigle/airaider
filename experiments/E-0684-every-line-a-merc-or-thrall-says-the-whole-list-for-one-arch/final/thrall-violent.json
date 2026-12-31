@@ -3296,6 +3296,54 @@
 "Put me to work. Heavy work. Now.",
 "Grr... Keep away from me tonight."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Anyone hurts {n} out there, I'll kill them.",
+"No {n} to hold me back now. Run.",
+"Read me that bit about {n}. Now."
+],
+"woman": [
+"{n} left. My fists won't open.",
+"{n} was never scared of me. You all are.",
+"Good for {n}. Now get away from me."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I never wanted to hit {n}. That's rare.",
+"Nobody cheat {n} out there. I'll find you.",
+"{n} could take a shove. You lot can't."
+],
+"woman": [
+"{n} came right up to my bars. Nobody else does.",
+"Who said {n} could go?",
+"{n} never flinched. I'll miss that."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Move, all of you. I want {n}.",
+"Anyone wakes {n} tonight, I'll hurt them.",
+"I punched walls, {n}. It didn't help."
+],
+"woman": [
+"{n}'s back. I don't want to hit anyone.",
+"Leave again, {n}, and I'll smash this place.",
+"Who was bad to you out there, {n}?"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did anybody out there need hitting, {n}?",
+"Don't crowd {n}. Back off, all of you.",
+"They went soft without you, {n}."
+],
+"woman": [
+"Shove me, {n}. Go on. Hard.",
+"{n} can come near. The rest of you, don't.",
+"Send me out with {n} again. I'll hit harder."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "Don't promise it'll be fine. You don't know that.",
 "How bad is it? Give me all of it."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I cried when {n} left. I don't know why.",
+"Don't say {n} is here in spirit. They aren't.",
+"Nobody argues with me properly now {n} has retired."
+],
+"woman": [
+"Who'll stop me when I'm rude? {n} did that.",
+"I'm jealous of whoever eats with {n} now.",
+"I'll visit {n}. I won't wait to be asked."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never sulked when I was honest. I'll miss that.",
+"Don't give me {n}'s work. I've got enough.",
+"Good for {n}. I'd be bored in a week."
+],
+"woman": [
+"Can {n} even do that new job? I'm not sure.",
+"I'm a bit sad about {n}. It'll pass.",
+"I'd have {n} back tomorrow."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, I'm happy. This is my happy face.",
+"Did you come back for me, {n}? Be honest.",
+"I'm bad at hugs, {n}. I want one anyway."
+],
+"woman": [
+"Your letters were too short, {n}. I wanted more.",
+"Why am I crying? {n} is back. That's good.",
+"I was angry that you left, {n}. I've finished now."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You'll be rusty, {n}. Train with me tomorrow.",
+"Pay {n} properly. They gave up a lot.",
+"I'm glad it's {n}. I'd have minded some others."
+],
+"woman": [
+"I said you'd never come back, {n}. I was wrong.",
+"Were you any good at the other job, {n}?",
+"If you regret it, {n}, say so early."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm scared of this. I'm going anyway.",
+"No speeches. Shake my hand.",
+"You led us well. I'd have said if you hadn't."
+],
+"woman": [
+"I meant every rude thing. The kind ones too.",
+"Somebody else must say when your plans are bad now.",
+"I'll write. It'll be short."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I gave up my home for this. Use me well.",
+"I said yes too fast. Now I'm nervous.",
+"Who's new? Say your name and what you do."
+],
+"woman": [
+"Yes, I'm back. No, I didn't fail out there.",
+"You asked, so I came. Was it urgent?",
+"Some mornings I'll wish I'd stayed there. I'll still work."
+]
 }
 },
 "own": {

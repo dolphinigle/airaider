@@ -3596,6 +3596,78 @@
 "Meals at the usual time, even today.",
 "Tell everybody at the same time. That's only right."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Must I strike {n} off the roster myself?",
+"{n} left properly, everything signed. It still hurts.",
+"I'm saving {n}'s seat. That's against regulations, I know."
+],
+"woman": [
+"Who double-checks my lists now? {n} always did.",
+"Leave {n}'s name on the watch list. Just tonight.",
+"I've written to {n}. Four pages, dated and numbered."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Nothing skipped. {n} retired properly.",
+"Has {n} handed in their key? Somebody should check.",
+"I'd like to retire as {n} did, by the regulations."
+],
+"woman": [
+"Who takes {n}'s watch? The list has a gap.",
+"{n} never teased me for counting twice.",
+"Letters for {n} go in the post book first."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Is it signed, {n}? Then you're really staying?",
+"I never struck your name off, {n}. I should have.",
+"Share my watch, {n}. I've already filled in the form."
+],
+"woman": [
+"You're on the roster again, {n}. I've read it twice.",
+"I did every checklist alone, {n}. I hated it.",
+"Supper with me, {n}. It's on my schedule."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Sign in, {n}. Then it's official.",
+"Does {n} count as a newcomer? The regulations don't say.",
+"{n}, let's go through the fire drill again. Every step."
+],
+"woman": [
+"I'll start you a fresh page in the register, {n}.",
+"I'm glad, {n}. You read notices to the end.",
+"Stand your first watch with me, {n}. We'll do it properly."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Key returned, name signed out. I may go now.",
+"I've left you a checklist. Don't skip step four.",
+"I kept every regulation here. I'm proud of that."
+],
+"woman": [
+"Permission to leave? I'd like to hear it said.",
+"Cross my name out neatly. Use a ruler.",
+"I'm no longer on duty. May I still salute?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Do I sign as new, or as returning?",
+"I gave proper notice there. It was hard to sign.",
+"Any new notices? I'll read them all tonight."
+],
+"woman": [
+"Test me on the regulations. I may be rusty.",
+"I held morning inspection out there too. Just me.",
+"Show me the watch list. I need to see my name."
+]
 }
 },
 "own": {

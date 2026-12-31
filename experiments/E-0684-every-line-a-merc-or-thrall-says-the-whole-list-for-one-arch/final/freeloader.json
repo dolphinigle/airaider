@@ -3596,6 +3596,78 @@
 "Oh no. Should I start paying for things?",
 "If we need beds, I know people. Lots of people."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n}'s gone, and never once asked for the money back.",
+"Lend me some paper. I'm writing to {n} tonight.",
+"I'd have paid {n} to stay. Really paid."
+],
+"woman": [
+"Does {n}'s new place have room for a guest?",
+"When {n} visits, I'm paying. Hold me to it.",
+"{n} moved out. I'm keeping the pillow I borrowed."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired? But I owe them for three lunches!",
+"Good for {n}! When's the housewarming?",
+"Is {n}'s bed taken? Mine's got a lump."
+],
+"woman": [
+"{n} retired, and we're even. Roughly.",
+"Who'll lend me a comb, now {n}'s left?",
+"I meant to buy {n} a farewell cake. Truly."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You came back, {n}. Can I cry on you?",
+"Borrowing wasn't the same without you, {n}.",
+"Don't retire again, {n}. I did badly."
+],
+"woman": [
+"{n}'s back! What did you bring me?",
+"I bought you a welcome present, {n}. With money!",
+"Did you miss me asking, {n}?"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}'s back! Now, about that coin I owe you.",
+"Did they feed you well out there, {n}?",
+"You came back, {n}! I never got to visit."
+],
+"woman": [
+"Welcome back, {n}! Your treat?",
+"I'll show you round again, {n}. Kitchen first.",
+"You were asked and you came, {n}. I love that."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm off. Could somebody carry my bag to the gate?",
+"I never felt like a guest here. Thank you.",
+"What I owe, I'll send. I mean it this time."
+],
+"woman": [
+"One last sandwich for the road?",
+"Come and stay with me. Eat everything. I owe you.",
+"Is somebody going my way? With a cart?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked me for a favour! Nobody ever does.",
+"I paid for my own meals out there. Dreadful.",
+"Back again! Who'll lend me a towel?"
+],
+"woman": [
+"I'm back! What did I owe?",
+"Do you still remember how I like my eggs?",
+"I keep knocking before I come in. Me!"
+]
 }
 },
 "own": {

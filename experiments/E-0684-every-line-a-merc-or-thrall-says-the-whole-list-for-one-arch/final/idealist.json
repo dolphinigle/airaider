@@ -3596,6 +3596,78 @@
 "Don't look for somebody to blame. Look after each other.",
 "Give me a minute. Then we'll begin again."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Somewhere new has {n} now. Lucky, lucky people.",
+"We could invite {n} for midsummer. Couldn't we?",
+"I'm sad about {n}. It's a good sadness, I think."
+],
+"woman": [
+"{n} warned me about swindlers. Who will now?",
+"Strangers will be kind to {n}. They must be.",
+"{n} is happy. I'm trying to let that be enough."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I nearly had {n} believing in bandits.",
+"We could give {n}'s bed to someone who has none.",
+"{n} made a new start. So people can!"
+],
+"woman": [
+"{n} will do that new place good. I know it.",
+"{n} is just the first. Someday nobody will need mercenaries.",
+"With {n} out there, we've a friend somewhere new."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"They laughed at me for hoping, {n}. Look at you!",
+"Were people good to you, {n}?",
+"I never stopped telling people you'd come, {n}."
+],
+"woman": [
+"{n}, I've trusted some dreadful people without you.",
+"We could start that school now, {n}. You and me.",
+"With {n} here, I could forgive anyone anything."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Tell me one good thing about out there, {n}.",
+"See? Good people do come back. Hello, {n}!",
+"{n}, we could talk to the bandits together now!"
+],
+"woman": [
+"I've still got hopes, {n}. Want to hear them?",
+"Whoever has {n}'s old job now, I wish them well.",
+"We could mend so much with {n} here again."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Be gentle with the next bandit, for me.",
+"You were good people. I always said so.",
+"I came to mend the world. I'll carry on there."
+],
+"woman": [
+"If anyone knocks, let them in. Promise me.",
+"I'm off. Don't give up on peace.",
+"I'm frightened, and I'm hopeful. Goodbye, dear friends."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I gave my home to a stranger. They smiled so!",
+"Do we talk to bandits first yet? We could.",
+"My other job did some good. I'll miss it."
+],
+"woman": [
+"People out there were good to me. I knew it!",
+"I feel new here. Let's make friends again.",
+"I haven't mended the world yet. May I try here?"
+]
 }
 },
 "own": {

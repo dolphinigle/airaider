@@ -3596,6 +3596,78 @@
 "I'll go without supper, if that helps.",
 "Be as grumpy with me as you need, leader."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I grin through everything. Not through {n} leaving, though.",
+"Somebody scold me, quick. {n} always did.",
+"{n}'s hugs really hurt my ribs. I want one now."
+],
+"woman": [
+"So this is a bad pain. {n}'s gone.",
+"I'll show {n} all my scars when I visit.",
+"{n} worried whenever I smiled at a splinter."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never held back on me in practice. Such good manners.",
+"Can I have {n}'s worst chores now?",
+"A whole home to look after? Think of {n}'s blisters!"
+],
+"woman": [
+"Somebody tell me off. {n} was so good at it.",
+"{n} still owes me a thump. I can wait.",
+"{n} trod on my toes weekly. Who'll do it now?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Missing you was awful, {n}. Even I didn't enjoy it.",
+"I ran laps whenever I missed you, {n}. So many laps.",
+"Go on, {n}, ask me where it hurts."
+],
+"woman": [
+"Pinch me, {n}. Harder. You're really here!",
+"Nobody tuts at my scrapes like you, {n}.",
+"Tonight you'll hear about every single bump, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Do you still hit as hard, {n}?",
+"Back to the bruises, {n}? I'd have done the same.",
+"Put {n} and me on the roughest job going."
+],
+"woman": [
+"Wait till the blisters come back, {n}. That's the best part.",
+"I'll take your first cold night watch, {n}. Let me.",
+"Has {n} come back stricter? I do hope so."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Somebody thump my back. Hard. Then I'll go.",
+"This hurts more than I'd hoped. Goodbye.",
+"Who'll shout me out of bed now?"
+],
+"woman": [
+"I'm walking all the way, with stones in my boots.",
+"Tell me off one last time before I go.",
+"I'm taking a bruise with me. I hope it fades slowly."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Giving up my home stings. Let me enjoy it.",
+"Are the drills still cruel? I've been hoping.",
+"Nobody shouted at me out there. Not even on Mondays."
+],
+"woman": [
+"Scold me for leaving. Then I'll settle in.",
+"That old step got my toe again. It remembers me!",
+"I feel like a stranger. Hand me something heavy."
+]
 }
 },
 "own": {

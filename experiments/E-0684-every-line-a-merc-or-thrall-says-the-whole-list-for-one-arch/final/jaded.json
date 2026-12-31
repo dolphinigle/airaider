@@ -3596,6 +3596,78 @@
 "Oh, not again. I really did hope.",
 "Anybody want company? I'm not sleeping anyway."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always woke me for the good parts.",
+"They expect a shrug from me. Not over {n}.",
+"{n}, gone. That one I felt."
+],
+"woman": [
+"I've seen wonders. I'd rather see {n}.",
+"Same old walls. No {n} in them.",
+"I still save my complaints up for {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"So {n} really went. Most only talk about it.",
+"Who'll sigh along with me now? {n} did.",
+"{n} never promised me anything. I liked that."
+],
+"woman": [
+"Let {n} sleep late. Every single day.",
+"Farewells bore me. {n}'s didn't, quite.",
+"Somebody new will come. Won't be {n}."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}. Finally, something worth getting up for.",
+"Nothing surprises me, {n}. You just did.",
+"I'm wide awake, {n}. Look at me."
+],
+"woman": [
+"Same dull days, {n}. Share them with me.",
+"Put me on {n}'s jobs. All of them.",
+"I'd given up expecting things, {n}. Then you."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You got out, {n}. And you came back?",
+"The jobs are still mostly walking, {n}.",
+"Skip the grand speeches. Let {n} sit down."
+],
+"woman": [
+"{n} again. I don't mind, actually.",
+"Did you sleep better out there, {n}?",
+"If it gets dull, {n}, come find me."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"No speeches. I've heard them all.",
+"I kept meaning to leave. Now I am.",
+"You kept your word. That was new."
+],
+"woman": [
+"I'll still wake for the watch. Habit.",
+"I was never as bored as I looked.",
+"Somebody else do the sighing now."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"This gate again. I'd said goodbye to it.",
+"My feet still knew the way. Annoying.",
+"Which jobs are we calling easy these days?"
+],
+"woman": [
+"Everyone said I'd settle down. They always do.",
+"I had a life out there. Use me well.",
+"Have the rules changed? They never do."
+]
 }
 },
 "own": {

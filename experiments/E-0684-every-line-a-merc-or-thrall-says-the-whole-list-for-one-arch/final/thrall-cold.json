@@ -3296,6 +3296,54 @@
 "Do we eat less now?",
 "Somebody else can hold their hands."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Don't say {n}'s name. Not today.",
+"{n} left. I said too little.",
+"I want {n} here."
+],
+"woman": [
+"{n}'s gone. Leave me be.",
+"Is {n} safe? Just that.",
+"No sleep. Not since {n} left."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired. Good.",
+"{n} never pitied me.",
+"Every morning, {n} nodded. I nodded back."
+],
+"woman": [
+"{n} was fair to me.",
+"Writing to {n}? Say I'm well.",
+"I'm glad for {n}. That's all."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}. You're here. ...Good.",
+"My hands are shaking. {n}'s back.",
+"I counted the days, {n}. All of them."
+],
+"woman": [
+"Talk, {n}. I'll listen.",
+"{n}'s back. I slept.",
+"Come by tonight, {n}. Please."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You remember me, {n}?",
+"Back, {n}? Good.",
+"Same cell, {n}. Nod when you pass."
+],
+"woman": [
+"You came back, {n}. Why?",
+"I knew your step, {n}.",
+"{n}'s back. That one I trust."
+]
 }
 },
 "own": {

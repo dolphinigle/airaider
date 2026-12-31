@@ -2098,6 +2098,48 @@
 "I'd normally have packed by now. I'm staying, darling.",
 "Pour me something strong. Then we'll decide who pays for this."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"woman": [
+"I never lied to {n}. Who gets the truth now?",
+"All my secrets left with {n}. I'd trust nobody else.",
+"I could have made {n} stay. I was careful not to."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"woman": [
+"{n} never once fell for me. I respected that.",
+"So {n} simply walked away. I always had to run.",
+"{n} retired owing me a favour. I'll let it go."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"woman": [
+"Don't look yet, {n}. These tears are real.",
+"You brought {n} back to me. Now I owe you, darling.",
+"{n}'s back. You'll keep them safe, won't you? Just for me."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"woman": [
+"What did they promise you, {n}? I'd have asked double.",
+"{n}'s back. Good. That's one I needn't charm.",
+"Careful, {n}. I've learned new tricks since you retired."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"woman": [
+"Don't follow me, darling. Others have tried.",
+"Keep my secrets, and I'll keep all of yours.",
+"You never did ask whose side I was on."
+]
+},
+"retire/I'm back from retirement": {
+"woman": [
+"Does anyone here still trust me? Did they ever?",
+"Nobody out there knew what I was. I miss that.",
+"I kept my knife sharp, even in retirement. Silly, isn't it?"
+]
 }
 },
 "own": {

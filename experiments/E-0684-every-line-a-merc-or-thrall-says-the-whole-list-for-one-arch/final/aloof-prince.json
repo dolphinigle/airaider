@@ -2098,6 +2098,48 @@
 "Let us be calm about this. I am trying.",
 "Is anybody taking this badly? I would like to know."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Print that I wish {n} well. Leave out the rest.",
+"I told {n} things. I don't tell people things.",
+"The seat beside me was {n}'s. Leave it empty."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never stared at me. I was grateful.",
+"I only shook {n}'s hand. It seems too little now.",
+"{n} may use my name, if it opens any doors."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}. Forgive me, I've forgotten my manners.",
+"You may ask me how I've been, {n}. Only you.",
+"Walk with me, {n}. I've been too much alone."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I trust the journey back was tolerable, {n}.",
+"Too many questions, {n}? Sit with me. I ask none.",
+"I never thanked you properly before you left, {n}. Thank you."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"That will be all, everyone. Goodbye.",
+"I meant to know you all better. My apologies.",
+"Thank you, I'll carry my own bag. I've learnt how."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Have the rules changed since I left? I'd like a list.",
+"I left a life to come here. Don't ask about it.",
+"I've forgotten some of your names. That was wrong of me."
+]
 }
 },
 "own": {

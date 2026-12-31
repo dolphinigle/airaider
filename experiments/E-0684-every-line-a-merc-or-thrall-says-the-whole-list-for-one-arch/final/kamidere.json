@@ -3596,6 +3596,78 @@
 "Lean on me, leader. I do not bend.",
 "I am displeased with this week. Start another."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Even a god may miss {n}.",
+"No mortal is to take {n}'s seat.",
+"{n} alone could tell me I was wrong."
+],
+"woman": [
+"{n} never knelt. I never minded.",
+"Speak of {n} to me, mortal. Speak well.",
+"I blessed {n}'s new home. It will stand."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} served beside a god. Let them boast.",
+"{n} has my blessing. Few do.",
+"A god remembers good mortals. I'll remember {n}."
+],
+"woman": [
+"Fortune will follow {n}. I have ordered it.",
+"Whoever meets {n} next, be grateful.",
+"{n} left without my permission. I forgive it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I prayed, {n}. I, a god.",
+"Stay within my sight, {n}. That is law.",
+"Where {n} is sent, I go. It's decided."
+],
+"woman": [
+"Rejoice, mortals. {n} is home.",
+"Call me by my name, {n}. Only you may.",
+"A god waited for you, {n}. Never again."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n} returns. I approve.",
+"You gave up much, {n}. A god noticed.",
+"Walk behind me on the next job, {n}."
+],
+"woman": [
+"Let {n} rest first, mortals. I have spoken.",
+"Mortals seldom get me twice, {n}. Rejoice.",
+"I kept you in my favour, {n}. Be grateful."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Farewell, my faithful.",
+"Weep, mortals. You have my permission.",
+"A god does not look back. Once, perhaps."
+],
+"woman": [
+"I go. Keep believing in me.",
+"Should you be in danger, say my name.",
+"I was fond of you, mortals. Remember it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Your prayers reached me. I have returned.",
+"Out there, nobody bowed. It was strange.",
+"I gave up a life for you. Be worthy."
+],
+"woman": [
+"I have descended again.",
+"Some nights I'll think of there. Do not intrude.",
+"I lived as mortals do. It was instructive."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "Is there somebody I can plead with? Send me.",
 "Don't go quiet on me, my friend. Say anything."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I know nine ways to make {n} stay. None felt fair.",
+"Ask me about {n}, would you?",
+"My voice goes all wrong when I say {n}."
+],
+"woman": [
+"Six pages to {n}, and I still sound far too cheerful.",
+"Whoever meets {n} next, you're in luck, believe me.",
+"I'd trade every favour I'm owed for an evening with {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never believed my excuses. Lovely company.",
+"Whoever deals with {n} now, give them a fair price.",
+"Retiring was a fine idea of {n}'s. I wish it were mine."
+],
+"woman": [
+"{n} stood beside me and looked honest. That helped enormously.",
+"Let's send {n} a present. I'll get us a good price.",
+"I never had to charm {n}. That was restful."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, you're here. Look at that, I've run out of words.",
+"Whatever you said to {n}, teach me.",
+"I practised sounding calm about this, {n}. It isn't working."
+],
+"woman": [
+"Did you get good terms, {n}? I'd have asked for double.",
+"I had three good excuses ready to come and visit you, {n}.",
+"If you're homesick, {n}, please don't be polite about it."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}, my friend! What's your price for a good story?",
+"You look well, {n}. I'm not even flattering you.",
+"So the leader won you over, {n}. Which word did it?"
+],
+"woman": [
+"With you back, {n}, even my excuses will sound true.",
+"I praised you all this while, {n}. Please don't contradict me.",
+"Settle in slowly, {n}. I'll make your excuses."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"If trouble comes, ask it what it wants. Kindly.",
+"Be nice to the guards. They've been very good to me.",
+"Wave me off, my friends. I'd like to remember that."
+],
+"woman": [
+"I meant the compliments, you know. Every one.",
+"I've slipped out of many places. This one I'm sorry to leave.",
+"You always heard me out. Thank you."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'd planned to haggle. Then you asked so nicely.",
+"Are my old favours still good here?",
+"They'd all grown fond of me out there. Now I start over."
+],
+"woman": [
+"I've nearly persuaded myself this was wise. Give me a few days.",
+"The guard asked my name. Mine! We're on lovely terms now.",
+"I said some warm goodbyes to come here. I meant them."
+]
 }
 },
 "own": {

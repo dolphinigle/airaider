@@ -3596,6 +3596,78 @@
 "Don't soften it for me. What else happened?",
 "Look round. Who isn't surprised?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} was the one I never checked.",
+"Who talked {n} into it?",
+"Who watches my back now? Not {n}."
+],
+"woman": [
+"I only slept well with {n} nearby.",
+"{n}'s letters come to me unopened. Understood?",
+"Is anyone watching over {n} tonight?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} just retired? Nobody just retires.",
+"I'd nearly stopped suspecting {n}.",
+"{n} got out. Clever."
+],
+"woman": [
+"If {n} writes, check the handwriting.",
+"{n} believed me about the footsteps.",
+"Who gains from {n} leaving? Ask that."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Were you followed, {n}? Come here.",
+"They'll try to part us again, {n}.",
+"{n}. Finally. Talk quietly."
+],
+"woman": [
+"Who knows you're back, {n}? Too many.",
+"I've so much to whisper, {n}.",
+"You're back, {n}. Somebody believes me again."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Same {n}? Say something only you'd know.",
+"Anyone ask about me out there, {n}?",
+"Two of us watching again, {n}. Good."
+],
+"woman": [
+"{n}, things have changed. Trust nobody new.",
+"I never believed you'd really retired, {n}.",
+"Stand by me, {n}. Not them."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Nobody follow me. I'll know.",
+"You were all right. I looked into it.",
+"Don't wave. They'll see."
+],
+"woman": [
+"Who's so pleased I'm going?",
+"My letters won't be signed. You'll know.",
+"I trusted you. Nearly all of you."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who's had my bed since I left?",
+"You asked me back. What's really wrong?",
+"They found me there too."
+],
+"woman": [
+"I'd almost stopped looking behind me there.",
+"Don't announce me. I'm back.",
+"Nobody there knows where I went. Good."
+]
 }
 },
 "own": {

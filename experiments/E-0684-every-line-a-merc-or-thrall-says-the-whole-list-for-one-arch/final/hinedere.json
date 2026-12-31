@@ -3596,6 +3596,78 @@
 "Don't pretend to be brave. You do it so badly.",
 "What do we need? Be quick, I'm in a helpful mood."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Typical. The only tolerable one here was {n}, and they left.",
+"Being kind to me about {n}? What's your price?",
+"I despise everything alone now. {n} used to listen."
+],
+"woman": [
+"Whoever cheats {n} out there will answer to me.",
+"{n} never wanted anything from me. I still can't explain it.",
+"If that new home disappoints {n}, I'm going there myself."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I packed {n} some bandages. They'd never have thought of it.",
+"Hm. {n} was nearly competent. Now look who's left.",
+"Let {n} be happy. It's irritating, but they earned it."
+],
+"woman": [
+"You let {n} go, just like that? What's in it for you?",
+"I'll cover {n}'s share of the work. You'd only botch it.",
+"How tedious. Only {n} knew when I was being kind."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Hm. {n}. I'd stopped expecting good news.",
+"What did they promise you, {n}? I'll see you get it.",
+"Stay close, {n}. I've no patience left for the others."
+],
+"woman": [
+"Do you still think I'm nice, {n}? How stubborn of you.",
+"I was certain you'd forget me, {n}. I hate being wrong.",
+"If {n} regrets coming back, I'll blame you. Remember that."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Nobody returns here out of kindness, {n}. What's the real reason?",
+"Things have moved, {n}. Follow me before you embarrass yourself.",
+"Hm. {n} again. Our standards just rose a little."
+],
+"woman": [
+"I read all your letters, {n}. Your spelling is a disgrace.",
+"Don't overwork {n}. They're too foolish to complain.",
+"So we're useful to them again, {n}. Make them pay properly."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Goodbye. I expected to hate this place more.",
+"Such kind farewells. What do you all want from me?",
+"Write when you're in trouble. You will be."
+],
+"woman": [
+"Don't wave. I might have to wave back.",
+"I've left you a list of your mistakes. Read it. Stay alive.",
+"Typical. I finally get out, and my feet drag."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked me back politely. You must be desperate.",
+"Hm. You survived without me. I'd prepared myself for graves.",
+"Show me what you've neglected without me. I'll start there."
+],
+"woman": [
+"No fuss, please. I haven't decided to like it here again.",
+"I still feel like a guest here. Don't you dare be polite.",
+"How naive. I truly thought I was done worrying about you."
+]
 }
 },
 "own": {

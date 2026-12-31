@@ -3596,6 +3596,78 @@
 "Oh, that's horrid. Budge up, I'm sitting with you.",
 "Come here, Grumpy. You can soak my shoulder."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I told {n} I wouldn't cry. Did anyone believe me?",
+"Nobody goes red like {n} did.",
+"I've still got nine silly names saved up for {n}."
+],
+"woman": [
+"Somebody tease me back. That was {n}'s job.",
+"I turned round to pester {n}. Nobody there. Silly me.",
+"Is anyone making {n} laugh out there?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n}'s nickname is going spare. Want it, Dumpling?",
+"I never did make {n} blush. Now they've retired!",
+"{n} took my teasing so well. Bless them."
+],
+"woman": [
+"I'm sending {n} a love letter. They'll go scarlet!",
+"With {n} retired, you're my new favourite to pester.",
+"{n}, all settled! And look at me."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! You're blushing! No, wait, that's me.",
+"I had a cheeky hello ready, {n}. It's gone.",
+"Did you keep my silly letters, {n}?"
+],
+"woman": [
+"Tell me if I'm clinging, {n}. Actually, don't.",
+"I'm telling everyone you came back for me, {n}.",
+"Nobody pester {n} tonight. That's my job again."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Your new name's Homing Pigeon, {n}. I've decided.",
+"Did nobody tease you out there, {n}? Poor thing!",
+"Same silly nickname, {n}, or a fresh one?"
+],
+"woman": [
+"You came back for my pretty face, {n}. Admit it!",
+"Good, {n}'s back. They laugh at my awful singing.",
+"Did you tell people about us, {n}? The rude bits?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm off! You could at least pretend to cry.",
+"Somebody make me laugh, quick, or I'll blub.",
+"I only teased the ones I liked. So, everyone. Bye!"
+],
+"woman": [
+"If I ever teased too hard, I'm sorry. Bye, all.",
+"Look after the shy ones when I'm gone.",
+"Last chance to call me something rude!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Can I still call you silly names, or start over?",
+"I practised winking all the way back. Anything?",
+"Retiring made me rusty. Tell me if I tease too hard."
+],
+"woman": [
+"I feel like a guest. Somebody be rude to me.",
+"Me, retired? Did you believe that?",
+"I cried packing my bag. You can tease me for that."
+]
 }
 },
 "own": {

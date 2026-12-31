@@ -3596,6 +3596,78 @@
 "Whose fault is it? I'll ask them very softly.",
 "Come here, leader. Where does it pinch?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I keep prodding it. {n}'s gone. Yes, still sore.",
+"I never wanted {n} to cry. Not even once.",
+"{n} left, and I'm the one squirming."
+],
+"woman": [
+"Only {n} ever dared to pinch me back.",
+"If anyone out there makes {n} cry, tell me.",
+"Missing {n} is sharper than a needle. How charming."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Did anyone cry over {n} leaving? Do tell me who.",
+"I'll write and ask {n} about every splinter.",
+"{n} always held them so nicely still for me."
+],
+"woman": [
+"Missing {n} stings. How charming.",
+"Take {n}'s place beside me. Closer. Do you bruise easily?",
+"People tell me to stop smiling at wounds. {n} never did."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You may pinch me, {n}. Only you.",
+"I was almost kind while you were gone, {n}. Horrid.",
+"Nobody squirms quite like you, {n}. Stay close."
+],
+"woman": [
+"You made me cry, {n}. Nobody else ever managed it.",
+"If anyone upsets {n} this week, send them to me.",
+"I've so many screams to tell you about, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Are you still ticklish under the ribs?",
+"Back to the bruises, {n}. How charming.",
+"Have you gone soft, {n}? May I poke?"
+],
+"woman": [
+"{n} came back to all this pain? I'm touched.",
+"I've new pliers, {n}. You'll like the sound they make.",
+"Did anyone out there make you wince, {n}?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm off. You can all stop flinching now.",
+"One last pinch before I go. Who's brave?",
+"Oh, it stings to leave. How interesting."
+],
+"woman": [
+"Do write to me whenever you stub a toe.",
+"I've left the thumbscrews clean and oiled for you.",
+"I'll miss the screaming. Is that silly of me?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who winced when they heard I was coming back?",
+"I had to be gentle for so long. My jaw aches.",
+"I kept waking up there. Nobody ever screamed."
+],
+"woman": [
+"Giving up my home smarts. I keep touching the spot.",
+"I'm out of practice since retiring. Lend me your little finger.",
+"Back again, and I'm the nervous one. How charming."
+]
 }
 },
 "own": {

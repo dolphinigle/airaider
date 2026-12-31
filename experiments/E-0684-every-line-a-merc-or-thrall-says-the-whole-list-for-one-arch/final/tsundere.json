@@ -3596,6 +3596,78 @@
 "It's not your fault, dummy.",
 "I screamed into my pillow for a bit. I recommend it."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I read the bit about {n} once. Twice. Shut up!",
+"It's not like I'm saving {n}'s seat. Don't sit there!",
+"Is {n} eating properly? I'm only asking once!"
+],
+"woman": [
+"That idiot {n}. Who do I scold now?",
+"Give me a job! I keep looking round for {n}.",
+"Everybody's being so nice to me about {n}. It's unbearable!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} was decent company. Print that small.",
+"Did {n} pack enough blankets? I... I'm just being practical!",
+"It's not like {n} was my favourite. Top five, maybe."
+],
+"woman": [
+"Good for {n}. There, I said something nice. Move along!",
+"I'd just got used to {n}! How inconsiderate.",
+"If {n} writes, read it out loudly. I might be passing."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You idiot, {n}. I'd only just learned to sleep again.",
+"D-don't look at me yet, {n}. Give me a minute.",
+"You're staying this time, {n}. That's an order. Please."
+],
+"woman": [
+"It's not like I counted the days, {n}. The weeks, maybe.",
+"Took you long enough, {n}! Now my hands are shaking.",
+"Walk with me tonight, {n}. I've saved up complaints."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Oh. {n}. Good. That's all you're getting.",
+"I'd just got over you leaving, {n}! How annoying.",
+"Need help settling in, {n}? I'm bored, don't get the wrong idea."
+],
+"woman": [
+"I said nice things while you were gone, {n}. Forget them!",
+"Eat with us tonight, {n}. There's too much room, that's all.",
+"Who told {n} I was pleased? I'll deny it!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Th-thank you. There. Now let me go, quickly.",
+"I've left my good blanket. It was too heavy, that's all!",
+"It's not like I'll think of you every suppertime."
+],
+"woman": [
+"Look after each other, idiots. I can't do it from there.",
+"I was happy here. Don't you dare print that!",
+"If you're in trouble, send word. I'll complain, but I'll come."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked nicely, so I came back. Don't get used to it.",
+"I had a whole life out there. Be worth it, idiots.",
+"Don't fuss over me! Well... a little, just this week."
+],
+"woman": [
+"It's not like I was lonely out there. I just... talked less.",
+"You all managed without me? How rude.",
+"Are there new people? Somebody introduce me. I'm not shy!"
+]
 }
 },
 "own": {

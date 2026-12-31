@@ -3596,6 +3596,78 @@
 "You're all staying, though? Even after this?",
 "I should've seen it coming. I was busy saying yes."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I told {n} I'd be fine. I tell people that.",
+"{n} used to say no for me. I never learnt how.",
+"You can say. Did {n} leave because of me?"
+],
+"woman": [
+"No, I'm happy for {n}. Just give me a minute.",
+"Would {n} mind a letter every day? Is that too much?",
+"Don't fuss over me. Is {n} eating properly?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I'll do {n}'s chores. No, really, I've got time.",
+"Did {n} mind my humming? They could've said.",
+"I'd have carried {n}'s bags the whole way there."
+],
+"woman": [
+"{n} can keep what I lent them. It's fine.",
+"{n} always thanked me. I never knew where to look.",
+"Could somebody tell {n} I'm pleased? If it's no bother."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Have my blanket, {n}. No, I like being cold.",
+"I've said yes to too many people, {n}. Help.",
+"Tell me if I cling, {n}. I'll try to stop."
+],
+"woman": [
+"I wanted you back, {n}. There, I said it.",
+"Could I have tonight off, for {n}? Only if nobody minds.",
+"{n}, I told somebody no! Only once, and very quietly."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I've still got your chores, {n}. I can keep them.",
+"Don't unpack, {n}. I'll do it.",
+"Was I in your way before, {n}? I'll do better."
+],
+"woman": [
+"{n}, did you want to come, or couldn't you say no?",
+"I'd have come back too, {n}. I can't refuse anyone.",
+"Lean on me this week, {n}. Most people do."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Is it still all right if I go?",
+"I've done next week's chores already. It's fine.",
+"Don't see me off. You've all got things to do."
+],
+"woman": [
+"I said I'm leaving, and nobody shouted at me.",
+"You'll still like me, won't you? From far away?",
+"Who'll swap watches with you all now? I feel dreadful."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked, and I'd said yes before you finished.",
+"My other job was nice about it. I felt awful.",
+"I had whole evenings to myself there. I felt so guilty."
+],
+"woman": [
+"Hardly back, and I've promised three people favours.",
+"I practised saying no while I was away. Ask me something.",
+"I chose my own supper there. Every single night!"
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "I've no giggle for this one. Come here.",
 "Nobody sleeps alone tonight. Bring your blankets to mine."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Hic. I keep leaning where {n} used to be.",
+"I never said it to {n} with a clear head.",
+"Somebody hold my hand. {n} always did."
+],
+"woman": [
+"I'm pouring one for {n} tonight. Hic. Nobody touch it.",
+"Does anybody cuddle {n} over there? Somebody should.",
+"I'm not crying over {n}. I'm... hic. I am."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Did I ever hug {n}? Please say I did.",
+"To {n}! And {n}'s new job! Hic!",
+"I wanted to sing for {n}. All the verses."
+],
+"woman": [
+"Be nice to our {n}, new people! Hic!",
+"Ahem. I was rather fond of {n}. That's all.",
+"{n} was so kind to me on my bad mornings."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I'm all shaky, {n}. And I've only had water.",
+"Pinch me, {n}. Softly. Hic. Are you real?",
+"{n}, your arm's still the best arm."
+],
+"woman": [
+"{n}'s home! Hee! I hugged the guard! Twice!",
+"I said goodnight to you every night, {n}. Hic.",
+"I've got your hand, {n}. You can't have it back."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Is that {n}? Both of them? Oh, lovely!",
+"Um. Hello, {n}. I'm very pleased. Excuse me.",
+"Did I write to you, {n}? Was it soppy?"
+],
+"woman": [
+"Were they sweet to you out there, {n}? Hic.",
+"Squeeze up, everybody! {n} goes next to me!",
+"I cried buckets when you retired, {n}. Did anyone say?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"One more hug. No, one more. Hic. One more.",
+"I'll go before I get weepy. Oh. Too late.",
+"I had a speech. Hic. It was mostly your names."
+],
+"woman": [
+"Cuddle each other when I'm gone. Every night. Promise?",
+"Which way's the road? Hic. Walk me a bit?",
+"I'm taking you all with me. In here. Hic."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Nobody there let me lean on them. Hic.",
+"Do we still hug here? Or, um, not?",
+"So many new faces. I'll cuddle them later. Hic."
+],
+"woman": [
+"Let me hold your arm. Everything feels a bit strange.",
+"I miss the people there too. Hic. Is that allowed?",
+"Out there I cuddled a pillow. Hic. You're warmer."
+]
 }
 },
 "own": {

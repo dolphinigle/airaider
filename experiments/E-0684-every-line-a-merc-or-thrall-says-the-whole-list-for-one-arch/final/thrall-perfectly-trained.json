@@ -3296,6 +3296,54 @@
 "Orders, master. Any orders.",
 "My work will not slip because of this."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I must report a fault. I miss {n}.",
+"Permit me to write to {n}. Neatly.",
+"{n} is gone. I miscounted. Twice."
+],
+"woman": [
+"Who will tell me to rest? {n} always did.",
+"Has {n} written yet? I shall ask again at six.",
+"I still slow my step for {n}. Correct me."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I greeted {n} this morning, from habit. Nobody answered.",
+"{n} has my salute.",
+"{n} used to nod to me. I valued it."
+],
+"woman": [
+"I had learned {n}'s habits perfectly. A pity.",
+"Should {n} ever visit, I will be ready.",
+"Is {n} keeping regular hours? I do hope so."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, I have forgotten the proper greeting. Forgive me.",
+"{n} is here. Everything is in order again.",
+"Stay close today, {n}. Please."
+],
+"woman": [
+"I counted the days, {n}. I missed none.",
+"Thank you for asking {n} back. I will not forget.",
+"I slept past the bell, {n}. From sheer relief."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}, are you well? Report, please.",
+"I stand straighter with you here, {n}.",
+"Welcome back, {n}. I remember all your preferences."
+],
+"woman": [
+"Drill with me tomorrow, {n}. At dawn, sharp.",
+"What do you need, {n}? Consider it done.",
+"Shall I go over the fort's rules again, {n}?"
+]
 }
 },
 "own": {

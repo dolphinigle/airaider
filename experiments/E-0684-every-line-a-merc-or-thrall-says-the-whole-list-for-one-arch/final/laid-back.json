@@ -3596,6 +3596,78 @@
 "All right. Nobody decide anything till morning.",
 "That's a rotten one. Come here, sit."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"The days are too slow without {n}.",
+"Leave {n}'s seat a while. No rush.",
+"I'll go and visit {n}. Might take me a month."
+],
+"woman": [
+"Couldn't {n} have waited another year or two?",
+"Nobody waits for me like {n} did.",
+"Sit with me a while. {n} always did."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Good for {n}. I hope they sleep in.",
+"No worries, {n} will settle. Give it time.",
+"{n} always walked at my pace. Decent of them."
+],
+"woman": [
+"{n}'s gone already? I thought that was next week.",
+"I hope nobody rushes {n} in the new job.",
+"Shove up, there's room where {n} sat."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I nearly ran to meet you, {n}.",
+"Give {n} and me a slow day.",
+"There you are, {n}. I'd have waited longer."
+],
+"woman": [
+"{n}'s back. I'll sleep properly tonight.",
+"Tell me everything, {n}. Take all night.",
+"Was it hard to leave, {n}? No rush answering."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Hey, {n}. Squeeze in, there's room.",
+"Let {n} breathe, everyone. Questions can wait.",
+"Good, {n}'s back. They never nag me."
+],
+"woman": [
+"I was still writing you a letter, {n}.",
+"Easy, {n}. The first week back feels odd.",
+"Come for a stroll later, {n}? A slow one."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Right. I'm off. Slowly.",
+"Somebody take my spot in the sun.",
+"I'll stop at the first hill and look back."
+],
+"woman": [
+"Come and see me. Any day, any hour.",
+"Is it time already? One more minute.",
+"Thanks for waiting for me, all those times."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Hey. Still room for me on the bench?",
+"I'll find my feet again. No rush.",
+"I packed slowly. Part of me wanted to stay."
+],
+"woman": [
+"Feels strange, being back. It'll sort itself out.",
+"Start me gently. I'm out of practice.",
+"I missed sitting about with you lot."
+]
 }
 },
 "own": {

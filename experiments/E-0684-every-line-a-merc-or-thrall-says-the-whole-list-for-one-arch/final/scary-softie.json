@@ -3596,6 +3596,78 @@
 "I don't like this. Somebody pass me a cat.",
 "I'm scared too. Tell anyone and you're in trouble."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} knew about the ducklings. Nobody else does.",
+"Don't pat me. Only {n} gets to.",
+"Writing to {n}. That's not a mouse. It's a blot."
+],
+"woman": [
+"Quiet. I'm missing {n}.",
+"Is {n} sleeping all right? Don't say I asked.",
+"I told the hedgehog {n} left. It took it badly."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} saw me feeding a sparrow. Never told anyone.",
+"I hope {n} gets a puppy. What? Dogs are useful.",
+"{n} always said good morning to me. Few dare."
+],
+"woman": [
+"Be nice to {n} out there. Or else.",
+"I carved {n} a little duck. Tell nobody.",
+"Who'll ask the way now? {n} did. I scare people."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Come here. Not a word, you lot.",
+"Don't go again, {n}. Please. I said nothing.",
+"Give me your hand, {n}. Don't tell them."
+],
+"woman": [
+"Anyone wakes {n} tomorrow, they answer to me.",
+"I've baby hedgehogs to show you, {n}. Whisper.",
+"I've slept badly since you left, {n}. There."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}. Good. Right. That's my speech.",
+"See any lambs while you were away, {n}?",
+"Who's glaring? I'm pleased you're back, {n}."
+],
+"woman": [
+"Anyone bothers you here, {n}, just point.",
+"I gave your old blanket to a cat, {n}. Sorry.",
+"Need your things carried in, {n}? I'm going that way."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"There's a toad behind my bed. Be nice to it.",
+"You were never scared of me. Thanks. Bye.",
+"I'm off. Somebody hug me. Quick, nobody's looking."
+],
+"woman": [
+"My pocket isn't squeaking. Goodbye.",
+"What if my new home's scared of me?",
+"I liked it here. Repeat that and you're sorry."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who fed my mice while I was gone?",
+"I'm back. Stop staring, I'm nervous.",
+"I had ducks, back there. Don't ask."
+],
+"woman": [
+"They'd only just stopped running from me, back there.",
+"Do the new ones know I don't bite?",
+"Go gently with me this week. That's an order."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "Please don't let this make you cruel, any of you.",
 "Did I miss something wicked? I should have seen it."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} kept my anger clean. Who'll do that now?",
+"Speak ill of {n} and you'll answer to me.",
+"I judged {n} too kindly. I'm not sorry."
+],
+"woman": [
+"If anybody wrongs {n} out there, I will come.",
+"Is it unclean to want {n} back?",
+"I kept a list of {n}'s faults. Tonight I'll burn it."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} had faults. I'd corrected most of them.",
+"The world out there needs good people. Now it has {n}.",
+"Whatever {n} did wrong here, I forgive."
+],
+"woman": [
+"Write to {n}. Ask if they're still being good.",
+"If anyone cheats {n} out there, I want to know.",
+"I looked for some fault in {n}'s leaving. There is none."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Did anybody wrong you out there, {n}? Give me names.",
+"You gave up your home, {n}, and I'm glad. Forgive me.",
+"Stay near me, {n}. I'm gentler then."
+],
+"woman": [
+"I meant to be stern with you, {n}. I can't.",
+"{n} is back. I'll pardon somebody today.",
+"{n} is back for the greater good. And for mine, I confess."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Have you stayed clean out there, {n}?",
+"Your old faults are forgiven, {n}. New ones will count.",
+"I need an honest witness here, {n}. I'm glad it's you."
+],
+"woman": [
+"Be patient with {n}, all of you. I'll be watching.",
+"The rules haven't changed, {n}. I saw to that.",
+"I trust {n} behind me. I trust very few."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Be good. I shan't be here to make you.",
+"Who will punish the small things now?",
+"There's filth out there too. I'll see to it."
+],
+"woman": [
+"I was hard on you. It was for the greater good.",
+"Keep this fort clean. I'll hear if you don't.",
+"People wanted me sweeter. I only wanted you good."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I gave up my home for the greater good. It still hurts.",
+"You asked me back. You know how I am.",
+"I tried to overlook small wrongs out there. I couldn't."
+],
+"woman": [
+"Some of you slackened while I was gone. I'll be patient.",
+"Are they still afraid of me here? I'd hoped not.",
+"Give me a few days. Then I'll be strict again."
+]
 }
 },
 "own": {

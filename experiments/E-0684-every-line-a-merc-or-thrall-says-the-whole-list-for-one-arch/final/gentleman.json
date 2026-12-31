@@ -2098,6 +2098,48 @@
 "Chins up, ladies and gentlemen.",
 "Whoever feels worst, come and sit with me."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I confess I'm a little low without {n}.",
+"Do speak well of {n}. It helps.",
+"I still wish {n} good night. Nobody answers, of course."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Whoever works with {n} now is most fortunate.",
+"Three cheers for {n}! Allow me to begin.",
+"A fine colleague, {n}. I should've said so sooner."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I was polite about your leaving, {n}. I was miserable.",
+"Take my arm, {n}. Let's walk a while.",
+"{n}! I'd prepared a speech. It's quite gone."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Allow me to carry your things, {n}.",
+"Were they courteous to you out there, {n}?",
+"Do take the best chair tonight, {n}. I insist."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Allow me to shake every hand before I go.",
+"It's been a privilege. Thank you, all of you.",
+"If I ever offended anyone, I'm truly sorry."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Has somebody taken my old seat? Let them have it.",
+"You asked so kindly. How could I refuse?",
+"I'm a little out of step. Do bear with me."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "I could go. I don't want to, though. Not today.",
 "We'll sit this out, like rain under a hedge."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I walked {n}'s road till dark. Then I turned back.",
+"Some warm morning I'll just turn up at {n}'s.",
+"Does {n} get this same wind, I wonder?"
+],
+"woman": [
+"I never minded goodbyes. Then {n} went.",
+"Come up the hill with me? {n} always did.",
+"What day is it? {n} always knew."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Good for {n}. All new roads to learn!",
+"Settling down? {n}'s braver than I am.",
+"Might drop in on {n}. Might not. Who knows?"
+],
+"woman": [
+"Did {n} plan all that? I can't plan past lunch.",
+"Is there a spare floor at {n}'s, I wonder?",
+"See? The gate opens. {n} walked right out."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Come outside. I've found us a new hill.",
+"I was half packed to come after you, {n}.",
+"I watched the road for you, {n}. Most days."
+],
+"woman": [
+"Bring a blanket up on the wall tonight, {n}.",
+"Did you really want to come back, {n}?",
+"You're here, {n}. I'm in no hurry to leave now."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"What are the roads like out your way, {n}?",
+"Changed your mind, {n}? I do it daily.",
+"Take my bed, {n}. I'm hardly in it."
+],
+"woman": [
+"Nobody's locked us in since you left, {n}. I checked.",
+"Don't unpack yet, {n}. Come and smell the air.",
+"Missed getting rained on with us, {n}? I would."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"The wind feels right. I'm off.",
+"I only meant to stop here one night.",
+"You never once locked me in. Thank you."
+],
+"woman": [
+"A home of my own. Me! Why not?",
+"Somebody nap in my patch of grass for me.",
+"If I pass this way, I'll whistle. No promises."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I've never walked a road back before. Feels odd.",
+"I'm back, but no locked doors. Same as before?",
+"You asked, the sun was out, I said yes."
+],
+"woman": [
+"I'd just got to know the weather back there.",
+"Walk me round the walls? I've lost my bearings.",
+"How long am I back for? Who knows?"
+]
 }
 },
 "own": {

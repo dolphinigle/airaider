@@ -3596,6 +3596,78 @@
 "Everybody sleep close tonight, like piglets. It does help.",
 "I'm going to brush the mule until I feel better."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Could I sleep in the stable tonight? {n} has gone.",
+"I named a mouse after {n}. I still feel awful.",
+"Would a pigeon find {n}, do you think? I'd send one daily."
+],
+"woman": [
+"Oh, puss. I want {n} back too.",
+"I understand horses. I don't understand missing {n} this much.",
+"Who'll help me name the kittens, without {n}?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} always let the dog sniff first. I'll miss that.",
+"Has {n} got a cat yet? Somebody should ask.",
+"Who'll hold the goat, now {n}'s left?"
+],
+"woman": [
+"I should've sent a cat along with {n}.",
+"I'd only just begun to understand {n}, and now they've left.",
+"The horses will look for {n} at feeding time."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"The dog never gave up on you, {n}. Nor did I.",
+"Did you bring any animals home, {n}? I'll make room.",
+"You came back, {n}! If I had a tail, I'd wag it."
+],
+"woman": [
+"Easy now, {n}. I'm only going to hug you.",
+"I told the horses about you every night, {n}.",
+"{n}'s back! Even my grumpy goose is pleased."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You asked {n} back? The cats say thank you.",
+"Be nice, goose. {n} used to live here, remember?",
+"You're back, {n}! Come and scratch the pig."
+],
+"woman": [
+"Borrow a puppy tonight, {n}. It helps with settling in.",
+"Hooray, {n}'s back! That's another lap for the cats.",
+"You smell of somewhere new, {n}. The dogs will love it."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Come on, boy. We've got a new home to sniff.",
+"Please be nice to the spider over my bed.",
+"I've kissed every horse. I can go now."
+],
+"woman": [
+"No, puss, you live here. Oh, don't make me cry.",
+"Scratch the old mare's ears for me. Promise?",
+"If I've forgotten anyone furry, send them after me."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Hello, boy! Do I still smell like me?",
+"I've brought some friends back with me. Are geese allowed?",
+"Let me sleep by the horses until I'm used to people."
+],
+"woman": [
+"Cats hide for days after a move. I might too.",
+"You called and I came. Good girl, me.",
+"I talked about you lot to every cow I met."
+]
 }
 },
 "own": {

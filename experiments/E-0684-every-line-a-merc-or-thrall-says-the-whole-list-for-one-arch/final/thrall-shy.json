@@ -3296,6 +3296,54 @@
 "Um...should I go? Or stay?",
 "I'll say a prayer tonight. For all of you."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Um. {n} always spoke first, for both of us.",
+"I only ever looked up for {n}.",
+"I practised saying goodbye to {n}. It... it came out wrong."
+],
+"woman": [
+"Is {n} eating? Does... does anyone know?",
+"I stood behind {n}. Now... now everybody can see me.",
+"I'm told to smile more. Um. {n} only just left."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"A whole new job... {n} is so brave.",
+"{n} once said I did well. I, um, still think of it.",
+"I'd write to {n}, but... what would I say?"
+],
+"woman": [
+"I never thanked {n}. Um. Is it too late?",
+"{n} got my name right. The very first time.",
+"Who do I stand behind now? It... it was always {n}."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}? Um. Is it... is it really you?",
+"At night I talked to you, {n}. Under my breath.",
+"I've used up all my words today, {n}. On you."
+],
+"woman": [
+"{n}'s back! Oh. Um. Was that loud?",
+"I was brave twice, {n}. Um. Can I tell you?",
+"They think I'm proud, {n}. Now you... you can tell them."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I waved at {n}. I... I waved first!",
+"You needn't talk to me, {n}. I'm just glad you're back.",
+"The yard scares me less with {n} back."
+],
+"woman": [
+"Your name's in the paper, {n}. Um. Is that awful?",
+"I was afraid it'd be a stranger. But it's {n}.",
+"If you've forgotten where things are, {n}... I could show you."
+]
 }
 },
 "own": {

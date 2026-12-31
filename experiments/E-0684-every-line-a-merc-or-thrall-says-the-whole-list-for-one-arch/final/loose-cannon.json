@@ -3596,6 +3596,78 @@
 "I went and kicked the wall. Didn't help.",
 "Oh, that's rotten. That's just rotten."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Who grabs my arm now? {n} always did.",
+"Give me a job, now. I miss {n}.",
+"Counted to ten today. {n} would've been proud."
+],
+"woman": [
+"Had an idea, turned round, no {n}.",
+"Happy for {n}. Furious too. Both, all day.",
+"{n} heard all my ideas. Even the awful ones."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Retired? {n}? On purpose?",
+"{n} had a plan and finished it? Both halves?",
+"Never once reported me, {n}. Good sort."
+],
+"woman": [
+"Always ran in after me, {n}. Decent, that.",
+"Good for {n}! I'd last a day.",
+"Quick, somebody cheer for {n}! Fine, I will!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Don't unpack, come on, I've got an idea!",
+"I behaved, {n}. Mostly. It was awful.",
+"Grab my arm again, {n}. I've needed it."
+],
+"woman": [
+"Stay, {n}. That's it. That's my whole plan.",
+"{n}'s back! I've hugged three wrong people!",
+"I'll wait for you this time, {n}. I'll try."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Good, you're with me. Doing what? Dunno!",
+"Whatever they say I did, {n}, it worked.",
+"Was halfway out the gate to fetch you, {n}!"
+],
+"woman": [
+"Need somebody for something stupid, {n}. You in?",
+"Skip the new rules, {n}. I have.",
+"Dropped a whole new life, {n}? That's bold!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"That thing I rigged up? Don't touch it.",
+"Ignore an order for me sometimes, will you?",
+"You let me get away with loads. Thanks."
+],
+"woman": [
+"Half of it I'd take back. Not you lot.",
+"My brother bet I'd never last here. Ha!",
+"What if I'm bad at this? Too late, going!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Nobody's yelled at me yet. Feels wrong.",
+"Any new rules? Don't read them all out.",
+"Woke up, wrong room. No, right room. Ugh."
+],
+"woman": [
+"Gave it all up in one breath. Typical me.",
+"What can't I touch these days? Quick, point.",
+"Was I always this loud in here?"
+]
 }
 },
 "own": {

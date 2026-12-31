@@ -3596,6 +3596,78 @@
 "Bad news? Then I'm up before dawn tomorrow!",
 "I won't pretend it's fine. But I'm not quitting!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I wept with all my might when {n} left!",
+"Give me {n}'s chores! All of them! I can't sit still!",
+"May I visit {n}? I'd run the whole way!"
+],
+"woman": [
+"Nobody believes in me like {n} does. Nobody!",
+"I'll write to {n} every single night! Bring me ink!",
+"I wanted to beg {n} to stay. I bit my tongue!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Never give up out there, {n}!",
+"{n} gave this company everything! Cheer, all of you! Louder!",
+"Starting all over takes guts! I salute {n}!"
+],
+"woman": [
+"Any letter from {n} yet? I'm burning to know!",
+"Could I ever stop fighting, like {n}? My blood says no!",
+"Who's taking {n}'s watch? Let me!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}'s back! I'm crying and I won't stop!",
+"Send {n} and me out together! I'm begging you!",
+"My heart's pounding, {n}! Feel it!"
+],
+"woman": [
+"{n}, I was only half alight without you.",
+"Run a lap with me, {n}! I can't stand still!",
+"I read your letters until they fell apart, {n}!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Spar with me, {n}! I've got stronger!",
+"Anything to carry, {n}? Give me the heaviest!",
+"{n}'s back? Then I'm training until midnight!"
+],
+"woman": [
+"The leader asked and {n} came! That's heart!",
+"Join my morning drills, {n}! We start before the sun!",
+"Welcome back, {n}! Give it everything!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Don't you dare give up while I'm gone!",
+"Let me cry! I'm leaving people I'd die for!",
+"New job, here I come! Full strength!"
+],
+"woman": [
+"Thank you for never telling me to calm down!",
+"I'm scared to go, so I'm going at a run!",
+"My heart's still burning! I'm taking it with me!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back, and I'm burning!",
+"I loved my other job with all my heart. Leaving hurt.",
+"New faces everywhere! I'll fight beside every one of you!"
+],
+"woman": [
+"You called, so I ran!",
+"Do I still belong here? I'll fight for my place!",
+"I kept up my drills out there! Every single morning!"
+]
 }
 },
 "own": {

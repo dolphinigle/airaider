@@ -3296,6 +3296,54 @@
 "If we're running short, halve my supper. Not theirs.",
 "I can't fix this for them. I hate that."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Nobody goes short because I miss {n}. You have my word.",
+"I kept a brave face until {n} left. It's slipping.",
+"Put {n}'s chores on me. I need full hands."
+],
+"woman": [
+"The frightened ones come to me. I went to {n}.",
+"If {n} is ever in trouble out there, send me.",
+"Don't scold them for crying over {n}. I started it."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} spoke to us like people. I won't forget that.",
+"If {n} left something unfinished, I'll see to it.",
+"{n} is honest. I'd swear to it wherever they go."
+],
+"woman": [
+"Did {n} leave a blanket? Someone down here is cold.",
+"If something's missing, don't suspect {n}. Ask me.",
+"Some of them are low about {n}. Be gentle today."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Have you eaten, {n}? Take mine. I mean it.",
+"They're all safe, {n}. I looked after them, like you'd want.",
+"I've been strong for everyone, {n}. Let me lean on you."
+],
+"woman": [
+"I never let them see me cry, {n}. Now they can.",
+"Whatever {n} needs, take it from my share.",
+"{n}! Now I can watch over you again."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Be patient with {n} this week. I'll answer for any mistakes.",
+"Good, {n}. They're braver when you're about.",
+"Short of anything, {n}? Come to me. I'll find it."
+],
+"woman": [
+"If {n}'s old bed is taken, don't turn them out.",
+"If a face is new to you, {n}, I'll vouch for them.",
+"So I'm to worry over you again, {n}. Gladly."
+]
 }
 },
 "own": {

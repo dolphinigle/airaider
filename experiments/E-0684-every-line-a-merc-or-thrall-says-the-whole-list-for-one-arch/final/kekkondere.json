@@ -3596,6 +3596,78 @@
 "Tell me the worst, like you'd tell your wife.",
 "Does this put us back to autumn? I'll wait."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Every future I dream up has {n} in it.",
+"Forever was supposed to have {n} here.",
+"Hold me. {n} left, and I'd planned our old age."
+],
+"woman": [
+"I'm saving {n} the first dance.",
+"Promise you won't go too. {n} was enough.",
+"I still tell {n} my plans every night. Out loud."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Does {n} have somebody to say good morning to?",
+"I wanted {n} to give the toast!",
+"Now I must redo the seating plan. Oh, {n}."
+],
+"woman": [
+"{n} settled down before me? I'm so jealous!",
+"Let's retire together, like {n}. You and me!",
+"I'd put {n} down as a godparent."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, you're back! Now I can set the date.",
+"See? Love does bring people back. Look at {n}!",
+"Don't retire again before my vows, {n}. I'd forget them."
+],
+"woman": [
+"{n}! I've picked nine more songs for our wedding. Listen!",
+"So these are happy tears, {n}. I'd only practised.",
+"Promise me every birthday from now on, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did you fall in love out there, {n}?",
+"{n} had a change of heart. You could too!",
+"Can you still sing, {n}? I'm planning the music."
+],
+"woman": [
+"You asked {n} back. When will you ask me?",
+"Who did you have breakfast with out there, {n}?",
+"{n}, teach me. How does one settle down?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Don't just wave. Run after me!",
+"Everyone said I'd leave on somebody's arm. I still might.",
+"Quick, what's your favourite cake? I'll need to know."
+],
+"woman": [
+"I've packed two cups. One's yours.",
+"Throw petals! I've always wanted to leave like this.",
+"Walk me to the gate? Slowly. People should cry."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked, I said yes. So we're engaged?",
+"I laid two places every night out there.",
+"Did anybody pair off without me? Tell me gently."
+],
+"woman": [
+"I gave up my home. Let's plan ours.",
+"I'd picked a corner for the cradle there. Never mind.",
+"Coming back feels like meeting the in-laws."
+]
 }
 },
 "own": {

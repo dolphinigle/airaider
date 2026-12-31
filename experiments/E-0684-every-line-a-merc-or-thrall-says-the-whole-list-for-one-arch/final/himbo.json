@@ -2098,6 +2098,48 @@
 "I don't quite follow it, but I'm sad with you.",
 "Oh no. Can I hit it? No? Can I hug it?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I saved {n} a seat at breakfast. Twice now!",
+"How much does it cost to post me to {n}?",
+"Who needs a hug? I've got all of {n}'s left over."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Retired? But {n} didn't look tired at all!",
+"{n} used to count my push-ups. I get lost at six.",
+"Let's all wave! Which way did {n} go?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Did you get bigger, {n}, or did I just miss you?",
+"{n} came back! I hugged them twice and the gatepost once!",
+"Don't unpack alone, {n}! I'll lift you and the bags!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You came back, {n}! Did you forget something?",
+"I kept on waving till {n} came back. It worked!",
+"Where do you want your bed, {n}? I'll lift it!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Last hugs, everybody! Line up, I've got loads!",
+"Anything heavy gets stuck, you write to me. I'll run here!",
+"Bye, gate! Bye, wall! Bye, other wall!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked, so I came! What was the question again?",
+"I woke up and thought I was at my other home.",
+"I'm back! Which one's my bed? I've tried three."
+]
 }
 },
 "own": {

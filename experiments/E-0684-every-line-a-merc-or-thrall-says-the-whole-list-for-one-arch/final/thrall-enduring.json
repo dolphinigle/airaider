@@ -3296,6 +3296,54 @@
 "The fire still needs wood. I'll go.",
 "My village flooded twice. We dug it out."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n}'s gone. I ate anyway.",
+"How long does a letter from {n} take?",
+"It hurts, {n} going. I'll carry it."
+],
+"woman": [
+"First week without {n}. I've marked the wall.",
+"{n} would want me to sleep. I'll try.",
+"I'm glad for {n}. I cried, then got up."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} saw it through. Good.",
+"{n} never rushed me. I'll miss that.",
+"When does {n} start the new job?"
+],
+"woman": [
+"No {n} now. I'll get used to it.",
+"When did {n} set off? I was working.",
+"{n} left on good terms. That's worth plenty."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I kept count, {n}. I can stop now.",
+"Are you staying, {n}? Tell me straight.",
+"I looked after myself, {n}. Like you'd want."
+],
+"woman": [
+"I'd started losing your voice, {n}. Talk.",
+"Waiting for you was hard, {n}. I managed.",
+"{n}. Let me hold on a while."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"It's easier with you about, {n}.",
+"I'm holding up, {n}. And you?",
+"{n}'s back. That'll do me all week."
+],
+"woman": [
+"Rest first, {n}. The work will keep.",
+"How long was the road, {n}?",
+"Same walls, {n}. Good to see you."
+]
 }
 },
 "own": {

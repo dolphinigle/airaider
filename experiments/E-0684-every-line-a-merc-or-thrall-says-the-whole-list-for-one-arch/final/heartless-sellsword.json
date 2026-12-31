@@ -3596,6 +3596,78 @@
 "Stop wailing. Count what's left.",
 "I've seen companies fold over less."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I'd have killed anyone here. Not {n}.",
+"Harm {n}, and I work for free.",
+"{n} left. I felt that. Strange."
+],
+"woman": [
+"I never charged {n}. Not once.",
+"No, I won't weep for {n}. Stop watching.",
+"I keep listening for {n}. It's a nuisance."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} paid debts on time. Rare.",
+"Who gets {n}'s share now?",
+"I'd still kill {n}. I'd charge double."
+],
+"woman": [
+"Someone wants {n} dead? I'm busy.",
+"{n} never called me cold. The rest do.",
+"Find me another who haggles like {n}."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Stay, {n}. Name your price.",
+"Whoever touches {n} dies. No charge.",
+"I don't feel much, {n}. I felt this."
+],
+"woman": [
+"Did anyone wrong you out there, {n}? Names.",
+"I put coin aside for you, {n}. Count it.",
+"They say I smiled at {n}. Once."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n} had peace and sold it. Sensible.",
+"Good. {n} never begs me to spare anyone.",
+"Same terms as before, {n}. No chatter."
+],
+"woman": [
+"Can you still kill, {n}? Be honest.",
+"Back, {n}? Good. You never ask how I sleep.",
+"What did it cost you, getting {n} back?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"We're even. Don't follow me.",
+"Hope nobody hires me against you.",
+"I'll forget your faces. I always do."
+],
+"woman": [
+"You always paid. I'll remember that.",
+"Is anything owed? Then I'm done here.",
+"I never hated anyone I killed. Goodbye."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You met my price. I'm back.",
+"I stopped killing for a while. Felt no different.",
+"I sold a whole life for this. Pay promptly."
+],
+"woman": [
+"Who do you want dead first?",
+"My old terms are void. We start again.",
+"Nobody feared me out there. I'd got used to it."
+]
 }
 },
 "own": {

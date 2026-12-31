@@ -3596,6 +3596,78 @@
 "On your feet, friends! I'm still here, and so is God.",
 "I'll take the night watch. I'd only lie awake praying."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"God, watch over {n}. I can't from here.",
+"Give me a battle, quickly. I miss {n} too much.",
+"Evil, keep away from {n}! You'll answer to me!"
+],
+"woman": [
+"I blessed the road for {n}, and then I wept.",
+"My faith is firm. The rest of me misses {n}.",
+"Only {n} could tell me to stop shouting. I miss that."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} has earned some peace. I'll fight on for us both!",
+"One voice fewer in the war cry. I'll miss {n}'s.",
+"God bless {n}'s new home, and all who enter it!"
+],
+"woman": [
+"Did anybody bless {n} for the road? I should have.",
+"Swords up for {n}! Let them hear us cheer!",
+"{n} served the cause well. I'm lighting a candle tonight."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I asked God for courage, {n}. Really, I asked for you.",
+"Fight close to me, {n}. I'll guard you with my life.",
+"Let evil come now! I've got {n} back!"
+],
+"woman": [
+"My arm feels light again, {n}. That's your doing.",
+"I'm meant to be brave, {n}. Let me cry first.",
+"You gave up peace for this fight, {n}. Are you sure?"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Bring me your weapon, {n}. It wants a fresh blessing.",
+"Evil should be worried, {n}. We've got you back!",
+"The cause needed you, {n}."
+],
+"woman": [
+"You called {n} back to the fight. Bless you for it.",
+"Was there evil out there too, {n}? Tell me.",
+"Fall in, {n}! There's evil enough for both of us."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My oath goes with me. Evil lives out there too.",
+"Bless these walls, and all you stubborn sinners inside them!",
+"If evil comes in numbers, send for me."
+],
+"woman": [
+"Will God know me without a battle to fight?",
+"I never learnt to live in peace. Wish me courage!",
+"Carry the banner high. I'll be looking for it!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You called, and my oath answered. My heart's still catching up.",
+"I told God I'd finished fighting. He'll have to forgive me.",
+"Point me at evil! I'll feel at home then."
+],
+"woman": [
+"Bless me, somebody. I've grown used to peace.",
+"Does God still want me fighting? I hope I heard right.",
+"Evil, I'm back! Did you think I'd settled down?"
+]
 }
 },
 "own": {

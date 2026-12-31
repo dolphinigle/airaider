@@ -3596,6 +3596,78 @@
 "Do not soften it for me. How bad is it?",
 "Remember who helps us now. I shall."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I swore to {n} I would not weep. I am an oathbreaker.",
+"Who will guard my left side now? It was {n}'s.",
+"I still owe {n} a debt. How do I repay it from here?"
+],
+"woman": [
+"{n} knew when I was afraid. Nobody else here does.",
+"My people sing when a warrior goes home. For {n}, my voice broke.",
+"Should {n} ever need me, I will ride that same night."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I never learned which of us was better, {n} or I.",
+"Let nobody here call {n} soft for leaving.",
+"Who takes {n}'s place in the line? I would test them first."
+],
+"woman": [
+"I should have saluted {n} properly. It troubles me.",
+"{n} may sleep without armour now. I could not.",
+"If {n} is ever wronged out there, send me."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, I was careless in battle without you. That ends today.",
+"My oath to you never ended, {n}.",
+"Was it for honour you returned, {n}, or for me?"
+],
+"woman": [
+"I was too proud to write that I was lonely, {n}.",
+"{n}, tonight I sing you my people's homecoming song. All of it.",
+"Let me look at you, {n}. Then we train."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Spar with me at dawn, {n}. I must know you are still sharp.",
+"Good. The line is stronger with {n} in it.",
+"If anyone calls you a quitter, {n}, send them to me."
+],
+"woman": [
+"I spoke well of you while you were gone, {n}.",
+"Did you miss the battle horns, {n}? I would have.",
+"{n} is back? Then I must train harder."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I leave with my honour whole. Thank you for that.",
+"I never met my better here. I am almost sorry.",
+"Forgive me if I was hard on you."
+],
+"woman": [
+"My people will ask about you all. I will speak proudly.",
+"Nobody carries my pack. I walk out as I walked in.",
+"Who am I without a battle to wait for? We shall see."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Test me before you trust me.",
+"Nobody challenged me out there. I grew restless, and ashamed of it.",
+"I had laid my weapons down for good. Lifting them feels strange."
+],
+"woman": [
+"Have I still the right to stand among you?",
+"My people held a farewell for the warrior. Now I must explain.",
+"I retired before I met my better. That brought me back."
+]
 }
 },
 "own": {

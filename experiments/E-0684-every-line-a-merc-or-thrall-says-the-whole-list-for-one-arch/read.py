@@ -5,7 +5,7 @@ python3 read.py tally TAG"""
 import json, re, sys, random, time, collections, hashlib
 from concurrent.futures import ThreadPoolExecutor
 import lines as L
-from write import RAW, A, opt, slug, ask, voice, late
+from write import RAW, A, opt, slug, ask, voice, late, ASKED
 SIZE = 90
 READER = """You read the spoken lines of a fantasy game before it is sold, as a careful player and editor would. The player leads a company of mercenaries and thralls (captives who are made to work) in a fort. A line is shown in a speech bubble over the speaker's head, alone, for a few seconds. You are told who speaks, what is true at each moment, and the lines that may be shown then. The game picks a line by chance whenever that moment comes, in thousands of different games, so the speaker's looks, trade, race and age differ from game to game. {n} is the name of another person of the company, put in by the game.
 
@@ -71,6 +71,37 @@ def read(d, v, part, no, model, POOL, old):
             (h2 if i in trap else h).write(json.dumps(dict(r, v=v, trap=trap[i]) if i in trap else r, ensure_ascii=False) + '\n')
     with open(d / 'read' / 'calls.log', 'a') as h: h.write(json.dumps(dict(v=v, n=len(part), tok=tok, usd=usd, sec=round(sec, 1), at=round(time.time()))) + '\n')
     print(time.strftime('%H:%M:%S'), v, len(part), 'lines', len(f), 'failed', f'{sum(i in f for i in trap)} of {len(trap)} planted seen', tok, 'tokens', f'{sec:.0f} s', flush=True)
+def pack(d, vs, new, no, model, POOL):
+    """several voices in one call, for a small group (L.PAIR): the moments once at the top, the line numbers run on; two lines planted a voice"""
+    if late(): return
+    ms = list(dict.fromkeys(L.base(k) for v in vs for k, _ in new[v])); out = [f"{len(vs)} SPEAKERS, one after the other, each with lines of their own; judge each only by who they are. The line numbers run on. For each speaker answer first with {{\"speaker\": number, \"talks\": \"..\", \"never\": \"..\"}}, then with the failed lines of that speaker.\n", 'WHERE THEY ARE. ' + L.M[ms[0].split('/')[0]][0], 'THE MOMENTS']; rows = []; trap = {}
+    out += [f"{chr(65 + i)}. {b.split('/', 1)[1].split(' | ')[0].replace('Torv', '{n}')}: {L.M[b.split('/')[0]][1][b.split('/', 1)[1]]}" for i, b in enumerate(ms)]
+    for j, v in enumerate(vs):
+        part = sorted(new[v], key=lambda r: (ms.index(L.base(r[0])), L.sex(r[0]))); g = random.Random(f'{v}{no}{part[0][1]}'); plant = {}
+        for kind in g.sample(['voice', 'moment', 'wrong'], 2):
+            k, t = g.choice(part); b = L.base(k); t2 = g.choice(WRONG) if kind == 'wrong' else None
+            if kind == 'voice' and (c := [t for vv, t in POOL.get(b, []) if vv != v and L.thrall(vv) == L.thrall(v)] or [t for vv, t in POOL.get(b, []) if vv != v]): t2 = g.choice(c)
+            if kind == 'moment' and (c := [t for kk, t in part if L.base(kk) != b and ('{n}' in t) == ('{n}' in L.M[b.split('/')[0]][1][b.split('/', 1)[1]])]): t2 = g.choice(c)
+            if t2: plant[k, t] = (kind, k, t2)
+        out.append(f'\n===== SPEAKER {j + 1} =====\n' + voice(v, False).replace('This is the bar for voice and length; the lines and their ideas are taken, so find others:', '') + NOTE.get(v, '')); at = None
+        for k, t in part:
+            if (L.base(k), L.sex(k)) != at: at = (L.base(k), L.sex(k)); out.append(f'{chr(65 + ms.index(at[0]))}, {at[1].upper()}')
+            rows.append((v, k, t)); out.append(f'{len(rows)}. {t}')
+            if (k, t) in plant: kind, kk, t2 = plant[k, t]; trap[len(rows)] = kind; rows.append((v, kk, t2)); out.append(f'{len(rows)}. {t2}')
+    for _ in range(3):
+        o, tok, sec, usd = ask(READER, '\n'.join(out), model, 'low', True); f = {}; seen = 0
+        for l in o.splitlines():
+            try: j = json.loads(l.strip().rstrip(','))
+            except Exception: continue
+            seen += 'talks' in j
+            if j.get('fault') and 0 < int(j['n']) <= len(rows): f[int(j['n']) - 1] = j
+        with open(d / 'read' / 'calls.log', 'a') as h: h.write(json.dumps(dict(v='; '.join(vs), n=len(rows), tok=tok, inp=ASKED.inp, usd=usd, sec=round(sec, 1), at=round(time.time()))) + '\n')
+        if seen >= len(vs): break
+    else: print('NOT READ', vs, flush=True); return
+    for i, (v, k, t) in enumerate(rows):
+        x = f.get(i); r = dict(k=k, t=t, fault=x and x['fault'], why=x and x.get('why'))
+        with open(d / 'read' / ('traps.jsonl' if i in trap else f'{slug(v)}.jsonl'), 'a') as h: h.write(json.dumps(dict(r, v=v, trap=trap[i]) if i in trap else r, ensure_ascii=False) + '\n')
+    print(time.strftime('%H:%M:%S'), len(vs), 'voices', len(rows), 'lines', len(f), 'failed', f'{sum(i in f for i in trap)} of {len(trap)} planted seen', tok, 'tokens', f'{sec:.0f} s', flush=True)
 def load(p): return [json.loads(l) for l in p.read_text().splitlines()] if p.exists() else []
 def tally(d):
     c = collections.Counter(r['fault'] or 'ok' for v in L.SPEAK for r in load(d / 'read' / f'{slug(v)}.jsonl')); t = collections.Counter((r['trap'], bool(r['fault'])) for r in load(d / 'read' / 'traps.jsonl')); n = sum(c.values()); s = load(d / 'read' / 'calls.log')
@@ -86,6 +117,17 @@ if __name__ == '__main__':
             with open(d / 'dropped.jsonl', 'a') as h: h.writelines(json.dumps(dict(v=v, k=r['k'], t=r['t'], why=f"reader, {b[r['k'], r['t']]['fault']}: {b[r['k'], r['t']]['why']}"), ensure_ascii=False) + '\n' for r in out)
             q = p.with_suffix('.tmp'); q.write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in rows if (r['k'], r['t']) not in b)); q.replace(p); n += len(out)
         print(n, 'put out')
+    if A[1] == 'pack':  # python3 read.py pack TAG [--pack 180] [--model claude-opus-5-6]
+        R = {v: [(r['k'], r['t']) for r in load(d / f'{slug(v)}.jsonl')] for v in V}; POOL = collections.defaultdict(list); new = {}; jobs = [[]]; size = int(opt('--pack', 180))
+        for v, x in R.items():
+            for k, t in x: POOL[L.base(k)].append((v, t))
+            done = {(r['k'], r['t']) for r in load(d / 'read' / f'{slug(v)}.jsonl')}; new[v] = [r for r in x if r not in done]
+        for v in sorted((v for v in V if new[v]), key=L.thrall):  # mercs, then thralls
+            if jobs[-1] and sum(len(new[x]) for x in jobs[-1]) + len(new[v]) > size: jobs.append([])
+            jobs[-1].append(v)
+        with ThreadPoolExecutor(int(opt('--lanes', 4))) as ex:
+            for f in [ex.submit(pack, d, vs, new, i, opt('--model', 'claude-opus-5-6'), POOL) for i, vs in enumerate(jobs) if vs]: f.result()
+        tally(d)
     if A[1] == 'read':
         R = {v: load(d / f'{slug(v)}.jsonl') for v in L.SPEAK}; POOL = dict(k=collections.defaultdict(list), v={v: [(r['k'], r['t']) for r in x] for v, x in R.items()}); jobs = []; t = time.time()
         if '--base' in A:  # another run's lines to plant from

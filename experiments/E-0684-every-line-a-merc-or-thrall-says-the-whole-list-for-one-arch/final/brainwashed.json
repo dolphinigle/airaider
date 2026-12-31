@@ -3596,6 +3596,78 @@
 "I want to throw a plate. A small...one.",
 "I obey. Just...don't go quiet."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} left. My smile...will not come.",
+"It hums in my head. I want...{n}.",
+"May I...keep {n}'s seat?"
+],
+"woman": [
+"Order me to forget {n}. I...won't.",
+"{n} woke me...a little. Every day.",
+"My eyes are wet. {n}...did that."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Who will {n}...serve now? Nobody? Oh.",
+"I answered {n} before...the magic could.",
+"{n} was patient. I am...slow."
+],
+"woman": [
+"{n} chose to go. How...is that done?",
+"{n} made me laugh. The humming...slipped.",
+"{n} must be well. I...order it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}. My head went...quiet. You did that.",
+"This smile is...mine, {n}. Not the magic's.",
+"The humming said...forget {n}. I did not."
+],
+"woman": [
+"The magic took much, {n}. Never...your name.",
+"{n}...you came. I forgot to...serve.",
+"Say my name, {n}. I...wake a bit."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Hello, {n}. That was...the magic. Now me. Hello.",
+"They asked you, {n}? Not...ordered?",
+"{n} is back. I feel...warm. Is that right?"
+],
+"woman": [
+"I am happy to...see you, {n}. Not serve.",
+"{n} came back. The humming...jumped.",
+"Your things, {n}. I can...carry them."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I am...going. Nothing holds my feet.",
+"Who will tell me...when to sleep?",
+"One last order. Please. A...kind one."
+],
+"woman": [
+"I was happy to serve. Some...was true.",
+"A home. I must...decide things there.",
+"I feel sad. I will...take it along."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I said yes. I hope...it was me.",
+"My other home...I still see it.",
+"Tell me where...I sleep now."
+],
+"woman": [
+"Away from here, I...chose things. I liked it.",
+"I am back. Be slow...with me.",
+"You asked. You did not...order. Thank you."
+]
 }
 },
 "own": {

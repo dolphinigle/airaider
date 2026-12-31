@@ -3596,6 +3596,78 @@
 "Everything can go wrong. I've still got you.",
 "You won't sleep after this. I'll sit up with you."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} won't sleep well. Nobody there knows to check.",
+"{n} and I said forever. Moving out doesn't count.",
+"Did {n} eat today? How am I supposed to know?"
+],
+"woman": [
+"I know {n}'s footsteps. All of these are wrong.",
+"Don't comfort me. Only {n} may do that.",
+"You let {n} go. I'm not cross. Sleep well tonight."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I liked {n}. They never sat too close to you.",
+"{n} left safe and sound. See? I can be good.",
+"With {n} gone, there's a little more of you for me."
+],
+"woman": [
+"You won't retire like {n}, will you? Promise me. Forever.",
+"If you're missing {n}, come and tell only me.",
+"Who'll tell me where you've been, with {n} gone?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You came back, {n}. I'm never blinking again.",
+"They've all said hello, {n}. Now only me.",
+"Thank you for bringing {n} back. You can let go now."
+],
+"woman": [
+"Did you miss me, {n}? More than anyone? Say it.",
+"{n}'s back, so nobody has to get hurt. Isn't that nice?",
+"Nobody will talk you into retiring again, {n}. I'll see to it."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You asked {n} back. Would you have asked for me?",
+"I'm glad it's you, {n}. A stranger would've worried me.",
+"They asked you back nicely, {n}? How nicely? Word for word."
+],
+"woman": [
+"I missed you, {n}. You always knew when to leave us alone.",
+"You may hug {n} once. I'll count to three.",
+"We're still friends, {n}. You remember who's mine, don't you?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Don't let anybody have my bed. I'll know.",
+"I've told the cook what you like. Eat all of it.",
+"Forget me and I'll come back. Sweet dreams."
+],
+"woman": [
+"If you feel somebody watching, that's only me.",
+"Can I have something you've worn? For the road.",
+"Whoever takes my place beside you, tell them to be careful."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked for me. Out of everybody, me. Say it again.",
+"I had a whole life there. You weren't in it.",
+"All that time away, I still got up when you do."
+],
+"woman": [
+"You've got new habits. I don't like not knowing them.",
+"I won't retire twice. It's forever this time.",
+"I told people there all about you. They stopped visiting."
+]
 }
 },
 "own": {

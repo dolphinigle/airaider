@@ -3596,6 +3596,78 @@
 "Give me a job. Something for my hands.",
 "I've been pacing since I read it."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} was the only one I'd open my door to.",
+"Has anyone heard from {n}? I'm only asking.",
+"I don't know who to sit with, without {n}."
+],
+"woman": [
+"Tell {n} I'm glad for them. I'd only cry.",
+"Don't give {n}'s seat away. Not yet.",
+"Could I visit {n}? I wouldn't stay long."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I did want fewer people here. I didn't mean {n}.",
+"Would {n} mind a letter? A short one.",
+"I never thanked {n} properly. It's bothering me."
+],
+"woman": [
+"People tell me to smile more. {n} never did.",
+"I've still got {n}'s book. Should I send it on?",
+"Good for {n}. That's all. Excuse me."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, you needn't knock. You never need to.",
+"Could everyone stop crowding {n}? I'd like a turn.",
+"I've so much to tell you, {n}. Not out here."
+],
+"woman": [
+"I practised what to say to {n}. It's all gone.",
+"Sit with me later, {n}? We needn't talk.",
+"Do you miss your home, {n}? You can tell me."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Oh. {n}. Good. I'm glad it's you.",
+"Is {n} settling in? Don't say I asked.",
+"{n}, if they all get too much, hide in my room."
+],
+"woman": [
+"I meant to say welcome, {n}. So. Welcome.",
+"Could I go on {n}'s next job? Just us two?",
+"You needn't answer all their questions, {n}. I wouldn't."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My brother said I'd never manage living with people. I did.",
+"I've swept my room. Give it to somebody shy.",
+"You can write. I do read them."
+],
+"woman": [
+"Don't all come to the gate. One or two's fine.",
+"You never made me join in. Thank you.",
+"Right. I'm going, before somebody hugs me."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Hello again. Could you come up one at a time?",
+"Is my old room taken? I can wait.",
+"You asked, so I came. I'm still a bit unsure."
+],
+"woman": [
+"It took me all night to say yes to you.",
+"Did anyone wonder how I was? I wondered about you.",
+"I'm back. I'll come out for supper. Probably."
+]
 }
 },
 "own": {

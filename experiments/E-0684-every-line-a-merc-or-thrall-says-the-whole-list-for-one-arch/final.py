@@ -1,6 +1,7 @@
 """The finished lines of a run: python3 final.py TAG   -> final/<archetype>.json (raw stays in raw/)
 {"voice": .., "lines": {"<group>/<moment>": {"man": [..], "woman": [..]}}, "own": {"<skill>": {"man": {"<moment>": [..]}}}, "placeholder": ["curio/.."]}   refuses a voice with a gap
---voices "a;b": writes only these files (all voices are still compared)"""
+--voices "a;b": writes only these files (all voices are still compared)
+python3 final.py add TAG GROUP: puts one group written later into the files that are there; every older line stays as it is"""
 import json, sys, collections
 import lines as L, rules as Q
 from write import RAW, slug, opt
@@ -15,7 +16,19 @@ def best(R):
             if m > 0: gone |= {id(r) for _, _, r in sorted(((common(r) if common(r) > 3 else 0, i, r) for i, r in enumerate(x)), key=lambda q: q[:2])[-m:]}
         out[v] = [r for r in rs if id(r) not in gone]
     return out
-if __name__ == '__main__':
+def add(tag, g):
+    V = opt('--voices'); V = V.split(';') if V else L.SPEAK; R = {v: [json.loads(l) for l in (RAW / tag / f'{slug(v)}.jsonl').read_text().splitlines()] for v in L.SPEAK if (RAW / tag / f'{slug(v)}.jsonl').exists()}; R = best(R); D = {}; gaps = n = 0
+    for v in V:
+        d = json.loads((L.H / 'final' / f'{slug(v)}.json').read_text()); d['lines'] = {b: x for b, x in d['lines'].items() if not b.startswith(g + '/')}; by = collections.defaultdict(list); [by[r['k']].append(r['t']) for r in R.get(v, [])]
+        for k in (k for k in L.keys(v) if k.startswith(g + '/')):
+            if len(by[k]) != L.wants(k): print('GAP', v, k); gaps += 1
+            d['lines'].setdefault(L.base(k), {})[L.sex(k)] = by[k]; n += len(by[k])
+        D[v] = d
+    if gaps: sys.exit(f'{gaps} gaps: nothing written')
+    for v, d in D.items(): (L.H / 'final' / f'{slug(v)}.json').write_text(json.dumps(d, ensure_ascii=False, indent=0))
+    print(n, 'lines added to', len(D), 'files')
+if __name__ == '__main__' and sys.argv[1] == 'add': add(*sys.argv[2:4])
+elif __name__ == '__main__':
     out = L.H / 'final'; out.mkdir(exist_ok=True); n = 0; R = best({v: [json.loads(l) for l in (RAW / sys.argv[1] / f'{slug(v)}.jsonl').read_text().splitlines()] for v in L.SPEAK if (RAW / sys.argv[1] / f'{slug(v)}.jsonl').exists()})
     V = opt('--voices'); V = V.split(';') if V else L.SPEAK
     for v in L.SPEAK:

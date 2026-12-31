@@ -3596,6 +3596,78 @@
 "Tell me you've got a plan, Chief. Any plan.",
 "Who else has heard? Let's tell them ourselves, nicely."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I backed {n} before anybody else did.",
+"I've switched sides all my life. Never {n}'s.",
+"Who do I share my winnings with, now {n}'s retired?"
+],
+"woman": [
+"Ask {n} back one day. I'd owe you.",
+"{n} saw right through me. I liked that.",
+"I'd pay to have {n} here. Me, pay!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I always said {n} would do well out there.",
+"{n} on the outside? That's a useful friend.",
+"Good for {n}. Is there more pay for us now?"
+],
+"woman": [
+"Does {n} know something we don't?",
+"Did {n} leave anything behind? I'm only asking.",
+"{n} used to vouch for me. Who will now?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}'s back! My luck has turned.",
+"Whatever you gave up, {n}, have half of mine.",
+"I'm on your side, {n}. Whatever it's about."
+],
+"woman": [
+"Nobody else gets {n} tonight. I'm not sharing.",
+"I'd have bet against this, {n}. I'm so glad.",
+"Next time you go anywhere, {n}, ask me first."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}, did you meet anybody rich out there?",
+"{n} came back to us? We must be doing well.",
+"What were you offered, {n}? Just between us."
+],
+"woman": [
+"Stand next to me, {n}. Everybody's looking at you.",
+"I want {n} on my next job. I asked first.",
+"So we can leave and come back, {n}? Interesting."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My bed's free from tonight. Any offers?",
+"If you all get rich, remember I was here.",
+"Men like me don't get missed. Do we?"
+],
+"woman": [
+"I'm off. Speak well of me, it helps.",
+"What if you strike gold the day after I go?",
+"Need anything from out there? I'll find you a price."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who's in favour here these days?",
+"Have I missed all the good money?",
+"I had useful friends out there. Now I start again."
+],
+"woman": [
+"I hope I've picked the right side again.",
+"Retired for good? I never said that.",
+"I gave up my own place for this. Start winning."
+]
 }
 },
 "own": {

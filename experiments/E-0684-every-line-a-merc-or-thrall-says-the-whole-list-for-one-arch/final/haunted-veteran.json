@@ -3596,6 +3596,78 @@
 "Is everybody accounted for? Start with that.",
 "Don't soften it for me. Say it plain."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} walked out alive. I keep telling myself that.",
+"I still leave {n} the seat against the wall.",
+"{n} got out. Good. Good."
+],
+"woman": [
+"Nobody's hurt. {n} just left. Why am I shaking?",
+"Only {n} could touch my shoulder. Don't try it.",
+"I still count {n} at night."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never crept up on me. I valued that.",
+"Who's watching our backs, with {n} gone?",
+"{n} made it out. Write that down."
+],
+"woman": [
+"{n} gets to stop. I'd like to know how.",
+"I knew {n}'s footsteps. I keep waiting for them.",
+"One fewer, and {n}'s alive. That's new."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Stand there a moment, {n}. Let me believe it.",
+"You were out of it, {n}. Now I'm scared again.",
+"People don't come back, {n}. You did."
+],
+"woman": [
+"I heard your step, {n}. I didn't reach for anything.",
+"Whenever something banged, {n}, I said your name.",
+"Look, {n}. My hands have stopped."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You got clear, {n}. Why walk back into this?",
+"That's one back. It never went that way before, {n}.",
+"{n}. Good. I know how you move."
+],
+"woman": [
+"Did the noises follow you out there, {n}?",
+"{n}'s back. I'd only just stopped listening for them.",
+"Stick close to me on your first job, {n}."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Nobody's blown a horn. I can just go?",
+"Check they're all in at night. Somebody has to.",
+"I'm crying. Let me. I never did back then."
+],
+"woman": [
+"You all come through this. That's my last order.",
+"I said their names this morning. They're coming with me.",
+"Somebody else watch the door now."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I kept a bag packed out there. I never said why.",
+"I'll have to learn all your footsteps again.",
+"I'd begun to sit with my back to doors. Nearly."
+],
+"woman": [
+"I'd stopped counting. I started again at the gate.",
+"Out there, nobody believed the war had been mine.",
+"You asked. I'd said yes before I got frightened."
+]
 }
 },
 "own": {

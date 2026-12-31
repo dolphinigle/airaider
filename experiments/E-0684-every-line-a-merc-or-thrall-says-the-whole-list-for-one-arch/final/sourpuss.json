@@ -3596,6 +3596,78 @@
 "Did nobody see this coming?",
 "Don't pat my shoulder. It makes it worse."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Now who do I complain to? {n} listened.",
+"{n}'s letters will be too short. I know it.",
+"I told {n} I was pleased. I wasn't."
+],
+"woman": [
+"Everyone's so pleased for {n}. I feel sick.",
+"Find me another {n}. You can't.",
+"I hate this week. It took {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} was bearable. Now they've gone.",
+"Why {n}? There are worse ones to lose.",
+"Whoever replaces {n} will hum. I know it."
+],
+"woman": [
+"Good for {n}. More work for us.",
+"I bet {n}'s new home has a draught.",
+"{n} agreed with me once. I'll miss that."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You took your time, {n}. I've been miserable.",
+"I had nobody to sulk with, {n}.",
+"Don't retire again, {n}. Once was horrible."
+],
+"woman": [
+"You left your own home, {n}? For this food?",
+"Everyone wants {n} today. I was first.",
+"Stay close, {n}. Something's bound to spoil it."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You got out, {n}. Why come back?",
+"Nothing's improved, {n}. I checked.",
+"No party for {n}, please. They go on forever."
+],
+"woman": [
+"Fine, I'm glad you're back, {n}. Don't tell anyone.",
+"Your letters were too cheerful, {n}.",
+"{n}'s back. Now everyone will be singing."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Don't wave. It only makes it longer.",
+"Who'll tell you what's wrong now?",
+"Off I go. The road's bound to be muddy."
+],
+"woman": [
+"I wasn't going to miss you lot. Bother.",
+"I never liked this gate. Now I'm crying at it.",
+"I'm going. Be miserable till supper, at least."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Still smells the same here. I'd hoped it wouldn't.",
+"You asked me back nicely. That worried me.",
+"Nobody's complained properly since I retired, have they?"
+],
+"woman": [
+"I gave up a decent job for this.",
+"No welcome party. I mean it.",
+"I missed you all. It was very annoying."
+]
 }
 },
 "own": {

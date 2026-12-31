@@ -3596,6 +3596,78 @@
 "Next time, wake me. I'd rather hear it early.",
 "How bad? I can skip sleep this week."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Just one more page to {n}. Then I'll sleep.",
+"Any job, please. I can't sit here without {n}.",
+"I should have stopped more often for {n}."
+],
+"woman": [
+"I always told {n} we'd talk later.",
+"{n}'s chores are mine now. Nobody touch them.",
+"I got up early to miss {n} in peace."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired? With so much still to do?",
+"Did {n} leave anything unfinished? I'm free now.",
+"Retire? I couldn't. Good luck to {n}, though."
+],
+"woman": [
+"{n} has a new job. I'm a little jealous.",
+"I hardly ever sat down with {n}. Pity.",
+"I hope {n} starts early over there."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"The list can wait, {n}. Come here.",
+"{n} is back. I might actually sleep tonight.",
+"{n}! I'm stopping early today. Yes, me."
+],
+"woman": [
+"Put me on the same jobs as {n}.",
+"Don't let me hurry off again, {n}.",
+"I was up at four, {n}. I couldn't wait."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Good. There's plenty to do.",
+"What did you get done out there, {n}?",
+"I've kept your jobs going, {n}. Want them back?"
+],
+"woman": [
+"Who's doing your other job now, {n}?",
+"Early start tomorrow, {n}? I'd like the company.",
+"Good to have you, {n}. Must dash, sorry."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Just one more look round. Then I'm off.",
+"If I leave now, I can start tonight.",
+"Is there anything else? Anything at all?"
+],
+"woman": [
+"Everything's done. I checked it all twice.",
+"I never did sit down with you all. Sorry.",
+"Hurry me out, or I'll start something."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I still woke at fort hours, out there.",
+"I said I'd finished here. I hadn't.",
+"I handed everything over properly. Now, what's first?"
+],
+"woman": [
+"I left a good job half finished. It bothers me.",
+"I'll unpack later. What needs doing?",
+"Where does everything go now? I used to know."
+]
 }
 },
 "own": {

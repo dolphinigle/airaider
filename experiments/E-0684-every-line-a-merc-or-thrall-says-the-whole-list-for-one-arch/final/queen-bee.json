@@ -2098,6 +2098,48 @@
 "Backs straight, everybody. We don't do pitiful.",
 "Oh, I hate this. Sit with me?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"woman": [
+"Don't fuss over me, darling. You're not {n}.",
+"All this lovely gossip, darling, and no {n} to hear it.",
+"I nearly begged {n} to stay. Me, begging!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"woman": [
+"Has {n} found the right people there yet?",
+"I approved of {n}. Print that.",
+"I'd just moved {n} up to my table, too."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"woman": [
+"I was lonely, {n}. Don't repeat that.",
+"Nobody dared argue with me, {n}. I hated it.",
+"They all wanted your place, {n}. I kept it."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"woman": [
+"Be nice to {n}, everyone. I've decided.",
+"You're still on my good list, {n}.",
+"Come to me first, {n}. I know who's speaking."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"woman": [
+"No fighting over my chair, darlings.",
+"I'll be running the new place within a week.",
+"Who'll decide where everybody sits?"
+]
+},
+"retire/I'm back from retirement": {
+"woman": [
+"Who sits with whom now? I've lost track.",
+"I left a whole circle behind for you, darling.",
+"Nobody's scared of me yet. It's horrid."
+]
 }
 },
 "own": {

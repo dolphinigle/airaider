@@ -3296,6 +3296,54 @@
 "I won't cry for you. I'm just quiet.",
 "Bad news? Then find me some work."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} could shut me up. You can't.",
+"Nobody takes {n}'s place. Nobody. Hear me?",
+"No one asked me about {n} leaving. I'd have shouted."
+],
+"woman": [
+"Anyone who wrongs {n} out there answers to me.",
+"I'm proud of {n}, and furious. Both!",
+"Go on, laugh. I still say goodnight to {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I never bowed to {n} either. We got on fine.",
+"Fine, I'll do {n}'s share. I'm not smiling about it.",
+"A home for {n}? Good. I mean it."
+],
+"woman": [
+"If {n} writes, I want to hear it too.",
+"{n} left, and I was winning that argument!",
+"Don't you dare talk {n} into coming back yet."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Look at me, {n}. Still not bowing.",
+"You got {n} back. I still won't thank you.",
+"{n}! Get over here. That's an order."
+],
+"woman": [
+"I'm angry with you, {n}. Stay close anyway.",
+"I've argued with everyone here, {n}. I wanted you.",
+"You came back here, {n}? By choice? Good."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Still here, {n}. Still saying no.",
+"You asked {n} nicely. Me, you just order about.",
+"Good, {n}'s back. Somebody here worth listening to."
+],
+"woman": [
+"Let them gawp, {n}. Stare right back.",
+"For once I agree with you. {n} should be here.",
+"Did they make you polite out there, {n}?"
+]
 }
 },
 "own": {

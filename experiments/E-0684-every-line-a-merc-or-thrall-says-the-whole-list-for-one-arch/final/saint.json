@@ -3596,6 +3596,78 @@
 "I don't understand it either, dear heart.",
 "Be as angry as you need. I won't flinch."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Who'll make me eat, now {n} has gone?",
+"I pray for {n} first now. Then everyone else.",
+"Let {n} be happy. I ask nothing more."
+],
+"woman": [
+"Forgive me, {n}. I did pray you'd stay.",
+"I give everything away. Giving up {n} was harder.",
+"Be good to {n}, whoever's near them now."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Whatever {n} borrowed from me, it's theirs.",
+"Are you sad about {n}? Tell me.",
+"May the new work be kind to {n}."
+],
+"woman": [
+"Who's missing {n} the most? I'll go to them.",
+"{n} was always patient with my praying.",
+"Keep {n} safe. And warm, if there's time."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, you're back! Have you eaten? Have mine.",
+"I never prayed for this, {n}. I didn't dare.",
+"Let me carry your things, {n}. All of them."
+],
+"woman": [
+"I said I wanted nothing. I wanted {n} back.",
+"Scold me, {n}. I've been skipping supper again.",
+"Tonight I'll only say thank you. {n} came back."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Welcome back, {n}. Was it hard to leave?",
+"{n}, my bed's yours until you're settled.",
+"I never stopped praying for you, {n}."
+],
+"woman": [
+"Back into danger, {n}? I'll pray twice as hard.",
+"You needn't explain, {n}. You're welcome here.",
+"{n} came when asked. What a generous heart."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Share out my things. I won't need them.",
+"I'll still pray for you all. By name.",
+"If I missed anyone's pain, forgive me."
+],
+"woman": [
+"Somebody sit with the wounded for me. They get lonely.",
+"Bless you all. Damn it, I'll miss you.",
+"Be kind to the captives when I'm gone."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked, so I came. Who's in pain?",
+"I gave my home away. Someone needed it.",
+"I'd forgotten the snoring here. Bless them all."
+],
+"woman": [
+"I was happy there. But you needed me.",
+"I prayed for you from there. Did it help?",
+"Who sat with the wounded while I was away?"
+]
 }
 },
 "own": {

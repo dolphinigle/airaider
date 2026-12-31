@@ -3296,6 +3296,54 @@
 "Let it land on me. I'm the one with a debt.",
 "I'm staying, however bad it gets. I'm not paid up yet."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Missing {n} is part of what I owe. I'll pay it.",
+"Put me on the latrines today. I keep thinking of {n}.",
+"{n} earned a home. I earned this."
+],
+"woman": [
+"Only {n} ever heard what I did. Who do I tell now?",
+"If {n} writes, read it to the others first. I'll wait.",
+"I wanted to beg {n} to stay. I've no claim to that."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never asked what I did. I was grateful for that.",
+"Whatever foul job {n} hated most, I'll take it now.",
+"A new life for {n}. That's just. They never did what I did."
+],
+"woman": [
+"Let me scrub {n}'s old floor. The worst of it, please.",
+"I'm so glad for {n}. Am I allowed that?",
+"Tonight I'll pray for {n}'s new life. I never pray for mine."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You're back, {n}. I haven't earned a day this good.",
+"I'm still here, {n}. I still owe. But I'm so glad.",
+"Don't waste your first evening on me, {n}. See the others."
+],
+"woman": [
+"I prayed {n} would come back. I'd no business asking for that.",
+"You know what I did, {n}. And you still came back?",
+"I thought losing you was part of my price, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You were kind to me before, {n}. Please don't start again.",
+"I'm where you last saw me, {n}. It's where I belong.",
+"{n}'s back? Then let me take the dirtiest job off them."
+],
+"woman": [
+"Out there, {n}, do they still talk of what I did?",
+"If you brought anything back, {n}, share it with the others. Not me.",
+"Still paying, {n}. Don't pity me. It's good to see you."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "Look at me. Do I seem worried? Good.",
 "Ugh. I hate being surprised."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Who do I correct, now {n} is gone?",
+"Miss {n}? Heh. Yes. Rather a lot.",
+"I'll mark {n}'s letters and send them back."
+],
+"woman": [
+"Oh? You thought I wouldn't cry over {n}?",
+"Only {n} could tell when I was bluffing.",
+"{n} will want my advice. Any day now."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired without asking me first. Brave.",
+"Heh. {n} still thinks they won our bet.",
+"I taught {n} all sorts. Do remember that."
+],
+"woman": [
+"{n} was second cleverest here. Any offers?",
+"Clever {n}. I must have rubbed off.",
+"I was fond of {n}. There, I've admitted it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"There you are, {n}. I've been right all alone.",
+"Go on, {n}. Say you missed my advice.",
+"I saved my cleverest thoughts for you, {n}."
+],
+"woman": [
+"I said I was fine, {n}. They believed it!",
+"Tell me I'm wrong, {n}. I've missed it.",
+"Heh. Back already, {n}? I told everyone."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Oh, {n}? You thought you'd finished with us?",
+"Any questions, {n}, ask me. Not the others.",
+"Good, {n}'s back. I was short of listeners."
+],
+"woman": [
+"Heh. You weren't very good at retiring, {n}.",
+"See? I always said {n} would be back.",
+"Forgotten how we fight, {n}? I'll go slowly."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Save up your questions. I'll answer by letter.",
+"My brother swore you'd throw me out. Heh.",
+"Quick, one last chance to ask me anything."
+],
+"woman": [
+"Oh? You thought you'd keep me forever? Bless you.",
+"Somebody else must be right now. Take turns.",
+"You were good pupils. Mostly."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You all coped without me? Well done, you.",
+"I was the clever one there, too. Heh.",
+"Retiring was easy. Coming back may take me longer."
+],
+"woman": [
+"You asked for me back. You're learning.",
+"Oh? You thought I'd be rusty? Only slightly.",
+"If I look lost, I'm inspecting the place."
+]
 }
 },
 "own": {

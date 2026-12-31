@@ -3596,6 +3596,78 @@
 "Should I break the seal? I would, for you lot.",
 "My eye never saw this coming. What's it even for?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Only {n} ever asked if my arm was tired.",
+"They'll never learn from me where {n} lives.",
+"My cursed arm aches. It wants {n} back."
+],
+"woman": [
+"If my power wakes now, {n} won't see it.",
+"Even the cursed eye cried for {n}.",
+"{n} was the first who believed in my arm."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} always stood on my cursed side. Who will now?",
+"I release {n} from our blood oath. Good luck out there!",
+"The prophecy had {n} in it. I'll have to change it."
+],
+"woman": [
+"{n} never once laughed at the eyepatch.",
+"I never gave {n} a grand title. Is it too late?",
+"A new life for {n}! My curse is a bit jealous."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I foresaw this, {n}. I still cried.",
+"Don't retire again, {n}. The seal won't hold twice.",
+"Hold my right hand, {n}. The left one's too excited."
+],
+"woman": [
+"You're back, {n}! I've had eleven visions to tell you.",
+"Ask about my eye, {n}. Nobody did while you were away.",
+"With you home, {n}, I can take the eyepatch off sometimes."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}, did they follow you back here? Tell me quietly.",
+"So the mark called you back, {n}. Does it itch?",
+"Your place in the prophecy's still free, {n}."
+],
+"woman": [
+"Did you meet anyone else with a curse out there, {n}?",
+"Back among the cursed, {n}? I'm glad.",
+"{n} has returned! They'll need more hunters now. I feel safer."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"If they come looking, you never saw me.",
+"My arm never woke here. I think it liked you all.",
+"I'm off. If the sky turns red, that's me."
+],
+"woman": [
+"The Shadow departs! Somebody wave, would you?",
+"I'm going. What if nobody out there fears my arm?",
+"Remember me with the wind in my bandage."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"They never found me out there. I was almost lonely.",
+"Does anyone here still remember about my arm?",
+"The Shadow has returned! I feel a bit shy."
+],
+"woman": [
+"I've come out of hiding. Where do I put my bandages?",
+"Nobody out there used my title. Say it again, would you?",
+"You called me back, and my eye twitched. I had to come."
+]
 }
 },
 "own": {

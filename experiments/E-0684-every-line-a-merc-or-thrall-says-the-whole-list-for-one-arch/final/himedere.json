@@ -2098,6 +2098,48 @@
 "Somebody fix it! I'll stand here and be upset.",
 "Sell one of my cushions, then. Only one!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"woman": [
+"I never said {n} could retire. I want them back.",
+"Who'll say goodnight to me properly, now {n}'s left?",
+"I order you to make {n} visit. Please?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"woman": [
+"Fine. {n} may retire. I've decided to allow it.",
+"{n} bowed to me once. It was quite a good bow.",
+"Find me another {n}. A polite one."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"woman": [
+"Don't look at me yet, {n}. I've gone all red.",
+"Nobody spoiled me while you were away, {n}. Nobody!",
+"Hold my hand, {n}. You may."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"woman": [
+"You may walk behind me again, {n}. I saved your place.",
+"I noticed you were gone, {n}. That's a great honour.",
+"Good, {n}'s back. I want my cushions fluffed."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"woman": [
+"You may all wave until I'm out of sight.",
+"I want my chair left empty. Nobody's to sit in it.",
+"Well? Who's carrying me out?"
+]
+},
+"retire/I'm back from retirement": {
+"woman": [
+"Nobody called me princess out there. Say it, please.",
+"You asked so nicely, I forgot to make you beg.",
+"Who fetches my breakfast now?"
+]
 }
 },
 "own": {

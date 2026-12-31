@@ -3596,6 +3596,78 @@
 "Are you all right? You don't have to answer me...",
 "Give me something to do. Out of the way, somewhere..."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} picked me, out of everybody. I still don't know why...",
+"Um, may I talk about {n} sometimes? I'll keep it short.",
+"Nobody else hears me when I mumble. {n} did."
+],
+"woman": [
+"Without {n}, um, who'd notice if I went missing?",
+"Please don't fuss. It's only that {n} isn't here.",
+"I hope {n} isn't worrying about me. I'm not worth it..."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Um, I could do {n}'s chores. Just the small ones, maybe.",
+"When you write to {n}, could you squeeze in my good wishes?",
+"With {n} gone, who'll ask what I think? Um, nobody has to..."
+],
+"woman": [
+"Sorry, am I allowed to be sad? {n} and I only chatted.",
+"{n} never sighed when I was slow.",
+"If {n} writes, I don't expect to be mentioned. Really."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I saved up all my news for you, {n}. It isn't much...",
+"Could I stay near {n} today? I'll keep out of the way.",
+"Not for my sake, I know, {n}. But you came back..."
+],
+"woman": [
+"Everybody will want {n} first. I can wait my turn.",
+"Don't let me keep you, {n}. Well... maybe a little.",
+"I got a bit braver, {n}. I don't think anyone noticed."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"If all the questions get too much, {n}, I know hiding places.",
+"I did wave at {n}. It was quite a small wave...",
+"Have your old spot, {n}. I was only minding it."
+],
+"woman": [
+"Does {n} miss the other place? I don't like to ask...",
+"I practised my hello for {n}. Then I hid.",
+"You gave up a lot, {n}. Sorry. I mean, thank you."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Um, I'm off now. Nobody needs to get up.",
+"You kept me all this time. I never dared ask why...",
+"Sorry for any trouble I was. I tried to be none."
+],
+"woman": [
+"Somebody else can have my space now. It wasn't big.",
+"Would it be all right if I wrote? Only now and then...",
+"I was happy here. I should have said so, sorry."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Um, it's me again. Sorry. You did ask...",
+"Are you sure it was me you wanted back?",
+"I had my own home. I never quite dared spread out."
+],
+"woman": [
+"Please don't move anything for me. I'll fit in somewhere.",
+"I said yes quickly, before I got scared. Now I'm scared.",
+"Um, do the newer ones know I lived here? It's fine if not."
+]
 }
 },
 "own": {

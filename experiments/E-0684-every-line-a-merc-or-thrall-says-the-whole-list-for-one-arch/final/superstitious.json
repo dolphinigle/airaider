@@ -3596,6 +3596,78 @@
 "Burn that page and scatter the ash. Downwind, please.",
 "I'll put rosemary by every bed. Let me do that much."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Nobody sweep today. You'd sweep {n} away for good.",
+"My left ear's burning. Is {n} speaking of me?",
+"I keep a candle lit for {n}. Please don't blow it out."
+],
+"woman": [
+"I didn't watch {n} out of sight. You mustn't. It hurt.",
+"Turn {n}'s cup upside down. It brings people home.",
+"One magpie, the day {n} left. Just one. I cried."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Did {n} look back at the gate? Please say no.",
+"{n} was forever spilling salt. I'll miss throwing it for them.",
+"Nobody sweep today, or {n} will never come back to visit."
+],
+"woman": [
+"Not one bad sign about {n} going. I looked twice.",
+"I hid an acorn in {n}'s bag. It keeps lightning off.",
+"{n} used to touch wood for me. That was kind."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"My palm itched all week, {n}. It was you!",
+"Don't promise you'll stay, {n}. Something might hear.",
+"Turn around once, {n}. There. Now you're properly back."
+],
+"woman": [
+"Let me tie red thread round your wrist, {n}. Please.",
+"Every magpie I saw, {n}, I asked it about you.",
+"Did you keep my acorn, {n}? I worried at every storm."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Sit and count to ten, {n}. It's bad to turn back.",
+"My nose itched, {n}. That always means somebody's coming.",
+"{n}'s back. Good. The spiders can settle down now."
+],
+"woman": [
+"Did a black cat cross your road here, {n}?",
+"Here, {n}, salt for your pocket. You'll have run out.",
+"I kept a feather for you, {n}. A white one."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Who'll count the crows for you now? Somebody must.",
+"Right foot out. There. Now I can go.",
+"Others want a fearless man. You let me throw salt. Thank you."
+],
+"woman": [
+"Keep my acorn. I only ever carried it for you lot.",
+"No whistling until I'm safely there. Promise me.",
+"Some of you touch wood now. I'm proud of that. Goodbye."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I came back in backwards. It undoes the leaving.",
+"Which way does my bed face now? Not north, I hope.",
+"I asked for a sign to stay away. None came."
+],
+"woman": [
+"You asked me back, and a robin sang. That settled it.",
+"Who's been throwing the salt while I was away? Nobody?",
+"They called me a witch there. Here you only sigh."
+]
 }
 },
 "own": {

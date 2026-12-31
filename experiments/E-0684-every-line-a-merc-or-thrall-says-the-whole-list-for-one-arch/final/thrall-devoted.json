@@ -3296,6 +3296,54 @@
 "Lean on me tonight. I'd like that.",
 "Such sad news. What can I take off your hands?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I cried over {n}. Did I wake you, master?",
+"Are you missing {n} too?",
+"When you write to {n}, say I'm happy with you."
+],
+"woman": [
+"My heart's sore for {n}. It's still yours.",
+"I'll look after you for {n} as well.",
+"You let {n} go so kindly. I'm glad I'm yours."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} served you well. I watched and learned.",
+"Are you sad about {n}? I could sing for you.",
+"Before {n} went, I asked what makes you smile."
+],
+"woman": [
+"You must be proud of {n}.",
+"Don't worry over {n}. You taught them well.",
+"Rest, master. I'll do {n}'s share."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, you're back! Have you seen the master yet?",
+"You gave me {n} back. Ask anything of me.",
+"{n}! Are you hungry?"
+],
+"woman": [
+"Did anyone look after you, {n}?",
+"I still said goodnight to you, {n}.",
+"I'll sing at work today. {n}'s back!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You called and {n} came. I would too.",
+"Rest, {n}. I'll fetch and carry.",
+"{n} will keep you safe out there again."
+],
+"woman": [
+"You look happier with {n} back.",
+"Tell me what {n} needs. I'll fetch it.",
+"I'm still here, {n}, and still happy."
+]
 }
 },
 "own": {

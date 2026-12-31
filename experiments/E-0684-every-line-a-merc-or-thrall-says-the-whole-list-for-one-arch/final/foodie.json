@@ -3596,6 +3596,78 @@
 "I'm worried now. How full is the larder?",
 "I read that and let the onions burn. Me!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always got my first bite. Always.",
+"I'm learning {n}'s favourite soup by heart.",
+"I'm sending {n} my smoked cheese. The whole wheel."
+],
+"woman": [
+"Can {n} get decent butter out there? I worry.",
+"Don't offer me cake. I want {n}.",
+"I'd walk three days for supper with {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} could tell good bread by the crust.",
+"Somebody ask {n} what they eat out there!",
+"A retirement needs roast goose. Here's to {n}!"
+],
+"woman": [
+"I never found out {n}'s favourite cheese.",
+"I'd have baked {n} a plum tart. With cinnamon.",
+"{n} was good company over a stew."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Tell me every meal I missed, {n}. Slowly.",
+"Food has a taste again. {n}'s back!",
+"I found us a soup while you were away, {n}."
+],
+"woman": [
+"You got {n} back? Name a dish. I'll cook it.",
+"Dumplings alone are miserable, {n}. Never again.",
+"Please stay, {n}. I've planned us a month of dinners."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"What do they eat where you lived, {n}?",
+"{n}'s back? Then we need a bigger pie.",
+"Did you bring any cheese back, {n}?"
+],
+"woman": [
+"Good. {n} knows a ripe pear when they smell one.",
+"Still salting before you taste, {n}? Please don't.",
+"I'd have held out for truffles, {n}."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Tell the cook I loved the barley soup.",
+"Please, don't boil the cabbage so long without me.",
+"Nutmeg's packed. I can go now."
+],
+"woman": [
+"My own pot, my own fire. I'm nervous.",
+"Come and eat with me some day. All of you.",
+"One last sniff of the kitchen, then I'm off."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Does the stew here still need bay leaf?",
+"What's for supper? I'm nervous, so tell me.",
+"I'd just got my pickles right, then you asked."
+],
+"woman": [
+"Who finished my good pepper while I was gone?",
+"I've brought new recipes home. Be kind about them.",
+"Fort bread again. I'll need time to get used to it."
+]
 }
 },
 "own": {

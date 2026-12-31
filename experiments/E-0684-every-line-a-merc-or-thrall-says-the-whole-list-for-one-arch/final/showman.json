@@ -3596,6 +3596,78 @@
 "Ladies and gentlemen... no. I can't make this one funny.",
 "I always have a line ready. Not today."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Applause for {n}, please! Louder! I need it loud today.",
+"{n} was the only audience I ever got nervous for.",
+"Behold my brave face! {n} would see straight through it."
+],
+"woman": [
+"Ladies and gentlemen, I miss {n} already. No tricks today.",
+"I'll write {n} a letter in three acts, with thunder!",
+"I took a bow this morning and looked round for {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Three cheers for {n}! Come on, the back row too!",
+"A drum roll for {n}, somebody! Use a bucket!",
+"I'll take {n}'s bow for them. Thank you, thank you!"
+],
+"woman": [
+"{n} is the big news? Magnificent! I'm horribly jealous.",
+"Tonight I juggle fire in honour of {n}!",
+"Ladies and gentlemen, {n} has retired! Hats off, everybody!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Ladies and gentlemen, {n}! Forgive me, my voice has gone.",
+"I only acted cheerful without you, {n}. I can stop now.",
+"Encore! I begged for one, and it's {n}!"
+],
+"woman": [
+"Behold, {n}! And behold me, weeping in front of everyone!",
+"Homesick, {n}? I'll do cartwheels until it passes.",
+"No audience tonight, please! I just want to talk to {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"By popular demand, {n} returns!",
+"Take a bow, {n}! We're all looking at you.",
+"Well asked! The crowd was thinner without {n}."
+],
+"woman": [
+"{n}, quick, I need a partner for the flaming hoops!",
+"Trumpets for {n}! No trumpets? Then I'll do them. Ta-raa!",
+"Now I want a grand comeback too, {n}. I'm green!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Thank you, thank you! You've been a marvellous crowd!",
+"What if nobody claps where I'm going?",
+"I always looked for your face, after every bow."
+],
+"woman": [
+"Ladies and gentlemen, my final bow! Oh, my knees are shaking.",
+"Somebody be loud at supper for me. Promise!",
+"One more bow. All right, two. Then I'm going."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Ladies and gentlemen, I have returned! Please, don't get up!",
+"Do my old jokes still work here? I'm nervous.",
+"I gave up a good life. Clap hard, please."
+],
+"woman": [
+"You called for an encore? Behold!",
+"I've forgotten which stairs creak. There goes my grand entrance!",
+"Thank you, thank you! Now, where do I sleep?"
+]
 }
 },
 "own": {

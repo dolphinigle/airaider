@@ -3596,6 +3596,78 @@
 "I'm not slipping away over this. Unusual, for me.",
 "Are you all right? No, the real answer."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Only {n} ever got a straight answer from me.",
+"{n} could always tell when I was fibbing. Who will now?",
+"Ask me about {n} tomorrow. Not tonight."
+],
+"woman": [
+"I told {n} everything. Well... nearly everything.",
+"{n} left with my real name. It's in good hands.",
+"Who'll laugh at my mysterious face, now {n} has gone?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never did find out where I'm from. Pity.",
+"I still owe {n} an answer. I'll write it down.",
+"Did {n} leave happy? I notice these things. Yes."
+],
+"woman": [
+"A new life for {n}? I can recommend those.",
+"I liked {n}. You may print that much.",
+"{n} never pressed me about my past. I was grateful."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, you're back. Now I can stop pretending I'm fine.",
+"Ask me anything tonight, {n}. I'll even answer.",
+"Did I count the days, {n}? Don't ask the others."
+],
+"woman": [
+"How did you persuade {n}? I'd love to learn.",
+"Was I worried, {n}? A little. Come here.",
+"You still remember my real name, {n}? Say it quietly."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"People asked about you, {n}. I told them very little.",
+"{n}, what did you tell people about me out there?",
+"Want to hear the new rumours about me, {n}?"
+],
+"woman": [
+"So, {n}, which life did you like better?",
+"I won't ask why you came back, {n}. Not today.",
+"Two lives now, {n}? You're catching me up."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Will you wonder about me sometimes? I'd like that.",
+"Half those stories about me were true.",
+"What will I call myself now? I'm still choosing."
+],
+"woman": [
+"I usually leave without a word. You deserved better.",
+"Keep making things up about me, please.",
+"I always meant to tell you... No. Be well."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Same name as before. I thought you'd prefer it.",
+"Did I like my other life? Ask me later.",
+"I've forgotten which floorboards creak. Give me a few nights."
+],
+"woman": [
+"I don't usually come back to places. Be patient with me.",
+"They never quite worked me out there. Have you?",
+"If anyone's new here, let them wonder about me."
+]
 }
 },
 "own": {

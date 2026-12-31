@@ -3596,6 +3596,78 @@
 "Come to me if this news worries you.",
 "That's bad. Give me a minute, then I'll start."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} asked how I was. Nobody else thinks to.",
+"I'm sad about {n}. I'll still be up at dawn.",
+"I haven't moved {n}'s cup."
+],
+"woman": [
+"Who do I lean on, now {n} has gone?",
+"I helped {n} pack. That was the hardest job yet.",
+"I'll write to {n} every week, same evening."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I never had to look round for {n}. I'll miss that.",
+"Which chores were {n}'s? I'll take two.",
+"I hope somebody there helps {n} carry things."
+],
+"woman": [
+"I counted heads last night and still counted {n}.",
+"Did {n} get there safely? I'd like to know.",
+"I'll keep {n}'s bunk aired, just in case."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I slept through last night, {n}. First time in ages.",
+"Your blanket's dry, {n}. I kept it aired.",
+"{n}'s back. I've miscounted the flour twice today."
+],
+"woman": [
+"Tell me everything, {n}. My chores can wait tonight.",
+"Was it hard to come back, {n}? I'll help.",
+"I worried about you daily, {n}. I never said."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"One of the stairs is loose now, {n}. Mind your step.",
+"Good to have you behind me again, {n}.",
+"Need anything carried up, {n}?"
+],
+"woman": [
+"I'm glad it's you, {n}. I know how you work.",
+"Anything you've forgotten, {n}, just ask me.",
+"With {n} back, I'll worry less on jobs."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Somebody else has to check the gate tonight.",
+"I'll miss being needed here. I hadn't expected that.",
+"I've written down everything that leaks, sticks or squeaks."
+],
+"woman": [
+"You'll manage. I wouldn't go if I doubted it.",
+"Share my chores out. Don't give one person the lot.",
+"Thank you for trusting me. I liked that."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who's been locking up? I'd like to thank them.",
+"I keep waking up for my other job.",
+"I finished my work there first. Now I'm yours."
+],
+"woman": [
+"Show me what's changed. I'll know it by tonight.",
+"I've only unpacked half my bag so far.",
+"You asked, I said yes. I'll stand by it."
+]
 }
 },
 "own": {

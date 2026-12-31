@@ -3596,6 +3596,78 @@
 "My mother always sat down for bad news. I've sat down.",
 "Do we talk about it, or do we look at the floor?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I copied everything from {n}. Who do I copy now?",
+"{n} has left. How long should I look sad?",
+"People pat my arm about {n}. I pat them back."
+],
+"woman": [
+"{n} always told me when to laugh. Somebody else must.",
+"Explain missing someone. I should do it properly for {n}.",
+"I tried crying for {n}. Only one eye worked."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Good for {n}. Did I say that warmly enough?",
+"{n} never stepped back when I stood close. Most people do.",
+"Do we cheer for {n}, or sigh? I've practised both."
+],
+"woman": [
+"{n} once explained a joke to me. Ha, ha. I see now.",
+"Goodbye, {n}. I'm told one says it anyway.",
+"Now {n} can sleep without me watching."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You're back, {n}. I kept your smile in practice.",
+"Stand still, {n}. I have to learn you again.",
+"My heart did nothing, {n}. I still came to you first."
+],
+"woman": [
+"Nobody else corrects my laugh, {n}. Ha, ha. Well?",
+"Tonight I can count your breaths again, {n}.",
+"You asked and {n} came. How does that work?"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Welcome back, {n}. My eyes should be smiling too. Are they?",
+"Everyone's pleased about {n}. I'm standing with them.",
+"Shake my hand, {n}. Say when to let go."
+],
+"woman": [
+"Were you happy out there, {n}? Describe it slowly.",
+"Hooray, {n}. Was that too quiet?",
+"I'll stand very near you at supper, {n}. That's friendly."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm leaving. You can all sleep with both eyes shut now.",
+"Somebody cry, please. I'd leave knowing how it's done.",
+"My chest is the same as yesterday. Goodbye, all."
+],
+"woman": [
+"New people will meet me soon. I'll smile with fewer teeth.",
+"Which of you is sad I'm going? Hold still. I'm learning it.",
+"Farewell. Ha, ha. No, that was the wrong one."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked me back and I said yes. Should I have hesitated?",
+"I learned a new laugh while I was away. Ha, ha. Better?",
+"I gave up my home. People wait for me to sigh."
+],
+"woman": [
+"You'll have to get used to me again. Take your time.",
+"Tonight I'll relearn how you all snore.",
+"Should I be homesick now? Tell me how it starts."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "I'm staying, leader! Whatever happens, I'm staying!",
 "We get up again! All of us!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I cried over {n}. I admit it!",
+"Train with me? I can't sit still without {n}.",
+"I'll make {n} proud! Starting today!"
+],
+"woman": [
+"How do I get better at missing {n}?",
+"{n} believed in me first. Before I did!",
+"I'm not fine without {n}. I will be! Promise!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I never did beat {n}! Not once!",
+"Did I thank {n} enough? I don't think so!",
+"I'll work for two, now {n}'s gone!"
+],
+"woman": [
+"Now {n}'s the new one somewhere! Good luck!",
+"{n} never went easy on me. I loved that!",
+"Three cheers for {n}! Again! Louder!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Watch me! I've got so much better!",
+"You're back, {n}! I'm crying and I don't care!",
+"Did you worry about me, {n}? I stood up every time!"
+],
+"woman": [
+"I tried not to miss you, {n}. I failed!",
+"I'll make coming back worth it, {n}! I promise!",
+"With {n} here, I can do anything!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I'm still the greenest, {n}! Not for long!",
+"Feeling rusty, {n}? We can practise together!",
+"Let me carry something, {n}! Anything!"
+],
+"woman": [
+"I'll catch up with you this time, {n}!",
+"{n}'s back! I've saved up so many questions!",
+"You started over twice, {n}? I want that courage!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I came here knowing nothing! Thank you!",
+"One more lap of the yard, then I'll go!",
+"I'll be the best beginner they've ever had!"
+],
+"woman": [
+"Knock me down once more before I go!",
+"Somebody else gets to be the rookie now!",
+"I'll get my new job wrong, then right!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I've gone rusty, I admit it! Drill me!",
+"Start me at the bottom! I'll climb back up!",
+"You asked, and I ran all the way!"
+],
+"woman": [
+"Am I the new one again? Right! Again!",
+"I still practised out there! Every morning!",
+"I miss my home. I'll work through it!"
+]
 }
 },
 "own": {

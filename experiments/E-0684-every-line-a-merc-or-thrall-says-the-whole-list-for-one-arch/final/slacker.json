@@ -3596,6 +3596,78 @@
 "I should've slept till the next paper.",
 "Ugh. I'd stay in bed, but you'd all worry."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Doing nothing was better with {n} beside me.",
+"Ugh. I'd actually walk to see {n}.",
+"Give my jobs to somebody else. I'm missing {n}."
+],
+"woman": [
+"Can't even nap properly since {n} left.",
+"Everyone calls me idle. {n} called me restful.",
+"I'm writing to {n}. A whole page. Myself."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} covered my watch once. Never even moaned.",
+"No more night watches for {n}. Lucky thing.",
+"Somebody write to {n} for me. Say nice things."
+],
+"woman": [
+"{n} left here for another job? Another one?",
+"Yawn... I'll miss {n}. There, I said it.",
+"{n} retired and never told anyone where I nap."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I ran to the gate for you, {n}. Ran!",
+"Budge up, {n}. I've missed leaning on you.",
+"No jobs for me today. {n}'s home."
+],
+"woman": [
+"Leave the unpacking, {n}. Come and laze with me.",
+"You're staying, {n}? I can stop worrying? Worrying's exhausting.",
+"Now you're back, {n}, wake me early. I mean it."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You got out, {n}. What made you come back?",
+"Oh good, {n}. You can have your chores back.",
+"All that packing, twice? I'm tired for you, {n}."
+],
+"woman": [
+"I'll show you my new napping spot, {n}.",
+"Did you get to sleep in out there, {n}?",
+"Go easy this week, {n}. I'll show you how."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Look after my chair, would you?",
+"Funny. I never thought I'd be sorry to leave work.",
+"Whoever gets my chores now... sorry about the pile."
+],
+"woman": [
+"Thanks for never quite giving up on me.",
+"Bye, then. No, don't get up.",
+"My brother said I'd not last a week here."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I said yes half asleep. Still, here I am.",
+"Who's doing my old chores? Let them carry on.",
+"Start me back on something small. Standing about, maybe."
+],
+"woman": [
+"Do we still get up so early here?",
+"I'd just got my old place how I liked it.",
+"Ask me next week if I'm glad I came back."
+]
 }
 },
 "own": {

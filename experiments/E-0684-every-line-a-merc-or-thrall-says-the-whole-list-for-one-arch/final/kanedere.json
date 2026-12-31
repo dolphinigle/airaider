@@ -3596,6 +3596,78 @@
 "I've been poor before. I'd do it again with you.",
 "Tell me the worst, then let me spoil you a little."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"How much to have {n} back by supper?",
+"I'm sending {n} my best ring. Yes, the real one.",
+"{n} liked me broke. Who else ever will?"
+],
+"woman": [
+"I'd sell every ring I own for one evening with {n}.",
+"{n} never once asked what I'd spent.",
+"Don't wave your purse at me today. I want {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"If {n} owed me anything, forget it. I'm feeling fond.",
+"I wonder what {n} earns now.",
+"Splitting the loot with {n} was always such a pleasure."
+],
+"woman": [
+"When {n} gets rich, remind them we were friends.",
+"{n} always noticed when I'd bought something. You lot never do.",
+"Let's all chip in for {n}. Something silver, for the new home."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Whatever {n} is asking, pay it. Please. I'll chip in.",
+"Take half my purse, {n}. I'm quite serious.",
+"{n}, show me what you've brought later. Look at me first."
+],
+"woman": [
+"{n}! I didn't even look at your purse!",
+"Did you come back poor, {n}? I don't even mind.",
+"Nobody borrow {n} tonight. That one's mine."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}, what did they pay you out there? Whisper it.",
+"Lovely, {n}'s back. Payday needs good company.",
+"I never asked {n} for a loan before. Now I can!"
+],
+"woman": [
+"Good, {n}'s back. Nobody else haggles with me properly.",
+"Did you bring me anything, {n}? Small and shiny will do.",
+"{n}, come and see everything I bought while you were gone."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My last wages, please. And your hand, for a moment.",
+"I own a home. Me! I'm terribly attractive now.",
+"Write to me. Put something shiny in."
+],
+"woman": [
+"I'll miss your purse. I'll miss you longer, I think.",
+"They said I'd have to marry a home. I bought one!",
+"Let me hug the pay chest once more."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who's the richest here now? Introduce me.",
+"I came back without asking about wages. Am I ill?",
+"I'm homesick for my old place. May I polish your silver?"
+],
+"woman": [
+"I had nice things of my own there. Be patient with me.",
+"Strange, sharing a roof again. Nobody touch my jewellery box.",
+"Take me to market soon. I'll feel at home then."
+]
 }
 },
 "own": {

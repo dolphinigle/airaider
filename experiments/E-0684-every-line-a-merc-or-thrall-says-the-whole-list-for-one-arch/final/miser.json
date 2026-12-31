@@ -3596,6 +3596,78 @@
 "Thin soup until we're over this. I'll make it.",
 "Nobody sell anything in a panic. You'll get half price."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} never once asked what's in my chest.",
+"Burn a second candle. {n} liked a bright room.",
+"Nobody sells {n}'s things. Nobody!"
+],
+"woman": [
+"What does a letter to {n} cost? Fine. Send two.",
+"I cut my crust in half again. {n}'s not here.",
+"I can't spare {n}. I can't."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"A whole home to heat! Can {n} afford that?",
+"{n} owed me two coins. Let them keep it.",
+"Did {n} leave any candle ends?"
+],
+"woman": [
+"{n} always scraped the pot clean. I respected that.",
+"{n} must have saved hard. Well done.",
+"Don't bin that page about {n}. I'm keeping it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Light another candle. Light two!",
+"Have my crust, {n}. The soft end.",
+"I kept your letters, {n}. I never reused the backs."
+],
+"woman": [
+"Whatever it cost to fetch {n}, I'm not complaining.",
+"I put a coin by for you, {n}. Every week.",
+"I saw {n} and lost count."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Good. {n} never wastes a crumb.",
+"Share my candle, {n}. It's cheaper for us both.",
+"{n}'s back? I'll still lock the chest. No offence."
+],
+"woman": [
+"What do they charge for bread out there, {n}?",
+"Did you save much, {n}? Whisper it.",
+"I sold your old spoon, {n}. I'll buy it back."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I've counted it all again. It's enough. I'm off.",
+"Careful with that chest! It's coming with me.",
+"Blow the candles out after me. Promise?"
+],
+"woman": [
+"One coin each. Take it before I change my mind.",
+"No hired cart. I'll walk.",
+"Who'll watch your spending now? I'll lie awake over it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'd just got that home cheap to run. Pity.",
+"New faces. I'll sleep on my chest for now.",
+"Moving house twice! I carried the chest myself, both times."
+],
+"woman": [
+"Show me the accounts. I worried the whole time.",
+"I had my own larder there. I knew every crust.",
+"I need a new hiding place. Don't watch."
+]
 }
 },
 "own": {

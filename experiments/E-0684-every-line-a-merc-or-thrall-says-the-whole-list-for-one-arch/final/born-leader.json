@@ -3596,6 +3596,78 @@
 "Who's taken it hardest? I'll go to them.",
 "Leave the worrying to me. You get some sleep."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always asked how I was holding up.",
+"Only {n} ever saw me unsure.",
+"Give me jobs, plenty of them. I'm missing {n}."
+],
+"woman": [
+"I still count heads and look for {n}.",
+"I'd order {n} back, if I were selfish.",
+"Stand close today, all of you. {n} has left."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Who leaned on {n}? Come and lean on me.",
+"{n} never needed an order twice.",
+"Good for {n}. That's one I needn't worry about."
+],
+"woman": [
+"Close up, everyone. {n} leaves a gap.",
+"I'd have followed {n}, if they'd ever led.",
+"Somebody write to {n}. Say we're all still standing."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Give me your worries, {n}. Then take mine.",
+"Now I can be unsure out loud again, {n}.",
+"Are you all right, {n}? Truly? Then so am I."
+],
+"woman": [
+"I held up, {n}. I'm tired of holding up.",
+"You asked {n} back. I never dared to.",
+"Argue with me, {n}. Nobody else does it properly."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Make room, everyone. {n} is one of us again.",
+"I count heads every night, {n}. Good to count yours again.",
+"Did you want to come back, {n}? Truly?"
+],
+"woman": [
+"Don't prove anything this week, {n}. That's an order.",
+"Anything you need, {n}? Come to me first.",
+"{n} is back. Be kind, and don't crowd them."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"You'll manage without me. I've watched you do it.",
+"Only myself to lead now. Wish me luck.",
+"Stand together when I've gone. That's all I ask."
+],
+"woman": [
+"No orders today. Just thank you, all of you.",
+"Is everyone all right? Good. Then I can go.",
+"Let somebody worry about you, too. I never did."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back. Who needs me first?",
+"I worried about you all, even out there.",
+"You asked, so I came. Now, how are you?"
+],
+"woman": [
+"Who looked after you while I lived elsewhere? Well done.",
+"I gave something up for this. Let's do it well.",
+"I'm out of step with you all. Bear with me."
+]
 }
 },
 "own": {

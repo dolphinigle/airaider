@@ -3596,6 +3596,78 @@
 "I had something cheerful to say. I can't think of it now.",
 "Come and sit by me, somebody. I'll hold your hand and hush."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I turned round to tell {n} something. Twice! No, three times today!",
+"{n} knew all my stories and still asked how they ended.",
+"Talk to me, please. About {n}, or soup, I don't mind!"
+],
+"woman": [
+"I'm happy for {n}! I am! Oh, now I'm crying. Anyway!",
+"Nine things to tell {n} already! Ten! Oh, I hate this.",
+"Never did {n} tell me to hush. Not ever, imagine!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"So how does retiring work? {n} never said! I should've asked.",
+"A good listener, {n}. Or asleep. No, listening, definitely!",
+"Let's talk about {n} tonight! I'll start, I've got loads!"
+],
+"woman": [
+"Did I wish {n} luck? I did! Somewhere in the middle, I think.",
+"Oh, {n} will do well! I've told the whole fort so.",
+"{n} liked my long stories. Even the one about the ferry!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I still talked to you, {n}. You just weren't here to answer.",
+"Tell me all of it, {n}. I'll hush. I will, watch me!",
+"I've lost my words, {n}. Me! Give me a moment."
+],
+"woman": [
+"Have you got all night, {n}? I've saved up so much!",
+"Don't go to bed yet, {n}. I've only just started!",
+"Thank you for asking {n} back! Oh, and thank you again!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"So much has happened, {n}! Well, not much, but I'll tell you!",
+"Why did you say yes, {n}? The food? The company? Me?",
+"Walk with me, {n}, I'll catch you up on the gossip!"
+],
+"woman": [
+"Oh, {n}, how was it? Start at the beginning, I love beginnings!",
+"I've told the new ones all about you, {n}! Nice things. Mostly.",
+"If it feels strange, {n}, come and chat. I'm always up!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Well, I'm off! Oh, and another thing... no, it's gone. Bye!",
+"Somebody talk at supper, please. I can't bear to think of it silent.",
+"They said I'd never stop talking long enough to leave. Nearly true!"
+],
+"woman": [
+"Thank you for listening, all of you. I know I go on.",
+"I had a speech! It was long. Anyway, I loved it here.",
+"Finish my stories for me, will you? You know how they go!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who's new? Introduce me! No, don't, I'll do it myself.",
+"I talk faster when I'm nervous. Am I talking fast? I am!",
+"You asked, and I said yes straight off! Then I worried. Anyway, hello!"
+],
+"woman": [
+"I gave up a good life, you know. Oh, I'm fine! Talk to me.",
+"Do people still chat after supper? Please say they do!",
+"I'm back, and all my gossip's out of date! Who's fallen out?"
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "Mum said come home any time. I'm finding my shoes.",
 "I hate this. What can I carry? Something light?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} is safe now. So why do I feel sick?",
+"I was only brave when {n} was looking.",
+"Write soon, {n}. Tell me you've still got all your fingers."
+],
+"woman": [
+"Buy a good strong lock, {n}. Promise me.",
+"{n} always knew which noises at night were nothing.",
+"I never minded {n} seeing me shake."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} got out in one piece. That's how it's done!",
+"I'll miss {n}. They never laughed when I ducked.",
+"Can anyone retire, or only {n}?"
+],
+"woman": [
+"Lucky {n}. They can hear a war horn and roll over.",
+"If it gets bad here, I'm running straight to {n}'s.",
+"{n}'s retired? Who do I tell when I'm scared?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! You were safe! Why would you come back here?",
+"Stay close to me, {n}. No, closer than that.",
+"You said yes to swords, {n}? Oh, come here."
+],
+"woman": [
+"I ran towards something today. It was {n}!",
+"If {n} goes on a job, I'm going too. Oh, help.",
+"Promise me you'll still duck, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"But you'd got out, {n}! You were out!",
+"What did they offer you, {n}? Was it thicker armour?",
+"I'll save you a seat by the thick wall, {n}."
+],
+"woman": [
+"I tested the back gate for you, {n}. It still opens.",
+"Are you mad, {n}? I'm pleased, but are you mad?",
+"Oh good, {n}'s back. I feel a bit safer already."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"No last job, thank you. I'm going while I'm whole.",
+"They all wanted a hero. I'm so glad I didn't listen.",
+"Look after yourselves. Run sooner than you think you should."
+],
+"woman": [
+"Come with me, all of you. Nobody has to get stabbed.",
+"Why are my knees shaking? Nothing's even chasing me.",
+"Nobody wake me for a battle again. I mean it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I was safe. I was completely safe. What have I done?",
+"I said yes before I asked how dangerous it was.",
+"Were these walls always this thin? I remember them thicker."
+],
+"woman": [
+"You asked nicely, so I'm back. Any dull jobs going?",
+"I'd finally stopped sleeping with my boots on. Oh well.",
+"I came back, but I'm not going in front. Agreed?"
+]
 }
 },
 "own": {

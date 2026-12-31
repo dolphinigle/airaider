@@ -3596,6 +3596,78 @@
 "Who's hit hardest by this? Send them to me.",
 "I was so sure of this week. How foolish."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Every plan I have still has {n} in it.",
+"By the way, has {n} written to anybody yet?",
+"Ask {n} back one day. I'll tell you when."
+],
+"woman": [
+"Who hears my real plans now? It was always {n}.",
+"I'm going to visit {n}. I've three routes already.",
+"Would it be wicked to arrange {n} a reason to visit?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired? Quite right. Now I must redo everything.",
+"I had a bet on {n} staying. I've paid up.",
+"By the way, who did {n} tell first?"
+],
+"woman": [
+"{n} never minded being part of my plans.",
+"Let's send {n} a surprise. I'll arrange it all.",
+"{n} always asked what I was really after. I liked that."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, I've so many plans to tell you.",
+"Next time you go anywhere, {n}, warn me first.",
+"By the way, {n}, I never let anybody take your seat."
+],
+"woman": [
+"Are you happy to be back, {n}? The truth, now.",
+"I had four schemes to bring {n} back. You simply asked!",
+"No scheming tonight, {n}. I'm too happy."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Ah, {n}. I've a small plan that needs you.",
+"By the way, {n}, what do people out there say about us?",
+"{n} came back, and nobody warned me?"
+],
+"woman": [
+"Walk with me, {n}. You've a lot of gossip to catch up on.",
+"Let {n} settle in. My little favours can wait a week.",
+"All according to plan, {n}. Well, I'd hoped."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I was fond of you all. That was never a trick.",
+"No hidden reason, I promise. I'm simply going.",
+"By the way, look after the quiet ones for me."
+],
+"woman": [
+"I've hidden a surprise for each of you. Do look.",
+"Who'll keep an eye on everybody now? You?",
+"Let the cook win an argument sometimes. I always did."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who's friends with whom these days? I'm badly behind.",
+"I had next year all planned, out there. Never mind.",
+"I said yes gladly. Now, what haven't you told me?"
+],
+"woman": [
+"I never planned a way back. Careless of me.",
+"Give me a week. I don't know who to ask yet.",
+"By the way, does anybody here still play chess?"
+]
 }
 },
 "own": {

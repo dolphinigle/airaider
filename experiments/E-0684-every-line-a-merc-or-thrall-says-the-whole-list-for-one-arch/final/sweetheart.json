@@ -3596,6 +3596,78 @@
 "Don't you carry this all by yourself.",
 "I'm staying up tonight. My door's open, any hour."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I hope somebody there asks {n} how the day went.",
+"I'm happy for {n}. I've cried twice, but I'm happy.",
+"Still saving {n} a seat. Silly, isn't it?"
+],
+"woman": [
+"If {n} ever needs me, I'm going. Don't try to stop me.",
+"I said good night to {n} yesterday. Nobody was there.",
+"No more wounds for {n}. I'm so thankful."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Did {n} take enough food for the road?",
+"I liked working beside {n}. I hope they know that.",
+"Good for {n}. No more cuts to clean."
+],
+"woman": [
+"Is everybody all right? It feels odd without {n}.",
+"I hope they're kind to {n} at the new job.",
+"{n} left us safe and well. That's lovely."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You're home, {n}. Give me a minute, I'm going to cry.",
+"From now on, {n} stays where I can see them.",
+"Was it hard to leave it all behind, {n}?"
+],
+"woman": [
+"I've got {n} back, and now I'm frightened for them again.",
+"You asked {n} back, so keep them safe. Promise me.",
+"No more worrying from far away. {n} is here."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Hello again, {n}. How are you, really?",
+"Has somebody made up a bed for {n}? I'll do it.",
+"Don't rush {n} into a fight, please. Let them settle."
+],
+"woman": [
+"Welcome back, {n}. Any new scars I should know about?",
+"It's good to have {n} to fuss over again.",
+"I owed {n} a letter. Now I can just say hello."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Are you all right? I can stay another minute.",
+"Who'll check your cuts now? Promise you'll wash them.",
+"I never liked hurting anybody. I can stop now."
+],
+"woman": [
+"Don't wave too long, you'll get cold.",
+"I'll still worry about you from there, you know.",
+"Be gentle with whoever gets my bed."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Hello, I'm back. Have you been looking after yourself?",
+"I said goodbye to some lovely friends to come back.",
+"I feel a bit new again. Would somebody sit with me?"
+],
+"woman": [
+"You asked, and I'd never stopped worrying about you.",
+"Be patient with me. I've forgotten where the bandages go.",
+"Who's joined since I left? I'd like to say hello properly."
+]
 }
 },
 "own": {

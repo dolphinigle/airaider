@@ -3596,6 +3596,78 @@
 "We'll recover. I'd say two weeks.",
 "Wake me if it gets worse."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} has left. This one is personal.",
+"Only {n} knew where I go after hours.",
+"I still save my report for {n}."
+],
+"woman": [
+"Nobody but {n} ever dared correct me.",
+"If {n} needs me, I leave within the hour.",
+"{n}'s absence is noted. Hourly."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I never had to ask {n} twice.",
+"{n} retired in good order. I approve.",
+"Whoever replaces {n} had better be punctual."
+],
+"woman": [
+"{n}'s duties need covering? Consider it done.",
+"I'd sign a reference for {n}. Gladly.",
+"Without {n}, we plan more carefully."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"For you, {n}, I'm never off duty.",
+"I've miscounted twice today, {n}. That's your doing.",
+"Stay close, {n}. It's not an order."
+],
+"woman": [
+"My evening is yours, {n}. All of it.",
+"Are you well, {n}? I want a full report.",
+"It's personal, {n}. With you it always was."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Standards slipped without you, {n}.",
+"Has anyone briefed you, {n}? Allow me.",
+"Good to have you, {n}. We start at dawn."
+],
+"woman": [
+"The rules haven't changed, {n}. Nor have I.",
+"Anything to carry in, {n}? Consider it done.",
+"{n} is back. That's one person I needn't check."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"No debts, no grudges. I'm off.",
+"Keep the standard up. I'll hear if you don't.",
+"I was proud to serve here. That's all."
+],
+"woman": [
+"You always dealt fairly with me. Thank you.",
+"Contract closed. I hadn't expected it to hurt.",
+"Whoever takes my post, train them properly."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I gave up a good post for this.",
+"Back on duty, as agreed.",
+"I ended things properly there. It wasn't easy."
+],
+"woman": [
+"You only had to ask once.",
+"Brief me as you would a newcomer.",
+"I'm out of practice here. I'll correct that."
+]
 }
 },
 "own": {

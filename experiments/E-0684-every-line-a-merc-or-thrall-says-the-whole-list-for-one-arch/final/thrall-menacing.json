@@ -3296,6 +3296,54 @@
 "Read me the worst part again. Slowly.",
 "Bad news doesn't upset me. Does it upset you?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I behaved for {n}. Now I'll behave for you.",
+"I know {n}'s footsteps. I still listen for them.",
+"Nobody had better trouble {n} out there."
+],
+"woman": [
+"You let {n} go in peace. I noticed that.",
+"I only ever smiled properly for {n}.",
+"When {n} writes, you'll tell me. Won't you?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} would turn their back to me. Few do.",
+"I know {n}'s secrets. I'll go on keeping them.",
+"Lucky {n}. I wish them long, long years."
+],
+"woman": [
+"{n} left with all their fingers. Lovely.",
+"I'd grown used to {n}. That's rare.",
+"Do write to {n}. Say I'm thinking of them."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Did anyone hurt you out there, {n}? Names, please.",
+"{n}. Come closer. I'd never bite you.",
+"There you are, {n}. Now I can be patient again."
+],
+"woman": [
+"You smell of somewhere else, {n}. It'll pass.",
+"I'll sleep tonight, {n}. The guards will be glad.",
+"I know your step, {n}. I heard you come back."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You brought {n} back. That was wise of you.",
+"I remember everything you told me, {n}. Everything.",
+"Nobody took your place, {n}. I watched."
+],
+"woman": [
+"{n}'s back. Somebody should warn our enemies.",
+"Stop by my cell tonight, {n}. I'll be awake.",
+"Few people here talk to me, {n}. You did."
+]
 }
 },
 "own": {

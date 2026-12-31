@@ -3596,6 +3596,78 @@
 "Who can we call on? I'm owed a few favours.",
 "Heads up, all of you. They'll watch how we take this."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Every step up, I took to {n} first. Who now?",
+"I'd planned my whole rise with {n} beside me.",
+"Promote me tomorrow, and {n} won't be there to see it."
+],
+"woman": [
+"{n} never asked what I was worth. I miss that.",
+"I'll make {n} proud, even from here.",
+"I know everyone who matters here, and I only want {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Who takes over {n}'s duties? I'm willing.",
+"{n} left with a good name. I want that too, someday.",
+"Did {n} have to start at the bottom again?"
+],
+"woman": [
+"{n} could have risen here. Why stop now?",
+"{n} made the paper. I'm pleased, and a little jealous.",
+"I'll put in a good word for {n} wherever I can."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Stand beside me, {n}. I want everyone to see us.",
+"{n}, I had nobody to bring my good news to.",
+"Send {n} and me out together. We'll both rise."
+],
+"woman": [
+"I'd give up a promotion for this, {n}. Don't repeat that.",
+"{n}'s back, and I've forgotten every plan I had today.",
+"You gave up your own place, {n}? Could I have done that?"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Do you keep your old standing, {n}? I would insist on it.",
+"You were asked back by name, {n}. I envy that.",
+"Good, {n}. I work harder with you around."
+],
+"woman": [
+"I hope you asked for good terms, {n}.",
+"Come, {n}, I'll explain who matters here these days.",
+"Side with me again, {n}. We did well together."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Give my place to somebody hungry, will you?",
+"New work, new people. I'll know all their names by Friday.",
+"Keep my name on your books."
+],
+"woman": [
+"One last handshake. This one's only because I like you.",
+"I meant to run this place one day. You were lucky.",
+"Speak well of me. I'll do the same."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I had a position of my own. What do I have here?",
+"You sent for me. I'm still rather proud of that.",
+"Do I start from the bottom again?"
+],
+"woman": [
+"Does my name still count for anything here?",
+"I said yes too quickly. I never even asked about promotion.",
+"Use me soon. I feel like a newcomer."
+]
 }
 },
 "own": {

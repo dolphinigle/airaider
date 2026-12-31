@@ -3596,6 +3596,78 @@
 "You came through worse! I know all those stories!",
 "Lean on me for a change. I'm ready."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} sat through all my stories about you. Twice!",
+"My first letter to {n} is already four pages about you.",
+"You're amazing, but you're not {n}. I'm lost today."
+],
+"woman": [
+"Do you ever cry? I did, when {n} left.",
+"{n} always knew when I was being me, not you.",
+"Chin up, you always say. It's hard without {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Did {n} ever copy your walk too? Or just me?",
+"Retire, like {n}? Not until I'm half as good as you.",
+"Good luck, {n}! Let them all know who you served with!"
+],
+"woman": [
+"Would you ever retire like {n}? Please say no!",
+"{n} saw you on jobs I missed. I should've asked more!",
+"Are you proud of {n}? I want to earn that too."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! I walk just like our leader now, watch!",
+"You brought {n} back. That's my favourite of all your deeds.",
+"{n} said yes to you! You're amazing!"
+],
+"woman": [
+"What words did you use on {n}? I'll learn them all!",
+"I tried being like you without {n}. It was lonely.",
+"Send me out with {n}! We'll both make you proud!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You asked for {n} by name? I'm so jealous!",
+"Does {n} remember your old battles? I need to compare notes!",
+"{n} always says when I'm copying you badly. Good, I need that!"
+],
+"woman": [
+"Welcome back, {n}! There, I said it just like you would.",
+"How did you know to ask {n}? Teach me that!",
+"{n} hasn't heard about your latest wins! Can I do it?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Goodbye! You were better than all the stories.",
+"Can I still write and ask for the old stories?",
+"Everyone I meet will hear about you. Everyone!"
+],
+"woman": [
+"How do you leave without looking back? I can't.",
+"Did I ever get it right? Being like you, I mean.",
+"You're amazing! There, I've said it one last time."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked for me! Me! I said yes straight away.",
+"They got sick of hearing about you at my old job.",
+"I'm rusty. Can I watch you train tomorrow?"
+],
+"woman": [
+"Even out there, I still wanted to be you.",
+"Do I still belong here? You always look so sure.",
+"Is there still room near you at supper?"
+]
 }
 },
 "own": {

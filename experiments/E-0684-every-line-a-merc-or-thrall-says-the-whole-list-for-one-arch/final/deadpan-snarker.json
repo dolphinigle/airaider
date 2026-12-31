@@ -3596,6 +3596,78 @@
 "Any more? I'd rather be miserable all in one go.",
 "Who do I complain to? I've got a list."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I keep saving up remarks for {n}. It's getting crowded.",
+"{n}'s retirement plan had no holes. I checked twice.",
+"My letter to {n} came out sincere. Burn it."
+],
+"woman": [
+"{n} always knew when I was joking. Good luck, everyone.",
+"Nobody be nice to me about {n}. I might crack.",
+"I'm thrilled for {n}. This is my thrilled face."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired on purpose? We can do that?",
+"So {n} made a plan and it worked. Unsettling.",
+"Lovely. And who gets {n}'s share of the work?"
+],
+"woman": [
+"{n} left in one piece. That's just bragging.",
+"I'd got used to {n}. Serves me right.",
+"Good for {n}. No, I actually mean it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Sit down, {n}. I've saved you all my complaints.",
+"{n}'s back. This is me overjoyed. Take a good look.",
+"You were out, {n}. Safe. What were you thinking?"
+],
+"woman": [
+"Look away, {n}. I'm about to smile.",
+"Are you staying, {n}? I'll only ask twice a day.",
+"Nobody else gets my jokes, {n}. They think I'm ill."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Nothing's been fixed, {n}. I thought you'd worry.",
+"Good to see you, {n}. I'll deny that later.",
+"So retirement wears off. Good to know, {n}."
+],
+"woman": [
+"{n} came back willingly? Somebody check their head.",
+"I'd only just finished missing you, {n}. What a waste.",
+"You heard the offer and still said yes, {n}? Bold."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Try not to fall apart. I mean the walls.",
+"Who'll find the hole in the plan now?",
+"I'll miss this place. Don't print that."
+],
+"woman": [
+"Well. That's enough nearly dying for me.",
+"This is my sad face. You've seen it before.",
+"Check every plan twice. I won't be there to sigh."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I had a nice safe life. I've fixed that.",
+"You asked, I said yes. We're both to blame.",
+"I even missed the draught. That worried me."
+],
+"woman": [
+"Out there they kept asking me to smile. Never again.",
+"Be patient. I've forgotten which stair wants me dead.",
+"Did anyone mend anything while I was gone? No? Good."
+]
 }
 },
 "own": {

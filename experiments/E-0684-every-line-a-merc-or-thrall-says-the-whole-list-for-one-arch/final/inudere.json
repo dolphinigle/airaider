@@ -3596,6 +3596,78 @@
 "I looked for something nice to bring you. I'm still looking.",
 "Can I sit by you? I won't say a word."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Nobody's well done sounds like {n}'s.",
+"I keep getting up to go after {n}.",
+"Am I still good? {n} always said so."
+],
+"woman": [
+"Please, pat my head. {n} isn't here to.",
+"I'm saving up all my good deeds for {n}.",
+"If I work really hard, will {n} hear of it?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} could really leave you? I couldn't!",
+"I'll do {n}'s chores too! Will you notice?",
+"Did {n} get a pat before going? I hope so."
+],
+"woman": [
+"{n} never minded me trotting along behind.",
+"I hope somebody out there says well done to {n}.",
+"I hardly cried when {n} moved out! Was that good?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! I was good the whole time! Ask anyone!",
+"Go anywhere you like, {n}. I'm right behind you.",
+"Please don't go again, {n}. I'll be so good."
+],
+"woman": [
+"Was I good at waiting, {n}? It was hard.",
+"Say my name, {n}. I've missed how you say it.",
+"So many good deeds to show you, {n}! Sit down!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You came when you were called, {n}! Well done!",
+"Did they praise you out there, {n}? Often?",
+"Let me carry your things, {n}! I'm good at carrying!"
+],
+"woman": [
+"{n}'s back, but I'm still your favourite, right?",
+"Have a pat on the head, {n}. I'll share.",
+"Need anything fetched, {n}? I'm still the quickest!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"One more pat? It has to last me.",
+"Was I good? All the way through, I mean?",
+"If you whistle, I'll hear it. I'm sure I will."
+],
+"woman": [
+"Don't look sad, or I'll run straight back to you.",
+"I'll be good out there too. I promise!",
+"I did my best every single day. Did you see?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You called and I ran! Was I quick?",
+"Nobody out there patted my head. Not once.",
+"Let me stay behind you until I know my way."
+],
+"woman": [
+"Is the place right next to you still free?",
+"I had to praise myself out there. It's not the same.",
+"I gave up my own home. That was good, wasn't it?"
+]
 }
 },
 "own": {

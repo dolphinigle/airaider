@@ -3596,6 +3596,78 @@
 "Sure, it's bad. What do you need?",
 "Don't go by my face. I'm upset too."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always saw through my shrug.",
+"Might visit {n}. Might leave tonight.",
+"{n} laughed at me. Nobody else dares."
+],
+"woman": [
+"Got a long job? {n}'s gone.",
+"Happy for {n}. Ask me again tomorrow.",
+"My next day off belongs to {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Never said {n} was good. Should have.",
+"I still owe {n} a coffee. No rush.",
+"Smooth exit, that. Nice one, {n}."
+],
+"woman": [
+"Leave {n}'s seat empty a while. No reason.",
+"New home, new job. {n} makes it look easy.",
+"I'm not worried about {n}. Not even slightly."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I actually ran when I heard, {n}.",
+"Hey, {n}. I can stop pretending now.",
+"You're back, {n}. I might even talk tonight."
+],
+"woman": [
+"They all saw me grin, {n}. Whatever.",
+"Did you give up much, {n}? Be honest.",
+"There you are, {n}. I can breathe out."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}'s back. That's one less worry.",
+"Oh, hey, {n}. Good timing.",
+"Need anything carried, {n}? I'm free."
+],
+"woman": [
+"If they crowd you, {n}, come find me.",
+"Was it strange coming back, {n}?",
+"Next job, stand by me, {n}. If you like."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Well. That's me done.",
+"Hm. My throat's gone tight. Odd.",
+"Go on, stare. Last chance."
+],
+"woman": [
+"I was scared sometimes. You never asked.",
+"Someone take my leaning spot. It's a good one.",
+"I'm off. Don't wait up."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Hey. So, I work here again.",
+"Nobody stared at me out there. I liked that.",
+"Still got coffee here? Then I'll manage."
+],
+"woman": [
+"I nearly said no. You should know.",
+"Huh. First day nerves. Me.",
+"My old leaning spot still fits. Mostly."
+]
 }
 },
 "own": {

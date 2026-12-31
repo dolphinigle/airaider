@@ -3596,6 +3596,78 @@
 "Don't anybody dare blame you for this.",
 "Bad, is it? I'm still with you."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"You let {n} go, so it's right. It hurts.",
+"{n} always decided where we sat.",
+"Nobody blames you for {n} leaving. Not near me."
+],
+"woman": [
+"Say I'll manage without {n}, and I will.",
+"I keep waiting for {n} to send me to bed.",
+"{n} laughed whenever I saluted. I liked that."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} had your leave to go. That settles it.",
+"Strange. Who does {n} report to now?",
+"{n} never asked me to doubt you. Good comrade."
+],
+"woman": [
+"{n} plans their own days now? Poor thing.",
+"{n} served you properly. Let anyone say different!",
+"Am I to miss {n}? I've already started."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You pick where we sit, {n}. I hated picking.",
+"I never asked you for {n} back. I wanted to.",
+"You sent for {n}. I'll never doubt you. Never."
+],
+"woman": [
+"{n}, may I hold on a bit longer?",
+"Permission to stay up late with {n}?",
+"Anybody grumbling that {n} is back answers to me."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Fall in beside me.",
+"Back under command, {n}. Restful, isn't it?",
+"You want {n} here again. Then so do I."
+],
+"woman": [
+"Did you have to decide everything yourself, {n}?",
+"Who says {n} shouldn't have come back? Step forward.",
+"Good, {n}. I march better next to you."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Say march, and I'll get through that gate.",
+"If anyone here doubts you, send for me.",
+"Dismissed. I never liked that word."
+],
+"woman": [
+"I've never picked my own road before.",
+"Was I useful here? I'd like to know.",
+"Do as you're told, all of you. Please."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Out there, nobody said when I could stop.",
+"Where do you want me? I've lost my place.",
+"I chose my own breakfast out there. Every day."
+],
+"woman": [
+"Are the rules still the same? I practised them.",
+"I left my home for this. You'll be right.",
+"I argued with people while I was away. Sorry."
+]
 }
 },
 "own": {

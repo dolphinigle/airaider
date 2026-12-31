@@ -3596,6 +3596,78 @@
 "I hate this. I can't just steal it back.",
 "I've got coin under a floorboard. Take it, please."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I'd steal {n} back, if that were fair.",
+"Something of {n}'s is in my pocket. Don't ask.",
+"No tricks today. I want {n}."
+],
+"woman": [
+"{n}'s old pillow? I borrowed it. Leave it be.",
+"I trusted {n} with my real name.",
+"I've half a mind to sneak out after {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never counted the spoons around me. Decent, that.",
+"I've still got {n}'s dice. I'll send them back.",
+"Good for {n}. An honest way out."
+],
+"woman": [
+"I'll drop in on {n}. They won't hear me.",
+"{n}, living honestly! Could I do that?",
+"Wish I'd slipped {n} some coin for the road."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I left your things alone, {n}. All of them.",
+"Next time, {n}, sneak me out with you.",
+"I can stop watching the gate. {n}'s here."
+],
+"woman": [
+"I'm blocking every way out, {n}. Stay.",
+"No bluffing, {n}. Were you happy out there?",
+"Come close, {n}. I've saved you a secret."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Want to see my new way out?",
+"I owe you some coins, {n}. Hadn't you noticed?",
+"Need anything for your room, {n}? I'll borrow it."
+],
+"woman": [
+"Pick up any new tricks out there, {n}?",
+"You talked {n} round? Teach me that.",
+"{n} walked back in? By the front gate?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Count the silver. Go on, it's all there.",
+"My lockpicks are yours now. Practise.",
+"Wink at the guards for me, would you?"
+],
+"woman": [
+"Nobody's chasing me? That feels odd.",
+"Look under my mattress. It's for all of you.",
+"You all thought I'd vanish at night. Well, goodbye."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who's found my hiding places? Be honest.",
+"Honest work. I was decent at it, too.",
+"I still look for the exits. Give me time."
+],
+"woman": [
+"I'd a whole life out there. None of it borrowed.",
+"Relax. I've come back with empty pockets.",
+"No need to hide your rings. I'm behaving."
+]
 }
 },
 "own": {

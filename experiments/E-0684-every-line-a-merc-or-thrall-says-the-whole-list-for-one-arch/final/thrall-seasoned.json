@@ -3296,6 +3296,54 @@
 "Put a bit of bread by. That's what I do.",
 "Oh dear. And it was going so nicely."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Most leave and I hardly look up. For {n}, I did.",
+"Could I keep the page about {n}, master? I'll fold it small.",
+"Evenings drag without {n}."
+],
+"woman": [
+"Go well, {n}. I know my way around here.",
+"I tell the new thralls not to get attached. Then there was {n}.",
+"Keep busy till supper, that helps. Then I think of {n} again."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never once kicked my bucket over. You remember that.",
+"I hope {n} checks the new place for draughts. I always do.",
+"So {n}'s off. Good for them."
+],
+"woman": [
+"I'd only just taught {n} which floorboards creak.",
+"I still step aside for {n} in the passage. Habit, that.",
+"I was fond of {n}. I don't often get fond."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Nobody comes back here, I always said. Then you did, {n}.",
+"Thank you for asking {n}, master. I'd never have dared.",
+"Another stone's come loose since you left, {n}. I'll show you."
+],
+"woman": [
+"I'd given up counting days, {n}. For you I started again.",
+"Tell me all of it, {n}. Slowly. I've got all evening.",
+"Not much surprises me now, {n}. You did. Come here."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Same bell, same stairs, {n}. You'll have it back in two days.",
+"Take it easy this week, {n}. Coming back is tiring, I've seen it.",
+"Need water carried up, {n}? Just call, same as always."
+],
+"woman": [
+"Mind the loose stone by the well, {n}. You've been away.",
+"You asked {n} back, master? That was sensible.",
+"There you are, {n}. I told the whole row you were coming."
+]
 }
 },
 "own": {

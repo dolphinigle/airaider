@@ -3296,6 +3296,54 @@
 "I'm not worried. You haven't told me to be.",
 "Have my supper. You need your strength more than I do."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"You let {n} go, so I'm not sad. I'm not, master!",
+"I cried for {n}. Only facing the wall.",
+"Somebody called it a shame about {n}. A shame? You allowed it!"
+],
+"woman": [
+"You said {n} could go. Why won't my heart listen to you?",
+"May I still say goodnight to {n}? Only if you allow it.",
+"I hope {n} still talks about you. We did, every night."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Some are moping about {n}. Moping! When you've agreed to it!",
+"Who will {n} get up for in the mornings, without you?",
+"I'd miss {n} more, but you're still here."
+],
+"woman": [
+"Does {n} have a picture of you for the new home?",
+"Are you happy for {n}, master? Then so am I!",
+"I'll shout your name extra loud, now {n} can't."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You gave me {n} back. I'll scrub anything, master. Anything!",
+"{n}, come by my cell tonight. I've so much to tell you!",
+"My two favourite people, you and {n}, under one roof!"
+],
+"woman": [
+"You knew I needed {n}, didn't you? You know everything!",
+"I'll sleep tonight. {n} is here, and so are you.",
+"Don't thank me for waiting, {n}. Thank the master!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n} came when you called. Naturally! Who wouldn't?",
+"They bet {n} would refuse you. Shame on them, master!",
+"Put me to work beside {n} again. We'll make you proud!"
+],
+"woman": [
+"Letting {n} go was wise. Fetching {n} back is even wiser!",
+"Do people out there know about our master, {n}? They should!",
+"Need anything carried, {n}? You serve the master, so I'll help."
+]
 }
 },
 "own": {

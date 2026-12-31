@@ -3296,6 +3296,54 @@
 "Let them shout, if it helps them.",
 "Don't blame anybody tonight. Wait for daylight."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I woke glad for {n}. Then I wept a little.",
+"Let the morning find {n} smiling.",
+"I still wish {n} goodnight. Softly."
+],
+"woman": [
+"The same sun wakes {n}. That helps me.",
+"Please, tell me when {n} writes.",
+"Missing {n} is heavy today. I'll carry it gently."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} was kind to a thrall. I won't forget.",
+"May {n} wake slowly tomorrow.",
+"I needn't fear for {n} on jobs now."
+],
+"woman": [
+"{n} left us whole. I'm so thankful.",
+"I'll think of {n} at first light.",
+"Bless {n}'s new home."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Are you at ease here, {n}? Tell me truly.",
+"{n} is back. I keep giving thanks.",
+"My cell feels wider now you're back, {n}."
+],
+"woman": [
+"Rest first, {n}. Your stories can wait.",
+"I heard {n}'s voice again, and the day brightened.",
+"Tell me what weighs on you, {n}. I've missed listening."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did you leave anyone sad behind, {n}?",
+"{n} is back. Mornings will feel fuller.",
+"Some were sad without you, {n}. Go and see them."
+],
+"woman": [
+"Bless you, {n}. You came when asked.",
+"You were in my thoughts, {n}.",
+"If you miss that home, {n}, talk to me."
+]
 }
 },
 "own": {

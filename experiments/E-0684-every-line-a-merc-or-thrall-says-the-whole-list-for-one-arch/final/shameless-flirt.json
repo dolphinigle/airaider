@@ -3596,6 +3596,78 @@
 "I'll be cheeky again tomorrow. Not tonight.",
 "Don't go off alone, handsome. I'd fret."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always apologised for me afterwards. Who does that now?",
+"{n}'s gone. No winks today.",
+"I never once made {n} blush. Now they've left."
+],
+"woman": [
+"My best compliments go to {n} by post now.",
+"Even my winks miss {n}.",
+"Some lucky stranger gets {n} now. I'm jealous."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I had three compliments left for {n}.",
+"{n}, retired! What a heartbreaker.",
+"I'd have flirted more if I'd known {n} was leaving."
+],
+"woman": [
+"Nobody ducked my winks like {n}.",
+"I'll write {n} something that'll make them blush.",
+"{n} took my flirting so well. Not everybody does."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Somebody nearly said yes, {n}! Where were you?",
+"Look, {n}, I've gone red. Me!",
+"You asked and {n} came. I could hug you."
+],
+"woman": [
+"{n}, did anybody out there flatter you properly?",
+"Say you're staying, {n}. I'm not teasing now.",
+"Walk in again, {n}! I forgot to whistle."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Well, hello, {n}. Come here often?",
+"Still immune to me, {n}? Let's find out.",
+"How did you talk {n} round? Was it your eyes?"
+],
+"woman": [
+"Walk past again, {n}. I wasn't ready.",
+"Careful, {n}. I've got better at this since.",
+"{n}, you've gone without my flattery far too long."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Who wants my last wink? Form a line.",
+"I meant every compliment. Even yours.",
+"Don't ask me to stay. I'd go to pieces."
+],
+"woman": [
+"Somebody keep flattering the cook for me.",
+"One of you could've said yes, you know. Don't!",
+"All new people to wink at. I'm terrified."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I said yes to you. I never say yes!",
+"Be nice. I'm shy today.",
+"My winks are rusty. Bear with me."
+],
+"woman": [
+"Flirt with me a little? I feel like a stranger.",
+"Hello again, trouble. Remember me?",
+"They'd stopped blushing at me out there. Your turn again."
+]
 }
 },
 "own": {

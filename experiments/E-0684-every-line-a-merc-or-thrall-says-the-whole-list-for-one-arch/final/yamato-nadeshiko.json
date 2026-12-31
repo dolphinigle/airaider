@@ -2098,6 +2098,48 @@
 "Tell me what is needed, and consider it done.",
 "My hands shook as I read it. They're steady now."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"woman": [
+"Everyone says I bear it so gracefully. I ache for {n}.",
+"Let {n} be happy. I can bear the rest.",
+"I told {n} not to worry about me. That wasn't honest."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"woman": [
+"I'll take on {n}'s share of the work. It's no trouble.",
+"Did we all thank {n} properly? I should like to be sure.",
+"May I send {n} something warm?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"woman": [
+"Rest first, {n}. Anyone who needs you may ask me.",
+"I said I was managing, {n}. I was not.",
+"May I be selfish, {n}? Stay beside me this evening."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"woman": [
+"What do you need, {n}? Don't be polite about it.",
+"You gave up a great deal, {n}. We shall be worthy of it.",
+"I still don't raise my voice, {n}. You'll still listen."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"woman": [
+"I was raised never to make a fuss. May I, just once?",
+"Thank you for letting me look after you.",
+"Do share the work fairly. I shall ask about it in my letters."
+]
+},
+"retire/I'm back from retirement": {
+"woman": [
+"I feel like a guest here. May I have some work?",
+"Somebody said I was too gentle to come back. I only smiled.",
+"I said yes at once. Then I wept, just briefly."
+]
 }
 },
 "own": {

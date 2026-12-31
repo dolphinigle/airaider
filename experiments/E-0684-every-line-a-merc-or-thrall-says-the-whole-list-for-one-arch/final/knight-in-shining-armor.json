@@ -3596,6 +3596,78 @@
 "Is anyone in danger? Then I'm going now.",
 "In the stories, this is where they hold on."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"If {n} ever calls for help, I ride that same night.",
+"The old stories never warned me I'd miss {n} so much.",
+"I still offer my arm, and {n} isn't there."
+],
+"woman": [
+"I swore to protect {n}. How do I do that from here?",
+"Is {n} safe tonight? I'll wonder every evening.",
+"I was brave for {n}'s sake. Now allow me to weep."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Did anyone carry {n}'s bags? I should have offered.",
+"Three cheers for {n}, who served with honour!",
+"Allow me to take over {n}'s watches this week."
+],
+"woman": [
+"{n} has a happy ending. I do love those.",
+"My first letter to {n} sounds far too formal.",
+"Farewell to {n}, a true and worthy comrade."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Allow me to carry everything you brought.",
+"Was the world kind to you, {n}? Tell me truly.",
+"At your service again, {n}. How I've missed saying that."
+],
+"woman": [
+"I practised a noble greeting, {n}. I've forgotten all of it.",
+"Take my arm, {n}. We'll walk round the whole fort.",
+"You're back, {n}. My heart is so full."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Good news for the weak. {n} is with us again.",
+"If you're homesick, {n}, come and find me. Any hour.",
+"It's an honour to serve beside you again, {n}."
+],
+"woman": [
+"{n} was called and {n} came, just like in the stories.",
+"At your service, {n}, just as before.",
+"Whole villages will sleep better with you back, {n}."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Allow me one last bow.",
+"Promise me you'll always see to the frightened ones first.",
+"It was an honour. Every single day of it."
+],
+"woman": [
+"I always wanted to be the knight. Here, I was.",
+"May I still call myself your knight?",
+"I'll go on helping strangers with their bundles, wherever I am."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Does my old oath still hold, or shall I swear again?",
+"I bowed to my home before I left it.",
+"Who needs protecting? I'd feel more like myself then."
+],
+"woman": [
+"Even in my other life, I walked strangers home at night.",
+"Are there new faces here? Allow me to introduce myself.",
+"At your service again. It feels strange to say."
+]
 }
 },
 "own": {

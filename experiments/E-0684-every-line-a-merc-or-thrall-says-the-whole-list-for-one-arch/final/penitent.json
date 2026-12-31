@@ -3596,6 +3596,78 @@
 "I'll go without until it's better.",
 "I'll pray on it. Then I'll work."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I told {n} what I did. Only {n}.",
+"Was I a weight on {n}?",
+"I won't beg {n} to come back."
+],
+"woman": [
+"Let {n} forget me, if it helps.",
+"I never once thanked {n} properly.",
+"{n}'s night watches? I'll take them all."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Leave {n}'s work to me.",
+"Can you just stop, like {n} did?",
+"{n} owed nothing here. I'm glad they went."
+],
+"woman": [
+"I envied {n} this week. I'm ashamed of it.",
+"Don't replace {n} yet. Use me.",
+"{n} thought well of me. I let them."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You had peace, {n}. Why come back?",
+"Stay behind me in every fight, {n}.",
+"I haven't earned this, {n}. Stay anyway."
+],
+"woman": [
+"Was it for me, {n}? Please say no.",
+"Send me out in {n}'s place.",
+"I told myself you were better off, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You were out of this, {n}.",
+"I hope it wasn't guilt, {n}.",
+"Will you still stand beside me, {n}?"
+],
+"woman": [
+"The worst watch is still mine, {n}.",
+"You had me. Did you need {n} too?",
+"Don't ask how I've been, {n}."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Am I allowed to just leave?",
+"Somebody take the cold watch. It was mine.",
+"I'll work as hard out there. I promise."
+],
+"woman": [
+"I haven't finished paying. I'm going anyway.",
+"Share out my last pay.",
+"Pray for me, if you ever do."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"It followed me there. So I'm back.",
+"Don't thank me for coming back.",
+"I retired too soon. I still owe."
+],
+"woman": [
+"I'd begun to forgive myself, out there.",
+"I wake up and don't know which home.",
+"May I unpack? I wasn't sure."
+]
 }
 },
 "own": {

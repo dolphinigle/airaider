@@ -3596,6 +3596,78 @@
 "Who did this to us? I'll flatten them!",
 "Don't you cry, crumb. You'll set me off."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Who's crying? {n} left, so what?",
+"{n} never flinched at me. Never.",
+"Hands off {n}'s bed, or else!"
+],
+"woman": [
+"Only {n} got to call me soft.",
+"Budge up, shorty. {n}'s gone, I'm sitting here.",
+"{n} knows who used to hit me."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} laughed at all my jokes. You lot, laugh!",
+"Anybody calls {n} a quitter, I'll flatten them.",
+"Me, sniffling over {n}? Say that again, tiny!"
+],
+"woman": [
+"Shorty, you're my new {n}. Keep up!",
+"I hardly ever picked on {n}.",
+"{n}'s spot by the fire? I'm having it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}'s back! Out of that seat, shorty!",
+"Nobody laugh. I'm hugging {n}.",
+"I picked on everybody while you were gone, {n}."
+],
+"woman": [
+"Did anyone pick on you there, {n}? Names!",
+"I had nobody to be soft with, {n}.",
+"Happy? Me? Shut it! Yes, {n}, I am."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Arm wrestle, {n}. Loser does my chores.",
+"{n}'s back, weeds! Now there's two of us.",
+"Look who came crawling back! Good old {n}!"
+],
+"woman": [
+"Your old nickname still stands, {n}.",
+"I took your blanket, {n}. Ask nicely.",
+"Boring lot, these, {n}. They cry too fast."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Stop grinning, shorty. I might come back.",
+"Nobody there's ever going to call me runt.",
+"Sorry about the nicknames. Some of them."
+],
+"woman": [
+"Who'll you lot be afraid of now?",
+"Toughen up, shorty. I can't do it for you.",
+"Laugh at me when I'm gone. I dare you!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back, weeds! Who's sitting in my spot?",
+"I'm not the new one! Got that?",
+"Nobody jumped when I shouted, out there."
+],
+"woman": [
+"You needed me back. Say it louder!",
+"I was nearly nice out there. Nearly.",
+"Still here, shorty? Good. I know you."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "Oh dear. Lean here, if your legs feel weak.",
 "I want to hit something. I won't. I'll chop wood."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} never flinched when I reached past them.",
+"I hugged {n} too lightly. I was afraid to squeeze.",
+"I'd have carried {n} all the way there."
+],
+"woman": [
+"I'm writing to {n}. I keep snapping the quills.",
+"Can I sit somewhere small? I miss {n}.",
+"I kept my voice steady for {n}. It's gone now."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Would I fit in {n}'s new home? I'd like to visit.",
+"{n} never got cross when I broke things.",
+"Did somebody carry {n}'s bags? I would have."
+],
+"woman": [
+"I shook {n}'s hand with two fingers. Was that enough?",
+"{n} called me gentle once. I've kept that.",
+"Let's send {n} something breakable. I'll trust myself to wrap it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, can I pick you up? Just a little?",
+"I'm shaking, {n}. Is the floor all right?",
+"I was so careful while you were gone, {n}. Too careful."
+],
+"woman": [
+"You hug me first, {n}. I don't trust my arms.",
+"Don't carry a thing today, {n}. Give it to me.",
+"{n}'s home. I could lift the whole fort."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Anything heavy to bring in, {n}? Let me.",
+"You still don't step back from me, {n}. Thank you.",
+"Good, {n}'s back. Strangers fear me less beside {n}."
+],
+"woman": [
+"{n}, you're back! Oh. Was that too loud?",
+"Did you meet any kittens out there, {n}?",
+"I'll take the big hits, {n}. You settle in."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm going now. The floorboards can rest.",
+"I never wanted to be feared. Here, I wasn't.",
+"No, let me carry my bag. It's only little."
+],
+"woman": [
+"Goodbye, doorway. I won't bump you again.",
+"One last hug. My arms fit all of you.",
+"Did I break anything? I'll pay before I go."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'd hoped I was done with hitting. I'll help, though.",
+"No chair for me yet. I'm out of practice here.",
+"There was a cat there. I said goodbye to it twice."
+],
+"woman": [
+"You asked me back. Was it just for the lifting?",
+"Does anybody new here scare easily? I'll come in last.",
+"I'll tiptoe until I know this place again."
+]
 }
 },
 "own": {

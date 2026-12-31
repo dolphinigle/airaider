@@ -3596,6 +3596,78 @@
 "You'll get us out of this. I've already written that bit.",
 "Bother. And I'd promised everybody a happy one."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I keep humming {n}'s half of our song.",
+"I've rehearsed being glad for {n}. My voice still cracks.",
+"{n} heard all my worst drafts first. Who'll be that patient now?"
+],
+"woman": [
+"{n} sang flat beside me. I'd give anything to hear it.",
+"Could somebody carry a song to {n}?",
+"{n} left. I hate this ending."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I'm putting a storm in {n}'s farewell. A plain goodbye won't do.",
+"{n}'s retired! Quick, how did that laugh of theirs go?",
+"I'd planned {n} a dragon at the end. Retiring's kinder."
+],
+"woman": [
+"{n} got a happy ending! I so rarely get to sing one.",
+"I never got {n}'s best story out of them. Bother!",
+"Should I sing {n} braver, now they can't hear me?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! My voice is back too!",
+"I'd prepared forty lines for this, {n}. Just come here.",
+"You've ruined my sad ending, {n}. Oh, thank you!"
+],
+"woman": [
+"I sang about you to strangers, {n}. They all love you now.",
+"No more sad songs. {n}'s home!",
+"Hum something, {n}. I want to hear you're really here."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n} came back! My song needed a twist like that.",
+"I gave you a lovely farewell song, {n}. Now it's wrong!",
+"Careful, {n}. The new ones think you fought a giant."
+],
+"woman": [
+"We kept your song going, {n}. I added some bits.",
+"Part two, {n}! Be splendid!",
+"May I say wolves chased you home, {n}? Just two wolves."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Keep singing my songs. Get them wrong, I don't mind.",
+"Thank you for being brave. It made my songs so easy.",
+"Hum me out, somebody. Please."
+],
+"woman": [
+"I always sang about people going home. Now it's my turn.",
+"In my song, you all wept. Please don't correct it.",
+"Be heroes without me. I'll still sing it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Somebody's changed my songs! Who put a goat in?",
+"I rehearsed coming back. I was far less nervous in rehearsal.",
+"I've missed exaggerating you lot. Somebody do something heroic!"
+],
+"woman": [
+"I'd sung my last song here. What do I open with now?",
+"They only wanted lullabies from me there. I've missed singing battles.",
+"Don't ask for a song yet. I still feel like a guest."
+]
 }
 },
 "own": {

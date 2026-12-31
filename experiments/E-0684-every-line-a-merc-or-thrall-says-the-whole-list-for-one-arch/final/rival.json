@@ -3596,6 +3596,78 @@
 "Don't be brave about it. Be angry with me.",
 "Other companies will be pleased. That makes me furious."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I'd give {n} every win to have them back.",
+"{n} left while I was ahead. I hate that.",
+"Nobody pushes me like {n}."
+],
+"woman": [
+"I still look round to check {n} saw me win.",
+"I'm writing to {n}. Mine will be the longer letter.",
+"What if {n} finds a better rival?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} beat me to a new life. Fine. Well done.",
+"Who's going to chase me, now {n} has left?",
+"{n} had better win at that new job."
+],
+"woman": [
+"{n} and I never settled who's faster.",
+"One less to beat. I'd rather have {n} here.",
+"Did {n} leave thinking they'd won? They hadn't!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Your score's safe, {n}. I let nobody touch it.",
+"Next time you leave, {n}, I'm racing you out.",
+"Rematch, {n}. Tonight. I've waited long enough."
+],
+"woman": [
+"Did you have another rival out there, {n}?",
+"Nobody else was worth beating, {n}.",
+"Stay close, {n}. I'm faster when you're watching."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Race you round the yard!",
+"Good. {n} makes me work for it.",
+"Did you get better out there, {n}? Show me."
+],
+"woman": [
+"Settle in first, {n}. I want a fair fight.",
+"Somebody worth beating! Hello, {n}!",
+"I'm asking {n} for a rematch tonight."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm leaving in the lead. Write that down.",
+"Who do I beat tomorrow, if you're not there?",
+"Go on, break my records. I dare you."
+],
+"woman": [
+"They said I'd last a week here. I won.",
+"Thanks for never going easy on me.",
+"New job, new people to beat. I'm nervous."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who's on top here now? I want them.",
+"I've fallen behind, haven't I? Don't answer that.",
+"We start again from nil. Agreed?"
+],
+"woman": [
+"Nobody out there would race me. I asked everyone.",
+"So you couldn't win without me?",
+"My old bed feels strange. I'll beat that too."
+]
 }
 },
 "own": {

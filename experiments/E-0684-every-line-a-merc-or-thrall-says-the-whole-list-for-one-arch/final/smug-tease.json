@@ -3596,6 +3596,78 @@
 "Come and be miserable with me.",
 "No teasing until this is mended. I promise."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Only {n} ever dared to tease me back.",
+"I'm not sniffling over {n}! Look somewhere else!",
+"Heh. {n} blushed best."
+],
+"woman": [
+"Go on, ask if I miss {n}. I dare you.",
+"I had one more tease saved for {n}.",
+"Aw, you let {n} go. Now you're stuck with me."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Heh. {n} got away from me. You won't.",
+"I never found out where {n} was ticklish.",
+"Aw, are you pouting about {n}?"
+],
+"woman": [
+"I'll make {n} blush by letter. Watch me.",
+"Is that all? {n} just gets to leave?",
+"I was winning against {n}, you know."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Heh. {n}'s back. I'll be unbearable now.",
+"Come closer, {n}. I've saved up so much teasing.",
+"Missed my smirk, {n}?"
+],
+"woman": [
+"You got {n} back? Now I'm the one blushing!",
+"Aw, {n}. Still so easy.",
+"Go on, {n}, tease me. Just this once."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Heh. Do you still blush, {n}? Let's see.",
+"Was retirement too hard for you, {n}? Aw.",
+"I've got new teases, {n}. You're first."
+],
+"woman": [
+"You missed being picked on, {n}. Admit it.",
+"I've thought up a new nickname for you, {n}.",
+"Aw, {n}. Feeling shy?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"You never once said stop. I noticed.",
+"Don't all be nice now! I'll go red!",
+"Who'll make you blush tomorrow?"
+],
+"woman": [
+"Last chance to tease me back. Nobody?",
+"Is that all? No tears for me?",
+"I'm off before my smirk slips."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked and I came running. Who's easy now?",
+"Aw, was it dull without me?",
+"I had a smug hello ready. Stop smiling, I forgot it!"
+],
+"woman": [
+"Heh. You couldn't manage without me, could you?",
+"I feel shy here again. Don't you dare laugh!",
+"Who blushes easiest these days? I've lost track."
+]
 }
 },
 "own": {

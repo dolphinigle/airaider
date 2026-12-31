@@ -3596,6 +3596,78 @@
 "Don't look at me, I was out buying rope.",
 "I'd fix it tonight, but... no. I don't know how."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I've cried forty times since {n} left. Print fifty.",
+"{n} believed all my stories. Even the wolves.",
+"Twenty bandits, I say, and there's no {n} to say four."
+],
+"woman": [
+"Only {n} knows what really happened with that bear.",
+"Who hears my stories first, now {n}'s gone?",
+"I'd swap every dragon I ever slew for {n}'s company tonight."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired before I'd finished the one about the giant!",
+"{n} was the second bravest here. I don't say that lightly.",
+"Somebody tell {n}'s new friends I was the brave one."
+],
+"woman": [
+"Five hundred battles, {n} and I. At least.",
+"I'm putting {n} in my dragon story. Right at the front.",
+"If {n} needs a hero out there, I'm available. Mostly."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I swore you'd be back, {n}. I wasn't sure at all.",
+"Stay close, {n}. For you I'll even stand in front.",
+"Don't ask the others how brave I was, {n}. Ask me."
+],
+"woman": [
+"Correct my numbers again, {n}. I've missed that.",
+"I'm not shaking, {n}. That's the ground.",
+"Nothing ever scared me, {n}. Only that you'd stay away."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"My ogre story's grown while you were gone, {n}. Eight ogres now.",
+"{n}'s back! Now somebody can vouch for me and that giant.",
+"Have your old place up front, {n}. I insist."
+],
+"woman": [
+"I'd have fetched {n} back myself. I had a very urgent errand.",
+"Good, {n}'s back. I was tired of winning everything alone.",
+"Whatever they say I did while you were away, {n}, double it."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm off. And this time it isn't an errand.",
+"Keep telling the one about me and the dragon. Please.",
+"I was never as brave as I said. You lot were."
+],
+"woman": [
+"Where I'm going, nobody's heard a single one of my stories!",
+"You knew I was behind the wagon. Thank you. Farewell.",
+"I retire undefeated! Somebody write that down."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Do you all still tell my stories? Even the short ones?",
+"I told everybody out there that I ran this fort.",
+"I'm back! Do we still take the big wagon? Just asking."
+],
+"woman": [
+"Start me on something small. A giant, maybe. Next week.",
+"You asked for me by name. I'm telling everybody.",
+"I boasted about you lot all that time. Now I'm nervous."
+]
 }
 },
 "own": {

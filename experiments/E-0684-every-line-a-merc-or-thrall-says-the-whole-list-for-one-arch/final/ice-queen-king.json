@@ -3596,6 +3596,78 @@
 "Spare me the comforting. See to the others.",
 "I will not cry here. Give me a moment."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} was the exception. There won't be another.",
+"Nobody takes {n}'s place beside me. Nobody.",
+"I read {n}'s name here twice. That is enough."
+],
+"woman": [
+"Is {n} warm enough there? Somebody find out.",
+"Offer me no comfort. {n} is happy.",
+"Only {n} could make me laugh. That is over."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never tried to win me over. I valued that.",
+"Who do I nod to now, without {n}?",
+"{n} may write. I may even answer."
+],
+"woman": [
+"I respected {n}. You won't hear that often.",
+"{n} stood exactly as near as I allow.",
+"Must it be {n}? I could name six others."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Come closer, {n}. Only you may.",
+"I had got used to it, {n}. Nearly.",
+"I counted the days, {n}. Ask me nothing more."
+],
+"woman": [
+"Leave again, {n}, and I will not forgive it.",
+"You asked {n} back. I am in your debt.",
+"Everyone else may go. {n} stays."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"So {n} said yes. I approve.",
+"One kind word a day, {n}. Today you have it.",
+"I never ask anyone back. {n} was worth asking."
+],
+"woman": [
+"Is it strange to be back, {n}? Answer briefly.",
+"{n} may greet me. The rest of you, no.",
+"Put {n} beside me on the next job."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"You were a fair leader. I noticed.",
+"Somebody will want my room. Let them have it.",
+"I let none of you close. This is still hard."
+],
+"woman": [
+"Write, if you must. One page.",
+"You all wanted a smile from me. Here. Goodbye.",
+"Nobody cry until I am out of sight."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked. I came. Spare me the feast.",
+"Yes, I retired. Yes, I am back. Enough.",
+"My old corner. Who has been sitting in it?"
+],
+"woman": [
+"I wake and don't know the room. It will pass.",
+"Nobody knew me there. I rather liked it.",
+"I am back. My rules are the same."
+]
 }
 },
 "own": {

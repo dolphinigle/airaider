@@ -3596,6 +3596,78 @@
 "Light the lamps early. Nobody should read this in the gloom.",
 "I've no fussy remark to make. It's simply unbearable."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Don't straighten {n}'s chair. I want it left crooked.",
+"Only {n} ever dared to tell me my taste was wrong.",
+"Was the fort always this grey, or is it {n} going?"
+],
+"woman": [
+"Who do I show a good sunset to, now {n}'s gone?",
+"I gave {n} my best vase. I'd have given them the whole shelf.",
+"I long to see {n}'s new home. I promise not to rearrange it."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I'm painting {n} a farewell card. Gold edges, nothing vulgar.",
+"{n} hummed in tune. Do you know how rare that is here?",
+"{n} once let me rearrange their whole shelf. Such a decent comrade."
+],
+"woman": [
+"I should have warned {n} about brown curtains. Now it's too late.",
+"{n}'s old corner has perfect proportions. Please, no barrels in it.",
+"If {n} writes to us, let it be on decent paper."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Stand there a moment, {n}. I want to look at you properly.",
+"What colours did you live with, {n}? Tell me all of them.",
+"{n} is back! Even that dreadful staircase looks elegant today."
+],
+"woman": [
+"I'd planned such an elegant welcome, {n}, and now I'm only crying.",
+"Your handwriting is dreadful, {n}. I kept all your letters.",
+"You brought {n} back. No painting could please me more."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Flowers for {n}, somebody! And please, not all one colour.",
+"Before you unpack, {n}, let me find you a prettier corner.",
+"Do you still hum in tune, {n}? My ears have suffered."
+],
+"woman": [
+"{n}! I saved you the spoon with the nice curve.",
+"The table looked lopsided without you, {n}. Take your old place.",
+"I've painted my shelf green, {n}. Come and be honest about it."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'll walk slowly. I want to see the towers from the road.",
+"I've left you my good candlesticks. Keep them as a pair, please.",
+"I came here for the archways. I didn't expect to love you all."
+],
+"woman": [
+"I wanted a graceful exit, and now my nose is running.",
+"Will you turn my flowers to the window? They lean.",
+"What a handsome old fort. I should have told you all sooner."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"My old corner looks smaller. Did I really call it elegant?",
+"I left a perfectly arranged home for this. Be gentle with me.",
+"Oh, that ghastly staircase. I think I actually missed it."
+],
+"woman": [
+"I brought one beautiful bowl back with me. Where will it be safe?",
+"I kept drawing this fort while I was away. I got the towers wrong.",
+"My last bedroom was exquisite. Tonight may be difficult."
+]
 }
 },
 "own": {

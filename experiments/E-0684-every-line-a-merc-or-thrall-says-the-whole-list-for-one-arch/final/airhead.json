@@ -3596,6 +3596,78 @@
 "Stand close, everyone. I want to count us.",
 "What do we do first? I'll really listen this time."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Huh? {n} went home? I thought this was home.",
+"I turned to tell {n} about a cloud. Oh.",
+"Um... could somebody else find me now? {n} used to."
+],
+"woman": [
+"Oops. I said goodnight to {n} again.",
+"I forget most things. Not {n}, though.",
+"Please remind me {n} left. I keep looking for them."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Retired? Huh. I thought {n} was just going for a walk.",
+"{n} always handed me back my things. So kind.",
+"Good for {n}! Um... what did they do?"
+],
+"woman": [
+"Somebody tell {n} I said bye.",
+"I meant to give {n} a feather. It's somewhere.",
+"Oops. I've been calling someone else {n} all day."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! I was just telling you something. Where was I?",
+"Um... I kept you a cloud, {n}. It moved.",
+"Is this the real {n}? I've dreamed a few."
+],
+"woman": [
+"Walk with me, {n}. You choose where.",
+"I set off to visit you, {n}. I found a pond.",
+"Um... did my letters come, {n}? I forgot the name."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Hello, {n}! Have you been somewhere?",
+"You found the way back, {n}? All by yourself?",
+"Nice to see you, {n}. Um... are you staying?"
+],
+"woman": [
+"{n}! I've still got your spoon. Or somebody's.",
+"You look like {n}. Oh, good, you are!",
+"Show me round, {n}. I still get lost."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Thank you for always coming to find me.",
+"I had a goodbye ready. There was a bird in it.",
+"If I come back tonight, just turn me round."
+],
+"woman": [
+"Did I say goodbye to the well?",
+"Oops. I've hugged somebody twice. Goodbye again!",
+"If you find my things, keep them. They like it here."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Um... is it still my turn at something?",
+"I walked in and nobody stopped me. Do I live here?",
+"Did I retire? Huh. I thought it was a long walk."
+],
+"woman": [
+"Be patient, please. I'm only half here yet.",
+"You asked me back, didn't you? I said yes?",
+"Has that wall always been there? It's nice."
+]
 }
 },
 "own": {

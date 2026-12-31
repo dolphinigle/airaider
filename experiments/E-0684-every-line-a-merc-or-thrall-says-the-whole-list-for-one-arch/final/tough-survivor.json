@@ -3596,6 +3596,78 @@
 "Count heads, then count the flour.",
 "Go and eat. It'll look smaller after."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I trusted three things. And {n}.",
+"Which road gets me to {n} quickest?",
+"Hunger I can do. Not this, {n}."
+],
+"woman": [
+"Somebody tell me {n} is eating.",
+"{n} got out alive. I wanted that.",
+"{n} should've taken my knife. I offered."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Did {n} pack enough food?",
+"{n} never wasted a crumb. I noticed.",
+"Walked out unhurt, {n} did. Good."
+],
+"woman": [
+"Keep a blade close, {n}. Even there.",
+"{n} still owes me half a biscuit.",
+"Should've taught {n} to light wet wood."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I tried doing without you, {n}. Hated it.",
+"Next time you go, {n}, I'm coming too.",
+"You had a way out, {n}. You came back?"
+],
+"woman": [
+"Cold never beat me, {n}. Missing you nearly did.",
+"{n}'s back. I can stop watching the road.",
+"Now {n}'s back, I'll sleep both eyes shut."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You got clean away, {n}. Why come back?",
+"Remember the back way out, {n}?",
+"Good. {n} keeps their head."
+],
+"woman": [
+"Gone soft, {n}? It wears off.",
+"I've got dried meat, {n}. Want some?",
+"Stand near me next fight, {n}."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Leaving on my own feet. Didn't expect that.",
+"Three things, all packed. I'm off.",
+"Finish my bread. Don't you dare bin it."
+],
+"woman": [
+"I'll go out the front, this time.",
+"Never planned this far ahead.",
+"You lot kept me warm. Thanks."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'd only just learned to unpack, out there.",
+"Same three things. Where do they go now?",
+"I'm back. I'll sleep near the door, though."
+],
+"woman": [
+"I walked away from something good. That's new.",
+"I'm staying. My bag's staying packed.",
+"Don't fuss. I'll settle back in slowly."
+]
 }
 },
 "own": {

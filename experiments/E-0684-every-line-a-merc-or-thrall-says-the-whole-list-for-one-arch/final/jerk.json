@@ -3596,6 +3596,78 @@
 "Be angry, you wet rags! I am.",
 "Give me something to do, leader. Quick, you snail!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} left me here with you lot. Unbelievable.",
+"You're no {n}. Don't try.",
+"So {n}'s retired. Pat my shoulder and I'll bite."
+],
+"woman": [
+"You let {n} leave? What's wrong with you?",
+"Nobody else here can stand me. Only {n} could.",
+"I should've been nicer to {n}. Don't repeat that."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Why {n}? I'd have picked you to leave.",
+"{n} still thinks I was wrong. I wasn't.",
+"Fine, {n} was all right. Tell nobody."
+],
+"woman": [
+"Who do I blame now, without {n}?",
+"{n} could take an insult. You lot just sulk.",
+"You do {n}'s chores. I'm not."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}'s mine tonight. The rest of you, clear off.",
+"Find anyone ruder than me, {n}?",
+"Retire on me again, {n}, and I'll never forgive you."
+],
+"woman": [
+"Who was nice to you out there, {n}? Names.",
+"Look away, {n}. I'm not crying.",
+"You got {n} back? Finally, you did something right."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You got out, {n}! What's wrong with you?",
+"I said nice things about you, {n}. Forget them.",
+"Your chores are waiting, {n}. I didn't touch them."
+],
+"woman": [
+"What did they promise you, {n}? I want it.",
+"I'm not giving your blanket back, {n}.",
+"Good, {n}'s back. The rest of you bore me."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"You'll fall apart without me. Not my problem.",
+"Why's nobody begging me to stay? Rude.",
+"They said nobody could live with me. You did."
+],
+"woman": [
+"Fine, have my chair. You always wanted it.",
+"I've got my own home now. You're not invited.",
+"No waving. You'd only look ridiculous."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who moved my things? Put them back.",
+"You asked, I came. Now carry my bag.",
+"I was somebody out there. Here, I've got you."
+],
+"woman": [
+"You got worse without me. I can tell.",
+"I was happy, you know. This had better be good.",
+"Nobody hug me. I haven't decided about you yet."
+]
 }
 },
 "own": {

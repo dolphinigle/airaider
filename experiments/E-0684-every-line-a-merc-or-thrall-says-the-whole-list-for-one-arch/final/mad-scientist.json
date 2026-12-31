@@ -3596,6 +3596,78 @@
 "I hate this. I can't even dissolve it in acid.",
 "Where did it go wrong? Give me every step, please."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Nothing explodes properly since {n} left.",
+"{n} believed in me before anything ever worked.",
+"Could a very large kite carry me to {n}?"
+],
+"woman": [
+"They called me mad! {n} never did, not once.",
+"My chest aches since {n} left. I can't brew a cure.",
+"I'm naming my next discovery after {n}. The beautiful one."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired with all their fingers! I'm rather proud.",
+"A new home for {n}! I'll send something that glows.",
+"Did {n} leave me any hair? Just a lock?"
+],
+"woman": [
+"I need a new volunteer. {n} held so nicely still.",
+"{n} asked such clever questions about my poisons.",
+"No more testing on {n}? Not even by post?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Hold still, I'm counting your fingers.",
+"I kept all my failures to show you, {n}!",
+"I was building a machine to fetch you, {n}."
+],
+"woman": [
+"{n} is back! Tonight I'm not testing anything.",
+"Keep behind me when it bubbles, {n}. I can't replace you.",
+"Listen, {n}! I've eleven discoveries and nobody else understands them."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Did you grow anything new out there?",
+"I've improved the potion, {n}. Come and smell it!",
+"Does your ear still ring, {n}? I've felt awful about it."
+],
+"woman": [
+"So retirement can be reversed! {n} is living proof!",
+"I saved you a dose, {n}. It's only slightly green.",
+"{n}, you never called me mad. I remembered that."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"You called me mad and kept me anyway. Thank you.",
+"If anything of mine starts humming, run.",
+"Last chance! Who'll volunteer before I go?"
+],
+"woman": [
+"Somebody feed my mould. It likes being talked to.",
+"Will they let me blow things up out there?",
+"Now I'll experiment on a whole new life! My own!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back! Who's been using my good acid?",
+"Did somebody scrub off my scorch marks? I loved those!",
+"Back among volunteers! Who's feeling brave?"
+],
+"woman": [
+"Out there they called me sensible! Never again!",
+"Has anybody warned the newcomers about me?",
+"I've saved up forty experiments since I retired! Hold still!"
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "That's knocked the hiccups right out of me.",
 "Fill yours first, leader. You need it more than me."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"It's not tears. {n} gave me hiccups.",
+"Somebody walk me to bed. {n} always did. Hic.",
+"Which road goes to {n}? Hic."
+],
+"woman": [
+"To {n}! Hic. No, I can't. You say it.",
+"I sang {n}'s half too. It sounded awful.",
+"{n} always believed I was sober. Always!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"To {n}'s new home! Hic! And the old one!",
+"{n} laughed at my long story. Both times.",
+"Nobody takes {n}'s stool tonight! Hic."
+],
+"woman": [
+"{n} left? Hic. But I'm still saying goodbye!",
+"With {n} gone, there's more ale. I don't like it.",
+"Let's all visit {n}! Hic. Somebody else hold the map."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I kept your cup, {n}. Nobody touched it.",
+"Hold me up, {n}. Hic. My knees are too happy.",
+"I stayed sober for you, {n}. Nearly all morning!"
+],
+"woman": [
+"I told the barrel all about you, {n}.",
+"Stay up with me, {n}. Till the birds start.",
+"Don't go again, {n}. I'd say it sober, too."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Hic! You're several bottles behind!",
+"Do you still know the rude song, {n}?",
+"To {n}! And to the road that brought you!"
+],
+"woman": [
+"Was the ale any good out there, {n}?",
+"Budge up, everyone! Hic! {n} needs a seat!",
+"I knew you at once, {n}. Even blurry."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Goodbye, fort! Hic! Goodbye, gate! Goodbye, other gate!",
+"Somebody point me at the road. I'll do the rest.",
+"Come and see me. Bring a bottle. Bring everyone!"
+],
+"woman": [
+"They said I'd be carried out of here. Look! Walking!",
+"Finish my bottle for me. Together, mind.",
+"Who'll sit up with me where I'm going?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back! Hic! Is this the right fort?",
+"I can still out-sing you all. Can't I?",
+"Fill my cup and tell me everything I missed. Hic."
+],
+"woman": [
+"I was sober when I said yes. Ask anyone.",
+"Sit up with me tonight. It still feels strange here.",
+"Does the cook still hide the good ale?"
+]
 }
 },
 "own": {

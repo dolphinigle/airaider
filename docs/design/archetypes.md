@@ -35,7 +35,7 @@
 
 ## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801, 2875, 2881, 2893)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **313 moments, 1,467 lines for each gender of an archetype, about 543,000 in all, curios not counted.** **All of it is WRITTEN and ACCEPTED (point 2893): E-0684 `final/<archetype>.json`,** the lines the game takes. The answers to the envoys are written and accepted too (point 3722). How they were written: E-0684 `README.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **319 moments, 1,485 lines for each gender of an archetype, about 552,000 in all, curios not counted.** **All of it is WRITTEN and ACCEPTED (point 2893): E-0684 `final/<archetype>.json`,** the lines the game takes. The answers to the envoys are written and accepted too (point 3722). The comments on somebody who retires or comes back are written (points 4222, 4245), in `final/` too; the designer has seen the pilot. How they were written: E-0684 `README.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
 
 **Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women: in this world women fight, trade and lead, and men cook, sew and cry, and nobody remarks on it (point 2881). **Some archetypes are one gender only and have one set:** 9 for women (onee-san, yamato nadeshiko, bimbo, gyaru, tomboy, ojou-sama, himedere, queen bee, femme fatale); 6 for men (big brother, daddy, gentleman, himbo, aloof prince, bad boy). Every other archetype, and every thrall disposition, has both. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
 
@@ -361,6 +361,19 @@ One or two a week. By what the event does.
 | Bad news about me | It happened to them | both |
 | Good news | Anything else | both |
 | Bad news | Anything else | both |
+
+#### A merc retires, or comes back
+
+One comment beside the news in the week's paper. Only a merc retires, after 16 weeks as one. Torv is that merc.
+
+| Moment | When | Who |
+|---|---|---|
+| Torv, closest to me, retired | Best friend, family or love | both |
+| Torv, a good comrade, retired | Somebody they get on with | both |
+| Torv, closest to me, is back | Best friend, family or love | both |
+| Torv, a good comrade, is back | Somebody they get on with | both |
+| I retire | Their last words as they leave | mercs |
+| I'm back from retirement |  | mercs |
 
 ## Kind hearts
 

@@ -3596,6 +3596,78 @@
 "Who needs a candle lit? I've got plenty.",
 "God, I can't sing today. You know why."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I loved {n} more than my prayers. Forgive me, god.",
+"I guarded {n}'s soul. Who guards it now?",
+"God, you could've asked me for anything but {n}."
+],
+"woman": [
+"I'm angry with god. {n} is gone.",
+"I've prayed for {n} until my knees gave out.",
+"I can't finish a hymn now {n} has left."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I'd nearly saved {n}. One more week!",
+"Will {n} keep the fasts without me watching?",
+"God, {n} is out of my sight. Watch them."
+],
+"woman": [
+"{n} has honest work now. God is pleased.",
+"I scolded {n} for whistling. I'd allow it now.",
+"No heretic frightened me with {n} beside me."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I doubted, {n}. Only once, while you were gone.",
+"Kneel with me, {n}. I've thanks to give.",
+"So much joy must be a sin, {n}. Stay close anyway."
+],
+"woman": [
+"You're my miracle, {n}.",
+"I gave up honey until you came back, {n}.",
+"God may test me again, {n}. Not with you."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did you pray out there, {n}? Look at me.",
+"Heretics, tremble! {n} is back!",
+"God sent {n} back. I wasn't finished with them."
+],
+"woman": [
+"You gave up your home, {n}. God saw that.",
+"Come to prayers tonight, {n}. I've kept your place.",
+"Is god well loved where you lived, {n}?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"God calls me elsewhere. I'm afraid, and I'm going.",
+"Who will watch over your souls now, sinners?",
+"I leave you my prayers. Use them."
+],
+"woman": [
+"I haven't saved you all. Forgive me.",
+"Keep the dawn prayer going without me. Promise!",
+"No farewell feast! Fast, and think of god."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I had peace out there. God wanted more of me.",
+"Heretics to fight again! I've missed it.",
+"I begged god for a sign. Then you asked me back."
+],
+"woman": [
+"I'm back, sinners! On your knees!",
+"The fort feels strange. God doesn't. I'll start with him.",
+"Give me hard work. I grew soft out there."
+]
 }
 },
 "own": {

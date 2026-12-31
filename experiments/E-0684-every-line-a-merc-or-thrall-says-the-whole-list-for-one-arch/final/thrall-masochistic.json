@@ -3296,6 +3296,54 @@
 "Get me up earlier, leader. I'm willing.",
 "Be cross with me, if you need to be cross."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Give me double work tonight. I'm missing {n}.",
+"Don't go gentle on me just because {n} left.",
+"Missing {n} aches worse than any load. I'll keep it."
+],
+"woman": [
+"{n} left, and it hurts. I don't like this one.",
+"I hope {n} sends me a proper telling-off. Pages of it!",
+"Cold water, quickly! I keep thinking of {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Nobody called me an idiot as nicely as {n} did.",
+"{n}'s gone, and nobody else slaps my back half as heavily.",
+"Ooh, missing {n} really stings. Don't cheer me up!"
+],
+"woman": [
+"{n} never once offered to carry my load. Such a good comrade.",
+"A home and comforts for {n}? I couldn't bear it.",
+"Oh, {n}'s lovely loud shouting! It's gone."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Squeeze me, {n}! Harder! I want my ribs to creak!",
+"I sulked the whole time, {n}. Scold me for it.",
+"You brought {n} back to me? That's far too kind."
+],
+"woman": [
+"Quick, {n}, pinch me! Properly, so it stings!",
+"I've not looked after myself, {n}. Will you be very cross?",
+"Don't you dare be soft with me now, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did retiring make you gentle, {n}? I do hope not.",
+"Work {n} until they drop! They must have missed it.",
+"Shout at me, {n}. Let's hear if you still can."
+],
+"woman": [
+"Was it dreadful, {n}, with nobody here to order you about?",
+"Welcome back, {n}! The wash water's still freezing. It's wonderful!",
+"You asked {n} nicely? I'd have wanted a harsh order."
+]
 }
 },
 "own": {

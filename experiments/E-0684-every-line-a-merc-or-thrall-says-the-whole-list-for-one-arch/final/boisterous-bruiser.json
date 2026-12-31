@@ -3596,6 +3596,78 @@
 "We've been knocked down before! Up we get!",
 "Well, I'm singing tonight anyway! Join in, you miserable lot!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Who do I hug now? {n} never once complained!",
+"Somebody wrestle me, please. I keep thinking about {n}.",
+"Only {n} ever let me finish the bridge story."
+],
+"woman": [
+"Ha! Anybody troubles {n}, I'm coming, and I'm coming running!",
+"I hugged {n} so carefully. Hardest thing I've ever done.",
+"Who'll drag me out of a fight now? {n} always did."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"One more round with {n}, that's all I wanted!",
+"If {n} visits, I'm hugging first! Get behind me!",
+"Good for {n}! I'd be wrestling the furniture by noon."
+],
+"woman": [
+"Let's be loud tonight, so {n} hears us!",
+"I never could make {n} lose their temper. Pity!",
+"From now on, {n} and I once fought forty bandits."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Come here! I'll mind your ribs this time!",
+"Ha! Hit me, {n}, so I know you're real!",
+"I've had nobody to show off for, {n}."
+],
+"woman": [
+"Ha! Tonight I'm carrying you round the yard, {n}!",
+"Please stay, {n}. I can't be brave about it twice.",
+"All those lovely fights, {n}, and you weren't there to see!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}, my friend! I want a rematch!",
+"Let me knock the rust off you, {n}! Gently!",
+"Ha! I knew that was {n}! My ribs remembered!"
+],
+"woman": [
+"Nobody wrestle {n} before I do! I'm first!",
+"Did you get into any good fights out there, {n}?",
+"I've been telling people you once threw a horse, {n}."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Ha! One last hug! Line up, all of you!",
+"I've liked every one of you. Even the biters!",
+"Keep telling my stories, my friend. Make them bigger!"
+],
+"woman": [
+"Oh, I'm going to howl all the way there.",
+"Hug each other, will you? Hard, like I do.",
+"Ha! They swore I'd have to be thrown out!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"They were kind there. Nobody would wrestle me, though.",
+"Retired, I had to hug gently. Come here, all of you!",
+"If I get homesick, sit on me, my friend!"
+],
+"woman": [
+"Somebody start a fight with me. I feel like a guest.",
+"I told them about you there. I made you all giants!",
+"Does anyone here still tell my old stories?"
+]
 }
 },
 "own": {

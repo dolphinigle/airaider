@@ -3296,6 +3296,54 @@
 "We still get up tomorrow, leader.",
 "I've no tears for it. Sorry."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} was the last thing I looked forward to.",
+"Even I hoped {n} would stay.",
+"Don't tell {n} I took it badly."
+],
+"woman": [
+"I'll still listen for {n} tonight. Habit.",
+"I never learned how not to need {n}.",
+"So. {n} too."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I didn't tell {n} goodbye. I never do.",
+"{n} always had a nod for me.",
+"No more {n}. All right."
+],
+"woman": [
+"Good for {n}. I do mean it.",
+"Is anyone using {n}'s old seat?",
+"Does {n} sleep better out there, I wonder?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I'd already given you up, {n}.",
+"Slowly, {n}. I'm out of practice at being glad.",
+"Say something, {n}. Anything will do."
+],
+"woman": [
+"I'd nearly lost the sound of you, {n}.",
+"You'll find me much the same, {n}.",
+"Now I've got {n} to worry about again."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Oh. {n} again. That's good.",
+"Nothing's changed here, {n}. You'll manage.",
+"I never thought I'd see {n} again."
+],
+"woman": [
+"I hope {n} isn't sorry by winter.",
+"My cell's where it was, {n}. If you're passing.",
+"Stay a while this time, {n}. Or don't."
+]
 }
 },
 "own": {

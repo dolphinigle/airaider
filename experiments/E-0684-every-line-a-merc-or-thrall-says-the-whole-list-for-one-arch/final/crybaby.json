@@ -3596,6 +3596,78 @@
 "I peeked at the page, shut it, and peeked again. Still bad.",
 "Read it to me slowly. Leave out the worst bit."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always checked under the bed for me. I'll do it now.",
+"Can I sit with you? I usually sat with {n}.",
+"I promised {n} I'd be brave. I'm trying."
+],
+"woman": [
+"{n} never laughed when I hid from thunder.",
+"I miss {n}. Talk to me about something cheerful?",
+"I've read the bit about {n} five times now."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} used to cough so I'd know who was coming.",
+"{n} went off with my good spoon. They can keep it.",
+"Starting again among strangers! {n}'s braver than me."
+],
+"woman": [
+"{n} carried a wasp out for me once. I'll miss that.",
+"Shall we all write to {n} together?",
+"I need somebody new for cellar trips. {n} was very good."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Nobody teases me as kindly as you, {n}. I missed it.",
+"I went down the cellar alone while you were away, {n}. Twice!",
+"{n}, can I sit with you again when it thunders?"
+],
+"woman": [
+"I heard footsteps and hoped they were yours, {n}.",
+"Hug me from the front, {n}. You know how I get.",
+"I've got so much gossip for you, {n}!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! I took you for a stranger. I nearly hid.",
+"Was it odd sleeping without our snoring, {n}?",
+"Share a watch with me soon, {n}?"
+],
+"woman": [
+"{n}, you're back! Please don't tell the new ones about the beetle.",
+"Did you miss our soup, {n}?",
+"Some of the stairs groan now, {n}. It's only the wood."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I was afraid of you all when I came. Silly, wasn't it?",
+"Walk me to the gate, somebody? Just to the gate.",
+"Whoever gets my bed, that tapping is only the shutter."
+],
+"woman": [
+"Me, a mercenary! I used to hide from geese.",
+"Keep waving until I'm round the bend, will you?",
+"Be kind to the next one who shrieks, please."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Could I have a bed in the middle, please? Between people?",
+"I said yes quickly, so I couldn't frighten myself out of it.",
+"I brought my old spoon back with me. That helps a bit."
+],
+"woman": [
+"Knock loudly for a while, please. I'm out of practice.",
+"Will somebody show me round again? I'd like the company.",
+"I even missed the snoring here. It meant somebody was near."
+]
 }
 },
 "own": {

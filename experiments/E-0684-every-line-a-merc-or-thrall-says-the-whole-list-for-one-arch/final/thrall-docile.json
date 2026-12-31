@@ -3296,6 +3296,54 @@
 "I'll be quick today. You won't have to ask.",
 "I don't know what to say. Is that all right?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always chose for me. Who does it now?",
+"Yes, I'm all right. {n} would know I'm not.",
+"Whatever {n} wants. Even this."
+],
+"woman": [
+"I'll cry for {n} after work, if that's better.",
+"I never asked {n} to stay. Was that right?",
+"{n} used to say I'd done well."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} always showed me twice. Never cross.",
+"Now {n} has to decide everything alone. I couldn't.",
+"Did {n} like my work? I never asked."
+],
+"woman": [
+"It's good news about {n}, isn't it? Then I'm glad.",
+"{n} once asked what I thought. I panicked.",
+"I would have carried {n}'s bags. Gladly."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Are you staying, {n}? Either way is fine.",
+"I did everything how you'd want it, {n}.",
+"You're back, {n}. Now I know what to do."
+],
+"woman": [
+"I wanted something, {n}. I wanted this.",
+"Did I wait the right way, {n}?",
+"I like agreeing with you best, {n}. Welcome back."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You were asked and said yes, {n}. I understand.",
+"Shall I carry your things in, {n}?",
+"Do you still like your boots by the fire, {n}?"
+],
+"woman": [
+"Who decided things for you out there, {n}?",
+"{n}'s back. I'll learn their habits again.",
+"Back for good, {n}? Whatever you like."
+]
 }
 },
 "own": {

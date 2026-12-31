@@ -3596,6 +3596,78 @@
 "I've no answer for this one. Not yet.",
 "Nobody panic yet. I'll say when."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} let me skip the middle. Now I must explain everything.",
+"I saw {n} retiring months ago. I should've said something.",
+"I understand why {n} retired. It doesn't help. Odd."
+],
+"woman": [
+"Ask me nothing hard today. {n} left, and I'm slow.",
+"I had a plan for {n} leaving. It's useless.",
+"I solved something last night and turned round to tell {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} asked good questions. The rest of you, take note.",
+"{n} laughed at my jokes. Late, but they laughed.",
+"I knew {n} would retire. I'd hoped to be mistaken."
+],
+"woman": [
+"{n} never called me a know-all. I did notice.",
+"A new job? {n} will master it in a week.",
+"I promised {n} the stars, explained. We ran out of evenings."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I'd reckoned you'd never come back, {n}. What a lovely mistake.",
+"Quick, {n}, disagree with me. I've been starved of it.",
+"{n}'s back. I can stop finishing my sentences."
+],
+"woman": [
+"I kept our chess game as you left it, {n}. Your move.",
+"I counted the days, {n}. Then the hours. Isn't it clear?",
+"Stay close, {n}. I'm quicker with you back."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"What did the other job teach you, {n}? Hard parts first.",
+"You've seen us from outside, {n}. What are we doing badly?",
+"I'd planned our next jobs without you, {n}. Gladly starting again."
+],
+"woman": [
+"It'll feel odd for a fortnight, {n}. Then it won't.",
+"We never finished our argument, {n}. I'm still right.",
+"Put {n} in my squad. Isn't it clear? We're quicker together."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My notes are yours now. Start at page nine.",
+"A new job! Finally, problems I haven't solved.",
+"One of you nearly kept up with me. Keep trying. Please."
+],
+"woman": [
+"Somebody keep asking why, after I've gone.",
+"I was impatient with you all. I was fond, too.",
+"Leaving is harder than I'd reckoned. How annoying."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'd said yes before you finished asking. Isn't it clear?",
+"What's changed since I left? Don't tell me. I'll spot it.",
+"Nobody out there argued with me properly. Would you?"
+],
+"woman": [
+"I know this fort by heart. It doesn't feel mine yet.",
+"Anybody new since I retired? Names, quickly.",
+"Did anybody read my notes while I was away? Honestly?"
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "Is somebody behind it? Somebody I can reach?",
 "I hate trouble I can't stab."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I'd fight anybody to get {n} back. Anybody.",
+"I've cried more over {n} than any wound.",
+"{n} always hit me properly."
+],
+"woman": [
+"I'd lose a fight to keep {n} here.",
+"When I visit {n}, we're sparring before supper.",
+"Even good fights need {n} there."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} chose peace? On purpose?",
+"{n} had better stay strong. I want a rematch.",
+"Somebody replace {n}. Somebody stronger, please."
+],
+"woman": [
+"I never found out if I could beat {n}.",
+"{n} never hit me hard enough. Nice, though.",
+"Settle down like {n}? Me? Who would I fight?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Hit me, so I know it's you.",
+"Anybody who wants to hurt {n} fights me.",
+"Next battle, {n}, you're beside me."
+],
+"woman": [
+"Gone soft, {n}? I don't care. Come here.",
+"Leave again, {n}, and you'll have to beat me.",
+"Spar with me, {n}. Right now."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Still strong? Show me.",
+"Peace didn't suit you either, {n}?",
+"Good, {n}'s back. Now find us somebody dangerous."
+],
+"woman": [
+"You owe me a bout, {n}. Tomorrow?",
+"I'll go easy on you, {n}. For one day.",
+"Did anybody out there fight well, {n}?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"If anybody really strong turns up, send for me.",
+"Everybody who tried to kill me, thank you!",
+"Peace scares me. So I'm trying it."
+],
+"woman": [
+"You and I never fought properly. I regret that.",
+"My hands are shaking. No enemy ever managed that.",
+"Who'll try to kill me now?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Nobody's tried to kill me in ages. It was awful.",
+"People called me a peaceful man. I hated it.",
+"I've got slow. Somebody hit me until I'm not."
+],
+"woman": [
+"Are my old enemies still alive? I hope so.",
+"I miss the calm a bit. Don't repeat that.",
+"You asked, and my fists said yes."
+]
 }
 },
 "own": {

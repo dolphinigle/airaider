@@ -3596,6 +3596,78 @@
 "You still have to eat, leader. Even today.",
 "Chins up, my loves. I'm not going anywhere."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I cooked for {n} too. My hands just did it.",
+"Did {n} pack a warm scarf? Somebody tell me.",
+"I'm proud of {n}. Let me sit down a minute."
+],
+"woman": [
+"I fuss over everyone. {n} fussed over me.",
+"Back straight, I keep telling myself. {n} would want that.",
+"I'm knitting {n} a blanket. A big one."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} had better be eating greens out there.",
+"I'll still lie awake over {n}, you know.",
+"{n} left us in one piece. Thank goodness."
+],
+"woman": [
+"I hope {n}'s new home has a good stove.",
+"{n}'s gone, and I never finished those mittens.",
+"Who gets {n}'s spare blanket? Whoever's coldest, speak up."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I kept your blanket aired, {n}. Every single week.",
+"Back straight, {n}. There. Now I believe you're here.",
+"I always counted one short without you, {n}."
+],
+"woman": [
+"Were you warm enough out there, {n}? Truly?",
+"Don't send {n} out yet. Let me feed them first.",
+"You're having seconds, {n}, and I'm staying right beside you."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Shoulders back, {n}. You're one of mine again.",
+"Did anyone cook for you out there, {n}?",
+"So I'm worrying about you again, {n}. Wear a scarf."
+],
+"woman": [
+"Same rules as before, {n}. Boots off, hands washed.",
+"Be gentle with {n}, everyone. Coming back is hard.",
+"Good, {n}'s back. I've a scarf that needs a neck."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"One hug each, and no pushing.",
+"I'll still lie awake wondering if you're all back.",
+"You're my family. Moving out doesn't change that."
+],
+"woman": [
+"Who's got no scarf? Quick, before I go.",
+"Let me count you all once more.",
+"I've written down all my recipes. Use them."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Line up. I want to see who's got thin.",
+"Out there, I kept cooking enough for all of you.",
+"Is my old ladle still about? I'd feel better."
+],
+"woman": [
+"Anyone I haven't met? Come here. Are you warm enough?",
+"I'll be waiting up for you all again. Don't be late.",
+"Did you all wear your scarves without me? Honestly?"
+]
 }
 },
 "own": {

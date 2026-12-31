@@ -3596,6 +3596,78 @@
 "Somebody usually fixes these things. Is that us now?",
 "Take my pearls, if they'd help. I mean it."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"What does it cost to have {n} back? I'll pay it.",
+"{n}, gone? But I never said yes to that.",
+"Find me a carriage. I'm visiting {n}. Today."
+],
+"woman": [
+"Only {n} could tell me no. Who's going to do it now?",
+"I cried over {n} all by myself. No maid or anything.",
+"Nobody's to sit in {n}'s chair. I'm buying it."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Does {n} know that homes don't come with servants? I didn't.",
+"Let's give {n} a horse. Everyone needs a spare.",
+"I still owe {n} for lunch. Who carries small coins?"
+],
+"woman": [
+"I wanted fireworks for {n}. Are the shops really shut?",
+"One can simply leave? Clever {n}!",
+"{n} showed me how to carry my own bag. I'll keep it up."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I want all of today with {n}. Tomorrow as well.",
+"{n}! Oh, now I can stop sulking.",
+"I nearly bought the road to your place, {n}."
+],
+"woman": [
+"Give {n} the best room. I'll pay. No, give them mine.",
+"Don't retire again, {n}. I'd only say no.",
+"I've had paid companions, {n}. I only missed you."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Who's minding your home, {n}? You left a servant there, surely?",
+"Oh good, {n}! You can explain the chores to me again.",
+"Did your other job pay well, {n}? What's normal?"
+],
+"woman": [
+"I asked for trumpets, {n}. Apparently we don't own any.",
+"Shall I carry your bags, {n}? I know how now!",
+"Guess what, {n}? I pay for things myself now."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"A job of my own! Father will have to sit down.",
+"Where's my carriage? Oh. I walk, do I?",
+"I'd buy this fort, you know. Just so nobody changes it."
+],
+"woman": [
+"My own home! I do hope it comes with a cook.",
+"I packed my own trunk. It only took four days.",
+"Nobody cry, or I shall want to stay."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I had bills out there. Did you know about bills?",
+"I said yes before asking the pay. Father would faint.",
+"I'm back, but I may sulk until Friday."
+],
+"woman": [
+"I had a proper job out there! With wages and everything!",
+"Do I still have chores? I'd hoped you'd forgotten.",
+"Spoil me a little this week. I gave up a lot."
+]
 }
 },
 "own": {

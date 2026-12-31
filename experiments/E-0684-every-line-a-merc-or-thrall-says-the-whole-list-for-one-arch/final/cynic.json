@@ -3596,6 +3596,78 @@
 "I'm not surprised. I am sorry, though.",
 "Don't tell me it happened for a reason."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} knows what I used to believe in. Nobody else does.",
+"For {n}'s sake, I hope I'm wrong about everything.",
+"I'd started to think {n} would always be here. Stupid."
+],
+"woman": [
+"Who gains? {n} does. I'm trying to be glad.",
+"I never once doubted {n}. I miss that.",
+"If anyone cheats {n} out there, tell me first."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"No catch that I can find. Well done, {n}.",
+"I bet against {n} ever leaving. Worth the coin.",
+"So who gets {n}'s work? Me, I suppose."
+],
+"woman": [
+"{n} never sold me a nice story. I liked that.",
+"Now they all praise {n}. Could've done it sooner.",
+"Let {n} enjoy it. No begging for favours."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"What did they promise you, {n}? Get it in writing.",
+"You're really back, {n}? Say it again.",
+"Let me worry about the catch, {n}. You rest."
+],
+"woman": [
+"If this goes badly, {n}, we leave together.",
+"I've so much to complain about, {n}. Got all night?",
+"They'll tease me for smiling, {n}. Let them."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"How much did they offer you, {n}? Honestly.",
+"I said {n} would be back. Nobody listened.",
+"Same old promises here, {n}. You'll remember them."
+],
+"woman": [
+"Did you keep the other place, {n}? I would.",
+"Don't let them work you double, {n}.",
+"If {n} came back, maybe we're not so bad."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I believed in you lot, a bit. Don't spread it.",
+"A happy ending? Me? I'll believe it when I'm there.",
+"No speeches about me. I'd only doubt them."
+],
+"woman": [
+"You paid me fairly. I kept checking.",
+"Goodbye. I do mean it.",
+"I'm going now, before I find something wrong with it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I've kept a bag packed. Don't take it personally.",
+"I told everyone I was done here. Don't remind me.",
+"I gave up a decent life. Make it worth it."
+],
+"woman": [
+"So what's gone wrong, that you needed me back?",
+"I was nearly content out there. It worried me.",
+"I'm not settled yet. Don't tell me I am."
+]
 }
 },
 "own": {

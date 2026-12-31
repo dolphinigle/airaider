@@ -3596,6 +3596,78 @@
 "Let me decide this. You needn't carry it.",
 "I've had worse news and still eaten breakfast."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Losing {n} costs me more than it costs you.",
+"I could have talked {n} into staying. I didn't.",
+"{n} gains more than I lose. I checked."
+],
+"woman": [
+"Who tells me I've gone too far, now {n}'s left?",
+"Everyone wants me gentler. {n} never did.",
+"Nobody replaces {n}. Don't waste money trying."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} got out alive. That's the result I wanted.",
+"Fill {n}'s place by the end of the week.",
+"Did {n} leave us any useful advice?"
+],
+"woman": [
+"What does losing {n} cost us? I want a figure.",
+"{n} called me cold, and still sat with me.",
+"If we owe {n} any coin, send it today."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Bad bargain for you, {n}. Good one for me.",
+"I'd have paid double to get {n} back.",
+"You had a safe life, {n}. Are you sure?"
+],
+"woman": [
+"Now I've something to lose again. Damn it, {n}.",
+"Don't spare {n} for my sake. I'll want to ask.",
+"Have I got harder, {n}? Tell me straight."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n} needs no training. That's a month saved.",
+"What were you promised, {n}? Get it in writing.",
+"Our plans have changed, {n}. I'll explain them tonight."
+],
+"woman": [
+"Asking {n} back was cheaper than burying two recruits.",
+"I'd crossed you off my list, {n}. I'll fix it.",
+"Good. {n} knows when to drop everything and run."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'd do every bit of it again. Goodbye.",
+"When it's them or you, don't wait for my advice.",
+"My share's counted. We're even."
+],
+"woman": [
+"You'll need somebody to tell you no. Pick them today.",
+"No speeches. You're losing daylight.",
+"Hate me if it helps. You're alive. Goodbye."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"What's gone wrong here? Start with the worst.",
+"Nobody out there needed me ruthless. I felt useless.",
+"I'm back. Give me the decisions nobody wants."
+],
+"woman": [
+"You asked. I counted the cost. I came.",
+"Back again. Anyone still angry with me, come tonight.",
+"I packed up that life fast. It had to be done."
+]
 }
 },
 "own": {

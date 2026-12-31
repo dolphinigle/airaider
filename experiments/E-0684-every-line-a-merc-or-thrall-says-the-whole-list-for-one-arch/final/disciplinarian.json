@@ -3596,6 +3596,78 @@
 "Tell the newest ones. Don't hide it.",
 "This frightens me too. Stand with me."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I never told {n} to stand easy. I should have.",
+"{n}'s laps are mine now. Every morning.",
+"Stand up straight! {n} might write and ask."
+],
+"woman": [
+"Was I too hard on {n}? Answer me straight.",
+"Only {n} could order me to rest.",
+"Nobody touches {n}'s peg. Nobody."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"One lap for {n}, everybody! I'll lead.",
+"Who's taking {n}'s watch? Step forward!",
+"{n} earned this. Backs straight when you say so."
+],
+"woman": [
+"{n} leaves a gap. Close ranks!",
+"I should have praised {n} once. Out loud.",
+"No slacking because {n} retired. That includes me."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Fall in, {n}. Right beside me.",
+"No drill tonight. I want to hear {n} talk.",
+"Don't you dare salute me, {n}. Come here."
+],
+"woman": [
+"Say you're staying, {n}. Again!",
+"{n}, report. Everything since you left. Slowly.",
+"Tell me when I'm too strict, {n}. Nobody else dares."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Laps at dawn, {n}. I'll keep to your pace.",
+"The line looks right again with {n} in it.",
+"Chin up, {n}. You're on the roll again."
+],
+"woman": [
+"Let {n} settle in first. That's an order.",
+"You had your own hours, {n}. I respect that.",
+"Good. {n} can help me straighten this lot out."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Last inspection. You'll do. All of you.",
+"Who rings the bell now? Show me. Again!",
+"I've scrubbed my corner. Keep it that way."
+],
+"woman": [
+"Permission to go? I'd like to hear it.",
+"Nobody to wake tomorrow. I'll be up anyway.",
+"Keep in line out there. Please."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Put me at the back of the line. I'll earn it.",
+"I kept up the drill out there. Alone.",
+"Nobody needed my orders there. That was hard."
+],
+"woman": [
+"Has the bell changed? I keep turning up early.",
+"Test me like a recruit. No favours!",
+"New faces. You don't know my rules yet. Fall in!"
+]
 }
 },
 "own": {

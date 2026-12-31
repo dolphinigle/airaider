@@ -3596,6 +3596,78 @@
 "Have some soup and rest. I'll see to the revenge.",
 "I've had worse weeks, and I outlived everybody involved."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"If anybody's rude to {n}, do send me their address.",
+"{n} always held the lantern while I dug.",
+"I wept over {n}. Tell nobody, please. I'd know."
+],
+"woman": [
+"Only {n} could ever talk me out of a burial.",
+"I've kept {n}'s cup. Please don't touch it. Please.",
+"Is {n} warm enough, do you think? I could threaten someone."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never asked what was in my sacks. Lovely manners.",
+"I've sent {n} a cake. A perfectly safe one.",
+"Good for {n}. I'd gladly have removed anyone in the way."
+],
+"woman": [
+"I'd picked out such a nice grave for {n}. Never mind.",
+"{n} always said thank you. It kept them very safe.",
+"I'll still remember {n}'s birthday. I never lose track of anyone."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Did anybody upset you out there, {n}? Names, please.",
+"{n}'s back! I'm forgiving two of my enemies tonight.",
+"Thank you for asking {n}. I'd begun planning something awful."
+],
+"woman": [
+"I told all my victims about you, {n}. They liked you.",
+"Let {n} sleep late tomorrow, please. I'd rather not bury anyone.",
+"I worried about you, {n}. I only ever worry others."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did you leave your old place tidy, {n}? No bodies?",
+"I'd like {n} beside me. They never flinch when I apologise.",
+"{n}! May I borrow your shovel again?"
+],
+"woman": [
+"{n} is back. Be nice, or be very quick.",
+"If supper disappoints you, {n}, I'll see to the cook.",
+"You came back, {n}. Those who leave me seldom manage it."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Thank you for having me. Please don't dig by the wall.",
+"They said I was too soft for this. Do visit their graves.",
+"I've forgiven all of you. It took me most of the night."
+],
+"woman": [
+"Nobody here ever made me kill them. I'm so grateful.",
+"Be kind to each other. I'd hear about it.",
+"My enemies are yours now. Look after them, won't you?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I behaved beautifully out there. It was a terrible strain.",
+"Remind me who's new here. I'd be sorry to bury a friend.",
+"Some mornings I think I'm still there. Wake me from a distance."
+],
+"woman": [
+"Are my graves still tended? I thought of them often.",
+"You asked so nicely. Anyone else I'd have killed for disturbing me.",
+"Where do I sit now? I'd rather not threaten anybody today."
+]
 }
 },
 "own": {

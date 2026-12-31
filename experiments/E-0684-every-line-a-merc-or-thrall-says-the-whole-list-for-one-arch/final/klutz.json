@@ -3596,6 +3596,78 @@
 "Give me something to carry. I want to be useful.",
 "Oh no... and I hadn't broken anything all week!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always caught me. Who's going to now?",
+"I'm happy for {n}. I just keep bumping into things.",
+"I'll write to {n}, blots and all."
+],
+"woman": [
+"{n} knew where every bruise came from.",
+"Will you hold my ladder? {n} always did.",
+"Falling over's no fun without {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I never broke anything of {n}'s. I'm proud of that!",
+"Oh no. I still owe {n} a mug!",
+"{n} never minded my elbows."
+],
+"woman": [
+"I'll send {n} a present. Something that can't break.",
+"Can I do {n}'s chores? I'll be careful!",
+"{n} laughed, but always helped me up."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I looked after your cup, {n}. Not one chip!",
+"Could you read my letters, {n}? I spilt the ink.",
+"{n}! I've so many bruises to tell you about!"
+],
+"woman": [
+"Lend me your arm, {n}. I walk straighter with you.",
+"I fell downstairs without you, {n}. Twice!",
+"Please stay, {n}. I'll be ever so careful."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"The third stair's new, {n}. That was me.",
+"Let me carry your bags, {n}! I'll be careful!",
+"{n}! Good, you know how to catch me."
+],
+"woman": [
+"About your old stool, {n}. I can explain.",
+"{n} came back in one piece! Well done!",
+"Did you break anything out there, {n}? I would've."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I've left some money for the window.",
+"All my things are packed, and nothing's cracked!",
+"Thank you for always picking me up."
+],
+"woman": [
+"You can use the good plates again now.",
+"Please keep my dent in the wall.",
+"One last wave... ow! Gatepost. Bye!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back! What's new here? I'll walk around it.",
+"I was getting good at my other job. Nearly!",
+"You asked me back? You do remember the shelves?"
+],
+"woman": [
+"Somebody moved the benches while I was away. My shins!",
+"Will you still laugh when I fall? I hope so.",
+"I moved back here and only one cup broke!"
+]
 }
 },
 "own": {

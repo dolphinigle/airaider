@@ -3596,6 +3596,78 @@
 "Will there be enough for winter? Be honest.",
 "Put some soup on. We'll talk after."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I left half my supper. I miss {n}.",
+"{n} always got my last sausage.",
+"Is {n} eating enough, do you think?"
+],
+"woman": [
+"Ham isn't helping. I want {n}.",
+"Send {n} the big cheese. My cheese.",
+"{n} never once counted my helpings."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n}'s retired? Who gets their bacon?",
+"{n} guarded my plate. Good sort.",
+"When do we visit {n}? I'll bring a fork."
+],
+"woman": [
+"I still owe {n} a sausage.",
+"Let's have a big supper for {n}.",
+"{n} always passed me the gravy."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I'm hungry again, {n}! Properly hungry!",
+"Have you been eating, {n}? Truly?",
+"Don't go again, {n}. I went off bacon."
+],
+"woman": [
+"You're better than roast goose, {n}.",
+"Double helpings for {n}, please. Take mine.",
+"I kept you a ham, {n}. Nearly all."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did you bring any food back, {n}?",
+"{n}'s back? More potatoes, then!",
+"What did you eat out there, {n}?"
+],
+"woman": [
+"I've been eating your share, {n}. Sorry.",
+"{n}'s back. Do we get a feast?",
+"Come back hungry, {n}? I'll keep you company."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm off. Any pie for the road?",
+"The ham under my bed is yours now.",
+"I've packed six dinners. I should go."
+],
+"woman": [
+"Write to me. Say what you ate.",
+"I'm really going. I can't even eat.",
+"Can I take the big spoon with me?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back. When do we eat?",
+"Do we still get seconds here?",
+"Is my old spoon still here?"
+],
+"woman": [
+"Has anyone warned the cook I'm back?",
+"Shove up. I used to eat here.",
+"Three helpings, please, same as before I retired."
+]
 }
 },
 "own": {

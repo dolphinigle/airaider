@@ -3596,6 +3596,78 @@
 "I don't feel like looking at anybody today.",
 "You're still lovely when you're worried, leader. I had to say."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I keep looking at the gate, and only for {n}.",
+"Nobody drags me off by the ear, now {n}'s left.",
+"Even the bathhouse can't cheer me up. I want {n} back."
+],
+"woman": [
+"I'm not ogling. I'm missing {n}.",
+"I got slapped, and {n} wasn't here to laugh.",
+"I'll write to {n} about every handsome neck in this fort."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I should've praised {n}'s hands more.",
+"So {n} can't vouch for me at the bathhouse any more?",
+"{n} only ever slapped me gently. That's a real comrade."
+],
+"woman": [
+"One less lovely face at supper. Be happy, {n}.",
+"I never said sorry to {n} for all that peeking.",
+"Somebody else must nudge me when I gawp, now {n}'s retired."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Let me look at you, {n}. I've no excuse today.",
+"Did you meet anybody gorgeous, {n}? I want to hear everything.",
+"Go on, {n}, catch me looking. I've missed that."
+],
+"woman": [
+"I did cry for you, {n}. On the nicest shoulder here.",
+"{n}'s home! Can I hug everybody? No? Just {n}, then.",
+"I missed you so badly, {n}, I forgot to ogle anybody."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You look well, {n}. I checked.",
+"Shake hands, {n}? I'll let go quickly, honest.",
+"Bathhouse tonight, {n}? To talk! Only to talk!"
+],
+"woman": [
+"Did they slap as hard where you were, {n}?",
+"Another good back to march behind. Welcome home, {n}.",
+"I kept looking at your empty seat, {n}. Nothing to see."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'll walk out backwards. I don't want to miss anything.",
+"Everybody line up. I want one last good look.",
+"What if nobody blushes where I'm going?"
+],
+"woman": [
+"I do hope there's a window where I'm going.",
+"I know all your shoulders by heart. I'm taking them along.",
+"I looked at you all too much. It wasn't enough."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Don't all walk past at once. I'm out of practice.",
+"Strangers slapped me out there. It wasn't the same.",
+"You asked, and you've got lovely eyes. So I came."
+],
+"woman": [
+"Where do I look? I've gone shy!",
+"Does anybody still blush here? I need cheering up.",
+"Is the bathhouse still where it was? I'm only asking."
+]
 }
 },
 "own": {

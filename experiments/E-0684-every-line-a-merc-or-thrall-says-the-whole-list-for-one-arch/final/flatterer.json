@@ -3596,6 +3596,78 @@
 "I can't find a nice way to put this. I've tried.",
 "Nobody could have handled it more finely than you. Truly."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Letting {n} retire was noble of you. I've hardly slept since.",
+"Am I sad about {n}? Yes. That's my very own opinion.",
+"Say {n} will write soon. You're always right."
+],
+"woman": [
+"I agreed {n} should retire. Why do I always agree?",
+"I could say no to {n}. Who can I say it to now?",
+"Magnificent {n}! And I never had to flatter them."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Losing {n} is a blow, but you'll manage brilliantly. You always do.",
+"I called {n} magnificent most mornings. Who wants that one now?",
+"Retiring was {n}'s finest idea. Unless you're against it?"
+],
+"woman": [
+"Whatever {n} does next, they learned greatness from you.",
+"{n} and I agreed on everything. Well, I agreed.",
+"Glorious {n}! There, I said it, and they're not even here."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Ask me anything, {n}. You'll get my real opinion. Only you.",
+"Bringing {n} back is your greatest deed. I'm not flattering now.",
+"Nobody rolled their eyes at me while you were gone, {n}."
+],
+"woman": [
+"I called your leaving a marvellous idea, {n}. I was lying.",
+"You're back and you're perfect, {n}. I mean this one.",
+"Wise leader, may {n} and I share the next job? If you agree."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}, you've come back even more splendid. How is that possible?",
+"You were right to go, {n}. And even more right to return!",
+"Let me carry your things in, {n}. It's an honour."
+],
+"woman": [
+"Your other job was lucky to have you, {n}. Did they say so?",
+"I've used up my compliments on the others, {n}. Thank goodness you're back!",
+"Are we glad {n} is back? We are? I'm overjoyed!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Who'll agree with you when I'm gone? I do worry.",
+"A home of my own. I'll have to decide things. Myself!",
+"Farewell, great leader! Stay exactly as magnificent as you are."
+],
+"woman": [
+"I never once disagreed with you. I nearly did, about the soup.",
+"Goodbye! You were all marvellous. Some of you really were.",
+"I'll boast about you wherever I go."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Asking me back was genius. Saying yes was only good manners.",
+"What do we all think about things now? I've lost track.",
+"I got used to choosing my own supper. You choose now."
+],
+"woman": [
+"I had opinions while I was retired. Two of them. Never again!",
+"Am I still your favourite, now I'm back?",
+"Forgive me, magnificent one. My compliments got rusty out there."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "Don't read it alone. Come and find me.",
 "Who else knows? I'll talk to them before they panic."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I only wanted what's best for {n}. I thought that was me.",
+"Don't blame yourself that {n} left. I hardly do.",
+"I never had to talk {n} into liking me."
+],
+"woman": [
+"I could have made {n} stay. I didn't. Remember that about me.",
+"You've lost {n} too. Lean on me, I don't mind.",
+"I've written to {n}. Only to say I'm not sleeping."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} thinks retiring was all their own idea. How lovely.",
+"I praised {n} every single day. Who needs it now?",
+"After all I've done for {n}, I expect long letters."
+],
+"woman": [
+"You let {n} go so gracefully. Could I have tomorrow off?",
+"{n} trusted me with everything. Don't worry, I'd never repeat it.",
+"{n} was so easy to talk round. I'll miss that."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You came back for me, {n}. Let's say it was that.",
+"I never begged, {n}. I only sighed a little in my letters.",
+"Don't leave again, {n}. I'm not playing on your feelings now."
+],
+"woman": [
+"{n}, I've had nobody to be honest with.",
+"Thank you for bringing {n} back. Ask me a favour, any favour.",
+"They were good to me, {n}. It wasn't the same."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I always spoke up for you, {n}. Not everybody did.",
+"Settle in, {n}. I'll remember who was cold to you.",
+"{n} is such a good listener. I've needed one."
+],
+"woman": [
+"Nobody thinks you failed out there, {n}. I've made sure of it.",
+"You asked {n} back so gently. I couldn't have done it better.",
+"Come to me first, {n}. So much has changed here."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Don't feel guilty that I'm going. I'd hate that.",
+"You'll manage without me. I'm almost sure of it.",
+"Be good to each other. I won't be here to smooth things over."
+],
+"woman": [
+"You're so strong, letting me go. Would you carry my bags?",
+"Before I go, I forgive you all.",
+"I always defended you to the rest. Who will now?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You needed me. That's all I ever wanted to hear.",
+"They begged me to stay in my old job. I felt nothing.",
+"I still remember what frightens each of you. Come and talk."
+],
+"woman": [
+"I came back for your sake. You'll remember that, won't you?",
+"Nobody confides in me yet. It was quicker last time.",
+"So who do you all trust now? I'd love to meet them."
+]
 }
 },
 "own": {

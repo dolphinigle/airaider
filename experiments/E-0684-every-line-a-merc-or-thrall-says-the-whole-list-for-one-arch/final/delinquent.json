@@ -3596,6 +3596,78 @@
 "I'm not going anywhere. Got it?",
 "Anybody cried over it, I didn't see."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I'm not crying over {n}. You want to go?",
+"Anyone bothers {n} out there, I'm walking over.",
+"Tch. It's rotten here without {n}."
+],
+"woman": [
+"The strays still look for {n}. Me too.",
+"I'd still fight ten people for {n}.",
+"{n}'s seat stays empty. Try me."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Wanted one more scrap with {n}. A friendly one.",
+"Retired or not, {n}'s still one of us.",
+"Say one bad word about {n}. Go on."
+],
+"woman": [
+"{n} was decent to me. Don't print that.",
+"Any trouble, {n} had better shout for us.",
+"Tch. Well done, {n}. Whatever."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Don't look at my face, {n}. Give me a minute.",
+"{n}'s back. Hurt them and you're dead.",
+"Walk next to me, {n}. Let them all see."
+],
+"woman": [
+"Was anyone rotten to you out there, {n}?",
+"Help me feed the strays later, {n}. Tell no one.",
+"I'd stopped hoping, {n}. Stupid of me."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Oi, {n}. Still got a punch in you?",
+"Someone gives you grief, {n}, send them to me.",
+"{n}'s back? Heh. Now we're trouble."
+],
+"woman": [
+"Tch. I'm not smiling, {n}. Shut up.",
+"You had it made, {n}. And you picked us?",
+"{n} walked back in here. That takes guts."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Someone feed the cats. What? They get hungry.",
+"Tch. Don't all stare. I'm going.",
+"Everyone swore I'd end up in a cell. Heh."
+],
+"woman": [
+"You never called me no good. Thanks.",
+"My own place. Me. Tch. Weird.",
+"Best gang I ever had. There, I said it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Had nobody to fight for out there. It bugged me.",
+"Tch. You asked nicely. What was I meant to do?",
+"I stayed out of trouble out there. Mostly."
+],
+"woman": [
+"So who's been messing with my gang?",
+"Folk out there trusted me. Leaving them stung.",
+"You wanted me back. People don't, usually."
+]
 }
 },
 "own": {

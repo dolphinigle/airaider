@@ -3596,6 +3596,78 @@
 "I can't punch this one. I hate that.",
 "How bad is it? Say it straight!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I howled for {n}. It didn't help.",
+"The best meat was always for {n}.",
+"Big sky, send {n} good hunting!"
+],
+"woman": [
+"I could track {n}. I won't. I want to.",
+"{n} has the same sky. I looked up.",
+"{n} was my tribe here."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Everybody shout for {n}! Haaaa!",
+"{n} was good company in foul weather.",
+"I'd have hunted with {n} again."
+],
+"woman": [
+"I never taught {n} my war cry!",
+"No fight, no chase? {n} just goes?",
+"My tribe would have fed {n} all winter."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Haaaa! {n}! My {n}!",
+"Eat with me, {n}. The big bone's yours.",
+"I slept like a hunted deer, {n}."
+],
+"woman": [
+"I owe the sky a goat, {n}. You're back!",
+"Come outside with me, {n}. Away from walls.",
+"Did you eat enough meat out there, {n}?"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Hit my shoulder! Still strong?",
+"Throw on more meat! {n} is back!",
+"Walls making you itch, {n}? Me too."
+],
+"woman": [
+"Bang the shields! {n} is back!",
+"Returning hunters eat first, {n}. Tribe rule.",
+"Back inside these walls, {n}? Willingly?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Open the gate! I want wind!",
+"My tribe would have followed you. I did.",
+"Eat my share of the meat tonight!"
+],
+"woman": [
+"If wolves come, shout. I'll hear.",
+"No more fort rules! Ha! I'm off!",
+"My tribe never looks back. I just did."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Haaaa! Hear that? I'm back!",
+"These walls itch worse than before.",
+"I was my own chief out there."
+],
+"woman": [
+"Who's strongest here now? Show me.",
+"I put out my own fire to come.",
+"Don't crowd me yet. I bite."
+]
 }
 },
 "own": {

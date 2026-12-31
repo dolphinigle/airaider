@@ -2098,6 +2098,48 @@
 "Ooh, I don't like this one. Turn the page, honey!",
 "Right, I'm putting on my sparkliest things. We need it!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"woman": [
+"Ooh, I keep saving up gossip for {n}, and {n}'s not here!",
+"I put perfume on {n}'s letter. Twice!",
+"Who'll explain the jokes to me, now {n}'s retired?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"woman": [
+"{n}'s retired! Ooh, is that like being a duchess?",
+"{n} never sighed when I mixed up left and right. So sweet!",
+"Ooh, let's send {n} something sparkly!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"woman": [
+"{n}! Ooh, squeeze me! Never mind my hair!",
+"I dressed up every single day, {n}, just in case.",
+"Don't you ever retire again, {n}! My lashes can't take it!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"woman": [
+"Ooh, {n}'s back! Do a twirl for me!",
+"Were there pretty shops where you lived, {n}?",
+"So {n} is un-retired? Ooh, that's such a long word!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"woman": [
+"Ooh, I'm retiring! Do I look retired?",
+"I've left my pink ribbon for whoever feels sad.",
+"You let me be silly here. Mwah! Bye-bye!"
+]
+},
+"retire/I'm back from retirement": {
+"woman": [
+"You asked me back so sweetly, I went all giggly!",
+"Is my little mirror still up? I need a friend today.",
+"Do I still sparkle in here? Ooh, it feels funny."
+]
 }
 },
 "own": {

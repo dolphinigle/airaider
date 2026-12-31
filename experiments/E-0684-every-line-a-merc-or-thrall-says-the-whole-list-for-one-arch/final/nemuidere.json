@@ -3596,6 +3596,78 @@
 "Everybody in one room tonight... bring pillows...",
 "Don't let me nap through this one..."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Mm... I keep leaning, and {n} isn't there...",
+"Send {n} my good pillow. Please...",
+"Slept all day. Still miss {n}..."
+],
+"woman": [
+"Five more minutes with {n}... that's all...",
+"I told {n} everything half asleep... did they hear?",
+"Nobody's as warm as {n}..."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Mm... {n} had a good shoulder. Never fidgeted...",
+"I meant to see {n} off... I dozed...",
+"Sleep late for me, {n}..."
+],
+"woman": [
+"Read me the bit about {n} again... slowly...",
+"{n} let me drool on them. So kind...",
+"I started {n} a letter... mm... fell asleep on it..."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}... mm... you're warm. You're real...",
+"If I'm dreaming, {n}... don't tell me...",
+"Stay put, {n}... I'm getting comfy..."
+],
+"woman": [
+"Mm... now I can sleep properly, {n}...",
+"Talk to me, {n}... I'll stay up... promise...",
+"{n}'s back... nobody move us till supper..."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Mm... {n}. Did they let you nap there?",
+"{n}'s voice again... nice to doze to...",
+"Nap with us later, {n}? I'll shove up..."
+],
+"woman": [
+"Borrow my second pillow, {n}...",
+"Coming back's tiring, {n}. Lie down a bit...",
+"{n}? Mm... thought I'd dreamt you..."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I've got my pillow. That's me packed...",
+"One last lean... mm... all right. Going...",
+"Is it far? Can I nap halfway?"
+],
+"woman": [
+"Somebody have my napping spot... keep it warm...",
+"I felt safe here. I slept so well...",
+"Carry me to the gate? Mm... I'll miss you..."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Mm... I'm back. Who's warmest these days?",
+"The nights sound different here... I'd forgotten...",
+"You asked, so I came... can I lie down?"
+],
+"woman": [
+"I brought my pillow back. It's a bit homesick...",
+"Let me lean on you... till it feels like home...",
+"I keep dreaming I'm still there... be patient..."
+]
 }
 },
 "own": {

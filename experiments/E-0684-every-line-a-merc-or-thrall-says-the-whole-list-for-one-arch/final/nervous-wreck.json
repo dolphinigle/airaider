@@ -3596,6 +3596,78 @@
 "Is that all of it? You're not hiding the worst bit?",
 "I made a plan for this. Where's my plan? Who moved it?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Did {n} get there safely? Has anyone had word? Anyone at all?",
+"I always feared {n} would leave. And then {n} did!",
+"{n} is safe now. Safe! Why am I still shaking?"
+],
+"woman": [
+"Nobody calms me down like {n}. My heart won't slow.",
+"Three knocks meant {n}. Now every knock makes me jump.",
+"Don't you go too! Losing {n} was enough!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Did {n} pack bandages? And a lamp? And a spare lamp?",
+"Some of them call me rabbit. {n} never did.",
+"Somebody walk behind me. {n} always did."
+],
+"woman": [
+"{n} left and nothing awful happened. Yet. I keep waiting.",
+"I counted us at supper. One short! Oh. {n}. Yes.",
+"I'm glad for {n}. I am! It's only my hands that shake."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I pictured you in a ditch, {n}. Every single night.",
+"Don't creep up on me, {n}! Oh, do. I've missed it.",
+"You're back, {n}. Now I can lose you again. Oh no."
+],
+"woman": [
+"I read your letters four times, {n}. Looking for bad news.",
+"Show me your hands, {n}. Any cuts? Any burns? Anything?",
+"I can breathe out now, {n}. I'd forgotten how."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"You'd got away, {n}! You were safe! Why come back?",
+"{n}! I nearly screamed. It's good, though. It's good!",
+"Mind the stairs, {n}. I still don't trust them."
+],
+"woman": [
+"One more of us awake at night. Thank you, {n}.",
+"Are you in trouble, {n}? No? Just back? Oh, lovely.",
+"I told everyone wolves had got you, {n}. Sorry."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I lived through it. All of it. How did I?",
+"Don't wave, it's bad luck! Oh, wave. Please wave.",
+"I've left you my list of dangers. Read it twice."
+],
+"woman": [
+"My legs won't go. Somebody give me a little push.",
+"You kept me on, shaking and all. Thank you.",
+"New home, new job, new people. I feel sick. Bye!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I said yes before I could panic. I'm panicking now.",
+"Nothing went wrong out there. I couldn't stand the waiting.",
+"I gave up my home. Was that stupid? Don't answer."
+],
+"woman": [
+"I never unpacked my last bag, out there. Just in case.",
+"My hands forgot the work. They only remember the shaking.",
+"Do the others mind me back? Did anyone say they mind?"
+]
 }
 },
 "own": {

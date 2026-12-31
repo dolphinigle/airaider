@@ -3596,6 +3596,78 @@
 "Tell them gently. I'll come with you.",
 "Has everyone heard? Nobody should overhear this."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Somebody tell me {n} got there.",
+"Who watches {n}'s back now?",
+"{n} got out whole. I wanted that."
+],
+"woman": [
+"{n} worried about me. Nobody else dared.",
+"I hope {n} never needs me again.",
+"Too far to reach {n} in time."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"They called me {n}'s nursemaid. Fine.",
+"Did somebody see {n} to the road?",
+"{n} waited for stragglers. I noticed."
+],
+"woman": [
+"No more arrows for {n}. I'm glad.",
+"{n}'s gone. Walk closer together, all of you.",
+"Who did {n} look out for? Tell me."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}'s back. Now I'm afraid again.",
+"Did somebody watch over you out there, {n}?",
+"Nobody hurts {n}. Hear me?"
+],
+"woman": [
+"Put {n} in my squad. Always.",
+"I'd have come if you'd called, {n}.",
+"Sleep first, {n}. I'll be right here."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Does anything hurt, {n}? Say so early.",
+"Stay close the first time out, {n}.",
+"You came back to danger, {n}. I'll be near."
+],
+"woman": [
+"Look after yourself too this time, {n}.",
+"Did you leave somebody alone out there, {n}?",
+"{n}'s only just back. Don't send them first."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Look behind you. I won't be there.",
+"Don't walk me out. Stay inside.",
+"If there's trouble, send for me."
+],
+"woman": [
+"Carry whoever limps. Promise me.",
+"I've never walked away from you before.",
+"Tonight, bolt the gate yourselves."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I worried about you from there.",
+"My old spot's by your door. Still free?",
+"Is somebody missing? Tell me now."
+],
+"woman": [
+"You asked for me. Are you in danger?",
+"I left people there. I hope they manage.",
+"Don't get hurt before I've settled in."
+]
 }
 },
 "own": {

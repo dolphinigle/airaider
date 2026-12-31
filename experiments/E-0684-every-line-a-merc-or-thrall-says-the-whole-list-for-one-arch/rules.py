@@ -26,6 +26,8 @@ KIN = re.compile(r"\b(?:my|your|our|many|old|big|great-) ?(?:\w+ )?(?:mother|fat
 WRONGSEX = dict(man=r'\b(woman|girl|lady|lass|wife|mother)\b', woman=r'\b(man|boy|gentleman|lad|husband|father)\b')
 WAIL = re.compile(r"\b(u?wa+h+|boo ?hoo+|huhu+|sob(?:s|bed|bing)?|weep\w*|wept|bawl\w*|blub\w*|sniff\w*|sniv\w*|hank(?:y|ies)|tears|teary|tearful|cry|crying|crybaby|cries|cried|wail\w*)\b", re.I)
 FRIGHT = re.compile(r"^(foes|boss|after)/|^orders/Put to bed|^out/(A nightmare|Somebody will|The fort is attacked|The enemies are very tough|A strange time)|^lands/(Caves|Ruins|A holy|Another|A strong)|^home/(A good quest|We won, but|It failed|We turned|The boss|I'm hurt|I nearly|Torv nearly|Torv is hurt)|^week/(Came home hurt|A week in bed)")  # where the crybaby may cry, or own up to it (point 3888)
+WHICH = re.compile(r"\b(friends?|friendship|family|kin|cousins?|brothers?|sisters?|siblings?|husband|wife|spouse|married|marry|wedding|sweetheart|lovers?|in love|my own blood|(?:my|the) love of)\b", re.I)  # best friend, family or love: a line that says which is wrong for the others
+GUESS = re.compile(r"\b(farm\w*|baker\w*|cottage|by the sea|seaside|fishing|vineyard|orchard|tavern|shepherd|sheep|innkeep\w*)\b", re.I)  # the paper tells it, another one each time
 def bad(t, k, v):
     g = k.split('/', 1)[0]; me = L.sex(k); k = L.base(k); n = words(t); e = ENTRY[v]; th = L.thrall(v); own = g == 'own'
     if n > 14 or len(t) > 92 or n < LOW[v]: return 'length'
@@ -52,6 +54,8 @@ def bad(t, k, v):
     if k in HURT and BODY.search(re.sub(r'(?:hold|held|holding|squeeze|take) my hand', '', t, flags=re.I)): return 'names the wound'
     if k.startswith('after/Somebody is down') and re.search(r"\byour (?:left |right |poor )?(arm|leg|knee|shoulder|ribs?|head|back|chest|side|belly)\b", t, re.I): return 'names the wound'
     if v == 'crybaby' and WAIL.search(t) and not FRIGHT.search(k): return 'cries at nothing frightening'
+    if k.startswith('retire/') and 'closest to me' in k and WHICH.search(t): return 'which tie is not known'
+    if k.startswith('retire/') and GUESS.search(t): return 'guesses the new home or job'
     if t in L.SAMPLES or t in L.VOICES[v]['lines'].values(): return 'a sample'
 FILL = set("ara fufu sweetie master hmph um uh oh ah well hehe haha ha the a an and is it's its it that's that i i'm to of so but".split())
 def grams(t, n=3): w = [x for x in W(t) if x not in ('ara', 'fufu', 'sweetie', 'master', 'hmph', 'um', 'oh', 'ah', 'well')]; return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
@@ -83,14 +87,14 @@ class Jokes:
     CAP, TELL = 8, 4
     WORD, WTELL = 24, 7  # at an envoy one uncommon word alone counts too (wrestling with every orc, flowers for every elf): 990 lines answer the same nine people
     PLAIN = {st(w) for w in "you'll you'd look off down yes help job tell keep back need want mean little good better first last way thing people please thank thanks people's work today tonight tomorrow while once until before after sure right leave stay stand find bring call ask promise word listen hear speak talk talking friend friends nobody everybody somebody nice kind really always own old long big small time day name".split()}
-    LAND = {st(w) for w in "elf elves tree trees northerner north jarl trader cat sell buy bargain pay gold scholar book books read teacher castle court wolf wolves hunt hunter howl sea sail sailor captain orc shout roar hit strong quiet watch".split()}; LCAP = 60  # a land's own words are its colour, not an idea: up to 45 voices
+    LAND = {st(w) for w in "elf elves tree trees northerner north jarl trader cat sell buy bargain pay gold scholar book books read teacher castle court wolf wolves hunt hunter howl sea sail sailor captain orc shout roar hit strong quiet watch".split()} | {st(w) for w in "letter letters write wrote miss missed gone fort home gate goodbye bye welcome luck retire retired retirement".split()}; LCAP = 60  # a land's own words are its colour, not an idea: up to 45 voices
     cap = lambda s, b, p: s.LCAP if p[0] == 'word' and p[1] in s.LAND else s.WORD if p[0] == 'word' else 5 if b.startswith('envoy') and s.CAP < 9 else s.CAP
     def __init__(s): s.by = collections.defaultdict(lambda: collections.defaultdict(dict)); s.own = {}; s.lock = threading.Lock()
     def pairs(s, t, k):
         b = L.base(k)
         if b not in s.own: s.own[b] = {st(w) for w in W(b + ' ' + L.M[b.split('/')[0]][1].get(b.split('/', 1)[1], '') if b.split('/')[0] in L.M else b)}
         ws = sorted({st(w) for w in W(t)} - STOP - s.own[b] - {'', '{n}'}); w = [x.split("'")[0] for x in W(t)][:4]
-        return b, [(x, y) for i, x in enumerate(ws) for y in ws[i + 1:]] + ([('opens', ' '.join(w))] if len(w) == 4 else []) + ([('word', x) for x in ws if x not in s.PLAIN] if b.startswith('envoy') else [])
+        return b, [(x, y) for i, x in enumerate(ws) for y in ws[i + 1:]] + ([('opens', ' '.join(w))] if len(w) == 4 else []) + ([('word', x) for x in ws if x not in s.PLAIN] if b.startswith(('envoy', 'retire')) else [])
     def add(s, t, k, v):
         b, ps = s.pairs(t, k)
         with s.lock:
@@ -99,7 +103,7 @@ class Jokes:
         b, ps = s.pairs(t, k)
         with s.lock: return next((p for p in ps if len(s.by[b][p]) >= s.cap(b, p) and v not in s.by[b][p]), None)
     def worn(s, k, v, n=5):
-        out, had = [], set(); envoy = k.startswith('envoy'); n = 14 if envoy else n
+        out, had = [], set(); envoy = k.startswith(('envoy', 'retire')); n = (14 if k.startswith('envoy') else 8) if envoy else n
         with s.lock:
             for p, vs in sorted(s.by[L.base(k)].items(), key=lambda x: -len(x[1])):
                 if len(vs) < (3 if envoy else s.TELL) or len(out) == n: break

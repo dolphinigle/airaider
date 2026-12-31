@@ -3596,6 +3596,78 @@
 "In the old days I'd have run off by now. I'm staying.",
 "I feel awful about this, and I didn't even do it! Is that normal?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Is it allowed to be angry with {n} for leaving?",
+"{n} checked all my good deeds. Who'll check them now?",
+"I let {n} go, and I didn't lock a single gate."
+],
+"woman": [
+"I said I was glad for {n}. Was that lying?",
+"{n} trusted me first. I'll stay good, even without them here.",
+"Missing {n} hurts! Do good people always feel this much?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"In my old gang, nobody left alive. Well done, {n}!",
+"I owe {n} four coins. I'm sending them. All four!",
+"What do good people give {n} for a new home? Not loot?"
+],
+"woman": [
+"I know where {n} lives now. To visit! Only to visit!",
+"Tell me when I sound sinister. {n} always did.",
+"I'm sad about {n}, and I gain nothing by it. Strange!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"May I hug you, {n}? I ask first now.",
+"You're never leaving again, {n}! I mean... you may. It's allowed.",
+"Nobody threatened you into coming back, {n}? Then I'm so happy."
+],
+"woman": [
+"Real tears, {n}! I'm not even faking them!",
+"Being good is easier with you here, {n}.",
+"I wanted revenge on your new home, {n}. I did nothing! Good?"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I stole nothing while you were away, {n}. Be proud of me!",
+"So somebody asked nicely, {n}, and you came back? That works?",
+"I'll be right behind you, {n}. In the good way, I mean!"
+],
+"woman": [
+"What are you after, {n}? No, sorry. Hello! It's good you're back.",
+"How was honest work, {n}? Did they really pay you for it?",
+"Let me carry your bags, {n}. You'll get them all back!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Search my bags, go on. I took nothing from the fort!",
+"Who tells me what's allowed, out there? I'm a bit scared.",
+"If my old gang comes asking, say I've got an honest job."
+],
+"woman": [
+"You'll all pay for... no. Thank you. Thank you for everything.",
+"Do I wave now? I always left through a window before.",
+"I'm off to be good all by myself. Wish me luck!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I was good out there too, with nobody watching me!",
+"Have the rules changed here? Tell me before I break one.",
+"I came back and didn't even name a price. Was that silly?"
+],
+"woman": [
+"I left my other job without one threat. It was hard.",
+"Who's still afraid of me here? Be honest, I'll be nice.",
+"I'm looking for the exits again. Give me a few days."
+]
 }
 },
 "own": {

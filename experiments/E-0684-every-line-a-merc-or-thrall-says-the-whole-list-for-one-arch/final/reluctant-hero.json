@@ -3596,6 +3596,78 @@
 "I was going to sleep in tomorrow. Wake me early.",
 "I had a feeling. I've already found my gloves."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"We always grumbled together, {n} and I. Now it's only me.",
+"I'd rather not talk about {n}. ...All right. Ask me.",
+"{n} got out. I'm glad. I am, truly."
+],
+"woman": [
+"That was my dream, and {n} got there first. Good.",
+"Must I be brave about {n} as well? ...Fine.",
+"I'll visit {n}, once you stop finding me jobs."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I suppose {n}'s jobs come to me now. I'll do them.",
+"I'm not jealous of {n}. ...I am, a little.",
+"How does one ask to retire? I should've asked {n}."
+],
+"woman": [
+"Somebody should help {n} move in. ...Oh, all right. I'll go.",
+"We used to groan at the same jobs, {n} and I.",
+"Lucky {n}. I'd have packed in a minute."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Next time we both go, {n}. I mean it.",
+"I'll go in first, {n}. You keep behind me.",
+"I'd never have asked it of you, {n}. I only wished it."
+],
+"woman": [
+"You couldn't say no either, {n}? Come here.",
+"I ought to be cross with you, {n}. I can't manage it.",
+"Nobody else listens to me complain, {n}. Not properly."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Oh, {n}. You were out. You were actually out.",
+"I'd have said no, {n}. ...No, I'd have come too.",
+"So we can still be called back. Poor {n}."
+],
+"woman": [
+"I'm sorry for you, {n}, and rather pleased for us.",
+"I kept thinking, if {n} can leave, so can I.",
+"Nobody called you a hero out there, {n}? I'd like that."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Somebody else must go through the door first now. Be careful.",
+"I keep waiting for somebody to shout for me.",
+"I grumbled every day here. I'll miss you all anyway."
+],
+"woman": [
+"I've wanted this for years. Why are my feet so slow?",
+"If the new ones ask, I was no hero.",
+"A home of my own. I'd stopped believing in it."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'd only just got used to nobody needing me.",
+"Don't cheer. I'd rather be at home, and I'm here.",
+"I still reach for the key to my own place."
+],
+"woman": [
+"I practised saying no to you. I practised for weeks.",
+"I had it, you know. The life I always wanted.",
+"I'll sigh a lot this week. Don't mind it."
+]
 }
 },
 "own": {

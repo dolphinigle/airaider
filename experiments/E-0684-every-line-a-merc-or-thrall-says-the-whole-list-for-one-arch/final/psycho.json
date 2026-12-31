@@ -3596,6 +3596,78 @@
 "Aww, leader. Want to borrow my rat?",
 "Who did this to us? Just give me a name."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Hee... {n} left. Why am I laughing?",
+"Distract me! {n} always did. Quick!",
+"I'm posting {n} my favourite knife. Unwrapped! Hee!"
+],
+"woman": [
+"I'm sharpening everything until {n} writes.",
+"Is anyone mean to {n} there? I'll visit!",
+"Hold still. No... you're not {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Will {n} get to stab anyone there?",
+"Bye bye, {n}! Keep all your fingers!",
+"{n} left with nothing missing? Hee! Well done!"
+],
+"woman": [
+"I'm posting {n} a tooth. A nice one!",
+"Aww, {n}! I'd almost stopped wanting to bite.",
+"{n}'s whetstone? No idea. Hee!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! I only bit two people. Be proud!",
+"Nobody poke {n}. Only I poke {n}.",
+"Your turn to hide the knives, {n}!"
+],
+"woman": [
+"Pinch me, {n}. Harder! Hee, you're real!",
+"Hurting things got boring without you, {n}.",
+"Who do we stab first, {n}? You pick!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}! Did you stab anybody out there? Nobody?",
+"Ooh, {n}'s back! Somebody start a fight!",
+"Peace made you itch too, {n}?"
+],
+"woman": [
+"Stand by me, {n}. I'll hardly poke you.",
+"You came back to the knives, {n}! Sweet!",
+"Still ticklish, {n}? I've got a new pin!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm going! You can all stop locking things.",
+"Hee... my tummy hurts. Is this sad?",
+"I've hidden one knife here. Find it!"
+],
+"woman": [
+"I never stabbed any of you. You're welcome!",
+"Bye bye, lovely necks!",
+"You always asked me nicely. I liked that."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I had to be normal out there. It itched!",
+"Do we still have all those rules?",
+"My giggle sounds funny in here now."
+],
+"woman": [
+"You let me back in? On purpose? Hee!",
+"My knife hand's gone all polite. Help it!",
+"Somebody scrubbed off my favourite stain!"
+]
 }
 },
 "own": {

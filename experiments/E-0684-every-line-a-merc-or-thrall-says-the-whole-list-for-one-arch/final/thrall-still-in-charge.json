@@ -3296,6 +3296,54 @@
 "Who's dealing with it? You? Good. Carry on.",
 "Hot soup for everybody, and early to bed."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I gave {n} my blessing. My voice shook.",
+"Keep {n}'s seat beside me empty. That's an order.",
+"On my ship, {n} would've had a proper salute."
+],
+"woman": [
+"Write this down. {n} is to visit every month.",
+"Who allowed this? I need {n} here.",
+"I never had to repeat myself to {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} retired? Nobody asked me. Well, granted.",
+"Find me another {n}. Same good manners, if you can.",
+"My regiment gave a drum roll for this. Did {n} get one?"
+],
+"woman": [
+"I trained {n} well. They'll do nicely out there.",
+"Give {n} one of our good horses. I insist.",
+"I'll allow {n} this. I shall miss them, though."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Your leave is over. Never ask me again.",
+"Cancel my morning. I'm spending it with {n}.",
+"You fetched {n} back. Your best work yet."
+],
+"woman": [
+"You may hug me, {n}. Take your time.",
+"Give {n} the room next to my own.",
+"Leave your bags, {n}. The staff will manage. Come here."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Good, {n}. I held your post open.",
+"I hope you're rested, {n}. I have plans for you.",
+"Nobody ever came back to my workshop. Well done, {n}."
+],
+"woman": [
+"Find {n} a better bed. I won't lose them twice.",
+"Standards slipped without you, {n}. Help me put them right.",
+"{n}, back already? I'd have given you longer."
+]
 }
 },
 "own": {

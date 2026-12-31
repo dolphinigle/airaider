@@ -3596,6 +3596,78 @@
 "I could sell my good sword. I've got a spare.",
 "Don't sit up alone over it, leader. Wake me. No fee."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I'd pay a month's coin for one evening with {n}.",
+"My savings went with {n}. It's a loan. Leave it.",
+"Any job near {n}, I'll take it. Cheap. ...Fine, for nothing."
+],
+"woman": [
+"If {n} ever needs anything, wake me. Any hour. No fee.",
+"I miss {n}. Now go and bother somebody else.",
+"I'm upset because {n} owes me money. ...Fine, they don't."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Has {n} got enough firewood? I'm only asking.",
+"Good comrade, {n}. Saw me feed a beggar and never blabbed.",
+"I'm pleased for {n}. Don't you dare print that."
+],
+"woman": [
+"I slipped some coins in {n}'s bag. No, I didn't.",
+"I'll cover {n}'s watches. For a price. ...Never mind the price.",
+"If {n} runs short, come to me. Quietly."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}, I lent out your blanket. Somebody was cold. Have mine.",
+"Put me on {n}'s jobs. I'll take less for it.",
+"You owe me for all that worrying, {n}. ...Just sit down."
+],
+"woman": [
+"Are you sure about this, {n}? You had a life there.",
+"You brought {n} back. I owe you. Don't make me say it.",
+"Stay close to me out there, {n}. No fee."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Help settling in, {n}? Five coins. ...Oh, where's your bag?",
+"That money I lent you, {n}? What money?",
+"I only aired your blankets, {n}. Don't thank me."
+],
+"woman": [
+"I was enjoying your share, {n}. ...It's good to see you.",
+"I'm buying {n} supper. It's business. Stop grinning.",
+"Short of anything, {n}? Ask me when nobody's listening."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My last purse is for the cook. Say you found it.",
+"Don't anybody thank me. I'll turn nasty.",
+"When somebody can't pay, go anyway. Please."
+],
+"woman": [
+"You owe me a week's pay. ...Buy somebody boots with it.",
+"I got fond of you all. Terrible for business.",
+"If you're in trouble, send for me. We'll skip the price."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back for the money. Why else would I leave home?",
+"Do people who can't pay still come here? ...Just wondering.",
+"I'll need a week or two to settle. Don't fuss."
+],
+"woman": [
+"Same terms as before. I complain, then I go anyway.",
+"Did you all eat properly without me? I wasn't worried.",
+"I had a good living there. You'd better need me."
+]
 }
 },
 "own": {

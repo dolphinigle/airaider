@@ -3296,6 +3296,54 @@
 "Use me. I can't just sit here.",
 "I lost everything before. I got up next morning."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I've swept twice today. I still miss {n}.",
+"Was I any use to {n}? I hope so.",
+"I lost count of the logs, thinking about {n}."
+],
+"woman": [
+"I'm slow since {n} left. I'll make it up tonight.",
+"{n} will do that new job properly. I'm so proud.",
+"When a job's done right, I still look for {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Are any of {n}'s chores left? I'll take them.",
+"I should've thanked {n} for putting up with my fussing.",
+"{n} always told me when I'd missed a spot."
+],
+"woman": [
+"I got more done with {n} about.",
+"If {n} writes, please read me the part about the job.",
+"One less bowl to wash. I'd rather wash {n}'s."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You asked {n} back, master. I'll do double tomorrow.",
+"Anything need mending after the road, {n}?",
+"I've so much to show you, {n}. The woodpile first."
+],
+"woman": [
+"I stayed busy so I wouldn't miss you, {n}. I did.",
+"Tonight I'll finish early, {n}. I never do that.",
+"Is it really {n}? I haven't even swept!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Did you learn any better ways of doing things, {n}?",
+"Good, {n}'s back. I'll fill another bucket.",
+"{n} did well here before. That's why they were asked."
+],
+"woman": [
+"I'll air a blanket for {n}. The spare ones get musty.",
+"Two jobs learnt, {n}. I admire that.",
+"I'd worried who would do {n}'s share. Now I needn't."
+]
 }
 },
 "own": {

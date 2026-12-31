@@ -3596,6 +3596,78 @@
 "Don't blame each other, as I said. It mends nothing.",
 "I haven't got an answer yet. I hate that."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I keep saving up facts for {n}. Silly habit.",
+"Strictly speaking, {n} won two of our arguments. I miss both.",
+"Who'll let me finish, now {n}'s gone?"
+],
+"woman": [
+"Retired, not lost. {n} is retired. Use the right word.",
+"Argue with me, somebody. {n} used to.",
+"I'm fine, as I said. {n} wouldn't have believed me."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never did admit I was right about knots.",
+"Did {n} read up on moving? I'd have helped.",
+"Retiring suits {n}. I noticed it first, as I said."
+],
+"woman": [
+"{n} heard me out to the end. Few do.",
+"The paper spelt {n} properly. I checked twice.",
+"I'll send {n} a list. Useful things only."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Pick a subject, {n}. I'll take the other side.",
+"I said you'd come back, {n}. I wasn't sure at all.",
+"Strictly speaking, {n}, I didn't cry. I nearly did."
+],
+"woman": [
+"You're back, {n}. For once, I've nothing to add.",
+"Did you miss being put right, {n}? Be honest.",
+"I never got used to it, {n}. I'd said I would."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Strictly speaking, {n}, that was leave. Retirement is for good.",
+"Good, {n}'s back. Somebody who can tell north from south.",
+"We never settled that business about the moon, {n}."
+],
+"woman": [
+"I had money on you coming back, {n}. As I said.",
+"Are you sure about this, {n}? I'd have made a list.",
+"Settling in takes a month, {n}. Don't let them rush you."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Strictly speaking, I'm not leaving you. I'm retiring.",
+"Who'll put you right now? I do worry.",
+"I misjudged you lot at first. I'm glad I did."
+],
+"woman": [
+"You may all be wrong in peace now.",
+"One last thing. No, two.",
+"You did ask me things, sometimes. I'll miss that."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Strictly speaking, I'm not new here. I only feel it.",
+"Who's been reading the maps since I retired?",
+"I knew this fort by heart. Now I have to ask."
+],
+"woman": [
+"I said I'd stay retired. I was mistaken.",
+"You've moved things. I had them in order.",
+"I gave up a good life. I've checked my reasons twice."
+]
 }
 },
 "own": {

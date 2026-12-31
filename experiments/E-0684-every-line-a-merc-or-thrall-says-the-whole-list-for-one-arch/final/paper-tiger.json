@@ -3596,6 +3596,78 @@
 "Tell me it's not as bad as I sound.",
 "I'll go and fix it! ...With somebody. With several."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always held me back. Who does it now?",
+"Nobody touch {n}'s seat! ...Please.",
+"I'll fight anyone who says {n} won't write!"
+],
+"woman": [
+"One word about {n} and I'll... I'll cry, probably.",
+"I never had to shout at {n}. Not once.",
+"I tried to threaten {n} into staying. My voice went."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never once called my bluff. I'll miss that.",
+"Be good to {n} out there, or I'll come round! Maybe.",
+"You can just leave? Like {n}? Nobody told me!"
+],
+"woman": [
+"Good luck, {n}! That's a threat!",
+"I'd have flattened {n}, you know! Glad we never tried.",
+"{n} laughed when I roared. I didn't mind it."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Leave again, {n}, and I'll... Just don't. Please.",
+"I'm not shaking, {n}! Come here, would you?",
+"I slept with a lamp lit, {n}. Tell nobody."
+],
+"woman": [
+"Nobody crowd {n}! I'm first! ...If that's all right.",
+"Fists up, {n}! ...No. Just hold on to me.",
+"I can whisper again. {n}'s home."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Back for more, {n}? I'm only asking!",
+"Come and glare with me again, {n}!",
+"You didn't tell them I'm harmless, {n}? Out there?"
+],
+"woman": [
+"Did you shout at them out there, {n}? Did it work?",
+"{n}'s back? Good! You go in front, {n}.",
+"I'd have dragged you back myself, {n}! If you'd let me."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"All that time, and nobody ever made me prove it!",
+"Touch my bunk and I'll be back! I'd knock first.",
+"I'm going! Don't hold me back this time."
+],
+"woman": [
+"Thanks for always looking frightened. It was kind.",
+"Let me slam the gate!",
+"My fists can have a rest now. Thank goodness."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'm back, so tremble! ...A little? For me?",
+"Which of you is new? Don't come closer, just say.",
+"Do I still sound dangerous? I'm out of practice."
+],
+"woman": [
+"I said yes to coming back! What was I thinking?",
+"Nobody out there was scared of me. Are you lot?",
+"Who mustn't I shout at? I've forgotten."
+]
 }
 },
 "own": {

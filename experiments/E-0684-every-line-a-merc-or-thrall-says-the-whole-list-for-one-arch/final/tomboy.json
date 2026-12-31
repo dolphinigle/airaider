@@ -2098,6 +2098,48 @@
 "I hate losing. I'm off to hit something.",
 "Don't pat me. Give me something to do."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"woman": [
+"I'd lose every race to have {n} back.",
+"I'm not crying over {n}. I've been running.",
+"How fast could I run to {n}'s new place?"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"woman": [
+"{n} never told me to slow down. I liked that.",
+"Somebody tell {n} to keep running, new job or not.",
+"Race you to {n}'s new place. Loser carries the bags."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"woman": [
+"Hug me properly, {n}. I won't break.",
+"Leave again, {n}, and I'll chase you down.",
+"I got faster, {n}. Come and see!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"woman": [
+"Good, {n}'s back. I was winning too easily.",
+"Run with me tomorrow, {n}. Before breakfast.",
+"Need anything carried, {n}? I'll do it in one trip."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"woman": [
+"No fuss. Just punch my arm.",
+"Somebody beat my best time when I'm gone. Please.",
+"You never told me to be ladylike. Thanks."
+]
+},
+"retire/I'm back from retirement": {
+"woman": [
+"Who's the fastest here now? I need to know.",
+"I got slow, living away. I hate it.",
+"Stop asking if I've settled in. I'm trying."
+]
 }
 },
 "own": {

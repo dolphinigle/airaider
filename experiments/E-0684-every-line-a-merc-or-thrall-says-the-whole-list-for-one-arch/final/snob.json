@@ -3596,6 +3596,78 @@
 "Not at the table. Let them finish their soup.",
 "Let me be horrid about something else. It helps."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} knew where I come from. Never said a word.",
+"I shall write to {n}. On decent paper.",
+"Nobody here can replace {n}. Don't apply."
+],
+"woman": [
+"{n} has left. I find I mind terribly.",
+"Kindly don't pity me. {n} retired, that's all.",
+"Whoever meets {n} now had better deserve it."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I quite forgot to look down on {n}.",
+"{n} had manners. One notices the loss.",
+"Retired. It sounds rather distinguished on {n}."
+],
+"woman": [
+"I'd have introduced {n} to anyone. Almost anyone.",
+"I had {n} down as common. I was wrong.",
+"{n} won't discuss my upbringing out there, surely?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I was civil to everyone without you, {n}. Exhausting.",
+"Don't look, {n}. I'm not composed yet.",
+"{n} gets the good spoon. I insist."
+],
+"woman": [
+"{n}! Forgive me. One oughtn't to shout.",
+"Stay close, {n}. I'm hopeless with ordinary people.",
+"I've had nobody to whisper to, {n}. Nobody suitable."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}. At last, somebody with conversation.",
+"Did they treat you with respect out there, {n}?",
+"I'm afraid our standards have slipped, {n}."
+],
+"woman": [
+"I did miss you, {n}. Don't spread it about.",
+"The leader asked for {n}. Good taste, for once.",
+"Meet anyone of good family out there, {n}?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"You never pressed me about my family. Thank you.",
+"I looked down on you all. I was mistaken.",
+"I shall have to introduce myself to strangers. Dreadful."
+],
+"woman": [
+"Give my place at table to somebody decent.",
+"I'll tell people I knew you. Proudly.",
+"No waving, please. We're not at a fair."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'd forgotten how you all eat.",
+"I had a respectable position out there. Do remember that.",
+"You wanted me back. I was touched. Slightly."
+],
+"woman": [
+"I'd just got used to choosing my own company.",
+"Don't stare. Simply say you're pleased I'm back.",
+"Must I earn my good name here all over again?"
+]
 }
 },
 "own": {

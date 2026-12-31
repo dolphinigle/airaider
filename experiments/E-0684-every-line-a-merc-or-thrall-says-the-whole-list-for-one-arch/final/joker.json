@@ -3596,6 +3596,78 @@
 "I'll be cheerful by supper. Somebody has to be.",
 "Rotten news! I'd like to throw a turnip at it."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I never had to be funny for {n}. Now what?",
+"It wasn't my puns that drove {n} off, was it?",
+"I gave {n} a silly bow goodbye. Should've been a hug."
+],
+"woman": [
+"I still turn round to see if {n} is laughing.",
+"{n} knew when I wasn't joking. Who'll know now?",
+"I'll send {n} half a joke. They'll have to write back."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n}, retired? I never saw them tired the first time!",
+"Poor {n}, starting a new job without my jokes!",
+"{n} left before I'd finished my goose story. It's only an hour!"
+],
+"woman": [
+"Who'll sit through my puns now {n}'s left? You? Please?",
+"Good for {n}! I can't even leave a party.",
+"I owe {n} a better last joke than that one."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I tried being serious while you were gone, {n}. Horrible.",
+"You're really staying, {n}? You're not pulling my leg? That's my job.",
+"You know all my jokes, {n}, and you still came back?"
+],
+"woman": [
+"Was anyone out there funnier than me, {n}? Careful, now.",
+"{n}'s back, and I can't think of one joke. Help!",
+"I told your jokes while you were away, {n}. Nobody laughed."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Retired, rehired. It's only one letter, {n}! Get it?",
+"You came back to my puns, {n}? On purpose?",
+"{n}'s back! That's one more who might laugh."
+],
+"woman": [
+"I bet my boots you'd stay away, {n}. Cold feet! Ha!",
+"Nobody tell {n} I've still got the same six jokes.",
+"If it feels odd here, {n}, come and be silly with me."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Would you have liked me without the jokes? Don't answer.",
+"One more laugh, everybody. I want to take it with me.",
+"I'm really retiring. Why does nobody believe me?"
+],
+"woman": [
+"Tell the new ones my jokes. Tell them badly, like I did.",
+"What if nobody laughs where I'm going? Wish me luck.",
+"I've hidden a rude poem in the fort. Happy hunting!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I've retired from retiring. Now I'm just tired! Get it?",
+"Are puns still allowed in here? I'll start with a small one.",
+"I tried my jokes out there. People were very polite."
+],
+"woman": [
+"You've all got new jokes since I left. Explain them, please.",
+"Back again, and I'm shy! Me! Don't laugh. No, do.",
+"Somebody throw a sock at me. Then I'll feel at home."
+]
 }
 },
 "own": {

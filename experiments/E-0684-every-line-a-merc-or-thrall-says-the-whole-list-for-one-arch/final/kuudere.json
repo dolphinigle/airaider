@@ -3596,6 +3596,78 @@
 "My hands are cold. Hold one.",
 "Leave your lamp lit. I'll come by."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I still walk at {n}'s pace.",
+"{n} sleeps badly. I can't help from here.",
+"Tell me something about {n}. Anything."
+],
+"woman": [
+"Give me {n}'s watches. All of them.",
+"I only really talked to {n}.",
+"I cried about {n}. I'm finished now."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"I mended {n}'s pack straps. They'll hold.",
+"If {n} needs something carried, tell me.",
+"{n} left. I noticed."
+],
+"woman": [
+"I put coins in {n}'s bag. Don't tell.",
+"Did {n} take enough bandages?",
+"I'm happy for {n}. My face does this."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Stay this time, {n}.",
+"Send me wherever you send {n}.",
+"My heart's going fast, {n}. You did that."
+],
+"woman": [
+"I was unhappy, {n}. Now I'm not.",
+"I told the cook you're back, {n}.",
+"Don't sleep yet, {n}. Talk to me."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Third step's loose now, {n}. Be careful.",
+"You left, {n}. I disliked that.",
+"{n} is back. I'll sleep better."
+],
+"woman": [
+"I kept your hook free, {n}.",
+"Good. {n} again.",
+"It got too quiet, {n}. Even for me."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I'm leaving. I oiled the gate for you.",
+"I liked it here. I should've mentioned it.",
+"Go in. You don't have to wave."
+],
+"woman": [
+"Keep my lantern. I'm going now.",
+"Someone else must check your straps now.",
+"I'll think about you. Daily, probably."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who watched your back while I was gone?",
+"I'm not used to this yet. Keep talking.",
+"You asked. I came."
+],
+"woman": [
+"Give me night watch. I'm not settled yet.",
+"I dreamed about this fort. Often.",
+"I'm back. Ask me for things."
+]
 }
 },
 "own": {

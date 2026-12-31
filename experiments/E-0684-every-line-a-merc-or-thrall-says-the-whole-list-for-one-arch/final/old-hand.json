@@ -3596,6 +3596,78 @@
 "Go and see who's taken it hardest. I'll come too.",
 "I hate this part. I never got used to it."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} walked out of here alive. I'd stopped hoping for that.",
+"Watch my left from now on, kid. {n} always did.",
+"That's how to leave, kid. On your feet, like {n}."
+],
+"woman": [
+"If {n} writes, bring it straight to me, kid.",
+"Did {n} pack spare bootlaces? I never asked.",
+"I'll be short with you this week. I miss {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never made me say a thing twice.",
+"I still look round for {n} at lights out.",
+"I've outlived plenty. I'd like {n} to outlive me."
+],
+"woman": [
+"{n} got out in one piece. Study that, kid.",
+"I had one more trick to show {n}.",
+"Good. More of them should leave the way {n} did."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Stay behind me, {n}, till your hands remember.",
+"Put {n} next to me, kid. Don't argue.",
+"I worried less with you away, {n}. Stay anyway."
+],
+"woman": [
+"Stand still, {n}. Let me look you over.",
+"Asking {n} back was well judged, kid. Don't get proud.",
+"I'd nobody to tell when I was frightened, {n}."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n} knows when to duck. Stand close and learn, kid.",
+"No showing off this week, {n}. That's how people get hurt.",
+"At last, {n}, somebody I needn't explain things to."
+],
+"woman": [
+"You'll ache on the third day, {n}. It passes.",
+"The young ones will pester you, {n}. Answer them.",
+"I slept better knowing you were out of it, {n}."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"You're ready, kid. You have been for a while.",
+"The ones who trained me never got to do this.",
+"Look in on the young ones at night. Twice."
+],
+"woman": [
+"I always thought I'd be carried out of here.",
+"When you're unsure, kid, take one breath. Then move.",
+"Back to work, all of you. I hate being watched."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I'd just learned to sleep through the night, kid.",
+"Nobody out there asked me how to do anything.",
+"Tell me who's new, kid. Then tell me who's reckless."
+],
+"woman": [
+"Is everybody still alive? Tell me straight.",
+"You asked me back properly, kid. Somebody taught you well.",
+"I'm out of practice. Don't copy me this week."
+]
 }
 },
 "own": {

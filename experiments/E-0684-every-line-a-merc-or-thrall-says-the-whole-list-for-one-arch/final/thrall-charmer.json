@@ -3296,6 +3296,54 @@
 "Come and complain to me. I'm a good listener.",
 "Stay near me for a bit. I'd feel better."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I can charm anyone here, and I only want {n}.",
+"Read me the part about {n}'s new home again, would you?",
+"Nobody but {n} can see when I'm pretending."
+],
+"woman": [
+"Whoever gets {n} for company now, I'm horribly jealous.",
+"Leave me room at the bottom of your letter to {n}.",
+"Flatter me today, would you? {n} always did it first thing."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Could I have {n}'s old pillow, if nobody's asked?",
+"Lucky {n}. I'd have flattered them more, had I known.",
+"{n} used to slip me second helpings. Who do I smile at now?"
+],
+"woman": [
+"Somebody had better be flattering {n} over there.",
+"I'm smiling for {n}. A real one, look.",
+"Did {n} leave smiling? I worked hard on that smile."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I've run out of charm, {n}. I'm just happy.",
+"Come by my cell tonight, {n}. I want every story.",
+"Your arm, {n}. I'm showing you off."
+],
+"woman": [
+"My heart's racing, {n}. Your doing.",
+"{n}'s back! Oh, I could kiss you for asking.",
+"Put me to work near {n} today, gorgeous? We've catching up to do."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}, you're back! I've fresh compliments for you.",
+"Did they appreciate you out there, {n}? We do.",
+"The fort looks better with {n} in it."
+],
+"woman": [
+"You won {n} back? Teach me how you did it.",
+"Good, {n}'s here. I was running short of people to tease.",
+"I'd have charmed you back myself, {n}."
+]
 }
 },
 "own": {

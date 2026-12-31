@@ -3596,6 +3596,78 @@
 "Somewhere, somebody's having a lovely week. I can't bear it.",
 "I moan over little things. This isn't little."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Strangers get to see {n} every day now. I don't.",
+"I want to be happy for {n}. I'm trying.",
+"Did {n} look sad about leaving me? Tell me honestly."
+],
+"woman": [
+"You've all still got your favourite person. Mine was {n}.",
+"Must be lovely for {n}. It's horrid for me.",
+"I hardly envied anyone while {n} was here."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} gets the front page. I get one line beside it.",
+"Is {n}'s bed going spare? Mine's always been lumpier.",
+"A fresh start for {n}. Some people get everything."
+],
+"woman": [
+"Would you all miss me this much? Lucky {n}.",
+"People called {n} charming and me difficult. I'll miss {n} anyway.",
+"If I visit {n}, stop me counting the cushions."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Tell me you came back for me, {n}. Even partly.",
+"Everybody wants a word with {n}. I'm first.",
+"For once I've got what I wanted. Hello, {n}."
+],
+"woman": [
+"I'm not sharing {n} this evening. Ask me tomorrow.",
+"{n}, who did you tell your secrets to out there?",
+"Save me the longest hug, {n}. I'll be counting."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I'd just moved up a place, {n}. Fine, I'll budge.",
+"It stings a little, {n}, but I'm pleased you're here.",
+"Nobody's ever begged me for anything, {n}. Must be lovely."
+],
+"woman": [
+"{n} can have two days of fuss. Then it's my turn.",
+"Was your bed out there softer than ours, {n}?",
+"{n} leaves, {n} returns, and it's front page both times."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Finally, I've got something you all want. Goodbye.",
+"Leave my bed empty for a week. Please. One week.",
+"Now you're all looking at me. Where was this last winter?"
+],
+"woman": [
+"I'm off. Be a little jealous, please.",
+"Say something kind about me now, while I can hear it.",
+"If it's more fun without me, don't tell me."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You've all got jokes I don't know. Explain them. All.",
+"You asked for me? Me? Did everybody hear that?",
+"Somebody's got my old job now. I envy them already."
+],
+"woman": [
+"You all grew closer without me. I can tell.",
+"Everybody here knows where they belong. Must be lovely.",
+"Promise me the next one back won't get a bigger welcome."
+]
 }
 },
 "own": {

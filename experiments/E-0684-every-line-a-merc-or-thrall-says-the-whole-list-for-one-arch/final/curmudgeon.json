@@ -3596,6 +3596,78 @@
 "Don't sit up blaming each other. We did that, and it helped nobody.",
 "Let me grumble till supper, then I'll help you sort it out."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Who's going to let me finish a story now? {n} always did.",
+"Folk used to stay put. I wish {n} had.",
+"Nobody here argues properly. {n} would go at it till the candle died."
+],
+"woman": [
+"I did all my complaining to {n}. Who gets it now, the wall?",
+"Nobody takes {n}'s seat. I'm old, but I'll shift you.",
+"It's only the draught. I'm not upset about {n}. Well, I am."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"A proper send-off took three days once. {n} deserved at least two.",
+"{n} took my advice. Some of it, anyway. More than you lot do.",
+"Hm. {n} was the only one here who ever shut a gate properly."
+],
+"woman": [
+"Retiring while you can still enjoy it? Sensible. Don't tell {n} I said so.",
+"{n} could grumble nearly as well as me. That's rare now.",
+"Write to {n}, you lot. A proper letter, both sides filled."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Everything was better before, {n}. You were here, for one thing.",
+"Don't go wandering off again, {n}. My knees can't chase you.",
+"Say something, {n}. Folk all mumble nowadays, and I've missed your voice."
+],
+"woman": [
+"I'd started being polite to people, {n}. That's how bad it got.",
+"Let me look at you, {n}. Hm. You'll do.",
+"Somebody find {n} a decent blanket. The new ones are thin as soup."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Good, {n}'s back. Somebody who remembers how things were done here.",
+"People used to retire once and stick to it, {n}. Glad you didn't.",
+"Stretch before you train, {n}. Nobody ever listens to me about that."
+],
+"woman": [
+"I'd just stopped grumbling about you, {n}. Now I'll have to start again.",
+"Hm, {n}. We never did finish arguing about the old roads.",
+"Say no now and then, {n}. They'll run you ragged again otherwise."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Fix that draughty wall before winter. I won't be here to nag you.",
+"I had a longer speech. You'd only fidget.",
+"You're not the worst company I've marched with. There, I've said it."
+],
+"woman": [
+"Eat something hot before every march. Nobody bothers now, and they should.",
+"No fuss, please. People used to just wave.",
+"Keep on bickering, all of you. It's when you go silent I'd worry."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You've moved everything about. How's a person meant to find the ladle?",
+"Retirement's not what it was. Nobody there let me finish a sentence.",
+"Don't all stare. I'm back, that's all."
+],
+"woman": [
+"Come on, what have you all been doing wrong without me?",
+"Were these walls always so crooked? I'd remembered them better.",
+"Tell me your names again, and don't mumble. Everyone mumbles now."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "We didn't deserve that! None of us did!",
 "Don't go all soft-voiced on me! Just say it's bad!"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Who says I'm crying over {n}?! Say that again!",
+"I once shouted at {n} over a spoon! A spoon! Why?!",
+"If that new job's unkind to {n}, I'm going over there!"
+],
+"woman": [
+"{n} only had to say my name and I'd stop shouting.",
+"Twice I've stamped off today! {n} didn't come after me!",
+"Don't you dare say I'll get used to it! It's {n}!"
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"Good for {n}! Why's everyone looking at me?! I mean it!",
+"I never said sorry to {n} about that bucket. Blast!",
+"Never laughed at my temper, {n}! Not once! Can you say that?!"
+],
+"woman": [
+"{n} called me a kettle once! I'll let that go now.",
+"Who's moaning that {n} left?! They earned it!",
+"All my shouting, and {n} still said good morning! Every day!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}! Where have you... no, come here! Come here!",
+"Nobody talks to {n} before I do! Get in line!",
+"Don't you ever leave again, {n}! Sorry. Too loud. Sorry."
+],
+"woman": [
+"Yes, I'm crying, {n}! So what?! You're home!",
+"Hold still, {n}! I want a proper look at you!",
+"Nobody else knows when I'm done shouting, {n}! Only you!"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Somebody bet you'd never come back, {n}! I nearly hit them!",
+"You're on my side in the next row, {n}! Agreed?!",
+"Who's grumbling that {n} came back?! Out with it!"
+],
+"woman": [
+"Back for good, {n}?! Don't mess me about! I like you!",
+"If we left on a row, {n}, I've forgotten it.",
+"Anyone who makes {n} feel like a stranger answers to me!"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Who said good riddance?! Who?! Oh... I'll miss you lot.",
+"Nobody wave! You'll set me off! Goodbye!",
+"All that shouting, I never meant it past supper. Goodbye!"
+],
+"woman": [
+"I'm going! I'm going! One last look! Don't rush me!",
+"You put up with me! Nobody else ever did! Thank you!",
+"This time I'm stamping off and not coming back for supper. Oh."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who called me the new one?! I've lived here before!",
+"I didn't get sacked out there! You asked, so I came!",
+"Who bet I'd stay retired?! Own up!"
+],
+"woman": [
+"Ask me why I came back once more! Go on! Once more!",
+"I took a wrong turn in my own fort! Don't laugh!",
+"Who said retirement would calm me down?! Well, I'm back! It didn't!"
+]
 }
 },
 "own": {

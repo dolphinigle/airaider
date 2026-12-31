@@ -3596,6 +3596,78 @@
 "I should have seen it coming. I always look.",
 "Leave it with me. I'll sort it by Friday."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I packed {n}'s bag myself. Twice.",
+"Nobody sits in {n}'s place. Nobody.",
+"Did {n} take the list I wrote?"
+],
+"woman": [
+"I hope {n} eats at six. Six sharp.",
+"Only {n} was allowed to touch my shelf.",
+"I can't look after {n} from here. I've tried."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"There's a hole in my rota where {n} was.",
+"{n} always put things back. Who else does?",
+"{n}'s chores. Who's taking what? Hands up."
+],
+"woman": [
+"{n} followed my plans. The rest of you argue.",
+"Check {n} left nothing behind. Under the bed, too.",
+"{n} once let me repack their whole bag."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I'll sleep tonight, {n}. I know where you are.",
+"Here's our week, {n}. I've left gaps for talking.",
+"Your cup's safe, {n}. I guarded it."
+],
+"woman": [
+"On my left, {n}. Where you belong.",
+"Were you all right, {n}? I couldn't check.",
+"{n}'s back. Cancel my whole afternoon."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Good, {n}. That's my rota mended.",
+"Unpack before supper, {n}. Heavy things first.",
+"Did you have set mealtimes there, {n}?"
+],
+"woman": [
+"Three things have changed, {n}. Sit down, I'll explain.",
+"At last, {n}. Somebody who shuts doors.",
+"I gave your hook away, {n}. I'll fix that."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"The keys are labelled. Don't mix them up.",
+"You'll do it all wrong, and I won't see.",
+"From tomorrow, I only plan my own mornings."
+],
+"woman": [
+"Somebody else handle it. There, I said it.",
+"Air the beds on Mondays. Promise me.",
+"You were all very good at lining up."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Who rearranged the pantry? No, I'll find out.",
+"I had it all just so, back there.",
+"I'm back. Who's in charge of candles?"
+],
+"woman": [
+"So you managed without me. How? In detail.",
+"I'll be bossy until this feels like home. Sorry.",
+"Walk me round the fort. Slowly. I'm taking notes."
+]
 }
 },
 "own": {

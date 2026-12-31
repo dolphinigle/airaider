@@ -3596,6 +3596,78 @@
 "I have had worse news. We continue.",
 "Sit near me, if you like."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"Ask me about {n} later. Not today.",
+"I had more to say to {n}.",
+"{n} is safe now. That is enough."
+],
+"woman": [
+"My voice is steady. {n} would know better.",
+"I turned to speak to {n}. Twice today.",
+"It is nothing. {n} left. I am standing."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} stood firm beside me. I noticed.",
+"I will take {n}'s watches. It is nothing.",
+"{n} owes me nothing. I checked."
+],
+"woman": [
+"{n} never asked why I was silent.",
+"If {n} ever calls, I will march.",
+"{n} was never late. Not once."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"{n}. You are here. One moment.",
+"My hands are shaking, {n}. It is nothing.",
+"I know your letters by heart, {n}."
+],
+"woman": [
+"I counted the days, {n}. It is nothing.",
+"There is something I never said, {n}. Later.",
+"Do you regret it, {n}? Answer plainly."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"{n}. Good. We are one more.",
+"I carried your share, {n}. It is nothing.",
+"Was it a good life, {n}? I wondered."
+],
+"woman": [
+"You were free, {n}. You came anyway.",
+"I spoke well of you, {n}. Once.",
+"{n} has returned. I stand easier."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"My post is empty. Fill it well.",
+"I was proud here. I say it now.",
+"If the fort burns, send for me."
+],
+"woman": [
+"I would have died for you all. Farewell.",
+"Do not line up. I would falter.",
+"Do not thank me. It is nothing."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I still woke for the watch out there.",
+"Who is new? I will learn the names.",
+"I had a life there. I came anyway."
+],
+"woman": [
+"I do not fit yet. I will.",
+"My old bed feels strange. It is nothing.",
+"I am rusty. I will drill alone first."
+]
 }
 },
 "own": {

@@ -3596,6 +3596,78 @@
 "What should I be doing? Give me something to carry.",
 "I'm not leaving. I've only just learned the stairs."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I always asked {n}. Who do I ask now?",
+"Sorry, I called you {n} just now. Sorry!",
+"I'll make {n} proud. Right away!"
+],
+"woman": [
+"Can I write to {n} every day? Is that too much?",
+"Yes, I'm working! I was only thinking about {n}.",
+"I learned something today, and {n} isn't here to tell."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} showed me the knots. I should've written them down.",
+"I still have {n}'s blanket. Who do I give it to?",
+"Who does {n}'s chores now? Me?"
+],
+"woman": [
+"{n} always got my name right. That was nice.",
+"Who did {n} have to ask about retiring?",
+"Somewhere, {n} is the new one now. Good luck!"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"You're staying, {n}? Staying here? I'm just checking.",
+"I've got a whole list of questions for you, {n}.",
+"Can I hug {n} now, or after work?"
+],
+"woman": [
+"Ask me where anything is, {n}. I know now!",
+"I was so scared I'd forget your laugh, {n}.",
+"Sorry I wrote so often, {n}. Was it too often?"
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Are you new again, {n}, or does it still count?",
+"Shall I show you round, {n}? I've learned the way.",
+"Sorry, {n}, I've been using your hook. I'll move!"
+],
+"woman": [
+"How did you know to say yes, {n}?",
+"You can ask me things too, {n}. I'd like that.",
+"Stand by me at drill, {n}?"
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Which way is out? Sorry, I always mix them up.",
+"Thank you for answering me. Every single time.",
+"Be nice to the next new one, yes?"
+],
+"woman": [
+"Sorry about everything I dropped!",
+"I came in shaking, and I'm shaking now. Goodbye!",
+"Straight out, don't look back. Yes! ...Can I look once?"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"Hello! I'm new. No, wait. I'm back!",
+"Are the rules still the same? All of them?",
+"Yes! I said yes so fast. Was that wise?"
+],
+"woman": [
+"Sorry, I've forgotten where the spoons go.",
+"Report back, find a bed, don't panic. Right away!",
+"Which of you are new? I'll help. I'll try."
+]
 }
 },
 "own": {

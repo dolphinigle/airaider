@@ -3596,6 +3596,78 @@
 "Who's short of anything? I won a bit last night. Take it.",
 "I won't give odds on this one. I'm worried."
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"I'd hand back every win to keep {n} here.",
+"I keep turning round to give {n} the odds.",
+"Don't bet against {n} being happy. I couldn't bear it."
+],
+"woman": [
+"I read faces all day, and I never saw {n} leaving.",
+"Even odds I ride after {n} tonight.",
+"Who'll hold my winnings now? I only trusted {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} owes me a silver. Let them keep it.",
+"Bet you {n} still wakes up for the watch.",
+"I had {n} down to stay. I'm rarely that wrong."
+],
+"woman": [
+"{n} got out while ahead. I never could.",
+"Anybody want {n}'s seat at my table? Bring silver.",
+"I'd put my whole purse on {n} doing well."
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"I bet against you coming back, {n}. I'm so glad I lost.",
+"Stay this time, {n}. Don't give me odds, just stay.",
+"I put half my winnings by for you, {n}."
+],
+"woman": [
+"A hundred to one, and {n} came back to me!",
+"Don't leave again, {n}. That's one loss I can't cover.",
+"Nobody else catches me cheating, {n}. It's been awful."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"I had you at nine to one, {n}. Somebody's rich today.",
+"{n}! Did you bring any money back?",
+"{n} gave up a sure thing for us. I like that."
+],
+"woman": [
+"You threw in a good hand for us, {n}. Thank you.",
+"{n}'s back? Right, I'm changing all my odds.",
+"I still owe you a silver, {n}. I hoped you'd forgotten."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"Even odds I turn round at the gate.",
+"Anybody I owe, speak up now. I'm off!",
+"My hands are shaking. It must be a good bet, this."
+],
+"woman": [
+"I'll really sleep in this home. Bet you I do.",
+"Who'll work out your odds now? Please, find somebody careful.",
+"I never leave the table first. Look at me go!"
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"I had a sure thing out there. You asked, and I folded.",
+"What are the odds on us these days?",
+"Who bet I'd be back? I want my share."
+],
+"woman": [
+"Small bets only this week. I'm still finding my feet.",
+"I put a whole life down for this. Make it good.",
+"Do my old debts here still count?"
+]
 }
 },
 "own": {

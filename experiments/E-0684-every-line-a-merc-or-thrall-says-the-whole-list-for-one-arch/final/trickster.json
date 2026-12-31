@@ -3596,6 +3596,78 @@
 "No tricks from me today. Promise.",
 "I'll be silly later. Can I sit with you?"
 ]
+},
+"retire/Torv, closest to me, retired | Best friend, family or love": {
+"man": [
+"{n} always caught me first. Who'll catch me now?",
+"I hid a note in {n}'s bag. A soppy one.",
+"Has {n} found the wooden frog yet? I packed it lovingly."
+],
+"woman": [
+"{n}, if you're only hiding, you win. Come out.",
+"Who giggles in the dark with me now, {n}?",
+"Fool me, somebody. I keep thinking about {n}."
+]
+},
+"retire/Torv, a good comrade, retired | Somebody they get on with": {
+"man": [
+"{n} never told on me. Not once!",
+"Whom do I blame, now {n}'s retired?",
+"Open that bag slowly, {n}. Just saying."
+],
+"woman": [
+"{n} left before my best trick was ready. Pity!",
+"{n} got me once, with salt. I was so proud.",
+"Who'll hold the other end of my string, without {n}?"
+]
+},
+"retire/Torv, closest to me, is back | Best friend, family or love": {
+"man": [
+"Pinch me, {n}. This had better not be a trick.",
+"You got {n} back? I'll spare your boots forever.",
+"{n}! I've saved up so many tricks for us."
+],
+"woman": [
+"Got you back, {n}! No more vanishing.",
+"Stay this time, {n}. I've hidden your bag.",
+"I jumped out at nobody for ages, {n}. I felt silly."
+]
+},
+"retire/Torv, a good comrade, is back | Somebody they get on with": {
+"man": [
+"Have you forgotten all my tricks, {n}? Oh, lovely.",
+"{n} came back! Even after that business with the eels.",
+"I need a lookout again, {n}. Are you free tonight?"
+],
+"woman": [
+"Retired, {n}? You had me fooled!",
+"Did anybody prank you out there, {n}? Poor thing.",
+"Hee hee, {n}'s back! Nobody else squeals so nicely."
+]
+},
+"retire/I retire | Their last words as they leave": {
+"man": [
+"I've left you seven surprises. You'll find six.",
+"You were lovely to fool, all of you.",
+"It's no trick this time. I'm really going."
+],
+"woman": [
+"Somebody prank the leader every week. Promise me!",
+"I planned a farewell prank. I hadn't the heart.",
+"My best string is yours. Use it wickedly."
+]
+},
+"retire/I'm back from retirement": {
+"man": [
+"You asked me back? On purpose?",
+"Did you ever find my last surprise? Oh dear.",
+"I've forgotten who's ticklish here. Give me time."
+],
+"woman": [
+"Got you! You thought I'd retired for good.",
+"I tried being sensible out there. It itched.",
+"Prank me, somebody. Then I'll feel I'm back."
+]
 }
 },
 "own": {
