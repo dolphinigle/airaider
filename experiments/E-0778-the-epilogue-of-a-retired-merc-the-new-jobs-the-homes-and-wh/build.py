@@ -54,8 +54,8 @@ def table(rows, head, line):
         if r['group'] != g: g = r['group']; t += f'\n**{g}**\n\n{head}\n'
         n += 1; t += line(n, r) + '\n'
     return t
-s = open(DOC).read(); i, j, k = (s.index(x) for x in ('## The new jobs', '## The home types', '## Still to design'))
-s = s[:i] + f'''## The new jobs: DRAFT, waits for the designer
+s = open(DOC).read(); i, j, k = (s.index(x) for x in ('## The new jobs', '## The home types', '## The plan'))
+s = s[:i] + f'''## The new jobs: FINAL (the designer, 4185: "yeah looks great")
 
 *(Claude's.)* **{len(JOBS)} jobs,** from the lists the merc and thrall table was made with (4174): the 269 jobs of about 60 games (E-0646 `repeats/rpg-jobs.json`), the 3,066 job names of the background stories (E-0761 `table/jobs/`) and what the 38 backgrounds cover ([backgrounds.md](backgrounds.md)). Source: `jobs.txt` in {os.path.basename(X)[:6]}, written here by its `build.py`; never edit below by hand.
 
@@ -64,7 +64,7 @@ s = s[:i] + f'''## The new jobs: DRAFT, waits for the designer
 - **Suits** names the skills that can lead to the job; "any" is for everybody. **Level:** the top skill when they leave: under 15 the humble life, 15 and more the grand one.
 - Every skill has at least {len(cell[few])} jobs at each level.
 {table(JOBS, '| New job | Homes | Suits | Level |' + chr(10) + '|---|---|---|---|', lambda n, r: f"| {r['job']} | {', '.join(r['homes'])} | {', '.join(r['skills'])} | {LV[r['level']]} |")}
-## The home types: DRAFT, waits for the designer
+## The home types: FINAL (the designer, 4185)
 
 *(Claude's.)* {len(HOMES)} homes. A home is on the list when it looks like no other one, jobs lead there, and a man, a woman and any people could live there. "Where" keeps a home out of zones that have no such land; every zone has at least {min(zn.values())}. Source: `homes.txt`.
 {table(HOMES, '| | Home | What it looks like | New jobs there | Where |' + chr(10) + '|---|---|---|---|---|', lambda n, r: f"| {n} | {r['home']} | {r['look']} | {', '.join(at[r['home']])} | {where(r['zones'])} |")}

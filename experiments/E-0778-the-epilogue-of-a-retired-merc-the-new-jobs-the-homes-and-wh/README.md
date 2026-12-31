@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: research                 # sim | playtest | lab | judge | research
 question: Which new jobs and which homes can a retired merc get, and what has to be written so that everybody has a good letter without AI?
 verdict:
-decisions: [D-1103]       # points 4171 to 4183
+decisions: [D-1103]       # points 4171 to 4185
 commit:
 ---
 
@@ -29,4 +29,4 @@ Page: https://claude.ai/artifact/GVKWLFLFSLYjczu3BtQpkU (slug `7d6d4f5d-33f5-48e
 
 ## Next
 
-The designer's changes to the two lists. Then the plan in [epilogue.md](../../docs/design/epilogue.md), "The plan": nothing is written before their go.
+The two lists are final (4185). Three letters by hand, `letters.txt`, wait for the designer's look. Then the plan in [epilogue.md](../../docs/design/epilogue.md), "The plan": nothing is written before their go.

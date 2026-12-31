@@ -41,7 +41,7 @@
 - **{name}, {place}, {skill} are filled in;** no "he" or "she" for the other person, so one text fits both.
 - **First a table, then the texts,** as with the background stories: one writer plans which job, home and zone each archetype gets for a skill, so that nothing piles up; then the texts are written from it. The jobs and homes below are its menu. 15 and more is the grander life.
 
-## The new jobs: DRAFT, waits for the designer
+## The new jobs: FINAL (the designer, 4185: "yeah looks great")
 
 *(Claude's.)* **262 jobs,** from the lists the merc and thrall table was made with (4174): the 269 jobs of about 60 games (E-0646 `repeats/rpg-jobs.json`), the 3,066 job names of the background stories (E-0761 `table/jobs/`) and what the 38 backgrounds cover ([backgrounds.md](backgrounds.md)). Source: `jobs.txt` in E-0778, written here by its `build.py`; never edit below by hand.
 
@@ -397,7 +397,7 @@
 | masked avenger | Town house | Roguery, Melee | 15+ |
 | crime lord | Tavern, Manor | Roguery, Intimidation | 15+ |
 
-## The home types: DRAFT, waits for the designer
+## The home types: FINAL (the designer, 4185)
 
 *(Claude's.)* 43 homes. A home is on the list when it looks like no other one, jobs lead there, and a man, a woman and any people could live there. "Where" keeps a home out of zones that have no such land; every zone has at least 26. Source: `homes.txt`.
 
@@ -473,6 +473,23 @@
 | 41 | Circus | A big striped tent with wagons around it. | beast tamer, fortune teller, juggler, strongman, clown, ringmaster, stage magician, trick archer, acrobat, snake charmer, hypnotist | not in Northern Jarldom, Elven Woods, Dragon Throne |
 | 42 | Post station | A roadside station with a mail coach and fresh horses. | stable master, pigeon keeper, farrier, coach driver, messenger, postmaster, toll collector | anywhere |
 | 43 | Open road | A campfire beside a long road, a pack leaning on a milestone. | wanderer, pilgrim, gold digger, treasure hunter, monster hunter, tinker, explorer | anywhere |
+
+## The plan: saved, NOT started (the designer, 4181: "ok save the PLAN first, but dont do it yet")
+
+| | Table | One row is | Rows | When |
+|---|---|---|---|---|
+| 1 | New jobs | a job, its homes, skills, level | 262 | **final** |
+| 2 | Home types | a home, what it looks like, its zones | 43 | **final** |
+| 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job, home, zone | 39,690 | after 1 and 2; planned a skill at a time |
+| 4 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand wait for the designer (E-0778 `letters.txt`); then the real writer, before any big run |
+| 5 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
+| 6 | What I do now | a row of table 3 | 39,690 | the same run |
+| 7 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
+| 8 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 5 to 7 |
+| 9 | Home pictures: what each shows | a home, for the event and for the woodcut | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
+| 10 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
+
+5 to 7 are about three and a half hours at the pace of E-0761 (47,880 stories in two hours), on the Claude subscription. How that run was done: E-0761 README, `stories.py`, `go_stories.sh`.
 
 ## Still to design
 

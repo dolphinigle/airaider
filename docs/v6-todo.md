@@ -53,7 +53,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B60 | **An epilogue for everybody who retires:** what became of them, "a LOT" of flavor text. By the AI when it is on, from texts written ahead when it is off. Read in the newspaper and on their card in the Mail Room | 262 jobs and 43 homes proposed, two pictures a home; 74,340 texts planned, not started | *in work:* [epilogue.md](design/epilogue.md), **folder 4** (4170), with the retiring event (pts 4164, 4165) |
+| B60 | **An epilogue for everybody who retires:** what became of them, "a LOT" of flavor text. By the AI when it is on, from texts written ahead when it is off. Read in the newspaper and on their card in the Mail Room | 262 jobs and 43 homes, final (4185), two pictures a home; 74,340 texts planned, not started | *in work:* [epilogue.md](design/epilogue.md), **folder 4** (4170), with the retiring event (pts 4164, 4165) |
 | B61 | **Their pictures:** both rooms at tiers 1 to 4, a building sign, a woodcut and a carved strip each; for the two new goals a woodcut and a decoration each | 8 rooms, 6 small ones; 2 and 2 | *to do* after the screens are accepted (A12), on Codex from 6 January; proposals in [E-0776](../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md) |
 
 ### Small gaps found by the plan (E-0768; details: [v6-content.md](design/v6-content.md) part 7)
