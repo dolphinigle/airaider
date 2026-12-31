@@ -4,8 +4,8 @@ using Misfits.Media;
 namespace Misfits.Game.Pictures;
 
 /// <summary>
-/// The one loader of pictures. A screen names a key and how large it draws it; reading and opening happen beside the game, and only
-/// a few megabytes a frame go to the graphics card. All open pictures share one limit.
+/// The one loader of pictures. A screen names a key and how large it draws it; reading, opening and handing over to the graphics card happen beside the game, and only
+/// a few megabytes a frame are taken in. All open pictures share one limit.
 /// </summary>
 public sealed partial class PictureLoader(IMediaSource files, PictureLimits limits) : Node
 {
@@ -23,6 +23,11 @@ public sealed partial class PictureLoader(IMediaSource files, PictureLimits limi
 
     /// <summary>Whether everything on the screen is as sharp as it should be.</summary>
     public bool IsComplete => !_plan && _held.TrueForAll(p => _shelf.Has(new Copy(p.Key, p.Shrink)) || _broken.Contains(new Copy(p.Key, p.Shrink)));
+
+    public bool Has(string key) => files.Find(key) is not null;
+
+    /// <summary>Lets go of everything that isn't on the screen, for tests that want to see it opened anew.</summary>
+    internal void Forget() => _shelf.Fit(0, _held.Select(p => p.Shown).ToHashSet());
 
     /// <summary>A picture to be drawn at once, or as soon as it is open.</summary>
     public Picture Show(string key, float drawn) => Hold(key, drawn, kept: false);
@@ -137,15 +142,17 @@ public sealed partial class PictureLoader(IMediaSource files, PictureLimits limi
     /// <summary>Hands an opened picture to the graphics card, unless nobody waits for it any more; returns the bytes it took.</summary>
     private long Take(Opened opened)
     {
-        using var image = opened.Image;
-        if (image is null)
+        if (opened.Texture is null)
             _broken.Add(opened.Copy);
         else if (!_shelf.Has(opened.Copy) && IsWanted(opened.Copy))
-            _shelf.Put(opened.Copy, ImageTexture.CreateFromImage(image), opened.Bytes);
+            _shelf.Put(opened.Copy, opened.Texture, opened.Bytes);
         else
+        {
+            opened.Texture.Dispose();
             return 0;
+        }
         foreach (var picture in _held.Where(p => p.Key == opened.Copy.Key))
-            if (image is not null)
+            if (opened.Texture is not null)
                 ShowNearest(picture);
             else if (picture.Texture is null)
                 picture.Show(default, StandIn());

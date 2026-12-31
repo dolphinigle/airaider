@@ -11,7 +11,7 @@
 - **3.1a done** (the rows of units, fort, stock, needs, recipes, items, relics, recovery, feelings; their converters: [v6/tools/content](../v6/tools/content/README.md)). A word of a system not built yet stands in `v6/packages/simulation/Modules/NotBuiltYet.cs` until its module is written, and goes from there with it.
 - Folder 1: **3.2 in work,** then on along the long chain (v6-work.md section 8): 3.4, 3.5, 3.6 …
 - Folder 3: **2.9 done** ([tools/media](../v6/tools/media/README.md), [v6-media.md](design/v6-media.md) part 7). Open: the same measurements on the designer's Windows PC, with packs beside the game and `-- --measure`. **3.1b done** (the people: looks, voices, names, stories, lines; [tools/content](../v6/tools/content/README.md)). To run again: `voices.py` until all are recorded, `looks.py` when the last 325 have their sheets.
-- Folder 5: **2.10 done** ([v6-play.md](v6-play.md)); **2.8 done,** the Kit's first part with all its drawn pieces (`v6/apps/game/Kit`). Free for a task.
+- Folder 5: **2.10 done** ([v6-play.md](v6-play.md)); **2.8 done,** the Kit's first part with all its drawn pieces (`v6/apps/game/Kit`). **2.11 done,** the lag test (`v6/tools/lag.sh`). **In work: 2.12.**
 - **Who (point 4146, the last word; not 4141 to 4145): folder 1 is the main implementor** and leads the building. **Folders 3 and 5 help it once the designer has said go,** with the tasks folder 1 gives them.
 - Shown to the designer and accepted: nothing yet.
 

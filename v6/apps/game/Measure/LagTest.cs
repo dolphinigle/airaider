@@ -1,0 +1,180 @@
+using System.Diagnostics;
+using System.Globalization;
+using Godot;
+using Misfits.Core;
+using Misfits.Game.Gallery;
+using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
+using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Screens;
+
+namespace Misfits.Game.Measure;
+
+/// <summary>
+/// Plays by a script and watches every frame (v6-build.md section 1): <c>-- --lag</c>, by tools/lag.sh. Each step is played five times. A frame that took
+/// too long in most of them is a fault of ours, if it stays so in three rounds; else something else on the PC was busy.
+/// </summary>
+internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
+{
+    private const int Pictures = 60, Times = 5, Faults = 3, Rounds = 3, Planted = 20;
+    private const double Longest = 1000.0 / Pictures;
+    private static readonly string[] Heaviest = ["land/volcanic/winter-front", "land/volcanic/winter-ground", "land/volcanic/deep", "fort/shared/ground3"];
+
+    /// <summary>One thing the player does. What it needs is made ready before, off the clock.</summary>
+    private sealed record Step(string Name, Func<Task> Ready, Func<Task> Play);
+
+    private readonly List<double> _work = [];
+    private long _began;
+    private double _stood;
+
+    public static async void Run(Node on, KitTools kit, OpenThings open)
+    {
+        LagTest test = new(on, kit, open);
+        bool isWhole = false;
+        try { isWhole = await test.All(OS.GetCmdlineUserArgs().Contains("--pause")); }
+        catch (Exception broken) { GD.Print("FAULT: " + broken); }
+        on.GetTree().Quit(isWhole ? 0 : 1);
+    }
+
+    private async Task<bool> All(bool isPaused)
+    {
+        // As fast as a usual screen, whatever this one can: how much is handed to the graphics card hangs on the number of frames.
+        Engine.MaxFps = Pictures;
+        DisplayServer.WindowSetVsyncMode(DisplayServer.VSyncMode.Disabled);
+        // The window is tiny, because a screen nobody sees copies every picture by hand (30 ms); the game itself is drawn at full size.
+        on.GetWindow().ContentScaleMode = Window.ContentScaleModeEnum.Viewport;
+        // What counts is the work of a frame, from its beginning until it is drawn: how evenly the PC wakes the game between two frames isn't ours.
+        on.GetTree().ProcessFrame += () => (_began, _stood) = (Stopwatch.GetTimestamp(), Stood());
+        RenderingServer.FramePostDraw += () => _work.Add(Stopwatch.GetElapsedTime(_began).TotalMilliseconds - (Stood() - _stood));
+        await Wait(60);
+        GD.Print($"Drawn at {on.GetViewport().GetVisibleRect().Size} by {RenderingServer.GetVideoAdapterName()}");
+        bool isWhole = true;
+        foreach (Step step in Steps(isPaused)) isWhole &= await Holds(step);
+        GD.Print(isWhole ? "Nothing lags." : "It lags.");
+        return isWhole;
+    }
+
+    private IEnumerable<Step> Steps(bool isPaused)
+    {
+        yield return new("nothing at all", Nothing, () => Wait(60));
+        if (isPaused) yield return Pause();
+        else
+        {
+            yield return Menu();
+            yield return Buttons();
+            yield return LongList();
+            foreach (string heavy in Heaviest) yield return ComesIn(heavy);
+        }
+    }
+
+    private Step Pause() => new($"a pause of {Planted} ms, put in on purpose", Nothing, async () =>
+    {
+        await Wait(20);
+        Thread.Sleep(Planted);
+        await Wait(20);
+    });
+
+    private Step Menu()
+    {
+        SaveBoxes saves = new(kit, open, SomeSaves.Written(), _ => { }, TimeProvider.System);
+        return new("the menu opens, then Load, and both close", Nothing, async () =>
+        {
+            MenuBox.Open(kit, open, saves, new("", CanSave: true, _ => { }, () => { }));
+            await Wait(10);
+            saves.OpenLoad(isInGame: true);
+            await Wait(10);
+            open.CloseTop();
+            await Wait(5);
+            open.CloseTop();
+            await Wait(5);
+        });
+    }
+
+    private Step Buttons() => new("a page with everything on it opens", Nothing, async () =>
+    {
+        open.Open(new AllPieces(kit, isButtons: true), Layer.Page);
+        await Wait(20);
+        open.CloseAll();
+        await Wait(5);
+    });
+
+    private Step LongList()
+    {
+        ScrollList? list = null;
+        return new("a list of a thousand rows scrolls from end to end", async () =>
+        {
+            list = new(kit, 44, () => new Words("", TextSize.Plain, Weight.Bold), (row, at) => ((Words)row).Text = kit.Book.Say(Line.Of("gallery/row", ("number", Amount.Of(at + 1)))), Line.Of("gallery/empty"));
+            open.Open(list, Layer.Page);
+            await Wait(5);
+            list.Show(1000);
+        }, async () =>
+        {
+            for (int frame = 0; frame < 90; frame++)
+            {
+                list!.ScrollTo(frame * 620);
+                await Wait(1);
+            }
+        });
+    }
+
+    /// <summary>The weak spot folder 3 measured (E-0782): a large picture is seen for the first time while the page moves.</summary>
+    private Step ComesIn(string heavy) => new($"a page moves while {heavy} comes in", async () =>
+    {
+        if (!kit.Pictures.Has(heavy)) throw new InvalidOperationException($"{heavy} is gone; name another large picture.");
+        open.Open(new Control(), Layer.Page);
+        await LetGo();
+    }, async () =>
+    {
+        PictureBox picture = new(kit, heavy) { Size = new(3840, 1600) };
+        open.GetChild(-1).AddChild(picture);
+        for (int frame = 0; frame < 90; frame++)
+        {
+            picture.Position = new(-frame * 12, 0);
+            await Wait(1);
+        }
+    });
+
+    private async Task<bool> Holds(Step step)
+    {
+        for (int round = 0; round < Rounds; round++)
+        {
+            if (await HoldsOnce(step)) return true;
+            await Wait(Pictures);
+        }
+        return false;
+    }
+
+    private async Task<bool> HoldsOnce(Step step)
+    {
+        List<double> worst = [];
+        for (int time = 0; time < Times; time++)
+        {
+            await step.Ready();
+            await Wait(5);
+            _work.Clear();
+            await step.Play();
+            worst.Add(_work.DefaultIfEmpty().Max());
+            open.CloseAll();
+        }
+        bool isWhole = worst.Count(frame => frame > Longest) < Faults;
+        GD.Print($"{(isWhole ? "ok   " : "LAGS ")} {step.Name}: longest frame {string.Join(", ", worst.Select(frame => frame.ToString("0.0", CultureInfo.InvariantCulture)))} ms");
+        return isWhole;
+    }
+
+    /// <summary>All pictures leave the memory, so that the next one is opened anew.</summary>
+    private async Task LetGo()
+    {
+        kit.Pictures.Forget();
+        await Wait(10);
+    }
+
+    /// <summary>How long, in milliseconds, the game stood ready and other programs had the processor: Linux counts it. Waiting for the disk or for each other isn't in it.</summary>
+    private static double Stood() => double.Parse(File.ReadAllText("/proc/thread-self/schedstat").Split(' ')[1], CultureInfo.InvariantCulture) / 1e6;
+
+    private static Task Nothing() => Task.CompletedTask;
+
+    private async Task Wait(int frames)
+    {
+        for (int frame = 0; frame < frames; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+    }
+}

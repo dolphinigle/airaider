@@ -40,8 +40,9 @@ public sealed class SaveBoxes(KitTools kit, OpenThings open, Saves saves, Action
         HBoxContainer own = new();
         own.AddThemeConstantOverride("separation", 14);
         string typed = company;
-        void WriteNew()
+        async void WriteNew()
         {
+            await list.Reading;
             string title = typed.Trim();
             if (title.Length == 0) return;
             // The same name is the same save.
@@ -93,11 +94,18 @@ public sealed class SaveBoxes(KitTools kit, OpenThings open, Saves saves, Action
 
         public ScrollList List { get; }
         public IReadOnlyList<FoundSave> All { get; private set; } = [];
+        /// <summary>Done when <see cref="All"/> is there.</summary>
+        public Task Reading { get; private set; } = Task.CompletedTask;
 
-        private void Refresh()
+        /// <summary>The folder is read beside the game: on an old hard disk it takes a while.</summary>
+        private void Refresh() => Reading = Read();
+
+        private async Task Read()
         {
+            IReadOnlyList<FoundSave> found = await Task.Run(_of._saves.All);
+            if (!GodotObject.IsInstanceValid(List)) return; // closed again meanwhile
             // A broken one can only be looked at in Load; there it can also be thrown away.
-            All = [.. _of._saves.All().Where(save => save.About is { } about ? _isShown(about) : _isShown(Unknown))];
+            All = [.. found.Where(save => save.About is { } about ? _isShown(about) : _isShown(Unknown))];
             List.Show(All.Count);
         }
 

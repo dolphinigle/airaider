@@ -25,7 +25,7 @@ public sealed partial class ScrollList : Control
         (_rowHigh, _make, _fill) = (rowHigh, make, fill);
         SizeFlagsHorizontal = SizeFlags.ExpandFill;
         SizeFlagsVertical = SizeFlags.ExpandFill;
-        _empty = new(kit, ifEmpty, TextSize.Plain) { Align = HorizontalAlignment.Center, Ink = Colours.Faint, GivesWay = true };
+        _empty = new(kit, ifEmpty, TextSize.Plain) { Align = HorizontalAlignment.Center, Ink = Colours.Faint, GivesWay = true, Visible = false };
         AddChild(_sight);
         AddChild(_empty);
         Resized += LayOut;

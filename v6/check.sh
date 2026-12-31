@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # The one command: builds everything and runs every check. Nothing goes in while it is red.
 #   v6/check.sh          all of it
-#   v6/check.sh quick    without the deliberate faults (they only change with the build's own files)
+#   v6/check.sh quick    without the deliberate faults (they only change with the build's own files) and without the lag test
 set -euo pipefail
 cd "$(dirname "$0")"; . tools/env.sh
 # The whole check waits its turn among all heavy things on this PC; the quick one is light, and only never runs twice in one folder.
@@ -24,4 +24,8 @@ red=0
 for job in "${jobs[@]}"; do
   if wait "${job%%:*}"; then echo "ok    ${job#*:}"; else echo "RED   ${job#*:}"; cat "$out/${job#*:}"; red=1; fi
 done
+# Alone and last: it measures time.
+if [ "${1:-}" != quick ]; then
+  if tools/lag.sh > "$out/lag" 2>&1 9>&-; then echo "ok    no lag"; else echo "RED   no lag"; cat "$out/lag"; red=1; fi
+fi
 exit $red

@@ -13,13 +13,21 @@ public sealed class Drawn
 
     private const string Folder = "res://Kit/drawn/";
     private static readonly Dictionary<string, Drawn> Made = [];
-    private static Dictionary<string, Measures>? _measures;
+    private static readonly Dictionary<string, Measures> Sizes = JsonSerializer.Deserialize<Dictionary<string, Measures>>(Godot.FileAccess.GetFileAsString(Folder + "pieces.json"), JsonSerializerOptions.Web)!;
     private readonly Texture2D _ground, _lines;
     private readonly Vector2 _size, _corner;
 
     private Drawn(Texture2D ground, Texture2D lines, Vector2 corner) => (_ground, _lines, _size, _corner) = (ground, lines, ground.GetSize(), corner);
 
     public static Drawn Of(string name) => Made.TryGetValue(name, out Drawn? made) ? made : Made[name] = Read(name);
+
+    /// <summary>Prints them all beside the game, before the first is asked for: one alone would cost a frame.</summary>
+    public static async Task ReadAll()
+    {
+        string[] names = [.. Sizes.Keys];
+        Drawn[] all = await Task.WhenAll(names.Select(name => Task.Run(() => Read(name))));
+        foreach ((string name, Drawn drawn) in names.Zip(all)) Made.TryAdd(name, drawn);
+    }
 
     /// <summary>How wide it is when it is this high and nothing is stretched.</summary>
     public float WidthAt(float height) => _size.X * height / _size.Y;
@@ -50,9 +58,8 @@ public sealed class Drawn
 
     private static Drawn Read(string name)
     {
-        _measures ??= JsonSerializer.Deserialize<Dictionary<string, Measures>>(Godot.FileAccess.GetFileAsString(Folder + "pieces.json"), JsonSerializerOptions.Web)!;
-        Measures measures = _measures[name];
-        Image drawn = GD.Load<Texture2D>($"{Folder}{name}.webp").GetImage();
+        Measures measures = Sizes[name];
+        using Image drawn = GD.Load<Image>($"{Folder}{name}.webp");
         drawn.Convert(Image.Format.Rgba8);
         byte[] pixels = drawn.GetData(), ground = new byte[pixels.Length], lines = new byte[pixels.Length];
         for (int at = 0; at < pixels.Length; at += 4)

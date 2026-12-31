@@ -8,6 +8,7 @@
 | `packages/session` | one open game: commands, saving, slow answers |
 | `apps/game`, `apps/cli` | the game in Godot, the same game as text |
 | `apps/game/Kit` | the pieces every screen is made of: `Pieces` (words, buttons, tabs, lists, icons ...), `Layers` (what opens over what: page, popup, dialog, tooltip, notices), `Screen`, `Opening` ("popup or page?"), and what is `drawn` |
+| `tools/lag.sh` | the lag test: plays by a script and measures the work of every frame (`apps/game/Measure/LagTest.cs`); **each new screen adds its step there** |
 | `tools/kit.sh <folder>`, `tools/try.sh` | pictures of every piece in every state, also in a made-up long language; a trial that presses, scrolls and types. Both without a screen |
 | `content`, `tools/content` | the tables, and what brings and checks them |
 | `tools/media` | where every finished picture and sound lies, what it is called in the game, and the packs |

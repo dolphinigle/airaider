@@ -4,9 +4,11 @@ using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Pictures;
+using Misfits.Game.Measure;
 using Misfits.Game.Screens;
 using Misfits.Game.Sound;
 using Misfits.Media;
+using Misfits.Session;
 
 namespace Misfits.Game;
 
@@ -15,7 +17,7 @@ public sealed partial class Main : Control
 {
     private const string Kit = "--kit";
 
-    public override void _Ready()
+    public override async void _Ready()
     {
         string[] asked = OS.GetCmdlineUserArgs();
         TipLayer tips = new();
@@ -32,17 +34,21 @@ public sealed partial class Main : Control
         MoveChild(GetNode("BuildNumber"), -1);
         GetNode<Label>("BuildNumber").Text = BuildNumber.Short;
 
+        Saves saves = new(ProjectSettings.GlobalizePath("user://saves"));
+        await WarmUp.Of(this, kit, saves);
+
         if (piece is not null) KitGallery.Open(this, kit, open, toasts, piece, After(asked, "--pictures="));
         else if (asked.Contains("--try")) KitTrial.Run(this, kit, open);
+        else if (asked.Contains("--lag")) LagTest.Run(this, kit, open);
         else
         {
-            SaveBoxes saves = new(kit, open, new(ProjectSettings.GlobalizePath("user://saves")), _ => { }, TimeProvider.System);
+            SaveBoxes boxes = new(kit, open, saves, _ => { }, TimeProvider.System);
             // Until there is a game to open, Escape gives what works without one.
-            open.EscapeOnGround += () => MenuBox.Open(kit, open, saves, new("", CanSave: false, _ => { }, open.CloseAll));
+            open.EscapeOnGround += () => MenuBox.Open(kit, open, boxes, new("", CanSave: false, _ => { }, open.CloseAll));
         }
         GD.Print($"Fort Misfits {BuildNumber.Full} is open.");
         if (asked.Contains("--measure"))
-            AddChild(new Measure.Measuring());
+            AddChild(new Measuring());
     }
 
     private static string? After(string[] asked, string option) => asked.FirstOrDefault(one => one.StartsWith(option, StringComparison.Ordinal))?[option.Length..];
