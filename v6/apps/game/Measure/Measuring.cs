@@ -6,7 +6,7 @@ using Misfits.Media;
 namespace Misfits.Game.Measure;
 
 /// <summary>
-/// Started with <c>-- --measure</c> (and <c>--walk</c> for that question alone): goes through the questions of docs/design/v6-media.md part 7 with real files and writes the
+/// Started with <c>-- --measure</c> (and <c>--walk</c> or <c>--sound</c> for that question alone): goes through the questions of docs/design/v6-media.md part 7 with real files and writes the
 /// answers to <c>user://measured.txt</c>. The page says what each number is held against.
 /// </summary>
 public sealed partial class Measuring : Node
@@ -25,16 +25,15 @@ public sealed partial class Measuring : Node
             Say($"nothing to do: {_frames.Take()}");
             using var files = new PackedFiles(MediaHere.Packs);
             var pictures = new PictureMeasures(this, files);
-            if (OS.GetCmdlineUserArgs().Contains("--walk"))
-            {
+            var only = OS.GetCmdlineUserArgs();
+            if (only.Contains("--walk"))
                 await pictures.Walk();
-            }
-            else
-            {
+            else if (!only.Contains("--sound"))
                 await pictures.All();
+            if (!only.Contains("--walk"))
                 await new SoundMeasures(this, files).All();
+            if (only.Length < 3)
                 await new FightMeasures(this).All();
-            }
         }
         catch (Exception fault)
         {

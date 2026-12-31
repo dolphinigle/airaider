@@ -12,10 +12,14 @@ public sealed partial class MusicPlayer : Node
     private const double Fade = 1.1;
     private const float LeastQuiet = 12, MostQuiet = 28;
 
+    /// <summary>A piece that is being opened beside the game: a few megabytes would cost two frames.</summary>
+    private sealed record Coming(Recording Piece, float From, bool Loop, bool AtOnce, Task<AudioStreamOggVorbis?> Stream);
+
     private readonly IMediaSource _files;
     private readonly MusicPlan _plan;
     private readonly Godot.Timer _quiet = new() { OneShot = true };
     private AudioStreamPlayer? _playing;
+    private Coming? _coming;
     private string? _season, _where;
     private (string Season, Recording Piece, float At)? _brokenOff;
 
@@ -92,19 +96,27 @@ public sealed partial class MusicPlayer : Node
     private void Play(Recording piece, float from, bool loop, bool atOnce = false)
     {
         Leave();
-        if (_files.Find($"music/{piece.Key}")?.Read() is not { } bytes || AudioStreamOggVorbis.LoadFromBuffer(bytes) is not { } stream)
+        _coming = new Coming(piece, from, loop, atOnce, Task.Run(() => _files.Find($"music/{piece.Key}")?.Read() is { } bytes ? AudioStreamOggVorbis.LoadFromBuffer(bytes) : null));
+    }
+
+    public override void _Process(double delta)
+    {
+        if (_coming is not { Stream.IsCompleted: true } next)
+            return;
+        _coming = null;
+        if (next.Stream.IsFaulted || next.Stream.Result is not { } stream)
         {
-            GD.PushError($"The music {piece.Key} is missing or broken.");
+            GD.PushError($"The music {next.Piece.Key} is missing or broken.");
             return;
         }
-        stream.Loop = loop;
-        var player = new AudioStreamPlayer { Stream = stream, Bus = Buses.Music, VolumeLinear = atOnce ? 1 : 0 };
+        stream.Loop = next.Loop;
+        var player = new AudioStreamPlayer { Stream = stream, Bus = Buses.Music, VolumeLinear = next.AtOnce ? 1 : 0 };
         player.Finished += Ended;
         AddChild(player);
-        player.Play(from);
+        player.Play(next.From);
         FadeTo(player, 1);
         _playing = player;
-        Tell(piece);
+        Tell(next.Piece);
     }
 
     private void Ended()
@@ -114,13 +126,14 @@ public sealed partial class MusicPlayer : Node
         _playing = null;
         Tell(null);
         if (afterACue)
-            NextAtHome();
+            AtHome(_season!);
         else
             _quiet.Start(Random.Shared.NextSingle() * (MostQuiet - LeastQuiet) + LeastQuiet);
     }
 
     private void Leave()
     {
+        _coming = null;
         if (_playing is not { } old)
             return;
         _playing = null;

@@ -47,4 +47,5 @@ dotnet .build/bin/Packer/release/Misfits.Packer.dll check tools/media/sets.json 
 - **It always adds to the packs that are there,** so keep the last released ones: only then does an update stay small.
 - A set that grew by more than a tenth stops it, until `--grown <set>` says that it is meant.
 - `--only <list>` packs the keys that begin with a line of the list, and nothing else: for tests, into a folder of their own.
+- **The whole game** has not been packed yet (about 43 GB; wait for the room). Before it: cut all people (`cut_people.py`, 40 of 6,222 are done; about 30 by hand), then `pack` without `--only` into `/mnt/work/airaider/airaider-data/v6-packs`, then `check`.
 - The game looks for a folder `packs` beside its program, or where `-- --packs=<folder>` says.

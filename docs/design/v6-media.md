@@ -1,6 +1,6 @@
 # Pictures, sound and effects in v6
 
-**For the builder of the picture loader, the sound and the effects.** Which files the game has, how big it becomes, how a file is found, what is open in memory when, and what must be measured first. It is item 5 of [v6-build.md](v6-build.md) section 14.
+**For the builder of the picture loader, the sound and the effects.** Which files the game has, how big it becomes, how a file is found, what is open in memory when, and what was measured (part 7). It is item 5 of [v6-build.md](v6-build.md) section 14.
 
 - **MB and GB are 1,000,000 and 1,000,000,000 bytes.** Counted on 31 December 2026, what was new on 1 January 2027 added, with the files' own headers. *est.* marks an estimate; how it was made stands beside it.
 - *(Claude's)* marks what I settled for the builder. "(n)" is a point of [D-1103](../decisions/).
@@ -12,10 +12,10 @@
 |---|---|
 | Finished game | about **42.6 GB** *est.*; the pictures of the events are nearly half |
 | Pictures | WebP, quality 95, full size (3726). Never made smaller to save space. **The interface's own pieces (buttons, paper, frames) are lossless WebP** *(Claude's, asked by the designer on 1 January 2027)*: they are stretched, tiled and laid over each other, where small losses show, and they are too few for their size to matter. They are ordinary files of the Godot project, not in the packs |
-| Packs | about 150 files of at most 512 MB; a changed picture is added at the end, so an update sends only that |
+| Packs | about 95 files of at most 512 MB; a changed picture is added at the end, so an update sends only that |
 | Finding a picture | one look-up in a table in memory |
 | Memory for pictures | 1,300 MB on the weakest computer, 2,500 MB on others |
-| Biggest unknown | how long it takes to open a WebP picture and hand it to the graphics card (part 7) |
+| Measured on this PC | the heaviest quest opens in 1.2 s, the full fort takes at most 620 MB, hardly a frame lost in either (part 7). The designer's Windows PC is still to come |
 
 ## 1. Every set
 
@@ -158,16 +158,20 @@ From [Valve's page on uploading](https://partner.steamgames.com/doc/sdk/uploadin
 
 | Set | Key | From which row |
 |---|---|---|
-| `people` | `people/elf-man/throwing-5/splash`, `/face-1` to `/face-4`, `/figures` | the cast's id |
-| `enemies` | `enemies/bandits-alchemist-boss-a/splash`, `/figures` | kind, archetype, rank, version |
-| `envoys` | `envoys/bazaar-man1/picture`, `/figures` | the envoy's id |
+| `people` | `people/elf-man/throwing-5/splash`, `/face-1` to `/face-4` | the cast's id |
+| `enemies` | `enemies/bandits-alchemist-boss-a` | kind, archetype, rank, version |
+| `envoys` | `envoys/bazaar-man1` | the envoy's id |
+| `figures` | `figures/people/elf-man/throwing-5`, `figures/enemies/<id>`, `figures/envoys/<id>`: a sheet of poses | the same ids |
+| `sway` | `sway/people/…`: the standing picture without what sways; `-1` a piece, `-1-move` how it moves | the same |
+| `marks` | `marks/people/…`: boxes, points, effects of a sheet, as JSON | the same |
 | `rooms` | `rooms/q001-r1` | place number, room number |
 | `curios` | `curios/q001-c1-4-1/before`, `/after` | the curio's `sheet` |
 | `events` | `events/e0001-1` | event, version |
 | `fort` | `fort/rooms/alchemy-lab-t1-below`, `fort/t3/crown-1` | building, tier, above or below; the piece |
 | `land` | `land/taiga/winter-front` | land, season, layer |
-| `icons`, `relics`, `paper`, `flag`, `covers`, `decorations`, `goals`, `chests`, `homes`, `types`, `carvings` | `icons/goods/cheese`, `relics/<id>` | the row's id |
-| `music`, `sound`, `voices` | `voices/grump-him/hello-2` | the catalogue's id |
+| `icons`, `relics`, `paper`, `flag`, `covers`, `decorations`, `goals`, `chests`, `foyers`, `homes`, `types`, `carvings`, `map` | `icons/goods/cheese`, `relics/<id>`, `paper/buildings/<id>` | the row's id |
+| `music`, `sound`, `voices`, `tables` | `voices/grump-him/hello-2`; `tables/sounds`, the catalogue itself | the catalogue's id |
+| `small` | `small/<key>`: the small copy of a picture (below). Only the loader asks for it | |
 | `drawn` | `drawn/<number>/splash` | made in play |
 
 - **No row of content holds a file name.** The key is worked out from the kind and the row's own key. Where today's file is called otherwise (woodcuts, icons, relics), a list beside the converter gives old name → key ([v6-content.md](v6-content.md) section 4), and the packer reads the same list.
@@ -177,7 +181,7 @@ From [Valve's page on uploading](https://partner.steamgames.com/doc/sdk/uploadin
 
 ### The table of sets
 
-`tools/media/sets.json`, one row a set *(Claude's)*: the set, the folder its finished files lie in, how a file's name becomes a key, how it is cut into packs, which small copy is made, who owns it. **This is the only place that knows folders.** The packer, the count of the sizes and the loader while building all read it.
+`v6/tools/media/sets.json`, one entry a set *(Claude's)*: the group of packs, the folders its finished files lie in, how a file's name becomes a key, and whether a small copy is made. **This is the only place that knows folders.** The packer, the count of the sizes and the loader while building all read it. How an entry is written, how a picture is added, how to pack: [tools/media/README.md](../../v6/tools/media/README.md).
 
 ### The packs
 
@@ -186,24 +190,22 @@ From [Valve's page on uploading](https://partner.steamgames.com/doc/sdk/uploadin
 | File | What is in it |
 |---|---|
 | `events-07.pack` | the files, one right after the other, unchanged: WebP, Ogg or JSON |
-| `events-07.index` | one line a file, sorted by key: key, place in the pack, length, width, height, a checksum. About 60 bytes each |
+| `events-07.index` | one line a file, sorted by key: key, place in the pack, length, width, height, a checksum. About 70 bytes each |
 
-- **At most 512 MB a pack.** A new file goes into the last pack of its group with room; it never changes packs.
-- **Changed and new files are added at the end.** The old bytes stay where they are, unused. So nothing moves: one changed event picture sends one or two pieces of the pack and the small index, 1 to 3 MB, and Steam copies 512 MB on the player's disk at most.
-- **A pack is written anew** only when a tenth of it is unused, and only with a large update.
+- **At most 512 MB a pack.** The first time, a group's files fill its packs in the order of their keys. So what belongs together lies together, and nothing has to say how a group is cut.
+- **Changed and new files are added at the end of the group's last pack.** The old bytes stay where they are, unused. So nothing moves: one changed event picture sent 0.7 MB (part 7), and Steam copies 512 MB on the player's disk at most. A file that is gone only leaves the index.
 - **The packer reads the last released packs and adds to them;** it never starts from nothing, so the released packs are kept. The same packs and the same new files always give the same result.
+- **To be built with the first large update:** writing a pack anew once a tenth of it is unused.
 
-| Group | Cut by | Packs *est.* |
+| Group | Its sets | Packs *est.* |
 |---|---|---|
-| Events | number, in order | 39 |
-| People | race and gender: 18 groups; splashes and faces apart from figures | 36 |
-| Enemies | the 36 kinds | 36 |
-| Quests | the 10 lands: rooms and curios together, 504 MB each | 10, some two |
-| Music | four seasons, quests, the rest | 6 to 8 |
-| Fort; land; relics; icons; paper; covers and the rest | the set | about 10 |
-| Voices; sounds | the set | 2 |
-| Small copies | the set | 6 |
-| Points and marks of people, enemies, rooms, curios | the set | 4 |
+| `events` | events | 40 |
+| `people` | splashes and faces | 9 |
+| `figures` | figures of people, enemies, envoys; what sways | 11 |
+| `enemies` | their splashes | 6 |
+| `quests` | rooms, curios | 11 |
+| `music` | music that plays | 5 |
+| `relics`, `icons`, `land`, `fort`, `paper`, `marks`, `voices`, `sound`, `small` | what they say; `fort` has the decorations, the flag and the foyers, `paper` everything on paper, the covers and the map | 13 |
 
 ### Is it quick to find one picture?
 
@@ -213,15 +215,16 @@ Yes. With everything packed there are about 150,000 files *est.* All indexes tog
 
 ### Small copies
 
-With the whole fort in sight a room is less than 444 pixels wide. Opened at 1774 × 887 it takes 16 times the memory that needs. So the packer makes **a small copy beside the full picture, never in its place** *(Claude's)*. The full picture is used as soon as it is shown larger than the copy.
+With the whole fort in sight a room is less than 444 pixels wide. Opened at 1774 × 887 it takes 16 times the memory that needs. So the packer makes **a small copy beside the full picture, never in its place** *(Claude's)*: **always a quarter as wide and as high,** for the sets of which many are on the screen at once. The full picture is used as soon as it is shown larger than the copy.
 
 | Set | Small copy | Open in memory: full, small |
 |---|---|---|
 | Fort rooms | 444 × 222 | 6.3 MB, 0.39 MB |
-| Figures of people | a quarter each way | 5.3 MB, 0.33 MB |
-| Relics | 144 × 144 | 1.3 MB, 0.08 MB |
-| Icons | all on sheets, 96 × 96 each | 0.59 MB, 0.04 MB |
-| Events, splashes (pages of the Journal) | none at first: opened full, shrunk, the small one kept. If that is too slow (part 7): 384 × 256 beside it, about 1.2 GB more for the events | 6.3 MB, 0.39 MB |
+| Figures of people, enemies, envoys | a quarter each way | 5.3 MB, 0.33 MB |
+| Relics | about 144 × 144 | 1.3 MB, 0.08 MB |
+| Icons | 96 × 96 | 0.59 MB, 0.04 MB |
+
+Icons are small copies like the rest, **not sheets:** a sheet would be a second kind of picture with a table of its own, and 1,073 icons of 0.04 MB take as much memory loose.
 
 ### Pictures and voices made in play
 
@@ -281,6 +284,8 @@ It is **one limit, not one a set.** Each picture has one of three ranks:
 
 If *seen* and *kept* alone go over the limit, small copies take the place of full pictures, the smallest on the screen first; the log says so.
 
+**Opened no larger than it is drawn** *(Claude's, built)*: the loader opens a picture at its full size, a half, a quarter or an eighth, whichever is the smallest that is not enlarged on the screen. So a picture never flickers when it is drawn small, and the sums below are the worst case; measured, the full fort takes 75 to 620 MB.
+
 ### Scene by scene
 
 | Scene | Open | MB | Fetched ahead |
@@ -312,11 +317,11 @@ If *seen* and *kept* alone go over the limit, small copies take the place of ful
 
 1. **Open already:** at once.
 2. **Not open:** the small copy if there is one, else nothing with the right shape (width and height stand in the index, so nothing jumps). The full one fades in.
-3. **In the background:** read, open, make the colours ready for clear edges. As many at once as cores less two, at least one.
+3. **In the background:** read, open, shrink, make the colours ready for clear edges. As many at once as cores less two, at least one.
 4. **On the main thread:** a few MB a frame go to the graphics card, what is on the screen first. Godot advises [against making textures on other threads](https://docs.godotengine.org/en/stable/tutorials/performance/thread_safe_apis.html).
 5. **An answer nobody waits for any more** is dropped.
 
-- **Fetching ahead is asked by the screen's view, not guessed by the loader:** `Pictures.Ahead(keys)`. It never pushes out what is seen.
+- **Fetching ahead is asked by the screen's view, not guessed by the loader:** `Fetch(keys, drawn)`; let go of what it returns when it isn't wanted any more. `Show` is for what is on the screen, `Keep` for what must always be there. It never pushes out what is seen.
 - **No picture is opened inside a click.** The lag test fails if it is.
 - **A loading screen** only where part 7 shows that the time isn't there (C40). First choice is a cover the game already has: the squad marching out, the paper being printed.
 
@@ -333,7 +338,9 @@ If *seen* and *kept* alone go over the limit, small copies take the place of ful
 
 ### One catalogue
 
-Today there are two lists with two forms: 522 names (`sounds.json` of the older set: bus, pitch, volume) and 463 (`A/sound/sounds.json`: loop, seconds, licences). **The packer joins them into one** *(Claude's)*: name, files, bus, how it plays, pitch, volume, licence. A name in both: the new set's wins. A sound's key is its pool and its name, since "small bell" is in both pools.
+`v6/content/sound/sounds.json`, 801 rows, **made by `v6/tools/media/sound_lists.py`** out of the two older lists *(Claude's)*, never by hand: key, files, bus, volume and pitch (least and most), whether it runs on, whether it is a tune, how it comes back (`plays`), licences. A content sound's key is its pool and its name (`effect/small-bell`), since "small bell" is in two pools; the older ones (interface, fights, steps, weather) keep their one word (`paper`, `coin`). v5's 230 backgrounds of its places are left out: every place and land of v6 has its own three lists of ambience (E-0758).
+
+**The players are built** (`v6/apps/game/Sound`): `SoundPlayer` (once, running on, tunes, voices, under a roof) and `MusicPlayer`. They know no fact and no screen. Still to come, with their own tasks: `Playback`'s table (5.9), ambience by zoom (3.15).
 
 ### Buses
 
@@ -341,7 +348,7 @@ Today there are two lists with two forms: 522 names (`sounds.json` of the older 
 |---|---|---|
 | **Main** | all, with a limiter | .5 |
 | **Effects** | effects, interface; **Voices** is a bus inside it at .85, with a switch of its own | 1 |
-| **Ambience** | loops, weather; **Indoors** is a bus inside it: 1,400 Hz low-pass, .65 | .8 |
+| **Ambience** | loops; **Sky** is a bus inside it for land and weather: under a roof 1,400 Hz low-pass, .65 | .8 |
 | **Music** | | .7 |
 
 ### How many at once
@@ -357,7 +364,7 @@ Today there are two lists with two forms: 522 names (`sounds.json` of the older 
 
 ### Ambience by zoom
 
-The fort's screen tells the sound three things whenever the camera moves: how tall a person is on the screen, which rooms are on it, whether sky shows. Far: land and weather only. Close: rooms, workers, decorations by nearness. No sky: land and weather go through *Indoors*. An open building menu counts as closest.
+The fort's screen tells the sound three things whenever the camera moves: how tall a person is on the screen, which rooms are on it, whether sky shows. Far: land and weather only. Close: rooms, workers, decorations by nearness. No sky: `UnderARoof`, and land and weather are muffled. An open building menu counts as closest.
 
 ### Voices
 
@@ -374,7 +381,7 @@ The fort's screen tells the sound three things whenever the camera moves: how ta
 | Win | a cue of that land, once | begins at the last blow; fades when the screen is left |
 | Raid | the raiders' own piece, else the stronghold's | |
 
-Music is the only sound read as it plays. **`library.json` still speaks v5:** its 360 places are `<land>/<enemy>`, with `mountains-frozen-north` and `caves-undercity` for Mountains and Caves, and `unknown` for the Fae. The packer turns them into v6's places; the ten rows of `unknown` become the Fae's *(Claude's)*.
+`v6/content/sound/recordings.json`, 623 rows, made by the same script from `library.json`: each piece with where it plays (seasons, places by their pictures' number, raiders, lands of a victory) and its credit. It turns v5's `<land>/<enemy>` into v6's 360 places; the ten rows of `unknown` are the Fae's *(Claude's)*. **The credits screen reads the credits from these two tables.**
 
 ### Does the game tell what sound.md needs?
 
@@ -443,24 +450,26 @@ Six stand in a fight at most, plus blood, weather and the room. *(Claude's, to m
 - **A new character before `add.sh` has run** has no trail and no place where a shot leaves. The player draws the burst at the chest until then.
 - **People drawn in play without the AI's reading** take the numbers of a cast figure of that body ([Asks.md](v6-modules/Asks.md)).
 
-## 7. To be measured in step 2, before anything is fixed
+## 7. Measured
 
-With real files, in an exported build, on this PC (GTX 1070) and on the designer's Windows PC (RX 6700 XT); there is none with built-in graphics, which is no matter (4072), so memory is held against the limits of part 4. The set: one quest's walk, and the full fort.
+**1 January 2027, on this PC** (i5-6600K with four cores, GTX 1070, SATA disk, 60 pictures a second), with real files in an exported build, twice, while other folders were working on the same PC ([E-0782](../../experiments/E-0782-pictures-and-sounds-of-v6-measured-with-real-files-opening-t/README.md)). Again: `v6/tools/media/measure.sh`. **Still to do: the designer's Windows PC** (RX 6700 XT; packs beside the game, start it with `-- --measure`).
 
-| | Question | Good | If not |
+| | Question | Answer | What it settles *(Claude's)* |
 |---|---|---|---|
-| 1 | **How long does it take to open one WebP picture** of 1672 × 941, 1536 × 1024, 3840 × 1600? Godot's opener against a C# one | a whole walk opens while the squad marches out, on two threads | the walk starts when its first two rooms are open; then the faster opener; then ready-made BC7 for that set |
-| 2 | **How much can go to the graphics card in one frame** without losing it? | 8 MB a frame, about one room | fewer MB a frame, and earlier |
-| 3 | **Does one layer of land (24.6 MB) or the largest piece (55.6 MB) cost a frame?** It goes up in one go | no | the packer cuts pictures over 2048 into tiles that overlap by a pixel; made during the week change |
-| 4 | **What does a picture really take?** Ordinary memory after handing over; both counted together, as built-in graphics would | width × height × 4, once | let go of the ordinary copy at once; halve the limit, use small copies sooner |
-| 5 | **The full fort close up:** under 1,300 MB? | yes | BC7 for land, pieces and rooms: about 500 MB less |
-| 6 | **BC7 beside the original,** if it is needed: one land, one room, one figure | the designer sees no difference | don't use it; small copies sooner |
-| 7 | **A page of 12 event pictures** opened full and shrunk | the page is there before it has turned | small copies on the disk, about 1.2 GB |
-| 8 | **Reading all indexes at the start** | under 0.2 s | one joined index made on the player's PC at the first start |
-| 9 | **Steam's update:** two builds on a test branch, one picture changed | under 5 MB sent | smaller packs |
-| 10 | **An old hard disk** | the walk is still ready in time | say "solid-state disk" on the Steam page |
-| 11 | **32 sounds, one from memory:** Ogg opened from bytes, not from a Godot resource | starts within one frame | short effects kept opened as raw sound |
-| 12 | **The crowded fight** at full effects | no frame lost | the numbers of part 6 down |
+| 1 | How long does opening take? | Room 55 to 60 ms, event 40 to 45, figures 32 to 65, curio 10, a layer of land 80 to 95; making the edges ready adds 5 to 20, for land 140 to 440. **The heaviest quest (q268, 221 MB): the squad and two rooms after 0.2 s, everything after 1.2 to 1.3 s,** on two threads. A C# opener takes as long: it is the same library | Godot's opener. No loading screen before a quest |
+| 2 | How much a frame to the graphics card? | 6.3 MB never lost a frame; 12.6 and 25 MB did when the PC was busy | 8 MB a frame |
+| 3 | Do the largest pictures cost a frame? | **Yes, one or two, once each:** the largest piece (7200 × 1930, 55.6 MB) every time, a layer of land (25.5 MB) every second time. In the whole fort it hardly shows: in 23 of 24 openings at most one frame was lost (once ten, at a size where nothing large is opened, so more likely the busy PC) | No tiles yet. **If the lag test of the still fort (2.12) or of the camera finds it,** the packer cuts pictures over 2048 into tiles |
+| 4 | What does a picture really take? | 100 rooms: counted 669 MB, on the card 682, in ordinary memory nothing that stays. All let go: all of it back | The loader's own count is right. Built-in graphics have no second copy to fear |
+| 5 | The full fort under 1,300 MB? | **Yes: 75 MB far away, at most 620 MB** (rooms 1,419 pixels wide), whole after 2 to 3 s, first in small copies | No BC7 |
+| 6 | BC7 beside the original | not needed | not made |
+| 7 | A page of 12 event pictures | after 0.5 to 0.6 s; 40 faces after 0.2 s | No small copies of events (1.2 GB saved): the next page is fetched ahead |
+| 8 | Reading all indexes | 11,593 files in 16 to 59 ms, so about 0.2 to 0.8 s for all 150,000 *est.*, before the first picture | As it is; once more with everything packed |
+| 9 | An update with one picture changed | 0.7 MB: one piece of the pack and the index (counted by us in pieces of 1 MB; Steam itself later) | 512 MB a pack |
+| 10 | An old hard disk | The squad and two rooms after 0.45 s, the whole walk after 5 s. The game stays playable: the later rooms come during the first | Nothing has to say "solid-state disk" |
+| 11 | Sounds from memory | All 1,312 short ones open in 0.25 s, the longest takes 3 ms. 200 in two seconds: no frame lost, but 3 the very first time, probably while .NET makes its code ready. Music begins after 0.05 s | Ogg as it is. **Before release:** try `PublishReadyToRun`, against such first times |
+| 12 | The crowded fight | 12 bursts, 2,000 bits, 8 lights: no frame lost; nor with 24, 8,000 and 16. *With plain bits: the effects aren't built yet* | The numbers of part 6 stay; again with the real effects |
+
+**Packed so far:** only what these tests need, 1.8 GB in `airaider-data/v6-packs-proof`; every packed file was compared with its source, and packing again adds nothing. The whole game: [tools/media/README.md](../../v6/tools/media/README.md).
 
 ## 8. Holes
 
@@ -486,8 +495,8 @@ Paper drawings, building woodcuts, relics and the pictures of the next tier have
 
 | What | Proposed |
 |---|---|
-| The joined catalogue of sounds | the packer |
-| The credits screen's list | the packer, from the licences |
+| The joined catalogue of sounds | **settled:** `sound_lists.py` (part 5) |
+| The credits screen's list | **settled:** the same two tables; the screen is task 7.3 |
 
 ### Old v5 media still used
 

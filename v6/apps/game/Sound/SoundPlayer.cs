@@ -90,7 +90,7 @@ public sealed partial class SoundPlayer : Node
         Begin();
     }
 
-    /// <summary>Something is heard until its <see cref="Loop"/> is disposed of.</summary>
+    /// <summary>Something is heard until its <see cref="Loop.End"/>.</summary>
     public Loop? Run(string sound, float volume = 1, bool sky = false)
     {
         if (Row(sound) is not { } row)

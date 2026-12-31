@@ -32,14 +32,20 @@ internal sealed class SoundMeasures(Measuring at, IMediaSource files)
         await at.Wait(0.5);
         player.Fetch(once.Take(200).Select(r => r.Key));
         await at.Wait(1);
-        at.Frames.Take();
-        for (var wave = 0; wave < 20; wave++)
+        foreach (var round in new[] { "the first time", "again" })
         {
-            foreach (var row in once.Skip(wave * 10).Take(10))
-                player.Play(row.Key);
-            await at.Wait(0.1);
+            at.Frames.Take();
+            var most = 0.0;
+            for (var wave = 0; wave < 20; wave++)
+            {
+                start = Stopwatch.GetTimestamp();
+                foreach (var row in once.Skip(wave * 10).Take(10))
+                    player.Play(row.Key);
+                most = Math.Max(most, Stopwatch.GetElapsedTime(start).TotalMilliseconds);
+                await at.Wait(0.1);
+            }
+            at.Say($"11 200 sounds in two seconds, {round}: ten begin in at most {most:0.0} ms of our time; {at.Frames.Take()}");
         }
-        at.Say($"11 200 sounds in two seconds: {at.Frames.Take()}");
 
         var fires = rows.Where(r => r.Loop).Take(6).Select(r => player.Run(r.Key)!).ToList();
         await at.Wait(2);
@@ -48,11 +54,12 @@ internal sealed class SoundMeasures(Measuring at, IMediaSource files)
 
         var music = new MusicPlayer(files);
         at.AddChild(music);
-        start = Stopwatch.GetTimestamp();
+        await at.Wait(0.5);
+        at.Frames.Take();
         music.OnQuest("q268");
-        at.Say($"11 a piece of music begins ({music.Piece?.Title}): {Stopwatch.GetElapsedTime(start).TotalMilliseconds:0.0} ms of our time");
+        var after = await at.Until(() => music.Piece is not null);
         await at.Wait(1.5);
-        at.Say($"11 with music: {at.Frames.Take()}");
+        at.Say($"11 a piece of music, {music.Piece?.Title}: begins after {after:0} ms; {at.Frames.Take()}");
         music.QueueFree();
         player.QueueFree();
     }

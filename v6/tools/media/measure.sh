@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Builds the game for Linux and lets it measure itself (docs/design/v6-media.md part 7). Needs packs made with proof.txt; see README.md.
-#   measure.sh [folder of packs] [--walk]      the walk alone, for another disk
+#   measure.sh [folder of packs] [--walk | --sound]      one question alone
 set -euo pipefail
 cd "$(dirname "$0")/../.."; . tools/env.sh
 packs=${1:-/mnt/work/airaider/airaider-data/v6-packs-proof} to=$PWD/.build/measure

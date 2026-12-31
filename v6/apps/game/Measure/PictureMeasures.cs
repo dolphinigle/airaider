@@ -8,7 +8,7 @@ namespace Misfits.Game.Measure;
 /// <summary>Questions 1 to 5, 7 and 8: opening, handing over, memory, the full fort, a page of the Journal, the indexes.</summary>
 internal sealed class PictureMeasures
 {
-    private const string LargestPiece = "fort/t6/crown-4", LargestLayer = "land/volcanic/winter-front", Room = "fort/rooms/kitchen-t3";
+    private const string LargestPiece = "fort/shared/ground3", LargestLayer = "land/volcanic/winter-front", Room = "fort/rooms/kitchen-t3";
     private readonly List<(PictureLoader Loader, List<IDisposable> Held)> _open = [];
     private readonly Measuring _at;
     private readonly PackedFiles _files;
@@ -61,27 +61,28 @@ internal sealed class PictureMeasures
 
     private async Task HandingOver()
     {
-        foreach (var (key, times) in new[] { (Room, 1), (Room, 2), (Room, 4), (LargestLayer, 1), (LargestPiece, 1) })
+        foreach (var (key, times, every) in new[] { (Room, 1, 1), (Room, 2, 1), (Room, 4, 1), (LargestLayer, 1, 10), (LargestPiece, 1, 10) })
         {
             using var image = Opener.Open(_files, new Copy(key, 1))!;
             await _at.Wait(0.3);
             _at.Frames.Take();
             var made = new List<Texture2D>();
             var longest = 0.0;
-            for (var frame = 0; frame < 20; frame++)
+            for (var frame = 0; frame < 20 * every; frame += every)
             {
                 var start = Stopwatch.GetTimestamp();
                 for (var i = 0; i < times; i++)
                     made.Add(ImageTexture.CreateFromImage(image));
                 longest = Math.Max(longest, Stopwatch.GetElapsedTime(start).TotalMilliseconds);
-                await _at.Frame();
+                for (var i = 0; i < every; i++)
+                    await _at.Frame();
                 while (made.Count > 8)
                 {
                     made[0].Dispose();
                     made.RemoveAt(0);
                 }
             }
-            _at.Say($"2/3 hand over {times} x {key} ({times * 4e-6 * image.GetWidth() * image.GetHeight():0.0} MB) a frame, 20 frames: at most {longest:0.0} ms of our time; {_at.Frames.Take()}");
+            _at.Say($"2/3 hand over {times} x {key} ({times * 4e-6 * image.GetWidth() * image.GetHeight():0.0} MB) every {every}. frame, 20 times: at most {longest:0.0} ms of our time; {_at.Frames.Take()}");
             made.ForEach(t => t.Dispose());
         }
     }

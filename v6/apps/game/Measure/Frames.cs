@@ -17,11 +17,12 @@ public sealed partial class Frames : Node
         _last = now;
     }
 
-    /// <summary>What happened since the last call.</summary>
+    /// <summary>What happened since the last call. The frame that is going on counts from now, so what was made ready before a test isn't laid to it.</summary>
     public string Take()
     {
         var sorted = _milliseconds.Order().ToList();
         _milliseconds.Clear();
+        _last = Stopwatch.GetTimestamp();
         if (sorted.Count == 0)
             return "no frame";
         var usual = sorted[sorted.Count / 2];

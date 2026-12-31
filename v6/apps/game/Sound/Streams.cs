@@ -18,6 +18,7 @@ internal sealed class Streams(IMediaSource files, long most = 32_000_000)
     private readonly Dictionary<string, Open> _open = [];
     private readonly HashSet<string> _coming = [];
     private readonly ConcurrentQueue<(string Key, AudioStreamOggVorbis? Stream, long Bytes)> _opened = new();
+    private Task _fetching = Task.CompletedTask;
     private long _bytes, _clock;
 
     /// <summary>The recording if it is open; else it is fetched beside the game and will be.</summary>
@@ -29,7 +30,7 @@ internal sealed class Streams(IMediaSource files, long most = 32_000_000)
             return open.Stream;
         }
         if (_coming.Add(key))
-            Task.Run(() => Fetch(key));
+            _fetching = _fetching.ContinueWith(_ => Fetch(key), TaskScheduler.Default); // one after another: each takes well under a millisecond
         return null;
     }
 
