@@ -1,4 +1,3 @@
-using System.Diagnostics;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.TestCompany;
@@ -259,16 +258,11 @@ public sealed class LessonsTests
             foreach (Key<Skill> skill in game.Now.SkillsOf(unit).Keys) game.Knows(unit, skill.Name, 1 + one % 10);
         }
         game.Now.MostToGain();
-        // The best of three: a busy PC makes one of them slow, a slow answer all of them.
-        double best = Enumerable.Range(0, 3).Min(_ =>
-        {
-            game.Do(change => change.Leave(game.Now.Here()[0], Departure.Dismissed));
-            long began = Stopwatch.GetTimestamp();
-            Assert.NotEmpty(game.Now.MostToGain());
-            return Stopwatch.GetElapsedTime(began).TotalMilliseconds;
-        });
-        // It takes about 70; ten times that was once the case.
-        Assert.InRange(best, 0, 400);
+        game.Do(change => change.Leave(game.Now.Here()[0], Departure.Dismissed));
+        long before = GC.GetAllocatedBytesForCurrentThread();
+        Assert.NotEmpty(game.Now.MostToGain());
+        // It takes about 70 ms and 7 MB; ten times that was once the case. Counted in memory, because time says nothing while other programs work.
+        Assert.InRange((GC.GetAllocatedBytesForCurrentThread() - before) / 1e6, 0, 25);
     }
 
     [Theory]
