@@ -1,0 +1,780 @@
+{
+ "about": "Every kind of memory of v6, one row a kind and role; why and how: memories.md. Written by E-0775 words.py; change it there.",
+ "kinds": [
+  {
+   "group": "Coming and going",
+   "id": "founded",
+   "when": "the company begins",
+   "role": "founder",
+   "rarity": "Mythic",
+   "line": "Founded the company",
+   "second": "with {names}",
+   "picture": "the opening picture"
+  },
+  {
+   "group": "Coming and going",
+   "id": "joined",
+   "when": "somebody joins",
+   "role": "newcomer",
+   "rarity": "Legendary",
+   "line": "Joined the company",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "joined",
+   "when": "",
+   "role": "recruiter",
+   "rarity": "Common",
+   "line": "Brought {name} into the company",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "joined",
+   "when": "",
+   "role": "squad",
+   "rarity": "Common",
+   "line": "Met {name}, who joined the company",
+   "second": "{place}",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "captured",
+   "when": "somebody is captured",
+   "role": "captive",
+   "rarity": "Legendary",
+   "line": "Was captured by the company",
+   "second": "{place}",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "captured",
+   "when": "",
+   "role": "squad",
+   "rarity": "Uncommon",
+   "line": "Captured {name}",
+   "second": "{place}",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "thrall",
+   "when": "a captive becomes a thrall, each time",
+   "role": "captive",
+   "rarity": "Epic",
+   "line": "Became a thrall",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "thrall",
+   "when": "",
+   "role": "teacher",
+   "rarity": "Common",
+   "line": "Made {name} a thrall",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "pens",
+   "when": "a thrall is sent back to the pens",
+   "role": "thrall",
+   "rarity": "Uncommon",
+   "line": "Was put back among the captives",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "won-over",
+   "when": "a captive becomes a merc",
+   "role": "captive",
+   "rarity": "Legendary",
+   "line": "Became a merc of the company",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "won-over",
+   "when": "",
+   "role": "teacher",
+   "rarity": "Common",
+   "line": "Won {name} over as a merc",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "left",
+   "when": "somebody leaves for good",
+   "role": "leaver",
+   "rarity": "Legendary",
+   "line": "Left the company",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "left",
+   "when": "",
+   "role": "close",
+   "rarity": "Rare",
+   "line": "{name}, {tie}, left the company",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "sold",
+   "when": "a captive is sold or handed over",
+   "role": "leaver",
+   "rarity": "Legendary",
+   "line": "Was sold",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "sold",
+   "when": "",
+   "role": "close",
+   "rarity": "Rare",
+   "line": "{name}, {tie}, was sold",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "escaped",
+   "when": "somebody escapes and is not caught",
+   "role": "leaver",
+   "rarity": "Legendary",
+   "line": "Escaped from the fort",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "escaped",
+   "when": "",
+   "role": "close",
+   "rarity": "Rare",
+   "line": "{name}, {tie}, escaped from the fort",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "retired",
+   "when": "a merc retires",
+   "role": "retiree",
+   "rarity": "Epic",
+   "line": "Retired from the company",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "retired",
+   "when": "",
+   "role": "close",
+   "rarity": "Rare",
+   "line": "{name}, {tie}, retired",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "returned",
+   "when": "a retired merc comes back",
+   "role": "retiree",
+   "rarity": "Epic",
+   "line": "Came back from retirement",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "returned",
+   "when": "",
+   "role": "close",
+   "rarity": "Rare",
+   "line": "{name}, {tie}, came back from retirement",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Coming and going",
+   "id": "caught",
+   "when": "a runaway is caught",
+   "role": "runaway",
+   "rarity": "Rare",
+   "line": "Was caught again after an escape",
+   "second": "",
+   "picture": "the event"
+  },
+  {
+   "group": "Coming and going",
+   "id": "caught",
+   "when": "",
+   "role": "squad",
+   "rarity": "Rare",
+   "line": "Caught {name} after an escape",
+   "second": "",
+   "picture": "the event"
+  },
+  {
+   "group": "Quests",
+   "id": "quest-won-easy",
+   "when": "a quest is won",
+   "role": "squad",
+   "rarity": "Common",
+   "line": "Won an easy quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "quest-won-medium",
+   "when": "a quest is won",
+   "role": "squad",
+   "rarity": "Common",
+   "line": "Won a Medium quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "quest-won-hard",
+   "when": "a quest is won",
+   "role": "squad",
+   "rarity": "Common",
+   "line": "Won a Hard quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "quest-won-nightmare",
+   "when": "a quest is won",
+   "role": "squad",
+   "rarity": "Uncommon",
+   "line": "Won a Nightmare quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "quest-lost-easy",
+   "when": "a quest is lost",
+   "role": "squad",
+   "rarity": "Common",
+   "line": "Lost an easy quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "quest-lost-medium",
+   "when": "a quest is lost",
+   "role": "squad",
+   "rarity": "Common",
+   "line": "Lost a Medium quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "quest-lost-hard",
+   "when": "a quest is lost",
+   "role": "squad",
+   "rarity": "Common",
+   "line": "Lost a Hard quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "quest-lost-nightmare",
+   "when": "a quest is lost",
+   "role": "squad",
+   "rarity": "Uncommon",
+   "line": "Lost a Nightmare quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "raid",
+   "when": "a raid on the fort is fought off",
+   "role": "squad",
+   "rarity": "Uncommon",
+   "line": "Defended the fort in a raid",
+   "second": "with {names}",
+   "picture": "the event"
+  },
+  {
+   "group": "Quests",
+   "id": "first-easy",
+   "when": "the company’s first win at this difficulty; in place of the quest’s own line",
+   "role": "squad",
+   "rarity": "Epic",
+   "line": "Won our first easy quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "first-medium",
+   "when": "the company’s first win at this difficulty; in place of the quest’s own line",
+   "role": "squad",
+   "rarity": "Epic",
+   "line": "Won our first Medium quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "first-hard",
+   "when": "the company’s first win at this difficulty; in place of the quest’s own line",
+   "role": "squad",
+   "rarity": "Epic",
+   "line": "Won our first Hard quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "first-nightmare",
+   "when": "the company’s first win at this difficulty; in place of the quest’s own line",
+   "role": "squad",
+   "rarity": "Legendary",
+   "line": "Won our first Nightmare quest",
+   "second": "{place}, with {names}",
+   "picture": "the place"
+  },
+  {
+   "group": "Quests",
+   "id": "lent",
+   "when": "a merc is lent out",
+   "role": "merc",
+   "rarity": "Common",
+   "line": "Was lent out for a side quest",
+   "second": "",
+   "picture": "icon"
+  },
+  {
+   "group": "Wounds",
+   "id": "hurt",
+   "when": "somebody is hurt",
+   "role": "hurt",
+   "rarity": "Common",
+   "line": "{wound-got}",
+   "second": "{place}",
+   "picture": "the wound’s icon"
+  },
+  {
+   "group": "Wounds",
+   "id": "healed",
+   "when": "a wound is healed",
+   "role": "patient",
+   "rarity": "Common",
+   "line": "{wound-healed}",
+   "second": "by {name}",
+   "picture": "icon"
+  },
+  {
+   "group": "Wounds",
+   "id": "healed",
+   "when": "",
+   "role": "doctor",
+   "rarity": "Common",
+   "line": "Healed a wound of {name}",
+   "second": "{wound}",
+   "picture": "icon"
+  },
+  {
+   "group": "Between people",
+   "id": "good-friends",
+   "when": "",
+   "role": "both",
+   "rarity": "Common",
+   "line": "Became good friends with {name}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "best-friends",
+   "when": "",
+   "role": "both",
+   "rarity": "Uncommon",
+   "line": "Became best friends with {name}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "enemies",
+   "when": "",
+   "role": "both",
+   "rarity": "Uncommon",
+   "line": "Became sworn enemies with {name}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "love",
+   "when": "",
+   "role": "both",
+   "rarity": "Rare",
+   "line": "Fell in love with {name}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "broke-up",
+   "when": "",
+   "role": "both",
+   "rarity": "Rare",
+   "line": "Broke up with {name}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "made-up",
+   "when": "",
+   "role": "both",
+   "rarity": "Rare",
+   "line": "Made up with {name}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "engaged",
+   "when": "",
+   "role": "both",
+   "rarity": "Epic",
+   "line": "Got engaged to {name}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "divorced",
+   "when": "",
+   "role": "both",
+   "rarity": "Epic",
+   "line": "Was divorced from {name}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "kin-captive",
+   "when": "a relative is brought in as a captive",
+   "role": "captive",
+   "rarity": "Rare",
+   "line": "Was brought in as a captive, and met {name}, {tie}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "kin-captive",
+   "when": "",
+   "role": "close",
+   "rarity": "Rare",
+   "line": "{name}, {tie}, was brought in as a captive",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "kin-found",
+   "when": "two find out they are family",
+   "role": "both",
+   "rarity": "Rare",
+   "line": "Found out that {name} is {tie}",
+   "second": "",
+   "picture": "their portrait"
+  },
+  {
+   "group": "Between people",
+   "id": "married",
+   "when": "",
+   "role": "both",
+   "rarity": "Legendary",
+   "line": "Married {name}",
+   "second": "",
+   "picture": "the event"
+  },
+  {
+   "group": "Between people",
+   "id": "birth",
+   "when": "",
+   "role": "parent",
+   "rarity": "Epic",
+   "line": "Had a child with {name}",
+   "second": "",
+   "picture": "the event"
+  },
+  {
+   "group": "Between people",
+   "id": "child-home",
+   "when": "a grown child comes home",
+   "role": "child",
+   "rarity": "Legendary",
+   "line": "Came home to the company",
+   "second": "",
+   "picture": "the event"
+  },
+  {
+   "group": "Between people",
+   "id": "child-home",
+   "when": "",
+   "role": "parent",
+   "rarity": "Epic",
+   "line": "{name}, {tie}, came home",
+   "second": "",
+   "picture": "the event"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "lesson",
+   "when": "a lesson is finished",
+   "role": "pupil",
+   "rarity": "Common",
+   "line": "Finished a lesson in {skill}",
+   "second": "taught by {name}",
+   "picture": "icon"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "lesson",
+   "when": "",
+   "role": "teacher",
+   "rarity": "Common",
+   "line": "Taught {name} a lesson in {skill}",
+   "second": "",
+   "picture": "icon"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "level",
+   "when": "a skill reaches 5, 10 or 15",
+   "role": "person",
+   "rarity": "Uncommon",
+   "line": "Reached level {level} in {skill}",
+   "second": "",
+   "picture": "the skill’s icon"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "level-high",
+   "when": "a skill reaches 20, 21, 22 and so on",
+   "role": "person",
+   "rarity": "Epic",
+   "line": "Reached level {level} in {skill}",
+   "second": "",
+   "picture": "the skill’s icon"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "level-first",
+   "when": "the company’s first merc at 10, and at 20, in a skill; in place of the line above",
+   "role": "merc",
+   "rarity": "Epic",
+   "line": "First of us to reach level {level} in {skill}",
+   "second": "",
+   "picture": "the skill’s icon"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "star",
+   "when": "a skill gains a star",
+   "role": "person",
+   "rarity": "Rare",
+   "line": "Gained a star in {skill}",
+   "second": "",
+   "picture": "the skill’s icon"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "new-skill",
+   "when": "a skill is learned that was not there",
+   "role": "person",
+   "rarity": "Rare",
+   "line": "Learned a new skill, {skill}",
+   "second": "",
+   "picture": "the skill’s icon"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "award",
+   "when": "an award of the year",
+   "role": "winner",
+   "rarity": "Rare",
+   "line": "Won the award {award}",
+   "second": "for the year before",
+   "picture": "icon"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "years",
+   "when": "10, 20, 30 … years with us",
+   "role": "person",
+   "rarity": "Epic",
+   "line": "{years} years with us",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "epithet",
+   "when": "",
+   "role": "person",
+   "rarity": "Epic",
+   "line": "Earned the name “{epithet}”",
+   "second": "{deed}",
+   "picture": "the event"
+  },
+  {
+   "group": "Work",
+   "id": "first-good",
+   "when": "the company’s first of a good",
+   "role": "worker",
+   "rarity": "Rare",
+   "line": "Made our first {good}",
+   "second": "",
+   "picture": "the good’s icon"
+  },
+  {
+   "group": "Events",
+   "id": "event",
+   "when": "the week’s story names them",
+   "role": "cast",
+   "rarity": "the event’s stars",
+   "line": "“{title}”",
+   "second": "The week’s story",
+   "picture": "the event"
+  },
+  {
+   "group": "Free text",
+   "id": "text",
+   "when": "something no kind covers",
+   "role": "anybody",
+   "rarity": "set by whoever writes it",
+   "line": "{text}",
+   "second": "",
+   "picture": "icon"
+  }
+ ],
+ "ties": {
+  "spouse": {
+   "man, for a man": "his husband",
+   "man, for a woman": "her husband",
+   "woman, for a man": "his wife",
+   "woman, for a woman": "her wife"
+  },
+  "engaged": {
+   "man, for a man": "his fiancé",
+   "man, for a woman": "her fiancé",
+   "woman, for a man": "his fiancée",
+   "woman, for a woman": "her fiancée"
+  },
+  "lovers": {
+   "man, for a man": "his lover",
+   "man, for a woman": "her lover",
+   "woman, for a man": "his lover",
+   "woman, for a woman": "her lover"
+  },
+  "parent": {
+   "man, for a man": "his father",
+   "man, for a woman": "her father",
+   "woman, for a man": "his mother",
+   "woman, for a woman": "her mother"
+  },
+  "child": {
+   "man, for a man": "his son",
+   "man, for a woman": "her son",
+   "woman, for a man": "his daughter",
+   "woman, for a woman": "her daughter"
+  },
+  "sibling": {
+   "man, for a man": "his brother",
+   "man, for a woman": "her brother",
+   "woman, for a man": "his sister",
+   "woman, for a woman": "her sister"
+  },
+  "grandparent": {
+   "man, for a man": "his grandfather",
+   "man, for a woman": "her grandfather",
+   "woman, for a man": "his grandmother",
+   "woman, for a woman": "her grandmother"
+  },
+  "grandchild": {
+   "man, for a man": "his grandson",
+   "man, for a woman": "her grandson",
+   "woman, for a man": "his granddaughter",
+   "woman, for a woman": "her granddaughter"
+  },
+  "uncle": {
+   "man, for a man": "his uncle",
+   "man, for a woman": "her uncle",
+   "woman, for a man": "his aunt",
+   "woman, for a woman": "her aunt"
+  },
+  "nephew": {
+   "man, for a man": "his nephew",
+   "man, for a woman": "her nephew",
+   "woman, for a man": "his niece",
+   "woman, for a woman": "her niece"
+  },
+  "cousin": {
+   "man, for a man": "his cousin",
+   "man, for a woman": "her cousin",
+   "woman, for a man": "his cousin",
+   "woman, for a woman": "her cousin"
+  },
+  "best-friend": {
+   "man, for a man": "his best friend",
+   "man, for a woman": "her best friend",
+   "woman, for a man": "his best friend",
+   "woman, for a woman": "her best friend"
+  },
+  "kin": {
+   "man, for a man": "a relative of his",
+   "man, for a woman": "a relative of hers",
+   "woman, for a man": "a relative of his",
+   "woman, for a woman": "a relative of hers"
+  }
+ },
+ "tie_order": [
+  "spouse",
+  "engaged",
+  "lovers",
+  "parent",
+  "child",
+  "sibling",
+  "grandparent",
+  "grandchild",
+  "uncle",
+  "nephew",
+  "cousin",
+  "kin",
+  "best-friend"
+ ]
+}

@@ -27,6 +27,7 @@
    - **the dates** joined, converted, enthralled, captive since; captives newest first (4127);
    - **the big disasters** that take half or 90% of a need's or a building's goods (4131);
    - **ten small things from v5** (4149, 4151): [v6-rules.md](v6-rules.md), last group; each already stands at its screen in v6-screens.md, but not in a task: 3.12 (saves), 3.15, 3.16, 3.17, 5.9, 5.10;
+   - **memories** ([memories.md](memories.md), 4166): the list and the lines in Records (6.7), the page on Character (step 7), the tie told by Relations before a leaver's pairs go;
    - **voices of the envoys, cries of the enemies, grunts at the curios** (4101, 4120, 4123).
 2. **Take each through the whole plan:** rule, module page, [all-words.md](v6-modules/all-words.md), content table, screen, pictures and sounds, AI, balance. Mend what is missing or still says the old thing.
 3. **Give each a task:** a row of its own or a line in one that is there, with its proof. Then look at the order, at what can go side by side (section 8) and at tasks grown too big.
@@ -123,7 +124,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 6.4 | **Epithets** | after 6.3 | each of the 106 earned once by a made-up deed |
 | 6.5 | **Prestige** | after 6.4 | v5's ladder; the ten own bonuses |
 | 6.6 | **Events I:** the queue, the draw, the cast, `StillDue`; **II:** effects that last, raids, debts, escapes | after 6.5 | a thousand years of events: shares by star and side as asked; nothing impossible shown; **the family's whole chain once more, now with the real events** |
-| 6.7 | **Records I:** history, report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week |
+| 6.7 | **Records I:** history with everybody's memories ([memories.md](memories.md)), report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week |
 | 6.8 | **Screens:** report, newspaper in all its forms, calendar | after 6.7 | beside their pictures |
 | 6.9 | **Screens:** Embassy, world map, Market, Contracts Office, side quests; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
 | 6.10 | **Screens:** Prestige menu, a new tier, the Prestige buildings | after 6.5 | the same |

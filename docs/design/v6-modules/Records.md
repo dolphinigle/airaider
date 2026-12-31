@@ -19,7 +19,7 @@ It listens to everything and remembers what will be told: this week in the repor
 | Field | What |
 |---|---|
 | `Week`, `Kind` | kind: a row of content (part 9) |
-| `Who`, `With` | people, each with their role. For somebody close the role is what they were to each other that week (wife, brother, best friend), and the line says it: "Rusk, his best friend, came back from retirement" (4163; for retired, came back, left and a relative brought in as a captive *(Claude's)*). **One row for all of them:** every page shows the same row, with the sentence and the rarity of that person's role *(Claude's answer, 4160)* |
+| `People` | everybody in it, each with their role, and for somebody close the tie of that week. **One row for all of them:** every page reads the same row (4160) |
 | `Place` | the quest's place, or none |
 | `About` | a key and what goes with it: star, difficulty, kind of enemy |
 | `Story` | the event it came with, or none; its picture is the memory's picture (4160) |
@@ -65,6 +65,7 @@ Reading a paper or a report changes nothing in the game. "New" marks in the Jour
 | `Print(change)` | the new week's paper | Week |
 | `OpenAGoal(change)` | at most one card | Week |
 | `Report(week)`, `Paper(week)`, `YearPage(year)`, `GoalsNow`, `CardOf(unit)` | views' values | Views |
+| `MemoriesOf(unit, year or all, filters)` | rows with line, colour and picture made ready, by week; the twelve rarest for Greatest | Views |
 | `StoryOf(unit)` | their rows, the rarest first | the AI's letters (a life, the twenty years' epithet) |
 
 ## 5. Facts
@@ -78,23 +79,23 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 |---|---|---|---|---|
 | Quests `QuestEnded` | won or lost, boss beaten, the first of its difficulty | last week's quest | quest | dealt, taken |
 | Quests `CheckDone` | | | | checks |
-| Units `UnitJoined`, `UnitLeft` | joined, captured, left, sold, escaped | if important | | |
-| Units `StandingChanged` | became a thrall, won over | if important | MADE THRALL | |
+| Units `UnitJoined`, `UnitLeft` | joined, captured, left, sold, escaped, retired, came back | if important | | |
+| Units `StandingChanged` | became a thrall, back to the pens, won over | if important | MADE THRALL | |
 | Units `Wounded`, `Healed` | yes | a wound from 2★ up | wounds | wounds |
-| Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | a new star | | new levels, skill rises | |
+| Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | level 5, 10, 15, 20 and every one after; the company's first at 10 and 20; a new star; a new skill | | new levels, skill rises | |
 | Units `XpGained` | | | | XP |
-| Work `Worked`, `Made` | | | the strip of buildings | work |
+| Work `Worked`, `Made` | the company's first of a good | | the strip of buildings | work |
 | Fort `BuildingBuilt`, `TierRaised` | | yes | | |
-| Relations `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | all but a new friend or rival (3484) | good and best friends, sworn enemies, love, break-ups. A wedding is the week's event (4011) and no small news beside it | | |
-| Relations `ChildLost` | yes | yes: "their child went away with them" before the first birthday, "nobody is left here for their child to come home to" after it *(Claude's)* | | |
+| Relations `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | all from good friend and sworn enemy up; not a new friend or rival, not trouble | good and best friends, sworn enemies, love, break-ups. A wedding is the week's event (4011) and no small news beside it | | |
+| Relations `ChildLost` | | yes: "their child went away with them" before the first birthday, "nobody is left here for their child to come home to" after it *(Claude's)* | | |
 | Trade `GoodsDelivered`, `LoanWorked`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | sold | side quest done | side quests, captives, gold | loan gold |
-| Finds `RareFound` | yes | if important | | |
+| Finds `RareFound` | | if important | | |
 | Epithets `EpithetEarned` | yes | only when not the first (3305) | | |
 | Prestige `RungReached`, `TierLost`, `TierRegained` | | the two last | next prize | |
-| Events `EventCame` | yes | it is the front | | |
+| Events `EventCame` | if it names somebody | it is the front | | |
 | Factions `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
 | Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
-| Training `LessonGiven`, `LessonFinished` | | | learned | |
+| Training `LessonGiven`, `LessonFinished` | finished: pupil and teacher | | learned | |
 | Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
 | Stock `Spoiled`, `RanOut`, `FellInDebt`; Needs `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | | | gold by source, Morale, goods running out | |
 
@@ -127,7 +128,7 @@ None of them is a home step.
 
 | Table | Fields | Today |
 |---|---|---|
-| Kinds of memory | id, words, rule of rarity | v5 `MEMORY_KINDS` in `chronicle/index.ts`: 21 kinds |
+| Kinds of memory | id, role, rarity, line, second line, picture; the tie phrases | [memories.json](../memories.json): 53 kinds, 68 lines, 52 phrases |
 | Small news | which fact, words in capitals, stars, tellings, pictures | E-0553 `small.py`, `heads.py`; the final list `one.jsonl`, `slot` minor: 747 rows. `n0134`, the wedding, goes `off` when the 45 wedding events are in (4011) |
 | Boxes | word, emblem, pose, which one fact | events.md, "The small news box": eight kinds |
 | Awards | title, which sum, only if | events.md: eight |
@@ -140,11 +141,11 @@ None of them is a home step.
 
 ## 10. Rules and tests
 
-**Changing (pt 4153): a memory's rarity says how often the thing happens to a person,** no longer how many stars it has: being hurt Common, being caught again Rare, joining Legendary. The list with each rarity is settled (pt 4155; `T` in E-0775 `page/index.html`), to be written in here with the rest of C60. A skill's level IS a memory at 5, 10 and 15 (Uncommon), and at 20, 21, 22 and every one after (4163; Epic from 20 on, *for 21 and up Claude's*); a relic found and a child who never comes home are none. Retiring and coming back from retirement are Epic (4158; [mail-room.md](../mail-room.md)). Level 20 in a skill and every ten years with us (no event of its own, 4162) are Epic, a relative brought in as a captive Rare, put back among the captives Uncommon (4160). The company's first of a good is Rare, its first merc to reach level 10, and 20, in each skill Epic (4163); at 20 the first is told once, as the first *(Claude's)*. **A kind that always comes with an event takes that event's picture** (4160). *Claude's:* such a memory is written in the week its event is shown, as everything a queued event brings (3435). *Claude's:* a memory keeps week, kind, people with their role, place, what it is about, the number of its story, and one free text, nearly always empty; each kind has a sentence for each role. *Claude's:* the numbers below then stay only for what they do today, choosing what is small news.
+**A person's memories: [memories.md](../memories.md) has the whole rule** (accepted, 4166): what counts, who has it, the rarity of each side, how the line is made, the page. The list: [memories.json](../memories.json). Their rarity is by how often a thing happens and has nothing to do with the numbers below.
 
-**Rarity of a memory** (v5 `memoryRarity`, `P.memories`): by star, (star − 1) × 2, so 3★ is 4, Rare, and 5★ is 8, Legendary. A quest won or lost: easy 0, Medium 2, Hard 4, Nightmare 6. A boss beaten: one more. The company's first quest won, first Medium one: 10; Hard 11; Nightmare 12.
+**How important a thing is, for the small news only** *(Claude's: v5's rarity of a memory lives on here)* (v5 `memoryRarity`, `P.memories`): by star, (star − 1) × 2, so 3★ is 4, Rare, and 5★ is 8, Legendary. A quest won or lost: easy 0, Medium 2, Hard 4, Nightmare 6. A boss beaten: one more. The company's first quest won, first Medium one: 10; Hard 11; Nightmare 12.
 
-**An important memory** is Rare (4) or more, or a first. It has small news (3432, 3433, 3436).
+**Important** is 4 or more, or a first. It has small news (3432, 3433, 3436).
 
 > *Test:* a Hard quest won: 4, news. A Medium one: 2, none; but the first Medium one: 10, news. Its boss: 3, none.
 

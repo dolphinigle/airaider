@@ -162,6 +162,16 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Through the Gate and the Port the player sees the real weather, hour and season.** (3916, 3927)
 - **The game can be saved only on the fort’s own screen,** not while a quest or the end of a week is playing. (4074)
 
+## Memories
+
+The whole of it: [memories.md](memories.md).
+
+- **Every merc and thrall has a page of memories, from the first week on. It is there to be read; no number depends on it.** *v5: A plain list.* (336, 4149, 4166)
+- **A memory’s rarity says how often such a thing happens to somebody,** and each person in it has their own: joining is Legendary for the newcomer, Common for the Recruiter. *v5: By stars.* (4153, 4155)
+- **Of the skill levels only 5, 10, 15, 20 and every one after are memories.** The company’s first merc at 10, and at 20, in each skill has an Epic one. (4163)
+- **The line is made from the facts, without AI,** and says who somebody close was: “Silvan, her husband, came back from retirement”. (4163, 4166)
+- **A memory that always comes with an event shows the event’s picture.** (4160)
+
 ## Already in v5, and staying
 
 - **A production building’s gold levels cost a little Prestige from the fifth on, 30 levels at most. The first four cost 300, 600, 900 and 1,200 gold, the fifth 2,000, then double each time.** *v5: Prestige from the sixth on; 200, 400, 600, 800, 1,000, 2,000 gold.* (3061, 4109)

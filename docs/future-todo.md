@@ -336,7 +336,7 @@ The designer, verbatim, on what RimWorld has that we lack: "a world map i guess"
 
 ## FT-038 — Memories and the chronicle: one system
 
-**2026-12-31 (D-1103 point 4149): a proper system first.** On Claude's proposal to bring v5's list of a person's memories back on the unit's page: "memory we want to have a proper system first i thnk". So v6 shows no such list until the system is designed. The proposal, asked for the same day (point 4151): https://claude.ai/artifact/HaQmBxZxX3qUd8BufrJFv6#memories (E-0775).
+**Settled for v6 on 2026-12-31 (D-1103 points 4149 to 4166): [memories.md](design/memories.md).** Keep and show come with Early Access; what is left for later is recall, FT-050.
 
 **v6 (2026-12-28, D-1103 point 3462): no screen of its own.** The year's papers (the special edition and its year's page, E-0722) replace the company history, in the same interface. What stands below about a list or a chronicle to look at is history.
 
