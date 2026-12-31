@@ -394,7 +394,7 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 
 **States every pressable piece has:** at rest, under the pointer, pressed, not possible (with its reason), and "working" when an answer is on its way.
 
-**Who draws.** *Have:* the picture is made, the path is given. *C37:* the implementor draws it on Codex when needed ([v6-todo.md](../v6-todo.md)). *Code:* nothing to draw.
+**Who draws.** *Have:* the picture is made, the path is given. *C37:* the implementor draws it on Codex when needed ([v6-todo.md](../v6-todo.md)), and so any other piece of the interface that turns out to be missing; content only after asking the designer (4134). *Code:* nothing to draw.
 
 ### First: before any screen (step 2)
 
