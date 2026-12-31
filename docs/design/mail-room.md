@@ -9,6 +9,7 @@
 - **Names:** final (4196), by tier: Mail Room, Trusty Mail Room, Swift Mail Room, Post Office, Royal Post Office, Magic Post Office. A mail theme is the designer's. The rooms and every small picture are *proposed* on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx) (4191; v6-todo B61).
 - **It keeps track of 10 retired mercs at tier 1, 20 at tier 2, 30 at tier 3, 100 at tier 4.**
 - **Only mercs with 16 weeks in the company can retire;** anybody else is dismissed, for good. **The weeks count as a merc only** (the designer, 4190): from the day they joined, or for a captive from the day they became a merc.
+- **Only one merc can retire a week** (the designer, 4215). While somebody is leaving, Retire is grey for all others and says who leaves; taking it back frees it *(Claude's)*.
 - **Retiring takes the week: they leave at End week, not at once** (the designer, 4157). Until then they keep their job, bed and relic, as with a dismissal *(Claude's)*.
 - **Without the building there is only dismissal** *(Claude's)*. The button says which of the two it is.
 - **When it is full, the player either dismisses the merc for good or cuts contact with one of the retired,** who is then gone for good.
@@ -18,6 +19,7 @@
 - **No loss of work, only a mood that fades: "Came back from retirement".** It is severe (the designer, 4159): at first half of the Morale their level needs (50 points), fading evenly over 16 weeks. The same for everybody *(Claude's)*. *Test:* at level 5, who needs 12 Morale: −6 at first, −3 after 8 weeks, gone after 16. At level 21, who needs 172: −86 at first, which carries level 16.
 - **They start with the Morale of their old level,** less that mood *(Claude's)*. A newcomer starts at 0 and works at level 1 for a week; they must not.
 - **Retiring is one special event with an epilogue: [epilogue.md](epilogue.md) has all of it** (the designer, 4164): what became of them, a farmer for example, written by the AI when it is on. The newspaper shows its title and that it can be clicked; a click opens the whole epilogue. The picture is only the place of the new life (a farm), without the person. The designer makes the list of all endings; then the pictures are made.
+- **Both are the week's event, 3★, for every purpose** (the designer, 4214): what the paper shows is in [epilogue.md](epilogue.md), "The paper on that day".
 - **Coming back shows that place again,** the same picture or an alternate one of it (the designer, 4164).
 - **Thralls never retire, only mercs can** (the designer, 4190): a thrall sent back to the pens keeps who they are and costs nothing there.
 

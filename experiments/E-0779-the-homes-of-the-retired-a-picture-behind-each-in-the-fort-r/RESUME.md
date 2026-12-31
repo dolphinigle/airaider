@@ -27,6 +27,10 @@
 
 It is painted over the finished room, so it waits for step 7.
 
+## 4b. The letter in the newspaper
+
+The designer wants it designed by Codex (4216). One concept picture: E-0780 `prompts/letter.txt`, image 1 its `raw/look/out.jpg`, image 2 `docs/img/concept-art/screens/mail-room-2-letters.jpg`; run it like `$H/draw.sh`. Show it; once accepted, the envelope for the game is drawn as a part of its own, never cut out of the concept picture (4191).
+
 ## 5. One again
 
 - A home: `bash $Q/go.sh again harbour` (keeps the old one in `raw/pics/old/`).

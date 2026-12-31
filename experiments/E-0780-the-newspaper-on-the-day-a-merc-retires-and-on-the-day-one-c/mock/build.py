@@ -14,7 +14,11 @@ def paper(src, L, T, R, B):
         if s < 4: break
     print(src, 'bare paper', x, y, w, h, round(s, 1)); p = a[y:y+h, x:x+w]; p = np.concatenate([p, p[:, ::-1]], 1); p = np.concatenate([p, p[::-1]], 0)
     g.paste(Image.fromarray(np.tile(p, ((B-T)//p.shape[0]+1, (R-L)//p.shape[1]+1, 1))[:B-T, :R-L].astype('uint8')), (L, T)); return g
-paper('g-3', 304, 212, 1296, 939).save(O + 'paper.webp', quality=93); paper('g-1', 805, 212, 1296, 939).save(O + 'paper-event.webp', quality=93)
+paper('g-3', 304, 212, 1296, 939).save(O + 'paper.webp', quality=93)
+# beside a MUST: the accepted raid story (E-0726, paper 6, left) in the left half, its paper toned to this one, its edges faded in
+e = paper('g-1', 805, 212, 1296, 939); L = paper('g-1', 304, 212, 796, 939); e.paste(L.crop((304, 212, 796, 939)), (304, 212)); c = Image.open(X('0726') + 'raw/pics/ink-c-two.png').convert('RGB').crop((428, 271, 826, 931)); c = c.resize((round(398 * 1.095), round(660 * 1.095)), Image.LANCZOS)
+at = (550 - c.width // 2, 214); under = np.asarray(e, float)[at[1]:at[1]+c.height, at[0]:at[0]+c.width]; f = np.asarray(c, float); lum = f.mean(2); f = np.clip(f * (np.median(under.reshape(-1, 3), 0) / np.median(f[:60][lum[:60] > 180], 0)), 0, 255)
+yy, xx = np.mgrid[:c.height, :c.width]; m = np.clip(np.minimum.reduce([xx, yy, c.width - 1 - xx, c.height - 1 - yy]) / 5, 0, 1)[..., None]; e.paste(Image.fromarray((f * m + under * (1 - m)).astype('uint8')), at); e.save(O + 'paper-must.webp', quality=93)
 # the pointing hand of TO THE HOLD: its light ink, in the black block at the right column's foot
 from scipy import ndimage as N
 a = np.asarray(Image.open(X('0764') + 'raw/pics/g-3.png').convert('L'), float)[835:906, 1570:1655]; l, n = N.label(N.binary_dilation(a > 120, iterations=2)); big = max(range(1, n + 1), key=lambda i: ((l == i) & (a > 120)).sum() * (N.find_objects(l)[i-1][1].start > 4)); q = N.find_objects(l)[big-1]
@@ -22,7 +26,7 @@ m = np.clip((a - 60) / 130, 0, 1) * (l == big); print('hand', q); h = np.zeros((
 for k, f in dict(farm=X('0779') + 'raw/pics/farm.png', bakery=X('0779') + 'raw/pics/bakery-1-far.png', cave=X('0553') + 'raw/retire/first/retire-cave-home.png').items():
     im = Image.open(f).convert('RGB'); print(k, im.size); im.resize((1400, round(1400 * im.height / im.width)), Image.LANCZOS).save(O + k + '.webp', quality=90)
 s = open(X('0776') + 'raw/play/room-art.js').read()
-for k, n in dict(bed='bed', morale='morale', mail='mail', join='join', f9='dagg', f25='lugga', f14='vildrid', f4='silvan', f23='thessa', f22='zhibiao').items():
+for k, n in dict(morale='morale', mail='mail', join='join', f9='dagg', f25='lugga', f14='vildrid', f4='silvan', f23='thessa', f22='zhibiao').items():
     d = re.search(rf'"{k}":\s*"data:[^,]+,([^"]+)"', s); im = Image.open(io.BytesIO(base64.b64decode(d[1]))); print(k, im.size, im.mode); im.save(O + f'i-{n}.webp', quality=92)
 S = '/mnt/work/airaider/airaider-sprites-v6/cast/'; P = {}
 for n, i, cm in (('dagg', 'orc-man--leadership-5', 194), ('lugga', 'orc-woman--lore-3', 177), ('vildrid', 'northerner-woman--nature-3', 168)):

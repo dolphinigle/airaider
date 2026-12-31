@@ -4,9 +4,19 @@
 
 ## What the player sees (the designer, 4171)
 
-1. **Retiring is a special event in the newspaper,** with a title, the picture of the new home without the person, and a big button "Read epilogue".
+1. **Retiring is a special event in the newspaper,** with a title, the picture of the new home without the person, and a letter to click, "Read epilogue" (4214).
 2. **The epilogue begins with a letter from the merc:** what they do now, and thanks, if they have any.
 3. **Under it their memory page,** filtered at Uncommon and rarer; the player can change the filter there ([memories.md](memories.md)).
+
+## The paper on that day, and on the day they come back (the designer, 4214)
+
+**Mock: https://claude.ai/artifact/LtXLrvtXwKvJeWt34wX5Kk** (E-0780). *(Claude's)* marks what Claude added.
+
+- **It is the week's event, 3★, for every purpose:** paper, old papers, calendar, the year's edition, memories. It takes the event's place, and the queue waits; only a MUST event stands beside it, half each. No BREAKING stamp *(Claude's)*. One merc retires a week at most (4215).
+- **Retires:** headline (the job's title, 4212), three stars, the empty home, one line of facts, **the letter, which is the button**, and a comment by somebody who stays. The letter is an open envelope: the first lines of the greeting on its sheet, "Read epilogue" and a stamp with their face on it. **Codex designs it later** (4216).
+- **Comes back:** "Dagg Is Back!", three stars, the same home with the merc's own sprite stepping out of the picture over its frame, one line, "Low Morale, 16 weeks", their own words and another merc's comment. No button.
+- **Its picture anywhere else** (old papers, memories) is put together the same way: the home, on the return with the sprite in it *(Claude's)*.
+- *Claude's, for rare weeks:* one retires and one comes back: half each. In the year's first week it stands where a MUST would, with the year as a band under it.
 
 ## What an epilogue is made of (the designer, 4171)
 
@@ -511,6 +521,5 @@
 
 ## Still to design
 
-- **The paper on that day and on the day they come back: a mock waits for the designer** (E-0780, https://claude.ai/artifact/LtXLrvtXwKvJeWt34wX5Kk).
 - The epilogue's own screen: another session makes the mock (4212).
-- The picture when they come back (4164: the same place or an alternate one); letters and visits afterwards: written, one event a home (4199; E-0553 `table/homes/`).
+- Letters and visits afterwards: written, one event a home (4199; E-0553 `table/homes/`).
