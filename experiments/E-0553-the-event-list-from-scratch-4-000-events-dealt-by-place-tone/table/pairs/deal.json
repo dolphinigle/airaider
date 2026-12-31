@@ -1,0 +1,3932 @@
+[
+{
+"n": 1,
+"a": "brave",
+"b": "calm",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 2,
+"a": "brave",
+"b": "wrathful",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "smithy",
+"building": "smithy",
+"effect": "our {smithy} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "smithy"
+}
+]
+},
+{
+"n": 3,
+"a": "brave",
+"b": "proud",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "medicine",
+"building": "",
+"effect": "the mercs' medicine goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+]
+},
+{
+"n": 4,
+"a": "brave",
+"b": "patient",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "hunter's hut",
+"building": "hunter's hut",
+"effect": "our {hunter's hut} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "hunter's hut"
+}
+]
+},
+{
+"n": 5,
+"a": "brave",
+"b": "gregarious",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "drink",
+"building": "",
+"effect": "the mercs' drink goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+]
+},
+{
+"n": 6,
+"a": "brave",
+"b": "quiet",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "P",
+"x": "",
+"building": "",
+"effect": "we get a healing potion",
+"does": [
+{
+"t": "potion"
+}
+]
+},
+{
+"n": 7,
+"a": "brave",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "X",
+"x": "A and B",
+"building": "",
+"effect": "{A} and {B} gain XP",
+"does": [
+{
+"t": "xp",
+"who": "A and B"
+}
+]
+},
+{
+"n": 8,
+"a": "brave",
+"b": "stubborn",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "quarry",
+"building": "quarry",
+"effect": "our {quarry} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "quarry"
+}
+]
+},
+{
+"n": 9,
+"a": "brave",
+"b": "fickle",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "pasture",
+"building": "pasture",
+"effect": "our {pasture} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "pasture"
+}
+]
+},
+{
+"n": 10,
+"a": "brave",
+"b": "zealous",
+"ka": "merc",
+"kb": "any",
+"side": "good",
+"code": "F",
+"x": "",
+"building": "",
+"effect": "favour up a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "up"
+}
+]
+},
+{
+"n": 11,
+"a": "brave",
+"b": "cynical",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 12,
+"a": "brave",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "farm",
+"building": "farm",
+"effect": "our {farm} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "farm"
+}
+]
+},
+{
+"n": 13,
+"a": "brave",
+"b": "lustful",
+"ka": "merc",
+"kb": "merc",
+"side": "good",
+"code": "L",
+"x": "",
+"building": "",
+"effect": "{A} and {B} become lovers",
+"does": [
+{
+"t": "bond",
+"is": "lovers"
+}
+]
+},
+{
+"n": 14,
+"a": "brave",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 15,
+"a": "brave",
+"b": "greedy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 16,
+"a": "brave",
+"b": "honest",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "X",
+"x": "B",
+"building": "",
+"effect": "{B} gains XP",
+"does": [
+{
+"t": "xp",
+"who": "B"
+}
+]
+},
+{
+"n": 17,
+"a": "brave",
+"b": "deceitful",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "cookhouse",
+"building": "cookhouse",
+"effect": "our {cookhouse} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "cookhouse"
+}
+]
+},
+{
+"n": 18,
+"a": "brave",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "work yard",
+"building": "work yard",
+"effect": "our {work yard} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "work yard"
+}
+]
+},
+{
+"n": 19,
+"a": "craven",
+"b": "humble",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "quarters",
+"building": "",
+"effect": "the mercs' quarters goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "faster"
+}
+]
+},
+{
+"n": 20,
+"a": "craven",
+"b": "patient",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "sewing room",
+"building": "sewing room",
+"effect": "our {sewing room} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "sewing room"
+}
+]
+},
+{
+"n": 21,
+"a": "craven",
+"b": "quiet",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "herbalist",
+"building": "herbalist",
+"effect": "our {herbalist} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "herbalist"
+}
+]
+},
+{
+"n": 22,
+"a": "craven",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "hunter's hut",
+"building": "hunter's hut",
+"effect": "our {hunter's hut} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "hunter's hut"
+}
+]
+},
+{
+"n": 23,
+"a": "craven",
+"b": "stubborn",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "Q",
+"x": "",
+"building": "",
+"effect": "this week's quest pays a little less",
+"does": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+]
+},
+{
+"n": 24,
+"a": "craven",
+"b": "fickle",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "clothing",
+"building": "",
+"effect": "the mercs' clothing goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+]
+},
+{
+"n": 25,
+"a": "craven",
+"b": "zealous",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 26,
+"a": "craven",
+"b": "cynical",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "quarry",
+"building": "quarry",
+"effect": "our {quarry} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "quarry"
+}
+]
+},
+{
+"n": 27,
+"a": "craven",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "P",
+"x": "",
+"building": "",
+"effect": "we get a healing potion",
+"does": [
+{
+"t": "potion"
+}
+]
+},
+{
+"n": 28,
+"a": "craven",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "farm",
+"building": "farm",
+"effect": "our {farm} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "farm"
+}
+]
+},
+{
+"n": 29,
+"a": "craven",
+"b": "greedy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 30,
+"a": "craven",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "woodshop",
+"building": "woodshop",
+"effect": "our {woodshop} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "woodshop"
+}
+]
+},
+{
+"n": 31,
+"a": "craven",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "pasture",
+"building": "pasture",
+"effect": "our {pasture} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "pasture"
+}
+]
+},
+{
+"n": 32,
+"a": "calm",
+"b": "calm",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "pasture",
+"building": "pasture",
+"effect": "our {pasture} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "pasture"
+}
+]
+},
+{
+"n": 33,
+"a": "calm",
+"b": "humble",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "herbalist",
+"building": "herbalist",
+"effect": "our {herbalist} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "herbalist"
+}
+]
+},
+{
+"n": 34,
+"a": "calm",
+"b": "proud",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "X",
+"x": "B",
+"building": "",
+"effect": "{B} gains XP",
+"does": [
+{
+"t": "xp",
+"who": "B"
+}
+]
+},
+{
+"n": 35,
+"a": "calm",
+"b": "patient",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "brewhouse",
+"building": "brewhouse",
+"effect": "our {brewhouse} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "brewhouse"
+}
+]
+},
+{
+"n": 36,
+"a": "calm",
+"b": "gregarious",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "drink",
+"building": "",
+"effect": "the mercs' drink goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+]
+},
+{
+"n": 37,
+"a": "calm",
+"b": "quiet",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "woodshop",
+"building": "woodshop",
+"effect": "our {woodshop} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "woodshop"
+}
+]
+},
+{
+"n": 38,
+"a": "calm",
+"b": "kind",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "pasture",
+"building": "pasture",
+"effect": "our {pasture} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "pasture"
+}
+]
+},
+{
+"n": 39,
+"a": "calm",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 40,
+"a": "calm",
+"b": "stubborn",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "leisure",
+"building": "",
+"effect": "the mercs' leisure goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+]
+},
+{
+"n": 41,
+"a": "calm",
+"b": "zealous",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "shrine",
+"building": "shrine",
+"effect": "our {shrine} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "shrine"
+}
+]
+},
+{
+"n": 42,
+"a": "calm",
+"b": "cynical",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 43,
+"a": "calm",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "sewing room",
+"building": "sewing room",
+"effect": "our {sewing room} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "sewing room"
+}
+]
+},
+{
+"n": 44,
+"a": "calm",
+"b": "lustful",
+"ka": "merc",
+"kb": "merc",
+"side": "good",
+"code": "L",
+"x": "",
+"building": "",
+"effect": "{A} and {B} become lovers",
+"does": [
+{
+"t": "bond",
+"is": "lovers"
+}
+]
+},
+{
+"n": 45,
+"a": "calm",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 46,
+"a": "calm",
+"b": "greedy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 47,
+"a": "calm",
+"b": "honest",
+"ka": "merc",
+"kb": "any",
+"side": "good",
+"code": "F",
+"x": "",
+"building": "",
+"effect": "favour up a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "up"
+}
+]
+},
+{
+"n": 48,
+"a": "calm",
+"b": "deceitful",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 49,
+"a": "wrathful",
+"b": "proud",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "X",
+"x": "A and B",
+"building": "",
+"effect": "{A} and {B} gain XP",
+"does": [
+{
+"t": "xp",
+"who": "A and B"
+}
+]
+},
+{
+"n": 50,
+"a": "wrathful",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "X",
+"x": "A and B",
+"building": "",
+"effect": "{A} and {B} gain XP",
+"does": [
+{
+"t": "xp",
+"who": "A and B"
+}
+]
+},
+{
+"n": 51,
+"a": "wrathful",
+"b": "fickle",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "cookhouse",
+"building": "cookhouse",
+"effect": "our {cookhouse} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "cookhouse"
+}
+]
+},
+{
+"n": 52,
+"a": "wrathful",
+"b": "zealous",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "shrine",
+"building": "shrine",
+"effect": "our {shrine} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "shrine"
+}
+]
+},
+{
+"n": 53,
+"a": "wrathful",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "farm",
+"building": "farm",
+"effect": "our {farm} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "farm"
+}
+]
+},
+{
+"n": 54,
+"a": "wrathful",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "brewhouse",
+"building": "brewhouse",
+"effect": "our {brewhouse} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "brewhouse"
+}
+]
+},
+{
+"n": 55,
+"a": "wrathful",
+"b": "greedy",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 56,
+"a": "wrathful",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "quarry",
+"building": "quarry",
+"effect": "our {quarry} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "quarry"
+}
+]
+},
+{
+"n": 57,
+"a": "humble",
+"b": "patient",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "farm",
+"building": "farm",
+"effect": "our {farm} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "farm"
+}
+]
+},
+{
+"n": 58,
+"a": "humble",
+"b": "reckless",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "medicine",
+"building": "",
+"effect": "the mercs' medicine goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+]
+},
+{
+"n": 59,
+"a": "humble",
+"b": "gregarious",
+"ka": "merc",
+"kb": "any",
+"side": "good",
+"code": "F",
+"x": "",
+"building": "",
+"effect": "favour up a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "up"
+}
+]
+},
+{
+"n": 60,
+"a": "humble",
+"b": "quiet",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "cookhouse",
+"building": "cookhouse",
+"effect": "our {cookhouse} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "cookhouse"
+}
+]
+},
+{
+"n": 61,
+"a": "humble",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "work yard",
+"building": "work yard",
+"effect": "our {work yard} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "work yard"
+}
+]
+},
+{
+"n": 62,
+"a": "humble",
+"b": "stubborn",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "woodshop",
+"building": "woodshop",
+"effect": "our {woodshop} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "woodshop"
+}
+]
+},
+{
+"n": 63,
+"a": "humble",
+"b": "fickle",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "sewing room",
+"building": "sewing room",
+"effect": "our {sewing room} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "sewing room"
+}
+]
+},
+{
+"n": 64,
+"a": "humble",
+"b": "zealous",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "S",
+"x": "",
+"building": "",
+"effect": "an old book that teaches one of our units a skill",
+"does": [
+{
+"t": "skill_item"
+}
+]
+},
+{
+"n": 65,
+"a": "humble",
+"b": "cynical",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "farm",
+"building": "farm",
+"effect": "our {farm} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "farm"
+}
+]
+},
+{
+"n": 66,
+"a": "humble",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "cookhouse",
+"building": "cookhouse",
+"effect": "our {cookhouse} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "cookhouse"
+}
+]
+},
+{
+"n": 67,
+"a": "humble",
+"b": "lustful",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "clothing",
+"building": "",
+"effect": "the mercs' clothing goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+]
+},
+{
+"n": 68,
+"a": "humble",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 69,
+"a": "humble",
+"b": "honest",
+"ka": "merc",
+"kb": "any",
+"side": "good",
+"code": "F",
+"x": "",
+"building": "",
+"effect": "favour up a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "up"
+}
+]
+},
+{
+"n": 70,
+"a": "humble",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "farm",
+"building": "farm",
+"effect": "our {farm} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "farm"
+}
+]
+},
+{
+"n": 71,
+"a": "humble",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 72,
+"a": "proud",
+"b": "patient",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "studio",
+"building": "studio",
+"effect": "our {studio} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "studio"
+}
+]
+},
+{
+"n": 73,
+"a": "proud",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 74,
+"a": "proud",
+"b": "fickle",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "clothing",
+"building": "",
+"effect": "the mercs' clothing goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+]
+},
+{
+"n": 75,
+"a": "proud",
+"b": "zealous",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "f",
+"x": "",
+"building": "",
+"effect": "favour down a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "down"
+}
+]
+},
+{
+"n": 76,
+"a": "proud",
+"b": "chaste",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "hygiene",
+"building": "",
+"effect": "the mercs' hygiene goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+]
+},
+{
+"n": 77,
+"a": "proud",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "cookhouse",
+"building": "cookhouse",
+"effect": "our {cookhouse} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "cookhouse"
+}
+]
+},
+{
+"n": 78,
+"a": "proud",
+"b": "greedy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 79,
+"a": "patient",
+"b": "patient",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "woodshop",
+"building": "woodshop",
+"effect": "our {woodshop} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "woodshop"
+}
+]
+},
+{
+"n": 80,
+"a": "patient",
+"b": "kind",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "pasture",
+"building": "pasture",
+"effect": "our {pasture} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "pasture"
+}
+]
+},
+{
+"n": 81,
+"a": "patient",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "hunter's hut",
+"building": "hunter's hut",
+"effect": "our {hunter's hut} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "hunter's hut"
+}
+]
+},
+{
+"n": 82,
+"a": "patient",
+"b": "zealous",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "S",
+"x": "",
+"building": "",
+"effect": "an old book that teaches one of our units a skill",
+"does": [
+{
+"t": "skill_item"
+}
+]
+},
+{
+"n": 83,
+"a": "patient",
+"b": "cynical",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 84,
+"a": "patient",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "scribe's room",
+"building": "scribe's room",
+"effect": "our {scribe's room} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "scribe's room"
+}
+]
+},
+{
+"n": 85,
+"a": "patient",
+"b": "lustful",
+"ka": "merc",
+"kb": "merc",
+"side": "good",
+"code": "L",
+"x": "",
+"building": "",
+"effect": "{A} and {B} become lovers",
+"does": [
+{
+"t": "bond",
+"is": "lovers"
+}
+]
+},
+{
+"n": 86,
+"a": "patient",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "P",
+"x": "",
+"building": "",
+"effect": "we get a healing potion",
+"does": [
+{
+"t": "potion"
+}
+]
+},
+{
+"n": 87,
+"a": "patient",
+"b": "honest",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 88,
+"a": "patient",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "smithy",
+"building": "smithy",
+"effect": "our {smithy} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "smithy"
+}
+]
+},
+{
+"n": 89,
+"a": "reckless",
+"b": "gregarious",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "Q",
+"x": "",
+"building": "",
+"effect": "this week's quest pays a little less",
+"does": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+]
+},
+{
+"n": 90,
+"a": "reckless",
+"b": "kind",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "medicine",
+"building": "",
+"effect": "the mercs' medicine goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+]
+},
+{
+"n": 91,
+"a": "reckless",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "hunter's hut",
+"building": "hunter's hut",
+"effect": "our {hunter's hut} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "hunter's hut"
+}
+]
+},
+{
+"n": 92,
+"a": "reckless",
+"b": "stubborn",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "work yard",
+"building": "work yard",
+"effect": "our {work yard} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "work yard"
+}
+]
+},
+{
+"n": 93,
+"a": "reckless",
+"b": "fickle",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "Q",
+"x": "",
+"building": "",
+"effect": "this week's quest pays a little less",
+"does": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+]
+},
+{
+"n": 94,
+"a": "reckless",
+"b": "zealous",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "quarters",
+"building": "",
+"effect": "the mercs' quarters goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "faster"
+}
+]
+},
+{
+"n": 95,
+"a": "reckless",
+"b": "chaste",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "hygiene",
+"building": "",
+"effect": "the mercs' hygiene goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+]
+},
+{
+"n": 96,
+"a": "reckless",
+"b": "lustful",
+"ka": "merc",
+"kb": "merc",
+"side": "good",
+"code": "L",
+"x": "",
+"building": "",
+"effect": "{A} and {B} become lovers",
+"does": [
+{
+"t": "bond",
+"is": "lovers"
+}
+]
+},
+{
+"n": 97,
+"a": "reckless",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "brewhouse",
+"building": "brewhouse",
+"effect": "our {brewhouse} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "brewhouse"
+}
+]
+},
+{
+"n": 98,
+"a": "reckless",
+"b": "deceitful",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 99,
+"a": "gregarious",
+"b": "cruel",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "drink",
+"building": "",
+"effect": "the mercs' drink goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+]
+},
+{
+"n": 100,
+"a": "gregarious",
+"b": "stubborn",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "smithy",
+"building": "smithy",
+"effect": "our {smithy} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "smithy"
+}
+]
+},
+{
+"n": 101,
+"a": "gregarious",
+"b": "fickle",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "sewing room",
+"building": "sewing room",
+"effect": "our {sewing room} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "sewing room"
+}
+]
+},
+{
+"n": 102,
+"a": "gregarious",
+"b": "zealous",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "scribe's room",
+"building": "scribe's room",
+"effect": "our {scribe's room} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "scribe's room"
+}
+]
+},
+{
+"n": 103,
+"a": "gregarious",
+"b": "cynical",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "cookhouse",
+"building": "cookhouse",
+"effect": "our {cookhouse} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "cookhouse"
+}
+]
+},
+{
+"n": 104,
+"a": "gregarious",
+"b": "lustful",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "drink",
+"building": "",
+"effect": "the mercs' drink goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+]
+},
+{
+"n": 105,
+"a": "gregarious",
+"b": "honest",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "f",
+"x": "",
+"building": "",
+"effect": "favour down a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "down"
+}
+]
+},
+{
+"n": 106,
+"a": "gregarious",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "brewhouse",
+"building": "brewhouse",
+"effect": "our {brewhouse} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "brewhouse"
+}
+]
+},
+{
+"n": 107,
+"a": "quiet",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 108,
+"a": "quiet",
+"b": "stubborn",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "quarry",
+"building": "quarry",
+"effect": "our {quarry} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "quarry"
+}
+]
+},
+{
+"n": 109,
+"a": "quiet",
+"b": "fickle",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "leisure",
+"building": "",
+"effect": "the mercs' leisure goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+]
+},
+{
+"n": 110,
+"a": "quiet",
+"b": "zealous",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "S",
+"x": "",
+"building": "",
+"effect": "an old book that teaches one of our units a skill",
+"does": [
+{
+"t": "skill_item"
+}
+]
+},
+{
+"n": 111,
+"a": "quiet",
+"b": "cynical",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "pasture",
+"building": "pasture",
+"effect": "our {pasture} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "pasture"
+}
+]
+},
+{
+"n": 112,
+"a": "quiet",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "S",
+"x": "",
+"building": "",
+"effect": "an old book that teaches one of our units a skill",
+"does": [
+{
+"t": "skill_item"
+}
+]
+},
+{
+"n": 113,
+"a": "quiet",
+"b": "lustful",
+"ka": "merc",
+"kb": "merc",
+"side": "good",
+"code": "L",
+"x": "",
+"building": "",
+"effect": "{A} and {B} become lovers",
+"does": [
+{
+"t": "bond",
+"is": "lovers"
+}
+]
+},
+{
+"n": 114,
+"a": "quiet",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "cookhouse",
+"building": "cookhouse",
+"effect": "our {cookhouse} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "cookhouse"
+}
+]
+},
+{
+"n": 115,
+"a": "quiet",
+"b": "honest",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "woodshop",
+"building": "woodshop",
+"effect": "our {woodshop} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "woodshop"
+}
+]
+},
+{
+"n": 116,
+"a": "quiet",
+"b": "deceitful",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 117,
+"a": "quiet",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "herbalist",
+"building": "herbalist",
+"effect": "our {herbalist} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "herbalist"
+}
+]
+},
+{
+"n": 118,
+"a": "kind",
+"b": "zealous",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "food",
+"building": "",
+"effect": "the mercs' food goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+]
+},
+{
+"n": 119,
+"a": "kind",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "sewing room",
+"building": "sewing room",
+"effect": "our {sewing room} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "sewing room"
+}
+]
+},
+{
+"n": 120,
+"a": "kind",
+"b": "lustful",
+"ka": "merc",
+"kb": "merc",
+"side": "good",
+"code": "L",
+"x": "",
+"building": "",
+"effect": "{A} and {B} become lovers",
+"does": [
+{
+"t": "bond",
+"is": "lovers"
+}
+]
+},
+{
+"n": 121,
+"a": "kind",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 122,
+"a": "kind",
+"b": "honest",
+"ka": "merc",
+"kb": "any",
+"side": "good",
+"code": "F",
+"x": "",
+"building": "",
+"effect": "favour up a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "up"
+}
+]
+},
+{
+"n": 123,
+"a": "kind",
+"b": "lazy",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "food",
+"building": "",
+"effect": "the mercs' food goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+]
+},
+{
+"n": 124,
+"a": "cruel",
+"b": "stubborn",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "work yard",
+"building": "work yard",
+"effect": "our {work yard} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "work yard"
+}
+]
+},
+{
+"n": 125,
+"a": "cruel",
+"b": "fickle",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "smithy",
+"building": "smithy",
+"effect": "our {smithy} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "smithy"
+}
+]
+},
+{
+"n": 126,
+"a": "cruel",
+"b": "zealous",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "f",
+"x": "",
+"building": "",
+"effect": "favour down a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "down"
+}
+]
+},
+{
+"n": 127,
+"a": "cruel",
+"b": "cynical",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "drink",
+"building": "",
+"effect": "the mercs' drink goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+]
+},
+{
+"n": 128,
+"a": "cruel",
+"b": "chaste",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "Q",
+"x": "",
+"building": "",
+"effect": "this week's quest pays a little less",
+"does": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+]
+},
+{
+"n": 129,
+"a": "cruel",
+"b": "lustful",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 130,
+"a": "cruel",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 131,
+"a": "cruel",
+"b": "greedy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 132,
+"a": "cruel",
+"b": "honest",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "X",
+"x": "A",
+"building": "",
+"effect": "{A} gains XP",
+"does": [
+{
+"t": "xp",
+"who": "A"
+}
+]
+},
+{
+"n": 133,
+"a": "cruel",
+"b": "deceitful",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "Q",
+"x": "",
+"building": "",
+"effect": "this week's quest pays a little less",
+"does": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+]
+},
+{
+"n": 134,
+"a": "cruel",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "smithy",
+"building": "smithy",
+"effect": "our {smithy} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "smithy"
+}
+]
+},
+{
+"n": 135,
+"a": "cruel",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "hunter's hut",
+"building": "hunter's hut",
+"effect": "our {hunter's hut} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "hunter's hut"
+}
+]
+},
+{
+"n": 136,
+"a": "stubborn",
+"b": "zealous",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "Q",
+"x": "",
+"building": "",
+"effect": "this week's quest pays a little less",
+"does": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+]
+},
+{
+"n": 137,
+"a": "stubborn",
+"b": "cynical",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "woodshop",
+"building": "woodshop",
+"effect": "our {woodshop} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "woodshop"
+}
+]
+},
+{
+"n": 138,
+"a": "stubborn",
+"b": "chaste",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "hygiene",
+"building": "",
+"effect": "the mercs' hygiene goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+]
+},
+{
+"n": 139,
+"a": "stubborn",
+"b": "lustful",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 140,
+"a": "stubborn",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 141,
+"a": "stubborn",
+"b": "honest",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "f",
+"x": "",
+"building": "",
+"effect": "favour down a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "down"
+}
+]
+},
+{
+"n": 142,
+"a": "stubborn",
+"b": "deceitful",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 143,
+"a": "stubborn",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "pasture",
+"building": "pasture",
+"effect": "our {pasture} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "pasture"
+}
+]
+},
+{
+"n": 144,
+"a": "fickle",
+"b": "cynical",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "alchemy lab",
+"building": "alchemy lab",
+"effect": "our {alchemy lab} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "alchemy lab"
+}
+]
+},
+{
+"n": 145,
+"a": "fickle",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "sewing room",
+"building": "sewing room",
+"effect": "our {sewing room} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "sewing room"
+}
+]
+},
+{
+"n": 146,
+"a": "fickle",
+"b": "temperate",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "food",
+"building": "",
+"effect": "the mercs' food goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+]
+},
+{
+"n": 147,
+"a": "fickle",
+"b": "greedy",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 148,
+"a": "fickle",
+"b": "honest",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "clothing",
+"building": "",
+"effect": "the mercs' clothing goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "clothing",
+"is": "faster"
+}
+]
+},
+{
+"n": 149,
+"a": "fickle",
+"b": "deceitful",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "mage's study",
+"building": "mage's study",
+"effect": "our {mage's study} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "mage's study"
+}
+]
+},
+{
+"n": 150,
+"a": "fickle",
+"b": "lazy",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "leisure",
+"building": "",
+"effect": "the mercs' leisure goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+]
+},
+{
+"n": 151,
+"a": "zealous",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "P",
+"x": "",
+"building": "",
+"effect": "we get a healing potion",
+"does": [
+{
+"t": "potion"
+}
+]
+},
+{
+"n": 152,
+"a": "zealous",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "S",
+"x": "",
+"building": "",
+"effect": "an old book that teaches one of our units a skill",
+"does": [
+{
+"t": "skill_item"
+}
+]
+},
+{
+"n": 153,
+"a": "zealous",
+"b": "honest",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "herbalist",
+"building": "herbalist",
+"effect": "our {herbalist} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "herbalist"
+}
+]
+},
+{
+"n": 154,
+"a": "zealous",
+"b": "deceitful",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "Q",
+"x": "",
+"building": "",
+"effect": "this week's quest pays a little less",
+"does": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+]
+},
+{
+"n": 155,
+"a": "zealous",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "work yard",
+"building": "work yard",
+"effect": "our {work yard} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "work yard"
+}
+]
+},
+{
+"n": 156,
+"a": "cynical",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "S",
+"x": "",
+"building": "",
+"effect": "an old book that teaches one of our units a skill",
+"does": [
+{
+"t": "skill_item"
+}
+]
+},
+{
+"n": 157,
+"a": "cynical",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 158,
+"a": "cynical",
+"b": "greedy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 159,
+"a": "cynical",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "quarry",
+"building": "quarry",
+"effect": "our {quarry} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "quarry"
+}
+]
+},
+{
+"n": 160,
+"a": "chaste",
+"b": "chaste",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "farm",
+"building": "farm",
+"effect": "our {farm} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "farm"
+}
+]
+},
+{
+"n": 161,
+"a": "chaste",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 162,
+"a": "chaste",
+"b": "greedy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 163,
+"a": "chaste",
+"b": "honest",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "P",
+"x": "",
+"building": "",
+"effect": "we get a healing potion",
+"does": [
+{
+"t": "potion"
+}
+]
+},
+{
+"n": 164,
+"a": "chaste",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "cookhouse",
+"building": "cookhouse",
+"effect": "our {cookhouse} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "cookhouse"
+}
+]
+},
+{
+"n": 165,
+"a": "chaste",
+"b": "lazy",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "quarters",
+"building": "",
+"effect": "the mercs' quarters goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "faster"
+}
+]
+},
+{
+"n": 166,
+"a": "lustful",
+"b": "temperate",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "hygiene",
+"building": "",
+"effect": "the mercs' hygiene goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "hygiene",
+"is": "faster"
+}
+]
+},
+{
+"n": 167,
+"a": "lustful",
+"b": "greedy",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 168,
+"a": "lustful",
+"b": "lazy",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "drink",
+"building": "",
+"effect": "the mercs' drink goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "drink",
+"is": "faster"
+}
+]
+},
+{
+"n": 169,
+"a": "temperate",
+"b": "temperate",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 170,
+"a": "temperate",
+"b": "honest",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 171,
+"a": "temperate",
+"b": "deceitful",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "cookhouse",
+"building": "cookhouse",
+"effect": "our {cookhouse} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "cookhouse"
+}
+]
+},
+{
+"n": 172,
+"a": "temperate",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "brewhouse",
+"building": "brewhouse",
+"effect": "our {brewhouse} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "brewhouse"
+}
+]
+},
+{
+"n": 173,
+"a": "temperate",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "farm",
+"building": "farm",
+"effect": "our {farm} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "farm"
+}
+]
+},
+{
+"n": 174,
+"a": "greedy",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 175,
+"a": "honest",
+"b": "diligent",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "smithy",
+"building": "smithy",
+"effect": "our {smithy} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "smithy"
+}
+]
+},
+{
+"n": 176,
+"a": "honest",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "quarry",
+"building": "quarry",
+"effect": "our {quarry} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "quarry"
+}
+]
+},
+{
+"n": 177,
+"a": "deceitful",
+"b": "lazy",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "work yard",
+"building": "work yard",
+"effect": "our {work yard} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "work yard"
+}
+]
+},
+{
+"n": 178,
+"a": "brave",
+"b": "brave",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "X",
+"x": "A and B",
+"building": "",
+"effect": "{A} and {B} gain XP",
+"does": [
+{
+"t": "xp",
+"who": "A and B"
+}
+]
+},
+{
+"n": 179,
+"a": "brave",
+"b": "reckless",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 180,
+"a": "brave",
+"b": "kind",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "pasture",
+"building": "pasture",
+"effect": "our {pasture} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "pasture"
+}
+]
+},
+{
+"n": 181,
+"a": "brave",
+"b": "lazy",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "quarters",
+"building": "",
+"effect": "the mercs' quarters goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "quarters",
+"is": "faster"
+}
+]
+},
+{
+"n": 182,
+"a": "craven",
+"b": "wrathful",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "woodshop",
+"building": "woodshop",
+"effect": "our {woodshop} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "woodshop"
+}
+]
+},
+{
+"n": 183,
+"a": "craven",
+"b": "reckless",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 184,
+"a": "calm",
+"b": "fickle",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "smithy",
+"building": "smithy",
+"effect": "our {smithy} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "smithy"
+}
+]
+},
+{
+"n": 185,
+"a": "wrathful",
+"b": "patient",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "brewhouse",
+"building": "brewhouse",
+"effect": "our {brewhouse} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "brewhouse"
+}
+]
+},
+{
+"n": 186,
+"a": "wrathful",
+"b": "reckless",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "+",
+"x": "quarry",
+"building": "quarry",
+"effect": "our {quarry} makes more this week",
+"does": [
+{
+"t": "output",
+"by": "up",
+"is": "quarry"
+}
+]
+},
+{
+"n": 187,
+"a": "wrathful",
+"b": "cynical",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "food",
+"building": "",
+"effect": "the mercs' food goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+]
+},
+{
+"n": 188,
+"a": "wrathful",
+"b": "lustful",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 189,
+"a": "humble",
+"b": "kind",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "food",
+"building": "",
+"effect": "the mercs' food goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+]
+},
+{
+"n": 190,
+"a": "proud",
+"b": "reckless",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 191,
+"a": "patient",
+"b": "reckless",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "Q",
+"x": "",
+"building": "",
+"effect": "this week's quest pays a little less",
+"does": [
+{
+"t": "quest_pay",
+"by": "down"
+}
+]
+},
+{
+"n": 192,
+"a": "patient",
+"b": "quiet",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "leisure",
+"building": "",
+"effect": "the mercs' leisure goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+]
+},
+{
+"n": 193,
+"a": "patient",
+"b": "stubborn",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "leisure",
+"building": "",
+"effect": "the mercs' leisure goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "leisure",
+"is": "faster"
+}
+]
+},
+{
+"n": 194,
+"a": "patient",
+"b": "deceitful",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "scribe's room",
+"building": "scribe's room",
+"effect": "our {scribe's room} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "scribe's room"
+}
+]
+},
+{
+"n": 195,
+"a": "reckless",
+"b": "reckless",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 196,
+"a": "reckless",
+"b": "cynical",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+},
+{
+"n": 197,
+"a": "reckless",
+"b": "honest",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "X",
+"x": "B",
+"building": "",
+"effect": "{B} gains XP",
+"does": [
+{
+"t": "xp",
+"who": "B"
+}
+]
+},
+{
+"n": 198,
+"a": "gregarious",
+"b": "kind",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "food",
+"building": "",
+"effect": "the mercs' food goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "food",
+"is": "faster"
+}
+]
+},
+{
+"n": 199,
+"a": "gregarious",
+"b": "greedy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 200,
+"a": "gregarious",
+"b": "deceitful",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 201,
+"a": "kind",
+"b": "cruel",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "pasture",
+"building": "pasture",
+"effect": "our {pasture} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "pasture"
+}
+]
+},
+{
+"n": 202,
+"a": "kind",
+"b": "stubborn",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "farm",
+"building": "farm",
+"effect": "our {farm} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "farm"
+}
+]
+},
+{
+"n": 203,
+"a": "kind",
+"b": "diligent",
+"ka": "merc",
+"kb": "merc",
+"side": "bad",
+"code": "N",
+"x": "medicine",
+"building": "",
+"effect": "the mercs' medicine goods are used up faster this week",
+"does": [
+{
+"t": "need",
+"who": "mercs",
+"need": "medicine",
+"is": "faster"
+}
+]
+},
+{
+"n": 204,
+"a": "zealous",
+"b": "zealous",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "shrine",
+"building": "shrine",
+"effect": "our {shrine} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "shrine"
+}
+]
+},
+{
+"n": 205,
+"a": "cynical",
+"b": "lustful",
+"ka": "any",
+"kb": "any",
+"side": "bad",
+"code": "-",
+"x": "smithy",
+"building": "smithy",
+"effect": "our {smithy} makes less this week",
+"does": [
+{
+"t": "output",
+"by": "down",
+"is": "smithy"
+}
+]
+},
+{
+"n": 206,
+"a": "chaste",
+"b": "deceitful",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 207,
+"a": "greedy",
+"b": "greedy",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 208,
+"a": "greedy",
+"b": "honest",
+"ka": "any",
+"kb": "any",
+"side": "good",
+"code": "G",
+"x": "",
+"building": "",
+"effect": "we gain a little gold",
+"does": [
+{
+"t": "gold",
+"by": "up"
+}
+]
+},
+{
+"n": 209,
+"a": "honest",
+"b": "honest",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "f",
+"x": "",
+"building": "",
+"effect": "favour down a little with one faction",
+"does": [
+{
+"t": "favour",
+"f": "any",
+"by": "down"
+}
+]
+},
+{
+"n": 210,
+"a": "deceitful",
+"b": "deceitful",
+"ka": "merc",
+"kb": "any",
+"side": "bad",
+"code": "g",
+"x": "",
+"building": "",
+"effect": "we lose a little gold",
+"does": [
+{
+"t": "gold",
+"by": "down"
+}
+]
+}
+]

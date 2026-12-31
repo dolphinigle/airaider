@@ -1,0 +1,42 @@
+1 | {A} is brave (any) | {B} is calm (any) | good | we gain a little gold
+6 | {A} is brave (any) | {B} is quiet (any) | good | we get a healing potion
+11 | {A} is brave (merc) | {B} is cynical (any) | bad | we lose a little gold
+16 | {A} is brave (any) | {B} is honest (any) | good | {B} gains XP
+21 | {A} is craven (any) | {B} is quiet (any) | good | our {herbalist} makes more this week
+26 | {A} is craven (any) | {B} is cynical (any) | bad | our {quarry} makes less this week
+31 | {A} is craven (any) | {B} is lazy (any) | bad | our {pasture} makes less this week
+36 | {A} is calm (merc) | {B} is gregarious (merc) | bad | the mercs' drink goods are used up faster this week
+41 | {A} is calm (any) | {B} is zealous (any) | good | our {shrine} makes more this week
+46 | {A} is calm (any) | {B} is greedy (any) | good | we gain a little gold
+51 | {A} is wrathful (any) | {B} is fickle (any) | bad | our {cookhouse} makes less this week
+56 | {A} is wrathful (any) | {B} is diligent (any) | good | our {quarry} makes more this week
+61 | {A} is humble (any) | {B} is cruel (any) | bad | our {work yard} makes less this week
+66 | {A} is humble (any) | {B} is chaste (any) | good | our {cookhouse} makes more this week
+71 | {A} is humble (any) | {B} is lazy (any) | good | we gain a little gold
+76 | {A} is proud (merc) | {B} is chaste (merc) | bad | the mercs' hygiene goods are used up faster this week
+81 | {A} is patient (any) | {B} is cruel (any) | good | our {hunter's hut} makes more this week
+86 | {A} is patient (any) | {B} is temperate (any) | good | we get a healing potion
+91 | {A} is reckless (any) | {B} is cruel (any) | bad | our {hunter's hut} makes less this week
+96 | {A} is reckless (merc) | {B} is lustful (merc) | good | {A} and {B} become lovers
+101 | {A} is gregarious (any) | {B} is fickle (any) | bad | our {sewing room} makes less this week
+106 | {A} is gregarious (any) | {B} is lazy (any) | bad | our {brewhouse} makes less this week
+111 | {A} is quiet (any) | {B} is cynical (any) | bad | our {pasture} makes less this week
+116 | {A} is quiet (any) | {B} is deceitful (any) | good | we gain a little gold
+121 | {A} is kind (any) | {B} is temperate (any) | good | we gain a little gold
+126 | {A} is cruel (merc) | {B} is zealous (any) | bad | favour down a little with one faction
+131 | {A} is cruel (any) | {B} is greedy (any) | good | we gain a little gold
+136 | {A} is stubborn (merc) | {B} is zealous (any) | bad | this week's quest pays a little less
+141 | {A} is stubborn (merc) | {B} is honest (any) | bad | favour down a little with one faction
+146 | {A} is fickle (merc) | {B} is temperate (merc) | bad | the mercs' food goods are used up faster this week
+151 | {A} is zealous (any) | {B} is chaste (any) | good | we get a healing potion
+156 | {A} is cynical (any) | {B} is chaste (any) | good | an old book that teaches one of our units a skill
+161 | {A} is chaste (any) | {B} is temperate (any) | good | we gain a little gold
+166 | {A} is lustful (merc) | {B} is temperate (merc) | bad | the mercs' hygiene goods are used up faster this week
+171 | {A} is temperate (any) | {B} is deceitful (any) | bad | our {cookhouse} makes less this week
+176 | {A} is honest (any) | {B} is lazy (any) | bad | our {quarry} makes less this week
+181 | {A} is brave (merc) | {B} is lazy (merc) | bad | the mercs' quarters goods are used up faster this week
+186 | {A} is wrathful (any) | {B} is reckless (any) | good | our {quarry} makes more this week
+191 | {A} is patient (merc) | {B} is reckless (any) | bad | this week's quest pays a little less
+196 | {A} is reckless (merc) | {B} is cynical (any) | bad | we lose a little gold
+201 | {A} is kind (any) | {B} is cruel (any) | bad | our {pasture} makes less this week
+206 | {A} is chaste (any) | {B} is deceitful (any) | good | we gain a little gold

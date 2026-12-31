@@ -473,3 +473,11 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 
 - The 69 events of 4★ and 5★ that took one good now take a part of a whole need's goods or of a whole production building's, which then makes less. Plan `table/disasters.json`, stories `table/disasters-1.txt` and `-2.txt` (an id, then its four stories), put in by `disasters_in.py` from `finalize.py`; `python3 disasters_in.py check` looks at length and the building's name. Pictures and all but one title stay.
 - *Learned:* a building that makes less for two weeks needs its reason in the story (its people did the work, or it was damaged): the readers failed most stories where the mercs did the fighting and the mages were tired.
+
+## 31 December 2026: the small pair events (D-1103 point 4136)
+
+- 215 events of 1★ for the pairs of personalities that had none for two mercs at 1★ (182 had none at all, 33 only at 2★ or 3★): e7873 to e8087, 860 stories of two sentences, what the two do and then the effect. [any, any] wherever it can be. The effects were dealt first (`pairs_deal.py`), from those that 1★ has few of: gold, a building's output, a need used up faster.
+- Files: `table/pairs/BRIEF.md` (the writers' brief), `pilot.txt` (5, accepted), `deal.json`, `out-1..5.txt` (five writers), `read-*.txt`, `mend-*.txt`, `titles.txt` (what was mended, laid over in that order), `pairs_in.py` (`check`, `twins`, `put_in()` from `finalize.py`), `personality_pairs.py` (which pairs have none), `pairs_page.py`, `pairs10_page.py`.
+- Checks: fresh readers on all 840 flagged 22, on the 94 written again 5, all mended; compared with the whole list, 94 told what another tells and were written again. `finalize.py` against the list before: 215 new, nothing else changed.
+- *Learned:* five writers side by side with "gold" as the effect all find old coins in a hidden place; say in the brief that gold comes from something the two make, mend, tidy or sell.
+- **Pictures:** every card has `new`. Drawn, not filed yet: set `pairs` (q001-3 = e7873-3, q002-4 = e7874-4, q003-4 = e7875-4, q004-3 = e7876-3, q005-3 = e7877-3) and set `pairs10` (e7915-1, e8032-1, e7983-1, e8000-1, e8074-1, e7918-2, e7973-2, e7968-2, e7923-2, e7953-2), in `raw/gentle/pics/`. The other 845 wait with the rest.
