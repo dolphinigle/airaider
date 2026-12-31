@@ -6,7 +6,7 @@ The upright woodblock strip between a picture and its paper: one ornament a buil
 
 ![A sheet as it was drawn, and its six strips cut and coloured, tiers I to VI](../img/concept-art/paper/wood-carvings-sheet-and-strips.jpg)
 
-**What exists:** all 53 buildings: 50 in [E-0678](../../experiments/E-0678-the-inside-building-screens-in-the-paper-frame-the-tavern-fi/README.md) (`strips.py` says what each shows), the farm and smithy in E-0675, the Embassy in E-0673. All accepted (D-1103 point 2736: "the wood carvings look good"); saved in `docs/img/concept-art/building-strips/`, a file a building, its six colours side by side. A person's and a relic's strips are a set of their own: [art-on-paper.md](art-on-paper.md), "A list of people or relics". The general dialog has six of its own, in red, gold and blue: `docs/img/concept-art/dialog-strips/` (point 3104, E-0703). Everything below is *Claude's* working method, but for the rules with a point number.
+**What exists:** all 53 buildings: 50 in [E-0678](../../experiments/E-0678-the-inside-building-screens-in-the-paper-frame-the-tavern-fi/README.md) (`strips.py` says what each shows), the farm and smithy in E-0675, the Embassy in E-0673. All accepted (D-1103 point 2736: "the wood carvings look good"); saved in `docs/img/concept-art/building-strips/`, a file a building, its six colours side by side. A person's and a relic's strips are a set of their own: [art-on-paper.md](art-on-paper.md), "A list of people or relics". The general dialog has six of its own, in red, gold and blue: `docs/img/concept-art/dialog-strips/` (point 3104, E-0703). The popups have eleven, five of them accepted: `docs/img/concept-art/popup-strips/` ([popups.md](popups.md), E-0774). Everything below is *Claude's* working method, but for the rules with a point number.
 
 ## Rules
 
@@ -19,7 +19,7 @@ The upright woodblock strip between a picture and its paper: one ornament a buil
 Say it in one line: **one thing that winds, and one or two things it winds round.** "A grape vine winding round big foaming tankards."
 
 1. **The things** say what is done in the building, by outline alone: tankard, anchor, scissors, open book. Take what people use or make there, from E-0648 `tiers.txt`. If you must explain it, take another.
-2. **The winder** ties them into one ornament and belongs there too: sausages in the Mess Hall, thread for the Tailor, a burning fuse in the Arsenal, a clothes line in the Laundry.
+2. **The winder** ties them into one ornament and belongs there too: sausages in the Mess Hall, thread for the Tailor, a burning fuse in the Arsenal, a clothes line in the Laundry. *A plain ribbon, cord or cloud is the weak choice:* of the popups' eleven the designer found those with a winder of their own good (tool belt, garland, fog, spiked tail), and most with a plain one not (point 4130).
 3. **At most two kinds of thing.** A third makes all of them small. A thing big enough can stand without a winder: a round target in every bend, three iron bars with a padlock.
 4. **Not another building's.** Read the list in `strips.py` first. Two may share a winder (ivy, rope, chain), never the things. Nearest today: Tavern and Brewery, Embassy and Broker's Hall.
 5. **Not a person's or relic's sign alone:** laurel is a merc, a bare chain a thrall, bars with a knotted rope a captive, jewel, ring, goblet and key a relic.

@@ -17,8 +17,9 @@ for a, n in D.AT.items(): ic('Skills and attributes / ' + n, 'at-' + a.lower(), 
 SK = list(D.W.ATTR); assert len(SK) == 21, SK
 for s in SK: ic('Skills and attributes / ' + s, 'sk-' + slug(s), 160)
 for k, n in {'Company numbers / Work': 'work', 'Company numbers / HP': 'hp', 'Company numbers / Terror': 'terror', 'Company numbers / Morale': 'morale', 'Company numbers / Wages': 'wage', 'Company numbers / Gold': 'gold', 'Company numbers / Damage': 'damage', 'Company numbers / Critical hit': 'crit', 'Time / Weeks left': 'weeks', 'Bonds / Friends': 'friends', 'Bonds / Rivals': 'rivals', 'Bonds / Lovers': 'lovers', 'Bonds / Broke up': 'broke', 'What a unit is or does / Merc': 'merc', 'What a unit is or does / Thrall': 'thrall', 'What a unit is or does / Idle': 'idle', 'States of things and buildings / Locked': 'lock'}.items(): ic(k, n)
-CARV = ['trait', 'attribute', 'skill', 'injury', 'mood', 'fighting', 'enemy', 'item', 'decoration', 'faction', 'omen']
-for c in CARV: put('s-' + c, Image.open(f'raw/carvings/strips/{c}.webp').convert('RGB'), q=90)   # the eleven carvings of popups.md (carvings/)
+PICK = dict(trait='trait-b', attribute='attribute-b', injury='injury-a', mood='mood-b', fighting='fighting-a', faction='faction-b')   # two tries each, until the designer picks; shown in the popups: this one
+for c in ['skill', 'omen', 'decoration', 'item', 'enemy'] + [k + v for k in PICK for v in ('-a', '-b')]: put('s-' + c, Image.open(f'raw/carvings/strips/{c}.webp').convert('RGB'), q=90)   # the carvings of popups.md (carvings/)
+for k, v in PICK.items(): URL['s-' + k] = URL['s-' + v]
 # the example company: the Roster's 48 people (E-0715), v6's names for traits and peoples, their workplaces (a few moved, to show a building with its people)
 s = open(E('E-0715') + '/raw/page/data.js').read(); U = json.loads(s[s.index('{'):s.rindex('}') + 1])['U']; src = E('E-0715') + '/raw/page/i/'
 J = {'Watchtower': 'guard', 'Mage Tower': 'mage', 'Kitchen': 'cook', 'Infirmary': 'infirmary', 'Torture Chamber': 'torture', 'Brewery': 'brew', 'Tailor': 'sewing', 'Guild Hall': 'guild', "Hunter's Lodge": 'hunter', 'Shrine': 'shrine', 'Farm': 'farm', 'Library': 'library', 'Apothecary': 'herbs', 'Pasture': 'pasture', '': ''}
@@ -48,6 +49,46 @@ for x in json.load(open(R + 'v5/src/engine/data/ledger.json'))['buildings']:
         if 'teaches' in w['skill'] or k not in SKI: continue   # lessons, and the patients' beds
         b = ICO.get(x['name'].replace('’', "'")) or {"Broker's Hall": 'obey'}.get(x['name']); assert b and b in SKI[k]['b'], (x['name'], k, b); assert ('mercs only' in w['skill']) == (b in MERC), x['name']
 json.dump([dict(i=n, b=o['b'], wn=dict([(b, D.W.B[b][0]) for b in D.W.B] + [(b, MORE[b][0]) for b in MORE])[o['b']], work={v: k for k, v in ICO.items()}[o['b']], n=o['n']) for n, o in enumerate(O)], open('raw/work.json', 'w'), ensure_ascii=False)
+# the other kinds (more.py): pictures, faces of enemy kinds, who has it
+import more as M
+SP = '/mnt/work/airaider/airaider-sprites-v6/enemy/'; AS = '/mnt/work/airaider/assets/v6/decorations/'; CA = R + 'docs/img/concept-art/'
+def pic(k, px):
+    if k in URL or k[1:2] != ':': assert k in URL, k; return
+    a, n = k.split(':', 1)
+    if a == 'E': x, y, w, h = json.load(open(SP + n + '.json'))['poses']['idle']['box']; put(k, Image.open(SP + n + '.webp').crop((x, y, w if x + w > 1e9 else x + w, y + h)), 400)
+    elif a == 'V': put(k, Image.open(AS + n + '.webp').convert('RGBA'), 400)
+    else: ic(M.SHEET[a] + ' / ' + n, k, px)
+def face(kind):
+    for f in sorted(glob.glob(SP + slug(kind) + '-*-normal-a.json')):
+        q = json.load(open(f))['poses']['idle']; h = q['points'].get('head')
+        if not h: continue
+        x, y, w, t = q['box']; z = .2 * t; cx, cy = x + h[0] * w, y + h[1] * t; put('K:' + kind, Image.open(f[:-4] + 'webp').crop([round(v) for v in (max(x, cx - z), max(y, cy - z), min(x + w, cx + z), min(y + t, cy + z))]), 88); return
+    raise SystemExit('no face for ' + kind)
+XS = {}
+for n, x in M.X.items():
+    pic(x['img'], 224)
+    for _, rs in x.get('L', []) + x.get('R', []):
+        for r in rs: pic(r[0], 96)
+    k = x['s']
+    if k == 'criers': k = 's-criers'; put(k, Image.open(CA + 'dialog-strips/criers.webp').convert('RGB').crop((224, 0, 336, 330)))
+    elif k[:2] == 'B:': _, b, t = k.split(':'); put(k, Image.open(CA + f'building-strips/{b}.webp').convert('RGB').crop((112 * int(t) - 112, 0, 112 * int(t), Image.open(CA + f'building-strips/{b}.webp').height)))
+    else: k = 's-' + k
+    w = x.get('who'); T = lambda q: [i for i, p in enumerate(Q) if q(p)]
+    if w == 'inj': w = T(lambda p: any(y[0] == n for y in p['inj']))
+    elif w == 'mood': w = T(lambda p: any(y[1] == n for y in p['sp']))
+    elif w == 'atk': w = T(lambda p: p['atk']['name'] == n)
+    elif w == 'mod': w = T(lambda p: n in p['atk']['mods'])
+    elif w == 'type': w = T(lambda p: p['atk']['type'] == x['kinds'])
+    elif w == 'heal': w = T(lambda p: any(y[1] <= x['star'] for y in p['inj']))
+    elif w == 'tribe': w = [i for i, o in enumerate(O) if o['ra'] == 'Wolfkin']
+    elif isinstance(w, str) and w[:2] == 'b:': w = [i for i, o in enumerate(O) if o['b'] == w[2:]]
+    elif isinstance(w, str): w = [i for i, o in enumerate(O) if any(z[0] == w for z in o['sk'])]
+    d = {**x, 's': k, 'who': w}
+    if 'kinds' in x: d['K'] = [['Weak to it', M.WK[x['kinds']]], ['Resists it', M.RS[x['kinds']]]]; [face(q) for q in M.WK[x['kinds']] + M.RS[x['kinds']]]
+    XS[n] = d
+for x in XS.values():
+    for _, rs in x.get('L', []) + x.get('R', []):
+        for r in rs: assert not r[5] or r[5][0] != 'x' or r[5][2:] in XS, r
 # popups.md as the page's second view: the document is the source, the page only shows it
 import html
 def md(t):
@@ -67,7 +108,7 @@ def doc(s):
         i += 1
     return ''.join(o)
 DOC = doc(open(R + 'docs/design/popups.md').read())
-open(P + '/data.js', 'w').write('window.T=' + json.dumps(D.ALL, ensure_ascii=False, separators=(',', ':')) + ';window.KINDS=' + json.dumps(D.ORDER, ensure_ascii=False) + ';window.B=' + json.dumps({b: [n, int(b in BUILT), int(b in MERC)] for b, n in [(b, D.W.B[b][0]) for b in D.W.B] + [(b, MORE[b][0]) for b in MORE]}, ensure_ascii=False) + ';window.U=' + json.dumps(O, ensure_ascii=False) + ';window.S=' + json.dumps(SKI, ensure_ascii=False) + ';window.A=' + json.dumps(ATI, ensure_ascii=False) + ';window.DOC=' + json.dumps(DOC, ensure_ascii=False))
+open(P + '/data.js', 'w').write('window.T=' + json.dumps(D.ALL, ensure_ascii=False, separators=(',', ':')) + ';window.KINDS=' + json.dumps(D.ORDER, ensure_ascii=False) + ';window.B=' + json.dumps({b: [n, int(b in BUILT), int(b in MERC)] for b, n in [(b, D.W.B[b][0]) for b in D.W.B] + [(b, MORE[b][0]) for b in MORE]}, ensure_ascii=False) + ';window.U=' + json.dumps(O, ensure_ascii=False) + ';window.S=' + json.dumps(SKI, ensure_ascii=False) + ';window.A=' + json.dumps(ATI, ensure_ascii=False) + ';window.XX=' + json.dumps(XS, ensure_ascii=False) + ';window.XG=' + json.dumps(M.GROUP, ensure_ascii=False) + ';window.DOC=' + json.dumps(DOC, ensure_ascii=False))
 K = sorted(URL)
 for n in range(4): open(f'{P}/p{n}.js', 'w').write('window.URLS??={};Object.assign(URLS,' + json.dumps({k: URL[k] for k in K[n::4]}) + ')')
 q = E('E-0703') + '/raw/page'; shutil.copy(q + '/mw.woff2', P); shutil.copy(q + '/i/ground.webp', P + '/i/')
