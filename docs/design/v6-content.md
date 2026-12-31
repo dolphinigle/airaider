@@ -329,12 +329,17 @@ Words: "Raised Their Voice"; "A calm person passed an Intimidation check on a Ni
 ### A decoration
 
 ```json
-{"key": "standing-torch", "tab": "fire-and-warmth", "from": {"goal": "q1"}, "copies": "unlimited",
- "places": ["room", "wall"], "size": {"room": [130, 505], "wall": [130, 505]}, "foot": 50000,
+{"key": "standing-torch", "tab": "fire-and-warmth", "isUnlimited": true, "fitsWall": true, "heard": "ambience/torch"}
+```
+
+The row says what the rules and the chest need *(Claude's, 3.7)*. **How it is drawn stands apart, under the same key, and comes with its screen (7.5):**
+
+```json
+{"key": "standing-torch", "size": {"room": [130, 505], "wall": [130, 505]}, "foot": 50000,
  "marks": [{"kind": "flame", "x": 24240, "y": 14000, "w": 41400, "h": 22400, "color": "#ff8a26", "strength": 2}, …]}
 ```
 
-Decorations' marks stay in the row, since people wrote them. The old field `type` becomes `kind` with a name of `particles.json`.
+Its marks stay in that row, since people wrote them. The old field `type` becomes `kind` with a name of `particles.json`. Which goal or achievement gives it stands there, as an effect `Win` (6.1b).
 
 ## 4. How a row finds its files
 

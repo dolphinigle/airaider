@@ -63,18 +63,23 @@ public sealed class StandingTests
         game.Must(new RaiseTier(Farm));
         game.Must(new OpenPlace(At(0, 1)));
         game.Must(new MoveStair(0, Much(1.25)));
+        game.Must(new BuyUpgrade(new("farm/manure-cart")));
+        game.Must(new BuyTiles([new(Farm, 3)]));
+        game.Do(change => change.Win(new("standing-torch")));
+        game.Must(new PutUp(new("standing-torch"), new(At(3, 0), IsWall: true)));
         Reading before = game.Now;
         game.SaveAndLoad();
         Assert.NotSame(before, game.Now);
         Assert.Equal((before.OpenPlaces(), before.Buildings(), Much(1.25)), (game.Now.OpenPlaces(), game.Now.Buildings(), game.Now.StairFrom(0)));
-        Assert.Equal(Much(4), game.Now.PrestigeHeldBy(Farm));
+        Assert.Equal((before.UpgradesOf(Farm), 5, Much(13)), (game.Now.UpgradesOf(Farm), game.Now.Tiles(Farm), game.Now.PrestigeHeldBy(Farm)));
+        Assert.Equal(before.SpotsOf(new("standing-torch")), game.Now.SpotsOf(new("standing-torch")));
     }
 
     [Fact]
     public void TheButtonSaysWhatItCosts()
     {
-        Choice raise = Assert.Single(Started().Now.Choices(Dormitory));
+        Choice raise = Started().Now.Choices(Dormitory)[0];
         Assert.Equal((new RaiseTier(Dormitory), Much(21), "stock/short-of"), ((RaiseTier)raise.Command, raise.Cost.Pays[0].HowMuch, raise.Refused!.Why.Key));
-        Assert.Equal(Cost.Nothing, Assert.Single(Started().Now.Choices(Farm)).Cost); // not built: there is no next tier
+        Assert.Equal(Cost.Nothing, Started().Now.Choices(Farm)[0].Cost); // not built: there is no next tier
     }
 }

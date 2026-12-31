@@ -48,8 +48,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Fort | `Switch` | a toggle on or off |
 | Fort | `SetStep` | how strong a toggle runs |
 | Fort | `RaiseGoldLevel` | a gold level |
-| Fort | `BuyTile` | one more production tile |
-| Fort | `BuyTiles` | tiles for a list of buildings |
+| Fort | `BuyTiles` | one more production tile, or tiles for a list of buildings |
 | Fort | `BuyAuto` | the building may choose by itself |
 | Fort | `PutUp` | a decoration |
 | Fort | `TakeDown` | a decoration back to the chest |

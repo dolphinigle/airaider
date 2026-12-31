@@ -8,7 +8,7 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `units.py` | attributes, skills, wounds, peoples, traits, backgrounds, body types, archetypes, dispositions | v5's lists, `docs/design/` (archetypes-data.json, backgrounds.md, body-types.md), E-0710, E-0772 |
 | `making.py` | how new people turn out: odds of attributes, stars, traits, mods; how sure a promise is; how common an orientation | v5's lists, Units.md part 10 |
 | `attacks.py` | moves, mods, passives, kinds of damage, styles | v5's lists |
-| `fort.py` | buildings, upgrades | v5's lists, Fort.md part 9, names from E-0648 |
+| `fort.py` | buildings, upgrades, decorations, the fort's numbers | v5's lists, Fort.md part 9, names from E-0648, the assets' `decorations.json`, E-0758 |
 | `work.py` (after `fort.py`) | recipes | v5's lists, which hold the paper's numbers |
 | `items.py` | items, battle items | v5's lists, Items.md, names of upgrades from E-0648 |
 | `relics.py` (after `fort.py`, `units.py`) | effects, relics, their tags | Relics.md part 9, E-0660 `table.json` |

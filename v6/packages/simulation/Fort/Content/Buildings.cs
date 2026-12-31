@@ -37,7 +37,7 @@ public sealed record FromTier(int Tier, Seq<BonusRow> Bonuses);
 public sealed record BuildingKind(Key<BuildingKind> Key, int Order, BuildingGroup Group, [property: FromBalance] Cost Build, [property: FromBalance] Seq<Cost> Raise) : IRow<BuildingKind>, IWorded
 {
     /// <summary>Six are named and drawn. What the last two do is still to come.</summary>
-    public const int NamedTiers = 6;
+    public const int NamedTiers = 6, PlayedTiers = 4;
 
     public Stands Stands { get; init; }
     /// <summary>All of these must stand first; of a list in the list, any one.</summary>
@@ -50,8 +50,12 @@ public sealed record BuildingKind(Key<BuildingKind> Key, int Order, BuildingGrou
     public Seq<BonusRow> EachTier { get; init; } = [];
     public Seq<FromTier> FromTiers { get; init; } = [];
     public bool HasGoldLevels { get; init; }
+    /// <summary>What is made here is painted on tiles, and more of them can be bought.</summary>
+    public bool HasTiles { get; init; }
 
     public int HighestTier => Raise.Count + 1;
+    /// <summary>What makes goods keeps Prestige in use as it grows. Nothing else does.</summary>
+    public bool HoldsPrestige => Group is BuildingGroup.Gatherers or BuildingGroup.Workshops;
 
     public IEnumerable<string> Words =>
     [
