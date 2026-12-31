@@ -77,7 +77,7 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | Obedience Classroom | Captives, Trade | `SetMark`, `TrainFirst`; opens the captive list |
 | Prison | Captives, Units, Needs | opens the captive list |
 | Exercise Yard, Training Hall | Training, Captives, Units | opens teaching, with that lesson; nothing is stopped here (3716) |
-| War Room | Quests, Fort | `SetMix`, `Target`, `DoNotDrop` |
+| War Room | Quests, Fort | `SetMix`, `LookFor`, `DoNotLookFor` |
 | Recruit building, Captive Market building | Finds, Work | `SetWish`; workers |
 | Embassy | Factions, Work, Stock | `Paint` (a wagon to a faction); workers |
 | **A faction's page** in it: its home, one of its two envoys, a greeting, the step's name large, the week's change with its reasons, what the steps give | Factions (`Step`, `NextWeek`, `Greetings`, `Deals`, `Lanes`, `RelationOf`), Work, Stock | the same |
@@ -98,7 +98,7 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | Screen | Reads | Sends |
 |---|---|---|
 | **Quest board:** quests with the badge of what lies on them and how many weeks it still lasts, side quests, the map | Quests (`ConditionsNow`), Trade, Factions, Events (threats), Finds (loot), Fort, NewGame (home) | `PickQuest`, `ClearSquad` (Call back); `LetGoRequest` (reroll, 10 gold); opens |
-| **Squad** with the battle items over it | Quests (chance, injury, checks), Fight (`Match`), Units, Items, Relics, Relations, Needs; `If` | `Seat`, `BringBack`, `MoveInSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack` |
+| **Squad** with the battle items over it | Quests (chance, injury, checks), Fight (`Match`), Units, Items, Relics, Relations, Needs; `If` | `PutInSquad`, `TakeFromSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack` |
 | A side quest's drawer | Trade, Units, Captives, Stock, Relics | `Lend`, `KeepHome`, `HandOver`, `Keep`, `AimAt`, `Deliver`, `KeepGoods`, `LetGoRequest` |
 | Leaving: the envoy and a merc's answer, shout, march, on the map | Quests (`SquadLeft`), Units, Factions (the flag), Asks (the line) | `ClearSquad` (Call back, until End Week) |
 | **Mid-quest:** the banner of a condition, rooms, fight, an item breaks a mod, check, boss, somebody goes down, a check fails | the steps Week played: Quests, Fight's `Record` (with the force of each blow), Units (looks, voices), Asks | none: all is decided |

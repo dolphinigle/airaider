@@ -4,6 +4,7 @@ using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Needs;
+using Misfits.Quests;
 using Misfits.Relations;
 using Misfits.Relics;
 using Misfits.Stock;
@@ -52,6 +53,7 @@ internal static class Order
         // The next one
         Hidden(CalendarModule.WeekTurns),
         Hidden(WorkModule.EndDuties),
+        Hidden(QuestsModule.DealBoard),
         Hidden(FindsModule.NewcomersCome),
         Hidden(new("a week begins", change => change.Tell(new WeekBegan(change.Now.Week())))),
         Hidden(AsksModule.OldOnesClose),

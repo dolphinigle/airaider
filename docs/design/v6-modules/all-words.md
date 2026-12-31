@@ -99,16 +99,15 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Finds | `UndoTurnAway` | takes it back |
 | Finds | `SetWish` | what the notice asks for |
 | Quests | `PickQuest` | the quest of this week, or none |
-| Quests | `Seat` | somebody into a place of the squad |
-| Quests | `BringBack` | out of the squad |
-| Quests | `MoveInSquad` | to another place in it |
+| Quests | `PutInSquad` | somebody into a place of the squad; two of it change places |
+| Quests | `TakeFromSquad` | out of the squad |
 | Quests | `ClearSquad` | everybody out (also: Call back) |
 | Quests | `AutoSquad` | fills the empty places |
 | Quests | `Pack` | a battle item for somebody, also from another of the squad |
 | Quests | `Unpack` | takes it out |
 | Quests | `SetMix` | how hard next week's quests are |
-| Quests | `Target` | the kind of loot hunted for |
-| Quests | `DoNotDrop` | the kind not wanted |
+| Quests | `LookFor` | the kind of loot hunted for |
+| Quests | `DoNotLookFor` | the kind not wanted |
 | Trade | `BuyGoods` | a basket at the Market |
 | Trade | `BuyMissing` | what a cost lacks, then the thing itself |
 | Trade | `StockUp` | goods for the shut season |
@@ -254,12 +253,8 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Fight | `Crit` | 5% | Units (Sharp-eyed); Fight (Keen) |
 | Finds | `WorldLevel` | 1 | Prestige (tier) |
 | Quests | `BoardCards` | 3 | Fort (War Room, tier 2) |
-| Quests | `Reward` | the quest's budget | Quests (conditions); Events (this week's quest is harder) |
-| Quests | `QuestGold` | 100% | Quests (Charisma, conditions); Units (traits); Events |
+| Quests | `QuestGold` | 100% | Quests (Charisma, conditions); Units (traits); Events (pays more; harder for more) |
 | Quests | `FoeHp` | 100% | Quests (conditions); Events (this week's quest is harder) |
-| Quests | `StartHp` | 100% of max HP | Quests (Dread Fog) |
-| Quests | `CheckChance` | by level against the quest's | Quests (rope, Map) |
-| Quests | `HealAfterFight` | 15% of max HP | nobody today |
 | Quests | `LeadsSquad` | 0% | Relics (Squad leader) |
 | Factions | `DealOdds` | 1 of 4 a card, 1 of 9 a request, by favour | nobody today |
 | Trade | `RequestBonus` | by the week's level and the office's Effectiveness | nobody today |

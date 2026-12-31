@@ -21,7 +21,8 @@ public static class Stars
 
     internal static LootOdds OddsOf(this Reading reading, Key<Difficulty> difficulty) => reading.Def(new Key<LootOdds>(difficulty.Name));
 
-    internal static Amount OrdinaryWorkAt(this Reading reading, int level) => At(reading.The<FindNumbers>().OrdinaryWork, level);
+    /// <summary>What somebody of this level usually gets done in a week, in a building as good as it should be by then.</summary>
+    public static Amount OrdinaryWorkAt(this Reading reading, int level) => At(reading.The<FindNumbers>().OrdinaryWork, level);
 
     /// <summary>Of a list with one for each level. Past its end it stays as it is.</summary>
     internal static T At<T>(Seq<T> byLevel, int level) => byLevel[Math.Clamp(level, 1, byLevel.Count) - 1];

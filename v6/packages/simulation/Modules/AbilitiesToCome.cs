@@ -1,5 +1,4 @@
 using Misfits.Core;
-using Misfits.Fight;
 using Misfits.Fort;
 
 namespace Misfits.Modules;
@@ -15,14 +14,6 @@ internal enum Counted { Epithets, EnemiesBeaten, PlacesWon, CuriosMet, GoodsMade
 // Retirement
 /// <summary>How many of those who retired it keeps track of, at each tier.</summary>
 internal sealed record KeepsRetired(Seq<int> ByTier) : Ability;
-
-// Quests
-internal sealed record OpensBoard : Ability;
-internal sealed record OffersQuests(Key<Difficulty> Difficulty) : Ability;
-/// <summary>Kinds of reward the player wants come this many times as often.</summary>
-internal sealed record AimsReward(int Times) : Ability;
-/// <summary>One kind of reward the player doesn't want comes only this often.</summary>
-internal sealed record ShunsReward(Share Times) : Ability;
 
 // Trade
 /// <summary>Goods up to its own tier.</summary>

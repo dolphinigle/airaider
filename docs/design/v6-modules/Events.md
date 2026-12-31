@@ -70,7 +70,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | a building's output | Work's `OutputTimes`, whom = the building: any building where people work (a farm, the Embassy, the Inn ...). It multiplies what comes out after Effectiveness; it is never added to Effectiveness (D-1103 point 3985) | never below −100% or above +300% |
 | somebody's work | Work's `UnitWork`, whom = one, two, mercs, thralls, squad, guards, everybody | the same |
 | a need free, slower, faster | Needs' `Takes`, whom = mercs or thralls; free: Needs' `MeetFree` | not below 0 |
-| the pay of this week's quest; its foes stronger for more pay | Quests' `QuestGold`; `FoeHp` and `Reward`, whom = the quest the squad goes on, whichever it is | one week |
+| the pay of this week's quest; its foes stronger for more pay | Quests' `QuestGold`; `FoeHp` and `QuestGold`, whom = the quest the squad goes on, whichever it is | one week |
 
 ## 7. Worked out
 
@@ -155,7 +155,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `building_goods` 52 *(new, 4084, 4129)* | the same for every good made at one production building. The `output` row beside it in the same event has its own size, below | own `TakeGoodsOfBuilding`: Work's recipes say which goods, Stock's `TakeUpTo` takes |
 | `recruit` 166, `captive` 119, `relic` 80, `lootbox` 81 | one, unopened. 36 name the people: a sure lean. 18 name the faction it comes from | Finds `AddCovered` |
 | `skill_item` 71, `potion` 48 | one; 21 name the skill, else thrown | Items `GiveItem` |
-| `quest_pay` 158, `quest_harder` with `quest_pay` in the same row 8 | this week's quest, whichever the squad goes on | own `BonusForAWhile` on Quests' `QuestGold`; on `FoeHp` and `Reward` |
+| `quest_pay` 158, `quest_harder` with `quest_pay` in the same row 8 | this week's quest, whichever the squad goes on | own `BonusForAWhile` on Quests' `QuestGold`; on `FoeHp` and `QuestGold` (its loot is dealt by then) |
 | `quest_harder` without `quest_pay` 4 (Blood Moon: e6572, e6573, e7096, e7097), `quests_weary` 5 (Dread Fog) | all quests. **Same word in the list, another thing:** the import tells them apart by the `quest_pay` beside it, and stops at a fifth it doesn't know | Quests `BeginQuestCondition` |
 | `land_harder` 43, `land_pay` 42 | a land in danger, a land's good week. The row names a kind of land; the game picks one of the map's lands of that kind, never a city, all equally likely *(Claude's)*, and the text names it as `{land}` | the same |
 | `enemy_harder` 37, `enemy_pay` 37 | an enemy on the rise; a bounty on one enemy | the same |

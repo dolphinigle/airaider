@@ -10,7 +10,7 @@ namespace Misfits.Modules;
 internal sealed class NotBuiltYet : Module
 {
     private static readonly string[] Numbers =
-        ["QuestGold", "BoardCards", "EscapeGap",
+        ["QuestGold", "EscapeGap",
          "LeadsSquad"];
 
     public override void Add(Registry to)
@@ -20,11 +20,7 @@ internal sealed class NotBuiltYet : Module
         to.Says<GivesPrestige>();
         to.Says<EarnsPrestige>();
         to.Says<KeepsRetired>();
-        to.Says<OpensBoard>();
-        to.Says<OffersQuests>();
         to.Says<HelpsAtChecks>();
-        to.Says<AimsReward>();
-        to.Says<ShunsReward>();
         to.Says<SellsGoods>();
         to.Says<SellsInWinter>();
         to.Says<DealsRequests>();

@@ -270,7 +270,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 | **Obedience Classroom** | 4 | `screens/building-6-obedience-classroom` | captives in their order: how far, weeks, price, mark | `SetMark`, `TrainFirst`; opens captive list |
 | **Prison** | 4 | `screens/building-9-prison`, `screens/cells-1` to `screens/cells-3` | a cell a thrall with Terror; captives in their pens | opens captive list |
 | **Lessons:** Exercise Yard, Training Hall | 4 | `screens/building-12-training-pit`, `screens/building-16-training-hall` | how much faster; two lessons: pupil, what, teacher, weeks | toggles; opens teaching. *No `StopLesson` here (3716): section 6* |
-| **War Room** | 5 | `screens/building-14-war-room` | seven mixes, chosen or locked; Hunt for, Do not drop; the squad waiting | `SetMix`, `Target`, `DoNotDrop` |
+| **War Room** | 5 | `screens/building-14-war-room` | seven mixes, chosen or locked; Hunt for, Do not drop; the squad waiting | `SetMix`, `LookFor`, `DoNotLookFor` |
 | **Embassy** | 6 | `screens/building-13-embassy`, `screens/building-13-embassy-faction` | nine pennants: favour, change; one opened: step's name, how the change comes, what each step gives, greeting; the wagons. Its wars and alliances: section 6 | `Paint`, `BuyTile` |
 | **Arsenal** (Supply Room) | 5 | `screens/building-19-arsenal` | 22 battle items, there or locked | nothing (2970) |
 | **Market's building** | 6 | `screens/building-18-market` | its room, open or closed | opens Market |
@@ -299,7 +299,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Squad** · step 5 · `screens/quest-2-assignment`; `screens/quest-5-battle-items` · [Battle items and the squad screen](concept-art.md#battle-items-and-the-squad-screen-3-notes-for-the-v6-implementor)
 - **Reads:** the notice; one to three seats with merc, item, checks they would take; the two gauges (a slow answer, marked while the old one stands); everybody with why not; items by merc: useful here, in use, not enough goods.
-- **Sends:** `Seat`, `BringBack`, `MoveInSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack`; `BuyGoods` for what an item lacks, then `Pack`, in one press (4149). The green button "Send" is no command (section 6).
+- **Sends:** `PutInSquad`, `TakeFromSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack`; `BuyGoods` for what an item lacks, then `Pack`, in one press (4149). The green button "Send" is no command (section 6).
 - **Moves:** the needles swing to the new chance; mercs step onto the stage. **Full:** 50 in the picker, recycled.
 
 **A side quest's drawer** · step 6 · `screens/quest-6-side-quest` · [Filling a side quest](concept-art.md#filling-a-side-quest-1-notes-for-the-v6-implementor)
@@ -546,7 +546,7 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 | Arrow keys | the next person on a unit's page and in lists; the next picture in the Journal |
 | Space or a press in a scene | skips the step |
 
-**Asking before, undoing after.** A question comes only before what is lost for good (the list is at "The general dialog"). All else is taken back by the command beside it: `Stay`, `CallOff`, `BringBack`, `Keep`, `KeepHome`, `KeepGoods`, `UndoTurnAway`, `TakeOffJob`. There is no general undo.
+**Asking before, undoing after.** A question comes only before what is lost for good (the list is at "The general dialog"). All else is taken back by the command beside it: `Stay`, `CallOff`, `TakeFromSquad`, `Keep`, `KeepHome`, `KeepGoods`, `UndoTurnAway`, `TakeOffJob`. There is no general undo.
 
 **What is not in the state:** what is open, picked, held, filtered; the Market's basket; the pupil and teacher before Start; the item in hand; the sound just heard.
 

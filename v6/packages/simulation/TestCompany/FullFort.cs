@@ -7,6 +7,7 @@ using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Modules;
 using Misfits.Needs;
+using Misfits.Quests;
 using Misfits.Relics;
 using Misfits.Stock;
 using Misfits.Testing;
@@ -22,7 +23,7 @@ namespace Misfits.TestCompany;
 public static class FullFort
 {
     public const int Mercs = 21, Thralls = 42, Retired = 100, Gone = 2_000;
-    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, Unopened = 40, Waiting = 10, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000, Squad = 4;
+    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, Unopened = 40, Waiting = 10, Weeks = 4, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000, Squad = 4;
 
     private static readonly Lazy<TestGame> Model = new(() => Fill(new([.. GameModules.All(), new AllHandsModule()])));
     private static readonly Lazy<TestGame> OldModel = new(() => Age(Model.Value.Copy()));
@@ -43,6 +44,7 @@ public static class FullFort
         FillFortune(game);
         ThingsHappen(game);
         Stock(game, PlentyInStock);
+        FillTheBoard(game);
         return game;
     }
 
@@ -151,6 +153,29 @@ public static class FullFort
             foreach (Id<Unit> unit in workers.Take(Squad)) change.SetDuty(unit, new(DutyKind.OnQuest, change.Now.Week() + 2));
             change.SetDuty(workers[Squad], new(DutyKind.OnLoan, change.Now.Week()));
         });
+    }
+
+    /// <summary>All that can lie on the quests does, the board has the hardest there are, and a full squad with its battle items is ready.</summary>
+    private static void FillTheBoard(TestGame game)
+    {
+        game.Do(change =>
+        {
+            int last = change.Now.Week() + Weeks;
+            foreach (QuestCondition condition in change.Now.Defs<QuestCondition>())
+                change.Lay(condition.On switch
+                {
+                    LiesOn.Land => new(condition.Key, last) { Land = change.Now.Defs<Land>()[0].Key },
+                    LiesOn.Country => new(condition.Key, last) { Country = change.Now.Defs<Country>()[0].Key },
+                    LiesOn.Enemy => new(condition.Key, last) { Enemy = change.Now.Defs<Place>()[0].Enemy },
+                    _ => new(condition.Key, last),
+                });
+        });
+        game.Do(QuestsModule.DealBoard);
+        game.Must(new PickQuest(game.Now.Board()[^1].Id));
+        foreach (Id<Unit> unit in game.Now.Mercs().Skip(OnVacation))
+            if (game.Now.PlanNow().Squad.Count < game.Now.PlannedQuest()!.Size && game.Now.WhyAway(unit) is null && game.Now.WhyNotGo(unit) is null) game.Must(new PutInSquad(unit, game.Now.PlannedQuest()!.Size));
+        foreach (Goer goer in game.Now.PlanNow().Squad)
+            if (game.Now.OpenBattleItems().Select(item => new Pack(goer.Unit, item.Key)).FirstOrDefault(pack => game.Now.Refuse(pack) is null) is { } pack) game.Must(pack);
     }
 
     private static TestGame Age(TestGame game)

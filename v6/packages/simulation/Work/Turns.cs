@@ -39,6 +39,13 @@ public static class Turns
     /// <summary>With its reasons, and the toggles that could run now. A building that doesn't stand has none.</summary>
     public static Sum<Share> EffectivenessOf(this Reading reading, Key<BuildingKind> building) => reading.TurnOf(building)?.Effectiveness ?? new(Share.None, []);
 
+    /// <summary>How good a building where nobody works is, beside what it should be when the world is of this level.</summary>
+    public static Share AgainstExpected(this Reading reading, Key<BuildingKind> building, int level)
+    {
+        Seq<Share> expected = reading.The<WorkNumbers>().Expected;
+        return (Unrounded.Of(reading.EffectivenessOf(building).Total) / expected[Math.Clamp(level, 1, expected.Count) - 1]).ToShare();
+    }
+
     /// <summary>What it would be for so much work, whoever does it.</summary>
     internal static Sum<Share> EffectivenessFor(this Reading reading, Key<BuildingKind> building, Amount work) => With(reading, building, TogglesOn(reading, building, work, new(reading)));
 

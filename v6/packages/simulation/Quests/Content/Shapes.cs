@@ -1,0 +1,64 @@
+using Misfits.Core;
+using Misfits.Finds;
+using Misfits.Items;
+
+namespace Misfits.Quests;
+
+/// <summary>What a quest of a difficulty is like. It has the difficulty's key.</summary>
+/// <param name="Pays">So many times what the squad's work of a week is worth.</param>
+/// <param name="Gold">So much of it in gold. The rest is loot.</param>
+/// <param name="Size">So many go.</param>
+/// <param name="Fights">All as likely.</param>
+/// <param name="Checks">All as likely. The first guards the prize, the others are hazards.</param>
+/// <param name="Elites">Among the foes of a fight that isn't the last there is an elite so often.</param>
+/// <param name="Pack">The tiers of the battle items a squad is expected to take along.</param>
+/// <param name="Hazards">How big a hazard is: of all it does and takes.</param>
+/// <param name="Weeks">So long it stands.</param>
+public sealed record QuestShape(
+    Key<QuestShape> Key,
+    [property: FromBalance] Share Pays,
+    [property: FromBalance] Share Gold,
+    int Size,
+    Seq<int> Fights,
+    Seq<int> Checks,
+    Share Elites,
+    Seq<int> Pack,
+    AnyShare Hazards,
+    int Weeks) : IRow<QuestShape>
+{
+    /// <summary>Until the company is big enough. None: always the same.</summary>
+    public int? SizeAtFirst { get; init; }
+    public int LeastLevel { get; init; } = 1;
+    /// <summary>All its foes have one mod of each of these groups.</summary>
+    public Seq<Fight.FoeModGroup> Mods { get; init; } = [];
+    /// <summary>One of its hazards can end the quest.</summary>
+    public bool HasGates { get; init; }
+}
+
+/// <summary>How quests are dealt.</summary>
+/// <param name="Cards">On a board, before the War Room adds to it.</param>
+/// <param name="BigFrom">Once so much manpower was at work, the company is big enough for bigger easy quests.</param>
+/// <param name="PeoplesOften">A people of the map is the enemy so often beside any other.</param>
+/// <param name="Chance">The quest's own: its foes and what it pays are so much more or less.</param>
+/// <param name="PrizeMost">What is worth more than so much of the quest is no prize.</param>
+/// <param name="AlwaysPrizeFrom">But from here on it always is one.</param>
+/// <param name="PrizeGold">The prize where there is no loot.</param>
+/// <param name="Gates">So many hazards end the quest, where they can.</param>
+/// <param name="Wounds">And so many wound whoever fails.</param>
+/// <param name="AskedSkill">A skill the client leans to weighs so many times as much.</param>
+/// <param name="OddAsks">How often a check of an odd quest asks for the skill it needs.</param>
+/// <param name="CanBeWanted">What the player can tell the War Room to look for, or not to.</param>
+public sealed record QuestNumbers(
+    Key<QuestNumbers> Key,
+    Amount Cards,
+    Amount BigFrom,
+    Share PeoplesOften,
+    AnyShare Chance,
+    Share PrizeMost,
+    Key<Rarity> AlwaysPrizeFrom,
+    Share PrizeGold,
+    Share Gates,
+    Share Wounds,
+    int AskedSkill,
+    Share OddAsks,
+    Seq<Key<LootRow>> CanBeWanted) : IRow<QuestNumbers>;

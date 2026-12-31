@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 
 from big_words import write_big
-from rows import CONTENT, DESIGN, REPO, experiment, key, share, sound, stop, v5, without_empty, write_balance, write_rows, write_words
+from rows import CONTENT, DESIGN, REPO, experiment, hundredths, key, share, sound, stop, v5, without_empty, write_balance, write_rows, write_words
 
 read = lambda path: json.loads(Path(path).read_text())
 lines = lambda path: [json.loads(line) for line in Path(path).read_text().splitlines()]
@@ -51,6 +51,10 @@ def small_tables():
     write_words('quests/mixes.json', {key(name): {'name': name} for name, *_ in mixes})
 
 
+# v5 events/read.ts, questSky: the moon has to be seen.
+SKY = {'blood-moon': {'weather': 'clear', 'hour': 22}, 'dread-fog': {'weather': 'fog'}}
+
+
 def conditions():
     """Quests.md rule 7: a table of seven, with a row of text made from its numbers."""
     page = (DESIGN / 'v6-modules' / 'Quests.md').read_text()
@@ -64,7 +68,7 @@ def conditions():
         changes = {'foeHp': of(hp), 'startHp': of(start), 'reward': of(reward), 'gold': of(gold)}
         pays = 'favour' in reward
         one = key(re.sub('^An? ', '', name))
-        rows.append({'key': one, 'on': on[lies], 'hasSureCard': sure.startswith('yes'), 'paysFavour': pays})
+        rows.append({'key': one, 'on': on[lies], 'hasSureCard': sure.startswith('yes'), 'paysFavour': pays, **SKY.get(one, {})})
         numbers[one] = {field: share(percent / 100) for field, percent in changes.items()}
         says = [text.format(abs(changes[field])) for field, text in {'foeHp': 'Foes have {}% more HP', 'startHp': 'the squad starts with {}% less HP', 'reward': '{}% more reward', 'gold': '{}% more gold'}.items() if changes[field]]
         about = ', '.join(says + (['extra favour'] if pays else []))
@@ -72,6 +76,27 @@ def conditions():
     write_rows('quests/conditions.json', rows, expect=7)
     write_balance('quests/conditions', numbers)
     write_words('quests/conditions.json', words)
+
+
+def shapes():
+    """What a quest of each difficulty is like, and how quests are dealt (Quests.md rules 1 to 21)."""
+    quest, foes, loot = PARAMS['quest'], PARAMS['foes'], PARAMS['loot']
+    every = lambda pair: list(range(pair[0], pair[1] + 1))
+    elites = {'easy': 0, 'medium': foes['mediumElite'], 'hard': 1, 'nightmare': 1}
+    mods = {'hard': ['counter'], 'nightmare': ['counter', 'elite']}
+    rows, numbers = [], {}
+    for one, pays in quest['mult'].items():
+        middle, more = quest['hazardH'][one], quest['hazardRoll'] if quest['hazardH'][one] else 0
+        rows.append({'key': one, 'size': 2 if one == 'easy' else 3, 'sizeAtFirst': 1 if one == 'easy' else None, 'fights': every(foes['fights'][one]), 'checks': every(quest['checkCount'][one]), 'elites': share(elites[one]),
+                     'pack': quest['pack'][one], 'hazards': {'from': share(middle - more), 'until': share(middle + more)}, 'weeks': quest['nightmareWeeks'] if one == 'nightmare' else 1,
+                     'leastLevel': quest['nightmareMinLevel'] if one == 'nightmare' else None, 'mods': mods.get(one, []), 'hasGates': one in mods})
+        numbers[one] = {'pays': share(pays), 'gold': share(loot['questGold'][one])}
+    write_rows('quests/difficulties.json', rows, expect=4, may_be_empty=('pack',))
+    write_balance('quests/difficulties', numbers)
+    write_rows('quests/numbers.json', [{'key': 'quests', 'cards': hundredths(3), 'bigFrom': hundredths(quest['squadManpower']), 'peoplesOften': share(quest['factionFoeWeight']),
+                                        'chance': dict(zip(('from', 'until'), map(share, foes['questRoll']))), 'prizeMost': share(quest['prizeCap']), 'alwaysPrizeFrom': 'mythic', 'prizeGold': share(quest['prizeGold']),
+                                        'gates': share(quest['checkFailChance']), 'wounds': share(quest['woundShare']), 'askedSkill': PARAMS['factions']['leanWeight'], 'oddAsks': share(PARAMS['factionDeals']['weirdCheckLean']),
+                                        'canBeWanted': ['recruit', 'captive', 'relic', 'goods']}], expect=1)
 
 
 def the_map():
@@ -232,5 +257,5 @@ def curio_voices():
 
 
 if __name__ == '__main__':
-    for convert in (small_tables, conditions, the_map, places, curio_voices):
+    for convert in (small_tables, conditions, shapes, the_map, places, curio_voices):
         convert()

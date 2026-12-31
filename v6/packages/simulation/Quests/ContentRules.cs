@@ -17,7 +17,17 @@ internal static class ContentRules
         to.Check<LandKind>((reading, kind) => reading.Defs<Season>().Where(season => !kind.Weathers.ContainsKey(season.Key)).Select(season => $"it has no weather for {season.Key}."));
         to.Check<PlaceKind>((_, kind) => kind.Weathers.Count == 0 ? ["it has no weather."] : []);
         to.Check<Mix>((reading, mix) => mix.Cards.Any(card => reading.Def(card).Order > reading.Def(mix.OpenedBy).Order) ? ["it has a card that is harder than what opens it."] : []);
+        to.Check<QuestShape>(OfShape);
+        to.Check<Difficulty>((reading, difficulty) => reading.Find(new Key<QuestShape>(difficulty.Key.Name)) is null ? ["no row of quests/difficulties says what such a quest is like."] : []);
         to.Check<QuestCondition>((_, one) => one is { On: LiesOn.All, HasSureCard: true } ? ["it lies on every card, so it needs no sure one."] : one is { PaysFavour: true, On: not LiesOn.Country } ? ["favour is a country's."] : []);
+    }
+
+    private static IEnumerable<string> OfShape(Reading reading, QuestShape shape)
+    {
+        if (reading.Find(new Key<Difficulty>(shape.Key.Name)) is null) yield return "there is no difficulty of this name.";
+        if (shape.Fights.Count == 0 || shape.Checks.Count == 0 || shape.Fights.Min() < 1 || shape.Checks.Min() < 1) yield return "it needs at least a fight and a check.";
+        if (shape.Fights.Max() - 1 + shape.Checks.Max() > RoomsForCurios) yield return "a place hasn't so many rooms.";
+        if (shape.Weeks < 1) yield return "it stands at least a week.";
     }
 
     private static IEnumerable<string> OfPlace(Reading reading, Place place)

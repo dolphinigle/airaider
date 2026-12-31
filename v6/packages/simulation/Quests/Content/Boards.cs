@@ -27,6 +27,9 @@ public sealed record QuestCondition(Key<QuestCondition> Key, LiesOn On, [propert
 {
     /// <summary>There is always a card it lies on.</summary>
     public bool HasSureCard { get; init; }
+    /// <summary>Then the sky is so, and it is this hour. They are only seen.</summary>
+    public Key<Weather>? Weather { get; init; }
+    public int? Hour { get; init; }
     /// <summary>The faction of that country thanks for it besides.</summary>
     public bool PaysFavour { get; init; }
 }

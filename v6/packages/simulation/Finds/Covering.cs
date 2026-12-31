@@ -1,6 +1,8 @@
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Items;
 using Misfits.Relics;
+using Misfits.Stock;
 using Misfits.Units;
 
 namespace Misfits.Finds;
@@ -19,6 +21,16 @@ public static class Covering
 
     /// <summary>In gold.</summary>
     public static Amount ValueOf(this Reading reading, Find find) => find.Worth ?? reading.The<FindNumbers>().UnitWorths[find.Star.Place];
+
+    /// <summary>The same of anything that was pulled.</summary>
+    public static Amount WorthOf(this Reading reading, Loot loot) => loot switch
+    {
+        HoldingLoot gold when gold.What == Holdings.Gold => gold.HowMuch,
+        HoldingLoot goods => goods.HowMuch * reading.WorthInGold(new(goods.What.Name)).AsShare(),
+        ItemLoot item => reading.WorthOf(item.Item),
+        CoveredLoot covered => WorthOf(reading, covered.Find) ?? reading.The<FindNumbers>().UnitWorths[covered.Find.Star.Place],
+        _ => throw new ArgumentOutOfRangeException(nameof(loot)),
+    };
 
     /// <summary>The level of the world: that of what is found and fought.</summary>
     public static int WorldLevel(this Reading reading) => (int)Math.Max(1, reading.Raise(FindsModule.WorldLevel, Amount.Of(1)).Total.Hundredths / Amount.Of(1).Hundredths);

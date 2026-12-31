@@ -58,3 +58,18 @@ internal sealed record Edge(Seq<Unrounded> Squad, Unrounded Harm, Unrounded Last
         return lasted;
     }
 }
+
+public static class LastFight
+{
+    /// <summary>
+    /// What is so much of an ordinary fight is less of the last one, where an ordinary squad is at its end: as much as would hurt that squad the same.
+    /// </summary>
+    /// <param name="fights">Of the whole quest.</param>
+    public static Share InLastFight(this Reading reading, Share size, int squad, int fights)
+    {
+        Seq<Unrounded> left = reading.Get(Edge.All, (squad, squad, fights)).Squad;
+        Unrounded hurt = Unrounded.Of(size * reading.The<FoeNumbers>().Costs);
+        Seq<Unrounded> hurtMore = left.Select(hp => hp - hurt).Where(hp => hp > Unrounded.Dust).ToSeq();
+        return hurtMore.Count == 0 ? size : (Edge.Weight(left) / Edge.Weight(hurtMore) - Unrounded.One).ToShare();
+    }
+}

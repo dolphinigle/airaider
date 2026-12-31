@@ -6,6 +6,6 @@ How it was made, 1 January 2027: a copy of `v5/` in `/mnt/work/airaider/airaider
 
     V5=$copy $copy/node_modules/.bin/tsx dump.mts > lists.json
 
-`weeks.mts` lets that copy plan 240 weeks of goods; Work's tests compare ours with them. `fights.mts` lets it fight 600 fights and `foes.mts` make the foes of 600 more, for Fight's tests; `loot.mts` lets it pull loot 840,000 times, for Finds'.
+`weeks.mts` lets that copy plan 240 weeks of goods; Work's tests compare ours with them. `fights.mts` lets it fight 600 fights and `foes.mts` make the foes of 600 more, for Fight's tests; `loot.mts` lets it pull loot 840,000 times, for Finds'; `quests.mts` says what 80 quests are worth, for Quests'.
 
 The copy stays: later tasks of v6 let it play and compare week by week.

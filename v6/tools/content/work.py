@@ -32,6 +32,8 @@ def main():
         'least': hundredths(params['base']['wpBase']), 'eachLevel': hundredths(params['base']['wpPerLevel']), 'levelForTier': params['base']['tile']['gateByTier'],
         'toggles': [{'step': step, 'takes': share(net), 'gives': share(net * params['base']['toggleShown'])} for step, net in enumerate(params['base']['toggleNet'], 2)],
         'highestPriority': params['base']['tile']['autoPrioMax']}], expect=1)
+    # A building without people is better by its tiers alone.
+    write_balance('work/numbers', {'work': {'expected': [share(1 + more) for _, more in params['contracts']['stepTarget']]}})
 
 
 if __name__ == '__main__':

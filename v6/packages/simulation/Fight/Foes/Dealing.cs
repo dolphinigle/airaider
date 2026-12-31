@@ -7,7 +7,7 @@ namespace Misfits.Fight;
 public static class Dealing
 {
     /// <summary>For whoever writes names: the same number finds the same name among however many there are.</summary>
-    private const int ManyNames = 1_000_000;
+    public const int ManyNames = 1_000_000;
 
     private static readonly Derived<(Key<EnemyKind> Kind, Key<FoeClass> Class, Rank Rank), Seq<Enemy>> Drawn = new("enemies as drawn",
         (reading, of) => reading.Defs<Enemy>().Where(one => one.Kind == of.Kind && one.Class == of.Class && one.Rank == of.Rank).ToSeq());
