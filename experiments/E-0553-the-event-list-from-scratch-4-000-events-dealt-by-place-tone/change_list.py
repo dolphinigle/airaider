@@ -11,19 +11,20 @@ bad = out | th | no | set(CM) | set(TWO) | set(ASK); size = C(map(ev, ALL)); n =
 mix = re.compile(r'any mix|by the merc|by disposition|by the thrall|Two traits|Opposite|Personality|by people|by past|by body', re.I)
 src = lambda x: LIVE.get(x) or GONE[x]; isset = lambda x: not mix.search(src(x)['row'])  # a job at a building, a need, a switch, all the thralls, an epithet, news, family: a category event always stays (the designer: "only random ones get thronw out")
 key = lambda e: (e['row'], e.get('thing'), e.get('side')); rest = C(key(e) for e in LIVE.values() if e['id'] not in full | {x for x in most if not isset(x)})
+TWO_OUT = set('e0288 e0686 e0765 e1033 e1180 e1639 e1878 e2139 e2949 e3363 e3366 e3479 e3663 e4127 e4504'.split())  # two of four rejected, and the designer removes them (point 4068)
 KEEP3 = {'e0124', 'e0710', 'e2211', 'e2450', 'e4528'}  # the designer brings these back (point 4067)
 MOVE = {'e2450-4': 'e4703-4'}  # Chained to the Post joins Punished at Sunset: a cruel merc and a thrall, Terror up; One Spot on the Saddle is the other of the two
-drop, back = [x for x in sorted(most) if not isset(x) and x not in KEEP3], []; three = list(drop)  # three of four rejected, and in no set: the whole event goes (point 4063)
+drop, back = [x for x in sorted(most) if not isset(x) and x not in KEEP3], []; three = list(drop); drop += sorted(TWO_OUT)  # three of four rejected, and in no set: the whole event goes (point 4063)
 for x in sorted(full):
     e = src(x)
     if x in cme: back.append(x); continue  # the designer: rewritten
     if isset(x): back.append(x)
     else: drop.append(x)
-new = sorted(i for i in bad if ev(i) not in drop and i not in MOVE); lost = sorted(i for i in bad if ev(i) in drop); good = sorted(i for i in ALL if ev(i) in drop and i not in bad and i not in MOVE.values()); half = sorted(e for e in n if size[e] == 4 and n[e] == 2 and not isset(e)); P = '/mnt/work/airaider-events/pics/'; has = lambda i: os.path.exists(P + i + '.webp')
+new = sorted(i for i in bad if ev(i) not in drop and i not in MOVE); lost = sorted(i for i in bad if ev(i) in drop); good = sorted(i for i in ALL if ev(i) in drop and i not in bad and i not in MOVE.values()); half = sorted(e for e in n if size[e] == 4 and n[e] == 2 and not isset(e)); one = sorted(e for e in n if size[e] == 4 and n[e] == 1 and not isset(e)); assert TWO_OUT <= set(half); P = '/mnt/work/airaider-events/pics/'; has = lambda i: os.path.exists(P + i + '.webp')
 anyc = sorted(i for i in card if ev(i) in ANY and ev(i) not in drop and i not in bad)
 if __name__ == '__main__':
     print('stories bad', len(bad), {'out': len(out), 'thrall': len(th), 'rest': len(no), 'cruel vs merc': len(CM), 'two': 2}); print('new stories', len(new), 'in', len({ev(i) for i in new}), 'events'); print('lost for good', len(lost), 'in', len(drop), 'events'); print('sets back', [(b, src(b)['row'], src(b).get('thing')) for b in back if b not in cme])
     [print('  drop', x, src(x)['row'], '|', src(x).get('thing'), '|', src(x).get('needs'), '|', 'already gone' if x not in LIVE else '') for x in drop]
     print('pictures: of the new', sum(map(has, new)), 'of the lost', sum(map(has, lost)), 'never drawn', sum(not has(i) for i in bad)); [print('  ', k, len(v), 'pictures', sum(map(has, v))) for k, v in (('out', out), ('thrall', th), ('rest', no), ('cm', CM), ('two', TWO))]
     v = lambda i: ALL[i][1].get('who') or ''; print('anybody texts', len(anyc), 'pictures', sum(map(has, anyc))); print('by who', C('in new' for i in new)); nn = LIVE['n0062']; print('n0062', len(nn['cards']), sum(has(f"n0062-{c.get('v') or k}") for k, c in enumerate(nn['cards'], 1)), [i for i in out if ev(i) == 'n0062'])
-    print('good stories lost', len(good), 'pictures', sum(map(has, good))); json.dump({'new': new, 'lost': lost, 'good': good, 'three': three, 'half': half, 'drop': drop, 'back': back, 'anybody': anyc}, open('table/cruel/changes.json', 'w'), indent=0)
+    print('good stories lost', len(good), 'pictures', sum(map(has, good))); json.dump({'new': new, 'lost': lost, 'good': good, 'three': three, 'half': half, 'one': one, 'drop': drop, 'back': back, 'anybody': anyc}, open('table/cruel/changes.json', 'w'), indent=0)
