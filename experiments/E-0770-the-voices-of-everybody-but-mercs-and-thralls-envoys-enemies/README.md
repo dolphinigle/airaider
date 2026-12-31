@@ -41,4 +41,4 @@ Point 4082: list what is left of the voices, put it into the core document, show
 
 ## Next
 
-The envoys' clips when they are in: look at `raw/envoys.log` ("still at fault"), commit the assets, take B39 out of the list. Then this experiment is done.
+The texts and the plan are good (the designer, 31 December, on point 4123: "ok good"); the voices are unheard. When the clips are in: look at `raw/envoys.log` ("ENDED", "still at fault"); check that each voice is the right sex, as E-0751 `pitch.py` does (its `f0`, and `speaker` in `raw/envoys/state.json`); `envoys_ogg.py` must say 0 at fault; **send the designer a few to hear** (promised); commit the assets, take B39 out of the list. Then this experiment is done.
