@@ -81,7 +81,7 @@ public sealed class GuardsTests
 
     [Fact]
     public void AModuleThatHearsOfWhatStandsAboveIt() =>
-        Assert.Contains("No module below tells the fact Made", Assert.Throws<InvalidOperationException>(() => new Rules(new HearsUpwards())).Message);
+        Assert.Contains("No module below tells the fact Made", Assert.Throws<InvalidOperationException>(() => new Rules(ContentFiles.None, new HearsUpwards())).Message);
 
     [Fact]
     public void AnEstimateAskedForByTheGameItself()

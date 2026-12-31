@@ -18,6 +18,7 @@
 content/
   <module>/<kind>.json | .jsonl       the rows: fort/buildings.json, events/events.jsonl
   text/en/<module>/<kind>.json        the words of those rows
+  text/en/<module or screen>.json     the lines the code itself asks for
   text/en/<module>/<kind>/<key>.json  the words of a big kind, a file for each voice or group
   balance.json                        the numbers tools/balance writes
   scenarios/mercenary-company/        the first scenario: its own row, and rows that replace the base's
@@ -37,7 +38,7 @@ tools/content/                        the converters, their lists of old and new
 - In a row a reference is only the key: the field's type says of which kind (`Key<Good>`).
 
 **Words**
-- **A row holds no word the player reads.** Its text key is worked out: kind, key, field (`goods.bread.name`). So nobody writes a text key into a row, and a missing text is found by itself.
+- **A row holds no word the player reads.** Its text key is worked out: kind, key, field (`stock/goods/bread/name`: the way to it, as everywhere). So nobody writes a text key into a row, and a missing text is found by itself.
 - What only the makers or the AI read stays in the row, in the field **`about`** (a good's concept, an epithet's "what is also true"). It is never shown and never translated.
 - **What goes into a text** is written `{A}`, `{B}`, `{f}`, `{g}`, `{nickname}`, `{land}`, `{building:kitchen}` (its name at its tier). A text for a man and one for a woman are two texts, never a pronoun put in.
 - The made-up long language is made by the check from `text/en`, never by hand.
@@ -398,7 +399,9 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 
 ## 6. The check before every build
 
-It runs on the result of all layers, in seconds, and names file, line and row. **Red stops the build.**
+It runs on the result of all layers, in seconds, and names file, line and row. **Red stops the build.** It is part of `v6/check.sh` (the program `v6/tools/content/Check`).
+
+**What stands since 2.5** *(1 January 2027)*: Form, Keys, References and Words, for every kind there is or will be. **What only a module can know it asks for itself,** with `Check<T>` in its `Module.cs` (nobody can make that good; two conditions that exclude each other): so *Can it happen?*, *Is it whole?*, *Effects*, "he" and "she", and who of a cast isn't mentioned come with their modules. *Files* comes with the first rows that have pictures (2.12), the long language with 2.8, `keys.lock` is written by the first released build.
 
 | | Looks for |
 |---|---|

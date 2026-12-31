@@ -51,9 +51,19 @@ public sealed class Reading
     }
 
     /// <summary>A row of content. It never changes while the game runs, so it isn't noted.</summary>
-    public TDef Def<TDef>(Key<TDef> key) where TDef : class => _rules.Content<TDef>()[key];
+    public TDef Def<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => _rules.Content<TDef>().Row(key);
 
-    public ImmutableSortedDictionary<Key<TDef>, TDef> Defs<TDef>() where TDef : class => _rules.Content<TDef>();
+    /// <summary>All rows of a kind, by their key.</summary>
+    public Seq<TDef> Defs<TDef>() where TDef : class, IRow<TDef> => _rules.Content<TDef>().Rows;
+
+    /// <summary>The name of a row in the player's language, ready to go into a text.</summary>
+    public Line NameOf<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => Line.Of($"{_rules.Content<TDef>().Path}/{key}/name");
+
+    /// <summary>What {kind:key} in a text stands for.</summary>
+    public Said Named(string kind, string key) => (_rules.All.NamerOf(kind) ?? throw new InvalidOperationException($"No module says what a {kind} is called."))(this, key);
+
+    /// <summary>The same thing said in words, numbers or another text.</summary>
+    public Said Plainly(Said said) => _rules.All.SayerOf(said.GetType())(this, said);
 
     public TValue Get<TValue>(Derived<TheGame, TValue> what) => Get(what, default);
 

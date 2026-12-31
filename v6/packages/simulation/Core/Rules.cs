@@ -9,7 +9,8 @@ public sealed class Rules
     private readonly Registry _all = new();
     private readonly ImmutableArray<Part> _parts;
 
-    public Rules(params IEnumerable<Module> modules)
+    /// <exception cref="FaultyContent">The content can't be read. The check before each build finds this and more.</exception>
+    public Rules(ContentFiles content, params IEnumerable<Module> modules)
     {
         // Sorted tables and lists go by this order. In a computer's own language it would be another one there.
         if (Comparer<string>.Default.Compare("B", "a") >= 0 || Comparer<string>.Default.Compare("a-b", "ab") >= 0)
@@ -17,6 +18,8 @@ public sealed class Rules
         foreach (Module module in modules) module.Add(_all);
         _parts = _all.Parts;
         Form = Core.Form.For(_all);
+        List<Fault> faults = ContentCheck.Load(_all, content, Form);
+        if (faults.Count > 0) throw new FaultyContent(faults.ToSeq());
     }
 
     internal Registry All => _all;
@@ -65,8 +68,7 @@ public sealed class Rules
     internal IEnumerable<Command> Offers<TSubject>(Reading reading, TSubject subject) where TSubject : notnull =>
         _all.OffersFor(typeof(TSubject)).SelectMany(offer => offer(reading, subject));
 
-    internal ImmutableSortedDictionary<Key<TDef>, TDef> Content<TDef>() where TDef : class =>
-        (ImmutableSortedDictionary<Key<TDef>, TDef>)_all.ContentOf(typeof(TDef));
+    internal ContentKind<TDef> Content<TDef>() where TDef : class, IRow<TDef> => (ContentKind<TDef>)_all.ContentOf(typeof(TDef));
 
     internal void MustKnow(Fact fact)
     {

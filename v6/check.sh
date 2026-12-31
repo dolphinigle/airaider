@@ -4,15 +4,19 @@
 #   v6/check.sh quick    without the deliberate faults (they only change with the build's own files)
 set -euo pipefail
 cd "$(dirname "$0")"; . tools/env.sh
-exec 9> /tmp/airaider-heavy.lock; flock 9 # one heavy thing at a time on this PC
+# The whole check waits its turn among all heavy things on this PC; the quick one is light, and only never runs twice in one folder.
+mkdir -p .build
+[ "${1:-}" = quick ] && lock=.build/check.lock || lock=/tmp/airaider-heavy.lock
+exec 9> "$lock"; flock 9
 out=$(mktemp -d); trap 'rm -rf "$out"' EXIT
-dotnet build Misfits.sln -v q -clp:NoSummary 9>&-
+dotnet build Misfits.sln -v q -clp:NoSummary -m:2 9>&-
 
 jobs=()
 beside() { local name=$1; shift; ("$@" > "$out/$name" 2>&1 9>&-) & jobs+=("$!:$name"); }
 for tests in $(find packages tools -name '*.Tests.csproj' -exec basename {} .csproj \; | sort); do
   beside "$tests" dotnet ".build/bin/$tests/debug/Misfits.$tests.dll" -noLogo
 done
+beside "the content" dotnet .build/bin/Check/debug/Misfits.Check.dll .
 [ "${1:-}" = quick ] || beside "what must be refused" tools/check/refusals.sh
 
 red=0

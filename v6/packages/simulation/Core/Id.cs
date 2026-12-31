@@ -8,8 +8,15 @@ public readonly record struct Id<T>(int Number) : IComparable<Id<T>>
 }
 
 /// <summary>Points at one row of content: a good, a trait, a building.</summary>
-public readonly record struct Key<T>(string Name) : IComparable<Key<T>>
+public readonly record struct Key<T>(string Name) : IComparable<Key<T>>, IKey
 {
+    Type IKey.Of => typeof(T);
     public int CompareTo(Key<T> other) => string.CompareOrdinal(Name, other.Name);
     public override string ToString() => Name;
+}
+
+internal interface IKey
+{
+    string Name { get; }
+    Type Of { get; }
 }

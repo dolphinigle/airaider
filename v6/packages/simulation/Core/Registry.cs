@@ -12,13 +12,17 @@ public sealed class Registry
     private readonly Dictionary<Type, CommandOf> _commands = [];
     private readonly Dictionary<Type, List<Action<Change, Fact>>> _hearers = [];
     private readonly Dictionary<Type, List<Func<Reading, object, IEnumerable<Command>>>> _offers = [];
-    private readonly Dictionary<Type, object> _content = [];
+    private readonly Dictionary<Type, ContentKind> _content = [];
+    private readonly SortedDictionary<string, ContentKind> _files = new(StringComparer.Ordinal);
+    private readonly Dictionary<Type, List<Func<Reading, object, IEnumerable<string>>>> _checks = [];
     private readonly Dictionary<string, Type> _kinds = [];
     private readonly Dictionary<string, Stat> _stats = [];
     private readonly Dictionary<Type, Func<Reading, Condition, Cast, bool>> _conditions = [];
     private readonly Dictionary<Type, Action<Change, Effect, Cast, Line>> _effects = [];
     private readonly Dictionary<Type, Func<Reading, IEnumerable<object>>> _candidates = [];
     private readonly List<IRole> _roles = [];
+    private readonly Dictionary<Type, Func<Reading, Said, Said>> _said = [];
+    private readonly Dictionary<string, (Type Def, Func<Reading, string, Said> Name)> _named = [];
 
     internal Registry()
     {
@@ -86,7 +90,16 @@ public sealed class Registry
 
     public void Whom<T>() where T : Whom => Kind(typeof(T));
 
-    public void Said<T>() where T : Said => Kind(typeof(T));
+    /// <summary>A kind of thing said in a text, and how to say it more plainly: a person by the name they have now.</summary>
+    public void Said<T>(Func<Reading, T, Said> plainly) where T : Said
+    {
+        Kind(typeof(T));
+        _said.Add(typeof(T), (reading, said) => plainly(reading, (T)said));
+    }
+
+    /// <summary>Lets a text name a row of content, as {building:kitchen}: whatever it is called at this moment.</summary>
+    public void Named<TDef>(string kind, Func<Reading, Key<TDef>, Said> name) where TDef : class, IRow<TDef> =>
+        _named.Add(kind, (typeof(TDef), (reading, key) => name(reading, new(key))));
 
     public void Condition<T>(Func<Reading, T, Cast, bool> holds) where T : Condition
     {
@@ -107,16 +120,30 @@ public sealed class Registry
         _effects.Add(typeof(T), (change, effect, cast, why) => run(change, (T)effect, cast, why));
     }
 
-    public void Content<TDef>(ImmutableSortedDictionary<Key<TDef>, TDef> rows) where TDef : class => _content.Add(typeof(TDef), rows);
+    /// <summary>A kind of content and its file, without the ending: "fort/buildings".</summary>
+    public void Content<TDef>(string path) where TDef : class, IRow<TDef>
+    {
+        ContentKind<TDef> kind = new(path);
+        if (!_files.TryAdd(path, kind)) throw new InvalidOperationException($"Two kinds of content lie in {path}.");
+        _content.Add(typeof(TDef), kind);
+    }
+
+    /// <summary>What can be wrong with a value or a row of content that its form can't say. It runs before each build, not in the game.</summary>
+    public void Check<T>(Func<Reading, T, IEnumerable<string>> faults) where T : notnull => ListFor(_checks, typeof(T)).Add((reading, value) => faults(reading, (T)value));
 
     internal CommandOf CommandNamed(Type type) => Added(_commands, type, "the command");
     internal IReadOnlyList<Action<Change, Fact>> HearersOf(Type fact) => _hearers.GetValueOrDefault(fact) ?? [];
     internal IReadOnlyList<Func<Reading, object, IEnumerable<Command>>> OffersFor(Type subject) => _offers.GetValueOrDefault(subject) ?? [];
-    internal object ContentOf(Type def) => Added(_content, def, "the content");
+    internal ContentKind ContentOf(Type def) => Added(_content, def, "the content");
+    internal IEnumerable<ContentKind> AllContent => _files.Values;
+    internal IReadOnlyList<Func<Reading, object, IEnumerable<string>>> ChecksOf(Type type) => _checks.GetValueOrDefault(type) ?? [];
     internal Func<Reading, Condition, Cast, bool> CheckOf(Type condition) => Added(_conditions, condition, "the condition");
     internal Action<Change, Effect, Cast, Line> DoerOf(Type effect) => Added(_effects, effect, "the effect");
     internal Func<Reading, IEnumerable<object>> CandidatesFor(Type kind) => Added(_candidates, kind, "who could stand for");
     internal IRole? RoleNamed(Type kind, string name) => _roles.FirstOrDefault(role => role.Of == kind && role.Name == name);
+    internal Func<Reading, Said, Said> SayerOf(Type said) => Added(_said, said, "how to say");
+    internal Func<Reading, string, Said>? NamerOf(string kind) => _named.TryGetValue(kind, out var named) ? named.Name : null;
+    internal bool IsNamed(string kind, string key) => _named.TryGetValue(kind, out var named) && ContentOf(named.Def).Has(key);
     internal Stat? StatNamed(string name) => _stats.GetValueOrDefault(name);
     internal Type? KindNamed(string name) => _kinds.GetValueOrDefault(name);
     internal bool Knows(Type kind) => _kinds.GetValueOrDefault(kind.Name) == kind;

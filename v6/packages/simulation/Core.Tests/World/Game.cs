@@ -7,11 +7,19 @@ internal sealed class Game
     public static readonly Id<Unit> Ann = new(3), Ben = new(4), Cid = new(5);
     public static readonly Key<BuildingDef> KitchenDef = new("kitchen");
 
+    public static readonly ContentFiles Content = Files(("fort/buildings.json", """
+        [
+          {"key": "kitchen", "skill": "cooking", "seats": 2, "makes": "bread"},
+          {"key": "smithy", "skill": "smithing", "seats": 1, "makes": "nails"}
+        ]
+        """));
+
+    public static ContentFiles Files(params (string Path, string Text)[] files) =>
+        ContentFiles.None with { Base = files.ToDictionary(file => file.Path, file => (ReadOnlyMemory<byte>)System.Text.Encoding.UTF8.GetBytes(file.Text)) };
+
     public Game(params IEnumerable<Module> more)
     {
-        Rules = new([
-            new UnitsModule(), new FortModule([("kitchen", new("cooking", 2, "bread")), ("smithy", new("smithing", 1, "nails"))]), new WorkModule(), new WeekModule(),
-            .. more]);
+        Rules = new(Content, [new UnitsModule(), new FortModule(), new WorkModule(), new WeekModule(), .. more]);
         Reading = Rules.Read(Rules.Start(7));
         Must(new EarnGold(2 * FortModule.Price));
         Must(new Build(KitchenDef));

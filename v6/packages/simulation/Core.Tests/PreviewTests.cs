@@ -27,7 +27,7 @@ public sealed class PreviewTests
 
     [Fact]
     public void APreviewOfWhatCannotBeDoneSaysWhy() =>
-        Assert.Equal("work.no-skill", _game.Reading.If(new GiveJob(Game.Ann, Game.Smithy), _ => 1).Refused?.Why.Key);
+        Assert.Equal("work/no-skill", _game.Reading.If(new GiveJob(Game.Ann, Game.Smithy), _ => 1).Refused?.Why.Key);
 
     [Fact]
     public void APreviewInsideAValueIsNotMistakenForTheRealNumber()

@@ -1,0 +1,100 @@
+using System.Buffers;
+using System.Reflection;
+using System.Text;
+using System.Text.Json;
+
+namespace Misfits.Core;
+
+/// <summary>Where a row stands: for whoever has to mend it.</summary>
+internal readonly record struct Place(string File, int Line);
+
+/// <summary>All rows of one kind of content, and the file they come from.</summary>
+internal abstract class ContentKind(string path)
+{
+    /// <summary>Without the ending: "fort/buildings".</summary>
+    public string Path => path;
+    public abstract Type Def { get; }
+    public abstract IEnumerable<(string Key, object Row, Place Place)> All { get; }
+    /// <summary>Also a row that is there but faulty: one mistake is reported once, not again by all who point at it.</summary>
+    public abstract bool Has(string key);
+    public abstract void Load(ContentFiles files, Balance balance, JsonSerializerOptions form, List<Fault> faults);
+}
+
+internal sealed class ContentKind<TDef>(string path) : ContentKind(path) where TDef : class, IRow<TDef>
+{
+    private const string KeyField = "key", WorthField = "worth";
+    private static readonly PropertyInfo[] FromBalance = [.. typeof(TDef).GetProperties().Where(field => field.IsDefined(typeof(FromBalanceAttribute)))];
+    private readonly Dictionary<Key<TDef>, TDef> _byKey = [];
+    private readonly SortedDictionary<Key<TDef>, Place> _places = [];
+    private readonly HashSet<string> _named = [];
+
+    public Seq<TDef> Rows { get; private set; } = [];
+    public override Type Def => typeof(TDef);
+    public override IEnumerable<(string Key, object Row, Place Place)> All => _places.Select(one => (one.Key.Name, (object)_byKey[one.Key], one.Value));
+    public override bool Has(string key) => _named.Contains(key);
+    public TDef Row(Key<TDef> key) => _byKey.GetValueOrDefault(key) ?? throw new InvalidOperationException($"There is no {Path}/{key}.");
+
+    public override void Load(ContentFiles files, Balance balance, JsonSerializerOptions form, List<Fault> faults)
+    {
+        foreach (var layer in new[] { files.Base, files.Scenario })
+        {
+            HashSet<Key<TDef>> here = [];
+            foreach (string file in new[] { $"{Path}.json", $"{Path}.jsonl" })
+                if (layer.TryGetValue(file, out ReadOnlyMemory<byte> text))
+                    foreach (RawRow raw in RawRow.In(file, text, faults)) Add(raw, here, layer == files.Scenario, balance, form, faults);
+        }
+        if (!files.Base.ContainsKey($"{Path}.json") && !files.Base.ContainsKey($"{Path}.jsonl")) faults.Add(new($"{Path}.json", 0, "", "This file is missing."));
+        Rows = _places.Keys.Select(key => _byKey[key]).ToSeq();
+    }
+
+    private void Add(RawRow raw, HashSet<Key<TDef>> here, bool isScenario, Balance balance, JsonSerializerOptions form, List<Fault> faults)
+    {
+        string key = "";
+        try
+        {
+            using JsonDocument read = JsonDocument.Parse(raw.Text);
+            if (read.RootElement.ValueKind != JsonValueKind.Object) throw new JsonException("A row is written in braces.");
+            key = read.RootElement.TryGetProperty(KeyField, out JsonElement named) && named.ValueKind == JsonValueKind.String ? named.GetString()! : throw new JsonException("A row needs a \"key\".");
+            _named.Add(key);
+            if (!KeyName.IsRight(key)) throw new JsonException("A key is small letters, digits and single dashes, in parts with a stroke between them.");
+            foreach (PropertyInfo field in FromBalance)
+                if (read.RootElement.TryGetProperty(NameOf(field), out _)) throw new JsonException($"'{NameOf(field)}' is a number of balance: it belongs in {ContentFiles.Balance}.");
+            if (!here.Add(new(key))) throw new JsonException("This key stands twice.");
+
+            // A scenario's new row states no number of balance: it says whose it has.
+            string worth = isScenario && read.RootElement.TryGetProperty(WorthField, out JsonElement as_) ? as_.GetString()! : key;
+            ReadOnlyMemory<byte> text = worth == key ? raw.Text : Without(read.RootElement, WorthField);
+            TDef row = JsonSerializer.Deserialize<TDef>(WithBalance(text, balance.Take($"{Path}/{worth}", FromBalance.Select(NameOf))).Span, form)!;
+            _byKey[row.Key] = row;
+            _places[row.Key] = new(raw.File, raw.Line);
+        }
+        catch (JsonException fault)
+        {
+            faults.Add(new(raw.File, raw.Line + Math.Min((int)(fault.LineNumber ?? 0), raw.Text.Span.Count((byte)'\n')), key, RawRow.Said(fault)));
+        }
+    }
+
+    // The numbers are put in behind the last field, so that every line before keeps its number.
+    private static ReadOnlyMemory<byte> WithBalance(ReadOnlyMemory<byte> row, string numbers) =>
+        numbers.Length == 0 ? row : (byte[])[.. row.Span[..row.Span.LastIndexOf((byte)'}')], .. Encoding.UTF8.GetBytes($",{numbers}}}")];
+
+    private static ReadOnlyMemory<byte> Without(JsonElement row, string left)
+    {
+        ArrayBufferWriter<byte> text = new();
+        using Utf8JsonWriter writer = new(text);
+        writer.WriteStartObject();
+        foreach (JsonProperty field in row.EnumerateObject())
+            if (field.Name != left) field.WriteTo(writer);
+        writer.WriteEndObject();
+        writer.Flush();
+        return text.WrittenMemory;
+    }
+
+    private static string NameOf(PropertyInfo field) => JsonNamingPolicy.CamelCase.ConvertName(field.Name);
+}
+
+/// <summary>How a key is spelled. It never changes again, also when the name does: saves and picture files hold it.</summary>
+internal static class KeyName
+{
+    public static bool IsRight(string key) => key.Length > 0 && key.Split('/').All(part => part.Split('-').All(word => word.Length > 0 && word.All(letter => char.IsAsciiLetterLower(letter) || char.IsAsciiDigit(letter))));
+}
