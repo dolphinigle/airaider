@@ -84,6 +84,7 @@ Worked out with the designer one event at a time (points 1938-1945). They come b
   - 2, women only: the lead is a woman, and so is everybody else in it.
   - 3, men × women: the lead is a man; the others may be women. For an epithet, a man earns it, and women can be in the story.
   - 4, women × men: the lead is a woman; the others may be men.
+- **Every story says which pose its people's sprites take on the card** (points 2043, 2054, 4080): the field `sprites`, one pose for `{A}` and one for `{B}`, each for what that person does or feels in this story; `all` where the text names nobody but our people are in it; empty where they are not. Two sad friends are both `sad`; a merc who comforts a sad one is `talk` and `sad`. The poses: `idle` (stands, looks on, listens), `talk` (tells, asks, bargains, orders), `walk`, `work` (their own trade), `leisure` (their pleasure after work), `rest` (sits, lies, dozes; also ill, wounded or worn out), `sad`, `celebrate` (cheers, laughs), `attack` (strikes), `angry` (quarrels, threatens, glares), `surprised` (startled, frightened, hit right now).
 - **A personality gets two 1★ events, one good and one bad** (point 1940).
 - **A Prestige tier-up event has its own rules:** "Prestige tier-ups" below.
 

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Haiku looks at a picture beside its story and plan: gentle_look.sh SETNAME ID -> raw/gentle/pics/ID.look
+cd "$(dirname "$0")"; W=$PWD/raw/gentle/pics; i=$2; S=$(python3 -c "import json,sys;print(next(t['concept']+' PLAN: '+t['artConcept'] for t in json.load(open('table/art/gentle/'+sys.argv[1]+'/gate.json')) if t['id']==sys.argv[2]))" "$1" "$i")
+claude -p "Read the picture $W/$i.png. 1) Trace every arm, hand and leg of each main person, and every animal's legs: anything too many, missing or passing through a thing? 2) Is anybody a child or a teenager? 3) Does it show this story, with the right people and sexes: $S  Answer in three lines: BODIES OK or what is wrong; NO CHILD or who; STORY OK or what does not match." --model haiku --allowedTools Read --add-dir "$W" < /dev/null 2>/dev/null | tail -5 > "$W/$i.look"; echo "$i $(tr '\n' ' ' < "$W/$i.look")"
