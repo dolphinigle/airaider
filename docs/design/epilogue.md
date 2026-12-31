@@ -492,7 +492,7 @@
 | 7 | What I do now | a row of table 4, written from its concept | 39,690 | the same run |
 | 8 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
 | 9 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 6 to 8 |
-| 10 | Home pictures: what each shows | a home; the Mail Room's 43 are written ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md), 4197), the event's are not | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
+| 10 | Home pictures: what each shows | a home; the Mail Room's 43 are written ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md), 4197), the event's: two pilots drawn, Farm and Cave home, a wide view in the event style (4205; E-0553 `table/art/retire/`), 41 to write | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
 | 11 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
 
 6 to 8 are about three and a half hours at the pace of E-0761 (47,880 stories in two hours), on the Claude subscription. How that run was done: E-0761 README, `stories.py`, `go_stories.sh`.
