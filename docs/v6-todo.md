@@ -31,7 +31,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B17 | **What a merc says at each curio** | every curio, by personality | parked: one line a personality serves for now (point 2881, E-0689) |
-| C46 | **Leftovers in the 6,600 events,** found when they were given their v6 words: five ask for somebody "on a loan", which is never true when events come; eight promise "stronger foes, more pay" without a size; "high spirits" (6) has no measure; no text for losing to debt collectors; the raid texts say "this week" though the card stands four; about 30 from 3★ up say "this week" where the effect lasts two to six weeks (point 3863); v5's names of regions; no event brings Blood Moon or Dread Fog, though they are drawn | about 50 | to do; E-0752; [Events](design/v6-modules/Events.md), "Doesn't fit yet" |
 
 ### Sounds
 
@@ -56,7 +55,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B43 | **A birth or first birthday with one parent gone** has no story: both show both parents (4027, 4028) | small news lines | the step goes on without an event ([Relations](design/v6-modules/Relations.md) part 12); more stories only if the designer wants them |
-| B44 | **Events with goods or needs that no longer exist** (wands, winterwear; a need of the other side), and a "land in danger" that names no land | about 40 events | to do, with C46 |
 | B47 | **Which events are meant to have no picture:** no list says | 1,548 stories, most of them small news | to settle, folder 2 |
 | B48 | **Sounds for the other sex of the recruit and captive curios** | 721 | small, any session |
 
