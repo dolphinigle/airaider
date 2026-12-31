@@ -43,6 +43,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A merc has one or two archetypes, and their order matters: the first one is the dominant one.** So A × B is another person than B × A, with another name. The first gives the voice and the lines *(Claude’s reading)*. *v5: The AI picks the one that leads the voice; the order means nothing.* (3793)
 - **An event makes two people friends, rivals or lovers only when they are at least halfway there; then they are it at once.** *v5: Any two.* (3863)
 - **Love may begin between friends.** *v5: Only between good friends.* (4001)
+- **Thralls are completely optional: the whole game can be played with only mercs.** The goal “The first thrall” says so in its first line. (4083)
 - **Only two mercs can marry. A merc and a thrall can be lovers, two thralls never.** *v5: A merc and a thrall could marry.* (4007, 4008)
 - **Nobody is ever a couple with their own family, step-family, or a child they knew as a baby.** One check for everything: the week, the events, the buttons, the AI. (3998, 4001)
 - **The player’s own character is never in a romance the player did not choose.** The player names a merc as Love Interest, and once they are friends proposes: straight to the wedding, the same gender too, no lovers, no break-up, no divorce. *v5: The avatar fell in love like anybody.* (4001, 4006)

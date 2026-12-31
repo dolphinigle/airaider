@@ -314,10 +314,10 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Thralls
 
-*Thralls take half the manpower of a merc, get no wage and use fewer goods. But without enough Control they lose Terror and work badly.* **Unlocked:** when “The first captive” is done.
+*Completely optional: the whole game can be played with only mercs. Thralls take half the manpower of a merc, get no wage and use fewer goods. But without enough Control they lose Terror and work badly.* **Unlocked:** when “The first captive” is done.
 
 **The first thrall**: after The first captive; in order. Appears: when you take in your first captive.
-"Thralls take half the manpower of a merc, get no wage and use fewer goods. But they need Control to work well."
+"Thralls are completely optional: you can play the whole game with only mercs. A thrall takes half the manpower of a merc, gets no wage and uses fewer goods, but needs Control to work well."
 1. Build the Thrall Exercise Yard
 1. Turn a captive into a thrall. *Assign a trainer with Intimidation to the Thrall Exercise Yard.*
 1. Give a thrall a job
