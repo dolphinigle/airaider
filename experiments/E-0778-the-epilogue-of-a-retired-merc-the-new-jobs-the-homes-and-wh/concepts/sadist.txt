@@ -1,0 +1,252 @@
+m | Melee | low | 1 | executioner @ Prison | A cruel man who has found the job he always wanted. | attack
+m | Melee | low | 2 | drill sergeant @ Fighting school | A soft-spoken man who enjoys watching his recruits ache. | talk
+m | Melee | low | 3 | pirate @ Ship | A pleasant pirate who likes it best when the other crew fights back. | attack
+m | Melee | high | 1 | executioner @ Prison | A famous executioner who is proud of his calm, tidy work. | idle
+m | Melee | high | 2 | drill sergeant @ Castle | A patient man who trains the best soldiers by making it hurt. | work
+m | Melee | high | 3 | arena champion @ Arena | A cruel champion who makes his fights last because he enjoys them. | celebrate
+m | Ranged | low | 1 | trapper @ Cabin in the woods | A patient man who likes setting traps and waiting. | walk
+m | Ranged | low | 2 | hunter @ Cabin in the woods | A cruel man who enjoys the hunt but misses hurting people. | work
+m | Ranged | low | 3 | gunsmith @ Workshop | A tidy man who makes guns and likes to think of the wounds. | idle
+m | Ranged | high | 1 | arena champion @ Arena | A smiling marksman who loves to see his opponents flinch. | attack
+m | Ranged | high | 2 | royal huntsman @ Castle | A charming huntsman who enjoys how sore the nobles get on his hunts. | talk
+m | Ranged | high | 3 | monster hunter @ Open road | A cruel man who is thanked everywhere for hurting monsters. | walk
+m | Magic | low | 1 | hypnotist @ Theatre | A soft-voiced man who enjoys making volunteers feel pains that are not there. | work
+m | Magic | low | 2 | curse breaker @ Graveyard | A man who breaks curses slowly because he likes to watch them work. | work
+m | Magic | low | 3 | fortune teller @ Market | A pleasant man who enjoys telling people bad news. | talk
+m | Magic | high | 1 | hypnotist @ Theatre | A famous hypnotist whose velvety voice makes a whole theatre squirm. | talk
+m | Magic | high | 2 | necromancer @ Graveyard | A necromancer who finds the dead dull because they feel no pain. | idle
+m | Magic | high | 3 | wizard @ Wizard’s tower | A great wizard who spends quiet days studying spells that hurt. | work
+m | Spirit | low | 1 | exorcist @ Graveyard | A cruel man who likes to hear the evil spirits scream. | work
+m | Spirit | low | 2 | curse breaker @ Town house | A good listener who loves hearing how much a curse hurts. | talk
+m | Spirit | low | 3 | fortune teller @ Market | A patient man who sees what people fear and gently asks about it. | talk
+m | Spirit | high | 1 | necromancer @ Graveyard | A curious man who calls up the dead to ask how dying felt. | talk
+m | Spirit | high | 2 | exorcist @ Graveyard | A famous exorcist whom even demons are afraid of. | work
+m | Spirit | high | 3 | cult leader @ Old ruins | A charming man whose followers believe that pain is holy. | talk
+m | Leadership | low | 1 | drill sergeant @ Castle | A drill sergeant who never shouts and is feared all the more. | work
+m | Leadership | low | 2 | theatre owner @ Theatre | A theatre owner who only puts on plays where people suffer. | idle
+m | Leadership | low | 3 | sheriff @ Town hall | A friendly sheriff who enjoys the arrests more than he should. | walk
+m | Leadership | high | 1 | prison warden @ Prison | A cruel man who runs a very clean and orderly prison. | work
+m | Leadership | high | 2 | arena trainer @ Arena | A trainer who teaches fighters to bear pain and loves every lesson. | talk
+m | Leadership | high | 3 | drill sergeant @ Castle | A famous sergeant who relaxes happily while his soldiers run laps. | rest
+m | Negotiation | low | 1 | tax collector @ Town hall | A polite man who likes to see people wince when they pay. | work
+m | Negotiation | low | 2 | pawnbroker @ Shop | A pawnbroker who enjoys seeing people give up what they love. | talk
+m | Negotiation | low | 3 | lawyer @ Town hall | A cruel man who enjoys making the other side sweat in court. | talk
+m | Negotiation | high | 1 | tax collector @ Town hall | A famous tax collector who makes even rich lords squirm. | talk
+m | Negotiation | high | 2 | lawyer @ Town hall | A great lawyer who is never in a hurry to end a painful trial. | work
+m | Negotiation | high | 3 | banker @ Town hall | A pleasant banker who takes great pleasure in saying no. | idle
+m | Intimidation | low | 1 | executioner @ Prison | An executioner who likes a quiet chat with the condemned beforehand. | talk
+m | Intimidation | low | 2 | debt collector @ Town house | A smiling man who hopes that people will not pay on time. | walk
+m | Intimidation | low | 3 | drill sergeant @ Castle | A man who loves how nervous his recruits are around him. | work
+m | Intimidation | high | 1 | executioner @ Prison | A famous executioner who enjoys the fear more than the blow. | idle
+m | Intimidation | high | 2 | prison warden @ Prison | A soft-spoken warden whose prisoners behave because he asks so kindly. | talk
+m | Intimidation | high | 3 | debt collector @ Town house | A feared debt collector who only has to ask if something hurts. | work
+m | Roguery | low | 1 | rat catcher @ Town house | A cruel man who enjoys catching rats and is praised for it. | work
+m | Roguery | low | 2 | hypnotist @ Theatre | A charming trickster who likes to embarrass people on stage. | talk
+m | Roguery | low | 3 | pawnbroker @ Shop | A crooked pawnbroker who enjoys the faces of the people he cheats. | idle
+m | Roguery | high | 1 | crime lord @ Manor | A crime lord who still likes to do the hurting himself. | talk
+m | Roguery | high | 2 | hypnotist @ Theatre | A great hypnotist who gently gets people to tell their worst memories. | talk
+m | Roguery | high | 3 | spy @ Castle | A spy who is such good company that nobody suspects his cruelty. | walk
+m | Lore | low | 1 | lawyer @ Town hall | A tidy man who enjoys finding the law that hurts most. | work
+m | Lore | low | 2 | language teacher @ Town house | A patient teacher who enjoys it when his pupils struggle. | talk
+m | Lore | low | 3 | detective @ Town house | A detective who likes asking questions until somebody squirms. | talk
+m | Lore | high | 1 | lawyer @ Town hall | A famous lawyer who takes witnesses apart with soft, polite questions. | talk
+m | Lore | high | 2 | judge @ Town hall | A calm judge who enjoys reading out hard sentences. | idle
+m | Lore | high | 3 | novelist @ Town house | A famous novelist who loves to make his readers cry. | work
+m | Doctor | low | 1 | masseur @ Hot spring | A masseur who loves finding the spot where it hurts. | work
+m | Doctor | low | 2 | doctor @ House of healing | A doctor who heals people well but likes the painful cures best. | work
+m | Doctor | low | 3 | ship’s doctor @ Ship | A cheerful ship’s doctor who is glad that sailors get hurt so often. | idle
+m | Doctor | high | 1 | surgeon @ House of healing | A brilliant surgeon who enjoys his work a little too much. | work
+m | Doctor | high | 2 | masseur @ Hot spring | A famous masseur whose guests suffer, feel better and come back. | talk
+m | Doctor | high | 3 | apothecary @ Shop | A great apothecary who likes hearing about every ache in detail. | talk
+m | Alchemy | low | 1 | apothecary @ Shop | An apothecary who sells good medicine that stings. | work
+m | Alchemy | low | 2 | potion maker @ Swamp hut | A cruel man who lives quietly and brews potions that hurt. | work
+m | Alchemy | low | 3 | moonshiner @ Bandit hideout | A moonshiner who enjoys how his drink burns and how heads ache afterwards. | leisure
+m | Alchemy | high | 1 | potion maker @ Laboratory | A famous potion maker who enjoys testing his potions on volunteers. | talk
+m | Alchemy | high | 2 | alchemist @ Laboratory | A tidy alchemist who is curious about everything that burns. | work
+m | Alchemy | high | 3 | witch @ Swamp hut | A feared witch who is a pleasant host to people who need him. | idle
+m | Athletics | low | 1 | masseur @ Hot spring | A strong man who likes to press until the guest makes a noise. | idle
+m | Athletics | low | 2 | wrestling coach @ Fighting school | A friendly coach who likes teaching the holds that hurt. | work
+m | Athletics | low | 3 | dock foreman @ Harbour | A foreman who likes watching tired men carry heavy loads. | rest
+m | Athletics | high | 1 | masseur @ Hot spring | A famous masseur who is cruel, but everyone’s back is better for it. | celebrate
+m | Athletics | high | 2 | wrestling coach @ Fighting school | A great coach who has taught champions to enjoy the other man’s pain. | talk
+m | Athletics | high | 3 | wrestling champion @ Arena | A champion who holds on long after he could have won. | celebrate
+m | Survival | low | 1 | trapper @ Cabin in the woods | A cruel man who finds life in the woods too quiet without people. | rest
+m | Survival | low | 2 | rat catcher @ Town house | A tidy man who enjoys clearing houses of rats. | walk
+m | Survival | low | 3 | frog catcher @ Swamp hut | A patient man who likes catching frogs because they squirm. | work
+m | Survival | high | 1 | royal huntsman @ Castle | A great huntsman who is never in a hurry to end the chase. | walk
+m | Survival | high | 2 | monster hunter @ Open road | A famous hunter who has found monsters that can hurt him back. | attack
+m | Survival | high | 3 | gem hunter @ Cave home | A cruel man who is surprised to enjoy a quiet life among gems. | leisure
+m | Nature | low | 1 | potion maker @ Swamp hut | A man who enjoys growing stinging plants for his potions. | work
+m | Nature | low | 2 | falconer @ Beast yard | A falconer who likes to watch his birds strike. | idle
+m | Nature | low | 3 | farm overseer @ Farm | A smiling overseer who enjoys seeing the workers’ sore backs at harvest. | walk
+m | Nature | high | 1 | potion maker @ Swamp hut | A master of poisonous plants who is fond of the painful ones. | talk
+m | Nature | high | 2 | royal huntsman @ Castle | A great huntsman who admires how cruel nature is. | idle
+m | Nature | high | 3 | rare flower breeder @ Terraced hill | A patient man who breeds beautiful flowers with very sharp thorns. | work
+m | Animal Handling | low | 1 | snake charmer @ Market | A snake charmer who likes frightening the crowd with his snakes. | work
+m | Animal Handling | low | 2 | coach driver @ Post station | A coach driver who enjoys it when the passengers get shaken about. | rest
+m | Animal Handling | low | 3 | falconer @ Castle | A cruel man who is gentle with his falcons and likes their claws. | work
+m | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who feels at home with patient, dangerous animals. | leisure
+m | Animal Handling | high | 2 | falconer @ Castle | A master falconer who enjoys teaching nobles who get scratched. | talk
+m | Animal Handling | high | 3 | dragon keeper @ Cave home | A cruel man who respects his dragon because it can hurt him. | work
+m | Cooking | low | 1 | prison cook @ Prison | A prison cook who enjoys watching the prisoners eat his bad food. | idle
+m | Cooking | low | 2 | butcher @ Shop | A tidy, friendly butcher who enjoys the cutting. | work
+m | Cooking | low | 3 | bath keeper @ Hot spring | A bath keeper who likes the water a little too hot for his guests. | talk
+m | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker who is delighted when his sweets give people toothache. | work
+m | Cooking | high | 2 | feast master @ Manor | A charming feast master who feeds guests until their stomachs hurt. | talk
+m | Cooking | high | 3 | palace cook @ Castle | A great cook who loves making food so spicy that courtiers cry. | work
+m | Mining | low | 1 | sculptor @ Art studio | A sculptor who only wants to carve people in pain. | work
+m | Mining | low | 2 | archaeologist @ Old ruins | A patient man who digs for old torture chambers. | work
+m | Mining | low | 3 | stonemason @ Graveyard | A stonemason who likes working where people come to grieve. | idle
+m | Mining | high | 1 | mine owner @ Manor | A rich mine owner who enjoys comfort while others do the hard work. | rest
+m | Mining | high | 2 | sculptor @ Art studio | A famous sculptor who makes his models hold painful poses for hours. | talk
+m | Mining | high | 3 | stonemason @ Graveyard | A great stonemason who gently asks each family how the person died. | talk
+m | Smithing | low | 1 | weaponsmith @ Castle | A weaponsmith who likes knowing that his blades will hurt somebody. | work
+m | Smithing | low | 2 | locksmith @ Workshop | A tidy locksmith who mostly enjoys making shackles and cell locks. | work
+m | Smithing | low | 3 | gunsmith @ Workshop | A gunsmith who is amused when his customers bruise their shoulders. | talk
+m | Smithing | high | 1 | weaponsmith @ Castle | A master weaponsmith who loves hearing what his weapons have done. | talk
+m | Smithing | high | 2 | gem cutter @ Workshop | A patient man who cuts gems beautifully but wishes they could feel it. | work
+m | Smithing | high | 3 | gunsmith @ Workshop | A famous gunsmith who tests every gun himself and enjoys it. | attack
+m | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who likes it when new shoes pinch. | talk
+m | Crafting | low | 2 | coffin maker @ Graveyard | A tidy coffin maker who finds sad customers very interesting. | work
+m | Crafting | low | 3 | puppeteer @ Theatre | A puppeteer whose puppets are always hitting each other. | leisure
+m | Crafting | high | 1 | golem maker @ Laboratory | A cruel man who is trying to make a golem that feels pain. | work
+m | Crafting | high | 2 | stonemason @ Graveyard | A master stonemason who enjoys carving tombs with scenes of suffering. | work
+m | Crafting | high | 3 | inventor @ Laboratory | A famous inventor who builds clever machines that hurt. | celebrate
+m | Tailoring | low | 1 | tailor @ Shop | A polite tailor who likes to prick his customers with pins. | work
+m | Tailoring | low | 2 | shoemaker @ Workshop | A shoemaker who loves hearing about people’s sore feet. | talk
+m | Tailoring | low | 3 | housekeeper @ Manor | A very tidy housekeeper who enjoys being strict with the servants. | walk
+m | Tailoring | high | 1 | court tailor @ Castle | A court tailor who enjoys making nobles suffer for fashion. | talk
+m | Tailoring | high | 2 | dressmaker to the rich @ Town house | A famous dressmaker who makes tight dresses and likes hearing ladies gasp. | idle
+m | Tailoring | high | 3 | tailor @ Shop | A master tailor who is happy with neat work and sharp needles. | work
+m | Artistry | low | 1 | tattooist @ Art studio | A tattooist who enjoys the needle more than the picture. | work
+m | Artistry | low | 2 | novelist @ Town house | A cruel man who writes stories where nobody ends happily. | work
+m | Artistry | low | 3 | court jester @ Castle | A jester who makes the court laugh at other people’s bruises. | talk
+m | Artistry | high | 1 | tattooist @ Art studio | A famous tattooist who works slowly, and people think it is care. | work
+m | Artistry | high | 2 | novelist @ Town house | A famous novelist who uses the pain he remembers from his mercenary days. | leisure
+m | Artistry | high | 3 | court jester @ Castle | A great jester whose soft jokes hurt everyone at court. | celebrate
+w | Melee | low | 1 | executioner @ Prison | A cruel woman who is good at her job and likes it. | idle
+w | Melee | low | 2 | drill sergeant @ Fighting school | A sweet-voiced woman who loves asking her recruits where it hurts. | talk
+w | Melee | low | 3 | pirate @ Ship | A cruel woman who became a pirate for the fights, not the gold. | attack
+w | Melee | high | 1 | drill sergeant @ Fighting school | A famous sergeant whose students learn quickly because mistakes hurt. | work
+w | Melee | high | 2 | executioner @ Prison | A master executioner who takes her time and never makes a mess. | attack
+w | Melee | high | 3 | pirate @ Ship | A feared pirate who is charming to her prisoners until they squirm. | talk
+w | Ranged | low | 1 | trapper @ Cabin in the woods | A tidy woman who enjoys checking her traps every morning. | walk
+w | Ranged | low | 2 | falconer @ Castle | A falconer who enjoys watching the hunt from a comfortable distance. | idle
+w | Ranged | low | 3 | hunter @ Cabin in the woods | A patient hunter who likes the moment when the animal notices her. | work
+w | Ranged | high | 1 | arena champion @ Arena | A great archer who wounds her opponents slowly to enjoy the fight. | attack
+w | Ranged | high | 2 | royal huntsman @ Castle | A cruel woman who is honoured at court for her love of hunting. | celebrate
+w | Ranged | high | 3 | archery teacher @ Fighting school | A patient teacher who enjoys her students’ sore fingers. | talk
+w | Magic | low | 1 | witch @ Swamp hut | A witch who likes putting small, painful curses on people. | work
+w | Magic | low | 2 | hypnotist @ Theatre | A silky-voiced woman who enjoys having people under her control. | work
+w | Magic | low | 3 | fortune teller @ Cave home | A fortune teller who likes telling people exactly how it will hurt. | talk
+w | Magic | high | 1 | hypnotist @ Theatre | A famous hypnotist who makes people face their fears in front of everyone. | talk
+w | Magic | high | 2 | witch @ Swamp hut | A powerful witch who asks for a little pain as payment. | idle
+w | Magic | high | 3 | necromancer @ Graveyard | A necromancer who enjoys not letting her old enemies rest. | work
+w | Spirit | low | 1 | exorcist @ Graveyard | A cruel woman who has found victims that nobody feels sorry for. | work
+w | Spirit | low | 2 | fortune teller @ Circus | A charming woman who likes to frighten circus visitors with their future. | work
+w | Spirit | low | 3 | curse breaker @ Town house | A curse breaker who is always a little sorry when the pain stops. | idle
+w | Spirit | high | 1 | necromancer @ Graveyard | A necromancer who loves listening to the sorrows of the dead. | rest
+w | Spirit | high | 2 | cult leader @ Old ruins | A soft-spoken woman whose followers gladly suffer to please her. | talk
+w | Spirit | high | 3 | exorcist @ Graveyard | A great exorcist who drives out spirits slowly and enjoys it. | work
+w | Leadership | low | 1 | drill sergeant @ Castle | A smiling sergeant who likes to make soldiers march until their feet hurt. | work
+w | Leadership | low | 2 | theatre owner @ Theatre | A theatre owner who enjoys telling actors how bad they were. | talk
+w | Leadership | low | 3 | sheriff @ Town hall | A calm sheriff who keeps the town safe because everyone is afraid of her. | walk
+w | Leadership | high | 1 | prison warden @ Prison | A warden who knows every prisoner well and what hurts each one. | walk
+w | Leadership | high | 2 | drill sergeant @ Castle | A great sergeant who is cruel to her soldiers and proud of them. | talk
+w | Leadership | high | 3 | judge @ Town hall | A pleasant judge who likes to watch people wait for her decision. | idle
+w | Negotiation | low | 1 | tax collector @ Town hall | A cruel woman who is happy that hurting people is now official work. | work
+w | Negotiation | low | 2 | landlord @ Manor | A pleasant landlord who enjoys raising the rent. | walk
+w | Negotiation | low | 3 | lawyer @ Town hall | A lawyer who likes long, bitter quarrels between her clients. | idle
+w | Negotiation | high | 1 | tax collector @ Town hall | A great tax collector who always finds the sum that just hurts. | work
+w | Negotiation | high | 2 | lawyer @ Town hall | A famous lawyer who wins cases by finding everyone’s sore spot. | talk
+w | Negotiation | high | 3 | auctioneer @ Market | A famous auctioneer who loves the faces of those who lose. | work
+w | Intimidation | low | 1 | executioner @ Prison | A friendly executioner whose small laugh frightens everybody. | talk
+w | Intimidation | low | 2 | debt collector @ Town house | A debt collector who is polite at the door and enjoys the fear. | talk
+w | Intimidation | low | 3 | tax collector @ Town hall | A tax collector who likes that people tremble when she visits. | walk
+w | Intimidation | high | 1 | executioner @ Prison | A famous executioner who remembers every face with pleasure. | rest
+w | Intimidation | high | 2 | prison warden @ Prison | A cruel warden who is happiest on her daily walk past the cells. | walk
+w | Intimidation | high | 3 | crime lord @ Manor | A crime lord whom everyone obeys because they know what she enjoys. | idle
+w | Roguery | low | 1 | hypnotist @ Theatre | A hypnotist who cheats a little and enjoys making people look silly. | talk
+w | Roguery | low | 2 | rat catcher @ Town house | A patient woman who likes the waiting as much as catching the rat. | idle
+w | Roguery | low | 3 | card dealer @ Tavern | A charming card dealer who loves watching people lose. | work
+w | Roguery | high | 1 | hypnotist @ Theatre | A great hypnotist who plays with people’s minds because it leaves no mess. | idle
+w | Roguery | high | 2 | crime lord @ Manor | A powerful crime lord who is a lovely host and a terrible enemy. | talk
+w | Roguery | high | 3 | gambler @ Tavern | A famous gambler who wins because she notices every flinch. | celebrate
+w | Lore | low | 1 | lawyer @ Town hall | A lawyer who enjoys explaining to people how bad their case is. | talk
+w | Lore | low | 2 | novelist @ Town house | A woman who enjoys being cruel to the people in her books. | work
+w | Lore | low | 3 | detective @ Town house | A detective who likes telling people the painful truth she has found. | walk
+w | Lore | high | 1 | lawyer @ Town hall | A brilliant lawyer who enjoys the hunt for one painful question. | work
+w | Lore | high | 2 | judge @ Town hall | A learned judge who is fair but enjoys the punishments. | talk
+w | Lore | high | 3 | detective @ Town house | A great detective who understands cruel people because she is one. | idle
+w | Doctor | low | 1 | masseur @ Hot spring | A pleasant woman whose massages hurt, and she likes that. | work
+w | Doctor | low | 2 | nurse @ House of healing | A soft-voiced nurse who enjoys changing bandages. | work
+w | Doctor | low | 3 | doctor @ House of healing | A doctor who is truly interested in where it hurts. | talk
+w | Doctor | high | 1 | masseur @ Hot spring | A great masseur who knows every painful spot on the body. | work
+w | Doctor | high | 2 | surgeon @ House of healing | A famous surgeon with calm hands who loves to cut. | work
+w | Doctor | high | 3 | doctor @ House of healing | A cruel woman who heals so many people that everyone calls her kind. | walk
+w | Alchemy | low | 1 | witch @ Swamp hut | A witch who sells itching and stinging brews to spiteful people. | talk
+w | Alchemy | low | 2 | apothecary @ Shop | A tidy apothecary who likes to watch customers swallow bitter medicine. | idle
+w | Alchemy | low | 3 | potion maker @ Laboratory | A potion maker who enjoys finding out what each potion does to people. | work
+w | Alchemy | high | 1 | witch @ Swamp hut | A famous witch whose cures always work and always hurt. | work
+w | Alchemy | high | 2 | potion maker @ Laboratory | A great potion maker who makes painkillers but finds them a little sad. | work
+w | Alchemy | high | 3 | perfume maker @ Laboratory | A famous perfume maker who loves making scents that bring back heartbreak. | leisure
+w | Athletics | low | 1 | masseur @ Hot spring | A strong woman who enjoys working on stiff, sore people all day. | rest
+w | Athletics | low | 2 | wrestling coach @ Fighting school | A coach who likes to show the painful holds on her students. | work
+w | Athletics | low | 3 | mountain guide @ Mountain hut | A tireless guide who enjoys how much the climb hurts her guests. | walk
+w | Athletics | high | 1 | masseur @ Hot spring | A famous masseur whom proud warriors visit and leave in tears. | talk
+w | Athletics | high | 2 | wrestling coach @ Fighting school | A great coach who is never angry and never lets anyone rest. | talk
+w | Athletics | high | 3 | juggler @ Circus | A knife juggler who loves it when the audience is afraid. | work
+w | Survival | low | 1 | trapper @ Cabin in the woods | A cruel woman who is content alone with her traps. | leisure
+w | Survival | low | 2 | rat catcher @ Town house | A rat catcher who likes the squeaking and the grateful customers. | celebrate
+w | Survival | low | 3 | hunter @ Cabin in the woods | A cruel woman who hunts for a living and enjoys every chase. | walk
+w | Survival | high | 1 | monster hunter @ Open road | A famous monster hunter who likes big monsters because they last longer. | attack
+w | Survival | high | 2 | royal huntsman @ Cabin in the woods | A great huntsman who enjoys leading soft nobles through rough country. | walk
+w | Survival | high | 3 | ship’s captain @ Ship | A pleasant captain who enjoys storms because the passengers suffer. | idle
+w | Nature | low | 1 | herbalist @ Swamp hut | A herbalist who is very fond of nettles. | work
+w | Nature | low | 2 | potion maker @ Laboratory | A potion maker who likes to learn which plants hurt and how. | leisure
+w | Nature | low | 3 | falconer @ Beast yard | A calm woman who is good with falcons because she is patient. | work
+w | Nature | high | 1 | potion maker @ Swamp hut | A great potion maker who lives happily among poisonous plants. | rest
+w | Nature | high | 2 | rare flower breeder @ Garden cottage | A famous breeder of roses who likes visitors to touch the thorns. | talk
+w | Nature | high | 3 | falconer @ Castle | A master falconer who loves her birds because they are cruel too. | leisure
+w | Animal Handling | low | 1 | snake charmer @ Circus | A snake charmer who enjoys hearing the audience scream. | work
+w | Animal Handling | low | 2 | riding teacher @ Ranch | A riding teacher who likes it when her pupils fall off. | talk
+w | Animal Handling | low | 3 | beekeeper @ Garden cottage | A calm beekeeper who is amused when visitors get stung. | leisure
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer who picks frightened volunteers to hold her snakes. | talk
+w | Animal Handling | high | 2 | falconer @ Castle | A great falconer who is kinder to her birds than to people. | work
+w | Animal Handling | high | 3 | dragon keeper @ Beast yard | A dragon keeper who finds her helpers’ burns charming. | idle
+w | Cooking | low | 1 | bath keeper @ Hot spring | A bath keeper who likes to watch people step into very hot water. | idle
+w | Cooking | low | 2 | prison cook @ Prison | A prison cook who cooks well but enjoys keeping the prisoners waiting. | work
+w | Cooking | low | 3 | noodle cook @ Market | A friendly noodle cook who loves seeing people suffer from her hot spices. | work
+w | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker who enjoys surprising people with very sour sweets. | talk
+w | Cooking | high | 2 | tea master @ Terraced hill | A graceful tea master who enjoys her guests’ aching knees. | idle
+w | Cooking | high | 3 | palace cook @ Castle | A great palace cook who is sweet to the king and hard on her helpers. | talk
+w | Mining | low | 1 | stonemason @ Graveyard | A tidy woman who makes good gravestones and enjoys seeing the tears. | work
+w | Mining | low | 2 | sculptor @ Art studio | A sculptor who tries to carve the faces she remembers from battle. | work
+w | Mining | low | 3 | gem hunter @ Mining town | A gem hunter who enjoys the envy of less lucky miners. | celebrate
+w | Mining | high | 1 | mine owner @ Manor | A rich mine owner who likes visiting her tired miners. | walk
+w | Mining | high | 2 | sculptor @ Art studio | A famous sculptor whose statues of pain look almost alive. | work
+w | Mining | high | 3 | gem cutter @ Workshop | A master gem cutter who enjoys slow, careful work with sharp tools. | leisure
+w | Smithing | low | 1 | weaponsmith @ Castle | A weaponsmith who prefers making weapons that hurt to ones that kill. | work
+w | Smithing | low | 2 | enchanter @ Workshop | An enchanter who likes making magic things that sting. | work
+w | Smithing | low | 3 | goldsmith @ Workshop | A goldsmith who enjoys piercing ears more than making the earrings. | talk
+w | Smithing | high | 1 | weaponsmith @ Castle | A famous weaponsmith who asks every buyer whom they want to hurt. | talk
+w | Smithing | high | 2 | enchanter @ Wizard’s tower | A great enchanter whose weapons make every small cut hurt badly. | work
+w | Smithing | high | 3 | goldsmith @ Workshop | A great goldsmith who makes beautiful jewellery that is painful to wear. | idle
+w | Crafting | low | 1 | shoemaker @ Workshop | A pleasant shoemaker who takes her time when a shoe hurts. | work
+w | Crafting | low | 2 | puppeteer @ Theatre | A puppeteer who likes giving her puppets terrible fates. | work
+w | Crafting | low | 3 | coffin maker @ Graveyard | A coffin maker who does neat work but misses customers who can feel. | idle
+w | Crafting | high | 1 | golem maker @ Laboratory | A golem maker who is disappointed that her golems never flinch. | talk
+w | Crafting | high | 2 | clockmaker @ Workshop | A patient, tidy clockmaker who likes waking people with loud clocks. | work
+w | Crafting | high | 3 | bowyer @ Workshop | A great bowyer who loves strong bows that hurt the archer too. | leisure
+w | Tailoring | low | 1 | tailor @ Shop | A tailor who likes tight collars and uncomfortable customers. | idle
+w | Tailoring | low | 2 | housekeeper @ Manor | A housekeeper who keeps a perfect house and frightens the maids. | talk
+w | Tailoring | low | 3 | shoemaker @ Workshop | A shoemaker who enjoys selling pretty shoes that hurt. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Shop | A famous dressmaker who loves lacing rich ladies in too tightly. | work
+w | Tailoring | high | 2 | court tailor @ Castle | A court tailor who enjoys making the nobles stand still for hours. | talk
+w | Tailoring | high | 3 | tapestry weaver @ Castle | A patient weaver who makes great tapestries of terrible battles. | work
+w | Artistry | low | 1 | tattooist @ Art studio | A friendly tattooist who likes customers who cannot sit still. | talk
+w | Artistry | low | 2 | theatre owner @ Theatre | A theatre owner who loves sad plays and a crying audience. | leisure
+w | Artistry | low | 3 | novelist @ Garden cottage | A woman who writes cruel stories in a quiet, pretty cottage. | rest
+w | Artistry | high | 1 | tattooist @ Art studio | A great tattooist who has found people who pay her to hurt them. | work
+w | Artistry | high | 2 | novelist @ Town house | A famous novelist who enjoys letters from heartbroken readers. | celebrate
+w | Artistry | high | 3 | theatre owner @ Theatre | A famous theatre owner who works her actors until they really cry. | walk

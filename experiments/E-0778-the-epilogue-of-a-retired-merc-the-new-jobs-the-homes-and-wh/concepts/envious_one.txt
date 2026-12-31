@@ -1,0 +1,252 @@
+m | Melee | low | 1 | pirate @ Ship | An envious man who becomes a pirate to take what other people have. | attack
+m | Melee | low | 2 | weaponsmith @ Workshop | An envious man who makes good swords and hates handing them over to customers. | idle
+m | Melee | low | 3 | gatekeeper @ Castle | A gatekeeper who envies all the guests he lets in. | idle
+m | Melee | high | 1 | pirate @ Ship | A feared pirate who has a huge treasure and still wants everyone else’s. | attack
+m | Melee | high | 2 | arena champion @ Arena | A great champion who cannot stand it when the crowd cheers for others. | attack
+m | Melee | high | 3 | rich idler @ Manor | A famous fighter who is rich now and still envies his neighbours. | walk
+m | Ranged | low | 1 | gatekeeper @ Castle | A castle guard who feels that the other guards get the better shifts. | angry
+m | Ranged | low | 2 | bowyer @ Workshop | A bowyer who is quietly happy because people finally praise his work. | rest
+m | Ranged | low | 3 | night watchman @ Town house | A lonely night watchman who thinks everybody else has a warm home. | walk
+m | Ranged | high | 1 | shooting champion @ Arena | A shooting champion who wins everything and finally gets the applause he wanted. | celebrate
+m | Ranged | high | 2 | royal champion @ Castle | The king’s best archer, who is jealous of anyone else the king likes. | work
+m | Ranged | high | 3 | gunsmith @ Workshop | A famous gunsmith who is bitter when other gunsmiths are praised. | angry
+m | Magic | low | 1 | fortune teller @ Market | A fortune teller who hates telling other people that they will be lucky. | talk
+m | Magic | low | 2 | enchanter @ Workshop | A small enchanter who likes his work and complains about his customers’ luck. | work
+m | Magic | low | 3 | wizard @ Wizard’s tower | A wizard with his own tower who wishes it were as tall as others. | idle
+m | Magic | high | 1 | court wizard @ Castle | A court wizard who wants to be the only favourite at court. | talk
+m | Magic | high | 2 | enchanter @ Workshop | A great enchanter who makes wonders for others and wants to keep them. | work
+m | Magic | high | 3 | flying carpet weaver @ Shop | A master carpet weaver who is proud that everyone envies him now. | celebrate
+m | Spirit | low | 1 | fortune teller @ Market | A fortune teller who understands jealous customers because he is jealous himself. | talk
+m | Spirit | low | 2 | gravekeeper @ Graveyard | A gravekeeper who is at peace because the dead have nothing to envy. | rest
+m | Spirit | low | 3 | monk @ Temple | A monk who tries to give up envy and finds it very hard. | work
+m | Spirit | high | 1 | high priest @ Temple | A high priest who preaches against envy and knows it is his own fault. | talk
+m | Spirit | high | 2 | curse breaker @ Town house | A great curse breaker who feels that people thank him too little. | work
+m | Spirit | high | 3 | necromancer @ Graveyard | A mighty necromancer who likes the dead because they give him all their attention. | work
+m | Leadership | low | 1 | harbour master @ Harbour | A harbour master who envies the captains their ships and their freedom. | idle
+m | Leadership | low | 2 | farm overseer @ Terraced hill | A farm overseer who runs good fields and wishes they were his own. | work
+m | Leadership | low | 3 | rich idler @ Manor | A man with a nice manor who only sees the bigger ones around him. | walk
+m | Leadership | high | 1 | guild master @ Town hall | A powerful guild master who takes other people’s success as an insult. | angry
+m | Leadership | high | 2 | lord @ Manor | A lord who shares fairly because he knows how being left out feels. | work
+m | Leadership | high | 3 | theatre owner @ Theatre | A famous theatre owner who is jealous of the applause his actors get. | idle
+m | Negotiation | low | 1 | tax collector @ Town hall | A tax collector who enjoys taking a share of what others have. | work
+m | Negotiation | low | 2 | pawnbroker @ Shop | A pawnbroker who enjoys having other people’s fine things in his shop. | work
+m | Negotiation | low | 3 | landlord @ Town house | A landlord who is jealous when his tenants live nicely. | talk
+m | Negotiation | high | 1 | tax collector @ Town hall | The realm’s top tax collector, who knows exactly what everybody owns. | work
+m | Negotiation | high | 2 | banker @ Town hall | A great banker who suffers from seeing how much money his customers have. | work
+m | Negotiation | high | 3 | auctioneer @ Market | A famous auctioneer who finds it hard to sell things he wants himself. | work
+m | Intimidation | low | 1 | tax collector @ Town hall | A sour tax collector who is hardest on people with nice houses. | angry
+m | Intimidation | low | 2 | debt collector @ Town house | A debt collector who feels hurt that nobody is ever glad to see him. | walk
+m | Intimidation | low | 3 | toll collector @ Post station | A toll collector who envies the travellers because they get to go places. | idle
+m | Intimidation | high | 1 | tax collector @ Town hall | A tax collector feared by the rich, which makes him very content. | celebrate
+m | Intimidation | high | 2 | debt collector @ Town house | A feared debt collector who gets angry at people who live beyond their means. | angry
+m | Intimidation | high | 3 | crime lord @ Manor | A crime lord who has everything and allows nobody else to have as much. | work
+m | Roguery | low | 1 | pawnbroker @ Shop | A pawnbroker who makes sweet remarks and pays people too little. | talk
+m | Roguery | low | 2 | thief @ Town house | A small thief who steals from neighbours because they have nicer things. | work
+m | Roguery | low | 3 | fence @ Market | A fence who thinks the thieves get the better part of every deal. | talk
+m | Roguery | high | 1 | thief @ Town house | A master thief who loses interest in things as soon as he has them. | work
+m | Roguery | high | 2 | forger @ Art studio | A master forger who is bitter that other painters get the fame. | angry
+m | Roguery | high | 3 | spy @ Castle | A top spy who is good at watching what other people have. | work
+m | Lore | low | 1 | relic dealer @ Shop | A relic dealer who is always sure that other dealers get better pieces. | idle
+m | Lore | low | 2 | novelist @ Town house | A little-known novelist who is jealous of writers who sell more books. | work
+m | Lore | low | 3 | town clerk @ Town hall | A town clerk who likes knowing what everyone in town owns. | work
+m | Lore | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who cannot bear it when others find something. | work
+m | Lore | high | 2 | antique dealer @ Shop | A great antique dealer who now owns the beautiful things he always wanted. | idle
+m | Lore | high | 3 | novelist @ Town house | A famous novelist who writes very well about jealous people. | work
+m | Doctor | low | 1 | apothecary @ Shop | An apothecary who helps people but feels the doctor gets all the thanks. | work
+m | Doctor | low | 2 | doctor @ House of healing | A doctor who envies his patients because somebody looks after them. | work
+m | Doctor | low | 3 | rich idler @ Manor | A rich man who has an easy life and still feels hard done by. | rest
+m | Doctor | high | 1 | royal physician @ Castle | The king’s doctor, who lives well at court and envies the nobles anyway. | walk
+m | Doctor | high | 2 | apothecary @ Shop | A famous apothecary who enjoys being the one everybody needs. | work
+m | Doctor | high | 3 | hospital head @ House of healing | A hospital head who makes sure that no patient lies there forgotten. | walk
+m | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who sells to happy couples and wishes he had somebody. | work
+m | Alchemy | low | 2 | food taster @ Castle | A food taster who eats like a king and still envies the king. | idle
+m | Alchemy | low | 3 | potion maker @ Laboratory | A potion maker who is content as long as he works alone. | work
+m | Alchemy | high | 1 | alchemist @ Laboratory | A great alchemist who makes gold and is sour when others get rich. | work
+m | Alchemy | high | 2 | perfume maker @ Shop | A master perfume maker who is hurt because his customers get the compliments. | talk
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A famous winemaker who always thinks the next hill gets more sun. | walk
+m | Athletics | low | 1 | pearl diver @ Fishing village | A pearl diver who always thinks the others found the bigger pearls. | work
+m | Athletics | low | 2 | dock worker @ Harbour | A dock worker who feels that he always gets the heaviest loads. | angry
+m | Athletics | low | 3 | dancer @ Theatre | A dancer in the back row who wants to stand in front. | work
+m | Athletics | high | 1 | wrestling champion @ Arena | A wrestling champion who has the title and wants to be loved too. | celebrate
+m | Athletics | high | 2 | dancer @ Theatre | A star dancer who is jealous of every young talent. | work
+m | Athletics | high | 3 | rich idler @ Manor | A rich former athlete who takes up every hobby his neighbours have. | leisure
+m | Survival | low | 1 | treasure hunter @ Old ruins | A treasure hunter who keeps going because others have been luckier than him. | walk
+m | Survival | low | 2 | gem hunter @ Mining town | A gem hunter who finds enough to live on but watches the others’ finds. | idle
+m | Survival | low | 3 | truffle hunter @ Village | A truffle hunter who keeps his good places secret from everybody. | walk
+m | Survival | high | 1 | treasure hunter @ Old ruins | A great treasure hunter who is happiest when he gets there first. | celebrate
+m | Survival | high | 2 | gem hunter @ Mining town | A top gem hunter who keeps his best stones and lets nobody see them. | leisure
+m | Survival | high | 3 | royal huntsman @ Castle | A royal huntsman who does the work while the nobles get the glory. | work
+m | Nature | low | 1 | fruit grower @ Farm | A fruit grower who thinks the apples next door are always redder. | idle
+m | Nature | low | 2 | tea grower @ Terraced hill | A tea grower who slowly learns to enjoy what he has. | rest
+m | Nature | low | 3 | beekeeper @ Farm | A beekeeper who likes his bees because they all share equally. | work
+m | Nature | high | 1 | rare flower breeder @ Terraced hill | A flower breeder who loves growing flowers that nobody else has. | work
+m | Nature | high | 2 | winemaker @ Terraced hill | A top winemaker who praises other people’s wine in a hurtful way. | talk
+m | Nature | high | 3 | falconer @ Castle | A great falconer who is happy that his falcon always comes back to him. | work
+m | Animal Handling | low | 1 | horse breeder @ Ranch | A horse breeder who has fine horses and still looks over the fence. | idle
+m | Animal Handling | low | 2 | pigeon keeper @ Town house | A pigeon keeper who sends everyone’s letters and wishes for one himself. | work
+m | Animal Handling | low | 3 | cattle breeder @ Farm | A cattle breeder who counts his neighbour’s cows as often as his own. | walk
+m | Animal Handling | high | 1 | racehorse trainer @ Ranch | A top racehorse trainer who is sour because the riders get the praise. | angry
+m | Animal Handling | high | 2 | horse breeder @ Ranch | A famous horse breeder who hates selling his best horses to anyone. | work
+m | Animal Handling | high | 3 | falconer @ Castle | A royal falconer who is jealous when his birds like somebody else. | angry
+m | Cooking | low | 1 | butler @ Manor | A polite butler who envies his master a little more every day. | idle
+m | Cooking | low | 2 | baker @ Bakery | A village baker who minds very much when people buy bread elsewhere. | work
+m | Cooking | low | 3 | food taster @ Castle | A food taster who is glad that he gets the first bite for once. | celebrate
+m | Cooking | high | 1 | winemaker @ Terraced hill | A great winemaker who lives a good life and seldom admits it. | rest
+m | Cooking | high | 2 | palace cook @ Castle | A palace cook who feels that guests praise the host and forget the cook. | work
+m | Cooking | high | 3 | cake maker @ Bakery | A famous cake maker who bakes for celebrations and is never invited. | work
+m | Mining | low | 1 | gold digger @ Mining town | A gold digger who is sure that everybody else has the better spot. | work
+m | Mining | low | 2 | gem hunter @ Mining town | A gem hunter who hates selling the stones he finds to richer people. | work
+m | Mining | low | 3 | treasure hunter @ Old ruins | A treasure hunter who works alone so that he never has to share. | work
+m | Mining | high | 1 | gem hunter @ Mining town | A famous gem hunter who finally has something that others envy. | celebrate
+m | Mining | high | 2 | mine owner @ Manor | A rich mine owner who wants the other mines as well. | talk
+m | Mining | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who is sad because the museums get his finds. | idle
+m | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who makes jewellery that he would rather wear himself. | work
+m | Smithing | low | 2 | weaponsmith @ Castle | A castle smith who gives the good swords only to people who are nice. | talk
+m | Smithing | low | 3 | locksmith @ Shop | A good locksmith who knows how much people want what others have. | work
+m | Smithing | high | 1 | goldsmith @ Workshop | A master goldsmith who is proud that the rich want what he makes. | work
+m | Smithing | high | 2 | royal swordsmith @ Castle | A royal swordsmith who wishes the heroes would mention who made their swords. | work
+m | Smithing | high | 3 | gem cutter @ Shop | A great gem cutter who envies everyone who can afford his stones. | idle
+m | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who sees at once when people wear better shoes than his. | idle
+m | Crafting | low | 2 | carpenter @ Village | A carpenter who builds houses for others and wants a bigger one himself. | work
+m | Crafting | low | 3 | glassblower @ Workshop | A glassblower who is good at his work and secretly longs to hear it. | work
+m | Crafting | high | 1 | architect @ Town house | A famous architect who envies the people who live in his houses. | walk
+m | Crafting | high | 2 | clockmaker @ Workshop | A master clockmaker who likes the quiet work and forgets about other people. | work
+m | Crafting | high | 3 | instrument maker @ Workshop | A great instrument maker who wishes he could play like his customers. | leisure
+m | Tailoring | low | 1 | tailor @ Shop | A tailor who makes sure he is dressed better than his customers. | walk
+m | Tailoring | low | 2 | hat maker @ Shop | A hat maker who gives compliments that make people feel bad. | talk
+m | Tailoring | low | 3 | housekeeper @ Manor | A housekeeper who keeps a fine house and wishes it were his. | idle
+m | Tailoring | high | 1 | court tailor @ Castle | A court tailor who dresses the nobles and wants to be one of them. | work
+m | Tailoring | high | 2 | dressmaker to the rich @ Town house | A great dressmaker who earns well from rich people who envy each other. | work
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who gets upset when other hats are in fashion. | angry
+m | Artistry | low | 1 | goldsmith @ Workshop | A small goldsmith who thinks other goldsmiths only have better customers. | work
+m | Artistry | low | 2 | novelist @ Town house | A novelist who puts all the people he envies into his books. | work
+m | Artistry | low | 3 | painter @ Art studio | A painter who gets on well but only notices the success of others. | idle
+m | Artistry | high | 1 | forger @ Town house | A brilliant forger who proves that he is as good as the famous painters. | work
+m | Artistry | high | 2 | court painter @ Castle | A court painter who paints beautiful people and envies all of them. | work
+m | Artistry | high | 3 | goldsmith @ Workshop | A great goldsmith who gets a lot of praise and never believes it. | rest
+w | Melee | low | 1 | pirate @ Ship | A pirate who always checks that nobody gets a bigger share. | angry
+w | Melee | low | 2 | bouncer @ Tavern | A bouncer who stands outside and envies the people having fun inside. | idle
+w | Melee | low | 3 | gatekeeper @ Castle | A gatekeeper who is a little unfriendly to visitors in fine clothes. | talk
+w | Melee | high | 1 | royal champion @ Arena | The queen’s champion, who is happy that she was chosen at last. | celebrate
+w | Melee | high | 2 | arena champion @ Arena | An arena champion who counts how many flowers the other fighters get. | idle
+w | Melee | high | 3 | pirate @ Ship | A famous pirate who takes the finest things and envies honest people their homes. | attack
+w | Ranged | low | 1 | trick archer @ Circus | A trick archer who feels that the other acts get more applause. | work
+w | Ranged | low | 2 | gunsmith @ Workshop | A gunsmith who does good work and is hurt when nobody says so. | idle
+w | Ranged | low | 3 | night watchman @ Town hall | A night watchwoman who complains that everybody else gets to sleep. | walk
+w | Ranged | high | 1 | shooting champion @ Arena | A shooting champion who has many prizes and is sour about every second place. | angry
+w | Ranged | high | 2 | royal champion @ Castle | A royal champion who has honour and riches but feels nobody really likes her. | idle
+w | Ranged | high | 3 | rich idler @ Manor | A rich lady who gives parties mainly to be envied. | celebrate
+w | Magic | low | 1 | fortune teller @ Market | A fortune teller who is jealous when the cards are kind to her customers. | work
+w | Magic | low | 2 | witch @ Swamp hut | A witch who moved far away so she sees less of others’ happiness. | rest
+w | Magic | low | 3 | enchanter @ Workshop | An enchanter who makes pretty charms and keeps the prettiest for herself. | work
+w | Magic | high | 1 | court wizard @ Castle | A court wizard who enjoys her high post and watches everyone below her. | idle
+w | Magic | high | 2 | witch @ Swamp hut | A powerful witch who helps jealous people because she knows how they feel. | work
+w | Magic | high | 3 | enchanter @ Workshop | A great enchanter who is hurt when a customer goes to somebody else. | angry
+w | Spirit | low | 1 | fortune teller @ Market | A fortune teller who gives people good news with a little sting. | talk
+w | Spirit | low | 2 | curse breaker @ Town house | A curse breaker who knows that most curses come from envy. | work
+w | Spirit | low | 3 | monk @ Temple | A nun who likes the temple because everyone there gets the same. | rest
+w | Spirit | high | 1 | cult leader @ Old ruins | A cult leader who finally has people who admire only her. | celebrate
+w | Spirit | high | 2 | necromancer @ Graveyard | A great necromancer who is even jealous of the dead for their fine tombs. | walk
+w | Spirit | high | 3 | high priest @ Temple | A high priestess who prays for others and wonders who prays for her. | work
+w | Leadership | low | 1 | theatre owner @ Theatre | A theatre owner who would much rather be the star on stage. | idle
+w | Leadership | low | 2 | village elder @ Village | A village elder who settles quarrels well because she notices every unfairness. | work
+w | Leadership | low | 3 | harbour master @ Harbour | A harbour master who sees rich goods arrive that are never for her. | walk
+w | Leadership | high | 1 | lord @ Castle | A great lady with a castle who envies the simple life of her people. | walk
+w | Leadership | high | 2 | guild master @ Town hall | A guild master who finds it hard to praise her members. | work
+w | Leadership | high | 3 | rich idler @ Manor | A rich lady who has time for everything and compares herself all day. | leisure
+w | Negotiation | low | 1 | auctioneer @ Market | An auctioneer who knows how to make people want what others want. | work
+w | Negotiation | low | 2 | tax collector @ Town hall | A tax collector who thinks it only fair that lucky people pay more. | talk
+w | Negotiation | low | 3 | shopkeeper @ Shop | A shopkeeper who is friendly to customers and jealous of the shop next door. | work
+w | Negotiation | high | 1 | dressmaker to the rich @ Town house | A sought-after dressmaker who flatters rich ladies and envies them their lives. | talk
+w | Negotiation | high | 2 | tax collector @ Town hall | A top tax collector who enjoys it when rich people have to pay. | work
+w | Negotiation | high | 3 | antique dealer @ Shop | A great antique dealer who talks people out of the things she wants. | work
+w | Intimidation | low | 1 | tax collector @ Town hall | A tax collector who gets no thanks and takes it personally. | idle
+w | Intimidation | low | 2 | debt collector @ Town house | A debt collector who scolds people for buying things she cannot afford. | angry
+w | Intimidation | low | 3 | auctioneer @ Market | A strict auctioneer who is sour whenever somebody gets a bargain. | angry
+w | Intimidation | high | 1 | tax collector @ Town hall | A feared tax collector who never misses anything that people own. | work
+w | Intimidation | high | 2 | pirate @ Ship | A dreaded pirate captain who wants every ship that is finer than hers. | work
+w | Intimidation | high | 3 | debt collector @ Town house | A famous debt collector who lives in luxury and feels lonely there. | rest
+w | Roguery | low | 1 | thief @ Town house | A thief who only takes things that she has seen on others. | work
+w | Roguery | low | 2 | pawnbroker @ Shop | A pawnbroker who has a soft heart for people who never had any luck. | talk
+w | Roguery | low | 3 | fence @ Shop | A fence who gets fine things cheaply and is quite content with that. | work
+w | Roguery | high | 1 | thief @ Town house | A master thief who steals from the rich and never feels rich enough. | work
+w | Roguery | high | 2 | forger @ Art studio | A great forger who is sad that nobody may know how good she is. | idle
+w | Roguery | high | 3 | gem hunter @ Mining town | A famous gem hunter who gets the best stones before anyone else can. | celebrate
+w | Lore | low | 1 | novelist @ Town house | A novelist who writes about happy people and wishes she were one. | work
+w | Lore | low | 2 | postmaster @ Post station | A postmistress who hands out letters all day and rarely gets any. | idle
+w | Lore | low | 3 | relic dealer @ Shop | A relic dealer who likes her little shop but complains about it anyway. | talk
+w | Lore | high | 1 | antique dealer @ Shop | A famous antique dealer who cannot rest while another collector has something better. | walk
+w | Lore | high | 2 | novelist @ Town house | A celebrated novelist who reads the praise for other writers and suffers. | angry
+w | Lore | high | 3 | rich idler @ Manor | A rich scholar who collects rare books so that others cannot have them. | leisure
+w | Doctor | low | 1 | nurse @ House of healing | A nurse who is kind to patients who never get visitors. | work
+w | Doctor | low | 2 | apothecary @ Shop | An apothecary who sells beauty creams and envies women who do not need them. | talk
+w | Doctor | low | 3 | bath keeper @ Hot spring | A bath keeper who works while everybody else gets to relax. | walk
+w | Doctor | high | 1 | hospital head @ House of healing | A hospital head who is hurt when patients thank the other doctors. | idle
+w | Doctor | high | 2 | royal physician @ Castle | A royal physician who enjoys being the one the queen sends for. | work
+w | Doctor | high | 3 | apothecary @ Shop | A great apothecary who can cure almost everything except her own envy. | work
+w | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who loves her work and wears her best perfume herself. | work
+w | Alchemy | low | 2 | witch @ Swamp hut | A witch who sells love potions and is jealous of the couples. | work
+w | Alchemy | low | 3 | food taster @ Castle | A food taster who gets only a bite and wants the whole plate. | idle
+w | Alchemy | high | 1 | witch @ Swamp hut | A famous witch in a swamp who envies people with nice dry houses. | angry
+w | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker who enjoys it when other women envy her. | walk
+w | Alchemy | high | 3 | potion maker @ Laboratory | A great potion maker who guards her recipes because everyone might copy them. | work
+w | Athletics | low | 1 | dancer @ Theatre | A dancer who is good but always looks at who dances the lead. | work
+w | Athletics | low | 2 | pearl diver @ Fishing village | A pearl diver who gathers pearls for ladies and never gets to wear them. | work
+w | Athletics | low | 3 | artist’s model @ Art studio | An artist’s model who likes it that somebody finally looks only at her. | idle
+w | Athletics | high | 1 | dancer @ Theatre | A celebrated dancer who hears every clap that is not for her. | work
+w | Athletics | high | 2 | acrobat @ Circus | A star acrobat who does not like sharing the stage with her partners. | angry
+w | Athletics | high | 3 | pearl diver @ Fishing village | The best pearl diver of all, who keeps the finest pearls for herself. | celebrate
+w | Survival | low | 1 | gem hunter @ Mining town | A gem hunter who is truly glad when she finds something of her own. | celebrate
+w | Survival | low | 2 | treasure hunter @ Open road | A treasure hunter who travels a lot and envies people who have a home. | walk
+w | Survival | low | 3 | rat catcher @ Town house | A rat catcher who sees many fine houses and always finds hers too small. | work
+w | Survival | high | 1 | gem hunter @ Mining town | A top gem hunter who has a fortune in stones and still feels cheated. | angry
+w | Survival | high | 2 | treasure hunter @ Old ruins | A great treasure hunter who wants the treasures that kings once had. | walk
+w | Survival | high | 3 | explorer @ Ship | A famous explorer who is happy where nobody has been before her. | celebrate
+w | Nature | low | 1 | flower seller @ Market | A flower seller who sells bouquets all day and never gets one. | idle
+w | Nature | low | 2 | farmer @ Farm | A farmer with a good farm who grumbles about her neighbour’s harvest. | talk
+w | Nature | low | 3 | beekeeper @ Garden cottage | A beekeeper who has a quiet life and is less jealous than before. | work
+w | Nature | high | 1 | rare flower breeder @ Terraced hill | A great flower breeder who is unhappy when others grow her flowers too. | angry
+w | Nature | high | 2 | potion maker @ Laboratory | A famous potion maker who helps others look young and envies them for it. | idle
+w | Nature | high | 3 | gardener @ Manor | A great gardener who makes the most beautiful garden for somebody else. | work
+w | Animal Handling | low | 1 | bird keeper @ Castle | A bird keeper who is fond of her birds but envies them their feathers. | work
+w | Animal Handling | low | 2 | pigeon keeper @ Post station | A pigeon keeper who is happy because her pigeons always come home to her. | work
+w | Animal Handling | low | 3 | pig breeder @ Farm | A pig breeder who does well but wishes she had something more elegant. | idle
+w | Animal Handling | high | 1 | racehorse trainer @ Ranch | A famous racehorse trainer who never enjoys a win because others win too. | work
+w | Animal Handling | high | 2 | beast tamer @ Circus | A great beast tamer who is jealous because the crowd loves the beasts more. | work
+w | Animal Handling | high | 3 | griffin keeper @ Beast yard | A griffin keeper who is proud to have what hardly anyone else has. | work
+w | Cooking | low | 1 | maid @ Manor | A maid who cleans beautiful rooms and compares them with her own. | idle
+w | Cooking | low | 2 | sweet maker @ Shop | A sweet maker whose words are sour but whose sweets are very good. | work
+w | Cooking | low | 3 | food taster @ Castle | A food taster who eats well and complains about everyone who eats without danger. | talk
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who bakes wedding cakes and longs for her own wedding. | work
+w | Cooking | high | 2 | feast master @ Manor | A great feast master who works while all the others celebrate. | work
+w | Cooking | high | 3 | rich idler @ Manor | A rich lady who eats very well and wants whatever her guests are having. | rest
+w | Mining | low | 1 | gem hunter @ Mining town | A gem hunter who digs hard and grumbles about other people’s luck. | work
+w | Mining | low | 2 | gold digger @ Mining town | A gold digger who wants to be as rich as the people she envies. | work
+w | Mining | low | 3 | sculptor @ Art studio | A sculptor who would like somebody to make a statue of her. | idle
+w | Mining | high | 1 | gem cutter @ Shop | A famous gem cutter who enjoys being surrounded by precious stones all day. | rest
+w | Mining | high | 2 | mine owner @ Manor | A rich mine owner who is hurt that people only like her money. | idle
+w | Mining | high | 3 | gem hunter @ Mining town | A great gem hunter who cannot stop, because somebody might find a bigger one. | work
+w | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who makes wedding rings and feels a little hurt each time. | work
+w | Smithing | low | 2 | tinker @ Market | A tinker who mends old pots and envies the stalls with new ones. | work
+w | Smithing | low | 3 | enchanter @ Workshop | An enchanter who tells her customers that they do not deserve such good things. | talk
+w | Smithing | high | 1 | gem cutter @ Shop | A master gem cutter who finds it hard to part with her stones. | work
+w | Smithing | high | 2 | goldsmith @ Workshop | A great goldsmith who wears her own jewellery and loves being looked at. | walk
+w | Smithing | high | 3 | royal swordsmith @ Castle | A royal swordsmith who has the best post and fears losing it to someone. | work
+w | Crafting | low | 1 | potter @ Village | A village potter who likes her work and dislikes praise for other potters. | work
+w | Crafting | low | 2 | shoemaker @ Workshop | A shoemaker who makes dancing shoes and is never asked to dance. | work
+w | Crafting | low | 3 | glassblower @ Workshop | A glassblower who gets cross when others copy her pretty glasses. | angry
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who makes the toys she never had herself. | work
+w | Crafting | high | 2 | architect @ Town house | A great architect who builds palaces and finds her own house too plain. | idle
+w | Crafting | high | 3 | instrument maker @ Workshop | A great instrument maker who is hurt because only the musicians get applause. | work
+w | Tailoring | low | 1 | maid @ Manor | A maid who looks after her lady’s dresses and would love to wear them. | work
+w | Tailoring | low | 2 | hat maker @ Shop | A hat maker who likes a hat less once somebody else wears it well. | talk
+w | Tailoring | low | 3 | tailor @ Shop | A tailor who sews well and is pleased when customers come back to her. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Town house | A famous dressmaker who makes every lady want what the others are wearing. | work
+w | Tailoring | high | 2 | court tailor @ Castle | A court tailor who wants to be invited to the balls she sews for. | work
+w | Tailoring | high | 3 | costume maker @ Theatre | A great costume maker who thinks the actors get praised for her costumes. | angry
+w | Artistry | low | 1 | actor @ Theatre | An actress in small roles who is jealous of the leading lady. | idle
+w | Artistry | low | 2 | novelist @ Town house | A novelist who has a few loyal readers and wants everyone else’s too. | work
+w | Artistry | low | 3 | singer @ Theatre | A singer who sings sad songs well because she is always a little hurt. | work
+w | Artistry | high | 1 | forger @ Art studio | A master forger who paints the famous pictures she could never own. | work
+w | Artistry | high | 2 | actor @ Theatre | A celebrated actress who is very good at playing jealous women. | work
+w | Artistry | high | 3 | opera singer @ Theatre | A famous opera singer who is loved by everyone and always doubts it. | rest

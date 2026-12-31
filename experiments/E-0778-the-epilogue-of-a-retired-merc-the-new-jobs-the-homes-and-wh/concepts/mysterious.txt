@@ -1,0 +1,252 @@
+m | Melee | low | 1 | masked avenger @ Town house | A mysterious man who protects his small town and enjoys the talk about who he is. | attack
+m | Melee | low | 2 | night watchman @ Town house | A quiet man who likes walking the streets while everybody else is asleep. | walk
+m | Melee | low | 3 | monster hunter @ Open road | A man of few answers who hunts small monsters for villages and moves on. | walk
+m | Melee | high | 1 | masked avenger @ Town house | A famous masked hero whose real name the whole city wants to know. | attack
+m | Melee | high | 2 | monster hunter @ Open road | A great monster hunter who is known everywhere under different names. | attack
+m | Melee | high | 3 | sword teacher @ Fighting school | A master of the sword who never tells his students where he learned it. | work
+m | Ranged | low | 1 | forest warden @ Sacred grove | A secretive man who guards a quiet forest and feels at home there. | idle
+m | Ranged | low | 2 | night watchman @ Town house | A calm man who keeps watch at night and notices more than he reports. | idle
+m | Ranged | low | 3 | caravan guard @ Caravan | A caravan guard who likes that the travellers keep guessing about his past. | walk
+m | Ranged | high | 1 | monster hunter @ Open road | A famous hunter who stays calm because he always knows where the monster will come from. | attack
+m | Ranged | high | 2 | trick archer @ Circus | A star archer who loves it when nobody understands how he does his tricks. | work
+m | Ranged | high | 3 | royal huntsman @ Cabin in the woods | The king’s best huntsman, who likes living alone in the woods, away from questions. | rest
+m | Magic | low | 1 | fortune teller @ Cave home | A fortune teller who knows less about the future than his customers think. | talk
+m | Magic | low | 2 | stage magician @ Theatre | A small-town magician who enjoys keeping the secrets of his tricks. | work
+m | Magic | low | 3 | curse breaker @ Graveyard | A calm man who breaks curses for ordinary people and makes them less afraid. | work
+m | Magic | high | 1 | hypnotist @ Theatre | A famous hypnotist whose soft voice puts a whole theatre under his spell. | work
+m | Magic | high | 2 | necromancer @ Graveyard | A great necromancer who likes the company of the dead because they keep secrets. | talk
+m | Magic | high | 3 | wizard @ Wizard’s tower | A powerful wizard who lives in a tower and likes that people wonder about him. | idle
+m | Spirit | low | 1 | fortune teller @ Cave home | A gentle fortune teller who helps people mostly by asking them questions. | talk
+m | Spirit | low | 2 | ghost keeper @ Graveyard | A quiet man who looks after ghosts and gets along well with them. | talk
+m | Spirit | low | 3 | pilgrim @ Open road | A man with many old names who walks from temple to temple to find peace. | walk
+m | Spirit | high | 1 | necromancer @ Graveyard | A famous necromancer who learns many secrets from the dead and passes on few. | work
+m | Spirit | high | 2 | curse breaker @ Graveyard | A master curse breaker who once had a curse himself and understands his clients. | work
+m | Spirit | high | 3 | tea master @ Terraced hill | A great tea master who has found a peaceful life and says little about it. | leisure
+m | Leadership | low | 1 | ringmaster @ Circus | A mysterious man who runs a small circus and loves making the audience curious. | talk
+m | Leadership | low | 2 | night watch sergeant @ Town hall | A soft-spoken sergeant who leads the night watch well but explains too little. | work
+m | Leadership | low | 3 | caravan leader @ Caravan | A calm caravan leader who knows the safe roads but never says how. | walk
+m | Leadership | high | 1 | royal adviser @ Castle | An adviser who helps the king decide by asking him the right questions. | talk
+m | Leadership | high | 2 | ringmaster @ Circus | The head of a world-famous circus, who is its biggest mystery himself. | celebrate
+m | Leadership | high | 3 | theatre owner @ Theatre | The owner of a great theatre who likes to stay unseen behind the stage. | idle
+m | Negotiation | low | 1 | fence @ Shop | A dealer in stolen goods who asks no questions and answers none. | talk
+m | Negotiation | low | 2 | pawnbroker @ Shop | A discreet pawnbroker whom people trust with their troubles. | talk
+m | Negotiation | low | 3 | barkeep @ Tavern | A barkeep who hears everybody’s secrets and keeps them to himself. | idle
+m | Negotiation | high | 1 | antique dealer @ Shop | A famous antique dealer who sells old things by making people curious about them. | talk
+m | Negotiation | high | 2 | envoy @ Castle | A skilled envoy who gets far in talks because nobody knows what he is thinking. | talk
+m | Negotiation | high | 3 | innkeeper @ Tavern | The host of a famous inn, where guests who want no questions are welcome. | idle
+m | Intimidation | low | 1 | masked avenger @ Town house | A masked man who scares off petty crooks without having to fight much. | idle
+m | Intimidation | low | 2 | detective @ Town house | A detective who gets people to confess because they think he already knows everything. | work
+m | Intimidation | low | 3 | ringmaster @ Circus | The ringmaster of a small, spooky circus who enjoys giving people a pleasant fright. | talk
+m | Intimidation | high | 1 | cult leader @ Old ruins | A cult leader whose followers believe he knows far more than he does. | talk
+m | Intimidation | high | 2 | masked avenger @ Town house | A masked hero so feared that criminals leave the city because of him. | attack
+m | Intimidation | high | 3 | crime lord @ Tavern | A powerful crime lord who never raises his voice and whom few have seen. | rest
+m | Roguery | low | 1 | fortune teller @ Cave home | A fake fortune teller who is good at guessing what people want to hear. | work
+m | Roguery | low | 2 | hypnotist @ Theatre | A small-time hypnotist who has fun pretending to have strange powers. | work
+m | Roguery | low | 3 | relic dealer @ Shop | A relic dealer who will not say which of his relics are real. | talk
+m | Roguery | high | 1 | spy @ Tavern | A master spy who is happy living under yet another false name. | leisure
+m | Roguery | high | 2 | hypnotist @ Theatre | A celebrated hypnotist who learns people’s secrets on stage and never tells them. | work
+m | Roguery | high | 3 | stage magician @ Theatre | One of the world’s best magicians, who loves the moment when everybody is baffled. | celebrate
+m | Lore | low | 1 | relic dealer @ Shop | A man who runs a dusty little relic shop and enjoys the quiet. | leisure
+m | Lore | low | 2 | storyteller @ Tavern | A storyteller who annoys his listeners by always leaving out the ending. | talk
+m | Lore | low | 3 | detective @ Town house | A small-town detective who likes solving other people’s secrets more than sharing his own. | work
+m | Lore | high | 1 | antique dealer @ Shop | A leading expert on antiques who cares deeply about old and forgotten things. | work
+m | Lore | high | 2 | wanderer @ Open road | A very learned wanderer who shares a little knowledge wherever he goes, then leaves. | walk
+m | Lore | high | 3 | star watcher @ Wizard’s tower | A great star watcher who is glad that the sky still has secrets from him. | work
+m | Doctor | low | 1 | herbalist @ Swamp hut | A herbalist in the swamp whom the villagers find strange but trust. | work
+m | Doctor | low | 2 | ship’s doctor @ Ship | A ship’s doctor who calms his patients by never seeming worried. | talk
+m | Doctor | low | 3 | apothecary @ Shop | A discreet apothecary to whom people bring their embarrassing problems. | talk
+m | Doctor | high | 1 | herbalist @ Swamp hut | A famous healer who lives hidden in a swamp and is hard to find. | work
+m | Doctor | high | 2 | apothecary @ Shop | A brilliant apothecary who never tells anybody what is in his medicine. | work
+m | Doctor | high | 3 | royal physician @ Castle | The royal physician, who guards the health of the king and his secrets. | idle
+m | Alchemy | low | 1 | potion maker @ Swamp hut | A man who brews simple potions and likes making them seem mysterious. | work
+m | Alchemy | low | 2 | perfume maker @ Shop | A perfume maker who enjoys finding the right scent for each person. | work
+m | Alchemy | low | 3 | candle maker @ Temple | A quiet man who makes candles for a temple and likes the soft light. | work
+m | Alchemy | high | 1 | alchemist @ Laboratory | A famous alchemist who lets people believe he has found the secret of eternal life. | work
+m | Alchemy | high | 2 | witch @ Swamp hut | A powerful male witch who helps people but likes them slightly afraid of him. | idle
+m | Alchemy | high | 3 | perfume maker @ Shop | A world-famous perfume maker who guards his recipes and puts no name on them. | work
+m | Athletics | low | 1 | ferryman @ Fishing village | A ferryman who listens to his passengers and tells them nothing about himself. | idle
+m | Athletics | low | 2 | wanderer @ Open road | A man who never stays long enough for people to get to know him. | walk
+m | Athletics | low | 3 | gravekeeper @ Graveyard | A calm man who digs graves and does not mind the lonely work. | work
+m | Athletics | high | 1 | wanderer @ Open road | A tireless wanderer who has crossed the whole world and has a name in every country. | walk
+m | Athletics | high | 2 | dancer @ Theatre | A celebrated dancer who can show feelings that he would never talk about. | work
+m | Athletics | high | 3 | masseur @ Hot spring | A renowned masseur who can tell a lot about people from their tired backs. | work
+m | Survival | low | 1 | wanderer @ Open road | A man without a home who is content to sleep under the open sky. | rest
+m | Survival | low | 2 | swamp guide @ Swamp hut | A swamp guide who knows the safe paths and enjoys making travellers a little nervous. | walk
+m | Survival | low | 3 | ferryman @ Village | A village ferryman who likes the fog, the river and the slow days. | rest
+m | Survival | high | 1 | wanderer @ Open road | A legendary wanderer whom many people talk about but few have met. | walk
+m | Survival | high | 2 | treasure hunter @ Open road | A famous treasure hunter who cares more about the mystery than the gold. | walk
+m | Survival | high | 3 | hermit @ Cave home | A famous hermit who wants to be alone but enjoys the rumours about him. | rest
+m | Nature | low | 1 | potion maker @ Swamp hut | A man who gathers swamp plants for his potions and lives in peace. | leisure
+m | Nature | low | 2 | druid @ Sacred grove | A soft-spoken druid who looks after old trees and keeps their secrets. | idle
+m | Nature | low | 3 | mushroom grower @ Cave home | A man who is happy growing mushrooms in the dark and quiet. | work
+m | Nature | high | 1 | forest sage @ Sacred grove | A wise man of the forest who answers every question with another question. | talk
+m | Nature | high | 2 | potion maker @ Swamp hut | A master of rare plants whose potions work, though nobody knows why. | work
+m | Nature | high | 3 | tea master @ Terraced hill | A great tea master who understands his plants better than he understands people. | work
+m | Animal Handling | low | 1 | snake charmer @ Market | A snake charmer who enjoys the curious looks of the market crowd. | work
+m | Animal Handling | low | 2 | camel driver @ Caravan | A camel driver who tells his real thoughts only to his camels. | walk
+m | Animal Handling | low | 3 | pigeon keeper @ Town house | A man who keeps messenger pigeons and is trusted with secret letters. | work
+m | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who stays perfectly calm with the deadliest snakes. | work
+m | Animal Handling | high | 2 | dragon keeper @ Cave home | A man who looks after a dragon and keeps its home a secret. | idle
+m | Animal Handling | high | 3 | falconer @ Castle | A king’s falconer who is close to his birds and distant with the court. | work
+m | Cooking | low | 1 | barkeep @ Tavern | A barkeep who serves good simple food and lets his guests guess about him. | work
+m | Cooking | low | 2 | food taster @ Castle | A food taster who knows a lot about poison and stays amused by the danger. | idle
+m | Cooking | low | 3 | innkeeper @ Tavern | A man who used to be always on the move and now likes running an inn. | rest
+m | Cooking | high | 1 | innkeeper @ Tavern | An innkeeper whose food is famous and whose recipes are a secret. | work
+m | Cooking | high | 2 | tea master @ Terraced hill | A master of tea whose guests come for the calm as much as the taste. | work
+m | Cooking | high | 3 | winemaker @ Terraced hill | A great winemaker who is patient and lets good things take their time. | leisure
+m | Mining | low | 1 | treasure hunter @ Open road | A treasure hunter who finds little but enjoys the search. | walk
+m | Mining | low | 2 | stonemason @ Graveyard | A man who carves gravestones and thinks about the names he has left behind. | work
+m | Mining | low | 3 | archaeologist @ Library | An archaeologist who enjoys old riddles and is in no hurry to solve them. | leisure
+m | Mining | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who always seems to know where to dig. | work
+m | Mining | high | 2 | gem cutter @ Shop | A master gem cutter who loves bringing out what is hidden in a stone. | work
+m | Mining | high | 3 | stonemason @ Graveyard | A renowned stonemason who builds hidden rooms into the tombs of kings. | work
+m | Smithing | low | 1 | enchanter @ Wizard’s tower | An enchanter who puts small spells on everyday things and likes the quiet work. | work
+m | Smithing | low | 2 | locksmith @ Shop | A locksmith who is good at locks because he likes keeping things secret. | work
+m | Smithing | low | 3 | tinker @ Open road | A travelling tinker who is a welcome stranger in every village. | walk
+m | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who warns buyers about his magic blades, but never tells them everything. | talk
+m | Smithing | high | 2 | gem cutter @ Shop | A gem cutter to the rich who never tells who bought what. | idle
+m | Smithing | high | 3 | weaponsmith @ Workshop | A master weaponsmith who asks every customer whether they really need a sword. | talk
+m | Crafting | low | 1 | puppeteer @ Theatre | A puppeteer who likes being the unseen man behind the show. | work
+m | Crafting | low | 2 | candle maker @ Temple | A candle maker who has found a calm life among people who respect silence. | rest
+m | Crafting | low | 3 | coffin maker @ Graveyard | A coffin maker who is gentle with the grieving and not afraid of death. | work
+m | Crafting | high | 1 | golem maker @ Wizard’s tower | A famous golem maker who likes helpers that obey and never ask questions. | work
+m | Crafting | high | 2 | clockmaker @ Workshop | A master clockmaker who builds secret parts into his clocks for his own pleasure. | work
+m | Crafting | high | 3 | stonemason @ Graveyard | A great stonemason whose work is famous although he never signs it. | work
+m | Tailoring | low | 1 | flying carpet weaver @ Caravan | A carpet weaver who travels with a caravan and likes belonging nowhere. | leisure
+m | Tailoring | low | 2 | hat maker @ Shop | A hat maker who likes helping people look a bit more mysterious. | work
+m | Tailoring | low | 3 | weaver @ Workshop | A weaver who enjoys quiet work that leaves him alone with his thoughts. | work
+m | Tailoring | high | 1 | flying carpet weaver @ Shop | A master whose carpets fly best of all, and who will not say why. | work
+m | Tailoring | high | 2 | costume maker @ Theatre | A famous costume maker who loves turning people into somebody else. | work
+m | Tailoring | high | 3 | tapestry weaver @ Workshop | A great tapestry weaver who hides his own past in his pictures. | work
+m | Artistry | low | 1 | storyteller @ Tavern | A storyteller who never admits that some of the stories are about him. | talk
+m | Artistry | low | 2 | novelist @ Town house | A man who writes simple mystery novels and makes a modest living from them. | work
+m | Artistry | low | 3 | puppeteer @ Market | A market puppeteer who is softer and funnier with his puppets than without them. | work
+m | Artistry | high | 1 | novelist @ Town house | A famous novelist who writes under a false name and enjoys the guessing. | leisure
+m | Artistry | high | 2 | forger @ Town house | A master forger who is proud of his work but can tell nobody about it. | work
+m | Artistry | high | 3 | singer @ Tavern | A famous singer with a smoky voice who never explains his sad songs. | work
+w | Melee | low | 1 | masked avenger @ Town house | A masked woman who helps her neighbours at night and hides it by day. | idle
+w | Melee | low | 2 | night watchman @ Town house | A woman who likes the night and feels at ease guarding a sleeping town. | walk
+w | Melee | low | 3 | pirate @ Ship | A pirate on a small ship whose crew knows her only by a made-up name. | attack
+w | Melee | high | 1 | masked avenger @ Town house | A famous masked heroine who sometimes finds it lonely that nobody knows her. | rest
+w | Melee | high | 2 | pirate @ Ship | A feared pirate who enjoys the wild stories told about her. | attack
+w | Melee | high | 3 | arena champion @ Arena | An arena champion who wins easily because nobody can guess her next move. | celebrate
+w | Ranged | low | 1 | trick archer @ Circus | A circus archer who makes easy tricks look like magic. | work
+w | Ranged | low | 2 | forest warden @ Sacred grove | A forest warden who sees everybody who comes in and is rarely seen herself. | walk
+w | Ranged | low | 3 | beacon keeper @ Harbour | A woman who tends the harbour beacon and likes watching ships from far away. | idle
+w | Ranged | high | 1 | trick archer @ Circus | A world-famous archer who performs under a stage name and tells nobody her real one. | celebrate
+w | Ranged | high | 2 | royal huntsman @ Castle | The royal huntress, who always knows where the animals are and just smiles when asked. | idle
+w | Ranged | high | 3 | bowyer @ Cabin in the woods | A master bowyer who works alone in the woods and chooses her customers herself. | work
+w | Magic | low | 1 | fortune teller @ Cave home | A fortune teller who gives vague answers and lets people work out the rest. | talk
+w | Magic | low | 2 | witch @ Swamp hut | A small-time witch who enjoys her bad reputation although she is quite kind. | work
+w | Magic | low | 3 | hypnotist @ Theatre | A hypnotist with a soft voice who helps tired people relax. | work
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who asks people whether they truly want what they wish for. | talk
+w | Magic | high | 2 | hypnotist @ Circus | The star hypnotist of a big circus, whom everybody finds a little frightening. | work
+w | Magic | high | 3 | stage magician @ Theatre | A great magician who lets people wonder whether her magic is real. | work
+w | Spirit | low | 1 | fortune teller @ Circus | A circus fortune teller who mostly gives people comfort and a little hope. | talk
+w | Spirit | low | 2 | shaman @ Sacred grove | A shaman who listens to the spirits and tells people only part of it. | work
+w | Spirit | low | 3 | curse breaker @ Graveyard | A curse breaker who finds that most of her customers are not cursed at all. | talk
+w | Spirit | high | 1 | shaman @ Sacred grove | A great shaman who is at peace among spirits as mysterious as she is. | work
+w | Spirit | high | 2 | necromancer @ Graveyard | A renowned necromancer who lets the living say goodbye to their dead. | work
+w | Spirit | high | 3 | cult leader @ Old ruins | A cult leader who said very little and somehow gained many followers. | idle
+w | Leadership | low | 1 | theatre owner @ Theatre | The owner of a small theatre who loves being surrounded by people playing roles. | leisure
+w | Leadership | low | 2 | caravan leader @ Nomad camp | A caravan leader who is good to her people but keeps them guessing. | work
+w | Leadership | low | 3 | ringmaster @ Circus | A ringmaster who gives a home to people who want to forget their past. | talk
+w | Leadership | high | 1 | ringmaster @ Circus | A famous ringmaster who knows exactly how to keep an audience waiting. | work
+w | Leadership | high | 2 | royal adviser @ Castle | A royal adviser who guides the queen quietly and stays in the background. | idle
+w | Leadership | high | 3 | ship’s captain @ Ship | A great captain whose crew follows her without knowing where they are going. | work
+w | Negotiation | low | 1 | pawnbroker @ Shop | A pawnbroker who can tell what people are hiding and is kind about it. | talk
+w | Negotiation | low | 2 | barkeep @ Tavern | A barkeep whose regulars come back to find out more about her. | talk
+w | Negotiation | low | 3 | matchmaker @ Town house | A matchmaker who sees who belongs together but says nothing about her own heart. | talk
+w | Negotiation | high | 1 | antique dealer @ Shop | A top antique dealer who gets high prices by saying very little. | idle
+w | Negotiation | high | 2 | royal adviser @ Castle | An adviser who settles quarrels at court because she knows everybody’s secrets. | talk
+w | Negotiation | high | 3 | caravan trader @ Caravan | A rich trader who does business in many lands under many names. | walk
+w | Intimidation | low | 1 | masked avenger @ Town house | A masked woman who frightens local bullies and has fun doing it. | attack
+w | Intimidation | low | 2 | auctioneer @ Market | A soft-voiced auctioneer who makes the bidders nervous and gets good prices. | work
+w | Intimidation | low | 3 | ringmaster @ Circus | A ringmaster who never shouts because one quiet word from her is enough. | idle
+w | Intimidation | high | 1 | cult leader @ Old ruins | A feared cult leader who enjoys being a mystery to her own followers. | work
+w | Intimidation | high | 2 | detective @ Town house | A famous detective who waits in silence until the guilty start to talk. | work
+w | Intimidation | high | 3 | crime lord @ Tavern | A crime boss who rules the city because everybody fears what she might know. | talk
+w | Roguery | low | 1 | fortune teller @ Circus | A fortune teller without any gift who simply watches people very closely. | work
+w | Roguery | low | 2 | hypnotist @ Theatre | A hypnotist who is partly a fraud and does not mind if people suspect it. | work
+w | Roguery | low | 3 | thief @ Town house | A small-time thief whose neighbours wonder what she does for a living. | walk
+w | Roguery | high | 1 | hypnotist @ Circus | A famous hypnotist who tricks whole crowds and leaves them happy about it. | celebrate
+w | Roguery | high | 2 | spy @ Castle | A master spy at court who sometimes gets tired of playing somebody else. | rest
+w | Roguery | high | 3 | thief @ Town house | A legendary thief who steals for the thrill and loves being talked about. | leisure
+w | Lore | low | 1 | relic dealer @ Shop | A relic dealer who admits that she does not know what half her relics do. | talk
+w | Lore | low | 2 | novelist @ Town house | A novelist who uses her own past and tells readers it is all invented. | leisure
+w | Lore | low | 3 | bookseller @ Shop | A bookseller who is good at finding the right book for each customer. | walk
+w | Lore | high | 1 | antique dealer @ Shop | A famous antique dealer who knows the dark history of everything she sells. | work
+w | Lore | high | 2 | novelist @ Town house | A celebrated mystery writer whose readers never guess the ending. | work
+w | Lore | high | 3 | star watcher @ Wizard’s tower | A great star watcher who likes being alone at night with her thoughts. | work
+w | Doctor | low | 1 | herbalist @ Swamp hut | A herbalist who heals people quietly and wants no thanks for it. | work
+w | Doctor | low | 2 | apothecary @ Shop | An apothecary who enjoys looking after a small town and its little secrets. | work
+w | Doctor | low | 3 | bath keeper @ Hot spring | A bath keeper who enjoys the steam, the warmth and the guests’ gossip. | rest
+w | Doctor | high | 1 | herbalist @ Swamp hut | A master herbalist whom people travel far to see, though she tells them little. | talk
+w | Doctor | high | 2 | apothecary @ Shop | A renowned apothecary who knows every poison and uses that knowledge to heal. | work
+w | Doctor | high | 3 | masseur @ Hot spring | A famous masseuse whose guests relax and tell her everything. | work
+w | Alchemy | low | 1 | witch @ Swamp hut | A swamp witch who sells simple remedies and lets people think they are magic. | talk
+w | Alchemy | low | 2 | perfume maker @ Shop | A perfume maker who believes that a scent should make people wonder. | leisure
+w | Alchemy | low | 3 | potion maker @ Swamp hut | A potion maker who likes to experiment and is not always sure what will happen. | work
+w | Alchemy | high | 1 | witch @ Swamp hut | A legendary witch who seems never to grow older and will not explain it. | idle
+w | Alchemy | high | 2 | perfume maker @ Shop | A great perfume maker who creates secret scents for the rich and powerful. | work
+w | Alchemy | high | 3 | potion maker @ Swamp hut | A master potion maker who refuses to sell people potions they would regret. | angry
+w | Athletics | low | 1 | dancer @ Theatre | A veil dancer in a small theatre who likes to leave the audience curious. | work
+w | Athletics | low | 2 | wanderer @ Open road | A woman who takes a new name in each town and enjoys starting again. | walk
+w | Athletics | low | 3 | ferryman @ Fishing village | A ferrywoman who likes the calm water and the short talks with strangers. | talk
+w | Athletics | high | 1 | juggler @ Circus | A famous juggler with such quick hands that people suspect magic. | work
+w | Athletics | high | 2 | dancer @ Theatre | A great dancer who is admired by everybody and truly known by nobody. | rest
+w | Athletics | high | 3 | wanderer @ Open road | A great traveller who cannot settle down and does not like to say why. | walk
+w | Survival | low | 1 | swamp guide @ Swamp hut | A swamp guide who is at home in the fog and never gets lost. | walk
+w | Survival | low | 2 | hermit @ Cave home | A woman who is tired of her many names and enjoys needing none. | rest
+w | Survival | low | 3 | guide @ Nomad camp | A desert guide who gets travellers through safely but never explains her route. | walk
+w | Survival | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who tells people only about half of what she finds. | celebrate
+w | Survival | high | 2 | wanderer @ Open road | A legendary wanderer who helps people in danger and is gone before they can thank her. | walk
+w | Survival | high | 3 | ship’s captain @ Ship | A famous captain who sails to places that are on no map. | idle
+w | Nature | low | 1 | herbalist @ Swamp hut | A herbalist who loves the strange plants that other people are afraid of. | leisure
+w | Nature | low | 2 | druid @ Sacred grove | A druid who lives quietly among the trees and has nothing to hide from them. | rest
+w | Nature | low | 3 | date grower @ Nomad camp | A mysterious woman who is surprised how much she likes an ordinary life growing dates. | work
+w | Nature | high | 1 | forest sage @ Sacred grove | A sage of the forest who helps people find their own answers. | talk
+w | Nature | high | 2 | potion maker @ Swamp hut | A potion maker who knows secret places where the rarest plants grow. | walk
+w | Nature | high | 3 | winemaker @ Terraced hill | A famous winemaker who smiles and says nothing when asked for her secret. | idle
+w | Animal Handling | low | 1 | snake charmer @ Market | A snake charmer who likes her snakes because they are quiet and misunderstood. | leisure
+w | Animal Handling | low | 2 | bird keeper @ Sacred grove | A woman who keeps ravens and lets people think they tell her things. | idle
+w | Animal Handling | low | 3 | camel driver @ Nomad camp | A camel driver who enjoys long silent days and evenings by the fire. | rest
+w | Animal Handling | high | 1 | snake charmer @ Circus | A celebrated snake charmer whose slow, calm act makes the whole circus hold its breath. | work
+w | Animal Handling | high | 2 | falconer @ Castle | A royal falconer who trains the birds that carry the castle’s secret messages. | work
+w | Animal Handling | high | 3 | dragon keeper @ Cave home | A dragon keeper who has a deep trust with her dragon and cannot explain it. | talk
+w | Cooking | low | 1 | frog catcher @ Swamp hut | A frog catcher who cooks good soup and does not say what is in it. | work
+w | Cooking | low | 2 | barkeep @ Tavern | A barkeep who seems to know what each guest needs before they ask. | work
+w | Cooking | low | 3 | bath keeper @ Hot spring | A bath keeper who gives tired guests hot food and asks them no questions. | idle
+w | Cooking | high | 1 | tea master @ Terraced hill | A great tea master who likes long silences and good company. | leisure
+w | Cooking | high | 2 | sweet maker @ Shop | A famous sweet maker who loves surprising people with what is inside. | work
+w | Cooking | high | 3 | innkeeper @ Tavern | The owner of a famous inn who knows her guests well, but they hardly know her. | talk
+w | Mining | low | 1 | archaeologist @ Old ruins | An archaeologist who feels close to people whose names have been forgotten. | work
+w | Mining | low | 2 | gem hunter @ Cave home | A gem hunter who lives in her cave and tells nobody where she digs. | work
+w | Mining | low | 3 | treasure hunter @ Open road | A treasure hunter who hints at great finds but has made only small ones. | talk
+w | Mining | high | 1 | gem cutter @ Shop | A renowned gem cutter who is patient and never makes a careless cut. | work
+w | Mining | high | 2 | treasure hunter @ Old ruins | A great treasure hunter who leaves some tombs closed and does not say why. | idle
+w | Mining | high | 3 | archaeologist @ Library | A leading archaeologist who annoys other scholars by keeping her discoveries to herself. | leisure
+w | Smithing | low | 1 | enchanter @ Wizard’s tower | An enchanter who makes lucky charms and is not sure that they work. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | A goldsmith who makes rings and lockets for people with secret loves. | work
+w | Smithing | low | 3 | tinker @ Open road | A tinker who mends pots, hears the news and is soon gone again. | walk
+w | Smithing | high | 1 | enchanter @ Wizard’s tower | A famous enchanter who lives apart in her tower and rarely lets anybody in. | leisure
+w | Smithing | high | 2 | gem cutter @ Shop | A master gem cutter who is most interested in stones with a dark past. | work
+w | Smithing | high | 3 | furnace mage @ Workshop | A great furnace mage who works with strange fire and lets nobody watch. | angry
+w | Crafting | low | 1 | candle maker @ Workshop | A candle maker who loves dim light and makes a decent living from it. | work
+w | Crafting | low | 2 | lighthouse keeper @ Harbour | A lighthouse keeper who likes being alone and being wondered about by the town. | idle
+w | Crafting | low | 3 | puppeteer @ Theatre | A puppeteer who can say things through her puppets that she never says herself. | work
+w | Crafting | high | 1 | golem maker @ Wizard’s tower | A great golem maker who has grown fonder of her silent golems than she admits. | talk
+w | Crafting | high | 2 | tunnel builder @ Town house | A master builder of secret passages who never tells where they are. | work
+w | Crafting | high | 3 | stonemason @ Graveyard | A famous stonemason who gives forgotten people beautiful graves. | work
+w | Tailoring | low | 1 | flying carpet weaver @ Caravan | A travelling weaver whose carpets fly a little, which is enough for her customers. | work
+w | Tailoring | low | 2 | maid @ Castle | A castle maid who hears everything because nobody pays attention to her. | walk
+w | Tailoring | low | 3 | hat maker @ Shop | A hat maker who is best at veils and wide hats that hide the face. | work
+w | Tailoring | high | 1 | flying carpet weaver @ Caravan | A famous carpet weaver who is always on the move and hard to find. | walk
+w | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who understands disguises better than anybody. | work
+w | Tailoring | high | 3 | dressmaker to the rich @ Town house | A sought-after dressmaker who hears the secrets of rich ladies and keeps them. | talk
+w | Artistry | low | 1 | storyteller @ Nomad camp | A storyteller by the fire who lets people wonder which stories are true. | talk
+w | Artistry | low | 2 | tattooist @ Art studio | A tattooist who asks people what their tattoo means but never explains her own. | work
+w | Artistry | low | 3 | actor @ Theatre | An actress in a small theatre who is happy to be somebody new every evening. | work
+w | Artistry | high | 1 | dancer @ Theatre | A world-famous dancer about whose past there are many rumours, all of which she likes. | work
+w | Artistry | high | 2 | forger @ Art studio | A brilliant forger who is amused that her paintings hang under famous names. | work
+w | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist who understands people quickly and draws what they cannot say. | work

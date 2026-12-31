@@ -1,0 +1,252 @@
+m | Melee | low | 1 | sword teacher @ Fighting school | A proud fighter who teaches people to fight with honour. | work
+m | Melee | low | 2 | monster hunter @ Open road | A warrior who hunts monsters and still hopes to meet a worthy one. | attack
+m | Melee | low | 3 | weaponsmith @ Workshop | A swordsman who makes plain, good swords and is proud of them. | idle
+m | Melee | high | 1 | royal champion @ Arena | A proud man who fights for the king’s honour and loves it. | attack
+m | Melee | high | 2 | sword teacher @ Fighting school | A famous swordsman who hopes one of his students will beat him. | work
+m | Melee | high | 3 | arena champion @ Arena | A champion who wins every fight and respects everyone he beats. | celebrate
+m | Ranged | low | 1 | monster hunter @ Open road | A proud archer who protects travellers and does not want to be pitied. | walk
+m | Ranged | low | 2 | hunter @ Cabin in the woods | A warrior who hunts for his food and respects the animals. | attack
+m | Ranged | low | 3 | gatekeeper @ Castle | A proud man who finds guarding a gate dull but does it well. | idle
+m | Ranged | high | 1 | royal champion @ Castle | A great archer who swore an oath to the queen and keeps it. | idle
+m | Ranged | high | 2 | arena champion @ Arena | A champion archer who is waiting for somebody better than him. | attack
+m | Ranged | high | 3 | monster hunter @ Open road | A famous hunter who faces the most dangerous monsters and is happy. | attack
+m | Magic | low | 1 | furnace mage @ Workshop | A proud man who keeps the furnace hot and likes hard, honest work. | work
+m | Magic | low | 2 | curse breaker @ Graveyard | A warrior who breaks curses because he thinks they are for cowards. | work
+m | Magic | low | 3 | enchanter @ Workshop | A proud man who puts magic on swords, but only for honourable fighters. | work
+m | Magic | high | 1 | curse breaker @ Graveyard | A great curse breaker who frees dead warriors so they can rest. | work
+m | Magic | high | 2 | archmage @ Wizard’s tower | A proud archmage who earned his post and expects others to earn theirs. | talk
+m | Magic | high | 3 | furnace mage @ Workshop | A master of fire who enjoys testing his strength against the greatest furnace. | work
+m | Spirit | low | 1 | gravekeeper @ Graveyard | A warrior who looks after the graves of friends and enemies alike. | idle
+m | Spirit | low | 2 | shaman @ Nomad camp | A proud man who is back with his people and leads their prayers. | work
+m | Spirit | low | 3 | hermit @ Mountain hut | A warrior who lives alone and is learning to be at peace. | rest
+m | Spirit | high | 1 | shaman @ Nomad camp | A great shaman who keeps the old customs of his people alive. | work
+m | Spirit | high | 2 | exorcist @ Graveyard | A famous exorcist who finds evil spirits to be worthy opponents. | attack
+m | Spirit | high | 3 | ghost keeper @ Graveyard | A proud man who lives with the ghosts of warriors and likes their company. | talk
+m | Leadership | low | 1 | drill sergeant @ Castle | A strict man who trains soldiers and accepts no excuses. | angry
+m | Leadership | low | 2 | caravan leader @ Nomad camp | A proud man who leads his people safely from place to place. | walk
+m | Leadership | low | 3 | sheriff @ Town hall | An honourable sheriff who treats everyone in town the same. | idle
+m | Leadership | high | 1 | arena trainer @ Arena | A great trainer who teaches his fighters to lose with honour too. | work
+m | Leadership | high | 2 | captain of the guard @ Castle | A proud captain who would die for the people he guards. | work
+m | Leadership | high | 3 | lord @ Castle | A warrior who became a lord and wants to deserve the title. | work
+m | Negotiation | low | 1 | harbour master @ Harbour | A proud harbour master who gets angry when captains lie to him. | angry
+m | Negotiation | low | 2 | lawyer @ Town hall | An honest lawyer who treats every case like a fair fight. | work
+m | Negotiation | low | 3 | toll collector @ Post station | A proud man who does a small job honestly and takes no bribes. | idle
+m | Negotiation | high | 1 | envoy @ Castle | A proud envoy who speaks for his people at foreign courts. | work
+m | Negotiation | high | 2 | guild master @ Town hall | A guild master who always keeps his word and is trusted for it. | talk
+m | Negotiation | high | 3 | royal adviser @ Castle | A plain-spoken adviser who tells the king the truth and dislikes flatterers. | talk
+m | Intimidation | low | 1 | drill sergeant @ Castle | A hard sergeant who scares the recruits and is proud when they improve. | work
+m | Intimidation | low | 2 | arena announcer @ Arena | A warrior with a deep voice who gives every fighter fair praise. | work
+m | Intimidation | low | 3 | gatekeeper @ Castle | A stern gatekeeper whom nobody dares to challenge, which disappoints him. | idle
+m | Intimidation | high | 1 | arena trainer @ Arena | A feared trainer who has no patience for fighters who use tricks. | angry
+m | Intimidation | high | 2 | captain of the guard @ Castle | A famous captain who keeps the castle safe just by standing there. | idle
+m | Intimidation | high | 3 | drill sergeant @ Fighting school | A hard teacher who makes people brave and is loved for it. | work
+m | Roguery | low | 1 | masked avenger @ Town house | A proud man who protects the weak but dislikes hiding his face. | attack
+m | Roguery | low | 2 | relic dealer @ Shop | An honest dealer in old weapons who respects the warriors who carried them. | talk
+m | Roguery | low | 3 | gem hunter @ Mining town | A proud man who searches for gems and likes earning every one. | walk
+m | Roguery | high | 1 | masked avenger @ Town house | A famous avenger who always gives his enemies a fair fight. | attack
+m | Roguery | high | 2 | pirate @ Ship | A proud pirate who fights strong ships and leaves weak ones alone. | celebrate
+m | Roguery | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who brings lost treasures back to his people. | walk
+m | Lore | low | 1 | storyteller @ Nomad camp | A warrior who tells his people about their brave ancestors. | work
+m | Lore | low | 2 | lawyer @ Town hall | A proud lawyer who knows the law well and hates dirty tricks. | angry
+m | Lore | low | 3 | archaeologist @ Old ruins | A warrior who digs up old battlefields and treats the dead with respect. | work
+m | Lore | high | 1 | historian @ Library | A great historian who writes fairly about both sides of every war. | work
+m | Lore | high | 2 | judge @ Town hall | A stern judge who is fair to everyone and hates excuses. | work
+m | Lore | high | 3 | explorer @ Ship | A proud explorer who sails to unknown lands to bring his people honour. | idle
+m | Doctor | low | 1 | ship’s doctor @ Ship | A tough doctor who treats sailors and does not pity them. | work
+m | Doctor | low | 2 | village healer @ Village | A warrior who finds that healing people is honourable work too. | work
+m | Doctor | low | 3 | doctor @ House of healing | A proud doctor who respects the courage of his patients. | talk
+m | Doctor | high | 1 | surgeon @ House of healing | A great surgeon who fights death every day and hates to lose. | work
+m | Doctor | high | 2 | mountain rescuer @ Mountain hut | A brave rescuer who has sworn to leave nobody on the mountain. | walk
+m | Doctor | high | 3 | royal physician @ Castle | A proud physician who treats the king and the servants with equal care. | work
+m | Alchemy | low | 1 | brewer @ Tavern | A warrior who brews strong beer and likes drinking to the dead. | work
+m | Alchemy | low | 2 | food taster @ Castle | A proud man who guards his lord from poison, which he despises. | idle
+m | Alchemy | low | 3 | firework maker @ Laboratory | A warrior who makes fireworks to honour victories and fallen soldiers. | work
+m | Alchemy | high | 1 | brewer @ Tavern | A famous brewer who makes the old beer of his people. | work
+m | Alchemy | high | 2 | winemaker @ Terraced hill | A proud winemaker who works hard for every harvest and enjoys the quiet. | rest
+m | Alchemy | high | 3 | firework maker @ Laboratory | A great firework maker who wants a rival as good as he is. | idle
+m | Athletics | low | 1 | wrestling coach @ Fighting school | A strong man who likes wrestling because it is a plain, fair fight. | work
+m | Athletics | low | 2 | gravekeeper @ Graveyard | A strong man who digs graves and thinks every dead person deserves respect. | idle
+m | Athletics | low | 3 | mountain guide @ Mountain hut | A proud guide who respects the mountain like a strong opponent. | walk
+m | Athletics | high | 1 | wrestling champion @ Arena | A great wrestler who is happiest when his opponent is strong. | celebrate
+m | Athletics | high | 2 | wrestling coach @ Fighting school | A famous coach who judges people by their effort, not by their wins. | talk
+m | Athletics | high | 3 | wanderer @ Open road | A warrior who walks the world looking for somebody who can beat him. | walk
+m | Survival | low | 1 | monster hunter @ Open road | A tough man who hunts monsters for villages and asks only fair pay. | walk
+m | Survival | low | 2 | hunter @ Cabin in the woods | A proud man who lives by his own hands and needs little. | rest
+m | Survival | low | 3 | beacon keeper @ Mountain hut | A loyal man who keeps watch alone so that others can sleep. | idle
+m | Survival | high | 1 | monster hunter @ Open road | A great hunter who fights monsters face to face and never uses traps. | attack
+m | Survival | high | 2 | royal huntsman @ Castle | A proud huntsman who thinks most nobles at the hunt are cowards. | angry
+m | Survival | high | 3 | griffin keeper @ Beast yard | A warrior who loves griffins because they are as proud as he is. | idle
+m | Nature | low | 1 | falconer @ Castle | A proud man who enjoys quiet days with his falcons. | idle
+m | Nature | low | 2 | forest warden @ Sacred grove | A warrior who guards the holy forest of his people. | walk
+m | Nature | low | 3 | farmer @ Farm | A warrior who finds that farming is hard and honest work. | work
+m | Nature | high | 1 | royal huntsman @ Castle | A great huntsman who takes only what is needed from the forest. | walk
+m | Nature | high | 2 | falconer @ Castle | A famous falconer who is proud to serve at the royal court. | talk
+m | Nature | high | 3 | druid @ Sacred grove | A strong druid who has sworn to protect the old trees. | work
+m | Animal Handling | low | 1 | horse breeder @ Ranch | A warrior who breeds strong, brave horses and is fond of them. | work
+m | Animal Handling | low | 2 | falconer @ Castle | A proud man who had to earn the trust of his falcons. | work
+m | Animal Handling | low | 3 | cattle breeder @ Nomad camp | A warrior who is back home and keeps cattle as his fathers did. | walk
+m | Animal Handling | high | 1 | griffin keeper @ Beast yard | A famous griffin keeper who finds taming them as hard as a battle. | work
+m | Animal Handling | high | 2 | horse breeder @ Ranch | A great breeder who sells his war horses only to people he respects. | talk
+m | Animal Handling | high | 3 | falconer @ Castle | A master falconer who admires his birds because they hunt without fear. | idle
+m | Cooking | low | 1 | butcher @ Shop | A proud butcher who works cleanly and never cheats his customers. | work
+m | Cooking | low | 2 | ship’s cook @ Ship | A warrior who thinks cooking has no glory but does it well. | work
+m | Cooking | low | 3 | brewer @ Temple | A warrior who brews beer for the temple and likes the peace there. | rest
+m | Cooking | high | 1 | palace cook @ Castle | A strict cook who runs the palace kitchen like an army. | angry
+m | Cooking | high | 2 | feast master @ Castle | A proud man who holds great feasts to honour brave people. | celebrate
+m | Cooking | high | 3 | ship’s cook @ Ship | A famous cook who serves the food of his people at sea. | work
+m | Mining | low | 1 | stonemason @ Graveyard | A warrior who carves gravestones so that the dead are remembered. | work
+m | Mining | low | 2 | quarry worker @ Mining town | A strong man who likes breaking stone because it is honest work. | work
+m | Mining | low | 3 | miner @ Mining town | A proud miner who respects the other miners because they are brave. | rest
+m | Mining | high | 1 | stonemason @ Graveyard | A master mason who builds great tombs for fallen heroes. | work
+m | Mining | high | 2 | mine foreman @ Mining town | A proud foreman who never sends his miners where he would not go. | talk
+m | Mining | high | 3 | sculptor @ Art studio | A great sculptor who makes stone statues of warriors from both sides. | work
+m | Smithing | low | 1 | weaponsmith @ Workshop | A proud smith who makes honest weapons and is hurt by complaints. | angry
+m | Smithing | low | 2 | blacksmith @ Village | A warrior who makes simple tools and finds he likes being useful. | work
+m | Smithing | low | 3 | farrier @ Ranch | A proud man who does the plain work of shoeing horses carefully. | work
+m | Smithing | high | 1 | royal swordsmith @ Castle | A great swordsmith who makes swords for the bravest knights. | work
+m | Smithing | high | 2 | weaponsmith @ Castle | A master smith who thinks a good weapon must be earned. | idle
+m | Smithing | high | 3 | bell founder @ Workshop | A famous bell founder who makes bells that ring for the dead. | work
+m | Crafting | low | 1 | bowyer @ Workshop | A warrior who makes bows the way his people always made them. | work
+m | Crafting | low | 2 | stonemason @ Graveyard | A proud man who makes simple graves with care, even for the poor. | work
+m | Crafting | low | 3 | boat builder @ Harbour | A proud boat builder who gives his word that every boat is safe. | talk
+m | Crafting | high | 1 | bowyer @ Workshop | A great bowyer who is proud when good archers use his bows. | celebrate
+m | Crafting | high | 2 | stonemason @ Graveyard | A famous mason who is repaying the dead for what they did. | work
+m | Crafting | high | 3 | instrument maker @ Workshop | A proud man who makes the drums and horns his people sing to. | work
+m | Tailoring | low | 1 | flag and sail maker @ Harbour | A warrior who sews flags and takes them very seriously. | work
+m | Tailoring | low | 2 | shoemaker @ Workshop | A proud man who makes good boots for soldiers and travellers. | work
+m | Tailoring | low | 3 | weaver @ Village | A warrior who likes weaving but gets angry when people laugh at it. | angry
+m | Tailoring | high | 1 | tapestry weaver @ Castle | A master weaver who shows great battles truthfully in his tapestries. | work
+m | Tailoring | high | 2 | flag and sail maker @ Harbour | A famous flag maker who is proud when armies carry his flags. | idle
+m | Tailoring | high | 3 | weaver @ Village | A great weaver who keeps the old patterns of his people alive. | work
+m | Artistry | low | 1 | storyteller @ Nomad camp | A proud man who tells of old battles and praises the enemy too. | work
+m | Artistry | low | 2 | sculptor @ Art studio | A warrior who carves the faces of his fallen friends. | work
+m | Artistry | low | 3 | tattooist @ Art studio | A tattooist who gives warriors only the marks they have earned. | work
+m | Artistry | high | 1 | sculptor @ Art studio | A famous sculptor who is never satisfied and wants to do better. | idle
+m | Artistry | high | 2 | tattooist @ Art studio | A master tattooist who is proud to share the signs of his people. | talk
+m | Artistry | high | 3 | poet @ Art studio | A great poet who writes plain, strong poems about honour and death. | work
+w | Melee | low | 1 | sword teacher @ Fighting school | A proud woman who teaches swordplay and allows no dirty tricks. | work
+w | Melee | low | 2 | monster hunter @ Open road | A warrior who hunts monsters for poor villages and does it gladly. | attack
+w | Melee | low | 3 | wrestling coach @ Fighting school | A tough woman who likes students who get up again after a fall. | talk
+w | Melee | high | 1 | royal champion @ Castle | A great fighter who carries the honour of the kingdom proudly. | idle
+w | Melee | high | 2 | monster hunter @ Open road | A famous hunter who always wants a stronger monster to fight. | attack
+w | Melee | high | 3 | arena trainer @ Arena | A great fighter who enjoys making others as strong as she is. | work
+w | Ranged | low | 1 | monster hunter @ Village | A proud archer who protects a village that once helped her. | walk
+w | Ranged | low | 2 | hunter @ Cabin in the woods | A warrior who hunts alone and misses having somebody to fight. | idle
+w | Ranged | low | 3 | falconer @ Castle | A proud woman who respects her falcons as fellow hunters. | idle
+w | Ranged | high | 1 | royal champion @ Arena | A champion archer who wins for her queen and is proud of it. | celebrate
+w | Ranged | high | 2 | arena champion @ Arena | A famous archer who is glad when a rival nearly beats her. | attack
+w | Ranged | high | 3 | archery teacher @ Fighting school | A master archer who is strict with her students and praises them fairly. | work
+w | Magic | low | 1 | furnace mage @ Workshop | A proud woman who heats the furnace for smiths and respects their craft. | work
+w | Magic | low | 2 | curse breaker @ Graveyard | A warrior who fights curses bravely and never runs from one. | attack
+w | Magic | low | 3 | enchanter @ Workshop | A proud enchanter who refuses to make anything for cheats. | angry
+w | Magic | high | 1 | curse breaker @ Graveyard | A great curse breaker who has never met a curse that beat her. | work
+w | Magic | high | 2 | court wizard @ Castle | A plain-speaking wizard who dislikes the lies and gossip at court. | angry
+w | Magic | high | 3 | necromancer @ Graveyard | A proud necromancer who asks the dead for help and never forces them. | talk
+w | Spirit | low | 1 | shaman @ Nomad camp | A warrior who sings for the dead of her people. | work
+w | Spirit | low | 2 | exorcist @ Graveyard | A brave exorcist who faces ghosts and treats them with respect. | work
+w | Spirit | low | 3 | monk @ Temple | A proud woman who finds it hard to be humble but keeps trying. | work
+w | Spirit | high | 1 | shaman @ Nomad camp | A great shaman whom her people trust to guide them. | talk
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A warrior who keeps her promises to the dead. | work
+w | Spirit | high | 3 | abbot @ Temple | A proud abbot who leads a strict temple and lives strictly herself. | walk
+w | Leadership | low | 1 | drill sergeant @ Castle | A hard sergeant who trains soldiers well so that fewer of them die. | work
+w | Leadership | low | 2 | caravan leader @ Nomad camp | A proud leader who always eats last and walks at the front. | walk
+w | Leadership | low | 3 | village elder @ Village | A warrior who settles quarrels in a small village and is fair. | talk
+w | Leadership | high | 1 | drill sergeant @ Fighting school | A famous sergeant who teaches soldiers that honour matters more than winning. | work
+w | Leadership | high | 2 | arena trainer @ Arena | A great trainer who is prouder of her fighters than of herself. | celebrate
+w | Leadership | high | 3 | village elder @ Village | A respected elder who returned home to lead her own people. | work
+w | Negotiation | low | 1 | harbour master @ Harbour | A proud woman who keeps order in a small harbour and likes it. | walk
+w | Negotiation | low | 2 | toll collector @ Post station | A warrior who finds her job dull but never lets anyone cheat. | angry
+w | Negotiation | low | 3 | innkeeper @ Tavern | A proud innkeeper who believes that every guest must be protected. | talk
+w | Negotiation | high | 1 | envoy @ Castle | A warrior who makes peace with old enemies because she respects them. | talk
+w | Negotiation | high | 2 | harbour master @ Harbour | A famous harbour master who gives rich and poor ships the same treatment. | work
+w | Negotiation | high | 3 | guild master @ Town hall | A proud guild master who pays every debt and expects the same. | work
+w | Intimidation | low | 1 | drill sergeant @ Fighting school | A loud, strict teacher who hates it when students make excuses. | angry
+w | Intimidation | low | 2 | sheriff @ Town hall | A stern sheriff who keeps the town quiet and wishes for more action. | walk
+w | Intimidation | low | 3 | arena announcer @ Arena | A warrior who announces the fights but would rather be fighting. | work
+w | Intimidation | high | 1 | arena trainer @ Arena | A feared trainer who makes her fighters strong and never lies to them. | talk
+w | Intimidation | high | 2 | judge @ Town hall | A proud judge who respects people who admit what they did. | idle
+w | Intimidation | high | 3 | captain of the guard @ Castle | A stern captain who has sworn to protect the castle with her life. | work
+w | Roguery | low | 1 | masked avenger @ Town house | A proud woman who helps people in secret and wants no thanks. | walk
+w | Roguery | low | 2 | relic dealer @ Shop | A proud dealer who gets angry when others sell fake relics. | angry
+w | Roguery | low | 3 | treasure hunter @ Old ruins | A warrior who likes ruins because the danger makes the treasure earned. | walk
+w | Roguery | high | 1 | masked avenger @ Town house | A great avenger who fights for people whose honour was hurt. | attack
+w | Roguery | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who never robs the graves of the dead. | idle
+w | Roguery | high | 3 | gem hunter @ Mining town | A great gem hunter who is proud of doing everything without help. | celebrate
+w | Lore | low | 1 | storyteller @ Nomad camp | A proud woman who tells the old stories so her people remember them. | work
+w | Lore | low | 2 | language teacher @ Town house | A proud woman who teaches strangers the language of her people. | work
+w | Lore | low | 3 | wanderer @ Open road | A warrior who travels to learn how other peoples live and fight. | walk
+w | Lore | high | 1 | historian @ Library | A great historian who wants forgotten warriors to be remembered. | work
+w | Lore | high | 2 | judge @ Town hall | A famous judge who swore to be fair and keeps her oath. | work
+w | Lore | high | 3 | monster scholar @ Beast yard | A warrior who studies monsters and respects their strength. | work
+w | Doctor | low | 1 | ship’s doctor @ Ship | A proud doctor who stays calm in storms and looks after her crew. | work
+w | Doctor | low | 2 | village healer @ Village | A strict healer who is softer with the sick than she admits. | talk
+w | Doctor | low | 3 | animal doctor @ Ranch | A warrior who likes animals because they are brave and never complain. | work
+w | Doctor | high | 1 | mountain rescuer @ Mountain hut | A brave woman who finds saving people better than winning fights. | walk
+w | Doctor | high | 2 | surgeon @ House of healing | A great surgeon who treats friends and enemies alike. | work
+w | Doctor | high | 3 | animal doctor @ Ranch | A famous animal doctor who cares for old war horses. | work
+w | Alchemy | low | 1 | brewer @ Tavern | A proud brewer who makes honest beer and never waters it down. | work
+w | Alchemy | low | 2 | food taster @ Castle | A brave woman who risks her life at every meal without fear. | idle
+w | Alchemy | low | 3 | candle maker @ Temple | A warrior who makes candles for the dead and finds it peaceful. | work
+w | Alchemy | high | 1 | winemaker @ Terraced hill | A great winemaker who is proud of the land of her people. | walk
+w | Alchemy | high | 2 | apothecary @ House of healing | A master apothecary who makes medicines and refuses to make poison. | work
+w | Alchemy | high | 3 | witch @ Swamp hut | A proud witch who is feared by many but always keeps her word. | idle
+w | Athletics | low | 1 | wrestling coach @ Fighting school | A strong woman who enjoys teaching people to win by strength alone. | work
+w | Athletics | low | 2 | gravekeeper @ Graveyard | A warrior who looks after a small graveyard and feels at home there. | rest
+w | Athletics | low | 3 | woodcutter @ Cabin in the woods | A strong woman who likes hard work and being tired in the evening. | rest
+w | Athletics | high | 1 | wrestling champion @ Arena | A proud champion who knows she will lose one day and accepts it. | idle
+w | Athletics | high | 2 | wrestling coach @ Fighting school | A great coach who wants to train somebody better than herself. | work
+w | Athletics | high | 3 | mountain rescuer @ Mountain hut | A strong rescuer who never gives up on anyone. | walk
+w | Survival | low | 1 | monster hunter @ Open road | A tough woman who lives on the road and enjoys the danger. | walk
+w | Survival | low | 2 | hunter @ Cabin in the woods | A proud hunter who does not accept help, even in a hard winter. | angry
+w | Survival | low | 3 | caravan leader @ Nomad camp | A warrior who knows the wild well and keeps her people safe. | work
+w | Survival | high | 1 | monster hunter @ Village | A famous hunter who settled in a village and swore to defend it. | idle
+w | Survival | high | 2 | royal huntsman @ Castle | A great huntswoman who earned the respect of the royal court. | walk
+w | Survival | high | 3 | dragon keeper @ Cave home | A warrior who looks after dragons and has finally met her equals. | celebrate
+w | Nature | low | 1 | forest warden @ Sacred grove | A stern warden who gets angry when people harm the forest. | angry
+w | Nature | low | 2 | date grower @ Nomad camp | A warrior who grows dates among her people and enjoys the quiet life. | work
+w | Nature | low | 3 | falconer @ Beast yard | A proud woman who is patient with falcons but not with people. | idle
+w | Nature | high | 1 | royal huntsman @ Castle | A master huntswoman who insists that every hunt is fair to the animal. | talk
+w | Nature | high | 2 | falconer @ Castle | A famous falconer who loves to watch her birds fly. | leisure
+w | Nature | high | 3 | tea master @ Terraced hill | A proud tea master who likes the calm and the old customs. | rest
+w | Animal Handling | low | 1 | falconer @ Beast yard | A warrior who trains falcons and never treats them cruelly. | work
+w | Animal Handling | low | 2 | horse breeder @ Ranch | A proud breeder who is honest about every horse she sells. | talk
+w | Animal Handling | low | 3 | reindeer herder @ Nomad camp | A warrior who follows the reindeer with her people and is content. | walk
+w | Animal Handling | high | 1 | dragon keeper @ Beast yard | A proud woman who is not afraid of dragons and earns their respect. | work
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A famous breeder whose brave horses are her greatest pride. | work
+w | Animal Handling | high | 3 | beast tamer @ Beast yard | A great tamer who faces wild beasts with courage and uses no tricks. | work
+w | Cooking | low | 1 | butcher @ Shop | A warrior who is good with a knife and wastes no meat. | work
+w | Cooking | low | 2 | cheese maker @ Ranch | A proud woman who likes the slow, quiet work of making cheese. | work
+w | Cooking | low | 3 | food taster @ Castle | A loyal woman who guards her lady’s meals and is trusted by her. | idle
+w | Cooking | high | 1 | feast master @ Castle | A proud feast master who makes sure every guest is honoured properly. | talk
+w | Cooking | high | 2 | brewer @ Temple | A master brewer who makes the beer for funerals and holy days. | work
+w | Cooking | high | 3 | tea master @ Terraced hill | A warrior who serves tea to old enemies so that they can talk. | work
+w | Mining | low | 1 | stonemason @ Graveyard | A proud woman who cuts gravestones and is never careless with one. | work
+w | Mining | low | 2 | sculptor @ Art studio | A warrior who carves stone and likes it because stone is hard. | work
+w | Mining | low | 3 | mine foreman @ Mining town | A strict foreman who works as hard as her miners. | work
+w | Mining | high | 1 | stonemason @ Graveyard | A great mason who makes tombs that will last as long as honour. | work
+w | Mining | high | 2 | archaeologist @ Old ruins | A famous archaeologist who digs up the lost past of her people. | work
+w | Mining | high | 3 | tunnel builder @ Mining town | A great builder who fights the mountain every day and enjoys it. | celebrate
+w | Smithing | low | 1 | weaponsmith @ Workshop | A warrior who makes good weapons and sometimes misses using them. | idle
+w | Smithing | low | 2 | blacksmith @ Workshop | A proud blacksmith who likes hard work and fair prices. | work
+w | Smithing | low | 3 | farrier @ Ranch | A warrior who shoes horses well because riders depend on it. | work
+w | Smithing | high | 1 | weaponsmith @ Castle | A great smith who arms the castle’s soldiers and feels responsible for them. | work
+w | Smithing | high | 2 | royal swordsmith @ Castle | A famous swordsmith who will not make swords just for show. | angry
+w | Smithing | high | 3 | blacksmith @ Village | A master smith who works in her home village because she owes it much. | work
+w | Crafting | low | 1 | bowyer @ Workshop | A proud bowyer who makes strong bows and tests each one herself. | attack
+w | Crafting | low | 2 | stonemason @ Graveyard | A warrior who makes gravestones and sees it as her duty. | work
+w | Crafting | low | 3 | coffin maker @ Graveyard | A warrior who makes good coffins because everyone deserves an honourable burial. | work
+w | Crafting | high | 1 | bowyer @ Workshop | A great bowyer who judges her customers by how they shoot. | talk
+w | Crafting | high | 2 | stonemason @ Graveyard | A famous mason who builds monuments to the dead of both armies. | work
+w | Crafting | high | 3 | carpenter @ Workshop | A master carpenter who builds plain, strong things and is proud of them. | work
+w | Tailoring | low | 1 | flag and sail maker @ Harbour | A proud woman who sews sails well because sailors trust them. | work
+w | Tailoring | low | 2 | weaver @ Village | A warrior who weaves the cloth of her people and feels close to them. | work
+w | Tailoring | low | 3 | shoemaker @ Workshop | A warrior who makes simple shoes and is surprised to enjoy it. | leisure
+w | Tailoring | high | 1 | tapestry weaver @ Castle | A great weaver who makes tapestries of brave people nobody remembers. | work
+w | Tailoring | high | 2 | flag and sail maker @ Harbour | A master flag maker who believes a flag is worth dying for. | talk
+w | Tailoring | high | 3 | court tailor @ Castle | A proud court tailor who is strict with vain nobles. | angry
+w | Artistry | low | 1 | singer @ Tavern | A warrior who sings the old battle songs in a small tavern. | work
+w | Artistry | low | 2 | storyteller @ Nomad camp | A proud storyteller who tells only true stories and never boasts. | talk
+w | Artistry | low | 3 | tattooist @ Art studio | A tattooist who likes people who bear the pain without complaint. | work
+w | Artistry | high | 1 | tapestry weaver @ Castle | A famous weaver who puts the history of her people into tapestries. | work
+w | Artistry | high | 2 | tattooist @ Art studio | A master tattooist whose tattoos are an honour to wear. | idle
+w | Artistry | high | 3 | opera singer @ Theatre | A great singer who plays dying heroes and takes it very seriously. | work

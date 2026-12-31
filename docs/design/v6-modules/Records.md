@@ -119,7 +119,7 @@ None.
 | Step | What | Must come before it | Dice |
 |---|---|---|---|
 | `CloseWeek` | `Weeks` row, year's sums, who comments the report | everything of the old week | yes: who speaks |
-| `Print` | front, small news, engravings, comments; in the year's first week (`FirstWeekOfYear`) the special edition | the new week's event, quests and requests | yes: which telling, which engravings |
+| `Print` | front, small news, engravings, comments; then one request to Asks for all comments, the report's and the small news' (4218); in the year's first week (`FirstWeekOfYear`) the special edition | the new week's event, quests and requests | yes: which telling, which engravings |
 | `OpenAGoal` | the first waiting card opens, if any; it joins the five if there is room | | no |
 
 None of them is a home step.

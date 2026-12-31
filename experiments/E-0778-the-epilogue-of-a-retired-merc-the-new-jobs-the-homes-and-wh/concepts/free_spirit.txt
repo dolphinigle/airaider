@@ -1,0 +1,252 @@
+m | Melee | low | 1 | caravan guard @ Caravan | A carefree man who guards caravans because he likes being on the road. | walk
+m | Melee | low | 2 | pirate @ Ship | A free man who likes the pirate life because nobody owns him. | celebrate
+m | Melee | low | 3 | monster hunter @ Open road | A wandering man who hunts monsters when he needs the money. | attack
+m | Melee | high | 1 | monster hunter @ Open road | A famous monster hunter who goes wherever he likes and works alone. | walk
+m | Melee | high | 2 | pirate @ Ship | A feared pirate who fights his own way and loves the open sea. | attack
+m | Melee | high | 3 | retiree @ Fishing village | A great fighter who is happy to do nothing all day by the sea. | rest
+m | Ranged | low | 1 | caravan guard @ Caravan | An easygoing guard who enjoys the long days outdoors with the caravan. | idle
+m | Ranged | low | 2 | hunter @ Cabin in the woods | A free man who hunts for his food and answers to nobody. | attack
+m | Ranged | low | 3 | monster hunter @ Open road | A carefree monster hunter who never knows where he will be next week. | walk
+m | Ranged | high | 1 | monster hunter @ Open road | A great archer who hunts monsters and refuses to serve any lord. | attack
+m | Ranged | high | 2 | trick archer @ Circus | A famous trick archer who never plans his shows and enjoys every one. | celebrate
+m | Ranged | high | 3 | retiree @ Fishing village | A famous archer who has put down his bow and goes fishing instead. | leisure
+m | Magic | low | 1 | flying carpet weaver @ Caravan | A breezy man who makes flying carpets because he loves to fly. | work
+m | Magic | low | 2 | fortune teller @ Circus | A man who tells fortunes but does not care about his own future. | talk
+m | Magic | low | 3 | retiree @ Fishing village | A carefree man who lives quietly by the sea and sleeps late. | rest
+m | Magic | high | 1 | flying carpet weaver @ Caravan | A master of flying carpets who travels the world and sells them. | walk
+m | Magic | high | 2 | stage magician @ Circus | A famous magician who likes the circus because it never stays long. | work
+m | Magic | high | 3 | retiree @ Fishing village | A great wizard who prefers lazy days on the beach to a high post. | leisure
+m | Spirit | low | 1 | pilgrim @ Open road | A pilgrim who cares more about the walk than about the shrine. | walk
+m | Spirit | low | 2 | shaman @ Nomad camp | An easygoing shaman who feels at home with people who keep moving. | talk
+m | Spirit | low | 3 | fortune teller @ Circus | A relaxed fortune teller who tells worried people to take life lightly. | work
+m | Spirit | high | 1 | pilgrim @ Open road | A famous holy man who keeps walking and lets anybody join him. | talk
+m | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who listens to the wind and the sky. | work
+m | Spirit | high | 3 | druid @ Sacred grove | A wise druid who loves living under the trees without a roof. | idle
+m | Leadership | low | 1 | caravan leader @ Caravan | A relaxed caravan leader who likes to try new roads. | work
+m | Leadership | low | 2 | ringmaster @ Circus | A carefree ringmaster who lets his performers do as they like. | talk
+m | Leadership | low | 3 | retiree @ Fishing village | A man who is glad that he no longer has to lead anybody. | rest
+m | Leadership | high | 1 | ship’s captain @ Ship | A great captain who sails wherever the wind is good. | work
+m | Leadership | high | 2 | ringmaster @ Circus | A famous ringmaster who loves taking his circus to new places. | celebrate
+m | Leadership | high | 3 | retiree @ Fishing village | A famous leader who turned down every high post to be free. | idle
+m | Negotiation | low | 1 | market trader @ Market | An easygoing trader who opens his stall only when he feels like it. | talk
+m | Negotiation | low | 2 | retiree @ Fishing village | A friendly man who spends his days chatting with the fishermen. | talk
+m | Negotiation | low | 3 | flower seller @ Market | A light-hearted man who sells wild flowers and likes being outdoors. | work
+m | Negotiation | high | 1 | caravan trader @ Caravan | A rich trader who loves the travelling more than the money. | walk
+m | Negotiation | high | 2 | shipowner @ Harbour | A successful shipowner who would rather be sailing than counting money. | idle
+m | Negotiation | high | 3 | retiree @ Fishing village | A great dealmaker who now lives simply and wants for nothing. | leisure
+m | Intimidation | low | 1 | pirate @ Ship | A cheerful pirate who only gets angry when somebody gives him orders. | angry
+m | Intimidation | low | 2 | ringmaster @ Circus | A loud ringmaster who enjoys the noise and the travelling. | work
+m | Intimidation | low | 3 | retiree @ Fishing village | A tough man who is glad that nobody has to fear him now. | rest
+m | Intimidation | high | 1 | pirate @ Ship | A feared pirate who wants the freedom of the sea, not the gold. | idle
+m | Intimidation | high | 2 | ship’s captain @ Ship | A respected captain who finds it hard to be strict with his crew. | work
+m | Intimidation | high | 3 | bandit chief @ Bandit hideout | A famous bandit chief who lets his people come and go freely. | talk
+m | Roguery | low | 1 | treasure hunter @ Open road | A carefree treasure hunter who does not mind finding nothing. | walk
+m | Roguery | low | 2 | pirate @ Ship | An easygoing pirate who likes new harbours and hates hard work. | rest
+m | Roguery | low | 3 | smuggler @ Harbour | A smuggler who thinks that borders and tolls are silly. | work
+m | Roguery | high | 1 | treasure hunter @ Open road | A famous treasure hunter who cannot stand a locked door. | work
+m | Roguery | high | 2 | pirate @ Ship | A legendary pirate whom no prison can hold. | celebrate
+m | Roguery | high | 3 | smuggler @ Harbour | A master smuggler who knows every secret way and enjoys the trips. | walk
+m | Lore | low | 1 | wanderer @ Open road | A wanderer who is curious about every place he comes to. | walk
+m | Lore | low | 2 | storyteller @ Nomad camp | A man who tells the nomads about the places he has seen. | talk
+m | Lore | low | 3 | treasure hunter @ Open road | A man who follows old stories about treasure just to see new places. | work
+m | Lore | high | 1 | wanderer @ Open road | A very learned man who would rather wander than teach at a school. | idle
+m | Lore | high | 2 | explorer @ Ship | A famous explorer who always wants to see what comes next. | celebrate
+m | Lore | high | 3 | map maker @ Harbour | A great map maker who often leaves his desk to go travelling. | walk
+m | Doctor | low | 1 | ship’s doctor @ Ship | A calm ship’s doctor who likes the sea and has little to do. | rest
+m | Doctor | low | 2 | herbalist @ Swamp hut | An easygoing man who gathers herbs outdoors and lives in peace. | work
+m | Doctor | low | 3 | animal doctor @ Ranch | A relaxed animal doctor who enjoys the wide open land. | work
+m | Doctor | high | 1 | mountain rescuer @ Mountain hut | A great mountain rescuer who loves the mountains in any weather. | walk
+m | Doctor | high | 2 | herbalist @ Swamp hut | A famous healer who lives far away so that nobody can hurry him. | idle
+m | Doctor | high | 3 | retiree @ Fishing village | A great doctor who still helps people, but only when he feels like it. | talk
+m | Alchemy | low | 1 | herbalist @ Swamp hut | A free man who likes having the whole swamp to himself. | walk
+m | Alchemy | low | 2 | moonshiner @ Cabin in the woods | A cheerful moonshiner who does not care much about the law. | work
+m | Alchemy | low | 3 | retiree @ Fishing village | A carefree man who swapped his potions for a hammock by the sea. | rest
+m | Alchemy | high | 1 | herbalist @ Swamp hut | A master herbalist who never measures anything and always gets it right. | work
+m | Alchemy | high | 2 | retiree @ Fishing village | A famous alchemist who was tired of being shut indoors. | leisure
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A great winemaker who likes the sun and is never in a hurry. | idle
+m | Athletics | low | 1 | wanderer @ Open road | A man who walks all day and is happy with that. | walk
+m | Athletics | low | 2 | surfer @ Fishing village | A relaxed man who surfs whenever the waves are good. | work
+m | Athletics | low | 3 | sailor @ Ship | A sailor who loves the sea but does not like taking orders. | work
+m | Athletics | high | 1 | wanderer @ Open road | A tireless wanderer who has walked across the whole world. | idle
+m | Athletics | high | 2 | surfer @ Fishing village | One of the best surfers in the world, who does it only for fun. | celebrate
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A famous mountain guide who loves showing people the view. | talk
+m | Survival | low | 1 | wanderer @ Open road | A wanderer who sleeps under the stars and needs very little. | rest
+m | Survival | low | 2 | guide @ Nomad camp | A good guide who is often late, but always gets people there. | walk
+m | Survival | low | 3 | reindeer herder @ Nomad camp | A man who is happy to go wherever the reindeer go. | work
+m | Survival | high | 1 | wanderer @ Open road | A master of the wild who has no home and does not miss one. | work
+m | Survival | high | 2 | explorer @ Open road | A famous explorer who goes to unknown lands without any plan. | walk
+m | Survival | high | 3 | ship’s captain @ Ship | A great captain who trusts the sky more than his maps. | idle
+m | Nature | low | 1 | date grower @ Nomad camp | A nomad date grower who likes warm days and slow work. | work
+m | Nature | low | 2 | truffle hunter @ Cabin in the woods | A man who wanders through the woods all day and finds truffles. | walk
+m | Nature | low | 3 | coconut picker @ Fishing village | An easygoing man who picks a few coconuts and rests afterwards. | rest
+m | Nature | high | 1 | royal huntsman @ Cabin in the woods | A royal huntsman who loves the forest and stays away from court. | walk
+m | Nature | high | 2 | forest sage @ Sacred grove | A wise man of the forest who takes each day as it comes. | idle
+m | Nature | high | 3 | falconer @ Beast yard | A great falconer who loves to watch his birds fly free. | work
+m | Animal Handling | low | 1 | camel driver @ Caravan | A patient camel driver who is as slow and relaxed as his camels. | walk
+m | Animal Handling | low | 2 | reindeer herder @ Nomad camp | A reindeer herder who found people who live just as he does. | talk
+m | Animal Handling | low | 3 | coach driver @ Post station | A coach driver who loves the road but does not care about the timetable. | work
+m | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who stays calm and lets the snakes move freely. | work
+m | Animal Handling | high | 2 | falconer @ Beast yard | A master falconer who never ties up or cages his birds. | idle
+m | Animal Handling | high | 3 | horse breeder @ Ranch | A famous horse breeder who gives his horses plenty of room to run. | work
+m | Cooking | low | 1 | ship’s cook @ Ship | An easygoing ship’s cook who never cooks at the same time twice. | work
+m | Cooking | low | 2 | frog catcher @ Swamp hut | A carefree man who catches frogs and enjoys the quiet nights outside. | leisure
+m | Cooking | low | 3 | retiree @ Fishing village | A man who likes cooking his fish outdoors by the sea. | work
+m | Cooking | high | 1 | ship’s cook @ Ship | A great cook who chose a ship over a palace kitchen. | talk
+m | Cooking | high | 2 | winemaker @ Terraced hill | A famous winemaker who was surprised that he stayed in one place. | idle
+m | Cooking | high | 3 | retiree @ Fishing village | A great cook who now cooks only for friends and strangers passing by. | celebrate
+m | Mining | low | 1 | gold digger @ Open road | A gold digger who moves on whenever he gets bored. | work
+m | Mining | low | 2 | treasure hunter @ Open road | A man who digs for treasure and spends what he finds at once. | celebrate
+m | Mining | low | 3 | retiree @ Fishing village | A man who is happy to be out of the dark mines. | idle
+m | Mining | high | 1 | treasure hunter @ Open road | A famous treasure hunter who gives most of his gold away. | work
+m | Mining | high | 2 | gem hunter @ Cave home | A great gem hunter who likes caves but still sleeps outside. | rest
+m | Mining | high | 3 | retiree @ Fishing village | A master miner who now wants only sun and fresh air. | leisure
+m | Smithing | low | 1 | tinker @ Open road | A tinker who mends pots on the way and never stays long. | work
+m | Smithing | low | 2 | farrier @ Ranch | A relaxed farrier who likes horses and working in the open air. | work
+m | Smithing | low | 3 | retiree @ Fishing village | A man who left the hot forge behind and swims every day. | leisure
+m | Smithing | high | 1 | blacksmith @ Village | A master blacksmith who does fine work but never promises a day. | talk
+m | Smithing | high | 2 | enchanter @ Workshop | A great enchanter who works only when he is in the mood. | rest
+m | Smithing | high | 3 | retiree @ Fishing village | A famous smith who takes no more orders from anybody. | idle
+m | Crafting | low | 1 | boat builder @ Fishing village | A man who builds boats and dreams of sailing away in one. | work
+m | Crafting | low | 2 | puppeteer @ Market | A playful puppeteer who makes up his shows as he goes. | talk
+m | Crafting | low | 3 | bowyer @ Cabin in the woods | A quiet life for a man who makes bows and walks in the woods. | walk
+m | Crafting | high | 1 | bowyer @ Cabin in the woods | A master bowyer who takes his time, however important the customer is. | work
+m | Crafting | high | 2 | instrument maker @ Workshop | A great instrument maker who likes playing them more than selling them. | leisure
+m | Crafting | high | 3 | retiree @ Fishing village | A master craftsman who now only makes things for fun. | work
+m | Tailoring | low | 1 | flying carpet weaver @ Caravan | A carpet weaver who is glad that his work can travel with him. | work
+m | Tailoring | low | 2 | net mender @ Fishing village | An easygoing man who mends nets on the beach and enjoys the sun. | work
+m | Tailoring | low | 3 | flag and sail maker @ Fishing village | A sail maker who sometimes wishes he could leave with the ships. | idle
+m | Tailoring | high | 1 | flying carpet weaver @ Caravan | A famous carpet weaver who tests every carpet himself with great joy. | celebrate
+m | Tailoring | high | 2 | flag and sail maker @ Fishing village | A master sail maker who understands the wind better than anybody. | work
+m | Tailoring | high | 3 | costume maker @ Theatre | A famous costume maker who makes whatever he likes that day. | work
+m | Artistry | low | 1 | musician @ Nomad camp | A musician who plays by the fire and travels with the nomads. | work
+m | Artistry | low | 2 | storyteller @ Nomad camp | A storyteller who never tells a story the same way twice. | talk
+m | Artistry | low | 3 | juggler @ Circus | A light-hearted juggler who enjoys life in the circus. | work
+m | Artistry | high | 1 | musician @ Nomad camp | A famous musician who would rather play for nomads than for kings. | leisure
+m | Artistry | high | 2 | painter @ Art studio | A great painter who paints the sky and the open land. | work
+m | Artistry | high | 3 | juggler @ Circus | A famous juggler who makes hard things look easy. | celebrate
+w | Melee | low | 1 | caravan guard @ Caravan | A breezy woman who guards caravans to see the world. | walk
+w | Melee | low | 2 | pirate @ Ship | A carefree woman who became a pirate because it sounded fun. | celebrate
+w | Melee | low | 3 | monster hunter @ Open road | A monster hunter who takes a job only when she likes the place. | idle
+w | Melee | high | 1 | pirate @ Ship | A famous pirate who loves her freedom and fights hard to keep it. | attack
+w | Melee | high | 2 | monster hunter @ Open road | A great monster hunter who leaves before anybody can thank her. | walk
+w | Melee | high | 3 | arena champion @ Arena | A champion who wins because nobody knows what she will do next. | celebrate
+w | Ranged | low | 1 | caravan guard @ Caravan | A caravan guard who is happiest when she rides far ahead alone. | idle
+w | Ranged | low | 2 | trick archer @ Circus | A playful archer who enjoys the circus and its travelling life. | attack
+w | Ranged | low | 3 | forest warden @ Cabin in the woods | A free woman who loves walking through her forest every day. | walk
+w | Ranged | high | 1 | monster hunter @ Open road | A great archer who hunts monsters so that the roads are free for everybody. | attack
+w | Ranged | high | 2 | trick archer @ Circus | A famous trick archer who tries new shots without practising them. | celebrate
+w | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A royal hunter who likes the woods but often ignores the king’s orders. | rest
+w | Magic | low | 1 | flying carpet weaver @ Caravan | A carefree woman who makes flying carpets and gives people rides. | talk
+w | Magic | low | 2 | fortune teller @ Circus | A cheerful fortune teller who does not take the future seriously. | work
+w | Magic | low | 3 | witch @ Swamp hut | A witch who likes the swamp because there are no rules there. | idle
+w | Magic | high | 1 | flying carpet weaver @ Caravan | A famous carpet weaver who loves the sky more than the ground. | celebrate
+w | Magic | high | 2 | witch @ Swamp hut | A powerful witch who uses her magic however she feels that day. | work
+w | Magic | high | 3 | hypnotist @ Circus | A famous hypnotist who helps people forget their worries for a while. | work
+w | Spirit | low | 1 | pilgrim @ Open road | A pilgrim who takes the long way because she likes it. | walk
+w | Spirit | low | 2 | shaman @ Nomad camp | A young shaman who dances and prays under the open sky. | work
+w | Spirit | low | 3 | druid @ Sacred grove | An easygoing druid who feels at peace among the trees. | rest
+w | Spirit | high | 1 | pilgrim @ Open road | A famous pilgrim who has many followers but does not want to lead them. | talk
+w | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who tells the nomads when it is time to move on. | talk
+w | Spirit | high | 3 | hermit @ Cabin in the woods | A wise hermit who lives alone but keeps her door open. | idle
+w | Leadership | low | 1 | caravan leader @ Nomad camp | An easygoing leader who asks everybody where they want to go. | talk
+w | Leadership | low | 2 | ringmaster @ Circus | A cheerful ringmaster whose circus never runs on time. | work
+w | Leadership | low | 3 | retiree @ Ranch | A free woman who rides out every day and gives no more orders. | leisure
+w | Leadership | high | 1 | ship’s captain @ Ship | A great captain whose crew follows her without knowing where they are going. | work
+w | Leadership | high | 2 | ringmaster @ Circus | A famous ringmaster who gives a home to people who do not fit in. | celebrate
+w | Leadership | high | 3 | bandit chief @ Bandit hideout | A bandit chief who wants to live without lords and laws. | work
+w | Negotiation | low | 1 | market trader @ Market | A breezy trader who sells whatever she picked up on her travels. | work
+w | Negotiation | low | 2 | postmaster @ Post station | A friendly postmaster who likes meeting travellers but wants to go with them. | talk
+w | Negotiation | low | 3 | flower seller @ Market | A light-hearted woman who sells flowers and often gives them away. | talk
+w | Negotiation | high | 1 | caravan trader @ Caravan | A successful trader who makes friends in every town. | talk
+w | Negotiation | high | 2 | envoy @ Castle | A famous envoy who loves the journeys but not the castle rules. | walk
+w | Negotiation | high | 3 | shipowner @ Harbour | A rich shipowner who often goes along on her own ships. | idle
+w | Intimidation | low | 1 | pirate @ Ship | A pirate who scares people a little and laughs about it later. | attack
+w | Intimidation | low | 2 | ringmaster @ Circus | A bold ringmaster who keeps order but dislikes being strict. | angry
+w | Intimidation | low | 3 | retiree @ Ranch | A tough woman who enjoys the wide land and the quiet. | idle
+w | Intimidation | high | 1 | ship’s captain @ Ship | A feared captain who has only one rule, that nobody is kept aboard. | talk
+w | Intimidation | high | 2 | pirate @ Ship | A famous pirate who hates slavers and sets their prisoners free. | angry
+w | Intimidation | high | 3 | retiree @ Fishing village | A once feared woman who now lazes in the sun by the sea. | rest
+w | Roguery | low | 1 | treasure hunter @ Open road | A treasure hunter who goes looking wherever the weather is nice. | walk
+w | Roguery | low | 2 | pirate @ Ship | A carefree pirate who will leave when it stops being fun. | idle
+w | Roguery | low | 3 | fortune teller @ Circus | A fortune teller who makes everything up and tells people nice things. | work
+w | Roguery | high | 1 | treasure hunter @ Open road | A famous treasure hunter who loves the search and soon forgets the treasure. | work
+w | Roguery | high | 2 | pirate @ Ship | A clever pirate who is known everywhere and never caught. | celebrate
+w | Roguery | high | 3 | stage magician @ Circus | A famous magician who can escape from any lock or chain. | work
+w | Lore | low | 1 | wanderer @ Open road | A wanderer who learns from the people she meets on the road. | talk
+w | Lore | low | 2 | map maker @ Harbour | A map maker who draws the places that she has walked to herself. | work
+w | Lore | low | 3 | storyteller @ Nomad camp | A storyteller whose stories make people want to travel. | talk
+w | Lore | high | 1 | wanderer @ Open road | A famous traveller who knows the whole world and still wants to see more. | walk
+w | Lore | high | 2 | explorer @ Open road | A great explorer who forgets to write down what she finds. | idle
+w | Lore | high | 3 | treasure hunter @ Open road | A learned treasure hunter who loves old places that nobody visits. | work
+w | Doctor | low | 1 | ship’s doctor @ Ship | A cheerful ship’s doctor who gets to see many countries. | talk
+w | Doctor | low | 2 | animal doctor @ Ranch | An animal doctor who loves riding out to see the animals. | walk
+w | Doctor | low | 3 | herbalist @ Garden cottage | An easygoing herbalist who lets her garden grow wild. | leisure
+w | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who leaves her garden for weeks to find wild plants. | walk
+w | Doctor | high | 2 | mountain rescuer @ Mountain hut | A great mountain rescuer who understands why people get lost up there. | work
+w | Doctor | high | 3 | animal doctor @ Ranch | A famous animal doctor who heals wild animals and lets them go. | work
+w | Alchemy | low | 1 | herbalist @ Swamp hut | A woman who picks herbs in the swamp and works when she likes. | walk
+w | Alchemy | low | 2 | moonshiner @ Cabin in the woods | A merry moonshiner who shares her drink with anybody who comes by. | celebrate
+w | Alchemy | low | 3 | witch @ Swamp hut | A carefree witch who just tries things to see what happens. | work
+w | Alchemy | high | 1 | herbalist @ Swamp hut | A master herbalist who is hard to find because she is always out. | idle
+w | Alchemy | high | 2 | witch @ Swamp hut | A famous witch who never follows a recipe. | work
+w | Alchemy | high | 3 | winemaker @ Terraced hill | A great winemaker who loves the sunny hill and lazy evenings. | rest
+w | Athletics | low | 1 | wanderer @ Open road | A free woman who walks from place to place and works a little. | walk
+w | Athletics | low | 2 | surfer @ Fishing village | A happy surfer who thinks about nothing but the waves. | work
+w | Athletics | low | 3 | acrobat @ Circus | An acrobat who loves the feeling of flying through the air. | work
+w | Athletics | high | 1 | wanderer @ Open road | A tireless traveller who climbs every hill to see what is behind it. | celebrate
+w | Athletics | high | 2 | surfer @ Fishing village | A famous surfer who stays in one place only because of the sea. | idle
+w | Athletics | high | 3 | dancer @ Theatre | A great dancer who does not follow the steps. | work
+w | Survival | low | 1 | wanderer @ Open road | A wanderer who does not mind rain, cold or getting lost. | rest
+w | Survival | low | 2 | guide @ Caravan | A cheerful guide who likes to show travellers her favourite places. | talk
+w | Survival | low | 3 | treasure hunter @ Open road | A treasure hunter who mostly just enjoys camping in wild places. | leisure
+w | Survival | high | 1 | wanderer @ Open road | A master of the wild who feels at home everywhere. | walk
+w | Survival | high | 2 | explorer @ Ship | A famous explorer who never knows when she will be back. | idle
+w | Survival | high | 3 | treasure hunter @ Open road | A great treasure hunter who goes where nobody else dares to go. | work
+w | Nature | low | 1 | date grower @ Nomad camp | A date grower who likes the desert, its warm days and clear nights. | work
+w | Nature | low | 2 | coconut picker @ Fishing village | A carefree woman who picks coconuts and swims in the afternoon. | leisure
+w | Nature | low | 3 | druid @ Sacred grove | A druid who lives outdoors and lets everything grow as it wants. | work
+w | Nature | high | 1 | druid @ Sacred grove | A great druid who welcomes everybody to her forest. | talk
+w | Nature | high | 2 | falconer @ Beast yard | A famous falconer who envies her birds a little. | idle
+w | Nature | high | 3 | retiree @ Fishing village | A woman who knows all about nature and enjoys the sea every day. | walk
+w | Animal Handling | low | 1 | camel driver @ Caravan | A camel driver who sings on the road and is never bored. | walk
+w | Animal Handling | low | 2 | reindeer herder @ Nomad camp | A reindeer herder who loves the wide, empty land. | work
+w | Animal Handling | low | 3 | falconer @ Beast yard | A falconer who likes her birds because they come back by choice. | work
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer who is relaxed with even the most dangerous snakes. | work
+w | Animal Handling | high | 2 | beast tamer @ Circus | A great beast tamer who uses no whips and no cages. | work
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A famous horse breeder who likes the wild horses best. | leisure
+w | Cooking | low | 1 | ship’s cook @ Ship | A breezy ship’s cook who tries the food of every harbour. | work
+w | Cooking | low | 2 | noodle cook @ Market | A noodle cook who closes her stall whenever the sun is out. | rest
+w | Cooking | low | 3 | cheese maker @ Ranch | A cheese maker who enjoys the simple life in the country. | work
+w | Cooking | high | 1 | ship’s cook @ Ship | A famous ship’s cook who changes ships whenever she feels like it. | walk
+w | Cooking | high | 2 | cheese maker @ Ranch | A great cheese maker who had to learn to be patient. | work
+w | Cooking | high | 3 | tea master @ Terraced hill | A famous tea master who makes her guests forget the time. | work
+w | Mining | low | 1 | treasure hunter @ Open road | A treasure hunter who digs wherever she has a good feeling. | work
+w | Mining | low | 2 | gold digger @ Open road | A gold digger who finds just enough gold and is happy with it. | celebrate
+w | Mining | low | 3 | sculptor @ Art studio | A sculptor who starts carving without knowing what it will be. | work
+w | Mining | high | 1 | treasure hunter @ Open road | A famous treasure hunter who never keeps anything heavy. | walk
+w | Mining | high | 2 | gem hunter @ Cave home | A great gem hunter who loves finding caves that nobody knows. | work
+w | Mining | high | 3 | sculptor @ Art studio | A famous sculptor who works outside and leaves many statues unfinished. | idle
+w | Smithing | low | 1 | tinker @ Open road | A travelling tinker who likes having a new village every week. | walk
+w | Smithing | low | 2 | farrier @ Post station | A farrier who enjoys talking with travellers about where they are going. | talk
+w | Smithing | low | 3 | enchanter @ Workshop | A carefree enchanter whose magic turns out a little different each time. | work
+w | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who makes only what she likes, even for queens. | work
+w | Smithing | high | 2 | retiree @ Fishing village | A great smith who prefers the sea wind to the heat of the forge. | leisure
+w | Smithing | high | 3 | inventor @ Laboratory | A famous inventor who follows every new idea and rarely finishes one. | work
+w | Crafting | low | 1 | boat builder @ Fishing village | A boat builder who loves taking each new boat out to sea. | celebrate
+w | Crafting | low | 2 | bowyer @ Cabin in the woods | A woman who makes good bows but is seldom ready on time. | work
+w | Crafting | low | 3 | potter @ Village | A relaxed potter who does not mind when her pots come out crooked. | work
+w | Crafting | high | 1 | instrument maker @ Workshop | A great instrument maker who likes to think of her instruments travelling the world. | idle
+w | Crafting | high | 2 | bowyer @ Cabin in the woods | A master bowyer who lives alone in the woods and likes it. | work
+w | Crafting | high | 3 | retiree @ Fishing village | A master craftswoman who may move on one day, but not yet. | rest
+w | Tailoring | low | 1 | flying carpet weaver @ Caravan | A carpet weaver who enjoys working outdoors while the caravan rests. | work
+w | Tailoring | low | 2 | net mender @ Fishing village | A net mender who likes the easy work and the sound of the sea. | rest
+w | Tailoring | low | 3 | flag and sail maker @ Fishing village | A sail maker who is happy when she sees her sails in the wind. | work
+w | Tailoring | high | 1 | flying carpet weaver @ Caravan | A master carpet weaver who wants everybody to be able to fly. | talk
+w | Tailoring | high | 2 | flag and sail maker @ Fishing village | A famous sail maker who gladly goes along on the first trip. | walk
+w | Tailoring | high | 3 | weaver @ Village | A great weaver who never plans her patterns. | work
+w | Artistry | low | 1 | musician @ Nomad camp | A musician who sings about roads and travels with the nomads. | work
+w | Artistry | low | 2 | painter @ Art studio | A painter who paints when the light is good and rests when it is not. | rest
+w | Artistry | low | 3 | juggler @ Circus | A cheerful juggler who likes waking up in a new town. | walk
+w | Artistry | high | 1 | musician @ Nomad camp | A famous musician who plays whatever comes into her head. | work
+w | Artistry | high | 2 | dancer @ Theatre | A famous dancer who loves the stage but hates rehearsals. | celebrate
+w | Artistry | high | 3 | singer @ Tavern | A famous singer who prefers small taverns to grand halls. | work

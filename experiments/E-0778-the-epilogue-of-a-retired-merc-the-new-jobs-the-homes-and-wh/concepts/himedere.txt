@@ -1,0 +1,126 @@
+w | Melee | low | 1 | rich idler @ Manor | A spoiled woman who is glad she never has to fight in the mud again. | rest
+w | Melee | low | 2 | bouncer @ Tavern | A haughty woman who enjoys deciding who is good enough to come in. | angry
+w | Melee | low | 3 | pirate @ Ship | A demanding pirate who expects the crew to treat her as their princess. | talk
+w | Melee | high | 1 | rich idler @ Manor | A famous fighter who now lets other people do everything for her. | idle
+w | Melee | high | 2 | royal champion @ Castle | A proud champion who feels that a castle is where she always belonged. | idle
+w | Melee | high | 3 | arena champion @ Arena | A haughty champion who loves being cheered and thinks it is only right. | celebrate
+w | Ranged | low | 1 | rich idler @ Manor | A lazy lady who spends her days on soft cushions and likes it. | rest
+w | Ranged | low | 2 | trick archer @ Circus | A vain archer who loves having all eyes on her. | work
+w | Ranged | low | 3 | falconer @ Castle | A haughty woman who likes having a noble bird that fetches things for her. | work
+w | Ranged | high | 1 | rich idler @ Manor | A great archer who now only shoots for fun, in her own garden. | leisure
+w | Ranged | high | 2 | shooting champion @ Arena | A proud shot who wins often and expects everyone to admire her. | celebrate
+w | Ranged | high | 3 | falconer @ Castle | A spoiled woman who is surprisingly tender with the royal falcons. | work
+w | Magic | low | 1 | rich idler @ Manor | A spoiled woman who has servants now and no longer needs magic for her chores. | idle
+w | Magic | low | 2 | fortune teller @ Circus | A haughty fortune teller who expects her customers to be grateful. | talk
+w | Magic | low | 3 | stage magician @ Theatre | A vain magician who loves the applause and wants more of it. | work
+w | Magic | high | 1 | rich idler @ Manor | A great mage who wants a comfortable life and has one. | leisure
+w | Magic | high | 2 | stage magician @ Theatre | A star magician who is spoiled by everyone at the theatre. | celebrate
+w | Magic | high | 3 | court wizard @ Castle | A haughty wizard who loves living at court among royalty. | talk
+w | Spirit | low | 1 | fortune teller @ Market | A woman who tells fortunes and whines about sitting in a common market. | angry
+w | Spirit | low | 2 | ghost keeper @ Graveyard | A lonely, haughty woman who is happy that the ghosts keep her company. | talk
+w | Spirit | low | 3 | rich idler @ Manor | A pampered woman who enjoys the peace and quiet of her big house. | walk
+w | Spirit | high | 1 | cult leader @ Old ruins | A self-made princess whose followers serve her in everything. | idle
+w | Spirit | high | 2 | high priest @ Temple | A haughty priestess who is touched by how kind the believers are to her. | work
+w | Spirit | high | 3 | rich idler @ Manor | A revered woman who is tired of duties and lets herself be pampered. | rest
+w | Leadership | low | 1 | rich idler @ Manor | A bossy woman who keeps her few servants busy all day. | talk
+w | Leadership | low | 2 | theatre owner @ Theatre | A demanding theatre owner who always keeps the best seat for herself. | rest
+w | Leadership | low | 3 | ringmaster @ Circus | A haughty ringmaster who is proud of her small circus. | work
+w | Leadership | high | 1 | lord @ Castle | A woman who finally has a castle and people who must obey her. | idle
+w | Leadership | high | 2 | rich idler @ Manor | A great leader who is happy that she no longer has to look after anyone. | leisure
+w | Leadership | high | 3 | theatre owner @ Theatre | A spoiled owner of a famous theatre who is never satisfied with a show. | angry
+w | Negotiation | low | 1 | rich idler @ Manor | A demanding woman who always gets her way at home. | idle
+w | Negotiation | low | 2 | landlord @ Manor | A haughty landlady who likes living off rent and doing very little. | rest
+w | Negotiation | low | 3 | flower seller @ Market | A proud flower seller who secretly loves it when customers are nice to her. | work
+w | Negotiation | high | 1 | rich idler @ Manor | A rich woman who loves buying herself pretty things. | walk
+w | Negotiation | high | 2 | mine owner @ Manor | A rich mine owner who leaves all the dirty work to others. | leisure
+w | Negotiation | high | 3 | dressmaker to the rich @ Town house | A haughty dressmaker who feels at home among rich ladies. | talk
+w | Intimidation | low | 1 | rich idler @ Manor | A difficult lady who scolds her servants but could not do without them. | angry
+w | Intimidation | low | 2 | tax collector @ Town hall | A haughty tax collector who thinks people should be honoured to pay her. | work
+w | Intimidation | low | 3 | pirate @ Ship | A spoiled pirate who loves treasure but whines about life at sea. | angry
+w | Intimidation | high | 1 | rich idler @ Manor | A feared woman who blushes because her servants are truly fond of her. | idle
+w | Intimidation | high | 2 | pirate @ Ship | A feared pirate who calls herself a princess, and nobody dares to disagree. | work
+w | Intimidation | high | 3 | cult leader @ Old ruins | A demanding cult leader who loves being worshipped. | celebrate
+w | Roguery | low | 1 | rich idler @ Manor | A woman who pretends to be a real princess and lives well that way. | walk
+w | Roguery | low | 2 | stage magician @ Theatre | A vain magician who whines when the audience does not clap enough. | angry
+w | Roguery | low | 3 | fortune teller @ Circus | A haughty fortune teller who makes things up and enjoys the attention. | work
+w | Roguery | high | 1 | rich idler @ Manor | A former rogue who enjoys the fine life she always wanted. | leisure
+w | Roguery | high | 2 | crime lord @ Manor | A spoiled crime lord who has a whole gang to wait on her. | talk
+w | Roguery | high | 3 | thief @ Town house | A master thief who believes that all fine jewels belong to her. | idle
+w | Lore | low | 1 | rich idler @ Manor | A lazy lady who likes having stories read to her. | rest
+w | Lore | low | 2 | novelist @ Town house | A dreamy, haughty woman who writes novels about princesses. | work
+w | Lore | low | 3 | relic dealer @ Shop | A haughty dealer who likes old royal things and hates to sell them. | idle
+w | Lore | high | 1 | rich idler @ Manor | A learned lady who reads all day while others keep her house. | leisure
+w | Lore | high | 2 | novelist @ Town house | A famous novelist who acts proud but is deeply touched by her readers’ kindness. | idle
+w | Lore | high | 3 | antique dealer @ Shop | A proud expert who sells fine antiques and looks down on cheap taste. | talk
+w | Doctor | low | 1 | rich idler @ Manor | A pampered woman who makes a great fuss over every little ache. | rest
+w | Doctor | low | 2 | apothecary @ Shop | A bossy apothecary who expects her customers to do exactly as she says. | talk
+w | Doctor | low | 3 | doctor @ House of healing | A haughty doctor who does not know what to say when patients thank her. | work
+w | Doctor | high | 1 | royal physician @ Castle | A proud physician who thinks only royal patients are worthy of her. | work
+w | Doctor | high | 2 | rich idler @ Manor | A great doctor who thinks it is now her turn to be cared for. | rest
+w | Doctor | high | 3 | apothecary @ Shop | A famous apothecary who complains a lot but takes good care of people. | angry
+w | Alchemy | low | 1 | perfume maker @ Shop | A spoiled woman who loves nice smells and makes simple perfumes. | work
+w | Alchemy | low | 2 | food taster @ Castle | A haughty woman who is happy to eat royal food every day. | idle
+w | Alchemy | low | 3 | rich idler @ Manor | A vain woman who spends her days making herself beautiful. | leisure
+w | Alchemy | high | 1 | rich idler @ Manor | A lady of leisure who does a little alchemy when she feels like it. | leisure
+w | Alchemy | high | 2 | perfume maker @ Shop | A proud perfume maker whose scents are worn by real princesses. | talk
+w | Alchemy | high | 3 | winemaker @ Terraced hill | A haughty winemaker who makes excellent wine and lets others pick the grapes. | walk
+w | Athletics | low | 1 | rich idler @ Manor | A spoiled woman who is happy that she never has to walk far again. | rest
+w | Athletics | low | 2 | artist’s model @ Art studio | A vain woman who loves being painted but whines about standing still. | idle
+w | Athletics | low | 3 | dancer @ Theatre | A haughty dancer in a small theatre who thinks she deserves a bigger one. | work
+w | Athletics | high | 1 | dancer @ Theatre | A star dancer who works very hard and would never admit it. | work
+w | Athletics | high | 2 | rich idler @ Manor | A great athlete who now takes slow walks in her own park. | walk
+w | Athletics | high | 3 | wrestling champion @ Arena | A proud wrestler who is treated like a princess by her fans. | celebrate
+w | Survival | low | 1 | rich idler @ Manor | A pampered woman who loves her soft bed after years of sleeping outside. | rest
+w | Survival | low | 2 | gem hunter @ Mining town | A spoiled woman who looks for gems and wants to keep the prettiest ones. | work
+w | Survival | low | 3 | treasure hunter @ Old ruins | A haughty treasure hunter who hopes to find a crown for herself. | walk
+w | Survival | high | 1 | rich idler @ Manor | A hardy woman who can live anywhere and chooses to live in luxury. | idle
+w | Survival | high | 2 | dragon keeper @ Cave home | A self-styled princess who is happy living with a dragon. | idle
+w | Survival | high | 3 | ship’s captain @ Ship | A demanding captain who has a good crew and the best cabin. | talk
+w | Nature | low | 1 | rich idler @ Manor | A lady who likes sitting in her garden while others do the weeding. | rest
+w | Nature | low | 2 | bird keeper @ Castle | A haughty woman who is gentle and sweet with the castle birds. | work
+w | Nature | low | 3 | farm overseer @ Terraced hill | A bossy overseer who gives orders and never gets her own hands dirty. | talk
+w | Nature | high | 1 | rare flower breeder @ Terraced hill | A proud woman who breeds rare flowers and wants them all admired. | work
+w | Nature | high | 2 | rich idler @ Manor | A spoiled lady who enjoys daily walks among her beautiful flowers. | walk
+w | Nature | high | 3 | falconer @ Castle | A proud falconer who thinks her falcons are as noble as she is. | celebrate
+w | Animal Handling | low | 1 | rich idler @ Manor | A spoiled lady who spoils her pets just as much. | leisure
+w | Animal Handling | low | 2 | bird keeper @ Castle | A demanding woman who complains about cleaning cages but loves the birds. | angry
+w | Animal Handling | low | 3 | horse breeder @ Ranch | A haughty breeder who raises pretty horses fit for a princess. | work
+w | Animal Handling | high | 1 | rich idler @ Manor | A proud lady who likes going out to be seen with her fine animals. | walk
+w | Animal Handling | high | 2 | dragon keeper @ Cave home | A haughty woman who finds that dragons are just as demanding as she is. | work
+w | Animal Handling | high | 3 | beast tamer @ Circus | A proud tamer who expects even wild beasts to obey her. | work
+w | Cooking | low | 1 | rich idler @ Manor | A fussy lady who is glad that somebody else cooks for her now. | angry
+w | Cooking | low | 2 | sweet maker @ Shop | A spoiled woman who makes sweets and eats many of them herself. | work
+w | Cooking | low | 3 | food taster @ Castle | A picky food taster who has something to say about every dish. | talk
+w | Cooking | high | 1 | cake maker @ Bakery | A proud baker who makes grand cakes for royal feasts. | work
+w | Cooking | high | 2 | rich idler @ Manor | A great cook who secretly likes cooking for the servants who are kind to her. | work
+w | Cooking | high | 3 | sweet maker @ Shop | A haughty sweet maker who is secretly happy when people enjoy her sweets. | idle
+w | Mining | low | 1 | rich idler @ Manor | A pampered woman who loves being clean and never touching dirt again. | idle
+w | Mining | low | 2 | gem hunter @ Mining town | A haughty gem hunter who hates the digging but loves the gems. | angry
+w | Mining | low | 3 | treasure hunter @ Old ruins | A woman who digs for royal treasure and feels that it is hers by right. | work
+w | Mining | high | 1 | rich idler @ Manor | A rich lady who enjoys wearing her many jewels at home. | leisure
+w | Mining | high | 2 | mine owner @ Manor | A haughty mine owner who is shy when her miners show that they like her. | idle
+w | Mining | high | 3 | gem cutter @ Shop | A proud gem cutter who only works on the finest stones. | work
+w | Smithing | low | 1 | rich idler @ Manor | A spoiled woman who is happy to be away from the hot forge. | rest
+w | Smithing | low | 2 | goldsmith @ Workshop | A vain goldsmith who likes to wear the jewellery she makes. | work
+w | Smithing | low | 3 | enchanter @ Wizard’s tower | A lazy enchanter who makes things that do her housework for her. | leisure
+w | Smithing | high | 1 | goldsmith @ Workshop | A proud goldsmith who makes crowns and wishes they were hers. | work
+w | Smithing | high | 2 | royal swordsmith @ Castle | A haughty swordsmith who leaves the heavy work to her helpers. | talk
+w | Smithing | high | 3 | rich idler @ Manor | A great smith who has earned her rest and expects to be waited on. | idle
+w | Crafting | low | 1 | rich idler @ Manor | A lady with too much free time who wants to be entertained. | angry
+w | Crafting | low | 2 | shoemaker @ Workshop | A haughty shoemaker who loves pretty shoes and hates mending old boots. | work
+w | Crafting | low | 3 | puppeteer @ Theatre | A woman who puts on puppet shows in which the princess is always the heroine. | work
+w | Crafting | high | 1 | golem maker @ Wizard’s tower | A demanding woman who builds golems to be her servants. | work
+w | Crafting | high | 2 | rich idler @ Manor | A spoiled lady who is slowly learning to say thank you to her servants. | talk
+w | Crafting | high | 3 | toymaker @ Shop | A proud toymaker who makes beautiful dolls and is soft about them. | work
+w | Tailoring | low | 1 | rich idler @ Manor | A vain lady who likes to wear a different pretty dress every day. | leisure
+w | Tailoring | low | 2 | hat maker @ Shop | A haughty hat maker who tells every customer what suits them. | talk
+w | Tailoring | low | 3 | tailor @ Shop | A spoiled tailor who whines about plain work but does it well. | work
+w | Tailoring | high | 1 | court tailor @ Castle | A proud tailor who dresses royalty and feels like one of them. | work
+w | Tailoring | high | 2 | dressmaker to the rich @ Town house | A demanding dressmaker who is even harder to please than her rich customers. | angry
+w | Tailoring | high | 3 | rich idler @ Manor | A great seamstress who now lets other people dress her. | idle
+w | Artistry | low | 1 | actor @ Theatre | A haughty actress who only wants to play princesses. | work
+w | Artistry | low | 2 | artist’s model @ Art studio | A proud woman who goes red when the painters are kind to her. | idle
+w | Artistry | low | 3 | rich idler @ Manor | A lady who paints a little and expects a lot of praise. | leisure
+w | Artistry | high | 1 | opera singer @ Theatre | A spoiled opera star who sings wonderfully and is hard to work with. | angry
+w | Artistry | high | 2 | rich idler @ Manor | A famous artist who gives parties at home to be admired. | celebrate
+w | Artistry | high | 3 | actor @ Theatre | A great actress who thinks her fame was long overdue. | celebrate

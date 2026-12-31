@@ -1,0 +1,252 @@
+m | Melee | low | 1 | caravan guard @ Caravan | A dreamy man who guards a caravan and often forgets where it is going. | walk
+m | Melee | low | 2 | retiree @ Fishing village | An absent-minded man who has put down his sword and watches the sea all day. | rest
+m | Melee | low | 3 | gatekeeper @ Castle | A sweet man who guards a gate and forgets to ask people who they are. | idle
+m | Melee | high | 1 | monster hunter @ Open road | A famous monster hunter who hardly notices how dangerous the monsters are. | walk
+m | Melee | high | 2 | retiree @ Fishing village | A great swordsman who has forgotten most of his fights and does not mind. | leisure
+m | Melee | high | 3 | royal champion @ Arena | A dreamy champion who wins for the king and is surprised every time. | celebrate
+m | Ranged | low | 1 | forest warden @ Sacred grove | A dreamy man who looks after a forest and often gets lost in it. | walk
+m | Ranged | low | 2 | falconer @ Beast yard | An absent-minded man whose falcons always find their way back to him. | idle
+m | Ranged | low | 3 | retiree @ Fishing village | A dreamy man who goes fishing and does not care if he catches anything. | leisure
+m | Ranged | high | 1 | falconer @ Castle | A royal falconer who loves watching birds in the sky more than the hunt. | idle
+m | Ranged | high | 2 | bowyer @ Cabin in the woods | A dreamy man who makes the finest bows in the quiet of the woods. | leisure
+m | Ranged | high | 3 | trick archer @ Circus | A famous archer who seems not to be looking and never misses. | work
+m | Magic | low | 1 | flying carpet weaver @ Caravan | A dreamy man who makes flying carpets that drift about a little, like him. | work
+m | Magic | low | 2 | fortune teller @ Cave home | A sweet man who tells fortunes and forgets them halfway through. | talk
+m | Magic | low | 3 | wizard @ Wizard’s tower | An absent-minded wizard who mixes up his spells and is happy with whatever happens. | work
+m | Magic | high | 1 | star watcher @ Wizard’s tower | A dreamy man who is finally paid to look at the sky. | idle
+m | Magic | high | 2 | flying carpet weaver @ Caravan | A famous carpet weaver who travels with the caravan and loves being up among the clouds. | leisure
+m | Magic | high | 3 | retiree @ Garden cottage | A great wizard who has forgotten that he is famous and enjoys his garden. | rest
+m | Spirit | low | 1 | druid @ Sacred grove | A gentle, dreamy man who feels at home among the trees. | idle
+m | Spirit | low | 2 | pilgrim @ Open road | A pilgrim who keeps losing his way and enjoys the walk all the same. | walk
+m | Spirit | low | 3 | shrine keeper @ Temple | A sweet man who keeps a shrine and forgets half of his duties. | work
+m | Spirit | high | 1 | druid @ Sacred grove | A great druid whom people think wise because he is always so calm. | work
+m | Spirit | high | 2 | hermit @ Mountain hut | A famous hermit who lives alone with his thoughts and loses track of the days. | rest
+m | Spirit | high | 3 | shaman @ Sacred grove | A great shaman who listens to the spirits better than he listens to people. | talk
+m | Leadership | low | 1 | farm overseer @ Terraced hill | A kind overseer who forgets his orders, so the workers mostly manage by themselves. | idle
+m | Leadership | low | 2 | theatre owner @ Theatre | A theatre owner who gets lost in the plays and forgets the business. | leisure
+m | Leadership | low | 3 | rich idler @ Manor | A dreamy man who has money, does nothing all day and is very happy. | rest
+m | Leadership | high | 1 | abbot @ Temple | A gentle abbot whose monks love him because nothing ever upsets him. | idle
+m | Leadership | high | 2 | lord @ Manor | A sweet, forgetful lord whose people like him and help him remember things. | talk
+m | Leadership | high | 3 | retiree @ Fishing village | A great leader who is glad that nobody asks him to decide anything now. | walk
+m | Negotiation | low | 1 | flower seller @ Garden cottage | A sweet man who sells flowers and often gives them away without thinking. | idle
+m | Negotiation | low | 2 | retiree @ Fishing village | A friendly, dreamy man who enjoys long chats and always loses the thread. | talk
+m | Negotiation | low | 3 | shopkeeper @ Shop | A shopkeeper who can never find his goods, but people like him and come back. | idle
+m | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who mixes up every order, and his guests feel at home. | talk
+m | Negotiation | high | 2 | antique dealer @ Shop | A dreamy dealer who gets the best prices because nobody can tell what he thinks. | work
+m | Negotiation | high | 3 | retiree @ Fishing village | A man who once made great deals and now quietly watches the boats. | rest
+m | Intimidation | low | 1 | gatekeeper @ Castle | A gatekeeper whose empty stare makes strangers nervous, though he is only daydreaming. | idle
+m | Intimidation | low | 2 | toll collector @ Post station | A gentle toll collector who often forgets to take the money. | talk
+m | Intimidation | low | 3 | retiree @ Fishing village | A sweet man who never liked scaring people and now naps by the sea. | rest
+m | Intimidation | high | 1 | ship’s captain @ Ship | A famous captain who stays so calm in storms that his crew is in awe. | idle
+m | Intimidation | high | 2 | beast tamer @ Beast yard | A dreamy man whom wild beasts obey because he forgets to be afraid. | work
+m | Intimidation | high | 3 | rich idler @ Manor | A rich man everyone thinks is dangerous, while he only strolls around his garden. | walk
+m | Roguery | low | 1 | fortune teller @ Circus | A fortune teller who makes things up as he goes and always means it kindly. | talk
+m | Roguery | low | 2 | gem hunter @ Cave home | A dreamy man who finds gems, loses them again and is not upset. | walk
+m | Roguery | low | 3 | treasure hunter @ Open road | A treasure hunter who forgets what he is looking for and enjoys the trip. | walk
+m | Roguery | high | 1 | stage magician @ Circus | A great magician who is as surprised by his tricks as the crowd is. | work
+m | Roguery | high | 2 | treasure hunter @ Open road | A famous treasure hunter who finds great treasures mostly by taking the wrong way. | celebrate
+m | Roguery | high | 3 | court jester @ Castle | A dreamy jester who makes the whole court laugh without really trying. | talk
+m | Lore | low | 1 | wanderer @ Open road | A dreamy man who wanders without a plan and likes wherever he ends up. | walk
+m | Lore | low | 2 | storyteller @ Nomad camp | A storyteller who loses the thread of every story, and people enjoy it anyway. | talk
+m | Lore | low | 3 | novelist @ Garden cottage | A dreamer who writes sweet, slow books and forgets how they were going to end. | work
+m | Lore | high | 1 | star watcher @ Wizard’s tower | A great scholar who knows every star and never knows what day it is. | work
+m | Lore | high | 2 | wanderer @ Open road | A learned man who knows the whole world and still cannot find his way. | idle
+m | Lore | high | 3 | novelist @ Garden cottage | A famous writer who lives more in his books than in the real world. | leisure
+m | Doctor | low | 1 | herbalist @ Garden cottage | A gentle man who grows healing herbs and forgets which is which. | work
+m | Doctor | low | 2 | bath keeper @ Hot spring | A dreamy man who runs a bath where everyone becomes as relaxed as he is. | rest
+m | Doctor | low | 3 | animal doctor @ Ranch | A soft, quiet man who calms sick animals just by being there. | work
+m | Doctor | high | 1 | herbalist @ Garden cottage | A famous healer who forgets his patients’ names but never how to help them. | talk
+m | Doctor | high | 2 | animal doctor @ Farm | A great animal doctor who is happier with animals because they never hurry him. | work
+m | Doctor | high | 3 | masseur @ Hot spring | A famous masseur whose hands know the work while his mind is elsewhere. | work
+m | Alchemy | low | 1 | herbalist @ Garden cottage | A dreamy man who makes simple remedies and enjoys the slow, quiet work. | work
+m | Alchemy | low | 2 | candle maker @ Workshop | A candle maker who loves to sit and stare into the little flames. | rest
+m | Alchemy | low | 3 | perfume maker @ Laboratory | A perfume maker who forgets his recipes, so no two bottles are the same. | work
+m | Alchemy | high | 1 | herbalist @ Garden cottage | A famous herbalist who makes great discoveries by picking the wrong plant. | celebrate
+m | Alchemy | high | 2 | perfume maker @ Shop | A dreamy man whose lovely perfumes make other people dreamy too. | idle
+m | Alchemy | high | 3 | potion maker @ Swamp hut | A great potion maker who forgets to label his potions and is never worried. | work
+m | Athletics | low | 1 | wanderer @ Open road | A man who walks all day with his head in the clouds. | walk
+m | Athletics | low | 2 | surfer @ Fishing village | A dreamy man who loves floating on the waves more than riding them. | leisure
+m | Athletics | low | 3 | artist’s model @ Art studio | A man who is good at standing still because his thoughts are far away. | idle
+m | Athletics | high | 1 | surfer @ Fishing village | One of the best surfers in the world, because he never thinks about falling. | work
+m | Athletics | high | 2 | wanderer @ Open road | A tireless walker who has crossed the world because he forgot to stop. | walk
+m | Athletics | high | 3 | pearl diver @ Fishing village | A great diver who loves the quiet under the sea and forgets the pearls. | rest
+m | Survival | low | 1 | reindeer herder @ Nomad camp | A dreamy herder who follows his reindeer because they know the way. | walk
+m | Survival | low | 2 | wanderer @ Open road | A wanderer who is lost most of the time and always gets by. | rest
+m | Survival | low | 3 | truffle hunter @ Cabin in the woods | A man who goes looking for truffles and comes home with other things. | idle
+m | Survival | high | 1 | wanderer @ Open road | A dreamer who walks through the most dangerous lands and never notices the danger. | walk
+m | Survival | high | 2 | griffin keeper @ Beast yard | A gentle man who treats fierce griffins as if they were hens. | idle
+m | Survival | high | 3 | explorer @ Open road | A famous explorer who discovers new lands by getting lost. | celebrate
+m | Nature | low | 1 | beekeeper @ Garden cottage | A calm, dreamy man whom the bees never sting. | work
+m | Nature | low | 2 | coconut picker @ Fishing village | A coconut picker who climbs up and stays there to enjoy the view. | rest
+m | Nature | low | 3 | tea grower @ Terraced hill | A dreamy man who likes the slow life of growing tea. | work
+m | Nature | high | 1 | gardener @ Garden cottage | A great gardener who forgets what he planted and loves every surprise. | work
+m | Nature | high | 2 | forest sage @ Sacred grove | A forest sage who gives odd answers that people find very wise. | talk
+m | Nature | high | 3 | tea master @ Terraced hill | A famous tea master whose guests forget their worries in his peaceful company. | idle
+m | Animal Handling | low | 1 | shepherd @ Ranch | A dreamy shepherd who loses count of his sheep and does not worry. | idle
+m | Animal Handling | low | 2 | reindeer herder @ Nomad camp | A sweet man who is happy wandering slowly with his herd all year. | walk
+m | Animal Handling | low | 3 | goose keeper @ Village | A gentle man who thinks he leads his geese, but they lead him. | walk
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder whose horses are as calm and sweet as he is. | work
+m | Animal Handling | high | 2 | griffin keeper @ Beast yard | A griffin keeper who loves his griffins and keeps forgetting to close the gates. | idle
+m | Animal Handling | high | 3 | snake charmer @ Market | A famous snake charmer who gets sleepier from his music than the snakes do. | work
+m | Cooking | low | 1 | frog catcher @ Swamp hut | A man who should catch frogs for the pot but likes listening to them. | rest
+m | Cooking | low | 2 | cheese maker @ Ranch | A cheese maker who forgets his cheeses, and that is good for them. | work
+m | Cooking | low | 3 | bath keeper @ Hot spring | A sweet man who feeds the bath guests and brings them the wrong dishes. | talk
+m | Cooking | high | 1 | tea master @ Terraced hill | A tea master who is never in a hurry, which makes his tea so good. | work
+m | Cooking | high | 2 | cheese maker @ Ranch | A famous cheese maker who cannot remember how he made his best cheese. | talk
+m | Cooking | high | 3 | retiree @ Fishing village | A great cook who now cooks only for himself, whenever he remembers to eat. | leisure
+m | Mining | low | 1 | sculptor @ Art studio | A dreamy sculptor who starts one thing and ends up with another. | work
+m | Mining | low | 2 | gold digger @ Open road | A gold digger who finds little gold and is happy just being outdoors. | walk
+m | Mining | low | 3 | retiree @ Fishing village | A man who dug underground for years and now enjoys the open sky. | rest
+m | Mining | high | 1 | gem hunter @ Cave home | A famous gem hunter who finds the best stones when he is not looking. | celebrate
+m | Mining | high | 2 | sculptor @ Art studio | A great sculptor who carves the dreamy things he sees in his head. | work
+m | Mining | high | 3 | treasure hunter @ Open road | A treasure hunter who digs in the wrong places and still finds treasure. | work
+m | Smithing | low | 1 | tinker @ Open road | A sweet, wandering tinker who mends pots and gives them back to the wrong people. | walk
+m | Smithing | low | 2 | enchanter @ Wizard’s tower | An enchanter who forgets which magic he has put into which thing. | work
+m | Smithing | low | 3 | retiree @ Fishing village | A smith who has left the hot forge for a cool, slow life by the sea. | rest
+m | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter whose magic things are gentle and a little strange, like him. | work
+m | Smithing | high | 2 | inventor @ Laboratory | A famous inventor who makes wonderful machines and forgets what they are for. | talk
+m | Smithing | high | 3 | gem cutter @ Workshop | A master gem cutter who loves to gaze at the light in the stones. | idle
+m | Crafting | low | 1 | potter @ Village | A dreamy potter who likes watching the wheel go round and round. | work
+m | Crafting | low | 2 | glassblower @ Workshop | A glassblower who breaks a lot of glass and never gets upset about it. | work
+m | Crafting | low | 3 | retiree @ Garden cottage | A man who makes small things for fun and rarely finishes any of them. | leisure
+m | Crafting | high | 1 | toymaker @ Workshop | A famous toymaker who makes lovely toys because he likes playing with them himself. | leisure
+m | Crafting | high | 2 | instrument maker @ Workshop | A master instrument maker who hears music in his head all day. | work
+m | Crafting | high | 3 | inventor @ Laboratory | A great inventor who gets his best ideas from daydreaming. | rest
+m | Tailoring | low | 1 | flying carpet weaver @ Shop | A carpet weaver who forgets to tie his carpets down, so some float away. | work
+m | Tailoring | low | 2 | net mender @ Fishing village | A dreamy man who mends nets slowly and looks at the sea. | work
+m | Tailoring | low | 3 | weaver @ Village | A weaver who forgets the pattern, and people like his cloth anyway. | talk
+m | Tailoring | high | 1 | flying carpet weaver @ Caravan | A master carpet weaver whose carpets fly as softly as he goes through life. | work
+m | Tailoring | high | 2 | weaver @ Village | A famous weaver whose cloth is full of the clouds and rivers he likes to watch. | idle
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who can never find his own hat. | walk
+m | Artistry | low | 1 | artist’s model @ Art studio | An artist’s model who falls asleep while people paint him. | rest
+m | Artistry | low | 2 | poet @ Garden cottage | A dreamy poet who writes about clouds and loses his poems. | work
+m | Artistry | low | 3 | musician @ Nomad camp | A musician who drifts from one song into another without noticing. | work
+m | Artistry | high | 1 | painter @ Art studio | A great painter who sees beautiful things that everyone else walks past. | work
+m | Artistry | high | 2 | musician @ Nomad camp | A famous musician who plays for the nomads and has forgotten about his fame. | leisure
+m | Artistry | high | 3 | poet @ Garden cottage | A beloved poet who does not understand why people call his poems deep. | talk
+w | Melee | low | 1 | caravan guard @ Caravan | A sweet guard who daydreams on the road and is always the last to notice trouble. | walk
+w | Melee | low | 2 | retiree @ Garden cottage | A dreamy woman who has no more battles and spends her days among flowers. | leisure
+w | Melee | low | 3 | night watchman @ Town house | A night guard who looks at the moon more than at the doors. | idle
+w | Melee | high | 1 | arena champion @ Arena | A great champion who wins her fights and hardly notices the cheering. | idle
+w | Melee | high | 2 | pirate @ Ship | A feared pirate who is really very sweet and forgets to take the loot. | attack
+w | Melee | high | 3 | sword teacher @ Fighting school | A brilliant sword teacher who can show every move but cannot explain any. | work
+w | Ranged | low | 1 | forest warden @ Sacred grove | A dreamy warden who loves her quiet forest and is in no hurry to leave it. | rest
+w | Ranged | low | 2 | trick archer @ Circus | An absent-minded archer who hits the wrong target, and the crowd claps anyway. | work
+w | Ranged | low | 3 | beacon keeper @ Mountain hut | A beacon keeper who loves the view so much that she forgets the fire. | idle
+w | Ranged | high | 1 | falconer @ Beast yard | A famous falconer who wishes she could fly with her birds. | idle
+w | Ranged | high | 2 | shooting champion @ Arena | A shooting champion who never gets nervous because she forgets it is a contest. | celebrate
+w | Ranged | high | 3 | bowyer @ Cabin in the woods | A master bowyer who takes her time and forgets who ordered which bow. | talk
+w | Magic | low | 1 | flying carpet weaver @ Caravan | A dreamy woman who makes flying carpets and likes to float around on them. | leisure
+w | Magic | low | 2 | fortune teller @ Circus | A fortune teller who answers the question of the person before. | talk
+w | Magic | low | 3 | witch @ Swamp hut | A sweet witch whose spells go wrong in harmless ways. | work
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who is so kind and dreamy that nobody fears her. | idle
+w | Magic | high | 2 | star watcher @ Wizard’s tower | A great star watcher who dreams all night and sleeps all day. | rest
+w | Magic | high | 3 | flying carpet weaver @ Shop | A famous carpet weaver who forgets to ask her customers for the money. | work
+w | Spirit | low | 1 | druid @ Sacred grove | A gentle druid who talks to trees and forgets that people are waiting. | talk
+w | Spirit | low | 2 | fortune teller @ Circus | A fortune teller who only sees nice things, and people leave her tent happy. | work
+w | Spirit | low | 3 | ghost keeper @ Graveyard | A sweet ghost keeper who does not always notice that they are ghosts. | talk
+w | Spirit | high | 1 | druid @ Sacred grove | A great druid who can stand among the trees all day, quite content. | idle
+w | Spirit | high | 2 | pilgrim @ Open road | A famous pilgrim who trusts that every road will take her somewhere good. | walk
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A great ghost keeper who calms angry ghosts because she is never upset herself. | work
+w | Leadership | low | 1 | farm overseer @ Farm | A sweet overseer whose workers like her because she never scolds them. | talk
+w | Leadership | low | 2 | retiree @ Hot spring | A dreamy woman who once led others and now floats in warm water. | rest
+w | Leadership | low | 3 | ringmaster @ Circus | A ringmaster who forgets which act comes next, and the show goes well anyway. | work
+w | Leadership | high | 1 | lord @ Manor | A kind lady of the manor who is far too trusting, and good people look after her. | idle
+w | Leadership | high | 2 | theatre owner @ Theatre | The dreamy owner of a famous theatre who lets her artists do what they love. | leisure
+w | Leadership | high | 3 | retiree @ Garden cottage | A great leader who never knew why people followed her and now enjoys the quiet. | walk
+w | Negotiation | low | 1 | flower seller @ Garden cottage | A dreamy woman who sells flowers and loves her work. | idle
+w | Negotiation | low | 2 | shopkeeper @ Shop | A sweet shopkeeper who gives the wrong change, but her customers are honest with her. | talk
+w | Negotiation | low | 3 | retiree @ Garden cottage | A friendly woman who invites people to visit and forgets that they are coming. | leisure
+w | Negotiation | high | 1 | antique dealer @ Shop | A famous dealer who loves old things and forgets that she should sell them. | idle
+w | Negotiation | high | 2 | matchmaker @ Town house | A great matchmaker who mixes people up and makes happy couples that way. | talk
+w | Negotiation | high | 3 | retiree @ Garden cottage | A woman who once settled great quarrels and now only listens to the birds. | rest
+w | Intimidation | low | 1 | ringmaster @ Circus | A soft-spoken ringmaster who cannot shout, so the crowd goes quiet to hear her. | talk
+w | Intimidation | low | 2 | toll collector @ Post station | A dreamy toll collector who looks at the clouds while the carts go past. | idle
+w | Intimidation | low | 3 | retiree @ Village | A gentle woman who does not know that her neighbours were once afraid of her. | walk
+w | Intimidation | high | 1 | retiree @ Fishing village | A woman once feared by whole armies who never understood why and likes the beach. | rest
+w | Intimidation | high | 2 | beast tamer @ Circus | A famous beast tamer who treats lions like house cats. | work
+w | Intimidation | high | 3 | cult leader @ Old ruins | A dreamy woman with many followers who does not really know that she leads them. | idle
+w | Roguery | low | 1 | fortune teller @ Cave home | A dreamy woman whose guesses about the future are vague, kind and sometimes right. | talk
+w | Roguery | low | 2 | treasure hunter @ Old ruins | A treasure hunter who walks past the treasure and admires the old walls. | walk
+w | Roguery | low | 3 | stage magician @ Circus | A magician who really loses the things she makes disappear. | work
+w | Roguery | high | 1 | treasure hunter @ Open road | A famous treasure hunter who misses every trap by pure luck. | walk
+w | Roguery | high | 2 | stage magician @ Theatre | A great magician whose dreamy manner makes people believe in real magic. | work
+w | Roguery | high | 3 | gem hunter @ Cave home | A famous gem hunter who keeps the pretty stones and forgets the valuable ones. | leisure
+w | Lore | low | 1 | wanderer @ Open road | A curious, dreamy woman who follows whatever catches her eye. | walk
+w | Lore | low | 2 | novelist @ Garden cottage | A novelist who forgets her characters’ names halfway through the book. | work
+w | Lore | low | 3 | retiree @ Fishing village | A dreamy woman who reads by the sea and always loses her page. | leisure
+w | Lore | high | 1 | star watcher @ Wizard’s tower | A famous star watcher who sees far into the sky but not what is beside her. | work
+w | Lore | high | 2 | wanderer @ Open road | A great scholar who learns by drifting from place to place without a plan. | walk
+w | Lore | high | 3 | retiree @ Garden cottage | A woman who knows a great deal and cannot remember where she left anything. | idle
+w | Doctor | low | 1 | herbalist @ Garden cottage | A sweet herbalist who goes out for herbs and comes back with flowers. | walk
+w | Doctor | low | 2 | bath keeper @ Hot spring | A dreamy bath keeper who likes the warm steam and the quiet. | idle
+w | Doctor | low | 3 | animal doctor @ Farm | A kind animal doctor who talks to the animals and forgets about their owners. | talk
+w | Doctor | high | 1 | herbalist @ Garden cottage | A famous healer whose calm, sweet way makes sick people feel better. | work
+w | Doctor | high | 2 | animal doctor @ Ranch | A great animal doctor who is absent-minded about everything except a sick animal. | work
+w | Doctor | high | 3 | masseur @ Hot spring | A famous masseuse who is so relaxing that she sometimes falls asleep too. | rest
+w | Alchemy | low | 1 | herbalist @ Garden cottage | A dreamy woman who dries herbs, brews teas and lives very peacefully. | work
+w | Alchemy | low | 2 | perfume maker @ Laboratory | A perfume maker who stops to smell everything and gets little done. | idle
+w | Alchemy | low | 3 | witch @ Swamp hut | A sweet witch who forgets what is in the pot and stirs it anyway. | work
+w | Alchemy | high | 1 | perfume maker @ Laboratory | A famous perfume maker who made her best perfume by mistake. | celebrate
+w | Alchemy | high | 2 | herbalist @ Garden cottage | A master herbalist who never writes anything down and has to start over each time. | work
+w | Alchemy | high | 3 | witch @ Swamp hut | A great witch who finds the gloomy swamp very pretty and loves living there. | walk
+w | Athletics | low | 1 | wanderer @ Open road | A woman who went for a walk and has simply kept going. | walk
+w | Athletics | low | 2 | coconut picker @ Fishing village | A sweet woman who picks coconuts and is always just missed by the falling ones. | idle
+w | Athletics | low | 3 | artist’s model @ Art studio | A model whom painters love for the faraway look in her eyes. | idle
+w | Athletics | high | 1 | surfer @ Fishing village | A famous surfer who lets the sea carry her and always lands softly. | work
+w | Athletics | high | 2 | dancer @ Theatre | A great dancer who forgets the steps and dances beautifully anyway. | work
+w | Athletics | high | 3 | pearl diver @ Fishing village | A great pearl diver who gets distracted by all the pretty fish. | talk
+w | Survival | low | 1 | frog catcher @ Swamp hut | A sweet frog catcher whose frogs keep getting away, and she does not mind. | walk
+w | Survival | low | 2 | reindeer herder @ Nomad camp | A herder who often gets lost, but her reindeer always bring her home. | walk
+w | Survival | low | 3 | gem hunter @ Cave home | A dreamy woman who likes living in a cave where everything sparkles. | rest
+w | Survival | high | 1 | wanderer @ Open road | A wanderer who sleeps soundly in the wildest places and never comes to harm. | rest
+w | Survival | high | 2 | dragon keeper @ Beast yard | A dragon keeper who is never afraid because she forgets that dragons are dangerous. | idle
+w | Survival | high | 3 | gem hunter @ Cave home | A great gem hunter who gets lost in deep caves and finds the rarest gems there. | celebrate
+w | Nature | low | 1 | flower seller @ Garden cottage | A flower seller who grows her own flowers and hates to see them go. | work
+w | Nature | low | 2 | bird keeper @ Sacred grove | A dreamy woman who looks after birds and listens to them all day. | idle
+w | Nature | low | 3 | tea grower @ Terraced hill | A tea grower who stops to watch the mist and forgets her basket. | walk
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous breeder who mixes up her seeds and gets flowers nobody has seen before. | work
+w | Nature | high | 2 | druid @ Sacred grove | A great druid who understands plants much better than people. | talk
+w | Nature | high | 3 | retiree @ Garden cottage | A woman with a beautiful wild garden that she mostly forgets to tend. | leisure
+w | Animal Handling | low | 1 | beekeeper @ Garden cottage | A sweet beekeeper who hums along with her bees. | work
+w | Animal Handling | low | 2 | shepherd @ Ranch | A dreamy shepherdess who naps in the meadow while her dog does the work. | rest
+w | Animal Handling | low | 3 | bird keeper @ Sacred grove | A bird keeper who leaves the cages open, and the birds stay with her. | idle
+w | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who loves all her horses and mixes up their names. | talk
+w | Animal Handling | high | 2 | falconer @ Beast yard | A great falconer who never gives orders, and the falcons come to her anyway. | work
+w | Animal Handling | high | 3 | dragon keeper @ Cave home | A gentle woman who lives with a dragon and finds it good company. | leisure
+w | Cooking | low | 1 | cheese maker @ Farm | A dreamy woman who likes making cheese because it cannot be hurried. | work
+w | Cooking | low | 2 | bath keeper @ Hot spring | A bath keeper who goes to fetch snacks for her guests and forgets to come back. | walk
+w | Cooking | low | 3 | sweet maker @ Bakery | A sweet maker who eats what she makes without noticing. | leisure
+w | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker who gives away too many sweets and still does well. | talk
+w | Cooking | high | 2 | tea master @ Terraced hill | A great tea master who stares into the steam while her guests wait happily. | idle
+w | Cooking | high | 3 | winemaker @ Terraced hill | A famous winemaker who forgets barrels in the cellar, and they turn out the best. | celebrate
+w | Mining | low | 1 | gem hunter @ Cave home | A gem hunter who likes any pretty stone, whether it is worth something or not. | idle
+w | Mining | low | 2 | sculptor @ Art studio | A sculptor who never knows what her statue will be until it is done. | work
+w | Mining | low | 3 | treasure hunter @ Open road | A treasure hunter who holds her map upside down and has a lovely time. | walk
+w | Mining | high | 1 | gem hunter @ Cave home | A famous gem hunter who does not care about being rich and loves her quiet cave. | rest
+w | Mining | high | 2 | sculptor @ Art studio | A great sculptor whose stone figures look light and dreamy. | work
+w | Mining | high | 3 | archaeologist @ Old ruins | A famous archaeologist who made her greatest find by falling into it. | celebrate
+w | Smithing | low | 1 | enchanter @ Wizard’s tower | A sweet enchanter whose magic does not always do what was ordered. | work
+w | Smithing | low | 2 | tinker @ Open road | A tinker who leaves her tools behind in every village she visits. | walk
+w | Smithing | low | 3 | kettle maker @ Workshop | A dreamy woman who makes good, simple kettles and likes to hear them sing. | work
+w | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who does not see how amazing her work is. | idle
+w | Smithing | high | 2 | bell founder @ Workshop | A master bell founder who gets lost in the sound of her bells. | leisure
+w | Smithing | high | 3 | goldsmith @ Workshop | A famous goldsmith who makes precious rings and keeps misplacing them. | work
+w | Crafting | low | 1 | potter @ Village | A potter whose bowls come out crooked, and she likes them that way. | work
+w | Crafting | low | 2 | candle maker @ Workshop | A candle maker who enjoys the soft light and the peace of her workshop. | idle
+w | Crafting | low | 3 | toymaker @ Workshop | A sweet toymaker who forgets a part here and there, and nobody is cross. | talk
+w | Crafting | high | 1 | toymaker @ Workshop | A famous toymaker who has kept her sense of wonder and puts it in her toys. | work
+w | Crafting | high | 2 | instrument maker @ Workshop | A master instrument maker who starts to play and forgets to finish her work. | leisure
+w | Crafting | high | 3 | golem maker @ Wizard’s tower | A great golem maker whose golems look after her and remember things for her. | rest
+w | Tailoring | low | 1 | weaver @ Village | A dreamy weaver who lets her thoughts wander while she works at the loom. | work
+w | Tailoring | low | 2 | flying carpet weaver @ Shop | A carpet weaver whose carpets fly well but do not always go where you want. | talk
+w | Tailoring | low | 3 | maid @ Manor | A sweet maid who puts everything in the wrong place, but the family loves her. | walk
+w | Tailoring | high | 1 | flying carpet weaver @ Shop | A master carpet weaver who loves clouds and makes the softest carpets in the world. | work
+w | Tailoring | high | 2 | tapestry weaver @ Workshop | A great tapestry weaver who works from her daydreams and not from a plan. | work
+w | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker whose odd mistakes become the new fashion. | celebrate
+w | Artistry | low | 1 | painter @ Art studio | A painter who only wants to paint the sky and is happy doing it. | work
+w | Artistry | low | 2 | clown @ Circus | A clown who is not trying to be funny, and everybody laughs. | talk
+w | Artistry | low | 3 | poet @ Garden cottage | A poet who thinks of lovely lines and forgets them before she writes them down. | idle
+w | Artistry | high | 1 | painter @ Art studio | A famous painter who forgets to eat and sleep when she is painting. | work
+w | Artistry | high | 2 | dancer @ Theatre | A great dancer who forgets that anyone is watching her. | work
+w | Artistry | high | 3 | poet @ Garden cottage | A famous poet who finds something to love in every small thing. | walk

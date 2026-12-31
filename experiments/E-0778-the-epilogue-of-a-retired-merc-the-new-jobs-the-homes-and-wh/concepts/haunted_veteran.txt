@@ -1,0 +1,252 @@
+m | Melee | low | 1 | night watchman @ Town house | A man who cannot sleep at night anyway, so he keeps watch for others. | walk
+m | Melee | low | 2 | sword teacher @ Fighting school | A veteran who teaches sword fighting so that his students stay alive. | work
+m | Melee | low | 3 | retiree @ Fishing village | An old soldier who is slowly getting used to a life without fighting. | idle
+m | Melee | high | 1 | retiree @ Fishing village | A famous swordsman who never wants to fight again. | rest
+m | Melee | high | 2 | captain of the guard @ Castle | A watchful man who guards the castle well because he never relaxes. | idle
+m | Melee | high | 3 | drill sergeant @ Fighting school | A great fighter who is strict with recruits because he fears losing them. | angry
+m | Ranged | low | 1 | night watchman @ Town house | A wary man who jumps at every noise on his night rounds. | walk
+m | Ranged | low | 2 | beacon keeper @ Mountain hut | A veteran who watches for danger and hopes he never lights the beacon. | idle
+m | Ranged | low | 3 | forest warden @ Cabin in the woods | A tense man who feels calmer walking through the quiet forest. | walk
+m | Ranged | high | 1 | bowyer @ Cabin in the woods | A master bowyer who likes slow, silent work far from other people. | leisure
+m | Ranged | high | 2 | archery teacher @ Fighting school | A famous archer who is patient with his students and proud of them. | work
+m | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A great shot who likes the forest and dislikes the noisy royal hunts. | attack
+m | Magic | low | 1 | curse breaker @ Graveyard | A haunted man who frees other people from what haunts them. | work
+m | Magic | low | 2 | flying carpet weaver @ Shop | A weary soldier who finds that weaving carpets keeps his mind quiet. | idle
+m | Magic | low | 3 | retiree @ Garden cottage | A tired man who uses his bit of magic to help himself sleep. | rest
+m | Magic | high | 1 | star watcher @ Wizard’s tower | A sleepless man who is glad to spend his nights with the stars. | idle
+m | Magic | high | 2 | curse breaker @ Graveyard | A renowned curse breaker who removes the curses the war left behind. | work
+m | Magic | high | 3 | retiree @ Village | A powerful mage who gave up magic because it reminds him of war. | idle
+m | Spirit | low | 1 | gravekeeper @ Graveyard | A veteran who looks after graves because he could not bury his friends. | idle
+m | Spirit | low | 2 | monk @ Temple | A troubled man who finds some peace in prayer and silence. | work
+m | Spirit | low | 3 | hermit @ Cabin in the woods | A man who lives alone because people and noise wear him out. | rest
+m | Spirit | high | 1 | ghost keeper @ Graveyard | A man who takes care of ghosts and understands them better than anyone. | talk
+m | Spirit | high | 2 | hermit @ Mountain hut | A revered hermit whom other old soldiers visit for comfort. | talk
+m | Spirit | high | 3 | retiree @ Garden cottage | A wise man who prays every day for the ones he lost. | work
+m | Leadership | low | 1 | night watch sergeant @ Town hall | A careful sergeant who counts his watchmen in every morning. | work
+m | Leadership | low | 2 | farm overseer @ Farm | A former soldier who likes leading people in work where nobody dies. | work
+m | Leadership | low | 3 | retiree @ Fishing village | A former leader who is relieved that nobody’s life depends on him now. | rest
+m | Leadership | high | 1 | abbot @ Temple | A respected abbot who gives shelter to people the war has broken. | talk
+m | Leadership | high | 2 | drill sergeant @ Fighting school | A famous sergeant who teaches soldiers to look out for one another. | work
+m | Leadership | high | 3 | harbour master @ Harbour | A strict harbour master who cannot rest until every ship is in. | idle
+m | Negotiation | low | 1 | toll collector @ Post station | A man of few words who likes a simple job on a quiet road. | idle
+m | Negotiation | low | 2 | flower seller @ Garden cottage | A gruff veteran who sells flowers and is gentle with people in mourning. | talk
+m | Negotiation | low | 3 | harbour master @ Harbour | A tense man who settles the harbour’s quarrels before they turn into fights. | work
+m | Negotiation | high | 1 | envoy @ Castle | A veteran who works for peace because he knows what war costs. | work
+m | Negotiation | high | 2 | harbour master @ Harbour | A respected harbour master who is good at his job and hates the noise. | angry
+m | Negotiation | high | 3 | retiree @ Fishing village | A famous peacemaker who has not yet found peace himself. | idle
+m | Intimidation | low | 1 | night watch sergeant @ Town hall | A stern man whose quiet stare keeps the streets calm at night. | work
+m | Intimidation | low | 2 | gatekeeper @ Castle | A suspicious man who is happiest when he has the gate in sight. | idle
+m | Intimidation | low | 3 | retiree @ Fishing village | A grim man who is trying to be less frightening to his neighbours. | talk
+m | Intimidation | high | 1 | drill sergeant @ Fighting school | A feared sergeant who shouts at recruits because he cares about them. | angry
+m | Intimidation | high | 2 | retiree @ Fishing village | A fearsome man whom everybody leaves alone, which suits him well. | rest
+m | Intimidation | high | 3 | captain of the guard @ Castle | A hard captain who scares troublemakers away so his guards need not fight. | work
+m | Roguery | low | 1 | retiree @ Fishing village | A former scout who still checks every lock before he goes to bed. | walk
+m | Roguery | low | 2 | locksmith @ Workshop | A wary man who makes good locks because he wants people to feel safe. | work
+m | Roguery | low | 3 | detective @ Town house | A sharp-eyed veteran who looks for people who went missing in the war. | walk
+m | Roguery | high | 1 | retiree @ Fishing village | A legendary scout who finds it hard to stop watching everybody. | idle
+m | Roguery | high | 2 | gem hunter @ Cave home | A famous gem hunter who feels safe in a cave with one entrance. | rest
+m | Roguery | high | 3 | detective @ Town house | A great detective who notices everything because he is never off guard. | work
+m | Lore | low | 1 | librarian @ Library | A man who hates noise and loves working in a silent library. | work
+m | Lore | low | 2 | novelist @ Garden cottage | A quiet man who writes about the war because he cannot speak of it. | work
+m | Lore | low | 3 | town clerk @ Town hall | A veteran who likes the dull, orderly work of a small town hall. | work
+m | Lore | high | 1 | historian @ Library | A great historian who records the names of the soldiers who died. | work
+m | Lore | high | 2 | star watcher @ Wizard’s tower | A famous scholar who studies the stars because they are far from everything. | idle
+m | Lore | high | 3 | retiree @ Fishing village | A learned man who reads through the nights when he cannot sleep. | leisure
+m | Doctor | low | 1 | herbalist @ Garden cottage | A bad sleeper who grows herbs that help others sleep. | work
+m | Doctor | low | 2 | animal doctor @ Ranch | A tense man who is calm and gentle when he treats animals. | work
+m | Doctor | low | 3 | retiree @ Fishing village | A former army medic who still thinks about the ones he could not save. | rest
+m | Doctor | high | 1 | animal doctor @ Farm | A brilliant army doctor who would rather treat animals than soldiers now. | work
+m | Doctor | high | 2 | mountain rescuer @ Mountain hut | A famous rescuer who refuses to leave anybody behind on the mountain. | walk
+m | Doctor | high | 3 | retiree @ Fishing village | A great doctor who learns to be proud of the lives he saved. | idle
+m | Alchemy | low | 1 | candle maker @ Temple | A veteran who makes the candles that people light for the dead. | work
+m | Alchemy | low | 2 | herbalist @ Garden cottage | A worn-out man who likes growing and drying herbs in peace. | leisure
+m | Alchemy | low | 3 | brewer @ Temple | A restless man who likes the steady routine of brewing with the monks. | work
+m | Alchemy | high | 1 | herbalist @ Garden cottage | A renowned herbalist whose remedies help old soldiers with their nerves. | work
+m | Alchemy | high | 2 | brewer @ Temple | A master brewer who loves the work and avoids the noisy feasts. | work
+m | Alchemy | high | 3 | retiree @ Fishing village | A famous alchemist who is glad he will never make explosives again. | rest
+m | Athletics | low | 1 | gravekeeper @ Graveyard | A strong man who digs graves with care and respect. | work
+m | Athletics | low | 2 | charcoal burner @ Cabin in the woods | A sleepless man who does well at watching the charcoal fires all night. | idle
+m | Athletics | low | 3 | ferryman @ Fishing village | A quiet man who is content when he gets everybody safely across. | work
+m | Athletics | high | 1 | pearl diver @ Fishing village | A great diver who loves the silence under the water. | work
+m | Athletics | high | 2 | mountain rescuer @ Mountain hut | A tireless rescuer who feels better with every person he brings home. | celebrate
+m | Athletics | high | 3 | retiree @ Garden cottage | A very strong man who works in his garden until he can sleep. | leisure
+m | Survival | low | 1 | hermit @ Cabin in the woods | A former soldier who lives simply in the woods and trusts few people. | work
+m | Survival | low | 2 | fisher @ Farm | A tired man who likes fishing because it is slow and quiet. | leisure
+m | Survival | low | 3 | beacon keeper @ Mountain hut | A man who sleeps better where he can see anyone coming. | rest
+m | Survival | high | 1 | hermit @ Cabin in the woods | A master of the wild who is lonely but finds company harder. | idle
+m | Survival | high | 2 | mountain guide @ Mountain hut | A renowned guide who is very strict because everybody must come back. | angry
+m | Survival | high | 3 | griffin keeper @ Beast yard | An alert man who gets along with griffins because they are wary too. | idle
+m | Nature | low | 1 | beekeeper @ Garden cottage | A jumpy man who learns to move slowly and calmly around his bees. | work
+m | Nature | low | 2 | bird keeper @ Sacred grove | A man who hates loud noises but likes waking up to birdsong. | idle
+m | Nature | low | 3 | gardener @ Garden cottage | An old soldier who is happy to see things grow for once. | work
+m | Nature | high | 1 | gardener @ Garden cottage | A master gardener who grows flowers in memory of his fallen friends. | work
+m | Nature | high | 2 | forest sage @ Sacred grove | A wise man of the forest who is steadier among trees than people. | rest
+m | Nature | high | 3 | retiree @ Fishing village | A nature expert who takes long walks by the sea to calm down. | walk
+m | Animal Handling | low | 1 | shepherd @ Ranch | A shepherd who counts his sheep often and is relieved none are missing. | work
+m | Animal Handling | low | 2 | beekeeper @ Garden cottage | A solitary man who likes bees because they keep visitors away. | idle
+m | Animal Handling | low | 3 | horse breeder @ Ranch | A former soldier who raises horses that will never see a battle. | work
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous breeder who has a gentle hand with frightened horses. | work
+m | Animal Handling | high | 2 | dog trainer @ Village | A great dog trainer who relaxes only when his dogs are near. | work
+m | Animal Handling | high | 3 | retiree @ Fishing village | A gifted animal handler who sleeps well since he got a watchdog. | rest
+m | Cooking | low | 1 | cheese maker @ Ranch | A tense man who likes making cheese because nothing about it is sudden. | work
+m | Cooking | low | 2 | baker @ Bakery | A man who wakes long before dawn and puts the hours into baking. | work
+m | Cooking | low | 3 | frog catcher @ Swamp hut | A loner who likes the swamp because hardly anybody goes there. | walk
+m | Cooking | high | 1 | cheese maker @ Farm | A master cheese maker who enjoys the cool, silent cellar. | work
+m | Cooking | high | 2 | tea master @ Terraced hill | A renowned tea master who needs the calm of the tea himself. | work
+m | Cooking | high | 3 | baker @ Bakery | A famous baker who makes sure that nobody near him goes hungry. | talk
+m | Mining | low | 1 | stonemason @ Graveyard | A veteran who carves gravestones for soldiers who never had one. | work
+m | Mining | low | 2 | archaeologist @ Library | A man who studies old battlefields and feels for the soldiers there. | idle
+m | Mining | low | 3 | retiree @ Garden cottage | A former army digger who now digs only in his garden. | leisure
+m | Mining | high | 1 | stonemason @ Graveyard | A master mason who builds a great memorial for the war dead. | work
+m | Mining | high | 2 | mine foreman @ Mining town | A top foreman who puts the safety of his miners before everything. | angry
+m | Mining | high | 3 | retiree @ Fishing village | A famous tunneller who is glad to live under the open sky. | walk
+m | Smithing | low | 1 | farrier @ Ranch | A steady man who shoes horses and is good with the nervous ones. | work
+m | Smithing | low | 2 | goldsmith @ Workshop | A former army smith who is glad to make rings instead of swords. | work
+m | Smithing | low | 3 | retiree @ Fishing village | A smith who stopped because he could no longer stand the hammering. | rest
+m | Smithing | high | 1 | gem cutter @ Workshop | A master gem cutter whose hands are steady as long as it is quiet. | work
+m | Smithing | high | 2 | retiree @ Fishing village | A great weaponsmith who is troubled by what his weapons did. | idle
+m | Smithing | high | 3 | enchanter @ Workshop | A famous enchanter who makes armour that brings soldiers home alive. | work
+m | Crafting | low | 1 | coffin maker @ Graveyard | A serious man who builds every coffin as if for a friend. | work
+m | Crafting | low | 2 | candle maker @ Temple | A man who sleeps with a light on and makes candles for a living. | work
+m | Crafting | low | 3 | retiree @ Fishing village | A handy man who keeps busy with repairs so that he thinks less. | leisure
+m | Crafting | high | 1 | stonemason @ Graveyard | A renowned mason who makes sure that no fallen soldier is forgotten. | work
+m | Crafting | high | 2 | bowyer @ Cabin in the woods | A master bowyer who prefers making bows for hunters, not for armies. | work
+m | Crafting | high | 3 | toymaker @ Workshop | A grim old soldier who loves making toys that bring people joy. | work
+m | Tailoring | low | 1 | net mender @ Fishing village | A nervous man who calms down when he has nets to mend. | work
+m | Tailoring | low | 2 | weaver @ Village | A weary veteran who is content with honest work and a quiet village. | work
+m | Tailoring | low | 3 | retiree @ Fishing village | A solitary man who slowly begins to trust his friendly neighbours. | talk
+m | Tailoring | high | 1 | weaver @ Village | A master weaver who weaves warm blankets because he remembers cold camps. | work
+m | Tailoring | high | 2 | flag and sail maker @ Fishing village | A famous sail maker who would rather sew sails than war flags. | work
+m | Tailoring | high | 3 | tapestry weaver @ Workshop | A great weaver who shows the war in his tapestries as it was. | work
+m | Artistry | low | 1 | painter @ Art studio | A veteran who paints his lost friends so he remembers their faces. | work
+m | Artistry | low | 2 | novelist @ Garden cottage | A sleepless man who writes gentle stories to keep bad dreams away. | work
+m | Artistry | low | 3 | retiree @ Fishing village | A tired man who paints the calm sea because it soothes him. | leisure
+m | Artistry | high | 1 | poet @ Garden cottage | A famous poet who says in short poems what he cannot say aloud. | work
+m | Artistry | high | 2 | painter @ Art studio | A celebrated painter who likes painting and cannot bear the crowds. | work
+m | Artistry | high | 3 | retiree @ Fishing village | A great artist who has said all he wants to say about war. | rest
+w | Melee | low | 1 | night watchman @ Town house | A wakeful woman who feels useful when others can sleep safely. | idle
+w | Melee | low | 2 | drill sergeant @ Fighting school | A tough woman who makes recruits repeat everything until they are safe. | work
+w | Melee | low | 3 | gatekeeper @ Castle | A tense woman who likes knowing exactly who comes in and goes out. | idle
+w | Melee | high | 1 | captain of the guard @ Castle | A famous fighter who is proud that she has not lost a guard. | talk
+w | Melee | high | 2 | sword teacher @ Fighting school | A master of the sword who tells her students to avoid fighting. | attack
+w | Melee | high | 3 | retiree @ Ranch | A war hero who dislikes being praised and hides on a quiet ranch. | walk
+w | Ranged | low | 1 | beacon keeper @ Mountain hut | A watchful woman who enjoys a job where nothing ever happens. | rest
+w | Ranged | low | 2 | bowyer @ Cabin in the woods | A reserved woman who makes plain, reliable bows and lives in peace. | leisure
+w | Ranged | low | 3 | night watchman @ Town hall | A sharp-eyed woman who has to learn that most noises are harmless. | walk
+w | Ranged | high | 1 | bowyer @ Cabin in the woods | A renowned bowyer who tests every bow because lives depend on it. | attack
+w | Ranged | high | 2 | falconer @ Beast yard | A great falconer who grows calm when she watches her falcons fly. | idle
+w | Ranged | high | 3 | archery teacher @ Fighting school | A famous archer who cannot help worrying about every student who leaves. | work
+w | Magic | low | 1 | witch @ Swamp hut | A witch who lives in the swamp because she wants to be left alone. | work
+w | Magic | low | 2 | curse breaker @ Graveyard | A steady woman who is not afraid of curses, having seen worse. | work
+w | Magic | low | 3 | flying carpet weaver @ Shop | A careful woman who makes carpets that carry people home safely. | talk
+w | Magic | high | 1 | necromancer @ Graveyard | A great necromancer who talks with the comrades she lost. | work
+w | Magic | high | 2 | star watcher @ Wizard’s tower | A noted star watcher who loves the still nights in her tower. | idle
+w | Magic | high | 3 | retiree @ Garden cottage | A powerful mage who protects her cottage with far too many spells. | work
+w | Spirit | low | 1 | ghost keeper @ Graveyard | A lonely woman who is more at ease with ghosts than with people. | talk
+w | Spirit | low | 2 | hermit @ Cabin in the woods | A woman who went to the woods to grieve in her own time. | rest
+w | Spirit | low | 3 | pilgrim @ Open road | A veteran who walks from grave to grave to say goodbye. | walk
+w | Spirit | high | 1 | hermit @ Cabin in the woods | A holy woman who has made peace with her memories, mostly. | work
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A famous ghost keeper who helps dead soldiers find their rest. | work
+w | Spirit | high | 3 | druid @ Sacred grove | A great druid who heals land that was ruined by the war. | work
+w | Leadership | low | 1 | night watch sergeant @ Town hall | A sleepless woman who always takes the late shift herself. | work
+w | Leadership | low | 2 | farm overseer @ Terraced hill | A serious woman who sees that her workers are safe and well fed. | work
+w | Leadership | low | 3 | drill sergeant @ Fighting school | A sergeant who keeps her distance from recruits because losing them hurts. | angry
+w | Leadership | high | 1 | hospital head @ House of healing | A great leader who runs a hospital for people wounded in war. | work
+w | Leadership | high | 2 | captain of the guard @ Castle | A celebrated captain who takes good care of her guards. | talk
+w | Leadership | high | 3 | retiree @ Fishing village | A famous commander who finds it hard to rest without anyone to protect. | walk
+w | Negotiation | low | 1 | flower seller @ Garden cottage | A tired woman who is surprised how much she likes selling flowers. | work
+w | Negotiation | low | 2 | harbour master @ Harbour | A dry, firm woman who watches every ship and stranger that arrives. | idle
+w | Negotiation | low | 3 | retiree @ Village | A guarded woman who slowly learns to chat with her neighbours. | talk
+w | Negotiation | high | 1 | envoy @ Castle | A top envoy who hates court life but believes in keeping peace. | work
+w | Negotiation | high | 2 | royal adviser @ Castle | A trusted adviser who always speaks against going to war. | angry
+w | Negotiation | high | 3 | retiree @ Garden cottage | A great negotiator who is tired of talking and enjoys the silence. | rest
+w | Intimidation | low | 1 | night watch sergeant @ Town hall | A stern woman whose watchmen feel safe when she is on duty. | walk
+w | Intimidation | low | 2 | toll collector @ Post station | A hard-looking woman whom nobody dares to cheat at the toll. | work
+w | Intimidation | low | 3 | retiree @ Fishing village | A short-tempered woman who gets angry when people startle her. | angry
+w | Intimidation | high | 1 | drill sergeant @ Castle | A feared sergeant whose soldiers thank her when they come back alive. | work
+w | Intimidation | high | 2 | retiree @ Garden cottage | A frightening woman who is soft about her garden and little else. | leisure
+w | Intimidation | high | 3 | ship’s captain @ Ship | A strict and famous captain who brings her whole crew home every time. | work
+w | Roguery | low | 1 | retiree @ Garden cottage | A former scout who is glad she no longer has to hide. | idle
+w | Roguery | low | 2 | locksmith @ Workshop | A cautious woman who enjoys quiet, exact work on locks. | work
+w | Roguery | low | 3 | relic dealer @ Shop | A veteran who sells old war relics and treats them with respect. | talk
+w | Roguery | high | 1 | masked avenger @ Town house | A sleepless woman who protects the helpless at night. | attack
+w | Roguery | high | 2 | retiree @ Garden cottage | A master scout who picked a home with good views and two exits. | rest
+w | Roguery | high | 3 | detective @ Town house | A renowned detective who gives families answers about their missing soldiers. | talk
+w | Lore | low | 1 | librarian @ Library | A quiet woman who gets cross with anyone who slams the library door. | angry
+w | Lore | low | 2 | letter writer @ Town house | A veteran who helps people write to those they miss. | work
+w | Lore | low | 3 | retiree @ Fishing village | A thoughtful woman who is writing down her memories before they fade. | work
+w | Lore | high | 1 | historian @ Library | A leading historian who tells the truth about the war, without glory. | talk
+w | Lore | high | 2 | map maker @ Library | A great map maker who still looks at every land like a soldier. | work
+w | Lore | high | 3 | novelist @ Garden cottage | A famous novelist whose war stories comfort other veterans. | work
+w | Doctor | low | 1 | herbalist @ Swamp hut | A withdrawn woman who gathers healing plants and sees few people. | walk
+w | Doctor | low | 2 | nurse @ House of healing | A wakeful nurse who sits with the patients who fear the night. | work
+w | Doctor | low | 3 | animal doctor @ Ranch | A veteran who likes animals because they never ask about the war. | work
+w | Doctor | high | 1 | herbalist @ Garden cottage | A famous healer who can help everybody’s sleep except her own. | work
+w | Doctor | high | 2 | animal doctor @ Ranch | A superb animal doctor who fights hard for every sick animal. | work
+w | Doctor | high | 3 | retiree @ Fishing village | A great army surgeon who has seen enough blood for one life. | rest
+w | Alchemy | low | 1 | candle maker @ Temple | A quiet woman who lights a candle each day for her lost comrades. | idle
+w | Alchemy | low | 2 | herbalist @ Garden cottage | A tense woman who makes calming teas and drinks many of them herself. | work
+w | Alchemy | low | 3 | apothecary @ House of healing | A careful woman who checks every medicine twice because mistakes cost lives. | work
+w | Alchemy | high | 1 | herbalist @ Garden cottage | A master herbalist who is happiest alone with her plants. | leisure
+w | Alchemy | high | 2 | winemaker @ Temple | A famous winemaker who likes work that takes years and cannot be rushed. | work
+w | Alchemy | high | 3 | apothecary @ House of healing | A brilliant apothecary who makes the medicine her army never had. | work
+w | Athletics | low | 1 | gravekeeper @ Graveyard | A woman who keeps the graves tidy and knows every name. | walk
+w | Athletics | low | 2 | woodcutter @ Cabin in the woods | A restless woman who chops wood until she is tired enough to sleep. | work
+w | Athletics | low | 3 | miller @ Farm | A jumpy woman who finds the steady sound of the mill soothing. | work
+w | Athletics | high | 1 | pearl diver @ Fishing village | A famous diver who forgets the war when she is under water. | work
+w | Athletics | high | 2 | mountain guide @ Mountain hut | A top guide who keeps counting the people walking behind her. | walk
+w | Athletics | high | 3 | retiree @ Ranch | A tough old soldier who finally lets herself slow down. | rest
+w | Survival | low | 1 | lighthouse keeper @ Harbour | A sleepless woman who keeps the light burning so that sailors come home. | idle
+w | Survival | low | 2 | reindeer herder @ Nomad camp | A veteran who likes the wide, empty land where nothing can surprise her. | walk
+w | Survival | low | 3 | hermit @ Mountain hut | A woman who lives high up because there are no doors to slam. | idle
+w | Survival | high | 1 | hermit @ Mountain hut | A great survivor who feels guilty that she lived when others died. | rest
+w | Survival | high | 2 | royal huntsman @ Cabin in the woods | A master hunter who is patient, silent and very good at her job. | work
+w | Survival | high | 3 | wanderer @ Open road | A famous traveller who cannot settle down since the war. | walk
+w | Nature | low | 1 | tea grower @ Terraced hill | A weary woman who likes the slow, regular work of growing tea. | work
+w | Nature | low | 2 | gardener @ Garden cottage | A tense woman who forgets to watch the gate when she is gardening. | work
+w | Nature | low | 3 | mushroom grower @ Cave home | A woman who likes her cave because it is dark, still and safe. | rest
+w | Nature | high | 1 | herbalist @ Swamp hut | A renowned herbalist who lives far out but never turns away the sick. | talk
+w | Nature | high | 2 | tea master @ Terraced hill | A great tea master who shares calm hours with other old soldiers. | leisure
+w | Nature | high | 3 | druid @ Sacred grove | A powerful druid who guards her peaceful grove as if under attack. | angry
+w | Animal Handling | low | 1 | dog trainer @ Village | A guarded woman who trusts dogs more easily than people. | work
+w | Animal Handling | low | 2 | shepherd @ Ranch | A shepherd who watches over her flock at night and never loses one. | idle
+w | Animal Handling | low | 3 | retiree @ Fishing village | A lonely woman who feels better since she has a cat. | leisure
+w | Animal Handling | high | 1 | falconer @ Beast yard | A famous falconer who is glad each time a falcon comes back. | celebrate
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A great breeder who takes in old war horses and understands them. | work
+w | Animal Handling | high | 3 | animal doctor @ Farm | A gifted animal doctor who knows how to calm any frightened creature. | work
+w | Cooking | low | 1 | baker @ Bakery | A former soldier who loves the peaceful early mornings in her bakery. | work
+w | Cooking | low | 2 | bath keeper @ Hot spring | A tense woman who helps others relax and is slowly learning it herself. | idle
+w | Cooking | low | 3 | brewer @ Temple | A quiet woman who feels safe brewing beer behind thick temple walls. | work
+w | Cooking | high | 1 | tea master @ Terraced hill | A celebrated tea master who found that making tea steadies her. | work
+w | Cooking | high | 2 | winemaker @ Temple | A master winemaker who drinks to her fallen friends every harvest. | leisure
+w | Cooking | high | 3 | cheese maker @ Ranch | A famous cheese maker who is content with cows, milk and quiet. | work
+w | Mining | low | 1 | stonemason @ Graveyard | A stonemason who takes great care to get every name right. | work
+w | Mining | low | 2 | sculptor @ Art studio | A tense woman who works her anger and grief out on stone. | work
+w | Mining | low | 3 | gold digger @ Open road | A loner who cares more about the quiet rivers than the gold. | walk
+w | Mining | high | 1 | stonemason @ Graveyard | A master mason who repairs old war graves that others have forgotten. | work
+w | Mining | high | 2 | gem cutter @ Workshop | A renowned gem cutter who keeps bad thoughts away with careful work. | idle
+w | Mining | high | 3 | sculptor @ Art studio | A great sculptor who makes statues of ordinary soldiers instead of generals. | work
+w | Smithing | low | 1 | farrier @ Ranch | A calm-handed woman who likes horses, routine and an early start. | work
+w | Smithing | low | 2 | locksmith @ Workshop | A locksmith who understands people who are afraid at night. | talk
+w | Smithing | low | 3 | retiree @ Garden cottage | A former army smith who is learning to enjoy doing nothing. | rest
+w | Smithing | high | 1 | goldsmith @ Workshop | A great goldsmith who likes making beautiful things after an ugly war. | work
+w | Smithing | high | 2 | retiree @ Garden cottage | A famous smith who has put down her hammer and wants only peace. | idle
+w | Smithing | high | 3 | enchanter @ Workshop | A master enchanter who makes charms that protect people as they sleep. | work
+w | Crafting | low | 1 | stonemason @ Graveyard | A veteran who cuts gravestones and is kind to the families. | talk
+w | Crafting | low | 2 | potter @ Village | A jumpy woman who likes making pots, even though some of them break. | work
+w | Crafting | low | 3 | candle maker @ Temple | A tired woman who finds temple life quiet enough for her. | work
+w | Crafting | high | 1 | stonemason @ Graveyard | A famous mason who carves the memorial for her own lost company. | work
+w | Crafting | high | 2 | instrument maker @ Workshop | A master instrument maker who can bear soft music but not loud noise. | work
+w | Crafting | high | 3 | carpenter @ Village | A great carpenter who rebuilds homes that the war destroyed. | work
+w | Tailoring | low | 1 | weaver @ Village | A nervous woman who likes the even rhythm of her loom. | work
+w | Tailoring | low | 2 | net mender @ Fishing village | A woman who mends nets by the sea and waits for every boat. | idle
+w | Tailoring | low | 3 | clothes mender @ Village | A practical woman who once patched uniforms and now patches everyday clothes. | work
+w | Tailoring | high | 1 | weaver @ Village | A renowned weaver who chose a small village because it is quiet. | work
+w | Tailoring | high | 2 | tapestry weaver @ Workshop | A great weaver who puts her lost comrades into her tapestries. | work
+w | Tailoring | high | 3 | retiree @ Garden cottage | A master tailor who still sews when she cannot sleep. | work
+w | Artistry | low | 1 | poet @ Garden cottage | A woman of few words who writes short poems about her lost friends. | work
+w | Artistry | low | 2 | painter @ Art studio | A tired soldier who paints peaceful places to rest her mind. | work
+w | Artistry | low | 3 | sculptor @ Art studio | A wary woman who gets so lost in sculpting that she forgets the door. | work
+w | Artistry | high | 1 | tapestry weaver @ Workshop | A famous weaver who enjoys the long, silent months on one tapestry. | work
+w | Artistry | high | 2 | painter @ Art studio | A great painter who makes people see how sad war is. | work
+w | Artistry | high | 3 | novelist @ Garden cottage | A celebrated novelist who gives her characters the happy homecoming her friends missed. | work

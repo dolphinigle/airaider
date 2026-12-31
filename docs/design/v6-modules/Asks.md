@@ -96,9 +96,8 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 | **Recruit's card** | Units, when somebody is made, still unmet; for the three of the start at Begin, words only; for a child of ours as the return comes due | race, gender, best skills, traits, where from; backgrounds, archetypes that fit; a theme | background, one or two archetypes in order, former trade (30 letters), who they are (60), biography (480), way of speaking (140), greeting (140), lines for the first moments | rolled picks; the written life story for archetype, background and gender (3999; Units, "The life story"); the archetype's lines | Names and descriptions |
 | **Attack** | Units, when an attack is dealt | skill, race, moves, mods, styles, elements that may go together | its picks; weapon's name (32); attack's name (28) | the dice's first pick; name from parts | Names and descriptions |
 | **Thrall's words** | Units, when making a thrall is decided (Captives' `MakeThrall` calls its `AskThrallWords`), and when the disposition changes | who they were, disposition with its text | way of speaking (40), greeting, lines for the six moments | the disposition's lines | What your people say |
-| **On the quest, before** | Quests, when the squad leaves | place, rooms, foes, checks, who goes and how they speak | a line before each room: who, words, face; names for the foes and the boss | written lines by archetype and moment; written foe names | Quest stories |
-| **On the quest, after** | Quests, at `SquadHome`, when the walk is worked out | the same and what happened in each room | one or two lines after each room; one from each at the end | the same | Quest stories |
-| **Comments of the week** | Records, when the week is worked out (`CloseWeek`) | the week's facts; two or three speakers | what each says, with a face; at most four a week in all (2146, 2166) | the archetype's lines | What your people say |
+| **On the quest** (one call, as v5) | Quests, at `SquadHome`, when the walk is worked out | place, rooms, foes, checks, who goes and how they speak; what happened in each room | names for the foes and the boss; for each room a line before it, by somebody who doesn't know yet how it goes, and one or two after it; one from each at the end; each: who, words, face | written lines by archetype and moment; written foe names | Quest stories |
+| **Comments of the week** (one call, as v5) | Records, at `Print`, when the report's and the paper's speakers are both known | for each comment who speaks, how, and about what: the report's (at most four), the small news' (at most two), the year's in a special edition | what each says, with a face (2146, 2162, 2166). The front's comment comes with its event | the archetype's lines | What your people say |
 | **An event told** | Events, when it is chosen | its plain line, its people, its outcome, a written telling as a sample | title (40), text (300), a comment with a face | the event's written title and text; the archetype's line | Quest stories |
 | **A new Prestige tier** (2768) | Prestige, when a tier is reached the first time | the tier, what the company did, five to eight mercs and how they speak | what each says, with its expression | the archetype's lines | What your people say |
 | **An epithet's name** | Epithets, once a week | the deed, what is also true, who they are, names worn already, two or three written names | one name of one to four words | written names (E-0714) | Names and descriptions |
@@ -128,6 +127,7 @@ The order is portrait written, splash, *keep*, figures written, sheet (with its 
 
 - **The game is whole without the AI** (893, 2769). No request without a complete stand-in. *Test: play with every request unanswered; no text is empty.*
 - **A request says only what is needed.** Nothing about the player, their machine or their Steam name; only the company's number, the request's number and `Dealt` *(Claude's)*. Words, not numbers, where the AI only needs the meaning.
+- **What belongs together is one request** (4218; v5's way): one quest's talk, one week's comments, one event with its comment, one person's card. Never a request for each line or each speaker. What has nothing to do with it is a request of its own (1889). *Test:* a week with a report of four comments and two small news with one each: one request for all six.
 - **Whoever asks about two people says what they are to each other,** in `Dealt`: kin are told as family and never flirt; the avatar has no romance, or only the one with their spouse ([family.md](../family.md), "Two rules that never bend"; Relations' `MayPair`). *Two sisters in one squad: "sisters", not "close".*
 - **What the player wrote is told as it stands** and never written over: Units leaves out of the question what the player's own words settle *(Claude's)*. *An avatar with their own life story: the card asks for greeting and lines, not for a biography.*
 - **The answer picks from what the game offered.** *Backgrounds dealt: Baker, Miller. Answer "Blacksmith": that field keeps the stand-in, the other fields count.*
@@ -148,7 +148,7 @@ The order is portrait written, splash, *keep*, figures written, sheet (with its 
 ## 11. Changed from v5
 
 - An answer is only taken before its thing is shown. v5 let a late one still change names and texts.
-- Epithet, event and comments are each their own request.
+- Requests are grouped as in v5: quest, comments, event, epithet, card, attack, thrall's words.
 - No request for relics, for the moment of the week, or for a building's theme.
 - Buttons in the game's credit page: the three groups above instead of one switch for all.
 - The instructions are the server's, not the game's.

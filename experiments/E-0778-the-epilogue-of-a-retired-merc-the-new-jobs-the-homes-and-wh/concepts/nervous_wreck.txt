@@ -1,0 +1,252 @@
+m | Melee | low | 1 | night watchman @ Town hall | A nervous man who cannot sleep anyway, so he guards the town at night. | walk
+m | Melee | low | 2 | gatekeeper @ Castle | A jumpy man who is suspicious of everybody who comes to the gate. | talk
+m | Melee | low | 3 | weaponsmith @ Castle | A worried man who tests every sword again and again before he hands it over. | attack
+m | Melee | high | 1 | captain of the guard @ Castle | An anxious man who keeps the castle safe because he expects an attack every day. | talk
+m | Melee | high | 2 | weaponsmith @ Workshop | A famous smith who still fears that his swords will break. | work
+m | Melee | high | 3 | sword teacher @ Fighting school | A great swordsman who worries all day that his students will get hurt. | talk
+m | Ranged | low | 1 | beacon keeper @ Harbour | A fearful man who watches the sea for danger and is glad to be useful. | idle
+m | Ranged | low | 2 | bowyer @ Workshop | A nervous man who finds that making bows keeps his hands calm. | leisure
+m | Ranged | low | 3 | gatekeeper @ Castle | A nervous man who feels safer now that he lives behind thick walls. | idle
+m | Ranged | high | 1 | bowyer @ Workshop | A master bow maker who cannot believe that people praise his work. | talk
+m | Ranged | high | 2 | captain of the guard @ Castle | A worrier whose guards are tired of his alarms but trust him. | talk
+m | Ranged | high | 3 | falconer @ Castle | A famous falconer who is afraid each time that his bird will not return. | idle
+m | Magic | low | 1 | fortune teller @ Cave home | A gloomy fortune teller who sees bad luck coming for everybody. | talk
+m | Magic | low | 2 | flying carpet weaver @ Shop | A man who makes flying carpets and is too scared to fly on them. | idle
+m | Magic | low | 3 | enchanter @ Workshop | A nervous man who makes protective charms for other people who are afraid. | work
+m | Magic | high | 1 | star watcher @ Wizard’s tower | A sleepless man who is happy to spend his nights watching the stars. | leisure
+m | Magic | high | 2 | enchanter @ Wizard’s tower | A great enchanter who is frightened of how strong his own magic is. | work
+m | Magic | high | 3 | curse breaker @ Town house | A famous curse breaker who worries that he has caught every curse himself. | talk
+m | Spirit | low | 1 | monk @ Temple | An anxious man who hopes to find some peace in the temple. | work
+m | Spirit | low | 2 | fortune teller @ Market | A worrier who warns people of dangers and is sometimes right. | talk
+m | Spirit | low | 3 | curse breaker @ Town house | A fearful man who understands how people feel when they think they are cursed. | work
+m | Spirit | high | 1 | curse breaker @ Town house | A very careful man who never stops until he is sure the curse is gone. | work
+m | Spirit | high | 2 | tea master @ Terraced hill | A jumpy man who is only truly calm when he makes tea. | leisure
+m | Spirit | high | 3 | druid @ Sacred grove | A wise druid who jumps at every noise in his own forest. | idle
+m | Leadership | low | 1 | harbour master @ Harbour | A nervous man who worries about every ship until it is back. | idle
+m | Leadership | low | 2 | mine foreman @ Mining town | A worried foreman who sends everybody out of the mine at the smallest sound. | work
+m | Leadership | low | 3 | farm overseer @ Terraced hill | A man who fears for the harvest all year, whatever the weather. | talk
+m | Leadership | high | 1 | mine foreman @ Mining town | An anxious man who runs the safest mine in the world. | work
+m | Leadership | high | 2 | architect @ Town house | A great architect who is always afraid that his buildings will fall down. | talk
+m | Leadership | high | 3 | harbour master @ Harbour | A man who runs a great harbour well because he plans for every disaster. | work
+m | Negotiation | low | 1 | harbour master @ Harbour | A jumpy man who finds the small harbour far too busy for his nerves. | talk
+m | Negotiation | low | 2 | flower seller @ Garden cottage | A nervous man who sells flowers and enjoys having a job without danger. | idle
+m | Negotiation | low | 3 | postmaster @ Post station | A worried man who is always afraid that a letter will get lost. | talk
+m | Negotiation | high | 1 | lawyer @ Town hall | A top lawyer who wins because he is prepared for the worst. | work
+m | Negotiation | high | 2 | harbour master @ Harbour | A respected harbour master who settles quarrels quickly because they make him nervous. | work
+m | Negotiation | high | 3 | banker @ Town hall | A nervous banker whom people trust because he never takes a risk. | work
+m | Intimidation | low | 1 | gatekeeper @ Castle | A frightened man who shouts at strangers before they can scare him. | angry
+m | Intimidation | low | 2 | night watch sergeant @ Town hall | A nervous sergeant who does not like to send his watchmen into the dark. | talk
+m | Intimidation | low | 3 | tax collector @ Town hall | A tax collector who is more afraid of the people than they are of him. | walk
+m | Intimidation | high | 1 | detective @ Town house | A famous detective who suspects everybody and is often right. | work
+m | Intimidation | high | 2 | mine foreman @ Mining town | A worried foreman who yells at anybody who is careless in the mine. | angry
+m | Intimidation | high | 3 | prison warden @ Prison | A warden who checks the locks all night because he fears an escape. | walk
+m | Roguery | low | 1 | locksmith @ Workshop | A fearful man who makes good locks because he wants people to be safe. | work
+m | Roguery | low | 2 | fortune teller @ Circus | A nervous man who scares himself with the fortunes he makes up. | talk
+m | Roguery | low | 3 | pawnbroker @ Shop | A suspicious shopkeeper who fears that everything he buys is stolen. | idle
+m | Roguery | high | 1 | forger @ Town house | A master forger who lives in constant fear of being caught. | work
+m | Roguery | high | 2 | detective @ Town house | A great detective who is scared of the criminals he catches. | talk
+m | Roguery | high | 3 | gem hunter @ Cave home | A famous gem hunter who is afraid that somebody will rob him. | idle
+m | Lore | low | 1 | town clerk @ Town hall | A careful clerk who checks every paper three times for mistakes. | work
+m | Lore | low | 2 | map maker @ Library | A cautious man who likes marking all the dangerous places on his maps. | work
+m | Lore | low | 3 | lawyer @ Town hall | A nervous lawyer who worries about his cases more than his clients do. | talk
+m | Lore | high | 1 | star watcher @ Wizard’s tower | A famous star watcher who fears that a star will fall on them all. | talk
+m | Lore | high | 2 | lawyer @ Town hall | A brilliant lawyer who can never believe that he has won. | talk
+m | Lore | high | 3 | librarian @ Library | A jumpy man who loves his great library because it is so quiet. | leisure
+m | Doctor | low | 1 | apothecary @ House of healing | A careful man who is afraid of giving somebody the wrong medicine. | work
+m | Doctor | low | 2 | herbalist @ Garden cottage | A nervous man who grows calming herbs and needs most of them himself. | rest
+m | Doctor | low | 3 | bath keeper @ Hot spring | A tense man who is slowly learning to relax at the hot spring. | rest
+m | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who thinks he has every illness he treats. | talk
+m | Doctor | high | 2 | apothecary @ House of healing | A great apothecary who keeps a medicine ready for every possible disaster. | work
+m | Doctor | high | 3 | animal doctor @ Farm | A worrier who stays up all night with every sick animal. | work
+m | Alchemy | low | 1 | herbalist @ Garden cottage | A nervous man who has a quiet life with his herbs and likes it. | leisure
+m | Alchemy | low | 2 | candle maker @ Temple | A man who is afraid of the dark and makes candles for the temple. | work
+m | Alchemy | low | 3 | apothecary @ Shop | A worried man who warns his customers too much about his medicines. | talk
+m | Alchemy | high | 1 | herbalist @ Garden cottage | A master herbalist who tries every new remedy on himself first, to be safe. | work
+m | Alchemy | high | 2 | apothecary @ Shop | A famous apothecary who worries about his customers long after they go home. | idle
+m | Alchemy | high | 3 | winemaker @ Temple | A master winemaker who is sure every year that the wine has gone bad. | work
+m | Athletics | low | 1 | bell ringer @ Temple | A jumpy man who rings the bells and is startled every time. | work
+m | Athletics | low | 2 | mountain guide @ Mountain hut | A nervous guide who turns back at the first dark cloud. | walk
+m | Athletics | low | 3 | miller @ Farm | A man who cannot sleep because the mill makes so much noise. | rest
+m | Athletics | high | 1 | mountain guide @ Mountain hut | A top guide who brings everybody home because he sees danger everywhere. | walk
+m | Athletics | high | 2 | mountain rescuer @ Mountain hut | A frightened man who goes out in any storm to save people. | walk
+m | Athletics | high | 3 | pearl diver @ Fishing village | A great diver who finds that it is finally quiet under water. | work
+m | Survival | low | 1 | beacon keeper @ Harbour | A nervous man who is always afraid that the fire will go out. | work
+m | Survival | low | 2 | hermit @ Cabin in the woods | A man who hid from all danger and now fears the noises in the woods. | idle
+m | Survival | low | 3 | fisher @ Farm | An anxious man who finds that fishing is good for his nerves. | leisure
+m | Survival | high | 1 | mountain guide @ Mountain hut | A famous guide who packs for every disaster and is sometimes glad he did. | walk
+m | Survival | high | 2 | hermit @ Cabin in the woods | A man who is ready for the end of the world and lives comfortably meanwhile. | rest
+m | Survival | high | 3 | griffin keeper @ Beast yard | A great griffin keeper who loves his griffins and is terrified of them. | work
+m | Nature | low | 1 | mushroom grower @ Cave home | A man who likes growing mushrooms but worries that his cave will fall in. | idle
+m | Nature | low | 2 | gardener @ Garden cottage | A worrier who fusses over his plants at every change in the weather. | work
+m | Nature | low | 3 | rice farmer @ Farm | A farmer who expects a flood or a drought every year. | work
+m | Nature | high | 1 | herbalist @ Garden cottage | A famous herbalist who sees that worried people feel better when he listens. | talk
+m | Nature | high | 2 | rare flower breeder @ Garden cottage | A great flower breeder who hardly dares to touch his own precious flowers. | idle
+m | Nature | high | 3 | winemaker @ Temple | A nervous man who makes fine wine and is happy among the calm monks. | leisure
+m | Animal Handling | low | 1 | goose keeper @ Village | A jumpy man who gets on well with geese because they are jumpy too. | work
+m | Animal Handling | low | 2 | pigeon keeper @ Town house | A man who counts his pigeons every evening and worries until all are home. | work
+m | Animal Handling | low | 3 | shepherd @ Ranch | A nervous shepherd who lies awake because he is afraid of wolves. | rest
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A great horse breeder who is good with nervous horses because he understands them. | work
+m | Animal Handling | high | 2 | dog trainer @ Village | A fearful man who trains the best guard dogs and feels safe with them. | work
+m | Animal Handling | high | 3 | animal doctor @ Farm | A famous animal doctor who is calm only when he treats an animal. | work
+m | Cooking | low | 1 | cheese maker @ Farm | A man who worries about his cheese the whole time it ripens. | idle
+m | Cooking | low | 2 | butler @ Manor | A nervous butler who is always afraid of dropping something. | walk
+m | Cooking | low | 3 | baker @ Bakery | A man who is awake all night anyway and bakes the morning bread. | work
+m | Cooking | high | 1 | cheese maker @ Farm | A famous cheese maker who thinks each cheese will be his last good one. | work
+m | Cooking | high | 2 | tea master @ Terraced hill | A great tea master who is terrified of spilling the tea. | work
+m | Cooking | high | 3 | winemaker @ Temple | A top winemaker who is slowly starting to believe that his wine is good. | celebrate
+m | Mining | low | 1 | mine foreman @ Mining town | A foreman who hates being underground but wants his miners to be safe. | idle
+m | Mining | low | 2 | archaeologist @ Library | A nervous man who studies old tombs and prefers to do it from the library. | leisure
+m | Mining | low | 3 | stonemason @ Workshop | A worrier who likes stone because it is solid and does not change. | work
+m | Mining | high | 1 | mine foreman @ Mining town | A famous foreman whose fear has saved his miners more than once. | talk
+m | Mining | high | 2 | tunnel builder @ Town house | A great tunnel builder who always adds more supports than anybody asked for. | work
+m | Mining | high | 3 | gem cutter @ Workshop | A master gem cutter who is scared before every single cut. | work
+m | Smithing | low | 1 | locksmith @ Workshop | A locksmith who has far too many locks on his own door. | idle
+m | Smithing | low | 2 | nail and horseshoe maker @ Village | An anxious man who likes simple work where little can go wrong. | work
+m | Smithing | low | 3 | goldsmith @ Workshop | A nervous goldsmith who cannot relax with so much gold in the house. | talk
+m | Smithing | high | 1 | bell founder @ Workshop | A great bell maker who fears that each new bell will crack. | work
+m | Smithing | high | 2 | gem cutter @ Workshop | A famous gem cutter whose shaking hands become steady when he works. | work
+m | Smithing | high | 3 | enchanter @ Workshop | A master enchanter who makes the best protective armour because he thinks of every danger. | work
+m | Crafting | low | 1 | lighthouse keeper @ Harbour | A sleepless man who keeps the light burning so that nobody is lost. | idle
+m | Crafting | low | 2 | potter @ Village | A nervous potter who is always surprised when a pot comes out whole. | celebrate
+m | Crafting | low | 3 | candle maker @ Workshop | A candle maker who is constantly worried about fire. | work
+m | Crafting | high | 1 | clockmaker @ Workshop | A great clockmaker who finds the steady ticking of his clocks soothing. | leisure
+m | Crafting | high | 2 | architect @ Town house | A famous architect who builds houses so strong that people feel safe in them. | work
+m | Crafting | high | 3 | tunnel builder @ Town house | A master tunnel builder who is always happy to be above ground again. | walk
+m | Tailoring | low | 1 | net mender @ Fishing village | A careful man who mends nets and worries about the fishers at sea. | work
+m | Tailoring | low | 2 | weaver @ Village | A nervous man who has a peaceful life at his loom. | work
+m | Tailoring | low | 3 | clothes mender @ Village | A worrier who sews everything twice so that it will not tear again. | work
+m | Tailoring | high | 1 | weaver @ Village | A famous weaver who sees only the mistakes in his beautiful cloth. | work
+m | Tailoring | high | 2 | tapestry weaver @ Castle | A great weaver who worries that the royal family will hate his tapestry. | talk
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who gets nervous when a customer looks in the mirror. | idle
+m | Artistry | low | 1 | novelist @ Garden cottage | A fearful man who writes down his worries and turns them into scary stories. | work
+m | Artistry | low | 2 | musician @ Theatre | A musician with terrible stage fright who plays well once he starts. | work
+m | Artistry | low | 3 | painter @ Art studio | A nervous painter who never dares to call a picture finished. | work
+m | Artistry | high | 1 | goldsmith @ Workshop | A great goldsmith who hates letting his work go, as something might happen to it. | idle
+m | Artistry | high | 2 | novelist @ Town house | A famous novelist who is sure that nobody will like his next book. | talk
+m | Artistry | high | 3 | tapestry weaver @ Castle | A master weaver who is happy that his work is slow and quiet. | leisure
+w | Melee | low | 1 | night watchman @ Town house | A jumpy woman who hears every small noise and makes a good night guard. | walk
+w | Melee | low | 2 | gatekeeper @ Castle | A nervous woman who asks everybody at the gate too many questions. | talk
+w | Melee | low | 3 | weaponsmith @ Workshop | A woman who makes weapons for a living and hopes nobody needs them. | work
+w | Melee | high | 1 | weaponsmith @ Castle | A great weaponsmith who wants every soldier to come home safe. | work
+w | Melee | high | 2 | captain of the guard @ Castle | A brave captain who is scared all the time and does her duty anyway. | attack
+w | Melee | high | 3 | retiree @ Hot spring | A great fighter who is now safe and does not know how to rest. | walk
+w | Ranged | low | 1 | beacon keeper @ Mountain hut | A nervous woman who lights the beacon too often, just to be sure. | work
+w | Ranged | low | 2 | night watchman @ Town hall | A woman who is afraid of the dark and has to work in it. | walk
+w | Ranged | low | 3 | bowyer @ Workshop | A careful bow maker who worries that a string will snap and hurt somebody. | talk
+w | Ranged | high | 1 | captain of the guard @ Castle | A famous captain who sees every danger before anybody else does. | idle
+w | Ranged | high | 2 | bowyer @ Workshop | A master bow maker who is happiest alone in her quiet workshop. | leisure
+w | Ranged | high | 3 | retiree @ Hot spring | A famous archer who still watches for enemies while she enjoys the warm water. | rest
+w | Magic | low | 1 | fortune teller @ Market | A nervous fortune teller who finds it hard to tell people bad news. | talk
+w | Magic | low | 2 | witch @ Swamp hut | A witch who is scared of the swamp she lives in. | idle
+w | Magic | low | 3 | flying carpet weaver @ Shop | A carpet weaver who begs her customers to fly slowly and low. | talk
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch whom people fear, though she is more afraid of them. | idle
+w | Magic | high | 2 | star watcher @ Wizard’s tower | A famous star watcher who looks for signs of disaster every night. | leisure
+w | Magic | high | 3 | enchanter @ Workshop | A great enchanter who always expects her spells to go wrong. | work
+w | Spirit | low | 1 | shrine keeper @ Temple | An anxious woman who prays for everybody she worries about. | work
+w | Spirit | low | 2 | fortune teller @ Market | A worried woman who believes every bad sign she sees. | talk
+w | Spirit | low | 3 | druid @ Sacred grove | A nervous woman who feels calmer among the old trees. | rest
+w | Spirit | high | 1 | tea master @ Terraced hill | A famous tea master who gives others the peace she cannot find herself. | work
+w | Spirit | high | 2 | hermit @ Cabin in the woods | A nervous woman who lives alone and is surprised that she misses people. | idle
+w | Spirit | high | 3 | curse breaker @ Town house | A great curse breaker who is frightened every time but never refuses to help. | work
+w | Leadership | low | 1 | mine foreman @ Mining town | An anxious woman who counts her miners again and again. | work
+w | Leadership | low | 2 | harbour master @ Harbour | A nervous woman who sees a storm in every cloud. | talk
+w | Leadership | low | 3 | farm overseer @ Farm | A worried overseer who asks her workers all day whether everything is all right. | talk
+w | Leadership | high | 1 | architect @ Town house | A great architect who plans for fire, flood and storm in every house. | work
+w | Leadership | high | 2 | hospital head @ House of healing | A worrier who runs a great hospital and cares about every patient. | walk
+w | Leadership | high | 3 | mine foreman @ Mining town | A famous foreman who cannot rest until the last miner is out. | idle
+w | Negotiation | low | 1 | shopkeeper @ Shop | A nervous shopkeeper who jumps each time a customer comes in. | idle
+w | Negotiation | low | 2 | lawyer @ Town hall | A lawyer who talks so fast that nobody can interrupt her. | talk
+w | Negotiation | low | 3 | flower seller @ Garden cottage | A worried woman who likes to cheer other people up with flowers. | work
+w | Negotiation | high | 1 | lawyer @ Town hall | A famous lawyer who is sick with nerves before every trial. | walk
+w | Negotiation | high | 2 | harbour master @ Harbour | A woman who runs a great harbour and never gets a quiet minute. | work
+w | Negotiation | high | 3 | antique dealer @ Shop | A top antique dealer who is afraid that customers will break her things. | talk
+w | Intimidation | low | 1 | night watch sergeant @ Town hall | A nervous sergeant who raises the alarm for nothing, except when she is right. | talk
+w | Intimidation | low | 2 | toll collector @ Post station | A toll collector who always fears that the next traveller is a robber. | idle
+w | Intimidation | low | 3 | gatekeeper @ Castle | A woman who gets angry at people who scare her at the gate. | angry
+w | Intimidation | high | 1 | mine foreman @ Mining town | A strict foreman who is hard on her miners because she fears for them. | angry
+w | Intimidation | high | 2 | detective @ Town house | A great detective whose endless nervous questions make criminals confess. | talk
+w | Intimidation | high | 3 | captain of the guard @ Castle | A famous captain who drills her guards hard because she expects the worst. | angry
+w | Roguery | low | 1 | fortune teller @ Market | A fortune teller who worries that people will find out she is guessing. | talk
+w | Roguery | low | 2 | locksmith @ Workshop | A nervous locksmith who knows how easily most locks can be opened. | work
+w | Roguery | low | 3 | retiree @ Hot spring | A former thief who still looks over her shoulder in her quiet retirement. | walk
+w | Roguery | high | 1 | detective @ Town house | A famous detective who cannot stop thinking about a case at night. | rest
+w | Roguery | high | 2 | forger @ Town house | A great forger who is never caught because she worries about every detail. | work
+w | Roguery | high | 3 | retiree @ Hot spring | A master thief who has all she needs and fears losing it. | idle
+w | Lore | low | 1 | map maker @ Library | A map maker who worries that somebody will get lost because of her. | work
+w | Lore | low | 2 | lawyer @ Town hall | A careful lawyer who warns her clients about everything that could go wrong. | talk
+w | Lore | low | 3 | librarian @ Library | A nervous woman who feels safe among her books. | leisure
+w | Lore | high | 1 | star watcher @ Wizard’s tower | A famous star watcher who likes the stars because they are always in their place. | leisure
+w | Lore | high | 2 | lawyer @ Town hall | A great lawyer who fights hard for people who are afraid. | work
+w | Lore | high | 3 | novelist @ Town house | A famous writer of frightening books who scares herself while she writes. | work
+w | Doctor | low | 1 | nurse @ House of healing | A worried nurse who checks on her patients far too often. | walk
+w | Doctor | low | 2 | apothecary @ Shop | A nervous woman who is relieved each time her medicine works. | celebrate
+w | Doctor | low | 3 | herbalist @ Garden cottage | A careful herbalist who is always afraid of picking a poisonous plant. | work
+w | Doctor | high | 1 | herbalist @ Garden cottage | A great herbalist who can help everybody’s nerves except her own. | idle
+w | Doctor | high | 2 | apothecary @ House of healing | A famous apothecary who never makes mistakes because she fears them so much. | work
+w | Doctor | high | 3 | nurse @ House of healing | A nervous woman who becomes completely calm when somebody is hurt. | work
+w | Alchemy | low | 1 | herbalist @ Garden cottage | A jumpy woman who makes sleeping teas and still sleeps badly. | rest
+w | Alchemy | low | 2 | candle maker @ Temple | A nervous woman who enjoys making candles in the quiet temple. | work
+w | Alchemy | low | 3 | apothecary @ Shop | A worrier who is kind to customers who worry about their health. | talk
+w | Alchemy | high | 1 | apothecary @ House of healing | A great apothecary who lives in fear of the next plague and prepares for it. | work
+w | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker who panics whenever somebody smells her new perfume. | talk
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A master herbalist who finds it hard to believe that her patients are cured. | talk
+w | Athletics | low | 1 | bell ringer @ Temple | A worried woman who is always afraid of ringing the bell too late. | work
+w | Athletics | low | 2 | charcoal burner @ Cabin in the woods | A charcoal burner who watches her fire all night so the forest stays safe. | work
+w | Athletics | low | 3 | ferryman @ Village | A nervous woman who takes people over the river and fears the boat will sink. | work
+w | Athletics | high | 1 | mountain guide @ Mountain hut | A great guide who talks nervously all the way up and down. | talk
+w | Athletics | high | 2 | pearl diver @ Fishing village | A famous diver who is afraid of what lives in the deep water. | idle
+w | Athletics | high | 3 | masseur @ Hot spring | A tense woman who is very good at helping tense people relax. | work
+w | Survival | low | 1 | lighthouse keeper @ Harbour | A lighthouse keeper who is frightened by storms but never leaves her light. | idle
+w | Survival | low | 2 | beacon keeper @ Mountain hut | A woman who waits for bad news and enjoys the days when none comes. | leisure
+w | Survival | low | 3 | truffle hunter @ Village | A jumpy woman who likes looking for truffles but not being in the woods. | walk
+w | Survival | high | 1 | hermit @ Mountain hut | A woman who went to live where nothing can happen and likes it there. | rest
+w | Survival | high | 2 | ship’s captain @ Ship | A famous captain whose crew is safe because she always expects a storm. | talk
+w | Survival | high | 3 | mountain guide @ Mountain hut | A top guide who is good with frightened travellers because she is frightened too. | walk
+w | Nature | low | 1 | mushroom grower @ Cave home | A nervous woman who feels safe in her cave with her mushrooms. | work
+w | Nature | low | 2 | tea grower @ Terraced hill | A worried woman who gets up at night to protect her tea from frost. | walk
+w | Nature | low | 3 | herbalist @ Garden cottage | A woman who keeps herbs for every illness, in case somebody gets it. | work
+w | Nature | high | 1 | gardener @ Garden cottage | A great gardener who forgets her worries when she works with her plants. | leisure
+w | Nature | high | 2 | tea master @ Terraced hill | A famous tea master who drinks too much tea and is even more nervous. | talk
+w | Nature | high | 3 | herbalist @ Garden cottage | A famous herbalist who is afraid of so many visitors but turns nobody away. | talk
+w | Animal Handling | low | 1 | bird keeper @ Castle | A nervous woman who moves softly so that she does not scare the birds. | work
+w | Animal Handling | low | 2 | goose keeper @ Farm | A fearful woman who is glad that her geese warn her of strangers. | idle
+w | Animal Handling | low | 3 | animal doctor @ Farm | A worried animal doctor who suffers along with every sick animal. | work
+w | Animal Handling | high | 1 | dog trainer @ Village | A great dog trainer who helps fearful dogs to become brave. | work
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A famous horse breeder who worries more about her horses than about herself. | idle
+w | Animal Handling | high | 3 | stable master @ Post station | A top stable master who checks every horse and saddle twice before a journey. | work
+w | Cooking | low | 1 | housekeeper @ Manor | An anxious housekeeper who walks around at night to check doors and fires. | walk
+w | Cooking | low | 2 | cheese maker @ Farm | A nervous woman who likes the slow and quiet work of making cheese. | work
+w | Cooking | low | 3 | brewer @ Temple | A worried brewer who is afraid that one of her barrels will burst. | work
+w | Cooking | high | 1 | tea master @ Terraced hill | A great tea master who worries whether each guest really likes the tea. | talk
+w | Cooking | high | 2 | baker @ Bakery | A famous baker who bakes far too much because she fears running out. | work
+w | Cooking | high | 3 | cheese maker @ Farm | A master cheese maker who wins every prize and never expects it. | celebrate
+w | Mining | low | 1 | builder @ Village | A nervous builder who checks every roof until she is sure it will hold. | work
+w | Mining | low | 2 | mine foreman @ Mining town | A worried foreman whose miners laugh at her but are glad to have her. | talk
+w | Mining | low | 3 | stonemason @ Workshop | A jumpy woman who enjoys steady work with heavy stone. | leisure
+w | Mining | high | 1 | tunnel builder @ Mining town | A famous tunnel builder whose tunnels never fall in, though she always expects it. | work
+w | Mining | high | 2 | gem cutter @ Workshop | A great gem cutter who fears ruining a stone that cannot be replaced. | idle
+w | Mining | high | 3 | archaeologist @ Library | A famous archaeologist who is afraid of the curses on the things she studies. | talk
+w | Smithing | low | 1 | locksmith @ Shop | A nervous woman who sells locks to people as worried as she is. | talk
+w | Smithing | low | 2 | kettle maker @ Workshop | A jumpy kettle maker who is startled by the noise of her own hammer. | work
+w | Smithing | low | 3 | enchanter @ Workshop | A nervous enchanter who keeps her magic small so that nothing bad happens. | work
+w | Smithing | high | 1 | enchanter @ Workshop | A famous enchanter who makes charms against everything she has ever been afraid of. | work
+w | Smithing | high | 2 | bell founder @ Workshop | A great bell maker who makes alarm bells to keep whole towns safe. | work
+w | Smithing | high | 3 | goldsmith @ Workshop | A master goldsmith who forgets to be afraid while she works on fine details. | leisure
+w | Crafting | low | 1 | potter @ Village | A nervous woman who breaks some of her pots because she startles easily. | work
+w | Crafting | low | 2 | candle maker @ Temple | A woman who sleeps better now that she always has enough candles. | rest
+w | Crafting | low | 3 | shoemaker @ Workshop | A worried shoemaker who makes strong shoes so that nobody slips and falls. | work
+w | Crafting | high | 1 | architect @ Town house | A famous architect who cannot walk under her own bridges without fear. | walk
+w | Crafting | high | 2 | golem maker @ Laboratory | A great golem maker who is afraid that her golems will turn on her. | idle
+w | Crafting | high | 3 | clockmaker @ Workshop | A great clockmaker who is always worried about being late. | walk
+w | Tailoring | low | 1 | net mender @ Fishing village | A nervous woman who has quiet work by the sea and is content. | leisure
+w | Tailoring | low | 2 | weaver @ Village | A weaver who talks about her worries all day while she works. | talk
+w | Tailoring | low | 3 | housekeeper @ Manor | A nervous housekeeper who looks after the family as if disaster were near. | talk
+w | Tailoring | high | 1 | weaver @ Village | A famous weaver whose busy hands keep her from worrying. | work
+w | Tailoring | high | 2 | tapestry weaver @ Workshop | A great weaver who fears she will never finish her largest tapestry. | work
+w | Tailoring | high | 3 | flag and sail maker @ Harbour | A top sail maker who worries about her sails in every storm. | idle
+w | Artistry | low | 1 | puppeteer @ Theatre | A shaky woman who is brave on stage because only her puppets are seen. | work
+w | Artistry | low | 2 | novelist @ Town house | A nervous writer who gives all her stories a happy ending. | work
+w | Artistry | low | 3 | poet @ Garden cottage | A worrier who writes poems about her fears and feels better afterwards. | leisure
+w | Artistry | high | 1 | novelist @ Garden cottage | A famous novelist who hides in the country because her success scares her. | idle
+w | Artistry | high | 2 | instrument maker @ Workshop | A master instrument maker whose sharp ears hear every wrong note. | work
+w | Artistry | high | 3 | tapestry weaver @ Workshop | A famous weaver who is slowly learning to be proud of her work. | celebrate

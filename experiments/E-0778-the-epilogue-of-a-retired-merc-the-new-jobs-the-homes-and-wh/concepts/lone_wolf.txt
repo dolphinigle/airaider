@@ -1,0 +1,252 @@
+m | Melee | low | 1 | monster hunter @ Open road | A loner who hunts small monsters for villages and leaves before they thank him. | attack
+m | Melee | low | 2 | masked avenger @ Town house | A guarded man who protects his street at night and tells nobody. | idle
+m | Melee | low | 3 | night watchman @ Town hall | A quiet man who likes having the night watch to himself. | walk
+m | Melee | high | 1 | monster hunter @ Open road | A famous monster hunter who still turns down every partner. | attack
+m | Melee | high | 2 | masked avenger @ Town house | A masked hero the whole city loves, who finds it hard to be loved. | attack
+m | Melee | high | 3 | weaponsmith @ Workshop | A great swordsman who now makes fine swords alone in his workshop. | idle
+m | Ranged | low | 1 | hunter @ Cabin in the woods | A quiet hunter who is happy to have the woods to himself. | attack
+m | Ranged | low | 2 | trapper @ Cabin in the woods | A trapper who lives alone and misses company more than he admits. | rest
+m | Ranged | low | 3 | monster hunter @ Open road | A wary archer who keeps the roads safe for travellers from a distance. | walk
+m | Ranged | high | 1 | monster hunter @ Open road | A master archer who takes on the monsters that whole armies avoid. | attack
+m | Ranged | high | 2 | royal huntsman @ Cabin in the woods | The king’s best hunter, who likes the forest and avoids the court. | idle
+m | Ranged | high | 3 | bowyer @ Cabin in the woods | A famous archer who makes the best bows and enjoys the quiet work. | leisure
+m | Magic | low | 1 | wizard @ Wizard’s tower | A solitary wizard who is glad to have a tower of his own. | work
+m | Magic | low | 2 | curse breaker @ Graveyard | A gruff man who breaks curses for poor people and brushes off their thanks. | work
+m | Magic | low | 3 | fortune teller @ Cave home | A man of few words who tells people their fortunes briefly and honestly. | talk
+m | Magic | high | 1 | wizard @ Wizard’s tower | A great wizard who wanted to be alone and now finds the tower too quiet. | idle
+m | Magic | high | 2 | necromancer @ Graveyard | A famous necromancer who finds the dead easier company than the living. | work
+m | Magic | high | 3 | curse breaker @ Graveyard | A master who takes the worst curses alone so nobody else gets hurt. | work
+m | Spirit | low | 1 | hermit @ Cabin in the woods | A hermit who likes living alone and is pleased when somebody visits. | rest
+m | Spirit | low | 2 | exorcist @ Graveyard | A calm man who sends ghosts to rest and asks for little. | work
+m | Spirit | low | 3 | pilgrim @ Open road | A pilgrim who walks alone and sits by other pilgrims’ fires at night. | walk
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who always goes in alone and is never afraid. | work
+m | Spirit | high | 2 | hermit @ Cabin in the woods | A wise hermit who gets many visitors and complains about all of them. | angry
+m | Spirit | high | 3 | pilgrim @ Open road | A holy man on a long road who is slowly learning to trust people. | walk
+m | Leadership | low | 1 | sheriff @ Town hall | A sheriff of few words who looks after a small town by himself. | idle
+m | Leadership | low | 2 | night watch sergeant @ Town hall | A loner who has to lead a few watchmen and grows fond of them. | work
+m | Leadership | low | 3 | caravan leader @ Nomad camp | A caravan leader who rides ahead all day and joins the camp at night. | rest
+m | Leadership | high | 1 | harbour master @ Harbour | A strict harbour master who runs a great port with very few words. | work
+m | Leadership | high | 2 | bandit chief @ Bandit hideout | A loner who leads a big band of outcasts because they trust him. | work
+m | Leadership | high | 3 | retiree @ Fishing village | A great leader who is glad to be responsible only for himself now. | leisure
+m | Negotiation | low | 1 | toll collector @ Post station | A guarded man who likes that travellers pay, nod and move on. | idle
+m | Negotiation | low | 2 | fence @ Shop | A wary dealer in stolen goods who asks no questions and answers none. | work
+m | Negotiation | low | 3 | retiree @ Fishing village | A loner who retired by the sea and is slowly getting to know his neighbours. | talk
+m | Negotiation | high | 1 | caravan trader @ Caravan | A rich trader who says little and gets the best prices everywhere. | work
+m | Negotiation | high | 2 | tax collector @ Town hall | A top tax collector who does not mind that nobody likes him. | idle
+m | Negotiation | high | 3 | retiree @ Fishing village | A famous dealmaker who is happy that he hardly has to talk anymore. | rest
+m | Intimidation | low | 1 | detective @ Town house | A suspicious man who solves small cases by himself and does it well. | idle
+m | Intimidation | low | 2 | masked avenger @ Town house | A masked man who scares bullies away from people who cannot defend themselves. | work
+m | Intimidation | low | 3 | debt collector @ Tavern | A gruff debt collector who goes easy on people who are really poor. | work
+m | Intimidation | high | 1 | masked avenger @ Town house | A masked man all criminals fear, who has nobody to share his secret with. | rest
+m | Intimidation | high | 2 | detective @ Town house | A famous detective who refuses every assistant he is offered. | angry
+m | Intimidation | high | 3 | executioner @ Prison | A feared executioner whom people avoid, which is lonelier than he expected. | idle
+m | Roguery | low | 1 | treasure hunter @ Open road | A treasure hunter who finds just enough to live on and likes his freedom. | walk
+m | Roguery | low | 2 | gem hunter @ Cave home | A wary gem hunter who lives in a cave and keeps his finds secret. | work
+m | Roguery | low | 3 | detective @ Town house | A quiet detective who is good at following people without being noticed. | walk
+m | Roguery | high | 1 | thief @ Town house | A master thief who works alone because he trusts nobody else to be careful. | work
+m | Roguery | high | 2 | treasure hunter @ Open road | A famous treasure hunter who has finally begun to work with a partner. | talk
+m | Roguery | high | 3 | masked avenger @ Town house | A masked man who steals from the rich and quietly gives to the poor. | idle
+m | Lore | low | 1 | wanderer @ Open road | A well-read loner who travels to see the places he has read about. | walk
+m | Lore | low | 2 | treasure hunter @ Open road | A treasure hunter who enjoys working out old maps by himself. | work
+m | Lore | low | 3 | map maker @ Harbour | A quiet man who makes good maps for sailors and is left in peace. | work
+m | Lore | high | 1 | treasure hunter @ Open road | A learned treasure hunter who finds lost cities and leaves the fame to others. | celebrate
+m | Lore | high | 2 | detective @ Town house | A brilliant detective who solves hard cases and dislikes talking to the clients. | angry
+m | Lore | high | 3 | wanderer @ Open road | A great scholar who cannot settle anywhere and is content with that. | rest
+m | Doctor | low | 1 | herbalist @ Swamp hut | A loner who makes remedies in the swamp and never turns a sick person away. | work
+m | Doctor | low | 2 | animal doctor @ Ranch | A guarded man who is much gentler with animals than with people. | work
+m | Doctor | low | 3 | ship’s doctor @ Ship | A loner on a crowded ship who slowly gets used to the crew. | idle
+m | Doctor | high | 1 | mountain rescuer @ Mountain hut | A mountain rescuer who goes out alone in any weather to save people. | walk
+m | Doctor | high | 2 | herbalist @ Swamp hut | A famous healer who lives far out because he wants his peace. | rest
+m | Doctor | high | 3 | animal doctor @ Ranch | A great animal doctor who says little and cares a lot. | work
+m | Alchemy | low | 1 | moonshiner @ Cabin in the woods | A wary man who makes strong liquor in the woods and stays out of sight. | work
+m | Alchemy | low | 2 | herbalist @ Swamp hut | A man who used to treat his own wounds and now treats other people’s. | talk
+m | Alchemy | low | 3 | potion maker @ Swamp hut | A potion maker who enjoys long quiet days with nobody around. | leisure
+m | Alchemy | high | 1 | herbalist @ Swamp hut | A master herbalist who should take a pupil and keeps saying no. | angry
+m | Alchemy | high | 2 | potion maker @ Swamp hut | A famous potion maker who guards his recipes and trusts nobody with them. | work
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A loner who makes great wine and learns to enjoy drinking it with others. | celebrate
+m | Athletics | low | 1 | wanderer @ Open road | A man who walks wherever he likes and answers to nobody. | walk
+m | Athletics | low | 2 | woodcutter @ Cabin in the woods | A strong, quiet man who likes cutting wood alone all day. | idle
+m | Athletics | low | 3 | charcoal burner @ Cabin in the woods | A charcoal burner who watches his fire alone and misses the old campfire. | rest
+m | Athletics | high | 1 | wanderer @ Open road | A tireless walker who has crossed the whole world on his own. | walk
+m | Athletics | high | 2 | pearl diver @ Fishing village | A famous pearl diver who loves the silence under the water. | rest
+m | Athletics | high | 3 | mountain rescuer @ Mountain hut | A great climber who has learned that rescues go better with a team. | talk
+m | Survival | low | 1 | hunter @ Cabin in the woods | A self-reliant hunter who is proud that he needs nothing from the town. | idle
+m | Survival | low | 2 | trapper @ Cabin in the woods | A trapper who knows his woods well and lives simply. | work
+m | Survival | low | 3 | wanderer @ Open road | A wanderer who sleeps outdoors and says he is not lonely. | rest
+m | Survival | high | 1 | wanderer @ Open road | A man who can live anywhere and is still looking for a place to stay. | walk
+m | Survival | high | 2 | hermit @ Cabin in the woods | A hermit who lives in the deepest wilderness and is truly content there. | leisure
+m | Survival | high | 3 | monster hunter @ Open road | A famous hunter who follows monsters into wild places nobody else dares to enter. | attack
+m | Nature | low | 1 | forest warden @ Cabin in the woods | A quiet warden who looks after the forest and likes few visitors. | walk
+m | Nature | low | 2 | truffle hunter @ Cabin in the woods | A truffle hunter who never tells anyone where he finds them. | idle
+m | Nature | low | 3 | falconer @ Beast yard | A guarded man who respects his falcons because they like their freedom too. | leisure
+m | Nature | high | 1 | royal huntsman @ Cabin in the woods | A royal huntsman who dislikes guiding nobles and prefers to hunt alone. | angry
+m | Nature | high | 2 | falconer @ Beast yard | A master falconer who has endless patience with wild birds. | idle
+m | Nature | high | 3 | herbalist @ Swamp hut | A master of rare plants who is happiest searching the swamp alone. | work
+m | Animal Handling | low | 1 | shepherd @ Ranch | A loner who likes the quiet hills and grows attached to his sheep. | work
+m | Animal Handling | low | 2 | falconer @ Beast yard | A falconer who works well with birds because he never crowds them. | work
+m | Animal Handling | low | 3 | dog trainer @ Beast yard | A lone wolf who finds that he likes being surrounded by dogs. | celebrate
+m | Animal Handling | high | 1 | falconer @ Beast yard | A famous falconer who trusts his birds more than he trusts people. | work
+m | Animal Handling | high | 2 | dragon keeper @ Cave home | A wary man who looks after a dragon that is just as wary. | work
+m | Animal Handling | high | 3 | dog trainer @ Beast yard | A great trainer who takes the difficult dogs that nobody else wants. | talk
+m | Cooking | low | 1 | frog catcher @ Swamp hut | A loner who catches frogs in the swamp and cooks for himself. | work
+m | Cooking | low | 2 | butcher @ Shop | A butcher of few words whose customers have got used to him. | idle
+m | Cooking | low | 3 | cheese maker @ Ranch | A quiet man who makes simple cheese and likes the steady work. | work
+m | Cooking | high | 1 | cheese maker @ Ranch | A famous cheese maker who wants people to buy his cheese and go. | angry
+m | Cooking | high | 2 | innkeeper @ Tavern | A loner who runs a famous inn and secretly likes the full house. | work
+m | Cooking | high | 3 | brewer @ Temple | A master brewer who likes living among monks because they are quiet. | rest
+m | Mining | low | 1 | gold digger @ Open road | A man who digs for gold alone so he never has to share. | work
+m | Mining | low | 2 | gem hunter @ Cave home | A gem hunter who likes the dark and quiet of his cave. | rest
+m | Mining | low | 3 | treasure hunter @ Open road | A man who digs up old treasures and moves on before people ask questions. | walk
+m | Mining | high | 1 | gem hunter @ Cave home | A famous gem hunter who goes deeper alone than whole crews do. | work
+m | Mining | high | 2 | treasure hunter @ Open road | A great treasure hunter who has everything and nobody to show it to. | idle
+m | Mining | high | 3 | stonemason @ Graveyard | A master stonemason who carves gravestones and cares about people’s grief. | work
+m | Smithing | low | 1 | tinker @ Open road | A tinker who mends pots from village to village and never stays long. | walk
+m | Smithing | low | 2 | gunsmith @ Workshop | A careful gunsmith who works alone and does everything himself. | work
+m | Smithing | low | 3 | farrier @ Ranch | A quiet farrier who gets along with horses and nods at their owners. | work
+m | Smithing | high | 1 | gunsmith @ Workshop | A famous gunsmith who is choosy about whom he sells his guns to. | angry
+m | Smithing | high | 2 | blacksmith @ Village | A master smith who came for the quiet and became part of the village. | talk
+m | Smithing | high | 3 | enchanter @ Wizard’s tower | A great enchanter who enjoys working through the night in an empty tower. | work
+m | Crafting | low | 1 | bowyer @ Cabin in the woods | A man who makes good plain bows and lives quietly among the trees. | work
+m | Crafting | low | 2 | lighthouse keeper @ Harbour | A loner who keeps the light burning so that others get home safely. | idle
+m | Crafting | low | 3 | coffin maker @ Graveyard | A coffin maker who does honest work and does not mind being avoided. | work
+m | Crafting | high | 1 | bowyer @ Cabin in the woods | A famous bowyer who makes only a few bows a year and takes his time. | leisure
+m | Crafting | high | 2 | stonemason @ Graveyard | A master stonemason who gives forgotten people a proper gravestone. | work
+m | Crafting | high | 3 | carpenter @ Workshop | A great carpenter who had to take on helpers and is getting used to them. | talk
+m | Tailoring | low | 1 | net mender @ Fishing village | A quiet man who mends nets beside the fishermen and likes listening to them. | work
+m | Tailoring | low | 2 | shoemaker @ Village | A shoemaker who makes sturdy shoes and does not like small talk. | angry
+m | Tailoring | low | 3 | weaver @ Village | A man who used to sew his own wounds and now enjoys weaving. | work
+m | Tailoring | high | 1 | flag and sail maker @ Fishing village | A famous sail maker who works by the sea and lets nobody help him. | work
+m | Tailoring | high | 2 | tapestry weaver @ Workshop | A master weaver who shows in his tapestries what he cannot say aloud. | idle
+m | Tailoring | high | 3 | flying carpet weaver @ Caravan | A master carpet weaver who loves flying off alone and always comes back. | leisure
+m | Artistry | low | 1 | musician @ Tavern | A guarded man who plays in a tavern so he can be near people. | work
+m | Artistry | low | 2 | sculptor @ Art studio | A sculptor who likes the long hours alone with his work. | work
+m | Artistry | low | 3 | goldsmith @ Workshop | A gruff goldsmith who makes wedding rings and is touched by the couples. | idle
+m | Artistry | high | 1 | tattooist @ Art studio | A famous tattooist who listens to everyone and says nothing about himself. | work
+m | Artistry | high | 2 | musician @ Tavern | A famous musician who plays wonderfully and leaves before the applause. | walk
+m | Artistry | high | 3 | sculptor @ Art studio | A great sculptor who hates it when people watch him work. | angry
+w | Melee | low | 1 | monster hunter @ Open road | A tough woman who hunts monsters alone and likes being her own boss. | attack
+w | Melee | low | 2 | masked avenger @ Town house | A masked woman who helps her neighbours and pretends not to know about it. | talk
+w | Melee | low | 3 | night watchman @ Town hall | A woman who likes walking the empty streets at night. | walk
+w | Melee | high | 1 | monster hunter @ Open road | A famous monster hunter who is never in one place for long. | walk
+w | Melee | high | 2 | masked avenger @ Town house | A legendary masked fighter who guards the city and lets nobody close. | attack
+w | Melee | high | 3 | arena champion @ Arena | A champion who loves fighting alone in the ring and dislikes the fame. | attack
+w | Ranged | low | 1 | monster hunter @ Open road | A careful archer who shoots monsters from the trees and wants no partner. | attack
+w | Ranged | low | 2 | hunter @ Cabin in the woods | A hunter who leaves meat for poor families and does not mention it. | walk
+w | Ranged | low | 3 | forest warden @ Cabin in the woods | A guarded woman who keeps poachers out of her forest. | angry
+w | Ranged | high | 1 | monster hunter @ Open road | A great archer who misses having someone beside her in a fight. | rest
+w | Ranged | high | 2 | royal huntsman @ Cabin in the woods | The queen’s best hunter, who is trusted to do things her own way. | attack
+w | Ranged | high | 3 | falconer @ Beast yard | A master falconer who hunts with her birds and needs no other company. | idle
+w | Magic | low | 1 | witch @ Swamp hut | A witch who lives alone in the swamp and likes it that way. | work
+w | Magic | low | 2 | curse breaker @ Graveyard | A wary woman who breaks small curses and is careful with every one. | work
+w | Magic | low | 3 | flying carpet weaver @ Caravan | A loner who weaves flying carpets and gets fond of the caravan people. | rest
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who scares people off and helps them when it matters. | angry
+w | Magic | high | 2 | curse breaker @ Graveyard | A famous curse breaker who does not want to need anyone’s help. | work
+w | Magic | high | 3 | star watcher @ Wizard’s tower | A great star watcher who loves quiet nights alone with the sky. | leisure
+w | Spirit | low | 1 | hermit @ Mountain hut | A hermit who takes in lost travellers and says it is only for one night. | talk
+w | Spirit | low | 2 | curse breaker @ Graveyard | A quiet woman who lifts curses by praying alone at night. | work
+w | Spirit | low | 3 | pilgrim @ Open road | A pilgrim who is trying to find out why she always keeps people away. | walk
+w | Spirit | high | 1 | pilgrim @ Open road | A revered pilgrim who would rather walk without followers. | angry
+w | Spirit | high | 2 | hermit @ Cabin in the woods | A famous hermit who has found real peace in living alone. | rest
+w | Spirit | high | 3 | curse breaker @ Graveyard | A holy woman who breaks terrible curses and leaves before the thanks. | walk
+w | Leadership | low | 1 | night watch sergeant @ Town hall | A sergeant who sends the watch home and does the last round herself. | walk
+w | Leadership | low | 2 | caravan leader @ Nomad camp | A loner who leads a small caravan and feels at home with them. | talk
+w | Leadership | low | 3 | sheriff @ Town hall | A sheriff who keeps her distance and is fair to everybody. | idle
+w | Leadership | high | 1 | ship’s captain @ Ship | A famous captain who keeps to herself and would do anything for her crew. | work
+w | Leadership | high | 2 | bandit chief @ Bandit hideout | A feared bandit chief who trusts very few of her own people. | angry
+w | Leadership | high | 3 | arena trainer @ Arena | A great trainer who teaches fighters to rely on themselves. | work
+w | Negotiation | low | 1 | toll collector @ Post station | A toll collector who acts bored and worries about people travelling alone. | idle
+w | Negotiation | low | 2 | barkeep @ Tavern | A barkeep who says little and is a good listener. | work
+w | Negotiation | low | 3 | fence @ Shop | A careful fence who trusts no one and has never been caught. | work
+w | Negotiation | high | 1 | caravan trader @ Caravan | A successful trader who likes being always on the move. | walk
+w | Negotiation | high | 2 | antique dealer @ Shop | A famous antique dealer who is hard to fool and hard to know. | work
+w | Negotiation | high | 3 | innkeeper @ Tavern | A guarded woman who runs a great inn where lonely travellers feel welcome. | talk
+w | Intimidation | low | 1 | masked avenger @ Town house | A masked woman who frightens thieves out of her part of town. | work
+w | Intimidation | low | 2 | night watch sergeant @ Town hall | A stern sergeant who finds it hard to praise her watchmen. | angry
+w | Intimidation | low | 3 | toll collector @ Post station | A toll collector with a hard stare that nobody argues with. | idle
+w | Intimidation | high | 1 | masked avenger @ Town house | A masked woman so feared that she rarely has to fight anymore. | idle
+w | Intimidation | high | 2 | detective @ Town house | A famous detective who gets the truth out of anyone except herself. | work
+w | Intimidation | high | 3 | debt collector @ Tavern | A feared debt collector who gets left in peace wherever she sits. | rest
+w | Roguery | low | 1 | thief @ Town house | A small-time thief who works alone and only takes what she needs. | work
+w | Roguery | low | 2 | masked avenger @ Town house | A masked woman who steals things back for people who were robbed. | celebrate
+w | Roguery | low | 3 | treasure hunter @ Old ruins | A treasure hunter who enjoys exploring old ruins with nobody in her way. | walk
+w | Roguery | high | 1 | treasure hunter @ Open road | A famous treasure hunter who loves the search more than the money. | celebrate
+w | Roguery | high | 2 | masked avenger @ Town house | A masked woman nobody can catch, who sometimes wishes somebody knew her. | idle
+w | Roguery | high | 3 | gem hunter @ Cave home | A great gem hunter who lives hidden away because she trusts nobody. | work
+w | Lore | low | 1 | wanderer @ Open road | A curious loner who wanders about and writes down what she sees. | walk
+w | Lore | low | 2 | detective @ Town house | A detective who likes puzzles and has trouble with people. | work
+w | Lore | low | 3 | treasure hunter @ Old ruins | A woman who studies old ruins alone and lives from what she finds. | work
+w | Lore | high | 1 | treasure hunter @ Open road | A learned treasure hunter who finds what others only write about. | celebrate
+w | Lore | high | 2 | wanderer @ Open road | A famous scholar who travels alone and is asked for advice everywhere. | talk
+w | Lore | high | 3 | map maker @ Harbour | A great map maker who goes alone to places nobody has mapped. | work
+w | Doctor | low | 1 | herbalist @ Swamp hut | A woman who learned healing on herself and now helps the swamp people. | work
+w | Doctor | low | 2 | animal doctor @ Ranch | An animal doctor who likes patients that do not ask her questions. | work
+w | Doctor | low | 3 | village healer @ Village | A guarded healer who is surprised how much the village likes her. | idle
+w | Doctor | high | 1 | mountain rescuer @ Mountain hut | A famous rescuer who saves climbers and goes home without a word. | walk
+w | Doctor | high | 2 | herbalist @ Swamp hut | A master healer who is strict with patients who hide their wounds. | angry
+w | Doctor | high | 3 | animal doctor @ Farm | A famous animal doctor who shows her soft side only to animals. | work
+w | Alchemy | low | 1 | moonshiner @ Cabin in the woods | A moonshiner who lives well on her own and trusts few customers. | work
+w | Alchemy | low | 2 | herbalist @ Swamp hut | A quiet woman who gathers herbs alone and sells them cheaply. | walk
+w | Alchemy | low | 3 | witch @ Swamp hut | A witch who says visitors bother her and is glad when they come. | talk
+w | Alchemy | high | 1 | witch @ Swamp hut | A famous witch whose potions are so good that she never gets any peace. | angry
+w | Alchemy | high | 2 | herbalist @ Swamp hut | A master herbalist who has finally taken a pupil and likes teaching. | talk
+w | Alchemy | high | 3 | alchemist @ Laboratory | A brilliant alchemist who locks the door and forgets everything but her work. | work
+w | Athletics | low | 1 | wanderer @ Open road | A woman who keeps walking because staying anywhere makes her nervous. | walk
+w | Athletics | low | 2 | charcoal burner @ Cabin in the woods | A charcoal burner who works hard and enjoys her quiet evenings. | rest
+w | Athletics | low | 3 | messenger @ Post station | A messenger who loves running alone and never stays to chat. | walk
+w | Athletics | high | 1 | wanderer @ Open road | A famous wanderer who has friends in many places and will not call them that. | talk
+w | Athletics | high | 2 | surfer @ Fishing village | A great surfer who feels free when she is alone on the waves. | celebrate
+w | Athletics | high | 3 | mountain rescuer @ Mountain hut | A strong climber who saves others and hates being helped herself. | angry
+w | Survival | low | 1 | trapper @ Cabin in the woods | A trapper who is proud of living entirely from her own work. | work
+w | Survival | low | 2 | wanderer @ Open road | A wanderer who likes camping alone and still looks for other people’s fires. | rest
+w | Survival | low | 3 | monster hunter @ Open road | A patient hunter who tracks monsters for weeks and enjoys the quiet. | walk
+w | Survival | high | 1 | monster hunter @ Open road | A famous monster hunter who lives in the wild and rarely sees a town. | attack
+w | Survival | high | 2 | royal huntsman @ Cabin in the woods | A royal huntswoman who agreed to serve because she could live in the forest. | idle
+w | Survival | high | 3 | treasure hunter @ Open road | A treasure hunter who crosses deserts and jungles alone and loves it. | celebrate
+w | Nature | low | 1 | forest warden @ Cabin in the woods | A warden who feels calmer among trees than among people. | rest
+w | Nature | low | 2 | truffle hunter @ Cabin in the woods | A truffle hunter who enjoys her slow walks through the woods. | walk
+w | Nature | low | 3 | herbalist @ Swamp hut | A herbalist who leaves medicine at people’s doors and slips away. | walk
+w | Nature | high | 1 | royal huntsman @ Cabin in the woods | A royal huntswoman who protects the king’s forest better than he does. | idle
+w | Nature | high | 2 | druid @ Sacred grove | A great druid who guards a holy forest and no longer feels alone. | work
+w | Nature | high | 3 | falconer @ Beast yard | A famous falconer who loves seeing her birds fly free. | celebrate
+w | Animal Handling | low | 1 | falconer @ Beast yard | A falconer who lives simply with her birds and is satisfied. | work
+w | Animal Handling | low | 2 | reindeer herder @ Nomad camp | A loner who follows the herd by day and sits with the nomads at night. | rest
+w | Animal Handling | low | 3 | shepherd @ Ranch | A wary shepherd who watches over her sheep and sleeps lightly. | idle
+w | Animal Handling | high | 1 | dog trainer @ Beast yard | A great dog trainer who learns from her dogs to trust again. | work
+w | Animal Handling | high | 2 | falconer @ Beast yard | A master falconer who tames birds that everyone else has given up on. | work
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A famous horse breeder who finds it hard to sell her horses. | idle
+w | Cooking | low | 1 | frog catcher @ Swamp hut | A frog catcher who likes the swamp because hardly anyone goes there. | leisure
+w | Cooking | low | 2 | barkeep @ Tavern | A gruff barkeep who makes sure everybody gets a warm meal. | work
+w | Cooking | low | 3 | cheese maker @ Ranch | A cheese maker who lives quietly and goes to market only when she must. | work
+w | Cooking | high | 1 | cheese maker @ Ranch | A famous cheese maker who does every step herself and trusts nobody with it. | work
+w | Cooking | high | 2 | ship’s cook @ Ship | A great cook who feeds the crew well and likes to eat alone. | work
+w | Cooking | high | 3 | winemaker @ Terraced hill | A famous winemaker who is proud of her wine and happy on her quiet hill. | rest
+w | Mining | low | 1 | treasure hunter @ Open road | A woman who digs for treasure alone and relies on nobody’s luck but hers. | work
+w | Mining | low | 2 | gold digger @ Open road | A gold digger who finds little and would not trade her freedom. | walk
+w | Mining | low | 3 | stonemason @ Graveyard | A stonemason who likes the graveyard because it is peaceful. | work
+w | Mining | high | 1 | gem hunter @ Cave home | A great gem hunter who feels safest deep underground. | work
+w | Mining | high | 2 | treasure hunter @ Open road | A famous treasure hunter who is tired of rivals following her. | angry
+w | Mining | high | 3 | sculptor @ Art studio | A great sculptor who works alone and keeps making statues of her old friends. | leisure
+w | Smithing | low | 1 | tinker @ Open road | A travelling tinker who repairs things well and is gone by evening. | walk
+w | Smithing | low | 2 | weaponsmith @ Workshop | A weaponsmith who makes reliable blades for people who fight alone. | work
+w | Smithing | low | 3 | farrier @ Ranch | A farrier who came for a short job and has stayed for good. | work
+w | Smithing | high | 1 | weaponsmith @ Workshop | A famous weaponsmith who makes good weapons to keep other fighters safe. | work
+w | Smithing | high | 2 | gunsmith @ Workshop | A master gunsmith who works in silence and hates being interrupted. | angry
+w | Smithing | high | 3 | gem cutter @ Workshop | A great gem cutter who loves careful work that she can do alone. | work
+w | Crafting | low | 1 | bowyer @ Cabin in the woods | A bowyer who makes bows for hunters and seldom has company. | work
+w | Crafting | low | 2 | lighthouse keeper @ Harbour | A lighthouse keeper who enjoys being alone with the sea. | rest
+w | Crafting | low | 3 | boat builder @ Fishing village | A boat builder who finds that some work is better done with others. | work
+w | Crafting | high | 1 | bowyer @ Cabin in the woods | A famous bowyer who lives so far out that customers must search for her. | idle
+w | Crafting | high | 2 | stonemason @ Graveyard | A master stonemason who makes beautiful graves and hides that they move her. | work
+w | Crafting | high | 3 | inventor @ Laboratory | A great inventor who builds things so she never has to ask for help. | work
+w | Tailoring | low | 1 | net mender @ Fishing village | A net mender who sits apart from the others and a little closer every year. | rest
+w | Tailoring | low | 2 | weaver @ Village | A weaver who works at home and likes her quiet days. | work
+w | Tailoring | low | 3 | shoemaker @ Village | A shoemaker who makes strong boots for people who travel far. | work
+w | Tailoring | high | 1 | weaver @ Village | A famous weaver who avoids the rich buyers and stays in her village. | idle
+w | Tailoring | high | 2 | flag and sail maker @ Fishing village | A master sail maker who is proud that her sails bring sailors home. | work
+w | Tailoring | high | 3 | flying carpet weaver @ Caravan | A famous carpet weaver who travels with a caravan and keeps to its edge. | walk
+w | Artistry | low | 1 | painter @ Art studio | A painter who likes painting empty landscapes in peace. | work
+w | Artistry | low | 2 | tattooist @ Art studio | A tattooist who works quietly and does not ask what the tattoos mean. | work
+w | Artistry | low | 3 | singer @ Tavern | A guarded woman with a husky voice who opens up only when she sings. | work
+w | Artistry | high | 1 | musician @ Nomad camp | A famous musician who plays by the nomads’ fire and belongs there now. | work
+w | Artistry | high | 2 | tattooist @ Art studio | A famous tattooist who chooses her customers and turns most of them away. | angry
+w | Artistry | high | 3 | painter @ Art studio | A great painter who sells her pictures and refuses to meet her admirers. | idle

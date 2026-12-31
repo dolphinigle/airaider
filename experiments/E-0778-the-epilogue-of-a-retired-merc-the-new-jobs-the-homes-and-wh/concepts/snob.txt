@@ -1,0 +1,252 @@
+m | Melee | low | 1 | gatekeeper @ Castle | A snob who enjoys deciding who is good enough to come in. | idle
+m | Melee | low | 2 | sword teacher @ Fighting school | A haughty man who finds his pupils’ manners worse than their fencing. | angry
+m | Melee | low | 3 | rich idler @ Manor | A snobbish man who lives like a gentleman and hopes nobody asks about his family. | idle
+m | Melee | high | 1 | royal champion @ Castle | A proud man who loves fighting for a king instead of for pay. | attack
+m | Melee | high | 2 | sword teacher @ Fighting school | A famous swordsman who is strict with noble pupils and rarely praises them. | talk
+m | Melee | high | 3 | rich idler @ Manor | A great fighter who is glad that he never has to touch bandits again. | rest
+m | Ranged | low | 1 | falconer @ Castle | A snobbish man who likes falconry because it is a noble sport. | idle
+m | Ranged | low | 2 | gatekeeper @ Castle | A haughty man who is rude to visitors with dirty boots. | angry
+m | Ranged | low | 3 | gunsmith @ Workshop | A fussy man who makes good hunting guns and wishes for finer customers. | idle
+m | Ranged | high | 1 | royal huntsman @ Castle | A proud man who leads the royal hunt and feels he belongs there. | attack
+m | Ranged | high | 2 | falconer @ Castle | A cool man who respects his falcons more than most people. | idle
+m | Ranged | high | 3 | rich idler @ Manor | A snobbish man who hunts on his own land and invites only the best families. | leisure
+m | Magic | low | 1 | wizard @ Wizard’s tower | A haughty wizard who likes living high above his neighbours. | idle
+m | Magic | low | 2 | curse breaker @ Town house | A snobbish man who breaks curses for old families and enjoys knowing their secrets. | work
+m | Magic | low | 3 | rich idler @ Manor | A proud man who has a quiet manor and is a little lonely in it. | walk
+m | Magic | high | 1 | court wizard @ Castle | A great wizard who is happy to be among nobles every day. | talk
+m | Magic | high | 2 | enchanter @ Wizard’s tower | A famous enchanter who works only on things he finds beautiful. | work
+m | Magic | high | 3 | star watcher @ Wizard’s tower | A cool man who likes the stars because they never ask him anything. | idle
+m | Spirit | low | 1 | gravekeeper @ Graveyard | A snobbish man who likes looking after the graves of old families. | walk
+m | Spirit | low | 2 | priest @ Temple | A haughty priest who is slowly learning to be kind to simple people. | talk
+m | Spirit | low | 3 | rich idler @ Manor | A proud man who has found some peace and judges people a little less. | rest
+m | Spirit | high | 1 | tea master @ Terraced hill | A refined man who loves the calm and good manners of serving tea. | idle
+m | Spirit | high | 2 | high priest @ Temple | A proud high priest who loves grand ceremonies and fine robes. | work
+m | Spirit | high | 3 | rich idler @ Manor | A respected man who has everything and still worries about being found out. | walk
+m | Leadership | low | 1 | rich idler @ Manor | A bossy gentleman who fusses over how his small household is run. | work
+m | Leadership | low | 2 | theatre owner @ Theatre | A snob who wants serious plays while his audience wants silly ones. | angry
+m | Leadership | low | 3 | harbour master @ Harbour | A haughty man who keeps a tidy harbour and dislikes the smell of fish. | work
+m | Leadership | high | 1 | feast master @ Castle | A fussy man who runs royal feasts and wants every spoon in its place. | work
+m | Leadership | high | 2 | lord @ Manor | A new lord who is proud of his title and afraid of questions about his birth. | idle
+m | Leadership | high | 3 | theatre owner @ Theatre | A proud man who owns a famous theatre where all the best people come. | celebrate
+m | Negotiation | low | 1 | butler @ Manor | A cool butler who is stricter about good manners than his masters are. | idle
+m | Negotiation | low | 2 | auctioneer @ Market | A snobbish man who sells ordinary goods and thinks buyers have no taste. | talk
+m | Negotiation | low | 3 | landlord @ Manor | A picky landlord who looks closely at every tenant’s family. | talk
+m | Negotiation | high | 1 | antique dealer @ Shop | A famous dealer who would rather keep his antiques than sell them to vulgar people. | idle
+m | Negotiation | high | 2 | dressmaker to the rich @ Town house | A haughty dressmaker who tells rich people the truth about their bad taste. | talk
+m | Negotiation | high | 3 | matchmaker @ Town house | A snobbish matchmaker who knows every good family and avoids talking about his own. | talk
+m | Intimidation | low | 1 | tax collector @ Town hall | A cold man who collects taxes and does not mind being disliked. | idle
+m | Intimidation | low | 2 | auctioneer @ Market | A stern auctioneer who shames people into bidding more. | talk
+m | Intimidation | low | 3 | gatekeeper @ Castle | A haughty man who can send people away with one look. | idle
+m | Intimidation | high | 1 | judge @ Town hall | A feared judge who tries not to judge people by their boots. | idle
+m | Intimidation | high | 2 | auctioneer @ Market | A famous auctioneer whose disdain makes rich people want to prove themselves. | talk
+m | Intimidation | high | 3 | tax collector @ Town hall | A feared tax collector who enjoys making grand families pay. | angry
+m | Roguery | low | 1 | relic dealer @ Shop | A snobbish man who sells doubtful relics with a very fine manner. | talk
+m | Roguery | low | 2 | fence @ Shop | A snob who sells stolen goods and pretends that his shop is respectable. | idle
+m | Roguery | low | 3 | pawnbroker @ Shop | A cool pawnbroker who is quietly gentle with people who have become poor. | talk
+m | Roguery | high | 1 | forger @ Town house | A master forger who makes family papers for people with something to hide. | idle
+m | Roguery | high | 2 | spy @ Castle | A great spy who passes for a nobleman because he has practised all his life. | walk
+m | Roguery | high | 3 | rich idler @ Manor | A snobbish man who lives very well and never says where the money came from. | rest
+m | Lore | low | 1 | bookseller @ Shop | A haughty bookseller who looks down on what his customers like to read. | talk
+m | Lore | low | 2 | relic dealer @ Shop | A learned man who enjoys telling people that their treasures are worthless. | talk
+m | Lore | low | 3 | rich idler @ Manor | A well-read gentleman who is happy alone with his books. | work
+m | Lore | high | 1 | antique dealer @ Shop | A great expert who can tell where anything comes from and loves doing it. | work
+m | Lore | high | 2 | historian @ Library | A famous historian who studies noble families and leaves out his own. | work
+m | Lore | high | 3 | judge @ Town hall | A learned judge who is cold in manner but always fair. | talk
+m | Doctor | low | 1 | doctor @ House of healing | A snobbish doctor who complains about his patients and takes good care of them. | work
+m | Doctor | low | 2 | apothecary @ Shop | A cool apothecary who gives good medicine and unfriendly advice. | talk
+m | Doctor | low | 3 | retiree @ Town house | An old snob who enjoys a quiet home and watching the neighbours. | rest
+m | Doctor | high | 1 | royal physician @ Castle | A proud physician who is delighted to treat only the royal family. | idle
+m | Doctor | high | 2 | hospital head @ House of healing | A strict hospital head who wants everything clean and everyone polite. | angry
+m | Doctor | high | 3 | rich idler @ Manor | A famous doctor who is relieved that he no longer has to touch sick people. | leisure
+m | Alchemy | low | 1 | perfume maker @ Shop | A man with a fussy nose who enjoys making simple, decent perfumes. | work
+m | Alchemy | low | 2 | food taster @ Castle | A picky man who likes eating royal food and always finds a fault. | talk
+m | Alchemy | low | 3 | retiree @ Town house | A proud man who lives modestly and pretends that he prefers it. | idle
+m | Alchemy | high | 1 | winemaker @ Terraced hill | A refined man who makes great wine and hates seeing it drunk quickly. | angry
+m | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker whose sharp nose is finally good for something. | work
+m | Alchemy | high | 3 | rich idler @ Manor | A snobbish gentleman who gives fine dinners and is afraid of personal questions. | talk
+m | Athletics | low | 1 | rich idler @ Manor | A vain gentleman who takes long walks to stay in good shape. | walk
+m | Athletics | low | 2 | retiree @ Town house | A tired snob who is glad that he never has to march again. | rest
+m | Athletics | low | 3 | masseur @ Hot spring | A haughty masseur who finds that without fine clothes all people are much alike. | idle
+m | Athletics | high | 1 | rich idler @ Manor | A proud man who practises gentlemen’s sports and expects to win. | work
+m | Athletics | high | 2 | dancer @ Theatre | A great dancer who is admired by people he once only envied. | celebrate
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A famous guide who takes rich guests up mountains and finds most of them unfit. | walk
+m | Survival | low | 1 | rich idler @ Manor | A fussy man who is thankful for clean sheets after years of camping. | rest
+m | Survival | low | 2 | truffle hunter @ Village | A snobbish man who digs in the mud because truffles are fine food. | walk
+m | Survival | low | 3 | hunter @ Cabin in the woods | A haughty man who finds he can relax where nobody sees him. | rest
+m | Survival | high | 1 | royal huntsman @ Castle | A great huntsman who looks down on nobles who cannot follow a trail. | talk
+m | Survival | high | 2 | rich idler @ Manor | A snobbish man who can live anywhere and now insists on living well. | idle
+m | Survival | high | 3 | gem hunter @ Mining town | A proud man who loves finding rare gems but not living among miners. | walk
+m | Nature | low | 1 | tea grower @ Terraced hill | A fussy man who grows tea and accepts only good leaves. | work
+m | Nature | low | 2 | fruit grower @ Terraced hill | A haughty man who secretly enjoys simple work with his hands. | work
+m | Nature | low | 3 | falconer @ Castle | A quiet snob who likes his birds and avoids the other servants. | idle
+m | Nature | high | 1 | winemaker @ Terraced hill | A proud winemaker who cares as much about a vine’s family as a person’s. | work
+m | Nature | high | 2 | tea master @ Terraced hill | A famous tea master who is hard to please and serves perfect tea. | idle
+m | Nature | high | 3 | rare flower breeder @ Terraced hill | A snobbish man who is tender with his rare flowers and cool with visitors. | work
+m | Animal Handling | low | 1 | falconer @ Castle | A haughty man who enjoys handling birds that are as proud as he is. | work
+m | Animal Handling | low | 2 | horse breeder @ Ranch | A snob who knows the family of every horse he breeds. | work
+m | Animal Handling | low | 3 | rich idler @ Manor | A cool gentleman who is much kinder to his dogs than to his guests. | leisure
+m | Animal Handling | high | 1 | falconer @ Castle | A master falconer who is valued by kings for his skill, not his birth. | work
+m | Animal Handling | high | 2 | horse breeder @ Ranch | A famous breeder who sells his fine horses only to people he approves of. | talk
+m | Animal Handling | high | 3 | rich idler @ Manor | A proud man who loves riding his beautiful horses around his land. | leisure
+m | Cooking | low | 1 | butler @ Manor | A proud butler who is ashamed of being a servant but does it very well. | idle
+m | Cooking | low | 2 | food taster @ Castle | A snobbish man who fears bad cooking more than poison. | idle
+m | Cooking | low | 3 | retiree @ Town house | A fussy old man who cooks good soup for himself and tells nobody. | work
+m | Cooking | high | 1 | winemaker @ Terraced hill | A man of fine taste who is happiest alone with his great wines. | rest
+m | Cooking | high | 2 | feast master @ Manor | A strict feast master who gets angry when anything is less than perfect. | angry
+m | Cooking | high | 3 | tea master @ Terraced hill | A snobbish tea master who learns to welcome guests of every kind. | talk
+m | Mining | low | 1 | archaeologist @ Library | A haughty man who likes old kings better than living people. | idle
+m | Mining | low | 2 | gem hunter @ Mining town | A snob who hates dirt but likes gems enough to dig for them. | work
+m | Mining | low | 3 | stonemason @ Graveyard | A fussy stonemason who makes dignified graves for ordinary people. | work
+m | Mining | high | 1 | archaeologist @ Library | A famous archaeologist who digs up everybody’s past except his own. | talk
+m | Mining | high | 2 | gem cutter @ Shop | A picky gem cutter who takes only the finest stones. | idle
+m | Mining | high | 3 | rich idler @ Manor | A rich man who does not want anyone to know he earned it digging. | idle
+m | Smithing | low | 1 | goldsmith @ Workshop | A snobbish goldsmith who makes simple rings and dreams of making crowns. | work
+m | Smithing | low | 2 | weaponsmith @ Castle | A proud smith who likes telling people that he works at a castle. | talk
+m | Smithing | low | 3 | locksmith @ Shop | A cool locksmith who understands people who want to keep things hidden. | idle
+m | Smithing | high | 1 | royal swordsmith @ Castle | A great swordsmith who thinks few knights deserve his swords. | work
+m | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith who is proud of making things that nobles long for. | work
+m | Smithing | high | 3 | rich idler @ Manor | A rich gentleman who misses the forge but would never admit it. | walk
+m | Crafting | low | 1 | shoemaker @ Workshop | A snobbish shoemaker who judges everybody by their shoes. | work
+m | Crafting | low | 2 | glassblower @ Workshop | A haughty man who makes plain glasses and is quietly proud of them. | work
+m | Crafting | low | 3 | coffin maker @ Workshop | A cool man who thinks everybody should be buried with some style. | idle
+m | Crafting | high | 1 | architect @ Town house | A famous architect who builds grand houses and finds their owners tasteless. | talk
+m | Crafting | high | 2 | instrument maker @ Workshop | A fussy master who cannot bear to hear his instruments played badly. | angry
+m | Crafting | high | 3 | clockmaker @ Workshop | A cool man who loves fine clocks because they are exact and quiet. | work
+m | Tailoring | low | 1 | tailor @ Shop | A snobbish tailor who makes ordinary people look better than they are. | work
+m | Tailoring | low | 2 | hat maker @ Shop | A haughty hat maker who will not let customers choose an ugly hat. | talk
+m | Tailoring | low | 3 | housekeeper @ Manor | A strict housekeeper who feels at home in a fine house. | walk
+m | Tailoring | high | 1 | court tailor @ Shop | A proud court tailor who knows that good clothes can hide anything. | work
+m | Tailoring | high | 2 | dressmaker to the rich @ Town house | A famous dressmaker whose rich customers want his approval. | idle
+m | Tailoring | high | 3 | hat maker @ Shop | A master hat maker who works hard and never lets it show. | work
+m | Artistry | low | 1 | goldsmith @ Workshop | A man of good taste who makes small, elegant jewellery and lives quietly. | idle
+m | Artistry | low | 2 | rich idler @ Manor | A snobbish gentleman who paints a little and thinks highly of it. | work
+m | Artistry | low | 3 | theatre owner @ Theatre | A haughty theatre owner who grows fond of his poor, noisy actors. | talk
+m | Artistry | high | 1 | court painter @ Castle | A great painter who makes nobles look nobler than they are. | work
+m | Artistry | high | 2 | goldsmith @ Workshop | A famous goldsmith who thinks that beauty matters more than price. | talk
+m | Artistry | high | 3 | rich idler @ Manor | A celebrated artist who now paints only for himself and enjoys it. | work
+w | Melee | low | 1 | gatekeeper @ Castle | A haughty woman who guards the gate and sniffs at most visitors. | idle
+w | Melee | low | 2 | bouncer @ Tavern | A snobbish woman who throws out drunks for their bad manners. | angry
+w | Melee | low | 3 | rich idler @ Manor | A proud woman who is glad to be a lady instead of a fighter. | rest
+w | Melee | high | 1 | rich idler @ Manor | A famous fighter who wants to be known for her manners instead. | idle
+w | Melee | high | 2 | sword teacher @ Fighting school | A cool master who teaches that good fencing needs good posture. | attack
+w | Melee | high | 3 | weaponsmith @ Castle | A haughty expert who makes elegant swords and despises clumsy ones. | talk
+w | Ranged | low | 1 | gatekeeper @ Castle | A sharp-eyed snob who sees at once who does not belong. | talk
+w | Ranged | low | 2 | falconer @ Castle | A haughty woman who enjoys quiet days outside with her falcons. | walk
+w | Ranged | low | 3 | gunsmith @ Workshop | A fussy woman who makes neat guns and complains about the soot. | idle
+w | Ranged | high | 1 | falconer @ Castle | A famous falconer who teaches noble ladies and is not impressed by them. | talk
+w | Ranged | high | 2 | royal huntsman @ Castle | A proud huntswoman who shoots better than any noble at court. | celebrate
+w | Ranged | high | 3 | bowyer @ Workshop | A master bow maker who refuses customers she thinks unworthy. | angry
+w | Magic | low | 1 | flying carpet weaver @ Shop | A snobbish woman who sells flying carpets and cares most about the pattern. | talk
+w | Magic | low | 2 | enchanter @ Wizard’s tower | A cool enchantress who likes working alone, far from common noise. | work
+w | Magic | low | 3 | rich idler @ Manor | A haughty lady who has time at last and does not know how to fill it. | idle
+w | Magic | high | 1 | court wizard @ Castle | A great court wizard who still feels that she must prove she belongs. | work
+w | Magic | high | 2 | magic teacher @ Wizard’s tower | A strict teacher who is secretly kindest to pupils from poor families. | talk
+w | Magic | high | 3 | rich idler @ Manor | A powerful lady who enjoys comfort and lets magic do the housework. | rest
+w | Spirit | low | 1 | ghost keeper @ Graveyard | A snobbish woman who prefers ghosts from good families. | talk
+w | Spirit | low | 2 | curse breaker @ Town house | A haughty woman who breaks curses and disapproves of how people got them. | work
+w | Spirit | low | 3 | priest @ Temple | A cool priestess who finds it hard to tell others to be humble. | idle
+w | Spirit | high | 1 | tea master @ Terraced hill | A refined woman who finds peace in making tea with care. | rest
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A famous ghost keeper who trusts the dead with her own secret. | idle
+w | Spirit | high | 3 | rich idler @ Manor | A proud lady who is learning to stop being ashamed of her past. | walk
+w | Leadership | low | 1 | rich idler @ Manor | A bossy lady who is hard on her servants but never unfair. | work
+w | Leadership | low | 2 | theatre owner @ Theatre | A snobbish woman who is proud of running her small theatre properly. | idle
+w | Leadership | low | 3 | farm overseer @ Terraced hill | A haughty overseer who comes to respect the farm workers. | work
+w | Leadership | high | 1 | lord @ Manor | A proud lady who rules her land well and likes being bowed to. | work
+w | Leadership | high | 2 | feast master @ Castle | A strict feast master who decides which noble sits next to whom. | talk
+w | Leadership | high | 3 | rich idler @ Manor | A grand lady whose invitations everybody in society wants. | idle
+w | Negotiation | low | 1 | matchmaker @ Town house | A snobbish matchmaker who thinks nobody is good enough for anybody. | talk
+w | Negotiation | low | 2 | butler @ Manor | A cool butler who is good at keeping unwanted guests away. | talk
+w | Negotiation | low | 3 | rich idler @ Manor | A haughty lady who lives on gossip and tea with the neighbours. | leisure
+w | Negotiation | high | 1 | matchmaker @ Town house | A famous matchmaker who starts to care more about love than family names. | talk
+w | Negotiation | high | 2 | dressmaker to the rich @ Town house | A haughty dressmaker who is very expensive and very rude, and customers love it. | angry
+w | Negotiation | high | 3 | antique dealer @ Shop | A proud dealer who loves old family things because she has none herself. | idle
+w | Intimidation | low | 1 | gatekeeper @ Castle | A cold woman who asks visitors about their families until they feel small. | talk
+w | Intimidation | low | 2 | auctioneer @ Market | A haughty auctioneer who scolds people for bidding too little. | angry
+w | Intimidation | low | 3 | rich idler @ Manor | A proud lady who frightens her neighbours and wishes that they would visit. | idle
+w | Intimidation | high | 1 | auctioneer @ Market | A famous auctioneer who likes having power over rich people. | celebrate
+w | Intimidation | high | 2 | rich idler @ Manor | A feared lady whose opinion can ruin a party. | angry
+w | Intimidation | high | 3 | debt collector @ Town house | A cool debt collector who politely shames great families into paying. | talk
+w | Roguery | low | 1 | relic dealer @ Shop | A snobbish dealer who sells fake relics to people who like to show off. | talk
+w | Roguery | low | 2 | pawnbroker @ Shop | A haughty pawnbroker who can see from people’s things how they really live. | idle
+w | Roguery | low | 3 | rich idler @ Manor | A woman who acts the born lady and worries about making a mistake. | walk
+w | Roguery | high | 1 | spy @ Castle | A brilliant spy whom nobody suspects because she is such a snob. | talk
+w | Roguery | high | 2 | forger @ Town house | A proud forger who has made herself a very good family tree. | idle
+w | Roguery | high | 3 | crime lord @ Manor | A refined crime lord who insists on good manners from her thieves. | angry
+w | Lore | low | 1 | relic dealer @ Shop | A knowledgeable snob who likes her old things and puts up with customers. | idle
+w | Lore | low | 2 | librarian @ Library | A strict librarian who loves silence and clean hands. | angry
+w | Lore | low | 3 | language teacher @ Town house | A haughty teacher who helps people lose the accent they are ashamed of. | talk
+w | Lore | high | 1 | antique dealer @ Shop | A great expert whose cool judgement every collector fears. | work
+w | Lore | high | 2 | historian @ Library | A famous historian who finds that many noble families started out humble. | work
+w | Lore | high | 3 | novelist @ Town house | A celebrated novelist who writes sharp books about high society. | work
+w | Doctor | low | 1 | apothecary @ Shop | A haughty apothecary who disapproves of her customers’ habits and helps them anyway. | talk
+w | Doctor | low | 2 | bath keeper @ Hot spring | A fussy woman who keeps a clean bath and likes people better once washed. | idle
+w | Doctor | low | 3 | doctor @ House of healing | A cool doctor who is surprised that poor patients are fond of her. | work
+w | Doctor | high | 1 | royal physician @ Castle | A proud royal physician who scolds even the king about his health. | angry
+w | Doctor | high | 2 | apothecary @ Shop | A famous apothecary who is very exact and trusts nobody else’s medicines. | work
+w | Doctor | high | 3 | rich idler @ Manor | A great doctor who enjoys being a lady but misses being needed. | idle
+w | Alchemy | low | 1 | perfume maker @ Shop | A snobbish woman who thinks the whole town would be better with perfume. | talk
+w | Alchemy | low | 2 | food taster @ Castle | A haughty woman who finally eats as well as she thinks she deserves. | rest
+w | Alchemy | low | 3 | candle maker @ Workshop | A cool woman who makes fine candles and likes the quiet work. | work
+w | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who decides what high society smells like. | work
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A proud winemaker who is never quite satisfied with her own wine. | idle
+w | Alchemy | high | 3 | apothecary @ Shop | A haughty master who sells beauty creams to rich ladies and keeps their secrets. | talk
+w | Athletics | low | 1 | rich idler @ Manor | A proud lady who likes to walk in her garden and be seen. | walk
+w | Athletics | low | 2 | dancer @ Theatre | A haughty dancer in a small theatre who thinks she deserves a bigger one. | work
+w | Athletics | low | 3 | retiree @ Town house | A snobbish woman who gets used to her ordinary neighbours and even likes them. | talk
+w | Athletics | high | 1 | rich idler @ Manor | A rich lady who is bored by comfort and secretly misses the road. | walk
+w | Athletics | high | 2 | dancer @ Theatre | A famous dancer who is graceful on stage and difficult behind it. | angry
+w | Athletics | high | 3 | retiree @ Town house | A proud woman who enjoys an elegant, quiet life in a good street. | idle
+w | Survival | low | 1 | truffle hunter @ Village | A haughty woman who sells truffles to fine kitchens and hides her muddy boots. | walk
+w | Survival | low | 2 | retiree @ Town house | A fussy woman who never wants to sleep in a tent again. | rest
+w | Survival | low | 3 | guide @ Caravan | A cool guide who gets travellers there safely and complains about their company. | walk
+w | Survival | high | 1 | royal huntsman @ Castle | A proud huntswoman who is at ease in the forest and careful at court. | idle
+w | Survival | high | 2 | griffin keeper @ Beast yard | A haughty woman who gets along well with haughty griffins. | idle
+w | Survival | high | 3 | rich idler @ Manor | A snobbish lady who has survived everything and now complains about small things. | angry
+w | Nature | low | 1 | tea grower @ Terraced hill | A snobbish woman who grows modest tea and thinks it better than it is. | work
+w | Nature | low | 2 | farm overseer @ Terraced hill | A cool overseer who keeps her own hands clean but knows good soil. | talk
+w | Nature | low | 3 | falconer @ Castle | A haughty woman who is happy that her work brings her near nobles. | idle
+w | Nature | high | 1 | tea master @ Terraced hill | A great tea master who notices everything about how her guests hold a cup. | idle
+w | Nature | high | 2 | rare flower breeder @ Terraced hill | A proud woman who breeds rare flowers and wants one named after her. | work
+w | Nature | high | 3 | gardener @ Manor | A famous gardener who is haughty with people and patient with plants. | work
+w | Animal Handling | low | 1 | bird keeper @ Castle | A cool woman who keeps elegant birds and talks to them warmly. | work
+w | Animal Handling | low | 2 | riding teacher @ Ranch | A strict riding teacher who cannot stand a bad seat. | angry
+w | Animal Handling | low | 3 | dog trainer @ Village | A snobbish woman who finds village dogs better behaved than their owners. | work
+w | Animal Handling | high | 1 | horse breeder @ Ranch | A proud breeder who learns that a great horse can come from plain parents. | work
+w | Animal Handling | high | 2 | riding teacher @ Ranch | A famous riding teacher whom noble families trust and fear. | talk
+w | Animal Handling | high | 3 | falconer @ Castle | A master falconer who shows her soft side only to her birds. | work
+w | Cooking | low | 1 | housekeeper @ Manor | A haughty housekeeper who is proud of the fine house she keeps. | walk
+w | Cooking | low | 2 | sweet maker @ Shop | A cool woman who makes dainty sweets and likes seeing people enjoy them. | work
+w | Cooking | low | 3 | food taster @ Castle | A snobbish taster who quarrels with the castle cook about the soup. | angry
+w | Cooking | high | 1 | tea master @ Terraced hill | A refined tea master who feels that here she is judged only by her tea. | idle
+w | Cooking | high | 2 | feast master @ Manor | A famous feast master who knows what every great family likes to eat. | talk
+w | Cooking | high | 3 | palace cook @ Castle | A great cook who acts too grand for the kitchen but loves being there. | work
+w | Mining | low | 1 | sculptor @ Art studio | A snobbish sculptor who makes decent statues and speaks of them as great art. | work
+w | Mining | low | 2 | archaeologist @ Library | A cool scholar who likes ancient palaces and leaves the digging to others. | talk
+w | Mining | low | 3 | rich idler @ Manor | A proud lady who hides her rough hands from her guests. | idle
+w | Mining | high | 1 | mine owner @ Manor | A haughty mine owner who understands her miners better than she admits. | talk
+w | Mining | high | 2 | gem cutter @ Shop | A famous gem cutter who can tell at a glance which jewels are false. | idle
+w | Mining | high | 3 | archaeologist @ Library | A proud archaeologist who loves being invited to speak before learned people. | celebrate
+w | Smithing | low | 1 | goldsmith @ Workshop | A haughty goldsmith who does careful work for people with little money. | work
+w | Smithing | low | 2 | rich idler @ Manor | A snobbish lady who tells nobody that she was once a smith. | idle
+w | Smithing | low | 3 | weaponsmith @ Castle | A fussy smith who scolds soldiers for not looking after their weapons. | angry
+w | Smithing | high | 1 | gem cutter @ Shop | A cool master who is patient with stones and impatient with customers. | work
+w | Smithing | high | 2 | goldsmith @ Workshop | A great goldsmith who makes crowns and is proud to stand near them. | work
+w | Smithing | high | 3 | rich idler @ Manor | A wealthy lady who collects fine silver and polishes it herself. | leisure
+w | Crafting | low | 1 | shoemaker @ Workshop | A haughty shoemaker who is good at her trade and embarrassed by it. | work
+w | Crafting | low | 2 | potter @ Workshop | A snobbish potter who finds she likes making plain bowls. | work
+w | Crafting | low | 3 | rich idler @ Manor | A fussy lady who spends her days making her home more elegant. | work
+w | Crafting | high | 1 | architect @ Town house | A proud architect who gives simple people good houses too. | talk
+w | Crafting | high | 2 | instrument maker @ Workshop | A famous instrument maker who sells only to players she respects. | work
+w | Crafting | high | 3 | rich idler @ Manor | A haughty lady who has a perfect house and few friends to show it to. | walk
+w | Tailoring | low | 1 | hat maker @ Shop | A snobbish hat maker who brings a little elegance to a small town. | work
+w | Tailoring | low | 2 | housekeeper @ Manor | A cool housekeeper who hides how fond she is of the family. | idle
+w | Tailoring | low | 3 | tailor @ Shop | A haughty tailor who sighs over old clothes and mends them beautifully. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Town house | A famous dressmaker who works day and night to stay in fashion. | work
+w | Tailoring | high | 2 | court tailor @ Castle | A proud court tailor who feels that the court cannot do without her. | talk
+w | Tailoring | high | 3 | tapestry weaver @ Castle | A great weaver who makes grand pictures of other people’s ancestors. | work
+w | Artistry | low | 1 | rich idler @ Manor | A snobbish lady who collects paintings and explains them to everybody. | talk
+w | Artistry | low | 2 | novelist @ Town house | A haughty novelist who is hurt that few people read her books. | idle
+w | Artistry | low | 3 | goldsmith @ Workshop | A cool woman who makes pretty jewellery and dislikes loud, showy pieces. | idle
+w | Artistry | high | 1 | opera singer @ Theatre | A famous opera singer who loves applause and complains about everything else. | celebrate
+w | Artistry | high | 2 | court painter @ Castle | A great court painter who sees through grand people and paints them honestly. | work
+w | Artistry | high | 3 | rich idler @ Manor | A celebrated artist who is finally sure that she is good enough. | rest

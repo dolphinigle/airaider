@@ -1,0 +1,252 @@
+m | Melee | low | 1 | bouncer @ Tavern | A bully who throws out small drunks and is polite to the big ones. | angry
+m | Melee | low | 2 | pirate @ Ship | A loud pirate who likes robbing ships that are smaller than his. | attack
+m | Melee | low | 3 | drill sergeant @ Castle | A coarse man who enjoys shouting at new recruits all day. | angry
+m | Melee | high | 1 | drill sergeant @ Castle | A famous sergeant who is hardest on small recruits because he was one himself. | angry
+m | Melee | high | 2 | pirate @ Ship | A feared pirate who is happy that nobody calls him small any more. | celebrate
+m | Melee | high | 3 | wrestling coach @ Fighting school | A great coach who teaches small wrestlers how to beat big ones. | attack
+m | Ranged | low | 1 | gatekeeper @ Castle | A pushy man who enjoys deciding who may come in. | talk
+m | Ranged | low | 2 | trapper @ Cabin in the woods | A loud man who finds the woods lonely with nobody to tease. | idle
+m | Ranged | low | 3 | night watchman @ Town hall | A loud watchman who is secretly nervous when he is alone in the dark. | walk
+m | Ranged | high | 1 | arena champion @ Arena | A champion who mocks his opponents, and the crowd loves it. | celebrate
+m | Ranged | high | 2 | royal huntsman @ Castle | A master hunter who lets his helpers do all the carrying. | walk
+m | Ranged | high | 3 | shooting champion @ Arena | A champion shot who practises hard because he is afraid of losing. | work
+m | Magic | low | 1 | hypnotist @ Circus | A hypnotist who makes people look silly so that the others laugh. | work
+m | Magic | low | 2 | furnace mage @ Workshop | A rough man who likes having a big, hot fire under his command. | work
+m | Magic | low | 3 | stage magician @ Circus | A loud magician who always picks on somebody small in the audience. | talk
+m | Magic | high | 1 | hypnotist @ Circus | A famous hypnotist who enjoys that even big men must obey him. | work
+m | Magic | high | 2 | golem maker @ Laboratory | A man who builds huge golems because he was small once. | work
+m | Magic | high | 3 | furnace mage @ Workshop | A master of fire who bosses his helpers around and does excellent work. | angry
+m | Spirit | low | 1 | exorcist @ Graveyard | A loud man who chases off small ghosts and avoids the big ones. | work
+m | Spirit | low | 2 | bell ringer @ Temple | A loud man who loves being the loudest thing in town. | celebrate
+m | Spirit | low | 3 | shaman @ Nomad camp | A coarse shaman who is proud that his people need him. | work
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who simply bullies the ghosts until they leave. | angry
+m | Spirit | high | 2 | cult leader @ Old ruins | A pushy man who enjoys having followers who never talk back. | talk
+m | Spirit | high | 3 | necromancer @ Graveyard | A great necromancer who makes the dead do all his chores. | rest
+m | Leadership | low | 1 | dock foreman @ Harbour | A loud foreman who always gives the smallest worker the worst job. | work
+m | Leadership | low | 2 | drill sergeant @ Fighting school | A loud sergeant who grows fond of the pupils he picks on. | work
+m | Leadership | low | 3 | mine foreman @ Mining town | A pushy foreman who has learned to respect the miners who stand up to him. | talk
+m | Leadership | high | 1 | bandit chief @ Bandit hideout | A bandit chief who takes the best of everything for himself. | celebrate
+m | Leadership | high | 2 | prison warden @ Prison | A hard warden who does not let strong prisoners hurt weak ones. | work
+m | Leadership | high | 3 | drill sergeant @ Castle | The army’s best sergeant, who has a rude nickname for every soldier. | talk
+m | Negotiation | low | 1 | tax collector @ Town hall | A tax collector who is hard on the poor and mild with the rich. | work
+m | Negotiation | low | 2 | toll collector @ Post station | A pushy man who likes that everybody has to stop for him. | idle
+m | Negotiation | low | 3 | landlord @ Town house | A loud landlord who gives in whenever a tenant stands firm. | angry
+m | Negotiation | high | 1 | tax collector @ Town hall | A feared tax collector who gets the money because nobody dares to argue. | angry
+m | Negotiation | high | 2 | mine owner @ Mining town | A rich man who pushes the smaller mine owners out of business. | talk
+m | Negotiation | high | 3 | auctioneer @ Market | A famous auctioneer who teases the bidders into paying more. | work
+m | Intimidation | low | 1 | debt collector @ Tavern | A debt collector who shouts a lot and leaves when people shout back. | angry
+m | Intimidation | low | 2 | bouncer @ Tavern | A bouncer who likes the job because looking tough is enough. | idle
+m | Intimidation | low | 3 | drill sergeant @ Castle | A sergeant who scares the recruits and is scared of his captain. | work
+m | Intimidation | high | 1 | debt collector @ Tavern | A debt collector so feared that people pay before he opens his mouth. | rest
+m | Intimidation | high | 2 | bandit chief @ Bandit hideout | A feared chief who worries that his men will see him as weak. | angry
+m | Intimidation | high | 3 | pirate @ Ship | A famous pirate whose booming voice makes other crews give up. | work
+m | Roguery | low | 1 | pirate @ Ship | A pirate who steals food from his own crew and thinks it is funny. | celebrate
+m | Roguery | low | 2 | thief @ Bandit hideout | A thief who only robs people who will not fight back. | idle
+m | Roguery | low | 3 | pawnbroker @ Shop | A pushy pawnbroker who pays shy customers too little. | talk
+m | Roguery | high | 1 | crime lord @ Tavern | A crime lord who was once pushed around and now does the pushing. | talk
+m | Roguery | high | 2 | pirate @ Ship | A master pirate who loves taking things and laughing about it. | celebrate
+m | Roguery | high | 3 | thief @ Bandit hideout | A master thief who finds it hard to keep quiet at work. | work
+m | Lore | low | 1 | relic dealer @ Shop | A pushy dealer who talks quiet customers into buying old things. | talk
+m | Lore | low | 2 | treasure hunter @ Old ruins | A treasure hunter who sends his small helper into every dark hole first. | idle
+m | Lore | low | 3 | lawyer @ Town hall | A loud lawyer who wins small cases by shouting the other side down. | angry
+m | Lore | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who takes the finds of smaller rivals. | walk
+m | Lore | high | 2 | lawyer @ Town hall | A great lawyer who now bullies powerful people for the sake of small ones. | talk
+m | Lore | high | 3 | monster scholar @ Beast yard | A great scholar who studies big monsters because he admires how strong they are. | work
+m | Doctor | low | 1 | masseur @ Hot spring | A rough masseur who is good at his work and laughs when people groan. | work
+m | Doctor | low | 2 | bath keeper @ Hot spring | A loud bath keeper who has a rude joke for every guest. | talk
+m | Doctor | low | 3 | ship’s doctor @ Ship | A coarse ship’s doctor who mocks the sailors for whining and heals them well. | work
+m | Doctor | high | 1 | masseur @ Hot spring | A famous masseur who enjoys making great lords beg for mercy. | celebrate
+m | Doctor | high | 2 | surgeon @ House of healing | A brilliant surgeon who shouts at his helpers and never at his patients. | angry
+m | Doctor | high | 3 | animal doctor @ Farm | A great animal doctor who is kinder to animals than to people. | work
+m | Alchemy | low | 1 | moonshiner @ Bandit hideout | A coarse man who makes strong drink and laughs at those who cannot take it. | celebrate
+m | Alchemy | low | 2 | brewer @ Tavern | A loud brewer who likes his own beer and good company. | leisure
+m | Alchemy | low | 3 | firework maker @ Laboratory | A man who makes loud fireworks and enjoys it when people jump. | celebrate
+m | Alchemy | high | 1 | brewer @ Tavern | A famous brewer who bullies the smaller brewers in town. | angry
+m | Alchemy | high | 2 | firework maker @ Laboratory | A master who makes the biggest fireworks because he hates small things. | work
+m | Alchemy | high | 3 | alchemist @ Laboratory | A great alchemist who looks for a potion that makes small people strong. | work
+m | Athletics | low | 1 | dock worker @ Harbour | A strong man who teases the weaker dock workers and likes the work. | work
+m | Athletics | low | 2 | strongman @ Circus | A strongman who enjoys being the biggest man in the circus. | work
+m | Athletics | low | 3 | woodcutter @ Cabin in the woods | A loud man who has become calmer now that he only fights trees. | rest
+m | Athletics | high | 1 | wrestling champion @ Arena | A champion who boasts loudly and fears the day somebody beats him. | celebrate
+m | Athletics | high | 2 | strongman @ Circus | A world-famous strongman who was once the weakest man in his village. | work
+m | Athletics | high | 3 | surfer @ Fishing village | A great surfer who pushes everybody else off the best waves. | angry
+m | Survival | low | 1 | rat catcher @ Town house | A bully who likes hunting something that is much smaller than he is. | work
+m | Survival | low | 2 | trapper @ Cabin in the woods | A rough trapper who is surprised how much he likes the quiet. | rest
+m | Survival | low | 3 | frog catcher @ Swamp hut | A loud man who scares away half the frogs but still catches enough. | work
+m | Survival | high | 1 | gem hunter @ Mining town | A master gem hunter who shows off his finds to anyone with less. | talk
+m | Survival | high | 2 | ship’s captain @ Ship | A great captain who bullies his crew but always brings them home. | angry
+m | Survival | high | 3 | treasure hunter @ Open road | A famous treasure hunter who misses having somebody to laugh at his jokes. | walk
+m | Nature | low | 1 | farm overseer @ Farm | A pushy overseer who points at the work and lets others do it. | talk
+m | Nature | low | 2 | truffle hunter @ Village | A pushy man who chases others away from his truffle places. | angry
+m | Nature | low | 3 | miller @ Farm | A loud miller who does honest work and jokes roughly with the farmers. | talk
+m | Nature | high | 1 | royal huntsman @ Castle | The king’s huntsman, who is rude to servants and very polite to nobles. | idle
+m | Nature | high | 2 | falconer @ Beast yard | A great falconer who learned that shouting does not work on a falcon. | work
+m | Nature | high | 3 | gardener @ Castle | A famous gardener who is gentle with small plants and rough with visitors. | work
+m | Animal Handling | low | 1 | pig breeder @ Farm | A coarse man who gets on well with his pigs. | work
+m | Animal Handling | low | 2 | cattle breeder @ Farm | A bully who has to be careful because his cattle are bigger than he is. | work
+m | Animal Handling | low | 3 | coach driver @ Post station | A loud driver who shouts smaller carts off the road. | angry
+m | Animal Handling | high | 1 | beast tamer @ Beast yard | A great tamer who has learned to stand firm in front of bigger creatures. | work
+m | Animal Handling | high | 2 | stable master @ Post station | A master with horses who gives all the dirty work to the stable hands. | talk
+m | Animal Handling | high | 3 | racehorse trainer @ Ranch | A top trainer who has a soft heart for small horses. | work
+m | Cooking | low | 1 | butcher @ Market | A loud butcher who enjoys shouting across the whole market. | talk
+m | Cooking | low | 2 | prison cook @ Prison | A cook who gives small portions to prisoners who do not dare to complain. | work
+m | Cooking | low | 3 | ship’s cook @ Ship | A rough ship’s cook who keeps the best food for himself. | leisure
+m | Cooking | high | 1 | palace cook @ Castle | A great cook who shouts at everyone smaller in the royal kitchen. | angry
+m | Cooking | high | 2 | brewer @ Tavern | A master brewer who enjoys being a big man in his town. | idle
+m | Cooking | high | 3 | innkeeper @ Tavern | A famous innkeeper who teases his guests, and they come back for it. | talk
+m | Mining | low | 1 | quarry worker @ Mining town | A strong man who likes breaking big rocks and boasting about it. | work
+m | Mining | low | 2 | gold digger @ Mining town | A pushy gold digger who takes good spots from weaker diggers. | angry
+m | Mining | low | 3 | treasure hunter @ Old ruins | A man who digs for treasure so that people will look up to him. | work
+m | Mining | high | 1 | mine owner @ Mining town | A rich mine owner who makes others dig and enjoys being the boss. | leisure
+m | Mining | high | 2 | treasure hunter @ Old ruins | A famous digger who boasts of his finds and forgets to mention his helpers. | celebrate
+m | Mining | high | 3 | tunnel builder @ Mining town | A master tunnel builder who is tough on his workers and keeps them safe. | work
+m | Smithing | low | 1 | blacksmith @ Workshop | A loud blacksmith who likes hitting things that do not hit back. | work
+m | Smithing | low | 2 | weaponsmith @ Workshop | A weaponsmith who mocks customers who are too weak for his swords. | celebrate
+m | Smithing | low | 3 | tinker @ Market | A pushy tinker who does decent work and bullies people into buying. | talk
+m | Smithing | high | 1 | weaponsmith @ Workshop | A famous weaponsmith who makes fine weapons for small fighters. | work
+m | Smithing | high | 2 | blacksmith @ Workshop | A master smith who is hard on his helper but proud of him. | idle
+m | Smithing | high | 3 | furnace mage @ Workshop | A great furnace mage who is happy because everyone respects his fire. | work
+m | Crafting | low | 1 | stonemason @ Workshop | A rough man who works hard and laughs at anyone who lifts less. | work
+m | Crafting | low | 2 | kettle maker @ Workshop | A loud man who likes a trade where he can make noise all day. | work
+m | Crafting | low | 3 | boat builder @ Harbour | A loud boat builder who makes fun of other people’s small boats. | celebrate
+m | Crafting | high | 1 | tunnel builder @ Mining town | A famous tunnel builder who sends smaller men into the narrow places. | talk
+m | Crafting | high | 2 | golem maker @ Laboratory | A master who bosses his golems around because they never mind. | angry
+m | Crafting | high | 3 | stonemason @ Workshop | A great stonemason who builds big things so that nobody will forget him. | work
+m | Tailoring | low | 1 | flag and sail maker @ Harbour | A coarse man who fits in well among the rough people of the harbour. | talk
+m | Tailoring | low | 2 | shoemaker @ Workshop | A shoemaker who makes jokes about everybody’s feet. | celebrate
+m | Tailoring | low | 3 | clothes mender @ Market | A big talker who is embarrassed about sewing but does it well. | work
+m | Tailoring | high | 1 | flag and sail maker @ Harbour | A master sail maker who will only work for the biggest ships. | work
+m | Tailoring | high | 2 | tailor @ Workshop | A famous tailor who makes small men look big and strong. | work
+m | Tailoring | high | 3 | court tailor @ Castle | A loud man who must hold his tongue while he dresses the king. | idle
+m | Artistry | low | 1 | arena announcer @ Arena | A loud man who is paid to make fun of the losers. | work
+m | Artistry | low | 2 | court jester @ Castle | A jester who mocks the servants because he does not dare to mock the lord. | work
+m | Artistry | low | 3 | tattooist @ Art studio | A tattooist who laughs at customers who cannot stand the pain. | talk
+m | Artistry | high | 1 | tattooist @ Art studio | A famous tattooist who makes people look as tough as they want to be. | work
+m | Artistry | high | 2 | actor @ Theatre | A great actor who always plays the bully and is loved for it. | work
+m | Artistry | high | 3 | court jester @ Castle | A famous jester who has learned to laugh at himself too. | leisure
+w | Melee | low | 1 | bouncer @ Tavern | A young woman who enjoys throwing out men who thought she was weak. | attack
+w | Melee | low | 2 | pirate @ Ship | A coarse woman who feels at home among loud pirates. | celebrate
+w | Melee | low | 3 | drill sergeant @ Fighting school | A pushy woman who picks on the weakest pupils until they get better. | angry
+w | Melee | high | 1 | pirate @ Ship | A famous pirate who picks easy targets and calls them great victories. | celebrate
+w | Melee | high | 2 | drill sergeant @ Fighting school | A great teacher who respects only the pupils who stand up to her. | attack
+w | Melee | high | 3 | arena champion @ Arena | A champion who loves being cheered after being laughed at when she was small. | celebrate
+w | Ranged | low | 1 | gatekeeper @ Castle | A loud gatekeeper who gives everyone who comes in a rude nickname. | talk
+w | Ranged | low | 2 | hunter @ Cabin in the woods | A hunter who boasts about big animals but mostly hunts rabbits. | work
+w | Ranged | low | 3 | trapper @ Cabin in the woods | A rough woman who likes the woods because nobody there looks down on her. | rest
+w | Ranged | high | 1 | arena champion @ Arena | A famous champion who laughs at her opponents before every fight. | talk
+w | Ranged | high | 2 | shooting champion @ Arena | A champion who is a loud winner and a very bad loser. | angry
+w | Ranged | high | 3 | gunsmith @ Workshop | A master who makes guns because they let small people beat big ones. | work
+w | Magic | low | 1 | hypnotist @ Circus | A hypnotist whose tricks work only on people who do not resist her. | work
+w | Magic | low | 2 | furnace mage @ Workshop | A loud woman who does hot, hard work and is good at it. | work
+w | Magic | low | 3 | witch @ Swamp hut | A coarse witch who likes it that the villagers are afraid of her. | idle
+w | Magic | high | 1 | hypnotist @ Circus | A famous hypnotist who gives timid people the courage she once needed. | work
+w | Magic | high | 2 | furnace mage @ Workshop | A great furnace mage who makes the smallest helper carry all the coal. | talk
+w | Magic | high | 3 | stage magician @ Circus | A star magician who teases her helper on stage to get laughs. | celebrate
+w | Spirit | low | 1 | exorcist @ Graveyard | A woman who shouts at ghosts because she does not want to look scared. | angry
+w | Spirit | low | 2 | fortune teller @ Circus | A pushy fortune teller who scares nervous customers for fun. | work
+w | Spirit | low | 3 | bell ringer @ Temple | A rough woman who has found a quiet life at a temple. | rest
+w | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who protects weak people from strong ghosts. | work
+w | Spirit | high | 2 | cult leader @ Old ruins | A cult leader who feels big because so many people kneel to her. | talk
+w | Spirit | high | 3 | necromancer @ Graveyard | A great necromancer who likes the dead because they never laugh at her. | work
+w | Leadership | low | 1 | drill sergeant @ Fighting school | A loud sergeant who makes the pupils do her chores as training. | work
+w | Leadership | low | 2 | dock foreman @ Harbour | A raspy, loud woman who keeps big dock workers in line. | work
+w | Leadership | low | 3 | night watch sergeant @ Town hall | A sergeant who always sends the youngest watchman out into the rain. | rest
+w | Leadership | high | 1 | prison warden @ Prison | A famous warden who enjoys having power over people who once scared her. | walk
+w | Leadership | high | 2 | bandit chief @ Bandit hideout | A bandit chief who teases her men, and they are loyal to her anyway. | celebrate
+w | Leadership | high | 3 | drill sergeant @ Castle | A top sergeant who turns weak recruits into soldiers nobody laughs at. | work
+w | Negotiation | low | 1 | landlord @ Town house | A pushy landlord who helps herself to whatever her tenants are cooking. | leisure
+w | Negotiation | low | 2 | toll collector @ Post station | A toll collector who asks small travellers for more than big ones. | work
+w | Negotiation | low | 3 | market trader @ Market | A loud trader who shouts louder than everybody else and sells well. | work
+w | Negotiation | high | 1 | tax collector @ Town hall | A top tax collector who has begun to go after the rich and powerful. | angry
+w | Negotiation | high | 2 | mine owner @ Mining town | A rich mine owner who loves that big men have to ask her for work. | idle
+w | Negotiation | high | 3 | harbour master @ Harbour | A powerful harbour master who makes small boats wait and lets big ships through. | talk
+w | Intimidation | low | 1 | debt collector @ Tavern | A debt collector who feels a little sorry for people who are really scared. | idle
+w | Intimidation | low | 2 | drill sergeant @ Fighting school | A loud sergeant who is glad to be paid for shouting. | work
+w | Intimidation | low | 3 | pirate @ Ship | A pirate who threatens everyone and hopes she will not have to fight. | angry
+w | Intimidation | high | 1 | debt collector @ Tavern | A feared debt collector who likes how a room goes quiet when she enters. | walk
+w | Intimidation | high | 2 | bandit chief @ Bandit hideout | A feared chief who robs villages that are too weak to fight back. | work
+w | Intimidation | high | 3 | crime lord @ Tavern | A crime lord who is feared by all and has no real friends. | rest
+w | Roguery | low | 1 | thief @ Bandit hideout | A thief who takes what she likes and thinks it is funny. | celebrate
+w | Roguery | low | 2 | smuggler @ Bandit hideout | A smuggler who lets the others take the risks and carry the goods. | idle
+w | Roguery | low | 3 | fence @ Market | A pushy fence who pays small thieves badly because they cannot complain. | talk
+w | Roguery | high | 1 | pirate @ Ship | A famous pirate who tricks bigger ships instead of fighting them. | work
+w | Roguery | high | 2 | crime lord @ Tavern | A crime lord who makes sure nobody ever pushes her around again. | angry
+w | Roguery | high | 3 | thief @ Bandit hideout | A master thief who has started to steal only from the powerful. | work
+w | Lore | low | 1 | treasure hunter @ Old ruins | A loud treasure hunter who acts brave but goes into dark ruins last. | walk
+w | Lore | low | 2 | lawyer @ Town hall | A pushy lawyer who does well until the other side stays calm. | talk
+w | Lore | low | 3 | relic dealer @ Old ruins | A rough dealer who chases smaller dealers away from the ruins. | angry
+w | Lore | high | 1 | treasure hunter @ Old ruins | A great treasure hunter who wants everyone to know her name. | celebrate
+w | Lore | high | 2 | lawyer @ Town hall | A famous lawyer whom everyone fears because she finds every weak spot. | work
+w | Lore | high | 3 | explorer @ Ship | A famous explorer who feels small in front of the wide world and likes it. | idle
+w | Doctor | low | 1 | masseur @ Hot spring | A masseur with strong hands who tells her guests to stop whining. | work
+w | Doctor | low | 2 | nurse @ House of healing | A loud nurse who bosses the sick around until they get well. | work
+w | Doctor | low | 3 | bath keeper @ Hot spring | A pushy bath keeper who always takes the best bath for herself. | rest
+w | Doctor | high | 1 | masseur @ Hot spring | A famous masseur who is rough with the strong and gentle with the weak. | work
+w | Doctor | high | 2 | hospital head @ House of healing | A great hospital head who bullies rich people into paying for the poor. | talk
+w | Doctor | high | 3 | animal doctor @ Ranch | A top animal doctor who shouts at owners who treat their animals badly. | angry
+w | Alchemy | low | 1 | moonshiner @ Bandit hideout | A rough woman who makes strong drink for rough people and enjoys it. | work
+w | Alchemy | low | 2 | brewer @ Tavern | A loud brewer who makes good beer and pushes people to drink more. | talk
+w | Alchemy | low | 3 | firework maker @ Laboratory | A loud woman who gets startled by her own fireworks and hides it. | work
+w | Alchemy | high | 1 | witch @ Swamp hut | A powerful witch who threatens people with curses but rarely uses them. | angry
+w | Alchemy | high | 2 | firework maker @ Laboratory | A famous firework maker who loves it when a whole city looks up. | celebrate
+w | Alchemy | high | 3 | brewer @ Tavern | A master brewer who mocks weak beer and the people who make it. | celebrate
+w | Athletics | low | 1 | dock worker @ Harbour | A strong woman who gets the smaller workers to carry her share. | rest
+w | Athletics | low | 2 | dock foreman @ Harbour | A loud foreman who can lift more than her workers and tells them so. | work
+w | Athletics | low | 3 | coconut picker @ Fishing village | A cheeky woman who enjoys looking down on everybody from the trees. | work
+w | Athletics | high | 1 | wrestling champion @ Arena | A champion who used to beat small people and now has to beat big ones. | attack
+w | Athletics | high | 2 | acrobat @ Circus | A great acrobat who found out that being small can be useful. | work
+w | Athletics | high | 3 | surfer @ Fishing village | A famous surfer who laughs loudly when other people fall in. | celebrate
+w | Survival | low | 1 | trapper @ Cabin in the woods | A tough woman who is proud that she needs nobody’s help. | work
+w | Survival | low | 2 | rat catcher @ Harbour | A rat catcher who acts tough but runs from the really big rats. | walk
+w | Survival | low | 3 | frog catcher @ Swamp hut | A coarse woman who does not mind mud and lives well from frogs. | work
+w | Survival | high | 1 | treasure hunter @ Open road | A great treasure hunter who snatches treasure from slower rivals. | walk
+w | Survival | high | 2 | royal huntsman @ Castle | A top huntress who teases nobles who cannot keep up with her. | talk
+w | Survival | high | 3 | gem hunter @ Mining town | A famous gem hunter who wears big gems so that everybody notices her. | idle
+w | Nature | low | 1 | farm overseer @ Farm | A loud overseer who is learning that farmhands work better without shoving. | talk
+w | Nature | low | 2 | date grower @ Nomad camp | A rough woman who grows sweet dates and eats many of them herself. | leisure
+w | Nature | low | 3 | truffle hunter @ Village | A pushy woman who is good at finding truffles and bad at sharing them. | work
+w | Nature | high | 1 | royal huntsman @ Castle | The queen’s huntress, who is proud of how far she has come. | idle
+w | Nature | high | 2 | falconer @ Beast yard | A great falconer who admires her birds because they fear nobody. | work
+w | Nature | high | 3 | winemaker @ Terraced hill | A famous winemaker with coarse manners who makes very fine wine. | leisure
+w | Animal Handling | low | 1 | goose keeper @ Farm | A bully whose geese are not afraid of her at all. | angry
+w | Animal Handling | low | 2 | camel driver @ Caravan | A pushy woman whose camels are even more stubborn than she is. | work
+w | Animal Handling | low | 3 | stable master @ Post station | A loud stable master who orders the stable hands around and spoils the horses. | work
+w | Animal Handling | high | 1 | beast tamer @ Circus | A star tamer who enjoys making huge beasts obey her. | work
+w | Animal Handling | high | 2 | racehorse trainer @ Ranch | A top trainer who loves winning and laughing at the losers. | celebrate
+w | Animal Handling | high | 3 | dog trainer @ Beast yard | A great dog trainer who likes the smallest dogs best. | work
+w | Cooking | low | 1 | butcher @ Market | A rough butcher who scares shy customers but sells good meat. | work
+w | Cooking | low | 2 | ship’s cook @ Ship | A loud ship’s cook who makes the smallest sailor wash all the pots. | talk
+w | Cooking | low | 3 | noodle cook @ Market | A noodle cook who tells her customers to eat up and stop talking. | angry
+w | Cooking | high | 1 | palace cook @ Castle | A great palace cook who steals bites from everybody else’s dishes. | leisure
+w | Cooking | high | 2 | innkeeper @ Tavern | A famous innkeeper who is loud and rude and feeds everyone well. | work
+w | Cooking | high | 3 | ship’s cook @ Ship | A master cook whom even the captain does not dare to criticise. | work
+w | Mining | low | 1 | quarry worker @ Mining town | A tough woman who works hard to prove that she is not weak. | work
+w | Mining | low | 2 | gold digger @ Mining town | A gold digger who laughs at others when they find nothing. | celebrate
+w | Mining | low | 3 | miner @ Mining town | A loud miner who has made friends with miners as coarse as she is. | talk
+w | Mining | high | 1 | mine owner @ Mining town | A powerful mine owner who still likes to shout at the workers herself. | angry
+w | Mining | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who is best at breaking through old walls. | work
+w | Mining | high | 3 | gem hunter @ Mining town | A great gem hunter who learned that small stones can be worth the most. | work
+w | Smithing | low | 1 | blacksmith @ Workshop | A loud blacksmith who is proud of her strong arms. | work
+w | Smithing | low | 2 | tinker @ Market | A pushy tinker who lowers her price as soon as somebody says no. | talk
+w | Smithing | low | 3 | gunsmith @ Workshop | A coarse woman who makes simple guns and loves the bang. | celebrate
+w | Smithing | high | 1 | weaponsmith @ Castle | A master weaponsmith who tells knights that they are too weak for her swords. | talk
+w | Smithing | high | 2 | gunsmith @ Workshop | A famous gunsmith who makes very big guns and boasts about them. | work
+w | Smithing | high | 3 | blacksmith @ Workshop | A great smith who gives her helpers hard words and good training. | work
+w | Crafting | low | 1 | kettle maker @ Workshop | A rough woman who makes good kettles and enjoys an ordinary life. | work
+w | Crafting | low | 2 | boat builder @ Harbour | A boat builder who does the fun parts and leaves the rest to others. | rest
+w | Crafting | low | 3 | stonemason @ Workshop | A tough woman who likes stone because it is as hard as she acts. | work
+w | Crafting | high | 1 | golem maker @ Laboratory | A great golem maker who feels safe with a big golem beside her. | idle
+w | Crafting | high | 2 | tunnel builder @ Mining town | A famous tunnel builder who shouts at everyone and always finishes on time. | angry
+w | Crafting | high | 3 | bowyer @ Workshop | A master bowyer who teases every customer who cannot draw her bows. | work
+w | Tailoring | low | 1 | clothes mender @ Market | A clothes mender who makes loud jokes about the holes in people’s clothes. | talk
+w | Tailoring | low | 2 | shoemaker @ Workshop | A rough shoemaker who makes strong boots for hard-working people. | work
+w | Tailoring | low | 3 | flag and sail maker @ Harbour | A loud sail maker who sews well but hates sitting still. | work
+w | Tailoring | high | 1 | costume maker @ Theatre | A great costume maker whom all the actors are a little afraid of. | angry
+w | Tailoring | high | 2 | flag and sail maker @ Harbour | A famous flag maker who is proud when her work flies above everyone. | idle
+w | Tailoring | high | 3 | dressmaker to the rich @ Shop | A dressmaker who pushes rich ladies around, and they accept it. | talk
+w | Artistry | low | 1 | court jester @ Castle | A jester who gets easy laughs by making fun of small people. | celebrate
+w | Artistry | low | 2 | arena announcer @ Arena | A raspy announcer who secretly hopes that the smaller fighter wins. | work
+w | Artistry | low | 3 | actor @ Theatre | A pushy actor who always wants the biggest part. | work
+w | Artistry | high | 1 | tattooist @ Art studio | A famous tattooist who is loud and coarse but has a very careful hand. | work
+w | Artistry | high | 2 | singer @ Tavern | A famous singer with a raspy voice who shouts at noisy guests. | work
+w | Artistry | high | 3 | court jester @ Castle | A great jester who now makes fun of the mighty instead of the weak. | work

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | drill sergeant @ Fighting school | A loud man who shouts at recruits all day and enjoys it. | angry
+m | Melee | low | 2 | weaponsmith @ Workshop | A hot-tempered man who works his anger out on the steel. | work
+m | Melee | low | 3 | wrestling coach @ Fighting school | A fiery coach who gets more worked up than his wrestlers. | angry
+m | Melee | high | 1 | drill sergeant @ Fighting school | A famous sergeant whose soldiers fear his temper and know it passes quickly. | talk
+m | Melee | high | 2 | arena champion @ Arena | A hot-tempered champion who fights best when he is angry. | attack
+m | Melee | high | 3 | weaponsmith @ Workshop | A master smith who is proud of his blades and hates hearing them criticised. | work
+m | Ranged | low | 1 | monster hunter @ Village | An excitable man who keeps a small village safe and likes being needed. | walk
+m | Ranged | low | 2 | gunsmith @ Workshop | A man with a short fuse who is surprisingly careful with guns. | work
+m | Ranged | low | 3 | hunter @ Cabin in the woods | A loud man who has to learn to be quiet to hunt. | walk
+m | Ranged | high | 1 | arena champion @ Arena | A great marksman who wants to silence everyone who ever laughed at him. | celebrate
+m | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who argues with his customers and still does his best for them. | angry
+m | Ranged | high | 3 | monster hunter @ Open road | A hot-tempered hunter who travels from place to place and takes on the worst monsters. | attack
+m | Magic | low | 1 | furnace mage @ Workshop | A fiery man who is happy keeping a furnace hot. | work
+m | Magic | low | 2 | curse breaker @ Town house | A man who gets truly angry at curses on behalf of his customers. | angry
+m | Magic | low | 3 | flying carpet weaver @ Caravan | An impatient man who finds weaving slow but loves flying the carpets. | leisure
+m | Magic | high | 1 | furnace mage @ Workshop | A hot-tempered mage who runs the hottest furnace in the world. | work
+m | Magic | high | 2 | archmage @ Wizard’s tower | A powerful archmage who blows up at his colleagues and forgets it at once. | angry
+m | Magic | high | 3 | stage magician @ Circus | A star magician who loves applause and cannot stand people heckling him. | work
+m | Spirit | low | 1 | exorcist @ Graveyard | A loud man who drives ghosts away by shouting at them. | angry
+m | Spirit | low | 2 | bell ringer @ Temple | A loud man who is glad to have a job where noise is wanted. | work
+m | Spirit | low | 3 | druid @ Sacred grove | A hot-tempered man who finds that the forest calms him down. | rest
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who is too angry to be afraid of any ghost. | attack
+m | Spirit | high | 2 | shaman @ Nomad camp | A great shaman with a bad temper whose people trust him completely. | talk
+m | Spirit | high | 3 | curse breaker @ Graveyard | A master curse breaker who takes every old curse as a personal insult. | work
+m | Leadership | low | 1 | dock foreman @ Harbour | A loud foreman who is easily heard over all the noise of the harbour. | work
+m | Leadership | low | 2 | mine foreman @ Mining town | A foreman who shouts at his miners and has a drink with them afterwards. | talk
+m | Leadership | low | 3 | drill sergeant @ Fighting school | A sergeant who loses his temper often but never holds anything against a recruit. | idle
+m | Leadership | high | 1 | mine foreman @ Mining town | The head of a huge mine who gets angry when people are careless about safety. | angry
+m | Leadership | high | 2 | arena trainer @ Arena | A famous trainer who gets as excited about each fight as his fighters. | celebrate
+m | Leadership | high | 3 | feast master @ Castle | An excitable man who shouts all through the preparations and then enjoys the feast. | work
+m | Negotiation | low | 1 | market trader @ Market | A loud trader who loves haggling and takes low offers badly. | angry
+m | Negotiation | low | 2 | auctioneer @ Market | A man with a big voice who has fun running small auctions. | work
+m | Negotiation | low | 3 | lawyer @ Town hall | A hot-tempered lawyer who gets angrier about injustice than his clients do. | angry
+m | Negotiation | high | 1 | auctioneer @ Market | A famous auctioneer whose excitement makes everybody bid more. | celebrate
+m | Negotiation | high | 2 | harbour master @ Harbour | A busy harbour master who quarrels with captains and makes peace the same day. | talk
+m | Negotiation | high | 3 | mine owner @ Mining town | A rich man with a short fuse who still wants to be taken seriously. | idle
+m | Intimidation | low | 1 | drill sergeant @ Fighting school | A sergeant who thinks he speaks normally while his recruits tremble. | talk
+m | Intimidation | low | 2 | mine foreman @ Mining town | A bad-tempered foreman whose miners have got used to the shouting. | angry
+m | Intimidation | low | 3 | bouncer @ Tavern | A bouncer who has to learn not to answer every insult. | idle
+m | Intimidation | high | 1 | drill sergeant @ Castle | The king’s own sergeant, whose voice makes even proud knights obey. | work
+m | Intimidation | high | 2 | pirate @ Ship | A feared pirate who is known on every sea for his temper. | attack
+m | Intimidation | high | 3 | mine foreman @ Mining town | A feared foreman who is sorry when people go quiet around him. | idle
+m | Roguery | low | 1 | pirate @ Ship | A hot-headed pirate who fits in well with a loud crew. | celebrate
+m | Roguery | low | 2 | masked avenger @ Town house | A man who cannot stand bullies and goes after them in a mask. | attack
+m | Roguery | low | 3 | rat catcher @ Harbour | An impatient man who takes it personally when a rat gets away. | angry
+m | Roguery | high | 1 | pirate @ Ship | A famous pirate who robs the rich people who once looked down on him. | attack
+m | Roguery | high | 2 | masked avenger @ Town house | A famous avenger who finds it hard to keep his temper and his secret. | walk
+m | Roguery | high | 3 | gem hunter @ Mining town | A top gem hunter who swears at the rock and always finds something. | work
+m | Lore | low | 1 | lawyer @ Town hall | A small-town lawyer who knows the law well and argues it loudly. | talk
+m | Lore | low | 2 | treasure hunter @ Old ruins | An impatient man who gets angry at old riddles but keeps solving them. | angry
+m | Lore | low | 3 | postmaster @ Post station | A hot-tempered postmaster who cannot bear it when the post is late. | angry
+m | Lore | high | 1 | lawyer @ Town hall | A brilliant lawyer who is only calm when he is reading. | leisure
+m | Lore | high | 2 | explorer @ Ship | A famous explorer who set out because people said he could not do it. | celebrate
+m | Lore | high | 3 | archaeologist @ Old ruins | A leading archaeologist who gets furious when anyone doubts his findings. | angry
+m | Doctor | low | 1 | ship’s doctor @ Ship | A doctor who scolds the sailors for getting hurt and treats them well. | work
+m | Doctor | low | 2 | bath keeper @ Hot spring | A hot-tempered man who finds that warm water does him good. | rest
+m | Doctor | low | 3 | doctor @ House of healing | A doctor who gets angry because he worries about his patients. | angry
+m | Doctor | high | 1 | surgeon @ House of healing | A great surgeon who shouts before and after operations but never during them. | work
+m | Doctor | high | 2 | mountain rescuer @ Mountain hut | A brave rescuer who saves careless climbers and then tells them off. | angry
+m | Doctor | high | 3 | masseur @ Hot spring | A famous masseur with a bad temper and very good hands. | work
+m | Alchemy | low | 1 | firework maker @ Laboratory | An explosive man who loves making things that go bang. | celebrate
+m | Alchemy | low | 2 | brewer @ Tavern | A loud brewer who is sensitive about his beer. | angry
+m | Alchemy | low | 3 | candle maker @ Workshop | An excitable man who has found quiet work that is good for him. | work
+m | Alchemy | high | 1 | firework maker @ Laboratory | A famous firework maker who is proudest when the whole city cheers. | celebrate
+m | Alchemy | high | 2 | brewer @ Tavern | A master brewer who likes sharing a beer with people after a quarrel. | leisure
+m | Alchemy | high | 3 | potion maker @ Laboratory | A great potion maker who loses his temper when a potion fails, then starts again. | work
+m | Athletics | low | 1 | dock worker @ Harbour | A strong man who likes hard work because it uses up his anger. | work
+m | Athletics | low | 2 | charcoal burner @ Cabin in the woods | A hot-tempered man who lives alone and misses having people to shout at. | idle
+m | Athletics | low | 3 | woodcutter @ Cabin in the woods | A man who chops wood when he is angry and is never short of wood. | work
+m | Athletics | high | 1 | wrestling champion @ Arena | A champion wrestler who gets angry in the ring and is friendly afterwards. | celebrate
+m | Athletics | high | 2 | mountain rescuer @ Mountain hut | An impatient man who is always the first one out when somebody needs help. | walk
+m | Athletics | high | 3 | surfer @ Fishing village | A star surfer who shouts at the sea when he falls and goes straight back. | work
+m | Survival | low | 1 | hunter @ Cabin in the woods | A man with a short fuse who is learning patience from hunting. | idle
+m | Survival | low | 2 | fisher @ Fishing village | An impatient fisherman who gets angry when the fish do not bite. | angry
+m | Survival | low | 3 | gem hunter @ Mining town | An excitable man who is overjoyed at every small gem he finds. | celebrate
+m | Survival | high | 1 | monster hunter @ Village | A famous hunter who came to live in a village that puts up with his shouting. | talk
+m | Survival | high | 2 | dragon keeper @ Beast yard | A fiery man who understands dragons because they are as hot-tempered as he is. | work
+m | Survival | high | 3 | gem hunter @ Mining town | A renowned gem hunter who is too stubborn and angry to ever give up. | walk
+m | Nature | low | 1 | farmer @ Farm | A hot-tempered farmer who shouts at the weather and loves his land. | angry
+m | Nature | low | 2 | miller @ Farm | A loud miller who has to shout over the mill anyway. | talk
+m | Nature | low | 3 | coconut picker @ Fishing village | A short-tempered man who has an easy life by the sea and enjoys it. | leisure
+m | Nature | high | 1 | falconer @ Beast yard | A great falconer who stays calm only for his birds. | work
+m | Nature | high | 2 | royal huntsman @ Cabin in the woods | The king’s huntsman, who struggles to stay polite with noble guests. | idle
+m | Nature | high | 3 | gardener @ Manor | A celebrated gardener who gets furious when people step on his flowers. | angry
+m | Animal Handling | low | 1 | farrier @ Post station | A loud man who speaks softly only when he is with horses. | work
+m | Animal Handling | low | 2 | camel driver @ Caravan | A hot-tempered man who quarrels with his stubborn camels every day. | angry
+m | Animal Handling | low | 3 | pig breeder @ Farm | A man who likes pigs because they never laugh at him. | leisure
+m | Animal Handling | high | 1 | beast tamer @ Beast yard | A famous tamer who can shout louder than his beasts can roar. | work
+m | Animal Handling | high | 2 | dragon keeper @ Beast yard | A leading dragon keeper who has a soft heart for his bad-tempered dragons. | idle
+m | Animal Handling | high | 3 | racehorse trainer @ Ranch | A top trainer who gets far too excited at every race. | celebrate
+m | Cooking | low | 1 | noodle cook @ Market | A cook who shouts at his customers and gives them big portions. | work
+m | Cooking | low | 2 | ship’s cook @ Ship | A ship’s cook who gets angry when sailors complain about the food. | angry
+m | Cooking | low | 3 | butcher @ Market | A loud butcher who is on good terms with the whole market. | talk
+m | Cooking | high | 1 | palace cook @ Castle | A great palace cook whose kitchen is ruled by shouting. | angry
+m | Cooking | high | 2 | baker @ Bakery | A famous baker who loves bread and gets upset if any is wasted. | work
+m | Cooking | high | 3 | ship’s cook @ Ship | The best cook at sea, who is happy when the whole crew eats well. | rest
+m | Mining | low | 1 | quarry worker @ Mining town | An angry man who feels better after a day of breaking stones. | rest
+m | Mining | low | 2 | miner @ Mining town | A hot-tempered miner who has made good friends among the other miners. | talk
+m | Mining | low | 3 | gold digger @ Mining town | An impatient man who curses his luck every day and keeps on digging. | work
+m | Mining | high | 1 | tunnel builder @ Mining town | A great tunnel builder who sees every hard mountain as a challenge to him. | work
+m | Mining | high | 2 | mine foreman @ Mining town | A top foreman who shouts at his miners and stands up for them. | talk
+m | Mining | high | 3 | gem hunter @ Mining town | A famous gem hunter who has to be patient with delicate stones. | leisure
+m | Smithing | low | 1 | furnace mage @ Workshop | A hot-tempered man who feels at home beside a roaring fire. | rest
+m | Smithing | low | 2 | blacksmith @ Workshop | A blacksmith who hammers hard when he is angry and is soon cheerful again. | work
+m | Smithing | low | 3 | nail and horseshoe maker @ Village | A man who makes simple things and gets angry if people call them simple. | angry
+m | Smithing | high | 1 | furnace mage @ Workshop | A master of fire who controls his furnace much better than his temper. | angry
+m | Smithing | high | 2 | blacksmith @ Workshop | A world-famous blacksmith who is a hard boss but a fair one. | talk
+m | Smithing | high | 3 | gunsmith @ Workshop | A great gunsmith who forgets to be angry when he is working. | work
+m | Crafting | low | 1 | kettle maker @ Workshop | A man who boils over quickly and makes good, honest kettles. | work
+m | Crafting | low | 2 | glassblower @ Workshop | A hot-tempered man who has to stay calm because glass breaks easily. | work
+m | Crafting | low | 3 | stonemason @ Workshop | A man who likes stone because it can take rough treatment. | rest
+m | Crafting | high | 1 | stonemason @ Workshop | A master stonemason who wants people to respect him for his work. | idle
+m | Crafting | high | 2 | tunnel builder @ Mining town | A famous builder who argues loudly over every plan and gets it built. | angry
+m | Crafting | high | 3 | inventor @ Laboratory | A brilliant inventor who gets furious at his machines when they do not work. | angry
+m | Tailoring | low | 1 | shoemaker @ Workshop | A touchy shoemaker who does good work and wants no remarks about it. | work
+m | Tailoring | low | 2 | flag and sail maker @ Harbour | A loud man who enjoys working among the loud people of the harbour. | talk
+m | Tailoring | low | 3 | clothes mender @ Market | An impatient man who swears at his needle but mends everything neatly. | angry
+m | Tailoring | high | 1 | flag and sail maker @ Harbour | A master sailmaker who is proud to see his sails on the best ships. | idle
+m | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who gets angry when anyone laughs at his hats. | angry
+m | Tailoring | high | 3 | tailor @ Workshop | A top tailor who never makes remarks about a customer’s body. | work
+m | Artistry | low | 1 | arena announcer @ Arena | An excitable man who is paid to shout and loves it. | work
+m | Artistry | low | 2 | musician @ Tavern | A tavern musician who gets angry when people talk while he plays. | angry
+m | Artistry | low | 3 | actor @ Theatre | An actor who is very good at playing angry men. | work
+m | Artistry | high | 1 | sculptor @ Art studio | A great sculptor who puts all his strong feelings into the stone. | work
+m | Artistry | high | 2 | opera singer @ Theatre | A famous singer whose huge voice has finally found the right place. | work
+m | Artistry | high | 3 | cake maker @ Bakery | A hot-tempered man who makes the finest and most delicate cakes. | work
+w | Melee | low | 1 | drill sergeant @ Fighting school | A loud woman who likes turning beginners into fighters. | work
+w | Melee | low | 2 | weaponsmith @ Workshop | A hot-tempered woman who makes solid weapons and enjoys the hammering. | work
+w | Melee | low | 3 | pirate @ Ship | A fiery woman who found a crew that shouts as much as she does. | talk
+w | Melee | high | 1 | arena champion @ Arena | A champion who gets furious at every insult and wins because of it. | attack
+w | Melee | high | 2 | pirate @ Ship | A feared pirate who is first over the side in every fight. | attack
+w | Melee | high | 3 | drill sergeant @ Fighting school | A famous sergeant who yells at her students and is very proud of them. | celebrate
+w | Ranged | low | 1 | gunsmith @ Workshop | A woman who loves loud guns and repairs them well. | work
+w | Ranged | low | 2 | monster hunter @ Open road | A hot-tempered woman who feels free on the road, hunting monsters. | walk
+w | Ranged | low | 3 | caravan guard @ Caravan | A guard who gets bored and cross when nothing happens on the road. | angry
+w | Ranged | high | 1 | arena champion @ Arena | A star of the arena who lives for the cheers of the crowd. | celebrate
+w | Ranged | high | 2 | gunsmith @ Workshop | A master gunsmith who is tired of being told that she is loud. | angry
+w | Ranged | high | 3 | shooting champion @ Arena | A hot-tempered champion who becomes completely calm when she takes aim. | attack
+w | Magic | low | 1 | furnace mage @ Workshop | A fiery woman whose fire burns higher when she is annoyed. | angry
+w | Magic | low | 2 | witch @ Swamp hut | A witch who shouts at her visitors and then helps them. | talk
+w | Magic | low | 3 | stage magician @ Circus | A magician who loses her temper when a trick fails, and the show goes on. | angry
+w | Magic | high | 1 | furnace mage @ Workshop | A great furnace mage who loves the heat and the hard work. | work
+w | Magic | high | 2 | witch @ Swamp hut | A powerful witch people are afraid to annoy, though she forgives them quickly. | idle
+w | Magic | high | 3 | wizard @ Wizard’s tower | A great wizard who likes her tower because nobody there upsets her. | leisure
+w | Spirit | low | 1 | exorcist @ Graveyard | A woman who has no patience with ghosts and tells them to leave. | angry
+w | Spirit | low | 2 | monk @ Temple | A hot-tempered woman who is trying to find peace in a quiet temple. | rest
+w | Spirit | low | 3 | shaman @ Nomad camp | A loud shaman who feels everything strongly and cares for her people. | work
+w | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist whose anger frightens even the strongest ghosts. | attack
+w | Spirit | high | 2 | high priest @ Temple | A high priest who preaches forgiveness and really does forgive quickly. | talk
+w | Spirit | high | 3 | druid @ Sacred grove | A great druid who gets furious at anyone who harms the forest. | angry
+w | Leadership | low | 1 | dock foreman @ Harbour | A forewoman with a short fuse who gets the ships unloaded on time. | angry
+w | Leadership | low | 2 | drill sergeant @ Fighting school | A sergeant who explodes over small mistakes and praises just as loudly. | talk
+w | Leadership | low | 3 | ringmaster @ Circus | An excitable woman who enjoys leading a small, noisy circus. | work
+w | Leadership | high | 1 | drill sergeant @ Castle | The castle’s top sergeant, who expects a lot and shouts until she gets it. | work
+w | Leadership | high | 2 | harbour master @ Harbour | A fiery woman who keeps a great harbour in good order. | walk
+w | Leadership | high | 3 | arena trainer @ Arena | A great trainer who teaches her fighters to use their anger well. | talk
+w | Negotiation | low | 1 | market trader @ Market | A loud trader who argues with customers and likes them all the same. | talk
+w | Negotiation | low | 2 | barkeep @ Tavern | A hot-tempered barkeep who throws people out and welcomes them back the next day. | angry
+w | Negotiation | low | 3 | auctioneer @ Market | An auctioneer who gets cross when people bid too little. | angry
+w | Negotiation | high | 1 | harbour master @ Harbour | A respected harbour master who never lets a captain talk down to her. | angry
+w | Negotiation | high | 2 | shipowner @ Harbour | A rich shipowner who has a bad temper but always deals honestly. | idle
+w | Negotiation | high | 3 | auctioneer @ Market | A star auctioneer with a full voice who loves a big sale. | work
+w | Intimidation | low | 1 | drill sergeant @ Fighting school | A sergeant who wonders why her recruits are so nervous around her. | idle
+w | Intimidation | low | 2 | pirate @ Ship | A pirate who shouts so fiercely that most ships give up without a fight. | angry
+w | Intimidation | low | 3 | arena announcer @ Arena | A loud woman who gets the crowd as excited as she is. | work
+w | Intimidation | high | 1 | drill sergeant @ Fighting school | A legendary sergeant whose shouting makes tough soldiers stand up straight. | angry
+w | Intimidation | high | 2 | bandit chief @ Bandit hideout | A feared bandit chief who shouts at her bandits and looks after them. | talk
+w | Intimidation | high | 3 | pirate @ Ship | A pirate famous for her rage, who is good company the rest of the time. | leisure
+w | Roguery | low | 1 | pirate @ Ship | A pirate who is bad at sneaking and would rather fight openly. | attack
+w | Roguery | low | 2 | gem hunter @ Mining town | An impatient woman who likes the excitement of looking for gems. | work
+w | Roguery | low | 3 | gambler @ Tavern | A gambler who hates losing and is ready to play again a minute later. | angry
+w | Roguery | high | 1 | pirate @ Ship | A famous pirate who loves the sea, the noise and the danger. | celebrate
+w | Roguery | high | 2 | masked avenger @ Town house | A masked avenger who puts her anger to use for people who are treated badly. | attack
+w | Roguery | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who gets angry at traps and never at her partners. | walk
+w | Lore | low | 1 | lawyer @ Town hall | A lawyer who often gets told to lower her voice in court. | talk
+w | Lore | low | 2 | treasure hunter @ Open road | A hot-tempered woman who gets lost, blames the map and enjoys the journey. | walk
+w | Lore | low | 3 | archaeologist @ Old ruins | An impatient woman who has to dig slowly and carefully. | work
+w | Lore | high | 1 | lawyer @ Town hall | A famous lawyer who fights hard for people who have been insulted or cheated. | angry
+w | Lore | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who wants to prove wrong everybody who laughed at her. | celebrate
+w | Lore | high | 3 | novelist @ Town house | A famous novelist who cannot bear bad reviews. | angry
+w | Doctor | low | 1 | ship’s doctor @ Ship | A loud doctor whose sailors do what she says at once. | work
+w | Doctor | low | 2 | masseur @ Hot spring | A tense, hot-tempered woman who is good at helping others relax. | work
+w | Doctor | low | 3 | animal doctor @ Farm | A doctor who is gentle with animals and shouts at careless owners. | angry
+w | Doctor | high | 1 | mountain rescuer @ Mountain hut | A great rescuer whose strong voice carries across the whole mountain. | talk
+w | Doctor | high | 2 | doctor @ House of healing | A leading doctor who gets angry at illness and never gives up on anyone. | work
+w | Doctor | high | 3 | masseur @ Hot spring | A famous masseur who has become a little calmer at the hot spring. | rest
+w | Alchemy | low | 1 | firework maker @ Laboratory | A woman with a short fuse who is happy making fireworks. | work
+w | Alchemy | low | 2 | brewer @ Tavern | A brewer who enjoys her lively tavern and is often the loudest one there. | leisure
+w | Alchemy | low | 3 | moonshiner @ Cabin in the woods | A hot-tempered woman who makes strong drink and chases off nosy people. | angry
+w | Alchemy | high | 1 | firework maker @ Laboratory | A great firework maker who puts her whole temper into her shows. | celebrate
+w | Alchemy | high | 2 | witch @ Swamp hut | A famous witch who gets cross when people disturb her brewing. | work
+w | Alchemy | high | 3 | potion maker @ Laboratory | A top potion maker who cannot find a potion for her own temper. | idle
+w | Athletics | low | 1 | dock worker @ Harbour | A strong woman who gets angry when anyone offers to carry things for her. | angry
+w | Athletics | low | 2 | woodcutter @ Cabin in the woods | A hot-tempered woman who likes the forest, where she can shout in peace. | walk
+w | Athletics | low | 3 | wrestling coach @ Fighting school | A coach who shouts at her wrestlers because she believes in them. | talk
+w | Athletics | high | 1 | wrestling champion @ Arena | A champion wrestler who cannot refuse a challenge from anyone. | attack
+w | Athletics | high | 2 | acrobat @ Circus | A star acrobat who gets angry at herself for the smallest mistake. | work
+w | Athletics | high | 3 | surfer @ Fishing village | A famous surfer who is happiest when the waves are wild. | celebrate
+w | Survival | low | 1 | monster hunter @ Open road | A hunter who charges at monsters when they make her angry. | attack
+w | Survival | low | 2 | rat catcher @ Harbour | A woman who hates being laughed at for her job but does it well. | angry
+w | Survival | low | 3 | gem hunter @ Mining town | A hot-tempered woman who finds enough gems to live well and is content. | rest
+w | Survival | high | 1 | ship’s captain @ Ship | A great captain who shouts at storms and brings everyone home safely. | talk
+w | Survival | high | 2 | monster hunter @ Open road | A famous hunter who needs the hard fights to feel calm afterwards. | rest
+w | Survival | high | 3 | dragon keeper @ Beast yard | A dragon keeper who gets on better with dragons than with people. | leisure
+w | Nature | low | 1 | farmer @ Farm | A loud farmer who quarrels with her neighbours and always helps them. | walk
+w | Nature | low | 2 | date grower @ Nomad camp | A hot-tempered woman who has found a quiet life among patient people. | work
+w | Nature | low | 3 | fruit grower @ Farm | A fruit grower who gets furious at the birds that eat her fruit. | angry
+w | Nature | high | 1 | falconer @ Beast yard | A top falconer who learned to control her voice so her birds would trust her. | idle
+w | Nature | high | 2 | royal huntsman @ Cabin in the woods | A royal huntsman who gets angry when nobles scare the deer away. | angry
+w | Nature | high | 3 | winemaker @ Terraced hill | A great winemaker who is impatient but knows that good wine takes time. | work
+w | Animal Handling | low | 1 | coach driver @ Post station | A coach driver who shouts at everyone who blocks the road. | angry
+w | Animal Handling | low | 2 | farrier @ Ranch | A hot-tempered woman who is always patient with nervous horses. | work
+w | Animal Handling | low | 3 | goose keeper @ Farm | A woman whose geese are as loud and bad-tempered as she is. | angry
+w | Animal Handling | high | 1 | dragon keeper @ Beast yard | A great dragon keeper who is not afraid to scold a dragon. | angry
+w | Animal Handling | high | 2 | racehorse trainer @ Ranch | A top trainer who hates losing races but never blames the horse. | walk
+w | Animal Handling | high | 3 | beast tamer @ Circus | A star tamer who loves her beasts and the noise of the circus. | work
+w | Cooking | low | 1 | ship’s cook @ Ship | A cook who shouts at sailors for stealing food and feeds them anyway. | angry
+w | Cooking | low | 2 | noodle cook @ Market | A hot-tempered cook who likes the rush and noise of the market. | work
+w | Cooking | low | 3 | baker @ Bakery | A loud woman who loves fresh bread and bakes it every morning. | work
+w | Cooking | high | 1 | palace cook @ Castle | A famous palace cook who takes every plate sent back as an insult. | angry
+w | Cooking | high | 2 | ship’s cook @ Ship | A great ship’s cook whom the crew love in spite of her temper. | talk
+w | Cooking | high | 3 | baker @ Bakery | A famous baker who works off her anger by kneading dough. | work
+w | Mining | low | 1 | quarry worker @ Mining town | A strong woman who likes hitting rocks and sleeps well at night. | rest
+w | Mining | low | 2 | builder @ Village | A builder who grumbles loudly about every job and does it properly. | work
+w | Mining | low | 3 | gold digger @ Mining town | An excitable woman who keeps believing she will find gold tomorrow. | work
+w | Mining | high | 1 | tunnel builder @ Mining town | A great tunnel builder who gets angry when people say something is impossible. | angry
+w | Mining | high | 2 | stonemason @ Workshop | A master stonemason who finds that slow work with stone steadies her. | work
+w | Mining | high | 3 | gem hunter @ Mining town | A famous gem hunter who still shouts for joy at every find. | celebrate
+w | Smithing | low | 1 | blacksmith @ Village | A village blacksmith whose shouting no longer bothers any of her neighbours. | talk
+w | Smithing | low | 2 | furnace mage @ Workshop | A furnace mage who likes simple, hot work and does it well. | work
+w | Smithing | low | 3 | weaponsmith @ Workshop | A weaponsmith who gets cross when customers do not look after their blades. | angry
+w | Smithing | high | 1 | furnace mage @ Workshop | A famous furnace mage who quarrels with her helpers and could not do without them. | talk
+w | Smithing | high | 2 | weaponsmith @ Workshop | A master weaponsmith who wants her swords to be the best in the world. | work
+w | Smithing | high | 3 | bell founder @ Workshop | A loud woman who makes the biggest and loudest bells in the world. | celebrate
+w | Crafting | low | 1 | kettle maker @ Workshop | A kettle maker who gets angry over every dent and patiently hammers it out. | work
+w | Crafting | low | 2 | stonemason @ Workshop | A hot-tempered woman who is satisfied after a hard day of cutting stone. | rest
+w | Crafting | low | 3 | carpenter @ Workshop | A carpenter who yells when she hits her thumb and then carries on. | angry
+w | Crafting | high | 1 | inventor @ Laboratory | A great inventor who gets very excited about every new idea. | celebrate
+w | Crafting | high | 2 | stonemason @ Workshop | A famous stonemason who does not let anybody tell her how to work. | angry
+w | Crafting | high | 3 | carpenter @ Workshop | A master carpenter who is quiet and happy as long as she is working. | work
+w | Tailoring | low | 1 | shoemaker @ Workshop | A shoemaker who is short with her customers but makes comfortable shoes. | work
+w | Tailoring | low | 2 | clothes mender @ Market | A clothes mender who scolds people for ruining their clothes. | angry
+w | Tailoring | low | 3 | flag and sail maker @ Harbour | A hot-tempered woman who does steady work by the sea and likes it. | work
+w | Tailoring | high | 1 | costume maker @ Theatre | A great costume maker who fights with the actors before every show. | angry
+w | Tailoring | high | 2 | flag and sail maker @ Harbour | A famous sailmaker who is touchy about her work and has every right to be proud. | idle
+w | Tailoring | high | 3 | tailor @ Workshop | A famous tailor who has little patience with customers who cannot stand still. | work
+w | Artistry | low | 1 | actor @ Theatre | A loud actor who can be heard clearly in the back row. | work
+w | Artistry | low | 2 | puppeteer @ Market | A puppeteer who lets her puppets do the shouting for her. | work
+w | Artistry | low | 3 | dancer @ Theatre | A fiery dancer who shows her feelings better by dancing than by talking. | work
+w | Artistry | high | 1 | opera singer @ Theatre | A great opera singer who is as dramatic at home as on the stage. | angry
+w | Artistry | high | 2 | cake maker @ Bakery | A famous cake maker who gets furious if anybody touches a cake too early. | angry
+w | Artistry | high | 3 | actor @ Theatre | A celebrated actor who hates being laughed at and is loved in serious roles. | work

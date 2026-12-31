@@ -39,7 +39,7 @@ The first round of the same events, written before the rules below, is kept unde
 
 **Two kinds of writer.**
 - **Offline writers** (Opus at medium effort, through the subscription) write the game's content once: events, pools, bios. Their brief may be long; it is read by a strong model and run a few hundred times.
-- **Runtime calls** (cheap models, every week of every game) must be SIMPLE (D-0278; the designer: "in general prompts should be SIMPLE. if you over put things in prompt for CHEAP AI MODELS you are doing it wrong.", "cheap ai models need clear concise instruction. long complex bad"). Short, plain, few fields, few examples. Adding a rule, field, list or example means merging or cutting another first; when output misses, look first for what to remove, or for one short dealt input. Give the word count with every change. One call per artifact: re-rolls, rewrite passes and AI-checks-AI gates measured net-negative at runtime (judges belong offline).
+- **Runtime calls** (cheap models, every week of every game) must be SIMPLE (D-0278; the designer: "in general prompts should be SIMPLE. if you over put things in prompt for CHEAP AI MODELS you are doing it wrong.", "cheap ai models need clear concise instruction. long complex bad"). Short, plain, few fields, few examples. Adding a rule, field, list or example means merging or cutting another first; when output misses, look first for what to remove, or for one short dealt input. Give the word count with every change. **One call writes all that belongs together** (a quest's whole talk, all comments of a week; never one call a speaker), and unrelated text gets its own (points 765, 1889, 4218). One call per artifact: re-rolls, rewrite passes and AI-checks-AI gates measured net-negative at runtime (judges belong offline).
 
 **The parts of a brief, in order.**
 1. **What it is for,** in a line: who reads the text and where.
@@ -55,6 +55,8 @@ The first round of the same events, written before the rules below, is kept unde
 **Every writer gets every rule it needs.** A brief cut short to reuse it for another family dropped all the writing rules for the faction, Prestige and opening events (point 1735). When one brief feeds several writers, check that each rendered prompt still holds the rules.
 
 **Fix the class, not the instance** (AGENTS.md). A failed story is a symptom; find the line of the brief (or of a core document) that invited it. Over-specified pictures came from a splash rule ("two or three props that say whose place it is") applied to event pictures (point 1734).
+
+**A big run** goes by the [big-write skill](../../.claude/skills/big-write/SKILL.md): when to cache, bare answers, one writer who writes a lot (D-1103 point 4224).
 
 ### Checking it
 

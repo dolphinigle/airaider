@@ -1,0 +1,252 @@
+m | Melee | low | 1 | monster hunter @ Village | A worried man who hunts monsters, but only on days that feel lucky. | idle
+m | Melee | low | 2 | night watchman @ Town house | A superstitious man who guards a house at night and is uneasy in the dark. | walk
+m | Melee | low | 3 | weaponsmith @ Workshop | A caring man who makes plain weapons and wants them to keep people safe. | idle
+m | Melee | high | 1 | monster hunter @ Village | A famous monster hunter who thinks he owes it all to luck. | attack
+m | Melee | high | 2 | pirate @ Ship | A feared pirate who is happy among sailors as superstitious as he is. | talk
+m | Melee | high | 3 | weaponsmith @ Workshop | A great weaponsmith who worries about everyone who carries his swords. | idle
+m | Ranged | low | 1 | forest warden @ Sacred grove | A superstitious man who looks after a sacred wood and treats it with respect. | walk
+m | Ranged | low | 2 | beacon keeper @ Harbour | A worried man who is glad that his warnings are finally useful. | idle
+m | Ranged | low | 3 | monster hunter @ Village | A careful man who protects his village from monsters and worries about everyone in it. | attack
+m | Ranged | high | 1 | bowyer @ Cabin in the woods | A superstitious man who makes the finest bows and lives quietly among the trees. | rest
+m | Ranged | high | 2 | monster hunter @ Village | A master hunter who notices every sign and is hardly ever surprised by a monster. | attack
+m | Ranged | high | 3 | falconer @ Castle | A famous falconer who loves his birds and believes they bring messages. | talk
+m | Magic | low | 1 | fortune teller @ Market | A superstitious man who is happy that people now ask him about the signs. | talk
+m | Magic | low | 2 | curse breaker @ Town house | A kind man who removes small curses and calms frightened people. | work
+m | Magic | low | 3 | village wizard @ Village | A well-meaning man who protects his village with small spells. | work
+m | Magic | high | 1 | curse breaker @ Town house | A famous curse breaker who is still afraid of every curse. | work
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A great star watcher who reads warnings in the sky and sleeps badly. | rest
+m | Magic | high | 3 | enchanter @ Workshop | A master enchanter who makes lucky charms that really work. | work
+m | Spirit | low | 1 | curse breaker @ Town house | A superstitious man who finds curses everywhere, even where there are none. | talk
+m | Spirit | low | 2 | fortune teller @ Market | A worried fortune teller who finds it hard to give people bad news. | idle
+m | Spirit | low | 3 | shaman @ Sacred grove | A soft-spoken man who asks the spirits to be kind to his people. | work
+m | Spirit | high | 1 | curse breaker @ Town house | A respected curse breaker who takes every frightened person seriously. | talk
+m | Spirit | high | 2 | shaman @ Sacred grove | A great shaman who is at peace because he finally understands the signs. | idle
+m | Spirit | high | 3 | exorcist @ Graveyard | A renowned exorcist who fears ghosts but goes to help anyway. | work
+m | Leadership | low | 1 | mine foreman @ Mining town | A careful foreman who sends everyone home when the signs are bad. | talk
+m | Leadership | low | 2 | village elder @ Village | A village elder who likes keeping up the old customs. | talk
+m | Leadership | low | 3 | harbour master @ Harbour | A worried man who does not like letting ships leave on unlucky days. | idle
+m | Leadership | high | 1 | mine foreman @ Mining town | A famous foreman who cares most that all his miners come home. | work
+m | Leadership | high | 2 | ship’s captain @ Ship | A great captain whose crew trusts his feeling for bad luck. | work
+m | Leadership | high | 3 | village elder @ Village | A wise elder whom people from far away ask about signs. | talk
+m | Negotiation | low | 1 | shopkeeper @ Shop | A friendly shopkeeper who sells charms because he wants people to be safe. | work
+m | Negotiation | low | 2 | harbour master @ Harbour | A well-meaning harbour master who gets along well with superstitious sailors. | talk
+m | Negotiation | low | 3 | innkeeper @ Tavern | A caring innkeeper who has too many rules against bad luck. | talk
+m | Negotiation | high | 1 | antique dealer @ Shop | A leading antique dealer who refuses to sell anything he thinks is cursed. | idle
+m | Negotiation | high | 2 | matchmaker @ Town house | A famous matchmaker who trusts the signs when he brings couples together. | work
+m | Negotiation | high | 3 | shipowner @ Harbour | A rich shipowner who worries until each of his ships is back. | walk
+m | Intimidation | low | 1 | gatekeeper @ Castle | A strict gatekeeper who turns away people who give him a bad feeling. | angry
+m | Intimidation | low | 2 | night watch sergeant @ Town hall | A nervous sergeant who scolds his watchmen because he fears for them. | angry
+m | Intimidation | low | 3 | pirate @ Ship | A pirate who gets cross when others on board invite bad luck. | angry
+m | Intimidation | high | 1 | ship’s captain @ Ship | A feared captain who allows nothing unlucky on his ship. | work
+m | Intimidation | high | 2 | mine foreman @ Mining town | A dreaded foreman who is strict because he is afraid of accidents. | angry
+m | Intimidation | high | 3 | cult leader @ Old ruins | A man whose warnings are finally believed, by a very large following. | work
+m | Roguery | low | 1 | fortune teller @ Cave home | A fortune teller who tricks people a little but believes in the signs himself. | talk
+m | Roguery | low | 2 | relic dealer @ Shop | A dealer in doubtful relics who is afraid that some of them are real. | idle
+m | Roguery | low | 3 | gambler @ Tavern | A small gambler who trusts his charms more than his cards. | leisure
+m | Roguery | high | 1 | gem hunter @ Mining town | A famous gem hunter who follows the signs and often finds something. | walk
+m | Roguery | high | 2 | gambler @ Tavern | A master gambler who is sure that he wins only through luck. | celebrate
+m | Roguery | high | 3 | stage magician @ Circus | A celebrated magician who loves the show but worries before every one. | work
+m | Lore | low | 1 | relic dealer @ Shop | A superstitious man who knows what each old charm is good for. | talk
+m | Lore | low | 2 | storyteller @ Nomad camp | A storyteller who tells old tales so that people will heed their warnings. | talk
+m | Lore | low | 3 | map maker @ Harbour | A careful map maker who marks every unlucky place for travellers. | work
+m | Lore | high | 1 | star watcher @ Wizard’s tower | A renowned star watcher who is happy to study signs all night. | work
+m | Lore | high | 2 | antique dealer @ Shop | A great expert on antiques who respects the past owners of old things. | idle
+m | Lore | high | 3 | monster scholar @ Library | A leading monster scholar who feels safer now that he understands them. | work
+m | Doctor | low | 1 | herbalist @ Swamp hut | A kind herbalist who gives people herbs for illness and for bad luck. | work
+m | Doctor | low | 2 | village healer @ Village | A village healer who worries more than his patients do. | walk
+m | Doctor | low | 3 | ship’s doctor @ Ship | A ship’s doctor who looks after both the health and the luck of the crew. | work
+m | Doctor | high | 1 | herbalist @ Swamp hut | A famous herbalist who is surprised at how well his small remedies work. | work
+m | Doctor | high | 2 | village healer @ Village | A great healer who notices the first small signs of an illness. | work
+m | Doctor | high | 3 | mountain rescuer @ Mountain hut | A renowned rescuer who sees danger coming and always goes out to help. | walk
+m | Alchemy | low | 1 | candle maker @ Temple | A superstitious man who likes making candles that protect people. | work
+m | Alchemy | low | 2 | herbalist @ Swamp hut | A worried man who mixes simple herbs and lives a quiet life. | leisure
+m | Alchemy | low | 3 | potion maker @ Swamp hut | A careful potion maker who never brews on an unlucky day. | rest
+m | Alchemy | high | 1 | witch @ Swamp hut | A powerful witch who uses his brews to protect others from harm. | work
+m | Alchemy | high | 2 | herbalist @ Garden cottage | A master herbalist who has a remedy for almost everything except his own worries. | work
+m | Alchemy | high | 3 | brewer @ Temple | A famous brewer who gives the old customs credit for his good beer. | work
+m | Athletics | low | 1 | sailor @ Ship | A sailor who feels at home because everyone on board believes in omens. | walk
+m | Athletics | low | 2 | bell ringer @ Temple | A bell ringer who believes that his bells keep evil away. | work
+m | Athletics | low | 3 | gravekeeper @ Graveyard | A respectful gravekeeper who does everything properly so that the dead rest well. | idle
+m | Athletics | high | 1 | pearl diver @ Fishing village | A master pearl diver who only dives when the sea feels friendly. | idle
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A famous guide who turns back early, and never loses anyone. | walk
+m | Athletics | high | 3 | juggler @ Circus | A brilliant juggler who is always afraid of dropping something. | work
+m | Survival | low | 1 | fisher @ Fishing village | A fisher who stays at home whenever he has a bad feeling. | rest
+m | Survival | low | 2 | swamp guide @ Swamp hut | A worried guide who warns travellers of every danger in the swamp. | talk
+m | Survival | low | 3 | lighthouse keeper @ Harbour | A lighthouse keeper who likes watching over the ships at night. | idle
+m | Survival | high | 1 | ship’s captain @ Ship | A renowned captain who reads wind and sky better than anyone. | idle
+m | Survival | high | 2 | mountain guide @ Mountain hut | A great mountain guide whose travellers laugh at his worries but trust him. | talk
+m | Survival | high | 3 | hermit @ Cabin in the woods | A famous hermit who has found calm far away from bad luck. | rest
+m | Nature | low | 1 | herbalist @ Swamp hut | A man who gathers herbs and believes each must be picked at the right time. | walk
+m | Nature | low | 2 | druid @ Sacred grove | A gentle druid who listens to the trees and is less afraid there. | idle
+m | Nature | low | 3 | farmer @ Farm | A farmer who sows by the old signs and worries about the harvest. | work
+m | Nature | high | 1 | druid @ Sacred grove | A great druid who warns people when nature is out of balance. | talk
+m | Nature | high | 2 | herbalist @ Swamp hut | A well-known herbalist who grows rare plants that keep harm away. | work
+m | Nature | high | 3 | winemaker @ Temple | A master winemaker who is anxious every year until the grapes are in. | walk
+m | Animal Handling | low | 1 | farrier @ Post station | A farrier who is happy to give horses and riders some luck. | work
+m | Animal Handling | low | 2 | bird keeper @ Sacred grove | A bird keeper who watches his birds for signs and takes good care of them. | work
+m | Animal Handling | low | 3 | goose keeper @ Village | A goose keeper who trusts his geese to warn him of trouble. | walk
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A renowned horse breeder who fusses over his horses and keeps them from harm. | work
+m | Animal Handling | high | 2 | racehorse trainer @ Ranch | A top racehorse trainer who is a bundle of nerves before each race. | walk
+m | Animal Handling | high | 3 | animal doctor @ Farm | A great animal doctor who believes animals feel bad things coming. | work
+m | Cooking | low | 1 | ship’s cook @ Ship | A ship’s cook who feeds the crew well and worries about storms. | work
+m | Cooking | low | 2 | brewer @ Temple | A brewer who enjoys the quiet temple because he feels protected there. | rest
+m | Cooking | low | 3 | frog catcher @ Swamp hut | A man who catches frogs for food and feels a little guilty about it. | idle
+m | Cooking | high | 1 | ship’s cook @ Ship | A famous ship’s cook whom sailors think of as their good luck. | celebrate
+m | Cooking | high | 2 | innkeeper @ Tavern | An excellent cook who runs a famous inn and wants every guest to travel safely. | work
+m | Cooking | high | 3 | brewer @ Temple | A master brewer who never dares to change his recipe. | work
+m | Mining | low | 1 | miner @ Mining town | A miner who does not like going underground but looks out for the others. | work
+m | Mining | low | 2 | stonemason @ Graveyard | A stonemason who makes simple gravestones and is careful not to offend the dead. | work
+m | Mining | low | 3 | gold digger @ Mining town | A gold digger who always believes that his luck will change soon. | work
+m | Mining | high | 1 | stonemason @ Graveyard | A master stonemason who feels that his gravestones give the dead peace. | work
+m | Mining | high | 2 | gem cutter @ Shop | A celebrated gem cutter who believes that each stone brings good or bad luck. | talk
+m | Mining | high | 3 | mine foreman @ Mining town | A famous foreman who knows when a tunnel is not safe. | idle
+m | Smithing | low | 1 | nail and horseshoe maker @ Village | A smith who likes making horseshoes because they bring people luck. | work
+m | Smithing | low | 2 | enchanter @ Workshop | A modest enchanter who puts a little protection into everyday things. | work
+m | Smithing | low | 3 | farrier @ Ranch | A farrier who lives contentedly on a ranch and feels lucky among horseshoes. | rest
+m | Smithing | high | 1 | enchanter @ Workshop | A great enchanter who makes protective armour for people he worries about. | work
+m | Smithing | high | 2 | bell founder @ Workshop | A renowned bell founder who is nervous every time he casts a bell. | work
+m | Smithing | high | 3 | blacksmith @ Village | A master blacksmith who will not light the forge on a bad day. | leisure
+m | Crafting | low | 1 | candle maker @ Temple | A candle maker who feels better when there is light everywhere. | work
+m | Crafting | low | 2 | boat builder @ Fishing village | A boat builder who wants every boat to bring its people home. | work
+m | Crafting | low | 3 | coffin maker @ Workshop | A superstitious man who makes coffins and is never quite comfortable with it. | work
+m | Crafting | high | 1 | stonemason @ Graveyard | A famous stonemason who carves protective signs for the living and the dead. | work
+m | Crafting | high | 2 | tunnel builder @ Mining town | A master tunnel builder who worries so much that his tunnels never collapse. | work
+m | Crafting | high | 3 | carpenter @ Village | A great carpenter who builds houses that people feel safe in. | work
+m | Tailoring | low | 1 | net mender @ Fishing village | A net mender who sits by the sea and watches the weather for the fishers. | work
+m | Tailoring | low | 2 | flag and sail maker @ Fishing village | A sail maker who checks every seam twice because he fears for the sailors. | work
+m | Tailoring | low | 3 | shoemaker @ Village | A shoemaker who wants his shoes to carry people safely. | work
+m | Tailoring | high | 1 | flag and sail maker @ Fishing village | A famous sail maker whose sails are said to bring luck. | work
+m | Tailoring | high | 2 | weaver @ Village | A master weaver who puts old protective patterns into his cloth. | work
+m | Tailoring | high | 3 | flying carpet weaver @ Shop | A leading carpet weaver who is himself too scared to fly. | talk
+m | Artistry | low | 1 | goldsmith @ Workshop | A goldsmith who makes small lucky charms and likes giving people hope. | idle
+m | Artistry | low | 2 | storyteller @ Tavern | A storyteller who tells spooky tales and frightens himself with them. | talk
+m | Artistry | low | 3 | tattooist @ Art studio | A tattooist who mostly draws signs that protect people. | work
+m | Artistry | high | 1 | tattooist @ Art studio | A famous tattooist who refuses to draw anything that brings bad luck. | angry
+m | Artistry | high | 2 | goldsmith @ Workshop | A great goldsmith who makes wedding rings and wishes every couple luck. | talk
+m | Artistry | high | 3 | sculptor @ Art studio | A celebrated sculptor who makes guardian figures for whole cities. | work
+w | Melee | low | 1 | monster hunter @ Village | A worried woman who fights monsters because someone has to protect the village. | attack
+w | Melee | low | 2 | night watchman @ Town house | A night guard who hears every little noise and takes it seriously. | walk
+w | Melee | low | 3 | pirate @ Ship | A pirate who mothers her crew and keeps bad luck off the ship. | talk
+w | Melee | high | 1 | monster hunter @ Village | A famous monster hunter who prepares carefully because she always expects the worst. | idle
+w | Melee | high | 2 | arena trainer @ Arena | A top trainer who worries about her fighters and gives them all charms. | talk
+w | Melee | high | 3 | pirate @ Ship | A famous pirate who leaves a ship alone if the signs are bad. | attack
+w | Ranged | low | 1 | forest warden @ Sacred grove | A forest warden who keeps people from disturbing the old spirits. | angry
+w | Ranged | low | 2 | bowyer @ Cabin in the woods | A bowyer who chooses her wood carefully and never takes an unlucky tree. | walk
+w | Ranged | low | 3 | gatekeeper @ Castle | A friendly gatekeeper who gives everyone a warning on their way out. | talk
+w | Ranged | high | 1 | monster hunter @ Village | A master archer who hunts monsters but would rather keep her distance. | attack
+w | Ranged | high | 2 | bowyer @ Workshop | A renowned bowyer who blesses each bow before she lets it go. | idle
+w | Ranged | high | 3 | falconer @ Castle | A great falconer whose warnings are taken seriously at the castle. | talk
+w | Magic | low | 1 | fortune teller @ Cave home | A fortune teller who tells people of dangers and how to avoid them. | work
+w | Magic | low | 2 | witch @ Swamp hut | A kindly witch who knows a small spell for every trouble. | work
+w | Magic | low | 3 | curse breaker @ Town house | A curse breaker who is glad to help people who were laughed at. | talk
+w | Magic | high | 1 | witch @ Swamp hut | A mighty witch who finally has the power to keep bad luck away. | work
+w | Magic | high | 2 | curse breaker @ Graveyard | A great curse breaker who works among graves and never gets used to it. | work
+w | Magic | high | 3 | star watcher @ Wizard’s tower | A famous star watcher who feels responsible for warning the whole world. | work
+w | Spirit | low | 1 | fortune teller @ Market | A gentle fortune teller who enjoys comforting people more than predicting things. | talk
+w | Spirit | low | 2 | shrine keeper @ Temple | A shrine keeper who finds peace in doing the same rites every day. | work
+w | Spirit | low | 3 | curse breaker @ Town house | A curse breaker who cannot rest until a home feels safe again. | walk
+w | Spirit | high | 1 | curse breaker @ Town house | A renowned curse breaker who is proud that she was right about curses. | celebrate
+w | Spirit | high | 2 | shaman @ Sacred grove | A great shaman who carries the worries of her whole people. | work
+w | Spirit | high | 3 | druid @ Sacred grove | A revered druid who teaches others to notice the signs of nature. | talk
+w | Leadership | low | 1 | theatre owner @ Theatre | A theatre owner who enjoys working with actors because they are superstitious too. | talk
+w | Leadership | low | 2 | village elder @ Village | A caring elder who warns her village too often. | talk
+w | Leadership | low | 3 | mine foreman @ Mining town | A forewoman who watches over her miners and would rather stop work than risk them. | work
+w | Leadership | high | 1 | village elder @ Village | A respected elder whose village has been spared many disasters. | idle
+w | Leadership | high | 2 | theatre owner @ Theatre | A famous theatre owner who is terribly nervous before every first night. | walk
+w | Leadership | high | 3 | abbot @ Temple | A great abbess who prays for everyone’s protection and feels useful. | idle
+w | Negotiation | low | 1 | shopkeeper @ Shop | A shopkeeper who gives good advice with everything she sells. | work
+w | Negotiation | low | 2 | matchmaker @ Town house | A matchmaker who sometimes stops a good match because of a bad sign. | idle
+w | Negotiation | low | 3 | market trader @ Market | A market trader who sells lucky charms and truly believes in them. | work
+w | Negotiation | high | 1 | matchmaker @ Town house | A famous matchmaker who cares about her couples long after the wedding. | talk
+w | Negotiation | high | 2 | antique dealer @ Shop | A leading antique dealer who loves old things but fears a few of them. | leisure
+w | Negotiation | high | 3 | caravan trader @ Caravan | A rich caravan trader who travels only when the signs are good. | rest
+w | Intimidation | low | 1 | mine foreman @ Mining town | A forewoman who gets loud when miners ignore her warnings. | angry
+w | Intimidation | low | 2 | toll collector @ Post station | A toll collector who frightens travellers with her warnings without meaning to. | talk
+w | Intimidation | low | 3 | pirate @ Ship | A pirate who scares people with talk of curses, and believes it herself. | work
+w | Intimidation | high | 1 | mine foreman @ Mining town | A feared forewoman whose strict rules have kept many miners alive. | work
+w | Intimidation | high | 2 | pirate @ Ship | A dreaded pirate who is herself afraid of the sea. | idle
+w | Intimidation | high | 3 | cult leader @ Old ruins | A powerful cult leader who honestly wants to save everyone from disaster. | talk
+w | Roguery | low | 1 | fortune teller @ Market | A fortune teller who makes up nice fortunes because people need hope. | talk
+w | Roguery | low | 2 | relic dealer @ Shop | A relic dealer who sells fakes but keeps the real charms for herself. | idle
+w | Roguery | low | 3 | gem hunter @ Mining town | A gem hunter who is looking for the stone that will bring her luck. | walk
+w | Roguery | high | 1 | gambler @ Tavern | A famous gambler who stops at once when her luck feels wrong. | leisure
+w | Roguery | high | 2 | hypnotist @ Circus | A celebrated hypnotist who likes using her soft voice to take away fears. | work
+w | Roguery | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who leaves cursed treasure where it is. | walk
+w | Lore | low | 1 | relic dealer @ Shop | A relic dealer who wants old charms to go to people who need them. | idle
+w | Lore | low | 2 | storyteller @ Nomad camp | A storyteller who passes on the old beliefs so they are not forgotten. | talk
+w | Lore | low | 3 | letter writer @ Market | A letter writer who adds her own good wishes and warnings to every letter. | work
+w | Lore | high | 1 | star watcher @ Wizard’s tower | A great star watcher who is relieved whenever the sky is quiet. | rest
+w | Lore | high | 2 | antique dealer @ Shop | A renowned antique dealer who knows the history of every cursed object. | talk
+w | Lore | high | 3 | historian @ Library | A famous historian who studies the warnings people missed in the past. | work
+w | Doctor | low | 1 | herbalist @ Swamp hut | A herbalist who lives simply and has a small remedy for everything. | leisure
+w | Doctor | low | 2 | village healer @ Village | A warm-hearted healer who fusses over everyone in the village. | work
+w | Doctor | low | 3 | apothecary @ Shop | An apothecary who sells medicine and likes to add a lucky charm. | talk
+w | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who enjoys a peaceful garden after a life of worry. | rest
+w | Doctor | high | 2 | village healer @ Village | A great healer who thanks good luck each time someone recovers. | celebrate
+w | Doctor | high | 3 | apothecary @ Shop | A leading apothecary who checks everything carefully because she fears mistakes. | work
+w | Alchemy | low | 1 | witch @ Swamp hut | A small-time witch who brews drinks against bad luck. | work
+w | Alchemy | low | 2 | candle maker @ Temple | A candle maker who hopes that her candles will bring people good luck. | idle
+w | Alchemy | low | 3 | herbalist @ Garden cottage | A herbalist who grows protective herbs around her home and feels safe there. | leisure
+w | Alchemy | high | 1 | witch @ Swamp hut | A famous witch whom people fear, although she only means well. | idle
+w | Alchemy | high | 2 | herbalist @ Garden cottage | A great herbalist who shares her old remedies with anyone who asks. | talk
+w | Alchemy | high | 3 | apothecary @ Shop | A famous apothecary who proves that many old remedies really work. | work
+w | Athletics | low | 1 | gravekeeper @ Graveyard | A gravekeeper who is afraid of the graveyard but gets on well with the dead. | walk
+w | Athletics | low | 2 | bell ringer @ Temple | A bell ringer who is happy that everyone hears her when there is danger. | work
+w | Athletics | low | 3 | mountain guide @ Mountain hut | A cautious guide who often makes her travellers wait for a better day. | rest
+w | Athletics | high | 1 | pearl diver @ Fishing village | A famous pearl diver who always thanks the sea for what it gives. | celebrate
+w | Athletics | high | 2 | acrobat @ Circus | A star acrobat who does the same lucky ritual before every show. | work
+w | Athletics | high | 3 | dancer @ Theatre | A celebrated dancer who forgets all her worries when she dances. | work
+w | Survival | low | 1 | swamp guide @ Swamp hut | A swamp guide who knows the safe paths and wants nobody to get lost. | walk
+w | Survival | low | 2 | frog catcher @ Swamp hut | A frog catcher who listens to the frogs to know what is coming. | idle
+w | Survival | low | 3 | beacon keeper @ Harbour | A beacon keeper who sometimes lights the fire when there is no danger. | idle
+w | Survival | high | 1 | monster hunter @ Village | A renowned monster hunter who reads tracks and signs better than anyone. | walk
+w | Survival | high | 2 | gem hunter @ Mining town | A successful gem hunter who fears that so much good luck must end. | rest
+w | Survival | high | 3 | mountain guide @ Mountain hut | A famous guide who respects the mountain and asks others to do the same. | talk
+w | Nature | low | 1 | herbalist @ Garden cottage | A herbalist who enjoys gathering lucky plants for her neighbours. | walk
+w | Nature | low | 2 | druid @ Sacred grove | A druid who is happy in a place where signs are taken seriously. | idle
+w | Nature | low | 3 | beekeeper @ Garden cottage | A beekeeper who talks to her bees because it is said to bring luck. | talk
+w | Nature | high | 1 | druid @ Sacred grove | A great druid who protects an ancient grove and fears for its future. | work
+w | Nature | high | 2 | herbalist @ Swamp hut | A master herbalist who only gathers under the right moon. | rest
+w | Nature | high | 3 | potion maker @ Swamp hut | A famous potion maker who makes the best potion against bad luck. | idle
+w | Animal Handling | low | 1 | bird keeper @ Sacred grove | A bird keeper who has grown fond even of the unlucky birds. | work
+w | Animal Handling | low | 2 | beekeeper @ Garden cottage | A gentle beekeeper who becomes calmer because the bees need calm. | work
+w | Animal Handling | low | 3 | farrier @ Ranch | A farrier who is good with nervous horses because she is nervous too. | work
+w | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who trusts her charms to keep her from being bitten. | work
+w | Animal Handling | high | 2 | animal doctor @ Village | A great animal doctor who is especially kind to animals people call unlucky. | work
+w | Animal Handling | high | 3 | racehorse trainer @ Ranch | A top racehorse trainer who thinks luck wins the races, not her training. | celebrate
+w | Cooking | low | 1 | frog catcher @ Swamp hut | A woman who cooks frogs for a living and still thinks witches might mind. | work
+w | Cooking | low | 2 | baker @ Bakery | A baker who makes lucky bread and likes looking after her customers. | work
+w | Cooking | low | 3 | bath keeper @ Hot spring | A bath keeper who believes that her hot water washes bad luck away. | rest
+w | Cooking | high | 1 | ship’s cook @ Ship | A famous ship’s cook who is strict about bad luck in her kitchen. | angry
+w | Cooking | high | 2 | tea master @ Terraced hill | A great tea master who reads the leaves and gives gentle advice. | talk
+w | Cooking | high | 3 | baker @ Bakery | A renowned baker who bakes for every feast and wishes everyone luck. | work
+w | Mining | low | 1 | gem hunter @ Mining town | A gem hunter who finds little because too many places feel unlucky. | walk
+w | Mining | low | 2 | stonemason @ Graveyard | A stonemason who works quietly in a graveyard and is always polite to the dead. | work
+w | Mining | low | 3 | gold digger @ Mining town | A gold digger who digs where the signs tell her and earns just enough. | work
+w | Mining | high | 1 | gem cutter @ Shop | A great gem cutter who helps people choose the stone that protects them. | talk
+w | Mining | high | 2 | stonemason @ Graveyard | A master stonemason who takes great care because a bad grave brings bad luck. | work
+w | Mining | high | 3 | archaeologist @ Old ruins | A famous archaeologist who is always afraid of waking something old. | work
+w | Smithing | low | 1 | enchanter @ Workshop | An enchanter who makes simple charms for people who are afraid. | work
+w | Smithing | low | 2 | nail and horseshoe maker @ Village | A smith who is pleased to see her horseshoes above every door. | walk
+w | Smithing | low | 3 | goldsmith @ Workshop | A goldsmith who works with care and enjoys making lucky pendants. | work
+w | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who tests everything again and again because magic worries her. | work
+w | Smithing | high | 2 | blacksmith @ Village | A master blacksmith who believes that iron keeps evil away. | work
+w | Smithing | high | 3 | bell founder @ Workshop | A famous bell founder whose bells warn and protect many towns. | work
+w | Crafting | low | 1 | candle maker @ Workshop | A candle maker who works in peace and has fewer fears than before. | leisure
+w | Crafting | low | 2 | potter @ Village | A potter who sees a bad sign in every pot that breaks. | work
+w | Crafting | low | 3 | boat builder @ Fishing village | A boat builder who follows all the old customs before a boat is launched. | idle
+w | Crafting | high | 1 | stonemason @ Graveyard | A renowned stonemason who comforts families with her beautiful gravestones. | talk
+w | Crafting | high | 2 | toymaker @ Workshop | A famous toymaker who makes dolls that are meant to guard their owners. | work
+w | Crafting | high | 3 | carpenter @ Village | A master carpenter who refuses to build where the place feels wrong. | idle
+w | Tailoring | low | 1 | weaver @ Village | A weaver who finds that steady work at the loom calms her. | work
+w | Tailoring | low | 2 | flag and sail maker @ Fishing village | A sail maker who worries about the fishers until they come home. | idle
+w | Tailoring | low | 3 | clothes mender @ Village | A clothes mender who secretly sews a little luck into everything. | work
+w | Tailoring | high | 1 | flag and sail maker @ Harbour | A great sail maker who is trusted by the most superstitious captains. | talk
+w | Tailoring | high | 2 | weaver @ Village | A famous weaver who chooses every colour for the luck it brings. | work
+w | Tailoring | high | 3 | costume maker @ Theatre | A celebrated costume maker who takes care of nervous actors. | work
+w | Artistry | low | 1 | tattooist @ Art studio | A tattooist who tries to talk people out of unlucky pictures. | talk
+w | Artistry | low | 2 | storyteller @ Nomad camp | A storyteller who is happy that people finally listen to her. | celebrate
+w | Artistry | low | 3 | goldsmith @ Workshop | A goldsmith who likes repairing old charms that people still trust. | leisure
+w | Artistry | high | 1 | goldsmith @ Workshop | A famous goldsmith who makes protective jewellery for kings and queens. | idle
+w | Artistry | high | 2 | tattooist @ Art studio | A great tattooist who gives soldiers signs to bring them home safely. | work
+w | Artistry | high | 3 | tapestry weaver @ Workshop | A renowned tapestry weaver who shows omens and old legends in her work. | work

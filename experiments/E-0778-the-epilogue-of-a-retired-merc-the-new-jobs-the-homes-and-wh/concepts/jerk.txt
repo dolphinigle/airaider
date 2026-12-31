@@ -1,0 +1,252 @@
+m | Melee | low | 1 | bouncer @ Tavern | A rude man who enjoys throwing people out of a tavern. | angry
+m | Melee | low | 2 | drill sergeant @ Fighting school | A rude man who gets paid to shout at beginners. | angry
+m | Melee | low | 3 | pirate @ Ship | A selfish man who likes taking what belongs to others. | attack
+m | Melee | high | 1 | arena champion @ Arena | A smug champion who loves winning and laughs at the losers. | celebrate
+m | Melee | high | 2 | drill sergeant @ Fighting school | A harsh teacher whose insults turn out very good fighters. | talk
+m | Melee | high | 3 | pirate @ Ship | A feared pirate who trusts nobody, not even his own crew. | idle
+m | Ranged | low | 1 | gatekeeper @ Castle | A rude man who likes telling people they cannot come in. | talk
+m | Ranged | low | 2 | trapper @ Cabin in the woods | A man who finds people annoying and is content alone in the woods. | walk
+m | Ranged | low | 3 | gunsmith @ Workshop | A gunsmith who makes decent guns and blames the customer for every miss. | work
+m | Ranged | high | 1 | arena champion @ Arena | A champion the crowd loves to boo, and he enjoys it. | attack
+m | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who thinks nobody is good enough for his guns. | work
+m | Ranged | high | 3 | shooting champion @ Arena | A great shot who wins everything but has nobody to celebrate with. | idle
+m | Magic | low | 1 | wizard @ Wizard’s tower | A wizard who likes his tower because it keeps people away. | leisure
+m | Magic | low | 2 | hypnotist @ Circus | A mocking man who enjoys making people look silly on stage. | work
+m | Magic | low | 3 | fortune teller @ Market | A rude fortune teller who tells people their troubles are their own fault. | talk
+m | Magic | high | 1 | wizard @ Wizard’s tower | A great wizard who is sure that all other wizards are fools. | work
+m | Magic | high | 2 | hypnotist @ Circus | A famous hypnotist who likes having power over a whole crowd. | celebrate
+m | Magic | high | 3 | archmage @ Wizard’s tower | A smug man who has the highest post in magic and enjoys it. | idle
+m | Spirit | low | 1 | exorcist @ Graveyard | A rude man who drives ghosts away by insulting them. | angry
+m | Spirit | low | 2 | fortune teller @ Market | A selfish man who tells fortunes for the money and does not care about the answers. | work
+m | Spirit | low | 3 | hermit @ Cabin in the woods | A man who left people behind and finds he misses them a little. | rest
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who is not afraid of any ghost and boasts about it. | work
+m | Spirit | high | 2 | curse breaker @ Town house | A great curse breaker who scolds people for getting cursed. | talk
+m | Spirit | high | 3 | cult leader @ Old ruins | A man who is always right and has followers who believe it. | talk
+m | Leadership | low | 1 | drill sergeant @ Castle | A sergeant who mocks his soldiers but wants them to stay alive. | work
+m | Leadership | low | 2 | dock foreman @ Harbour | A lazy foreman who likes telling others to carry things. | work
+m | Leadership | low | 3 | rich idler @ Manor | A selfish man who enjoys being rich and doing nothing. | rest
+m | Leadership | high | 1 | lord @ Manor | A smug lord who likes that everyone has to obey him. | idle
+m | Leadership | high | 2 | prison warden @ Prison | A hard warden who runs a strict prison and pities nobody. | walk
+m | Leadership | high | 3 | theatre owner @ Theatre | A theatre owner who is never pleased with his actors, and his plays are excellent. | angry
+m | Negotiation | low | 1 | tax collector @ Town hall | A tax collector who does not mind at all that people dislike him. | walk
+m | Negotiation | low | 2 | landlord @ Town house | A selfish landlord who likes the rent and ignores the complaints. | rest
+m | Negotiation | low | 3 | pawnbroker @ Shop | A pawnbroker who tells people their treasures are worth very little. | work
+m | Negotiation | high | 1 | tax collector @ Town hall | A top tax collector who enjoys making the rich pay. | celebrate
+m | Negotiation | high | 2 | lawyer @ Town hall | A famous lawyer who loves being proved right in public. | work
+m | Negotiation | high | 3 | mine owner @ Manor | A mine owner who cares about his money and little else. | leisure
+m | Intimidation | low | 1 | debt collector @ Tavern | A debt collector who has no patience for people’s excuses. | angry
+m | Intimidation | low | 2 | tax collector @ Town hall | A nasty tax collector whom people pay quickly so that he leaves. | work
+m | Intimidation | low | 3 | bouncer @ Tavern | A bouncer who scares off trouble with his mouth and rarely has to fight. | talk
+m | Intimidation | high | 1 | debt collector @ Tavern | A feared debt collector who always gets paid and is proud of it. | idle
+m | Intimidation | high | 2 | tax collector @ Town hall | A dreaded tax collector who has a high post and no friends. | walk
+m | Intimidation | high | 3 | arena trainer @ Arena | A cruel-tongued trainer whose fighters win because they are more afraid of him. | work
+m | Roguery | low | 1 | pawnbroker @ Shop | A pawnbroker who cheats people a little and says they should be smarter. | talk
+m | Roguery | low | 2 | fence @ Shop | A man who sells stolen goods and asks no questions. | work
+m | Roguery | low | 3 | gambler @ Tavern | A gambler who gloats when he wins and blames others when he loses. | angry
+m | Roguery | high | 1 | court jester @ Castle | A famous jester who may insult anyone at court, even the king. | talk
+m | Roguery | high | 2 | crime lord @ Tavern | A crime lord who has great power and expects everyone to betray him. | idle
+m | Roguery | high | 3 | gambler @ Tavern | A master gambler who enjoys beating people who think they are clever. | celebrate
+m | Lore | low | 1 | lawyer @ Town hall | A small-town lawyer who loves arguing and gets paid for it. | talk
+m | Lore | low | 2 | relic dealer @ Shop | A relic dealer who likes knowing more than his customers. | work
+m | Lore | low | 3 | detective @ Town house | A detective who is good at seeing what is wrong with people. | walk
+m | Lore | high | 1 | lawyer @ Town hall | A brilliant lawyer who knows every law and corrects everyone. | work
+m | Lore | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who works alone so that he never has to share. | walk
+m | Lore | high | 3 | rich idler @ Manor | A rich, learned man who reads books and complains about their mistakes. | leisure
+m | Doctor | low | 1 | doctor @ House of healing | A rude doctor who scolds his patients and then makes them well. | work
+m | Doctor | low | 2 | ship’s doctor @ Ship | A ship’s doctor who has no sympathy for sailors who hurt themselves. | angry
+m | Doctor | low | 3 | rich idler @ Manor | A doctor who is glad that sick people are no longer his problem. | rest
+m | Doctor | high | 1 | surgeon @ House of healing | A brilliant, arrogant surgeon whom people put up with because he saves lives. | work
+m | Doctor | high | 2 | hospital head @ House of healing | A hospital head who thinks he is the only good doctor there. | talk
+m | Doctor | high | 3 | rich idler @ Manor | A famous doctor who got rich and now looks after only himself. | leisure
+m | Alchemy | low | 1 | moonshiner @ Bandit hideout | A moonshiner who makes strong, bad drink and does not care who complains. | work
+m | Alchemy | low | 2 | potion maker @ Laboratory | A potion maker who likes the work but cannot stand the customers. | angry
+m | Alchemy | low | 3 | food taster @ Castle | A picky man who gets good food and complains about all of it. | talk
+m | Alchemy | high | 1 | alchemist @ Laboratory | A great alchemist who works alone because helpers only annoy him. | work
+m | Alchemy | high | 2 | winemaker @ Terraced hill | A famous winemaker who looks down on everyone else’s wine. | idle
+m | Alchemy | high | 3 | rich idler @ Manor | A man who got rich from his potions and likes to show it off. | celebrate
+m | Athletics | low | 1 | dock foreman @ Harbour | A strong foreman who mocks his workers for being slow. | talk
+m | Athletics | low | 2 | surfer @ Fishing village | A selfish man who surfs all day and leaves the work to others. | work
+m | Athletics | low | 3 | woodcutter @ Cabin in the woods | A woodcutter who likes that trees do not talk back. | work
+m | Athletics | high | 1 | wrestling champion @ Arena | A smug wrestling champion who insults his opponents before he throws them. | talk
+m | Athletics | high | 2 | surfer @ Fishing village | A great surfer who laughs whenever somebody else falls in. | celebrate
+m | Athletics | high | 3 | rich idler @ Manor | A vain man who keeps fit and admires himself at his manor. | leisure
+m | Survival | low | 1 | rat catcher @ Harbour | A rat catcher who says he prefers the rats to the people. | walk
+m | Survival | low | 2 | trapper @ Cabin in the woods | A trapper who lives well alone and chases visitors away. | angry
+m | Survival | low | 3 | gem hunter @ Mining town | A selfish gem hunter who never tells others where he finds anything. | work
+m | Survival | high | 1 | treasure hunter @ Open road | A great treasure hunter who loves getting there before everyone else. | celebrate
+m | Survival | high | 2 | gem hunter @ Mining town | A famous gem hunter who is rich, envied and very pleased about it. | idle
+m | Survival | high | 3 | rich idler @ Manor | A man who had enough of sleeping outdoors and now loves his comfort. | rest
+m | Nature | low | 1 | truffle hunter @ Cabin in the woods | A truffle hunter who likes only his pig for company. | walk
+m | Nature | low | 2 | miller @ Farm | A grumpy miller whom the farmers dislike but cannot do without. | angry
+m | Nature | low | 3 | farm overseer @ Farm | An overseer who knows farming well and tells everyone they do it wrong. | talk
+m | Nature | high | 1 | winemaker @ Terraced hill | A great winemaker who is kinder to his vines than to people. | work
+m | Nature | high | 2 | falconer @ Castle | A royal falconer who respects his birds more than the nobles. | work
+m | Nature | high | 3 | potion maker @ Laboratory | A famous potion maker who charges a lot because he knows he is the best. | idle
+m | Animal Handling | low | 1 | camel driver @ Caravan | A bad-tempered man who gets on well with bad-tempered camels. | work
+m | Animal Handling | low | 2 | coach driver @ Post station | A rude coach driver who is good with horses and bad with passengers. | angry
+m | Animal Handling | low | 3 | goose keeper @ Farm | A nasty man who likes geese because they are nasty too. | walk
+m | Animal Handling | high | 1 | racehorse trainer @ Ranch | A top trainer who gloats every time his horses win. | celebrate
+m | Animal Handling | high | 2 | falconer @ Castle | A proud falconer who is gentle only when he is with his birds. | idle
+m | Animal Handling | high | 3 | rich idler @ Manor | A rich man who keeps fine animals and wants no other company. | leisure
+m | Cooking | low | 1 | noodle cook @ Market | A rude cook whose noodles are good enough that people come back. | work
+m | Cooking | low | 2 | butcher @ Market | A butcher who is short with his customers and good at his trade. | work
+m | Cooking | low | 3 | barkeep @ Tavern | A barkeep who insults his guests, and they have come to like it. | talk
+m | Cooking | high | 1 | palace cook @ Castle | A brilliant palace cook who shouts at everyone in his kitchen. | angry
+m | Cooking | high | 2 | winemaker @ Terraced hill | A great winemaker who says most people do not deserve his wine. | leisure
+m | Cooking | high | 3 | rich idler @ Manor | A great cook who now cooks only for himself. | work
+m | Mining | low | 1 | gold digger @ Mining town | A gold digger who thinks everyone wants to steal his gold. | work
+m | Mining | low | 2 | treasure hunter @ Open road | A treasure hunter who finds little and blames everyone but himself. | angry
+m | Mining | low | 3 | gem hunter @ Mining town | A gem hunter who laughs at the others when they find nothing. | celebrate
+m | Mining | high | 1 | mine owner @ Manor | A former digger who is happy that others now dig for him. | rest
+m | Mining | high | 2 | treasure hunter @ Old ruins | A master treasure hunter who is sure nobody else could do his job. | work
+m | Mining | high | 3 | gem cutter @ Shop | A famous gem cutter who is patient with stones and never with people. | work
+m | Smithing | low | 1 | locksmith @ Shop | A locksmith who laughs at people who lock themselves out. | talk
+m | Smithing | low | 2 | gunsmith @ Workshop | A gunsmith who does honest work and is rude about it. | work
+m | Smithing | low | 3 | weaponsmith @ Workshop | A weaponsmith who makes fun of the people who buy his swords. | idle
+m | Smithing | high | 1 | weaponsmith @ Workshop | A master smith who sees the faults in everyone else’s work. | work
+m | Smithing | high | 2 | royal swordsmith @ Castle | A royal swordsmith who is smug because even the king needs him. | celebrate
+m | Smithing | high | 3 | gunsmith @ Workshop | A great gunsmith who would never admit that he made a mistake. | angry
+m | Crafting | low | 1 | kettle maker @ Workshop | A sour man who makes good kettles and lives quietly. | work
+m | Crafting | low | 2 | stonemason @ Workshop | A stonemason who likes hitting stone and being left alone. | work
+m | Crafting | low | 3 | shoemaker @ Workshop | A shoemaker who blames his customers’ feet when the shoes hurt. | talk
+m | Crafting | high | 1 | architect @ Town house | A famous architect who never listens to the people who pay him. | talk
+m | Crafting | high | 2 | golem maker @ Laboratory | A golem maker who likes golems because they obey and cannot hurt him. | work
+m | Crafting | high | 3 | inventor @ Laboratory | A brilliant inventor who thinks everyone else is stupid. | leisure
+m | Tailoring | low | 1 | tailor @ Shop | A tailor who tells his customers exactly what is wrong with their bodies. | talk
+m | Tailoring | low | 2 | shoemaker @ Workshop | A lonely shoemaker who is rude to people but wants them to come back. | work
+m | Tailoring | low | 3 | clothes mender @ Market | A clothes mender who scolds people for ruining their clothes. | angry
+m | Tailoring | high | 1 | court tailor @ Shop | A court tailor who laughs at how badly the nobles dress. | idle
+m | Tailoring | high | 2 | dressmaker to the rich @ Shop | A rude dressmaker whom rich ladies pay well for the honest truth. | talk
+m | Tailoring | high | 3 | tailor @ Shop | A master tailor who does perfect work and lets everyone know it. | work
+m | Artistry | low | 1 | court jester @ Castle | A mean jester who is happy to be paid for making fun of people. | work
+m | Artistry | low | 2 | arena announcer @ Arena | A loud announcer who mocks the fighters from a safe place. | talk
+m | Artistry | low | 3 | novelist @ Town house | A novelist who says his readers are too stupid for his books. | angry
+m | Artistry | high | 1 | court jester @ Castle | A famous jester who can laugh at everyone except himself. | celebrate
+m | Artistry | high | 2 | novelist @ Town house | A great novelist who can write the kind things he never says. | work
+m | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist who enjoys his art and mocks people who cry. | work
+w | Melee | low | 1 | bouncer @ Tavern | A rude woman who is happy to throw drunk men out. | attack
+w | Melee | low | 2 | drill sergeant @ Fighting school | A mocking teacher who is hard on beginners because the world is harder. | talk
+w | Melee | low | 3 | pirate @ Ship | A greedy woman who enjoys robbing ships and feels no guilt. | celebrate
+w | Melee | high | 1 | arena champion @ Arena | A champion who is as good with insults as with her weapon. | attack
+w | Melee | high | 2 | pirate @ Ship | A famous pirate who likes doing whatever she wants. | idle
+w | Melee | high | 3 | drill sergeant @ Castle | A harsh sergeant at a great castle who thinks no soldier is good enough. | angry
+w | Ranged | low | 1 | trapper @ Cabin in the woods | A trapper who left the company of people and does not regret it. | rest
+w | Ranged | low | 2 | gatekeeper @ Castle | A gatekeeper who makes everyone wait because she can. | idle
+w | Ranged | low | 3 | trick archer @ Circus | A trick archer who loves showing off and hates sharing the stage. | work
+w | Ranged | high | 1 | shooting champion @ Arena | A shooting champion who tells everyone how easy it was. | celebrate
+w | Ranged | high | 2 | arena champion @ Arena | A champion archer who acts as if she does not need the cheers, but she does. | attack
+w | Ranged | high | 3 | rich idler @ Manor | A great shot who is now rich, lazy and very pleased with herself. | rest
+w | Magic | low | 1 | witch @ Swamp hut | A rude witch who lives in a swamp so that nobody visits. | angry
+w | Magic | low | 2 | hypnotist @ Circus | A hypnotist who laughs at the people she puts under her spell. | work
+w | Magic | low | 3 | fortune teller @ Market | A fortune teller who likes giving people bad news. | talk
+w | Magic | high | 1 | hypnotist @ Theatre | A star hypnotist who fills theatres and looks down on her audience. | idle
+w | Magic | high | 2 | enchanter @ Workshop | A master enchanter who does wonderful work and is awful to her customers. | work
+w | Magic | high | 3 | court wizard @ Castle | A court wizard who tells the king when he is wrong. | talk
+w | Spirit | low | 1 | exorcist @ Graveyard | An exorcist who has no pity for ghosts and wants them gone. | work
+w | Spirit | low | 2 | fortune teller @ Market | A fortune teller who sees people’s weak spots and says them out loud. | talk
+w | Spirit | low | 3 | curse breaker @ Town house | A curse breaker who helps people for money and wants no thanks. | work
+w | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist whom even the ghosts find unpleasant. | angry
+w | Spirit | high | 2 | necromancer @ Graveyard | A necromancer who prefers the dead because they never talk back. | work
+w | Spirit | high | 3 | cult leader @ Old ruins | A selfish cult leader who likes being admired and served. | celebrate
+w | Leadership | low | 1 | drill sergeant @ Castle | A sergeant who enjoys giving orders and never does the exercises herself. | work
+w | Leadership | low | 2 | theatre owner @ Theatre | A theatre owner who blames the actors when a play goes badly. | angry
+w | Leadership | low | 3 | dock foreman @ Harbour | A sharp-tongued forewoman whom the dock workers have learned to obey. | work
+w | Leadership | high | 1 | arena trainer @ Arena | A great trainer who takes the credit for every win. | celebrate
+w | Leadership | high | 2 | lord @ Manor | A selfish lady who enjoys having servants do everything for her. | rest
+w | Leadership | high | 3 | guild master @ Town hall | A guild master who always gets her way because nobody dares to argue. | talk
+w | Negotiation | low | 1 | landlord @ Town house | A landlady who has no pity for people who pay late. | angry
+w | Negotiation | low | 2 | tax collector @ Town hall | A tax collector who is good at her job because tears do not move her. | work
+w | Negotiation | low | 3 | auctioneer @ Market | A fast-talking auctioneer who teases people until they pay more. | work
+w | Negotiation | high | 1 | lawyer @ Town hall | A top lawyer who wins by finding what is wrong with everyone. | talk
+w | Negotiation | high | 2 | tax collector @ Town hall | A powerful tax collector who is used to being hated by everyone. | walk
+w | Negotiation | high | 3 | banker @ Town hall | A smug banker who likes saying no to people who need money. | idle
+w | Intimidation | low | 1 | bouncer @ Tavern | A bouncer who makes people leave by hurting their feelings. | talk
+w | Intimidation | low | 2 | debt collector @ Town house | A debt collector who says other people’s money troubles are not her problem. | walk
+w | Intimidation | low | 3 | toll collector @ Post station | A rude toll collector who enjoys that nobody can pass without paying. | work
+w | Intimidation | high | 1 | debt collector @ Town house | A famous debt collector who frightens even rich and powerful people. | angry
+w | Intimidation | high | 2 | crime lord @ Tavern | A feared crime lord who feels safe because nobody dares come near her. | rest
+w | Intimidation | high | 3 | auctioneer @ Market | A famous auctioneer who bullies rich people into paying too much. | celebrate
+w | Roguery | low | 1 | fence @ Shop | A fence who pays thieves badly and tells them to be grateful. | talk
+w | Roguery | low | 2 | court jester @ Castle | A jester at a small castle who likes making the nobles feel foolish. | work
+w | Roguery | low | 3 | card dealer @ Tavern | A card dealer who enjoys watching other people lose. | work
+w | Roguery | high | 1 | thief @ Town house | A master thief who says people should take better care of their things. | walk
+w | Roguery | high | 2 | court jester @ Castle | A famous jester who hides behind her jokes so that nobody knows her. | idle
+w | Roguery | high | 3 | gambler @ Tavern | A great gambler who is a very bad loser on the few times she loses. | angry
+w | Lore | low | 1 | lawyer @ Town hall | A lawyer who is rude to her own clients but wins their cases. | work
+w | Lore | low | 2 | novelist @ Town house | A novelist who puts the people she dislikes into her books. | work
+w | Lore | low | 3 | relic dealer @ Shop | A relic dealer who gets cross when people touch her things. | angry
+w | Lore | high | 1 | lawyer @ Town hall | A famous lawyer whom nobody likes and everybody wants to hire. | idle
+w | Lore | high | 2 | novelist @ Town house | A famous novelist who cannot stand any criticism of her books. | angry
+w | Lore | high | 3 | antique dealer @ Shop | An expert in antiques who loves telling people they bought a fake. | talk
+w | Doctor | low | 1 | doctor @ House of healing | A doctor who is rude to her patients but secretly worries about them. | work
+w | Doctor | low | 2 | apothecary @ Shop | An apothecary who tells people they only have themselves to blame for being ill. | talk
+w | Doctor | low | 3 | masseur @ Hot spring | A masseuse who has strong hands and complains about everyone’s bad back. | work
+w | Doctor | high | 1 | surgeon @ House of healing | A great surgeon who is always sure of herself, and usually right. | work
+w | Doctor | high | 2 | apothecary @ Shop | A famous apothecary who has no time for people who will not listen. | angry
+w | Doctor | high | 3 | royal physician @ Castle | A royal physician who enjoys ordering the king about. | talk
+w | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who tells her customers that they smell bad. | talk
+w | Alchemy | low | 2 | potion maker @ Laboratory | A potion maker who is happiest alone with her bottles. | work
+w | Alchemy | low | 3 | moonshiner @ Bandit hideout | A moonshiner who fits in well among rude and selfish people. | leisure
+w | Alchemy | high | 1 | witch @ Swamp hut | A powerful witch who likes that people are afraid to bother her. | rest
+w | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker who trusts nobody’s taste but her own. | work
+w | Alchemy | high | 3 | potion maker @ Laboratory | A great potion maker who enjoys being better than all her rivals. | celebrate
+w | Athletics | low | 1 | dock foreman @ Harbour | A strong forewoman who laughs at men who cannot keep up with her. | idle
+w | Athletics | low | 2 | surfer @ Fishing village | A surfer who wants the waves all to herself. | angry
+w | Athletics | low | 3 | dancer @ Theatre | A dancer who thinks she should have the main part. | work
+w | Athletics | high | 1 | wrestling champion @ Arena | A wrestling champion who loves standing over the people she has beaten. | celebrate
+w | Athletics | high | 2 | dancer @ Theatre | A star dancer who is wonderful on stage and horrible behind it. | work
+w | Athletics | high | 3 | surfer @ Fishing village | A famous surfer who finds peace on the water, away from people. | work
+w | Survival | low | 1 | treasure hunter @ Open road | A treasure hunter who travels alone because nobody can stand her for long. | walk
+w | Survival | low | 2 | frog catcher @ Swamp hut | A frog catcher who complains about the swamp but is good at the work. | angry
+w | Survival | low | 3 | hunter @ Cabin in the woods | A hunter who likes the quiet and has nobody to argue with. | leisure
+w | Survival | high | 1 | gem hunter @ Mining town | A top gem hunter who keeps the best stones for herself. | work
+w | Survival | high | 2 | royal huntsman @ Castle | A royal huntswoman who has to take clumsy nobles hunting and mocks them. | talk
+w | Survival | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who leaves slow partners behind. | walk
+w | Nature | low | 1 | farm overseer @ Terraced hill | An overseer who watches others work and finds fault with it. | idle
+w | Nature | low | 2 | potion maker @ Laboratory | A potion maker who knows her herbs and is impatient with questions. | work
+w | Nature | low | 3 | mushroom grower @ Cave home | A mushroom grower who likes her cave because nobody else wants to be there. | rest
+w | Nature | high | 1 | rare flower breeder @ Terraced hill | A flower breeder who is tender with her flowers and with nothing else. | work
+w | Nature | high | 2 | falconer @ Castle | A great falconer who is as proud and sharp as her birds. | idle
+w | Nature | high | 3 | potion maker @ Swamp hut | A famous potion maker who makes important people come to her swamp. | talk
+w | Animal Handling | low | 1 | camel driver @ Caravan | A camel driver who trusts her camels and none of the travellers. | walk
+w | Animal Handling | low | 2 | riding teacher @ Ranch | A riding teacher who laughs when her pupils fall off. | talk
+w | Animal Handling | low | 3 | pig breeder @ Farm | A pig breeder who is fond of her pigs and hides it. | work
+w | Animal Handling | high | 1 | racehorse trainer @ Ranch | A top trainer who praises her horses and blames the riders. | angry
+w | Animal Handling | high | 2 | snake charmer @ Market | A famous snake charmer who enjoys it when the crowd is scared. | work
+w | Animal Handling | high | 3 | falconer @ Beast yard | A great falconer who is lonely but has her birds. | leisure
+w | Cooking | low | 1 | noodle cook @ Market | A noodle cook who gets angry when people ask for changes. | angry
+w | Cooking | low | 2 | food taster @ Castle | A food taster who loves telling the cook what is wrong. | talk
+w | Cooking | low | 3 | barkeep @ Tavern | A sharp barkeep who has an answer for every drunk. | work
+w | Cooking | high | 1 | palace cook @ Castle | A great palace cook who thinks the court has no taste. | work
+w | Cooking | high | 2 | cake maker @ Bakery | A sour woman who makes the best sweet cakes in the world. | work
+w | Cooking | high | 3 | feast master @ Castle | A feast master who takes all the praise and blames the staff for the rest. | celebrate
+w | Mining | low | 1 | gold digger @ Mining town | A gold digger who wants to get rich and never need anyone. | work
+w | Mining | low | 2 | gem hunter @ Mining town | A gem hunter who quarrels with everyone who digs near her. | angry
+w | Mining | low | 3 | treasure hunter @ Old ruins | A treasure hunter who takes what she finds and does not care whose it was. | walk
+w | Mining | high | 1 | mine owner @ Manor | A rich mine owner who thinks she earned it all by herself. | leisure
+w | Mining | high | 2 | treasure hunter @ Open road | A famous treasure hunter who boasts wherever she goes. | talk
+w | Mining | high | 3 | archaeologist @ Library | A great archaeologist who enjoys proving other scholars wrong. | leisure
+w | Smithing | low | 1 | locksmith @ Shop | A locksmith who tells people that their old locks are useless. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | A goldsmith who makes pretty rings and laughs at people in love. | work
+w | Smithing | low | 3 | gunsmith @ Workshop | A gunsmith who is tired of men who think they know better. | angry
+w | Smithing | high | 1 | gem cutter @ Shop | A famous gem cutter who thinks her gems are wasted on her customers. | idle
+w | Smithing | high | 2 | gunsmith @ Workshop | A master gunsmith who lets her good work speak when people call her rude. | work
+w | Smithing | high | 3 | weaponsmith @ Workshop | A great weaponsmith who chooses who may buy her blades. | talk
+w | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who makes good shoes and complains about smelly feet. | work
+w | Crafting | low | 2 | kettle maker @ Workshop | A kettle maker who is bored by the work but too proud to say so. | rest
+w | Crafting | low | 3 | puppeteer @ Market | A puppeteer who uses her puppets to make fun of people. | work
+w | Crafting | high | 1 | architect @ Town house | A great architect who says every other building in town is ugly. | walk
+w | Crafting | high | 2 | golem maker @ Laboratory | A golem maker who built herself company because people are too difficult. | leisure
+w | Crafting | high | 3 | bowyer @ Workshop | A famous bowyer who makes perfect bows and blames bad archers. | work
+w | Tailoring | low | 1 | tailor @ Shop | A tailor who is rude at every fitting, but her clothes fit well. | work
+w | Tailoring | low | 2 | hat maker @ Shop | A hat maker who laughs when a hat looks bad on somebody. | celebrate
+w | Tailoring | low | 3 | clothes mender @ Market | A clothes mender who grumbles all day and does careful work. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Shop | A dressmaker who decides what rich ladies wear and allows no argument. | angry
+w | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who is vain and wears her own best hats. | walk
+w | Tailoring | high | 3 | costume maker @ Theatre | A great costume maker who has no patience with vain actors. | work
+w | Artistry | low | 1 | court jester @ Castle | A jester who likes that nobody can punish her for being rude. | celebrate
+w | Artistry | low | 2 | actor @ Theatre | An actress who is good at playing nasty women. | work
+w | Artistry | low | 3 | novelist @ Town house | A novelist who stays at home and writes unkind stories about her neighbours. | work
+w | Artistry | high | 1 | court jester @ Castle | A famous jester whose cruel jokes make the whole court laugh. | talk
+w | Artistry | high | 2 | actor @ Theatre | A star actress who wants all the applause for herself. | celebrate
+w | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist who refuses to draw anything she finds stupid. | angry

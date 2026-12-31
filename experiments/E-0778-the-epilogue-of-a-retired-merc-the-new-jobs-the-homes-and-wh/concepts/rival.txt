@@ -1,0 +1,252 @@
+m | Melee | low | 1 | sword teacher @ Fighting school | A cocky man who teaches the sword and still has to beat every pupil. | attack
+m | Melee | low | 2 | wrestling coach @ Fighting school | A competitive man who is happy when his wrestlers get good enough to challenge him. | work
+m | Melee | low | 3 | monster hunter @ Open road | A proud man who wants to kill more monsters than the other hunters. | attack
+m | Melee | high | 1 | arena champion @ Arena | A cocky champion who loves winning and wants the next fight right away. | celebrate
+m | Melee | high | 2 | royal champion @ Arena | A man who fights for the king and is proud that nobody can beat him. | attack
+m | Melee | high | 3 | wrestling coach @ Fighting school | A famous coach who wants his wrestlers to beat those of every other school. | angry
+m | Ranged | low | 1 | trick archer @ Circus | A cocky archer who enjoys showing off his best shots to a crowd. | work
+m | Ranged | low | 2 | monster hunter @ Open road | An ambitious man who travels around hunting monsters and trying to become the best. | walk
+m | Ranged | low | 3 | hunter @ Cabin in the woods | A competitive man who lives alone in the woods and misses having a rival. | idle
+m | Ranged | high | 1 | shooting champion @ Arena | A shooting champion who trains every day because he is afraid of being overtaken. | work
+m | Ranged | high | 2 | arena champion @ Arena | A champion archer who finally has an opponent as good as he is. | attack
+m | Ranged | high | 3 | royal champion @ Arena | A proud archer who shoots for the king and enjoys the fame. | celebrate
+m | Magic | low | 1 | stage magician @ Theatre | A cocky magician who wants more applause than the other acts. | work
+m | Magic | low | 2 | enchanter @ Workshop | An eager man who wants each enchantment to be better than his last one. | work
+m | Magic | low | 3 | furnace mage @ Workshop | A competitive man who is proud of keeping the hottest furnace in town. | work
+m | Magic | high | 1 | archmage @ Wizard’s tower | A man who reached the top in magic and misses having somebody to beat. | idle
+m | Magic | high | 2 | stage magician @ Theatre | A famous magician who always wants to outdo his own last show. | celebrate
+m | Magic | high | 3 | golem maker @ Laboratory | A proud man who builds golems and lets them compete against each other. | work
+m | Spirit | low | 1 | exorcist @ Graveyard | A stubborn man who treats every ghost as an opponent he has to beat. | work
+m | Spirit | low | 2 | monk @ Temple | A competitive man who came to the temple to find peace and finds it hard. | rest
+m | Spirit | low | 3 | pilgrim @ Open road | A restless man who has to be faster than all the other pilgrims. | walk
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who is proud that he has never lost to a ghost. | celebrate
+m | Spirit | high | 2 | curse breaker @ Town house | A cocky man who takes the curses that nobody else could break. | work
+m | Spirit | high | 3 | shaman @ Nomad camp | A great shaman who has learned that not everything is a contest. | rest
+m | Leadership | low | 1 | drill sergeant @ Fighting school | A sharp man who makes his recruits better by having them compete. | work
+m | Leadership | low | 2 | dock foreman @ Harbour | A competitive foreman whose crew has to unload ships faster than the others. | work
+m | Leadership | low | 3 | mine foreman @ Mining town | A cocky foreman who works alongside his miners and tries to outdo them. | talk
+m | Leadership | high | 1 | arena trainer @ Arena | A famous trainer who finds it hard to watch and not fight himself. | idle
+m | Leadership | high | 2 | drill sergeant @ Fighting school | A tough sergeant who is secretly very proud of his recruits. | work
+m | Leadership | high | 3 | guild master @ Town hall | An ambitious guild master who wants his guild to be the biggest in the land. | talk
+m | Negotiation | low | 1 | market trader @ Market | A cocky trader who wants to sell more than the stall next to his. | talk
+m | Negotiation | low | 2 | auctioneer @ Market | A competitive man who loves it when two people bid against each other. | work
+m | Negotiation | low | 3 | lawyer @ Town hall | A sharp-tongued lawyer who enjoys arguing and hates to lose a case. | talk
+m | Negotiation | high | 1 | auctioneer @ Market | A famous auctioneer who is always trying to get a new record price. | celebrate
+m | Negotiation | high | 2 | shipowner @ Harbour | A rich shipowner who wants faster ships than his biggest competitor. | idle
+m | Negotiation | high | 3 | lawyer @ Town hall | A top lawyer who has one opponent he respects and always wants to beat. | work
+m | Intimidation | low | 1 | drill sergeant @ Fighting school | A loud sergeant who has no patience with recruits who give up. | angry
+m | Intimidation | low | 2 | arena announcer @ Arena | A cocky announcer who loves the arena and would rather be fighting in it. | talk
+m | Intimidation | low | 3 | bouncer @ Tavern | A cocky bouncer who is a little too happy when somebody wants to fight. | work
+m | Intimidation | high | 1 | arena trainer @ Arena | A feared trainer who drives his fighters hard because he cannot stand losing. | angry
+m | Intimidation | high | 2 | pirate @ Ship | A feared pirate who wants to be more famous than every other pirate. | attack
+m | Intimidation | high | 3 | drill sergeant @ Fighting school | A famous sergeant who gets recruits to work hard by wanting to beat him. | work
+m | Roguery | low | 1 | gambler @ Tavern | A gambler who always wants another round, especially when he has lost. | angry
+m | Roguery | low | 2 | treasure hunter @ Old ruins | A competitive man who has to get to the treasure before anybody else. | walk
+m | Roguery | low | 3 | thief @ Town house | A cocky thief who steals mostly to prove that he can. | work
+m | Roguery | high | 1 | thief @ Town house | A master thief who enjoys the contest with the detective who hunts him. | idle
+m | Roguery | high | 2 | gambler @ Tavern | A famous gambler who cares about winning and not about the money. | celebrate
+m | Roguery | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who misses the race now that nobody can keep up. | rest
+m | Lore | low | 1 | lawyer @ Town hall | An eager lawyer who studies at night so that he knows more than his opponents. | work
+m | Lore | low | 2 | treasure hunter @ Open road | A restless man who follows old maps and likes life on the road. | walk
+m | Lore | low | 3 | detective @ Town house | A competitive detective who wants to solve every case before the guards do. | talk
+m | Lore | high | 1 | treasure hunter @ Old ruins | A cocky man who finds the treasures that famous scholars have missed. | celebrate
+m | Lore | high | 2 | lawyer @ Town hall | A brilliant lawyer who is a bad loser and argues with the judges. | angry
+m | Lore | high | 3 | explorer @ Ship | An ambitious explorer who wants to be the first in every new land. | idle
+m | Doctor | low | 1 | doctor @ House of healing | A stubborn doctor who fights every illness as if it were his rival. | work
+m | Doctor | low | 2 | ship’s doctor @ Ship | A confident ship’s doctor who gets on well with a rough crew. | talk
+m | Doctor | low | 3 | masseur @ Hot spring | A restless man who works at a quiet hot spring and is learning to relax. | rest
+m | Doctor | high | 1 | surgeon @ House of healing | A cocky surgeon who takes on the operations that others are afraid of. | work
+m | Doctor | high | 2 | mountain rescuer @ Mountain hut | A proud rescuer who always wants to be the first to reach people. | walk
+m | Doctor | high | 3 | doctor @ House of healing | A famous doctor who takes it very hard when he loses a patient. | idle
+m | Alchemy | low | 1 | brewer @ Tavern | A competitive man who wants to brew better beer than the tavern across the street. | work
+m | Alchemy | low | 2 | firework maker @ Laboratory | A cocky man who always wants his fireworks to be the loudest. | celebrate
+m | Alchemy | low | 3 | potion maker @ Laboratory | A stubborn man who keeps improving his potions and blames the ingredients for mistakes. | angry
+m | Alchemy | high | 1 | brewer @ Tavern | A famous brewer who is proud of his beer and likes hearing it praised. | talk
+m | Alchemy | high | 2 | firework maker @ Laboratory | A great firework maker who competes with another master and secretly admires him. | work
+m | Alchemy | high | 3 | alchemist @ Laboratory | An ambitious alchemist who works through the night to be ahead of the others. | work
+m | Athletics | low | 1 | wrestling coach @ Fighting school | A competitive coach who does all the exercises himself and wants to be the fittest. | work
+m | Athletics | low | 2 | surfer @ Fishing village | A cocky surfer who has made a contest out of it with the locals. | celebrate
+m | Athletics | low | 3 | woodcutter @ Cabin in the woods | A woodcutter who tries to cut more wood each day than the day before. | work
+m | Athletics | high | 1 | wrestling champion @ Arena | A wrestling champion who gives everyone a rematch because he needs opponents. | attack
+m | Athletics | high | 2 | surfer @ Fishing village | A famous surfer who has found an opponent he can never beat in the sea. | idle
+m | Athletics | high | 3 | acrobat @ Circus | A star acrobat who cannot stand it when somebody jumps higher than he does. | work
+m | Survival | low | 1 | hunter @ Cabin in the woods | A competitive hunter who finds the quiet of the woods better than he expected. | rest
+m | Survival | low | 2 | monster hunter @ Open road | A cocky man who hunts monsters with a partner and keeps count of both. | talk
+m | Survival | low | 3 | fisher @ Fishing village | A competitive fisher who always wants to bring home the biggest catch. | work
+m | Survival | high | 1 | monster hunter @ Open road | A famous hunter who is always looking for a monster that is stronger than him. | attack
+m | Survival | high | 2 | treasure hunter @ Old ruins | A stubborn man who goes into the ruins where all the others have given up. | walk
+m | Survival | high | 3 | explorer @ Ship | A great explorer who is afraid of the day when everything has been discovered. | idle
+m | Nature | low | 1 | rice farmer @ Farm | A competitive farmer who wants a better harvest than his neighbour. | work
+m | Nature | low | 2 | fruit grower @ Farm | An impatient man who has to accept that fruit does not grow any faster. | idle
+m | Nature | low | 3 | falconer @ Beast yard | A cocky falconer who is sure that his falcon is the fastest. | talk
+m | Nature | high | 1 | royal huntsman @ Castle | A proud huntsman who leads the royal hunt and always has to be in front. | walk
+m | Nature | high | 2 | rare flower breeder @ Terraced hill | An ambitious man who breeds rare flowers and wants to win every flower show. | celebrate
+m | Nature | high | 3 | falconer @ Castle | A great falconer who respects his falcon because it does not obey easily. | work
+m | Animal Handling | low | 1 | horse breeder @ Ranch | A cocky breeder who races his own horses against the neighbours. | celebrate
+m | Animal Handling | low | 2 | pigeon keeper @ Town house | A competitive man who keeps racing pigeons and loves them very much. | work
+m | Animal Handling | low | 3 | coach driver @ Post station | A coach driver who drives too fast because he hates being overtaken. | angry
+m | Animal Handling | high | 1 | racehorse trainer @ Ranch | A famous trainer who lives for the races and wants to win them all. | work
+m | Animal Handling | high | 2 | beast tamer @ Beast yard | A cocky tamer who wants the beasts that nobody else has been able to tame. | work
+m | Animal Handling | high | 3 | falconer @ Beast yard | A master falconer who finds that he is more patient with birds than with people. | rest
+m | Cooking | low | 1 | noodle cook @ Market | A cocky cook who tells everyone that his noodles are the best at the market. | talk
+m | Cooking | low | 2 | baker @ Bakery | A competitive baker who gets up earlier than every other baker in town. | work
+m | Cooking | low | 3 | butcher @ Market | A confident butcher who is quick with the knife and proud of it. | work
+m | Cooking | high | 1 | palace cook @ Castle | A brilliant cook who fights with the other palace cooks over who is best. | angry
+m | Cooking | high | 2 | baker @ Bakery | A famous baker who is pleased and worried that his apprentice is catching up. | idle
+m | Cooking | high | 3 | brewer @ Tavern | A master brewer who enters every beer contest and expects to win. | celebrate
+m | Mining | low | 1 | miner @ Mining town | A competitive miner who wants to dig more than anybody else on his shift. | work
+m | Mining | low | 2 | treasure hunter @ Old ruins | A stubborn man who digs for treasure and does not admit when he finds nothing. | angry
+m | Mining | low | 3 | gold digger @ Mining town | A gold digger who cares more about beating the others than about the gold. | work
+m | Mining | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who is proud of digging deeper than anyone before him. | celebrate
+m | Mining | high | 2 | gem hunter @ Mining town | An ambitious man who has found the largest gem and wants a larger one. | work
+m | Mining | high | 3 | tunnel builder @ Mining town | A great tunnel builder who sees every mountain as something to beat. | idle
+m | Smithing | low | 1 | weaponsmith @ Workshop | A cocky smith who makes good swords and tests them himself. | attack
+m | Smithing | low | 2 | blacksmith @ Village | The only smith in a village, who misses having some competition. | idle
+m | Smithing | low | 3 | gunsmith @ Workshop | A confident gunsmith who enjoys careful work and a good shooting match. | work
+m | Smithing | high | 1 | royal swordsmith @ Castle | A proud man who makes swords for the king and wants them to be unbeatable. | work
+m | Smithing | high | 2 | gunsmith @ Workshop | A famous gunsmith who is always one step ahead of another master and enjoys it. | talk
+m | Smithing | high | 3 | weaponsmith @ Workshop | A master smith who works late and has trouble ever being satisfied. | rest
+m | Crafting | low | 1 | bowyer @ Workshop | A competitive man who is proud when an archer wins with one of his bows. | celebrate
+m | Crafting | low | 2 | boat builder @ Harbour | A cocky boat builder who only wants to build fast boats. | work
+m | Crafting | low | 3 | kettle maker @ Workshop | An eager kettle maker who takes a simple craft very seriously. | work
+m | Crafting | high | 1 | bowyer @ Workshop | A famous bowyer who tries to make a better bow than his old master did. | work
+m | Crafting | high | 2 | inventor @ Laboratory | A competitive inventor who is afraid that somebody else will be first. | angry
+m | Crafting | high | 3 | carpenter @ Workshop | A great carpenter who has nothing left to prove and enjoys the work. | rest
+m | Tailoring | low | 1 | tailor @ Workshop | A cocky tailor who sews faster than anyone in town and says so. | talk
+m | Tailoring | low | 2 | shoemaker @ Workshop | A competitive man who makes good shoes for runners and likes to race them. | walk
+m | Tailoring | low | 3 | flag and sail maker @ Harbour | A man who makes sails and is proud when his ships are the fastest. | idle
+m | Tailoring | high | 1 | court tailor @ Shop | An ambitious tailor who wants to stay the favourite of the court. | work
+m | Tailoring | high | 2 | flying carpet weaver @ Caravan | A cocky weaver who makes the fastest flying carpets and races them. | celebrate
+m | Tailoring | high | 3 | tailor @ Shop | A famous tailor who respects only one other tailor and wants to be better. | work
+m | Artistry | low | 1 | juggler @ Circus | A competitive juggler who always has to add one more ball than the others. | work
+m | Artistry | low | 2 | arena announcer @ Arena | An excited announcer who loves a close fight more than anything. | talk
+m | Artistry | low | 3 | actor @ Theatre | A cocky actor who gets small parts and wants the leading one. | angry
+m | Artistry | high | 1 | musician @ Tavern | A famous musician who likes to challenge other musicians to play against him. | work
+m | Artistry | high | 2 | dancer @ Theatre | A star dancer who dances best when his partner is as good as he is. | work
+m | Artistry | high | 3 | sculptor @ Art studio | A proud sculptor who has learned that he can only compete with himself. | idle
+w | Melee | low | 1 | sword teacher @ Fighting school | A competitive woman who hopes that one of her pupils will beat her someday. | work
+w | Melee | low | 2 | wrestling coach @ Fighting school | A cocky coach who wrestles with everyone in her class and hates losing. | attack
+w | Melee | low | 3 | monster hunter @ Open road | A proud woman who hunts monsters alone and misses fighting beside her old rival. | walk
+w | Melee | high | 1 | arena champion @ Arena | A champion who is at the top and is afraid of having no opponents left. | idle
+w | Melee | high | 2 | monster hunter @ Open road | A famous hunter who only wants the monsters that have beaten everyone else. | attack
+w | Melee | high | 3 | royal champion @ Arena | A cocky woman who fights for the queen and enjoys every victory. | celebrate
+w | Ranged | low | 1 | monster hunter @ Open road | A competitive hunter who always has to land the first shot. | attack
+w | Ranged | low | 2 | trick archer @ Circus | A cocky archer who lets people from the crowd try to beat her. | talk
+w | Ranged | low | 3 | bowyer @ Workshop | A proud woman who makes bows and tries every one of them herself. | attack
+w | Ranged | high | 1 | shooting champion @ Arena | A shooting champion who has one great rival and is happy about it. | celebrate
+w | Ranged | high | 2 | arena champion @ Arena | A champion archer who is a bad loser and trains harder after each defeat. | work
+w | Ranged | high | 3 | monster hunter @ Open road | A famous archer who travels far to find monsters that are hard to hit. | walk
+w | Magic | low | 1 | stage magician @ Circus | A cocky magician who always finds an excuse when a trick goes wrong. | work
+w | Magic | low | 2 | flying carpet weaver @ Caravan | A competitive weaver who wants her carpets to fly higher than all the others. | work
+w | Magic | low | 3 | wizard @ Wizard’s tower | An ambitious woman who studies magic day and night to catch up with the best. | work
+w | Magic | high | 1 | archmage @ Wizard’s tower | A proud archmage who enjoys it when young wizards challenge her. | attack
+w | Magic | high | 2 | enchanter @ Workshop | A master enchanter who wants to be better than the great enchanters of the past. | work
+w | Magic | high | 3 | stage magician @ Circus | A famous magician who loves the applause and wants more of it each night. | celebrate
+w | Spirit | low | 1 | exorcist @ Graveyard | A cocky exorcist who enjoys her work because ghosts put up a fight. | attack
+w | Spirit | low | 2 | monk @ Temple | A competitive woman who tries to be the best at meditating. | idle
+w | Spirit | low | 3 | pilgrim @ Open road | A restless woman who walks to find out what she wants besides winning. | walk
+w | Spirit | high | 1 | exorcist @ Graveyard | A great exorcist who stays up every night because she never gives up on a ghost. | work
+w | Spirit | high | 2 | curse breaker @ Graveyard | A stubborn woman who is proud that no curse has ever been too much for her. | celebrate
+w | Spirit | high | 3 | pilgrim @ Open road | A famous pilgrim who has walked farther than anyone and still cannot stop. | walk
+w | Leadership | low | 1 | drill sergeant @ Fighting school | A sharp sergeant who never asks for anything she cannot do better herself. | work
+w | Leadership | low | 2 | dock foreman @ Harbour | A competitive foreman who has a friendly contest with the crew next door. | talk
+w | Leadership | low | 3 | caravan leader @ Caravan | A confident leader who always wants her caravan to arrive first. | walk
+w | Leadership | high | 1 | arena trainer @ Arena | A famous trainer who wants her fighters to win even more than they do. | work
+w | Leadership | high | 2 | ship’s captain @ Ship | A proud captain who has the fastest ship and is always ready for a race. | work
+w | Leadership | high | 3 | captain of the guard @ Castle | An ambitious captain whose guards have to be better than those of any castle. | work
+w | Negotiation | low | 1 | market trader @ Market | A competitive trader who loves haggling and always wants the better deal. | work
+w | Negotiation | low | 2 | lawyer @ Town hall | A cocky lawyer who counts her cases and tells everyone how many she won. | talk
+w | Negotiation | low | 3 | barkeep @ Tavern | A sharp-tongued barkeep who likes a good argument with her guests. | talk
+w | Negotiation | high | 1 | lawyer @ Town hall | A famous lawyer who prefers hard cases because easy ones bore her. | idle
+w | Negotiation | high | 2 | shipowner @ Harbour | An ambitious shipowner who began small and wants the largest fleet in the harbour. | walk
+w | Negotiation | high | 3 | guild master @ Town hall | A guild master who has to work with an old competitor and gets to like it. | work
+w | Intimidation | low | 1 | drill sergeant @ Fighting school | A tough sergeant who is hardest on the recruits she believes in. | angry
+w | Intimidation | low | 2 | detective @ Town house | A cocky detective who hates it when a suspect gets away from her. | angry
+w | Intimidation | low | 3 | pirate @ Ship | A competitive pirate who wants to be the bravest on her ship. | attack
+w | Intimidation | high | 1 | arena trainer @ Arena | A strict trainer who was a sore loser herself and does not allow excuses. | angry
+w | Intimidation | high | 2 | bandit chief @ Bandit hideout | A cocky bandit chief who is always being challenged and enjoys it. | attack
+w | Intimidation | high | 3 | detective @ Town house | A feared detective who has one clever criminal she is determined to catch. | work
+w | Roguery | low | 1 | gambler @ Tavern | A cocky gambler who never knows when to stop playing. | talk
+w | Roguery | low | 2 | treasure hunter @ Open road | A competitive woman who races another treasure hunter and sometimes works with them. | walk
+w | Roguery | low | 3 | pirate @ Ship | A sly pirate who likes to outsmart bigger ships. | celebrate
+w | Roguery | high | 1 | gambler @ Tavern | A famous gambler who is looking for somebody who can really beat her. | idle
+w | Roguery | high | 2 | thief @ Town house | A proud master thief who picks the houses that are hardest to get into. | work
+w | Roguery | high | 3 | stage magician @ Theatre | A famous magician who dares the audience to find out how her tricks work. | talk
+w | Lore | low | 1 | lawyer @ Town hall | A stubborn lawyer who never accepts a defeat and always appeals. | angry
+w | Lore | low | 2 | treasure hunter @ Old ruins | A confident woman who likes solving old riddles and is quick at it. | work
+w | Lore | low | 3 | archaeologist @ Old ruins | A competitive archaeologist who is slowly learning to be careful instead of fast. | work
+w | Lore | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who likes to boast about her finds. | talk
+w | Lore | high | 2 | lawyer @ Town hall | A brilliant lawyer who works until late because she fears being badly prepared. | rest
+w | Lore | high | 3 | archaeologist @ Old ruins | A great archaeologist who enjoys proving other scholars wrong. | celebrate
+w | Doctor | low | 1 | doctor @ House of healing | A confident doctor who gets her patients well by daring them to try harder. | talk
+w | Doctor | low | 2 | ship’s doctor @ Ship | A stubborn ship’s doctor who is proud that she has not lost a sailor. | work
+w | Doctor | low | 3 | apothecary @ Shop | A competitive apothecary who wants people to come to her and not to the doctor. | idle
+w | Doctor | high | 1 | surgeon @ House of healing | A proud surgeon who is the best and never stops practising. | work
+w | Doctor | high | 2 | mountain rescuer @ Mountain hut | A tough rescuer who refuses to let the mountain win. | walk
+w | Doctor | high | 3 | royal physician @ Castle | A cocky physician who has little patience with the older doctors at court. | angry
+w | Alchemy | low | 1 | brewer @ Tavern | A cocky brewer who is happy to hold a drinking contest with her guests. | celebrate
+w | Alchemy | low | 2 | firework maker @ Laboratory | A competitive woman who always wants a bigger firework than last time. | work
+w | Alchemy | low | 3 | perfume maker @ Shop | A proud perfume maker who keeps trying to win customers from another shop. | talk
+w | Alchemy | high | 1 | potion maker @ Laboratory | An ambitious potion maker who improves the recipes of other masters. | work
+w | Alchemy | high | 2 | winemaker @ Terraced hill | An impatient woman who makes great wine and has had to learn to wait. | rest
+w | Alchemy | high | 3 | firework maker @ Laboratory | A famous firework maker who wants everyone to forget the other shows after hers. | celebrate
+w | Athletics | low | 1 | messenger @ Post station | A competitive messenger who wants to be faster than the riders. | walk
+w | Athletics | low | 2 | surfer @ Fishing village | A cocky surfer who falls often and always goes back for another try. | work
+w | Athletics | low | 3 | pearl diver @ Fishing village | A competitive diver who wants to stay under water longer than the others. | work
+w | Athletics | high | 1 | wrestling champion @ Arena | A cocky champion who enjoys being the one everybody wants to beat. | celebrate
+w | Athletics | high | 2 | acrobat @ Circus | A star acrobat who competes with her partner but trusts them completely. | work
+w | Athletics | high | 3 | wrestling coach @ Fighting school | A famous coach who is training somebody to become her next rival. | work
+w | Survival | low | 1 | trapper @ Cabin in the woods | A stubborn trapper who does not like it when an animal outsmarts her. | angry
+w | Survival | low | 2 | treasure hunter @ Open road | A tough woman who sleeps little so that she stays ahead of the others. | rest
+w | Survival | low | 3 | mountain guide @ Mountain hut | A competitive guide who has to remember to wait for her guests. | idle
+w | Survival | high | 1 | explorer @ Open road | A proud explorer who goes where nobody has been before. | walk
+w | Survival | high | 2 | monster hunter @ Open road | A famous hunter who has been after the same great monster for years. | attack
+w | Survival | high | 3 | gem hunter @ Mining town | A cocky gem hunter who goes into caves that others are afraid of. | celebrate
+w | Nature | low | 1 | coconut picker @ Fishing village | A competitive woman who is the fastest climber in the village and loves it. | celebrate
+w | Nature | low | 2 | fruit grower @ Farm | A proud fruit grower who wants first prize at the village fair. | work
+w | Nature | low | 3 | farmer @ Farm | A restless woman who likes the farm because the work never runs out. | work
+w | Nature | high | 1 | royal huntsman @ Castle | A cocky huntswoman who is better than the nobles and does not hide it. | talk
+w | Nature | high | 2 | winemaker @ Terraced hill | A competitive winemaker who has a long and friendly rivalry with the next hill. | idle
+w | Nature | high | 3 | falconer @ Beast yard | A master falconer who trains champions and is very fond of her birds. | work
+w | Animal Handling | low | 1 | coach driver @ Post station | A cocky coach driver who is always proud of arriving early. | celebrate
+w | Animal Handling | low | 2 | falconer @ Beast yard | A stubborn woman who has a falcon that is as stubborn as she is. | work
+w | Animal Handling | low | 3 | horse breeder @ Ranch | A competitive woman who is gentle with her horses and hard on herself. | work
+w | Animal Handling | high | 1 | racehorse trainer @ Ranch | A famous trainer who cannot sit still while her horses are racing. | angry
+w | Animal Handling | high | 2 | dog trainer @ Beast yard | A great dog trainer who likes that her dogs do not care who wins. | rest
+w | Animal Handling | high | 3 | falconer @ Castle | A proud falconer who wants the royal falcons to be the best in the world. | idle
+w | Cooking | low | 1 | noodle cook @ Market | A competitive cook who has a long rivalry with the noodle stall opposite. | angry
+w | Cooking | low | 2 | sweet maker @ Shop | A cocky woman who is glad when people like her sweets best. | talk
+w | Cooking | low | 3 | cheese maker @ Farm | An ambitious woman who wants to make a better cheese than her teacher. | work
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who wins contests with her cakes and loves it. | celebrate
+w | Cooking | high | 2 | palace cook @ Castle | A proud palace cook who wants every dinner to be better than the last. | work
+w | Cooking | high | 3 | brewer @ Tavern | A master brewer who drinks with her competitors and still wants to beat them. | rest
+w | Mining | low | 1 | treasure hunter @ Open road | A cocky woman who digs in many places and always believes she will win. | work
+w | Mining | low | 2 | quarry worker @ Mining town | A strong woman who wants to outwork every man in the quarry. | work
+w | Mining | low | 3 | gem hunter @ Mining town | A stubborn gem hunter who calls it bad luck when others find more. | angry
+w | Mining | high | 1 | treasure hunter @ Open road | A famous treasure hunter who starts the next search as soon as one is over. | walk
+w | Mining | high | 2 | gem hunter @ Mining town | A master gem hunter who has shown a newcomer everything and now competes with them. | talk
+w | Mining | high | 3 | sculptor @ Art studio | An ambitious sculptor who chooses the hardest stone because it fights back. | work
+w | Smithing | low | 1 | weaponsmith @ Workshop | A competitive smith who wants to hear that her swords won. | talk
+w | Smithing | low | 2 | blacksmith @ Workshop | A cocky blacksmith who works fast and does it well. | work
+w | Smithing | low | 3 | farrier @ Post station | A proud farrier who tries to shoe each horse faster than the last. | work
+w | Smithing | high | 1 | weaponsmith @ Workshop | A great weaponsmith who misses fighting with the weapons herself. | attack
+w | Smithing | high | 2 | inventor @ Laboratory | A stubborn inventor who fails often and always wants another try. | work
+w | Smithing | high | 3 | royal swordsmith @ Castle | A cocky swordsmith who beat all the others to get the post. | celebrate
+w | Crafting | low | 1 | boat builder @ Harbour | A competitive boat builder who sails in the harbour races herself. | celebrate
+w | Crafting | low | 2 | bowyer @ Workshop | A proud bowyer who gets cross when people blame the bow for a bad shot. | angry
+w | Crafting | low | 3 | carpenter @ Workshop | A restless woman who has found that carpentry makes her calm. | work
+w | Crafting | high | 1 | bowyer @ Workshop | A master bowyer who makes the bows that champions want to have. | work
+w | Crafting | high | 2 | inventor @ Laboratory | A brilliant inventor who works best when somebody says it cannot be done. | work
+w | Crafting | high | 3 | architect @ Town house | An ambitious architect who wants to build the tallest tower in the world. | talk
+w | Tailoring | low | 1 | tailor @ Workshop | A competitive tailor who hates it when customers go to somebody else. | angry
+w | Tailoring | low | 2 | shoemaker @ Workshop | A confident shoemaker who is good at her craft and knows it. | work
+w | Tailoring | low | 3 | flying carpet weaver @ Shop | An eager weaver who is still behind the great masters and enjoys catching up. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Shop | A proud dressmaker who wants her customers to outshine everyone at the ball. | idle
+w | Tailoring | high | 2 | flying carpet weaver @ Caravan | A famous weaver who travels around and challenges other weavers. | talk
+w | Tailoring | high | 3 | court tailor @ Shop | A court tailor who works too much because younger tailors want her post. | rest
+w | Artistry | low | 1 | dancer @ Theatre | A competitive dancer who practises longest because she wants to dance in the front. | work
+w | Artistry | low | 2 | arena announcer @ Arena | A cocky announcer who knows every fighter’s score by heart. | talk
+w | Artistry | low | 3 | musician @ Tavern | A lively musician who always plays louder and faster than the rest of the band. | work
+w | Artistry | high | 1 | dancer @ Theatre | A star dancer who needs a rival on the stage to be at her best. | work
+w | Artistry | high | 2 | singer @ Theatre | A famous singer who is jealous of another singer and also her biggest admirer. | idle
+w | Artistry | high | 3 | juggler @ Circus | A world-famous juggler who keeps trying to break her own record. | celebrate

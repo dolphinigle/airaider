@@ -1,0 +1,252 @@
+m | Melee | low | 1 | wrestling coach @ Fighting school | A serious foreigner who teaches the wrestling of his home country to people here. | work
+m | Melee | low | 2 | caravan guard @ Caravan | A man from far away who likes guarding a caravan because he sees new places. | walk
+m | Melee | low | 3 | gatekeeper @ Castle | A man who follows the rules of the gate exactly as they are written. | idle
+m | Melee | high | 1 | wrestling coach @ Fighting school | A famous foreign wrestler whose students must learn to give him very clear answers. | talk
+m | Melee | high | 2 | monster hunter @ Open road | A great monster hunter who is as curious about the monsters as about the people. | attack
+m | Melee | high | 3 | captain of the guard @ Castle | A foreigner who is proud that this country trusts him to protect its castle. | work
+m | Ranged | low | 1 | caravan guard @ Caravan | A foreign archer who enjoys the company of the travellers he protects. | talk
+m | Ranged | low | 2 | hunter @ Cabin in the woods | A foreigner who finds the forest easier to understand than people. | work
+m | Ranged | low | 3 | gatekeeper @ Castle | A curious man who likes the gate because he meets everybody there. | talk
+m | Ranged | high | 1 | monster hunter @ Open road | A calm foreign archer who hunts the monsters that his own country does not have. | attack
+m | Ranged | high | 2 | bowyer @ Workshop | A master who makes bows the way they are made in his home country. | work
+m | Ranged | high | 3 | royal huntsman @ Castle | An excellent hunter who finds the hunting customs of the nobles very strange. | idle
+m | Magic | low | 1 | flying carpet weaver @ Caravan | A foreigner who makes simple flying carpets and is content with his travelling life. | work
+m | Magic | low | 2 | curse breaker @ Town house | A man who breaks curses well because he pays attention to every word. | work
+m | Magic | low | 3 | fortune teller @ Market | A serious fortune teller who tells people exactly what he sees, even when it is bad. | talk
+m | Magic | high | 1 | flying carpet weaver @ Caravan | A famous carpet weaver who can now easily visit his faraway home. | celebrate
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A man who studies the stars and misses the ones he knew at home. | idle
+m | Magic | high | 3 | magic teacher @ Wizard’s tower | A great teacher of magic who learns as much from his students as they do from him. | talk
+m | Spirit | low | 1 | pilgrim @ Open road | A foreigner who visits the holy places here to learn what people believe. | walk
+m | Spirit | low | 2 | shaman @ Nomad camp | A foreigner who serves a small nomad camp and feels accepted there. | work
+m | Spirit | low | 3 | curse breaker @ Town house | A polite man who helps cursed people and never laughs at their troubles. | talk
+m | Spirit | high | 1 | pilgrim @ Open road | A respected pilgrim who has found peace far away from home. | rest
+m | Spirit | high | 2 | tea master @ Terraced hill | A tea master who is happy with a quiet ceremony where every step has a meaning. | leisure
+m | Spirit | high | 3 | shaman @ Nomad camp | A great shaman who gets along with spirits because they say what they mean. | work
+m | Leadership | low | 1 | caravan leader @ Caravan | A foreigner who leads a small caravan well because he knows how strangers feel. | walk
+m | Leadership | low | 2 | harbour master @ Harbour | A careful man who keeps a small harbour in very good order. | work
+m | Leadership | low | 3 | sheriff @ Town hall | A serious sheriff who often has to ask whether people are fighting or joking. | talk
+m | Leadership | high | 1 | harbour master @ Harbour | A foreigner who runs a great harbour and makes other foreigners feel welcome. | talk
+m | Leadership | high | 2 | royal adviser @ Castle | An adviser the king values because he gives honest answers to every question. | talk
+m | Leadership | high | 3 | ship’s captain @ Ship | A respected captain whose orders are always clear and can only mean one thing. | work
+m | Negotiation | low | 1 | market trader @ Market | A foreign trader who sells goods from his home country and likes explaining them. | talk
+m | Negotiation | low | 2 | postmaster @ Post station | A reliable postmaster who likes helping people stay in touch with faraway family. | idle
+m | Negotiation | low | 3 | harbour master @ Harbour | A foreigner who likes the harbour because ships from his country stop there. | idle
+m | Negotiation | high | 1 | envoy @ Castle | A man who represents his home country and explains the two peoples to each other. | talk
+m | Negotiation | high | 2 | caravan trader @ Caravan | A successful trader who still finds the bargaining customs here puzzling. | talk
+m | Negotiation | high | 3 | antique dealer @ Shop | A well-known dealer who loves old things because they show him how people lived here. | leisure
+m | Intimidation | low | 1 | toll collector @ Post station | A serious man who collects the exact toll and accepts no excuses. | angry
+m | Intimidation | low | 2 | detective @ Town house | A foreign detective who makes people nervous by asking very direct questions. | work
+m | Intimidation | low | 3 | gatekeeper @ Castle | A polite gatekeeper who does not understand why visitors are afraid of him. | idle
+m | Intimidation | high | 1 | detective @ Town house | A famous detective who remembers exactly what everybody said. | talk
+m | Intimidation | high | 2 | tax collector @ Town hall | A feared tax collector who is always correct and always polite. | work
+m | Intimidation | high | 3 | ship’s captain @ Ship | A strict captain who is slowly learning to understand the humour of his sailors. | work
+m | Roguery | low | 1 | relic dealer @ Shop | A foreigner who deals in relics and is fascinated by what people here find holy. | talk
+m | Roguery | low | 2 | court jester @ Castle | A serious man who became a jester without understanding why people laugh at him. | talk
+m | Roguery | low | 3 | treasure hunter @ Open road | A foreigner who follows old treasure maps exactly and sometimes finds something. | walk
+m | Roguery | high | 1 | detective @ Town house | A great detective who notices things that people born here no longer see. | work
+m | Roguery | high | 2 | treasure hunter @ Open road | A famous treasure hunter who cares more about the history than about the gold. | leisure
+m | Roguery | high | 3 | court jester @ Castle | A celebrated jester who studies jokes seriously and is proud when one works. | celebrate
+m | Lore | low | 1 | language teacher @ Town house | A foreigner who enjoys teaching the people here his own language. | talk
+m | Lore | low | 2 | map maker @ Harbour | A careful man who makes maps of a country that is still new to him. | work
+m | Lore | low | 3 | wanderer @ Open road | A curious man who walks from village to village and writes down their customs. | walk
+m | Lore | high | 1 | explorer @ Ship | A famous explorer who is used to being the stranger everywhere. | idle
+m | Lore | high | 2 | historian @ Library | A foreigner who has become a leading expert on the history of this country. | work
+m | Lore | high | 3 | lawyer @ Town hall | A brilliant lawyer who likes the law because its words are exact. | work
+m | Doctor | low | 1 | masseur @ Hot spring | A quiet foreigner who gives good massages and enjoys the warm baths himself. | rest
+m | Doctor | low | 2 | village healer @ Village | A foreign healer who had to earn the trust of the village slowly. | work
+m | Doctor | low | 3 | ship’s doctor @ Ship | A calm ship’s doctor who learns many strange words from the sailors. | talk
+m | Doctor | high | 1 | doctor @ House of healing | A great doctor who listens very carefully to what his patients say. | work
+m | Doctor | high | 2 | apothecary @ Shop | A famous apothecary who sells the medicines of his home country. | idle
+m | Doctor | high | 3 | masseur @ Hot spring | A famous masseur whose strong foreign massage hurts first and helps afterwards. | work
+m | Alchemy | low | 1 | brewer @ Tavern | A foreigner who brews the beer of his home and hopes people will like it. | work
+m | Alchemy | low | 2 | herbalist @ Garden cottage | A man who lives quietly and enjoys learning about the plants of this country. | leisure
+m | Alchemy | low | 3 | moonshiner @ Cabin in the woods | A foreigner who makes strong spirits because at home every family does it. | work
+m | Alchemy | high | 1 | brewer @ Tavern | A master brewer who has made friends here through his beer. | celebrate
+m | Alchemy | high | 2 | alchemist @ Laboratory | A great alchemist who follows every recipe to the letter. | work
+m | Alchemy | high | 3 | herbalist @ Swamp hut | A famous herbalist who likes the swamp because it reminds him of home. | walk
+m | Athletics | low | 1 | wanderer @ Open road | A strong walker who wants to see the whole country with his own eyes. | walk
+m | Athletics | low | 2 | sailor @ Ship | A hard-working sailor who feels at home among men from many countries. | work
+m | Athletics | low | 3 | woodcutter @ Cabin in the woods | A foreigner who enjoys simple work that needs no explaining. | work
+m | Athletics | high | 1 | wanderer @ Open road | A tireless traveller who is always welcomed by strangers and still surprised by it. | talk
+m | Athletics | high | 2 | strongman @ Circus | A famous strongman who takes his act very seriously and enjoys the applause. | celebrate
+m | Athletics | high | 3 | masseur @ Hot spring | A very strong masseur who has learned to ask people exactly where it hurts. | talk
+m | Survival | low | 1 | guide @ Nomad camp | A good guide who gives travellers exact directions and expects them to follow them. | talk
+m | Survival | low | 2 | wanderer @ Open road | A man who lives simply on the road and is sometimes homesick. | rest
+m | Survival | low | 3 | reindeer herder @ Nomad camp | A foreigner who lives with the herders and slowly learns their way of life. | work
+m | Survival | high | 1 | explorer @ Open road | A great explorer who wants to tell his people at home about these lands. | walk
+m | Survival | high | 2 | ship’s captain @ Ship | An experienced captain who sails the long route between his old home and his new one. | work
+m | Survival | high | 3 | wanderer @ Open road | A man who can live anywhere but no longer knows which country is home. | idle
+m | Nature | low | 1 | date grower @ Nomad camp | A foreigner who grows dates and is glad to have work that feeds people. | work
+m | Nature | low | 2 | farmer @ Farm | A foreigner who farms as they do at home, which puzzles his neighbours. | work
+m | Nature | low | 3 | mushroom grower @ Cave home | A quiet man who likes growing mushrooms but misses having people to study. | idle
+m | Nature | high | 1 | tea master @ Terraced hill | A respected tea master who enjoys teaching his guests about tea. | talk
+m | Nature | high | 2 | forest sage @ Sacred grove | A wise man who gives plain advice that people take for deep riddles. | talk
+m | Nature | high | 3 | falconer @ Beast yard | A great falconer who likes that a falcon obeys the exact word. | work
+m | Animal Handling | low | 1 | camel driver @ Caravan | A patient man who drives camels and finds them an interesting change from goats. | walk
+m | Animal Handling | low | 2 | reindeer herder @ Nomad camp | A foreigner who lives a quiet life with his reindeer and is content. | rest
+m | Animal Handling | low | 3 | goose keeper @ Village | A serious man who looks after the village geese and takes the job very seriously. | angry
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous breeder who raises the horses of his home country here. | work
+m | Animal Handling | high | 2 | snake charmer @ Market | A great snake charmer who is happy to show people an art from his home. | work
+m | Animal Handling | high | 3 | animal doctor @ Village | An excellent animal doctor who finds animals easier to understand than their owners. | work
+m | Cooking | low | 1 | noodle cook @ Market | A foreigner who cooks the noodles of his home and is less homesick because of it. | work
+m | Cooking | low | 2 | cheese maker @ Farm | A man who makes goat cheese just as his family does at home. | work
+m | Cooking | low | 3 | barkeep @ Tavern | A curious barkeep who listens to his guests and learns how people here talk. | talk
+m | Cooking | high | 1 | ship’s cook @ Ship | A great ship’s cook who learns a new dish in every country. | work
+m | Cooking | high | 2 | innkeeper @ Tavern | A foreigner whose famous inn treats every stranger as an honoured guest. | talk
+m | Cooking | high | 3 | cheese maker @ Ranch | A master cheese maker who is proud that people here love his foreign cheese. | celebrate
+m | Mining | low | 1 | archaeologist @ Old ruins | A foreigner who digs in old ruins to learn about the people who lived there. | work
+m | Mining | low | 2 | miner @ Mining town | A hard-working miner who found real friends among the other miners. | rest
+m | Mining | low | 3 | builder @ Village | A reliable builder who builds exactly what people ask for. | work
+m | Mining | high | 1 | archaeologist @ Library | A famous archaeologist who writes careful books about the old peoples of this land. | leisure
+m | Mining | high | 2 | treasure hunter @ Open road | A great digger who travels far for old treasures and enjoys the search. | walk
+m | Mining | high | 3 | stonemason @ Workshop | A master stonemason who works in the style of his home country. | work
+m | Smithing | low | 1 | blacksmith @ Village | A foreign smith who likes being useful to his village every day. | work
+m | Smithing | low | 2 | tinker @ Market | A man who likes repairing the strange household things that people here use. | work
+m | Smithing | low | 3 | farrier @ Post station | A good farrier who likes asking the travellers where they come from. | talk
+m | Smithing | high | 1 | blacksmith @ Village | A master smith who could work anywhere but has grown fond of his village. | rest
+m | Smithing | high | 2 | weaponsmith @ Workshop | A famous weaponsmith who joins the methods of his home with those from here. | work
+m | Smithing | high | 3 | inventor @ Laboratory | A great inventor who builds things that are common at home but new here. | work
+m | Crafting | low | 1 | kettle maker @ Workshop | A quiet craftsman who makes plain, good kettles and is satisfied with that. | work
+m | Crafting | low | 2 | carpenter @ Village | A careful carpenter who asks many questions before he starts to work. | talk
+m | Crafting | low | 3 | puppeteer @ Market | A foreigner who shows people the old stories of his home with puppets. | work
+m | Crafting | high | 1 | architect @ Town house | A famous architect who studies how people live before he builds for them. | work
+m | Crafting | high | 2 | instrument maker @ Workshop | A master who makes the instruments of his home for musicians here. | leisure
+m | Crafting | high | 3 | carpenter @ Village | A master carpenter who has finally built a house of his own here. | rest
+m | Tailoring | low | 1 | flying carpet weaver @ Caravan | A foreigner who weaves carpets with the patterns of his home. | work
+m | Tailoring | low | 2 | shoemaker @ Village | A village shoemaker who gets to know people through their shoes. | work
+m | Tailoring | low | 3 | clothes mender @ Market | A polite man who mends clothes and enjoys talking with his customers. | talk
+m | Tailoring | high | 1 | flying carpet weaver @ Caravan | A great carpet weaver who has customers in more countries than he can count. | talk
+m | Tailoring | high | 2 | tapestry weaver @ Castle | A master weaver who shows the history of this country as a foreigner sees it. | work
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who studies what each hat means to the people here. | work
+m | Artistry | low | 1 | clown @ Circus | A serious man who is a good clown because he never tries to be funny. | idle
+m | Artistry | low | 2 | musician @ Nomad camp | A foreigner who plays the songs of his home and learns those of the nomads. | work
+m | Artistry | low | 3 | novelist @ Town house | A foreigner who writes simple novels in a language that he is still learning. | work
+m | Artistry | high | 1 | novelist @ Town house | A famous novelist who writes about the people here, and they recognise themselves. | work
+m | Artistry | high | 2 | musician @ Nomad camp | A great musician who is understood everywhere because music needs no words. | celebrate
+m | Artistry | high | 3 | tapestry weaver @ Workshop | A great artist who puts his memories of home into his tapestries. | work
+w | Melee | low | 1 | wrestling coach @ Fighting school | A foreign woman who teaches wrestling and is very polite to everybody she throws. | work
+w | Melee | low | 2 | caravan guard @ Caravan | A serious guard who enjoys learning about the travellers she protects. | walk
+w | Melee | low | 3 | monster hunter @ Village | A foreigner who protects a village and has become one of its people. | attack
+w | Melee | high | 1 | sword teacher @ Fighting school | A master who teaches the sword style of her faraway country. | work
+w | Melee | high | 2 | arena champion @ Arena | A famous champion who likes winning but is puzzled by her fans. | celebrate
+w | Melee | high | 3 | weaponsmith @ Workshop | A former fighter who makes excellent foreign swords and is proud of them. | leisure
+w | Ranged | low | 1 | trick archer @ Circus | A serious archer who likes the circus because everybody there comes from somewhere else. | work
+w | Ranged | low | 2 | caravan guard @ Caravan | A watchful archer who likes seeing a little more of this country every day. | idle
+w | Ranged | low | 3 | bowyer @ Workshop | A patient woman who makes good bows and enjoys the quiet work. | work
+w | Ranged | high | 1 | trick archer @ Circus | A famous archer who is still surprised that people cheer so loudly for her. | celebrate
+w | Ranged | high | 2 | royal champion @ Castle | A foreign archer who serves a queen and takes her oath completely seriously. | attack
+w | Ranged | high | 3 | falconer @ Castle | A great falconer who teaches the nobles how falcons are kept in her country. | talk
+w | Magic | low | 1 | flying carpet weaver @ Caravan | A foreigner who makes flying carpets and likes talking with people on the way. | talk
+w | Magic | low | 2 | village wizard @ Village | A village wizard who grants people exactly what they ask for. | work
+w | Magic | low | 3 | enchanter @ Workshop | A careful enchanter who likes magic because every word in it matters. | work
+w | Magic | high | 1 | flying carpet weaver @ Shop | A famous carpet weaver who brought an old craft of her country here. | work
+w | Magic | high | 2 | star watcher @ Wizard’s tower | A great star watcher who is content because the sky is the same everywhere. | rest
+w | Magic | high | 3 | court wizard @ Castle | A powerful court wizard who finds court manners harder than magic. | idle
+w | Spirit | low | 1 | pilgrim @ Open road | A serious pilgrim who learns a new prayer in every place she visits. | walk
+w | Spirit | low | 2 | ghost keeper @ Graveyard | A polite woman who is kind to ghosts and asks them about old times. | talk
+w | Spirit | low | 3 | shaman @ Nomad camp | A foreigner who practises the old faith of her home among the nomads. | work
+w | Spirit | high | 1 | pilgrim @ Open road | A well-known pilgrim who is homesick but does not want to stop travelling yet. | rest
+w | Spirit | high | 2 | shaman @ Nomad camp | A great shaman whom people trust because she never promises too much. | talk
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A famous ghost keeper who understands that ghosts feel like strangers here too. | work
+w | Leadership | low | 1 | caravan leader @ Nomad camp | A calm leader who asks her people for advice and writes it all down. | talk
+w | Leadership | low | 2 | harbour master @ Harbour | A strict harbour master who gets cross when captains do not keep their word. | angry
+w | Leadership | low | 3 | farm overseer @ Farm | A foreigner who runs a farm fairly and is learning how things are done here. | walk
+w | Leadership | high | 1 | guild master @ Town hall | A foreigner who is proud that the guild chose her as its leader. | celebrate
+w | Leadership | high | 2 | judge @ Town hall | A respected judge who is fair because she takes everybody at their word. | work
+w | Leadership | high | 3 | theatre owner @ Theatre | A successful theatre owner who loves plays because they explain people to her. | leisure
+w | Negotiation | low | 1 | shopkeeper @ Shop | A polite shopkeeper who enjoys getting to know her neighbours. | talk
+w | Negotiation | low | 2 | market trader @ Market | An honest trader who tells her customers exactly what is wrong with her goods. | talk
+w | Negotiation | low | 3 | toll collector @ Post station | A curious toll collector who asks every traveller too many questions. | talk
+w | Negotiation | high | 1 | envoy @ Castle | An excellent envoy who makes sure that both sides mean the same thing. | work
+w | Negotiation | high | 2 | lawyer @ Town hall | A top lawyer who wins because she reads every word of a contract. | work
+w | Negotiation | high | 3 | caravan trader @ Caravan | A rich trader who brings the goods of her country to people here. | walk
+w | Intimidation | low | 1 | toll collector @ Post station | A stern woman who is never fooled because she only believes the coins. | idle
+w | Intimidation | low | 2 | detective @ Town house | A foreign detective who solves small cases by asking again and again. | talk
+w | Intimidation | low | 3 | auctioneer @ Market | A serious auctioneer whose firm voice makes people behave at her auctions. | work
+w | Intimidation | high | 1 | judge @ Town hall | A feared judge who allows no jokes because she does not understand them. | angry
+w | Intimidation | high | 2 | debt collector @ Town house | A well-known debt collector who holds people to exactly what they promised. | work
+w | Intimidation | high | 3 | detective @ Town house | A famous detective who seems frightening but only wants to understand people. | idle
+w | Roguery | low | 1 | detective @ Town house | A curious woman who is happy that watching people is now her job. | work
+w | Roguery | low | 2 | relic dealer @ Shop | A foreigner who loves old relics and wants to know the story behind each one. | leisure
+w | Roguery | low | 3 | court jester @ Castle | A serious jester who makes people laugh by simply asking honest questions. | talk
+w | Roguery | high | 1 | treasure hunter @ Open road | A great treasure hunter who reads old riddles word for word. | work
+w | Roguery | high | 2 | detective @ Town house | A great detective who can spot a lie but not a joke. | work
+w | Roguery | high | 3 | spy @ Tavern | A successful spy because nobody suspects a foreigner who asks questions all day. | talk
+w | Lore | low | 1 | language teacher @ Town house | A foreigner who teaches other newcomers the language that she had to learn herself. | work
+w | Lore | low | 2 | archaeologist @ Library | A patient woman who is happy studying old things among books. | leisure
+w | Lore | low | 3 | novelist @ Town house | A foreigner who writes about her adventures for the people at home. | work
+w | Lore | high | 1 | explorer @ Open road | A famous explorer who describes every people she meets with great respect. | walk
+w | Lore | high | 2 | novelist @ Town house | A famous novelist whose serious books are read here as comedies. | idle
+w | Lore | high | 3 | map maker @ Harbour | A great map maker who made the first good map from here to her country. | work
+w | Doctor | low | 1 | herbalist @ Garden cottage | A foreigner who grows the healing herbs of her home in a small garden. | work
+w | Doctor | low | 2 | village healer @ Village | A serious healer who cares for her village and always tells people the truth. | talk
+w | Doctor | low | 3 | bath keeper @ Hot spring | A foreigner who keeps the baths clean and enjoys how peaceful people are there. | idle
+w | Doctor | high | 1 | animal doctor @ Farm | A great animal doctor who treats every animal as politely as a person. | work
+w | Doctor | high | 2 | doctor @ House of healing | A famous doctor who has learned that patients also need kind words. | talk
+w | Doctor | high | 3 | apothecary @ Shop | A leading apothecary who studies the home remedies of the people here. | work
+w | Alchemy | low | 1 | apothecary @ Shop | A careful apothecary who explains every medicine very exactly to her customers. | talk
+w | Alchemy | low | 2 | moonshiner @ Cabin in the woods | A foreigner who makes the strong drink of her home and is proud of it. | celebrate
+w | Alchemy | low | 3 | herbalist @ Garden cottage | A curious woman who collects local herbs and the odd names people give them. | leisure
+w | Alchemy | high | 1 | apothecary @ Shop | A famous apothecary who works long days and is glad to help so many people. | rest
+w | Alchemy | high | 2 | firework maker @ Laboratory | A great firework maker who loves seeing the people here happy together. | celebrate
+w | Alchemy | high | 3 | witch @ Swamp hut | A powerful witch who is lonely in the swamp because people fear the foreigner. | idle
+w | Athletics | low | 1 | wanderer @ Open road | A curious woman who walks through the country and stays wherever people are friendly. | walk
+w | Athletics | low | 2 | ferryman @ Village | A strong ferrywoman who likes hearing the talk of the people she takes across. | work
+w | Athletics | low | 3 | builder @ Village | A strong foreigner who helps build houses and feels part of the village. | work
+w | Athletics | high | 1 | wanderer @ Open road | A famous walker who wants to visit every country before she goes home. | walk
+w | Athletics | high | 2 | mountain guide @ Mountain hut | A great mountain guide who grew up in mountains and feels at home there. | work
+w | Athletics | high | 3 | juggler @ Circus | A brilliant juggler who practises seriously and never smiles during her show. | work
+w | Survival | low | 1 | fisher @ Fishing village | A foreigner who fishes every day and likes the calm people of the village. | work
+w | Survival | low | 2 | wanderer @ Open road | A woman who lives on the road and depends on the kindness of strangers. | talk
+w | Survival | low | 3 | reindeer herder @ Nomad camp | A foreigner who likes life with the nomads because it is much like home. | work
+w | Survival | high | 1 | explorer @ Ship | A great explorer who is happiest when she arrives somewhere completely unknown. | celebrate
+w | Survival | high | 2 | mountain guide @ Mountain hut | A top mountain guide who gives exact orders and gets cross when people ignore them. | angry
+w | Survival | high | 3 | wanderer @ Open road | A skilled traveller who is slowly walking the long way home. | walk
+w | Nature | low | 1 | date grower @ Nomad camp | A foreigner who enjoys growing a fruit that nobody knows in her country. | work
+w | Nature | low | 2 | miller @ Farm | A hard-working miller who is glad to have a steady place in this country. | rest
+w | Nature | low | 3 | truffle hunter @ Village | A woman who finds good truffles but wonders why people here pay so much for them. | work
+w | Nature | high | 1 | tea master @ Terraced hill | A famous tea master who brought the tea customs of her home with her. | work
+w | Nature | high | 2 | druid @ Sacred grove | A great druid who asks the trees politely and listens to them with patience. | idle
+w | Nature | high | 3 | rare flower breeder @ Garden cottage | A famous breeder who grows flowers from her home in foreign soil. | work
+w | Animal Handling | low | 1 | reindeer herder @ Nomad camp | A calm woman who takes good care of her reindeer and likes the simple life. | walk
+w | Animal Handling | low | 2 | camel driver @ Caravan | A polite camel driver who has trouble with camels that do not listen. | angry
+w | Animal Handling | low | 3 | pig breeder @ Farm | A foreigner who raises pigs and has grown very fond of them. | work
+w | Animal Handling | high | 1 | falconer @ Castle | A respected falconer who is glad that her birds do not care where she comes from. | work
+w | Animal Handling | high | 2 | snake charmer @ Market | A famous snake charmer who studies the crowd as closely as the snakes. | work
+w | Animal Handling | high | 3 | griffin keeper @ Beast yard | A great griffin keeper who loves these animals because her country has none. | work
+w | Cooking | low | 1 | noodle cook @ Market | A foreign cook who is happy when people here try her food. | work
+w | Cooking | low | 2 | innkeeper @ Tavern | A curious innkeeper who likes having new people to talk to every evening. | talk
+w | Cooking | low | 3 | bath keeper @ Hot spring | A foreigner who runs a bathhouse with the strict bathing rules of her country. | talk
+w | Cooking | high | 1 | sweet maker @ Shop | A master sweet maker who makes the sweets she misses from home. | work
+w | Cooking | high | 2 | cheese maker @ Farm | A famous cheese maker who still thinks the cheese at home is better. | work
+w | Cooking | high | 3 | innkeeper @ Tavern | A foreigner whose famous inn has become a second home for travellers. | rest
+w | Mining | low | 1 | archaeologist @ Library | A serious woman who studies old finds and writes down every small detail. | work
+w | Mining | low | 2 | treasure hunter @ Open road | A foreigner who believes in hard digging and finds enough to live on. | walk
+w | Mining | low | 3 | quarry worker @ Mining town | A strong woman who works hard in the quarry and enjoys the evenings with the others. | rest
+w | Mining | high | 1 | archaeologist @ Old ruins | A famous archaeologist who wants to know how the people here became who they are. | work
+w | Mining | high | 2 | gem cutter @ Shop | A master gem cutter who likes calm, exact work with no misunderstandings. | work
+w | Mining | high | 3 | tunnel builder @ Town house | A famous tunnel builder who plans everything exactly and is proud of her tunnels. | celebrate
+w | Smithing | low | 1 | tinker @ Market | A friendly foreigner who repairs pots and learns new words from her customers. | work
+w | Smithing | low | 2 | kettle maker @ Workshop | A foreigner who makes kettles in a shape that people here find strange. | work
+w | Smithing | low | 3 | farrier @ Ranch | A serious farrier who is good with horses and speaks to them in her own language. | work
+w | Smithing | high | 1 | bell founder @ Workshop | A master bell founder who is moved when a whole town hears her work. | idle
+w | Smithing | high | 2 | inventor @ Laboratory | A famous inventor who makes useful things after watching how people here live. | work
+w | Smithing | high | 3 | blacksmith @ Village | A great smith who was once the foreigner and is now simply the village smith. | work
+w | Crafting | low | 1 | potter @ Village | A quiet potter who makes simple pots with the patterns of her home. | work
+w | Crafting | low | 2 | toymaker @ Shop | A serious toymaker who makes the toys she knew in her own country. | work
+w | Crafting | low | 3 | kettle maker @ Workshop | A good craftswoman who enjoys her work and drinks a lot of tea. | leisure
+w | Crafting | high | 1 | instrument maker @ Workshop | A master instrument maker who loves the music of both her countries. | leisure
+w | Crafting | high | 2 | inventor @ Laboratory | A great inventor who keeps asking why things here are done as they are. | talk
+w | Crafting | high | 3 | carpenter @ Village | A master carpenter who builds exactly to the plan and never guesses. | work
+w | Tailoring | low | 1 | flying carpet weaver @ Caravan | A foreigner who weaves while she travels and likes both equally. | work
+w | Tailoring | low | 2 | maid @ Manor | A polite maid who follows every order word for word. | idle
+w | Tailoring | low | 3 | weaver @ Village | A weaver who enjoys sitting and working with the other women of the village. | work
+w | Tailoring | high | 1 | flying carpet weaver @ Shop | A master weaver whose carpets are famous for being completely safe. | talk
+w | Tailoring | high | 2 | weaver @ Village | A great weaver who teaches the village the weaving of her home. | work
+w | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who tells her customers honestly when a hat looks bad. | talk
+w | Artistry | low | 1 | storyteller @ Nomad camp | A foreigner who tells the nomads the stories of her country. | talk
+w | Artistry | low | 2 | clown @ Circus | A serious woman who does not mind being laughed at because people are happy. | celebrate
+w | Artistry | low | 3 | painter @ Art studio | A painter who paints ordinary people here because she finds them so interesting. | work
+w | Artistry | high | 1 | novelist @ Town house | A great novelist who writes about what it is like to be a stranger. | work
+w | Artistry | high | 2 | court painter @ Castle | A famous court painter who paints the nobles exactly as they look. | work
+w | Artistry | high | 3 | cake maker @ Bakery | A famous cake maker who likes learning what people here celebrate. | work

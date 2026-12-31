@@ -1,0 +1,252 @@
+m | Melee | low | 1 | masked avenger @ Town house | A proud man who protects his neighbours in secret and denies it by day. | attack
+m | Melee | low | 2 | sword teacher @ Fighting school | A strict sword teacher who worries about his students getting hurt. | angry
+m | Melee | low | 3 | weaponsmith @ Workshop | A prickly man who makes honest swords and is quietly proud of them. | idle
+m | Melee | high | 1 | arena trainer @ Arena | A sharp-tongued trainer who wants all his fighters to come back alive. | angry
+m | Melee | high | 2 | masked avenger @ Town house | A famous masked hero who is glad nobody can thank him in person. | attack
+m | Melee | high | 3 | royal champion @ Castle | A proud champion who is devoted to his queen and too embarrassed to say so. | idle
+m | Ranged | low | 1 | bowyer @ Workshop | A man who makes good bows and gets flustered when customers praise them. | talk
+m | Ranged | low | 2 | caravan guard @ Caravan | A guard who grumbles at the travellers and never lets them out of his sight. | walk
+m | Ranged | low | 3 | falconer @ Beast yard | A prickly man who is much softer with his falcons than with people. | idle
+m | Ranged | high | 1 | archery teacher @ Fighting school | A great archer who finds it hard to tell his students they did well. | work
+m | Ranged | high | 2 | royal champion @ Castle | A royal champion who loves winning but cannot bear the compliments. | work
+m | Ranged | high | 3 | bowyer @ Workshop | A famous bowyer who is proud of his work and quickly hurt by criticism. | angry
+m | Magic | low | 1 | enchanter @ Workshop | A man who puts protective spells on things because he worries about their owners. | work
+m | Magic | low | 2 | village wizard @ Village | A village wizard who complains about every request and helps every time. | talk
+m | Magic | low | 3 | curse breaker @ Town house | A man who scolds people for getting cursed and then carefully frees them. | angry
+m | Magic | high | 1 | enchanter @ Workshop | A master enchanter who enjoys the quiet work and avoids his admirers. | work
+m | Magic | high | 2 | magic teacher @ Wizard’s tower | A great magic teacher who is hard on his students and secretly proud of them. | talk
+m | Magic | high | 3 | curse breaker @ Town house | A famous curse breaker who pretends that he only does it for his name. | idle
+m | Spirit | low | 1 | ghost keeper @ Graveyard | A man who claims the ghosts annoy him but would miss them. | talk
+m | Spirit | low | 2 | curse breaker @ Town house | A curse breaker who gets embarrassed when relieved people cry and thank him. | idle
+m | Spirit | low | 3 | bell ringer @ Temple | A proud man who rings the temple bell and is never late. | idle
+m | Spirit | high | 1 | ghost keeper @ Graveyard | A master of ghosts who cares deeply about giving the dead some peace. | work
+m | Spirit | high | 2 | curse breaker @ Town house | A great curse breaker who takes on hopeless cases because he cannot say no. | work
+m | Spirit | high | 3 | tea master @ Terraced hill | A prickly man who finds that serving tea makes him calmer. | rest
+m | Leadership | low | 1 | drill sergeant @ Fighting school | A drill sergeant who shouts at his recruits because he is afraid for them. | work
+m | Leadership | low | 2 | dock foreman @ Harbour | A snappy foreman who makes sure that his dock workers do not overwork. | angry
+m | Leadership | low | 3 | farm overseer @ Farm | A man who complains about farm life and has come to love it. | walk
+m | Leadership | high | 1 | drill sergeant @ Fighting school | A famous sergeant whose soldiers have found out that he is kind. | angry
+m | Leadership | high | 2 | lord @ Manor | A proud lord who looks after his people and calls it only his duty. | idle
+m | Leadership | high | 3 | hospital head @ House of healing | A strict hospital head who cannot stop worrying about the patients. | walk
+m | Negotiation | low | 1 | flower seller @ Market | A man who loves flowers and is embarrassed to be seen selling them. | idle
+m | Negotiation | low | 2 | innkeeper @ Tavern | A grumpy innkeeper who never turns away anyone who needs a bed. | talk
+m | Negotiation | low | 3 | shopkeeper @ Shop | A shopkeeper who is short with his customers and always gives them fair prices. | work
+m | Negotiation | high | 1 | lawyer @ Town hall | A brilliant lawyer who fights hardest for people who cannot pay him. | work
+m | Negotiation | high | 2 | innkeeper @ Tavern | A man whose inn is famous for good beds and a rude host. | angry
+m | Negotiation | high | 3 | antique dealer @ Shop | A proud antique dealer who gets too fond of his things to sell them. | idle
+m | Intimidation | low | 1 | bouncer @ Tavern | A bouncer who throws drunk people out and then worries whether they got home. | work
+m | Intimidation | low | 2 | masked avenger @ Town house | A man who finds it easier to be kind when he wears a mask. | idle
+m | Intimidation | low | 3 | drill sergeant @ Fighting school | A sergeant who would rather be feared by his recruits than liked. | angry
+m | Intimidation | high | 1 | drill sergeant @ Fighting school | The most feared sergeant in the land, who misses his recruits when they leave. | work
+m | Intimidation | high | 2 | masked avenger @ Town house | A masked man who terrifies criminals and gets shy around the people he saves. | attack
+m | Intimidation | high | 3 | captain of the guard @ Castle | A stern captain who is always angry when his guards take risks. | angry
+m | Roguery | low | 1 | masked avenger @ Town house | A man who secretly takes back what was stolen from poor people. | walk
+m | Roguery | low | 2 | pawnbroker @ Shop | A pawnbroker who acts hard but pays people more than he should. | talk
+m | Roguery | low | 3 | locksmith @ Shop | A locksmith who is proud that his locks keep the neighbours safe. | work
+m | Roguery | high | 1 | masked avenger @ Town house | A legendary masked man who gets cross when people call him a hero. | angry
+m | Roguery | high | 2 | thief @ Town house | A master thief who gives most of it away and would never admit it. | walk
+m | Roguery | high | 3 | detective @ Town house | A famous detective who says he likes puzzles but really cares about the victims. | walk
+m | Lore | low | 1 | bookseller @ Shop | A bookseller who is happiest when somebody likes a book he recommended. | talk
+m | Lore | low | 2 | librarian @ Library | A librarian who snaps at noisy visitors and enjoys the quiet. | angry
+m | Lore | low | 3 | language teacher @ Town house | An impatient language teacher who still never gives up on a student. | work
+m | Lore | high | 1 | lawyer @ Town hall | A learned lawyer who is too proud to ever lose a case. | work
+m | Lore | high | 2 | librarian @ Library | The head of a great library, who loves books and hides his love stories. | work
+m | Lore | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who misses having company but will not say it. | walk
+m | Doctor | low | 1 | doctor @ House of healing | A doctor who scolds his patients because he hates seeing them suffer. | angry
+m | Doctor | low | 2 | village healer @ Village | A village healer who checks on everybody and says he was just passing. | walk
+m | Doctor | low | 3 | animal doctor @ Village | An animal doctor who likes his patients because they never thank him. | work
+m | Doctor | high | 1 | doctor @ House of healing | A great doctor with bad manners whom his patients trust completely. | work
+m | Doctor | high | 2 | surgeon @ House of healing | A brilliant surgeon who stays calm at work and is shaken afterwards. | rest
+m | Doctor | high | 3 | animal doctor @ Village | A famous animal doctor who is gentle with animals and rude to careless owners. | angry
+m | Alchemy | low | 1 | apothecary @ House of healing | An apothecary who mixes medicine carefully and nags people to take it. | talk
+m | Alchemy | low | 2 | potion maker @ Laboratory | A potion maker who likes working alone, where nobody can fluster him. | work
+m | Alchemy | low | 3 | candle maker @ Workshop | A prickly man who makes simple candles and leads a quiet life. | rest
+m | Alchemy | high | 1 | apothecary @ House of healing | A master apothecary who works through the night when somebody is very ill. | work
+m | Alchemy | high | 2 | potion maker @ Laboratory | A famous potion maker who cannot stand anyone doubting his potions. | angry
+m | Alchemy | high | 3 | perfume maker @ Shop | A famous perfume maker who blushes when couples buy from him. | talk
+m | Athletics | low | 1 | mountain guide @ Mountain hut | A mountain guide who grumbles about slow walkers and always waits for them. | idle
+m | Athletics | low | 2 | wrestling coach @ Fighting school | A tough wrestling coach who is more nervous before a match than his wrestlers. | talk
+m | Athletics | low | 3 | messenger @ Post station | A fast messenger who is proud of never losing a letter. | walk
+m | Athletics | high | 1 | mountain rescuer @ Mountain hut | A great rescuer who is furious with the people he saves, out of worry. | angry
+m | Athletics | high | 2 | wrestling coach @ Fighting school | A coach of champions who cheers loudly and is embarrassed about it later. | celebrate
+m | Athletics | high | 3 | surfer @ Fishing village | A proud surfer who pretends not to notice his admirers on the beach. | leisure
+m | Survival | low | 1 | mountain guide @ Mountain hut | A guide who likes the mountains and is slowly getting used to the company. | walk
+m | Survival | low | 2 | lighthouse keeper @ Harbour | A man who keeps the light burning because he worries about the sailors. | idle
+m | Survival | low | 3 | trapper @ Cabin in the woods | A proud man who lives alone in the woods and gets lonely. | rest
+m | Survival | high | 1 | mountain guide @ Mountain hut | The best mountain guide there is, who has never left anyone behind. | walk
+m | Survival | high | 2 | griffin keeper @ Beast yard | A man who understands griffins well because they are as proud as he is. | talk
+m | Survival | high | 3 | monster hunter @ Village | A great monster hunter who protects one village because he has grown fond of it. | attack
+m | Nature | low | 1 | fruit grower @ Farm | A fruit grower who gives fruit away and says he had too much. | talk
+m | Nature | low | 2 | herbalist @ Garden cottage | A herbalist who enjoys his garden and pretends that visitors disturb him. | work
+m | Nature | low | 3 | flower seller @ Garden cottage | A man who grows and sells flowers and is teased for being romantic. | angry
+m | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous flower breeder who names his flowers after someone and denies it. | work
+m | Nature | high | 2 | herbalist @ Swamp hut | A great herbalist who moved far away but still helps everyone who comes. | idle
+m | Nature | high | 3 | falconer @ Castle | A castle falconer who is very proud of his birds and shows it. | celebrate
+m | Animal Handling | low | 1 | animal doctor @ Village | A man who says he dislikes animals and sits up all night with sick ones. | rest
+m | Animal Handling | low | 2 | farrier @ Ranch | A farrier who works carefully and tells owners off for neglecting their horses. | angry
+m | Animal Handling | low | 3 | horse breeder @ Ranch | A horse breeder who hates saying goodbye to the horses he sells. | work
+m | Animal Handling | high | 1 | riding teacher @ Ranch | A famous riding teacher who is strict because he fears that somebody will fall. | talk
+m | Animal Handling | high | 2 | dog trainer @ Village | A master dog trainer whose dogs show him the love he cannot show back. | work
+m | Animal Handling | high | 3 | falconer @ Castle | A famous falconer who is kept busy at court and likes the birds better. | work
+m | Cooking | low | 1 | noodle cook @ Market | A noodle cook who gives big portions and snaps at anyone who notices. | angry
+m | Cooking | low | 2 | baker @ Bakery | A baker who gets up early and enjoys feeding his town. | work
+m | Cooking | low | 3 | butler @ Manor | A sharp-tongued butler who takes very good care of his household. | talk
+m | Cooking | high | 1 | baker @ Bakery | A famous baker who waits anxiously to hear if people like his bread. | idle
+m | Cooking | high | 2 | palace cook @ Castle | A palace cook who is strict in his kitchen and feeds his helpers well. | work
+m | Cooking | high | 3 | sweet maker @ Shop | A proud man who makes wonderful sweets and is shy about loving them himself. | leisure
+m | Mining | low | 1 | stonemason @ Workshop | A stonemason who likes stone because it never asks how he feels. | work
+m | Mining | low | 2 | mine foreman @ Mining town | A gruff foreman who counts his miners every evening to be sure. | idle
+m | Mining | low | 3 | gem hunter @ Mining town | A gem hunter who really wants to find a stone for someone he likes. | work
+m | Mining | high | 1 | gem cutter @ Workshop | A master gem cutter who is never satisfied with his own work. | idle
+m | Mining | high | 2 | stonemason @ Workshop | A famous stonemason who is proud that his buildings keep people safe. | work
+m | Mining | high | 3 | mine foreman @ Mining town | A great foreman who fights with the owners to keep his miners safe. | angry
+m | Smithing | low | 1 | blacksmith @ Workshop | A blacksmith who repairs things for free and says it was hardly any work. | talk
+m | Smithing | low | 2 | goldsmith @ Workshop | A goldsmith who makes wedding rings and finds all the romance embarrassing. | work
+m | Smithing | low | 3 | locksmith @ Shop | A locksmith who scolds people for losing their keys and always comes to help. | angry
+m | Smithing | high | 1 | weaponsmith @ Workshop | A great weaponsmith who makes his best weapons for people he worries about. | work
+m | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith who puts into his jewellery what he cannot say aloud. | idle
+m | Smithing | high | 3 | blacksmith @ Workshop | A master blacksmith who is hard to please and proud of his name. | work
+m | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who cannot stand seeing people walk around in bad shoes. | work
+m | Crafting | low | 2 | toymaker @ Shop | A prickly man who makes toys and enjoys it more than he admits. | work
+m | Crafting | low | 3 | bowyer @ Workshop | A bowyer who likes his steady work and wants no fuss about it. | rest
+m | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who is embarrassed that everyone now thinks he is sweet. | angry
+m | Crafting | high | 2 | bowyer @ Workshop | A master bowyer who refuses to sell a bow that does not suit the buyer. | talk
+m | Crafting | high | 3 | clockmaker @ Workshop | A great clockmaker who understands clocks much better than his own feelings. | work
+m | Tailoring | low | 1 | tailor @ Shop | A tailor who is blunt about bad clothes and makes people look good. | talk
+m | Tailoring | low | 2 | shoemaker @ Workshop | A shoemaker who is glad to have found a peaceful trade. | rest
+m | Tailoring | low | 3 | clothes mender @ Village | A man who mends clothes for the village and complains about every hole. | work
+m | Tailoring | high | 1 | tailor @ Shop | A famous tailor who takes any complaint about his clothes as an insult. | angry
+m | Tailoring | high | 2 | hat maker @ Shop | A great hat maker who is secretly delighted when people wear his hats. | celebrate
+m | Tailoring | high | 3 | court tailor @ Shop | A court tailor who gets flustered when he has to measure noble ladies. | talk
+m | Artistry | low | 1 | goldsmith @ Workshop | A goldsmith who makes pretty things and pretends that they are nothing special. | idle
+m | Artistry | low | 2 | novelist @ Town house | A man who writes love stories and hopes his friends never find out. | work
+m | Artistry | low | 3 | musician @ Theatre | A musician who plays with much more feeling than he ever talks. | work
+m | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who loves making cakes for other people’s happy days. | idle
+m | Artistry | high | 2 | goldsmith @ Workshop | A goldsmith for kings who is proud, picky and rarely happy with a piece. | angry
+m | Artistry | high | 3 | opera singer @ Theatre | A great opera singer who loves the stage and dreads the flowers afterwards. | work
+w | Melee | low | 1 | masked avenger @ Town house | A woman who guards her street at night and says she just cannot sleep. | walk
+w | Melee | low | 2 | sword teacher @ Fighting school | A haughty sword teacher who finds that she likes her students. | work
+w | Melee | low | 3 | gatekeeper @ Castle | A sharp gatekeeper who is rude to visitors and lets nobody freeze outside. | talk
+w | Melee | high | 1 | sword teacher @ Fighting school | A famous swordswoman who gives praise so rarely that her students treasure it. | talk
+w | Melee | high | 2 | masked avenger @ Town house | A famous masked heroine who gets angry when people say she has a soft heart. | angry
+w | Melee | high | 3 | royal champion @ Castle | A proud royal champion who accepts every challenge and hates to lose. | attack
+w | Ranged | low | 1 | gatekeeper @ Castle | A gatekeeper who takes offence easily and takes her duty very seriously. | angry
+w | Ranged | low | 2 | falconer @ Castle | A haughty woman who adores her falcons when nobody is looking. | idle
+w | Ranged | low | 3 | gunsmith @ Workshop | A gunsmith who lectures every buyer about safety because she cares. | talk
+w | Ranged | high | 1 | archery teacher @ Fighting school | A master archer who stays late with the weak students and makes excuses for it. | work
+w | Ranged | high | 2 | shooting champion @ Arena | A shooting champion who loves to win and pretends that it was nothing. | celebrate
+w | Ranged | high | 3 | falconer @ Castle | A royal falconer who is as proud and sharp as her birds. | walk
+w | Magic | low | 1 | witch @ Swamp hut | A witch who wants to seem scary but helps anyone who knocks. | talk
+w | Magic | low | 2 | enchanter @ Workshop | An enchanter who does small useful magic and enjoys being good at it. | work
+w | Magic | low | 3 | village wizard @ Village | A village wizard who acts too good for the place but would never leave. | walk
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who lives alone out of pride and is happy about guests. | idle
+w | Magic | high | 2 | curse breaker @ Town house | A great curse breaker who gets furious at whoever laid the curse. | angry
+w | Magic | high | 3 | enchanter @ Workshop | A famous enchanter who secretly makes her magic stronger than people paid for. | work
+w | Spirit | low | 1 | shrine keeper @ Temple | A shrine keeper who prays for her friends and would never tell them. | work
+w | Spirit | low | 2 | fortune teller @ Market | A blunt fortune teller who softens the news when the future looks sad. | talk
+w | Spirit | low | 3 | ghost keeper @ Graveyard | A woman who scolds the ghosts and keeps them company. | angry
+w | Spirit | high | 1 | curse breaker @ Town house | A famous curse breaker who hates fuss and sends grateful people away quickly. | angry
+w | Spirit | high | 2 | exorcist @ Graveyard | A great exorcist who feels sorry for the spirits she sends away. | work
+w | Spirit | high | 3 | druid @ Sacred grove | A great druid who can be gentle in the forest, where nobody sees it. | rest
+w | Leadership | low | 1 | drill sergeant @ Fighting school | A sergeant who calls her recruits hopeless and believes in every one of them. | work
+w | Leadership | low | 2 | theatre owner @ Theatre | A bossy theatre owner who loves her actors like a family. | talk
+w | Leadership | low | 3 | village elder @ Village | A proud woman who became village elder and pretends that it is a burden. | idle
+w | Leadership | high | 1 | hospital head @ House of healing | A feared hospital head who makes sure that every patient gets the best care. | work
+w | Leadership | high | 2 | drill sergeant @ Castle | A castle sergeant who is hard on everyone and hardest on herself. | angry
+w | Leadership | high | 3 | guild master @ Town hall | A haughty guild master who quietly looks out for the small members. | talk
+w | Negotiation | low | 1 | shopkeeper @ Shop | A shopkeeper who is easily offended but runs a good little shop. | angry
+w | Negotiation | low | 2 | flower seller @ Market | A flower seller who acts bored and loves helping shy people choose. | talk
+w | Negotiation | low | 3 | guild receptionist @ Town hall | A snappy receptionist who worries about the adventurers she sends out. | work
+w | Negotiation | high | 1 | dressmaker to the rich @ Shop | A dressmaker who is as haughty as her rich customers, and they love it. | talk
+w | Negotiation | high | 2 | matchmaker @ Town house | A famous matchmaker who understands every heart except her own. | work
+w | Negotiation | high | 3 | innkeeper @ Tavern | A famous innkeeper who fusses over her guests and calls it good business. | walk
+w | Intimidation | low | 1 | masked avenger @ Town house | A woman who scares off bullies because she cannot stand seeing people mistreated. | attack
+w | Intimidation | low | 2 | gatekeeper @ Castle | A stern gatekeeper who enjoys being the one nobody dares to argue with. | idle
+w | Intimidation | low | 3 | drill sergeant @ Fighting school | A loud sergeant who is lost for words when her recruits thank her. | talk
+w | Intimidation | high | 1 | masked avenger @ Town house | A masked woman all criminals fear, who lives quietly and alone by day. | rest
+w | Intimidation | high | 2 | debt collector @ Town house | A feared debt collector who goes easy on people who are really poor. | work
+w | Intimidation | high | 3 | arena trainer @ Arena | A fierce arena trainer who suffers through every fight of her fighters. | angry
+w | Roguery | low | 1 | masked avenger @ Town house | A woman who helps people in secret because being thanked is too embarrassing. | walk
+w | Roguery | low | 2 | relic dealer @ Shop | A sharp relic dealer who likes a good bargain and hates being cheated. | angry
+w | Roguery | low | 3 | pawnbroker @ Shop | A pawnbroker who keeps people’s treasures longer than she has to. | idle
+w | Roguery | high | 1 | masked avenger @ Town house | A legendary masked woman who enjoys hearing people talk about her. | idle
+w | Roguery | high | 2 | thief @ Town house | A proud master thief who only steals from people who deserve it. | walk
+w | Roguery | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who claims that she only cares about the gold. | work
+w | Lore | low | 1 | bookseller @ Shop | A bookseller who judges what people read and always finds them something good. | talk
+w | Lore | low | 2 | novelist @ Town house | A novelist who gets very upset about bad opinions of her books. | angry
+w | Lore | low | 3 | language teacher @ Town house | A language teacher who corrects everyone and is happy when they improve. | work
+w | Lore | high | 1 | librarian @ Library | A strict head librarian who loves her library more than she can say. | walk
+w | Lore | high | 2 | detective @ Town house | A brilliant detective who is haughty with everyone and kind to the victims. | talk
+w | Lore | high | 3 | novelist @ Town house | A famous novelist who insists that her love stories are not about her. | work
+w | Doctor | low | 1 | nurse @ House of healing | A snappy nurse who looks after her patients better than anyone. | work
+w | Doctor | low | 2 | village healer @ Village | A village healer who is cross with people who hide their pain. | angry
+w | Doctor | low | 3 | apothecary @ Shop | An apothecary who remembers what ails everyone and acts as if she did not. | talk
+w | Doctor | high | 1 | nurse @ House of healing | A famous nurse who even bossy doctors are afraid to cross. | angry
+w | Doctor | high | 2 | doctor @ House of healing | A great doctor who hides her worry about her patients behind sharp words. | work
+w | Doctor | high | 3 | animal doctor @ Farm | A famous animal doctor who talks sweetly to animals when she is alone. | work
+w | Alchemy | low | 1 | apothecary @ House of healing | An apothecary who does careful work and likes to be needed. | work
+w | Alchemy | low | 2 | witch @ Swamp hut | A witch who sells love potions and wants nothing to do with love. | work
+w | Alchemy | low | 3 | perfume maker @ Shop | A haughty perfume maker who is proud of her fine nose. | idle
+w | Alchemy | high | 1 | apothecary @ House of healing | A master apothecary who makes even bitter medicine taste good and denies trying. | talk
+w | Alchemy | high | 2 | witch @ Swamp hut | A famous witch who wants peace and quiet but keeps curing people. | rest
+w | Alchemy | high | 3 | perfume maker @ Shop | A famous perfume maker who is very choosy about who may wear her perfumes. | angry
+w | Athletics | low | 1 | wrestling coach @ Fighting school | A tough wrestling coach who is overjoyed when one of hers wins. | celebrate
+w | Athletics | low | 2 | messenger @ Post station | A quick messenger who hates bringing bad news to people. | walk
+w | Athletics | low | 3 | ferryman @ Village | A ferrywoman who complains about late passengers and always waits for them. | angry
+w | Athletics | high | 1 | mountain rescuer @ Mountain hut | A great rescuer who goes out in any weather and wants no thanks. | walk
+w | Athletics | high | 2 | dancer @ Theatre | A famous dancer who is confident on stage and flustered by her admirers. | celebrate
+w | Athletics | high | 3 | masseur @ Hot spring | A master masseuse with a sharp tongue and very caring hands. | talk
+w | Survival | low | 1 | ferryman @ Village | A ferrywoman who likes the calm river and has little patience for chatter. | idle
+w | Survival | low | 2 | swamp guide @ Swamp hut | A swamp guide who is bossy because she wants everyone to get through safely. | walk
+w | Survival | low | 3 | truffle hunter @ Village | A proud woman who finds truffles in the mud and really enjoys it. | work
+w | Survival | high | 1 | dragon keeper @ Beast yard | A famous dragon keeper who scolds her dragons and spoils them. | angry
+w | Survival | high | 2 | mountain guide @ Mountain hut | A great mountain guide who is happiest when her group is safely back. | rest
+w | Survival | high | 3 | ship’s captain @ Ship | A proud captain who would do anything for her crew but never says so. | talk
+w | Nature | low | 1 | flower seller @ Market | A prickly flower seller who secretly wishes somebody would give her flowers. | idle
+w | Nature | low | 2 | farmer @ Farm | A haughty woman who finds that farm work makes her happy. | work
+w | Nature | low | 3 | herbalist @ Garden cottage | A herbalist who leaves remedies for sick neighbours and denies that it was her. | walk
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous flower breeder who is patient with flowers and with nothing else. | work
+w | Nature | high | 2 | herbalist @ Garden cottage | A great herbalist who shares what she knows but acts annoyed at questions. | talk
+w | Nature | high | 3 | tea master @ Terraced hill | A famous tea master who shows her affection by making the perfect tea. | leisure
+w | Animal Handling | low | 1 | riding teacher @ Ranch | A riding teacher who is kinder to the horses than to the riders. | angry
+w | Animal Handling | low | 2 | animal doctor @ Village | An animal doctor who cannot hide how much she loves animals. | work
+w | Animal Handling | low | 3 | goose keeper @ Farm | A woman who keeps bad-tempered geese and gets along with them very well. | walk
+w | Animal Handling | high | 1 | animal doctor @ Village | A famous animal doctor who stays in a small village and makes excuses for it. | talk
+w | Animal Handling | high | 2 | riding teacher @ Ranch | A great riding teacher who is secretly thrilled when her students do well. | celebrate
+w | Animal Handling | high | 3 | dragon keeper @ Cave home | A dragon keeper who says she is not lonely, because she has her dragon. | rest
+w | Cooking | low | 1 | sweet maker @ Shop | A sweet maker who gives away sweets and claims they were left over. | talk
+w | Cooking | low | 2 | maid @ Manor | A maid who talks back to her employers and cooks their favourite meals. | work
+w | Cooking | low | 3 | noodle cook @ Market | A noodle cook who gets cross when people do not finish their food. | angry
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who puts great care into every cake and hides it. | work
+w | Cooking | high | 2 | baker @ Bakery | A master baker who is proud to have the best bread in the country. | idle
+w | Cooking | high | 3 | innkeeper @ Tavern | An innkeeper whose cooking is famous and who blushes when guests praise it. | work
+w | Mining | low | 1 | builder @ Village | A builder who grumbles at every job and builds good, warm houses. | talk
+w | Mining | low | 2 | sculptor @ Art studio | A sculptor who gets offended when people do not understand her statues. | angry
+w | Mining | low | 3 | gem hunter @ Mining town | A gem hunter who is stubborn and too proud to give up. | work
+w | Mining | high | 1 | gem cutter @ Shop | A haughty gem cutter who loves beautiful stones and knows she is the best. | idle
+w | Mining | high | 2 | sculptor @ Art studio | A famous sculptor who carves the people she misses and will not admit it. | work
+w | Mining | high | 3 | mine foreman @ Mining town | A sharp forewoman whose miners know that she cares about them. | talk
+w | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who loves jewellery and says that it is only a job. | work
+w | Smithing | low | 2 | kettle maker @ Workshop | A proud woman who makes plain kettles and is content with that. | rest
+w | Smithing | low | 3 | weaponsmith @ Workshop | A weaponsmith who gets cross when fighters do not look after their weapons. | angry
+w | Smithing | high | 1 | weaponsmith @ Workshop | A great weaponsmith who wants every customer to come home from battle. | work
+w | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith who turns away rude customers, however rich they are. | angry
+w | Smithing | high | 3 | furnace mage @ Workshop | A great furnace mage whose temper is as hot as her fire. | work
+w | Crafting | low | 1 | toymaker @ Shop | A toymaker who loves cute things and is embarrassed about it. | leisure
+w | Crafting | low | 2 | shoemaker @ Workshop | A shoemaker who makes sturdy shoes and tells people to take better care. | talk
+w | Crafting | low | 3 | potter @ Workshop | An impatient woman who is learning some patience by making pots. | work
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who works very hard to make other people smile. | work
+w | Crafting | high | 2 | carpenter @ Workshop | A master carpenter who is proud of her work and accepts no advice. | angry
+w | Crafting | high | 3 | instrument maker @ Workshop | A great instrument maker who is easily moved by music and hides her tears. | idle
+w | Tailoring | low | 1 | maid @ Manor | A proud maid who quietly mends everyone’s clothes before they notice the holes. | work
+w | Tailoring | low | 2 | clothes mender @ Village | A clothes mender who scolds people for tearing their clothes and charges very little. | angry
+w | Tailoring | low | 3 | tailor @ Shop | A tailor who enjoys her work and has a quiet little shop. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Shop | A famous dressmaker who is honest with rich ladies when nobody else dares. | talk
+w | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who is vain about her hats and hates being copied. | angry
+w | Tailoring | high | 3 | costume maker @ Theatre | A great costume maker who fusses over the actors until they look perfect. | work
+w | Artistry | low | 1 | actor @ Theatre | An actress who can say tender words only when she is playing a part. | work
+w | Artistry | low | 2 | novelist @ Town house | A woman who writes about her old friends and hopes they never notice. | work
+w | Artistry | low | 3 | puppeteer @ Market | A puppeteer who lets her puppets say the kind things she cannot. | talk
+w | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who is too proud to let an imperfect cake leave. | angry
+w | Artistry | high | 2 | novelist @ Town house | A famous novelist who reads every letter from her readers and pretends not to. | leisure
+w | Artistry | high | 3 | opera singer @ Theatre | A haughty opera star who lives for the applause and says she does not. | celebrate

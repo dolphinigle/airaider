@@ -24,4 +24,6 @@ No drawing. `nice python3 mock/build.py [code]` -> `raw/play/`: the accepted pap
 
 **Round 2, waits for the designer:** https://claude.ai/artifact/LtXLrvtXwKvJeWt34wX5Kk (slug `a10f4418-4aed-4e38-a989-9331be89dabf`, version `1798735303-49bf`). What it shows: [epilogue.md](../../docs/design/epilogue.md) "The paper on that day". Five views: retires, comes back, each also beside a MUST (the accepted raid story of E-0726), and one of each in one week. Nothing cut off, no overflow on a phone; Haiku: the envelope reads as a letter, no seam.
 
+**Round 3, waits for the designer** (4219; version `1798735647-5379`): Dagg at home in the retirement picture too; pressing the letter opens the epilogue: the letter (E-0778's accepted sample, its ranch made a farm), then the Memories page of E-0775 on an invented life of 71 weeks, 23 memories, 11 of them Uncommon or rarer. `look.cjs` presses through it (`raw/look/ep-*.jpg`): nothing cut, every picture there. Haiku: letter clear 6, pretty 7; memories 8 and 6 (painted portraits beside flat icons, as on the accepted page).
+
 **Next:** `prompts/letter.txt` on Codex from 6 January (E-0779 RESUME.md, 4b).

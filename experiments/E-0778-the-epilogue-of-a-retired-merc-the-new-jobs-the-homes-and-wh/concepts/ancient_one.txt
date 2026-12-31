@@ -1,0 +1,252 @@
+m | Melee | low | 1 | sword teacher @ Fighting school | An ancient man who patiently teaches young people to use a sword. | work
+m | Melee | low | 2 | night watchman @ Town hall | A very old man who enjoys quiet nights watching over a sleeping town. | walk
+m | Melee | low | 3 | weaponsmith @ Castle | An ancient man who makes good swords, but never makes them quickly. | idle
+m | Melee | high | 1 | sword teacher @ Fighting school | A great old swordsman who is proud of every pupil he ever had. | talk
+m | Melee | high | 2 | weaponsmith @ Castle | A famous weaponsmith who has used every kind of sword over the centuries. | attack
+m | Melee | high | 3 | retiree @ Garden cottage | A legendary swordsman who is happy to do nothing for a few decades. | rest
+m | Ranged | low | 1 | forest warden @ Sacred grove | An ancient man who guards a forest he has known since it was small. | walk
+m | Ranged | low | 2 | bowyer @ Cabin in the woods | A patient old man who lets his wood dry for as long as it needs. | idle
+m | Ranged | low | 3 | beacon keeper @ Harbour | An ancient man who likes keeping a light burning for the young sailors. | idle
+m | Ranged | high | 1 | bowyer @ Cabin in the woods | A famous bowyer who still makes bows the way people did centuries ago. | work
+m | Ranged | high | 2 | archery teacher @ Fighting school | A master archer who teaches hasty young people to take their time. | talk
+m | Ranged | high | 3 | royal huntsman @ Castle | A great huntsman who has served many kings and sometimes mixes them up. | walk
+m | Magic | low | 1 | wizard @ Wizard’s tower | An ancient man who studies magic slowly and forgets how many years go by. | rest
+m | Magic | low | 2 | fortune teller @ Cave home | An old fortune teller who is kind to everyone and wrong about the dates. | talk
+m | Magic | low | 3 | retiree @ Village | An ancient man who enjoys village life and does a little magic for his neighbours. | leisure
+m | Magic | high | 1 | archmage @ Wizard’s tower | A mighty archmage who is fond of the young wizards under him. | talk
+m | Magic | high | 2 | star watcher @ Wizard’s tower | An ancient man who loves the stars because they stay the same. | idle
+m | Magic | high | 3 | wizard @ Wizard’s tower | A great wizard who has all the time he needs for very long spells. | work
+m | Spirit | low | 1 | druid @ Sacred grove | An ancient man who feels at home among trees as old as he is. | idle
+m | Spirit | low | 2 | ghost keeper @ Graveyard | A very old man who looks after ghosts he knew when they were alive. | talk
+m | Spirit | low | 3 | hermit @ Cave home | An ancient man who likes the quiet, but finds that he misses people. | rest
+m | Spirit | high | 1 | druid @ Sacred grove | A great druid who has cared for the same grove for many generations. | work
+m | Spirit | high | 2 | ghost keeper @ Graveyard | A famous ghost keeper who is patient with the dead and never rushes them. | work
+m | Spirit | high | 3 | tea master @ Terraced hill | A great tea master who teaches busy people to sit still for a while. | talk
+m | Leadership | low | 1 | village elder @ Village | An ancient man who has known every family in the village for generations. | talk
+m | Leadership | low | 2 | harbour master @ Harbour | An easygoing old harbour master who does not mind when ships are late. | idle
+m | Leadership | low | 3 | retiree @ Town house | An ancient man who enjoys watching the busy town from his house. | leisure
+m | Leadership | high | 1 | royal adviser @ Castle | An ancient adviser who has seen most of the king’s problems before. | talk
+m | Leadership | high | 2 | village elder @ Village | A famous elder whose village has lived in peace under him for centuries. | walk
+m | Leadership | high | 3 | lord @ Castle | An ancient lord who cares for his people and grieves for each of them. | idle
+m | Negotiation | low | 1 | landlord @ Manor | A mild old landlord who often forgets that the rent is due. | rest
+m | Negotiation | low | 2 | innkeeper @ Tavern | An ancient innkeeper who loves company and remembers the name of every guest. | talk
+m | Negotiation | low | 3 | pawnbroker @ Shop | A kind old pawnbroker who gives people plenty of time to pay. | work
+m | Negotiation | high | 1 | antique dealer @ Shop | A famous antique dealer who remembers when his antiques were new. | work
+m | Negotiation | high | 2 | royal adviser @ Castle | An ancient adviser who makes peace between kings by being very patient. | talk
+m | Negotiation | high | 3 | banker @ Town hall | A great banker who does very well because he thinks in centuries. | idle
+m | Intimidation | low | 1 | gatekeeper @ Castle | An ancient gatekeeper who is polite to everyone, and nobody dares to push past him. | idle
+m | Intimidation | low | 2 | auctioneer @ Market | A calm old auctioneer who takes his time, and the bidders have to wait. | work
+m | Intimidation | low | 3 | retiree @ Hot spring | An ancient man who soaks in warm water and loses track of the days. | rest
+m | Intimidation | high | 1 | judge @ Town hall | A feared old judge who is really quite fond of people. | talk
+m | Intimidation | high | 2 | retiree @ Hot spring | A once feared man who now enjoys chatting with the other bathers. | talk
+m | Intimidation | high | 3 | cult leader @ Old ruins | An ancient man whose followers think he is a god, and he finds them charming. | talk
+m | Roguery | low | 1 | relic dealer @ Old ruins | An ancient man who sells old things from a place he knew long ago. | talk
+m | Roguery | low | 2 | treasure hunter @ Old ruins | A very old man who looks for treasure slowly and is happy with small finds. | walk
+m | Roguery | low | 3 | retiree @ Hot spring | An old rogue who enjoys long naps and an honest life. | rest
+m | Roguery | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who remembers where people hid things centuries ago. | work
+m | Roguery | high | 2 | forger @ Art studio | A master forger who copies old works well because he knew the artists. | idle
+m | Roguery | high | 3 | hypnotist @ Theatre | A famous hypnotist whose slow, gentle voice puts anyone to sleep. | talk
+m | Lore | low | 1 | relic dealer @ Shop | An ancient man who likes telling customers what his relics were used for. | talk
+m | Lore | low | 2 | storyteller @ Nomad camp | An ancient man who tells young nomads about their ancestors. | talk
+m | Lore | low | 3 | language teacher @ Town house | A patient old teacher whose way of speaking is a little out of date. | work
+m | Lore | high | 1 | historian @ Library | A great historian who writes about the past from his own memory. | work
+m | Lore | high | 2 | antique dealer @ Shop | A famous antique dealer who finds it hard to part with old things. | idle
+m | Lore | high | 3 | star watcher @ Wizard’s tower | A great star watcher who has the patience to follow the stars for centuries. | idle
+m | Doctor | low | 1 | herbalist @ Garden cottage | An ancient man who leads a slow, peaceful life growing healing herbs. | leisure
+m | Doctor | low | 2 | village healer @ Village | A kind old healer who has looked after the same families for generations. | work
+m | Doctor | low | 3 | bath keeper @ Hot spring | An unhurried old man who likes to see tired people rest. | idle
+m | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who still uses cures that everyone else has forgotten. | work
+m | Doctor | high | 2 | village healer @ Village | A great healer who wants to give short-lived people a little more time. | work
+m | Doctor | high | 3 | royal physician @ Castle | An ancient physician who has cared for the royal family since its first king. | talk
+m | Alchemy | low | 1 | herbalist @ Garden cottage | An ancient man who makes simple remedies and enjoys visits from his neighbours. | talk
+m | Alchemy | low | 2 | brewer @ Temple | A calm old brewer who likes the slow days at the temple. | work
+m | Alchemy | low | 3 | potion maker @ Swamp hut | An old potion maker who is good at his work but forgets when he started. | work
+m | Alchemy | high | 1 | winemaker @ Terraced hill | A great winemaker who can wait a hundred years for a good wine. | idle
+m | Alchemy | high | 2 | alchemist @ Laboratory | A famous alchemist who wants to help the people he loves live longer. | work
+m | Alchemy | high | 3 | herbalist @ Garden cottage | A master herbalist who likes passing on what he knows to young people. | talk
+m | Athletics | low | 1 | ferryman @ Village | An ancient ferryman who likes meeting people, even for a short while. | talk
+m | Athletics | low | 2 | gravekeeper @ Graveyard | An ancient man who tends the graves of people he was fond of. | idle
+m | Athletics | low | 3 | woodcutter @ Cabin in the woods | An ancient man who plants new trees and waits for them to grow. | walk
+m | Athletics | high | 1 | wanderer @ Open road | A famous wanderer who walks the world slowly and is never in a hurry. | walk
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A great mountain guide who has known these mountains for centuries. | walk
+m | Athletics | high | 3 | wrestling coach @ Fighting school | A famous old coach who is still stronger than all his young wrestlers. | work
+m | Survival | low | 1 | ferryman @ Village | An old ferryman who enjoys the slow river and the quiet between crossings. | rest
+m | Survival | low | 2 | hermit @ Cabin in the woods | An ancient man who lives alone because saying goodbye to people is hard. | idle
+m | Survival | low | 3 | treasure hunter @ Old ruins | An ancient man who searches ruins that he remembers as a living town. | walk
+m | Survival | high | 1 | wanderer @ Open road | An ancient wanderer who goes back to old places and finds them changed. | walk
+m | Survival | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who will happily spend decades on one search. | rest
+m | Survival | high | 3 | dragon keeper @ Cave home | A great dragon keeper who is glad to have friends that live long. | talk
+m | Nature | low | 1 | druid @ Sacred grove | A gentle old druid who enjoys watching the seasons go by. | rest
+m | Nature | low | 2 | fruit grower @ Terraced hill | An ancient man who grows fruit on trees he planted long ago. | work
+m | Nature | low | 3 | bird keeper @ Sacred grove | An old bird keeper who loves his birds, though their lives are short. | idle
+m | Nature | high | 1 | forest sage @ Sacred grove | A wise old man who gives young people advice in a quiet forest. | talk
+m | Nature | high | 2 | winemaker @ Terraced hill | A famous winemaker who has cared for the same vines for centuries. | work
+m | Nature | high | 3 | rare flower breeder @ Garden cottage | A great flower breeder who has the patience for very slow flowers. | work
+m | Animal Handling | low | 1 | bird keeper @ Sacred grove | An ancient man who enjoys feeding the birds and knows each one by name. | work
+m | Animal Handling | low | 2 | horse breeder @ Ranch | A calm old man who has bred the same family of horses for generations. | work
+m | Animal Handling | low | 3 | retiree @ Garden cottage | An ancient man who shares a quiet cottage with a few old animals. | rest
+m | Animal Handling | high | 1 | dragon keeper @ Cave home | A famous dragon keeper who has known his dragons for hundreds of years. | work
+m | Animal Handling | high | 2 | horse breeder @ Ranch | A great horse breeder who still misses every horse he ever had. | idle
+m | Animal Handling | high | 3 | falconer @ Castle | A master falconer who enjoys teaching his old art to young nobles. | talk
+m | Cooking | low | 1 | brewer @ Temple | An ancient brewer who is fond of the young monks around him. | talk
+m | Cooking | low | 2 | cheese maker @ Farm | A patient old man who likes making cheese because it takes time. | work
+m | Cooking | low | 3 | innkeeper @ Tavern | An old innkeeper whose food is good but always takes a long time. | work
+m | Cooking | high | 1 | winemaker @ Terraced hill | A famous winemaker who loves sharing very old wine with young people. | celebrate
+m | Cooking | high | 2 | tea master @ Terraced hill | A great tea master who has made tea the same way for centuries. | idle
+m | Cooking | high | 3 | brewer @ Temple | A master brewer who makes old beers that only he remembers. | work
+m | Mining | low | 1 | archaeologist @ Old ruins | An ancient man who digs up things he remembers people using. | work
+m | Mining | low | 2 | stonemason @ Graveyard | A kind old man who makes gravestones so that people are not forgotten. | work
+m | Mining | low | 3 | gem hunter @ Cave home | A calm old man who looks for gems and forgets how long he has been underground. | work
+m | Mining | high | 1 | archaeologist @ Old ruins | A famous archaeologist who digs very slowly and never breaks anything. | work
+m | Mining | high | 2 | stonemason @ Graveyard | A great stonemason who has made gravestones for many generations of the same families. | idle
+m | Mining | high | 3 | sculptor @ Art studio | A famous sculptor who makes statues of the people he has lost. | work
+m | Smithing | low | 1 | enchanter @ Wizard’s tower | An ancient man who quietly enchants useful things for ordinary people. | work
+m | Smithing | low | 2 | goldsmith @ Workshop | A mild old goldsmith who enjoys making wedding rings for young couples. | work
+m | Smithing | low | 3 | retiree @ Village | An old smith who has put down his hammer and naps most of the day. | rest
+m | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who makes things that will last a thousand years. | work
+m | Smithing | high | 2 | bell founder @ Workshop | A famous bell founder who is happy that his oldest bells still ring. | celebrate
+m | Smithing | high | 3 | royal swordsmith @ Castle | An ancient swordsmith who has made a sword for every king of the country. | work
+m | Crafting | low | 1 | stonemason @ Graveyard | An ancient man who repairs old gravestones and remembers the people under them. | work
+m | Crafting | low | 2 | bowyer @ Cabin in the woods | An old bowyer who lives quietly and is always glad to have a customer. | talk
+m | Crafting | low | 3 | retiree @ Town house | An ancient man who carves wood for fun and gives it to his neighbours. | leisure
+m | Crafting | high | 1 | clockmaker @ Workshop | A great clockmaker who never knows what time it is himself. | work
+m | Crafting | high | 2 | stonemason @ Graveyard | A master stonemason who builds tombs that stand for centuries. | idle
+m | Crafting | high | 3 | bowyer @ Cabin in the woods | A famous bowyer who spends years on a single bow. | work
+m | Tailoring | low | 1 | weaver @ Village | An old weaver who enjoys slow work and a chat with the neighbours. | talk
+m | Tailoring | low | 2 | flying carpet weaver @ Shop | An ancient man who weaves flying carpets for people in a hurry. | work
+m | Tailoring | low | 3 | retiree @ Garden cottage | An old tailor who still dresses in the fashion of long ago. | idle
+m | Tailoring | high | 1 | tapestry weaver @ Castle | A great weaver who makes tapestries of old times he lived through. | work
+m | Tailoring | high | 2 | flying carpet weaver @ Shop | A famous weaver whose carpets are worth the very long wait. | work
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker whose old hats have come back into fashion. | talk
+m | Artistry | low | 1 | storyteller @ Nomad camp | An old storyteller who enjoys travelling with friendly young people. | walk
+m | Artistry | low | 2 | novelist @ Garden cottage | An ancient man who writes very long novels and is never finished. | rest
+m | Artistry | low | 3 | sculptor @ Art studio | An old sculptor who finds every human face charming. | idle
+m | Artistry | high | 1 | novelist @ Garden cottage | A famous novelist who writes about the people he has known and loved. | idle
+m | Artistry | high | 2 | painter @ Art studio | A great painter who paints places as they looked centuries ago. | work
+m | Artistry | high | 3 | court painter @ Castle | An ancient court painter who has painted the royal family for generations. | work
+w | Melee | low | 1 | sword teacher @ Fighting school | An ancient woman who teaches the sword and calls all her pupils little ones. | talk
+w | Melee | low | 2 | gatekeeper @ Castle | An ancient woman who greets everyone at the gate and remembers all their names. | talk
+w | Melee | low | 3 | retiree @ Hot spring | An old fighter who rests her old wounds in warm water. | rest
+w | Melee | high | 1 | royal champion @ Castle | An ancient champion who has protected the same royal family for centuries. | idle
+w | Melee | high | 2 | sword teacher @ Fighting school | A great swordswoman who teaches old ways of fighting that nobody else knows. | attack
+w | Melee | high | 3 | retiree @ Village | A legendary fighter who likes being an ordinary neighbour in a small village. | walk
+w | Ranged | low | 1 | forest warden @ Sacred grove | A calm old woman who takes long walks and keeps the forest safe. | walk
+w | Ranged | low | 2 | falconer @ Castle | An ancient falconer who loves her falcons and is sad how soon they grow old. | idle
+w | Ranged | low | 3 | bowyer @ Cabin in the woods | An old woman who makes simple bows and enjoys the peace of the woods. | rest
+w | Ranged | high | 1 | bowyer @ Cabin in the woods | A famous bowyer whose bows are passed down in families. | idle
+w | Ranged | high | 2 | archery teacher @ Fighting school | A great archer who has taught many generations of the same families. | work
+w | Ranged | high | 3 | falconer @ Castle | A master falconer who has all the patience that a wild falcon needs. | work
+w | Magic | low | 1 | witch @ Swamp hut | A kind old witch who is always pleased when someone visits her. | talk
+w | Magic | low | 2 | wizard @ Wizard’s tower | An ancient woman who reads about magic all day and often falls asleep. | rest
+w | Magic | low | 3 | village wizard @ Village | An ancient woman who helps the villagers with small spells, but not very quickly. | work
+w | Magic | high | 1 | archmage @ Wizard’s tower | A great archmage who knows old magic that the world has forgotten. | work
+w | Magic | high | 2 | magic teacher @ Wizard’s tower | A famous teacher who loves her students and hates to see them leave. | talk
+w | Magic | high | 3 | necromancer @ Graveyard | A gentle necromancer who likes to talk to old friends again. | talk
+w | Spirit | low | 1 | druid @ Sacred grove | An ancient woman who enjoys the slow, quiet life of a druid. | rest
+w | Spirit | low | 2 | gravekeeper @ Graveyard | An old gravekeeper who remembers everyone who is buried there. | idle
+w | Spirit | low | 3 | fortune teller @ Cave home | An ancient fortune teller who likes giving worried young people some hope. | talk
+w | Spirit | high | 1 | druid @ Sacred grove | A great druid who planted her sacred grove herself, very long ago. | work
+w | Spirit | high | 2 | shaman @ Sacred grove | A famous shaman who has guided the same people for many generations. | work
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A great ghost keeper who is happy with company that does not die. | idle
+w | Leadership | low | 1 | village elder @ Village | A mild old elder who treats the whole village like her grandchildren. | talk
+w | Leadership | low | 2 | farm overseer @ Terraced hill | An easygoing old overseer who lets her workers take long breaks. | rest
+w | Leadership | low | 3 | caravan leader @ Nomad camp | An ancient caravan leader who still follows roads from long ago. | walk
+w | Leadership | high | 1 | village elder @ Village | A famous elder who has watched her small village grow for centuries. | idle
+w | Leadership | high | 2 | royal adviser @ Castle | An ancient adviser who is very fond of the young queen she serves. | talk
+w | Leadership | high | 3 | abbot @ Temple | A great abbot who leads her temple calmly and never rushes a decision. | idle
+w | Negotiation | low | 1 | flower seller @ Garden cottage | An ancient woman who loves flowers, even though they do not last. | work
+w | Negotiation | low | 2 | matchmaker @ Town house | An old matchmaker who thinks young people in love are charming. | talk
+w | Negotiation | low | 3 | shopkeeper @ Shop | An ancient shopkeeper who still asks the prices of long ago. | work
+w | Negotiation | high | 1 | antique dealer @ Shop | A great antique dealer who can tell you who owned each thing. | talk
+w | Negotiation | high | 2 | royal adviser @ Castle | A famous adviser who remembers every promise that kings have made. | idle
+w | Negotiation | high | 3 | matchmaker @ Town house | A famous matchmaker who has brought families together for centuries. | celebrate
+w | Intimidation | low | 1 | auctioneer @ Market | An ancient auctioneer who enjoys the noise and hurry of the market. | work
+w | Intimidation | low | 2 | gatekeeper @ Castle | A calm old gatekeeper who can stop a troublemaker with one look. | idle
+w | Intimidation | low | 3 | retiree @ Village | An ancient woman whom the villagers feared at first, and now love. | talk
+w | Intimidation | high | 1 | auctioneer @ Market | A famous auctioneer whom everyone obeys, though she never raises her voice. | talk
+w | Intimidation | high | 2 | ship’s captain @ Ship | An ancient captain who has sailed with many crews and misses them all. | idle
+w | Intimidation | high | 3 | retiree @ Garden cottage | A once feared woman who now spends her days peacefully in the garden. | leisure
+w | Roguery | low | 1 | relic dealer @ Old ruins | An old relic dealer who thinks her relics are not very old at all. | idle
+w | Roguery | low | 2 | fortune teller @ Cave home | An old fortune teller who knows people so well that she only has to guess. | work
+w | Roguery | low | 3 | treasure hunter @ Old ruins | An ancient woman who hunts for treasure and enjoys remembering the old days. | walk
+w | Roguery | high | 1 | treasure hunter @ Old ruins | A great treasure hunter who knows old traps because she saw them being built. | work
+w | Roguery | high | 2 | retiree @ Garden cottage | A master thief who has been forgotten by everyone and enjoys the peace. | rest
+w | Roguery | high | 3 | forger @ Art studio | A master forger who writes old documents in the way she first learned to write. | idle
+w | Lore | low | 1 | archaeologist @ Old ruins | An ancient woman who studies ruins and is surprised that they are ruins already. | idle
+w | Lore | low | 2 | storyteller @ Nomad camp | An old storyteller who keeps the memory of dead friends alive. | talk
+w | Lore | low | 3 | retiree @ Garden cottage | An ancient woman who has plenty of time to read all her books. | leisure
+w | Lore | high | 1 | historian @ Library | A great historian who knows the past well but not the present year. | work
+w | Lore | high | 2 | archaeologist @ Old ruins | A famous archaeologist who loves explaining the old world to young scholars. | talk
+w | Lore | high | 3 | wanderer @ Open road | A learned old woman who travels to see how the world has changed. | walk
+w | Doctor | low | 1 | herbalist @ Swamp hut | An ancient woman who gathers herbs in the swamp and likes the quiet. | walk
+w | Doctor | low | 2 | village healer @ Village | A gentle old healer who worries because people break so easily. | work
+w | Doctor | low | 3 | retiree @ Garden cottage | An old healer who enjoys her rest but still helps when neighbours are ill. | rest
+w | Doctor | high | 1 | herbalist @ Swamp hut | A famous herbalist who has studied the plants of one swamp for centuries. | work
+w | Doctor | high | 2 | royal physician @ Castle | A great physician who still takes it hard when a patient dies. | idle
+w | Doctor | high | 3 | retiree @ Garden cottage | A great doctor who is happy to live near the families she once healed. | talk
+w | Alchemy | low | 1 | witch @ Swamp hut | An ancient witch who lets her potions simmer for years. | work
+w | Alchemy | low | 2 | herbalist @ Garden cottage | A mild old herbalist who likes helping her neighbours with small troubles. | talk
+w | Alchemy | low | 3 | candle maker @ Temple | An ancient woman who makes candles for people who remember their dead. | idle
+w | Alchemy | high | 1 | witch @ Swamp hut | A famous witch who is really a friendly old woman. | talk
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A great winemaker who remembers the people of each year by its wine. | work
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A master herbalist who grows old plants that are found nowhere else. | work
+w | Athletics | low | 1 | gravekeeper @ Graveyard | An ancient woman who finds the graveyard a peaceful place to work and rest. | rest
+w | Athletics | low | 2 | bell ringer @ Temple | An old bell ringer who is good at her work but often late. | idle
+w | Athletics | low | 3 | wanderer @ Open road | An ancient woman who wanders from village to village and makes new friends. | walk
+w | Athletics | high | 1 | mountain guide @ Mountain hut | A famous guide who leads young climbers safely by going slowly. | walk
+w | Athletics | high | 2 | pearl diver @ Fishing village | A great pearl diver who is calm under water and never hurries. | rest
+w | Athletics | high | 3 | dancer @ Theatre | A famous dancer who performs old dances that nobody else remembers. | work
+w | Survival | low | 1 | guide @ Nomad camp | An old guide who knows the land well, but not the new roads. | walk
+w | Survival | low | 2 | retiree @ Garden cottage | An ancient woman who has a home again after centuries of travelling. | rest
+w | Survival | low | 3 | wanderer @ Open road | An ancient woman who wanders slowly and visits the graves of old friends. | walk
+w | Survival | high | 1 | hermit @ Cabin in the woods | A famous hermit who lives alone but loves it when young people visit. | talk
+w | Survival | high | 2 | dragon keeper @ Cave home | A great dragon keeper who feels young beside her old dragons. | idle
+w | Survival | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who looks for things her old friends left behind. | walk
+w | Nature | low | 1 | druid @ Sacred grove | An old druid who likes trees because they are never in a hurry. | idle
+w | Nature | low | 2 | tea grower @ Terraced hill | A calm old woman who grows good tea and drinks it with her neighbours. | talk
+w | Nature | low | 3 | gardener @ Castle | An old gardener who keeps the castle garden as it was under an earlier king. | work
+w | Nature | high | 1 | forest sage @ Sacred grove | A great sage who knew the forest before there were any villages around it. | walk
+w | Nature | high | 2 | winemaker @ Terraced hill | A famous winemaker who works slowly with the seasons and loves it. | work
+w | Nature | high | 3 | gardener @ Castle | A famous gardener who plants trees for people who are not born yet. | work
+w | Animal Handling | low | 1 | bird keeper @ Sacred grove | A gentle old woman who looks after birds and enjoys their singing. | work
+w | Animal Handling | low | 2 | reindeer herder @ Nomad camp | An ancient woman who follows her reindeer and lets them set the pace. | walk
+w | Animal Handling | low | 3 | beekeeper @ Garden cottage | An old beekeeper who thinks her bees are always in a hurry, like people. | idle
+w | Animal Handling | high | 1 | dragon keeper @ Cave home | A great dragon keeper who likes sharing old memories with her dragons. | talk
+w | Animal Handling | high | 2 | griffin keeper @ Beast yard | A famous griffin keeper who spends years winning the trust of each griffin. | work
+w | Animal Handling | high | 3 | retiree @ Garden cottage | An ancient woman who has had many pets and still takes in new ones. | leisure
+w | Cooking | low | 1 | brewer @ Temple | An old brewer who makes good, simple beer and naps while it ferments. | rest
+w | Cooking | low | 2 | bath keeper @ Hot spring | An ancient bath keeper who enjoys feeding her guests and hearing their news. | talk
+w | Cooking | low | 3 | retiree @ Garden cottage | An old cook who loves having the young neighbours over for dinner. | work
+w | Cooking | high | 1 | winemaker @ Terraced hill | A great winemaker who keeps a wine for the grandchildren of her friends. | idle
+w | Cooking | high | 2 | tea master @ Terraced hill | A famous tea master who treasures each guest because their time is short. | talk
+w | Cooking | high | 3 | retiree @ Hot spring | A great cook who came for a short rest and has stayed for years. | rest
+w | Mining | low | 1 | archaeologist @ Library | An ancient woman who sorts old finds and knows what each one was for. | idle
+w | Mining | low | 2 | sculptor @ Art studio | A calm old sculptor who works on one stone for a very long time. | work
+w | Mining | low | 3 | stonemason @ Graveyard | An old stonemason who often gets the years on the gravestones wrong. | work
+w | Mining | high | 1 | archaeologist @ Library | A famous archaeologist who kindly corrects what young scholars write about the past. | talk
+w | Mining | high | 2 | sculptor @ Art studio | A great sculptor who works in stone because it lasts as long as she does. | work
+w | Mining | high | 3 | stonemason @ Graveyard | A famous stonemason who knew many of the people she makes gravestones for. | idle
+w | Smithing | low | 1 | enchanter @ Wizard’s tower | An old enchanter who works slowly in her tower and is happy there. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | An ancient goldsmith who likes repairing old family jewellery. | work
+w | Smithing | low | 3 | kettle maker @ Workshop | An old woman who makes plain kettles that last for generations. | work
+w | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who makes charms to protect short-lived people. | work
+w | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith whose old-fashioned jewellery is loved everywhere. | talk
+w | Smithing | high | 3 | bell founder @ Workshop | A great bell founder who makes bells in memory of people she knew. | idle
+w | Crafting | low | 1 | candle maker @ Temple | A patient old candle maker who likes the peace and quiet of the temple. | work
+w | Crafting | low | 2 | stonemason @ Graveyard | An ancient woman who carves names in stone, and remembers them all herself. | work
+w | Crafting | low | 3 | toymaker @ Workshop | An old toymaker who makes toys for the grandchildren of her first customers. | work
+w | Crafting | high | 1 | stonemason @ Graveyard | A great stonemason who takes years to make one perfect gravestone. | work
+w | Crafting | high | 2 | instrument maker @ Workshop | A famous instrument maker whose instruments sound better with every century. | work
+w | Crafting | high | 3 | golem maker @ Wizard’s tower | A great golem maker who wants friends that will stay with her. | talk
+w | Tailoring | low | 1 | weaver @ Village | An ancient weaver who makes warm blankets for each new family in the village. | work
+w | Tailoring | low | 2 | flying carpet weaver @ Shop | An old carpet weaver who chats so long that she forgets to sell anything. | talk
+w | Tailoring | low | 3 | retiree @ Hot spring | An old seamstress who enjoys warm baths and a little sewing. | leisure
+w | Tailoring | high | 1 | tapestry weaver @ Castle | A great weaver who puts the faces of old friends in her tapestries. | work
+w | Tailoring | high | 2 | flying carpet weaver @ Shop | A famous carpet weaver who prefers to walk, because flying is too fast. | walk
+w | Tailoring | high | 3 | weaver @ Village | A famous weaver who still uses old patterns that others have forgotten. | work
+w | Artistry | low | 1 | storyteller @ Tavern | An ancient storyteller who tells old gossip as if it were new. | talk
+w | Artistry | low | 2 | retiree @ Hot spring | An old artist who lives by a hot spring and paints when she feels like it. | leisure
+w | Artistry | low | 3 | painter @ Art studio | An old painter who paints ordinary people so that she can keep their faces. | work
+w | Artistry | high | 1 | tapestry weaver @ Castle | A great artist who spends decades on one tapestry, and the castle waits. | idle
+w | Artistry | high | 2 | singer @ Theatre | A famous singer who moves young people with very old songs. | celebrate
+w | Artistry | high | 3 | retiree @ Garden cottage | A great artist who has outlived her fame and does not mind at all. | rest
