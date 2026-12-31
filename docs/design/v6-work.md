@@ -79,7 +79,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 3.7 | *Done.* **Fort II:** upgrades, toggles and undoing, gold levels at the prices of 4109, tiles, decorations' slots | 3.6 | the page's tests; 300, 600, 900, 1,200, then 2,000 + 20 Prestige; Prestige set aside and given back |
 | 3.8 | *Done.* **Work I:** seats, beds, who is away and why, manpower | | somebody away keeps the seat; a child without a bed |
 | 3.8a | *Done.* **Vacation** (after 3.8; before 3.11, which asks it) | 3.9 | the page's tests; the longest idle first, two thralls in one place, tier 6 |
-| 3.9 | *In work, folder 3.* **Work II:** what is made, order of buildings, Auto | 3.10, 3.8a | v5's lists for whole weeks of goods; a trait's +10% only in its building |
+| 3.9 | *Done.* **Work II:** what is made, order of buildings, Auto | 3.10, 3.8a | v5's lists for whole weeks of goods; a trait's +10% only in its building |
 | 3.10 | *In work, folder 1.* **Items, Relics** (after 3.8: Relics asks Work for the holder's job) | 3.9 | the pages' tests |
 | 3.11 | **Needs I:** goods to people, hunger; **II:** Morale, Terror, moods, wages; on vacation; back from retirement | | v5's lists; the reason of every number adds up to it |
 | 3.12 | **Week:** the list of steps, End week, the forecast | | the forecast and the real week agree wherever no dice fall |

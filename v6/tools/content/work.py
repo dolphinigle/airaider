@@ -28,7 +28,10 @@ def main():
     write_rows('work/recipes.json', rows, expect=142, may_be_empty=['from'])
     write_balance('work/recipes', numbers)
     params = v5()['params']
-    write_rows('work/numbers.json', [{'key': 'work', 'manpower': hundredths(params['prestige']['manpower']['base']), 'mercTakes': hundredths(1), 'thrallTakes': hundredths(params['base']['thrallHousing'])}], expect=1)
+    write_rows('work/numbers.json', [{'key': 'work', 'manpower': hundredths(params['prestige']['manpower']['base']), 'mercTakes': hundredths(1), 'thrallTakes': hundredths(params['base']['thrallHousing']),
+        'least': hundredths(params['base']['wpBase']), 'eachLevel': hundredths(params['base']['wpPerLevel']), 'levelForTier': params['base']['tile']['gateByTier'],
+        'toggles': [{'step': step, 'takes': share(net), 'gives': share(net * params['base']['toggleShown'])} for step, net in enumerate(params['base']['toggleNet'], 2)],
+        'highestPriority': params['base']['tile']['autoPrioMax']}], expect=1)
 
 
 if __name__ == '__main__':

@@ -1,14 +1,26 @@
 {
+  "auto-not-bought": "Buy this for the building first",
   "beds-in-use": "Four beds here must be free first",
+  "cant-make": "It can't make {good} yet",
   "captives-dont-work": "Captives don't work",
   "has-it-already": "{who} does that already",
   "lacks-skill": "{who} hasn't learned {skill}",
   "laid-up": "{who} is hurt too badly to work",
+  "less-than-nothing": "Less than nothing makes no sense",
+  "made-in": "Made in the {building}",
   "mercs-only": "Mercs only",
   "no-free-seat": "Every place is taken",
   "no-job": "{who} has no job",
   "no-such-job": "There is no such job here",
+  "no-such-priority": "There is no such priority",
+  "no-such-tile": "There is no such tile",
   "not-hurt": "{who} isn't hurt",
   "not-their-seat": "{who} doesn't work there",
-  "on-the-run": "{who} is on the run"
+  "on-the-run": "{who} is on the run",
+  "paints-by-itself": "It chooses by itself now",
+  "toggle": "{toggle}",
+  "toggle-in": "{toggle} in the {building}",
+  "treated": "Treating {who}",
+  "used-for": "Used to make {good}",
+  "work-of": "{who}'s work"
 }

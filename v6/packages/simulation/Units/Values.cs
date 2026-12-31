@@ -25,6 +25,9 @@ public enum Departure { Dismissed, LetGo, Retired, Sold, HandedOver, Escaped, Hu
 /// <summary>A bonus for one unit alone.</summary>
 public sealed record OneUnit(Id<Unit> Unit) : Whom;
 
+/// <summary>All mercs, or all thralls.</summary>
+public sealed record AllOf(Standing Standing) : Whom;
+
 /// <summary>Somebody in a text, by whatever they are called when it is read. It holds also when they have left.</summary>
 public sealed record Somebody(Id<Unit> Unit) : Said;
 

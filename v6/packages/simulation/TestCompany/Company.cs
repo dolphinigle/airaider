@@ -1,7 +1,9 @@
+using System.Collections.Immutable;
 using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Modules;
+using Misfits.Stock;
 using Misfits.Testing;
 using Misfits.Units;
 using Misfits.Work;
@@ -17,12 +19,18 @@ public static class Company
         Overseer = new(Watchtower, "overseer");
 
     private static readonly TestGame Model = new(GameModules.All());
+    /// <summary>It helps in the port, where no test works.</summary>
+    private static readonly Key<Background> Unhelpful = new("sailor");
     private static readonly Key<Strength> Surely = new("guaranteed");
 
     /// <summary>The start of a company, and a prison: a bed for four mercs, a cell for four thralls.</summary>
-    public static TestGame New(params Key<BuildingKind>[] more)
+    public static TestGame New(params Key<BuildingKind>[] more) => Begun(Model.Again(), more);
+
+    /// <summary>The same, and something of the test's own that gives bonuses or listens.</summary>
+    public static TestGame With(Module own) => Begun(new([.. GameModules.All(), own]), []);
+
+    private static TestGame Begun(TestGame game, Key<BuildingKind>[] more)
     {
-        TestGame game = Model.Again();
         game.Do(change =>
         {
             change.Found([Dormitory, WorkYard, new("gate"), new("war-room")]);
@@ -30,6 +38,27 @@ public static class Company
         });
         return game;
     }
+
+    /// <summary>The same, with this building at this tier, and enough gold and Prestige for everything.</summary>
+    public static TestGame With(Key<BuildingKind> building, int tier, params Key<UpgradeKind>[] upgrades)
+    {
+        TestGame game = New();
+        bool stands = game.Now.Standing(building) is not null;
+        if (!stands) game.Do(change => change.Place(building, tier, change.Now.Def(building).Stands == Stands.BelowGround ? new(0, -2) : change.Now.PlacesFor(building)[0]));
+        game.Hold([("gold", 1_000_000), ("prestige", 1_000_000), .. game.Now.Defs<Good>().Select(good => (good.Key.Name, 1_000_000.0))]);
+        while (game.Now.Standing(building)!.Tier < tier) game.Must(new RaiseTier(building));
+        foreach (Key<UpgradeKind> upgrade in upgrades) game.Must(new BuyUpgrade(upgrade));
+        game.Hold([.. game.Now.Defs<Good>().Select(good => (good.Key.Name, 0.0))]);
+        return game;
+    }
+
+    /// <summary>Exactly so much of each is there.</summary>
+    public static void Hold(this TestGame game, params (string What, double HowMuch)[] held) => game.Do(change =>
+    {
+        foreach ((string what, double howMuch) in held) change.SetHeld(new(what), Much(howMuch));
+    });
+
+    public static Amount Held(this TestGame game, string what) => game.Now.Held(new(what));
 
     /// <summary>Another room of it, or the building itself.</summary>
     public static void Build(this Change change, Key<BuildingKind> building)
@@ -51,6 +80,24 @@ public static class Company
             change.Join(unit, standing, standing == Standing.Merc ? Arrival.Hired : Arrival.Captured);
         });
         return unit;
+    }
+
+    /// <summary>Somebody whose attributes and traits change nothing, with this one skill at exactly this level.</summary>
+    public static Id<Unit> JoinsPlain(this TestGame game, Standing standing, string skill, int level, params string[] traits)
+    {
+        Id<Unit> unit = game.Joins(standing);
+        Amount ordinary = game.Now.The<GrowthNumbers>().OrdinaryAttribute;
+        game.Do(change =>
+        {
+            change.Put(UnitState.Units, unit, change.Now.Unit(unit) with { Traits = traits.Select(trait => new Key<Trait>(trait)).ToSeq(), Background = Unhelpful });
+            Unit one = change.Now.Unit(unit);
+            change.Put(UnitState.Units, unit, one with { Attributes = one.Attributes.Keys.ToImmutableSortedDictionary(attribute => attribute, attribute => ordinary - GivenTo(change.Now, attribute)) });
+            change.Put(UnitState.Skills, unit, ImmutableSortedDictionary<Key<Skill>, OwnSkill>.Empty.Add(new(skill), new(Star.Highest, level, Amount.Zero)));
+        });
+        return unit;
+
+        // By their people and traits.
+        Amount GivenTo(Reading now, Key<AttributeKind> attribute) => new(now.BornAttribute(unit, attribute).Why.Sum(why => why.Plus));
     }
 
     /// <summary>The same without this skill.</summary>

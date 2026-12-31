@@ -62,7 +62,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Work | `MakeUntil` | Auto: up to how many |
 | Work | `AutoMay` | Auto: may make this or not |
 | Work | `LowerLimit` | Auto II: what must be left of an input |
-| Work | `Priority` | Auto II: what goes first |
+| Work | `Prioritize` | Auto II: what goes first |
 | Vacation | `GiveVacation` | somebody idle gets a place in the Holiday Room, also in another's stead |
 | Retirement | `Retire` | a merc retires at End week |
 | Retirement | `Rehire` | a retired merc comes back next week |

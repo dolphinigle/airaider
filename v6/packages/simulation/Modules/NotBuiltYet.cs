@@ -1,5 +1,4 @@
 using Misfits.Core;
-using Misfits.Fort;
 
 namespace Misfits.Modules;
 
@@ -10,12 +9,11 @@ namespace Misfits.Modules;
 internal sealed class NotBuiltYet : Module
 {
     private static readonly string[] Numbers =
-        ["Wage", "TraitMood", "QuestGold", "Damage", "Cooldown", "Crit", "Effectiveness", "BattleItemUpkeep", "RelicStrength", "BoardCards", "EscapeGap",
+        ["Wage", "TraitMood", "QuestGold", "Damage", "Cooldown", "Crit", "BattleItemUpkeep", "RelicStrength", "BoardCards", "EscapeGap",
          "Morale", "Dread", "Takes", "LeadsSquad", "ImprovisedDamage"];
 
     public override void Add(Registry to)
     {
-        Number("UnitWork", Aspect<string>.By(Whichever<BuildingKind>));
         foreach (string name in Numbers) Number(name);
 
         to.Says<GivesPrestige>();
@@ -40,8 +38,6 @@ internal sealed class NotBuiltYet : Module
         to.Says<SellsCaptives>();
         to.Says<MeetsFactions>();
 
-        void Number(string name, Aspect<string>? of = null) => to.Stat(new Stat<string, Amount>(name, (_, _) => []) { Of = of });
+        void Number(string name) => to.Stat(new Stat<string, Amount>(name, (_, _) => []));
     }
-
-    private static Key<TDef> Whichever<TDef>(string name) => new(name);
 }

@@ -58,7 +58,7 @@ For every screen there is one view: a plain value put together from the modules'
 | Building tree | Fort, Prestige, Stock, Work (what it does) | opens Build with that building |
 | "Smithy built!" | Fort, Work, Units | opens |
 | Decorate | Fort | `PutUp`, `TakeDown`, `Flip`, `MoveStair` |
-| **Jobs layer; Jobs screen** | Work, Units, Fort, Stock, Prestige, Captives, Week (forecast); `If` | `GiveJob`, `TakeOffJob`; `Paint`, `SetAuto`, `Priority`; `BuyTiles` |
+| **Jobs layer; Jobs screen** | Work, Units, Fort, Stock, Prestige, Captives, Week (forecast); `If` | `GiveJob`, `TakeOffJob`; `Paint`, `SetAuto`, `Prioritize`; `BuyTiles` |
 | Toggles layer | Work, Stock, Fort | `Switch`, `SetStep`, `BuyUpgrade` |
 
 ## A building from inside

@@ -27,4 +27,13 @@ public sealed record Recipe(Key<Recipe> Key, Key<BuildingKind> Building, Key<Goo
 }
 
 /// <param name="Manpower">How many mercs can be at work, before Prestige and difficulty.</param>
-public sealed record WorkNumbers(Key<WorkNumbers> Key, Amount Manpower, Amount MercTakes, Amount ThrallTakes) : IRow<WorkNumbers>;
+/// <param name="Least">What anybody gets done in a week, however little they can.</param>
+/// <param name="EachLevel">What every level above the first adds.</param>
+/// <param name="LevelForTier">The level a good of the first tier asks for, of the second, and so on.</param>
+/// <param name="HighestPriority">The lowest is 1.</param>
+public sealed record WorkNumbers(Key<WorkNumbers> Key, Amount Manpower, Amount MercTakes, Amount ThrallTakes, Amount Least, Amount EachLevel, Seq<int> LevelForTier, Seq<ToggleStep> Toggles, int HighestPriority) : IRow<WorkNumbers>;
+
+/// <summary>What a toggle does at one of its steps.</summary>
+/// <param name="Takes">Goods worth so much of the work it helps.</param>
+/// <param name="Gives">So much more Effectiveness.</param>
+public sealed record ToggleStep(int Step, Share Takes, Share Gives);

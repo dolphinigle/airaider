@@ -15,12 +15,9 @@ Who works where, who is away and why, who sleeps where; and what the buildings m
 | **`Seat`**, by unit | building, the job's name there | the player's choice. One job each. It stays while somebody is away |
 | **`Duty`**, by unit | kind: *planned* (with a mark whether the squad is full), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; its last week, or none (until it is ended); of the teacher in a lesson the building and the skill taught | written by the modules above. While there is a row, the seat is empty; only *planned* leaves it filled until the squad is full |
 | **`Bed`**, by unit | for a merc or for a thrall | which merc has a bed, which thrall a cell, and which captive or retired merc has one held. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
-| **`Paint`**, by building and tile | the recipe on this tile, or none | the player's choice, or Auto's |
-| **`Plan`**, by building and good | make until (a number, or none); only with Auto II: lower limit, priority 1 to 3 | the player's |
-| **`Never`**, by building | recipes Auto must not paint | the player's |
-| **`Mode`**, by building | by hand or Auto | the player's |
-| **`Done`**, by building | last week's work, Effectiveness, each worker's part, goods made, toggles that didn't run and why | Needs, Prestige, Captives, Training and Finds live on it; it must not change when somebody is moved in planning |
-| **`FirstMade`**, by good | the week | the Market sells what was made once (1294); the Garden counts it (2979) |
+| **`Painting`**, by building with tiles *(Claude's: one row for all the player wants made there)* | the recipe on each tile, or none; by hand or Auto; recipes Auto must not paint; by good its `Limits`: make until (a number, or none), and for Auto II lower limit and priority 1 to 3 | the player's choice, or Auto's. **No row: as it was built,** the first two tiles painted with its starting goods in turn, each in its first way (v5 tiles.ts `startTiles`) |
+| **`Done`**, by building | last week's work, Effectiveness, output, each worker's part with the skill they used, goods made, toggles that ran or didn't | Needs, Prestige, Captives, Training and Finds live on it; it must not change when somebody is moved in planning |
+| **`First`**, by good | the week | the Market sells what was made once (1294); the Garden counts it (2979) |
 
 ## 3. Commands
 
@@ -35,7 +32,7 @@ All happen at once and cost nothing. All can be done again another way until End
 | `SetAuto(building, by hand or Auto)` | Auto isn't bought |
 | `MakeUntil(building, good, number or none)` | the good isn't unlocked; under 0 |
 | `AutoMay(building, recipe, yes or no)` | Auto isn't bought |
-| `LowerLimit`, `Priority` | Auto II isn't bought; under 0; not 1 to 3 |
+| `LowerLimit`, `Prioritize` | Auto II isn't bought; under 0; not 1 to 3 |
 
 - **Nobody is put into the two training buildings.** A lesson does that (1472; Training).
 - **Somebody away can be given a job:** they begin when they are back. (v5 actions.ts:959) Not somebody on the run (1080).
@@ -50,10 +47,10 @@ All happen at once and cost nothing. All can be done again another way until End
 | `SetDuty(change, unit, duty)`, `EndDuty(change, unit)` | Training, Quests, Trade, Events | Quests writes *planned* with every pick and *on a quest* as the squad leaves; Trade *on a loan* when a merc is lent; Training *in a lesson*; Events *escaped* |
 | `FreeBeds(for mercs or thralls)` | Finds, Captives, Views | how many beds (cells) are free. The bed itself is given by hearing `UnitJoined` and `StandingChanged`. A held one is not free |
 | `HoldBed(change, unit, kind)`, `GiveUpBed(change, unit)` | Captives, Retirement | a bed or cell kept for a captive who is being converted (4099), or for a retired merc who was called back; it is theirs when `StandingChanged` or `UnitJoined` comes, and free again if they leave |
-| `Run(change)`, one step a building; `Learn(change)`; `EndDuties(change)` | Week | part 8 |
+| `Run()`: the steps of all buildings, in order; `WorkModule.Learn`, `WorkModule.EndDuties` | Week | part 8 |
 | `WorkOf(unit, building, skill)` | Training, Captives, Views | what this person would put out there, toggles not counted |
-| `Output(building)`, `PartOf(unit)` | Needs, Training, Captives, Finds, Prestige | from `Done` |
-| `EffectivenessOf(building)` | Quests, Trade, Views | as it stands now, with reasons |
+| `LastWork(building)`, `Output(building)`, `PartOf(unit)` | Needs, Training, Captives, Finds, Prestige | from `Done`. A teacher's part is what they put out, with Effectiveness and toggles |
+| `EffectivenessOf(building)` | Quests, Trade, Views | as it stands now, with reasons and the toggles that could run now |
 | `IsAway(unit)`, `WhyAway(unit)`, `DutyOf(unit)` | everybody above | `WhyAway` says nothing while a squad isn't full; `DutyOf` has the *planned* |
 | `EverMade(good)`, `FirstMadeIn(good)` | Trade | |
 
@@ -74,8 +71,7 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 | `Healed` | Units | without injuries left, leaves the Patient bed |
 | `RoomDemolished` | Fort | nothing: beds have no numbers, and four are free by then |
 | `RoomAdded`, `BuildingBuilt` | Fort | whoever has no bed gets one |
-| `BuildingBuilt` | Fort | a production building's first two tiles get its starting goods in turn, each by its cheapest recipe (v5 tiles.ts `startTiles`); the Embassy's stay empty |
-| `TilesBought` | Fort | each new tile gets the last painted tile's recipe, else the building's first (tiles.ts `lastGood`); the Embassy's stay empty |
+| `TilesBought` | Fort | each new tile gets the last painted tile's recipe, else the building's first (tiles.ts `lastGood`); the Embassy's stay empty until Factions brings its recipes |
 | `AutoBought` | Fort | the building goes on Auto at once (1256) |
 
 ## 6. Numbers others may raise
@@ -88,7 +84,7 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 | `OutputTimes` | one building where people work, whatever it puts out: goods, favour, recruiting, gold, Prestige, care, training | 100% | never under 0 | events (a building makes more, makes less) |
 | `Manpower` | the fort | 5 (`P.prestige.manpower.base`) | | Prestige: the rungs that count (it alone knows about grace); NewGame: Easy +2, Normal +1 |
 
-- **"Whoms" of a unit's work:** this unit, everybody, mercs, thralls, this building's workers. **Of a building:** this one, all of its category, all.
+- **"Whoms" of a unit's work:** this unit, everybody, mercs, thralls, this building's workers. **Of a building:** this one, all.
 - `Effectiveness` is only ever raised by shares, so it is a sum: 100% + 10% + 50%.
 
 ## 7. Worked out
@@ -98,11 +94,12 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 - `WithoutJob`: mercs and thralls with no seat who are not laid up and not away (a line on "End the week?").
 - `MissingSkill(kind of building)`: the skill nobody has who may work there (part 10).
 - `Workers(building)`: the seats' people who are not away (a full planned squad counts as away), and teachers with a `Duty` there.
-- `PlanOf(building)`: tile by tile: recipe, filled how far, units, by whom, or why not (winter, reached, input short, skill, nobody, nothing unlocked). The same function runs the week.
-- `Wasted(building)`: work no tile takes; `MissingTiles`: how many more tiles would take work, by building, with the gold (the "End the week?" page).
+- **`TurnOf(building)`: its whole week worked out before it is done:** who works, which toggles run, Effectiveness, output, tiles. The week carries out this and nothing else, so a screen can't say something else than what happens *(Claude's)*. It sees the goods that are there now; what other buildings make before it in the same week, only the forecast knows.
+- `PlanOf(building)`: its tiles, one by one: recipe, filled how far, units, by whom, and what stopped it (winter, reached, input short, skill, nobody, no work left, not unlocked, empty). And the work it takes, the work it wastes.
+- `MissingTiles(building)`: how many more tiles would take work (the "End the week?" page); their gold is the price of the command `BuyTiles`.
 - `ManpowerAtWork`: in use; `ManpowerLimit`, with reasons; `OverManpower`: how much too much.
 - `StaffWork(building)`, with reasons.
-- `OutputAtHome(building)`: what it would put out this week if nobody were away: everybody at their seat, toggles as they ran, the rest as in `Done`. Prestige's "held at home" asks for it *(Claude's)*.
+- `OutputAtHome(building)`: what it would put out this week if nobody were away, for buildings that make no goods. A toggle counts that ran, or that had nobody to help this week and would have run: else a librarian on a quest would cost the toggle's part too. Prestige's "held at home" asks for it *(Claude's)*.
 
 ## 8. In the week
 
@@ -162,7 +159,7 @@ Numbers worked out by hand from the code.
 
 **The level a good asks for:** tier 1: 1, tier 2: 3, tier 3: 6, tier 4: 10 (`P.base.tile.gateByTier`), read on the working level. The least skilled who may, works first, so the best are left for the hard goods. Test: a Kitchen with levels 1 and 6 (work 1.00 and 3.50), tiles bread (tier 3), gruel, gruel: the 6 makes the bread, the 1 the first gruel, the 6 the second; 1.50 work is left over.
 
-**An input that runs out fills a tile in part.** Test: a tailor of 2.00, two tiles of linen (work 0.1714, 0.1 flax each), 0.50 flax. A whole tile would be 5.83 linen and need 0.583 flax. So it is filled 85.7%: 5.00 linen, 0 flax. The second tile is passed over, "no flax". 1.14 work is wasted.
+**An input that runs out fills a tile in part,** and is used to the last hundredth. Test: a tailor of 2.00, two tiles of linen (work 0.1714, 0.1 flax each), 0.50 flax. A whole tile would be 5.83 linen and need 0.583 flax. So it is filled 85.7%: 5.00 linen, 0 flax. The second tile is passed over, "no flax". 1.14 work is wasted.
 
 **"Make until" stops at the number.** Test: until 40, 38 there: one tile makes 2.00, filled 38.1%; the rest of the work goes to the next tile.
 
@@ -188,13 +185,16 @@ Numbers worked out by hand from the code.
 **Auto** (tiles.ts:188; 1224, 1227, 1232, 1571)
 
 - It paints tile after tile, as far as the work reaches; tiles beyond keep their paint.
-- It looks at what would be **left after a week like the last** (stock − Stock's `UseOfLastWeek`), and takes the good with the least left, among those under "make until", with an input in stock and somebody able. What it has just painted counts.
+- It looks at what would be **left after a week like the last** (stock − what last week wanted of it, Stock's `LastWeek`), and takes the good with the least left, among those under "make until", with its inputs in stock and somebody able. What it has just painted counts. Two as short as each other: the simpler good, by tier *(Claude's; v5 went by its list)*.
+- **"Make until" on Auto also means what is left after such a week** (1227), when it chooses and when the tile stops *(Claude's: v5 chose by what is left and then stopped by what is there, so a tile could stay empty)*.
 - Of a good's recipes the first, by content, that has its inputs. Never one the player crossed out.
 - **Auto II:** goods under their lower limit first, among them the higher priority, then the least left.
-- A good it would have taken but for a missing input is told as `TileStarved`, if the fort has had that input before.
+- A good it would have taken but for a missing input is told as `TileStarved`, if the fort has had that input before: made it once, or moved it this week or last *(Claude's)*.
 
-> Test: Work Yard, work 2.00, wood 30 (25 used last week, 5 left), water 10 (2 used, 8 left). First tile wood: 10.25 left. Second tile water.
-> With Auto II, wood's lower limit 20: both tiles wood (5, then 10.25, both under 20).
+> Test: Work Yard at tier 2, work 2.00, wood 30 (25 used last week, 5 left), water 10 (2 used, 8 left). First tile wood: 10.77 left. Second tile water.
+> With Auto II (tier 4), wood's lower limit 20: both tiles wood (5, then 11.82, both under 20).
+
+**Against v5:** 240 weeks of goods, thrown at random and planned by v5's own code (`v6/tools/content/v5/weeks.mts`), come to the same recipes and amounts (`V5WeeksTests`).
 
 **Missing tiles.** (2165; week/views.ts `missingTiles`) Counts only tiles that would really be worked. Test: work 3.50, two tiles, both worked: 1.50 wasted, 2 more tiles, 10 + 11 = 21 gold. If a tile of the same good would only be passed over (winter, no input), 0.
 

@@ -151,7 +151,7 @@ public sealed class UpgradingTests
         Assert.Equal(Share.Percent(150), game.Now.Raise(StockModule.Keeping, Share.All).Total); // 30 of the tiers, 20 of the vaults
     }
 
-    /// <summary>How well a building works is still to be built (Work); here only what the fort gives for it.</summary>
+    /// <summary>How well a building works is Work's to say; here only what the fort gives for it.</summary>
     [Fact]
     public void AGoldLevelRaisesWhatATierRaises()
     {

@@ -1,0 +1,118 @@
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Stock;
+
+namespace Misfits.Work;
+
+/// <summary>Any building that fits reaches it. Neither a building nor a group: any at all.</summary>
+public sealed record EffectivenessAtLeast(Share Least) : Condition
+{
+    public Key<BuildingKind>? Building { get; init; }
+    public BuildingGroup? Group { get; init; }
+}
+
+/// <summary>What a toggle that is switched on takes for a week, and whether there is enough of it.</summary>
+public sealed record ToggleTurn(Key<UpgradeKind> Toggle, Key<Good> Good, Amount Takes, Share Gives, bool Runs);
+
+/// <summary>What a building does in a week, worked out before it is done. The week carries out this and nothing else.</summary>
+/// <param name="Work">What counts of its people's work; where goods are made, what the tiles take of it.</param>
+/// <param name="Effectiveness">With the toggles that run.</param>
+/// <param name="Tiles">Only where goods are made.</param>
+public sealed record Turn(Seq<Worker> Workers, Seq<ToggleTurn> Toggles, Amount Work, Sum<Share> Effectiveness, Amount Output, TilePlan? Tiles);
+
+/// <summary>The week of one building, as it would be if it worked now.</summary>
+public static class Turns
+{
+    private static readonly Derived<(Key<BuildingKind> Building, int MoreTiles), Turn> Now = new("a building's week", (reading, asked) => WorkOut(reading, reading.Standing(asked.Building)!, asked.MoreTiles));
+
+    /// <summary>With the goods that are there now: what other buildings make before it in the same week isn't there yet. Whoever wants that too asks the forecast.</summary>
+    public static Turn? TurnOf(this Reading reading, Key<BuildingKind> building) => reading.Standing(building) is null ? null : reading.Get(Now, (building, 0));
+
+    /// <summary>Tile by tile. Nothing, where no goods are made.</summary>
+    public static TilePlan? PlanOf(this Reading reading, Key<BuildingKind> building) => reading.TurnOf(building)?.Tiles;
+
+    /// <summary>With its reasons, and the toggles that could run now. A building that doesn't stand has none.</summary>
+    public static Sum<Share> EffectivenessOf(this Reading reading, Key<BuildingKind> building) => reading.TurnOf(building)?.Effectiveness ?? new(Share.None, []);
+
+    /// <summary>How many more tiles would take work that is wasted now. What more of the same tiles couldn't use either counts for nothing.</summary>
+    public static int MissingTiles(this Reading reading, Key<BuildingKind> building)
+    {
+        if (reading.PlanOf(building) is not { } plan || plan.Wasted <= Amount.Zero) return 0;
+        int more = 1;
+        while (Amount.Of(more) < plan.Wasted) more++;
+        Seq<TileWeek> tiles = reading.Get(Now, (building, more)).Tiles!.Tiles;
+        return Math.Max(0, tiles.Where(tile => tile.Makes > Amount.Zero).Select(tile => tile.Number + 1).LastOrDefault() - plan.Tiles.Count);
+    }
+
+    /// <summary>
+    /// What it would put out if nobody were away, for buildings that make no goods. A toggle counts that ran this week, or that found nobody to
+    /// help and would have run.
+    /// </summary>
+    public static Amount OutputAtHome(this Reading reading, Key<BuildingKind> building)
+    {
+        if (reading.Standing(building) is null) return Amount.Zero;
+        Amount work = Effort.Together(reading.WorkersAtHome(building));
+        Seq<ToggleTurn> ran = reading.LastWork(building)?.Toggles ?? [];
+        IEnumerable<ToggleTurn> toggles = TogglesOn(reading, building, work, new(reading)).Select(toggle => ran.FirstOrDefault(one => one.Toggle == toggle.Toggle) ?? toggle);
+        return Effort.Together(work, With(reading, building, toggles).Total, reading.OutputTimes(building));
+    }
+
+    internal static void Add(Registry to) => to.Condition<EffectivenessAtLeast>((reading, asked, _) => reading.Buildings()
+        .Where(building => (asked.Building is null || building.Kind == asked.Building) && (asked.Group is null || reading.Def(building.Kind).Group == asked.Group))
+        .Any(building => reading.EffectivenessOf(building.Kind).Total >= asked.Least));
+
+    private static Turn WorkOut(Reading reading, Building building, int moreTiles)
+    {
+        Key<BuildingKind> kind = building.Kind;
+        Seq<Worker> workers = reading.WorkersIn(kind);
+        Shelf shelf = new(reading);
+        if (!reading.Def(kind).HasTiles)
+        {
+            Amount staff = Effort.Together(workers);
+            Seq<ToggleTurn> toggles = TogglesOn(reading, kind, staff, shelf);
+            return Turned(toggles, With(reading, kind, toggles), WorksAlone(reading, kind, workers) ? reading.The<WorkNumbers>().Least : staff, null);
+        }
+        // What its toggles are paid on is what the tiles take without them.
+        Amount taken = reading.UpgradesOf(kind).Any(upgrade => upgrade.Toggle is not null) ? Tiled(reading.WithoutToggles(kind).Total, new(reading)).Taken : Amount.Zero;
+        Seq<ToggleTurn> running = TogglesOn(reading, kind, taken, shelf);
+        Sum<Share> effectiveness = With(reading, kind, running);
+        TilePlan plan = Tiled(effectiveness.Total, shelf);
+        return Turned(running, effectiveness, plan.Taken, plan);
+
+        TilePlan Tiled(Share effective, Shelf goods)
+        {
+            Pace pace = new(effective, reading.Raise(WorkModule.GoodsMade, kind, Share.All).Total, reading.OutputTimes(kind));
+            return new TilePlanner(reading, building, reading.PaintingWith(kind, moreTiles), workers, pace, goods).Plan(reading.Tiles(kind) + moreTiles);
+        }
+
+        Turn Turned(Seq<ToggleTurn> toggles, Sum<Share> effective, Amount work, TilePlan? tiles) =>
+            new(workers, toggles, work, effective, Effort.Together(work, effective.Total, reading.OutputTimes(kind)), tiles);
+    }
+
+    /// <summary>Where nobody has a job, the building does by itself what one beginner would.</summary>
+    private static bool WorksAlone(Reading reading, Key<BuildingKind> building, Seq<Worker> workers) => workers.Count == 0 && !reading.Def(building).Jobs.Any(job => job.IsWork);
+
+    /// <summary>One after the other, each takes all it needs or doesn't run. Where there is no work to help, none takes anything.</summary>
+    private static Seq<ToggleTurn> TogglesOn(Reading reading, Key<BuildingKind> building, Amount work, Shelf shelf)
+    {
+        if (work <= Amount.Zero) return [];
+        List<ToggleTurn> turns = [];
+        foreach (Upgrade upgrade in reading.RunningToggles(building))
+        {
+            if (reading.Def(upgrade.Kind) is not { Group: UpgradeGroup.WorkToggle, Good: { } good }) continue;
+            ToggleStep step = reading.The<WorkNumbers>().Toggles.Single(one => one.Step == upgrade.Toggle!.Step);
+            Amount takes = new(Rounding.Divide((Int128)work.Hundredths * step.Takes.Parts, reading.Def(good).Worth.Parts));
+            bool runs = shelf[good] >= takes;
+            if (runs) shelf[good] -= takes;
+            turns.Add(new(upgrade.Kind, good, takes, step.Gives, runs));
+        }
+        return turns.ToSeq();
+    }
+
+    private static Sum<Share> With(Reading reading, Key<BuildingKind> building, IEnumerable<ToggleTurn> toggles)
+    {
+        Sum<Share> without = reading.WithoutToggles(building);
+        Bonus[] running = [.. toggles.Where(toggle => toggle.Runs).Select(toggle => new Bonus(Line.Of("work/toggle", ("toggle", reading.UpgradeName(toggle.Toggle))), new InBuilding(building)) { Share = toggle.Gives })];
+        return new(running.Aggregate(without.Total, (sum, bonus) => sum + bonus.Share), [.. without.Why, .. running]);
+    }
+}

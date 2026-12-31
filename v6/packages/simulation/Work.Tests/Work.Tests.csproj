@@ -9,4 +9,7 @@
     <ProjectReference Include="../TestCompany/TestCompany.csproj" />
     <ProjectReference Include="../Testing/Testing.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <None Update="v5-weeks.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>

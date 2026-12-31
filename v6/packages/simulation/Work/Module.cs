@@ -1,4 +1,6 @@
 using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Units;
 
 namespace Misfits.Work;
 
@@ -6,6 +8,22 @@ namespace Misfits.Work;
 public sealed class WorkModule : Module
 {
     public static readonly Stat<TheGame, Amount> Manpower = Stat.OfGame<Amount>("Manpower");
+
+    /// <summary>What somebody gets done in one building.</summary>
+    public static readonly Stat<UnitIn, Amount> UnitWork = new("UnitWork", (reading, of) => [new OneUnit(of.Unit), new AllOf(reading.Unit(of.Unit).Standing), new InBuilding(of.Building), new WholeGame()])
+    { Of = Aspect<UnitIn>.By(of => of.Building) };
+
+    /// <summary>How well a building uses the work of its people.</summary>
+    public static readonly Stat<Key<BuildingKind>, Share> Effectiveness = new("Effectiveness", OfBuilding);
+
+    /// <summary>How many goods come of the same work: the land.</summary>
+    public static readonly Stat<Key<BuildingKind>, Share> GoodsMade = new("GoodsMade", OfBuilding);
+
+    /// <summary>How much of everything it puts out: what happens to it for a while.</summary>
+    public static readonly Stat<Key<BuildingKind>, Share> OutputTimes = new("OutputTimes", OfBuilding);
+
+    /// <summary>Once it is known what Morale and Terror carry.</summary>
+    public static readonly Step Learn = new("people learn at work", Weeks.LearnAll);
 
     /// <summary>Once the new week has its number.</summary>
     public static readonly Step EndDuties = new("duties end", Absence.EndAll);
@@ -21,14 +39,33 @@ public sealed class WorkModule : Module
         to.Part(WorkState.Seats.Table);
         to.Part(WorkState.Duties.Table);
         to.Part(WorkState.Beds.Table);
+        to.Part(WorkState.Paintings.Table);
+        to.Part(WorkState.Done.Table);
+        to.Part(WorkState.Firsts.Table);
         to.Stat(Manpower);
+        to.Stat(UnitWork);
+        to.Stat(Effectiveness);
+        to.Stat(GoodsMade);
+        to.Stat(OutputTimes);
         to.Fact<JobGiven>();
         to.Fact<JobLeft>();
         to.Fact<DutyBegan>();
         to.Fact<DutyEnded>();
+        to.Fact<TilePainted>();
+        to.Fact<Made>();
+        to.Fact<GoodFirstMade>();
+        to.Fact<Worked>();
+        to.Fact<ToggleStarved>();
+        to.Fact<TileStarved>();
+        to.Fact<Treated>();
+        to.Fact<TreatmentUnpaid>();
         to.Condition<ManpowerAtLeast>((reading, asked, _) => reading.ManpowerLimit().Total >= asked.Limit);
         Seating.Add(to);
         Absence.Add(to);
         Housing.Add(to);
+        Paintings.Add(to);
+        Turns.Add(to);
     }
+
+    private static IEnumerable<Whom> OfBuilding(Reading reading, Key<BuildingKind> building) => [new InBuilding(building), new WholeGame()];
 }

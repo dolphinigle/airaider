@@ -96,6 +96,7 @@ public sealed class UnitsModule : Module
         to.Says<TraitLean>();
         to.Says<BackgroundLean>();
         to.Whom<OneUnit>();
+        to.Whom<AllOf>();
         to.Stat(BornAttribute);
         to.Stat(Attribute);
         to.Stat(SkillLevel);

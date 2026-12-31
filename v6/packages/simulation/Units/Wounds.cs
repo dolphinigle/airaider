@@ -37,7 +37,7 @@ public static class Wounds
         return wound;
     }
 
-    /// <param name="by">Whoever treated it; none: a potion did.</param>
+    /// <param name="by">Whoever treated it; none: a potion did, or nobody works where they lay.</param>
     public static void Heal(this Change change, Id<Injury> wound, Id<Unit>? by)
     {
         Injury was = change.Now.Row(UnitState.Injuries.Table, wound) ?? throw new InvalidOperationException($"There is no {wound}.");
