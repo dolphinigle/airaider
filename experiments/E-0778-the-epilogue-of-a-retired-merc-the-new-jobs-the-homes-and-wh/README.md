@@ -29,4 +29,4 @@ Page: https://claude.ai/artifact/GVKWLFLFSLYjczu3BtQpkU (slug `7d6d4f5d-33f5-48e
 
 ## Next
 
-The two lists are final (4185). Three letters by hand, `letters.txt`: the tone is accepted (4187). **Now: the table of who gets which life,** `lives.py` (each call holds every archetype's whole entry), into `lives/`. Then the plan in [epilogue.md](../../docs/design/epilogue.md), "The plan": nothing is written before their go.
+The two lists are final (4185). Three letters by hand, `letters.txt`: the tone is accepted (4187). **Now: the table of who gets which life,** `lives.py` (each call holds every archetype's whole entry), into `lives/`. **Four of its 42 parts are made as a trial and wait for the designer's look** (Cooking and Ranged under 15, Intimidation and Magic 15+). The first try asked for even counts and for a man and a woman to differ, and gave a gentle giant an executioner's post; now "it suits who they are" comes before everything, they may share jobs, and every part has 8 jobs or more to choose from. Then the plan in [epilogue.md](../../docs/design/epilogue.md), "The plan": nothing is written before their go.

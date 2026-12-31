@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"baker @ Bakery",
+"bath keeper @ Hot spring",
+"prison cook @ Prison"
+],
+"w": [
+"sweet maker @ Bakery",
+"innkeeper @ Tavern",
+"bath keeper @ Hot spring"
+]
+},
+"innocent": {
+"m": [
+"frog catcher @ Swamp hut",
+"sweet maker @ Shop",
+"cheese maker @ Farm"
+],
+"w": [
+"sweet maker @ Shop",
+"maid @ Manor",
+"frog catcher @ Swamp hut"
+]
+},
+"gentle giant": {
+"m": [
+"cheese maker @ Ranch",
+"baker @ Bakery",
+"sweet maker @ Shop"
+],
+"w": [
+"cheese maker @ Farm",
+"brewer @ Temple",
+"baker @ Bakery"
+]
+},
+"team mom/dad": {
+"m": [
+"ship’s cook @ Ship",
+"innkeeper @ Tavern",
+"baker @ Bakery"
+],
+"w": [
+"prison cook @ Prison",
+"innkeeper @ Tavern",
+"housekeeper @ Manor"
+]
+},
+"onee-san": {
+"w": [
+"bath keeper @ Hot spring",
+"barkeep @ Tavern",
+"sweet maker @ Shop"
+]
+},
+"big brother": {
+"m": [
+"ship’s cook @ Ship",
+"noodle cook @ Market",
+"barkeep @ Tavern"
+]
+},
+"daddy": {
+"m": [
+"innkeeper @ Tavern",
+"ship’s cook @ Ship",
+"baker @ Bakery"
+]
+},
+"nice guy/girl": {
+"m": [
+"innkeeper @ Tavern",
+"baker @ Bakery",
+"cheese maker @ Farm"
+],
+"w": [
+"noodle cook @ Market",
+"housekeeper @ Manor",
+"baker @ Bakery"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"housekeeper @ Manor",
+"bath keeper @ Hot spring",
+"innkeeper @ Tavern"
+]
+},
+"gentleman": {
+"m": [
+"butler @ Manor",
+"innkeeper @ Tavern",
+"prison cook @ Prison"
+]
+},
+"saint": {
+"m": [
+"brewer @ Temple",
+"prison cook @ Prison",
+"bath keeper @ Hot spring"
+],
+"w": [
+"prison cook @ Prison",
+"brewer @ Temple",
+"baker @ Bakery"
+]
+},
+"silent protector": {
+"m": [
+"food taster @ Castle",
+"butler @ Manor",
+"bath keeper @ Hot spring"
+],
+"w": [
+"food taster @ Castle",
+"housekeeper @ Manor",
+"ship’s cook @ Ship"
+]
+},
+"the reliable one": {
+"m": [
+"ship’s cook @ Ship",
+"baker @ Bakery",
+"butler @ Manor"
+],
+"w": [
+"housekeeper @ Manor",
+"ship’s cook @ Ship",
+"cheese maker @ Farm"
+]
+},
+"scary softie": {
+"m": [
+"sweet maker @ Shop",
+"butcher @ Shop",
+"cheese maker @ Ranch"
+],
+"w": [
+"butcher @ Market",
+"sweet maker @ Bakery",
+"prison cook @ Prison"
+]
+},
+"deredere": {
+"m": [
+"barkeep @ Tavern",
+"sweet maker @ Bakery",
+"noodle cook @ Market"
+],
+"w": [
+"innkeeper @ Tavern",
+"sweet maker @ Shop",
+"noodle cook @ Market"
+]
+},
+"inudere": {
+"m": [
+"butler @ Manor",
+"food taster @ Castle",
+"ship’s cook @ Ship"
+],
+"w": [
+"maid @ Manor",
+"food taster @ Castle",
+"ship’s cook @ Ship"
+]
+},
+"country soul": {
+"m": [
+"cheese maker @ Farm",
+"brewer @ Tavern",
+"retiree @ Ranch"
+],
+"w": [
+"cheese maker @ Ranch",
+"baker @ Bakery",
+"innkeeper @ Tavern"
+]
+},
+"beast friend": {
+"m": [
+"cheese maker @ Ranch",
+"retiree @ Ranch",
+"innkeeper @ Tavern"
+],
+"w": [
+"cheese maker @ Farm",
+"ship’s cook @ Ship",
+"innkeeper @ Tavern"
+]
+},
+"workaholic": {
+"m": [
+"baker @ Bakery",
+"noodle cook @ Market",
+"ship’s cook @ Ship"
+],
+"w": [
+"baker @ Bakery",
+"housekeeper @ Manor",
+"retiree @ Garden cottage"
+]
+},
+"earnest rookie": {
+"m": [
+"noodle cook @ Market",
+"baker @ Bakery",
+"ship’s cook @ Ship"
+],
+"w": [
+"maid @ Castle",
+"noodle cook @ Market",
+"baker @ Bakery"
+]
+},
+"rookie": {
+"m": [
+"ship’s cook @ Ship",
+"noodle cook @ Market",
+"baker @ Bakery"
+],
+"w": [
+"maid @ Manor",
+"baker @ Bakery",
+"barkeep @ Tavern"
+]
+},
+"idealist": {
+"m": [
+"prison cook @ Prison",
+"baker @ Bakery",
+"noodle cook @ Market"
+],
+"w": [
+"prison cook @ Prison",
+"innkeeper @ Tavern",
+"cheese maker @ Farm"
+]
+},
+"hero worshipper": {
+"m": [
+"barkeep @ Tavern",
+"innkeeper @ Tavern",
+"ship’s cook @ Ship"
+],
+"w": [
+"barkeep @ Tavern",
+"food taster @ Castle",
+"maid @ Castle"
+]
+},
+"loyal retainer": {
+"m": [
+"butler @ Manor",
+"food taster @ Castle",
+"brewer @ Temple"
+],
+"w": [
+"housekeeper @ Manor",
+"food taster @ Castle",
+"butler @ Manor"
+]
+},
+"blind loyalist": {
+"m": [
+"food taster @ Castle",
+"ship’s cook @ Ship",
+"butler @ Manor"
+],
+"w": [
+"maid @ Castle",
+"food taster @ Castle",
+"prison cook @ Prison"
+]
+},
+"by-the-book": {
+"m": [
+"prison cook @ Prison",
+"butler @ Manor",
+"brewer @ Temple"
+],
+"w": [
+"housekeeper @ Manor",
+"prison cook @ Prison",
+"bath keeper @ Hot spring"
+]
+},
+"doormat": {
+"m": [
+"butler @ Manor",
+"baker @ Bakery",
+"bath keeper @ Hot spring"
+],
+"w": [
+"maid @ Manor",
+"cheese maker @ Farm",
+"sweet maker @ Bakery"
+]
+},
+"klutz": {
+"m": [
+"frog catcher @ Swamp hut",
+"noodle cook @ Market",
+"baker @ Bakery"
+],
+"w": [
+"maid @ Manor",
+"sweet maker @ Bakery",
+"frog catcher @ Swamp hut"
+]
+},
+"nerd": {
+"m": [
+"cheese maker @ Farm",
+"brewer @ Temple",
+"food taster @ Castle"
+],
+"w": [
+"brewer @ Tavern",
+"sweet maker @ Shop",
+"frog catcher @ Swamp hut"
+]
+},
+"brainwashed": {
+"m": [
+"butler @ Manor",
+"frog catcher @ Swamp hut",
+"brewer @ Temple"
+],
+"w": [
+"maid @ Castle",
+"frog catcher @ Swamp hut",
+"bath keeper @ Hot spring"
+]
+},
+"reformed villain": {
+"m": [
+"prison cook @ Prison",
+"sweet maker @ Shop",
+"innkeeper @ Tavern"
+],
+"w": [
+"prison cook @ Prison",
+"food taster @ Castle",
+"baker @ Bakery"
+]
+},
+"dandere": {
+"m": [
+"cheese maker @ Ranch",
+"baker @ Bakery",
+"frog catcher @ Swamp hut"
+],
+"w": [
+"cheese maker @ Ranch",
+"sweet maker @ Bakery",
+"housekeeper @ Manor"
+]
+},
+"shrinking violet": {
+"m": [
+"baker @ Bakery",
+"frog catcher @ Swamp hut",
+"cheese maker @ Farm"
+],
+"w": [
+"maid @ Castle",
+"baker @ Bakery",
+"cheese maker @ Farm"
+]
+},
+"hajidere": {
+"m": [
+"baker @ Bakery",
+"noodle cook @ Market",
+"sweet maker @ Shop"
+],
+"w": [
+"baker @ Bakery",
+"noodle cook @ Market",
+"maid @ Manor"
+]
+},
+"recluse": {
+"m": [
+"frog catcher @ Swamp hut",
+"cheese maker @ Farm",
+"brewer @ Temple"
+],
+"w": [
+"frog catcher @ Swamp hut",
+"baker @ Bakery",
+"retiree @ Garden cottage"
+]
+},
+"coward": {
+"m": [
+"prison cook @ Prison",
+"brewer @ Temple",
+"retiree @ Village"
+],
+"w": [
+"baker @ Bakery",
+"prison cook @ Prison",
+"housekeeper @ Manor"
+]
+},
+"nervous wreck": {
+"m": [
+"cheese maker @ Farm",
+"butler @ Manor",
+"baker @ Bakery"
+],
+"w": [
+"housekeeper @ Manor",
+"cheese maker @ Farm",
+"brewer @ Temple"
+]
+},
+"paranoid": {
+"m": [
+"food taster @ Castle",
+"frog catcher @ Swamp hut",
+"ship’s cook @ Ship"
+],
+"w": [
+"food taster @ Castle",
+"frog catcher @ Swamp hut",
+"housekeeper @ Manor"
+]
+},
+"superstitious": {
+"m": [
+"ship’s cook @ Ship",
+"brewer @ Temple",
+"frog catcher @ Swamp hut"
+],
+"w": [
+"frog catcher @ Swamp hut",
+"baker @ Bakery",
+"bath keeper @ Hot spring"
+]
+},
+"reluctant hero": {
+"m": [
+"retiree @ Garden cottage",
+"innkeeper @ Tavern",
+"cheese maker @ Farm"
+],
+"w": [
+"retiree @ Garden cottage",
+"baker @ Bakery",
+"brewer @ Temple"
+]
+},
+"genki": {
+"m": [
+"noodle cook @ Market",
+"ship’s cook @ Ship",
+"frog catcher @ Swamp hut"
+],
+"w": [
+"frog catcher @ Swamp hut",
+"noodle cook @ Market",
+"barkeep @ Tavern"
+]
+},
+"hot-blooded": {
+"m": [
+"noodle cook @ Market",
+"baker @ Bakery",
+"butcher @ Market"
+],
+"w": [
+"noodle cook @ Market",
+"ship’s cook @ Ship",
+"baker @ Bakery"
+]
+},
+"boisterous bruiser": {
+"m": [
+"barkeep @ Tavern",
+"brewer @ Tavern",
+"butcher @ Market"
+],
+"w": [
+"innkeeper @ Tavern",
+"butcher @ Market",
+"ship’s cook @ Ship"
+]
+},
+"himbo": {
+"m": [
+"bath keeper @ Hot spring",
+"baker @ Bakery",
+"barkeep @ Tavern"
+]
+},
+"bimbo": {
+"w": [
+"sweet maker @ Shop",
+"barkeep @ Tavern",
+"bath keeper @ Hot spring"
+]
+},
+"airhead": {
+"m": [
+"frog catcher @ Swamp hut",
+"cheese maker @ Ranch",
+"bath keeper @ Hot spring"
+],
+"w": [
+"cheese maker @ Farm",
+"bath keeper @ Hot spring",
+"sweet maker @ Bakery"
+]
+},
+"gyaru": {
+"w": [
+"sweet maker @ Shop",
+"noodle cook @ Market",
+"bath keeper @ Hot spring"
+]
+},
+"tomboy": {
+"w": [
+"frog catcher @ Swamp hut",
+"ship’s cook @ Ship",
+"butcher @ Market"
+]
+},
+"dumb muscle": {
+"m": [
+"butcher @ Shop",
+"baker @ Bakery",
+"brewer @ Tavern"
+],
+"w": [
+"butcher @ Shop",
+"cheese maker @ Ranch",
+"noodle cook @ Market"
+]
+},
+"wild barbarian": {
+"m": [
+"butcher @ Market",
+"frog catcher @ Swamp hut",
+"ship’s cook @ Ship"
+],
+"w": [
+"butcher @ Market",
+"frog catcher @ Swamp hut",
+"brewer @ Tavern"
+]
+},
+"joker": {
+"m": [
+"barkeep @ Tavern",
+"butcher @ Market",
+"prison cook @ Prison"
+],
+"w": [
+"barkeep @ Tavern",
+"noodle cook @ Market",
+"ship’s cook @ Ship"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"frog catcher @ Swamp hut",
+"cheese maker @ Ranch",
+"sweet maker @ Shop"
+],
+"w": [
+"frog catcher @ Swamp hut",
+"sweet maker @ Shop",
+"innkeeper @ Tavern"
+]
+},
+"free spirit": {
+"m": [
+"ship’s cook @ Ship",
+"frog catcher @ Swamp hut",
+"retiree @ Fishing village"
+],
+"w": [
+"ship’s cook @ Ship",
+"noodle cook @ Market",
+"cheese maker @ Ranch"
+]
+},
+"thrill-seeker": {
+"m": [
+"food taster @ Castle",
+"ship’s cook @ Ship",
+"frog catcher @ Swamp hut"
+],
+"w": [
+"food taster @ Castle",
+"ship’s cook @ Ship",
+"prison cook @ Prison"
+]
+},
+"showman": {
+"m": [
+"noodle cook @ Market",
+"butcher @ Market",
+"barkeep @ Tavern"
+],
+"w": [
+"noodle cook @ Market",
+"sweet maker @ Shop",
+"innkeeper @ Tavern"
+]
+},
+"chatterbox": {
+"m": [
+"barkeep @ Tavern",
+"noodle cook @ Market",
+"butcher @ Market"
+],
+"w": [
+"innkeeper @ Tavern",
+"noodle cook @ Market",
+"bath keeper @ Hot spring"
+]
+},
+"tsundere": {
+"m": [
+"noodle cook @ Market",
+"baker @ Bakery",
+"butler @ Manor"
+],
+"w": [
+"sweet maker @ Shop",
+"maid @ Manor",
+"noodle cook @ Market"
+]
+},
+"ojou-sama": {
+"w": [
+"noodle cook @ Market",
+"housekeeper @ Manor",
+"innkeeper @ Tavern"
+]
+},
+"himedere": {
+"w": [
+"rich idler @ Manor",
+"sweet maker @ Shop",
+"food taster @ Castle"
+]
+},
+"kamidere": {
+"m": [
+"noodle cook @ Market",
+"brewer @ Temple",
+"rich idler @ Manor"
+],
+"w": [
+"bath keeper @ Hot spring",
+"brewer @ Temple",
+"food taster @ Castle"
+]
+},
+"narcissist": {
+"m": [
+"barkeep @ Tavern",
+"bath keeper @ Hot spring",
+"rich idler @ Manor"
+],
+"w": [
+"bath keeper @ Hot spring",
+"sweet maker @ Shop",
+"barkeep @ Tavern"
+]
+},
+"aloof prince": {
+"m": [
+"butler @ Manor",
+"rich idler @ Manor",
+"brewer @ Temple"
+]
+},
+"proud warrior": {
+"m": [
+"butcher @ Shop",
+"ship’s cook @ Ship",
+"brewer @ Temple"
+],
+"w": [
+"butcher @ Shop",
+"cheese maker @ Ranch",
+"food taster @ Castle"
+]
+},
+"know-it-all": {
+"m": [
+"cheese maker @ Farm",
+"butler @ Manor",
+"brewer @ Tavern"
+],
+"w": [
+"housekeeper @ Manor",
+"cheese maker @ Farm",
+"food taster @ Castle"
+]
+},
+"genius": {
+"m": [
+"food taster @ Castle",
+"brewer @ Temple",
+"noodle cook @ Market"
+],
+"w": [
+"sweet maker @ Shop",
+"food taster @ Castle",
+"brewer @ Tavern"
+]
+},
+"smug": {
+"m": [
+"butler @ Manor",
+"food taster @ Castle",
+"barkeep @ Tavern"
+],
+"w": [
+"housekeeper @ Manor",
+"barkeep @ Tavern",
+"sweet maker @ Shop"
+]
+},
+"snob": {
+"m": [
+"butler @ Manor",
+"food taster @ Castle",
+"retiree @ Town house"
+],
+"w": [
+"housekeeper @ Manor",
+"sweet maker @ Shop",
+"food taster @ Castle"
+]
+},
+"queen bee": {
+"w": [
+"innkeeper @ Tavern",
+"housekeeper @ Manor",
+"bath keeper @ Hot spring"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"sweet maker @ Shop",
+"food taster @ Castle"
+],
+"w": [
+"rich idler @ Manor",
+"sweet maker @ Shop",
+"baker @ Bakery"
+]
+},
+"rival": {
+"m": [
+"noodle cook @ Market",
+"baker @ Bakery",
+"butcher @ Market"
+],
+"w": [
+"noodle cook @ Market",
+"sweet maker @ Shop",
+"cheese maker @ Farm"
+]
+},
+"born leader": {
+"m": [
+"innkeeper @ Tavern",
+"ship’s cook @ Ship",
+"prison cook @ Prison"
+],
+"w": [
+"housekeeper @ Manor",
+"innkeeper @ Tavern",
+"retiree @ Town house"
+]
+},
+"ambitious": {
+"m": [
+"butler @ Manor",
+"innkeeper @ Tavern",
+"food taster @ Castle"
+],
+"w": [
+"housekeeper @ Manor",
+"maid @ Castle",
+"innkeeper @ Tavern"
+]
+},
+"aesthete": {
+"m": [
+"sweet maker @ Shop",
+"bath keeper @ Hot spring",
+"butler @ Manor"
+],
+"w": [
+"sweet maker @ Bakery",
+"bath keeper @ Hot spring",
+"retiree @ Garden cottage"
+]
+},
+"perfectionist": {
+"m": [
+"sweet maker @ Shop",
+"butler @ Manor",
+"noodle cook @ Market"
+],
+"w": [
+"cheese maker @ Farm",
+"baker @ Bakery",
+"maid @ Castle"
+]
+},
+"control freak": {
+"m": [
+"butler @ Manor",
+"innkeeper @ Tavern",
+"ship’s cook @ Ship"
+],
+"w": [
+"housekeeper @ Manor",
+"baker @ Bakery",
+"prison cook @ Prison"
+]
+},
+"disciplinarian": {
+"m": [
+"prison cook @ Prison",
+"ship’s cook @ Ship",
+"butler @ Manor"
+],
+"w": [
+"housekeeper @ Manor",
+"prison cook @ Prison",
+"bath keeper @ Hot spring"
+]
+},
+"kuudere": {
+"m": [
+"butler @ Manor",
+"barkeep @ Tavern",
+"baker @ Bakery"
+],
+"w": [
+"maid @ Manor",
+"noodle cook @ Market",
+"bath keeper @ Hot spring"
+]
+},
+"ice queen/king": {
+"m": [
+"butler @ Manor",
+"butcher @ Shop",
+"cheese maker @ Farm"
+],
+"w": [
+"housekeeper @ Manor",
+"butcher @ Shop",
+"frog catcher @ Swamp hut"
+]
+},
+"lone wolf": {
+"m": [
+"frog catcher @ Swamp hut",
+"butcher @ Shop",
+"cheese maker @ Ranch"
+],
+"w": [
+"frog catcher @ Swamp hut",
+"barkeep @ Tavern",
+"cheese maker @ Ranch"
+]
+},
+"mysterious": {
+"m": [
+"barkeep @ Tavern",
+"food taster @ Castle",
+"innkeeper @ Tavern"
+],
+"w": [
+"frog catcher @ Swamp hut",
+"barkeep @ Tavern",
+"bath keeper @ Hot spring"
+]
+},
+"cool guy/girl": {
+"m": [
+"barkeep @ Tavern",
+"noodle cook @ Market",
+"butcher @ Shop"
+],
+"w": [
+"barkeep @ Tavern",
+"noodle cook @ Market",
+"ship’s cook @ Ship"
+]
+},
+"the stoic": {
+"m": [
+"ship’s cook @ Ship",
+"butcher @ Shop",
+"food taster @ Castle"
+],
+"w": [
+"butcher @ Shop",
+"prison cook @ Prison",
+"cheese maker @ Farm"
+]
+},
+"consummate professional": {
+"m": [
+"butler @ Manor",
+"food taster @ Castle",
+"butcher @ Shop"
+],
+"w": [
+"housekeeper @ Manor",
+"butcher @ Shop",
+"ship’s cook @ Ship"
+]
+},
+"zen master": {
+"m": [
+"bath keeper @ Hot spring",
+"noodle cook @ Market",
+"brewer @ Temple"
+],
+"w": [
+"retiree @ Hot spring",
+"noodle cook @ Market",
+"brewer @ Temple"
+]
+},
+"tough survivor": {
+"m": [
+"frog catcher @ Swamp hut",
+"prison cook @ Prison",
+"ship’s cook @ Ship"
+],
+"w": [
+"frog catcher @ Swamp hut",
+"butcher @ Market",
+"ship’s cook @ Ship"
+]
+},
+"old hand": {
+"m": [
+"ship’s cook @ Ship",
+"retiree @ Fishing village",
+"barkeep @ Tavern"
+],
+"w": [
+"baker @ Bakery",
+"innkeeper @ Tavern",
+"retiree @ Village"
+]
+},
+"haunted veteran": {
+"m": [
+"cheese maker @ Ranch",
+"baker @ Bakery",
+"frog catcher @ Swamp hut"
+],
+"w": [
+"baker @ Bakery",
+"bath keeper @ Hot spring",
+"brewer @ Temple"
+]
+},
+"penitent": {
+"m": [
+"prison cook @ Prison",
+"brewer @ Temple",
+"food taster @ Castle"
+],
+"w": [
+"prison cook @ Prison",
+"baker @ Bakery",
+"brewer @ Temple"
+]
+},
+"death seeker": {
+"m": [
+"food taster @ Castle",
+"ship’s cook @ Ship",
+"prison cook @ Prison"
+],
+"w": [
+"food taster @ Castle",
+"frog catcher @ Swamp hut",
+"prison cook @ Prison"
+]
+},
+"jaded": {
+"m": [
+"barkeep @ Tavern",
+"prison cook @ Prison",
+"rich idler @ Manor"
+],
+"w": [
+"barkeep @ Tavern",
+"food taster @ Castle",
+"innkeeper @ Tavern"
+]
+},
+"outsider": {
+"m": [
+"noodle cook @ Market",
+"cheese maker @ Farm",
+"barkeep @ Tavern"
+],
+"w": [
+"noodle cook @ Market",
+"innkeeper @ Tavern",
+"bath keeper @ Hot spring"
+]
+},
+"empty one": {
+"m": [
+"food taster @ Castle",
+"butcher @ Shop",
+"butler @ Manor"
+],
+"w": [
+"food taster @ Castle",
+"maid @ Castle",
+"frog catcher @ Swamp hut"
+]
+},
+"ancient one": {
+"m": [
+"brewer @ Temple",
+"cheese maker @ Farm",
+"innkeeper @ Tavern"
+],
+"w": [
+"brewer @ Temple",
+"bath keeper @ Hot spring",
+"retiree @ Garden cottage"
+]
+},
+"jerk": {
+"m": [
+"noodle cook @ Market",
+"butcher @ Market",
+"barkeep @ Tavern"
+],
+"w": [
+"noodle cook @ Market",
+"food taster @ Castle",
+"barkeep @ Tavern"
+]
+},
+"grump": {
+"m": [
+"baker @ Bakery",
+"barkeep @ Tavern",
+"retiree @ Fishing village"
+],
+"w": [
+"innkeeper @ Tavern",
+"noodle cook @ Market",
+"cheese maker @ Ranch"
+]
+},
+"hinedere": {
+"m": [
+"butler @ Manor",
+"barkeep @ Tavern",
+"prison cook @ Prison"
+],
+"w": [
+"maid @ Castle",
+"barkeep @ Tavern",
+"baker @ Bakery"
+]
+},
+"blunt": {
+"m": [
+"food taster @ Castle",
+"butcher @ Market",
+"noodle cook @ Market"
+],
+"w": [
+"food taster @ Castle",
+"butcher @ Shop",
+"bath keeper @ Hot spring"
+]
+},
+"bad boy": {
+"m": [
+"barkeep @ Tavern",
+"ship’s cook @ Ship",
+"sweet maker @ Shop"
+]
+},
+"bully": {
+"m": [
+"butcher @ Market",
+"prison cook @ Prison",
+"ship’s cook @ Ship"
+],
+"w": [
+"butcher @ Market",
+"ship’s cook @ Ship",
+"noodle cook @ Market"
+]
+},
+"sourpuss": {
+"m": [
+"food taster @ Castle",
+"cheese maker @ Farm",
+"butler @ Manor"
+],
+"w": [
+"cheese maker @ Farm",
+"housekeeper @ Manor",
+"prison cook @ Prison"
+]
+},
+"cynic": {
+"m": [
+"barkeep @ Tavern",
+"prison cook @ Prison",
+"food taster @ Castle"
+],
+"w": [
+"barkeep @ Tavern",
+"innkeeper @ Tavern",
+"prison cook @ Prison"
+]
+},
+"deadpan snarker": {
+"m": [
+"butler @ Manor",
+"ship’s cook @ Ship",
+"barkeep @ Tavern"
+],
+"w": [
+"maid @ Manor",
+"food taster @ Castle",
+"prison cook @ Prison"
+]
+},
+"curmudgeon": {
+"m": [
+"retiree @ Village",
+"cheese maker @ Farm",
+"baker @ Bakery"
+],
+"w": [
+"retiree @ Town house",
+"baker @ Bakery",
+"innkeeper @ Tavern"
+]
+},
+"shundere": {
+"m": [
+"noodle cook @ Market",
+"sweet maker @ Bakery",
+"baker @ Bakery"
+],
+"w": [
+"sweet maker @ Bakery",
+"innkeeper @ Tavern",
+"noodle cook @ Market"
+]
+},
+"delinquent": {
+"m": [
+"noodle cook @ Market",
+"sweet maker @ Bakery",
+"ship’s cook @ Ship"
+],
+"w": [
+"noodle cook @ Market",
+"barkeep @ Tavern",
+"baker @ Bakery"
+]
+},
+"smug tease": {
+"m": [
+"barkeep @ Tavern",
+"butler @ Manor",
+"bath keeper @ Hot spring"
+],
+"w": [
+"maid @ Manor",
+"barkeep @ Tavern",
+"sweet maker @ Shop"
+]
+},
+"tease": {
+"m": [
+"barkeep @ Tavern",
+"innkeeper @ Tavern",
+"noodle cook @ Market"
+],
+"w": [
+"barkeep @ Tavern",
+"noodle cook @ Market",
+"innkeeper @ Tavern"
+]
+},
+"hothead": {
+"m": [
+"noodle cook @ Market",
+"ship’s cook @ Ship",
+"butcher @ Market"
+],
+"w": [
+"ship’s cook @ Ship",
+"noodle cook @ Market",
+"baker @ Bakery"
+]
+},
+"envious one": {
+"m": [
+"butler @ Manor",
+"baker @ Bakery",
+"food taster @ Castle"
+],
+"w": [
+"maid @ Manor",
+"sweet maker @ Shop",
+"food taster @ Castle"
+]
+},
+"sadist": {
+"m": [
+"prison cook @ Prison",
+"butcher @ Shop",
+"bath keeper @ Hot spring"
+],
+"w": [
+"bath keeper @ Hot spring",
+"prison cook @ Prison",
+"noodle cook @ Market"
+]
+},
+"yandere": {
+"m": [
+"butler @ Manor",
+"food taster @ Castle",
+"sweet maker @ Shop"
+],
+"w": [
+"maid @ Manor",
+"sweet maker @ Bakery",
+"food taster @ Castle"
+]
+},
+"psycho": {
+"m": [
+"butcher @ Shop",
+"frog catcher @ Swamp hut",
+"food taster @ Castle"
+],
+"w": [
+"butcher @ Market",
+"frog catcher @ Swamp hut",
+"sweet maker @ Shop"
+]
+},
+"blood knight": {
+"m": [
+"barkeep @ Tavern",
+"butcher @ Market",
+"ship’s cook @ Ship"
+],
+"w": [
+"barkeep @ Tavern",
+"prison cook @ Prison",
+"ship’s cook @ Ship"
+]
+},
+"masochist": {
+"m": [
+"food taster @ Castle",
+"noodle cook @ Market",
+"bath keeper @ Hot spring"
+],
+"w": [
+"maid @ Castle",
+"frog catcher @ Swamp hut",
+"food taster @ Castle"
+]
+},
+"affably evil": {
+"m": [
+"butler @ Manor",
+"innkeeper @ Tavern",
+"butcher @ Shop"
+],
+"w": [
+"innkeeper @ Tavern",
+"sweet maker @ Shop",
+"housekeeper @ Manor"
+]
+},
+"vengeful": {
+"m": [
+"barkeep @ Tavern",
+"innkeeper @ Tavern",
+"prison cook @ Prison"
+],
+"w": [
+"innkeeper @ Tavern",
+"prison cook @ Prison",
+"ship’s cook @ Ship"
+]
+},
+"berserker": {
+"m": [
+"baker @ Bakery",
+"brewer @ Temple",
+"cheese maker @ Ranch"
+],
+"w": [
+"baker @ Bakery",
+"frog catcher @ Swamp hut",
+"brewer @ Temple"
+]
+},
+"loose cannon": {
+"m": [
+"noodle cook @ Market",
+"ship’s cook @ Ship",
+"brewer @ Tavern"
+],
+"w": [
+"noodle cook @ Market",
+"frog catcher @ Swamp hut",
+"brewer @ Tavern"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"butcher @ Shop",
+"prison cook @ Prison",
+"ship’s cook @ Ship"
+],
+"w": [
+"butcher @ Shop",
+"housekeeper @ Manor",
+"ship’s cook @ Ship"
+]
+},
+"knight templar": {
+"m": [
+"prison cook @ Prison",
+"brewer @ Temple",
+"food taster @ Castle"
+],
+"w": [
+"prison cook @ Prison",
+"bath keeper @ Hot spring",
+"housekeeper @ Manor"
+]
+},
+"mad scientist": {
+"m": [
+"sweet maker @ Shop",
+"brewer @ Tavern",
+"frog catcher @ Swamp hut"
+],
+"w": [
+"cheese maker @ Farm",
+"brewer @ Tavern",
+"frog catcher @ Swamp hut"
+]
+},
+"obsessive": {
+"m": [
+"cheese maker @ Farm",
+"frog catcher @ Swamp hut",
+"brewer @ Tavern"
+],
+"w": [
+"cheese maker @ Farm",
+"sweet maker @ Shop",
+"baker @ Bakery"
+]
+},
+"trickster": {
+"m": [
+"sweet maker @ Shop",
+"barkeep @ Tavern",
+"ship’s cook @ Ship"
+],
+"w": [
+"sweet maker @ Shop",
+"frog catcher @ Swamp hut",
+"maid @ Castle"
+]
+},
+"schemer": {
+"m": [
+"innkeeper @ Tavern",
+"butler @ Manor",
+"food taster @ Castle"
+],
+"w": [
+"innkeeper @ Tavern",
+"housekeeper @ Manor",
+"bath keeper @ Hot spring"
+]
+},
+"manipulator": {
+"m": [
+"butler @ Manor",
+"innkeeper @ Tavern",
+"bath keeper @ Hot spring"
+],
+"w": [
+"housekeeper @ Manor",
+"innkeeper @ Tavern",
+"sweet maker @ Shop"
+]
+},
+"rogue": {
+"m": [
+"barkeep @ Tavern",
+"ship’s cook @ Ship",
+"butler @ Manor"
+],
+"w": [
+"barkeep @ Tavern",
+"maid @ Manor",
+"innkeeper @ Tavern"
+]
+},
+"flatterer": {
+"m": [
+"butler @ Manor",
+"food taster @ Castle",
+"sweet maker @ Shop"
+],
+"w": [
+"maid @ Castle",
+"bath keeper @ Hot spring",
+"sweet maker @ Shop"
+]
+},
+"two-faced": {
+"m": [
+"butler @ Manor",
+"innkeeper @ Tavern",
+"sweet maker @ Shop"
+],
+"w": [
+"maid @ Manor",
+"innkeeper @ Tavern",
+"bath keeper @ Hot spring"
+]
+},
+"smooth talker": {
+"m": [
+"barkeep @ Tavern",
+"butcher @ Market",
+"innkeeper @ Tavern"
+],
+"w": [
+"noodle cook @ Market",
+"innkeeper @ Tavern",
+"sweet maker @ Shop"
+]
+},
+"opportunist": {
+"m": [
+"innkeeper @ Tavern",
+"butler @ Manor",
+"noodle cook @ Market"
+],
+"w": [
+"maid @ Castle",
+"innkeeper @ Tavern",
+"butcher @ Market"
+]
+},
+"heartless sellsword": {
+"m": [
+"butcher @ Shop",
+"prison cook @ Prison",
+"food taster @ Castle"
+],
+"w": [
+"butcher @ Shop",
+"frog catcher @ Swamp hut",
+"food taster @ Castle"
+]
+},
+"mercenary professional": {
+"m": [
+"innkeeper @ Tavern",
+"butcher @ Market",
+"ship’s cook @ Ship"
+],
+"w": [
+"innkeeper @ Tavern",
+"butcher @ Shop",
+"brewer @ Tavern"
+]
+},
+"miser": {
+"m": [
+"innkeeper @ Tavern",
+"prison cook @ Prison",
+"butcher @ Market"
+],
+"w": [
+"innkeeper @ Tavern",
+"prison cook @ Prison",
+"housekeeper @ Manor"
+]
+},
+"kanedere": {
+"m": [
+"rich idler @ Manor",
+"sweet maker @ Shop",
+"butler @ Manor"
+],
+"w": [
+"rich idler @ Manor",
+"sweet maker @ Shop",
+"barkeep @ Tavern"
+]
+},
+"freeloader": {
+"m": [
+"food taster @ Castle",
+"rich idler @ Manor",
+"retiree @ Fishing village"
+],
+"w": [
+"food taster @ Castle",
+"rich idler @ Manor",
+"barkeep @ Tavern"
+]
+},
+"gambler": {
+"m": [
+"barkeep @ Tavern",
+"food taster @ Castle",
+"innkeeper @ Tavern"
+],
+"w": [
+"barkeep @ Tavern",
+"food taster @ Castle",
+"ship’s cook @ Ship"
+]
+},
+"spendthrift": {
+"m": [
+"innkeeper @ Tavern",
+"sweet maker @ Shop",
+"rich idler @ Manor"
+],
+"w": [
+"sweet maker @ Shop",
+"rich idler @ Manor",
+"noodle cook @ Market"
+]
+},
+"glutton": {
+"m": [
+"food taster @ Castle",
+"butcher @ Shop",
+"cheese maker @ Farm"
+],
+"w": [
+"food taster @ Castle",
+"baker @ Bakery",
+"noodle cook @ Market"
+]
+},
+"foodie": {
+"m": [
+"noodle cook @ Market",
+"cheese maker @ Ranch",
+"food taster @ Castle"
+],
+"w": [
+"noodle cook @ Market",
+"sweet maker @ Bakery",
+"butcher @ Shop"
+]
+},
+"slacker": {
+"m": [
+"retiree @ Fishing village",
+"bath keeper @ Hot spring",
+"rich idler @ Manor"
+],
+"w": [
+"bath keeper @ Hot spring",
+"rich idler @ Manor",
+"food taster @ Castle"
+]
+},
+"laid-back": {
+"m": [
+"bath keeper @ Hot spring",
+"cheese maker @ Ranch",
+"retiree @ Fishing village"
+],
+"w": [
+"barkeep @ Tavern",
+"cheese maker @ Ranch",
+"bath keeper @ Hot spring"
+]
+},
+"nemuidere": {
+"m": [
+"bath keeper @ Hot spring",
+"retiree @ Hot spring",
+"cheese maker @ Ranch"
+],
+"w": [
+"bath keeper @ Hot spring",
+"rich idler @ Manor",
+"cheese maker @ Farm"
+]
+},
+"drunkard": {
+"m": [
+"brewer @ Tavern",
+"barkeep @ Tavern",
+"food taster @ Castle"
+],
+"w": [
+"brewer @ Tavern",
+"barkeep @ Tavern",
+"innkeeper @ Tavern"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"innkeeper @ Tavern",
+"noodle cook @ Market",
+"butcher @ Market"
+],
+"w": [
+"baker @ Bakery",
+"innkeeper @ Tavern",
+"noodle cook @ Market"
+]
+},
+"zealot": {
+"m": [
+"brewer @ Temple",
+"prison cook @ Prison",
+"bath keeper @ Hot spring"
+],
+"w": [
+"prison cook @ Prison",
+"baker @ Bakery",
+"housekeeper @ Manor"
+]
+},
+"crusader": {
+"m": [
+"ship’s cook @ Ship",
+"brewer @ Temple",
+"baker @ Bakery"
+],
+"w": [
+"ship’s cook @ Ship",
+"prison cook @ Prison",
+"brewer @ Temple"
+]
+},
+"knight in shining armor": {
+"m": [
+"food taster @ Castle",
+"butler @ Manor",
+"innkeeper @ Tavern"
+],
+"w": [
+"food taster @ Castle",
+"ship’s cook @ Ship",
+"baker @ Bakery"
+]
+},
+"honor-bound": {
+"m": [
+"butler @ Manor",
+"food taster @ Castle",
+"brewer @ Temple"
+],
+"w": [
+"housekeeper @ Manor",
+"butcher @ Shop",
+"innkeeper @ Tavern"
+]
+},
+"braggart": {
+"m": [
+"barkeep @ Tavern",
+"ship’s cook @ Ship",
+"butcher @ Market"
+],
+"w": [
+"barkeep @ Tavern",
+"frog catcher @ Swamp hut",
+"innkeeper @ Tavern"
+]
+},
+"paper tiger": {
+"m": [
+"butcher @ Market",
+"barkeep @ Tavern",
+"sweet maker @ Bakery"
+],
+"w": [
+"butcher @ Market",
+"noodle cook @ Market",
+"sweet maker @ Shop"
+]
+},
+"chuunibyou": {
+"m": [
+"frog catcher @ Swamp hut",
+"butler @ Manor",
+"barkeep @ Tavern"
+],
+"w": [
+"frog catcher @ Swamp hut",
+"maid @ Manor",
+"sweet maker @ Shop"
+]
+},
+"chuunibyou hero": {
+"m": [
+"noodle cook @ Market",
+"food taster @ Castle",
+"baker @ Bakery"
+],
+"w": [
+"noodle cook @ Market",
+"maid @ Castle",
+"ship’s cook @ Ship"
+]
+},
+"chuunibyou villain": {
+"m": [
+"sweet maker @ Shop",
+"butler @ Manor",
+"frog catcher @ Swamp hut"
+],
+"w": [
+"sweet maker @ Shop",
+"frog catcher @ Swamp hut",
+"innkeeper @ Tavern"
+]
+},
+"mood swinger": {
+"m": [
+"noodle cook @ Market",
+"sweet maker @ Shop",
+"barkeep @ Tavern"
+],
+"w": [
+"noodle cook @ Market",
+"innkeeper @ Tavern",
+"baker @ Bakery"
+]
+},
+"stepford smiler": {
+"m": [
+"innkeeper @ Tavern",
+"butler @ Manor",
+"baker @ Bakery"
+],
+"w": [
+"housekeeper @ Manor",
+"sweet maker @ Shop",
+"maid @ Castle"
+]
+},
+"crybaby": {
+"m": [
+"baker @ Bakery",
+"sweet maker @ Shop",
+"noodle cook @ Market"
+],
+"w": [
+"maid @ Manor",
+"baker @ Bakery",
+"cheese maker @ Farm"
+]
+},
+"bard": {
+"m": [
+"barkeep @ Tavern",
+"ship’s cook @ Ship",
+"innkeeper @ Tavern"
+],
+"w": [
+"innkeeper @ Tavern",
+"barkeep @ Tavern",
+"noodle cook @ Market"
+]
+},
+"lecher": {
+"m": [
+"bath keeper @ Hot spring",
+"barkeep @ Tavern",
+"retiree @ Hot spring"
+],
+"w": [
+"bath keeper @ Hot spring",
+"ship’s cook @ Ship",
+"barkeep @ Tavern"
+]
+},
+"lusty": {
+"m": [
+"innkeeper @ Tavern",
+"brewer @ Tavern",
+"cheese maker @ Farm"
+],
+"w": [
+"innkeeper @ Tavern",
+"brewer @ Tavern",
+"bath keeper @ Hot spring"
+]
+},
+"casanova": {
+"m": [
+"ship’s cook @ Ship",
+"barkeep @ Tavern",
+"butler @ Manor"
+],
+"w": [
+"ship’s cook @ Ship",
+"innkeeper @ Tavern",
+"sweet maker @ Shop"
+]
+},
+"femme fatale": {
+"w": [
+"rich idler @ Manor",
+"barkeep @ Tavern",
+"food taster @ Castle"
+]
+},
+"yottadere": {
+"m": [
+"barkeep @ Tavern",
+"brewer @ Temple",
+"innkeeper @ Tavern"
+],
+"w": [
+"brewer @ Tavern",
+"barkeep @ Tavern",
+"baker @ Bakery"
+]
+},
+"kekkondere": {
+"m": [
+"baker @ Bakery",
+"sweet maker @ Bakery",
+"innkeeper @ Tavern"
+],
+"w": [
+"sweet maker @ Bakery",
+"housekeeper @ Manor",
+"innkeeper @ Tavern"
+]
+},
+"shameless flirt": {
+"m": [
+"barkeep @ Tavern",
+"sweet maker @ Shop",
+"noodle cook @ Market"
+],
+"w": [
+"barkeep @ Tavern",
+"noodle cook @ Market",
+"baker @ Bakery"
+]
+},
+"secret pervert": {
+"m": [
+"bath keeper @ Hot spring",
+"butler @ Manor",
+"brewer @ Temple"
+],
+"w": [
+"housekeeper @ Manor",
+"bath keeper @ Hot spring",
+"maid @ Manor"
+]
+}
+}
