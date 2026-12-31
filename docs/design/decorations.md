@@ -6,7 +6,7 @@
 
 ## The rules
 
-- **One decoration for every completed goal (54) and every achievement (107).** (3770) **One is still to be made:** the Golden Carousel (Already Friends) is turned down (4114) and stays in the files only until its successor is drawn (v6-todo B58).
+- **One decoration for every completed goal (54) and every achievement (107).** (3770) The Newsboard (Already Friends) is the designer's idea; which of its nine looks waits for their word (4117, v6-todo B58).
 - **A decoration changes nothing in the game but the look.** (2894, 3736)
 - **Two kinds of slot: one in every room, one in front of every wall between two rooms.** (3769, 3785)
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)
@@ -140,7 +140,7 @@ Read this before thinking up a decoration, then show the designer the concept, o
 
 ## All 161
 
-Written by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list; the Golden Carousel is turned down and waits for its successor (4114, v6-todo B58).
+Written by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list.
 
 ### Goals: everyday things (54)
 
@@ -293,7 +293,7 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | Took a Step Back | Floating Island | A tiny floating island with a waterfall running off its edge. | one | room |
 | the Rental | Pile of Trunks | A tall pile of travel trunks with a lit lantern on top. | one | room, wall |
 | Count to Ten | Red Fish Bowl | Slow red fish in a big glass bowl on a carved stone foot. | one | room, wall |
-| Already Friends | Golden Carousel | A little golden carousel with painted horses, small lamps around its roof. | one | room |
+| Already Friends | Newsboard | A wooden newsboard with a little roof, papers pinned all over it, a lit lantern hanging at its side. | one | room, wall |
 | For Rent | Golden Sedan Chair | A golden sedan chair with silk curtains, lamps at its corners. | one | room |
 | Could Have Run | Stone Knight | A stone knight leaning on his sword, a small flame burning at his feet. | one | room, wall |
 
