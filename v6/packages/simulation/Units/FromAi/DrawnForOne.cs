@@ -14,7 +14,7 @@ public sealed record DropLook(Id<Unit> Unit, DrawnPart Part) : Command;
 /// <summary>Back to what the game has for them, or again to their own, which stays kept meanwhile.</summary>
 public sealed record WearLook(Id<Unit> Unit, DrawnPart Part, bool TheirOwn) : Command;
 
-public static class Drawn
+public static class DrawnForOne
 {
     internal static void Add(Registry to)
     {

@@ -23,7 +23,7 @@ internal static class Drawing
 {
     public static void Add(Registry to)
     {
-        Drawn.Add(to);
+        DrawnForOne.Add(to);
         Describing.Of<AskLook>(to, ask => ask.Unit,
             (reading, ask) => WhyBusy(reading, ask.Unit) ?? (ask.ThenDraw ? WhyWaiting(reading, ask.Unit, DrawnPart.Portrait) : null) ?? WhyNothingToWrite(reading, ask.Unit, IsOfLook), WriteLook);
         Describing.Of<AskPoses>(to, ask => ask.Unit,
