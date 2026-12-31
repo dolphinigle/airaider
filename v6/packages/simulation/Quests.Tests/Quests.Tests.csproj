@@ -3,6 +3,7 @@
     <None Update="v5-*.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="../Asks/Asks.csproj" />
     <ProjectReference Include="../Core/Core.csproj" />
     <ProjectReference Include="../Calendar/Calendar.csproj" />
     <ProjectReference Include="../Stock/Stock.csproj" />

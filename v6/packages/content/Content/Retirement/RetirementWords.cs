@@ -17,7 +17,6 @@ public sealed partial class RetirementWords(string contentFolder, string languag
     internal const string Zone = "zone";
 
     private readonly BigWords _words = new(contentFolder, language);
-    private readonly PeopleWords _people = new(contentFolder, language);
 
     /// <summary>None: they never retired, or their words are missing, which the check finds before a player does.</summary>
     public LetterText? LetterOf(Reading reading, Id<Unit> unit) => reading.EpilogueOf(unit) switch
@@ -26,14 +25,6 @@ public sealed partial class RetirementWords(string contentFolder, string languag
         { Letter: WrittenLetter letter } epilogue => PutTogether(reading, epilogue, letter),
         _ => null,
     };
-
-    /// <summary>What was said in the paper, and how it sounds. {B} is whom it is about.</summary>
-    public SpokenLine? SaidIn(Reading reading, Remark remark)
-    {
-        if (remark.Says is { } says) return new(says, remark.Sounds);
-        Seq<SpokenLine> lines = _people.LinesOf(remark.Tongue, reading.Unit(remark.By).Gender, reading.Def(remark.Moment));
-        return lines.Count == 0 ? null : lines[remark.Line % lines.Count];
-    }
 
     internal static string LivesKey(Gender gender, Key<Skill> best, bool isMaster) => $"{PeopleWords.NameOf(gender)}/{best}/{(isMaster ? "high" : "low")}";
     internal static string GreetingsKey(Gender gender) => $"{PeopleWords.NameOf(gender)}/greetings";

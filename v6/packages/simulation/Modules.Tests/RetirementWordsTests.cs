@@ -71,17 +71,6 @@ public sealed class RetirementWordsTests : IDisposable
     }
 
     [Fact]
-    public void WhatWasSaidStaysAsItWas()
-    {
-        Id<Unit> thrall = _game.Joins(Standing.Thrall);
-        Remark remark = new(thrall, _game.Now.TongueOf(thrall), new("retire/comrade-retired"), Line: 7);
-        SpokenLine line = _words.SaidIn(_game.Now, remark)!;
-        _game.Do(change => change.ChangeStanding(thrall, Standing.Merc));
-        Assert.Equal(line, _words.SaidIn(_game.Now, remark));
-        Assert.Equal(new SpokenLine("Gone, then.", new("sad")), _words.SaidIn(_game.Now, remark with { Says = "Gone, then.", Sounds = new("sad") }));
-    }
-
-    [Fact]
     public void WhatIsWholeHasNoFault() => Assert.Empty(RetirementWordsCheck.Of(Few, _folder, "en"));
 
     [Theory]

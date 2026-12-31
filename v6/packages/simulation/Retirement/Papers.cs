@@ -8,6 +8,9 @@ namespace Misfits.Retirement;
 /// <summary>Writes what the paper says of who retires and who is back.</summary>
 internal static class Papers
 {
+    /// <summary>What somebody says about it, as a field of an answer.</summary>
+    public const string Remarked = "remark";
+
     /// <summary>In the coming one.</summary>
     public static void ChangeNews(this Change change, Func<RetirementNews, RetirementNews> rewrite) => ChangeNews(change, change.Now.Week() + 1, rewrite);
 
@@ -24,7 +27,7 @@ internal static class Papers
             ? news with { Returner = news.Returner with { Remark = InTheirWords(news.Returner.Remark) } }
             : news with { Leaver = news.Leaver! with { Remark = InTheirWords(news.Leaver.Remark) } });
 
-        Remark? InTheirWords(Remark? remark) => remark?.By == speaker.Unit ? SpokenWords.With(remark, SpokenWords.Remark, answered) : remark;
+        Remark? InTheirWords(Remark? remark) => remark?.By == speaker.Unit ? SpokenWords.With(remark, Remarked, answered) : remark;
     }
 
     private static void ChangeNews(Change change, int paper, Func<RetirementNews, RetirementNews> rewrite)

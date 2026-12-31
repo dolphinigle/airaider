@@ -30,16 +30,6 @@ public sealed record ToldMemory(Key<LetterMemory> Of, int Version, Seq<Slot> Wit
 
 public sealed record LetterFromAi(string Greeting, string Life, Seq<string> Memories, string Farewell) : Letter;
 
-/// <summary>What somebody says about it in the paper. It stays as it was said, whatever becomes of who said it.</summary>
-/// <param name="Line">A number that picks one of the lines they have for the moment.</param>
-public sealed record Remark(Id<Unit> By, Tongue Tongue, Key<Moment> Moment, int Line)
-{
-    /// <summary>The AI's words in place of the line.</summary>
-    public string? Says { get; init; }
-    /// <summary>How the AI's words are said. None: as everything at this moment.</summary>
-    public Key<Noise>? Sounds { get; init; }
-}
-
 /// <summary>The paper of a week: one may have retired, and one may be back.</summary>
 public sealed record RetirementNews
 {

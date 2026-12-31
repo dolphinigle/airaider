@@ -26,7 +26,7 @@ A list of everything the game would like the AI to write or draw, each with a wr
 
 A field missing in the answer is read from the stand-in.
 
-**When the row goes:** when its subject is gone, or when its owner has taken the answer into its own table. Units takes over everything about a person, since the player can edit it. Quest lines, comments and event texts are only shown, so they stay here as long as the thing they are about *(Claude's)*.
+**When the row goes:** when its subject is gone, or when its owner has taken the answer into its own table. Units takes over everything about a person, since the player can edit it; Quests the talk of a quest and Retirement what is said in the paper, since each line has a written one in its place already. What is only shown and has a stand-in here stays here as long as the thing it is about *(Claude's)*.
 
 **Not in the state:** the switches, whether there is a connection, the credit, the drawn files. They are on the machine or the server. A request is made even with the AI off, so a game played with or without it takes the same commands *(Claude's)*.
 
@@ -65,7 +65,7 @@ A field missing in the answer is read from the stand-in.
 
 **Hears:** nothing: it stands below everybody. Whoever's subject goes says `Close`.
 
-The owner hears `Answered` and does what belongs to it: Units writes the biography, Epithets the name. Quests, Events and Records only show their texts, so they ask `TextOf`. The session hears `Asked` and `RequestClosed`.
+The owner hears `Answered` and does what belongs to it: Units writes the biography, Epithets the name. Events and Records only show their texts, so they ask `TextOf`. The session hears `Asked` and `RequestClosed`.
 
 ## 6. Numbers others may raise
 
@@ -97,7 +97,7 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 | **Recruit's card** | Units, when somebody is made, still unmet; for the three of the start at Begin, words only; for a child of ours as the return comes due | race, gender, best skills, traits, where from; backgrounds, archetypes that fit; a theme | background, one or two archetypes in order, former trade (30 letters), who they are (60), biography (480), way of speaking (140), greeting (140), lines for the first moments | rolled picks; the written life story for archetype, background and gender (3999; Units, "The life story"); the archetype's lines | Names and descriptions |
 | **Attack** | Units, when an attack is dealt | skill, race, moves, mods, styles, elements that may go together | its picks; weapon's name (32); attack's name (28) | the dice's first pick; name from parts | Names and descriptions |
 | **Thrall's words** | Units, when making a thrall is decided (Captives' `Convert` to a thrall calls its `AskThrallWords`), and when the disposition changes | who they were, disposition with its text | way of speaking, lines for the six moments | the disposition's lines | What your people say |
-| **On the quest** (one call, as v5) | Quests, at `SquadHome`, when the walk is worked out | place, rooms, foes, checks, who goes and how they speak; what happened in each room | names for the foes and the boss; for each room a line before it, by somebody who doesn't know yet how it goes, and one or two after it; one from each at the end; each: who, words, face | written lines by archetype and moment; written foe names | Quest stories |
+| **On the quest** (one call, as v5) | Quests, at `SquadHome`, when the walk is worked out | place, rooms, foes, checks, who goes and how they speak; what happened in each room | names for the foes and the boss; for each room a line before it, by somebody who doesn't know yet how it goes, and one or two after it; one from each at the end; each: words, face. Who says it, and about what, is dealt and not the AI's choice | Quests' own: written lines by archetype and moment; written foe names | Quest stories |
 | **Comments of the week** (one call, as v5) | Records, at `Print`, when the report's and the paper's speakers are both known | for each comment who speaks, how, and about what: the report's (at most four), the small news' (at most two), the year's in a special edition | what each says, with a face (2146, 2162, 2166). The front's comment comes with its event | the archetype's lines | What your people say |
 | **An event told** | Events, when it is chosen | its plain line, its people, its outcome, a written telling as a sample | title (40), text (300), a comment with a face | the event's written title and text; the archetype's line | Quest stories |
 | **A new Prestige tier** (2768) | Prestige, when a tier is reached the first time | the tier, what the company did, five to eight mercs and how they speak | what each says, with its expression | the archetype's lines | What your people say |
@@ -118,7 +118,7 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 | **A voice, recorded** | the voice, words and noises for each kind of clip | the clips | none |
 
 - **How long each text may be stands in the request itself,** from `units/own-texts` and `units/numbers`, so game and server can't disagree *(Claude's)*. The answer's fields are called by the same keys: `biography`, `skill/greeting`, `look/clothes`, `in pose/attacking`.
-- **Who keeps the answer:** a module that has a place of its own for it (Units: a person's words) takes it at once and the request goes (`IsKeptByAsker`): there no stand-in is written, since the module has words for everybody. Else the answer stands in the request, over its stand-in *(Claude's)*.
+- **Who keeps the answer:** a module that has a place of its own for it (Units: a person's words) takes it at once and the request goes (`IsKeptByAsker`): there no stand-in is written, since the module has words for everybody. Else the answer stands in the request, over its stand-in *(Claude's)*. **A line of somebody** is a `Remark` of Units: who, the moment, which of their lines, and the AI's words over it (`SpokenWords` asks for them and puts them in).
 
 The order is portrait written, splash, *keep*, figures written, sheet (with its measuring), *keep*: each asks for the next only when the one before is kept ([live-pictures.md](../live-pictures.md)).
 

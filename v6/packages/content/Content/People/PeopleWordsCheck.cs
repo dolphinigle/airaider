@@ -7,8 +7,6 @@ namespace Misfits.Content;
 public sealed class PeopleWordsCheck : WordsCheck
 {
     private const int StoriesEach = 2;
-    /// <summary>The other person of the moment.</summary>
-    private const string OtherPerson = "{B}";
 
     private readonly string[] _skills, _works;
 
@@ -62,7 +60,7 @@ public sealed class PeopleWordsCheck : WordsCheck
                               select PeopleWords.StoryKey(archetype.Key, gender, isCaptive)];
         foreach (Background background in Reading.Defs<Background>())
             Each<string[][]>(Words, $"{PeopleWords.Stories}/{background.Key}", wanted, (_, stories) =>
-                stories.Length != StoriesEach || stories.Any(story => story.Length != 3) ? [$"it needs {StoriesEach} stories: job, story, last sentence."] : stories.SelectMany(story => story).SelectMany(text => OfText(text, OtherPerson)));
+                stories.Length != StoriesEach || stories.Any(story => story.Length != 3) ? [$"it needs {StoriesEach} stories: job, story, last sentence."] : stories.SelectMany(story => story).SelectMany(text => OfText(text, PeopleWords.TheOther)));
     }
 
     private void PairNames()
@@ -70,7 +68,7 @@ public sealed class PeopleWordsCheck : WordsCheck
         Seq<Archetype> all = Reading.Defs<Archetype>();
         foreach (Archetype first in all)
             Each<Dictionary<string, string>>(Words, $"{PeopleWords.PairNames}/{first.Key}", all.Where(second => second != first && Both(first, second).Count > 0).Select(second => second.Key.Name),
-                (second, names) => ForGenders(names, Both(first, Reading.Def(new Key<Archetype>(second)))).Concat(names.Values.SelectMany(text => OfText(text, OtherPerson))));
+                (second, names) => ForGenders(names, Both(first, Reading.Def(new Key<Archetype>(second)))).Concat(names.Values.SelectMany(text => OfText(text, PeopleWords.TheOther))));
 
         static Seq<Gender> Both(Archetype a, Archetype b) => a.Genders.Where(gender => b.Genders.Contains(gender)).ToSeq();
     }
@@ -86,7 +84,7 @@ public sealed class PeopleWordsCheck : WordsCheck
             .. Reading.Defs<Passive>().Select(passive => PeopleWords.BeforeKey("passives", passive.Key)),
         ], OfNames);
 
-        static IEnumerable<string> OfNames(string key, string[] names) => names.Length == 0 ? ["it needs a name."] : names.SelectMany(text => OfText(text, OtherPerson));
+        static IEnumerable<string> OfNames(string key, string[] names) => names.Length == 0 ? ["it needs a name."] : names.SelectMany(text => OfText(text, PeopleWords.TheOther));
     }
 
     private void AboutLooks()
@@ -101,6 +99,6 @@ public sealed class PeopleWordsCheck : WordsCheck
     private IEnumerable<string> OfLine(string[] line, bool hasExpression)
     {
         if (line.Length != (hasExpression ? 2 : 1)) return [hasExpression ? "a line has its expression beside it." : "the moment has a clip of its own, so a line has no expression."];
-        return hasExpression && !CanBeSaid(line[1]) ? [$"no line can be said '{line[1]}'."] : OfText(line[0], OtherPerson);
+        return hasExpression && !CanBeSaid(line[1]) ? [$"no line can be said '{line[1]}'."] : OfText(line[0], PeopleWords.TheOther);
     }
 }

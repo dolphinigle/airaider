@@ -2,6 +2,7 @@ using System.Text;
 using Misfits.Content;
 using Misfits.Core;
 using Misfits.Units;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Xunit;
 
@@ -40,6 +41,20 @@ public sealed class PeopleWordsTests : IDisposable
         Assert.All(words.LinesOf(Merc("bard"), Gender.Woman, Moment("skill/put-to-work"), "melee"), line => Assert.Null(line.Expression));
         Assert.NotEmpty(words.LinesOf(new Tongue(null, new("shy")), Gender.Woman, Moment("week/healed")));
         Assert.Empty(words.LinesOf(Merc("nobody"), Gender.Woman, Moment("week/healed")));
+    }
+
+    [Fact]
+    public void WhatWasSaidStaysAsItWas()
+    {
+        TestGame game = Company.New();
+        Id<Unit> thrall = game.Joins(Standing.Thrall), other = game.Joins(Standing.Merc);
+        PeopleWords words = new(_folder, "en");
+        Remark remark = new(thrall, new(null, new("shy")), new("retire/comrade-retired"), Line: 7) { About = other };
+        SpokenLine line = words.SaidIn(game.Now, remark)!;
+        game.Do(change => change.ChangeStanding(thrall, Standing.Merc));
+        Assert.Equal(line, words.SaidIn(game.Now, remark));
+        Assert.Contains(Enumerable.Range(0, 3), number => words.SaidIn(game.Now, remark with { Line = number })!.Says.Contains(game.Now.Unit(other).Name.Given, StringComparison.Ordinal));
+        Assert.Equal(new SpokenLine("Gone, then.", new("sad")), words.SaidIn(game.Now, remark with { Says = "Gone, then.", Sounds = new("sad") }));
     }
 
     [Fact]

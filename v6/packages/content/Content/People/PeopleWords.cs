@@ -20,6 +20,8 @@ public sealed record AboutLook(string Name, string Kit, string Face, string Body
 public sealed class PeopleWords(string contentFolder, string language)
 {
     internal const string Lines = "units/lines", Stories = "units/stories", PairNames = "units/pair-names", CaptiveWords = "units/captive-words", AboutLooks = "units/looks", AttackWords = "units/attack-words", BeforeAttacks = AttackWords + "/before";
+    /// <summary>In a line: the other person of the moment.</summary>
+    internal const string TheOther = "{B}";
 
     private readonly BigWords _words = new(contentFolder, language);
     private readonly BigWords _about = new(contentFolder, BigWords.About);
@@ -28,6 +30,16 @@ public sealed class PeopleWords(string contentFolder, string language)
     /// <param name="does">The skill or style, at a moment with other lines for each.</param>
     public Seq<SpokenLine> LinesOf(Tongue tongue, Gender gender, Moment moment, string? does = null) =>
         (_words.Find<Dictionary<string, string[][]>>(FileOf(tongue), LineKey(moment, does))?.GetValueOrDefault(NameOf(gender)) ?? []).Select(ToLine).ToSeq();
+
+    /// <summary>What was said, and how it sounds.</summary>
+    public SpokenLine? SaidIn(Reading reading, Remark remark)
+    {
+        if (remark.Says is { } says) return new(says, remark.Sounds);
+        Seq<SpokenLine> lines = LinesOf(remark.Tongue, reading.Unit(remark.By).Gender, reading.Def(remark.Moment));
+        if (lines.Count == 0) return null;
+        SpokenLine line = lines[remark.Line % lines.Count];
+        return remark.About is { } about ? line with { Says = line.Says.Replace(TheOther, reading.Unit(about).Name.Given, StringComparison.Ordinal) } : line;
+    }
 
     /// <summary>The one line of a captive as they are uncovered.</summary>
     public SpokenLine? CaptiveSays(Key<Disposition> disposition, Gender gender, string does) =>

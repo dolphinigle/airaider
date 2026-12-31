@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The map, the 360 places with their rooms and curios, what may lie on the quests, and all that is said about them (after fight.py):
 
-    content/quests/*.json, places.jsonl       weathers, countries, kinds of land, lands, kinds of place, places, mixes, conditions, voices of people at curios
+    content/quests/*.json, places.jsonl       what is told on a quest, weathers, countries, kinds of land, lands, kinds of place, places, mixes, conditions, voices of people at curios
     content/big/en/quests/places/<place>      what its rooms and curios are called, what is done there and how it looks after
     content/big/en/quests/notices/<place>     what stands on the notice: from ordinary people ("people") and from each faction
     content/big/en/quests/openings/<place>    what an envoy says as the squad sets out, with its expression, in the order of the notices
@@ -33,6 +33,8 @@ ONLY_IN_WINTER, NEVER_IN_WINTER = {'snowfall', 'blizzard'}, {'rain', 'storm', 'd
 SEASONS = ['spring', 'summer', 'autumn', 'winter']
 LAND_KINDS = {'Coast': 'Waterside', 'Snowy pine forest': 'Taiga', 'Snow and ice': 'Tundra'}  # The map says the first, all else the second.
 PLACE_KINDS = {'Mountains / Frozen North': 'Mountains', 'Caves & Mines': 'Caves'}
+ARRIVING = {'otherworld': 'another-world', 'sanctum': 'holy-place', 'settlement': 'town'}  # The lands' names in E-0684; the others are the same.
+ENVOYS = {'catfolk-bazaar': 'catfolk', 'elven-woods': 'elven', 'southern-isles': 'isles', 'northern-jarldom': 'jarldom', 'orc-horde': 'orc', 'wolfkin-tribes': 'wolfkin'}  # The same.
 COVER = {'outdoors': 'outdoors', 'half covered': 'half-covered', 'indoors': 'indoors'}
 STEPS = {'carpet': 'cloth', 'tile': 'stone', 'leaves': 'grass', 'ice': 'stone'}  # Grounds that have no step of their own (Claude's).
 HOLDS = {'gold': 'gold', 'goods': 'goods', 'material': 'relic', 'valuable item': 'item', 'loot box': 'chest', 'recruit': 'recruit', 'captive': 'captive', 'heals the squad': 'healing',
@@ -102,6 +104,33 @@ def shapes():
                                         'canBeWanted': ['recruit', 'captive', 'relic', 'goods']}], expect=1)
 
 
+def the_talk():
+    """Quests.md rules 34, 34a. What each moment is for stands in E-0684 lines.txt."""
+    ai, feats = PARAMS['ai'], PARAMS['ai']['moments']
+    of = lambda group, **moments: {one: f'{group}/{name}' for one, name in moments.items()}
+    write_rows('quests/talk.json', [{
+        'key': 'talk', 'speakBefore': share(PARAMS['quest']['dialogueFraction']), 'unhurt': share(ai['flawless']), 'close': share(ai['closeCall']), 'quick': ai['quickFight'] * 1000,
+        
+        'featsFrom': {'blocked': share(feats['ward']), 'healed': share(feats['heal']), 'almostDown': share(feats['low']), 'hugeBlow': share(feats['blow']), 'barely': share(feats['brink']), 'many': feats['streak']},
+        'feats': [{'feat': feat, 'weight': weight, 'moment': f'after/{moment}'} for feat, weight, moment in (
+            ('felledSeveral', 6, 'i-felled-several-at-once'), ('struckAll', 2, 'i-hit-them-all'), ('shielded', 6, 'b-shielded-me'), ('healed', 5, 'b-healed-me'), ('felledLast', 4, 'i-felled-the-last-one'),
+            ('criticalKill', 3, 'perfect-hit-felled'), ('critical', 2, 'perfect-hit'), ('felledMany', 3, 'b-felled-one-after-another'), ('woreDown', 2, 'worn-down-at-last'),
+            ('tookHugeBlow', 1, 'i-took-a-huge-blow'), ('tookCritical', 2, 'enemys-perfect-hit'), ('barelyStands', 6, 'barely-standing'))],  # v5 quest/moments.ts WEIGHT
+        'envoys': {country: f'envoy/{ENVOYS.get(country, country)}' for country in FACTIONS.values()},
+        'leaving': of('out', shout='shout', answer='answering-the-first-one', plain='plain-job', strangeTime='strange-time-to-go', fortAttacked='fort-is-attacked', toughFoes='enemies-are-very-tough',
+                      couldBeHurt='could-get-rough', likelyHurt='somebody-will-likely-get-hurt', surelyHurt='somebody-will-surely-get-hurt', wantsMySkill='client-wants-my-skill', wantsAnotherSkill='client-wants-a-skill-i-lack',
+                      wantsMyPeople='client-wants-my-people', wantsOthers='client-wants-other-people', noFighter='i-am-no-fighter', packed='i-packed-something', wrongPlace='standing-in-the-wrong-place', suitsMe='suits-me', worriesMe='worries-me')
+                   | {'byDifficulty': of('out', hard='hard-quest', nightmare='nightmare-quest'), 'strange': ['blood-moon', 'dread-fog', 'land-in-danger']},
+        'onTheWay': {'stepUp': 'curio/step-up'} | of('after', somebodyFell='somebody-is-down', hurt='i-got-hurt', felledBoss='i-felled-the-boss', packedHelped='what-i-packed-helped', close='it-was-very-close', didMost='b-did-most-of-it',
+                                                     unhurt='nobody-was-hurt', long='took-very-long', quick='over-quickly', won='won', ran='we-ran'),
+        'home': of('home', easyBoss='boss-fell-easily-to-me', easyBossOther='boss-fell-easily-to-b', hardBoss='hard-boss-fell-to-me', hardBossOther='hard-boss-fell-to-b', beatenByBoss='boss-beat-us',
+                   didMostOther='b-did-most-of-the-fighting', tookBlowsOther='b-took-the-blows-for-us', greatOther='what-a-moment-b-had', hurt='i-am-hurt', hurtOther='b-is-hurt', nearlyDied='i-nearly-died', nearlyDiedOther='b-nearly-died',
+                   passed='i-did-well-on-the-way', passedOther='b-did-well-on-the-way', failed='i-failed-on-the-way', failedOther='b-failed-on-the-way', allPay='all-the-pay', partPay='part-of-the-pay', noPay='no-pay',
+                   found='we-found-something', packedWorth='what-i-packed-was-worth-it', packedIdle='i-never-needed-what-i-packed', packedYetHurt='packed-it-and-got-hurt-anyway',
+                   good='good-quest', costly='we-won-but-it-cost-us', lost='failed', turnedBack='we-turned-back-in-time'),
+        'longestLine': 90, 'longestName': 40}], expect=1)  # Claude's: as long as the longest written one
+
+
 def the_map():
     point = lambda pair: {'x': round(pair[0]), 'y': round(pair[1])}
     write_rows('quests/countries.json', [{'key': FACTIONS[one], 'colour': of['colour'], 'label': point(of['label']), 'outline': of['outline']} for one, of in MAP['kingdoms'].items()], expect=9)
@@ -131,7 +160,7 @@ def the_map():
     write_words('quests/lands.json', {key(one): {'name': of['name']} for one, of in MAP['lands'].items()})
 
     kinds = {PLACE_KINDS.get(name, name.split(' / ')[0].split(' & ')[0]): of['weather'] for name, of in read(REPO / 'v5' / 'src' / 'engine' / 'data' / 'locations.json')['types'].items()}
-    write_rows('quests/place-kinds.json', [{'key': key(name), 'weathers': weathers} for name, weathers in kinds.items()], expect=10)
+    write_rows('quests/place-kinds.json', [{'key': key(name), 'weathers': weathers, 'arriving': f'lands/{ARRIVING.get(key(name), key(name))}'} for name, weathers in kinds.items()], expect=10)
     write_words('quests/place-kinds.json', {key(name): {'name': name} for name in kinds})
 
 
@@ -260,5 +289,5 @@ def curio_voices():
 
 
 if __name__ == '__main__':
-    for convert in (small_tables, conditions, shapes, the_map, places, curio_voices):
+    for convert in (small_tables, conditions, shapes, the_talk, the_map, places, curio_voices):
         convert()

@@ -19,7 +19,7 @@ public sealed class QuestsModule : Module
 
     /// <summary>Before anything happens at home.</summary>
     public static readonly Step SquadLeaves = new("the squad leaves", Walks.Leave);
-    public static readonly Step SquadHome = new("the squad is home", Walks.ComeHome);
+    public static readonly Step SquadHome = new("the squad is home", Walks.ComeHome, ThrowsDice: true);
     /// <summary>Once Morale is known: nobody rises above what it carries.</summary>
     public static readonly Step QuestLearned = new("the quest has taught", Walks.Teach);
 
@@ -82,6 +82,7 @@ public sealed class QuestsModule : Module
         Squads.Add(to);
         Packing.Add(to);
         Fitting.Add(to);
+        Talks.Add(to);
     }
 
     /// <summary>Who is on it, or would go.</summary>

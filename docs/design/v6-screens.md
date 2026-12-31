@@ -310,12 +310,12 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** the squad in order, the line shouted, the road from the fort to the place. **Sends:** nothing; "Call Back" on the board sends `ClearSquad`. **Moves:** all of it, about four seconds; a press skips.
 
 **Mid-quest** · step 5 · `screens/midquest-1-fight`, `screens/midquest-2-curio-check`, `screens/midquest-3-boss-appears`, `screens/midquest-4-boss-impact-freeze`, `screens/midquest-5-boss-held-frame`, `screens/midquest-6-move-cut-in`, `screens/midquest-7-merc-speaks`, `screens/midquest-8-merc-goes-down`, `screens/midquest-9-check-fails-prize-lost`, `screens/midquest-10-check-fails-injury`, `screens/midquest-12-item-breaks-a-mod`, `screens/midquest-13-envoy-speaks`, `screens/midquest-14-blood-moon`, `screens/midquest-15-dread-fog`; hits `fight-guide/01-plain` to `fight-guide/06-crit-resist`; a fight at home `quest/fort/fort-raid-smithy`; a prize `loot/found-on-a-quest` · [The mid-quest screen](concept-art.md#the-mid-quest-screen-15)
-- **Reads:** the facts of the week, in order: room, speaker and line, foes, each blow of `Fight`'s record, checks and the XP they give, prizes, wounds, the chance to win now; under each fighter the health with its shield in blue, and how near the next attack is (4149). Nothing is worked out here.
+- **Reads:** the facts of the week, in order: room, foes, each blow of `Fight`'s record, checks and the XP they give, prizes, wounds, the chance to win now; under each fighter the health with its shield in blue, and how near the next attack is (4149). Who says what, before and after which room, is `TalkNow()`; the envoy's words `QuestWords.OpeningOf`. Nothing is worked out here.
 - **Sends:** nothing. Its buttons are the playback's: Auto, speed, pause, log, Skip battle, Skip quest.
 - **Moves:** everything; one player for all effects ([particles.md](particles.md) section 7). No frame may be lost. **Full:** the most figures on the stage with the longest list of effects at double speed.
 
 **Quest complete, homecoming** · step 5 · `screens/midquest-11-quest-complete`, `loot/quest-end` · [The mid-quest screen](concept-art.md#the-mid-quest-screen-15), [Loot on cards everywhere](concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119)
-- **Reads:** gold, prizes, who learned what and how far (told 14 steps later in the week: section 6), wounds, what each says. **Sends:** nothing; a prize's button opens its page.
+- **Reads:** gold, prizes, who learned what and how far (told 14 steps later in the week: section 6), wounds, what each says (`TalkNow()`, *home*). **Sends:** nothing; a prize's button opens its page.
 
 ### The week's end
 

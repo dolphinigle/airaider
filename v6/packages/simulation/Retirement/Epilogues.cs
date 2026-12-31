@@ -16,7 +16,7 @@ public static class Epilogues
     /// <param name="memories">Theirs, the oldest first.</param>
     public static void WriteEpilogue(this Change change, Id<Unit> unit, Seq<Remembered> memories)
     {
-        Remark? remark = Remarks.About(change, unit, isBack: false);
+        Remark? remark = WhoSpeaks.About(change, unit, isBack: false);
         if (change.Now.EpilogueOf(unit) is null)
         {
             Dice dice = change.Dice("epilogue", unit.Number);

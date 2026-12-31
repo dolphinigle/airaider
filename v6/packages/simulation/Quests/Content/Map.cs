@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Fight;
+using Misfits.Units;
 
 namespace Misfits.Quests;
 
@@ -42,8 +43,9 @@ public sealed record Land(Key<Land> Key, Key<Country> Country, Key<LandKind> Kin
 
 /// <summary>Ruins, Caves, a Settlement: what a place is.</summary>
 /// <param name="Weathers">One of them, all as often.</param>
+/// <param name="Arriving">When somebody says something about it as they get there.</param>
 [Words("name")]
-public sealed record PlaceKind(Key<PlaceKind> Key, Seq<Key<Weather>> Weathers) : IRow<PlaceKind>;
+public sealed record PlaceKind(Key<PlaceKind> Key, Seq<Key<Weather>> Weathers, Key<Moment> Arriving) : IRow<PlaceKind>;
 
 /// <summary>Where a quest leads. Each has one enemy, and each enemy ten places. What its rooms and curios are called stands with the big words (PlaceWords).</summary>
 /// <param name="Point">On the map.</param>

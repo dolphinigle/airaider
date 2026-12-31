@@ -10,6 +10,15 @@ public enum KilledBy { Blow, Poison, StrikingBack, Bomb }
 /// <param name="Hp">What the foe had before it.</param>
 public sealed record LastBlow(Id<Unit> Unit, KilledBy How, Amount Hp);
 
+/// <summary>What the battle item somebody took along did in a fight.</summary>
+public enum ItemWas
+{
+    Idle,
+    Used,
+    /// <summary>It works once a quest, and that was now.</summary>
+    UsedUp,
+}
+
 /// <summary>What one of the squad did in a fight.</summary>
 /// <param name="Class">The skill for fighting their attack is of.</param>
 /// <param name="Struck">The foes they struck down, and how.</param>
@@ -21,6 +30,10 @@ public sealed record InFight(Id<Unit> Unit, Key<Skill> Class, bool IsImprovised,
     public KilledBy? FellBy { get; init; }
     public Amount Dealt { get; init; }
     public Amount Taken { get; init; }
+    public ItemWas Item { get; init; }
+
+    /// <summary>Of all their HP.</summary>
+    internal Share Left => (Unrounded.Of(Hp) / Unrounded.Of(MaxHp)).ToShare();
 }
 
 /// <summary>What is remembered of a fight when all its blows are forgotten.</summary>
@@ -28,14 +41,29 @@ public sealed record InFight(Id<Unit> Unit, Key<Skill> Class, bool IsImprovised,
 public sealed record FightSummary(int Room, Outcome Outcome, Time Length, Seq<InFight> Squad)
 {
     public LastBlow? OnBoss { get; init; }
+    /// <summary>The quest's last one.</summary>
+    public bool IsLast { get; init; }
+    /// <summary>It took so long that the foes hit harder and harder.</summary>
+    public bool WasLong { get; init; }
+    /// <summary>What somebody did or suffered that is worth a word. None: it was a fight like any other.</summary>
+    public GreatMoment? Great { get; init; }
+
+    internal Amount Dealt => Squad.Aggregate(Amount.Zero, (sum, one) => sum + one.Dealt);
+    /// <summary>None: one alone, or nobody did anything.</summary>
+    internal InFight? DidMost => Squad.Count > 1 && Dealt > Amount.Zero ? Squad.MaxBy(one => one.Dealt) : null;
+    /// <summary>Of those who stood at the end, who had the least left.</summary>
+    internal InFight? Closest => Squad.Where(one => one.Fell is null).MinBy(one => one.Left);
+    internal Seq<Id<Unit>> WithItem(ItemWas was) => Squad.Where(one => one.Item == was).Select(one => one.Unit).ToSeq();
 
     internal static FightSummary Of(int room, Bout bout, BattleRecord record)
     {
+        HashSet<int> users = [];
         List<(Who Who, Who By, KilledBy How, Amount Hp)> falls = [];
         Dictionary<Who, (KilledBy How, Amount Hp)> killed = [];
         foreach (Blow blow in record.Blows)
         {
             foreach ((Who who, KilledBy how, Amount hp) in KilledIn(blow)) killed[who] = (how, hp);
+            if (UsedBy(blow) is { Side: Side.Squad } user) users.Add(user.Number);
             if (blow is Fell fell && killed.GetValueOrDefault(fell.Who) is var last) falls.Add((fell.Who, fell.By, last.How, last.Hp));
         }
         Who[] down = [.. falls.Where(fall => fall.Who.Side == Side.Squad && record.Squad[fall.Who.Number].IsDown).Select(fall => fall.Who).Reverse().Distinct().Reverse()];
@@ -50,9 +78,10 @@ public sealed record FightSummary(int Room, Outcome Outcome, Time Length, Seq<In
                 FellBy = fell < 0 ? null : falls.Last(fall => fall.Who == who).How,
                 Dealt = came.Dealt,
                 Taken = came.Taken,
+                Item = came.IsItemSpent && !one.Item.IsItemSpent ? ItemWas.UsedUp : users.Contains(one.Index) ? ItemWas.Used : ItemWas.Idle,
             };
         }).ToSeq())
-        { OnBoss = record.IsWon ? OnBossOf() : null };
+        { OnBoss = record.IsWon ? OnBossOf() : null, WasLong = record.Blows.Any(blow => blow is ClockStarted) };
 
         LastBlow? OnBossOf()
         {
@@ -60,6 +89,14 @@ public sealed record FightSummary(int Room, Outcome Outcome, Time Length, Seq<In
             return falls.FindLastIndex(fall => fall.Who == new Who(Side.Foes, boss)) is >= 0 and var last && falls[last] is { By.Side: Side.Squad } fall ? new(bout.Squad[fall.By.Number].Unit, fall.How, fall.Hp) : null;
         }
     }
+
+    private static Who? UsedBy(Blow blow) => blow switch
+    {
+        ModBroken broken => broken.By,
+        BombThrown bomb => bomb.By,
+        Fight.Healed { With: not null } healed => healed.By,
+        _ => null,
+    };
 
     private static IEnumerable<(Who Who, KilledBy How, Amount HpBefore)> KilledIn(Blow blow) => blow switch
     {

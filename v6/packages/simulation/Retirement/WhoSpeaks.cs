@@ -6,11 +6,8 @@ using Misfits.Units;
 namespace Misfits.Retirement;
 
 /// <summary>Who says something in the paper about somebody who retires or is back.</summary>
-internal static class Remarks
+internal static class WhoSpeaks
 {
-    /// <summary>Whatever number of lines there is for a moment, each comes as often.</summary>
-    private const int ManyLines = 1_000_000;
-
     /// <summary>What somebody is to the one who speaks. The first there is speaks.</summary>
     private enum Closest { Partner, Relative, BestFriend, Comrade }
 
@@ -25,17 +22,14 @@ internal static class Remarks
         Closest closest = speakers.Min(one => one.Closest);
         Dice dice = change.Dice("who speaks of a retirement", whom.Number, now.Week(), isBack ? 1 : 0, isAnother ? 1 : 0);
         RetirementMoments moments = now.The<RetirementNumbers>().Moments;
-        return Say(now, dice, dice.Pick(speakers.Where(one => one.Closest == closest).ToSeq()).Unit, (isBack, closest) switch
+        return now.Say(dice, dice.Pick(speakers.Where(one => one.Closest == closest).ToSeq()).Unit, (isBack, closest) switch
         {
             (false, Closest.Comrade) => moments.ComradeRetired,
             (false, _) => moments.ClosestRetired,
             (true, Closest.Comrade) => moments.ComradeIsBack,
             (true, _) => moments.ClosestIsBack,
-        });
+        }, whom);
     }
-
-    /// <summary>One of the lines they have for it.</summary>
-    public static Remark Say(Reading reading, Dice dice, Id<Unit> by, Key<Moment> moment) => new(by, reading.TongueOf(by), moment, dice.Below(ManyLines));
 
     private static Closest? WhatIs(Reading reading, Id<Unit> whom, Id<Unit> to)
     {

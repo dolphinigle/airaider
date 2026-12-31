@@ -31,7 +31,7 @@ public sealed record EpilogueDealt(
     public override AskSwitch Switch => AskSwitch.QuestStories;
     public override bool IsKeptByAsker => true;
 
-    public override IEnumerable<Field> Form() => [.. OfTheirLife(), .. SpokenWords.Form(SpokenWords.Remark, Speaker is not null, HowSaid, Longest)];
+    public override IEnumerable<Field> Form() => [.. OfTheirLife(), .. Speaker is null ? [] : SpokenWords.Form(Papers.Remarked, Speaker.Who, Longest.Remark, HowSaid)];
 
     private IEnumerable<Field> OfTheirLife() =>
     [
@@ -83,13 +83,13 @@ public sealed record EpilogueDealt(
 /// <param name="Was">What they did until now.</param>
 public sealed record ReturnDealt(Described Who, Said Was, int WeeksAway, Speaker? Speaker, Seq<Key<Noise>> HowSaid, LongestFromAi Longest) : Dealt
 {
-    private const string Title = "title";
+    private const string Title = "title", OwnWords = "own-words";
 
     public override AskSwitch Switch => AskSwitch.QuestStories;
     public override bool IsKeptByAsker => true;
 
     public override IEnumerable<Field> Form() =>
-        [Field.Text(Title, Longest.Title), .. SpokenWords.Form(SpokenWords.OwnWords, isSaid: true, HowSaid, Longest), .. SpokenWords.Form(SpokenWords.Remark, Speaker is not null, HowSaid, Longest)];
+        [Field.Text(Title, Longest.Title), .. SpokenWords.Form(OwnWords, Who, Longest.Remark, HowSaid), .. Speaker is null ? [] : SpokenWords.Form(Papers.Remarked, Speaker.Who, Longest.Remark, HowSaid)];
 
     internal static ReturnDealt About(Reading reading, Id<Unit> unit, Remark? remark)
     {
@@ -103,24 +103,8 @@ public sealed record ReturnDealt(Described Who, Said Was, int WeeksAway, Speaker
         change.PutReturner(unit, returner => returner with
         {
             Title = answered.AnswerTo(Title) is [var title] ? title : returner.Title,
-            OwnWords = SpokenWords.With(returner.OwnWords, SpokenWords.OwnWords, answered),
+            OwnWords = SpokenWords.With(returner.OwnWords, OwnWords, answered),
         });
         change.PutRemark(unit, Speaker, answered);
     }
-}
-
-/// <summary>A line of somebody in an answer: what they say and how it sounds.</summary>
-internal static class SpokenWords
-{
-    public const string OwnWords = "own-words", Remark = "remark";
-    private const string How = "-sounds";
-
-    public static IEnumerable<Field> Form(string name, bool isSaid, Seq<Key<Noise>> howSaid, LongestFromAi longest) =>
-        isSaid ? [Field.Text(name, longest.Remark), Field.OneOf(name + How, howSaid.Select(one => one.Name).ToSeq())] : [];
-
-    public static Seq<Key<Noise>> Ways(Reading reading) => reading.Defs<Noise>().Where(noise => noise.Expresses).Select(noise => noise.Key).ToSeq();
-
-    /// <summary>With no answer for it, as it was.</summary>
-    public static Remark With(Remark remark, string name, Request answered) => answered.AnswerTo(name) is not [var says] ? remark
-        : remark with { Says = says, Sounds = answered.AnswerTo(name + How) is [var sounds] ? new(sounds) : null };
 }

@@ -14,9 +14,9 @@ internal static class Returning
         change.HoldBed(unit, Standing.Merc);
         change.Set(RetirementState.Coming, new(unit));
         Dice dice = change.Dice("coming back", unit.Number, change.Now.Week());
-        Remark? remark = Remarks.About(change, unit, isBack: true);
+        Remark? remark = WhoSpeaks.About(change, unit, isBack: true);
         Said title = Epilogues.TitleOf(change.Now, dice, unit, change.Now.EpilogueOf(unit)!.Job, "returns");
-        Remark ownWords = Remarks.Say(change.Now, dice, unit, change.Now.The<RetirementNumbers>().Moments.IAmBack);
+        Remark ownWords = change.Now.Say(dice, unit, change.Now.The<RetirementNumbers>().Moments.IAmBack);
         change.ChangeNews(news => news with { Returner = new(unit, title, ownWords, remark) });
         change.Ask(new AfterTheCompany(unit), ReturnDealt.About(change.Now, unit, remark), standIn: [], AskedFor.NextRound);
     }
@@ -40,8 +40,8 @@ internal static class Returning
         // Whoever was to say something about it may have left too.
         RetirementNews news = change.Now.NewsOfRetirement(change.Now.Week() + 1);
         if (news.Leaver is { Remark: { } ofLeaver } leaver && !change.Now.IsOfTheCompany(ofLeaver.By))
-            change.ChangeNews(told => told with { Leaver = leaver with { Remark = Remarks.About(change, leaver.Unit, isBack: false, isAnother: true) } });
+            change.ChangeNews(told => told with { Leaver = leaver with { Remark = WhoSpeaks.About(change, leaver.Unit, isBack: false, isAnother: true) } });
         if (news.Returner is { Remark: { } ofReturner } returner && !change.Now.IsOfTheCompany(ofReturner.By))
-            change.ChangeNews(told => told with { Returner = returner with { Remark = Remarks.About(change, returner.Unit, isBack: true, isAnother: true) } });
+            change.ChangeNews(told => told with { Returner = returner with { Remark = WhoSpeaks.About(change, returner.Unit, isBack: true, isAnother: true) } });
     }
 }

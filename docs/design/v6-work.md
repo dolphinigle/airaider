@@ -118,7 +118,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 5.4 | *Done.* **Finds** | 5.2 | loot over many pulls meets its shares |
 | 5.5 | *Done.* **Quests I:** places, board, squad, packing | after 5.3, 5.4 | the page's tests |
 | 5.6 | *Done.* **Quests II:** the walk, checks, curios, wounds, prizes, what lies on the quests | after 5.3 | a recorded walk is the same in both games |
-| 5.6a | **The talk of a quest:** the envoy and who answers, who speaks before and after a room and about what, each at home (Quests rules 34, 34a), with written lines; asked of the AI once (Asks) | after 5.6, before 5.9 | the page's tests; every request unanswered: no text empty |
+| 5.6a | *Done.* **The talk of a quest:** the envoy and who answers, who speaks before and after a room and about what, each at home (Quests rules 34, 34a), with written lines; asked of the AI once (Asks) | after 5.6, before 5.9 | the page's tests; every request unanswered: no text empty |
 | 5.7 | *Done.* **Quests III:** the success chance, Auto | after 5.6 | within its limits of time on the full fort; near the truth of a thousand real walks |
 | 5.8 | **The effects** (v6-media.md part 6; the marks are made, the media tool packs them)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
 | 5.9 | **Playback:** leaving, rooms, fight with the gold bars and the blue shield (4151), homecoming, skipping, sound, music and its name, voices; what enemies cry and how they fall, the grunts at curios (4101, 4120) | after 5.6 | watched, skipped, or closed in the middle and played again: the same end |

@@ -34,6 +34,9 @@ public sealed class QuestWords(string contentFolder, string language)
     public Seq<SpokenLine> OpeningsOf(Key<Place> place, Key<Country> from) =>
         (_words.Find<string[][]>($"{Openings}/{place}", from.Name) ?? []).Select(line => new SpokenLine(line[0], new(line[1]))).ToSeq();
 
+    /// <summary>What the envoy of this quest says: it goes with the notice that hangs there. None: ordinary people ask, and nobody comes to see us off.</summary>
+    public SpokenLine? OpeningOf(Quest quest) => quest.Client is { } client && OpeningsOf(quest.Place, client.Country) is { Count: > 0 } openings ? openings[quest.Telling % openings.Count] : null;
+
     /// <summary>Who may have written it: "A tired innkeeper".</summary>
     public Seq<string> AskersOf(Key<Country>? from) => (_words.Find<string[]>(Askers, NameOf(from)) ?? []).ToSeq();
 

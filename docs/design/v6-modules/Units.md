@@ -132,6 +132,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `WhatIsPassedOn(unit)`; `RollChild(dice, one parent's, the other's)` | Relations: both at the birth | what a parent passes on; the child's ticket (part 10, "A child of two mercs"). Neither makes a unit |
 | `AskThrallWords(change, unit)` | Captives, as `Convert` to a thrall begins; own `SetDisposition` | the AI is asked for the thrall's way of speaking and lines; until then the disposition's stand in |
 | `AskWords(change, unit)` | NewGame, for the three of the start at Begin | what the player hasn't written of their card, and names for weapon and attack; no picks, since they were seen. They are made with `AsksNothing` |
+| `Say(dice, unit, moment, about)` | Quests, Retirement; Events, Records | a `Remark`: what somebody says at a moment, kept as it was said. `PeopleWords.SaidIn` in `packages/content` gives its words and expression; `SpokenWords` asks the AI for its own and puts them over it *(Claude's)* |
 | `MakeFrom(change, list)` | NewGame | one built from points |
 | `Rewrite(change, unit, field, value)` | NewGame, before Begin, for the avatar only | a flavor text or word of the avatar: part 10, "The avatar's flavor" |
 | `Join(change, unit, standing)` | Finds, NewGame, Relations (a child who comes home) | met and taken in |

@@ -38,6 +38,7 @@ public static class Walks
     /// <summary>A full squad leaves; any other is let go. What was packed is used up now, and what isn't there any more stays at home.</summary>
     internal static void Leave(Change change)
     {
+        Talks.Clear(change);
         Plan plan = change.Now.PlanNow();
         bool isReady = change.Now.IsSquadReady();
         if (!isReady)
@@ -60,6 +61,7 @@ public static class Walks
         foreach (Goer goer in squad) change.SetDuty(goer.Unit, new(DutyKind.OnQuest, change.Now.Week()));
         Walk walk = change.Now.SetOut(quest, squad.ToSeq());
         change.Set(QuestState.Walk, new(walk));
+        change.Unseen(unseen => Leaving.Tell(unseen, walk));
         change.Tell(new SquadLeft(quest, walk.Squad, without.ToSeq()));
     }
 
@@ -67,6 +69,7 @@ public static class Walks
     internal static void ComeHome(Change change)
     {
         if (change.Now.WalkNow() is not { } walk) return;
+        Talks.Finish(change, walk);
         Sum<Share> more = change.Now.GoldOf(walk.Quest);
         Amount gold = Rounding.ToWhole(walk.Gold * more.Total);
         Line from = change.Now.CalledOf(walk.Quest);
@@ -123,7 +126,7 @@ public static class Walks
         Walk after = walk.Fought(room, record) with
         {
             Used = [.. walk.Used, .. line.Select(fighter => new SkillUsed(fighter.Unit, change.Now.FightsWith(fighter.Unit)))],
-            Fights = [.. walk.Fights, FightSummary.Of(walk.Rooms, bout, record)],
+            Fights = [.. walk.Fights, FightSummary.Of(walk.Rooms, bout, record) with { IsLast = room.IsLast, Great = Feats.Of(bout, record, change.Now.Telling(), () => change.Dice("what is told of a fight", walk.Quest.Id.Number, walk.Rooms)) }],
         };
         foreach ((Walker walker, CameOut came) in walk.Squad.Zip(record.Squad))
             if (came.IsDown) Wound(change, walk, walker.Unit);
