@@ -72,7 +72,7 @@ public static class ContentCheck
     private static IEnumerable<(string Way, object Value)> Inside(object value)
     {
         Type type = value.GetType();
-        if (type.IsPrimitive || type.IsEnum || value is string or IKey or IRole) return [];
+        if (type.IsPrimitive || type.IsEnum || value is string or IKey or IRole or IEnumerable<string>) return [];
         if (value is IDictionary table) return table.Keys.Cast<object>().SelectMany(key => new[] { ($"[{key}]", key), ($"[{key}]", table[key]!) });
         if (value is IEnumerable list) return list.Cast<object>().Select((one, number) => ($"[{number}]", one));
         return from field in type.GetProperties(BindingFlags.Public | BindingFlags.Instance)

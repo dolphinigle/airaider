@@ -1,6 +1,8 @@
 using System.Text;
+using System.Text.Json;
 using Misfits.Content;
 using Misfits.Core;
+using Misfits.Units;
 using Xunit;
 
 namespace Misfits.Modules.Tests;
@@ -8,7 +10,7 @@ namespace Misfits.Modules.Tests;
 /// <summary>The game's own content with one mistake in it: each rule finds its own.</summary>
 public sealed class ContentRulesTests
 {
-    private static readonly ContentFiles Right = ContentFolder.Read(Folder());
+    private static readonly ContentFiles Right = WithFewLooks(ContentFolder.Read(RealContent.Folder), "catkin-man/", "northerner-man/");
 
     [Theory]
     // Units
@@ -16,6 +18,26 @@ public sealed class ContentRulesTests
     [InlineData("units/bodies", "beefy", "\"ofMan\"", "\"about\"", "about")]
     [InlineData("units/attack/moves", "cleave", "\"reach\": \"front-and-next\"", "\"reach\": \"front\"", "\"hitOnNext\" is for a move")]
     [InlineData("units/attack/styles", "melee/polearm", "\"class\": \"melee\"", "\"class\": \"cooking\"", "cooking is not for fighting.")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"body\": \"chubby\"", "\"body\": \"curvy\"", "the body curvy is not for a Man.")]
+    [InlineData("units/looks", "northerner-man/bow-1", "\"heritage\": \"nordic\"", "\"heritage\": \"roman\"", "\"heritage\" must be one of the northerner's")]
+    [InlineData("units/looks", "northerner-man/bow-1", ", \"heritage\": \"nordic\"", "", "\"heritage\" must be one of the northerner's")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"skill\": \"alchemy\"", "\"skill\": \"melee\"", "melee is for fighting: it needs a style.")]
+    [InlineData("units/looks", "northerner-man/bow-1", "\"style\": \"ranged/bow\"", "\"style\": \"melee/natural-weapons\"", "no northerner fights as melee/natural-weapons.")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"skill\": \"alchemy\", ", "", "it has a skill or a style, one of them.")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"height\": 182", "\"height\": 282", "282 cm is outside")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "#4b4fa8", "4b4fa8", "a colour is written #4b4fa8.")]
+    [InlineData("units/looks", "catkin-man/alchemy-1", "\"blow\": \"blow/smash\"", "\"blow\": \"start/bow\"", "start/bow is no sound for Blow.")]
+    [InlineData("units/looks", "catkin-man/thrall-alchemy-1", "\"for\": \"thrall\"", "\"for\": \"merc\"", "a merc's look goes by")]
+    [InlineData("units/look-grades", "catkin-man/alchemy", "\"aesthete\": \"11020\"", "\"aesthete\": \"11520\"", "aesthete needs a grade from 0 to 4")]
+    [InlineData("units/look-grades", "catkin-man/alchemy", "\"aesthete\": \"11020\", ", "", "it doesn't grade everybody")]
+    [InlineData("units/look-grades", "catkin-man/alchemy", "[\"catkin-man/alchemy-1\", ", "[", "its looks are not those of one group")]
+    [InlineData("units/heights", "catkin-man", "\"shortUpTo\": 178", "\"shortUpTo\": 192", "its four heights must rise.")]
+    [InlineData("units/heritages", "desert", "[\"desert\", \"persian\"]", "[\"desert\", \"nordic\"]", "the list nordic is of another people.")]
+    [InlineData("units/names", "polynesian", "\"share\": 100000", "\"share\": 90000", "don't make a whole.")]
+    [InlineData("units/voices", "bard/man", "\"agreeing\": 2, ", "", "it has no clip agreeing.")]
+    [InlineData("units/voices", "bard/man", "\"gender\": \"man\"", "\"gender\": \"woman\"", "there is another one for the same people.")]
+    [InlineData("units/moments", "orders/hired", "[\"merc\"]", "[\"captive\"]", "it is for mercs, thralls or both.")]
+    [InlineData("units/figure-sounds", "blow/chop", "\"group\": \"sharp\", ", "", "a sound has a group; silence has neither.")]
     // Fort
     [InlineData("fort/buildings", "smithy", "\"needs\": [[\"mine\"]]", "\"needs\": [[\"smithy\"]]", "nobody can ever build it")]
     [InlineData("fort/buildings", "infirmary", "\"name\": \"patient\"", "\"name\": \"doctor\"", "two of its jobs have the same name.")]
@@ -58,6 +80,29 @@ public sealed class ContentRulesTests
         Assert.Contains(faults, fault => fault.File == path && fault.What.Contains(says, StringComparison.Ordinal));
     }
 
+    [Fact]
+    public void WhoeverCanBeMadeHasALook() => Assert.Contains(
+        ContentCheck.Of(Right, GameModules.All()), fault => fault.Row == "elf" && fault.What == "there is no look for a Merc (Woman) of cooking.");
+
+    [Fact]
+    public void ALookThatDoesSomethingElseIsMissedInItsGroup() => Assert.Contains(
+        ContentCheck.Of(With("units/looks.jsonl", "\"key\": \"catkin-man/thrall-spirit-1\"", "\"style\": \"spirit/nature\"", "\"style\": \"spirit/fae\""), GameModules.All()),
+        fault => fault.File == "units/look-grades.jsonl" && fault.What.Contains("those of one group", StringComparison.Ordinal));
+
+    [Fact]
+    public void WhatAFigureSoundsLikeIsInTheSoundTable()
+    {
+        Rules rules = new(Right, GameModules.All());
+        using JsonDocument table = JsonDocument.Parse(Right.Base["sound/sounds.json"]);
+        HashSet<string?> sounds = [.. table.RootElement.EnumerateArray().Select(row => row.GetProperty("key").GetString())];
+        Assert.DoesNotContain(rules.Read(rules.Start(0)).Defs<FigureSound>(), sound => sound.Sound is not null && !sounds.Contains(sound.Sound));
+    }
+
+    [Fact]
+    public void EachClassHasItsStandIn() => Assert.Contains(
+        ContentCheck.Of(With("units/stand-in-sounds.json", "\"key\": \"magic\"", "\"class\": \"magic\", ", ""), GameModules.All()),
+        fault => fault.Row == "magic" && fault.What.Contains("stand-in-sounds", StringComparison.Ordinal));
+
     [Theory]
     [InlineData("\"wood\": 368", "\"wool-sock\": 368", "which is neither gold, prestige nor a good.")]
     [InlineData("\"wood\": 368", "\"wood\": 0", "it costs 0.00 wood.")]
@@ -88,10 +133,12 @@ public sealed class ContentRulesTests
     private static ContentFiles With(string file, string text) =>
         Right with { Base = new Dictionary<string, ReadOnlyMemory<byte>>(Right.Base) { [file] = Encoding.UTF8.GetBytes(text) } };
 
-    private static string Folder()
+    /// <summary>Each mistake is looked for on its own, and with all looks there that would take minutes. The check before each build has them all.</summary>
+    private static ContentFiles WithFewLooks(ContentFiles all, params string[] ofWhom)
     {
-        DirectoryInfo? here = new(AppContext.BaseDirectory);
-        while (here is not null && !File.Exists(Path.Combine(here.FullName, "Misfits.sln"))) here = here.Parent;
-        return Path.Combine(here!.FullName, "content");
+        Dictionary<string, ReadOnlyMemory<byte>> files = new(all.Base);
+        foreach (string file in new[] { "units/looks.jsonl", "units/look-grades.jsonl" })
+            files[file] = Encoding.UTF8.GetBytes(string.Join('\n', Encoding.UTF8.GetString(files[file].Span).Split('\n').Where(line => ofWhom.Any(who => line.StartsWith($"{{\"key\": \"{who}", StringComparison.Ordinal)))));
+        return all with { Base = files };
     }
 }

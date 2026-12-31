@@ -22,6 +22,19 @@ public sealed class UnitsModule : Module
         to.Content<Passive>("units/attack/passives");
         to.Content<DamageKind>("units/attack/damage-kinds");
         to.Content<Style>("units/attack/styles");
+        to.Content<Heritage>("units/heritages");
+        to.Content<NameList>("units/names");
+        to.Content<Look>("units/looks");
+        to.Content<LookGrades>("units/look-grades");
+        to.Content<Heights>("units/heights");
+        to.Content<FigureSound>("units/figure-sounds");
+        to.Content<FigureSoundGroup>("units/figure-sound-groups");
+        to.Content<StandInSounds>("units/stand-in-sounds");
+        to.Content<Noise>("units/noises");
+        to.Content<Voice>("units/voices");
+        to.Content<Moment>("units/moments");
         ContentRules.Add(to);
+        LookRules.Add(to);
+        VoiceRules.Add(to);
     }
 }

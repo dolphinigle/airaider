@@ -1,0 +1,8 @@
+{
+  "start": {"list": "start", "sounds": "start"},
+  "blow": {"list": "blow", "sounds": "blow"},
+  "touches": {"list": "material", "sounds": "struck"},
+  "along": {"list": "material", "sounds": "along"},
+  "work": {"list": "sounds", "sounds": "effect"},
+  "beside": {"list": "ambience", "sounds": "ambience"}
+}

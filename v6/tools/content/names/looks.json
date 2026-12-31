@@ -1,0 +1,13 @@
+{
+  "peoples": {"catkin": "catfolk", "dragonkin": "dragonkin", "easterner": "easterner", "elf": "elf", "northerner": "northerner", "orc": "orc", "southerner": "southerner", "westerner": "westerner", "wolfkin": "wolfkin"},
+  "bodies": {"bara": "muscular", "bear": "burly", "chubby": "chubby", "curvy": "curvy", "hunk": "hunk", "lean": "lean", "mature": "mature", "muscular": "muscular", "musclegut": "beefy", "plump": "plump", "slender": "slender", "thick": "thick", "toned": "toned", "voluptuous": "voluptuous"},
+  "styles": {
+    "melee": ["dual-wield", "polearm", "single-weapon", "two-handed-graceful", "two-handed-heavy", "unarmed", "weapon-and-shield"],
+    "ranged": ["bow", "crossbow", "firearm", "throwing"],
+    "magic": ["blood", "dark", "elemental", "fire", "frost", "lightning"],
+    "spirit": ["animal-companion", "draconic", "fae", "faith", "holy"]
+  },
+  "long groups": {"melee-unorthodox": "melee/unorthodox", "ranged-unorthodox": "ranged/unorthodox", "magic-unorthodox": "magic/unorthodox", "spirit-unorthodox": "spirit/unorthodox", "spirit-nature": "spirit/nature"},
+  "natural weapons": ["catfolk", "dragonkin", "wolfkin"],
+  "no longer there": ["broken will", "gagged defiant", "gagged obedient"]
+}

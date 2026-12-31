@@ -115,7 +115,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Envoys → `factions/envoys.json` | Factions | 72 | `assets:envoys/envoys.json`, `sprites.json`; sounds E-0758 `sounds/envoys.json`; which of the 18 voices, and which clip each line takes: E-0770 | json | | ready, but for the last clips (B39) |
 | **An enemy type's icon and line** → in `fight/enemy-kinds.json` | Fight | 36 | E-0774 `types/table.txt`; pictures `docs/img/concept-art/enemy-type-icons/` | txt | | ready |
 | Voices → `units/voices.json` | Units | 242 of 377 sets, 50 clips each; the last on 3 January | `assets:voices/index.json` | json | *`voices.py`.* "thrall: X" → the disposition's key; how many clips of each kind; the 12 sets of people at curios are left for Quests | partly (B18) |
-| Sounds and ambiences → `sound/*.json` | the game | 174; 148; 463 recordings | E-0758 `list.json`, `pose-sounds.json`; `assets:sound/sounds.json` | json | a player's own look picks from them by name, so they are content. What a figure can have, with the names an AI gives it, the groups of the picker and the stand-ins: `units/figure-sound*.json`, `units/stand-in-sounds.json` | ready |
+| Sounds and ambiences → `sound/*.json` | the game | 174; 148; 463 recordings | E-0758 `list.json`, `pose-sounds.json`; `assets:sound/sounds.json` | json | a player's own look picks from them by name, so they are content. What a figure can have (*silence* too), with the names an AI gives it, the groups of the picker and the stand-ins: `units/figure-sounds.json`, `units/figure-sound-groups.json`, `units/stand-in-sounds.json` | ready |
 | Particle kinds → `effects/kinds.json` | the game | 59 | `docs/design/particles.json` | json | the list `old` stays with the converters | ready |
 
 ### Words
@@ -262,16 +262,16 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 
 ```json
 {"key": "catkin-man/alchemy-1", "people": "catfolk", "gender": "man", "for": "merc", "skill": "alchemy",
- "background": "cook", "bodyType": "chubby", "height": 182, "archetypes": ["affably-evil", "airhead", "bard", …],
+ "background": "cook", "body": "chubby", "height": 182, "archetypes": ["affably-evil", "airhead", "bard", …],
  "colours": ["#4b4fa8", "#e39a1f", "#cdeccb"],
- "sounds": {"attack": {"start": "start/heavy-swing", "blow": "blow/smash", "touches": "struck/hollow-metal", "along": ["along/liquid"], "loud": "loud"},
-            "work": "effect/stirring-liquid", "workLoud": "soft", "workBeside": "ambience/thick-bubbling"}}
+ "sounds": {"attack": {"start": "start/heavy-swing", "blow": "blow/smash", "touches": "touches/hollow-metal", "along": ["along/liquid"], "loud": "loud"},
+            "work": "work/stirring-liquid", "workLoud": "soft", "workBeside": "beside/thick-bubbling"}}
 ```
 
-- **`archetypes`** in a merc's look, **`dispositions`** in a thrall's: who gets it in its group. What is silent is left out of `sounds`.
+- **`archetypes`** in a merc's look, **`dispositions`** in a thrall's: who gets it in its group. Its sounds are rows of `units/figure-sounds.json`, which name the game's sound; what is silent is left out.
 - Its own line ("A jolly, greedy catkin syrup brewer who …") opens a life story, so it is a word: `text/en/units/looks.json`.
 - `big/about/units/looks/catkin-man.json` holds what the AI needs to write or draw this person again: name ("Catkin syrup brewer"), kit, face, body, clothes, mark, the pose lines (the 325 new have none yet).
-- A human look also has `heritage`: Nordic, Slavic, European, Roman, Japanese, Chinese, Korean, Desert, Island, Tribal, Beach, Indian or Mediterranean, read from its name or face (every one has it); the person's name follows it (Units, step 16).
+- A human look also has `heritage`: Nordic, Slavic, European, Roman, Japanese, Chinese, Korean, Desert, Island, Tribal, Beach, Indian or Mediterranean, read from its name or face (every one has it); the person's name follows it (Units, step 16; which lists: `units/heritages.json`).
 - "catkin" stays in the key; the people is *Catfolk*. Group names shorten the styles (`thrall-blood`, `two-handed-heavy`): `for` and `skill` or `style` (`melee/dual-wield`) are those of the group it stands in in `likes.jsonl`, never read from the key: there the looks of the five old groups `thrall-melee`, `-ranged`, `-magic`, `-spirit`, `-natural-weapons` are dealt out to the styles.
 - **Points and marks** of its 14 poses (hands, feet, held things, what glows) are written by machine: not in this row but in the picture's own data file ([v6-media.md](v6-media.md)). The form: [particles.md](particles.md) section 8.
 
@@ -291,7 +291,7 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 
 - The expression stands beside its line, since E-0754 keeps them in the same order in other files; a wrong count stops the converter. It is the clip that is heard: `units/noises.json` has the 25 kinds, 19 of which a line can express. **A moment that always sounds the same has its clip in its own row** (put to work: *given a job*), and bare lines; so have the everyday remark and the six of retiring, which nobody read for expressions *(Claude's: telling, pleased, sad)*.
 - `{B}` is the other person of the moment.
-- "orders/Hired | Kept in Who stays" → the moment's key `orders/hired`; the words after the stroke are for the writer. The keys were decided by hand: `tools/content/names/moments.json`. **The moments are a kind of their own** (`units/moments.json`: key, whether mercs, thralls or both say it), so no screen asks for a moment that has no lines.
+- "orders/Hired | Kept in Who stays" → the moment's key `orders/hired`; the words after the stroke are for the writer. The keys were decided by hand: `tools/content/names/moments.json`. **The moments are a kind of their own** (`units/moments.json`: key, whether mercs, thralls or both say it, whether each skill has its own lines), so no screen asks for a moment that has no lines.
 - **An archetype and a disposition can have the same name** (brainwashed, obsessive): two kinds, two keys; a disposition's file is `lines/thrall-obsessive.json`.
 - **Three dispositions are gone (point 4044): Broken will, Gagged defiant, Gagged obedient.** They are out of the lines (E-0684, E-0754), the captives' lines (E-0756), the epithets' names (E-0714) and the voices too, since 31 December.
 
@@ -408,7 +408,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 
 It runs on the result of all layers, in seconds, and names file, line and row. **Red stops the build.** It is part of `v6/check.sh` (the program `v6/tools/content/Check`).
 
-**What stands since 2.5** *(1 January 2027)*: Form, Keys, References and Words, for every kind there is or will be. **What only a module can know it asks for itself,** with `Check<T>` in its `Module.cs` (nobody can make that good; two conditions that exclude each other): so *Can it happen?*, *Is it whole?*, *Effects*, "he" and "she", and who of a cast isn't mentioned come with their modules. *Files* comes with the first rows that have pictures (2.12), the long language with 2.8, `keys.lock` is written by the first released build.
+**What stands since 2.5** *(1 January 2027)*: Form, Keys, References and Words, for every kind there is or will be. **What only a module can know it asks for itself,** with `Check<T>` in its `Module.cs` (nobody can make that good; two conditions that exclude each other): so *Can it happen?*, *Is it whole?* (the people's part stands: looks, voices, lines, stories, names), *Effects*, "he" and "she", and who of a cast isn't mentioned come with their modules. *Files* comes with the first rows that have pictures (2.12), the long language with 2.8, `keys.lock` is written by the first released build.
 
 | | Looks for |
 |---|---|

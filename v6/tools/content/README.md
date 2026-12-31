@@ -13,9 +13,14 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `relics.py` (after `fort.py`, `units.py`) | effects, relics, their tags | Relics.md part 9, E-0660 `table.json` |
 | `captives.py` | how long a captive needs, what traits change of it | Captives.md part 10 |
 | `relations.py` | what traits do to feelings | v5's lists, family.md |
+| `looks.py` | looks, how well each suits whom, heights; a look's own line; what the AI must know of it (`big/about/`) | E-0564, E-0707, E-0710, E-0737, E-0758, `docs/design/look-likes/`. *Again when the last 325 have their sheets* |
+| `voices.py` | voices, the sounds a figure can have, the stand-ins | the assets' `voices/index.json`, E-0758. *Again as voices are recorded* |
+| `lines.py` (after `voices.py`) | moments, noises; every line and what a captive says (`big/en/`) | E-0684, E-0754, E-0756 |
+| `stories.py` | life stories, names of two archetypes (`big/en/`) | E-0761, E-0743 |
+| `people_names.py` | lists of names, heritages | E-0418 `lists/` |
 | `needs.py` (after `fort.py`) | needs, what meets them, comforts, moods | v5's lists, Relations.md, Captives.md, Retirement.md |
 
-- `rows.py` is what they share. `names/` holds the few words and keys no source gives.
+- `rows.py` is what they share; `big_words.py` writes the words that are never held open. `names/` holds the few words and keys no source gives.
 - `v5/lists.json` is all of v5 they need: see [v5/README.md](v5/README.md).
 - **Run one again after its source changed, then look at `git diff content`.** Once the rows are changed by hand (a new building, a scenario's idea made real), the converter of that table has done its work and is deleted: from then on the rows are the truth.
 - `Check` is the check of all content; `check.sh` runs it.

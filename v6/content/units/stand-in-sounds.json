@@ -1,0 +1,7 @@
+[
+  {"key": "magic", "class": "magic", "attack": {"start": "start/gather", "blow": "blow/burst"}},
+  {"key": "melee", "class": "melee", "attack": {"start": "start/light-swing", "blow": "blow/cut", "touches": "touches/metal"}},
+  {"key": "no-fighter", "attack": {"start": "start/light-swing", "blow": "blow/thump", "touches": "touches/wood"}},
+  {"key": "ranged", "class": "ranged", "attack": {"start": "start/throw", "blow": "blow/stab", "touches": "touches/metal"}},
+  {"key": "spirit", "class": "spirit", "attack": {"start": "start/gather", "blow": "blow/touch"}}
+]

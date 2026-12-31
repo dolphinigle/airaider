@@ -1,0 +1,35 @@
+{
+  "lists": {
+    "nordic": {"people": "northerner", "file": "northern-nordic"},
+    "slavic": {"people": "northerner", "file": "northern-slavic"},
+    "castle": {"people": "westerner", "file": "western-castle"},
+    "romangreek": {"people": "westerner", "file": "western-romangreek"},
+    "japanese": {"people": "easterner", "file": "eastern-japanese"},
+    "chinese": {"people": "easterner", "file": "eastern-chinese"},
+    "korean": {"people": "easterner", "file": "eastern-korean"},
+    "mediterranean": {"people": "southerner", "file": "southern-mediterranean"},
+    "desert": {"people": "southerner", "file": "southern-desert"},
+    "persian": {"people": "southerner", "file": "southern-persian"},
+    "polynesian": {"people": "southerner", "file": "southern-polynesian"},
+    "wolfkin": {"people": "wolfkin", "file": "wolfkin"},
+    "catfolk": {"people": "catfolk", "file": "catfolk"},
+    "elf": {"people": "elf", "file": "elf"},
+    "dragonkin": {"people": "dragonkin", "file": "dragonkin"},
+    "orc": {"people": "orc", "file": "orc"}
+  },
+  "heritages": {
+    "beach": {"people": "southerner", "lists": ["polynesian"]},
+    "chinese": {"people": "easterner", "lists": ["chinese"]},
+    "desert": {"people": "southerner", "lists": ["desert", "persian"]},
+    "european": {"people": "westerner", "lists": ["castle"]},
+    "indian": {"people": "southerner", "lists": ["desert", "persian"]},
+    "island": {"people": "southerner", "lists": ["polynesian"]},
+    "japanese": {"people": "easterner", "lists": ["japanese"]},
+    "korean": {"people": "easterner", "lists": ["korean"]},
+    "mediterranean": {"people": "southerner", "lists": ["mediterranean"]},
+    "nordic": {"people": "northerner", "lists": ["nordic"]},
+    "roman": {"people": "westerner", "lists": ["romangreek"]},
+    "slavic": {"people": "northerner", "lists": ["slavic"]},
+    "tribal": {"people": "southerner", "lists": ["polynesian"]}
+  }
+}

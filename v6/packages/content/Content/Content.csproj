@@ -1,5 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
     <ProjectReference Include="../../simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../simulation/Units/Units.csproj" />
   </ItemGroup>
 </Project>

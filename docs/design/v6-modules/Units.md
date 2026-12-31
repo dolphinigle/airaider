@@ -207,7 +207,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Life stories, two for each archetype, background, gender, and merc or captive: 47,880 (3999) | job, story, last sentence | `experiments/E-0761…/final/<Background>.json` (`mw`, `mm`, `cw`, `cm`: merc or captive, woman or man) |
 | What a captive says when revealed: 2,668 | disposition, main skill or style, gender | `experiments/E-0756…/lines.json`, expressions in `voices.json` |
 
-**The content check** refuses *(Claude's)*: a look in no group or in two; a group where an archetype that people and gender can have, or a disposition, stands not exactly once; a look without background, body, height or sounds; a combination without two stories. **No code counts looks, voices, archetypes or dispositions:** a group has 2 to 9 looks today, and any number is right.
+**The content check** refuses *(Claude's)*: a look in no group or in two; a group where an archetype that people and gender can have, or a disposition, stands not exactly once; a look without background, body, height or sounds; a combination without two stories; a moment without a line for a voice and gender; a pair of archetypes without a name; words that belong to nobody. *(Stands since 1 January: `LookRules`, `VoiceRules`, and `PeopleWordsCheck` for the big words.)* **No code counts looks, voices, archetypes or dispositions:** a group has 2 to 9 looks today, and any number is right.
 
 **The lines and expressions of Protector, Snitch, Still in charge and Enduring** are written (2026-12-31, `thrall-protector`, `thrall-snitch`, `thrall-still-in-charge`, `thrall-enduring`); only their voices are missing (B37).
 
