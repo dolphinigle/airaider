@@ -15,6 +15,7 @@ Left:
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
+| A9 | **How converting a captive looks:** before you start, how many weeks they will need, the two penalties (work, Morale or Terror) and which traits change each; afterwards the same on the unit's own page, with the weeks left. Both ways, merc and thrall | after C58 is accepted (pt 4095); changes the teaching screen, the captive's page and the unit's page in [concept-art.md](design/concept-art.md) |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
