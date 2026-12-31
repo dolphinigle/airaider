@@ -10,7 +10,7 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `growth.py` | XP and weeks for each level, what stars allow, what attributes and wounds change | v5's lists, Units.md part 10 |
 | `attacks.py` | moves, mods, passives, kinds of damage, styles | v5's lists |
 | `fort.py` | buildings, upgrades, decorations, the fort's numbers | v5's lists, Fort.md part 9, names from E-0648, the assets' `decorations.json`, E-0758 |
-| `work.py` (after `fort.py`) | recipes | v5's lists, which hold the paper's numbers |
+| `work.py` (after `fort.py`) | recipes, the numbers of work | v5's lists, which hold the paper's numbers |
 | `items.py` | items, battle items | v5's lists, Items.md, names of upgrades from E-0648 |
 | `relics.py` (after `fort.py`, `units.py`) | effects, relics, their tags | Relics.md part 9, E-0660 `table.json` |
 | `captives.py` | how long a captive needs, what traits change of it | Captives.md part 10 |

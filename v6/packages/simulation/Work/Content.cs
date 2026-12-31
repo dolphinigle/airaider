@@ -25,3 +25,6 @@ public sealed record Recipe(Key<Recipe> Key, Key<BuildingKind> Building, Key<Goo
     public Key<UpgradeKind>? UnlockedBy { get; init; }
     public Seq<Key<Season>> NotIn { get; init; } = [];
 }
+
+/// <param name="Manpower">How many mercs can be at work, before Prestige and difficulty.</param>
+public sealed record WorkNumbers(Key<WorkNumbers> Key, Amount Manpower, Amount MercTakes, Amount ThrallTakes) : IRow<WorkNumbers>;

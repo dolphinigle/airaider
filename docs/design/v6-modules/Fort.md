@@ -48,7 +48,7 @@ All happen at once, in planning only. *Prices are in part 10.*
 
 - **What stands in the slot already goes back to the chest** when another is put there. *(Claude's)*
 - **`BuyTiles` goes through its list in order and buys as far as the gold goes** (2165).
-- **`Build` with a warning:** Work's value `NobodyCanWorkThere`, which the view shows beside it, gives the skill that is missing (2963). It is no refusal.
+- **`Build` with a warning:** Work's value `MissingSkill`, which the view shows beside it, gives the skill that is missing (2963). It is no refusal.
 - **"Buy the missing goods and build" in one press** is Trade's command, which calls `Build` afterwards.
 
 ## 4. Calls

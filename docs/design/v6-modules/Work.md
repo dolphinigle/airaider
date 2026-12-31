@@ -12,9 +12,9 @@ Who works where, who is away and why, who sleeps where; and what the buildings m
 
 | Table | Fields | Why kept |
 |---|---|---|
-| **`Seat`**, by unit | building, job | the player's choice. One job each. It stays while somebody is away |
-| **`Duty`**, by unit | kind: *planned* (with a mark whether the squad is full), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; until which week; for a lesson its building, for the teacher also the skill taught and whether toggles count them | written by the modules above. While there is a row, the seat is empty; only *planned* leaves it filled until the squad is full |
-| **`Bed`**, by unit | Dormitory or Prison | which merc has a bed, which thrall a cell, and which captive or retired merc has one held. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
+| **`Seat`**, by unit | building, the job's name there | the player's choice. One job each. It stays while somebody is away |
+| **`Duty`**, by unit | kind: *planned* (with a mark whether the squad is full), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; its last week, or none (until it is ended); of the teacher in a lesson the building, the skill taught and whether toggles count them | written by the modules above. While there is a row, the seat is empty; only *planned* leaves it filled until the squad is full |
+| **`Bed`**, by unit | for a merc or for a thrall | which merc has a bed, which thrall a cell, and which captive or retired merc has one held. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
 | **`Paint`**, by building and tile | the recipe on this tile, or none | the player's choice, or Auto's |
 | **`Plan`**, by building and good | make until (a number, or none); only with Auto II: lower limit, priority 1 to 3 | the player's |
 | **`Never`**, by building | recipes Auto must not paint | the player's |
@@ -28,7 +28,7 @@ All happen at once and cost nothing. All can be done again another way until End
 
 | Command | Refused when |
 |---|---|
-| `GiveJob(unit, building, job)` | captive (0428); on the run; laid up with three injuries, for any job but a bed (1422); mercs only or thralls only; the skill isn't there; no free seat; for a bed: no injury |
+| `GiveJob(unit, seat)` (a seat = building and job) | captive (0428); on the run; laid up with three injuries, for any job but a bed (1422); mercs only; the skill isn't there; no free seat; for a bed: no injury |
 | the same, `inPlaceOf` another | the same; the other then takes the first one's old seat if they can, else none (2853) |
 | `TakeOffJob(unit)` | no job; on the run |
 | `Paint(building, tile, recipe or none)` | no such tile; the building is on Auto; its good isn't unlocked |
@@ -41,20 +41,20 @@ All happen at once and cost nothing. All can be done again another way until End
 - **Somebody away can be given a job:** they begin when they are back. (v5 actions.ts:959) Not somebody on the run (1080).
 - **More people at work than the manpower allows is not refused here** (1121). End week looks at `OverManpower`.
 
-**It forbids, of modules below:** Fort's `Demolish` when fewer than 4 beds (cells) of that kind are free (the pens: Captives); **Units' `Dismiss` and `LetGo` of somebody on the run** (`Duty` *escaped*; 1080), as Units can't know it. Modules above ask `WhyAway`. Units' `Join` has no refusal: whoever takes somebody in asks `FreeBed` first. **Only a child of ours who comes home is never turned away:** their event brings them, bed or not *(Claude's)*. Without a free bed they have no row in `Bed` and take the next that is free, the longest here first; `WithoutBed` says so. It changes nothing else.
+**It forbids, of modules below:** Fort's `Demolish` when fewer than 4 beds (cells) of that kind are free (the pens: Captives); **Units' `Dismiss` and `LetGo` of somebody on the run** (`Duty` *escaped*; 1080), as Units can't know it. Modules above ask `WhyAway`. Units' `Join` has no refusal: whoever takes somebody in asks `FreeBeds` first. **Only a child of ours who comes home is never turned away:** their event brings them, bed or not *(Claude's)*. Without a free bed they have no row in `Bed` and take the next that is free, the longest here first; `WithoutBed` says so. It changes nothing else.
 
 ## 4. Calls
 
 | Call | Who asks | What |
 |---|---|---|
-| `SetDuty(change, unit, kind, until, …)`, `EndDuty(change, unit)` | Training, Quests, Trade, Events | Quests writes *planned* with every pick and *on a quest* as the squad leaves; Trade *on a loan* when a merc is lent; Training *in a lesson*; Events *escaped* |
-| `FreeBed(kind)` | Finds, Captives, Views | is a bed (a cell) free. The bed itself is given by hearing `UnitJoined` and `StandingChanged`. A held one is not free |
+| `SetDuty(change, unit, duty)`, `EndDuty(change, unit)` | Training, Quests, Trade, Events | Quests writes *planned* with every pick and *on a quest* as the squad leaves; Trade *on a loan* when a merc is lent; Training *in a lesson*; Events *escaped* |
+| `FreeBeds(for mercs or thralls)` | Finds, Captives, Views | how many beds (cells) are free. The bed itself is given by hearing `UnitJoined` and `StandingChanged`. A held one is not free |
 | `HoldBed(change, unit, kind)`, `GiveUpBed(change, unit)` | Captives, Retirement | a bed or cell kept for a captive who is being converted (4099), or for a retired merc who was called back; it is theirs when `StandingChanged` or `UnitJoined` comes, and free again if they leave |
 | `Run(change)`, one step a building; `Learn(change)`; `EndDuties(change)` | Week | part 8 |
 | `WorkOf(unit, building, skill)` | Training, Captives, Views | what this person would put out there, toggles not counted |
 | `Output(building)`, `PartOf(unit)` | Needs, Training, Captives, Finds, Prestige | from `Done` |
 | `EffectivenessOf(building)` | Quests, Trade, Views | as it stands now, with reasons |
-| `IsAway(unit)`, `WhyAway(unit)` | everybody above | |
+| `IsAway(unit)`, `WhyAway(unit)`, `DutyOf(unit)` | everybody above | `WhyAway` says nothing while a squad isn't full; `DutyOf` has the *planned* |
 | `EverMade(good)`, `FirstMadeIn(good)` | Trade | |
 
 Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `Duty`), `CanBeMade` (a building that makes this good stands), `EffectivenessAtLeast` (of a building or a group), `ManpowerAtLeast` (the limit). Effect: none; events raise its numbers (part 6).
@@ -72,8 +72,8 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 | `UnitLeft` | Units | clears seat, duty, bed; a merc without a bed gets it |
 | `LaidUp` | Units | leaves the job; takes a free Patient bed (roster/index.ts:1526) |
 | `Healed` | Units | without injuries left, leaves the Patient bed |
-| `RoomDemolished` | Fort | those who slept there move over; four beds are free by then |
-| `RoomAdded` | Fort | whoever has no bed gets one |
+| `RoomDemolished` | Fort | nothing: beds have no numbers, and four are free by then |
+| `RoomAdded`, `BuildingBuilt` | Fort | whoever has no bed gets one |
 | `BuildingBuilt` | Fort | a production building's first two tiles get its starting goods in turn, each by its cheapest recipe (v5 tiles.ts `startTiles`); the Embassy's stay empty |
 | `TilesBought` | Fort | each new tile gets the last painted tile's recipe, else the building's first (tiles.ts `lastGood`); the Embassy's stay empty |
 | `AutoBought` | Fort | the building goes on Auto at once (1256) |
@@ -93,14 +93,14 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 
 ## 7. Worked out
 
-- `CanWork(unit, building, job)`: the reason, or none. `Candidates(building, job)`: who adds the most, best first.
-- `WithoutBed`: mercs who have none (a child just home; part 3).
-- `WithoutJob`: mercs and thralls with no seat who could work and are not away (a line on "End the week?").
-- `NobodyCanWorkThere(kind of building)`: the missing skill (part 10).
+- `WhyCantWork(unit, seat)`: the reason, or none; a full seat is no reason. `SeatOf(unit)`, `Sitting(seat)`, `FreeSeats(seat)`. `Candidates(building, job)`: who adds the most, best first.
+- `WithoutBed(for)`: who has none (a child just home; part 3), the longest here first.
+- `WithoutJob`: mercs and thralls with no seat who are not laid up and not away (a line on "End the week?").
+- `MissingSkill(kind of building)`: the skill nobody has who may work there (part 10).
 - `Workers(building)`: the seats' people who are not away (a full planned squad counts as away), and teachers with a `Duty` there.
 - `PlanOf(building)`: tile by tile: recipe, filled how far, units, by whom, or why not (winter, reached, input short, skill, nobody, nothing unlocked). The same function runs the week.
 - `Wasted(building)`: work no tile takes; `MissingTiles`: how many more tiles would take work, by building, with the gold (the "End the week?" page).
-- `AtWork`: manpower in use; `OverManpower`: how much too much.
+- `ManpowerAtWork`: in use; `ManpowerLimit`, with reasons; `OverManpower`: how much too much.
 - `StaffWork(building)`, with reasons.
 - `OutputAtHome(building)`: what it would put out this week if nobody were away: everybody at their seat, toggles as they ran, the rest as in `Done`. Prestige's "held at home" asks for it *(Claude's)*.
 
@@ -202,13 +202,13 @@ Numbers worked out by hand from the code.
 
 **Manpower.** (manpower.ts:42; 1031, 1121, 1398) A merc at work takes 1, a thrall 0.5 (`P.base.thrallHousing`), a captive none.
 - **At work:** has a worker's seat, is in a full squad, or on a loan. Each counted once.
-- **Not:** lying in a bed, in a lesson without a seat, a thrall who teaches in the Exercise Yard, no job.
+- **Not:** lying in a bed, no job, on the run *(Claude's: nobody could take them off their job)*. A lesson takes none of its own: its `Duty` is written when the week ends, after the limit was looked at.
 - Test: limit 5; four mercs and three thralls with seats: 5.5, half too much; End week waits. One thrall off: 5.0. A merc of the four goes on a quest: still 5.0.
 - Too many people never stops anybody from joining (D-0839).
 
 **An expecting merc works as always;** only quests are closed to her in the last three weeks (Relations' `OffQuests`; [family.md](../family.md)). No row in `Duty`.
 
-**Beds.** (manpower.ts:221; 1014) A merc needs a bed (4 a Dormitory), a thrall a cell (4 a Prison), a captive a pen (Captives counts those). Test: one Dormitory, four mercs: `FreeBed` none.
+**Beds.** (manpower.ts:221; 1014) A merc needs a bed (4 a Dormitory), a thrall a cell (4 a Prison), a captive a pen (Captives counts those). Test: one Dormitory, four mercs: none free.
 
 > *Test:* one Dormitory, four mercs, a child comes home: five mercs, `WithoutBed` one. A second Dormitory room, or a merc who leaves: they have the bed.
 

@@ -26,6 +26,8 @@ public sealed record Job(string Name)
     public bool OnlyMercs { get; init; }
     /// <summary>From the day the building stands; more are bought.</summary>
     public int Seats { get; init; } = 1;
+
+    public bool IsWork => Skill is not null;
 }
 
 /// <summary>What comes with one tier and stays.</summary>
