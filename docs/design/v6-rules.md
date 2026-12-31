@@ -178,6 +178,9 @@ The whole of it: [holiday-room.md](holiday-room.md), [mail-room.md](mail-room.md
 - **Coming back is free but needs a bed. They keep everything but their relic, and are never treated as new.** Their Morale is that of their old level, less a mood of 50 points that fades over 16 weeks. (4157, 4159)
 - **When the Mail Room is full, the player dismisses the merc for good or cuts contact with one of the retired.** (4156)
 - **Each has an epilogue: a new job, a new home and a letter, made once and kept for good.** With the AI on it writes it, else it is put together from what is written. (4171, 4209, 4223)
+- **Put together, a letter is a greeting, what they do now, 3 or 4 memories and a farewell. The farewell is always the one written for that very life; the greeting is that life's own or one of 30 common ones, by a coin.** (4246)
+- **A letter may mention young people. Pictures, quests and everything else may not, except the pregnancy events.** (4232)
+- **Comments on somebody retiring or coming back are said by somebody close to them or a comrade who gets on with them, never by an enemy; the merc has words of their own too.** (4222, 4245)
 - **Retiring and coming back are the week's event, 3★. The queue waits; only a raid, debt collectors or an escape stand beside them.** (4214)
 - **Nobody is deleted while a family tree, a memory or an old paper still leads to them. Who was dismissed, sold or escaped keeps name, face, traits and skills in the game's memory; who retired keeps everything.** *v5: The person was deleted.* (4233, 4239)
 
