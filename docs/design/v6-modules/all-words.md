@@ -48,8 +48,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Fort | `Switch` | a toggle on or off |
 | Fort | `SetStep` | how strong a toggle runs |
 | Fort | `RaiseGoldLevel` | a gold level |
-| Fort | `BuyTile` | one more production tile |
-| Fort | `BuyTiles` | tiles for a list of buildings |
+| Fort | `BuyTiles` | one more production tile, or tiles for a list of buildings |
 | Fort | `BuyAuto` | the building may choose by itself |
 | Fort | `PutUp` | a decoration |
 | Fort | `TakeDown` | a decoration back to the chest |
@@ -91,6 +90,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Relations | `ForgetLoveInterest` | nobody again |
 | Relations | `Propose` | the avatar's wedding comes next |
 | Relations | `SetTryForAChild` | may the avatar's couple have a child |
+| Relations | `SetChildren` | do couples get children at all (the setting) |
 | Relations | `NameChild` | the player names a child of the avatar |
 | Finds | `OpenFinds` | uncovers up to five |
 | Finds | `Hire` | a recruit joins |

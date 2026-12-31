@@ -14,10 +14,9 @@ It does not know people, weeks or recipes. Who works there and what is made is W
 |---|---|---|
 | **`Place`**, by its `Spot`: column and floor | the building on it, or none | a row = the place is open. Closed ones have no row |
 | **`Building`**, by its kind | tier, tiles bought, Auto level (0 to 2), gold levels; the numbers of its `SetAside` rows in Stock | bought by the player |
-| **`Upgrade`**, by building and upgrade | copies bought; the number of its `SetAside` row in Stock, if it holds Prestige | the same |
-| **`Toggle`**, by building and upgrade | on or off; step; undone or not | the player's choice. An undone one keeps its row, so that buying again is free |
-| **`Decoration`**, by its number | which (key), where (a room's place, or the wall to its right, or the chest), flipped | |
-| **Part `Won`** | the decorations this company has | of unlimited ones there is only this; their copies are made when put up |
+| **`Upgrade`**, by its key, which names its building | copies bought; the numbers of its `SetAside` rows in Stock, if it holds Prestige; of a toggle: on or off, step, undone or not | the player's choice. An undone one keeps its row, so that buying again is free |
+| **`StandingDecoration`**, by its `DecorationSpot`: a room's place, or the wall to its right | which (key), flipped | a spot holds one, so the spot is its number *(Claude's)* |
+| **`Won`**, by decoration | nothing: a row = this company has it | the chest is worked out: all that was won but the ones of a kind that stand |
 | **Table `Stair`**, by the lower floor | how far along | looks only, the player may move it (809). It comes with the first place of a new floor, at 0.78 of its width, and needs floor for 0.14 of a place to each side on both floors (the accepted fort page, E-0674); when rooms go it moves aside *(Claude's)* |
 
 - **One row a kind.** There is at most one of each building. A Dormitory or Prison has **several places but one row:** its tier and upgrades count for all its rooms (D-1200).
@@ -37,19 +36,19 @@ All happen at once, in planning only. *Prices are in part 10.*
 | `Demolish` a room | not a Dormitory or Prison; the only one of its kind (3737). Work forbids: fewer than 4 beds free. Captives forbids: its pens are needed | nothing | no |
 | `MoveBuilding` to a place | the Gate, or onto the Gate; not open; the same building; one of the two can't stand there | nothing | move it back |
 | `RaiseTier` | highest tier; short of. Prestige asks nothing here | goods, gold; Prestige held at gatherers and workshops | no (3738) |
-| `BuyUpgrade` | all copies bought; tier too low; the one before it in its chain isn't bought (1584); its worker's place isn't open; short of. Factions forbids: blueprint missing | the same | only a toggle that holds Prestige: `Undo` |
+| `BuyUpgrade` | all copies bought; tier too low; the one before it in its chain isn't bought (1584); a further room (that is `AddRoom`); short of. Factions forbids: blueprint missing | the same | only a toggle that holds Prestige: `Undo` |
 | `Undo` a toggle | it isn't bought; it holds no Prestige; undone already | nothing; the Prestige is free again | `BuyUpgrade` again: no gold, no goods, but its Prestige must be free (3738) |
 | `Switch` a toggle on or off | not bought, or undone | nothing | switch again |
 | `SetStep` of a toggle | not between its own tier and the highest supplies bought | nothing | set again |
 | `RaiseGoldLevel` | tier under 4; building without toggles; 30 bought; short of | gold; Prestige from the fifth on, at gatherers and workshops | no |
-| `BuyTile`, `BuyTiles` (a list of buildings and counts) | no production building; not gold enough for one | 10 gold, then 1 more each | no |
+| `BuyTiles` (a list of buildings and counts; for one tile, a list of one) | no production building; not gold enough for one | 10 gold, then 1 more each | no |
 | `BuyAuto` | no production building; bought; tier under 2 (4 for the second); short of | 100, 1,000 gold | no |
 | `PutUp` a decoration | not won; the slot's kind isn't in its `places`; the wall has a stair in front of it or no room on one side | nothing | `TakeDown` |
 | `TakeDown`, `Flip`, `MoveStair` | nothing there; the stair would leave its floors | nothing | the same again |
 
 - **What stands in the slot already goes back to the chest** when another is put there. *(Claude's)*
 - **`BuyTiles` goes through its list in order and buys as far as the gold goes** (2165).
-- **`Build` with a warning:** Work's value `NobodyCanWorkThere`, which the view shows beside it, gives the skill that is missing (2963). It is no refusal.
+- **`Build` with a warning:** Work's value `MissingSkill`, which the view shows beside it, gives the skill that is missing (2963). It is no refusal.
 - **"Buy the missing goods and build" in one press** is Trade's command, which calls `Build` afterwards.
 
 ## 4. Calls
@@ -61,15 +60,16 @@ All happen at once, in planning only. *Prices are in part 10.*
 | `Win(change, decoration)` | Records (goal, achievement), NewGame (won in earlier games, 3797) | into the chest |
 | `Able<Heals>()` | everybody | the buildings that can do it, each with its tier and how it can: the only way to ask "does an Infirmary stand" |
 | `Standing(building)`, `Buildings()`, `BuildingAt(place)`, `RoomsOf(building)`, `BuildingName(building)` | everybody | the building with its tier, or nothing; all in the order of work; who stands where; what it is called at its tier |
-| `HasUpgrade(upgrade)` | everybody | |
+| `HasUpgrade(upgrade)`, `UpgradesOf(building)`, `UpgradeName(upgrade)` | everybody | an undone toggle isn't there |
+| `Tiles(building)`; `Standing(building)` has its Auto and gold levels | Work | |
 | `Seats(building, job)` | Work | how many places the job has now |
-| `RunningToggles(building)` | Work, Needs | bought, not undone, switched on, with step and good, in the order of content |
+| `RunningToggles(building)` | Work, Needs | bought, not undone, switched on, with their step, by tier and then by key *(Claude's)* |
 
 Conditions it adds: `BuildingStands` (which kind, at what tier, with how many rooms), `UpgradeIsBought`, `ToggleIsOn` (bought, not undone, switched on). Effect: `Win`, a decoration.
 
 ## 5. Facts
 
-**Tells:** `PlaceOpened`, `PlaceClosed`, `BuildingBuilt` (which, where), `RoomAdded`, `RoomDemolished` (which, where), `BuildingMoved`, `TierRaised`, `UpgradeBought` (which, what it holds), `ToggleUndone`, `GoldLevelRaised`, `TilesBought(building, how many)`, `AutoBought`, `DecorationWon`, `DecorationPutUp`.
+**Tells:** `PlaceOpened`, `PlaceClosed`, `BuildingBuilt` (which, where), `RoomAdded`, `RoomDemolished` (which, where), `BuildingMoved`, `TierRaised`, `UpgradeBought` (which, the how manieth), `ToggleUndone`, `GoldLevelRaised`, `TilesBought(building, how many)`, `AutoBought(building, level)`, `DecorationWon`, `DecorationPutUp`.
 
 **Hears:** nothing.
 
@@ -94,10 +94,10 @@ What a *running* toggle gives is Work's, because it depends on the goods being t
 
 - `Openable`: the places that can be opened now. What a command costs is said by the command itself (`Choices`), here as everywhere.
 - `PlacesFor(kind)`: open, empty and allowed; the first one, nearest the ground (0, 1, −1, 2, −2 …), then left to right.
-- `NextPrice(building, upgrade)`, `NextRoom`, `NextTile`, `NextGoldLevel`.
+- **What can be bought next and for how much:** `Choices(building)` gives every command of a building with its price and its reason against it.
 - `Beds(mercs)` = 4 × Dormitories; `Beds(thralls)` = 4 × Prisons (`P.base.housing.beds`).
 - *How a place looks* (upper or underground picture, plain wall or its own (3785), season, weather, hour, wind, the company's flag (3908, 3926)) is the view's: no rule reads it.
-- `FreeSlots(decoration)`; `Chest`: what was won and isn't up, unlimited ones always.
+- `FreeSpots(decoration)`, `SpotsOf(decoration)`; `Chest`: what was won and isn't up, unlimited ones always.
 - `PrestigeHeldBy(building)`: Prestige set aside for it, from Stock.
 
 ## 8. In the week
@@ -110,7 +110,7 @@ No step. Nothing in the fort changes by itself.
 |---|---|---|---|
 | `Building`, 55 rows | names for six tiers, words; category; order of work; needs (buildings, or "one of these"); where it may stand; cost to build; abilities; jobs with seats and the tier of each further seat; bonuses | `v5/src/engine/data/ledger.json` (`buildings`), `research.json` (needs), [place-rooms.md](../place-rooms.md) (names) | `content/fort/buildings` |
 | `Upgrade` | building, tier, kind, goes after, copies, cost, abilities, bonuses; a toggle's good and what it says in the need or work language | `ledger.json` (`upgrades`), `base/tree.ts` `buildTree` | `content/fort/upgrades` |
-| `Decoration`, 163 rows | [decorations.md](../decorations.md); the one ambience it makes, or none | assets `v6/decorations/decorations.json`; sounds `experiments/E-0758…/sounds/decorations.json` | `content/fort/decorations`, made from both |
+| `Decoration`, 161 rows; two goals have none yet (v6-todo B61) | [decorations.md](../decorations.md): tab, unlimited or one of a kind, fits a wall or not, the rooms it suits; the one ambience it makes, or none. *Which goal or achievement gives it stands there as an effect `Win`; sizes, effects and movement stay beside the pictures* | assets `v6/decorations/decorations.json`; sounds `experiments/E-0758…/sounds/decorations.json` | `content/fort/decorations`, made from both |
 | Rooms' sounds and pictures, for the view only | by building, tier, ground or below, season: pictures, step, what is heard, swaying cloth | assets `v6/fort/rooms`, `v6/fort/cloth/cloth.json`; `experiments/E-0758…/sounds/fort-rooms.json` | beside the pictures |
 | `FortNumbers`, 1 row | size, the growing prices below | `P.hold`, `P.base.tile`, `.goldBranch` | `content/fort/numbers` |
 
@@ -165,12 +165,12 @@ No step. Nothing in the fort changes by itself.
 
 **A tier and its Prestige.** (`P.base.cost.tierStep`, `P.prestige.purchase` 4 / 9 / 27 / 48; 1635) Only gatherers and workshops hold Prestige. A step to tier k is priced as a purchase of tier k − 1. Test: the Farm to tier 2 is 21 gold, 2.63 clay and 2.63 stone, and holds 4 Prestige; to tier 3 it holds 9 more. The Tavern's step to tier 2 costs the same gold and holds none.
 
-**A toggle's upgrade pays its own good for half of the material.** (2163, tree.ts `halfIn`) Test: Fertilizing at the Farm (tier 2) is 59 gold and 3 WP: 7.89 fertilizer and 7.89 planks; it holds 10 Prestige and is switched on when bought.
+**A toggle's upgrade pays its own good for half of the material.** (2163, tree.ts `halfIn`) Test: the Manure Cart at the Farm (v5's Fertilizing, tier 2) is 56 gold, 7.37 fertilizer and 7.37 planks; it holds 9 Prestige and is switched on when bought.
 
-**Undoing a toggle.** (3738, FT-130) Test: with Fertilizing bought, 12 Prestige held and 13 in use (tier step 3, toggle 10), one is short. `Undo`: in use 3, free 9. The Farm works on without it. `BuyUpgrade` again: refused, 10 needed, 9 free. With 13 held: bought, 0 gold, 0 goods. *It works while Prestige is short; that is what it is for.*
+**Undoing a toggle.** (3738, FT-130) Test: with it bought, 12 Prestige held and 13 in use (tier step 4, toggle 9), one is short. `Undo`: in use 4, free 8. The Farm works on without it. `BuyUpgrade` again: refused, 9 needed, 8 free. With 13 held: bought, 0 gold, 0 goods; it runs at the step it had *(Claude's)*. *It works while Prestige is short; that is what it is for.*
 - Not undone: tiers, goods, the Arsenal's items, gold levels, and toggles that hold no Prestige (they can be switched off).
 
-**Steps of a toggle.** (1246, 1023) A toggle runs at a step from its own tier up to the best supplies: tier 2; 3 with Fine supplies; 4 with Lavish supplies. Buying supplies raises **every** toggle of the building to the new step; a toggle bought later starts there. Test: two toggles at step 2, buy Fine supplies: both 3; set one to 2; buy Lavish: both 4.
+**Steps of a toggle.** (1246, 1023) A toggle runs at a step from its own tier up to the best supplies: tier 2; 3 with Fine supplies; 4 with Lavish supplies. Buying supplies raises **every** toggle of the building that uses a good for more work to the new step; one that meets a need gives one thing to each, so it has no steps; a toggle bought later starts there. Test: two toggles at step 2, buy Fine supplies: both 3; set one to 2; buy Lavish: both 4.
 
 **Rooms.** (1535, tree.ts `nodeCostAt`) The n-th further room costs 10 × n gold, and material in its row's proportion. Rooms 2 and 3 open at tier 1, 4 to 6 at 2, 7 to 9 at 3, the rest at 4; there is no last one. Test: second Dormitory 10 gold, 2.26 wood; third 20 gold, 4.95 wood; the fourteenth 130 gold and 17.11 velvet and rugs, 13 ÷ 12 of the last one written. Demolish one of the three: the next costs 20 again (actions.ts:845).
 
@@ -188,7 +188,8 @@ No step. Nothing in the fort changes by itself.
 **Decorations.** (2894, 3769, 3785, 3794, 3797) One slot a room, one in front of every wall between two rooms; looks only. One of a kind leaves its old place; unlimited ones can stand everywhere.
 - Test: the Standing Torch (unlimited) stands three times; a statue put up elsewhere leaves its first room empty.
 - **The slot belongs to the place, not the building:** moving two buildings leaves their decorations where they are. *(Claude's)*
-- **A wall slot exists only while rooms are open on both sides.** Close one: its decoration and the room's go back to the chest. *(Claude's)*
+- **A wall slot exists only while rooms are open on both sides and no stair stands in front of it.** Close a room, or move the stair there: the decoration goes back to the chest. *(Claude's)*
+- **An empty open place has its slot too,** and what is moved from one place to another keeps its side. *(Claude's)*
 
 **Refused means nothing changed.** Test for every command: one unit short of each part of its price.
 

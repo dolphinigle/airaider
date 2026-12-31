@@ -56,6 +56,8 @@ The chain is always the same (435): **chemistry** (never changes much) decides h
 
 **Part `Player`:** `LoveInterest` (a unit or none), `Proposed` (the wedding waits in the queue), `TryForAChild` (off at the start; 4009).
 
+**Part `ChildrenSetting`:** on or off for the whole company, on at the start: the player's setting for pregnancy, same-sex couples included (4272). *(Claude's)* In the state, since it changes what the dice do; the Profile remembers the last choice for the next company.
+
 **Part `BrokeUp`:** unit → the week of their last break-up (24 weeks without a new romance).
 
 **Not kept, but worked out:** chemistry, the spark, the opinion, the family word, how many ties somebody has.
@@ -71,7 +73,8 @@ Between others, none: the player steers it by whom they put together. For the av
 | `ChooseLoveInterest(unit)` | not a merc; the avatar; the avatar is married or has proposed; they have a partner; `MayPair` says no (kin); their orientation does not fit the avatar's gender. The card says which | choose another, or none |
 | `ForgetLoveInterest` | there is none; already proposed | choose again |
 | `Propose` | no Love Interest; not yet friends; already proposed | no |
-| `SetTryForAChild(on or off)` | the avatar is not married to somebody of the other gender | set again |
+| `SetTryForAChild(on or off)` | the avatar is not married | set again |
+| `SetChildren(on or off)` (4272), from Options | | set again |
 | `NameChild(child, given name, family name)` (4033) | not a child of the avatar; not born yet; already home (then Units' `Rename`); empty; over 24 letters together | name again |
 
 *(Claude's)* Only the merc's orientation counts, not the avatar's own, which the player may change freely (3996).
@@ -300,13 +303,20 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 
 - **The weeks count from the week the event before was shown** ([family.md](../family.md) "What the engine must do", 3), so a full queue moves a birth but never puts two steps in one week.
 - **Until the pregnancy is shown nothing of it holds:** no word on a card, no bonus, no child. The row stands only so that no other couple of mercs throws.
-- **Who may:** two mercs, **of any sex** (4257, 4259), married for at least 4 weeks, with no child of theirs in `Children`. The avatar's couple only while `TryForAChild` is on.
+- **Who may:** two mercs, **of any sex** (4257, 4259), married for at least 4 weeks, with no child of theirs in `Children`. The avatar's couple only while `TryForAChild` is on. **Nobody while the setting `SetChildren` is off** (4272). *(Claude's)* Switched off, a row that is not `Shown` yet goes without an event; one that is shown goes on to the birth and the return.
 - **How many:** at most one row of a couple of mercs, and beside it at most one of the avatar's (4013). The row counts from the throw, also while its event waits. Couples are asked in an order thrown by dice.
 - **The chance a week:** opinion ÷ 10, in percent, × 2 for each of the two who is Lustful, × ½ for each who is Chaste; under 0 it is 0.
 
-- **Two of one sex** go through the same stages in the same weeks. Only the first event differs: a magic ritual in the pregnancy's place (4259). `Carrier` is none, so nobody stays off quests. Everything else is the same for them: the limit, the chance, the bonus on chemistry and opinion, the birth, the birthday, the return.
+- **Two of one sex** go through the same stages in the same weeks. Everything is the same for them, the limit, the chance, the bonus on chemistry and opinion, the moods, the return, but for these four:
+  1. **A magic ritual comes in the pregnancy's place** (4259), for two women too (4266). The fact is the same `ExpectingDue`, with no `Carrier`, so nobody stays off quests.
+  2. **Two men always have a son, two women always a daughter** (4270). *(Claude's)* Also when the player shows only the other sex.
+  3. **The child's people is thrown as for everybody, one parent's or the other's** (4279), **but the ritual, the birth and the first birthday are picked by the couple alone:** their two peoples, and two men or two women. The birth goes on with their ritual's story, so each couple has one of each ([Events.md](Events.md) rule 10).
+  4. Those stories and pictures never say or show the child's people: the baby is a wrapped-up bundle. So the event's own line under the story says it: "A son, an elf: Eldan".
+- **Which ritual a couple does is nothing the code knows or throws:** it is in the text of that couple's event. What the 18 rituals are and who does which: [family.md](../family.md) "The rituals of same-sex couples".
 
 > *Test:* Ann and Eva, married 4 weeks, opinion 80: 8% a week. It hits: `ExpectingDue` with no carrier; both may go on quests until the birth, 9 weeks after the ritual was shown.
+> *Test:* 100 children each of two men, two women, a man and a woman (elf and orc): 100 sons, 100 daughters, about half and half; of each about half elves. The two men get the same birth event for an elf as for an orc.
+> *Test:* the setting off for 350 weeks: no pregnancy and no ritual of anybody. Off while one waits in the queue: it never comes. Off 3 weeks after a ritual: the birth comes in week 9.
 > *Example:* opinion 80, she is Lustful: 8% × 2 = **16%** a week. Opinion 30, he is Chaste: 1.5%.
 > *Test:* the switch off: 350 weeks, no pregnancy of the avatar's. Switched off in week 3 of a pregnancy: the birth comes in week 9 all the same.
 > *Test:* saved at the birth, loaded and played on ten times: ten times the same gender, people, name, attributes, inherited skills and traits at the return.
@@ -314,7 +324,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 > *Test:* the avatar's child is named "Pip" at the birth: "Pip" in the story, on the card, in the tree, in the return's story and on the merc.
 > *Test:* a couple of mercs has a child away: no other couple of mercs throws; the avatar's does.
 
-- **The baby is rolled at the birth** (4032): at the end of the week before, just before `BirthDue` is told, since the birth's story is chosen by the child's people. Units' `RollChild` makes the `Ticket` from both parents, who are both here, or there is no birth (4064). **It is a ticket and no unit:** no list, card count or forecast can stumble over it.
+- **The baby is rolled at the birth** (4032): at the end of the week before, just before `BirthDue` is told, since the birth's story is chosen by the child's people (but for two of one sex). Units' `RollChild` makes the `Ticket` from both parents, who are both here, or there is no birth (4064). **It is a ticket and no unit:** no list, card count or forecast can stumble over it.
 - **Named** (4033): Units rolls the name with the ticket. For a child of the avatar the player may change it (`NameChild`), offered at the birth's event with the rolled name filled in; both are kept in the ticket and in `Kin` at once. The story holds the marker `{C}`, and so does what the AI writes about that week, so every line shows the name as it stands.
 - **At the birth** they get their person in `Kin`: name, gender, people, the two parents, no unit yet; and so they are kin to all their kin, full and half, from then on. `MayPair` knows them.
 - **At the return** the merc is made from the ticket, everything on it at 100% (4033), and their person in `Kin` gets the unit: son or daughter of both, also of one who left. Then Units' `Join` as a merc, "born here", 20 years old, level 1. First statuses as for somebody hired, with the bonus of being kin; **no throw for more kin.** They join also without a free bed ([Work.md](Work.md) part 3).

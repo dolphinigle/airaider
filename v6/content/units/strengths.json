@@ -1,0 +1,8 @@
+[
+  {"key": "guaranteed", "chance": 100000},
+  {"key": "likely", "chance": 80000},
+  {"key": "maybe", "chance": 40000},
+  {"key": "near-sure", "chance": 99000},
+  {"key": "probably", "chance": 75000},
+  {"key": "very-likely", "chance": 95000}
+]

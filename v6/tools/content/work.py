@@ -2,7 +2,7 @@
 """Recipes: every way v5 makes a good, with what the paper says it takes. Run it after fort.py, whose upgrades unlock them."""
 import json
 
-from rows import CONTENT, key, share, stop, v5, write_balance, write_rows
+from rows import CONTENT, hundredths, key, share, stop, v5, write_balance, write_rows
 
 RESTS_IN_WINTER = {'vegetables', 'grain', 'fruit'}  # Work.md part 10, "The Farm makes no food in winter" (3736).
 
@@ -27,6 +27,8 @@ def main():
                 numbers[one] = {'takes': [share(way['inputs'][part]) for part in way['recipe']], 'work': share(way['work'])}
     write_rows('work/recipes.json', rows, expect=142, may_be_empty=['from'])
     write_balance('work/recipes', numbers)
+    params = v5()['params']
+    write_rows('work/numbers.json', [{'key': 'work', 'manpower': hundredths(params['prestige']['manpower']['base']), 'mercTakes': hundredths(1), 'thrallTakes': hundredths(params['base']['thrallHousing'])}], expect=1)
 
 
 if __name__ == '__main__':

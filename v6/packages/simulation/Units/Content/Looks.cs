@@ -23,7 +23,12 @@ public sealed record Look(Key<Look> Key, Key<People> People, Gender Gender, Stan
 }
 
 /// <summary>Those whose looks one chooses between.</summary>
-public readonly record struct LookGroup(Key<People> People, Gender Gender, Standing For, Key<Skill>? Skill, Key<Style>? Style);
+public readonly record struct LookGroup(Key<People> People, Gender Gender, Standing For, Key<Skill>? Skill, Key<Style>? Style)
+{
+    /// <summary>Whoever fights is drawn fighting, everybody else at their main skill.</summary>
+    internal static LookGroup Of(Inborn who, Standing madeAs, Key<Skill> main, Key<Style>? style) =>
+        new(who.People, who.Gender, madeAs == Standing.Merc ? Standing.Merc : Standing.Thrall, style is null ? main : null, style);
+}
 
 /// <summary>How well each look of a group suits everybody who can be of it: a digit from 0 to 4 for each look, in their order. For a background that was asked for.</summary>
 public sealed record LookGrades(Key<LookGrades> Key, Seq<Key<Look>> Looks) : IRow<LookGrades>
@@ -41,5 +46,5 @@ public sealed record Heritage(Key<Heritage> Key, Key<People> People, Seq<Key<Nam
 public static class Looks
 {
     /// <summary>The looks somebody can have, by their key.</summary>
-    public static readonly Derived<LookGroup, Seq<Look>> Of = new("the looks of a group", (reading, group) => reading.Defs<Look>().Where(look => look.Group == group).ToSeq());
+    public static readonly Index<LookGroup, Look> Of = new("looks by group", reading => reading.Defs<Look>(), look => look.Group);
 }

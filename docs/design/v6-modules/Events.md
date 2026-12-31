@@ -194,13 +194,15 @@ Every worked example is worked out by hand from the code, the list and its numbe
    | | Chosen by | Stories | `A`, `B` |
    |---|---|---|---|
    | Pregnancy | people of the father × of the mother | 2, by dice (4022) | father, mother |
-| Ritual, in the pregnancy's place for two of one sex (4259, 4264) | the two peoples, in either order | 1 for two men, 1 for two women | as at the wedding |
-   | Birth | peoples of the father × the mother × the child, 153 (4027) | 1; for a girl or a boy by its row. **Two men, two women: a story of their own each, which goes on with their ritual** | father, mother; two of one sex as at the wedding |
+   | **Ritual,** in the pregnancy's place for two of one sex (4259, 4264) | the two peoples, in either order, 45 | 1 for two men, 1 for two women | as at the wedding |
+   | Birth | peoples of the father × the mother × the child, 153 (4027) | 1; for a girl or a boy by its row | father, mother |
+   | **Birth, two of one sex** | the two peoples, in either order, 45; **never the child's people** (4279) | 1 for two men, 1 for two women; it goes on with their ritual | as at the wedding |
    | First birthday | the same three, 153 (4028) | the same | the same |
+   | **First birthday, two of one sex** | the two peoples, 45; never the child's people | 1 for two men, 1 for two women | as at the wedding |
    | Return | people of one parent × of the child: of the two parents, one by dice; if one has left, the other (4025) | the same | that parent |
    | Wedding | the two peoples, in either order | 4, by the sexes, as above | `A` is the one of the event's first people; both of one people: the lower id *(Claude's)* |
 
-   `{C}` is the child's given name: the birth's story says it already, and it exists, since the baby is rolled just before `BirthDue` is told (4032). **At a birth of the avatar's child the opened event has the two name boxes** (Relations' `NameChild`, 4033); `{C}` follows what is typed, in the story and in every line about it. No child is ever cast or stands as a figure. *The stories for two of one sex (about 414) are folder 2's, being written. Until a story is there, the check of content names the hole; the rule never falls back to a story of a man and a woman.* *Test:* an orc man marries an elf woman: event `fw42`, elf and orc; so she is `A`, and the story is the 4th.
+   `{C}` is the child's given name: the birth's story says it already, and it exists, since the baby is rolled just before `BirthDue` is told (4032). **At a birth of the avatar's child the opened event has the two name boxes** (Relations' `NameChild`, 4033); `{C}` follows what is typed, in the story and in every line about it. No child is ever cast or stands as a figure. *The stories for two of one sex (270: 90 rituals, 90 births, 90 first birthdays; 4279) are folder 2's, being written; the return's are there already, since it shows one parent.* **They never say the child's people, so the event's line under the story does** (son or daughter, people, name). *(Claude's)* **The avatar's couple of one sex gets the same ritual and the same birth as two mercs,** with the name boxes, and not one of the 162 births of the avatar's: those know nothing of the ritual. *Until a story is there, the check of content names the hole; the rule never falls back to a story of a man and a woman.* *Test:* an orc man marries an elf woman: event `fw42`, elf and orc; so she is `A`, and the story is the 4th.
 
    Which story of a new tier comes hangs on the country the fort stands in and whether its faction likes us (3322, FT-128).
 

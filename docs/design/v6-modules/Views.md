@@ -44,7 +44,7 @@ For every screen there is one view: a plain value put together from the modules'
 | New company, seven pages: story and difficulty; you, rolled; you, created; companions; home; name and flag; look over | NewGame (`Draft` with its `Flavor`, `PointsLeft`, `MayBegin`), Factions (the lands), Units (the people; the avatar's words can be changed here and later, 3996) | NewGame's: `NewCompany`, `PickScenario`, `PickDifficulty`, `Wish`, `Roll`, `ChooseWay`, `Choose`, `WriteSelf`, `PickHome`, `NameCompany`, `SetFlag`, `Begin` |
 | The opening story | NewGame (scenario, name) | |
 | Menu, Save, Load | the session, Calendar, Stock | none: the session's |
-| Options | NewGame, Units (`PeopleSettings`), Profile | `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`; all else is the Profile's |
+| Options | NewGame, Units (`PeopleSettings`), Relations (`ChildrenSetting`), Profile | `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`, `SetChildren`; all else is the Profile's |
 
 ## The fort
 
@@ -58,7 +58,7 @@ For every screen there is one view: a plain value put together from the modules'
 | Building tree | Fort, Prestige, Stock, Work (what it does) | opens Build with that building |
 | "Smithy built!" | Fort, Work, Units | opens |
 | Decorate | Fort | `PutUp`, `TakeDown`, `Flip`, `MoveStair` |
-| **Jobs layer; Jobs screen** | Work, Units, Fort, Stock, Prestige, Captives, Week (forecast); `If` | `GiveJob`, `TakeOffJob`; `Paint`, `SetAuto`, `Priority`; `BuyTile`, `BuyTiles` |
+| **Jobs layer; Jobs screen** | Work, Units, Fort, Stock, Prestige, Captives, Week (forecast); `If` | `GiveJob`, `TakeOffJob`; `Paint`, `SetAuto`, `Priority`; `BuyTiles` |
 | Toggles layer | Work, Stock, Fort | `Switch`, `SetStep`, `BuyUpgrade` |
 
 ## A building from inside
@@ -67,7 +67,7 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 
 | Screen | Reads besides | Sends besides |
 |---|---|---|
-| Production (tiles) | Work, Stock | `Paint`, `SetAuto`, `MakeUntil`, `AutoMay`, `LowerLimit`; `BuyTile`; workers |
+| Production (tiles) | Work, Stock | `Paint`, `SetAuto`, `MakeUntil`, `AutoMay`, `LowerLimit`; `BuyTiles`; workers |
 | Need buildings, Dormitory with its Rooms | Needs, Stock, Units, Relics | `Tick`, `SetMode`, `Newcomers`; workers |
 | Infirmary | Units, Work, Stock | `GiveJob` and `TakeOffJob` for its beds; workers |
 | Prestige buildings | Prestige, Relics, Items | workers |

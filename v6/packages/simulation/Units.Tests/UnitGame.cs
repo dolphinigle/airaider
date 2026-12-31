@@ -1,0 +1,44 @@
+using Misfits.Calendar;
+using Misfits.Core;
+using Misfits.Fight;
+using Misfits.Testing;
+
+namespace Misfits.Units.Tests;
+
+/// <summary>A game with people in it, and nothing for them to do.</summary>
+internal static class UnitGame
+{
+    public static readonly Line From = Line.Of("test/from");
+    public static readonly Key<Strength> Surely = new("guaranteed");
+    public static readonly Order AMerc = new(Standing.Merc, From), ACaptive = new(Standing.Captive, From);
+
+    private static readonly TestGame First = new(new CalendarModule(), new UnitsModule(), new FightModule());
+
+    public static TestGame New() => First.Again();
+
+    public static Id<Unit>[] Make(this TestGame game, int howMany, Order order)
+    {
+        Id<Unit>[] made = new Id<Unit>[howMany];
+        game.Do(change =>
+        {
+            for (int one = 0; one < howMany; one++) made[one] = change.Make(order);
+        });
+        return made;
+    }
+
+    public static Id<Unit> Joined(this TestGame game, Standing standing)
+    {
+        Id<Unit> unit = game.Make(1, standing == Standing.Merc ? AMerc : ACaptive)[0];
+        game.Do(change => change.Join(unit, standing, standing == Standing.Merc ? Arrival.Hired : Arrival.Captured));
+        return unit;
+    }
+
+    public static void WaitUntil(this TestGame game, int week)
+    {
+        while (game.Now.Week() < week) game.Do(CalendarModule.WeekTurns);
+    }
+
+    public static IEnumerable<Unit> All(this TestGame game, IEnumerable<Id<Unit>> units) => units.Select(unit => game.Now.Unit(unit));
+
+    public static bool IsForFighting(this TestGame game, Key<Skill> skill) => game.Now.Def(skill).Group == SkillGroup.Combat;
+}

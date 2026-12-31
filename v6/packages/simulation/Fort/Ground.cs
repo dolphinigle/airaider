@@ -32,16 +32,22 @@ public static class Ground
         to.Sells<OpenPlace>((reading, open) => WhyNotOpen(reading, open.Where), (reading, open) => PriceOf(reading, open.Where), (_, _) => Line.Of("fort/new-place"), (change, open, _) =>
         {
             change.OpenUp(open.Where);
+            change.ClearLostSpots();
             change.Tell(new PlaceOpened(open.Where));
         });
         to.Command<ClosePlace>((reading, close) => WhyNotClose(reading, close.Where), (change, close) =>
         {
             change.Drop(FortState.Places, close.Where);
+            change.ClearLostSpots();
             change.Tell(new PlaceClosed(close.Where));
         });
         to.Command<MoveStair>(
             (reading, move) => reading.StairFrom(move.From) is null ? Refusal.Because("fort/no-stair") : HasRoomForStair(reading, move.From, move.Along) ? null : Refusal.Because("fort/stair-leaves-its-floors"),
-            (change, move) => change.Put(FortState.Stairs, move.From, new(move.Along)));
+            (change, move) =>
+            {
+                change.Put(FortState.Stairs, move.From, new(move.Along));
+                change.ClearLostSpots();
+            });
         to.Offer<Spot>((_, where) => [new OpenPlace(where), new ClosePlace(where)]);
     }
 

@@ -1,0 +1,108 @@
+using System.Collections.Immutable;
+using Misfits.Core;
+
+namespace Misfits.Units;
+
+public sealed record FullName(string Given, string Family);
+
+/// <summary>Who somebody is, and was. There is one row for everybody the game ever made, until nothing leads to them any more.</summary>
+public sealed record Unit
+{
+    public required Id<Unit> Id { get; init; }
+    public required Standing Standing { get; init; }
+    /// <summary>Merc or Captive: what they were made to be. Their life story and their looks are of that kind.</summary>
+    public required Standing MadeAs { get; init; }
+    /// <summary>The player's own.</summary>
+    public bool IsAvatar { get; init; }
+    public required FullName Name { get; init; }
+    /// <summary>Where the name comes from: made-up relatives get theirs from there too.</summary>
+    public required Key<NameList> NameList { get; init; }
+    /// <summary>Where they come from.</summary>
+    public required Line From { get; init; }
+
+    public required Key<People> People { get; init; }
+    public required Gender Gender { get; init; }
+    /// <summary>As they were thrown, before people, traits and wounds.</summary>
+    public required ImmutableSortedDictionary<Key<AttributeKind>, Amount> Attributes { get; init; }
+    public required Seq<Key<Trait>> Traits { get; init; }
+    /// <summary>What they fight with, or what is made of them; the look shows it. It never changes.</summary>
+    public required Key<Skill> MainSkill { get; init; }
+    /// <summary>Of a second skill for fighting. They never fight with it.</summary>
+    public Key<Style>? OtherStyle { get; init; }
+    public required Key<Background> Background { get; init; }
+    /// <summary>Which of the stories written for people like them is theirs, from 0.</summary>
+    public required int Story { get; init; }
+    /// <summary>One or two; the first leads.</summary>
+    public required Seq<Key<Archetype>> Archetypes { get; init; }
+    /// <summary>How a thrall bears it. Nobody else has one yet.</summary>
+    public Key<Disposition>? Disposition { get; init; }
+    public required Key<Look> Look { get; init; }
+    public required Key<Body> Body { get; init; }
+    /// <summary>In centimetres.</summary>
+    public required int Height { get; init; }
+
+    /// <summary>The week their level last rose.</summary>
+    public int? LevelRoseIn { get; init; }
+
+    /// <summary>The week they came to us, as whatever they were then.</summary>
+    public int? Joined { get; init; }
+    /// <summary>The week they became what they are now. Coming back from retirement leaves it alone.</summary>
+    public int? StandingSince { get; init; }
+    public int? LeftIn { get; init; }
+    public Departure? LeftBy { get; init; }
+    /// <summary>The first week they are here again after retiring.</summary>
+    public int? BackSince { get; init; }
+    /// <summary>Spent retired, all together.</summary>
+    public int WeeksAway { get; init; }
+}
+
+/// <param name="Xp">Towards the next level.</param>
+public sealed record OwnSkill(Star Star, int Level, Amount Xp)
+{
+    public static OwnSkill New(Star star) => new(star, 1, Amount.Zero);
+}
+
+/// <summary>What somebody does in a fight. Everybody has one, dealt when they are made.</summary>
+/// <param name="Class">The skill for fighting it is of, also when they don't have that skill.</param>
+/// <param name="Star">It was dealt at.</param>
+public sealed record Attack(Key<Skill> Class, Star Star, Key<Move> Move, Seq<Key<Mod>> Mods)
+{
+    /// <summary>None: they are no fighter, and make do.</summary>
+    public Key<Style>? Style { get; init; }
+    /// <summary>None: the damage of its class.</summary>
+    public Key<DamageKind>? Element { get; init; }
+    public Key<Passive>? Passive { get; init; }
+
+    public bool IsImprovised => Style is null;
+}
+
+/// <summary>The level somebody's Morale or Terror carries, and the one it will carry after this week. The module that counts them writes it.</summary>
+internal sealed record Carried(int Now, int Next);
+
+/// <summary>Who will be gone at the end of the week, and how.</summary>
+internal sealed record Leaving(Departure By);
+
+/// <summary>Everybody who is here now, by number. Nothing that is done each week walks over those who left.</summary>
+internal sealed record Residents(Seq<Id<Unit>> All);
+
+/// <summary>Every name this game has used, also of those who left and of people who never lived here.</summary>
+/// <param name="Family">The one dealt longest ago stands first.</param>
+internal sealed record UsedNames(Seq<string> Given, Seq<string> Family);
+
+/// <summary>What the player wants of new people.</summary>
+/// <param name="Orientations">Only those that aren't as common as the game has them.</param>
+/// <param name="Shown">Who may be in the game's pictures, and whom a child can be.</param>
+public sealed record PeopleSettings(ImmutableSortedDictionary<Key<Trait>, Key<Commonness>> Orientations, Seq<Gender> Shown);
+
+internal static class UnitState
+{
+    public static readonly TablePen<Id<Unit>, Unit> Units = new("units", 1);
+    public static readonly TablePen<Id<Unit>, ImmutableSortedDictionary<Key<Skill>, OwnSkill>> Skills = new("unit-skills", 1);
+    public static readonly TablePen<Id<Unit>, Attack> Attacks = new("unit-attacks", 1);
+    public static readonly TablePen<Id<Injury>, Injury> Injuries = new("injuries", 1);
+    public static readonly TablePen<Id<Unit>, Carried> Carried = new("carried", 1);
+    public static readonly TablePen<Id<Unit>, Leaving> Leaving = new("leaving", 1);
+    public static readonly Pen<Residents> Residents = new("residents", 1, new(Seq<Id<Unit>>.Empty));
+    public static readonly Pen<UsedNames> Names = new("used-names", 1, new([], []));
+    public static readonly Pen<PeopleSettings> Settings = new("people-settings", 1, new(ImmutableSortedDictionary<Key<Trait>, Key<Commonness>>.Empty, [Gender.Man, Gender.Woman]));
+}

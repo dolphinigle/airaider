@@ -1,13 +1,92 @@
+using System.Collections.Immutable;
+using Misfits.Calendar;
+using Misfits.Core;
+
 namespace Misfits.Units;
 
 /// <summary>What somebody is to the company. A merc, a captive and a thrall are here; the others are kept because something still leads to them.</summary>
 public enum Standing
 {
-    /// <summary>Made already, and still to come: a find that waits unopened, a child growing up elsewhere.</summary>
+    /// <summary>Made already, and still to come: a find that waits unopened.</summary>
     Unmet,
     Merc,
     Captive,
     Thrall,
     Retired,
     Gone,
+}
+
+/// <summary>How somebody came to be here.</summary>
+public enum Arrival { Start, Hired, Captured, BornHere, Retirement }
+
+/// <summary>How somebody ceased to be here.</summary>
+public enum Departure { Dismissed, LetGo, Retired, Sold, HandedOver, Escaped, Hungry, Thirsty, TurnedAway, TiredOfWaiting, ContactCut }
+
+/// <summary>A bonus for one unit alone.</summary>
+public sealed record OneUnit(Id<Unit> Unit) : Whom;
+
+/// <summary>Somebody in a text, by whatever they are called when it is read. It holds also when they have left.</summary>
+public sealed record Somebody(Id<Unit> Unit) : Said;
+
+public readonly record struct AttributeOf(Id<Unit> Unit, Key<AttributeKind> Attribute);
+
+/// <summary>Who there is. A list, a count or a condition means those who are here; whoever wants the others asks for them by name.</summary>
+public static class Residence
+{
+    private static readonly Derived<Standing, Seq<Id<Unit>>> WithStanding = new("who is here as", (reading, standing) =>
+        reading.Here().Where(unit => reading.Unit(unit).Standing == standing).ToSeq());
+
+    /// <summary>Anybody the game still knows, here or not.</summary>
+    public static Unit Unit(this Reading reading, Id<Unit> unit) => reading.Row(UnitState.Units.Table, unit) ?? throw new InvalidOperationException($"There is no {unit}.");
+
+    /// <summary>Everybody who is here, by number: mercs, captives and thralls.</summary>
+    public static Seq<Id<Unit>> Here(this Reading reading) => reading.Of(UnitState.Residents.Part).All;
+
+    public static Seq<Id<Unit>> Mercs(this Reading reading) => reading.Get(WithStanding, Standing.Merc);
+
+    public static Seq<Id<Unit>> Captives(this Reading reading) => reading.Get(WithStanding, Standing.Captive);
+
+    public static Seq<Id<Unit>> Thralls(this Reading reading) => reading.Get(WithStanding, Standing.Thrall);
+
+    public static bool IsHere(this Reading reading, Id<Unit> unit) => IsHere(reading.Unit(unit).Standing);
+
+    internal static bool IsHere(Standing standing) => standing is Standing.Merc or Standing.Captive or Standing.Thrall;
+
+    /// <summary>How they will leave at the end of the week, if they do.</summary>
+    public static Departure? LeavesBy(this Reading reading, Id<Unit> unit) => reading.Row(UnitState.Leaving.Table, unit)?.By;
+
+    /// <summary>Only the time they were here counts: not what they spent retired, and nothing after they left.</summary>
+    public static int WeeksWithUs(this Reading reading, Id<Unit> unit) => reading.Unit(unit) is { Joined: { } joined } who ? (who.LeftIn ?? reading.Week()) - joined - who.WeeksAway : 0;
+
+    public static bool IsNew(this Reading reading, Id<Unit> unit) => reading.WeeksWithUs(unit) < reading.The<UnitNumbers>().NewForWeeks;
+}
+
+/// <summary>What somebody is like and what they can do.</summary>
+public static class Nature
+{
+    public static ImmutableSortedDictionary<Key<Skill>, OwnSkill> SkillsOf(this Reading reading, Id<Unit> unit) => reading.Row(UnitState.Skills.Table, unit) ?? throw new InvalidOperationException($"{unit} has no skills.");
+
+    public static Attack AttackOf(this Reading reading, Id<Unit> unit) => reading.Row(UnitState.Attacks.Table, unit) ?? throw new InvalidOperationException($"{unit} has no attack.");
+
+    /// <summary>With what people and traits do to it, before wounds and relics.</summary>
+    public static Sum<Amount> BornAttribute(this Reading reading, Id<Unit> unit, Key<AttributeKind> attribute) =>
+        reading.Raise(UnitsModule.BornAttribute, new(unit, attribute), reading.Unit(unit).Attributes[attribute]);
+
+    /// <summary>How they bear being a captive or thrall, or would.</summary>
+    public static Key<Disposition> DispositionOf(this Reading reading, Id<Unit> unit) => reading.Unit(unit) is var who && who.Disposition is { } own ? own : reading.Def(who.Archetypes[0]).Disposition;
+
+    /// <summary>What every bonus of their people, traits, background and attack says. It is theirs wherever they are.</summary>
+    internal static IEnumerable<Bonus> Brings(Reading reading, Stat stat, OneUnit one)
+    {
+        Unit who = reading.Unit(one.Unit);
+        return
+        [
+            .. Of(reading.Def(who.People).Bonuses, reading.NameOf(who.People)),
+            .. who.Traits.SelectMany(trait => Of(reading.Def(trait).Bonuses, reading.NameOf(trait))),
+            .. Of(reading.Def(who.Background).Bonuses, reading.NameOf(who.Background)),
+            .. reading.AttackOf(one.Unit).Passive is { } passive ? Of(reading.Def(passive).Bonuses, reading.NameOf(passive)) : [],
+        ];
+
+        IEnumerable<Bonus> Of(Seq<BonusRow> rows, Line why) => reading.Give(stat, rows, why, one, Cast.Nobody, Share.All);
+    }
 }

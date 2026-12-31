@@ -100,7 +100,7 @@ No `Stat`. Two things are handed in instead:
 |---|---|
 | `Count` on the Fortune icon | rows in `Unopened`; on "Who stays": rows in `Waiting` |
 | `Sorted` | best first: star, then kind, then oldest *(Claude's, from concept-art.md)* |
-| `LeanChance` | by strength, rule 12 |
+| `LeanChance` | by strength: Units' `Strength` |
 | `RowChances(table, level, difficulty, leans)` | for the War Room's page: the chance of each kind, rule 5 |
 
 ## 8. In the week
@@ -120,7 +120,7 @@ No `Stat`. Two things are handed in instead:
 | Loot rows, 20 | id, weight, price, condition, what it holds at each rarity, may be stretched | `P.loot.rows`, `ticketWeights`; factions' own in `P.factions.lootRows` |
 | Difficulties | chance of each word, chance of gold, how good a unit | `P.loot.odds`, `goldChance`, `unitTicket.rolls` |
 | Leans of a dealt unit | star, how many, how strong, how starred | `P.tickets.unitBudget` |
-| Strengths of a lean, 6 | word, chance (100, 99, 95, 80, 75, 40%) | `P.tickets.strength` |
+| Strengths of a lean, 6 | are Units' content, since `Make` throws them: `units/strengths` | |
 
 A piece of loot is one of: gold; goods (which, how much); an inventory item (books of Skill XP and healing potions are rows of their own; battle items are never loot, D-0993); a covered recruit, captive, relic or chest; a Mythic piece. Each is an **effect** with its size (`Gain`, `GiveItem`, `AddCovered`; Factions adds a row of favour with `Gain`), so chests, events and gifts share them.
 

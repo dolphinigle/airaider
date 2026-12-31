@@ -20,9 +20,9 @@ def born(shifts):
 def attributes():
     # Whoever has no fighting skill fights by the attribute of the best one they have (Units.md part 10, "The main skill").
     fights_as = {'STR': 'melee', 'CON': 'melee', 'DEX': 'ranged', 'INT': 'magic', 'CHA': 'spirit'}
-    each_point = {'CON': {'hpEach': share(PARAMS['fight']['attrHp'])},
+    each_point = {'CON': {'each': [{'stat': 'Hp', 'share': share(PARAMS['fight']['attrHp'])}]},
                   'INT': {'otherSkillsEach': share(PARAMS['roster']['intSkill'])},
-                  'CHA': {'questGoldEach': share(PARAMS['roster']['attrEffect'])}}
+                  'CHA': {'each': [{'stat': 'QuestGold', 'share': share(PARAMS['roster']['attrEffect'])}]}}
     write_rows('units/attributes.json', [
         {'key': ATTRIBUTES[one], 'order': order, 'fightsAs': fights_as[one], **each_point.get(one, {})}
         for order, one in enumerate(WORDS['ATTRS'], 1)], expect=5)
@@ -33,7 +33,8 @@ def skills():
     def group(name):
         return 'combat' if name in WORDS['BATTLE_SKILLS'] else 'common' if name in WORDS['COMMON_SKILLS'] else 'special'
     write_rows('units/skills.json', [
-        {'key': key(name), 'group': group(name), 'attribute': ATTRIBUTES[WORDS['SKILL_ATTR'][name]], 'leastStar': WORDS['SKILL_MIN_STAR'].get(name)}
+        {'key': key(name), 'group': group(name), 'attribute': ATTRIBUTES[WORDS['SKILL_ATTR'][name]], 'leastStar': WORDS['SKILL_MIN_STAR'].get(name),
+         'element': {'Magic': 'always', 'Melee': 'sometimes', 'Ranged': 'sometimes'}.get(name)}
         for name in WORDS['ALL_SKILLS']], expect=21)
     write_words('units/skills.json', {key(name): {'name': name} for name in WORDS['ALL_SKILLS']})
 
@@ -101,7 +102,8 @@ def traits():
     pairs('height', [WORDS['SIZE_TRAITS']])
     pairs('personality', WORDS['PERSONALITY_PAIRS'])
     for name in WORDS['MARKS']:
-        add(name, 'mark')
+        # Nobody is born with a scar (Units.md part 10, "A child of two mercs").
+        add(name, 'mark', isNotInherited=name == 'Scarred' or None)
     for name in WORDS['MOODS']:
         add(name, 'mood')
     for name, weight in PARAMS['relations']['orientation'].items():

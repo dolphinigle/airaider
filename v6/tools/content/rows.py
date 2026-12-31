@@ -42,6 +42,11 @@ def share(number):
     return round(number * 100_000)
 
 
+def star(number):
+    """3 or 3.5, never 3.0."""
+    return int(number) if float(number).is_integer() else float(number)
+
+
 def without_empty(row, may_be_empty=()):
     """A field that says nothing isn't written: the type knows what it then is. But for those it must have. Nought says something."""
     return {field: value for field, value in row.items() if field in may_be_empty or not (value is None or value is False or value in ([], {}))}
