@@ -189,7 +189,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Captives | `Recovered`, `SentToPens` | Records |
 | Captives | `CaptiveTrainedSome` | the screens only |
 | Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildBorn`, `ChildLost`, `CloseTo` | Records |
-| Relations | `WeddingDue`, `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
+| Relations | `WeddingDue`, `ExpectingDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
 | Finds | `Opened`, `ChestOpened`, `RareFound`, `UnitHired`, `UnitCaptured` | Records |
 | Finds | `FindCame`, `FirstFind`, `UnitTurnedAway`, `LootGiven` | the screens only |
 | Finds | `UnitTiredOfWaiting` | Records |
