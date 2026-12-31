@@ -10,6 +10,7 @@ internal readonly record struct Opened(Copy Copy, Texture2D? Texture, long Bytes
 /// <summary>Reads and opens pictures beside the game. It always takes what is wanted most now, so nothing has to be called back.</summary>
 internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
 {
+    private static readonly TimeSpan LongestClose = TimeSpan.FromSeconds(3);
     private readonly Lock _lock = new();
     private readonly HashSet<Copy> _busy = [];
     private readonly ConcurrentQueue<Opened> _done = new();
@@ -25,6 +26,17 @@ internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
             _wanted = new Queue<Copy>(wanted);
             Start();
         }
+    }
+
+    /// <summary>
+    /// Nothing more is opened. It waits for the few that are under way: a picture that comes while Godot itself closes ends the game with a crash.
+    /// </summary>
+    public void Close()
+    {
+        Want([]);
+        SpinWait.SpinUntil(() => { lock (_lock) return _working == 0; }, LongestClose);
+        while (_done.TryDequeue(out var late))
+            late.Texture?.Dispose();
     }
 
     public bool TryTake(out Opened opened)

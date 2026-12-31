@@ -61,7 +61,7 @@ public sealed partial class PictureLoader(IMediaSource files, PictureLimits limi
 
     public override void _ExitTree()
     {
-        _opener.Want([]);
+        _opener.Close();
         _shelf.Fit(0, new HashSet<Copy>());
     }
 
