@@ -22,7 +22,7 @@ internal static class SkillDeal
 
         SortedDictionary<Key<Skill>, Star> has = [];
         foreach (Skill skill in all.Where(skill => skill.Group == SkillGroup.Common)) has[skill.Key] = Star.Lowest;
-        foreach ((Skill skill, Star atLeast) in sure) has[skill.Key] = Stars(numbers, dice, atLeast > skill.LeastStar ? atLeast : skill.LeastStar);
+        foreach ((Skill skill, Star atLeast) in sure) has[skill.Key] = StarsOf(reading, dice, skill, atLeast);
         Deal(dice.Shuffle(all.Where(skill => IsForFighting(skill) && IsOpen(skill))).Take(forFighting - sureForFighting));
         Seq<Star> stars = Thrown(others - sureOthers);
         HandOut(dice, Fitting(dice.Shuffle(all.Where(skill => !IsForFighting(skill) && IsOpen(skill))), stars), stars, has);
@@ -32,6 +32,9 @@ internal static class SkillDeal
         Seq<Star> Thrown(int howMany) => Enumerable.Range(0, howMany).Select(_ => Stars(numbers, dice, Star.Lowest)).ToSeq();
         void Deal(IEnumerable<Skill> skills) => HandOut(dice, skills.ToSeq(), Thrown(skills.Count()), has);
     }
+
+    /// <summary>How many a skill gets: as thrown, from so many up and never fewer than anybody has in it.</summary>
+    public static Star StarsOf(Reading reading, Dice dice, Skill skill, Star atLeast) => Stars(reading.The<UnitNumbers>(), dice, atLeast > skill.LeastStar ? atLeast : skill.LeastStar);
 
     private static bool IsForFighting(Skill skill) => skill.Group == SkillGroup.Combat;
 

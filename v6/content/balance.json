@@ -756,6 +756,8 @@
   "stock/goods/wood": {"worth": 19000},
   "stock/goods/woodenware": {"worth": 19000},
   "stock/goods/wool": {"worth": 19000},
+  "units/growth/units": {"xpToRise": [6, 9, 11, 14, 18, 24, 29, 36, 45, 53, 53, 60, 71, 84, 103, 128, 156, 181, 201], "weeksToRise": [100, 200, 400, 1607, 1607, 1607, 1507, 1507, 1507, 1507, 1507, 2110, 2110, 2110, 2110, 2110, 2591, 2591, 2591, 5182]},
+  "units/wounds/units": {"fees": [[1, 2000], [1.5, 3800], [2, 7400], [2.5, 14500], [3, 28000], [3.5, 54300], [4, 105100], [4.5, 203500], [5, 393900]]},
   "work/recipes/alchemy-lab/acid/flowers": {"takes": [11640, 30850], "work": 10960},
   "work/recipes/alchemy-lab/acid/mushrooms": {"takes": [30270, 30850], "work": 7410},
   "work/recipes/alchemy-lab/bombs": {"takes": [37410, 21380, 12830], "work": 5410},

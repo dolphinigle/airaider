@@ -13,6 +13,9 @@ internal static class Attacks
         return Deal(reading, dice, fightsAs, who.Skills[main], isFighter ? StyleOf(reading, dice, fightsAs.Key, who.People, background) : null);
     }
 
+    /// <summary>One more of the same class and style.</summary>
+    public static Attack Another(Reading reading, Dice dice, Attack was, Star star) => Deal(reading, dice, reading.Def(was.Class), star, was.Style is { } style ? reading.Def(style) : null);
+
     /// <summary>The style of a second skill for fighting: seen on them, never fought with.</summary>
     public static Key<Style>? OtherStyle(Reading reading, Dice dice, Inborn who, Key<Skill> main, Key<Background> background) =>
         who.Skills.Keys.Where(skill => skill != main && reading.Def(skill).Group == SkillGroup.Combat).Select(skill => (Key<Style>?)StyleOf(reading, dice, skill, who.People, background).Key).FirstOrDefault();
@@ -45,7 +48,7 @@ internal static class Attacks
     }
 
     /// <summary>One their background taught them, if their people can fight that way; else any.</summary>
-    private static Style StyleOf(Reading reading, Dice dice, Key<Skill> fightsAs, Key<People> people, Key<Background> background)
+    public static Style StyleOf(Reading reading, Dice dice, Key<Skill> fightsAs, Key<People> people, Key<Background> background)
     {
         Style[] can = [.. reading.Defs<Style>().Where(style => style.Class == fightsAs && style.Fits(people))];
         Style[] taught = [.. can.Where(style => reading.Def(background).Styles.Contains(style.Key))];

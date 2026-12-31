@@ -20,9 +20,9 @@ def born(shifts):
 def attributes():
     # Whoever has no fighting skill fights by the attribute of the best one they have (Units.md part 10, "The main skill").
     fights_as = {'STR': 'melee', 'CON': 'melee', 'DEX': 'ranged', 'INT': 'magic', 'CHA': 'spirit'}
-    each_point = {'CON': {'hpEach': share(PARAMS['fight']['attrHp'])},
+    each_point = {'CON': {'each': [{'stat': 'Hp', 'share': share(PARAMS['fight']['attrHp'])}]},
                   'INT': {'otherSkillsEach': share(PARAMS['roster']['intSkill'])},
-                  'CHA': {'questGoldEach': share(PARAMS['roster']['attrEffect'])}}
+                  'CHA': {'each': [{'stat': 'QuestGold', 'share': share(PARAMS['roster']['attrEffect'])}]}}
     write_rows('units/attributes.json', [
         {'key': ATTRIBUTES[one], 'order': order, 'fightsAs': fights_as[one], **each_point.get(one, {})}
         for order, one in enumerate(WORDS['ATTRS'], 1)], expect=5)

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """How new people turn out: the odds of v5's settled lists, with what Units.md part 10 changed of them."""
-from rows import key, share, stop, v5, write_rows, write_words
+from rows import key, share, star, stop, v5, write_rows, write_words
 
 V5 = v5()
 ROSTER, TICKETS, FIGHT = V5['params']['roster'], V5['params']['tickets'], V5['params']['fight']
@@ -29,7 +29,7 @@ def stars():
     odds = [5 ** (steps - 1 - step) * 2 ** step for step in range(steps)]
     if TICKETS['curveQ'] != 0.4:
         stop('the stars are no longer 0.4 times as likely each')
-    return [[(3 + step) / 2 if step % 2 == 0 else (3 + step) // 2, weight] for step, weight in enumerate(odds)]
+    return [[star((3 + step) / 2), weight] for step, weight in enumerate(odds)]
 
 
 def numbers():
@@ -49,7 +49,7 @@ def numbers():
             {'groups': ['mood'], 'howMany': whole([[0, 1 - ROSTER['moodChance']], [1, ROSTER['moodChance']]])},
         ],
         'stronger': share(ROSTER['veryLooksChance']), 'short': 'short', 'tall': 'tall',
-        'mods': [[float(star) if '.' in star else int(star), [one for one in each(odds) if one[1]]] for star, odds in sorted(FIGHT['modOdds'].items(), key=lambda one: float(one[0]))],
+        'mods': [[star(stars), [one for one in each(odds) if one[1]]] for stars, odds in sorted(FIGHT['modOdds'].items(), key=lambda one: float(one[0]))],
         'stories': STORIES, 'newForWeeks': NEW_FOR_WEEKS,
     }], expect=1)
 

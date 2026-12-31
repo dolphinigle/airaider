@@ -27,4 +27,8 @@
     <UseArtifactsOutput>true</UseArtifactsOutput>
     <ArtifactsPath>$(MSBuildThisFileDirectory).build</ArtifactsPath>
   </PropertyGroup>
+  <!-- The tests of a project see its insides, so they can begin in the middle of things. -->
+  <ItemGroup>
+    <InternalsVisibleTo Include="Misfits.$(MSBuildProjectName).Tests" />
+  </ItemGroup>
 </Project>

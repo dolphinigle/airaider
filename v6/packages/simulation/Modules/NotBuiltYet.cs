@@ -1,6 +1,5 @@
 using Misfits.Core;
 using Misfits.Fort;
-using Misfits.Units;
 
 namespace Misfits.Modules;
 
@@ -12,12 +11,10 @@ internal sealed class NotBuiltYet : Module
 {
     private static readonly string[] Numbers =
         ["Wage", "TraitMood", "QuestGold", "Damage", "Cooldown", "Crit", "Effectiveness", "BattleItemUpkeep", "RelicStrength", "BoardCards", "EscapeGap",
-         "Hp", "Morale", "Dread", "Takes", "LeadsSquad", "ImprovisedDamage"];
+         "Morale", "Dread", "Takes", "LeadsSquad", "ImprovisedDamage"];
 
     public override void Add(Registry to)
     {
-        Number("Attribute", Aspect<string>.By(Whichever<AttributeKind>));
-        Number("SkillLevel", Aspect<string>.By(Whichever<Skill>));
         Number("UnitWork", Aspect<string>.By(Whichever<BuildingKind>));
         foreach (string name in Numbers) Number(name);
 

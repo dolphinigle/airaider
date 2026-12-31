@@ -86,6 +86,10 @@ public static class ComingAndGoing
         Unit who = change.Now.Unit(unit);
         Put(change, who with { Standing = where, LeftIn = who.LeftIn ?? change.Now.Week(), LeftBy = by });
         change.Drop(UnitState.Leaving, unit);
+        if (where == Standing.Retired) return;
+        // Nobody asks after the wounds of those who are gone.
+        change.Drop(UnitState.Carried, unit);
+        foreach (Injury wound in change.Now.WoundsOf(unit)) change.Drop(UnitState.Injuries, wound.Id);
     }
 
     private static void Put(Change change, Unit who)

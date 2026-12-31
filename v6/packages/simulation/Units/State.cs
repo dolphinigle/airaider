@@ -41,6 +41,9 @@ public sealed record Unit
     /// <summary>In centimetres.</summary>
     public required int Height { get; init; }
 
+    /// <summary>The week their level last rose.</summary>
+    public int? LevelRoseIn { get; init; }
+
     /// <summary>The week they came to us, as whatever they were then.</summary>
     public int? Joined { get; init; }
     /// <summary>The week they became what they are now. Coming back from retirement leaves it alone.</summary>
@@ -73,6 +76,9 @@ public sealed record Attack(Key<Skill> Class, Star Star, Key<Move> Move, Seq<Key
     public bool IsImprovised => Style is null;
 }
 
+/// <summary>The level somebody's Morale or Terror carries, and the one it will carry after this week. The module that counts them writes it.</summary>
+internal sealed record Carried(int Now, int Next);
+
 /// <summary>Who will be gone at the end of the week, and how.</summary>
 internal sealed record Leaving(Departure By);
 
@@ -93,6 +99,8 @@ internal static class UnitState
     public static readonly TablePen<Id<Unit>, Unit> Units = new("units", 1);
     public static readonly TablePen<Id<Unit>, ImmutableSortedDictionary<Key<Skill>, OwnSkill>> Skills = new("unit-skills", 1);
     public static readonly TablePen<Id<Unit>, Attack> Attacks = new("unit-attacks", 1);
+    public static readonly TablePen<Id<Injury>, Injury> Injuries = new("injuries", 1);
+    public static readonly TablePen<Id<Unit>, Carried> Carried = new("carried", 1);
     public static readonly TablePen<Id<Unit>, Leaving> Leaving = new("leaving", 1);
     public static readonly Pen<Residents> Residents = new("residents", 1, new(Seq<Id<Unit>>.Empty));
     public static readonly Pen<UsedNames> Names = new("used-names", 1, new([], []));

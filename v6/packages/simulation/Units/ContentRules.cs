@@ -8,6 +8,10 @@ internal static class ContentRules
     public static void Add(Registry to)
     {
         to.Check<UnitNumbers>(OfNumbers);
+        to.Check<GrowthNumbers>(OfGrowth);
+        to.Check<WoundNumbers>((_, numbers) => Star.All.SequenceEqual(numbers.Fees.Keys) ? [] : ["\"fees\" needs one for each star."]);
+        to.Check<AttributeKind>((_, attribute) => attribute.Each.Any(row => row.Stat == UnitsModule.Attribute.Name || row.Stat == UnitsModule.BornAttribute.Name) ? ["no attribute raises an attribute."] : OnlyTheirs(attribute.Each));
+        to.Check<Passive>((_, passive) => OnlyTheirs(passive.Bonuses));
         to.Check<Commonness>((reading, one) => reading.Defs<Commonness>().Count(other => other.IsDefault) != 1 || one.Weight <= 0 ? ["one of them is the default, and each counts for something."] : []);
         to.Check<People>((_, people) => OnlyTheirs(people.Bonuses));
         to.Check<Trait>((_, trait) => OnlyTheirs(trait.Bonuses));
@@ -30,6 +34,12 @@ internal static class ContentRules
         foreach (TraitGroup group in numbers.Traits.SelectMany(odds => odds.Groups).GroupBy(group => group).Where(group => group.Count() > 1).Select(group => group.Key)) yield return $"{group} is thrown twice.";
         foreach (Key<Trait> height in new[] { numbers.Short, numbers.Tall })
             if (reading.Def(height).Group != TraitGroup.Height) yield return $"{height} is no height.";
+    }
+
+    private static IEnumerable<string> OfGrowth(Reading reading, GrowthNumbers numbers)
+    {
+        if (numbers.XpToRise.Any(xp => xp <= 0) || numbers.WeeksToRise.Any(weeks => weeks <= Amount.Zero) || numbers.PastStars.Any(share => share <= Share.None)) yield return "every level needs XP and weeks, and some XP is always left.";
+        if (numbers.WeeksToRise.Count != numbers.XpToRise.Count + 1) yield return "\"weeksToRise\" goes one level further than \"xpToRise\".";
     }
 
     private static IEnumerable<string> OfArchetype(Reading reading, Archetype archetype) =>

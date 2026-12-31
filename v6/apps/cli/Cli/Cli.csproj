@@ -3,9 +3,6 @@
     <OutputType>Exe</OutputType>
   </PropertyGroup>
   <ItemGroup>
-    <InternalsVisibleTo Include="Misfits.Cli.Tests" />
-  </ItemGroup>
-  <ItemGroup>
     <ProjectReference Include="../../../packages/simulation/Core/Core.csproj" />
     <ProjectReference Include="../../../packages/simulation/Modules/Modules.csproj" />
     <ProjectReference Include="../../../packages/content/Content/Content.csproj" />

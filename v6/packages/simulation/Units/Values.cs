@@ -75,7 +75,7 @@ public static class Nature
     /// <summary>How they bear being a captive or thrall, or would.</summary>
     public static Key<Disposition> DispositionOf(this Reading reading, Id<Unit> unit) => reading.Unit(unit) is var who && who.Disposition is { } own ? own : reading.Def(who.Archetypes[0]).Disposition;
 
-    /// <summary>What every bonus of their people, traits and background says. It is theirs wherever they are.</summary>
+    /// <summary>What every bonus of their people, traits, background and attack says. It is theirs wherever they are.</summary>
     internal static IEnumerable<Bonus> Brings(Reading reading, Stat stat, OneUnit one)
     {
         Unit who = reading.Unit(one.Unit);
@@ -84,6 +84,7 @@ public static class Nature
             .. Of(reading.Def(who.People).Bonuses, reading.NameOf(who.People)),
             .. who.Traits.SelectMany(trait => Of(reading.Def(trait).Bonuses, reading.NameOf(trait))),
             .. Of(reading.Def(who.Background).Bonuses, reading.NameOf(who.Background)),
+            .. reading.AttackOf(one.Unit).Passive is { } passive ? Of(reading.Def(passive).Bonuses, reading.NameOf(passive)) : [],
         ];
 
         IEnumerable<Bonus> Of(Seq<BonusRow> rows, Line why) => reading.Give(stat, rows, why, one, Cast.Nobody, Share.All);

@@ -8,10 +8,10 @@ namespace Misfits.Units;
 [Words("name")]
 public sealed record AttributeKind(Key<AttributeKind> Key, int Order, Key<Skill> FightsAs) : IRow<AttributeKind>
 {
-    public Share HpEach { get; init; }
+    /// <summary>What each point above ten gives whoever has it, and each below takes.</summary>
+    public Seq<BonusRow> Each { get; init; } = [];
     /// <summary>To the level of every skill that isn't for fighting, beside what the skill's own attribute gives.</summary>
     public Share OtherSkillsEach { get; init; }
-    public Share QuestGoldEach { get; init; }
 }
 
 /// <summary>For fighting; had by everybody; or had only with stars.</summary>
