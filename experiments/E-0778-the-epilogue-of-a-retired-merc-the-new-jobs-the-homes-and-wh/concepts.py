@@ -13,6 +13,7 @@ SAMPLES = [('klutz', 'm', 'trick archer', 'He falls over in every show, and the 
  ('workaholic', 'w', 'court wizard', 'She does the work of three court wizards, and the king has to order her to go to bed.'),
  ('ojou-sama', 'w', 'noodle cook', 'A haughty lady who finds out that cooking for people is rewarding, and would never admit it.'),
  ('gentle giant', 'm', 'shepherd', 'A huge man with sheep that sleep against his back, happy that something small is not afraid of him.')]
+KID = re.compile(r"\b(child(ren|hood)?|kids?|orphans?|cradles?|bab(y|ies)|boys?|girls?|sons?|daughters?|toddlers?|teen\w*|cubs?|puppies|kittens?|foals?|lambs?|calf|calves|chicks|mothers?)\b", re.I)
 def file(a): return a.replace(' ', '_').replace('/', '~')
 def lives(a):
     return [(g, s, b, i + 1, x) for g in ENT[a][0] for s, b in CELL for i, x in enumerate(json.load(open(f'{H}/lives/{s}-{b}.json'))[a][g])]
@@ -35,9 +36,11 @@ This is their whole entry in the game's core document. Read it closely; everythi
 - **It is particular to this person and to this job.** With another kind of person or another job the sentence would no longer be true.
 - **It is about something that belongs to the job:** the people who come, the thing they make, the hours, the place. The reader sees one small real picture.
 - **They have several sides.** The entry names more than one thing about them: what they want, what they fear, how they treat people, what they are soft about. Go through all of them over the lives, so that the {len(L)} concepts show a whole person and not one joke told again and again.
+- **Their faults are part of them.** Some of these lives are right because of what is difficult about this person, and it stays difficult: they did not all turn kind.
 - **They were a mercenary for years.** In some lives it shows in how they do the new job; in most it need not be said.
 - **"low" is somebody good enough to live from the skill,** in a small place with ordinary work. **"high" is one of the best in the world** at it, with a famous name or a high post.
-- **Plain words, 12 to 25 of them,** as one would tell a friend. The world is a medieval fantasy one, and all people in it are grown-ups.
+- **Plain words, 12 to 25 of them,** as one would tell a friend. The world is a medieval fantasy one.
+- **Everybody in the concepts is a grown-up:** the pupils, helpers, customers and neighbours are grown men and women, the animals are full-grown, and what this person remembers is from their grown years.
 
 # The lives
 
@@ -78,7 +81,8 @@ def run(a):
     T = {}
     for l in out: q = l.split(' | '); T.setdefault((q[0], q[1], q[2]), []).append(q[4].split(' @ ')[0])
     E += [(k, 'twice') for k, v in T.items() if len(set(v)) < len(v)]; n = sorted(len(l.split(' | ')[5].split()) for l in out)
-    open(f'{OUT}/{file(a)}.txt', 'w').write('\n'.join(out) + '\n'); print(a, len(out), 'of', len(L), note, '| words', n[0], n[len(n) // 2], n[-1], '| wrong', E[:5], '| changed', len(ch), ch[:12], flush=True)
+    kid = [l for l in out if KID.search(l.split(' | ')[5])]
+    open(f'{OUT}/{file(a)}.txt', 'w').write('\n'.join(out) + '\n'); print(a, len(out), 'of', len(L), note, '| words', n[0], n[len(n) // 2], n[-1], '| wrong', E[:5], '| changed', len(ch), ch[:12], '| young', len(kid), [l.split(' | ')[5][:90] for l in kid[:6]], flush=True)
 if __name__ == '__main__':
     W = list(ENT) if sys.argv[1] == 'all' else sys.argv[1].split(','); at = int(sys.argv[sys.argv.index('--at') + 1]) if '--at' in sys.argv else 4
     def safe(a):
