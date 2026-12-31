@@ -715,5 +715,26 @@
    ],
    "slot": "random"
   }
- ]
+ ],
+ "recover_cards": {
+  "e0978": {
+   "general": "A merc who is new here does something that the whole company talks about, and everybody is in a good mood.",
+   "cards": {
+    "3": {
+     "title": "He Took Her for the Cook",
+     "text": "{A} is so new that he took our captain for the cook, and told her that the soup needed salt. She laughed until she had to sit down. The mercs have told the story all week, and now everybody knows his name.",
+     "sprites": {
+      "A": "surprised"
+     }
+    },
+    "4": {
+     "title": "She Knew All Our Names",
+     "text": "{A} is new here, and the mercs bet that she did not know their names yet. She walked from table to table at supper and got every one right. The men cheered, and the whole hall was in a good mood until late.",
+     "sprites": {
+      "A": "celebrate"
+     }
+    }
+   }
+  }
+ }
 }

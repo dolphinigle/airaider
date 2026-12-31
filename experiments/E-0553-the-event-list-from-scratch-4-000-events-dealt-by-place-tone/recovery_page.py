@@ -10,7 +10,7 @@ def pic(i, alt):
     if not os.path.exists(P + i + '.webp'): return '<p class="none">Not drawn yet</p>'
     m = Image.open(P + i + '.webp').convert('RGB'); m.thumbnail((1200, 800)); m.save(O + f'pics/{i}.webp', quality=82); return f'<button class="pic" aria-label="Enlarge the picture"><img src="pics/{i}.webp" alt="{alt}" width="{m.width}" height="{m.height}" loading="lazy"></button>'
 def story(i, c, img=True):
-    t = fill(c['title'], c['v']); im = pic(f"{i}-{c['v']}", t) if img else ''; return f'<article>{im}<h4>{t}</h4><p>{fill(c["text"], c["v"])}</p><p class="dim">{WHO[c["v"] - 1]}</p></article>'
+    t = fill(c['title'], c['v']); im = pic(f"{i}-{c['v']}", t) if img and not c.get('new') else '<p class="none">Not drawn yet</p>' if img else ''; return f'<article>{im}<h4>{t}</h4><p>{fill(c["text"], c["v"])}</p><p class="dim">{WHO[c["v"] - 1]}</p></article>'
 def have(slot, i, name, when, now, new, why): return f'<section id="{i}"><h3>{slot}: {name}</h3><dl><dt>Comes when</dt><dd>{when}</dd><dt>Effect before</dt><dd>{now}</dd><dt>Effect now</dt><dd><b>{new}</b></dd></dl><p>{why}</p><div class="four">{"".join(story(i, c) for c in E[i]["cards"])}</div></section>'
 def new(slot, i, name, when, eff): return f'<section id="{i}"><h3>{slot}: {name}</h3><dl><dt>Comes when</dt><dd>{when}</dd><dt>Effect</dt><dd><b>{eff}</b></dd></dl><p>New. The pictures wait for the Codex reset.</p><div class="four">{"".join(story(i, c, False) for c in E[i]["cards"])}</div></section>'
 S1, S2, L1, L2 = '4 weeks sooner', '8 weeks sooner', '4 weeks later', '8 weeks later'
