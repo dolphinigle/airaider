@@ -24,7 +24,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 - **There is no Power number anywhere.** Where fighters need an order, they stand by the level of the skill they fight with. *v5: Shown on cards, in lists and in sorting.* (2414)
 - **Each background and each personality trait gives +10% work in one building that fits it: a Quiet merc in the Reading Room, a Cook in the Cookhouse.** Moods, marks, body, race and fighting style give none. *v5: Only Diligent and Lazy, everywhere.* (4090 to 4102)
-- **Every trait, attribute and person can be clicked and opens a popup, as a good does; the whole list is in [popups.md](popups.md).** *v5: Goods only.* (4104, 4121)
+- **Every trait, attribute and person can be clicked and opens a popup, as a good does; the whole list is in [popups.md](popups.md).** *v5: Goods only.* (4104, 4121) **A press goes straight to the page where the player wants to go there (a room, a menu, a warning); the popup is for things only mentioned.** (4137)
 - **Every icon says its name when the pointer rests on it.** (4121)
 - **A unit can have up to three body traits.** Chances for 0, 1, 2 or 3: 70, 25, 4 and 1%. *v5: Two.* (2914)
 - **A lesson is one pupil and one teacher. Two lessons run at once in the Training Hall and two in the Exercise Yard, so four at most.** All four places are open from the start, at no tier. *v5: One pupil with two teachers.* (3420, 3423)
@@ -169,3 +169,17 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The Market is shut in winter, unless its Winter Stall is bought.** *v5: The same.* (1497)
 - **A quest has one piece of music from start to end.** *v5: The same.* (1837)
 - **After a lesson, pupil and teacher go back to the job they had.** *v5: The same.* (3428)
+
+**Eleven small things the designer asked for while playing v5, which no v6 page named** (4149; where each stands on its screen: [v6-screens.md](v6-screens.md) section 2; the places and looks are *Claude’s*). *v5: The same.*
+
+- **Each room of the fort shows how many of its upgrades can be bought right now;** none, no mark. The same number stands on the building’s Upgrades tab.
+- **A building’s page has a button to the building before and one to the next.** (1445)
+- **A building on Auto says so on the Jobs layer** by a small sign, no word. (1221)
+- **A battle item that lacks goods can have them bought on the squad screen, in one press, and is packed at once.** Only what the Market sells, and while it is open. (1315, 1322, 1479)
+- **A quest’s notice shows the level it is made for.** (1233)
+- **A side quest that came this week is marked NEW.** (1179)
+- **A skill check shows the XP it gives, if any.** (1516)
+- **In a fight, a thin bar under each fighter’s health fills until their next attack.** (787)
+- **A shield is a blue part of the health bar.** (780)
+- **The starts of the last three weeks are kept as automatic saves,** beside the player’s own. (1288)
+- **Options shows the name of the music playing,** so the designer can name a bad track. (1004)

@@ -336,6 +336,8 @@ The designer, verbatim, on what RimWorld has that we lack: "a world map i guess"
 
 ## FT-038 — Memories and the chronicle: one system
 
+**2026-12-31 (D-1103 point 4149): a proper system first.** On Claude's proposal to bring v5's list of a person's memories back on the unit's page: "memory we want to have a proper system first i thnk". So v6 shows no such list until the system is designed.
+
 **v6 (2026-12-28, D-1103 point 3462): no screen of its own.** The year's papers (the special edition and its year's page, E-0722) replace the company history, in the same interface. What stands below about a list or a chronicle to look at is history.
 
 **Status:** designed (points 464-466); the ledger is cheap, the full system is likely after 1.0 · **Reported:** 2026-11-25 (D-1103 point 336)

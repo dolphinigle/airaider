@@ -1,4 +1,4 @@
-# Grand Plan: from prototype v4 to Steam Early Access
+# Grand Plan: from the prototypes to Steam Early Access
 
 > The master plan. **Final goal: publish on Steam in Early Access** (designer, 2026-10-25). This page holds the phases, their exit gates and the ordered list of decisions the real game needs. Status lives in [NOW.md](NOW.md); rulings live in [decisions/](decisions/); the spec lives in [design/](design/). Update this page when a phase gate passes or a decision cluster closes.
 >
@@ -6,7 +6,7 @@
 
 ## Where we are
 
-**Now (2026-12-29): planning the build of v6** ([design/v6-build.md](design/v6-build.md)); work on v5 has stopped (D-1103 point 3844).
+**Now (2026-12-31): the prototypes are over; v6, the real game, is planned and about to be built** (phases 3 and 4; [design/v6-build.md](design/v6-build.md)). Work on v5 has stopped (D-1103 point 3844).
 
 **Before that (2026-10-30): prototype v5** (D-0290). v4 is done; v5 tries a turn-based RimWorld with autobattles, and the clusters below are read for v5. What follows is the v4-era status, kept for the record.
 
@@ -18,14 +18,14 @@
 
 | # | phase | what happens | exit gate |
 |---|---|---|---|
-| 1 | **Prototype v4** (now) | Play, rule, tune. v4 stays the testbed for every rule decided in phase 2. | The designer's fun verdict on v4's core (hand-played fights, checks, the week loop, squad building). |
+| 1 | **Prototypes v4 and v5** (over) | Play, rule, tune. v4 stays the testbed for every rule decided in phase 2. | The designer's fun verdict on v4's core (hand-played fights, checks, the week loop, squad building). |
 | 2 | **Design refinement** | Close the decision backlog below, in order. Prototype a rule in v4 whenever play can answer it faster than talk. | Every system in design/ is ruled; every number is tagged *frozen* or *tune in production*; every open item has an owner (the readiness checklist, below). |
 | 3 | **Pre-production** | Pick the production stack, settle the art direction and the real name, and plan the build ([design/v6-build.md](design/v6-build.md)). No vertical slice (D-1103 point 3842). | The plan is approved; art direction approved; name trademark-checked. |
 | 4 | **Production to Early Access** | Content to the EA scope, the AI server and token store, Steam setup, outside playtests, the Coming Soon page, a demo for Next Fest. | The EA build passes outside playtests and Steam's build review; the store page has had wishlists for months. |
 | 5 | **Early Access** | Launch, patch, add content on a public rhythm, keep saves working. | The 1.0 scope is met. |
 | 6 | **1.0** | Leave Early Access. | |
 
-**The version names (D-1103 point 1417):** v5 is the final prototype; v6 is the real game built to Steam Early Access (phases 3 and 4); **v7 is after Early Access** (the designer, verbatim: "pls record v7 as AFTER early access"), the content added while in Early Access on toward 1.0 (phases 5 and 6). A todo marked v7 in [future-todo.md](future-todo.md) waits for the launch.
+**The version names (D-1103 points 1417, 4148):** v6's version number starts at 0.6; we go on calling it "v6". v5 is the final prototype; v6 is the real game built to Steam Early Access (phases 3 and 4); **v7 is after Early Access** (the designer, verbatim: "pls record v7 as AFTER early access"), the content added while in Early Access on toward 1.0 (phases 5 and 6). A todo marked v7 in [future-todo.md](future-todo.md) waits for the launch.
 
 ## Phase 2: the decision backlog, in order
 

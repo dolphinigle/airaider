@@ -95,7 +95,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Small news → `records/news.jsonl` | Records | **747** | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `row` + `thing` → the fact that brings it | partly: which fact |
 | Epithets → `epithets/epithets.json` | Epithets | 87, with the 21 Masters 107 | only the tables of [epithets.md](epithets.md) | md | deed and "also true" to words and `about`; **conditions written by hand** | **missing** as data |
 | Goals → `records/goals.json` | Records | 54 with 179 steps, 15 families | E-0696 `paths.py` (`PATHS`, `FAM`); buttons E-0701 `mock/play/go.js` (`GO`) | py, js | "q2 b2" → keys; **conditions written by hand** | partly |
-| Decorations → `fort/decorations.json` | Fort | 161 | `assets:decorations/decorations.json` | json | gift by key; marks to the new form (B35) | ready |
+| Decorations → `fort/decorations.json` | Fort | 161 | `assets:decorations/decorations.json` | json | gift by key; marks in the new form: `assets:v6/decorations/effects.json` | ready |
 | Memories, awards, comments' ranks → `records/*.json` | Records | 21; 8; one list | `v5:chronicle/index.ts` (`MEMORY_KINDS`), `events.md`, `v5:week/notes.ts` | ts, md | | ready |
 | Paper's fillers → `records/fillers.json` | Records | **709**: 404 adverts, 200 news, 105 large | `assets:newspaper/newspaper.json` | json | | ready |
 | Flags → `newgame/flags.json` | NewGame | 16 colours, 9 kinds of emblem (100), 7 of pattern (300 files) | `assets:flag/flags.json` | json | | ready |
@@ -380,7 +380,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | Events | **578 category events,** written, being drawn (4020): the same form as `four.jsonl`, with the words `land_pay`, `enemy_harder`, `region_favour`, `faction_quests`, `have_skill` that Events.md part 9 lists. **The family events** in `table/family/*.jsonl` (594 with 972 stories, 4028; being written and drawn): only id, story, title, text, faces. Kind and peoples stand in `deal.json` under the id (`fw42`); they come by Relations' facts, not by conditions; `{C}` is the child's name | 10 |
 | Events' pictures | men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
 | Looks | 328 new (246 mercs, 82 combat thralls; E-0763, table not yet accepted); then `tools/look-likes/likes.py update`, background, sounds, marks | 7 |
-| Marks | `raw:E-0737/data2` (3,599 of 6,222 today), enemies, envoys, curios; form B35 | the media tool |
+| Marks | done: `/mnt/work/airaider/airaider-sprites-v6` (people, enemies, envoys, what sways); `effects.json` in `assets:v6/` `fort/rooms`, `land`, `quests`, `decorations` | the media tool |
 | Voices | 147 sets (31 December), envoys (B39), curio people (done); foes have sound effects | 8 |
 
 ## 6. The check before every build
@@ -401,7 +401,7 @@ It runs on the result of all layers, in seconds, and names file, line and row. *
 
 ## 7. Missing or contradictory today
 
-Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B39, C1, C2, C28. **Below only what no list has.**
+Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B39, C1, C2, C28. **Below only what no list has.**
 
 | | What | Who | How big |
 |---|---|---|---|

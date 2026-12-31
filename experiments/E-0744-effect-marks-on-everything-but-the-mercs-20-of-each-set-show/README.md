@@ -2,10 +2,10 @@
 id: E-0744
 title: Effect marks on everything but the mercs: 20 of each set, shown moving, before any bulk
 date: 2026-12-29
-status: running
+status: done
 type: lab
 question: Does one method (the table says what, one look says where, code and a second look check) mark every other set of pictures well enough for a bulk run?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes. Texts say what, one look says where, code and a second look check; every set is marked and in the game's form, and 7,298 of 10,902 people and enemies have something that sways
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -103,7 +103,8 @@ The designer asked for the flag of the Terrace of broken weapons to sway, and fo
 - **Sprites in the game's form, 31 December** (`unitgame.py cast|enemy|envoy` -> `raw/game/<set>/<sheet>.json`): 6,222 mercs and thralls, 72 envoys (their work pairs: `envoywork.py`); 4,608 enemies (their run ended 31 December, 11:14, nobody missing; 21,918 effects). About 2,000 effects with names the game does not know ("other: windblown hair") are left out.
 - **The mercs lacked the second look the enemies had:** 70 by chance, 605 effects: 13% in the wrong spot, more than half of these glows. `merclook.py` asks it of all 6,222 (user unit `airaider-merc-look`, log `raw/merc-look.log`); `unitgame.py cast` then leaves out what is wrong. **Ended 31 December, 13:24:** 50,746 looked at, 7,009 (14%) in the wrong spot and left out; 43,791 stay. It counts by order in E-0737 `raw/data2`: whoever is built anew there needs a new look (delete their file's number in `raw/bulk/cast-seen`).
 - **What sways on people, in the game's files:** `swaygame.py` -> `raw/game/sway` (the standing picture without it, each piece, how each point moves), tried on the 22 pilots: laid together at rest they give the painted picture back (at most 2.7% of a figure's pixels off, mostly under .3%). Run it when `airaider-sway-look` has ended (`done 0 left` in `raw/sway-look.log`). It ends early when three groups of 200 in a row fail, for instance while no Claude account is signed in: then `systemd-run --user --unit=airaider-sway-look2 --setenv=PATH="$PATH" --setenv=SLOTS=12 --working-directory="$PWD" bash -c 'exec nice -n 10 python3 -u -B bulk_sway.py bulk >> raw/sway-look.log 2>&1'`; it goes on where it stopped. About 10 people whose answer had a broken line (`raw/sway-check.err`) stay still. The envoys' standing pictures lie in `raw/units/cut` too, for this run only.
+- **The sway run ended, 31 December:** all 10,902 mercs, thralls, enemies and envoys asked. 7,298 have something that sways (4,143, 3,094 and 61), 8,695 pieces; 2,978 have nothing loose, 606 had only pieces that looked wrong when bent, 20 had an answer that could not be read: these stand still. Checked by code: no file missing; 60 by chance laid together at rest: 0.4% of a figure's pixels off in the middle case, 1.7% at worst. A copy lies in `/mnt/work/airaider/airaider-sprites-v6/sway`.
 
 ## Next
 
-- When a set is finished: 20 by chance shown, then all marks into the one data form with `light` (v6-todo B35).
+Nothing here. New characters: E-0738 `add.sh`, then `unitgame.py cast ID`, `bulk_sway.py`, `swaygame.py ID`, and copy the new files of `raw/game/sway` to `airaider-sprites-v6/sway`. The effects themselves, moving, are v6-todo C42.

@@ -2,7 +2,7 @@
 
 Shared working rules for coding agents in this repo. `CLAUDE.md` points here so Claude Code follows the same rules. **New here? Read `docs/NOW.md`, `docs/vision.md`, and `docs/README.md`.**
 
-> **v6 is the production game.** Write v6 from scratch for the Steam release, system by system, with no vertical slice (D-1103 point 3842): [how v6 is built](docs/design/v6-build.md). The prototype shortcuts below apply to v5 work. See the [v6 architecture decision](docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md).
+> **v6 is the real game, not a prototype: what is built here ships on Steam.** Everybody calls it "v6"; its first build is **0.6.0** (D-1103 point 4148). Write v6 from scratch for the Steam release, system by system, with no vertical slice (D-1103 point 3842): [how v6 is built](docs/design/v6-build.md). Its first principle: the code stays easy to maintain ([v6-foundations.md](docs/design/v6-foundations.md) section 0). Whatever below speaks of a prototype is about v5, which is over. See the [v6 architecture decision](docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md).
 
 > **The designer's first message in a fresh session is "go": read [docs/v6-go.md](docs/v6-go.md) and begin building v6** (D-1103 point 4079).
 
@@ -10,10 +10,11 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 
 > **v6 sound effects:** [the core document](docs/design/sound.md) (interface and content apart), then the [v6 sound guide](v6/tools/sound/README.md) (the data, the files, carrying v5's changes over).
 
-> **v5 PROTOTYPE: build the core game only (designer, 2026-11-10: "rmb we are PROTOTYPING so we want the core game"; "u seem to forget that often").** Before adding anything ask: is it the core loop (base, quests, Prestige, Morale, the opening and the pressure to keep playing)? If not, cut it or leave it. Prefer changing one number to adding a rule, a rule to adding a system, and deleting to either. No polish, no chores for the player, no systems for later, no migrations, no new screens for edge cases. The smallest change that works; fun first. Agents: put this at the top of every v5 brief.
+> **Only for v5, the PROTOTYPE, never for v6: build the core game only (designer, 2026-11-10: "rmb we are PROTOTYPING so we want the core game"; "u seem to forget that often").** Before adding anything ask: is it the core loop (base, quests, Prestige, Morale, the opening and the pressure to keep playing)? If not, cut it or leave it. Prefer changing one number to adding a rule, a rule to adding a system, and deleting to either. No polish, no chores for the player, no systems for later, no migrations, no new screens for edge cases. The smallest change that works; fun first. Agents: put this at the top of every v5 brief.
 
 ## Project status
-- **airaider prototype v5:** a turn-based RimWorld with Song of Syx balancing and autobattler combat (D-0290, D-0289). The build is done and tagged `v5-playable`. **Work on it has stopped (2026-12-29, D-1103 point 3844):** no features, balance or fixes; it is what v6 is compared with.
+- **v6: the real game,** for Steam Early Access; planned, not yet built: [docs/v6-go.md](docs/v6-go.md) says where it stands.
+- **v5: the last prototype,** a turn-based RimWorld with Song of Syx balancing and autobattler combat (D-0290, D-0289). The build is done and tagged `v5-playable`. **Work on it has stopped (2026-12-29, D-1103 point 3844):** no features, balance or fixes; it is what v6 is compared with.
 - Start every session with `node tools/rec.mjs session` (prints `docs/NOW.md` and the findings ledger), then read `docs/vision.md` if the area is new to you.
 - **Accepted decisions are law** (`docs/decisions/`). `docs/design/` is the living spec built from them, and code follows design/. If a case isn't covered, write a *proposed* decision for the designer; design rulings stay with the designer.
 
@@ -49,7 +50,7 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 - **Image resolution: the lowest that works, on Codex and the paid API alike, trials included; PROPOSE it (size, why, price) to the designer before drawing** (D-1103 points 2671, 2673; [art.md section 3](docs/design/art.md#backgrounds-layout-and-size)).
 - **Before any art task**, read [the core art guide and its four principles](docs/design/art.md#before-changing-or-testing-a-style) and [OpenAI’s Image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting) (D-1103 pt 1801). Start with Prompting fundamentals. Follow the shared style in art §2 and the relevant asset page. Reread E-0041 and docs/findings.md before writing art specs.
 - **Compaction or handover:** when the designer says "ready to compact" (or a session must end mid-task), rewrite NOW.md's `In flight` section with the live state (task, open questions, next step, files and IDs in play; never a new "state at the Nth compact" section), commit, then reply "ready". On resuming, re-read NOW.md and the files it names before acting.
-- Throwaway prototype: design-learning per hour beats robustness. Fun before balance.
+- **v6 is built to last:** being faster done is never a reason to leave something half done, copied or patched over. (v5 was a throwaway: there learning fast came before sturdy code.) Fun before balance.
 - **The pressure principle (designer, 2026-11-10):** like RimWorld and Song of Syx, the player is never really comfortable: there is always something to do, to want, to fix. A balance pass that ends with the player idle, rich or safe has failed, whatever the pass lines say.
 
 ## Working habits (moved from the old status board, 2026-11-18)
@@ -74,8 +75,10 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 - **Haiku is for VISION only** (the designer, 2026-12-30, D-1103 point 3925: "you dont use haiku for this, haiku is for VISION, this is not vision", "pls record this principle this is not HAIKU work"). Looking at a picture is Haiku's; reading, sorting, labelling or tagging TEXT is Opus at low or medium effort (`claude -p --model opus --effort low`), many things in one call. In the game, text goes to the model that writes the poses.
 - A design is the designer's ruling only when they accept it (decision records); a decision agent's output is a recommendation that Claude records as `decided-by: claude` when the designer left it to Claude, and puts to the designer when it is a core design change.
 
-## Briefing builders: how much checking a change needs (designer-approved 2026-11-11)
-Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 1-8 x 120 ~6 min at the default --jobs 3, a cached `--baseline` under a second after its first run; the WP golden test replays 6 games, ~5 min; everything heavy shares one lock). Match the check to the change; this is a prototype (see the banner):
+## Briefing builders: how much checking a v5 change needs (designer-approved 2026-11-11)
+**For v5 only. v6 has its own way of testing:** [v6-build.md](docs/design/v6-build.md) section 11.
+
+Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 1-8 x 120 ~6 min at the default --jobs 3, a cached `--baseline` under a second after its first run; the WP golden test replays 6 games, ~5 min; everything heavy shares one lock). Match the check to the change; v5 is a prototype (see the banner):
 - **UI-only change** (screens, popups, labels, tooltips, text UI lines; no engine file touched) **must be FAST** (designer 2026-11-11: "rmb ui stuff we want fast"): target minutes, not hours. Typecheck, the affected test file only (never the full suite), and one quick look (a screenshot or one existing GUI script on your own port). **No full suite, no golden check, no bench, and do not wait on the heavy lock** for these light checks (the lock is only for the full suite, benches, the golden generator). A small UI tweak (one to three files) is done inline by the coordinator, no builder; a bigger UI build goes to one Opus builder with this fast path in the brief. Say in the return which checks you skipped.
 - **Small rule change** (an engine rule, a number whose effect is obvious, a habit deletion): typecheck and the full suite. **The WP golden is opt-in** (designer 2026-11-30, D-1103 point 709: "yea make it opt in"): the suite skips it; run or regenerate it (`GOLDEN=1 npx vitest run test/wp-golden.test.ts`, `npx tsx test/wp-golden-gen.ts --write`) only when the designer or Claude asks for it, never as a builder's default. **Play-through tests are opt-in too** (designer 2026-12-12, D-1103 point 1423: "can you remove playthrough tests", "dont run it every time"): a test that plays a game through with the auto-player is `playIt` / `playDescribe` (`test/play.ts`), and the whole play-through files are left out in `vitest.config.ts`; they run only with `PLAYTHROUGH=1 npx vitest run`. A new test plays as few weeks as it needs, else it is a play-through and gated. **No bench** unless the change moves the economy (gold, wages, Prestige income, Morale gates, XP).
 - **Economy or balance change** (anything that moves gold, wages, Prestige, Morale gates, XP, quest pay or the opening): **pen and paper only, no bench** (designer 2026-11-19: "THE CORE MISTAKE IS AI IS BENCHING"; 2026-11-22: "rmb no benching, all pen and paper, then once done u let me know to play and then you can bench a bit while i play"). Read balance.md section 1's "Settled rules every balancer gets wrong first" before modelling anything (the squad's week is production and gold is progress; the opening covers Lv 1-2 with gold as the cushion; the opening simulation is a paper sketch; no played runs, no rules invented to fit play; D-1103 point 654). Re-derive on `tools/balance/` (balance.md section 1), `--check` clean with every rule in `docs/design/balance.md` passing, then a fresh audit of the whole rulebook, then hand it to the designer to playtest. A little benching only while the designer plays; a run that disagrees goes back to the paper, reproduced there, never patched. (Replaces the 2026-11-13 quick-bench step.)
@@ -91,7 +94,7 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 - **Never touch ports 5174/3211 (v4) or 5175/3212 (the designer's v5 game and AI proxy).** Your test servers use your folder's ports, `$AIRAIDER_TEST_PORT` and a scratch proxy on `$AIRAIDER_PROXY_PORT` (5199/5198 in folder 1, 5299/5298 in folder 2, and so on; set in `.claude/settings.local.json`). Kill them by port (`fuser -k $AIRAIDER_TEST_PORT/tcp`), never `pkill -f`.
 
 ## Git (D-0003)
-`main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v5:` `tools:`. Checkpoints are annotated tags `v5-<milestone>`. Never commit secrets, `raw/`, saves or logs. Commit when a change is done and checked.
+`main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v6:` `v5:` `tools:`. Checkpoints are annotated tags (`v5-<milestone>` in v5). Never commit secrets, `raw/`, saves or logs. Commit when a change is done and checked.
 
 **Several clones (D-1103 points 898, 902).** `~/airaider/1` to `~/airaider/4` are clones, one coder each, never two sessions in one folder, all on `main`, meeting on GitHub (`origin`). A new folder: `tools/setup-clone.sh <n>`.
 - **"update" means `git pull --rebase`** (commit your own work first). Do it at the start of every session and whenever the designer says it.
@@ -116,7 +119,8 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 ## Layout
 - `docs/`: vision, NOW, decisions, design, findings, reference, archive
 - `experiments/`: one folder per test
-- `v5/`: the game (TypeScript; engine in `src/engine`, text UI in `src/cli`, GUI in `src/web`, AI proxy in `server/`). How to play: `v5/PLAY.md`.
+- `v6/`: **the real game** (Godot .NET, C#); its parts: [v6-build.md](docs/design/v6-build.md) section 2
+- `v5/`: the last prototype, stopped, to look up what a rule did (TypeScript; engine in `src/engine`, text UI in `src/cli`, GUI in `src/web`, AI proxy in `server/`). How to play: `v5/PLAY.md`.
 - Read `v5/ARCHITECTURE.md` before changing structure. The engine is pure; all tunables live in `v5/src/engine/params.ts`, citing decisions. Generated content tables in `src/engine/data/*.json` come from the docs via `npm run port-data`; hand-written lists live in `data/content.ts`.
 - `tools/rec.mjs`: the records tool · `tools/githooks/`: pre-commit
 - `v4/`: the v4 prototype (done, frozen; reference for "how v4 did it")

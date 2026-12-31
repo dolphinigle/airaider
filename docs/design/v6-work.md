@@ -17,14 +17,15 @@
 
 ## 1a. Before the go: 2.0, plan again
 
-**The designer, 31 December 2026 (4133): "add a key step before go to re-plan based on the new features."** The plan was finished that day, and more was settled after it. Rules and module pages were mostly brought up to date each time; the tasks here were not. **It begins when the popups are accepted (v6-todo A10) and writes no code.** *How it is done is Claude's:*
+**The designer, 31 December 2026 (4133): "add a key step before go to re-plan based on the new features."** The plan was finished that day, and more was settled after it. Rules and module pages were mostly brought up to date each time; the tasks here were not. **The popups it waited for are accepted (4140), so it can begin; it writes no code.** *How it is done is Claude's:*
 
 1. **List what is new:** every point of D-1103 from 4075 on, and every row of v6-todo.md without a task here. Known so far:
-   - **the popups** ([popups.md](popups.md)): about twenty kinds and their wood carvings; only a good's popup has a task (3.17);
+   - **the popups** ([popups.md](popups.md)): 23 kinds, their eleven wood carvings, the 36 enemy types' icons, and which press opens the page at once (4137); only a good's popup has a task (3.17);
    - **converting a captive in one week, then recovering** (4088 to 4099), its lists and rows (4117, 4119), its goals, epithet and recovery events (4096 to 4122);
    - **each background and personality trait helps in one building** (4102), and the traits' share in the efficiency table with the new prices of gold levels (4105, 4109);
    - **the dates** joined, converted, enthralled, captive since; captives newest first (4127);
    - **the big disasters** that take half or 90% of a need's or a building's goods (4131);
+   - **eleven small things from v5** that no page named (4149): [v6-rules.md](v6-rules.md), last group; each already stands at its screen in v6-screens.md, but not in a task: 3.12 (saves), 3.15, 3.16, 3.17, 5.9, 5.10, the Options page;
    - **voices of the envoys, cries of the enemies, grunts at the curios** (4101, 4120, 4123).
 2. **Take each through the whole plan:** rule, module page, [all-words.md](v6-modules/all-words.md), content table, screen, pictures and sounds, AI, balance. Mend what is missing or still says the old thing.
 3. **Give each a task:** a row of its own or a line in one that is there, with its proof. Then look at the order, at what can go side by side (section 8) and at tasks grown too big.
@@ -76,7 +77,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 3.12 | **Week:** the list of steps, End week, the forecast | | the forecast and the real week agree wherever no dice fall |
 | 3.13 | **The full fort,** made by a script | 3.12 | the lag test runs on it with every change from here on |
 | 3.14 | **The Kit, second part** | from 3.4 on | screens 3 "Second" |
-| 3.15 | **Screens A:** the fort with camera, rooms, people at work; dragging; goods bar; top bar; the sounds of the fort by how near the camera is, and its music by season (C26) | after 3.12 | beside their pictures; no lag in the full fort |
+| 3.15 | **Screens A:** the fort with camera, rooms, people at work (who stands where: [place-art.md](place-art.md#who-stands-in-a-room)); dragging; goods bar; top bar; the sounds of the fort by how near the camera is, and its music by season (C26) | after 3.12 | beside their pictures; no lag in the full fort |
 | 3.16 | **Screens B:** Build (with the warning when nobody can work there, C9), Jobs, Toggles, data view, building tree | 3.15 | the same |
 | 3.17 | **Screens C:** the buildings' pages with their right descriptions and workplace icons (C10, C22), goods list and page, a good's popup | 3.15 | the same |
 | 3.18 | **Screens D:** Roster, a unit's page, Morale, Terror, relics, Inventory, Character without drawing | 3.15 | the same |
@@ -105,7 +106,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 5.5 | **Quests I:** places, board, squad, packing | after 5.3, 5.4 | the page's tests |
 | 5.6 | **Quests II:** the walk, checks, curios, wounds, prizes, what lies on the quests | after 5.3 | a recorded walk is the same in both games |
 | 5.7 | **Quests III:** the success chance, Auto | after 5.6 | within its limits of time on the full fort; near the truth of a thousand real walks |
-| 5.8 | **The effects** (v6-media.md part 6; the marks of B32 and B35 by the media tool)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
+| 5.8 | **The effects** (v6-media.md part 6; the marks are made, the media tool packs them)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
 | 5.9 | **Playback:** leaving, rooms, fight, homecoming, skipping, sound, music, voices | after 5.6 | watched, skipped, or closed in the middle and played again: the same end |
 | 5.10 | **Screens:** quest board, squad, battle items, mid-quest, with Skip battle and Skip quest; War Room, Arsenal | 5.9 | beside their pictures |
 | 5.11 | **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
@@ -148,7 +149,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 ## 8. Who works at the same time
 
-Four folders at most, one session each, each in its own module.
+Four folders at most, one session each, each in its own module. **Folder 1 is the main implementor and says who does what; folders 3 and 5 help it** (the designer, 4146). So the long chain below is folder 1's, and what can go beside it is given to the helpers.
 
 | Step | At the same time |
 |---|---|

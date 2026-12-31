@@ -15,7 +15,6 @@ Left:
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
-| A10 | **Popups** ([popups.md](design/popups.md)): all accepted (points 4130, 4132) but the enemy's, the enemy type's (4135), a kind of damage's and a production building's, in the mock https://claude.ai/artifact/4hsse3ustefb9sGWib29af (E-0774); five of the eleven wood carvings accepted; **36 enemy type icons to draw** (words: E-0774 `types/table.txt`) | waits for the designer: those four, A or B for six carvings, the words of the 36 icons |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
@@ -45,9 +44,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B50 | **The sprite sheets of the 325 new characters** (points 3994, 4047) | 325 sheets | folder 5, [E-0763](../experiments/E-0763-328-new-characters-for-the-weak-spots-of-the-cast-246-mercs-/README.md): splashes, rows, backgrounds and who gets them are done, the poses are written; **to resume from 6 January 2027, 11:09 WIB: the seven steps under "Next" in its README** (draw, look, cut, effects) |
-| B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: all three sets: the columns written again by Opus (point 3927), then the marks looked at again (folder 4, E-0738 `again.py`, E-0744 `bulk_units.py`); folder 1 packs them; new units: [unit-art.md](design/unit-art.md) section 8, "The effects of a sprite"; [effect-points.md](design/effect-points.md) |
-| B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 161 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter is E-0744 `export.py`: fort rooms, lands, quest rooms, curios and decorations done (`effects.json` in `v6/fort/rooms`, `v6/land`, `v6/quests`, `v6/decorations`); mercs, thralls, enemies and envoys written too (E-0744 `raw/game`, one file a sheet, `unitgame.py`); left: what sways on people, when its run ends |
-| B57 | **A second copy in Google Drive of the merc and thrall figures and of all measurements,** which lie on this disk only | 6,222 sheets on magenta (E-0710 `raw/pics` and the sets before it, 16 GB); `people.json`, `data2` (E-0737), `raw/units/data`, `raw/game` (E-0744), about 250 MB | to do, **not by the implementor** (pt 4072); folder 1 after the marks' runs end (E-0737 "Next" 4); the small data files: a copy of 31 December is in Drive as `v6-marks-2026-12-31` (`airaider-data/art-archive/v6-marks-2026-12-31/go.sh`); once more when `airaider-sway-look` has ended |
+| B57 | **A second copy in Google Drive of the merc and thrall figures and of all measurements,** which lie on this disk only | 6,222 sheets on magenta (E-0710 `raw/pics` and the sets before it, 16 GB); `people.json`, `data2` (E-0737), `raw/units/data`, `raw/game` (E-0744), about 250 MB | to do, **not by the implementor** (pt 4072); the marks' runs have all ended (31 December); the small data files: a copy of 31 December is in Drive as `v6-marks-2026-12-31` (`airaider-data/art-archive/v6-marks-2026-12-31/go.sh`); once more now, with what sways (E-0744 `raw/game/sway` and `raw/a`), under a new date |
 
 ### Small gaps found by the plan (E-0768; details: [v6-content.md](design/v6-content.md) part 7)
 
@@ -66,7 +63,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 **For the implementor: start with the architecture, not with a screen or an effect** (the designer, pt 3800). *The steps are Claude's, from the records they name.*
 
-0. **Before the go: plan again with the features settled after the plan** (pt 4133), once A10 is accepted: [v6-work.md](design/v6-work.md) section 1a.
+0. **Before the go: plan again with the features settled after the plan** (pt 4133); the popups it waited for are done (pt 4140): [v6-work.md](design/v6-work.md) section 1a.
 1. **Read [v6-build.md](design/v6-build.md)** (approved, pt 3848): the parts, how nothing lags, the data, the checks, the order of the seven steps. It rests on [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) and [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md). Then [v6-rules.md](design/v6-rules.md) (the rules) and [concept-art.md](design/concept-art.md) (the screens).
 2. **Read [v6-foundations.md](design/v6-foundations.md)** (pt 3849): the modules, the classes, the shared languages, how a new thing is added. **Build the core first** (step 2), with its lag test; the biggest possible fort comes with step 3. **No vertical slice** (the designer, pt 3842).
 3. **Then the rows below, one system at a time,** in its order; the AI server beside them, since the AI is in on release day (pt 3842). The effects (C42) are one system like the others: [particles.md](design/particles.md) section 7.
@@ -128,6 +125,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C17 | **Faction leaders,** and the new kind of unit they need | not now, no date (FT-042) |
 | C19 | **Scenarios made by players with the AI** | [new-company.md](design/new-company.md) |
 | C34 | **Mercs recall their memories** in bubbles | FT-050 |
+| C60 | **Memories of a person, as a proper system,** designed before anything of it is shown; no list on the unit's page until then (pt 4149). *When is not settled; it stands here on Claude's reading* | FT-038 |
 | C35 | **More than one view a land** | with free credits (pt 3078) |
 | C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C50 | **Older ideas:** long-lasting world events such as a war between factions; Enemy at the Gates; foes that aim past the front merc; quest mods that set the weather; a difficulty with a rarer Market | FT-041, FT-024, FT-026, FT-032, FT-100 |

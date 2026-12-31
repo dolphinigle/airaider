@@ -61,7 +61,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | Full goods list | panel | *the goods bar's heading* |
 | Goods page | page | left menu |
 | A good's popup, its chain | popup | any good's icon anywhere (3713) |
-| A trait's, an attribute's, a skill's, a person's popup, and every other | popup | their icon or face anywhere (4104, 4121): the whole list, [popups.md](popups.md) |
+| A trait's, an attribute's, a skill's, a person's popup, and every other | popup | their icon or face where it is only mentioned (4104, 4121); where the player wants to go there, the page at once (4137): [popups.md](popups.md) "Popup or page" |
 | Data view | dress | layer switch |
 | Build layer | dress | left menu "Build"; a goal's step; "Build one first" on other pages |
 | Building tree | page | *a button on the Build layer's shelf* |
@@ -191,7 +191,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 ### The fort
 
 **The fort** · step 3; seals and the quest's marks later · `screens/fort-1-busy`, `screens/fort-3-starter`, `screens/fort-4-one-row` · [The fort screen](concept-art.md#the-fort-screen-6), [The fort's animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)
-- **Reads:** every place: open or not, its building, tier, people and what each is doing, decorations; stairs; the flag; the land, season, weather and hour; the left menu's locks and numbers; goals on the list with their step; a card for everybody, sorted, with the sorted number; who is away.
+- **Reads:** every place: open or not, its building, tier, people and what each is doing, decorations; stairs; the flag; the land, season, weather and hour; the left menu's locks and numbers; goals on the list with their step; a card for everybody, sorted, with the sorted number; who is away; on each room how many upgrades can be bought now (4149). Who stands where in a room, and in which pose: [place-art.md](place-art.md#who-stands-in-a-room).
 - **Sends:** `GiveJob`, `TakeOffJob` by dragging; opens the rest.
 - **Moves:** people work, walk, rest; the camera; flames, flag, weather ([land-and-sky.md](land-and-sky.md), [particles.md](particles.md)); the four building animations.
 - **Full:** 105 places and 50 people drawn; two rows of 27 cards. Rooms outside the camera don't animate *(Claude's)*.
@@ -222,7 +222,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** free and taken slots of both kinds; the chest by kind, how many of each are left, which fit a wall; the stairs. **Sends:** `PutUp`, `TakeDown`, `Flip`, `MoveStair`. **Full:** 161 decorations, 34 a page.
 
 **Jobs layer** · step 3 · `screens/jobs-layer-1` · [The Jobs layer over the fort](concept-art.md#the-jobs-layer-over-the-fort-notes-for-the-v6-implementor)
-- **Reads:** a `BuildingPlate` a room: tier, its one number, red or not; its workers and free places. A room pressed: its people, goods, who could work there. **Sends:** `GiveJob`, `TakeOffJob`; opens the Jobs screen. **Full:** 53 plates, up to five people on each.
+- **Reads:** a `BuildingPlate` a room: tier, its one number, red or not; its workers and free places; a sign when it is on Auto (4149). A room pressed: its people, goods, who could work there. **Sends:** `GiveJob`, `TakeOffJob`; opens the Jobs screen. **Full:** 53 plates, up to five people on each.
 
 **Jobs screen** · step 3 · `screens/jobs-1-main` to `screens/jobs-7-free-place` · [The Jobs screen](concept-art.md#the-jobs-screen-notes-for-the-v6-implementor)
 - **Reads:** as the layer, for all buildings; a building pressed: its page's sheet and crew; a free place pressed: the people, who adds most first.
@@ -234,7 +234,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 ### A building from inside
 
 **The frame** · step 3 · `screens/building-1-farm` · [The production buildings on paper (their new interface)](concept-art.md#the-production-buildings-on-paper-their-new-interface), [The other building screens](concept-art.md#the-other-building-screens-12-the-rooms-and-the-cells)
-- One frame for all 53: room with crew, workers' cards, carved strip, one great sheet with tabs. Only the sheet differs. **Reads:** name, tier, workers with what each does and adds, free places, the price of the next; the tabs with how many upgrades can be bought. **Sends:** `GiveJob`, `TakeOffJob`. **Moves:** the crew works in the room.
+- One frame for all 53: room with crew, workers' cards, carved strip, one great sheet with tabs. Only the sheet differs. **Reads:** name, tier, workers with what each does and adds, free places, the price of the next; the tabs with how many upgrades can be bought; two buttons to the building before and the next (4149). **Sends:** `GiveJob`, `TakeOffJob`. **Moves:** the crew works in the room.
 
 **Upgrades,** a tab of every building · step 3 · `screens/building-2-farm-upgrades`, `screens/building-2-farm-upgrades-tier-v`, `screens/building-3-smithy-upgrades`, `screens/building-4-tavern-upgrades`, `screens/building-7-dormitory-upgrades`, `screens/building-13-embassy-upgrades` · [The other building screens](concept-art.md#the-other-building-screens-12-the-rooms-and-the-cells)
 - **Reads:** a row a tier: bought, to buy with gold and materials (red when short, "17 of 31"), Prestige it would hold, why locked; the next tier with its picture; V and VI only from the tier before.
@@ -277,12 +277,12 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 ### Quests
 
 **Quest board** · step 5; side quests, map's countries 6 · `screens/quest-1-selection`, `screens/quest-3-early-board`, `screens/quest-4-complications` · [5. Screens](concept-art.md#5-screens-the-weeks-paper-and-the-quest-screens-15), [Battle items and the squad screen](concept-art.md#battle-items-and-the-squad-screen-3-notes-for-the-v6-implementor)
-- **Reads:** a `QuestNotice` each: place, enemy, weather, foes' mods, checks, reward, last week, faction, the conditions it was dealt under with what each changes (1167), the chance once a squad is set; side quests: who asks, what, pay, weeks, state; the map with the fort and the points.
+- **Reads:** a `QuestNotice` each: its level (4149), place, enemy, weather, foes' mods, checks, reward, last week, faction, the conditions it was dealt under with what each changes (1167), the chance once a squad is set; side quests: who asks, what, pay, weeks, state, NEW if it came this week (4149); the map with the fort and the points.
 - **Sends:** `PickQuest`, `ClearSquad` ("Call Back"), `LetGoRequest`. **Moves:** the picked note glows. **Full:** 4 ordinary notices and those from outside, three across; from the seventh it scrolls.
 
 **Squad** · step 5 · `screens/quest-2-assignment`; `screens/quest-5-battle-items` · [Battle items and the squad screen](concept-art.md#battle-items-and-the-squad-screen-3-notes-for-the-v6-implementor)
 - **Reads:** the notice; one to three seats with merc, item, checks they would take; the two gauges (a slow answer, marked while the old one stands); everybody with why not; items by merc: useful here, in use, not enough goods.
-- **Sends:** `Seat`, `BringBack`, `MoveInSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack`. The green button "Send" is no command (section 6).
+- **Sends:** `Seat`, `BringBack`, `MoveInSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack`; `BuyGoods` for what an item lacks, then `Pack`, in one press (4149). The green button "Send" is no command (section 6).
 - **Moves:** the needles swing to the new chance; mercs step onto the stage. **Full:** 50 in the picker, recycled.
 
 **A side quest's drawer** · step 6 · `screens/quest-6-side-quest` · [Filling a side quest](concept-art.md#filling-a-side-quest-1-notes-for-the-v6-implementor)
@@ -293,7 +293,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** the squad in order, the line shouted, the road from the fort to the place. **Sends:** nothing; "Call Back" on the board sends `ClearSquad`. **Moves:** all of it, about four seconds; a press skips.
 
 **Mid-quest** · step 5 · `screens/midquest-1-fight`, `screens/midquest-2-curio-check`, `screens/midquest-3-boss-appears`, `screens/midquest-4-boss-impact-freeze`, `screens/midquest-5-boss-held-frame`, `screens/midquest-6-move-cut-in`, `screens/midquest-7-merc-speaks`, `screens/midquest-8-merc-goes-down`, `screens/midquest-9-check-fails-prize-lost`, `screens/midquest-10-check-fails-injury`, `screens/midquest-12-item-breaks-a-mod`, `screens/midquest-13-envoy-speaks`, `screens/midquest-14-blood-moon`, `screens/midquest-15-dread-fog`; hits `fight-guide/01-plain` to `fight-guide/06-crit-resist`; a fight at home `quest/fort/fort-raid-smithy`; a prize `loot/found-on-a-quest` · [The mid-quest screen](concept-art.md#the-mid-quest-screen-15)
-- **Reads:** the facts of the week, in order: room, speaker and line, foes, each blow of `Fight`'s record, checks, prizes, wounds, the chance to win now. Nothing is worked out here.
+- **Reads:** the facts of the week, in order: room, speaker and line, foes, each blow of `Fight`'s record, checks and the XP they give, prizes, wounds, the chance to win now; under each fighter the health with its shield in blue, and how near the next attack is (4149). Nothing is worked out here.
 - **Sends:** nothing. Its buttons are the playback's: Auto, speed, pause, log, Skip battle, Skip quest.
 - **Moves:** everything; one player for all effects ([particles.md](particles.md) section 7). No frame may be lost. **Full:** the most figures on the stage with the longest list of effects at double speed.
 
@@ -561,11 +561,12 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `MoveStair` | Decorate | a stair is picked up like a decoration |
 | `PutOnCombinator` | the Warehouse's bench: a press on an empty place | the relic list as a panel |
 | `HandOver` of a relic | the side quest's drawer | relic rows in place of people |
-| `SetWish` | the notice on the Recruit building and the Captive Market | the picker's own signs for skill, people, gender; one of each lit |
+| `SetWish` | the notice on the Recruit building and the Captive Market | the picker's own signs for skill, people, gender; one skill, several peoples and both genders can be lit; a switch "for all recruits" (4149) |
 | `LetGo`, `Stay` on a captive; `Dismiss`, `Stay` on a merc | the button turns into the other, with the stamp | as on Who stays |
 | `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` | a merc's page, one button in one place | "Love Interest", then "Propose" with why not; a small heart when chosen |
 | `SetTryForAChild` | the avatar's Character page | one of its switches (4009) |
 | `SetOrientations`, `SetShownPeople` | Options | rows: seven steps each (4077); two switches |
+| none: the name of the music playing | Options, under the music's volume | one line of text (4149) |
 | `SetFlag`, `NameCompany` later | Options, "Company" | the page of the new company as a dialog |
 | `Drop` | Character, while something is drawn | "Stop" beside the progress |
 | `Answer` | none: only the session sends it | |
