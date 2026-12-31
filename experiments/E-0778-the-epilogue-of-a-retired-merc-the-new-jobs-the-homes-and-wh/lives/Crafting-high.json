@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"toymaker @ Shop",
+"carpenter @ Village",
+"instrument maker @ Workshop"
+],
+"w": [
+"toymaker @ Shop",
+"instrument maker @ Workshop",
+"carpenter @ Village"
+]
+},
+"innocent": {
+"m": [
+"toymaker @ Shop",
+"golem maker @ Wizard’s tower",
+"carpenter @ Village"
+],
+"w": [
+"toymaker @ Shop",
+"golem maker @ Wizard’s tower",
+"instrument maker @ Workshop"
+]
+},
+"gentle giant": {
+"m": [
+"toymaker @ Workshop",
+"carpenter @ Village",
+"stonemason @ Workshop"
+],
+"w": [
+"toymaker @ Workshop",
+"stonemason @ Workshop",
+"instrument maker @ Workshop"
+]
+},
+"team mom/dad": {
+"m": [
+"carpenter @ Village",
+"tunnel builder @ Mining town",
+"toymaker @ Shop"
+],
+"w": [
+"toymaker @ Shop",
+"tunnel builder @ Mining town",
+"architect @ Town house"
+]
+},
+"onee-san": {
+"w": [
+"toymaker @ Shop",
+"instrument maker @ Workshop",
+"architect @ Town house"
+]
+},
+"big brother": {
+"m": [
+"carpenter @ Village",
+"tunnel builder @ Mining town",
+"bowyer @ Workshop"
+]
+},
+"daddy": {
+"m": [
+"carpenter @ Village",
+"toymaker @ Workshop",
+"tunnel builder @ Mining town"
+]
+},
+"nice guy/girl": {
+"m": [
+"carpenter @ Village",
+"toymaker @ Shop",
+"clockmaker @ Workshop"
+],
+"w": [
+"carpenter @ Village",
+"toymaker @ Shop",
+"instrument maker @ Workshop"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"instrument maker @ Workshop",
+"bowyer @ Workshop",
+"toymaker @ Workshop"
+]
+},
+"gentleman": {
+"m": [
+"clockmaker @ Workshop",
+"architect @ Town house",
+"bowyer @ Workshop"
+]
+},
+"saint": {
+"m": [
+"stonemason @ Graveyard",
+"carpenter @ Village",
+"toymaker @ Workshop"
+],
+"w": [
+"stonemason @ Graveyard",
+"toymaker @ Workshop",
+"carpenter @ Village"
+]
+},
+"silent protector": {
+"m": [
+"golem maker @ Wizard’s tower",
+"stonemason @ Workshop",
+"tunnel builder @ Mining town"
+],
+"w": [
+"golem maker @ Wizard’s tower",
+"bowyer @ Cabin in the woods",
+"tunnel builder @ Mining town"
+]
+},
+"the reliable one": {
+"m": [
+"tunnel builder @ Mining town",
+"carpenter @ Village",
+"clockmaker @ Workshop"
+],
+"w": [
+"tunnel builder @ Mining town",
+"carpenter @ Workshop",
+"architect @ Town house"
+]
+},
+"scary softie": {
+"m": [
+"toymaker @ Shop",
+"stonemason @ Graveyard",
+"carpenter @ Workshop"
+],
+"w": [
+"toymaker @ Shop",
+"stonemason @ Graveyard",
+"bowyer @ Cabin in the woods"
+]
+},
+"deredere": {
+"m": [
+"toymaker @ Shop",
+"instrument maker @ Workshop",
+"carpenter @ Village"
+],
+"w": [
+"toymaker @ Shop",
+"instrument maker @ Workshop",
+"carpenter @ Village"
+]
+},
+"inudere": {
+"m": [
+"carpenter @ Village",
+"bowyer @ Workshop",
+"toymaker @ Shop"
+],
+"w": [
+"toymaker @ Shop",
+"golem maker @ Laboratory",
+"bowyer @ Workshop"
+]
+},
+"country soul": {
+"m": [
+"carpenter @ Village",
+"retiree @ Ranch",
+"bowyer @ Cabin in the woods"
+],
+"w": [
+"carpenter @ Village",
+"retiree @ Ranch",
+"instrument maker @ Workshop"
+]
+},
+"beast friend": {
+"m": [
+"toymaker @ Workshop",
+"bowyer @ Cabin in the woods",
+"retiree @ Ranch"
+],
+"w": [
+"toymaker @ Workshop",
+"carpenter @ Village",
+"retiree @ Ranch"
+]
+},
+"workaholic": {
+"m": [
+"clockmaker @ Workshop",
+"architect @ Town house",
+"inventor @ Laboratory"
+],
+"w": [
+"tunnel builder @ Town house",
+"clockmaker @ Workshop",
+"inventor @ Laboratory"
+]
+},
+"earnest rookie": {
+"m": [
+"carpenter @ Workshop",
+"bowyer @ Workshop",
+"tunnel builder @ Mining town"
+],
+"w": [
+"stonemason @ Workshop",
+"bowyer @ Workshop",
+"inventor @ Laboratory"
+]
+},
+"rookie": {
+"m": [
+"carpenter @ Village",
+"toymaker @ Workshop",
+"clockmaker @ Workshop"
+],
+"w": [
+"carpenter @ Workshop",
+"clockmaker @ Workshop",
+"bowyer @ Workshop"
+]
+},
+"idealist": {
+"m": [
+"architect @ Town house",
+"inventor @ Laboratory",
+"carpenter @ Village"
+],
+"w": [
+"architect @ Town house",
+"inventor @ Laboratory",
+"toymaker @ Shop"
+]
+},
+"hero worshipper": {
+"m": [
+"stonemason @ Workshop",
+"toymaker @ Shop",
+"bowyer @ Workshop"
+],
+"w": [
+"stonemason @ Workshop",
+"toymaker @ Shop",
+"bowyer @ Workshop"
+]
+},
+"loyal retainer": {
+"m": [
+"bowyer @ Workshop",
+"stonemason @ Graveyard",
+"clockmaker @ Workshop"
+],
+"w": [
+"bowyer @ Workshop",
+"stonemason @ Graveyard",
+"architect @ Town house"
+]
+},
+"blind loyalist": {
+"m": [
+"tunnel builder @ Mining town",
+"bowyer @ Workshop",
+"stonemason @ Workshop"
+],
+"w": [
+"tunnel builder @ Mining town",
+"bowyer @ Workshop",
+"carpenter @ Workshop"
+]
+},
+"by-the-book": {
+"m": [
+"architect @ Town house",
+"clockmaker @ Workshop",
+"tunnel builder @ Town house"
+],
+"w": [
+"architect @ Town house",
+"clockmaker @ Workshop",
+"tunnel builder @ Town house"
+]
+},
+"doormat": {
+"m": [
+"carpenter @ Village",
+"toymaker @ Workshop",
+"golem maker @ Laboratory"
+],
+"w": [
+"golem maker @ Laboratory",
+"toymaker @ Workshop",
+"clockmaker @ Workshop"
+]
+},
+"klutz": {
+"m": [
+"inventor @ Laboratory",
+"toymaker @ Shop",
+"golem maker @ Laboratory"
+],
+"w": [
+"inventor @ Laboratory",
+"toymaker @ Shop",
+"carpenter @ Village"
+]
+},
+"nerd": {
+"m": [
+"clockmaker @ Workshop",
+"inventor @ Laboratory",
+"golem maker @ Laboratory"
+],
+"w": [
+"inventor @ Laboratory",
+"clockmaker @ Workshop",
+"golem maker @ Laboratory"
+]
+},
+"brainwashed": {
+"m": [
+"golem maker @ Wizard’s tower",
+"clockmaker @ Workshop",
+"retiree @ Garden cottage"
+],
+"w": [
+"toymaker @ Workshop",
+"instrument maker @ Workshop",
+"retiree @ Garden cottage"
+]
+},
+"reformed villain": {
+"m": [
+"toymaker @ Shop",
+"tunnel builder @ Town house",
+"golem maker @ Wizard’s tower"
+],
+"w": [
+"toymaker @ Shop",
+"architect @ Town house",
+"golem maker @ Wizard’s tower"
+]
+},
+"dandere": {
+"m": [
+"instrument maker @ Workshop",
+"bowyer @ Cabin in the woods",
+"toymaker @ Workshop"
+],
+"w": [
+"instrument maker @ Workshop",
+"clockmaker @ Workshop",
+"toymaker @ Workshop"
+]
+},
+"shrinking violet": {
+"m": [
+"clockmaker @ Workshop",
+"bowyer @ Cabin in the woods",
+"golem maker @ Wizard’s tower"
+],
+"w": [
+"instrument maker @ Workshop",
+"clockmaker @ Workshop",
+"stonemason @ Graveyard"
+]
+},
+"hajidere": {
+"m": [
+"instrument maker @ Workshop",
+"carpenter @ Workshop",
+"clockmaker @ Workshop"
+],
+"w": [
+"toymaker @ Workshop",
+"instrument maker @ Workshop",
+"bowyer @ Workshop"
+]
+},
+"recluse": {
+"m": [
+"clockmaker @ Workshop",
+"bowyer @ Cabin in the woods",
+"golem maker @ Wizard’s tower"
+],
+"w": [
+"golem maker @ Wizard’s tower",
+"bowyer @ Cabin in the woods",
+"stonemason @ Graveyard"
+]
+},
+"coward": {
+"m": [
+"architect @ Town house",
+"clockmaker @ Workshop",
+"golem maker @ Laboratory"
+],
+"w": [
+"golem maker @ Laboratory",
+"architect @ Town house",
+"toymaker @ Shop"
+]
+},
+"nervous wreck": {
+"m": [
+"clockmaker @ Workshop",
+"architect @ Town house",
+"tunnel builder @ Town house"
+],
+"w": [
+"architect @ Town house",
+"golem maker @ Laboratory",
+"clockmaker @ Workshop"
+]
+},
+"paranoid": {
+"m": [
+"golem maker @ Wizard’s tower",
+"tunnel builder @ Town house",
+"inventor @ Laboratory"
+],
+"w": [
+"tunnel builder @ Town house",
+"golem maker @ Wizard’s tower",
+"bowyer @ Cabin in the woods"
+]
+},
+"superstitious": {
+"m": [
+"stonemason @ Graveyard",
+"tunnel builder @ Mining town",
+"carpenter @ Village"
+],
+"w": [
+"stonemason @ Graveyard",
+"toymaker @ Workshop",
+"carpenter @ Village"
+]
+},
+"reluctant hero": {
+"m": [
+"retiree @ Garden cottage",
+"carpenter @ Village",
+"tunnel builder @ Mining town"
+],
+"w": [
+"retiree @ Garden cottage",
+"clockmaker @ Workshop",
+"tunnel builder @ Mining town"
+]
+},
+"genki": {
+"m": [
+"toymaker @ Shop",
+"inventor @ Laboratory",
+"tunnel builder @ Mining town"
+],
+"w": [
+"toymaker @ Shop",
+"inventor @ Laboratory",
+"carpenter @ Village"
+]
+},
+"hot-blooded": {
+"m": [
+"tunnel builder @ Mining town",
+"inventor @ Laboratory",
+"stonemason @ Workshop"
+],
+"w": [
+"tunnel builder @ Mining town",
+"inventor @ Laboratory",
+"bowyer @ Workshop"
+]
+},
+"boisterous bruiser": {
+"m": [
+"tunnel builder @ Mining town",
+"carpenter @ Village",
+"instrument maker @ Workshop"
+],
+"w": [
+"tunnel builder @ Mining town",
+"stonemason @ Workshop",
+"instrument maker @ Workshop"
+]
+},
+"himbo": {
+"m": [
+"carpenter @ Village",
+"stonemason @ Workshop",
+"toymaker @ Shop"
+]
+},
+"bimbo": {
+"w": [
+"toymaker @ Shop",
+"rich idler @ Manor",
+"instrument maker @ Workshop"
+]
+},
+"airhead": {
+"m": [
+"toymaker @ Workshop",
+"instrument maker @ Workshop",
+"inventor @ Laboratory"
+],
+"w": [
+"toymaker @ Workshop",
+"instrument maker @ Workshop",
+"golem maker @ Wizard’s tower"
+]
+},
+"gyaru": {
+"w": [
+"toymaker @ Shop",
+"architect @ Town house",
+"golem maker @ Laboratory"
+]
+},
+"tomboy": {
+"w": [
+"bowyer @ Workshop",
+"carpenter @ Village",
+"tunnel builder @ Mining town"
+]
+},
+"dumb muscle": {
+"m": [
+"stonemason @ Workshop",
+"tunnel builder @ Mining town",
+"carpenter @ Village"
+],
+"w": [
+"stonemason @ Workshop",
+"tunnel builder @ Mining town",
+"carpenter @ Village"
+]
+},
+"wild barbarian": {
+"m": [
+"bowyer @ Cabin in the woods",
+"instrument maker @ Workshop",
+"stonemason @ Workshop"
+],
+"w": [
+"bowyer @ Cabin in the woods",
+"instrument maker @ Workshop",
+"carpenter @ Village"
+]
+},
+"joker": {
+"m": [
+"toymaker @ Shop",
+"stonemason @ Graveyard",
+"inventor @ Laboratory"
+],
+"w": [
+"toymaker @ Shop",
+"stonemason @ Graveyard",
+"clockmaker @ Workshop"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"inventor @ Laboratory",
+"architect @ Town house",
+"golem maker @ Wizard’s tower"
+],
+"w": [
+"inventor @ Laboratory",
+"clockmaker @ Workshop",
+"golem maker @ Wizard’s tower"
+]
+},
+"free spirit": {
+"m": [
+"bowyer @ Cabin in the woods",
+"instrument maker @ Workshop",
+"retiree @ Fishing village"
+],
+"w": [
+"instrument maker @ Workshop",
+"bowyer @ Cabin in the woods",
+"retiree @ Fishing village"
+]
+},
+"thrill-seeker": {
+"m": [
+"tunnel builder @ Mining town",
+"inventor @ Laboratory",
+"architect @ Town house"
+],
+"w": [
+"inventor @ Laboratory",
+"tunnel builder @ Mining town",
+"stonemason @ Workshop"
+]
+},
+"showman": {
+"m": [
+"inventor @ Laboratory",
+"toymaker @ Shop",
+"golem maker @ Laboratory"
+],
+"w": [
+"inventor @ Laboratory",
+"instrument maker @ Workshop",
+"architect @ Town house"
+]
+},
+"chatterbox": {
+"m": [
+"toymaker @ Shop",
+"carpenter @ Village",
+"clockmaker @ Workshop"
+],
+"w": [
+"toymaker @ Shop",
+"golem maker @ Laboratory",
+"carpenter @ Village"
+]
+},
+"tsundere": {
+"m": [
+"toymaker @ Shop",
+"bowyer @ Workshop",
+"clockmaker @ Workshop"
+],
+"w": [
+"toymaker @ Shop",
+"carpenter @ Workshop",
+"instrument maker @ Workshop"
+]
+},
+"ojou-sama": {
+"w": [
+"architect @ Town house",
+"tunnel builder @ Mining town",
+"instrument maker @ Workshop"
+]
+},
+"himedere": {
+"w": [
+"golem maker @ Wizard’s tower",
+"rich idler @ Manor",
+"toymaker @ Shop"
+]
+},
+"kamidere": {
+"m": [
+"golem maker @ Wizard’s tower",
+"architect @ Town house",
+"stonemason @ Workshop"
+],
+"w": [
+"golem maker @ Wizard’s tower",
+"architect @ Town house",
+"clockmaker @ Workshop"
+]
+},
+"narcissist": {
+"m": [
+"stonemason @ Workshop",
+"architect @ Town house",
+"golem maker @ Laboratory"
+],
+"w": [
+"stonemason @ Workshop",
+"toymaker @ Shop",
+"architect @ Town house"
+]
+},
+"aloof prince": {
+"m": [
+"instrument maker @ Workshop",
+"architect @ Town house",
+"clockmaker @ Workshop"
+]
+},
+"proud warrior": {
+"m": [
+"bowyer @ Workshop",
+"stonemason @ Graveyard",
+"instrument maker @ Workshop"
+],
+"w": [
+"bowyer @ Workshop",
+"stonemason @ Graveyard",
+"carpenter @ Workshop"
+]
+},
+"know-it-all": {
+"m": [
+"clockmaker @ Workshop",
+"architect @ Town house",
+"inventor @ Laboratory"
+],
+"w": [
+"architect @ Town house",
+"clockmaker @ Workshop",
+"instrument maker @ Workshop"
+]
+},
+"genius": {
+"m": [
+"inventor @ Laboratory",
+"golem maker @ Laboratory",
+"architect @ Town house"
+],
+"w": [
+"inventor @ Laboratory",
+"clockmaker @ Workshop",
+"tunnel builder @ Town house"
+]
+},
+"smug": {
+"m": [
+"architect @ Town house",
+"inventor @ Laboratory",
+"clockmaker @ Workshop"
+],
+"w": [
+"architect @ Town house",
+"inventor @ Laboratory",
+"golem maker @ Wizard’s tower"
+]
+},
+"snob": {
+"m": [
+"architect @ Town house",
+"instrument maker @ Workshop",
+"clockmaker @ Workshop"
+],
+"w": [
+"architect @ Town house",
+"instrument maker @ Workshop",
+"rich idler @ Manor"
+]
+},
+"queen bee": {
+"w": [
+"architect @ Town house",
+"toymaker @ Shop",
+"instrument maker @ Workshop"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"toymaker @ Shop",
+"golem maker @ Laboratory"
+],
+"w": [
+"rich idler @ Manor",
+"toymaker @ Shop",
+"golem maker @ Laboratory"
+]
+},
+"rival": {
+"m": [
+"bowyer @ Workshop",
+"inventor @ Laboratory",
+"carpenter @ Workshop"
+],
+"w": [
+"bowyer @ Workshop",
+"inventor @ Laboratory",
+"architect @ Town house"
+]
+},
+"born leader": {
+"m": [
+"tunnel builder @ Mining town",
+"architect @ Town house",
+"carpenter @ Village"
+],
+"w": [
+"tunnel builder @ Mining town",
+"architect @ Town house",
+"stonemason @ Workshop"
+]
+},
+"ambitious": {
+"m": [
+"architect @ Town house",
+"tunnel builder @ Town house",
+"inventor @ Laboratory"
+],
+"w": [
+"architect @ Town house",
+"inventor @ Laboratory",
+"tunnel builder @ Town house"
+]
+},
+"aesthete": {
+"m": [
+"architect @ Town house",
+"instrument maker @ Workshop",
+"stonemason @ Graveyard"
+],
+"w": [
+"architect @ Town house",
+"instrument maker @ Workshop",
+"stonemason @ Workshop"
+]
+},
+"perfectionist": {
+"m": [
+"clockmaker @ Workshop",
+"instrument maker @ Workshop",
+"bowyer @ Workshop"
+],
+"w": [
+"clockmaker @ Workshop",
+"instrument maker @ Workshop",
+"stonemason @ Workshop"
+]
+},
+"control freak": {
+"m": [
+"clockmaker @ Workshop",
+"golem maker @ Laboratory",
+"architect @ Town house"
+],
+"w": [
+"architect @ Town house",
+"clockmaker @ Workshop",
+"tunnel builder @ Town house"
+]
+},
+"disciplinarian": {
+"m": [
+"tunnel builder @ Mining town",
+"clockmaker @ Workshop",
+"bowyer @ Workshop"
+],
+"w": [
+"tunnel builder @ Mining town",
+"clockmaker @ Workshop",
+"stonemason @ Workshop"
+]
+},
+"kuudere": {
+"m": [
+"clockmaker @ Workshop",
+"golem maker @ Laboratory",
+"bowyer @ Cabin in the woods"
+],
+"w": [
+"clockmaker @ Workshop",
+"golem maker @ Laboratory",
+"toymaker @ Workshop"
+]
+},
+"ice queen/king": {
+"m": [
+"golem maker @ Wizard’s tower",
+"clockmaker @ Workshop",
+"stonemason @ Graveyard"
+],
+"w": [
+"golem maker @ Wizard’s tower",
+"architect @ Town house",
+"clockmaker @ Workshop"
+]
+},
+"lone wolf": {
+"m": [
+"bowyer @ Cabin in the woods",
+"stonemason @ Graveyard",
+"carpenter @ Workshop"
+],
+"w": [
+"bowyer @ Cabin in the woods",
+"stonemason @ Graveyard",
+"inventor @ Laboratory"
+]
+},
+"mysterious": {
+"m": [
+"golem maker @ Wizard’s tower",
+"clockmaker @ Workshop",
+"stonemason @ Graveyard"
+],
+"w": [
+"golem maker @ Wizard’s tower",
+"tunnel builder @ Town house",
+"stonemason @ Graveyard"
+]
+},
+"cool guy/girl": {
+"m": [
+"instrument maker @ Workshop",
+"bowyer @ Cabin in the woods",
+"carpenter @ Workshop"
+],
+"w": [
+"instrument maker @ Workshop",
+"bowyer @ Workshop",
+"inventor @ Laboratory"
+]
+},
+"the stoic": {
+"m": [
+"stonemason @ Graveyard",
+"tunnel builder @ Mining town",
+"bowyer @ Cabin in the woods"
+],
+"w": [
+"stonemason @ Graveyard",
+"tunnel builder @ Mining town",
+"clockmaker @ Workshop"
+]
+},
+"consummate professional": {
+"m": [
+"architect @ Town house",
+"clockmaker @ Workshop",
+"tunnel builder @ Town house"
+],
+"w": [
+"tunnel builder @ Town house",
+"clockmaker @ Workshop",
+"bowyer @ Workshop"
+]
+},
+"zen master": {
+"m": [
+"bowyer @ Cabin in the woods",
+"instrument maker @ Workshop",
+"retiree @ Hot spring"
+],
+"w": [
+"instrument maker @ Workshop",
+"stonemason @ Workshop",
+"retiree @ Hot spring"
+]
+},
+"tough survivor": {
+"m": [
+"bowyer @ Cabin in the woods",
+"tunnel builder @ Mining town",
+"carpenter @ Village"
+],
+"w": [
+"bowyer @ Cabin in the woods",
+"tunnel builder @ Mining town",
+"stonemason @ Workshop"
+]
+},
+"old hand": {
+"m": [
+"carpenter @ Workshop",
+"bowyer @ Workshop",
+"tunnel builder @ Mining town"
+],
+"w": [
+"bowyer @ Workshop",
+"carpenter @ Workshop",
+"stonemason @ Workshop"
+]
+},
+"haunted veteran": {
+"m": [
+"stonemason @ Graveyard",
+"bowyer @ Cabin in the woods",
+"toymaker @ Workshop"
+],
+"w": [
+"stonemason @ Graveyard",
+"instrument maker @ Workshop",
+"carpenter @ Village"
+]
+},
+"penitent": {
+"m": [
+"stonemason @ Graveyard",
+"tunnel builder @ Mining town",
+"carpenter @ Village"
+],
+"w": [
+"stonemason @ Graveyard",
+"carpenter @ Village",
+"toymaker @ Workshop"
+]
+},
+"death seeker": {
+"m": [
+"tunnel builder @ Mining town",
+"stonemason @ Graveyard",
+"inventor @ Laboratory"
+],
+"w": [
+"tunnel builder @ Mining town",
+"stonemason @ Graveyard",
+"bowyer @ Cabin in the woods"
+]
+},
+"jaded": {
+"m": [
+"clockmaker @ Workshop",
+"stonemason @ Graveyard",
+"golem maker @ Laboratory"
+],
+"w": [
+"golem maker @ Laboratory",
+"clockmaker @ Workshop",
+"retiree @ Hot spring"
+]
+},
+"outsider": {
+"m": [
+"architect @ Town house",
+"instrument maker @ Workshop",
+"carpenter @ Village"
+],
+"w": [
+"instrument maker @ Workshop",
+"inventor @ Laboratory",
+"carpenter @ Village"
+]
+},
+"empty one": {
+"m": [
+"golem maker @ Wizard’s tower",
+"clockmaker @ Workshop",
+"stonemason @ Graveyard"
+],
+"w": [
+"golem maker @ Laboratory",
+"toymaker @ Workshop",
+"stonemason @ Graveyard"
+]
+},
+"ancient one": {
+"m": [
+"clockmaker @ Workshop",
+"stonemason @ Graveyard",
+"bowyer @ Cabin in the woods"
+],
+"w": [
+"stonemason @ Graveyard",
+"instrument maker @ Workshop",
+"golem maker @ Wizard’s tower"
+]
+},
+"jerk": {
+"m": [
+"architect @ Town house",
+"golem maker @ Laboratory",
+"inventor @ Laboratory"
+],
+"w": [
+"architect @ Town house",
+"golem maker @ Laboratory",
+"bowyer @ Workshop"
+]
+},
+"grump": {
+"m": [
+"carpenter @ Village",
+"clockmaker @ Workshop",
+"toymaker @ Workshop"
+],
+"w": [
+"carpenter @ Village",
+"bowyer @ Cabin in the woods",
+"toymaker @ Workshop"
+]
+},
+"hinedere": {
+"m": [
+"clockmaker @ Workshop",
+"architect @ Town house",
+"instrument maker @ Workshop"
+],
+"w": [
+"architect @ Town house",
+"golem maker @ Laboratory",
+"instrument maker @ Workshop"
+]
+},
+"blunt": {
+"m": [
+"architect @ Town house",
+"stonemason @ Workshop",
+"carpenter @ Village"
+],
+"w": [
+"tunnel builder @ Town house",
+"stonemason @ Workshop",
+"carpenter @ Workshop"
+]
+},
+"bad boy": {
+"m": [
+"instrument maker @ Workshop",
+"inventor @ Laboratory",
+"bowyer @ Workshop"
+]
+},
+"bully": {
+"m": [
+"tunnel builder @ Mining town",
+"golem maker @ Laboratory",
+"stonemason @ Workshop"
+],
+"w": [
+"golem maker @ Laboratory",
+"tunnel builder @ Mining town",
+"bowyer @ Workshop"
+]
+},
+"sourpuss": {
+"m": [
+"stonemason @ Graveyard",
+"clockmaker @ Workshop",
+"architect @ Town house"
+],
+"w": [
+"stonemason @ Graveyard",
+"clockmaker @ Workshop",
+"tunnel builder @ Mining town"
+]
+},
+"cynic": {
+"m": [
+"stonemason @ Graveyard",
+"architect @ Town house",
+"tunnel builder @ Town house"
+],
+"w": [
+"golem maker @ Laboratory",
+"stonemason @ Graveyard",
+"clockmaker @ Workshop"
+]
+},
+"deadpan snarker": {
+"m": [
+"inventor @ Laboratory",
+"tunnel builder @ Mining town",
+"stonemason @ Graveyard"
+],
+"w": [
+"inventor @ Laboratory",
+"architect @ Town house",
+"stonemason @ Graveyard"
+]
+},
+"curmudgeon": {
+"m": [
+"carpenter @ Workshop",
+"clockmaker @ Workshop",
+"bowyer @ Workshop"
+],
+"w": [
+"carpenter @ Workshop",
+"toymaker @ Shop",
+"instrument maker @ Workshop"
+]
+},
+"shundere": {
+"m": [
+"instrument maker @ Workshop",
+"toymaker @ Workshop",
+"golem maker @ Wizard’s tower"
+],
+"w": [
+"instrument maker @ Workshop",
+"toymaker @ Workshop",
+"stonemason @ Graveyard"
+]
+},
+"delinquent": {
+"m": [
+"carpenter @ Workshop",
+"tunnel builder @ Mining town",
+"toymaker @ Workshop"
+],
+"w": [
+"carpenter @ Workshop",
+"instrument maker @ Workshop",
+"toymaker @ Workshop"
+]
+},
+"smug tease": {
+"m": [
+"toymaker @ Shop",
+"inventor @ Laboratory",
+"bowyer @ Workshop"
+],
+"w": [
+"toymaker @ Shop",
+"inventor @ Laboratory",
+"bowyer @ Workshop"
+]
+},
+"tease": {
+"m": [
+"toymaker @ Shop",
+"carpenter @ Village",
+"instrument maker @ Workshop"
+],
+"w": [
+"toymaker @ Shop",
+"bowyer @ Workshop",
+"carpenter @ Village"
+]
+},
+"hothead": {
+"m": [
+"stonemason @ Workshop",
+"tunnel builder @ Mining town",
+"inventor @ Laboratory"
+],
+"w": [
+"inventor @ Laboratory",
+"stonemason @ Workshop",
+"carpenter @ Workshop"
+]
+},
+"envious one": {
+"m": [
+"architect @ Town house",
+"clockmaker @ Workshop",
+"instrument maker @ Workshop"
+],
+"w": [
+"toymaker @ Shop",
+"architect @ Town house",
+"instrument maker @ Workshop"
+]
+},
+"sadist": {
+"m": [
+"golem maker @ Laboratory",
+"stonemason @ Graveyard",
+"inventor @ Laboratory"
+],
+"w": [
+"golem maker @ Laboratory",
+"clockmaker @ Workshop",
+"bowyer @ Workshop"
+]
+},
+"yandere": {
+"m": [
+"golem maker @ Wizard’s tower",
+"clockmaker @ Workshop",
+"carpenter @ Workshop"
+],
+"w": [
+"toymaker @ Workshop",
+"golem maker @ Wizard’s tower",
+"instrument maker @ Workshop"
+]
+},
+"psycho": {
+"m": [
+"inventor @ Laboratory",
+"golem maker @ Laboratory",
+"carpenter @ Workshop"
+],
+"w": [
+"inventor @ Laboratory",
+"golem maker @ Laboratory",
+"stonemason @ Graveyard"
+]
+},
+"blood knight": {
+"m": [
+"golem maker @ Laboratory",
+"bowyer @ Workshop",
+"tunnel builder @ Mining town"
+],
+"w": [
+"golem maker @ Laboratory",
+"bowyer @ Workshop",
+"stonemason @ Workshop"
+]
+},
+"masochist": {
+"m": [
+"tunnel builder @ Mining town",
+"inventor @ Laboratory",
+"stonemason @ Workshop"
+],
+"w": [
+"tunnel builder @ Mining town",
+"inventor @ Laboratory",
+"golem maker @ Laboratory"
+]
+},
+"affably evil": {
+"m": [
+"stonemason @ Graveyard",
+"clockmaker @ Workshop",
+"toymaker @ Shop"
+],
+"w": [
+"stonemason @ Graveyard",
+"toymaker @ Shop",
+"architect @ Town house"
+]
+},
+"vengeful": {
+"m": [
+"bowyer @ Cabin in the woods",
+"stonemason @ Graveyard",
+"golem maker @ Wizard’s tower"
+],
+"w": [
+"bowyer @ Cabin in the woods",
+"stonemason @ Graveyard",
+"clockmaker @ Workshop"
+]
+},
+"berserker": {
+"m": [
+"stonemason @ Workshop",
+"carpenter @ Workshop",
+"tunnel builder @ Mining town"
+],
+"w": [
+"stonemason @ Workshop",
+"bowyer @ Cabin in the woods",
+"instrument maker @ Workshop"
+]
+},
+"loose cannon": {
+"m": [
+"inventor @ Laboratory",
+"tunnel builder @ Mining town",
+"golem maker @ Laboratory"
+],
+"w": [
+"inventor @ Laboratory",
+"tunnel builder @ Mining town",
+"carpenter @ Workshop"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"tunnel builder @ Town house",
+"golem maker @ Laboratory",
+"bowyer @ Workshop"
+],
+"w": [
+"tunnel builder @ Town house",
+"golem maker @ Laboratory",
+"architect @ Town house"
+]
+},
+"knight templar": {
+"m": [
+"stonemason @ Workshop",
+"golem maker @ Wizard’s tower",
+"clockmaker @ Workshop"
+],
+"w": [
+"architect @ Town house",
+"golem maker @ Wizard’s tower",
+"bowyer @ Workshop"
+]
+},
+"mad scientist": {
+"m": [
+"inventor @ Laboratory",
+"golem maker @ Wizard’s tower",
+"tunnel builder @ Town house"
+],
+"w": [
+"inventor @ Laboratory",
+"golem maker @ Wizard’s tower",
+"toymaker @ Workshop"
+]
+},
+"obsessive": {
+"m": [
+"clockmaker @ Workshop",
+"toymaker @ Workshop",
+"instrument maker @ Workshop"
+],
+"w": [
+"clockmaker @ Workshop",
+"toymaker @ Workshop",
+"golem maker @ Laboratory"
+]
+},
+"trickster": {
+"m": [
+"toymaker @ Shop",
+"inventor @ Laboratory",
+"architect @ Town house"
+],
+"w": [
+"toymaker @ Shop",
+"clockmaker @ Workshop",
+"inventor @ Laboratory"
+]
+},
+"schemer": {
+"m": [
+"architect @ Town house",
+"clockmaker @ Workshop",
+"tunnel builder @ Town house"
+],
+"w": [
+"architect @ Town house",
+"tunnel builder @ Town house",
+"toymaker @ Shop"
+]
+},
+"manipulator": {
+"m": [
+"architect @ Town house",
+"golem maker @ Wizard’s tower",
+"toymaker @ Shop"
+],
+"w": [
+"golem maker @ Wizard’s tower",
+"architect @ Town house",
+"instrument maker @ Workshop"
+]
+},
+"rogue": {
+"m": [
+"tunnel builder @ Town house",
+"clockmaker @ Workshop",
+"bowyer @ Cabin in the woods"
+],
+"w": [
+"tunnel builder @ Town house",
+"inventor @ Laboratory",
+"toymaker @ Shop"
+]
+},
+"flatterer": {
+"m": [
+"architect @ Town house",
+"stonemason @ Workshop",
+"instrument maker @ Workshop"
+],
+"w": [
+"architect @ Town house",
+"stonemason @ Workshop",
+"toymaker @ Shop"
+]
+},
+"two-faced": {
+"m": [
+"architect @ Town house",
+"toymaker @ Shop",
+"stonemason @ Graveyard"
+],
+"w": [
+"toymaker @ Shop",
+"architect @ Town house",
+"clockmaker @ Workshop"
+]
+},
+"smooth talker": {
+"m": [
+"architect @ Town house",
+"inventor @ Laboratory",
+"instrument maker @ Workshop"
+],
+"w": [
+"architect @ Town house",
+"inventor @ Laboratory",
+"toymaker @ Shop"
+]
+},
+"opportunist": {
+"m": [
+"tunnel builder @ Town house",
+"inventor @ Laboratory",
+"architect @ Town house"
+],
+"w": [
+"inventor @ Laboratory",
+"tunnel builder @ Town house",
+"stonemason @ Graveyard"
+]
+},
+"heartless sellsword": {
+"m": [
+"bowyer @ Workshop",
+"golem maker @ Laboratory",
+"stonemason @ Graveyard"
+],
+"w": [
+"bowyer @ Workshop",
+"golem maker @ Laboratory",
+"tunnel builder @ Town house"
+]
+},
+"mercenary professional": {
+"m": [
+"bowyer @ Workshop",
+"carpenter @ Workshop",
+"tunnel builder @ Town house"
+],
+"w": [
+"bowyer @ Workshop",
+"carpenter @ Workshop",
+"architect @ Town house"
+]
+},
+"miser": {
+"m": [
+"clockmaker @ Workshop",
+"tunnel builder @ Mining town",
+"golem maker @ Laboratory"
+],
+"w": [
+"clockmaker @ Workshop",
+"golem maker @ Laboratory",
+"carpenter @ Workshop"
+]
+},
+"kanedere": {
+"m": [
+"architect @ Town house",
+"rich idler @ Manor",
+"clockmaker @ Workshop"
+],
+"w": [
+"rich idler @ Manor",
+"clockmaker @ Workshop",
+"tunnel builder @ Mining town"
+]
+},
+"freeloader": {
+"m": [
+"rich idler @ Manor",
+"carpenter @ Village",
+"golem maker @ Laboratory"
+],
+"w": [
+"rich idler @ Manor",
+"carpenter @ Village",
+"golem maker @ Laboratory"
+]
+},
+"gambler": {
+"m": [
+"inventor @ Laboratory",
+"tunnel builder @ Mining town",
+"toymaker @ Workshop"
+],
+"w": [
+"inventor @ Laboratory",
+"tunnel builder @ Mining town",
+"bowyer @ Workshop"
+]
+},
+"spendthrift": {
+"m": [
+"toymaker @ Shop",
+"inventor @ Laboratory",
+"rich idler @ Manor"
+],
+"w": [
+"toymaker @ Shop",
+"architect @ Town house",
+"rich idler @ Manor"
+]
+},
+"glutton": {
+"m": [
+"carpenter @ Village",
+"tunnel builder @ Mining town",
+"inventor @ Laboratory"
+],
+"w": [
+"carpenter @ Village",
+"tunnel builder @ Mining town",
+"retiree @ Village"
+]
+},
+"foodie": {
+"m": [
+"inventor @ Laboratory",
+"carpenter @ Village",
+"retiree @ Fishing village"
+],
+"w": [
+"inventor @ Laboratory",
+"carpenter @ Village",
+"retiree @ Town house"
+]
+},
+"slacker": {
+"m": [
+"golem maker @ Laboratory",
+"retiree @ Fishing village",
+"inventor @ Laboratory"
+],
+"w": [
+"golem maker @ Laboratory",
+"retiree @ Hot spring",
+"inventor @ Laboratory"
+]
+},
+"laid-back": {
+"m": [
+"instrument maker @ Workshop",
+"retiree @ Fishing village",
+"carpenter @ Village"
+],
+"w": [
+"instrument maker @ Workshop",
+"retiree @ Fishing village",
+"bowyer @ Cabin in the woods"
+]
+},
+"nemuidere": {
+"m": [
+"golem maker @ Wizard’s tower",
+"carpenter @ Workshop",
+"retiree @ Hot spring"
+],
+"w": [
+"toymaker @ Workshop",
+"golem maker @ Wizard’s tower",
+"retiree @ Hot spring"
+]
+},
+"drunkard": {
+"m": [
+"instrument maker @ Workshop",
+"carpenter @ Village",
+"tunnel builder @ Mining town"
+],
+"w": [
+"instrument maker @ Workshop",
+"inventor @ Laboratory",
+"carpenter @ Village"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"carpenter @ Village",
+"toymaker @ Shop",
+"bowyer @ Workshop"
+],
+"w": [
+"carpenter @ Village",
+"toymaker @ Shop",
+"stonemason @ Workshop"
+]
+},
+"zealot": {
+"m": [
+"stonemason @ Graveyard",
+"architect @ Town house",
+"instrument maker @ Workshop"
+],
+"w": [
+"stonemason @ Graveyard",
+"architect @ Town house",
+"instrument maker @ Workshop"
+]
+},
+"crusader": {
+"m": [
+"bowyer @ Workshop",
+"stonemason @ Workshop",
+"architect @ Town house"
+],
+"w": [
+"bowyer @ Workshop",
+"stonemason @ Workshop",
+"instrument maker @ Workshop"
+]
+},
+"knight in shining armor": {
+"m": [
+"toymaker @ Shop",
+"bowyer @ Workshop",
+"architect @ Town house"
+],
+"w": [
+"toymaker @ Shop",
+"bowyer @ Workshop",
+"carpenter @ Village"
+]
+},
+"honor-bound": {
+"m": [
+"stonemason @ Graveyard",
+"clockmaker @ Workshop",
+"tunnel builder @ Town house"
+],
+"w": [
+"stonemason @ Graveyard",
+"clockmaker @ Workshop",
+"bowyer @ Workshop"
+]
+},
+"braggart": {
+"m": [
+"inventor @ Laboratory",
+"bowyer @ Workshop",
+"toymaker @ Shop"
+],
+"w": [
+"architect @ Town house",
+"bowyer @ Workshop",
+"inventor @ Laboratory"
+]
+},
+"paper tiger": {
+"m": [
+"golem maker @ Wizard’s tower",
+"toymaker @ Shop",
+"carpenter @ Workshop"
+],
+"w": [
+"golem maker @ Wizard’s tower",
+"toymaker @ Shop",
+"stonemason @ Workshop"
+]
+},
+"chuunibyou": {
+"m": [
+"golem maker @ Wizard’s tower",
+"stonemason @ Graveyard",
+"bowyer @ Cabin in the woods"
+],
+"w": [
+"golem maker @ Wizard’s tower",
+"stonemason @ Graveyard",
+"clockmaker @ Workshop"
+]
+},
+"chuunibyou hero": {
+"m": [
+"toymaker @ Shop",
+"bowyer @ Workshop",
+"inventor @ Laboratory"
+],
+"w": [
+"toymaker @ Shop",
+"bowyer @ Workshop",
+"golem maker @ Laboratory"
+]
+},
+"chuunibyou villain": {
+"m": [
+"golem maker @ Wizard’s tower",
+"toymaker @ Shop",
+"inventor @ Laboratory"
+],
+"w": [
+"golem maker @ Wizard’s tower",
+"toymaker @ Shop",
+"tunnel builder @ Town house"
+]
+},
+"mood swinger": {
+"m": [
+"instrument maker @ Workshop",
+"inventor @ Laboratory",
+"architect @ Town house"
+],
+"w": [
+"instrument maker @ Workshop",
+"inventor @ Laboratory",
+"stonemason @ Workshop"
+]
+},
+"stepford smiler": {
+"m": [
+"toymaker @ Shop",
+"clockmaker @ Workshop",
+"carpenter @ Village"
+],
+"w": [
+"toymaker @ Shop",
+"clockmaker @ Workshop",
+"architect @ Town house"
+]
+},
+"crybaby": {
+"m": [
+"toymaker @ Shop",
+"carpenter @ Village",
+"instrument maker @ Workshop"
+],
+"w": [
+"toymaker @ Shop",
+"clockmaker @ Workshop",
+"carpenter @ Village"
+]
+},
+"bard": {
+"m": [
+"instrument maker @ Workshop",
+"stonemason @ Graveyard",
+"toymaker @ Shop"
+],
+"w": [
+"instrument maker @ Workshop",
+"stonemason @ Graveyard",
+"clockmaker @ Workshop"
+]
+},
+"lecher": {
+"m": [
+"stonemason @ Workshop",
+"retiree @ Hot spring",
+"carpenter @ Village"
+],
+"w": [
+"stonemason @ Workshop",
+"retiree @ Hot spring",
+"tunnel builder @ Mining town"
+]
+},
+"lusty": {
+"m": [
+"instrument maker @ Workshop",
+"carpenter @ Village",
+"stonemason @ Workshop"
+],
+"w": [
+"carpenter @ Village",
+"instrument maker @ Workshop",
+"tunnel builder @ Mining town"
+]
+},
+"casanova": {
+"m": [
+"instrument maker @ Workshop",
+"architect @ Town house",
+"clockmaker @ Workshop"
+],
+"w": [
+"instrument maker @ Workshop",
+"architect @ Town house",
+"stonemason @ Workshop"
+]
+},
+"femme fatale": {
+"w": [
+"clockmaker @ Workshop",
+"rich idler @ Manor",
+"tunnel builder @ Town house"
+]
+},
+"yottadere": {
+"m": [
+"instrument maker @ Workshop",
+"carpenter @ Village",
+"clockmaker @ Workshop"
+],
+"w": [
+"toymaker @ Workshop",
+"instrument maker @ Workshop",
+"carpenter @ Village"
+]
+},
+"kekkondere": {
+"m": [
+"carpenter @ Village",
+"toymaker @ Shop",
+"architect @ Town house"
+],
+"w": [
+"toymaker @ Shop",
+"architect @ Town house",
+"instrument maker @ Workshop"
+]
+},
+"shameless flirt": {
+"m": [
+"instrument maker @ Workshop",
+"carpenter @ Village",
+"bowyer @ Workshop"
+],
+"w": [
+"instrument maker @ Workshop",
+"toymaker @ Shop",
+"bowyer @ Workshop"
+]
+},
+"secret pervert": {
+"m": [
+"stonemason @ Workshop",
+"clockmaker @ Workshop",
+"architect @ Town house"
+],
+"w": [
+"stonemason @ Workshop",
+"clockmaker @ Workshop",
+"instrument maker @ Workshop"
+]
+}
+}

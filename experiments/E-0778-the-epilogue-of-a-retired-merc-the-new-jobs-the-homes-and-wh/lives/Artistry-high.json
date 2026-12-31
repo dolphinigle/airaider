@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"cake maker @ Bakery",
+"instrument maker @ Workshop",
+"singer @ Tavern"
+],
+"w": [
+"cake maker @ Bakery",
+"tapestry weaver @ Workshop",
+"singer @ Theatre"
+]
+},
+"innocent": {
+"m": [
+"juggler @ Circus",
+"cake maker @ Bakery",
+"painter @ Art studio"
+],
+"w": [
+"dancer @ Theatre",
+"painter @ Art studio",
+"juggler @ Circus"
+]
+},
+"gentle giant": {
+"m": [
+"cake maker @ Bakery",
+"instrument maker @ Workshop",
+"sculptor @ Art studio"
+],
+"w": [
+"tapestry weaver @ Workshop",
+"cake maker @ Bakery",
+"retiree @ Ranch"
+]
+},
+"team mom/dad": {
+"m": [
+"cake maker @ Bakery",
+"theatre owner @ Theatre",
+"instrument maker @ Workshop"
+],
+"w": [
+"cake maker @ Bakery",
+"theatre owner @ Theatre",
+"tapestry weaver @ Castle"
+]
+},
+"onee-san": {
+"w": [
+"tattooist @ Art studio",
+"singer @ Tavern",
+"dancer @ Theatre"
+]
+},
+"big brother": {
+"m": [
+"tattooist @ Art studio",
+"juggler @ Circus",
+"musician @ Tavern"
+]
+},
+"daddy": {
+"m": [
+"instrument maker @ Workshop",
+"theatre owner @ Theatre",
+"cake maker @ Bakery"
+]
+},
+"nice guy/girl": {
+"m": [
+"instrument maker @ Workshop",
+"musician @ Tavern",
+"cake maker @ Bakery"
+],
+"w": [
+"cake maker @ Bakery",
+"painter @ Art studio",
+"goldsmith @ Workshop"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"tapestry weaver @ Castle",
+"dancer @ Theatre",
+"musician @ Theatre"
+]
+},
+"gentleman": {
+"m": [
+"goldsmith @ Workshop",
+"court painter @ Castle",
+"theatre owner @ Theatre"
+]
+},
+"saint": {
+"m": [
+"painter @ Art studio",
+"sculptor @ Art studio",
+"instrument maker @ Workshop"
+],
+"w": [
+"tapestry weaver @ Workshop",
+"painter @ Art studio",
+"singer @ Theatre"
+]
+},
+"silent protector": {
+"m": [
+"sculptor @ Art studio",
+"instrument maker @ Workshop",
+"goldsmith @ Workshop"
+],
+"w": [
+"tapestry weaver @ Castle",
+"goldsmith @ Workshop",
+"tattooist @ Art studio"
+]
+},
+"the reliable one": {
+"m": [
+"goldsmith @ Workshop",
+"instrument maker @ Workshop",
+"theatre owner @ Theatre"
+],
+"w": [
+"theatre owner @ Theatre",
+"tapestry weaver @ Workshop",
+"goldsmith @ Workshop"
+]
+},
+"scary softie": {
+"m": [
+"cake maker @ Bakery",
+"tattooist @ Art studio",
+"novelist @ Garden cottage"
+],
+"w": [
+"tattooist @ Art studio",
+"cake maker @ Bakery",
+"sculptor @ Art studio"
+]
+},
+"deredere": {
+"m": [
+"singer @ Tavern",
+"cake maker @ Bakery",
+"dancer @ Theatre"
+],
+"w": [
+"singer @ Theatre",
+"dancer @ Theatre",
+"cake maker @ Bakery"
+]
+},
+"inudere": {
+"m": [
+"juggler @ Circus",
+"court painter @ Castle",
+"dancer @ Theatre"
+],
+"w": [
+"dancer @ Theatre",
+"court jester @ Castle",
+"cake maker @ Bakery"
+]
+},
+"country soul": {
+"m": [
+"musician @ Tavern",
+"instrument maker @ Workshop",
+"retiree @ Ranch"
+],
+"w": [
+"cake maker @ Bakery",
+"singer @ Tavern",
+"retiree @ Village"
+]
+},
+"beast friend": {
+"m": [
+"juggler @ Circus",
+"painter @ Art studio",
+"musician @ Nomad camp"
+],
+"w": [
+"juggler @ Circus",
+"sculptor @ Art studio",
+"musician @ Nomad camp"
+]
+},
+"workaholic": {
+"m": [
+"goldsmith @ Workshop",
+"theatre owner @ Theatre",
+"retiree @ Village"
+],
+"w": [
+"cake maker @ Bakery",
+"tapestry weaver @ Workshop",
+"theatre owner @ Theatre"
+]
+},
+"earnest rookie": {
+"m": [
+"dancer @ Theatre",
+"juggler @ Circus",
+"actor @ Theatre"
+],
+"w": [
+"dancer @ Theatre",
+"opera singer @ Theatre",
+"sculptor @ Art studio"
+]
+},
+"rookie": {
+"m": [
+"juggler @ Circus",
+"cake maker @ Bakery",
+"instrument maker @ Workshop"
+],
+"w": [
+"cake maker @ Bakery",
+"actor @ Theatre",
+"tapestry weaver @ Workshop"
+]
+},
+"idealist": {
+"m": [
+"poet @ Art studio",
+"novelist @ Garden cottage",
+"theatre owner @ Theatre"
+],
+"w": [
+"novelist @ Town house",
+"singer @ Theatre",
+"painter @ Art studio"
+]
+},
+"hero worshipper": {
+"m": [
+"novelist @ Town house",
+"sculptor @ Art studio",
+"actor @ Theatre"
+],
+"w": [
+"court painter @ Castle",
+"actor @ Theatre",
+"tapestry weaver @ Castle"
+]
+},
+"loyal retainer": {
+"m": [
+"court painter @ Castle",
+"goldsmith @ Workshop",
+"tapestry weaver @ Castle"
+],
+"w": [
+"tapestry weaver @ Castle",
+"court painter @ Castle",
+"instrument maker @ Workshop"
+]
+},
+"blind loyalist": {
+"m": [
+"court painter @ Castle",
+"tapestry weaver @ Castle",
+"actor @ Theatre"
+],
+"w": [
+"dancer @ Theatre",
+"court painter @ Castle",
+"actor @ Theatre"
+]
+},
+"by-the-book": {
+"m": [
+"goldsmith @ Workshop",
+"instrument maker @ Workshop",
+"court painter @ Castle"
+],
+"w": [
+"goldsmith @ Workshop",
+"tapestry weaver @ Castle",
+"musician @ Theatre"
+]
+},
+"doormat": {
+"m": [
+"cake maker @ Bakery",
+"tapestry weaver @ Workshop",
+"novelist @ Garden cottage"
+],
+"w": [
+"tapestry weaver @ Workshop",
+"painter @ Art studio",
+"cake maker @ Bakery"
+]
+},
+"klutz": {
+"m": [
+"court jester @ Castle",
+"juggler @ Circus",
+"painter @ Art studio"
+],
+"w": [
+"juggler @ Circus",
+"actor @ Theatre",
+"cake maker @ Bakery"
+]
+},
+"nerd": {
+"m": [
+"instrument maker @ Workshop",
+"novelist @ Town house",
+"goldsmith @ Workshop"
+],
+"w": [
+"instrument maker @ Workshop",
+"novelist @ Town house",
+"painter @ Art studio"
+]
+},
+"brainwashed": {
+"m": [
+"painter @ Art studio",
+"musician @ Nomad camp",
+"poet @ Garden cottage"
+],
+"w": [
+"dancer @ Theatre",
+"painter @ Art studio",
+"poet @ Garden cottage"
+]
+},
+"reformed villain": {
+"m": [
+"actor @ Theatre",
+"cake maker @ Bakery",
+"goldsmith @ Workshop"
+],
+"w": [
+"actor @ Theatre",
+"novelist @ Town house",
+"goldsmith @ Workshop"
+]
+},
+"dandere": {
+"m": [
+"instrument maker @ Workshop",
+"poet @ Garden cottage",
+"painter @ Art studio"
+],
+"w": [
+"novelist @ Garden cottage",
+"tapestry weaver @ Workshop",
+"goldsmith @ Workshop"
+]
+},
+"shrinking violet": {
+"m": [
+"tapestry weaver @ Workshop",
+"goldsmith @ Workshop",
+"novelist @ Garden cottage"
+],
+"w": [
+"poet @ Garden cottage",
+"tapestry weaver @ Workshop",
+"instrument maker @ Workshop"
+]
+},
+"hajidere": {
+"m": [
+"poet @ Garden cottage",
+"goldsmith @ Workshop",
+"cake maker @ Bakery"
+],
+"w": [
+"novelist @ Garden cottage",
+"cake maker @ Bakery",
+"painter @ Art studio"
+]
+},
+"recluse": {
+"m": [
+"novelist @ Garden cottage",
+"sculptor @ Art studio",
+"instrument maker @ Workshop"
+],
+"w": [
+"tapestry weaver @ Workshop",
+"painter @ Art studio",
+"poet @ Garden cottage"
+]
+},
+"coward": {
+"m": [
+"retiree @ Town house",
+"court jester @ Castle",
+"tapestry weaver @ Castle"
+],
+"w": [
+"novelist @ Town house",
+"tapestry weaver @ Castle",
+"court painter @ Castle"
+]
+},
+"nervous wreck": {
+"m": [
+"goldsmith @ Workshop",
+"novelist @ Town house",
+"tapestry weaver @ Castle"
+],
+"w": [
+"novelist @ Garden cottage",
+"instrument maker @ Workshop",
+"tapestry weaver @ Workshop"
+]
+},
+"paranoid": {
+"m": [
+"forger @ Town house",
+"goldsmith @ Workshop",
+"novelist @ Town house"
+],
+"w": [
+"forger @ Art studio",
+"painter @ Art studio",
+"novelist @ Garden cottage"
+]
+},
+"superstitious": {
+"m": [
+"tattooist @ Art studio",
+"goldsmith @ Workshop",
+"sculptor @ Art studio"
+],
+"w": [
+"goldsmith @ Workshop",
+"tattooist @ Art studio",
+"tapestry weaver @ Workshop"
+]
+},
+"reluctant hero": {
+"m": [
+"retiree @ Fishing village",
+"poet @ Garden cottage",
+"instrument maker @ Workshop"
+],
+"w": [
+"retiree @ Garden cottage",
+"novelist @ Garden cottage",
+"painter @ Art studio"
+]
+},
+"genki": {
+"m": [
+"dancer @ Theatre",
+"juggler @ Circus",
+"musician @ Tavern"
+],
+"w": [
+"dancer @ Theatre",
+"juggler @ Circus",
+"singer @ Theatre"
+]
+},
+"hot-blooded": {
+"m": [
+"opera singer @ Theatre",
+"sculptor @ Art studio",
+"dancer @ Theatre"
+],
+"w": [
+"opera singer @ Theatre",
+"actor @ Theatre",
+"dancer @ Theatre"
+]
+},
+"boisterous bruiser": {
+"m": [
+"sculptor @ Art studio",
+"singer @ Tavern",
+"opera singer @ Theatre"
+],
+"w": [
+"opera singer @ Theatre",
+"tattooist @ Art studio",
+"musician @ Tavern"
+]
+},
+"himbo": {
+"m": [
+"juggler @ Circus",
+"dancer @ Theatre",
+"sculptor @ Art studio"
+]
+},
+"bimbo": {
+"w": [
+"dancer @ Theatre",
+"goldsmith @ Workshop",
+"singer @ Theatre"
+]
+},
+"airhead": {
+"m": [
+"painter @ Art studio",
+"musician @ Nomad camp",
+"poet @ Garden cottage"
+],
+"w": [
+"painter @ Art studio",
+"dancer @ Theatre",
+"poet @ Garden cottage"
+]
+},
+"gyaru": {
+"w": [
+"tattooist @ Art studio",
+"goldsmith @ Workshop",
+"singer @ Theatre"
+]
+},
+"tomboy": {
+"w": [
+"juggler @ Circus",
+"sculptor @ Art studio",
+"musician @ Tavern"
+]
+},
+"dumb muscle": {
+"m": [
+"sculptor @ Art studio",
+"juggler @ Circus",
+"cake maker @ Bakery"
+],
+"w": [
+"sculptor @ Art studio",
+"juggler @ Circus",
+"tattooist @ Art studio"
+]
+},
+"wild barbarian": {
+"m": [
+"tattooist @ Art studio",
+"musician @ Nomad camp",
+"sculptor @ Art studio"
+],
+"w": [
+"tattooist @ Art studio",
+"musician @ Nomad camp",
+"dancer @ Theatre"
+]
+},
+"joker": {
+"m": [
+"court jester @ Castle",
+"juggler @ Circus",
+"actor @ Theatre"
+],
+"w": [
+"court jester @ Castle",
+"juggler @ Circus",
+"actor @ Theatre"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"painter @ Art studio",
+"court jester @ Castle",
+"sculptor @ Art studio"
+],
+"w": [
+"poet @ Art studio",
+"sculptor @ Art studio",
+"court jester @ Castle"
+]
+},
+"free spirit": {
+"m": [
+"musician @ Nomad camp",
+"painter @ Art studio",
+"juggler @ Circus"
+],
+"w": [
+"musician @ Nomad camp",
+"dancer @ Theatre",
+"singer @ Tavern"
+]
+},
+"thrill-seeker": {
+"m": [
+"juggler @ Circus",
+"forger @ Art studio",
+"actor @ Theatre"
+],
+"w": [
+"juggler @ Circus",
+"dancer @ Theatre",
+"forger @ Town house"
+]
+},
+"showman": {
+"m": [
+"theatre owner @ Theatre",
+"juggler @ Circus",
+"opera singer @ Theatre"
+],
+"w": [
+"theatre owner @ Theatre",
+"actor @ Theatre",
+"opera singer @ Theatre"
+]
+},
+"chatterbox": {
+"m": [
+"tattooist @ Art studio",
+"novelist @ Town house",
+"actor @ Theatre"
+],
+"w": [
+"tattooist @ Art studio",
+"cake maker @ Bakery",
+"novelist @ Town house"
+]
+},
+"tsundere": {
+"m": [
+"cake maker @ Bakery",
+"goldsmith @ Workshop",
+"opera singer @ Theatre"
+],
+"w": [
+"cake maker @ Bakery",
+"novelist @ Town house",
+"opera singer @ Theatre"
+]
+},
+"ojou-sama": {
+"w": [
+"opera singer @ Theatre",
+"theatre owner @ Theatre",
+"cake maker @ Bakery"
+]
+},
+"himedere": {
+"w": [
+"opera singer @ Theatre",
+"rich idler @ Manor",
+"actor @ Theatre"
+]
+},
+"kamidere": {
+"m": [
+"opera singer @ Theatre",
+"sculptor @ Art studio",
+"rich idler @ Manor"
+],
+"w": [
+"opera singer @ Theatre",
+"sculptor @ Art studio",
+"rich idler @ Manor"
+]
+},
+"narcissist": {
+"m": [
+"actor @ Theatre",
+"dancer @ Theatre",
+"painter @ Art studio"
+],
+"w": [
+"opera singer @ Theatre",
+"actor @ Theatre",
+"sculptor @ Art studio"
+]
+},
+"aloof prince": {
+"m": [
+"musician @ Theatre",
+"court painter @ Castle",
+"poet @ Garden cottage"
+]
+},
+"proud warrior": {
+"m": [
+"sculptor @ Art studio",
+"tattooist @ Art studio",
+"poet @ Art studio"
+],
+"w": [
+"tapestry weaver @ Castle",
+"tattooist @ Art studio",
+"opera singer @ Theatre"
+]
+},
+"know-it-all": {
+"m": [
+"instrument maker @ Workshop",
+"court painter @ Art studio",
+"novelist @ Town house"
+],
+"w": [
+"goldsmith @ Workshop",
+"theatre owner @ Theatre",
+"novelist @ Town house"
+]
+},
+"genius": {
+"m": [
+"musician @ Theatre",
+"forger @ Art studio",
+"instrument maker @ Workshop"
+],
+"w": [
+"painter @ Art studio",
+"novelist @ Town house",
+"forger @ Art studio"
+]
+},
+"smug": {
+"m": [
+"forger @ Town house",
+"court painter @ Castle",
+"actor @ Theatre"
+],
+"w": [
+"novelist @ Town house",
+"forger @ Art studio",
+"opera singer @ Theatre"
+]
+},
+"snob": {
+"m": [
+"court painter @ Castle",
+"goldsmith @ Workshop",
+"rich idler @ Manor"
+],
+"w": [
+"opera singer @ Theatre",
+"court painter @ Castle",
+"rich idler @ Manor"
+]
+},
+"queen bee": {
+"w": [
+"theatre owner @ Theatre",
+"court painter @ Castle",
+"rich idler @ Manor"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"actor @ Theatre",
+"painter @ Art studio"
+],
+"w": [
+"rich idler @ Manor",
+"cake maker @ Bakery",
+"singer @ Theatre"
+]
+},
+"rival": {
+"m": [
+"musician @ Tavern",
+"dancer @ Theatre",
+"sculptor @ Art studio"
+],
+"w": [
+"dancer @ Theatre",
+"singer @ Theatre",
+"juggler @ Circus"
+]
+},
+"born leader": {
+"m": [
+"theatre owner @ Theatre",
+"instrument maker @ Workshop",
+"singer @ Tavern"
+],
+"w": [
+"theatre owner @ Theatre",
+"tapestry weaver @ Castle",
+"cake maker @ Bakery"
+]
+},
+"ambitious": {
+"m": [
+"court painter @ Castle",
+"theatre owner @ Theatre",
+"actor @ Theatre"
+],
+"w": [
+"court painter @ Castle",
+"opera singer @ Theatre",
+"goldsmith @ Workshop"
+]
+},
+"aesthete": {
+"m": [
+"painter @ Art studio",
+"goldsmith @ Workshop",
+"tapestry weaver @ Castle"
+],
+"w": [
+"court painter @ Art studio",
+"sculptor @ Art studio",
+"theatre owner @ Theatre"
+]
+},
+"perfectionist": {
+"m": [
+"goldsmith @ Workshop",
+"sculptor @ Art studio",
+"cake maker @ Bakery"
+],
+"w": [
+"dancer @ Theatre",
+"goldsmith @ Workshop",
+"instrument maker @ Workshop"
+]
+},
+"control freak": {
+"m": [
+"theatre owner @ Theatre",
+"cake maker @ Bakery",
+"goldsmith @ Workshop"
+],
+"w": [
+"theatre owner @ Theatre",
+"tapestry weaver @ Workshop",
+"novelist @ Town house"
+]
+},
+"disciplinarian": {
+"m": [
+"theatre owner @ Theatre",
+"dancer @ Theatre",
+"musician @ Theatre"
+],
+"w": [
+"dancer @ Theatre",
+"opera singer @ Theatre",
+"cake maker @ Bakery"
+]
+},
+"kuudere": {
+"m": [
+"instrument maker @ Workshop",
+"painter @ Art studio",
+"musician @ Theatre"
+],
+"w": [
+"goldsmith @ Workshop",
+"novelist @ Town house",
+"dancer @ Theatre"
+]
+},
+"ice queen/king": {
+"m": [
+"sculptor @ Art studio",
+"goldsmith @ Workshop",
+"musician @ Theatre"
+],
+"w": [
+"opera singer @ Theatre",
+"sculptor @ Art studio",
+"court painter @ Art studio"
+]
+},
+"lone wolf": {
+"m": [
+"tattooist @ Art studio",
+"musician @ Tavern",
+"sculptor @ Art studio"
+],
+"w": [
+"musician @ Nomad camp",
+"tattooist @ Art studio",
+"painter @ Art studio"
+]
+},
+"mysterious": {
+"m": [
+"novelist @ Town house",
+"forger @ Town house",
+"singer @ Tavern"
+],
+"w": [
+"dancer @ Theatre",
+"forger @ Art studio",
+"tattooist @ Art studio"
+]
+},
+"cool guy/girl": {
+"m": [
+"musician @ Tavern",
+"tattooist @ Art studio",
+"actor @ Theatre"
+],
+"w": [
+"singer @ Tavern",
+"tattooist @ Art studio",
+"musician @ Theatre"
+]
+},
+"the stoic": {
+"m": [
+"sculptor @ Art studio",
+"goldsmith @ Workshop",
+"poet @ Garden cottage"
+],
+"w": [
+"tapestry weaver @ Castle",
+"sculptor @ Art studio",
+"poet @ Garden cottage"
+]
+},
+"consummate professional": {
+"m": [
+"goldsmith @ Workshop",
+"court painter @ Art studio",
+"tattooist @ Art studio"
+],
+"w": [
+"goldsmith @ Workshop",
+"court painter @ Art studio",
+"musician @ Theatre"
+]
+},
+"zen master": {
+"m": [
+"poet @ Garden cottage",
+"retiree @ Hot spring",
+"painter @ Art studio"
+],
+"w": [
+"poet @ Garden cottage",
+"retiree @ Hot spring",
+"instrument maker @ Workshop"
+]
+},
+"tough survivor": {
+"m": [
+"tattooist @ Art studio",
+"sculptor @ Art studio",
+"instrument maker @ Workshop"
+],
+"w": [
+"tattooist @ Art studio",
+"goldsmith @ Workshop",
+"musician @ Nomad camp"
+]
+},
+"old hand": {
+"m": [
+"instrument maker @ Workshop",
+"goldsmith @ Workshop",
+"retiree @ Fishing village"
+],
+"w": [
+"tapestry weaver @ Workshop",
+"goldsmith @ Workshop",
+"tattooist @ Art studio"
+]
+},
+"haunted veteran": {
+"m": [
+"poet @ Garden cottage",
+"painter @ Art studio",
+"retiree @ Fishing village"
+],
+"w": [
+"tapestry weaver @ Workshop",
+"painter @ Art studio",
+"novelist @ Garden cottage"
+]
+},
+"penitent": {
+"m": [
+"sculptor @ Art studio",
+"goldsmith @ Workshop",
+"cake maker @ Bakery"
+],
+"w": [
+"tapestry weaver @ Workshop",
+"painter @ Art studio",
+"cake maker @ Bakery"
+]
+},
+"death seeker": {
+"m": [
+"musician @ Tavern",
+"poet @ Art studio",
+"cake maker @ Bakery"
+],
+"w": [
+"painter @ Art studio",
+"singer @ Tavern",
+"sculptor @ Art studio"
+]
+},
+"jaded": {
+"m": [
+"novelist @ Town house",
+"musician @ Tavern",
+"retiree @ Town house"
+],
+"w": [
+"singer @ Tavern",
+"tattooist @ Art studio",
+"court painter @ Art studio"
+]
+},
+"outsider": {
+"m": [
+"novelist @ Town house",
+"musician @ Nomad camp",
+"tapestry weaver @ Workshop"
+],
+"w": [
+"novelist @ Town house",
+"court painter @ Castle",
+"cake maker @ Bakery"
+]
+},
+"empty one": {
+"m": [
+"actor @ Theatre",
+"sculptor @ Art studio",
+"court painter @ Art studio"
+],
+"w": [
+"actor @ Theatre",
+"painter @ Art studio",
+"tattooist @ Art studio"
+]
+},
+"ancient one": {
+"m": [
+"novelist @ Garden cottage",
+"painter @ Art studio",
+"court painter @ Castle"
+],
+"w": [
+"tapestry weaver @ Castle",
+"singer @ Theatre",
+"retiree @ Garden cottage"
+]
+},
+"jerk": {
+"m": [
+"court jester @ Castle",
+"novelist @ Town house",
+"tattooist @ Art studio"
+],
+"w": [
+"court jester @ Castle",
+"actor @ Theatre",
+"tattooist @ Art studio"
+]
+},
+"grump": {
+"m": [
+"cake maker @ Bakery",
+"instrument maker @ Workshop",
+"theatre owner @ Theatre"
+],
+"w": [
+"cake maker @ Bakery",
+"tapestry weaver @ Workshop",
+"retiree @ Village"
+]
+},
+"hinedere": {
+"m": [
+"novelist @ Town house",
+"court jester @ Castle",
+"painter @ Art studio"
+],
+"w": [
+"novelist @ Town house",
+"actor @ Theatre",
+"court painter @ Art studio"
+]
+},
+"blunt": {
+"m": [
+"court painter @ Art studio",
+"tattooist @ Art studio",
+"sculptor @ Art studio"
+],
+"w": [
+"tattooist @ Art studio",
+"theatre owner @ Theatre",
+"court painter @ Castle"
+]
+},
+"bad boy": {
+"m": [
+"tattooist @ Art studio",
+"musician @ Tavern",
+"forger @ Art studio"
+]
+},
+"bully": {
+"m": [
+"tattooist @ Art studio",
+"actor @ Theatre",
+"court jester @ Castle"
+],
+"w": [
+"tattooist @ Art studio",
+"singer @ Tavern",
+"court jester @ Castle"
+]
+},
+"sourpuss": {
+"m": [
+"novelist @ Town house",
+"court painter @ Art studio",
+"retiree @ Town house"
+],
+"w": [
+"novelist @ Town house",
+"instrument maker @ Workshop",
+"cake maker @ Bakery"
+]
+},
+"cynic": {
+"m": [
+"novelist @ Town house",
+"forger @ Town house",
+"court jester @ Castle"
+],
+"w": [
+"forger @ Art studio",
+"novelist @ Town house",
+"musician @ Tavern"
+]
+},
+"deadpan snarker": {
+"m": [
+"court jester @ Castle",
+"actor @ Theatre",
+"novelist @ Town house"
+],
+"w": [
+"court jester @ Castle",
+"novelist @ Town house",
+"tattooist @ Art studio"
+]
+},
+"curmudgeon": {
+"m": [
+"instrument maker @ Workshop",
+"retiree @ Village",
+"novelist @ Town house"
+],
+"w": [
+"tapestry weaver @ Workshop",
+"retiree @ Town house",
+"cake maker @ Bakery"
+]
+},
+"shundere": {
+"m": [
+"poet @ Garden cottage",
+"musician @ Tavern",
+"painter @ Art studio"
+],
+"w": [
+"singer @ Tavern",
+"poet @ Garden cottage",
+"painter @ Art studio"
+]
+},
+"delinquent": {
+"m": [
+"tattooist @ Art studio",
+"musician @ Tavern",
+"sculptor @ Art studio"
+],
+"w": [
+"tattooist @ Art studio",
+"dancer @ Theatre",
+"cake maker @ Bakery"
+]
+},
+"smug tease": {
+"m": [
+"court jester @ Castle",
+"juggler @ Circus",
+"actor @ Theatre"
+],
+"w": [
+"court jester @ Castle",
+"dancer @ Theatre",
+"tattooist @ Art studio"
+]
+},
+"tease": {
+"m": [
+"painter @ Art studio",
+"court jester @ Castle",
+"singer @ Tavern"
+],
+"w": [
+"court jester @ Castle",
+"actor @ Theatre",
+"painter @ Art studio"
+]
+},
+"hothead": {
+"m": [
+"sculptor @ Art studio",
+"opera singer @ Theatre",
+"cake maker @ Bakery"
+],
+"w": [
+"opera singer @ Theatre",
+"cake maker @ Bakery",
+"actor @ Theatre"
+]
+},
+"envious one": {
+"m": [
+"forger @ Town house",
+"court painter @ Castle",
+"goldsmith @ Workshop"
+],
+"w": [
+"forger @ Art studio",
+"actor @ Theatre",
+"opera singer @ Theatre"
+]
+},
+"sadist": {
+"m": [
+"tattooist @ Art studio",
+"novelist @ Town house",
+"court jester @ Castle"
+],
+"w": [
+"tattooist @ Art studio",
+"novelist @ Town house",
+"theatre owner @ Theatre"
+]
+},
+"yandere": {
+"m": [
+"painter @ Art studio",
+"poet @ Garden cottage",
+"goldsmith @ Workshop"
+],
+"w": [
+"cake maker @ Bakery",
+"sculptor @ Art studio",
+"novelist @ Garden cottage"
+]
+},
+"psycho": {
+"m": [
+"juggler @ Circus",
+"tattooist @ Art studio",
+"court jester @ Castle"
+],
+"w": [
+"juggler @ Circus",
+"tattooist @ Art studio",
+"sculptor @ Art studio"
+]
+},
+"blood knight": {
+"m": [
+"actor @ Theatre",
+"sculptor @ Art studio",
+"tattooist @ Art studio"
+],
+"w": [
+"dancer @ Theatre",
+"actor @ Theatre",
+"tattooist @ Art studio"
+]
+},
+"masochist": {
+"m": [
+"dancer @ Theatre",
+"court jester @ Castle",
+"sculptor @ Art studio"
+],
+"w": [
+"dancer @ Theatre",
+"juggler @ Circus",
+"court jester @ Castle"
+]
+},
+"affably evil": {
+"m": [
+"cake maker @ Bakery",
+"forger @ Town house",
+"theatre owner @ Theatre"
+],
+"w": [
+"cake maker @ Bakery",
+"theatre owner @ Theatre",
+"forger @ Town house"
+]
+},
+"vengeful": {
+"m": [
+"painter @ Art studio",
+"novelist @ Town house",
+"musician @ Tavern"
+],
+"w": [
+"tapestry weaver @ Workshop",
+"singer @ Tavern",
+"goldsmith @ Workshop"
+]
+},
+"berserker": {
+"m": [
+"sculptor @ Art studio",
+"painter @ Art studio",
+"retiree @ Fishing village"
+],
+"w": [
+"sculptor @ Art studio",
+"tapestry weaver @ Workshop",
+"musician @ Nomad camp"
+]
+},
+"loose cannon": {
+"m": [
+"juggler @ Circus",
+"painter @ Art studio",
+"musician @ Tavern"
+],
+"w": [
+"painter @ Art studio",
+"dancer @ Theatre",
+"actor @ Theatre"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"theatre owner @ Theatre",
+"forger @ Town house",
+"court painter @ Castle"
+],
+"w": [
+"theatre owner @ Theatre",
+"goldsmith @ Workshop",
+"forger @ Town house"
+]
+},
+"knight templar": {
+"m": [
+"sculptor @ Art studio",
+"painter @ Art studio",
+"goldsmith @ Workshop"
+],
+"w": [
+"tapestry weaver @ Castle",
+"sculptor @ Art studio",
+"novelist @ Town house"
+]
+},
+"mad scientist": {
+"m": [
+"instrument maker @ Workshop",
+"sculptor @ Art studio",
+"tattooist @ Art studio"
+],
+"w": [
+"cake maker @ Bakery",
+"instrument maker @ Workshop",
+"tattooist @ Art studio"
+]
+},
+"obsessive": {
+"m": [
+"goldsmith @ Workshop",
+"instrument maker @ Workshop",
+"sculptor @ Art studio"
+],
+"w": [
+"goldsmith @ Workshop",
+"tapestry weaver @ Workshop",
+"forger @ Art studio"
+]
+},
+"trickster": {
+"m": [
+"court jester @ Castle",
+"forger @ Art studio",
+"juggler @ Circus"
+],
+"w": [
+"court jester @ Castle",
+"juggler @ Circus",
+"forger @ Town house"
+]
+},
+"schemer": {
+"m": [
+"theatre owner @ Theatre",
+"novelist @ Town house",
+"forger @ Town house"
+],
+"w": [
+"theatre owner @ Theatre",
+"court painter @ Castle",
+"tapestry weaver @ Castle"
+]
+},
+"manipulator": {
+"m": [
+"theatre owner @ Theatre",
+"actor @ Theatre",
+"court painter @ Castle"
+],
+"w": [
+"actor @ Theatre",
+"court painter @ Castle",
+"forger @ Town house"
+]
+},
+"rogue": {
+"m": [
+"forger @ Art studio",
+"singer @ Tavern",
+"juggler @ Circus"
+],
+"w": [
+"forger @ Town house",
+"dancer @ Theatre",
+"goldsmith @ Workshop"
+]
+},
+"flatterer": {
+"m": [
+"court painter @ Castle",
+"poet @ Art studio",
+"sculptor @ Art studio"
+],
+"w": [
+"court painter @ Castle",
+"poet @ Art studio",
+"tapestry weaver @ Castle"
+]
+},
+"two-faced": {
+"m": [
+"actor @ Theatre",
+"novelist @ Town house",
+"court painter @ Castle"
+],
+"w": [
+"actor @ Theatre",
+"singer @ Theatre",
+"novelist @ Town house"
+]
+},
+"smooth talker": {
+"m": [
+"theatre owner @ Theatre",
+"forger @ Town house",
+"singer @ Tavern"
+],
+"w": [
+"theatre owner @ Theatre",
+"goldsmith @ Workshop",
+"actor @ Theatre"
+]
+},
+"opportunist": {
+"m": [
+"theatre owner @ Theatre",
+"court painter @ Castle",
+"forger @ Town house"
+],
+"w": [
+"court painter @ Castle",
+"theatre owner @ Theatre",
+"goldsmith @ Workshop"
+]
+},
+"heartless sellsword": {
+"m": [
+"forger @ Town house",
+"tattooist @ Art studio",
+"goldsmith @ Workshop"
+],
+"w": [
+"forger @ Town house",
+"tattooist @ Art studio",
+"court painter @ Art studio"
+]
+},
+"mercenary professional": {
+"m": [
+"goldsmith @ Workshop",
+"tattooist @ Art studio",
+"theatre owner @ Theatre"
+],
+"w": [
+"tattooist @ Art studio",
+"instrument maker @ Workshop",
+"court painter @ Art studio"
+]
+},
+"miser": {
+"m": [
+"goldsmith @ Workshop",
+"forger @ Town house",
+"theatre owner @ Theatre"
+],
+"w": [
+"goldsmith @ Workshop",
+"forger @ Town house",
+"tapestry weaver @ Workshop"
+]
+},
+"kanedere": {
+"m": [
+"goldsmith @ Workshop",
+"actor @ Theatre",
+"rich idler @ Manor"
+],
+"w": [
+"goldsmith @ Workshop",
+"singer @ Theatre",
+"rich idler @ Manor"
+]
+},
+"freeloader": {
+"m": [
+"rich idler @ Manor",
+"musician @ Tavern",
+"court jester @ Castle"
+],
+"w": [
+"rich idler @ Manor",
+"singer @ Tavern",
+"poet @ Art studio"
+]
+},
+"gambler": {
+"m": [
+"musician @ Tavern",
+"forger @ Art studio",
+"juggler @ Circus"
+],
+"w": [
+"singer @ Tavern",
+"theatre owner @ Theatre",
+"forger @ Town house"
+]
+},
+"spendthrift": {
+"m": [
+"rich idler @ Manor",
+"actor @ Theatre",
+"goldsmith @ Workshop"
+],
+"w": [
+"rich idler @ Manor",
+"goldsmith @ Workshop",
+"theatre owner @ Theatre"
+]
+},
+"glutton": {
+"m": [
+"cake maker @ Bakery",
+"opera singer @ Theatre",
+"retiree @ Village"
+],
+"w": [
+"cake maker @ Bakery",
+"opera singer @ Theatre",
+"singer @ Tavern"
+]
+},
+"foodie": {
+"m": [
+"cake maker @ Bakery",
+"novelist @ Town house",
+"painter @ Art studio"
+],
+"w": [
+"cake maker @ Bakery",
+"painter @ Art studio",
+"singer @ Tavern"
+]
+},
+"slacker": {
+"m": [
+"retiree @ Fishing village",
+"rich idler @ Manor",
+"poet @ Garden cottage"
+],
+"w": [
+"rich idler @ Manor",
+"retiree @ Hot spring",
+"musician @ Nomad camp"
+]
+},
+"laid-back": {
+"m": [
+"musician @ Nomad camp",
+"instrument maker @ Workshop",
+"retiree @ Fishing village"
+],
+"w": [
+"retiree @ Ranch",
+"painter @ Art studio",
+"musician @ Tavern"
+]
+},
+"nemuidere": {
+"m": [
+"retiree @ Hot spring",
+"rich idler @ Manor",
+"poet @ Garden cottage"
+],
+"w": [
+"retiree @ Garden cottage",
+"poet @ Garden cottage",
+"tapestry weaver @ Workshop"
+]
+},
+"drunkard": {
+"m": [
+"singer @ Tavern",
+"musician @ Tavern",
+"poet @ Art studio"
+],
+"w": [
+"singer @ Tavern",
+"opera singer @ Theatre",
+"painter @ Art studio"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"goldsmith @ Workshop",
+"cake maker @ Bakery",
+"tattooist @ Art studio"
+],
+"w": [
+"cake maker @ Bakery",
+"instrument maker @ Workshop",
+"tattooist @ Art studio"
+]
+},
+"zealot": {
+"m": [
+"sculptor @ Art studio",
+"opera singer @ Theatre",
+"painter @ Art studio"
+],
+"w": [
+"opera singer @ Theatre",
+"painter @ Art studio",
+"tapestry weaver @ Castle"
+]
+},
+"crusader": {
+"m": [
+"opera singer @ Theatre",
+"goldsmith @ Workshop",
+"sculptor @ Art studio"
+],
+"w": [
+"opera singer @ Theatre",
+"tapestry weaver @ Castle",
+"goldsmith @ Workshop"
+]
+},
+"knight in shining armor": {
+"m": [
+"actor @ Theatre",
+"poet @ Art studio",
+"tapestry weaver @ Castle"
+],
+"w": [
+"actor @ Theatre",
+"novelist @ Garden cottage",
+"opera singer @ Theatre"
+]
+},
+"honor-bound": {
+"m": [
+"goldsmith @ Workshop",
+"instrument maker @ Workshop",
+"tapestry weaver @ Castle"
+],
+"w": [
+"goldsmith @ Workshop",
+"court painter @ Castle",
+"tapestry weaver @ Castle"
+]
+},
+"braggart": {
+"m": [
+"novelist @ Town house",
+"actor @ Theatre",
+"opera singer @ Theatre"
+],
+"w": [
+"actor @ Theatre",
+"novelist @ Town house",
+"theatre owner @ Theatre"
+]
+},
+"paper tiger": {
+"m": [
+"actor @ Theatre",
+"opera singer @ Theatre",
+"tattooist @ Art studio"
+],
+"w": [
+"actor @ Theatre",
+"tattooist @ Art studio",
+"cake maker @ Bakery"
+]
+},
+"chuunibyou": {
+"m": [
+"tattooist @ Art studio",
+"actor @ Theatre",
+"poet @ Art studio"
+],
+"w": [
+"novelist @ Town house",
+"tattooist @ Art studio",
+"musician @ Theatre"
+]
+},
+"chuunibyou hero": {
+"m": [
+"actor @ Theatre",
+"juggler @ Circus",
+"opera singer @ Theatre"
+],
+"w": [
+"actor @ Theatre",
+"opera singer @ Theatre",
+"novelist @ Town house"
+]
+},
+"chuunibyou villain": {
+"m": [
+"actor @ Theatre",
+"cake maker @ Bakery",
+"opera singer @ Theatre"
+],
+"w": [
+"opera singer @ Theatre",
+"actor @ Theatre",
+"cake maker @ Bakery"
+]
+},
+"mood swinger": {
+"m": [
+"actor @ Theatre",
+"opera singer @ Theatre",
+"painter @ Art studio"
+],
+"w": [
+"actor @ Theatre",
+"opera singer @ Theatre",
+"dancer @ Theatre"
+]
+},
+"stepford smiler": {
+"m": [
+"actor @ Theatre",
+"cake maker @ Bakery",
+"juggler @ Circus"
+],
+"w": [
+"actor @ Theatre",
+"dancer @ Theatre",
+"singer @ Theatre"
+]
+},
+"crybaby": {
+"m": [
+"cake maker @ Bakery",
+"singer @ Theatre",
+"instrument maker @ Workshop"
+],
+"w": [
+"actor @ Theatre",
+"cake maker @ Bakery",
+"painter @ Art studio"
+]
+},
+"bard": {
+"m": [
+"singer @ Tavern",
+"poet @ Art studio",
+"musician @ Tavern"
+],
+"w": [
+"singer @ Tavern",
+"poet @ Art studio",
+"musician @ Nomad camp"
+]
+},
+"lecher": {
+"m": [
+"sculptor @ Art studio",
+"painter @ Art studio",
+"theatre owner @ Theatre"
+],
+"w": [
+"sculptor @ Art studio",
+"tattooist @ Art studio",
+"painter @ Art studio"
+]
+},
+"lusty": {
+"m": [
+"singer @ Tavern",
+"opera singer @ Theatre",
+"theatre owner @ Theatre"
+],
+"w": [
+"dancer @ Theatre",
+"singer @ Tavern",
+"opera singer @ Theatre"
+]
+},
+"casanova": {
+"m": [
+"singer @ Theatre",
+"poet @ Art studio",
+"court painter @ Art studio"
+],
+"w": [
+"opera singer @ Theatre",
+"poet @ Art studio",
+"actor @ Theatre"
+]
+},
+"femme fatale": {
+"w": [
+"singer @ Tavern",
+"dancer @ Theatre",
+"rich idler @ Manor"
+]
+},
+"yottadere": {
+"m": [
+"singer @ Tavern",
+"musician @ Tavern",
+"cake maker @ Bakery"
+],
+"w": [
+"singer @ Tavern",
+"dancer @ Theatre",
+"poet @ Garden cottage"
+]
+},
+"kekkondere": {
+"m": [
+"goldsmith @ Workshop",
+"cake maker @ Bakery",
+"poet @ Art studio"
+],
+"w": [
+"cake maker @ Bakery",
+"goldsmith @ Workshop",
+"novelist @ Garden cottage"
+]
+},
+"shameless flirt": {
+"m": [
+"dancer @ Theatre",
+"singer @ Theatre",
+"tattooist @ Art studio"
+],
+"w": [
+"dancer @ Theatre",
+"singer @ Tavern",
+"actor @ Theatre"
+]
+},
+"secret pervert": {
+"m": [
+"novelist @ Town house",
+"sculptor @ Art studio",
+"court painter @ Art studio"
+],
+"w": [
+"novelist @ Garden cottage",
+"painter @ Art studio",
+"sculptor @ Art studio"
+]
+}
+}

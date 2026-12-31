@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"village healer @ Village",
+"nurse @ House of healing",
+"animal doctor @ Village"
+],
+"w": [
+"nurse @ House of healing",
+"village healer @ Village",
+"herbalist @ Garden cottage"
+]
+},
+"innocent": {
+"m": [
+"animal doctor @ Farm",
+"nurse @ House of healing",
+"herbalist @ Garden cottage"
+],
+"w": [
+"nurse @ House of healing",
+"animal doctor @ Ranch",
+"herbalist @ Garden cottage"
+]
+},
+"gentle giant": {
+"m": [
+"animal doctor @ Farm",
+"mountain rescuer @ Mountain hut",
+"masseur @ Hot spring"
+],
+"w": [
+"animal doctor @ Ranch",
+"nurse @ House of healing",
+"mountain rescuer @ Mountain hut"
+]
+},
+"team mom/dad": {
+"m": [
+"hospital head @ House of healing",
+"village healer @ Village",
+"doctor @ House of healing"
+],
+"w": [
+"nurse @ House of healing",
+"hospital head @ House of healing",
+"village healer @ Village"
+]
+},
+"onee-san": {
+"w": [
+"nurse @ House of healing",
+"masseur @ Hot spring",
+"apothecary @ Shop"
+]
+},
+"big brother": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"doctor @ House of healing",
+"animal doctor @ Ranch"
+]
+},
+"daddy": {
+"m": [
+"doctor @ House of healing",
+"hospital head @ House of healing",
+"mountain rescuer @ Mountain hut"
+]
+},
+"nice guy/girl": {
+"m": [
+"village healer @ Village",
+"doctor @ House of healing",
+"mountain rescuer @ Mountain hut"
+],
+"w": [
+"village healer @ Village",
+"nurse @ House of healing",
+"animal doctor @ Village"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"nurse @ House of healing",
+"herbalist @ Garden cottage",
+"royal physician @ Castle"
+]
+},
+"gentleman": {
+"m": [
+"royal physician @ Castle",
+"doctor @ House of healing",
+"apothecary @ Shop"
+]
+},
+"saint": {
+"m": [
+"village healer @ Village",
+"nurse @ House of healing",
+"hospital head @ House of healing"
+],
+"w": [
+"nurse @ House of healing",
+"village healer @ Village",
+"doctor @ House of healing"
+]
+},
+"silent protector": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"royal physician @ Castle",
+"nurse @ House of healing"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"nurse @ House of healing",
+"royal physician @ Castle"
+]
+},
+"the reliable one": {
+"m": [
+"surgeon @ House of healing",
+"doctor @ House of healing",
+"mountain rescuer @ Mountain hut"
+],
+"w": [
+"doctor @ House of healing",
+"surgeon @ House of healing",
+"hospital head @ House of healing"
+]
+},
+"scary softie": {
+"m": [
+"animal doctor @ Farm",
+"doctor @ House of healing",
+"mountain rescuer @ Mountain hut"
+],
+"w": [
+"animal doctor @ Village",
+"surgeon @ House of healing",
+"nurse @ House of healing"
+]
+},
+"deredere": {
+"m": [
+"nurse @ House of healing",
+"village healer @ Village",
+"masseur @ Hot spring"
+],
+"w": [
+"nurse @ House of healing",
+"doctor @ House of healing",
+"village healer @ Village"
+]
+},
+"inudere": {
+"m": [
+"royal physician @ Castle",
+"nurse @ House of healing",
+"animal doctor @ Ranch"
+],
+"w": [
+"nurse @ House of healing",
+"royal physician @ Castle",
+"mountain rescuer @ Mountain hut"
+]
+},
+"country soul": {
+"m": [
+"animal doctor @ Farm",
+"village healer @ Village",
+"retiree @ Ranch"
+],
+"w": [
+"animal doctor @ Farm",
+"village healer @ Village",
+"herbalist @ Garden cottage"
+]
+},
+"beast friend": {
+"m": [
+"animal doctor @ Ranch",
+"herbalist @ Garden cottage",
+"mountain rescuer @ Mountain hut"
+],
+"w": [
+"animal doctor @ Farm",
+"herbalist @ Swamp hut",
+"mountain rescuer @ Mountain hut"
+]
+},
+"workaholic": {
+"m": [
+"surgeon @ House of healing",
+"hospital head @ House of healing",
+"retiree @ Town house"
+],
+"w": [
+"surgeon @ House of healing",
+"nurse @ House of healing",
+"hospital head @ House of healing"
+]
+},
+"earnest rookie": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"nurse @ House of healing"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"doctor @ House of healing",
+"nurse @ House of healing"
+]
+},
+"rookie": {
+"m": [
+"nurse @ House of healing",
+"apothecary @ House of healing",
+"animal doctor @ Farm"
+],
+"w": [
+"nurse @ House of healing",
+"apothecary @ Shop",
+"animal doctor @ Village"
+]
+},
+"idealist": {
+"m": [
+"village healer @ Village",
+"hospital head @ House of healing",
+"doctor @ House of healing"
+],
+"w": [
+"hospital head @ House of healing",
+"village healer @ Village",
+"doctor @ House of healing"
+]
+},
+"hero worshipper": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"royal physician @ Castle"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"nurse @ House of healing",
+"surgeon @ House of healing"
+]
+},
+"loyal retainer": {
+"m": [
+"royal physician @ Castle",
+"nurse @ House of healing",
+"doctor @ House of healing"
+],
+"w": [
+"royal physician @ Castle",
+"nurse @ House of healing",
+"doctor @ House of healing"
+]
+},
+"blind loyalist": {
+"m": [
+"nurse @ House of healing",
+"royal physician @ Castle",
+"mountain rescuer @ Mountain hut"
+],
+"w": [
+"nurse @ House of healing",
+"royal physician @ Castle",
+"apothecary @ House of healing"
+]
+},
+"by-the-book": {
+"m": [
+"apothecary @ House of healing",
+"hospital head @ House of healing",
+"surgeon @ House of healing"
+],
+"w": [
+"apothecary @ House of healing",
+"hospital head @ House of healing",
+"royal physician @ Castle"
+]
+},
+"doormat": {
+"m": [
+"nurse @ House of healing",
+"animal doctor @ Village",
+"herbalist @ Garden cottage"
+],
+"w": [
+"nurse @ House of healing",
+"herbalist @ Garden cottage",
+"masseur @ Hot spring"
+]
+},
+"klutz": {
+"m": [
+"animal doctor @ Farm",
+"village healer @ Village",
+"herbalist @ Garden cottage"
+],
+"w": [
+"animal doctor @ Ranch",
+"nurse @ House of healing",
+"herbalist @ Garden cottage"
+]
+},
+"nerd": {
+"m": [
+"apothecary @ House of healing",
+"herbalist @ Swamp hut",
+"surgeon @ House of healing"
+],
+"w": [
+"apothecary @ Shop",
+"herbalist @ Garden cottage",
+"doctor @ House of healing"
+]
+},
+"brainwashed": {
+"m": [
+"herbalist @ Swamp hut",
+"nurse @ House of healing",
+"retiree @ Fishing village"
+],
+"w": [
+"herbalist @ Garden cottage",
+"masseur @ Hot spring",
+"nurse @ House of healing"
+]
+},
+"reformed villain": {
+"m": [
+"village healer @ Village",
+"nurse @ House of healing",
+"apothecary @ Shop"
+],
+"w": [
+"herbalist @ Swamp hut",
+"doctor @ House of healing",
+"village healer @ Village"
+]
+},
+"dandere": {
+"m": [
+"animal doctor @ Ranch",
+"herbalist @ Garden cottage",
+"apothecary @ Shop"
+],
+"w": [
+"animal doctor @ Farm",
+"herbalist @ Garden cottage",
+"nurse @ House of healing"
+]
+},
+"shrinking violet": {
+"m": [
+"herbalist @ Garden cottage",
+"apothecary @ House of healing",
+"animal doctor @ Farm"
+],
+"w": [
+"herbalist @ Swamp hut",
+"apothecary @ House of healing",
+"animal doctor @ Village"
+]
+},
+"hajidere": {
+"m": [
+"animal doctor @ Village",
+"apothecary @ Shop",
+"village healer @ Village"
+],
+"w": [
+"apothecary @ Shop",
+"nurse @ House of healing",
+"animal doctor @ Farm"
+]
+},
+"recluse": {
+"m": [
+"herbalist @ Swamp hut",
+"mountain rescuer @ Mountain hut",
+"apothecary @ House of healing"
+],
+"w": [
+"herbalist @ Swamp hut",
+"animal doctor @ Farm",
+"apothecary @ House of healing"
+]
+},
+"coward": {
+"m": [
+"apothecary @ Shop",
+"royal physician @ Castle",
+"retiree @ Town house"
+],
+"w": [
+"apothecary @ House of healing",
+"royal physician @ Castle",
+"herbalist @ Garden cottage"
+]
+},
+"nervous wreck": {
+"m": [
+"herbalist @ Garden cottage",
+"apothecary @ House of healing",
+"animal doctor @ Farm"
+],
+"w": [
+"herbalist @ Garden cottage",
+"apothecary @ House of healing",
+"nurse @ House of healing"
+]
+},
+"paranoid": {
+"m": [
+"herbalist @ Swamp hut",
+"royal physician @ Castle",
+"apothecary @ House of healing"
+],
+"w": [
+"herbalist @ Swamp hut",
+"royal physician @ Castle",
+"apothecary @ Shop"
+]
+},
+"superstitious": {
+"m": [
+"herbalist @ Swamp hut",
+"village healer @ Village",
+"mountain rescuer @ Mountain hut"
+],
+"w": [
+"herbalist @ Garden cottage",
+"village healer @ Village",
+"apothecary @ Shop"
+]
+},
+"reluctant hero": {
+"m": [
+"herbalist @ Garden cottage",
+"mountain rescuer @ Mountain hut",
+"retiree @ Garden cottage"
+],
+"w": [
+"village healer @ Village",
+"mountain rescuer @ Mountain hut",
+"retiree @ Garden cottage"
+]
+},
+"genki": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"animal doctor @ Ranch",
+"village healer @ Village"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"nurse @ House of healing",
+"animal doctor @ Ranch"
+]
+},
+"hot-blooded": {
+"m": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"doctor @ House of healing"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"nurse @ House of healing"
+]
+},
+"boisterous bruiser": {
+"m": [
+"masseur @ Hot spring",
+"doctor @ House of healing",
+"animal doctor @ Ranch"
+],
+"w": [
+"masseur @ Hot spring",
+"mountain rescuer @ Mountain hut",
+"village healer @ Village"
+]
+},
+"himbo": {
+"m": [
+"masseur @ Hot spring",
+"mountain rescuer @ Mountain hut",
+"animal doctor @ Farm"
+]
+},
+"bimbo": {
+"w": [
+"masseur @ Hot spring",
+"apothecary @ Shop",
+"rich idler @ Manor"
+]
+},
+"airhead": {
+"m": [
+"herbalist @ Garden cottage",
+"animal doctor @ Farm",
+"masseur @ Hot spring"
+],
+"w": [
+"herbalist @ Garden cottage",
+"animal doctor @ Ranch",
+"masseur @ Hot spring"
+]
+},
+"gyaru": {
+"w": [
+"masseur @ Hot spring",
+"apothecary @ Shop",
+"nurse @ House of healing"
+]
+},
+"tomboy": {
+"w": [
+"mountain rescuer @ Mountain hut",
+"animal doctor @ Ranch",
+"doctor @ House of healing"
+]
+},
+"dumb muscle": {
+"m": [
+"masseur @ Hot spring",
+"animal doctor @ Farm",
+"mountain rescuer @ Mountain hut"
+],
+"w": [
+"masseur @ Hot spring",
+"animal doctor @ Ranch",
+"mountain rescuer @ Mountain hut"
+]
+},
+"wild barbarian": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"herbalist @ Swamp hut",
+"animal doctor @ Ranch"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"animal doctor @ Ranch",
+"herbalist @ Swamp hut"
+]
+},
+"joker": {
+"m": [
+"doctor @ House of healing",
+"nurse @ House of healing",
+"surgeon @ House of healing"
+],
+"w": [
+"nurse @ House of healing",
+"doctor @ House of healing",
+"apothecary @ Shop"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"herbalist @ Swamp hut",
+"doctor @ House of healing",
+"animal doctor @ Village"
+],
+"w": [
+"herbalist @ Garden cottage",
+"doctor @ House of healing",
+"animal doctor @ Farm"
+]
+},
+"free spirit": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"herbalist @ Swamp hut",
+"retiree @ Fishing village"
+],
+"w": [
+"herbalist @ Garden cottage",
+"mountain rescuer @ Mountain hut",
+"animal doctor @ Ranch"
+]
+},
+"thrill-seeker": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"herbalist @ Swamp hut"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"animal doctor @ Ranch"
+]
+},
+"showman": {
+"m": [
+"surgeon @ House of healing",
+"apothecary @ Shop",
+"royal physician @ Castle"
+],
+"w": [
+"surgeon @ House of healing",
+"apothecary @ Shop",
+"hospital head @ House of healing"
+]
+},
+"chatterbox": {
+"m": [
+"masseur @ Hot spring",
+"apothecary @ Shop",
+"village healer @ Village"
+],
+"w": [
+"apothecary @ Shop",
+"nurse @ House of healing",
+"masseur @ Hot spring"
+]
+},
+"tsundere": {
+"m": [
+"doctor @ House of healing",
+"surgeon @ House of healing",
+"animal doctor @ Village"
+],
+"w": [
+"nurse @ House of healing",
+"doctor @ House of healing",
+"animal doctor @ Farm"
+]
+},
+"ojou-sama": {
+"w": [
+"hospital head @ House of healing",
+"royal physician @ Castle",
+"animal doctor @ Farm"
+]
+},
+"himedere": {
+"w": [
+"royal physician @ Castle",
+"rich idler @ Manor",
+"apothecary @ Shop"
+]
+},
+"kamidere": {
+"m": [
+"hospital head @ House of healing",
+"surgeon @ House of healing",
+"royal physician @ Castle"
+],
+"w": [
+"surgeon @ House of healing",
+"hospital head @ House of healing",
+"village healer @ Village"
+]
+},
+"narcissist": {
+"m": [
+"royal physician @ Castle",
+"surgeon @ House of healing",
+"rich idler @ Manor"
+],
+"w": [
+"apothecary @ Shop",
+"royal physician @ Castle",
+"rich idler @ Manor"
+]
+},
+"aloof prince": {
+"m": [
+"surgeon @ House of healing",
+"royal physician @ Castle",
+"animal doctor @ Ranch"
+]
+},
+"proud warrior": {
+"m": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"royal physician @ Castle"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"animal doctor @ Ranch"
+]
+},
+"know-it-all": {
+"m": [
+"doctor @ House of healing",
+"apothecary @ Shop",
+"hospital head @ House of healing"
+],
+"w": [
+"apothecary @ House of healing",
+"doctor @ House of healing",
+"royal physician @ Castle"
+]
+},
+"genius": {
+"m": [
+"surgeon @ House of healing",
+"doctor @ House of healing",
+"apothecary @ House of healing"
+],
+"w": [
+"surgeon @ House of healing",
+"hospital head @ House of healing",
+"doctor @ House of healing"
+]
+},
+"smug": {
+"m": [
+"royal physician @ Castle",
+"doctor @ House of healing",
+"apothecary @ Shop"
+],
+"w": [
+"royal physician @ Castle",
+"surgeon @ House of healing",
+"masseur @ Hot spring"
+]
+},
+"snob": {
+"m": [
+"royal physician @ Castle",
+"hospital head @ House of healing",
+"rich idler @ Manor"
+],
+"w": [
+"royal physician @ Castle",
+"apothecary @ Shop",
+"rich idler @ Manor"
+]
+},
+"queen bee": {
+"w": [
+"hospital head @ House of healing",
+"apothecary @ Shop",
+"royal physician @ Castle"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"animal doctor @ Ranch",
+"royal physician @ Castle"
+],
+"w": [
+"rich idler @ Manor",
+"animal doctor @ Ranch",
+"apothecary @ Shop"
+]
+},
+"rival": {
+"m": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"doctor @ House of healing"
+],
+"w": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"royal physician @ Castle"
+]
+},
+"born leader": {
+"m": [
+"hospital head @ House of healing",
+"mountain rescuer @ Mountain hut",
+"doctor @ House of healing"
+],
+"w": [
+"hospital head @ House of healing",
+"mountain rescuer @ Mountain hut",
+"village healer @ Village"
+]
+},
+"ambitious": {
+"m": [
+"hospital head @ House of healing",
+"royal physician @ Castle",
+"surgeon @ House of healing"
+],
+"w": [
+"royal physician @ Castle",
+"hospital head @ House of healing",
+"surgeon @ House of healing"
+]
+},
+"aesthete": {
+"m": [
+"herbalist @ Garden cottage",
+"masseur @ Hot spring",
+"surgeon @ House of healing"
+],
+"w": [
+"herbalist @ Garden cottage",
+"apothecary @ Shop",
+"masseur @ Hot spring"
+]
+},
+"perfectionist": {
+"m": [
+"surgeon @ House of healing",
+"apothecary @ House of healing",
+"masseur @ Hot spring"
+],
+"w": [
+"surgeon @ House of healing",
+"apothecary @ Shop",
+"herbalist @ Garden cottage"
+]
+},
+"control freak": {
+"m": [
+"hospital head @ House of healing",
+"apothecary @ House of healing",
+"nurse @ House of healing"
+],
+"w": [
+"hospital head @ House of healing",
+"nurse @ House of healing",
+"surgeon @ House of healing"
+]
+},
+"disciplinarian": {
+"m": [
+"hospital head @ House of healing",
+"masseur @ Hot spring",
+"mountain rescuer @ Mountain hut"
+],
+"w": [
+"nurse @ House of healing",
+"hospital head @ House of healing",
+"masseur @ Hot spring"
+]
+},
+"kuudere": {
+"m": [
+"surgeon @ House of healing",
+"apothecary @ House of healing",
+"animal doctor @ Village"
+],
+"w": [
+"surgeon @ House of healing",
+"nurse @ House of healing",
+"herbalist @ Swamp hut"
+]
+},
+"ice queen/king": {
+"m": [
+"surgeon @ House of healing",
+"royal physician @ Castle",
+"apothecary @ House of healing"
+],
+"w": [
+"surgeon @ House of healing",
+"hospital head @ House of healing",
+"mountain rescuer @ Mountain hut"
+]
+},
+"lone wolf": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"herbalist @ Swamp hut",
+"animal doctor @ Ranch"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"herbalist @ Swamp hut",
+"animal doctor @ Farm"
+]
+},
+"mysterious": {
+"m": [
+"herbalist @ Swamp hut",
+"apothecary @ Shop",
+"royal physician @ Castle"
+],
+"w": [
+"herbalist @ Swamp hut",
+"apothecary @ Shop",
+"masseur @ Hot spring"
+]
+},
+"cool guy/girl": {
+"m": [
+"surgeon @ House of healing",
+"masseur @ Hot spring",
+"animal doctor @ Ranch"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"retiree @ Fishing village"
+]
+},
+"the stoic": {
+"m": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"masseur @ Hot spring"
+],
+"w": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"village healer @ Village"
+]
+},
+"consummate professional": {
+"m": [
+"surgeon @ House of healing",
+"apothecary @ House of healing",
+"royal physician @ Castle"
+],
+"w": [
+"surgeon @ House of healing",
+"doctor @ House of healing",
+"apothecary @ House of healing"
+]
+},
+"zen master": {
+"m": [
+"masseur @ Hot spring",
+"herbalist @ Garden cottage",
+"retiree @ Hot spring"
+],
+"w": [
+"herbalist @ Garden cottage",
+"masseur @ Hot spring",
+"mountain rescuer @ Mountain hut"
+]
+},
+"tough survivor": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"herbalist @ Swamp hut",
+"surgeon @ House of healing"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"herbalist @ Swamp hut",
+"retiree @ Fishing village"
+]
+},
+"old hand": {
+"m": [
+"doctor @ House of healing",
+"mountain rescuer @ Mountain hut",
+"retiree @ Village"
+],
+"w": [
+"village healer @ Village",
+"surgeon @ House of healing",
+"animal doctor @ Farm"
+]
+},
+"haunted veteran": {
+"m": [
+"animal doctor @ Farm",
+"mountain rescuer @ Mountain hut",
+"retiree @ Fishing village"
+],
+"w": [
+"herbalist @ Garden cottage",
+"animal doctor @ Ranch",
+"retiree @ Fishing village"
+]
+},
+"penitent": {
+"m": [
+"nurse @ House of healing",
+"mountain rescuer @ Mountain hut",
+"village healer @ Village"
+],
+"w": [
+"nurse @ House of healing",
+"village healer @ Village",
+"mountain rescuer @ Mountain hut"
+]
+},
+"death seeker": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"herbalist @ Swamp hut"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"village healer @ Village",
+"retiree @ Fishing village"
+]
+},
+"jaded": {
+"m": [
+"doctor @ House of healing",
+"apothecary @ Shop",
+"retiree @ Town house"
+],
+"w": [
+"doctor @ House of healing",
+"surgeon @ House of healing",
+"masseur @ Hot spring"
+]
+},
+"outsider": {
+"m": [
+"doctor @ House of healing",
+"apothecary @ Shop",
+"masseur @ Hot spring"
+],
+"w": [
+"animal doctor @ Farm",
+"doctor @ House of healing",
+"apothecary @ Shop"
+]
+},
+"empty one": {
+"m": [
+"surgeon @ House of healing",
+"apothecary @ House of healing",
+"herbalist @ Swamp hut"
+],
+"w": [
+"surgeon @ House of healing",
+"doctor @ House of healing",
+"apothecary @ House of healing"
+]
+},
+"ancient one": {
+"m": [
+"herbalist @ Garden cottage",
+"village healer @ Village",
+"royal physician @ Castle"
+],
+"w": [
+"herbalist @ Swamp hut",
+"royal physician @ Castle",
+"retiree @ Garden cottage"
+]
+},
+"jerk": {
+"m": [
+"surgeon @ House of healing",
+"hospital head @ House of healing",
+"rich idler @ Manor"
+],
+"w": [
+"surgeon @ House of healing",
+"apothecary @ Shop",
+"royal physician @ Castle"
+]
+},
+"grump": {
+"m": [
+"village healer @ Village",
+"animal doctor @ Farm",
+"doctor @ House of healing"
+],
+"w": [
+"village healer @ Village",
+"nurse @ House of healing",
+"retiree @ Town house"
+]
+},
+"hinedere": {
+"m": [
+"doctor @ House of healing",
+"apothecary @ Shop",
+"royal physician @ Castle"
+],
+"w": [
+"surgeon @ House of healing",
+"apothecary @ House of healing",
+"village healer @ Village"
+]
+},
+"blunt": {
+"m": [
+"doctor @ House of healing",
+"surgeon @ House of healing",
+"masseur @ Hot spring"
+],
+"w": [
+"village healer @ Village",
+"doctor @ House of healing",
+"royal physician @ Castle"
+]
+},
+"bad boy": {
+"m": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"masseur @ Hot spring"
+]
+},
+"bully": {
+"m": [
+"masseur @ Hot spring",
+"surgeon @ House of healing",
+"animal doctor @ Farm"
+],
+"w": [
+"masseur @ Hot spring",
+"hospital head @ House of healing",
+"animal doctor @ Ranch"
+]
+},
+"sourpuss": {
+"m": [
+"apothecary @ Shop",
+"doctor @ House of healing",
+"masseur @ Hot spring"
+],
+"w": [
+"apothecary @ House of healing",
+"doctor @ House of healing",
+"retiree @ Town house"
+]
+},
+"cynic": {
+"m": [
+"royal physician @ Castle",
+"doctor @ House of healing",
+"apothecary @ Shop"
+],
+"w": [
+"surgeon @ House of healing",
+"doctor @ House of healing",
+"village healer @ Village"
+]
+},
+"deadpan snarker": {
+"m": [
+"surgeon @ House of healing",
+"doctor @ House of healing",
+"royal physician @ Castle"
+],
+"w": [
+"surgeon @ House of healing",
+"nurse @ House of healing",
+"apothecary @ Shop"
+]
+},
+"curmudgeon": {
+"m": [
+"village healer @ Village",
+"apothecary @ Shop",
+"retiree @ Village"
+],
+"w": [
+"herbalist @ Garden cottage",
+"village healer @ Village",
+"animal doctor @ Farm"
+]
+},
+"shundere": {
+"m": [
+"village healer @ Village",
+"herbalist @ Garden cottage",
+"nurse @ House of healing"
+],
+"w": [
+"nurse @ House of healing",
+"animal doctor @ Village",
+"herbalist @ Garden cottage"
+]
+},
+"delinquent": {
+"m": [
+"animal doctor @ Village",
+"mountain rescuer @ Mountain hut",
+"village healer @ Village"
+],
+"w": [
+"animal doctor @ Village",
+"nurse @ House of healing",
+"mountain rescuer @ Mountain hut"
+]
+},
+"smug tease": {
+"m": [
+"masseur @ Hot spring",
+"doctor @ House of healing",
+"nurse @ House of healing"
+],
+"w": [
+"nurse @ House of healing",
+"masseur @ Hot spring",
+"apothecary @ Shop"
+]
+},
+"tease": {
+"m": [
+"masseur @ Hot spring",
+"nurse @ House of healing",
+"village healer @ Village"
+],
+"w": [
+"nurse @ House of healing",
+"doctor @ House of healing",
+"masseur @ Hot spring"
+]
+},
+"hothead": {
+"m": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"masseur @ Hot spring"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"doctor @ House of healing",
+"masseur @ Hot spring"
+]
+},
+"envious one": {
+"m": [
+"royal physician @ Castle",
+"apothecary @ Shop",
+"hospital head @ House of healing"
+],
+"w": [
+"hospital head @ House of healing",
+"royal physician @ Castle",
+"apothecary @ Shop"
+]
+},
+"sadist": {
+"m": [
+"surgeon @ House of healing",
+"masseur @ Hot spring",
+"apothecary @ Shop"
+],
+"w": [
+"masseur @ Hot spring",
+"surgeon @ House of healing",
+"doctor @ House of healing"
+]
+},
+"yandere": {
+"m": [
+"royal physician @ Castle",
+"nurse @ House of healing",
+"herbalist @ Garden cottage"
+],
+"w": [
+"nurse @ House of healing",
+"herbalist @ Swamp hut",
+"royal physician @ Castle"
+]
+},
+"psycho": {
+"m": [
+"surgeon @ House of healing",
+"herbalist @ Swamp hut",
+"masseur @ Hot spring"
+],
+"w": [
+"surgeon @ House of healing",
+"herbalist @ Swamp hut",
+"apothecary @ Shop"
+]
+},
+"blood knight": {
+"m": [
+"doctor @ House of healing",
+"mountain rescuer @ Mountain hut",
+"animal doctor @ Ranch"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"masseur @ Hot spring"
+]
+},
+"masochist": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"nurse @ House of healing",
+"herbalist @ Swamp hut"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"nurse @ House of healing",
+"animal doctor @ Ranch"
+]
+},
+"affably evil": {
+"m": [
+"royal physician @ Castle",
+"apothecary @ Shop",
+"hospital head @ House of healing"
+],
+"w": [
+"herbalist @ Garden cottage",
+"apothecary @ Shop",
+"royal physician @ Castle"
+]
+},
+"vengeful": {
+"m": [
+"herbalist @ Swamp hut",
+"mountain rescuer @ Mountain hut",
+"doctor @ House of healing"
+],
+"w": [
+"herbalist @ Swamp hut",
+"surgeon @ House of healing",
+"animal doctor @ Ranch"
+]
+},
+"berserker": {
+"m": [
+"herbalist @ Garden cottage",
+"animal doctor @ Farm",
+"masseur @ Hot spring"
+],
+"w": [
+"herbalist @ Garden cottage",
+"mountain rescuer @ Mountain hut",
+"animal doctor @ Ranch"
+]
+},
+"loose cannon": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"doctor @ House of healing"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"herbalist @ Swamp hut"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"surgeon @ House of healing",
+"hospital head @ House of healing",
+"royal physician @ Castle"
+],
+"w": [
+"hospital head @ House of healing",
+"surgeon @ House of healing",
+"doctor @ House of healing"
+]
+},
+"knight templar": {
+"m": [
+"hospital head @ House of healing",
+"doctor @ House of healing",
+"surgeon @ House of healing"
+],
+"w": [
+"hospital head @ House of healing",
+"apothecary @ House of healing",
+"village healer @ Village"
+]
+},
+"mad scientist": {
+"m": [
+"surgeon @ House of healing",
+"herbalist @ Swamp hut",
+"apothecary @ House of healing"
+],
+"w": [
+"surgeon @ House of healing",
+"apothecary @ Shop",
+"herbalist @ Swamp hut"
+]
+},
+"obsessive": {
+"m": [
+"apothecary @ Shop",
+"surgeon @ House of healing",
+"herbalist @ Garden cottage"
+],
+"w": [
+"apothecary @ House of healing",
+"herbalist @ Swamp hut",
+"surgeon @ House of healing"
+]
+},
+"trickster": {
+"m": [
+"apothecary @ Shop",
+"nurse @ House of healing",
+"herbalist @ Swamp hut"
+],
+"w": [
+"apothecary @ Shop",
+"herbalist @ Swamp hut",
+"nurse @ House of healing"
+]
+},
+"schemer": {
+"m": [
+"royal physician @ Castle",
+"hospital head @ House of healing",
+"apothecary @ Shop"
+],
+"w": [
+"hospital head @ House of healing",
+"royal physician @ Castle",
+"apothecary @ Shop"
+]
+},
+"manipulator": {
+"m": [
+"royal physician @ Castle",
+"doctor @ House of healing",
+"hospital head @ House of healing"
+],
+"w": [
+"nurse @ House of healing",
+"royal physician @ Castle",
+"masseur @ Hot spring"
+]
+},
+"rogue": {
+"m": [
+"apothecary @ Shop",
+"village healer @ Village",
+"surgeon @ House of healing"
+],
+"w": [
+"surgeon @ House of healing",
+"apothecary @ Shop",
+"masseur @ Hot spring"
+]
+},
+"flatterer": {
+"m": [
+"royal physician @ Castle",
+"apothecary @ Shop",
+"masseur @ Hot spring"
+],
+"w": [
+"royal physician @ Castle",
+"nurse @ House of healing",
+"masseur @ Hot spring"
+]
+},
+"two-faced": {
+"m": [
+"apothecary @ Shop",
+"royal physician @ Castle",
+"doctor @ House of healing"
+],
+"w": [
+"nurse @ House of healing",
+"royal physician @ Castle",
+"masseur @ Hot spring"
+]
+},
+"smooth talker": {
+"m": [
+"apothecary @ Shop",
+"royal physician @ Castle",
+"hospital head @ House of healing"
+],
+"w": [
+"apothecary @ Shop",
+"doctor @ House of healing",
+"hospital head @ House of healing"
+]
+},
+"opportunist": {
+"m": [
+"royal physician @ Castle",
+"hospital head @ House of healing",
+"rich idler @ Manor"
+],
+"w": [
+"apothecary @ Shop",
+"hospital head @ House of healing",
+"royal physician @ Castle"
+]
+},
+"heartless sellsword": {
+"m": [
+"surgeon @ House of healing",
+"apothecary @ Shop",
+"royal physician @ Castle"
+],
+"w": [
+"surgeon @ House of healing",
+"animal doctor @ Ranch",
+"apothecary @ House of healing"
+]
+},
+"mercenary professional": {
+"m": [
+"doctor @ House of healing",
+"apothecary @ Shop",
+"animal doctor @ Ranch"
+],
+"w": [
+"doctor @ House of healing",
+"surgeon @ House of healing",
+"animal doctor @ Village"
+]
+},
+"miser": {
+"m": [
+"apothecary @ Shop",
+"hospital head @ House of healing",
+"herbalist @ Garden cottage"
+],
+"w": [
+"apothecary @ Shop",
+"herbalist @ Swamp hut",
+"hospital head @ House of healing"
+]
+},
+"kanedere": {
+"m": [
+"royal physician @ Castle",
+"apothecary @ Shop",
+"rich idler @ Manor"
+],
+"w": [
+"royal physician @ Castle",
+"masseur @ Hot spring",
+"rich idler @ Manor"
+]
+},
+"freeloader": {
+"m": [
+"village healer @ Village",
+"masseur @ Hot spring",
+"rich idler @ Manor"
+],
+"w": [
+"village healer @ Village",
+"royal physician @ Castle",
+"rich idler @ Manor"
+]
+},
+"gambler": {
+"m": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"animal doctor @ Ranch"
+],
+"w": [
+"surgeon @ House of healing",
+"mountain rescuer @ Mountain hut",
+"rich idler @ Manor"
+]
+},
+"spendthrift": {
+"m": [
+"apothecary @ Shop",
+"royal physician @ Castle",
+"rich idler @ Manor"
+],
+"w": [
+"apothecary @ Shop",
+"royal physician @ Castle",
+"herbalist @ Garden cottage"
+]
+},
+"glutton": {
+"m": [
+"village healer @ Village",
+"royal physician @ Castle",
+"rich idler @ Manor"
+],
+"w": [
+"village healer @ Village",
+"royal physician @ Castle",
+"animal doctor @ Farm"
+]
+},
+"foodie": {
+"m": [
+"herbalist @ Garden cottage",
+"royal physician @ Castle",
+"apothecary @ Shop"
+],
+"w": [
+"herbalist @ Garden cottage",
+"village healer @ Village",
+"apothecary @ Shop"
+]
+},
+"slacker": {
+"m": [
+"royal physician @ Castle",
+"herbalist @ Garden cottage",
+"retiree @ Hot spring"
+],
+"w": [
+"royal physician @ Castle",
+"apothecary @ Shop",
+"rich idler @ Manor"
+]
+},
+"laid-back": {
+"m": [
+"masseur @ Hot spring",
+"herbalist @ Garden cottage",
+"retiree @ Fishing village"
+],
+"w": [
+"masseur @ Hot spring",
+"village healer @ Village",
+"retiree @ Ranch"
+]
+},
+"nemuidere": {
+"m": [
+"masseur @ Hot spring",
+"herbalist @ Garden cottage",
+"retiree @ Hot spring"
+],
+"w": [
+"masseur @ Hot spring",
+"animal doctor @ Ranch",
+"retiree @ Garden cottage"
+]
+},
+"drunkard": {
+"m": [
+"herbalist @ Swamp hut",
+"village healer @ Village",
+"retiree @ Village"
+],
+"w": [
+"apothecary @ Shop",
+"herbalist @ Garden cottage",
+"village healer @ Village"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"village healer @ Village",
+"doctor @ House of healing",
+"apothecary @ Shop"
+],
+"w": [
+"doctor @ House of healing",
+"village healer @ Village",
+"mountain rescuer @ Mountain hut"
+]
+},
+"zealot": {
+"m": [
+"hospital head @ House of healing",
+"village healer @ Village",
+"nurse @ House of healing"
+],
+"w": [
+"nurse @ House of healing",
+"hospital head @ House of healing",
+"herbalist @ Garden cottage"
+]
+},
+"crusader": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"hospital head @ House of healing",
+"surgeon @ House of healing"
+],
+"w": [
+"hospital head @ House of healing",
+"mountain rescuer @ Mountain hut",
+"doctor @ House of healing"
+]
+},
+"knight in shining armor": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"royal physician @ Castle",
+"doctor @ House of healing"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"royal physician @ Castle",
+"village healer @ Village"
+]
+},
+"honor-bound": {
+"m": [
+"royal physician @ Castle",
+"doctor @ House of healing",
+"mountain rescuer @ Mountain hut"
+],
+"w": [
+"surgeon @ House of healing",
+"royal physician @ Castle",
+"village healer @ Village"
+]
+},
+"braggart": {
+"m": [
+"surgeon @ House of healing",
+"apothecary @ Shop",
+"royal physician @ Castle"
+],
+"w": [
+"apothecary @ Shop",
+"royal physician @ Castle",
+"doctor @ House of healing"
+]
+},
+"paper tiger": {
+"m": [
+"animal doctor @ Farm",
+"apothecary @ Shop",
+"masseur @ Hot spring"
+],
+"w": [
+"animal doctor @ Village",
+"doctor @ House of healing",
+"masseur @ Hot spring"
+]
+},
+"chuunibyou": {
+"m": [
+"herbalist @ Swamp hut",
+"surgeon @ House of healing",
+"apothecary @ Shop"
+],
+"w": [
+"herbalist @ Swamp hut",
+"apothecary @ Shop",
+"doctor @ House of healing"
+]
+},
+"chuunibyou hero": {
+"m": [
+"mountain rescuer @ Mountain hut",
+"surgeon @ House of healing",
+"doctor @ House of healing"
+],
+"w": [
+"mountain rescuer @ Mountain hut",
+"village healer @ Village",
+"surgeon @ House of healing"
+]
+},
+"chuunibyou villain": {
+"m": [
+"surgeon @ House of healing",
+"herbalist @ Swamp hut",
+"animal doctor @ Village"
+],
+"w": [
+"herbalist @ Swamp hut",
+"apothecary @ Shop",
+"animal doctor @ Village"
+]
+},
+"mood swinger": {
+"m": [
+"nurse @ House of healing",
+"masseur @ Hot spring",
+"animal doctor @ Ranch"
+],
+"w": [
+"doctor @ House of healing",
+"herbalist @ Garden cottage",
+"nurse @ House of healing"
+]
+},
+"stepford smiler": {
+"m": [
+"nurse @ House of healing",
+"hospital head @ House of healing",
+"apothecary @ Shop"
+],
+"w": [
+"nurse @ House of healing",
+"hospital head @ House of healing",
+"herbalist @ Garden cottage"
+]
+},
+"crybaby": {
+"m": [
+"herbalist @ Garden cottage",
+"animal doctor @ Village",
+"apothecary @ Shop"
+],
+"w": [
+"nurse @ House of healing",
+"apothecary @ Shop",
+"herbalist @ Garden cottage"
+]
+},
+"bard": {
+"m": [
+"village healer @ Village",
+"apothecary @ Shop",
+"masseur @ Hot spring"
+],
+"w": [
+"herbalist @ Garden cottage",
+"masseur @ Hot spring",
+"nurse @ House of healing"
+]
+},
+"lecher": {
+"m": [
+"masseur @ Hot spring",
+"nurse @ House of healing",
+"retiree @ Hot spring"
+],
+"w": [
+"masseur @ Hot spring",
+"doctor @ House of healing",
+"retiree @ Hot spring"
+]
+},
+"lusty": {
+"m": [
+"masseur @ Hot spring",
+"doctor @ House of healing",
+"retiree @ Hot spring"
+],
+"w": [
+"masseur @ Hot spring",
+"village healer @ Village",
+"apothecary @ Shop"
+]
+},
+"casanova": {
+"m": [
+"royal physician @ Castle",
+"masseur @ Hot spring",
+"rich idler @ Manor"
+],
+"w": [
+"royal physician @ Castle",
+"masseur @ Hot spring",
+"doctor @ House of healing"
+]
+},
+"femme fatale": {
+"w": [
+"royal physician @ Castle",
+"apothecary @ Shop",
+"rich idler @ Manor"
+]
+},
+"yottadere": {
+"m": [
+"nurse @ House of healing",
+"masseur @ Hot spring",
+"village healer @ Village"
+],
+"w": [
+"nurse @ House of healing",
+"herbalist @ Garden cottage",
+"apothecary @ Shop"
+]
+},
+"kekkondere": {
+"m": [
+"village healer @ Village",
+"doctor @ House of healing",
+"herbalist @ Garden cottage"
+],
+"w": [
+"nurse @ House of healing",
+"village healer @ Village",
+"animal doctor @ Farm"
+]
+},
+"shameless flirt": {
+"m": [
+"masseur @ Hot spring",
+"nurse @ House of healing",
+"doctor @ House of healing"
+],
+"w": [
+"masseur @ Hot spring",
+"nurse @ House of healing",
+"apothecary @ Shop"
+]
+},
+"secret pervert": {
+"m": [
+"masseur @ Hot spring",
+"doctor @ House of healing",
+"apothecary @ Shop"
+],
+"w": [
+"masseur @ Hot spring",
+"apothecary @ House of healing",
+"doctor @ House of healing"
+]
+}
+}

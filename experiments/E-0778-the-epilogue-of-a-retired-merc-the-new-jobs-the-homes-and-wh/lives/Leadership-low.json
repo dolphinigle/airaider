@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"village elder @ Village",
+"farm overseer @ Farm",
+"caravan leader @ Caravan"
+],
+"w": [
+"village elder @ Village",
+"farm overseer @ Terraced hill",
+"theatre owner @ Theatre"
+]
+},
+"innocent": {
+"m": [
+"ringmaster @ Circus",
+"farm overseer @ Farm",
+"theatre owner @ Theatre"
+],
+"w": [
+"ringmaster @ Circus",
+"farm overseer @ Farm",
+"caravan leader @ Caravan"
+]
+},
+"gentle giant": {
+"m": [
+"farm overseer @ Farm",
+"dock foreman @ Harbour",
+"village elder @ Village"
+],
+"w": [
+"farm overseer @ Farm",
+"dock foreman @ Harbour",
+"ringmaster @ Circus"
+]
+},
+"team mom/dad": {
+"m": [
+"mine foreman @ Mining town",
+"village elder @ Village",
+"caravan leader @ Caravan"
+],
+"w": [
+"village elder @ Village",
+"dock foreman @ Harbour",
+"caravan leader @ Caravan"
+]
+},
+"onee-san": {
+"w": [
+"theatre owner @ Theatre",
+"village elder @ Village",
+"caravan leader @ Caravan"
+]
+},
+"big brother": {
+"m": [
+"dock foreman @ Harbour",
+"drill sergeant @ Fighting school",
+"caravan leader @ Caravan"
+]
+},
+"daddy": {
+"m": [
+"mine foreman @ Mining town",
+"village elder @ Village",
+"farm overseer @ Farm"
+]
+},
+"nice guy/girl": {
+"m": [
+"village elder @ Village",
+"caravan leader @ Caravan",
+"farm overseer @ Farm"
+],
+"w": [
+"village elder @ Village",
+"harbour master @ Harbour",
+"farm overseer @ Farm"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"farm overseer @ Terraced hill",
+"village elder @ Village",
+"theatre owner @ Theatre"
+]
+},
+"gentleman": {
+"m": [
+"sheriff @ Town hall",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+]
+},
+"saint": {
+"m": [
+"village elder @ Village",
+"night watch sergeant @ Town hall",
+"farm overseer @ Terraced hill"
+],
+"w": [
+"village elder @ Village",
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm"
+]
+},
+"silent protector": {
+"m": [
+"night watch sergeant @ Town hall",
+"sheriff @ Town hall",
+"caravan leader @ Caravan"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"caravan leader @ Nomad camp",
+"mine foreman @ Mining town"
+]
+},
+"the reliable one": {
+"m": [
+"mine foreman @ Mining town",
+"harbour master @ Harbour",
+"farm overseer @ Farm"
+],
+"w": [
+"dock foreman @ Harbour",
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall"
+]
+},
+"scary softie": {
+"m": [
+"sheriff @ Town hall",
+"farm overseer @ Farm",
+"ringmaster @ Circus"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"dock foreman @ Harbour",
+"farm overseer @ Farm"
+]
+},
+"deredere": {
+"m": [
+"ringmaster @ Circus",
+"village elder @ Village",
+"caravan leader @ Caravan"
+],
+"w": [
+"theatre owner @ Theatre",
+"village elder @ Village",
+"ringmaster @ Circus"
+]
+},
+"inudere": {
+"m": [
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm",
+"ringmaster @ Circus"
+],
+"w": [
+"ringmaster @ Circus",
+"farm overseer @ Farm",
+"dock foreman @ Harbour"
+]
+},
+"country soul": {
+"m": [
+"farm overseer @ Farm",
+"village elder @ Village",
+"retiree @ Ranch"
+],
+"w": [
+"farm overseer @ Farm",
+"village elder @ Village",
+"caravan leader @ Caravan"
+]
+},
+"beast friend": {
+"m": [
+"caravan leader @ Nomad camp",
+"ringmaster @ Circus",
+"farm overseer @ Farm"
+],
+"w": [
+"ringmaster @ Circus",
+"caravan leader @ Nomad camp",
+"farm overseer @ Farm"
+]
+},
+"workaholic": {
+"m": [
+"harbour master @ Harbour",
+"dock foreman @ Harbour",
+"mine foreman @ Mining town"
+],
+"w": [
+"harbour master @ Harbour",
+"farm overseer @ Farm",
+"theatre owner @ Theatre"
+]
+},
+"earnest rookie": {
+"m": [
+"drill sergeant @ Fighting school",
+"night watch sergeant @ Town hall",
+"dock foreman @ Harbour"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"sheriff @ Town hall",
+"mine foreman @ Mining town"
+]
+},
+"rookie": {
+"m": [
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm",
+"dock foreman @ Harbour"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"harbour master @ Harbour",
+"farm overseer @ Farm"
+]
+},
+"idealist": {
+"m": [
+"village elder @ Village",
+"sheriff @ Town hall",
+"mine foreman @ Mining town"
+],
+"w": [
+"village elder @ Village",
+"sheriff @ Town hall",
+"theatre owner @ Theatre"
+]
+},
+"hero worshipper": {
+"m": [
+"theatre owner @ Theatre",
+"drill sergeant @ Fighting school",
+"sheriff @ Town hall"
+],
+"w": [
+"theatre owner @ Theatre",
+"drill sergeant @ Fighting school",
+"caravan leader @ Caravan"
+]
+},
+"loyal retainer": {
+"m": [
+"drill sergeant @ Castle",
+"farm overseer @ Terraced hill",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"drill sergeant @ Castle",
+"farm overseer @ Terraced hill",
+"sheriff @ Town hall"
+]
+},
+"blind loyalist": {
+"m": [
+"drill sergeant @ Castle",
+"night watch sergeant @ Town hall",
+"dock foreman @ Harbour"
+],
+"w": [
+"drill sergeant @ Castle",
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town"
+]
+},
+"by-the-book": {
+"m": [
+"harbour master @ Harbour",
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"harbour master @ Harbour",
+"mine foreman @ Mining town",
+"drill sergeant @ Castle"
+]
+},
+"doormat": {
+"m": [
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm",
+"village elder @ Village"
+],
+"w": [
+"village elder @ Village",
+"farm overseer @ Terraced hill",
+"night watch sergeant @ Town hall"
+]
+},
+"klutz": {
+"m": [
+"ringmaster @ Circus",
+"theatre owner @ Theatre",
+"farm overseer @ Farm"
+],
+"w": [
+"ringmaster @ Circus",
+"farm overseer @ Farm",
+"village elder @ Village"
+]
+},
+"nerd": {
+"m": [
+"mine foreman @ Mining town",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+],
+"w": [
+"harbour master @ Harbour",
+"caravan leader @ Caravan",
+"mine foreman @ Mining town"
+]
+},
+"brainwashed": {
+"m": [
+"farm overseer @ Terraced hill",
+"night watch sergeant @ Town hall",
+"retiree @ Garden cottage"
+],
+"w": [
+"farm overseer @ Terraced hill",
+"retiree @ Fishing village",
+"night watch sergeant @ Town hall"
+]
+},
+"reformed villain": {
+"m": [
+"sheriff @ Town hall",
+"village elder @ Village",
+"theatre owner @ Theatre"
+],
+"w": [
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall",
+"ringmaster @ Circus"
+]
+},
+"dandere": {
+"m": [
+"caravan leader @ Nomad camp",
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm"
+],
+"w": [
+"farm overseer @ Farm",
+"caravan leader @ Nomad camp",
+"night watch sergeant @ Town hall"
+]
+},
+"shrinking violet": {
+"m": [
+"night watch sergeant @ Town hall",
+"farm overseer @ Terraced hill",
+"theatre owner @ Theatre"
+],
+"w": [
+"theatre owner @ Theatre",
+"farm overseer @ Terraced hill",
+"retiree @ Garden cottage"
+]
+},
+"hajidere": {
+"m": [
+"farm overseer @ Farm",
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"theatre owner @ Theatre",
+"harbour master @ Harbour",
+"farm overseer @ Farm"
+]
+},
+"recluse": {
+"m": [
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall",
+"farm overseer @ Terraced hill"
+],
+"w": [
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall",
+"retiree @ Garden cottage"
+]
+},
+"coward": {
+"m": [
+"harbour master @ Harbour",
+"theatre owner @ Theatre",
+"retiree @ Town house"
+],
+"w": [
+"village elder @ Village",
+"harbour master @ Harbour",
+"farm overseer @ Farm"
+]
+},
+"nervous wreck": {
+"m": [
+"harbour master @ Harbour",
+"mine foreman @ Mining town",
+"farm overseer @ Terraced hill"
+],
+"w": [
+"mine foreman @ Mining town",
+"harbour master @ Harbour",
+"farm overseer @ Farm"
+]
+},
+"paranoid": {
+"m": [
+"night watch sergeant @ Town hall",
+"harbour master @ Harbour",
+"sheriff @ Town hall"
+],
+"w": [
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town"
+]
+},
+"superstitious": {
+"m": [
+"mine foreman @ Mining town",
+"village elder @ Village",
+"harbour master @ Harbour"
+],
+"w": [
+"theatre owner @ Theatre",
+"village elder @ Village",
+"mine foreman @ Mining town"
+]
+},
+"reluctant hero": {
+"m": [
+"retiree @ Garden cottage",
+"village elder @ Village",
+"sheriff @ Town hall"
+],
+"w": [
+"sheriff @ Town hall",
+"retiree @ Garden cottage",
+"farm overseer @ Terraced hill"
+]
+},
+"genki": {
+"m": [
+"ringmaster @ Circus",
+"drill sergeant @ Fighting school",
+"dock foreman @ Harbour"
+],
+"w": [
+"ringmaster @ Circus",
+"drill sergeant @ Fighting school",
+"caravan leader @ Caravan"
+]
+},
+"hot-blooded": {
+"m": [
+"drill sergeant @ Fighting school",
+"dock foreman @ Harbour",
+"mine foreman @ Mining town"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"mine foreman @ Mining town",
+"ringmaster @ Circus"
+]
+},
+"boisterous bruiser": {
+"m": [
+"dock foreman @ Harbour",
+"mine foreman @ Mining town",
+"drill sergeant @ Fighting school"
+],
+"w": [
+"dock foreman @ Harbour",
+"ringmaster @ Circus",
+"sheriff @ Town hall"
+]
+},
+"himbo": {
+"m": [
+"dock foreman @ Harbour",
+"farm overseer @ Farm",
+"ringmaster @ Circus"
+]
+},
+"bimbo": {
+"w": [
+"theatre owner @ Theatre",
+"ringmaster @ Circus",
+"rich idler @ Manor"
+]
+},
+"airhead": {
+"m": [
+"farm overseer @ Terraced hill",
+"theatre owner @ Theatre",
+"rich idler @ Manor"
+],
+"w": [
+"farm overseer @ Farm",
+"retiree @ Hot spring",
+"ringmaster @ Circus"
+]
+},
+"gyaru": {
+"w": [
+"theatre owner @ Theatre",
+"ringmaster @ Circus",
+"caravan leader @ Caravan"
+]
+},
+"tomboy": {
+"w": [
+"dock foreman @ Harbour",
+"drill sergeant @ Fighting school",
+"caravan leader @ Nomad camp"
+]
+},
+"dumb muscle": {
+"m": [
+"dock foreman @ Harbour",
+"mine foreman @ Mining town",
+"farm overseer @ Farm"
+],
+"w": [
+"dock foreman @ Harbour",
+"mine foreman @ Mining town",
+"drill sergeant @ Fighting school"
+]
+},
+"wild barbarian": {
+"m": [
+"caravan leader @ Nomad camp",
+"ringmaster @ Circus",
+"dock foreman @ Harbour"
+],
+"w": [
+"caravan leader @ Nomad camp",
+"drill sergeant @ Fighting school",
+"ringmaster @ Circus"
+]
+},
+"joker": {
+"m": [
+"ringmaster @ Circus",
+"theatre owner @ Theatre",
+"mine foreman @ Mining town"
+],
+"w": [
+"ringmaster @ Circus",
+"theatre owner @ Theatre",
+"caravan leader @ Caravan"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"village elder @ Village",
+"ringmaster @ Circus",
+"harbour master @ Harbour"
+],
+"w": [
+"ringmaster @ Circus",
+"village elder @ Village",
+"theatre owner @ Theatre"
+]
+},
+"free spirit": {
+"m": [
+"caravan leader @ Caravan",
+"ringmaster @ Circus",
+"retiree @ Fishing village"
+],
+"w": [
+"caravan leader @ Nomad camp",
+"ringmaster @ Circus",
+"retiree @ Ranch"
+]
+},
+"thrill-seeker": {
+"m": [
+"ringmaster @ Circus",
+"mine foreman @ Mining town",
+"caravan leader @ Caravan"
+],
+"w": [
+"ringmaster @ Circus",
+"caravan leader @ Nomad camp",
+"mine foreman @ Mining town"
+]
+},
+"showman": {
+"m": [
+"ringmaster @ Circus",
+"theatre owner @ Theatre",
+"drill sergeant @ Fighting school"
+],
+"w": [
+"ringmaster @ Circus",
+"theatre owner @ Theatre",
+"caravan leader @ Caravan"
+]
+},
+"chatterbox": {
+"m": [
+"harbour master @ Harbour",
+"caravan leader @ Caravan",
+"village elder @ Village"
+],
+"w": [
+"village elder @ Village",
+"dock foreman @ Harbour",
+"theatre owner @ Theatre"
+]
+},
+"tsundere": {
+"m": [
+"drill sergeant @ Fighting school",
+"dock foreman @ Harbour",
+"farm overseer @ Farm"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"theatre owner @ Theatre",
+"village elder @ Village"
+]
+},
+"ojou-sama": {
+"w": [
+"farm overseer @ Terraced hill",
+"theatre owner @ Theatre",
+"drill sergeant @ Castle"
+]
+},
+"himedere": {
+"w": [
+"rich idler @ Manor",
+"theatre owner @ Theatre",
+"ringmaster @ Circus"
+]
+},
+"kamidere": {
+"m": [
+"village elder @ Village",
+"theatre owner @ Theatre",
+"ringmaster @ Circus"
+],
+"w": [
+"village elder @ Village",
+"ringmaster @ Circus",
+"rich idler @ Manor"
+]
+},
+"narcissist": {
+"m": [
+"theatre owner @ Theatre",
+"ringmaster @ Circus",
+"rich idler @ Manor"
+],
+"w": [
+"theatre owner @ Theatre",
+"ringmaster @ Circus",
+"rich idler @ Manor"
+]
+},
+"aloof prince": {
+"m": [
+"harbour master @ Harbour",
+"farm overseer @ Terraced hill",
+"rich idler @ Manor"
+]
+},
+"proud warrior": {
+"m": [
+"drill sergeant @ Castle",
+"caravan leader @ Nomad camp",
+"sheriff @ Town hall"
+],
+"w": [
+"drill sergeant @ Castle",
+"caravan leader @ Nomad camp",
+"village elder @ Village"
+]
+},
+"know-it-all": {
+"m": [
+"harbour master @ Harbour",
+"village elder @ Village",
+"mine foreman @ Mining town"
+],
+"w": [
+"harbour master @ Harbour",
+"theatre owner @ Theatre",
+"drill sergeant @ Fighting school"
+]
+},
+"genius": {
+"m": [
+"harbour master @ Harbour",
+"mine foreman @ Mining town",
+"sheriff @ Town hall"
+],
+"w": [
+"sheriff @ Town hall",
+"harbour master @ Harbour",
+"caravan leader @ Caravan"
+]
+},
+"smug": {
+"m": [
+"sheriff @ Town hall",
+"theatre owner @ Theatre",
+"harbour master @ Harbour"
+],
+"w": [
+"village elder @ Village",
+"harbour master @ Harbour",
+"ringmaster @ Circus"
+]
+},
+"snob": {
+"m": [
+"rich idler @ Manor",
+"theatre owner @ Theatre",
+"harbour master @ Harbour"
+],
+"w": [
+"rich idler @ Manor",
+"theatre owner @ Theatre",
+"farm overseer @ Terraced hill"
+]
+},
+"queen bee": {
+"w": [
+"village elder @ Village",
+"theatre owner @ Theatre",
+"harbour master @ Harbour"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"theatre owner @ Theatre",
+"ringmaster @ Circus"
+],
+"w": [
+"rich idler @ Manor",
+"ringmaster @ Circus",
+"farm overseer @ Terraced hill"
+]
+},
+"rival": {
+"m": [
+"drill sergeant @ Fighting school",
+"dock foreman @ Harbour",
+"mine foreman @ Mining town"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"dock foreman @ Harbour",
+"caravan leader @ Caravan"
+]
+},
+"born leader": {
+"m": [
+"mine foreman @ Mining town",
+"village elder @ Village",
+"caravan leader @ Caravan"
+],
+"w": [
+"caravan leader @ Nomad camp",
+"sheriff @ Town hall",
+"dock foreman @ Harbour"
+]
+},
+"ambitious": {
+"m": [
+"sheriff @ Town hall",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+],
+"w": [
+"harbour master @ Harbour",
+"sheriff @ Town hall",
+"mine foreman @ Mining town"
+]
+},
+"aesthete": {
+"m": [
+"theatre owner @ Theatre",
+"farm overseer @ Terraced hill",
+"retiree @ Garden cottage"
+],
+"w": [
+"theatre owner @ Theatre",
+"farm overseer @ Terraced hill",
+"ringmaster @ Circus"
+]
+},
+"perfectionist": {
+"m": [
+"theatre owner @ Theatre",
+"harbour master @ Harbour",
+"drill sergeant @ Castle"
+],
+"w": [
+"farm overseer @ Terraced hill",
+"theatre owner @ Theatre",
+"mine foreman @ Mining town"
+]
+},
+"control freak": {
+"m": [
+"harbour master @ Harbour",
+"dock foreman @ Harbour",
+"mine foreman @ Mining town"
+],
+"w": [
+"harbour master @ Harbour",
+"theatre owner @ Theatre",
+"caravan leader @ Caravan"
+]
+},
+"disciplinarian": {
+"m": [
+"drill sergeant @ Castle",
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"drill sergeant @ Castle",
+"sheriff @ Town hall",
+"dock foreman @ Harbour"
+]
+},
+"kuudere": {
+"m": [
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town",
+"harbour master @ Harbour"
+],
+"w": [
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm"
+]
+},
+"ice queen/king": {
+"m": [
+"harbour master @ Harbour",
+"sheriff @ Town hall",
+"drill sergeant @ Castle"
+],
+"w": [
+"sheriff @ Town hall",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+]
+},
+"lone wolf": {
+"m": [
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall",
+"caravan leader @ Nomad camp"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"caravan leader @ Nomad camp",
+"sheriff @ Town hall"
+]
+},
+"mysterious": {
+"m": [
+"ringmaster @ Circus",
+"night watch sergeant @ Town hall",
+"caravan leader @ Caravan"
+],
+"w": [
+"theatre owner @ Theatre",
+"caravan leader @ Nomad camp",
+"ringmaster @ Circus"
+]
+},
+"cool guy/girl": {
+"m": [
+"sheriff @ Town hall",
+"dock foreman @ Harbour",
+"ringmaster @ Circus"
+],
+"w": [
+"sheriff @ Town hall",
+"caravan leader @ Caravan",
+"harbour master @ Harbour"
+]
+},
+"the stoic": {
+"m": [
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town",
+"drill sergeant @ Castle"
+],
+"w": [
+"mine foreman @ Mining town",
+"sheriff @ Town hall",
+"caravan leader @ Nomad camp"
+]
+},
+"consummate professional": {
+"m": [
+"harbour master @ Harbour",
+"dock foreman @ Harbour",
+"sheriff @ Town hall"
+],
+"w": [
+"harbour master @ Harbour",
+"caravan leader @ Caravan",
+"mine foreman @ Mining town"
+]
+},
+"zen master": {
+"m": [
+"farm overseer @ Terraced hill",
+"drill sergeant @ Fighting school",
+"village elder @ Village"
+],
+"w": [
+"farm overseer @ Terraced hill",
+"village elder @ Village",
+"retiree @ Hot spring"
+]
+},
+"tough survivor": {
+"m": [
+"caravan leader @ Caravan",
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"caravan leader @ Nomad camp",
+"mine foreman @ Mining town",
+"sheriff @ Town hall"
+]
+},
+"old hand": {
+"m": [
+"drill sergeant @ Fighting school",
+"mine foreman @ Mining town",
+"dock foreman @ Harbour"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"caravan leader @ Caravan",
+"night watch sergeant @ Town hall"
+]
+},
+"haunted veteran": {
+"m": [
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm",
+"retiree @ Fishing village"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"farm overseer @ Terraced hill",
+"drill sergeant @ Fighting school"
+]
+},
+"penitent": {
+"m": [
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"dock foreman @ Harbour",
+"farm overseer @ Farm"
+]
+},
+"death seeker": {
+"m": [
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm"
+],
+"w": [
+"caravan leader @ Caravan",
+"mine foreman @ Mining town",
+"sheriff @ Town hall"
+]
+},
+"jaded": {
+"m": [
+"night watch sergeant @ Town hall",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+],
+"w": [
+"harbour master @ Harbour",
+"dock foreman @ Harbour",
+"sheriff @ Town hall"
+]
+},
+"outsider": {
+"m": [
+"caravan leader @ Caravan",
+"harbour master @ Harbour",
+"sheriff @ Town hall"
+],
+"w": [
+"caravan leader @ Nomad camp",
+"harbour master @ Harbour",
+"farm overseer @ Farm"
+]
+},
+"empty one": {
+"m": [
+"night watch sergeant @ Town hall",
+"theatre owner @ Theatre",
+"harbour master @ Harbour"
+],
+"w": [
+"theatre owner @ Theatre",
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town"
+]
+},
+"ancient one": {
+"m": [
+"village elder @ Village",
+"harbour master @ Harbour",
+"retiree @ Town house"
+],
+"w": [
+"village elder @ Village",
+"farm overseer @ Terraced hill",
+"caravan leader @ Nomad camp"
+]
+},
+"jerk": {
+"m": [
+"drill sergeant @ Castle",
+"dock foreman @ Harbour",
+"rich idler @ Manor"
+],
+"w": [
+"drill sergeant @ Castle",
+"theatre owner @ Theatre",
+"dock foreman @ Harbour"
+]
+},
+"grump": {
+"m": [
+"mine foreman @ Mining town",
+"farm overseer @ Farm",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"dock foreman @ Harbour",
+"village elder @ Village",
+"night watch sergeant @ Town hall"
+]
+},
+"hinedere": {
+"m": [
+"sheriff @ Town hall",
+"theatre owner @ Theatre",
+"drill sergeant @ Castle"
+],
+"w": [
+"harbour master @ Harbour",
+"drill sergeant @ Fighting school",
+"sheriff @ Town hall"
+]
+},
+"blunt": {
+"m": [
+"dock foreman @ Harbour",
+"village elder @ Village",
+"drill sergeant @ Fighting school"
+],
+"w": [
+"mine foreman @ Mining town",
+"sheriff @ Town hall",
+"village elder @ Village"
+]
+},
+"bad boy": {
+"m": [
+"sheriff @ Town hall",
+"ringmaster @ Circus",
+"caravan leader @ Caravan"
+]
+},
+"bully": {
+"m": [
+"dock foreman @ Harbour",
+"drill sergeant @ Fighting school",
+"mine foreman @ Mining town"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"dock foreman @ Harbour",
+"night watch sergeant @ Town hall"
+]
+},
+"sourpuss": {
+"m": [
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town"
+],
+"w": [
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall",
+"farm overseer @ Farm"
+]
+},
+"cynic": {
+"m": [
+"sheriff @ Town hall",
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"sheriff @ Town hall",
+"caravan leader @ Caravan",
+"theatre owner @ Theatre"
+]
+},
+"deadpan snarker": {
+"m": [
+"night watch sergeant @ Town hall",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+],
+"w": [
+"sheriff @ Town hall",
+"mine foreman @ Mining town",
+"dock foreman @ Harbour"
+]
+},
+"curmudgeon": {
+"m": [
+"village elder @ Village",
+"drill sergeant @ Castle",
+"mine foreman @ Mining town"
+],
+"w": [
+"village elder @ Village",
+"farm overseer @ Farm",
+"harbour master @ Harbour"
+]
+},
+"shundere": {
+"m": [
+"harbour master @ Harbour",
+"village elder @ Village",
+"theatre owner @ Theatre"
+],
+"w": [
+"village elder @ Village",
+"farm overseer @ Terraced hill",
+"night watch sergeant @ Town hall"
+]
+},
+"delinquent": {
+"m": [
+"dock foreman @ Harbour",
+"night watch sergeant @ Town hall",
+"sheriff @ Town hall"
+],
+"w": [
+"dock foreman @ Harbour",
+"drill sergeant @ Fighting school",
+"ringmaster @ Circus"
+]
+},
+"smug tease": {
+"m": [
+"ringmaster @ Circus",
+"drill sergeant @ Fighting school",
+"theatre owner @ Theatre"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"ringmaster @ Circus",
+"harbour master @ Harbour"
+]
+},
+"tease": {
+"m": [
+"dock foreman @ Harbour",
+"ringmaster @ Circus",
+"village elder @ Village"
+],
+"w": [
+"caravan leader @ Caravan",
+"theatre owner @ Theatre",
+"night watch sergeant @ Town hall"
+]
+},
+"hothead": {
+"m": [
+"dock foreman @ Harbour",
+"mine foreman @ Mining town",
+"drill sergeant @ Fighting school"
+],
+"w": [
+"dock foreman @ Harbour",
+"drill sergeant @ Fighting school",
+"ringmaster @ Circus"
+]
+},
+"envious one": {
+"m": [
+"harbour master @ Harbour",
+"farm overseer @ Terraced hill",
+"rich idler @ Manor"
+],
+"w": [
+"theatre owner @ Theatre",
+"village elder @ Village",
+"harbour master @ Harbour"
+]
+},
+"sadist": {
+"m": [
+"drill sergeant @ Castle",
+"theatre owner @ Theatre",
+"sheriff @ Town hall"
+],
+"w": [
+"drill sergeant @ Castle",
+"theatre owner @ Theatre",
+"sheriff @ Town hall"
+]
+},
+"yandere": {
+"m": [
+"night watch sergeant @ Town hall",
+"theatre owner @ Theatre",
+"farm overseer @ Farm"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"theatre owner @ Theatre",
+"harbour master @ Harbour"
+]
+},
+"psycho": {
+"m": [
+"ringmaster @ Circus",
+"mine foreman @ Mining town",
+"theatre owner @ Theatre"
+],
+"w": [
+"ringmaster @ Circus",
+"night watch sergeant @ Town hall",
+"theatre owner @ Theatre"
+]
+},
+"blood knight": {
+"m": [
+"drill sergeant @ Fighting school",
+"sheriff @ Town hall",
+"ringmaster @ Circus"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"sheriff @ Town hall",
+"caravan leader @ Nomad camp"
+]
+},
+"masochist": {
+"m": [
+"mine foreman @ Mining town",
+"dock foreman @ Harbour",
+"ringmaster @ Circus"
+],
+"w": [
+"mine foreman @ Mining town",
+"dock foreman @ Harbour",
+"drill sergeant @ Fighting school"
+]
+},
+"affably evil": {
+"m": [
+"village elder @ Village",
+"sheriff @ Town hall",
+"theatre owner @ Theatre"
+],
+"w": [
+"village elder @ Village",
+"harbour master @ Harbour",
+"farm overseer @ Terraced hill"
+]
+},
+"vengeful": {
+"m": [
+"sheriff @ Town hall",
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"sheriff @ Town hall",
+"caravan leader @ Caravan",
+"harbour master @ Harbour"
+]
+},
+"berserker": {
+"m": [
+"farm overseer @ Farm",
+"mine foreman @ Mining town",
+"dock foreman @ Harbour"
+],
+"w": [
+"dock foreman @ Harbour",
+"farm overseer @ Farm",
+"mine foreman @ Mining town"
+]
+},
+"loose cannon": {
+"m": [
+"ringmaster @ Circus",
+"mine foreman @ Mining town",
+"caravan leader @ Caravan"
+],
+"w": [
+"ringmaster @ Circus",
+"sheriff @ Town hall",
+"caravan leader @ Nomad camp"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"mine foreman @ Mining town",
+"harbour master @ Harbour",
+"caravan leader @ Caravan"
+],
+"w": [
+"mine foreman @ Mining town",
+"sheriff @ Town hall",
+"village elder @ Village"
+]
+},
+"knight templar": {
+"m": [
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall",
+"drill sergeant @ Castle"
+],
+"w": [
+"sheriff @ Town hall",
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall"
+]
+},
+"mad scientist": {
+"m": [
+"mine foreman @ Mining town",
+"theatre owner @ Theatre",
+"ringmaster @ Circus"
+],
+"w": [
+"mine foreman @ Mining town",
+"farm overseer @ Farm",
+"ringmaster @ Circus"
+]
+},
+"obsessive": {
+"m": [
+"harbour master @ Harbour",
+"caravan leader @ Caravan",
+"theatre owner @ Theatre"
+],
+"w": [
+"theatre owner @ Theatre",
+"harbour master @ Harbour",
+"dock foreman @ Harbour"
+]
+},
+"trickster": {
+"m": [
+"ringmaster @ Circus",
+"theatre owner @ Theatre",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"ringmaster @ Circus",
+"theatre owner @ Theatre",
+"caravan leader @ Caravan"
+]
+},
+"schemer": {
+"m": [
+"village elder @ Village",
+"harbour master @ Harbour",
+"sheriff @ Town hall"
+],
+"w": [
+"village elder @ Village",
+"theatre owner @ Theatre",
+"harbour master @ Harbour"
+]
+},
+"manipulator": {
+"m": [
+"village elder @ Village",
+"ringmaster @ Circus",
+"theatre owner @ Theatre"
+],
+"w": [
+"theatre owner @ Theatre",
+"village elder @ Village",
+"farm overseer @ Terraced hill"
+]
+},
+"rogue": {
+"m": [
+"sheriff @ Town hall",
+"caravan leader @ Caravan",
+"harbour master @ Harbour"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"caravan leader @ Caravan",
+"ringmaster @ Circus"
+]
+},
+"flatterer": {
+"m": [
+"theatre owner @ Theatre",
+"harbour master @ Harbour",
+"farm overseer @ Terraced hill"
+],
+"w": [
+"theatre owner @ Theatre",
+"ringmaster @ Circus",
+"harbour master @ Harbour"
+]
+},
+"two-faced": {
+"m": [
+"village elder @ Village",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+],
+"w": [
+"theatre owner @ Theatre",
+"village elder @ Village",
+"dock foreman @ Harbour"
+]
+},
+"smooth talker": {
+"m": [
+"sheriff @ Town hall",
+"ringmaster @ Circus",
+"caravan leader @ Caravan"
+],
+"w": [
+"harbour master @ Harbour",
+"caravan leader @ Caravan",
+"village elder @ Village"
+]
+},
+"opportunist": {
+"m": [
+"caravan leader @ Caravan",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+],
+"w": [
+"harbour master @ Harbour",
+"caravan leader @ Caravan",
+"dock foreman @ Harbour"
+]
+},
+"heartless sellsword": {
+"m": [
+"sheriff @ Town hall",
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"caravan leader @ Caravan",
+"sheriff @ Town hall",
+"drill sergeant @ Castle"
+]
+},
+"mercenary professional": {
+"m": [
+"caravan leader @ Caravan",
+"dock foreman @ Harbour",
+"harbour master @ Harbour"
+],
+"w": [
+"caravan leader @ Caravan",
+"sheriff @ Town hall",
+"mine foreman @ Mining town"
+]
+},
+"miser": {
+"m": [
+"harbour master @ Harbour",
+"mine foreman @ Mining town",
+"farm overseer @ Farm"
+],
+"w": [
+"harbour master @ Harbour",
+"theatre owner @ Theatre",
+"farm overseer @ Farm"
+]
+},
+"kanedere": {
+"m": [
+"mine foreman @ Mining town",
+"theatre owner @ Theatre",
+"rich idler @ Manor"
+],
+"w": [
+"rich idler @ Manor",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+]
+},
+"freeloader": {
+"m": [
+"retiree @ Village",
+"rich idler @ Manor",
+"village elder @ Village"
+],
+"w": [
+"rich idler @ Manor",
+"retiree @ Town house",
+"caravan leader @ Caravan"
+]
+},
+"gambler": {
+"m": [
+"mine foreman @ Mining town",
+"ringmaster @ Circus",
+"caravan leader @ Caravan"
+],
+"w": [
+"ringmaster @ Circus",
+"mine foreman @ Mining town",
+"harbour master @ Harbour"
+]
+},
+"spendthrift": {
+"m": [
+"caravan leader @ Caravan",
+"theatre owner @ Theatre",
+"rich idler @ Manor"
+],
+"w": [
+"theatre owner @ Theatre",
+"caravan leader @ Caravan",
+"ringmaster @ Circus"
+]
+},
+"glutton": {
+"m": [
+"farm overseer @ Farm",
+"village elder @ Village",
+"retiree @ Village"
+],
+"w": [
+"farm overseer @ Farm",
+"dock foreman @ Harbour",
+"village elder @ Village"
+]
+},
+"foodie": {
+"m": [
+"farm overseer @ Terraced hill",
+"caravan leader @ Caravan",
+"harbour master @ Harbour"
+],
+"w": [
+"caravan leader @ Caravan",
+"farm overseer @ Farm",
+"harbour master @ Harbour"
+]
+},
+"slacker": {
+"m": [
+"rich idler @ Manor",
+"retiree @ Fishing village",
+"farm overseer @ Farm"
+],
+"w": [
+"retiree @ Hot spring",
+"rich idler @ Manor",
+"dock foreman @ Harbour"
+]
+},
+"laid-back": {
+"m": [
+"retiree @ Fishing village",
+"farm overseer @ Terraced hill",
+"village elder @ Village"
+],
+"w": [
+"village elder @ Village",
+"caravan leader @ Nomad camp",
+"retiree @ Ranch"
+]
+},
+"nemuidere": {
+"m": [
+"retiree @ Hot spring",
+"rich idler @ Manor",
+"farm overseer @ Farm"
+],
+"w": [
+"retiree @ Fishing village",
+"rich idler @ Manor",
+"farm overseer @ Terraced hill"
+]
+},
+"drunkard": {
+"m": [
+"farm overseer @ Terraced hill",
+"dock foreman @ Harbour",
+"retiree @ Village"
+],
+"w": [
+"farm overseer @ Terraced hill",
+"ringmaster @ Circus",
+"dock foreman @ Harbour"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"caravan leader @ Caravan",
+"sheriff @ Town hall",
+"dock foreman @ Harbour"
+],
+"w": [
+"sheriff @ Town hall",
+"mine foreman @ Mining town",
+"village elder @ Village"
+]
+},
+"zealot": {
+"m": [
+"village elder @ Village",
+"drill sergeant @ Castle",
+"mine foreman @ Mining town"
+],
+"w": [
+"village elder @ Village",
+"night watch sergeant @ Town hall",
+"drill sergeant @ Castle"
+]
+},
+"crusader": {
+"m": [
+"drill sergeant @ Castle",
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"drill sergeant @ Castle",
+"caravan leader @ Caravan",
+"sheriff @ Town hall"
+]
+},
+"knight in shining armor": {
+"m": [
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall",
+"caravan leader @ Caravan"
+],
+"w": [
+"sheriff @ Town hall",
+"drill sergeant @ Castle",
+"village elder @ Village"
+]
+},
+"honor-bound": {
+"m": [
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall",
+"harbour master @ Harbour"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"village elder @ Village",
+"caravan leader @ Caravan"
+]
+},
+"braggart": {
+"m": [
+"theatre owner @ Theatre",
+"ringmaster @ Circus",
+"village elder @ Village"
+],
+"w": [
+"ringmaster @ Circus",
+"theatre owner @ Theatre",
+"drill sergeant @ Fighting school"
+]
+},
+"paper tiger": {
+"m": [
+"drill sergeant @ Fighting school",
+"dock foreman @ Harbour",
+"ringmaster @ Circus"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"dock foreman @ Harbour",
+"theatre owner @ Theatre"
+]
+},
+"chuunibyou": {
+"m": [
+"night watch sergeant @ Town hall",
+"theatre owner @ Theatre",
+"ringmaster @ Circus"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town",
+"theatre owner @ Theatre"
+]
+},
+"chuunibyou hero": {
+"m": [
+"sheriff @ Town hall",
+"theatre owner @ Theatre",
+"drill sergeant @ Fighting school"
+],
+"w": [
+"sheriff @ Town hall",
+"ringmaster @ Circus",
+"night watch sergeant @ Town hall"
+]
+},
+"chuunibyou villain": {
+"m": [
+"mine foreman @ Mining town",
+"theatre owner @ Theatre",
+"ringmaster @ Circus"
+],
+"w": [
+"mine foreman @ Mining town",
+"ringmaster @ Circus",
+"night watch sergeant @ Town hall"
+]
+},
+"mood swinger": {
+"m": [
+"theatre owner @ Theatre",
+"ringmaster @ Circus",
+"dock foreman @ Harbour"
+],
+"w": [
+"theatre owner @ Theatre",
+"ringmaster @ Circus",
+"village elder @ Village"
+]
+},
+"stepford smiler": {
+"m": [
+"ringmaster @ Circus",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+],
+"w": [
+"theatre owner @ Theatre",
+"village elder @ Village",
+"dock foreman @ Harbour"
+]
+},
+"crybaby": {
+"m": [
+"farm overseer @ Farm",
+"village elder @ Village",
+"harbour master @ Harbour"
+],
+"w": [
+"farm overseer @ Terraced hill",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+]
+},
+"bard": {
+"m": [
+"theatre owner @ Theatre",
+"caravan leader @ Caravan",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"theatre owner @ Theatre",
+"caravan leader @ Caravan",
+"ringmaster @ Circus"
+]
+},
+"lecher": {
+"m": [
+"theatre owner @ Theatre",
+"dock foreman @ Harbour",
+"retiree @ Hot spring"
+],
+"w": [
+"dock foreman @ Harbour",
+"drill sergeant @ Fighting school",
+"retiree @ Hot spring"
+]
+},
+"lusty": {
+"m": [
+"farm overseer @ Terraced hill",
+"theatre owner @ Theatre",
+"retiree @ Hot spring"
+],
+"w": [
+"farm overseer @ Terraced hill",
+"dock foreman @ Harbour",
+"theatre owner @ Theatre"
+]
+},
+"casanova": {
+"m": [
+"caravan leader @ Caravan",
+"theatre owner @ Theatre",
+"harbour master @ Harbour"
+],
+"w": [
+"caravan leader @ Caravan",
+"theatre owner @ Theatre",
+"rich idler @ Manor"
+]
+},
+"femme fatale": {
+"w": [
+"theatre owner @ Theatre",
+"harbour master @ Harbour",
+"rich idler @ Manor"
+]
+},
+"yottadere": {
+"m": [
+"farm overseer @ Terraced hill",
+"village elder @ Village",
+"dock foreman @ Harbour"
+],
+"w": [
+"farm overseer @ Terraced hill",
+"sheriff @ Town hall",
+"theatre owner @ Theatre"
+]
+},
+"kekkondere": {
+"m": [
+"village elder @ Village",
+"farm overseer @ Farm",
+"theatre owner @ Theatre"
+],
+"w": [
+"village elder @ Village",
+"farm overseer @ Farm",
+"harbour master @ Harbour"
+]
+},
+"shameless flirt": {
+"m": [
+"ringmaster @ Circus",
+"harbour master @ Harbour",
+"theatre owner @ Theatre"
+],
+"w": [
+"dock foreman @ Harbour",
+"ringmaster @ Circus",
+"caravan leader @ Caravan"
+]
+},
+"secret pervert": {
+"m": [
+"theatre owner @ Theatre",
+"harbour master @ Harbour",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"harbour master @ Harbour",
+"theatre owner @ Theatre",
+"sheriff @ Town hall"
+]
+}
+}

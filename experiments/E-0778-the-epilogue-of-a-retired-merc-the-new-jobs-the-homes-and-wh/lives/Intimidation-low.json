@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"bouncer @ Tavern"
+]
+},
+"innocent": {
+"m": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"ringmaster @ Circus"
+],
+"w": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"auctioneer @ Market"
+]
+},
+"gentle giant": {
+"m": [
+"bouncer @ Tavern",
+"gatekeeper @ Castle",
+"retiree @ Ranch"
+],
+"w": [
+"mine foreman @ Mining town",
+"gatekeeper @ Castle",
+"bouncer @ Tavern"
+]
+},
+"team mom/dad": {
+"m": [
+"drill sergeant @ Fighting school",
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"drill sergeant @ Castle",
+"bouncer @ Tavern",
+"mine foreman @ Mining town"
+]
+},
+"onee-san": {
+"w": [
+"bouncer @ Tavern",
+"auctioneer @ Market",
+"ringmaster @ Circus"
+]
+},
+"big brother": {
+"m": [
+"drill sergeant @ Fighting school",
+"bouncer @ Tavern",
+"mine foreman @ Mining town"
+]
+},
+"daddy": {
+"m": [
+"sheriff @ Town hall",
+"mine foreman @ Mining town",
+"gatekeeper @ Castle"
+]
+},
+"nice guy/girl": {
+"m": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"sheriff @ Town hall"
+],
+"w": [
+"toll collector @ Post station",
+"night watch sergeant @ Town hall",
+"gatekeeper @ Castle"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"masked avenger @ Town house"
+]
+},
+"gentleman": {
+"m": [
+"gatekeeper @ Castle",
+"masked avenger @ Town house",
+"auctioneer @ Market"
+]
+},
+"saint": {
+"m": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"toll collector @ Post station",
+"night watch sergeant @ Town hall",
+"gatekeeper @ Castle"
+]
+},
+"silent protector": {
+"m": [
+"night watch sergeant @ Town hall",
+"gatekeeper @ Castle",
+"bouncer @ Tavern"
+],
+"w": [
+"masked avenger @ Town house",
+"night watch sergeant @ Town hall",
+"gatekeeper @ Castle"
+]
+},
+"the reliable one": {
+"m": [
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall",
+"sheriff @ Town hall"
+],
+"w": [
+"mine foreman @ Mining town",
+"sheriff @ Town hall",
+"gatekeeper @ Castle"
+]
+},
+"scary softie": {
+"m": [
+"bouncer @ Tavern",
+"ringmaster @ Circus",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"toll collector @ Post station",
+"bouncer @ Tavern"
+]
+},
+"deredere": {
+"m": [
+"ringmaster @ Circus",
+"arena announcer @ Arena",
+"toll collector @ Post station"
+],
+"w": [
+"ringmaster @ Circus",
+"toll collector @ Post station",
+"auctioneer @ Market"
+]
+},
+"inudere": {
+"m": [
+"gatekeeper @ Castle",
+"detective @ Town house",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"gatekeeper @ Castle",
+"detective @ Town house",
+"toll collector @ Post station"
+]
+},
+"country soul": {
+"m": [
+"retiree @ Ranch",
+"sheriff @ Town hall",
+"toll collector @ Post station"
+],
+"w": [
+"retiree @ Village",
+"auctioneer @ Market",
+"sheriff @ Town hall"
+]
+},
+"beast friend": {
+"m": [
+"ringmaster @ Circus",
+"toll collector @ Post station",
+"retiree @ Ranch"
+],
+"w": [
+"ringmaster @ Circus",
+"toll collector @ Post station",
+"gatekeeper @ Castle"
+]
+},
+"workaholic": {
+"m": [
+"mine foreman @ Mining town",
+"detective @ Town house",
+"tax collector @ Town hall"
+],
+"w": [
+"mine foreman @ Mining town",
+"detective @ Town house",
+"auctioneer @ Market"
+]
+},
+"earnest rookie": {
+"m": [
+"drill sergeant @ Fighting school",
+"night watch sergeant @ Town hall",
+"sheriff @ Town hall"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"masked avenger @ Town house",
+"gatekeeper @ Castle"
+]
+},
+"rookie": {
+"m": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"detective @ Town house"
+],
+"w": [
+"detective @ Town house",
+"gatekeeper @ Castle",
+"night watch sergeant @ Town hall"
+]
+},
+"idealist": {
+"m": [
+"sheriff @ Town hall",
+"masked avenger @ Town house",
+"toll collector @ Post station"
+],
+"w": [
+"sheriff @ Town hall",
+"detective @ Town house",
+"masked avenger @ Town house"
+]
+},
+"hero worshipper": {
+"m": [
+"masked avenger @ Town house",
+"arena announcer @ Arena",
+"drill sergeant @ Fighting school"
+],
+"w": [
+"arena announcer @ Arena",
+"masked avenger @ Town house",
+"sheriff @ Town hall"
+]
+},
+"loyal retainer": {
+"m": [
+"gatekeeper @ Castle",
+"drill sergeant @ Castle",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"gatekeeper @ Castle",
+"drill sergeant @ Castle",
+"sheriff @ Town hall"
+]
+},
+"blind loyalist": {
+"m": [
+"executioner @ Prison",
+"gatekeeper @ Castle",
+"drill sergeant @ Castle"
+],
+"w": [
+"executioner @ Prison",
+"tax collector @ Town hall",
+"gatekeeper @ Castle"
+]
+},
+"by-the-book": {
+"m": [
+"tax collector @ Town hall",
+"toll collector @ Post station",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"tax collector @ Town hall",
+"toll collector @ Post station",
+"sheriff @ Town hall"
+]
+},
+"doormat": {
+"m": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"toll collector @ Post station",
+"gatekeeper @ Castle",
+"night watch sergeant @ Town hall"
+]
+},
+"klutz": {
+"m": [
+"ringmaster @ Circus",
+"toll collector @ Post station",
+"gatekeeper @ Castle"
+],
+"w": [
+"ringmaster @ Circus",
+"arena announcer @ Arena",
+"toll collector @ Post station"
+]
+},
+"nerd": {
+"m": [
+"detective @ Town house",
+"auctioneer @ Market",
+"gatekeeper @ Castle"
+],
+"w": [
+"detective @ Town house",
+"auctioneer @ Market",
+"tax collector @ Town hall"
+]
+},
+"brainwashed": {
+"m": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"retiree @ Garden cottage"
+],
+"w": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"retiree @ Fishing village"
+]
+},
+"reformed villain": {
+"m": [
+"sheriff @ Town hall",
+"masked avenger @ Town house",
+"toll collector @ Post station"
+],
+"w": [
+"sheriff @ Town hall",
+"detective @ Town house",
+"debt collector @ Town house"
+]
+},
+"dandere": {
+"m": [
+"toll collector @ Post station",
+"night watch sergeant @ Town hall",
+"detective @ Town house"
+],
+"w": [
+"gatekeeper @ Castle",
+"masked avenger @ Town house",
+"toll collector @ Post station"
+]
+},
+"shrinking violet": {
+"m": [
+"night watch sergeant @ Town hall",
+"masked avenger @ Town house",
+"retiree @ Garden cottage"
+],
+"w": [
+"masked avenger @ Town house",
+"gatekeeper @ Castle",
+"night watch sergeant @ Town hall"
+]
+},
+"hajidere": {
+"m": [
+"toll collector @ Post station",
+"gatekeeper @ Castle",
+"masked avenger @ Town house"
+],
+"w": [
+"masked avenger @ Town house",
+"toll collector @ Post station",
+"detective @ Town house"
+]
+},
+"recluse": {
+"m": [
+"night watch sergeant @ Town hall",
+"detective @ Town house",
+"retiree @ Garden cottage"
+],
+"w": [
+"retiree @ Garden cottage",
+"toll collector @ Post station",
+"night watch sergeant @ Town hall"
+]
+},
+"coward": {
+"m": [
+"gatekeeper @ Castle",
+"tax collector @ Town hall",
+"toll collector @ Post station"
+],
+"w": [
+"gatekeeper @ Castle",
+"tax collector @ Town hall",
+"auctioneer @ Market"
+]
+},
+"nervous wreck": {
+"m": [
+"gatekeeper @ Castle",
+"night watch sergeant @ Town hall",
+"tax collector @ Town hall"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"toll collector @ Post station",
+"gatekeeper @ Castle"
+]
+},
+"paranoid": {
+"m": [
+"detective @ Town house",
+"gatekeeper @ Castle",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"detective @ Town house",
+"gatekeeper @ Castle",
+"tax collector @ Town hall"
+]
+},
+"superstitious": {
+"m": [
+"gatekeeper @ Castle",
+"night watch sergeant @ Town hall",
+"pirate @ Ship"
+],
+"w": [
+"mine foreman @ Mining town",
+"toll collector @ Post station",
+"pirate @ Ship"
+]
+},
+"reluctant hero": {
+"m": [
+"retiree @ Garden cottage",
+"sheriff @ Town hall",
+"masked avenger @ Town house"
+],
+"w": [
+"retiree @ Garden cottage",
+"sheriff @ Town hall",
+"mine foreman @ Mining town"
+]
+},
+"genki": {
+"m": [
+"arena announcer @ Arena",
+"ringmaster @ Circus",
+"drill sergeant @ Fighting school"
+],
+"w": [
+"ringmaster @ Circus",
+"drill sergeant @ Fighting school",
+"pirate @ Ship"
+]
+},
+"hot-blooded": {
+"m": [
+"drill sergeant @ Fighting school",
+"arena announcer @ Arena",
+"masked avenger @ Town house"
+],
+"w": [
+"drill sergeant @ Castle",
+"mine foreman @ Mining town",
+"masked avenger @ Town house"
+]
+},
+"boisterous bruiser": {
+"m": [
+"bouncer @ Tavern",
+"pirate @ Ship",
+"arena announcer @ Arena"
+],
+"w": [
+"bouncer @ Tavern",
+"mine foreman @ Mining town",
+"pirate @ Ship"
+]
+},
+"himbo": {
+"m": [
+"bouncer @ Tavern",
+"gatekeeper @ Castle",
+"arena announcer @ Arena"
+]
+},
+"bimbo": {
+"w": [
+"auctioneer @ Market",
+"ringmaster @ Circus",
+"rich idler @ Manor"
+]
+},
+"airhead": {
+"m": [
+"gatekeeper @ Castle",
+"toll collector @ Post station",
+"retiree @ Fishing village"
+],
+"w": [
+"ringmaster @ Circus",
+"toll collector @ Post station",
+"retiree @ Village"
+]
+},
+"gyaru": {
+"w": [
+"bouncer @ Tavern",
+"auctioneer @ Market",
+"arena announcer @ Arena"
+]
+},
+"tomboy": {
+"w": [
+"drill sergeant @ Fighting school",
+"pirate @ Ship",
+"bouncer @ Tavern"
+]
+},
+"dumb muscle": {
+"m": [
+"bouncer @ Tavern",
+"mine foreman @ Mining town",
+"debt collector @ Tavern"
+],
+"w": [
+"bouncer @ Tavern",
+"mine foreman @ Mining town",
+"gatekeeper @ Castle"
+]
+},
+"wild barbarian": {
+"m": [
+"pirate @ Ship",
+"arena announcer @ Arena",
+"bouncer @ Tavern"
+],
+"w": [
+"pirate @ Ship",
+"drill sergeant @ Fighting school",
+"bouncer @ Tavern"
+]
+},
+"joker": {
+"m": [
+"ringmaster @ Circus",
+"arena announcer @ Arena",
+"auctioneer @ Market"
+],
+"w": [
+"ringmaster @ Circus",
+"auctioneer @ Market",
+"bouncer @ Tavern"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"detective @ Town house",
+"ringmaster @ Circus",
+"gatekeeper @ Castle"
+],
+"w": [
+"detective @ Town house",
+"auctioneer @ Market",
+"ringmaster @ Circus"
+]
+},
+"free spirit": {
+"m": [
+"pirate @ Ship",
+"ringmaster @ Circus",
+"retiree @ Fishing village"
+],
+"w": [
+"pirate @ Ship",
+"ringmaster @ Circus",
+"retiree @ Ranch"
+]
+},
+"thrill-seeker": {
+"m": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"ringmaster @ Circus"
+],
+"w": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"mine foreman @ Mining town"
+]
+},
+"showman": {
+"m": [
+"ringmaster @ Circus",
+"arena announcer @ Arena",
+"auctioneer @ Market"
+],
+"w": [
+"ringmaster @ Circus",
+"arena announcer @ Arena",
+"masked avenger @ Town house"
+]
+},
+"chatterbox": {
+"m": [
+"auctioneer @ Market",
+"arena announcer @ Arena",
+"toll collector @ Post station"
+],
+"w": [
+"auctioneer @ Market",
+"gatekeeper @ Castle",
+"detective @ Town house"
+]
+},
+"tsundere": {
+"m": [
+"bouncer @ Tavern",
+"masked avenger @ Town house",
+"drill sergeant @ Fighting school"
+],
+"w": [
+"masked avenger @ Town house",
+"gatekeeper @ Castle",
+"drill sergeant @ Fighting school"
+]
+},
+"ojou-sama": {
+"w": [
+"auctioneer @ Market",
+"drill sergeant @ Castle",
+"pirate @ Ship"
+]
+},
+"himedere": {
+"w": [
+"rich idler @ Manor",
+"tax collector @ Town hall",
+"pirate @ Ship"
+]
+},
+"kamidere": {
+"m": [
+"tax collector @ Town hall",
+"toll collector @ Post station",
+"rich idler @ Manor"
+],
+"w": [
+"tax collector @ Town hall",
+"pirate @ Ship",
+"arena announcer @ Arena"
+]
+},
+"narcissist": {
+"m": [
+"arena announcer @ Arena",
+"ringmaster @ Circus",
+"rich idler @ Manor"
+],
+"w": [
+"auctioneer @ Market",
+"ringmaster @ Circus",
+"arena announcer @ Arena"
+]
+},
+"aloof prince": {
+"m": [
+"rich idler @ Manor",
+"masked avenger @ Town house",
+"detective @ Town house"
+]
+},
+"proud warrior": {
+"m": [
+"drill sergeant @ Castle",
+"arena announcer @ Arena",
+"gatekeeper @ Castle"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"sheriff @ Town hall",
+"arena announcer @ Arena"
+]
+},
+"know-it-all": {
+"m": [
+"detective @ Town house",
+"tax collector @ Town hall",
+"auctioneer @ Market"
+],
+"w": [
+"detective @ Town house",
+"tax collector @ Town hall",
+"drill sergeant @ Fighting school"
+]
+},
+"genius": {
+"m": [
+"detective @ Town house",
+"mine foreman @ Mining town",
+"tax collector @ Town hall"
+],
+"w": [
+"detective @ Town house",
+"masked avenger @ Town house",
+"auctioneer @ Market"
+]
+},
+"smug": {
+"m": [
+"auctioneer @ Market",
+"detective @ Town house",
+"debt collector @ Town house"
+],
+"w": [
+"detective @ Town house",
+"arena announcer @ Arena",
+"tax collector @ Town hall"
+]
+},
+"snob": {
+"m": [
+"tax collector @ Town hall",
+"auctioneer @ Market",
+"gatekeeper @ Castle"
+],
+"w": [
+"gatekeeper @ Castle",
+"auctioneer @ Market",
+"rich idler @ Manor"
+]
+},
+"queen bee": {
+"w": [
+"bouncer @ Tavern",
+"auctioneer @ Market",
+"rich idler @ Manor"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"auctioneer @ Market",
+"ringmaster @ Circus"
+],
+"w": [
+"rich idler @ Manor",
+"auctioneer @ Market",
+"pirate @ Ship"
+]
+},
+"rival": {
+"m": [
+"drill sergeant @ Fighting school",
+"arena announcer @ Arena",
+"bouncer @ Tavern"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"detective @ Town house",
+"pirate @ Ship"
+]
+},
+"born leader": {
+"m": [
+"mine foreman @ Mining town",
+"sheriff @ Town hall",
+"pirate @ Ship"
+],
+"w": [
+"sheriff @ Town hall",
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall"
+]
+},
+"ambitious": {
+"m": [
+"sheriff @ Town hall",
+"tax collector @ Town hall",
+"auctioneer @ Market"
+],
+"w": [
+"tax collector @ Town hall",
+"sheriff @ Town hall",
+"mine foreman @ Mining town"
+]
+},
+"aesthete": {
+"m": [
+"auctioneer @ Market",
+"ringmaster @ Circus",
+"retiree @ Garden cottage"
+],
+"w": [
+"auctioneer @ Market",
+"ringmaster @ Circus",
+"rich idler @ Manor"
+]
+},
+"perfectionist": {
+"m": [
+"drill sergeant @ Castle",
+"tax collector @ Town hall",
+"detective @ Town house"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"tax collector @ Town hall",
+"ringmaster @ Circus"
+]
+},
+"control freak": {
+"m": [
+"mine foreman @ Mining town",
+"tax collector @ Town hall",
+"gatekeeper @ Castle"
+],
+"w": [
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall",
+"ringmaster @ Circus"
+]
+},
+"disciplinarian": {
+"m": [
+"drill sergeant @ Castle",
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town"
+],
+"w": [
+"drill sergeant @ Castle",
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall"
+]
+},
+"kuudere": {
+"m": [
+"night watch sergeant @ Town hall",
+"detective @ Town house",
+"gatekeeper @ Castle"
+],
+"w": [
+"detective @ Town house",
+"toll collector @ Post station",
+"masked avenger @ Town house"
+]
+},
+"ice queen/king": {
+"m": [
+"tax collector @ Town hall",
+"gatekeeper @ Castle",
+"debt collector @ Town house"
+],
+"w": [
+"tax collector @ Town hall",
+"toll collector @ Post station",
+"executioner @ Prison"
+]
+},
+"lone wolf": {
+"m": [
+"detective @ Town house",
+"masked avenger @ Town house",
+"debt collector @ Tavern"
+],
+"w": [
+"masked avenger @ Town house",
+"night watch sergeant @ Town hall",
+"toll collector @ Post station"
+]
+},
+"mysterious": {
+"m": [
+"masked avenger @ Town house",
+"detective @ Town house",
+"ringmaster @ Circus"
+],
+"w": [
+"masked avenger @ Town house",
+"auctioneer @ Market",
+"ringmaster @ Circus"
+]
+},
+"cool guy/girl": {
+"m": [
+"bouncer @ Tavern",
+"pirate @ Ship",
+"masked avenger @ Town house"
+],
+"w": [
+"bouncer @ Tavern",
+"detective @ Town house",
+"toll collector @ Post station"
+]
+},
+"the stoic": {
+"m": [
+"gatekeeper @ Castle",
+"executioner @ Prison",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"executioner @ Prison",
+"gatekeeper @ Castle",
+"mine foreman @ Mining town"
+]
+},
+"consummate professional": {
+"m": [
+"executioner @ Prison",
+"debt collector @ Town house",
+"detective @ Town house"
+],
+"w": [
+"executioner @ Prison",
+"debt collector @ Town house",
+"sheriff @ Town hall"
+]
+},
+"zen master": {
+"m": [
+"drill sergeant @ Fighting school",
+"gatekeeper @ Castle",
+"retiree @ Hot spring"
+],
+"w": [
+"retiree @ Hot spring",
+"drill sergeant @ Fighting school",
+"toll collector @ Post station"
+]
+},
+"tough survivor": {
+"m": [
+"mine foreman @ Mining town",
+"toll collector @ Post station",
+"pirate @ Ship"
+],
+"w": [
+"mine foreman @ Mining town",
+"pirate @ Ship",
+"debt collector @ Tavern"
+]
+},
+"old hand": {
+"m": [
+"drill sergeant @ Fighting school",
+"mine foreman @ Mining town",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"drill sergeant @ Castle",
+"mine foreman @ Mining town",
+"gatekeeper @ Castle"
+]
+},
+"haunted veteran": {
+"m": [
+"night watch sergeant @ Town hall",
+"gatekeeper @ Castle",
+"retiree @ Fishing village"
+],
+"w": [
+"night watch sergeant @ Town hall",
+"toll collector @ Post station",
+"retiree @ Fishing village"
+]
+},
+"penitent": {
+"m": [
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town",
+"masked avenger @ Town house"
+],
+"w": [
+"masked avenger @ Town house",
+"night watch sergeant @ Town hall",
+"mine foreman @ Mining town"
+]
+},
+"death seeker": {
+"m": [
+"masked avenger @ Town house",
+"pirate @ Ship",
+"mine foreman @ Mining town"
+],
+"w": [
+"masked avenger @ Town house",
+"night watch sergeant @ Town hall",
+"pirate @ Ship"
+]
+},
+"jaded": {
+"m": [
+"toll collector @ Post station",
+"gatekeeper @ Castle",
+"tax collector @ Town hall"
+],
+"w": [
+"toll collector @ Post station",
+"night watch sergeant @ Town hall",
+"debt collector @ Tavern"
+]
+},
+"outsider": {
+"m": [
+"toll collector @ Post station",
+"detective @ Town house",
+"gatekeeper @ Castle"
+],
+"w": [
+"toll collector @ Post station",
+"detective @ Town house",
+"auctioneer @ Market"
+]
+},
+"empty one": {
+"m": [
+"executioner @ Prison",
+"night watch sergeant @ Town hall",
+"gatekeeper @ Castle"
+],
+"w": [
+"executioner @ Prison",
+"debt collector @ Town house",
+"night watch sergeant @ Town hall"
+]
+},
+"ancient one": {
+"m": [
+"gatekeeper @ Castle",
+"auctioneer @ Market",
+"retiree @ Hot spring"
+],
+"w": [
+"auctioneer @ Market",
+"gatekeeper @ Castle",
+"retiree @ Village"
+]
+},
+"jerk": {
+"m": [
+"debt collector @ Tavern",
+"tax collector @ Town hall",
+"bouncer @ Tavern"
+],
+"w": [
+"bouncer @ Tavern",
+"debt collector @ Town house",
+"toll collector @ Post station"
+]
+},
+"grump": {
+"m": [
+"toll collector @ Post station",
+"night watch sergeant @ Town hall",
+"gatekeeper @ Castle"
+],
+"w": [
+"mine foreman @ Mining town",
+"gatekeeper @ Castle",
+"night watch sergeant @ Town hall"
+]
+},
+"hinedere": {
+"m": [
+"tax collector @ Town hall",
+"detective @ Town house",
+"masked avenger @ Town house"
+],
+"w": [
+"detective @ Town house",
+"masked avenger @ Town house",
+"toll collector @ Post station"
+]
+},
+"blunt": {
+"m": [
+"drill sergeant @ Fighting school",
+"tax collector @ Town hall",
+"auctioneer @ Market"
+],
+"w": [
+"drill sergeant @ Castle",
+"auctioneer @ Market",
+"bouncer @ Tavern"
+]
+},
+"bad boy": {
+"m": [
+"pirate @ Ship",
+"bouncer @ Tavern",
+"masked avenger @ Town house"
+]
+},
+"bully": {
+"m": [
+"debt collector @ Tavern",
+"bouncer @ Tavern",
+"drill sergeant @ Castle"
+],
+"w": [
+"debt collector @ Tavern",
+"drill sergeant @ Fighting school",
+"pirate @ Ship"
+]
+},
+"sourpuss": {
+"m": [
+"tax collector @ Town hall",
+"toll collector @ Post station",
+"gatekeeper @ Castle"
+],
+"w": [
+"toll collector @ Post station",
+"tax collector @ Town hall",
+"night watch sergeant @ Town hall"
+]
+},
+"cynic": {
+"m": [
+"detective @ Town house",
+"tax collector @ Town hall",
+"debt collector @ Tavern"
+],
+"w": [
+"detective @ Town house",
+"toll collector @ Post station",
+"tax collector @ Town hall"
+]
+},
+"deadpan snarker": {
+"m": [
+"detective @ Town house",
+"arena announcer @ Arena",
+"toll collector @ Post station"
+],
+"w": [
+"detective @ Town house",
+"arena announcer @ Arena",
+"night watch sergeant @ Town hall"
+]
+},
+"curmudgeon": {
+"m": [
+"toll collector @ Post station",
+"gatekeeper @ Castle",
+"drill sergeant @ Castle"
+],
+"w": [
+"gatekeeper @ Castle",
+"drill sergeant @ Fighting school",
+"retiree @ Town house"
+]
+},
+"shundere": {
+"m": [
+"toll collector @ Post station",
+"gatekeeper @ Castle",
+"detective @ Town house"
+],
+"w": [
+"toll collector @ Post station",
+"gatekeeper @ Castle",
+"bouncer @ Tavern"
+]
+},
+"delinquent": {
+"m": [
+"bouncer @ Tavern",
+"sheriff @ Town hall",
+"masked avenger @ Town house"
+],
+"w": [
+"bouncer @ Tavern",
+"pirate @ Ship",
+"masked avenger @ Town house"
+]
+},
+"smug tease": {
+"m": [
+"auctioneer @ Market",
+"bouncer @ Tavern",
+"arena announcer @ Arena"
+],
+"w": [
+"arena announcer @ Arena",
+"pirate @ Ship",
+"toll collector @ Post station"
+]
+},
+"tease": {
+"m": [
+"arena announcer @ Arena",
+"bouncer @ Tavern",
+"ringmaster @ Circus"
+],
+"w": [
+"auctioneer @ Market",
+"bouncer @ Tavern",
+"toll collector @ Post station"
+]
+},
+"hothead": {
+"m": [
+"drill sergeant @ Fighting school",
+"mine foreman @ Mining town",
+"bouncer @ Tavern"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"pirate @ Ship",
+"arena announcer @ Arena"
+]
+},
+"envious one": {
+"m": [
+"tax collector @ Town hall",
+"debt collector @ Town house",
+"toll collector @ Post station"
+],
+"w": [
+"tax collector @ Town hall",
+"debt collector @ Town house",
+"auctioneer @ Market"
+]
+},
+"sadist": {
+"m": [
+"executioner @ Prison",
+"debt collector @ Town house",
+"drill sergeant @ Castle"
+],
+"w": [
+"executioner @ Prison",
+"debt collector @ Town house",
+"tax collector @ Town hall"
+]
+},
+"yandere": {
+"m": [
+"gatekeeper @ Castle",
+"night watch sergeant @ Town hall",
+"detective @ Town house"
+],
+"w": [
+"detective @ Town house",
+"gatekeeper @ Castle",
+"masked avenger @ Town house"
+]
+},
+"psycho": {
+"m": [
+"executioner @ Prison",
+"pirate @ Ship",
+"ringmaster @ Circus"
+],
+"w": [
+"executioner @ Prison",
+"pirate @ Ship",
+"debt collector @ Tavern"
+]
+},
+"blood knight": {
+"m": [
+"arena announcer @ Arena",
+"drill sergeant @ Fighting school",
+"pirate @ Ship"
+],
+"w": [
+"arena announcer @ Arena",
+"drill sergeant @ Fighting school",
+"bouncer @ Tavern"
+]
+},
+"masochist": {
+"m": [
+"drill sergeant @ Fighting school",
+"bouncer @ Tavern",
+"mine foreman @ Mining town"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"bouncer @ Tavern",
+"pirate @ Ship"
+]
+},
+"affably evil": {
+"m": [
+"executioner @ Prison",
+"debt collector @ Town house",
+"auctioneer @ Market"
+],
+"w": [
+"executioner @ Prison",
+"debt collector @ Town house",
+"tax collector @ Town hall"
+]
+},
+"vengeful": {
+"m": [
+"masked avenger @ Town house",
+"detective @ Town house",
+"executioner @ Prison"
+],
+"w": [
+"masked avenger @ Town house",
+"detective @ Town house",
+"pirate @ Ship"
+]
+},
+"berserker": {
+"m": [
+"mine foreman @ Mining town",
+"retiree @ Fishing village",
+"gatekeeper @ Castle"
+],
+"w": [
+"mine foreman @ Mining town",
+"retiree @ Garden cottage",
+"toll collector @ Post station"
+]
+},
+"loose cannon": {
+"m": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"bouncer @ Tavern"
+],
+"w": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"detective @ Town house"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"mine foreman @ Mining town",
+"tax collector @ Town hall",
+"executioner @ Prison"
+],
+"w": [
+"tax collector @ Town hall",
+"debt collector @ Town house",
+"pirate @ Ship"
+]
+},
+"knight templar": {
+"m": [
+"executioner @ Prison",
+"sheriff @ Town hall",
+"masked avenger @ Town house"
+],
+"w": [
+"executioner @ Prison",
+"sheriff @ Town hall",
+"detective @ Town house"
+]
+},
+"mad scientist": {
+"m": [
+"mine foreman @ Mining town",
+"masked avenger @ Town house",
+"ringmaster @ Circus"
+],
+"w": [
+"mine foreman @ Mining town",
+"detective @ Town house",
+"ringmaster @ Circus"
+]
+},
+"obsessive": {
+"m": [
+"detective @ Town house",
+"auctioneer @ Market",
+"toll collector @ Post station"
+],
+"w": [
+"auctioneer @ Market",
+"detective @ Town house",
+"tax collector @ Town hall"
+]
+},
+"trickster": {
+"m": [
+"ringmaster @ Circus",
+"masked avenger @ Town house",
+"pirate @ Ship"
+],
+"w": [
+"ringmaster @ Circus",
+"masked avenger @ Town house",
+"detective @ Town house"
+]
+},
+"schemer": {
+"m": [
+"auctioneer @ Market",
+"detective @ Town house",
+"tax collector @ Town hall"
+],
+"w": [
+"detective @ Town house",
+"pirate @ Ship",
+"auctioneer @ Market"
+]
+},
+"manipulator": {
+"m": [
+"debt collector @ Town house",
+"auctioneer @ Market",
+"detective @ Town house"
+],
+"w": [
+"debt collector @ Town house",
+"detective @ Town house",
+"tax collector @ Town hall"
+]
+},
+"rogue": {
+"m": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"detective @ Town house"
+],
+"w": [
+"masked avenger @ Town house",
+"pirate @ Ship",
+"auctioneer @ Market"
+]
+},
+"flatterer": {
+"m": [
+"auctioneer @ Market",
+"arena announcer @ Arena",
+"gatekeeper @ Castle"
+],
+"w": [
+"auctioneer @ Market",
+"arena announcer @ Arena",
+"ringmaster @ Circus"
+]
+},
+"two-faced": {
+"m": [
+"debt collector @ Town house",
+"auctioneer @ Market",
+"gatekeeper @ Castle"
+],
+"w": [
+"gatekeeper @ Castle",
+"bouncer @ Tavern",
+"tax collector @ Town hall"
+]
+},
+"smooth talker": {
+"m": [
+"auctioneer @ Market",
+"debt collector @ Tavern",
+"ringmaster @ Circus"
+],
+"w": [
+"auctioneer @ Market",
+"sheriff @ Town hall",
+"debt collector @ Tavern"
+]
+},
+"opportunist": {
+"m": [
+"auctioneer @ Market",
+"tax collector @ Town hall",
+"pirate @ Ship"
+],
+"w": [
+"auctioneer @ Market",
+"debt collector @ Tavern",
+"pirate @ Ship"
+]
+},
+"heartless sellsword": {
+"m": [
+"executioner @ Prison",
+"debt collector @ Tavern",
+"pirate @ Ship"
+],
+"w": [
+"executioner @ Prison",
+"debt collector @ Tavern",
+"tax collector @ Town hall"
+]
+},
+"mercenary professional": {
+"m": [
+"debt collector @ Tavern",
+"auctioneer @ Market",
+"toll collector @ Post station"
+],
+"w": [
+"bouncer @ Tavern",
+"debt collector @ Tavern",
+"toll collector @ Post station"
+]
+},
+"miser": {
+"m": [
+"tax collector @ Town hall",
+"toll collector @ Post station",
+"debt collector @ Town house"
+],
+"w": [
+"tax collector @ Town hall",
+"toll collector @ Post station",
+"debt collector @ Town house"
+]
+},
+"kanedere": {
+"m": [
+"auctioneer @ Market",
+"rich idler @ Manor",
+"tax collector @ Town hall"
+],
+"w": [
+"auctioneer @ Market",
+"rich idler @ Manor",
+"pirate @ Ship"
+]
+},
+"freeloader": {
+"m": [
+"retiree @ Village",
+"rich idler @ Manor",
+"bouncer @ Tavern"
+],
+"w": [
+"rich idler @ Manor",
+"bouncer @ Tavern",
+"retiree @ Hot spring"
+]
+},
+"gambler": {
+"m": [
+"pirate @ Ship",
+"arena announcer @ Arena",
+"bouncer @ Tavern"
+],
+"w": [
+"arena announcer @ Arena",
+"auctioneer @ Market",
+"bouncer @ Tavern"
+]
+},
+"spendthrift": {
+"m": [
+"auctioneer @ Market",
+"rich idler @ Manor",
+"ringmaster @ Circus"
+],
+"w": [
+"auctioneer @ Market",
+"rich idler @ Manor",
+"ringmaster @ Circus"
+]
+},
+"glutton": {
+"m": [
+"bouncer @ Tavern",
+"toll collector @ Post station",
+"tax collector @ Town hall"
+],
+"w": [
+"bouncer @ Tavern",
+"tax collector @ Town hall",
+"toll collector @ Post station"
+]
+},
+"foodie": {
+"m": [
+"bouncer @ Tavern",
+"toll collector @ Post station",
+"auctioneer @ Market"
+],
+"w": [
+"auctioneer @ Market",
+"tax collector @ Town hall",
+"bouncer @ Tavern"
+]
+},
+"slacker": {
+"m": [
+"toll collector @ Post station",
+"retiree @ Fishing village",
+"rich idler @ Manor"
+],
+"w": [
+"toll collector @ Post station",
+"retiree @ Hot spring",
+"gatekeeper @ Castle"
+]
+},
+"laid-back": {
+"m": [
+"retiree @ Fishing village",
+"toll collector @ Post station",
+"gatekeeper @ Castle"
+],
+"w": [
+"retiree @ Fishing village",
+"bouncer @ Tavern",
+"toll collector @ Post station"
+]
+},
+"nemuidere": {
+"m": [
+"retiree @ Hot spring",
+"gatekeeper @ Castle",
+"toll collector @ Post station"
+],
+"w": [
+"retiree @ Village",
+"gatekeeper @ Castle",
+"rich idler @ Manor"
+]
+},
+"drunkard": {
+"m": [
+"bouncer @ Tavern",
+"pirate @ Ship",
+"arena announcer @ Arena"
+],
+"w": [
+"bouncer @ Tavern",
+"pirate @ Ship",
+"auctioneer @ Market"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"debt collector @ Tavern",
+"toll collector @ Post station",
+"masked avenger @ Town house"
+],
+"w": [
+"debt collector @ Town house",
+"sheriff @ Town hall",
+"bouncer @ Tavern"
+]
+},
+"zealot": {
+"m": [
+"executioner @ Prison",
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"executioner @ Prison",
+"night watch sergeant @ Town hall",
+"drill sergeant @ Castle"
+]
+},
+"crusader": {
+"m": [
+"drill sergeant @ Castle",
+"sheriff @ Town hall",
+"arena announcer @ Arena"
+],
+"w": [
+"drill sergeant @ Castle",
+"masked avenger @ Town house",
+"sheriff @ Town hall"
+]
+},
+"knight in shining armor": {
+"m": [
+"sheriff @ Town hall",
+"masked avenger @ Town house",
+"gatekeeper @ Castle"
+],
+"w": [
+"masked avenger @ Town house",
+"sheriff @ Town hall",
+"drill sergeant @ Castle"
+]
+},
+"honor-bound": {
+"m": [
+"gatekeeper @ Castle",
+"sheriff @ Town hall",
+"night watch sergeant @ Town hall"
+],
+"w": [
+"gatekeeper @ Castle",
+"sheriff @ Town hall",
+"debt collector @ Town house"
+]
+},
+"braggart": {
+"m": [
+"arena announcer @ Arena",
+"ringmaster @ Circus",
+"auctioneer @ Market"
+],
+"w": [
+"arena announcer @ Arena",
+"auctioneer @ Market",
+"gatekeeper @ Castle"
+]
+},
+"paper tiger": {
+"m": [
+"bouncer @ Tavern",
+"gatekeeper @ Castle",
+"arena announcer @ Arena"
+],
+"w": [
+"drill sergeant @ Fighting school",
+"gatekeeper @ Castle",
+"arena announcer @ Arena"
+]
+},
+"chuunibyou": {
+"m": [
+"masked avenger @ Town house",
+"pirate @ Ship",
+"ringmaster @ Circus"
+],
+"w": [
+"masked avenger @ Town house",
+"night watch sergeant @ Town hall",
+"detective @ Town house"
+]
+},
+"chuunibyou hero": {
+"m": [
+"masked avenger @ Town house",
+"sheriff @ Town hall",
+"arena announcer @ Arena"
+],
+"w": [
+"masked avenger @ Town house",
+"arena announcer @ Arena",
+"ringmaster @ Circus"
+]
+},
+"chuunibyou villain": {
+"m": [
+"pirate @ Ship",
+"ringmaster @ Circus",
+"tax collector @ Town hall"
+],
+"w": [
+"pirate @ Ship",
+"toll collector @ Post station",
+"arena announcer @ Arena"
+]
+},
+"mood swinger": {
+"m": [
+"arena announcer @ Arena",
+"ringmaster @ Circus",
+"auctioneer @ Market"
+],
+"w": [
+"arena announcer @ Arena",
+"auctioneer @ Market",
+"pirate @ Ship"
+]
+},
+"stepford smiler": {
+"m": [
+"toll collector @ Post station",
+"ringmaster @ Circus",
+"gatekeeper @ Castle"
+],
+"w": [
+"ringmaster @ Circus",
+"toll collector @ Post station",
+"auctioneer @ Market"
+]
+},
+"crybaby": {
+"m": [
+"toll collector @ Post station",
+"gatekeeper @ Castle",
+"tax collector @ Town hall"
+],
+"w": [
+"toll collector @ Post station",
+"gatekeeper @ Castle",
+"auctioneer @ Market"
+]
+},
+"bard": {
+"m": [
+"arena announcer @ Arena",
+"ringmaster @ Circus",
+"auctioneer @ Market"
+],
+"w": [
+"arena announcer @ Arena",
+"ringmaster @ Circus",
+"pirate @ Ship"
+]
+},
+"lecher": {
+"m": [
+"bouncer @ Tavern",
+"arena announcer @ Arena",
+"retiree @ Hot spring"
+],
+"w": [
+"bouncer @ Tavern",
+"arena announcer @ Arena",
+"retiree @ Hot spring"
+]
+},
+"lusty": {
+"m": [
+"bouncer @ Tavern",
+"pirate @ Ship",
+"retiree @ Hot spring"
+],
+"w": [
+"bouncer @ Tavern",
+"pirate @ Ship",
+"ringmaster @ Circus"
+]
+},
+"casanova": {
+"m": [
+"masked avenger @ Town house",
+"pirate @ Ship",
+"auctioneer @ Market"
+],
+"w": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"rich idler @ Manor"
+]
+},
+"femme fatale": {
+"w": [
+"pirate @ Ship",
+"detective @ Town house",
+"rich idler @ Manor"
+]
+},
+"yottadere": {
+"m": [
+"bouncer @ Tavern",
+"toll collector @ Post station",
+"ringmaster @ Circus"
+],
+"w": [
+"bouncer @ Tavern",
+"gatekeeper @ Castle",
+"arena announcer @ Arena"
+]
+},
+"kekkondere": {
+"m": [
+"toll collector @ Post station",
+"gatekeeper @ Castle",
+"ringmaster @ Circus"
+],
+"w": [
+"toll collector @ Post station",
+"auctioneer @ Market",
+"gatekeeper @ Castle"
+]
+},
+"shameless flirt": {
+"m": [
+"bouncer @ Tavern",
+"auctioneer @ Market",
+"toll collector @ Post station"
+],
+"w": [
+"bouncer @ Tavern",
+"arena announcer @ Arena",
+"pirate @ Ship"
+]
+},
+"secret pervert": {
+"m": [
+"gatekeeper @ Castle",
+"tax collector @ Town hall",
+"masked avenger @ Town house"
+],
+"w": [
+"tax collector @ Town hall",
+"masked avenger @ Town house",
+"detective @ Town house"
+]
+}
+}

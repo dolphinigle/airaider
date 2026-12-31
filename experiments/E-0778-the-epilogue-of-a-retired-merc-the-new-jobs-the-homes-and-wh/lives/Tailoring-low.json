@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"clothes mender @ Village",
+"shoemaker @ Village",
+"housekeeper @ Manor"
+],
+"w": [
+"clothes mender @ Village",
+"maid @ Manor",
+"weaver @ Village"
+]
+},
+"innocent": {
+"m": [
+"flying carpet weaver @ Caravan",
+"net mender @ Fishing village",
+"hat maker @ Shop"
+],
+"w": [
+"maid @ Castle",
+"flying carpet weaver @ Caravan",
+"hat maker @ Shop"
+]
+},
+"gentle giant": {
+"m": [
+"net mender @ Fishing village",
+"shoemaker @ Village",
+"flag and sail maker @ Fishing village"
+],
+"w": [
+"weaver @ Village",
+"net mender @ Fishing village",
+"shoemaker @ Village"
+]
+},
+"team mom/dad": {
+"m": [
+"housekeeper @ Manor",
+"clothes mender @ Village",
+"shoemaker @ Village"
+],
+"w": [
+"housekeeper @ Manor",
+"clothes mender @ Village",
+"weaver @ Village"
+]
+},
+"onee-san": {
+"w": [
+"tailor @ Shop",
+"maid @ Manor",
+"hat maker @ Shop"
+]
+},
+"big brother": {
+"m": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop",
+"net mender @ Fishing village"
+]
+},
+"daddy": {
+"m": [
+"shoemaker @ Village",
+"housekeeper @ Manor",
+"flag and sail maker @ Harbour"
+]
+},
+"nice guy/girl": {
+"m": [
+"clothes mender @ Village",
+"net mender @ Fishing village",
+"shoemaker @ Village"
+],
+"w": [
+"clothes mender @ Market",
+"shoemaker @ Village",
+"maid @ Manor"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"housekeeper @ Manor",
+"weaver @ Village",
+"maid @ Castle"
+]
+},
+"gentleman": {
+"m": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"housekeeper @ Manor"
+]
+},
+"saint": {
+"m": [
+"clothes mender @ Village",
+"shoemaker @ Village",
+"weaver @ Village"
+],
+"w": [
+"clothes mender @ Village",
+"weaver @ Village",
+"net mender @ Fishing village"
+]
+},
+"silent protector": {
+"m": [
+"net mender @ Fishing village",
+"shoemaker @ Workshop",
+"housekeeper @ Manor"
+],
+"w": [
+"maid @ Castle",
+"housekeeper @ Manor",
+"net mender @ Fishing village"
+]
+},
+"the reliable one": {
+"m": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop",
+"housekeeper @ Manor"
+],
+"w": [
+"flag and sail maker @ Harbour",
+"housekeeper @ Manor",
+"tailor @ Workshop"
+]
+},
+"scary softie": {
+"m": [
+"shoemaker @ Workshop",
+"clothes mender @ Village",
+"net mender @ Fishing village"
+],
+"w": [
+"clothes mender @ Market",
+"shoemaker @ Village",
+"hat maker @ Shop"
+]
+},
+"deredere": {
+"m": [
+"clothes mender @ Market",
+"tailor @ Shop",
+"flying carpet weaver @ Caravan"
+],
+"w": [
+"maid @ Manor",
+"clothes mender @ Market",
+"hat maker @ Shop"
+]
+},
+"inudere": {
+"m": [
+"shoemaker @ Workshop",
+"housekeeper @ Manor",
+"tailor @ Workshop"
+],
+"w": [
+"maid @ Manor",
+"tailor @ Workshop",
+"shoemaker @ Workshop"
+]
+},
+"country soul": {
+"m": [
+"weaver @ Village",
+"shoemaker @ Village",
+"retiree @ Ranch"
+],
+"w": [
+"weaver @ Village",
+"clothes mender @ Village",
+"retiree @ Ranch"
+]
+},
+"beast friend": {
+"m": [
+"weaver @ Village",
+"flying carpet weaver @ Caravan",
+"retiree @ Ranch"
+],
+"w": [
+"weaver @ Village",
+"net mender @ Fishing village",
+"flying carpet weaver @ Caravan"
+]
+},
+"workaholic": {
+"m": [
+"tailor @ Workshop",
+"clothes mender @ Market",
+"retiree @ Garden cottage"
+],
+"w": [
+"housekeeper @ Manor",
+"tailor @ Workshop",
+"retiree @ Hot spring"
+]
+},
+"earnest rookie": {
+"m": [
+"shoemaker @ Workshop",
+"flag and sail maker @ Harbour",
+"tailor @ Workshop"
+],
+"w": [
+"maid @ Castle",
+"shoemaker @ Workshop",
+"flag and sail maker @ Harbour"
+]
+},
+"rookie": {
+"m": [
+"net mender @ Fishing village",
+"tailor @ Workshop",
+"clothes mender @ Village"
+],
+"w": [
+"maid @ Manor",
+"weaver @ Workshop",
+"clothes mender @ Village"
+]
+},
+"idealist": {
+"m": [
+"flying carpet weaver @ Caravan",
+"clothes mender @ Village",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"clothes mender @ Village",
+"flying carpet weaver @ Caravan",
+"weaver @ Village"
+]
+},
+"hero worshipper": {
+"m": [
+"flag and sail maker @ Harbour",
+"tailor @ Shop",
+"hat maker @ Shop"
+],
+"w": [
+"maid @ Castle",
+"tailor @ Shop",
+"flag and sail maker @ Harbour"
+]
+},
+"loyal retainer": {
+"m": [
+"housekeeper @ Manor",
+"shoemaker @ Workshop",
+"tailor @ Workshop"
+],
+"w": [
+"housekeeper @ Manor",
+"maid @ Castle",
+"weaver @ Workshop"
+]
+},
+"blind loyalist": {
+"m": [
+"housekeeper @ Manor",
+"flag and sail maker @ Harbour",
+"weaver @ Workshop"
+],
+"w": [
+"maid @ Castle",
+"weaver @ Workshop",
+"flag and sail maker @ Harbour"
+]
+},
+"by-the-book": {
+"m": [
+"housekeeper @ Manor",
+"tailor @ Workshop",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"housekeeper @ Manor",
+"tailor @ Workshop",
+"maid @ Castle"
+]
+},
+"doormat": {
+"m": [
+"clothes mender @ Village",
+"net mender @ Fishing village",
+"weaver @ Village"
+],
+"w": [
+"clothes mender @ Village",
+"maid @ Manor",
+"weaver @ Village"
+]
+},
+"klutz": {
+"m": [
+"net mender @ Fishing village",
+"clothes mender @ Village",
+"flying carpet weaver @ Shop"
+],
+"w": [
+"maid @ Manor",
+"clothes mender @ Market",
+"flying carpet weaver @ Shop"
+]
+},
+"nerd": {
+"m": [
+"flying carpet weaver @ Shop",
+"shoemaker @ Workshop",
+"weaver @ Workshop"
+],
+"w": [
+"flying carpet weaver @ Shop",
+"weaver @ Workshop",
+"hat maker @ Shop"
+]
+},
+"brainwashed": {
+"m": [
+"net mender @ Fishing village",
+"weaver @ Workshop",
+"retiree @ Garden cottage"
+],
+"w": [
+"maid @ Manor",
+"weaver @ Village",
+"net mender @ Fishing village"
+]
+},
+"reformed villain": {
+"m": [
+"clothes mender @ Village",
+"housekeeper @ Manor",
+"hat maker @ Shop"
+],
+"w": [
+"maid @ Manor",
+"clothes mender @ Market",
+"tailor @ Shop"
+]
+},
+"dandere": {
+"m": [
+"weaver @ Village",
+"net mender @ Fishing village",
+"shoemaker @ Workshop"
+],
+"w": [
+"weaver @ Village",
+"maid @ Manor",
+"clothes mender @ Village"
+]
+},
+"shrinking violet": {
+"m": [
+"weaver @ Village",
+"net mender @ Fishing village",
+"clothes mender @ Village"
+],
+"w": [
+"weaver @ Village",
+"clothes mender @ Village",
+"net mender @ Fishing village"
+]
+},
+"hajidere": {
+"m": [
+"shoemaker @ Workshop",
+"weaver @ Workshop",
+"hat maker @ Shop"
+],
+"w": [
+"maid @ Manor",
+"hat maker @ Shop",
+"weaver @ Village"
+]
+},
+"recluse": {
+"m": [
+"weaver @ Workshop",
+"net mender @ Fishing village",
+"retiree @ Garden cottage"
+],
+"w": [
+"weaver @ Village",
+"net mender @ Fishing village",
+"shoemaker @ Workshop"
+]
+},
+"coward": {
+"m": [
+"hat maker @ Shop",
+"housekeeper @ Manor",
+"retiree @ Garden cottage"
+],
+"w": [
+"maid @ Castle",
+"weaver @ Village",
+"retiree @ Garden cottage"
+]
+},
+"nervous wreck": {
+"m": [
+"net mender @ Fishing village",
+"weaver @ Village",
+"clothes mender @ Village"
+],
+"w": [
+"net mender @ Fishing village",
+"weaver @ Village",
+"housekeeper @ Manor"
+]
+},
+"paranoid": {
+"m": [
+"shoemaker @ Workshop",
+"weaver @ Workshop",
+"net mender @ Fishing village"
+],
+"w": [
+"weaver @ Workshop",
+"housekeeper @ Manor",
+"net mender @ Fishing village"
+]
+},
+"superstitious": {
+"m": [
+"net mender @ Fishing village",
+"flag and sail maker @ Fishing village",
+"shoemaker @ Village"
+],
+"w": [
+"weaver @ Village",
+"flag and sail maker @ Fishing village",
+"clothes mender @ Village"
+]
+},
+"reluctant hero": {
+"m": [
+"retiree @ Garden cottage",
+"net mender @ Fishing village",
+"clothes mender @ Village"
+],
+"w": [
+"retiree @ Garden cottage",
+"weaver @ Village",
+"net mender @ Fishing village"
+]
+},
+"genki": {
+"m": [
+"flying carpet weaver @ Caravan",
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop"
+],
+"w": [
+"maid @ Castle",
+"flying carpet weaver @ Caravan",
+"shoemaker @ Workshop"
+]
+},
+"hot-blooded": {
+"m": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop",
+"tailor @ Workshop"
+],
+"w": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop",
+"maid @ Castle"
+]
+},
+"boisterous bruiser": {
+"m": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop",
+"net mender @ Fishing village"
+],
+"w": [
+"flag and sail maker @ Harbour",
+"clothes mender @ Market",
+"shoemaker @ Workshop"
+]
+},
+"himbo": {
+"m": [
+"flag and sail maker @ Harbour",
+"net mender @ Fishing village",
+"tailor @ Shop"
+]
+},
+"bimbo": {
+"w": [
+"hat maker @ Shop",
+"tailor @ Shop",
+"rich idler @ Manor"
+]
+},
+"airhead": {
+"m": [
+"flying carpet weaver @ Shop",
+"net mender @ Fishing village",
+"weaver @ Village"
+],
+"w": [
+"weaver @ Village",
+"flying carpet weaver @ Shop",
+"maid @ Manor"
+]
+},
+"gyaru": {
+"w": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"clothes mender @ Market"
+]
+},
+"tomboy": {
+"w": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop",
+"flying carpet weaver @ Caravan"
+]
+},
+"dumb muscle": {
+"m": [
+"flag and sail maker @ Harbour",
+"net mender @ Fishing village",
+"shoemaker @ Workshop"
+],
+"w": [
+"flag and sail maker @ Harbour",
+"net mender @ Fishing village",
+"shoemaker @ Workshop"
+]
+},
+"wild barbarian": {
+"m": [
+"net mender @ Fishing village",
+"shoemaker @ Village",
+"flying carpet weaver @ Caravan"
+],
+"w": [
+"net mender @ Fishing village",
+"flying carpet weaver @ Caravan",
+"shoemaker @ Village"
+]
+},
+"joker": {
+"m": [
+"hat maker @ Shop",
+"shoemaker @ Workshop",
+"clothes mender @ Market"
+],
+"w": [
+"hat maker @ Shop",
+"clothes mender @ Market",
+"flying carpet weaver @ Caravan"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"hat maker @ Shop",
+"flying carpet weaver @ Shop",
+"net mender @ Fishing village"
+],
+"w": [
+"hat maker @ Shop",
+"flying carpet weaver @ Shop",
+"weaver @ Village"
+]
+},
+"free spirit": {
+"m": [
+"flying carpet weaver @ Caravan",
+"net mender @ Fishing village",
+"flag and sail maker @ Fishing village"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"net mender @ Fishing village",
+"flag and sail maker @ Fishing village"
+]
+},
+"thrill-seeker": {
+"m": [
+"flying carpet weaver @ Caravan",
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop"
+]
+},
+"showman": {
+"m": [
+"flying carpet weaver @ Caravan",
+"hat maker @ Shop",
+"tailor @ Shop"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"hat maker @ Shop",
+"tailor @ Shop"
+]
+},
+"chatterbox": {
+"m": [
+"clothes mender @ Market",
+"shoemaker @ Workshop",
+"tailor @ Shop"
+],
+"w": [
+"clothes mender @ Market",
+"hat maker @ Shop",
+"housekeeper @ Manor"
+]
+},
+"tsundere": {
+"m": [
+"tailor @ Shop",
+"shoemaker @ Workshop",
+"clothes mender @ Village"
+],
+"w": [
+"maid @ Manor",
+"clothes mender @ Village",
+"tailor @ Shop"
+]
+},
+"ojou-sama": {
+"w": [
+"housekeeper @ Manor",
+"hat maker @ Shop",
+"tailor @ Shop"
+]
+},
+"himedere": {
+"w": [
+"rich idler @ Manor",
+"hat maker @ Shop",
+"tailor @ Shop"
+]
+},
+"kamidere": {
+"m": [
+"flying carpet weaver @ Shop",
+"tailor @ Shop",
+"rich idler @ Manor"
+],
+"w": [
+"flying carpet weaver @ Shop",
+"hat maker @ Shop",
+"rich idler @ Manor"
+]
+},
+"narcissist": {
+"m": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"rich idler @ Manor"
+],
+"w": [
+"hat maker @ Shop",
+"tailor @ Shop",
+"rich idler @ Manor"
+]
+},
+"aloof prince": {
+"m": [
+"tailor @ Shop",
+"weaver @ Workshop",
+"rich idler @ Manor"
+]
+},
+"proud warrior": {
+"m": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop",
+"weaver @ Village"
+],
+"w": [
+"flag and sail maker @ Harbour",
+"weaver @ Village",
+"shoemaker @ Workshop"
+]
+},
+"know-it-all": {
+"m": [
+"tailor @ Shop",
+"shoemaker @ Workshop",
+"flying carpet weaver @ Shop"
+],
+"w": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"housekeeper @ Manor"
+]
+},
+"genius": {
+"m": [
+"flying carpet weaver @ Shop",
+"tailor @ Workshop",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"flying carpet weaver @ Shop",
+"weaver @ Workshop",
+"flag and sail maker @ Harbour"
+]
+},
+"smug": {
+"m": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"flying carpet weaver @ Shop"
+],
+"w": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"housekeeper @ Manor"
+]
+},
+"snob": {
+"m": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"housekeeper @ Manor"
+],
+"w": [
+"hat maker @ Shop",
+"housekeeper @ Manor",
+"tailor @ Shop"
+]
+},
+"queen bee": {
+"w": [
+"housekeeper @ Manor",
+"hat maker @ Shop",
+"tailor @ Shop"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"hat maker @ Shop",
+"flying carpet weaver @ Shop"
+],
+"w": [
+"rich idler @ Manor",
+"hat maker @ Shop",
+"flying carpet weaver @ Shop"
+]
+},
+"rival": {
+"m": [
+"tailor @ Workshop",
+"shoemaker @ Workshop",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"tailor @ Workshop",
+"shoemaker @ Workshop",
+"flying carpet weaver @ Shop"
+]
+},
+"born leader": {
+"m": [
+"flag and sail maker @ Harbour",
+"housekeeper @ Manor",
+"net mender @ Fishing village"
+],
+"w": [
+"housekeeper @ Manor",
+"flag and sail maker @ Harbour",
+"weaver @ Village"
+]
+},
+"ambitious": {
+"m": [
+"tailor @ Shop",
+"flying carpet weaver @ Shop",
+"housekeeper @ Manor"
+],
+"w": [
+"tailor @ Shop",
+"maid @ Castle",
+"flying carpet weaver @ Shop"
+]
+},
+"aesthete": {
+"m": [
+"tailor @ Shop",
+"weaver @ Workshop",
+"hat maker @ Shop"
+],
+"w": [
+"weaver @ Workshop",
+"hat maker @ Shop",
+"flying carpet weaver @ Shop"
+]
+},
+"perfectionist": {
+"m": [
+"tailor @ Workshop",
+"weaver @ Workshop",
+"shoemaker @ Workshop"
+],
+"w": [
+"tailor @ Workshop",
+"weaver @ Workshop",
+"housekeeper @ Manor"
+]
+},
+"control freak": {
+"m": [
+"housekeeper @ Manor",
+"tailor @ Workshop",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"housekeeper @ Manor",
+"tailor @ Workshop",
+"weaver @ Workshop"
+]
+},
+"disciplinarian": {
+"m": [
+"housekeeper @ Manor",
+"shoemaker @ Workshop",
+"tailor @ Workshop"
+],
+"w": [
+"housekeeper @ Manor",
+"maid @ Castle",
+"tailor @ Workshop"
+]
+},
+"kuudere": {
+"m": [
+"clothes mender @ Village",
+"tailor @ Workshop",
+"weaver @ Workshop"
+],
+"w": [
+"maid @ Manor",
+"clothes mender @ Village",
+"weaver @ Workshop"
+]
+},
+"ice queen/king": {
+"m": [
+"weaver @ Workshop",
+"tailor @ Workshop",
+"housekeeper @ Manor"
+],
+"w": [
+"housekeeper @ Manor",
+"weaver @ Workshop",
+"tailor @ Shop"
+]
+},
+"lone wolf": {
+"m": [
+"net mender @ Fishing village",
+"shoemaker @ Village",
+"weaver @ Village"
+],
+"w": [
+"net mender @ Fishing village",
+"weaver @ Village",
+"shoemaker @ Village"
+]
+},
+"mysterious": {
+"m": [
+"flying carpet weaver @ Caravan",
+"hat maker @ Shop",
+"weaver @ Workshop"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"maid @ Castle",
+"hat maker @ Shop"
+]
+},
+"cool guy/girl": {
+"m": [
+"shoemaker @ Workshop",
+"tailor @ Shop",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"shoemaker @ Workshop",
+"tailor @ Shop",
+"flying carpet weaver @ Caravan"
+]
+},
+"the stoic": {
+"m": [
+"net mender @ Fishing village",
+"shoemaker @ Workshop",
+"flag and sail maker @ Fishing village"
+],
+"w": [
+"net mender @ Fishing village",
+"weaver @ Workshop",
+"maid @ Castle"
+]
+},
+"consummate professional": {
+"m": [
+"tailor @ Workshop",
+"housekeeper @ Manor",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"tailor @ Workshop",
+"maid @ Castle",
+"housekeeper @ Manor"
+]
+},
+"zen master": {
+"m": [
+"net mender @ Fishing village",
+"weaver @ Village",
+"retiree @ Hot spring"
+],
+"w": [
+"weaver @ Village",
+"net mender @ Fishing village",
+"retiree @ Garden cottage"
+]
+},
+"tough survivor": {
+"m": [
+"net mender @ Fishing village",
+"shoemaker @ Village",
+"clothes mender @ Market"
+],
+"w": [
+"clothes mender @ Market",
+"net mender @ Fishing village",
+"shoemaker @ Village"
+]
+},
+"old hand": {
+"m": [
+"shoemaker @ Workshop",
+"flag and sail maker @ Harbour",
+"retiree @ Village"
+],
+"w": [
+"shoemaker @ Village",
+"tailor @ Workshop",
+"retiree @ Village"
+]
+},
+"haunted veteran": {
+"m": [
+"net mender @ Fishing village",
+"weaver @ Village",
+"retiree @ Fishing village"
+],
+"w": [
+"weaver @ Village",
+"net mender @ Fishing village",
+"clothes mender @ Village"
+]
+},
+"penitent": {
+"m": [
+"clothes mender @ Village",
+"net mender @ Fishing village",
+"shoemaker @ Village"
+],
+"w": [
+"clothes mender @ Village",
+"maid @ Manor",
+"weaver @ Village"
+]
+},
+"death seeker": {
+"m": [
+"net mender @ Fishing village",
+"clothes mender @ Village",
+"flag and sail maker @ Fishing village"
+],
+"w": [
+"net mender @ Fishing village",
+"clothes mender @ Village",
+"flying carpet weaver @ Caravan"
+]
+},
+"jaded": {
+"m": [
+"shoemaker @ Workshop",
+"net mender @ Fishing village",
+"retiree @ Town house"
+],
+"w": [
+"clothes mender @ Market",
+"maid @ Castle",
+"retiree @ Town house"
+]
+},
+"outsider": {
+"m": [
+"flying carpet weaver @ Caravan",
+"shoemaker @ Village",
+"clothes mender @ Market"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"maid @ Manor",
+"weaver @ Village"
+]
+},
+"empty one": {
+"m": [
+"weaver @ Workshop",
+"tailor @ Workshop",
+"housekeeper @ Manor"
+],
+"w": [
+"maid @ Castle",
+"weaver @ Workshop",
+"tailor @ Workshop"
+]
+},
+"ancient one": {
+"m": [
+"weaver @ Village",
+"flying carpet weaver @ Shop",
+"retiree @ Garden cottage"
+],
+"w": [
+"weaver @ Village",
+"flying carpet weaver @ Shop",
+"retiree @ Hot spring"
+]
+},
+"jerk": {
+"m": [
+"tailor @ Shop",
+"shoemaker @ Workshop",
+"clothes mender @ Market"
+],
+"w": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"clothes mender @ Market"
+]
+},
+"grump": {
+"m": [
+"shoemaker @ Village",
+"net mender @ Fishing village",
+"clothes mender @ Village"
+],
+"w": [
+"clothes mender @ Village",
+"housekeeper @ Manor",
+"shoemaker @ Village"
+]
+},
+"hinedere": {
+"m": [
+"tailor @ Shop",
+"clothes mender @ Market",
+"hat maker @ Shop"
+],
+"w": [
+"maid @ Manor",
+"tailor @ Shop",
+"clothes mender @ Market"
+]
+},
+"blunt": {
+"m": [
+"tailor @ Shop",
+"shoemaker @ Workshop",
+"hat maker @ Shop"
+],
+"w": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"clothes mender @ Market"
+]
+},
+"bad boy": {
+"m": [
+"shoemaker @ Workshop",
+"tailor @ Shop",
+"flying carpet weaver @ Caravan"
+]
+},
+"bully": {
+"m": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop",
+"clothes mender @ Market"
+],
+"w": [
+"clothes mender @ Market",
+"shoemaker @ Workshop",
+"flag and sail maker @ Harbour"
+]
+},
+"sourpuss": {
+"m": [
+"tailor @ Workshop",
+"net mender @ Fishing village",
+"hat maker @ Shop"
+],
+"w": [
+"housekeeper @ Manor",
+"clothes mender @ Market",
+"net mender @ Fishing village"
+]
+},
+"cynic": {
+"m": [
+"shoemaker @ Workshop",
+"clothes mender @ Market",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"clothes mender @ Market",
+"tailor @ Workshop",
+"flag and sail maker @ Harbour"
+]
+},
+"deadpan snarker": {
+"m": [
+"tailor @ Shop",
+"housekeeper @ Manor",
+"hat maker @ Shop"
+],
+"w": [
+"maid @ Castle",
+"tailor @ Shop",
+"hat maker @ Shop"
+]
+},
+"curmudgeon": {
+"m": [
+"shoemaker @ Village",
+"net mender @ Fishing village",
+"retiree @ Village"
+],
+"w": [
+"weaver @ Village",
+"clothes mender @ Village",
+"retiree @ Town house"
+]
+},
+"shundere": {
+"m": [
+"clothes mender @ Village",
+"weaver @ Village",
+"hat maker @ Shop"
+],
+"w": [
+"maid @ Manor",
+"clothes mender @ Village",
+"weaver @ Village"
+]
+},
+"delinquent": {
+"m": [
+"shoemaker @ Workshop",
+"clothes mender @ Market",
+"net mender @ Fishing village"
+],
+"w": [
+"clothes mender @ Market",
+"tailor @ Workshop",
+"shoemaker @ Workshop"
+]
+},
+"smug tease": {
+"m": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"clothes mender @ Market"
+],
+"w": [
+"maid @ Manor",
+"tailor @ Shop",
+"hat maker @ Shop"
+]
+},
+"tease": {
+"m": [
+"hat maker @ Shop",
+"tailor @ Shop",
+"net mender @ Fishing village"
+],
+"w": [
+"hat maker @ Shop",
+"maid @ Manor",
+"clothes mender @ Market"
+]
+},
+"hothead": {
+"m": [
+"shoemaker @ Workshop",
+"flag and sail maker @ Harbour",
+"clothes mender @ Market"
+],
+"w": [
+"shoemaker @ Workshop",
+"clothes mender @ Market",
+"flag and sail maker @ Harbour"
+]
+},
+"envious one": {
+"m": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"housekeeper @ Manor"
+],
+"w": [
+"maid @ Manor",
+"hat maker @ Shop",
+"tailor @ Shop"
+]
+},
+"sadist": {
+"m": [
+"tailor @ Shop",
+"shoemaker @ Workshop",
+"housekeeper @ Manor"
+],
+"w": [
+"tailor @ Shop",
+"housekeeper @ Manor",
+"shoemaker @ Workshop"
+]
+},
+"yandere": {
+"m": [
+"tailor @ Shop",
+"housekeeper @ Manor",
+"weaver @ Workshop"
+],
+"w": [
+"maid @ Manor",
+"weaver @ Village",
+"tailor @ Shop"
+]
+},
+"psycho": {
+"m": [
+"tailor @ Workshop",
+"hat maker @ Shop",
+"shoemaker @ Workshop"
+],
+"w": [
+"tailor @ Workshop",
+"hat maker @ Shop",
+"maid @ Castle"
+]
+},
+"blood knight": {
+"m": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop",
+"flying carpet weaver @ Caravan"
+],
+"w": [
+"flag and sail maker @ Harbour",
+"flying carpet weaver @ Caravan",
+"maid @ Castle"
+]
+},
+"masochist": {
+"m": [
+"shoemaker @ Workshop",
+"net mender @ Fishing village",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"maid @ Castle",
+"net mender @ Fishing village",
+"flag and sail maker @ Harbour"
+]
+},
+"affably evil": {
+"m": [
+"tailor @ Shop",
+"housekeeper @ Manor",
+"hat maker @ Shop"
+],
+"w": [
+"housekeeper @ Manor",
+"hat maker @ Shop",
+"tailor @ Shop"
+]
+},
+"vengeful": {
+"m": [
+"shoemaker @ Workshop",
+"flag and sail maker @ Harbour",
+"flying carpet weaver @ Caravan"
+],
+"w": [
+"maid @ Castle",
+"clothes mender @ Market",
+"flying carpet weaver @ Caravan"
+]
+},
+"berserker": {
+"m": [
+"net mender @ Fishing village",
+"flag and sail maker @ Fishing village",
+"weaver @ Village"
+],
+"w": [
+"weaver @ Village",
+"net mender @ Fishing village",
+"flag and sail maker @ Fishing village"
+]
+},
+"loose cannon": {
+"m": [
+"flying carpet weaver @ Caravan",
+"flag and sail maker @ Harbour",
+"hat maker @ Shop"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"hat maker @ Shop",
+"flag and sail maker @ Harbour"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"housekeeper @ Manor",
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop"
+],
+"w": [
+"housekeeper @ Manor",
+"flag and sail maker @ Harbour",
+"weaver @ Workshop"
+]
+},
+"knight templar": {
+"m": [
+"housekeeper @ Manor",
+"flag and sail maker @ Harbour",
+"weaver @ Workshop"
+],
+"w": [
+"housekeeper @ Manor",
+"maid @ Castle",
+"weaver @ Workshop"
+]
+},
+"mad scientist": {
+"m": [
+"flying carpet weaver @ Shop",
+"hat maker @ Shop",
+"shoemaker @ Workshop"
+],
+"w": [
+"flying carpet weaver @ Shop",
+"hat maker @ Shop",
+"weaver @ Workshop"
+]
+},
+"obsessive": {
+"m": [
+"tailor @ Workshop",
+"weaver @ Workshop",
+"clothes mender @ Market"
+],
+"w": [
+"tailor @ Workshop",
+"clothes mender @ Market",
+"weaver @ Workshop"
+]
+},
+"trickster": {
+"m": [
+"hat maker @ Shop",
+"flying carpet weaver @ Caravan",
+"shoemaker @ Workshop"
+],
+"w": [
+"maid @ Castle",
+"hat maker @ Shop",
+"flying carpet weaver @ Caravan"
+]
+},
+"schemer": {
+"m": [
+"housekeeper @ Manor",
+"tailor @ Shop",
+"flying carpet weaver @ Shop"
+],
+"w": [
+"housekeeper @ Manor",
+"maid @ Castle",
+"hat maker @ Shop"
+]
+},
+"manipulator": {
+"m": [
+"housekeeper @ Manor",
+"tailor @ Shop",
+"hat maker @ Shop"
+],
+"w": [
+"housekeeper @ Manor",
+"maid @ Manor",
+"tailor @ Shop"
+]
+},
+"rogue": {
+"m": [
+"flying carpet weaver @ Caravan",
+"tailor @ Shop",
+"clothes mender @ Market"
+],
+"w": [
+"maid @ Manor",
+"clothes mender @ Market",
+"flying carpet weaver @ Caravan"
+]
+},
+"flatterer": {
+"m": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"housekeeper @ Manor"
+],
+"w": [
+"hat maker @ Shop",
+"tailor @ Shop",
+"maid @ Castle"
+]
+},
+"two-faced": {
+"m": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"clothes mender @ Market"
+],
+"w": [
+"maid @ Manor",
+"hat maker @ Shop",
+"tailor @ Shop"
+]
+},
+"smooth talker": {
+"m": [
+"flying carpet weaver @ Caravan",
+"tailor @ Shop",
+"hat maker @ Shop"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"hat maker @ Shop",
+"clothes mender @ Market"
+]
+},
+"opportunist": {
+"m": [
+"flag and sail maker @ Harbour",
+"flying carpet weaver @ Caravan",
+"clothes mender @ Market"
+],
+"w": [
+"flag and sail maker @ Harbour",
+"flying carpet weaver @ Shop",
+"clothes mender @ Market"
+]
+},
+"heartless sellsword": {
+"m": [
+"shoemaker @ Workshop",
+"tailor @ Workshop",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"tailor @ Workshop",
+"weaver @ Workshop",
+"flag and sail maker @ Harbour"
+]
+},
+"mercenary professional": {
+"m": [
+"tailor @ Shop",
+"flag and sail maker @ Harbour",
+"shoemaker @ Workshop"
+],
+"w": [
+"tailor @ Shop",
+"flag and sail maker @ Harbour",
+"flying carpet weaver @ Caravan"
+]
+},
+"miser": {
+"m": [
+"clothes mender @ Market",
+"shoemaker @ Workshop",
+"housekeeper @ Manor"
+],
+"w": [
+"clothes mender @ Market",
+"housekeeper @ Manor",
+"weaver @ Village"
+]
+},
+"kanedere": {
+"m": [
+"tailor @ Shop",
+"flying carpet weaver @ Shop",
+"rich idler @ Manor"
+],
+"w": [
+"hat maker @ Shop",
+"maid @ Manor",
+"rich idler @ Manor"
+]
+},
+"freeloader": {
+"m": [
+"rich idler @ Manor",
+"net mender @ Fishing village",
+"retiree @ Fishing village"
+],
+"w": [
+"maid @ Manor",
+"net mender @ Fishing village",
+"rich idler @ Manor"
+]
+},
+"gambler": {
+"m": [
+"flying carpet weaver @ Caravan",
+"flag and sail maker @ Harbour",
+"clothes mender @ Market"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"flag and sail maker @ Harbour",
+"clothes mender @ Market"
+]
+},
+"spendthrift": {
+"m": [
+"hat maker @ Shop",
+"tailor @ Shop",
+"flying carpet weaver @ Shop"
+],
+"w": [
+"hat maker @ Shop",
+"tailor @ Shop",
+"rich idler @ Manor"
+]
+},
+"glutton": {
+"m": [
+"net mender @ Fishing village",
+"housekeeper @ Manor",
+"clothes mender @ Market"
+],
+"w": [
+"maid @ Castle",
+"clothes mender @ Market",
+"net mender @ Fishing village"
+]
+},
+"foodie": {
+"m": [
+"clothes mender @ Market",
+"flying carpet weaver @ Caravan",
+"net mender @ Fishing village"
+],
+"w": [
+"clothes mender @ Market",
+"flying carpet weaver @ Caravan",
+"net mender @ Fishing village"
+]
+},
+"slacker": {
+"m": [
+"rich idler @ Manor",
+"net mender @ Fishing village",
+"retiree @ Fishing village"
+],
+"w": [
+"rich idler @ Manor",
+"retiree @ Hot spring",
+"net mender @ Fishing village"
+]
+},
+"laid-back": {
+"m": [
+"net mender @ Fishing village",
+"weaver @ Village",
+"retiree @ Fishing village"
+],
+"w": [
+"net mender @ Fishing village",
+"flag and sail maker @ Fishing village",
+"retiree @ Ranch"
+]
+},
+"nemuidere": {
+"m": [
+"net mender @ Fishing village",
+"retiree @ Hot spring",
+"weaver @ Village"
+],
+"w": [
+"weaver @ Village",
+"retiree @ Hot spring",
+"rich idler @ Manor"
+]
+},
+"drunkard": {
+"m": [
+"net mender @ Fishing village",
+"flag and sail maker @ Harbour",
+"shoemaker @ Village"
+],
+"w": [
+"net mender @ Fishing village",
+"flag and sail maker @ Harbour",
+"clothes mender @ Market"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"shoemaker @ Village",
+"clothes mender @ Village",
+"tailor @ Workshop"
+],
+"w": [
+"clothes mender @ Village",
+"shoemaker @ Village",
+"net mender @ Fishing village"
+]
+},
+"zealot": {
+"m": [
+"flag and sail maker @ Harbour",
+"clothes mender @ Market",
+"weaver @ Village"
+],
+"w": [
+"housekeeper @ Manor",
+"flag and sail maker @ Harbour",
+"weaver @ Village"
+]
+},
+"crusader": {
+"m": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Village",
+"weaver @ Workshop"
+],
+"w": [
+"flag and sail maker @ Harbour",
+"weaver @ Workshop",
+"maid @ Castle"
+]
+},
+"knight in shining armor": {
+"m": [
+"flag and sail maker @ Harbour",
+"shoemaker @ Village",
+"clothes mender @ Village"
+],
+"w": [
+"maid @ Castle",
+"flag and sail maker @ Harbour",
+"clothes mender @ Village"
+]
+},
+"honor-bound": {
+"m": [
+"shoemaker @ Workshop",
+"housekeeper @ Manor",
+"flag and sail maker @ Harbour"
+],
+"w": [
+"housekeeper @ Manor",
+"tailor @ Workshop",
+"flag and sail maker @ Harbour"
+]
+},
+"braggart": {
+"m": [
+"flying carpet weaver @ Caravan",
+"net mender @ Fishing village",
+"hat maker @ Shop"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"clothes mender @ Market",
+"hat maker @ Shop"
+]
+},
+"paper tiger": {
+"m": [
+"shoemaker @ Workshop",
+"clothes mender @ Market",
+"weaver @ Village"
+],
+"w": [
+"clothes mender @ Market",
+"weaver @ Village",
+"shoemaker @ Workshop"
+]
+},
+"chuunibyou": {
+"m": [
+"flying carpet weaver @ Shop",
+"tailor @ Shop",
+"weaver @ Workshop"
+],
+"w": [
+"flying carpet weaver @ Shop",
+"maid @ Castle",
+"hat maker @ Shop"
+]
+},
+"chuunibyou hero": {
+"m": [
+"flag and sail maker @ Harbour",
+"flying carpet weaver @ Caravan",
+"shoemaker @ Village"
+],
+"w": [
+"maid @ Castle",
+"flying carpet weaver @ Caravan",
+"flag and sail maker @ Harbour"
+]
+},
+"chuunibyou villain": {
+"m": [
+"hat maker @ Shop",
+"housekeeper @ Manor",
+"flying carpet weaver @ Shop"
+],
+"w": [
+"maid @ Castle",
+"hat maker @ Shop",
+"flying carpet weaver @ Shop"
+]
+},
+"mood swinger": {
+"m": [
+"hat maker @ Shop",
+"tailor @ Shop",
+"clothes mender @ Market"
+],
+"w": [
+"hat maker @ Shop",
+"weaver @ Workshop",
+"clothes mender @ Market"
+]
+},
+"stepford smiler": {
+"m": [
+"housekeeper @ Manor",
+"hat maker @ Shop",
+"tailor @ Shop"
+],
+"w": [
+"housekeeper @ Manor",
+"maid @ Manor",
+"tailor @ Shop"
+]
+},
+"crybaby": {
+"m": [
+"clothes mender @ Village",
+"weaver @ Village",
+"tailor @ Shop"
+],
+"w": [
+"maid @ Manor",
+"clothes mender @ Village",
+"weaver @ Village"
+]
+},
+"bard": {
+"m": [
+"flying carpet weaver @ Caravan",
+"weaver @ Village",
+"shoemaker @ Workshop"
+],
+"w": [
+"flying carpet weaver @ Caravan",
+"weaver @ Village",
+"hat maker @ Shop"
+]
+},
+"lecher": {
+"m": [
+"tailor @ Shop",
+"shoemaker @ Workshop",
+"retiree @ Hot spring"
+],
+"w": [
+"tailor @ Shop",
+"flag and sail maker @ Harbour",
+"retiree @ Hot spring"
+]
+},
+"lusty": {
+"m": [
+"tailor @ Shop",
+"net mender @ Fishing village",
+"rich idler @ Manor"
+],
+"w": [
+"tailor @ Shop",
+"clothes mender @ Market",
+"retiree @ Hot spring"
+]
+},
+"casanova": {
+"m": [
+"tailor @ Shop",
+"flying carpet weaver @ Caravan",
+"hat maker @ Shop"
+],
+"w": [
+"tailor @ Shop",
+"flying carpet weaver @ Caravan",
+"hat maker @ Shop"
+]
+},
+"femme fatale": {
+"w": [
+"tailor @ Shop",
+"maid @ Castle",
+"rich idler @ Manor"
+]
+},
+"yottadere": {
+"m": [
+"net mender @ Fishing village",
+"shoemaker @ Village",
+"clothes mender @ Village"
+],
+"w": [
+"clothes mender @ Village",
+"net mender @ Fishing village",
+"maid @ Manor"
+]
+},
+"kekkondere": {
+"m": [
+"tailor @ Shop",
+"weaver @ Village",
+"housekeeper @ Manor"
+],
+"w": [
+"tailor @ Shop",
+"maid @ Manor",
+"weaver @ Village"
+]
+},
+"shameless flirt": {
+"m": [
+"tailor @ Shop",
+"hat maker @ Shop",
+"clothes mender @ Market"
+],
+"w": [
+"hat maker @ Shop",
+"clothes mender @ Market",
+"maid @ Castle"
+]
+},
+"secret pervert": {
+"m": [
+"tailor @ Shop",
+"housekeeper @ Manor",
+"clothes mender @ Village"
+],
+"w": [
+"housekeeper @ Manor",
+"tailor @ Shop",
+"maid @ Manor"
+]
+}
+}

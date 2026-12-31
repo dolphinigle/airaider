@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"envoy @ Castle"
+],
+"w": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"lawyer @ Town hall"
+]
+},
+"innocent": {
+"m": [
+"envoy @ Castle",
+"innkeeper @ Tavern",
+"caravan trader @ Caravan"
+],
+"w": [
+"matchmaker @ Town house",
+"envoy @ Castle",
+"dressmaker to the rich @ Shop"
+]
+},
+"gentle giant": {
+"m": [
+"harbour master @ Harbour",
+"innkeeper @ Tavern",
+"caravan trader @ Caravan"
+],
+"w": [
+"innkeeper @ Tavern",
+"caravan trader @ Caravan",
+"matchmaker @ Town house"
+]
+},
+"team mom/dad": {
+"m": [
+"innkeeper @ Tavern",
+"guild master @ Town hall",
+"mine owner @ Mining town"
+],
+"w": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"guild master @ Town hall"
+]
+},
+"onee-san": {
+"w": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"dressmaker to the rich @ Shop"
+]
+},
+"big brother": {
+"m": [
+"guild master @ Town hall",
+"innkeeper @ Tavern",
+"shipowner @ Harbour"
+]
+},
+"daddy": {
+"m": [
+"guild master @ Town hall",
+"mine owner @ Mining town",
+"harbour master @ Harbour"
+]
+},
+"nice guy/girl": {
+"m": [
+"innkeeper @ Tavern",
+"lawyer @ Town hall",
+"guild master @ Town hall"
+],
+"w": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"envoy @ Castle"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"innkeeper @ Tavern",
+"envoy @ Castle",
+"matchmaker @ Town house"
+]
+},
+"gentleman": {
+"m": [
+"envoy @ Castle",
+"lawyer @ Town hall",
+"antique dealer @ Shop"
+]
+},
+"saint": {
+"m": [
+"lawyer @ Town hall",
+"envoy @ Castle",
+"innkeeper @ Tavern"
+],
+"w": [
+"envoy @ Castle",
+"innkeeper @ Tavern",
+"lawyer @ Town hall"
+]
+},
+"silent protector": {
+"m": [
+"harbour master @ Harbour",
+"innkeeper @ Tavern",
+"caravan trader @ Caravan"
+],
+"w": [
+"harbour master @ Harbour",
+"royal adviser @ Castle",
+"caravan trader @ Caravan"
+]
+},
+"the reliable one": {
+"m": [
+"harbour master @ Harbour",
+"guild master @ Town hall",
+"banker @ Town hall"
+],
+"w": [
+"harbour master @ Harbour",
+"mine owner @ Mining town",
+"guild master @ Town hall"
+]
+},
+"scary softie": {
+"m": [
+"tax collector @ Town hall",
+"innkeeper @ Tavern",
+"antique dealer @ Shop"
+],
+"w": [
+"lawyer @ Town hall",
+"innkeeper @ Tavern",
+"harbour master @ Harbour"
+]
+},
+"deredere": {
+"m": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"envoy @ Castle"
+],
+"w": [
+"matchmaker @ Town house",
+"innkeeper @ Tavern",
+"dressmaker to the rich @ Shop"
+]
+},
+"inudere": {
+"m": [
+"royal adviser @ Castle",
+"envoy @ Castle",
+"auctioneer @ Market"
+],
+"w": [
+"royal adviser @ Castle",
+"envoy @ Castle",
+"dressmaker to the rich @ Town house"
+]
+},
+"country soul": {
+"m": [
+"innkeeper @ Tavern",
+"caravan trader @ Caravan",
+"retiree @ Ranch"
+],
+"w": [
+"auctioneer @ Market",
+"innkeeper @ Tavern",
+"retiree @ Village"
+]
+},
+"beast friend": {
+"m": [
+"caravan trader @ Caravan",
+"retiree @ Ranch",
+"innkeeper @ Tavern"
+],
+"w": [
+"caravan trader @ Caravan",
+"innkeeper @ Tavern",
+"matchmaker @ Town house"
+]
+},
+"workaholic": {
+"m": [
+"harbour master @ Harbour",
+"banker @ Town hall",
+"guild master @ Town hall"
+],
+"w": [
+"shipowner @ Harbour",
+"lawyer @ Town hall",
+"royal adviser @ Castle"
+]
+},
+"earnest rookie": {
+"m": [
+"guild master @ Town hall",
+"envoy @ Castle",
+"auctioneer @ Market"
+],
+"w": [
+"lawyer @ Town hall",
+"harbour master @ Harbour",
+"auctioneer @ Market"
+]
+},
+"rookie": {
+"m": [
+"envoy @ Castle",
+"innkeeper @ Tavern",
+"caravan trader @ Caravan"
+],
+"w": [
+"harbour master @ Harbour",
+"innkeeper @ Tavern",
+"lawyer @ Town hall"
+]
+},
+"idealist": {
+"m": [
+"envoy @ Castle",
+"lawyer @ Town hall",
+"royal adviser @ Castle"
+],
+"w": [
+"envoy @ Castle",
+"guild master @ Town hall",
+"mine owner @ Mining town"
+]
+},
+"hero worshipper": {
+"m": [
+"innkeeper @ Tavern",
+"antique dealer @ Shop",
+"auctioneer @ Market"
+],
+"w": [
+"innkeeper @ Tavern",
+"envoy @ Castle",
+"antique dealer @ Shop"
+]
+},
+"loyal retainer": {
+"m": [
+"royal adviser @ Castle",
+"envoy @ Castle",
+"harbour master @ Harbour"
+],
+"w": [
+"royal adviser @ Castle",
+"envoy @ Castle",
+"lawyer @ Town hall"
+]
+},
+"blind loyalist": {
+"m": [
+"tax collector @ Town hall",
+"envoy @ Castle",
+"harbour master @ Harbour"
+],
+"w": [
+"tax collector @ Town hall",
+"envoy @ Castle",
+"harbour master @ Harbour"
+]
+},
+"by-the-book": {
+"m": [
+"tax collector @ Town hall",
+"lawyer @ Town hall",
+"harbour master @ Harbour"
+],
+"w": [
+"lawyer @ Town hall",
+"tax collector @ Town hall",
+"banker @ Town hall"
+]
+},
+"doormat": {
+"m": [
+"innkeeper @ Tavern",
+"dressmaker to the rich @ Town house",
+"envoy @ Castle"
+],
+"w": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"dressmaker to the rich @ Shop"
+]
+},
+"klutz": {
+"m": [
+"innkeeper @ Tavern",
+"caravan trader @ Caravan",
+"matchmaker @ Town house"
+],
+"w": [
+"innkeeper @ Tavern",
+"auctioneer @ Market",
+"envoy @ Castle"
+]
+},
+"nerd": {
+"m": [
+"antique dealer @ Shop",
+"lawyer @ Town hall",
+"banker @ Town hall"
+],
+"w": [
+"antique dealer @ Shop",
+"auctioneer @ Market",
+"royal adviser @ Castle"
+]
+},
+"brainwashed": {
+"m": [
+"caravan trader @ Caravan",
+"innkeeper @ Tavern",
+"retiree @ Fishing village"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"innkeeper @ Tavern",
+"retiree @ Garden cottage"
+]
+},
+"reformed villain": {
+"m": [
+"tax collector @ Town hall",
+"lawyer @ Town hall",
+"innkeeper @ Tavern"
+],
+"w": [
+"banker @ Town hall",
+"tax collector @ Town hall",
+"lawyer @ Town hall"
+]
+},
+"dandere": {
+"m": [
+"antique dealer @ Shop",
+"dressmaker to the rich @ Town house",
+"caravan trader @ Caravan"
+],
+"w": [
+"dressmaker to the rich @ Town house",
+"antique dealer @ Shop",
+"royal adviser @ Castle"
+]
+},
+"shrinking violet": {
+"m": [
+"antique dealer @ Shop",
+"dressmaker to the rich @ Town house",
+"banker @ Town hall"
+],
+"w": [
+"dressmaker to the rich @ Town house",
+"antique dealer @ Shop",
+"royal adviser @ Castle"
+]
+},
+"hajidere": {
+"m": [
+"innkeeper @ Tavern",
+"dressmaker to the rich @ Shop",
+"caravan trader @ Caravan"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"antique dealer @ Shop",
+"matchmaker @ Town house"
+]
+},
+"recluse": {
+"m": [
+"antique dealer @ Shop",
+"banker @ Town hall",
+"shipowner @ Harbour"
+],
+"w": [
+"antique dealer @ Shop",
+"dressmaker to the rich @ Town house",
+"retiree @ Garden cottage"
+]
+},
+"coward": {
+"m": [
+"banker @ Town hall",
+"antique dealer @ Shop",
+"lawyer @ Town hall"
+],
+"w": [
+"innkeeper @ Tavern",
+"banker @ Town hall",
+"antique dealer @ Shop"
+]
+},
+"nervous wreck": {
+"m": [
+"lawyer @ Town hall",
+"harbour master @ Harbour",
+"banker @ Town hall"
+],
+"w": [
+"lawyer @ Town hall",
+"harbour master @ Harbour",
+"antique dealer @ Shop"
+]
+},
+"paranoid": {
+"m": [
+"banker @ Town hall",
+"tax collector @ Town hall",
+"lawyer @ Town hall"
+],
+"w": [
+"royal adviser @ Castle",
+"banker @ Town hall",
+"tax collector @ Town hall"
+]
+},
+"superstitious": {
+"m": [
+"antique dealer @ Shop",
+"matchmaker @ Town house",
+"shipowner @ Harbour"
+],
+"w": [
+"matchmaker @ Town house",
+"antique dealer @ Shop",
+"caravan trader @ Caravan"
+]
+},
+"reluctant hero": {
+"m": [
+"retiree @ Fishing village",
+"royal adviser @ Castle",
+"guild master @ Town hall"
+],
+"w": [
+"retiree @ Garden cottage",
+"envoy @ Castle",
+"guild master @ Town hall"
+]
+},
+"genki": {
+"m": [
+"auctioneer @ Market",
+"caravan trader @ Caravan",
+"envoy @ Castle"
+],
+"w": [
+"auctioneer @ Market",
+"innkeeper @ Tavern",
+"caravan trader @ Caravan"
+]
+},
+"hot-blooded": {
+"m": [
+"auctioneer @ Market",
+"guild master @ Town hall",
+"lawyer @ Town hall"
+],
+"w": [
+"lawyer @ Town hall",
+"mine owner @ Mining town",
+"guild master @ Town hall"
+]
+},
+"boisterous bruiser": {
+"m": [
+"innkeeper @ Tavern",
+"auctioneer @ Market",
+"mine owner @ Mining town"
+],
+"w": [
+"innkeeper @ Tavern",
+"shipowner @ Harbour",
+"mine owner @ Mining town"
+]
+},
+"himbo": {
+"m": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"mine owner @ Mining town"
+]
+},
+"bimbo": {
+"w": [
+"dressmaker to the rich @ Shop",
+"matchmaker @ Town house",
+"rich idler @ Manor"
+]
+},
+"airhead": {
+"m": [
+"innkeeper @ Tavern",
+"antique dealer @ Shop",
+"retiree @ Fishing village"
+],
+"w": [
+"antique dealer @ Shop",
+"matchmaker @ Town house",
+"retiree @ Garden cottage"
+]
+},
+"gyaru": {
+"w": [
+"dressmaker to the rich @ Shop",
+"matchmaker @ Town house",
+"auctioneer @ Market"
+]
+},
+"tomboy": {
+"w": [
+"shipowner @ Harbour",
+"caravan trader @ Caravan",
+"auctioneer @ Market"
+]
+},
+"dumb muscle": {
+"m": [
+"mine owner @ Mining town",
+"innkeeper @ Tavern",
+"tax collector @ Town hall"
+],
+"w": [
+"mine owner @ Mining town",
+"harbour master @ Harbour",
+"auctioneer @ Market"
+]
+},
+"wild barbarian": {
+"m": [
+"caravan trader @ Caravan",
+"envoy @ Castle",
+"auctioneer @ Market"
+],
+"w": [
+"caravan trader @ Caravan",
+"shipowner @ Harbour",
+"auctioneer @ Market"
+]
+},
+"joker": {
+"m": [
+"auctioneer @ Market",
+"innkeeper @ Tavern",
+"envoy @ Castle"
+],
+"w": [
+"auctioneer @ Market",
+"innkeeper @ Tavern",
+"matchmaker @ Town house"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"royal adviser @ Castle",
+"antique dealer @ Shop",
+"caravan trader @ Caravan"
+],
+"w": [
+"royal adviser @ Castle",
+"matchmaker @ Town house",
+"antique dealer @ Shop"
+]
+},
+"free spirit": {
+"m": [
+"caravan trader @ Caravan",
+"shipowner @ Harbour",
+"retiree @ Fishing village"
+],
+"w": [
+"caravan trader @ Caravan",
+"envoy @ Castle",
+"shipowner @ Harbour"
+]
+},
+"thrill-seeker": {
+"m": [
+"shipowner @ Harbour",
+"envoy @ Castle",
+"caravan trader @ Caravan"
+],
+"w": [
+"shipowner @ Harbour",
+"caravan trader @ Caravan",
+"mine owner @ Mining town"
+]
+},
+"showman": {
+"m": [
+"auctioneer @ Market",
+"innkeeper @ Tavern",
+"lawyer @ Town hall"
+],
+"w": [
+"auctioneer @ Market",
+"lawyer @ Town hall",
+"innkeeper @ Tavern"
+]
+},
+"chatterbox": {
+"m": [
+"innkeeper @ Tavern",
+"auctioneer @ Market",
+"caravan trader @ Caravan"
+],
+"w": [
+"matchmaker @ Town house",
+"innkeeper @ Tavern",
+"auctioneer @ Market"
+]
+},
+"tsundere": {
+"m": [
+"lawyer @ Town hall",
+"innkeeper @ Tavern",
+"antique dealer @ Shop"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"matchmaker @ Town house",
+"innkeeper @ Tavern"
+]
+},
+"ojou-sama": {
+"w": [
+"mine owner @ Manor",
+"royal adviser @ Castle",
+"innkeeper @ Tavern"
+]
+},
+"himedere": {
+"w": [
+"rich idler @ Manor",
+"mine owner @ Manor",
+"dressmaker to the rich @ Town house"
+]
+},
+"kamidere": {
+"m": [
+"mine owner @ Manor",
+"royal adviser @ Castle",
+"guild master @ Town hall"
+],
+"w": [
+"shipowner @ Harbour",
+"guild master @ Town hall",
+"banker @ Town hall"
+]
+},
+"narcissist": {
+"m": [
+"dressmaker to the rich @ Town house",
+"auctioneer @ Market",
+"envoy @ Castle"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"auctioneer @ Market",
+"rich idler @ Manor"
+]
+},
+"aloof prince": {
+"m": [
+"envoy @ Castle",
+"mine owner @ Manor",
+"antique dealer @ Shop"
+]
+},
+"proud warrior": {
+"m": [
+"envoy @ Castle",
+"guild master @ Town hall",
+"royal adviser @ Castle"
+],
+"w": [
+"envoy @ Castle",
+"harbour master @ Harbour",
+"guild master @ Town hall"
+]
+},
+"know-it-all": {
+"m": [
+"lawyer @ Town hall",
+"antique dealer @ Shop",
+"royal adviser @ Castle"
+],
+"w": [
+"lawyer @ Town hall",
+"antique dealer @ Shop",
+"tax collector @ Town hall"
+]
+},
+"genius": {
+"m": [
+"royal adviser @ Castle",
+"banker @ Town hall",
+"lawyer @ Town hall"
+],
+"w": [
+"royal adviser @ Castle",
+"shipowner @ Harbour",
+"lawyer @ Town hall"
+]
+},
+"smug": {
+"m": [
+"lawyer @ Town hall",
+"royal adviser @ Castle",
+"auctioneer @ Market"
+],
+"w": [
+"banker @ Town hall",
+"lawyer @ Town hall",
+"antique dealer @ Shop"
+]
+},
+"snob": {
+"m": [
+"antique dealer @ Shop",
+"dressmaker to the rich @ Town house",
+"matchmaker @ Town house"
+],
+"w": [
+"matchmaker @ Town house",
+"dressmaker to the rich @ Town house",
+"antique dealer @ Shop"
+]
+},
+"queen bee": {
+"w": [
+"matchmaker @ Town house",
+"dressmaker to the rich @ Town house",
+"guild master @ Town hall"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"shipowner @ Harbour",
+"mine owner @ Manor"
+],
+"w": [
+"rich idler @ Manor",
+"dressmaker to the rich @ Shop",
+"mine owner @ Manor"
+]
+},
+"rival": {
+"m": [
+"auctioneer @ Market",
+"shipowner @ Harbour",
+"lawyer @ Town hall"
+],
+"w": [
+"lawyer @ Town hall",
+"shipowner @ Harbour",
+"guild master @ Town hall"
+]
+},
+"born leader": {
+"m": [
+"guild master @ Town hall",
+"harbour master @ Harbour",
+"mine owner @ Mining town"
+],
+"w": [
+"guild master @ Town hall",
+"royal adviser @ Castle",
+"harbour master @ Harbour"
+]
+},
+"ambitious": {
+"m": [
+"banker @ Town hall",
+"guild master @ Town hall",
+"royal adviser @ Castle"
+],
+"w": [
+"shipowner @ Harbour",
+"guild master @ Town hall",
+"mine owner @ Manor"
+]
+},
+"aesthete": {
+"m": [
+"antique dealer @ Shop",
+"dressmaker to the rich @ Town house",
+"auctioneer @ Market"
+],
+"w": [
+"dressmaker to the rich @ Town house",
+"antique dealer @ Shop",
+"auctioneer @ Market"
+]
+},
+"perfectionist": {
+"m": [
+"dressmaker to the rich @ Shop",
+"lawyer @ Town hall",
+"antique dealer @ Shop"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"banker @ Town hall",
+"lawyer @ Town hall"
+]
+},
+"control freak": {
+"m": [
+"harbour master @ Harbour",
+"banker @ Town hall",
+"guild master @ Town hall"
+],
+"w": [
+"harbour master @ Harbour",
+"matchmaker @ Town house",
+"guild master @ Town hall"
+]
+},
+"disciplinarian": {
+"m": [
+"harbour master @ Harbour",
+"tax collector @ Town hall",
+"mine owner @ Mining town"
+],
+"w": [
+"harbour master @ Harbour",
+"guild master @ Town hall",
+"tax collector @ Town hall"
+]
+},
+"kuudere": {
+"m": [
+"lawyer @ Town hall",
+"banker @ Town hall",
+"antique dealer @ Shop"
+],
+"w": [
+"royal adviser @ Castle",
+"tax collector @ Town hall",
+"innkeeper @ Tavern"
+]
+},
+"ice queen/king": {
+"m": [
+"tax collector @ Town hall",
+"banker @ Town hall",
+"mine owner @ Manor"
+],
+"w": [
+"lawyer @ Town hall",
+"banker @ Town hall",
+"mine owner @ Manor"
+]
+},
+"lone wolf": {
+"m": [
+"caravan trader @ Caravan",
+"tax collector @ Town hall",
+"retiree @ Fishing village"
+],
+"w": [
+"caravan trader @ Caravan",
+"envoy @ Castle",
+"innkeeper @ Tavern"
+]
+},
+"mysterious": {
+"m": [
+"antique dealer @ Shop",
+"envoy @ Castle",
+"innkeeper @ Tavern"
+],
+"w": [
+"antique dealer @ Shop",
+"royal adviser @ Castle",
+"caravan trader @ Caravan"
+]
+},
+"cool guy/girl": {
+"m": [
+"envoy @ Castle",
+"shipowner @ Harbour",
+"innkeeper @ Tavern"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"shipowner @ Harbour",
+"innkeeper @ Tavern"
+]
+},
+"the stoic": {
+"m": [
+"harbour master @ Harbour",
+"royal adviser @ Castle",
+"mine owner @ Mining town"
+],
+"w": [
+"harbour master @ Harbour",
+"envoy @ Castle",
+"tax collector @ Town hall"
+]
+},
+"consummate professional": {
+"m": [
+"lawyer @ Town hall",
+"banker @ Town hall",
+"harbour master @ Harbour"
+],
+"w": [
+"lawyer @ Town hall",
+"banker @ Town hall",
+"envoy @ Castle"
+]
+},
+"zen master": {
+"m": [
+"royal adviser @ Castle",
+"retiree @ Garden cottage",
+"innkeeper @ Tavern"
+],
+"w": [
+"retiree @ Hot spring",
+"envoy @ Castle",
+"matchmaker @ Town house"
+]
+},
+"tough survivor": {
+"m": [
+"caravan trader @ Caravan",
+"mine owner @ Mining town",
+"innkeeper @ Tavern"
+],
+"w": [
+"caravan trader @ Caravan",
+"harbour master @ Harbour",
+"mine owner @ Mining town"
+]
+},
+"old hand": {
+"m": [
+"guild master @ Town hall",
+"harbour master @ Harbour",
+"retiree @ Village"
+],
+"w": [
+"guild master @ Town hall",
+"caravan trader @ Caravan",
+"royal adviser @ Castle"
+]
+},
+"haunted veteran": {
+"m": [
+"envoy @ Castle",
+"harbour master @ Harbour",
+"retiree @ Fishing village"
+],
+"w": [
+"envoy @ Castle",
+"royal adviser @ Castle",
+"retiree @ Garden cottage"
+]
+},
+"penitent": {
+"m": [
+"lawyer @ Town hall",
+"envoy @ Castle",
+"tax collector @ Town hall"
+],
+"w": [
+"tax collector @ Town hall",
+"envoy @ Castle",
+"innkeeper @ Tavern"
+]
+},
+"death seeker": {
+"m": [
+"envoy @ Castle",
+"mine owner @ Mining town",
+"caravan trader @ Caravan"
+],
+"w": [
+"envoy @ Castle",
+"innkeeper @ Tavern",
+"shipowner @ Harbour"
+]
+},
+"jaded": {
+"m": [
+"antique dealer @ Shop",
+"tax collector @ Town hall",
+"innkeeper @ Tavern"
+],
+"w": [
+"lawyer @ Town hall",
+"banker @ Town hall",
+"antique dealer @ Shop"
+]
+},
+"outsider": {
+"m": [
+"envoy @ Castle",
+"caravan trader @ Caravan",
+"antique dealer @ Shop"
+],
+"w": [
+"envoy @ Castle",
+"lawyer @ Town hall",
+"caravan trader @ Caravan"
+]
+},
+"empty one": {
+"m": [
+"tax collector @ Town hall",
+"banker @ Town hall",
+"lawyer @ Town hall"
+],
+"w": [
+"tax collector @ Town hall",
+"matchmaker @ Town house",
+"antique dealer @ Shop"
+]
+},
+"ancient one": {
+"m": [
+"antique dealer @ Shop",
+"royal adviser @ Castle",
+"banker @ Town hall"
+],
+"w": [
+"antique dealer @ Shop",
+"royal adviser @ Castle",
+"matchmaker @ Town house"
+]
+},
+"jerk": {
+"m": [
+"tax collector @ Town hall",
+"lawyer @ Town hall",
+"mine owner @ Manor"
+],
+"w": [
+"lawyer @ Town hall",
+"tax collector @ Town hall",
+"banker @ Town hall"
+]
+},
+"grump": {
+"m": [
+"innkeeper @ Tavern",
+"harbour master @ Harbour",
+"guild master @ Town hall"
+],
+"w": [
+"innkeeper @ Tavern",
+"harbour master @ Harbour",
+"matchmaker @ Town house"
+]
+},
+"hinedere": {
+"m": [
+"lawyer @ Town hall",
+"royal adviser @ Castle",
+"antique dealer @ Shop"
+],
+"w": [
+"lawyer @ Town hall",
+"banker @ Town hall",
+"dressmaker to the rich @ Town house"
+]
+},
+"blunt": {
+"m": [
+"royal adviser @ Castle",
+"matchmaker @ Town house",
+"tax collector @ Town hall"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"royal adviser @ Castle",
+"matchmaker @ Town house"
+]
+},
+"bad boy": {
+"m": [
+"shipowner @ Harbour",
+"innkeeper @ Tavern",
+"auctioneer @ Market"
+]
+},
+"bully": {
+"m": [
+"tax collector @ Town hall",
+"mine owner @ Mining town",
+"auctioneer @ Market"
+],
+"w": [
+"tax collector @ Town hall",
+"mine owner @ Mining town",
+"harbour master @ Harbour"
+]
+},
+"sourpuss": {
+"m": [
+"tax collector @ Town hall",
+"banker @ Town hall",
+"antique dealer @ Shop"
+],
+"w": [
+"tax collector @ Town hall",
+"lawyer @ Town hall",
+"dressmaker to the rich @ Shop"
+]
+},
+"cynic": {
+"m": [
+"lawyer @ Town hall",
+"banker @ Town hall",
+"innkeeper @ Tavern"
+],
+"w": [
+"lawyer @ Town hall",
+"royal adviser @ Castle",
+"tax collector @ Town hall"
+]
+},
+"deadpan snarker": {
+"m": [
+"innkeeper @ Tavern",
+"lawyer @ Town hall",
+"royal adviser @ Castle"
+],
+"w": [
+"innkeeper @ Tavern",
+"royal adviser @ Castle",
+"auctioneer @ Market"
+]
+},
+"curmudgeon": {
+"m": [
+"antique dealer @ Shop",
+"guild master @ Town hall",
+"retiree @ Village"
+],
+"w": [
+"antique dealer @ Shop",
+"matchmaker @ Town house",
+"retiree @ Town house"
+]
+},
+"shundere": {
+"m": [
+"innkeeper @ Tavern",
+"antique dealer @ Shop",
+"matchmaker @ Town house"
+],
+"w": [
+"innkeeper @ Tavern",
+"dressmaker to the rich @ Town house",
+"matchmaker @ Town house"
+]
+},
+"delinquent": {
+"m": [
+"guild master @ Town hall",
+"lawyer @ Town hall",
+"innkeeper @ Tavern"
+],
+"w": [
+"harbour master @ Harbour",
+"lawyer @ Town hall",
+"guild master @ Town hall"
+]
+},
+"smug tease": {
+"m": [
+"auctioneer @ Market",
+"lawyer @ Town hall",
+"matchmaker @ Town house"
+],
+"w": [
+"matchmaker @ Town house",
+"dressmaker to the rich @ Shop",
+"auctioneer @ Market"
+]
+},
+"tease": {
+"m": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"auctioneer @ Market"
+],
+"w": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"caravan trader @ Caravan"
+]
+},
+"hothead": {
+"m": [
+"auctioneer @ Market",
+"harbour master @ Harbour",
+"mine owner @ Mining town"
+],
+"w": [
+"harbour master @ Harbour",
+"shipowner @ Harbour",
+"auctioneer @ Market"
+]
+},
+"envious one": {
+"m": [
+"tax collector @ Town hall",
+"banker @ Town hall",
+"auctioneer @ Market"
+],
+"w": [
+"dressmaker to the rich @ Town house",
+"tax collector @ Town hall",
+"antique dealer @ Shop"
+]
+},
+"sadist": {
+"m": [
+"tax collector @ Town hall",
+"lawyer @ Town hall",
+"banker @ Town hall"
+],
+"w": [
+"tax collector @ Town hall",
+"lawyer @ Town hall",
+"auctioneer @ Market"
+]
+},
+"yandere": {
+"m": [
+"royal adviser @ Castle",
+"matchmaker @ Town house",
+"innkeeper @ Tavern"
+],
+"w": [
+"matchmaker @ Town house",
+"dressmaker to the rich @ Town house",
+"royal adviser @ Castle"
+]
+},
+"psycho": {
+"m": [
+"auctioneer @ Market",
+"tax collector @ Town hall",
+"mine owner @ Mining town"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"auctioneer @ Market",
+"tax collector @ Town hall"
+]
+},
+"blood knight": {
+"m": [
+"caravan trader @ Caravan",
+"auctioneer @ Market",
+"envoy @ Castle"
+],
+"w": [
+"shipowner @ Harbour",
+"caravan trader @ Caravan",
+"innkeeper @ Tavern"
+]
+},
+"masochist": {
+"m": [
+"tax collector @ Town hall",
+"envoy @ Castle",
+"mine owner @ Mining town"
+],
+"w": [
+"tax collector @ Town hall",
+"innkeeper @ Tavern",
+"mine owner @ Mining town"
+]
+},
+"affably evil": {
+"m": [
+"banker @ Town hall",
+"innkeeper @ Tavern",
+"mine owner @ Manor"
+],
+"w": [
+"guild master @ Town hall",
+"banker @ Town hall",
+"matchmaker @ Town house"
+]
+},
+"vengeful": {
+"m": [
+"harbour master @ Harbour",
+"lawyer @ Town hall",
+"tax collector @ Town hall"
+],
+"w": [
+"lawyer @ Town hall",
+"innkeeper @ Tavern",
+"harbour master @ Harbour"
+]
+},
+"berserker": {
+"m": [
+"retiree @ Hot spring",
+"mine owner @ Mining town",
+"harbour master @ Harbour"
+],
+"w": [
+"retiree @ Hot spring",
+"mine owner @ Mining town",
+"caravan trader @ Caravan"
+]
+},
+"loose cannon": {
+"m": [
+"shipowner @ Harbour",
+"auctioneer @ Market",
+"caravan trader @ Caravan"
+],
+"w": [
+"shipowner @ Harbour",
+"mine owner @ Mining town",
+"auctioneer @ Market"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"royal adviser @ Castle",
+"banker @ Town hall",
+"mine owner @ Mining town"
+],
+"w": [
+"royal adviser @ Castle",
+"guild master @ Town hall",
+"mine owner @ Manor"
+]
+},
+"knight templar": {
+"m": [
+"lawyer @ Town hall",
+"tax collector @ Town hall",
+"royal adviser @ Castle"
+],
+"w": [
+"lawyer @ Town hall",
+"tax collector @ Town hall",
+"harbour master @ Harbour"
+]
+},
+"mad scientist": {
+"m": [
+"mine owner @ Mining town",
+"royal adviser @ Castle",
+"shipowner @ Harbour"
+],
+"w": [
+"mine owner @ Mining town",
+"royal adviser @ Castle",
+"antique dealer @ Shop"
+]
+},
+"obsessive": {
+"m": [
+"antique dealer @ Shop",
+"dressmaker to the rich @ Shop",
+"auctioneer @ Market"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"antique dealer @ Shop",
+"banker @ Town hall"
+]
+},
+"trickster": {
+"m": [
+"auctioneer @ Market",
+"innkeeper @ Tavern",
+"envoy @ Castle"
+],
+"w": [
+"matchmaker @ Town house",
+"caravan trader @ Caravan",
+"auctioneer @ Market"
+]
+},
+"schemer": {
+"m": [
+"royal adviser @ Castle",
+"banker @ Town hall",
+"guild master @ Town hall"
+],
+"w": [
+"royal adviser @ Castle",
+"matchmaker @ Town house",
+"envoy @ Castle"
+]
+},
+"manipulator": {
+"m": [
+"royal adviser @ Castle",
+"lawyer @ Town hall",
+"matchmaker @ Town house"
+],
+"w": [
+"royal adviser @ Castle",
+"banker @ Town hall",
+"guild master @ Town hall"
+]
+},
+"rogue": {
+"m": [
+"antique dealer @ Shop",
+"shipowner @ Harbour",
+"innkeeper @ Tavern"
+],
+"w": [
+"antique dealer @ Shop",
+"banker @ Town hall",
+"shipowner @ Harbour"
+]
+},
+"flatterer": {
+"m": [
+"dressmaker to the rich @ Town house",
+"envoy @ Castle",
+"auctioneer @ Market"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"envoy @ Castle",
+"matchmaker @ Town house"
+]
+},
+"two-faced": {
+"m": [
+"envoy @ Castle",
+"innkeeper @ Tavern",
+"auctioneer @ Market"
+],
+"w": [
+"dressmaker to the rich @ Town house",
+"matchmaker @ Town house",
+"envoy @ Castle"
+]
+},
+"smooth talker": {
+"m": [
+"envoy @ Castle",
+"auctioneer @ Market",
+"shipowner @ Harbour"
+],
+"w": [
+"lawyer @ Town hall",
+"envoy @ Castle",
+"auctioneer @ Market"
+]
+},
+"opportunist": {
+"m": [
+"shipowner @ Harbour",
+"banker @ Town hall",
+"royal adviser @ Castle"
+],
+"w": [
+"auctioneer @ Market",
+"guild master @ Town hall",
+"shipowner @ Harbour"
+]
+},
+"heartless sellsword": {
+"m": [
+"tax collector @ Town hall",
+"banker @ Town hall",
+"shipowner @ Harbour"
+],
+"w": [
+"tax collector @ Town hall",
+"lawyer @ Town hall",
+"mine owner @ Manor"
+]
+},
+"mercenary professional": {
+"m": [
+"guild master @ Town hall",
+"shipowner @ Harbour",
+"lawyer @ Town hall"
+],
+"w": [
+"guild master @ Town hall",
+"caravan trader @ Caravan",
+"shipowner @ Harbour"
+]
+},
+"miser": {
+"m": [
+"banker @ Town hall",
+"tax collector @ Town hall",
+"mine owner @ Mining town"
+],
+"w": [
+"banker @ Town hall",
+"tax collector @ Town hall",
+"antique dealer @ Shop"
+]
+},
+"kanedere": {
+"m": [
+"banker @ Town hall",
+"matchmaker @ Town house",
+"mine owner @ Manor"
+],
+"w": [
+"auctioneer @ Market",
+"matchmaker @ Town house",
+"banker @ Town hall"
+]
+},
+"freeloader": {
+"m": [
+"rich idler @ Manor",
+"envoy @ Castle",
+"innkeeper @ Tavern"
+],
+"w": [
+"rich idler @ Manor",
+"envoy @ Castle",
+"matchmaker @ Town house"
+]
+},
+"gambler": {
+"m": [
+"shipowner @ Harbour",
+"auctioneer @ Market",
+"mine owner @ Mining town"
+],
+"w": [
+"shipowner @ Harbour",
+"innkeeper @ Tavern",
+"mine owner @ Mining town"
+]
+},
+"spendthrift": {
+"m": [
+"rich idler @ Manor",
+"auctioneer @ Market",
+"dressmaker to the rich @ Shop"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"rich idler @ Manor",
+"antique dealer @ Shop"
+]
+},
+"glutton": {
+"m": [
+"innkeeper @ Tavern",
+"envoy @ Castle",
+"rich idler @ Manor"
+],
+"w": [
+"innkeeper @ Tavern",
+"guild master @ Town hall",
+"matchmaker @ Town house"
+]
+},
+"foodie": {
+"m": [
+"innkeeper @ Tavern",
+"caravan trader @ Caravan",
+"shipowner @ Harbour"
+],
+"w": [
+"innkeeper @ Tavern",
+"caravan trader @ Caravan",
+"envoy @ Castle"
+]
+},
+"slacker": {
+"m": [
+"rich idler @ Manor",
+"retiree @ Fishing village",
+"mine owner @ Manor"
+],
+"w": [
+"rich idler @ Manor",
+"retiree @ Hot spring",
+"antique dealer @ Shop"
+]
+},
+"laid-back": {
+"m": [
+"innkeeper @ Tavern",
+"retiree @ Fishing village",
+"caravan trader @ Caravan"
+],
+"w": [
+"caravan trader @ Caravan",
+"antique dealer @ Shop",
+"retiree @ Ranch"
+]
+},
+"nemuidere": {
+"m": [
+"antique dealer @ Shop",
+"retiree @ Hot spring",
+"rich idler @ Manor"
+],
+"w": [
+"retiree @ Fishing village",
+"antique dealer @ Shop",
+"rich idler @ Manor"
+]
+},
+"drunkard": {
+"m": [
+"innkeeper @ Tavern",
+"envoy @ Castle",
+"auctioneer @ Market"
+],
+"w": [
+"innkeeper @ Tavern",
+"shipowner @ Harbour",
+"matchmaker @ Town house"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"tax collector @ Town hall",
+"lawyer @ Town hall",
+"banker @ Town hall"
+],
+"w": [
+"lawyer @ Town hall",
+"innkeeper @ Tavern",
+"banker @ Town hall"
+]
+},
+"zealot": {
+"m": [
+"royal adviser @ Castle",
+"tax collector @ Town hall",
+"envoy @ Castle"
+],
+"w": [
+"matchmaker @ Town house",
+"royal adviser @ Castle",
+"tax collector @ Town hall"
+]
+},
+"crusader": {
+"m": [
+"envoy @ Castle",
+"guild master @ Town hall",
+"shipowner @ Harbour"
+],
+"w": [
+"envoy @ Castle",
+"royal adviser @ Castle",
+"guild master @ Town hall"
+]
+},
+"knight in shining armor": {
+"m": [
+"envoy @ Castle",
+"lawyer @ Town hall",
+"royal adviser @ Castle"
+],
+"w": [
+"lawyer @ Town hall",
+"envoy @ Castle",
+"matchmaker @ Town house"
+]
+},
+"honor-bound": {
+"m": [
+"banker @ Town hall",
+"lawyer @ Town hall",
+"envoy @ Castle"
+],
+"w": [
+"banker @ Town hall",
+"lawyer @ Town hall",
+"guild master @ Town hall"
+]
+},
+"braggart": {
+"m": [
+"innkeeper @ Tavern",
+"auctioneer @ Market",
+"antique dealer @ Shop"
+],
+"w": [
+"auctioneer @ Market",
+"innkeeper @ Tavern",
+"shipowner @ Harbour"
+]
+},
+"paper tiger": {
+"m": [
+"harbour master @ Harbour",
+"auctioneer @ Market",
+"innkeeper @ Tavern"
+],
+"w": [
+"harbour master @ Harbour",
+"auctioneer @ Market",
+"lawyer @ Town hall"
+]
+},
+"chuunibyou": {
+"m": [
+"antique dealer @ Shop",
+"envoy @ Castle",
+"innkeeper @ Tavern"
+],
+"w": [
+"antique dealer @ Shop",
+"dressmaker to the rich @ Shop",
+"caravan trader @ Caravan"
+]
+},
+"chuunibyou hero": {
+"m": [
+"envoy @ Castle",
+"guild master @ Town hall",
+"auctioneer @ Market"
+],
+"w": [
+"lawyer @ Town hall",
+"envoy @ Castle",
+"innkeeper @ Tavern"
+]
+},
+"chuunibyou villain": {
+"m": [
+"tax collector @ Town hall",
+"royal adviser @ Castle",
+"mine owner @ Manor"
+],
+"w": [
+"mine owner @ Mining town",
+"banker @ Town hall",
+"royal adviser @ Castle"
+]
+},
+"mood swinger": {
+"m": [
+"auctioneer @ Market",
+"matchmaker @ Town house",
+"innkeeper @ Tavern"
+],
+"w": [
+"auctioneer @ Market",
+"dressmaker to the rich @ Shop",
+"matchmaker @ Town house"
+]
+},
+"stepford smiler": {
+"m": [
+"innkeeper @ Tavern",
+"auctioneer @ Market",
+"envoy @ Castle"
+],
+"w": [
+"matchmaker @ Town house",
+"dressmaker to the rich @ Town house",
+"envoy @ Castle"
+]
+},
+"crybaby": {
+"m": [
+"innkeeper @ Tavern",
+"dressmaker to the rich @ Shop",
+"matchmaker @ Town house"
+],
+"w": [
+"innkeeper @ Tavern",
+"dressmaker to the rich @ Town house",
+"banker @ Town hall"
+]
+},
+"bard": {
+"m": [
+"innkeeper @ Tavern",
+"auctioneer @ Market",
+"envoy @ Castle"
+],
+"w": [
+"matchmaker @ Town house",
+"caravan trader @ Caravan",
+"innkeeper @ Tavern"
+]
+},
+"lecher": {
+"m": [
+"dressmaker to the rich @ Shop",
+"retiree @ Hot spring",
+"innkeeper @ Tavern"
+],
+"w": [
+"dressmaker to the rich @ Shop",
+"retiree @ Hot spring",
+"harbour master @ Harbour"
+]
+},
+"lusty": {
+"m": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"shipowner @ Harbour"
+],
+"w": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"caravan trader @ Caravan"
+]
+},
+"casanova": {
+"m": [
+"envoy @ Castle",
+"caravan trader @ Caravan",
+"dressmaker to the rich @ Town house"
+],
+"w": [
+"shipowner @ Harbour",
+"envoy @ Castle",
+"caravan trader @ Caravan"
+]
+},
+"femme fatale": {
+"w": [
+"envoy @ Castle",
+"antique dealer @ Shop",
+"royal adviser @ Castle"
+]
+},
+"yottadere": {
+"m": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"envoy @ Castle"
+],
+"w": [
+"innkeeper @ Tavern",
+"matchmaker @ Town house",
+"dressmaker to the rich @ Town house"
+]
+},
+"kekkondere": {
+"m": [
+"matchmaker @ Town house",
+"dressmaker to the rich @ Town house",
+"innkeeper @ Tavern"
+],
+"w": [
+"matchmaker @ Town house",
+"dressmaker to the rich @ Town house",
+"innkeeper @ Tavern"
+]
+},
+"shameless flirt": {
+"m": [
+"innkeeper @ Tavern",
+"auctioneer @ Market",
+"dressmaker to the rich @ Shop"
+],
+"w": [
+"auctioneer @ Market",
+"innkeeper @ Tavern",
+"matchmaker @ Town house"
+]
+},
+"secret pervert": {
+"m": [
+"antique dealer @ Shop",
+"lawyer @ Town hall",
+"dressmaker to the rich @ Town house"
+],
+"w": [
+"matchmaker @ Town house",
+"lawyer @ Town hall",
+"banker @ Town hall"
+]
+}
+}

@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"builder @ Village",
+"stonemason @ Graveyard",
+"mine foreman @ Mining town"
+],
+"w": [
+"builder @ Village",
+"sculptor @ Art studio",
+"gem hunter @ Cave home"
+]
+},
+"innocent": {
+"m": [
+"gold digger @ Open road",
+"builder @ Village",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"gem hunter @ Mining town",
+"archaeologist @ Old ruins",
+"gold digger @ Mining town"
+]
+},
+"gentle giant": {
+"m": [
+"quarry worker @ Mining town",
+"builder @ Village",
+"sculptor @ Art studio"
+],
+"w": [
+"builder @ Village",
+"stonemason @ Graveyard",
+"quarry worker @ Mining town"
+]
+},
+"team mom/dad": {
+"m": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"stonemason @ Workshop"
+],
+"w": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"archaeologist @ Old ruins"
+]
+},
+"onee-san": {
+"w": [
+"mine foreman @ Mining town",
+"sculptor @ Art studio",
+"retiree @ Hot spring"
+]
+},
+"big brother": {
+"m": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"quarry worker @ Mining town"
+]
+},
+"daddy": {
+"m": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"stonemason @ Workshop"
+]
+},
+"nice guy/girl": {
+"m": [
+"builder @ Village",
+"miner @ Mining town",
+"stonemason @ Workshop"
+],
+"w": [
+"builder @ Village",
+"quarry worker @ Mining town",
+"stonemason @ Workshop"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"stonemason @ Graveyard",
+"sculptor @ Art studio",
+"builder @ Village"
+]
+},
+"gentleman": {
+"m": [
+"archaeologist @ Library",
+"mine foreman @ Mining town",
+"stonemason @ Graveyard"
+]
+},
+"saint": {
+"m": [
+"stonemason @ Graveyard",
+"builder @ Village",
+"miner @ Mining town"
+],
+"w": [
+"stonemason @ Graveyard",
+"builder @ Village",
+"sculptor @ Art studio"
+]
+},
+"silent protector": {
+"m": [
+"mine foreman @ Mining town",
+"stonemason @ Graveyard",
+"miner @ Mining town"
+],
+"w": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"miner @ Mining town"
+]
+},
+"the reliable one": {
+"m": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"miner @ Mining town"
+],
+"w": [
+"mine foreman @ Mining town",
+"stonemason @ Workshop",
+"quarry worker @ Mining town"
+]
+},
+"scary softie": {
+"m": [
+"quarry worker @ Mining town",
+"sculptor @ Art studio",
+"stonemason @ Graveyard"
+],
+"w": [
+"mine foreman @ Mining town",
+"sculptor @ Art studio",
+"gem hunter @ Cave home"
+]
+},
+"deredere": {
+"m": [
+"builder @ Village",
+"miner @ Mining town",
+"sculptor @ Art studio"
+],
+"w": [
+"builder @ Village",
+"sculptor @ Art studio",
+"mine foreman @ Mining town"
+]
+},
+"inudere": {
+"m": [
+"miner @ Mining town",
+"builder @ Village",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"archaeologist @ Old ruins",
+"quarry worker @ Mining town",
+"gem hunter @ Mining town"
+]
+},
+"country soul": {
+"m": [
+"retiree @ Ranch",
+"builder @ Village",
+"quarry worker @ Mining town"
+],
+"w": [
+"builder @ Village",
+"retiree @ Ranch",
+"gold digger @ Mining town"
+]
+},
+"beast friend": {
+"m": [
+"gem hunter @ Cave home",
+"gold digger @ Open road",
+"sculptor @ Art studio"
+],
+"w": [
+"retiree @ Ranch",
+"gem hunter @ Cave home",
+"miner @ Mining town"
+]
+},
+"workaholic": {
+"m": [
+"miner @ Mining town",
+"mine foreman @ Mining town",
+"retiree @ Garden cottage"
+],
+"w": [
+"builder @ Village",
+"quarry worker @ Mining town",
+"stonemason @ Workshop"
+]
+},
+"earnest rookie": {
+"m": [
+"miner @ Mining town",
+"quarry worker @ Mining town",
+"stonemason @ Workshop"
+],
+"w": [
+"builder @ Village",
+"miner @ Mining town",
+"sculptor @ Art studio"
+]
+},
+"rookie": {
+"m": [
+"builder @ Village",
+"miner @ Mining town",
+"archaeologist @ Old ruins"
+],
+"w": [
+"quarry worker @ Mining town",
+"stonemason @ Workshop",
+"archaeologist @ Library"
+]
+},
+"idealist": {
+"m": [
+"builder @ Village",
+"mine foreman @ Mining town",
+"archaeologist @ Library"
+],
+"w": [
+"builder @ Village",
+"archaeologist @ Library",
+"sculptor @ Art studio"
+]
+},
+"hero worshipper": {
+"m": [
+"sculptor @ Art studio",
+"treasure hunter @ Old ruins",
+"archaeologist @ Old ruins"
+],
+"w": [
+"sculptor @ Art studio",
+"treasure hunter @ Open road",
+"stonemason @ Graveyard"
+]
+},
+"loyal retainer": {
+"m": [
+"stonemason @ Graveyard",
+"mine foreman @ Mining town",
+"builder @ Village"
+],
+"w": [
+"stonemason @ Graveyard",
+"mine foreman @ Mining town",
+"archaeologist @ Library"
+]
+},
+"blind loyalist": {
+"m": [
+"miner @ Mining town",
+"quarry worker @ Mining town",
+"builder @ Village"
+],
+"w": [
+"quarry worker @ Mining town",
+"miner @ Mining town",
+"stonemason @ Workshop"
+]
+},
+"by-the-book": {
+"m": [
+"mine foreman @ Mining town",
+"archaeologist @ Library",
+"builder @ Village"
+],
+"w": [
+"mine foreman @ Mining town",
+"stonemason @ Workshop",
+"archaeologist @ Library"
+]
+},
+"doormat": {
+"m": [
+"miner @ Mining town",
+"quarry worker @ Mining town",
+"stonemason @ Graveyard"
+],
+"w": [
+"builder @ Village",
+"miner @ Mining town",
+"gem hunter @ Cave home"
+]
+},
+"klutz": {
+"m": [
+"treasure hunter @ Old ruins",
+"quarry worker @ Mining town",
+"gold digger @ Open road"
+],
+"w": [
+"gold digger @ Mining town",
+"treasure hunter @ Old ruins",
+"sculptor @ Art studio"
+]
+},
+"nerd": {
+"m": [
+"archaeologist @ Library",
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"archaeologist @ Old ruins",
+"gem hunter @ Cave home",
+"stonemason @ Workshop"
+]
+},
+"brainwashed": {
+"m": [
+"quarry worker @ Mining town",
+"retiree @ Garden cottage",
+"stonemason @ Graveyard"
+],
+"w": [
+"miner @ Mining town",
+"sculptor @ Art studio",
+"retiree @ Fishing village"
+]
+},
+"reformed villain": {
+"m": [
+"builder @ Village",
+"mine foreman @ Mining town",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"builder @ Village",
+"archaeologist @ Old ruins",
+"stonemason @ Graveyard"
+]
+},
+"dandere": {
+"m": [
+"gem hunter @ Cave home",
+"stonemason @ Workshop",
+"archaeologist @ Library"
+],
+"w": [
+"sculptor @ Art studio",
+"archaeologist @ Library",
+"gem hunter @ Cave home"
+]
+},
+"shrinking violet": {
+"m": [
+"stonemason @ Graveyard",
+"miner @ Mining town",
+"gem hunter @ Cave home"
+],
+"w": [
+"archaeologist @ Library",
+"gem hunter @ Cave home",
+"stonemason @ Graveyard"
+]
+},
+"hajidere": {
+"m": [
+"miner @ Mining town",
+"sculptor @ Art studio",
+"builder @ Village"
+],
+"w": [
+"stonemason @ Workshop",
+"gem hunter @ Mining town",
+"sculptor @ Art studio"
+]
+},
+"recluse": {
+"m": [
+"gem hunter @ Cave home",
+"archaeologist @ Library",
+"stonemason @ Graveyard"
+],
+"w": [
+"gem hunter @ Cave home",
+"sculptor @ Art studio",
+"miner @ Mining town"
+]
+},
+"coward": {
+"m": [
+"archaeologist @ Library",
+"stonemason @ Workshop",
+"retiree @ Town house"
+],
+"w": [
+"builder @ Village",
+"archaeologist @ Library",
+"retiree @ Village"
+]
+},
+"nervous wreck": {
+"m": [
+"mine foreman @ Mining town",
+"archaeologist @ Library",
+"stonemason @ Workshop"
+],
+"w": [
+"builder @ Village",
+"mine foreman @ Mining town",
+"stonemason @ Workshop"
+]
+},
+"paranoid": {
+"m": [
+"gem hunter @ Cave home",
+"gold digger @ Open road",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"gem hunter @ Cave home",
+"archaeologist @ Library",
+"gold digger @ Mining town"
+]
+},
+"superstitious": {
+"m": [
+"miner @ Mining town",
+"stonemason @ Graveyard",
+"gold digger @ Mining town"
+],
+"w": [
+"gem hunter @ Mining town",
+"stonemason @ Graveyard",
+"gold digger @ Mining town"
+]
+},
+"reluctant hero": {
+"m": [
+"retiree @ Garden cottage",
+"mine foreman @ Mining town",
+"builder @ Village"
+],
+"w": [
+"retiree @ Garden cottage",
+"stonemason @ Workshop",
+"mine foreman @ Mining town"
+]
+},
+"genki": {
+"m": [
+"miner @ Mining town",
+"treasure hunter @ Open road",
+"builder @ Village"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"quarry worker @ Mining town",
+"gold digger @ Open road"
+]
+},
+"hot-blooded": {
+"m": [
+"miner @ Mining town",
+"quarry worker @ Mining town",
+"sculptor @ Art studio"
+],
+"w": [
+"mine foreman @ Mining town",
+"miner @ Mining town",
+"gold digger @ Mining town"
+]
+},
+"boisterous bruiser": {
+"m": [
+"quarry worker @ Mining town",
+"miner @ Mining town",
+"mine foreman @ Mining town"
+],
+"w": [
+"quarry worker @ Mining town",
+"gold digger @ Mining town",
+"builder @ Village"
+]
+},
+"himbo": {
+"m": [
+"quarry worker @ Mining town",
+"builder @ Village",
+"miner @ Mining town"
+]
+},
+"bimbo": {
+"w": [
+"gem hunter @ Mining town",
+"gold digger @ Mining town",
+"rich idler @ Manor"
+]
+},
+"airhead": {
+"m": [
+"sculptor @ Art studio",
+"gold digger @ Open road",
+"retiree @ Fishing village"
+],
+"w": [
+"gem hunter @ Cave home",
+"sculptor @ Art studio",
+"treasure hunter @ Open road"
+]
+},
+"gyaru": {
+"w": [
+"gem hunter @ Mining town",
+"sculptor @ Art studio",
+"gold digger @ Mining town"
+]
+},
+"tomboy": {
+"w": [
+"quarry worker @ Mining town",
+"miner @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"dumb muscle": {
+"m": [
+"quarry worker @ Mining town",
+"miner @ Mining town",
+"builder @ Village"
+],
+"w": [
+"quarry worker @ Mining town",
+"miner @ Mining town",
+"gold digger @ Mining town"
+]
+},
+"wild barbarian": {
+"m": [
+"gem hunter @ Cave home",
+"quarry worker @ Mining town",
+"treasure hunter @ Open road"
+],
+"w": [
+"gold digger @ Open road",
+"gem hunter @ Cave home",
+"quarry worker @ Mining town"
+]
+},
+"joker": {
+"m": [
+"miner @ Mining town",
+"stonemason @ Graveyard",
+"builder @ Village"
+],
+"w": [
+"quarry worker @ Mining town",
+"stonemason @ Graveyard",
+"gold digger @ Mining town"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"sculptor @ Art studio",
+"treasure hunter @ Old ruins",
+"gem hunter @ Cave home"
+],
+"w": [
+"archaeologist @ Old ruins",
+"stonemason @ Workshop",
+"sculptor @ Art studio"
+]
+},
+"free spirit": {
+"m": [
+"gold digger @ Open road",
+"treasure hunter @ Open road",
+"retiree @ Fishing village"
+],
+"w": [
+"treasure hunter @ Open road",
+"gold digger @ Open road",
+"sculptor @ Art studio"
+]
+},
+"thrill-seeker": {
+"m": [
+"treasure hunter @ Old ruins",
+"gem hunter @ Cave home",
+"miner @ Mining town"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"gem hunter @ Mining town",
+"builder @ Village"
+]
+},
+"showman": {
+"m": [
+"treasure hunter @ Open road",
+"sculptor @ Art studio",
+"archaeologist @ Old ruins"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"sculptor @ Art studio",
+"mine foreman @ Mining town"
+]
+},
+"chatterbox": {
+"m": [
+"miner @ Mining town",
+"builder @ Village",
+"archaeologist @ Old ruins"
+],
+"w": [
+"quarry worker @ Mining town",
+"builder @ Village",
+"stonemason @ Workshop"
+]
+},
+"tsundere": {
+"m": [
+"stonemason @ Workshop",
+"mine foreman @ Mining town",
+"gem hunter @ Mining town"
+],
+"w": [
+"builder @ Village",
+"sculptor @ Art studio",
+"gem hunter @ Mining town"
+]
+},
+"ojou-sama": {
+"w": [
+"mine foreman @ Mining town",
+"rich idler @ Manor",
+"archaeologist @ Old ruins"
+]
+},
+"himedere": {
+"w": [
+"rich idler @ Manor",
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"kamidere": {
+"m": [
+"sculptor @ Art studio",
+"mine foreman @ Mining town",
+"rich idler @ Manor"
+],
+"w": [
+"sculptor @ Art studio",
+"mine foreman @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"narcissist": {
+"m": [
+"sculptor @ Art studio",
+"gem hunter @ Mining town",
+"rich idler @ Manor"
+],
+"w": [
+"sculptor @ Art studio",
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"aloof prince": {
+"m": [
+"archaeologist @ Library",
+"sculptor @ Art studio",
+"gem hunter @ Cave home"
+]
+},
+"proud warrior": {
+"m": [
+"stonemason @ Graveyard",
+"quarry worker @ Mining town",
+"miner @ Mining town"
+],
+"w": [
+"stonemason @ Graveyard",
+"sculptor @ Art studio",
+"mine foreman @ Mining town"
+]
+},
+"know-it-all": {
+"m": [
+"archaeologist @ Old ruins",
+"stonemason @ Workshop",
+"mine foreman @ Mining town"
+],
+"w": [
+"archaeologist @ Library",
+"gem hunter @ Mining town",
+"builder @ Village"
+]
+},
+"genius": {
+"m": [
+"archaeologist @ Old ruins",
+"treasure hunter @ Old ruins",
+"builder @ Village"
+],
+"w": [
+"archaeologist @ Library",
+"mine foreman @ Mining town",
+"gem hunter @ Mining town"
+]
+},
+"smug": {
+"m": [
+"archaeologist @ Library",
+"gem hunter @ Mining town",
+"mine foreman @ Mining town"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"archaeologist @ Old ruins",
+"stonemason @ Workshop"
+]
+},
+"snob": {
+"m": [
+"archaeologist @ Library",
+"gem hunter @ Mining town",
+"stonemason @ Graveyard"
+],
+"w": [
+"sculptor @ Art studio",
+"archaeologist @ Library",
+"rich idler @ Manor"
+]
+},
+"queen bee": {
+"w": [
+"mine foreman @ Mining town",
+"gem hunter @ Mining town",
+"retiree @ Town house"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"treasure hunter @ Old ruins",
+"gem hunter @ Mining town"
+],
+"w": [
+"rich idler @ Manor",
+"gold digger @ Mining town",
+"archaeologist @ Old ruins"
+]
+},
+"rival": {
+"m": [
+"miner @ Mining town",
+"treasure hunter @ Old ruins",
+"gold digger @ Mining town"
+],
+"w": [
+"treasure hunter @ Open road",
+"quarry worker @ Mining town",
+"gem hunter @ Mining town"
+]
+},
+"born leader": {
+"m": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"archaeologist @ Old ruins"
+],
+"w": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"quarry worker @ Mining town"
+]
+},
+"ambitious": {
+"m": [
+"mine foreman @ Mining town",
+"gold digger @ Mining town",
+"archaeologist @ Old ruins"
+],
+"w": [
+"mine foreman @ Mining town",
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"aesthete": {
+"m": [
+"sculptor @ Art studio",
+"gem hunter @ Mining town",
+"stonemason @ Workshop"
+],
+"w": [
+"sculptor @ Art studio",
+"archaeologist @ Old ruins",
+"gem hunter @ Cave home"
+]
+},
+"perfectionist": {
+"m": [
+"stonemason @ Workshop",
+"sculptor @ Art studio",
+"archaeologist @ Old ruins"
+],
+"w": [
+"sculptor @ Art studio",
+"stonemason @ Workshop",
+"builder @ Village"
+]
+},
+"control freak": {
+"m": [
+"mine foreman @ Mining town",
+"archaeologist @ Old ruins",
+"builder @ Village"
+],
+"w": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"stonemason @ Workshop"
+]
+},
+"disciplinarian": {
+"m": [
+"mine foreman @ Mining town",
+"stonemason @ Workshop",
+"quarry worker @ Mining town"
+],
+"w": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"archaeologist @ Old ruins"
+]
+},
+"kuudere": {
+"m": [
+"miner @ Mining town",
+"stonemason @ Workshop",
+"archaeologist @ Library"
+],
+"w": [
+"gem hunter @ Cave home",
+"builder @ Village",
+"sculptor @ Art studio"
+]
+},
+"ice queen/king": {
+"m": [
+"gem hunter @ Cave home",
+"stonemason @ Graveyard",
+"archaeologist @ Library"
+],
+"w": [
+"sculptor @ Art studio",
+"gem hunter @ Cave home",
+"archaeologist @ Library"
+]
+},
+"lone wolf": {
+"m": [
+"gold digger @ Open road",
+"gem hunter @ Cave home",
+"treasure hunter @ Open road"
+],
+"w": [
+"treasure hunter @ Open road",
+"gold digger @ Open road",
+"stonemason @ Graveyard"
+]
+},
+"mysterious": {
+"m": [
+"treasure hunter @ Open road",
+"stonemason @ Graveyard",
+"archaeologist @ Library"
+],
+"w": [
+"archaeologist @ Old ruins",
+"gem hunter @ Cave home",
+"treasure hunter @ Open road"
+]
+},
+"cool guy/girl": {
+"m": [
+"treasure hunter @ Open road",
+"quarry worker @ Mining town",
+"sculptor @ Art studio"
+],
+"w": [
+"gem hunter @ Cave home",
+"treasure hunter @ Open road",
+"miner @ Mining town"
+]
+},
+"the stoic": {
+"m": [
+"miner @ Mining town",
+"stonemason @ Graveyard",
+"quarry worker @ Mining town"
+],
+"w": [
+"quarry worker @ Mining town",
+"stonemason @ Graveyard",
+"miner @ Mining town"
+]
+},
+"consummate professional": {
+"m": [
+"stonemason @ Workshop",
+"mine foreman @ Mining town",
+"builder @ Village"
+],
+"w": [
+"stonemason @ Workshop",
+"gem hunter @ Mining town",
+"mine foreman @ Mining town"
+]
+},
+"zen master": {
+"m": [
+"sculptor @ Art studio",
+"retiree @ Hot spring",
+"stonemason @ Graveyard"
+],
+"w": [
+"retiree @ Garden cottage",
+"stonemason @ Workshop",
+"gold digger @ Open road"
+]
+},
+"tough survivor": {
+"m": [
+"gold digger @ Open road",
+"miner @ Mining town",
+"gem hunter @ Cave home"
+],
+"w": [
+"gem hunter @ Cave home",
+"gold digger @ Open road",
+"quarry worker @ Mining town"
+]
+},
+"old hand": {
+"m": [
+"mine foreman @ Mining town",
+"stonemason @ Workshop",
+"retiree @ Fishing village"
+],
+"w": [
+"mine foreman @ Mining town",
+"builder @ Village",
+"miner @ Mining town"
+]
+},
+"haunted veteran": {
+"m": [
+"stonemason @ Graveyard",
+"archaeologist @ Library",
+"retiree @ Garden cottage"
+],
+"w": [
+"stonemason @ Graveyard",
+"sculptor @ Art studio",
+"gold digger @ Open road"
+]
+},
+"penitent": {
+"m": [
+"quarry worker @ Mining town",
+"builder @ Village",
+"stonemason @ Graveyard"
+],
+"w": [
+"miner @ Mining town",
+"builder @ Village",
+"stonemason @ Graveyard"
+]
+},
+"death seeker": {
+"m": [
+"miner @ Mining town",
+"treasure hunter @ Old ruins",
+"stonemason @ Graveyard"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"miner @ Mining town",
+"gem hunter @ Cave home"
+]
+},
+"jaded": {
+"m": [
+"miner @ Mining town",
+"quarry worker @ Mining town",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"archaeologist @ Old ruins",
+"quarry worker @ Mining town",
+"gold digger @ Mining town"
+]
+},
+"outsider": {
+"m": [
+"archaeologist @ Old ruins",
+"miner @ Mining town",
+"builder @ Village"
+],
+"w": [
+"archaeologist @ Library",
+"treasure hunter @ Open road",
+"quarry worker @ Mining town"
+]
+},
+"empty one": {
+"m": [
+"miner @ Mining town",
+"sculptor @ Art studio",
+"stonemason @ Graveyard"
+],
+"w": [
+"sculptor @ Art studio",
+"archaeologist @ Old ruins",
+"quarry worker @ Mining town"
+]
+},
+"ancient one": {
+"m": [
+"archaeologist @ Old ruins",
+"stonemason @ Graveyard",
+"gem hunter @ Cave home"
+],
+"w": [
+"archaeologist @ Library",
+"sculptor @ Art studio",
+"stonemason @ Graveyard"
+]
+},
+"jerk": {
+"m": [
+"gold digger @ Mining town",
+"treasure hunter @ Open road",
+"gem hunter @ Mining town"
+],
+"w": [
+"gold digger @ Mining town",
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"grump": {
+"m": [
+"builder @ Village",
+"miner @ Mining town",
+"stonemason @ Workshop"
+],
+"w": [
+"mine foreman @ Mining town",
+"stonemason @ Workshop",
+"gold digger @ Mining town"
+]
+},
+"hinedere": {
+"m": [
+"archaeologist @ Library",
+"stonemason @ Workshop",
+"gem hunter @ Cave home"
+],
+"w": [
+"mine foreman @ Mining town",
+"archaeologist @ Old ruins",
+"sculptor @ Art studio"
+]
+},
+"blunt": {
+"m": [
+"builder @ Village",
+"quarry worker @ Mining town",
+"mine foreman @ Mining town"
+],
+"w": [
+"mine foreman @ Mining town",
+"stonemason @ Workshop",
+"miner @ Mining town"
+]
+},
+"bad boy": {
+"m": [
+"treasure hunter @ Open road",
+"gold digger @ Open road",
+"quarry worker @ Mining town"
+]
+},
+"bully": {
+"m": [
+"quarry worker @ Mining town",
+"gold digger @ Mining town",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"quarry worker @ Mining town",
+"gold digger @ Mining town",
+"miner @ Mining town"
+]
+},
+"sourpuss": {
+"m": [
+"miner @ Mining town",
+"stonemason @ Graveyard",
+"gold digger @ Mining town"
+],
+"w": [
+"archaeologist @ Library",
+"quarry worker @ Mining town",
+"stonemason @ Graveyard"
+]
+},
+"cynic": {
+"m": [
+"gold digger @ Mining town",
+"archaeologist @ Old ruins",
+"stonemason @ Graveyard"
+],
+"w": [
+"miner @ Mining town",
+"archaeologist @ Library",
+"gold digger @ Open road"
+]
+},
+"deadpan snarker": {
+"m": [
+"miner @ Mining town",
+"archaeologist @ Old ruins",
+"stonemason @ Graveyard"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"stonemason @ Graveyard",
+"builder @ Village"
+]
+},
+"curmudgeon": {
+"m": [
+"stonemason @ Workshop",
+"archaeologist @ Library",
+"retiree @ Village"
+],
+"w": [
+"builder @ Village",
+"retiree @ Town house",
+"archaeologist @ Old ruins"
+]
+},
+"shundere": {
+"m": [
+"miner @ Mining town",
+"stonemason @ Graveyard",
+"builder @ Village"
+],
+"w": [
+"sculptor @ Art studio",
+"stonemason @ Graveyard",
+"archaeologist @ Library"
+]
+},
+"delinquent": {
+"m": [
+"builder @ Village",
+"miner @ Mining town",
+"quarry worker @ Mining town"
+],
+"w": [
+"miner @ Mining town",
+"treasure hunter @ Open road",
+"builder @ Village"
+]
+},
+"smug tease": {
+"m": [
+"treasure hunter @ Old ruins",
+"gem hunter @ Mining town",
+"sculptor @ Art studio"
+],
+"w": [
+"gem hunter @ Mining town",
+"gold digger @ Mining town",
+"sculptor @ Art studio"
+]
+},
+"tease": {
+"m": [
+"builder @ Village",
+"quarry worker @ Mining town",
+"sculptor @ Art studio"
+],
+"w": [
+"miner @ Mining town",
+"sculptor @ Art studio",
+"treasure hunter @ Open road"
+]
+},
+"hothead": {
+"m": [
+"quarry worker @ Mining town",
+"miner @ Mining town",
+"gold digger @ Mining town"
+],
+"w": [
+"quarry worker @ Mining town",
+"builder @ Village",
+"gold digger @ Mining town"
+]
+},
+"envious one": {
+"m": [
+"gold digger @ Mining town",
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"gem hunter @ Mining town",
+"gold digger @ Mining town",
+"sculptor @ Art studio"
+]
+},
+"sadist": {
+"m": [
+"sculptor @ Art studio",
+"archaeologist @ Old ruins",
+"stonemason @ Graveyard"
+],
+"w": [
+"stonemason @ Graveyard",
+"sculptor @ Art studio",
+"gem hunter @ Mining town"
+]
+},
+"yandere": {
+"m": [
+"sculptor @ Art studio",
+"gem hunter @ Cave home",
+"builder @ Village"
+],
+"w": [
+"sculptor @ Art studio",
+"stonemason @ Graveyard",
+"gem hunter @ Cave home"
+]
+},
+"psycho": {
+"m": [
+"quarry worker @ Mining town",
+"gem hunter @ Cave home",
+"sculptor @ Art studio"
+],
+"w": [
+"sculptor @ Art studio",
+"quarry worker @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"blood knight": {
+"m": [
+"treasure hunter @ Old ruins",
+"quarry worker @ Mining town",
+"gold digger @ Open road"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"gem hunter @ Cave home",
+"quarry worker @ Mining town"
+]
+},
+"masochist": {
+"m": [
+"quarry worker @ Mining town",
+"miner @ Mining town",
+"gold digger @ Open road"
+],
+"w": [
+"miner @ Mining town",
+"quarry worker @ Mining town",
+"gem hunter @ Cave home"
+]
+},
+"affably evil": {
+"m": [
+"stonemason @ Graveyard",
+"mine foreman @ Mining town",
+"retiree @ Garden cottage"
+],
+"w": [
+"stonemason @ Graveyard",
+"archaeologist @ Library",
+"retiree @ Garden cottage"
+]
+},
+"vengeful": {
+"m": [
+"gold digger @ Open road",
+"stonemason @ Graveyard",
+"miner @ Mining town"
+],
+"w": [
+"treasure hunter @ Open road",
+"stonemason @ Graveyard",
+"quarry worker @ Mining town"
+]
+},
+"berserker": {
+"m": [
+"quarry worker @ Mining town",
+"miner @ Mining town",
+"gem hunter @ Cave home"
+],
+"w": [
+"quarry worker @ Mining town",
+"stonemason @ Workshop",
+"miner @ Mining town"
+]
+},
+"loose cannon": {
+"m": [
+"treasure hunter @ Old ruins",
+"gold digger @ Open road",
+"quarry worker @ Mining town"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"gem hunter @ Cave home",
+"gold digger @ Open road"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"mine foreman @ Mining town",
+"gold digger @ Mining town",
+"builder @ Village"
+],
+"w": [
+"mine foreman @ Mining town",
+"quarry worker @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"knight templar": {
+"m": [
+"mine foreman @ Mining town",
+"stonemason @ Graveyard",
+"builder @ Village"
+],
+"w": [
+"mine foreman @ Mining town",
+"stonemason @ Graveyard",
+"sculptor @ Art studio"
+]
+},
+"mad scientist": {
+"m": [
+"quarry worker @ Mining town",
+"gem hunter @ Cave home",
+"archaeologist @ Old ruins"
+],
+"w": [
+"gem hunter @ Cave home",
+"archaeologist @ Old ruins",
+"miner @ Mining town"
+]
+},
+"obsessive": {
+"m": [
+"gem hunter @ Cave home",
+"archaeologist @ Library",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"archaeologist @ Old ruins",
+"gem hunter @ Mining town",
+"sculptor @ Art studio"
+]
+},
+"trickster": {
+"m": [
+"treasure hunter @ Old ruins",
+"stonemason @ Graveyard",
+"builder @ Village"
+],
+"w": [
+"treasure hunter @ Open road",
+"sculptor @ Art studio",
+"miner @ Mining town"
+]
+},
+"schemer": {
+"m": [
+"mine foreman @ Mining town",
+"treasure hunter @ Old ruins",
+"archaeologist @ Library"
+],
+"w": [
+"mine foreman @ Mining town",
+"archaeologist @ Library",
+"retiree @ Town house"
+]
+},
+"manipulator": {
+"m": [
+"mine foreman @ Mining town",
+"treasure hunter @ Open road",
+"gem hunter @ Mining town"
+],
+"w": [
+"mine foreman @ Mining town",
+"gold digger @ Mining town",
+"rich idler @ Manor"
+]
+},
+"rogue": {
+"m": [
+"treasure hunter @ Old ruins",
+"gem hunter @ Mining town",
+"gold digger @ Open road"
+],
+"w": [
+"treasure hunter @ Open road",
+"gem hunter @ Cave home",
+"archaeologist @ Old ruins"
+]
+},
+"flatterer": {
+"m": [
+"sculptor @ Art studio",
+"stonemason @ Graveyard",
+"miner @ Mining town"
+],
+"w": [
+"sculptor @ Art studio",
+"gem hunter @ Mining town",
+"stonemason @ Graveyard"
+]
+},
+"two-faced": {
+"m": [
+"miner @ Mining town",
+"gold digger @ Mining town",
+"stonemason @ Graveyard"
+],
+"w": [
+"gem hunter @ Mining town",
+"stonemason @ Workshop",
+"sculptor @ Art studio"
+]
+},
+"smooth talker": {
+"m": [
+"mine foreman @ Mining town",
+"treasure hunter @ Open road",
+"gem hunter @ Mining town"
+],
+"w": [
+"gem hunter @ Mining town",
+"builder @ Village",
+"mine foreman @ Mining town"
+]
+},
+"opportunist": {
+"m": [
+"gold digger @ Mining town",
+"treasure hunter @ Old ruins",
+"mine foreman @ Mining town"
+],
+"w": [
+"gold digger @ Mining town",
+"gem hunter @ Mining town",
+"treasure hunter @ Open road"
+]
+},
+"heartless sellsword": {
+"m": [
+"gold digger @ Open road",
+"stonemason @ Graveyard",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"treasure hunter @ Open road",
+"gold digger @ Mining town",
+"gem hunter @ Cave home"
+]
+},
+"mercenary professional": {
+"m": [
+"builder @ Village",
+"stonemason @ Workshop",
+"mine foreman @ Mining town"
+],
+"w": [
+"stonemason @ Workshop",
+"quarry worker @ Mining town",
+"builder @ Village"
+]
+},
+"miser": {
+"m": [
+"gold digger @ Mining town",
+"gem hunter @ Cave home",
+"mine foreman @ Mining town"
+],
+"w": [
+"gold digger @ Mining town",
+"gem hunter @ Cave home",
+"stonemason @ Workshop"
+]
+},
+"kanedere": {
+"m": [
+"gold digger @ Mining town",
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"gold digger @ Mining town",
+"gem hunter @ Mining town",
+"rich idler @ Manor"
+]
+},
+"freeloader": {
+"m": [
+"retiree @ Village",
+"treasure hunter @ Open road",
+"gold digger @ Open road"
+],
+"w": [
+"rich idler @ Manor",
+"gold digger @ Open road",
+"archaeologist @ Old ruins"
+]
+},
+"gambler": {
+"m": [
+"gold digger @ Mining town",
+"treasure hunter @ Open road",
+"miner @ Mining town"
+],
+"w": [
+"gold digger @ Open road",
+"treasure hunter @ Old ruins",
+"gem hunter @ Mining town"
+]
+},
+"spendthrift": {
+"m": [
+"gold digger @ Mining town",
+"treasure hunter @ Open road",
+"rich idler @ Manor"
+],
+"w": [
+"gem hunter @ Mining town",
+"gold digger @ Mining town",
+"sculptor @ Art studio"
+]
+},
+"glutton": {
+"m": [
+"miner @ Mining town",
+"quarry worker @ Mining town",
+"retiree @ Ranch"
+],
+"w": [
+"quarry worker @ Mining town",
+"builder @ Village",
+"miner @ Mining town"
+]
+},
+"foodie": {
+"m": [
+"treasure hunter @ Open road",
+"stonemason @ Workshop",
+"retiree @ Fishing village"
+],
+"w": [
+"gold digger @ Open road",
+"builder @ Village",
+"archaeologist @ Old ruins"
+]
+},
+"slacker": {
+"m": [
+"retiree @ Fishing village",
+"rich idler @ Manor",
+"mine foreman @ Mining town"
+],
+"w": [
+"retiree @ Hot spring",
+"rich idler @ Manor",
+"gold digger @ Open road"
+]
+},
+"laid-back": {
+"m": [
+"gold digger @ Open road",
+"retiree @ Fishing village",
+"stonemason @ Workshop"
+],
+"w": [
+"retiree @ Hot spring",
+"gold digger @ Open road",
+"builder @ Village"
+]
+},
+"nemuidere": {
+"m": [
+"retiree @ Hot spring",
+"gem hunter @ Cave home",
+"archaeologist @ Library"
+],
+"w": [
+"retiree @ Fishing village",
+"archaeologist @ Library",
+"gem hunter @ Cave home"
+]
+},
+"drunkard": {
+"m": [
+"gold digger @ Mining town",
+"miner @ Mining town",
+"quarry worker @ Mining town"
+],
+"w": [
+"gold digger @ Open road",
+"quarry worker @ Mining town",
+"retiree @ Village"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"builder @ Village",
+"gold digger @ Mining town",
+"stonemason @ Workshop"
+],
+"w": [
+"builder @ Village",
+"treasure hunter @ Open road",
+"mine foreman @ Mining town"
+]
+},
+"zealot": {
+"m": [
+"builder @ Village",
+"stonemason @ Graveyard",
+"mine foreman @ Mining town"
+],
+"w": [
+"sculptor @ Art studio",
+"stonemason @ Graveyard",
+"miner @ Mining town"
+]
+},
+"crusader": {
+"m": [
+"builder @ Village",
+"treasure hunter @ Old ruins",
+"stonemason @ Graveyard"
+],
+"w": [
+"stonemason @ Workshop",
+"mine foreman @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"knight in shining armor": {
+"m": [
+"builder @ Village",
+"treasure hunter @ Old ruins",
+"mine foreman @ Mining town"
+],
+"w": [
+"builder @ Village",
+"archaeologist @ Old ruins",
+"mine foreman @ Mining town"
+]
+},
+"honor-bound": {
+"m": [
+"stonemason @ Graveyard",
+"builder @ Village",
+"miner @ Mining town"
+],
+"w": [
+"stonemason @ Workshop",
+"mine foreman @ Mining town",
+"builder @ Village"
+]
+},
+"braggart": {
+"m": [
+"treasure hunter @ Open road",
+"gold digger @ Mining town",
+"archaeologist @ Library"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"gold digger @ Mining town",
+"sculptor @ Art studio"
+]
+},
+"paper tiger": {
+"m": [
+"quarry worker @ Mining town",
+"stonemason @ Workshop",
+"gold digger @ Mining town"
+],
+"w": [
+"quarry worker @ Mining town",
+"gold digger @ Mining town",
+"builder @ Village"
+]
+},
+"chuunibyou": {
+"m": [
+"gem hunter @ Cave home",
+"stonemason @ Graveyard",
+"archaeologist @ Old ruins"
+],
+"w": [
+"stonemason @ Graveyard",
+"treasure hunter @ Old ruins",
+"gem hunter @ Cave home"
+]
+},
+"chuunibyou hero": {
+"m": [
+"treasure hunter @ Old ruins",
+"miner @ Mining town",
+"builder @ Village"
+],
+"w": [
+"treasure hunter @ Open road",
+"sculptor @ Art studio",
+"quarry worker @ Mining town"
+]
+},
+"chuunibyou villain": {
+"m": [
+"gem hunter @ Cave home",
+"mine foreman @ Mining town",
+"stonemason @ Graveyard"
+],
+"w": [
+"mine foreman @ Mining town",
+"gem hunter @ Cave home",
+"treasure hunter @ Old ruins"
+]
+},
+"mood swinger": {
+"m": [
+"sculptor @ Art studio",
+"gold digger @ Mining town",
+"treasure hunter @ Open road"
+],
+"w": [
+"sculptor @ Art studio",
+"gold digger @ Mining town",
+"quarry worker @ Mining town"
+]
+},
+"stepford smiler": {
+"m": [
+"builder @ Village",
+"miner @ Mining town",
+"retiree @ Town house"
+],
+"w": [
+"mine foreman @ Mining town",
+"retiree @ Garden cottage",
+"sculptor @ Art studio"
+]
+},
+"crybaby": {
+"m": [
+"builder @ Village",
+"quarry worker @ Mining town",
+"stonemason @ Workshop"
+],
+"w": [
+"builder @ Village",
+"archaeologist @ Library",
+"sculptor @ Art studio"
+]
+},
+"bard": {
+"m": [
+"treasure hunter @ Open road",
+"miner @ Mining town",
+"stonemason @ Graveyard"
+],
+"w": [
+"archaeologist @ Library",
+"gold digger @ Open road",
+"treasure hunter @ Old ruins"
+]
+},
+"lecher": {
+"m": [
+"sculptor @ Art studio",
+"retiree @ Hot spring",
+"quarry worker @ Mining town"
+],
+"w": [
+"sculptor @ Art studio",
+"quarry worker @ Mining town",
+"retiree @ Hot spring"
+]
+},
+"lusty": {
+"m": [
+"retiree @ Hot spring",
+"miner @ Mining town",
+"sculptor @ Art studio"
+],
+"w": [
+"gold digger @ Mining town",
+"sculptor @ Art studio",
+"quarry worker @ Mining town"
+]
+},
+"casanova": {
+"m": [
+"treasure hunter @ Open road",
+"gem hunter @ Mining town",
+"sculptor @ Art studio"
+],
+"w": [
+"treasure hunter @ Open road",
+"gem hunter @ Mining town",
+"sculptor @ Art studio"
+]
+},
+"femme fatale": {
+"w": [
+"treasure hunter @ Old ruins",
+"gem hunter @ Mining town",
+"rich idler @ Manor"
+]
+},
+"yottadere": {
+"m": [
+"miner @ Mining town",
+"builder @ Village",
+"gold digger @ Mining town"
+],
+"w": [
+"miner @ Mining town",
+"stonemason @ Workshop",
+"retiree @ Village"
+]
+},
+"kekkondere": {
+"m": [
+"builder @ Village",
+"gem hunter @ Mining town",
+"gold digger @ Mining town"
+],
+"w": [
+"gem hunter @ Mining town",
+"builder @ Village",
+"sculptor @ Art studio"
+]
+},
+"shameless flirt": {
+"m": [
+"quarry worker @ Mining town",
+"sculptor @ Art studio",
+"treasure hunter @ Open road"
+],
+"w": [
+"miner @ Mining town",
+"gem hunter @ Mining town",
+"builder @ Village"
+]
+},
+"secret pervert": {
+"m": [
+"archaeologist @ Library",
+"sculptor @ Art studio",
+"stonemason @ Workshop"
+],
+"w": [
+"archaeologist @ Library",
+"sculptor @ Art studio",
+"mine foreman @ Mining town"
+]
+}
+}

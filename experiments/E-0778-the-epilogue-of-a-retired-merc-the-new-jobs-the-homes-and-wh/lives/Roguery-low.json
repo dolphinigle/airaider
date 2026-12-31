@@ -1,0 +1,1907 @@
+{
+"sweetheart": {
+"m": [
+"fortune teller @ Market",
+"hypnotist @ Circus",
+"locksmith @ Shop"
+],
+"w": [
+"fortune teller @ Market",
+"hypnotist @ Theatre",
+"pawnbroker @ Shop"
+]
+},
+"innocent": {
+"m": [
+"treasure hunter @ Open road",
+"stage magician @ Circus",
+"gem hunter @ Cave home"
+],
+"w": [
+"treasure hunter @ Open road",
+"court jester @ Castle",
+"gem hunter @ Mining town"
+]
+},
+"gentle giant": {
+"m": [
+"gem hunter @ Cave home",
+"treasure hunter @ Old ruins",
+"stage magician @ Circus"
+],
+"w": [
+"gem hunter @ Mining town",
+"stage magician @ Circus",
+"treasure hunter @ Old ruins"
+]
+},
+"team mom/dad": {
+"m": [
+"pawnbroker @ Shop",
+"card dealer @ Tavern",
+"pirate @ Ship"
+],
+"w": [
+"pirate @ Ship",
+"rat catcher @ Town house",
+"card dealer @ Tavern"
+]
+},
+"onee-san": {
+"w": [
+"fortune teller @ Circus",
+"card dealer @ Tavern",
+"hypnotist @ Theatre"
+]
+},
+"big brother": {
+"m": [
+"locksmith @ Workshop",
+"pirate @ Ship",
+"masked avenger @ Town house"
+]
+},
+"daddy": {
+"m": [
+"locksmith @ Workshop",
+"detective @ Town house",
+"pirate @ Ship"
+]
+},
+"nice guy/girl": {
+"m": [
+"locksmith @ Shop",
+"pawnbroker @ Shop",
+"detective @ Town house"
+],
+"w": [
+"locksmith @ Shop",
+"rat catcher @ Town house",
+"fortune teller @ Market"
+]
+},
+"yamato nadeshiko": {
+"w": [
+"masked avenger @ Town house",
+"fortune teller @ Market",
+"locksmith @ Shop"
+]
+},
+"gentleman": {
+"m": [
+"detective @ Town house",
+"stage magician @ Theatre",
+"card dealer @ Tavern"
+]
+},
+"saint": {
+"m": [
+"pawnbroker @ Shop",
+"fortune teller @ Market",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"pawnbroker @ Shop",
+"hypnotist @ Circus",
+"fortune teller @ Cave home"
+]
+},
+"silent protector": {
+"m": [
+"masked avenger @ Town house",
+"detective @ Town house",
+"rat catcher @ Town house"
+],
+"w": [
+"masked avenger @ Town house",
+"detective @ Town house",
+"card dealer @ Tavern"
+]
+},
+"the reliable one": {
+"m": [
+"locksmith @ Workshop",
+"rat catcher @ Harbour",
+"detective @ Town house"
+],
+"w": [
+"locksmith @ Workshop",
+"pawnbroker @ Shop",
+"gem hunter @ Mining town"
+]
+},
+"scary softie": {
+"m": [
+"pawnbroker @ Shop",
+"masked avenger @ Town house",
+"gem hunter @ Mining town"
+],
+"w": [
+"card dealer @ Tavern",
+"stage magician @ Circus",
+"masked avenger @ Town house"
+]
+},
+"deredere": {
+"m": [
+"fortune teller @ Market",
+"court jester @ Castle",
+"stage magician @ Circus"
+],
+"w": [
+"stage magician @ Theatre",
+"court jester @ Castle",
+"card dealer @ Tavern"
+]
+},
+"inudere": {
+"m": [
+"stage magician @ Circus",
+"court jester @ Castle",
+"treasure hunter @ Open road"
+],
+"w": [
+"court jester @ Castle",
+"detective @ Town house",
+"stage magician @ Circus"
+]
+},
+"country soul": {
+"m": [
+"retiree @ Village",
+"gem hunter @ Mining town",
+"rat catcher @ Town house"
+],
+"w": [
+"retiree @ Ranch",
+"rat catcher @ Town house",
+"fortune teller @ Market"
+]
+},
+"beast friend": {
+"m": [
+"stage magician @ Circus",
+"retiree @ Ranch",
+"treasure hunter @ Open road"
+],
+"w": [
+"stage magician @ Circus",
+"retiree @ Ranch",
+"treasure hunter @ Open road"
+]
+},
+"workaholic": {
+"m": [
+"locksmith @ Workshop",
+"detective @ Town house",
+"gem hunter @ Mining town"
+],
+"w": [
+"locksmith @ Workshop",
+"rat catcher @ Harbour",
+"detective @ Town house"
+]
+},
+"earnest rookie": {
+"m": [
+"gem hunter @ Mining town",
+"detective @ Town house",
+"masked avenger @ Town house"
+],
+"w": [
+"stage magician @ Circus",
+"rat catcher @ Harbour",
+"treasure hunter @ Old ruins"
+]
+},
+"rookie": {
+"m": [
+"locksmith @ Workshop",
+"rat catcher @ Town house",
+"treasure hunter @ Open road"
+],
+"w": [
+"rat catcher @ Harbour",
+"detective @ Town house",
+"locksmith @ Workshop"
+]
+},
+"idealist": {
+"m": [
+"masked avenger @ Town house",
+"pawnbroker @ Shop",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"pawnbroker @ Shop",
+"masked avenger @ Town house",
+"fortune teller @ Market"
+]
+},
+"hero worshipper": {
+"m": [
+"masked avenger @ Town house",
+"relic dealer @ Shop",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"masked avenger @ Town house",
+"relic dealer @ Shop",
+"detective @ Town house"
+]
+},
+"loyal retainer": {
+"m": [
+"court jester @ Castle",
+"detective @ Town house",
+"locksmith @ Workshop"
+],
+"w": [
+"court jester @ Castle",
+"masked avenger @ Town house",
+"relic dealer @ Shop"
+]
+},
+"blind loyalist": {
+"m": [
+"pirate @ Ship",
+"smuggler @ Bandit hideout",
+"rat catcher @ Harbour"
+],
+"w": [
+"pirate @ Ship",
+"smuggler @ Harbour",
+"thief @ Bandit hideout"
+]
+},
+"by-the-book": {
+"m": [
+"pawnbroker @ Shop",
+"detective @ Town house",
+"locksmith @ Workshop"
+],
+"w": [
+"pawnbroker @ Shop",
+"card dealer @ Tavern",
+"detective @ Town house"
+]
+},
+"doormat": {
+"m": [
+"rat catcher @ Town house",
+"locksmith @ Shop",
+"gem hunter @ Cave home"
+],
+"w": [
+"rat catcher @ Harbour",
+"fortune teller @ Market",
+"locksmith @ Shop"
+]
+},
+"klutz": {
+"m": [
+"court jester @ Castle",
+"stage magician @ Circus",
+"treasure hunter @ Open road"
+],
+"w": [
+"court jester @ Castle",
+"treasure hunter @ Old ruins",
+"gem hunter @ Mining town"
+]
+},
+"nerd": {
+"m": [
+"locksmith @ Workshop",
+"relic dealer @ Old ruins",
+"gem hunter @ Cave home"
+],
+"w": [
+"locksmith @ Workshop",
+"relic dealer @ Shop",
+"treasure hunter @ Old ruins"
+]
+},
+"brainwashed": {
+"m": [
+"hypnotist @ Circus",
+"rat catcher @ Harbour",
+"retiree @ Fishing village"
+],
+"w": [
+"fortune teller @ Cave home",
+"gem hunter @ Cave home",
+"retiree @ Garden cottage"
+]
+},
+"reformed villain": {
+"m": [
+"locksmith @ Shop",
+"detective @ Town house",
+"masked avenger @ Town house"
+],
+"w": [
+"pawnbroker @ Shop",
+"detective @ Town house",
+"court jester @ Castle"
+]
+},
+"dandere": {
+"m": [
+"locksmith @ Workshop",
+"gem hunter @ Cave home",
+"relic dealer @ Shop"
+],
+"w": [
+"gem hunter @ Cave home",
+"fortune teller @ Cave home",
+"locksmith @ Workshop"
+]
+},
+"shrinking violet": {
+"m": [
+"masked avenger @ Town house",
+"gem hunter @ Cave home",
+"rat catcher @ Town house"
+],
+"w": [
+"masked avenger @ Town house",
+"locksmith @ Workshop",
+"retiree @ Garden cottage"
+]
+},
+"hajidere": {
+"m": [
+"masked avenger @ Town house",
+"locksmith @ Shop",
+"relic dealer @ Shop"
+],
+"w": [
+"masked avenger @ Town house",
+"locksmith @ Shop",
+"rat catcher @ Town house"
+]
+},
+"recluse": {
+"m": [
+"gem hunter @ Cave home",
+"locksmith @ Workshop",
+"relic dealer @ Old ruins"
+],
+"w": [
+"gem hunter @ Cave home",
+"relic dealer @ Old ruins",
+"locksmith @ Workshop"
+]
+},
+"coward": {
+"m": [
+"locksmith @ Shop",
+"pawnbroker @ Shop",
+"retiree @ Town house"
+],
+"w": [
+"locksmith @ Shop",
+"card dealer @ Tavern",
+"fortune teller @ Market"
+]
+},
+"nervous wreck": {
+"m": [
+"locksmith @ Workshop",
+"fortune teller @ Circus",
+"pawnbroker @ Shop"
+],
+"w": [
+"fortune teller @ Market",
+"locksmith @ Workshop",
+"retiree @ Hot spring"
+]
+},
+"paranoid": {
+"m": [
+"detective @ Town house",
+"locksmith @ Workshop",
+"smuggler @ Bandit hideout"
+],
+"w": [
+"detective @ Town house",
+"locksmith @ Workshop",
+"gem hunter @ Cave home"
+]
+},
+"superstitious": {
+"m": [
+"fortune teller @ Cave home",
+"relic dealer @ Shop",
+"gambler @ Tavern"
+],
+"w": [
+"fortune teller @ Market",
+"relic dealer @ Shop",
+"gem hunter @ Mining town"
+]
+},
+"reluctant hero": {
+"m": [
+"retiree @ Garden cottage",
+"masked avenger @ Town house",
+"detective @ Town house"
+],
+"w": [
+"retiree @ Garden cottage",
+"masked avenger @ Town house",
+"rat catcher @ Town house"
+]
+},
+"genki": {
+"m": [
+"treasure hunter @ Open road",
+"pirate @ Ship",
+"court jester @ Castle"
+],
+"w": [
+"pirate @ Ship",
+"treasure hunter @ Open road",
+"rat catcher @ Harbour"
+]
+},
+"hot-blooded": {
+"m": [
+"masked avenger @ Town house",
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"gem hunter @ Mining town"
+]
+},
+"boisterous bruiser": {
+"m": [
+"pirate @ Ship",
+"card dealer @ Tavern",
+"gambler @ Tavern"
+],
+"w": [
+"pirate @ Ship",
+"gambler @ Tavern",
+"smuggler @ Harbour"
+]
+},
+"himbo": {
+"m": [
+"pirate @ Ship",
+"stage magician @ Circus",
+"gem hunter @ Mining town"
+]
+},
+"bimbo": {
+"w": [
+"pawnbroker @ Shop",
+"stage magician @ Theatre",
+"rich idler @ Manor"
+]
+},
+"airhead": {
+"m": [
+"fortune teller @ Circus",
+"gem hunter @ Cave home",
+"treasure hunter @ Open road"
+],
+"w": [
+"fortune teller @ Cave home",
+"treasure hunter @ Old ruins",
+"stage magician @ Circus"
+]
+},
+"gyaru": {
+"w": [
+"fortune teller @ Market",
+"card dealer @ Tavern",
+"fence @ Market"
+]
+},
+"tomboy": {
+"w": [
+"pirate @ Ship",
+"treasure hunter @ Open road",
+"gambler @ Tavern"
+]
+},
+"dumb muscle": {
+"m": [
+"gem hunter @ Mining town",
+"pirate @ Ship",
+"smuggler @ Harbour"
+],
+"w": [
+"gem hunter @ Mining town",
+"smuggler @ Harbour",
+"treasure hunter @ Old ruins"
+]
+},
+"wild barbarian": {
+"m": [
+"pirate @ Ship",
+"treasure hunter @ Open road",
+"gem hunter @ Cave home"
+],
+"w": [
+"pirate @ Ship",
+"thief @ Bandit hideout",
+"treasure hunter @ Open road"
+]
+},
+"joker": {
+"m": [
+"court jester @ Castle",
+"card dealer @ Tavern",
+"stage magician @ Theatre"
+],
+"w": [
+"court jester @ Castle",
+"gambler @ Tavern",
+"fortune teller @ Circus"
+]
+},
+"cloudcuckoolander": {
+"m": [
+"fortune teller @ Cave home",
+"detective @ Town house",
+"relic dealer @ Old ruins"
+],
+"w": [
+"fortune teller @ Circus",
+"detective @ Town house",
+"court jester @ Castle"
+]
+},
+"free spirit": {
+"m": [
+"treasure hunter @ Open road",
+"pirate @ Ship",
+"smuggler @ Harbour"
+],
+"w": [
+"treasure hunter @ Open road",
+"pirate @ Ship",
+"fortune teller @ Circus"
+]
+},
+"thrill-seeker": {
+"m": [
+"thief @ Town house",
+"treasure hunter @ Old ruins",
+"pirate @ Ship"
+],
+"w": [
+"thief @ Town house",
+"smuggler @ Harbour",
+"gambler @ Tavern"
+]
+},
+"showman": {
+"m": [
+"stage magician @ Theatre",
+"court jester @ Castle",
+"hypnotist @ Theatre"
+],
+"w": [
+"stage magician @ Theatre",
+"hypnotist @ Circus",
+"fortune teller @ Circus"
+]
+},
+"chatterbox": {
+"m": [
+"fortune teller @ Market",
+"court jester @ Castle",
+"relic dealer @ Shop"
+],
+"w": [
+"fortune teller @ Market",
+"pawnbroker @ Shop",
+"card dealer @ Tavern"
+]
+},
+"tsundere": {
+"m": [
+"masked avenger @ Town house",
+"pawnbroker @ Shop",
+"locksmith @ Shop"
+],
+"w": [
+"masked avenger @ Town house",
+"relic dealer @ Shop",
+"pawnbroker @ Shop"
+]
+},
+"ojou-sama": {
+"w": [
+"pirate @ Ship",
+"relic dealer @ Shop",
+"rich idler @ Manor"
+]
+},
+"himedere": {
+"w": [
+"rich idler @ Manor",
+"stage magician @ Theatre",
+"fortune teller @ Circus"
+]
+},
+"kamidere": {
+"m": [
+"hypnotist @ Theatre",
+"fortune teller @ Cave home",
+"stage magician @ Theatre"
+],
+"w": [
+"hypnotist @ Circus",
+"fortune teller @ Cave home",
+"rich idler @ Manor"
+]
+},
+"narcissist": {
+"m": [
+"stage magician @ Theatre",
+"hypnotist @ Theatre",
+"card dealer @ Tavern"
+],
+"w": [
+"stage magician @ Theatre",
+"hypnotist @ Theatre",
+"rich idler @ Manor"
+]
+},
+"aloof prince": {
+"m": [
+"card dealer @ Tavern",
+"relic dealer @ Shop",
+"thief @ Town house"
+]
+},
+"proud warrior": {
+"m": [
+"masked avenger @ Town house",
+"relic dealer @ Shop",
+"gem hunter @ Mining town"
+],
+"w": [
+"masked avenger @ Town house",
+"relic dealer @ Shop",
+"treasure hunter @ Old ruins"
+]
+},
+"know-it-all": {
+"m": [
+"detective @ Town house",
+"relic dealer @ Shop",
+"pawnbroker @ Shop"
+],
+"w": [
+"detective @ Town house",
+"relic dealer @ Old ruins",
+"locksmith @ Shop"
+]
+},
+"genius": {
+"m": [
+"detective @ Town house",
+"locksmith @ Workshop",
+"gambler @ Tavern"
+],
+"w": [
+"detective @ Town house",
+"stage magician @ Theatre",
+"thief @ Town house"
+]
+},
+"smug": {
+"m": [
+"card dealer @ Tavern",
+"hypnotist @ Theatre",
+"detective @ Town house"
+],
+"w": [
+"gambler @ Tavern",
+"hypnotist @ Theatre",
+"stage magician @ Theatre"
+]
+},
+"snob": {
+"m": [
+"relic dealer @ Shop",
+"fence @ Shop",
+"pawnbroker @ Shop"
+],
+"w": [
+"relic dealer @ Shop",
+"pawnbroker @ Shop",
+"rich idler @ Manor"
+]
+},
+"queen bee": {
+"w": [
+"fortune teller @ Market",
+"fence @ Shop",
+"card dealer @ Tavern"
+]
+},
+"spoiled rich": {
+"m": [
+"rich idler @ Manor",
+"gambler @ Tavern",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"rich idler @ Manor",
+"relic dealer @ Shop",
+"gambler @ Tavern"
+]
+},
+"rival": {
+"m": [
+"gambler @ Tavern",
+"treasure hunter @ Old ruins",
+"thief @ Town house"
+],
+"w": [
+"gambler @ Tavern",
+"treasure hunter @ Open road",
+"pirate @ Ship"
+]
+},
+"born leader": {
+"m": [
+"pirate @ Ship",
+"smuggler @ Bandit hideout",
+"masked avenger @ Town house"
+],
+"w": [
+"pirate @ Ship",
+"detective @ Town house",
+"smuggler @ Harbour"
+]
+},
+"ambitious": {
+"m": [
+"fence @ Shop",
+"court jester @ Castle",
+"smuggler @ Harbour"
+],
+"w": [
+"fence @ Shop",
+"stage magician @ Theatre",
+"pawnbroker @ Shop"
+]
+},
+"aesthete": {
+"m": [
+"relic dealer @ Shop",
+"thief @ Town house",
+"stage magician @ Theatre"
+],
+"w": [
+"relic dealer @ Shop",
+"fence @ Shop",
+"stage magician @ Theatre"
+]
+},
+"perfectionist": {
+"m": [
+"locksmith @ Workshop",
+"stage magician @ Theatre",
+"thief @ Town house"
+],
+"w": [
+"locksmith @ Workshop",
+"card dealer @ Tavern",
+"detective @ Town house"
+]
+},
+"control freak": {
+"m": [
+"pawnbroker @ Shop",
+"card dealer @ Tavern",
+"smuggler @ Harbour"
+],
+"w": [
+"pawnbroker @ Shop",
+"rat catcher @ Town house",
+"smuggler @ Harbour"
+]
+},
+"disciplinarian": {
+"m": [
+"rat catcher @ Harbour",
+"pirate @ Ship",
+"card dealer @ Tavern"
+],
+"w": [
+"pirate @ Ship",
+"rat catcher @ Town house",
+"locksmith @ Workshop"
+]
+},
+"kuudere": {
+"m": [
+"locksmith @ Workshop",
+"card dealer @ Tavern",
+"detective @ Town house"
+],
+"w": [
+"card dealer @ Tavern",
+"hypnotist @ Theatre",
+"masked avenger @ Town house"
+]
+},
+"ice queen/king": {
+"m": [
+"detective @ Town house",
+"card dealer @ Tavern",
+"hypnotist @ Theatre"
+],
+"w": [
+"card dealer @ Tavern",
+"hypnotist @ Theatre",
+"gem hunter @ Cave home"
+]
+},
+"lone wolf": {
+"m": [
+"treasure hunter @ Open road",
+"gem hunter @ Cave home",
+"detective @ Town house"
+],
+"w": [
+"thief @ Town house",
+"masked avenger @ Town house",
+"treasure hunter @ Old ruins"
+]
+},
+"mysterious": {
+"m": [
+"fortune teller @ Cave home",
+"hypnotist @ Theatre",
+"relic dealer @ Shop"
+],
+"w": [
+"fortune teller @ Circus",
+"hypnotist @ Theatre",
+"thief @ Town house"
+]
+},
+"cool guy/girl": {
+"m": [
+"card dealer @ Tavern",
+"gambler @ Tavern",
+"thief @ Town house"
+],
+"w": [
+"card dealer @ Tavern",
+"thief @ Town house",
+"stage magician @ Theatre"
+]
+},
+"the stoic": {
+"m": [
+"gem hunter @ Mining town",
+"card dealer @ Tavern",
+"masked avenger @ Town house"
+],
+"w": [
+"rat catcher @ Harbour",
+"card dealer @ Tavern",
+"gem hunter @ Mining town"
+]
+},
+"consummate professional": {
+"m": [
+"locksmith @ Workshop",
+"smuggler @ Harbour",
+"detective @ Town house"
+],
+"w": [
+"locksmith @ Workshop",
+"thief @ Town house",
+"card dealer @ Tavern"
+]
+},
+"zen master": {
+"m": [
+"fortune teller @ Cave home",
+"hypnotist @ Circus",
+"retiree @ Hot spring"
+],
+"w": [
+"hypnotist @ Circus",
+"gambler @ Tavern",
+"retiree @ Hot spring"
+]
+},
+"tough survivor": {
+"m": [
+"gem hunter @ Mining town",
+"treasure hunter @ Open road",
+"rat catcher @ Harbour"
+],
+"w": [
+"rat catcher @ Harbour",
+"smuggler @ Bandit hideout",
+"treasure hunter @ Old ruins"
+]
+},
+"old hand": {
+"m": [
+"locksmith @ Workshop",
+"retiree @ Fishing village",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"locksmith @ Workshop",
+"gem hunter @ Mining town",
+"detective @ Town house"
+]
+},
+"haunted veteran": {
+"m": [
+"retiree @ Fishing village",
+"locksmith @ Workshop",
+"detective @ Town house"
+],
+"w": [
+"retiree @ Garden cottage",
+"locksmith @ Workshop",
+"relic dealer @ Shop"
+]
+},
+"penitent": {
+"m": [
+"rat catcher @ Harbour",
+"gem hunter @ Mining town",
+"masked avenger @ Town house"
+],
+"w": [
+"rat catcher @ Harbour",
+"masked avenger @ Town house",
+"pawnbroker @ Shop"
+]
+},
+"death seeker": {
+"m": [
+"treasure hunter @ Old ruins",
+"smuggler @ Harbour",
+"masked avenger @ Town house"
+],
+"w": [
+"pirate @ Ship",
+"gambler @ Tavern",
+"masked avenger @ Town house"
+]
+},
+"jaded": {
+"m": [
+"pawnbroker @ Shop",
+"card dealer @ Tavern",
+"rat catcher @ Town house"
+],
+"w": [
+"fortune teller @ Circus",
+"pawnbroker @ Shop",
+"card dealer @ Tavern"
+]
+},
+"outsider": {
+"m": [
+"relic dealer @ Shop",
+"court jester @ Castle",
+"treasure hunter @ Open road"
+],
+"w": [
+"detective @ Town house",
+"relic dealer @ Shop",
+"court jester @ Castle"
+]
+},
+"empty one": {
+"m": [
+"hypnotist @ Circus",
+"rat catcher @ Town house",
+"card dealer @ Tavern"
+],
+"w": [
+"rat catcher @ Harbour",
+"hypnotist @ Theatre",
+"gambler @ Tavern"
+]
+},
+"ancient one": {
+"m": [
+"relic dealer @ Old ruins",
+"treasure hunter @ Old ruins",
+"retiree @ Hot spring"
+],
+"w": [
+"relic dealer @ Old ruins",
+"fortune teller @ Cave home",
+"treasure hunter @ Old ruins"
+]
+},
+"jerk": {
+"m": [
+"pawnbroker @ Shop",
+"fence @ Shop",
+"gambler @ Tavern"
+],
+"w": [
+"fence @ Shop",
+"court jester @ Castle",
+"card dealer @ Tavern"
+]
+},
+"grump": {
+"m": [
+"rat catcher @ Harbour",
+"locksmith @ Workshop",
+"gem hunter @ Mining town"
+],
+"w": [
+"rat catcher @ Town house",
+"pawnbroker @ Shop",
+"retiree @ Fishing village"
+]
+},
+"hinedere": {
+"m": [
+"detective @ Town house",
+"pawnbroker @ Shop",
+"masked avenger @ Town house"
+],
+"w": [
+"fortune teller @ Market",
+"relic dealer @ Shop",
+"masked avenger @ Town house"
+]
+},
+"blunt": {
+"m": [
+"pawnbroker @ Shop",
+"fortune teller @ Market",
+"detective @ Town house"
+],
+"w": [
+"fortune teller @ Market",
+"pawnbroker @ Shop",
+"rat catcher @ Town house"
+]
+},
+"bad boy": {
+"m": [
+"thief @ Town house",
+"pirate @ Ship",
+"gambler @ Tavern"
+]
+},
+"bully": {
+"m": [
+"pirate @ Ship",
+"thief @ Bandit hideout",
+"pawnbroker @ Shop"
+],
+"w": [
+"thief @ Bandit hideout",
+"smuggler @ Bandit hideout",
+"fence @ Market"
+]
+},
+"sourpuss": {
+"m": [
+"pawnbroker @ Shop",
+"fortune teller @ Circus",
+"rat catcher @ Town house"
+],
+"w": [
+"fortune teller @ Market",
+"fence @ Shop",
+"pawnbroker @ Shop"
+]
+},
+"cynic": {
+"m": [
+"detective @ Town house",
+"pawnbroker @ Shop",
+"fence @ Shop"
+],
+"w": [
+"detective @ Town house",
+"fence @ Shop",
+"card dealer @ Tavern"
+]
+},
+"deadpan snarker": {
+"m": [
+"court jester @ Castle",
+"detective @ Town house",
+"card dealer @ Tavern"
+],
+"w": [
+"court jester @ Castle",
+"smuggler @ Harbour",
+"pawnbroker @ Shop"
+]
+},
+"curmudgeon": {
+"m": [
+"relic dealer @ Shop",
+"retiree @ Village",
+"locksmith @ Shop"
+],
+"w": [
+"relic dealer @ Shop",
+"pawnbroker @ Shop",
+"retiree @ Village"
+]
+},
+"shundere": {
+"m": [
+"stage magician @ Theatre",
+"court jester @ Castle",
+"locksmith @ Shop"
+],
+"w": [
+"stage magician @ Circus",
+"fortune teller @ Market",
+"card dealer @ Tavern"
+]
+},
+"delinquent": {
+"m": [
+"thief @ Bandit hideout",
+"pirate @ Ship",
+"masked avenger @ Town house"
+],
+"w": [
+"thief @ Bandit hideout",
+"rat catcher @ Harbour",
+"smuggler @ Bandit hideout"
+]
+},
+"smug tease": {
+"m": [
+"card dealer @ Tavern",
+"stage magician @ Theatre",
+"gambler @ Tavern"
+],
+"w": [
+"fortune teller @ Circus",
+"hypnotist @ Circus",
+"gambler @ Tavern"
+]
+},
+"tease": {
+"m": [
+"court jester @ Castle",
+"hypnotist @ Circus",
+"card dealer @ Tavern"
+],
+"w": [
+"court jester @ Castle",
+"card dealer @ Tavern",
+"stage magician @ Circus"
+]
+},
+"hothead": {
+"m": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"rat catcher @ Harbour"
+],
+"w": [
+"pirate @ Ship",
+"gem hunter @ Mining town",
+"gambler @ Tavern"
+]
+},
+"envious one": {
+"m": [
+"pawnbroker @ Shop",
+"thief @ Town house",
+"fence @ Market"
+],
+"w": [
+"thief @ Town house",
+"pawnbroker @ Shop",
+"fence @ Shop"
+]
+},
+"sadist": {
+"m": [
+"rat catcher @ Town house",
+"hypnotist @ Theatre",
+"pawnbroker @ Shop"
+],
+"w": [
+"hypnotist @ Theatre",
+"rat catcher @ Town house",
+"card dealer @ Tavern"
+]
+},
+"yandere": {
+"m": [
+"detective @ Town house",
+"hypnotist @ Circus",
+"locksmith @ Workshop"
+],
+"w": [
+"fortune teller @ Cave home",
+"hypnotist @ Circus",
+"detective @ Town house"
+]
+},
+"psycho": {
+"m": [
+"rat catcher @ Harbour",
+"pirate @ Ship",
+"stage magician @ Circus"
+],
+"w": [
+"rat catcher @ Harbour",
+"stage magician @ Circus",
+"thief @ Bandit hideout"
+]
+},
+"blood knight": {
+"m": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"pirate @ Ship",
+"masked avenger @ Town house",
+"thief @ Bandit hideout"
+]
+},
+"masochist": {
+"m": [
+"gem hunter @ Mining town",
+"court jester @ Castle",
+"rat catcher @ Harbour"
+],
+"w": [
+"court jester @ Castle",
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins"
+]
+},
+"affably evil": {
+"m": [
+"pawnbroker @ Shop",
+"smuggler @ Harbour",
+"hypnotist @ Theatre"
+],
+"w": [
+"fence @ Shop",
+"fortune teller @ Market",
+"smuggler @ Harbour"
+]
+},
+"vengeful": {
+"m": [
+"detective @ Town house",
+"masked avenger @ Town house",
+"pirate @ Ship"
+],
+"w": [
+"detective @ Town house",
+"masked avenger @ Town house",
+"card dealer @ Tavern"
+]
+},
+"berserker": {
+"m": [
+"gem hunter @ Mining town",
+"retiree @ Fishing village",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"gem hunter @ Mining town",
+"treasure hunter @ Old ruins",
+"retiree @ Garden cottage"
+]
+},
+"loose cannon": {
+"m": [
+"pirate @ Ship",
+"treasure hunter @ Old ruins",
+"thief @ Bandit hideout"
+],
+"w": [
+"treasure hunter @ Old ruins",
+"smuggler @ Harbour",
+"gambler @ Tavern"
+]
+},
+"ruthless pragmatist": {
+"m": [
+"smuggler @ Bandit hideout",
+"rat catcher @ Harbour",
+"fence @ Shop"
+],
+"w": [
+"smuggler @ Harbour",
+"rat catcher @ Town house",
+"pawnbroker @ Shop"
+]
+},
+"knight templar": {
+"m": [
+"masked avenger @ Town house",
+"detective @ Town house",
+"rat catcher @ Harbour"
+],
+"w": [
+"masked avenger @ Town house",
+"detective @ Town house",
+"rat catcher @ Town house"
+]
+},
+"mad scientist": {
+"m": [
+"hypnotist @ Circus",
+"locksmith @ Workshop",
+"stage magician @ Theatre"
+],
+"w": [
+"hypnotist @ Circus",
+"stage magician @ Theatre",
+"rat catcher @ Harbour"
+]
+},
+"obsessive": {
+"m": [
+"relic dealer @ Shop",
+"gem hunter @ Cave home",
+"thief @ Town house"
+],
+"w": [
+"relic dealer @ Shop",
+"treasure hunter @ Open road",
+"fence @ Market"
+]
+},
+"trickster": {
+"m": [
+"stage magician @ Circus",
+"court jester @ Castle",
+"smuggler @ Harbour"
+],
+"w": [
+"court jester @ Castle",
+"thief @ Town house",
+"hypnotist @ Circus"
+]
+},
+"schemer": {
+"m": [
+"smuggler @ Bandit hideout",
+"fence @ Shop",
+"card dealer @ Tavern"
+],
+"w": [
+"fortune teller @ Market",
+"smuggler @ Harbour",
+"fence @ Shop"
+]
+},
+"manipulator": {
+"m": [
+"hypnotist @ Theatre",
+"fortune teller @ Circus",
+"pawnbroker @ Shop"
+],
+"w": [
+"hypnotist @ Theatre",
+"fortune teller @ Market",
+"fence @ Shop"
+]
+},
+"rogue": {
+"m": [
+"thief @ Town house",
+"smuggler @ Harbour",
+"treasure hunter @ Old ruins"
+],
+"w": [
+"thief @ Town house",
+"masked avenger @ Town house",
+"gambler @ Tavern"
+]
+},
+"flatterer": {
+"m": [
+"fortune teller @ Market",
+"court jester @ Castle",
+"fence @ Market"
+],
+"w": [
+"fortune teller @ Circus",
+"court jester @ Castle",
+"relic dealer @ Shop"
+]
+},
+"two-faced": {
+"m": [
+"fence @ Market",
+"fortune teller @ Market",
+"pawnbroker @ Shop"
+],
+"w": [
+"fence @ Shop",
+"card dealer @ Tavern",
+"fortune teller @ Market"
+]
+},
+"smooth talker": {
+"m": [
+"fence @ Market",
+"smuggler @ Harbour",
+"relic dealer @ Shop"
+],
+"w": [
+"fence @ Market",
+"fortune teller @ Market",
+"smuggler @ Harbour"
+]
+},
+"opportunist": {
+"m": [
+"fence @ Market",
+"smuggler @ Harbour",
+"gambler @ Tavern"
+],
+"w": [
+"fence @ Market",
+"pawnbroker @ Shop",
+"smuggler @ Harbour"
+]
+},
+"heartless sellsword": {
+"m": [
+"smuggler @ Bandit hideout",
+"thief @ Bandit hideout",
+"rat catcher @ Harbour"
+],
+"w": [
+"smuggler @ Bandit hideout",
+"fence @ Shop",
+"thief @ Town house"
+]
+},
+"mercenary professional": {
+"m": [
+"smuggler @ Harbour",
+"pawnbroker @ Shop",
+"fence @ Market"
+],
+"w": [
+"smuggler @ Harbour",
+"pawnbroker @ Shop",
+"pirate @ Ship"
+]
+},
+"miser": {
+"m": [
+"pawnbroker @ Shop",
+"fence @ Shop",
+"relic dealer @ Shop"
+],
+"w": [
+"pawnbroker @ Shop",
+"fence @ Shop",
+"gem hunter @ Cave home"
+]
+},
+"kanedere": {
+"m": [
+"fence @ Market",
+"gem hunter @ Mining town",
+"rich idler @ Manor"
+],
+"w": [
+"rich idler @ Manor",
+"pawnbroker @ Shop",
+"thief @ Town house"
+]
+},
+"freeloader": {
+"m": [
+"rich idler @ Manor",
+"court jester @ Castle",
+"card dealer @ Tavern"
+],
+"w": [
+"rich idler @ Manor",
+"fortune teller @ Market",
+"court jester @ Castle"
+]
+},
+"gambler": {
+"m": [
+"gambler @ Tavern",
+"card dealer @ Tavern",
+"treasure hunter @ Open road"
+],
+"w": [
+"gambler @ Tavern",
+"card dealer @ Tavern",
+"gem hunter @ Mining town"
+]
+},
+"spendthrift": {
+"m": [
+"fence @ Market",
+"gambler @ Tavern",
+"rich idler @ Manor"
+],
+"w": [
+"fence @ Market",
+"relic dealer @ Shop",
+"gambler @ Tavern"
+]
+},
+"glutton": {
+"m": [
+"card dealer @ Tavern",
+"court jester @ Castle",
+"smuggler @ Harbour"
+],
+"w": [
+"smuggler @ Harbour",
+"card dealer @ Tavern",
+"rich idler @ Manor"
+]
+},
+"foodie": {
+"m": [
+"smuggler @ Harbour",
+"retiree @ Fishing village",
+"treasure hunter @ Open road"
+],
+"w": [
+"smuggler @ Harbour",
+"treasure hunter @ Open road",
+"card dealer @ Tavern"
+]
+},
+"slacker": {
+"m": [
+"rich idler @ Manor",
+"retiree @ Fishing village",
+"hypnotist @ Circus"
+],
+"w": [
+"rich idler @ Manor",
+"fortune teller @ Circus",
+"retiree @ Hot spring"
+]
+},
+"laid-back": {
+"m": [
+"retiree @ Fishing village",
+"gem hunter @ Cave home",
+"card dealer @ Tavern"
+],
+"w": [
+"retiree @ Hot spring",
+"relic dealer @ Old ruins",
+"hypnotist @ Circus"
+]
+},
+"nemuidere": {
+"m": [
+"hypnotist @ Circus",
+"retiree @ Hot spring",
+"fortune teller @ Cave home"
+],
+"w": [
+"rich idler @ Manor",
+"hypnotist @ Circus",
+"fortune teller @ Cave home"
+]
+},
+"drunkard": {
+"m": [
+"pirate @ Ship",
+"gambler @ Tavern",
+"smuggler @ Harbour"
+],
+"w": [
+"pirate @ Ship",
+"card dealer @ Tavern",
+"smuggler @ Harbour"
+]
+},
+"soft-hearted sellsword": {
+"m": [
+"pawnbroker @ Shop",
+"masked avenger @ Town house",
+"smuggler @ Harbour"
+],
+"w": [
+"pawnbroker @ Shop",
+"masked avenger @ Town house",
+"detective @ Town house"
+]
+},
+"zealot": {
+"m": [
+"relic dealer @ Shop",
+"rat catcher @ Town house",
+"masked avenger @ Town house"
+],
+"w": [
+"relic dealer @ Shop",
+"treasure hunter @ Old ruins",
+"masked avenger @ Town house"
+]
+},
+"crusader": {
+"m": [
+"masked avenger @ Town house",
+"treasure hunter @ Old ruins",
+"relic dealer @ Old ruins"
+],
+"w": [
+"masked avenger @ Town house",
+"treasure hunter @ Old ruins",
+"rat catcher @ Harbour"
+]
+},
+"knight in shining armor": {
+"m": [
+"masked avenger @ Town house",
+"treasure hunter @ Old ruins",
+"detective @ Town house"
+],
+"w": [
+"masked avenger @ Town house",
+"treasure hunter @ Open road",
+"detective @ Town house"
+]
+},
+"honor-bound": {
+"m": [
+"pawnbroker @ Shop",
+"detective @ Town house",
+"locksmith @ Workshop"
+],
+"w": [
+"pawnbroker @ Shop",
+"masked avenger @ Town house",
+"locksmith @ Workshop"
+]
+},
+"braggart": {
+"m": [
+"relic dealer @ Shop",
+"stage magician @ Circus",
+"court jester @ Castle"
+],
+"w": [
+"relic dealer @ Shop",
+"gambler @ Tavern",
+"hypnotist @ Theatre"
+]
+},
+"paper tiger": {
+"m": [
+"pawnbroker @ Shop",
+"card dealer @ Tavern",
+"locksmith @ Shop"
+],
+"w": [
+"fence @ Market",
+"card dealer @ Tavern",
+"rat catcher @ Town house"
+]
+},
+"chuunibyou": {
+"m": [
+"fortune teller @ Cave home",
+"masked avenger @ Town house",
+"stage magician @ Circus"
+],
+"w": [
+"hypnotist @ Circus",
+"fortune teller @ Cave home",
+"relic dealer @ Shop"
+]
+},
+"chuunibyou hero": {
+"m": [
+"masked avenger @ Town house",
+"treasure hunter @ Old ruins",
+"stage magician @ Theatre"
+],
+"w": [
+"masked avenger @ Town house",
+"treasure hunter @ Open road",
+"stage magician @ Circus"
+]
+},
+"chuunibyou villain": {
+"m": [
+"hypnotist @ Theatre",
+"stage magician @ Circus",
+"pirate @ Ship"
+],
+"w": [
+"hypnotist @ Theatre",
+"stage magician @ Theatre",
+"smuggler @ Bandit hideout"
+]
+},
+"mood swinger": {
+"m": [
+"gambler @ Tavern",
+"stage magician @ Theatre",
+"fortune teller @ Circus"
+],
+"w": [
+"fortune teller @ Circus",
+"gambler @ Tavern",
+"court jester @ Castle"
+]
+},
+"stepford smiler": {
+"m": [
+"fortune teller @ Market",
+"stage magician @ Theatre",
+"card dealer @ Tavern"
+],
+"w": [
+"stage magician @ Theatre",
+"court jester @ Castle",
+"pawnbroker @ Shop"
+]
+},
+"crybaby": {
+"m": [
+"locksmith @ Shop",
+"pawnbroker @ Shop",
+"card dealer @ Tavern"
+],
+"w": [
+"locksmith @ Shop",
+"fortune teller @ Market",
+"pawnbroker @ Shop"
+]
+},
+"bard": {
+"m": [
+"court jester @ Castle",
+"pirate @ Ship",
+"treasure hunter @ Open road"
+],
+"w": [
+"court jester @ Castle",
+"card dealer @ Tavern",
+"treasure hunter @ Open road"
+]
+},
+"lecher": {
+"m": [
+"retiree @ Hot spring",
+"fortune teller @ Circus",
+"card dealer @ Tavern"
+],
+"w": [
+"retiree @ Hot spring",
+"fortune teller @ Market",
+"stage magician @ Circus"
+]
+},
+"lusty": {
+"m": [
+"pirate @ Ship",
+"card dealer @ Tavern",
+"gambler @ Tavern"
+],
+"w": [
+"pirate @ Ship",
+"card dealer @ Tavern",
+"fortune teller @ Circus"
+]
+},
+"casanova": {
+"m": [
+"thief @ Town house",
+"card dealer @ Tavern",
+"smuggler @ Harbour"
+],
+"w": [
+"gambler @ Tavern",
+"hypnotist @ Theatre",
+"thief @ Town house"
+]
+},
+"femme fatale": {
+"w": [
+"thief @ Town house",
+"hypnotist @ Theatre",
+"gambler @ Tavern"
+]
+},
+"yottadere": {
+"m": [
+"card dealer @ Tavern",
+"fortune teller @ Circus",
+"pirate @ Ship"
+],
+"w": [
+"card dealer @ Tavern",
+"fortune teller @ Market",
+"retiree @ Fishing village"
+]
+},
+"kekkondere": {
+"m": [
+"fortune teller @ Market",
+"pawnbroker @ Shop",
+"gem hunter @ Mining town"
+],
+"w": [
+"fortune teller @ Market",
+"pawnbroker @ Shop",
+"gem hunter @ Cave home"
+]
+},
+"shameless flirt": {
+"m": [
+"card dealer @ Tavern",
+"fortune teller @ Circus",
+"stage magician @ Theatre"
+],
+"w": [
+"card dealer @ Tavern",
+"stage magician @ Theatre",
+"gambler @ Tavern"
+]
+},
+"secret pervert": {
+"m": [
+"pawnbroker @ Shop",
+"fence @ Shop",
+"detective @ Town house"
+],
+"w": [
+"fence @ Shop",
+"pawnbroker @ Shop",
+"locksmith @ Shop"
+]
+}
+}

@@ -484,7 +484,7 @@
 |---|---|---|---|---|
 | 1 | New jobs | a job, its homes, skills, level | 262 | **final** |
 | 2 | Home types | a home, what it looks like, its zones | 43 | **final** |
-| 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job and home; **no zone** (4187) | 39,690 | **being made** (E-0778 `lives.py`), a skill and level at a time |
+| 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job and home; **no zone** (4187) | 39,690 | **made** (E-0778 `lives.py`, `lives/`), a skill and level at a time |
 | 4 | **The concept of each life** (the designer, 4194) | a row of table 3: one plain sentence, who this person is in this job and why it is right for them: "a haughty ojou-sama who learns that cooking is rewarding" | 39,690 | after 3; a few by the real writer first |
 | 5 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer, before any big run |
 | 6 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
