@@ -161,6 +161,13 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 | `apps/game` | `Screen<TView>`: gets a view, draws it, and is called again only when that view is another. `Kit`: the pieces of paper, buttons, cards. `Pictures`: the loader. `Playback`: plays facts (a quest, a fight, the week), sorted by scene and not by time, since it has the whole week before it starts; it also hears each accepted command, for some have a sound and no fact. **Dice for show** (which comment is heard, which greeting) are the app's own, never the game's. The app also takes the painting of the fort at `TierReached` and keeps it beside the save | A screen reads its view and sends commands. It works nothing out |
 | `services/ai` | the server | Knows only the forms of the requests |
 
+**How a session works** *(Claude's, 2.6)*: commands run on the caller's thread; two workers stand beside it, one for slow answers, one for weeks and files. A screen asks `Moment` once a picture: another number, and something may look different.
+- **The week:** `BeginWeek` saves and starts working it out; `Week` is empty until it is there, then the playback shows it; `ArriveHome` makes its end the game. Until then every command and save is refused.
+- **What is saved without asking:** before and after each week, on leaving, and with a command once a minute has passed, so a crash costs a minute. The three starts of weeks besides.
+- **A save opened with other content** is looked through once: a key that leads nowhere refuses it with its name, instead of breaking in the middle.
+- **An error** in a command, a week or an answer is thrown once and leaves the game as it was. `Report` writes down the start of the week and every command since, with the broken one, and `PlayAgain` plays it.
+- **What enters the Profile** the modules say with a `ProfileRule`: this fact, these names.
+
 One step of inheritance is allowed, where a frame calls us back: `Module`, `Screen`. Everything else is put together from parts.
 
 ## 7. What we leave out, and why

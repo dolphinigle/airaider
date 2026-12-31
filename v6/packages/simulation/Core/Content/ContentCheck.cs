@@ -34,6 +34,10 @@ public static class ContentCheck
         .Where(key => key.Length > 0 && !rules.All.AllContent.Any(kind => key.StartsWith(kind.Path + "/", StringComparison.Ordinal) && kind.Has(key[(kind.Path.Length + 1)..])))
         .Select(key => new Fault("keys.lock", 0, key, "This key stood in a released build and is gone."));
 
+    /// <summary>What a loaded state points at and content no longer has.</summary>
+    internal static IEnumerable<string> DeadKeysIn(Rules rules, GameState state) =>
+        rules.Parts.SelectMany(part => Look(state.Get(part), part.Name, value => DeadKeys(rules.All, value)));
+
     private static Seq<Fault> InEveryRow(Rules rules, Func<object, IEnumerable<string>> look) => (
         from kind in rules.All.AllContent
         from row in kind.All

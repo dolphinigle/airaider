@@ -23,6 +23,7 @@ public sealed class Rules
     }
 
     internal Registry All => _all;
+    internal ImmutableArray<Part> Parts => _parts;
     /// <summary>How this game's things are written in content and saves.</summary>
     internal JsonSerializerOptions Form { get; }
 
