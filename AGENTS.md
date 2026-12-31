@@ -2,7 +2,7 @@
 
 Shared working rules for coding agents in this repo. `CLAUDE.md` points here so Claude Code follows the same rules. **New here? Read `docs/NOW.md`, `docs/vision.md`, and `docs/README.md`.**
 
-> **v6 is the real game, not a prototype: what is built here ships on Steam.** Everybody calls it "v6"; its version number starts at **0.6** (D-1103 point 4148). Write v6 from scratch for the Steam release, system by system, with no vertical slice (D-1103 point 3842): [how v6 is built](docs/design/v6-build.md). Its first principle: the code stays easy to maintain ([v6-foundations.md](docs/design/v6-foundations.md) section 0). Whatever below speaks of a prototype is about v5, which is over. See the [v6 architecture decision](docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md).
+> **v6 is the real game, not a prototype: what is built here ships on Steam.** Everybody calls it "v6"; its first build is **0.6.0** (D-1103 point 4148). Write v6 from scratch for the Steam release, system by system, with no vertical slice (D-1103 point 3842): [how v6 is built](docs/design/v6-build.md). Its first principle: the code stays easy to maintain ([v6-foundations.md](docs/design/v6-foundations.md) section 0). Whatever below speaks of a prototype is about v5, which is over. See the [v6 architecture decision](docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md).
 
 > **The designer's first message in a fresh session is "go": read [docs/v6-go.md](docs/v6-go.md) and begin building v6** (D-1103 point 4079).
 
