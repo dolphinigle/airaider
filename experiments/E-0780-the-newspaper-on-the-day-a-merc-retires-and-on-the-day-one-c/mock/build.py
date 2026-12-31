@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""The paper on retirement and return day -> raw/play/. nice python3 mock/build.py [code]. Nothing is drawn: the accepted paper (E-0764 g-3, g-1) with its middle emptied by its own bare paper; homes E-0779, E-0553; people the game's sprites; faces and icons E-0776's."""
+import base64, glob, io, json, os, re, shutil, sys
+import numpy as np
+from PIL import Image, ImageFilter
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/play/'
+shutil.copy('mock/index.html', O + 'index.html')
+if 'code' in sys.argv: sys.exit()
+for f in ('mw.woff2', 'mwi.woff2'): shutil.copy(X('0777') + 'raw/play/' + f, O + f)
+def paper(src, L, T, R, B):
+    g = Image.open(X('0764') + f'raw/pics/{src}.png').convert('RGB'); a = np.asarray(g, float); gr = np.asarray(g.convert('L').filter(ImageFilter.GaussianBlur(1)), float)
+    for h, w in ((110, 200), (90, 160), (60, 120), (44, 90)):
+        s, y, x = min((gr[y:y+h, x:x+w].std() + (99 if gr[y:y+h, x:x+w].mean() < 200 else 0), y, x) for y in range(220, 930 - h, 6) for x in range(300, 1650 - w, 10))
+        if s < 4: break
+    print(src, 'bare paper', x, y, w, h, round(s, 1)); p = a[y:y+h, x:x+w]; p = np.concatenate([p, p[:, ::-1]], 1); p = np.concatenate([p, p[::-1]], 0)
+    g.paste(Image.fromarray(np.tile(p, ((B-T)//p.shape[0]+1, (R-L)//p.shape[1]+1, 1))[:B-T, :R-L].astype('uint8')), (L, T)); return g
+paper('g-3', 304, 212, 1296, 939).save(O + 'paper.webp', quality=93); paper('g-1', 805, 212, 1296, 939).save(O + 'paper-event.webp', quality=93)
+# the pointing hand of TO THE HOLD: its light ink, in the black block at the right column's foot
+from scipy import ndimage as N
+a = np.asarray(Image.open(X('0764') + 'raw/pics/g-3.png').convert('L'), float)[835:906, 1570:1655]; l, n = N.label(N.binary_dilation(a > 120, iterations=2)); big = max(range(1, n + 1), key=lambda i: ((l == i) & (a > 120)).sum() * (N.find_objects(l)[i-1][1].start > 4)); q = N.find_objects(l)[big-1]
+m = np.clip((a - 60) / 130, 0, 1) * (l == big); print('hand', q); h = np.zeros((*m.shape, 4), 'uint8'); h[..., :3] = (243, 230, 200); h[..., 3] = m * 255; Image.fromarray(h[q]).resize(((q[1].stop - q[1].start) * 2, (q[0].stop - q[0].start) * 2), Image.LANCZOS).save(O + 'hand.png')
+for k, f in dict(farm=X('0779') + 'raw/pics/farm.png', bakery=X('0779') + 'raw/pics/bakery-1-far.png', cave=X('0553') + 'raw/retire/first/retire-cave-home.png').items():
+    im = Image.open(f).convert('RGB'); print(k, im.size); im.resize((1400, round(1400 * im.height / im.width)), Image.LANCZOS).save(O + k + '.webp', quality=90)
+s = open(X('0776') + 'raw/play/room-art.js').read()
+for k, n in dict(bed='bed', morale='morale', mail='mail', join='join', f9='dagg', f25='lugga', f14='vildrid', f4='silvan', f23='thessa', f22='zhibiao').items():
+    d = re.search(rf'"{k}":\s*"data:[^,]+,([^"]+)"', s); im = Image.open(io.BytesIO(base64.b64decode(d[1]))); print(k, im.size, im.mode); im.save(O + f'i-{n}.webp', quality=92)
+S = '/mnt/work/airaider/airaider-sprites-v6/cast/'; P = {}
+for n, i, cm in (('dagg', 'orc-man--leadership-5', 194), ('lugga', 'orc-woman--lore-3', 177), ('vildrid', 'northerner-woman--nature-3', 168)):
+    j = json.load(open(S + i + '.json')); im = Image.open(S + i + '.webp').convert('RGBA'); p = j['poses']['walk']; x, y, x2, y2 = p['box']; im.crop((x, y, x2, y2)).save(O + n + '.webp', quality=93); P[n] = [x2-x, y2-y, j['pxPerCm'], *p['points']['ground'], cm]
+print(json.dumps(P))

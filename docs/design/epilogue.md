@@ -511,5 +511,6 @@
 
 ## Still to design
 
+- **The paper on that day and on the day they come back: a mock waits for the designer** (E-0780, https://claude.ai/artifact/LtXLrvtXwKvJeWt34wX5Kk).
 - The epilogue's own screen: another session makes the mock (4212).
 - The picture when they come back (4164: the same place or an alternate one); letters and visits afterwards: written, one event a home (4199; E-0553 `table/homes/`).
