@@ -654,4 +654,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0776](E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/) | "Inside the Holiday Room and the Mail Room: their screens as a mock, their goals, and the building tree with both" | lab | running |  | 2026-12-31 |
 | [E-0777](E-0777-one-screen-for-every-list-of-people-in-v6-cards-or-rows-a-ca/) | One screen for every list of people in v6: cards or rows, a card of its own kind for mercs, thralls, captives and the retired | lab | done | "Yes: one card in the code with a paper for each kind, in three menus, cards first and the accepted rows beside them; both paintings accepted (D-1103 point 4186)" | 2026-12-31 |
 | [E-0778](E-0778-the-epilogue-of-a-retired-merc-the-new-jobs-the-homes-and-wh/) | "The epilogue of a retired merc: the new jobs, the homes and what is written" | research | running |  | 2026-12-31 |
+| [E-0779](E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/) | The homes of the retired: a picture behind each, in the fort rooms' style | lab | running |  | 2026-12-31 |
 <!-- index:end -->

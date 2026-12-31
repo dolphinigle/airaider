@@ -17,7 +17,7 @@
 
 **No drawing needed:** the vacation icon and the Holiday Room's sign (the finished hammock, E-0670 `standin-holiday-room`), Thralls Welcome's icon, the mood "Came back from retirement" (the Retire icon), tiers 5 and 6 (tier 4 stands in, point 2444).
 
-**Drawn elsewhere:** the letters' own pieces (paper, stamps, wax heart, tape, clip, postmark, counter, the sleeping pigeon) by v6's implementor, properly and never cut out of the painting (concept-art.md "For every screen"); the 43 homes of the retired, two pictures each, folder 4 (epilogue.md, B60); the events' pictures, folder 2.
+**Drawn elsewhere:** the letters' own pieces (paper, stamps, wax heart, tape, clip, postmark, counter, the sleeping pigeon) by v6's implementor, properly and never cut out of the painting (concept-art.md "For every screen"); the 43 homes of the retired, E-0779 (point 4197); the events' pictures, folder 2.
 
 ## Before drawing
 

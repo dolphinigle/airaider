@@ -19,7 +19,7 @@
 
 **With AI on, the AI writes the new job and the home too** (the designer, 4174). *Claude's:* it also names one home type of the list, so that the picture fits; the job and the home's own words are free. The lists below are what the game uses with AI off.
 
-**Each home type has two pictures:** one for the event of retiring there, and one cute woodcut for the Mail Room, in which the merc's own sprite moves. Neither is drawn before the list is accepted and the look of the letters page is.
+**Each home type has two pictures:** one for the event of retiring there, and one cute woodcut for the Mail Room, in which the merc's own sprite moves. Neither is drawn before the list is accepted and the look of the letters page is. **The Mail Room's picture is in the fort rooms' style, not a woodcut, the retiree in the centre of the image (the designer, 4197):** all 43 rows and prompts and two pilots are in [E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md), folder 3's.
 
 ## The letter: four parts (the designer, 4175, 4177)
 
@@ -491,7 +491,7 @@
 | 7 | What I do now | a row of table 4, written from its concept | 39,690 | the same run |
 | 8 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
 | 9 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 6 to 8 |
-| 10 | Home pictures: what each shows | a home, for the event and for the woodcut | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
+| 10 | Home pictures: what each shows | a home; the Mail Room's 43 are written ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md), 4197), the event's are not | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
 | 11 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
 
 6 to 8 are about three and a half hours at the pace of E-0761 (47,880 stories in two hours), on the Claude subscription. How that run was done: E-0761 README, `stories.py`, `go_stories.sh`.
