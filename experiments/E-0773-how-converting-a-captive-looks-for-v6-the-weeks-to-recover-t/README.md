@@ -33,6 +33,10 @@ Page: https://claude.ai/artifact/W1uLT4eiT1AqgywdUHuiQ1 (slug `eaf94620-9c85-440
 - **Tight:** on the two fullest pages (three injuries, relic, every mood) the block shows the traits as pictures only, and the Morale list scrolls by one to three rows while they recover.
 - *Stand-ins:* the captives' levels, teachers, who recovers.
 
+**Changed by the designer (point 4117):** the teaching screen's rows had no traits and no attributes, nor had E-0721's; now every row of the three lists is name, traits, attributes, skills. Make a thrall and Win over at the right edge, no "Captive" label. `look.cjs` now also measures whether a row's parts run into each other (none do) and where the buttons end (9 px from the edge in every row).
+
+**Accepted (point 4119), with the table's two buttons as icons alone and the merc/thrall list in the captives' structure:** `mock/rows.css` is the one row; `node mock/cols.cjs raw/play` measures the columns of the three lists (the same places; teaching the same at its scale).
+
 ## Next
 
-Nothing. The pictures and the notes for the implementor: concept-art.md "Converting a captive".
+Nothing. The notes for the implementor: concept-art.md "Converting a captive".

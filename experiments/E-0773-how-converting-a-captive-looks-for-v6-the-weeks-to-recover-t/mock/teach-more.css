@@ -1,5 +1,6 @@
 nav .sel{background:#ffe9a8;color:#1c140c}
 #K .bt:has(.two){grid-template-rows:auto auto auto minmax(0,1fr) auto auto}#K:has(.two) .sp{height:300px}#K:has(.two) .bt{top:310px}#K:has(.two) .cap{padding-top:50px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.two button{height:54px;border:2.500px solid #8a6a3c;border-radius:10px;background:#fffaeb;display:flex;align-items:center;justify-content:center;gap:8px;font-size:23px;font-weight:800}.two img{width:44px;height:40px;object-fit:contain}.two button[aria-pressed=true]{background:#ffe9a8;outline:3px solid #2f2015;outline-offset:-2px}.two button:hover{background:#fff3cf}
-.cv span{display:flex;align-items:center;gap:3px;font-size:21px;font-weight:800}#g .cv img{height:36px;width:auto;max-width:42px}#g .cv img+img{height:28px}
 #K .go:disabled{background:#8a7f6d;cursor:default;filter:none}.aw.none{color:#86130b}
+/* a captive's two buttons, icons alone, at the right edge */
+#g{--own:54px}.rw.cpt .sks{grid-column:6/8;padding-right:7px}.rw .sk.sm{width:56px}.rw .sp0{flex:1;width:0!important}.rw .cv{width:78px;flex:none}#g .rw .cv img{height:50px;width:auto;max-width:62px}

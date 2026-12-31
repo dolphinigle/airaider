@@ -381,7 +381,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | Events' pictures | men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
 | Looks | 328 new (246 mercs, 82 combat thralls; E-0763, table not yet accepted); then `tools/look-likes/likes.py update`, background, sounds, marks | 7 |
 | Marks | `raw:E-0737/data2` (3,599 of 6,222 today), enemies, envoys, curios; form B35 | the media tool |
-| Voices | 245 sets (3 of them B37), envoys (B39), foes (B36), curios (B41) | 8 |
+| Voices | 245 sets (3 of them B37), envoys (B39), curio people (done); foes have sound effects | 8 |
 
 ## 6. The check before every build
 
@@ -401,7 +401,7 @@ It runs on the result of all layers, in seconds, and names file, line and row. *
 
 ## 7. Missing or contradictory today
 
-Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B36, B37, B39, B41, C1, C2, C28. **Below only what no list has.**
+Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B37, B39, C1, C2, C28. **Below only what no list has.**
 
 | | What | Who | How big |
 |---|---|---|---|
