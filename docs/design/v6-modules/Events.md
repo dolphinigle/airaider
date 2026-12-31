@@ -234,7 +234,7 @@ Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopen
 
 **Raids** (`P.threats`)
 
-15. **The clock runs while held Prestige is 83 or more (or would be, with everybody home), or any faction has less than 0 favour.** The first raid comes in the week it starts running, then 15 to 21 weeks after the last. Who: bandits, slavers, rogue soldiers, tribal raiders, wild beasts, greenskins. (609, 2701; `raidFromHeld`) While the clock doesn't run none comes; one that was due meanwhile comes in the week it runs again. (v5 `threats.ts` `weekThreat`)
+15. **The clock runs while held Prestige is 83 or more (or would be, with everybody home), or any faction has less than 0 favour.** The first raid comes in the week it starts running, then **21 to 27 weeks after the last, 24 on average** (4235; v5: 15 to 21, `raidEvery`). Who: bandits, slavers, rogue soldiers, tribal raiders, wild beasts, greenskins. (609, 2701; `raidFromHeld`) While the clock doesn't run none comes; one that was due meanwhile comes in the week it runs again. (v5 `threats.ts` `weekThreat`)
 16. **A card for 4 weeks, this one counted; one try.** At most medium, at the world's level; fought at home, in the fort's own rooms. In its last week the small news warns; not for debt collectors. (1711) *Test:* comes in week 20: may be fought until week 23.
 17. **Left or lost, the raiders come: a MUST the week after.** They take gold: 1.4 times what the card pays (its loot counted in gold), never more than there is; and every merc is *Raided*: −10 Morale, down to −40 by the share that couldn't be paid; it fades over 8 weeks. *Test:* pay 300: 420 gold. With 500 held: 80 left, −10. With 210 held: 0 left, half unpaid: −10 − 30 × 0.5 = −25.
 18. **Won: nothing more.** The card pays like any quest.
@@ -261,6 +261,7 @@ Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopen
 - Single "moments" of mercs in the week's end: gone.
 - "Coming up", rumours and the Market shut by an event: not in the new list.
 - The raiders are v6's own six, Greenskins among them (2701).
+- Raiders come every 21 to 27 weeks, not 15 to 21 (4235).
 - Which event comes: v5 throws the reward first; v6 only star and side, then all alike but for the outliers (3984).
 - Weddings, pregnancy, birth, first birthday and return are events (4001 to 4017).
 

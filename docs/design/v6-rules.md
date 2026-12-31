@@ -13,6 +13,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The Farm makes no food in winter, so for all 4 weeks of it.** *v5: The same, for 3 weeks.* (3736)
 - **The first week of the year has no events. Its newspaper is a special edition about the year before.** Only what can’t wait still comes then, such as a raid. Everything else waits a week. *v5: A week like any other.* (3419)
 - **Each week shows one kind of event, in this order: first what must happen now (a raid, a debt collector, an escape), else the next one waiting in line, else a random one.** *v5: A raid waits for a free week.* (3433)
+- **Raiders come about every 24 weeks (21 to 27).** *v5: About every 18 (15 to 21).* (4235)
 - **v6 has its own list of more than 6,000 events. None of v5’s come along.** *v5: About 2,200 others.* (2308)
 - **What a waiting event brings comes with it, never before: the recruit, the relic, the war.** (3435)
 - **Dismissing a merc or letting a captive go happens at End week.** Until then the player can take it back, and they keep their bed or cell, their job and their relic. *v5: They are gone at once.* (2197)
