@@ -19,16 +19,17 @@ Read this before designing or filling ANY content table (places, curios, units, 
 
 **Before a table for something an older version already had, read how that version made it** (pt 2668: "i think you must first look how we generated the room / locations in v5, there are some useful things there too"): its brief, its accepted rows, the designer's points on it.
 
-## The eight rules
+## The nine rules
 
 1. **Start with the concept.** One plain sentence that says what the thing is. Everything else in the row comes from it.
-2. **Agree on the concepts alone** (pt 1750). No details, numbers or picture words until the concept table is accepted.
-3. **One table answers one question.** What is it? Then: what is in it? Then: how is it painted? Never all in one pass.
-4. **No column that forces an answer.** If some rows have no natural answer, the column is optional or gone.
-5. **It makes sense before it is different** (pts 1733, 1735). Nothing odd is added to be interesting or unique.
-6. **One writer, side by side** (pts 1749, 1751). An AI plans a whole group together. Code never picks or joins the words; it only counts.
-7. **Plain names** (pt 2413). Somebody who hears only the name knows what it is.
-8. **Short prompts** (pts 1764, 2401, 2471). Say what the thing is, then let the painter do the rest.
+2. **A concept is ALWAYS plain, NEVER clever** (pt 4207, the designer: "NEVER clever things on the concept. concept ALWAYS plain"; "opus ability to write clever detial is terrible"). It says the one simple idea in general words: "a haughty lady who learns that cooking is rewarding". No witty turn, no surprising detail, no little story. Whoever writes or paints from it puts in the proper things. **Every prompt that asks an AI for concepts says this.**
+3. **Agree on the concepts alone** (pt 1750). No details, numbers or picture words until the concept table is accepted.
+4. **One table answers one question.** What is it? Then: what is in it? Then: how is it painted? Never all in one pass.
+5. **No column that forces an answer.** If some rows have no natural answer, the column is optional or gone.
+6. **It makes sense before it is different** (pts 1733, 1735). Nothing odd is added to be interesting or unique.
+7. **One writer, side by side** (pts 1749, 1751). An AI plans a whole group together. Code never picks or joins the words; it only counts.
+8. **Plain names** (pt 2413). Somebody who hears only the name knows what it is.
+9. **Short prompts** (pts 1764, 2401, 2471). Say what the thing is, then let the painter do the rest.
 
 ## What a concept is
 
@@ -48,6 +49,7 @@ Read this before designing or filling ANY content table (places, curios, units, 
 | Mistake | What was written | The designer | What replaced it |
 |---|---|---|---|
 | A form to fill in | Library: life there; the one thing only this building has; the shape; five things people do | "that looks terrible. dont most do this by setting the concepts first" (pt 2462) | one sentence on what it looks like |
+| Clever details | "He has a terrible deep shout that he uses only through a shut gate, and then he giggles from the strain." | "shouldnt they be simpler? the letter then put porper thigns?" (pt 4207) | A coward who is glad that the gate is always between him and trouble. |
 | A story | "They are digging a way out with a spoon" | "we are designing building images, not events" (pt 2465) | A big cage of tied logs in a dug-out cellar, with straw beds around a small fire. |
 | A list of parts | "Dark blue-grey stone behind iron bars. Chains on the wall, iron bunks, a heavy lock." | "why is the prison so lackluster" (pt 2456) | A grey stone cell with four iron bunks behind iron bars, and through the barred gate at its back a long corridor of more cells. |
 | A sign to work out | Patient: a grey heron | "looksl ike slow" (pt 2600) | an hourglass |
