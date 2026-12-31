@@ -485,15 +485,16 @@
 | 1 | New jobs | a job, its homes, skills, level | 262 | **final** |
 | 2 | Home types | a home, what it looks like, its zones | 43 | **final** |
 | 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job and home; **no zone** (4187) | 39,690 | **being made** (E-0778 `lives.py`), a skill and level at a time |
-| 4 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer, before any big run |
-| 5 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
-| 6 | What I do now | a row of table 3 | 39,690 | the same run |
-| 7 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
-| 8 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 5 to 7 |
-| 9 | Home pictures: what each shows | a home, for the event and for the woodcut | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
-| 10 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
+| 4 | **The concept of each life** (the designer, 4194) | a row of table 3: one plain sentence, who this person is in this job and why it is right for them: "a haughty ojou-sama who learns that cooking is rewarding" | 39,690 | after 3; a few by the real writer first |
+| 5 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer, before any big run |
+| 6 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
+| 7 | What I do now | a row of table 4, written from its concept | 39,690 | the same run |
+| 8 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
+| 9 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 6 to 8 |
+| 10 | Home pictures: what each shows | a home, for the event and for the woodcut | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
+| 11 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
 
-5 to 7 are about three and a half hours at the pace of E-0761 (47,880 stories in two hours), on the Claude subscription. How that run was done: E-0761 README, `stories.py`, `go_stories.sh`.
+6 to 8 are about three and a half hours at the pace of E-0761 (47,880 stories in two hours), on the Claude subscription. How that run was done: E-0761 README, `stories.py`, `go_stories.sh`.
 
 ## Still to design
 
