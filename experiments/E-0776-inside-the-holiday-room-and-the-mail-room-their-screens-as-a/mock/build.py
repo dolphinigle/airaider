@@ -4,13 +4,14 @@ os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambd
 P = X('0678') + 'raw/page/'
 for f in ('art.js', 'frame.css', 'ups.js', 'costs.js', 'art-mats.js', 'spectral.woff2', 'glow.js'): shutil.copy(P + f, O + f)
 for f in ('room.html', 'room.css', 'room.js', 'index.html'): shutil.copy('mock/' + f, O + f)
+shutil.copy('../../docs/img/concept-art/character-guide/13-memories.jpg', O + 'memories.jpg')
 if 'code' in sys.argv: sys.exit()
 A = {}
 def put(k, im, q=88): b = io.BytesIO(); im.save(b, 'WEBP', quality=q, alpha_quality=88, method=4); A[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
 def out(f, more=''): open(O + f, 'w').write('Object.assign(window.ART??={},' + json.dumps(A) + ');\n' + more); print(f, len(A), os.path.getsize(O + f) >> 10, 'KB'); A.clear()
 W = json.load(open(X('0670') + 'where.json'))
 def ico(k, n, z=96): im = Image.open(f"{X('0670')}raw/cut/{W[n]}.webp").convert('RGBA'); im = im.crop(im.getbbox()); im.thumbnail((z, z), Image.LANCZOS); put(k, im)
-for k, n in dict(vac='What a unit is or does / Resting', mail='Buttons / Order', idle='What a unit is or does / Idle', goods='Menus and layers / Goods', xp='Company numbers / Experience', wage='Company numbers / Wages', bed='Company numbers / Beds', weeks='Time / Weeks left', cal='Time / Calendar', morale='Company numbers / Morale', leave='Paper and events / Someone leaves', join='Paper and events / Someone joins', relics='Menus and layers / Items', welcome='Quest and route / Thralls welcome', thrall='What a unit is or does / Thrall', merc='What a unit is or does / Merc', dismiss='Buttons / Dismiss', bye='Bonds / Drifted apart', roster='Menus and layers / Roster').items(): ico(k, n, 150 if k in ('vac', 'mail', 'welcome') else 96)
+for k, n in dict(vac='What a unit is or does / Resting', mail='Buttons / Order', idle='What a unit is or does / Idle', goods='Menus and layers / Goods', xp='Company numbers / Experience', wage='Company numbers / Wages', bed='Company numbers / Beds', weeks='Time / Weeks left', cal='Time / Calendar', morale='Company numbers / Morale', leave='Paper and events / Someone leaves', join='Paper and events / Someone joins', relics='Menus and layers / Items', welcome='Quest and route / Thralls welcome', thrall='What a unit is or does / Thrall', merc='What a unit is or does / Merc', dismiss='Buttons / Dismiss', bye='Bonds / Drifted apart', roster='Menus and layers / Roster', mem='Menus and layers / Memories').items(): ico(k, n, 150 if k in ('vac', 'mail', 'welcome') else 96)
 for b, s in (('holiday', 'commonroom'), ('mail', 'scriptorium')):   # the strips stand in
     for t in range(1, 5): A[f'strip-{b}{t}'] = 'data:image/webp;base64,' + base64.b64encode(open(f"{X('0678')}raw/strips/{s}-t{t}.webp", 'rb').read()).decode()
 for b, r in (('holiday', 'common-room'), ('mail', 'contracts-office')):   # so do the rooms

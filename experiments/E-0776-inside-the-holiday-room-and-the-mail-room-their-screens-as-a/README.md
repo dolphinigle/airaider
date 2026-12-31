@@ -36,6 +36,8 @@ Page: https://claude.ai/artifact/4PnsuvVJsEidBZvvE1t2t8 (slug `1b7a0d57-b142-4a4
 
 **The retired as letters (point 4168):** `prompts/letters-1.txt`, painted on Codex on 31 December with the mock (`m2+[data-row="25"]`) and the Roster's painting attached: `raw/pics/letters-1.png`, 1672 × 941, tab 1 of the page; waits for the designer. Haiku: every word and number right but Dagg's take-back arrow is missing; reads as letters, cute; the figures came out chibi, so three of them look younger than in the mock. The mock has the same layout to click; its lives and epilogues are stand-ins (the epilogue is folder 4's, v6-todo B60).
 
+**The second painting (point 4173):** `prompts/letters-2.txt`, with the first painting, the new mock and the six sprites attached: `raw/pics/letters-2.png`. Haiku: every word right, six different letters, normal grown-up proportions.
+
 **Checks:** nothing out of its box or on other text; every button of `page.cjs` does its sum right. Haiku found one short woman (168 cm) young-looking beside the big men in the room; a taller one stands there now. A splash has a key-coloured line at its right edge when cut at the full width: the mock cuts 8 px.
 
 ## Next

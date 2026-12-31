@@ -940,6 +940,16 @@ Accepted (point 4167; E-0776; the rule: [holiday-room.md](holiday-room.md)). **T
 - **Under the room: everybody else who is idle,** with their weeks. Press or drag one onto a card to swap (02). A thrall wears a padlock until *Thralls Welcome* is bought; then two share one place as half cards (03).
 - *Standing in:* the room's picture (the Common Room), the carved strip, the prices, the tier names between.
 
+### The Mail Room, the retired as letters: notes for the v6 implementor
+
+![The retired as letters](../img/concept-art/screens/mail-room-2-letters.jpg)
+
+The look is accepted on the first painting (point 4173, "yes absolutely excellent"; `screens/mail-room-1-letters.jpg`); this second one has the designer's changes and is not judged yet. To click: [Holiday Room and Mail Room](https://claude.ai/artifact/4PnsuvVJsEidBZvvE1t2t8), tab "Mail Room" (E-0776). What each part does: [mail-room.md](mail-room.md).
+
+- **A letter for everybody who retired:** a picture of the new life with their own sprite moving in it (4171), level, name, stars, traits, attributes, skills. No buttons: a press opens it at the right.
+- **No two alike** *(the kinds are Claude's)*: paper, edge, what holds the picture (string, wax heart, paper tape, pressed flower, clip, pin), and a stamp with an animal; the stamps are wanted for sure (4173). Fixed for each merc.
+- **At the right the open letter:** the picture wide, the data, the whole epilogue (it scrolls when it is long), what rehiring takes, Memories, Rehire, Cut contact.
+
 ### The captive list: notes for the v6 implementor
 
 ![The captive list](../img/concept-art/captives-guide/01-list.jpg)
