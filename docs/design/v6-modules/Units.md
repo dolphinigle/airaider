@@ -27,7 +27,8 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 | `BodyType`, `Height` | key, centimetres | from the look's row (D-1212), since the picture shows them; the player can change both |
 | `Look` | key of a look in the cast. A drawn look lies over it, in `Drawn` | kept for good (D-0911) |
 | `Voice` | key of a voice set; a made one lies over it, in `Drawn` | the first archetype's, for a thrall the disposition's; the player can pick another |
-| `Joined` | week | |
+| `Joined` | the week they came to us, as whatever they were then; never changes | how long they are here; Relations asks for it |
+| `StandingSince` | the week they became what they are now: set with `UnitJoined`, and anew with every `StandingChanged` | **the date everybody has (4127):** a merc "Joined" or, once a captive, "Converted"; a thrall "Enthralled"; a captive "Captive since". Captives are sorted by it. "Converted" when it is later than `Joined` *(Claude's)* |
 | `LevelRoseIn` | the week their level last rose | events ask for it (`JustLevelledUp`) |
 | `From` | a `Line`: where they come from | 2685 |
 
