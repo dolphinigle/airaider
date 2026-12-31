@@ -937,7 +937,7 @@ Accepted (point 3459; E-0723). **The [clickable mock](https://claude.ai/artifact
 - **"Make a thrall" leads to the teaching screen** (pt 3713), the captive and that lesson already chosen. Without an Exercise Yard it says that one must be built first, with a button to the build menu.
 - **A runaway stands on top** with "Catch him" and the weeks left in place of the price; it opens the quest. The card opens on the first captive who is not running.
 - **The stamps of the Roster here too** (pt 3715): AWAY on a runaway, BUSY on one being won over, SOLD on who leaves this week: `captives-guide/07-a-runaway.jpg`, `06-being-won-over.jpg`, `09-sold-stamped.jpg`; the other pictures show them without.
-- **Order on opening:** runaway, trained by price, then by who is ready next. The pens stand in the bar, red when full.
+- **Order on opening: the newest captive first** (the designer, pt 4127; before: trained by price, then who is ready next; the pictures and the mock still show that). *Claude's:* a runaway stays on top; the sort button's first choice is "Newest", with price and "ready next" among the others. The pens stand in the bar, red when full.
 - **Before the classroom stands** prices are shown but cannot be pressed, and nobody asks for captives.
 - Sending a thrall back to the pens is done from the thrall's own page, not here.
 - *In the mock only:* eight of the sixteen captives, the classroom's 12 work a week, the teachers, both requests.
@@ -1422,7 +1422,7 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 - **All buttons are one family:** cream paper, a carved brown edge, a woodcut icon. None is black.
 
 **What is on it**
-- **Left:** the whole splash, uncut; the painted shield of the kind beside the level (pt 2442; a captive has no level), name, epithet in quotes (a click changes it), stars, traits as tags, height and body type in grey. The small figure greets in a bubble, then idles; a click shows its poses and faces, a click on the splash shows it whole.
+- **Left:** the whole splash, uncut; the painted shield of the kind beside the level (pt 2442; a captive has no level), name, epithet in quotes (a click changes it), stars, traits as tags, height and body type in grey, **and beside them the date (the designer, pt 4127; not in the pictures):** a merc "Joined Y2 Winter 3", one who was a captive "Converted ...", a thrall "Enthralled ...", a captive "Captive since ..." *(place and form are Claude's)*. The small figure greets in a bubble, then idles; a click shows its poses and faces, a click on the splash shows it whole.
 - **Middle:** attributes, skills with level, grey natural cap, stars and XP; the main skill and its attribute outlined in the accent colour; a skill at its cap has a red MAX with a star (its stars' cap) or Morale's face (Morale's); the attack. **Right:** XP and Morale toward the next level, what makes the Morale, the relic, HP, wage, injuries, the buttons.
 - **A thrall** has Terror in Morale's place and "back to the pens", no wage. **A captive** has its price, Obedience, the side quest that wants it, Make a thrall and Win over with their weeks, Let go; no level, Morale, HP, wage, injuries, attack or relic.
 - **Bottom:** everybody's face in one strip, outlined in their rarity; arrow keys go on to the next. **No Power** (FT-123).
