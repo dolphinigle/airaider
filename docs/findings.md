@@ -425,6 +425,7 @@ Rules:
 - **Romance from Friend is enough for families.** A rough model of the relationship rules gives a wedding in 97 to 100% of games and a child home in 96%; the one paper figure of 0.3 couples a company was no basis for saying that most games see none (E-0765)
 - **Draw a set of screens as edits of one paper, and lay the parts that must never change over each by code: they then match to the pixel, and pictures the game already has are set in by code too** (E-0764)
 - **A rule the designer gives as two end points is best shown as a table they can play with.** The recovery weeks changed four times in one evening (one star for all, 25% a star, nine numbers, nine harder ones), each within minutes, because the page had sliders for trainer and star, buttons for traits, and the goals and epithets that hang on the numbers beside it. (E-0771)
+- **A small bonus on the person's own work grows by itself: +10% of own work is worth about 10 efficiency points at Lv 1 and 35 at Lv 21.** So a share of the table that rises with level (the traits' 1 to 5%) needs no sizes by level; one average, counted on 200,000 people rolled by the game's rules, is enough. (E-0772)
 
 ## Doesn't work
 
