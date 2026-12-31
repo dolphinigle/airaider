@@ -351,6 +351,10 @@ The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked f
 
 **End Week hangs under the bar at the top right (pts 2729, 2732), on this screen only:** a carved red board, 216 x 64, on two short iron chains, 26 px from the right edge, over the painting without a shade behind it; the goods column begins right under it; an opened goods list covers it. Code: `sign()` in E-0675 `mock/bar.py`, the board `sign-ew.png` by E-0673 `join5.py`, the column moved by [E-0677](../../experiments/E-0677-the-fort-screen-on-paper-concept-art-for-v6/README.md) `mock/column.py`.
 
+**In v6 End Week sits higher and is prettier (the designer, pt 4152):** the board in the pictures is a stand-in and leaves empty space above it. Hang it close under the bar, give the goods column the height that is won, and have the artist paint the board as a piece of its own.
+
+**The name of the music** (pt 4152; `screens/fort-10-music-name.jpg`): title and artist above the unit cards at the right end, white with a black edge, no box.
+
 **The menu at the left is not complete in the pictures (pt 3713): add what is missing, each unlocked when it makes sense.** Named by the designer: the Embassy, the past newspapers, the War Room, the Market. *Claude's:* a menu that belongs to a building comes when the building stands (War Room, Market, Embassy, Contracts Office, Relics, Inventory); captives and teaching with the first captive or lesson building; **the past newspapers when the first year is over** (the designer's own); **Fortune with the first ticket or lootbox** (the designer's own, pt 3717); a menu not open yet has its padlock and says what opens it, as in `fort-3-starter.jpg`.
 
 **The full goods list (pt 3713):** a press on a good shows its uses, as in v5 ("A good's popup"); the buildings before the goods are the finished v6 icons.
@@ -377,7 +381,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 | `screens/midquest-14-blood-moon.jpg` | A quest under a condition: Blood Moon (pt 3403): notes below. |
 | `screens/midquest-15-dread-fog.jpg` | The same: Dread Fog (pt 3403): notes below. |
 
-**To add in v6, not in the pictures** (pts 787, 780, 4151; drawn over picture 1: https://claude.ai/artifact/HaQmBxZxX3qUd8BufrJFv6#fight)**:** under each fighter's health bar a thin gold bar that fills until their next attack and flashes white when they strike; a shield as a blue end of the health bar, on the stage and in the panel; the XP a check gives, beside its result.
+**The fight bars** (pts 787, 780, 4151; accepted, pt 4152: `screens/midquest-16-attack-bars.jpg`)**:** under each fighter's health bar a thin gold bar that fills until their next attack and flashes white when they strike; a shield as a blue end of the health bar, on the stage and in the panel; the XP a check gives, beside its result.
 
 **To add in v6: a "Skip battle" button that skips only the battle being watched; the quest plays on. "Skip quest" goes to its end; both exist** (pts 3507, 3740, FT-169; not in the pictures yet).
 
@@ -847,6 +851,7 @@ Accepted (point 3412; E-0720). The working mock is the guide (twelve pictures of
 - **Colours** (pt 3409): each of the three is a real colour with a name, from a grid or by typing a name; the unit table's palettes give 6,766 names, and an unknown name takes its last word's colour. The woodcut takes them at once; the AI painter gets name and colour.
 - **The price is a range** with the ink drop and nothing behind it (pt 3409). *Claude's stand-ins:* all the numbers.
 - *Claude's:* v5's speech samples are the "When you visit" lines; the avatar's title shows only on the player's own character; the other 300 moments of [archetypes.md](archetypes.md) are not edited here and follow the archetype. A captive (silent, never redrawn) is not in the mock.
+- **Memories, a fifth page** (accepted, pt 4152; `character-guide/13-memories.jpg`; E-0775): by year, newest first; a card for each memory of Rare or better, with its rarity as word and colour; the smaller ones in one line beside the year. A press on a card opens that week's paper. The tab needs a small icon. *Only a stand-in for the look: the paper keeps the unit's woodcut.* What counts as a memory is still being settled (v6-todo C60).
 - **A switch "Try for a child"** on the player's own character once they are married (point 4009; [family.md](family.md)); not on the accepted picture, so it takes the look of the screen's other switches.
 
 #### The sounds of the figures (accepted 2026-12-30, point 3977; also 3939, 3940, 3947)

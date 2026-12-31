@@ -566,7 +566,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` | a merc's page, one button in one place | "Love Interest", then "Propose" with why not; a small heart when chosen |
 | `SetTryForAChild` | the avatar's Character page | one of its switches (4009) |
 | `SetOrientations`, `SetShownPeople` | Options | rows: seven steps each (4077); two switches |
-| none: the name of the music playing | the fort and the quest; the place is proposed ([E-0775](https://claude.ai/artifact/HaQmBxZxX3qUd8BufrJFv6)) | title and artist, small; a switch in Options hides it (4151) |
+| none: the name of the music playing | the fort, above the unit cards at the right end (`screens/fort-10-music-name`); the quest, top left (`screens/midquest-16-attack-bars`) | title and artist, small, white with a black edge, no box; a switch in Options hides it (4151, 4152) |
 | `SetFlag`, `NameCompany` later | Options, "Company" | the page of the new company as a dialog |
 | `Drop` | Character, while something is drawn | "Stop" beside the progress |
 | `Answer` | none: only the session sends it | |

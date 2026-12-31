@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Music name, fight bars, memories</title>
-<meta name="claude:search" content="A proposal page for the game Fort Misfits with three tabs. Two draw small additions over the game's fort and fight pictures: the name of the music playing, a bar that shows the next attack, and a blue shield. The third proposes how the game keeps, shows and recalls a person's memories, with a mock of the memories page.">
+<meta name="claude:search" content="A proposal page for the game Fort Misfits with three tabs. Two show small additions over the game's fort and fight pictures: the name of the music, a bar for the next attack and a blue shield. The third lists everything that counts as a person's memory, who is in it and how rare it is, with a mock of the memories page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:MW;src:url(mw.woff2) format("woff2");font-weight:300 900}
@@ -18,10 +18,9 @@ section[hidden]{display:none}.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0
 .view{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:#000}
 .st{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
 .st>img{width:1920px;height:1080px;display:block}
-.mu{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(24,17,24,.78);color:#fff4dc;border-radius:9px;font-size:21px;line-height:1.2;padding:5px 14px;white-space:nowrap}
-.mu i{font-style:normal;color:#ffcf5c;font-size:24px}.mu small{font-size:19px;color:#dccbae}
-.A .b,.B .a{display:none}.a{right:270px;top:766px}.b{left:1704px;top:1030px;width:210px;padding:4px 10px;gap:8px;font-size:18px;white-space:normal}.b small{display:block;font-size:16px}
-.ring{box-shadow:0 0 0 3px #ffcf5c,0 0 26px 6px rgba(255,207,92,.65)}
+.mu{position:absolute;display:flex;align-items:baseline;gap:9px;color:#fff;font-size:21px;font-weight:700;line-height:1.2;white-space:nowrap;-webkit-text-stroke:5px #000;paint-order:stroke fill;stroke-linejoin:round}
+.mu i{font-style:normal}.mu small{font-size:18px;font-weight:700}
+.a{right:272px;top:771px}
 .hp{position:absolute;height:7px;background:#17121a;border-radius:4px;box-shadow:0 0 0 2px #17121a;overflow:hidden}
 .hp b{display:block;height:100%;background:#ffc94d;transform-origin:0 50%;animation:f var(--t) linear infinite;animation-delay:var(--d)}
 @keyframes f{from{transform:scaleX(0)}94%{transform:scaleX(1);background:#ffc94d}95%,to{transform:scaleX(1);background:#fff}}
@@ -37,7 +36,7 @@ section[hidden]{display:none}.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0
 .ft{position:absolute;left:18px;right:18px;bottom:16px;display:flex;justify-content:space-between;font-size:20px;color:#5d4936}
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px;margin:18px 0}
 .big{font-size:23px;font-weight:700;color:#ffcf5c;margin:0 0 4px}
-table{border-collapse:collapse;width:100%;margin:10px 0 8px}td,th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid #5b4650;vertical-align:top}th{color:#c9b89f}td:first-child{font-weight:700}
+table{border-collapse:collapse;width:100%;margin:10px 0 8px}td,th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid #5b4650;vertical-align:top}th{color:#c9b89f}td:first-child{font-weight:700;width:40%}td:last-child{width:25%}.gr th{color:#ffcf5c;font-size:20px;padding-top:24px}
 .say{display:flex;gap:14px;align-items:center;margin:14px 0}.say img{width:72px;height:64px;object-fit:cover;border-radius:8px;border:2px solid #a67c3d;flex:none}.say q{quotes:none;background:#f9efd8;color:#2b1d12;border-radius:12px;padding:10px 16px;display:block}.say small{color:#c9b89f;display:block;font-size:15px}
 .ask{background:#f0dcb4;color:#2a1c14;border-radius:10px;padding:18px 20px;margin:30px 0 50px}.ask p{margin:0 0 8px;max-width:78ch}.ask p:last-child{margin:0}
 @media(max-width:600px){td,th{font-size:14.5px;padding-right:8px}}
@@ -46,54 +45,91 @@ table{border-collapse:collapse;width:100%;margin:10px 0 8px}td,th{text-align:lef
 <nav role="tablist" aria-label="Pages"><button role="tab" id="t-music" data-t="music">Name of the music</button><button role="tab" id="t-fight" data-t="fight">Fight bars</button><button role="tab" id="t-memories" data-t="memories">Memories</button></nav>
 <main>
 <section id="p-music">
-<p>I'd put it above the unit cards, at the right end. That strip is empty in every picture of the fort. It shows the title and who made it, all the time, so you can name a bad track at once.</p>
-<div class="row" id="where"><button data-w="A" aria-pressed="true">Above the cards (my pick)</button><button data-w="B" aria-pressed="false">Under the goods</button><button id="late" aria-pressed="false">Late game</button><button id="ring" aria-pressed="true">Gold ring to find it</button></div>
-<div class="view"><div class="st A" id="fort"><img src="i/fort.jpg" id="fi" alt="The fort screen, with the name of the music drawn over it">
-<div class="mu a ring"><i>♪</i>Harvest Season <small>RandomMind</small></div><div class="mu b ring"><i>♪</i><span>Harvest Season<small>RandomMind</small></span></div></div></div>
-<p class="dim" style="margin-top:12px">Under the goods has less room: with every building's goods opened, the list needs that corner. On a quest the name stands at the top left, as the Fight bars tab shows. A switch in Options hides it.</p>
+<p><b>Accepted:</b> above the unit cards, at the right end. It is now white text with a black edge, no box.</p>
+<div class="row"><button id="late" aria-pressed="false">Late game</button></div>
+<div class="view"><div class="st" id="fort"><img src="i/fort.jpg" id="fi" alt="The fort screen, with the name of the music drawn over it">
+<div class="mu a"><i>♪</i>Harvest Season <small>RandomMind</small></div></div></div>
+<p class="dim" style="margin-top:12px">On a quest it stands at the top left. A switch in Options hides it.</p>
 </section>
 <section id="p-fight" hidden>
-<p>Neither bar was in the fight pictures. The thin gold bar under each health bar fills until that fighter strikes, then flashes white. The blue end of Maren's health bar is her shield.</p>
+<p><b>Accepted.</b> The thin gold bar under each health bar fills until that fighter strikes, then flashes white. The blue end of Maren's health bar is her shield.</p>
 <div class="view"><div class="st"><img src="i/fight.jpg" alt="A fight in the crypt with attack bars and a shield drawn over it"><div id="bars"></div>
 <div class="mu" style="left:24px;top:98px"><i>♪</i>Name of the track <small>who made it</small></div></div></div>
 </section>
 <section id="p-memories" hidden>
-<p>Two purposes, both yours from v5: the player looks back, and the game brings up the past. Memories never change Morale or any other number.</p>
+<h2 style="margin-top:6px">What counts as a memory, and who is in it</h2>
+<p>Something is a memory if you would still tell it about that person years later. It is on the page of everybody in the middle column.</p>
+<table id="all"><thead><tr><th>What happened</th><th>Who is in it</th><th>Rarity</th></tr></thead><tbody></tbody></table>
+<p class="dim">Stars give the rarity as everywhere: 1 Common, 2 Uncommon, 3 Rare, 4 Epic, 5 Legendary. Of the 6,806 random events, 4,295 (63%) name one or two people.</p>
+<h2>How the game decides who is in it</h2>
+<div class="three">
+<div><p class="big">Both sides</p><p>The one it happened to, and those who did it or helped. So a Doctor remembers patients, and a teacher remembers pupils.</p></div>
+<div><p class="big">Not those who watched</p><p>If everybody who was in the fort counted, all pages would fill with the same memories. News of the whole company stays in its papers.</p></div>
+<div><p class="big">One thing, one memory</p><p>A wedding that is also the week's front page is kept once. If two rarities fit, the rarer one counts.</p></div>
+</div>
+<h2>One memory, told from each side</h2>
+<div id="says"></div>
+<p class="dim">When somebody leaves the company, their name and face stay in the memories of the others.</p>
+<h2>Not memories</h2>
+<p>A week of work, XP and levels, wages, meals, moods, single skill checks, and being given a relic. They come too often, or can be undone.</p>
+<h2>The Memories page</h2>
+<p><b>Accepted,</b> now with the rarity as a word and a colour. Rare and up get a card; Common and Uncommon become the one line beside the year.</p>
 <div class="view"><div class="st"><img src="i/silvan.jpg" alt="Silvan's Character screen with a new page, Memories">
 <div class="tab" style="left:874px"><img src="i/ic-story.webp" alt="" height="36">Story</div><div class="tab on" style="left:1469px;width:242px;justify-content:center">Memories</div>
 <div class="pap" id="pap"></div></div></div>
-<p class="dim" style="margin-top:12px">A fifth page on the Character screen. The entries are samples. In the game the paper keeps its drawing.</p>
-<div class="three">
-<div><p class="big">1. Keep</p><p>One list for the whole company. Each entry says what happened, who was there, when, where, and how rare it is. A person's memories are the entries with their name. The list starts in week 1 and nothing is ever deleted.</p></div>
-<div><p class="big">2. Show</p><p>Big memories get a card: anything Rare or better, and every first. Small ones become one line a year. A press on a card opens that week's newspaper. A press on a friend in "Who likes whom" shows what the two went through together.</p></div>
-<div><p class="big">3. Recall</p><p>Now and then somebody mentions a memory where they would speak anyway: setting out, before a fight, coming home. It must fit the moment: same place, same enemy, same people, or a year ago this week. At most one a week.</p></div>
-</div>
-<h2>What becomes a memory</h2>
-<table><thead><tr><th>Kind</th><th>For example</th></tr></thead><tbody id="kinds"></tbody></table>
-<p class="dim">Most of this is already kept in the v6 plan. New here: awards of the year, and birth and homecoming as memories of their own.</p>
-<h2>How a recalled memory sounds</h2>
-<div id="says"></div>
-<p class="dim">The AI writes the line from the memory, in that person's own way of speaking. With the AI off, nobody brings up memories.</p>
-<div class="ask"><h3>What I'd build when</h3><p><b>Early Access:</b> Keep and Show. The memories use pictures the game already has. Only the tab needs a new small icon.</p><p><b>After Early Access:</b> Recall, together with talking to your people. The list will be complete by then, so old companies have a past to talk about.</p></div>
+<div class="ask"><h3>The one thing to decide</h3><p>Should news of the whole company, such as a war or a disaster, also be on everybody's page? I say no, for the reason above. People who were there can still bring it up in talk later.</p></div>
 </section>
 </main>
 <script>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const R={rare:'#3f7fd6',epic:'#8d4fd0',leg:'#e0a21c',myth:'#c9302c'};
-const card=([c,pic,when,txt])=>`<div class="m" style="--c:${R[c]}"><img src="i/${pic}.webp" alt=""><p><small>${when}</small>${txt}</p></div>`;
-$('#pap').innerHTML=`<h4>Year 3</h4><div class="g">${[['epic','rusk','Spring, week 2','Became best friends with Rusk.'],['rare','cloak','Spring, week 1','Found a 4-star cloak.']].map(card).join('')}</div>
+const R={rare:'#315a7f',epic:'#754068',leg:'#a06406',myth:'#8c1e26'},W={rare:'Rare',epic:'Epic',leg:'Legendary',myth:'Mythic'};
+const card=([c,pic,when,txt])=>`<div class="m" style="--c:${R[c]}"><img src="i/${pic}.webp" alt=""><p><small><b style="color:var(--c)">${W[c]}</b> · ${when}</small>${txt}</p></div>`;
+$('#pap').innerHTML=`<h4>Year 3</h4><div class="g">${[['rare','rusk','Spring, week 2','Became best friends with Rusk.'],['epic','cloak','Spring, week 1','Found a 4-star cloak.']].map(card).join('')}</div>
 <h4>Year 2 <span>also: won 11 quests, lost 2, hurt twice</span></h4><div class="g">${[['myth','me','Winter, week 3','Earned the name “Soft Hands”.'],['leg','nia','Autumn, week 4','Married Nia.'],['rare','snow','Autumn, week 1','Broke an arm in the Snow Wastes.'],['epic','mira','Spring, week 1','Won Quick Thinker of the year, ahead of Mira.']].map(card).join('')}</div>
 <h4>Year 1 <span>also: won 6 quests, lost 1</span></h4><div class="g">${[['myth','crypt','Summer, week 2','Won our first Nightmare quest, in the Crypt, with Rusk and Mira.'],['leg','me','Summer, week 2','Joined the company.']].map(card).join('')}</div>
 <div class="ft"><span>Press a memory to read that week’s paper.</span></div>`;
-$('#kinds').innerHTML=[['Coming and going','Joined. Was captured. Became a thrall, or a merc. Left.'],['Quests','Won or lost one. Beat a boss. The company’s first of each difficulty.'],['Wounds','Broke an arm in the Snow Wastes. Healed.'],['People','Good friends, enemies, love, marriage, a break-up. A child born, a child come home.'],['Fame','Earned an epithet. Gained a star. Won an award of the year.'],['Finds','Found a rare relic, recruit or captive.'],['Events','Was in the story on the front page.']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
-$('#says').innerHTML=[['mira','Setting out for the Crypt again','We won here once. Rusk carried me home.'],['hesk','Before a fight with a bear','A bear broke my arm last winter. Watch its paws.'],['nia','A year after the wedding','Silvan and I married a year ago today.']].map(s=>`<div class="say"><img src="i/${s[0]}.webp" alt=""><div><small>${s[1]}</small><q>${s[2]}</q></div></div>`).join('');
+const T=[['Coming and going'],
+['Founded the company','The founders','Legendary'],
+['Joined','The newcomer. The Recruiter, or the squad that met them','Their stars'],
+['Was captured','The captive. The squad','Their stars'],
+['Became a thrall, or was won over','The captive. Their teacher','Their stars'],
+['Left, was sold, or escaped','The one who goes. Their partner, family and best friends','Their stars'],
+['Was caught again after an escape','The thrall. The squad','Their stars'],
+['Quests'],
+['Won or lost a quest, or a raid on the fort','The squad','Easy Common, Medium Uncommon, Hard Rare, Nightmare Epic'],
+['The company’s first win at each difficulty','The squad','Mythic'],
+['Was lent out for a side quest','The merc','Common'],
+['Wounds'],
+['Was hurt','The one hurt','The wound’s stars'],
+['Was healed','The patient. The Doctor','The wound’s stars'],
+['Between people'],
+['Became good friends','The two','Uncommon'],
+['Became best friends, or sworn enemies','The two','Rare'],
+['Made up again','The two','Rare'],
+['Fell in love, got engaged','The two','Epic'],
+['Broke up, or divorced','The two','Epic'],
+['Found out they are family','The two','Epic'],
+['Married','The two','Legendary'],
+['Had a child','Both parents','Legendary'],
+['A grown child came home','The child. Both parents','Legendary'],
+['A child will never come home','The parents','Epic'],
+['Growing and fame'],
+['Finished a lesson','The pupil. The teacher','Common'],
+['Gained a star, or learned a new skill','The person','The skill’s stars'],
+['Earned an epithet','The person','The epithet’s own'],
+['Won an award of the year','The winner','Epic'],
+['Work and finds'],
+['Made a good for the first time in the company','Everybody who worked there that week','The good’s tier'],
+['Found a relic or an item of 3 stars or more','The squad','Its stars'],
+['Events'],
+['Was in the week’s story','Everybody the story names','The event’s stars']];
+$('#all tbody').innerHTML=T.map(r=>r.length<2?`<tr class="gr"><th colspan="3">${r[0]}</th></tr>`:`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+$('#says').innerHTML=[['nia','On the page of Nia, who was healed','A broken arm, healed by Vosk.'],['vosk','On the page of Vosk, the Doctor','Healed Nia’s broken arm.']].map(s=>`<div class="say"><img src="i/${s[0]}.webp" alt=""><div><small>${s[1]}</small><q>${s[2]}</q></div></div>`).join('');
 const k=1920/2048;
 $('#bars').innerHTML=[[130,188,2.2,-.4],[385,184,1.7,-1.1],[695,190,2.6,-2.45],[1102,185,2.1,-.9],[1438,199,3,-1.9],[1718,178,1.8,-.2]].map((b,i)=>`<div class="hp" style="left:${b[0]*k}px;top:${(i>2?434:427)*k}px;width:${b[1]*k}px;--t:${b[2]}s;--d:${b[3]}s"><b></b></div>`).join('')+`<div class="sh" style="left:${280*k}px;top:${404*k}px;width:${36*k}px;height:${13*k}px"></div><div class="sh" style="left:${387*k}px;top:${1021*k}px;width:${26*k}px;height:${28*k}px"></div>`;
 const fit=()=>$$('.st').forEach(e=>{const w=e.parentNode.clientWidth;if(w)e.style.transform=`scale(${w/1920})`});
 const show=()=>{const h=location.hash.slice(1),t=['music','fight','memories'].includes(h)?h:'music';$$('main>section').forEach(s=>s.hidden=s.id!=='p-'+t);$$('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));fit()};
 $$('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.t;show()});addEventListener('hashchange',show);
-$$('#where [data-w]').forEach(b=>b.onclick=()=>{$('#fort').className='st '+b.dataset.w;$$('#where [data-w]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 $('#late').onclick=e=>{const on=e.target.getAttribute('aria-pressed')!=='true';e.target.setAttribute('aria-pressed',on);$('#fi').src=on?'i/fort-late.jpg':'i/fort.jpg'};
-$('#ring').onclick=e=>{const on=e.target.getAttribute('aria-pressed')!=='true';e.target.setAttribute('aria-pressed',on);$$('#fort .mu').forEach(m=>m.classList.toggle('ring',on))};
 const ro=new ResizeObserver(fit);$$('.view').forEach(v=>ro.observe(v));show();
 }</script></body></html>
