@@ -21,6 +21,17 @@
 
 **Each home type has two pictures:** one for the event of retiring there, and one cute woodcut for the Mail Room, in which the merc's own sprite moves. Neither is drawn before the list is accepted and the look of the letters page is.
 
+## The letter: four parts (the designer, 4175)
+
+| Part | What it says | *Claude's proposal: what picks it, with AI off* |
+|---|---|---|
+| **Greetings** | hello, in their own way | their archetype: this is where their voice is heard |
+| **What I do now** | the new job, the home, how it goes | the new job |
+| **Memories of your fort** | one or two things that really happened to them there, and thanks if any | their rarest memories, and who was close to them |
+| **Farewell** | goodbye, in their own way | their archetype |
+
+*Claude's:* each part is a whole short paragraph written ahead, several for each case, and never sentences glued together from halves. A part may only speak of what picked it, so any four fit together. Waits for the designer.
+
 ## The new jobs: DRAFT, waits for the designer
 
 *(Claude's.)* **214 jobs,** from the lists the merc and thrall table was made with, as the designer asked (4174): the 269 jobs of about 60 games (E-0646 `repeats/rpg-jobs.json`), the 3,066 job names of the background stories (E-0761 `table/jobs/`) and what the 38 backgrounds cover ([backgrounds.md](backgrounds.md)).
