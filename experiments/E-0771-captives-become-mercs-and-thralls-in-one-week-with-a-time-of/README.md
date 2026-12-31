@@ -56,7 +56,7 @@ v6-todo B59 (point 4103). The rule in full: `docs/design/v6-modules/Captives.md`
 
 Right: one week, in the Training Hall. The row's `needs` gets the new deed. The pictures can stay if they show no Exercise Yard: look at story 3's.
 
-**1 and 2 are done, 3 found nothing more, 4 is proposed (D-1103 point 4106).**
+**1 and 2 are done, 3 found nothing more, 4 is written (D-1103 points 4106, 4110).**
 
 **2. Make: Already Friends, one main event for a merc.** An epithet's event like the others (epithets.md "For the event writer"): four stories (men only; women only; man with women; woman with men), four pictures, no reward, the first time in a game. {A} is a merc, the teacher.
 - The deed: "A gregarious person converted a 5★ captive to a merc who needs 10 weeks or less to recover."
