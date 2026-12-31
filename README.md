@@ -1,6 +1,6 @@
 # Airaider
 
-> A game about **squad building on top of base building**: recruit a squad, grow it, send it out, and watch every risky roll. Think RimWorld or Battle Brothers. Prototype v5 (a turn-based RimWorld), from 2026-10-30.
+> A game about **squad building on top of base building**: recruit a squad, grow it, send it out, and watch every risky roll. Think RimWorld or Battle Brothers. A turn-based RimWorld, for Steam. **v6 is the real game** (version numbers from 0.6); v1 to v5 were prototypes.
 
 ## Where things are
 
@@ -13,8 +13,8 @@
 | [experiments/](experiments/README.md) | every test, sim and playtest, numbered `E-NNNN`, with results |
 | [docs/README.md](docs/README.md) | the full map: what goes where |
 | `v4/` | the v4 prototype, done and frozen (tag `v4-final`) |
-| `v5/` | the v5 prototype build (D-0322, D-0323); contract in `v5/ARCHITECTURE.md` |
-| [v6/](v6/README.md) | the production Steam game, its desktop components and content tools |
+| `v5/` | the last prototype, stopped (tag `v5-final`; D-0322, D-0323); contract in `v5/ARCHITECTURE.md` |
+| [v6/](v6/README.md) | **the real game, for Steam**: its desktop components and content tools |
 | `tools/` | repo tooling: `rec.mjs` numbers records, regenerates indexes, checks the maps |
 | [CREDITS.md](CREDITS.md) | attribution and licence notices owed for third-party material (the name data, D-1186) |
 

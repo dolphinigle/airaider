@@ -1,4 +1,6 @@
-# Vision (prototype v5)
+# Vision
+
+**This is the vision of v6, the real game, which ships on Steam (first in Early Access).** It is no prototype; v5 was the last one (D-1103 points 1417, 4148). How v6 differs from v5 rule by rule: [v6-rules.md](design/v6-rules.md).
 
 > Sources: [D-0290](decisions/D-0290-v4-prototyping-is-done-v5-starts-as-a-turn-based-rimworld.md), [D-0289](decisions/D-0289-v5-prototype-loop-hero-style-autobattles-for-squad-picking-p.md), [D-0002](decisions/D-0002-v4-restart-squad-first.md), [D-0004](decisions/D-0004-mechanics-carry-the-fun-ai-writes-only-small-story.md), [D-0006](decisions/D-0006-dark-fantasy-world-light-and-fast-paced-tone.md). Rewrite this page only to match an accepted decision.
 
