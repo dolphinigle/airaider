@@ -27,3 +27,15 @@ What was next and what waited for the designer when work on v5 stopped (2026-12-
 
 - **Listen to the voice sets (E-0365):** men https://claude.ai/artifact/Dh9q9KEx2F6v6XvniwhdSh, women https://claude.ai/artifact/MSUGLiuBYUeMKnTyoEZqNb, thralls https://claude.ai/artifact/T6dhscQLYUpuDwPeuuWpmh.
 - **Re-roll picks, by id:** thralls (gallery https://claude.ai/artifact/Kq6doEhhrHS3vjFy91qQRR), frames (E-0213, https://claude.ai/artifact/UfooRLWT5iWWEVJSZjwq2x), skill icons (E-0212). 3 human images show a bare breast; they pass under D-0907 unless the designer says otherwise.
+
+## Folder 1's v5 lines, moved here from docs/now/1.md on 1 January 2027
+
+- **Quest play (D-1103 points 160-162; E-0387, D-1107 to D-1111) on main.** Pages: Quest Play https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka, Foe Archetypes …/WBVCxrsRuj9LB9Z81KsYk7, Enemy Mods …/PwsoTFfzSgQnbsFKBcdMxG.
+
+- **The hold on main (D-1220; points 850, 880): play it on a NEW company.** Full screen with goods and merc panels floating, the right-click card the full card (point 913). Art E-0430 done: 159 sheets, no re-rolls, $2.78 (no gallery, point 899). Raids fought in its rooms (D-1224); the Entrance, two tries to compare in play (D-1225, D-1226). E-0422 waits.
+- **Unit art regenerate on main (D-1215, D-1221), two parts (points 915, 916).** Open: the Luna height read; shared sheets holding a weapon up stand short in battle.
+- **Enemy types: 36 on main (D-1218, D-1219, D-1222, D-1223):** the handover [design/enemy-art.md](../design/enemy-art.md) is done: the engine's 36 types (D-1223; debt raids at favour −10, point 900), the 208 sheets drawn and wired (E-0433, $3.13). Open: corpses read knocked out; boss art; FT-063.
+- **AI server (FT-064), draft page** https://claude.ai/artifact/UFCQCiJi9Uq6Y6cNPSL7C6: hosting about $8 a month; points 893-897 (offline play, $9.99 with a $2 allowance per purchase). Open: stored images, failed calls, spend caps, the box.
+- **Live playtest 2026-12-02 evening (points 918-924 pushed; the proxy must restart, `npm run gui`, to take 921-924).** A background subagent in `~/airaider/3` built points 920-923: the End-week beats after the quest, dragging a merc switches to the Jobs layer, the 14 new frames shown before Keep, and Redraw poses for set-art mercs (no paid run yet: the designer's first one is the test). Still building there: the 2-merc switch at 5 FILLED manpower (one-off, stays on). Relay its report when it lands.
+- **Relics D-1178 to D-1183 and their pictures (E-0417) on main, to playtest.** Parked (D-1103 point 728): BT-022 (remind), R35/R38/R87 until the playtest.
+- **Starting a new company (scenarios, the avatar, difficulty): all of it is in [new-company.md](../design/new-company.md) (point 2898).** The avatar trait and title are built in v5 (911, 914), to playtest.

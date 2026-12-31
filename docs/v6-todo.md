@@ -36,7 +36,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 377 sets written (383 before point 4044) from scratch from archetypes.md, 50 clips each, then recorded, best before the price doubles on 1 January 2027 | 377 sets, 18,850 clips, about $8 | recording since 30 December, 242 sets done, 135 left, by itself on 1, 2 and 3 January at 15:02 (at the new price about $5.40), in the game's folder as Ogg (`v6/voices`, point 3905); after each batch `tools/voices/to_ogg.py`; rules, kinds of noise and the way of asking accepted on four sets ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)) (point 3839) |
+| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 377 sets written (383 before point 4044) from scratch from archetypes.md, 50 clips each, then recorded, best before the price doubles on 1 January 2027 | 377 sets, 18,850 clips, about $8 | recording since 30 December, 230 sets done, 147 left (the 12 `curio-…` sets in the same folder are B39's, not counted), by itself on 1, 2 and 3 January at 15:02 (at the new price about $5.90), in the game's folder as Ogg (`v6/voices`, point 3905); after each batch `tools/voices/to_ogg.py`; rules, kinds of noise and the way of asking accepted on four sets ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)) (point 3839) |
 | B39 | **Voices for the envoys:** five cool and five warm greetings for their faction page, 24 short noises for their lines at a quest's start (point 4123) | 18 voices, 612 clips: written, matched to the 6,300 lines and tested; the recorder runs and waits for Google's limit of the day (1 January 15:00) | folder 5, [E-0770](../experiments/E-0770-the-voices-of-everybody-but-mercs-and-thralls-envoys-enemies/README.md): [voices.md](design/voices.md) section 11 |
 
 ### Data
@@ -44,7 +44,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B50 | **The sprite sheets of the 325 new characters** (points 3994, 4047) | 325 sheets | folder 5, [E-0763](../experiments/E-0763-328-new-characters-for-the-weak-spots-of-the-cast-246-mercs-/README.md): splashes, rows, backgrounds and who gets them are done, the poses are written; **to resume from 6 January 2027, 11:09 WIB: the seven steps under "Next" in its README** (draw, look, cut, effects) |
-| B57 | **A second copy in Google Drive of the merc and thrall figures and of all measurements,** which lie on this disk only | 6,222 sheets on magenta (E-0710 `raw/pics` and the sets before it, 16 GB); `people.json`, `data2` (E-0737), `raw/units/data`, `raw/game` (E-0744), about 250 MB | to do, **not by the implementor** (pt 4072); the marks' runs have all ended (31 December); the small data files: a copy of 31 December is in Drive as `v6-marks-2026-12-31` (`airaider-data/art-archive/v6-marks-2026-12-31/go.sh`); once more now, with what sways (E-0744 `raw/game/sway` and `raw/a`), under a new date |
 
 ### For the Holiday Room and the Mail Room (pts 4154 to 4165)
 

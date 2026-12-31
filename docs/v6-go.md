@@ -6,7 +6,7 @@
 
 **Rewrite these lines whenever they change; they are the first thing the next session reads.**
 
-- **2.0, planning again, is done (folder 1, 1 January 2027):** every feature settled after the plan has its place and its task ([v6-work.md](design/v6-work.md) section 1a). **What is missing is only the designer's "go".**
+- **2.0, planning again, is done (folder 1, 1 January 2027):** every feature settled after the plan has its place and its task ([v6-work.md](design/v6-work.md) section 1a); a fresh reader's 40 findings are mended. **What is missing is only the designer's "go".**
 - **Next: 2.1** (section 2). Nothing is built yet; `v6/` holds only pictures, sounds and music. The code of the first try was thrown away.
 - **Who (point 4146, the last word; not 4141 to 4145): folder 1 is the main implementor** and leads the building. **Folders 3 and 5 help it once the designer has said go,** with the tasks folder 1 gives them.
 - Shown to the designer and accepted: nothing yet.
@@ -37,7 +37,7 @@ Easy to miss, so once more; the pages have them:
 - **Windows and Linux,** both from one command here (4071).
 - **Saving only on the fort's own screen** (4074).
 - **A quest's checks never look at who could pass them** (4074).
-- **You may make room on the disk:** 69 GB were free on 1 January, the packed game needs about 43. Finished originals go to Google Drive with `/cleanup`; never the only copy, nothing a running job reads (4072). Copying the figures' data there (B57) is folder 3's.
+- **You may make room on the disk:** 69 GB were free on 1 January, the packed game needs about 43. Finished originals go to Google Drive with `/cleanup`; never the only copy, nothing a running job reads (4072). The figures, their sheets and marks have their copy there (1 January, archive.md).
 - **You are free to draw on Codex whatever the interface needs,** without asking (4134): the pieces of C37 before task 2.8, and any other that turns up on the way. The last 2% of the week is kept back from event drawing for it (4072). **Never content: for that, ask the designer first.** *Claude's line between them:* interface is what a screen is made of (paper, buttons, bars, frames, stamps, signs, pointers), **and any wood carving or woodcut that is missing** (the designer, 4138; how: [wood-carvings.md](design/wood-carvings.md), [woodcuts.md](design/woodcuts.md)) **and any icon that is missing** (4139; in the look of those of E-0670); content is what the game is about (people, enemies, events, places, rooms, items, relics, decorations, and texts and voices). In doubt, ask. **Never cut a piece out of a concept picture (4191): have it drawn for the game; woodcuts and carvings in black and white, the colour put behind them by the game** ([concept-art.md](design/concept-art.md) "For every screen"). Read [art.md](design/art.md) first; one piece shown to the designer, then the rest.
 - **Measure on this PC and on the designer's Windows PC;** no weak computer is needed (4072).
 
