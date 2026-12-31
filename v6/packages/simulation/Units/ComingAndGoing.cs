@@ -1,3 +1,4 @@
+using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Core;
 
@@ -11,6 +12,8 @@ public static class ComingAndGoing
     {
         Must(change, unit, Standing.Unmet);
         int week = change.Now.Week();
+        // What the AI didn't write by now comes too late: the player sees them.
+        change.CloseRequestsOf(new OneUnit(unit));
         Put(change, change.Now.Unit(unit) with { Standing = standing, Joined = week, StandingSince = week, Disposition = Bears(change.Now, unit, standing) });
         change.Tell(new UnitJoined(unit, standing, from));
     }
@@ -21,6 +24,7 @@ public static class ComingAndGoing
         Standing was = Must(change, unit, Standing.Merc, Standing.Captive, Standing.Thrall);
         if (was == standing) throw new InvalidOperationException($"{unit} is a {standing} already.");
         Put(change, change.Now.Unit(unit) with { Standing = standing, StandingSince = change.Now.Week(), Disposition = Bears(change.Now, unit, standing) });
+        if (standing != Standing.Thrall) change.ForgetHowTheySpoke(unit);
         change.Tell(new StandingChanged(unit, was, standing));
     }
 
@@ -61,6 +65,7 @@ public static class ComingAndGoing
             change.Drop(UnitState.Skills, unit);
             change.Drop(UnitState.Attacks, unit);
             change.Drop(UnitState.Words, unit);
+            change.Drop(UnitState.Drawn, unit);
             change.Tell(new UnitForgotten(unit));
         }
     }
@@ -92,6 +97,8 @@ public static class ComingAndGoing
         // Their page still tells of them, but no figure of theirs moves, and nobody asks after their wounds.
         change.Drop(UnitState.Carried, unit);
         change.Drop(UnitState.Sounds, unit);
+        change.CloseRequestsOf(new OneUnit(unit));
+        change.KeepOnlyThePortrait(unit);
         foreach (Injury wound in change.Now.WoundsOf(unit)) change.Drop(UnitState.Injuries, wound.Id);
     }
 

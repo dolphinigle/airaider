@@ -258,7 +258,7 @@ All in [E-0758](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-so
 | File | What it is |
 |---|---|
 | [`pose-sounds.md`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds.md) | the words added to the pose writer's instructions, with all lists in them |
-| [`pose-sounds-alone.md`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds-alone.md) | the same question by itself, for a pose changed by hand |
+| [`pose-sounds-alone.md`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds-alone.md) | the same question by itself, for a pose changed by hand: the server asks it when the figures are drawn, as a step of that request ([Units](v6-modules/Units.md) part 10) |
 | [`pose-sounds.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds.json) | the data for the check: the five lists (`sounds`, `ambience`, `start`, `blow`, `material`), `other names`, `stand-in` |
 | [`pose-sounds-cases.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose-sounds-cases.json) | 21 answers with what the check must make of each: **v6's check is right when its result is the same as `stored` for all of them** (`log` only shows what Python noted) |
 | [`pose_sounds.py`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/pose_sounds.py) | the check itself, `check()` and `name()`, to carry over; `make` writes the first three, `cases` the fourth, `categories.py` writes `list.json`: never edit those by hand |

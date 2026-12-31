@@ -9,6 +9,7 @@ internal static class ContentRules
     {
         to.Check<UnitNumbers>(OfNumbers);
         to.Check<GrowthNumbers>(OfGrowth);
+        to.Check<OwnText>(OfOwnText);
         to.Check<WoundNumbers>((_, numbers) => Star.All.SequenceEqual(numbers.Fees.Keys) ? [] : ["\"fees\" needs one for each star."]);
         to.Check<AttributeKind>((_, attribute) => attribute.Each.Any(row => row.Stat == UnitsModule.Attribute.Name || row.Stat == UnitsModule.BornAttribute.Name) ? ["no attribute raises an attribute."] : OnlyTheirs(attribute.Each));
         to.Check<Passive>((_, passive) => OnlyTheirs(passive.Bonuses).Concat(NotWithBirth(passive.Bonuses)));
@@ -36,8 +37,16 @@ internal static class ContentRules
         if (reading.Find(OwnText.Attack) is null) yield return $"what somebody calls their attack needs the text '{OwnText.Attack}'.";
         if (reading.Defs<Skill>().Max(skill => skill.LeastStar) > numbers.Stars.Keys.Last()) yield return "some skill needs more stars than are ever thrown.";
         foreach (TraitGroup group in numbers.Traits.SelectMany(odds => odds.Groups).GroupBy(group => group).Where(group => group.Count() > 1).Select(group => group.Key)) yield return $"{group} is thrown twice.";
+        if (numbers.FromAi.LongestLine > numbers.LongestLine) yield return "\"fromAi\": its lines are no longer than the player's.";
         foreach (Key<Trait> height in new[] { numbers.Short, numbers.Tall })
             if (reading.Def(height).Group != TraitGroup.Height) yield return $"{height} is no height.";
+    }
+
+    private static IEnumerable<string> OfOwnText(Reading reading, OwnText text)
+    {
+        if (text.Longest <= 0 || text.FromAi is { } letters && (letters <= 0 || letters > text.Longest)) yield return "\"fromAi\" is from 1 to \"longest\": the AI writes no longer than the player may.";
+        if (text.IsToDrawFrom && text.FromAi is null) yield return "somebody is drawn from it, so the AI has to be able to write it.";
+        if (text.Heard is not null && text.Part != TextPart.Pose) yield return "only of a pose something is heard.";
     }
 
     private static IEnumerable<string> OfGrowth(Reading reading, GrowthNumbers numbers)

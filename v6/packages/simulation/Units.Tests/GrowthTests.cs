@@ -1,3 +1,4 @@
+using Misfits.Asks;
 using System.Collections.Immutable;
 using Misfits.Core;
 using Misfits.Testing;
@@ -241,7 +242,7 @@ public sealed class GrowthTests
     /// <summary>Stands in for Vacation: here every thrall rests.</summary>
     private sealed class Resting : Module
     {
-        public static TestGame Game() => new(new Calendar.CalendarModule(), new UnitsModule(), new Fight.FightModule(), new Resting());
+        public static TestGame Game() => new(new Calendar.CalendarModule(), new AsksModule(), new UnitsModule(), new Fight.FightModule(), new Resting());
 
         public override void Add(Registry to) => to.Gives((reading, stat) => stat == UnitsModule.Growth
             ? reading.Thralls().Select(unit => new Bonus(Line.Of("test/rests"), new OneUnit(unit)) { Times = Share.None })

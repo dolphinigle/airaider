@@ -95,10 +95,50 @@ public sealed record WrittenText(string Says, Writer By);
 
 public sealed record WrittenLines(Seq<string> Says, Writer By);
 
+/// <summary>A colour as people call it and as it is drawn.</summary>
+/// <param name="Name">Empty: nobody gave it one.</param>
+/// <param name="Code">#4b4fa8.</param>
+public sealed record NamedColour(string Name, string Code);
+
+public sealed record WrittenColours(Seq<NamedColour> Are, Writer By);
+
 /// <summary>What is written about one person alone. What isn't here is as the game has it for everybody like them.</summary>
 public sealed record OwnWords(ImmutableSortedDictionary<Key<OwnText>, WrittenText> Texts, ImmutableSortedDictionary<Key<Moment>, WrittenLines> Lines)
 {
     public static readonly OwnWords None = new(ImmutableSortedDictionary<Key<OwnText>, WrittenText>.Empty, ImmutableSortedDictionary<Key<Moment>, WrittenLines>.Empty);
+
+    /// <summary>The three of their clothes. None: those of their look.</summary>
+    public WrittenColours? Colours { get; init; }
+
+    /// <summary>What is in the picture of a pose, by the pose, as the AI noted it for itself. It gets it back when it draws; nobody else reads it. A pose written anew has none.</summary>
+    public ImmutableSortedDictionary<Key<OwnText>, string> InThePicture { get; init; } = ImmutableSortedDictionary<Key<OwnText>, string>.Empty;
+}
+
+/// <summary>What was drawn or recorded for one person alone.</summary>
+/// <param name="Kept">The number of its file.</param>
+/// <param name="Waiting">The new one, beside the old, until the player says which stays.</param>
+public sealed record DrawnPiece(int? Kept, int? Waiting)
+{
+    /// <summary>The player went back to what the game has for them. The drawn one stays kept.</summary>
+    public bool IsSetAside { get; init; }
+}
+
+/// <summary>Each by itself: a new portrait can stand beside the old figures.</summary>
+public sealed record DrawnPieces
+{
+    public DrawnPiece? Portrait { get; init; }
+    public DrawnPiece? Figures { get; init; }
+    public DrawnPiece? Voice { get; init; }
+}
+
+/// <summary>What is heard of somebody's figures beside what their look brings.</summary>
+/// <param name="Picked">By the player.</param>
+/// <param name="Drawn">Of the figures drawn for them alone.</param>
+/// <param name="Waiting">Of those that wait to be kept.</param>
+/// <param name="Written">Of the poses as they are written now, not drawn yet.</param>
+internal sealed record HeardFigures(OwnSounds Picked, OwnSounds Drawn, OwnSounds Waiting, OwnSounds Written)
+{
+    public static readonly HeardFigures None = new(new(), new(), new(), new());
 }
 
 /// <summary>The level somebody's Morale or Terror carries, and the one it will carry after this week. The module that counts them writes it.</summary>
@@ -125,7 +165,8 @@ internal static class UnitState
     public static readonly TablePen<Id<Unit>, ImmutableSortedDictionary<Key<Skill>, OwnSkill>> Skills = new("unit-skills", 1);
     public static readonly TablePen<Id<Unit>, Attack> Attacks = new("unit-attacks", 1);
     public static readonly TablePen<Id<Unit>, OwnWords> Words = new("unit-words", 1);
-    public static readonly TablePen<Id<Unit>, OwnSounds> Sounds = new("unit-sounds", 1);
+    public static readonly TablePen<Id<Unit>, HeardFigures> Sounds = new("unit-sounds", 1);
+    public static readonly TablePen<Id<Unit>, DrawnPieces> Drawn = new("unit-drawn", 1);
     public static readonly TablePen<Id<Injury>, Injury> Injuries = new("injuries", 1);
     public static readonly TablePen<Id<Unit>, Carried> Carried = new("carried", 1);
     public static readonly TablePen<Id<Unit>, Leaving> Leaving = new("leaving", 1);

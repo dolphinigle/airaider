@@ -1,5 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
+    <ProjectReference Include="../Asks/Asks.csproj" />
     <ProjectReference Include="../Calendar/Calendar.csproj" />
     <ProjectReference Include="../Core/Core.csproj" />
     <ProjectReference Include="../Fight/Fight.csproj" />

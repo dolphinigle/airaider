@@ -366,7 +366,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Character** · step 7; the texts from 3 *(Claude's)* · `character-guide/01-story` to `character-guide/15-memories-filters` · [Character](concept-art.md#character-notes-for-the-v6-implementor); [unit-redraw.md](unit-redraw.md), [live-pictures.md](live-pictures.md)
 - **Reads:** every text with its longest length; voices; the 17 look lines, faces, 14 poses, colours; sounds; what is being drawn, its price, old beside new. **The page Memories** ([memories.md](memories.md)): `MemoriesOf` for the year, all years or Greatest, by the filters; a press on a week's event opens its story.
-- **Sends:** `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `SetVoice`, `SetSounds`, `ShowEpithet`, `ShowNewestEpithet`, `SetTryForAChild`; `AskLook`, `AskPoses`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`, `WearLook`, `Drop`. `Answer` comes from the session, never from a button.
+- **Sends:** `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `SetVoice`, `SetSounds`, `ShowEpithet`, `ShowNewestEpithet`, `SetTryForAChild`; `AskLook`, `AskPoses`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`, `WearLook`, `Drop`. `Answer` comes from the session, never from a button.
 - **Moves:** the figure plays the pose it speaks of. **Full:** 377 voices, 385 sounds: by category and page; memories of twenty years and more: a year at a time.
 
 **The Mail Room** · step 6 · `screens/mail-room-2-letters` · [The Mail Room](concept-art.md#the-mail-room-the-retired-as-letters-notes-for-the-v6-implementor) *(accepted, 4176)*

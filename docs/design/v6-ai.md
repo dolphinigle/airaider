@@ -49,9 +49,8 @@ The price stands on the button. No switch (3476). Not for captives (1055; Units,
 |---|---|---|---|---|
 | **Portrait, written** | the 17 look lines and four faces | none: the player types | the lines, in Units | 24 s, 37 s |
 | **Figures, written** | the 14 poses, what is in each, their sounds | none: the player types | the same | 17 s, 27 s |
-| **One pose, read again** | what the changed pose holds, and its sounds | the old row | the same | not measured |
 | **Portrait, painted** | the splash and four faces | the old picture | the number of a file | 52 s, 64 s (High); 23 s, 28 s (Medium) |
-| **Figures, painted** | the 14 pictures, cut out, measured, lined up | the old figures | the same | paint 51 s, 65 s (High); 25 s (Medium); then cut 8 s, measure 14 to 28 s |
+| **Figures, painted** | the 14 pictures, cut out, measured, lined up | the old figures | the same | paint 51 s, 65 s (High); 25 s (Medium); then cut 8 s, measure 14 to 28 s. A pose the player wrote is read first, a short text call in the same request |
 | **A voice** | a voice of their own, 50 clips of 25 kinds | one of the written sets | the same | 2 to 8 minutes; Google promises a day |
 
 - **"AI rewrites and paints" is two requests,** the second sent when the first is there *(Claude's)*.

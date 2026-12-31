@@ -12,7 +12,7 @@ public static class Asking
     public static Id<Request> Ask(this Change change, Whom subject, Dealt dealt, Seq<Filled> standIn, AskedFor when = AskedFor.ThisRound)
     {
         Seq<string> fields = dealt.Form().Select(field => field.Name).ToSeq();
-        bool isWritten = dealt.Switch != AskSwitch.Button || standIn.Count > 0;
+        bool isWritten = !dealt.IsKeptByAsker || standIn.Count > 0;
         if (fields.Count == 0 || fields.Distinct().Count() < fields.Count) throw new ArgumentException($"{dealt.GetType().Name} has no fields, or two of one name.");
         if (isWritten && !fields.Order().SequenceEqual(standIn.Where(filled => filled.Texts.Count > 0).Select(filled => filled.Field).Order()))
             throw new ArgumentException($"The stand-in of {dealt.GetType().Name} must fill each of its fields once: {string.Join(", ", fields)}.");
@@ -30,6 +30,12 @@ public static class Asking
         if (change.Now.Row(AsksState.Requests.Table, id) is not { } request) return;
         change.Drop(AsksState.Requests, id);
         if (request.State == RequestState.Open) change.Tell(new RequestClosed(id, request.Kind, request.Subject));
+    }
+
+    /// <summary>The same for all that is asked about this one.</summary>
+    public static void CloseRequestsOf(this Change change, Whom subject)
+    {
+        foreach (Request request in change.Now.RequestsOf(subject)) change.CloseRequest(request.Id);
     }
 
     internal static void NextRound(Change change) => change.Set(Round.Pen, new(change.Now.Of(Round.Pen.Part).Number + 1));
@@ -61,7 +67,7 @@ public static class Asking
 
     internal static void Drop(Change change, DropRequest drop) => LeaveAsWritten(change, change.Now.Row(AsksState.Requests.Table, drop.Request)!);
 
-    // What is written goes on being shown. A button's request has nothing written, so nothing of it is left.
+    // What is written goes on being shown. Where nothing is written here, nothing of it is left.
     private static void LeaveAsWritten(Change change, Request request)
     {
         if (request.StandIn.Count == 0)

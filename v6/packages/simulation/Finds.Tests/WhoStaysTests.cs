@@ -65,7 +65,7 @@ public sealed class WhoStaysTests
         Assert.Equal("finds/doesnt-wait", _game.Refused(new TurnAway([one])));
         _game.Must(new UndoTurnAway([other]));
         Assert.Equal("finds/doesnt-wait", _game.Refused(new UndoTurnAway([other])));
-        Assert.Equal([new UnitTurnedAway(one)], WeekPasses());
+        Assert.Equal([new UnitTurnedAway(one)], WeekPasses().OfType<UnitTurnedAway>());
         Assert.NotNull(_game.Now.WaitingOf(other));
     }
 

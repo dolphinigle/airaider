@@ -19,6 +19,11 @@ public sealed record Look(Key<Look> Key, Key<People> People, Gender Gender, Stan
     public Seq<Key<Archetype>> Archetypes { get; init; } = [];
     public Seq<Key<Disposition>> Dispositions { get; init; } = [];
 
+    internal const int ManyColours = 3;
+
+    /// <summary>Written #4b4fa8.</summary>
+    internal static bool IsColour(string code) => code is ['#', .. { Length: 6 } digits] && digits.All(char.IsAsciiHexDigitLower);
+
     public LookGroup Group => new(People, Gender, For, Skill, Style);
 }
 

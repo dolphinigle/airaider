@@ -54,10 +54,15 @@ internal static class Attacks
     /// <summary>One their background taught them, if their people can fight that way; else any.</summary>
     public static Style StyleOf(Reading reading, Dice dice, Key<Skill> fightsAs, Key<People> people, Key<Background> background)
     {
-        Style[] can = [.. reading.Defs<Style>().Where(style => style.Class == fightsAs && style.Fits(people))];
-        Style[] taught = [.. can.Where(style => reading.Def(background).Styles.Contains(style.Key))];
-        return dice.Pick(taught.Length > 0 ? taught : can);
+        Seq<Key<Style>> taught = Taught(reading, fightsAs, people, background);
+        return dice.Pick([.. Can(reading, fightsAs, people).Where(style => taught.Count == 0 || taught.Contains(style.Key))]);
     }
+
+    /// <summary>The styles of this class they have from what they were. None: their background taught them no such thing.</summary>
+    public static Seq<Key<Style>> Taught(Reading reading, Key<Skill> fightsAs, Key<People> people, Key<Background> background) =>
+        Can(reading, fightsAs, people).Select(style => style.Key).Where(reading.Def(background).Styles.Contains).ToSeq();
+
+    private static IEnumerable<Style> Can(Reading reading, Key<Skill> fightsAs, Key<People> people) => reading.Defs<Style>().Where(style => style.Class == fightsAs && style.Fits(people));
 
     /// <summary>What a throw can add to an attack: a mod, one that brings an element, or a passive.</summary>
     private sealed record Extra(Key<Mod>? Mod, Key<DamageKind>? Element, Key<Passive>? Passive);

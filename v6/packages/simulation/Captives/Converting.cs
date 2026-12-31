@@ -72,6 +72,8 @@ public static class Converting
             {
                 change.HoldBed(convert.Captive, convert.As);
                 change.BeginLesson(convert.Captive, convert.Teacher, new Become(convert.As));
+                // So it is written before they are one.
+                if (convert.As == Standing.Thrall) change.AskThrallWords(convert.Captive);
             });
         to.Forbid<LetGo>((reading, free) => reading.LessonOf(free.Unit)?.Aim is Become ? Refusal.Because("training/in-a-lesson", ("who", new Somebody(free.Unit))) : null);
         to.Offer<Id<Unit>>((reading, unit) => reading.Unit(unit).Standing != Standing.Captive ? []

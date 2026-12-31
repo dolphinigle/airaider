@@ -49,9 +49,13 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Table `Attack`,** by unit: skill, star it was dealt at, style, element, move, mods, passive, improvised or not, and `Naming`: one number thrown with it, out of which `packages/content` picks its name (part 9, "Attack names"), so no word of a language is in the state *(Claude's)*. One a person, dealt when they are made, a captive's too, as in v5 (3902).
 
-**Table `Words`,** by unit: biography, a few words on who they are, way of speaking, own instructions for pictures, the 17 look lines and four faces, 14 poses, three colours, what the background is shown as, the names of weapon and attack, and the lines for each moment. Each entry carries **who wrote it:** `Ai` or `Player`. *The player's own are never overwritten.* What we wrote is not in the state: no entry means "as the game has it for everybody like them" *(Claude's)*. The texts are rows of content (`units/own-texts`: life story, who they are, way of speaking, shown as, weapon, attack, title), each with its longest length; the words for pictures come with 3.6a.
+**Table `Words`,** by unit: what is written about this one person. Each text carries **who wrote it:** `Ai` or `Player`. *The player's own are never overwritten.* What we wrote is not in the state: no entry means "as the game has it for everybody like them" *(Claude's)*.
 
-**Table `Drawn`,** by unit, only who has something drawn or made *(Claude's)*: for portrait, figures and voice each the number of the one **kept** and of the one **waiting** beside the old, or none. So a new portrait can stand with the old figures. `KeepLook` puts the waiting one in the kept one's place, `DropLook` forgets it. A figure or face is taken from the kept one, else from the cast's `Look`; also when the file is missing on this PC.
+- **Texts,** 39 rows of content (`units/own-texts`), each with the longest the player may write, the longest the AI may, and the part it belongs to: **life** (title, who they are, life story, shown as), **fight** (weapon, attack), **speech** (way of speaking), **wishes** (special image instructions, the player's alone), **look** (concept, personality, body, animal, tail, face, marks, clothes, carries, mood, pose, place), **face** (calm, happy, angry, shocked), **pose** (standing, walking, work first and then, with whom, resting, free time, talking, celebrating, sad, angry, hit, torn clothes, winding up, attacking). Animal, tail, marks and "with whom" may be empty. *(The rows are those of the accepted Character screen, E-0720. Both walks are one line, the colours are no line: so 12 lines and three colours for the "17", 15 for the 14 poses.)*
+- **Lines** for each moment, and the **three colours,** each with a name and a value.
+- **`InThePicture`,** by pose: what the AI noted for itself of what is held, what flies, what is struck ([sprite-columns.md](../sprite-columns.md)). It goes back to the server with the drawing; the game never reads it. A pose written anew has none.
+
+**Table `Drawn`,** by unit, only who has something drawn or recorded *(Claude's)*: for portrait, figures and voice each the number of the one **kept** and of the one **waiting** beside the old, or none, and whether the kept one is **set aside**. So a new portrait can stand with the old figures. A figure or face is taken from the kept one (`DrawnOf`), else from the cast's `Look`; also when the file is missing on this PC.
 
 **Table `Sounds`,** by unit, only what the look itself doesn't bring ([sound.md](../sound.md) "Made while the game runs"). The fields:
 
@@ -61,8 +65,11 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 | `work`, `work loud` | an effect; soft, normal, loud |
 | `work beside`, `leisure` | an ambience |
 
-- **`OfTheLook`:** a drawn look's own sounds. They came with its poses, wait with its figures and go with them. A look of the cast has its sounds in the content, not here.
-- **`Player`:** what the player picked (`OwnSounds`), each of the three figures (attack, work, leisure) by itself. Empty: the game's.
+Four of them side by side, each of the three figures (attack, work, leisure) by itself, empty where there is nothing *(Claude's)*:
+
+- **`Picked`:** by the player (`OwnSounds`). They go before everything.
+- **`Drawn`:** of the kept figures. **`Waiting`:** of those that wait to be kept. **`Written`:** of the poses as they are written now and not drawn yet; so a picture that is dropped doesn't take the sounds of its poses with it.
+- A look of the cast has its sounds in the content, not here.
 
 **Table `Carried`,** by unit: `Now`, the level their Morale or Terror carries, and `Next`, the one it will carry after this week. Needs, which stands above, writes both through `SetCarried`; Units only reads them for skills, HP and XP. No row, no limit: captives have none.
 
@@ -72,7 +79,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Part `PeopleSettings`:** the seven steps of each orientation (Almost none, Far fewer, Fewer, Default, More, Lots, Extreme; 4077), and `Shown`: men, women or both in the game's pictures (273, 3845). In the state and not in the profile, because both change what is rolled. *(Claude's)* `Shown` stands here and not in Quests, which only reads it for its curios and enemies: a child's gender needs it too, and Units can't ask Quests.
 
-**What stays of whom.** *Retired:* everything. *Gone:* `Unit`, `Skill`, `Attack`, `Words`, and of `Drawn` the kept splash and faces, all that their page shows; `Injury`, `Sounds`, `Carried` and the drawn figures go. *Turned away or tired of waiting:* `Gone` too, since the report and the memories may name them. Only somebody `Unmet` whom nobody ever saw (a child nobody waits for) goes whole.
+**What stays of whom.** *Retired:* everything. *Gone:* `Unit`, `Skill`, `Attack`, `Words`, and of `Drawn` the kept splash and faces, all that their page shows; `Injury`, `Sounds`, `Carried`, the drawn figures, the voice and the words they were drawn from go. *Turned away or tired of waiting:* `Gone` too, since the report and the memories may name them. Only somebody `Unmet` whom nobody ever saw (a child nobody waits for) goes whole.
 
 **Forgotten: only who has no link left** (4239). Once a year Records gives the list of those to whom nothing leads any more (its part 8), and `Forget` takes their rows out and tells `UnitForgotten`; whoever keeps a row of theirs drops it. Their name stays in `Names`. Nobody here and nobody retired is ever on that list.
 
@@ -98,16 +105,20 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `SetLines` of one moment | captive; a moment they never speak at; over four, or one over its length | set again; none gives the written ones back |
 | `SetVoice` | captive | set again |
 | `SetAttackSounds`, `SetWorkSounds`, `SetLeisureSound` (3940, 3977): attack (`start`, `blow`, `touches`, `loud`), work (`work`, `work loud`, `work beside`) or `leisure` | captive; a name that isn't in that field's list; `touches` with a blow whose material isn't heard | set again; clear ("Back to the game's sounds") gives that figure the look's own back |
-| `WearLook(first or drawn)` *(Claude's)* | nothing drawn is kept | set again: free, the drawn one stays kept |
-| `KeepLook`, `DropLook` | no drawn look waits | no: the old picture stays only if it was the cast's |
-| `AskLook` (the portrait's lines), `AskPoses` (all fourteen figures' lines), `AskPose` (one), `AskSplash`, `AskSheet`, `AskVoice` | captive; one is already running for them; `AskSheet`: no kept splash. *Credit and connection are the session's to check* | `Drop` in Asks |
-| `SetOrientations` | | set again |
-| `SetShownPeople` (men, women) | both off | set again; for what is dealt later |
+| `SetColours` | captive; a colour without a name | set again; none gives the look's own back |
+| `WearLook(part, their own or the game's)` *(Claude's)* | nothing drawn is kept | set again: free, the drawn one stays kept. Whichever voice was chosen last is heard: `SetVoice` sets a made one aside |
+| `KeepLook(part)`, `DropLook(part)`: portrait, figures or voice | nothing new waits | no: the old picture stays only if it was the cast's |
+| `AskLook` (the portrait's lines, faces and colours), `AskPoses` (all figures' lines), each also with "then draw": what follows is asked the moment it is written | captive; one of the five is already running for them; the player wrote all of it; to draw: what that needs | `Drop` in Asks |
+| `AskSplash` | the same; an old and a new one still stand side by side; a line that is needed is empty | |
+| `AskSheet` | the same; no portrait of their own is kept | |
+| `AskVoice(what it should be like)` | the same; over 600 letters | |
+
+- *Credit and connection are the session's to check.*
 
 - Lengths: biography 1,200, instructions 1,200, a look line 600, splash pose 1,200, way of speaking 200, background and shown-as 40, weapon or attack name 32, a line 200, four lines a moment (D-1216; concept-art.md "Character").
 - Moments with lines: eight for a merc, six for a thrall.
 - A captive is not on the Character screen, so none of the above can be changed on them *(Claude's; v5 allows it)*. They are never drawn again (1055).
-- New archetypes bring their own lines and voice; the player's own lines stay (3412). Picture and life story stay too (1202; the story *Claude's*).
+- New archetypes bring their own lines and voice; the player's own lines stay (3412), the AI's lines and way of speaking go *(Claude's)*. A thrall's go with another disposition. Picture and life story stay too (1202; the story *Claude's*).
 - **Sounds are free and at once:** no AI, no price (3977). The element is added by the game and can't be picked, `along` neither. There is no sound for a blow on them: only enemies have one (3947).
 - A name is given and family name, together at most 24 letters; the family name may be empty.
 - `SetHeight` scales the sprite and can give or take Tall and Short.
@@ -120,6 +131,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `Make(order)`, `Make(ticket, from)` | Finds, NewGame, Relations (a child) | a new person, `Unmet`, from an order: merc or captive, where from, and leans (a skill with its least star, people, gender, a trait, a background, each with its strength); or from a child's ticket, on which everything is at 100% (part 10). The dice are the person's own, by their number |
 | `WhatIsPassedOn(unit)`; `RollChild(dice, one parent's, the other's)` | Relations: both at the birth | what a parent passes on; the child's ticket (part 10, "A child of two mercs"). Neither makes a unit |
 | `AskThrallWords(change, unit)` | Captives, as `Convert` to a thrall begins; own `SetDisposition` | the AI is asked for the thrall's way of speaking and lines; until then the disposition's stand in |
+| `AskWords(change, unit)` | NewGame, for the three of the start at Begin | what the player hasn't written of their card, and names for weapon and attack; no picks, since they were seen. They are made with `AsksNothing` |
 | `MakeFrom(change, list)` | NewGame | one built from points |
 | `Rewrite(change, unit, field, value)` | NewGame, before Begin, for the avatar only | a flavor text or word of the avatar: part 10, "The avatar's flavor" |
 | `Join(change, unit, standing)` | Finds, NewGame, Relations (a child who comes home) | met and taken in |
@@ -144,7 +156,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 
 **Tells:** `UnitJoined` (standing, from where: the start, hired, captured, born here, **retirement** ...), `UnitLeft` (cause: dismissed, let go, sold, escaped, hunger, **retired**, contact cut ...), `StandingChanged` (from, to), `LeavingSet`, `LeavingTakenBack`, `XpGained` (skill, how much, from what), `SkillLevelRose`, `LevelRose`, `SkillAdded`, `SkillForgotten`, `StarChanged`, `Wounded`, `LaidUp`, `Healed` (by a bed or an item), `AttributeMoved`, `AttackDealt`, `TraitChanged`. **What only a screen would hear is no fact** *(Claude's)*: a new name, archetype, body, text or sound is in the state, and the screens are worked out from it.
 
-**Hears:** Asks `Answered` for the kinds it registered: the recruit's card, the attack's names, the thrall's words, the look, the splash, the sheet, the voice.
+**Hears:** Asks `Answered` for the kinds it registered: the recruit's card, the attack's names, the thrall's words, the look, the poses, the splash, the sheet, the voice. What was answered goes at once where the player's own words go, and the request goes *(Claude's)*. Somebody who joins or is gone has no open request any more.
 
 **Retiring and coming back are the same two facts as any leaving and joining,** so whoever clears a seat or gives a bed does it right without knowing of retirement. Only four look at the cause: Relations and Epithets keep their rows, Needs keeps the own comforts and sets the first Morale, Records writes another memory *(Claude's)*.
 
@@ -401,7 +413,8 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 **Sounds of the figures** (3920, 3934, 3940, 3947, 3977; [sound.md](../sound.md) "Made while the game runs")
 
 - A drawn look's sounds go live with its figures (`KeepLook`) and go with them (`DropLook`).
-- **The player's picks** stay when the same poses are drawn again. They go for a figure whose pose is new: all three with a whole new look, one with `AskPose`, which brings sounds only for a changed attack, work or leisure.
+- **The player's picks** stay when the same poses are drawn again. They go for a figure that has a new sound, the moment its picture is kept: all three once the AI wrote new poses, one where the player wrote that pose.
+- **A pose the player wrote is read when it is drawn** (3925, 3927; *that it needs no button of its own: Claude's*): `AskSheet` says which poses nobody has read, and the server reads them on its way: what is in the picture, and the sound where it is attack, work or free time.
 - **A name from the AI that is on no list** is turned into a listed one by code, never asked again; what is missing takes the stand-in (attack) or silence, for a rewritten pose what was there.
 
 > *Test:* the 21 answers of `experiments/E-0758…/pose-sounds-cases.json`: each comes out as its `stored`.

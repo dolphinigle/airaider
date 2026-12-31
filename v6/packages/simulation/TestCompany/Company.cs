@@ -74,7 +74,7 @@ public static class Company
         Id<Unit> unit = default;
         game.Do(change =>
         {
-            unit = change.Make(new(standing == Standing.Merc ? Standing.Merc : Standing.Captive, Line.Of("test/from")) { Leans = skills.Select(skill => (Lean)new SkillLean(Surely, new(skill), Star.Lowest)).ToSeq() });
+            unit = change.Make(new(standing == Standing.Merc ? Standing.Merc : Standing.Captive, Line.Of("test/from")) { AsksNothing = true, Leans = skills.Select(skill => (Lean)new SkillLean(Surely, new(skill), Star.Lowest)).ToSeq() });
             change.Join(unit, standing, standing == Standing.Merc ? Arrival.Hired : Arrival.Captured);
         });
         game.Do(change => change.SetCarried(unit, int.MaxValue, int.MaxValue));

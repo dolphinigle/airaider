@@ -75,7 +75,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 3.4 | *Done.* **Units I:** making somebody, standing, joining and leaving, `Unmet`, names, archetypes, looks; **nobody deleted: `Here`, retired, gone, `Return`; every date (4127, 4233)** | 3.5 | v5's lists for a thousand people made; a child of two mercs rolled into a ticket, and made from it with everything on it at 100%; a thousand people gone change no list, count or draw, and an old paper still finds their name and face |
 | 3.5 | *Done.* **Fort I:** ground, rooms, tiers, building, moving, taking away | 3.4 | every building can be reached from the start by the tree |
 | 3.6 | *Done.* **Units II:** the conditions of its page, the attack's name, XP, levels, stars, traits with the building each helps in (4102), injuries, what the player may change | 3.7 | the page's tests |
-| 3.6a | *In work, folder 1.* **Units III** (after 3.3): what is drawn, spoken or written for one person by the AI: `Drawn`, `WearLook`, `KeepLook`, `DropLook`, the words for pictures, every `Ask…` and what is done with the answer | 3.10 | the page's tests; what the player wrote stays, whenever the answer comes |
+| 3.6a | *Done.* **Units III** (after 3.3): what is drawn, spoken or written for one person by the AI: `Drawn`, `WearLook`, `KeepLook`, `DropLook`, the words for pictures, every `Ask…` and what is done with the answer | 3.10 | the page's tests; what the player wrote stays, whenever the answer comes |
 | 3.7 | *Done.* **Fort II:** upgrades, toggles and undoing, gold levels at the prices of 4109, tiles, decorations' slots | 3.6 | the page's tests; 300, 600, 900, 1,200, then 2,000 + 20 Prestige; Prestige set aside and given back |
 | 3.8 | *Done.* **Work I:** seats, beds, who is away and why, manpower | | somebody away keeps the seat; a child without a bed |
 | 3.8a | *Done.* **Vacation** (after 3.8; before 3.11, which asks it) | 3.9 | the page's tests; the longest idle first, two thralls in one place, tier 6 |
@@ -104,7 +104,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4.5a | **Screens:** teaching with converting, the lesson buildings, Obedience Classroom | 4.4 | beside their pictures (`converting-guide/`) |
 | 4.5b | **Screens:** captive list in cards and rows, newest first; Prison, the Control buildings, the thralls' need buildings, Terror; a thrall's and a captive's page, recovering | after 4.5a | the same |
 | 4.5c | **Screens:** who likes whom, the courting buttons | after 4.4 | the look of their neighbours |
-| 4.6 | **Retirement:** retire, take back, rehire, cut contact, the written epilogue (its converter brings homes, jobs and titles whole, of lives and letters a few; the rest come in 6.1b), the request to the AI | after 4.4: Relations keeps the pairs | **Dagg's whole life of Retirement.md part 10,** saved and loaded at each stage; the weeks before and after are the same for everybody else |
+| 4.6 | *In work, folder 1.* **Retirement:** retire, take back, rehire, cut contact, the written epilogue (its converter brings homes, jobs and titles whole, of lives and letters a few; the rest come in 6.1b), the request to the AI | after 4.4: Relations keeps the pairs | **Dagg's whole life of Retirement.md part 10,** saved and loaded at each stage; the weeks before and after are the same for everybody else |
 | 4.7 | **Screen:** the Holiday Room | 4.5a | beside `holiday-guide/` |
 | S2 | Server: all texts (part 7, C) | | samples to the designer |
 

@@ -43,6 +43,12 @@ public sealed partial class ContentRulesTests
     [InlineData("units/voices", "bard/man", "\"agreeing\": 2, ", "", "it has no clip agreeing.")]
     [InlineData("units/voices", "bard/man", "\"gender\": \"man\"", "\"gender\": \"woman\"", "there is another one for the same people.")]
     [InlineData("units/moments", "orders/hired", "[\"merc\"]", "[\"captive\"]", "it is for mercs, thralls or both.")]
+    [InlineData("units/moments", "orders/hired", "\"fromAi\": 1", "\"fromAi\": 5", "no more lines than the player may write.")]
+    [InlineData("units/own-texts", "speech", "\"fromAi\": 140", "\"fromAi\": 240", "the AI writes no longer than the player may.")]
+    [InlineData("units/own-texts", "face/calm", ", \"fromAi\": 600", "", "somebody is drawn from it")]
+    [InlineData("units/own-texts", "look/clothes", "\"fromAi\": 600", "\"fromAi\": 600, \"heard\": \"work\"", "only of a pose something is heard.")]
+    [InlineData("units/numbers", "units", "\"longestLine\": 140", "\"longestLine\": 240", "its lines are no longer than the player's.")]
+    [InlineData("units/figure-sounds", "blow/chop", "\"called\": \"chop\"", "\"called\": \"Chop\"", "is written small")]
     [InlineData("units/figure-sounds", "blow/chop", "\"group\": \"sharp\", ", "", "a sound has a group; silence has neither.")]
     public void AMistakeAboutPeopleIsFoundInItsRow(string file, string row, string right, string wrong, string says) => AMistakeIsFoundInItsRow(file, row, right, wrong, says);
 

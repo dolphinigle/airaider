@@ -19,8 +19,16 @@ public sealed partial class Field
     /// <summary>Something said or told.</summary>
     /// <param name="speakers">Their names may stand before it ("Ann: …"), and are taken off.</param>
     public static Field Text(string name, int mostLetters, int leastLetters = 1, int mostWords = int.MaxValue, bool mayHaveDigits = true, Seq<string>? speakers = null) =>
-        One(name, text => Clean(text, speakers ?? []) is var clean && clean.Length >= leastLetters && clean.Length <= mostLetters && clean.Split(' ').Length <= mostWords
-            && !clean.AsSpan().ContainsAny(NotSaid) && (mayHaveDigits || !clean.Any(char.IsDigit)) ? clean : null);
+        One(name, text => Told(text, mostLetters, speakers) is { } clean && clean.Length >= leastLetters && clean.Split(' ').Length <= mostWords && (mayHaveDigits || !clean.Any(char.IsDigit)) ? clean : null);
+
+    /// <summary>Several things one can say, in the order of the answer. A bad one is passed over.</summary>
+    public static Field Texts(string name, int mostLetters, int most) => new(name, texts => texts.Select(text => Told(text, mostLetters, [])).OfType<string>().Where(text => text.Length > 0).Take(most));
+
+    /// <summary>Words of the AI's side that it gets back as they are when it goes on with the thing. Nobody else reads them.</summary>
+    public static Field AsItIs(string name, int mostLetters) => One(name, text => text.Length <= mostLetters ? text : null);
+
+    /// <summary>Exactly so many, each checked by whoever asks for them: what comes back is taken.</summary>
+    public static Field Each(string name, int howMany, Func<string, string?> check) => new(name, texts => texts.Select(check).OfType<string>().ToList() is var good && good.Count == howMany && texts.Count == howMany ? good : null);
 
     /// <summary>A name somebody or something gets: Latin letters, no digits.</summary>
     public static Field NameOf(string name, int mostLetters, int mostWords = 3) =>
@@ -41,6 +49,8 @@ public sealed partial class Field
     public static Field FileNumber(string name) => One(name, text => int.TryParse(text, NumberStyles.None, CultureInfo.InvariantCulture, out int number) && number > 0 ? text : null);
 
     private const string NotSaid = "{}<>[]_#|`\\";
+
+    private static string? Told(string text, int mostLetters, Seq<string>? speakers) => Clean(text, speakers ?? []) is var clean && clean.Length <= mostLetters && !clean.AsSpan().ContainsAny(NotSaid) ? clean : null;
 
     private static Field One(string name, Func<string, string?> check) => new(name, texts => texts.Count == 1 && check(texts[0]) is { } good ? [good] : null);
 

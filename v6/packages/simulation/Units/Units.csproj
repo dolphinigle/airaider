@@ -3,6 +3,7 @@
     <InternalsVisibleTo Include="Misfits.TestCompany" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="../Asks/Asks.csproj" />
     <ProjectReference Include="../Calendar/Calendar.csproj" />
     <ProjectReference Include="../Core/Core.csproj" />
   </ItemGroup>

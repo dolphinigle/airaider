@@ -9,7 +9,9 @@ internal static class VoiceRules
     {
         to.Check<Voice>(OfVoice);
         to.Check<Moment>((_, moment) => moment.Who.Count == 0 || moment.Who.Any(who => who is not (Standing.Merc or Standing.Thrall)) ? ["it is for mercs, thralls or both."] : []);
+        to.Check<Moment>((reading, moment) => moment.FromAi < 0 || moment.FromAi > reading.The<UnitNumbers>().MostLines ? ["\"fromAi\" is no more lines than the player may write."] : []);
         to.Check<FigureSound>((_, sound) => sound.Sound is null != sound.Group is null ? ["a sound has a group; silence has neither."] : []);
+        to.Check<FigureSound>((_, sound) => sound.AlsoCalled.Prepend(sound.Called).Where(name => name != name.Trim().ToLowerInvariant()).Select(name => $"\"{name}\" is written small: names from an AI are compared like that."));
         to.Check<NameList>(OfNames);
     }
 

@@ -15,6 +15,8 @@ from pathlib import Path
 from big_words import write_big
 from rows import CONTENT, HERE, experiment, key, stop, write_rows
 
+# The moments the Character screen shows, and how many lines of each the AI writes for somebody (Asks.md part 9).
+FROM_AI = {"skill/greeting": 1, "orders/hired": 1, "orders/put-to-bed": 1, "skill/own-page": 2, "skill/everyday-remark": 2, "skill/put-to-work": 2, "skill/sent-on-a-quest": 2, "skill/given-a-relic": 2}
 MOMENTS = {row["moment"]: row for row in json.loads((HERE / "names/moments.json").read_text())}
 
 read = lambda path: json.loads(Path(path).read_text())
@@ -68,7 +70,8 @@ def main():
     if unsaid := [row["key"] for row in MOMENTS.values() if row["key"] not in speakers]:
         stop(f"nobody has a line for {unsaid}")
     write_rows("units/moments.json", [
-        {"key": row["key"], "who": sorted(speakers[row["key"]]), "by": row.get("by"), "clip": row.get("clip"), "about": row["moment"].removeprefix(row["key"].split("/")[0] + "/")}
+        {"key": row["key"], "who": sorted(speakers[row["key"]]), "by": row.get("by"), "clip": row.get("clip"), "fromAi": FROM_AI.get(row["key"]),
+         "about": row["moment"].removeprefix(row["key"].split("/")[0] + "/")}
         for row in MOMENTS.values()], expect=len(MOMENTS))
     captives(expressions, abilities)
     kinds = {kind for voice in read(CONTENT / "units/voices.json") for kind in voice["clips"]}

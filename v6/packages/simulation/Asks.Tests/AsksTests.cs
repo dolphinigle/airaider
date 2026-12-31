@@ -78,6 +78,37 @@ public sealed class AsksTests
     }
 
     [Fact]
+    public void AllThatIsAskedAboutSomebodyGoesWithThem()
+    {
+        Ask(Ann);
+        Id<Request> drawn = AskToDraw(), other = Ask(Bob);
+        Assert.Equal(2, _game.Now.RequestsOf(Ann).Count);
+        _game.Do(change => change.CloseRequestsOf(Ann));
+        Assert.Null(_game.Now.RequestOf(drawn));
+        Assert.Equal([other], _game.Now.OpenRequests().Select(request => request.Id));
+    }
+
+    [Fact]
+    public void OfSeveralLinesABadOneIsPassedOver() =>
+        Assert.Equal(["Hello.", "Hm."], Field.Texts("lines", mostLetters: 10, most: 2).Checked([" \"Hello.\" ", "Far too long a line.", "", "Hm.", "Bye."]));
+
+    [Fact]
+    public void WhereSoManyAreNeededOneBadOneSpoilsThemAll()
+    {
+        Field three = Field.Each("numbers", 3, text => text.All(char.IsDigit) ? text : null);
+        Assert.Equal(["1", "2", "3"], three.Checked(["1", "2", "3"]));
+        Assert.Null(three.Checked(["1", "two", "3"]));
+        Assert.Null(three.Checked(["1", "two", "3", "4"]));
+    }
+
+    [Fact]
+    public void NothingSaidIsAnAnswerTooWhereWordsAreTakenAsTheyAre()
+    {
+        Assert.Equal([""], Field.AsItIs("sound", 10).Checked([""]));
+        Assert.Null(Field.AsItIs("sound", 10).Checked([]));
+    }
+
+    [Fact]
     public void AnAnswerIsFrozen()
     {
         Id<Request> asked = Ask(Ann);

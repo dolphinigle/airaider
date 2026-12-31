@@ -28,7 +28,6 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Units | `DropLook` | throws it away |
 | Units | `AskLook` | has a new portrait written |
 | Units | `AskPoses` | has all fourteen figures written |
-| Units | `AskPose` | has one pose read again |
 | Units | `AskSplash` | has the splash drawn |
 | Units | `AskSheet` | has the figures drawn |
 | Units | `AskVoice` | has the lines spoken |

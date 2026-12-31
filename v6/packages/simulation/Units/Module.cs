@@ -34,6 +34,8 @@ public sealed class UnitsModule : Module
         Asking.Add(to);
         Orders.Add(to);
         Describing.Add(to);
+        Drawing.Add(to);
+        FromAi.Add(to);
         ContentRules.Add(to);
         LookRules.Add(to);
         VoiceRules.Add(to);
@@ -82,6 +84,7 @@ public sealed class UnitsModule : Module
         to.Part(UnitState.Attacks.Table);
         to.Part(UnitState.Words.Table);
         to.Part(UnitState.Sounds.Table);
+        to.Part(UnitState.Drawn.Table);
         to.Part(UnitState.Injuries.Table);
         to.Part(UnitState.Carried.Table);
         to.Part(UnitState.Leaving.Table);

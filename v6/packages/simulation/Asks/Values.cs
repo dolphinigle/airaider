@@ -14,6 +14,9 @@ public abstract record Dealt
 {
     public abstract AskSwitch Switch { get; }
 
+    /// <summary>Whoever asks takes the answer into their own keeping, and has words of their own until then: a person's life story. So nothing written stands by here.</summary>
+    public virtual bool IsKeptByAsker => Switch == AskSwitch.Button;
+
     /// <summary>Every field of an answer, with its check.</summary>
     public abstract IEnumerable<Field> Form();
 }

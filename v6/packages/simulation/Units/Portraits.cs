@@ -12,7 +12,7 @@ public static class Portraits
     /// <summary>What was written about them alone. The rest is in the words of their archetype.</summary>
     public static OwnWords OwnWordsOf(this Reading reading, Id<Unit> unit) => reading.Row(UnitState.Words.Table, unit) ?? OwnWords.None;
 
-    /// <summary>A captive and a thrall sound like how they bear it, everybody else like who they are. None: it isn't recorded yet.</summary>
+    /// <summary>The recorded set they speak with, unless one was made for them alone (DrawnOf). A captive and a thrall sound like how they bear it, everybody else like who they are. None: it isn't recorded yet.</summary>
     public static Key<Voice>? VoiceOf(this Reading reading, Id<Unit> unit)
     {
         Unit who = reading.Unit(unit);
@@ -21,15 +21,20 @@ public static class Portraits
         return reading.At(VoicesOf, isBound ? (null, reading.DispositionOf(unit), who.Gender) : (who.Archetypes[0], null, who.Gender)).FirstOrDefault()?.Key;
     }
 
-    /// <summary>What their figures sound like: the player's picks before those of the look.</summary>
-    public static LookSounds SoundsOf(this Reading reading, Id<Unit> unit)
+    /// <summary>What their figures sound like: the player's picks before what was drawn for them, and that before their look.</summary>
+    public static LookSounds SoundsOf(this Reading reading, Id<Unit> unit) =>
+        reading.Row(UnitState.Sounds.Table, unit) is { } own ? own.Picked.On(reading.SoundsWithoutPicks(unit)) : reading.SoundsWithoutPicks(unit);
+
+    /// <summary>What "back to the game's sounds" gives them.</summary>
+    internal static LookSounds SoundsWithoutPicks(this Reading reading, Id<Unit> unit)
     {
         LookSounds look = reading.Def(reading.Unit(unit).Look).Sounds;
-        if (reading.Row(UnitState.Sounds.Table, unit) is not { } own) return look;
-        return own.Work is { } work ? Rest(look with { Work = work.Work, WorkLoud = work.Loud, WorkBeside = work.Beside }) : Rest(look);
-
-        LookSounds Rest(LookSounds sounds) => sounds with { Attack = own.Attack ?? sounds.Attack, Leisure = own.Leisure is { } leisure ? leisure.Sound : sounds.Leisure };
+        return reading.DrawnOf(unit, DrawnPart.Figures) is not null && reading.Row(UnitState.Sounds.Table, unit) is { } own ? own.Drawn.On(look) : look;
     }
+
+    /// <summary>The three of their clothes.</summary>
+    public static Seq<NamedColour> ColoursOf(this Reading reading, Id<Unit> unit) =>
+        reading.OwnWordsOf(unit).Colours?.Are ?? reading.Def(reading.Unit(unit).Look).Colours.Select(code => new NamedColour("", code)).ToSeq();
 
     public static Heights HeightsOf(this Reading reading, Key<People> people, Gender gender) => reading.Defs<Heights>().Single(heights => heights.People == people && heights.Gender == gender);
 
@@ -37,8 +42,15 @@ public static class Portraits
     internal static void Write(this Change change, Id<Unit> unit, Key<OwnText> text, string says, Writer by)
     {
         OwnWords own = change.Now.OwnWordsOf(unit);
-        if (by == Writer.Ai && own.Texts.GetValueOrDefault(text)?.By == Writer.Player) return;
-        Put(change, unit, own with { Texts = says.Trim() is { Length: > 0 } written ? own.Texts.SetItem(text, new(written, by)) : own.Texts.Remove(text) });
+        WrittenText? was = own.Texts.GetValueOrDefault(text), now = says.Trim() is { Length: > 0 } written ? new(written, by) : null;
+        if (was == now || by == Writer.Ai && was?.By == Writer.Player) return;
+        // What is in the picture, and what is heard of it, was said of the pose as it was.
+        if (now?.Says != was?.Says)
+        {
+            own = own with { InThePicture = own.InThePicture.Remove(text) };
+            if (change.Now.Def(text).Heard is { } figure) change.Hear(unit, heard => heard with { Written = heard.Written.Only(other => other != figure) });
+        }
+        change.PutWords(unit, own with { Texts = now is null ? own.Texts.Remove(text) : own.Texts.SetItem(text, now) });
     }
 
     internal static void Write(this Change change, Id<Unit> unit, Key<Moment> moment, Seq<string> says, Writer by)
@@ -46,12 +58,38 @@ public static class Portraits
         OwnWords own = change.Now.OwnWordsOf(unit);
         if (by == Writer.Ai && own.Lines.GetValueOrDefault(moment)?.By == Writer.Player) return;
         Seq<string> written = says.Select(line => line.Trim()).Where(line => line.Length > 0).ToSeq();
-        Put(change, unit, own with { Lines = written.Count > 0 ? own.Lines.SetItem(moment, new(written, by)) : own.Lines.Remove(moment) });
+        change.PutWords(unit, own with { Lines = written.Count > 0 ? own.Lines.SetItem(moment, new(written, by)) : own.Lines.Remove(moment) });
     }
 
-    private static void Put(Change change, Id<Unit> unit, OwnWords own)
+    /// <summary>None: those of their look.</summary>
+    internal static void Write(this Change change, Id<Unit> unit, Seq<NamedColour>? colours, Writer by)
     {
-        if (own.Texts.Count + own.Lines.Count == 0) change.Drop(UnitState.Words, unit);
+        OwnWords own = change.Now.OwnWordsOf(unit);
+        if (by == Writer.Ai && own.Colours?.By == Writer.Player) return;
+        change.PutWords(unit, own with { Colours = colours is null ? null : new(colours, by) });
+    }
+
+    /// <summary>What the AI wrote of this kind is about who they were. What the player wrote stays.</summary>
+    internal static void DropFromAi(this Change change, Id<Unit> unit, Func<OwnText, bool> texts, bool lines)
+    {
+        OwnWords own = change.Now.OwnWordsOf(unit);
+        change.PutWords(unit, own with
+        {
+            Texts = own.Texts.RemoveRange(own.Texts.Where(text => text.Value.By == Writer.Ai && texts(change.Now.Def(text.Key))).Select(text => text.Key)),
+            Lines = lines ? own.Lines.RemoveRange(own.Lines.Where(line => line.Value.By == Writer.Ai).Select(line => line.Key)) : own.Lines,
+        });
+    }
+
+    internal static void PutWords(this Change change, Id<Unit> unit, OwnWords own)
+    {
+        if (own.Texts.Count + own.Lines.Count + own.InThePicture.Count == 0 && own.Colours is null) change.Drop(UnitState.Words, unit);
         else change.Put(UnitState.Words, unit, own);
+    }
+
+    internal static void Hear(this Change change, Id<Unit> unit, Func<HeardFigures, HeardFigures> set)
+    {
+        HeardFigures own = set(change.Now.Row(UnitState.Sounds.Table, unit) ?? HeardFigures.None);
+        if (own == HeardFigures.None) change.Drop(UnitState.Sounds, unit);
+        else change.Put(UnitState.Sounds, unit, own);
     }
 }

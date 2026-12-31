@@ -20,6 +20,8 @@ public sealed record Order(Standing As, Line From)
 {
     /// <summary>The player was there when we caught them, or when they were born, so their life story ends without telling it.</summary>
     public bool WeKnowTheRest { get; init; }
+    /// <summary>The AI isn't asked for their words yet: whoever makes them says when (AskWords).</summary>
+    public bool AsksNothing { get; init; }
     public Seq<Lean> Leans { get; init; } = [];
 }
 

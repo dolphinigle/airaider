@@ -40,7 +40,7 @@ public static class Making
 
         change.Put(UnitState.Skills, id, inborn.Skills.ToImmutableSortedDictionary(skill => skill.Key, skill => OwnSkill.New(skill.Value)));
         change.Put(UnitState.Attacks, id, attack);
-        change.Put(UnitState.Units, id, new()
+        change.Put(UnitState.Units, id, Wearing(now, new()
         {
             Id = id,
             Standing = Standing.Unmet,
@@ -51,7 +51,7 @@ public static class Making
             People = inborn.People,
             Gender = inborn.Gender,
             Attributes = inborn.Attributes,
-            Traits = [.. inborn.Traits, .. HeightTrait(now, look.People, look.Gender, look.Height) is { } height ? [height] : Array.Empty<Key<Trait>>()],
+            Traits = inborn.Traits,
             MainSkill = main,
             OtherStyle = attack.Style is null ? null : Attacks.OtherStyle(now, dice, inborn, main, was),
             Background = was,
@@ -62,8 +62,23 @@ public static class Making
             Look = look.Key,
             Body = look.Body,
             Height = look.Height,
-        });
+        }, look));
+        if (!order.AsksNothing)
+        {
+            change.AskCard(id, inborn, wasPromised: background is not null, isOurChild: ticket is not null);
+            change.OfferAttacks(id);
+        }
         return id;
+    }
+
+    /// <summary>Body and height come with the look, since it shows them.</summary>
+    internal static Unit Wearing(Reading reading, Unit who, Look look) => OfHeight(reading, who with { Look = look.Key, Body = look.Body }, look.Height);
+
+    /// <summary>With Tall, Short or neither, as it is now.</summary>
+    internal static Unit OfHeight(Reading reading, Unit who, int height)
+    {
+        IEnumerable<Key<Trait>> others = who.Traits.Where(trait => reading.Def(trait).Group != TraitGroup.Height);
+        return who with { Height = height, Traits = [.. others, .. HeightTrait(reading, who.People, who.Gender, height) is { } trait ? [trait] : Array.Empty<Key<Trait>>()] };
     }
 
     /// <summary>Short, Tall or nothing worth a word, among their own people and gender.</summary>

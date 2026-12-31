@@ -67,6 +67,9 @@ public static class Reshaping
     public static void DealAttack(this Change change, Dice dice, Id<Unit> unit)
     {
         change.Put(UnitState.Attacks, unit, Attacks.Another(change.Now, dice, change.Now.AttackOf(unit), change.Now.SkillsOf(unit)[change.Now.Unit(unit).MainSkill].Star));
+        // What the AI called the old one goes with it. The player's own name stays: it is their attack still.
+        change.DropFromAi(unit, text => text.Key == OwnText.Attack, lines: false);
+        change.AskAttackWords(unit);
         change.Tell(new AttackDealt(unit));
     }
 

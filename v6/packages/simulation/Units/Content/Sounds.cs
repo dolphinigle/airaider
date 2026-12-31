@@ -44,12 +44,26 @@ public sealed record LookSounds(AttackSounds Attack)
     public Key<FigureSound>? Leisure { get; init; }
 }
 
-/// <summary>What the player picked for somebody, each figure by itself. None: the look's.</summary>
+/// <summary>What one person's figures sound like, each by itself. None: as without it.</summary>
 public sealed record OwnSounds
 {
     public AttackSounds? Attack { get; init; }
     public WorkSounds? Work { get; init; }
     public LeisureSound? Leisure { get; init; }
+
+    /// <summary>These, and the others where there are none here.</summary>
+    internal OwnSounds Over(OwnSounds others) => new() { Attack = Attack ?? others.Attack, Work = Work ?? others.Work, Leisure = Leisure ?? others.Leisure };
+
+    internal OwnSounds Only(Func<Figure, bool> which) => new() { Attack = which(Figure.Attack) ? Attack : null, Work = which(Figure.Work) ? Work : null, Leisure = which(Figure.Leisure) ? Leisure : null };
+
+    internal LookSounds On(LookSounds look) => look with
+    {
+        Attack = Attack ?? look.Attack,
+        Work = Work is null ? look.Work : Work.Work,
+        WorkLoud = Work?.Loud ?? look.WorkLoud,
+        WorkBeside = Work is null ? look.WorkBeside : Work.Beside,
+        Leisure = Leisure is null ? look.Leisure : Leisure.Sound,
+    };
 }
 
 /// <summary>Both can be silent.</summary>

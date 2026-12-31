@@ -9,6 +9,8 @@ BODY_TRAITS = [[0, 70], [1, 25], [2, 4], [3, 1]]  # Point 2914: up to three, for
 STORIES = 2  # Point 3999: two for each kind of person.
 LONGEST_NAME, MOST_LINES, LONGEST_LINE = 24, 4, 200  # Units.md part 3.
 NEW_FOR_WEEKS = 4  # Units.md part 4, IsNew.
+# Of how many the AI may pick, of somebody nobody has seen (v5: three backgrounds, six archetypes, three moves); how many skills it is told, how long a line of its may be, and what the player may say of a voice (v6-ai.md part 5).
+FROM_AI = {'backgrounds': 3, 'archetypes': 6, 'attacks': 3, 'bestSkills': 3, 'longestLine': 140, 'longestVoiceWish': 600}
 NAMES = {'guaranteed': 'Guaranteed', 'nearSure': 'Near sure', 'veryLikely': 'Very likely', 'likely': 'Likely', 'probably': 'Probably', 'maybe': 'Maybe'}
 # Point 4077: what the share of an orientation counts for, against the others. Whole numbers: 3 is a hundredth, 300 is as it is.
 COMMONNESS = [('Almost none', 3), ('Far fewer', 30), ('Fewer', 100), ('Default', 300), ('More', 900), ('Lots', 3000), ('Extreme', 30000)]
@@ -51,7 +53,7 @@ def numbers():
         ],
         'stronger': share(ROSTER['veryLooksChance']), 'short': 'short', 'tall': 'tall',
         'mods': [[star(stars), [one for one in each(odds) if one[1]]] for stars, odds in sorted(FIGHT['modOdds'].items(), key=lambda one: float(one[0]))],
-        'stories': STORIES, 'longestName': LONGEST_NAME, 'mostLines': MOST_LINES, 'longestLine': LONGEST_LINE, 'newForWeeks': NEW_FOR_WEEKS,
+        'stories': STORIES, 'longestName': LONGEST_NAME, 'mostLines': MOST_LINES, 'longestLine': LONGEST_LINE, 'newForWeeks': NEW_FOR_WEEKS, 'fromAi': FROM_AI,
     }], expect=1)
 
 

@@ -32,12 +32,11 @@ internal static class LookRules
         if (!Drawn.Contains(look.For)) yield return "it is for a merc or a thrall.";
         if (look.For == Standing.Merc ? look.Dispositions.Count > 0 : look.Archetypes.Count > 0) yield return "a merc's look goes by \"archetypes\", a thrall's by \"dispositions\".";
         if (reading.Get(Graded, default).GetValueOrDefault(look.Key) != 1) yield return "it needs its grades once in units/look-grades.";
-        if (look.Colours.Any(colour => !IsColour(colour))) yield return "a colour is written #4b4fa8.";
+        if (look.Colours.Count != Look.ManyColours) yield return $"it has {Look.ManyColours} colours.";
+        if (look.Colours.Any(colour => !Look.IsColour(colour))) yield return "a colour is written #4b4fa8.";
         if (reading.Defs<Heights>().Count(heights => heights.People == look.People && heights.Gender == look.Gender && heights.Lowest <= look.Height && look.Height <= heights.Highest) != 1)
             yield return $"{look.Height} cm is outside its row of units/heights.";
     }
-
-    private static bool IsColour(string colour) => colour is ['#', .. { Length: 6 } digits] && digits.All(char.IsAsciiHexDigitLower);
 
     private static IEnumerable<string> WhatTheyDo(Reading reading, Look look)
     {

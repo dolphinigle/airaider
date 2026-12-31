@@ -12,14 +12,28 @@ from rows import REPO, key, stop, write_rows, write_words
 
 POOLS = REPO / 'v5' / 'src' / 'engine' / 'data' / 'pools'
 MOVES = {move['name']: key(move['name']) for move in json.loads((REPO / 'v5' / 'src' / 'engine' / 'data' / 'foes.json').read_text())['abilities'].values()}
-# Units.md part 3 has the lengths. Only the player's own person has a title.
-TEXTS = [('title', 'Title', 24), ('about', 'Who they are', 200), ('biography', 'Life story', 1200), ('shown-as', 'Shown as', 40),
-         ('weapon', 'Weapon', 32), ('attack', 'Attack', 32), ('speech', 'Way of speaking', 200)]
+# Units.md part 3 has the lengths, Asks.md part 9 what the AI may write (none: it is never asked for).
+TEXTS = [('title', 'Title', 'life', 24, None), ('about', 'Who they are', 'life', 200, 60), ('biography', 'Life story', 'life', 1200, 480), ('shown-as', 'Shown as', 'life', 40, 30),
+         ('weapon', 'Weapon', 'fight', 32, 32), ('attack', 'Attack', 'fight', 32, 28), ('speech', 'Way of speaking', 'speech', 200, 140)]
+# The Character screen (E-0720 mock/look): the portrait's lines and faces, then the figures; "both walks" are one line.
+WISHES = ('wishes', 'Special image instructions', 'wishes', 1200, None)
+LOOK = [('concept', 'Concept', 600), ('personality', 'Personality', 600), ('body', 'Body', 600), ('animal', 'Animal', 600), ('tail', 'Tail', 600), ('face', 'Face', 600), ('marks', 'Marks', 600),
+        ('clothes', 'Clothes', 600), ('carries', 'Carries', 600), ('mood', 'Mood', 600), ('pose', 'Pose', 1200), ('place', 'Place', 600)]
+FACES = [('calm', 'Calm'), ('happy', 'Happy'), ('angry', 'Angry'), ('shocked', 'Shocked')]
+POSES = [('standing', 'Standing', None), ('walking', 'Walking', None), ('work-first', 'Work, first', 'work'), ('work-then', 'Work, then', 'work'), ('with-whom', 'With whom', None), ('resting', 'Resting', None),
+         ('free-time', 'Free time', 'leisure'), ('talking', 'Talking', None), ('celebrating', 'Celebrating', None), ('sad', 'Sad', None), ('angry', 'Angry', None), ('hit', 'Hit', None), ('torn', 'Torn clothes', None),
+         ('winding-up', 'Winding up', 'attack'), ('attacking', 'Attacking', 'attack')]
+MAY_BE_EMPTY = {'look/animal', 'look/tail', 'look/marks', 'pose/with-whom'}
+PICTURES = [(f'look/{one}', name, 'look', longest, longest, None) for one, name, longest in LOOK] + [(f'face/{one}', name, 'face', 600, 600, None) for one, name in FACES] \
+    + [(f'pose/{one}', name, 'pose', 600, 600, heard) for one, name, heard in POSES]
 
 
 def texts():
-    write_rows('units/own-texts.json', [{'key': one, 'order': order, 'longest': longest, 'onlyForYou': one == 'title'} for order, (one, _, longest) in enumerate(TEXTS, 1)], expect=7)
-    write_words('units/own-texts.json', {one: {'name': name} for one, name, _ in TEXTS})
+    every = [(*one, None) for one in TEXTS + [WISHES]] + PICTURES
+    write_rows('units/own-texts.json', [
+        {'key': one, 'order': order, 'part': part, 'longest': longest, 'fromAi': from_ai, 'heard': heard, 'mayBeEmpty': one in MAY_BE_EMPTY, 'onlyForYou': one == 'title', 'onlyForFighters': one == 'weapon'}
+        for order, (one, _, part, longest, from_ai, heard) in enumerate(every, 1)], expect=39)
+    write_words('units/own-texts.json', {one: {'name': name} for one, name, *_ in every})
 
 
 def kind_of(word):

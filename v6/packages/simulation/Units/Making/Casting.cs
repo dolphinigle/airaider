@@ -26,6 +26,13 @@ internal static class Casting
         return among.Length == 0 || among.Contains(theirs) ? theirs : Best(reading, wanted, among)!;
     }
 
+    /// <summary>One whose face goes with a name that is given already.</summary>
+    public static Look LookOfHeritage(Reading reading, LookWanted wanted, Key<Heritage>? heritage)
+    {
+        Look theirs = Theirs(reading, wanted);
+        return theirs.Heritage == heritage ? theirs : Best(reading, wanted, reading.At(Looks.Of, wanted.Group).Where(look => look.Heritage == heritage)) ?? theirs;
+    }
+
     private static Look Theirs(Reading reading, LookWanted wanted)
     {
         Key<Disposition> bears = reading.Def(wanted.Archetype).Disposition;

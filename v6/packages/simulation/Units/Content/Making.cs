@@ -16,6 +16,7 @@ namespace Misfits.Units;
 /// <param name="MostLines">So many the player may write for one moment.</param>
 /// <param name="LongestLine">Letters.</param>
 /// <param name="NewForWeeks">So long somebody is new here.</param>
+/// <param name="FromAi">What the AI is offered and told, when it writes about somebody.</param>
 public sealed record UnitNumbers(
     Key<UnitNumbers> Key,
     ImmutableSortedDictionary<Amount, int> Attributes,
@@ -34,7 +35,16 @@ public sealed record UnitNumbers(
     int LongestName,
     int MostLines,
     int LongestLine,
-    int NewForWeeks) : IRow<UnitNumbers>;
+    int NewForWeeks,
+    AiNumbers FromAi) : IRow<UnitNumbers>;
+
+/// <param name="Backgrounds">Of so many it may pick one, for somebody nobody has seen yet. The first of them is the one that was dealt.</param>
+/// <param name="Archetypes">Of so many, one or two.</param>
+/// <param name="Attacks">Of so many, one.</param>
+/// <param name="BestSkills">So many it is told of.</param>
+/// <param name="LongestLine">Letters. The player's own may be longer.</param>
+/// <param name="LongestVoiceWish">Letters in which the player says what a voice should be like.</param>
+public sealed record AiNumbers(int Backgrounds, int Archetypes, int Attacks, int BestSkills, int LongestLine, int LongestVoiceWish);
 
 /// <param name="Skills">So many of the best skills it may go with.</param>
 /// <param name="HalfStars">So far below the best a skill may be to count among them.</param>
