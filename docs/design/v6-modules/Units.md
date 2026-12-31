@@ -12,7 +12,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Table `Unit`,** one row for everybody in the fort, for everybody made but not yet met, and for everybody who left.
 
-> **Nobody is ever deleted** (4233). A person has one row for good; `Standing` says where they are. So a retired merc comes back as they were, a memory of twenty years ago still has the face and name, and later an envoy, a leader or a relative outside can become a full person with traits: one more standing, *outside*, nothing else. **`Here`** (merc, captive, thrall) is what every list, count, condition, whom and draw goes through; whoever wants the others must name them (`Retired`, `Gone`, `Unmet`). So a forgotten filter can't make somebody who left eat, work or stand in an event. *(How: Claude's.)*
+> **Nobody is ever deleted while anything still leads to them** (4233, 4239; "Forgotten" below). A person has one row for good; `Standing` says where they are. So a retired merc comes back as they were, a memory of twenty years ago still has the face and name, and later an envoy, a leader or a relative outside can become a full person with traits: one more standing, *outside*, nothing else. **`Here`** (merc, captive, thrall) is what every list, count, condition, whom and draw goes through; whoever wants the others must name them (`Retired`, `Gone`, `Unmet`). So a forgotten filter can't make somebody who left eat, work or stand in an event. *(How: Claude's.)*
 
 | Field | What | Why kept |
 |---|---|---|
@@ -69,6 +69,10 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **What stays of whom.** *Retired:* everything. *Gone:* `Unit`, `Skill`, `Attack`, `Words`, and of `Drawn` the kept splash and faces, all that their page shows; `Injury`, `Sounds`, `Supported` and the drawn figures go. *Turned away or tired of waiting:* `Gone` too, since the report and the memories may name them. Only somebody `Unmet` whom nobody ever saw (a child nobody waits for) goes whole.
 
+**Forgotten: only who has no link left** (4239). Once a year Records gives the list of those to whom nothing leads any more (its part 8), and `Forget` takes their rows out and tells `UnitForgotten`; whoever keeps a row of theirs drops it. Their name stays in `Names`. Nobody here and nobody retired is ever on that list.
+
+**`Here` is kept as a list of its own,** changed when somebody comes or goes: no step of the week and no screen ever walks over those who left, however many they are *(Claude's)*.
+
 Not here: Morale, wage, hunger (Needs); job, bed, away (Work); relic (Relics); Obedience (Captives); friends and love (Relations); epithets (Epithets); the epilogue of a retired one (Retirement).
 
 ## 3. Commands
@@ -122,6 +126,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `SetLeaving(change, unit, way)` | Retirement | as `Dismiss` does |
 | `Return(change, unit)` | Retirement | `Retired` becomes `Merc` again: `BackSince` is the coming week, `WeeksAway` grows, `LeftIn` and `LeftBy` are empty again; tells `UnitJoined` from *retirement* |
 | `LeaversGo(change)` | Week | part 8 |
+| `Forget(change, units)` | Records, once a year | their rows go; refused for anybody here, retired or `Unmet` |
 | `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack` | Items | the owner of the items decides who may |
 | `AddTrait`, `DropTrait` | `SetHeight` here (Tall, Short); no module above today | takes the opposite away first |
 | `DealName(change, race, gender, list, family)` | Factions (envoys, leaders: `list` empty, so any of their people's, by size), Relations (kin: the family's list and name) | from the same used names |
@@ -406,7 +411,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 - **Leaving:** at End week. Until then bed or cell, job and relic stay theirs (2197). Nothing is paid.
 - **Retired** (4156 to 4233): out of `Here`, everything kept. *Test:* a level 12 orc with an arm wound, a given name, a drawn look and two epithets retires in week 50 and is called back in week 90: every field of `Unit`, `Skill`, `Injury`, `Attack`, `Words`, `Drawn`, `Sounds` is as it was but `BackSince` 91 and `WeeksAway` 40; `Joined` is the old week, so they are not new.
 - **Gone.** *Test:* dismissed in week 60: from 61 on no list, count or whom finds them; the memory of a friend of week 30 still shows name and face; their page shows life story and attack, without a button; the save has no `Sounds` and no wounds of theirs. *Test:* a recruit tired of waiting: the report of that week still names them, in any later year.
-- **A long game stays small.** *Test:* the full fort after forty years: 2,000 gone, 100 retired; the save and a week's time grow by no more than the full fort allows (v6-build.md section 11). *(Numbers: Claude's.)*
+- **A long game stays small.** *Test:* the full fort after forty years: 2,000 gone, 100 retired; the save grows by no more than the full fort allows (v6-build.md section 11), and **a week, a click and a drag take as long as in the same fort without them** (4239). *(Numbers: Claude's.)*
 
 **Looks**
 

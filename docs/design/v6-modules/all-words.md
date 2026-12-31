@@ -151,6 +151,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Asks | `Asked`, `RequestClosed` | the session |
 | Asks | `Answered` | Units, Retirement, Epithets |
 | Units | `UnitJoined` (also from retirement) | Work, Vacation, Needs, Captives, Relations, Epithets, Prestige, Records |
+| Units | `UnitForgotten` | Relations, Epithets, Records |
 | Units | `UnitLeft` (also into retirement) | Work, Vacation, Retirement, Relics, Needs, Training, Captives, Relations, Quests, Trade, Epithets, Records |
 | Units | `StandingChanged` | Work, Vacation, Relics, Needs, Training, Captives, Relations, Quests, Epithets, Prestige, Records |
 | Units | `LaidUp` | Work, Training, Quests |

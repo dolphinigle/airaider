@@ -22,7 +22,7 @@
 
 | New since the plan | Page | Task |
 |---|---|---|
-| Nobody is ever deleted; retired and gone people (4233) | [Units.md](v6-modules/Units.md) part 2 | 3.4, 3.13 |
+| Nobody is deleted while anything leads to them; retired and gone people (4233, 4239) | [Units.md](v6-modules/Units.md) part 2, [Records.md](v6-modules/Records.md) part 8 | 3.4, 3.13; the clearing out 6.7 |
 | The Holiday Room (4154 to 4167, 4195, 4230, 4234) | [Vacation.md](v6-modules/Vacation.md) | 3.8a, screen 4.7 |
 | The Mail Room, retiring, coming back (4156 to 4176, 4190, 4215, 4228) | [Retirement.md](v6-modules/Retirement.md) | 4.6, screen 6.11 |
 | The epilogue and the paper on that day (4164 to 4229) | the same, [epilogue.md](epilogue.md) | 4.6, 6.6, 6.7, 6.11, S4 |
@@ -136,7 +136,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 6.4 | **Epithets** | after 6.3 | each of the 107 earned once by a made-up deed; two people retired and back keep theirs |
 | 6.5 | **Prestige** | after 6.4 | v5's ladder; the ten own bonuses |
 | 6.6 | **Events I:** the queue, the draw, the cast, `StillDue`; **II:** effects that last, raids, debts, escapes, the big disasters, recovery; **who retired or came back takes the event's place** | after 6.5 | a thousand years of events: shares by star and side as asked; nothing impossible shown; **the family's whole chain once more, now with the real events;** nobody who isn't here is ever cast, but the retired one of a home's event |
-| 6.7 | **Records I:** history with everybody's memories ([memories.md](memories.md)), report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week, somebody retired: alone, beside a raid, beside two MUST, beside a return, all of them in a year's first week; every kind of the 68 memories once, on both sides |
+| 6.7 | **Records I:** history with everybody's memories ([memories.md](memories.md)), report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week, somebody retired: alone, beside a raid, beside two MUST, beside a return, all of them in a year's first week; every kind of the 68 memories once, on both sides; the clearing out of who has no link left, once a year: its tests, and on the forty years old fort |
 | 6.8 | **Screens:** report, newspaper in all its forms, calendar, the page Memories (4166) | after 6.7 | beside their pictures |
 | 6.9 | **Screens:** Embassy, world map, Market, Contracts Office, side quests with NEW (4149); the envoys' greetings heard; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
 | 6.10 | **Screens:** Prestige menu, a new tier, the Prestige buildings | after 6.5 | the same |

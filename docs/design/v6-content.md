@@ -89,7 +89,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | What can lie on the quests → `quests/conditions.json` | Quests | 7 | [Quests.md](v6-modules/Quests.md) rule 7 | md | | ready |
 | Factions → `factions/factions.json` | Factions | 9 | `v5:data/factions.ts` with the changes in [Factions.md](v6-modules/Factions.md) part 9 | ts | Bandit, Thug → Outlaw; steps, decay, relations from `P.factions`, `v5:factions/relations.ts` | ready |
 | Trade, contracts, prestige, epithet counts, training | their owners | small | the `P.` tables named on their pages | ts | the ladder as 105 finished rows ([Prestige.md](v6-modules/Prestige.md)) | ready |
-| Events → `events/events.jsonl` | Events | **7,307** and 1,118 | E-0553 `table/final/four.jsonl` (random 6,890, queued 356, must 61); `one.jsonl` (`slot` queued: 749 of the family, 369 others) | jsonl | part 3 and 5; `weight` from `weights.py` and `table/final/weights.json` | partly: conditions of the 1,118 |
+| Events → `events/events.jsonl` | Events | **7,337** and 1,118 | E-0553 `table/final/four.jsonl` (random 6,890, queued 356, must 61); `one.jsonl` (`slot` queued: 749 of the family, 369 others) | jsonl | part 3 and 5; `weight` from `weights.py` and `table/final/weights.json` | partly: conditions of the 1,118 |
 | Fame events → `events/fame.jsonl` | Events | 342 | E-0553 `table/final/fame.jsonl` | jsonl | `NW` … → the kingdom there (E-0553 `tiers.py` `LAND`); tier → `TierAtLeast`; star 4 for all (4075) | ready |
 | Sizes of events → `balance.json` | Events | by star | the table "Sizes by star" in [Events.md](v6-modules/Events.md) part 9 | md | | ready |
 | Small news → `records/news.jsonl` | Records | **758** | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `row` + `thing` → the fact that brings it | partly: which fact |
@@ -214,7 +214,7 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 | `off` | on a telling: the reason why it never comes again (4011). It keeps its key and picture |
 | `poses` | one of the look's poses for each, or `all`. Eleven words are used: talk, work, surprised, idle, celebrate, walk, rest, angry, sad, attack, leisure |
 
-**Does the shared language say what the 7,307 + 1,118 rows need?** *(Checked by hand over the first 6,519; the newer ones use the words added to [Events.md](v6-modules/Events.md) part 9 and no others.)* Every word used today has its word in [all-words.md](v6-modules/all-words.md) section 4, but for these:
+**Does the shared language say what the 7,337 + 1,118 rows need?** *(Checked by hand over the first 6,519; the newer ones use the words added to [Events.md](v6-modules/Events.md) part 9 and no others.)* Every word used today has its word in [all-words.md](v6-modules/all-words.md) section 4, but for these:
 
 | Row | What it says | The smallest mend |
 |---|---|---|
@@ -380,7 +380,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | 7 | `looks` | 6,186 in all six sources (31 December; since then 6,511, and the 325 new ones wait for their sheets and backgrounds); left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every name in `suits` exists |
 | 8 | `enemies`, `envoys`, `voices`, `sounds` | 4,608 (128 a kind), 72; 50 clips a set; every sound named in a row is in `sounds.json` |
 | 9 | `texts`: the letters, titles and comments of the retired (their homes, lives and jobs with them); lines with faces, stories, names, quest texts, envoys' words | the counts of part 2; as many faces as lines; a story for every archetype, background, gender, merc and captive |
-| 10 | `events`, `fame`, `news` | 7,307 + 1,118, 342, 758; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left |
+| 10 | `events`, `fame`, `news` | 7,337 + 1,118, 342, 758; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left |
 | 11 | `epithets`, `goals`, `decorations` | 86 and the 21 Masters (107), 56 with 184 steps, 163; every condition is a known word; every decoration is given by something, every achievement and goal gives one |
 | 12 | `balance` (written by `tools/balance`) | each field so marked has its number, and no other |
 

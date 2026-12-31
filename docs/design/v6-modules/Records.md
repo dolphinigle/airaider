@@ -132,6 +132,16 @@ None.
 
 None of them is a home step.
 
+**`CloseWeek` of a year's last week also clears out who has no link left** (4239: "only garbage collect things that really have no links"). It begins at everybody who is **here or retired** and at everything the player can still open, and follows the links; whoever left and is not reached is forgotten (Units' `Forget`), and with them the rows of `History` that name nobody else, and their sums in `Year`. **What is a link** *(the list is Claude's)*:
+
+- **family:** anybody in the same family tree, by blood or by marriage, however far;
+- **a memory** of somebody who is reached;
+- **a paper or a report of any week, a year's page with its awards:** everybody named there stays for good;
+- the first to earn an epithet; whoever a waiting event, a threat, a request or a child away names.
+
+*Test:* a captive taken in week 5 and let go in week 6, whom no report and no paper named, and Bera of the squad that took them: they stay while Bera is here or retired, or is herself still reached. Bera is dismissed in week 40, and nothing leads to her either: at the year's end both go. Bera's sister is still here: both stay.
+*Test:* two who left and remember only each other: both go.
+
 ## 9. Content
 
 | Table | Fields | Today |

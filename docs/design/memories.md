@@ -12,7 +12,7 @@
 - **Rarity says how often such a thing happens to somebody,** not how big it was (4153): Common all the time; Uncommon now and then; Rare rarely, but it can come again; Epic once or twice in a life; Legendary once in a lifetime; Mythic founding the company. **Each side has its own:** joining is Legendary for the newcomer, Common for the Recruiter.
 - **One thing, one memory.** If two kinds fit, the rarer one is kept: the first Nightmare win is not also a Nightmare win, and the company's first merc at level 20 is not also somebody at level 20.
 - **A thrall sent back and enthralled again keeps skills, levels and stars, and recovers anew** (4155; the rule is in [Captives.md](v6-modules/Captives.md)). That is why becoming a thrall is Epic and not Legendary.
-- **Nothing is ever deleted.** Somebody who leaves keeps name and face in the memories of the others; a retired merc keeps their own ([mail-room.md](mail-room.md)).
+- **Nothing is ever deleted.** Somebody who leaves keeps name and face in the memories of the others; a retired merc keeps their own ([mail-room.md](mail-room.md)). Only what no page can reach any more goes: a memory whose people have all left without a link to anybody (4239, [Records.md](v6-modules/Records.md) part 8).
 
 ## The list
 
