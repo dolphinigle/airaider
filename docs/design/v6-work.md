@@ -133,7 +133,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 |---|---|---|---|
 | 6.1a | **Events, fame events and small news (10)**; the conditions of the 369 queued events and 758 small news; `romance.py` over the events newer than e6741; the weights once more | 6.1b | every one can happen, by the check; each word as often after as before |
 | 6.1b | **The rest of 9 (envoys' greetings, epithets' names), and 11** with the decorations (goals and the start give them out)**;** conditions of 86 epithets and 184 goal steps written by hand from their sentences | 6.1a | the same |
-| 6.2 | **Factions,** with the Embassy's recipes (it has tiles but makes nothing yet: favour is a holding, and `Recipe.Makes` is a good) | 6.1 | the page's tests; wars and pacts over many years |
+| 6.2 | *In work, folder 1.* **Factions,** with the Embassy's recipes (it has tiles but makes nothing yet: favour is a holding, and `Recipe.Makes` is a good) | 6.1 | the page's tests; wars and pacts over many years |
 | 6.3 | **Trade** | after 6.2 | the page's tests |
 | 6.4 | **Epithets** | after 6.3 | each of the 107 earned once by a made-up deed; two people retired and back keep theirs |
 | 6.5 | **Prestige** | after 6.4 | v5's ladder; the ten own bonuses |
