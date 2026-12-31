@@ -2,7 +2,7 @@
 
 **For the builder of the picture loader, the sound and the effects.** Which files the game has, how big it becomes, how a file is found, what is open in memory when, and what must be measured first. It is item 5 of [v6-build.md](v6-build.md) section 14.
 
-- **MB and GB are 1,000,000 and 1,000,000,000 bytes.** Counted on 31 December 2026 with the files' own headers. *est.* marks an estimate; how it was made stands beside it.
+- **MB and GB are 1,000,000 and 1,000,000,000 bytes.** Counted on 31 December 2026, what was new on 1 January 2027 added, with the files' own headers. *est.* marks an estimate; how it was made stands beside it.
 - *(Claude's)* marks what I settled for the builder. "(n)" is a point of [D-1103](../decisions/).
 - What a picture shows stands on the art pages, what a sound is on [sound.md](sound.md), what an effect looks like on [particles.md](particles.md). Which row of a table points at which file: [v6-content.md](v6-content.md) section 4. This page says how the file is named and packed.
 
@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| Finished game | about **41.6 GB** *est.*; the pictures of the events are nearly half |
+| Finished game | about **42.6 GB** *est.*; the pictures of the events are nearly half |
 | Pictures | WebP, quality 95, full size (3726). Never made smaller to save space |
 | Packs | about 150 files of at most 512 MB; a changed picture is added at the end, so an update sends only that |
 | Finding a picture | one look-up in a table in memory |
@@ -48,11 +48,11 @@ The sheets the curios were cut from (`q…-c…-…`, `q…-w…`, `q…-o…` i
 
 | Set | How many | Pixels | MB | Where in `A` | Its data |
 |---|---|---|---|---|---|
-| **Rooms,** tiers 1 to 4, above and below ground | 404, 34 front pieces, 85 other seasons | 1774 × 887 | 293.6 | `fort/rooms` | `rooms.json`, `effects.json`; what lies outside the Port: `outside/` |
+| **Rooms,** tiers 1 to 4, above and below ground | 404, 34 front pieces, 85 other seasons; *16 and one winter one of the Holiday Room and the Mail Room are drawn from 6 January (B61)* | 1774 × 887 | 293.6 | `fort/rooms` | `rooms.json`, `effects.json`; what lies outside the Port: `outside/` |
 | **Rooms with cloth that sways** | 375 files | up to 1774 × 887 | 29.9 | `fort/cloth` | `cloth.json` |
 | **Pieces of the fort** | 990 for six tiers, 27 shared | 276 × 941 to 7200 × 1930 | 109.8 | `fort/t1` to `t6`, `fort/shared` | `kit.json` in each |
-| **The next tier, on paper** | 212: 53 buildings × 4 | about 600 × 600 | 39.9 | `fort/increase-tier` | none: named by building and tier |
-| **Decorations** | 161, in 171 files | about 0.11 million | 11.5 | `decorations` | `decorations.json` |
+| **The next tier, on paper** | 212: 53 buildings × 4; 8 more with B61 | about 600 × 600 | 39.9 | `fort/increase-tier` | none: named by building and tier |
+| **Decorations** | 161, in 171 files; 2 more with B61 | about 0.11 million | 11.5 | `decorations` | `decorations.json` |
 | **Lands** | 14 lands, 228 files, and the clouds | mostly 3840 × 1300 to 1663 | 272.2 | `land` | `lands.json`, `effects.json` |
 | **The company's flag** | 100 emblems, 300 patterns, the pole and 8 test pictures of the cloth in motion | up to 960 × 640 | 3.9 | `flag` | `flags.json` |
 
@@ -62,17 +62,19 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 
 | Set | How many | Pixels | On disk now | Where | Still to do | Its data |
 |---|---|---|---|---|---|---|
-| **Events** | 30,253, and growing | 1536 × 1024 | WebP, 17,097 MB (607 KB each) | `W/airaider-events/pics/e0001-1.webp` | about 4,300 more *est.* (below) | E-0553 `table/final/`: `four.jsonl`, `one.jsonl`, `fame.jsonl` |
+| **Events** | 30,253 | 1536 × 1024 | WebP, 17,097 MB (607 KB each) | `W/airaider-events/pics/e0001-1.webp` | about 5,700 more *est.* (below) | E-0553 `table/final/`: `four.jsonl`, `one.jsonl`, `fame.jsonl` |
 | **Drawings on paper** of people | 810: 18 × 45 | 1254 × 1254 | WebP, 504 MB | `A/paper-drawings` | nothing | none: `<race>-<man or woman>/<skill or style>` |
 | **Newspaper:** adverts, fillers | 709 | 0.35 million | WebP, 102.5 MB | `A/newspaper` | nothing | `newspaper.json` |
-| **Woodcuts** of buildings, of factions | 106; 9 | 1536 × 1024; 2172 × 700 | WebP, 53 MB | `A/building-woodcuts`, `A/faction-woodcuts` | nothing | none; one JSON |
+| **Woodcuts** of buildings, of factions | 106, 4 more with B61; 9 | 1536 × 1024; 2172 × 700 | WebP, 53 MB | `A/building-woodcuts`, `A/faction-woodcuts` | nothing | none; one JSON |
 | **Relics** | 2,112 | about 570 × 570 | WebP, 312.3 MB | `A/relics` | nothing | none: named by relic |
 | **Icons** | 1,066 names, 1,062 files | 384 × 384 | WebP, 51.3 MB | `X/E-0670-*/raw/cut` | a home; a sheet of small ones (part 3) | `where.json`: "Goods / Cheese" → `k-0-0` |
 | **World map** | 1 | 4000 × 2250 | WebP, 5.3 MB | `R/docs/img/concept-art/world` | a home | [world-map.json](world-map.json) |
-| **Goals; treasure chests; papers of a new tier; carved strips; foyers of the reveal** | 55; 36; 24; 108; 34 | up to 2048 × 2048 | WebP, about 38 MB | `R/docs/img/concept-art/`: `goals`, `lootbox/boxes`, `prestige`, `merc/strips` and `building-strips` and `dialog-strips`, `opening/samples` | a home. Which foyers are final: six (E-0744 `hall/`) | `boxes.json`; `hall.json` |
-| **The interface's own pieces** | not counted | | not drawn yet | | C37 of v6-todo | |
+| **Homes of the retired** | 43 | the fort rooms' size | one drawn, 42 from 6 January (B61, C55's session) | `A/homes` when done; E-0779 | drawing | E-0778 `homes.txt`: zones, and where the figure stands |
+| **Icons of enemy types; carvings of the popups** | 36; 11 | small; 112 wide | done | `R/docs/img/concept-art/enemy-type-icons`, `popup-strips` | a home | none: named by kind |
+| **Goals; treasure chests; papers of a new tier; carved strips; foyers of the reveal** | 55, 2 more with B61; 36; 24; 108, 2 more; 34 | up to 2048 × 2048 | WebP, about 38 MB | `R/docs/img/concept-art/`: `goals`, `lootbox/boxes`, `prestige`, `merc/strips` and `building-strips` and `dialog-strips`, `opening/samples` | a home. Which foyers are final: six (E-0744 `hall/`) | `boxes.json`; `hall.json` |
+| **The interface's own pieces** | not counted | | not drawn yet | | C37 of v6-todo; with it the letter: open envelope, letter paper with its airmail edge, the stamp's frame, the wax heart (4216, 4228) | |
 
-**The events still missing *(est.)*:** the tables hold 29,481 stories with a picture each; 578 category events are to come, counted with four pictures each, and of families and weddings 972: some 32,800 in all × 607 KB = 19.9 GB. 1,548 stories of the tables have no picture: 602 in events with four versions, 946 others, most of them small news. All of them get one too (4065), so the sum is what it will be in the end. The drawing goes on while this is written; the newest pictures (`e7200` and up) are in no table yet.
+**The events still missing *(est.)*:** the tables hold about 33,500 stories, and every one gets a picture of its own in the end (4065): × 607 KB = 20.4 GB. Without one today: 1,670 new stories (C55), 937 older ones, and the rest of the men-only and women-only ones (B25). Drawing stands still until the designer says so.
 
 ### Sound, music, fonts, effects
 
@@ -81,7 +83,8 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 | **Interface, fights, weather, footsteps** | 505 files, 522 names | Ogg | 77.6 | `A/apps/game/sound` | join with the next set (part 5) | `sounds.json`: files, bus, pitch, volume; `SOURCES.json` |
 | **Sounds of content** | 990 files, 463 names | Ogg, 44.1 kHz | 32.9 | `A/sound` | unheard in play | `sounds.json`: files, loop, seconds, licences |
 | **Which thing has which sound** | nine files, 3.8 MB | JSON by id | | `R/experiments/E-0758-*/sounds`, `list.json`, `pose-sounds.json` | into `content/` | people, enemies, envoys, curios, quest rooms, places, fort rooms, decorations, lands |
-| **Voices** | 377 sets × 50 clips = 18,850; **129 sets are there** | Ogg, 24 kHz, one channel, 1.4 s | 90.7 now, 270 *est.* | `A/voices/<set>/<kind>-<n>.ogg` | 254 sets; envoys, enemies, talking curios (B36, B39, B41) | `index.json`; which clip a line takes: E-0754 `final/` |
+| **Voices** | 377 sets × 50 clips = 18,850; **242 sets are there** | Ogg, 24 kHz, one channel, 1.4 s | 90.7 now, 270 *est.* | `A/voices/<set>/<kind>-<n>.ogg` | 135 sets, by themselves until 3 January (B18) | `index.json`; which clip a line takes: E-0754 `final/` |
+| **Voices of the envoys; what enemies cry and how they fall; grunts at the curios** | 18 voices, 612 clips; 23 kinds, 74 recordings; 12 | Ogg | small | `A/sound/cry`, `fall`; the envoys: E-0770 | the last envoys' clips (B39) | [voices.md](voices.md) section 11 |
 | **Music that plays** | 623: 394 at home, 180 in quests, 38 victories, raids | Ogg, 48 kHz, two channels, about 171 kbit/s | 2,135 | `A/apps/game/music` | names (part 5) | `library.json`, `CREDITS.txt` |
 | **Music that doesn't play** | 165 exploration pieces (1837), 5 raid pieces in no list | the same | 605 | the same | leave out | |
 | **Fonts** | Merriweather, Old Standard | TTF, free licence (OFL) | under 2 | `A/apps/game/fonts` | nothing | |
@@ -99,7 +102,7 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 
 | Set | GB | |
 |---|---|---|
-| **Events** | 19.7 | 17.1 measured, the rest *est.* |
+| **Events** | 20.4 | 17.1 measured, the rest *est.* |
 | **People:** splashes and faces | 4.4 | 6,550 × 677 KB *est.* |
 | People: figures | 2.9 | 2.76 measured for 6,222, with their data |
 | **Quest rooms** | 3.5 | measured |
@@ -112,11 +115,13 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 | Relics | 0.3 | measured |
 | Land | 0.3 | measured |
 | Voices | 0.3 | *est.* |
+| What sways (`sway`) | 0.4 | measured |
+| Homes, the two new buildings, icons of types, carvings | 0.05 | *est.* |
 | Everything else in part 1 | 0.5 | measured |
 | Points, boxes and marks | 0.2 | *est.*, as JSON |
 | Small copies (part 3) | 0.25 | *est.* |
 | Engine and code | 0.15 | the trial build of E-0438 was 143 MiB |
-| **Sum** | **about 41.6** | |
+| **Sum** | **about 42.6** | |
 
 The build prints this table with every version and stops when a set grew by more than a tenth without a note *(Claude's)*.
 
@@ -158,7 +163,7 @@ From [Valve's page on uploading](https://partner.steamgames.com/doc/sdk/uploadin
 | `events` | `events/e0001-1` | event, version |
 | `fort` | `fort/rooms/alchemy-lab-t1-below`, `fort/t3/crown-1` | building, tier, above or below; the piece |
 | `land` | `land/taiga/winter-front` | land, season, layer |
-| `icons`, `relics`, `paper`, `flag`, `covers`, `decorations`, `goals`, `chests` | `icons/goods/cheese`, `relics/<id>` | the row's id |
+| `icons`, `relics`, `paper`, `flag`, `covers`, `decorations`, `goals`, `chests`, `homes`, `types`, `carvings` | `icons/goods/cheese`, `relics/<id>` | the row's id |
 | `music`, `sound`, `voices` | `voices/grump-him/hello-2` | the catalogue's id |
 | `drawn` | `drawn/<number>/splash` | made in play |
 
@@ -289,7 +294,8 @@ If *seen* and *kept* alone go over the limit, small copies take the place of ful
 | **The walk** | every room and curio of the quest, the squad's sheets and splashes, all its enemies, the boss's splash | under 300 | **all of it while the squad marches out;** later rooms may still come during the first ones |
 | **A fight** | nothing new: it is part of the walk | about 60 of the 300 | |
 | **Quest at home, raid** | the fort's own rooms, full | 6.3 a room | as the walk |
-| **End week** | the paper: one or two large pictures, the small news | 15 to 50 | as soon as End week is pressed; the event is dealt during the week change, so its picture has the length of the animation |
+| **Mail Room; an epilogue** | six letters on a page: the homes small, six figures; opened: one home, one splash | about 45; 12 | the next page |
+| **End week** | the paper: one or two large pictures (a retirement: a home and one figure), the small news | 15 to 50 | as soon as End week is pressed; the event is dealt during the week change, so its picture has the length of the animation |
 | **The reveal** | a foyer, up to five covers, sheets, splashes | about 70 | when the find arrives, not when it is opened |
 | **Journal** | a page of small ones, one large; the map | 10 to 45 | the next page |
 
@@ -374,7 +380,7 @@ Checked against [all-words.md](v6-modules/all-words.md), [Fight.md](v6-modules/F
 | Needed | Carried by | |
 |---|---|---|
 | Squad leaves, room entered, curio, treasure, loot | `SquadLeft`, `RoomEntered`, `CurioMet`, `CheckDone`, `TreasureFound`, `PrizeFound` | yes |
-| Hire, capture, thrall, won over, farewell | `UnitHired`, `UnitCaptured`, `ThrallMade`, `CaptiveWonOver`, `UnitLeft` | yes |
+| Hire, capture, thrall, won over, farewell, back from retirement | `UnitHired`, `UnitCaptured`, `ThrallMade`, `CaptiveWonOver`, `UnitLeft`, `UnitJoined` | yes |
 | Tier, level, star, goal, week | `TierReached`, `SkillLevelRose`, `StarChanged`, `GoalDone`, `WeekEnded` | yes |
 | Building | `BuildingBuilt`, `TierRaised`, `PlaceOpened` | yes |
 | Gold goes out | every purchase's own fact with its price | yes: the table marks them |
@@ -399,7 +405,7 @@ The form is particles.md section 8. The game reads only that; the packer turns t
 | Cloth of the fort | `A/fort/cloth/cloth.json` | its own form, kept: a wave, not an effect |
 | Quest rooms | `A/quests/effects.json`, 4,320 rooms | **done** |
 | Curios | in `A/quests/effects.json` too, 5,401, 35,646 marks; E-0676 `points.json` for shadow and hits | **done** |
-| Decorations | `A/decorations/effects.json`, 157, 718 marks | **done** |
+| Decorations | `A/decorations/effects.json` | **done** |
 | People | `W/airaider-sprites-v6/cast`, one file a sheet | **done** |
 | Enemies, envoys | `W/airaider-sprites-v6/enemy`, `envoy` | **done** |
 | What sways on people | `W/airaider-sprites-v6/sway` | **done** |
@@ -464,7 +470,7 @@ These are finished and accepted, but lie in an experiment or among the documents
 | People's splashes, faces and figures; enemies; events | bulk folders outside every repo. The WebP files, 23.7 GB, are on this disk only; the PNG originals of most are in Drive ([archive.md](../archive.md)) |
 | Quest rooms and curios | E-0676 `raw` |
 | Icons | E-0670 `raw/cut` |
-| Goals, chests, tier papers, strips, foyers, world map | `docs/img/concept-art` |
+| Goals, chests, tier papers, strips, foyers, world map, icons of enemy types, popups' carvings | `docs/img/concept-art` |
 | Which thing has which sound; which line has which voice | E-0758, E-0754 |
 
 **The great sets are too heavy for the assets repo:** it holds 17.0 GB already, 12.2 of it v5's, and they are about 36 GB more. *Claude's:* events, people, enemies and quests get folders under `/mnt/work/airaider/media/`, named in `sets.json`, with a list of checksums in the repo and the copy in Drive.

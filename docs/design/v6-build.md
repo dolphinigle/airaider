@@ -37,7 +37,7 @@ On the weakest computer we promise, in **the full fort** (below):
 
 ### The full fort
 
-A save made by a script, as big as the rules allow: every building at its last tier, 36 tiles bought for each (there is no last tile, 2165; *36 is Claude's, as the pictures show*), 21 mercs and 42 thralls (all of the highest manpower, 42 on Easy, a thrall counting half), the Prison full, all relations between them, a child expected and one away, ten years of weeks in the chronicle. **It grows with each system and exists before that system's screens do.** A script plays on it with every change: drag a unit over all rooms, buy a tile, pack a battle item, open every screen, end a week. **A change that breaks a limit does not go in.**
+A save made by a script, as big as the rules allow: every building at its last tier, 36 tiles bought for each (there is no last tile, 2165; *36 is Claude's, as the pictures show*), 21 mercs and 42 thralls (all of the highest manpower, 42 on Easy, a thrall counting half), the Prison full, four mercs on vacation, 100 retired with their letters, all relations between them, a child expected and one away, ten years of weeks in the chronicle. **Beside it a very old company:** forty years, some 2,000 people gone, whose names and faces are kept (4233). **It grows with each system and exists before that system's screens do.** A script plays on it with every change: drag a unit over all rooms, buy a tile, pack a battle item, open every screen, end a week. **A change that breaks a limit does not go in.**
 
 A middling fort is no proof. v5 was fast for its first weeks too.
 
@@ -114,7 +114,7 @@ apply(state, command)         a refusal with its reason, or the new state and wh
 - **The check runs before every build:** each reference exists, each picture and sound is there, each event can happen, no text is missing. It names the file and the line.
 - **The first scenario is loaded like any later one:** the base, then its changes. Difficulty is a small change on top.
 - **One language for every bonus:** who gives it, whom it touches, which number, plus or times how much, how long. Traits, relics, events, toggles and factions all speak it, and the "why" list on the screen is made from it.
-- **Balance:** the paper (`tools/balance`) stays the only place where numbers are made. It writes `content/balance.json`; nobody edits that by hand. v5's numbers stand until the balance pass (v6-todo C25), once every rule is in.
+- **Balance:** the paper (`tools/balance`) stays the only place where numbers are made. It writes `content/balance.json`; nobody edits that by hand. Until the balance pass (v6-todo C25), once every rule is in, v6 takes the paper's numbers as they are now, not v5's, which are older in 31 keys (task 3.1a).
 - **Texts:** every word the player reads has a key in a text table, with room for numbers and plurals, never glued together from pieces. No text in pictures. One made-up long language shows every text that doesn't fit.
 
 ## 7. Pictures, screens, sound
@@ -125,7 +125,7 @@ apply(state, command)         a refusal with its reason, or the new state and wh
 - **Opened in the background, handed to the graphics card in small portions.** Godot's own advice: don't make textures on other threads. So the opening of the file runs aside, and each frame takes over only as many as fit.
 - **A picture is small on the disk and large when open:** a room of 1774 × 887 takes 6 MB. So there is one limit for all open pictures; the ones unseen longest go first.
 - **The likely next ones come early:** the next room of the quest, the squad's poses, this week's paper, the building under the pointer. A loading screen only where that is not enough, found out by measuring (C40).
-- **How big the game becomes** is counted with every build: about 42 GB when all is finished, nearly half of it events ([v6-media.md](v6-media.md) part 2).
+- **How big the game becomes** is counted with every build: about 43 GB when all is finished, nearly half of it events ([v6-media.md](v6-media.md) part 2).
 - **Names, packs, what is loaded when, the limit for open pictures, what is measured first: [v6-media.md](v6-media.md).**
 
 ### Screens
@@ -153,6 +153,10 @@ Where each system's rules stand, and in which step it is built. The modules they
 | Units: mercs and thralls, one kind | mercs, archetypes, backgrounds, body-types | `roster`, `names` | 3 |
 | Captives | captives | `roster/captives.ts`, `contracts/broker.ts` | 4 |
 | Lessons | training | `base/training.ts` | 4 |
+| Vacation: the Holiday Room | [holiday-room.md](holiday-room.md) | none | 3 |
+| Retiring, coming back, the epilogue: the Mail Room | [mail-room.md](mail-room.md), [epilogue.md](epilogue.md) | none | 4; its paper and letters 6 |
+| Memories | [memories.md](memories.md) | a plain list | 6 |
+| Popups | [popups.md](popups.md) | a good's | 3, 5, 6 |
 | Relics | relics | `roster/relics.ts` | 3 |
 | Relations: friends, rivals, love, family trees; the player's own marriage; pregnancy, birth, children who come home | [family.md](family.md), v6-rules, v5's code | `relations`, `chronicle` | 4; the family's events 6 |
 | Epithets, achievements | epithets | `names/epithets.ts` | 6 |
@@ -260,7 +264,7 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 | Godot's screens can't look like the accepted pictures | The hardest one is tried first, in step 2: the fort with its paper sheets |
 | Sessions build the same thing twice, or against each other | One owner a system; the borders are enforced by the build |
 | Old and new rules get mixed up | v6-rules.md wins; each of its lines has a test that names it |
-| **The disk is too full for the packed game** (31 December: 39 GB free on `/mnt/work`, the packs need about 42 beside their sources) | **The implementor may make room** (4072): finished originals go to Google Drive by the way of [archive.md](../archive.md) (`/cleanup`: copied, compared, then removed). Never the only copy of anything, nothing a running job reads. Look at the free space before 2.9 packs the first set |
+| **The disk is too full for the packed game** (1 January 2027: 69 GB free on `/mnt/work`, the packs need about 43 beside their sources) | **The implementor may make room** (4072): finished originals go to Google Drive by the way of [archive.md](../archive.md) (`/cleanup`: copied, compared, then removed). Never the only copy of anything, nothing a running job reads. Look at the free space before 2.9 packs the first set |
 | The AI server isn't ready for the release | It begins in step 3; the game is whole without it, for testing |
 
 ## 14. What is planned before the first code
@@ -276,4 +280,4 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 | 5 | **Pictures, sound, effects** *(done 2026-12-31)* | names, packs, what is loaded when, how big the game gets | [v6-media.md](v6-media.md) |
 | 6 | **The AI server** *(done 2026-12-31)* | the form of each request, credit, what happens when it is late or off | [v6-ai.md](v6-ai.md) |
 | 7 | **The work** *(done 2026-12-31)* | the tasks in their order, each small enough for one session, each with its proof | [v6-work.md](v6-work.md) |
-| 8 | **Planning again, with what was settled after the plan** *(to do, once the popups are accepted; 4133)* | whether every new feature has its rule, its page, its screen and its task | [v6-work.md](v6-work.md) section 1a |
+| 8 | **Planning again, with what was settled after the plan** *(done 2027-01-01; 4133)* | whether every new feature has its rule, its page, its screen and its task | [v6-work.md](v6-work.md) section 1a |

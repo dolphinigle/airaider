@@ -1,6 +1,6 @@
 # The content of v6
 
-**Every table of the game: what it is called, who owns it, where its data lie today, what form it gets in `content/`, and what is still missing.** Item 3 of [v6-build.md](v6-build.md) section 14; it fills in its section 6 and [v6-foundations.md](v6-foundations.md) sections 4 and 5. A table's fields and rules stand in part 9 of its module's page ([v6-modules](v6-modules/README.md)); how files of pictures and sounds are named and packed: [v6-media.md](v6-media.md). *Everything here about form is Claude's; every count was made on 31 December 2026.*
+**Every table of the game: what it is called, who owns it, where its data lie today, what form it gets in `content/`, and what is still missing.** Item 3 of [v6-build.md](v6-build.md) section 14; it fills in its section 6 and [v6-foundations.md](v6-foundations.md) sections 4 and 5. A table's fields and rules stand in part 9 of its module's page ([v6-modules](v6-modules/README.md)); how files of pictures and sounds are named and packed: [v6-media.md](v6-media.md). *Everything here about form is Claude's; every count was made on 31 December 2026, those of events, buildings, goals and voices again on 1 January 2027.*
 
 **Short names of places**
 
@@ -44,7 +44,7 @@ tools/content/                        the converters, their lists of old and new
 
 **Numbers**
 - Whole numbers: amounts times 100, shares in hundred-thousandths ([foundations](v6-foundations.md)). STR +1 is `100`; +6% is `6000`; 0.1486 work is `15`. **Where hundredths are too coarse, the field is a share:** recipes use 0.10 to 0.15 of a good, so a recipe's inputs and work are shares (`14860`).
-- **A number that `tools/balance` makes is not in the row.** It stands in `balance.json` under the row's key: `"fort/buildings/kitchen": {"cost": …}`. The type marks such a field; the check refuses it in a row and misses it in `balance.json`. Which numbers these are: `tools/balance/writes.mjs`, and the costs of buildings and upgrades. This is what [Fort.md](v6-modules/Fort.md) part 9 means with "the balance tool writes the rows".
+- **A number that `tools/balance` makes is not in the row.** It stands in `balance.json` under the row's key: `"fort/buildings/kitchen": {"cost": …}`. The type marks such a field; the check refuses it in a row and misses it in `balance.json`. Which numbers these are: `tools/balance/writes.mjs`, and the costs of buildings and upgrades. **They are never read from v5 as it stands: v5's numbers are older than the paper in 31 keys (4109).** Converter 12 reads a copy of v5 with the paper written in; how: [balancer-todo.md](../balancer-todo.md), "v6 must take the derived numbers". Every number below that names `P.` or `v5:data/balance.json` means that copy. This is what [Fort.md](v6-modules/Fort.md) part 9 means with "the balance tool writes the rows".
 
 **How the layers are laid,** once, when the game is loaded:
 
@@ -67,15 +67,15 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 |---|---|---|---|---|---|---|
 | Goods → `stock/goods.json` | Stock | 121 | `v5:data/balance.json` (`goods`: value, size), `v5:data/ledger.json` (`goods`: tier, raw, perishable), words `docs/design/goods.txt` | json, md | joins the three by name; drops the ledger's three old ones (fine wands, wands, winterwear); wear-out list from `P.base.durableGoods` | ready |
 | Recipes → `work/recipes.json` | Work | 142 | `v5:data/balance.json` (`goods.*.sources`) | json | one row a good and building; the upgrade that unlocks it; "not in winter"; the numbers, as shares, to `balance.json`. The rows of the Embassy, one a faction, are made from the factions | ready |
-| Buildings → `fort/buildings.json` | Fort | 53 | `v5:data/ledger.json` (`buildings`), `v5:data/research.json` (`sections`), names and what it is: E-0648 `tiers.txt`; costs only as code, `v5:base/tree.ts` `nodeCost` | json, txt, ts | abilities and own bonuses from the words of `note` and `prestigeBonus`; seats ([Fort.md](v6-modules/Fort.md) rule "Seats"); costs → `balance.json`; "must stand first" from Fort.md part 9, which is newer | partly: tiers 5 and 6 (C1) |
-| Upgrades → `fort/upgrades.json` | Fort | 344 listed, and seats, tiles, gold levels | `v5:data/ledger.json`: 195 toggles, 108 goods, 41 special; names E-0648 `upgrades.txt`: 283 (232, and 51 gold levels) | json, txt | **every toggle gets its v6 name** (part 5, converter 1); specials written as abilities, by hand | partly: the 41 specials' abilities |
+| Buildings → `fort/buildings.json` | Fort | 55 | 53 in `v5:data/ledger.json` (`buildings`); **the Holiday Room and the Mail Room only in [holiday-room.md](holiday-room.md) and [mail-room.md](mail-room.md)**, "Price and words" (4234); `v5:data/research.json` (`sections`), names and what it is: E-0648 `tiers.txt`; costs only as code, `v5:base/tree.ts` `nodeCost` | json, txt, ts | abilities and own bonuses from the words of `note` and `prestigeBonus`; seats ([Fort.md](v6-modules/Fort.md) rule "Seats"); costs → `balance.json`; "must stand first" from Fort.md part 9, which is newer | partly: tiers 5 and 6 (C1) |
+| Upgrades → `fort/upgrades.json` | Fort | 344 listed, *Thralls Welcome* (its price stands with the Holiday Room), and seats, tiles, gold levels | `v5:data/ledger.json`: 195 toggles, 108 goods, 41 special; names E-0648 `upgrades.txt`: 283 (232, and 51 gold levels) | json, txt | **every toggle gets its v6 name** (part 5, converter 1); specials written as abilities, by hand | partly: the 41 specials' abilities |
 | Needs, their items → `needs/needs.json`, `needs/items.json` | Needs | 10; 60 + 42 + the Dormitory's 7 | `v5:data/ledger.json` (`needs`, `dreads`), `P.morale` | json, ts | *Food* of the thralls gets its own key | ready |
 | Comforts → `needs/comforts.json` | Needs | 62 in three tiers (21, 20, 21) | `v5:data/ledger.json` (`quarters.pools`) | json | | ready |
-| Moods → `needs/moods.json` | Needs | 31 | `P.moodlets.kinds` | ts | those of v5's old events go (Letter from Home …, unless a v6 event gives one) | ready |
+| Moods → `needs/moods.json` | Needs | 31 of v5 and 3 | `P.moodlets.kinds`; Taken prisoner, Recently converted (4099), Came back from retirement (4159): [Needs.md](v6-modules/Needs.md) | ts, md | those of v5's old events go (Letter from Home …, unless a v6 event gives one) | ready |
 | Seasons, weathers, kinds of place → `calendar/seasons.json`, `quests/weathers.json`, `quests/place-kinds.json` | Calendar, Quests | 4; 11; 10 | `P.calendar`; `v5:data/locations.json` (`weather`, `types`) | ts, json | ten place kinds lose the second half of their name | ready |
 | Skills, peoples, traits, injuries → `units/*.json` | Units | 21; 9; part 3; 5 × 9 stars × 4 names | `v5:data/content.ts`, `docs/design/mercs.md` "Traits" | ts, md | shifts to bonuses; what a trait does to feelings (`P.relations`) becomes an ability in its row; "Nordic or Slavic human" for the AI into `about` | ready |
 | Backgrounds → `units/backgrounds.json` | Units | 38 | `docs/design/backgrounds.md`; its source E-0710 `backgrounds/defs.txt` | md | | ready |
-| Archetypes, dispositions → `units/archetypes.json`, `units/dispositions.json` | Units | 165; 34 | `docs/design/archetypes-data.json` | json | keys; "ancient one" only for elves and dragonkin stays a field | ready |
+| Archetypes, dispositions → `units/archetypes.json`, `units/dispositions.json` | Units | 165; 31 | `docs/design/archetypes-data.json` | json | keys; "ancient one" only for elves and dragonkin stays a field | ready |
 | Styles, abilities, their mods, passives, damage kinds → `units/attack/*.json`; the foes' own mods → `fight/foe-mods.json` | Units, which deals each person's attack; the foes' mods Fight *(Claude's)* | 29 styles; 29 abilities; 14 mods + the element, 5 passives; 6. Fight: 5 + 12 + 4 | `v5:data/foes.json` (`abilities`), `v5:fight/abilities.ts` (`FOE_RULES`), `v5:data/content.ts`, `P.foes`, `P.fight.counter`, `P.items.elite` | json, ts | rule and sizes joined into parts ([Fight.md](v6-modules/Fight.md) part 9); Chaos → Dark | ready |
 | Foe classes → `fight/archetypes.json` | Fight | 20 | `docs/design/enemy-classes.json` (`classes`) | json | | ready |
 | Enemy kinds → `fight/enemy-kinds.json` | Fight | 36 | resist and weak `docs/design/enemy-types.md`; leans `docs/design/enemy-classes.json` (`kinds`) | md, json | Unknown → Fae; the page wins over v5 where they differ | ready |
@@ -89,27 +89,30 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | What can lie on the quests → `quests/conditions.json` | Quests | 7 | [Quests.md](v6-modules/Quests.md) rule 7 | md | | ready |
 | Factions → `factions/factions.json` | Factions | 9 | `v5:data/factions.ts` with the changes in [Factions.md](v6-modules/Factions.md) part 9 | ts | Bandit, Thug → Outlaw; steps, decay, relations from `P.factions`, `v5:factions/relations.ts` | ready |
 | Trade, contracts, prestige, epithet counts, training | their owners | small | the `P.` tables named on their pages | ts | the ladder as 105 finished rows ([Prestige.md](v6-modules/Prestige.md)) | ready |
-| Events → `events/events.jsonl` | Events | **6,519** and 369 | E-0553 `table/final/four.jsonl` (random 6,103, queued 355, must 61); `one.jsonl` (`slot` queued); then `table/category.jsonl` 578 (written, folder 2) | jsonl | part 3 and 5; `weight` from `weights.py` and `table/final/weights.json` | partly: conditions of the 369; the family events |
+| Events → `events/events.jsonl` | Events | **7,307** and 1,118 | E-0553 `table/final/four.jsonl` (random 6,890, queued 356, must 61); `one.jsonl` (`slot` queued: 749 of the family, 369 others) | jsonl | part 3 and 5; `weight` from `weights.py` and `table/final/weights.json` | partly: conditions of the 1,118 |
 | Fame events → `events/fame.jsonl` | Events | 342 | E-0553 `table/final/fame.jsonl` | jsonl | `NW` … → the kingdom there (E-0553 `tiers.py` `LAND`); tier → `TierAtLeast`; star 4 for all (4075) | ready |
 | Sizes of events → `balance.json` | Events | by star | the table "Sizes by star" in [Events.md](v6-modules/Events.md) part 9 | md | | ready |
-| Small news → `records/news.jsonl` | Records | **747** | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `row` + `thing` → the fact that brings it | partly: which fact |
+| Small news → `records/news.jsonl` | Records | **758** | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `row` + `thing` → the fact that brings it | partly: which fact |
 | Epithets → `epithets/epithets.json` | Epithets | 87, with the 21 Masters 107 | only the tables of [epithets.md](epithets.md) | md | deed and "also true" to words and `about`; **conditions written by hand** | **missing** as data |
-| Goals → `records/goals.json` | Records | 54 with 179 steps, 15 families | E-0696 `paths.py` (`PATHS`, `FAM`); buttons E-0701 `mock/play/go.js` (`GO`) | py, js | "q2 b2" → keys; **conditions written by hand** | partly |
-| Decorations → `fort/decorations.json` | Fort | 161 | `assets:decorations/decorations.json` | json | gift by key; marks in the new form: `assets:v6/decorations/effects.json` | ready |
+| Goals → `records/goals.json` | Records | 56 with 184 steps, 15 families | E-0696 `paths.py` (`PATHS`, `FAM`); buttons E-0701 `mock/play/go.js` (`GO`) | py, js | "q2 b2" → keys; **conditions written by hand** | partly |
+| Decorations → `fort/decorations.json` | Fort | 161, and 2 to be drawn (B61) | `assets:decorations/decorations.json` | json | gift by key; marks in the new form: `assets:v6/decorations/effects.json` | ready |
 | Memories, awards, comments' ranks → `records/*.json` | Records | 68 lines, 52 tie phrases; 8; one list | [memories.json](memories.json), `events.md`, `v5:week/notes.ts` | json, ts, md | | ready |
+| What a captive loses on becoming one of us → `captives/recovery.json` | Captives | 21 levels × 9 people; and what a trait adds | the tables of [Captives.md](v6-modules/Captives.md) part 10 (4088 to 4099) | md | | ready |
+| The retired: homes, jobs, lives → `retirement/homes.json`, `retirement/jobs.json`, `retirement/lives.jsonl` | Retirement | 43 homes with their zones; 262 jobs; 19,845 lives (165 archetypes × 21 skills × 2 levels × 3 × both genders: job, home, pose) | E-0778 `homes.txt`, `jobs.txt`, `lives/`, and the pose in `concepts/` | txt, json | a life's job, home and pose must be in the lists; every zone has a home for every job it can bring | partly: the lives and letters are being written (B60) |
 | Paper's fillers → `records/fillers.json` | Records | **709**: 404 adverts, 200 news, 105 large | `assets:newspaper/newspaper.json` | json | | ready |
 | Flags → `newgame/flags.json` | NewGame | 16 colours, 9 kinds of emblem (100), 7 of pattern (300 files) | `assets:flag/flags.json` | json | | ready |
 | Scenario, company names, prices → `newgame/*.json` | NewGame | 1; 24; | `P.start`; `v5:names/company.ts`; [new-company.md](new-company.md) | ts, md | | ready |
-| Kinds of question to the AI → `asks/kinds.json` | Asks | 9 + 7 | [Asks.md](v6-modules/Asks.md) part 9 | md | the instructions are on the server, not here | ready |
+| Kinds of question to the AI → `asks/kinds.json` | Asks | 11 + 7 | [Asks.md](v6-modules/Asks.md) part 9 | md | the instructions are on the server, not here | ready |
 
 ### People and enemies
 
 | Kind → file | Owner | Rows | Where now | Form | The converter changes | State |
 |---|---|---|---|---|---|---|
-| Looks → `units/looks.jsonl` | Units | 6,511 (the 325 of E-0763 have no sprite sheet yet) | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,768) and E-0707 `tables/<race-gender>/rows/` (743); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: 328 new; marks (B32) |
-| Enemies → `fight/enemies.jsonl` | Fight | 4,608 (36 × 128) | E-0654 `table/<kind>.json`; sounds E-0758 `sounds/enemies.json` | json | key `<kind>-<class>-<rank>-<letter>`; keep sex, who, member | partly: marks |
-| Envoys → `factions/envoys.json` | Factions | 72 | `assets:envoys/envoys.json`, `sprites.json`; sounds E-0758 `sounds/envoys.json` | json | | partly: marks, voices (B39) |
-| Voices → `units/voices.json` | Units | 230 of 377 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18) |
+| Looks → `units/looks.jsonl` | Units | 6,511 (the 325 of E-0763 have no sprite sheet yet) | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,768) and E-0707 `tables/<race-gender>/rows/` (743); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: the 325 new (B50) |
+| Enemies → `fight/enemies.jsonl` | Fight | 4,608 (36 × 128) | E-0654 `table/<kind>.json`; sounds E-0758 `sounds/enemies.json` | json | key `<kind>-<class>-<rank>-<letter>`; keep sex, who, member | ready |
+| Envoys → `factions/envoys.json` | Factions | 72 | `assets:envoys/envoys.json`, `sprites.json`; sounds E-0758 `sounds/envoys.json`; which of the 18 voices, and which clip each line takes: E-0770 | json | | ready, but for the last clips (B39) |
+| **An enemy type's icon and line** → in `fight/enemy-kinds.json` | Fight | 36 | E-0774 `types/table.txt`; pictures `docs/img/concept-art/enemy-type-icons/` | txt | | ready |
+| Voices → `units/voices.json` | Units | 242 of 377 sets, 50 clips each; the last on 3 January | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18) |
 | Sounds and ambiences → `sound/*.json` | the game | 174; 148; 463 recordings | E-0758 `list.json`, `pose-sounds.json`; `assets:sound/sounds.json` | json | a player's own look picks from them by name, so they are content | ready |
 | Particle kinds → `effects/kinds.json` | the game | 59 | `docs/design/particles.json` | json | the list `old` stays with the converters | ready |
 
@@ -131,7 +134,11 @@ All go to `text/en/`. "Files" = how many the kind is split into.
 | Quest texts | Quests | 7,740 | E-0683 `quest-texts.jsonl` | 1 | ready |
 | Envoys: opening words; greetings | Quests; Factions | 6,300; 9,900 | E-0725 `openings.jsonl`; E-0753 `lines.json` | 1; 1 | ready |
 | Who asks for a quest | Quests | 2,043 and 9 × 196 to 199 | `v5:data/quest-givers.json` | 1 | ready |
-| Events' stories | Events | 29,139 | in the events' rows, `cards` | a file for each 500 events | partly |
+| Events' stories | Events | about 33,500 | in the events' rows, `cards` | a file for each 500 events | partly |
+| **Letters of the retired** | Retirement | 76,230: greetings, *what I do now*, memories, farewells | E-0778 `letters.py` says which; written archetype by archetype | 165 | being written (B60) |
+| Titles of retiring and of coming back; comments on both | Retirement; the comments are lines, Units | five for each of the 262 jobs, each way; about 8,600 | E-0778 `titles.txt`, `titles-back.txt`; E-0684 group `retire` | 1; with the lines | titles ready, comments being written |
+| Memories' lines | Records | 68, 52 tie phrases | [memories.json](memories.json) | 1 | ready |
+| **What a popup says** ([popups.md](popups.md)) | each its owner | a sentence each: 29 abilities, 14 mods of an attack, 6 kinds of damage, 16 mods of an enemy, 34 moods, 5 injuries, 16 items, 22 battle items, 10 needs, 9 factions, 7 conditions, 345 toggles; an epithet's deed is there | E-0774 `mock/data.py` has the samples and the tone; what each does stands in the row | with the rows | **missing:** written with the task that builds the popup, from the row, as few words as possible (4121) |
 | Every short word of the screens | the game | | not written: they come with each screen | one a screen | missing |
 
 **Not content:** `docs/design/places.json` (960 groups of drawing work), `docs/design/look-likes/grades.jsonl` and `weak.json`, everything named `raw`, `v5:data/pools/` but for the files above.
@@ -207,16 +214,17 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 | `off` | on a telling: the reason why it never comes again (4011). It keeps its key and picture |
 | `poses` | one of the look's poses for each, or `all`. Eleven words are used: talk, work, surprised, idle, celebrate, walk, rest, angry, sad, attack, leisure |
 
-**Does the shared language say what the 6,519 + 369 rows need?** Every word used today has its word in [all-words.md](v6-modules/all-words.md) section 4, but for these:
+**Does the shared language say what the 7,307 + 1,118 rows need?** *(Checked by hand over the first 6,519; the newer ones use the words added to [Events.md](v6-modules/Events.md) part 9 and no others.)* Every word used today has its word in [all-words.md](v6-modules/all-words.md) section 4, but for these:
 
 | Row | What it says | The smallest mend |
 |---|---|---|
 | e4481, and 14 more rows (53 texts) | `{their allies}`, `{their enemies}`: the faction that `f` stands with or against | none in the language: `InRelation(f, g, kind)` finds `g`, and the text says `{g}` |
 | e0447 and seven more | favour of "any" faction, or of the one "of our land" | `f` found by `LikesUs` or `CountryIs` before the effect runs |
-| 82 rows `extra_quest` | the reward in 25 free wordings ("gold" 31, "a relic" 8, "{A} back" …) | `AddCard` takes a reward: gold, a relic, a chest, a captive, a good, `A` back, a faction's first quest, or none |
+| 84 rows `extra_quest` | the reward in 25 free wordings ("gold" 31, "a relic" 8, "{A} back" …) | `AddCard` takes a reward: gold, a relic, a chest, a captive, a good, `A` back, a faction's first quest, or none |
 | 23 rows `blueprint` | 23 free wordings ("the greatest Kitchen upgrade", "hiring southerners") | two forms: `{"t5": "kitchen"}`, `{"search": "southerner"}` |
 | 109 effects on `leisure`, 44 on `care` | names no need has | leisure = Entertainment; care = Wellbeing (the thralls') |
-| 8 effects on a need of the other side: thralls' medicine 6, thralls' quarters 1, mercs' care 1 | thralls have Food, Discipline and Wellbeing only | the writer picks another effect |
+| 8 effects on a need of the other side: thralls' medicine 6, thralls' quarters 1, mercs' care 1 | thralls have Food, Discipline and Wellbeing only | the import leaves the row out (4063) |
+| e6572, e6573, e7096, e7097 | `quest_harder` for all quests, without a pay | `BeginQuestCondition` Blood Moon; the eight with `quest_pay` in the row are one quest's |
 | e5450 | "dim" under personality | `HasTrait dim`: the converter takes the kind from the trait itself |
 | e2917 | XP for "westerner" | who = `mercs` that are `IsOfPeople westerner`; a condition inside `whom` |
 
@@ -288,7 +296,7 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
  "names": "by-voice"}
 ```
 
-Words: "Raised Their Voice"; "A calm person passed an Intimidation check on a Nightmare quest". The deed's sentences are the source of all 87 conditions; the facts' fields are [Quests.md](v6-modules/Quests.md) part 5. Two things need a mend:
+Words: "Raised Their Voice"; "A calm person passed an Intimidation check on a Nightmare quest". The deed's sentences are the source of all 86 conditions of the others; the facts' fields are [Quests.md](v6-modules/Quests.md) part 5. Two things need a mend:
 
 | Row | Needs | Mend |
 |---|---|---|
@@ -334,8 +342,10 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 
 | Files | Row that owns them | Today's name |
 |---|---|---|
-| Rooms of the fort (404), with `-front`, seasons, cloth, "increase tier" | building, tier, above or below | the key itself; in `fort/increase-tier` the same |
-| Building woodcuts (106: two each) | building | short names: `alchemy`, `broker`, `trainingpit` … 53 of them |
+| Rooms of the fort (404; 420 with the two new buildings), with `-front`, seasons, cloth, "increase tier" | building, tier, above or below | the key itself; in `fort/increase-tier` the same |
+| Building woodcuts (110: two each) | building | short names: `alchemy`, `broker`, `trainingpit` … |
+| Homes of the retired (43) | home | E-0779, `v6/homes/` when drawn |
+| Icons of enemy types (36), popups' carvings (11) | enemy kind; kind of popup | `docs/img/concept-art/enemy-type-icons`, `popup-strips` |
 | Icons (1,066 names) | good, building, skill, trait, item, … | E-0670 `where.json`: "Goods / Cheese" → sheet and cell |
 | Relics (2,112) | relic | `EFFECT-STAR-N`, effects with tier 1 names |
 | Splash, figures of 14 poses, idle, paper drawing | look; the paper drawing (810) belongs to people, gender and group | `catkin-man--alchemy-1` |
@@ -361,28 +371,30 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 
 | | Converter | Proves when it has run |
 |---|---|---|
-| 1 | `names`: old → new names: 53 buildings (v5, tier 1, woodcut, relic effect), 99 toggles, 31 dispositions, 9 peoples, factions, enemy kinds, land kinds (the map's *Coast, Snow and ice, Snowy pine forest* are *Waterside, Tundra, Taiga* in the pictures and weathers) | each list one to one. **Toggles:** v5's label and the name the events use meet by building and tier in E-0648 `upgrades.txt`, all 99; 7 there are spelled otherwise than in `ledger.json` (Copying, Feeding, Carpets, Fertilizing, Blasting, Iron Tools, Glassware) and are matched by building and tier |
+| 1 | `names`: old → new names: 53 buildings (the two new ones have only new names) (v5, tier 1, woodcut, relic effect), 99 toggles, 31 dispositions, 9 peoples, factions, enemy kinds, land kinds (the map's *Coast, Snow and ice, Snowy pine forest* are *Waterside, Tundra, Taiga* in the pictures and weathers) | each list one to one. **Toggles:** v5's label and the name the events use meet by building and tier in E-0648 `upgrades.txt`, all 99; 7 there are spelled otherwise than in `ledger.json` (Copying, Feeding, Carpets, Fertilizing, Blasting, Iron Tools, Glassware) and are matched by building and tier |
 | 2 | `goods`, `recipes` | 121 and 142; no good without a recipe; each input exists |
-| 3 | `buildings`, `upgrades`, `needs`, `comforts` | 53; 195 + 108 + 41; each good that can be made has its upgrade; the tree reaches every building from the four of the start |
-| 4 | `units`: skills, peoples, traits, backgrounds, archetypes, dispositions, injuries | 21, 9, 38, 165, 34; both ends of the 12 pairs; each archetype's disposition exists and is none of the four that are only picked |
+| 3 | `buildings`, `upgrades`, `needs`, `comforts` | 55; 195 + 108 + 41 + 1; each good that can be made has its upgrade; the tree reaches every building from the four of the start |
+| 4 | `units`: skills, peoples, traits, backgrounds, archetypes, dispositions, injuries | 21, 9, 38, 165, 31; both ends of the 12 pairs; each archetype's disposition exists and is none of those that are only picked |
 | 5 | `fight`, `items`, `relics`, `finds` | 36 kinds, 20 classes, 29 abilities; a kind's weight is 0 exactly where it has no picture; 22 battle items; 66 and 2,112; every loot row's thing exists |
 | 6 | `map`, `factions`, `places` | 44, 360, 9; 4,320 and 4,680; ten rooms with a fight or curio and two with a boss a place; each of the 13 things in every place |
 | 7 | `looks` | 6,186 in all six sources (31 December; since then 6,511, and the 325 new ones wait for their sheets and backgrounds); left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every name in `suits` exists |
 | 8 | `enemies`, `envoys`, `voices`, `sounds` | 4,608 (128 a kind), 72; 50 clips a set; every sound named in a row is in `sounds.json` |
-| 9 | `texts`: lines with faces, stories, names, quest texts, envoys' words | the counts of part 2; as many faces as lines; a story for every archetype, background, gender, merc and captive |
-| 10 | `events`, `fame`, `news` | 6,519 + 369, 342, 747; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left |
-| 11 | `epithets`, `goals`, `decorations` | 87 (107), 54 with 179 steps, 161; every condition is a known word; every decoration is given by something, every achievement and goal gives one |
+| 9 | `texts`: the letters, titles and comments of the retired (their homes, lives and jobs with them); lines with faces, stories, names, quest texts, envoys' words | the counts of part 2; as many faces as lines; a story for every archetype, background, gender, merc and captive |
+| 10 | `events`, `fame`, `news` | 7,307 + 1,118, 342, 758; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left |
+| 11 | `epithets`, `goals`, `decorations` | 86 and the 21 Masters (107), 56 with 184 steps, 163; every condition is a known word; every decoration is given by something, every achievement and goal gives one |
 | 12 | `balance` (written by `tools/balance`) | each field so marked has its number, and no other |
 
 **To run again, because the source still grows**
 
 | Source | What is coming | Converter |
 |---|---|---|
-| Events | **578 category events,** written, being drawn (4020): the same form as `four.jsonl`, with the words `land_pay`, `enemy_harder`, `region_favour`, `faction_quests`, `have_skill` that Events.md part 9 lists. **The family events** in `table/family/*.jsonl` (594 with 972 stories, 4028; being written and drawn): only id, story, title, text, faces. Kind and peoples stand in `deal.json` under the id (`fw42`); they come by Relations' facts, not by conditions; `{C}` is the child's name | 10 |
-| Events' pictures | men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
-| Looks | 328 new (246 mercs, 82 combat thralls; E-0763, table not yet accepted); then `tools/look-likes/likes.py update`, background, sounds, marks | 7 |
+| Events | no more are planned; whatever a session still adds comes in the same form. **The family's 749** are in `one.jsonl` with `fits` (which couple the picture shows); they come by Relations' facts, not by conditions; `{C}` is the child's name | 10 |
+| Events' pictures | 1,670 new stories without one (C55); men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
+| Looks | the sheets of the 325 new (B50, from 6 January); rows, backgrounds and who gets them are there; then sounds and marks | 7 |
+| The retired | letters and lives, archetype by archetype (B60); the 42 homes' pictures (B61) | 9 |
+| Decorations, goals' drawings | one of each for the two new goals (B61) | 11 |
 | Marks | done: `/mnt/work/airaider/airaider-sprites-v6` (people, enemies, envoys, what sways); `effects.json` in `assets:v6/` `fort/rooms`, `land`, `quests`, `decorations` | the media tool |
-| Voices | 147 sets (31 December), envoys (B39), curio people (done); foes have sound effects | 8 |
+| Voices | 135 sets (B18) and the last envoys' clips (B39), both by themselves until 3 January | 8 |
 
 ## 6. The check before every build
 
@@ -396,7 +408,7 @@ It runs on the result of all layers, in seconds, and names file, line and row. *
 | **Words** | a text that is missing, or stands there for no row; a `{…}` that nobody fills, or somebody of the cast who is never mentioned; "he" or "she" where the cast is not fixed; straight and round apostrophes; the long language too wide *(yellow)* |
 | **Files** | each picture, sound and clip a row must have; one that belongs to no row *(yellow)*; a mark outside its picture or of an unknown kind |
 | **Can it happen?** | each event: its conditions do not exclude each other (two personalities that are opposites, a merc with a disposition, "winter" with something that only grows in summer), and each of its words can be true in this scenario; each curio has a room; each place has its boss rooms; each upgrade can be reached; each goal's step can be done; each epithet can be earned; each decoration can be won |
-| **Is it whole?** | every combination a player can meet has its text: a line for each moment, voice and gender; a story for archetype × background × gender × (merc, captive); a name for each pair of archetypes; a quest text for each place and asker who sends there; a look for each people, gender and skill or style |
+| **Is it whole?** | every combination a player can meet has its text: a line for each moment, voice and gender; a story for archetype × background × gender × (merc, captive); a name for each pair of archetypes; a quest text for each place and asker who sends there; a letter in all four parts, a life for each skill and level, for each voice; a comment on a retirement and a return; a look for each people, gender and skill or style |
 | **Effects** | an event's star and side fit its effects; no effect names an amount |
 | **Code** | no key of content written in code |
 
@@ -407,14 +419,14 @@ Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B39, C1, C2, C28
 | | What | Who | How big |
 |---|---|---|---|
 | 1 | *Done 31 December 2026:* the epithet names of Protector, Snitch and Still in charge (E-0714) | | |
-| 2 | **The conditions of 87 epithets and 179 goal steps,** and when each goal unlocks and appears: only sentences today | the implementor, with Epithets and Records | by hand, from the sentences |
-| 3 | **369 queued events and 747 small news have no conditions.** What brings them is only in `row` and `thing` ("Orc Horde / recruit20", "Wolfkin Tribes + Orc Horde + trade war", "5★") | the implementor: a list `row` → fact, 47 kinds of row (43 of them small news) | converter 10 |
+| 2 | **The conditions of 86 epithets and 184 goal steps,** and when each goal unlocks and appears: only sentences today | the implementor, with Epithets and Records | by hand, from the sentences |
+| 3 | **369 queued events and 758 small news have no conditions** (the family's 749 need none). What brings them is only in `row` and `thing` ("Orc Horde / recruit20", "Wolfkin Tribes + Orc Horde + trade war", "5★") | the implementor: a list `row` → fact, 47 kinds of row (43 of them small news, 469 things in them) | converter 10 |
 | 4 | *Not mended, minor (point 4063): the import leaves such an event out (Claude's).* **29 events name goods that are gone:** wands, fine wands, winterwear (e0345, e1047, e1151, e1471, e1993, e2082 …) | the writer of the events | 29 rows: another good, the text with it |
 | 5 | *The same (point 4063).* **Needs of the wrong side,** and other odd words: the last three rows of the table in part 3 | the writer of the events | 10 rows |
 | 6 | **Five "must" events have a captive in the cast** (e0059, e1045, e2496, e3853, e5104: a captive runs away), though Events.md says "No captive" | Events.md | the cast allows `captive`, for escapes only |
 | 7 | **Goal p4** can't be finished before prestige tiers 22 to 25 exist | nobody: "A great name" stays as it is; its last steps can't be reached at Early Access (3845) | the check lets this one pass by name |
 | 8 | **Goal n2,** "Store enough food before winter": enough is nowhere measured | [Records.md](v6-modules/Records.md) | one number |
 | 9 | **The 41 special upgrades** (Medium quests, Strong lean, Do not drop, …) are names without data; what they do is in v5's code and on the modules' pages | the implementor | 41 rows by hand |
-| 11 | **937 older stories have no picture of their own yet** (31 December, beside the men-only and women-only ones being drawn). Every story is meant to have one (4065, [events.md](events.md)); every event has at least one already, but n0863 (a beast handler joins) | folder 2, with B25 | the import leaves such a story out until its picture is there *(Claude's)*, and the check counts them |
+| 11 | **937 older and 1,670 new stories have no picture of their own yet** (beside the men-only and women-only ones). Every story is meant to have one (4065, [events.md](events.md)); nine events have none at all until then | folder 2, with B25 and C55 | the import leaves such a story out until its picture is there *(Claude's)*, and the check counts them |
 | 13 | **A look's row is spread over six places,** two of them only on this machine (`raw:E-0737/people.json`, `data2`) | converter 7, soon | lost disk = lost list. The finished file belongs in the repo now |
 | 15 | **No list of the screens' own words.** The moments at which somebody speaks are the groups and names in E-0684's files; which one is said when: [Quests.md](v6-modules/Quests.md) rule 34a, [Records.md](v6-modules/Records.md) | the implementor, with the screens | grows with them |

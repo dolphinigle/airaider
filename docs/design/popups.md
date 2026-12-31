@@ -60,7 +60,7 @@
 | **A skill** | 21 | its attribute; **every** building that works with it, the needs' too (Cooking: Cookhouse and Mess Hall), "mercs only" where it is so; who has it, best first | skill | have |
 | **A trait:** personality, background, body, mark, mood, people, fighting style, orientation, the avatar. Not man or woman, not the body type | 124 | what it changes; the building it helps in; what it clashes with; who has it | trait | have |
 | **An injury** | 5 kinds | the attribute it takes and how much; the fee; the weeks to heal; who has it | injury | have |
-| **A mood** ("Got married", "Taken prisoner") | 31 | how much Morale, for how many weeks more, what brings it | mood | have |
+| **A mood** ("Got married", "Taken prisoner") | 34 | how much Morale, for how many weeks more, what brings it | mood | have |
 | **An epithet** | 107 | the deed that earns it; who has it | the town criers (have) | have |
 
 ### Fighting
@@ -80,13 +80,13 @@
 | **A good** | 121 | the week as a sum, every use, its chain | its building's (have) | have: E-0731, E-0742 |
 | **A relic** | 2,112 | picture, story, bonuses; who wears it. Button: Relics | the jewels in its rarity's colour (have) | have: the relic card |
 | **An item** (star, orb, potion) | 16 kinds | what it does; how many there are. Button: Inventory | item | have |
-| **A decoration** | 161 | picture large; what it was given for; where it stands | decoration | have |
+| **A decoration** | 163 | picture large; what it was given for; where it stands | decoration | have |
 
 ### The fort
 
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
-| **A building,** where only its icon or name stands: on a person's card, in a story, in another popup | 53 | what it is; tier; who works there; what it makes or gives; its toggles. **One that produces** (4132): each good it makes and its total a week, each good it uses (toggles too) with the stock and the weeks it lasts and the total, all workers' work, Effectiveness, tiles at work. Button: its page | its own (have) | have |
+| **A building,** where only its icon or name stands: on a person's card, in a story, in another popup | 55 | what it is; tier; who works there; what it makes or gives; its toggles. **One that produces** (4132): each good it makes and its total a week, each good it uses (toggles too) with the stock and the weeks it lasts and the total, all workers' work, Effectiveness, tiles at work. Button: its page | its own (have) | have |
 | **A toggle or an upgrade** | 344 | what it gives; the good it takes; its price while not bought | its building's (have) | have |
 | **A need** (Food, Baths ...) | 10 | what serves it, what is missing; how many people get it. Button: Morale or Terror | its building's (have) | have |
 

@@ -30,10 +30,13 @@
 | **On the quest** | all talk, before and after each room and at the end; names of foes and boss: one call | the week is worked out | Quests | lines by archetype and moment (E-0684); written foe names | Quest stories | as long as the quest is shown | 6 s, 12 s |
 | **Comments of the week** | all in one call: up to four remarks in the report, two under the newspaper's small news, one on the year | the week is worked out | Records | the archetype's lines | What your people say | as long as the week's page can be opened | 4 s, 10 s |
 | **An event told** | title, text and a comment that fit its people | the event is chosen | Events | the event's own story (E-0553) | Quest stories | as long as its paper can be opened | 3 s, 4 s |
+| **An epilogue** (4171, 4223) | the new life of a merc who retires: job, home, zone, pose, the paper's title, the letter, a comment by somebody who stays | Retire is pressed; it has until the paper is opened, a whole week's turn | Records asks, Retirement takes it | the written letter of E-0778 with the life, title and comment that go with it | Quest stories | yes, in Retirement, for good; never written twice (4209) | not measured |
+| **Back from retirement** | the paper's title, their own words, another's comment | Rehire is pressed; the same time | Retirement | one of the job's five titles; written lines | Quest stories | as long as its paper can be opened | not measured |
 | **An epithet's name** | one to four words | it is earned, once a week | Epithets | written names (E-0714) | Names and descriptions | yes, in Epithets | 2 s, 4 s |
 | **A new Prestige tier** | what 5 to 8 mercs say at the new painting (2764, 2768) | a tier is reached for the first time | Prestige | the archetype's lines for each tier (E-0684, group "prestige") | What your people say | until the celebration was seen | not measured |
 
 - **One call for all that belongs together** (4218): one quest, one week's comments, one event with its comment, one person. A new use first asks whether it fits into one of these calls; it gets its own only when it has nothing to do with them (1889).
+- **The switch of the two on retirement is Claude's choice.** Taken back before End week: the epilogue is kept unseen, and used if they retire later *(Claude's)*.
 - **One switch for each group of uses, three in all,** as on the accepted page (FT-086, 3476).
 - **Every other line in the game is the written one,** with the AI on too. *(Claude's reading: Asks lists no other kind. The lines a merc's card or a thrall's words bring stand in place of the archetype's for those moments.)*
 - **Before Begin nothing is asked** (2902).
@@ -190,6 +193,7 @@ They are carried over into `packages/generation`; nothing of them ships with the
 |---|---|
 | Texts | `v5/src/ai/prompts/`; how to write one: [prompts.md](prompts.md) |
 | Everybody's voice | [archetypes.md](archetypes.md), "Who" and "Talks", for each speaker |
+| An epilogue, and the return | [epilogue.md](epilogue.md) "The letter" and "For the builder"; the rules of the written letters in E-0778 (a retired mercenary writes; the archetype's whole entry goes in) |
 | Epithets | [epithets.md](epithets.md), "For the builder"; twenty years: the call never names the years (3281) |
 | Portrait, written; Figures, written | E-0646 `HOWTO.md`, `concept.md`, `art.md`, `pool/`; `v5/src/unitart/write.ts`; `v5/server/unitart/sprites.ts`; sprite-columns.md |
 | Sounds | E-0758 `pose-sounds.md`, `pose-sounds-alone.md` |
@@ -441,7 +445,7 @@ The refusals fall on 9 to 12 and 15 December. They were free. But if Medium stil
 
 ### To measure
 
-1. Every text with v6's recipes on Luna; the Prestige tier's lines.
+1. Every text with v6's recipes on Luna; the Prestige tier's lines; an epilogue (about 350 words out, by far the longest text: some $0.001 to 0.002, half a credit at most, *est.*).
 2. The three rows of a sheet read by Luna: the questions were only ever tried on Haiku (unit-redraw.md section 5; E-0759).
 3. The sounds on Luna: the ten people of E-0758 `ten.py` (sound.md).
 4. How often each quality refuses, twenty looks each.
@@ -500,7 +504,7 @@ The AI server is built by a session of its own from step 3 on (v6-build.md secti
 | 3 | B2; Units' kinds registered with their stand-ins; server begins (B1) |
 | 4 | Thrall's words |
 | 5 | C for recruits, attacks and quests; joins the game |
-| 6 | C for events, comments, epithets, Prestige; **the designer plays with it** |
+| 6 | C for events, comments, epithets, Prestige, epilogues; **the designer plays with it** |
 | 7 | D, E, F; then G |
 
 **Testing without spending**
