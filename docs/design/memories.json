@@ -586,7 +586,7 @@
    "id": "level-high",
    "when": "a skill reaches 20, 21, 22 and so on",
    "role": "person",
-   "rarity": "Epic",
+   "rarity": "Rare",
    "line": "Reached level {level} in {skill}",
    "second": "",
    "picture": "the skill’s icon"
@@ -634,7 +634,17 @@
   {
    "group": "Growth and fame",
    "id": "years",
-   "when": "10, 20, 30 … years with us",
+   "when": "10, 30, 40 … years with us",
+   "role": "person",
+   "rarity": "Rare",
+   "line": "{years} years with us",
+   "second": "",
+   "picture": "own portrait"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "years-20",
+   "when": "20 years with us",
    "role": "person",
    "rarity": "Epic",
    "line": "{years} years with us",

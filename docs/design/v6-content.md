@@ -97,7 +97,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Epithets → `epithets/epithets.json` | Epithets | 87, with the 21 Masters 107 | only the tables of [epithets.md](epithets.md) | md | deed and "also true" to words and `about`; **conditions written by hand** | **missing** as data |
 | Goals → `records/goals.json` | Records | 56 with 184 steps, 15 families | E-0696 `paths.py` (`PATHS`, `FAM`); buttons E-0701 `mock/play/go.js` (`GO`) | py, js | "q2 b2" → keys; **conditions written by hand** | partly |
 | Decorations → `fort/decorations.json` | Fort | 161, and 2 to be drawn (B61) | `assets:decorations/decorations.json` | json | gift by key; marks in the new form: `assets:v6/decorations/effects.json` | ready |
-| Memories, awards, comments' ranks → `records/*.json` | Records | 68 lines, 52 tie phrases; 8; one list | [memories.json](memories.json), `events.md`, `v5:week/notes.ts` | json, ts, md | | ready |
+| Memories, awards, comments' ranks → `records/*.json` | Records | 69 lines, 52 tie phrases; 8; one list | [memories.json](memories.json), `events.md`, `v5:week/notes.ts` | json, ts, md | | ready |
 | What a captive loses on becoming one of us → `captives/recovery.json` | Captives | 21 levels × 9 people; and what a trait adds | the tables of [Captives.md](v6-modules/Captives.md) part 10 (4088 to 4099) | md | | ready |
 | The retired: homes, jobs, lives → `retirement/homes.json`, `retirement/jobs.json`, `retirement/lives.jsonl` | Retirement | 43 homes with their zones; 262 jobs; 39,690 lives (315 pairs of archetype and gender × 21 skills × 2 levels × 3: job, home, pose) | E-0778 `homes.txt`, `jobs.txt`, `lives/`, and the pose in `concepts/` | txt, json | a life's job, home and pose must be in the lists; every zone has a home for every job it can bring | partly: the lives and letters are being written (B60) |
 | Paper's fillers → `records/fillers.json` | Records | **709**: 404 adverts, 200 news, 105 large | `assets:newspaper/newspaper.json` | json | | ready |
@@ -138,7 +138,7 @@ All go to `text/en/`. "Files" = how many the kind is split into.
 | Events' stories | Events | about 33,500 | in the events' rows, `cards` | a file for each 500 events | partly |
 | **Letters of the retired** | Retirement | 158,760: greetings (each life's own, and common ones), *what I do now*, memories, each life's own farewell (4246) | E-0778 `texts/` and `ends/`; written archetype by archetype | 165 | being written (B60) |
 | Titles of retiring and of coming back; comments on both | Retirement; the comments are lines, Units | five for each of the 262 jobs, each way; 6,414 | E-0778 `titles.txt`, `titles-back.txt`; E-0684 group `retire` | 1; with the lines | titles accepted, comments written |
-| Memories' lines | Records | 68, 52 tie phrases | [memories.json](memories.json) | 1 | ready |
+| Memories' lines | Records | 69, 52 tie phrases | [memories.json](memories.json) | 1 | ready |
 | **What a popup says** ([popups.md](popups.md)) | each its owner | a sentence each: 29 abilities, 14 mods of an attack, 6 kinds of damage, 16 mods of an enemy, 40 moods, 5 injuries, 16 items, 22 battle items, 10 needs, 9 factions, 7 conditions, 345 toggles; an epithet's deed is there | E-0774 `mock/data.py` has the samples and the tone; what each does stands in the row | with the rows | **missing:** written with the task that builds the popup, from the row, as few words as possible (4121) |
 | Every short word of the screens | the game | | not written: they come with each screen | one a screen | missing |
 

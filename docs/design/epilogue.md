@@ -47,6 +47,7 @@
 
 - **44 kinds of memory, not 68** (E-0778 `letters.py`, `MEM`): only Uncommon and rarer, as on the page under the letter; not one's own leaving; not one's own coming back, since the second letter is the first one (4209); events and free text stand on that page only (the designer, 4252), since nothing true can be written ahead about a title. With the AI on they may be told.
 - **3 to 5 memories, Epic and rarer** (the designer, 4251). More than five: the five rarest, by chance among equals. Fewer than three: their next rarest, Rare and then Uncommon, up to three *(Claude's reading)*. *Test:* a merc with one Legendary, one Epic and four Rare tells the two and one of the Rare.
+- **`years-20` takes the texts of `years`** (4255): the same fact, only rarer.
 - **At most one memory of a kind in a letter;** the rarest stands first, the oldest first among equals (4251); each is a whole short paragraph that can stand beside any other.
 - **All versions are written together** (the designer, 4179): a writer who sees them side by side makes them differ. *Claude's:* one writer writes a whole archetype, his and hers: all jobs, all memories, then every greeting and farewell from the finished lives. The three versions of *What I do now* are three different jobs.
 - **"Joined the company" gets 10 versions,** like the greeting: it is Legendary, so it stands in every letter.
