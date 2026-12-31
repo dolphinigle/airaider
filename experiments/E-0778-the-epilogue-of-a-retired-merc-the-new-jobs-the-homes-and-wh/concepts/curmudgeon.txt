@@ -1,0 +1,252 @@
+m | Melee | low | 1 | weaponsmith @ Workshop | An old fighter who makes plain, solid swords the way they used to be made. | idle
+m | Melee | low | 2 | gatekeeper @ Castle | A cross old man who grumbles at everybody who comes through the gate. | angry
+m | Melee | low | 3 | retiree @ Village | An old soldier who enjoys having nothing to do but complain. | rest
+m | Melee | high | 1 | weaponsmith @ Workshop | A famous old swordsman whose swords are the best because he knows fighting. | talk
+m | Melee | high | 2 | sword teacher @ Fighting school | A great old swordsman whose students learn a lot if they survive the lectures. | attack
+m | Melee | high | 3 | retiree @ Village | A famous old swordsman who still practises daily because he hates getting weaker. | attack
+m | Ranged | low | 1 | bowyer @ Workshop | An old archer who takes his time making bows and hates being hurried. | idle
+m | Ranged | low | 2 | retiree @ Village | An old archer who misses the company but would never say so. | idle
+m | Ranged | low | 3 | gatekeeper @ Castle | An old man with good eyes who likes watching the road from the gate. | idle
+m | Ranged | high | 1 | bowyer @ Workshop | A master bowyer who thinks most archers today do not deserve a good bow. | angry
+m | Ranged | high | 2 | archery teacher @ Fighting school | A famous archer who complains about his students and is secretly proud of them. | talk
+m | Ranged | high | 3 | retiree @ Village | A famous old archer who still shoots for pleasure and rarely misses. | attack
+m | Magic | low | 1 | village wizard @ Village | An old wizard who helps the whole village and grumbles about it every time. | work
+m | Magic | low | 2 | wizard @ Wizard’s tower | An old wizard who likes his quiet tower but not its many stairs. | rest
+m | Magic | low | 3 | retiree @ Town house | A retired wizard who finds the town too loud and complains to his neighbours. | angry
+m | Magic | high | 1 | wizard @ Wizard’s tower | A great old wizard who trusts the old spells and distrusts the new ones. | work
+m | Magic | high | 2 | magic teacher @ Wizard’s tower | A famous wizard whose long lessons wander but always end in something useful. | talk
+m | Magic | high | 3 | retiree @ Village | A great wizard who has given up magic and enjoys a simple village life. | leisure
+m | Spirit | low | 1 | ghost keeper @ Graveyard | An old man who gets on well with ghosts because they remember the old days. | talk
+m | Spirit | low | 2 | bell ringer @ Temple | An old man who is proud that his bells are never late. | idle
+m | Spirit | low | 3 | retiree @ Village | An old man who has become calmer in retirement, though he still complains. | rest
+m | Spirit | high | 1 | hermit @ Mountain hut | A wise old hermit who says he wants no visitors but likes having them. | talk
+m | Spirit | high | 2 | ghost keeper @ Graveyard | A famous ghost keeper who scolds restless ghosts until they settle down. | angry
+m | Spirit | high | 3 | retiree @ Village | A wise old man who thinks about death now and is not afraid. | idle
+m | Leadership | low | 1 | village elder @ Village | An old man who gives long speeches, and the village has learned to wait. | talk
+m | Leadership | low | 2 | drill sergeant @ Castle | An old sergeant who thinks today’s recruits are soft and trains them well anyway. | angry
+m | Leadership | low | 3 | mine foreman @ Mining town | A strict old foreman who nags his miners because he wants them safe. | work
+m | Leadership | high | 1 | village elder @ Village | A respected elder whose advice is so good that people travel to hear it. | talk
+m | Leadership | high | 2 | guild master @ Town hall | A powerful old guild master who makes sure the work is done properly. | work
+m | Leadership | high | 3 | architect @ Town house | A famous old architect who builds thick walls like the ones he remembers. | work
+m | Negotiation | low | 1 | landlord @ Town house | A grumpy landlord who complains about his tenants but keeps the rent low. | angry
+m | Negotiation | low | 2 | retiree @ Village | An old man who enjoys arguing about prices, even when he buys nothing. | talk
+m | Negotiation | low | 3 | shopkeeper @ Shop | An old shopkeeper who keeps his customers talking much longer than they planned. | talk
+m | Negotiation | high | 1 | antique dealer @ Shop | A leading antique dealer who loves old things and hates to sell them. | idle
+m | Negotiation | high | 2 | guild master @ Town hall | A famous old negotiator who wins because he can talk longer than anybody. | work
+m | Negotiation | high | 3 | retiree @ Village | A great negotiator who now settles quarrels between neighbours and pretends to mind. | talk
+m | Intimidation | low | 1 | toll collector @ Post station | A cross old man whom travellers pay quickly to avoid a lecture. | angry
+m | Intimidation | low | 2 | gatekeeper @ Castle | A stern old gatekeeper who makes sure that visitors have good manners. | idle
+m | Intimidation | low | 3 | drill sergeant @ Castle | An old sergeant who shouts all day and is tired by evening. | rest
+m | Intimidation | high | 1 | retiree @ Town house | A feared old man who is a little lonely because people avoid him. | walk
+m | Intimidation | high | 2 | judge @ Town hall | A feared old judge who is harsh in his words but fair in his judgements. | talk
+m | Intimidation | high | 3 | drill sergeant @ Castle | The most feared sergeant in the kingdom, who cares deeply about his soldiers. | angry
+m | Roguery | low | 1 | relic dealer @ Shop | An old rogue who sells relics and tells a long story with each one. | talk
+m | Roguery | low | 2 | retiree @ Village | An old rogue who finds honest village life dull but restful. | rest
+m | Roguery | low | 3 | locksmith @ Shop | An old lock picker who now makes locks and complains about cheap ones. | work
+m | Roguery | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who loves old ruins more than the gold in them. | walk
+m | Roguery | high | 2 | retiree @ Village | A master thief who has retired and thinks that modern thieves have no manners. | talk
+m | Roguery | high | 3 | forger @ Art studio | A master forger who copies old paintings because he dislikes the new ones. | idle
+m | Lore | low | 1 | librarian @ Library | A fussy old librarian who wants quiet but talks the most himself. | talk
+m | Lore | low | 2 | storyteller @ Tavern | An old storyteller who takes very long to finish, but the endings are good. | talk
+m | Lore | low | 3 | retiree @ Village | An old man who finally has time to read and dislikes being interrupted. | leisure
+m | Lore | high | 1 | historian @ Library | A famous historian who writes about the past because he prefers it. | work
+m | Lore | high | 2 | antique dealer @ Shop | A great expert who can explain any old object, whether people ask or not. | talk
+m | Lore | high | 3 | retiree @ Village | A great scholar who fears that the old knowledge will be forgotten. | work
+m | Doctor | low | 1 | retiree @ Village | A retired healer who still gives everybody advice about their health. | talk
+m | Doctor | low | 2 | village healer @ Village | A grumpy healer who scolds his patients and then looks after them well. | work
+m | Doctor | low | 3 | apothecary @ Shop | An old apothecary who believes in the old remedies, and they mostly work. | work
+m | Doctor | high | 1 | village healer @ Village | A famous healer who grumbles about coming out at night but always comes. | walk
+m | Doctor | high | 2 | apothecary @ Shop | A renowned apothecary who gets angry when people do not take their medicine. | angry
+m | Doctor | high | 3 | retiree @ Village | A great doctor who is getting old and is a terrible patient himself. | rest
+m | Alchemy | low | 1 | brewer @ Tavern | An old brewer who makes strong, simple beer the way he remembers it. | work
+m | Alchemy | low | 2 | candle maker @ Workshop | An old man who makes good candles and likes the slow, quiet work. | work
+m | Alchemy | low | 3 | retiree @ Village | An old alchemist who is glad to be away from smoke and bad smells. | walk
+m | Alchemy | high | 1 | brewer @ Tavern | A celebrated brewer who is never quite satisfied with his own beer. | angry
+m | Alchemy | high | 2 | retiree @ Village | A famous alchemist who cannot stop and still mixes things at home. | work
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A famous winemaker who is patient with his wine and with nothing else. | idle
+m | Athletics | low | 1 | retiree @ Village | An old man who walks every day and says that young people sit too much. | walk
+m | Athletics | low | 2 | miller @ Farm | An old miller who still carries his own sacks and refuses any help. | walk
+m | Athletics | low | 3 | bell ringer @ Temple | A strong old man who rings the bells and complains about the climb. | rest
+m | Athletics | high | 1 | wrestling coach @ Fighting school | A famous old wrestler who still shows his students how it is done. | work
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A famous guide who walks faster than his guests and talks the whole way. | walk
+m | Athletics | high | 3 | retiree @ Village | A great athlete who finds it hard to accept that his body is old. | rest
+m | Survival | low | 1 | lighthouse keeper @ Harbour | An old man who keeps the light burning and worries about the ships. | idle
+m | Survival | low | 2 | hermit @ Mountain hut | An old man who left people behind and now complains about the weather. | angry
+m | Survival | low | 3 | retiree @ Village | An old man who is glad of a warm bed after years of camping. | rest
+m | Survival | high | 1 | retiree @ Village | A famous survivor who always expects a hard winter and prepares everybody for it. | work
+m | Survival | high | 2 | mountain guide @ Mountain hut | A master guide who nags people about safety and has never lost anyone. | talk
+m | Survival | high | 3 | ship’s captain @ Ship | A famous old captain who knows the sea and grumbles about his crew. | angry
+m | Nature | low | 1 | farmer @ Farm | An old farmer who works his fields the old way and does fine. | work
+m | Nature | low | 2 | retiree @ Village | An old man who grows his own vegetables because the market ones taste of nothing. | leisure
+m | Nature | low | 3 | fruit grower @ Farm | An old man who grumbles at everyone but is gentle with his trees. | work
+m | Nature | high | 1 | winemaker @ Terraced hill | A great winemaker who is hard to please, and his wine is better for it. | work
+m | Nature | high | 2 | forest sage @ Sacred grove | A wise old man who feels at home among trees that are older than him. | idle
+m | Nature | high | 3 | retiree @ Village | A famous plant expert who criticises every garden and then helps to fix it. | talk
+m | Animal Handling | low | 1 | retiree @ Village | An old man who grumbles at his dog and loves it dearly. | walk
+m | Animal Handling | low | 2 | farrier @ Post station | An old farrier who is patient with horses and impatient with their owners. | work
+m | Animal Handling | low | 3 | beekeeper @ Garden cottage | An old beekeeper who admires his bees because they work hard. | work
+m | Animal Handling | high | 1 | stable master @ Post station | A famous stable master who demands that every horse is treated properly. | angry
+m | Animal Handling | high | 2 | retiree @ Village | A great animal trainer who misses his animals more than he expected. | idle
+m | Animal Handling | high | 3 | riding teacher @ Ranch | A famous riding teacher who never praises his riders but makes them excellent. | talk
+m | Cooking | low | 1 | retiree @ Village | A retired cook who thinks that nobody else can make a decent soup. | leisure
+m | Cooking | low | 2 | cheese maker @ Farm | An old man who makes honest farm cheese and enjoys the slow life. | work
+m | Cooking | low | 3 | baker @ Bakery | An old baker who makes bread as good as it used to be. | work
+m | Cooking | high | 1 | brewer @ Tavern | A master brewer who likes to sit in the tavern and talk about beer. | rest
+m | Cooking | high | 2 | baker @ Bakery | A famous baker who gets up very early and complains about it every day. | work
+m | Cooking | high | 3 | retiree @ Village | A great cook who feeds his neighbours and says it is only leftovers. | work
+m | Mining | low | 1 | stonemason @ Workshop | An old stonemason who builds walls that will stand longer than he will. | work
+m | Mining | low | 2 | archaeologist @ Library | An old miner who digs up the past and finds it better made. | talk
+m | Mining | low | 3 | retiree @ Village | An old miner who enjoys the sun after so many years underground. | rest
+m | Mining | high | 1 | stonemason @ Workshop | A master stonemason who cannot pass a bad wall without getting angry. | angry
+m | Mining | high | 2 | archaeologist @ Library | A leading archaeologist who loves arguing with younger scholars. | talk
+m | Mining | high | 3 | retiree @ Village | A famous miner whose knees hurt but who is proud of his work. | rest
+m | Smithing | low | 1 | blacksmith @ Village | An old village smith who makes simple tools that last a lifetime. | work
+m | Smithing | low | 2 | tinker @ Market | An old tinker who thinks that people throw things away too soon. | work
+m | Smithing | low | 3 | retiree @ Village | A retired smith who repairs things for his neighbours and grumbles about the quality. | work
+m | Smithing | high | 1 | blacksmith @ Village | A master smith who is strict with his apprentices because he wants them good. | angry
+m | Smithing | high | 2 | royal swordsmith @ Castle | A royal swordsmith who is not impressed by the castle or its nobles. | work
+m | Smithing | high | 3 | retiree @ Village | A famous smith who has put down his hammer and does not miss the heat. | leisure
+m | Crafting | low | 1 | carpenter @ Village | An old carpenter who does everything slowly and does it right. | work
+m | Crafting | low | 2 | stonemason @ Workshop | An old stonemason who finds the stones heavier every year but will not stop. | rest
+m | Crafting | low | 3 | retiree @ Village | An old craftsman who is always repairing his house and is happy that way. | work
+m | Crafting | high | 1 | carpenter @ Workshop | A master carpenter who wants to pass on the old ways before he dies. | talk
+m | Crafting | high | 2 | clockmaker @ Workshop | A famous clockmaker who likes clocks because they are more reliable than people. | work
+m | Crafting | high | 3 | bowyer @ Workshop | A master bowyer who makes every bow himself because he trusts nobody else. | work
+m | Tailoring | low | 1 | shoemaker @ Village | An old shoemaker who tells people off for not looking after their shoes. | angry
+m | Tailoring | low | 2 | net mender @ Fishing village | An old man who mends nets and chats with the fishermen all day. | talk
+m | Tailoring | low | 3 | retiree @ Village | An old man who wears the same old coat and mends it himself. | work
+m | Tailoring | high | 1 | hat maker @ Shop | A famous hat maker who believes that everybody should wear a hat again. | talk
+m | Tailoring | high | 2 | tailor @ Workshop | A master tailor who hates the new fashions and makes clothes that last. | work
+m | Tailoring | high | 3 | retiree @ Village | A famous tailor who is glad that he never has to please customers again. | rest
+m | Artistry | low | 1 | storyteller @ Tavern | An old man who tells stories about his old company and slightly improves them. | talk
+m | Artistry | low | 2 | puppeteer @ Market | A cross old puppeteer who is only cheerful when he performs. | celebrate
+m | Artistry | low | 3 | retiree @ Village | An old man who paints the village as it looked long ago. | work
+m | Artistry | high | 1 | instrument maker @ Workshop | A master instrument maker who loves music but not the modern kind. | idle
+m | Artistry | high | 2 | retiree @ Village | A famous artist who is annoyed by admirers but would miss them. | angry
+m | Artistry | high | 3 | novelist @ Town house | A famous novelist whose books are very long and about better times. | rest
+w | Melee | low | 1 | weaponsmith @ Workshop | An old fighter who sells good weapons and tells people to be careful. | talk
+w | Melee | low | 2 | sword teacher @ Fighting school | A cross old teacher who makes her students practise the basics again and again. | work
+w | Melee | low | 3 | retiree @ Village | An old fighter whose old wounds hurt but who likes the peace. | rest
+w | Melee | high | 1 | drill sergeant @ Castle | A famous old fighter who can still beat her recruits and enjoys it. | attack
+w | Melee | high | 2 | retiree @ Town house | A great fighter who finds a quiet house harder than she expected. | walk
+w | Melee | high | 3 | arena trainer @ Arena | A famous trainer who scolds her fighters and is delighted when they win. | celebrate
+w | Ranged | low | 1 | retiree @ Town house | An old archer who watches the street from her window and disapproves. | idle
+w | Ranged | low | 2 | bowyer @ Workshop | An old archer who likes working with wood and being left in peace. | idle
+w | Ranged | low | 3 | night watchman @ Town house | An old woman who sleeps badly anyway, so watching at night suits her. | walk
+w | Ranged | high | 1 | bowyer @ Workshop | A master bowyer who gives every buyer a long lesson about caring for the bow. | talk
+w | Ranged | high | 2 | archery teacher @ Fighting school | A famous archer who has no patience for excuses but plenty for hard workers. | attack
+w | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A great hunter who likes the forest and finds the royal guests too noisy. | angry
+w | Magic | low | 1 | witch @ Swamp hut | A grumpy witch who scares visitors at first and then helps them. | work
+w | Magic | low | 2 | furnace mage @ Workshop | An old mage who keeps the furnace hot and enjoys the warmth herself. | work
+w | Magic | low | 3 | retiree @ Village | An old mage who uses a little magic to make housework easier. | work
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who likes the swamp because hardly anybody bothers her there. | rest
+w | Magic | high | 2 | magic teacher @ Wizard’s tower | A great mage who thinks her students are lazy and stays late to help them. | angry
+w | Magic | high | 3 | retiree @ Fishing village | A great mage who enjoys the sea air and complains about the gulls. | leisure
+w | Spirit | low | 1 | druid @ Sacred grove | An old druid who looks after the grove and scolds people who leave a mess. | angry
+w | Spirit | low | 2 | gravekeeper @ Graveyard | An old woman who keeps the graves tidy because the dead deserve respect. | idle
+w | Spirit | low | 3 | retiree @ Town house | An old woman who prays for her old friends and tells nobody. | idle
+w | Spirit | high | 1 | druid @ Sacred grove | A great druid who keeps the old customs alive and accepts no shortcuts. | work
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A famous ghost keeper who listens to the dead for hours and argues with them. | talk
+w | Spirit | high | 3 | tea master @ Terraced hill | A renowned tea master who is only calm while she is making tea. | leisure
+w | Leadership | low | 1 | village elder @ Village | An elder who knows everybody’s business and tells them what to do. | work
+w | Leadership | low | 2 | farm overseer @ Farm | A strict overseer who works as hard as her farmhands and expects the same. | work
+w | Leadership | low | 3 | harbour master @ Harbour | An old harbour master who cannot stand ships that come in late. | angry
+w | Leadership | high | 1 | village elder @ Village | A famous elder who grumbles about her duties but would never give them up. | walk
+w | Leadership | high | 2 | judge @ Town hall | A respected judge who has seen everything and is hard to fool. | work
+w | Leadership | high | 3 | retiree @ Town house | A great leader who finds it hard to let younger people decide. | angry
+w | Negotiation | low | 1 | shopkeeper @ Shop | An old shopkeeper who tells customers honestly what is not worth buying. | talk
+w | Negotiation | low | 2 | retiree @ Town house | An old woman who loves a long chat with her neighbours over the fence. | talk
+w | Negotiation | low | 3 | toll collector @ Post station | An old toll collector who is bored and likes having travellers to talk to. | idle
+w | Negotiation | high | 1 | antique dealer @ Shop | A famous antique dealer who will only sell to people who will take care. | work
+w | Negotiation | high | 2 | matchmaker @ Town house | A famous matchmaker who sounds cynical about love but believes in it. | talk
+w | Negotiation | high | 3 | retiree @ Town house | A great negotiator who is tired of talking business and wants to rest. | rest
+w | Intimidation | low | 1 | gatekeeper @ Castle | An old gatekeeper who frightens strangers and is kind to the regular visitors. | angry
+w | Intimidation | low | 2 | drill sergeant @ Fighting school | A tough old sergeant whose students fear her first and thank her later. | work
+w | Intimidation | low | 3 | retiree @ Town house | A cross old woman who keeps her whole street in order. | angry
+w | Intimidation | high | 1 | retiree @ Village | A feared old woman who is surprised that the village likes her. | walk
+w | Intimidation | high | 2 | mine foreman @ Mining town | A feared forewoman who makes the mine owners treat her miners well. | angry
+w | Intimidation | high | 3 | ship’s captain @ Ship | A famous captain whom the whole crew obeys, even when she is only grumbling. | talk
+w | Roguery | low | 1 | relic dealer @ Shop | An old rogue who can spot a fake relic and is offended by it. | angry
+w | Roguery | low | 2 | pawnbroker @ Shop | A grumpy pawnbroker who gives poor people more money than she should. | idle
+w | Roguery | low | 3 | retiree @ Village | An old rogue who trusts nobody and locks her door very carefully. | idle
+w | Roguery | high | 1 | retiree @ Village | A famous thief who is proud of her past and likes to talk about it. | talk
+w | Roguery | high | 2 | detective @ Town house | A great detective whom people underestimate because she seems only a grumbling old woman. | walk
+w | Roguery | high | 3 | smuggler @ Harbour | A master smuggler who feels too old for the work but still loves it. | walk
+w | Lore | low | 1 | bookseller @ Shop | An old bookseller who tells people which books they ought to read. | talk
+w | Lore | low | 2 | storyteller @ Tavern | An old storyteller who loses her thread often, and the guests enjoy it anyway. | talk
+w | Lore | low | 3 | relic dealer @ Shop | An old woman who likes the quiet of a shop full of old things. | rest
+w | Lore | high | 1 | historian @ Library | A leading historian who has to admit that the past was not always better. | work
+w | Lore | high | 2 | antique dealer @ Shop | A great expert who gets cross when people treat old things carelessly. | angry
+w | Lore | high | 3 | retiree @ Village | A great scholar who helps anyone who asks and patiently listens to nobody. | talk
+w | Doctor | low | 1 | herbalist @ Swamp hut | An old herbalist who finds good plants in the swamp and hates the damp. | walk
+w | Doctor | low | 2 | village healer @ Village | An old healer who worries about her patients and hides it by scolding. | angry
+w | Doctor | low | 3 | retiree @ Town house | A retired healer who is glad to sleep through the night at last. | rest
+w | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who trusts her own garden more than any new medicine. | work
+w | Doctor | high | 2 | village healer @ Village | A great healer who could work in a palace but prefers ordinary people. | work
+w | Doctor | high | 3 | animal doctor @ Farm | A famous animal doctor who prefers animals because they do not talk back. | work
+w | Alchemy | low | 1 | herbalist @ Garden cottage | An old woman who makes bitter herbal drinks that really do help. | work
+w | Alchemy | low | 2 | witch @ Swamp hut | An old witch who sells simple potions and a lot of free advice. | talk
+w | Alchemy | low | 3 | retiree @ Village | An old potion maker who enjoys pottering about and answering to nobody. | leisure
+w | Alchemy | high | 1 | witch @ Swamp hut | A famous witch who brews slowly and gets angry when customers rush her. | angry
+w | Alchemy | high | 2 | retiree @ Town house | A great alchemist who finds the new methods careless and says so loudly. | talk
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A renowned herbalist who looks for somebody good enough to learn her recipes. | work
+w | Athletics | low | 1 | retiree @ Village | A tough old woman who gets offended when somebody offers to carry her bags. | angry
+w | Athletics | low | 2 | ferryman @ Village | An old ferrywoman who has all her passengers’ attention until they reach the shore. | talk
+w | Athletics | low | 3 | miller @ Farm | An old miller who likes hard work and good flour. | idle
+w | Athletics | high | 1 | wrestling coach @ Fighting school | A famous coach who believes in hard training and has no time for tricks. | work
+w | Athletics | high | 2 | masseur @ Hot spring | A famous masseuse with strong hands who lectures her guests about their backs. | talk
+w | Athletics | high | 3 | retiree @ Town house | A great athlete who is still fit and very proud of it. | celebrate
+w | Survival | low | 1 | fisher @ Fishing village | An old woman who loves fishing and says there used to be more fish. | leisure
+w | Survival | low | 2 | hermit @ Cabin in the woods | An old woman who likes living alone but talks to herself a lot. | talk
+w | Survival | low | 3 | retiree @ Village | An old woman who lives simply and thinks her neighbours are spoiled. | walk
+w | Survival | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who is too stubborn to stop at her age. | walk
+w | Survival | high | 2 | hermit @ Cabin in the woods | A master of the wild who needs nobody but misses her friends sometimes. | idle
+w | Survival | high | 3 | griffin keeper @ Beast yard | A famous griffin keeper who gets on with griffins because they are as cross as she is. | idle
+w | Nature | low | 1 | retiree @ Town house | An old country woman who misses her garden and dislikes living in town. | idle
+w | Nature | low | 2 | herbalist @ Garden cottage | An old woman who grows useful herbs and sees no point in flowers. | work
+w | Nature | low | 3 | rice farmer @ Farm | An old rice farmer who finds the work hard on her back but satisfying. | work
+w | Nature | high | 1 | gardener @ Garden cottage | A famous gardener who guards her flowers and shouts at people who touch them. | angry
+w | Nature | high | 2 | forest sage @ Sacred grove | A wise old woman whose advice is worth the long walk and the long talk. | talk
+w | Nature | high | 3 | retiree @ Town house | A great plant expert who fills her house with plants and is content. | leisure
+w | Animal Handling | low | 1 | retiree @ Town house | An old woman who says she dislikes cats but feeds them all. | leisure
+w | Animal Handling | low | 2 | goose keeper @ Village | A cross old woman who looks after geese that are just as cross. | work
+w | Animal Handling | low | 3 | pigeon keeper @ Town house | An old woman who loves her pigeons and ignores the neighbours’ complaints. | work
+w | Animal Handling | high | 1 | horse breeder @ Ranch | A famous breeder who says that horses used to be stronger and breeds strong ones. | work
+w | Animal Handling | high | 2 | animal doctor @ Farm | A great animal doctor who is gentle with animals and blunt with farmers. | angry
+w | Animal Handling | high | 3 | retiree @ Town house | A famous animal trainer who has only one old dog now and is happy. | rest
+w | Cooking | low | 1 | retiree @ Town house | An old cook who eats out sometimes and always finds something wrong. | angry
+w | Cooking | low | 2 | baker @ Bakery | An old baker who sells plain bread and thinks fancy bread is nonsense. | work
+w | Cooking | low | 3 | innkeeper @ Tavern | A grumpy innkeeper who makes sure that nobody leaves her inn hungry. | work
+w | Cooking | high | 1 | baker @ Bakery | A famous baker who trains young bakers and is slowly starting to trust them. | talk
+w | Cooking | high | 2 | cheese maker @ Farm | A master cheese maker who believes that good cheese simply needs time. | idle
+w | Cooking | high | 3 | retiree @ Village | A great cook who keeps correcting how other people cook, and she is right. | talk
+w | Mining | low | 1 | builder @ Village | An old builder who thinks new houses are badly built and builds better ones. | work
+w | Mining | low | 2 | retiree @ Town house | An old miner who is happy to have a comfortable chair and clean hands. | rest
+w | Mining | low | 3 | archaeologist @ Old ruins | An old woman who likes digging in ruins and seeing how people once lived. | work
+w | Mining | high | 1 | archaeologist @ Old ruins | A famous archaeologist who shouts at helpers who dig too fast. | angry
+w | Mining | high | 2 | stonemason @ Workshop | A master stonemason who is proud that her work will outlast everybody. | work
+w | Mining | high | 3 | mine foreman @ Mining town | A famous forewoman whose old stories teach the miners how to stay alive. | talk
+w | Smithing | low | 1 | kettle maker @ Workshop | An old kettle maker whose kettles are ugly but never leak. | work
+w | Smithing | low | 2 | nail and horseshoe maker @ Village | An old woman who makes nails all day and is content with simple work. | work
+w | Smithing | low | 3 | retiree @ Town house | An old smith who misses her forge and gets restless at home. | walk
+w | Smithing | high | 1 | bell founder @ Workshop | A great bell founder who is moved by the sound but hides it. | idle
+w | Smithing | high | 2 | blacksmith @ Village | A master smith who could be rich but likes her village and her forge. | work
+w | Smithing | high | 3 | retiree @ Village | A famous smith who visits the new smith often to give unwanted advice. | talk
+w | Crafting | low | 1 | kettle maker @ Workshop | An old kettle maker who would rather repair a kettle than sell a new one. | work
+w | Crafting | low | 2 | potter @ Village | An old potter who finds that working with clay makes her less cross. | work
+w | Crafting | low | 3 | retiree @ Town house | An old craftswoman whose hands are stiff now, and that annoys her. | rest
+w | Crafting | high | 1 | carpenter @ Workshop | A master carpenter who makes her apprentices do it again until it is right. | angry
+w | Crafting | high | 2 | toymaker @ Shop | A grumpy old woman who makes wonderful toys and loves seeing people enjoy them. | work
+w | Crafting | high | 3 | instrument maker @ Workshop | A master instrument maker who is very picky about wood and about musicians. | work
+w | Tailoring | low | 1 | weaver @ Village | An old weaver who makes thick, warm cloth and likes the steady work. | work
+w | Tailoring | low | 2 | clothes mender @ Village | An old woman who mends clothes and tells people to be more careful. | talk
+w | Tailoring | low | 3 | retiree @ Town house | An old woman who knits warm things for people and denies that she likes them. | work
+w | Tailoring | high | 1 | weaver @ Village | A famous weaver who still uses the old patterns that others have forgotten. | work
+w | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who tells rich customers the truth about how they look. | talk
+w | Tailoring | high | 3 | retiree @ Town house | A great seamstress who looks at everybody’s clothes and shakes her head. | walk
+w | Artistry | low | 1 | storyteller @ Tavern | An old storyteller who gets angry when the guests talk during her stories. | angry
+w | Artistry | low | 2 | goldsmith @ Workshop | An old goldsmith who makes simple rings and likes working for couples. | idle
+w | Artistry | low | 3 | retiree @ Town house | An old woman who sings the old songs at home and enjoys herself. | leisure
+w | Artistry | high | 1 | tapestry weaver @ Workshop | A great tapestry weaver who shows the old days so that people remember them. | idle
+w | Artistry | high | 2 | retiree @ Town house | A famous artist who is retired but still has strong opinions about art. | angry
+w | Artistry | high | 3 | cake maker @ Bakery | A famous cake maker whose cakes are much sweeter than she is. | idle

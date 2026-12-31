@@ -1,0 +1,252 @@
+m | Melee | low | 1 | sword teacher @ Fighting school | A smug man who enjoys teasing his students while he teaches them. | talk
+m | Melee | low | 2 | bouncer @ Tavern | A mocking man who keeps drunks out and has fun doing it. | talk
+m | Melee | low | 3 | pirate @ Ship | A cheeky man who likes the free life of a pirate. | idle
+m | Melee | high | 1 | arena champion @ Arena | A smug man who loves winning in front of a big crowd. | celebrate
+m | Melee | high | 2 | masked avenger @ Town house | A mocking man who enjoys making fools of bad people. | attack
+m | Melee | high | 3 | sword teacher @ Fighting school | A famous swordsman who is secretly proud of the students he mocks. | attack
+m | Ranged | low | 1 | trick archer @ Circus | A cheeky man who likes showing off his shooting to a crowd. | work
+m | Ranged | low | 2 | gatekeeper @ Castle | A smug man who likes making visitors say please at the gate. | talk
+m | Ranged | low | 3 | trapper @ Cabin in the woods | A teasing man who finds the woods too quiet without people. | idle
+m | Ranged | high | 1 | shooting champion @ Arena | A smug man who loves counting his hits and beating everybody. | celebrate
+m | Ranged | high | 2 | trick archer @ Circus | A famous archer who loves being stared at by everybody. | attack
+m | Ranged | high | 3 | archery teacher @ Fighting school | A mocking teacher who is happy when his students get better. | talk
+m | Magic | low | 1 | hypnotist @ Circus | A teasing man who enjoys making people from the crowd look silly. | work
+m | Magic | low | 2 | stage magician @ Circus | A smug man who likes fooling people with simple tricks. | work
+m | Magic | low | 3 | fortune teller @ Market | A cheeky man who likes telling people about their love lives. | talk
+m | Magic | high | 1 | hypnotist @ Circus | A famous hypnotist who likes how easy people are for him. | work
+m | Magic | high | 2 | stage magician @ Theatre | A great magician who enjoys that nobody can guess his tricks. | celebrate
+m | Magic | high | 3 | court wizard @ Castle | A smug wizard who has fun teasing the stiff people at court. | talk
+m | Spirit | low | 1 | fortune teller @ Market | A sharp man who easily sees what people are embarrassed about. | talk
+m | Spirit | low | 2 | exorcist @ Graveyard | A cheeky man who mocks ghosts until they go away. | work
+m | Spirit | low | 3 | curse breaker @ Town house | A teasing man who helps people with their small, embarrassing curses. | work
+m | Spirit | high | 1 | curse breaker @ Town house | A smug man who finds even the worst curses easy to break. | work
+m | Spirit | high | 2 | exorcist @ Graveyard | A great exorcist who hides how much he cares about frightened people. | walk
+m | Spirit | high | 3 | cult leader @ Old ruins | A smug man who enjoys having followers who do whatever he says. | idle
+m | Leadership | low | 1 | ringmaster @ Circus | A cheeky man who likes joking with the crowd at every show. | talk
+m | Leadership | low | 2 | drill sergeant @ Fighting school | A mocking man who trains recruits by teasing them instead of shouting. | work
+m | Leadership | low | 3 | theatre owner @ Theatre | A sassy man who teases his actors but takes good care of them. | talk
+m | Leadership | high | 1 | arena trainer @ Arena | A smug trainer who is very proud when his fighters win. | celebrate
+m | Leadership | high | 2 | ringmaster @ Circus | A famous ringmaster who loves having everybody look at him. | work
+m | Leadership | high | 3 | lord @ Manor | A smug lord whose servants have learned to tease him back. | angry
+m | Negotiation | low | 1 | auctioneer @ Market | A cheeky man who teases people into bidding a little more. | work
+m | Negotiation | low | 2 | barkeep @ Tavern | A teasing man whose guests keep coming back for more of it. | talk
+m | Negotiation | low | 3 | market trader @ Market | A smug man who enjoys haggling and likes to win. | work
+m | Negotiation | high | 1 | auctioneer @ Market | A famous auctioneer who knows exactly how to press rich buyers. | work
+m | Negotiation | high | 2 | lawyer @ Town hall | A mocking lawyer who quickly finds the weak spot in any case. | talk
+m | Negotiation | high | 3 | matchmaker @ Town house | A teasing matchmaker who is good with love, except his own. | idle
+m | Intimidation | low | 1 | auctioneer @ Market | A smug man who mocks buyers when they stop bidding. | talk
+m | Intimidation | low | 2 | bouncer @ Tavern | A small-town bouncer who wins most quarrels with a grin. | idle
+m | Intimidation | low | 3 | arena announcer @ Arena | A sassy man who enjoys making fun of the fighters. | talk
+m | Intimidation | high | 1 | auctioneer @ Market | A feared auctioneer who makes rich people feel small and enjoys it. | work
+m | Intimidation | high | 2 | debt collector @ Tavern | A smiling man who embarrasses people until they pay. | talk
+m | Intimidation | high | 3 | pirate @ Ship | A famous pirate who enjoys mocking the captains he robs. | attack
+m | Roguery | low | 1 | card dealer @ Tavern | A smug man who likes watching players get nervous. | work
+m | Roguery | low | 2 | stage magician @ Theatre | A cheeky man who likes picking shy people to help him on stage. | talk
+m | Roguery | low | 3 | gambler @ Tavern | A smug man who likes winning, but is a bad loser. | angry
+m | Roguery | high | 1 | thief @ Town house | A master thief who enjoys being smarter than the guards. | walk
+m | Roguery | high | 2 | court jester @ Castle | A mocking man who is paid to make fun of important people. | talk
+m | Roguery | high | 3 | gambler @ Tavern | A great gambler who can read everybody’s face at the table. | work
+m | Lore | low | 1 | detective @ Town house | A smug man who likes knowing people’s little secrets. | idle
+m | Lore | low | 2 | language teacher @ Town house | A teasing man who laughs at mistakes but teaches patiently. | talk
+m | Lore | low | 3 | bookseller @ Shop | A cheeky man who teases customers about the love stories they buy. | talk
+m | Lore | high | 1 | detective @ Town house | A brilliant detective who loves telling people that he was right. | celebrate
+m | Lore | high | 2 | lawyer @ Town hall | A smug lawyer who knows the law better than anybody and shows it. | talk
+m | Lore | high | 3 | treasure hunter @ Old ruins | A clever man who loves getting to a treasure before everybody else. | celebrate
+m | Doctor | low | 1 | masseur @ Hot spring | A teasing man who is good at finding where it hurts. | work
+m | Doctor | low | 2 | nurse @ House of healing | A cheeky nurse who takes people’s minds off their pain. | work
+m | Doctor | low | 3 | ship’s doctor @ Ship | A mocking man who laughs at tough sailors who fear a needle. | talk
+m | Doctor | high | 1 | masseur @ Hot spring | A famous masseur who is very pleased with his own hands. | idle
+m | Doctor | high | 2 | doctor @ House of healing | A smug doctor who worries about his patients more than he admits. | work
+m | Doctor | high | 3 | nurse @ House of healing | An excellent nurse who does not know what to do when patients thank him. | angry
+m | Alchemy | low | 1 | perfume maker @ Shop | A teasing man who likes asking customers who the perfume is for. | talk
+m | Alchemy | low | 2 | potion maker @ Laboratory | A smug man who makes simple potions and is proud of them. | work
+m | Alchemy | low | 3 | brewer @ Tavern | A cheeky man who brews good beer and teases those who drink it. | work
+m | Alchemy | high | 1 | potion maker @ Laboratory | A great potion maker who likes it when people beg for his potions. | idle
+m | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker who enjoys making people blush with his perfumes. | work
+m | Alchemy | high | 3 | apothecary @ Shop | A sassy man who mocks his customers but always gives them the right medicine. | talk
+m | Athletics | low | 1 | masseur @ Hot spring | A strong man who teases his guests for being so stiff. | talk
+m | Athletics | low | 2 | surfer @ Fishing village | A smug man who has an easy life by the sea. | rest
+m | Athletics | low | 3 | juggler @ Circus | A cheeky man who juggles well and makes the crowd laugh. | work
+m | Athletics | high | 1 | juggler @ Circus | A great juggler who dares other people to try it too. | work
+m | Athletics | high | 2 | surfer @ Fishing village | A famous surfer who likes being admired on the beach. | idle
+m | Athletics | high | 3 | acrobat @ Circus | A smug acrobat who enjoys making the crowd worry about him. | celebrate
+m | Survival | low | 1 | frog catcher @ Swamp hut | A cheeky man who misses having people around to tease. | rest
+m | Survival | low | 2 | guide @ Caravan | A teasing man who cheers up tired travellers on the road. | walk
+m | Survival | low | 3 | trapper @ Cabin in the woods | A smug man who likes being smarter than the animals. | work
+m | Survival | high | 1 | mountain guide @ Mountain hut | A mocking guide who always brings his people home safely. | walk
+m | Survival | high | 2 | treasure hunter @ Old ruins | A smug man who goes happily where others are too scared to go. | walk
+m | Survival | high | 3 | royal huntsman @ Castle | A great hunter who teases the nobles because they always miss. | talk
+m | Nature | low | 1 | flower seller @ Market | A cheeky man who teases shy people buying flowers for someone. | talk
+m | Nature | low | 2 | coconut picker @ Fishing village | A smug man who likes looking down on people from the trees. | idle
+m | Nature | low | 3 | fruit grower @ Farm | A sassy man who finds that he enjoys the quiet farm work. | work
+m | Nature | high | 1 | falconer @ Castle | A smug man whose falcons are as proud as he is. | idle
+m | Nature | high | 2 | potion maker @ Swamp hut | A mocking man whose love potions are wanted everywhere. | talk
+m | Nature | high | 3 | winemaker @ Terraced hill | A smug man who makes the best wine and knows it. | leisure
+m | Animal Handling | low | 1 | riding teacher @ Ranch | A teasing man who gets nervous riders to relax. | talk
+m | Animal Handling | low | 2 | snake charmer @ Market | A cheeky man who likes giving people a little fright. | work
+m | Animal Handling | low | 3 | camel driver @ Caravan | A mocking man whose stubborn camels do not care what he says. | angry
+m | Animal Handling | high | 1 | riding teacher @ Ranch | A famous riding teacher whose best students now tease him back. | angry
+m | Animal Handling | high | 2 | snake charmer @ Market | A smug man who stays calm with snakes that scare everybody else. | work
+m | Animal Handling | high | 3 | beast tamer @ Circus | A cheeky man who teases dangerous beasts and is never afraid. | work
+m | Cooking | low | 1 | barkeep @ Tavern | A sassy man who likes chatting with his guests every evening. | talk
+m | Cooking | low | 2 | butler @ Manor | A cheeky butler who is polite in words but not in tone. | idle
+m | Cooking | low | 3 | bath keeper @ Hot spring | A teasing man who has fun with shy bathers. | talk
+m | Cooking | high | 1 | sweet maker @ Shop | A smug man who loves that nobody can resist his sweets. | work
+m | Cooking | high | 2 | innkeeper @ Tavern | A teasing innkeeper who makes every guest feel at home. | talk
+m | Cooking | high | 3 | palace cook @ Castle | A great cook who wants to hear people say how good it is. | work
+m | Mining | low | 1 | treasure hunter @ Old ruins | A smug man who finds little but still boasts about it. | talk
+m | Mining | low | 2 | gem hunter @ Mining town | A cheeky man who likes finding more than the other diggers. | work
+m | Mining | low | 3 | sculptor @ Art studio | A teasing man who likes making his models blush. | talk
+m | Mining | high | 1 | treasure hunter @ Old ruins | A great treasure hunter who likes laughing at his rivals. | celebrate
+m | Mining | high | 2 | gem cutter @ Shop | A sassy man who teases nervous men buying a ring. | talk
+m | Mining | high | 3 | gem hunter @ Mining town | A smug man who is rich now and enjoys the envy. | idle
+m | Smithing | low | 1 | locksmith @ Shop | A smug man who thinks every lock is too easy. | work
+m | Smithing | low | 2 | tinker @ Market | A cheeky man who mocks broken pots but mends them well. | work
+m | Smithing | low | 3 | goldsmith @ Workshop | A teasing man who makes wedding rings and likes happy couples. | work
+m | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who goes red when people praise his work. | angry
+m | Smithing | high | 2 | inventor @ Laboratory | A smug inventor who loves proving other people wrong. | celebrate
+m | Smithing | high | 3 | weaponsmith @ Workshop | A mocking smith who makes the best swords for people he laughs at. | work
+m | Crafting | low | 1 | puppeteer @ Market | A cheeky man who uses his puppets to tease the crowd. | work
+m | Crafting | low | 2 | shoemaker @ Workshop | A sassy man who jokes about people’s feet and makes good shoes. | work
+m | Crafting | low | 3 | bowyer @ Workshop | A smug man who likes the calm work of making bows. | work
+m | Crafting | high | 1 | toymaker @ Shop | A teasing man who loves making toys that surprise people. | work
+m | Crafting | high | 2 | inventor @ Laboratory | A smug man who likes explaining his inventions to confused people. | talk
+m | Crafting | high | 3 | bowyer @ Workshop | A great bowyer who teases archers who cannot draw his bows. | talk
+m | Tailoring | low | 1 | tailor @ Shop | A cheeky man who makes shy customers feel good in new clothes. | talk
+m | Tailoring | low | 2 | hat maker @ Shop | A sassy man who tells people honestly when a hat looks silly. | talk
+m | Tailoring | low | 3 | clothes mender @ Market | A teasing man who lives simply and likes his regular customers. | work
+m | Tailoring | high | 1 | dressmaker to the rich @ Shop | A smug man who can say anything to rich ladies, and they like it. | talk
+m | Tailoring | high | 2 | costume maker @ Theatre | A mocking man who enjoys putting vain actors into silly costumes. | work
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who works hard but pretends it is easy. | work
+m | Artistry | low | 1 | court jester @ Castle | A cheeky man who found a job where he is supposed to tease people. | talk
+m | Artistry | low | 2 | actor @ Theatre | A smug man who plays the villains and enjoys it. | work
+m | Artistry | low | 3 | puppeteer @ Market | A sassy man who makes puppets of people everyone knows. | talk
+m | Artistry | high | 1 | court jester @ Castle | A famous jester who has met a ruler who jokes back. | angry
+m | Artistry | high | 2 | juggler @ Circus | A smug juggler who loves the applause every night. | celebrate
+m | Artistry | high | 3 | actor @ Theatre | A great actor who gets shy when he plays love scenes. | idle
+w | Melee | low | 1 | sword teacher @ Fighting school | A teasing woman who makes her students angry so they try harder. | talk
+w | Melee | low | 2 | masked avenger @ Town house | A cheeky woman who helps her town and enjoys the secret. | walk
+w | Melee | low | 3 | pirate @ Ship | A sassy woman who has fun teasing her fellow pirates. | talk
+w | Melee | high | 1 | sword teacher @ Fighting school | A great swordswoman who hopes a student will beat her one day. | attack
+w | Melee | high | 2 | pirate @ Ship | A smug pirate who loves winning and laughs at those who lose. | celebrate
+w | Melee | high | 3 | arena champion @ Arena | A mocking champion who teases her opponents until they make mistakes. | attack
+w | Ranged | low | 1 | trick archer @ Circus | A cheeky woman who loves scaring her helpers a little. | work
+w | Ranged | low | 2 | gatekeeper @ Castle | A sassy woman who passes the long hours by teasing the guards. | talk
+w | Ranged | low | 3 | caravan guard @ Caravan | A teasing woman who hides that she worries about the travellers. | walk
+w | Ranged | high | 1 | trick archer @ Circus | A smug woman who does impossible shots and acts as if they were easy. | work
+w | Ranged | high | 2 | shooting champion @ Arena | A smug champion who is getting bored because nobody can beat her. | idle
+w | Ranged | high | 3 | arena champion @ Arena | A famous archer who loves the crowd, and the crowd loves her. | celebrate
+w | Magic | low | 1 | hypnotist @ Circus | A teasing woman who likes it when strong men obey her. | work
+w | Magic | low | 2 | witch @ Swamp hut | A smug woman who enjoys how nervous her visitors are. | idle
+w | Magic | low | 3 | fortune teller @ Circus | A cheeky woman who makes up fortunes that make people blush. | talk
+w | Magic | high | 1 | hypnotist @ Circus | A great hypnotist who is kind to the people she puts to sleep. | work
+w | Magic | high | 2 | stage magician @ Circus | A smug woman who loves the puzzled faces after a trick. | celebrate
+w | Magic | high | 3 | magic teacher @ Wizard’s tower | A mocking teacher whose students try very hard to impress her. | talk
+w | Spirit | low | 1 | fortune teller @ Circus | A teasing woman who gives good advice between her jokes. | talk
+w | Spirit | low | 2 | ghost keeper @ Graveyard | A cheeky woman who teases ghosts so that they are less lonely. | talk
+w | Spirit | low | 3 | shrine keeper @ Temple | A sassy woman who tries to behave in a holy place. | idle
+w | Spirit | high | 1 | cult leader @ Old ruins | A smug woman whose followers adore her when she mocks them. | talk
+w | Spirit | high | 2 | exorcist @ Graveyard | A famous exorcist who laughs at ghosts that frighten everyone else. | work
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A mocking woman whose old ghosts have learned to tease her back. | angry
+w | Leadership | low | 1 | drill sergeant @ Fighting school | A teasing woman who likes making big recruits blush. | work
+w | Leadership | low | 2 | ringmaster @ Circus | A sassy woman who runs a small circus and enjoys the noise. | work
+w | Leadership | low | 3 | harbour master @ Harbour | A smug woman who likes having sailors ask her for permission. | work
+w | Leadership | high | 1 | drill sergeant @ Fighting school | A famous sergeant whose soldiers would do anything for her praise. | work
+w | Leadership | high | 2 | bandit chief @ Bandit hideout | A mocking woman who leads rough bandits, and they adore her. | work
+w | Leadership | high | 3 | lord @ Castle | A smug lady who enjoys power but is good to her people. | idle
+w | Negotiation | low | 1 | guild receptionist @ Town hall | A cheeky woman who teases the adventurers but hopes they come back. | talk
+w | Negotiation | low | 2 | barkeep @ Tavern | A sassy woman who always has the last word in her tavern. | talk
+w | Negotiation | low | 3 | market trader @ Market | A teasing woman who sells well because people like her cheek. | work
+w | Negotiation | high | 1 | matchmaker @ Town house | A smug woman who sees at once who likes whom. | idle
+w | Negotiation | high | 2 | dressmaker to the rich @ Shop | A sassy woman who tells rich people the truth about their taste. | talk
+w | Negotiation | high | 3 | auctioneer @ Market | A smug auctioneer who has fun making rich men compete. | work
+w | Intimidation | low | 1 | arena announcer @ Arena | A mocking woman who gets the crowd laughing at the fighters. | talk
+w | Intimidation | low | 2 | pirate @ Ship | A sassy pirate who prefers scaring people to hurting them. | idle
+w | Intimidation | low | 3 | toll collector @ Post station | A smug woman who makes travellers ask nicely before they pass. | talk
+w | Intimidation | high | 1 | pirate @ Ship | A feared pirate who enjoys how fast people give up. | attack
+w | Intimidation | high | 2 | arena trainer @ Arena | A mocking trainer who makes proud fighters humble and then strong. | talk
+w | Intimidation | high | 3 | tax collector @ Town hall | A smiling woman who always knows when somebody is hiding money. | idle
+w | Roguery | low | 1 | fortune teller @ Circus | A cheeky woman who guesses well and pretends it is magic. | work
+w | Roguery | low | 2 | hypnotist @ Circus | A teasing woman who only pretends to hypnotise, and people play along. | talk
+w | Roguery | low | 3 | gambler @ Tavern | A smug woman who makes other players too flustered to think. | talk
+w | Roguery | high | 1 | hypnotist @ Circus | A famous hypnotist who loves being the one in control. | work
+w | Roguery | high | 2 | thief @ Town house | A smug thief who steals more for fun than for money. | leisure
+w | Roguery | high | 3 | gambler @ Tavern | A great gambler who goes red when somebody sees through her. | angry
+w | Lore | low | 1 | lawyer @ Town hall | A sassy woman who loves arguing and gets paid for it. | talk
+w | Lore | low | 2 | novelist @ Town house | A teasing woman who writes romances and is too shy to talk about them. | work
+w | Lore | low | 3 | language teacher @ Town house | A cheeky woman who makes her students say embarrassing sentences. | talk
+w | Lore | high | 1 | detective @ Town house | A smug detective who teases guilty people until they confess. | talk
+w | Lore | high | 2 | librarian @ Library | A sassy woman who knows every book and likes being asked nicely. | idle
+w | Lore | high | 3 | treasure hunter @ Old ruins | A clever woman who finds old riddles far too easy. | work
+w | Doctor | low | 1 | nurse @ House of healing | A teasing nurse who is gentle when somebody is really in pain. | work
+w | Doctor | low | 2 | masseur @ Hot spring | A smug woman who likes it when tough guests cry out. | work
+w | Doctor | low | 3 | apothecary @ Shop | A cheeky woman who hears everybody’s embarrassing problems all day. | talk
+w | Doctor | high | 1 | nurse @ House of healing | A famous nurse whose patients like her too much to leave. | talk
+w | Doctor | high | 2 | masseur @ Hot spring | A great masseuse who works hard and enjoys the baths afterwards. | rest
+w | Doctor | high | 3 | apothecary @ Shop | A smug woman who can see what is wrong with anybody at once. | idle
+w | Alchemy | low | 1 | perfume maker @ Shop | A cheeky woman who helps shy people smell nice for somebody. | work
+w | Alchemy | low | 2 | witch @ Swamp hut | A teasing witch who is glad whenever somebody comes to visit. | talk
+w | Alchemy | low | 3 | potion maker @ Laboratory | A smug woman who likes trying out harmless joke potions. | work
+w | Alchemy | high | 1 | witch @ Swamp hut | A famous witch who makes proud people say please for her help. | idle
+w | Alchemy | high | 2 | potion maker @ Laboratory | A smug woman who loves being better than all the old masters. | celebrate
+w | Alchemy | high | 3 | perfume maker @ Shop | A great perfume maker who is flustered when someone compliments her. | angry
+w | Athletics | low | 1 | acrobat @ Circus | A cheeky woman who likes hearing the crowd gasp. | work
+w | Athletics | low | 2 | coconut picker @ Fishing village | A sassy woman who climbs faster than the men and tells them so. | talk
+w | Athletics | low | 3 | wrestling coach @ Fighting school | A teasing coach who enjoys throwing people bigger than her. | attack
+w | Athletics | high | 1 | surfer @ Fishing village | A smug surfer who laughs when beginners fall into the water. | leisure
+w | Athletics | high | 2 | wrestling champion @ Arena | A smug champion who loves asking her opponents if that was all. | celebrate
+w | Athletics | high | 3 | juggler @ Circus | A sassy juggler who chats and jokes while she juggles. | talk
+w | Survival | low | 1 | swamp guide @ Swamp hut | A teasing guide who has fun with travellers who fear the swamp. | walk
+w | Survival | low | 2 | treasure hunter @ Open road | A cheeky woman who enjoys the open road more than the treasure. | walk
+w | Survival | low | 3 | frog catcher @ Swamp hut | A sassy woman who likes how her job disgusts people. | work
+w | Survival | high | 1 | treasure hunter @ Open road | A smug woman who is always one step ahead of the others. | walk
+w | Survival | high | 2 | griffin keeper @ Beast yard | A smug woman who looks after griffins that are just as proud. | work
+w | Survival | high | 3 | explorer @ Ship | A famous explorer who loves being the first to get anywhere. | celebrate
+w | Nature | low | 1 | flower seller @ Market | A teasing woman who goes red when somebody gives her flowers. | angry
+w | Nature | low | 2 | coconut picker @ Fishing village | A cheeky woman who has an easy, sunny life by the sea. | rest
+w | Nature | low | 3 | potion maker @ Swamp hut | A smug woman who sells herbal potions and teases every buyer. | talk
+w | Nature | high | 1 | tea master @ Terraced hill | A sassy woman who teases her guests about their bad manners. | talk
+w | Nature | high | 2 | potion maker @ Swamp hut | A great potion maker who likes it that people come so far for her. | idle
+w | Nature | high | 3 | winemaker @ Terraced hill | A cheeky woman who enjoys how honest people get with her wine. | leisure
+w | Animal Handling | low | 1 | snake charmer @ Circus | A smug woman who asks the crowd who dares to come closer. | work
+w | Animal Handling | low | 2 | riding teacher @ Ranch | A sassy woman who laughs at falls but always helps people up. | talk
+w | Animal Handling | low | 3 | falconer @ Beast yard | A cheeky woman who is much softer with her birds than with people. | work
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer who enjoys being a little bit scary. | idle
+w | Animal Handling | high | 2 | beast tamer @ Circus | A smug woman who has big wild beasts doing what she says. | work
+w | Animal Handling | high | 3 | racehorse trainer @ Ranch | A smug trainer who loves it when her horses win. | celebrate
+w | Cooking | low | 1 | maid @ Manor | A cheeky maid who teases her master, and he never complains. | talk
+w | Cooking | low | 2 | barkeep @ Tavern | A sassy woman whose regulars have started to tease her back. | angry
+w | Cooking | low | 3 | sweet maker @ Shop | A teasing woman who likes tempting people with her sweets. | work
+w | Cooking | high | 1 | sweet maker @ Shop | A smug woman who is proud that people queue for her sweets. | celebrate
+w | Cooking | high | 2 | cake maker @ Bakery | A sassy woman who makes beautiful wedding cakes and secretly loves weddings. | work
+w | Cooking | high | 3 | brewer @ Tavern | A smug brewer whose strong beer is too much for most people. | work
+w | Mining | low | 1 | gem hunter @ Mining town | A cheeky woman who likes showing the miners what she found. | talk
+w | Mining | low | 2 | gold digger @ Mining town | A smug woman who works hard for a little gold and never admits it. | work
+w | Mining | low | 3 | sculptor @ Art studio | A teasing woman who makes statues that flatter nobody. | idle
+w | Mining | high | 1 | gem cutter @ Shop | A smug woman who sees at once if a gem is fake. | talk
+w | Mining | high | 2 | treasure hunter @ Open road | A famous treasure hunter who misses having somebody to compete with. | walk
+w | Mining | high | 3 | mine foreman @ Mining town | A teasing boss who makes sure her miners all get home safely. | talk
+w | Smithing | low | 1 | enchanter @ Workshop | A cheeky woman who enjoys putting small spells on ordinary things. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | A sassy woman who likes making pretty things and wearing them. | work
+w | Smithing | low | 3 | locksmith @ Shop | A teasing woman who helps people who have locked themselves out. | talk
+w | Smithing | high | 1 | gem cutter @ Shop | A sassy woman who loves her fine, careful work with gems. | leisure
+w | Smithing | high | 2 | enchanter @ Wizard’s tower | A smug enchanter who knows that nobody else can do what she does. | idle
+w | Smithing | high | 3 | gunsmith @ Workshop | A mocking gunsmith who makes the best guns and shoots well too. | work
+w | Crafting | low | 1 | puppeteer @ Market | A sassy woman who says rude things through her puppets. | work
+w | Crafting | low | 2 | toymaker @ Shop | A teasing woman who is happy when people like her toys. | work
+w | Crafting | low | 3 | shoemaker @ Workshop | A cheeky woman who has a quiet life and good customers. | work
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who teases grown-ups who still want toys. | talk
+w | Crafting | high | 2 | inventor @ Laboratory | A smug inventor who gets loud when something does not work. | angry
+w | Crafting | high | 3 | bowyer @ Workshop | A smug bowyer who is proud that champions use her bows. | work
+w | Tailoring | low | 1 | maid @ Manor | A sassy maid who does her work well and does as she likes. | work
+w | Tailoring | low | 2 | tailor @ Shop | A teasing woman who makes customers blush while she measures them. | work
+w | Tailoring | low | 3 | hat maker @ Shop | A cheeky woman who enjoys talking people into bold hats. | talk
+w | Tailoring | high | 1 | dressmaker to the rich @ Shop | A smug woman who decides what all the rich ladies wear. | idle
+w | Tailoring | high | 2 | costume maker @ Theatre | A sassy woman who teases nervous actors until they calm down. | talk
+w | Tailoring | high | 3 | tailor @ Shop | A great tailor who mocks bad clothes and makes beautiful ones. | work
+w | Artistry | low | 1 | artist’s model @ Art studio | A smug woman who likes being looked at all day. | idle
+w | Artistry | low | 2 | court jester @ Castle | A cheeky woman who has fun making a serious court laugh. | work
+w | Artistry | low | 3 | arena announcer @ Arena | A sassy woman who loves being loud in front of a crowd. | talk
+w | Artistry | high | 1 | court jester @ Castle | A mocking jester who always knows when a joke would really hurt. | talk
+w | Artistry | high | 2 | dancer @ Theatre | A famous dancer who knows that nobody can look away. | work
+w | Artistry | high | 3 | tattooist @ Art studio | A teasing woman who laughs at tough people afraid of the needle. | work

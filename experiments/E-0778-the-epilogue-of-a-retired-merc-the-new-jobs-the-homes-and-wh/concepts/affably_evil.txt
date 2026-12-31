@@ -1,0 +1,252 @@
+m | Melee | low | 1 | executioner @ Prison | A courteous executioner who is truly kind to the people he puts to death. | talk
+m | Melee | low | 2 | pirate @ Ship | A polite pirate who is sorry for the people he robs, and robs them anyway. | attack
+m | Melee | low | 3 | bouncer @ Tavern | A friendly doorman who welcomes everyone and hurts those who behave badly. | idle
+m | Melee | high | 1 | executioner @ Prison | A famous executioner who is proud that his work is quick and painless. | work
+m | Melee | high | 2 | pirate @ Ship | A feared pirate captain who treats his prisoners like guests. | talk
+m | Melee | high | 3 | rich idler @ Manor | A rich gentleman who loves having guests, though they are afraid of him. | leisure
+m | Ranged | low | 1 | gunsmith @ Workshop | A kindly gunsmith who likes helping customers find the right gun. | work
+m | Ranged | low | 2 | trapper @ Cabin in the woods | A gentle trapper who feels sorry for the animals and enjoys the work. | walk
+m | Ranged | low | 3 | gatekeeper @ Castle | A warm gatekeeper who greets everyone and shoots those who will not stop. | talk
+m | Ranged | high | 1 | royal huntsman @ Castle | A master huntsman who is a charming companion to the king’s guests. | walk
+m | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who cares a great deal that his guns kill cleanly. | work
+m | Ranged | high | 3 | captain of the guard @ Castle | A fatherly captain who looks after his guards and shows intruders no mercy. | talk
+m | Magic | low | 1 | curse breaker @ Graveyard | A helpful man who lifts curses and punishes the people who cast them. | work
+m | Magic | low | 2 | hypnotist @ Theatre | A charming hypnotist whose gentle voice puts everyone at ease. | work
+m | Magic | low | 3 | retiree @ Garden cottage | An old mage who enjoys his roses and is good to his neighbours. | leisure
+m | Magic | high | 1 | necromancer @ Graveyard | A great necromancer who is a kind and thoughtful master to his dead. | work
+m | Magic | high | 2 | court wizard @ Castle | A beloved court wizard who quietly gets rid of the king’s enemies. | idle
+m | Magic | high | 3 | hypnotist @ Theatre | A famous hypnotist who believes people are happier when they obey him. | talk
+m | Spirit | low | 1 | gravekeeper @ Graveyard | A caring gravekeeper who tends the graves of people he killed himself. | walk
+m | Spirit | low | 2 | priest @ Temple | A warm village priest who forgives everyone, except those who are rude. | talk
+m | Spirit | low | 3 | fortune teller @ Market | A kindly fortune teller who gives people even the worst news gently. | work
+m | Spirit | high | 1 | necromancer @ Graveyard | A powerful necromancer who brings back the dead because he enjoys their company. | talk
+m | Spirit | high | 2 | cult leader @ Old ruins | A loving cult leader whose followers would gladly die for him. | work
+m | Spirit | high | 3 | tea master @ Terraced hill | A great tea master who finds real peace in serving his guests. | work
+m | Leadership | low | 1 | village elder @ Village | A fatherly elder whose village is happy, polite and a little afraid. | walk
+m | Leadership | low | 2 | sheriff @ Town hall | A friendly sheriff whose prisoners are treated well until they are hanged. | talk
+m | Leadership | low | 3 | theatre owner @ Theatre | A gracious theatre owner who cannot stand people being rude to his actors. | angry
+m | Leadership | high | 1 | bandit chief @ Bandit hideout | A bandit chief who looks after his men like a good father. | work
+m | Leadership | high | 2 | lord @ Manor | A generous lord who feeds his people well and punishes them terribly. | idle
+m | Leadership | high | 3 | governor @ Castle | A courteous governor who keeps a whole province peaceful through fear. | work
+m | Negotiation | low | 1 | landlord @ Manor | A considerate landlord who is good to his tenants as long as they pay. | talk
+m | Negotiation | low | 2 | butler @ Manor | A perfect butler who would do anything for his family, even murder. | idle
+m | Negotiation | low | 3 | innkeeper @ Tavern | A welcoming innkeeper who likes to make every traveller feel at home. | talk
+m | Negotiation | high | 1 | banker @ Town hall | A powerful banker who ruins people and is truly sorry for them. | work
+m | Negotiation | high | 2 | innkeeper @ Tavern | A famous innkeeper who remembers every guest and every insult. | idle
+m | Negotiation | high | 3 | mine owner @ Manor | A rich mine owner who buys out his rivals or buries them. | work
+m | Intimidation | low | 1 | executioner @ Prison | A small-town executioner whose kindness frightens the prisoners more than his axe. | talk
+m | Intimidation | low | 2 | debt collector @ Town house | A polite debt collector who never needs to raise his voice. | work
+m | Intimidation | low | 3 | auctioneer @ Market | A pleasant auctioneer whose customers are too scared to stop bidding. | work
+m | Intimidation | high | 1 | crime lord @ Manor | A crime lord who loves giving dinners for friends and enemies alike. | celebrate
+m | Intimidation | high | 2 | executioner @ Prison | The most feared executioner in the land, and a very nice man. | idle
+m | Intimidation | high | 3 | debt collector @ Town house | A great debt collector who takes everything and still asks after the family. | talk
+m | Roguery | low | 1 | pawnbroker @ Shop | A kindly pawnbroker who cheats people and wishes them well. | talk
+m | Roguery | low | 2 | smuggler @ Harbour | A well-mannered smuggler who is good to his partners unless they betray him. | walk
+m | Roguery | low | 3 | hypnotist @ Theatre | A likeable hypnotist who robs his audience and gives them a lovely evening. | work
+m | Roguery | high | 1 | crime lord @ Manor | A crime lord who takes good care of everyone who works for him. | talk
+m | Roguery | high | 2 | smuggler @ Harbour | A master smuggler who always keeps his word and expects the same. | idle
+m | Roguery | high | 3 | hypnotist @ Theatre | A celebrated hypnotist who makes people do terrible things and thanks them. | talk
+m | Lore | low | 1 | lawyer @ Town hall | A courteous small-town lawyer who gladly helps murderers go free. | talk
+m | Lore | low | 2 | bookseller @ Shop | A gentle bookseller who loves finding the right book for each customer. | work
+m | Lore | low | 3 | relic dealer @ Shop | A pleasant relic dealer who sells dangerous things and hopes people enjoy them. | talk
+m | Lore | high | 1 | antique dealer @ Shop | A famous antique dealer who will kill for a piece he loves. | work
+m | Lore | high | 2 | judge @ Town hall | A great judge who is kind to everyone he sends to the gallows. | talk
+m | Lore | high | 3 | rich idler @ Manor | A learned gentleman who enjoys his library and good conversation. | leisure
+m | Doctor | low | 1 | apothecary @ Shop | A helpful apothecary who sells medicine and poison with the same care. | work
+m | Doctor | low | 2 | doctor @ House of healing | A caring doctor who treats rude patients without anything for the pain. | work
+m | Doctor | low | 3 | herbalist @ Garden cottage | A kind herbalist who likes looking after his sick neighbours. | walk
+m | Doctor | high | 1 | royal physician @ Castle | A trusted royal physician who decides which of the royals should get better. | idle
+m | Doctor | high | 2 | apothecary @ Shop | A renowned apothecary who is happiest when his customers feel better. | talk
+m | Doctor | high | 3 | hospital head @ House of healing | A devoted hospital head who does not forgive careless staff. | angry
+m | Alchemy | low | 1 | apothecary @ Shop | A friendly apothecary who is good at poisons and never asks questions. | work
+m | Alchemy | low | 2 | herbalist @ Garden cottage | A quiet herbalist who enjoys giving his remedies away. | leisure
+m | Alchemy | low | 3 | perfume maker @ Shop | A charming perfume maker who loves helping people choose a gift. | talk
+m | Alchemy | high | 1 | winemaker @ Terraced hill | A famous winemaker who serves his enemies a very good last glass. | work
+m | Alchemy | high | 2 | apothecary @ Shop | A master apothecary who makes the gentlest poisons in the world. | talk
+m | Alchemy | high | 3 | potion maker @ Laboratory | A brilliant potion maker who tests his work on people and thanks them. | work
+m | Athletics | low | 1 | gravekeeper @ Graveyard | A cheerful gravekeeper who finds digging graves good, healthy work. | work
+m | Athletics | low | 2 | ferryman @ Village | A pleasant ferryman who enjoys his passengers and drowns the nasty ones. | work
+m | Athletics | low | 3 | masseur @ Hot spring | A masseur with strong hands who likes helping tired people relax. | talk
+m | Athletics | high | 1 | masseur @ Hot spring | A famous masseur whose customers forget how easily he could break them. | work
+m | Athletics | high | 2 | wrestling coach @ Fighting school | A great wrestling coach who teaches good manners and how to break bones. | angry
+m | Athletics | high | 3 | rich idler @ Manor | A fit, wealthy man who enjoys long walks and pleasant company. | walk
+m | Survival | low | 1 | ferryman @ Village | A considerate ferryman who takes everyone across safely in any weather. | idle
+m | Survival | low | 2 | truffle hunter @ Cabin in the woods | A generous truffle hunter who shares his finds and does not forgive thieves. | walk
+m | Survival | low | 3 | retiree @ Garden cottage | A retired killer who sleeps very well in his little cottage. | rest
+m | Survival | high | 1 | ship’s captain @ Ship | A great captain who is good to his crew and throws troublemakers overboard. | talk
+m | Survival | high | 2 | royal huntsman @ Castle | A royal huntsman who can track anyone, and does so when asked nicely. | walk
+m | Survival | high | 3 | dragon keeper @ Cave home | A dragon keeper who adores his dragon and feeds it bad people. | idle
+m | Nature | low | 1 | gardener @ Garden cottage | A contented gardener whose roses grow well over the people he buried. | work
+m | Nature | low | 2 | tea grower @ Terraced hill | A patient tea grower who likes his quiet life on the hill. | rest
+m | Nature | low | 3 | potion maker @ Laboratory | An obliging potion maker who makes whatever people ask for, however wicked. | talk
+m | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous flower breeder who names his flowers after people he has killed. | work
+m | Nature | high | 2 | tea master @ Terraced hill | A renowned tea master who takes it badly when guests are rude. | angry
+m | Nature | high | 3 | royal huntsman @ Castle | A great huntsman who hates cruelty to animals more than murder. | idle
+m | Animal Handling | low | 1 | pig breeder @ Farm | A fond pig breeder whose pigs help him get rid of bodies. | work
+m | Animal Handling | low | 2 | beekeeper @ Garden cottage | A kindly beekeeper who likes giving honey to all his neighbours. | work
+m | Animal Handling | low | 3 | rich idler @ Manor | A wealthy man who spoils his dogs and sets them on trespassers. | leisure
+m | Animal Handling | high | 1 | snake charmer @ Market | A celebrated snake charmer who is as gentle and deadly as his snakes. | work
+m | Animal Handling | high | 2 | dog trainer @ Beast yard | A great dog trainer who raises sweet dogs that kill on command. | work
+m | Animal Handling | high | 3 | falconer @ Castle | A master falconer who treats his birds better than most lords treat people. | talk
+m | Cooking | low | 1 | butler @ Manor | A devoted butler who loves looking after people and seeing them well fed. | idle
+m | Cooking | low | 2 | innkeeper @ Tavern | A kind innkeeper who feeds the poor and poisons guests who are cruel. | work
+m | Cooking | low | 3 | butcher @ Shop | A cheerful butcher who is good with a knife and with his customers. | work
+m | Cooking | high | 1 | feast master @ Manor | A great feast master who does not forgive bad service. | angry
+m | Cooking | high | 2 | sweet maker @ Shop | A famous sweet maker who loves giving people a treat. | talk
+m | Cooking | high | 3 | innkeeper @ Tavern | A celebrated innkeeper who is deeply hurt when guests leave food uneaten. | talk
+m | Mining | low | 1 | stonemason @ Graveyard | A thoughtful stonemason who makes gravestones for the people he kills. | work
+m | Mining | low | 2 | mine foreman @ Mining town | A caring foreman whose miners work hard because they fear him. | talk
+m | Mining | low | 3 | retiree @ Garden cottage | A retired man who enjoys having the neighbours in for tea. | leisure
+m | Mining | high | 1 | mine owner @ Manor | A wealthy mine owner who is sad about his dead miners and changes nothing. | rest
+m | Mining | high | 2 | stonemason @ Graveyard | A master stonemason who believes everyone deserves a beautiful grave. | work
+m | Mining | high | 3 | gem cutter @ Shop | A famous gem cutter who is gracious to buyers and merciless to thieves. | talk
+m | Smithing | low | 1 | locksmith @ Shop | A trusted locksmith who keeps a key to every house in town. | work
+m | Smithing | low | 2 | gunsmith @ Workshop | A pleasant gunsmith who enjoys hearing how his guns were used. | talk
+m | Smithing | low | 3 | kettle maker @ Workshop | A content kettle maker who likes to think of people having tea. | work
+m | Smithing | high | 1 | gunsmith @ Workshop | A master gunsmith who sells to both sides and wishes both good luck. | talk
+m | Smithing | high | 2 | royal swordsmith @ Castle | The royal swordsmith, a gentle man who makes terrible swords for war. | work
+m | Smithing | high | 3 | bell founder @ Workshop | A great bell founder who is proud to give towns something lovely. | celebrate
+m | Crafting | low | 1 | coffin maker @ Workshop | A considerate coffin maker who measures people before they are dead. | work
+m | Crafting | low | 2 | toymaker @ Shop | A warm toymaker who loves his work and is good to everyone. | work
+m | Crafting | low | 3 | retiree @ Garden cottage | A retired man who makes birthday presents for everyone he knows. | leisure
+m | Crafting | high | 1 | stonemason @ Graveyard | A renowned stonemason who politely gives his enemies their gravestones in advance. | talk
+m | Crafting | high | 2 | clockmaker @ Workshop | A master clockmaker who is very patient, except with people who come late. | angry
+m | Crafting | high | 3 | toymaker @ Shop | A famous toymaker who makes lovely toys and, for some customers, deadly ones. | work
+m | Tailoring | low | 1 | tailor @ Shop | A courteous tailor who likes to see ordinary people well dressed. | work
+m | Tailoring | low | 2 | housekeeper @ Manor | A devoted housekeeper who keeps the house spotless, even after a murder. | walk
+m | Tailoring | low | 3 | hat maker @ Shop | A friendly hat maker who is hurt when customers are rude about his hats. | angry
+m | Tailoring | high | 1 | court tailor @ Castle | A great court tailor who hears every secret and uses them politely. | talk
+m | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who is happy doing gentle work at last. | work
+m | Tailoring | high | 3 | tailor @ Shop | A master tailor who dresses his victims beautifully for their funerals. | work
+m | Artistry | low | 1 | theatre owner @ Theatre | A proud theatre owner who warmly thanks every guest for coming. | talk
+m | Artistry | low | 2 | goldsmith @ Workshop | A kindly goldsmith who gladly works with stolen gold. | work
+m | Artistry | low | 3 | puppeteer @ Market | A jolly puppeteer whose sweet puppet shows always end in murder. | work
+m | Artistry | high | 1 | cake maker @ Bakery | A celebrated cake maker who loves making birthday cakes. | work
+m | Artistry | high | 2 | forger @ Town house | A master forger who is honest and kind in everything but his work. | leisure
+m | Artistry | high | 3 | theatre owner @ Theatre | A famous theatre owner whose bad critics are never seen again. | celebrate
+w | Melee | low | 1 | executioner @ Prison | A motherly executioner who comforts the condemned before she kills them. | talk
+w | Melee | low | 2 | pirate @ Ship | A gracious pirate who says please and thank you when she robs ships. | attack
+w | Melee | low | 3 | retiree @ Garden cottage | A retired fighter who is a lovely neighbour to everyone who is polite. | walk
+w | Melee | high | 1 | executioner @ Prison | A master executioner who likes her work and sleeps soundly at night. | rest
+w | Melee | high | 2 | pirate @ Ship | A dreaded pirate queen who takes very good care of her crew. | idle
+w | Melee | high | 3 | retiree @ Garden cottage | A deadly swordswoman who now happily spends her days growing roses. | leisure
+w | Ranged | low | 1 | falconer @ Castle | A gentle falconer who loves her birds and enjoys watching them kill. | idle
+w | Ranged | low | 2 | trapper @ Cabin in the woods | A hospitable trapper who is glad of any visitor to her cabin. | talk
+w | Ranged | low | 3 | gunsmith @ Workshop | A sweet-natured gunsmith who thinks everyone should have a good gun. | work
+w | Ranged | high | 1 | royal huntsman @ Castle | A royal huntress who apologises to everything she shoots, and never misses. | work
+w | Ranged | high | 2 | royal champion @ Castle | A gracious royal champion who is truly sorry for everyone she must kill. | attack
+w | Ranged | high | 3 | rich idler @ Manor | A rich lady who holds lovely garden parties and shoots unwelcome guests. | leisure
+w | Magic | low | 1 | curse breaker @ Graveyard | A warm curse breaker who comforts frightened people and sets them free. | talk
+w | Magic | low | 2 | hypnotist @ Theatre | A velvet-voiced hypnotist who enjoys how easily people trust her. | work
+w | Magic | low | 3 | witch @ Swamp hut | A friendly witch who helps her neighbours and curses those who forget their manners. | idle
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who feeds her visitors well, though not all of them leave. | talk
+w | Magic | high | 2 | necromancer @ Graveyard | A great necromancer who gives her victims a second life as servants. | work
+w | Magic | high | 3 | magic teacher @ Wizard’s tower | A beloved magic teacher who teaches terrible spells with great patience. | work
+w | Spirit | low | 1 | ghost keeper @ Graveyard | A kind ghost keeper who gets on well with ghosts she made herself. | talk
+w | Spirit | low | 2 | curse breaker @ Town house | A helpful curse breaker who sends each curse back to its maker. | work
+w | Spirit | low | 3 | shrine keeper @ Temple | A gentle shrine keeper who prays every day for the people she killed. | work
+w | Spirit | high | 1 | tea master @ Terraced hill | A famous tea master who can calm anyone with her kindness. | talk
+w | Spirit | high | 2 | necromancer @ Graveyard | A mighty necromancer who reunites grieving families with their dead. | work
+w | Spirit | high | 3 | high priest @ Temple | A loving high priestess who has sinners quietly put to death. | idle
+w | Leadership | low | 1 | village elder @ Village | A caring elder who knows everyone’s birthday and everyone’s secrets. | walk
+w | Leadership | low | 2 | harbour master @ Harbour | A courteous harbour master whose rules nobody dares to break twice. | work
+w | Leadership | low | 3 | farm overseer @ Terraced hill | A kind overseer who treats her workers well and expects their best. | talk
+w | Leadership | high | 1 | feast master @ Manor | A great feast master who wants every guest to have a perfect evening. | work
+w | Leadership | high | 2 | bandit chief @ Bandit hideout | A bandit chief who insists that her bandits rob people politely. | angry
+w | Leadership | high | 3 | governor @ Castle | A well-loved governor whose opponents keep disappearing. | talk
+w | Negotiation | low | 1 | flower seller @ Garden cottage | A sweet flower seller who also sends flowers to the families of her victims. | walk
+w | Negotiation | low | 2 | landlord @ Manor | A pleasant landlady who throws people out and feels sorry for them. | talk
+w | Negotiation | low | 3 | innkeeper @ Tavern | A gracious innkeeper who enjoys looking after tired travellers. | idle
+w | Negotiation | high | 1 | guild master @ Town hall | A respected guild master who always gets her way, and always nicely. | work
+w | Negotiation | high | 2 | banker @ Town hall | A powerful banker who lends to anyone and never forgives a debt. | talk
+w | Negotiation | high | 3 | matchmaker @ Town house | A renowned matchmaker who punishes husbands and wives who are unkind. | leisure
+w | Intimidation | low | 1 | executioner @ Prison | A polite executioner who does not understand why people are afraid of her. | idle
+w | Intimidation | low | 2 | debt collector @ Town house | A sympathetic debt collector who listens to every excuse and accepts none. | work
+w | Intimidation | low | 3 | tax collector @ Town hall | A lovely tax collector whom everybody pays on time. | walk
+w | Intimidation | high | 1 | crime lord @ Manor | A motherly crime lord who treats her gang as her family. | talk
+w | Intimidation | high | 2 | executioner @ Prison | A famous executioner who thinks a good death is a kindness. | work
+w | Intimidation | high | 3 | cult leader @ Old ruins | An adored cult leader who is very gentle until somebody wants to leave. | work
+w | Roguery | low | 1 | fence @ Shop | A nice shopkeeper who sells stolen goods and gives thieves a fair price. | talk
+w | Roguery | low | 2 | fortune teller @ Market | A comforting fortune teller who makes her bad predictions come true. | work
+w | Roguery | low | 3 | smuggler @ Harbour | A respectable-looking smuggler whom nobody would ever suspect. | idle
+w | Roguery | high | 1 | crime lord @ Manor | A crime lord who gives generously to the city she robs. | leisure
+w | Roguery | high | 2 | spy @ Castle | A brilliant spy who truly likes the people she betrays. | talk
+w | Roguery | high | 3 | hypnotist @ Theatre | A star hypnotist who quietly takes over the minds of important people. | celebrate
+w | Lore | low | 1 | novelist @ Garden cottage | A pleasant lady who writes murder stories from her own experience. | work
+w | Lore | low | 2 | lawyer @ Town hall | A caring lawyer who helps poor people and frightens those who cheat them. | talk
+w | Lore | low | 3 | bookseller @ Shop | A gracious bookseller who cannot forgive people who damage her books. | angry
+w | Lore | high | 1 | antique dealer @ Shop | A distinguished antique dealer who loves beautiful old things and good manners. | work
+w | Lore | high | 2 | lawyer @ Town hall | A brilliant lawyer who destroys people in court and wishes them a good day. | talk
+w | Lore | high | 3 | novelist @ Garden cottage | A famous novelist whose readers love her gentle, reasonable murderers. | idle
+w | Doctor | low | 1 | herbalist @ Garden cottage | A motherly herbalist who enjoys caring for the sick in her village. | work
+w | Doctor | low | 2 | apothecary @ Shop | A sympathetic apothecary who helps unhappy wives with their cruel husbands. | talk
+w | Doctor | low | 3 | bath keeper @ Hot spring | A thoughtful bath keeper who wants every guest to feel cared for. | walk
+w | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who can cure anyone, but only helps polite people. | idle
+w | Doctor | high | 2 | apothecary @ Shop | A great apothecary who has now saved more people than she killed. | work
+w | Doctor | high | 3 | royal physician @ Castle | A tender royal physician who heals prisoners so they can be questioned again. | work
+w | Alchemy | low | 1 | herbalist @ Garden cottage | A kindly herbalist whose garden is lovely and mostly poisonous. | walk
+w | Alchemy | low | 2 | witch @ Swamp hut | A neighbourly witch who brews love potions and poisons for anyone who asks. | work
+w | Alchemy | low | 3 | perfume maker @ Shop | A gracious perfume maker who enjoys her pretty shop and its customers. | talk
+w | Alchemy | high | 1 | herbalist @ Garden cottage | A renowned herbalist who cures people for free and poisons them for money. | work
+w | Alchemy | high | 2 | witch @ Swamp hut | A great witch who is lonely and delighted when anyone visits. | celebrate
+w | Alchemy | high | 3 | perfume maker @ Shop | A world-famous perfume maker who can kill with a lovely scent. | work
+w | Athletics | low | 1 | gravekeeper @ Graveyard | A respectful gravekeeper who also buries people nobody is told about. | work
+w | Athletics | low | 2 | retiree @ Garden cottage | A retired woman who stays active by helping all her neighbours. | walk
+w | Athletics | low | 3 | ferryman @ Village | A friendly ferrywoman who likes a good chat on the way across. | talk
+w | Athletics | high | 1 | masseur @ Hot spring | A masterful masseuse who kills certain customers once they are relaxed. | work
+w | Athletics | high | 2 | dancer @ Theatre | A famous dancer who is generous to young rivals until they become too good. | work
+w | Athletics | high | 3 | rich idler @ Manor | A rich lady who enjoys being idle and expects excellent service. | rest
+w | Survival | low | 1 | trapper @ Cabin in the woods | A tidy trapper who makes sure that nothing she kills is wasted. | work
+w | Survival | low | 2 | swamp guide @ Swamp hut | A caring guide who leads nice people through the swamp and leaves others there. | walk
+w | Survival | low | 3 | rich idler @ Manor | A former mercenary who is delighted to live in comfort at last. | rest
+w | Survival | high | 1 | dragon keeper @ Cave home | A dragon keeper who feels that people misunderstand her sweet dragon. | talk
+w | Survival | high | 2 | royal huntsman @ Cabin in the woods | A great huntress who catches runaways for the crown and treats them kindly. | walk
+w | Survival | high | 3 | treasure hunter @ Old ruins | A celebrated treasure hunter who is good company until the treasure is found. | celebrate
+w | Nature | low | 1 | gardener @ Manor | A proud gardener who is kind to plants and dangerous to people who step on them. | angry
+w | Nature | low | 2 | beekeeper @ Garden cottage | A peaceful beekeeper who admires how bees deal with intruders. | idle
+w | Nature | low | 3 | herbalist @ Garden cottage | A good-hearted herbalist who is happy growing things and helping people. | work
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous breeder of beautiful flowers that are deadly to touch. | work
+w | Nature | high | 2 | tea master @ Terraced hill | A great tea master who serves friends and enemies with equal care. | work
+w | Nature | high | 3 | potion maker @ Swamp hut | A master potion maker who is glad her poisons are never painful. | talk
+w | Animal Handling | low | 1 | beekeeper @ Garden cottage | A gentle beekeeper who talks to her bees and likes the quiet. | talk
+w | Animal Handling | low | 2 | snake charmer @ Market | A charming snake charmer who thinks of her deadly snakes as darlings. | work
+w | Animal Handling | low | 3 | pig breeder @ Farm | A loving pig breeder who gives her pigs a good life before the slaughter. | work
+w | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who also lends out her snakes for murders. | talk
+w | Animal Handling | high | 2 | dragon keeper @ Cave home | A great dragon keeper who has taught her dragon gentleness and obedience. | work
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A renowned horse breeder who never forgives anyone who hurts a horse. | angry
+w | Cooking | low | 1 | innkeeper @ Tavern | A motherly innkeeper who makes sure nobody leaves her table hungry. | work
+w | Cooking | low | 2 | sweet maker @ Shop | A sweet lady who makes sweets, a few of them poisoned. | work
+w | Cooking | low | 3 | housekeeper @ Manor | A kind housekeeper who runs the house gently and is feared by the staff. | walk
+w | Cooking | high | 1 | feast master @ Manor | A famous feast master who enjoys giving people a wonderful last meal. | celebrate
+w | Cooking | high | 2 | tea master @ Terraced hill | A celebrated tea master who loves to sit and talk with her guests. | leisure
+w | Cooking | high | 3 | cake maker @ Bakery | A great cake maker who cannot bear people who do not say thank you. | angry
+w | Mining | low | 1 | stonemason @ Graveyard | A sympathetic stonemason who is a real comfort to grieving families. | talk
+w | Mining | low | 2 | archaeologist @ Library | A polite archaeologist who enjoys studying old graves and how people died. | work
+w | Mining | low | 3 | retiree @ Garden cottage | A retired woman with a deep cellar where she keeps her enemies. | idle
+w | Mining | high | 1 | mine owner @ Manor | A gracious mine owner who gives her miners presents and works them to death. | talk
+w | Mining | high | 2 | stonemason @ Graveyard | A renowned stonemason who carves kind words even for people she hated. | work
+w | Mining | high | 3 | archaeologist @ Library | A famous archaeologist who is generous to colleagues and deadly to those who steal her work. | walk
+w | Smithing | low | 1 | goldsmith @ Workshop | A warm goldsmith who loves making wedding rings for happy couples. | work
+w | Smithing | low | 2 | kettle maker @ Workshop | A homely kettle maker who is pleased to make something harmless. | work
+w | Smithing | low | 3 | weaponsmith @ Workshop | A helpful weaponsmith who gives friendly advice on how to kill people. | talk
+w | Smithing | high | 1 | gem cutter @ Shop | A famous gem cutter who is as careful with stones as she was with knives. | work
+w | Smithing | high | 2 | weaponsmith @ Workshop | A master weaponsmith who makes beautiful blades because victims deserve the best. | work
+w | Smithing | high | 3 | rich idler @ Manor | A wealthy lady who enjoys choosing the perfect gift for everyone. | leisure
+w | Crafting | low | 1 | coffin maker @ Graveyard | A tender coffin maker who wants the dead to be comfortable. | work
+w | Crafting | low | 2 | candle maker @ Workshop | A gentle candle maker who lights a candle for each person she killed. | idle
+w | Crafting | low | 3 | potter @ Village | A good-natured potter who likes village life and giving away her pots. | walk
+w | Crafting | high | 1 | stonemason @ Graveyard | A master stonemason who builds fine tombs for people who are still alive. | work
+w | Crafting | high | 2 | toymaker @ Shop | A beloved toymaker who is delighted to make other people happy. | celebrate
+w | Crafting | high | 3 | architect @ Town house | A great architect who builds lovely houses with secret rooms for murder. | work
+w | Tailoring | low | 1 | housekeeper @ Manor | A faithful housekeeper who quietly removes anyone who upsets her family. | idle
+w | Tailoring | low | 2 | hat maker @ Shop | A charming hat maker who always finds something nice to say to customers. | talk
+w | Tailoring | low | 3 | tailor @ Shop | A tailor who mends poor people’s clothes for nothing and enjoys it. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Town house | A celebrated dressmaker who is lovely to rich ladies and dangerous when they are rude. | angry
+w | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who hides deadly needles in some of her hats. | work
+w | Tailoring | high | 3 | tapestry weaver @ Castle | A great weaver who makes beautiful, peaceful pictures of terrible battles. | work
+w | Artistry | low | 1 | novelist @ Garden cottage | A warm-hearted woman who writes sweet love stories in her cottage. | work
+w | Artistry | low | 2 | theatre owner @ Theatre | A gracious theatre owner who looks after her actors like a mother. | talk
+w | Artistry | low | 3 | tattooist @ Art studio | A soothing tattooist who is very sorry that it hurts and enjoys it. | work
+w | Artistry | high | 1 | cake maker @ Bakery | A renowned cake maker who sends lovely cakes to the families of her victims. | work
+w | Artistry | high | 2 | theatre owner @ Theatre | A famous theatre owner who has noisy guests removed for good. | idle
+w | Artistry | high | 3 | forger @ Town house | A master forger who enjoys ruining bad people with a well-written letter. | work

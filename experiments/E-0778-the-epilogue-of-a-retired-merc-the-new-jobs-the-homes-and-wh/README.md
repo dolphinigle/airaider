@@ -34,6 +34,7 @@ The two lists are final (4185). Three letters by hand, `letters.txt`: the tone i
 
 **Next, in this order (31 December, evening):**
 1. When `concepts.py all` has ended: every archetype there, none missing; the lines about young people or animals mended by hand; the jobs that do not suit (smuggler for the saints and the honor-bound man); a sample of about 100 read against the entries.
-2. **Whole letters by the real writer: made, `letters.py` (`raw/letters/try1`, `try2`), wait for the designer** (page, tab "Five new letters"). Five kinds of person, 78 texts each: 0 wrong, plain, each its own voice. To mend in the prompt before the big run: the same first ideas come to every writer (a spare bed, "if you are in trouble, send for me", a seat kept at supper). Nothing more is written before their word.
-3. **The newspaper titles: written, `titles.py`, `titles.txt`,** five for each of the 262 jobs (4212); wait for the designer.
-4. The mock of the epilogue's screen is another session's (4212). Not ours.
+2. **The five letters are accepted (4220); everything is being written: `bulk.py`** (4224; log `raw/bulk.log`, answers `raw/bulk/`, `python3 bulk.py --count` says how far; start it again after a stop, it skips what is there; it waits for concepts that are not written yet). One conversation an archetype, six turns and one for the faults; 76,230 texts into `texts/<archetype>.json`: `[gender, id, kind, text]`, for a life the kind is `skill|level|n|job @ home|pose`. Then `python3 bulk.py --check`, read a sample of many archetypes, count what comes too often over all of them, commit `texts/`.
+3. **The newspaper titles:** retiring `titles.txt` (accepted, 4221), coming back `titles-back.txt` (`python3 titles.py back`), five a job.
+4. **Merc comments on retiring and coming back (4222):** E-0684, group `retire`, a subagent; the designer sees its trial before the rest.
+5. The mock of the epilogue's screen is another session's (4212). Not ours.

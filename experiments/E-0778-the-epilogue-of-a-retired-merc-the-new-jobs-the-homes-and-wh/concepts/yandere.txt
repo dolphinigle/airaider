@@ -1,0 +1,252 @@
+m | Melee | low | 1 | night watchman @ Town house | A devoted man who likes keeping watch while the one he loves sleeps. | walk
+m | Melee | low | 2 | gatekeeper @ Castle | A jealous man who does not like letting anybody in. | idle
+m | Melee | low | 3 | masked avenger @ Town house | A sweet man who secretly punishes anybody who hurts his beloved. | attack
+m | Melee | high | 1 | royal champion @ Castle | A famous champion who fights every duel for the one he loves. | attack
+m | Melee | high | 2 | masked avenger @ Town house | A feared avenger who thinks of his violence as love. | attack
+m | Melee | high | 3 | retiree @ Garden cottage | A great fighter who keeps a cosy home ready for his beloved. | rest
+m | Ranged | low | 1 | trapper @ Cabin in the woods | A patient man who is good at waiting for what he wants. | idle
+m | Ranged | low | 2 | night watchman @ Town house | A lonely man who misses his old commander most at night. | idle
+m | Ranged | low | 3 | hunter @ Cabin in the woods | A quiet hunter who likes living where nobody can come between two people. | work
+m | Ranged | high | 1 | royal champion @ Castle | A celebrated archer who only cares whether one person is proud of him. | celebrate
+m | Ranged | high | 2 | royal huntsman @ Cabin in the woods | A master huntsman who never loses sight of what he follows. | work
+m | Ranged | high | 3 | bowyer @ Cabin in the woods | A gentle man who makes the finest bows and enjoys the peace. | leisure
+m | Magic | low | 1 | enchanter @ Workshop | A caring man who makes charms to keep loved ones safe. | work
+m | Magic | low | 2 | fortune teller @ Market | A lovestruck man who sees true love in everybody’s future. | talk
+m | Magic | low | 3 | hypnotist @ Theatre | A soft-spoken man whose gentle voice puts people under easily. | talk
+m | Magic | high | 1 | court wizard @ Castle | A powerful wizard who serves the court but belongs to somebody else. | work
+m | Magic | high | 2 | necromancer @ Graveyard | A devoted man who studies death so that love never has to end. | work
+m | Magic | high | 3 | enchanter @ Wizard’s tower | A great enchanter who wants to make a spell that lasts forever. | work
+m | Spirit | low | 1 | shrine keeper @ Sacred grove | A faithful man who prays every day for the same person. | work
+m | Spirit | low | 2 | fortune teller @ Market | A jealous man who warns his customers about rivals in love. | talk
+m | Spirit | low | 3 | ghost keeper @ Graveyard | A tender man who looks after ghosts because they never leave him. | talk
+m | Spirit | high | 1 | necromancer @ Graveyard | A master of the dead who brings parted lovers together again. | work
+m | Spirit | high | 2 | cult leader @ Old ruins | A lovestruck man whose followers worship the person he loves. | talk
+m | Spirit | high | 3 | exorcist @ Graveyard | A famous exorcist who drives out spirits that cling, though he clings himself. | work
+m | Leadership | low | 1 | night watch sergeant @ Town hall | A watchful man who wants to know where everybody is at night. | talk
+m | Leadership | low | 2 | theatre owner @ Theatre | A romantic man who only puts on plays about undying love. | talk
+m | Leadership | low | 3 | farm overseer @ Farm | A caring overseer who notices whether his workers have eaten and slept. | walk
+m | Leadership | high | 1 | captain of the guard @ Castle | A respected captain who finds it hard to guard anybody but his beloved. | work
+m | Leadership | high | 2 | royal adviser @ Castle | A jealous adviser who wants to be the only one the king hears. | talk
+m | Leadership | high | 3 | prison warden @ Prison | A gentle-voiced warden who likes that nobody can leave him. | walk
+m | Negotiation | low | 1 | butler @ Manor | An attentive man who loves knowing everything his master needs. | idle
+m | Negotiation | low | 2 | postmaster @ Post station | A lovesick man who waits for one letter among all the others. | idle
+m | Negotiation | low | 3 | flower seller @ Garden cottage | A sweet man who enjoys helping people say it with flowers. | talk
+m | Negotiation | high | 1 | royal adviser @ Castle | A soft-spoken adviser whose sweet words make important people nervous. | talk
+m | Negotiation | high | 2 | matchmaker @ Town house | A famous matchmaker who believes everybody has only one true love. | talk
+m | Negotiation | high | 3 | innkeeper @ Tavern | A charming host who remembers what every guest eats and how they sleep. | talk
+m | Intimidation | low | 1 | gatekeeper @ Castle | A smiling gatekeeper who scares people without ever raising his voice. | talk
+m | Intimidation | low | 2 | night watch sergeant @ Town hall | A sweet-mannered sergeant whom troublemakers quickly learn to fear. | work
+m | Intimidation | low | 3 | detective @ Town house | A suspicious man who asks gently until people tell him everything. | talk
+m | Intimidation | high | 1 | captain of the guard @ Castle | A frightening captain who sees a threat in everybody who comes close. | angry
+m | Intimidation | high | 2 | detective @ Town house | A renowned detective who understands crimes of jealousy better than anyone. | talk
+m | Intimidation | high | 3 | prison warden @ Prison | A feared warden who treats his prisoners with unsettling kindness. | talk
+m | Roguery | low | 1 | detective @ Town house | A clinging man who is good at following people without being seen. | walk
+m | Roguery | low | 2 | hypnotist @ Circus | A lonely man who enjoys having somebody’s full attention for a while. | talk
+m | Roguery | low | 3 | locksmith @ Workshop | A possessive man who likes good locks and keeping precious things safe. | idle
+m | Roguery | high | 1 | spy @ Castle | A master spy who still mostly watches over one person. | walk
+m | Roguery | high | 2 | hypnotist @ Theatre | A star hypnotist who could make anybody love him, but wants real love. | talk
+m | Roguery | high | 3 | forger @ Town house | A skilled forger who knows his beloved’s handwriting better than his own. | leisure
+m | Lore | low | 1 | detective @ Town house | A jealous man who mostly finds out who is unfaithful to whom. | walk
+m | Lore | low | 2 | novelist @ Town house | A lovestruck man who writes the same love story again and again. | work
+m | Lore | low | 3 | letter writer @ Town house | A romantic man who writes love letters for shy people. | work
+m | Lore | high | 1 | novelist @ Garden cottage | A famous novelist whose romances are all about his old commander. | work
+m | Lore | high | 2 | detective @ Town house | A brilliant detective who remembers every little thing about people. | work
+m | Lore | high | 3 | star watcher @ Wizard’s tower | A dreamy scholar who loves the stars because they stay forever. | work
+m | Doctor | low | 1 | apothecary @ Shop | A caring man who keeps close track of how his customers feel. | talk
+m | Doctor | low | 2 | herbalist @ Garden cottage | A gentle man who grows healing herbs and lives quietly. | leisure
+m | Doctor | low | 3 | nurse @ House of healing | A tender nurse who is a little sad when patients get well. | work
+m | Doctor | high | 1 | royal physician @ Castle | A great physician who watches over the queen’s health day and night. | work
+m | Doctor | high | 2 | nurse @ House of healing | A famous nurse who is happiest when somebody needs him completely. | work
+m | Doctor | high | 3 | herbalist @ Garden cottage | A master healer who learned it all to keep one person alive. | work
+m | Alchemy | low | 1 | potion maker @ Swamp hut | A lovesick man who makes simple love potions for a living. | work
+m | Alchemy | low | 2 | perfume maker @ Laboratory | A sentimental man who tries to recreate the scent of his beloved. | work
+m | Alchemy | low | 3 | food taster @ Castle | A devoted man who thinks risking his life for somebody is romantic. | idle
+m | Alchemy | high | 1 | perfume maker @ Laboratory | A celebrated perfumer whose sweet scents are a bit too strong. | work
+m | Alchemy | high | 2 | potion maker @ Swamp hut | A master of poisons who tries to make only medicine now. | work
+m | Alchemy | high | 3 | herbalist @ Garden cottage | A renowned herbalist who is happiest alone with his plants and memories. | rest
+m | Athletics | low | 1 | woodcutter @ Cabin in the woods | A hard-working man who chops wood when jealousy gets the better of him. | work
+m | Athletics | low | 2 | pearl diver @ Fishing village | A loving man who dives for pearls to give to one person. | work
+m | Athletics | low | 3 | gravekeeper @ Graveyard | A faithful man who respects couples that are buried together. | walk
+m | Athletics | high | 1 | pearl diver @ Fishing village | A famous diver who goes deeper than anybody for the perfect gift. | celebrate
+m | Athletics | high | 2 | dancer @ Theatre | A great dancer who dances only for one person in the crowd. | work
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A trusted guide who never lets anybody out of his sight. | walk
+m | Survival | low | 1 | trapper @ Cabin in the woods | A soft-spoken trapper who finds life alone harder than he expected. | rest
+m | Survival | low | 2 | lighthouse keeper @ Harbour | A loyal man who keeps a light burning for somebody’s return. | idle
+m | Survival | low | 3 | hunter @ Cabin in the woods | A caring man who hunts so that his neighbours eat well. | walk
+m | Survival | high | 1 | royal huntsman @ Cabin in the woods | A great huntsman who does not like sharing the forest with others. | angry
+m | Survival | high | 2 | dragon keeper @ Cave home | A fearless man who understands how dragons guard what they treasure. | work
+m | Survival | high | 3 | gem hunter @ Cave home | A famous gem hunter who is looking for the perfect ring stone. | walk
+m | Nature | low | 1 | gardener @ Garden cottage | A sweet man who gives his flowers all his attention. | work
+m | Nature | low | 2 | beekeeper @ Garden cottage | A gentle man who admires how bees live for their queen. | work
+m | Nature | low | 3 | herbalist @ Swamp hut | A lonely man who gathers herbs and dreams about his beloved. | walk
+m | Nature | high | 1 | gardener @ Garden cottage | A master gardener who cannot stand anybody else touching his roses. | angry
+m | Nature | high | 2 | potion maker @ Swamp hut | A gifted potion maker whose helpful brews and poisons grow side by side. | work
+m | Nature | high | 3 | tea master @ Terraced hill | A famous tea master who loves quiet moments for just two people. | leisure
+m | Animal Handling | low | 1 | pigeon keeper @ Town house | A clinging man who likes pigeons because they always come back. | work
+m | Animal Handling | low | 2 | beekeeper @ Garden cottage | A sweet man who is calmer since he started keeping bees. | rest
+m | Animal Handling | low | 3 | dog trainer @ Village | A loving man who feels that dogs understand his kind of devotion. | work
+m | Animal Handling | high | 1 | falconer @ Beast yard | A great falconer whose birds obey him and nobody else. | work
+m | Animal Handling | high | 2 | dog trainer @ Village | A famous trainer of guard dogs who teaches them to protect one person. | work
+m | Animal Handling | high | 3 | snake charmer @ Market | A soft-voiced man who can calm the deadliest snakes. | work
+m | Cooking | low | 1 | butler @ Manor | A doting butler who does not let anybody else serve his master. | idle
+m | Cooking | low | 2 | food taster @ Castle | A watchful man who trusts nobody near his lady’s food. | angry
+m | Cooking | low | 3 | sweet maker @ Shop | A loving man who enjoys making sweets for couples. | work
+m | Cooking | high | 1 | cake maker @ Bakery | A master baker who makes wedding cakes and dreams of his own wedding. | work
+m | Cooking | high | 2 | palace cook @ Castle | A celebrated cook who believes that feeding somebody is love. | work
+m | Cooking | high | 3 | sweet maker @ Bakery | A famous sweet maker who saves his best sweets for one person. | work
+m | Mining | low | 1 | sculptor @ Art studio | A lovestruck man who carves the same face over and over. | work
+m | Mining | low | 2 | gem hunter @ Cave home | A possessive man who finds it hard to sell the gems he finds. | rest
+m | Mining | low | 3 | builder @ Village | A hopeful man who builds houses and saves for a home for two. | talk
+m | Mining | high | 1 | sculptor @ Art studio | A great sculptor who wants his love to last in stone. | work
+m | Mining | high | 2 | gem cutter @ Workshop | A renowned gem cutter who makes stones for engagement rings. | leisure
+m | Mining | high | 3 | tunnel builder @ Town house | A master tunnel builder who secretly digs towards his beloved’s home. | work
+m | Smithing | low | 1 | locksmith @ Workshop | A caring man who worries whether people’s doors are safely locked. | work
+m | Smithing | low | 2 | goldsmith @ Workshop | A romantic man who is happy making wedding rings all day. | work
+m | Smithing | low | 3 | weaponsmith @ Workshop | A sweet-natured smith who makes good knives and likes them sharp. | work
+m | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who made a ring and waits for the answer. | idle
+m | Smithing | high | 2 | enchanter @ Wizard’s tower | A master enchanter who makes rings that tell lovers where the other is. | work
+m | Smithing | high | 3 | weaponsmith @ Workshop | A great weaponsmith who puts all his love into every blade. | work
+m | Crafting | low | 1 | toymaker @ Workshop | A gentle man who makes dolls that look like his old commander. | work
+m | Crafting | low | 2 | candle maker @ Workshop | A romantic man who makes candles for quiet evenings together. | work
+m | Crafting | low | 3 | coffin maker @ Graveyard | A tender man who makes coffins for couples and finds them romantic. | work
+m | Crafting | high | 1 | golem maker @ Wizard’s tower | A lonely genius who builds companions that will never leave him. | work
+m | Crafting | high | 2 | clockmaker @ Workshop | A master clockmaker who counts the time spent apart from his beloved. | work
+m | Crafting | high | 3 | carpenter @ Workshop | A famous carpenter who is content making fine furniture for married couples. | work
+m | Tailoring | low | 1 | tailor @ Shop | A devoted tailor who knows one person’s measurements by heart. | work
+m | Tailoring | low | 2 | housekeeper @ Manor | A doting man who looks after a household as if it were his own. | walk
+m | Tailoring | low | 3 | weaver @ Workshop | A quiet man who weaves warm blankets and feels at peace. | work
+m | Tailoring | high | 1 | tapestry weaver @ Workshop | A great weaver who puts his years with the company into tapestries. | work
+m | Tailoring | high | 2 | tailor @ Shop | A famous tailor who hates making others look good for his beloved. | angry
+m | Tailoring | high | 3 | weaver @ Village | A master weaver whom the village likes, though he frightens people a little. | talk
+m | Artistry | low | 1 | painter @ Art studio | A lovesick painter who can only paint one person well. | work
+m | Artistry | low | 2 | poet @ Garden cottage | A lovestruck man who writes a love poem every day. | work
+m | Artistry | low | 3 | goldsmith @ Workshop | A sentimental man who makes lockets for people who miss somebody. | leisure
+m | Artistry | high | 1 | painter @ Art studio | A celebrated painter who will not sell portraits of his beloved. | angry
+m | Artistry | high | 2 | poet @ Garden cottage | A famous poet whose love poems are beautiful and a little frightening. | work
+m | Artistry | high | 3 | goldsmith @ Workshop | A great goldsmith who makes matching jewellery for couples. | work
+w | Melee | low | 1 | night watchman @ Town house | A sleepless woman who feels better when she checks that all is safe. | walk
+w | Melee | low | 2 | weaponsmith @ Workshop | A sweet woman who loves sharp blades and makes them well. | leisure
+w | Melee | low | 3 | masked avenger @ Town house | A lovestruck woman who protects unhappy lovers with her blade. | attack
+w | Melee | high | 1 | masked avenger @ Town house | A deadly avenger who makes her beloved’s enemies disappear. | attack
+w | Melee | high | 2 | royal champion @ Castle | A giggling champion whose opponents are afraid of her. | celebrate
+w | Melee | high | 3 | retiree @ Town house | A legendary fighter who retired to live close to the one she loves. | leisure
+w | Ranged | low | 1 | trapper @ Cabin in the woods | A cheerful trapper who is happy when something stays where she wants it. | celebrate
+w | Ranged | low | 2 | night watchman @ Town house | A jealous woman who watches the street to see who visits whom. | idle
+w | Ranged | low | 3 | falconer @ Castle | A doting woman who spoils her falcon and wants it to herself. | leisure
+w | Ranged | high | 1 | royal champion @ Castle | A famous archer who shoots best when she is jealous. | attack
+w | Ranged | high | 2 | royal huntsman @ Cabin in the woods | A master huntress who enjoys the long chase most of all. | walk
+w | Ranged | high | 3 | falconer @ Castle | A renowned falconer who uses her birds to look for her beloved. | idle
+w | Magic | low | 1 | witch @ Swamp hut | A lovesick witch who sells love charms to the villages nearby. | work
+w | Magic | low | 2 | fortune teller @ Market | A giggling fortune teller who loves hearing about other people’s romances. | talk
+w | Magic | low | 3 | enchanter @ Workshop | A devoted woman who enchants keepsakes so that lovers feel close. | work
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who curses anybody who comes between lovers. | angry
+w | Magic | high | 2 | necromancer @ Graveyard | A great necromancer who does not accept that death parts people. | work
+w | Magic | high | 3 | enchanter @ Wizard’s tower | A famous enchantress who protects her beloved with spells from far away. | work
+w | Spirit | low | 1 | shrine keeper @ Sacred grove | A sweet woman who enjoys looking after a shrine for lovers. | walk
+w | Spirit | low | 2 | curse breaker @ Town house | A caring woman who breaks curses, and mostly finds jealousy behind them. | work
+w | Spirit | low | 3 | ghost keeper @ Graveyard | A lonely woman who is glad to have ghosts for company. | talk
+w | Spirit | high | 1 | ghost keeper @ Graveyard | A famous ghost keeper who understands spirits that cannot let go. | work
+w | Spirit | high | 2 | necromancer @ Graveyard | A master of spirits who plans to stay with her beloved after death. | leisure
+w | Spirit | high | 3 | cult leader @ Old ruins | A lovestruck woman who has turned her love into a religion. | celebrate
+w | Leadership | low | 1 | night watch sergeant @ Town hall | A sweet sergeant who fusses over her watchmen and scares them too. | talk
+w | Leadership | low | 2 | theatre owner @ Theatre | A jealous theatre owner who cannot bear her actors leaving her. | angry
+w | Leadership | low | 3 | harbour master @ Harbour | A longing woman who checks every ship for the one she loves. | walk
+w | Leadership | high | 1 | captain of the guard @ Castle | A brilliant captain who guards the queen as jealously as a lover. | work
+w | Leadership | high | 2 | prison warden @ Prison | A sweet-voiced warden who takes good care of everybody she locks up. | walk
+w | Leadership | high | 3 | lord @ Manor | A powerful lady who refuses every suitor because her heart is taken. | talk
+w | Negotiation | low | 1 | flower seller @ Garden cottage | A lovestruck woman who is happy among her flowers. | idle
+w | Negotiation | low | 2 | butler @ Manor | A devoted woman who runs the house and distrusts every visitor. | idle
+w | Negotiation | low | 3 | postmaster @ Post station | A curious woman who finds it hard not to read love letters. | leisure
+w | Negotiation | high | 1 | matchmaker @ Town house | A famous matchmaker who does not allow her couples to part. | talk
+w | Negotiation | high | 2 | dressmaker to the rich @ Town house | A charming dressmaker who hears all the gossip about love affairs. | talk
+w | Negotiation | high | 3 | royal adviser @ Castle | A gentle adviser who quietly gets rid of her rivals at court. | idle
+w | Intimidation | low | 1 | detective @ Town house | A smiling detective who frightens cheating husbands into telling the truth. | talk
+w | Intimidation | low | 2 | gatekeeper @ Castle | A possessive gatekeeper who treats the castle as hers to protect. | angry
+w | Intimidation | low | 3 | masked avenger @ Town house | A sweet-voiced avenger who usually only needs to talk to people. | talk
+w | Intimidation | high | 1 | crime lord @ Manor | A sweet crime lord whose enemies all have accidents. | rest
+w | Intimidation | high | 2 | prison warden @ Prison | A feared warden who demands complete devotion from her guards. | work
+w | Intimidation | high | 3 | cult leader @ Old ruins | A frightening leader who teaches that love means giving up everything else. | talk
+w | Roguery | low | 1 | fortune teller @ Cave home | A sly woman who secretly learns about her customers beforehand. | talk
+w | Roguery | low | 2 | hypnotist @ Circus | A giggling hypnotist who loves being on stage with her volunteers. | celebrate
+w | Roguery | low | 3 | detective @ Town house | A nosy woman who enjoys being paid to follow people. | walk
+w | Roguery | high | 1 | hypnotist @ Theatre | A famous hypnotist who is tempted to use her gift on her beloved. | idle
+w | Roguery | high | 2 | spy @ Castle | A great spy whom nobody suspects because she seems so sweet. | talk
+w | Roguery | high | 3 | detective @ Town house | A masterful detective who can find anybody who tries to hide. | work
+w | Lore | low | 1 | novelist @ Garden cottage | A dreamy woman who writes romances with only happy endings. | work
+w | Lore | low | 2 | letter writer @ Town house | A lovestruck woman who writes too much feeling into other people’s letters. | work
+w | Lore | low | 3 | detective @ Town house | A jealous woman who sees an affair behind every case. | angry
+w | Lore | high | 1 | novelist @ Garden cottage | A bestselling novelist whose rivals in love always die in her books. | work
+w | Lore | high | 2 | detective @ Town house | A famous detective who solves murders because she thinks like the killer. | idle
+w | Lore | high | 3 | historian @ Library | A respected historian who writes the life story of her old commander. | work
+w | Doctor | low | 1 | nurse @ House of healing | A loving nurse who is good at her work and likes being needed. | work
+w | Doctor | low | 2 | herbalist @ Garden cottage | A caring woman who makes teas that help people sleep. | work
+w | Doctor | low | 3 | apothecary @ Shop | A sweet shopkeeper who asks her customers too many personal questions. | talk
+w | Doctor | high | 1 | nurse @ House of healing | A renowned nurse who will not let anybody else tend her patients. | angry
+w | Doctor | high | 2 | herbalist @ Swamp hut | A great herbalist who lives far away so that jealousy cannot tempt her. | walk
+w | Doctor | high | 3 | royal physician @ Castle | A brilliant physician who still worries most about her old commander’s health. | work
+w | Alchemy | low | 1 | witch @ Swamp hut | A lonely witch who hopes to brew a love potion that truly works. | work
+w | Alchemy | low | 2 | potion maker @ Laboratory | A cheerful woman who makes strengthening potions for tired people. | work
+w | Alchemy | low | 3 | perfume maker @ Laboratory | A lovestruck woman who makes sweet perfumes for people in love. | leisure
+w | Alchemy | high | 1 | potion maker @ Laboratory | A great potion maker who searches for a way to live forever together. | work
+w | Alchemy | high | 2 | witch @ Swamp hut | A famous witch whom people respect and are careful not to upset. | idle
+w | Alchemy | high | 3 | perfume maker @ Laboratory | A celebrated perfumer who keeps her finest scent for one person only. | work
+w | Athletics | low | 1 | pearl diver @ Fishing village | A happy diver who likes the quiet under the sea. | rest
+w | Athletics | low | 2 | charcoal burner @ Cabin in the woods | A patient woman who tends her fires and thinks about her beloved. | rest
+w | Athletics | low | 3 | dancer @ Theatre | A jealous dancer who does not like sharing the stage. | angry
+w | Athletics | high | 1 | dancer @ Theatre | A famous dancer who is adored by everybody but wants only one person. | work
+w | Athletics | high | 2 | pearl diver @ Fishing village | A great diver who keeps the most beautiful pearls for her wedding. | celebrate
+w | Athletics | high | 3 | masseur @ Hot spring | A gifted masseuse who can feel how well somebody has slept. | work
+w | Survival | low | 1 | trapper @ Cabin in the woods | A sweet woman who is proud of living well by her traps. | work
+w | Survival | low | 2 | hermit @ Cabin in the woods | A devoted woman who needs nobody in the world except one person. | leisure
+w | Survival | low | 3 | lighthouse keeper @ Harbour | A faithful woman who is good at waiting and never gives up hope. | idle
+w | Survival | high | 1 | dragon keeper @ Cave home | A loving keeper whose dragon is as jealous as she is. | work
+w | Survival | high | 2 | royal huntsman @ Castle | A famous huntress who can track anybody, not only animals. | walk
+w | Survival | high | 3 | hermit @ Cabin in the woods | A master of the wild who lives alone to keep others safe. | rest
+w | Nature | low | 1 | flower seller @ Garden cottage | A romantic woman who grows red roses for people in love. | work
+w | Nature | low | 2 | potion maker @ Swamp hut | A sweet woman who knows which plants heal and which ones harm. | work
+w | Nature | low | 3 | bird keeper @ Sacred grove | A gentle woman who cares for lovebirds that stay together for life. | work
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous breeder who names every new flower after her beloved. | work
+w | Nature | high | 2 | potion maker @ Swamp hut | A great potion maker who is proud that her medicines save lives. | celebrate
+w | Nature | high | 3 | tea master @ Terraced hill | A renowned tea master who serves only one guest at a time. | leisure
+w | Animal Handling | low | 1 | snake charmer @ Market | A giggling woman who cuddles dangerous snakes and earns a living by it. | work
+w | Animal Handling | low | 2 | pigeon keeper @ Town house | A lovesick woman who sends a pigeon to her beloved every day. | work
+w | Animal Handling | low | 3 | beekeeper @ Garden cottage | A sweet woman who loves her bees and lives a quiet life. | walk
+w | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who feels that snakes are easier than people. | rest
+w | Animal Handling | high | 2 | dragon keeper @ Cave home | A fearless keeper who treats her dragons as tenderly as a lover. | work
+w | Animal Handling | high | 3 | falconer @ Castle | A great falconer who gets jealous when her birds like somebody else. | angry
+w | Cooking | low | 1 | maid @ Manor | A doting maid who knows her lady’s favourite dishes and moods. | talk
+w | Cooking | low | 2 | sweet maker @ Bakery | A lovestruck woman who is happy making sweets all day. | work
+w | Cooking | low | 3 | food taster @ Castle | A devoted woman who likes sharing every meal with her king. | leisure
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who envies every bride she bakes for. | work
+w | Cooking | high | 2 | palace cook @ Castle | A great cook who allows nobody else in her kitchen. | angry
+w | Cooking | high | 3 | sweet maker @ Shop | A celebrated sweet maker whose customers love her and fear her temper. | talk
+w | Mining | low | 1 | sculptor @ Art studio | A lonely woman who carves statues and talks to them. | talk
+w | Mining | low | 2 | stonemason @ Graveyard | A tender woman who carves words of love on gravestones. | work
+w | Mining | low | 3 | gem hunter @ Cave home | A happy gem hunter who thinks of her beloved with every find. | celebrate
+w | Mining | high | 1 | sculptor @ Art studio | A famous sculptor who fills the city with statues of her beloved. | work
+w | Mining | high | 2 | gem cutter @ Workshop | A master gem cutter who will not rest until a stone is perfect. | work
+w | Mining | high | 3 | stonemason @ Graveyard | A great stonemason who has already made a shared grave for two. | rest
+w | Smithing | low | 1 | locksmith @ Workshop | A clinging woman who makes strong locks and likes keeping the keys. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | A dreamy woman who makes wedding rings and tries them all on. | leisure
+w | Smithing | low | 3 | enchanter @ Wizard’s tower | A caring woman who makes small protective charms for travellers. | work
+w | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchantress who makes rings that bind two people for life. | work
+w | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith who refuses to make gifts for secret lovers. | angry
+w | Smithing | high | 3 | weaponsmith @ Workshop | A renowned smith who makes weapons to keep her beloved safe. | work
+w | Crafting | low | 1 | toymaker @ Workshop | A sweet woman who sews dolls and enjoys their company. | leisure
+w | Crafting | low | 2 | candle maker @ Workshop | A hopeful woman who lights a candle for her beloved every night. | idle
+w | Crafting | low | 3 | puppeteer @ Theatre | A possessive woman who likes that puppets do what she wants. | work
+w | Crafting | high | 1 | toymaker @ Workshop | A famous doll maker whose dolls look almost alive. | work
+w | Crafting | high | 2 | golem maker @ Wizard’s tower | A brilliant woman who builds golems to guard the one she loves. | work
+w | Crafting | high | 3 | instrument maker @ Workshop | A master instrument maker who gives her instruments a sweet, sad sound. | work
+w | Tailoring | low | 1 | maid @ Manor | A devoted maid who does not like other servants near her mistress. | angry
+w | Tailoring | low | 2 | weaver @ Village | A gentle weaver who has found friends in the village, to her surprise. | talk
+w | Tailoring | low | 3 | tailor @ Shop | A loving woman who sews warm clothes for her old commander. | work
+w | Tailoring | high | 1 | tapestry weaver @ Workshop | A great weaver whose tapestries show the love stories of old. | work
+w | Tailoring | high | 2 | dressmaker to the rich @ Town house | A famous dressmaker who is best at wedding dresses. | work
+w | Tailoring | high | 3 | weaver @ Village | A master weaver who believes in the red thread of fate. | rest
+w | Artistry | low | 1 | novelist @ Garden cottage | A lovestruck woman who writes about the life she wants with her beloved. | leisure
+w | Artistry | low | 2 | sculptor @ Art studio | A jealous sculptor who does not like people staring at her statues. | angry
+w | Artistry | low | 3 | singer @ Theatre | A sweet-voiced singer who sings love songs meant for one person. | work
+w | Artistry | high | 1 | cake maker @ Bakery | A celebrated cake maker who decorates every cake with great love. | leisure
+w | Artistry | high | 2 | sculptor @ Art studio | A great sculptor who is never satisfied with her statue of her beloved. | work
+w | Artistry | high | 3 | novelist @ Garden cottage | A famous novelist whose readers love how intense her romances are. | work

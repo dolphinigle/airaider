@@ -499,9 +499,9 @@
 | 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job and home; **no zone** (4187) | 39,690 | **made** (E-0778 `lives.py`, `lives/`), a skill and level at a time |
 | 4 | **The concept of each life** (the designer, 4194) | a row of table 3: one plain sentence, who this person is in this job and why it is right for them: "a haughty ojou-sama who learns that cooking is rewarding". **Only the simple idea, no clever details; those are the letter's** (4207) | 39,690 | **being written** (E-0778 `concepts.py all`, `concepts/`; accepted, 4211) |
 | 5 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer (E-0778 `letters.py`): five made, **accepted** (4220) |
-| 6 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
-| 7 | What I do now | a row of table 4, written from its concept | 39,690 | the same run |
-| 8 | Memories of your fort | archetype, gender, kind of memory, version | 30,240 | the same run |
+| 6 | Greetings, farewells | archetype, gender, version | 6,300 | **being written** (E-0778 `bulk.py`, 4224) |
+| 7 | What I do now | a row of table 4, written from its concept | 39,690 | **being written** (E-0778 `bulk.py`, 4224) |
+| 8 | Memories of your fort | archetype, gender, kind of memory, version | 30,240 | **being written** (E-0778 `bulk.py`, 4224) |
 | 9 | **Newspaper titles** (the designer, 4212) | a job, five general titles: "{name} Retires and Takes Up Farming" | 1,310 | **written** (E-0778 `titles.py`, `titles.txt`), **accepted** (4221) |
 | 9b | Newspaper titles for coming back (4221) | a job they leave, five general titles: "{name} Leaves the Farm and Rejoins the Company" | 1,310 | written (`titles-back.txt`) |
 | 9c | Merc comments on retiring and coming back (4222) | archetype, gender, moment: three lines | about 8,600 | being tried (E-0684, group `retire`) |

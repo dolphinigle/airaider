@@ -56,6 +56,8 @@ The first round of the same events, written before the rules below, is kept unde
 
 **Fix the class, not the instance** (AGENTS.md). A failed story is a symptom; find the line of the brief (or of a core document) that invited it. Over-specified pictures came from a splash rule ("two or three props that say whose place it is") applied to event pictures (point 1734).
 
+**A big run** goes by the [big-write skill](../../.claude/skills/big-write/SKILL.md): when to cache, bare answers, one writer who writes a lot (D-1103 point 4224).
+
 ### Checking it
 
 1. **Render every touched prompt in full and cold-read it:** `npm run -s cli -- prompts` for the game's calls; a zero-context reader explains every input and output field, and what it cannot explain is a bug (D-1214).

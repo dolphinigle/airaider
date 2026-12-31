@@ -110,6 +110,8 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 
 ## Art rules (designer)
 
+**A big writing run (thousands of texts): [big-write skill](.claude/skills/big-write/SKILL.md) before the script (D-1103 point 4224).**
+
 **The art archive is the designer's Google Drive, `Archives/airaider` (D-1103 point 2644): finished sets go there by the [cleanup skill](.claude/skills/cleanup/SKILL.md) or [to-webp](.claude/skills/to-webp/SKILL.md), and come back with `python3 tools/art-archive/cold.py restore <set> --to <new folder>`. Nothing new goes to Backblaze,** where only the sets that `cold.py list` marks "not moved yet" and the first unit-art originals (D-1269) still lie; `restore` finds a set wherever it is, and the [guide](tools/art-archive/README.md) has the way to those originals. Report what was stored: the set's name, count, bytes, and one file tested back. Keep game-ready WebPs in the assets repo. Never print a token or key, use the machine's default Google or AWS account, upload raw trees, or infer permission to delete local files. Before replay, restore missing originals by hash. Keep prior holds and the one-vision-call rule.
 
 **Elite enemies have independent concepts (D-1257).** Author each elite as an entirely different concept within its enemy type and archetype, with its own visual identity and poses. Shared faction and role cues stay coherent. Adding equipment, ornaments, size or palette changes to the ordinary enemy does not satisfy this rule. The legacy elite builder reproduces earlier derived designs; review and replace those concepts before future elite draws. Existing images stay preserved until a redraw is requested.

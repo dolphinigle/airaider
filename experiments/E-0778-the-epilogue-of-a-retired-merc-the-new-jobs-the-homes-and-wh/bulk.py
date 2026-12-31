@@ -9,7 +9,7 @@ from lives import ENT
 from concepts import file
 from letters import MEM, tone, WHO
 H = os.path.dirname(os.path.abspath(__file__)); RAW = H + '/raw/bulk'; OUT = H + '/texts'; TURNS = ('who', 'low', 'high')
-KID = re.compile(r"\b(child(ren|hood)?|kids?|orphans?|cradles?|bab(y|ies)|boys?|girls?|toddlers?|teen\w*|cubs?|puppies|puppy|kittens?|foals?|lambs?|calf|calves|chicks|ducklings?|piglets?|school(s|boy|girl)?)\b", re.I)
+KID = re.compile(r"\b(child(ren|hood)?|kids?|orphans?|cradles?|bab(y|ies)|boys?|girls?|toddlers?|teen\w*|cubs?|puppies|puppy|kittens?|foals?|lambs?|calf|calves|chicks|ducklings?|piglets?|schoolboys?|schoolgirls?)\b", re.I)
 FAMILY = ('birth', 'child-home', 'child-home-parent'); K = [k for k in MEM if k != 'joined']
 def rows(a, g, t):
     """(id, kind, what the writer is given)"""
@@ -99,6 +99,7 @@ def call(a, u, s, new):
             if 'No conversation found' in m or 'already in use' in m: raise LookupError(m[:100])
             time.sleep(600 if 'limit' in m.lower() else 20)
 def run(a):
+    while not os.path.exists(f'{H}/concepts/{file(a)}.txt'): time.sleep(20)   # its concepts are still being written
     D = f'{RAW}/{file(a)}'; os.makedirs(D, exist_ok=True); s = None; bad = []; line = [] 
     J = [(g, t) for g in ENT[a][0] for t in TURNS]; done = [os.path.exists(f'{D}/{g}-{t}.out') for g, t in J]
     if all(done) and os.path.exists(D + '/mend.out'): return
@@ -128,15 +129,18 @@ def texts(a):
             R = rows(a, g, t); T = answers(open(f'{D}/{g}-{t}.out').read()); T |= {i: x for (h, i), x in M.items() if h == g and i in {r[0] for r in R}}
             o += [(g, i, k, T.get(i, '')) for i, k, _ in R]; E += [(g, i, e, T.get(i, '')) for i, e in faults(R, T).items()]
     return o, E
+def money(U):
+    """the CLI's price of a resumed call counts the whole conversation, so this counts each call by itself (Opus list price: 4 new, 5 stored, 0.4 from the store, 20 written, a million tokens)"""
+    return sum(u['new'] * 4 + u['write'] * 5 + u['read'] * .4 + u['out'] * 20 for u in U) / 1e6
 def check(a):
     o, E = texts(a); os.makedirs(OUT, exist_ok=True); json.dump([list(x) for x in o], open(f'{OUT}/{file(a)}.json', 'w'), ensure_ascii=False, indent=0); return f'{len(o)} texts, {len(E)} still wrong {[(x[0], x[1], x[2]) for x in E[:4]]}'
 if __name__ == '__main__':
     A = [x for x in sys.argv[1:] if not x.startswith('--') and not x.isdigit()]; W = A[0].split(',') if A else list(ENT); at = int(sys.argv[sys.argv.index('--at') + 1]) if '--at' in sys.argv else 6
     ready = [a for a in W if os.path.exists(f'{H}/concepts/{file(a)}.txt')]
     if '--count' in sys.argv:
-        U = [json.load(open(f'{RAW}/{d}/{f}')) for d in os.listdir(RAW) for f in os.listdir(f'{RAW}/{d}') if f.endswith('.use')]; print(sum(os.path.exists(f'{RAW}/{file(a)}/mend.out') for a in W), 'of', len(W), 'archetypes,', len(U), f"calls, ${sum(u['usd'] for u in U):.2f}, {sum(u['out'] for u in U):,} tokens written, {sum(u['write'] + u['new'] for u in U):,} read new, {sum(u['read'] for u in U):,} from the cache"); sys.exit()
+        U = [json.load(open(f'{RAW}/{d}/{f}')) for d in os.listdir(RAW) for f in os.listdir(f'{RAW}/{d}') if f.endswith('.use')]; print(sum(os.path.exists(f'{RAW}/{file(a)}/mend.out') for a in W), 'of', len(W), 'archetypes,', len(U), f"calls, ${money(U):.2f}, {sum(u['out'] for u in U):,} tokens written, {sum(u['write'] + u['new'] for u in U):,} read new, {sum(u['read'] for u in U):,} from the cache"); sys.exit()
     if '--check' in sys.argv: [print(a, check(a)) for a in W if os.path.exists(f'{RAW}/{file(a)}/mend.out')]; sys.exit()
-    if len(ready) < len(W): print('no concepts yet:', len(W) - len(ready))
+    print(len(ready), 'of', len(W), 'have their concepts', flush=True)
     with ThreadPoolExecutor(at) as ex:
-        for x in [ex.submit(run, a) for a in ready]: x.result()
-    print('ALL DONE', len(ready))
+        for x in [ex.submit(run, a) for a in sorted(W, key=lambda a: a not in ready)]: x.result()
+    print('ALL DONE', len(W))

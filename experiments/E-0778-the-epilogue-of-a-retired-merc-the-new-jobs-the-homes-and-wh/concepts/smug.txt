@@ -2,7 +2,7 @@ m | Melee | low | 1 | sword teacher @ Fighting school | A smug man who enjoys te
 m | Melee | low | 2 | pirate @ Ship | A self-satisfied pirate who thinks he is cleverer than his captain. | idle
 m | Melee | low | 3 | bouncer @ Tavern | A calm bouncer whom no drunk can ever upset. | idle
 m | Melee | high | 1 | arena champion @ Arena | A champion who always knew he would win and loves being proved right. | celebrate
-m | Melee | high | 2 | sword teacher @ Fighting school | A famous teacher who praises grown swordsmen as if they were children. | talk
+m | Melee | high | 2 | sword teacher @ Fighting school | A famous teacher who praises grown swordsmen as if they were beginners. | talk
 m | Melee | high | 3 | rich idler @ Manor | A rich man who thinks not working is the cleverest thing he ever did. | rest
 m | Ranged | low | 1 | gunsmith @ Workshop | A gunsmith who does decent work and thinks it is brilliant. | work
 m | Ranged | low | 2 | trapper @ Cabin in the woods | A trapper who likes outwitting animals and is sometimes outwitted himself. | walk
@@ -148,7 +148,7 @@ w | Spirit | low | 3 | exorcist @ Graveyard | An exorcist who argues with ghosts
 w | Spirit | high | 1 | high priest @ Temple | A high priest who is sure the gods agree with her. | talk
 w | Spirit | high | 2 | exorcist @ Graveyard | A great exorcist whom even the worst demons cannot rattle. | work
 w | Spirit | high | 3 | cult leader @ Old ruins | A cult leader who loves being admired but misses honest disagreement. | idle
-w | Leadership | low | 1 | village elder @ Village | A village elder who treats the whole village a little like children. | talk
+w | Leadership | low | 1 | village elder @ Village | A village elder who treats the whole village a little like pupils. | talk
 w | Leadership | low | 2 | harbour master @ Harbour | A harbour master who runs a small harbour well and knows it. | work
 w | Leadership | low | 3 | ringmaster @ Circus | A ringmaster who enjoys her own voice as much as the crowd does. | work
 w | Leadership | high | 1 | governor @ Castle | A governor who rules well as long as somebody checks her plans. | work
@@ -181,7 +181,7 @@ w | Lore | high | 3 | antique dealer @ Shop | A respected antique dealer who lov
 w | Doctor | low | 1 | doctor @ House of healing | A good doctor who cannot resist saying that she warned her patients. | talk
 w | Doctor | low | 2 | apothecary @ Shop | An apothecary who knows everyone’s ailments and enjoys being needed. | work
 w | Doctor | low | 3 | masseur @ Hot spring | A masseur who has found pleasant, unhurried work that suits her. | work
-w | Doctor | high | 1 | royal physician @ Castle | A royal physician who treats the king like a silly boy, and he allows it. | work
+w | Doctor | high | 1 | royal physician @ Castle | A royal physician who treats the king like a silly man, and he allows it. | work
 w | Doctor | high | 2 | surgeon @ House of healing | A great surgeon who stays perfectly calm when everyone else panics. | work
 w | Doctor | high | 3 | masseur @ Hot spring | A famous masseur who enjoys having powerful people at her mercy. | work
 w | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who judges everyone by how they smell. | work

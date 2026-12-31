@@ -1,0 +1,252 @@
+m | Melee | low | 1 | weaponsmith @ Workshop | A tense man who makes good weapons and is glad he no longer uses them. | work
+m | Melee | low | 2 | monster hunter @ Open road | A fierce man who hunts monsters alone, so that no friend gets hurt. | attack
+m | Melee | low | 3 | retiree @ Fishing village | A former fighter who is learning to live a quiet life by the sea. | rest
+m | Melee | high | 1 | weaponsmith @ Workshop | A famous weaponsmith who finds that heavy hammering keeps him calm. | work
+m | Melee | high | 2 | monster hunter @ Open road | A famous monster hunter who still loses himself in every fight. | attack
+m | Melee | high | 3 | retiree @ Fishing village | A feared fighter who has put down his weapon for good. | idle
+m | Ranged | low | 1 | bowyer @ Cabin in the woods | A tense man who makes bows and enjoys the slow, careful work. | work
+m | Ranged | low | 2 | monster hunter @ Open road | A man who hunts monsters from far away, because that keeps his head clear. | attack
+m | Ranged | low | 3 | forest warden @ Cabin in the woods | A man of few words who walks the forest and likes the quiet. | walk
+m | Ranged | high | 1 | bowyer @ Cabin in the woods | A master bowyer who lives alone and works best without company. | work
+m | Ranged | high | 2 | gunsmith @ Workshop | A renowned gunsmith who is very strict about safety in his workshop. | angry
+m | Ranged | high | 3 | monster hunter @ Open road | A great hunter who is proud that he now stays calm when he shoots. | celebrate
+m | Magic | low | 1 | furnace mage @ Workshop | A hot-tempered man who keeps a furnace burning and is good at it. | work
+m | Magic | low | 2 | curse breaker @ Graveyard | A troubled man who helps people who are cursed, because he understands them. | talk
+m | Magic | low | 3 | flying carpet weaver @ Shop | A restless man who finds that weaving carpets keeps his hands calm. | work
+m | Magic | high | 1 | star watcher @ Wizard’s tower | A tense man who studies the stars and finds peace in the quiet nights. | idle
+m | Magic | high | 2 | furnace mage @ Workshop | A master of fire who can control the hottest furnace, and is proud of that. | work
+m | Magic | high | 3 | curse breaker @ Graveyard | A famous curse breaker who still looks for a cure for his own rage. | work
+m | Spirit | low | 1 | hermit @ Cabin in the woods | A dangerous man who lives alone and feels safer that way. | idle
+m | Spirit | low | 2 | monk @ Temple | A violent man who becomes a monk to find some peace. | work
+m | Spirit | low | 3 | druid @ Sacred grove | A tense man who looks after a small grove and feels calm among the trees. | walk
+m | Spirit | high | 1 | hermit @ Mountain hut | A wise hermit who has learned to live with his rage. | rest
+m | Spirit | high | 2 | tea master @ Terraced hill | A former berserker who is now known everywhere for his calm tea ceremonies. | work
+m | Spirit | high | 3 | druid @ Sacred grove | A great druid who accepts that he has something wild in him. | work
+m | Leadership | low | 1 | farm overseer @ Farm | A gruff man who runs a farm and does the heavy work himself. | leisure
+m | Leadership | low | 2 | mine foreman @ Mining town | A foreman of few words who makes sure that all his miners come home safe. | work
+m | Leadership | low | 3 | dock foreman @ Harbour | A foreman who shouts all day and worries that he was too hard. | angry
+m | Leadership | high | 1 | mine foreman @ Mining town | A foreman in charge of a huge mine, who feels responsible for every worker. | work
+m | Leadership | high | 2 | abbot @ Temple | A respected abbot who teaches angry people how to live with their anger. | talk
+m | Leadership | high | 3 | retiree @ Hot spring | A great leader who is relieved that nobody needs his orders any more. | rest
+m | Negotiation | low | 1 | flower seller @ Garden cottage | A rough man who sells flowers and likes making people happy. | idle
+m | Negotiation | low | 2 | postmaster @ Post station | A man of few words who runs a post station and likes hearing people talk. | idle
+m | Negotiation | low | 3 | retiree @ Fishing village | A lonely man who enjoys simple talk with his new neighbours. | talk
+m | Negotiation | high | 1 | retiree @ Hot spring | A man who ended many quarrels and now wants only peace for himself. | rest
+m | Negotiation | high | 2 | mine owner @ Mining town | A rich mine owner who says little, pays fairly and is respected for it. | walk
+m | Negotiation | high | 3 | harbour master @ Harbour | A master of a great harbour who settles every dispute without a fight. | talk
+m | Intimidation | low | 1 | mine foreman @ Mining town | A scary foreman who wishes that his miners were less afraid of him. | idle
+m | Intimidation | low | 2 | retiree @ Fishing village | A frightening man who is slowly making friends in his village. | talk
+m | Intimidation | low | 3 | gatekeeper @ Castle | A grim gatekeeper who rarely has to fight, and is glad about it. | idle
+m | Intimidation | high | 1 | beast tamer @ Beast yard | A fierce man who tames wild beasts because he knows how they feel. | work
+m | Intimidation | high | 2 | retiree @ Fishing village | A man everyone once feared, who enjoys being an ordinary neighbour. | leisure
+m | Intimidation | high | 3 | mine foreman @ Mining town | A feared foreman who has a bad temper but never lays a hand on anyone. | angry
+m | Roguery | low | 1 | gem hunter @ Mining town | A restless man who looks for gems and likes working alone. | work
+m | Roguery | low | 2 | retiree @ Fishing village | A wary man who is slowly learning to relax around other people. | idle
+m | Roguery | low | 3 | treasure hunter @ Old ruins | A quiet man who searches old ruins and is happy to avoid every fight. | work
+m | Roguery | high | 1 | gem hunter @ Mining town | A famous gem hunter who enjoys the thrill of finding a great stone. | celebrate
+m | Roguery | high | 2 | retiree @ Hot spring | A rich former treasure hunter who finds that hot water eases his tense body. | rest
+m | Roguery | high | 3 | treasure hunter @ Open road | A great treasure hunter who is always travelling, because sitting still makes him nervous. | walk
+m | Lore | low | 1 | librarian @ Library | A tense man who works in a library because it is quiet there. | work
+m | Lore | low | 2 | archaeologist @ Old ruins | A strong man who digs up old things and is surprisingly careful with them. | work
+m | Lore | low | 3 | map maker @ Library | A troubled man who enjoys drawing maps because everything on them is clear. | work
+m | Lore | high | 1 | star watcher @ Wizard’s tower | A great star watcher who writes everything down, because he does not trust his memory. | work
+m | Lore | high | 2 | archaeologist @ Old ruins | A leading archaeologist who studies the berserkers of the past to understand himself. | work
+m | Lore | high | 3 | wanderer @ Open road | A learned man who travels the world to find out what his rage is. | walk
+m | Doctor | low | 1 | herbalist @ Garden cottage | A former fighter who grows healing herbs and likes helping people. | work
+m | Doctor | low | 2 | bath keeper @ Hot spring | A quiet man who runs a bathhouse and helps tired people relax. | idle
+m | Doctor | low | 3 | animal doctor @ Farm | A gruff man who treats farm animals and is very gentle with them. | work
+m | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who makes the best remedies for people who cannot calm down. | work
+m | Doctor | high | 2 | animal doctor @ Farm | A renowned animal doctor who stays calm even with the most frightened animals. | work
+m | Doctor | high | 3 | masseur @ Hot spring | A famous masseur who is happy that his strong hands now do people good. | work
+m | Alchemy | low | 1 | herbalist @ Garden cottage | A restless man who makes calming teas and drinks a lot of them himself. | rest
+m | Alchemy | low | 2 | candle maker @ Temple | A tense man who makes candles in a temple and enjoys the silence. | work
+m | Alchemy | low | 3 | moonshiner @ Cabin in the woods | A rough man who makes strong liquor but never dares to drink it. | work
+m | Alchemy | high | 1 | herbalist @ Garden cottage | A master herbalist who can heal almost any wound and is proud of it. | work
+m | Alchemy | high | 2 | potion maker @ Swamp hut | A brilliant potion maker who is trying to make a potion against rage. | work
+m | Alchemy | high | 3 | brewer @ Temple | A famous brewer who likes the slow work and the company of the monks. | work
+m | Athletics | low | 1 | woodcutter @ Cabin in the woods | A strong man who chops wood all day and sleeps well at night. | work
+m | Athletics | low | 2 | charcoal burner @ Cabin in the woods | A solitary man who makes charcoal and likes watching over the slow fire. | idle
+m | Athletics | low | 3 | dock worker @ Harbour | A strong man who carries heavy loads because it keeps him calm. | work
+m | Athletics | high | 1 | strongman @ Circus | A very strong man who is happy that people cheer for him without fear. | celebrate
+m | Athletics | high | 2 | pearl diver @ Fishing village | A great pearl diver who loves how quiet it is under water. | work
+m | Athletics | high | 3 | wanderer @ Open road | A tireless man who walks across the world until he feels at peace. | walk
+m | Survival | low | 1 | hermit @ Mountain hut | A man who lives alone on a mountain and misses having people to talk to. | idle
+m | Survival | low | 2 | gem hunter @ Mining town | A tough man who digs for gems and earns an honest living. | work
+m | Survival | low | 3 | reindeer herder @ Nomad camp | A tense man who herds reindeer and grows calmer with the slow herd. | walk
+m | Survival | high | 1 | hermit @ Cave home | A man who can live anywhere and chooses a cave far from everyone. | rest
+m | Survival | high | 2 | monster hunter @ Open road | A legendary hunter who takes on the monsters that nobody else dares to face. | attack
+m | Survival | high | 3 | gem hunter @ Mining town | A famous gem hunter who goes alone into the most dangerous places. | work
+m | Nature | low | 1 | miller @ Farm | A strong man who runs a mill and likes its steady noise. | work
+m | Nature | low | 2 | farmer @ Farm | A former fighter who is happy to grow things instead of destroying them. | work
+m | Nature | low | 3 | tea grower @ Terraced hill | A restless man who learns patience from growing tea. | work
+m | Nature | high | 1 | druid @ Sacred grove | A powerful druid who protects his forest fiercely from anyone who harms it. | angry
+m | Nature | high | 2 | gardener @ Garden cottage | A master gardener who is most at peace when he works with the soil. | work
+m | Nature | high | 3 | herbalist @ Swamp hut | A great expert on swamp plants who likes living far from other people. | work
+m | Animal Handling | low | 1 | farrier @ Ranch | A strong, careful man who shoes horses and understands the nervous ones. | work
+m | Animal Handling | low | 2 | beekeeper @ Garden cottage | A tense man who keeps bees because they teach him to stay calm. | work
+m | Animal Handling | low | 3 | cattle breeder @ Farm | A quiet man who breeds cattle and likes how peaceful they are. | idle
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who is softer with his horses than with people. | work
+m | Animal Handling | high | 2 | dragon keeper @ Cave home | A fearless man who looks after dragons and respects their temper. | work
+m | Animal Handling | high | 3 | beast tamer @ Beast yard | A great beast tamer who never hits an animal and forbids others to. | angry
+m | Cooking | low | 1 | baker @ Bakery | A tense man who likes baking because kneading the dough calms him. | work
+m | Cooking | low | 2 | brewer @ Temple | A rough man who brews beer at a temple and feels welcome there. | work
+m | Cooking | low | 3 | cheese maker @ Ranch | A quiet man who makes good cheese and lives a simple life. | work
+m | Cooking | high | 1 | baker @ Bakery | A famous baker who loves seeing people enjoy his bread. | work
+m | Cooking | high | 2 | brewer @ Temple | A master brewer who makes famous beer but stays sober himself. | work
+m | Cooking | high | 3 | cheese maker @ Farm | A master cheese maker who has learned that good things take time. | idle
+m | Mining | low | 1 | quarry worker @ Mining town | An angry man who breaks rocks all day and feels better for it. | work
+m | Mining | low | 2 | miner @ Mining town | A hard-working miner who is glad to have good workmates again. | work
+m | Mining | low | 3 | gem hunter @ Cave home | A shy, rough man who lives in a cave and digs for gems in peace. | work
+m | Mining | high | 1 | stonemason @ Workshop | A master stonemason who is proud to build things that last. | work
+m | Mining | high | 2 | gem hunter @ Cave home | A renowned gem hunter who works with great force but never damages a gem. | work
+m | Mining | high | 3 | tunnel builder @ Mining town | A famous tunnel builder who never gives up, however hard the rock is. | work
+m | Smithing | low | 1 | blacksmith @ Workshop | A tense man who works at the anvil until his anger is gone. | work
+m | Smithing | low | 2 | nail and horseshoe maker @ Village | A simple smith who is happy to make useful things for his village. | work
+m | Smithing | low | 3 | retiree @ Hot spring | A tired smith who enjoys resting his sore body in warm water. | rest
+m | Smithing | high | 1 | blacksmith @ Village | A master smith who stays in a small village because people accept him there. | work
+m | Smithing | high | 2 | furnace mage @ Workshop | A master smith who uses magic fire and never lets it get out of control. | work
+m | Smithing | high | 3 | bell founder @ Workshop | A former warrior who makes great bells and loves their peaceful sound. | work
+m | Crafting | low | 1 | stonemason @ Workshop | A strong man who cuts stone and likes honest, heavy work. | work
+m | Crafting | low | 2 | potter @ Village | A rough man who learns to use his hands gently by making pots. | work
+m | Crafting | low | 3 | lighthouse keeper @ Harbour | A lonely man who keeps a lighthouse and is glad to keep others safe. | idle
+m | Crafting | high | 1 | stonemason @ Workshop | A celebrated stonemason who carves memorials for people who died in wars. | work
+m | Crafting | high | 2 | carpenter @ Workshop | A master carpenter who hates being disturbed at his work. | angry
+m | Crafting | high | 3 | tunnel builder @ Mining town | A great tunnel builder who always puts the safety of his workers first. | talk
+m | Tailoring | low | 1 | net mender @ Fishing village | A restless man who mends nets because it gives his hands something to do. | work
+m | Tailoring | low | 2 | flag and sail maker @ Fishing village | A strong man who sews heavy sails and likes living by the sea. | work
+m | Tailoring | low | 3 | weaver @ Village | A tense man who finds the steady rhythm of the loom soothing. | work
+m | Tailoring | high | 1 | weaver @ Village | A master weaver who is proud of making something soft and warm. | work
+m | Tailoring | high | 2 | flag and sail maker @ Fishing village | A famous sail maker whose sails are as tough as he is. | work
+m | Tailoring | high | 3 | tapestry weaver @ Workshop | A great tapestry weaver who makes pictures of the battles he cannot remember. | work
+m | Artistry | low | 1 | sculptor @ Art studio | An angry man who puts his rage into carving stone. | work
+m | Artistry | low | 2 | musician @ Nomad camp | A man of few words who finds it easier to play music than to talk. | work
+m | Artistry | low | 3 | retiree @ Ranch | A former fighter who draws horses and lives quietly on a ranch. | leisure
+m | Artistry | high | 1 | sculptor @ Art studio | A famous sculptor who works in a frenzy and is exhausted afterwards. | rest
+m | Artistry | high | 2 | painter @ Art studio | A celebrated painter who shows in his pictures how his rage feels. | work
+m | Artistry | high | 3 | retiree @ Fishing village | A famous artist who now paints the sea only for his own pleasure. | leisure
+w | Melee | low | 1 | weaponsmith @ Workshop | A gruff woman who makes solid weapons and warns buyers to be careful. | talk
+w | Melee | low | 2 | monster hunter @ Open road | A fierce woman who hunts monsters because her rage is useful there. | attack
+w | Melee | low | 3 | retiree @ Fishing village | A tired fighter who is glad that every day by the sea is the same. | rest
+w | Melee | high | 1 | weaponsmith @ Workshop | A famous weaponsmith who puts all her strength into her work. | work
+w | Melee | high | 2 | monster hunter @ Open road | A great monster hunter who protects villages but never stays in them long. | walk
+w | Melee | high | 3 | retiree @ Hot spring | A legendary fighter who finally takes care of her many old wounds. | rest
+w | Ranged | low | 1 | beacon keeper @ Mountain hut | A solitary woman who watches over a beacon and likes the peace up there. | idle
+w | Ranged | low | 2 | monster hunter @ Open road | A tense woman who hunts monsters with a bow and keeps her distance. | attack
+w | Ranged | low | 3 | bowyer @ Cabin in the woods | A quiet woman who makes simple bows and lives peacefully in the woods. | work
+w | Ranged | high | 1 | bowyer @ Cabin in the woods | A master bowyer who is patient with wood but not with people. | angry
+w | Ranged | high | 2 | royal huntsman @ Cabin in the woods | A royal hunter who loves the forest and avoids the crowds at court. | walk
+w | Ranged | high | 3 | retiree @ Hot spring | A great archer who enjoys not having to be on guard any more. | rest
+w | Magic | low | 1 | furnace mage @ Workshop | A fiery woman who feels at home beside a hot furnace. | work
+w | Magic | low | 2 | witch @ Swamp hut | A rough witch who lives alone but helps anyone who comes to her. | work
+w | Magic | low | 3 | flying carpet weaver @ Shop | A gruff woman who weaves flying carpets and is a good, honest seller. | talk
+w | Magic | high | 1 | star watcher @ Wizard’s tower | A great star watcher who sleeps badly and is happy to work at night. | work
+w | Magic | high | 2 | furnace mage @ Workshop | A renowned fire mage who puts her rage into the flames. | work
+w | Magic | high | 3 | retiree @ Fishing village | A powerful mage who gave up magic because she was afraid of hurting someone. | idle
+w | Spirit | low | 1 | druid @ Sacred grove | A wild woman who feels accepted among the trees and animals. | work
+w | Spirit | low | 2 | hermit @ Mountain hut | A troubled woman who lives alone to come to terms with her past. | rest
+w | Spirit | low | 3 | monk @ Temple | A fierce woman who finds it very hard to sit still and pray. | work
+w | Spirit | high | 1 | hermit @ Cabin in the woods | A wise hermit who gives good advice to people with a troubled past. | talk
+w | Spirit | high | 2 | shaman @ Sacred grove | A great shaman who uses her wild state to speak with spirits. | work
+w | Spirit | high | 3 | tea master @ Terraced hill | A famous tea master whose hands no longer shake. | work
+w | Leadership | low | 1 | dock foreman @ Harbour | A tough forewoman who works as hard as the people under her. | work
+w | Leadership | low | 2 | farm overseer @ Farm | A strict woman who runs a farm well and cares about her workers. | work
+w | Leadership | low | 3 | mine foreman @ Mining town | A gruff forewoman who has to learn to explain things instead of shouting. | angry
+w | Leadership | high | 1 | mine foreman @ Mining town | A famous forewoman who is the first to help when there is danger. | work
+w | Leadership | high | 2 | abbot @ Temple | A great abbess who runs a peaceful temple and still struggles with her temper. | idle
+w | Leadership | high | 3 | retiree @ Fishing village | A famous commander who is happy to look after only herself now. | walk
+w | Negotiation | low | 1 | flower seller @ Garden cottage | A tense woman who sells flowers because she wants something gentle in her life. | work
+w | Negotiation | low | 2 | harbour master @ Harbour | A blunt woman who keeps order in a small harbour and is fair to everyone. | talk
+w | Negotiation | low | 3 | retiree @ Ranch | A quiet woman who enjoys the company of horses and friendly neighbours. | leisure
+w | Negotiation | high | 1 | retiree @ Hot spring | A great negotiator who is tired of talking and enjoys the silence. | rest
+w | Negotiation | high | 2 | mine owner @ Mining town | A wealthy mine owner who gives work to old fighters like herself. | talk
+w | Negotiation | high | 3 | caravan trader @ Caravan | A successful trader who says little and always gets a good price. | work
+w | Intimidation | low | 1 | mine foreman @ Mining town | A loud forewoman whose miners know that she means well. | angry
+w | Intimidation | low | 2 | retiree @ Garden cottage | A scary woman who enjoys her garden and wants no trouble. | leisure
+w | Intimidation | low | 3 | toll collector @ Post station | A grim toll collector whom everybody pays without arguing. | idle
+w | Intimidation | high | 1 | beast tamer @ Beast yard | A fierce woman whom even the wildest beasts respect. | work
+w | Intimidation | high | 2 | mine foreman @ Mining town | A feared forewoman who runs a dangerous mine and allows no carelessness. | angry
+w | Intimidation | high | 3 | retiree @ Hot spring | A woman with a terrible reputation who is actually pleasant company. | talk
+w | Roguery | low | 1 | gem hunter @ Mining town | A tough woman who looks for gems and is happy with small finds. | celebrate
+w | Roguery | low | 2 | treasure hunter @ Old ruins | A fearless woman who likes exploring ruins that others are afraid of. | walk
+w | Roguery | low | 3 | retiree @ Garden cottage | A distrustful woman who slowly gets used to a safe and quiet home. | idle
+w | Roguery | high | 1 | gem hunter @ Cave home | A famous gem hunter who prefers her cave to a life in luxury. | work
+w | Roguery | high | 2 | retiree @ Fishing village | A daring treasure hunter who is surprised how much she likes a dull life. | leisure
+w | Roguery | high | 3 | forger @ Art studio | A master forger who likes the work because it needs a steady hand. | work
+w | Lore | low | 1 | librarian @ Library | A gruff librarian who gets angry when people are noisy. | angry
+w | Lore | low | 2 | novelist @ Garden cottage | A troubled woman who writes about her past to understand it better. | work
+w | Lore | low | 3 | archaeologist @ Old ruins | A quiet woman who likes finding out what happened long ago. | work
+w | Lore | high | 1 | archaeologist @ Old ruins | A famous archaeologist who digs with great energy and forgets to rest. | work
+w | Lore | high | 2 | map maker @ Library | A great map maker who loves order and careful work. | work
+w | Lore | high | 3 | retiree @ Hot spring | A great scholar who has stopped searching for answers about her rage. | rest
+w | Doctor | low | 1 | herbalist @ Swamp hut | A rough woman who gathers herbs and treats the wounds of poor people. | work
+w | Doctor | low | 2 | bath keeper @ Hot spring | A quiet woman who keeps the baths clean and likes how peaceful they are. | work
+w | Doctor | low | 3 | animal doctor @ Farm | A tense woman who becomes calm as soon as an animal needs her. | work
+w | Doctor | high | 1 | herbalist @ Garden cottage | A famous healer who wants to make up for the people she hurt. | work
+w | Doctor | high | 2 | mountain rescuer @ Mountain hut | A famous rescuer who never turns back until everyone is safe. | walk
+w | Doctor | high | 3 | animal doctor @ Ranch | A renowned horse doctor who trusts animals more easily than people. | work
+w | Alchemy | low | 1 | herbalist @ Swamp hut | A solitary woman who makes a good ointment for itchy skin. | work
+w | Alchemy | low | 2 | candle maker @ Temple | A former fighter who makes candles for the dead and finds comfort in it. | work
+w | Alchemy | low | 3 | brewer @ Temple | A gruff woman who brews good beer and enjoys hard work in the cellar. | work
+w | Alchemy | high | 1 | herbalist @ Swamp hut | A great herbalist who tries every strong remedy on herself first. | work
+w | Alchemy | high | 2 | winemaker @ Temple | A famous winemaker who has found patience and a home at the temple. | idle
+w | Alchemy | high | 3 | potion maker @ Swamp hut | A famous potion maker who sells calming potions to fighters everywhere. | talk
+w | Athletics | low | 1 | woodcutter @ Cabin in the woods | A strong woman who cuts wood and is happiest when she is tired. | rest
+w | Athletics | low | 2 | miller @ Farm | A strong woman who carries heavy sacks and enjoys chatting with the farmers. | talk
+w | Athletics | low | 3 | charcoal burner @ Cabin in the woods | A quiet woman who does hard, dirty work and likes being left alone. | work
+w | Athletics | high | 1 | pearl diver @ Fishing village | A famous pearl diver who has to stay calm under water, and can. | work
+w | Athletics | high | 2 | wanderer @ Open road | A restless woman who walks farther than anyone and enjoys meeting strangers. | walk
+w | Athletics | high | 3 | mountain guide @ Mountain hut | A great mountain guide who takes good care of the people she leads. | work
+w | Survival | low | 1 | hermit @ Cave home | A fierce woman who hides from people because she is afraid of herself. | idle
+w | Survival | low | 2 | fisher @ Farm | A restless woman who is learning to sit still and wait for fish. | work
+w | Survival | low | 3 | monster hunter @ Open road | A tough woman who hunts small monsters for farmers and is good at it. | attack
+w | Survival | high | 1 | hermit @ Mountain hut | A hardy woman who loves her harsh life high in the mountains. | work
+w | Survival | high | 2 | gem hunter @ Cave home | A great gem hunter who feels safe and calm deep under the ground. | rest
+w | Survival | high | 3 | monster hunter @ Open road | A famous monster hunter who is learning to stop when the fight is over. | attack
+w | Nature | low | 1 | rice farmer @ Farm | A strong woman who grows rice and likes the slow, regular work. | work
+w | Nature | low | 2 | beekeeper @ Garden cottage | A tough woman who does not mind the stings and loves her bees. | work
+w | Nature | low | 3 | gardener @ Garden cottage | A tense woman who talks to her plants when she needs to calm down. | talk
+w | Nature | high | 1 | druid @ Sacred grove | A great druid who has made peace with the wild side of herself. | idle
+w | Nature | high | 2 | tea master @ Terraced hill | A renowned tea master who enjoys quiet company more than fame. | work
+w | Nature | high | 3 | rare flower breeder @ Garden cottage | A rough woman who is world famous for growing very delicate flowers. | work
+w | Animal Handling | low | 1 | shepherd @ Ranch | A former fighter who looks after sheep and enjoys the calm days. | walk
+w | Animal Handling | low | 2 | farrier @ Ranch | A strong woman who shoes horses and never approaches them from behind. | work
+w | Animal Handling | low | 3 | reindeer herder @ Nomad camp | A lonely woman who finds a new family among the nomads. | talk
+w | Animal Handling | high | 1 | griffin keeper @ Beast yard | A fearless woman who looks after griffins and is very proud of them. | work
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A famous breeder who has a gift for difficult horses. | work
+w | Animal Handling | high | 3 | dragon keeper @ Cave home | A fierce woman who loves living with dragons because she cannot hurt them. | celebrate
+w | Cooking | low | 1 | baker @ Bakery | A quiet woman who bakes bread at night and likes the empty streets. | work
+w | Cooking | low | 2 | frog catcher @ Swamp hut | A rough woman who catches frogs and lives simply in the swamp. | work
+w | Cooking | low | 3 | brewer @ Temple | A tense woman who brews beer and likes the regular life at the temple. | work
+w | Cooking | high | 1 | baker @ Bakery | A famous baker who works very hard and is strict in her kitchen. | angry
+w | Cooking | high | 2 | tea master @ Terraced hill | A great tea master who loves the quiet moment when everyone drinks. | work
+w | Cooking | high | 3 | cheese maker @ Ranch | A master cheese maker who is glad that her strength is good for something. | work
+w | Mining | low | 1 | quarry worker @ Mining town | A strong woman who likes swinging a heavy hammer all day. | work
+w | Mining | low | 2 | stonemason @ Workshop | A blunt woman who shapes stone and is pleased with what she makes. | work
+w | Mining | low | 3 | miner @ Mining town | A tough miner who looks out for the people she works with. | work
+w | Mining | high | 1 | tunnel builder @ Mining town | A great tunnel builder who loves breaking through the last piece of rock. | celebrate
+w | Mining | high | 2 | gem hunter @ Cave home | A famous gem hunter who prefers silent caves to noisy towns. | work
+w | Mining | high | 3 | sculptor @ Art studio | A former miner who becomes a famous sculptor of huge stone figures. | work
+w | Smithing | low | 1 | blacksmith @ Workshop | A strong smith who makes tools and refuses to make weapons. | work
+w | Smithing | low | 2 | furnace mage @ Workshop | A tense woman who watches her fire carefully, because she knows the danger. | idle
+w | Smithing | low | 3 | nail and horseshoe maker @ Village | A quiet smith who likes making the same simple things every day. | work
+w | Smithing | high | 1 | blacksmith @ Village | A famous smith who enjoys being an ordinary neighbour in her village. | talk
+w | Smithing | high | 2 | bell founder @ Workshop | A great bell founder who makes the loudest bells in the world. | celebrate
+w | Smithing | high | 3 | retiree @ Hot spring | A master smith who has worked hard all her life and finally rests. | rest
+w | Crafting | low | 1 | potter @ Workshop | A tense woman who breaks many pots but gets better all the time. | work
+w | Crafting | low | 2 | stonemason @ Workshop | A former fighter who carves gravestones with great care. | work
+w | Crafting | low | 3 | bowyer @ Cabin in the woods | A patient bowyer who is glad to work with wood in peace. | work
+w | Crafting | high | 1 | stonemason @ Workshop | A master stonemason who builds strong walls to keep people safe. | work
+w | Crafting | high | 2 | bowyer @ Cabin in the woods | A great bowyer who works slowly and is never happy with her bows. | work
+w | Crafting | high | 3 | instrument maker @ Workshop | A rough woman who makes the finest instruments and loves their soft sound. | work
+w | Tailoring | low | 1 | weaver @ Village | A quiet woman who weaves cloth and listens to the neighbours talk. | work
+w | Tailoring | low | 2 | net mender @ Fishing village | A gruff woman who mends nets and likes sitting with the fishers. | work
+w | Tailoring | low | 3 | flag and sail maker @ Fishing village | A strong woman who makes simple sails that sailors can trust. | work
+w | Tailoring | high | 1 | weaver @ Village | A famous weaver who feels calm only when she is at her loom. | work
+w | Tailoring | high | 2 | flag and sail maker @ Fishing village | A former fighter whose famous flags now fly on peaceful ships. | idle
+w | Tailoring | high | 3 | retiree @ Hot spring | A master tailor who now sews only gifts for her friends. | leisure
+w | Artistry | low | 1 | musician @ Nomad camp | A tense woman who drums for the nomads and lets everything out. | work
+w | Artistry | low | 2 | painter @ Art studio | A troubled woman who paints quiet landscapes to calm herself. | work
+w | Artistry | low | 3 | sculptor @ Art studio | A strong woman who likes hammering stone until it becomes something beautiful. | work
+w | Artistry | high | 1 | sculptor @ Art studio | A famous sculptor who smashes her work when she is not happy with it. | angry
+w | Artistry | high | 2 | tapestry weaver @ Workshop | A great tapestry weaver who makes pictures of her old friends. | work
+w | Artistry | high | 3 | musician @ Nomad camp | A famous singer with a rough voice who puts all her feelings into her songs. | work

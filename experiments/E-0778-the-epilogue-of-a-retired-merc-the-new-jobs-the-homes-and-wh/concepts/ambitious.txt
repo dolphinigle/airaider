@@ -19,7 +19,7 @@ m | Magic | high | 3 | hypnotist @ Theatre | A famous hypnotist who likes having
 m | Spirit | low | 1 | priest @ Temple | An ambitious priest who is slowly learning to help people without wanting credit. | talk
 m | Spirit | low | 2 | fortune teller @ Market | A fortune teller who understands people who want a better future. | work
 m | Spirit | low | 3 | curse breaker @ Town house | A curse breaker who takes every job to make his name known. | walk
-m | Spirit | high | 1 | high priest @ Temple | A poor boy who became high priest and enjoys the respect. | idle
+m | Spirit | high | 1 | high priest @ Temple | A man from a poor home who became high priest and enjoys the respect. | idle
 m | Spirit | high | 2 | cult leader @ Old ruins | A man who always wanted to be important and now has many followers. | talk
 m | Spirit | high | 3 | abbot @ Temple | An ambitious abbot who wants his temple to be the greatest in the land. | work
 m | Leadership | low | 1 | sheriff @ Town hall | A sheriff who keeps his small town safe and hopes to be mayor. | walk
@@ -153,7 +153,7 @@ w | Leadership | low | 2 | sheriff @ Town hall | A sheriff who takes small crime
 w | Leadership | low | 3 | mine foreman @ Mining town | A mine foreman who pushes her workers too hard and is learning patience. | angry
 w | Leadership | high | 1 | governor @ Castle | A governor who loves her power and works hard to deserve it. | work
 w | Leadership | high | 2 | mayor @ Town hall | A mayor who shakes every hand and truly likes her city. | walk
-w | Leadership | high | 3 | lord @ Castle | A poor girl who became a lord and still feels new among nobles. | idle
+w | Leadership | high | 3 | lord @ Castle | A woman from a poor home who became a lord and still feels new among nobles. | idle
 w | Negotiation | low | 1 | lawyer @ Town hall | A lawyer who prepares well for every case, even the small ones. | work
 w | Negotiation | low | 2 | auctioneer @ Market | A lively auctioneer who is good at getting high prices. | work
 w | Negotiation | low | 3 | landlord @ Town house | A landlord with one house who is saving up for the next. | talk
