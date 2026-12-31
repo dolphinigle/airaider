@@ -24,11 +24,12 @@ internal sealed partial class FortPicture : Node2D
         {
             _fort.AddChild(layer);
             if (layer is ISeen seen) _seen.Add(seen);
-            if (layer is FortPeople people) people.Live(walks);
+            if (layer is FortPeople people) (People = people).Live(walks);
         }
     }
 
     public FortLayout Layout { get; }
+    public FortPeople? People { get; }
     public Rect2 Painted => _land.Painted;
 
     /// <param name="sharpness">How many points of the player's screen one of the page has.</param>

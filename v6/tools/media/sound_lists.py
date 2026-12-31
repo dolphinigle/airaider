@@ -3,6 +3,8 @@
 
     content/sound/sounds.json       every sound: the older set (interface, fights, steps, weather) and the 509 of the content
     content/sound/recordings.json   every piece of music that plays, where it plays, and its credit
+    content/sound/fort-rooms.json   what sounds in each room of the fort, by its picture (E-0758)
+    content/sound/lands.json        what one hears around the fort: the air, what lives there, what is far off, by land and season (E-0758)
 
 Run again when the assets repo has new sounds, or library.json new music. Never edit the two tables by hand.
 """
@@ -58,6 +60,18 @@ def sounds():
     write("sounds.json", rows)
 
 
+def heard():
+    of = lambda names: [f"ambience/{key(name)}" for name in names]
+    known = {row["key"] for row in read(V6 / "content/sound/sounds.json")}
+    source = Path(glob.glob(str(V6.parent / "experiments/E-0758-*"))[0]) / "sounds"
+    rooms = [{"key": name, "heard": of(room["heard"])} for name, room in read(source / "fort-rooms.json").items()]
+    lands = [{"key": f"{key(name.split('/')[0])}/{key(name.split('/')[1])}", **{part: of(land.get(part, [])) for part in ("air", "life", "far")}} for name, land in read(source / "lands.json").items()]
+    missing = {name for row in rooms for name in row["heard"]} | {name for row in lands for part in ("air", "life", "far") for name in row[part]}
+    assert not (missing := missing - known), f"no such sounds: {missing}"
+    write("fort-rooms.json", rows=rooms)
+    write("lands.json", rows=lands)
+
+
 def recordings():
     library = read(V6 / "apps/game/music/library.json")
     rows = {}
@@ -99,4 +113,5 @@ def recordings():
 
 
 sounds()
+heard()
 recordings()

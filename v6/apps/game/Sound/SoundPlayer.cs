@@ -90,6 +90,9 @@ public sealed partial class SoundPlayer : Node
         Begin();
     }
 
+    /// <summary>How a sound comes back; null where the table says nothing.</summary>
+    public SoundRow? About(string sound) => _book.Find(sound);
+
     /// <summary>Something is heard until its <see cref="Loop.End"/>.</summary>
     public Loop? Run(string sound, float volume = 1, bool sky = false)
     {

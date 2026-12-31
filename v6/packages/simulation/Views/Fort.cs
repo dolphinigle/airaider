@@ -16,7 +16,11 @@ public sealed record FortView(int GateTier, string Land, Key<Season> Season, boo
 /// <param name="ComeBy">Who comes here on a break.</param>
 /// <param name="Decoration">What stands in it.</param>
 /// <param name="OnTheWall">What stands before the wall between it and the next to the right.</param>
-public sealed record RoomView(Spot Where, Key<BuildingKind>? Building, Line? Name, int Tier, Seq<ResidentView> People, Seq<Standing> ComeBy, StandingDecoration? Decoration, StandingDecoration? OnTheWall);
+public sealed record RoomView(Spot Where, Key<BuildingKind>? Building, Line? Name, int Tier, Seq<ResidentView> People, Seq<Standing> ComeBy, StandingDecoration? Decoration, StandingDecoration? OnTheWall)
+{
+    /// <summary>What its decorations sound like, by the names of the sound table.</summary>
+    public Seq<string> Heard { get; init; } = [];
+}
 
 /// <param name="Along">Its middle, in places from the left end of the fort.</param>
 public sealed record StairView(int Floor, Amount Along);
@@ -35,7 +39,10 @@ public static class FortShown
     private static readonly FlagView Flag = new("sun-rays", "lark", "#2f6fc0", "#f0b52c", "#f7f2e6", 100);
 
     private static readonly Derived<Spot, RoomView> One = new("a room as it is seen", (reading, where) => new(where, reading.BuildingAt(where), reading.BuildingAt(where) is { } building ? reading.BuildingName(building) : null,
-        reading.BuildingAt(where) is { } kind ? reading.Standing(kind)!.Tier : 1, reading.InRoom(where), reading.BuildingAt(where) is { } here ? reading.WhoComesBy(here) : [], reading.DecorationAt(new(where, IsWall: false)), reading.DecorationAt(new(where, IsWall: true))));
+        reading.BuildingAt(where) is { } kind ? reading.Standing(kind)!.Tier : 1, reading.InRoom(where), reading.BuildingAt(where) is { } here ? reading.WhoComesBy(here) : [], reading.DecorationAt(new(where, IsWall: false)), reading.DecorationAt(new(where, IsWall: true)))
+    {
+        Heard = new[] { reading.DecorationAt(new(where, IsWall: false)), reading.DecorationAt(new(where, IsWall: true)) }.OfType<StandingDecoration>().Select(one => reading.Def(one.Decoration).Heard).OfType<string>().ToSeq(),
+    });
 
     private static readonly Derived<TheGame, FortView> Whole = new("the fort as it is seen", (reading, _) =>
     {

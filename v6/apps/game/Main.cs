@@ -45,6 +45,7 @@ public sealed partial class Main : Control
         {
             OpenGame game = new(kit, open, toasts, ground, saves, ProjectSettings.GlobalizePath("user://"));
             AddChild(game);
+            game.Sounds(sounds, media);
             game.GoOn();
         }
         // For release.sh: a finished build shows that it opens and has every picture it needs.

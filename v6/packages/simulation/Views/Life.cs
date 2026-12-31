@@ -26,7 +26,11 @@ public enum Doing
 
 /// <summary>Somebody in a room, at one of its places. Their number tells the picture whose rhythm it is.</summary>
 /// <param name="Behind">They have no place of their own: they stand right behind this thrall.</param>
-public sealed record ResidentView(Id<Unit> Unit, Standing Standing, Key<Look> Look, Doing Doing, Id<Unit>? Behind = null);
+public sealed record ResidentView(Id<Unit> Unit, Standing Standing, Key<Look> Look, Doing Doing, HeardView Heard, Id<Unit>? Behind = null);
+
+/// <summary>What somebody sounds like at work and at leisure, by the names of the sound table. None: silence.</summary>
+/// <param name="Beside">What sounds beside the work: a fire, a bell.</param>
+public sealed record HeardView(string? Work, Loudness Loud, string? Beside, string? Leisure);
 
 /// <summary>
 /// Who stands in which room (docs/design/place-art.md, "Who stands in a room"). It is looks only and no rule asks for it. The same week always gives the
@@ -125,7 +129,7 @@ public static class Life
             foreach ((_, List<ResidentView> people) in _rooms.OrderBy(room => (Luck(unit) + room.Key.Column + room.Key.Floor * PlacesInARoom) & 15))
             {
                 if (people.Find(one => one.Standing == Standing.Thrall && !IsBusy(one.Doing) && !people.Exists(other => other.Behind == one.Unit)) is not { } thrall) continue;
-                people.Add(new(unit, reading.Unit(unit).Standing, reading.Unit(unit).Look, Doing.Works, thrall.Unit));
+                people.Add(Seen(unit, Doing.Works, thrall.Unit));
                 _placed.Add(unit);
                 return;
             }
@@ -153,11 +157,19 @@ public static class Life
             {
                 if (!_rooms.TryGetValue(where, out List<ResidentView>? people)) _rooms[where] = people = [];
                 if (people.Count >= PlacesInARoom || people.Count(one => IsLike(one.Doing, doing)) >= most) continue;
-                people.Add(new(unit, reading.Unit(unit).Standing, reading.Unit(unit).Look, doing));
+                people.Add(Seen(unit, doing));
                 _placed.Add(unit);
                 return true;
             }
             return false;
+        }
+
+        private ResidentView Seen(Id<Unit> unit, Doing doing, Id<Unit>? behind = null)
+        {
+            LookSounds sounds = reading.SoundsOf(unit);
+            return new(unit, reading.Unit(unit).Standing, reading.Unit(unit).Look, doing, new(Of(sounds.Work), sounds.WorkLoud, Of(sounds.WorkBeside), Of(sounds.Leisure)), behind);
+
+            string? Of(Key<FigureSound>? sound) => sound is { } heard ? reading.Def(heard).Sound : null;
         }
 
         private static bool IsLike(Doing one, Doing other) => IsBusy(one) == IsBusy(other);

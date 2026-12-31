@@ -9,8 +9,9 @@ namespace Misfits.Game.Fort;
 public readonly record struct Stand(float X, float Tall, float Down, bool IsMirrored);
 
 /// <summary>The picture of a room, and where people and things stand in it.</summary>
+/// <param name="Name">Without its season, as other tables call it.</param>
 /// <param name="Open">The share of it that is see-through.</param>
-public sealed record RoomPicture(string Key, string? Front, float Open, IReadOnlyList<Stand> People, Stand Decoration);
+public sealed record RoomPicture(string Name, string Key, string? Front, float Open, IReadOnlyList<Stand> People, Stand Decoration);
 
 public sealed class RoomPictures(Tables tables)
 {
@@ -32,7 +33,7 @@ public sealed class RoomPictures(Tables tables)
         Row row = _rows[name];
         string another = season.Name;
         string key = row.Seasons?.Contains(another) == true ? $"{name}-{another}" : name;
-        return new($"fort/rooms/{key}", row.Front is null ? null : $"fort/rooms/{name}-front", row.Open, [.. row.People.Select(Read)], Read(row.Decoration));
+        return new(name, $"fort/rooms/{key}", row.Front is null ? null : $"fort/rooms/{name}-front", row.Open, [.. row.People.Select(Read)], Read(row.Decoration));
     }
 
     private static Stand Read(float[] of) => new(of[0], of[1], of[2], of[3] == 1);

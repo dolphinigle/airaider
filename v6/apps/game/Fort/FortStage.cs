@@ -18,6 +18,19 @@ public sealed partial class FortStage(KitTools kit) : Control
     /// <summary>What the page's own things cover at its sides: left, top, right, bottom.</summary>
     public Vector4 Covers { get; set; }
 
+    /// <summary>Somebody at their place shows another pose.</summary>
+    internal event Action<FortPerson, string>? Posed;
+
+    /// <summary>What it shows, once it is there.</summary>
+    internal FortLayout? Layout => _picture?.Layout;
+    internal FortView? View { get; private set; }
+
+    /// <summary>What the camera sees of the fort.</summary>
+    internal Rect2 Seen => _camera.View(Size);
+
+    /// <summary>They have left their place for a moment.</summary>
+    internal bool IsAway(FortPerson person) => _walks.Of(person) is not null;
+
     /// <summary>The camera moved: the place of everything that stands on the fort is another.</summary>
     public event Action? Moved;
 
@@ -55,7 +68,8 @@ public sealed partial class FortStage(KitTools kit) : Control
             }
         }
         _picture?.QueueFree();
-        _picture = next;
+        (_picture, View) = (next, view);
+        if (next.People is { } people) people.Posed += (person, pose) => Posed?.Invoke(person, pose);
         if (before is null) AddChild(next);
         next.Visible = true;
         MoveChild(next, 0);

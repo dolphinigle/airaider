@@ -33,8 +33,10 @@ internal sealed partial class Dweller : Node2D
     public FootShadow Shadow { get; } = new();
     public bool IsOnTheWay { get; set; }
 
-    public void Stand(string pose, Vector2 feet, float centimetre, bool isMirrored)
+    /// <returns>Whether another pose is seen now.</returns>
+    public bool Stand(string pose, Vector2 feet, float centimetre, bool isMirrored)
     {
+        bool isAnother = pose != _shown;
         bool isMoved = feet != Position || centimetre != _centimetre;
         if (isMoved)
         {
@@ -43,6 +45,7 @@ internal sealed partial class Dweller : Node2D
         }
         if (pose != _shown || isMirrored != _isMirrored || isMoved && _pose is null) Dress(pose, isMirrored);
         if (isMoved) See();
+        return isAnother;
     }
 
     public void Look(Rect2 view, float scale)

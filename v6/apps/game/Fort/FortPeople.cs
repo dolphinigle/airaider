@@ -32,6 +32,9 @@ internal sealed partial class FortPeople : Node2D, ISeen
     /// <summary>Whoever is on their way: a layer of its own, between the walls and the railings.</summary>
     public CanvasItem OnTheWay => _away;
 
+    /// <summary>Somebody at their place shows another pose: the moment of a blow.</summary>
+    public event Action<FortPerson, string>? Posed;
+
     public void Live(Walks walks)
     {
         _walks = walks;
@@ -59,7 +62,11 @@ internal sealed partial class FortPeople : Node2D, ISeen
                 dweller.IsOnTheWay = isOnTheWay;
             }
             if (away is { } where) dweller.Stand(where.IsVisiting ? "idle" : Rhythm.Walking(where.Far), where.Feet, where.Centimetre, where.GoesLeft);
-            else dweller.Stand(Rhythm.PoseOf(dweller.Person.Who, _time), dweller.Person.Feet, dweller.Person.Centimetre, dweller.Person.IsMirrored);
+            else
+            {
+                string pose = Rhythm.PoseOf(dweller.Person.Who, _time);
+                if (dweller.Stand(pose, dweller.Person.Feet, dweller.Person.Centimetre, dweller.Person.IsMirrored)) Posed?.Invoke(dweller.Person, pose);
+            }
         }
     }
 

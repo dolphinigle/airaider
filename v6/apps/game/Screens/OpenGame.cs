@@ -2,9 +2,12 @@ using Godot;
 using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
+using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
+using Misfits.Game.Sound;
+using Misfits.Media;
 using Misfits.Modules;
 using Misfits.Session;
 using Misfits.Units;
@@ -33,10 +36,19 @@ internal sealed partial class OpenGame : Node
     private readonly ContentFiles _files;
     private readonly Rules _rules;
     private readonly Profile _profile;
+    private MusicPlayer? _music;
     private GameSession? _game;
     private long _seen = -1;
     private double _waited;
     private string? _fault;
+
+    /// <summary>With sounds and music, which the page itself knows nothing of.</summary>
+    public void Sounds(SoundPlayer sounds, IMediaSource files)
+    {
+        AddChild(new FortSounds(sounds, files, _page.Stage));
+        AddChild(_music = new(files));
+        _music.Changed += () => _page.Plays(_music.Piece is { } piece ? new(piece.Title, piece.Artist) : null);
+    }
 
     /// <param name="folder">Where the player's own files lie.</param>
     public OpenGame(KitTools kit, OpenThings open, Toasts toasts, Control ground, Saves saves, string folder)
@@ -80,7 +92,9 @@ internal sealed partial class OpenGame : Node
         _seen = game.Moment;
         if (game.SaveFault is { } fault && fault != _fault) _toasts.Say(_kit, new("session/save-failed", [new Slot("why", fault)]), Tone.Bad);
         _fault = game.SaveFault;
-        _page.Show(game.Reading.FortPageView(game.Ask(Foreseeing.ThisWeek, default).Last));
+        FortPageView view = game.Reading.FortPageView(game.Ask(Foreseeing.ThisWeek, default).Last);
+        _page.Show(view);
+        _music?.AtHome(view.Fort.Season.Name);
     }
 
     public override void _ExitTree() => Leave();

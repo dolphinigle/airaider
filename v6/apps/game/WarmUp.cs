@@ -62,7 +62,7 @@ internal static class WarmUp
     {
         Amount some = Amount.Of(10);
         Line name = Line.Of("people/man");
-        ResidentView works = new(new(1), Units.Standing.Merc, new(ForSure), Doing.Works);
+        ResidentView works = new(new(1), Units.Standing.Merc, new(ForSure), Doing.Works, new(null, Loudness.Normal, null, null));
         RoomView Room(string building, int column, params Seq<ResidentView> people) => new(new(column, Spot.Ground), new(building), name, 1, people, [], null, null);
         return new(
             new(1, "forest", new("spring"), HasSnow: false, [Room("dormitory", 0), Room("work-yard", 1, works), Room("gate", 2)], [], new("sun-rays", "lark", "#2f6fc0", "#f0b52c", "#f7f2e6", 100)),

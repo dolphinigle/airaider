@@ -15,7 +15,7 @@ public sealed partial class FortLayout
     private const float Tallest = 190, ShareInFort = .9f, NearEdge = 11, UsualTall = 78, HalfStair = .15f, Whole = 100;
 
     /// <summary>As wide as anybody, to find out where a visitor stands.</summary>
-    private static readonly ResidentView Nobody = new(default, Standing.Merc, new("northerner-man/smithing-1"), Doing.Waits);
+    private static readonly ResidentView Nobody = new(default, Standing.Merc, new("northerner-man/smithing-1"), Doing.Waits, new(null, Loudness.Normal, null, null));
 
     /// <summary>How long a centimetre is on the walkways and the stairs.</summary>
     public const float OnTheWay = ShareInFort * UsualTall / Whole * RoomHigh / Tallest;
