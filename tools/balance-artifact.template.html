@@ -14,7 +14,7 @@
    COLOUR deep green ground for the first band, white below, lime-white tint, coral for flags
    TYPE Inter Tight 700 for titles and figures, Inter for text
    LAYOUT finding + figures + two charts on the first screen; tabs below; phone stacks title, charts, figures */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1412);--ink:light-dark(#14201d,#e4ece8);--mut:light-dark(#5b6b66,#93a59f);--line:light-dark(#dde5e2,#24312d);--soft:light-dark(#f3f8ee,#14201c);--green:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--c1:light-dark(#00463c,#7fd1b9);--c2:light-dark(#4f9a5a,#a8d97a);--c3:light-dark(#c98a1b,#f0c25a);--c4:light-dark(#ff6f59,#ff8b78)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1412);--ink:light-dark(#14201d,#e4ece8);--mut:light-dark(#5b6b66,#93a59f);--line:light-dark(#dde5e2,#24312d);--soft:light-dark(#f3f8ee,#14201c);--green:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--c1:light-dark(#00463c,#7fd1b9);--c2:light-dark(#4f9a5a,#a8d97a);--c3:light-dark(#c98a1b,#f0c25a);--c5:light-dark(#8a5a9c,#c9a3d9);--c4:light-dark(#ff6f59,#ff8b78)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:120px}
@@ -141,7 +141,7 @@ document.getElementById('figs').innerHTML = [
   [f1(l21.mp), 'manpower at Lv 21'], [f1(l21.wk), 'weeks to reach Lv 21'], [String(D.flags.length), D.flags.length === 1 ? 'flag open' : 'flags open']
 ].map(([n, l]) => `<div><div class="fig-n">${n}</div><div class="fig-l">${l}</div></div>`).join('');
 // the split bars
-const SRC = [['steps', 'Tier steps', '--c1'], ['toggles', 'Toggles (net)', '--c2'], ['relics', "Relics (the merc's)", '--c3'], ['gold', 'Gold levels', '--c4']];
+const SRC = [['steps', 'Tier steps', '--c1'], ['toggles', 'Toggles (net)', '--c2'], ['relics', "Relics (the merc's)", '--c3'], ['gold', 'Gold levels', '--c4'], ['traits', 'Traits', '--c5']];
 const top = Math.max(...D.split.map(r => r.target), 1);
 document.getElementById('split').innerHTML = D.split.map(r => `<div class="srow"><span>Lv ${r.lv}</span><div class="sbar" style="width:${(r.target / top) * 100}%">${SRC.map(([k, n, c]) => r[k] ? `<span title="${n}: ${r[k]}%" style="width:${(r[k] / r.target) * 100}%;background:var(${c})"></span>` : '').join('')}</div><span class="sv">${r.target}%</span></div>`).join('');
 document.getElementById('splittab').innerHTML = `<thead><tr><th>Lv</th>${SRC.map(([, n]) => `<th>${n.replace(" (the merc's)", '').replace(' (net)', '')}</th>`).join('')}<th>Target</th></tr></thead><tbody>${D.split.map(r => `<tr><td>${r.lv}</td>${SRC.map(([k]) => `<td>${r[k]}%</td>`).join('')}<td><b>${r.target}%</b></td></tr>`).join('')}</tbody>`;

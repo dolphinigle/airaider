@@ -159,7 +159,7 @@ Every worked example is worked out by hand from v5's code and numbers.
 
 **In use**
 
-3. **Only production uses Prestige:** the upgrades of gatherers and workshops, 3 / 10 / 26 / 49 by tier, and their gold levels from the sixth on, 20, then 40, then 60. Never a building, never a Job's place. (1635, 2793, 2533, 3061)
+3. **Only production uses Prestige:** the upgrades of gatherers and workshops, 3 / 10 / 26 / 49 by tier, and their gold levels from the fifth on, 20, then 40, then 60. Never a building, never a Job's place. (1635, 2793, 2533, 4109)
 4. **Undoing gives it back;** gold and goods not, and buying again is free. Not for tiers, goods, battle items or gold levels. (2533, 3738) *Test:* held 50, two tier 2 upgrades: 20 in use, 30 free. One undone: 40 free.
 
 **The ladder**

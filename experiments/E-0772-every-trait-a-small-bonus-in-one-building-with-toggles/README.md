@@ -36,6 +36,6 @@ The designer, 2026-12-31: "i think we should give each trait a minor bonus effec
 
 ## Next
 
-**Ruled (point 4105):** traits 1 / 2 / 3 / 4 / 5% in the split, gold levels 40 and relics 40 at Lv 21. **Waits: the gold levels' prices** (300 / 600 / 900 / 1,200, then 2,000 + 20 Prestige, doubling). `trial.json`: the core table today and with these numbers, from a copy of `tools/balance` with EFF, RELICS, RELIC_SHARE, GOLD_LEVELS and GOLD_LEVEL_GOLD changed. On the yes: the tunables with a TRAITS source in the split (`derive.mjs`, `rules.mjs` R2, R16, R17, R20, R21, R72), `--doc`, the rules' text, Fort.md, Prestige.md, v6-rules.md ("from the sixth on" becomes the fifth); the relics' sizes. The +10% is a share of the person's own work.
+**Ruled (point 4105):** traits 1 / 2 / 3 / 4 / 5% in the split, gold levels 40 and relics 40 at Lv 21. **The gold levels' prices are ruled too (point 4109):** 300 / 600 / 900 / 1,200, then 2,000 + 20 Prestige, doubling. All of it is in balance.md and `tools/balance`. `trial.json`: the core table before and with these numbers. **Asked, waits:** the relics' own sizes for their 40 (balance.md section 6, 59). The +10% is a share of the person's own work.
 
 The page's second tab shows the efficiency table, the proposal and the core balancing table, read from balance.md.

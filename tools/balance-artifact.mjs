@@ -99,7 +99,7 @@ const keyT = kt.map((r, i) => [...r, ...(dt[i] ?? []).slice(1)]), H = keyT[0] ??
 const num = s => parseFloat(String(s).replace(/[^\d.-]/g, ''));
 const key = keyT.slice(1).filter(r => /^\d+$/.test(r[0])).map(r => ({ lv: +r[0], tier: r[1], eff: num(r[col('Effectiveness')]), wp: num(r[col('Merc WP')]), mp: num(r[col('Manpower')]), co: num(r[col('Company WP')]), wk: num(r[col('Week reached')]) }));
 const effBlock = S.derived.split(/^### /m).find(b => b.startsWith('Effectiveness')) ?? '';
-const split = effBlock.split('\n').filter(l => /^\| (6|11|16|21) \| \d+% \|/.test(l)).map(cells).filter(r => r.length === 7 && r[6].includes('+')).map(r => ({ lv: +r[0], target: num(r[1]), steps: num(r[2]), toggles: num(r[3]), relics: num(r[4]), gold: num(r[5]) }));
+const split = effBlock.split('\n').filter(l => /^\| (6|11|16|21) \| \d+% \|/.test(l)).map(cells).filter(r => r.length === 8 && r[7].includes('+')).map(r => ({ lv: +r[0], target: num(r[1]), steps: num(r[2]), toggles: num(r[3]), relics: num(r[4]), gold: num(r[5]), traits: num(r[6]) }));
 const ind = (/\*\*What `--check` finds today\*\*[\s\S]*?(?=\n## |$)/.exec(S.table)?.[0] ?? '');
 const flags = (ind.split('Left open')[0].match(/^- \*\*([A-Za-z0-9]+)\*\*: (.*)$/gm) ?? []).map(l => { const m = /^- \*\*([A-Za-z0-9]+)\*\*: (.*)$/.exec(l); return { id: m[1], text: m[2] }; });
 const openQ = (S.open.match(/^\d+\. /gm) ?? []).length, settledQ = (S.open.match(/^\d+\. \*\(settled/gm) ?? []).length;

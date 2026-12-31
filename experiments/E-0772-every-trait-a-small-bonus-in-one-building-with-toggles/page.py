@@ -19,12 +19,11 @@ A=S['all']
 # the balance tab: read from docs/design/balance.md's generated blocks, so it is always today's table
 MD=open(H+'/../../docs/design/balance.md').read()
 def block(k): return [[c.strip() for c in l.strip().strip('|').split('|')] for l in MD.split(f'<!-- balance:{k}:start -->')[1].split(f'<!-- balance:{k}:end -->')[0].split('\n') if l.startswith('|') and not l.startswith('|---')]
-key=block('key-table'); eff=[x for x in block('effectiveness') if len(x)==7 and x[0] in('6','11','16','21') and x[2].endswith('%') and '+' in x[6]]; assert len(eff)==4 and len(key)==22
+key=block('key-table'); eff=[x for x in block('effectiveness') if len(x)==8 and x[0] in('6','11','16','21') and x[2].endswith('%') and '+' in x[7]]; assert len(eff)==4 and len(key)==22
 num=lambda x:int(x.rstrip('%'))
 def erow(l,t,*p): return f'<tr><td><b>{l}</b><td><b>{t}%</b>'+''.join(f'<td>{x}' for x in p)
-EF=[[1,0,0,0,0,0]]+[[int(x[0])]+[num(c) for c in x[1:6]] for x in eff]
+EF=[[1,1,0,0,0,0,1]]+[[int(x[0])]+[num(c) for c in x[1:7]] for x in eff]
 for x in EF: assert x[1]==sum(x[2:]), x
-now=''.join(erow(x[0],x[1],*x[2:]) for x in EF)
 NEW={1:(1,0,0,0,0,1),6:(12,10,0,0,0,2),11:(53,20,25,5,0,3),16:(119,30,70,15,0,4),21:(250,30,135,40,40,5)} # the designer, 2026-12-31: "put as 1, 2, 3, 4, 5%. the 5% take from gold level. gold level should also donate 5% to relic"
 for l,v in NEW.items(): assert v[0]==sum(v[1:]), l
 mk=lambda a,b:str(a) if a==b else f'<mark>{a}</mark>'
@@ -39,7 +38,9 @@ def show(c):
 def ch(a,b): a,b=show(a),show(b); return a if a==b else f'<s>{a}</s> <mark>{b}</mark>'
 PICK=[('Efficiency',0,2),('Work a merc',0,3),('Company work',1,2),('Morale to reach the level',1,7),('Progress a week',1,15),('Price of a purchase (gold)',1,18),('Weeks at the level',1,20),('Week reached',1,21)]
 moved=''.join('<tr class="'+('m' if a[0] in('1','6','11','16','21') else '')+f'"><td class=name>{a[0]}'+''.join('<td>'+ch((a,c)[t][k],(b,d)[t][k]) for _,t,k in PICK) for a,b,c,d in zip(K0,K1,D0,D1))
-new=''.join(prop(x) for x in EF)
+OLD={1:(0,0,0,0,0,0),6:(10,10,0,0,0,0),11:(50,20,25,5,0,0),16:(115,30,70,15,0,0),21:(250,30,135,35,50,0)}
+assert all(list(x[1:])==list(NEW[x[0]]) for x in EF), EF # balance.md says the same
+new=''.join('<tr><td><b>'+str(l)+'</b>'+''.join('<td>'+ch(str(a),str(b)) for a,b in zip(OLD[l],NEW[l])) for l in NEW)
 def cell(c):
     try: return f'{float(c):g}' if len(c)<7 else f'{float(c):.1f}'
     except ValueError: return e(c)
@@ -80,15 +81,13 @@ table{{width:100%;border-collapse:collapse}}th{{text-align:start;font-size:14px;
 <h2>All traits</h2>{groups}
 <h3>No bonus</h3><table class=stack><thead><tr><th>Trait<th>Which<th>Why not</thead><tbody>{"".join(f"<tr><td><b>{e(a)}</b><td>{e(b)}<td>{e(c)}" for a,b,c in NONE)}</table>
 </main><main id=t-efficiency hidden>
-<h2>The efficiency table today</h2><p>What a typical production building should have at the end of each tier, and what it is made of. All numbers are percentage points.</p>
-<div class=scroll><table class=n><thead><tr><th>Level<th>Target<th>Tier steps<th>Toggles<th>Relics<th>Gold levels</thead><tbody>{now}</table></div>
-<h2>With your numbers</h2><p>Changed numbers are marked. Not saved in the balance yet.</p>
+<h2>The efficiency table</h2><p>What a typical production building should have at the end of each tier, and what it is made of. All numbers are percentage points. Old number crossed out, new one marked. A Prestige building at level 21 has 25 from gold levels and 15 from its own bonus.</p>
 <div class=scroll><table class=n><thead><tr><th>Level<th>Target<th>Tier steps<th>Toggles<th>Relics<th>Gold levels<th>Traits</thead><tbody>{new}</table></div>
 <h2>Gold level prices</h2><p>For each building. Only gatherers and workshops pay the Prestige. After level 8 the gold keeps doubling and the Prestige grows by 20.</p>
-<div class=scroll><table class=n><thead><tr><th>Gold level<th>Today<th>My suggestion</thead><tbody>{gold}</table></div>
-<h2>What moves in the core balancing table</h2><p>Worked out again on paper with your numbers and these prices. Old number crossed out, new one marked.</p>
+<div class=scroll><table class=n><thead><tr><th>Gold level<th>Before<th>Now</thead><tbody>{gold}</table></div>
+<h2>What moved in the core balancing table</h2><p>Worked out again on paper with the new numbers and prices. Old number crossed out, new one marked.</p>
 <div class=scroll><table class="n core"><thead><tr><th>Level{"".join("<th>"+h for h,_,_ in PICK)}</thead><tbody>{moved}</table></div>
-<h2>The core balancing table today</h2><p>One row a level. The coloured rows are the end of a tier; their efficiency is the target above. Nothing in it has been changed.</p>
+<h2>The core balancing table</h2><p>One row a level. The coloured rows are the end of a tier; their efficiency is the target above.</p>
 <div class=scroll><table class="n core"><thead><tr>{"".join(f"<th>{h}" for h in heads)}</thead><tbody>{core}</table></div>
 </main><script>{{const go=()=>{{const v=location.hash==='#efficiency'?'efficiency':'traits';for(const t of ['traits','efficiency']){{document.getElementById('t-'+t).hidden=t!==v;document.querySelector('nav a[href="#'+t+'"]').classList.toggle('on',t===v)}}}};addEventListener('hashchange',go);go();for(const c of document.querySelectorAll('.stack td')){{const t=c.closest('table');c.dataset.l=t.rows[0].cells[c.cellIndex].textContent}}}}</script></body></html>'''
 os.makedirs(H+'/page',exist_ok=True); open(H+'/page/index.html','w').write(doc); print(len(doc))

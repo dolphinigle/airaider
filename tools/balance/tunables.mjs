@@ -6,29 +6,31 @@ export const T = {
   // ---- the production table (designer's walkthrough, 2026-11-18)
   // the designer (D-1051): "a core issue i think is that the 1.0 multiplier on level is making issues everywhere. eg it made the T1-T6 morale table skews too much, etc., Id suggest redoing balancing by trying this: base WP is 1, each additional level adds 0.5?"
   INCREMENT: 0.5,                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
-  EFF: { 1: 0, 6: 0.1, 11: 0.5, 16: 1.15, 21: 2.5 },   // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250; D-1100 point 17: Lv 21 is 250%, "fix it"; E-0383 moved 2.4 -> 2.5). D-1103 point 1348, the designer (2026-12-10, D-1103 point 1348): "Eff split: the freed point shoukd mobe to the T21 gold lebels. At low level just make thr eff total lower and well rebalance bazed on that": the sum of the designer's split, Lv 16 115% (the relics' cut, 5 points, left out; was 120), Lv 21 250% (the freed points to the gold levels)
+  EFF: { 1: 0.01, 6: 0.12, 11: 0.53, 16: 1.19, 21: 2.5 },   // D-1103 point 4105: the traits' 1 / 2 / 3 / 4 added, Lv 21 as it was (its 5 out of the gold levels). Target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250; D-1100 point 17: Lv 21 is 250%, "fix it"; E-0383 moved 2.4 -> 2.5). D-1103 point 1348, the designer (2026-12-10, D-1103 point 1348): "Eff split: the freed point shoukd mobe to the T21 gold lebels. At low level just make thr eff total lower and well rebalance bazed on that": the sum of the designer's split, Lv 16 115% (the relics' cut, 5 points, left out; was 120), Lv 21 250% (the freed points to the gold levels)
   // the split of each row's target over its sources (designer 2026-11-18), a typical production building at its tier's peak
   // D-1079 (the designer: "didnt i tell u the 10% boost should be from upgrading???", "at T6, you should be doing all the T1 stuffs PLUS
   // UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16"): the step to T2 is bought in T1, to T3 in T2, to T4
   // in T3 (no tier-1 step: the Fittings upgrade is gone)
+  // D-1103 point 4105 (the designer: "put as 1, 2, 3, 4, 5%"): the traits' bonuses, +10% own work in one building (4102)
+  TRAITS: { 1: 0.01, 6: 0.02, 11: 0.03, 16: 0.04, 21: 0.05 },
   STEPS: { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.3 },        // tier steps, +10% each, T2-T4
   // the toggles' net share of the target: one toggle at 25% (Lv 11), two at 37.5% (Lv 16), three at 50% (Lv 21). D-1238: the 5 and 15 points
   // the relics' cut freed at Lv 16 / 21 (D-1237) moved here, so EFF holds (was two at 35, three at 45). D-1179 had moved the building relic's
   // half here too (27.5 / 40 / 52.5), undone by D-1103 point 711
   TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 },      // toggles, NET, the designer's 25 / 70 / 135 (one at 25, two at 35, three at 45; D-1023, D-1024); D-1103 point 1348 undid D-1238's move of the relics' cut here (37.5 / 50 a toggle)
-  RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.35 },      // D-1103 point 3056 (the designer: "put the 5% share back to relics"): 35 at Lv 21, was 30; D-1237 (BT-025): a typical held relic's mods, an average over every merc, never the ideal relic (was 5 / 20 / 45)
-  RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.35 },  // D-1103 point 3056: 35 at Lv 21; D-1237 (the designer: "probably change to 5, 15, 30"; "lower the end game relic eff target to 30"): the relics' share (R72)
+  RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.4 },       // D-1103 point 4105 ("gold level should also donate 5% to relic"): 40 at Lv 21; D-1103 point 3056 (the designer: "put the 5% share back to relics"): 35 at Lv 21, was 30; D-1237 (BT-025): a typical held relic's mods, an average over every merc, never the ideal relic (was 5 / 20 / 45)
+  RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.4 },   // D-1103 point 4105: 40 at Lv 21; D-1103 point 3056: 35 at Lv 21; D-1237 (the designer: "probably change to 5, 15, 30"; "lower the end game relic eff target to 30"): the relics' share (R72)
   // D-1103 point 1189: a Prestige building's gold levels give up P.prestige.bonusEff / 2 (0.15 at Lv 21, ramped as this row) to its unique
   // bonus, so its row holds (derive.mjs presBonus); production buildings keep this row whole
   // D-1103 point 3057 (the designer: "for price put: 100, 200, 300, 400, 500, 1000 + 10 p, 2000 + 20p, 4000 + 30p, etc"; "from 1000 the gold
   // doubles each time, the prestige increase linearly"): a building's gold levels' prices; past the list x GOLD_LEVEL_GROWTH; at production
   // each level past the row's own (GOLD_LEVELS) holds GOLD_LEVEL_PRESTIGE more
-  GOLD_LEVEL_GOLD: [200, 400, 600, 800, 1000, 2000], GOLD_LEVEL_PRESTIGE: 20, // both doubled, D-1103 point 3061 ("increase the prices then, double everything i told u")
+  GOLD_LEVEL_GOLD: [300, 600, 900, 1200, 2000], GOLD_LEVEL_PRESTIGE: 20, // D-1103 point 4109: four levels without Prestige at the gold five cost (3,000 a building); before: both doubled, D-1103 point 3061 ("increase the prices then, double everything i told u")
   GOLD_LEVEL_CAP: 30, // D-1103 point 3061 (the designer: "there should be capped at like 30 upgrades, which is mpossible but impossible gaols are good")
   // D-1103 points 3034, 3057 (the designer: "decrease gold cost of the first few levels of gold level and the upgrade costs or osmething"): the
   // share of a T4 upgrade's gold part left for the gold levels, so T4's gold pays for the row's levels too (Claude's number)
   GOLD_LEVEL_SHARE: 0.6,
-  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.5 },                    // D-1103 point 3056 (the designer: "change it to 50%. put the 5% share back to relics"): 50, was 55; gold levels, T4 only, +10% each: the designer's 30 + the points the steps (10, they stop at T4's 30, D-1079) and the relics' cut (15, D-1237) freed, the designer (2026-12-10, D-1103 point 1348): "Eff split: the freed point shoukd mobe to the T21 gold lebels. At low level just make thr eff total lower and well rebalance bazed on that"; was 40 (D-1100 point 17, Claude's)
+  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.4 },                    // D-1103 point 4105 ("so gold level becomes 40"): 40, was 50; D-1103 point 3056 (the designer: "change it to 50%. put the 5% share back to relics"): 50, was 55; gold levels, T4 only, +10% each: the designer's 30 + the points the steps (10, they stop at T4's 30, D-1079) and the relics' cut (15, D-1237) freed, the designer (2026-12-10, D-1103 point 1348): "Eff split: the freed point shoukd mobe to the T21 gold lebels. At low level just make thr eff total lower and well rebalance bazed on that"; was 40 (D-1100 point 17, Claude's)
   TOGGLE_NET: [0.25, 0.35, 0.45],  // the designer's (D-1024); D-1103 point 1348 undid D-1238's [0.25, 0.375, 0.5]
                              // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net (D-1103 point 711: unchanged by D-1179)
   TOGGLE_SHOWN: 2,

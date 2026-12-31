@@ -41,7 +41,7 @@ All happen at once, in planning only. *Prices are in part 10.*
 | `Undo` a toggle | it isn't bought; it holds no Prestige; undone already | nothing; the Prestige is free again | `BuyUpgrade` again: no gold, no goods, but its Prestige must be free (3738) |
 | `Switch` a toggle on or off | not bought, or undone | nothing | switch again |
 | `SetStep` of a toggle | not between its own tier and the highest supplies bought | nothing | set again |
-| `RaiseGoldLevel` | tier under 4; building without toggles; 30 bought; short of | gold; Prestige from the sixth on, at gatherers and workshops | no |
+| `RaiseGoldLevel` | tier under 4; building without toggles; 30 bought; short of | gold; Prestige from the fifth on, at gatherers and workshops | no |
 | `BuyTile`, `BuyTiles` (a list of buildings and counts) | no production building; not gold enough for one | 10 gold, then 1 more each | no |
 | `BuyAuto` | no production building; bought; tier under 2 (4 for the second); short of | 100, 1,000 gold | no |
 | `PutUp` a decoration | not won; the slot's kind isn't in its `places`; the wall has a stair in front of it or no room on one side | nothing | `TakeDown` |
@@ -179,7 +179,7 @@ Numbers worked out by hand from the code.
 
 **Tiles.** (`P.base.tile`) A production building begins with 2. The third costs 10 gold, the fourth 11, the fifth 12. Test: `BuyTiles` Farm 2, Kitchen 2 with 35 gold: Farm 10 + 11, Kitchen 10; 4 gold left, 3 tiles bought. There is no last tile (2165).
 
-**Gold levels.** (3061, tree.ts:453; at buildings with toggles, but not Warehouse, Arsenal, Market: 3025) 200, 400, 600, 800, 1,000, 2,000, then double each time; the sixth holds 20 Prestige, the seventh 40, always 20 more; 30 at most. Test: the seventh at the Smithy: 4,000 gold, 40 Prestige. At the Tavern: 4,000 gold, none.
+**Gold levels.** (3061, tree.ts:453; at buildings with toggles, but not Warehouse, Arsenal, Market: 3025) 300, 600, 900, 1,200, 2,000, then double each time; the fifth holds 20 Prestige, the sixth 40, always 20 more; 30 at most (4109; v5's `P.base.goldBranch` still has the old prices). Test: the sixth at the Smithy: 4,000 gold, 40 Prestige. At the Tavern: 4,000 gold, none.
 
 **Decorations.** (2894, 3769, 3785, 3794, 3797) One slot a room, one in front of every wall between two rooms; looks only. One of a kind leaves its old place; unlimited ones can stand everywhere.
 - Test: the Standing Torch (unlimited) stands three times; a statue put up elsewhere leaves its first room empty.
