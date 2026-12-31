@@ -420,6 +420,39 @@ GL('pigeons', 'pigeons coo', 18, [('now', [('by-hand/0222', x, 1.45) for x in (5
 import json, pathlib
 H = pathlib.Path(__file__).resolve().parent; L = json.loads((H / 'list.json').read_text()); OWN = json.loads((H / 'raw/own.json').read_text()); HOW = {'once': ('one', 2.0), 'on each blow': ('one', 1.2), 'back and forth': ('one', .9), 'as long as they do it': ('loop', 8), 'all the while': ('loop', 24), 'now and then': ('one', 3.5)}
 MODERN = __import__('re').compile(r'sci.?fi|laser|alien|cartoon|beep|interface|switch|cinematic|trailer|electron|digital|machinegun|engine|motor|camera|toilet', __import__('re').I)
+# ---- the enemies' cries and falls, one set for each kind of cry (D-1103 point 4120): short, wordless, never a word spoken.  kind: (what it is, cries, falls)
+CRIES = {
+ 'man': ('a man yells a battle cry', ['Male Warrior 2 Scream', 'voice_male_b_battle_shout_short_09', 'Male_Grunt-Shout_317'], 'a man groans in pain', ['voice_male_b_death_low_09', 'Male_Shout-of-Pain_132']),
+ 'woman': ('a woman yells a battle cry', ['Female Warrior 3 Scream', 'Warrior Elf Princess Aggressive Yell', 'voice_female_a_attack_02'], 'a woman cries out in pain', ['Pain Vocal Female Dying High Grunt', 'VO_001_Female_Pain_20']),
+ 'brute': ('an orc roars', ['v6-voice-brute-cry-1', 'MR - Orc Attack VO 04', 'troll_monster_growl_long_05'], 'a big monster groans in pain', ['pain_scream_5', 'troll_monster_death_01']),
+ 'imp': ('a small monster shrieks', ['v6-voice-imp-cry-1', 'ScreechMonster_Roar_34'], 'a small monster squeals in pain', ['v6-voice-imp-hurt-1']),
+ 'undead': ('a zombie growls', ['v6-voice-undead-cry-1', '6Monsters_BlackBoss_Scream_04'], 'a zombie groans', ['v6-voice-undead-hurt-1', 'GroanyMonster_Pain_118']),
+ 'ghost': ('a ghost wails', ['v6-voice-ghost-cry-1', 'MR - Banshee Damage VO 07'], 'a ghost breathes out and fades', ['v6-voice-ghost-hurt-1', 'Female Ghostly Breath, Reverse']),
+ 'demon': ('a demon roars', ['v6-voice-demon-cry-1', 'Creature Roar 13.M'], 'a demon cries out in pain', ['v6-voice-demon-hurt-1', 'Monster09_Death02']),
+ 'beast': ('a big beast growls and roars', ['v6-voice-beast-cry-1', 'GrowlMonster_Roar_26'], 'a bear groans in pain', ['v6-voice-beast-hurt-1', 'MONSTER Yeti groan 21']),
+ 'bird': ('a bird of prey screeches', ['v6-voice-bird-cry-1', 'DRY_Pterodactyl_roar_01'], 'a crow caws', ['v6-voice-bird-hurt-1']),
+ 'reptile': ('a big lizard roars', ['v6-voice-reptile-cry-1', 'ANMLRept_Raptor Flair'], 'a snake hisses', ['v6-voice-reptile-hurt-1', 'Dinosaur Growl 3_Mono']),
+ 'dragon': ('a dragon roars', ['v6-voice-dragon-cry-1', 'Dragon Roaring 4'], 'a dragon huffs', ['v6-voice-dragon-hurt-1', '6Monsters_TwinHead_Death_03']),
+ 'insect': ('a giant insect screeches', ['v6-voice-insect-cry-1'], 'a giant insect chitters', ['v6-voice-insect-hurt-1']),
+ 'plant': ('wood creaks', ['v6-voice-plant-cry-1'], 'a small tree cracks and falls', ['v6-voice-plant-hurt-1', 'Tree Crack and Fall-13']),
+ 'slime': ('slime squelches', ['v6-voice-slime-cry-1', 'Slime,Creature,Meat,Blood,Medium'], 'slime splats', ['v6-voice-slime-hurt-1', 'Borax,Impact,Slime,Gore,Various22']),
+ 'bones': ('bones rattle and crack', ['v6-voice-bones-cry-1'], '', []),
+ 'stone': ('stone grinds on stone', ['v6-voice-stone-cry-1'], 'rocks tumble down', ['Drop Rock On Rock Debris_RBD 03', 'Tatak_ROCKS_Falling Heavy Dusty Debris']),
+ 'machine': ('a machine clanks', ['v6-voice-machine-cry-1'], 'a pile of metal crashes down', ['v6-voice-machine-hurt-1', 'dry rusty metal impact with collapse 08']),
+ 'cat': ('a cat meows', ['animals cat blue meow 14', 'animals cat Fiona 31'], 'a cat meows', ['animals cat Fiona 63']),
+ 'dog': ('a dog barks and growls', ['Dog_big_close_barking_growling', 'EFX INT Dog Growl 33'], 'a dog whines', ['Epona,vocalizations,medium,nasal,whiny']),
+ 'horse': ('a horse neighs', ['0859 ANMLHors_Neighing horse 2', '0863 ANMLHors_Horse neighing 3'], 'a horse snorts', ['0285 ANMLHors_Breath of a horse 1']),
+ 'small-animal': ('a mouse squeaks', ['0459 ANMLRdnt_Mouse screams'], 'a mouse squeaks', ['Dry Ice Squeak Metal Animal Mouse Imitation']),
+ 'frog': ('a frog croaks', ['ANMLAmph_Animal Frog Echo'], 'a frog croaks', ['ANMLAmph_Animal Frog Echo']),
+ 'sea-creature': ('a sea monster gurgles and growls', ['CREAAqua_Aquatic Creature Gurgling 2', 'Seals_08'], 'a sea monster gurgles in pain', ['MR - Swamp Fish Creature Damage VO 08']),
+}
+for k, (a, x, b, y) in CRIES.items():
+    add('cry', k, a, x, 1.9, takes=2, each=1, gate=9, whoosh=True)   # whoosh: the cry is kept from its very start
+    if y: add('fall', k, b, y, 1.5, takes=2, each=1, gate=9, whoosh=True)
+R['cry/bones'] = dict(say='bones rattle and crack', how='one', files=[], mix=[[('Bone Cracking 18', 0, .3, 1, i * .09, 1.1 + .12 * (i % 3)) for i in range(7)]])
+R['cry/small-animal'] = dict(say='a mouse squeaks', how='one', files=[], mix=[[('0459 ANMLRdnt_Mouse screams', 9.87, .13, 1, i * .15, 1 + .06 * (i % 2)) for i in range(4)]])
+R['cry/stone'] = dict(say='stone grinds on stone', how='one', files=[], mix=[[('v6-voice-stone-cry-1', 0, .3, 1, 0, .7), ('v6-voice-stone-cry-1', 0, .3, .9, .34, .55)]])
+R['fall/bones'] = dict(say='a pile of bones falls on the floor', how='one', files=[], mix=[[('Bone Cracking 34', 0, .3), ('Bone Cracking 18', 0, .3, .7, .13), ('Bone Cracking 34', 0, .25, .6, .27, 1.25), ('Bone Cracking 18', 0, .25, .5, .38, .85), ('Bone Cracking 34', 0, .2, .35, .52, 1.4), ('Bone Cracking 18', 0, .2, .22, .7, 1.3)]])
 def rest(find=True):
     T = [(p, x) for p, n in (('effect', 'effects'), ('ambience', 'ambience')) for x in L[n] if f"{p}/{x['name']}" not in R]
     if find: import ears; F = ears.find(['the sound of ' + x['name'] for _, x in T], 14)

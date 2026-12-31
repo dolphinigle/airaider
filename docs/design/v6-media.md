@@ -481,7 +481,7 @@ Paper drawings, building woodcuts, relics and the pictures of the next tier have
 ### Old v5 media still used
 
 - **505 sounds** of the older set: interface, footsteps, weather, fight outcomes. Picked by the designer; they stay. Its `units.json` and `work.json` belong to v5's looks and go.
-- **Enemies' cries** are library sounds until B36.
+- **Enemies' cries and falls** are sound effects: `v6/sound/cry` and `fall`, 23 kinds (point 4120).
 - **Fonts:** only Merriweather and Old Standard. JetBrains Mono, Source Sans 3, Spectral SC and the emoji font are v5's.
 
 ### Licences that need a credit

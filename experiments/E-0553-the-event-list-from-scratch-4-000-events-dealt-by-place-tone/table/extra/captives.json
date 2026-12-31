@@ -156,7 +156,7 @@
      "is": "recovering"
     }
    ],
-   "general": "Somebody from the old life of a merc who was our captive will not forgive it, and the merc needs longer to settle in.",
+   "general": "Our own people still treat a merc as the captive they were not long ago, and the merc needs longer to settle in.",
    "effect": "{A} recovers later",
    "does": [
     {
@@ -169,38 +169,38 @@
     {
      "v": 1,
      "who": "{A} a man",
-     "title": "An Old Friend at the Gate",
-     "text": "{A} was our prisoner not long ago, and is our merc now. An old friend rode here to free him. When the friend heard, he called {A} a traitor and rode away. {A} will need longer to feel at home here.",
+     "title": "Counted with the Captives",
+     "text": "{A} was our prisoner not long ago, and is our merc now. Last night a sleepy guard took him for a captive, and locked him in his old cell until morning. He is still upset, and will need longer to settle in.",
      "sprites": {
-      "A": "sad"
+      "A": "angry"
      },
      "new": 1
     },
     {
      "v": 2,
      "who": "{A} a woman",
-     "title": "Her Name on a Stone",
-     "text": "{A}'s village thought that she had died as our prisoner, and put up a gravestone. She rode home to show them she is our merc now. The women would not forgive her, and left it standing. She will need longer to settle in.",
+     "title": "The Merc in Her Cloak",
+     "text": "One of our mercs still wears the cloak that she took from {A} when we captured her. {A} is a merc too now, and asked for it back. The other woman kept it. {A} will need longer to settle in.",
      "sprites": {
-      "A": "sad"
+      "A": "angry"
      },
      "new": 1
     },
     {
      "v": 3,
      "who": "{A} a man",
-     "title": "The Song About a Traitor",
-     "text": "A singer sang in our hall about a prisoner who turned traitor and joined his captors. She did not know that the man was {A}, or that he was listening. He went to bed early, and will need longer to settle in.",
+     "title": "He Waited at the Door",
+     "text": "{A} was our prisoner not long ago, and is our merc now. This morning he waited in his room to be let out, until a woman told him that the door is never locked. He was ashamed, and will need longer to settle in.",
      "sprites": {
-      "A": "sad"
+      "A": "rest"
      },
      "new": 1
     },
     {
      "v": 4,
      "who": "{A} a woman",
-     "title": "They Sent It Back",
-     "text": "{A} was our prisoner not long ago, and is our merc now. She sent her first pay home to her brothers. They sent every coin back, and wrote that they want nothing from us. She will need longer to settle in.",
+     "title": "The Story of Her Capture",
+     "text": "At supper a merc told the whole table how he had captured {A}, and all the men laughed. She is one of us now, and was sitting right behind him. She left without eating, and will need longer to settle in.",
      "sprites": {
       "A": "sad"
      },
@@ -218,7 +218,7 @@
    "thing": "still recovering",
    "star": 2,
    "side": "good",
-   "needs": "{A} is a thrall, still recovering from being our captive; we have many thralls",
+   "needs": "{A} is a thrall, still recovering from being our captive",
    "when": [
     {
      "t": "kind",
@@ -229,12 +229,9 @@
      "t": "life",
      "u": "A",
      "is": "recovering"
-    },
-    {
-     "t": "many_thralls"
     }
    ],
-   "general": "The other thralls do something kind for one who has not been here long, who settles in sooner for it.",
+   "general": "A new thrall does something that the whole fort talks about, and settles in sooner for it.",
    "effect": "{A} recovers sooner",
    "does": [
     {
@@ -247,28 +244,28 @@
     {
      "v": 1,
      "who": "{A} a man",
-     "title": "The Room with the Stove",
-     "text": "{A} has not been our thrall for long. Last night the other men woke him and showed him their secret: a little room behind a loose board, with a stove, cards and a jug of beer. He feels much more at home now.",
+     "title": "First with a Bucket",
+     "text": "The kitchen roof caught fire last night. Our new thrall {A} was the first man up there with a bucket, and the fire was soon out. This morning the captain shook his hand in front of everybody. {A} feels more at home here now.",
      "sprites": {
-      "A": "surprised"
+      "A": "walk"
      },
      "new": 1
     },
     {
      "v": 2,
      "who": "{A} a woman",
-     "title": "A Cup, a Spoon, a Blanket",
-     "text": "{A} has not been our thrall for long, and came with nothing. The other women each gave her something: a cup, a spoon, a blanket, a pair of socks. She sat up with them until late, and feels more at home now.",
+     "title": "A Nest in the Bell",
+     "text": "The bell high over our yard had been silent for years, because nobody dared to climb up there. Our new thrall {A} did, and pulled out a bird's nest. The women cheered when it rang. She feels more at home here now.",
      "sprites": {
-      "A": "leisure"
+      "A": "celebrate"
      },
      "new": 1
     },
     {
      "v": 3,
      "who": "{A} a man",
-     "title": "They Made Him King",
-     "text": "The thralls put on a play for the whole fort. {A} has not been one of them for long, but the women made him the king. Even the captain clapped. {A} is proud of it, and feels much more at home now.",
+     "title": "The Captain Lost at Chess",
+     "text": "The captain has beaten everybody here at chess for years. Last night our new thrall {A} asked her for a game, and won. She laughed, and wants him back at the board tomorrow. He feels more at home here now.",
      "sprites": {
       "A": "celebrate"
      },
@@ -277,10 +274,10 @@
     {
      "v": 4,
      "who": "{A} a woman",
-     "title": "They Shared Her Work",
-     "text": "{A} has not been our thrall for long. She fell ill and was afraid to say so, but the men among the thralls noticed. They shared out her work, and brought her hot soup. She feels much more at home now.",
+     "title": "The Dog Chose Her",
+     "text": "The captain's old dog growls at everybody. Last night it lay down on the feet of our new thrall {A} and would not move. The captain was amazed, and lets her walk it every day. She feels more at home here now.",
      "sprites": {
-      "A": "rest"
+      "A": "surprised"
      },
      "new": 1
     }
@@ -309,7 +306,7 @@
      "is": "recovering"
     }
    ],
-   "general": "A thrall who has not been here long is reminded of home, and settles in later for it.",
+   "general": "Something goes wrong for a thrall in the first weeks here, who settles in later for it.",
    "effect": "{A} recovers later",
    "does": [
     {
@@ -322,8 +319,8 @@
     {
      "v": 1,
      "who": "{A} a man",
-     "title": "Not Enough Gold",
-     "text": "{A} has not been our thrall for long. His brother rode for days to buy him free, but did not have enough gold. He promised to come back with more. {A} watches the road every evening, and will need longer to settle in.",
+     "title": "The Bed by the Stove",
+     "text": "Our new thrall {A} lay down in the warm bed by the stove. Nobody had told him that it was the old cook's. The other men have hardly spoken to him since, and he will need longer to settle in.",
      "sprites": {
       "A": "sad"
      },
@@ -332,8 +329,8 @@
     {
      "v": 2,
      "who": "{A} a woman",
-     "title": "The Wedding Carts",
-     "text": "Women in their best dresses stopped here to water their horses, on the way to a wedding. They came from our new thrall {A}'s village, and she knew them all. They drove on without her, and she will need longer to settle in.",
+     "title": "Cut Up for Rags",
+     "text": "Our new thrall {A} had one dress left from her old life. The women in the laundry took it for a rag, and cut it up to scrub the floors. They said sorry, but she will need longer to settle in.",
      "sprites": {
       "A": "sad"
      },
@@ -342,18 +339,18 @@
     {
      "v": 3,
      "who": "{A} a man",
-     "title": "The Farm Went to His Cousin",
-     "text": "Our new thrall {A} got a letter from his aunt. She had wanted him to have her farm, but he belongs to us now, so she gave it to his cousin. {A} thinks of nothing else, and will need longer to settle in.",
+     "title": "He Lost His Boots at Dice",
+     "text": "Our new thrall {A} was sure that he was good at dice, and sat down to play with the women. By midnight he had lost his blanket and his boots. He is ashamed, and will need longer to settle in.",
      "sprites": {
-      "A": "sad"
+      "A": "surprised"
      },
      "new": 1
     },
     {
      "v": 4,
      "who": "{A} a woman",
-     "title": "Within Sight of Home",
-     "text": "Our new thrall {A} hid in a trader's cart and got away. The trader found her when she could already see her own village. He wanted no trouble with us, so he brought her back. She will need longer to settle in.",
+     "title": "Her Only Friend Here",
+     "text": "Our new thrall {A} had made one friend here, an old thrall who explained everything to her. This week the captain moved him to another hall, and now she knows nobody around her. She will need longer to settle in.",
      "sprites": {
       "A": "sad"
      },
@@ -361,6 +358,383 @@
     }
    ],
    "slot": "random"
+  },
+  {
+   "id": "e7869",
+   "src": "captives/e7869",
+   "kind": "drawn",
+   "cat": "Two units",
+   "row": "A merc and a thrall, by the merc's personality",
+   "thing": "Kind",
+   "star": 1,
+   "side": "good",
+   "needs": "{A} is a kind merc; {B} is a thrall, still recovering from being our captive",
+   "when": [
+    {
+     "t": "kind",
+     "u": "A",
+     "is": "merc"
+    },
+    {
+     "t": "personality",
+     "u": "A",
+     "is": "kind"
+    },
+    {
+     "t": "kind",
+     "u": "B",
+     "is": "thrall"
+    },
+    {
+     "t": "life",
+     "u": "B",
+     "is": "recovering"
+    }
+   ],
+   "general": "A kind merc does a small thing for a new thrall, who settles in sooner for it.",
+   "effect": "{B} recovers sooner",
+   "does": [
+    {
+     "t": "recovery",
+     "who": "B",
+     "by": "sooner"
+    }
+   ],
+   "cards": [
+    {
+     "v": 1,
+     "who": "{A} a man, {B} a man",
+     "title": "Three Bowls of Onion Soup",
+     "text": "Kind {A} asked our new thrall {B} what he used to like best at home. It was onion soup, so {A} talked the cook into making it. {B} ate three bowls, and feels more at home here now.",
+     "sprites": {
+      "A": "talk",
+      "B": "leisure"
+     },
+     "new": 1
+    },
+    {
+     "v": 2,
+     "who": "{A} a woman, {B} a woman",
+     "title": "A Pair That Fits",
+     "text": "Kind {A} saw that our new thrall {B} was limping, because her shoes were too small. They went through all the old shoes in the storeroom together, until they found a pair that fits. {B} feels more at home here now.",
+     "sprites": {
+      "A": "talk",
+      "B": "rest"
+     },
+     "new": 1
+    },
+    {
+     "v": 3,
+     "who": "{A} a man, {B} a woman",
+     "title": "Where the Cat Likes It",
+     "text": "Our new thrall {B} was watching the yard cat from far away. Kind {A} called her over, told her its name, and showed her where it likes to be scratched. It sleeps on her bed, and she feels more at home here now.",
+     "sprites": {
+      "A": "talk",
+      "B": "leisure"
+     },
+     "new": 1
+    },
+    {
+     "v": 4,
+     "who": "{A} a woman, {B} a man",
+     "title": "Nobody Had Asked Him",
+     "text": "Kind {A} asked our new thrall {B} where he came from. Nobody here had asked him that before. He told her about the house he grew up in until the candle had burned down, and he feels more at home here now.",
+     "sprites": {
+      "A": "idle",
+      "B": "talk"
+     },
+     "new": 1
+    }
+   ],
+   "slot": "random"
+  },
+  {
+   "id": "e7870",
+   "src": "captives/e7870",
+   "kind": "drawn",
+   "cat": "Two units",
+   "row": "Two mercs, any mix that makes a good story",
+   "thing": "Gregarious",
+   "star": 1,
+   "side": "good",
+   "needs": "{A} is a gregarious merc; {B} is a merc, still recovering from being our captive",
+   "when": [
+    {
+     "t": "kind",
+     "u": "A",
+     "is": "merc"
+    },
+    {
+     "t": "personality",
+     "u": "A",
+     "is": "gregarious"
+    },
+    {
+     "t": "kind",
+     "u": "B",
+     "is": "merc"
+    },
+    {
+     "t": "life",
+     "u": "B",
+     "is": "recovering"
+    }
+   ],
+   "general": "A sociable merc takes along a new merc who was our captive, and the new one settles in sooner.",
+   "effect": "{B} recovers sooner",
+   "does": [
+    {
+     "t": "recovery",
+     "who": "B",
+     "by": "sooner"
+    }
+   ],
+   "cards": [
+    {
+     "v": 1,
+     "who": "{A} a man, {B} a man",
+     "title": "Who Snores and Who Cheats",
+     "text": "{A} is friends with the whole company. He sat down with our new merc {B} and told him about every man in it: who snores, who cheats at cards, and who shares his beer. {B} feels more at home here now.",
+     "sprites": {
+      "A": "talk",
+      "B": "idle"
+     },
+     "new": 1
+    },
+    {
+     "v": 2,
+     "who": "{A} a woman, {B} a woman",
+     "title": "The Last Ones at the Tubs",
+     "text": "{A} hates to do anything alone, so she took our new merc {B} along to wash their clothes. They talked so much that they were still at the tubs when everybody else had gone. {B} feels more at home here now.",
+     "sprites": {
+      "A": "talk",
+      "B": "talk"
+     },
+     "new": 1
+    },
+    {
+     "v": 3,
+     "who": "{A} a man, {B} a woman",
+     "title": "One More for Cards",
+     "text": "{A} loves a full table, and tonight one chair was empty. He knocked on the door of our new merc {B} and would not go away without her. She stayed until midnight, and feels more at home here now.",
+     "sprites": {
+      "A": "talk",
+      "B": "leisure"
+     },
+     "new": 1
+    },
+    {
+     "v": 4,
+     "who": "{A} a woman, {B} a man",
+     "title": "A Short Night on the Wall",
+     "text": "{A} can talk with anybody, and she had the night watch with our new merc {B}. By sunrise she knew the names of all his sisters, and he knew the names of all her horses. {B} feels more at home here now.",
+     "sprites": {
+      "A": "talk",
+      "B": "talk"
+     },
+     "new": 1
+    }
+   ],
+   "slot": "random"
+  },
+  {
+   "id": "e7871",
+   "src": "captives/e7871",
+   "kind": "drawn",
+   "cat": "Two units",
+   "row": "Two mercs, any mix that makes a good story",
+   "thing": "Proud",
+   "star": 1,
+   "side": "bad",
+   "needs": "{A} is a proud merc; {B} is a merc, still recovering from being our captive",
+   "when": [
+    {
+     "t": "kind",
+     "u": "A",
+     "is": "merc"
+    },
+    {
+     "t": "personality",
+     "u": "A",
+     "is": "proud"
+    },
+    {
+     "t": "kind",
+     "u": "B",
+     "is": "merc"
+    },
+    {
+     "t": "life",
+     "u": "B",
+     "is": "recovering"
+    }
+   ],
+   "general": "A proud merc looks down on a new one who was our captive, and the new one needs longer to settle in.",
+   "effect": "{B} recovers later",
+   "does": [
+    {
+     "t": "recovery",
+     "who": "B",
+     "by": "later"
+    }
+   ],
+   "cards": [
+    {
+     "v": 1,
+     "who": "{A} a man, {B} a man",
+     "title": "He Took His Bowl Away",
+     "text": "Our new merc {B} sat down beside {A} at supper. {A} is too proud to eat with a man who was in our cells not long ago, and went to another table. {B} will need longer to settle in.",
+     "sprites": {
+      "A": "walk",
+      "B": "sad"
+     },
+     "new": 1
+    },
+    {
+     "v": 2,
+     "who": "{A} a woman, {B} a woman",
+     "title": "Not with Her",
+     "text": "Our new merc {B} asked {A} for a practice fight. {A} is proud, and said that she does not cross swords with a woman who was our prisoner not long ago. {B} practised alone, and will need longer to settle in.",
+     "sprites": {
+      "A": "talk",
+      "B": "sad"
+     },
+     "new": 1
+    },
+    {
+     "v": 3,
+     "who": "{A} a man, {B} a woman",
+     "title": "He Is Not a Nursemaid",
+     "text": "Our new merc {B} asked {A} what the bell in the yard was ringing for. He is proud, and answered that he is a warrior and not a nursemaid. She asks nobody anything now, and will need longer to settle in.",
+     "sprites": {
+      "A": "talk",
+      "B": "sad"
+     },
+     "new": 1
+    },
+    {
+     "v": 4,
+     "who": "{A} a woman, {B} a man",
+     "title": "Too Soon for First Names",
+     "text": "Our new merc {B} wished {A} a good morning, and called her by her first name. She is proud, and told him in front of everybody that he has not earned that yet. He will need longer to settle in.",
+     "sprites": {
+      "A": "angry",
+      "B": "surprised"
+     },
+     "new": 1
+    }
+   ],
+   "slot": "random"
+  },
+  {
+   "id": "e7872",
+   "src": "captives/e7872",
+   "kind": "drawn",
+   "cat": "Two units",
+   "row": "A merc and a thrall, by the merc's personality",
+   "thing": "Deceitful",
+   "star": 1,
+   "side": "bad",
+   "needs": "{A} is a deceitful merc; {B} is a thrall, still recovering from being our captive",
+   "when": [
+    {
+     "t": "kind",
+     "u": "A",
+     "is": "merc"
+    },
+    {
+     "t": "personality",
+     "u": "A",
+     "is": "deceitful"
+    },
+    {
+     "t": "kind",
+     "u": "B",
+     "is": "thrall"
+    },
+    {
+     "t": "life",
+     "u": "B",
+     "is": "recovering"
+    }
+   ],
+   "general": "A merc who lies for fun tells a new thrall something untrue about our fort, and the thrall needs longer to settle in.",
+   "effect": "{B} recovers later",
+   "does": [
+    {
+     "t": "recovery",
+     "who": "B",
+     "by": "later"
+    }
+   ],
+   "cards": [
+    {
+     "v": 1,
+     "who": "{A} a man, {B} a man",
+     "title": "Bow to the Horse",
+     "text": "{A} lies for the fun of it. He told our new thrall {B} that every thrall must bow to the captain's horse in the morning. {B} did it in front of the whole yard, and everybody laughed. {B} will need longer to settle in.",
+     "sprites": {
+      "A": "talk",
+      "B": "surprised"
+     },
+     "new": 1
+    },
+    {
+     "v": 2,
+     "who": "{A} a woman, {B} a woman",
+     "title": "The Captain Hears Everything",
+     "text": "{A} cannot stop telling lies. She told our new thrall {B} that the captain can hear every word through the walls. {B} has only whispered since then, and hardly talks to the other women. She will need longer to settle in.",
+     "sprites": {
+      "A": "talk",
+      "B": "idle"
+     },
+     "new": 1
+    },
+    {
+     "v": 3,
+     "who": "{A} a man, {B} a woman",
+     "title": "What Is in the Gruel",
+     "text": "{A}, a born liar, told our new thrall {B} that the cook puts mice in the gruel. She has eaten nothing but bread since then, and looks into every pot before she sits down. She will need longer to settle in.",
+     "sprites": {
+      "A": "talk",
+      "B": "surprised"
+     },
+     "new": 1
+    },
+    {
+     "v": 4,
+     "who": "{A} a woman, {B} a man",
+     "title": "He Slept with the Brooms",
+     "text": "{A}, a born liar, told our new thrall {B} that new thralls sleep in the broom cupboard. He slept there between the buckets for two nights, until a guard found him. He will need longer to settle in.",
+     "sprites": {
+      "A": "talk",
+      "B": "rest"
+     },
+     "new": 1
+    }
+   ],
+   "slot": "random"
   }
- ]
+ ],
+ "recover_cards": {
+  "e0978": {
+   "general": "A merc who is new here does something that the whole company talks about, and everybody is in a good mood.",
+   "cards": {
+    "3": {
+     "title": "He Took Her for the Cook",
+     "text": "{A} is so new that he took our captain for the cook, and told her that the soup needed salt. She laughed until she had to sit down. The mercs have told the story all week, and now everybody knows his name.",
+     "sprites": {
+      "A": "surprised"
+     }
+    },
+    "4": {
+     "title": "She Knew All Our Names",
+     "text": "{A} is new here, and the mercs bet that she did not know their names yet. She walked from table to table at supper and got every one right. The men cheered, and the whole hall was in a good mood until late.",
+     "sprites": {
+      "A": "celebrate"
+     }
+    }
+   }
+  }
+ }
 }

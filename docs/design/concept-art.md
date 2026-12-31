@@ -894,7 +894,7 @@ Accepted (point 3424; E-0721). **The painting is the look, the clickable mock is
 - **The teacher is chosen for the player:** who gets the pupil furthest, then quickest, then has no job, then is the least skilled. The list shows everybody who could, with level, workplace, weeks, and "up to 8" when they cannot reach the goal; minus and plus change the goal.
 - **What it costs:** the weeks and whose work stops.
 - **A running lesson** pressed shows on the card, to change or stop. With both places taken Start becomes two buttons, "Instead of Lyssi", "Instead of Anselm".
-- **Captives** have Make a thrall and Win over after their skills.
+- **Captives** have Make a thrall and Win over at the right edge, as icons (pt 4119).
 - *In the mock only:* recruits' Morale and new thralls' Terror are raised; Terror's level table is partly filled in by eye.
 
 **What becomes of a lesson is told in the week's report** (pt 3443): "The end-of-week screen (2)". The buildings' own pages (`screens/building-12`, `-16`) follow the same rule (pt 3716).
@@ -903,13 +903,13 @@ Accepted (point 3424; E-0721). **The painting is the look, the clickable mock is
 
 ![Teaching a captive to become a merc](../img/concept-art/converting-guide/01-teaching-to-merc.jpg)
 
-Accepted (point 4114; E-0773; the rule: [Captives.md](v6-modules/Captives.md) part 10). **The [clickable mock](https://claude.ai/artifact/W1uLT4eiT1AqgywdUHuiQ1) is both the look and how it works;** eleven pictures of it: `converting-guide/`; code in [E-0773](../../experiments/E-0773-how-converting-a-captive-looks-for-v6-the-weeks-to-recover-t/README.md) `mock/` (`conv.js` the rule and the block, `conv.css`). It adds one block to four accepted screens. The designer's wish (4095): "you should be able to see how long a conversion gonna take, the penalties, what traits affect those".
+Accepted (point 4114, the rows point 4119; E-0773; the rule: [Captives.md](v6-modules/Captives.md) part 10). **The [clickable mock](https://claude.ai/artifact/W1uLT4eiT1AqgywdUHuiQ1) is both the look and how it works;** eleven pictures of it: `converting-guide/`; code in [E-0773](../../experiments/E-0773-how-converting-a-captive-looks-for-v6-the-weeks-to-recover-t/README.md) `mock/` (`conv.js` the rule and the block, `conv.css`). It adds one block to four accepted screens. The designer's wish (4095): "you should be able to see how long a conversion gonna take, the penalties, what traits affect those".
 
-**The rows of the lists, changed by the designer (pt 4117):** traits, attributes and skills on every row, also on the teaching screen (01, 11 with mercs); the traits right after the name; a captive's Make a thrall and Win over end at the right edge of the row; no word "Captive" under the name, the shackle on the face says it. *Claude's:* on the teaching screen a skill's picture stands over "8 ▸ 11" so that seven fit.
+**The rows of the lists, changed by the designer (pt 4117):** traits, attributes and skills on every row, also on the teaching screen (01, 11 with mercs); the traits right after the name; no word "Captive" under the name, the shackle on the face says it. **A captive's Make a thrall and Win over are two icons at the right edge of the row, no text and no weeks; both stand on the right card only (pt 4119).** The three lists share their first columns to the pixel: `mock/rows.css` (strip 28, face 85, name 176, traits 138, attributes 172, then skills, 6 between them, in a row of 1262); what a screen has of its own comes after. *Claude's:* a skill's picture stands over its number so that seven fit; the right card has attributes, traits, skills in that order.
 
 *Claude's, accepted with the mock:*
 - **One block everywhere, one piece of code:** an hourglass with the weeks to recover; a bar for work and one for Morale (merc) or Terror (thrall), what is lost hatched in red with its percent beside the bar; next to each the traits that change it, in words: "Zealous 25% longer", "Lazy 50% more", "Kind 25% less". Never "▲25%": it did not say what it changes.
-- **Teaching screen, before (01, 02):** merc or thrall at the top of the card, the block, the teachers, each with the weeks the captive would need with them; the quickest is taken first. Under it: 1 week, whose work stops, "Takes a bed" or "Takes a cell". The two buttons in the captive's row show the weeks too.
+- **Teaching screen, before (01, 02):** merc or thrall at the top of the card, the block, the teachers, each with the weeks the captive would need with them; the quickest is taken first. Under it: 1 week, whose work stops, "Takes a bed" or "Takes a cell".
 - **Cannot start:** no free bed or cell: the button says so (04). Another conversion runs in that building: "Instead of Runa" (03).
 - **The captive's page, before (05):** both ways under each other, each with its best teacher; a press opens the teaching screen.
 - **Their own page, after (06, 07):** the same block under XP and Morale or Terror, with the weeks left and what is still lost this week; "Taken prisoner" (merc) or "Recently converted" (thrall) stands in the list of what makes the Morale or Terror. Gone when they are well again.

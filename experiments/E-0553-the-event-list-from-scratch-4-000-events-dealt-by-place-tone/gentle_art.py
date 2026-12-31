@@ -26,7 +26,7 @@ def plan(n, *ids):
     for turn in range(4):
         need = [e for e in R if fault(e)]
         if not need: break
-        t, _ = A.ask(A.SYS, A.RULES.replace('The stories:\n', NOTE + '\nThe stories:\n') + '\n'.join(f"{e['id']} | {e['why']} | who is in it: {e['who']} | {buildings.show(e['title'])}: {buildings.show(e['text'])} | the moment: {M.get(e['id'])}" + (f" | YOUR LAST TRY WAS WRONG: {fault(e)}" if e['id'] in got else '') for e in need), 'medium', 1500, writes=False)
+        t, _ = A.ask(A.SYS, A.RULES.replace('The stories:\n', NOTE + '\nThe stories:\n') + '\n'.join(f"{e['id']} | {e['why']} | who is in it: {e['who']} | {buildings.show(e['title'])}: {buildings.show(e['text'])} " + (f" | the moment: {M[e['id']]}" if M.get(e['id']) else '') + (f" | YOUR LAST TRY WAS WRONG: {fault(e)}" if e['id'] in got else '') for e in need), 'medium', 1500, writes=False)
         got.update({r['id']: r for r in A.lines(t) if r.get('id') in {e['id'] for e in need}}); print('turn', turn, len(got), 'planned; faulty', [(e['id'], fault(e)) for e in R if fault(e)], flush=True); dump(f, LINE(got[e['id']] for e in R if e['id'] in got))
     S = {e['id']: e for e in R}; q, _ = A.ask(X.S, X.ONE + '\n'.join(X.say(got[i], S[i]) for i in got), 'medium', writes=False); Z = [x for x in A.lines(q) if x.get('id') in S]; dump(O(n) + 'read.json', Z)
     for x in Z: print(x['id'], x.get('serious'), x['fault'], '->', x.get('set'))

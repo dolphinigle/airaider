@@ -207,7 +207,7 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 | 17 | **Skill XP straight to a unit** | XP ÷ 9.4 | — | the training row: 9.4 skill XP buy one point of a Trainer's week |
 | 18 | **Merc XP straight to a unit** | XP ÷ 19.8 | — | the Pit row: 19.8 merc XP a point |
 | 19 | **Lesson progress +1 week** *(v6: conversions take one week; see row 45)* | one Trainer-week = M | 2.05 / 6.54 / 13.7 / 29.3 | |
-| 45 | **A former captive recovers sooner or later** (a merc or a thrall) | no worth worked out: a fixed number of weeks (D-1103 point 4108) | 1★ 4 weeks, 2★ 8 weeks | 1★ and 2★ only; eight events, for a merc and for a thrall one good and one bad at each |
+| 45 | **A former captive recovers sooner or later** (a merc or a thrall) | no worth worked out: a fixed number of weeks (D-1103 point 4108) | 1★ 4 weeks, 2★ 8 weeks | 1★ and 2★ only; twelve events: for a merc and for a thrall one good and one bad at each star, and at 1★ one more of each with another merc's trait (point 4118) |
 | 20 | **An Unknown** (recruit, captive, relic) at star s | its loot value (R67, R86: the hardest open difficulty's odds) | the events block has it | today's free-ticket rows |
 | 22 | **A lootbox** at star s | its rung worth ÷ 10 (1★ 9 g … 5★ 2942 g) | — | the box rungs |
 | 23 | **A recruit joins** (Refugees) | the recruit ticket's value at easy's odds × count | the events block prices Refugees | |
