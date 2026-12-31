@@ -53,11 +53,12 @@ def tags():
         if g: T[i] = {'g': g, 'why': w}
     return T
 def put_in():  # called by finalize.py just before weights.py: the tags, and the stories the designer took out (table/cruel/out.json, D-1103) go to removed.jsonl
-    T = json.load(open('table/cruel/tags.json')); X = json.load(open('table/cruel/out.json')); OUT = set(X['out']) - set(X['keep']); n = collections.Counter(); gone = []
+    T = json.load(open('table/cruel/tags.json')); X = json.load(open('table/cruel/out.json')); OUT = set(X['out']) - set(X['keep']); EV = set(X.get('events', [])); n = collections.Counter(); gone = []
     for f in ('four', 'one'):
         p = f'table/final/{f}.jsonl'; L = [json.loads(l) for l in open(p)]; N = []
         for e in L:
             e.pop('cruel', None); sid = [f"{e['id']}-{c.get('v') or j}" for j, c in enumerate(e['cards'], 1)]
+            if e['id'] in EV: OUT |= set(sid)  # the whole event goes, the good stories too (point 4063)
             if OUT & set(sid):
                 for i, c in zip(sid, e['cards']): c.setdefault('v', int(i.rsplit('-', 1)[1]))  # the number is the picture's name, so it stays when a story before it goes
                 a = [c for i, c in zip(sid, e['cards']) if i in OUT]; gone.append({**e, 'cards': a}); e['cards'] = [c for i, c in zip(sid, e['cards']) if i not in OUT]; sid = [i for i in sid if i not in OUT]; n['stories out'] += len(a)
