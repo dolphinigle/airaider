@@ -265,7 +265,7 @@ Of the 4,608 enemies, **2,710 are people** (bandits, knights, elves, orcs ...), 
 
 - **Nothing else has a voice** (point 4101): no big blow, no hurt; a hit is heard by the weapon and what they are made of ([sound.md](sound.md), "struck", done).
 - **The fall is a sound effect, shared by kind, never a sentence** (point 4101): a skeleton simply falls apart. Creatures: one for each of the 21 kinds of cry. *Claude's:* people share about four men's and four women's wordless cries, recorded here, since a human noise is never a sound effect (point 3928).
-- **The table of all 58, voices and words: E-0770 `enemies.txt`,** checked by `etable.py`; https://claude.ai/artifact/5ZnTVMPTjL6NGJZB5KEHM8, with four of them to hear; waits for the designer (point 4107). To record: `record.py`, then `ogg.py enemies`.
+- **REJECTED (point 4116): words and threats. Enemies make monster cries only ("Raaaah"), no words;** whether by Gemini or from recorded sound effects waits for the designer's ear: https://claude.ai/artifact/5ZnTVMPTjL6NGJZB5KEHM8. What this section says below of enemies' voices, words and counts is void until then; make nothing in bulk.
 - **Voices** *(Claude's proposal)*: one man's and one woman's for each of the 24 enemy types with at least 20 people, and for ghost, zombie, demon, imp and brute: 58. One is enough, since only one enemy speaks a fight. The 72 people of the other types borrow from the type nearest to them.
 - **Animals and things** open with their kind's library cry, the boss too: Gemini is made for speech.
 - **The words fit any quest:** "You die here.", never what the quest is about. The type is in the voice and the manner: soldiers call orders, fae laugh, the ensorcelled are blank.
