@@ -9,7 +9,7 @@
 - **Next: 2.0, plan again with the new features** ([v6-work.md](design/v6-work.md) section 1a; point 4133); the popups are accepted (point 4140), so it can begin. No code in it. **Then 2.1** (section 2). Nothing is built yet; `v6/` holds only pictures, sounds and music.
 - **PAUSED by the designer (31 December 2026, point 4086): how a captive becomes a merc or a thrall is settled now (point 4099). The popups are done (point 4140). Build nothing until the plan is gone through again (2.0, point 4133) and they say go again;** then all begins at 2.1. If "go" comes while 2.0 is open, do 2.0 first and say so. The code of the first try was thrown away.
 - **Who (point 4146, the last word; not 4141 to 4145): folder 1 is the main implementor.** It does 2.0, then leads the building. **Folders 3 and 5 help it once 2.0 is done and the designer has said go,** with the tasks folder 1 gives them.
-- In work: **2.0, by folder 1** (31 December; the designer to it: "ok pls redo the re-planning", 4146; what folder 3 had found serves as a cross-check).
+- In work: **2.0, by folder 1** (31 December, 20:05; the designer: "ok pls redo the re-planning", "plan is the msot cruccial thing").
 - Shown to the designer and accepted: nothing yet.
 
 ## 1. Begin
