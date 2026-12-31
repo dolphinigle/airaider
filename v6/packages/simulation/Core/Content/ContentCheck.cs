@@ -13,7 +13,7 @@ public static class ContentCheck
         Balance balance = new(files, faults);
         foreach (ContentKind kind in all.AllContent) kind.Load(files, balance, form, faults);
         // A row that couldn't be read never took its numbers: they are not to blame.
-        if (faults.Count == 0) faults.AddRange(balance.NotWanted());
+        if (faults.Count == 0) faults.AddRange(balance.NotWanted(all.AllContent));
         return faults;
     }
 
@@ -23,6 +23,8 @@ public static class ContentCheck
         Rules rules;
         try { rules = new(files, modules); }
         catch (FaultyContent faulty) { return faulty.Faults; }
+        Seq<Fault> spare = new Balance(files, []).OfNoKind(rules.All.AllContent).ToSeq();
+        if (spare.Count > 0) return spare;
         Reading reading = rules.Read(rules.Start(0));
         // A module's own checks follow keys to other rows, so first every key must lead somewhere.
         Seq<Fault> dead = InEveryRow(rules, value => DeadKeys(rules.All, value));

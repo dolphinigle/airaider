@@ -92,7 +92,7 @@ None.
 | 23 | `LeaversGo`: whoever was dismissed, let go or retires leaves | Units | no | **yes** | They keep bed, job and relic until End week (2197). *Claude's:* so they work this last week, eat and draw their wage, and only then go. Nobody gains by dismissing early or late |
 | 24 | `ComeBack`: the retired merc who was called back is one of us again, in the bed held for them; who retired and who came back is noted for the paper | Retirement | no | no | After 23, so that both stand in one place for 38. After needs and wages: they live here from the next week on (4157) |
 | 25 | `WaitingLeave`: recruits and captives nobody took in for three weeks go | Finds | no | **yes** | v5 `metWeekEnd`, `P.roster.metWeeks` |
-| 26 | `Spoil`: goods spoil, then gold shrinks; `CloseBook` in the same step | Stock | no | **yes** | On what the week left over; so everything the week needs is taken before |
+| 26 | `GoodsSpoil`: goods and gold, then the book is closed | Stock | no | **yes** | On what the week left over; so everything the week needs is taken before |
 | 27 | `FavourDecays` | Factions | no | **yes** | With the other spoiling. After 10, which pays favour |
 | 28 | `LanesFill`: each faction's gifts fill up and arrive | Factions | **yes** (what is in a gift) | no | After 27, as the favour left decides how fast. After 26: what arrives today doesn't spoil today |
 | 29 | `RelationsMove`: wars and pacts end, come due, begin to brew | Factions | **yes** | no | Before next week's quests and requests, which follow from them |
@@ -106,7 +106,7 @@ None.
 | # | Step | Module | Dice | Home | Why here |
 |---|---|---|---|---|---|
 | 34 | `RunningOver`: effects of events whose last week this was end. What lies on the quests ends in 40 | Events | no | no | After everything that reads them |
-| 35 | `Turn`: number, season | Calendar | no | no | What follows belongs to the new week |
+| 35 | `WeekTurns`: number, season | Calendar | no | no | What follows belongs to the new week |
 | 36 | `EndDuties`: `Duty` rows that are over end | Work | no | no | By the new week's number, so after 35. Before 37: who is back can be chosen again |
 | 37 | `ThreatsComing`: whether raiders, debt collectors or a runaway come | Events | **yes** | no | They are what must happen, and 38 looks at them first |
 | 38 | `EventsCome`: MUST; then who retired or came back; else the first in the queue, else a random one; **what it brings, now** | Events | **yes** | no | Before the board: an event can put a quest there, lay something on the quests for 1 to 4 weeks, or give the whole board to one faction (3433, 3435, 3989). After 14, so a birth due this week can be shown this week |
@@ -132,14 +132,14 @@ None. The order is code: it is the one thing in the game that is a sequence of c
 
 **The order of money.** Test: 500 gold; one 1★ wound healed (fee 20, `P.roster.injuryFee`); a captive sold for 90; wages 40; the Warehouse is not built, so gold shrinks by 2.3%, rounded down (`P.base.decay.gold`).
 
-> 500 − 20 = 480 (`Run`); + 90 = 570 (`SalesDone`); − 40 = 530 (`PayWages`); 530 × 0.023 = 12.19, so − 12 = **518** (`Spoil`).
+> 500 − 20 = 480 (`Run`); + 90 = 570 (`SalesDone`); − 40 = 530 (`PayWages`); 530 × 0.023 = 12.19, so − 12 = **518** (`GoodsSpoil`).
 > In another order it is another number: shrinking before the wages would give 570 − 13 − 40 = 517.
 
 **This week's bread feeds this week.** Test: 0 bread, the Kitchen makes 5, the needs want 4. After the week: nobody was short, 1 bread is left. (`Run` before `Use`.)
 
 **The toggle goes first.** Test: 6 wood; a toggle takes 4, the needs want 5. The toggle runs, the needs get 2. (2866)
 
-**Forecast and week agree.** Test: a fort with no quest, no combinator, no relation at work: the forecast's stock and gold after `Spoil` are the real ones at the same place, for a hundred random forts. *This is the most important test of the module.*
+**Forecast and week agree.** Test: a fort with no quest, no combinator, no relation at work: the forecast's stock and gold after `GoodsSpoil` are the real ones at the same place, for a hundred random forts. *This is the most important test of the module.*
 
 **The forecast gives no future away.** Test: run it, change only the seed: it is the same. (No dice.)
 

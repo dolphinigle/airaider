@@ -20,7 +20,7 @@ internal abstract class ContentKind(string path)
     public abstract void Load(ContentFiles files, Balance balance, JsonSerializerOptions form, List<Fault> faults);
 }
 
-internal sealed class ContentKind<TDef>(string path) : ContentKind(path) where TDef : class, IRow<TDef>
+internal sealed class ContentKind<TDef>(string path, bool isSingle = false) : ContentKind(path) where TDef : class, IRow<TDef>
 {
     private const string KeyField = "key", WorthField = "worth";
     private static readonly PropertyInfo[] FromBalance = [.. typeof(TDef).GetProperties().Where(field => field.IsDefined(typeof(FromBalanceAttribute)))];
@@ -32,7 +32,9 @@ internal sealed class ContentKind<TDef>(string path) : ContentKind(path) where T
     public override Type Def => typeof(TDef);
     public override IEnumerable<(string Key, object Row, Place Place)> All => _places.Select(one => (one.Key.Name, (object)_byKey[one.Key], one.Value));
     public override bool Has(string key) => _named.Contains(key);
-    public TDef Row(Key<TDef> key) => _byKey.GetValueOrDefault(key) ?? throw new InvalidOperationException($"There is no {Path}/{key}.");
+    public TDef Only => isSingle ? Rows[0] : throw new InvalidOperationException($"{Path} has many rows: it was added by Content, not by Numbers.");
+    public TDef? Find(Key<TDef> key) => _byKey.GetValueOrDefault(key);
+    public TDef Row(Key<TDef> key) => Find(key) ?? throw new InvalidOperationException($"There is no {Path}/{key}.");
 
     public override void Load(ContentFiles files, Balance balance, JsonSerializerOptions form, List<Fault> faults)
     {
@@ -45,6 +47,8 @@ internal sealed class ContentKind<TDef>(string path) : ContentKind(path) where T
         }
         if (!files.Base.ContainsKey($"{Path}.json") && !files.Base.ContainsKey($"{Path}.jsonl")) faults.Add(new($"{Path}.json", 0, "", "This file is missing."));
         Rows = _places.Keys.Select(key => _byKey[key]).ToSeq();
+        if (isSingle && _named.Count > 1) faults.Add(new($"{Path}.json", 0, "", "The numbers of a system are one row."));
+        if (isSingle && _named.Count == 0) faults.Add(new($"{Path}.json", 0, "", "The one row of numbers is missing."));
     }
 
     private void Add(RawRow raw, HashSet<Key<TDef>> here, bool isScenario, Balance balance, JsonSerializerOptions form, List<Fault> faults)

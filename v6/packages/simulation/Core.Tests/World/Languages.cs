@@ -30,7 +30,7 @@ internal sealed class LanguageModule : Module
         [new AllRooms(), .. reading.Get(WorkModule.View, room).Workers.Count == 0 ? [] : reading.Of(WorkModule.Jobs).Values.Where(job => job.Room == room).Select(job => new ThatUnit(job.Unit))]);
     public static readonly Stat<UnitIn, Share> UnitWork = new("UnitWork", (_, subject) => [new ThatUnit(subject.Unit)]) { Of = Aspect<UnitIn>.By(subject => subject.Building) };
     /// <summary>Raises what is given, and is raised itself by the same givers.</summary>
-    public static readonly Stat<TheGame, Share> Strength = new("Strength", (_, _) => [new AllRooms()]);
+    public static readonly Stat<TheGame, Share> Strength = Stat.OfGame<Share>("Strength");
 
     /// <summary>Given to every cook: rows of content.</summary>
     public Seq<BonusRow> CooksHave { get; init; } = [];
@@ -55,7 +55,7 @@ internal sealed class LanguageModule : Module
             change.Tell(new Paid(why.Key, give.Pieces));
         });
         to.Effect<SendAway>((change, away, cast, _) => UnitsModule.Leave(change, cast.Who(away.Who)));
-        to.Gives((reading, stat) => reading.Of(GiftPen.Part).Bonus is { } gift && stat == Output ? [gift with { Share = gift.Share * reading.Raise(Strength, default, Share.All).Total }] : []);
+        to.Gives((reading, stat) => reading.Of(GiftPen.Part).Bonus is { } gift && stat == Output ? [gift with { Share = gift.Share * reading.Raise(Strength, Share.All).Total }] : []);
         to.Gives((reading, stat) => reading.Of(UnitsModule.Units).Keys.SelectMany(unit =>
             reading.Give(stat, CooksHave, Line.Of("cook"), new ThatUnit(unit), Cast.Nobody.With(A, unit), Share.All)));
         to.Command<Happen>((_, _) => null, (change, happen) => change.Do(happen.Effects, Cast.Nobody.With(A, happen.A), Line.Of("event")));

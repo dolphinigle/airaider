@@ -30,6 +30,13 @@ public sealed class ContentTests
         public System.Collections.Immutable.ImmutableSortedDictionary<Key<Good>, Key<Good>> Swaps { get; init; } = System.Collections.Immutable.ImmutableSortedDictionary<Key<Good>, Key<Good>>.Empty;
     }
 
+    private sealed record ShopNumbers(Key<ShopNumbers> Key, int OpensAt) : IRow<ShopNumbers>;
+
+    private sealed class NumbersModule : Module
+    {
+        public override void Add(Registry to) => to.Numbers<ShopNumbers>("shop/numbers");
+    }
+
     private sealed class ShopModule : Module
     {
         public override void Add(Registry to)
@@ -95,6 +102,25 @@ public sealed class ContentTests
         Fault fault = Assert.Single(ContentCheck.Of(Files((file, right, wrong)), new ShopModule()));
         Assert.Equal((says.StartsWith(ContentFiles.Balance, StringComparison.Ordinal) ? "shop/goods.json" : foundIn ?? file, line, row), (fault.File, fault.Line, fault.Row));
         Assert.Contains(says, fault.What);
+    }
+
+    [Theory]
+    [InlineData("""[{"key": "shop", "opensAt": 9}]""", "")]
+    [InlineData("[]", "The one row of numbers is missing.")]
+    [InlineData("""[{"key": "shop", "opensAt": 9}, {"key": "stall", "opensAt": 5}]""", "The numbers of a system are one row.")]
+    public void ASystemHasOneRowOfNumbers(string rows, string says)
+    {
+        ContentFiles files = ContentFiles.None with { Base = Layer(("shop/numbers.json", rows)) };
+        Assert.Equal(says, string.Concat(ContentCheck.Of(files, new NumbersModule()).Select(fault => fault.What)));
+        if (says.Length == 0) Assert.Equal(9, new Rules(files, new NumbersModule()) is var rules ? rules.Read(rules.Start(1)).The<ShopNumbers>().OpensAt : 0);
+    }
+
+    [Fact]
+    public void NumbersOfASystemThatIsNotThereAreAFaultOnlyInTheWholeGame()
+    {
+        ContentFiles files = ContentFiles.None with { Base = Layer(("shop/numbers.json", """[{"key": "shop", "opensAt": 9}]"""), (ContentFiles.Balance, """{"bank/loans/small": {"price": 1}}""")) };
+        Assert.Equal("There is no such kind of content.", Assert.Single(ContentCheck.Of(files, new NumbersModule())).What);
+        Assert.NotNull(new Rules(files, new NumbersModule()));
     }
 
     [Fact]

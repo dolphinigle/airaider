@@ -2,6 +2,7 @@ using System.Text;
 using Misfits.Content;
 using Misfits.Core;
 using Misfits.Units;
+using Misfits.Testing;
 using Xunit;
 
 namespace Misfits.Modules.Tests;
@@ -12,7 +13,7 @@ public sealed class PeopleWordsTests : IDisposable
     private static readonly string[] Files =
         ["en/units/lines/bard", "en/units/lines/thrall-shy", "en/units/captive-words/shy", "en/units/stories/cook", "en/units/pair-names/bard", "about/units/looks/catkin-man"];
 
-    private static readonly Rules Few = new(WithFew(ContentFolder.Read(RealContent.Folder)), GameModules.All());
+    private static readonly Rules Few = new(WithFew(ContentFolder.Read(TestGame.Folder)), GameModules.All());
     private readonly string _folder = Directory.CreateTempSubdirectory("misfits-people-").FullName;
     private readonly Reading _reading = Few.Read(Few.Start(0));
 
@@ -21,7 +22,7 @@ public sealed class PeopleWordsTests : IDisposable
         foreach (string file in Files)
         {
             Directory.CreateDirectory(Path.GetDirectoryName(PathOf(file))!);
-            File.Copy(Path.Combine(RealContent.Folder, "big", file + ".json"), PathOf(file));
+            File.Copy(Path.Combine(TestGame.Folder, "big", file + ".json"), PathOf(file));
         }
     }
 

@@ -18,10 +18,11 @@ public sealed class NumbersTests
     public void ANumberTooLargeIsAnErrorAndNotAnotherNumber() => Assert.Throws<OverflowException>(() => Rounding.Divide(Int128.MaxValue, 1));
 
     [Theory]
-    [InlineData(199, 100)]
-    [InlineData(200, 200)]
-    [InlineData(-1, -100)]
-    public void WhatSpoilsIsRoundedDownToAWhole(long hundredths, long gives) => Assert.Equal(new(gives), Rounding.DownToWhole(new(hundredths)));
+    [InlineData(199, 1, 100)]
+    [InlineData(200, 1, 200)]
+    [InlineData(-1, 1, -100)]
+    [InlineData(599, 3, 100)] // 1.9967: rounded twice it would be 2
+    public void WhatSpoilsIsRoundedDownToAWhole(long hundredths, long by, long gives) => Assert.Equal(new(gives), Rounding.DownToWhole(hundredths, by));
 
     [Theory]
     [InlineData(101, 110)]

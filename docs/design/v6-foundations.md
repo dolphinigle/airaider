@@ -136,6 +136,7 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 
 - **A number that others may raise is a `Stat`.** Its owner says which "whoms" mean a subject (a room: all rooms, and each unit working in it), and asks `Raise(stat, subject, basis)` and gets the number and its reasons. The "why" list on the screen is that list; nobody writes it twice.
 - **All plusses first, then all shares together, then what says `times`; rounded once.** Below 0 no share counts, for any number: "10% more" must never make a bad Morale worse. Where a rule says otherwise, it is another stat (the difficulty's share of what needs take). The owner may divide by its stat (spoiling by `Keeping`).
+- **A number there is only one of** (`Stat.OfGame`: how fast goods spoil) touches the whole game: whoever gives a bonus on it need not say whom.
 - **A row names what the number is told apart by in one field, `of`:** the skill of a level, the building of a unit's work. A stat says which kind that is, so the check finds a dead one.
 - **A bonus may have a size that is worked out** (a relic's, by its star and the Relic Room), and a condition.
 - **What hangs on a squad that is only being tried is no bonus:** friend, rival, squad leader and the odd quest's answer. Quests works them out and hands them to Fight as data.
@@ -197,6 +198,8 @@ One step of inheritance is allowed, where a frame calls us back: `Module`, `Scre
 | The same few lines a third time become one function, in the lowest module that needs it. Not at the second time | the reader after each step |
 
 **A module's folder always looks the same:** `Module.cs` (what it adds), `Content.cs` or a folder `Content` (the rows it reads), `ContentRules.cs` (what must be true of them), `State.cs`, `Commands.cs`, `Facts.cs`, `Values.cs` (derived), one file for each rule of its own, and its tests beside it. Who knows one module finds their way in all.
+
+**A module's calls are said of what they work on** *(Claude's)*: `change.Pay(cost, why)` for what does something, `reading.Free(wood)` for what only asks. They are extension methods in the module's own files, so nobody has to know in which class a call lies, and `using Misfits.Stock` says that a module uses Stock. **Its single numbers** (how fast goods spoil) are one row of content, added with `Numbers<T>` and read with `reading.The<StockNumbers>()`. **Its tests** run on `Testing`'s `TestGame`: the modules it names, with the game's own content; `game.Do(change => …)` tries a call as a command above would make it.
 
 ## 9. How a new thing is added
 

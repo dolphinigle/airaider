@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- For tests only. It reads files, which no part of the game's rules may. -->
+  <PropertyGroup>
+    <IsSimulation>false</IsSimulation>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/Core.csproj" />
+    <ProjectReference Include="../../content/Content/Content.csproj" />
+  </ItemGroup>
+</Project>

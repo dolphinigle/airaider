@@ -1,5 +1,4 @@
 using Misfits.Core;
-using Misfits.Stock;
 
 namespace Misfits.Fort;
 
@@ -17,7 +16,6 @@ internal static class ContentRules
         if (!Reached(reading).Contains(building.Key)) yield return "nobody can ever build it: what it needs waits for it, or for what nobody can build.";
         if (building.Jobs.Select(job => job.Name).Distinct().Count() < building.Jobs.Count) yield return "two of its jobs have the same name.";
         foreach (FromTier from in building.FromTiers.Where(from => from.Tier < 2 || from.Tier > building.HighestTier)) yield return $"it never reaches tier {from.Tier}, or begins with it.";
-        foreach (string fault in building.Raise.Prepend(building.Build).SelectMany(cost => Costs.FaultsOf(reading, cost))) yield return fault;
     }
 
     private static IEnumerable<string> OfUpgrade(Reading reading, UpgradeKind upgrade)
@@ -30,7 +28,6 @@ internal static class ContentRules
         if (upgrade.LaterTiers.Append(upgrade.Tier).Any(tier => tier < 1 || tier > building.HighestTier)) yield return $"{building.Key} never reaches one of its tiers.";
         if (upgrade.After is { } after && reading.Def(after).Building != building.Key) yield return $"{after} is of another building.";
         if (!upgrade.IsEndless && upgrade.Costs.Count != upgrade.Copies || upgrade.Costs.Count == 0) yield return $"it has {upgrade.Costs.Count} prices for {upgrade.Copies}.";
-        foreach (string fault in upgrade.Costs.SelectMany(cost => Costs.FaultsOf(reading, cost))) yield return fault;
     }
 
     /// <summary>Everything that can stand one day, when a company starts with what every company has.</summary>

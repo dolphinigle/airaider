@@ -1,0 +1,57 @@
+using Misfits.Content;
+using Misfits.Core;
+
+namespace Misfits.Testing;
+
+/// <summary>
+/// A running game for the tests of a module: with the modules it names and the game's own content. Its calls are tried with Do, as a command
+/// or a step above it would make them.
+/// </summary>
+public sealed class TestGame
+{
+    /// <summary>v6/content, wherever the tests run from.</summary>
+    public static string Folder { get; } = FindFolder();
+
+    private static readonly Lazy<ContentFiles> OwnContent = new(() => ContentFolder.Read(Folder));
+    private readonly Rules _rules;
+
+    public TestGame(params IEnumerable<Module> modules) : this(Content, modules) { }
+
+    public TestGame(ContentFiles content, params IEnumerable<Module> modules)
+    {
+        _rules = new(content, [.. modules, new TryingModule()]);
+        Now = _rules.Read(_rules.Start(seed: 7));
+    }
+
+    /// <summary>The rows and numbers in it.</summary>
+    public static ContentFiles Content => OwnContent.Value;
+
+    public Reading Now { get; private set; }
+
+    /// <summary>Does it as one step, and gives what happened on the way.</summary>
+    public Seq<Fact> Do(Action<Change> run) => Must(new Try(run));
+
+    public Seq<Fact> Do(Step step) => Do(step.Run);
+
+    public Seq<Fact> Must(Command command) => _rules.Apply(Now, command) is { Refused: null } done ? done.Facts : throw new InvalidOperationException($"{command.GetType().Name} is refused: {Now.Refuse(command)!.Why.Key}");
+
+    /// <summary>The key of the reason why it can't be done, or nothing.</summary>
+    public string? Refused(Command command) => Now.Refuse(command)?.Why.Key;
+
+    /// <summary>Saves the game and goes on with what is loaded again.</summary>
+    public void SaveAndLoad() => Now = _rules.Read(_rules.Load(_rules.Save(_rules.Apply(Now, new Try(_ => { })).State)));
+
+    private static string FindFolder()
+    {
+        DirectoryInfo? here = new(AppContext.BaseDirectory);
+        while (here is not null && !File.Exists(Path.Combine(here.FullName, "Misfits.sln"))) here = here.Parent;
+        return Path.Combine(here?.FullName ?? throw new InvalidOperationException("Tests run inside v6."), "content");
+    }
+
+    private sealed record Try(Action<Change> Run) : Command;
+
+    private sealed class TryingModule : Module
+    {
+        public override void Add(Registry to) => to.Command<Try>((_, _) => null, (change, act) => act.Run(change), throwsDice: true);
+    }
+}

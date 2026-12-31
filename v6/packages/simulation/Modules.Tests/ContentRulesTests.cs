@@ -1,7 +1,7 @@
 using System.Text;
 using System.Text.Json;
-using Misfits.Content;
 using Misfits.Core;
+using Misfits.Testing;
 using Misfits.Units;
 using Xunit;
 
@@ -10,7 +10,7 @@ namespace Misfits.Modules.Tests;
 /// <summary>The game's own content with one mistake in it: each rule finds its own.</summary>
 public sealed class ContentRulesTests
 {
-    private static readonly ContentFiles Right = WithFewLooks(ContentFolder.Read(RealContent.Folder), "catkin-man/", "northerner-man/");
+    private static readonly ContentFiles Right = WithFewLooks(TestGame.Content, "catkin-man/", "northerner-man/");
 
     [Theory]
     [InlineData("units/traits", "brave", "\"opposite\": \"craven\"", "\"opposite\": \"kind\"", "its opposite kind has another one.")]
@@ -106,8 +106,8 @@ public sealed class ContentRulesTests
         fault => fault.Row == "magic" && fault.What.Contains("stand-in-sounds", StringComparison.Ordinal));
 
     [Theory]
-    [InlineData("\"wood\": 368", "\"wool-sock\": 368", "which is neither gold, prestige nor a good.")]
-    [InlineData("\"wood\": 368", "\"wood\": 0", "it costs 0.00 wood.")]
+    [InlineData("\"wood\": 368", "\"wool-sock\": 368", "wool-sock is neither gold, prestige nor a good.")]
+    [InlineData("\"wood\": 368", "\"wood\": 0", "0.00 wood is no price and no gift.")]
     public void APriceNobodyCanPayIsFound(string right, string wrong, string says) =>
         Assert.Contains(ContentCheck.Of(With(ContentFiles.Balance, "\"fort/buildings/farm\"", right, wrong), GameModules.All()), fault => fault.Row == "farm" && fault.What.Contains(says, StringComparison.Ordinal));
 

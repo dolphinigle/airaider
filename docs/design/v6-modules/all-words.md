@@ -414,7 +414,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 23 | `LeaversGo` | Units | no | yes |
 | 24 | `ComeBack` | Retirement | no | no |
 | 25 | `WaitingLeave` | Finds | no | yes |
-| 26 | `Spoil`, then `CloseBook` | Stock | no | yes |
+| 26 | `GoodsSpoil` | Stock | no | yes |
 | 27 | `FavourDecays` | Factions | no | yes |
 | 28 | `LanesFill` | Factions | yes | no |
 | 29 | `RelationsMove` | Factions | yes | no |
@@ -423,7 +423,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 32 | `RequestsLapse` | Trade | no | no |
 | 33 | `CloseWeek` | Records | yes | no |
 | 34 | `RunningOver` | Events | no | no |
-| 35 | `Turn` | Calendar | no | no |
+| 35 | `WeekTurns` | Calendar | no | no |
 | 36 | `EndDuties` | Work | no | no |
 | 37 | `ThreatsComing` | Events | yes | no |
 | 38 | `EventsCome` | Events | yes | no |
