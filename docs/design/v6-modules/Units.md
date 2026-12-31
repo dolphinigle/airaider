@@ -169,7 +169,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Skills (21) | attribute, least star, combat, common or specific | `v5/src/engine/data/content.ts` `SKILL_ATTR`, `SKILL_MIN_STAR` |
 | Races (9) | bonuses, weight, names, styles | `content.ts`, `P.roster.raceWeight`, `docs/design/human-races.md` |
 | Traits | kind, opposite, bonuses, weight | `docs/design/mercs.md` "Traits" |
-| Backgrounds (38) | the skills it suits, style hints. No numbers: a background does nothing in a fight or at work | `docs/design/backgrounds.md` (3381); v5's list is old |
+| Backgrounds (38) | the skills it suits, style hints. It gives +10% work in one building (below, "Where a trait helps"), nothing in a fight | `docs/design/backgrounds.md` (3381); v5's list is old |
 | Body types | gender, key, name on the screen (`musclegut`: Beefy, `bear`: Burly) | `docs/design/body-types.md` |
 | Archetypes (165) | who, gender, races, traits, clashes, disposition | `docs/design/archetypes-data.json` |
 | Dispositions (34) | who, only when picked | the same file |
@@ -204,6 +204,43 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Honest CHA+ DEX− / Deceitful | Chaste INT+ DEX− / Lustful |
 
 Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20%, +5%); Diligent (home output +10%, Morale −1) / Lazy (−10%, +1). Moods in Morale points: Depressive −2, Pessimist −1, Optimist +1, Sanguine +2; the avatar +2 (`P.morale.traitMorale`). Tall: damage +5%, waits +5%. Short: damage −5% (its dodge does nothing, 108). Sharp-eyed: critical +5% (`P.fight.traits`). Scarred: looks only.
+
+**Where a trait helps** (4090 to 4102): each background and each personality trait gives +10% to its owner's own work in one building with toggles; mercs and thralls alike; two that fit add up *(Claude's)*. A personality trait that raises an attribute stands where that attribute is used. Moods, marks, body, race, fighting style and orientation give none. *Open: whether the +10% is a share of the person's work or efficiency points.* The reasons in words: `experiments/E-0772-every-trait-a-small-bonus-in-one-building-with-toggles/traits.py`.
+
+| Building (first name) | Skill | Personality | Background |
+|---|---|---|---|
+| Reading Room | Lore | Quiet | Scholar |
+| Arena | Melee | Brave | Fighter |
+| Parlor | Roguery | Lustful | Assassin, Courtier |
+| Archery Range | Ranged |  | Outlaw |
+| Exhibit Room | Mining | Greedy | Traveler |
+| Garden | Nature | Patient | Shaman |
+| Beast Pens | Animal Handling | Kind | Beast Handler |
+| Guild Hall | Leadership | Gregarious | Noble |
+| Weapon Room | Smithing |  | Knight |
+| Dock | Crafting | Reckless | Sailor |
+| Farm | Nature | Humble | Farmer |
+| Pasture | Animal Handling | Lazy | Nomad |
+| Hunter’s Hut | Survival |  | Hunter |
+| Work Yard | Athletics | Zealous | Laborer |
+| Quarry | Mining | Diligent | Freed Thrall |
+| Woodshop | Crafting |  | Craftsman, Engineer |
+| Sewing Room | Tailoring | Deceitful | Tailor, Attendant |
+| Smithy | Smithing |  | Smith |
+| Alchemy Lab | Alchemy | Fickle | Scientist, Witch |
+| Herbalist | Doctor | Cynical | Healer |
+| Cookhouse | Cooking | Calm | Cook |
+| Brewhouse | Roguery | Temperate | Thief |
+| Shrine | Spirit |  | Priest |
+| Mage’s Study | Magic | Chaste | Wizard |
+| Scribe’s Room | Lore |  | Apprentice, Official |
+| Studio | Artistry | Proud | Entertainer, Artist |
+| Torture Room | Intimidation | Cruel | Jailer |
+| Whipping Yard | Melee | Wrathful | Mercenary |
+| Guard Post | Ranged | Craven | Soldier |
+| Obedience Classroom | Intimidation | Stubborn | Officer |
+| Training Hall | any |  | Monk |
+| Envoy’s Office | Negotiation | Honest | Merchant |
 
 ## 10. Rules and tests
 
