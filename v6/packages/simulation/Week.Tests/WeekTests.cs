@@ -30,10 +30,12 @@ public sealed class WeekTests
             company.PlayAWeek();
             Forecast foreseen = company.Game.Now.Forecast();
             Seq<Fact> told = company.Game.Must(new EndWeek());
-            Assert.Equal(foreseen.Told.Select(ButForMoods), told.TakeWhile(fact => fact is not WeekEnded).Where(fact => !IsAmongPeople(fact)).Select(ButForMoods));
+            Assert.Equal(Foreseeable(foreseen.Told), Foreseeable(told.TakeWhile(fact => fact is not WeekEnded)));
             Assert.Equal(foreseen.Stock, company.Game.Now.Everything().Select(what => new Outlook(what, company.Game.Now.Held(what), company.Game.Now.LastWeek(what))));
         }
     }
+
+    private static IEnumerable<Fact> Foreseeable(IEnumerable<Fact> told) => told.Where(fact => !IsAmongPeople(fact)).Select(ButForMoods);
 
     /// <summary>What people are to each other only shows when the week is over.</summary>
     private static bool IsAmongPeople(Fact fact) => fact.GetType().Assembly == typeof(RelationsModule).Assembly;

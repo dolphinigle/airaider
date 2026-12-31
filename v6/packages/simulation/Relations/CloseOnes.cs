@@ -1,0 +1,33 @@
+using Misfits.Core;
+using Misfits.Units;
+
+namespace Misfits.Relations;
+
+/// <summary>What somebody is to one who is close to them: a partner, a relative or a best friend.</summary>
+/// <param name="Tie">Only of a relative.</param>
+public sealed record Closeness(Bond? Bond, Key<Tie>? Tie);
+
+internal static class CloseOnes
+{
+    /// <summary>Somebody goes or comes back: what they are to each who is close is told, before anything of it changes.</summary>
+    public static void Tell(Change change, Id<Unit> unit)
+    {
+        foreach (Id<Unit> other in change.Now.Company())
+            if (other != unit && What(change.Now, unit, other) is { } close) change.Tell(new CloseTo(unit, other, close));
+    }
+
+    private static Closeness? What(Reading reading, Id<Unit> unit, Id<Unit> to)
+    {
+        Pair pair = reading.PairAt(unit, to);
+        Bond? couple = pair.Romance?.Stage switch
+        {
+            RomanceStage.Married => Bond.Married,
+            RomanceStage.Engaged => Bond.Engaged,
+            RomanceStage.Lovers => Bond.Lovers,
+            _ => null,
+        };
+        return couple is not null ? new(couple, Tie: null)
+            : reading.KinTie(unit, to) is { } tie ? new(Bond: null, tie)
+            : pair.Status == Status.BestFriends ? new(Bond.BestFriends, Tie: null) : null;
+    }
+}

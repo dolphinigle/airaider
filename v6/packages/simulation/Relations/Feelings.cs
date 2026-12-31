@@ -42,15 +42,24 @@ public static class Feelings
         ChemistryNumbers numbers = reading.The<RelationNumbers>().Chemistry;
         int sum = Spark(reading, a.Unit, b.Unit, numbers.SidesOfADie);
         foreach (Key<Trait> trait in a.Character) sum += b.Character.Contains(trait) ? numbers.SharedTrait : b.Against.Contains(trait) ? numbers.OppositeTraits : 0;
+        (bool expect, bool have) = reading.ChildOf(a.Unit, b.Unit);
+        sum += (expect ? numbers.Expecting : 0) + (have ? numbers.ChildTogether : 0) + ((a.IsAvatar || b.IsAvatar) && reading.AreCourting(a.Unit, b.Unit) ? numbers.Courting : 0);
         return sum + (a.Background == b.Background ? numbers.SameBackground : 0) + (a.People == b.People ? numbers.SamePeople : 0) + (areKin ? numbers.Kin : 0);
     }
 
     internal static int Together(this RelationNumbers numbers, int natural, Romance? romance) =>
         Math.Clamp(natural + (romance is null ? 0 : romance.IsCouple ? numbers.Chemistry.Couple : numbers.Chemistry.FormerCouple), -numbers.Chemistry.Most, numbers.Chemistry.Most);
 
-    /// <summary>What they think of each other before they ever met: family, looks and manner.</summary>
+    /// <summary>What they think of each other whatever happens when they meet: family, looks and manner, and a child of theirs.</summary>
     internal static Amount FixedOpinion(this Reading reading, Heart a, Heart b, Key<Tie>? kin) =>
-        Amount.Of((kin is { } tie ? reading.Def(tie).Opinion : 0) + a.Manner + b.Manner + (a.Likes(b.Gender) ? b.Looks : 0) + (b.Likes(a.Gender) ? a.Looks : 0));
+        Amount.Of((kin is { } tie ? reading.Def(tie).Opinion : 0) + OfParents(reading, a.Unit, b.Unit) + a.Manner + b.Manner + (a.Likes(b.Gender) ? b.Looks : 0) + (b.Likes(a.Gender) ? a.Looks : 0));
+
+    private static int OfParents(Reading reading, Id<Unit> a, Id<Unit> b) => reading.ChildOf(a, b) switch
+    {
+        (true, _) => reading.The<RelationNumbers>().Children.OpinionExpecting,
+        (_, true) => reading.The<RelationNumbers>().Children.OpinionAsParents,
+        _ => 0,
+    };
 
     internal static Amount Together(this RelationNumbers numbers, Amount fromTheStart, Romance? romance, Amount meetings)
     {
@@ -97,6 +106,10 @@ public static class Feelings
         if (a.Background == b.Background) why.Add(Line.Of("relations/same-background"));
         if (a.People == b.People) why.Add(Line.Of("relations/same-people"));
         if (areKin) why.Add(Line.Of("relations/family"));
+        (bool expect, bool have) = reading.ChildOf(a.Unit, b.Unit);
+        if (expect) why.Add(Line.Of("relations/expect-a-child"));
+        if (have) why.Add(Line.Of("relations/have-a-child"));
+        if (reading.AreCourting(a.Unit, b.Unit)) why.Add(Line.Of("relations/courting"));
         if (pair.Romance is { } romance) why.Add(romance.IsCouple ? Line.Of("relations/a-couple") : Line.Of("relations/former-couple"));
         return why.ToSeq();
     }

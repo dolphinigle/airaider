@@ -73,6 +73,34 @@ public sealed class NewAndGoneTests
     }
 
     [Fact]
+    public void WhoIsCloseIsToldWhoLeftOrCameBack()
+    {
+        Id<Unit> goes = _game.Comes(Gender.Man), wife = _game.Comes(Gender.Woman), son = _game.Comes(Gender.Man), friend = _game.Comes(Gender.Man);
+        _game.Comes(Gender.Man);
+        _game.IsParentOf(goes, son);
+        _game.Are(goes, wife, _game.Lovers(stage: RomanceStage.Married) with { Status = Status.BestFriends });
+        _game.Are(goes, son, new() { Status = Status.BestFriends });
+        _game.Are(goes, friend, new() { Status = Status.BestFriends });
+        CloseTo[] close = [new(goes, wife, new(Bond.Married, null)), new(goes, son, new(null, new("parent"))), new(goes, friend, new(Bond.BestFriends, null))];
+        _game.Do(change => change.SetLeaving(goes, Departure.Retired));
+        Assert.Equal(close, _game.Do(UnitsModule.LeaversGo).OfType<CloseTo>());
+        Assert.Equal(close, _game.Do(change => change.Return(goes)).OfType<CloseTo>());
+        Assert.Equal(close, _game.Do(change => change.Leave(goes, Departure.Dismissed)).OfType<CloseTo>());
+    }
+
+    [Fact]
+    public void AWeddingThatFellThroughIsDueAnewAfterTheReturn()
+    {
+        (Id<Unit> ann, Id<Unit> bob) = (_game.Comes(Gender.Woman), _game.Comes(Gender.Man));
+        _game.Are(ann, bob, _game.Lovers(stage: RomanceStage.Engaged));
+        Retires(bob);
+        Assert.False(_game.Now.StillDue(ann, bob));
+        WaitUntil(20);
+        _game.Do(change => change.Return(bob));
+        Assert.Equal((false, 24), (_game.Now.StillDue(ann, bob), _game.Now.PairAt(ann, bob).Romance!.WeddingIn));
+    }
+
+    [Fact]
     public void WhenTheContactIsCutNothingIsLeftBetweenThem()
     {
         (Id<Unit> ann, Id<Unit> bob) = (_game.Comes(Gender.Woman), _game.Comes(Gender.Man));
@@ -82,6 +110,13 @@ public sealed class NewAndGoneTests
         _game.Do(change => change.Leave(bob, Departure.ContactCut));
         Assert.Equal((false, false), (_game.Feels(ann, "heartbroken"), _game.Now.IsTaken(ann)));
         Assert.Empty(_game.Now.Of(RelationState.Pairs.Table));
+        // Whoever was missed when they retired isn't missed again.
+        Id<Unit> father = _game.Comes(Gender.Man);
+        _game.IsParentOf(father, ann);
+        Retires(father);
+        _game.Do(change => change.EndMood(ann, new("family-is-gone")));
+        _game.Do(change => change.Leave(father, Departure.ContactCut));
+        Assert.False(_game.Feels(ann, "family-is-gone"));
     }
 
     private void Retires(Id<Unit> unit)

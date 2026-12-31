@@ -10,7 +10,7 @@ namespace Misfits.Relations;
 /// <param name="LikesMen">Whether men are whom they look at.</param>
 internal sealed record Heart(
     Id<Unit> Unit, Gender Gender, Key<People> People, Key<Background> Background, Seq<Key<Trait>> Character, Seq<Key<Trait>> Against, int Looks, int Manner,
-    Share ForMen, Share ForWomen, bool LikesMen, bool LikesWomen, Share BreaksUp, bool IsAvatar, bool IsThrall)
+    Share ForMen, Share ForWomen, bool LikesMen, bool LikesWomen, Share BreaksUp, Share HasChildren, bool IsAvatar, bool IsThrall)
 {
     public Share For(Gender gender) => gender == Gender.Man ? ForMen : ForWomen;
 
@@ -31,7 +31,7 @@ internal static class Hearts
         Share falls = Product(trait => trait.FallsInLove), own = Product(trait => trait.SameGender), other = Product(trait => trait.OtherGender);
         (Share men, Share women) = who.Gender == Gender.Man ? (own, other) : (other, own);
         return new(unit, who.Gender, who.People, who.Background, character.Select(trait => trait.Key).ToSeq(), character.Select(trait => trait.Opposite).OfType<Key<Trait>>().ToSeq(),
-            traits.Sum(trait => trait.Looks), traits.Sum(trait => trait.Manner), men * falls, women * falls, men == Share.All, women == Share.All, Product(trait => trait.BreaksUp), who.IsAvatar, who.Standing == Standing.Thrall);
+            traits.Sum(trait => trait.Looks), traits.Sum(trait => trait.Manner), men * falls, women * falls, men == Share.All, women == Share.All, Product(trait => trait.BreaksUp), Product(trait => trait.HasChildren), who.IsAvatar, who.Standing == Standing.Thrall);
 
         Share Product(Func<TraitInLove, Share> of) => traits.Aggregate(Share.All, (all, trait) => all * of(trait));
     }

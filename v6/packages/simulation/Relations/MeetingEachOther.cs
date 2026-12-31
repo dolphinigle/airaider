@@ -16,6 +16,7 @@ internal static class MeetingEachOther
         foreach (Together group in groups)
             foreach (Twosome two in circle.PairsAmong(group.People))
                 if (group.At == MetAt.Quest || circle.DiceOf(two).Chance(circle.Numbers.Meetings.AtWork)) Meet(change, circle, two, group.At, group.Building);
+        if (change.Now.Courtship().LoveInterest is { } love && change.Now.Avatar() is { } you && AreTogether(change.Now, you, love)) Meet(change, circle, circle.Between(you, love), MetAt.Fort, building: null);
         foreach (Heart one in circle.People) SeekSomebody(change, circle, one);
         foreach (Twosome two in circle.Pairs)
         {
@@ -26,7 +27,16 @@ internal static class MeetingEachOther
         }
         Couples.Run(change, circle);
         circle.WriteBack();
+        GrowingUp.Run(change);
         OnTheirMinds.Set(change, circle, groups);
+    }
+
+    /// <summary>Both at home, or both on the quest.</summary>
+    private static bool AreTogether(Reading reading, Id<Unit> a, Id<Unit> b)
+    {
+        return Out(a) == Out(b);
+
+        DutyKind? Out(Id<Unit> unit) => reading.WhyAway(unit) is var why && why == DutyKind.InLesson ? null : why;
     }
 
     /// <summary>Whoever spent the week together: the squad of the quest, then each building with its workers, teachers and pupils.</summary>

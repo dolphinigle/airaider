@@ -20,13 +20,19 @@ internal static class PeopleGame
     /// <summary>Of a people and a background of their own, and with these traits alone; nothing has happened between them and anybody.</summary>
     public static Id<Unit> Comes(this TestGame game, Gender gender, params string[] traits) => game.Comes(Standing.Merc, gender, traits);
 
-    public static Id<Unit> Comes(this TestGame game, Standing standing, Gender gender, params string[] traits)
+    public static Id<Unit> Comes(this TestGame game, Standing standing, Gender gender, params string[] traits) => Comes(game, standing, gender, traits, keepTies: false);
+
+    /// <summary>What was between the others stays as it was.</summary>
+    public static Id<Unit> ComesLater(this TestGame game, Gender gender, params string[] traits) => Comes(game, Standing.Merc, gender, traits, keepTies: true);
+
+    private static Id<Unit> Comes(TestGame game, Standing standing, Gender gender, string[] traits, bool keepTies)
     {
         Id<Unit> unit = game.Joins(standing);
         int number = game.Now.Here().Count;
-        game.Becomes(unit, who => who with { Gender = gender, People = Peoples[number % Peoples.Length], Background = Backgrounds[number % Backgrounds.Length] });
+        Key<People> people = Peoples[number % Peoples.Length];
+        game.Becomes(unit, who => who with { Gender = gender, People = people, NameList = game.Now.Defs<NameList>().First(list => list.People == people).Key, Background = Backgrounds[number % Backgrounds.Length] });
         game.IsOnly(unit, traits);
-        game.AreStrangers();
+        if (!keepTies) game.AreStrangers();
         return unit;
     }
 
@@ -69,6 +75,42 @@ internal static class PeopleGame
         Seq<Fact> told = game.Do(RelationsModule.PeopleMeet);
         game.Do(CalendarModule.WeekTurns);
         return told;
+    }
+
+    /// <summary>Whom the player has made for themselves.</summary>
+    public static Id<Unit> YouCome(this TestGame game, Gender gender, params string[] traits)
+    {
+        Id<Unit> you = game.Comes(gender, traits);
+        game.Becomes(you, who => who with { IsAvatar = true });
+        return you;
+    }
+
+    /// <summary>Married so many weeks ago, and of this opinion.</summary>
+    public static void AreMarried(this TestGame game, Id<Unit> a, Id<Unit> b, int opinion = 100, int since = 4)
+    {
+        if (game.Now.PairAt(a, b).Romance?.Stage != RomanceStage.Married) game.Do(change => change.Marry(a, b));
+        game.Are(a, b, game.Lovers(since, RomanceStage.Married));
+        game.Think(a, b, opinion);
+    }
+
+    /// <summary>They expect a child, which was just made known.</summary>
+    public static Id<Child> Expect(this TestGame game, Id<Unit> a, Id<Unit> b)
+    {
+        Id<Child> child = default;
+        game.Do(change =>
+        {
+            child = change.NewId<Child>();
+            change.Put(RelationState.Children, child, new(child, PairOf.These(a, b), ChildStage.Unannounced, Next: null));
+            change.ChildGoesOn(child);
+        });
+        return child;
+    }
+
+    /// <summary>Until it is due, and its event is shown at once.</summary>
+    public static void WaitFor(this TestGame game, Id<Child> child)
+    {
+        while (!game.Now.StillDue(child)) game.MeetAWeek();
+        game.Do(change => change.ChildGoesOn(child));
     }
 
     public static void IsParentOf(this TestGame game, Id<Unit> parent, params Id<Unit>[] children) => game.Do(change =>

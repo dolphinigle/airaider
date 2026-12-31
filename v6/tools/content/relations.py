@@ -5,6 +5,10 @@ from rows import key, share, stop, v5, write_rows, write_words
 RELATIONS = v5()['params']['relations']
 MOODS = v5()['params']['moodlets']['kinds']
 HAS_CHILDREN = {'Lustful': 2, 'Chaste': 0.5}  # family.md, "The chance of a pregnancy".
+# None of these is in v5: Relations.md part 10, "Children" (D-1103 points 4000 to 4013, 4030, 4284).
+CHILDREN = {'marriedFor': 4, 'forOpinion': share(0.001), 'bornAfter': 9, 'oneYearAfter': 16, 'awayAtLeast': 60, 'awayAtMost': 120, 'heavyFor': 3, 'heavyWork': share(0.75), 'opinionExpecting': 40, 'opinionAsParents': 20}
+CHILD_MOODS = {'pregnant': 'pregnant', 'wifeIsPregnant': 'my-wife-is-pregnant', 'tryingForABaby': 'trying-for-a-baby', 'childIsBorn': 'our-child-is-born', 'childIsOne': 'our-child-is-one', 'childIsHome': 'our-child-is-home',
+               'birthInTheCompany': 'a-birth-in-the-company', 'childCameHome': 'a-child-came-home'}
 FOR_A_WOMAN = {'Beautiful': 'Handsome', 'Very Beautiful': 'Very Handsome'}  # One trait here, with a word for each.
 
 # Up from somebody to the ancestor both share, and down from there to the other; their words; v5's opinion and weight.
@@ -49,7 +53,7 @@ def numbers():
     write_rows('relations/numbers.json', [{
         'key': 'numbers',
         'chemistry': {'sharedTrait': chemistry['shared'], 'oppositeTraits': chemistry['opposite'], 'sameBackground': chemistry['background'], 'samePeople': chemistry['race'], 'kin': chemistry['kin'],
-                      'couple': chemistry['couple'], 'formerCouple': chemistry['exes'], 'most': chemistry['cap'], 'sidesOfADie': chemistry['dice']},
+                      'couple': chemistry['couple'], 'formerCouple': chemistry['exes'], 'courting': 5, 'expecting': 10, 'childTogether': 3, 'most': chemistry['cap'], 'sidesOfADie': chemistry['dice']},
         'meetings': {'good': share(RELATIONS['goodBase']), 'goodByChemistry': share(RELATIONS['goodPerChem']), 'worth': RELATIONS['size'] * 100, 'fades': RELATIONS['fadeWeeks'],
                      'atWork': share(RELATIONS['buildingChance']), 'beginsByTies': [share(chance) for chance in RELATIONS['startByTies']],
                      # Two to the power of half the chemistry, so that nobody works out a root in the game.
@@ -62,12 +66,13 @@ def numbers():
         'love': {'from': 'friends', 'chance': share(love['chance']), 'engagedAbove': engage['line'] * 100, 'engagedAfter': engage['weeks'], 'engaged': share(engage['chance']), 'weddingAfter': engage['wedding']},
         'breakUp': {'lovers': end['lovers'] * 100, 'married': end['married'] * 100, 'chance': share(end['chance']), 'whenMarried': share(end['marriedMult']), 'notBefore': end['grace'],
                     'noLoveFor': end['cooldown'], 'calmAbove': end['rearm'] * 100},
+        'children': CHILDREN,
         'kinChance': share(RELATIONS['kinChance']),
         'workBesideAFriend': share(RELATIONS['effects']['friendEff']), 'workBesideARival': share(RELATIONS['effects']['rivalEff']),
         'justMet': RELATIONS['justMet'], 'onTerms': RELATIONS['terms'] * 100,
         # A point of opinion is a tenth of a point of mood, ten at most: Relations.md part 10.
         'loveForOpinion': share(MOODS['love']['perOpinion']), 'loveAtMost': 1000,
-        'moods': {field: key(MOODS[of]['label']) for field, of in MOOD_OF.items()},
+        'moods': {field: key(MOODS[of]['label']) for field, of in MOOD_OF.items()} | CHILD_MOODS,
     }], expect=1, may_be_empty=('married',))
 
 

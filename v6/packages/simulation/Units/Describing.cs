@@ -35,15 +35,15 @@ public sealed record SetWorkSounds(Id<Unit> Unit, WorkSounds? Sounds) : Command;
 /// <param name="Sound">None: that of their look.</param>
 public sealed record SetLeisureSound(Id<Unit> Unit, LeisureSound? Sound) : Command;
 
-internal static class Describing
+public static class Describing
 {
     private const int MostArchetypes = 2;
 
-    public static void Add(Registry to)
+    internal static void Add(Registry to)
     {
-        Of<Rename>(to, change => change.Unit, WrongName, (change, set) =>
+        Of<Rename>(to, change => change.Unit, (reading, set) => reading.WhyNotCalled(set.Name), (change, set) =>
         {
-            Put(change, change.Now.Unit(set.Unit) with { Name = new(set.Name.Given.Trim(), set.Name.Family.Trim()) });
+            Put(change, change.Now.Unit(set.Unit) with { Name = set.Name.Trimmed() });
             change.UseName(change.Now.Unit(set.Unit).Name);
         });
         Of<SetArchetypes>(to, change => change.Unit, WrongArchetypes, (change, set) => Put(change, change.Now.Unit(set.Unit) with { Archetypes = set.Archetypes }));
@@ -91,8 +91,9 @@ internal static class Describing
             : check(reading, command),
         run);
 
-    private static Refusal? WrongName(Reading reading, Rename set) => set.Name.Given.Trim().Length == 0 ? Refusal.Because("units/no-name")
-        : set.Name.Given.Trim().Length + set.Name.Family.Trim().Length > reading.The<UnitNumbers>().LongestName ? TooLong(reading.The<UnitNumbers>().LongestName)
+    /// <summary>Why nobody can be called this. Spaces around it don't count.</summary>
+    public static Refusal? WhyNotCalled(this Reading reading, FullName name) => name.Given.Trim().Length == 0 ? Refusal.Because("units/no-name")
+        : name.Given.Trim().Length + name.Family.Trim().Length > reading.The<UnitNumbers>().LongestName ? TooLong(reading.The<UnitNumbers>().LongestName)
         : null;
 
     private static Refusal? WrongArchetypes(Reading reading, SetArchetypes set)

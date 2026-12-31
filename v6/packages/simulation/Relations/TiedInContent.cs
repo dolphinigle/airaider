@@ -18,6 +18,9 @@ public sealed record BecomeTied(Role<Id<Unit>> A, Role<Id<Unit>> B, Bond As) : E
 
 public sealed record Marry(Role<Id<Unit>> A, Role<Id<Unit>> B) : Effect;
 
+/// <summary>The event about this child is shown: its next stage begins.</summary>
+public sealed record ChildGoesOn(Role<Id<Child>> Child) : Effect;
+
 public static class TiedInContent
 {
     public static bool AreTied(this Reading reading, Id<Unit> a, Id<Unit> b, Bond bond) => reading.PairAt(a, b) is { StillSince: null } pair && bond switch
@@ -68,6 +71,7 @@ public static class TiedInContent
         to.Condition<CouldBecomeTied>((reading, asked, cast) => reading.CouldBecomeTied(cast.Who(asked.A), cast.Who(asked.B), asked.As));
         to.Effect<BecomeTied>((change, become, cast, _) => change.BecomeTied(cast.Who(become.A), cast.Who(become.B), become.As));
         to.Effect<Marry>((change, marry, cast, _) => change.Marry(cast.Who(marry.A), cast.Who(marry.B)));
+        to.Effect<ChildGoesOn>((change, goes, cast, _) => change.ChildGoesOn(cast.Who(goes.Child)));
         to.Check<CouldBecomeTied>((_, asked) => IsMade(asked.As));
         to.Check<BecomeTied>((_, become) => IsMade(become.As));
 

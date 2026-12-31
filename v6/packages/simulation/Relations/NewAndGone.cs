@@ -11,7 +11,11 @@ internal static class NewAndGone
     {
         to.Hear<UnitJoined>((change, joined) =>
         {
-            if (joined.From == Arrival.Retirement) GoOn(change, joined.Unit);
+            if (joined.From == Arrival.Retirement)
+            {
+                GoOn(change, joined.Unit);
+                CloseOnes.Tell(change, joined.Unit);
+            }
             else if (joined.From is Arrival.Hired or Arrival.Captured) change.Unseen(unseen => FindingKin.Roll(unseen, joined.Unit));
             if (joined.As != Standing.Captive) MeetEverybody(change, joined.Unit);
         });
@@ -22,8 +26,14 @@ internal static class NewAndGone
         });
         to.Hear<UnitLeft>((change, left) =>
         {
-            if (left.By == Departure.Retired) StandStill(change, left.Unit);
-            else Go(change, left.Unit);
+            // Whoever is retired was missed when they retired.
+            if (left.Was == Standing.Retired) Part(change, left.Unit);
+            else
+            {
+                CloseOnes.Tell(change, left.Unit);
+                if (left.By == Departure.Retired) StandStill(change, left.Unit);
+                else Go(change, left.Unit);
+            }
         });
     }
 
@@ -40,13 +50,25 @@ internal static class NewAndGone
 
     private static void Go(Change change, Id<Unit> unit)
     {
+        Miss(change, unit);
+        Part(change, unit);
+    }
+
+    private static void Miss(Change change, Id<Unit> unit)
+    {
         OnTheirMinds.Miss(change, unit);
+        YourMarriage.Left(change, unit);
+        GrowingUp.ParentLeft(change, unit);
+    }
+
+    private static void Part(Change change, Id<Unit> unit)
+    {
         foreach (Side side in change.Now.EverySideOf(unit)) change.PutPair(unit, side.Other, Pair.Strangers);
     }
 
     private static void StandStill(Change change, Id<Unit> unit)
     {
-        OnTheirMinds.Miss(change, unit);
+        Miss(change, unit);
         foreach (Side side in change.Now.SidesOf(unit)) change.PutPair(unit, side.Other, side.Pair with { StillSince = change.Now.Week() });
     }
 
@@ -56,12 +78,17 @@ internal static class NewAndGone
         foreach (Side side in change.Now.EverySideOf(unit))
         {
             if (side.Pair.StillSince is not { } since || !change.Now.IsOfTheCompany(side.Other)) continue;
-            int weeks = change.Now.Week() - since;
+            int week = change.Now.Week(), weeks = week - since;
             change.PutPair(unit, side.Other, side.Pair with
             {
                 StillSince = null,
                 Meetings = side.Pair.Meetings.Select(meeting => meeting with { Week = meeting.Week + weeks }).ToSeq(),
-                Romance = side.Pair.Romance is { } romance ? romance with { Since = romance.Since + weeks, WeddingIn = romance.WeddingIn + weeks } : null,
+                Romance = side.Pair.Romance is not { } romance ? null : romance with
+                {
+                    Since = romance.Since + weeks,
+                    // A wedding that was due already fell through; there will be another.
+                    WeddingIn = romance.Stage != RomanceStage.Engaged ? null : romance.WeddingIn + weeks ?? week + change.Now.The<RelationNumbers>().Love.WeddingAfter,
+                },
             });
         }
     }

@@ -46,7 +46,7 @@ public static class Names
     }
 
     /// <summary>A name somebody has now, also one the player gave: nobody else gets it.</summary>
-    internal static void UseName(this Change change, FullName name)
+    public static void UseName(this Change change, FullName name)
     {
         UsedNames used = change.Now.Of(UnitState.Names.Part);
         change.Set(UnitState.Names, new(

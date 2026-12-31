@@ -4,10 +4,12 @@ using Misfits.Core;
 namespace Misfits.Units;
 
 /// <summary>What a parent can pass on.</summary>
+/// <param name="Gender">Only counts when both have the same: then the child has it too.</param>
 /// <param name="Attributes">As they were thrown, so that nothing of people, traits, wounds or relics counts twice.</param>
 /// <param name="Skills">Those with stars.</param>
 public sealed record Passes(
     Key<People> People,
+    Gender Gender,
     ImmutableSortedDictionary<Key<AttributeKind>, Amount> Attributes,
     ImmutableSortedDictionary<Key<Skill>, Star> Skills,
     Seq<Key<Trait>> Traits,
@@ -24,6 +26,7 @@ public static class Children
         Unit who = reading.Unit(unit);
         return new(
             who.People,
+            who.Gender,
             who.Attributes,
             reading.SkillsOf(unit).Where(skill => skill.Value.Star > Star.Lowest).ToImmutableSortedDictionary(skill => skill.Key, skill => skill.Value.Star),
             who.Traits.Where(trait => PassedOn.Contains(reading.Def(trait).Group) && !reading.Def(trait).IsNotInherited).ToSeq(),
@@ -36,10 +39,9 @@ public static class Children
     {
         Reading now = change.Now;
         Passes like = Either(one, other);
-        Seq<Gender> shown = now.Of(UnitState.Settings.Part).Shown;
         Promises promised = new(
             like.People,
-            dice.Pick(shown),
+            one.Gender == other.Gender ? one.Gender : dice.Pick(now.Of(UnitState.Settings.Part).Shown),
             one.Skills.Concat(other.Skills).Where(_ => Coin()).Select(skill => (skill.Key, skill.Value)).ToSeq(),
             // Mixed, so that of two opposites either may be the first; what both parents have is thrown for twice.
             dice.Shuffle(one.Traits.Concat(other.Traits).Where(_ => Coin()).Distinct()),

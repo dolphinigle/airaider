@@ -6,19 +6,21 @@ const { P } = await import(`${eng}/params.ts`);
 const { newMerc } = await import(`${eng}/roster/index.ts`);
 const { relationsWeek, isCouple } = await import(`${eng}/relations/index.ts`);
 
-const COMPANIES = 40, PEOPLE = 24, WORKING = 12, EACH = 3, LOOKED_AT = [12, 24, 60, 120];
+const COMPANIES = 40, RUNS = 8, PEOPLE = 24, WORKING = 12, EACH = 3, LOOKED_AT = [12, 24, 60, 120];
 P.relations.romance.fromRank = 1; // Love begins between friends now: D-1103 point 4001.
 const FOR_A_WOMAN: Record<string, string> = { Beautiful: 'Handsome', 'Very Beautiful': 'Very Handsome' };
 // Backgrounds that v6 calls something else, or has no more.
 const RENAMED: Record<string, string> = { bandit: 'outlaw', wanderer: 'traveler', thug: 'fighter' };
 const key = (name: string) => (FOR_A_WOMAN[name] ?? name).toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
+const nobodyKnowsAnybody = () => ({ pairs: {}, kin: {}, kinNext: 1, brokeUp: {}, week: [], notices: [] });
+
 const seen = LOOKED_AT.map(week => ({ week, friends: 0, rivals: 0, couples: 0, engaged: 0, former: 0, met: 0 }));
 const companies = Array.from({ length: COMPANIES }, (_, number) => {
   const s: any = newGame({ seed: 1000 + number });
   s.roster.mercs = [];
   for (let one = 0; one < PEOPLE; one++) s.roster.mercs.push(newMerc(s));
-  s.relations = { pairs: {}, kin: {}, kinNext: 1, brokeUp: {}, week: [], notices: [] };
+  s.relations = nobodyKnowsAnybody();
   // The first twelve work, always the same three together; the others do nothing.
   const names = Object.keys(s.base.buildings), blank = structuredClone(s.base.buildings[names[0]!]);
   s.base.buildings = Object.fromEntries(['Farm', 'Kitchen', 'Smithy', 'Tavern'].map((name, at) => [name,
@@ -27,6 +29,16 @@ const companies = Array.from({ length: COMPANIES }, (_, number) => {
     const of = (kind: string) => m.traits.filter((t: any) => t.kind === kind).map((t: any) => key(t.name));
     return { gender: of('gender')[0], people: of('race')[0], background: RENAMED[of('background')[0]] ?? of('background')[0], traits: [...of('personality'), ...of('body'), key(m.orientation)] };
   });
+  // One run is luck: after 24 weeks it gave 54 couples, where eight give 46. So all meet anew with other dice, and the mean counts.
+  for (let run = 0; run < RUNS; run++) {
+    s.seed = 1000 + number + run * COMPANIES;
+    s.relations = nobodyKnowsAnybody();
+    live(s);
+  }
+  return people;
+});
+
+function live(s: any): void {
   for (let week = 1; week <= LOOKED_AT.at(-1)!; week++) {
     s.week = week;
     relationsWeek(s, [], []);
@@ -41,7 +53,7 @@ const companies = Array.from({ length: COMPANIES }, (_, number) => {
       at.met += p.ops.length;
     }
   }
-  return people;
-});
+}
+for (const at of seen) for (const count of ['friends', 'rivals', 'couples', 'engaged', 'former', 'met'] as const) at[count] = Math.round(at[count] / RUNS);
 const lines = (all: unknown[]) => all.map(one => `  ${JSON.stringify(one)}`).join(',\n');
 process.stdout.write(`{\n"working": ${WORKING}, "each": ${EACH},\n"seen": [\n${lines(seen)}\n],\n"companies": [\n${lines(companies)}\n]\n}\n`);

@@ -33,9 +33,12 @@ public sealed record Tie(Key<Tie> Key, int Opinion) : IRow<Tie>
     public int Weight { get; init; }
 }
 
+/// <param name="Courting">Between the player's own person and their Love Interest.</param>
+/// <param name="Expecting">A child together, until it is born.</param>
+/// <param name="ChildTogether">From its birth on, for good.</param>
 /// <param name="Most">It lies between this and as much below nothing.</param>
 /// <param name="SidesOfADie">Two dice make the spark; it is nothing on average.</param>
-public sealed record ChemistryNumbers(int SharedTrait, int OppositeTraits, int SameBackground, int SamePeople, int Kin, int Couple, int FormerCouple, int Most, int SidesOfADie);
+public sealed record ChemistryNumbers(int SharedTrait, int OppositeTraits, int SameBackground, int SamePeople, int Kin, int Couple, int FormerCouple, int Courting, int Expecting, int ChildTogether, int Most, int SidesOfADie);
 
 /// <param name="Good">So many meetings go well between two without any chemistry.</param>
 /// <param name="Worth">A good one, in opinion; a bad one takes as much.</param>
@@ -76,9 +79,20 @@ public sealed record LoveNumbers(Status From, Share Chance, Amount EngagedAbove,
 /// <param name="CalmAbove">So much over their line the trouble is forgotten.</param>
 public sealed record BreakUpNumbers(Amount Lovers, Amount Married, Share Chance, Share WhenMarried, int NotBefore, int NoLoveFor, Amount CalmAbove);
 
+/// <summary>All of it in weeks, but for the shares and opinions.</summary>
+/// <param name="MarriedFor">Before a couple can have one.</param>
+/// <param name="ForOpinion">How often a week, for each point of their opinion.</param>
+/// <param name="AwayAtLeast">After its first birthday it grows up elsewhere.</param>
+/// <param name="HeavyFor">Before the birth: she gets less done.</param>
+/// <param name="OpinionAsParents">For good. While they expect another, that counts instead.</param>
+public sealed record ChildNumbers(
+    int MarriedFor, Share ForOpinion, int BornAfter, int OneYearAfter, int AwayAtLeast, int AwayAtMost, int HeavyFor, Share HeavyWork, int OpinionExpecting, int OpinionAsParents);
+
 public sealed record MoodsGiven(
     Key<MoodKind> WithAFriend, Key<MoodKind> BesideARival, Key<MoodKind> MyLove, Key<MoodKind> FellInLove, Key<MoodKind> GotMarried, Key<MoodKind> AtTheWedding, Key<MoodKind> Dumped, Key<MoodKind> Divorced,
-    Key<MoodKind> BrokeItOff, Key<MoodKind> PartnerGone, Key<MoodKind> FriendGone, Key<MoodKind> RelativeGone, Key<MoodKind> RivalGone, Key<MoodKind> KinInChains);
+    Key<MoodKind> BrokeItOff, Key<MoodKind> PartnerGone, Key<MoodKind> FriendGone, Key<MoodKind> RelativeGone, Key<MoodKind> RivalGone, Key<MoodKind> KinInChains,
+    Key<MoodKind> Pregnant, Key<MoodKind> WifeIsPregnant, Key<MoodKind> TryingForABaby, Key<MoodKind> ChildIsBorn, Key<MoodKind> ChildIsOne, Key<MoodKind> ChildIsHome,
+    Key<MoodKind> BirthInTheCompany, Key<MoodKind> ChildCameHome);
 
 /// <param name="Holds">A status is lost only so far beyond where it began.</param>
 /// <param name="KinChance">That somebody new is family of a merc who is here.</param>
@@ -95,6 +109,7 @@ public sealed record RelationNumbers(
     RomanceOpinions OpinionByRomance,
     LoveNumbers Love,
     BreakUpNumbers BreakUp,
+    ChildNumbers Children,
     Share KinChance,
     Share WorkBesideAFriend,
     Share WorkBesideARival,

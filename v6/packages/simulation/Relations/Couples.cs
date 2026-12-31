@@ -16,6 +16,7 @@ public static class Couples
         (Id<Person> one, Id<Person> other) = (change.PlaceOnTree(a), change.PlaceOnTree(b));
         Joined(one, other);
         Joined(other, one);
+        if (change.Now.Avatar() is { } you && (you == a || you == b)) YourMarriage.Married(change);
         foreach (Id<Unit> merc in change.Now.Mercs()) change.GiveMood(merc, merc == a || merc == b ? moods.GotMarried : moods.AtTheWedding);
         change.Tell(new GotMarried(a, b));
 
@@ -28,11 +29,12 @@ public static class Couples
 
     /// <summary>Does their wedding still hold, now that its turn has come?</summary>
     public static bool StillDue(this Reading reading, Id<Unit> a, Id<Unit> b) =>
-        reading.IsOfTheCompany(a) && reading.IsOfTheCompany(b) && reading.PairAt(a, b) is { StillSince: null, Romance: { Stage: RomanceStage.Engaged, WeddingIn: null } };
+        reading.IsOfTheCompany(a) && reading.IsOfTheCompany(b)
+        && (reading.PairAt(a, b) is { StillSince: null, Romance: { Stage: RomanceStage.Engaged, WeddingIn: null } } || reading.Courtship().HasProposed && reading.AreCourting(a, b));
 
     /// <summary>Both are free, and nothing stands between them for good.</summary>
     internal static bool AreFreeFor(this Reading reading, Heart a, Heart b) =>
-        !a.IsAvatar && !b.IsAvatar && !HadBreakUp(reading, a) && !HadBreakUp(reading, b) && reading.MayPair(a.Unit, b.Unit);
+        !a.IsAvatar && !b.IsAvatar && reading.Courtship().LoveInterest is var courted && courted != a.Unit && courted != b.Unit && !HadBreakUp(reading, a) && !HadBreakUp(reading, b) && reading.MayPair(a.Unit, b.Unit);
 
     /// <summary>After a good meeting.</summary>
     internal static void MayFallInLove(Change change, Circle circle, Twosome two)
@@ -111,6 +113,7 @@ public static class Couples
         MoodsGiven moods = circle.Numbers.Moods;
         change.GiveMood(left.Unit, wereMarried ? moods.Divorced : moods.Dumped);
         change.GiveMood(leaver.Unit, moods.BrokeItOff);
+        foreach (Heart one in new[] { leaver, left }) change.EndMood(one.Unit, moods.WifeIsPregnant);
         change.Tell(wereMarried ? new Divorced(leaver.Unit, left.Unit) : new BrokeUp(leaver.Unit, left.Unit));
     }
 

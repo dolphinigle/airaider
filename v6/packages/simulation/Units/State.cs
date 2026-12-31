@@ -3,7 +3,11 @@ using Misfits.Core;
 
 namespace Misfits.Units;
 
-public sealed record FullName(string Given, string Family);
+public sealed record FullName(string Given, string Family)
+{
+    /// <summary>Without the spaces a player leaves around it.</summary>
+    public FullName Trimmed() => new(Given.Trim(), Family.Trim());
+}
 
 /// <summary>Who somebody is, and was. There is one row for everybody the game ever made, until nothing leads to them any more.</summary>
 public sealed record Unit

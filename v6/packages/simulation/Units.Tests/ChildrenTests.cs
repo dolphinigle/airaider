@@ -15,7 +15,7 @@ public sealed class ChildrenTests
     public void AChildTakesAfterItsParents()
     {
         Passes father = Parent("orc", 700, "Grub", "orc", [new("brave"), new("very-handsome")], (Melee, Star.Of(4)), (Cooking, Star.Of(2)));
-        Passes mother = Parent("elf", 1_300, "Vale", "elf", [new("craven"), new("ugly")], (Cooking, Star.Of(3)), (Lore, new Star(5)));
+        Passes mother = Parent("elf", 1_300, "Vale", "elf", [new("craven"), new("ugly")], (Cooking, Star.Of(3)), (Lore, new Star(5))) with { Gender = Gender.Woman };
         Ticket[] children = Born(1_000, father, mother);
         Assert.InRange(children.Count(child => child.Inborn.Skills.GetValueOrDefault(Melee) >= Star.Of(4)), 440, 600);
         Assert.InRange(children.Count(child => child.Inborn.Skills.GetValueOrDefault(Cooking) >= Star.Of(2)), 710, 850);
@@ -39,8 +39,11 @@ public sealed class ChildrenTests
     public void AChildIsOfAGenderThePlayerShows()
     {
         _game.Must(new SetShownPeople([Gender.Man]));
-        Passes parent = Parent("elf", 1_000, "Vale", "elf", []);
-        Assert.All(Born(50, parent, parent), child => Assert.Equal(Gender.Man, child.Inborn.Gender));
+        Passes father = Parent("elf", 1_000, "Vale", "elf", []), mother = father with { Gender = Gender.Woman };
+        Assert.All(Born(50, father, mother), child => Assert.Equal(Gender.Man, child.Inborn.Gender));
+        // Two women have a daughter all the same, and two men a son.
+        Assert.All(Born(50, mother, mother), child => Assert.Equal(Gender.Woman, child.Inborn.Gender));
+        Assert.All(Born(50, father, father), child => Assert.Equal(Gender.Man, child.Inborn.Gender));
     }
 
     [Fact]
@@ -118,5 +121,5 @@ public sealed class ChildrenTests
     }
 
     private Passes Parent(string people, long points, string family, string names, Seq<Key<Trait>> traits, params (Key<Skill>, Star)[] skills) => new(
-        new(people), _game.Now.Defs<AttributeKind>().ToImmutableSortedDictionary(attribute => attribute.Key, _ => new Amount(points)), skills.ToImmutableSortedDictionary(skill => skill.Item1, skill => skill.Item2), traits, family, new(names));
+        new(people), Gender.Man, _game.Now.Defs<AttributeKind>().ToImmutableSortedDictionary(attribute => attribute.Key, _ => new Amount(points)), skills.ToImmutableSortedDictionary(skill => skill.Item1, skill => skill.Item2), traits, family, new(names));
 }
