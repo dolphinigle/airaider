@@ -1,6 +1,6 @@
 # Needs
 
-Uses: Core, Calendar, Stock, Units, Fort, Work. "(n)" is a point of D-1103. `P.…` is a key of `v5/src/engine/params.ts`; files without a path are in `v5/src/engine/base/`. *(Claude's)* marks what I settled for the builder.
+Uses: Core, Calendar, Stock, Units, Fort, Work, Vacation. "(n)" is a point of D-1103. `P.…` is a key of `v5/src/engine/params.ts`; files without a path are in `v5/src/engine/base/`. *(Claude's)* marks what I settled for the builder.
 
 ## 1. In one sentence
 
@@ -59,7 +59,7 @@ Conditions: `SpiritsAre` (low: Morale or Terror holds back their level; high: se
 
 **Tells:** `SpiritsSet(unit, before, now, level)`, `NeedShort(good, share covered)`, `NeedMissed(unit, need)`, `WentHungry(unit, need, weeks)`, `WarnedOfLeaving(unit, need)`, `LeftHungry(unit, need)`, `FirstServed(side, good, unit)`, `WagesPaid(amount)`. Records hears them.
 
-**Hears:** `UnitJoined` and `StandingChanged` (Units): spirits 0, level 1 carried, ticks as the modes say, own comforts dealt for a merc. Somebody `Unmet` tells nothing and so uses nothing: a child who is away eats at the place where they live. `UnitLeft`: clears its rows. `BuildingBuilt` needs no hearing: what is served is worked out.
+**Hears:** `UnitJoined` and `StandingChanged` (Units): spirits 0, level 1 carried, ticks as the modes say, own comforts dealt for a merc. Somebody `Unmet` tells nothing and so uses nothing: a child who is away eats at the place where they live. `UnitJoined` from *retirement*: Morale is what their level needs, less the mood *Came back from retirement*, and that level is carried at once; `OwnComforts` are still theirs. `UnitLeft`: clears its rows, but for a retired one's `OwnComforts`. `BuildingBuilt` needs no hearing: what is served is worked out.
 
 ## 6. Numbers others may raise
 
@@ -69,7 +69,7 @@ Conditions: `SpiritsAre` (low: Morale or Terror holds back their level; high: se
 | `Dread` | a thrall, before Control | what they got | | relic (plus) |
 | `Terror` | a thrall | `Dread` × the Control share | as `Morale` | moods (1536); Prestige as above |
 | `TraitMood` | a merc | 0 points | | traits, the avatar (part 10) |
-| `Takes` | one unit, one need, one good | the portion | never under 0 | Thrifty relics (minus); events: a need or one item, more or less. **Then × `ByDifficulty`,** a second time, after these shares |
+| `Takes` | one unit, one need, one good | the portion | never under 0 | Thrifty relics (minus); events: a need or one item, more or less. **Then × `ByDifficulty`,** a second time, after these shares, **then × Vacation's `UseShare`** (10%, 75% or 100%; 4156, 4195) |
 | `ByDifficulty` | the fort | 100% | | NewGame: 95, 75, 50% (975; [new-company.md](../new-company.md)) |
 | `Control` | the fort | 4 × the work of the Control buildings | | none beyond Work's own numbers |
 | `Wage` | a merc | 0.29 × work at their level | never under 0 | Greedy +20%, Temperate −20% |
@@ -145,7 +145,7 @@ Numbers worked out by hand from the code.
 
 **Toggles and recipes came first; needs take what is left.** (2866, step order)
 
-**How much smaller the portion is:** `Takes` × `ByDifficulty`, rounded once. The points stay whole. Test: Normal (75%), a relic with Thrifty 10%, vegetables: 1.00 × 0.90 × 0.75 = 0.68 taken, 1.90 points.
+**How much smaller the portion is:** `Takes` × `ByDifficulty` × `UseShare`, for a thrall also × the Control share, rounded once. The points stay whole. Test: Normal (75%), a relic with Thrifty 10%, vegetables: 1.00 × 0.90 × 0.75 = 0.68 taken, 1.90 points.
 
 **Met free** (event): all items the fort owns count, also those switched off, and nothing is taken. (week.ts `baskets`) Test: Food free, bread bought but none in stock: bread's points are given.
 
@@ -161,7 +161,7 @@ Numbers worked out by hand from the code.
 
 **Traits** give a share of what the next level needs: points × 5% (`traitMorale`, `traitShare`; the last level takes its own). Depressive −2; Diligent, Pessimist −1; Lazy, Optimist +1; Sanguine +2; the avatar +2. Test: Optimist at level 5: 1 × 0.05 × 15 = +0.75.
 
-**Moods** (relations/moodlets.ts): points × 1% × what their own level needs, rounded to whole, at least 1 either way; they fade evenly over their weeks. A few have a fixed Morale. Test: level 5 needs 12. "Got married", 20 points for 24 weeks: 20 × 0.01 × 12 = 2.4: +2. After 12 weeks 10 points: 1.2: +1. After 24: gone. Beside a rival: always −1 (516). *Taken prisoner* (on Morale) and *Recently converted* (on Terror), given by Captives: 50 points × their traits, for the weeks they recover (4099). Level 5, 50 points: −6.
+**Moods** (relations/moodlets.ts): points × 1% × what their own level needs, rounded to whole, at least 1 either way; they fade evenly over their weeks. A few have a fixed Morale. Test: level 5 needs 12. "Got married", 20 points for 24 weeks: 20 × 0.01 × 12 = 2.4: +2. After 12 weeks 10 points: 1.2: +1. After 24: gone. Beside a rival: always −1 (516). *Taken prisoner* (on Morale) and *Recently converted* (on Terror), given by Captives: 50 points × their traits, for the weeks they recover (4099). Level 5, 50 points: −6. *Came back from retirement:* 50 points, 16 weeks, no traits (4159).
 
 **The level it carries** (`P.morale.forLevel`):
 
@@ -193,7 +193,7 @@ Never under 1. Skills above it work at it, and don't grow (Units). The unit's ow
 
 No traits, no missed needs.
 
-**Control share = Control ÷ Defiance, at most 100%;** without thralls 100%. (manpower.ts:151) Control: 4 (`P.captives.controlPerWp`) × the week's output of all Control buildings. Defiance: by each thrall's own level, not the one they work at (`P.captives.defiance`: level 1: 1.00, 5: 3.18, 6: 3.85, 10: 7.70, 21: 38.50).
+**Control share = Control ÷ Defiance, at most 100%;** without thralls 100%. (manpower.ts:151) Control: 4 (`P.captives.controlPerWp`) × the week's output of all Control buildings. Defiance: of every thrall who isn't on vacation (4154), by their own level, not the one they work at (`P.captives.defiance`: level 1: 1.00, 5: 3.18, 6: 3.85, 10: 7.70, 21: 38.50).
 
 > Test: one torturer, working level 6: 3.50, tier 1: Control 14.00. Four thralls of level 6: 4 × 3.85 = 15.40. Share 90.91%.
 > All three buildings with their first two goods, no staff in the fort: 6 × 3.11 = 18.66; × 0.9091 = **16.96:** level 5.
@@ -211,7 +211,7 @@ No traits, no missed needs.
 
 ### Wages
 
-**0.29 × work at their own level, in whole gold.** (roster/index.ts:186) Level 1: 0.29: 0. Level 5: 3.00: 0.87: 1. Level 21: 11.00: 3.19: 3; Greedy 3.83: 4; Temperate 2.55: 3. Thralls, captives and the avatar: none (904). Paid also while away. Into debt if need be; nobody leaves over it (D-0298).
+**0.29 × work at their own level, in whole gold.** (roster/index.ts:186) Level 1: 0.29: 0. Level 5: 3.00: 0.87: 1. Level 21: 11.00: 3.19: 3; Greedy 3.83: 4; Temperate 2.55: 3. Thralls, captives and the avatar: none (904). Paid also while away or on vacation. Into debt if need be; nobody leaves over it (D-0298).
 
 ### Ticks
 

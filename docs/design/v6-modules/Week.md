@@ -78,7 +78,7 @@ None.
 | 9 | `ClassroomTrains`: Obedience from the Classroom's work | Captives | no | **yes** | Before 10: who is trained this week can be sold this week |
 | 10 | `SalesDone`: captives sold and handed over, relics and goods delivered, their gold | Trade | no | **yes** | At End week, not before (2221). *Claude's:* before wages, so the gold can pay them |
 | 11 | `Recount`: Prestige is counted from what ran; the grace week is used if it is short | Prestige | no | **yes** | It hangs on 6, and Morale hangs on it (1291) |
-| 12 | `Use`: needs and dreads draw their goods | Needs | no | **yes** | After 6 and 8 |
+| 12 | `CountIdle`: who of the idle is on vacation (Vacation); then `Use`: needs and dreads draw their goods | Vacation, Needs | no | **yes** | After 6 and 8; `CountIdle` first, since who is on vacation uses 90% less |
 | 13 | `CountHunger`: hunger and thirst are counted; whoever was short three weeks in a row leaves, one a week at most | Needs | no | **yes** | Straight after 12. Before the wages: who leaves draws none |
 | 14 | `PeopleMeet`: friends, rivals, couples; whose wedding, birth, first birthday or return falls in the coming week; their moods | Relations | **yes** | no | After the quest and the work (who was together), before Morale, so the moods count now |
 | 15 | `SetSpirits`: Morale and Terror; from them the level each unit may use (Units' `SetSupported`) | Needs | no | **yes** | After 11, 12 and 14. Before 17 to 19, which it limits |
@@ -89,8 +89,8 @@ None.
 | 20 | `LessonsEnd`: finished lessons end; both go back to their jobs | Training | no | **yes** | After 18, which finished them |
 | 21 | `LoansPaid`: the loans end, the fee and what was learned there | Trade | no | **yes** | v5's place, after the wages |
 | 22 | `ThreatsSettled`: raids, debt collectors and runaways whose time is over, or that were met and lost; a runaway not caught is gone | Events | no | no | Hangs on the quest. The raid's harm comes next week as its event (3433) |
-| 23 | `LeaversGo`: whoever was dismissed or let go leaves | Units | no | **yes** | They keep bed, job and relic until End week (2197). *Claude's:* so they work this last week, eat and draw their wage, and only then go. Nobody gains by dismissing early or late |
-| 24 | *Empty.* What the AI has drawn arrives at once and waits for the player's Keep. The number stays free, so that the others keep theirs | | | | |
+| 23 | `LeaversGo`: whoever was dismissed, let go or retires leaves | Units | no | **yes** | They keep bed, job and relic until End week (2197). *Claude's:* so they work this last week, eat and draw their wage, and only then go. Nobody gains by dismissing early or late |
+| 24 | `ComeBack`: the retired merc who was called back is one of us again, in the bed held for them; who retired and who came back is noted for the paper | Retirement | no | no | After 23, so that both stand in one place for 38. After needs and wages: they live here from the next week on (4157) |
 | 25 | `WaitingLeave`: recruits and captives nobody took in for three weeks go | Finds | no | **yes** | v5 `metWeekEnd`, `P.roster.metWeeks` |
 | 26 | `Spoil`: goods spoil, then gold shrinks; `CloseBook` in the same step | Stock | no | **yes** | On what the week left over; so everything the week needs is taken before |
 | 27 | `FavourDecays` | Factions | no | **yes** | With the other spoiling. After 10, which pays favour |
@@ -109,7 +109,7 @@ None.
 | 35 | `Turn`: number, season | Calendar | no | no | What follows belongs to the new week |
 | 36 | `EndDuties`: `Duty` rows that are over end | Work | no | no | By the new week's number, so after 35. Before 37: who is back can be chosen again |
 | 37 | `ThreatsComing`: whether raiders, debt collectors or a runaway come | Events | **yes** | no | They are what must happen, and 38 looks at them first |
-| 38 | `EventsCome`: MUST, else the first in the queue, else a random one; **what it brings, now** | Events | **yes** | no | Before the board: an event can put a quest there, lay something on the quests for 1 to 4 weeks, or give the whole board to one faction (3433, 3435, 3989). After 14, so a birth due this week can be shown this week |
+| 38 | `EventsCome`: MUST; then who retired or came back; else the first in the queue, else a random one; **what it brings, now** | Events | **yes** | no | Before the board: an event can put a quest there, lay something on the quests for 1 to 4 weeks, or give the whole board to one faction (3433, 3435, 3989). After 14, so a birth due this week can be shown this week |
 | 39 | `QuestsWished`: which of the coming quests are a faction's; all of them, if this week's event says so | Factions | **yes** | no | Quests can't ask Factions, so the wishes are laid out before the board is dealt |
 | 40 | `DealBoard`: what lies on the quests and is over goes; ordinary quests are new, with a sure card for each land, country or enemy something lies on; the standing ones stay (Nightmare and raid four weeks, a runaway three) | Quests | **yes** | no | After 38 and 29; its factions' cards come from 39 |
 | 41 | `NewcomersCome`: the recruit building's and the Captive Market's one newcomer each, from **last** week's work | Finds | **yes** | no | v5 `nextWeekQuest`; one a week at most (1499) |
@@ -148,6 +148,8 @@ None. The order is code: it is the one thing in the game that is a sequence of c
 **The year's first week.** Weeks of play begin in week 2 of spring (`P.calendar.startAt` 2), a year has 16 (2001). So play week 16 is week 1 of Year 2: (16 + 2 − 2) ÷ 16 = 1 rest 0. Test: in `EventsCome` of the turn from 15 to 16 only a MUST comes, the queue keeps its first, no random event is thrown (3419, 3434).
 
 **Who was dismissed.** Test: dismiss Ann, end the week: her building made what it would have made with her, the wages hold hers, the next week she is gone and her bed is free. Dismiss her, take it back, end the week: nothing happened. (2197)
+
+**One retires, one comes back.** Test: in week 50 Dagg retires and Mira is called back. The end of 50: Dagg works, eats, is paid, goes (23); Mira stands in the roster (24); neither eats twice. Week 51's paper has both, half each; the queue waits (38). (4157, 4214)
 
 **A child's step and a full queue.** Test: the birth is due in week 44. The end of 43 tells it (`PeopleMeet`, 14), Events puts it in the queue, `EventsCome` (38) of the same press shows it in week 44. Is a raid due in 44, the raid comes and the birth waits: week 45. The first birthday then counts from 45. ([Relations.md](Relations.md) part 10, "One family over the weeks")
 

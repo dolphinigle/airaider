@@ -29,7 +29,7 @@ It notes the deeds people do as they do them, and once a week, when the week end
 
 **Part `Kinds`:** epithet → the first person to earn it and the week, in this game. Kept, since that person may leave: "once" stays used up, and the Guild Hall goes on counting it (FT-149).
 
-*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall, for a child of ours the week they come home: `BestStarOnArrival` is what they come with, the twenty years count from then. Who goes from thrall to merc keeps `Deeds` and `Earned`. When somebody leaves, both rows go and their names are free again.
+*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall, for a child of ours the week they come home: `BestStarOnArrival` is what they come with, the twenty years count from then. Who goes from thrall to merc keeps `Deeds` and `Earned`. When somebody leaves, both rows go and their names are free again; **who retires keeps both,** wears their name on, earns nothing and counts nothing until they are back, and the weeks away don't count for the twenty years *(Claude's)*.
 
 ## 3. Commands
 
@@ -105,7 +105,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 | `Deed` | the text the player reads, and "what is also true" for the AI |
 | `When` | a **condition** in the shared language: over the person (Units' words), a deed (Core's `Told` with the fields of `QuestEnded` or `CheckDone`), what they hold (Relics' `EffectHelpsHolder`), or a count in `Deeds` |
 | `Moment` | yes: tested when the fact comes; no: tested at the check |
-| `NameBy` | which list of written names: by skill (the first 18), or not (the 69 others) |
+| `NameBy` | which list of written names: by skill (the first 18), or not (all others) |
 | `Group` | the achievements' page: Quests 16, Skills 28, Against their nature 18, Backgrounds 38, Life at the fort 6 |
 
 **Written names,** E-0714 `final/`: `mercs.json` 433,440 and `thralls.json` 85,312 (the first 18 deeds, by gender, skill or fighting style, archetype or disposition), `mercs-once.json` 42,840 and `thralls-once.json` 8,060 (the 68 others, by gender, archetype or disposition). Two names for each case. Half a million texts: *(Claude's)* read from the file when one is needed, never held open.

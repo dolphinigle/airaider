@@ -94,7 +94,7 @@ The Morale and Terror gained stay whole.
 | `MayBegin` | with a reason if not |
 | `HomeFacts(place)` | land, its plus and minus, whose country |
 
-**The budget is the Profile's:** 40 + 3 × goals done + 1 × epithets ever earned; 299 at most (2920, 2998, 3723).
+**The budget is the Profile's:** 40 + 3 × goals done + 1 × epithets ever earned; 315 at most: 40, 168 of 56 goals, 107 (2920, 2998, 3723).
 
 ## 8. In the week
 

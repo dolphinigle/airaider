@@ -106,9 +106,9 @@ No step. Nothing in the fort changes by itself.
 
 | Table | Fields | Today | Path in v6 |
 |---|---|---|---|
-| `Building`, 53 rows | names for six tiers, words; category; order of work; needs (buildings, or "one of these"); where it may stand; cost to build; abilities; jobs with seats and the tier of each further seat; bonuses | `v5/src/engine/data/ledger.json` (`buildings`), `research.json` (needs), [place-rooms.md](../place-rooms.md) (names) | `content/fort/buildings` |
+| `Building`, 55 rows | names for six tiers, words; category; order of work; needs (buildings, or "one of these"); where it may stand; cost to build; abilities; jobs with seats and the tier of each further seat; bonuses | `v5/src/engine/data/ledger.json` (`buildings`), `research.json` (needs), [place-rooms.md](../place-rooms.md) (names) | `content/fort/buildings` |
 | `Upgrade` | building, tier, kind, goes after, copies, cost, abilities, bonuses; a toggle's good and what it says in the need or work language | `ledger.json` (`upgrades`), `base/tree.ts` `buildTree` | `content/fort/upgrades` |
-| `Decoration`, 161 rows | [decorations.md](../decorations.md); the one ambience it makes, or none | assets `v6/decorations/decorations.json`; sounds `experiments/E-0758…/sounds/decorations.json` | `content/fort/decorations`, made from both |
+| `Decoration`, 163 rows | [decorations.md](../decorations.md); the one ambience it makes, or none | assets `v6/decorations/decorations.json`; sounds `experiments/E-0758…/sounds/decorations.json` | `content/fort/decorations`, made from both |
 | Rooms' sounds and pictures, for the view only | by building, tier, ground or below, season: pictures, step, what is heard, swaying cloth | assets `v6/fort/rooms`, `v6/fort/cloth/cloth.json`; `experiments/E-0758…/sounds/fort-rooms.json` | beside the pictures |
 | `FortNumbers`, 1 row | size, the growing prices below | `P.hold`, `P.base.housing`, `.tile`, `.goldBranch` | `content/fort` |
 
@@ -116,7 +116,7 @@ No step. Nothing in the fort changes by itself.
 
 **Kinds of upgrade:** a good it can make (yield); a toggle that uses a good for more work; a toggle that is a need's item (Needs); a seat; the worker's place itself; supplies (a higher step for all its toggles); a special with an ability; the T5 upgrade; own comforts (Dormitory).
 
-**Abilities** named so far: *houses mercs, houses captives and thralls, serves a need (which), gives Control, heals, makes goods, earns Prestige, keeps goods, teaches (mercs, or captives and thralls), brings recruits, brings captives, trains captives, opens the board, items, relics, the inventory, the Market, requests, factions.*
+**Abilities** named so far: *houses mercs, houses captives and thralls, serves a need (which), gives Control, heals, makes goods, earns Prestige, keeps goods, teaches (mercs, or captives and thralls), brings recruits, brings captives, trains captives, gives a vacation place, lets thralls on vacation, makes idle people use less, keeps retired mercs (how many), opens the board, items, relics, the inventory, the Market, requests, factions.*
 
 **What must stand first** (`research.json`, with the changes of 2798, 3845):
 
@@ -135,7 +135,7 @@ No step. Nothing in the fort changes by itself.
 | any one of those three | Captive Yard, Thrall Mess, Discipline Yard |
 | War Room | Arsenal, Contracts Office |
 | Reliquary | Warehouse |
-| Inn; Market | Training Ground; Embassy |
+| Inn; Market | Training Ground, **Holiday Room, Mail Room** (4161, 4168); Embassy |
 
 **Where it may stand** (hold.ts:59): Farm and Pasture on the ground; the Mine below it; the Port on the ground or below; all others anywhere, the Torture Chamber too (828).
 

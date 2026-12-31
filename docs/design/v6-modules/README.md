@@ -2,6 +2,8 @@
 
 **One page for each module of [v6-foundations.md](../v6-foundations.md) section 3, written before any code** (the designer, D-1103 point 3856). *Claude's, from the rules; where a page and [v6-rules.md](../v6-rules.md) disagree, the rules win.* In work: E-0752.
 
+**Twenty-seven modules** (1 January 2027: [Vacation](Vacation.md) and [Retirement](Retirement.md) are new).
+
 **[all-words.md](all-words.md)** lists what the modules share, each word once: commands, facts, `Stat`s, effects and conditions, and the steps of the week. A name changed on a page is changed there too.
 
 ## What a page holds

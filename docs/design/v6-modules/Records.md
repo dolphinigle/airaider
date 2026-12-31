@@ -26,13 +26,13 @@ It listens to everything and remembers what will be told: this week in the repor
 | `Text` | one free sentence, nearly always empty; no rule reads it (4155) |
 | `Rarity` | only for a free text, set by whoever writes it. For every other kind it is **not kept**: kind, role and `About` (or the story's stars) give it when the page is shown, as they give the sentence *(Claude's, 4160)* |
 
-**Table `Cards`, by unit who left:** name, picture, race, gender, star, when they came and went, why. Kept, as Units drops its row and the old papers still name them.
+**No card of those who left:** Units keeps the person for good (4233), so an old paper, a memory and the year's page ask it for name and face as for anybody.
 
 **Table `Weeks`, by week:** what the report and the old papers show again.
 
 | Field | What |
 |---|---|
-| `Front` | the event or events of the week: story, picture, text, what it brought, stars; a MUST marked for the stamp. Or "none" |
+| `Front` | the event or events of the week, a retirement or a return among them (it points at Retirement's `Epilogue`): story, picture, text, what it brought, stars; a MUST marked for the stamp. Or "none" |
 | `Drawings` | the paper's own engravings of this week, by place: in the middle part, and for spare room at the right, in order (part 10) |
 | `News` | the small news with the telling that was chosen |
 | `Comments` | who said what, with the line's expression (3879), on the paper and in the report |
@@ -64,9 +64,9 @@ Reading a paper or a report changes nothing in the game. "New" marks in the Jour
 | `CloseWeek(change)` | the report, the year's sums | Week |
 | `Print(change)` | the new week's paper | Week |
 | `OpenAGoal(change)` | at most one card | Week |
-| `Report(week)`, `Paper(week)`, `YearPage(year)`, `GoalsNow`, `CardOf(unit)` | views' values | Views |
+| `Report(week)`, `Paper(week)`, `YearPage(year)`, `GoalsNow` | views' values | Views |
 | `MemoriesOf(unit, year or all, filters)` | rows with line, colour and picture made ready, by week; the twelve rarest for Greatest | Views |
-| `StoryOf(unit)` | their rows, the rarest first | the AI's letters (a life, the twenty years' epithet) |
+| `StoryOf(unit)` | their rows, the rarest first | the twenty years' epithet; own ear for a retirement (below) |
 
 ## 5. Facts
 
@@ -79,8 +79,9 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 |---|---|---|---|---|
 | Quests `QuestEnded` | won or lost, boss beaten, the first of its difficulty | last week's quest | quest | dealt, taken |
 | Quests `CheckDone` | | | | checks |
-| Units `UnitJoined`, `UnitLeft` | joined, captured, left, sold, escaped, retired, came back | if important | | |
-| Units `StandingChanged` | became a thrall, back to the pens, won over | if important | MADE THRALL | |
+| Units `UnitJoined`, `UnitLeft` | joined, captured, left, sold, escaped; **retired, came back: with the number of the week whose paper tells it** *(Claude's)* | if important; never for a retirement or a return, which are the front | | |
+| Relations `CloseTo` | the same thing's row for each who was close, with what they were | | | |
+| Captives `ThrallMade`, `CaptiveWonOver`, `SentToPens`, `Recovered` | became a thrall, won over, back to the pens | if important | MADE THRALL | |
 | Units `Wounded`, `Healed` | yes | a wound from 2★ up | wounds | wounds |
 | Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | level 5, 10, 15, 20 and every one after; the company's first at 10 and 20; a new star; a new skill | | new levels, skill rises | |
 | Units `XpGained` | | | | XP |
@@ -95,9 +96,12 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Events `EventCame` | if it names somebody | it is the front | | |
 | Factions `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
 | Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
-| Training `LessonGiven`, `LessonFinished` | finished: pupil and teacher | | learned | |
+| Training `LessonGiven`, `LessonFinished`; `LessonBegan` for a goal | finished: pupil and teacher | | learned | |
+| Vacation `WasOnVacation`; Retirement `UnitCalledBack` | for the two goals only | | | |
 | Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
 | Stock `Spoiled`, `RanOut`, `FellInDebt`; Needs `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | | | gold by source, Morale, goods running out | |
+
+**When a merc is to retire** Records hands Retirement their memories (`WriteEpilogue`): for the letter each row's kind of the 44 a letter knows, the rarest first, with names, places and skills; for the AI the lines as the page shows them. Nothing is written into `History` yet: they may still stay.
 
 ## 6. Numbers others may raise
 
@@ -129,15 +133,15 @@ None of them is a home step.
 | Table | Fields | Today |
 |---|---|---|
 | Kinds of memory | id, role, rarity, line, second line, picture; the tie phrases | [memories.json](../memories.json): 53 kinds, 68 lines, 52 phrases |
-| Small news | which fact, words in capitals, stars, tellings, pictures | E-0553 `small.py`, `heads.py`; the final list `one.jsonl`, `slot` minor: 747 rows. `n0134`, the wedding, goes `off` when the 45 wedding events are in (4011) |
+| Small news | which fact, words in capitals, stars, tellings, pictures | E-0553 `small.py`, `heads.py`; the final list `one.jsonl`, `slot` minor: 758 rows of 43 kinds. `n0134`, the wedding, is `off` (4011) |
 | Boxes | word, emblem, pose, which one fact | events.md, "The small news box": eight kinds |
 | Awards | title, which sum, only if | events.md: eight |
-| Comments | what may be spoken about, its rank; the written lines with their expressions | v5 `NOTE_RANK` in `week/notes.ts`; E-0684 "paper/", 49,235 lines, expressions E-0754 `final/` |
+| Comments | what may be spoken about, its rank; the written lines with their expressions | v5 `NOTE_RANK` in `week/notes.ts`; E-0684 "paper/", 49,235 lines, expressions E-0754 `final/`; on a retirement and a return: group `retire`, about 8,600 |
 | The paper's engravings, 709 | kind, line, picture: 105 `large` (no line), 404 `advert`, 200 `news` | assets `v6/newspaper/newspaper.json`; [woodcuts.md](../woodcuts.md) section 4 |
-| Goals | id, name, one plain line, family, opened by which goals or moment, opens its card when, in order or not, hard or not, steps (text, explanation, **condition**, where its button leads), picture | E-0696 `paths.py` (51 goals, 171 steps), E-0701 `mock/play/go.js` for the buttons |
-| Decorations | which goal or achievement gives it | assets `v6/decorations/decorations.json`, field `from`: 161 |
+| Goals | id, name, one plain line, family, opened by which goals or moment, opens its card when, in order or not, hard or not, steps (text, explanation, **condition**, where its button leads), picture | E-0696 `paths.py` (56 goals, 184 steps), E-0701 `mock/play/go.js` for the buttons |
+| Decorations | which goal or achievement gives it | assets `v6/decorations/decorations.json`, field `from`: 161, and 2 for the two new goals |
 
-*(Claude's)* **The steps' conditions need these words from the modules:** a quest won (difficulty, for whom, with which items, nobody hurt, a raid, a runaway); a check passed; a building, tier, upgrade, toggle, gold level or tile bought; somebody assigned to a room of a kind; efficiency reached; a need served or a good switched off; a level reached by a merc or thrall; a captive converted, to a merc or a thrall, with the weeks to recover; one who has recovered; a thrall sent back to the pens; manpower; a favour, a gift; a thing opened, given, sold, combined. What can be seen as things stand is a word of its module (`SquadIsPlanned`, `BuildingStands`, `UpgradeIsBought`, `WishIsSet`, `ToggleIsOn`, `WorksIn`, `EffectivenessAtLeast`, `ManpowerAtLeast`, `NeedIsServed`, `GoodIsOff`, `LevelAtLeast`, `TierAtLeast`, `OwnBonusAtLeast`); a deed is Core's `Told` with the fact and its fields. The 171 steps need these: `QuestEnded`, `CheckDone`, `FightEnded`; `PlaceOpened`, `RoomAdded`, `BuildingBuilt`, `BuildingMoved`, `TierRaised`, `UpgradeBought`, `GoldLevelRaised`, `TilesBought`, `AutoBought`; `JobGiven`, `TilePainted`, `Made`, `Treated`; `ItemUsed`; `RelicGained`, `RelicGiven`, `RelicChanged`, `RelicsCombined`; `Opened`, `ChestOpened`, `UnitHired`, `UnitCaptured`; `LessonGiven`, `CaptiveTrained`, `ThrallMade`; `GoodsBought` and the side quests' facts; `StepReached`, `GiftCame`, `UnitCame`, `BlueprintCame`; `UnitCaughtAgain`. None is written here.
+*(Claude's)* **The steps' conditions need these words from the modules:** a quest won (difficulty, for whom, with which items, nobody hurt, a raid, a runaway); a check passed; a building, tier, upgrade, toggle, gold level or tile bought; somebody assigned to a room of a kind; efficiency reached; a need served or a good switched off; a level reached by a merc or thrall; a captive converted, to a merc or a thrall, with the weeks to recover; one who has recovered; a thrall sent back to the pens; somebody a week on vacation; a merc retired, one called back; manpower; a favour, a gift; a thing opened, given, sold, combined. What can be seen as things stand is a word of its module (`SquadIsPlanned`, `BuildingStands`, `UpgradeIsBought`, `WishIsSet`, `ToggleIsOn`, `WorksIn`, `EffectivenessAtLeast`, `ManpowerAtLeast`, `NeedIsServed`, `GoodIsOff`, `LevelAtLeast`, `TierAtLeast`, `OwnBonusAtLeast`); a deed is Core's `Told` with the fact and its fields. The 184 steps need these: `QuestEnded`, `CheckDone`, `FightEnded`; `PlaceOpened`, `RoomAdded`, `BuildingBuilt`, `BuildingMoved`, `TierRaised`, `UpgradeBought`, `GoldLevelRaised`, `TilesBought`, `AutoBought`; `JobGiven`, `TilePainted`, `Made`, `Treated`; `ItemUsed`; `RelicGained`, `RelicGiven`, `RelicChanged`, `RelicsCombined`; `Opened`, `ChestOpened`, `UnitHired`, `UnitCaptured`; `LessonBegan`, `LessonGiven`, `CaptiveTrained`, `ThrallMade`, `CaptiveWonOver`, `Recovered`, `SentToPens`; `WasOnVacation`; `UnitLeft` (retired), `UnitJoined` (from retirement); `GoodsBought` and the side quests' facts; `StepReached`, `GiftCame`, `UnitCame`, `BlueprintCame`; `UnitCaughtAgain`. None is written here.
 
 ## 10. Rules and tests
 
@@ -149,7 +153,7 @@ None of them is a home step.
 
 > *Test:* a Hard quest won: 4, news. A Medium one: 2, none; but the first Medium one: 10, news. Its boss: 3, none.
 
-**The paper's front** ([events.md](../events.md)): one or two MUST events, two of them side by side, every one stamped BREAKING; else the queued or random one; else a large engraving without words. **The small news:** as many as happened, the rarest on top; at most two of them with a comment (2162), the front has its own.
+**The paper's front** ([events.md](../events.md)): one or two MUST events, two of them side by side, every one stamped BREAKING; a retirement or a return, alone or beside a MUST, never stamped ([epilogue.md](../epilogue.md) "The paper on that day"; 4214); else the queued or random one; else a large engraving without words. **The small news:** as many as happened, the rarest on top; at most two of them with a comment (2162), the front has its own.
 
 > *Test:* a raid and an escape in one week, and the queue has a first gift: the paper shows two fronts with the stamp; the gift waits.
 
@@ -161,6 +165,8 @@ None of them is a home step.
 | 1★ | half of it | two `large` |
 | 2★ | 60% | three `advert` |
 | 3★, 4★ | all of it; 4★ with a black headline | none |
+| **a merc retires, or is back** (3★) | all of it: picture, one line of facts, on retiring the letter as the button; a comment by somebody who stays | none |
+| the same beside a MUST, or both at once | half and half | none |
 | 5★ | the whole page left of the right column, the small news on it | none |
 | two MUST | half and half | none |
 | the special edition | the year; with a MUST the event, the year as a band under it | none |
@@ -186,7 +192,7 @@ None of them is a home step.
 
 > *Test:* play week 15 is week 16 of Year 1: that year is over when it ends. Play week 16 is week 1 of Year 2: the first special edition, about 15 weeks. From then on the old papers can be opened (3713); the slot of week 1 in Year 1 is empty.
 
-**The special edition** (3419, 3434): the year's first paper. A MUST event takes the main place and the year is a band under it.
+**The special edition** (3419, 3434): the year's first paper. A MUST event, a retirement or a return takes the main place and the year is a band under it.
 
 **The year's page:** six numbers, the awards, then every week, its stories from the most stars down, the event before others at a tie; a quest counts 1, 2, 3 or 4 stars by difficulty; boxes at the foot, one a kind a week; more than eight people: seven and "+n".
 
@@ -202,7 +208,7 @@ None of them is a home step.
 - Unlocked is not opened: unlocked goals stand in the menu; the card opens by itself once, at its own moment, one a week (3017), unless it is done by then.
 - "In order" is the order they are shown in. *(Claude's, from 2987)* A later step already done stays done.
 - "The first quest" is followed from the first day.
-- 3 points a goal, once in a player's life (2998). The game itself never reads the points; they are for the next company.
+- 3 points a goal, once in a player's life (2998): 56 goals, 168 points. The game itself never reads the points; they are for the next company.
 
 > *Test:* in an old company the player built a Relic Room. New company: that step of "The first relic" is done from the first day. Giving a relic finishes the goal: 3 points, its decoration, its follow-ups unlocked.
 > *Test:* two cards are due in the same week: the first opens, the other the week after.
@@ -216,8 +222,8 @@ None of them is a home step.
 | Chronicle, memorial, relations as screens | None. The year's page is the chronicle | 3462, 3464 |
 | Memories: a plain list | A page of Character: [memories.md](../memories.md) | 4149 to 4166 |
 | The report lists everything in lines | Pictures; only what the paper doesn't tell | 2130 to 2167 |
-| A short strip of hints | 54 goals | 2566 |
-| No achievements | 106, hidden until the first | 3723, 3729 |
+| A short strip of hints | 56 goals | 2566 |
+| No achievements | 107, hidden until the first | 3723, 3729 |
 | Memories only for mercs | Thralls too; one kind of person *(Claude's)* | |
 | New friends are told | Not told | 3484 |
 

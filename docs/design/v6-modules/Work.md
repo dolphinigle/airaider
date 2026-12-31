@@ -14,7 +14,7 @@ Who works where, who is away and why, who sleeps where; and what the buildings m
 |---|---|---|
 | **`Seat`**, by unit | building, job | the player's choice. One job each. It stays while somebody is away |
 | **`Duty`**, by unit | kind: *planned* (with a mark whether the squad is full), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; until which week; for a lesson its building, for the teacher also the skill taught and whether toggles count them | written by the modules above. While there is a row, the seat is empty; only *planned* leaves it filled until the squad is full |
-| **`Bed`**, by unit | Dormitory or Prison | which merc has a bed, which thrall a cell, and which captive has one held. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
+| **`Bed`**, by unit | Dormitory or Prison | which merc has a bed, which thrall a cell, and which captive or retired merc has one held. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
 | **`Paint`**, by building and tile | the recipe on this tile, or none | the player's choice, or Auto's |
 | **`Plan`**, by building and good | make until (a number, or none); only with Auto II: lower limit, priority 1 to 3 | the player's |
 | **`Never`**, by building | recipes Auto must not paint | the player's |
@@ -49,7 +49,7 @@ All happen at once and cost nothing. All can be done again another way until End
 |---|---|---|
 | `SetDuty(change, unit, kind, until, …)`, `EndDuty(change, unit)` | Training, Quests, Trade, Events | Quests writes *planned* with every pick and *on a quest* as the squad leaves; Trade *on a loan* when a merc is lent; Training *in a lesson*; Events *escaped* |
 | `FreeBed(kind)` | Finds, Captives, Views | is a bed (a cell) free. The bed itself is given by hearing `UnitJoined` and `StandingChanged`. A held one is not free |
-| `HoldBed(change, captive, kind)`, `GiveUpBed(change, captive)` | Captives | a bed or cell kept for a captive who is being converted (4099); it is theirs when `StandingChanged` comes, and free again if they leave |
+| `HoldBed(change, unit, kind)`, `GiveUpBed(change, unit)` | Captives, Retirement | a bed or cell kept for a captive who is being converted (4099), or for a retired merc who was called back; it is theirs when `StandingChanged` or `UnitJoined` comes, and free again if they leave |
 | `Run(change)`, one step a building; `Learn(change)`; `EndDuties(change)` | Week | part 8 |
 | `WorkOf(unit, building, skill)` | Training, Captives, Views | what this person would put out there, toggles not counted |
 | `Output(building)`, `PartOf(unit)` | Needs, Training, Captives, Finds, Prestige | from `Done` |

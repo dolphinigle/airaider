@@ -69,6 +69,8 @@ Effect for the shared language: `AddObedience`. Condition: `HoldsCaptives`.
 
 ## 5. Facts
 
+**Effect `MoveRecovery`** (4106 to 4118): an event moves `Left` of somebody recovering by 4 or 8 weeks, never under 0, never so far that more is lost than at first; at 0 they have recovered at once. **Condition `IsRecovering`.** *Test:* `Weeks` 20, `Left` 6, 4 sooner: 2. `Left` 18, 4 later: 22 weeks to go, and for the first two of them the loss is that of 20.
+
 **Tells:** `CaptiveTrained` (fully), `CaptiveTrainedSome` (work done), `ThrallMade` and `CaptiveWonOver` (teacher, weeks to recover), `Recovered` (merc or thrall), `SentToPens`.
 
 **Hears**

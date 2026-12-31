@@ -87,12 +87,14 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Calendar** | the week, the season | |
 | **Stock** | everything held in an amount: gold, goods, Prestige, favour; what is set aside, and for whom; spoiling | |
 | **Asks** | what was asked of the AI, its written stand-in, its frozen answer | |
-| **Units** | who somebody is: name, standing, attributes, skills, traits, wounds, archetypes, looks, their sounds, voice, life story; making a new one; rolling the ticket of a child of two of ours | Asks, Calendar |
+| **Units** | who somebody is, here or gone: name, standing, attributes, skills, traits, wounds, archetypes, looks, their sounds, voice, life story; making a new one; rolling the ticket of a child of two of ours | Asks, Calendar |
 | **Fort** | tiles, rooms, tiers, toggles, decorations | Stock |
 | **Work** | jobs, **who is away this week and why** (`Duty`), who sleeps where, manpower, recipes, what is made | Calendar, Stock, Units, Fort |
 | **Items** | the inventory, battle items | Stock, Units, Fort |
 | **Relics** | relics, who holds them, the combinator | Calendar, Stock, Units, Fort, Work |
-| **Needs** | needs, dreads, Morale, Terror, wages, hunger | Calendar, Stock, Units, Fort, Work |
+| **Vacation** | who is idle since when, who has a place in the Holiday Room, how much less they use | Calendar, Units, Fort, Work |
+| **Retirement** | who retires, who is called back, the epilogue: new job, home, letter | Calendar, Asks, Units, Fort, Work |
+| **Needs** | needs, dreads, Morale, Terror, wages, hunger | Calendar, Stock, Units, Fort, Work, Vacation |
 | **Training** | lessons | Calendar, Units, Fort, Work |
 | **Captives** | Obedience, converting, their price | Stock, Units, Fort, Work, Training |
 | **Relations** | who feels what for whom, love and marriage, the player's own courting, family trees, children on the way and growing up; moods from it | Calendar, Units, Work, Needs |
@@ -109,7 +111,7 @@ Each may use the ones above it in this table, and only those named in its projec
 | **NewGame** | scenario, difficulty, the first company | all above |
 | **Views** | what a whole screen shows, put together from the modules' own values. No rule stands here | all above |
 
-**A unit is spread over its systems.** `Units` keeps what everybody has. The job stands in Work, Morale in Needs, Obedience in Captives, love in Relations, each in a table by the unit's id. When somebody leaves, Units tells `UnitLeft`, and each system clears its own row. A mercenary, a captive and a thrall are one kind with a `Standing`, never three classes. **Somebody `Unmet`** (behind a cover, or a child who grows up elsewhere) has a row in Units and nowhere else: no list, count or rule of another module sees them until `UnitJoined`.
+**A unit is spread over its systems.** `Units` keeps what everybody has. The job stands in Work, Morale in Needs, Obedience in Captives, love in Relations, each in a table by the unit's id. When somebody leaves, Units tells `UnitLeft`, and each system clears its own row. A mercenary, a captive and a thrall are one kind with a `Standing`, never three classes. **Nobody is ever deleted** (4233): who left keeps their one row in Units, `Retired` or `Gone`, and every list, count and bonus goes through `Here`, so they are seen only by whoever asks for them. History, memories and the family tree point at that row and keep no copy. Later an envoy or a relative outside can be a full person the same way. **Somebody `Unmet`** (behind a cover, or a child who grows up elsewhere) has a row in Units and nowhere else: no list, count or rule of another module sees them until `UnitJoined`.
 
 **Prestige and favour are amounts like gold.** A toggle that uses Prestige sets it aside; undoing it gives it back. What is set aside may be more than what is held: Prestige is counted anew each week and can fall. So Fort need not know how Prestige is earned.
 

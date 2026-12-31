@@ -4,17 +4,22 @@ Uses: Core, Calendar, Asks. Point numbers in brackets are D-1103's. `P.…` is a
 
 ## 1. In one sentence
 
-Who somebody is: name, standing, attributes, skills, traits, wounds, attack, archetypes, look and voice; and how a new person is made.
+Who somebody is, and was: name, standing, attributes, skills, traits, wounds, attack, archetypes, look and voice; and how a new person is made.
 
 A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their job, Morale, Obedience, relic and love stand in other modules, by the unit's id.
 
 ## 2. Owns
 
-**Table `Unit`,** one row for everybody in the fort, and for everybody made but not yet met.
+**Table `Unit`,** one row for everybody in the fort, for everybody made but not yet met, and for everybody who left.
+
+> **Nobody is ever deleted** (4233). A person has one row for good; `Standing` says where they are. So a retired merc comes back as they were, a memory of twenty years ago still has the face and name, and later an envoy, a leader or a relative outside can become a full person with traits: one more standing, *outside*, nothing else. **`Here`** (merc, captive, thrall) is what every list, count, condition, whom and draw goes through; whoever wants the others must name them (`Retired`, `Gone`, `Unmet`). So a forgotten filter can't make somebody who left eat, work or stand in an event. *(How: Claude's.)*
 
 | Field | What | Why kept |
 |---|---|---|
-| `Standing` | `Unmet`, `Merc`, `Captive`, `Thrall` | `Unmet`: made already, waiting unopened in Finds, or a child of ours whose return waits its turn (Relations). No list, count or condition knows them *(Claude's)* |
+| `Standing` | here: `Merc`, `Captive`, `Thrall`; not here: `Unmet`, `Retired`, `Gone` | `Unmet`: made already, waiting unopened in Finds, or a child of ours whose return waits its turn (Relations). `Retired`: Retirement keeps track of them and can call them back. `Gone`: dismissed, let go, sold, escaped, left hungry, contact cut |
+| `LeftIn`, `LeftBy` | week and cause, once they left | the card, the memories, the family tree |
+| `BackSince` | the week they last came back from retirement, or none | "came back"; when they may retire again |
+| `WeeksAway` | weeks spent retired, all together | so that `WeeksWithUs` counts only the time here *(Claude's)* |
 | `Avatar` | yes or no | the player's own merc |
 | `Name`, `FamilyName` | text | rolled; the player can change it. The family name ties kin |
 | `NameList` | key | the list it was dealt from (`southern-desert`); made-up kin get their names from the same one |
@@ -56,13 +61,15 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Table `Supported`,** by unit: `Now`, the level their Morale or Terror carries, and `Next`, the one it will carry after this week. Needs, which stands above, writes both through `SetSupported`; Units only reads them for skills, HP and XP. No row, no limit: captives have none.
 
-**Table `Leaving`:** unit, way (dismissed, let go). Taken back until End week.
+**Table `Leaving`:** unit, way (dismissed, let go, retires). Taken back until End week.
 
 **Part `Names`:** every name used in this game. It holds those who left, kin, envoys and leaders too, so none ever returns (D-1186). A name the player gives is put in too (4200). For family names also when each was last dealt.
 
 **Part `PeopleSettings`:** the seven steps of each orientation (Almost none, Far fewer, Fewer, Default, More, Lots, Extreme; 4077), and `Shown`: men, women or both in the game's pictures (273, 3845). In the state and not in the profile, because both change what is rolled. *(Claude's)* `Shown` stands here and not in Quests, which only reads it for its curios and enemies: a child's gender needs it too, and Units can't ask Quests.
 
-Not here: Morale, wage, hunger (Needs); job, bed, away (Work); relic (Relics); Obedience (Captives); friends and love (Relations); epithets (Epithets); the card of somebody who left (Records).
+**What stays of whom.** *Retired:* everything. *Gone:* the `Unit` row, `Skill`, and of `Drawn` the kept face; `Words`, `Attack`, `Injury`, `Sounds`, `Supported` go, since no page shows them again. *Unmet* and never taken in (turned away, tired of waiting): the row goes whole, as they never were one of us.
+
+Not here: Morale, wage, hunger (Needs); job, bed, away (Work); relic (Relics); Obedience (Captives); friends and love (Relations); epithets (Epithets); the epilogue of a retired one (Retirement).
 
 ## 3. Commands
 
@@ -73,6 +80,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `Dismiss` a merc or thrall | it is the avatar (904); already leaving. Work forbids it while a thrall is on the run, Trade while a merc is lent out | until End week (2197) |
 | `LetGo` a captive | not a captive; already leaving. Work forbids it while they are on the run, Trade while they are set aside for a buyer | until End week |
 | `Stay` | not leaving | |
+| *Retiring* | *is Retirement's command; it writes the `Leaving` row here* | `Stay` |
 | `Rename` | empty; over 24 letters | rename again |
 | `SetTitle` | not the avatar (914); over its length | set again |
 | `SetBody`, `SetHeight`, `SetBackgroundShown` | captive; over its length | set again |
@@ -106,11 +114,13 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `Rewrite(change, unit, field, value)` | NewGame, before Begin, for the avatar only | a flavor text or word of the avatar: part 10, "The avatar's flavor" |
 | `Join(change, unit, standing)` | Finds, NewGame, Relations (a child who comes home) | met and taken in |
 | `ChangeStanding(change, unit, standing)` | Captives | captive to thrall or merc, thrall to captive |
-| `Leave(change, unit, cause)` | Needs (hunger, thirst), Trade (sold, handed over), Events (escaped), Finds (turned away), Relations (a child nobody waits for) | gone at once. For somebody still `Unmet` the row just goes: no `UnitLeft`, as they never were one of us |
+| `Leave(change, unit, cause)` | Needs (hunger, thirst), Trade (sold, handed over), Events (escaped), Finds (turned away), Relations (a child nobody waits for), Retirement (contact cut) | `Gone` at once. For somebody still `Unmet` the row just goes: no `UnitLeft`, as they never were one of us |
 | `GiveXp(change, unit, skill, xp, source)` | Work, Training, Quests, Items, Events, Trade (loans) | part 10 |
 | `Wound(change, unit, injury)` | Quests | one injury |
 | `Heal(change, injury)` | Work (Infirmary), Items | whole, or some stars less |
 | `SetSupported(change, unit, now, next)` | Needs | |
+| `SetLeaving(change, unit, way)` | Retirement | as `Dismiss` does |
+| `Return(change, unit)` | Retirement | `Retired` becomes `Merc` again: `BackSince`, `WeeksAway`; tells `UnitJoined` from *retirement* |
 | `LeaversGo(change)` | Week | part 8 |
 | `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack` | Items | the owner of the items decides who may |
 | `AddTrait`, `DropTrait` | `SetHeight` here (Tall, Short); no module above today | takes the opposite away first |
@@ -118,17 +128,17 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 
 **Effects** it adds to the shared language: `Wound`, `Heal`, `GiveXp`, `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack`.
 
-**Conditions:** `StandingIs` (merc, thrall, captive); `HasSkill` (which or any, star, level, how many of them); `HasTrait` (body, personality, mood, mark; it also takes a body type, which is a field and no trait); `HasBackground` (the real one, never what it is shown as); `HasDisposition`; `IsOfPeople` (race); `HasStars` (a skill of so many stars); `HasMasteredSkill` (at its star's cap); `IsHurt`; `JustLevelledUp`; `LevelAtLeast`; `IsNew` (here under 4 weeks); `HereForWeeks`; `OnlyOneOfTheirPeople`; `PeopleHere` (how many of a standing or a people live here). *(Readings of v5 `events/list/when.ts`.)*
+**Conditions:** `StandingIs` (merc, thrall, captive); `HasSkill` (which or any, star, level, how many of them); `HasTrait` (body, personality, mood, mark; it also takes a body type, which is a field and no trait); `HasBackground` (the real one, never what it is shown as); `HasDisposition`; `IsOfPeople` (race); `HasStars` (a skill of so many stars); `HasMasteredSkill` (at its star's cap); `IsHurt`; `JustLevelledUp`; `LevelAtLeast`; `IsNew` (here under 4 weeks); `HereForWeeks` (`WeeksWithUs`); `OnlyOneOfTheirPeople`; `PeopleHere` (how many of a standing or a people live here). *(Readings of v5 `events/list/when.ts`.)*
 
 ## 5. Facts
 
-**Tells:** `UnitJoined` (standing, from where; "the start" for the first three), `UnitLeft` (cause), `StandingChanged` (from, to), `LeavingSet`, `LeavingTakenBack`, `XpGained` (skill, how much, from what), `SkillLevelRose`, `LevelRose`, `SkillAdded`, `SkillForgotten`, `StarChanged`, `Wounded`, `LaidUp`, `Healed` (by a bed or an item), `AttackDealt`, `TraitChanged`, `ArchetypesChanged`, `LookChanged`, `Renamed`.
+**Tells:** `UnitJoined` (standing, from where: the start, hired, captured, born here, **retirement** ...), `UnitLeft` (cause: dismissed, let go, sold, escaped, hunger, **retired**, contact cut ...), `StandingChanged` (from, to), `LeavingSet`, `LeavingTakenBack`, `XpGained` (skill, how much, from what), `SkillLevelRose`, `LevelRose`, `SkillAdded`, `SkillForgotten`, `StarChanged`, `Wounded`, `LaidUp`, `Healed` (by a bed or an item), `AttackDealt`, `TraitChanged`, `ArchetypesChanged`, `LookChanged`, `Renamed`.
 
 `LookChanged` also when only sounds changed.
 
 **Hears:** Asks `Answered` for the kinds it registered: the recruit's card, the attack's names, the thrall's words, the look, the splash, the sheet, the voice.
 
-`UnitLeft` carries name, star, race, gender, joined week and cause, because the row is gone when others hear it. Records makes the card from it.
+**Retiring and coming back are the same two facts as any leaving and joining,** so whoever clears a seat or gives a bed does it right without knowing of retirement. Only four look at the cause: Relations and Epithets keep their rows, Needs keeps the own comforts and sets the first Morale, Records writes another memory *(Claude's)*.
 
 ## 6. Numbers others may raise
 
@@ -139,11 +149,13 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `SkillLevel` | the lower of own level and `Supported` | never under 0 | Relics (one skill, all skills), then the shares of part 10 |
 | `Hp` | part 10 | | Relics; class steps; battle items (Fight) |
 | `SkillXp` | the XP a week of work or a quest gives | | nobody; the ×4 of part 10 is a rule of its own |
+| `Growth` | 100%: whether they learn at all | | Vacation (*times* 0). At 0 no XP of any kind is taken, and a full bar waits, also when Morale would carry the next level (4167) |
 
 Traits also give bonuses to numbers above Units. They are plain bonus rows on the trait: `UnitWork` (Work), `Wage` and `TraitMood` (Needs), `QuestGold` (Quests), `Damage`, `Cooldown` and `Crit` (Fight).
 
 ## 7. Worked out
 
+- `Here`: mercs, captives, thralls. `WeeksWithUs`: weeks since `Joined`, less `WeeksAway`.
 - `Level`: the highest skill level (D-1094 point 33). `Star`: the best skill's star.
 - `StarCap`, `LevelNow` (lower of level and supported), `EffectiveSkill`, `AttributesNow` with reasons, `HpMax`.
 - `AttackNow`; `FightSkill`; `FightLevel`: the order wherever fighters stand in a row. There is no Power (2414).
@@ -158,7 +170,7 @@ Traits also give bonuses to numbers above Units. They are plain bonus rows on th
 
 | Step | Before it | Dice |
 |---|---|---|
-| **`LeaversGo`:** those leaving go (`Leaving` rows, by number) | the week's work, wages and food: they still count this week *(Claude's, from "at End week")* | no |
+| **`LeaversGo`:** those leaving go (`Leaving` rows, by number); who retires becomes `Retired`, everybody else `Gone` | the week's work, wages and food: they still count this week *(Claude's, from "at End week")* | no |
 
 Everything else happens when a module above calls. HP is not kept: everybody starts a quest whole (v5 roster/index.ts, HP full at week start).
 
@@ -174,14 +186,14 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Backgrounds (38) | the skills it suits, style hints. It gives +10% work in one building (below, "Where a trait helps"), nothing in a fight | `docs/design/backgrounds.md` (3381); v5's list is old |
 | Body types | gender, key, name on the screen (`musclegut`: Beefy, `bear`: Burly) | `docs/design/body-types.md` |
 | Archetypes (165) | who, gender, races, traits, clashes, disposition | `docs/design/archetypes-data.json` |
-| Dispositions (34) | who, only when picked | the same file |
+| Dispositions (31) | who, only when picked | the same file |
 | Pair names | two archetypes in order, name for man or woman | `experiments/E-0743…/names.json` (26,952) |
 | Archetype lines, each with its expression (3879) | moment, skill or style, gender, lines; the expressions in the same order | `experiments/E-0684…/final/`; `experiments/E-0754…/final/` |
 | Looks (6,511) | race, gender, group, pictures, its own line ("… is an eager Slavic apprentice ranger who …"), background, body type, height, sounds of attack, work and leisure | cast tables E-0564 and E-0707; backgrounds `experiments/E-0710…/backgrounds/map.json`; sounds `experiments/E-0758…/sounds/people.json` |
 | Who gets which look, a row a group (1,620) | for each look its archetypes, in a thrall's group its dispositions | `docs/design/look-likes/likes.jsonl` |
 | How well each look suits each of them, 0 to 4 | a grade for each look of the group | `docs/design/look-likes/grades.jsonl` |
 | Sounds a figure can have | lists for each field, other names, stand-ins; the category of each | `experiments/E-0758…/pose-sounds.json`, `list.json` |
-| Voices (377: 165 archetypes, 31 dispositions, him and her where both exist) | clips by kind of noise | `docs/design/voices.md`; recorded so far 129, assets `v6/voices/index.json`. One not recorded is silent |
+| Voices (377: 165 archetypes, 31 dispositions, him and her where both exist) | clips by kind of noise | `docs/design/voices.md`; recorded so far 242 (1 January), assets `v6/voices/index.json`. One not recorded is silent |
 | Names | 11 lists of the human peoples: men, women, family; five made peoples by parts | `experiments/E-0418…/lists/` (4200; no longer v5's) |
 | Moves (the 29 abilities), mods, passives, styles, elements | what each does in a fight, as a list of parts that Fight knows ([Fight.md](Fight.md) part 9) | `v5/src/engine/fight` data, `docs/design/combat.md` |
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
@@ -392,6 +404,9 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 - **A captive says one line when revealed,** nothing else (3847): by the disposition they would get as a thrall, main skill or fighting style and gender (3899, 3902), `experiments/E-0756…/lines.json`, its expression in `voices.json` beside it. *A Defiant cook, her: that one line, on the reveal and on Who stays.*
 - **The avatar** draws no wage, has +2 Morale, is never dismissed and never leaves (904, 911).
 - **Leaving:** at End week. Until then bed or cell, job and relic stay theirs (2197). Nothing is paid.
+- **Retired** (4156 to 4233): out of `Here`, everything kept. *Test:* a level 12 orc with an arm wound, a given name, a drawn look and two epithets retires in week 50 and is back in week 90: every field of `Unit`, `Skill`, `Injury`, `Attack`, `Words`, `Drawn`, `Sounds` is as it was but `BackSince` 90 and `WeeksAway` 40; `Joined` is the old week, so they are not new.
+- **Gone.** *Test:* dismissed in week 60: from 61 on no list, count or whom finds them; the memory of a friend of week 30 still shows name and face; the save has no `Words` of theirs.
+- **A long game stays small.** *Test:* the full fort after forty years: 2,000 gone, 100 retired; the save and a week's time grow by no more than the full fort allows (v6-build.md section 11). *(Numbers: Claude's.)*
 
 **Looks**
 
@@ -401,7 +416,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 
 ## 11. Changed from v5
 
-- No lists of mercs, thralls and pens: one table and a `Standing`.
+- No lists of mercs, thralls and pens: one table and a `Standing`. Nobody is deleted when they leave (v5 did).
 - Shares are added together, then applied; v5 multiplies them one by one. *HP above: v5 171.36, v6 171.0. The skill: v5 8.3325, v6 8.325.*
 - Improvised costs a third, not half. Three body traits are possible. 38 other backgrounds, 165 archetypes, 31 dispositions.
 - The order of the two archetypes matters.

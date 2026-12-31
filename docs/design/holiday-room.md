@@ -40,7 +40,7 @@
 
 | What | Note |
 |---|---|
-| Its place in the plan of v6 | folder 1, in 2.0: the building and its upgrade (Fort), who is idle and who has a slot (Work), use, Defiance and Morale (Needs), no XP (Units), the room's screen and the icon (Views) |
+| Its place in the plan of v6 | *done, 1 January 2027:* a module of its own, [Vacation.md](v6-modules/Vacation.md) |
 | Balance | on paper: price of the building, its tiers and *Thralls Welcome*; Prestige held |
 | Its events (4164) | all written, in E-0553's final list: built 1, random 4, somebody on vacation 3, tier-ups 6 (4199; they lean on nothing that stands in only one of a tier's two rooms). Pictures wait for Codex |
 | Concepts, one sentence a tier | names final (4196); the rooms and every small picture accepted (4201, 4203), on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx); drawn from 6 January 2027: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |

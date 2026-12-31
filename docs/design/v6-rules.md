@@ -125,7 +125,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 - **The player picks a difficulty, makes their own merc, rolls two companions, picks the fort’s place, a name and a flag.** *v5: The player picks the difficulty; the starters and the land are dealt.* (2925)
 - **Your own merc is either rolled as often as you like, or made from scratch with points. Never both.** (2902)
-- **You start with 40 points. Each of the 54 goals adds 3 and each of the 107 achievements adds 1, for every later game. The most is 309.** The target of 100 stays. (2920, 2998, 3723, 3741)
+- **You start with 40 points. Each of the 56 goals adds 3 and each of the 107 achievements adds 1, for every later game. The most is 315.** The target of 100 stays. (2920, 2998, 3723, 3741)
 - **An achievement is “have a mercenary or thrall with this epithet”, and it counts once for good.** It doesn’t matter whether a merc or a thrall earned it. (3723)
 - **The Achievements stay hidden until the first one is earned, in any game.** (3729)
 - **The goals teach the game. There is no other tutorial, and no tutorial events.** *v5: A short strip of hints.* (2566, 3186)
@@ -162,6 +162,22 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **The Gate has no painted flags: the player's flag hangs there.** (3908)
 - **Through the Gate and the Port the player sees the real weather, hour and season.** (3916, 3927)
 - **The game can be saved only on the fort’s own screen,** not while a quest or the end of a week is playing. (4074)
+
+## Vacation and retirement
+
+The whole of it: [holiday-room.md](holiday-room.md), [mail-room.md](mail-room.md), [epilogue.md](epilogue.md). *v5: none of it.*
+
+- **People without a job can go on vacation in the Holiday Room. They use 90% less of every need;** a merc still gets a wage, a thrall's Defiance isn't counted. (4154, 4156)
+- **Tiers 1 to 5 give one place each: one merc or two thralls. Thralls may come only after the upgrade "Thralls Welcome". At tier 6 everybody else who is idle uses 25% less.** (4195, 4230)
+- **On vacation nobody learns or levels up. Morale moves as anybody's.** (4167, 4192)
+- **Whoever has been idle longest goes first; the player can swap.** (4154)
+- **A merc who has been one of our mercs for 16 weeks can retire once the Mail Room stands: it keeps 10, 20, 30 and 100 retired at tiers 1 to 4.** Thralls and your own merc never retire. (4156, 4190)
+- **One merc retires a week at most, and one comes back a week at most.** They leave at End week, and arrive the week after the call. (4157, 4215, 4228)
+- **Coming back is free but needs a bed. They keep everything but their relic, and are never treated as new.** Their Morale is that of their old level, less a mood of 50 points that fades over 16 weeks. (4157, 4159)
+- **When the Mail Room is full, the player dismisses the merc for good or cuts contact with one of the retired.** (4156)
+- **Each has an epilogue: a new job, a new home and a letter, made once and kept for good.** With the AI on it writes it, else it is put together from what is written. (4171, 4209, 4223)
+- **Retiring and coming back are the week's event, 3★. The queue waits; only a raid, debt collectors or an escape stand beside them.** (4214)
+- **Nobody is ever deleted. Who was dismissed, sold or escaped keeps name, face, traits and skills in the game's memory; who retired keeps everything.** *v5: The person was deleted.* (4233)
 
 ## Memories
 

@@ -32,7 +32,7 @@ For every screen there is one view: a plain value put together from the modules'
 | Every other popup (4121) | [popups.md](../popups.md) has the list and what is on each | the module that owns the thing | opens; it only informs |
 | Left menu | every place with its number (how many wait), its lock and what opens it | Fort, Finds, Quests, Trade, Records, Factions, Prestige | opens |
 | A prize, wherever one is won | the loot card and what it is for | the module that owns the thing | |
-| A unit's card | the same facts everywhere | Units, Needs, Relics, Work, Relations, Epithets | opens |
+| A unit's card, and **the card or row of every list of people** (4173; one component, only paper, corner and last line change): Roster, captive list, Mail Room, teaching, who stays | the same facts everywhere | Units, Needs, Relics, Work, Relations, Epithets | opens |
 | Dragging a unit | every place green with what they would add, or why not | Work, Needs, Trade, Quests; `If` | `GiveJob` (also swaps), `TakeOffJob`; `Seat`; `Lend`; `GiveRelic` |
 | The general dialog | a question before what can't be taken back | the command's refusal and its loss | the command asked about |
 
@@ -81,6 +81,8 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | Recruit building, Captive Market building | Finds, Work | `SetWish`; workers |
 | Embassy | Factions, Work, Stock | `Paint` (a wagon to a faction); workers |
 | **A faction's page** in it: its home, one of its two envoys, a greeting, the step's name large, the week's change with its reasons, what the steps give | Factions (`Step`, `NextWeek`, `Greetings`, `Deals`, `Lanes`, `RelationOf`), Work, Stock | the same |
+| **Holiday Room** (4167): who is on vacation with their weeks, the places by tier, who else is idle and for how long | Vacation (`Places`, `IdleWeeks`), Units, Fort | `GiveVacation` |
+| **Mail Room** (4168, 4173): a letter for everybody retired; opened: picture, card, the whole epilogue, what rehiring takes | Retirement (`Retired`, `EpilogueOf`, `RoomLeft`), Units, Epithets, Relations, Fort, Work (a free bed) | `Rehire`, `CallOff`, `CutContact`; opens Memories |
 | Contracts Office | Trade, Work | opens the quest board; workers |
 | Arsenal, Supply Room | Items, Stock | none: read only (2970) |
 | Market's building | Trade | opens the Market |
@@ -109,7 +111,8 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | **End the week?** at most four big lines, the worst first; a squad that isn't full comes before all | Week (`EndOfWeek`), and from it Units, Work, Needs, Stock, Quests, Training, Trade, Events | the mending ones: `BuyMissing`, `Deliver`, `Tick`, `BuyTiles`; opens the Jobs screen (people without a job); `EndWeek` |
 | **The report,** at most four comments | Records (`Report`), Prestige | opens |
 | A small step of Prestige; a new tier | Prestige, Units | opens |
-| **The newspaper,** and a story opened: laid out by the stars of its event, five ways, two MUST side by side, or none (4019); BREAKING on each MUST; the small news; the engravings chosen for the middle, and those for spare room at the right, as many as fit; the comments | Records (`Paper`), Events, NewGame (the company's name), Calendar | opens the quest a story brings |
+| **The newspaper,** and a story opened: laid out by the stars of its event, five ways, two MUST side by side, or none (4019); BREAKING on each MUST; **a merc who retired (the letter is the button) or came back** (4228); the small news; the engravings chosen for the middle, and those for spare room at the right, as many as fit; the comments | Records (`Paper`), Events, NewGame (the company's name), Calendar | opens the quest a story brings |
+| **An epilogue** (4171, 4228), one tall sheet: the letter, the full card, their memories at "Uncommon and up" | Retirement, Units, Records (`MemoriesOf`) | |
 | Special edition, the year's page (also the company's chronicle) | Records (`YearPage`) | |
 | Old papers | Records (`Weeks`) | |
 | Calendar, the year only | Calendar, Records (`ComingUp`, `Weeks`) | |
@@ -119,7 +122,7 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | Screen | Reads | Sends |
 |---|---|---|
 | Roster | Units, Needs, Work, Relics, Quests, Trade, Training | opens |
-| **A unit's page:** merc, thrall, captive; with the list of relations | Units, Needs, Relics, Work, Relations, Epithets, Captives, Trade, Fight; **the family:** Relations' `ChildOf` ("expecting a child with Bera", "their daughter grows up in the Elven Woods") and `OffQuests` with the week it ends; why somebody can't be the Love Interest | `Dismiss`, `LetGo`, `Stay`; `SendToPens`; `MakeThrall`, `WinOver`, `SellCaptive`; `TakeOffRelic`; on a merc Relations' `ChooseLoveInterest`, then in its place `Propose` once they are friends, and `ForgetLoveInterest`; opens |
+| **A unit's page:** merc, thrall, captive; with the list of relations | Units, Needs, Relics, Work, Relations, Epithets, Captives, Trade, Fight; **the family:** Relations' `ChildOf` ("expecting a child with Bera", "their daughter grows up in the Elven Woods") and `OffQuests` with the week it ends; why somebody can't be the Love Interest | `Retire` or `Dismiss`, in one place: the button says which of the two it is; `LetGo`, `Stay`; `SendToPens`; `MakeThrall`, `WinOver`, `SellCaptive`; `TakeOffRelic`; on a merc Relations' `ChooseLoveInterest`, then in its place `Propose` once they are friends, and `ForgetLoveInterest`; opens |
 | **Character:** story, voice, portrait, figures with the sounds of work, free time and attack (3977) | Units, Epithets, Relations (the avatar's marriage), Asks (what is running, the price); content: the list of sounds | `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetVoice`, `SetSounds`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `AskLook`, `AskPoses`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`, `WearLook`; `ShowEpithet`, `ShowNewestEpithet`; the avatar, once married to somebody of the other gender: Relations' `SetTryForAChild`; Asks' `Drop` |
 | Teaching | Training, Captives, Units, Needs, Work, Week (next week's Morale) | `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`; `MakeThrall`, `WinOver` |
 | Captive list | Captives, Trade, Units, Training, Events (a runaway) | `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay` |

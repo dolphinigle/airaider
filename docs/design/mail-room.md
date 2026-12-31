@@ -43,7 +43,7 @@
 
 | What | Note |
 |---|---|
-| Its place in the plan of v6 | folder 1, in 2.0: the building (Fort), retire, call back, cut contact (Units), pairs kept (Relations), the mood and the first Morale (Needs), who counts as new (Events), the first date and the return (Records), the screen, the two buttons, the "They're back!" moment (Views) |
+| Its place in the plan of v6 | *done, 1 January 2027:* a module of its own, [Retirement.md](v6-modules/Retirement.md); the person stays in Units for good (4233) |
 | Balance | on paper: price of the building and its tiers, cheap at tier 1; Prestige held; what tiers 5 and 6 give, with FT-072 |
 | Its events (4164) | all written, in E-0553's final list: built 1, random 4, tier-ups 6, and one for each of the 43 homes, where the retired merc writes, visits or sends something (4199). Pictures wait for Codex |
 | Concepts, one sentence a tier | accepted (4196, 4201), on the page above; into E-0648 `tiers.txt` before the pictures are cut |

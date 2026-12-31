@@ -6,7 +6,7 @@ A name belongs to one module only. An effect has the name of the call it makes. 
 
 ## 1. Commands
 
-Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
+Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists, counts, conditions and "whoms" mean who is here;** who retired or is gone is found only by a word that says so (Units, "Nobody is ever deleted").
 
 | Module | Command | What it does |
 |---|---|---|
@@ -14,7 +14,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
 | Asks | `Drop` | a request to the AI is stopped, or what it is for is being shown; the written text stays |
 | Units | `Dismiss` | a merc or thrall leaves at End week |
 | Units | `LetGo` | a captive leaves at End week |
-| Units | `Stay` | takes either back |
+| Units | `Stay` | takes either back, and a retirement |
 | Units | `Rename` | another name |
 | Units | `SetTitle` | a title of their own |
 | Units | `SetBody` | the body that is drawn |
@@ -63,6 +63,11 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
 | Work | `AutoMay` | Auto: may make this or not |
 | Work | `LowerLimit` | Auto II: what must be left of an input |
 | Work | `Priority` | Auto II: what goes first |
+| Vacation | `GiveVacation` | somebody idle gets a place in the Holiday Room, also in another's stead |
+| Retirement | `Retire` | a merc retires at End week |
+| Retirement | `Rehire` | a retired merc comes back next week |
+| Retirement | `CallOff` | takes that back |
+| Retirement | `CutContact` | a retired merc is gone for good |
 | Items | `UseItem` | an item on a person or relic |
 | Items | `SellItem` | for gold |
 | Relics | `GiveRelic` | to a merc or thrall |
@@ -144,15 +149,17 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Calendar | `WeekTurned`, `SeasonTurned` | the screens only |
 | Stock | `Spoiled`, `RanOut`, `FellInDebt` | Records |
 | Asks | `Asked`, `RequestClosed` | the session |
-| Asks | `Answered` | Units, Epithets |
-| Units | `UnitJoined` | Work, Needs, Captives, Relations, Epithets, Prestige, Records |
-| Units | `UnitLeft` | Work, Relics, Needs, Training, Captives, Relations, Quests, Trade, Epithets, Records |
-| Units | `StandingChanged` | Work, Relics, Needs, Training, Captives, Relations, Quests, Epithets, Prestige, Records |
+| Asks | `Answered` | Units, Retirement, Epithets |
+| Units | `UnitJoined` (also from retirement) | Work, Vacation, Needs, Captives, Relations, Epithets, Prestige, Records |
+| Units | `UnitLeft` (also into retirement) | Work, Vacation, Retirement, Relics, Needs, Training, Captives, Relations, Quests, Trade, Epithets, Records |
+| Units | `StandingChanged` | Work, Vacation, Relics, Needs, Training, Captives, Relations, Quests, Epithets, Prestige, Records |
 | Units | `LaidUp` | Work, Training, Quests |
 | Units | `Healed` | Work, Epithets, Records |
 | Units | `TraitChanged` | Prestige |
 | Units | `XpGained`, `SkillLevelRose`, `LevelRose`, `SkillAdded`, `StarChanged`, `Wounded` | Records |
-| Units | `LeavingSet`, `LeavingTakenBack`, `SkillForgotten`, `AttackDealt`, `ArchetypesChanged`, `LookChanged`, `Renamed` | the screens only |
+| Units | `LeavingSet` | Records (a retirement) |
+| Units | `LeavingTakenBack` | Retirement |
+| Units | `SkillForgotten`, `AttackDealt`, `ArchetypesChanged`, `LookChanged`, `Renamed` | the screens only |
 | Fort | `BuildingBuilt` | Work, Items, Factions, Trade, Prestige, Events, Records |
 | Fort | `TierRaised` | Prestige, Records |
 | Fort | `RoomDemolished` | Work |
@@ -164,6 +171,9 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Work | `JobGiven`, `TilePainted`, `Made`, `Worked`, `Treated` | Records |
 | Work | `JobLeft`, `ToggleStarved`, `TileStarved`, `DutyBegan`, `DutyEnded` | the screens only |
 | Work | `TreatmentUnpaid` | Records |
+| Vacation | `WasOnVacation` | Records |
+| Retirement | `UnitCalledBack` | Records |
+| Retirement | `CalledOff`, `ContactCut` | the screens only |
 | Items | `ItemGained` | Prestige |
 | Items | `ItemUsed` | Epithets, Records |
 | Items | `ItemSold` | the screens only |
@@ -173,12 +183,12 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Training | `LessonStopped` | Captives |
 | Training | `LessonGiven`, `LessonFinished` | Records |
 | Training | `LessonWaited` | Records |
-| Training | `LessonBegan` | the screens only |
+| Training | `LessonBegan` | Records |
 | Captives | `CaptiveWonOver` | Epithets, Records |
 | Captives | `CaptiveTrained`, `ThrallMade` | Records |
-| Captives | `Recovered` | Records |
-| Captives | `CaptiveTrainedSome`, `SentToPens` | the screens only |
-| Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildLost` | Records |
+| Captives | `Recovered`, `SentToPens` | Records |
+| Captives | `CaptiveTrainedSome` | the screens only |
+| Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildLost`, `CloseTo` | Records |
 | Relations | `WeddingDue`, `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
 | Finds | `Opened`, `ChestOpened`, `RareFound`, `UnitHired`, `UnitCaptured` | Records |
 | Finds | `FindCame`, `FirstFind`, `UnitTurnedAway`, `LootGiven` | the screens only |
@@ -222,6 +232,7 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Units | `SkillLevel` | own level or `Supported`, the lower | Relics |
 | Units | `Hp` | 50 a WP | Relics; Units (class steps); Fight (battle items) |
 | Units | `SkillXp` | the XP of a week of work or a quest | nobody today |
+| Units | `Growth` | 100%; at 0 nobody learns or rises | Vacation (*times* 0) |
 | Work | `UnitWork` | 1 + 0.5 × (level − 1) | Units (traits); Relics (a building); Relations (friend, rival); Events; Captives (recovering, *times*) |
 | Work | `Effectiveness` | 100% of a building | Fort (tiers, gold levels, T5); Work (toggles); Prestige (own bonus) |
 | Work | `GoodsMade` | 100% of a building | Factions (the land) |
@@ -285,6 +296,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Needs | `GiveMood` | Events |
 | Needs | `MeetFree` | Events |
 | Captives | `AddObedience` | Events |
+| Captives | `MoveRecovery` | Events |
 | Relations | `BecomeTied` | Events |
 | Relations | `Marry` | Events |
 | Relations | `ChildGoesOn` | Events |
@@ -299,11 +311,12 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Trade | `AddRequest` | Events |
 | Events | `BonusForAWhile` | Events |
 | Events | `Escape` | Events |
+| Events | `TakeGoodsOfNeed`, `TakeGoodsOfBuilding` | Events (the big disasters) |
 
 | Owner | Condition | Used by |
 |---|---|---|
 | Core | `Told` | Epithets, Records |
-| Core | `AnyOf`, `Not` | Fort, Records; any |
+| Core | `AnyOf`, `Not` | Fort, Records, Events; any |
 | Calendar | `SeasonIs` | Work, Events |
 | Calendar | `FirstWeekOfYear` | Events, Records |
 | Stock | `RunsLow` | Events |
@@ -332,6 +345,8 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Work | `CanBeMade` | Events |
 | Work | `EffectivenessAtLeast` | Records |
 | Work | `ManpowerAtLeast` | Records |
+| Vacation | `OnVacation` | Events |
+| Retirement | `SomebodyRetired`, `RetiredLivesIn` | Events |
 | Relics | `HoldsThing` | nobody today |
 | Relics | `EffectHelpsHolder` | Epithets |
 | Needs | `SpiritsAre` | Events |
@@ -343,6 +358,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Needs | `IsNearlyBroke` | Events |
 | Training | `IsInLesson` | Events |
 | Captives | `HoldsCaptives` | Events |
+| Captives | `IsRecovering` | Events |
 | Relations | `AreTied` | Events |
 | Finds | `WishIsSet` | Records |
 | Quests | `QuestWas` | Events |
@@ -386,7 +402,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 9 | `ClassroomTrains` | Captives | no | yes |
 | 10 | `SalesDone` | Trade | no | yes |
 | 11 | `Recount` | Prestige | no | yes |
-| 12 | `Use` | Needs | no | yes |
+| 12 | `CountIdle`, then `Use` | Vacation, Needs | no | yes |
 | 13 | `CountHunger` | Needs | no | yes |
 | 14 | `PeopleMeet` | Relations | yes | no |
 | 15 | `SetSpirits` | Needs | no | yes |
@@ -398,7 +414,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 21 | `LoansPaid` | Trade | no | yes |
 | 22 | `ThreatsSettled` | Events | no | no |
 | 23 | `LeaversGo` | Units | no | yes |
-| 24 | *empty* | | | |
+| 24 | `ComeBack` | Retirement | no | no |
 | 25 | `WaitingLeave` | Finds | no | yes |
 | 26 | `Spoil`, then `CloseBook` | Stock | no | yes |
 | 27 | `FavourDecays` | Factions | no | yes |
