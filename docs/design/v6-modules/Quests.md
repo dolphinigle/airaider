@@ -297,7 +297,7 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
 ## 12. Doesn't fit yet
 
-1. **The seven conditions' badges are drawn as one set** (E-0670 `where.json`, "Quest conditions / …"; not yet accepted, v6-todo B46). The banner is one torn cloth for all, with the game's text and the badge on it, in the badge's colour *(Claude's)*: land in danger dark red, good week pale blue, enemy on the rise orange, bounty dark green, faction's region violet, Blood Moon dark red with the red moon, Dread Fog blue-grey.
+1. **The seven conditions' badges are drawn as one set** (E-0670 `where.json`, "Quest conditions / …"; accepted, point 4061). The banner is one torn cloth for all, with the game's text and the badge on it, in the badge's colour *(Claude's)*: land in danger dark red, good week pale blue, enemy on the rise orange, bounty dark green, faction's region violet, Blood Moon dark red with the red moon, Dread Fog blue-grey.
 2. **"Material" in the curio files** means relic. The import renames it once.
 3. **v5's regions** (north, dry lands ...) are groups of its own biomes. The new map has 44 lands with a biome each. Events must name its regions by those.
 
