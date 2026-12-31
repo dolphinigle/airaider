@@ -1,0 +1,28 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Misfits.$(MSBuildProjectName)</RootNamespace>
+    <AssemblyName>Misfits.$(MSBuildProjectName)</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <AnalysisLevel>latest-default</AnalysisLevel>
+    <!-- The compiler finds needless usings only when it also reads the comments. -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <!-- "Too long" is a question for a reader, not a fault. -->
+    <WarningsNotAsErrors>MF002</WarningsNotAsErrors>
+    <!-- A project sees only what its own file names, never what those use in turn. -->
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <!-- All that is built lies in one folder, not beside the code. -->
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+    <ArtifactsPath>$(MSBuildThisFileDirectory).build</ArtifactsPath>
+    <!-- Tests lie beside what they test, and are built by tests/Tests.csproj alone. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);Tests/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(MSBuildProjectName)' != 'Analyzer'">
+    <ProjectReference Include="$(MSBuildThisFileDirectory)tools/analyzer/Analyzer.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+</Project>
