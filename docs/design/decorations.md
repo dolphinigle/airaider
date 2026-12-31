@@ -1,12 +1,12 @@
 # Decorations: the core document (v6)
 
-**For the implementor.** The list, the pictures and the wall slot are accepted (2026-12-29, the designer, D-1103 points 3786, 3790, 3794). 161 decorations, one for every goal and every achievement. They are for looks only. See them move: [Fort decorations](https://claude.ai/artifact/WeaVgrgmcYryWr7Vz4wqBi). How they were made: [E-0740](../../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md).
+**For the implementor, and for whoever thinks up a new one ([What makes sense](#what-makes-sense-choosing-one)).** The list, the pictures and the wall slot are accepted (2026-12-29, the designer, D-1103 points 3786, 3790, 3794). 161 decorations, one for every goal and every achievement. They are for looks only. See them move: [Fort decorations](https://claude.ai/artifact/WeaVgrgmcYryWr7Vz4wqBi). How they were made: [E-0740](../../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md).
 
 **The files:** the assets repo's `v6/decorations/` (linked in every folder): `<id>.webp` and `decorations.json`, one line a decoration. Never typed in twice: names, texts, places and effects come from that file.
 
 ## The rules
 
-- **One decoration for every completed goal (54) and every achievement (107).** (3770) The newest four, of 31 December, wait for the designer's look: Silver Wind Chimes, Tall Bookcase, Strawberry Pot, Golden Carousel (v6-todo B58).
+- **One decoration for every completed goal (54) and every achievement (107).** (3770) The newest four, of 31 December, are not accepted: Strawberry Pot is turned down (4112), Silver Wind Chimes and Tall Bookcase are thought up again, Golden Carousel waits for the designer's look (v6-todo B58).
 - **A decoration changes nothing in the game but the look.** (2894, 3736)
 - **Two kinds of slot: one in every room, one in front of every wall between two rooms.** (3769, 3785)
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)
@@ -99,13 +99,44 @@ The player can flip every decoration when placing it, and later (3794). It is ke
 
 Company Banner has a bare rod. `flag`: the middle of the rod and the cloth's width; hang the player's own banner there as on any rod ([flag-art.md](flag-art.md)).
 
+## What makes sense: choosing one
+
+Read this before thinking up a decoration, then show the designer the concept, one plain sentence each, **before anything is drawn** ("can you table first think what makes sense and cool", 3777).
+
+**The designer's rules**
+1. **It has to look good.** "the goal of decoration is to allow players to personalize the rooms so we want things that looks good" (3771). Something a player would love to have in their room (3772).
+2. **A goal gives an everyday decorative thing,** "for example lamps" (3785). An enemy's achievement gives a thing in that enemy's own style, a great deed a showpiece (3786), a master of a skill the legend of that trade (3778).
+3. **It makes sense for what it is won by.** A smith's fire knight "makes no sense" (3777), nor does a pot of strawberries for thralls (4112).
+4. **Something on it moves or glows,** so that it stands out (3775), and that comes from the thing itself.
+5. **No joke and no souvenir of the deed** (3771, 3772).
+
+**How to find one** *(Claude's, from the accepted list)*
+1. **Which family is it in?** Read the family's other decorations below. The new one must look at home among them: the same materials, colours and mood.
+2. **What is the goal about, in one word?** Rest, trust, a place among us. Take an everyday thing that has this feeling. Not a scene of the goal, and not a thing with only a hidden meaning.
+3. **The test:** tell somebody the goal's name and show them the thing. If they ask "why this?", think again. Then without the name: would they still want it in their room?
+4. **Is it already there?** Read all names below. No second one with the same shape or the same idea.
+5. **Tall and narrow is best,** as it then also fits in front of a wall.
+
+| Family of goals | How its decorations look | Such as |
+|---|---|---|
+| Quests | arms, wood and iron, fire of the road | Standing Torch, Weapon Rack, Suit of Armor |
+| Side quests | a rich client's fine things: brass, porcelain, feathers | Brass Oil Lamp, Porcelain Cabinet |
+| Prestige | grand and public: marble, bronze, banners | Company Banner, Bronze Hero |
+| Production and building | gardens, stoves, honest craft | Orange Tree, Green Tiled Stove, Iron Lantern |
+| Morale | cosy and bright | Vase of Sunflowers, Reading Chair |
+| New mercs | the tavern and the search | Barrel Table, Great Drinking Horn |
+| Fortune, relics, items | wonders: gold, glass, light | Wheel of Fortune, Three Orbs |
+| Captives | warm red and iron, the trader's riches | Fire Basket, Bright Parrot, Red Silk Lamp |
+| **Thralls** | **dark: black iron, thorns, red glow, fire** | Black Thorn Lamp, Red Hourglass, Iron Hound, Black Roses, Bronze Bull |
+| Factions | gifts from far away, many colours | Nine Flags, Painted Elephant, Tea Table |
+
 ## Drawing one again, or a new one
 
 1. The concept, one plain sentence, in E-0740 `list.txt` (or `skills.txt`); its name, effects and motion in `game.txt`; its tab in `tabs.py`.
 2. `table.py sheets` writes the prompts: nine on a square sheet; for later ones `table.py sheet <name> <nine ids>`, an id with `~2` for a second try, then `finish.py cut <name>` and the better try under the plain name, as in `pick16.py`. **Nine, not five:** larger drawings came out too sharp beside the people (3774).
 3. **The line:** "solid near-black outlines, slim and even, only a little thicker around the outer silhouette". `linecheck.py` measures it: 3 to 4 px outside and about 2 inside, at the size seen (3786). The people have 5; the designer chose the slimmer line for decorations.
 4. `draw.sh`, then `finish.py cut`, `look`, `points`, for a wheel, a pendulum or the like `layers.py` (the part is drawn alone, seen exactly from the front), then `export.py`, which writes the game's files, and E-0744 `export.py deco` for `effects.json`. Never edit those by hand.
-5. What makes a good one: something people would love to have in their room; no joke or souvenir of the deed (3772); a goal gives an everyday thing (3785), an enemy's achievement a thing in that enemy's own style, a skill's achievement the legend of that trade (3778).
+5. What it should be: the part above.
 
 ## All 161
 

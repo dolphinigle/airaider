@@ -62,6 +62,14 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Four more** (31 December, v6-todo B58, D-1103 points 4099, 4103), for the goals Changing sides, One of us, Thrall recovery and the epithet Already Friends: Silver Wind Chimes, Tall Bookcase, Strawberry Pot, Golden Carousel. One sheet, `all16`: each twice, the carousel three times. Outline 3 px outside, 2 inside. Haiku: all nine whole, no writing; the carousel's lamps have a little painted glow, and faint patches show beside the strawberries: `pick16.py` takes the better tries and takes the faint pixels off; what is left is no more than on the accepted ones. The middle horse's hind legs looked slightly doubled to it. The chimes swing (the soft bend). The first thrall is now called Introduction to thralls in `list.txt` and `game.txt`. **The designer has not seen the four yet;** nobody has seen the chimes move. The sounds of E-0758 do not have the four.
 
+**Three of the four thought up again** (point 4112: the Strawberry Pot "make no sense for thrall related"). Proposed, nothing drawn:
+
+| Goal | Concept | Why |
+|---|---|---|
+| Changing sides | Flower Cage: a tall iron birdcage standing open, climbing roses growing out through its bars. | a cage that is no longer one; iron and red, as the captives' others. Free Golden Bird has a cage too, but there the bird is the picture |
+| One of us | Friends' Bench: a wide carved bench with furs and red cushions, a lantern hanging from its arm. | a seat among the others; the other two seats are for one |
+| Thrall recovery | Red Smoke Burner: a black iron incense burner hanging from a tall hooked stand, red smoke curling out. | incense is burned where people rest and heal; black iron and red, as the thralls' others |
+
 ## Verdict
 
 Drawn like the people with a slimmer outline (3 to 4 px at the size seen), nine a sheet, each with a moving effect. All, 161 since 31 December, are in the assets repo `v6/decorations`; everything the implementor needs is in [decorations.md](../../docs/design/decorations.md).
