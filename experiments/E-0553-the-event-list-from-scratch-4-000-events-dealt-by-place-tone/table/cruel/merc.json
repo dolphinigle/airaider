@@ -1,0 +1,1382 @@
+{
+"e0001-1": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0001-2": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0001-3": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0001-4": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e0026-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e0063-1": {
+"why": "officer",
+"both": true,
+"job": false
+},
+"e0111-1": {
+"why": "officer",
+"both": true,
+"job": false
+},
+"e0111-2": {
+"why": "officer",
+"both": true,
+"job": false
+},
+"e0124-1": {
+"why": "lazy",
+"both": true,
+"job": false
+},
+"e0124-2": {
+"why": "lazy",
+"both": true,
+"job": false
+},
+"e0124-3": {
+"why": "lazy",
+"both": true,
+"job": false
+},
+"e0124-4": {
+"why": "lazy",
+"both": true,
+"job": false
+},
+"e0183-4": {
+"why": "proud",
+"both": true,
+"job": false
+},
+"e0192-2": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e0229-2": {
+"why": "lazy",
+"both": true,
+"job": false
+},
+"e0288-3": {
+"why": "cynical",
+"both": true,
+"job": false
+},
+"e0288-4": {
+"why": "cynical",
+"both": true,
+"job": false
+},
+"e0339-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e0355-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e0425-1": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e0425-3": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e0425-4": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e0452-4": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e0472-1": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0472-2": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0472-3": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0472-4": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0505-1": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e0505-2": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e0505-3": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e0505-4": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e0549-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e0578-2": {
+"why": "pious",
+"both": true,
+"job": false
+},
+"e0578-4": {
+"why": "pious",
+"both": true,
+"job": false
+},
+"e0747-4": {
+"why": "fickle",
+"both": true,
+"job": false
+},
+"e0765-4": {
+"why": "honest",
+"both": false,
+"job": false
+},
+"e0825-1": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0825-2": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0825-3": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0825-4": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e0869-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e0869-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e0869-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e0885-2": {
+"why": "cynical",
+"both": true,
+"job": false
+},
+"e0968-4": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e1011-4": {
+"why": "honest",
+"both": false,
+"job": false
+},
+"e1114-2": {
+"why": "gregarious",
+"both": true,
+"job": false
+},
+"e1131-1": {
+"why": "noble",
+"both": true,
+"job": false
+},
+"e1180-1": {
+"why": "sharp-eyed",
+"both": true,
+"job": false
+},
+"e1180-2": {
+"why": "sharp-eyed",
+"both": false,
+"job": false
+},
+"e1191-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1191-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1191-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1191-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1246-2": {
+"why": "forgetful",
+"both": true,
+"job": false
+},
+"e1315-3": {
+"why": "temperate",
+"both": true,
+"job": false
+},
+"e1327-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1327-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1327-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1327-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1379-1": {
+"why": "soldier",
+"both": true,
+"job": false
+},
+"e1379-3": {
+"why": "soldier",
+"both": true,
+"job": false
+},
+"e1486-4": {
+"why": "forgetful",
+"both": false,
+"job": false
+},
+"e1579-1": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e1579-4": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e1595-1": {
+"why": "thief",
+"both": true,
+"job": false
+},
+"e1655-3": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e1655-4": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e1669-1": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e1669-3": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e1669-4": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e1769-2": {
+"why": "witch",
+"both": true,
+"job": false
+},
+"e1769-3": {
+"why": "witch",
+"both": true,
+"job": false
+},
+"e1769-4": {
+"why": "witch",
+"both": true,
+"job": false
+},
+"e1770-2": {
+"why": "diligent",
+"both": true,
+"job": false
+},
+"e1783-4": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e1819-1": {
+"why": "lazy",
+"both": true,
+"job": false
+},
+"e1819-3": {
+"why": "lazy",
+"both": true,
+"job": false
+},
+"e1824-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1832-1": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e1851-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1851-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1851-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e1899-1": {
+"why": "dutiful",
+"both": true,
+"job": false
+},
+"e1899-2": {
+"why": "dutiful",
+"both": true,
+"job": false
+},
+"e1899-4": {
+"why": "dutiful",
+"both": true,
+"job": false
+},
+"e1955-2": {
+"why": "fickle",
+"both": true,
+"job": false
+},
+"e1955-4": {
+"why": "fickle",
+"both": true,
+"job": false
+},
+"e2069-2": {
+"why": "outlaw",
+"both": true,
+"job": false
+},
+"e2069-3": {
+"why": "outlaw",
+"both": true,
+"job": false
+},
+"e2069-4": {
+"why": "outlaw",
+"both": true,
+"job": false
+},
+"e2131-2": {
+"why": "job",
+"both": false,
+"job": true
+},
+"e2138-1": {
+"why": "officer",
+"both": true,
+"job": false
+},
+"e2138-2": {
+"why": "officer",
+"both": true,
+"job": false
+},
+"e2138-3": {
+"why": "officer",
+"both": true,
+"job": false
+},
+"e2138-4": {
+"why": "officer",
+"both": true,
+"job": false
+},
+"e2192-1": {
+"why": "stubborn",
+"both": false,
+"job": false
+},
+"e2199-1": {
+"why": "craven",
+"both": true,
+"job": false
+},
+"e2199-3": {
+"why": "craven",
+"both": true,
+"job": false
+},
+"e2199-4": {
+"why": "craven",
+"both": true,
+"job": false
+},
+"e2211-1": {
+"why": "joking",
+"both": true,
+"job": false
+},
+"e2211-2": {
+"why": "selfish",
+"both": true,
+"job": false
+},
+"e2211-4": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e2246-1": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e2246-3": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e2246-4": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e2303-1": {
+"why": "mocking",
+"both": false,
+"job": false
+},
+"e2303-3": {
+"why": "scornful",
+"both": false,
+"job": false
+},
+"e2371-3": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e2498-2": {
+"why": "proud",
+"both": true,
+"job": false
+},
+"e2498-3": {
+"why": "proud",
+"both": true,
+"job": false
+},
+"e2648-2": {
+"why": "pious",
+"both": true,
+"job": false
+},
+"e2652-1": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e2652-2": {
+"why": "joking",
+"both": false,
+"job": false
+},
+"e2704-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e2704-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e2704-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e2704-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e2756-1": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e2756-2": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e2756-3": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e2756-4": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e2785-1": {
+"why": "cruel",
+"both": true,
+"job": false
+},
+"e2785-2": {
+"why": "cruel",
+"both": true,
+"job": false
+},
+"e2785-3": {
+"why": "cruel",
+"both": true,
+"job": false
+},
+"e2785-4": {
+"why": "cruel",
+"both": false,
+"job": false
+},
+"e2791-2": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e2791-3": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e2858-1": {
+"why": "pious",
+"both": true,
+"job": false
+},
+"e2858-3": {
+"why": "pious",
+"both": true,
+"job": false
+},
+"e2858-4": {
+"why": "pious",
+"both": true,
+"job": false
+},
+"e2866-1": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e2866-2": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e2866-3": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e2866-4": {
+"why": "deceitful",
+"both": false,
+"job": false
+},
+"e2908-2": {
+"why": "fun",
+"both": false,
+"job": true
+},
+"e2908-4": {
+"why": "fun",
+"both": true,
+"job": true
+},
+"e3006-1": {
+"why": "pious",
+"both": true,
+"job": false
+},
+"e3006-3": {
+"why": "pious",
+"both": true,
+"job": false
+},
+"e3006-4": {
+"why": "pious",
+"both": true,
+"job": false
+},
+"e3203-2": {
+"why": "outlaw",
+"both": false,
+"job": false
+},
+"e3203-3": {
+"why": "outlaw",
+"both": true,
+"job": false
+},
+"e3203-4": {
+"why": "outlaw",
+"both": true,
+"job": false
+},
+"e3220-3": {
+"why": "reckless",
+"both": true,
+"job": false
+},
+"e3247-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3247-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3259-1": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e3280-1": {
+"why": "reckless",
+"both": true,
+"job": false
+},
+"e3280-2": {
+"why": "reckless",
+"both": true,
+"job": false
+},
+"e3280-3": {
+"why": "reckless",
+"both": true,
+"job": false
+},
+"e3280-4": {
+"why": "reckless",
+"both": true,
+"job": false
+},
+"e3341-3": {
+"why": "proud",
+"both": false,
+"job": false
+},
+"e3354-1": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e3354-2": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e3354-3": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e3354-4": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e3357-2": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e3363-1": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e3363-2": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e3440-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3440-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3440-3": {
+"why": "job",
+"both": false,
+"job": true
+},
+"e3456-1": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e3456-3": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e3456-4": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e3579-1": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e3579-2": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e3579-3": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e3579-4": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e3619-1": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e3619-2": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e3619-3": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e3619-4": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e3685-1": {
+"why": "proud",
+"both": true,
+"job": false
+},
+"e3685-2": {
+"why": "proud",
+"both": true,
+"job": false
+},
+"e3773-2": {
+"why": "dutiful",
+"both": true,
+"job": false
+},
+"e3800-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3800-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3800-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3800-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3841-1": {
+"why": "job",
+"both": true,
+"job": false
+},
+"e3841-3": {
+"why": "job",
+"both": true,
+"job": false
+},
+"e3876-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3920-4": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e3927-1": {
+"why": "cynical",
+"both": true,
+"job": false
+},
+"e3927-2": {
+"why": "cynical",
+"both": true,
+"job": false
+},
+"e3934-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e3998-2": {
+"why": "assassin",
+"both": false,
+"job": false
+},
+"e4107-1": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e4107-2": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e4107-3": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e4107-4": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e4127-2": {
+"why": "dutiful",
+"both": true,
+"job": false
+},
+"e4127-3": {
+"why": "dutiful",
+"both": true,
+"job": false
+},
+"e4160-2": {
+"why": "craftsman",
+"both": true,
+"job": false
+},
+"e4209-1": {
+"why": "scientist",
+"both": true,
+"job": false
+},
+"e4209-3": {
+"why": "scientist",
+"both": true,
+"job": false
+},
+"e4233-2": {
+"why": "healer",
+"both": false,
+"job": false
+},
+"e4254-1": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e4254-2": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e4254-4": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e4348-2": {
+"why": "careless",
+"both": true,
+"job": true
+},
+"e4368-1": {
+"why": "diligent",
+"both": true,
+"job": false
+},
+"e4368-2": {
+"why": "diligent",
+"both": true,
+"job": false
+},
+"e4368-3": {
+"why": "diligent",
+"both": true,
+"job": false
+},
+"e4375-1": {
+"why": "tailor",
+"both": true,
+"job": false
+},
+"e4389-1": {
+"why": "stubborn",
+"both": true,
+"job": false
+},
+"e4389-3": {
+"why": "stubborn",
+"both": true,
+"job": false
+},
+"e4389-4": {
+"why": "stubborn",
+"both": true,
+"job": false
+},
+"e4404-2": {
+"why": "greedy",
+"both": true,
+"job": false
+},
+"e4415-1": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e4432-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e4432-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e4528-1": {
+"why": "reckless",
+"both": true,
+"job": false
+},
+"e4595-1": {
+"why": "proud",
+"both": true,
+"job": false
+},
+"e4634-1": {
+"why": "dutiful",
+"both": true,
+"job": false
+},
+"e4640-1": {
+"why": "calm",
+"both": true,
+"job": false
+},
+"e4640-2": {
+"why": "calm",
+"both": true,
+"job": false
+},
+"e4677-1": {
+"why": "soldier",
+"both": true,
+"job": false
+},
+"e4719-1": {
+"why": "joking",
+"both": true,
+"job": false
+},
+"e4719-2": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e4768-1": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e4768-2": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e4768-3": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e4768-4": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e4803-3": {
+"why": "careless",
+"both": true,
+"job": true
+},
+"e4803-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e4814-4": {
+"why": "engineer",
+"both": true,
+"job": false
+},
+"e4849-3": {
+"why": "reckless",
+"both": true,
+"job": false
+},
+"e4849-4": {
+"why": "reckless",
+"both": true,
+"job": false
+},
+"e4930-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e4930-2": {
+"why": "careless",
+"both": true,
+"job": true
+},
+"e4930-3": {
+"why": "greedy",
+"both": true,
+"job": true
+},
+"e5034-4": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e5056-1": {
+"why": "fickle",
+"both": true,
+"job": false
+},
+"e5056-2": {
+"why": "fickle",
+"both": true,
+"job": false
+},
+"e5056-3": {
+"why": "fickle",
+"both": true,
+"job": false
+},
+"e5056-4": {
+"why": "fickle",
+"both": true,
+"job": false
+},
+"e5151-1": {
+"why": "joking",
+"both": true,
+"job": false
+},
+"e5151-2": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e5151-3": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e5151-4": {
+"why": "deceitful",
+"both": true,
+"job": false
+},
+"e5163-1": {
+"why": "chaste",
+"both": true,
+"job": false
+},
+"e5163-2": {
+"why": "chaste",
+"both": true,
+"job": false
+},
+"e5163-4": {
+"why": "chaste",
+"both": true,
+"job": false
+},
+"e5313-1": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e5313-3": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e5313-4": {
+"why": "jailer",
+"both": true,
+"job": false
+},
+"e5446-3": {
+"why": "handler",
+"both": true,
+"job": false
+},
+"e5455-2": {
+"why": "handler",
+"both": false,
+"job": false
+},
+"e6518-4": {
+"why": "hot-tempered",
+"both": true,
+"job": false
+},
+"e6603-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6622-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6623-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6624-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6625-4": {
+"why": "jailer",
+"both": true,
+"job": true
+},
+"e6651-2": {
+"why": "hot-tempered",
+"both": false,
+"job": true
+},
+"e6656-1": {
+"why": "job",
+"both": false,
+"job": true
+},
+"e6657-1": {
+"why": "vengeful",
+"both": true,
+"job": true
+},
+"e6657-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6658-4": {
+"why": "jailer",
+"both": false,
+"job": true
+},
+"e6659-1": {
+"why": "jailer",
+"both": true,
+"job": true
+},
+"e6659-4": {
+"why": "job",
+"both": false,
+"job": true
+},
+"e6666-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6667-1": {
+"why": "jailer",
+"both": true,
+"job": true
+},
+"e6667-3": {
+"why": "job",
+"both": false,
+"job": true
+},
+"e6669-3": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6685-3": {
+"why": "greedy",
+"both": true,
+"job": true
+},
+"e6716-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6717-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6741-3": {
+"why": "mocking",
+"both": true,
+"job": true
+},
+"e6743-4": {
+"why": "job",
+"both": false,
+"job": true
+},
+"e6751-1": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6752-2": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e6754-4": {
+"why": "job",
+"both": true,
+"job": true
+},
+"e0063-4": {
+"why": "officer",
+"both": true,
+"job": false
+}
+}
