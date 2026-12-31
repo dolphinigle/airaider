@@ -150,7 +150,7 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 - **A reference is a `Key<T>`,** so the check before each build finds every dead one by itself, in every table, also in tables made later. **The kind a key points at is declared in the lowest module that must name it,** also when the row and its fields belong to one higher up: Stock's favour names a faction, and so does the Embassy's recipe in Work, though the factions' rows are Factions' *(Claude's)*.
 - **What a building, trait or item can do is a list of abilities in its row,** each a small record a module knows (`Heals`, `Teaches`, `Opens the inventory`). **No name of content stands in code.** A check looks for it.
 - Content is read once at the start and never changes while the game runs.
-- **Three places** *(Claude's)*: `Core` turns files into rows and checks them, without knowing of a disk; `packages/content` reads the folder, holds the words (`Texts`) and says a `Line` in them (`Teller`); `packages/simulation/Modules` is the one list of all modules.
+- **Three places** *(Claude's)*: `Core` turns files into rows and checks them, without knowing of a disk; `packages/content` reads the folder, holds the words (`Texts`) and says a `Line` in them (`Teller`), and takes the big words (`big/`: what people say, their stories, 60 MB) from the disk one at a time (`BigWords`; asked for beside the game, never in the middle of a picture); `packages/simulation/Modules` is the one list of all modules.
 
 ## 6. Around the simulation
 

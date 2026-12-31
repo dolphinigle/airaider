@@ -199,7 +199,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | How well each look suits each of them, 0 to 4 | a grade for each look of the group | `docs/design/look-likes/grades.jsonl` |
 | Sounds a figure can have | lists for each field, other names, stand-ins; the category of each | `experiments/E-0758…/pose-sounds.json`, `list.json` |
 | Voices (377: 165 archetypes, 31 dispositions, him and her where both exist) | clips by kind of noise | `docs/design/voices.md`; recorded so far 242 (1 January), assets `v6/voices/index.json`. One not recorded is silent |
-| Names | 11 lists of the human peoples: men, women, family; five made peoples by parts | `experiments/E-0418…/lists/` (4200; no longer v5's) |
+| Names | 16 lists: men, women, family. The five made peoples' come from the accepted generator, run once; a list has one or more sources there, each with its share | `experiments/E-0418…/lists/` (4200; no longer v5's) |
 | Moves (the 29 abilities), mods, passives, styles, elements | what each does in a fight, as a list of parts that Fight knows ([Fight.md](Fight.md) part 9) | `v5/src/engine/fight` data, `docs/design/combat.md` |
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
 | Injuries | five kinds, attribute, four names each | `content.ts` `INJURY_KINDS` |
@@ -325,7 +325,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 13. **Archetype:** one that has two of their traits; if none, one that has one. Never one that clashes or has the opposite of a trait of theirs. Traits are not rolled again (3817, 3830). *Proud and Zealous: "aesthete" can come. Humble and Zealous: it can't.*
 14. **Look** (3980): below, "Which look". Body type, height and sounds come with it; the height gives Tall or Short.
 15. **Voice** of the first archetype, for a captive or thrall of the disposition. **Life story:** one of the two, by dice.
-16. **Name:** human peoples from lists, given and family name from the same one; the other five made from parts. Never one used in this game (D-1186). *Which list follows the look of step 14 (4200), so a Korean face has a Korean name:*
+16. **Name:** from lists, given and family name from the same one. A source of the list first, by its share; one that has run dry is passed over. Never one used in this game (D-1186). *Which list follows the look of step 14 (4200), so a Korean face has a Korean name:*
 
     | People | The look's heritage → its lists |
     |---|---|
@@ -337,7 +337,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
     - Two lists: one by dice, by how many given names each has.
     - All given names of the list used: the people's other lists, both names from there. All of those too: a used one, with another family name.
     - All family names used: the one dealt longest ago, never always the first.
-    - Wolfkin men: two in three from the accepted names (`own` in `generators.json`), the rest made.
+    - Wolfkin men: two in three from the accepted names, the rest made ones, as the shares of the list say.
 
     *Test:* 1,100 people of one people and gender in one game: no given name twice. Every human look has a heritage of this table, every list named here exists.
 

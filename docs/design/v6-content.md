@@ -19,7 +19,8 @@ content/
   <module>/<kind>.json | .jsonl       the rows: fort/buildings.json, events/events.jsonl
   text/en/<module>/<kind>.json        the words of those rows
   text/en/<module or screen>.json     the lines the code itself asks for
-  text/en/<module>/<kind>/<key>.json  the words of a big kind, a file for each voice or group
+  big/en/<module>/<kind>/<file>.json  the words of a big kind, a file for each voice or group
+  big/about/<module>/<kind>/<file>.json   an `about` too big for the row: only the AI reads it, nobody translates it
   balance.json                        the numbers tools/balance writes
   scenarios/mercenary-company/        the first scenario: its own row, and rows that replace the base's
 tools/content/                        the converters, their lists of old and new names, the check
@@ -29,7 +30,7 @@ tools/content/                        the converters, their lists of old and new
 - Folder = the module that owns the kind; file = the kind, in the plural, small letters and dashes. Part 2 names every one.
 - **`.json`, an array of rows,** where people read and edit whole rows with lists in them (up to a few hundred rows). **`.jsonl`, a row a line,** above that. The check can then name the file and the line of either.
 - **One file a kind, also for the thousands of events and places:** all their rows together are small (events 1.5 MB, places 1.8 MB without words for the artist) and the rules need every row at any time, so they are read at the start.
-- **Words of big kinds are many files,** since only a few are ever wanted at once and all of them are about 73 MB. The split follows who writes them again: a file for each voice (lines), each background (stories), each group of events. They are **never held open:** the build packs each such kind into one file with a list of places in front, and the game reads one text when it needs it.
+- **Words of big kinds are many files,** since only a few are ever wanted at once and all of them are about 73 MB. The split follows who writes them again: a file for each voice (lines), each background (stories), each group of events. They are **never held open:** they lie in a folder of their own, `big/`, a line a key, and the game opens the one file and takes the one text when it needs it (`BigWords` in `packages/content`; a file has about 200 KB, read in a few thousandths of a second). *So the build need not pack them.*
 
 **Keys**
 - Made once from the English name: small letters, everything else becomes one dash, no dash at the ends (`salt scrub` → `salt-scrub`). Where the data have an id already, that is the key (`e0001`, `catkin-man/alchemy-1`).
@@ -39,7 +40,7 @@ tools/content/                        the converters, their lists of old and new
 
 **Words**
 - **A row holds no word the player reads.** Its text key is worked out: kind, key, field (`stock/goods/bread/name`: the way to it, as everywhere). So nobody writes a text key into a row, and a missing text is found by itself.
-- What only the makers or the AI read stays in the row, in the field **`about`** (a good's concept, an epithet's "what is also true"). It is never shown and never translated.
+- What only the makers or the AI read stays in the row (or, where that would be megabytes, in `big/about/`), in the field **`about`** (a good's concept, an epithet's "what is also true"). It is never shown and never translated.
 - **What goes into a text** is written `{A}`, `{B}`, `{f}`, `{g}`, `{nickname}`, `{land}`, `{building:kitchen}` (its name at its tier). A text for a man and one for a woman are two texts, never a pronoun put in.
 - The made-up long language is made by the check from `text/en`, never by hand.
 
@@ -109,12 +110,12 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 
 | Kind → file | Owner | Rows | Where now | Form | The converter changes | State |
 |---|---|---|---|---|---|---|
-| Looks → `units/looks.jsonl` | Units | 6,511 (the 325 of E-0763 have no sprite sheet yet) | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,768) and E-0707 `tables/<race-gender>/rows/` (743); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: the 325 new (B50) |
+| Looks → `units/looks.jsonl` | Units | 6,511 (the 325 of E-0763 have no sprite sheet yet) | *`looks.py`.* The list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,768) and E-0707 `tables/<race-gender>/rows/` (743); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist. Beside it `units/look-grades.jsonl` (a row a group) and `units/heights.json` (Tall and Short) | partly: the 325 new (B50) |
 | Enemies → `fight/enemies.jsonl` | Fight | 4,608 (36 × 128) | E-0654 `table/<kind>.json`; sounds E-0758 `sounds/enemies.json` | json | key `<kind>-<class>-<rank>-<letter>`; keep sex, who, member | ready |
 | Envoys → `factions/envoys.json` | Factions | 72 | `assets:envoys/envoys.json`, `sprites.json`; sounds E-0758 `sounds/envoys.json`; which of the 18 voices, and which clip each line takes: E-0770 | json | | ready, but for the last clips (B39) |
 | **An enemy type's icon and line** → in `fight/enemy-kinds.json` | Fight | 36 | E-0774 `types/table.txt`; pictures `docs/img/concept-art/enemy-type-icons/` | txt | | ready |
-| Voices → `units/voices.json` | Units | 242 of 377 sets, 50 clips each; the last on 3 January | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18) |
-| Sounds and ambiences → `sound/*.json` | the game | 174; 148; 463 recordings | E-0758 `list.json`, `pose-sounds.json`; `assets:sound/sounds.json` | json | a player's own look picks from them by name, so they are content | ready |
+| Voices → `units/voices.json` | Units | 242 of 377 sets, 50 clips each; the last on 3 January | `assets:voices/index.json` | json | *`voices.py`.* "thrall: X" → the disposition's key; how many clips of each kind; the 12 sets of people at curios are left for Quests | partly (B18) |
+| Sounds and ambiences → `sound/*.json` | the game | 174; 148; 463 recordings | E-0758 `list.json`, `pose-sounds.json`; `assets:sound/sounds.json` | json | a player's own look picks from them by name, so they are content. What a figure can have, with the names an AI gives it, the groups of the picker and the stand-ins: `units/figure-sound*.json`, `units/stand-in-sounds.json` | ready |
 | Particle kinds → `effects/kinds.json` | the game | 59 | `docs/design/particles.json` | json | the list `old` stays with the converters | ready |
 
 ### Words
@@ -123,12 +124,13 @@ All go to `text/en/`. "Files" = how many the kind is split into.
 
 | Kind | Owner | Texts | Where now | Files | State |
 |---|---|---|---|---|---|
-| Lines of mercs and thralls | Units | 545,949 (35 MB) | E-0684 `final/` 196 files | 196 | ready |
-| The face of each line | Units | the same order | E-0754 `final/` 196 files | with the lines | ready |
+| Lines of mercs and thralls | Units | 551,971 (36 MB) | E-0684 `final/` 196 files | 196 | ready |
+| The expression of each line | Units | 346,878; the other moments have a clip of their own | E-0754 `final/` 196 files | with the lines | ready |
 | Background stories | Units | 47,880 (9.4 MB) | E-0761 `final/<Background>.json` | 38 | ready |
-| Names of two archetypes | Units | 26,952 | E-0743 `names.json` | 1 | ready |
-| Captives' words at the reveal | Units | 2,668 | E-0756 `lines.json` | 1 | ready |
-| People's names | Units | 52,591; five made peoples by parts | E-0418 `lists/`: the 33 files `northern-`, `western-`, `eastern-`, `southern-…-men`, `-women`, `-family`, and `generators.json` (4200; not v5's) | 1 | ready |
+| Names of two archetypes | Units | 26,952 | E-0743 `names.json` | 165 | ready |
+| Captives' words at the reveal | Units | 2,668 | E-0756 `lines.json` | 29 | ready |
+| What the AI knows of a look: name, kit, face, body, clothes, mark, pose lines | Units | 6,511 (14 MB) | with the looks | 18, in `big/about` | ready |
+| People's names | Units | 11 lists of real names; five made ones, made once from the accepted generator, each source with its share | E-0418 `lists/`: the 33 files `northern-`, `western-`, `eastern-`, `southern-…-men`, `-women`, `-family`; `made/`, and the five `-family` (4200; not v5's) | a row a list, `units/names.json`: a name is dealt by the rules, kept in the save, and the same in every language | ready |
 | Names of attacks | Units | 6,450 first, 83,988 second words | `v5:data/pools/move-modifiers.json`, `move-actions.json` | 1 | ready |
 | Names of foes and bosses | Fight | 35,572; 3,938; 3,600 | `v5:data/pools/foe-names.json`, `boss-names.json`, `boss-descriptors.json`; Fae E-0654 `names/fae.json` | 1 | ready: Unknown's lists give way to the Fae's |
 | Epithets' names | Epithets | 572,664 (9.2 MB) | E-0714 `final/` 4 files | 4 | partly: part 7 |
@@ -259,15 +261,17 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 
 ```json
 {"key": "catkin-man/alchemy-1", "people": "catfolk", "gender": "man", "for": "merc", "skill": "alchemy",
- "background": "cook", "bodyType": "chubby", "height": 182, "suits": ["affably-evil", "airhead", "bard", …],
+ "background": "cook", "bodyType": "chubby", "height": 182, "archetypes": ["affably-evil", "airhead", "bard", …],
  "colours": ["#4b4fa8", "#e39a1f", "#cdeccb"],
- "sounds": {"attack": {"start": "heavy swing", "blow": "smash", "touches": "hollow metal", "along": ["liquid"], "loud": "loud"},
-            "work": "stirring liquid", "work loud": "soft", "work beside": "thick bubbling", "leisure": ""}}
+ "sounds": {"attack": {"start": "start/heavy-swing", "blow": "blow/smash", "touches": "struck/hollow-metal", "along": ["along/liquid"], "loud": "loud"},
+            "work": "effect/stirring-liquid", "workLoud": "soft", "workBeside": "ambience/thick-bubbling"}}
 ```
 
-- `about` holds what the AI needs to write or draw this person again: name ("Catkin syrup brewer"), twist, kit, face, body, clothes, mark, the pose lines.
+- **`archetypes`** in a merc's look, **`dispositions`** in a thrall's: who gets it in its group. What is silent is left out of `sounds`.
+- Its own line ("A jolly, greedy catkin syrup brewer who …") opens a life story, so it is a word: `text/en/units/looks.json`.
+- `big/about/units/looks/catkin-man.json` holds what the AI needs to write or draw this person again: name ("Catkin syrup brewer"), kit, face, body, clothes, mark, the pose lines (the 325 new have none yet).
 - A human look also has `heritage`: Nordic, Slavic, European, Roman, Japanese, Chinese, Korean, Desert, Island, Tribal, Beach, Indian or Mediterranean, read from its name or face (every one has it); the person's name follows it (Units, step 16).
-- "catkin" stays in the key; the people is *Catfolk*. Group names shorten the styles (`thrall-blood`, `two-handed-heavy`): `for` and `skill` or `style` are read from E-0564's fields, never from the key. The five old groups `thrall-melee`, `-ranged`, `-magic`, `-spirit`, `-natural-weapons` fit any style of their class.
+- "catkin" stays in the key; the people is *Catfolk*. Group names shorten the styles (`thrall-blood`, `two-handed-heavy`): `for` and `skill` or `style` (`melee/dual-wield`) are those of the group it stands in in `likes.jsonl`, never read from the key: there the looks of the five old groups `thrall-melee`, `-ranged`, `-magic`, `-spirit`, `-natural-weapons` are dealt out to the styles.
 - **Points and marks** of its 14 poses (hands, feet, held things, what glows) are written by machine: not in this row but in the picture's own data file ([v6-media.md](v6-media.md)). The form: [particles.md](particles.md) section 8.
 
 ### An archetype and its lines
@@ -276,15 +280,17 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 {"key": "aesthete", "traits": ["proud", "zealous"], "clashes": ["humble"], "genders": ["man", "woman"], "disposition": "dramatic"}
 ```
 
-`about`: "Believes the only real crime is ugliness. …". Its lines, `text/en/units/lines/bard.json`: about 300 moments and 50 skills and styles with six moments each, up to three lines for a man and three for a woman:
+`about`: "Believes the only real crime is ugliness. …". Its lines, `big/en/units/lines/bard.json`: about 300 moments and 50 skills and styles with six moments each, up to three lines for a man and three for a woman:
 
 ```json
-{"hired": {"man": [["Really? I had a whole sad ballad ready for a no!", "<face>"], …], "woman": […]},
- "skill/nature/greeting": {"man": [["Is your soil clay? Please say clay. It rhymes with everything!", "<face>"]], …}}
+{"orders/hired": {"man": [["Really? I had a whole sad ballad ready for a no!", "surprised"], …], "woman": […]},
+ "skill/greeting/nature": {"man": [["Is your soil clay? Please say clay. It rhymes with everything!", "asking"]], …},
+ "skill/put-to-work/melee/dual-wield": {"man": [["…"], …], …}}
 ```
 
-- The face stands beside its line, since E-0754 keeps them in the same order in other files; a wrong count stops the converter.
-- "orders/Hired | Kept in Who stays" → the moment's key `hired`; the words after the stroke are for the writer. **The moments are a kind of their own** (`units/moments.json`: key, when it is said), so no screen asks for a moment that has no lines.
+- The expression stands beside its line, since E-0754 keeps them in the same order in other files; a wrong count stops the converter. It is the clip that is heard: `units/noises.json` has the 25 kinds, 19 of which a line can express. **A moment that always sounds the same has its clip in its own row** (put to work: *given a job*), and bare lines; so have the everyday remark and the six of retiring, which nobody read for expressions *(Claude's: telling, pleased, sad)*.
+- `{B}` is the other person of the moment.
+- "orders/Hired | Kept in Who stays" → the moment's key `orders/hired`; the words after the stroke are for the writer. The keys were decided by hand: `tools/content/names/moments.json`. **The moments are a kind of their own** (`units/moments.json`: key, whether mercs, thralls or both say it), so no screen asks for a moment that has no lines.
 - **An archetype and a disposition can have the same name** (brainwashed, obsessive): two kinds, two keys; a disposition's file is `lines/thrall-obsessive.json`.
 - **Three dispositions are gone (point 4044): Broken will, Gagged defiant, Gagged obedient.** They are out of the lines (E-0684, E-0754), the captives' lines (E-0756), the epithets' names (E-0714) and the voices too, since 31 December.
 
@@ -378,7 +384,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | 4 | `units`: skills, peoples, traits, backgrounds, archetypes, dispositions, injuries | 21, 9, 38, 165, 31; both ends of the 12 pairs; each archetype's disposition exists and is none of those that are only picked |
 | 5 | `fight`, `items`, `relics`, `finds` | 36 kinds, 20 classes, 29 abilities; a kind's weight is 0 exactly where it has no picture; 22 battle items; 66 and 2,112; every loot row's thing exists |
 | 6 | `map`, `factions`, `places` | 44, 360, 9; 4,320 and 4,680; ten rooms with a fight or curio and two with a boss a place; each of the 13 things in every place |
-| 7 | `looks` | 6,186 in all six sources (31 December; since then 6,511, and the 325 new ones wait for their sheets and backgrounds); left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every name in `suits` exists |
+| 7 | `looks` | 6,186 in all six sources (31 December; since then 6,511, and the 325 new ones wait for their sheets and backgrounds); left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every archetype and disposition in it exists |
 | 8 | `enemies`, `envoys`, `voices`, `sounds` | 4,608 (128 a kind), 72; 50 clips a set; every sound named in a row is in `sounds.json` |
 | 9 | `texts`: the letters, titles and comments of the retired (their homes, lives and jobs with them); lines with faces, stories, names, quest texts, envoys' words | the counts of part 2; as many faces as lines; a story for every archetype, background, gender, merc and captive |
 | 10 | `events`, `fame`, `news` | 7,337 + 1,118, 342, 758; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left |
