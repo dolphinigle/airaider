@@ -39,7 +39,7 @@
 | `sold` | close | Rare | {name}, {tie}, was sold |  | their portrait |
 | `escaped`: somebody escapes and is not caught | leaver | Legendary | Escaped from the fort |  | own portrait |
 | `escaped` | close | Rare | {name}, {tie}, escaped from the fort |  | their portrait |
-| `retired`: a merc retires | retiree | Rare | Retired from the company |  | the event |
+| `retired`: a merc retires | retiree | Epic | Retired from the company |  | the event |
 | `retired` | close | Rare | {name}, {tie}, retired |  | the event |
 | `returned`: a retired merc comes back | retiree | Rare | Came back from retirement |  | the event |
 | `returned` | close | Rare | {name}, {tie}, came back from retirement |  | the event |
@@ -85,7 +85,8 @@
 | `lesson` | teacher | Common | Taught {name} a lesson in {skill} |  | icon |
 | `level`: a skill reaches 5, 10 or 15 | person | Uncommon | Reached level {level} in {skill} |  | the skill’s icon |
 | `level-high`: a skill reaches 20, 21, 22 and so on | person | Rare | Reached level {level} in {skill} |  | the skill’s icon |
-| `level-first`: the company’s first merc at 10, and at 20, in a skill; in place of the line above | merc | Epic | First of us to reach level {level} in {skill} |  | the skill’s icon |
+| `level-first`: the company’s first merc at 10 in a skill; in place of `level` | merc | Rare | First of us to reach level {level} in {skill} |  | the skill’s icon |
+| `level-first-20`: the company’s first merc at 20 in a skill; in place of `level-high` | merc | Epic | First of us to reach level {level} in {skill} |  | the skill’s icon |
 | `star`: a skill gains a star | person | Rare | Gained a star in {skill} |  | the skill’s icon |
 | `new-skill`: a skill is learned that was not there | person | Rare | Learned a new skill, {skill} |  | the skill’s icon |
 | `award`: an award of the year | winner | Rare | Won the award {award} | for the year before | icon |

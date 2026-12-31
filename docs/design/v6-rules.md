@@ -191,7 +191,7 @@ The whole of it: [memories.md](memories.md).
 
 - **Every merc and thrall has a page of memories, from the first week on. It is there to be read; no number depends on it.** *v5: A plain list.* (336, 4149, 4166)
 - **A memory’s rarity says how often such a thing happens to somebody,** and each person in it has their own: joining is Legendary for the newcomer, Common for the Recruiter. *v5: By stars.* (4153, 4155)
-- **Of the skill levels only 5, 10, 15, 20 and every one after are memories.** The company’s first merc at 10, and at 20, in each skill has an Epic one; reaching 20 or more is else Rare. (4163, 4254)
+- **Of the skill levels only 5, 10, 15, 20 and every one after are memories.** Reaching 20 or more is Rare. The company’s first merc in a skill has a Rare one at 10 and an Epic one at 20. (4163, 4254, 4256)
 - **Every ten years with us is a Rare memory, only the 20th year an Epic one.** (4162, 4255)
 - **The line is made from the facts, without AI,** and says who somebody close was: “Silvan, her husband, came back from retirement”. (4163, 4166)
 - **A memory that always comes with an event shows the event’s picture.** (4160)

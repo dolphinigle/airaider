@@ -146,7 +146,7 @@ None of them is a home step.
 
 | Table | Fields | Today |
 |---|---|---|
-| Kinds of memory | id, role, rarity, line, second line, picture; the tie phrases | [memories.json](../memories.json): 54 kinds, 68 lines, 52 phrases |
+| Kinds of memory | id, role, rarity, line, second line, picture; the tie phrases | [memories.json](../memories.json): 55 kinds, 70 lines, 52 phrases |
 | Small news | which fact, words in capitals, stars, tellings, pictures | E-0553 `small.py`, `heads.py`; the final list `one.jsonl`, `slot` minor: 758 rows of 43 kinds. `n0134`, the wedding, is `off` (4011) |
 | Boxes | word, emblem, pose, which one fact | events.md, "The small news box": eight kinds |
 | Awards | title, which sum, only if | events.md: eight |

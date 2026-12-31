@@ -176,7 +176,7 @@
    "id": "retired",
    "when": "a merc retires",
    "role": "retiree",
-   "rarity": "Rare",
+   "rarity": "Epic",
    "line": "Retired from the company",
    "second": "",
    "picture": "the event"
@@ -594,7 +594,17 @@
   {
    "group": "Growth and fame",
    "id": "level-first",
-   "when": "the company’s first merc at 10, and at 20, in a skill; in place of the line above",
+   "when": "the company’s first merc at 10 in a skill; in place of `level`",
+   "role": "merc",
+   "rarity": "Rare",
+   "line": "First of us to reach level {level} in {skill}",
+   "second": "",
+   "picture": "the skill’s icon"
+  },
+  {
+   "group": "Growth and fame",
+   "id": "level-first-20",
+   "when": "the company’s first merc at 20 in a skill; in place of `level-high`",
    "role": "merc",
    "rarity": "Epic",
    "line": "First of us to reach level {level} in {skill}",
