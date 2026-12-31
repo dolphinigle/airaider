@@ -16,7 +16,7 @@ for m in re.finditer(r'(?m)^### (.+?)(?: \(([^)]*)\))?\n(.*?)(?=^#{1,3} |\Z)', D
 assert len(ENT) == 165 and sum(len(g) for g, _ in ENT.values()) == 315, (len(ENT), sum(len(g) for g, _ in ENT.values()))
 assert all('**Who:**' in t and '**Talks:**' in t for _, t in ENT.values())
 LOOK = {h['home']: h['look'] for h in HOMES}; J = {x['job']: x for x in JOBS}
-HEAD = """You plan a table for a fantasy game about a mercenary company. When a merc retires, a letter comes from them that tells what they do now. **Your table says which new job each kind of person gets.** The letters are written later, from it.
+HEAD = """You plan a table for a fantasy game about a mercenary company. They are all mercenaries: they fought for pay for a living. When one retires, a letter comes from them that tells what they do now. **Your table says which new job each kind of person gets.** The letters are written later, from it.
 
 Here is every kind of person in the game, each with the whole entry from the game's core document. Read them all: who somebody is decides what they would really end up doing.
 
