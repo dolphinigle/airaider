@@ -72,7 +72,7 @@ def twins():
     import concurrent.futures as cf
     from warm_twins import vectors, JUDGE
     from llm import ask, lines
-    E = events(); L = [(f"{e['id']}-{c.get('v') or k}", c['title'], c['text']) for f in ('four', 'one') for l in open(f'table/final/{f}.jsonl') for e in [json.loads(l)] if e.get('src') not in {x['src'] for x in E} for k, c in enumerate(e['cards'], 1)]; base = len(L); L += [(f"{e['src'][6:]}-{c['v']}", c['title'], c['text']) for e in E for c in e['cards']]
+    E = events(); L = [(f"{e['id']}-{c.get('v') or k}", c['title'], c['text']) for f in ('four', 'one') for l in open(f'table/final/{f}.jsonl') for e in [json.loads(l)] if e.get('src') not in {x['src'] for x in E} for k, c in enumerate(e['cards'], 1)]; base = len(L); L += [(f"{e['src'].split('/')[-1]}-{c['v']}", c['title'], c['text']) for e in E for c in e['cards']]
     V = vectors(L); inv = collections.defaultdict(list); out = {}; [inv[w].append((j, x)) for j, v in enumerate(V) for w, x in v.items()]
     for k in range(base, len(L)):
         if len(sys.argv) > 2 and L[k][0] not in open(sys.argv[2]).read().split(): continue  # only these

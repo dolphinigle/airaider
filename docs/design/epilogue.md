@@ -6,14 +6,15 @@
 
 1. **Retiring is a special event in the newspaper,** with a title, the picture of the new home with the merc's own sprite in it (4219), and a letter to click, "Read epilogue" (4214).
 2. **The epilogue begins with a letter from the merc:** what they do now, and thanks, if they have any.
-3. **Under it their memory page,** filtered at Uncommon and rarer; the player can change the filter there ([memories.md](memories.md)).
+3. **Under it their full merc card:** the whole splash, the stats, the bio (4227, 4228).
+4. **Under that their memory page,** filtered at Uncommon and rarer; the player can change the filter there ([memories.md](memories.md)).
 
 ## The paper on that day, and on the day they come back (the designer, 4214)
 
-**Mock: https://claude.ai/artifact/LtXLrvtXwKvJeWt34wX5Kk** (E-0780). *(Claude's)* marks what Claude added.
+**Accepted (4228): https://claude.ai/artifact/LtXLrvtXwKvJeWt34wX5Kk** (E-0780); the pictures and the builder's notes: [concept-art.md](concept-art.md) "A merc retires, and comes back". *(Claude's)* marks what Claude added.
 
-- **It is the week's event, 3★, for every purpose:** paper, old papers, calendar, the year's edition, memories. It takes the event's place, and the queue waits; only a MUST event stands beside it, half each. No BREAKING stamp *(Claude's)*. One merc retires a week at most (4215).
-- **Retires:** headline (the job's title, 4212), three stars, the home with the merc's own sprite at its middle, in the pose of their life (4219), one line of facts, **the letter, which is the button**, and a comment by somebody who stays. The letter is an open envelope: the first lines of the greeting on its sheet, "Read epilogue" and a stamp with their face on it. **Codex designs it later** (4216).
+- **It is the week's event, 3★, for every purpose:** paper, old papers, calendar, the year's edition, memories. It takes the event's place, and the queue waits; only a MUST event stands beside it, half each. No BREAKING stamp *(Claude's)*. One merc retires and one comes back a week at most (4215, 4228).
+- **Retires:** headline (the job's title, 4212), three stars, the home with the merc's own sprite at its middle, in the pose of their life (4219), one line of facts, **the letter, which is the button**, and a comment by somebody who stays. The letter is an open envelope: the first lines of the greeting on its sheet, "Read epilogue" and a stamp with their face on it. **Painted and accepted** (4216, 4228).
 - **Comes back:** "Dagg Is Back!", three stars, the same home with the merc's own sprite stepping out of the picture over its frame, one line, "Low Morale, 16 weeks", their own words and another merc's comment. No button.
 - **Its picture anywhere else** (old papers, memories) is put together the same way: the home with the sprite in it *(Claude's)*.
 - *Claude's, for rare weeks:* one retires and one comes back: half each. In the year's first week it stands where a MUST would, with the year as a band under it.
@@ -519,9 +520,8 @@
 - **AI off, in this order:** the life, one of three by archetype, gender, best skill and that skill under 15 or 15+; the zone, any that has such a home; a greeting and a farewell, one of ten each; three or four memories, the rarest first, one of a kind, shown from the oldest; one of two texts for each. Then {name}, {place}, {skill}, {zone} are filled in. The newspaper's title: one of the job's five (4212), with the name in; on coming back one of the five of the job they leave (4221).
 - **AI on:** titles, letter and comments are the AI's (4223). One call gives job, home (one of the 43), zone, pose and the whole letter. No answer in time, or a home that is not on the list: the way above.
 - **The tables:** jobs and homes (E-0778 `jobs.txt`, `homes.txt`), lives (`lives/`), then the concepts with the pose (`concepts/`, only for the writer; the game needs the pose), then the texts.
-- **Not there yet:** the texts (plan, rows 4 to 8), the pictures, and the concept picture of the epilogue's screen. The screen shows a letter and, under it, the Memories page that is already designed, its filter set to Uncommon and rarer.
+- **Not there yet:** the texts (plan, rows 4 to 8) and the homes' pictures. The screen is accepted: "The paper on that day" above.
 
 ## Still to design
 
-- **The epilogue's own screen: the mock waits for the designer** (4219; press the letter on https://claude.ai/artifact/LtXLrvtXwKvJeWt34wX5Kk, E-0780). *Claude's:* it opens over the paper as one tall sheet that scrolls: the letter on striped letter paper, their picture at home at its top, name, new job and zone, the stamp; under it "Dagg's time with us", the accepted Memories page on All years, Rarity set to "Uncommon and up", its bar staying in sight. Close: the cross, Escape, or a press beside the sheet. The Mail Room can open the same sheet.
 - Letters and visits afterwards: written, one event a home (4199; E-0553 `table/homes/`).
