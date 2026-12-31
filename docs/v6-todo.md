@@ -37,14 +37,13 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 377 sets written (383 before point 4044) from scratch from archetypes.md, 50 clips each, then recorded, best before the price doubles on 1 January 2027 | 377 sets, 18,850 clips, about $8 | recording since 30 December, 132 sets done, in the game's folder as Ogg (`v6/voices`, point 3905); after each batch `tools/voices/to_ogg.py`; rules, kinds of noise and the way of asking accepted on four sets ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)) (point 3839) |
-| B39 | **Voices for the envoys:** ten greetings each for their faction page (five for favour under 10, five from 10 on), and short noises for their lines at a quest's start (FT-178, pt 3881) | 18 voices, about 540 clips; first Haiku reads the 6,300 quest lines | first in the order, folder 5, E-0770: [voices.md](design/voices.md) section 11 |
+| B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 377 sets written (383 before point 4044) from scratch from archetypes.md, 50 clips each, then recorded, best before the price doubles on 1 January 2027 | 377 sets, 18,850 clips, about $8 | recording since 30 December, 230 sets done (31 December), in the game's folder as Ogg (`v6/voices`, point 3905); after each batch `tools/voices/to_ogg.py`; rules, kinds of noise and the way of asking accepted on four sets ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)) (point 3839) |
+| B39 | **Voices for the envoys:** five cool and five warm greetings for their faction page, 24 short noises for their lines at a quest's start (point 4123) | 18 voices, 612 clips: written, matched to the 6,300 lines and tested; the recorder runs and waits for Google's limit of the day (1 January 15:00) | folder 5, [E-0770](../experiments/E-0770-the-voices-of-everybody-but-mercs-and-thralls-envoys-enemies/README.md): [voices.md](design/voices.md) section 11 |
 
 ### Data
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B37 | **Voices for two new dispositions, Protector and Snitch, and two with a new text, Enduring and Still in charge** (pts 3813, 3817). Their looks are done (pt 3980); their 10,768 lines are written and accepted ([E-0684](../experiments/E-0684-every-line-a-merc-or-thrall-says-the-whole-list-for-one-arch/README.md), "B37") | 3 voice sets left: Protector her, Snitch him and her | 5 of 8 recorded (31 December), the 3 are first in the queue of B18; the texts are in [archetypes.md](design/archetypes.md), faces in [archetypes-data.json](design/archetypes-data.json) |
 | B50 | **The sprite sheets of the 325 new characters** (points 3994, 4047) | 325 sheets | folder 5, [E-0763](../experiments/E-0763-328-new-characters-for-the-weak-spots-of-the-cast-246-mercs-/README.md): splashes, rows, backgrounds and who gets them are done, the poses are written; **to resume from 6 January 2027, 11:09 WIB: the seven steps under "Next" in its README** (draw, look, cut, effects) |
 | B32 | **Effect marks on the unit pictures:** where effects, trails and shots start | 6,212 merc and thrall sheets, 4,608 enemies, 72 envoys | *in work*: all three sets: the columns written again by Opus (point 3927), then the marks looked at again (folder 4, E-0738 `again.py`, E-0744 `bulk_units.py`); folder 1 packs them; new units: [unit-art.md](design/unit-art.md) section 8, "The effects of a sprite"; [effect-points.md](design/effect-points.md) |
 | B35 | **All marks in one data form,** old names turned into the new ones | every set above, and the 161 decorations | the form is written: [particles.md](design/particles.md) section 8; the converter is E-0744 `export.py`: fort rooms, lands, quest rooms, curios and decorations done (`effects.json` in `v6/fort/rooms`, `v6/land`, `v6/quests`, `v6/decorations`); mercs, thralls, enemies and envoys written too (E-0744 `raw/game`, one file a sheet, `unitgame.py`); left: what sways on people, when its run ends |
@@ -54,7 +53,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B48 | **Sounds for the other sex of the recruit and captive curios** | 721 | small, any session |
 
 ## C. Future work
 

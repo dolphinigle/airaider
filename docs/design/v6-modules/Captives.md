@@ -94,6 +94,7 @@ The training work is Work's output of the Obedience Classroom, with that buildin
 
 - `FreePens`.
 - `Price`, `Need` (work until fully trained), `Left`, `IsTrained`.
+- **`ListOrder`: every list of captives opens with the newest first** (4127): by Units' `StandingSince`, latest on top; in the same week the dearer first *(Claude's)*. A thrall sent back to the pens counts from that week. It is the order on the screen only.
 - `TrainingOrder`: the captives in the order the work reaches them.
 - `WeeksUntilTrained` for each in that order, `ThisWeek` for the bar.
 - `NotTraining`, with why: marked, being converted, on the run.

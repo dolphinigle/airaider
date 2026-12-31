@@ -109,7 +109,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Looks → `units/looks.jsonl` | Units | 6,511 (the 325 of E-0763 have no sprite sheet yet) | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,768) and E-0707 `tables/<race-gender>/rows/` (743); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: 328 new; marks (B32) |
 | Enemies → `fight/enemies.jsonl` | Fight | 4,608 (36 × 128) | E-0654 `table/<kind>.json`; sounds E-0758 `sounds/enemies.json` | json | key `<kind>-<class>-<rank>-<letter>`; keep sex, who, member | partly: marks |
 | Envoys → `factions/envoys.json` | Factions | 72 | `assets:envoys/envoys.json`, `sprites.json`; sounds E-0758 `sounds/envoys.json` | json | | partly: marks, voices (B39) |
-| Voices → `units/voices.json` | Units | 132 of 377 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18, B37) |
+| Voices → `units/voices.json` | Units | 230 of 377 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18) |
 | Sounds and ambiences → `sound/*.json` | the game | 174; 148; 463 recordings | E-0758 `list.json`, `pose-sounds.json`; `assets:sound/sounds.json` | json | a player's own look picks from them by name, so they are content | ready |
 | Particle kinds → `effects/kinds.json` | the game | 59 | `docs/design/particles.json` | json | the list `old` stays with the converters | ready |
 
@@ -381,7 +381,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | Events' pictures | men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
 | Looks | 328 new (246 mercs, 82 combat thralls; E-0763, table not yet accepted); then `tools/look-likes/likes.py update`, background, sounds, marks | 7 |
 | Marks | `raw:E-0737/data2` (3,599 of 6,222 today), enemies, envoys, curios; form B35 | the media tool |
-| Voices | 245 sets (3 of them B37), envoys (B39), curio people (done); foes have sound effects | 8 |
+| Voices | 147 sets (31 December), envoys (B39), curio people (done); foes have sound effects | 8 |
 
 ## 6. The check before every build
 
@@ -401,7 +401,7 @@ It runs on the result of all layers, in seconds, and names file, line and row. *
 
 ## 7. Missing or contradictory today
 
-Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B37, B39, C1, C2, C28. **Below only what no list has.**
+Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B39, C1, C2, C28. **Below only what no list has.**
 
 | | What | Who | How big |
 |---|---|---|---|
@@ -415,6 +415,5 @@ Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B37, B
 | 8 | **Goal n2,** "Store enough food before winter": enough is nowhere measured | [Records.md](v6-modules/Records.md) | one number |
 | 9 | **The 41 special upgrades** (Medium quests, Strong lean, Do not drop, …) are names without data; what they do is in v5's code and on the modules' pages | the implementor | 41 rows by hand |
 | 11 | **937 older stories have no picture of their own yet** (31 December, beside the men-only and women-only ones being drawn). Every story is meant to have one (4065, [events.md](events.md)); every event has at least one already, but n0863 (a beast handler joins) | folder 2, with B25 | the import leaves such a story out until its picture is there *(Claude's)*, and the check counts them |
-| 12 | **Sounds for the 721 second persons** of the curios: `sounds/curios.json` has only the 4,680 first ones | E-0758 | take the first one's, but for the cry |
 | 13 | **A look's row is spread over six places,** two of them only on this machine (`raw:E-0737/people.json`, `data2`) | converter 7, soon | lost disk = lost list. The finished file belongs in the repo now |
 | 15 | **No list of the screens' own words.** The moments at which somebody speaks are the groups and names in E-0684's files; which one is said when: [Quests.md](v6-modules/Quests.md) rule 34a, [Records.md](v6-modules/Records.md) | the implementor, with the screens | grows with them |

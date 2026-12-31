@@ -19,7 +19,7 @@ Point 3843: design the table (the character voice first, then all the texts) and
 - `table.txt`: one entry a person: `## name | man`, `Voice | the sentence Gemini gets`, then a row a kind of noise, as in E-0749 `sets.txt`. The fights' directions are not written: code adds them.
 - `variety.py`: the checks code can do; its limits stand at the top (*Claude's numbers*).
 - `blind.py SEED`: "guess who": the sets without names, and everybody of their groups to choose from, for a reader (Haiku) -> `raw/blind.txt`.
-- `tab.py`: the tab "The table" of https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz, built by E-0749 `page.py`.
+- `tab.py`: the tab "The table" of https://claude.ai/artifact/QJ7bu8j4NATZmsorYmuDWe, built by E-0749 `page.py`.
 
 ## Result
 
@@ -81,6 +81,8 @@ Not checked: how any of the new sets sounds. Page: tab "All texts" (`texts.py`).
 **The four dispositions of B37 first** (2026-12-31, 01:08; log `raw/voices/b37.log`): their texts were already written from the new personalities, read once more, nothing changed. Marked `first` in `state.json`. In the ten minutes `bulk.py` keeps asking after the day's limit, four new voices got through: Enduring him and her, Protector him, Still in charge her (200 clips, none at fault, $0.10). Still in charge him is the accepted one. Left: Protector her, Snitch him and her, first in the queue at the next run.
 
 **Broken will, Gagged defiant and Gagged obedient are out** (point 4044; 2026-12-31): out of `voices.txt`, `keywords.txt`, `sets/15.txt` and the queue (`state.json`, under `out`), and Broken will, her, out of the assets repo. 377 sets, 132 done.
+
+**31 December, 15:02 to 16:06: 102 more** (log `raw/voices/run.log`), Protector her and Snitch him and her with them, so B37 is recorded. Three clips are marked at fault and are right (two laughs and "Fifty-fifty", which the listener wrote as "50-50"). **Four sets are the wrong sex,** though the sentence and the gender given to Google were right: Loyal retainer her (30 December), Know-it-all, Spoiled rich and Cynic him. Gemini Flash heard it and the pitch agrees (`pitch.py`: 130 Hz for the woman, 288, 242 and 214 for the men; others: men about 113, women about 195). `bulk.py redo` put them aside (`raw/voices-wrong-sex`), out of the game's folder, first in the next run. 230 of 377 done, $5.70 spent.
 
 ## Next
 

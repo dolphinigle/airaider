@@ -25,6 +25,7 @@ def one(n, K):
 K = sorted(P); B = [K[i:i+100] for i in range(0, len(K), 100)]; R = {}
 with ThreadPoolExecutor(8) as ex:
     for r in ex.map(lambda x: one(*x), enumerate(B)): R.update(r)
+R['q103-c3-7-1'] = ['jolly', 'him']; OTHER['q103-c3-7-1'] = 'woman'      # Wriggling sack: a "thing" in the tables, but a laughing elf sits in it
 clash = [k for k in R if OTHER[k] and R[k][1] != {'man': 'her', 'woman': 'him'}[OTHER[k]]]
 for k in clash: R[k][1] = {'man': 'her', 'woman': 'him'}[OTHER[k]]
 (H/'curio-voices.json').write_text('{\n' + ',\n'.join(f' "{k}": {json.dumps(R[k])}' for k in sorted(R)) + '\n}\n')

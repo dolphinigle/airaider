@@ -49,6 +49,8 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Thralls are completely optional: the whole game can be played with only mercs.** The goal “Introduction to thralls” says so in its first line. (4083)
 - **A captive becomes a merc or a thrall in one week.** To a merc in the Training Hall by a merc with Leadership, to a thrall in the Exercise Yard by a merc with Intimidation, one at a time in each, and only with a free bed or cell. *v5: Winning somebody over took weeks and could be refused.* (4088, 4091)
 - **Then they need time to recover: at first half of their work is lost, and half of the Morale or Terror they need. Both wear off evenly.** 8 weeks for a 1★ to 128 for a 5★ with the worst teacher, an eighth of that with the best. Some traits make it longer, shorter, heavier or lighter, and not the same ones for mercs and thralls. The table: [Captives.md](v6-modules/Captives.md) part 10. *v5: No.* (4089, 4091, 4093, 4099)
+- **Everybody has a date: a merc when they joined or were converted, a thrall when they were enthralled, a captive when they became one.** It stands on their page. (4127)
+- **Lists of captives open with the newest first.** *v5: The newest last.* (4127)
 - **Texts about thralls say plainly what happens, as RimWorld does.** (4094)
 - **Only two mercs can marry. A merc and a thrall can be lovers, two thralls never.** *v5: A merc and a thrall could marry.* (4007, 4008)
 - **Nobody is ever a couple with their own family, step-family, or a child they knew as a baby.** One check for everything: the week, the events, the buttons, the AI. (3998, 4001)
