@@ -235,7 +235,7 @@ The names of the workshops are v5's. The bonus itself is given by Factions. A pl
 
 Nothing.
 
-- **Two settings change what the dice do** and so stand in the state: how common each orientation is (Units' `SetOrientations`) and men or women switched off in the game's pictures (Units' `SetShownPeople`; 273, 3845). The second also settles a child's gender (Units, "A child of two mercs"); your three people are of the gender you wish, whatever it says. The Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
+- **Three settings change what the dice do** and so stand in the state: whether couples get children (Relations' `SetChildren`, on at the start; 4272), how common each orientation is (Units' `SetOrientations`) and men or women switched off in the game's pictures (Units' `SetShownPeople`; 273, 3845). The last also settles a child's gender (Units, "A child of two mercs"); your three people are of the gender you wish, whatever it says. The Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
 - **"Before Begin" is a state without a company.** Every view must bear a state with no units and no rooms; `Draft` present means: only the pages of the start can be shown.
 
 ## 13. Questions for the designer

@@ -351,7 +351,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 **A child of two mercs** (3998, 4001; two of one sex too, 4257; [family.md](../family.md) "Who the child is"): **rolled at the birth into a ticket** (4032), made into a merc at the return. At the birth the same steps in the same order, but
 
 - 2: each attribute is one or the other parent's own rolled number, by a coin (`Attributes`, before race, traits, injuries and relics, so nothing counts twice).
-- 3: the people by a coin between the two; gender even, or the only one the player shows.
+- 3: the people by a coin between the two; gender even, or the only one the player shows; **two men always a son, two women always a daughter, whatever is shown** (4270).
 - 4, 5: every skill with a star of both parents is a lean of 50% at that parent's star; one that both have gets two throws, the higher star first. If more came through than step 4 threw, they all stay (7 at most, the highest); if fewer, the rest is thrown as for anybody.
 - 8: always a background that fits; never the 10% that fit none.
 - 10, 11: every body trait, mark, personality and mood of both parents is a lean of 50%; of two opposites a coin takes one; never more than step 10 and 11 allow. What is still open is thrown as for anybody. *(Claude's)* Not Scarred: nobody is born with it. Orientation is thrown as for anybody.

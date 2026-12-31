@@ -112,7 +112,7 @@ The designer: "player (avatar) can also get married and player can choose their 
 2. **Love Interest.** On a merc's card the player names one merc as the avatar's Love Interest. It raises their chemistry and makes the two meet more at the end of the week. *Claude's numbers:* chemistry +5, and one sure meeting every week; an ordinary match is then friends in about 8 weeks, while two people who really clash may never be. One at a time; it can be moved or taken back at any time, at no cost.
 3. **Propose.** Once they are Friends (opinion 20), the button becomes Propose, and it skips straight to the wedding: no lovers, no engagement. *Claude's:* the answer is always yes, and the wedding is the next event in the queue.
 4. **No divorce for the player's couple, for now** ("Lets not implement divorce for now too complicated"; *Claude's reading:* the mercs' own divorce, built in v5, stays). The player's couple is never lovers, so there is no break-up either (the designer, 2026-12-30: "player skip the lover stage and just go to marraige. otherwise will have to do breakups etc which is anoying"): no trouble, no news of it, whatever their opinion. *Claude's:* only if the spouse leaves the company does the marriage end, and the avatar is single again.
-5. **Children only when the player wants them: the switch "Try for a child" on the Character screen** (the designer, 4009). Off: no chance of a pregnancy. On: the same chance as for the mercs, whether or not a couple of mercs has a child. *Claude's:* off at the start; shown once the avatar is married to somebody of the other gender; switching it off changes nothing about a child already on the way.
+5. **Children only when the player wants them: the switch "Try for a child" on the Character screen** (the designer, 4009). Off: no chance of a pregnancy. On: the same chance as for the mercs, whether or not a couple of mercs has a child. *Claude's:* off at the start; shown once the avatar is married, to somebody of either gender (4257); switching it off changes nothing about a child already on the way.
 - **Marriage is for mercs only** (the designer, 4007: "marriage is mercs only, you cant marry thralls"): no thrall or captive can be the Love Interest, and none marries anybody.
 - *Claude's:* only a single merc can be chosen, never kin (rule 1); while chosen, that merc has no other romance.
 - **The same gender too** (the designer, 4006: "yes player can marry samge gender"). *Claude's:* the merc's orientation has to fit (straight, gay, bisexual; an asexual merc can be chosen by nobody), and the card says why when it does not; the wedding events have a story for two men and one for two women (4011).
@@ -122,6 +122,9 @@ The designer: "player (avatar) can also get married and player can choose their 
 | Event | Stars | One for each | How many |
 |---|---|---|---|
 | Pregnancy | 3★ | people of the father × people of the mother; two stories each (point 4022) | 81 |
+| **Ritual,** in the pregnancy's place for two husbands or two wives | 3★ | pair of peoples, in either order; one story for two men, one for two women | 45 |
+| **Birth, two husbands or two wives:** goes on with their ritual | 4★ | the same; never the child's people (4279) | 45 |
+| **First birthday, two husbands or two wives** | 3★ | the same | 45 |
 | Birth | 4★ | people of the father × of the mother × of the child, who has the people of one of them (point 4027) | 153 |
 | **Your child:** the birth when one parent is the avatar, in place of the one above; the player names the child in it (point 4034) | 4★ | husband or wife × people of the spouse × people of the child; the avatar is not in the picture | 162 |
 | First birthday, the child is sent away | 3★ | people of the father × of the mother × of the child (point 4028) | 153 |
@@ -136,7 +139,7 @@ The stars are the designer's (point 4031).
 
 | Event | The parents who are with us | All other mercs |
 |---|---|---|
-| Pregnancy | +10, 16 weeks | nothing |
+| Pregnancy, or the ritual | +10, 16 weeks | nothing |
 | Birth | +10, 16 weeks | +3, 4 weeks |
 | First birthday | +10, 16 weeks | nothing |
 | Return | +10, 16 weeks | +3, 4 weeks |
@@ -162,7 +165,7 @@ The designer (4032, 4033): "the baby is ROLLED on birth and has to be stored som
 **For the implementor: this page is the why, the module pages are the how.** Tables, commands, facts and tests: [Relations.md](v6-modules/Relations.md) (nearly all of it), [Units.md](v6-modules/Units.md) "A child of two mercs", [Events.md](v6-modules/Events.md) parts 5 and 10, [Quests.md](v6-modules/Quests.md) `Seat`, [Views.md](v6-modules/Views.md) (the buttons and the switch).
 
 1. **Kin check** in one place, asked by romance, weddings, pregnancy, the Love Interest button, the casting of every event, and the facts the AI is given. A test tries every tie of the tree, step-family and those who knew the child as a baby included, and must find none that can pair up.
-2. **Pregnancy as a state of a couple:** mother, father, the week it began; the weekly chance; the limit: one couple of mercs and the avatar's own.
+2. **Pregnancy as a state of a couple:** mother, father, the week it began; the weekly chance; for two of one sex the ritual in its place, with nobody who carries; the setting that switches all of it off; the limit: one couple of mercs and the avatar's own.
 3. **The count of weeks:** birth at +9, first birthday at +16 more, return at +60 to 120 more, kept in the save, each put into the event queue on its week, and counted from the week the event before was shown.
 4. **The bonus** to chemistry and opinion while pregnant, and the smaller one that stays.
 5. **Off quests** in the last 3 weeks, said on her card.

@@ -194,8 +194,8 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** the session: a row a save with fort, name, day, week, gold, mercs, version; automatic ones marked. **Sends:** nothing: the session's own doing. **Full:** the list is recycled; the pictures of the forts come from the loader.
 
 **Options** · step 2 the box, 7 whole · `screens/dialog-4-options` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
-- **Reads:** Profile; difficulty; how common each orientation is; whether men and women are shown.
-- **Sends:** `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`; all else goes to the Profile.
+- **Reads:** Profile; difficulty; how common each orientation is; whether men and women are shown; whether couples get children.
+- **Sends:** `LowerDifficulty`, `NameCompany`, `SetFlag`, `SetOrientations`, `SetShownPeople`, `SetChildren`; all else goes to the Profile.
 
 **AI credit** · step 7 · `ai-credit-guide/01-on-the-bar` to `ai-credit-guide/11-first-start` · [AI credit](concept-art.md#ai-credit-notes-for-the-v6-implementor); prices [ai-credit.md](ai-credit.md)
 - **Reads:** credit left, what each kind used this week, the switches, packs, History (the session and the server; Asks for what is running).
@@ -598,7 +598,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `LetGo`, `Stay` on a captive; `Dismiss`, `Stay` on a merc | the button turns into the other, with the stamp | as on Who stays |
 | `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` | a merc's page, one button in one place | "Love Interest", then "Propose" with why not; a small heart when chosen |
 | `SetTryForAChild` | the avatar's Character page | one of its switches (4009) |
-| `SetOrientations`, `SetShownPeople` | Options | rows: seven steps each (4077); two switches |
+| `SetOrientations`, `SetShownPeople`, `SetChildren` | Options | rows: seven steps each (4077); two switches; one switch, "Pregnancy and children" (4272) |
 | none: the name of the music playing | the fort, above the unit cards at the right end (`screens/fort-10-music-name`); the quest, top left (`screens/midquest-16-attack-bars`) | title and artist, small, white with a black edge, no box; a switch in Options hides it (4151, 4152) |
 | `SetFlag`, `NameCompany` later | Options, "Company" | the page of the new company as a dialog |
 | `Drop` | Character, while something is drawn | "Stop" beside the progress |
