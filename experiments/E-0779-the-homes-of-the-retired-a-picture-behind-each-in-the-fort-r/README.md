@@ -30,6 +30,5 @@ The designer (D-1103 point 4197): the 43 homes get pictures in the same style as
 
 ## Next
 
-1. The designer looks at the 43 rewritten rows; their yes goes into `art-table.json` as `approved`.
-2. From 6 January 2027, 11:09 (Codex was at 99% on 31 December), on the designer's word: the rest, 42 drawings with the Bakery again, about a minute each.
-3. *Claude's idea, open:* the same empty picture also serves the newspaper's event of retiring, which saves 43 pictures.
+1. From 6 January 2027, 11:09, on Codex: the other 42 with the Bakery again, about a minute each (`draw.sh <home> raw/plan/person.png`; the gate is open, 4203). A few first, shown, then the rest. Haiku looks at each.
+2. The same picture, empty, is the newspaper event's (4203).
