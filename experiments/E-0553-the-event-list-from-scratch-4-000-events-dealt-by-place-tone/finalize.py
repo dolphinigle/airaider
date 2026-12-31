@@ -119,4 +119,5 @@ if __name__ == '__main__':
     subprocess.run([sys.executable, 'retro_apply.py', 'apply'], check=True, stdout=subprocess.DEVNULL)  # 785 goods events give something else (D-1103 points 3979, 3984); left out until 2026-12-31, a new run lost them
     import brainwashed; brainwashed.put_in()  # Brainwashed is a spell (D-1103 point 4045)
     import cruel; cruel.put_in()  # the cruelty tags, and the stories taken out (the designer, 2026-12-31)
+    import gentle_in; gentle_in.put_in()  # the new stories in their place (D-1103 points 4066 to 4070)
     subprocess.run([sys.executable, 'weights.py'], check=True, stdout=subprocess.DEVNULL)  # how likely each random event is (points 3984, 3985)
