@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can one screen serve mercs, thralls, captives and the retired, with cards by default and rows as today, and what does each kind of card look like?
 verdict:                  # one line, filled in when done: the answer
-decisions: [D-1103]       # points 4173, 4176
+decisions: [D-1103]       # points 4173, 4176, 4180
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -16,21 +16,21 @@ D-1103 point 4173, the designer: "make them all have cards and rows ui, with car
 
 ## Setup
 
-No drawing. People, icons, top bar from E-0776 (the Roster's), captives E-0723's, figures v6's own sprites, rooms E-0691, signs E-0685. `nice python3 mock/build.py [code]` builds `raw/play/`; `node mock/look.cjs merc thrall,pass captive retired merc,rows` shoots and measures, `node mock/page.cjs` clicks through (both through `../E-0674-*/heavy.sh`). Page: https://claude.ai/artifact/3ArFW5iBnJ5utR417sEp2i (slug `11925299-915c-48a3-a4a0-c9da9d21b267`).
+No drawing. The Roster and the captive list are the accepted mocks (E-0773 `raw/play`), patched by `mock/build.py`; `mock/cards.js` and `cards.css` add the cards; the Mail Room is E-0776's. Figures: v6's own sprites; rooms E-0691; signs E-0685. `nice python3 mock/build.py [code]` builds `raw/play/`; `node mock/look.cjs roster 'roster+[data-tab=thrall]' captives roster#rows` shoots and measures, `node mock/page.cjs` clicks through (both through `../E-0674-*/heavy.sh`). Page: https://claude.ai/artifact/3ArFW5iBnJ5utR417sEp2i (slug `11925299-915c-48a3-a4a0-c9da9d21b267`). The first round, one screen with five tabs and headings on the cards: `raw/old/`.
 
 ## Result
 
-*All Claude's, to be judged:*
+Round 2, after point 4180. *Claude's, to be judged, where the designer did not say it:*
 
-- **One card, one row, one open page in the code (`card`, `row`, `open` in `mock/people.js`); a kind (`KIND`) is only its paper, its heading, its corner, its three facts and its buttons.** The same places everywhere: rarity strip, picture, level, name, people, stars, traits, attributes, skills; the corner at the upper right.
-- **The picture needs no drawing:** the unit's own sprite, at work in their room; without a job, resting in the Common Room; a captive in the Prison; the retired in their new home (epilogue.md).
-- **Merc, registration form:** printed blue lines, the workplace as a round stamp, all alike. **Captive, writ of sale:** old paper, the price on a red wax seal. **Thrall, two ideas:** a page of a rulebook in a leather cover, or a punched work card. **Retired:** the letter.
-- **No buttons on a card:** a press opens it at the right, where the buttons are (as 4173 has it for the letters). In the rows a captive's two icons stay.
-- **Tabs:** Everybody (mercs and thralls, today's Roster), Mercs, Thralls, Captives, Retired; a press on a skill shows who has it, best first. Six whole cards or nine rows fit.
-- The away stamp stands on the picture.
+- **Three menus, one card in the code (`pcard`):** the Roster (Everybody, Mercs, Thralls; never captives or retired), the captive list, the Mail Room. "Cards | Rows" in the bar, cards first; the rows are the accepted tables, untouched.
+- **A card has everything its row has:** strip, level, name, people, XP, weeks to recover, workplace or where they are, traits, attributes, skills with stars, Morale or Terror, relic (at the picture's lower left), hurt, AWAY / BUSY / SOLD. A captive's: how it stands, training with its weeks, price or the request that pays more, whether it is marked for sale.
+- **The picture needs no drawing:** the unit's own sprite at work in their room; no job, resting in the Common Room; a captive in the Prison.
+- **A press on a card opens it at the right,** the accepted card there, unchanged (mercs and thralls: Open; captives: Sell, Let go, Make a thrall, Win over), on the kind's paper.
+- **Told by the look alone:** merc, a white form with blue printed boxes and a paper clip, the workplace stamped on; thrall, brown board with a corner cut off and holes along the foot; captive, dark-edged torn parchment, ribbon, the price on the wax seal; retired, the letter.
+- **Six whole cards in the Roster,** four and a half in the captive list (its foot stays), nine to ten rows.
 
-**Checks:** nothing leaves its card, row or page and no text lies on another in any of the eight views; every button of `page.cjs` works. Haiku: registration form and work card read at once, the writ too; the rulebook looked like the form in another colour, so it got its cover and rings.
+**Checks:** nothing leaves its card and no text lies on another; every button in `page.cjs` works. Haiku gave the likeness 4 to 6 of 10 (form 5, work card 6, writ 4): CSS paper; the painting is to give them the real one.
 
 ## Next
 
-1. The designer's choice for the thrall, and their changes. 2. ONE painting with the new kinds side by side, in the letters' hand (Codex is nearly used up). 3. Notes in concept-art.md; the Roster's and captive list's notes then point here.
+1. The designer's look. 2. Only when the screens are right, ONE painting with the new kinds together, in the letters' hand (Codex is nearly used up). 3. Notes in concept-art.md for the Roster and the captive list.
