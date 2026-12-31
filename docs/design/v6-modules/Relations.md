@@ -347,7 +347,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 > *Ann leaves in week 90 too:* `ChildLost`; nobody comes in 145.
 > *Ann is dismissed in week 37:* the child goes with her; no birth. She goes after this module's step of 37, so other couples throw again at the end of 38.
 
-**Kin** (448, 449): a merc who is hired, or a captive who is kept, is family of a merc of the same race and the same people with a chance of **8%** (`kinChance`). Which merc: evenly. As what: brother or sister 5, cousin 4, parent, child, uncle or aunt, nephew or niece 1 each, grandparent, grandchild ½ each. Somebody born here is never the merc it hangs on: a new brother or sister of theirs would be a baby nobody saw *(Claude's)*. Missing relatives between them are made up, with names from Units (`DealName`). The newcomer takes the family's last name. No such merc in the company: nothing.
+**Kin** (448, 449): a merc who is hired, or a captive who is kept, is family of a merc of the same race and, for humans, the same `NameList` with a chance of **8%** (`kinChance`). Which merc: evenly. As what: brother or sister 5, cousin 4, parent, child, uncle or aunt, nephew or niece 1 each, grandparent, grandchild ½ each. Somebody born here is never the merc it hangs on: a new brother or sister of theirs would be a baby nobody saw *(Claude's)*. Missing relatives between them are made up, with names from Units (`DealName`). The newcomer takes the family's last name. No such merc in the company: nothing.
 
 > *Example of a weight:* the sum is 14, so a brother or sister in 5 of 14 cases, 36%.
 
