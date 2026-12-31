@@ -19,7 +19,7 @@ public sealed class PackedFiles : IMediaSource, IDisposable
         }
     }
 
-    public int Count => _files.Count;
+    public IEnumerable<string> Keys => _files.Keys;
 
     public MediaFile? Find(string key) =>
         _files.TryGetValue(key, out var file) ? new MediaFile(file.Entry.Width, file.Entry.Height, () => Read(key, file.Pack, file.Entry)) : null;

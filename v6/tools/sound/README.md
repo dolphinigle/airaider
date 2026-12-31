@@ -1,6 +1,6 @@
 # The v6 sound guide
 
-What to build is in [the sound design](../../../docs/design/sound.md): every moment, its sound, its timing and level. This page is the data, the files and how to change them. Nothing plays them in v6 yet.
+What to build is in [the sound design](../../../docs/design/sound.md): every moment, its sound, its timing and level. This page is the data, the files and how to change them.
 
 ## What is here
 
@@ -26,15 +26,9 @@ In `v6/apps/game/sound/`, written by `export.mjs` but for the three it names bel
 
 The recorded voices are in the media repo too, at `v5/public/audio/voice/<set>/<clip>.ogg`, a set being `<archetype>--<man|woman>` or `thrall-<temperament>--<man|woman>`: `base`, `happy`, `angry`, `surprised`, `hurt`, `attack`, and two takes each of `job`, `quest` and `thanks`.
 
-## In Godot
+## In the game
 
-Suggestions, not tested here:
-
-- `AudioStreamRandomizer` in its "random, no repeats" mode covers several takes. Set each play's pitch and volume from the sound's own ranges on the player (`pitch_scale`, and `volume_db` through `linear_to_db`).
-- Make one `Effects` and one `Ambience` bus beside the music director's. Muffling is a low-pass on a bus, so give indoor weather and thunder a bus of their own (`Ambience Indoors`) and crossfade to it over 0.5 s.
-- Turn looping on for every sound with `loop`; the files loop clean.
-- The music director plays on its own bus: a `tune` lowers that bus while it lasts.
-- Keep the choice of a sound (a pure function: moment and words in, names, pitches and volumes out) apart from the playing, so it can be tested without audio. v5's `labels.ts`, `stepSound` and `takeOf` are that half.
+`v6/apps/game/Sound/SoundPlayer.cs` plays them, from `v6/content/sound/sounds.json`, which `python3 v6/tools/media/sound_lists.py` makes out of `sounds.json` here and the content's sounds in the assets repo. It draws take, pitch and volume, muffles land and weather under a roof, keeps a crowd down, and lowers the music under a `tune`. Which sound a moment has is not its business: that is `Playback`'s table.
 
 A good first slice: one quest of one location. Its background, weather and footsteps, then a curio check, then one fight.
 

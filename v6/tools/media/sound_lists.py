@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Joins today's lists of sounds and music into the game's two tables, and stops when a file is missing or belongs to nothing:
+
+    content/sound/sounds.json       every sound: the older set (interface, fights, steps, weather) and the 509 of the content
+    content/sound/recordings.json   every piece of music that plays, where it plays, and its credit
+
+Run again when the assets repo has new sounds, or library.json new music. Never edit the two tables by hand.
+"""
+import glob
+import json
+import re
+from pathlib import Path
+
+V6 = Path(__file__).resolve().parents[2]
+ASSETS = Path("/mnt/work/airaider/assets/v6")
+OLDER, CONTENT, MUSIC = ASSETS / "apps/game/sound/audio", ASSETS / "sound", ASSETS / "apps/game/music/audio"
+PLACES = glob.glob(str(V6.parent / "experiments/E-0676-*"))[0]
+OLD_LANDS = {"mountains-frozen-north": "mountains", "caves-undercity": "caves"}
+
+read = lambda path: json.loads(Path(path).read_text())
+key = lambda name: re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+percent = lambda pair: [round(x * 100) for x in pair]
+unused = lambda folder, used, but=lambda name: False: [
+    f for f in sorted(str(p.relative_to(folder)) for p in folder.rglob("*.ogg")) if f not in used and not but(f)]
+
+
+def write(name, rows):
+    rows.sort(key=lambda row: row["key"])
+    assert len({row["key"] for row in rows}) == len(rows), f"{name}: a key stands there twice"
+    text = "[\n" + ",\n".join("  " + json.dumps(row, ensure_ascii=False) for row in rows) + "\n]\n"
+    (V6 / "content/sound" / name).write_text(text)
+    print(f"{name}: {len(rows)} rows")
+
+
+def sounds():
+    rows, used = [], set()
+    licences = read(V6 / "apps/game/sound/SOURCES.json")
+    for name, old in read(V6 / "apps/game/sound/sounds.json").items():
+        if name.startswith("amb:"):  # v5's backgrounds of its places; each place of v6 has its own three lists of ambience
+            continue
+        used.update(old["files"])
+        rows.append({"key": key(name), "files": [f"sound/game/{Path(f).stem}" for f in old["files"]], "bus": old["bus"],
+                     "volume": percent(old["volume"]), "pitch": percent(old["pitch"]), "loop": old.get("loop", False),
+                     "tune": old.get("tune", False), "licences": licences[name]["licence"]})
+    beds = lambda name: name.startswith("bed-")
+    assert not (left := unused(OLDER, used, beds)), f"no sound uses {left}"
+    assert all((OLDER / f).exists() for f in used)
+    used = set()
+    for name, new in read(CONTENT / "sounds.json").items():
+        pool, plain = name.split("/", 1)
+        used.update(new["files"])
+        rows.append({"key": f"{pool}/{key(plain)}", "files": [f"sound/{f.removesuffix('.ogg')}" for f in new["files"]],
+                     "bus": "ambience" if pool == "ambience" else "effects", "volume": [90, 100],
+                     "pitch": [100, 100] if pool == "ambience" else [95, 105], "loop": new["loop"], "tune": False,
+                     **({"plays": new["plays"]} if "plays" in new else {}), "licences": sorted(set(new["made of"].values()))})
+    assert not (left := unused(CONTENT, used)), f"no sound uses {left}"
+    assert all((CONTENT / f).exists() for f in used)
+    write("sounds.json", rows)
+
+
+def recordings():
+    library = read(V6 / "apps/game/music/library.json")
+    rows = {}
+
+    def plays(piece, where, what):
+        row = rows.get(piece["id"])
+        if row is None:
+            row = rows[piece["id"]] = {
+                "key": piece["id"], "title": piece["title"], "artist": piece["artist"], "start": round(piece.get("entry_seconds", 0) * 1000),
+                "licence": piece["license"], "licenceAt": piece.get("license_url", ""), "source": piece["source"], "credit": piece.get("credit_note", "")}
+        row.setdefault(where, []).append(what)
+
+    for piece in library["hold"]:
+        for season in piece["seasons"]:
+            plays(piece, "home", season)
+    for piece in library["victory"]:
+        plays(piece, "victory", OLD_LANDS.get(piece.get("terrain"), piece.get("terrain", "anywhere")))
+    for raiders, piece in library["raid"].items():
+        plays(piece, "raid", raiders)
+    scores = {score["id"]: score["battle"] for score in library["quest"]}
+    plays(scores[library["routes"]["stronghold"]], "raid", "anybody")
+    number = {place: next(iter(curios.values()))["sheet"][:4] for place, curios in read(f"{PLACES}/points.json").items()}
+    for place, picture in number.items():
+        row = read(f"{PLACES}/final/{place}.json")
+        land = {v: k for k, v in OLD_LANDS.items()}.get(key(row["land"]), key(row["land"]))
+        enemy = "unknown" if row["enemy"] == "Fae" else key(row["enemy"])  # v5 hid who they were
+        plays(scores[library["routes"][f"{land}/{enemy}"]], "quests", picture)
+    for row in rows.values():
+        for where in ("home", "victory", "raid", "quests"):
+            if where in row:
+                row[where].sort()
+        assert (MUSIC / f"{row['key']}.ogg").exists(), row["key"]
+    assert sum(len(row.get("quests", [])) for row in rows.values()) == 360
+    write("recordings.json", list(rows.values()))
+    names = {key: key for key in sorted(rows)}  # which of the files are packed
+    (V6 / "tools/media/names/music.json").write_text(json.dumps(names, indent=1) + "\n")
+    left = unused(MUSIC, {f"{k}.ogg" for k in rows})
+    print(f"{len(left)} recordings play nowhere and stay out")
+
+
+sounds()
+recordings()

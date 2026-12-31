@@ -54,6 +54,12 @@ public sealed partial class PictureLoader(IMediaSource files, PictureLimits limi
             _shelf.Fit(limits.Open, _needed.Concat(_held.Select(p => p.Shown)).ToHashSet());
     }
 
+    public override void _ExitTree()
+    {
+        _opener.Want([]);
+        _shelf.Fit(0, new HashSet<Copy>());
+    }
+
     internal void Plan() => _plan = true;
 
     internal bool IsOpen(Copy copy) => _shelf.Has(copy) || _broken.Contains(copy);

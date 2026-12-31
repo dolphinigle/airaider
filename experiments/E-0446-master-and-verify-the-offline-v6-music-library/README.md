@@ -20,7 +20,7 @@ Source recordings, credit and license links and SHA-256 source fingerprints are 
 
 Run the full-file decode and EBU R128 meter on every compressed master. The [measurements](masters.txt) give duration, integrated loudness and true peak. Compare every output with its source duration. Check routing against the canonical terrain roster.
 
-Import the production Godot scene in the [disposable test host](../../v6/tools/music/test/run.sh), export a PCK, then run the PCK from its own directory. Use Godot 4.5.1 .NET on Ubuntu. Check room continuity, season-specific entrances, repeat prevention, named-site terrain resolution, all ten fight tracks, cancelled fades, the ambience interval, long combat and credits. Capture the Music bus after a hold-to-battle transition has finished fading. Measuring inside the fade initially gave a near-silent buffer, so the steady-state check clears that buffer before sampling a full second.
+Import the production Godot scene in the disposable test host (removed 2027-01-01 with the old music director), export a PCK, then run the PCK from its own directory. Use Godot 4.5.1 .NET on Ubuntu. Check room continuity, season-specific entrances, repeat prevention, named-site terrain resolution, all ten fight tracks, cancelled fades, the ambience interval, long combat and credits. Capture the Music bus after a hold-to-battle transition has finished fading. Measuring inside the fade initially gave a near-silent buffer, so the steady-state check clears that buffer before sampling a full second.
 
 ## Result
 

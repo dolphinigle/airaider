@@ -50,7 +50,7 @@ internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
     {
         while (Next() is { } copy)
         {
-            var image = Open(copy);
+            var image = Open(files, copy);
             var bytes = image is null ? 0 : 4L * image.GetWidth() * image.GetHeight();
             lock (_lock)
                 _waiting += bytes;
@@ -70,7 +70,8 @@ internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
         }
     }
 
-    private Image? Open(Copy copy)
+    /// <summary>Reads and opens one picture and makes it ready; null when the file is broken.</summary>
+    public static Image? Open(IMediaSource files, Copy copy)
     {
         var shrink = copy.Shrink;
         MediaFile? file = null;

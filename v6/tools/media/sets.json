@@ -87,6 +87,16 @@
     { "set": "map", "group": "paper", "from": [
       { "folder": "repo/docs/img/concept-art/world", "files": "(world-map-full)\\.webp", "key": "map/world" }
     ] },
+    { "set": "tables", "group": "sound", "from": [
+      { "folder": "repo/v6/content/sound", "files": "(.+)\\.json", "key": "tables/$1" }
+    ] },
+    { "set": "sound", "group": "sound", "from": [
+      { "folder": "assets/sound", "files": "(.+)\\.ogg", "key": "sound/$1" },
+      { "folder": "assets/apps/game/sound/audio", "files": "((?!bed-).+)\\.ogg", "key": "sound/game/$1" }
+    ] },
+    { "set": "music", "group": "music", "from": [
+      { "folder": "assets/apps/game/music/audio", "files": "$1.ogg", "key": "music/$1", "names": "names/music.json" }
+    ] },
     { "set": "voices", "group": "voices", "from": [
       { "folder": "assets/voices", "files": "(.+)\\.ogg", "key": "voices/$1" }
     ] }
