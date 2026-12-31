@@ -22,8 +22,10 @@ Point 4082: list what is left of the voices, put it into the core document, show
 
 ## Result
 
-- **Four groups:** envoys 18 voices, enemies 106, people at curios 24, cheers mixed from those; 2,052 clips, $4.97 at the prices of January 2027.
+- **Four groups:** envoys 18 voices, enemies 58 (106 before point 4101), people at curios 12, no cheers; `count.py` has the clips and the price.
 - **Found on the way:** the men of the dragonkin have the library's dragon cry and the women a person's voice (107 enemies): both count as people here. Point 3881 and FT-178 disagreed about the envoys at a quest's start; the later one holds. The two cheers of the plan had no home since point 3928.
+
+- **Enemies speak once a fight** (point 4101): battle cry, or the boss's threat; hurt and big blow are out, the fall is a sound effect. Looked up for it: hits on enemies are done (63 recordings, `v6/sound/struck`); cries and falls were never made for v6, v5's stood in.
 
 ## Next
 
