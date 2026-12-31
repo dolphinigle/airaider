@@ -1,0 +1,40 @@
+# The Holiday Room: people without a job go on vacation
+
+**A new building for v6, accepted by the designer on 31 December 2026 (D-1103 point 4154).** Whoever is on vacation costs almost nothing, so spare people can be kept. *(Claude's)* marks a detail Claude settled.
+
+**Why:** a spare merc eats a full share and makes nothing: at level 6 about 58% of what a worker makes, at level 21 about a third (balance.md R31, R39). With the room the player can keep people for other quests, and old favourites, though the manpower limit lets only some work. The brakes: few slots, wages, beds and cells, the room's own place and price.
+
+## The rule
+
+- **Names:** Holiday Room (tiers 1 to 3), Suite (tiers 4 to 6; so *Royal Suite* at tier 5). Upgrade: **Thralls Welcome.**
+- **Each tier gives one vacation slot, tier 1 too.** So 4 at release and 6 once tiers 5 and 6 are designed (FT-072).
+- **A slot holds one merc or two thralls** (a thrall takes half, as with manpower).
+- **Only mercs at first.** *Thralls Welcome*, bought at tier 2, lets thralls in.
+- **On vacation:**
+  - they use 95% less of every need: a merc 0.05 of a good instead of 1.00 (0.01 WP instead of 0.19), a thrall 0.06 instead of 1.29;
+  - their Morale or Terror is as if they had got everything, so they come back at the level they left;
+  - they get no XP from anything, so they don't level;
+  - a thrall's Defiance doesn't count;
+  - a merc still gets their wage.
+- **They still count as idle,** with a vacation icon on them wherever they are shown.
+- **Other idle people cost what they cost today,** and idle thralls keep their full Defiance. (A 50% cut for everybody idle was in the first idea; the designer took it out.)
+- **More idle people than slots:** whoever has been idle longest goes first. In the room the player swaps who is on vacation.
+
+## Details *(Claude's)*
+
+- **Idle** = no job, not on a quest or a loan, not in a lesson, not in a bed of the Infirmary. Captives never count.
+- Nobody works in the room, and it has no toggles.
+- Who is chosen stays until they get something to do or the player swaps them. Equally long idle: the first by number. No dice, so the forecast and the week agree.
+- An odd half slot stays free when only mercs are waiting.
+- The 95% comes last, as a factor of its own after thrift, events and difficulty, never added to their shares. *Test:* a merc on Normal (75%): 1.00 × 0.75 × 0.05 = 0.04 of a good. A thrall on Hard without other shares, at a full Control share: 1.29 × 0.95 × 0.05 = 0.06.
+- Those on vacation may stand in the room in their leisure pose; every merc and thrall has one.
+
+## Still to make
+
+| What | Note |
+|---|---|
+| Its place in the plan of v6 | folder 1, in 2.0: the building and its upgrade (Fort), who is idle and who has a slot (Work), use, Defiance and Morale (Needs), no XP (Units), the room's screen and the icon (Views) |
+| Balance | on paper: price of the building, its tiers and *Thralls Welcome*; Prestige held |
+| Concepts, one sentence a tier | in E-0648 `tiers.txt`, shown to the designer first ([place-art.md](place-art.md)) |
+| Pictures | the room at tiers 1 to 4, its two woodcuts, its icon, the vacation icon |
+| Its short text, and what the upgrade says | with the concepts |
