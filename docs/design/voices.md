@@ -183,7 +183,7 @@ The bar for all others. The direction stands in brackets; the fights have those 
 | Hurt | "Ngh!" "Agh!" "Gah!" | "Ngh!" "Argh!" "Gah!" | "Ngh!" "Argh!" "Oof!" | "Ngh!" "Agh!" "Gah!" |
 | Knocked out | "This isn't... over..." | "Told you... so..." | "Fetch... my doctor..." | "I won't... kneel..." |
 
-Hear them: https://claude.ai/artifact/FcBcK6gW4qDBqBZcP5Ddnz
+Hear them: https://claude.ai/artifact/QJ7bu8j4NATZmsorYmuDWe
 
 ## 9. Recording
 
@@ -224,10 +224,11 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 
 **The procedure, each time new sets are recorded:**
 
-1. `python3 tools/voices/to_ogg.py`; it must say "0 at fault".
-2. Commit and push in `~/airaider/assets`.
-3. The other folders share the one copy on this machine: they see new clips at once, the first time after a `git pull` (it makes the link).
-4. When all 377 are in: the WAVs to Google Drive with the `cleanup` skill (set `v6-voices-wav`), a row in [archive.md](../archive.md).
+1. In E-0751: `python3 bulk.py report`. If "other sex" names a set, `python3 pitch.py SET`; when it says WRONG, `python3 bulk.py redo SET`: it is recorded again, first in the next run (4 of 234 on 31 December).
+2. `python3 tools/voices/to_ogg.py`; it must say "0 at fault".
+3. Commit and push in `~/airaider/assets`.
+4. The other folders share the one copy on this machine: they see new clips at once, the first time after a `git pull` (it makes the link).
+5. When all 377 are in: the WAVs to Google Drive with the `cleanup` skill (set `v6-voices-wav`), a row in [archive.md](../archive.md).
 
 *The loudness numbers are Claude's, taken from the first 34 sets; nobody has heard them in play yet. To change them: `KIND` and `LOUD` in the tool, then `--again`.*
 
@@ -281,5 +282,5 @@ The calendar, goals, menus, the opening story, the stories in the paper, clients
 
 ## 12. Still open
 
-- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and being recorded (point 3885), 132 done by 31 December; Google allowed about 95 new voices that day. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
+- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and being recorded (point 3885), 230 done by 31 December; Google allowed about 95 new voices that day. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
 - **A voice for one merc, made in the game's menu** and paid from the AI credit (C43): Gemini too *(Claude's reading)*.
