@@ -4,7 +4,7 @@ One battle between a squad of up to three and up to three foes.
 
 Uses: Core, Units, Items.
 
-**Sources:** v5 `engine/fight/sim.ts`, `index.ts`, `foes.ts`, `edge.ts`, `steps.ts`, `abilities.ts`; numbers in `params.ts` `P.fight`, `P.foes`, `P.items`; [combat.md](../combat.md), [damage-types.md](../damage-types.md), [enemy-types.md](../enemy-types.md), [v6-build.md](../v6-build.md) section 5; [v6-rules.md](../v6-rules.md). "(n)" is a point of D-1103, "R99" a rule of [balance.md](../balance.md). *(Claude's)* marks what I settled for the builder. **Built** (`v6/packages/simulation/Fight`), all but the making of foes (rules 26 to 34) and the signs on a card (41). 600 fights thrown at random and fought by v5's own code go the same way in ours, to the tenth of a second and the hit point (`V5FightsTests`; `tools/content/v5/fights.mts`).
+**Sources:** v5 `engine/fight/sim.ts`, `index.ts`, `foes.ts`, `edge.ts`, `steps.ts`, `abilities.ts`; numbers in `params.ts` `P.fight`, `P.foes`, `P.items`; [combat.md](../combat.md), [damage-types.md](../damage-types.md), [enemy-types.md](../enemy-types.md), [v6-build.md](../v6-build.md) section 5; [v6-rules.md](../v6-rules.md). "(n)" is a point of D-1103, "R99" a rule of [balance.md](../balance.md). *(Claude's)* marks what I settled for the builder. **Built** (`v6/packages/simulation/Fight`). 600 fights thrown at random and fought by v5's own code go the same way in ours, to the tenth of a second and the hit point (`V5FightsTests`; `tools/content/v5/fights.mts`).
 
 ## 1. In one sentence
 
@@ -30,11 +30,11 @@ None. The player picks squad, order and items before; that belongs to Quests.
 | Call | Does | Asked by |
 |---|---|---|
 | `FighterOf(unit, item)` | Builds one fighter from Units and Items, with all their HP. It looks at no `Duty` and no picked squad, so it serves a squad that is only being tried | Quests, Views |
-| `DealFoes(dice, kind, level, difficulty, place in the quest)` | A fight's foes, by rules 26 to 34 | Quests, when it deals a card |
+| `DealFoes(dice, plan)`; the `FightPlan`: kind, difficulty, level, how many go, which fight of how many, with an elite or not, the quest's own chance | A fight's foes, by rules 26 to 34 | Quests, when it deals a card |
 | `Fight(bout, luck)` → `BattleRecord` | The battle with all its blows | Quests |
 | `TryFight(bout, luck)` | The same without the list of blows: for the success chance with `Luck.Average` | Quests |
 | `ExpectedBonus(difficulty, level)` | What an ordinary squad has more than its skill by then | Fight, Quests |
-| `Match(unit, quest facts)` | The signs "good against" and "bad against" on a card, each with its reason | Views |
+| `SignsOf(unit, kind, mods, pack)`, `AnswerTo(mod, pack)` | The signs "good against" and "bad against" on a card, each with its reason; which item of the pack answers a mod | Views |
 
 *(Claude's)* **The making of foes belongs here,** not in Quests: it needs every number a battle needs, and must change with them.
 
@@ -83,8 +83,8 @@ Max HP is a `Stat` of Units, `Hp` (50 a WP, Constitution +1% a point from 10); a
 | Value | How |
 |---|---|
 | `FighterOf` a unit | rules 1 to 6; the unit's page shows damage a second, cooldown and hit from it |
-| `Match` | rule 41 |
-| `Length`, `Strength` of a foe line | only for the balance's own checks |
+| `Edge` | rule 32: for squad size, foes and fights, how the last fight ends for both at once; kept |
+| what blow by blow wastes, by a foe's cooldown | rule 32; kept |
 
 ## 8. In the week
 
@@ -184,8 +184,8 @@ The item that answers also gives the squad × 1.8225 damage. (`t4Gain`) Only its
 30. **The fight's budget** = squad size × what an ordinary merc of that level does in a second (with the relic, mods and items they should have by then, `P.foes.eLevels`) × the length: 10 s, an easy leader 12, a boss 20 × the quest's own chance (0.95 to 1.05; the reward moves with it). Easy: × 0.8 to 1 on top.
 31. **Shared among the foes** by version (1, 1.5, 2), mods and a chance of 0.9 to 1.1; each turns its share into HP and damage after its archetype.
 32. **How hard they hit:** so that ordinary fights cost 15% of the squad's HP and the last one would just be the end of an ordinary squad, less 15% (`edgeMargin`). Worked out by a walk through "who falls when" (`edge.ts`), with the first acts and wasted overkill taken off (`steps.ts`).
-33. *Test (by hand; check once against v5 before it becomes a test):* easy, Lv 1, one of ours, one foe: Balanced Fighter, elite, Tough 1★, Potent, all chances in the middle, easy factor 0.9. Budget 1 × 5 × 12 × 0.9 = 54. HP 52 (54 less what the squad's late first act costs), hit 6, with Potent 6.6, every 2 s.
-34. **The foes are dealt with the card and never change after.** A condition of +25% raises their HP only, so the fight lasts longer and hurts more by the same share (R117). *Test:* 52 HP becomes 65; the hit stays.
+33. *Test, by hand:* easy, Lv 1, one of ours, one foe: Balanced Fighter, elite, Tough 1★, Potent, all chances in the middle, easy factor 0.9. An ordinary squad has half a mod by then, so 5% more: 5.25 × 12 × 0.9 = 56.7. HP 54.6 (what the squad's late first act costs, 0.4 s, comes off), hit 6.77 every 2 s. *Test against v5:* the foes of 600 fights as v5's own code made them; ours have the same HP, hits and times, to a thousandth (`V5FoesTests`; `tools/content/v5/foes.mts`). *Test of the point of it:* an ordinary squad wins 300 usual fights and loses 11 to 19% of its HP on average.
+34. **The foes are dealt with the card and never change after.** A condition of +25% raises their HP only, so the fight lasts longer and hurts more by the same share (R117). *Test:* 54.6 HP becomes 68.25; the hit stays. **Which of those drawn it is** is dealt with it: of a sex the player wants to see (where a class has only the other, that one), and no two alike in one fight *(Claude's)*.
 
 **What "no decimals" and "jumping" change, and how each rule stays the same** *(all Claude's)*
 
@@ -209,7 +209,7 @@ The item that answers also gives the squad × 1.8225 damage. (`t4Gain`) Only its
 **The success chance** (what Fight gives to it; the rest in [Quests.md](Quests.md) part 10, "The success chance")
 
 40. **Luck is taken in one of two ways:** *thrown*, or *average*: every hit is worth its average (hit × (1 + critical chance)), and each foe's first act comes at half its longest wait. The same code, so it can't drift from the real fight. *Test:* hit 11 with 5%: 11.55. Foe of 2 s: first at 667 ms, so 0.7 s.
-41. **The signs on a card** say only what the rules above say: type weak or resisted, half through Ethereal, Thorns, a mod an item in the pack answers. (`fight/matchup.ts`)
+41. **The signs on a card** say only what the rules above say: type weak or resisted, half through Ethereal, Thorns and Mirrored, and for the other classes that these do nothing to them. A mod that an item in the pack takes away has none. (`fight/matchup.ts`; its "keeps the squad standing" is out: no rule says it, *Claude's*)
 
 **For screens and sounds**
 

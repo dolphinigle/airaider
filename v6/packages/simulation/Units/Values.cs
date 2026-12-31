@@ -81,6 +81,9 @@ public static class Residence
 /// <summary>What somebody is like and what they can do.</summary>
 public static class Nature
 {
+    /// <summary>Whom the player wants to see in the game's own pictures: enemies, people in curios.</summary>
+    public static Seq<Gender> ShownPeople(this Reading reading) => reading.Of(UnitState.Settings.Part).Shown;
+
     public static ImmutableSortedDictionary<Key<Skill>, OwnSkill> SkillsOf(this Reading reading, Id<Unit> unit) => reading.Row(UnitState.Skills.Table, unit) ?? throw new InvalidOperationException($"{unit} has no skills.");
 
     public static Attack AttackOf(this Reading reading, Id<Unit> unit) => reading.Row(UnitState.Attacks.Table, unit) ?? throw new InvalidOperationException($"{unit} has no attack.");

@@ -46,6 +46,9 @@ public sealed record FightNumbers(
     Share BigBlow,
     Share MediumBlow) : IRow<FightNumbers>
 {
-    /// <summary>How long a move takes, of the usual time.</summary>
-    public Share PaceOf(Move move) => move.Speed switch { Speed.Slow => Slow, Speed.Quick => Quick, _ => Share.All };
+    /// <summary>What somebody whose skill works at this level does in a second.</summary>
+    public Amount DamageAt(Share level) => Damage * (Share.All + DamageEachLevel * (level - Share.All));
+
+    /// <summary>From one act with this move to the next, before its mods.</summary>
+    public Time CooldownOf(Move move) => Cooldown * move.Speed switch { Speed.Slow => Slow, Speed.Quick => Quick, _ => Share.All };
 }

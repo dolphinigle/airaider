@@ -12,12 +12,12 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `attacks.py` | moves, mods, passives, kinds of damage, styles | v5's lists |
 | `fort.py` | buildings, upgrades, decorations, the fort's numbers | v5's lists, Fort.md part 9, names from E-0648, the assets' `decorations.json`, E-0758 |
 | `work.py` (after `fort.py`) | recipes, the numbers of work | v5's lists, which hold the paper's numbers |
-| `fight.py` (after `attacks.py`) | the numbers of every fight and what an ordinary squad has by then, the 20 classes of foes, the 21 mods of foes, the 36 kinds, the 4,608 drawn enemies, what foes and bosses are called | enemy-classes.json, enemy-types.md, v5's lists, E-0654, E-0758, E-0774 |
+| `fight.py` (after `attacks.py`) | the numbers of every fight and of the making of foes, what an ordinary squad has by then, the four difficulties, the 20 classes of foes, the 21 mods of foes, the 36 kinds, the 4,608 drawn enemies, what foes and bosses are called | enemy-classes.json, enemy-types.md, v5's lists, E-0654, E-0758, E-0774 |
 | `items.py` | items, battle items with what each does | v5's lists, Items.md, names of upgrades from E-0648 |
 | `relics.py` (after `fort.py`, `units.py`) | effects, relics, their tags | Relics.md part 9, E-0660 `table.json` |
 | `captives.py` | how long a captive needs, what traits change of it, prices, who teaches what | Captives.md part 10 |
 | `relations.py` | what traits do to feelings | v5's lists, family.md |
-| `quests.py` (after `fight.py`) | the map: countries, lands, kinds of land and of place, weathers; the 360 places with rooms and curios; the four difficulties, the mixes, what may lie on the quests; voices of people at curios; all words of the places, the notices, what envoys say, who asks (`big/en/`) | world-map.json, Quests.md rule 7, E-0676, E-0683, E-0700, E-0725, E-0758, E-0770, v5's `quest-givers.json` |
+| `quests.py` (after `fight.py`) | the map: countries, lands, kinds of land and of place, weathers; the 360 places with rooms and curios; the mixes, what may lie on the quests; voices of people at curios; all words of the places, the notices, what envoys say, who asks (`big/en/`) | world-map.json, Quests.md rule 7, E-0676, E-0683, E-0700, E-0725, E-0758, E-0770, v5's `quest-givers.json` |
 | `factions.py` (after `fort.py`, `quests.py`, `looks.py`) | the nine factions, their 72 envoys, the envoys' voices; who they are, for the AI (`big/about/`) | Factions.md part 9, factions.artifact.html, v5's lists, E-0725, E-0758, the assets' `envoys/`. *Again as the envoys' voices are recorded* |
 | `looks.py` | looks, how well each suits whom, heights; a look's own line; what the AI must know of it (`big/about/`) | E-0564, E-0707, E-0710, E-0737, E-0758, `docs/design/look-likes/`. *Again when the last 325 have their sheets* |
 | `voices.py` | voices, the sounds a figure can have, the stand-ins | the assets' `voices/index.json`, E-0758. *Again as voices are recorded* |

@@ -10,5 +10,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Update="v5-fights.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="v5-foes.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

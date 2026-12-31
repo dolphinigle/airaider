@@ -10,7 +10,7 @@ internal sealed partial class Battle
 
     private readonly record struct Landed(Amount Damage, Amount Before, Amount Blocked, Match Match, bool IsKill);
 
-    private Landed Hurt(Combatant one, Combatant by, Product blow, Key<DamageKind>? element, How how)
+    private Landed Hurt(Combatant one, Combatant by, Unrounded blow, Key<DamageKind>? element, How how)
     {
         Match match = one.IsOurs || element is null ? Match.Usual : element == _kind.WeakTo ? Match.Weak : element == _kind.Resists ? Match.Resisted : Match.Usual;
         blow = one.IsOurs ? blow : OnFoe(one, by, blow, match, how);
@@ -33,7 +33,7 @@ internal sealed partial class Battle
         return new(damage, before, blocked, match, one.Hp == Amount.Zero);
     }
 
-    private Product OnFoe(Combatant foe, Combatant by, Product blow, Match match, How how)
+    private Unrounded OnFoe(Combatant foe, Combatant by, Unrounded blow, Match match, How how)
     {
         blow = blow * _mods.SquadHits * foe.Takes * match switch { Match.Weak => _numbers.Weak, Match.Resisted => _numbers.Resisted, _ => Share.All };
         foreach (TakesLess less in _mods.TakeLess)
@@ -120,7 +120,7 @@ internal sealed partial class Battle
         Combatant worst = one.Venoms[0].By;
         foreach (Venom venom in one.Venoms)
         {
-            Amount damage = Hurt(one, venom.By, Product.Of(venom.Next()), venom.By.Fighter?.Element, How.Venom).Damage;
+            Amount damage = Hurt(one, venom.By, Unrounded.Of(venom.Next()), venom.By.Fighter?.Element, How.Venom).Damage;
             if (damage > most) (most, worst) = (damage, venom.By);
         }
         one.Venoms.RemoveAll(venom => venom.IsPaid);
@@ -137,7 +137,7 @@ internal sealed partial class Battle
         List<Struck>? struck = _blows is null ? null : [];
         foreach (Combatant foe in Standing(_foes).ToArray())
         {
-            Landed landed = Hurt(foe, thrower, Product.Of(_bomb), bomb.Damage, How.Bomb);
+            Landed landed = Hurt(foe, thrower, Unrounded.Of(_bomb), bomb.Damage, How.Bomb);
             struck?.Add(Tell(thrower, foe, landed, isCritical: false, hasMore: false));
             After(foe, thrower);
         }

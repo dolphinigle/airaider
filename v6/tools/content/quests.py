@@ -2,7 +2,6 @@
 """The map, the 360 places with their rooms and curios, what may lie on the quests, and all that is said about them (after fight.py):
 
     content/quests/*.json, places.jsonl       weathers, countries, kinds of land, lands, kinds of place, places, mixes, conditions, voices of people at curios
-    content/fight/difficulties.json
     content/big/en/quests/places/<place>      what its rooms and curios are called, what is done there and how it looks after
     content/big/en/quests/notices/<place>     what stands on the notice: from ordinary people ("people") and from each faction
     content/big/en/quests/openings/<place>    what an envoy says as the squad sets out, with its expression, in the order of the notices
@@ -45,9 +44,6 @@ GENDER = {'him': 'man', 'her': 'woman'}
 def small_tables():
     write_rows('quests/weathers.json', [{'key': one, 'heard': sound(None, f'wx-{one}') if one != 'clear' else None} for one in WEATHERS], expect=13)
     write_words('quests/weathers.json', {one: {'name': name} for one, name in WEATHERS.items()})
-    mults = PARAMS['quest']['mult']
-    write_rows('fight/difficulties.json', [{'key': one, 'order': order, 'items': share(PARAMS['foes']['pack'][one] - 1)} for order, one in enumerate(sorted(mults, key=mults.get), 1)], expect=4)
-    write_words('fight/difficulties.json', {one: {'name': one.capitalize()} for one in mults})
     # Quests.md rule 1: "| Light hard; Hard | medium, hard; two medium, hard | Hard Quests |". v5 quest/board.ts has the same.
     mixes = [('Easy', 'easy', []), ('Light medium', 'medium', ['medium']), ('Medium', 'medium', ['medium'] * 2), ('Light hard', 'hard', ['medium', 'hard']), ('Hard', 'hard', ['medium', 'medium', 'hard']),
              ('Light nightmare', 'nightmare', ['medium', 'medium', 'hard']), ('Nightmare', 'nightmare', ['medium', 'hard', 'hard'])]

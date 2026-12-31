@@ -25,7 +25,7 @@ internal sealed class Venom(Combatant by, Amount inAll, int seconds)
         return Until(++_paid) - before;
     }
 
-    private Amount Until(int paid) => Product.Of(inAll).Times(paid, seconds).ToAmount();
+    private Amount Until(int paid) => Unrounded.Of(inAll).Times(paid, seconds).ToAmount();
 }
 
 /// <summary>Somebody in the middle of a fight, on either side: one move, one clock, and what lies on them just now. It changes all the time, and nobody outside the battle ever sees it.</summary>
@@ -80,7 +80,7 @@ internal sealed class Combatant
     public bool IsHurt => Hp < MaxHp;
 
     /// <summary>A number made larger by the share of HP they have lost: with a size of 90%, by 45% at half their HP.</summary>
-    public Product ByLostHp(Product number, Share size) => number + (number * size).Times((MaxHp - Hp).Hundredths, MaxHp.Hundredths);
+    public Unrounded ByLostHp(Unrounded number, Share size) => number + (number * size).Times((MaxHp - Hp).Hundredths, MaxHp.Hundredths);
 
     /// <summary>Whether they have less of their HP left than another of theirs.</summary>
     public bool IsWorseOffThan(Combatant other) => (Int128)Hp.Hundredths * other.MaxHp.Hundredths < (Int128)other.Hp.Hundredths * MaxHp.Hundredths;

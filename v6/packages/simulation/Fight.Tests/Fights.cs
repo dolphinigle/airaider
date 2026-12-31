@@ -16,7 +16,10 @@ internal sealed class GivenLuck(params Time[] first) : Luck
 /// <summary>Fights with round numbers, and what happens in them in few words.</summary>
 internal static class Fights
 {
-    public static readonly TestGame Game = Company.New();
+    // Test classes run side by side, and a game is for one at a time.
+    private static readonly ThreadLocal<TestGame> Own = new(() => Company.New());
+    public static TestGame Game => Own.Value!;
+
     public const string Squad1 = "S1", Squad2 = "S2", Squad3 = "S3", Foe1 = "F1", Foe2 = "F2", Foe3 = "F3";
 
     /// <summary>A wizard, for whom it makes no difference where they stand.</summary>

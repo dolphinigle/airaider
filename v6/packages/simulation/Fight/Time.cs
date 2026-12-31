@@ -25,7 +25,7 @@ public readonly record struct Time(int Milliseconds) : IComparable<Time>, IWhole
     public bool IsWholeSecond => Milliseconds % PerSecond == 0;
 
     /// <summary>What comes together in this while, at so much a second.</summary>
-    public Product Of(Amount eachSecond) => Product.Of(eachSecond).Times(Milliseconds, PerSecond);
+    public Unrounded Of(Amount eachSecond) => Unrounded.Of(eachSecond).Times(Milliseconds, PerSecond);
 
     /// <summary>What a share grows to in this while, at so much a second.</summary>
     public Share Of(Share eachSecond) => new(Rounding.Divide((Int128)eachSecond.Parts * Milliseconds, PerSecond));

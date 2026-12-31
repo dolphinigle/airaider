@@ -39,7 +39,7 @@ internal sealed partial class Battle
         _squad = [.. bout.Squad.Select((fighter, number) => Ours(reading, fighter, new(Side.Squad, number)))];
         Combatant[] first = [.. Standing(_squad)];
         Amount together = first.Aggregate(Amount.Zero, (all, one) => all + one.Damage);
-        _damageOfOne = first.Length == 0 ? Amount.Zero : Product.Of(together).Times(1, first.Length).ToAmount();
+        _damageOfOne = first.Length == 0 ? Amount.Zero : Unrounded.Of(together).Times(1, first.Length).ToAmount();
         _foes = [.. bout.Foes.Select((foe, number) => OfFoes(reading, bout, foe, new(Side.Foes, number)))];
         _regenerates = _damageOfOne * _mods.Regenerate;
         _drinks = _mods.DrinkLife == Share.None ? Share.None : _mods.DrinkLife * (Share.All + reading.ExpectedBonus(bout.Difficulty, bout.Level));
@@ -130,7 +130,7 @@ internal sealed partial class Battle
 
     private Combatant Ours(Reading reading, Fighter fighter, Who who)
     {
-        Product Times(Amount number) => fighter.Factors.Aggregate(Product.Of(number), (all, factor) => all * factor.Times);
+        Unrounded Times(Amount number) => fighter.Factors.Aggregate(Unrounded.Of(number), (all, factor) => all * factor.Times);
         return new()
         {
             Who = who,

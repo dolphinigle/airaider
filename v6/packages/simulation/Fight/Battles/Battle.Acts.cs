@@ -30,9 +30,9 @@ internal sealed partial class Battle
     }
 
     /// <summary>What a plain hit of theirs does just now.</summary>
-    private Product HitNow(Combatant one)
+    private Unrounded HitNow(Combatant one)
     {
-        Product hit = Product.Of(one.Hit) * (Share.All + one.Strength.At(_now)) * (Share.All - one.Weakness.At(_now));
+        Unrounded hit = Unrounded.Of(one.Hit) * (Share.All + one.Strength.At(_now)) * (Share.All - one.Weakness.At(_now));
         hit = one.IsOurs ? hit * (Share.All + PlaceOf(one)) : hit * FoesByNow;
         foreach (Seq<MovePart> parts in new[] { one.Move.Does, one.OfMods })
             foreach (MovePart part in parts)
@@ -60,7 +60,7 @@ internal sealed partial class Battle
     }
 
     /// <returns>Whom it struck who still stands.</returns>
-    private List<Combatant> Strike(Combatant one, Combatant[] others, Product hit, bool isCritical, List<Struck>? struck, List<Done>? done)
+    private List<Combatant> Strike(Combatant one, Combatant[] others, Unrounded hit, bool isCritical, List<Struck>? struck, List<Done>? done)
     {
         List<Combatant> stand = [];
         int reach = one.Move.Reach switch { Reach.Front => 1, Reach.All => others.Length, _ => Math.Min(2, others.Length) };
@@ -68,8 +68,8 @@ internal sealed partial class Battle
         {
             Combatant other = others[at];
             if (other.IsDown) continue;
-            Product onThis = Of<HarderOnHurt>(one).Aggregate(hit, (all, harder) => other.ByLostHp(all, harder.Size));
-            Product blow = onThis * (at == 1 && one.Move.Reach == Reach.FrontAndNext ? one.Move.HitOnNext : one.OfHit);
+            Unrounded onThis = Of<HarderOnHurt>(one).Aggregate(hit, (all, harder) => other.ByLostHp(all, harder.Size));
+            Unrounded blow = onThis * (at == 1 && one.Move.Reach == Reach.FrontAndNext ? one.Move.HitOnNext : one.OfHit);
             bool hasMore = AModWorks(one, other, isFirst: at == 0);
             Landed landed = Hurt(other, one, blow, one.Fighter?.Element, How.Hit);
             struck?.Add(Tell(one, other, landed, isCritical, hasMore));
@@ -92,9 +92,9 @@ internal sealed partial class Battle
     });
 
     /// <summary>What goes on hurting: of a move so much of a plain hit, of a mod so much of what this blow did.</summary>
-    private void Poison(Combatant one, Combatant other, Product plain, Product blow, List<Done>? done)
+    private void Poison(Combatant one, Combatant other, Unrounded plain, Unrounded blow, List<Done>? done)
     {
-        Product all = blow * one.Poison;
+        Unrounded all = blow * one.Poison;
         foreach (HurtsOn part in one.Move.Does.OfType<HurtsOn>()) all += plain * part.Size;
         foreach (HurtsOn part in one.OfMods.OfType<HurtsOn>()) all += blow * part.Size;
         if (all.ToAmount() is var amount && amount == Amount.Zero) return;
@@ -117,7 +117,7 @@ internal sealed partial class Battle
 
         void Back(Share size)
         {
-            Landed landed = Hurt(one, other, Product.Of(other.Hit) * size * (other.IsOurs ? Share.All : FoesByNow), other.Fighter?.Element, How.Back);
+            Landed landed = Hurt(one, other, Unrounded.Of(other.Hit) * size * (other.IsOurs ? Share.All : FoesByNow), other.Fighter?.Element, How.Back);
             _blows?.Add(new StruckBack(_now, other.Who, one.Who, landed.Damage, one.Hp, landed.IsKill));
             After(one, other);
         }

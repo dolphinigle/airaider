@@ -114,7 +114,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 |---|---|---|---|
 | 5.1 | *Done.* **The rest of converters 5, 6 and 8** (enemies, the map, places, factions, envoys) **and the quest texts of 9.** *Loot's rows come with Finds (5.4), numbers of the fight with 5.2* | | their proofs |
 | 5.2 | *Done.* **Fight I:** the course of a fight, jumping from action to action | 5.4 | v5's lists of single fights |
-| 5.3 | *In work, folder 3.* **Fight II:** abilities, mods, enemy kinds, battle items; the record of blows | 5.4 | every ability and mod has a test; the record alone is enough to play the fight again on a screen |
+| 5.3 | *Done.* **Fight II:** abilities, mods, enemy kinds, battle items; the record of blows | 5.4 | every ability and mod has a test; the record alone is enough to play the fight again on a screen |
 | 5.4 | **Finds** | 5.2 | loot over many pulls meets its shares |
 | 5.5 | **Quests I:** places, board, squad, packing | after 5.3, 5.4 | the page's tests |
 | 5.6 | **Quests II:** the walk, checks, curios, wounds, prizes, what lies on the quests | after 5.3 | a recorded walk is the same in both games |

@@ -31,7 +31,7 @@ public static class Abilities
     public static Sum<Amount> HpOf(this Reading reading, Id<Unit> unit, Seq<Bonus>? besides = null)
     {
         GrowthNumbers numbers = reading.The<GrowthNumbers>();
-        Sum<Amount> hp = reading.Raise(UnitsModule.Hp, unit, numbers.Hp * (Share.All + numbers.HpEachLevel * (reading.LevelNow(unit) - 1)), besides);
+        Sum<Amount> hp = reading.Raise(UnitsModule.Hp, unit, numbers.HpAt(reading.LevelNow(unit)), besides);
         return hp with { Total = Rounding.ToWhole(hp.Total) };
     }
 

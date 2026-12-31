@@ -1,6 +1,6 @@
 [
-  {"key": "easy", "order": 1, "items": 0},
-  {"key": "hard", "order": 3, "items": 37500},
-  {"key": "medium", "order": 2, "items": 15000},
-  {"key": "nightmare", "order": 4, "items": 77188}
+  {"key": "easy", "order": 1, "items": 0, "lastLeader": "elite", "lastLength": 12000, "stars": [1], "bossMods": 1, "eliteAlways": "tough", "easier": {"from": 80000, "until": 100000}},
+  {"key": "hard", "order": 3, "items": 37500, "lastLeader": "boss", "lastLength": 20000, "stars": [2.5, 3, 3.5], "bossMods": 2},
+  {"key": "medium", "order": 2, "items": 15000, "lastLeader": "boss", "lastLength": 20000, "stars": [1, 1.5], "bossMods": 1},
+  {"key": "nightmare", "order": 4, "items": 77188, "lastLeader": "boss", "lastLength": 20000, "stars": [3.5, 4, 4.5], "bossMods": 2}
 ]

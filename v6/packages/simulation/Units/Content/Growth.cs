@@ -27,7 +27,11 @@ public sealed record GrowthNumbers(
     Amount OrdinaryAttribute,
     Share SkillEach,
     Amount Hp,
-    Share HpEachLevel) : IRow<GrowthNumbers>;
+    Share HpEachLevel) : IRow<GrowthNumbers>
+{
+    /// <summary>What somebody of this level has whose Constitution is ordinary.</summary>
+    public Amount HpAt(int level) => Hp * (Share.All + HpEachLevel * (level - 1));
+}
 
 /// <param name="Most">With so many somebody is laid up, and gets no more.</param>
 /// <param name="EachHalfStar">Taken from the wound's attribute.</param>

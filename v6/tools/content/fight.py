@@ -120,6 +120,28 @@ def names():
     print(f'{count} names of foes and bosses')
 
 
+def any_share(ends):
+    return {'from': share(ends[0]), 'until': share(ends[1])}
+
+
+def difficulties():
+    """Fight.md rules 29 and 30; the order is that of v5's prices."""
+    foes, mults = PARAMS['foes'], PARAMS['quest']['mult']
+    rows = []
+    for order, one in enumerate(sorted(mults, key=mults.get), 1):
+        starred, is_easy = foes['starred'][one], one == 'easy'
+        low, high = starred['stars']
+        rows.append(without_empty({
+            'key': one, 'order': order, 'items': share(foes['pack'][one] - 1), 'lastLeader': 'elite' if is_easy else 'boss', 'lastLength': round(1000 * foes['length']['easy' if is_easy else 'boss']),
+            'stars': [star(low + half / 2) for half in range(round((high - low) * 2) + 1)], 'bossMods': starred['n'], 'eliteAlways': 'tough' if is_easy else None, 'easier': any_share(foes['leeway']) if is_easy else None}) | {'items': share(foes['pack'][one] - 1)})
+    write_rows('fight/difficulties.json', rows, expect=4)
+    write_words('fight/difficulties.json', {one: {'name': one.capitalize()} for one in mults})
+
+
+def star(number):
+    return int(number) if number == int(number) else number
+
+
 def numbers():
     """Fight.md parts 6, 10 and rule 42; v5's P.fight and P.foes."""
     fight, foes, ms = PARAMS['fight'], PARAMS['foes'], lambda seconds: round(seconds * 1000)
@@ -129,9 +151,13 @@ def numbers():
         'places': {key(name): [share(one) for one in places] for name, places in fight['place'].items()}, 'damageOf': {'magic': 'fire', 'melee': 'physical', 'ranged': 'physical', 'spirit': 'spirit'}, 'helpsItselfOnly': 'spirit',
         'hurtsFor': foes['dotSeconds'], 'harderFrom': ms(fight['clockAt']), 'harderFromWithBoss': ms(fight['clockBoss']), 'harderEachSecond': share(fight['clockRate']), 'end': ms(fight['hardStop']), 'beat': ms(fight['dt']),
         'leastHit': hundredths(1), 'bigBlow': share(0.3), 'mediumBlow': share(0.15)}], expect=1)
+    write_rows('fight/foes.json', [{
+        'key': 'fight', 'howMany': list(range(foes['count'][0], foes['count'][1] + 1)), 'worth': [share(1 + step * foes['versionBonus']) for step in range(3)], 'modsAt': [foes['modStar'][rank] for rank in ('normal', 'elite', 'boss')],
+        'chance': any_share(foes['roll']), 'starsFrom': share(foes['starCurve'][0]), 'starsAdd': share(foes['starCurve'][1]), 'bossAlways': 'tough',
+        'length': ms(foes['length']['normal']), 'costs': share(foes['fightShare']), 'rest': share(fight['healAfterFight']), 'lastHits': share(foes['edgeMargin'])}], expect=1)
     write_rows('fight/expected.json', [{'key': 'fight', 'levels': foes['eLevels'], 'relic': [share(one) for one in foes['relic']], 'mods': [share(one) for one in foes['mods']], 'modWorth': share(foes['modWorth'])}], expect=1)
 
 
 if __name__ == '__main__':
-    for convert in (numbers, classes, mods, kinds, enemies, names):
+    for convert in (numbers, difficulties, classes, mods, kinds, enemies, names):
         convert()

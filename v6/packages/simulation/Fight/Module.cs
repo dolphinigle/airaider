@@ -22,6 +22,7 @@ public sealed class FightModule : Module
         to.Stat(Crit);
         to.Numbers<FightNumbers>("fight/numbers");
         to.Numbers<ExpectedNumbers>("fight/expected");
+        to.Numbers<FoeNumbers>("fight/foes");
         SayMoves(to);
         SayFoes(to);
         to.Content<Difficulty>("fight/difficulties");
