@@ -39,6 +39,7 @@
 - **All versions are written together** (the designer, 4179): a writer who sees them side by side makes them differ. *Claude's:* one writer writes a whole archetype, his and hers: all greetings and farewells, all jobs, all memories. The three versions of *What I do now* are three different jobs.
 - **"Joined the company" gets 10 versions,** like the greeting: it is Legendary, so it stands in every letter.
 - **The writer is told first of all: this is written by a retired MERCENARY** (the designer, 4188). *Claude's reading:* they fought for pay for a living, and that shows in how they live and what they compare things with: the baker still sits facing the door, the shepherd keeps watch over the sheep as on a camp night. The fighting is behind them, they look back on it, and they do not write as if they still worked here. Shown through what they do, never as a joke in every line. **Never "I was a thrall and I retired"** (4189, 4190): thralls never retire; only a merc does, after 16 weeks as a merc. A merc who came as a captive may write about that, as Vildrid does in the sample: they became a mercenary, and it is the mercenary who retires.
+- **Claude answers for it that every life makes sense, so that the letter reads well** (the designer, 4193); the designer does not read the table. *(Claude's)* The writer who plays the archetype is the second check: a job that does not suit the person is named and changed for another of the list, never written anyway.
 - **The zone is drawn by the game** (the designer, 4187): any zone that has such a home, at random; the letter only names it, {zone}, and says nothing about it.
 - **The writer reads the whole entry of the archetype in [archetypes.md](archetypes.md)** (the designer, 4187: "make absolutely sure"): it goes into the prompt word for word, and code checks that it is there.
 - **{name}, {place}, {skill} are filled in;** no "he" or "she" for the other person, so one text fits both.
@@ -51,7 +52,7 @@
 - **One job for one life:** boar hunter, deer hunter and wolf hunter are all a hunter.
 - **Left out:** fighting for pay (they have just stopped), jobs one is born to (king, goddess), work with captives but for the prison, anything with children.
 - **Suits** names the skills that can lead to the job; "any" is for everybody. **Level:** the top skill when they leave: under 15 the humble life, 15 and more the grand one.
-- Every skill has at least 8 jobs at each level.
+- Every skill has at least 9 jobs at each level.
 
 **Doing nothing much**
 
@@ -101,8 +102,8 @@
 | dog trainer | Beast yard, Village | Animal Handling | any level |
 | falconer | Beast yard, Castle | Animal Handling, Ranged, Nature | any level |
 | pigeon keeper | Town house, Post station | Animal Handling | under 15 |
-| beast tamer | Beast yard, Circus | Animal Handling | 15+ |
-| griffin keeper | Beast yard | Animal Handling | 15+ |
+| beast tamer | Beast yard, Circus | Animal Handling, Intimidation | 15+ |
+| griffin keeper | Beast yard | Animal Handling, Survival | 15+ |
 | dragon keeper | Beast yard, Cave home | Animal Handling, Survival | 15+ |
 | animal doctor | Farm, Ranch, Village | Doctor, Animal Handling | any level |
 | rat catcher | Town house, Harbour | Survival, Roguery | under 15 |
@@ -123,10 +124,10 @@
 | swamp guide | Swamp hut | Survival | under 15 |
 | frog catcher | Swamp hut | Survival, Cooking | under 15 |
 | miner | Mining town | Mining | under 15 |
-| mine foreman | Mining town | Mining, Leadership | any level |
+| mine foreman | Mining town | Mining, Leadership, Intimidation | any level |
 | gold digger | Mining town, Open road | Mining | under 15 |
-| gem hunter | Mining town, Cave home | Mining, Roguery | any level |
-| treasure hunter | Old ruins, Open road | Lore, Roguery, Mining | any level |
+| gem hunter | Mining town, Cave home | Mining, Roguery, Survival | any level |
+| treasure hunter | Old ruins, Open road | Lore, Roguery, Mining, Survival | any level |
 | archaeologist | Old ruins, Library | Lore, Mining | any level |
 | monster hunter | Open road, Village | Ranged, Melee, Survival | any level |
 | mine owner | Mining town, Manor | Mining, Negotiation | 15+ |
@@ -143,7 +144,7 @@
 | net mender | Fishing village | Tailoring | under 15 |
 | pearl diver | Fishing village | Athletics | any level |
 | sailor | Ship | Athletics | under 15 |
-| ship’s captain | Ship | Leadership, Survival | 15+ |
+| ship’s captain | Ship | Leadership, Survival, Intimidation | 15+ |
 | ship’s cook | Ship | Cooking | any level |
 | ship’s doctor | Ship | Doctor | under 15 |
 | pirate | Ship | Roguery, Melee, Intimidation | any level |
@@ -231,7 +232,7 @@
 | antique dealer | Shop | Lore, Negotiation | 15+ |
 | matchmaker | Town house | Negotiation | any level |
 | banker | Town hall | Negotiation | 15+ |
-| auctioneer | Market | Negotiation | any level |
+| auctioneer | Market | Negotiation, Intimidation | any level |
 | relic dealer | Shop, Old ruins | Lore, Roguery | under 15 |
 
 **Books and learning**
@@ -331,12 +332,12 @@
 |---|---|---|---|
 | village elder | Village | Leadership | any level |
 | mayor | Town hall | Leadership | 15+ |
-| judge | Town hall | Leadership, Lore | 15+ |
+| judge | Town hall | Leadership, Lore, Intimidation | 15+ |
 | sheriff | Town hall | Leadership, Intimidation | under 15 |
 | lawyer | Town hall | Negotiation, Lore | any level |
 | town clerk | Town hall | Lore | under 15 |
 | tax collector | Town hall | Intimidation, Negotiation | any level |
-| detective | Town house | Roguery, Lore | any level |
+| detective | Town house | Roguery, Lore, Intimidation | any level |
 | royal adviser | Castle | Leadership, Negotiation | 15+ |
 | envoy | Castle | Negotiation | 15+ |
 | lord | Manor, Castle | Leadership | 15+ |
@@ -353,7 +354,7 @@
 
 | New job | Homes | Suits | Level |
 |---|---|---|---|
-| captain of the guard | Castle | Leadership, Melee | 15+ |
+| captain of the guard | Castle | Leadership, Melee, Intimidation, Ranged | 15+ |
 | gatekeeper | Castle | Intimidation, Melee, Ranged | under 15 |
 | night watchman | Town house, Town hall | Ranged, Melee | under 15 |
 | beacon keeper | Mountain hut, Harbour | Ranged, Survival | under 15 |
@@ -361,15 +362,15 @@
 | sword teacher | Fighting school | Melee | any level |
 | archery teacher | Fighting school | Ranged | 15+ |
 | wrestling coach | Fighting school | Athletics, Melee | any level |
-| arena champion | Arena | Melee | 15+ |
-| arena trainer | Arena | Melee, Leadership | 15+ |
+| arena champion | Arena | Melee, Ranged | 15+ |
+| arena trainer | Arena | Melee, Leadership, Intimidation | 15+ |
 | arena announcer | Arena | Intimidation, Artistry | under 15 |
 | caravan guard | Caravan | Melee, Ranged | under 15 |
 | prison warden | Prison | Intimidation, Leadership | 15+ |
 | prison cook | Prison | Cooking | under 15 |
 | executioner | Prison | Intimidation, Melee | any level |
 | debt collector | Town house, Tavern | Intimidation | any level |
-| royal champion | Castle, Arena | Melee | 15+ |
+| royal champion | Castle, Arena | Melee, Ranged | 15+ |
 | wrestling champion | Arena | Athletics | 15+ |
 | shooting champion | Arena | Ranged | 15+ |
 
@@ -397,7 +398,7 @@
 | card dealer | Tavern | Roguery | under 15 |
 | gambler | Tavern | Roguery | any level |
 | spy | Castle, Tavern | Roguery | 15+ |
-| masked avenger | Town house | Roguery, Melee | any level |
+| masked avenger | Town house | Roguery, Melee, Intimidation | any level |
 | crime lord | Tavern, Manor | Roguery, Intimidation | 15+ |
 
 ## The home types: FINAL (the designer, 4185)

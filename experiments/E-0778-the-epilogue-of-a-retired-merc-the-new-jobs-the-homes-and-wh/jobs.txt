@@ -39,8 +39,8 @@ stable master | Ranch, Castle, Post station | Animal Handling | both
 dog trainer | Beast yard, Village | Animal Handling | both
 falconer | Beast yard, Castle | Animal Handling, Ranged, Nature | both
 pigeon keeper | Town house, Post station | Animal Handling | low
-beast tamer | Beast yard, Circus | Animal Handling | high
-griffin keeper | Beast yard | Animal Handling | high
+beast tamer | Beast yard, Circus | Animal Handling, Intimidation | high
+griffin keeper | Beast yard | Animal Handling, Survival | high
 dragon keeper | Beast yard, Cave home | Animal Handling, Survival | high
 animal doctor | Farm, Ranch, Village | Doctor, Animal Handling | both
 rat catcher | Town house, Harbour | Survival, Roguery | low
@@ -58,10 +58,10 @@ mountain rescuer | Mountain hut | Athletics, Doctor | high
 swamp guide | Swamp hut | Survival | low
 frog catcher | Swamp hut | Survival, Cooking | low
 miner | Mining town | Mining | low
-mine foreman | Mining town | Mining, Leadership | both
+mine foreman | Mining town | Mining, Leadership, Intimidation | both
 gold digger | Mining town, Open road | Mining | low
-gem hunter | Mining town, Cave home | Mining, Roguery | both
-treasure hunter | Old ruins, Open road | Lore, Roguery, Mining | both
+gem hunter | Mining town, Cave home | Mining, Roguery, Survival | both
+treasure hunter | Old ruins, Open road | Lore, Roguery, Mining, Survival | both
 archaeologist | Old ruins, Library | Lore, Mining | both
 monster hunter | Open road, Village | Ranged, Melee, Survival | both
 mine owner | Mining town, Manor | Mining, Negotiation | high
@@ -75,7 +75,7 @@ boat builder | Fishing village, Harbour | Crafting | low
 net mender | Fishing village | Tailoring | low
 pearl diver | Fishing village | Athletics | both
 sailor | Ship | Athletics | low
-ship’s captain | Ship | Leadership, Survival | high
+ship’s captain | Ship | Leadership, Survival, Intimidation | high
 ship’s cook | Ship | Cooking | both
 ship’s doctor | Ship | Doctor | low
 pirate | Ship | Roguery, Melee, Intimidation | both
@@ -154,7 +154,7 @@ pawnbroker | Shop | Negotiation, Roguery | low
 antique dealer | Shop | Lore, Negotiation | high
 matchmaker | Town house | Negotiation | both
 banker | Town hall | Negotiation | high
-auctioneer | Market | Negotiation | both
+auctioneer | Market | Negotiation, Intimidation | both
 relic dealer | Shop, Old ruins | Lore, Roguery | low
 
 = Books and learning
@@ -236,12 +236,12 @@ hypnotist | Circus, Theatre | Magic, Roguery | both
 = Rule and law
 village elder | Village | Leadership | both
 mayor | Town hall | Leadership | high
-judge | Town hall | Leadership, Lore | high
+judge | Town hall | Leadership, Lore, Intimidation | high
 sheriff | Town hall | Leadership, Intimidation | low
 lawyer | Town hall | Negotiation, Lore | both
 town clerk | Town hall | Lore | low
 tax collector | Town hall | Intimidation, Negotiation | both
-detective | Town house | Roguery, Lore | both
+detective | Town house | Roguery, Lore, Intimidation | both
 royal adviser | Castle | Leadership, Negotiation | high
 envoy | Castle | Negotiation | high
 lord | Manor, Castle | Leadership | high
@@ -255,7 +255,7 @@ guild receptionist | Town hall | Negotiation | low
 maid | Manor, Castle | Cooking, Tailoring | low
 
 = Still near a sword
-captain of the guard | Castle | Leadership, Melee | high
+captain of the guard | Castle | Leadership, Melee, Intimidation, Ranged | high
 gatekeeper | Castle | Intimidation, Melee, Ranged | low
 night watchman | Town house, Town hall | Ranged, Melee | low
 beacon keeper | Mountain hut, Harbour | Ranged, Survival | low
@@ -263,15 +263,15 @@ drill sergeant | Fighting school, Castle | Intimidation, Leadership, Melee | bot
 sword teacher | Fighting school | Melee | both
 archery teacher | Fighting school | Ranged | high
 wrestling coach | Fighting school | Athletics, Melee | both
-arena champion | Arena | Melee | high
-arena trainer | Arena | Melee, Leadership | high
+arena champion | Arena | Melee, Ranged | high
+arena trainer | Arena | Melee, Leadership, Intimidation | high
 arena announcer | Arena | Intimidation, Artistry | low
 caravan guard | Caravan | Melee, Ranged | low
 prison warden | Prison | Intimidation, Leadership | high
 prison cook | Prison | Cooking | low
 executioner | Prison | Intimidation, Melee | both
 debt collector | Town house, Tavern | Intimidation | both
-royal champion | Castle, Arena | Melee | high
+royal champion | Castle, Arena | Melee, Ranged | high
 wrestling champion | Arena | Athletics | high
 shooting champion | Arena | Ranged | high
 
@@ -293,5 +293,5 @@ forger | Art studio, Town house | Roguery, Artistry | high
 card dealer | Tavern | Roguery | low
 gambler | Tavern | Roguery | both
 spy | Castle, Tavern | Roguery | high
-masked avenger | Town house | Roguery, Melee | both
+masked avenger | Town house | Roguery, Melee, Intimidation | both
 crime lord | Tavern, Manor | Roguery, Intimidation | high
