@@ -71,6 +71,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: dragging a unit (7 pictures of its mock as the UI guide, nothing painted)** | `drag-guide/*.jpg` | pt 3286 (pt 3284) | [E-0713](../../experiments/E-0713-dragging-a-unit-for-v6-a-playable-mock-of-the-person-in-hand/README.md) | [Dragging a unit](https://claude.ai/artifact/EQ1r8Bji5pzbbfsJBkVULj): try it |
 | **Screens: the calendar (2)**: the year, a past week opened | `screens/calendar-1-year.jpg`, `calendar-2-past-week.jpg` | pt 3415 (pt 3394) | [E-0720](../../experiments/E-0720-the-teaching-screen-for-v6-lessons-at-the-training-hall-and-/README.md), `prompts/calendar-*.txt` | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#calendar), tab Calendar |
 | **Screens: Character, a unit's story, voice, portrait and figures (12 pictures of its mock as the UI guide, nothing painted)** | `character-guide/*.jpg` | pt 3412 (pts 3393, 3404, 3409) | [E-0720](../../experiments/E-0720-the-teaching-screen-for-v6-lessons-at-the-training-hall-and-/README.md) | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#character), tab Character: every page to click |
+| **Screens: cards in the Roster and the captive list (2 paintings)** | `screens/roster-cards.jpg`, `captives-cards.jpg` | pt 4186 (pts 4173, 4176, 4180, 4182) | [E-0777](../../experiments/E-0777-one-screen-for-every-list-of-people-in-v6-cards-or-rows-a-ca/README.md) |
 | **Screens: the Roster (the painting for the look, 8 pictures of its mock as the UI guide)** | `roster-guide/*.jpg` | pt 3314 (pts 3294, 3298, 3299, 3300, 3306, 3313) | [E-0715](../../experiments/E-0715-the-roster-for-v6-everybody-mercs-and-thralls-on-one-screen-/README.md) | [Roster concept art](https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ): the painting and the mock |
 | **Screens: teaching (the painting for the look, 8 pictures of its mock as the UI guide)** | `teaching-guide/*.jpg` | pt 3424 (pts 3385, 3417, 3420, 3421, 3423) | [E-0721](../../experiments/E-0721-teaching-and-lessons-for-v6-the-screen-as-concept-art/README.md) | [Teaching and lessons](https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77): the painting and the mock |
 | **Screens: the special edition and the company chronicle (10 pictures of the mock and of a painting, the UI guide)**: the year's first screen, a 5★ and a 4★ story, a week, the small news boxes, the chronicle, the front with a raid | `special-edition-guide/*.jpg`; the front `screens/paper-5-special-edition.jpg` | pts 3440, 3494 (pts 3419 to 3492) | [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md) | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#special-edition) |
@@ -869,12 +870,32 @@ Mock: [Character, sounds](https://claude.ai/artifact/WmeqfX3LFpx8Y8XiiU9eT9), co
 - New poses from the AI bring new sounds when the new figures are kept; a redraw of the same poses keeps the player's.
 - *In the mock only:* 151 of the 385 names play the nearest clip we have (`raw/look-sound/stand-ins.json`).
 
+### Cards or rows, in every list of people: notes for the v6 implementor
+
+![The Roster in cards](../img/concept-art/screens/roster-cards.jpg)
+
+![The captive list in cards](../img/concept-art/screens/captives-cards.jpg)
+
+Accepted (points 4173, 4176, 4180, 4186). **The paintings are the look; the [clickable mock](https://claude.ai/artifact/3ArFW5iBnJ5utR417sEp2i) is how it works and what is on it** ([E-0777](../../experiments/E-0777-one-screen-for-every-list-of-people-in-v6-cards-or-rows-a-ca/README.md) `mock/cards.js`, `cards.css`). Where they differ in a fact, the mock is right: the painter left out AWAY on the runaway.
+
+- **"Cards | Rows" in the bar of the Roster, the captive list and the Mail Room; cards first.** The rows are the accepted tables below, unchanged. *Claude's:* one card in the code; a kind changes only its paper, corner and last line.
+- **Three menus** (4180): the Roster has mercs and thralls only (Everybody, Mercs, Thralls); captives and the retired each have their own.
+- **A card has everything its row has** (4180): strip, level, name, people, XP, weeks to recover, workplace or where they are, traits, attributes, skills with stars, Morale or Terror, hurt, the stamps AWAY, BUSY, SOLD; the relic at the picture's lower left. A captive's: how it stands, training and weeks, the price or the better request, marked for sale or not.
+- **The kinds** *(edges and fastenings are Claude's)*: merc, a registration form (blue printed frame, paper clip, the workplace as a round stamp); thrall, a work card (brown rim, cut corner, eyelet, punched holes); captive, a writ of sale (browned parchment edge, ribbon, the price on the wax seal); retired, a letter ([below](#the-mail-room-the-retired-as-letters-notes-for-the-v6-implementor)).
+- **No title on a card; the layout alone says what it is** (4180). **Light, plain paper under every text, and no boxes round the fields** (4182).
+- **The figure must stand out from its room** (4186): a faint glow behind it, or the room a bit darker. Not on the paintings.
+- **A few small variations of each kind of card, so that a full list is not boring** (4186). *Claude's:* small things only, such as the clip, the ink stamp's tilt, a worn corner, the shape of the seal, fixed for each person; a merc's form itself stays the same for all (4176).
+- **The picture is the unit's own sprite in the room it works in,** nothing is drawn for it *(Claude's)*: no job, the Common Room; a captive, the Prison.
+- **Opened at the right:** mercs and thralls have only "Open"; no "with you", no Memories; thralls and captives say "Caught 9 weeks ago" (4180).
+- *Claude's:* trait icons and stars a little bigger than painted; they came out small.
+
 ### The Roster: notes for the v6 implementor
 
 ![The Roster](../img/concept-art/roster-guide/01-painted.jpg)
 
 Accepted (point 3314; E-0715). **The painting is the look, the clickable mock is how it works and what is on it** ([both on one page](https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ); eight pictures of the mock: `roster-guide/`; code in [E-0715](../../experiments/E-0715-the-roster-for-v6-everybody-mercs-and-thralls-on-one-screen-/README.md) `mock/play/`). Where the two differ in a fact, the mock is right: a painting's small numbers and trait pictures are not to be copied.
 
+- **What follows is the Rows view; cards come first:** see above.
 - **Everybody in the company, mercs and thralls together, up to 50; captives have a screen of their own** (pt 3294).
 - **Who is not here is stamped** (pts 3713, 3715): `roster-guide/10-away-and-busy.jpg`; to click: [Screens made better](https://claude.ai/artifact/SrWHwAdjMwgW3uqRLhw387), "Roster"; code E-0734 `mock/lists/stamp.css`. The newspaper's red ink stamp, a little tilted and worn, over the greyed face, and large on the picture at the right. **AWAY:** on a quest, on loan, ran away. **BUSY:** in a lesson, being won over. **SOLD:** leaves this week. The reason and the weeks left stand under the name. One filter, "Away or busy", shows them all. **The same stamp wherever a face can stand for somebody not available:** the tray on the fort, the unit picker, the captive list, the teaching screen.
 - **Statistics at a glance** (pt 3298): a row a person, ten on the screen, the list scrolls. On each: carved strip (rank's colour; laurel merc, chain thrall), face with the level as a number in a circle, name, race and gender as signs, workplace with its picture ("No job" in red), traits as pictures (here since pt 4117), five attributes, every skill with its number and stars, Morale or Terror, relic; a bandaged heart when hurt.
@@ -956,6 +977,7 @@ Accepted (points 4173, 4176); the first painting, `screens/mail-room-1-letters.j
 
 Accepted (point 3459; E-0723). **The [clickable mock](https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw) is both the look and how it works;** there is no painting (eight pictures of it: `captives-guide/`; code in [E-0723](../../experiments/E-0723-the-captive-list-for-v6-every-captive-on-one-screen-sold-tra/README.md) `mock/play/`). The rules are v5's ([captives.md](captives.md)) with v6's changes: a sale is only marked and paid at End week (FT-114), requests come from the Contracts Office and only once the Obedience Classroom stands (FT-125).
 
+- **What follows is the Rows view; cards come first:** see "Cards or rows" above.
 - **A screen of its own beside the Roster, with the Roster's UI** (pt 3294): the same filter bar, sort button, funnel, rows and right card; use the same pieces of code.
 - **On a row:** carved strip, face, name, race and gender, how things stand ("Trained", "In training", "Waiting"), the five attributes (pt 3452), the skills with stars, traits, the training bar with the weeks, the price.
 - **The rarity colour is plain to see on the carving** (pt 3453): the captives' strips to use are the stronger ones, `merc/strips/strong/`, 28 px wide. *Open:* the mercs' and thralls' on the Roster are still the pale ones.

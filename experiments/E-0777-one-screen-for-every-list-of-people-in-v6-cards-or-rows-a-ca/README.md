@@ -2,11 +2,11 @@
 id: E-0777
 title: One screen for every list of people in v6: cards or rows, a card of its own kind for mercs, thralls, captives and the retired
 date: 2026-12-31
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can one screen serve mercs, thralls, captives and the retired, with cards by default and rows as today, and what does each kind of card look like?
-verdict:                  # one line, filled in when done: the answer
-decisions: [D-1103]       # points 4173, 4176, 4180
+verdict: "Yes: one card in the code with a paper for each kind, in three menus, cards first and the accepted rows beside them; both paintings accepted (D-1103 point 4186)"
+decisions: [D-1103]       # points 4173, 4176, 4180, 4182, 4186
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -31,8 +31,8 @@ Round 2, after point 4180. *Claude's, to be judged, where the designer did not s
 
 **Checks:** nothing leaves its card and no text lies on another; every button in `page.cjs` works. Haiku gave the likeness 4 to 6 of 10 before the paper became plain; the painting is to give the edges their real look.
 
-**Painted (point 4184, not yet accepted):** `raw/pics/roster-1.png` (149 s) and `captives-1.png` (137 s), 1672 × 941 on Codex; prompts in `prompts/`, layouts by `mock/ref.cjs`, drawn by `draw.sh`; the brief says the layout is only a layout and to make it pretty. The style picture was E-0776's `letters-2.png` for the Roster, `roster-1.png` for the captives. Haiku read every attribute and skill number of the six Roster cards as in the mock; the captives' names, prices, attributes and words too. Prettiness 7 and 8 of 10. Left out by the painter: the AWAY stamp on Urgosh. Small: trait icons, stars.
+**Painted (point 4184; accepted, point 4186):** `raw/pics/roster-1.png` (149 s) and `captives-1.png` (137 s), 1672 × 941 on Codex; prompts in `prompts/`, layouts by `mock/ref.cjs`, drawn by `draw.sh`; the brief says the layout is only a layout and to make it pretty. The style picture was E-0776's `letters-2.png` for the Roster, `roster-1.png` for the captives. Haiku read every attribute and skill number of the six Roster cards as in the mock; the captives' names, prices, attributes and words too. Prettiness 7 and 8 of 10. Left out by the painter: the AWAY stamp on Urgosh. Small: trait icons, stars.
 
 ## Next
 
-1. The designer's look at the two paintings. 2. When accepted: `docs/img/concept-art/screens/`, notes in concept-art.md for the Roster and the captive list, A14 out of v6-todo.
+Nothing here. For v6, in concept-art.md "Cards or rows": the figure stands out from its room (a glow, or the room darker), and a few small variations of each card.
