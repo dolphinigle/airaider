@@ -17,7 +17,7 @@
 
 ## 2. Step 2: the core
 
-One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
+One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's menu, save and load wait for 2.4 and 2.6).
 
 | | Task | Read | Done when |
 |---|---|---|---|
@@ -43,16 +43,16 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 
 | | Task | Beside | Done when |
 |---|---|---|---|
-| 3.1 | **Converters 1 to 4** (names, goods and recipes, buildings and upgrades, units), **abilities, styles, items and relics of 5, the looks (7), the people's voices and sounds of 8, names, life stories and lines of 9,** and the balance numbers of these | | their proofs in v6-content.md part 5 |
+| 3.1 | **Converters 1 to 4** (names, goods and recipes, buildings and upgrades, units), **abilities, styles, items and relics of 5, the looks (7), the people's voices and sounds of 8, names, life stories and lines of 9,** and the balance numbers of these. **The row types of these tables are written here,** since a file's form is made from its type; a word of all-words.md whose module isn't built yet (`QuestGold` on a trait) gives yellow, not red. **And v5 writes its lists once,** all that the tasks below compare with, by one script | | their proofs in v6-content.md part 5 |
 | 3.2 | **Calendar, Stock** | 3.3 | their pages' tests; v5's lists of spoiling |
 | 3.3 | **Asks** | 3.2 | a year of requests unanswered, answered badly, answered late: no text empty |
 | 3.4 | **Units I:** making somebody, standing, joining and leaving, `Unmet`, names, archetypes, looks | 3.5 | v5's lists for a thousand people made; a child of two mercs rolled into a ticket, and made from it with everything on it at 100% |
 | 3.5 | **Fort I:** ground, rooms, tiers, building, moving, taking away | 3.4 | every building can be reached from the start by the tree |
 | 3.6 | **Units II:** XP, levels, stars, traits, injuries, what the player may change | 3.7 | the page's tests |
 | 3.7 | **Fort II:** upgrades, toggles and undoing, tiles, decorations' slots | 3.6 | the page's tests; Prestige set aside and given back |
-| 3.8 | **Work I:** seats, beds, who is away and why, manpower | 3.10 | somebody away keeps the seat; a child without a bed |
+| 3.8 | **Work I:** seats, beds, who is away and why, manpower | | somebody away keeps the seat; a child without a bed |
 | 3.9 | **Work II:** what is made, order of buildings, Auto | 3.10 | v5's lists for whole weeks of goods |
-| 3.10 | **Items, Relics** | 3.8, 3.9 | the pages' tests |
+| 3.10 | **Items, Relics** (after 3.8: Relics asks Work for the holder's job) | 3.9 | the pages' tests |
 | 3.11 | **Needs I:** goods to people, hunger; **II:** Morale, Terror, moods, wages | | v5's lists; the reason of every number adds up to it |
 | 3.12 | **Week:** the list of steps, End week, the forecast | | the forecast and the real week agree wherever no dice fall |
 | 3.13 | **The full fort,** made by a script | 3.12 | the lag test runs on it with every change from here on |
@@ -104,7 +104,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 | 6.6 | **Events I:** the queue, the draw, the cast, `StillDue`; **II:** effects that last, raids, debts, escapes | after 6.5 | a thousand years of events: shares by star and side as asked; nothing impossible shown; **the family's whole chain once more, now with the real events** |
 | 6.7 | **Records I:** history, report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week |
 | 6.8 | **Screens:** report, newspaper in all its forms, calendar | after 6.7 | beside their pictures |
-| 6.9 | **Screens:** Embassy, world map, Market, Contracts Office, side quests | after 6.3 | the same |
+| 6.9 | **Screens:** Embassy, world map, Market, Contracts Office, side quests; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
 | 6.10 | **Screens:** Prestige menu, a new tier, the Prestige buildings | after 6.5 | the same |
 | S4 | The AI's events, comments, epithets, tiers | | as S3 |
 

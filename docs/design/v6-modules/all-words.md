@@ -153,7 +153,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Units | `TraitChanged` | Prestige |
 | Units | `XpGained`, `SkillLevelRose`, `LevelRose`, `SkillAdded`, `StarChanged`, `Wounded` | Records |
 | Units | `LeavingSet`, `LeavingTakenBack`, `SkillForgotten`, `AttackDealt`, `ArchetypesChanged`, `LookChanged`, `Renamed` | the screens only |
-| Fort | `BuildingBuilt` | Items, Factions, Trade, Prestige, Events, Records |
+| Fort | `BuildingBuilt` | Work, Items, Factions, Trade, Prestige, Events, Records |
 | Fort | `TierRaised` | Prestige, Records |
 | Fort | `RoomDemolished` | Work |
 | Fort | `TilesBought`, `AutoBought` | Work, Records |

@@ -78,7 +78,7 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Fort** | tiles, rooms, tiers, toggles, decorations | Stock |
 | **Work** | jobs, **who is away this week and why** (`Duty`), who sleeps where, manpower, recipes, what is made | Calendar, Stock, Units, Fort |
 | **Items** | the inventory, battle items | Stock, Units, Fort |
-| **Relics** | relics, who holds them, the combinator | Calendar, Stock, Units, Fort |
+| **Relics** | relics, who holds them, the combinator | Calendar, Stock, Units, Fort, Work |
 | **Needs** | needs, dreads, Morale, Terror, wages, hunger | Calendar, Stock, Units, Fort, Work |
 | **Training** | lessons | Calendar, Units, Fort, Work |
 | **Captives** | Obedience, converting, their price | Stock, Units, Fort, Work, Training |

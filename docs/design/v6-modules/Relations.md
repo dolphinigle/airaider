@@ -120,6 +120,7 @@ Between others, none: the player steers it by whom they put together. For the av
 | Units `UnitJoined` (born here: a child who comes home) | Sets the first statuses, silently. No throw for kin: theirs is known |
 | Units `UnitJoined` (a captive kept) | Rolls kin only, `Unseen` too. A captive has no pairs |
 | Units `StandingChanged` (captive to merc or thrall) | Sets the first statuses, silently |
+| Units `StandingChanged` (thrall sent back to the pens) | As when somebody leaves: moods for those tied to them, then their pairs go; they stay in `Kin`. So nobody stays bound to a captive *(Claude's)* |
 | Units `UnitLeft` | Moods for those tied to them (part 10), then their pairs go. They stay in `Kin`. A Love Interest is none again; a spouse of the avatar who left leaves the avatar single. A wedding that waits falls away, `Proposed` too. For their child: rule "When a parent leaves" in part 10 |
 
 *v5 forgets the first statuses when a captive becomes a **thrall**: the thrall begins at 0 with everybody until the next weekly step sets them from the opinion, with news.* *(Claude's)* v6 sets them silently for a thrall as for a merc.

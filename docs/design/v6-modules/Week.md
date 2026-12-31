@@ -22,7 +22,7 @@ Nothing in the state. It owns the list in part 8 and three derived values (part 
 
 - **A quest is picked, but the squad is not full:** the week ends without a quest, and nobody leaves (v5 `endWeek`). The page "End the week?" says so first of all.
 - It runs in the background, on a reader of its own. The screens show the old state and play its facts one after another (foundations, section 3).
-- While it plays, no other command of the player's is taken. *(Claude's)* Answers of the AI go in, onto the new state. The save made meanwhile holds the state before it, the commands since (this one and those answers), and how far the player has watched.
+- While it plays, no other command of the player's is taken. *(Claude's)* Answers of the AI go in, onto the new state. A save made meanwhile holds the state before it, **the finished new state with its facts,** and how far the player has watched; only while the new state is still being worked out it holds the old one and the commands since (foundations, section 3). First of all `EndWeek` calls Asks' `NextRound`.
 
 ## 4. Calls
 
