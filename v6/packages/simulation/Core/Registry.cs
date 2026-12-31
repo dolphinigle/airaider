@@ -15,6 +15,7 @@ public sealed class Registry
     private readonly Dictionary<Type, ContentKind> _content = [];
     private readonly SortedDictionary<string, ContentKind> _files = new(StringComparer.Ordinal);
     private readonly Dictionary<Type, List<Func<Reading, object, IEnumerable<string>>>> _checks = [];
+    private readonly HashSet<Type> _languages = [typeof(Command), typeof(Fact), typeof(Whom), typeof(Effect), typeof(Condition), typeof(Said)];
     private readonly Dictionary<string, Type> _kinds = [];
     private readonly Dictionary<string, Stat> _stats = [];
     private readonly Dictionary<Type, Func<Reading, Condition, Cast, bool>> _conditions = [];
@@ -106,6 +107,14 @@ public sealed class Registry
     public void Called<T>(Func<Reading, IEnumerable<Id<T>>> all, Func<Reading, Id<T>, Said> name) =>
         _called.Add(typeof(T), new(reading => all(reading).Cast<IId>(), (reading, id) => name(reading, (Id<T>)id)));
 
+    /// <summary>
+    /// A kind of thing that content writes as one of several, each with fields of its own: what a building can do. Any module above adds more.
+    /// </summary>
+    public void Language<TRoot>() where TRoot : class => _languages.Add(typeof(TRoot));
+
+    /// <summary>One more of such a language.</summary>
+    public void Says<T>() where T : class => Kind(typeof(T));
+
     public void Condition<T>(Func<Reading, T, Cast, bool> holds) where T : Condition
     {
         Kind(typeof(T));
@@ -150,6 +159,7 @@ public sealed class Registry
     internal Func<Reading, string, Said>? NamerOf(string kind) => _named.TryGetValue(kind, out var named) ? named.Name : null;
     internal Called CalledOf(Type kind) => Added(_called, kind, "what it is called:");
     internal bool IsNamed(string kind, string key) => _named.TryGetValue(kind, out var named) && ContentOf(named.Def).Has(key);
+    internal bool IsLanguage(Type root) => _languages.Contains(root);
     internal Stat? StatNamed(string name) => _stats.GetValueOrDefault(name);
     internal Type? KindNamed(string name) => _kinds.GetValueOrDefault(name);
     internal bool Knows(Type kind) => _kinds.GetValueOrDefault(kind.Name) == kind;

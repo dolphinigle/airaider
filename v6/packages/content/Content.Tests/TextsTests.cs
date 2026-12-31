@@ -9,8 +9,14 @@ public sealed class TextsTests : IDisposable
 {
     private readonly string _folder = Directory.CreateTempSubdirectory("misfits-content-").FullName;
 
-    [Words("name")]
+    [Words("name", MayHave = ["woman"])]
     private sealed record Good(Key<Good> Key) : IRow<Good>;
+
+    /// <summary>One word for each of its rooms.</summary>
+    private sealed record House(Key<House> Key, int Rooms) : IRow<House>, IWorded
+    {
+        public IEnumerable<string> Words => Enumerable.Range(1, Rooms).Select(room => $"room-{room}");
+    }
 
     private sealed record Somebody(string Id) : Said;
 
@@ -19,6 +25,7 @@ public sealed class TextsTests : IDisposable
         public override void Add(Registry to)
         {
             to.Content<Good>("shop/goods");
+            to.Content<House>("shop/houses");
             to.Named<Good>("good", (reading, key) => reading.NameOf(key));
             to.Said<Somebody>((_, who) => new Word($"the one called {who.Id}"));
         }
@@ -30,10 +37,12 @@ public sealed class TextsTests : IDisposable
             [{"key": "bread"},
              {"key": "salt-scrub"}]
             """);
+        Write("shop/houses.json", """[{"key": "inn", "rooms": 2}]""");
+        Write("text/en/shop/houses.json", """{"inn": {"room-1": "The small one", "room-2": "The big one"}}""");
         Write("text/en/shop/goods.json", """
             {
               "bread": {"name": "Bread"},
-              "salt-scrub": {"name": "Salt scrub"}
+              "salt-scrub": {"name": "Salt scrub", "woman": "Salt scrub for women"}
             }
             """);
         Write("text/en/shop.json", """
@@ -87,6 +96,7 @@ public sealed class TextsTests : IDisposable
     [Theory]
     [InlineData("shop/goods.json", "\"name\": \"Bread\"", "\"nam\": \"Bread\"", "shop/goods.json:1: 'bread': It has no 'name'|text/en/shop/goods.json:2: 'shop/goods/bread/nam': Nothing asks for")]
     [InlineData("shop/goods.json", "\"Bread\"", "\"\"", "text/en/shop/goods.json:2: 'shop/goods/bread/name': This text is empty")]
+    [InlineData("shop/houses.json", "room-2", "room-3", "shop/houses.json:1: 'inn': It has no 'room-2'|text/en/shop/houses.json:1: 'shop/houses/inn/room-3': Nothing asks for")]
     [InlineData("shop.json", "\"shut\"", "\"open\"", "Shop.cs:2: The text shop/shut is missing|text/en/shop.json:3: 'shop/open': Nothing asks for")]
     [InlineData("shop.json", "Shut", "It’s shut", "text/en/shop.json:3: 'shop/shut': Apostrophes")]
     [InlineData("shop.json", "{good:salt-scrub}", "{good:sugar}", "text/en/shop.json:2: 'shop/sold': There is no good called 'sugar'")]

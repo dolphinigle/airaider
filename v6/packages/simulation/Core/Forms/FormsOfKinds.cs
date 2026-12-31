@@ -6,9 +6,7 @@ namespace Misfits.Core;
 /// <summary>One of several kinds (a fact, an effect, a whom), as {"GiveItem": {"item": "bomb"}}.</summary>
 internal sealed class FormsOfKinds(Registry all) : JsonConverterFactory
 {
-    private static readonly Type[] Roots = [typeof(Command), typeof(Fact), typeof(Whom), typeof(Effect), typeof(Condition), typeof(Said)];
-
-    public override bool CanConvert(Type type) => Roots.Contains(type);
+    public override bool CanConvert(Type type) => all.IsLanguage(type);
     public override JsonConverter CreateConverter(Type type, JsonSerializerOptions options) =>
         (JsonConverter)Activator.CreateInstance(typeof(FormOfKind<>).MakeGenericType(type), all)!;
 }

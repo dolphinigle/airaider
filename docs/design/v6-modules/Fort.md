@@ -83,8 +83,8 @@ None in v5. **Fort gives** bonuses, each a row of its content:
 | Guild Vaults, each | Stock's `Keeping` | +10% |
 | an escape lock | Events' `EscapeGap` | +12 weeks each (1790) |
 | the War Room's tier 2 | Quests' `BoardCards` | +1 |
-| *Second Offer*, *Second Request* | Trade's `RequestPlaces` | +1 each |
-| the Winter Stall | Trade's `StallOpen`, `StallPrice` | open in winter, twice the price |
+
+*A second request and the Winter Stall are abilities (`MoreRequests`, `SellsInWinter`), not numbers: nothing else changes them (Claude's, 1 January).*
 
 What a *running* toggle gives is Work's, because it depends on the goods being there.
 
@@ -111,6 +111,8 @@ No step. Nothing in the fort changes by itself.
 | `Decoration`, 163 rows | [decorations.md](../decorations.md); the one ambience it makes, or none | assets `v6/decorations/decorations.json`; sounds `experiments/E-0758…/sounds/decorations.json` | `content/fort/decorations`, made from both |
 | Rooms' sounds and pictures, for the view only | by building, tier, ground or below, season: pictures, step, what is heard, swaying cloth | assets `v6/fort/rooms`, `v6/fort/cloth/cloth.json`; `experiments/E-0758…/sounds/fort-rooms.json` | beside the pictures |
 | `FortNumbers`, 1 row | size, the growing prices below | `P.hold`, `P.base.housing`, `.tile`, `.goldBranch` | `content/fort` |
+
+**The rows stand since 3.1a** (`v6/packages/simulation/Fort/Content`): `BuildingKind` and `UpgradeKind`, 55 and 489. Seats, rooms, supplies and the T5 upgrades are rows as the toggles are; gold levels and tiles are numbers of Fort, only the gold level's name stands with the building. A price for each copy; **past the last one written: a seat costs the last, a room its last × number ÷ number of the last** (10 gold a room, 1535). The second request for a captive is bought at the Contracts Office, for what it cost at the Broker's Hall *(as E-0648 names it, "Captive Buyers' Board")*.
 
 **Costs are written out in each row** (goods, gold, Prestige held). v5 works them out from tables by half tiers (`tree.ts` `nodeCost`); in v6 the balance tool does that. They stand in `content/balance.json` under the row's key, not in the row ([v6-content.md](../v6-content.md) part 1). *(Claude's)*
 

@@ -263,9 +263,6 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Quests | `HealAfterFight` | 15% of max HP | nobody today |
 | Quests | `LeadsSquad` | 0% | Relics (Squad leader) |
 | Factions | `DealOdds` | 1 of 4 a card, 1 of 9 a request, by favour | nobody today |
-| Trade | `StallPrice` | value × markup of the tier | Fort (Winter Stall) |
-| Trade | `StallOpen` | 1; in winter 0 | Fort (Winter Stall) |
-| Trade | `RequestPlaces` | 1 each | Fort (Second Offer, Second Request) |
 | Trade | `RequestBonus` | by the week's level and the office's Effectiveness | nobody today |
 | Prestige | `PrestigeMade` | 10 for each WP | nobody today |
 | Events | `EscapeGap` | 36 weeks | Fort (three locks) |

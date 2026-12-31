@@ -15,6 +15,21 @@ internal sealed class FormOfShare : JsonConverter<Share>
     public override void Write(Utf8JsonWriter writer, Share value, JsonSerializerOptions options) => writer.WriteNumberValue(value.Parts);
 }
 
+/// <summary>Stars as people write them: 3, or 3.5.</summary>
+internal sealed class FormOfStar : JsonConverter<Star>
+{
+    public override Star Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options)
+    {
+        ReadOnlySpan<byte> written = reader.TokenType == JsonTokenType.Number ? reader.ValueSpan : [];
+        bool isHalf = written.EndsWith(".5"u8);
+        if ((isHalf ? written[..^2] : written) is not [>= (byte)'1' and <= (byte)'5'] whole) throw new JsonException("Stars are 1 to 5, in halves: 3.5.");
+        Star star = new(2 * (whole[0] - '0') + (isHalf ? 1 : 0));
+        return star <= Star.Highest ? star : throw new JsonException("There are five stars.");
+    }
+
+    public override void Write(Utf8JsonWriter writer, Star value, JsonSerializerOptions options) => writer.WriteRawValue(value.IsHalf ? $"{value.Whole}.5" : $"{value.Whole}");
+}
+
 internal sealed class FormOfId<T> : JsonConverter<Id<T>>
 {
     public override Id<T> Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => new(reader.GetInt32());

@@ -13,13 +13,17 @@ public static partial class TextCheck
         List<Fault> faults = [];
         HashSet<string> wanted = [];
         foreach (ContentKind kind in rules.All.AllContent)
-            foreach ((string key, _, Place place) in kind.All)
-                foreach (string field in kind.Def.GetCustomAttribute<WordsAttribute>()?.Fields ?? [])
+            foreach ((string key, object row, Place place) in kind.All)
+            {
+                WordsAttribute? words = kind.Def.GetCustomAttribute<WordsAttribute>();
+                foreach (string field in words?.MayHave ?? []) wanted.Add($"{kind.Path}/{key}/{field}");
+                foreach (string field in (row as IWorded)?.Words ?? words?.Fields ?? [])
                 {
                     string text = $"{kind.Path}/{key}/{field}";
                     wanted.Add(text);
                     if (texts.Find(text) is null) faults.Add(new(place.File, place.Line, key, $"It has no '{field}' in {ContentFolder.Texts}/{texts.Language}/{kind.Path}.json."));
                 }
+            }
 
         foreach ((string file, string text) in code)
         {
