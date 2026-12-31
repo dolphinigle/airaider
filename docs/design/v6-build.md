@@ -265,7 +265,7 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 
 ## 14. What is planned before the first code
 
-**No code of the game before this list is done and the designer says go** (3856). *The list is Claude's.* **The whole plan on one page, for the designer (31 December 2026):** https://claude.ai/artifact/9ABymdigqLAq1HvsQuwrR3
+**No code of the game before this list is done and the designer says go** (3856); how that starts: [v6-go.md](../v6-go.md) (4079). *The list is Claude's.* **The whole plan on one page, for the designer (31 December 2026):** https://claude.ai/artifact/9ABymdigqLAq1HvsQuwrR3
 
 | | Plan | It answers | Where |
 |---|---|---|---|
