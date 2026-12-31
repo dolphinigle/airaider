@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: research                 # sim | playtest | lab | judge | research
 question: Which new jobs and which homes can a retired merc get, and what has to be written so that everybody has a good letter without AI?
 verdict:
-decisions: [D-1103]       # points 4171 to 4181
+decisions: [D-1103]       # points 4171 to 4183
 commit:
 ---
 
@@ -25,7 +25,7 @@ Page: https://claude.ai/artifact/GVKWLFLFSLYjczu3BtQpkU (slug `7d6d4f5d-33f5-48e
 
 ## Result
 
-262 jobs, 53 homes. 77 jobs have the same name in the unit table's 269, 127 in the 3,066 job names of the background stories (E-0761), 53 are one of either under a plainer or grander name, 5 are new (retiree, rich idler, mine owner, shipowner, magic teacher). Of the 269, 77 are in by name, 110 are merged into one of ours, 82 are left out, most of them fighters. Fewest jobs for a skill: 6 (Ranged under 15).
+262 jobs, 43 homes (53 before the designer had the rare ones combined, 4183). 77 jobs have the same name in the unit table's 269, 127 in the 3,066 job names of the background stories (E-0761), 53 are one of either under a plainer or grander name, 5 are new (retiree, rich idler, mine owner, shipowner, magic teacher). Of the 269, 77 are in by name, 110 are merged into one of ours, 82 are left out, most of them fighters. Fewest jobs for a skill: 6 (Ranged under 15).
 
 ## Next
 

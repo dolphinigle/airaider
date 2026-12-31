@@ -54,7 +54,7 @@
 
 | New job | Homes | Suits | Level |
 |---|---|---|---|
-| retiree | Village, Town house, Garden cottage, Beach hut, Hot spring, High pasture | any | any level |
+| retiree | Village, Town house, Garden cottage, Fishing village, Hot spring, Ranch | any | any level |
 | rich idler | Manor | any | any level |
 | hermit | Cave home, Mountain hut, Cabin in the woods | Spirit, Survival | any level |
 | wanderer | Open road | Survival, Lore, Athletics | any level |
@@ -67,44 +67,44 @@
 |---|---|---|---|
 | farmer | Farm | Nature | under 15 |
 | rice farmer | Farm | Nature | under 15 |
-| fruit grower | Farm, Vineyard | Nature | under 15 |
-| winemaker | Vineyard, Monastery | Nature, Alchemy | 15+ |
-| tea grower | Tea hill | Nature | under 15 |
+| fruit grower | Farm, Terraced hill | Nature | under 15 |
+| winemaker | Terraced hill, Temple | Nature, Alchemy | 15+ |
+| tea grower | Terraced hill | Nature | under 15 |
 | beekeeper | Farm, Garden cottage | Nature, Animal Handling | under 15 |
 | gardener | Garden cottage, Manor, Castle | Nature | any level |
 | flower seller | Market, Garden cottage | Nature, Negotiation | under 15 |
 | herbalist | Garden cottage, Swamp hut | Nature, Doctor, Alchemy | any level |
 | mushroom grower | Cave home | Nature | under 15 |
 | truffle hunter | Cabin in the woods, Village | Nature, Survival | under 15 |
-| coconut picker | Beach hut | Nature, Athletics | under 15 |
-| date grower | Oasis | Nature | under 15 |
-| miller | Watermill | Nature, Athletics | under 15 |
-| rare flower breeder | Garden cottage, Tea hill | Nature | 15+ |
-| farm overseer | Farm, Vineyard | Leadership, Nature | under 15 |
+| coconut picker | Fishing village | Nature, Athletics | under 15 |
+| date grower | Nomad camp | Nature | under 15 |
+| miller | Farm | Nature, Athletics | under 15 |
+| rare flower breeder | Garden cottage, Terraced hill | Nature | 15+ |
+| farm overseer | Farm, Terraced hill | Leadership, Nature | under 15 |
 
 **Animals**
 
 | New job | Homes | Suits | Level |
 |---|---|---|---|
-| shepherd | High pasture | Animal Handling | under 15 |
+| shepherd | Ranch | Animal Handling | under 15 |
 | cattle breeder | Farm, Nomad camp | Animal Handling | under 15 |
 | pig breeder | Farm | Animal Handling | under 15 |
 | goose keeper | Farm, Village | Animal Handling | under 15 |
 | reindeer herder | Nomad camp | Animal Handling, Survival | under 15 |
-| camel driver | Caravan, Oasis | Animal Handling | under 15 |
-| horse breeder | Horse ranch | Animal Handling | any level |
-| riding teacher | Horse ranch | Animal Handling | under 15 |
-| stable master | Horse ranch, Castle, Post station | Animal Handling | under 15 |
+| camel driver | Caravan, Nomad camp | Animal Handling | under 15 |
+| horse breeder | Ranch | Animal Handling | any level |
+| riding teacher | Ranch | Animal Handling | under 15 |
+| stable master | Ranch, Castle, Post station | Animal Handling | under 15 |
 | dog trainer | Beast yard, Village | Animal Handling | under 15 |
 | falconer | Beast yard, Castle | Animal Handling, Ranged | 15+ |
 | pigeon keeper | Town house, Post station | Animal Handling | under 15 |
 | beast tamer | Beast yard, Circus | Animal Handling | 15+ |
 | griffin keeper | Beast yard | Animal Handling | 15+ |
 | dragon keeper | Beast yard, Cave home | Animal Handling, Survival | 15+ |
-| animal doctor | Farm, Horse ranch, Village | Doctor, Animal Handling | any level |
+| animal doctor | Farm, Ranch, Village | Doctor, Animal Handling | any level |
 | rat catcher | Town house, Harbour | Survival, Roguery | under 15 |
-| racehorse trainer | Horse ranch | Animal Handling | 15+ |
-| bird keeper | Treehouse, Castle | Animal Handling, Nature | under 15 |
+| racehorse trainer | Ranch | Animal Handling | 15+ |
+| bird keeper | Sacred grove, Castle | Animal Handling, Nature | under 15 |
 
 **Forest, mountain, mine**
 
@@ -112,7 +112,7 @@
 |---|---|---|---|
 | hunter | Cabin in the woods | Ranged, Survival | under 15 |
 | trapper | Cabin in the woods | Survival | under 15 |
-| forest warden | Cabin in the woods, Treehouse | Ranged, Nature | under 15 |
+| forest warden | Cabin in the woods, Sacred grove | Ranged, Nature | under 15 |
 | woodcutter | Cabin in the woods | Athletics | under 15 |
 | charcoal burner | Cabin in the woods | Athletics | under 15 |
 | mountain guide | Mountain hut | Survival, Athletics | any level |
@@ -135,10 +135,10 @@
 
 | New job | Homes | Suits | Level |
 |---|---|---|---|
-| fisher | Fishing village, Watermill | Survival | under 15 |
+| fisher | Fishing village, Farm | Survival | under 15 |
 | boat builder | Fishing village, Harbour | Crafting | under 15 |
 | net mender | Fishing village | Tailoring | under 15 |
-| pearl diver | Fishing village, Beach hut | Athletics | any level |
+| pearl diver | Fishing village | Athletics | any level |
 | sailor | Ship | Athletics | under 15 |
 | ship’s captain | Ship | Leadership, Survival | 15+ |
 | ship’s cook | Ship | Cooking | under 15 |
@@ -147,9 +147,9 @@
 | harbour master | Harbour | Leadership, Negotiation | 15+ |
 | dock worker | Harbour | Athletics | under 15 |
 | shipowner | Harbour | Negotiation | 15+ |
-| lighthouse keeper | Lighthouse | Survival, Crafting | under 15 |
+| lighthouse keeper | Harbour | Survival, Crafting | under 15 |
 | ferryman | Fishing village, Village | Athletics, Survival | under 15 |
-| surfer | Beach hut | Athletics | any level |
+| surfer | Fishing village | Athletics | any level |
 | bath keeper | Hot spring | Doctor, Cooking | under 15 |
 | masseur | Hot spring | Doctor, Athletics | under 15 |
 | dock foreman | Harbour | Leadership, Athletics | under 15 |
@@ -161,15 +161,15 @@
 | baker | Bakery | Cooking | under 15 |
 | cake maker | Bakery | Cooking, Artistry | 15+ |
 | butcher | Shop, Market | Cooking | under 15 |
-| cheese maker | High pasture, Farm | Cooking | under 15 |
+| cheese maker | Ranch, Farm | Cooking | under 15 |
 | sweet maker | Shop, Bakery | Cooking | under 15 |
 | noodle cook | Market | Cooking | under 15 |
 | palace cook | Castle | Cooking | 15+ |
 | innkeeper | Tavern | Cooking, Negotiation | any level |
 | barkeep | Tavern | Negotiation, Cooking | under 15 |
-| brewer | Tavern, Monastery | Cooking, Alchemy | any level |
-| bouncer | Tavern, Gaming house | Intimidation, Melee | under 15 |
-| tea master | Tea hill | Cooking, Spirit | 15+ |
+| brewer | Tavern, Temple | Cooking, Alchemy | any level |
+| bouncer | Tavern | Intimidation, Melee | under 15 |
+| tea master | Terraced hill | Cooking, Spirit | 15+ |
 | moonshiner | Cabin in the woods, Bandit hideout | Alchemy | under 15 |
 | feast master | Manor, Castle | Cooking, Leadership | 15+ |
 
@@ -181,7 +181,7 @@
 | weaponsmith | Workshop, Castle | Smithing, Melee | 15+ |
 | goldsmith | Workshop | Smithing, Artistry | 15+ |
 | locksmith | Workshop, Shop | Smithing, Roguery | under 15 |
-| farrier | Horse ranch, Post station | Smithing, Animal Handling | under 15 |
+| farrier | Ranch, Post station | Smithing, Animal Handling | under 15 |
 | bell founder | Workshop | Smithing | 15+ |
 | clockmaker | Workshop | Crafting | 15+ |
 | carpenter | Workshop, Village | Crafting | any level |
@@ -191,7 +191,7 @@
 | glassblower | Workshop | Crafting | under 15 |
 | instrument maker | Workshop | Crafting, Artistry | 15+ |
 | bowyer | Workshop, Cabin in the woods | Crafting, Ranged | any level |
-| candle maker | Workshop, Monastery | Crafting, Alchemy | under 15 |
+| candle maker | Workshop, Temple | Crafting, Alchemy | under 15 |
 | coffin maker | Workshop, Graveyard | Crafting | under 15 |
 | tailor | Workshop, Shop | Tailoring | under 15 |
 | hat maker | Shop | Tailoring | any level |
@@ -269,10 +269,10 @@
 | potion maker | Laboratory, Swamp hut | Alchemy | any level |
 | witch | Swamp hut | Magic, Alchemy | any level |
 | necromancer | Graveyard | Magic, Spirit | 15+ |
-| curse breaker | Haunted house, Town house | Magic, Spirit | any level |
+| curse breaker | Graveyard, Town house | Magic, Spirit | any level |
 | archmage | Wizard’s tower | Magic | 15+ |
 | furnace mage | Workshop | Magic, Smithing | any level |
-| forest sage | Treehouse, Sacred grove | Nature | 15+ |
+| forest sage | Sacred grove | Nature | 15+ |
 | golem maker | Laboratory, Wizard’s tower | Magic, Crafting | 15+ |
 
 **Faith and spirits**
@@ -281,14 +281,14 @@
 |---|---|---|---|
 | priest | Temple | Spirit | under 15 |
 | shrine keeper | Temple, Sacred grove | Spirit | under 15 |
-| monk | Monastery | Spirit | under 15 |
-| abbot | Monastery | Spirit, Leadership | 15+ |
+| monk | Temple | Spirit | under 15 |
+| abbot | Temple | Spirit, Leadership | 15+ |
 | bell ringer | Temple | Athletics, Spirit | under 15 |
 | druid | Sacred grove | Nature, Spirit | any level |
 | shaman | Sacred grove, Nomad camp | Spirit | any level |
 | fortune teller | Market, Circus, Cave home | Spirit, Roguery | under 15 |
-| exorcist | Haunted house | Spirit | any level |
-| ghost keeper | Haunted house | Spirit | any level |
+| exorcist | Graveyard | Spirit | any level |
+| ghost keeper | Graveyard | Spirit | any level |
 | gravekeeper | Graveyard | Athletics, Spirit | under 15 |
 | cult leader | Old ruins | Spirit, Intimidation | 15+ |
 | high priest | Temple | Spirit | 15+ |
@@ -353,7 +353,7 @@
 | captain of the guard | Castle | Leadership, Melee | 15+ |
 | gatekeeper | Castle | Intimidation, Melee | under 15 |
 | night watchman | Town house, Town hall | Ranged, Melee | under 15 |
-| beacon keeper | Mountain hut, Lighthouse | Ranged, Survival | under 15 |
+| beacon keeper | Mountain hut, Harbour | Ranged, Survival | under 15 |
 | drill sergeant | Fighting school, Castle | Intimidation, Leadership | any level |
 | sword teacher | Fighting school | Melee | 15+ |
 | archery teacher | Fighting school | Ranged | 15+ |
@@ -365,7 +365,7 @@
 | prison warden | Prison | Intimidation, Leadership | 15+ |
 | prison cook | Prison | Cooking | under 15 |
 | executioner | Prison | Intimidation, Melee | any level |
-| debt collector | Town house, Gaming house | Intimidation | any level |
+| debt collector | Town house, Tavern | Intimidation | any level |
 | royal champion | Castle, Arena | Melee | 15+ |
 | wrestling champion | Arena | Athletics | 15+ |
 | shooting champion | Arena | Ranged | 15+ |
@@ -380,7 +380,7 @@
 | toll collector | Post station | Intimidation, Negotiation | under 15 |
 | guide | Caravan, Nomad camp | Survival | under 15 |
 | explorer | Ship, Open road | Survival, Lore | 15+ |
-| caravan leader | Caravan, Oasis | Leadership, Survival | under 15 |
+| caravan leader | Caravan, Nomad camp | Leadership, Survival | under 15 |
 
 **Up to no good**
 
@@ -391,115 +391,88 @@
 | thief | Town house, Bandit hideout | Roguery | any level |
 | fence | Shop, Market | Roguery, Negotiation | under 15 |
 | forger | Art studio, Town house | Roguery, Artistry | 15+ |
-| card dealer | Gaming house | Roguery | under 15 |
-| gambler | Gaming house | Roguery | any level |
+| card dealer | Tavern | Roguery | under 15 |
+| gambler | Tavern | Roguery | any level |
 | spy | Castle, Tavern | Roguery | 15+ |
 | masked avenger | Town house | Roguery, Melee | 15+ |
-| crime lord | Gaming house, Manor | Roguery, Intimidation | 15+ |
+| crime lord | Tavern, Manor | Roguery, Intimidation | 15+ |
 
 ## The home types: DRAFT, waits for the designer
 
-*(Claude's.)* 53 homes. A home is on the list when it looks like no other one, jobs lead there, and a man, a woman and any people could live there. "Where" keeps a home out of zones that have no such land; every zone has at least 27. Source: `homes.txt`.
+*(Claude's.)* 43 homes. A home is on the list when it looks like no other one, jobs lead there, and a man, a woman and any people could live there. "Where" keeps a home out of zones that have no such land; every zone has at least 26. Source: `homes.txt`.
 
 **In the country**
 
 | | Home | What it looks like | New jobs there | Where |
 |---|---|---|---|---|
-| 1 | Farm | A wooden farmhouse with a barn, a vegetable patch and a field of grain. | farmer, rice farmer, fruit grower, beekeeper, farm overseer, cattle breeder, pig breeder, goose keeper, animal doctor, cheese maker | not in Dragon Throne, Southern Isles, Catfolk Bazaar |
+| 1 | Farm | A wooden farmhouse with a barn, a field of grain and a mill wheel in the stream. | farmer, rice farmer, fruit grower, beekeeper, miller, farm overseer, cattle breeder, pig breeder, goose keeper, animal doctor, fisher, cheese maker | not in Dragon Throne, Southern Isles, Catfolk Bazaar |
 | 2 | Village | A few thatched houses around a well, with a big old tree. | retiree, truffle hunter, goose keeper, dog trainer, animal doctor, monster hunter, ferryman, blacksmith, carpenter, shoemaker, potter, weaver, builder, clothes mender, nail and horseshoe maker, village healer, village wizard, village elder | anywhere |
 | 3 | Garden cottage | A tiny house almost hidden behind its flowers. | retiree, beekeeper, gardener, flower seller, herbalist, rare flower breeder, novelist, poet | Western Kingdom, Elven Woods, Eastern Empire, Southern Isles |
-| 4 | Vineyard | Rows of vines on a sunny slope below a stone house. | fruit grower, winemaker, farm overseer | Western Kingdom, Eastern Empire, Southern Isles |
-| 5 | High pasture | A small hut on a green mountain meadow with grazing sheep. | retiree, shepherd, cheese maker | not in Wolfkin Tribes, Elven Woods, Orc Horde, Catfolk Bazaar |
-| 6 | Horse ranch | A long stable and a fenced meadow with horses on open grassland. | horse breeder, riding teacher, stable master, animal doctor, racehorse trainer, farrier | not in Wolfkin Tribes, Elven Woods, Dragon Throne, Southern Isles |
-| 7 | Watermill | A mill with a big wooden wheel beside a quiet stream. | miller, fisher | Wolfkin Tribes, Western Kingdom, Elven Woods, Eastern Empire |
-| 8 | Tea hill | A small teahouse among green rows of tea bushes. | tea grower, rare flower breeder, tea master | Eastern Empire, Southern Isles |
+| 4 | Terraced hill | Green rows of vines and tea bushes on a terraced hill, with a small stone house on top. | fruit grower, winemaker, tea grower, rare flower breeder, farm overseer, tea master | Western Kingdom, Eastern Empire, Southern Isles |
+| 5 | Ranch | A wooden ranch on a wide green meadow, with horses and sheep behind a long fence. | retiree, shepherd, horse breeder, riding teacher, stable master, animal doctor, racehorse trainer, cheese maker, farrier | not in Wolfkin Tribes, Elven Woods |
 
 **In the wild**
 
 | | Home | What it looks like | New jobs there | Where |
 |---|---|---|---|---|
-| 9 | Cabin in the woods | A log cabin among tall trees, with firewood stacked by the door. | hermit, truffle hunter, hunter, trapper, forest warden, woodcutter, charcoal burner, royal huntsman, moonshiner, bowyer | Northern Jarldom, Wolfkin Tribes, Western Kingdom, Elven Woods |
-| 10 | Treehouse | A wooden house high in a giant tree, with a rope bridge to the next one. | bird keeper, forest warden, forest sage | Elven Woods, Southern Isles |
-| 11 | Swamp hut | A crooked hut on stilts over a misty swamp, with herbs drying under its roof. | herbalist, swamp guide, frog catcher, potion maker, witch | Eastern Empire, Orc Horde, Southern Isles |
-| 12 | Cave home | A cave made cosy, with a front door, a rug and a chimney through the rock. | hermit, mushroom grower, dragon keeper, gem hunter, fortune teller | anywhere |
-| 13 | Nomad camp | Round tents on a wide plain, with a herd grazing around them. | cattle breeder, reindeer herder, shaman, musician, storyteller, guide | Wolfkin Tribes, Orc Horde, Catfolk Bazaar |
-| 14 | Oasis | Palm trees and a mud-brick house beside a blue pool in the desert. | date grower, camel driver, caravan leader | Catfolk Bazaar |
-| 15 | Mining town | Wooden houses and ore carts at the mouth of a mine. | miner, mine foreman, gold digger, gem hunter, mine owner, tunnel builder, quarry worker | not in Wolfkin Tribes, Elven Woods, Eastern Empire, Southern Isles |
-| 16 | Mountain hut | A stone hut just below the snow, with a lantern by its door. | hermit, mountain guide, mountain rescuer, beacon keeper | not in Wolfkin Tribes, Elven Woods, Orc Horde, Southern Isles |
-| 17 | Sacred grove | Old standing stones in a ring of great trees. | forest sage, shrine keeper, druid, shaman | not in Dragon Throne, Southern Isles, Catfolk Bazaar |
-| 18 | Old ruins | Broken pillars half dug out of the ground, with ropes and tents. | treasure hunter, archaeologist, relic dealer, cult leader | anywhere |
+| 6 | Cabin in the woods | A log cabin among tall trees, with firewood stacked by the door. | hermit, truffle hunter, hunter, trapper, forest warden, woodcutter, charcoal burner, royal huntsman, moonshiner, bowyer | Northern Jarldom, Wolfkin Tribes, Western Kingdom, Elven Woods |
+| 7 | Swamp hut | A crooked hut on stilts over a misty swamp, with herbs drying under its roof. | herbalist, swamp guide, frog catcher, potion maker, witch | Eastern Empire, Orc Horde, Southern Isles |
+| 8 | Cave home | A cave made cosy, with a front door, a rug and a chimney through the rock. | hermit, mushroom grower, dragon keeper, gem hunter, fortune teller | anywhere |
+| 9 | Nomad camp | Round tents beside a clear pool on a wide plain, with a herd grazing around. | date grower, cattle breeder, reindeer herder, camel driver, shaman, musician, storyteller, guide, caravan leader | Wolfkin Tribes, Orc Horde, Catfolk Bazaar |
+| 10 | Mining town | Wooden houses and ore carts at the mouth of a mine. | miner, mine foreman, gold digger, gem hunter, mine owner, tunnel builder, quarry worker | not in Wolfkin Tribes, Elven Woods, Eastern Empire, Southern Isles |
+| 11 | Mountain hut | A stone hut just below the snow, with a lantern by its door. | hermit, mountain guide, mountain rescuer, beacon keeper | not in Wolfkin Tribes, Elven Woods, Orc Horde, Southern Isles |
+| 12 | Sacred grove | A small wooden house high in a giant old tree, with standing stones around its roots. | bird keeper, forest warden, forest sage, shrine keeper, druid, shaman | not in Dragon Throne, Catfolk Bazaar |
+| 13 | Old ruins | Broken pillars half dug out of the ground, with ropes and tents. | treasure hunter, archaeologist, relic dealer, cult leader | anywhere |
 
 **By the water**
 
 | | Home | What it looks like | New jobs there | Where |
 |---|---|---|---|---|
-| 19 | Fishing village | Small houses on a shore, with boats pulled up and nets hung to dry. | fisher, boat builder, net mender, pearl diver, ferryman, flag and sail maker | not in Elven Woods, Dragon Throne, Orc Horde |
-| 20 | Harbour | A busy stone quay with tall ships, cranes and piles of crates. | rat catcher, boat builder, harbour master, dock worker, shipowner, dock foreman, flag and sail maker, map maker, smuggler | not in Elven Woods, Dragon Throne, Orc Horde |
-| 21 | Ship | The deck of a sailing ship far out at sea. | sailor, ship’s captain, ship’s cook, ship’s doctor, pirate, explorer | not in Elven Woods, Dragon Throne, Orc Horde |
-| 22 | Lighthouse | A white lighthouse on a rock, with waves all around it. | lighthouse keeper, beacon keeper | Northern Jarldom, Wolfkin Tribes, Western Kingdom, Southern Isles |
-| 23 | Beach hut | A palm-leaf hut on warm sand, with a hammock in front. | retiree, coconut picker, pearl diver, surfer | Southern Isles, Catfolk Bazaar |
-| 24 | Hot spring | A wooden bathhouse beside a steaming pool. | retiree, bath keeper, masseur | not in Wolfkin Tribes, Western Kingdom, Orc Horde, Southern Isles |
+| 14 | Fishing village | Small huts on a sandy shore, with boats pulled up, nets hung to dry and a hammock. | retiree, coconut picker, fisher, boat builder, net mender, pearl diver, ferryman, surfer, flag and sail maker | not in Elven Woods, Dragon Throne, Orc Horde |
+| 15 | Harbour | A stone harbour with tall ships and piles of crates, and a white lighthouse at its end. | rat catcher, boat builder, harbour master, dock worker, shipowner, lighthouse keeper, dock foreman, flag and sail maker, map maker, beacon keeper, smuggler | not in Elven Woods, Dragon Throne, Orc Horde |
+| 16 | Ship | The deck of a sailing ship far out at sea. | sailor, ship’s captain, ship’s cook, ship’s doctor, pirate, explorer | not in Elven Woods, Dragon Throne, Orc Horde |
+| 17 | Hot spring | A wooden bathhouse beside a steaming pool. | retiree, bath keeper, masseur | not in Wolfkin Tribes, Western Kingdom, Orc Horde, Southern Isles |
 
 **In town**
 
 | | Home | What it looks like | New jobs there | Where |
 |---|---|---|---|---|
-| 25 | Town house | A narrow house on a cobbled street, with flowers at the windows. | retiree, landlord, pigeon keeper, rat catcher, tunnel builder, architect, dressmaker to the rich, matchmaker, language teacher, letter writer, novelist, curse breaker, detective, night watchman, debt collector, thief, forger, masked avenger | anywhere |
-| 26 | Workshop | A workshop open to the street, its walls full of tools. | blacksmith, weaponsmith, goldsmith, locksmith, bell founder, clockmaker, carpenter, toymaker, shoemaker, potter, glassblower, instrument maker, bowyer, candle maker, coffin maker, tailor, weaver, stonemason, gem cutter, tapestry weaver, kettle maker, gunsmith, enchanter, furnace mage | anywhere |
-| 27 | Shop | A small shop with a full window and a bell over the door. | butcher, sweet maker, locksmith, toymaker, tailor, hat maker, perfume maker, gem cutter, court tailor, dressmaker to the rich, flying carpet weaver, shopkeeper, bookseller, pawnbroker, antique dealer, relic dealer, apothecary, fence | anywhere |
-| 28 | Bakery | A warm bakery with a stone oven and fresh bread in the window. | baker, cake maker, sweet maker | not in Dragon Throne, Orc Horde, Catfolk Bazaar |
-| 29 | Tavern | A low, busy room with barrels, long tables and a big fire. | innkeeper, barkeep, brewer, bouncer, singer, musician, storyteller, spy | anywhere |
-| 30 | Theatre | A stage with red curtains in a small round theatre. | costume maker, actor, singer, musician, dancer, theatre owner, stage magician, opera singer, puppeteer, hypnotist | not in Northern Jarldom, Wolfkin Tribes, Orc Horde |
-| 31 | Library | Tall shelves of books with ladders, and people reading at long tables. | archaeologist, librarian, historian, map maker, monster scholar | not in Northern Jarldom, Orc Horde, Southern Isles |
-| 32 | House of healing | A bright hall with clean white beds and shelves of medicine. | doctor, surgeon, nurse, apothecary, hospital head | anywhere |
-| 33 | Market | A square full of stalls under coloured awnings. | flower seller, butcher, noodle cook, clothes mender, tinker, market trader, auctioneer, letter writer, fortune teller, puppeteer, snake charmer, fence | anywhere |
-| 34 | Town hall | A tall stone house with a clock and wide steps. | banker, mayor, judge, sheriff, lawyer, town clerk, tax collector, guild master, governor, night watch sergeant, guild receptionist, night watchman | anywhere |
-| 35 | Art studio | A bright attic with easels, half-done statues and pots of paint. | painter, sculptor, tattooist, poet, artist’s model, court painter, forger | not in Northern Jarldom, Wolfkin Tribes, Orc Horde |
-| 36 | Laboratory | A room full of bubbling glasses, gears and scorch marks. | perfume maker, inventor, firework maker, alchemist, potion maker, golem maker | not in Wolfkin Tribes, Orc Horde, Southern Isles |
-| 37 | Gaming house | A dim hall with card tables, dice and red lanterns. | bouncer, debt collector, card dealer, gambler, crime lord | not in Northern Jarldom, Wolfkin Tribes, Elven Woods |
+| 18 | Town house | A narrow house on a cobbled street, with flowers at the windows. | retiree, landlord, pigeon keeper, rat catcher, tunnel builder, architect, dressmaker to the rich, matchmaker, language teacher, letter writer, novelist, curse breaker, detective, night watchman, debt collector, thief, forger, masked avenger | anywhere |
+| 19 | Workshop | A workshop open to the street, its walls full of tools. | blacksmith, weaponsmith, goldsmith, locksmith, bell founder, clockmaker, carpenter, toymaker, shoemaker, potter, glassblower, instrument maker, bowyer, candle maker, coffin maker, tailor, weaver, stonemason, gem cutter, tapestry weaver, kettle maker, gunsmith, enchanter, furnace mage | anywhere |
+| 20 | Shop | A small shop with a full window and a bell over the door. | butcher, sweet maker, locksmith, toymaker, tailor, hat maker, perfume maker, gem cutter, court tailor, dressmaker to the rich, flying carpet weaver, shopkeeper, bookseller, pawnbroker, antique dealer, relic dealer, apothecary, fence | anywhere |
+| 21 | Bakery | A warm bakery with a stone oven and fresh bread in the window. | baker, cake maker, sweet maker | not in Dragon Throne, Orc Horde, Catfolk Bazaar |
+| 22 | Tavern | A low, busy room with barrels, card tables and a big fire. | innkeeper, barkeep, brewer, bouncer, singer, musician, storyteller, debt collector, card dealer, gambler, spy, crime lord | anywhere |
+| 23 | Theatre | A stage with red curtains in a small round theatre. | costume maker, actor, singer, musician, dancer, theatre owner, stage magician, opera singer, puppeteer, hypnotist | not in Northern Jarldom, Wolfkin Tribes, Orc Horde |
+| 24 | Library | Tall shelves of books with ladders, and people reading at long tables. | archaeologist, librarian, historian, map maker, monster scholar | not in Northern Jarldom, Orc Horde, Southern Isles |
+| 25 | House of healing | A bright hall with clean white beds and shelves of medicine. | doctor, surgeon, nurse, apothecary, hospital head | anywhere |
+| 26 | Market | A square full of stalls under coloured awnings. | flower seller, butcher, noodle cook, clothes mender, tinker, market trader, auctioneer, letter writer, fortune teller, puppeteer, snake charmer, fence | anywhere |
+| 27 | Town hall | A tall stone house with a clock and wide steps. | banker, mayor, judge, sheriff, lawyer, town clerk, tax collector, guild master, governor, night watch sergeant, guild receptionist, night watchman | anywhere |
+| 28 | Art studio | A bright attic with easels, half-done statues and pots of paint. | painter, sculptor, tattooist, poet, artist’s model, court painter, forger | not in Northern Jarldom, Wolfkin Tribes, Orc Horde |
+| 29 | Laboratory | A room full of bubbling glasses, gears and scorch marks. | perfume maker, inventor, firework maker, alchemist, potion maker, golem maker | not in Wolfkin Tribes, Orc Horde, Southern Isles |
 
 **Great houses**
 
 | | Home | What it looks like | New jobs there | Where |
 |---|---|---|---|---|
-| 38 | Manor | A big country house with a long drive and trimmed hedges. | rich idler, landlord, gardener, mine owner, feast master, lord, butler, housekeeper, maid, crime lord | not in Orc Horde |
-| 39 | Castle | A grey castle on a hill, with banners on its towers. | gardener, stable master, falconer, bird keeper, royal huntsman, palace cook, feast master, weaponsmith, royal swordsmith, court tailor, tapestry weaver, royal physician, court wizard, court painter, court jester, royal adviser, envoy, lord, food taster, governor, maid, captain of the guard, gatekeeper, drill sergeant, royal champion, spy | not in Orc Horde, Southern Isles, Catfolk Bazaar |
-| 40 | Wizard’s tower | A crooked tower full of strange lights. | star watcher, wizard, magic teacher, enchanter, archmage, golem maker | not in Orc Horde, Southern Isles |
-| 41 | Temple | A quiet stone temple with candles and offerings. | priest, shrine keeper, bell ringer, high priest | anywhere |
-| 42 | Monastery | White walls and a small bell tower high on a cliff. | winemaker, brewer, candle maker, monk, abbot | not in Wolfkin Tribes, Elven Woods, Orc Horde, Catfolk Bazaar |
+| 30 | Manor | A big country house with a long drive and trimmed hedges. | rich idler, landlord, gardener, mine owner, feast master, lord, butler, housekeeper, maid, crime lord | not in Orc Horde |
+| 31 | Castle | A grey castle on a hill, with banners on its towers. | gardener, stable master, falconer, bird keeper, royal huntsman, palace cook, feast master, weaponsmith, royal swordsmith, court tailor, tapestry weaver, royal physician, court wizard, court painter, court jester, royal adviser, envoy, lord, food taster, governor, maid, captain of the guard, gatekeeper, drill sergeant, royal champion, spy | not in Orc Horde, Southern Isles, Catfolk Bazaar |
+| 32 | Wizard’s tower | A crooked tower full of strange lights. | star watcher, wizard, magic teacher, enchanter, archmage, golem maker | not in Orc Horde, Southern Isles |
+| 33 | Temple | A quiet white temple with a bell tower, high on a cliff. | winemaker, brewer, candle maker, priest, shrine keeper, monk, abbot, bell ringer, high priest | anywhere |
 
 **For those who can’t sit still**
 
 | | Home | What it looks like | New jobs there | Where |
 |---|---|---|---|---|
-| 43 | Fighting school | A sandy yard with wooden dummies and racks of practice swords. | drill sergeant, sword teacher, archery teacher, wrestling coach | anywhere |
-| 44 | Arena | A round stone arena with flags and full stands. | arena champion, arena trainer, arena announcer, royal champion, wrestling champion, shooting champion | Western Kingdom, Dragon Throne, Orc Horde, Catfolk Bazaar |
-| 45 | Beast yard | Big pens with a griffin and a giant boar in them. | dog trainer, falconer, beast tamer, griffin keeper, dragon keeper, monster scholar | not in Western Kingdom, Eastern Empire, Southern Isles |
-| 46 | Caravan | A line of painted wagons on a long road. | camel driver, flying carpet weaver, caravan trader, caravan guard, guide, caravan leader | Western Kingdom, Eastern Empire, Orc Horde, Catfolk Bazaar |
-| 47 | Graveyard | A small house beside old graves and bare trees. | coffin maker, stonemason, necromancer, gravekeeper | Northern Jarldom, Wolfkin Tribes, Western Kingdom, Orc Horde |
-| 48 | Prison | A stone prison with one lit window over its gate. | prison warden, prison cook, executioner | not in Elven Woods, Eastern Empire, Orc Horde, Catfolk Bazaar |
-| 49 | Bandit hideout | Tents and stolen chests behind a waterfall. | moonshiner, bandit chief, smuggler, thief | not in Northern Jarldom, Dragon Throne, Eastern Empire, Catfolk Bazaar |
-| 50 | Circus | A big striped tent with wagons around it. | beast tamer, fortune teller, juggler, strongman, clown, ringmaster, stage magician, trick archer, acrobat, snake charmer, hypnotist | not in Northern Jarldom, Elven Woods, Dragon Throne |
-| 51 | Post station | A roadside station with a mail coach and fresh horses. | stable master, pigeon keeper, farrier, coach driver, messenger, postmaster, toll collector | anywhere |
-| 52 | Open road | A campfire beside a long road, a pack leaning on a milestone. | wanderer, pilgrim, gold digger, treasure hunter, monster hunter, tinker, explorer | anywhere |
-| 53 | Haunted house | A crooked old house with candles moving behind the windows. | curse breaker, exorcist, ghost keeper | not in Dragon Throne, Orc Horde, Southern Isles, Catfolk Bazaar |
-
-## The plan: saved, NOT started (the designer, 4181: "ok save the PLAN first, but dont do it yet")
-
-| | Table | One row is | Rows | When |
-|---|---|---|---|---|
-| 1 | New jobs | a job, its homes, skills, level | 262 | **being settled** |
-| 2 | Home types | a home, what it looks like, its zones | 53 | **being settled** |
-| 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job, home, zone | 39,690 | after 1 and 2; planned a skill at a time |
-| 4 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | the designer reads them before any big run |
-| 5 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
-| 6 | What I do now | a row of table 3 | 39,690 | the same run |
-| 7 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
-| 8 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 5 to 7 |
-| 9 | Home pictures: what each shows | a home, for the event and for the woodcut | 106 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
-| 10 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
-
-5 to 7 are about three and a half hours at the pace of E-0761 (47,880 stories in two hours), on the Claude subscription. How that run was done: E-0761 README, `stories.py`, `go_stories.sh`.
+| 34 | Fighting school | A sandy yard with wooden dummies and racks of practice swords. | drill sergeant, sword teacher, archery teacher, wrestling coach | anywhere |
+| 35 | Arena | A round stone arena with flags and full stands. | arena champion, arena trainer, arena announcer, royal champion, wrestling champion, shooting champion | Western Kingdom, Dragon Throne, Orc Horde, Catfolk Bazaar |
+| 36 | Beast yard | Big pens with a griffin and a giant boar in them. | dog trainer, falconer, beast tamer, griffin keeper, dragon keeper, monster scholar | not in Western Kingdom, Eastern Empire, Southern Isles |
+| 37 | Caravan | A line of painted wagons on a long road. | camel driver, flying carpet weaver, caravan trader, caravan guard, guide, caravan leader | Western Kingdom, Eastern Empire, Orc Horde, Catfolk Bazaar |
+| 38 | Graveyard | A crooked old house beside old graves, with candles moving behind its windows. | coffin maker, stonemason, necromancer, curse breaker, exorcist, ghost keeper, gravekeeper | not in Dragon Throne, Southern Isles, Catfolk Bazaar |
+| 39 | Prison | A stone prison with one lit window over its gate. | prison warden, prison cook, executioner | not in Elven Woods, Eastern Empire, Orc Horde, Catfolk Bazaar |
+| 40 | Bandit hideout | Tents and stolen chests behind a waterfall. | moonshiner, bandit chief, smuggler, thief | not in Northern Jarldom, Dragon Throne, Eastern Empire, Catfolk Bazaar |
+| 41 | Circus | A big striped tent with wagons around it. | beast tamer, fortune teller, juggler, strongman, clown, ringmaster, stage magician, trick archer, acrobat, snake charmer, hypnotist | not in Northern Jarldom, Elven Woods, Dragon Throne |
+| 42 | Post station | A roadside station with a mail coach and fresh horses. | stable master, pigeon keeper, farrier, coach driver, messenger, postmaster, toll collector | anywhere |
+| 43 | Open road | A campfire beside a long road, a pack leaning on a milestone. | wanderer, pilgrim, gold digger, treasure hunter, monster hunter, tinker, explorer | anywhere |
 
 ## Still to design
 
