@@ -28,9 +28,9 @@ The designer asked for all of it on one page (D-1103 point 4151).
 
 **Accepted 31 December:** the place of the music's name (white, black edge, no box) and the bars. **Rarity = how often it happens** (point 4153).
 
-**Open:** the list (`T` in `page/index.html`): what happened, who is in it with a rarity for each side, which picture. Taken from every fact of [all-words.md](../../docs/design/v6-modules/all-words.md) section 2. Who: both sides, never those who only watched; one thing is one memory. Level-ups are none. Every kind has a finished icon in E-0670 (`I` in `prep.py`); wedding, birth and return stories have no pictures yet.
+**Settled (point 4155):** the list `T` in `page/index.html`: what happened, who is in it with a rarity for each side, which picture. **Open:** the page and four more memories (`#su`).
 
-**The page, second try:** four greatest moments; a year at a time, 14 lines, Common ones behind a button; a kind goes through the whole life. Tried on an invented life of twelve years: at most 10 lines a year without the Common ones, nothing cut (`look.mjs`).
+**The page, third try.** The second was rejected ("the ui sucks", "really hard to read"): two columns of small lines that looked alike, icons where a picture exists. Now one column, one text edge, every picture that exists (real event pictures, places, faces from the unit art), the year week by week, filters for kind, person and rarity. Tried on an invented life of twelve years, 186 memories: 13 to 17 a year, about four screens to scroll; nothing cut (`look.mjs`).
 
 ## Next
 

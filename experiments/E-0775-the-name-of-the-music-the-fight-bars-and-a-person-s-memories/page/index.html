@@ -29,22 +29,31 @@ section[hidden]{display:none}.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0
 .pap{position:absolute;left:857px;top:76px;width:1063px;height:1004px;background:#f0deba;color:#2b1d12;padding:12px 18px 0}
 .tab{position:absolute;top:13px;height:54px;border:2px solid #a98a5c;border-radius:9px;background:#f7ebd0;color:#2b1d12;font-size:23px;font-weight:700;display:flex;align-items:center;gap:9px;padding:0 13px}
 .tab.on{background:#2e2016;color:#fff4dc;border-color:#2e2016}
-.pap h4{font-size:24px;margin:14px 0 8px}
-.pap button{min-height:0;height:50px;padding:0 13px;border:2px solid #b89a6b;background:#f9efd8;color:#2b1d12;font-size:20px;border-radius:9px;display:inline-flex;align-items:center;gap:7px}.pap button img{height:36px}
-.pap button.on{background:#2e2016;color:#fff4dc;border-color:#2e2016}.pap button:disabled{opacity:.35}
-.ks{display:flex;gap:9px}.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.m{display:flex;gap:14px;align-items:center;height:118px;border:2px solid #b89a6b;border-left:9px solid var(--c);border-radius:9px;background:#f9efd8;padding:7px}
-.m img{width:150px;height:98px;object-fit:cover;border-radius:6px;flex:none}.m img.ic{object-fit:contain}.m p{font-size:21.5px;line-height:1.24;margin:0}.m small{display:block;font-size:18px;color:#5d4936}
-.ys{display:flex;gap:8px;align-items:center;margin:16px 0 8px;height:46px}.ys b{font-size:24px;margin-right:6px}.pap .ys button{height:44px;min-width:54px;justify-content:center}
-.ls{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(7,64px);gap:0 22px}
-.l{display:flex;gap:12px;align-items:center;border-bottom:1px solid #cdb488}.l img{width:46px;height:46px;object-fit:contain;flex:none}.l p{font-size:19px;line-height:1.18;margin:0}.l small{display:block;font-size:16px;color:#5d4936}
-.ft{position:absolute;left:18px;right:18px;bottom:12px;display:flex;justify-content:space-between;align-items:center;font-size:20px;color:#5d4936}.pg{display:flex;gap:10px;align-items:center}
+.wide{width:min(1920px,100vw - 24px);margin-left:calc(50% - min(960px,50vw - 12px))}
+.pap button{min-height:0;border:2px solid #b89a6b;background:#f9efd8;color:#2b1d12;border-radius:9px;font-size:23px;cursor:pointer}.pap button:hover{border-color:#6b4a22}
+.pap button.on{background:#2e2016;color:#fff4dc;border-color:#2e2016}.pap{display:flex;flex-direction:column;gap:11px}
+.ys{display:flex;gap:7px;flex:none}.ys button{height:54px;flex:1;padding:0}.ys .w{flex:none;padding:0 15px}.ys .pale{opacity:.38}
+.fi{display:flex;gap:9px;align-items:center;flex:none}.fi>.dr>button,.cl{height:54px;padding:0 14px;display:flex;align-items:center;gap:9px}.fi img{height:38px}.fi .fc{height:38px;width:44px;object-fit:cover;border-radius:6px}.fi em{font-style:normal;font-size:19px}.fi u{width:20px;height:20px;border-radius:50%;flex:none}
+.dr{position:relative}.mn{position:absolute;z-index:3;left:0;top:60px;width:390px;background:#f0deba;border:3px solid #6b4a22;border-radius:12px;padding:10px;display:grid;gap:7px;box-shadow:0 10px 30px #0008}.mn button{height:58px;display:flex;align-items:center;gap:12px;padding:0 14px;text-align:left}.mn span{flex:1}.mn small{font-size:20px;font-weight:400}.mn button:disabled{opacity:.4;cursor:default}
+.nn{margin-left:auto;font-size:22px;color:#5d4936}
+.sc2{flex:1;min-height:0;overflow-y:auto;margin-right:-10px;padding:0 14px 30px 0;scrollbar-width:auto;scrollbar-color:#8a6a3c #e2cb9d}
+.wk{display:flex;align-items:center;justify-content:center;gap:20px;font-size:33px;font-weight:900;line-height:1;margin:20px 0 14px}.wk:first-child{margin-top:6px}.wk img{height:58px;width:250px;object-fit:contain}.wk img:first-child{object-position:right}.wk img:last-child{object-position:left}
+.pap .e{display:grid;grid-template-columns:330px 1fr;gap:26px;align-items:center;width:100%;padding:8px 0;border:0;background:none;border-radius:0;text-align:left;font-weight:400}
+.e .pi{width:258px;height:172px;object-fit:cover;border:4px solid #3a2717;border-radius:4px;display:block;justify-self:end}.e .ico{border:0;background:none;width:172px;height:132px;display:grid;place-items:center}.ico img{width:128px;height:128px;object-fit:contain}
+.big .pi{width:330px;height:220px;border:6px solid var(--c)}.big .ico{border:0;height:170px}.sm .pi{width:144px;height:96px;border-width:3px}.sm .ico{width:144px;height:82px}.sm .ico img{width:78px;height:78px}
+.tx{display:block}.tx strong{display:block;font-size:31px;line-height:1.18;font-weight:900}.big strong{font-size:39px}.sm strong{font-size:26px;font-weight:700}.tx i,.bc i{font-style:normal;font-size:23px;line-height:1.3;color:#4c3a28}.tx i{display:block;margin-top:4px}
+.ra{display:inline-block;margin-top:8px;font-size:23px;line-height:1;color:var(--c)}.ra::before{content:"";display:inline-block;width:15px;height:15px;border-radius:50%;background:var(--c);margin-right:9px;vertical-align:-1px}.sm .ra{margin-top:5px;font-size:21px}
+button.e:hover strong,button.bc:hover strong{text-decoration:underline}
+.be{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px;padding-top:4px}.pap .bc{display:block;border:0;background:none;padding:0;text-align:left;font-weight:400;border-radius:0}.bp{display:block;width:100%;height:326px;object-fit:cover;border:5px solid var(--c);border-radius:5px}.bp.ico{display:grid;place-items:center;background:#f9efd8}.bp.ico img{width:190px;height:190px}.bc strong{display:block;font-size:30px;line-height:1.18;font-weight:900;margin-top:10px}.bc span:last-child{display:flex;gap:18px;align-items:baseline}
+.sc2{mask-image:linear-gradient(#000 calc(100% - 46px),transparent)}.em{font-size:26px;text-align:center;margin:120px auto}
+.op{position:absolute;inset:0;z-index:5;background:#f0deba;padding:26px 60px;text-align:center}.op img{width:846px;height:564px;object-fit:cover;border:5px solid #3a2717;border-radius:5px}.op h3{font-size:42px;font-weight:900;margin:18px 0 8px;line-height:1.1}.op p{font-size:27px;line-height:1.4;max-width:880px;margin:0 auto 20px}.pap .op button{height:58px;padding:0 34px}
+@media(max-width:700px){#ms>img,#ms>.tab{visibility:hidden}.wide{aspect-ratio:1063/1004}}
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px;margin:18px 0}
 .big{font-size:23px;font-weight:700;color:#ffcf5c;margin:0 0 4px}
-table{border-collapse:collapse;width:100%;margin:10px 0 8px}td,th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid #5b4650;vertical-align:top}th{color:#c9b89f}td:first-child{font-weight:700;width:31%}td:nth-child(2){width:21%}td:nth-child(3){width:27%}.no{color:#a8968a}.sc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:18px 0}.sc b{display:block;font-size:20px}.gr th{color:#ffcf5c;font-size:20px;padding-top:24px}
+table{border-collapse:collapse;width:100%;margin:10px 0 8px}td,th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid #5b4650;vertical-align:top}th{color:#c9b89f}td:first-child{font-weight:700;width:31%}td:nth-child(2){width:21%}td:nth-child(3){width:27%}.no{color:#a8968a}.ex td:first-child{width:20%}.ex td:nth-child(n+2){width:auto}#su td:first-child{width:34%}.sc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:18px 0}.sc b{display:block;font-size:20px}.gr th{color:#ffcf5c;font-size:20px;padding-top:24px}
 .say{display:flex;gap:14px;align-items:center;margin:14px 0}.say img{width:72px;height:64px;object-fit:cover;border-radius:8px;border:2px solid #a67c3d;flex:none}.say q{quotes:none;background:#f9efd8;color:#2b1d12;border-radius:12px;padding:10px 16px;display:block}.say small{color:#c9b89f;display:block;font-size:15px}
 .ask{background:#f0dcb4;color:#2a1c14;border-radius:10px;padding:18px 20px;margin:30px 0 50px}.ask p{margin:0 0 8px;max-width:78ch}.ask p:last-child{margin:0}
-@media(max-width:700px){#all thead{display:none}#all tr{display:block;border-bottom:1px solid #5b4650;padding:10px 0}#all td{display:block;width:auto;border:0;padding:2px 0}#all td[data-l]::before{content:attr(data-l) ': ';color:#c9b89f}#all td:empty{display:none}#all br{display:none}}
+@media(max-width:700px){#all thead,#su thead{display:none}#all tr,#su tr{display:block;border-bottom:1px solid #5b4650;padding:10px 0}#all td,#su td{display:block;width:auto;border:0;padding:2px 0}#all td[data-l]::before,#su td[data-l]::before{content:attr(data-l) ': ';color:#c9b89f}#all td:empty{display:none}#all br{display:none}}
 </style></head><body>
 <header><h1>Music name, fight bars, memories</h1></header>
 <nav role="tablist" aria-label="Pages"><button role="tab" id="t-music" data-t="music">Name of the music</button><button role="tab" id="t-fight" data-t="fight">Fight bars</button><button role="tab" id="t-memories" data-t="memories">Memories</button></nav>
@@ -62,12 +71,17 @@ table{border-collapse:collapse;width:100%;margin:10px 0 8px}td,th{text-align:lef
 <div class="mu" style="left:24px;top:98px"><i>♪</i>Name of the track <small>who made it</small></div></div></div>
 </section>
 <section id="p-memories" hidden>
-<h2 style="margin-top:6px">What counts as a memory, and who is in it</h2>
+<h2 style="margin-top:6px">The Memories page</h2>
+<p>Try it: twelve years of a sample life. It runs week by week, like the year’s page of the newspaper. Press a story to open it. The filters work together, and a year with nothing in it turns pale.</p>
+<div class="view wide"><div class="st" id="ms"><img src="i/silvan.jpg" alt="Silvan's Character screen with a new page, Memories">
+<div class="tab" style="left:874px"><img src="i/ic-story.webp" alt="" height="36">Story</div><div class="tab on" style="left:1469px;width:242px;justify-content:center"><img src="i/k-tab.webp" alt="" height="38">Memories</div>
+<div class="pap" id="pap"></div></div></div>
+<h2>What counts as a memory, and who is in it</h2>
 <p>Something is a memory if you would still tell it about that person years later. It is on the page of everybody named here, each with a rarity of their own.</p>
 <div class="sc">
-<div><b style="color:#cbbfb0">Common</b>all the time</div><div><b style="color:#9ccc6a">Uncommon</b>now and then</div><div><b style="color:#7db4f0">Rare</b>rarely, but it can come again</div><div><b style="color:#d39ae0">Epic</b>once or twice in a life</div><div><b style="color:#ffc14d">Legendary</b>once in a lifetime</div><div><b style="color:#ff8080">Mythic</b>once for the whole company</div></div>
+<div><b style="color:#cbbfb0">Common</b>all the time</div><div><b style="color:#9ccc6a">Uncommon</b>now and then</div><div><b style="color:#7db4f0">Rare</b>rarely, but it can come again</div><div><b style="color:#d39ae0">Epic</b>once or twice in a life</div><div><b style="color:#ffc14d">Legendary</b>once in a lifetime</div><div><b style="color:#ff8080">Mythic</b>founding the company</div></div>
 <table id="all"><thead><tr><th>What happened</th><th>It happened to</th><th>Also in it</th><th>Picture</th></tr></thead><tbody></tbody></table>
-<p class="dim">An event’s stars already follow this rule: 1 star comes in 50% of weeks, 5 stars in 3%. So do a relic’s. Every kind has a finished icon. * Still to be drawn; the icon stands in until then.</p>
+<p class="dim">An event’s stars already follow this rule: 1 star comes in 50% of weeks, 5 stars in 3%. Every kind has a finished icon. * Still to be drawn; until then the other’s portrait stands in, or the icon.</p>
 <h2>How the game decides who is in it</h2>
 <div class="three">
 <div><p class="big">Both sides</p><p>The one it happened to, and those who did it or helped. So a Doctor remembers patients, and a teacher remembers pupils.</p></div>
@@ -75,86 +89,108 @@ table{border-collapse:collapse;width:100%;margin:10px 0 8px}td,th{text-align:lef
 <div><p class="big">Not those who watched</p><p>If everybody who was in the fort counted, all pages would fill with the same memories. News of the whole company stays in its papers.</p></div>
 <div><p class="big">One thing, one memory</p><p>A wedding that is also the week's front page is kept once. If two rarities fit, the rarer one counts.</p></div>
 </div>
-<h2>One memory, told from each side</h2>
+<h2>What one memory saves</h2>
+<p>It is saved once, with the role of each person. Every kind has one sentence for each role, and the game fills in the names. So one saved memory reads differently on each page.</p>
+<table id="fl" class="ex"><thead><tr><th>Field</th><th>A wound healed</th><th>A quest won</th><th>A promise</th></tr></thead><tbody>
+<tr><td>When</td><td>Year 4, week 11</td><td>Year 4, week 13</td><td>Year 5, week 2</td></tr>
+<tr><td>Kind</td><td>Healed</td><td>Quest won</td><td>Something else</td></tr>
+<tr><td>It happened to</td><td>Liswen</td><td>Silvan, Rusk, Maren</td><td>Silvan</td></tr>
+<tr><td>Also in it</td><td>Odo, as the Doctor</td><td>nobody</td><td>you</td></tr>
+<tr><td>Place</td><td>none</td><td>the Crypt</td><td>none</td></tr>
+<tr><td>About</td><td>broken arm</td><td>Nightmare</td><td>none</td></tr>
+<tr><td>Story</td><td>none</td><td>none</td><td>none</td></tr>
+<tr><td>Free text</td><td>empty</td><td>empty</td><td>You promised Silvan a card salon.</td></tr>
+<tr><td>Rarity</td><td>Common for both</td><td>Uncommon</td><td>set by whoever writes it</td></tr></tbody></table>
+<h3 style="margin-top:22px">The wound healed, as each of them reads it</h3>
 <div id="says"></div>
-<p class="dim">When somebody leaves the company, their name and face stay in the memories of the others.</p>
-<h2>A free text field</h2>
-<p>Yes, one, and nearly always empty. It holds a single sentence for something no kind covers, such as a promise made while talking to you. Normal memories don't need it: their sentence is built from the facts, so it can be translated and never goes wrong. The game never reads the field for a rule.</p>
+<p class="dim">“Story” holds the number of a week’s story; its title, text and picture come from there. The picture is never saved: it follows from the story, the place, the people or the kind. When somebody leaves, their name and face stay in the memories of the others.</p>
+<h2>Four more I suggest</h2>
+<table id="su" class="ex"><thead><tr><th>Memory</th><th>Who</th><th>Rarity</th><th>Why</th></tr></thead><tbody></tbody></table>
+<p class="dim">The first is from v5. v5 also kept beating a boss, which here is the same memory as winning the quest.</p>
 <h2>Not memories</h2>
-<p>A week of work, XP and levels, wages, meals, moods, single skill checks, and being given a relic. They come too often, or can be undone.</p>
-<h2>The Memories page, for a long life</h2>
-<p>Try it: this sample life is twelve years long. The greatest moments stay on top. Below them is one year at a time, one line a memory, each with an icon, so nothing depends on a picture. A kind at the top, such as People, goes through the whole life.</p>
-<div class="view"><div class="st"><img src="i/silvan.jpg" alt="Silvan's Character screen with a new page, Memories">
-<div class="tab" style="left:874px"><img src="i/ic-story.webp" alt="" height="36">Story</div><div class="tab on" style="left:1469px;width:242px;justify-content:center"><img src="i/k-tab.webp" alt="" height="38">Memories</div>
-<div class="pap" id="pap"></div></div></div>
+<p>A week of work, XP, wages, meals, moods, single skill checks, finding or being given a relic, and a child who will never come home.</p>
 <div class="ask"><h3>The one thing to decide</h3><p>Should news of the whole company, such as a war or a disaster, also be on everybody's page? I say no, for the reason above. People who were there can still bring it up in talk later.</p></div>
 </section>
 </main>
 <script>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const L={},put=(y,w,k,g,c,t,p)=>(y>1||w>5)&&(L[y]??=[]).push({y,w,k,g,c,t,p});
-{let q=7;const n=m=>(q=q*48271%2147483647)%m,of=a=>a[n(a.length)];
-const pl=['the Snow Wastes','the Crypt','the Robbers’ Woods','the Sunken Mill','the Ember Lair','the Necropolis','the Old Lighthouse'],fr=['Mira','Hesk','Nia','Tamsin','Garrow','Odo','Rusk'],two=()=>{const a=of(fr);let b=of(fr);while(b===a)b=of(fr);return a+' and '+b},bone=['an arm','a leg','a rib','a hand'];
-for(let y=1;y<=12;y++){if(y===10)fr.pop();for(let i=0;i<8;i++){const w=1+n(16),x=n(10);if(x<6)put(y,w,x?'won':'lost','quests','c',`${x?'Won':'Lost'} a quest in ${of(pl)}, with ${two()}.`);else if(x<9)put(y,w,x>6?'won':'lost','quests','u',`${x>6?'Won':'Lost'} a Hard quest in ${of(pl)}, with ${two()}.`);else put(y,w,'won','quests','r',`Won a Nightmare quest in ${of(pl)}, with ${two()}.`)}
-for(let i=0;i<1+n(3);i++){const w=1+n(13),b=of(bone);put(y,w,'hurt','wounds','c',`Broke ${b} in ${of(pl)}.`);put(y,w+2,'healed','wounds','c',`The broken ${b.split(' ')[1]} was healed by Vosk.`)}
-if(n(3))put(y,2+n(14),'raid','quests','r',`Defended the fort against ${of(['bandits','orcs','wolfkin raiders'])}, with ${two()}.`);
-if(n(2))put(y,1+n(16),'learn','fame','c',`Learned Roguery from ${of(fr)}.`);if(n(2))put(y,1+n(16),'good','finds','u',`Made our first ${of(['lace','velvet','machinery','fine paper','opium'])}.`)}}
-const ev=[[2,3,'c','Steps to the Bathtub'],[2,14,'r','Duel at the Pass'],[3,5,'c','Grandmother Is Worried'],[4,11,'u','The Old Gang Came Over'],[5,2,'c','He Did Not See the Steps'],[6,9,'r','Half of the Curse'],[7,13,'u','His Old Horse Is Back'],[8,4,'l','The Old Man in Chains'],[9,7,'r','Cows Across the Flood'],[10,10,'r','The Sheriff Knew Him'],[12,2,'u','Pilgrims in the Rain']];
-ev.forEach(e=>put(e[0],e[1],'story','events',e[2],`In the news: “${e[3]}”.`));
-[[1,6,'join','fame','l','Joined the company.','me'],[1,6,'won','quests','m','Won our first Nightmare quest, in the Crypt, with Rusk and Mira.','crypt-big'],[1,12,'friends','people','u','Became good friends with Rusk.'],[2,1,'award','fame','r','Was Quick Thinker of the year.'],[2,8,'friends','people','r','Became best friends with Rusk.'],[2,15,'epithet','fame','e','Earned the name “Soft Hands”.'],[3,4,'love','people','r','Fell in love with Nia.'],[3,10,'love','people','e','Got engaged to Nia.'],[3,14,'wedding','people','l','Married Nia.'],[4,6,'rivals','people','r','Became sworn enemies with Garrow.'],[5,12,'relic','finds','e','Found a 4-star cloak in the Snow Wastes.'],[6,3,'star','fame','r','Gained a star in Roguery.'],[7,5,'epithet','fame','e','Earned the name “Early Guest”.'],[8,9,'friends','people','r','Made peace with Garrow.'],[9,15,'award','fame','r','Was Best Fighter of the year.'],[10,3,'leave','people','r','Rusk left the company.'],[11,8,'relic','finds','e','Found a 4-star lockpick in the Ember Lair.'],[12,1,'award','fame','r','Was Toughest of the year.']].forEach(e=>put(...e));
-const CO={c:'#6e6152',u:'#475c2c',r:'#315a7f',e:'#754068',l:'#a06406',m:'#8c1e26'},WO={c:'Common',u:'Uncommon',r:'Rare',e:'Epic',l:'Legendary',m:'Mythic'},rk=m=>'curelm'.indexOf(m.c),SE=['Spring','Summer','Autumn','Winter'],dt=m=>`${SE[(m.w-1)>>2]}, week ${(m.w-1)%4+1}`;
-const ALL=Object.values(L).flat().sort((a,b)=>b.y-a.y||b.w-a.w||rk(b)-rk(a)),TOP=[...ALL].sort((a,b)=>rk(b)-rk(a)||a.y-b.y).slice(0,4),KI=[['all','All','all'],['quests','Quests','quests'],['people','People','friends'],['wounds','Wounds','hurt'],['fame','Fame','award'],['finds','Finds','relic'],['events','Events','story']];
-let kind='all',year=12,page=0,small=false;
-const draw=()=>{const big=kind==='all'?ALL.filter(m=>m.y===year&&m.c!=='c'):ALL.filter(m=>m.g===kind&&(small||m.c!=='c')),low=kind==='all'?ALL.filter(m=>m.y===year&&m.c==='c'):ALL.filter(m=>m.g===kind&&m.c==='c'),li=kind==='all'&&small?ALL.filter(m=>m.y===year):big,N=14,pg=Math.max(1,Math.ceil(li.length/N));page=Math.min(page,pg-1);
-$('#pap').innerHTML=`<div class="ks">${KI.map(k=>`<button data-k="${k[0]}" class="${kind===k[0]?'on':''}"><img src="i/k-${k[2]}.webp" alt="">${k[1]}</button>`).join('')}</div>
-<h4>Greatest moments</h4><div class="g">${TOP.map(m=>`<div class="m" style="--c:${CO[m.c]}"><img class="${m.p?'':'ic'}" src="i/${m.p||'k-'+m.k}.webp" alt=""><p><small><b style="color:${CO[m.c]}">${WO[m.c]}</b> · Year ${m.y}</small>${m.t}</p></div>`).join('')}</div>
-<div class="ys">${kind==='all'?`<b>Year</b>${Array.from({length:12},(_,i)=>`<button data-y="${i+1}" class="${year===i+1?'on':''}">${i+1}</button>`).join('')}`:`<b>All twelve years, newest first</b>`}</div>
-<div class="ls" style="grid-template-rows:repeat(${Math.max(1,Math.ceil(li.slice(page*N,page*N+N).length/2))},64px)">${li.slice(page*N,page*N+N).map(m=>`<div class="l"><img src="i/k-${m.k}.webp" alt=""><p>${m.t}<small><b style="color:${CO[m.c]}">${WO[m.c]}</b> · ${kind==='all'?'':'Year '+m.y+', '}${kind==='all'?dt(m):dt(m).toLowerCase()}</small></p></div>`).join('')||'<p>Only Common memories here.</p>'}</div>
-<div class="ft">${low.length?`<button data-s="1" class="${small?'on':''}">${small?'Hide':'Show'} ${low.length} Common</button>`:'<span></span>'}<span class="pg">${pg>1?`<button data-p="-1" ${page?'':'disabled'}>‹</button> ${page+1} of ${pg} <button data-p="1" ${page<pg-1?'':'disabled'}>›</button>`:''}</span></div>`};
-$('#pap').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.k){kind=d.k;page=0;small=false}if(d.y){year=+d.y;page=0}if(d.s){small=!small;page=0}if(d.p)page+=+d.p;draw()};draw();
+const ST={"e0053":{"t":"Tracks Side by Side","s":3,"x":"An old hunter found the tracks of bears, wolves and boars side by side on one road. He had never seen them travel together. All the tracks lead toward our fort, and we must fight the beasts off."},"e0136":{"t":"Pilgrims in the Rain","s":2,"x":"A group of pilgrims knocked at our gate, soaked to the skin and shivering. Silvan has a kind heart and could not send them on like that. Each of them left wearing one of our cloaks."},"e1052":{"t":"Bread for the Raid","s":3,"x":"Bandits have taken over a mill in the hills. They are making the miller bake all night, because they need bread for the march to our fort. The fight against them is on our quest board."},"e1318":{"t":"They Took the Herd","s":3,"x":"At dawn the tribal raiders reached the river meadow where our cattle graze. They tied up the herdsman and drove the whole herd away. Now they are marching on to raid our fort."},"e1777":{"t":"He Did Not See the Steps","s":1,"x":"Silvan has been in low spirits all week. Today he rolled a barrel of mead along without looking, and did not see the steps. It burst, and all the mead ran out."},"e2003":{"t":"Free Supper on the Road","s":3,"x":"Slavers dressed as priests are offering travellers a free supper by the road. There is a sleeping powder in the soup, and everybody who eats it wakes up in chains. The slavers are moving on, and our fort is next."},"e3822":{"t":"Up a Tree at the Ford","s":3,"x":"Wild beasts are on their way to raid our fort, and they met our supply cart at the ford. The drivers climbed a tree and watched them crack open every barrel. All that preserved food is gone."},"e3857":{"t":"Grandmother Is Worried","s":1,"x":"A parcel came from the east for Silvan. His grandmother writes very politely that mercs surely do not eat enough, and hopes he is not too thin. She packed his favourite tea with the letter, and he has been cheerful ever since."},"e4032":{"t":"The Old Gang Came Over","s":2,"x":"Silvan was an outlaw once, and he loves company. He met his old gang on the road and invited all of them to the fort. They drank until sunrise, and our grog is gone."},"e4478":{"t":"Duel at the Pass","s":3,"x":"A robber chief had closed the mountain pass and dared anybody to fight him. Only Silvan was brave enough to step forward. He won the duel, and we got a lot of gold for the robber."},"e4824":{"t":"The Old Man in Chains","s":5,"x":"Silvan found an old man chained up in a cave, and was too kind to leave him there. It was a demon lord. All our mercs had to hunt him for days before he was chained again."},"e4893":{"t":"The Sheriff Knew Him","s":3,"x":"Silvan had never killed anybody until a robber came at him with a knife last night. The sheriff knew the dead man from his wanted posters, and paid Silvan the reward for our purse."},"e5359":{"t":"The Knights Lost","s":3,"x":"A lord sent his knights to stop the greenskins marching on our fort, but the knights lost. Now the orcs wear their armour and carry their gold. They will be harder to beat, but richer."},"e6230":{"t":"His Old Horse Is Back","s":2,"x":"Silvan sold his old horse to get here, and joined us a year ago today. The company found the buyer and paid dearly to get it back. The horse knew him at once."},"e6443":{"t":"Steps to the Bathtub","s":1,"x":"An old merc could no longer climb into the bathtub. Silvan, without a job this week, built steps to it and heated baths for everybody. The old man stayed in until his fingers wrinkled."},"e6458":{"t":"Half of the Curse","s":3,"x":"A stranger was dying of a curse that allowed no sleep. Silvan, once a witch, could not lift it, so he took half of it himself. The stranger stayed, and they sit up together half the night."}};
+// a memory: y year, w week, g kind, c rarity, t title, l second line, p picture, k icon, n people, s story
+const M=[],put=(y,w,g,c,t,l,x={})=>(y>1||w>=6)&&M.push({y,w,g,c,t,l,n:[],...x});
+{let q=7;const n=m=>(q=q*48271%2147483647)%m,of=a=>a[n(a.length)],F=['Maren','Hesk','Liswen','Odo','Rusk'],two=()=>{const a=of(F);let b=of(F);while(b===a)b=of(F);return [a,b]},
+PL=[['The tribute town','tribute'],['The gambling house','gambling'],['Treasure island','treasure'],['The hidden valley','valley'],['The mad doctor’s tower','doctor'],['The sacred grove','grove'],['The robbers’ woods','woods'],['The snow wastes','snow']],lv={roguery:4,ranged:3,lore:1},RA=['e0053','e1052','e1318','e2003','e5359','e3822'];
+for(let y=1;y<=12;y++){if(y===10)F.pop();
+for(let i=0;i<7;i++){const p=of(PL),w=1+n(16),x=n(12),b=two(),won=n(5)>0;put(y,w,'quests',x>9?'u':'c',`${won?'Won':'Lost'} ${x>9?'a Nightmare':x>6?'a Hard':x>3?'a Medium':'an easy'} quest`,`${p[0]}, with ${b.join(' and ')}`,{p:'pl-'+p[1],n:b})}
+for(let i=0;i<1+n(2);i++){const w=1+n(13),b=of(['arm','leg','chest']),p=of(PL);put(y,w,'wounds','c',{arm:'Broke an arm',leg:'Broke a leg',chest:'Cracked a rib'}[b],p[0],{k:b});put(y,w+2,'wounds','c',{arm:'Broken arm healed',leg:'Broken leg healed',chest:'Cracked rib healed'}[b],'by Odo',{k:'healed',n:['Odo']})}
+const RB=two();if(y%2)put(y,2+n(14),'quests','u','Defended the fort in a raid','with '+RB.join(' and '),{p:'ev-'+RA[(y-1)/2],n:RB,s:RA[(y-1)/2]});
+for(let i=0;i<2+n(2);i++){const k=of(['roguery','ranged','lore']);put(y,1+n(16),'growth','u',`Reached level ${++lv[k]} in ${k[0].toUpperCase()+k.slice(1)}`,'',{k,L:k})}
+if(n(2))put(y,1+n(16),'growth','c','Finished a Roguery lesson',`taught by ${F[3-n(3)]}`,{k:'learn'});if(y>2&&n(2)){const g=of(['velvet','opium','wine']);if(!M.some(m=>m.k===g))put(y,1+n(16),'work','u',`Made our first ${g}`,'',{k:g})}}
+// levels in the order they came
+const by={};M.filter(m=>m.L).sort((a,b)=>a.y-b.y||a.w-b.w).forEach(m=>{const b=by[m.L]??={roguery:4,ranged:3,lore:1}[m.L];m.t=m.t.replace(/\d+/,by[m.L]=b+1)})}
+[[2,3,'c','e6443'],[2,14,'r','e4478'],[3,5,'c','e3857'],[4,11,'u','e4032'],[5,2,'c','e1777'],[6,9,'r','e6458'],[7,13,'u','e6230'],[8,4,'l','e4824'],[10,10,'r','e4893'],[12,2,'u','e0136']].forEach(e=>put(e[0],e[1],'events',e[2],'“'+ST[e[3]].t+'”','The week’s story',{p:'ev-'+e[3],s:e[3]}));
+[[1,6,'growth','l','Joined the company','',{p:'me'}],[1,14,'quests','l','Won our first Nightmare quest','The crypt, with Rusk and Maren',{p:'pl-crypt',n:['Rusk','Maren']}],[1,12,'people','c','Became good friends with Rusk','',{p:'rusk',n:['Rusk']}],[2,1,'growth','r','Won the award Quick Thinker','for the year before',{k:'award'}],[2,8,'people','u','Became best friends with Rusk','',{p:'rusk',n:['Rusk']}],[2,15,'growth','e','Earned the name “By a Hair”','Beat a Nightmare boss with 1 HP left',{p:'ev-hair'}],[3,4,'people','r','Fell in love with Liswen','',{p:'liswen',n:['Liswen']}],[3,10,'people','e','Got engaged to Liswen','',{p:'liswen',n:['Liswen']}],[3,14,'people','l','Married Liswen','',{p:'liswen',n:['Liswen']}],[4,6,'people','u','Became sworn enemies with Hesk','',{p:'hesk',n:['Hesk']}],[6,3,'growth','r','Gained a star in Roguery','',{k:'roguery'}],[7,5,'growth','e','Earned the name “the Whole Army”','',{p:'ev-army'}],[9,15,'growth','r','Won the award Best Fighter','',{k:'award'}],[10,3,'people','r','Rusk left the company','',{p:'rusk',n:['Rusk']}],[11,8,'growth','r','Learned Athletics','A new skill',{k:'star'}],[12,1,'growth','r','Won the award Toughest','for the year before',{k:'award'}]].forEach(e=>put(...e));
+const RO='curelm',CO={c:'#5f5344',u:'#3f5a22',r:'#22578a',e:'#7a3569',l:'#935200',m:'#8c1e26'},WO={c:'Common',u:'Uncommon',r:'Rare',e:'Epic',l:'Legendary',m:'Mythic'},rk=m=>RO.indexOf(m.c);
+M.sort((a,b)=>a.y-b.y||a.w-b.w||rk(b)-rk(a));
+const KI={quests:['Quests','quests'],events:['Events','story'],people:['People','friends'],growth:['Growth and fame','award'],wounds:['Wounds','hurt'],work:['Work','good']},PE=['Rusk','Liswen','Hesk','Maren','Odo'];
+let tab=12,F={what:'',who:'',rar:''},menu='',top0=true;
+const ok=(m,not)=>(not==='what'||!F.what||m.g===F.what)&&(not==='who'||!F.who||m.n.includes(F.who))&&(not==='rar'||!F.rar||rk(m)>=RO.indexOf(F.rar)),intab=m=>typeof tab!=='number'||m.y===tab;
+const fig=(m,cl)=>m.p?`<img class="${cl}${/^(me|rusk|liswen|hesk|maren|odo)$/.test(m.p)?' face':''}" src="i/${m.p}.webp" alt="">`:`<span class="${cl} ico"><img src="i/k-${m.k}.webp" alt=""></span>`;
+const rar=m=>`<b class="ra" style="--c:${CO[m.c]}">${WO[m.c]}</b>`;
+const entry=m=>{const z=rk(m)>2?'big':m.c==='c'&&m.g!=='events'?'sm':'md';return `<${m.s?`button data-s="${m.s}"`:'div'} class="e ${z}" style="--c:${CO[m.c]}">${fig(m,'pi')}<span class="tx"><strong>${m.t}</strong>${m.l?`<i>${m.l}</i>`:''}${rar(m)}</span></${m.s?'button':'div'}>`};
+const drop=(id,label,none,opts)=>{const v=F[id],o=opts.find(x=>x[0]===v);return `<span class="dr"><button data-m="${id}" class="${v?'on':''}" aria-expanded="${menu===id}">${o?`${o[2]||''}${o[1]}`:label}<em>▾</em></button>${menu===id?`<div class="mn">${[['',none,''],...opts].map(x=>{const c=M.filter(m=>ok(m,id)&&intab(m)&&(id==='what'?!x[0]||m.g===x[0]:id==='who'?!x[0]||m.n.includes(x[0]):!x[0]||rk(m)>=RO.indexOf(x[0]))).length;return `<button data-v="${x[0]}" class="${v===x[0]?'on':''}" ${c?'':'disabled'}>${x[2]||''}<span>${x[1]}</span><small>${c}</small></button>`}).join('')}</div>`:''}</span>`};
+const draw=()=>{let L=M.filter(m=>ok(m)&&intab(m)),h='';
+if(tab==='best'){L=L.filter(m=>rk(m)>2||F.rar||L.length<13).sort((a,b)=>rk(b)-rk(a)||a.y-b.y).slice(0,12);h=`<div class="be">${L.map(m=>`<${m.s?`button data-s="${m.s}"`:'div'} class="bc" style="--c:${CO[m.c]}">${fig(m,'bp')}<strong>${m.t}</strong><span>${rar(m)}<i>Year ${m.y}, week ${m.w}</i></span></${m.s?'button':'div'}>`).join('')}</div>`}
+else{let k='';L.forEach(m=>{const a=m.y+'-'+m.w;if(a!==k){k=a;const s=(m.w-1)>>2;h+=`<h3 class="wk"><img src="i/b-${s}l.webp" alt=""><span>${tab==='all'?`Year ${m.y}, week ${m.w}`:`Week ${m.w}`}</span><img src="i/b-${s}r.webp" alt=""></h3>`}h+=entry(m)})}
+const any=F.what||F.who||F.rar;
+$('#pap').innerHTML=`<div class="ys"><button data-t="best" class="w ${tab==='best'?'on':''}">Greatest</button><button data-t="all" class="w ${tab==='all'?'on':''}">All years</button>${Array.from({length:12},(_,i)=>`<button data-t="${i+1}" class="${tab===i+1?'on':''} ${M.some(m=>m.y===i+1&&ok(m))?'':'pale'}">${i+1}</button>`).join('')}</div>
+<div class="fi">${drop('what','Kind','Everything',Object.entries(KI).map(([a,b])=>[a,b[0],`<img src="i/k-${b[1]}.webp" alt="">`]))}${drop('who','Person','Anybody',PE.map(p=>[p,p,`<img class="fc" src="i/${p.toLowerCase()}.webp" alt="">`]))}${drop('rar','Rarity','All rarities',[...'urel'].map(c=>[c,WO[c]+(c==='l'?'':' and up'),`<u style="background:${CO[c]}"></u>`]))}${any?'<button data-x="1" class="cl">Clear</button>':''}<span class="nn">${L.length} ${L.length===1?'memory':'memories'}</span></div>
+<div class="sc2" tabindex="0" aria-label="Memories">${h||'<p class="em">Nothing here. Try another year, or clear the filters.</p>'}</div>`};
+const op=k=>{const v=ST[k];$('#pap').insertAdjacentHTML('beforeend',`<div class="op" role="dialog" aria-label="${v.t}"><img src="i/ev-${k}.webp" alt=""><h3>${v.t}</h3><p>${v.x}</p><button data-c="1">Close</button></div>`);$('.op button').focus({preventScroll:true})};
+$('#pap').onclick=e=>{const b=e.target.closest('button');if(!b){if(menu){menu='';draw()}return}const d=b.dataset;if(d.c){$('.op').remove();return}if(d.s){op(d.s);return}if(d.t)tab=+d.t||d.t,menu='';if(d.m)menu=menu===d.m?'':d.m;if(d.v!==undefined){F[menu]=d.v;menu=''}if(d.x)F={what:'',who:'',rar:''};draw()};draw();
 const T=[['Coming and going'],
 ['Founded the company','The company’s opening picture','The founders','Mythic','',''],
 ['Joined','The newcomer’s portrait','The newcomer','Legendary','The Recruiter, or the squad that met them','Common'],
 ['Was captured','The captive’s portrait','The captive','Legendary','The squad','Uncommon'],
-['Became a thrall, or was won over','The captive’s portrait','The captive','Legendary','Their teacher','Common'],
+['Became a thrall','The captive’s portrait','The captive','Epic','Their teacher','Common'],
+['Was won over as a merc','The captive’s portrait','The captive','Legendary','Their teacher','Common'],
 ['Left, was sold, or escaped','Portrait of the one who left','The one who goes','Legendary','Their partner, family and best friends','Rare'],
 ['Was caught again after an escape','The escape story’s picture','The thrall','Rare','The squad','Rare'],
 ['Quests'],
-['Won or lost an easy or Medium quest','The place','The squad','Common','',''],
-['Won or lost a Hard quest','The place','The squad','Uncommon','',''],
-['Won or lost a Nightmare quest','The place','The squad','Rare','',''],
-['Defended the fort in a raid','The raid story’s picture','The squad','Rare','',''],
-['The company’s first win at each difficulty','The place','The squad','Mythic','',''],
+['Won or lost an easy, Medium or Hard quest','The place','The squad','Common','',''],
+['Won or lost a Nightmare quest','The place','The squad','Uncommon','',''],
+['Defended the fort in a raid','The raid story’s picture','The squad','Uncommon','',''],
+['The company’s first win at easy, Medium, Hard','The place','The squad','Epic','',''],
+['The company’s first Nightmare win','The place','The squad','Legendary','',''],
 ['Was lent out for a side quest','','The merc','Common','',''],
 ['Wounds'],
-['Was hurt','','The one hurt','Common','',''],
+['Was hurt','The wound’s icon, large','The one hurt','Common','',''],
 ['Was healed','','The patient','Common','The Doctor','Common'],
 ['Between people'],
-['Became good friends','The other’s portrait','The two','Uncommon','',''],
-['Became best friends, or sworn enemies','The other’s portrait','The two','Rare','',''],
+['Became good friends','The other’s portrait','The two','Common','',''],
+['Became best friends, or sworn enemies','The other’s portrait','The two','Uncommon','',''],
 ['Fell in love, broke up, or made up again','The other’s portrait','The two','Rare','',''],
 ['Got engaged, or divorced','The other’s portrait','The two','Epic','',''],
-['Found out they are family','The other’s portrait','The two','Epic','',''],
+['Found out they are family','The other’s portrait','The two','Rare','',''],
 ['Married','The wedding story’s picture*','The two','Legendary','',''],
 ['Had a child','The birth story’s picture*','Both parents','Epic','',''],
 ['A grown child came home','The return story’s picture*','The child','Legendary','Both parents','Epic'],
-['A child will never come home','','The parents','Epic','',''],
 ['Growing and fame'],
 ['Finished a lesson','','The pupil','Common','The teacher','Common'],
-['Gained a star, or learned a new skill','','The person','Rare','',''],
+['Reached a new level in a skill','The skill’s icon, large','The person','Uncommon','',''],
+['Gained a star, or learned a new skill','The skill’s icon, large','The person','Rare','',''],
 ['Won an award of the year','','The winner','Rare','',''],
 ['Earned an epithet','The epithet story’s picture','The person','Epic','',''],
-['Work and finds'],
+['Work'],
 ['Made a good for the first time in the company','The good’s icon, large','Everybody who worked there that week','Uncommon','',''],
-['Found a relic or an item of 3 stars or more','The relic or item','The squad','The thing’s own','',''],
 ['Events'],
 ['Was in the week’s story','The story’s picture','Everybody the story names','The event’s stars','','']];
 const C={Common:'#cbbfb0',Uncommon:'#9ccc6a',Rare:'#7db4f0',Epic:'#d39ae0',Legendary:'#ffc14d',Mythic:'#ff8080'},chip=x=>x?` <b style="color:${C[x]||'#f3e8d2'}">${x}</b>`:'';
 $('#all tbody').innerHTML=T.map(r=>r.length<2?`<tr class="gr"><th colspan="4">${r[0]}</th></tr>`:`<tr><td>${r[0]}</td><td data-l="It happened to">${r[2]}<br>${chip(r[3])}</td><td data-l="Also in it">${r[4]}${r[4]?'<br>':''}${chip(r[5])}</td><td data-l="Picture">${r[1]||'<span class="no">None, icon only</span>'}</td></tr>`).join('');
-$('#says').innerHTML=[['nia','On the page of Nia, who was healed','A broken arm, healed by Vosk.'],['vosk','On the page of Vosk, the Doctor','Healed Nia’s broken arm.']].map(s=>`<div class="say"><img src="i/${s[0]}.webp" alt=""><div><small>${s[1]}</small><q>${s[2]}</q></div></div>`).join('');
+$('#su tbody').innerHTML=[['A relative was brought in as a captive','Both of them','Rare','Family on two sides of the bars'],['Was put back among the captives','The thrall','Epic','The other half of becoming a thrall again'],['Won a fight as the last one standing','The one standing','Rare','The best stories of the fights'],['Five, ten, fifteen, twenty years with us','The person','Epic','Marks a long life']].map(x=>`<tr><td>${x[0]}</td><td data-l="Who">${x[1]}</td><td data-l="Rarity">${chip(x[2])}</td><td data-l="Why">${x[3]}</td></tr>`).join('');
+$('#says').innerHTML=[['liswen','On the page of Liswen','Broken arm healed by Odo'],['odo','On the page of Odo','Healed Liswen’s broken arm']].map(s=>`<div class="say"><img src="i/${s[0]}.webp" alt=""><div><small>${s[1]}</small><q>${s[2]}</q></div></div>`).join('');
 const k=1920/2048;
 $('#bars').innerHTML=[[130,188,2.2,-.4],[385,184,1.7,-1.1],[695,190,2.6,-2.45],[1102,185,2.1,-.9],[1438,199,3,-1.9],[1718,178,1.8,-.2]].map((b,i)=>`<div class="hp" style="left:${b[0]*k}px;top:${(i>2?434:427)*k}px;width:${b[1]*k}px;--t:${b[2]}s;--d:${b[3]}s"><b></b></div>`).join('')+`<div class="sh" style="left:${280*k}px;top:${404*k}px;width:${36*k}px;height:${13*k}px"></div><div class="sh" style="left:${387*k}px;top:${1021*k}px;width:${26*k}px;height:${28*k}px"></div>`;
-const fit=()=>$$('.st').forEach(e=>{const w=e.parentNode.clientWidth;if(w)e.style.transform=`scale(${w/1920})`});
+const fit=()=>$$('.st').forEach(e=>{const w=e.parentNode.clientWidth;if(w)e.style.transform=e.id==='ms'&&innerWidth<=700?`scale(${w/1063}) translate(-857px,-76px)`:`scale(${w/1920})`});
 const show=()=>{const h=location.hash.slice(1),t=['music','fight','memories'].includes(h)?h:'music';$$('main>section').forEach(s=>s.hidden=s.id!=='p-'+t);$$('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));fit()};
 $$('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.t;show()});addEventListener('hashchange',show);
 $('#late').onclick=e=>{const on=e.target.getAttribute('aria-pressed')!=='true';e.target.setAttribute('aria-pressed',on);$('#fi').src=on?'i/fort-late.jpg':'i/fort.jpg'};
