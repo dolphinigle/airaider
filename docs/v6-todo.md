@@ -60,7 +60,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | B46 | **Badges and banners for what lies on the quests:** drawn are Blood Moon and Dread Fog | 5 of 7 | to draw |
 | B47 | **Which events are meant to have no picture:** no list says | 1,548 stories, most of them small news | to settle, folder 2 |
 | B48 | **Sounds for the other sex of the recruit and captive curios** | 721 | small, any session |
-| B56 | **The foes' rules know 16 classes, their pictures 20** (pt 2262): Berserker, Artillerist, Summoner and Monk have no HP, places or abilities; and 94 pairs of enemy and class that the rules can deal have no picture (a Balanced Fighter among the Beasts) | 4 classes; leans of 35 enemies (the Fae have theirs) | to do before the fights are built (v6-build.md, step 5); [Fight](design/v6-modules/Fight.md) part 12 |
 
 ## C. Future work
 
