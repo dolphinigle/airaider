@@ -271,7 +271,7 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 | **Grumble** ("Hmph!") | 2 | It passes and they are our captive (360); or it fails |
 
 - **Done (point 4107): twelve voices of mercs still kept at Google,** two for each of six manners (frightened, gruff, sly, jolly, haughty, gentle), with 72 new grunts: E-0770 `curios.txt`; in the game's folder as `v6/voices/curio-<manner>-<him|her>/<glad|calmed|grumble>-<1|2>.ogg`.
-- **Who gets which:** `curio-voices.json` there, by the curio's picture (`q001-c2-3-2`: `["haughty", "him"]`); its second person has the same manner and the other sex. A new curio: add it to the tables, delete the last file of `raw/assign`, `python3 assign.py`.
+- **Who gets which:** `curio-voices.json` there, by the curio's picture (`q001-c2-3-2`: `["haughty", "him"]`); its second person has the same manner and the other sex (its skill sounds are the first one's: E-0758 `sounds/curios.json`). A new curio: add it to the tables, delete the last file of `raw/assign`, `python3 assign.py`.
 - **Animals at curios** keep the library's cries.
 
 ### Cheers: nothing to record

@@ -53,7 +53,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 | | What | How many | Where it stands |
 |---|---|---|---|
-| B48 | **Sounds for the other sex of the recruit and captive curios** | 721 | small, any session |
 
 ## C. Future work
 

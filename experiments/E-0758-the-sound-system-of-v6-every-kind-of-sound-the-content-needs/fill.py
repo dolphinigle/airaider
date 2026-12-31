@@ -5,6 +5,9 @@ def everything():
     for f in glob.glob(H + '/../E-0646-*/table/*.json'):
         for r in J(f):
             if r.get('sounds') or r.get('art', {}).get('sounds'): O['people'][f.split('/')[-1][:-5] + '/' + r['id']] = r.get('sounds') or r['art']['sounds']
+    for P in J(glob.glob(H + '/../E-0676-*/points.json')[0]).values():      # the second person of a recruit or captive (v6-todo B48): same scene, same skills in the same order, so the first one's sounds; the grunt is E-0770's, in the other sex's voice
+        for c in P.values():
+            if c.get('other'): O['curios'][c['other']['sheet']] = O['curios'][c['sheet']]
     for k in ('people', 'envoys'): [x.pop('struck', None) for x in O[k].values()]      # what a blow on them meets: only enemies (point 3947)
     return O
 def names(x, out):
@@ -18,6 +21,7 @@ def names(x, out):
 if __name__ == '__main__':
     O = everything(); os.makedirs(H + '/sounds', exist_ok=True); bad = {}
     for k, v in O.items():
+        p = f"{H}/sounds/{k.replace(' ', '-')}.json"; late = {i: x for i, x in (J(p) if os.path.exists(p) else {}).items() if i not in v}; v.update(late); late and print(k, len(late), 'rows kept that others wrote into the file')
         u = collections.defaultdict(set); [names(x, u) for x in v.values()]
         for l, s in u.items():
             L = PS.LISTS.get(l); L and (b := s - {''} - set(L)) and bad.setdefault(k, {}).update({l: sorted(b)[:20]})
