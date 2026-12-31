@@ -38,6 +38,8 @@
 - **At most one memory of a kind in a letter,** oldest first; each is a whole short paragraph that can stand beside any other.
 - **All versions are written together** (the designer, 4179): a writer who sees them side by side makes them differ. *Claude's:* one writer writes a whole archetype, his and hers: all greetings and farewells, all jobs, all memories. The three versions of *What I do now* are three different jobs.
 - **"Joined the company" gets 10 versions,** like the greeting: it is Legendary, so it stands in every letter.
+- **The zone is drawn by the game** (the designer, 4187): any zone that has such a home, at random; the letter only names it, {zone}, and says nothing about it.
+- **The writer reads the whole entry of the archetype in [archetypes.md](archetypes.md)** (the designer, 4187: "make absolutely sure"): it goes into the prompt word for word, and code checks that it is there.
 - **{name}, {place}, {skill} are filled in;** no "he" or "she" for the other person, so one text fits both.
 - **First a table, then the texts,** as with the background stories: one writer plans which job, home and zone each archetype gets for a skill, so that nothing piles up; then the texts are written from it. The jobs and homes below are its menu. 15 and more is the grander life.
 
@@ -480,8 +482,8 @@
 |---|---|---|---|---|
 | 1 | New jobs | a job, its homes, skills, level | 262 | **final** |
 | 2 | Home types | a home, what it looks like, its zones | 43 | **final** |
-| 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job, home, zone | 39,690 | after 1 and 2; planned a skill at a time |
-| 4 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand wait for the designer (E-0778 `letters.txt`); then the real writer, before any big run |
+| 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job and home; **no zone** (4187) | 39,690 | **being made** (E-0778 `lives.py`), a skill and level at a time |
+| 4 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer, before any big run |
 | 5 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
 | 6 | What I do now | a row of table 3 | 39,690 | the same run |
 | 7 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |

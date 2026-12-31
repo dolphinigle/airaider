@@ -29,4 +29,4 @@ Page: https://claude.ai/artifact/GVKWLFLFSLYjczu3BtQpkU (slug `7d6d4f5d-33f5-48e
 
 ## Next
 
-The two lists are final (4185). Three letters by hand, `letters.txt`, wait for the designer's look. Then the plan in [epilogue.md](../../docs/design/epilogue.md), "The plan": nothing is written before their go.
+The two lists are final (4185). Three letters by hand, `letters.txt`: the tone is accepted (4187). **Now: the table of who gets which life,** `lives.py` (each call holds every archetype's whole entry), into `lives/`. Then the plan in [epilogue.md](../../docs/design/epilogue.md), "The plan": nothing is written before their go.
