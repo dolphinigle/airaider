@@ -1076,7 +1076,7 @@ The designer (2026-12-25), verbatim: "excellent they will do well as concept art
 
 ## FT-127 — NOTICE: draw the background images of the unit pages (art on paper)
 
-**Status:** drawn, all 810 (2026-12-26, point 2630); open: which drawing a unit with several skills gets, and building it into v6 · **Reported:** 2026-12-25 (D-1103 point 2486)
+**Status:** drawn, all 810 (2026-12-26, point 2630); a unit gets its main skill's, point 4241; open: building it into v6 · **Reported:** 2026-12-25 (D-1103 point 2486)
 
 One drawing for each race, gender and skill or fighting style, the same for merc, thrall and captive: **810, all drawn** (points 2494, 2515, 2542, 2630).
 

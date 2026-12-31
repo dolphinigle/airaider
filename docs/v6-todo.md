@@ -54,12 +54,6 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 
 ## C. Future work
 
-### To design
-
-| | What | Where it stands |
-|---|---|---|
-| C23 | **A small question to settle when it is built:** which drawing the page of a unit with several skills gets | FT-127 |
-
 ### To build
 
 **For the implementor: start with the architecture, not with a screen or an effect** (the designer, pt 3800). *The steps are Claude's, from the records they name.*
