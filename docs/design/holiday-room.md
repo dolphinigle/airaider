@@ -1,6 +1,6 @@
 # The Holiday Room: people without a job go on vacation
 
-**A new building for v6, accepted by the designer on 31 December 2026 (D-1103 point 4154).** Whoever is on vacation costs almost nothing, so spare people can be kept. *(Claude's)* marks a detail Claude settled.
+**A new building for v6, accepted by the designer on 31 December 2026 (D-1103 points 4154, 4156).** Whoever is on vacation costs almost nothing, so spare people can be kept. *(Claude's)* marks a detail Claude settled.
 
 **Why:** a spare merc eats a full share and makes nothing: at level 6 about 58% of what a worker makes, at level 21 about a third (balance.md R31, R39). With the room the player can keep people for other quests, and old favourites, though the manpower limit lets only some work. The brakes: few slots, wages, beds and cells, the room's own place and price.
 
@@ -11,7 +11,7 @@
 - **A slot holds one merc or two thralls** (a thrall takes half, as with manpower).
 - **Only mercs at first.** *Thralls Welcome*, bought at tier 2, lets thralls in.
 - **On vacation:**
-  - they use 95% less of every need: a merc 0.05 of a good instead of 1.00 (0.01 WP instead of 0.19), a thrall 0.06 instead of 1.29;
+  - they use 90% less of every need (4156; 95% before): a merc 0.10 of a good instead of 1.00 (0.02 WP instead of 0.19), a thrall 0.13 instead of 1.29;
   - their Morale or Terror is as if they had got everything, so they come back at the level they left;
   - they get no XP from anything, so they don't level;
   - a thrall's Defiance doesn't count;
@@ -26,7 +26,7 @@
 - Nobody works in the room, and it has no toggles.
 - Who is chosen stays until they get something to do or the player swaps them. Equally long idle: the first by number. No dice, so the forecast and the week agree.
 - An odd half slot stays free when only mercs are waiting.
-- The 95% comes last, as a factor of its own after thrift, events and difficulty, never added to their shares. *Test:* a merc on Normal (75%): 1.00 × 0.75 × 0.05 = 0.04 of a good. A thrall on Hard without other shares, at a full Control share: 1.29 × 0.95 × 0.05 = 0.06.
+- The 90% comes last, as a factor of its own after thrift, events and difficulty, never added to their shares. *Test:* a merc on Normal (75%): 1.00 × 0.75 × 0.10 = 0.075, so 0.08 of a good. A thrall on Hard without other shares, at a full Control share: 1.29 × 0.95 × 0.10 = 0.12.
 - Those on vacation may stand in the room in their leisure pose; every merc and thrall has one.
 
 ## Still to make
