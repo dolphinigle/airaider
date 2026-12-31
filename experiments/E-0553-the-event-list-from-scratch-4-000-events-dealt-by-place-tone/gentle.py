@@ -1,40 +1,26 @@
-"""New stories for the cruel ones (D-1103 points 4048 to 4053): what the designer took out (`out.json`; an event that went whole comes back only as part of a set: BACK), and every story where a merc who is not Cruel makes a thrall or captive suffer (`merc.json`). The pilot of 12 was accepted 2026-12-31 ("yes they are good"). No old picture is used again.
-RUN=1 python3 gentle.py write | read | mend   -> table/cruel/gentle.jsonl {id, title, text, scene, either}, raw/cruel/gentle-read.jsonl ; python3 gentle.py show [N]. Opus writes and reads."""
+"""New stories for the rejected ones, by the designer's final rules (D-1103 points 4062 to 4068; `prompts.md`, "Writing events", rule 7, comes in by guide.text()). The list: change_list.py -> table/cruel/changes.json. Every event keeps its need, its effect and its casts; no old picture is used again.
+RUN=1 python3 gentle.py pilot | write | read | mend   -> table/cruel/gentle.jsonl {id, title, text, scene}, raw/cruel/gentle-read.jsonl ; python3 gentle.py show [N]. Opus writes and reads."""
 import collections, concurrent.futures as cf, json, os, random, re, sys, threading
 import guide
 from llm import ask, lines
-BACK = {'e1537', 'e4513', 'e4761'}; OUTF, RD = 'table/cruel/gentle.jsonl', 'raw/cruel/gentle-read.jsonl'; ev = lambda i: i.rsplit('-', 1)[0]; lock = threading.Lock()
-rd = lambda f: [json.loads(l) for l in open(f)] if os.path.exists(f) else []
-LIVE = {e['id']: e for f in ('four', 'one') for e in rd(f'table/final/{f}.jsonl')}; GONE = {e['id']: e for e in rd('table/cruel/removed.jsonl')}; X = json.load(open('table/cruel/out.json')); M = json.load(open('table/cruel/merc.json'))
-EITHER = {i for i in json.load(open('table/cruel/either.json')) if i in LIVE}
-def old():  # story -> (event, card), the ones to write
-    T = {}
-    for e in GONE.values():
-        if e['id'] in LIVE or e['id'] in BACK:
-            for c in e['cards']: T[f"{e['id']}-{c['v']}"] = (e, c)
-    for i in M:
-        if M[i]['both'] and i not in X['keep'] and i not in X['out'] and ev(i) in LIVE:
-            e = LIVE[ev(i)]; T[i] = (e, next(c for k, c in enumerate(e['cards'], 1) if (c.get('v') or k) == int(i.rsplit('-', 1)[1])))
-    return T
-T = old(); has = lambda e, k: any(w.get('is') == k for w in e.get('when') or []); needs = lambda e: (re.sub(r'\{B\} is a thrall', '{B} is a merc or a thrall', e['needs']) if e['id'] in EITHER and '{B} is a thrall' in e['needs'] else re.sub(r'\{B\} is an? (\w+) thrall', r'{B} is \1, a merc or a thrall', e['needs']) if e['id'] in EITHER else e.get('needs') or e['row'] + ': ' + str(e['thing']))
-RULE = '''The rules on cruelty, the designer's own:
-- Cruelty is mild in these events, and against a woman thrall always. The test: no player goes "eww".
-- Nobody helpless (weak, sick, frail, frightened, docile, begging) is made to suffer by our people.
-- Only a merc whose need says "cruel" is cruel. A greedy, cynical, lazy, hot-tempered, proud, deceitful, fickle or pious merc is not, and neither is one whose job or old job is punisher, torturer, trafficker, trainer, handler, jailer or officer; nor are our guards and our captain.
-- Where the merc IS a cruel one, hint at it and never show it: who the merc is, the small reason, what came of it. The victim is somebody strong, stubborn or cheeky, best a man. The designer's example: "The thrall {B} polished {A}'s saddle and missed one small spot. She is cruel, and glad of any reason to use her whip. The healer has to treat his back all week, and our medicine is running down fast."
-'''
-Q = '''Write new stories for the events below. Each event has a fixed need (who is in it) and a fixed outcome (what the game does), and one to four stories, one for each cast. The old stories were taken out because they were cruel. Do not mend them: think of a new incident for each.
+OUTF, RD = 'table/cruel/gentle.jsonl', 'raw/cruel/gentle-read.jsonl'; lock = threading.Lock()
+import change_list as CL
+ev = CL.ev; rd = lambda f: [json.loads(l) for l in open(f)] if os.path.exists(f) else []; LIVE = CL.LIVE; J = json.load(open('table/cruel/changes.json'))
+T = {i: CL.ALL[i] for i in J['new'] if ev(i) != 'n0062'}  # n0062: handed_over.py
+ANY = {'e2356': '{A} is a wrathful merc; {B} is somebody whom nothing upsets, a merc or a thrall', 'e2652': '{A} is a deceitful merc; {B} is anybody, a merc or a thrall', 'e3190': '{A} is a gregarious merc; {B} was an entertainer, and is a merc or a thrall', 'e4450': '{A} is somebody who can never say no, a merc or a thrall', 'e4528': '{A} is a reckless merc; {B} is somebody easily scared, a merc or a thrall', 'e6142': '{A} is a merc who was a thief; {B} was a thief too, and is a merc or a thrall'}
+EITHER = set(ANY); CC = set(CL.CM) | {i for i in T if ev(i) in CL.cme}  # a Cruel merc and another merc of ours
+has = lambda e, k: any(w.get('is') == k for w in e.get('when') or []); needs = lambda e: ANY.get(e['id']) or e.get('needs') or e['row'] + ': ' + str(e.get('thing') or '')
+Q = '''Write new stories for the events below. Each event has a fixed need (who is in it) and a fixed outcome (what the game does), and one story for each cast. The old stories were taken out, most of them because of who is cruel to whom. Do not mend them. For each one, first think of a moment that these people would really have together, one worth seeing; then let the outcome come out of it. It can be a little story, or just a slice of life in which nothing much happens (they talk while they work, and that is all). Reach for that often, above all at 1★. The guide's rule 7 (cruelty) decides what may happen; most of these need no cruelty at all.
 
-''' + RULE + '''
-How to write them:
-- The need and the outcome stay exactly. The trait, the job or the building the need names makes the story happen, and the outcome follows from the incident plainly and for a good reason. Nothing else of the game's (no pay, no other gain) is added.
-- What to reach for: something funny, clever, stubborn, warm or simply human. The lazy one is caught out, the greedy one makes a bad bargain, the hothead shouts at a door, the punisher has an odd day at work. If the thralls' fear or obedience goes up, it comes from a rumour, a misunderstanding, an impressive sight, a reputation. If a thrall works less, the reason is harmless: busy with something else, laughing, asleep in the sun, helping somebody, a silly small mishap of their own. If medicine or food runs down, something ordinary used it up.
-- Where the need says "a merc or a thrall", the story must be true for both: never call {B} a merc or a thrall, say nothing of chains, collars, cells, guards or orders to {B}.
-- An event's stories are different incidents, also different from the ones that stay, which are shown.
-- 25 to 45 words, two to four plain sentences, read alone on a card. {A} and {B} in braces, he and she as the cast says. Buildings stay in braces as in the need. The last sentence tells what came of it. A new title of two to five words.
+- The need and the outcome stay exactly. The trait, the job, the building or the thing the need names is why the moment is as it is, and the outcome follows from it plainly and for a good reason, never by a chain of accidents. Nothing else of the game's (no pay, no other gain) is added.
+- Where a Cruel merc and another merc of ours are in it, the Cruel one is never cruel to the other. Their cruelty goes to somebody who deserves it, an enemy, a robber, a cheat, and the other merc is upset, scared, angry or worn out by what comes of it, as the outcome says.
+- Where the need says "a merc or a thrall", the story must be true for both: never call {B} a merc or a thrall, and say nothing of chains, collars, cells, guards or orders to {B}.
+- If a thrall works less, the reason is mostly harmless: busy with something else, laughing, helping somebody, a silly small mishap. If the thralls fear us more or obey, it comes from a sight, a rumour, a reputation, a misunderstanding, or somebody who earned the punishment.
+- An event's stories are different moments, also different from the ones that stay, which are shown.
+- 25 to 45 words, two to four plain sentences, read alone on a card. {A} and {B} in braces, he and she as the cast says. Buildings stay in braces as in the need. The text says the trait or the job in plain words, as the reason. The last sentence tells what came of it, in the simplest words. A new title of two to five words.
 - "scene": one plain sentence for the painter: the one moment to show, who does what, where; without names, and "a thrall" only where the need has one.
 
-One JSON line for every story, nothing else: {"id":"e0006-2","title":"...","text":"...","scene":"..."}
+One JSON line for every story marked WRITE, nothing else: {"id":"e0006-2","title":"...","text":"...","scene":"..."}
 
 '''
 def tell(es, note={}):
@@ -60,6 +46,14 @@ def fault(i, x):
     if ev(i) in EITHER and re.search(r'\b(thralls?|collar|chains?|cell|merc \{B\})\b', t): f.append('it must be true for a merc and for a thrall: do not say thrall, collar, chain or cell')
     if re.search(r'\b(favour|morale|terror|xp|lootbox)\b', t, re.I): f.append('a word of the game screen')
     return f
+PILOT = 'e1874-2 e3780-1 e2377-1 e0710-1 e4528-3 e4513-1 e4761-3 e0063-3 e1321-1 e2069-2'.split()
+def pilot():
+    global T; T = {i: T[i] for i in PILOT}
+    def one(b): return [x for x in lines(ask(WHO + guide.text(), Q + tell(b), 'medium')[0]) if x.get('id') in T]
+    B = batches([ev(i) for i in PILOT], 5)
+    with cf.ThreadPoolExecutor(3) as p: R = [x for xs in p.map(one, B) for x in xs]
+    open('raw/cruel/pilot10.jsonl', 'w').writelines(json.dumps(x, ensure_ascii=False) + '\n' for x in R)
+    for x in R: e, c = T[x['id']]; print(f"\n{x['id']} {needs(e)} => {e.get('effect')}\n  OLD {c['title']}: {c['text']}\n  NEW {x['title']}: {x['text']}\n  [{x['scene']}] {fault(x['id'], x)}")
 def write():
     done = {x['id'] for x in rd(OUTF)}; es = sorted({ev(i) for i in T if i not in done}); random.Random(5).shuffle(es); B = batches(es); print(len(T), 'stories,', len(done), 'done,', len(B), 'calls', flush=True)
     def one(b): R = {x['id']: {k: x[k] for k in ('id', 'title', 'text', 'scene')} for x in lines(ask(WHO + guide.text(), Q + tell(b), 'medium')[0]) if x.get('id') in T and x.get('text') and x.get('scene') and x.get('title')}; save(R); print(len(R), flush=True)
