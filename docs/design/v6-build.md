@@ -259,6 +259,7 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 | Godot's screens can't look like the accepted pictures | The hardest one is tried first, in step 2: the fort with its paper sheets |
 | Sessions build the same thing twice, or against each other | One owner a system; the borders are enforced by the build |
 | Old and new rules get mixed up | v6-rules.md wins; each of its lines has a test that names it |
+| **The disk is too full for the packed game** (31 December: 39 GB free on `/mnt/work`, the packs need about 42 beside their sources) | **The implementor may make room** (4072): finished originals go to Google Drive by the way of [archive.md](../archive.md) (`/cleanup`: copied, compared, then removed). Never the only copy of anything, nothing a running job reads. Look at the free space before 2.9 packs the first set |
 | The AI server isn't ready for the release | It begins in step 3; the game is whole without it, for testing |
 
 ## 14. What is planned before the first code

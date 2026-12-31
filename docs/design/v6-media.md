@@ -434,14 +434,14 @@ Six stand in a fight at most, plus blood, weather and the room. *(Claude's, to m
 
 ## 7. To be measured in step 2, before anything is fixed
 
-With real files, in an exported build, on this PC **and on one with built-in graphics.** The set: one quest's walk, and the full fort.
+With real files, in an exported build, on this PC (GTX 1070) and on the designer's Windows PC (RX 6700 XT); there is none with built-in graphics, which is no matter (4072), so memory is held against the limits of part 4. The set: one quest's walk, and the full fort.
 
 | | Question | Good | If not |
 |---|---|---|---|
 | 1 | **How long does it take to open one WebP picture** of 1672 × 941, 1536 × 1024, 3840 × 1600? Godot's opener against a C# one | a whole walk opens while the squad marches out, on two threads | the walk starts when its first two rooms are open; then the faster opener; then ready-made BC7 for that set |
 | 2 | **How much can go to the graphics card in one frame** without losing it? | 8 MB a frame, about one room | fewer MB a frame, and earlier |
 | 3 | **Does one layer of land (24.6 MB) or the largest piece (55.6 MB) cost a frame?** It goes up in one go | no | the packer cuts pictures over 2048 into tiles that overlap by a pixel; made during the week change |
-| 4 | **What does a picture really take?** Ordinary memory after handing over; both counted on built-in graphics | width × height × 4, once | let go of the ordinary copy at once; halve the limit, use small copies sooner |
+| 4 | **What does a picture really take?** Ordinary memory after handing over; both counted together, as built-in graphics would | width × height × 4, once | let go of the ordinary copy at once; halve the limit, use small copies sooner |
 | 5 | **The full fort close up:** under 1,300 MB? | yes | BC7 for land, pieces and rooms: about 500 MB less |
 | 6 | **BC7 beside the original,** if it is needed: one land, one room, one figure | the designer sees no difference | don't use it; small copies sooner |
 | 7 | **A page of 12 event pictures** opened full and shrunk | the page is there before it has turned | small copies on the disk, about 1.2 GB |
