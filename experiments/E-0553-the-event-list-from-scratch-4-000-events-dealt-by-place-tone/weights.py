@@ -1,8 +1,9 @@
 # E-0553, D-1103 points 3984, 3985: python3 weights.py -> table/final/weights.json. Every random event is equally likely, but goods come to 25% of a star's good (bad) events gold at 4 and 5 stars and the building events from 3 stars up to at most 15%, a land in danger at 4 stars too. Run it again whenever the list grows.
 import collections, json, reward_table as T
-T.GOOD.update({('land_pay', 'up'): "A land's good week", ('region_favour', ''): "Work in a faction's region counts more", ('faction_quests', ''): 'All quests come from one faction', ('enemy_pay', ''): 'A bounty on one enemy', ('recovery', 'sooner'): 'A former captive recovers sooner'}); T.BAD.update({('recovery', 'later'): 'A former captive recovers later', ('enemy_harder', ''): 'An enemy on the rise'})  # the category events (D-1103 point 3995)
+T.GOOD.update({('land_pay', 'up'): "A land's good week", ('region_favour', ''): "Work in a faction's region counts more", ('faction_quests', ''): 'All quests come from one faction', ('enemy_pay', ''): 'A bounty on one enemy', ('recovery', 'sooner'): 'A former captive recovers sooner'}); T.BAD.update({('recovery', 'later'): 'A former captive recovers later', ('enemy_harder', ''): 'An enemy on the rise', ('need_goods', 'down'): 'Goods lost', ('building_goods', 'down'): 'Goods lost'})  # the category events (D-1103 point 3995)
 CAPS = lambda k: {'Goods gained': .25, 'Goods lost': .25, **({'Gold gained': .15, 'Gold lost': .15} if k >= 4 else {}), **({'A building makes more': .15, 'A building makes less': .15} if k >= 3 else {}), **({'A land in danger': .15} if k >= 4 else {})}; out = {}  # the outliers and their limits
-def names(e): return {(T.GOOD if e['side'] == 'good' else T.BAD).get(T.key(d)) for d in e['does']} - {None}
+def names(e):  # a disaster that takes a building's goods counts as goods lost only, not as "makes less" too (D-1103 point 4084)
+    big = any(d['t'] == 'building_goods' for d in e['does']); return {(T.GOOD if e['side'] == 'good' else T.BAD).get(T.key(d)) for d in e['does'] if not (big and d['t'] == 'output')} - {None}
 if __name__ == '__main__':
     print('\nWEIGHTS')
     for s in ('good', 'bad'):

@@ -121,5 +121,6 @@ if __name__ == '__main__':
     import cruel; cruel.put_in()  # the cruelty tags, and the stories taken out (the designer, 2026-12-31)
     import gentle_in; gentle_in.put_in()  # the new stories in their place (D-1103 points 4066 to 4070)
     import late_in; late_in.put_in()  # the first-win stories and the avatar's two (D-1103 point 3964)
+    import disasters_in; disasters_in.put_in()  # the 69 big disasters take a whole need's or building's goods (D-1103 point 4084)
     import poses; poses.put_in()  # every named person has a sprite pose (D-1103 point 4080)
     subprocess.run([sys.executable, 'weights.py'], check=True, stdout=subprocess.DEVNULL)  # how likely each random event is (points 3984, 3985)
