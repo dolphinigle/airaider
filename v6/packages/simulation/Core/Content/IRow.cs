@@ -15,4 +15,12 @@ public sealed class FromBalanceAttribute : Attribute;
 public sealed class WordsAttribute(params string[] fields) : Attribute
 {
     public string[] Fields => fields;
+    /// <summary>Those it can do without: a word of its own for a woman, where a language has one.</summary>
+    public string[] MayHave { get; init; } = [];
+}
+
+/// <summary>A row whose words are not the same as its neighbours': a name for each tier it can reach.</summary>
+public interface IWorded
+{
+    IEnumerable<string> Words { get; }
 }

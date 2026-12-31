@@ -1,0 +1,19 @@
+{
+  "moves": {
+    "attack": {}, "heavy": {"speed": "slow"}, "quick": {"speed": "quick"},
+    "cleave": {"reach": "front-and-next"}, "slowcleave": {"reach": "front-and-next", "speed": "slow"},
+    "double": {"reach": "front-two"}, "area": {"reach": "all"}, "slowarea": {"reach": "all", "speed": "slow"},
+    "stun": {"does": "KnocksBack"}, "areastun": {"reach": "all", "does": "KnocksBack"},
+    "weaken": {"does": "Weakens"}, "areaweak": {"reach": "all", "does": "Weakens"}, "mark": {"does": "Marks"},
+    "guard": {"does": "Blocks"}, "wall": {"does": "Blocks"}, "brace": {"does": "Braces"}, "spikes": {"does": "StrikesBack"},
+    "selfheal": {"does": "HealsSelf"}, "heal": {"does": "HealsMostHurt"}, "ward": {"does": "ShieldsFront"},
+    "rally": {"does": "HurriesOthers"}, "inspire": {"does": "StrengthensOthers"}, "empower": {"does": "StrengthensFront"},
+    "dot": {"does": "HurtsOn"}, "puredot": {"does": "HurtsOn"}, "slowpuredot": {"speed": "slow", "does": "HurtsOn"}, "areadot": {"reach": "all", "does": "HurtsOn"},
+    "execute": {"does": "HarderOnHurt"}, "berserk": {"does": "HarderWhenHurt"}
+  },
+  "mods": {
+    "Quick": {"notOn": ["quick"]}, "Heavy": {"notOn": ["quick"]}, "Stunning": {"onlyOnSingleFoe": true},
+    "Weakening": {"notOn": ["weaken", "areaweak"]}, "Strengthening": {"notOn": ["empower", "inspire"]},
+    "Berserking": {"notOn": ["berserk"]}, "Executioner": {"notOn": ["execute"]}
+  }
+}

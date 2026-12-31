@@ -1,0 +1,17 @@
+[
+  {"key": "berserking", "does": [{"HarderWhenHurt": {"size": 22000}}], "notOn": ["berserk"]},
+  {"key": "element", "does": [{"HitsHarder": {"size": 10000}}, {"ChangesDamage": {}}]},
+  {"key": "executioner", "does": [{"HarderOnHurt": {"size": 22000}}], "notOn": ["execute"]},
+  {"key": "guarded", "does": [{"Blocks": {"size": 11000}}], "forFoes": true},
+  {"key": "heavy", "does": [{"TakesLonger": {"size": 50000}}, {"HitsHarder": {"size": 68000}}], "notOn": ["quick-attack"], "forFoes": true},
+  {"key": "keen", "does": [{"MoreCriticals": {"size": 10000}}], "forFoes": true},
+  {"key": "leeching", "does": [{"HealsSelf": {"size": 10500}}], "forFoes": true},
+  {"key": "lumbering", "does": [{"HarderEachUse": {"from": 15000, "step": -2000, "until": 5000}}]},
+  {"key": "poisonous", "does": [{"HurtsOn": {"size": 11000}}], "forFoes": true},
+  {"key": "potent", "does": [{"HitsHarder": {"size": 10000}}], "forFoes": true},
+  {"key": "quick", "does": [{"TakesLonger": {"size": -8300}}], "notOn": ["quick-attack"], "forFoes": true},
+  {"key": "slow-start", "does": [{"HarderEachUse": {"from": 2000, "step": 2000, "until": 20000}}]},
+  {"key": "strengthening", "does": [{"StrengthensFront": {"size": 15000, "for": 75000}}], "notOn": ["empower", "inspire"]},
+  {"key": "stunning", "does": [{"KnocksBack": {"size": 10000}}], "onlyOnSingleFoe": true},
+  {"key": "weakening", "does": [{"Weakens": {"size": 15000, "for": 75000}}], "notOn": ["weaken", "area-weaken"]}
+]

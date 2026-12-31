@@ -80,9 +80,6 @@ Trade forbids from above: training, converting, moving, dismissing or retiring s
 
 | `Stat` | Basis | Limits | Who raises it today |
 |---|---|---|---|
-| `StallPrice` (whom: a good) | rule 3 | never below 1 gold for the whole purchase *(Claude's)* | the Winter Stall in winter: times 2 |
-| `StallOpen` | 1; in winter 0 | 0 or 1 | the Winter Stall: +1. v6's events have none that shuts it |
-| `RequestPlaces` (whom: goods and loans; captives) | 1 each | none | the upgrades *Second Offer* and *Second Request*: +1 each, at tier 2 |
 | `RequestBonus` | rule 9 | not below 0 | the office's Effectiveness, by the formula |
 
 **What Trade raises in others:** nothing.
@@ -123,7 +120,7 @@ Trade forbids from above: training, converting, moving, dismissing or retiring s
 | Captive requests | highest star asked by tier, shares | `P.broker` |
 | Askers | name, picture | v5 `data/quest-givers.json` |
 
-Abilities in a building's row: `SellsGoods(up to its tier)`, `OpenInWinter(times 2)`, `DealsRequests`, `CaptiveRequests` (the classroom that lets them come), `SellsCaptives`.
+Abilities in a building's or upgrade's row: `SellsGoods` (up to its tier), `SellsInWinter` (at twice the price; no purchase below 1 gold), `DealsRequests`, `MoreRequests` (one more place: of goods and loans, or of captives), `OpensCaptiveRequests` (the classroom that lets them come), `SellsCaptives`.
 
 ## 10. Rules and tests
 

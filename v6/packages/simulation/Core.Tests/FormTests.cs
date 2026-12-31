@@ -61,6 +61,54 @@ public sealed class FormTests
     }
 
     [Theory]
+    [InlineData("1", 2)]
+    [InlineData("3.5", 7)]
+    [InlineData("5", 10)]
+    public void StarsAreReadAndWrittenInHalves(string written, int halves)
+    {
+        Assert.Equal(new Star(halves), Read<Star>(written));
+        Assert.Equal(written, Write(new Star(halves)));
+    }
+
+    [Theory]
+    [InlineData("0")]
+    [InlineData("0.5")]
+    [InlineData("3.25")]
+    [InlineData("5.5")]
+    [InlineData("6")]
+    [InlineData("\"3\"")]
+    public void ThereAreFiveStarsInHalvesAndNoOthers(string written) => Assert.Throws<JsonException>(() => Read<Star>(written));
+
+    [Fact]
+    public void AModuleBringsALanguageAndAnotherAddsToIt()
+    {
+        Rules rules = new(ContentFiles.None, new ToolModule(), new HammerModule());
+        const string Written = """[{"Cuts":{}},{"Drives":{"nails":3}}]""";
+        Seq<Tool>? read = JsonSerializer.Deserialize<Seq<Tool>>(Written, rules.Form);
+        Assert.Equal([new Cuts(), new Drives(3)], read!);
+        Assert.Equal(Written, JsonSerializer.Serialize(read, rules.Form));
+        Assert.Contains("no Tool called 'Drives'", Assert.Throws<JsonException>(() => JsonSerializer.Deserialize<Seq<Tool>>(Written, new Rules(ContentFiles.None, new ToolModule()).Form)).Message);
+    }
+
+    private abstract record Tool;
+    private sealed record Cuts : Tool;
+    private sealed record Drives(int Nails) : Tool;
+
+    private sealed class ToolModule : Module
+    {
+        public override void Add(Registry to)
+        {
+            to.Language<Tool>();
+            to.Says<Cuts>();
+        }
+    }
+
+    private sealed class HammerModule : Module
+    {
+        public override void Add(Registry to) => to.Says<Drives>();
+    }
+
+    [Theory]
     [InlineData("""[{"HasSkil":{"who":"A","skill":"cooking"}}]""", "no Condition called 'HasSkil'")]
     [InlineData("""[{"GiveGold":{"pieces":1}}]""", "no Condition called 'GiveGold'")]
     [InlineData("""[{"HasSkill":{"who":"A"}}]""", "skill")]

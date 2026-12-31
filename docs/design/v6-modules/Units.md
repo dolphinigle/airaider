@@ -27,7 +27,8 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 | `Race`, `Gender` | keys | rolled |
 | `Attributes` | five numbers in hundredths, 500 to 1,500 | rolled once; a trade item moves them |
 | `MainSkill` | key | chosen once, never changes (1019) |
-| `Traits` | keys, in order | rolled. Background, personality, body, mark, mood, orientation, each a row of one content table |
+| `Traits` | keys, in order | rolled. Body, looks, height, mark, personality, mood, orientation, each a row of one content table |
+| `Background` | key | rolled; it never changes, only what it is called |
 | `Archetypes` | one or two keys, in order | rolled or picked. The first is dominant (3793) |
 | `Disposition` | key, thralls only | from the first archetype; the player can change it |
 | `BodyType`, `Height` | key, centimetres | from the look's row (D-1212), since the picture shows them; the player can change both |
@@ -200,7 +201,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Sounds a figure can have | lists for each field, other names, stand-ins; the category of each | `experiments/E-0758…/pose-sounds.json`, `list.json` |
 | Voices (377: 165 archetypes, 31 dispositions, him and her where both exist) | clips by kind of noise | `docs/design/voices.md`; recorded so far 242 (1 January), assets `v6/voices/index.json`. One not recorded is silent |
 | Names | 16 lists: men, women, family. The five made peoples' come from the accepted generator, run once; a list has one or more sources there, each with its share | `experiments/E-0418…/lists/` (4200; no longer v5's) |
-| Moves (the 29 abilities), mods, passives, styles, elements | what each does in a fight, as a list of parts that Fight knows ([Fight.md](Fight.md) part 9) | `v5/src/engine/fight` data, `docs/design/combat.md` |
+| Moves (29; v5's "abilities"), mods, passives, styles, elements | what each does in a fight, as a list of parts that Fight knows ([Fight.md](Fight.md) part 9) | `v5/src/engine/fight` data, `docs/design/combat.md` |
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
 | Injuries | five kinds, attribute, four names each | `content.ts` `INJURY_KINDS` |
 | Life stories, two for each archetype, background, gender, and merc or captive: 47,880 (3999) | job, story, last sentence | `experiments/E-0761…/final/<Background>.json` (`mw`, `mm`, `cw`, `cm`: merc or captive, woman or man) |

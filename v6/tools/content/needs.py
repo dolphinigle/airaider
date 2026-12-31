@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Needs and what meets them, comforts and moods: v5's tables, with the moods of docs/design that v5 has not."""
+import json
+
+from rows import CONTENT, hundredths, key, stop, v5, write_balance, write_rows, write_words
+
+V5 = v5()
+NAMES = {'ThrallFood': 'Thrall food'}  # Mercs and thralls both need food; each side has its own.
+RATIONS = {'Food', 'Drink', 'Hygiene', 'ThrallFood', 'Discipline'}  # Needs.md part 10, "Before a need's building stands".
+
+
+def needs():
+    of_v5 = V5['needs']
+    missed = V5['params']['morale']['unmetPenalty']
+    write_rows('needs/needs.json', [
+        {'key': key(NAMES.get(need['need'], need['need'])), 'order': order, 'whose': 'thrall' if need['thralls'] else 'merc', 'isBasic': need['basic'],
+         'makesLeave': need['leaves'], 'hasRations': need['need'] in RATIONS} for order, need in enumerate(of_v5, 1)], expect=10)
+    write_words('needs/needs.json', {key(NAMES.get(need['need'], need['need'])): {'name': 'Food' if need['need'] == 'ThrallFood' else need['need']} for need in of_v5})
+    write_balance('needs/needs', {key(NAMES.get(need['need'], need['need'])): {'missed': hundredths(missed.get(need['need'], 0))} for need in of_v5})
+
+
+def items():
+    toggles = {}
+    for upgrade in json.loads((CONTENT / 'fort/upgrades.json').read_text()):
+        if upgrade['group'] == 'need-toggle':
+            toggles[upgrade['building'], upgrade['good'], upgrade['tier']] = upgrade['key']
+    rows, words = [], {}
+    for need in V5['needs']:
+        of = key(NAMES.get(need['need'], need['need']))
+        for item in need['items']:
+            good, = item['goods']
+            row = {'key': f'{of}/{key(good)}', 'need': of, 'tier': item['tier'], 'good': key(good)}
+            if item['node']:
+                row['upgrade'] = toggles.pop((key(need['building']), key(good), item['tier']))
+            else:
+                words[row['key']] = {'name': item['label']}
+            rows.append(row)
+    if toggles:
+        stop(f'toggles of needs that meet none: {sorted(toggles.values())}')
+    write_rows('needs/items.json', rows, expect=6 * 10 + 7 + 3 * 14)
+    write_words('needs/items.json', words)
+
+
+def comforts():
+    write_rows('needs/comforts.json', [
+        {'key': key(good), 'tier': int(tier)} for tier, goods in V5['comforts'].items() for good in goods], expect=62)
+
+
+# Those of v6 that v5 has not: Relations.md part 10, Captives.md part 10, Retirement.md part 10.
+A_YEAR = sum(season['weeks'] for season in V5['params']['calendar']['seasons'])
+NEW_MOODS = {
+    'Taken prisoner': {'points': -50}, 'Recently converted': {'points': -50}, 'Came back from retirement': {'points': -50, 'weeks': 16},
+    'Expecting a child': {'points': 10, 'weeks': 16}, 'Our child is born': {'points': 10, 'weeks': A_YEAR}, 'Our child is one': {'points': 10, 'weeks': A_YEAR},
+    'Our child is home': {'points': 10, 'weeks': A_YEAR}, 'A birth in the company': {'points': 3, 'weeks': 4}, 'A child came home': {'points': 3, 'weeks': 4},
+}
+
+
+def moods():
+    rows, words = [], {}
+
+    def add(name, points=0, weeks=0, always=None):
+        shown = name[0] + name[1:].lower()
+        rows.append({'key': key(name), **({'always': hundredths(always)} if always else {'points': points}), 'weeks': weeks or None})
+        words[key(name)] = {'name': shown}
+
+    for mood in V5['params']['moodlets']['kinds'].values():
+        add(mood['label'], mood['points'], mood['weeks'], mood.get('morale'))
+    for name, mood in NEW_MOODS.items():
+        add(name, **mood)
+    write_rows('needs/moods.json', rows, expect=40)
+    write_words('needs/moods.json', words)
+
+
+if __name__ == '__main__':
+    for convert in (needs, items, comforts, moods):
+        convert()

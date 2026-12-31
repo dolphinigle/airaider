@@ -75,10 +75,10 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Comforts → `needs/comforts.json` | Needs | 62 in three tiers (21, 20, 21) | `v5:data/ledger.json` (`quarters.pools`) | json | | ready |
 | Moods → `needs/moods.json` | Needs | 40: 31 of v5, 3, and 6 of the family | `P.moodlets.kinds`; Taken prisoner, Recently converted (4099), Came back from retirement (4159); Expecting, Born, One, Home, A birth in the company, A child came home (4029): [Needs.md](v6-modules/Needs.md), [Relations.md](v6-modules/Relations.md) | ts, md | those of v5's old events go (Letter from Home …, unless a v6 event gives one) | ready |
 | Seasons, weathers, kinds of place → `calendar/seasons.json`, `quests/weathers.json`, `quests/place-kinds.json` | Calendar, Quests | 4; 11; 10 | `P.calendar`; `v5:data/locations.json` (`weather`, `types`) | ts, json | ten place kinds lose the second half of their name | ready |
-| Skills, peoples, traits, injuries → `units/*.json` | Units | 21; 9; part 3; 5 × 9 stars × 4 names | `v5:data/content.ts`, `docs/design/mercs.md` "Traits" | ts, md | shifts to bonuses; what a trait does to feelings (`P.relations`) becomes an ability in its row; "Nordic or Slavic human" for the AI into `about` | ready |
+| Skills, peoples, traits, injuries → `units/*.json` | Units | 21; 9; part 3; 5 × 9 stars × 4 names | `v5:data/content.ts`, `docs/design/mercs.md` "Traits" | ts, md | shifts to bonuses; what a trait does to feelings (`P.relations`) stands in a table of Relations, by trait; "Nordic or Slavic human" for the AI into `about` | ready |
 | Backgrounds → `units/backgrounds.json` | Units | 38 | `docs/design/backgrounds.md`; its source E-0710 `backgrounds/defs.txt` | md | | ready |
 | Archetypes, dispositions → `units/archetypes.json`, `units/dispositions.json` | Units | 165; 31 | `docs/design/archetypes-data.json` | json | keys; "ancient one" only for elves and dragonkin stays a field | ready |
-| Styles, abilities, their mods, passives, damage kinds → `units/attack/*.json`; the foes' own mods → `fight/foe-mods.json` | Units, which deals each person's attack; the foes' mods Fight *(Claude's)* | 29 styles; 29 abilities; 14 mods + the element, 5 passives; 6. Fight: 5 + 12 + 4 | `v5:data/foes.json` (`abilities`), `v5:fight/abilities.ts` (`FOE_RULES`), `v5:data/content.ts`, `P.foes`, `P.fight.counter`, `P.items.elite` | json, ts | rule and sizes joined into parts ([Fight.md](v6-modules/Fight.md) part 9); Chaos → Dark | ready |
+| Styles, moves, their mods, passives, damage kinds → `units/attack/*.json`; the foes' own mods → `fight/foe-mods.json` | Units, which deals each person's attack; the foes' mods Fight *(Claude's)* | 29 styles; 29 moves; 14 mods + the element, 5 passives; 6. Fight: 5 + 12 + 4 | `v5:data/foes.json` (`abilities`), `v5:fight/abilities.ts` (`FOE_RULES`), `v5:data/content.ts`, `P.foes`, `P.fight.counter`, `P.items.elite` | json, ts | rule and sizes joined into parts ([Fight.md](v6-modules/Fight.md) part 9); Chaos → Dark | ready |
 | Foe classes → `fight/archetypes.json` | Fight | 20 | `docs/design/enemy-classes.json` (`classes`) | json | | ready |
 | Enemy kinds → `fight/enemy-kinds.json` | Fight | 36 | resist and weak `docs/design/enemy-types.md`; leans `docs/design/enemy-classes.json` (`kinds`) | md, json | Unknown → Fae; the page wins over v5 where they differ | ready |
 | Battle items, items → `items/*.json` | Items | 22; 16 | `v5:data/battleItems.ts`; `v5:inventory/index.ts` (`FAMILIES`), `P.loot.itemLevel` | ts | what each does as effects | ready |
@@ -141,7 +141,7 @@ All go to `text/en/`. "Files" = how many the kind is split into.
 | **Letters of the retired** | Retirement | 158,760: greetings (each life's own, and common ones), *what I do now*, memories, each life's own farewell (4246) | E-0778 `texts/` and `ends/`; written archetype by archetype | 165 | being written (B60) |
 | Titles of retiring and of coming back; comments on both | Retirement; the comments are lines, Units | five for each of the 262 jobs, each way; 6,414 | E-0778 `titles.txt`, `titles-back.txt`; E-0684 group `retire` | 1; with the lines | titles accepted, comments written |
 | Memories' lines | Records | 70, 52 tie phrases | [memories.json](memories.json) | 1 | ready |
-| **What a popup says** ([popups.md](popups.md)) | each its owner | a sentence each: 29 abilities, 14 mods of an attack, 6 kinds of damage, 16 mods of an enemy, 40 moods, 5 injuries, 16 items, 22 battle items, 10 needs, 9 factions, 7 conditions, 345 toggles; an epithet's deed is there | E-0774 `mock/data.py` has the samples and the tone; what each does stands in the row | with the rows | **missing:** written with the task that builds the popup, from the row, as few words as possible (4121) |
+| **What a popup says** ([popups.md](popups.md)) | each its owner | a sentence each: 29 moves, 14 mods of an attack, 6 kinds of damage, 16 mods of an enemy, 40 moods, 5 injuries, 16 items, 22 battle items, 10 needs, 9 factions, 7 conditions, 345 toggles; an epithet's deed is there | E-0774 `mock/data.py` has the samples and the tone; what each does stands in the row | with the rows | **missing:** written with the task that builds the popup, from the row, as few words as possible (4121) |
 | Every short word of the screens | the game | | not written: they come with each screen | one a screen | missing |
 
 **Not content:** `docs/design/places.json` (960 groups of drawing work), `docs/design/look-likes/grades.jsonl` and `weak.json`, everything named `raw`, `v5:data/pools/` but for the files above.
@@ -153,36 +153,35 @@ Rows as the converter writes them, from today's data. `…` = left out here.
 ### A building, its upgrades, tiers and toggles
 
 ```json
-{"key": "kitchen", "category": "workshops", "needs": ["farm"], "stands": "anywhere",
- "tiers": 4, "abilities": [{"MakesGoods": {}}],
- "jobs": [{"key": "cook", "skill": "cooking", "who": "all"}], "makes": ["gruel"]}
+{"key": "kitchen", "order": 11, "group": "workshops", "needs": [["farm"]], "can": [{"MakesGoods": {}}],
+ "jobs": [{"name": "cook", "skill": "cooking"}], "eachTier": [{"stat": "Effectiveness", "share": 10000}], "hasGoldLevels": true}
 ```
 
 | File | Row |
 |---|---|
-| `fort/upgrades.json` | `{"key": "kitchen/bread", "building": "kitchen", "tier": 3, "kind": "makes", "good": "bread"}` |
-| | `{"key": "kitchen/firewood-stack", "building": "kitchen", "tier": 2, "kind": "toggle", "abilities": [{"MoreWorkFor": {"good": "wood"}}]}` |
-| | `{"key": "kitchen/gold", "building": "kitchen", "kind": "gold"}` |
+| `fort/upgrades.json` | `{"key": "kitchen/bread", "building": "kitchen", "tier": 3, "group": "makes", "good": "bread"}` |
+| | `{"key": "kitchen/firewood-stack", "building": "kitchen", "tier": 2, "group": "work-toggle", "good": "wood"}` |
+| | `{"key": "farm/seat-farmer", "building": "farm", "tier": 1, "group": "seat", "job": "farmer", "copies": 4, "laterTiers": [1, 1, 2]}` |
 | `work/recipes.json` | `{"key": "kitchen/bread", "building": "kitchen", "makes": "bread", "from": ["grain", "eggs"], "unlockedBy": "kitchen/bread"}` |
 | `balance.json` | `"work/recipes/kitchen/bread": {"from": {"grain": 10000, "eggs": 12000}, "work": 14860}` |
-| `text/en/fort/buildings.json` | `"kitchen": {"about": "Cooks make gruel, soup, bread, cheese, meals and feasts.", "tier1": "Cookhouse", "tier2": "Busy Cookhouse", "tier3": "Castle Cookhouse", "tier4": "Kitchen"}` |
+| `text/en/fort/buildings.json` | `"kitchen": {"about": "Cooks make gruel, soup, bread, cheese, meals and feasts.", "tier-1": "Cookhouse", …, "tier-6": "Magic Kitchen", "job": {"cook": "Cook"}, "gold-level": "Bigger Pots"}` |
 
-- An upgrade's key is `<building>/<name>`; a toggle's is made from its **v6** name. Seats and tiles bought again and again are one row with `copies`.
-- A Prestige building's own bonus is an ability with what it counts (`{"EarnsPrestige": {"grows": "goods-made-this-week"}}`, the Garden); the ten things counted are words of Prestige.
+- An upgrade's key is `<building>/<name>`; a toggle's is made from its **v6** name. What is bought again and again (seats, rooms) is one row with `copies` or `isEndless`; tiles and gold levels are no rows.
+- A Prestige building's own bonus is an ability with what it counts (`{"EarnsPrestige": {"counts": "goods-made"}}`, the Garden); the ten things counted are words of Prestige.
 - **What must stand first** needs "one of these": `"needs": [["torture-chamber", "pillory-hall", "watchtower"]]`, a list in the list = any one (the Captive Yard).
 
 ### A trait
 
 ```json
-{"key": "brave", "kind": "personality", "opposite": "craven",
+{"key": "brave", "group": "personality", "opposite": "craven",
  "bonuses": [{"stat": "BornAttribute", "of": "strength", "plus": 100},
              {"stat": "BornAttribute", "of": "dexterity", "plus": -100},
              {"stat": "UnitWork", "of": "colosseum", "share": 10000}]}
-{"key": "temperate", "kind": "personality", "opposite": "greedy",
+{"key": "temperate", "group": "personality", "opposite": "greedy",
  "bonuses": [{"stat": "Wage", "share": -20000}, {"stat": "QuestGold", "share": -5000}]}
 ```
 
-One file for the kinds `people`, `body`, `looks`, `mark`, `personality`, `mood`, `orientation`. A background is a file of its own; it has the same `bonuses`. Each background and personality trait has one `UnitWork` row, +10% in its building (4102; [Units.md](v6-modules/Units.md) part 9). **Body type is no trait** (3938): it is a field of the look, and `HasTrait` may ask for it ([Units.md](v6-modules/Units.md)). Handsome and Beautiful are one key with a word for a man and a woman.
+One file for the groups `body`, `looks`, `height`, `mark`, `personality`, `mood`, `orientation`. **A people and a background are files of their own,** and fields of their own on a unit, not among its traits; it has the same `bonuses`. Each background and personality trait has one `UnitWork` row, +10% in its building (4102; [Units.md](v6-modules/Units.md) part 9). **Body type is no trait** (3938): it is a field of the look, and `HasTrait` may ask for it ([Units.md](v6-modules/Units.md)). Handsome and Beautiful are one key with a word for a man and a woman.
 
 ### A relic effect, and a relic
 
@@ -382,7 +381,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | 2 | `goods`, `recipes` | 121 and 142; no good without a recipe; each input exists |
 | 3 | `buildings`, `upgrades`, `needs`, `comforts` | 55; 195 + 108 + 41 + 1; each good that can be made has its upgrade; the tree reaches every building from the four of the start |
 | 4 | `units`: skills, peoples, traits, backgrounds, archetypes, dispositions, injuries | 21, 9, 38, 165, 31; both ends of the 12 pairs; each archetype's disposition exists and is none of those that are only picked |
-| 5 | `fight`, `items`, `relics`, `finds` | 36 kinds, 20 classes, 29 abilities; a kind's weight is 0 exactly where it has no picture; 22 battle items; 66 and 2,112; every loot row's thing exists |
+| 5 | `fight`, `items`, `relics`, `finds` | 36 kinds, 20 classes, 29 moves; a kind's weight is 0 exactly where it has no picture; 22 battle items; 66 and 2,112; every loot row's thing exists |
 | 6 | `map`, `factions`, `places` | 44, 360, 9; 4,320 and 4,680; ten rooms with a fight or curio and two with a boss a place; each of the 13 things in every place |
 | 7 | `looks` | 6,186 in all six sources (31 December; since then 6,511, and the 325 new ones wait for their sheets and backgrounds); left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every archetype and disposition in it exists |
 | 8 | `enemies`, `envoys`, `voices`, `sounds` | 4,608 (128 a kind), 72; 50 clips a set; every sound named in a row is in `sounds.json` |

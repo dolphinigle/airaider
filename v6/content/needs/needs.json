@@ -1,0 +1,12 @@
+[
+  {"key": "clothing", "order": 4, "whose": "merc", "isBasic": true},
+  {"key": "discipline", "order": 9, "whose": "thrall", "hasRations": true},
+  {"key": "drink", "order": 2, "whose": "merc", "isBasic": true, "makesLeave": true, "hasRations": true},
+  {"key": "entertainment", "order": 6, "whose": "merc"},
+  {"key": "food", "order": 1, "whose": "merc", "isBasic": true, "makesLeave": true, "hasRations": true},
+  {"key": "hygiene", "order": 3, "whose": "merc", "isBasic": true, "hasRations": true},
+  {"key": "medicine", "order": 5, "whose": "merc", "isBasic": true},
+  {"key": "quarters", "order": 7, "whose": "merc"},
+  {"key": "thrall-food", "order": 8, "whose": "thrall", "hasRations": true},
+  {"key": "wellbeing", "order": 10, "whose": "thrall"}
+]

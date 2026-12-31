@@ -148,8 +148,10 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 
 - **One record type and one file for each kind of thing;** the file's form is made from the type.
 - **A reference is a `Key<T>`,** so the check before each build finds every dead one by itself, in every table, also in tables made later. **The kind a key points at is declared in the lowest module that must name it,** also when the row and its fields belong to one higher up: Stock's favour names a faction, and so does the Embassy's recipe in Work, though the factions' rows are Factions' *(Claude's)*.
-- **What a building, trait or item can do is a list of abilities in its row,** each a small record a module knows (`Heals`, `Teaches`, `Opens the inventory`). **No name of content stands in code.** A check looks for it.
+- **What a building, trait or item can do is a list of abilities in its row,** each a small record a module knows (`Heals`, `Teaches`, `OpensInventory`): one language of its own (`to.Language<Ability>()` in Fort, `to.Says<Heals>()` in Work), so any module adds what a building can do. Moves of an attack have theirs. What only one system uses is such an ability; what several raise is a `Stat`. **No name of content stands in code.** A check looks for it.
 - Content is read once at the start and never changes while the game runs.
+- **Words of systems still to be built** stand in `Modules/NotBuiltYet.cs` and `AbilitiesToCome.cs` *(Claude's)*, so all content is checked from the first day. Each leaves when its module comes: a name that is there twice stops the game's start.
+- **A row's words** are named by `[Words]`, those it can do without by `MayHave`; a row whose words differ from its neighbours' lists them itself (`IWorded`).
 - **Three places** *(Claude's)*: `Core` turns files into rows and checks them, without knowing of a disk; `packages/content` reads the folder, holds the words (`Texts`) and says a `Line` in them (`Teller`), and takes the big words (`big/`: what people say, their stories, 60 MB) from the disk one at a time (`BigWords`; asked for beside the game, never in the middle of a picture); `packages/simulation/Modules` is the one list of all modules.
 
 ## 6. Around the simulation
@@ -194,7 +196,7 @@ One step of inheritance is allowed, where a frame calls us back: `Module`, `Scre
 | A comment says why, never what. No history in the code: that is what the records are for | the reader after each step |
 | The same few lines a third time become one function, in the lowest module that needs it. Not at the second time | the reader after each step |
 
-**A module's folder always looks the same:** `Module.cs` (what it adds), `State.cs`, `Commands.cs`, `Facts.cs`, `Values.cs` (derived), one file for each rule of its own, and its tests beside it. Who knows one module finds their way in all.
+**A module's folder always looks the same:** `Module.cs` (what it adds), `Content.cs` or a folder `Content` (the rows it reads), `ContentRules.cs` (what must be true of them), `State.cs`, `Commands.cs`, `Facts.cs`, `Values.cs` (derived), one file for each rule of its own, and its tests beside it. Who knows one module finds their way in all.
 
 ## 9. How a new thing is added
 

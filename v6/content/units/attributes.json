@@ -1,0 +1,7 @@
+[
+  {"key": "charisma", "order": 4, "fightsAs": "spirit", "questGoldEach": 1000},
+  {"key": "constitution", "order": 5, "fightsAs": "melee", "hpEach": 1000},
+  {"key": "dexterity", "order": 2, "fightsAs": "ranged"},
+  {"key": "intelligence", "order": 3, "fightsAs": "magic", "otherSkillsEach": 1000},
+  {"key": "strength", "order": 1, "fightsAs": "melee"}
+]
