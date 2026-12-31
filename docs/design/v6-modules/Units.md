@@ -205,7 +205,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 
 Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20%, +5%); Diligent (home output +10%, Morale −1) / Lazy (−10%, +1). Moods in Morale points: Depressive −2, Pessimist −1, Optimist +1, Sanguine +2; the avatar +2 (`P.morale.traitMorale`). Tall: damage +5%, waits +5%. Short: damage −5% (its dodge does nothing, 108). Sharp-eyed: critical +5% (`P.fight.traits`). Scarred: looks only.
 
-**Where a trait helps** (4090 to 4102): each background and each personality trait gives +10% to its owner's own work in one building with toggles; mercs and thralls alike; two that fit add up *(Claude's)*. A personality trait that raises an attribute stands where that attribute is used. Moods, marks, body, race, fighting style and orientation give none. *Open: whether the +10% is a share of the person's work or efficiency points.* The reasons in words: `experiments/E-0772-every-trait-a-small-bonus-in-one-building-with-toggles/traits.py`.
+**Where a trait helps** (4090 to 4102): each background and each personality trait gives +10% to its owner's own work in one building with toggles; mercs and thralls alike; two that fit add up *(Claude's)*. A personality trait that raises an attribute stands where that attribute is used. Moods, marks, body, race, fighting style and orientation give none. It is a plain `UnitWork` row on the trait, as Diligent's and a relic's building bonus are. The reasons in words: `experiments/E-0772-every-trait-a-small-bonus-in-one-building-with-toggles/traits.py`.
 
 | Building (first name) | Skill | Personality | Background |
 |---|---|---|---|
