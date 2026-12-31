@@ -82,7 +82,7 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 
 | `Stat` | Of | Basis | Limits | Raised today by |
 |---|---|---|---|---|
-| `UnitWork` | one unit in one building | 1 + 0.5 × (working level − 1), at least 1 (`P.base.wpBase`, `wpPerLevel`) | never under 0 | Diligent +10%, Lazy −10% (traits); a background or personality trait that fits this building +10% each (4102; [Units.md](Units.md) part 9); a relic for this building; Relations: a friend at work there +1%, a rival +3%; events (somebody's work). **Captives gives a *times*:** whoever is recovering from a conversion, after all the shares |
+| `UnitWork` | one unit in one building | 1 + 0.5 × (working level − 1), at least 1 (`P.base.wpBase`, `wpPerLevel`) | never under 0 | Diligent +10%, Lazy −10% (traits); a background or personality trait that fits this building +10% each (4102; [Units.md](Units.md) part 9); a relic for this building; Relations: a friend at work there +1%, a rival +3%; events (somebody's work). **Captives gives a *times*:** whoever is recovering from a conversion, after all the shares; **Relations too:** × 0.75 for whoever is heavily pregnant (4284) |
 | `Effectiveness` | one building | 100% | never under 0 | Fort: tiers, gold levels, T5; its running toggles; Prestige: a building's own bonus |
 | `GoodsMade` | one building that makes goods | 100% | never under 0 | the land (Factions: ±10%) |
 | `OutputTimes` | one building where people work, whatever it puts out: goods, favour, recruiting, gold, Prestige, care, training | 100% | never under 0 | events (a building makes more, makes less) |
@@ -206,7 +206,7 @@ Numbers worked out by hand from the code.
 - Test: limit 5; four mercs and three thralls with seats: 5.5, half too much; End week waits. One thrall off: 5.0. A merc of the four goes on a quest: still 5.0.
 - Too many people never stops anybody from joining (D-0839).
 
-**An expecting merc works and goes on quests as always** (4283; [family.md](../family.md)). No row in `Duty`.
+**An expecting merc keeps her job and goes on quests as always** (4283); in the last 3 weeks her work is × 0.75, "Heavily pregnant" (4284, from Relations; [family.md](../family.md)). No row in `Duty`.
 
 **Beds.** (manpower.ts:221; 1014) A merc needs a bed (4 a Dormitory), a thrall a cell (4 a Prison), a captive a pen (Captives counts those). Test: one Dormitory, four mercs: none free.
 

@@ -25,6 +25,7 @@
 - **A setting switches pregnancy off, the rituals of same-sex couples too** (the designer, 4272). *Claude's reading:* one switch for all couples, on at the start; off, none begins, and a child already on the way still comes.
 - **Same-sex couples have children too, by a magic ritual in the pregnancy's place** (the designer, 4257, 4259; before: none). The couple does one ritual, which the writer picks from either people's or from the exotic ones (4264), and gives some of its life force; 9 weeks later comes the birth, which goes on with that same story; first birthday and return as for everybody. *Claude's:* the child takes after both as any child does; nobody is pregnant, two women neither (the designer, 4266); the baby is never in the ritual's words or picture. **The child is of either parent's people, rolled as for all; the birth and the first birthday never say or show which: the baby is a wrapped-up bundle** (the designer, 4279). **The stories (270: 90 rituals, 90 births, 90 first birthdays) are to be written, samples are with the designer. The rules of v6 support them already** (the designer, 1 January, to folder 1: "u just make the system support it"): [Relations.md](v6-modules/Relations.md) "Children", a child has two parents of any sex. Thralls and captives have none (*Claude's*).
 - **An expecting merc works and goes on quests as always, to the week of the birth** (the designer, 4283: staying off quests "would be too punishign").
+- **Heavily pregnant: in the last 3 weeks before the birth her work (WP) is 25% less,** under that name (the designer, 4284). Only the woman of a man and a woman; after a ritual nobody is pregnant and nobody works less. *Claude's:* it is a times 0.75 after everything else, holds until the birth is shown, and touches work only, not fights.
 - **If a parent leaves the company before the first birthday, the birth or the birthday is cancelled** (the designer, point 4064: "if parent gone the birth/birthday is cancelled"), and with it the child (*Claude's reading*): nobody returns later. *Claude's:* a child who was sent away already still comes home to the parent who is here, divorced or not; with both gone, nobody comes.
 
 ### The rituals of same-sex couples (points 4257 to 4272; the words are *Claude's*)
@@ -126,7 +127,7 @@ The designer: "player (avatar) can also get married and player can choose their 
 | **Birth, two husbands or two wives:** goes on with their ritual | 4★ | the same; never the child's people (4279) | 45 |
 | **First birthday, two husbands or two wives** | 3★ | the same | 45 |
 | Birth | 4★ | people of the father × of the mother × of the child, who has the people of one of them (point 4027) | 153 |
-| **Your child:** the birth when one parent is the avatar, in place of the one above; the player names the child in it (point 4034) | 4★ | husband or wife × people of the spouse × people of the child; the avatar is not in the picture | 162 |
+| **Your child:** the birth when one parent is the avatar, in place of the one above, **for two of one sex too** (4285); the player names the child in it (point 4034) | 4★ | husband or wife × people of the spouse × people of the child; the avatar is not in the picture | 162 |
 | First birthday, the child is sent away | 3★ | people of the father × of the mother × of the child (point 4028) | 153 |
 | Return | 5★ | people of the mother × people of the child, and people of the father × people of the child: one of the two at random while both parents are with us; with one parent gone the other's; with both gone it does not come (point 4025). Two stories each: a daughter, a son | 162 |
 | Wedding | 4★ | pair of peoples, in either order; the usual four stories (man and man, woman and woman, man and woman, woman and man); the same for mercs and the player (point 4011); n0134, the older one, stays in the list and no longer fires | 45 |
@@ -139,7 +140,8 @@ The stars are the designer's (point 4031).
 
 | Event | The parents who are with us | All other mercs |
 |---|---|---|
-| Pregnancy, or the ritual | +10, 16 weeks | nothing |
+| **Pregnancy** (the designer, 4284; not for a year) | she: **"Pregnant"** +10; he: **"My wife is pregnant"** +3; both until the birth, without fading | nothing |
+| **Ritual** (the designer, 4284) | both: **"Trying for a baby"** +3, until the birth, without fading | nothing |
 | Birth | +10, 16 weeks | +3, 4 weeks |
 | First birthday | +10, 16 weeks | nothing |
 | Return | +10, 16 weeks | +3, 4 weeks |

@@ -233,7 +233,7 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Units | `Hp` | 50 a WP | Relics; Units (class steps); Fight (battle items) |
 | Units | `SkillXp` | the XP of a week of work or a quest | nobody today |
 | Units | `Growth` | 100%; at 0 nobody learns or rises | Vacation (*times* 0) |
-| Work | `UnitWork` | 1 + 0.5 × (level − 1) | Units (traits); Relics (a building); Relations (friend, rival); Events; Captives (recovering, *times*) |
+| Work | `UnitWork` | 1 + 0.5 × (level − 1) | Units (traits); Relics (a building); Relations (friend, rival; heavily pregnant, *times*); Events; Captives (recovering, *times*) |
 | Work | `Effectiveness` | 100% of a building | Fort (tiers, gold levels, T5); Work (toggles); Prestige (own bonus) |
 | Work | `GoodsMade` | 100% of a building | Factions (the land) |
 | Work | `OutputTimes` | 100% of a building where people work | Events |

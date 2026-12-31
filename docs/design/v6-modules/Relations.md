@@ -133,7 +133,7 @@ Between others, none: the player steers it by whom they put together. For the av
 
 ## 6. Numbers others may raise
 
-None of its own. Relations **gives** two bonuses (442, slight on purpose; `P.relations.effects`):
+None of its own. Relations **gives** Work's `UnitWork` a *times* 0.75 for a mother in her last 3 weeks ("Heavily pregnant", part 10), and two bonuses (442, slight on purpose; `P.relations.effects`):
 
 | To | With a friend or their partner there | With a rival there |
 |---|---|---|
@@ -308,7 +308,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 - **Two of one sex** go through the same stages in the same weeks. Everything is the same for them, the limit, the chance, the bonus on chemistry and opinion, the moods, the return, but for these four:
   1. **A magic ritual comes in the pregnancy's place** (4259), for two women too (4266). The fact is the same `ExpectingDue`; that both parents are of one sex tells Events which it is.
   2. **Two men always have a son, two women always a daughter** (4270). *(Claude's)* Also when the player shows only the other sex.
-  3. **The child's people is thrown as for everybody, one parent's or the other's** (4279), **but the ritual, the birth and the first birthday are picked by the couple alone:** their two peoples, and two men or two women. The birth goes on with their ritual's story, so each couple has one of each ([Events.md](Events.md) rule 10).
+  3. **The child's people is thrown as for everybody, one parent's or the other's** (4279), **but the ritual, the birth and the first birthday are picked by the couple alone:** their two peoples, and two men or two women. The birth goes on with their ritual's story, so each couple has one of each ([Events.md](Events.md) rule 10). Only the birth of the avatar's own child is one of the avatar's 162, as always (4285).
   4. Those stories and pictures never say or show the child's people: the baby is a wrapped-up bundle. So the event's own line under the story says it: "A son, an elf: Eldan".
 - **Which ritual a couple does is nothing the code knows or throws:** it is in the text of that couple's event. What the 18 rituals are and who does which: [family.md](../family.md) "The rituals of same-sex couples".
 
@@ -335,7 +335,11 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 | `Away` | goes on with the other | the row goes |
 
   *The designer:* "if parent gone the birth/birthday is cancelled". *Claude's reading:* with it the whole child, since a baby whose first birthday never comes is never sent away and can't return; the parent who left has taken the baby along. The avatar's child too. Where a row goes after the birth, `ChildLost` is told; their person stays in `Kin`, with where they are. If the merc was made already and waits, Units' `Leave` takes them. A divorce changes nothing. An event in the queue whose row is gone is dropped when its turn comes (`StillDue`).
-- **Expecting changes nothing about work or quests:** she does both as always, to the week of the birth (the designer, 4283).
+- **She goes on quests as always, to the week of the birth** (the designer, 4283).
+- **Heavily pregnant** (the designer, 4284): from 3 weeks before the birth is due until it is shown, Work's `UnitWork` of the mother is *times* 0.75, with the reason "Heavily pregnant". Only for a man and a woman, and only hers; after a ritual nobody has it. The forecast knows it.
+
+> *Test:* the birth is due in week 44, she does 2.00 a week: 2.00 in week 40, **1.50** in 41, 42 and 43, 2.00 again in 44. The birth waits until 45: 1.50 in 44 too. She may go on quests in all of them, and fights as always. Ann and Eva after a ritual: 2.00 all along.
+
 - **What the cards say:** on both parents, from the pregnancy on: "expecting a child with Bera", then "their daughter Eda grows up in the Elven Woods". Never when she comes back.
 
 > **One family over the weeks.** *(Worked out by hand; "end of 33" is this module's step in that week, "36" the start of week 36, where the event is shown.)*
@@ -349,9 +353,10 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 > | end of 29 | the first throw for a child, 4 weeks after the wedding | |
 > | end of 33 | the throw hits: `ExpectingDue` | a row in `Children`: `Expected`, not `Shown`, `Next` none. From now on no other couple of mercs throws |
 > | 34 | a raid comes, a MUST; the queue waits | |
-> | 35 | the pregnancy is shown: `ChildGoesOn` | `Shown`; `Next` 44; chemistry +10, opinion +40 |
+> | 35 | the pregnancy is shown: `ChildGoesOn` | `Shown`; `Next` 44; chemistry +10, opinion +40; moods: Ann "Pregnant", Bob "My wife is pregnant" |
+> | 41 to 43 | Ann is heavily pregnant | her work × 0.75 |
 > | end of 43 | the baby is rolled: `Ticket`, a girl, Eda; `BirthDue` | `Next` none |
-> | 44 | the birth is shown | `Baby`, the child in `Kin`, `Next` 60; chemistry +3, opinion +20 |
+> | 44 | the birth is shown | `Baby`, the child in `Kin`, `Next` 60; chemistry +3, opinion +20; both moods end, "Our child is born" begins |
 > | end of 59, then 60 | `BirthdayDue`; the first birthday is shown | `Away`, `SentAway` 60; 84 weeks are thrown: `Next` 144 |
 > | 70 | Bob is dismissed and gone | the row stays, for Ann |
 > | end of 143 | Eda is made from her ticket, `ReturnDue` | `Next` none; Eda is a unit, still `Unmet` |
@@ -387,7 +392,10 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 | Fell in love | 10 | 6 | Both |
 | Got married | 20 | 24 | Both |
 | At the wedding | 3 | 4 | All other mercs |
-| Expecting a child / Our child is born / Our child is one / Our child is home | 10 each, side by side | 16, a year (4030) | Both parents, those who are here (4029) |
+| Pregnant | 10 | until the birth is shown, or the child's row goes | The mother, of a man and a woman (4284) |
+| My wife is pregnant | 3 | the same; a divorce ends it too *(Claude's)* | The father (4284) |
+| Trying for a baby | 3 | the same | Both, after a ritual (4284) |
+| Our child is born / Our child is one / Our child is home | 10 each, side by side | 16, a year (4030) | Both parents, those who are here (4029) |
 | A birth in the company / A child came home | 3 each | 4 | All other mercs (4029) |
 | Dumped / Divorced | −15 / −20 | 12 / 24 | The one who was left |
 | Broke it off | −5 | 6 | The one who left |
