@@ -1,0 +1,252 @@
+m | Melee | low | 1 | caravan guard @ Caravan | A friendly guard who ends up helping everyone in the caravan. | walk
+m | Melee | low | 2 | night watchman @ Town house | A kind man who likes knowing that everyone sleeps safely. | walk
+m | Melee | low | 3 | gatekeeper @ Castle | A friendly gatekeeper who finds it hard to turn anyone away. | talk
+m | Melee | high | 1 | monster hunter @ Village | A great monster hunter who protects villages that cannot pay much. | attack
+m | Melee | high | 2 | weaponsmith @ Workshop | A famous weaponsmith who wants his swords to keep people safe. | idle
+m | Melee | high | 3 | arena trainer @ Arena | A patient trainer who cares more about his fighters than about winning. | talk
+m | Ranged | low | 1 | bowyer @ Workshop | A helpful man who makes good, simple bows for his neighbours. | idle
+m | Ranged | low | 2 | caravan guard @ Caravan | An easygoing guard who enjoys travelling with new people. | talk
+m | Ranged | low | 3 | night watchman @ Town house | A sociable man who finds the night watch a bit lonely. | idle
+m | Ranged | high | 1 | bowyer @ Workshop | A famous bowyer who has too many orders because he never refuses one. | rest
+m | Ranged | high | 2 | archery teacher @ Fighting school | A great archer who is happiest when his students do well. | celebrate
+m | Ranged | high | 3 | monster hunter @ Village | A famous hunter who never tells anyone when he is hurt. | rest
+m | Magic | low | 1 | village wizard @ Village | A friendly wizard who uses his magic for everyone’s small problems. | work
+m | Magic | low | 2 | enchanter @ Workshop | A kind man who enchants everyday things to make life easier. | work
+m | Magic | low | 3 | flying carpet weaver @ Shop | A sincere carpet weaver who takes good care of his customers. | talk
+m | Magic | high | 1 | curse breaker @ Town house | A great curse breaker who cannot bear to see people suffer. | work
+m | Magic | high | 2 | enchanter @ Workshop | A famous enchanter who finds it hard to say he needs an assistant. | rest
+m | Magic | high | 3 | flying carpet weaver @ Shop | A master weaver who is happy that his carpets bring people home. | idle
+m | Spirit | low | 1 | curse breaker @ Town house | A gentle man who frees people from small curses and calms them. | work
+m | Spirit | low | 2 | shrine keeper @ Temple | A helpful man who keeps a small shrine tidy and welcomes visitors. | idle
+m | Spirit | low | 3 | pilgrim @ Open road | A friendly pilgrim who travels slowly because he stops to help people. | walk
+m | Spirit | high | 1 | curse breaker @ Town house | A famous curse breaker who takes on every case and gets very tired. | rest
+m | Spirit | high | 2 | pilgrim @ Open road | A well-known pilgrim who is learning to accept help from strangers. | walk
+m | Spirit | high | 3 | ghost keeper @ Graveyard | A kind man who listens to sad ghosts and gets on with them. | talk
+m | Leadership | low | 1 | village elder @ Village | A young elder who settles quarrels because he sees both sides. | talk
+m | Leadership | low | 2 | caravan leader @ Caravan | A caring leader who makes sure nobody is left behind. | walk
+m | Leadership | low | 3 | farm overseer @ Farm | An overseer who would rather do the work himself than give orders. | rest
+m | Leadership | high | 1 | mayor @ Town hall | A well-loved mayor who finds it hard to say no to anyone. | talk
+m | Leadership | high | 2 | village elder @ Village | A respected elder who keeps a large village at peace. | idle
+m | Leadership | high | 3 | harbour master @ Harbour | A capable harbour master who gets on with every crew. | work
+m | Negotiation | low | 1 | shopkeeper @ Shop | A kind shopkeeper who gives away more than he should. | talk
+m | Negotiation | low | 2 | guild receptionist @ Town hall | A friendly receptionist who enjoys helping people find what they need. | work
+m | Negotiation | low | 3 | postmaster @ Post station | A cheerful postmaster who knows everyone and likes a quiet life. | idle
+m | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who makes every guest feel at home. | talk
+m | Negotiation | high | 2 | lawyer @ Town hall | A top lawyer who likes helping both sides to agree. | work
+m | Negotiation | high | 3 | guild master @ Town hall | A popular guild master who has to learn to refuse people. | idle
+m | Intimidation | low | 1 | gatekeeper @ Castle | A nice man who is not very good at looking stern. | idle
+m | Intimidation | low | 2 | toll collector @ Post station | A friendly toll collector who feels bad about taking people’s money. | talk
+m | Intimidation | low | 3 | sheriff @ Town hall | A mild sheriff who would rather talk to people than arrest them. | talk
+m | Intimidation | high | 1 | mine foreman @ Mining town | A foreman who is only strict when his miners are in danger. | angry
+m | Intimidation | high | 2 | beast tamer @ Circus | A great beast tamer who is always kind to his animals. | work
+m | Intimidation | high | 3 | masked avenger @ Town house | A gentle man who scares bullies away and wants no thanks. | attack
+m | Roguery | low | 1 | locksmith @ Shop | A helpful locksmith who comes at any hour when someone is locked out. | work
+m | Roguery | low | 2 | pawnbroker @ Shop | A soft-hearted pawnbroker who feels for people who need money. | talk
+m | Roguery | low | 3 | detective @ Town house | A friendly detective who likes finding lost things for people. | walk
+m | Roguery | high | 1 | detective @ Town house | A famous detective whom people trust because he is kind to them. | talk
+m | Roguery | high | 2 | stage magician @ Circus | A star magician who loves to cheer up sad people. | celebrate
+m | Roguery | high | 3 | masked avenger @ Town house | A secret hero who is glad that nobody knows whom to thank. | idle
+m | Lore | low | 1 | postmaster @ Post station | A kind postmaster who helps people who have trouble reading. | talk
+m | Lore | low | 2 | letter writer @ Market | A sincere man who helps people put their feelings into words. | work
+m | Lore | low | 3 | town clerk @ Town hall | A patient clerk who gets everyone else’s work as well. | rest
+m | Lore | high | 1 | librarian @ Library | A famous librarian who loves helping people find the right book. | work
+m | Lore | high | 2 | detective @ Town house | A brilliant detective who cares most about the people who were hurt. | idle
+m | Lore | high | 3 | lawyer @ Town hall | A great lawyer who defends poor people without asking for much. | talk
+m | Doctor | low | 1 | village healer @ Village | A caring healer who visits people before they ask for him. | walk
+m | Doctor | low | 2 | nurse @ House of healing | A gentle nurse whom all the patients like. | work
+m | Doctor | low | 3 | apothecary @ Shop | A friendly apothecary who always has time to listen. | talk
+m | Doctor | high | 1 | village healer @ Village | A famous healer who prefers to stay in a small village. | work
+m | Doctor | high | 2 | doctor @ House of healing | A great doctor who looks after everyone except himself. | rest
+m | Doctor | high | 3 | mountain rescuer @ Mountain hut | A skilled rescuer who goes out whenever someone is in trouble. | walk
+m | Alchemy | low | 1 | apothecary @ Shop | A helpful man who mixes simple medicines for his town. | work
+m | Alchemy | low | 2 | candle maker @ Workshop | A quiet-living candle maker who likes making useful things. | work
+m | Alchemy | low | 3 | brewer @ Tavern | A friendly brewer who likes seeing people relax together. | talk
+m | Alchemy | high | 1 | apothecary @ Shop | A famous apothecary who keeps his medicines cheap for everyone. | idle
+m | Alchemy | high | 2 | brewer @ Tavern | A master brewer who is modest about his famous beer. | work
+m | Alchemy | high | 3 | herbalist @ Garden cottage | A great herbalist who finds it hard to rest when people need him. | work
+m | Athletics | low | 1 | builder @ Village | A strong, helpful man who likes building homes for people. | idle
+m | Athletics | low | 2 | ferryman @ Village | A friendly ferryman who enjoys chatting with his passengers. | talk
+m | Athletics | low | 3 | messenger @ Post station | A willing messenger who does extra errands for everyone. | walk
+m | Athletics | high | 1 | mountain rescuer @ Mountain hut | A famous rescuer who is simply happy when people get home safe. | celebrate
+m | Athletics | high | 2 | masseur @ Hot spring | A gifted masseur who helps everyone relax but forgets to rest himself. | rest
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A strong guide who usually carries other people’s bags too. | walk
+m | Survival | low | 1 | ferryman @ Village | A kind ferryman who lets people cross even when they cannot pay. | idle
+m | Survival | low | 2 | guide @ Caravan | A thoughtful guide who keeps tired travellers in good spirits. | talk
+m | Survival | low | 3 | rat catcher @ Town house | A cheerful rat catcher who does not mind a dirty job. | work
+m | Survival | high | 1 | mountain guide @ Mountain hut | A top guide who is patient with slow and nervous climbers. | walk
+m | Survival | high | 2 | griffin keeper @ Beast yard | A gentle keeper whom even proud griffins learn to like. | idle
+m | Survival | high | 3 | monster hunter @ Village | A great hunter who prefers to lead monsters away without killing them. | walk
+m | Nature | low | 1 | miller @ Farm | A good-natured miller who gets on with all the farmers. | talk
+m | Nature | low | 2 | farmer @ Farm | A helpful farmer who falls behind because he helps his neighbours first. | rest
+m | Nature | low | 3 | flower seller @ Market | A warm man who likes cheering people up with flowers. | talk
+m | Nature | high | 1 | herbalist @ Garden cottage | A famous herbalist who shares everything he knows. | talk
+m | Nature | high | 2 | gardener @ Garden cottage | A master gardener who enjoys a quiet life with his plants. | work
+m | Nature | high | 3 | winemaker @ Terraced hill | A famous winemaker who thinks his workers deserve the praise. | celebrate
+m | Animal Handling | low | 1 | animal doctor @ Village | A kind man who cannot leave a hurt animal alone. | work
+m | Animal Handling | low | 2 | coach driver @ Post station | A polite coach driver who makes travelling pleasant for people. | talk
+m | Animal Handling | low | 3 | farrier @ Post station | A calm farrier who is good with nervous horses. | work
+m | Animal Handling | high | 1 | animal doctor @ Village | A great animal doctor who comforts the worried owners too. | talk
+m | Animal Handling | high | 2 | stable master @ Post station | A first-class stable master who takes good care of tired horses. | work
+m | Animal Handling | high | 3 | dog trainer @ Village | A famous dog trainer who has trouble being strict with dogs. | leisure
+m | Cooking | low | 1 | innkeeper @ Tavern | A generous innkeeper who never sends a hungry person away. | work
+m | Cooking | low | 2 | baker @ Bakery | A friendly baker who likes getting up early for his village. | work
+m | Cooking | low | 3 | cheese maker @ Farm | A sociable cheese maker who sometimes misses having company. | idle
+m | Cooking | high | 1 | baker @ Bakery | A famous baker who still bakes plain bread for ordinary people. | work
+m | Cooking | high | 2 | innkeeper @ Tavern | A great cook who runs his inn alone and needs some help. | rest
+m | Cooking | high | 3 | cheese maker @ Farm | A master cheese maker who gladly teaches others his craft. | talk
+m | Mining | low | 1 | builder @ Village | A builder who spends his free days repairing his neighbours’ houses. | walk
+m | Mining | low | 2 | miner @ Mining town | A good-hearted miner who looks out for the others underground. | work
+m | Mining | low | 3 | stonemason @ Workshop | A considerate stonemason who makes gravestones for grieving families. | work
+m | Mining | high | 1 | tunnel builder @ Town house | A great tunnel builder who is proud to make travel safer. | idle
+m | Mining | high | 2 | stonemason @ Workshop | A master stonemason who would rather mend old walls than build monuments. | work
+m | Mining | high | 3 | mine foreman @ Mining town | A trusted foreman who still takes the hard jobs himself. | work
+m | Smithing | low | 1 | tinker @ Market | A handy man who loves mending broken things for people. | work
+m | Smithing | low | 2 | blacksmith @ Village | A village blacksmith who is bad at asking for payment. | talk
+m | Smithing | low | 3 | locksmith @ Shop | An honest locksmith who likes helping people feel safe at home. | work
+m | Smithing | high | 1 | blacksmith @ Village | A famous blacksmith who still makes time for small village repairs. | work
+m | Smithing | high | 2 | inventor @ Laboratory | A great inventor who makes things that save people hard work. | work
+m | Smithing | high | 3 | goldsmith @ Workshop | A famous goldsmith who likes making gifts that people give to each other. | idle
+m | Crafting | low | 1 | carpenter @ Village | A village carpenter who cannot see a broken chair without fixing it. | work
+m | Crafting | low | 2 | shoemaker @ Village | A kind shoemaker who wants everyone to have good shoes. | work
+m | Crafting | low | 3 | builder @ Village | An easygoing builder who gets on well with the whole crew. | talk
+m | Crafting | high | 1 | carpenter @ Village | A master carpenter who promises too much work to too many people. | rest
+m | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who loves making people smile. | work
+m | Crafting | high | 3 | clockmaker @ Workshop | A great clockmaker who enjoys the quiet but welcomes every visitor. | idle
+m | Tailoring | low | 1 | clothes mender @ Village | A helpful man who is content mending clothes for his neighbours. | work
+m | Tailoring | low | 2 | net mender @ Fishing village | A friendly net mender who feels at home among the fishers. | work
+m | Tailoring | low | 3 | shoemaker @ Village | A shoemaker who is slowly learning to say no to extra work. | talk
+m | Tailoring | high | 1 | tailor @ Shop | A famous tailor who treats rich and poor customers the same. | talk
+m | Tailoring | high | 2 | flag and sail maker @ Fishing village | A master sail maker who works carefully because sailors depend on him. | work
+m | Tailoring | high | 3 | costume maker @ Theatre | A great costume maker who calms the actors before every show. | talk
+m | Artistry | low | 1 | musician @ Tavern | A friendly musician who plays whatever people ask him to play. | work
+m | Artistry | low | 2 | puppeteer @ Market | A warm puppeteer who likes to make tired people laugh. | celebrate
+m | Artistry | low | 3 | painter @ Art studio | A kind painter who finds something good in every face. | work
+m | Artistry | high | 1 | instrument maker @ Workshop | A great instrument maker who enjoys hearing others play. | idle
+m | Artistry | high | 2 | musician @ Tavern | A famous musician who is happiest playing in a small tavern. | work
+m | Artistry | high | 3 | cake maker @ Bakery | A famous cake maker who loves being part of people’s happy days. | celebrate
+w | Melee | low | 1 | caravan guard @ Caravan | A kind guard who looks after nervous travellers. | talk
+w | Melee | low | 2 | sword teacher @ Fighting school | A patient teacher who gives beginners confidence. | work
+w | Melee | low | 3 | gatekeeper @ Castle | A warm gatekeeper who enjoys greeting people every day. | idle
+w | Melee | high | 1 | captain of the guard @ Castle | A respected captain who worries about her guards more than herself. | walk
+w | Melee | high | 2 | sword teacher @ Fighting school | A famous teacher who finds it hard to criticise her students. | talk
+w | Melee | high | 3 | monster hunter @ Village | A great hunter who cannot say no to a village in danger. | attack
+w | Ranged | low | 1 | gatekeeper @ Castle | A helpful gatekeeper who often leaves her post to carry bags. | walk
+w | Ranged | low | 2 | bowyer @ Workshop | A friendly bowyer who likes repairing old bows for people. | idle
+w | Ranged | low | 3 | beacon keeper @ Harbour | A caring woman who likes guiding ships safely home. | idle
+w | Ranged | high | 1 | monster hunter @ Village | A top hunter who is learning to take a partner along. | walk
+w | Ranged | high | 2 | bowyer @ Workshop | A famous bowyer who takes time to understand each archer. | talk
+w | Ranged | high | 3 | falconer @ Beast yard | A great falconer whose birds trust her because she is gentle. | leisure
+w | Magic | low | 1 | village wizard @ Village | A village wizard who is busy all day with other people’s requests. | rest
+w | Magic | low | 2 | enchanter @ Workshop | A modest enchanter who enjoys making small, useful charms. | work
+w | Magic | low | 3 | curse breaker @ Town house | A kind woman who comforts people while she breaks their curses. | talk
+w | Magic | high | 1 | curse breaker @ Town house | A famous curse breaker who helps people nobody else will help. | work
+w | Magic | high | 2 | magic teacher @ Wizard’s tower | A great magic teacher who never gives up on weak students. | talk
+w | Magic | high | 3 | flying carpet weaver @ Caravan | A master weaver who likes travelling and meeting new people. | walk
+w | Spirit | low | 1 | curse breaker @ Town house | A curse breaker who forgets to ask people for her fee. | idle
+w | Spirit | low | 2 | gravekeeper @ Graveyard | A gentle gravekeeper who is there for people who mourn. | idle
+w | Spirit | low | 3 | priest @ Temple | A friendly priest who listens to everyone’s troubles. | talk
+w | Spirit | high | 1 | curse breaker @ Town house | A great curse breaker who hides how hard the work is for her. | rest
+w | Spirit | high | 2 | tea master @ Terraced hill | A famous tea master who gives people a moment of peace. | idle
+w | Spirit | high | 3 | exorcist @ Graveyard | A kind exorcist who helps ghosts to find rest. | work
+w | Leadership | low | 1 | village elder @ Village | A helpful young elder who knows what everybody needs. | walk
+w | Leadership | low | 2 | harbour master @ Harbour | A friendly harbour master who keeps the peace between the fishers. | talk
+w | Leadership | low | 3 | farm overseer @ Farm | A kind overseer who makes sure her workers get enough rest. | work
+w | Leadership | high | 1 | mayor @ Town hall | A hard-working mayor who tries to help every single citizen. | rest
+w | Leadership | high | 2 | guild master @ Town hall | A fair guild master who is good at ending arguments. | talk
+w | Leadership | high | 3 | hospital head @ House of healing | A great hospital head who misses caring for patients herself. | walk
+w | Negotiation | low | 1 | innkeeper @ Tavern | A warm innkeeper who loves looking after her guests. | talk
+w | Negotiation | low | 2 | flower seller @ Market | A friendly flower seller who often gives flowers to sad people. | idle
+w | Negotiation | low | 3 | shopkeeper @ Shop | An honest shopkeeper whose customers have become her friends. | talk
+w | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who finally lets others help her. | rest
+w | Negotiation | high | 2 | matchmaker @ Town house | A sincere matchmaker who loves seeing people happy together. | celebrate
+w | Negotiation | high | 3 | envoy @ Castle | A trusted envoy who makes peace because she understands both sides. | work
+w | Intimidation | low | 1 | toll collector @ Post station | A nice toll collector whom people do not mind paying. | talk
+w | Intimidation | low | 2 | night watch sergeant @ Town hall | A caring sergeant who helps drunk people home at night. | walk
+w | Intimidation | low | 3 | gatekeeper @ Castle | A soft-hearted gatekeeper who feels sorry for those she must refuse. | idle
+w | Intimidation | high | 1 | detective @ Town house | A great detective who gets the truth by being kind. | talk
+w | Intimidation | high | 2 | masked avenger @ Town house | A friendly woman who secretly protects her neighbours at night. | attack
+w | Intimidation | high | 3 | beast tamer @ Beast yard | A famous tamer who is patient with beasts that others fear. | work
+w | Roguery | low | 1 | locksmith @ Shop | A friendly locksmith who is glad to use her skills honestly. | work
+w | Roguery | low | 2 | rat catcher @ Town house | A kind rat catcher who prefers to catch the rats alive. | walk
+w | Roguery | low | 3 | fortune teller @ Market | A kind fortune teller who gives worried people some hope. | talk
+w | Roguery | high | 1 | detective @ Town house | A famous detective who works hardest for people with little money. | work
+w | Roguery | high | 2 | treasure hunter @ Open road | A great treasure hunter who gives most of her finds away. | walk
+w | Roguery | high | 3 | masked avenger @ Town house | A masked helper who is tired but cannot ignore people in need. | rest
+w | Lore | low | 1 | librarian @ Library | A friendly librarian who enjoys her quiet, useful work. | work
+w | Lore | low | 2 | letter writer @ Market | A caring letter writer who helps families stay in touch. | work
+w | Lore | low | 3 | language teacher @ Town house | A patient teacher who helps newcomers feel at home. | talk
+w | Lore | high | 1 | librarian @ Library | A great librarian who is too busy helping others to read herself. | walk
+w | Lore | high | 2 | antique dealer @ Shop | A famous antique dealer who loves repairing old things. | idle
+w | Lore | high | 3 | lawyer @ Town hall | A top lawyer who takes too many cases because people need her. | rest
+w | Doctor | low | 1 | village healer @ Village | A village healer who gladly does chores for her patients too. | walk
+w | Doctor | low | 2 | nurse @ House of healing | A cheerful nurse who hides it when she is tired. | rest
+w | Doctor | low | 3 | animal doctor @ Village | A gentle woman who likes making sick animals well again. | work
+w | Doctor | high | 1 | village healer @ Village | A famous healer who treats everyone and asks for nothing back. | work
+w | Doctor | high | 2 | nurse @ House of healing | One of the best nurses, who stays calm and kind with everybody. | work
+w | Doctor | high | 3 | animal doctor @ Village | A great animal doctor who travels far for any sick animal. | walk
+w | Alchemy | low | 1 | apothecary @ House of healing | A careful apothecary who is glad her medicines help people. | work
+w | Alchemy | low | 2 | candle maker @ Workshop | A warm woman who likes that her candles make homes cosy. | work
+w | Alchemy | low | 3 | herbalist @ Garden cottage | A friendly herbalist who always has visitors at her cottage. | talk
+w | Alchemy | high | 1 | apothecary @ House of healing | A great apothecary who works late because sick people are waiting. | work
+w | Alchemy | high | 2 | herbalist @ Garden cottage | A famous herbalist who enjoys a simple life in her garden. | leisure
+w | Alchemy | high | 3 | brewer @ Tavern | A master brewer who loves bringing people together. | celebrate
+w | Athletics | low | 1 | builder @ Village | A strong, friendly builder who always takes the heavy end. | walk
+w | Athletics | low | 2 | messenger @ Post station | A friendly messenger who loves bringing people good news. | walk
+w | Athletics | low | 3 | miller @ Farm | A hard-working miller who carries the sacks home for her customers. | walk
+w | Athletics | high | 1 | mountain guide @ Mountain hut | A great guide who enjoys showing people the mountains. | celebrate
+w | Athletics | high | 2 | mountain rescuer @ Mountain hut | A brave rescuer who finds it hard to be rescued herself. | rest
+w | Athletics | high | 3 | wrestling coach @ Fighting school | A famous coach who teaches her wrestlers to respect each other. | talk
+w | Survival | low | 1 | beacon keeper @ Harbour | A friendly beacon keeper who misses having people around. | idle
+w | Survival | low | 2 | mountain guide @ Mountain hut | A careful guide who always packs extra for other people. | walk
+w | Survival | low | 3 | fisher @ Fishing village | A kind fisher who shares her catch with the neighbours. | work
+w | Survival | high | 1 | mountain guide @ Mountain hut | A famous guide who never makes slow walkers feel bad. | talk
+w | Survival | high | 2 | dragon keeper @ Beast yard | A gentle keeper who treats dragons as kindly as people. | work
+w | Survival | high | 3 | wanderer @ Open road | A friendly wanderer who helps out wherever she goes. | walk
+w | Nature | low | 1 | fruit grower @ Farm | A cheerful fruit grower who gives a lot of her fruit away. | work
+w | Nature | low | 2 | herbalist @ Garden cottage | A helpful herbalist who looks after the sick people nearby. | walk
+w | Nature | low | 3 | gardener @ Garden cottage | A gardener who spends more time in other people’s gardens than her own. | work
+w | Nature | high | 1 | herbalist @ Garden cottage | A great herbalist who cannot turn away anyone who is ill. | talk
+w | Nature | high | 2 | gardener @ Garden cottage | A famous gardener who likes everyone to enjoy her garden. | idle
+w | Nature | high | 3 | tea master @ Terraced hill | A tea master who serves everyone and rarely sits down herself. | walk
+w | Animal Handling | low | 1 | animal doctor @ Village | A caring animal doctor who is sad when she cannot help. | idle
+w | Animal Handling | low | 2 | riding teacher @ Ranch | A friendly riding teacher who is good with frightened beginners. | talk
+w | Animal Handling | low | 3 | dog trainer @ Village | A warm woman who gives unwanted dogs a second chance. | work
+w | Animal Handling | high | 1 | animal doctor @ Farm | A great animal doctor who enjoys working among farmers. | work
+w | Animal Handling | high | 2 | riding teacher @ Ranch | A famous riding teacher who is equally kind to horses and riders. | work
+w | Animal Handling | high | 3 | stable master @ Post station | A top stable master who finds it hard to give work to others. | rest
+w | Cooking | low | 1 | noodle cook @ Market | A friendly noodle cook who gives hungry people a bit extra. | work
+w | Cooking | low | 2 | housekeeper @ Manor | A helpful housekeeper who keeps the whole household happy. | walk
+w | Cooking | low | 3 | baker @ Bakery | A kind baker who knows all her customers and what they like. | talk
+w | Cooking | high | 1 | baker @ Bakery | A famous baker who makes sure poor people have bread too. | work
+w | Cooking | high | 2 | cake maker @ Bakery | A great cake maker who can never refuse an order. | work
+w | Cooking | high | 3 | innkeeper @ Tavern | A wonderful cook whose inn is full of friends. | celebrate
+w | Mining | low | 1 | builder @ Village | A builder who is happy when a family has a good roof. | celebrate
+w | Mining | low | 2 | quarry worker @ Mining town | A quarry worker who gets on with everyone and works hard. | work
+w | Mining | low | 3 | stonemason @ Workshop | A stonemason who likes repairing old things better than making new ones. | work
+w | Mining | high | 1 | tunnel builder @ Town house | A great tunnel builder who puts the safety of her workers first. | talk
+w | Mining | high | 2 | gem cutter @ Shop | A famous gem cutter who is honest and friendly with every customer. | talk
+w | Mining | high | 3 | stonemason @ Workshop | A master stonemason who has sore arms and tells nobody. | rest
+w | Smithing | low | 1 | tinker @ Market | A friendly tinker who likes chatting while she mends things. | talk
+w | Smithing | low | 2 | nail and horseshoe maker @ Village | A modest woman who likes making simple things that everybody needs. | work
+w | Smithing | low | 3 | locksmith @ Shop | A locksmith who charges too little because she likes to help. | idle
+w | Smithing | high | 1 | blacksmith @ Village | A great blacksmith who enjoys making good tools for farmers. | work
+w | Smithing | high | 2 | enchanter @ Workshop | A famous enchanter who makes armour to keep others from harm. | work
+w | Smithing | high | 3 | inventor @ Laboratory | A great inventor who struggles to ask for help when she is stuck. | idle
+w | Crafting | low | 1 | carpenter @ Village | A friendly carpenter who fixes things before anyone asks her. | walk
+w | Crafting | low | 2 | kettle maker @ Workshop | A content kettle maker who enjoys her calm, simple work. | work
+w | Crafting | low | 3 | shoemaker @ Workshop | A kind shoemaker who takes special care of people with sore feet. | work
+w | Crafting | high | 1 | carpenter @ Village | A master carpenter who is proud to furnish her neighbours’ homes. | work
+w | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who repairs old toys as gladly as making new ones. | work
+w | Crafting | high | 3 | instrument maker @ Workshop | A great instrument maker who also helps musicians who have little money. | talk
+w | Tailoring | low | 1 | clothes mender @ Market | A friendly clothes mender who does small repairs for free. | work
+w | Tailoring | low | 2 | shoemaker @ Village | A village shoemaker who likes her work and her neighbours. | work
+w | Tailoring | low | 3 | maid @ Manor | A willing maid who does too much of the others’ work. | rest
+w | Tailoring | high | 1 | tailor @ Shop | A famous tailor who loves helping shy people feel good. | talk
+w | Tailoring | high | 2 | weaver @ Village | A master weaver who makes warm blankets for the whole village. | work
+w | Tailoring | high | 3 | costume maker @ Theatre | A great costume maker who is happy to stay behind the stage. | work
+w | Artistry | low | 1 | singer @ Tavern | A soft-spoken singer who likes to comfort people with songs. | work
+w | Artistry | low | 2 | puppeteer @ Market | A friendly puppeteer who enjoys making the market a happier place. | talk
+w | Artistry | low | 3 | goldsmith @ Workshop | A kind goldsmith who repairs jewellery that people are fond of. | work
+w | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who never remembers to celebrate her own birthday. | idle
+w | Artistry | high | 2 | painter @ Art studio | A great painter who likes painting ordinary people. | work
+w | Artistry | high | 3 | goldsmith @ Workshop | A famous goldsmith who enjoys making wedding rings for couples. | work

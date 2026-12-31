@@ -289,7 +289,7 @@
   "row": "A retired merc, by home",
   "thing": "Ranch",
   "star": 1,
-  "side": "bad",
+  "side": "good",
   "needs": "{A} is a merc of ours who has retired and lives in this home: Ranch; {B} is one of our mercs",
   "when": [
    {
@@ -303,13 +303,18 @@
     "is": "merc"
    }
   ],
-  "general": "{A} lives on a ranch now, and a visit there leaves {B} with less time or strength for work.",
-  "effect": "{B} works less this week",
+  "general": "{A} lives on a ranch now, and a visit there leaves {B} with less time or strength for work, but it does us good as well.",
+  "effect": "{B}'s Morale up; {B} works less this week",
   "does": [
    {
     "t": "work",
     "who": "B",
     "by": "down"
+   },
+   {
+    "t": "morale",
+    "who": "B",
+    "by": "up"
    }
   ],
   "cards": [
@@ -317,7 +322,7 @@
     "v": 1,
     "who": "{A} a man, {B} a man",
     "title": "Only One More Ride",
-    "text": "{B} visited {A} on the ranch where he lives now, and they rode out together. At every hill {A} said that there was an even better one behind it. {B} can hardly sit down today, and works less this week.",
+    "text": "{B} visited {A} on the ranch where he lives now, and they rode over one hill after the other until dark. {B} can hardly sit down and works less this week, but his Morale is up.",
     "sprites": {
      "A": "walk",
      "B": "rest"
@@ -327,7 +332,7 @@
     "v": 2,
     "who": "{A} a woman, {B} a woman",
     "title": "A Foal in the Night",
-    "text": "{B} visited {A} on the ranch where she lives now, just when a foal was born. The two sat with it in the straw for three nights. {B} came home happy and very tired, and works less this week.",
+    "text": "{B} visited {A} on the ranch where she lives now, just when a foal was born. They sat with it in the straw for three nights. {B} is tired and works less this week, but her Morale is up.",
     "sprites": {
      "A": "rest",
      "B": "rest"
@@ -337,7 +342,7 @@
     "v": 3,
     "who": "{A} a man, {B} a woman",
     "title": "He Counted the Sheep",
-    "text": "{A} asked {B} to help him count the sheep on the ranch where he lives now. She fell asleep every time, and he had to begin again. She came home two days late, and works less this week.",
+    "text": "{A} asked {B} to help him count the sheep on the ranch where he lives now. It took three days, because she always fell asleep and they laughed too much. She works less this week, but her Morale is up.",
     "sprites": {
      "A": "work",
      "B": "rest"
@@ -347,7 +352,7 @@
     "v": 4,
     "who": "{A} a woman, {B} a man",
     "title": "A Horse Who Liked Him",
-    "text": "When {B} visited {A} on the ranch where she lives now, a young horse followed him all the way home. He had to bring it back, and it followed him again. He works less this week.",
+    "text": "{B} visited {A} on the ranch where she lives now, and a young horse followed him home. He brought it back, and it followed him again. He works less this week, but his Morale is up.",
     "sprites": {
      "A": "celebrate",
      "B": "walk"
@@ -907,7 +912,7 @@
   "row": "A retired merc, by home",
   "thing": "Fishing village",
   "star": 1,
-  "side": "bad",
+  "side": "good",
   "needs": "{A} is a merc of ours who has retired and lives in this home: Fishing village; {B} is one of our mercs",
   "when": [
    {
@@ -921,22 +926,27 @@
     "is": "merc"
    }
   ],
-  "general": "{A} lives in a fishing village now, and what comes from there smells strongly of fish.",
-  "effect": "the mercs' soap and towels are used up faster this week",
+  "general": "{A} lives in a fishing village now, and what comes from there smells strongly of fish, but it does us good as well.",
+  "effect": "Morale up for all mercs; the mercs' soap and towels are used up faster this week",
   "does": [
    {
     "t": "need",
     "who": "mercs",
     "need": "hygiene",
     "is": "faster"
+   },
+   {
+    "t": "morale",
+    "who": "mercs",
+    "by": "up"
    }
   ],
   "cards": [
    {
     "v": 1,
     "who": "{A} a man, {B} a man",
-    "title": "Fresh When He Sent It",
-    "text": "{A} lives by the sea now, and sent us a big box of fish. It was fresh when he sent it. Our men buried it, but the smell stayed on them, and our soap is used up faster this week.",
+    "title": "They Ate It All",
+    "text": "{A} lives by the sea now, and sent us a big box of fish. The men ate until they could not move, and now they all smell of it. Our soap is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "talk"
     }
@@ -945,7 +955,7 @@
     "v": 2,
     "who": "{A} a woman, {B} a woman",
     "title": "A Real Fish Soup",
-    "text": "{A} came from the fishing village where she lives now to cook her famous soup for us. It was very good, but now the whole fort smells of it. Our soap is used up faster this week.",
+    "text": "{A} came from the fishing village where she lives now, and cooked a big fish soup for us. Everybody loved it, but now we all smell of fish. Our soap is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "work"
     }
@@ -954,7 +964,7 @@
     "v": 3,
     "who": "{A} a man, {B} a woman",
     "title": "A Hug from the Sea",
-    "text": "{A} came to us straight from the boats of the village where he lives now. He was so happy that he hugged everybody, {B} first. Now we all smell of fish, and our soap is used up faster this week.",
+    "text": "{A} came to us straight from the boats of the village where he lives now, and hugged everybody, {B} first. Now we all smell of fish. Our soap is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "celebrate",
      "B": "surprised"
@@ -963,11 +973,11 @@
    {
     "v": 4,
     "who": "{A} a woman, {B} a man",
-    "title": "She Taught Him to Swim",
-    "text": "{B} visited {A} in her village by the sea, and she taught him to swim. He came home with sand in his clothes, his bag and his bed. Our soap and towels are used up faster this week.",
+    "title": "She Taught Us to Swim",
+    "text": "{A} taught {B} and all our other mercs to swim at the fishing village where she lives now. They came home happy and full of sand. Our soap and towels are used up faster this week, but Morale is up.",
     "sprites": {
      "A": "talk",
-     "B": "surprised"
+     "B": "celebrate"
     }
    }
   ]
@@ -1181,7 +1191,7 @@
   "row": "A retired merc, by home",
   "thing": "Town house",
   "star": 1,
-  "side": "bad",
+  "side": "good",
   "needs": "{A} is a merc of ours who has retired and lives in this home: Town house; {B} is one of our mercs",
   "when": [
    {
@@ -1195,20 +1205,25 @@
     "is": "merc"
    }
   ],
-  "general": "{A} lives in a narrow house in town now, and seeing each other costs us a little gold.",
-  "effect": "- a little gold",
+  "general": "{A} lives in a narrow house in town now, and seeing each other costs us a little gold, but it does us good as well.",
+  "effect": "Morale up for all mercs; - a little gold",
   "does": [
    {
     "t": "gold",
     "by": "down"
+   },
+   {
+    "t": "morale",
+    "who": "mercs",
+    "by": "up"
    }
   ],
   "cards": [
    {
     "v": 1,
     "who": "{A} a man, {B} a man",
-    "title": "Through the Window Then",
-    "text": "Our men brought {A} a big chair for the narrow house in town where he lives now. It did not fit through the door, so they tried the window. We paid for the window, and have a little less gold.",
+    "title": "A Chair for His House",
+    "text": "Our men brought {A} a big chair for his narrow house in town. It got stuck in the door, and everybody laughed. We paid for a new door, so we have a little less gold, but Morale is up.",
     "sprites": {
      "A": "celebrate"
     }
@@ -1217,7 +1232,7 @@
     "v": 2,
     "who": "{A} a woman, {B} a woman",
     "title": "She Knows Every Shop",
-    "text": "{B} visited {A} in the town house where she lives now, and {A} showed her every shop in the street. It was a wonderful day. {B} came back with six parcels, and we have a little less gold.",
+    "text": "{B} visited {A} in the town house where she lives now, and {A} showed her every shop in the street. {B} brought back a present for each of us. We have a little less gold, but Morale is up.",
     "sprites": {
      "A": "walk",
      "B": "celebrate"
@@ -1226,18 +1241,18 @@
    {
     "v": 3,
     "who": "{A} a man, {B} a woman",
-    "title": "His Best Plates",
-    "text": "{A} lives in a town house with steep stairs now. {B} visited him, and fell down the stairs with his best plates. She was not hurt, but we paid for the plates. We have a little less gold.",
+    "title": "Seats for the Whole Company",
+    "text": "There is a small theatre in the street where {A} lives in town now. He took {B} there, and she bought seats for the whole company. We have a little less gold, but Morale is up.",
     "sprites": {
-     "A": "surprised",
-     "B": "surprised"
+     "A": "talk",
+     "B": "celebrate"
     }
    },
    {
     "v": 4,
     "who": "{A} a woman, {B} a man",
     "title": "Twelve for Supper",
-    "text": "{A} wrote from her house in town that {B} could bring a few friends to supper. He brought eleven, and there was nothing left in the house. We paid for the food, and have a little less gold.",
+    "text": "{A} wrote from her house in town that {B} could bring a few friends to supper. He brought eleven, and we paid for the food. We have a little less gold, but they sang all night, and Morale is up.",
     "sprites": {
      "A": "surprised",
      "B": "celebrate"
@@ -1465,49 +1480,59 @@
   "row": "A retired merc, by home",
   "thing": "Tavern",
   "star": 1,
-  "side": "bad",
-  "needs": "{A} is a merc of ours who has retired and lives in this home: Tavern",
+  "side": "good",
+  "needs": "{A} is a merc of ours who has retired and lives in this home: Tavern; {B} is one of our mercs",
   "when": [
    {
     "t": "retired",
     "u": "A",
     "home": "tavern"
+   },
+   {
+    "t": "kind",
+    "u": "B",
+    "is": "merc"
    }
   ],
-  "general": "{A} lives in a tavern now, and brings its habits along.",
-  "effect": "the mercs' drink is used up faster this week",
+  "general": "{A} lives in a tavern now, and brings its habits along, but it does us good as well.",
+  "effect": "Morale up for all mercs; the mercs' drink is used up faster this week",
   "does": [
    {
     "t": "need",
     "who": "mercs",
     "need": "drink",
     "is": "faster"
+   },
+   {
+    "t": "morale",
+    "who": "mercs",
+    "by": "up"
    }
   ],
   "cards": [
    {
     "v": 1,
-    "who": "{A} a man",
+    "who": "{A} a man, {B} a man",
     "title": "A Round after Each Story",
-    "text": "{A} lives in a tavern now, and came to us for the evening. He told his best stories, and after each one he called for another round for everybody. Our drink is used up faster this week.",
+    "text": "{A} lives in a tavern now, and came to us for the evening. He told his best stories, and after each one he called for another round. Our drink is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "talk"
     }
    },
    {
     "v": 2,
-    "who": "{A} a woman",
+    "who": "{A} a woman, {B} a woman",
     "title": "How to Pour Properly",
-    "text": "{A} lives in a tavern now. She watched the women fill their cups in our kitchen, shook her head, and showed them how full a cup should really be. Our drink is used up faster this week.",
+    "text": "{A} lives in a tavern now. She watched the women fill their cups, shook her head, and showed them how full a cup should really be. Our drink is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "talk"
     }
    },
    {
     "v": 3,
-    "who": "{A} a man",
+    "who": "{A} a man, {B} a woman",
     "title": "No Cup Stays Empty",
-    "text": "{A} came from the tavern where he lives now, and he cannot see an empty cup without filling it. {B} emptied hers nine times to be polite, and so did everybody. Our drink is used up faster this week.",
+    "text": "{A} came from the tavern where he lives now, and filled every empty cup he saw. {B} emptied hers nine times to be polite. Our drink is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "work",
      "B": "rest"
@@ -1515,9 +1540,9 @@
    },
    {
     "v": 4,
-    "who": "{A} a woman",
+    "who": "{A} a woman, {B} a man",
     "title": "Our Table Is Still Free",
-    "text": "{A} keeps a table free for us in the tavern where she lives now. So our mercs put up a table for her here too. They drink to her every evening, and our drink is used up faster this week.",
+    "text": "{A} always keeps a table free for us in the tavern where she lives now. Our mercs were so happy about it that they drink to her every evening. Our drink is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "talk"
     }
@@ -1953,7 +1978,7 @@
   "row": "A retired merc, by home",
   "thing": "Laboratory",
   "star": 2,
-  "side": "bad",
+  "side": "good",
   "needs": "{A} is a merc of ours who has retired and lives in this home: Laboratory; {B} is one of our mercs; our {brewhouse} stands",
   "when": [
    {
@@ -1971,13 +1996,16 @@
     "is": "brewhouse"
    }
   ],
-  "general": "{A} lives in a laboratory now, and something from there goes wrong in our {brewhouse}.",
-  "effect": "our {brewhouse} makes less this week",
+  "general": "{A} lives in a laboratory now, and something from there goes wrong in our {brewhouse}, but it does us good as well.",
+  "effect": "a healing potion; our {brewhouse} makes less this week",
   "does": [
    {
     "t": "output",
     "is": "brewhouse",
     "by": "down"
+   },
+   {
+    "t": "potion"
    }
   ],
   "cards": [
@@ -1985,7 +2013,7 @@
     "v": 1,
     "who": "{A} a man, {B} a man",
     "title": "We Did Not Read It",
-    "text": "{A} lives in a laboratory now, and he sent our {brewhouse} a powder to make the beer ready faster. We should have read his letter first. The beer foamed out through the windows, and our {brewhouse} makes less this week.",
+    "text": "{A} sent us a healing potion and a beer powder from the laboratory where he lives now. We did not read his note, and the beer foamed everywhere. Our {brewhouse} makes less this week, but we have the potion.",
     "sprites": {
      "A": "talk"
     }
@@ -1994,7 +2022,7 @@
     "v": 2,
     "who": "{A} a woman, {B} a woman",
     "title": "It Is Quite Safe",
-    "text": "{A} came from the laboratory where she lives now, with a small machine to stir our beer. She said that it was quite safe. It stirred the beer onto the walls, and our {brewhouse} makes less this week.",
+    "text": "{A} came from the laboratory where she lives now, with a machine to stir our beer. It threw the beer at the walls. Our {brewhouse} makes less this week, but she gave us a healing potion to say sorry.",
     "sprites": {
      "A": "surprised"
     }
@@ -2003,7 +2031,7 @@
     "v": 3,
     "who": "{A} a man, {B} a woman",
     "title": "The Beer Is Green",
-    "text": "{A} visited us from the laboratory where he lives now, and washed his bottles in our {brewhouse}. {B} filled the next barrel and called everybody. The beer was bright green, and our {brewhouse} makes less this week.",
+    "text": "{A} visited us from the laboratory where he lives now, and washed his bottles in our {brewhouse}. {B} saw the beer turn green. Our {brewhouse} makes less this week, but he gave us a healing potion to say sorry.",
     "sprites": {
      "A": "work",
      "B": "surprised"
@@ -2012,8 +2040,8 @@
    {
     "v": 4,
     "who": "{A} a woman, {B} a man",
-    "title": "She Made It Better",
-    "text": "{A} lives in a laboratory now, and she gave {B} some drops that taste of strawberries. He put them in all our beer, and nobody wants to drink it. We must start again, and our {brewhouse} makes less this week.",
+    "title": "He Took the Wrong One",
+    "text": "{A} gave {B} a healing potion and a bottle of soap from the laboratory where she lives now. He wanted to improve our beer, and poured in the soap. Our {brewhouse} makes less this week, but we still have the potion.",
     "sprites": {
      "A": "talk",
      "B": "surprised"
@@ -2445,7 +2473,7 @@
   "row": "A retired merc, by home",
   "thing": "Beast yard",
   "star": 2,
-  "side": "bad",
+  "side": "good",
   "needs": "{A} is a merc of ours who has retired and lives in this home: Beast yard; {B} is one of our mercs",
   "when": [
    {
@@ -2459,14 +2487,19 @@
     "is": "merc"
    }
   ],
-  "general": "{A} lives at a yard full of great beasts now, and one of them eats from our stores.",
-  "effect": "the mercs' food is used up faster this week",
+  "general": "{A} lives at a yard full of great beasts now, and one of them eats from our stores, but it does us good as well.",
+  "effect": "Morale up for all mercs; the mercs' food is used up faster this week",
   "does": [
    {
     "t": "need",
     "who": "mercs",
     "need": "food",
     "is": "faster"
+   },
+   {
+    "t": "morale",
+    "who": "mercs",
+    "by": "up"
    }
   ],
   "cards": [
@@ -2474,7 +2507,7 @@
     "v": 1,
     "who": "{A} a man, {B} a man",
     "title": "It Only Eats Hay",
-    "text": "{A} lives at a yard of beasts now, and asked our men to look after a giant boar. He said that it only eats hay. It ate that, then found our kitchen. Our food is used up faster this week.",
+    "text": "{A} lives at a yard of beasts now, and lent our men a giant boar to ride. He said that it only eats hay, but it found our kitchen. Our food is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "talk"
     }
@@ -2483,7 +2516,7 @@
     "v": 2,
     "who": "{A} a woman, {B} a woman",
     "title": "Just a Small Griffin",
-    "text": "{A} visited us from the yard of beasts where she lives now, with a young griffin on a rope. The women fed it, because it looked hungry. It always looks hungry, and our food is used up faster this week.",
+    "text": "{A} visited us from the yard of beasts where she lives now, with a young griffin on a rope. The women fed it all day, because it looked hungry. Our food is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "walk"
     }
@@ -2492,9 +2525,9 @@
     "v": 3,
     "who": "{A} a man, {B} a woman",
     "title": "It Followed Her Home",
-    "text": "{B} gave a sausage to a young griffin at the yard of beasts where {A} lives now. It flew after her to our fort. He needed three days to catch it, and our food is used up faster this week.",
+    "text": "{B} gave a sausage to a young griffin at the yard of beasts where {A} lives now, and it followed her home. He let us keep it for a week. Our food is used up faster, but Morale is up.",
     "sprites": {
-     "A": "work",
+     "A": "talk",
      "B": "surprised"
     }
    },
@@ -2502,7 +2535,7 @@
     "v": 4,
     "who": "{A} a woman, {B} a man",
     "title": "A Birthday for a Boar",
-    "text": "{A} lives at a yard of beasts now, and brought her favourite giant boar to us on its birthday. {B} baked it a cake, and it ate the next five as well. Our food is used up faster this week.",
+    "text": "{A} lives at a yard of beasts now, and brought her giant boar to us on its birthday. {B} baked it a cake, and it ate five more. Our food is used up faster this week, but Morale is up.",
     "sprites": {
      "A": "celebrate",
      "B": "work"
@@ -2586,7 +2619,7 @@
   "row": "A retired merc, by home",
   "thing": "Graveyard",
   "star": 3,
-  "side": "bad",
+  "side": "good",
   "needs": "{A} is a merc of ours who has retired and lives in this home: Graveyard; {B} is one of our mercs",
   "when": [
    {
@@ -2600,12 +2633,16 @@
     "is": "merc"
    }
   ],
-  "general": "{A} lives beside an old graveyard now, is quite well there, and is the first to notice that the dead are getting up.",
-  "effect": "skeletons are stronger for two weeks, and quests against them pay more",
+  "general": "{A} lives beside an old graveyard now, is quite well there, and is the first to notice that the dead are getting up, but it does us good as well.",
+  "effect": "the mercs gain a lot of XP; skeletons are stronger for two weeks, and quests against them pay more",
   "does": [
    {
     "t": "enemy_harder",
     "foe": "skeletons"
+   },
+   {
+    "t": "xp",
+    "who": "mercs"
    }
   ],
   "cards": [
@@ -2613,7 +2650,7 @@
     "v": 1,
     "who": "{A} a man, {B} a man",
     "title": "Not a Quiet Night",
-    "text": "{A} lives beside an old graveyard now. He wrote that he is very well, but that all the graves were empty this morning. For two weeks skeletons are stronger everywhere, and quests against them pay more.",
+    "text": "The dead got up in the graveyard where {A} lives now. He is well, and wrote to us how to fight them, so our mercs learned a lot. For two weeks skeletons are stronger, and quests against them pay more.",
     "sprites": {
      "A": "talk"
     }
@@ -2622,7 +2659,7 @@
     "v": 2,
     "who": "{A} a woman, {B} a woman",
     "title": "They Knocked at Her Door",
-    "text": "Skeletons knocked at the old house by the graves where {A} lives now. She told them to go back to bed, but they walked on. For two weeks skeletons are stronger, and quests against them pay more.",
+    "text": "Skeletons knocked at the house by the graves where {A} lives now. She chased them away, and then showed our mercs how, and they learned a lot. For two weeks skeletons are stronger, and quests against them pay more.",
     "sprites": {
      "A": "angry"
     }
@@ -2631,7 +2668,7 @@
     "v": 3,
     "who": "{A} a man, {B} a woman",
     "title": "Back to Back until Morning",
-    "text": "{B} was visiting {A} in his old house by the graves when skeletons came in. The two fought back to back until morning, and nobody was hurt. For two weeks skeletons are stronger, and quests against them pay more.",
+    "text": "Skeletons came into the house by the graves where {A} lives now. He and {B} beat them all, and then taught our mercs a lot. For two weeks skeletons are stronger, and quests against them pay more.",
     "sprites": {
      "A": "attack",
      "B": "attack"
@@ -2641,7 +2678,7 @@
     "v": 4,
     "who": "{A} a woman, {B} a man",
     "title": "An Army Walked Past",
-    "text": "{A} was having tea with {B} in her old house by the graves, when an army of skeletons walked past. They blew out the candle and kept still. For two weeks skeletons are stronger, and quests against them pay more.",
+    "text": "An army of skeletons walked past the house by the graves where {A} lives now. She and {B} studied it from the window, and taught our mercs a lot. For two weeks skeletons are stronger, and quests against them pay more.",
     "sprites": {
      "A": "surprised",
      "B": "surprised"
@@ -2723,7 +2760,7 @@
   "row": "A retired merc, by home",
   "thing": "Bandit hideout",
   "star": 2,
-  "side": "bad",
+  "side": "good",
   "needs": "{A} is a merc of ours who has retired and lives in this home: Bandit hideout; {B} is one of our mercs",
   "when": [
    {
@@ -2737,21 +2774,25 @@
     "is": "merc"
    }
   ],
-  "general": "{A} lives in a camp behind a waterfall now, among people who steal, and that puts us in a bad light.",
-  "effect": "favour with one faction goes down",
+  "general": "{A} lives in a camp behind a waterfall now, among people who steal, and that puts us in a bad light, but it does us good as well.",
+  "effect": "+ gold; favour with one faction goes down",
   "does": [
    {
     "t": "favour",
     "f": "any",
     "by": "down"
+   },
+   {
+    "t": "gold",
+    "by": "up"
    }
   ],
   "cards": [
    {
     "v": 1,
     "who": "{A} a man, {B} a man",
-    "title": "A Present with a Crest",
-    "text": "{A} lives in a bandit camp behind a waterfall now, and he sent us silver cups for our table. A count came to supper and saw his own crest on them. His faction likes us less now.",
+    "title": "A Cup with a Crest",
+    "text": "{A} lives with bandits behind a waterfall now, and sent us a bag of gold and a silver cup. A count saw his own crest on the cup. His faction likes us less now, but we have more gold.",
     "sprites": {
      "A": "talk"
     }
@@ -2759,29 +2800,29 @@
    {
     "v": 2,
     "who": "{A} a woman, {B} a woman",
-    "title": "She Waved at Us",
-    "text": "Bandits stopped a countess on the road, and {A}, who lives with them now, was there too. She saw our women coming, and waved and called them by name. The countess saw it, and her faction likes us less now.",
+    "title": "She Pays Her Debts",
+    "text": "{A} lives with bandits behind a waterfall now. She came to pay back some gold that we had lent her, just when a countess was visiting us. The countess's faction likes us less now, but we have more gold.",
     "sprites": {
-     "A": "celebrate"
+     "A": "talk"
     }
    },
    {
     "v": 3,
     "who": "{A} a man, {B} a woman",
-    "title": "Only for Tea",
-    "text": "{B} visited {A} in the bandit camp behind a waterfall where he lives now. Soldiers saw her come out, all wet, and did not believe that she was only there for tea. Their faction likes us less now.",
+    "title": "Good at Cards",
+    "text": "{B} visited {A} in the bandit camp behind a waterfall where he lives now, and won a bag of gold at cards. Soldiers saw her come out, all wet. Their faction likes us less now, but we have more gold.",
     "sprites": {
-     "A": "talk",
-     "B": "surprised"
+     "A": "surprised",
+     "B": "celebrate"
     }
    },
    {
     "v": 4,
     "who": "{A} a woman, {B} a man",
     "title": "That Is My Horse",
-    "text": "{A} visited us from the bandit camp where she lives now, on a very fine horse. An envoy at our gate told {B} that the horse was his. She rode away, and the envoy's faction likes us less now.",
+    "text": "{A} came from the bandit camp where she lives now, on a fine horse, and gave {B} a bag of gold for us. It was an envoy's horse. The envoy's faction likes us less now, but we have more gold.",
     "sprites": {
-     "A": "walk",
+     "A": "talk",
      "B": "surprised"
     }
    }

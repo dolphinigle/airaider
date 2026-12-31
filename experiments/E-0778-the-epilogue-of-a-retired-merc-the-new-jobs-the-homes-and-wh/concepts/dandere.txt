@@ -1,0 +1,252 @@
+m | Melee | low | 1 | night watchman @ Town house | A shy man who likes the night watch because the streets are empty. | walk
+m | Melee | low | 2 | weaponsmith @ Workshop | A quiet man who makes good plain swords and lets others do the selling. | idle
+m | Melee | low | 3 | retiree @ Ranch | A gentle man who has put down his sword and lives among animals. | rest
+m | Melee | high | 1 | weaponsmith @ Workshop | A famous swordsmith who is still too shy to talk to his customers. | idle
+m | Melee | high | 2 | masked avenger @ Town house | A shy man who protects the city and is glad nobody knows him. | attack
+m | Melee | high | 3 | retiree @ Ranch | A great swordsman who hides from his fame on a quiet ranch. | leisure
+m | Ranged | low | 1 | falconer @ Beast yard | A quiet man who finds it easier to talk to falcons than to people. | talk
+m | Ranged | low | 2 | bowyer @ Cabin in the woods | A shy man who makes hunting bows and enjoys the quiet of the woods. | idle
+m | Ranged | low | 3 | forest warden @ Sacred grove | A gentle man who guards a forest and knows its animals well. | walk
+m | Ranged | high | 1 | falconer @ Beast yard | A master falconer whose birds trust him because he is so gentle. | idle
+m | Ranged | high | 2 | bowyer @ Cabin in the woods | A famous bow maker who gets shy when great archers come to him. | idle
+m | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A shy man who leads the royal hunt and prefers the days without guests. | walk
+m | Magic | low | 1 | flying carpet weaver @ Shop | A shy man who loves making flying carpets but finds selling them hard. | work
+m | Magic | low | 2 | wizard @ Wizard’s tower | A quiet wizard who likes his tower but sometimes wishes for company. | idle
+m | Magic | low | 3 | enchanter @ Workshop | A gentle man who puts small, useful spells on things for his neighbours. | work
+m | Magic | high | 1 | star watcher @ Wizard’s tower | A great star watcher who is happy to work at night in silence. | idle
+m | Magic | high | 2 | flying carpet weaver @ Shop | A shy man whose flying carpets are so good that they sell themselves. | work
+m | Magic | high | 3 | enchanter @ Wizard’s tower | A famous enchanter who is slowly learning to talk with his one apprentice. | talk
+m | Spirit | low | 1 | druid @ Sacred grove | A quiet druid who feels at home among trees and animals. | work
+m | Spirit | low | 2 | hermit @ Cabin in the woods | A shy man who lives alone and finds that he misses his friends. | idle
+m | Spirit | low | 3 | ghost keeper @ Graveyard | A gentle man who keeps lonely ghosts company and listens to them. | work
+m | Spirit | high | 1 | druid @ Sacred grove | A great druid who speaks little, and wild animals come to him without fear. | idle
+m | Spirit | high | 2 | ghost keeper @ Graveyard | A renowned ghost keeper who talks freely with ghosts and hardly with the living. | talk
+m | Spirit | high | 3 | hermit @ Cabin in the woods | A famous hermit who is kind to visitors but nervous when many come. | idle
+m | Leadership | low | 1 | caravan leader @ Nomad camp | A quiet man who leads a small caravan that has become like family. | walk
+m | Leadership | low | 2 | night watch sergeant @ Town hall | A soft-spoken sergeant who finds it hard to give orders. | work
+m | Leadership | low | 3 | farm overseer @ Farm | A gentle overseer who speaks to his workers one at a time. | talk
+m | Leadership | high | 1 | architect @ Town house | A great architect who loves planning buildings and dreads presenting them. | idle
+m | Leadership | high | 2 | abbot @ Temple | A respected abbot who is at ease in a temple where silence is normal. | idle
+m | Leadership | high | 3 | retiree @ Ranch | A famous commander who is relieved that he need not make speeches anymore. | rest
+m | Negotiation | low | 1 | flower seller @ Garden cottage | A shy man who likes helping other people say things with flowers. | idle
+m | Negotiation | low | 2 | postmaster @ Post station | A quiet postmaster who is slowly getting to know everyone in the village. | talk
+m | Negotiation | low | 3 | shopkeeper @ Shop | A shy shopkeeper who talks happily once a customer becomes a regular. | talk
+m | Negotiation | high | 1 | antique dealer @ Shop | A leading antique dealer whose quiet honesty makes buyers trust him. | work
+m | Negotiation | high | 2 | dressmaker to the rich @ Town house | A gentle dressmaker whom rich ladies love because he listens to them. | idle
+m | Negotiation | high | 3 | caravan trader @ Caravan | A successful trader who does his best business with one person at a time. | work
+m | Intimidation | low | 1 | toll collector @ Post station | A shy man who collects tolls and is glad that few words are needed. | idle
+m | Intimidation | low | 2 | night watch sergeant @ Town hall | A quiet sergeant whom people think stern, though he is only shy. | idle
+m | Intimidation | low | 3 | detective @ Town house | A shy detective who says little, so people keep talking to him. | idle
+m | Intimidation | high | 1 | beast tamer @ Beast yard | A famous beast tamer who calms wild beasts with a very soft voice. | work
+m | Intimidation | high | 2 | detective @ Town house | A famous detective whose long silences make criminals nervous. | work
+m | Intimidation | high | 3 | masked avenger @ Town house | A feared avenger who finds it easier to be bold behind a mask. | attack
+m | Roguery | low | 1 | locksmith @ Workshop | A shy man who enjoys quiet work with locks more than meeting customers. | work
+m | Roguery | low | 2 | gem hunter @ Cave home | A quiet man who looks for gems and gets lonely underground. | rest
+m | Roguery | low | 3 | relic dealer @ Shop | A shy dealer who becomes talkative when somebody truly cares about old things. | talk
+m | Roguery | high | 1 | forger @ Art studio | A master forger who has nobody he can tell about his best work. | idle
+m | Roguery | high | 2 | gem hunter @ Cave home | A famous gem hunter who works best with one partner he trusts. | walk
+m | Roguery | high | 3 | retiree @ Ranch | A master thief who now wants an honest, quiet life with horses. | leisure
+m | Lore | low | 1 | librarian @ Library | A quiet man who is happy to work where everybody whispers. | work
+m | Lore | low | 2 | novelist @ Garden cottage | A shy man who writes down everything he does not dare to say. | work
+m | Lore | low | 3 | letter writer @ Town house | A shy man who writes letters for people who cannot find the words. | work
+m | Lore | high | 1 | novelist @ Garden cottage | A famous novelist who loves writing and is afraid of meeting his readers. | leisure
+m | Lore | high | 2 | monster scholar @ Beast yard | A great scholar who understands monsters better than he understands people. | idle
+m | Lore | high | 3 | star watcher @ Wizard’s tower | A renowned star watcher who would like somebody to watch the stars with him. | idle
+m | Doctor | low | 1 | animal doctor @ Ranch | A gentle animal doctor who is shy only with the owners. | work
+m | Doctor | low | 2 | herbalist @ Garden cottage | A quiet man who grows healing herbs and helps his neighbours. | leisure
+m | Doctor | low | 3 | apothecary @ House of healing | A soft-spoken apothecary who worries about every patient but seldom says so. | idle
+m | Doctor | high | 1 | animal doctor @ Ranch | One of the best animal doctors, because frightened animals feel safe with him. | work
+m | Doctor | high | 2 | herbalist @ Garden cottage | A famous herbalist who prefers his garden to all the invitations he gets. | leisure
+m | Doctor | high | 3 | apothecary @ Shop | A famous apothecary to whom shy people dare to tell their troubles. | talk
+m | Alchemy | low | 1 | herbalist @ Garden cottage | A shy man who makes simple remedies and leads a peaceful life. | work
+m | Alchemy | low | 2 | candle maker @ Workshop | A quiet man who enjoys the slow, calm work of making candles. | work
+m | Alchemy | low | 3 | perfume maker @ Laboratory | A gentle man who makes light perfumes and hopes that people like them. | work
+m | Alchemy | high | 1 | herbalist @ Garden cottage | A master herbalist who finds teaching hard until he knows his students. | talk
+m | Alchemy | high | 2 | perfume maker @ Laboratory | A famous perfume maker who puts into scents what he cannot say aloud. | work
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A great winemaker who loves his quiet hill and avoids the big tastings. | walk
+m | Athletics | low | 1 | miller @ Farm | A quiet, hard-working miller who is glad the mill is too loud for talking. | rest
+m | Athletics | low | 2 | pearl diver @ Fishing village | A shy man who likes diving because it is so quiet under water. | rest
+m | Athletics | low | 3 | woodcutter @ Cabin in the woods | A gentle woodcutter who lives simply and likes having the forest animals near. | idle
+m | Athletics | high | 1 | pearl diver @ Fishing village | A famous diver who gets embarrassed when the whole village cheers for him. | idle
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A top mountain guide who starts out silent and opens up along the way. | talk
+m | Athletics | high | 3 | wanderer @ Open road | A great traveller who is shy with strangers and misses his old friends. | walk
+m | Survival | low | 1 | reindeer herder @ Nomad camp | A quiet man who is happy among reindeer and a few good people. | walk
+m | Survival | low | 2 | lighthouse keeper @ Harbour | A shy man who likes keeping sailors safe without having to meet them. | idle
+m | Survival | low | 3 | truffle hunter @ Cabin in the woods | A quiet man who hunts truffles and tells his pig everything. | talk
+m | Survival | high | 1 | griffin keeper @ Beast yard | A renowned griffin keeper who earns their trust slowly, as people earn his. | idle
+m | Survival | high | 2 | hermit @ Cabin in the woods | A master of the wild who lives alone and is mostly content. | rest
+m | Survival | high | 3 | gem hunter @ Cave home | A famous gem hunter who goes where nobody else goes and enjoys the peace. | walk
+m | Nature | low | 1 | bird keeper @ Sacred grove | A soft-voiced man who loves birds and never frightens them. | idle
+m | Nature | low | 2 | beekeeper @ Garden cottage | A calm, shy man who is good with bees and likes his garden. | leisure
+m | Nature | low | 3 | truffle hunter @ Cabin in the woods | A shy man who loves searching the woods but dreads market day. | walk
+m | Nature | high | 1 | falconer @ Beast yard | A great falconer who will talk about his birds for hours if you ask. | talk
+m | Nature | high | 2 | herbalist @ Swamp hut | A famous herbalist who lives far away and still helps all who find him. | work
+m | Nature | high | 3 | rare flower breeder @ Garden cottage | A famous flower breeder who names his flowers after people he cares for. | work
+m | Animal Handling | low | 1 | horse breeder @ Ranch | A gentle man who breeds horses and trusts their opinion of people. | work
+m | Animal Handling | low | 2 | beekeeper @ Garden cottage | A quiet man who likes bees because they never expect him to talk. | leisure
+m | Animal Handling | low | 3 | pigeon keeper @ Town house | A shy man who keeps pigeons and is getting to know other pigeon keepers. | talk
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who sells his horses only to kind people. | idle
+m | Animal Handling | high | 2 | falconer @ Beast yard | A master falconer who is brave with fierce birds and timid with noblemen. | work
+m | Animal Handling | high | 3 | animal doctor @ Farm | A renowned animal doctor who understands hurt animals that hide their pain. | work
+m | Cooking | low | 1 | cheese maker @ Ranch | A quiet man who makes good cheese and is fond of his goats. | work
+m | Cooking | low | 2 | baker @ Bakery | A shy baker who likes working before anybody else is awake. | work
+m | Cooking | low | 3 | frog catcher @ Swamp hut | A quiet frog catcher who feels sorry for the frogs. | idle
+m | Cooking | high | 1 | cheese maker @ Ranch | A famous cheese maker who credits his cows and blushes at praise. | idle
+m | Cooking | high | 2 | baker @ Bakery | A great baker who shows people he likes them by baking for them. | work
+m | Cooking | high | 3 | tea master @ Terraced hill | A renowned tea master who likes sitting quietly with one guest at a time. | rest
+m | Mining | low | 1 | gem hunter @ Cave home | A shy man who digs for gems and does not like working alone. | work
+m | Mining | low | 2 | stonemason @ Workshop | A quiet stonemason who takes his time and does careful work. | work
+m | Mining | low | 3 | archaeologist @ Library | A shy man who digs up old things and dreads talking about them in public. | idle
+m | Mining | high | 1 | gem cutter @ Workshop | A master gem cutter who enjoys work that needs silence and a steady hand. | idle
+m | Mining | high | 2 | gem hunter @ Cave home | A famous gem hunter who is always glad to come home to his dog. | rest
+m | Mining | high | 3 | archaeologist @ Library | A famous archaeologist who lets his books speak for him. | leisure
+m | Smithing | low | 1 | farrier @ Ranch | A gentle farrier who talks softly to every horse he shoes. | talk
+m | Smithing | low | 2 | goldsmith @ Workshop | A shy goldsmith who likes making wedding rings and dreams of love himself. | work
+m | Smithing | low | 3 | locksmith @ Workshop | A quiet locksmith who likes helping people feel safe at home. | work
+m | Smithing | high | 1 | gem cutter @ Workshop | A famous gem cutter who lets his partner speak to the noble customers. | idle
+m | Smithing | high | 2 | enchanter @ Wizard’s tower | A great enchanter who makes armour to keep the people he loves safe. | work
+m | Smithing | high | 3 | blacksmith @ Village | A master smith who stays in a small village because he knows everyone there. | work
+m | Crafting | low | 1 | bowyer @ Cabin in the woods | A quiet man who makes simple bows and is content with his own company. | work
+m | Crafting | low | 2 | potter @ Workshop | A shy potter who loves his craft and is slow to show his pots. | work
+m | Crafting | low | 3 | puppeteer @ Theatre | A shy man who can speak to a crowd as long as he is hidden. | talk
+m | Crafting | high | 1 | instrument maker @ Workshop | A master instrument maker who loves hearing others play what he made. | work
+m | Crafting | high | 2 | bowyer @ Cabin in the woods | A famous bowyer who gets to know each archer well before he begins. | talk
+m | Crafting | high | 3 | toymaker @ Workshop | A great toymaker who is best loved for his wooden animals. | work
+m | Tailoring | low | 1 | weaver @ Village | A quiet weaver who likes the steady work and his friendly neighbours. | work
+m | Tailoring | low | 2 | net mender @ Fishing village | A shy man who mends nets and likes listening to the fishermen talk. | idle
+m | Tailoring | low | 3 | shoemaker @ Workshop | A gentle shoemaker who notices sore feet and quietly makes better shoes. | work
+m | Tailoring | high | 1 | weaver @ Village | A famous weaver who turned down the big city for a quiet village. | rest
+m | Tailoring | high | 2 | tapestry weaver @ Workshop | A great tapestry weaver who tells long stories without speaking. | work
+m | Tailoring | high | 3 | flag and sail maker @ Fishing village | A famous sail maker who is proud of his ships but never says so. | idle
+m | Artistry | low | 1 | poet @ Garden cottage | A shy poet who writes about love and shows the poems to nobody. | leisure
+m | Artistry | low | 2 | musician @ Nomad camp | A quiet musician who feels closer to people when he plays for them. | leisure
+m | Artistry | low | 3 | painter @ Art studio | A gentle painter who prefers animals to portraits because they do not chat. | work
+m | Artistry | high | 1 | instrument maker @ Workshop | A renowned instrument maker who plays beautifully, but only when he is alone. | leisure
+m | Artistry | high | 2 | poet @ Garden cottage | A famous poet who is too shy to read his poems aloud. | idle
+m | Artistry | high | 3 | painter @ Art studio | A great painter who puts his sitters at ease by being shy himself. | work
+w | Melee | low | 1 | night watchman @ Town house | A shy woman who guards the street at night and is braver with a partner. | walk
+w | Melee | low | 2 | weaponsmith @ Workshop | A quiet woman who makes weapons and worries about those who carry them. | idle
+w | Melee | low | 3 | caravan guard @ Caravan | A shy guard who feels safe travelling with people she knows. | walk
+w | Melee | high | 1 | masked avenger @ Town house | A timid woman who becomes brave when somebody needs help. | attack
+w | Melee | high | 2 | weaponsmith @ Workshop | A famous weaponsmith who is gentle and quiet, which surprises her customers. | idle
+w | Melee | high | 3 | monster hunter @ Open road | A great monster hunter who feels sorry for the monsters. | attack
+w | Ranged | low | 1 | falconer @ Beast yard | A shy woman who loves her falcon and is never lonely with it. | idle
+w | Ranged | low | 2 | forest warden @ Cabin in the woods | A quiet warden who protects the animals but hates having to scold poachers. | walk
+w | Ranged | low | 3 | beacon keeper @ Mountain hut | A shy woman who keeps the beacon and looks forward to every visitor. | idle
+w | Ranged | high | 1 | falconer @ Beast yard | A famous falconer who forgets her shyness when her birds are flying. | celebrate
+w | Ranged | high | 2 | bowyer @ Cabin in the woods | A master bowyer who lives deep in the woods, away from her fame. | leisure
+w | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A shy woman who runs the royal hunt and secretly prefers watching the animals. | idle
+w | Magic | low | 1 | flying carpet weaver @ Shop | A quiet weaver who loves flying her carpets when nobody is watching. | leisure
+w | Magic | low | 2 | witch @ Swamp hut | A gentle witch whom people fear until they get to know her. | idle
+w | Magic | low | 3 | enchanter @ Wizard’s tower | A shy woman who is happy to do her magic alone and in peace. | work
+w | Magic | high | 1 | star watcher @ Wizard’s tower | A great star watcher who has found one good friend to share it with. | talk
+w | Magic | high | 2 | witch @ Swamp hut | A powerful witch who is kind, soft-spoken and very fond of her toads. | work
+w | Magic | high | 3 | flying carpet weaver @ Shop | A famous carpet weaver who trembles each time a king places an order. | work
+w | Spirit | low | 1 | shrine keeper @ Sacred grove | A quiet woman who looks after a small shrine and likes the calm. | work
+w | Spirit | low | 2 | ghost keeper @ Graveyard | A shy woman who was afraid of ghosts and now has friends among them. | talk
+w | Spirit | low | 3 | monk @ Temple | A quiet nun who likes that nobody minds her silence. | work
+w | Spirit | high | 1 | tea master @ Terraced hill | A famous tea master who makes shy guests feel welcome. | idle
+w | Spirit | high | 2 | druid @ Sacred grove | A great druid who speaks for the animals, even when speaking scares her. | work
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A renowned ghost keeper who gives the dead time to say everything. | idle
+w | Leadership | low | 1 | farm overseer @ Farm | A shy overseer who is good at the work and slowly gaining confidence. | work
+w | Leadership | low | 2 | caravan leader @ Nomad camp | A quiet woman whose caravan follows her because she cares about everyone. | walk
+w | Leadership | low | 3 | night watch sergeant @ Town hall | A soft-spoken sergeant who likes leading a small group that she trusts. | talk
+w | Leadership | high | 1 | abbot @ Temple | A beloved abbess who is wise in private and terrified of sermons. | idle
+w | Leadership | high | 2 | architect @ Town house | A famous architect who designs peaceful homes with room to be alone. | leisure
+w | Leadership | high | 3 | royal adviser @ Castle | A shy adviser who is silent in council and honest with the queen afterwards. | talk
+w | Negotiation | low | 1 | flower seller @ Garden cottage | A gentle flower seller who blushes easily and is loved by her customers. | idle
+w | Negotiation | low | 2 | shopkeeper @ Shop | A shy woman who runs a small shop and finds it easier every day. | work
+w | Negotiation | low | 3 | postmaster @ Post station | A quiet postmistress who loves letters because they give people time to think. | idle
+w | Negotiation | high | 1 | dressmaker to the rich @ Town house | A sought-after dressmaker who chats sweetly once she is alone with a client. | talk
+w | Negotiation | high | 2 | antique dealer @ Shop | A famous antique dealer who loves old things and hates to part with them. | leisure
+w | Negotiation | high | 3 | royal adviser @ Castle | A quiet adviser who settles quarrels by hearing each side alone. | work
+w | Intimidation | low | 1 | gatekeeper @ Castle | A shy gatekeeper who finds it very hard to send people away. | idle
+w | Intimidation | low | 2 | masked avenger @ Town house | A shy woman who scares off bullies and then runs home nervous. | walk
+w | Intimidation | low | 3 | toll collector @ Post station | A quiet toll collector who likes the horses more than the travellers. | idle
+w | Intimidation | high | 1 | beast tamer @ Beast yard | A great beast tamer who trusts her beasts but is afraid of audiences. | work
+w | Intimidation | high | 2 | masked avenger @ Town house | A feared avenger whom nobody suspects, because she is so shy by day. | idle
+w | Intimidation | high | 3 | retiree @ Garden cottage | A once feared fighter who is glad to be gentle all day. | leisure
+w | Roguery | low | 1 | gem hunter @ Cave home | A quiet woman who earns enough from gems and likes living simply. | walk
+w | Roguery | low | 2 | fortune teller @ Cave home | A shy fortune teller who likes telling people hopeful things in private. | talk
+w | Roguery | low | 3 | locksmith @ Workshop | A shy locksmith who is good with locks and nervous in strangers’ houses. | work
+w | Roguery | high | 1 | forger @ Art studio | A brilliant forger who is too shy to show paintings of her own. | idle
+w | Roguery | high | 2 | masked avenger @ Town house | A quiet woman who robs the cruel, helps the poor and wants no thanks. | walk
+w | Roguery | high | 3 | gem hunter @ Cave home | A famous gem hunter who shares her cave with bats and likes them. | rest
+w | Lore | low | 1 | novelist @ Garden cottage | A shy novelist whose characters say everything she would like to say. | work
+w | Lore | low | 2 | librarian @ Library | A gentle librarian who makes friends by finding people the right book. | talk
+w | Lore | low | 3 | map maker @ Library | A quiet map maker who enjoys careful work and dreams of travelling with someone. | work
+w | Lore | high | 1 | novelist @ Garden cottage | A famous novelist who is surprised that so many people want to hear her. | idle
+w | Lore | high | 2 | monster scholar @ Beast yard | A leading scholar who wants people to see that monsters are often just scared. | leisure
+w | Lore | high | 3 | librarian @ Library | The head of a great library, who knows everything and speaks only when asked. | work
+w | Doctor | low | 1 | animal doctor @ Ranch | A shy animal doctor who comforts sick animals with her soft voice. | talk
+w | Doctor | low | 2 | herbalist @ Garden cottage | A quiet herbalist who likes her plants and her few regular visitors. | idle
+w | Doctor | low | 3 | nurse @ House of healing | A gentle nurse who finds it easy to talk to one patient at a time. | work
+w | Doctor | high | 1 | animal doctor @ Farm | A famous animal doctor who prefers farm animals to the pets of the rich. | work
+w | Doctor | high | 2 | herbalist @ Garden cottage | A renowned herbalist who answers questions by letter because that is easier. | leisure
+w | Doctor | high | 3 | nurse @ House of healing | A highly respected nurse who notices when patients hide their pain. | work
+w | Alchemy | low | 1 | herbalist @ Garden cottage | A shy woman who makes herbal teas and is happy at home. | rest
+w | Alchemy | low | 2 | candle maker @ Temple | A quiet woman who makes candles for a temple and loves its stillness. | work
+w | Alchemy | low | 3 | perfume maker @ Laboratory | A shy perfume maker who enjoys mixing scents but not selling them. | work
+w | Alchemy | high | 1 | herbalist @ Garden cottage | A great herbalist who makes gentle medicines for both animals and people. | work
+w | Alchemy | high | 2 | perfume maker @ Laboratory | A famous perfume maker whose soft, quiet scents are just like her. | idle
+w | Alchemy | high | 3 | witch @ Swamp hut | A master of potions who still has not brewed one against shyness. | work
+w | Athletics | low | 1 | pearl diver @ Fishing village | A shy diver who has found good friends among the other divers. | talk
+w | Athletics | low | 2 | bell ringer @ Temple | A very quiet woman who enjoys making a very loud sound. | celebrate
+w | Athletics | low | 3 | retiree @ Garden cottage | A quiet woman who enjoys slow days in the garden with her cat. | rest
+w | Athletics | high | 1 | pearl diver @ Fishing village | One of the best divers alive, who feels most at ease among fish. | idle
+w | Athletics | high | 2 | mountain guide @ Mountain hut | A famous mountain guide who takes only small groups because crowds scare her. | walk
+w | Athletics | high | 3 | masseur @ Hot spring | A renowned masseuse whose guests like her gentle hands and her silence. | idle
+w | Survival | low | 1 | reindeer herder @ Nomad camp | A shy herder who talks to her reindeer all day long. | talk
+w | Survival | low | 2 | hermit @ Cabin in the woods | A shy woman who wanted to be alone and now looks forward to visits. | idle
+w | Survival | low | 3 | fisher @ Farm | A quiet woman who likes fishing because nobody talks while doing it. | rest
+w | Survival | high | 1 | dragon keeper @ Cave home | A famous dragon keeper who is not afraid of dragons, only of visitors. | idle
+w | Survival | high | 2 | griffin keeper @ Beast yard | A gentle woman who looks after proud griffins and admires them. | walk
+w | Survival | high | 3 | royal huntsman @ Cabin in the woods | A master tracker who serves the king and is glad to live far from court. | walk
+w | Nature | low | 1 | bird keeper @ Sacred grove | A gentle bird keeper who sings when she thinks only birds can hear. | leisure
+w | Nature | low | 2 | gardener @ Garden cottage | A quiet gardener who gives flowers to people instead of telling them things. | work
+w | Nature | low | 3 | falconer @ Beast yard | A shy falconer who needs much patience with her birds, and has it. | idle
+w | Nature | high | 1 | falconer @ Beast yard | A great falconer who teaches one student at a time, softly and well. | talk
+w | Nature | high | 2 | druid @ Sacred grove | A revered druid who still feels shy when people bow to her. | idle
+w | Nature | high | 3 | rare flower breeder @ Garden cottage | A famous flower breeder who loves shy little flowers more than showy ones. | work
+w | Animal Handling | low | 1 | horse breeder @ Ranch | A shy woman who loves her horses and can tell whom they like. | talk
+w | Animal Handling | low | 2 | bird keeper @ Sacred grove | A quiet woman who cares for injured birds and is sad when they leave. | work
+w | Animal Handling | low | 3 | shepherd @ Ranch | A gentle shepherdess who enjoys long, quiet days with her sheep and dog. | walk
+w | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who is good with nervous horses because she understands them. | work
+w | Animal Handling | high | 2 | animal doctor @ Ranch | A renowned animal doctor who speaks up firmly when an animal is treated badly. | angry
+w | Animal Handling | high | 3 | griffin keeper @ Beast yard | A shy woman whose griffins are gentle with her and with nobody else. | work
+w | Cooking | low | 1 | cheese maker @ Ranch | A shy cheese maker who knows each of her cows by name. | idle
+w | Cooking | low | 2 | sweet maker @ Bakery | A shy woman who loves seeing people smile at her sweets. | work
+w | Cooking | low | 3 | housekeeper @ Manor | A quiet housekeeper who cares for a small household and has grown close to it. | work
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who enjoys weddings most from the kitchen. | work
+w | Cooking | high | 2 | cheese maker @ Ranch | A master cheese maker who wins prizes and is too shy to collect them. | work
+w | Cooking | high | 3 | tea master @ Terraced hill | A great tea master who finds that tea helps her start to talk. | talk
+w | Mining | low | 1 | sculptor @ Art studio | A quiet sculptor who likes carving animals out of stone. | work
+w | Mining | low | 2 | archaeologist @ Library | A shy woman who feels close to people who lived long ago. | leisure
+w | Mining | low | 3 | gem hunter @ Cave home | A timid gem hunter who has learned to go into the dark alone. | walk
+w | Mining | high | 1 | sculptor @ Art studio | A famous sculptor who hides at the back when her statues are shown. | idle
+w | Mining | high | 2 | gem hunter @ Cave home | A great gem hunter who gives her prettiest finds to her friends. | work
+w | Mining | high | 3 | archaeologist @ Library | A leading archaeologist who whispers in lectures, and the whole hall listens. | talk
+w | Smithing | low | 1 | farrier @ Ranch | A shy farrier who calms the horses and lets them take their time. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | A quiet goldsmith who likes making small gifts for other people’s loved ones. | work
+w | Smithing | low | 3 | enchanter @ Wizard’s tower | A shy enchanter who makes lucky charms for travellers she worries about. | work
+w | Smithing | high | 1 | gem cutter @ Workshop | A master gem cutter who is timid with people and sure of her hands. | idle
+w | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith who never wears her own jewels because people would look. | work
+w | Smithing | high | 3 | enchanter @ Workshop | A great enchanter who works best with a trusted friend beside her. | talk
+w | Crafting | low | 1 | toymaker @ Workshop | A gentle toymaker who makes stuffed animals and talks to them while she works. | talk
+w | Crafting | low | 2 | potter @ Village | A quiet potter whose bowls are used in every house in the village. | work
+w | Crafting | low | 3 | lighthouse keeper @ Harbour | A shy woman who likes the lighthouse but finds the evenings long. | rest
+w | Crafting | high | 1 | instrument maker @ Workshop | A renowned instrument maker who has a fine ear for soft sounds. | work
+w | Crafting | high | 2 | clockmaker @ Workshop | A great clockmaker who is patient, careful and happy among ticking clocks. | work
+w | Crafting | high | 3 | toymaker @ Workshop | A famous toymaker who is delighted when grown-ups love her toys too. | celebrate
+w | Tailoring | low | 1 | weaver @ Village | A shy weaver who now joins the other women and even chats a little. | talk
+w | Tailoring | low | 2 | maid @ Manor | A quiet maid who works hard and adores the lady of the house. | idle
+w | Tailoring | low | 3 | clothes mender @ Village | A gentle woman who mends clothes and likes being useful without any fuss. | work
+w | Tailoring | high | 1 | weaver @ Village | A famous weaver who makes the softest cloth and wants no attention. | work
+w | Tailoring | high | 2 | tapestry weaver @ Workshop | A great tapestry weaver who spends years on one piece and enjoys the quiet. | work
+w | Tailoring | high | 3 | flying carpet weaver @ Caravan | A famous carpet weaver who travels with a caravan of people she trusts. | rest
+w | Artistry | low | 1 | novelist @ Garden cottage | A shy woman who writes love stories and hides them from her neighbours. | leisure
+w | Artistry | low | 2 | painter @ Art studio | A quiet painter who gives people a picture when she cannot find the words. | work
+w | Artistry | low | 3 | puppeteer @ Theatre | A shy puppeteer who is bold and funny when her puppets do the talking. | talk
+w | Artistry | high | 1 | novelist @ Garden cottage | A famous novelist who writes about her old friends because she misses them. | rest
+w | Artistry | high | 2 | tapestry weaver @ Workshop | A renowned weaver who fills her tapestries with all the animals she loves. | leisure
+w | Artistry | high | 3 | goldsmith @ Workshop | A great goldsmith who is slowly learning to believe the praise she gets. | idle

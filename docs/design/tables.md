@@ -22,7 +22,7 @@ Read this before designing or filling ANY content table (places, curios, units, 
 ## The nine rules
 
 1. **Start with the concept.** One plain sentence that says what the thing is. Everything else in the row comes from it.
-2. **A concept is ALWAYS plain, NEVER clever** (pt 4207, the designer: "NEVER clever things on the concept. concept ALWAYS plain"; "opus ability to write clever detial is terrible"). It says the one simple idea in general words: "a haughty lady who learns that cooking is rewarding". No witty turn, no surprising detail, no little story. Whoever writes or paints from it puts in the proper things. **Every prompt that asks an AI for concepts says this.**
+2. **A concept is ALWAYS plain, NEVER clever** (pt 4207, the designer: "NEVER clever things on the concept. concept ALWAYS plain"; "opus ability to write clever detial is terrible"). It says the one simple idea in general words: "a haughty lady who learns that cooking is rewarding". No witty turn, no surprising detail, no little story. **It does not need a twist: purely ordinary is fine** ("a cheerful woman who runs a busy inn"; pt 4211). Whoever writes or paints from it puts in the proper things. **Every prompt that asks an AI for concepts says this.**
 3. **Agree on the concepts alone** (pt 1750). No details, numbers or picture words until the concept table is accepted.
 4. **One table answers one question.** What is it? Then: what is in it? Then: how is it painted? Never all in one pass.
 5. **No column that forces an answer.** If some rows have no natural answer, the column is optional or gone.

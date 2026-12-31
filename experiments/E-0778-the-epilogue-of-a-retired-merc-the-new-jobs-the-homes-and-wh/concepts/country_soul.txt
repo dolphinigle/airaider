@@ -1,0 +1,252 @@
+m | Melee | low | 1 | retiree @ Ranch | A country man who is home at last and glad the fighting is over. | rest
+m | Melee | low | 2 | monster hunter @ Village | A sensible man who keeps monsters away from the farms around his village. | attack
+m | Melee | low | 3 | weaponsmith @ Workshop | A plain man who makes simple, solid weapons for ordinary folks. | talk
+m | Melee | high | 1 | monster hunter @ Village | A famous monster hunter who still lives simply among farmers. | walk
+m | Melee | high | 2 | retiree @ Ranch | A great fighter who is happier with his cows than with his fame. | idle
+m | Melee | high | 3 | wrestling coach @ Fighting school | A famous wrestling coach who is patient and kind with his students. | talk
+m | Ranged | low | 1 | hunter @ Cabin in the woods | A country man who hunts for his food and enjoys the quiet woods. | walk
+m | Ranged | low | 2 | retiree @ Ranch | A man who takes life slowly on a small ranch near his family. | rest
+m | Ranged | low | 3 | bowyer @ Cabin in the woods | A practical man who makes good, simple bows for the local hunters. | idle
+m | Ranged | high | 1 | retiree @ Ranch | A famous archer who now only shoots for fun on his ranch. | leisure
+m | Ranged | high | 2 | royal huntsman @ Cabin in the woods | A country man who hunts for the king and stays away from court. | work
+m | Ranged | high | 3 | bowyer @ Workshop | A famous bow maker who misses the farm while he works in town. | idle
+m | Magic | low | 1 | village wizard @ Village | A friendly wizard who helps his neighbours with small everyday troubles. | work
+m | Magic | low | 2 | retiree @ Ranch | A man who has put magic aside and enjoys plain farm life. | walk
+m | Magic | low | 3 | furnace mage @ Workshop | A steady man who keeps the furnace hot and likes honest work. | work
+m | Magic | high | 1 | retiree @ Ranch | A great wizard who prefers looking after animals to doing magic. | idle
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A famous star watcher who is most interested in what the weather will do. | talk
+m | Magic | high | 3 | furnace mage @ Workshop | A master of fire magic who stays modest and easy to talk to. | work
+m | Spirit | low | 1 | druid @ Sacred grove | A country man who looks after an old grove and feels at peace there. | idle
+m | Spirit | low | 2 | shaman @ Nomad camp | A warm man who cares for the herders and feels at home with them. | talk
+m | Spirit | low | 3 | retiree @ Ranch | A calm man who is thankful for his simple life on the ranch. | rest
+m | Spirit | high | 1 | tea master @ Terraced hill | A famous tea master who keeps everything simple and makes every guest welcome. | work
+m | Spirit | high | 2 | druid @ Sacred grove | A great druid whom farmers trust to care for the land. | work
+m | Spirit | high | 3 | retiree @ Ranch | A wise man who is visited for advice and gives it plainly. | talk
+m | Leadership | low | 1 | farm overseer @ Farm | A sensible man who runs a farm well and works alongside his people. | work
+m | Leadership | low | 2 | village elder @ Village | A village elder who settles small quarrels with common sense. | talk
+m | Leadership | low | 3 | retiree @ Ranch | A man who is glad he only has animals to look after now. | walk
+m | Leadership | high | 1 | village elder @ Village | A respected leader who chose to serve his own home village. | work
+m | Leadership | high | 2 | retiree @ Ranch | A famous leader who gave up command because he wanted to go home. | rest
+m | Leadership | high | 3 | lord @ Manor | A country man who became a lord and never got used to fancy living. | walk
+m | Negotiation | low | 1 | market trader @ Market | An honest man who sells farm goods at a fair price. | work
+m | Negotiation | low | 2 | innkeeper @ Tavern | A friendly innkeeper who makes sure everybody gets a proper breakfast. | talk
+m | Negotiation | low | 3 | retiree @ Ranch | A sociable man who spends his days chatting with the neighbours. | talk
+m | Negotiation | high | 1 | innkeeper @ Tavern | A country man whose homely inn is known all over the land. | celebrate
+m | Negotiation | high | 2 | caravan trader @ Caravan | A very successful trader who is homesick on his long journeys. | walk
+m | Negotiation | high | 3 | retiree @ Ranch | A great dealmaker who made enough money to buy the ranch he wanted. | idle
+m | Intimidation | low | 1 | retiree @ Ranch | A man who is happy that he no longer has to scare anybody. | rest
+m | Intimidation | low | 2 | sheriff @ Town hall | An easygoing sheriff who gets firm when somebody treats folks badly. | angry
+m | Intimidation | low | 3 | toll collector @ Post station | A friendly toll collector who does not let anybody cheat him. | idle
+m | Intimidation | high | 1 | beast tamer @ Beast yard | A famous beast tamer who treats dangerous beasts like stubborn farm animals. | work
+m | Intimidation | high | 2 | retiree @ Ranch | A man once feared everywhere who is now just a good neighbour. | talk
+m | Intimidation | high | 3 | auctioneer @ Market | A famous cattle auctioneer with a loud voice and an honest name. | work
+m | Roguery | low | 1 | retiree @ Village | A man who has left the tricks behind and lives an honest life. | walk
+m | Roguery | low | 2 | gem hunter @ Mining town | A man who looks for gems to save up for his own farm. | walk
+m | Roguery | low | 3 | rat catcher @ Town house | A country man who catches rats in town and does not mind the dirt. | work
+m | Roguery | high | 1 | gem hunter @ Mining town | A famous gem hunter who sends most of his money home. | celebrate
+m | Roguery | high | 2 | retiree @ Ranch | A clever man who enjoys having nothing to hide on his ranch. | leisure
+m | Roguery | high | 3 | detective @ Town house | A great detective whom people often take for a simple farmer. | idle
+m | Lore | low | 1 | postmaster @ Post station | A postmaster who knows how much a letter from home means. | talk
+m | Lore | low | 2 | storyteller @ Tavern | A warm storyteller who tells the old tales of his home. | talk
+m | Lore | low | 3 | retiree @ Ranch | A man who reads in the evening after a day with the animals. | leisure
+m | Lore | high | 1 | retiree @ Ranch | A great scholar who found he likes farm life better than books. | walk
+m | Lore | high | 2 | monster scholar @ Beast yard | A famous scholar who understands monsters because he grew up with animals. | work
+m | Lore | high | 3 | judge @ Town hall | A respected judge who uses plain words and good sense. | talk
+m | Doctor | low | 1 | animal doctor @ Farm | A farm boy at heart who likes making sick animals well again. | work
+m | Doctor | low | 2 | village healer @ Village | A calm village healer who tells people to eat well and rest. | talk
+m | Doctor | low | 3 | herbalist @ Garden cottage | A man who grows healing herbs and trusts the old home remedies. | idle
+m | Doctor | high | 1 | animal doctor @ Farm | The best animal doctor in the land, who still works for small farmers. | work
+m | Doctor | high | 2 | village healer @ Village | A famous healer who turned down the city to look after country folks. | work
+m | Doctor | high | 3 | retiree @ Ranch | A great doctor who is tired and finally has time for himself. | rest
+m | Alchemy | low | 1 | moonshiner @ Cabin in the woods | A cheerful man who makes strong drink the way his family always did. | work
+m | Alchemy | low | 2 | herbalist @ Garden cottage | A sensible man who sells simple herbal medicines that really work. | work
+m | Alchemy | low | 3 | retiree @ Ranch | A man who prefers fresh air and cows to bottles and smoke. | idle
+m | Alchemy | high | 1 | brewer @ Tavern | A master brewer who grew up with barley and knows it best. | work
+m | Alchemy | high | 2 | winemaker @ Terraced hill | A famous winemaker who does not care for fancy talk about wine. | talk
+m | Alchemy | high | 3 | retiree @ Ranch | A great alchemist who now uses his knowledge to help the farm. | walk
+m | Athletics | low | 1 | miller @ Farm | A strong man who carries sacks at the mill and sleeps well. | work
+m | Athletics | low | 2 | woodcutter @ Cabin in the woods | A woodcutter who likes hard work outdoors and a good meal after it. | rest
+m | Athletics | low | 3 | retiree @ Ranch | An active man who helps all his neighbours with the heavy work. | walk
+m | Athletics | high | 1 | retiree @ Ranch | A famous athlete who would rather be out in the fields. | leisure
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A top mountain guide who can read the weather and takes no risks. | walk
+m | Athletics | high | 3 | wrestling coach @ Fighting school | A great wrestling coach who got his strength from farm work. | work
+m | Survival | low | 1 | fisher @ Farm | A patient man who likes sitting by the farm pond and fishing. | rest
+m | Survival | low | 2 | truffle hunter @ Village | A country man who finds truffles with the help of his pig. | walk
+m | Survival | low | 3 | retiree @ Ranch | A man who has slept outdoors enough and loves having a home. | rest
+m | Survival | high | 1 | griffin keeper @ Beast yard | A famous griffin keeper who cares for his griffins like farm animals. | idle
+m | Survival | high | 2 | retiree @ Ranch | A man who has seen the whole world and likes home best. | idle
+m | Survival | high | 3 | mountain guide @ Mountain hut | A famous mountain guide who loves the mountains but misses flat green fields. | talk
+m | Nature | low | 1 | farmer @ Farm | A man who is a farmer again, just as he always planned. | work
+m | Nature | low | 2 | miller @ Farm | A miller who is proud to grind the grain of his neighbours. | talk
+m | Nature | low | 3 | fruit grower @ Farm | A fruit grower who worries about frost every spring. | idle
+m | Nature | high | 1 | winemaker @ Terraced hill | A great winemaker who is out among his vines in all weather. | work
+m | Nature | high | 2 | retiree @ Ranch | A man who can grow anything and now does it just for himself. | leisure
+m | Nature | high | 3 | herbalist @ Garden cottage | A famous herbalist who learned about plants from his gran. | work
+m | Animal Handling | low | 1 | cattle breeder @ Farm | A man who is back among his cows and could not be happier. | work
+m | Animal Handling | low | 2 | pig breeder @ Farm | A pig breeder who is very fond of his pigs. | work
+m | Animal Handling | low | 3 | beekeeper @ Farm | A gentle, unhurried man who gets along well with his bees. | idle
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who only sells to people who treat horses well. | talk
+m | Animal Handling | high | 2 | animal doctor @ Farm | A great animal doctor who gets angry when people neglect their animals. | angry
+m | Animal Handling | high | 3 | retiree @ Ranch | A master with animals who keeps a few old ones for company. | rest
+m | Cooking | low | 1 | cheese maker @ Farm | A man who makes good, simple cheese from his own cows. | work
+m | Cooking | low | 2 | brewer @ Tavern | A brewer who makes plain country beer and enjoys the company. | celebrate
+m | Cooking | low | 3 | retiree @ Ranch | A man who likes cooking big meals for family and friends. | work
+m | Cooking | high | 1 | cheese maker @ Farm | A famous cheese maker who is still a farmer first. | walk
+m | Cooking | high | 2 | baker @ Bakery | A great baker who is known for his plain country bread. | work
+m | Cooking | high | 3 | brewer @ Tavern | A famous brewer who still follows the family recipe from back home. | work
+m | Mining | low | 1 | retiree @ Ranch | A man who is glad to be out of the mines and under the sky. | walk
+m | Mining | low | 2 | builder @ Village | A builder who makes strong barns and houses for his neighbours. | idle
+m | Mining | low | 3 | quarry worker @ Mining town | A hard worker at the quarry who writes home every week. | work
+m | Mining | high | 1 | stonemason @ Workshop | A master stonemason who likes things that are solid and useful. | work
+m | Mining | high | 2 | retiree @ Ranch | A famous miner who now only digs in his own vegetable garden. | leisure
+m | Mining | high | 3 | mine foreman @ Mining town | A highly respected foreman who puts the safety of his miners first. | angry
+m | Smithing | low | 1 | nail and horseshoe maker @ Village | A man who is content making the small things every farm needs. | work
+m | Smithing | low | 2 | farrier @ Ranch | A farrier who has a calm way with nervous horses. | work
+m | Smithing | low | 3 | blacksmith @ Village | A village blacksmith who mends farm tools and has time for a chat. | talk
+m | Smithing | high | 1 | blacksmith @ Village | A master smith who would rather make ploughs than famous swords. | work
+m | Smithing | high | 2 | bell founder @ Workshop | A famous bell maker who is proudest of the bell in his home village. | celebrate
+m | Smithing | high | 3 | retiree @ Ranch | A great smith who has earned his rest and enjoys it. | rest
+m | Crafting | low | 1 | carpenter @ Village | A village carpenter who makes simple furniture that lasts. | work
+m | Crafting | low | 2 | retiree @ Ranch | A handy man who always has something to repair on his ranch. | work
+m | Crafting | low | 3 | builder @ Village | A builder who likes working together with the whole village. | celebrate
+m | Crafting | high | 1 | carpenter @ Village | A master carpenter who went home and is happy to stay there. | idle
+m | Crafting | high | 2 | retiree @ Ranch | A master craftsman who built his own ranch exactly as he wanted it. | work
+m | Crafting | high | 3 | bowyer @ Cabin in the woods | A famous bow maker who takes his time and will not be hurried. | work
+m | Tailoring | low | 1 | weaver @ Village | A weaver who makes warm blankets from the wool of local sheep. | work
+m | Tailoring | low | 2 | shoemaker @ Village | A shoemaker who makes sturdy boots for people who work outdoors. | work
+m | Tailoring | low | 3 | retiree @ Ranch | A thrifty man who lives simply and mends his own clothes. | work
+m | Tailoring | high | 1 | weaver @ Village | A famous weaver who raises his own sheep for the wool. | walk
+m | Tailoring | high | 2 | retiree @ Ranch | A great tailor who wears old work clothes now and likes it. | idle
+m | Tailoring | high | 3 | tailor @ Shop | A famous tailor who gives rich customers his honest opinion. | talk
+m | Artistry | low | 1 | musician @ Tavern | A man who plays country dances and loves to see folks happy. | work
+m | Artistry | low | 2 | storyteller @ Tavern | A storyteller who makes people laugh with stories about farm life. | talk
+m | Artistry | low | 3 | retiree @ Ranch | A man who makes a little music in the evening after work. | leisure
+m | Artistry | high | 1 | musician @ Tavern | A famous musician who still likes playing in country taverns best. | celebrate
+m | Artistry | high | 2 | instrument maker @ Workshop | A famous fiddle maker who loves the simple music of his home. | leisure
+m | Artistry | high | 3 | retiree @ Ranch | A famous artist who left the big stage because he missed the farm. | walk
+w | Melee | low | 1 | retiree @ Ranch | A young woman who came home to help her family on the ranch. | walk
+w | Melee | low | 2 | monster hunter @ Village | A brave country woman who protects the village and its animals. | attack
+w | Melee | low | 3 | wrestling coach @ Fighting school | A cheerful coach who teaches farmhands how to wrestle. | talk
+w | Melee | high | 1 | retiree @ Ranch | A famous fighter who always wanted a ranch and now has one. | celebrate
+w | Melee | high | 2 | monster hunter @ Village | A great monster hunter who stays calm and does not brag. | idle
+w | Melee | high | 3 | weaponsmith @ Workshop | A famous weaponsmith who wants her weapons to keep people safe. | talk
+w | Ranged | low | 1 | retiree @ Ranch | A woman who enjoys quiet days with her animals and good food. | rest
+w | Ranged | low | 2 | monster hunter @ Village | A good shot who keeps monsters away from the cattle. | attack
+w | Ranged | low | 3 | forest warden @ Cabin in the woods | A forest warden who enjoys being outdoors in any weather. | walk
+w | Ranged | high | 1 | retiree @ Ranch | A master archer who has hung up her bow and does not miss it. | idle
+w | Ranged | high | 2 | falconer @ Beast yard | A famous falconer who is patient with her birds and loves them dearly. | idle
+w | Ranged | high | 3 | monster hunter @ Village | A famous monster hunter who helps poor farmers for very little money. | work
+w | Magic | low | 1 | village wizard @ Village | A village wizard who uses her magic for crops and sick animals. | work
+w | Magic | low | 2 | witch @ Swamp hut | A friendly witch who gives people good advice along with her spells. | talk
+w | Magic | low | 3 | retiree @ Ranch | A woman who uses a little magic to make farm work easier. | work
+w | Magic | high | 1 | retiree @ Village | A great wizard who lives in her village like everybody else. | walk
+w | Magic | high | 2 | witch @ Swamp hut | A powerful witch who is much nicer than people expect. | talk
+w | Magic | high | 3 | enchanter @ Workshop | A famous enchanter who likes to make useful things for ordinary people. | work
+w | Spirit | low | 1 | druid @ Sacred grove | A young druid who looks after the trees and animals of her grove. | walk
+w | Spirit | low | 2 | bell ringer @ Temple | An early riser who likes waking the village with the bells. | idle
+w | Spirit | low | 3 | retiree @ Ranch | A peaceful woman who has all she needs on her ranch. | rest
+w | Spirit | high | 1 | tea master @ Terraced hill | A famous tea master who is relaxed and does not like stiff manners. | talk
+w | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who loves the herders but still longs for home. | idle
+w | Spirit | high | 3 | retiree @ Ranch | A woman of great spiritual power who finds her peace in farm work. | leisure
+w | Leadership | low | 1 | farm overseer @ Farm | A farm overseer who gets everybody working and feeds them well. | work
+w | Leadership | low | 2 | village elder @ Village | A young woman who was chosen as elder because she is so sensible. | idle
+w | Leadership | low | 3 | caravan leader @ Caravan | A caravan leader who looks after her people and animals on the road. | walk
+w | Leadership | high | 1 | village elder @ Village | A famous elder whose village is doing better than any other. | celebrate
+w | Leadership | high | 2 | mayor @ Town hall | A respected mayor who stands up for the farmers. | work
+w | Leadership | high | 3 | retiree @ Ranch | A great leader who is glad to have no big decisions to make. | rest
+w | Negotiation | low | 1 | market trader @ Market | A market trader who sells eggs and butter and knows all her customers. | talk
+w | Negotiation | low | 2 | flower seller @ Garden cottage | A country woman who sells simple flowers from her own garden. | work
+w | Negotiation | low | 3 | retiree @ Village | A woman who is happy to live close to her gran again. | walk
+w | Negotiation | high | 1 | auctioneer @ Market | A famous auctioneer whom both farmers and buyers trust. | work
+w | Negotiation | high | 2 | innkeeper @ Tavern | A renowned innkeeper who treats rich and poor guests the same. | talk
+w | Negotiation | high | 3 | retiree @ Village | A great negotiator who helps her neighbours when they are being cheated. | angry
+w | Intimidation | low | 1 | retiree @ Village | A friendly woman who can still be firm when she needs to be. | idle
+w | Intimidation | low | 2 | auctioneer @ Market | A livestock auctioneer who keeps a rowdy crowd in order. | work
+w | Intimidation | low | 3 | sheriff @ Town hall | A sheriff who is kind to everybody but believes no excuses. | talk
+w | Intimidation | high | 1 | auctioneer @ Market | A top auctioneer who misses the fresh air of the farm. | idle
+w | Intimidation | high | 2 | beast tamer @ Beast yard | A great beast tamer who is strict but never cruel. | work
+w | Intimidation | high | 3 | judge @ Town hall | A famous judge who has no patience for liars and fancy excuses. | angry
+w | Roguery | low | 1 | retiree @ Ranch | A woman who prefers honest farm work to sneaking around. | walk
+w | Roguery | low | 2 | rat catcher @ Town house | A rat catcher who learned her job in the barns at home. | work
+w | Roguery | low | 3 | fortune teller @ Market | A fortune teller who mostly gives people plain good advice. | talk
+w | Roguery | high | 1 | retiree @ Ranch | A master rogue who only wants a quiet life with her animals. | rest
+w | Roguery | high | 2 | detective @ Town house | A famous detective who gets people to talk by being friendly. | talk
+w | Roguery | high | 3 | gem hunter @ Mining town | A top gem hunter who does not care much for jewels herself. | idle
+w | Lore | low | 1 | letter writer @ Market | A woman who writes letters home for people who cannot write. | work
+w | Lore | low | 2 | postmaster @ Post station | A friendly postmaster who likes hearing the news from everywhere. | talk
+w | Lore | low | 3 | retiree @ Village | A woman who writes down the old recipes and sayings of her village. | work
+w | Lore | high | 1 | retiree @ Village | A famous scholar who is glad to be among plain folks again. | walk
+w | Lore | high | 2 | monster scholar @ Beast yard | A great monster scholar who likes being with the animals more than writing. | idle
+w | Lore | high | 3 | lawyer @ Town hall | A famous lawyer who helps farmers keep their land. | work
+w | Doctor | low | 1 | animal doctor @ Farm | An animal doctor who goes from farm to farm and enjoys the visits. | walk
+w | Doctor | low | 2 | village healer @ Village | A warm village healer who cheers up her patients. | work
+w | Doctor | low | 3 | herbalist @ Garden cottage | A herbalist who makes the same remedies as her gran did. | work
+w | Doctor | high | 1 | animal doctor @ Farm | A famous animal doctor who thinks a farm cow matters as much as a racehorse. | work
+w | Doctor | high | 2 | village healer @ Village | A great healer who works hard and is often very tired. | rest
+w | Doctor | high | 3 | herbalist @ Garden cottage | A famous herbalist who tells people honestly when they need no medicine. | talk
+w | Alchemy | low | 1 | herbalist @ Garden cottage | A woman who enjoys growing herbs and making teas from them. | leisure
+w | Alchemy | low | 2 | moonshiner @ Cabin in the woods | A moonshiner who is friendly to visitors but careful with strangers. | idle
+w | Alchemy | low | 3 | brewer @ Tavern | A brewer who makes good beer from the barley of local farms. | work
+w | Alchemy | high | 1 | herbalist @ Garden cottage | A leading herbalist who makes strong medicine from common country plants. | work
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A famous winemaker who loves the harvest most of all. | celebrate
+w | Alchemy | high | 3 | brewer @ Tavern | A great brewer who wants her beer to be cheap enough for everybody. | talk
+w | Athletics | low | 1 | miller @ Farm | A strong young woman who runs the mill and likes being useful. | work
+w | Athletics | low | 2 | builder @ Village | A builder who works hard and always finishes early. | celebrate
+w | Athletics | low | 3 | retiree @ Ranch | A woman who is on her feet all day and loves it. | walk
+w | Athletics | high | 1 | retiree @ Ranch | A famous athlete who is learning to take things slowly. | rest
+w | Athletics | high | 2 | mountain guide @ Mountain hut | A famous mountain guide who gives everybody a hot meal and good advice. | talk
+w | Athletics | high | 3 | wrestling coach @ Fighting school | A renowned wrestling coach who is proud of her students. | celebrate
+w | Survival | low | 1 | reindeer herder @ Nomad camp | A farm woman who has grown fond of reindeer and the cold north. | walk
+w | Survival | low | 2 | fisher @ Farm | A woman who fishes in the farm pond to feed her family. | leisure
+w | Survival | low | 3 | truffle hunter @ Village | A truffle hunter who enjoys long walks in the woods with her pig. | walk
+w | Survival | high | 1 | dragon keeper @ Beast yard | A famous dragon keeper who is no more afraid of dragons than of bulls. | idle
+w | Survival | high | 2 | retiree @ Ranch | A great explorer who missed home the whole time and is staying now. | rest
+w | Survival | high | 3 | royal huntsman @ Cabin in the woods | A royal hunter who never kills more than people can eat. | walk
+w | Nature | low | 1 | farmer @ Farm | A farmer who has a lot of work and would not change it. | work
+w | Nature | low | 2 | beekeeper @ Farm | A beekeeper who enjoys sharing her honey with the neighbours. | talk
+w | Nature | low | 3 | farm overseer @ Farm | A farm overseer who knows when to sow and when to wait. | idle
+w | Nature | high | 1 | winemaker @ Terraced hill | A great winemaker who looks after her vines as her family did their barley. | work
+w | Nature | high | 2 | retiree @ Ranch | A woman whose good advice on farming is wanted everywhere. | talk
+w | Nature | high | 3 | gardener @ Garden cottage | A famous gardener who likes growing vegetables more than roses. | work
+w | Animal Handling | low | 1 | goose keeper @ Farm | A goose keeper who does not let her stubborn geese boss her around. | angry
+w | Animal Handling | low | 2 | cattle breeder @ Farm | A cattle breeder who knows every one of her cows well. | work
+w | Animal Handling | low | 3 | animal doctor @ Farm | An animal doctor who comforts worried farmers as well as their animals. | talk
+w | Animal Handling | high | 1 | animal doctor @ Farm | A great animal doctor who can see quickly what is wrong with an animal. | work
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A famous horse breeder who is happiest out with her horses. | work
+w | Animal Handling | high | 3 | dog trainer @ Village | A top dog trainer who trains the best farm dogs in the land. | work
+w | Cooking | low | 1 | cheese maker @ Ranch | A cheese maker who enjoys the quiet, regular work. | work
+w | Cooking | low | 2 | baker @ Bakery | A baker who gets up early and likes feeding the whole town. | work
+w | Cooking | low | 3 | innkeeper @ Tavern | An innkeeper who cooks the food she grew up with. | work
+w | Cooking | high | 1 | cheese maker @ Farm | A famous cheese maker who says it all comes down to happy cows. | talk
+w | Cooking | high | 2 | baker @ Bakery | A famous baker who bakes her gran’s pies in the big city. | work
+w | Cooking | high | 3 | innkeeper @ Tavern | A famous cook whose inn feels like home to every traveller. | celebrate
+w | Mining | low | 1 | builder @ Village | A builder who is happy to build things her neighbours need. | talk
+w | Mining | low | 2 | retiree @ Ranch | A former miner who enjoys sunshine and animals every day. | leisure
+w | Mining | low | 3 | gold digger @ Mining town | A gold digger who does not expect to get rich and keeps working. | work
+w | Mining | high | 1 | retiree @ Ranch | A famous miner who bought back land for her family. | idle
+w | Mining | high | 2 | stonemason @ Workshop | A master stonemason who is quick, careful and never shows off. | work
+w | Mining | high | 3 | gem hunter @ Mining town | A famous gem hunter who plans to go home after a few more years. | walk
+w | Smithing | low | 1 | farrier @ Ranch | A farrier who likes the horses even more than the smithing. | work
+w | Smithing | low | 2 | nail and horseshoe maker @ Village | A woman who does simple smith work and is proud of it. | work
+w | Smithing | low | 3 | kettle maker @ Workshop | A kettle maker who likes to think of the families using her kettles. | idle
+w | Smithing | high | 1 | blacksmith @ Village | A famous smith who makes the best farm tools in the world. | work
+w | Smithing | high | 2 | furnace mage @ Workshop | A master of the furnace who misses the cool mornings back home. | rest
+w | Smithing | high | 3 | retiree @ Ranch | A great smith who swapped the hot forge for the open fields. | walk
+w | Crafting | low | 1 | potter @ Village | A potter who makes plain bowls and jugs for everyday use. | work
+w | Crafting | low | 2 | retiree @ Ranch | A woman who is slowly fixing up an old ranch. | work
+w | Crafting | low | 3 | carpenter @ Village | A carpenter who does honest work and charges a fair price. | talk
+w | Crafting | high | 1 | carpenter @ Village | A master carpenter who is known for building the best barns. | work
+w | Crafting | high | 2 | retiree @ Ranch | A famous craftswoman who enjoys having time for her family. | talk
+w | Crafting | high | 3 | instrument maker @ Workshop | A famous instrument maker who also makes cheap fiddles for country folks. | work
+w | Tailoring | low | 1 | weaver @ Village | A weaver who likes to chat with the neighbours while she works. | talk
+w | Tailoring | low | 2 | clothes mender @ Village | A clothes mender who hates to see good things thrown away. | work
+w | Tailoring | low | 3 | retiree @ Ranch | A woman who sews in winter and works outside in summer. | leisure
+w | Tailoring | high | 1 | weaver @ Village | A famous weaver who still uses the patterns of her home village. | work
+w | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who is best known for her simple straw hats. | work
+w | Tailoring | high | 3 | tailor @ Shop | A leading tailor who makes comfortable clothes and finds high fashion silly. | idle
+w | Artistry | low | 1 | singer @ Tavern | A tavern singer who sings the songs she learned at home. | work
+w | Artistry | low | 2 | retiree @ Village | A woman who sings at every village party and enjoys it. | celebrate
+w | Artistry | low | 3 | puppeteer @ Market | A puppeteer who puts on funny shows about farm animals. | work
+w | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who cares more about taste than looks. | talk
+w | Artistry | high | 2 | singer @ Tavern | A famous singer whose songs about home make people homesick. | work
+w | Artistry | high | 3 | retiree @ Village | A famous artist who is treated like anybody else at home and likes that. | idle

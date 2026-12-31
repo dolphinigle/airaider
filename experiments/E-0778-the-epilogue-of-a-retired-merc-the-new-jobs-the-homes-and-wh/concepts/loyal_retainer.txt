@@ -1,0 +1,252 @@
+m | Melee | low | 1 | gatekeeper @ Castle | A faithful man who is content to guard the same gate every day. | idle
+m | Melee | low | 2 | drill sergeant @ Castle | A serious man who teaches young soldiers what duty means. | talk
+m | Melee | low | 3 | weaponsmith @ Castle | An old fighter who makes plain, honest swords that soldiers can trust. | attack
+m | Melee | high | 1 | royal champion @ Castle | A devoted man who fights for the king and gives him all the honour. | attack
+m | Melee | high | 2 | captain of the guard @ Castle | A loyal captain who guards the king and hardly ever rests. | walk
+m | Melee | high | 3 | weaponsmith @ Castle | A master swordsman who now serves by arming others, and misses standing beside them. | idle
+m | Ranged | low | 1 | gatekeeper @ Castle | A watchful man who is formal and polite to everybody at the gate. | talk
+m | Ranged | low | 2 | falconer @ Castle | A quiet man who respects his lord’s falcons and likes caring for them. | idle
+m | Ranged | low | 3 | beacon keeper @ Mountain hut | A dutiful man who keeps watch alone and finds it a little lonely. | idle
+m | Ranged | high | 1 | royal champion @ Castle | A famous archer who is uncomfortable when people praise him. | attack
+m | Ranged | high | 2 | captain of the guard @ Castle | A stern captain who fears failing the people he protects. | walk
+m | Ranged | high | 3 | royal huntsman @ Castle | A solemn man who leads the royal hunt and keeps everyone safe. | attack
+m | Magic | low | 1 | curse breaker @ Graveyard | A serious man who promises to lift curses and always keeps his promise. | work
+m | Magic | low | 2 | village wizard @ Village | A man who once served one lord and now serves a whole village. | talk
+m | Magic | low | 3 | enchanter @ Workshop | A careful man who makes charms to protect people. | work
+m | Magic | high | 1 | court wizard @ Castle | A great wizard who politely tells the king what magic should not do. | talk
+m | Magic | high | 2 | curse breaker @ Graveyard | A famous curse breaker who takes on the dangers himself to spare others. | work
+m | Magic | high | 3 | enchanter @ Workshop | A master enchanter who works too late and forgets his own rest. | rest
+m | Spirit | low | 1 | shrine keeper @ Temple | A devoted man who finds peace in the daily duties of a shrine. | work
+m | Spirit | low | 2 | gravekeeper @ Graveyard | A faithful man who looks after the dead as he did his lord. | idle
+m | Spirit | low | 3 | pilgrim @ Open road | A man who walks to the holy places because he gave his word. | walk
+m | Spirit | high | 1 | high priest @ Temple | A high priest who still thinks of himself as a servant. | work
+m | Spirit | high | 2 | ghost keeper @ Graveyard | A solemn man who keeps restless ghosts company through the night. | talk
+m | Spirit | high | 3 | abbot @ Temple | A strict but caring abbot who makes sure his monks eat and sleep. | walk
+m | Leadership | low | 1 | drill sergeant @ Castle | A firm sergeant who asks nothing of his soldiers that he would not do. | work
+m | Leadership | low | 2 | farm overseer @ Terraced hill | A reliable man who runs the farm well for its owner. | work
+m | Leadership | low | 3 | night watch sergeant @ Town hall | A man who likes keeping watch so that the town can sleep. | walk
+m | Leadership | high | 1 | royal adviser @ Castle | A trusted adviser who tells the king the truth, even when it is unwelcome. | talk
+m | Leadership | high | 2 | captain of the guard @ Castle | A respected captain whose guards are as loyal to him as he is to the king. | work
+m | Leadership | high | 3 | feast master @ Castle | A solemn man who runs cheerful feasts and takes them very seriously. | work
+m | Negotiation | low | 1 | butler @ Manor | A born servant who is happy to have a household to look after. | idle
+m | Negotiation | low | 2 | harbour master @ Harbour | An honest harbour master who treats every captain by the same rules. | talk
+m | Negotiation | low | 3 | tax collector @ Town hall | A dutiful man who collects taxes politely but is sorry for the poor. | talk
+m | Negotiation | high | 1 | royal adviser @ Castle | An adviser of few words whom the king always listens to. | idle
+m | Negotiation | high | 2 | envoy @ Castle | An envoy whom even other kings trust, because he never lies. | work
+m | Negotiation | high | 3 | harbour master @ Harbour | A man who runs a great harbour and misses serving one person. | walk
+m | Intimidation | low | 1 | gatekeeper @ Castle | A stern man at the gate whom nobody dares to argue with. | angry
+m | Intimidation | low | 2 | drill sergeant @ Castle | A strict sergeant who quietly worries about his recruits. | work
+m | Intimidation | low | 3 | night watch sergeant @ Town hall | A grave man whose deep voice is enough to stop most trouble. | talk
+m | Intimidation | high | 1 | captain of the guard @ Castle | A feared captain who would give his life for his queen. | idle
+m | Intimidation | high | 2 | judge @ Town hall | A solemn judge who takes a broken oath very seriously. | angry
+m | Intimidation | high | 3 | drill sergeant @ Castle | A famous sergeant who is hard on his soldiers and hardest on himself. | angry
+m | Roguery | low | 1 | court jester @ Castle | A serious man who is a poor joker but tells his lord the truth. | talk
+m | Roguery | low | 2 | detective @ Town house | A patient detective who promises people the truth and finds it. | walk
+m | Roguery | low | 3 | locksmith @ Workshop | A trustworthy locksmith who likes keeping people’s homes safe. | work
+m | Roguery | high | 1 | spy @ Castle | A loyal man who spies for his king and dislikes the secrecy. | idle
+m | Roguery | high | 2 | court jester @ Castle | A solemn man who never laughs, which makes the whole court laugh. | idle
+m | Roguery | high | 3 | detective @ Town house | A great detective who works through the night and seldom rests. | rest
+m | Lore | low | 1 | town clerk @ Town hall | A dutiful clerk who keeps the town’s records in perfect order. | work
+m | Lore | low | 2 | lawyer @ Town hall | An honest lawyer who stands by his clients but will not lie for them. | talk
+m | Lore | low | 3 | librarian @ Library | A quiet man who enjoys a peaceful life among books. | work
+m | Lore | high | 1 | historian @ Library | A historian who writes about faithful servants whom others have forgotten. | work
+m | Lore | high | 2 | judge @ Town hall | A respected judge who serves the law as he once served his lord. | idle
+m | Lore | high | 3 | librarian @ Library | A formal man who guards a great library and is strict about its rules. | angry
+m | Doctor | low | 1 | ship’s doctor @ Ship | A steady doctor who has promised to look after his crew. | work
+m | Doctor | low | 2 | nurse @ House of healing | A kind, solemn man who sits up all night with the sick. | idle
+m | Doctor | low | 3 | bath keeper @ Hot spring | A man who likes seeing tired people get some rest. | walk
+m | Doctor | high | 1 | royal physician @ Castle | A royal physician who respectfully makes the king go to bed. | talk
+m | Doctor | high | 2 | nurse @ House of healing | An admired nurse who says that he only does his part. | work
+m | Doctor | high | 3 | doctor @ House of healing | A great doctor who finds it hard to forgive himself when a patient dies. | rest
+m | Alchemy | low | 1 | food taster @ Castle | A loyal man who gladly risks his life at every meal. | idle
+m | Alchemy | low | 2 | candle maker @ Temple | A quiet man who likes making candles for the temple. | work
+m | Alchemy | low | 3 | apothecary @ House of healing | An honest apothecary who tells people when a medicine will not help. | talk
+m | Alchemy | high | 1 | winemaker @ Terraced hill | A serious man who makes famous wine and lets his lord take the credit. | idle
+m | Alchemy | high | 2 | apothecary @ House of healing | A master apothecary who is trusted because he is never careless. | work
+m | Alchemy | high | 3 | brewer @ Temple | A solemn man who is quietly pleased that his beer makes people merry. | leisure
+m | Athletics | low | 1 | gravekeeper @ Graveyard | A strong man who digs graves and treats every one with respect. | work
+m | Athletics | low | 2 | bell ringer @ Temple | A reliable man who rings the bells and is never late. | rest
+m | Athletics | low | 3 | messenger @ Post station | A messenger who gives his word that every message will arrive. | walk
+m | Athletics | high | 1 | mountain guide @ Mountain hut | A trusted guide who never leaves anybody behind. | walk
+m | Athletics | high | 2 | mountain rescuer @ Mountain hut | A brave man who risks his life for people he has never met. | work
+m | Athletics | high | 3 | wrestling coach @ Fighting school | A great coach who is prouder of his students than of himself. | celebrate
+m | Survival | low | 1 | beacon keeper @ Mountain hut | A man who keeps the fire ready and never leaves his post. | work
+m | Survival | low | 2 | lighthouse keeper @ Harbour | A watchful man who is glad that sailors get home safely. | idle
+m | Survival | low | 3 | hunter @ Cabin in the woods | A man with no master now, who is slowly learning to live for himself. | rest
+m | Survival | high | 1 | royal huntsman @ Castle | A skilled huntsman who has found a new king to serve. | walk
+m | Survival | high | 2 | griffin keeper @ Beast yard | A calm man who admires griffins because they are loyal. | idle
+m | Survival | high | 3 | mountain guide @ Mountain hut | A famous guide who politely tells important people when to turn back. | talk
+m | Nature | low | 1 | gardener @ Castle | A quiet man who serves the castle by keeping its garden beautiful. | work
+m | Nature | low | 2 | falconer @ Castle | A patient man who earns the trust of his falcons slowly. | leisure
+m | Nature | low | 3 | farm overseer @ Farm | A solemn overseer who makes sure his workers eat well. | talk
+m | Nature | high | 1 | gardener @ Castle | A famous gardener who works for the queen’s pleasure and not for fame. | work
+m | Nature | high | 2 | royal huntsman @ Castle | A huntsman who tells the king plainly when the forest needs a rest. | talk
+m | Nature | high | 3 | tea master @ Terraced hill | A formal man who has found calm in serving tea properly. | rest
+m | Animal Handling | low | 1 | stable master @ Castle | A dependable man who sees to the horses before himself. | work
+m | Animal Handling | low | 2 | falconer @ Castle | A falconer who is gentler with his birds than with people. | work
+m | Animal Handling | low | 3 | coach driver @ Post station | A careful driver who feels responsible for every passenger. | idle
+m | Animal Handling | high | 1 | stable master @ Castle | A strict stable master who does not forgive neglect of a horse. | angry
+m | Animal Handling | high | 2 | falconer @ Castle | A great falconer who is proud to serve at the king’s side. | work
+m | Animal Handling | high | 3 | griffin keeper @ Beast yard | A devoted man who would stay with his griffins through any danger. | work
+m | Cooking | low | 1 | butler @ Manor | A formal butler who quietly makes sure his master eats. | walk
+m | Cooking | low | 2 | food taster @ Castle | A brave taster who also likes the good food. | leisure
+m | Cooking | low | 3 | brewer @ Temple | A steady man who enjoys the simple order of temple life. | rest
+m | Cooking | high | 1 | palace cook @ Castle | A master cook for whom feeding the king is a solemn duty. | work
+m | Cooking | high | 2 | feast master @ Castle | A feast master who is so busy with the guests that he forgets to eat. | talk
+m | Cooking | high | 3 | tea master @ Terraced hill | A renowned tea master who treats every guest like a lord. | idle
+m | Mining | low | 1 | stonemason @ Graveyard | A solemn man who makes gravestones so that people are remembered. | work
+m | Mining | low | 2 | mine foreman @ Mining town | A careful foreman who has promised to bring his miners home every day. | talk
+m | Mining | low | 3 | builder @ Village | A hard worker who finishes every house when he said he would. | walk
+m | Mining | high | 1 | stonemason @ Graveyard | A master mason who builds tombs for lords and feels honoured to do it. | work
+m | Mining | high | 2 | mine foreman @ Mining town | A respected foreman who tells the owner plainly when the mine is unsafe. | angry
+m | Mining | high | 3 | tunnel builder @ Town house | A great builder who checks everything twice because he fears failing people. | idle
+m | Smithing | low | 1 | weaponsmith @ Castle | A loyal smith who is glad to be useful to the castle. | work
+m | Smithing | low | 2 | locksmith @ Workshop | A solemn locksmith who never tells anyone his customers’ secrets. | idle
+m | Smithing | low | 3 | farrier @ Ranch | A dutiful man who is enjoying a quiet life with horses. | leisure
+m | Smithing | high | 1 | royal swordsmith @ Castle | A master smith who is deeply honoured to make the king’s swords. | work
+m | Smithing | high | 2 | weaponsmith @ Castle | A famous smith who refuses to let a bad blade leave his forge. | angry
+m | Smithing | high | 3 | bell founder @ Workshop | A serious man who likes making bells that will serve for centuries. | work
+m | Crafting | low | 1 | lighthouse keeper @ Harbour | A man used to long watches who feels at home in a lighthouse. | rest
+m | Crafting | low | 2 | candle maker @ Temple | A humble man who is content with small, useful work. | work
+m | Crafting | low | 3 | stonemason @ Graveyard | A mason who is gentle and respectful with grieving families. | talk
+m | Crafting | high | 1 | bowyer @ Workshop | A master bowyer who only promises what he can deliver. | work
+m | Crafting | high | 2 | stonemason @ Graveyard | A great mason who also looks after the grave of his old lord. | idle
+m | Crafting | high | 3 | clockmaker @ Workshop | A precise man who loves clocks because they can be relied on. | work
+m | Tailoring | low | 1 | housekeeper @ Manor | A devoted man who takes good care of a house and its family. | walk
+m | Tailoring | low | 2 | shoemaker @ Workshop | A plain man who makes plain shoes that last. | work
+m | Tailoring | low | 3 | tailor @ Workshop | A tailor who politely tells customers when something does not suit them. | talk
+m | Tailoring | high | 1 | court tailor @ Castle | A master tailor who is proud when his king looks well. | work
+m | Tailoring | high | 2 | tapestry weaver @ Castle | A great weaver who makes tapestries about loyalty and brave deeds. | work
+m | Tailoring | high | 3 | flag and sail maker @ Harbour | A solemn man who treats every flag he makes with great respect. | idle
+m | Artistry | low | 1 | goldsmith @ Workshop | A serious goldsmith who likes making wedding rings, because they are promises. | work
+m | Artistry | low | 2 | musician @ Theatre | A solemn musician who plays slow, serious songs and never merry ones. | leisure
+m | Artistry | low | 3 | sculptor @ Art studio | A man who has served all his life and now enjoys making something himself. | work
+m | Artistry | high | 1 | court painter @ Castle | An honest painter who paints the royal family as they really look. | work
+m | Artistry | high | 2 | goldsmith @ Workshop | A famous goldsmith who lives simply and has no wish for riches. | rest
+m | Artistry | high | 3 | tapestry weaver @ Castle | A respected weaver who does not like to put his name on his work. | idle
+w | Melee | low | 1 | gatekeeper @ Castle | A dutiful woman who feels at home guarding a castle again. | idle
+w | Melee | low | 2 | drill sergeant @ Castle | A strict woman who trains soldiers hard so that they will live. | attack
+w | Melee | low | 3 | night watchman @ Town hall | A steady woman who has always liked keeping watch at night. | walk
+w | Melee | high | 1 | captain of the guard @ Castle | A devoted captain who never leaves her queen’s side. | idle
+w | Melee | high | 2 | royal champion @ Castle | A great fighter who is proud to defend the honour of her king. | celebrate
+w | Melee | high | 3 | drill sergeant @ Castle | A master of arms who is glad to pass on what she knows. | talk
+w | Ranged | low | 1 | gatekeeper @ Castle | A solemn gatekeeper who follows her orders, even when friends ask her not to. | angry
+w | Ranged | low | 2 | falconer @ Castle | A calm woman who likes the quiet work with falcons. | leisure
+w | Ranged | low | 3 | night watchman @ Town hall | A watchful woman who sees tired people safely home at night. | talk
+w | Ranged | high | 1 | royal champion @ Castle | A champion archer who practises every day because she fears failing her queen. | attack
+w | Ranged | high | 2 | captain of the guard @ Castle | A captain who tells the king honestly when he is being careless. | talk
+w | Ranged | high | 3 | falconer @ Castle | A renowned falconer who is happy to serve a good lord. | idle
+w | Magic | low | 1 | curse breaker @ Graveyard | A brave woman who does frightening work because somebody has to. | work
+w | Magic | low | 2 | village wizard @ Village | A formal woman whom the villagers have slowly come to love. | walk
+w | Magic | low | 3 | furnace mage @ Workshop | A reliable woman who never lets the furnace go out. | work
+w | Magic | high | 1 | court wizard @ Castle | A powerful wizard who uses her magic only to serve the crown. | idle
+w | Magic | high | 2 | magic teacher @ Wizard’s tower | A grave teacher who tells students that power is a duty. | talk
+w | Magic | high | 3 | enchanter @ Workshop | A great enchanter who refuses work that would hurt innocent people. | work
+w | Spirit | low | 1 | monk @ Temple | A woman who gave her word to a temple and is at peace. | work
+w | Spirit | low | 2 | shrine keeper @ Sacred grove | A lonely but faithful woman who keeps a small shrine clean. | walk
+w | Spirit | low | 3 | ghost keeper @ Graveyard | A serious woman who treats ghosts as politely as living people. | talk
+w | Spirit | high | 1 | high priest @ Temple | A high priest who cares for everyone and must be told to rest. | rest
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A respected woman who helps ghosts finish the duties they left behind. | work
+w | Spirit | high | 3 | exorcist @ Graveyard | A fearless exorcist who stands between evil spirits and the people. | work
+w | Leadership | low | 1 | drill sergeant @ Castle | A firm sergeant who makes her recruits eat and sleep properly. | work
+w | Leadership | low | 2 | farm overseer @ Terraced hill | A formal woman who is still getting used to life among farmers. | walk
+w | Leadership | low | 3 | sheriff @ Town hall | A fair sheriff who has sworn to protect her town. | idle
+w | Leadership | high | 1 | royal adviser @ Castle | A wise adviser who gives the queen all the credit. | idle
+w | Leadership | high | 2 | captain of the guard @ Castle | A great captain who knows all her guards and worries about them. | work
+w | Leadership | high | 3 | governor @ Castle | A woman used to serving who finds it strange to rule. | talk
+w | Negotiation | low | 1 | butler @ Manor | A perfect butler who takes pride in serving quietly and well. | idle
+w | Negotiation | low | 2 | toll collector @ Post station | An honest toll collector who cannot be bribed. | angry
+w | Negotiation | low | 3 | postmaster @ Post station | A dependable postmaster who treats every letter as a promise to keep. | walk
+w | Negotiation | high | 1 | royal adviser @ Castle | An adviser who finds polite words for even the hardest truth. | talk
+w | Negotiation | high | 2 | envoy @ Castle | A loyal envoy who travels far for her queen and misses home. | walk
+w | Negotiation | high | 3 | lawyer @ Town hall | A famous lawyer who wins her cases by being honest. | work
+w | Intimidation | low | 1 | gatekeeper @ Castle | A stern gatekeeper who looks frightening but is always fair. | idle
+w | Intimidation | low | 2 | drill sergeant @ Castle | A serious sergeant who does not allow jokes about duty. | angry
+w | Intimidation | low | 3 | sheriff @ Town hall | A solemn sheriff who always gives people one polite warning. | talk
+w | Intimidation | high | 1 | captain of the guard @ Castle | A formidable captain who keeps the king safe from every enemy. | walk
+w | Intimidation | high | 2 | prison warden @ Prison | A strict warden who has promised to treat her prisoners decently. | walk
+w | Intimidation | high | 3 | tax collector @ Town hall | A tax collector who makes the rich pay the same as everyone. | work
+w | Roguery | low | 1 | court jester @ Castle | A solemn woman who became a jester for her lord and finds it hard. | rest
+w | Roguery | low | 2 | masked avenger @ Town house | A woman who secretly protects the weak and wants no thanks. | attack
+w | Roguery | low | 3 | relic dealer @ Shop | An honest dealer who tells customers when a relic is false. | talk
+w | Roguery | high | 1 | spy @ Castle | A devoted spy who watches over her queen without being seen. | walk
+w | Roguery | high | 2 | masked avenger @ Town house | A famous avenger who once swore to defend her city. | idle
+w | Roguery | high | 3 | court jester @ Castle | A serious jester who is the only one allowed to criticise the king. | talk
+w | Lore | low | 1 | town clerk @ Town hall | A formal clerk who likes rules and helps people understand them. | talk
+w | Lore | low | 2 | letter writer @ Town house | A woman of few words who writes letters for others and keeps their secrets. | work
+w | Lore | low | 3 | lawyer @ Town hall | A dutiful lawyer who works just as hard for poor people. | work
+w | Lore | high | 1 | historian @ Library | A great historian who writes the truth, even about kings. | work
+w | Lore | high | 2 | judge @ Town hall | A careful judge who loses sleep over hard decisions. | rest
+w | Lore | high | 3 | star watcher @ Wizard’s tower | A patient woman who loves long, quiet nights watching the stars. | leisure
+w | Doctor | low | 1 | nurse @ House of healing | A caring nurse who has always looked after others. | work
+w | Doctor | low | 2 | bath keeper @ Hot spring | A hard-working woman who is learning to rest a little herself. | rest
+w | Doctor | low | 3 | ship’s doctor @ Ship | A strict doctor who scolds sailors when they neglect their health. | angry
+w | Doctor | high | 1 | royal physician @ Castle | A devoted physician who puts the queen’s health before everything. | work
+w | Doctor | high | 2 | nurse @ House of healing | A renowned nurse who never breaks a promise to a patient. | idle
+w | Doctor | high | 3 | doctor @ House of healing | A great doctor who tells patients the truth gently. | talk
+w | Alchemy | low | 1 | food taster @ Castle | A calm woman who tastes her lord’s food and is not afraid. | idle
+w | Alchemy | low | 2 | apothecary @ House of healing | A careful apothecary who likes being needed. | work
+w | Alchemy | low | 3 | candle maker @ Temple | A devout woman who has found a simple, peaceful life. | leisure
+w | Alchemy | high | 1 | apothecary @ House of healing | A famous apothecary who tests every new medicine on herself first. | work
+w | Alchemy | high | 2 | winemaker @ Temple | A solemn woman who makes the finest wine and hardly drinks any. | idle
+w | Alchemy | high | 3 | alchemist @ Laboratory | A master alchemist who takes responsibility for everything she makes. | work
+w | Athletics | low | 1 | gravekeeper @ Graveyard | A respectful woman who keeps the graves tidy, even the forgotten ones. | work
+w | Athletics | low | 2 | messenger @ Post station | A tireless messenger who does not stop until her task is done. | rest
+w | Athletics | low | 3 | bell ringer @ Temple | A strong woman who is happy that a whole town relies on her. | idle
+w | Athletics | high | 1 | mountain rescuer @ Mountain hut | A great rescuer who is troubled by the people she could not save. | idle
+w | Athletics | high | 2 | masseur @ Hot spring | A serious woman with strong hands who likes easing people’s pain. | work
+w | Athletics | high | 3 | wrestling coach @ Fighting school | A solemn coach who teaches her wrestlers to be honourable. | talk
+w | Survival | low | 1 | beacon keeper @ Harbour | A faithful woman who keeps the light burning in every weather. | work
+w | Survival | low | 2 | ferryman @ Village | A quiet woman who likes taking people safely across the river. | talk
+w | Survival | low | 3 | reindeer herder @ Nomad camp | A devoted woman who serves her herd now instead of a lord. | walk
+w | Survival | high | 1 | royal huntsman @ Castle | An expert huntswoman who always goes first when there is danger. | attack
+w | Survival | high | 2 | dragon keeper @ Beast yard | A brave woman who respects her dragons and is respected in return. | idle
+w | Survival | high | 3 | monster hunter @ Village | A famous hunter who has sworn to keep one village safe. | attack
+w | Nature | low | 1 | gardener @ Manor | A solemn woman who is surprised how much she likes growing flowers. | leisure
+w | Nature | low | 2 | tea grower @ Terraced hill | A patient woman who works hard on her tea from early morning. | work
+w | Nature | low | 3 | bird keeper @ Castle | A formal woman who is soft-hearted about the castle’s birds. | idle
+w | Nature | high | 1 | gardener @ Castle | A master gardener who makes a place where her queen can rest. | work
+w | Nature | high | 2 | falconer @ Castle | A great falconer who tells her king honestly when he handles birds badly. | talk
+w | Nature | high | 3 | tea master @ Terraced hill | A dignified woman who shows her devotion by making perfect tea. | rest
+w | Animal Handling | low | 1 | bird keeper @ Castle | A responsible woman who never misses a feeding time. | work
+w | Animal Handling | low | 2 | stable master @ Castle | A firm stable master who expects her grooms to keep their word. | talk
+w | Animal Handling | low | 3 | horse breeder @ Ranch | A woman without a master who is happy to have her own horses. | leisure
+w | Animal Handling | high | 1 | falconer @ Castle | A master falconer who is completely devoted to her birds. | work
+w | Animal Handling | high | 2 | stable master @ Castle | A great stable master who stays up all night with a sick horse. | rest
+w | Animal Handling | high | 3 | dog trainer @ Beast yard | A loyal woman who understands dogs because they are loyal too. | work
+w | Cooking | low | 1 | housekeeper @ Manor | A caring housekeeper who makes sure everyone gets a warm meal. | work
+w | Cooking | low | 2 | food taster @ Castle | A faithful taster who takes a dangerous job as a simple duty. | idle
+w | Cooking | low | 3 | butler @ Manor | A solemn butler who respectfully tells her master when he is wrong. | talk
+w | Cooking | high | 1 | palace cook @ Castle | A great cook who thinks a well-fed queen rules better. | work
+w | Cooking | high | 2 | feast master @ Manor | A strict feast master who cannot bear it when something goes wrong. | angry
+w | Cooking | high | 3 | winemaker @ Terraced hill | A famous winemaker who misses having somebody to serve. | walk
+w | Mining | low | 1 | stonemason @ Graveyard | A quiet mason who takes great care over simple gravestones. | work
+w | Mining | low | 2 | mine foreman @ Mining town | A serious foreman who is always the last to leave the mine. | rest
+w | Mining | low | 3 | archaeologist @ Library | A respectful woman who studies old tombs and never takes from them. | leisure
+w | Mining | high | 1 | stonemason @ Graveyard | A great mason who is honoured to make monuments for fallen soldiers. | idle
+w | Mining | high | 2 | mine foreman @ Mining town | A famous foreman whose miners trust her with their lives. | talk
+w | Mining | high | 3 | gem cutter @ Workshop | A master cutter whom people trust with their most precious stones. | idle
+w | Smithing | low | 1 | weaponsmith @ Castle | A dutiful smith who keeps the castle guards well armed. | work
+w | Smithing | low | 2 | locksmith @ Workshop | An honest locksmith who tells people when their locks are bad. | talk
+w | Smithing | low | 3 | goldsmith @ Workshop | A solemn woman who enjoys making delicate things after a hard life. | work
+w | Smithing | high | 1 | royal swordsmith @ Castle | A royal smith who works day and night so as not to disappoint. | work
+w | Smithing | high | 2 | weaponsmith @ Castle | A master smith who says the honour belongs to those who fight. | idle
+w | Smithing | high | 3 | goldsmith @ Workshop | A renowned goldsmith who will not cheat anyone, however rich they are. | talk
+w | Crafting | low | 1 | candle maker @ Temple | A reliable woman who likes her quiet work at the temple. | work
+w | Crafting | low | 2 | bowyer @ Workshop | A serious bowyer who knows that lives depend on her bows. | work
+w | Crafting | low | 3 | lighthouse keeper @ Harbour | A dutiful woman who hardly sleeps because she must watch the light. | rest
+w | Crafting | high | 1 | bowyer @ Workshop | A famous bowyer who is proud to supply the royal archers. | celebrate
+w | Crafting | high | 2 | stonemason @ Graveyard | A master mason who promised that no fallen friend would go without a stone. | work
+w | Crafting | high | 3 | architect @ Town house | A great architect who tells rich clients politely when their plans are foolish. | talk
+w | Tailoring | low | 1 | housekeeper @ Manor | A devoted housekeeper who is always the last to go to bed. | rest
+w | Tailoring | low | 2 | maid @ Castle | A formal maid who believes that no service is too small. | walk
+w | Tailoring | low | 3 | weaver @ Workshop | A quiet weaver who makes good, strong cloth and is content. | work
+w | Tailoring | high | 1 | court tailor @ Castle | A master tailor who serves her queen with great devotion. | work
+w | Tailoring | high | 2 | tapestry weaver @ Castle | A great weaver who keeps the memory of her old lord alive. | work
+w | Tailoring | high | 3 | dressmaker to the rich @ Town house | A solemn dressmaker who is trusted because she never flatters anyone. | talk
+w | Artistry | low | 1 | goldsmith @ Workshop | A steady goldsmith who always finishes her work on the promised day. | work
+w | Artistry | low | 2 | storyteller @ Tavern | A serious storyteller who only tells stories that are true. | talk
+w | Artistry | low | 3 | musician @ Theatre | A reserved woman who can show her feelings when she plays music. | leisure
+w | Artistry | high | 1 | tapestry weaver @ Castle | A famous weaver who is happiest making tapestries for a lord she respects. | idle
+w | Artistry | high | 2 | court painter @ Castle | A loyal painter who shows her queen’s goodness and her faults. | work
+w | Artistry | high | 3 | instrument maker @ Workshop | A master instrument maker who is glad to serve musicians and stay unseen. | rest

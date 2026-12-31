@@ -1,0 +1,252 @@
+m | Melee | low | 1 | masked avenger @ Town house | A former villain who now fights street thugs and enjoys being on the good side. | attack
+m | Melee | low | 2 | caravan guard @ Caravan | A former robber of caravans who now protects them, and does it well. | walk
+m | Melee | low | 3 | bouncer @ Tavern | A bouncer who is learning to throw people out politely. | talk
+m | Melee | high | 1 | masked avenger @ Town house | A famous avenger who has to remind himself to let the criminals live. | attack
+m | Melee | high | 2 | captain of the guard @ Castle | A former enemy of the castle who is proud to be trusted with guarding it. | idle
+m | Melee | high | 3 | wrestling coach @ Fighting school | A great fighter who teaches fair play while still learning it himself. | work
+m | Ranged | low | 1 | night watchman @ Town house | A man who used to work at night as a villain and now keeps people safe. | walk
+m | Ranged | low | 2 | monster hunter @ Village | A former villain who likes that hunting monsters is clearly a good deed. | attack
+m | Ranged | low | 3 | gatekeeper @ Castle | A gatekeeper who follows every rule exactly, because rules are new to him. | idle
+m | Ranged | high | 1 | captain of the guard @ Castle | A former villain who guards a castle well because he knows how villains attack. | work
+m | Ranged | high | 2 | monster hunter @ Village | A famous monster hunter who loves being cheered instead of feared. | celebrate
+m | Ranged | high | 3 | archery teacher @ Fighting school | A master archer who finds that he is patient and kind with beginners. | work
+m | Magic | low | 1 | curse breaker @ Town house | A man who used to cast curses and now removes them for people. | work
+m | Magic | low | 2 | village wizard @ Village | A former evil wizard who enjoys helping his neighbours with small spells. | work
+m | Magic | low | 3 | stage magician @ Circus | A former dark wizard who is happy to use his magic to make people laugh. | work
+m | Magic | high | 1 | necromancer @ Graveyard | A great necromancer who now asks the dead for permission first. | talk
+m | Magic | high | 2 | stage magician @ Theatre | A famous magician who still loves to be dramatic, but now nobody gets hurt. | celebrate
+m | Magic | high | 3 | curse breaker @ Town house | One of the best curse breakers, who sometimes has to undo his own old curses. | work
+m | Spirit | low | 1 | priest @ Temple | A new priest who is learning about goodness together with his congregation. | talk
+m | Spirit | low | 2 | exorcist @ Graveyard | An exorcist who gets along with evil spirits and talks them into leaving. | talk
+m | Spirit | low | 3 | pilgrim @ Open road | A cheerful pilgrim who asks everyone he meets how to be good. | walk
+m | Spirit | high | 1 | high priest @ Temple | A high priest who is loved because he makes being good sound possible for anyone. | talk
+m | Spirit | high | 2 | exorcist @ Graveyard | A famous exorcist whom even demons are afraid of. | work
+m | Spirit | high | 3 | pilgrim @ Open road | A well-known holy traveller who shows other bad people that they can change. | walk
+m | Leadership | low | 1 | sheriff @ Town hall | A former criminal who is now the law in a small town, and enjoys it. | idle
+m | Leadership | low | 2 | village elder @ Village | A village elder who is touched that people come to him for advice. | talk
+m | Leadership | low | 3 | theatre owner @ Theatre | A theatre owner who is learning to praise his people instead of threatening them. | work
+m | Leadership | high | 1 | prison warden @ Prison | A prison warden who believes that every prisoner can become good like him. | talk
+m | Leadership | high | 2 | mayor @ Town hall | A man who once wanted to rule by force and now was fairly elected. | celebrate
+m | Leadership | high | 3 | abbot @ Temple | An abbot who loves the temple rules because they tell him what is right. | work
+m | Negotiation | low | 1 | pawnbroker @ Shop | A pawnbroker who recognises stolen goods at once and now refuses to buy them. | idle
+m | Negotiation | low | 2 | shopkeeper @ Shop | A shopkeeper who is proud of his honest prices. | work
+m | Negotiation | low | 3 | toll collector @ Post station | A former highwayman who still takes money from travellers, but now it is legal. | work
+m | Negotiation | high | 1 | tax collector @ Town hall | A top tax collector who is surprised that people dislike him for something lawful. | talk
+m | Negotiation | high | 2 | lawyer @ Town hall | A famous lawyer who defends people who deserve a second chance. | work
+m | Negotiation | high | 3 | innkeeper @ Tavern | The host of a famous inn who loves making his guests feel welcome. | talk
+m | Intimidation | low | 1 | sheriff @ Town hall | A sheriff who keeps a small town quiet just by looking dangerous. | idle
+m | Intimidation | low | 2 | masked avenger @ Town house | An avenger who scares thieves away and never has to hurt them. | attack
+m | Intimidation | low | 3 | toll collector @ Post station | A toll collector who tries to be friendly, but travellers are still scared of him. | talk
+m | Intimidation | high | 1 | prison warden @ Prison | A strict prison warden whom no prisoner can fool, as he knows all their tricks. | angry
+m | Intimidation | high | 2 | masked avenger @ Town house | A feared avenger who is happy that only bad people fear him now. | idle
+m | Intimidation | high | 3 | tax collector @ Town hall | A tax collector whom everyone pays at once, though he is trying to be gentle. | work
+m | Roguery | low | 1 | locksmith @ Shop | A former burglar who now makes locks and helps people who are locked out. | work
+m | Roguery | low | 2 | detective @ Town house | A detective who solves small crimes by thinking about how he would do them. | walk
+m | Roguery | low | 3 | masked avenger @ Town house | A former thief who takes stolen things back to their owners. | work
+m | Roguery | high | 1 | masked avenger @ Town house | A master of sneaking who is learning to do good deeds without being thanked. | walk
+m | Roguery | high | 2 | detective @ Town house | A famous detective who catches the kind of criminal he once was. | talk
+m | Roguery | high | 3 | stage magician @ Theatre | A great trickster who is glad to have found an honest way to fool people. | work
+m | Lore | low | 1 | lawyer @ Town hall | A former criminal who enjoys finally learning what the laws say. | work
+m | Lore | low | 2 | detective @ Town house | A detective who likes helping his neighbours find out who wronged them. | talk
+m | Lore | low | 3 | relic dealer @ Shop | A relic dealer who now makes sure that nothing he sells is cursed. | work
+m | Lore | high | 1 | detective @ Town house | A brilliant detective who knows more about crime than anyone, from experience. | work
+m | Lore | high | 2 | lawyer @ Town hall | A great lawyer who once used the law’s gaps and now helps to close them. | talk
+m | Lore | high | 3 | librarian @ Library | A learned librarian who keeps the dangerous books away from people like his old self. | idle
+m | Doctor | low | 1 | village healer @ Village | A former villain who loves the feeling of making people better. | work
+m | Doctor | low | 2 | apothecary @ Shop | A man who used to make poisons and now sells medicine. | work
+m | Doctor | low | 3 | nurse @ House of healing | A nurse who tries hard to be gentle and gets a little better every day. | work
+m | Doctor | high | 1 | village healer @ Village | A famous healer who chose a village where people trust him despite his past. | talk
+m | Doctor | high | 2 | nurse @ House of healing | An excellent nurse who is surprised how much he cares about his patients. | work
+m | Doctor | high | 3 | apothecary @ Shop | A master apothecary who knows every poison and therefore every cure. | work
+m | Alchemy | low | 1 | apothecary @ House of healing | An apothecary who is proud that his mixtures now help the sick. | work
+m | Alchemy | low | 2 | candle maker @ Temple | A former villain who finds peace in making candles for the temple. | work
+m | Alchemy | low | 3 | firework maker @ Laboratory | A man who still loves explosions and now makes them for festivals. | work
+m | Alchemy | high | 1 | apothecary @ House of healing | A great apothecary who makes the medicine nobody else can make. | work
+m | Alchemy | high | 2 | firework maker @ Laboratory | A famous firework maker who loves hearing crowds scream with joy instead of fear. | celebrate
+m | Alchemy | high | 3 | brewer @ Temple | A master brewer who enjoys the company of good and patient monks. | rest
+m | Athletics | low | 1 | builder @ Village | A man who used to destroy houses and now likes building them. | work
+m | Athletics | low | 2 | ferryman @ Village | A ferryman who is glad to do a small good deed with every crossing. | work
+m | Athletics | low | 3 | strongman @ Circus | A strongman who enjoys using his strength without hurting anybody. | work
+m | Athletics | high | 1 | mountain rescuer @ Mountain hut | A mountain rescuer who is proud of every life he saves. | celebrate
+m | Athletics | high | 2 | strongman @ Circus | A world-famous strongman who still loves to show off and is finally applauded for it. | celebrate
+m | Athletics | high | 3 | wrestling coach @ Fighting school | A top coach who is strict about the rules because he used to cheat. | angry
+m | Survival | low | 1 | ferryman @ Village | A ferryman who has a quiet life by the river after his wicked years. | rest
+m | Survival | low | 2 | mountain guide @ Mountain hut | A man who once hid in the mountains and now guides travellers through them. | walk
+m | Survival | low | 3 | rat catcher @ Town house | A rat catcher who is happy with a dirty job that helps people. | work
+m | Survival | high | 1 | dragon keeper @ Cave home | A dragon keeper who likes animals that everyone else thinks are evil. | work
+m | Survival | high | 2 | monster hunter @ Village | A great monster hunter who now asks first whether the monster is really bad. | walk
+m | Survival | high | 3 | mountain guide @ Mountain hut | One of the best guides, who is learning to wait for the slow ones. | idle
+m | Nature | low | 1 | beekeeper @ Farm | A beekeeper who admires how bees all work together without being threatened. | work
+m | Nature | low | 2 | flower seller @ Market | A scary-looking man who loves selling flowers and making people smile. | talk
+m | Nature | low | 3 | farmer @ Farm | A farmer who enjoys earning his food honestly for the first time. | work
+m | Nature | high | 1 | potion maker @ Swamp hut | A master of poisonous plants who now makes only useful potions from them. | work
+m | Nature | high | 2 | gardener @ Garden cottage | A great gardener who has a soft heart for his plants. | leisure
+m | Nature | high | 3 | winemaker @ Temple | A famous winemaker who has learned patience from his vines. | idle
+m | Animal Handling | low | 1 | animal doctor @ Village | An animal doctor who likes animals because they do not mind his past. | work
+m | Animal Handling | low | 2 | goose keeper @ Village | A former villain who commands geese now and is content with that. | walk
+m | Animal Handling | low | 3 | coach driver @ Post station | A coach driver who brings people home safely and chats with them on the way. | talk
+m | Animal Handling | high | 1 | animal doctor @ Village | A famous animal doctor who is gentler with animals than he ever was with people. | work
+m | Animal Handling | high | 2 | dragon keeper @ Cave home | A man who once wanted dragons for war and now simply takes care of them. | work
+m | Animal Handling | high | 3 | riding teacher @ Ranch | A great riding teacher who is learning to encourage his pupils kindly. | talk
+m | Cooking | low | 1 | prison cook @ Prison | A former prisoner who cooks decent food for the people in prison. | work
+m | Cooking | low | 2 | sweet maker @ Shop | A former villain who has found that sweets make people like him. | work
+m | Cooking | low | 3 | innkeeper @ Tavern | An innkeeper who is still learning how to be a good host. | talk
+m | Cooking | high | 1 | innkeeper @ Tavern | A famous cook whose inn is open to everyone, even to other former villains. | work
+m | Cooking | high | 2 | sweet maker @ Shop | A master sweet maker who has to stop himself from keeping his recipes by threats. | idle
+m | Cooking | high | 3 | cake maker @ Bakery | A celebrated cake maker who loves being part of people’s happy days. | work
+m | Mining | low | 1 | builder @ Village | A builder who digs wells and cellars and likes being useful to his village. | work
+m | Mining | low | 2 | mine foreman @ Mining town | A foreman who is learning that workers need breaks and fair treatment. | talk
+m | Mining | low | 3 | treasure hunter @ Old ruins | A treasure hunter who only takes treasure that belongs to nobody. | work
+m | Mining | high | 1 | mine owner @ Mining town | A rich mine owner who is proud to pay his miners well. | walk
+m | Mining | high | 2 | gem cutter @ Shop | A former jewel thief who now cuts the finest gems and gives them all back. | work
+m | Mining | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who now gives his finds away and enjoys the thanks. | celebrate
+m | Smithing | low | 1 | locksmith @ Shop | A locksmith who is honoured that people trust him with their keys. | work
+m | Smithing | low | 2 | blacksmith @ Village | A smith who used to make weapons for villains and now makes tools for farmers. | work
+m | Smithing | low | 3 | furnace mage @ Workshop | A man who once burned things down and now uses his fire for work. | work
+m | Smithing | high | 1 | bell founder @ Workshop | A master bell founder who is happy to make something good that will last. | work
+m | Smithing | high | 2 | blacksmith @ Village | A famous smith who now asks what each sword will be used for. | talk
+m | Smithing | high | 3 | furnace mage @ Workshop | A great fire mage who enjoys his power, now that it serves others. | work
+m | Crafting | low | 1 | toymaker @ Shop | A toymaker who is learning that toys should not be frightening. | work
+m | Crafting | low | 2 | builder @ Village | A builder who likes repairing his neighbours’ homes and being thanked for it. | work
+m | Crafting | low | 3 | puppeteer @ Market | A puppeteer who always plays the villain best but lets the hero win. | leisure
+m | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who is delighted to bring joy to so many families. | work
+m | Crafting | high | 2 | tunnel builder @ Town house | A man who once dug secret tunnels for crimes and now builds them for the city. | work
+m | Crafting | high | 3 | golem maker @ Wizard’s tower | A great golem maker who once built an evil army and now builds helpers. | work
+m | Tailoring | low | 1 | clothes mender @ Village | A former villain who likes mending things after years of breaking them. | work
+m | Tailoring | low | 2 | housekeeper @ Manor | A housekeeper in a rich house who is proud that he never steals anything. | idle
+m | Tailoring | low | 3 | hat maker @ Shop | A hat maker who is learning to give honest but kind advice. | talk
+m | Tailoring | high | 1 | costume maker @ Theatre | A costume maker who knows best how a villain should look. | work
+m | Tailoring | high | 2 | tailor @ Shop | A master tailor who enjoys making people feel good about themselves. | work
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who has always had style and now has a good name too. | leisure
+m | Artistry | low | 1 | actor @ Theatre | An actor who always gets the villain’s part but wants to play the hero. | work
+m | Artistry | low | 2 | puppeteer @ Market | A puppeteer who learns about right and wrong from his own simple plays. | work
+m | Artistry | low | 3 | storyteller @ Tavern | A storyteller who tells about his wicked past as a warning, and enjoys it. | talk
+m | Artistry | high | 1 | actor @ Theatre | A great actor who is loved everywhere for playing villains. | celebrate
+m | Artistry | high | 2 | cake maker @ Bakery | A master of beautiful cakes who takes pride in making something so harmless. | work
+m | Artistry | high | 3 | goldsmith @ Workshop | A famous goldsmith who handles other people’s gold every day and is no longer tempted. | work
+w | Melee | low | 1 | masked avenger @ Town house | A former villain who protects her street and is still learning how heroes behave. | attack
+w | Melee | low | 2 | gatekeeper @ Castle | A gatekeeper who spots troublemakers easily because she used to be one. | idle
+w | Melee | low | 3 | monster hunter @ Village | A monster hunter who is glad that her love of fighting helps a village. | attack
+w | Melee | high | 1 | masked avenger @ Town house | A famous avenger who is hunting down her old partners in crime. | attack
+w | Melee | high | 2 | monster hunter @ Village | A great monster hunter who is moved when villagers feel safe near her. | walk
+w | Melee | high | 3 | sword teacher @ Fighting school | A master of dirty tricks who teaches honest people to defend themselves against them. | work
+w | Ranged | low | 1 | caravan guard @ Caravan | A former bandit who knows where bandits hide and keeps the caravan safe. | walk
+w | Ranged | low | 2 | forest warden @ Cabin in the woods | A former poacher who now protects the forest and its animals. | walk
+w | Ranged | low | 3 | night watchman @ Town hall | A watchwoman who likes the quiet nights and guards the town faithfully. | idle
+w | Ranged | high | 1 | monster hunter @ Village | A famous hunter who is learning to help without asking for a reward. | work
+w | Ranged | high | 2 | captain of the guard @ Castle | A captain who is learning to lead her guards with trust instead of fear. | talk
+w | Ranged | high | 3 | trick archer @ Circus | A brilliant archer who loves the applause and never aims at people any more. | work
+w | Magic | low | 1 | witch @ Swamp hut | A former wicked witch who now wants to be a helpful one. | work
+w | Magic | low | 2 | village wizard @ Village | A village wizard who asks before every spell whether it is all right. | talk
+w | Magic | low | 3 | fortune teller @ Market | A fortune teller who used to cheat people and now tells them the truth. | work
+w | Magic | high | 1 | witch @ Swamp hut | A mighty witch who is still feared, but gladly helps all who dare to come. | idle
+w | Magic | high | 2 | magic teacher @ Wizard’s tower | A great magic teacher who warns her students about the mistakes she made. | talk
+w | Magic | high | 3 | curse breaker @ Town house | A master of curses who finds breaking them more fun than casting them. | celebrate
+w | Spirit | low | 1 | curse breaker @ Graveyard | A woman who once disturbed the dead and now helps them rest. | work
+w | Spirit | low | 2 | shrine keeper @ Temple | A shrine keeper who enjoys a quiet life and guards the offerings honestly. | idle
+w | Spirit | low | 3 | pilgrim @ Open road | A pilgrim who visits the places she once harmed to do some good there. | walk
+w | Spirit | high | 1 | curse breaker @ Town house | A great curse breaker who gives hope to people nobody else can help. | work
+w | Spirit | high | 2 | abbot @ Temple | The head of a famous temple who still finds goodness new and exciting. | talk
+w | Spirit | high | 3 | exorcist @ Graveyard | A top exorcist who resists evil spirits easily because she knows their promises. | work
+w | Leadership | low | 1 | sheriff @ Town hall | A sheriff who is learning to be fair and not only strict. | talk
+w | Leadership | low | 2 | night watch sergeant @ Town hall | A sergeant who teaches her watch how criminals think. | work
+w | Leadership | low | 3 | ringmaster @ Circus | A ringmaster who loves being loud and dramatic for a good cause. | work
+w | Leadership | high | 1 | judge @ Town hall | A respected judge who believes in second chances because she got one. | work
+w | Leadership | high | 2 | hospital head @ House of healing | A former gang leader who now runs a great hospital just as firmly. | work
+w | Leadership | high | 3 | prison warden @ Prison | A famous warden who runs a strict prison where people are treated decently. | walk
+w | Negotiation | low | 1 | lawyer @ Town hall | A clever talker who now helps poor people get what is theirs. | work
+w | Negotiation | low | 2 | landlord @ Town house | A landlady who works hard at being fair to her tenants. | talk
+w | Negotiation | low | 3 | flower seller @ Market | A flower seller who enjoys making people happy with something so simple. | work
+w | Negotiation | high | 1 | banker @ Town hall | A former swindler who is now trusted with the whole town’s money. | work
+w | Negotiation | high | 2 | tax collector @ Town hall | A tax collector who sees through every lie because she used to tell them. | work
+w | Negotiation | high | 3 | lawyer @ Town hall | A famous lawyer who is proud that she wins without any threats or bribes. | celebrate
+w | Intimidation | low | 1 | sheriff @ Town hall | A sheriff whose bad reputation is enough to keep the peace. | idle
+w | Intimidation | low | 2 | detective @ Town house | A detective who gets confessions easily but has to be careful not to threaten. | talk
+w | Intimidation | low | 3 | debt collector @ Town house | A debt collector who feels sorry for people and gives them more time. | walk
+w | Intimidation | high | 1 | judge @ Town hall | A judge who is feared by criminals and kind to their victims. | angry
+w | Intimidation | high | 2 | detective @ Town house | A famous detective to whom criminals confess because they are scared of her. | work
+w | Intimidation | high | 3 | masked avenger @ Town house | A feared avenger who enjoys frightening bad people, since that is allowed. | attack
+w | Roguery | low | 1 | pawnbroker @ Shop | A former thief who enjoys running an honest little shop. | talk
+w | Roguery | low | 2 | detective @ Town house | A former thief who finds stolen things and gives them back. | work
+w | Roguery | low | 3 | court jester @ Castle | A jester who plays harmless tricks and likes that nobody suffers from them. | work
+w | Roguery | high | 1 | detective @ Town house | A master thief turned detective whom no thief can escape. | walk
+w | Roguery | high | 2 | masked avenger @ Town house | A master thief who now steals only the proof of other people’s crimes. | work
+w | Roguery | high | 3 | court jester @ Castle | A famous jester who secretly notices plots and protects the king from them. | idle
+w | Lore | low | 1 | detective @ Town house | A detective who loves puzzles and is glad to be on the right side. | work
+w | Lore | low | 2 | novelist @ Town house | A writer of crime novels who knows her subject very well. | work
+w | Lore | low | 3 | relic dealer @ Shop | A relic dealer who tells her customers honestly which pieces are fake. | talk
+w | Lore | high | 1 | detective @ Town house | A great detective who solves the old crimes that everyone has given up on. | work
+w | Lore | high | 2 | judge @ Town hall | A learned judge who loves clear rules about right and wrong. | work
+w | Lore | high | 3 | antique dealer @ Shop | A famous antique dealer who returns stolen pieces to their rightful owners. | work
+w | Doctor | low | 1 | nurse @ House of healing | A nurse whose kindness is a little clumsy, but her patients like her. | work
+w | Doctor | low | 2 | village healer @ Village | A village healer who is happy that people are glad to see her. | walk
+w | Doctor | low | 3 | herbalist @ Swamp hut | A herbalist who lives a quiet life and picks plants for healing, not for poison. | work
+w | Doctor | high | 1 | herbalist @ Swamp hut | A famous poison expert who now saves people who have been poisoned. | work
+w | Doctor | high | 2 | doctor @ House of healing | A great doctor who treats everyone, even her old enemies. | work
+w | Doctor | high | 3 | village healer @ Village | A great healer who gives her help for free and is proud of it. | talk
+w | Alchemy | low | 1 | witch @ Swamp hut | A witch who brews small remedies and has to win her neighbours’ trust. | work
+w | Alchemy | low | 2 | apothecary @ House of healing | An apothecary who checks everything twice because she wants to do it right. | work
+w | Alchemy | low | 3 | candle maker @ Temple | A candle maker who likes living among good people and learning from them. | talk
+w | Alchemy | high | 1 | witch @ Swamp hut | A powerful witch who still laughs wickedly while brewing helpful potions. | celebrate
+w | Alchemy | high | 2 | apothecary @ House of healing | A master of poisons who has become a master of medicine. | work
+w | Alchemy | high | 3 | perfume maker @ Shop | A famous perfume maker who enjoys creating something that is only beautiful. | work
+w | Athletics | low | 1 | builder @ Village | A builder who is tired and content after a day of honest work. | rest
+w | Athletics | low | 2 | masseur @ Hot spring | A strong woman who is learning to use her hands gently. | work
+w | Athletics | low | 3 | messenger @ Post station | A messenger who delivers every letter and never reads one. | walk
+w | Athletics | high | 1 | mountain rescuer @ Mountain hut | A great rescuer who risks her life for strangers and is surprised at herself. | walk
+w | Athletics | high | 2 | juggler @ Circus | A star juggler who loves attention and gets it honestly now. | work
+w | Athletics | high | 3 | masseur @ Hot spring | A famous masseur who knows where it hurts and now makes the pain stop. | work
+w | Survival | low | 1 | lighthouse keeper @ Harbour | A former wrecker of ships who now guides them safely home. | idle
+w | Survival | low | 2 | monster hunter @ Village | A tough hunter who keeps a small village safe and feels at home there. | work
+w | Survival | low | 3 | treasure hunter @ Open road | A treasure hunter who still loves gold but no longer robs anyone for it. | walk
+w | Survival | high | 1 | mountain guide @ Mountain hut | A top guide who is proud that people trust her with their lives. | walk
+w | Survival | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who now shares fairly with her partners. | celebrate
+w | Survival | high | 3 | dragon keeper @ Cave home | A dragon keeper who teaches her dragons good behaviour while learning it herself. | talk
+w | Nature | low | 1 | potion maker @ Laboratory | A potion maker who is pleased when her potions do people good. | work
+w | Nature | low | 2 | herbalist @ Swamp hut | A herbalist who knows the poisonous plants and warns people about them. | talk
+w | Nature | low | 3 | fruit grower @ Farm | A fruit grower who has discovered that she likes sharing her harvest. | work
+w | Nature | high | 1 | potion maker @ Swamp hut | A renowned potion maker who refuses to make anything harmful, whatever people pay. | angry
+w | Nature | high | 2 | rare flower breeder @ Garden cottage | A famous breeder who loves dangerous flowers and takes good care of them. | leisure
+w | Nature | high | 3 | herbalist @ Garden cottage | A great herbalist who happily teaches others everything she knows. | talk
+w | Animal Handling | low | 1 | beekeeper @ Garden cottage | A beekeeper who enjoys a peaceful life and gives honey to her neighbours. | work
+w | Animal Handling | low | 2 | snake charmer @ Circus | A snake charmer who likes snakes because people misjudge them too. | work
+w | Animal Handling | low | 3 | pig breeder @ Farm | A former villain who has grown very fond of her pigs. | work
+w | Animal Handling | high | 1 | dog trainer @ Village | A top dog trainer who has learned that praise works better than fear. | work
+w | Animal Handling | high | 2 | snake charmer @ Market | A famous snake charmer who enjoys giving people a safe little scare. | work
+w | Animal Handling | high | 3 | animal doctor @ Farm | A great animal doctor who is tough with everyone except her patients. | angry
+w | Cooking | low | 1 | prison cook @ Prison | A prison cook who encourages the prisoners to become good as she did. | talk
+w | Cooking | low | 2 | food taster @ Castle | A former poisoner who now protects a noble family from poison. | work
+w | Cooking | low | 3 | baker @ Bakery | A baker who loves her early mornings and her honest work. | work
+w | Cooking | high | 1 | innkeeper @ Tavern | A famous innkeeper who feeds the hungry even when they cannot pay. | work
+w | Cooking | high | 2 | baker @ Bakery | A master baker who is very proud when people praise her bread. | celebrate
+w | Cooking | high | 3 | sweet maker @ Shop | A famous sweet maker whose customers no longer worry about poison. | work
+w | Mining | low | 1 | builder @ Village | A builder who works hard because she wants to belong to the village. | work
+w | Mining | low | 2 | archaeologist @ Old ruins | A former grave robber who now digs carefully and with permission. | work
+w | Mining | low | 3 | stonemason @ Graveyard | A stonemason who makes gravestones and treats the dead with respect. | work
+w | Mining | high | 1 | mine owner @ Manor | A wealthy mine owner who is learning to be generous with her money. | idle
+w | Mining | high | 2 | gem cutter @ Shop | A master gem cutter who loves jewels and is content just to work with them. | work
+w | Mining | high | 3 | archaeologist @ Old ruins | A famous archaeologist who gives her treasures to museums instead of keeping them. | work
+w | Smithing | low | 1 | locksmith @ Shop | A former burglar who shows people how to keep burglars out. | talk
+w | Smithing | low | 2 | enchanter @ Workshop | An enchanter who used to curse objects and now blesses them. | work
+w | Smithing | low | 3 | tinker @ Market | A tinker who repairs pots and likes chatting with honest people. | work
+w | Smithing | high | 1 | goldsmith @ Workshop | A master goldsmith who is happier making jewellery than she was stealing it. | work
+w | Smithing | high | 2 | furnace mage @ Workshop | A mighty fire mage who has learned to control both her fire and her temper. | work
+w | Smithing | high | 3 | bell founder @ Workshop | A great bell founder whose bells warn towns of the danger she once was. | work
+w | Crafting | low | 1 | candle maker @ Temple | A former villain who enjoys simple, quiet work in a holy place. | work
+w | Crafting | low | 2 | shoemaker @ Village | A shoemaker who does honest work and wants every customer to be satisfied. | work
+w | Crafting | low | 3 | puppeteer @ Theatre | A puppeteer who once controlled people and now controls only puppets. | work
+w | Crafting | high | 1 | toymaker @ Shop | A master toymaker who has found a playful side in herself. | leisure
+w | Crafting | high | 2 | architect @ Town house | A famous architect who used to plan evil lairs and now plans homes. | work
+w | Crafting | high | 3 | golem maker @ Wizard’s tower | A great golem maker who tries to teach her golems right from wrong. | talk
+w | Tailoring | low | 1 | maid @ Manor | A maid who is surprised to enjoy serving others after giving orders for years. | walk
+w | Tailoring | low | 2 | clothes mender @ Market | A clothes mender who is glad to help poor people for little money. | work
+w | Tailoring | low | 3 | tailor @ Shop | A tailor who is learning to be patient with difficult customers. | angry
+w | Tailoring | high | 1 | costume maker @ Theatre | A great costume maker who loves drama and is at home in the theatre. | work
+w | Tailoring | high | 2 | tailor @ Shop | A master tailor who works hard to keep the good name she has earned. | work
+w | Tailoring | high | 3 | dressmaker to the rich @ Shop | A dressmaker who once robbed the rich and is now paid well by them. | work
+w | Artistry | low | 1 | actor @ Theatre | An actress who learns how good people feel by playing them. | work
+w | Artistry | low | 2 | clown @ Circus | A clown who is delighted that people laugh when they see her. | work
+w | Artistry | low | 3 | goldsmith @ Workshop | A goldsmith who makes simple wedding rings and is touched by the happy couples. | work
+w | Artistry | high | 1 | actor @ Theatre | A celebrated actress who finally plays heroines and loves every minute. | celebrate
+w | Artistry | high | 2 | novelist @ Town house | A famous novelist whose villains always become good in the end. | work
+w | Artistry | high | 3 | goldsmith @ Workshop | A famous goldsmith who once made perfect fakes and now makes her own designs. | work

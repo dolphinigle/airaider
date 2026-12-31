@@ -1,0 +1,252 @@
+m | Melee | low | 1 | masked avenger @ Town house | A young man who protects his neighbours at night, as his hero would. | attack
+m | Melee | low | 2 | monster hunter @ Open road | An eager man who hunts small monsters and is proud of every one. | celebrate
+m | Melee | low | 3 | sword teacher @ Fighting school | A sword teacher who teaches beginners all the moves he copied from the captain. | work
+m | Melee | high | 1 | masked avenger @ Town house | A famous masked hero who still thinks the captain is much better. | idle
+m | Melee | high | 2 | arena champion @ Arena | A great champion who now has admirers of his own and loves meeting them. | celebrate
+m | Melee | high | 3 | monster hunter @ Open road | A great monster hunter who has finally found his own way to fight. | attack
+m | Ranged | low | 1 | monster hunter @ Open road | A man who trains hard because he wants to be a better monster hunter. | attack
+m | Ranged | low | 2 | trick archer @ Circus | An archer who acts out famous fights in his circus show. | work
+m | Ranged | low | 3 | caravan guard @ Caravan | A caravan guard who tells the travellers about the captain all day long. | talk
+m | Ranged | high | 1 | royal champion @ Castle | A royal champion who can hardly believe that he holds such a post. | idle
+m | Ranged | high | 2 | monster hunter @ Open road | A famous monster hunter who goes wherever people need somebody brave. | walk
+m | Ranged | high | 3 | arena champion @ Arena | An arena champion who loves the cheering and wins in the captain’s style. | celebrate
+m | Magic | low | 1 | enchanter @ Workshop | An enchanter who likes making swords stronger for young adventurers. | work
+m | Magic | low | 2 | stage magician @ Circus | A cheerful magician who plays a great hero in his circus act. | work
+m | Magic | low | 3 | village wizard @ Village | A village wizard who is happy that people come to him for help. | talk
+m | Magic | high | 1 | archmage @ Wizard’s tower | A great archmage who finds it strange that students now copy him. | idle
+m | Magic | high | 2 | stage magician @ Theatre | A famous magician who brings old heroic tales to life on stage. | work
+m | Magic | high | 3 | enchanter @ Workshop | A master enchanter who is proud that real heroes carry his weapons. | celebrate
+m | Spirit | low | 1 | pilgrim @ Open road | A pilgrim who visits all the places where heroes did brave things. | walk
+m | Spirit | low | 2 | gravekeeper @ Graveyard | A gravekeeper who looks after the graves of soldiers and knows their stories. | idle
+m | Spirit | low | 3 | shrine keeper @ Temple | A shrine keeper who loves telling visitors about the hero of his shrine. | talk
+m | Spirit | high | 1 | pilgrim @ Open road | A famous pilgrim who walks to find out who he is himself. | walk
+m | Spirit | high | 2 | cult leader @ Old ruins | A man whose great admiration for the captain has turned into a cult. | talk
+m | Spirit | high | 3 | ghost keeper @ Graveyard | A ghost keeper who is delighted to talk with the heroes of old. | talk
+m | Leadership | low | 1 | theatre owner @ Theatre | A theatre owner who puts on plays about the company’s battles. | work
+m | Leadership | low | 2 | drill sergeant @ Fighting school | An excited drill sergeant who praises his recruits more than he scolds them. | celebrate
+m | Leadership | low | 3 | sheriff @ Town hall | A small-town sheriff who asks himself what the captain would do. | idle
+m | Leadership | high | 1 | theatre owner @ Theatre | The owner of a famous theatre who loves seeing crowds cheer for heroes. | celebrate
+m | Leadership | high | 2 | drill sergeant @ Fighting school | A famous drill sergeant who trains everybody the way the captain trained him. | work
+m | Leadership | high | 3 | captain of the guard @ Castle | A captain of the guard who learns how heavy it is to lead. | rest
+m | Negotiation | low | 1 | guild receptionist @ Town hall | A receptionist who loves meeting adventurers and hearing about their jobs. | talk
+m | Negotiation | low | 2 | barkeep @ Tavern | A friendly barkeep who tells every guest about the captain’s fights. | talk
+m | Negotiation | low | 3 | auctioneer @ Market | An excitable auctioneer who makes everything he sells sound amazing. | work
+m | Negotiation | high | 1 | innkeeper @ Tavern | An innkeeper whose famous inn is a meeting place for adventurers. | work
+m | Negotiation | high | 2 | antique dealer @ Shop | An antique dealer who finds it hard to part with the swords of heroes. | idle
+m | Negotiation | high | 3 | auctioneer @ Market | A famous auctioneer who enjoys his work and talks faster than anyone. | work
+m | Intimidation | low | 1 | masked avenger @ Town house | A man who scares thieves away by copying the captain’s stern voice. | angry
+m | Intimidation | low | 2 | arena announcer @ Arena | An arena announcer who is the biggest fan of every fighter. | celebrate
+m | Intimidation | low | 3 | drill sergeant @ Fighting school | A friendly drill sergeant who has to work hard at being strict. | angry
+m | Intimidation | high | 1 | masked avenger @ Town house | A feared avenger who wants good people to feel safe. | attack
+m | Intimidation | high | 2 | arena trainer @ Arena | A great arena trainer who believes in his fighters more than they do. | work
+m | Intimidation | high | 3 | ringmaster @ Circus | A famous ringmaster who truly admires everybody in his circus. | work
+m | Roguery | low | 1 | masked avenger @ Town house | A masked man who enjoys his secret life but longs to talk about it. | idle
+m | Roguery | low | 2 | relic dealer @ Shop | A relic dealer who sells things that once belonged to heroes. | talk
+m | Roguery | low | 3 | treasure hunter @ Old ruins | A treasure hunter who wants an adventure of his own to tell. | walk
+m | Roguery | high | 1 | masked avenger @ Town house | A legendary avenger who is surprised that people now tell stories about him. | idle
+m | Roguery | high | 2 | treasure hunter @ Open road | A famous treasure hunter who follows the paths of great adventurers. | walk
+m | Roguery | high | 3 | detective @ Town house | A great detective who notices everything because he always watched people closely. | work
+m | Lore | low | 1 | storyteller @ Tavern | A storyteller who knows the captain’s fights by heart and tells them nightly. | talk
+m | Lore | low | 2 | novelist @ Town house | A novelist whose heroes always turn out just like the captain. | work
+m | Lore | low | 3 | archaeologist @ Old ruins | An archaeologist who digs for traces of heroes nobody remembers. | work
+m | Lore | high | 1 | historian @ Library | A great historian who writes down brave deeds so they are not forgotten. | work
+m | Lore | high | 2 | novelist @ Town house | A famous novelist who is shy when readers admire him. | idle
+m | Lore | high | 3 | treasure hunter @ Old ruins | A treasure hunter who finds the lost places from his favourite old legends. | celebrate
+m | Doctor | low | 1 | ship’s doctor @ Ship | A ship’s doctor who tries to stay as calm as the captain. | work
+m | Doctor | low | 2 | nurse @ House of healing | A nurse who cheers up his patients with stories of brave people. | talk
+m | Doctor | low | 3 | masseur @ Hot spring | A masseur who likes looking after tired fighters and hearing their stories. | work
+m | Doctor | high | 1 | mountain rescuer @ Mountain hut | A mountain rescuer who has become the brave person he wanted to be. | walk
+m | Doctor | high | 2 | surgeon @ House of healing | A great surgeon who still feels that he must get better. | work
+m | Doctor | high | 3 | royal physician @ Castle | A royal physician who is still starstruck by the royal family. | talk
+m | Alchemy | low | 1 | firework maker @ Laboratory | An excitable man who loves making fireworks for village feasts. | celebrate
+m | Alchemy | low | 2 | potion maker @ Laboratory | A potion maker who is glad to help adventurers get home safely. | work
+m | Alchemy | low | 3 | brewer @ Tavern | A brewer who makes the kind of beer the captain likes. | work
+m | Alchemy | high | 1 | firework maker @ Laboratory | A famous firework maker who shows great battles in the night sky. | work
+m | Alchemy | high | 2 | potion maker @ Laboratory | A master potion maker who started out wanting to be stronger himself. | work
+m | Alchemy | high | 3 | brewer @ Tavern | A master brewer who names his best beers after heroes. | rest
+m | Athletics | low | 1 | wrestling coach @ Fighting school | A wrestling coach who is his wrestlers’ loudest supporter. | celebrate
+m | Athletics | low | 2 | messenger @ Post station | A fast messenger who feels important when he carries urgent news. | walk
+m | Athletics | low | 3 | acrobat @ Circus | An acrobat who turned the captain’s fighting moves into a show. | work
+m | Athletics | high | 1 | wrestling champion @ Arena | A wrestling champion who keeps training because he never feels good enough. | work
+m | Athletics | high | 2 | mountain rescuer @ Mountain hut | A mountain rescuer who is always the first to go out and help. | walk
+m | Athletics | high | 3 | strongman @ Circus | A famous strongman who loves it when the crowd admires him. | celebrate
+m | Survival | low | 1 | monster hunter @ Open road | A monster hunter who learns to rely on himself without the captain. | walk
+m | Survival | low | 2 | treasure hunter @ Open road | A treasure hunter who finds little but enjoys living like an adventurer. | rest
+m | Survival | low | 3 | guide @ Caravan | A talkative guide who shows travellers where famous battles were fought. | talk
+m | Survival | high | 1 | monster hunter @ Open road | A great monster hunter who has a young follower of his own. | talk
+m | Survival | high | 2 | explorer @ Open road | A famous explorer who goes where even his heroes have never been. | walk
+m | Survival | high | 3 | royal huntsman @ Castle | A royal huntsman who is proud to serve but misses the company. | idle
+m | Nature | low | 1 | forest warden @ Cabin in the woods | A forest warden who finds that he likes the quiet. | rest
+m | Nature | low | 2 | falconer @ Castle | A falconer who admires his falcons for being so fearless. | work
+m | Nature | low | 3 | coconut picker @ Fishing village | A coconut picker who is happy that the villagers admire his climbing. | celebrate
+m | Nature | high | 1 | royal huntsman @ Castle | A royal huntsman who protects the villages around the castle from wild beasts. | walk
+m | Nature | high | 2 | falconer @ Castle | A master falconer who has learned to be calm for his birds. | work
+m | Nature | high | 3 | rare flower breeder @ Garden cottage | A famous flower breeder who names his new flowers after brave people. | work
+m | Animal Handling | low | 1 | falconer @ Castle | A falconer who gets excited every time his falcon comes back. | celebrate
+m | Animal Handling | low | 2 | horse breeder @ Ranch | A horse breeder who wants to raise a horse fit for a hero. | work
+m | Animal Handling | low | 3 | coach driver @ Post station | A coach driver whose passengers have to hear all about the captain. | talk
+m | Animal Handling | high | 1 | griffin keeper @ Beast yard | A griffin keeper who needed all his courage to win their trust. | work
+m | Animal Handling | high | 2 | racehorse trainer @ Ranch | A great racehorse trainer who cheers loudly for his horses. | celebrate
+m | Animal Handling | high | 3 | dragon keeper @ Beast yard | A dragon keeper who still cannot believe how amazing his dragons are. | work
+m | Cooking | low | 1 | barkeep @ Tavern | A barkeep who cooks simple food and enjoys his guests’ adventure stories. | rest
+m | Cooking | low | 2 | innkeeper @ Tavern | An innkeeper who has filled his small inn with memories of the company. | idle
+m | Cooking | low | 3 | ship’s cook @ Ship | A ship’s cook who admires the sailors and is proud to feed them. | work
+m | Cooking | high | 1 | innkeeper @ Tavern | An innkeeper who is famous for the meals the company used to eat. | work
+m | Cooking | high | 2 | ship’s cook @ Ship | A famous ship’s cook who has found a new captain to admire. | talk
+m | Cooking | high | 3 | palace cook @ Castle | A palace cook who learned by copying others and now cooks his own way. | work
+m | Mining | low | 1 | sculptor @ Art studio | A sculptor who makes small statues of heroes for ordinary people. | work
+m | Mining | low | 2 | treasure hunter @ Old ruins | A treasure hunter who tries to be brave in the dark ruins. | walk
+m | Mining | low | 3 | archaeologist @ Old ruins | An archaeologist who gets excited about every little thing he digs up. | celebrate
+m | Mining | high | 1 | sculptor @ Art studio | A famous sculptor who has carved the captain many times. | work
+m | Mining | high | 2 | treasure hunter @ Open road | A famous treasure hunter who is always looking for the next great adventure. | walk
+m | Mining | high | 3 | archaeologist @ Old ruins | A great archaeologist who proves that the heroes of old legends were real. | work
+m | Smithing | low | 1 | weaponsmith @ Workshop | A weaponsmith who makes good copies of famous swords. | work
+m | Smithing | low | 2 | enchanter @ Workshop | An enchanter who likes giving young fighters a little more courage. | talk
+m | Smithing | low | 3 | blacksmith @ Village | A village blacksmith who learns that useful work is something to be proud of. | work
+m | Smithing | high | 1 | weaponsmith @ Workshop | A great weaponsmith who wants to make a sword worthy of the captain. | work
+m | Smithing | high | 2 | royal swordsmith @ Castle | A royal swordsmith who loves meeting the knights who carry his swords. | talk
+m | Smithing | high | 3 | enchanter @ Workshop | A famous enchanter who works too hard because he wants to be the best. | rest
+m | Crafting | low | 1 | puppeteer @ Theatre | A puppeteer who plays the captain’s adventures with his puppets. | work
+m | Crafting | low | 2 | toymaker @ Shop | A toymaker who makes wooden heroes and is as excited as his customers. | work
+m | Crafting | low | 3 | stonemason @ Workshop | A stonemason who copied his master at first and now trusts his own hands. | work
+m | Crafting | high | 1 | stonemason @ Workshop | A master stonemason who builds monuments to brave people. | work
+m | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who has never lost his love of heroes. | leisure
+m | Crafting | high | 3 | bowyer @ Workshop | A master bowyer who is proud when great archers praise his bows. | celebrate
+m | Tailoring | low | 1 | flag and sail maker @ Harbour | A flag maker who remembers how proud he was of the company’s flag. | work
+m | Tailoring | low | 2 | tailor @ Shop | A tailor who still dresses exactly like the captain. | idle
+m | Tailoring | low | 3 | hat maker @ Shop | A hat maker who tells every customer that they look amazing. | talk
+m | Tailoring | high | 1 | tapestry weaver @ Castle | A great weaver who shows the captain’s battles in his tapestries. | work
+m | Tailoring | high | 2 | costume maker @ Theatre | A famous costume maker who loves turning actors into heroes. | work
+m | Tailoring | high | 3 | flag and sail maker @ Harbour | A master flag maker whose flags give soldiers courage. | work
+m | Artistry | low | 1 | arena announcer @ Arena | An announcer who gets so excited that he forgets to breathe. | talk
+m | Artistry | low | 2 | storyteller @ Tavern | A storyteller who makes the captain a little greater every time. | work
+m | Artistry | low | 3 | actor @ Theatre | An actor who gets to play the hero in a small theatre. | work
+m | Artistry | high | 1 | novelist @ Town house | A famous novelist who writes about the captain and worries about doing it well. | work
+m | Artistry | high | 2 | sculptor @ Art studio | A great sculptor who now sees that heroes are ordinary people too. | idle
+m | Artistry | high | 3 | actor @ Theatre | A famous actor who is so good because he always loved copying people. | work
+w | Melee | low | 1 | masked avenger @ Town house | A young woman who is a hero at night and very tired by day. | rest
+w | Melee | low | 2 | monster hunter @ Open road | A monster hunter who fights just as she saw the captain do it. | attack
+w | Melee | low | 3 | sword teacher @ Fighting school | A sword teacher who is patient because she was once a beginner too. | work
+w | Melee | high | 1 | monster hunter @ Open road | A famous monster hunter who still tells everybody about the captain’s fights instead. | talk
+w | Melee | high | 2 | royal champion @ Arena | A royal champion who trains every day to deserve her title. | attack
+w | Melee | high | 3 | masked avenger @ Town house | A great masked hero who has started to inspire others. | celebrate
+w | Ranged | low | 1 | trick archer @ Circus | A trick archer who loves to hear the crowd gasp. | celebrate
+w | Ranged | low | 2 | monster hunter @ Village | A monster hunter who is the hero of one small village. | idle
+w | Ranged | low | 3 | bowyer @ Workshop | A bowyer who builds her bows just like the ones the company used. | work
+w | Ranged | high | 1 | monster hunter @ Open road | A great monster hunter who now trusts herself more than her hero’s example. | attack
+w | Ranged | high | 2 | shooting champion @ Arena | A shooting champion who thanks the captain after every win. | celebrate
+w | Ranged | high | 3 | archery teacher @ Fighting school | A famous archery teacher who tells her students not to copy her. | work
+w | Magic | low | 1 | enchanter @ Workshop | An enchanter who is happy to have a small part in others’ adventures. | work
+w | Magic | low | 2 | stage magician @ Theatre | A magician who learned her tricks by watching the best very closely. | work
+w | Magic | low | 3 | curse breaker @ Graveyard | A curse breaker who is often scared but does it anyway. | work
+w | Magic | high | 1 | court wizard @ Castle | A court wizard who greatly admires the queen she serves. | talk
+w | Magic | high | 2 | stage magician @ Theatre | A famous magician who enjoys being the one everybody looks at. | celebrate
+w | Magic | high | 3 | archmage @ Wizard’s tower | An archmage who worked hard to become as great as her hero. | work
+w | Spirit | low | 1 | pilgrim @ Open road | A pilgrim who tells everybody she meets on the road about the captain. | talk
+w | Spirit | low | 2 | exorcist @ Graveyard | An exorcist who faces ghosts bravely, as she thinks a hero should. | work
+w | Spirit | low | 3 | shrine keeper @ Sacred grove | A shrine keeper who finds peace in a simple and quiet life. | rest
+w | Spirit | high | 1 | cult leader @ Old ruins | A cult leader whose followers all want to be like the captain. | work
+w | Spirit | high | 2 | pilgrim @ Open road | A well-known pilgrim who has met many brave people on her way. | walk
+w | Spirit | high | 3 | necromancer @ Graveyard | A great necromancer who calls up dead heroes to hear their old stories. | work
+w | Leadership | low | 1 | theatre owner @ Theatre | A theatre owner who only wants to show plays with brave heroes. | talk
+w | Leadership | low | 2 | drill sergeant @ Fighting school | A drill sergeant who gives her recruits the captain’s old speeches. | work
+w | Leadership | low | 3 | caravan leader @ Caravan | A caravan leader who is slowly learning to make her own decisions. | walk
+w | Leadership | high | 1 | arena trainer @ Arena | A famous arena trainer who is happier with her fighters’ wins than her own. | celebrate
+w | Leadership | high | 2 | theatre owner @ Theatre | A famous theatre owner who admires her actors and tells them so. | talk
+w | Leadership | high | 3 | captain of the guard @ Castle | A captain of the guard who leads the way her own captain did. | work
+w | Negotiation | low | 1 | guild receptionist @ Town hall | A receptionist who gives new adventurers courage before their first job. | work
+w | Negotiation | low | 2 | innkeeper @ Tavern | An innkeeper who lets adventurers pay for their beds with stories. | leisure
+w | Negotiation | low | 3 | shopkeeper @ Shop | A shopkeeper who sells adventuring gear and gives plenty of advice with it. | talk
+w | Negotiation | high | 1 | innkeeper @ Tavern | The owner of a famous inn who treats every guest like a hero. | work
+w | Negotiation | high | 2 | envoy @ Castle | A great envoy who wins people over because she honestly admires them. | work
+w | Negotiation | high | 3 | antique dealer @ Shop | An antique dealer who knows the story behind every old weapon she sells. | talk
+w | Intimidation | low | 1 | arena announcer @ Arena | A loud announcer who loves having the best seat at every fight. | work
+w | Intimidation | low | 2 | masked avenger @ Town house | A masked avenger who acts tough but is nervous every time. | idle
+w | Intimidation | low | 3 | sheriff @ Town hall | A sheriff who gets angry when strong people pick on weak ones. | angry
+w | Intimidation | high | 1 | masked avenger @ Town house | An avenger so feared that criminals run when they see her mask. | attack
+w | Intimidation | high | 2 | captain of the guard @ Castle | A strict captain of the guard who expects as much courage as she shows. | angry
+w | Intimidation | high | 3 | drill sergeant @ Fighting school | A feared drill sergeant who wants to turn every recruit into a hero. | angry
+w | Roguery | low | 1 | masked avenger @ Town house | A masked avenger who wants to do good without any thanks. | walk
+w | Roguery | low | 2 | relic dealer @ Shop | A relic dealer who believes every story about the things she buys. | celebrate
+w | Roguery | low | 3 | detective @ Town house | A detective who is good at finding out everything about people. | work
+w | Roguery | high | 1 | masked avenger @ Town house | A famous avenger who is glad that nobody knows it is her. | leisure
+w | Roguery | high | 2 | pirate @ Ship | A famous pirate who lives the adventures she used to only hear about. | celebrate
+w | Roguery | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who looks for the lost weapons of heroes. | work
+w | Lore | low | 1 | storyteller @ Tavern | A storyteller who gets so excited that she acts out every fight. | celebrate
+w | Lore | low | 2 | novelist @ Town house | A novelist who is writing a long book about her years in the company. | work
+w | Lore | low | 3 | relic dealer @ Shop | A relic dealer who would rather talk about her relics than sell them. | talk
+w | Lore | high | 1 | historian @ Library | A great historian who learns that her heroes also made mistakes. | work
+w | Lore | high | 2 | novelist @ Town house | A novelist whose books about the captain are loved all over the world. | celebrate
+w | Lore | high | 3 | explorer @ Ship | A famous explorer who grew up on travel stories and now lives them. | idle
+w | Doctor | low | 1 | nurse @ House of healing | A nurse who admires how brave her patients are. | work
+w | Doctor | low | 2 | ship’s doctor @ Ship | A ship’s doctor who enjoys the sea and the sailors’ tall tales. | leisure
+w | Doctor | low | 3 | village healer @ Village | A village healer who finds that helping people makes her feel like a hero. | work
+w | Doctor | high | 1 | mountain rescuer @ Mountain hut | A mountain rescuer who never leaves anybody behind, as the captain taught her. | walk
+w | Doctor | high | 2 | nurse @ House of healing | A famous nurse who teaches others and gives them confidence. | talk
+w | Doctor | high | 3 | surgeon @ House of healing | A great surgeon who is proud to save the lives of brave soldiers. | work
+w | Alchemy | low | 1 | firework maker @ Laboratory | A firework maker who likes her fireworks loud, bright and exciting. | work
+w | Alchemy | low | 2 | potion maker @ Laboratory | A potion maker who still tries to brew a potion for courage. | work
+w | Alchemy | low | 3 | food taster @ Castle | A food taster who is proud to do something brave every day. | idle
+w | Alchemy | high | 1 | firework maker @ Laboratory | A famous firework maker who is as thrilled as the crowd every time. | celebrate
+w | Alchemy | high | 2 | potion maker @ Laboratory | A great potion maker whose potions are carried by heroes everywhere. | work
+w | Alchemy | high | 3 | perfume maker @ Shop | A famous perfume maker who creates scents that make people feel brave. | work
+w | Athletics | low | 1 | wrestling coach @ Fighting school | A wrestling coach who trains even harder than her students. | work
+w | Athletics | low | 2 | acrobat @ Circus | An acrobat who is happy to be part of a company again. | work
+w | Athletics | low | 3 | wanderer @ Open road | A wanderer who visits the places where the captain once fought. | walk
+w | Athletics | high | 1 | wrestling champion @ Arena | A wrestling champion who hopes the captain will see her fight one day. | celebrate
+w | Athletics | high | 2 | mountain rescuer @ Mountain hut | A great mountain rescuer who learned that heroes need rest too. | rest
+w | Athletics | high | 3 | acrobat @ Circus | A famous acrobat who invents moves that others now try to copy. | work
+w | Survival | low | 1 | monster hunter @ Village | A monster hunter who tells the villagers about each hunt with great excitement. | talk
+w | Survival | low | 2 | wanderer @ Open road | A wanderer who is finding out what she likes when nobody leads her. | walk
+w | Survival | low | 3 | mountain guide @ Mountain hut | A mountain guide who encourages people who think they cannot reach the top. | talk
+w | Survival | high | 1 | monster hunter @ Village | A great monster hunter who chose to stay and protect one village. | attack
+w | Survival | high | 2 | treasure hunter @ Old ruins | A treasure hunter who is brave but takes too many risks. | celebrate
+w | Survival | high | 3 | griffin keeper @ Beast yard | A griffin keeper who admires her griffins as much as any hero. | talk
+w | Nature | low | 1 | forest warden @ Cabin in the woods | A forest warden who likes her work but misses having someone to talk to. | idle
+w | Nature | low | 2 | falconer @ Castle | A falconer who loves showing visitors what her falcons can do. | work
+w | Nature | low | 3 | flower seller @ Market | A cheerful flower seller who has a kind word for everybody. | talk
+w | Nature | high | 1 | royal huntsman @ Castle | A royal huntsman who is happy to have earned the respect of the court. | idle
+w | Nature | high | 2 | falconer @ Castle | A great falconer who learns from her birds instead of from heroes. | work
+w | Nature | high | 3 | rare flower breeder @ Garden cottage | A famous flower breeder who has found something that is truly her own. | leisure
+w | Animal Handling | low | 1 | riding teacher @ Ranch | A riding teacher who praises her students for every small success. | celebrate
+w | Animal Handling | low | 2 | pigeon keeper @ Post station | A pigeon keeper who thinks of her pigeons as brave little heroes. | work
+w | Animal Handling | low | 3 | stable master @ Castle | A stable master who is thrilled to look after the knights’ horses. | work
+w | Animal Handling | high | 1 | dragon keeper @ Beast yard | A dragon keeper who has the brave life she always dreamed of. | work
+w | Animal Handling | high | 2 | falconer @ Castle | A famous falconer who finally has the patience she never had before. | idle
+w | Animal Handling | high | 3 | riding teacher @ Ranch | A great riding teacher who trains the knights she used to admire. | talk
+w | Cooking | low | 1 | barkeep @ Tavern | A barkeep who loves it when old fighters visit her tavern. | celebrate
+w | Cooking | low | 2 | food taster @ Castle | A food taster who enjoys good meals and feels brave eating them. | leisure
+w | Cooking | low | 3 | maid @ Castle | A castle maid who adores her lady and copies how she walks and talks. | walk
+w | Cooking | high | 1 | innkeeper @ Tavern | An innkeeper whose cooking is famous and who works from morning to night. | work
+w | Cooking | high | 2 | cake maker @ Bakery | A famous cake maker who decorates her cakes with scenes from heroic tales. | work
+w | Cooking | high | 3 | feast master @ Castle | A feast master who loves preparing feasts for returning heroes. | work
+w | Mining | low | 1 | sculptor @ Art studio | A sculptor who tries again and again to get the captain’s face right. | work
+w | Mining | low | 2 | treasure hunter @ Open road | A treasure hunter who is having fun, even when she finds nothing. | walk
+w | Mining | low | 3 | stonemason @ Graveyard | A stonemason who carves gravestones with care for the fallen. | work
+w | Mining | high | 1 | sculptor @ Art studio | A famous sculptor who makes great statues of forgotten heroes. | work
+w | Mining | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who is proud to be known for her own deeds. | idle
+w | Mining | high | 3 | archaeologist @ Library | A great archaeologist who loves giving talks about ancient warriors. | talk
+w | Smithing | low | 1 | weaponsmith @ Castle | A weaponsmith who is happy to repair the swords of real knights. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | A goldsmith who likes making medals for brave people. | work
+w | Smithing | low | 3 | enchanter @ Workshop | An enchanter who tries all her enchanted swords herself, just like a hero. | attack
+w | Smithing | high | 1 | royal swordsmith @ Castle | A royal swordsmith who is nervous because great heroes depend on her blades. | work
+w | Smithing | high | 2 | weaponsmith @ Workshop | A famous weaponsmith who knows how every great hero likes to fight. | talk
+w | Smithing | high | 3 | goldsmith @ Workshop | A great goldsmith who makes the trophies that champions dream of. | work
+w | Crafting | low | 1 | puppeteer @ Market | A puppeteer who does all the voices and enjoys the villains too. | work
+w | Crafting | low | 2 | bowyer @ Workshop | A bowyer who likes helping new archers find the right bow. | talk
+w | Crafting | low | 3 | toymaker @ Workshop | A toymaker who makes little figures of everybody in the company. | work
+w | Crafting | high | 1 | stonemason @ Workshop | A great stonemason who was once impatient and now does careful work. | work
+w | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who sells toy swords and shows everybody how to use them. | attack
+w | Crafting | high | 3 | bowyer @ Workshop | A master bowyer who is happy making bows instead of being the hero. | work
+w | Tailoring | low | 1 | maid @ Castle | A castle maid who is proud to mend the clothes of brave knights. | work
+w | Tailoring | low | 2 | tailor @ Shop | A tailor who has stopped copying the captain and found her own style. | leisure
+w | Tailoring | low | 3 | flag and sail maker @ Harbour | A flag maker who feels proud when a ship sails under her flag. | celebrate
+w | Tailoring | high | 1 | tapestry weaver @ Castle | A great weaver who spends years on a single picture of a famous battle. | work
+w | Tailoring | high | 2 | costume maker @ Theatre | A famous costume maker who knows exactly what a hero should look like. | work
+w | Tailoring | high | 3 | court tailor @ Castle | A court tailor who made the captain’s way of dressing popular at court. | talk
+w | Artistry | low | 1 | novelist @ Town house | A novelist who writes simple adventure stories and enjoys every page. | work
+w | Artistry | low | 2 | arena announcer @ Arena | An arena announcer who makes unknown fighters feel like great heroes. | talk
+w | Artistry | low | 3 | sculptor @ Art studio | A sculptor who only makes heroes, although customers ask for other things. | work
+w | Artistry | high | 1 | court painter @ Castle | A court painter who makes everybody look as great as she sees them. | work
+w | Artistry | high | 2 | actor @ Theatre | A famous actress who plays the captain on stage every night. | work
+w | Artistry | high | 3 | tapestry weaver @ Castle | A master weaver who is happy that brave deeds live on in her work. | idle

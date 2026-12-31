@@ -1,0 +1,252 @@
+m | Melee | low | 1 | bouncer @ Tavern | A scary-looking man who keeps the peace just by standing at the door. | idle
+m | Melee | low | 2 | retiree @ Ranch | A gruff old fighter who enjoys a quiet life among small animals. | rest
+m | Melee | low | 3 | monster hunter @ Village | A gruff man who keeps a small village safe because he cares about it. | attack
+m | Melee | high | 1 | drill sergeant @ Fighting school | A feared teacher who is strict because he wants his recruits to live. | angry
+m | Melee | high | 2 | weaponsmith @ Workshop | A famous swordsman who now makes fine weapons and likes working alone. | idle
+m | Melee | high | 3 | retiree @ Ranch | A famous fighter who has put down his sword and is glad of it. | leisure
+m | Ranged | low | 1 | falconer @ Beast yard | A gruff man who is very gentle with his birds. | idle
+m | Ranged | low | 2 | gatekeeper @ Castle | A man whose face alone keeps trouble away from the gate. | idle
+m | Ranged | low | 3 | forest warden @ Cabin in the woods | A gruff man who protects the small animals of the forest from poachers. | walk
+m | Ranged | high | 1 | falconer @ Beast yard | A famous falconer who loves his birds and will not admit it. | talk
+m | Ranged | high | 2 | archery teacher @ Fighting school | A great archer whose students fear him first and like him later. | work
+m | Ranged | high | 3 | monster hunter @ Village | A famous hunter who shoots monsters so that weaker creatures can live in peace. | attack
+m | Magic | low | 1 | furnace mage @ Workshop | A man of few words who likes keeping the furnace burning. | work
+m | Magic | low | 2 | curse breaker @ Graveyard | A frightening man who frees people from curses and brushes off their thanks. | talk
+m | Magic | low | 3 | village wizard @ Village | A scary-looking wizard who helps his neighbours with their small troubles. | work
+m | Magic | high | 1 | necromancer @ Graveyard | A feared necromancer who is kind to the dead he wakes. | work
+m | Magic | high | 2 | golem maker @ Laboratory | A great golem maker who secretly likes his smallest golems best. | work
+m | Magic | high | 3 | furnace mage @ Workshop | A master of fire who is proud of his work and hates being praised. | angry
+m | Spirit | low | 1 | ghost keeper @ Graveyard | A gruff man who keeps lonely ghosts company. | talk
+m | Spirit | low | 2 | druid @ Sacred grove | A grim-looking druid who is at peace among the small creatures of the grove. | rest
+m | Spirit | low | 3 | bell ringer @ Temple | A gruff man who likes ringing the bell where nobody stares at his face. | idle
+m | Spirit | high | 1 | ghost keeper @ Graveyard | A famous ghost keeper who is moved by the ghosts’ stories and hides his tears. | idle
+m | Spirit | high | 2 | druid @ Sacred grove | A great druid who guards his grove fiercely and cares for everything living in it. | angry
+m | Spirit | high | 3 | exorcist @ Graveyard | A great exorcist who looks terrifying but sends spirits off gently. | work
+m | Leadership | low | 1 | sheriff @ Town hall | A stern sheriff who looks harder on people than he really is. | talk
+m | Leadership | low | 2 | farm overseer @ Farm | A gruff overseer who takes good care of his workers and their animals. | work
+m | Leadership | low | 3 | ringmaster @ Circus | A gruff man who runs a little circus and thinks of it as his family. | work
+m | Leadership | high | 1 | prison warden @ Prison | A feared warden who treats his prisoners better than anybody expects. | walk
+m | Leadership | high | 2 | drill sergeant @ Fighting school | A famous sergeant who is secretly proud of every soldier he trains. | work
+m | Leadership | high | 3 | ringmaster @ Circus | The gruff head of a great circus who makes sure its animals are treated well. | talk
+m | Negotiation | low | 1 | flower seller @ Market | A scary-looking man who sells flowers and is shy about liking them. | idle
+m | Negotiation | low | 2 | toll collector @ Post station | A man of few words whom everybody pays without arguing. | idle
+m | Negotiation | low | 3 | pawnbroker @ Shop | A stern pawnbroker who is too soft on people in need. | work
+m | Negotiation | high | 1 | tax collector @ Town hall | A feared tax collector who is hard on the rich and easy on the poor. | angry
+m | Negotiation | high | 2 | innkeeper @ Tavern | A gruff innkeeper whose famous inn is loved for how well he treats guests. | talk
+m | Negotiation | high | 3 | antique dealer @ Shop | A great dealer who gets good prices because nobody dares to haggle. | work
+m | Intimidation | low | 1 | bouncer @ Tavern | A man who scares off troublemakers and sees that everyone else gets home safe. | angry
+m | Intimidation | low | 2 | ringmaster @ Circus | A frightening ringmaster whose audience slowly learns that he is harmless. | talk
+m | Intimidation | low | 3 | night watch sergeant @ Town hall | A grim sergeant who likes the quiet streets and the stray cats at night. | walk
+m | Intimidation | high | 1 | beast tamer @ Beast yard | A famous tamer who looks fierce but wins his beasts over with kindness. | work
+m | Intimidation | high | 2 | drill sergeant @ Fighting school | A sergeant who shouts all day and worries about his recruits all night. | angry
+m | Intimidation | high | 3 | detective @ Town house | A famous detective to whom people confess as soon as they see his face. | idle
+m | Roguery | low | 1 | pawnbroker @ Shop | A shady-looking pawnbroker who is actually honest and fair. | idle
+m | Roguery | low | 2 | masked avenger @ Town house | A gruff man who defends the weak and wants nobody to know it. | attack
+m | Roguery | low | 3 | gem hunter @ Mining town | A gruff man who likes searching for small, pretty stones by himself. | leisure
+m | Roguery | high | 1 | masked avenger @ Town house | A famous masked hero who is happy that nobody sees his face. | attack
+m | Roguery | high | 2 | stage magician @ Circus | A grim magician whose best tricks are done with small, cute animals. | work
+m | Roguery | high | 3 | pirate @ Ship | A dreaded pirate who would do anything for his crew. | talk
+m | Lore | low | 1 | librarian @ Library | A glaring librarian who has the quietest library around and enjoys it. | work
+m | Lore | low | 2 | postmaster @ Post station | A gruff postmaster who really cares that every letter arrives. | work
+m | Lore | low | 3 | novelist @ Garden cottage | A gruff man who writes sweet love stories under another name. | work
+m | Lore | high | 1 | monster scholar @ Beast yard | A great scholar who proves that scary-looking monsters are often gentle. | work
+m | Lore | high | 2 | judge @ Town hall | A stern judge who is known for being fair and quietly merciful. | talk
+m | Lore | high | 3 | novelist @ Garden cottage | A famous writer of sad books who denies crying over them. | rest
+m | Doctor | low | 1 | animal doctor @ Village | A scary man whom people avoid but animals trust at once. | work
+m | Doctor | low | 2 | herbalist @ Garden cottage | A gruff herbalist who likes tending his small plants in peace. | leisure
+m | Doctor | low | 3 | masseur @ Hot spring | A frightening masseur whose customers are nervous until he starts. | work
+m | Doctor | high | 1 | animal doctor @ Farm | A famous animal doctor who cannot hide how much he cares for his patients. | work
+m | Doctor | high | 2 | doctor @ House of healing | A great doctor who scolds his patients because he worries about them. | angry
+m | Doctor | high | 3 | mountain rescuer @ Mountain hut | A famous rescuer who never speaks of his own injuries. | rest
+m | Alchemy | low | 1 | herbalist @ Garden cottage | A gruff man who makes simple remedies and is gentle with the sick. | work
+m | Alchemy | low | 2 | candle maker @ Workshop | A rough-looking man who enjoys making small, pretty candles. | work
+m | Alchemy | low | 3 | moonshiner @ Cabin in the woods | A gruff man who makes strong drink and likes being left alone. | rest
+m | Alchemy | high | 1 | herbalist @ Garden cottage | A famous herbalist whose medicines help many, though he hates being thanked. | idle
+m | Alchemy | high | 2 | perfume maker @ Shop | A scary-looking man who makes the most delicate perfumes in the world. | work
+m | Alchemy | high | 3 | potion maker @ Swamp hut | A great potion maker who is feared in the swamp but helps whoever comes. | work
+m | Athletics | low | 1 | gravekeeper @ Graveyard | A grim man who tends the graves with care and enjoys the quiet. | idle
+m | Athletics | low | 2 | strongman @ Circus | A strongman who looks fierce on stage and is shy behind it. | work
+m | Athletics | low | 3 | woodcutter @ Cabin in the woods | A gruff woodcutter who leaves the trees with nests in them alone. | walk
+m | Athletics | high | 1 | mountain rescuer @ Mountain hut | A rescuer who climbs in any weather to save people and animals. | walk
+m | Athletics | high | 2 | strongman @ Circus | A world-famous strongman who is secretly touched when the crowd cheers for him. | celebrate
+m | Athletics | high | 3 | masseur @ Hot spring | A very strong man who is famous for his gentle hands. | idle
+m | Survival | low | 1 | reindeer herder @ Nomad camp | A gruff herder who is fonder of his reindeer than he admits. | walk
+m | Survival | low | 2 | truffle hunter @ Cabin in the woods | A gruff man who lives happily in the woods with his little truffle pig. | walk
+m | Survival | low | 3 | swamp guide @ Swamp hut | A guide of few words who gets everyone through the swamp safely. | walk
+m | Survival | high | 1 | griffin keeper @ Beast yard | A famous keeper whose proud griffins are gentle only with him. | idle
+m | Survival | high | 2 | dragon keeper @ Cave home | A man who understands dragons because everybody is scared of him too. | rest
+m | Survival | high | 3 | monster hunter @ Village | A great monster hunter who would rather drive monsters away than kill them. | walk
+m | Nature | low | 1 | flower seller @ Market | A gruff man who grows his own flowers and hopes they get good homes. | talk
+m | Nature | low | 2 | bird keeper @ Sacred grove | A scary-looking man whose little birds are not afraid of him. | idle
+m | Nature | low | 3 | truffle hunter @ Village | A man who is good at finding truffles and spoils his small dog. | walk
+m | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous breeder who is most proud of his smallest flowers. | work
+m | Nature | high | 2 | falconer @ Beast yard | A great falconer who nurses wounded birds until they can fly again. | work
+m | Nature | high | 3 | druid @ Sacred grove | A great druid who is awkward with people and at ease with nature. | leisure
+m | Animal Handling | low | 1 | animal doctor @ Farm | A gruff animal doctor who scolds the farmers and comforts their animals. | angry
+m | Animal Handling | low | 2 | goose keeper @ Village | A gruff man who complains about his geese and loves them dearly. | work
+m | Animal Handling | low | 3 | dog trainer @ Beast yard | A stern dog trainer who goes soft when nobody is watching. | work
+m | Animal Handling | high | 1 | animal doctor @ Village | A famous animal doctor who no longer bothers to hide his soft spot. | work
+m | Animal Handling | high | 2 | dog trainer @ Village | A great trainer who never needs to raise his voice to a dog. | talk
+m | Animal Handling | high | 3 | dragon keeper @ Cave home | A famous dragon keeper who treats his huge dragons like small pets. | work
+m | Cooking | low | 1 | sweet maker @ Shop | A scary man who makes good sweets, once people dare to come in. | idle
+m | Cooking | low | 2 | baker @ Bakery | A gruff baker who likes feeding people and says it is only work. | work
+m | Cooking | low | 3 | cheese maker @ Ranch | A gruff man who makes honest cheese and is kind to his goats. | work
+m | Cooking | high | 1 | cake maker @ Bakery | A frightening man who is famous for the cutest cakes in the land. | work
+m | Cooking | high | 2 | sweet maker @ Shop | A great sweet maker who is secretly happy when people enjoy his sweets. | celebrate
+m | Cooking | high | 3 | cheese maker @ Ranch | A master cheese maker who is strict about his cheese and nothing else. | angry
+m | Mining | low | 1 | quarry worker @ Mining town | A tough quarry worker who looks out for the others and never complains. | work
+m | Mining | low | 2 | sculptor @ Art studio | A rough man who likes carving small animals out of stone. | leisure
+m | Mining | low | 3 | stonemason @ Graveyard | A grim stonemason who feels for the families he makes gravestones for. | idle
+m | Mining | high | 1 | gem cutter @ Shop | A rough-looking man who is a master of tiny, delicate stones. | idle
+m | Mining | high | 2 | stonemason @ Graveyard | A famous stonemason who gives poor people’s graves the same care as kings’ tombs. | walk
+m | Mining | high | 3 | mine foreman @ Mining town | A feared foreman who puts the safety of his miners above everything. | angry
+m | Smithing | low | 1 | farrier @ Ranch | A gruff farrier who calms nervous horses with a quiet voice. | work
+m | Smithing | low | 2 | goldsmith @ Workshop | A rough man who enjoys making small, dainty jewellery. | work
+m | Smithing | low | 3 | blacksmith @ Workshop | A gruff blacksmith who does good work and does not talk much. | work
+m | Smithing | high | 1 | gem cutter @ Workshop | A famous gem cutter who works alone and is patient with small things. | leisure
+m | Smithing | high | 2 | blacksmith @ Village | A great blacksmith who stays in a small village because he is fond of it. | work
+m | Smithing | high | 3 | furnace mage @ Workshop | A great furnace mage who is strict because fire is dangerous for his helpers. | angry
+m | Crafting | low | 1 | toymaker @ Shop | A scary-looking toymaker who loves toys and is embarrassed about it. | work
+m | Crafting | low | 2 | coffin maker @ Graveyard | A grim coffin maker who is kind to grieving people in his awkward way. | talk
+m | Crafting | low | 3 | kettle maker @ Workshop | A gruff man who is content making plain, useful kettles. | work
+m | Crafting | high | 1 | toymaker @ Shop | A world-famous toymaker whom nobody believes to be the toymaker. | idle
+m | Crafting | high | 2 | stonemason @ Graveyard | A master stonemason who finds it easier to show feelings in stone than in words. | work
+m | Crafting | high | 3 | carpenter @ Workshop | A great carpenter who builds grand furniture but prefers making birdhouses. | leisure
+m | Tailoring | low | 1 | shoemaker @ Workshop | A gruff shoemaker who wants nobody to walk around with sore feet. | work
+m | Tailoring | low | 2 | clothes mender @ Village | A rough man who is good at fine sewing and denies enjoying it. | work
+m | Tailoring | low | 3 | net mender @ Fishing village | A gruff man who mends nets in peace among the harbour cats. | rest
+m | Tailoring | high | 1 | hat maker @ Shop | A scary man who makes the prettiest hats in the world. | work
+m | Tailoring | high | 2 | weaver @ Village | A famous weaver who makes soft, warm blankets and pretends not to be proud. | work
+m | Tailoring | high | 3 | flag and sail maker @ Fishing village | A master sail maker who works carefully because sailors’ lives depend on it. | work
+m | Artistry | low | 1 | tattooist @ Art studio | A tough-looking tattooist who likes drawing small, cute animals best. | work
+m | Artistry | low | 2 | puppeteer @ Market | A gruff man who can be gentle and silly when he speaks through puppets. | talk
+m | Artistry | low | 3 | goldsmith @ Workshop | A gruff goldsmith who is quietly moved when couples order their rings. | idle
+m | Artistry | high | 1 | cake maker @ Bakery | A great cake maker who finds his own cakes too cute to cut. | idle
+m | Artistry | high | 2 | tattooist @ Art studio | A famous tattooist who is careful not to hurt anybody more than he must. | work
+m | Artistry | high | 3 | novelist @ Garden cottage | A famous novelist who puts all the feelings he hides into his books. | leisure
+w | Melee | low | 1 | bouncer @ Tavern | A scary woman who rarely has to fight and is glad about it. | idle
+w | Melee | low | 2 | wrestling coach @ Fighting school | A gruff coach who is patient with the smallest and weakest wrestlers. | talk
+w | Melee | low | 3 | monster hunter @ Village | A tough monster hunter who tells nobody when she gets hurt. | rest
+w | Melee | high | 1 | wrestling coach @ Fighting school | A famous coach who gets tears in her eyes when her wrestlers win. | celebrate
+w | Melee | high | 2 | pirate @ Ship | A dreaded pirate who never harms anybody weaker than herself. | attack
+w | Melee | high | 3 | masked avenger @ Town house | A great fighter who protects the helpless at night and denies it by day. | attack
+w | Ranged | low | 1 | night watchman @ Town house | A gruff watchwoman who likes the quiet nights and keeps her neighbours safe. | walk
+w | Ranged | low | 2 | falconer @ Beast yard | A stern falconer who gets on better with birds than with people. | leisure
+w | Ranged | low | 3 | forest warden @ Sacred grove | A glaring warden who lets nobody harm the animals of the grove. | angry
+w | Ranged | high | 1 | falconer @ Beast yard | A great falconer who is proudest of her smallest bird. | idle
+w | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who is careful about whom she sells her guns to. | talk
+w | Ranged | high | 3 | captain of the guard @ Castle | A feared captain who takes care of her guards like family. | walk
+w | Magic | low | 1 | witch @ Swamp hut | A woman who looks like a wicked witch and is a kind one. | work
+w | Magic | low | 2 | curse breaker @ Graveyard | A gruff curse breaker who cannot turn away anybody in trouble. | work
+w | Magic | low | 3 | furnace mage @ Workshop | A gruff mage who likes her hot, simple work and the cat by the furnace. | rest
+w | Magic | high | 1 | witch @ Swamp hut | A famous witch who lets people fear her so she can have some peace. | rest
+w | Magic | high | 2 | necromancer @ Graveyard | A great necromancer who helps grieving people say goodbye and tries not to cry. | work
+w | Magic | high | 3 | golem maker @ Laboratory | A famous golem maker who gets too attached to her golems to sell them. | idle
+w | Spirit | low | 1 | gravekeeper @ Graveyard | A gruff woman who looks after the graves that nobody visits. | walk
+w | Spirit | low | 2 | druid @ Sacred grove | A stern druid who feeds the small animals and thinks nobody knows. | leisure
+w | Spirit | low | 3 | curse breaker @ Town house | A scary curse breaker who learns to put frightened customers at ease. | talk
+w | Spirit | high | 1 | tea master @ Terraced hill | A stern tea master whose guests are nervous at first and leave calm. | work
+w | Spirit | high | 2 | druid @ Sacred grove | A great druid who looks grim and has found real peace in her grove. | rest
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A famous ghost keeper who looks scarier than her ghosts and comforts them. | talk
+w | Leadership | low | 1 | night watch sergeant @ Town hall | A gruff sergeant who worries until all her watchmen are back safe. | idle
+w | Leadership | low | 2 | dock foreman @ Harbour | A loud, stern forewoman who is fair to her dock workers. | work
+w | Leadership | low | 3 | farm overseer @ Farm | A strict overseer who runs a good farm and has a soft spot for the hens. | walk
+w | Leadership | high | 1 | mine foreman @ Mining town | A famous forewoman who has not lost a single miner and means to keep it so. | work
+w | Leadership | high | 2 | prison warden @ Prison | A stern warden who quietly helps her prisoners make a new start. | talk
+w | Leadership | high | 3 | hospital head @ House of healing | A feared hospital head who is tough on the staff and tender with the sick. | work
+w | Negotiation | low | 1 | barkeep @ Tavern | A gruff barkeep who is a good listener to people with troubles. | idle
+w | Negotiation | low | 2 | flower seller @ Garden cottage | A gruff woman who is happy among her flowers and awkward with customers. | leisure
+w | Negotiation | low | 3 | landlord @ Town house | A scary landlady who never has the heart to throw anybody out. | idle
+w | Negotiation | high | 1 | lawyer @ Town hall | A feared lawyer who fights hardest for people who cannot pay. | talk
+w | Negotiation | high | 2 | innkeeper @ Tavern | A gruff innkeeper whose famous inn welcomes guests with pets. | talk
+w | Negotiation | high | 3 | harbour master @ Harbour | A stern harbour master whom even the toughest captains obey. | angry
+w | Intimidation | low | 1 | drill sergeant @ Fighting school | A scary sergeant who finds it hard to be harsh with struggling recruits. | talk
+w | Intimidation | low | 2 | toll collector @ Post station | A scary toll collector who wishes travellers were less afraid of her. | idle
+w | Intimidation | low | 3 | bouncer @ Tavern | A glaring bouncer who makes the tavern a safe place for everyone. | angry
+w | Intimidation | high | 1 | beast tamer @ Beast yard | A great tamer who can stare down any beast and then spoils it. | work
+w | Intimidation | high | 2 | prison warden @ Prison | A warden with such a frightening face that her prison is always peaceful. | walk
+w | Intimidation | high | 3 | retiree @ Ranch | A once-feared woman who is glad that her animals do not mind her face. | rest
+w | Roguery | low | 1 | card dealer @ Tavern | A card dealer with a hard face that nobody can read. | idle
+w | Roguery | low | 2 | stage magician @ Circus | A gruff magician who takes better care of her rabbits than of herself. | work
+w | Roguery | low | 3 | masked avenger @ Town house | A masked woman who goes after people who are cruel to animals. | attack
+w | Roguery | high | 1 | masked avenger @ Town house | A famous masked hero who is embarrassed by how much people love her. | idle
+w | Roguery | high | 2 | pirate @ Ship | A famous pirate who acts ruthless and gives most of her loot away. | celebrate
+w | Roguery | high | 3 | detective @ Town house | A famous detective who takes finding lost pets as seriously as any big case. | walk
+w | Lore | low | 1 | bookseller @ Shop | A gruff bookseller who hides her love of sweet animal stories. | work
+w | Lore | low | 2 | novelist @ Garden cottage | A gruff woman who writes gentle stories in a quiet cottage. | work
+w | Lore | low | 3 | detective @ Town house | A stern detective who feels sorry for the people she helps. | talk
+w | Lore | high | 1 | monster scholar @ Beast yard | A famous scholar who studies small monsters and says it is purely for science. | work
+w | Lore | high | 2 | librarian @ Library | The feared head of a great library who is kind to anyone who loves books. | idle
+w | Lore | high | 3 | antique dealer @ Shop | A stern expert on antiques who has a weakness for tiny, pretty things. | work
+w | Doctor | low | 1 | animal doctor @ Farm | A gruff animal doctor who stays up all night with sick animals. | rest
+w | Doctor | low | 2 | nurse @ House of healing | A scary-looking nurse who turns out to be the gentlest one there. | work
+w | Doctor | low | 3 | herbalist @ Garden cottage | A gruff herbalist who helps her neighbours and says it is no trouble. | walk
+w | Doctor | high | 1 | animal doctor @ Village | A famous animal doctor who treats small pets as carefully as royal horses. | work
+w | Doctor | high | 2 | surgeon @ House of healing | A great surgeon who stays calm at work and cries in secret afterwards. | work
+w | Doctor | high | 3 | nurse @ House of healing | A famous nurse whom patients obey out of fear and later thank. | angry
+w | Alchemy | low | 1 | witch @ Swamp hut | A gruff witch who brews cures for people and their animals. | work
+w | Alchemy | low | 2 | herbalist @ Garden cottage | A gruff woman who has a peaceful life with her herbs and her cat. | rest
+w | Alchemy | low | 3 | candle maker @ Workshop | A gruff candle maker who likes calm work and nice smells. | work
+w | Alchemy | high | 1 | witch @ Swamp hut | A great witch whose dark name hides a very soft heart. | idle
+w | Alchemy | high | 2 | apothecary @ House of healing | A famous apothecary who is stern about medicine because she wants people well. | angry
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A great herbalist who makes the best medicine in the world for small animals. | work
+w | Athletics | low | 1 | woodcutter @ Cabin in the woods | A tough woodcutter who enjoys the company of the forest animals. | rest
+w | Athletics | low | 2 | wrestling coach @ Fighting school | A gruff coach who hates seeing any of her wrestlers get hurt. | angry
+w | Athletics | low | 3 | miller @ Farm | A strong, gruff miller who is too fond of mice to chase them out. | idle
+w | Athletics | high | 1 | mountain rescuer @ Mountain hut | A famous rescuer who cares more about her rescue dogs than about fame. | walk
+w | Athletics | high | 2 | wrestling coach @ Fighting school | A great coach who is hard to please and secretly proud of everyone. | work
+w | Athletics | high | 3 | masseur @ Hot spring | A famous masseuse who says little and is good at easing people’s pain. | idle
+w | Survival | low | 1 | ferryman @ Village | A silent ferrywoman whose passengers slowly get used to her face. | idle
+w | Survival | low | 2 | monster hunter @ Village | A gruff hunter who feels sorry for the smaller monsters and lets them go. | walk
+w | Survival | low | 3 | truffle hunter @ Cabin in the woods | A gruff woman who says her truffle dog is just for work. | talk
+w | Survival | high | 1 | dragon keeper @ Beast yard | A famous dragon keeper who is loved by the fiercest dragons. | leisure
+w | Survival | high | 2 | griffin keeper @ Beast yard | A great griffin keeper who worries over her griffins and hides it badly. | talk
+w | Survival | high | 3 | mountain guide @ Mountain hut | A famous guide who grumbles all the way and never leaves anybody behind. | walk
+w | Nature | low | 1 | beekeeper @ Garden cottage | A gruff beekeeper who is very fond of her tiny bees. | work
+w | Nature | low | 2 | gardener @ Garden cottage | A gruff gardener who is gentle with every little plant. | work
+w | Nature | low | 3 | bird keeper @ Sacred grove | A stern bird keeper who talks sweetly to her birds when she is alone. | talk
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous flower breeder who guards her delicate flowers with a fierce glare. | angry
+w | Nature | high | 2 | falconer @ Beast yard | A great falconer who finds it hard to set her healed birds free. | idle
+w | Nature | high | 3 | herbalist @ Swamp hut | A famous herbalist whom people fear to visit and are glad they did. | work
+w | Animal Handling | low | 1 | dog trainer @ Village | A gruff trainer who claims to have no favourites among her dogs. | work
+w | Animal Handling | low | 2 | pig breeder @ Farm | A gruff pig breeder who gets too fond of her pigs. | leisure
+w | Animal Handling | low | 3 | bird keeper @ Castle | A scary woman who looks after the castle’s songbirds and loves the job. | work
+w | Animal Handling | high | 1 | dog trainer @ Beast yard | A famous dog trainer who gives unwanted dogs a second chance. | work
+w | Animal Handling | high | 2 | animal doctor @ Farm | A great animal doctor who is gruff with owners and tender with animals. | work
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A famous horse breeder who secretly likes her ponies more than her racehorses. | leisure
+w | Cooking | low | 1 | noodle cook @ Market | A gruff noodle cook who gives hungry people extra and says nothing about it. | work
+w | Cooking | low | 2 | sweet maker @ Bakery | A gruff woman who loves making cute little sweets. | work
+w | Cooking | low | 3 | prison cook @ Prison | A scary prison cook who thinks even prisoners deserve a good meal. | work
+w | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker who still scares new customers without meaning to. | idle
+w | Cooking | high | 2 | cake maker @ Bakery | A great cake maker who pretends to be bored by her lovely little cakes. | work
+w | Cooking | high | 3 | ship’s cook @ Ship | A famous ship’s cook who scolds the crew and feeds them very well. | angry
+w | Mining | low | 1 | mine foreman @ Mining town | A gruff forewoman who does the dangerous work herself to spare her miners. | work
+w | Mining | low | 2 | sculptor @ Art studio | A gruff woman who is happy working on her statues in silence. | leisure
+w | Mining | low | 3 | gem hunter @ Cave home | A gruff gem hunter who shares her cave with bats and likes them. | work
+w | Mining | high | 1 | sculptor @ Art studio | A great sculptor who is asked for heroes and would rather carve rabbits. | idle
+w | Mining | high | 2 | mine foreman @ Mining town | A feared forewoman who gets her miners good pay and proper rest. | talk
+w | Mining | high | 3 | gem hunter @ Cave home | A famous gem hunter who likes caves because nobody there is afraid of her. | rest
+w | Smithing | low | 1 | farrier @ Ranch | A gruff farrier who has a special fondness for donkeys. | work
+w | Smithing | low | 2 | kettle maker @ Workshop | A rough woman who makes nice little kettles and is quietly proud of them. | idle
+w | Smithing | low | 3 | blacksmith @ Village | A scary blacksmith whom the village has come to like. | work
+w | Smithing | high | 1 | blacksmith @ Workshop | A famous blacksmith who makes armour because she wants people to come home safe. | work
+w | Smithing | high | 2 | goldsmith @ Workshop | A great goldsmith with rough manners and a very fine touch. | work
+w | Smithing | high | 3 | bell founder @ Workshop | A famous bell founder who is moved every time a new bell rings. | celebrate
+w | Crafting | low | 1 | toymaker @ Workshop | A gruff woman who makes soft toy animals and says it is just a job. | work
+w | Crafting | low | 2 | stonemason @ Graveyard | A gruff stonemason who also makes small gravestones for beloved pets. | work
+w | Crafting | low | 3 | carpenter @ Village | A gruff carpenter who repairs her neighbours’ houses and refuses to be thanked. | walk
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who is hard to look at and easy to love. | talk
+w | Crafting | high | 2 | stonemason @ Graveyard | A great stonemason who works in silence and feels every loss. | work
+w | Crafting | high | 3 | bowyer @ Cabin in the woods | A master bowyer who enjoys living far from people who stare. | work
+w | Tailoring | low | 1 | clothes mender @ Market | A gruff mender who charges the poor less and hopes nobody notices. | work
+w | Tailoring | low | 2 | shoemaker @ Village | A gruff shoemaker who is happy with simple work in a small village. | work
+w | Tailoring | low | 3 | hat maker @ Shop | A scary hat maker who is bad at compliments but means them. | talk
+w | Tailoring | high | 1 | hat maker @ Shop | A famous hat maker who secretly enjoys making tiny hats for pets. | leisure
+w | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who scolds the actors and cries at their plays. | angry
+w | Tailoring | high | 3 | weaver @ Village | A master weaver who enjoys quiet work with a cat beside her. | work
+w | Artistry | low | 1 | tattooist @ Art studio | A gruff tattooist who is gentle with people who are scared of needles. | work
+w | Artistry | low | 2 | puppeteer @ Theatre | A gruff woman who hides behind the stage and lets her cute puppets shine. | idle
+w | Artistry | low | 3 | painter @ Art studio | A gruff painter who likes painting small animals and rarely shows anyone. | work
+w | Artistry | high | 1 | tattooist @ Art studio | A famous tattooist whose fierce look draws tough customers who want cute pictures. | talk
+w | Artistry | high | 2 | cake maker @ Bakery | A great cake maker who makes beautiful cakes and glares at every compliment. | angry
+w | Artistry | high | 3 | sculptor @ Art studio | A famous sculptor who shows the gentle side of frightening faces. | leisure

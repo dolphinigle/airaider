@@ -17,6 +17,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 | `Standing` | `Unmet`, `Merc`, `Captive`, `Thrall` | `Unmet`: made already, waiting unopened in Finds, or a child of ours whose return waits its turn (Relations). No list, count or condition knows them *(Claude's)* |
 | `Avatar` | yes or no | the player's own merc |
 | `Name`, `FamilyName` | text | rolled; the player can change it. The family name ties kin |
+| `NameList` | key | the list it was dealt from (`southern-desert`); made-up kin get their names from the same one |
 | `Title` | text | the avatar's, or the player's |
 | `Race`, `Gender` | keys | rolled |
 | `Attributes` | five numbers in hundredths, 500 to 1,500 | rolled once; a trade item moves them |
@@ -57,7 +58,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Table `Leaving`:** unit, way (dismissed, let go). Taken back until End week.
 
-**Part `Names`:** every name used in this game. It holds those who left, kin, envoys and leaders too, so none ever returns (D-1186).
+**Part `Names`:** every name used in this game. It holds those who left, kin, envoys and leaders too, so none ever returns (D-1186). A name the player gives is put in too (4200). For family names also when each was last dealt.
 
 **Part `PeopleSettings`:** the seven steps of each orientation (Almost none, Far fewer, Fewer, Default, More, Lots, Extreme; 4077), and `Shown`: men, women or both in the game's pictures (273, 3845). In the state and not in the profile, because both change what is rolled. *(Claude's)* `Shown` stands here and not in Quests, which only reads it for its curios and enemies: a child's gender needs it too, and Units can't ask Quests.
 
@@ -113,7 +114,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once.
 | `LeaversGo(change)` | Week | part 8 |
 | `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack` | Items | the owner of the items decides who may |
 | `AddTrait`, `DropTrait` | `SetHeight` here (Tall, Short); no module above today | takes the opposite away first |
-| `DealName(change, race, gender, family)` | Factions (envoys, leaders), Relations (kin) | from the same used list |
+| `DealName(change, race, gender, list, family)` | Factions (envoys, leaders: `list` empty, so any of their people's, by size), Relations (kin: the family's list and name) | from the same used names |
 
 **Effects** it adds to the shared language: `Wound`, `Heal`, `GiveXp`, `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack`.
 
@@ -181,7 +182,7 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | How well each look suits each of them, 0 to 4 | a grade for each look of the group | `docs/design/look-likes/grades.jsonl` |
 | Sounds a figure can have | lists for each field, other names, stand-ins; the category of each | `experiments/E-0758…/pose-sounds.json`, `list.json` |
 | Voices (377: 165 archetypes, 31 dispositions, him and her where both exist) | clips by kind of noise | `docs/design/voices.md`; recorded so far 129, assets `v6/voices/index.json`. One not recorded is silent |
-| Names | by people, given and family; five made races by parts | `v5/src/engine/data/names/` |
+| Names | 11 lists of the human peoples: men, women, family; five made peoples by parts | `experiments/E-0418…/lists/` (4200; no longer v5's) |
 | Moves (the 29 abilities), mods, passives, styles, elements | what each does in a fight, as a list of parts that Fight knows ([Fight.md](Fight.md) part 9) | `v5/src/engine/fight` data, `docs/design/combat.md` |
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
 | Injuries | five kinds, attribute, four names each | `content.ts` `INJURY_KINDS` |
@@ -307,7 +308,21 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 13. **Archetype:** one that has two of their traits; if none, one that has one. Never one that clashes or has the opposite of a trait of theirs. Traits are not rolled again (3817, 3830). *Proud and Zealous: "aesthete" can come. Humble and Zealous: it can't.*
 14. **Look** (3980): below, "Which look". Body type, height and sounds come with it; the height gives Tall or Short.
 15. **Voice** of the first archetype, for a captive or thrall of the disposition. **Life story:** one of the two, by dice.
-16. **Name:** human peoples from lists, given and family of one strand; the other five made from parts. Never one used in this game (D-1186).
+16. **Name:** human peoples from lists, given and family name from the same one; the other five made from parts. Never one used in this game (D-1186). *Which list follows the look of step 14 (4200), so a Korean face has a Korean name:*
+
+    | People | The look's heritage → its lists |
+    |---|---|
+    | Northern | Nordic → `nordic`; Slavic → `slavic` |
+    | Western | European → `castle`; Roman → `romangreek` |
+    | Eastern | Japanese, Chinese, Korean → each its own |
+    | Southern | Mediterranean → `mediterranean`; Desert → `desert`, `persian`; Island, Tribal, Beach → `polynesian`; Indian → `persian`, `desert` *(Claude's)* |
+
+    - Two lists: one by dice, by how many given names each has.
+    - All given names of the list used: the people's other lists, both names from there. All of those too: a used one, with another family name.
+    - All family names used: the one dealt longest ago, never always the first.
+    - Wolfkin men: two in three from the accepted names (`own` in `generators.json`), the rest made.
+
+    *Test:* 1,100 people of one people and gender in one game: no given name twice. Every human look has a heritage of this table, every list named here exists.
 
 **A child of two mercs** (3998, 4001; [family.md](../family.md) "Who the child is"): **rolled at the birth into a ticket** (4032), made into a merc at the return. At the birth the same steps in the same order, but
 
@@ -316,9 +331,9 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 - 4, 5: every skill with a star of both parents is a lean of 50% at that parent's star; one that both have gets two throws, the higher star first. If more came through than step 4 threw, they all stay (7 at most, the highest); if fewer, the rest is thrown as for anybody.
 - 8: always a background that fits; never the 10% that fit none.
 - 10, 11: every body trait, mark, personality and mood of both parents is a lean of 50%; of two opposites a coin takes one; never more than step 10 and 11 allow. What is still open is thrown as for anybody. *(Claude's)* Not Scarred: nobody is born with it. Orientation is thrown as for anybody.
-- 16: a given name of the child's own people and gender, never one used in this game; the family name of the father or the mother, by a coin. The player may change it for a child of the avatar (Relations' `NameChild`).
+- 16: a given name of the child's own people and gender, never one used in this game, from the `NameList` of the parent whose people it has (3); the family name of the father or the mother, by a coin. The player may change it for a child of the avatar (Relations' `NameChild`).
 - Level 1, whatever the parents are.
-- **The rest is rolled at the return** (4033): Relations hands the ticket to `Make` just before `ReturnDue`: gender, people, attributes, skills, traits and name stand on it at 100%, and steps 4 to 15 only fill what it leaves open, as for anybody. No throw of step 4 to 11 can take away or lower what is on the ticket. **Look** *(Claude's)*: one nobody in the company has: the table's for their first archetype if it is free, else the free one of the group with the best grade for it, tied the first; none is free: the table's, as for anybody. Now also the AI is asked for their card.
+- **The rest is rolled at the return** (4033): Relations hands the ticket to `Make` just before `ReturnDue`: gender, people, attributes, skills, traits and name stand on it at 100%, and steps 4 to 15 only fill what it leaves open, as for anybody. No throw of step 4 to 11 can take away or lower what is on the ticket. **Look** *(Claude's)*: one nobody in the company has, for a human of the heritage of its name if one is free: the table's for their first archetype if it is free, else the free one of the group with the best grade for it, tied the first; none is free: the table's, as for anybody. Now also the AI is asked for their card.
 - **Their life story** *(Claude's)*: one of a merc's two, **without its last sentence,** which says why a stranger looks for a company. They lived those twenty years for real, so a former trade is right; `From` says "born here, child of Ann and Bob". So no story has to be written for them.
 - **While they are away there is no unit,** only the ticket in Relations' `Children` and their person in the family tree: no bed, needs, wage, manpower, moods, no place in any list or count. `UnitJoined` begins all of it, as for anybody.
 

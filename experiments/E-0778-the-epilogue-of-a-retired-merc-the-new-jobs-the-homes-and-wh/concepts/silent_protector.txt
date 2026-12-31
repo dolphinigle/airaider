@@ -1,0 +1,252 @@
+m | Melee | low | 1 | night watchman @ Town house | A quiet man who stays awake so that his neighbours can sleep. | idle
+m | Melee | low | 2 | gatekeeper @ Castle | A watchful man who is happy to have a door to guard. | idle
+m | Melee | low | 3 | caravan guard @ Caravan | A protective man who walks beside the travellers and keeps them safe. | walk
+m | Melee | high | 1 | captain of the guard @ Castle | A famous guard who always takes the most dangerous post himself. | idle
+m | Melee | high | 2 | masked avenger @ Town house | A silent man who protects people at night and wants no thanks. | attack
+m | Melee | high | 3 | royal champion @ Castle | A great fighter who fights so that others don’t have to. | attack
+m | Ranged | low | 1 | night watchman @ Town house | A man who sleeps badly anyway and is glad to keep watch. | walk
+m | Ranged | low | 2 | gatekeeper @ Castle | A gatekeeper who knows everyone and notices when somebody is not back. | idle
+m | Ranged | low | 3 | caravan guard @ Caravan | A man of few words who likes the calm days on the road. | rest
+m | Ranged | high | 1 | captain of the guard @ Castle | A master archer who watches over a whole castle from the walls. | work
+m | Ranged | high | 2 | monster hunter @ Village | A famous hunter who keeps monsters away from a village he loves. | attack
+m | Ranged | high | 3 | royal champion @ Castle | A royal champion who dislikes the fame but likes keeping the king safe. | idle
+m | Magic | low | 1 | curse breaker @ Graveyard | A careful man who breaks curses before they can hurt anybody. | work
+m | Magic | low | 2 | village wizard @ Village | A quiet wizard who looks after his village with small protective spells. | walk
+m | Magic | low | 3 | enchanter @ Workshop | A man who makes protective charms for people who travel. | work
+m | Magic | high | 1 | court wizard @ Castle | A powerful wizard who shields the royal family and never leaves their side. | idle
+m | Magic | high | 2 | golem maker @ Wizard’s tower | A master who builds golems to guard people when he cannot. | work
+m | Magic | high | 3 | curse breaker @ Graveyard | A great curse breaker who takes too many risks to save others. | rest
+m | Spirit | low | 1 | gravekeeper @ Graveyard | A quiet man who watches over the dead and comforts those who visit. | idle
+m | Spirit | low | 2 | shrine keeper @ Sacred grove | A man who finds peace at a shrine after years of worry. | rest
+m | Spirit | low | 3 | bell ringer @ Temple | A watchful man who rings the bell to warn people of danger. | idle
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who stands between frightened families and evil spirits. | work
+m | Spirit | high | 2 | ghost keeper @ Graveyard | A man who protects ghosts, because they need somebody too. | work
+m | Spirit | high | 3 | druid @ Sacred grove | A great druid who guards a holy forest and everything living in it. | walk
+m | Leadership | low | 1 | night watch sergeant @ Town hall | A sergeant who cares most that all his watchmen come home. | work
+m | Leadership | low | 2 | sheriff @ Town hall | A quiet sheriff who keeps a small town safe. | walk
+m | Leadership | low | 3 | caravan leader @ Caravan | A caravan leader who goes at the speed of the slowest traveller. | walk
+m | Leadership | high | 1 | captain of the guard @ Castle | A respected captain who has to learn to let others stand guard. | work
+m | Leadership | high | 2 | harbour master @ Harbour | A harbour master who cannot rest until every ship is back. | idle
+m | Leadership | high | 3 | mine foreman @ Mining town | A famous foreman who puts the safety of his miners before everything. | work
+m | Negotiation | low | 1 | toll collector @ Post station | A toll collector who warns travellers about the dangers on the road. | talk
+m | Negotiation | low | 2 | butler @ Manor | A silent butler who always knows what the family needs. | idle
+m | Negotiation | low | 3 | harbour master @ Harbour | A man of few words who runs a small, safe harbour. | walk
+m | Negotiation | high | 1 | harbour master @ Harbour | A tough harbour master who bargains hard for the safety of sailors. | work
+m | Negotiation | high | 2 | innkeeper @ Tavern | A quiet innkeeper whose famous inn is a safe place for everyone. | idle
+m | Negotiation | high | 3 | caravan trader @ Caravan | A successful trader who cares more about his people than his goods. | walk
+m | Intimidation | low | 1 | night watch sergeant @ Town hall | A stern sergeant who sends people home before they get into trouble. | angry
+m | Intimidation | low | 2 | gatekeeper @ Castle | A gatekeeper who looks frightening but only wants everyone inside safe. | work
+m | Intimidation | low | 3 | bouncer @ Tavern | A bouncer who stops fights just by standing there. | idle
+m | Intimidation | high | 1 | captain of the guard @ Castle | A feared captain who keeps enemies away without having to fight. | work
+m | Intimidation | high | 2 | masked avenger @ Town house | A masked man who scares bullies away from weaker people. | angry
+m | Intimidation | high | 3 | prison warden @ Prison | A strict warden who makes sure that nobody is hurt in his prison. | walk
+m | Roguery | low | 1 | masked avenger @ Town house | A man who secretly follows people home at night to keep them safe. | walk
+m | Roguery | low | 2 | detective @ Town house | A quiet detective who looks for missing people. | walk
+m | Roguery | low | 3 | rat catcher @ Town house | A man who likes making homes safe by catching the rats. | work
+m | Roguery | high | 1 | masked avenger @ Town house | A legendary avenger who helps the people nobody else protected. | work
+m | Roguery | high | 2 | spy @ Castle | A master spy who stops attacks on the queen before they happen. | idle
+m | Roguery | high | 3 | detective @ Town house | A great detective who notices everything and says very little. | idle
+m | Lore | low | 1 | detective @ Town house | A patient detective who gives worried families an answer. | talk
+m | Lore | low | 2 | postmaster @ Post station | A postmaster who worries about his riders until they are all back. | idle
+m | Lore | low | 3 | librarian @ Library | A silent man who enjoys a library, where it is quiet and safe. | rest
+m | Lore | high | 1 | detective @ Town house | A famous detective who takes each missing person very much to heart. | work
+m | Lore | high | 2 | star watcher @ Wizard’s tower | A scholar who watches the sky at night while everyone else sleeps. | work
+m | Lore | high | 3 | monster scholar @ Beast yard | A great scholar who studies monsters so that people can stay safe. | work
+m | Doctor | low | 1 | nurse @ House of healing | A quiet nurse who sits with the sick through the night. | rest
+m | Doctor | low | 2 | ship’s doctor @ Ship | A ship’s doctor who sees that sailors are hurt before they say so. | work
+m | Doctor | low | 3 | animal doctor @ Ranch | A man who is good with hurt animals and needs few words there. | work
+m | Doctor | high | 1 | mountain rescuer @ Mountain hut | A famous rescuer who never leaves anyone behind on the mountain. | walk
+m | Doctor | high | 2 | royal physician @ Castle | A royal physician who looks after everyone except himself. | work
+m | Doctor | high | 3 | nurse @ House of healing | An excellent nurse who finds it hard to leave his patients to others. | idle
+m | Alchemy | low | 1 | food taster @ Castle | A man who tastes the food first so that nobody else gets poisoned. | idle
+m | Alchemy | low | 2 | apothecary @ House of healing | A careful apothecary who asks after all his customers. | talk
+m | Alchemy | low | 3 | candle maker @ Temple | A quiet man who makes candles so that nobody sits in the dark. | work
+m | Alchemy | high | 1 | apothecary @ House of healing | A master apothecary who works all night when somebody is ill. | work
+m | Alchemy | high | 2 | herbalist @ Swamp hut | A great herbalist who lives alone but still worries about everyone. | walk
+m | Alchemy | high | 3 | brewer @ Temple | A famous brewer who enjoys peaceful work and finally sleeps well. | rest
+m | Athletics | low | 1 | mountain guide @ Mountain hut | A mountain guide who keeps counting his group. | walk
+m | Athletics | low | 2 | ferryman @ Village | A quiet ferryman who gets people safely across the river. | idle
+m | Athletics | low | 3 | gravekeeper @ Graveyard | A gravekeeper who tends the grave of someone he could not save. | idle
+m | Athletics | high | 1 | mountain rescuer @ Mountain hut | A great rescuer who goes out in any weather when somebody is missing. | work
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A famous guide who turns back whenever the climb gets too dangerous. | angry
+m | Athletics | high | 3 | pearl diver @ Fishing village | A great diver who watches over all the other divers. | work
+m | Survival | low | 1 | lighthouse keeper @ Harbour | A man who stays awake to keep the light burning for sailors. | idle
+m | Survival | low | 2 | monster hunter @ Village | A village hunter who would rather keep monsters away than kill them. | walk
+m | Survival | low | 3 | mountain guide @ Mountain hut | A guide who notices early when somebody is tired or limping. | walk
+m | Survival | high | 1 | mountain guide @ Mountain hut | A great guide who is proud that everyone always comes back down. | celebrate
+m | Survival | high | 2 | monster hunter @ Village | A famous monster hunter who never lets anyone else go first. | attack
+m | Survival | high | 3 | royal huntsman @ Castle | A royal huntsman who mostly makes sure that no guest gets hurt. | idle
+m | Nature | low | 1 | forest warden @ Cabin in the woods | A quiet warden who finds people who get lost in his forest. | walk
+m | Nature | low | 2 | falconer @ Castle | A silent man who likes working with a bird as watchful as he is. | leisure
+m | Nature | low | 3 | bird keeper @ Sacred grove | A gentle man who protects the birds of a holy grove. | work
+m | Nature | high | 1 | royal huntsman @ Castle | A famous huntsman who keeps the king’s forest safe for everybody. | walk
+m | Nature | high | 2 | falconer @ Castle | A master falconer whose birds help him watch over the castle. | work
+m | Nature | high | 3 | druid @ Sacred grove | A great druid who finds it easier to protect trees than people. | idle
+m | Animal Handling | low | 1 | shepherd @ Ranch | A watchful shepherd who counts his sheep every evening. | idle
+m | Animal Handling | low | 2 | dog trainer @ Village | A quiet man who trains guard dogs for his neighbours. | work
+m | Animal Handling | low | 3 | coach driver @ Post station | A careful coach driver who gets all his passengers home safely. | rest
+m | Animal Handling | high | 1 | dog trainer @ Village | A famous trainer whose dogs learn to find people who are lost. | work
+m | Animal Handling | high | 2 | griffin keeper @ Beast yard | A calm man who protects people from griffins and griffins from people. | work
+m | Animal Handling | high | 3 | stable master @ Castle | A great stable master who sees at once when a horse is limping. | work
+m | Cooking | low | 1 | food taster @ Castle | A brave food taster who doesn’t like to hear that people worry about him. | idle
+m | Cooking | low | 2 | butler @ Manor | A loyal butler who locks up at night and checks every door. | walk
+m | Cooking | low | 3 | bath keeper @ Hot spring | A quiet bath keeper who likes to see tired people get some rest. | rest
+m | Cooking | high | 1 | innkeeper @ Tavern | A well-known innkeeper who feeds everyone and watches the door. | idle
+m | Cooking | high | 2 | palace cook @ Castle | A palace cook who lets nobody else touch the king’s food. | angry
+m | Cooking | high | 3 | ship’s cook @ Ship | A great ship’s cook who shows with food that he cares. | work
+m | Mining | low | 1 | mine foreman @ Mining town | A foreman who is always the last to leave the mine. | idle
+m | Mining | low | 2 | stonemason @ Graveyard | A quiet man who carves gravestones so that people are remembered. | work
+m | Mining | low | 3 | miner @ Mining town | A miner who looks out for the others down in the mine. | work
+m | Mining | high | 1 | mine foreman @ Mining town | A strict foreman who closes a mine if it isn’t safe. | angry
+m | Mining | high | 2 | tunnel builder @ Mining town | A master who builds the safest tunnels in the world. | work
+m | Mining | high | 3 | stonemason @ Graveyard | A famous stonemason who has made peace with an old loss. | rest
+m | Smithing | low | 1 | locksmith @ Workshop | A locksmith who makes good locks so that people sleep well. | work
+m | Smithing | low | 2 | weaponsmith @ Castle | A weaponsmith who looks after the guards by giving them good weapons. | work
+m | Smithing | low | 3 | blacksmith @ Village | A man of few words who likes being useful to his village. | work
+m | Smithing | high | 1 | weaponsmith @ Castle | A master smith who prefers making shields to making swords. | work
+m | Smithing | high | 2 | enchanter @ Workshop | A famous enchanter who makes armour that protects the people wearing it. | work
+m | Smithing | high | 3 | bell founder @ Workshop | A great bell founder who makes the bells that warn towns of danger. | work
+m | Crafting | low | 1 | lighthouse keeper @ Harbour | A lighthouse keeper who likes being alone but watching over many. | leisure
+m | Crafting | low | 2 | builder @ Village | A builder who gives people strong houses and solid doors. | work
+m | Crafting | low | 3 | bowyer @ Cabin in the woods | A quiet bowyer who enjoys a calm life in the woods. | work
+m | Crafting | high | 1 | golem maker @ Wizard’s tower | A great golem maker who still doesn’t quite trust golems to keep watch. | idle
+m | Crafting | high | 2 | stonemason @ Workshop | A master stonemason who builds walls that keep whole cities safe. | work
+m | Crafting | high | 3 | tunnel builder @ Mining town | A famous tunnel builder who goes in first to check everything. | walk
+m | Tailoring | low | 1 | net mender @ Fishing village | A quiet net mender who waits for the fishing boats to come home. | work
+m | Tailoring | low | 2 | shoemaker @ Workshop | A shoemaker who notices who limps and makes them better shoes. | work
+m | Tailoring | low | 3 | housekeeper @ Manor | A man who looks after a big house and everybody in it. | walk
+m | Tailoring | high | 1 | court tailor @ Castle | A court tailor who makes fine clothes that also protect against knives. | work
+m | Tailoring | high | 2 | flag and sail maker @ Harbour | A master sail maker who wants every crew to get home. | work
+m | Tailoring | high | 3 | weaver @ Village | A famous weaver who likes knowing that people are warm. | work
+m | Artistry | low | 1 | goldsmith @ Workshop | A quiet goldsmith who makes lucky pendants for people’s loved ones. | work
+m | Artistry | low | 2 | sculptor @ Art studio | A sculptor who mostly carves guardian figures for people’s front doors. | work
+m | Artistry | low | 3 | tattooist @ Art studio | A calm tattooist who takes good care of nervous customers. | work
+m | Artistry | high | 1 | sculptor @ Art studio | A great sculptor who makes statues of people who protected others. | work
+m | Artistry | high | 2 | instrument maker @ Workshop | A silent man who makes fine instruments and likes to hear others play. | leisure
+m | Artistry | high | 3 | goldsmith @ Workshop | A famous goldsmith who guards other people’s treasures as carefully as their lives. | idle
+w | Melee | low | 1 | night watchman @ Town house | A quiet woman who guards a house and likes the still nights. | idle
+w | Melee | low | 2 | masked avenger @ Town house | A woman who protects her street and tells nobody about it. | attack
+w | Melee | low | 3 | caravan guard @ Caravan | A caravan guard who always walks where the danger is. | walk
+w | Melee | high | 1 | captain of the guard @ Castle | A famous captain who knows each of her guards and misses nobody. | idle
+w | Melee | high | 2 | monster hunter @ Village | A great monster hunter who hides her injuries so nobody worries. | rest
+w | Melee | high | 3 | masked avenger @ Town house | A masked fighter who once came too late and never wants to again. | attack
+w | Ranged | low | 1 | caravan guard @ Caravan | A watchful woman who sees danger on the road before others do. | walk
+w | Ranged | low | 2 | night watchman @ Town hall | A woman who is happy when nothing at all happens at night. | rest
+w | Ranged | low | 3 | forest warden @ Cabin in the woods | A forest warden who quietly keeps an eye on everyone passing through. | idle
+w | Ranged | high | 1 | captain of the guard @ Castle | A master archer who teaches her guards to protect each other. | talk
+w | Ranged | high | 2 | monster hunter @ Village | A famous hunter who guards a small village and feels at home there. | work
+w | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A royal huntswoman who enjoys the quiet when no guests need protecting. | leisure
+w | Magic | low | 1 | curse breaker @ Graveyard | A curse breaker who keeps people well behind her while she works. | work
+w | Magic | low | 2 | village wizard @ Village | A village wizard who says little but always comes when needed. | walk
+w | Magic | low | 3 | enchanter @ Workshop | A quiet woman who puts protective spells on doors and windows. | work
+w | Magic | high | 1 | court wizard @ Castle | A great court wizard who trusts no stranger near the queen. | angry
+w | Magic | high | 2 | curse breaker @ Graveyard | A famous curse breaker who helps people that others have given up on. | work
+w | Magic | high | 3 | enchanter @ Workshop | A master enchanter who protects people she will never meet. | work
+w | Spirit | low | 1 | exorcist @ Graveyard | An exorcist who stays with frightened people until they feel safe again. | idle
+w | Spirit | low | 2 | shrine keeper @ Temple | A shrine keeper who prays for everyone who is far from home. | work
+w | Spirit | low | 3 | druid @ Sacred grove | A quiet druid who protects a small grove and its animals. | walk
+w | Spirit | high | 1 | exorcist @ Graveyard | A great exorcist who faces the worst spirits alone to spare others. | work
+w | Spirit | high | 2 | curse breaker @ Graveyard | A curse breaker who is finally learning to forgive herself. | rest
+w | Spirit | high | 3 | druid @ Sacred grove | A famous druid whose forest is a safe place for people in need. | idle
+w | Leadership | low | 1 | night watch sergeant @ Town hall | A sergeant who keeps her orders short and her watchmen safe. | work
+w | Leadership | low | 2 | caravan leader @ Nomad camp | A caravan leader who counts everyone before the camp goes to sleep. | walk
+w | Leadership | low | 3 | mine foreman @ Mining town | A forewoman who sends tired miners home before they have accidents. | work
+w | Leadership | high | 1 | captain of the guard @ Castle | A great captain who works too much because she fears missing something. | rest
+w | Leadership | high | 2 | ship’s captain @ Ship | A famous captain who has never left a sailor behind. | work
+w | Leadership | high | 3 | prison warden @ Prison | A quiet warden who protects the town, and her prisoners too. | walk
+w | Negotiation | low | 1 | toll collector @ Post station | A toll collector who remembers who passed and who hasn’t come back. | idle
+w | Negotiation | low | 2 | innkeeper @ Tavern | An innkeeper who makes sure that all her guests get home safely. | talk
+w | Negotiation | low | 3 | harbour master @ Harbour | A strict harbour master who won’t let boats out in a storm. | angry
+w | Negotiation | high | 1 | harbour master @ Harbour | A respected harbour master who needs few words to settle a quarrel. | work
+w | Negotiation | high | 2 | royal adviser @ Castle | A royal adviser who speaks rarely, and always for the people’s safety. | talk
+w | Negotiation | high | 3 | caravan trader @ Caravan | A great trader who pays more for the safe road. | walk
+w | Intimidation | low | 1 | masked avenger @ Town house | A masked woman who scares off thieves so her neighbours can rest. | work
+w | Intimidation | low | 2 | night watch sergeant @ Town hall | A stern sergeant who is hard on troublemakers and gentle with the scared. | angry
+w | Intimidation | low | 3 | gatekeeper @ Castle | A gatekeeper who enjoys a simple job that suits her well. | idle
+w | Intimidation | high | 1 | captain of the guard @ Castle | A feared captain who has a soft heart for her guards. | work
+w | Intimidation | high | 2 | masked avenger @ Town house | A legendary avenger who makes a dangerous city safe to walk in. | walk
+w | Intimidation | high | 3 | ship’s captain @ Ship | A captain pirates are afraid of, so her crew has peace. | idle
+w | Roguery | low | 1 | masked avenger @ Town house | A woman who watches from the shadows and steps in when needed. | idle
+w | Roguery | low | 2 | detective @ Town house | A detective who cannot stop looking until a missing person is found. | walk
+w | Roguery | low | 3 | card dealer @ Tavern | A quiet card dealer who stops people before they lose too much. | work
+w | Roguery | high | 1 | masked avenger @ Town house | A famous avenger who is lonely sometimes because nobody knows who she is. | rest
+w | Roguery | high | 2 | spy @ Castle | A master spy who guards the king without his knowing. | work
+w | Roguery | high | 3 | smuggler @ Harbour | A great smuggler who secretly brings people in danger to safety. | walk
+w | Lore | low | 1 | detective @ Town house | A detective of few words who listens well to worried people. | idle
+w | Lore | low | 2 | postmaster @ Post station | A postmistress who likes helping people hear that their loved ones are well. | work
+w | Lore | low | 3 | town clerk @ Town hall | A town clerk who keeps the lists and makes sure nobody is forgotten. | work
+w | Lore | high | 1 | detective @ Town house | A great detective who tries to stop crimes before somebody gets hurt. | walk
+w | Lore | high | 2 | star watcher @ Wizard’s tower | A famous star watcher who finally enjoys being awake at night. | leisure
+w | Lore | high | 3 | librarian @ Library | A great librarian who guards dangerous books so they harm nobody. | idle
+w | Doctor | low | 1 | nurse @ House of healing | A nurse who says little, but her patients feel safe with her. | work
+w | Doctor | low | 2 | village healer @ Village | A village healer who visits people who won’t admit they are ill. | walk
+w | Doctor | low | 3 | ship’s doctor @ Ship | A ship’s doctor who worries about her crew in every storm. | idle
+w | Doctor | high | 1 | mountain rescuer @ Mountain hut | A famous rescuer who is always ready to go out. | idle
+w | Doctor | high | 2 | nurse @ House of healing | A great nurse who takes the night shift so that others can sleep. | work
+w | Doctor | high | 3 | royal physician @ Castle | A royal physician who protects the queen from illness instead of swords. | work
+w | Alchemy | low | 1 | food taster @ Castle | A food taster who knows poisons well and keeps the table safe. | work
+w | Alchemy | low | 2 | apothecary @ House of healing | A quiet apothecary who likes seeing people get better. | work
+w | Alchemy | low | 3 | herbalist @ Swamp hut | A herbalist who lives simply and always has medicine ready for others. | walk
+w | Alchemy | high | 1 | apothecary @ House of healing | A famous apothecary who makes cures for the most dangerous poisons. | work
+w | Alchemy | high | 2 | witch @ Swamp hut | A witch people fear, though she quietly protects them all. | idle
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A great herbalist who enjoys her garden and a slower life. | leisure
+w | Athletics | low | 1 | mountain guide @ Mountain hut | A quiet guide who walks last so that nobody falls behind. | walk
+w | Athletics | low | 2 | bell ringer @ Temple | A bell ringer who likes watching over the town from above. | idle
+w | Athletics | low | 3 | ferryman @ Fishing village | A ferrywoman who doesn’t cross when the water is too rough. | idle
+w | Athletics | high | 1 | mountain rescuer @ Mountain hut | A great rescuer who is happiest when everyone is found alive. | celebrate
+w | Athletics | high | 2 | mountain guide @ Mountain hut | A famous guide who carries the tired and never complains. | walk
+w | Athletics | high | 3 | wrestling coach @ Fighting school | A great coach who teaches people to protect themselves. | work
+w | Survival | low | 1 | beacon keeper @ Mountain hut | A beacon keeper who watches for danger so the valley can sleep. | idle
+w | Survival | low | 2 | swamp guide @ Swamp hut | A swamp guide who goes first and tests every step. | walk
+w | Survival | low | 3 | monster hunter @ Village | A monster hunter who mostly walks around the village and checks the fences. | walk
+w | Survival | high | 1 | monster hunter @ Village | A famous monster hunter who is slowly learning to accept help. | talk
+w | Survival | high | 2 | mountain guide @ Mountain hut | A great guide who worries about climbers who go up without her. | idle
+w | Survival | high | 3 | griffin keeper @ Beast yard | A griffin keeper who trusts her griffins to watch her back. | rest
+w | Nature | low | 1 | forest warden @ Sacred grove | A forest warden who guards old trees and enjoys the silence. | idle
+w | Nature | low | 2 | farmer @ Farm | A quiet farmer who is glad that everyone at her table is safe. | work
+w | Nature | low | 3 | falconer @ Castle | A falconer who takes good care of birds that are hurt. | work
+w | Nature | high | 1 | royal huntsman @ Castle | A royal huntswoman who stays close to the king on every hunt. | walk
+w | Nature | high | 2 | falconer @ Castle | A famous falconer who likes birds because they don’t need much talk. | leisure
+w | Nature | high | 3 | druid @ Sacred grove | A great druid who gets very cross when somebody harms her forest. | angry
+w | Animal Handling | low | 1 | dog trainer @ Village | A dog trainer who sleeps better with good guard dogs around. | rest
+w | Animal Handling | low | 2 | reindeer herder @ Nomad camp | A herder who keeps the wolves away from her reindeer. | walk
+w | Animal Handling | low | 3 | stable master @ Post station | A stable mistress who doesn’t let tired horses or riders leave. | angry
+w | Animal Handling | high | 1 | dog trainer @ Beast yard | A famous trainer who teaches dogs to protect people as she did. | work
+w | Animal Handling | high | 2 | falconer @ Castle | A master falconer who has endless patience with frightened birds. | work
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A great horse breeder who raises calm horses that keep riders safe. | work
+w | Cooking | low | 1 | food taster @ Castle | A food taster who takes the risk herself and sees nothing special in it. | idle
+w | Cooking | low | 2 | housekeeper @ Manor | A housekeeper who notices when somebody hasn’t eaten. | work
+w | Cooking | low | 3 | ship’s cook @ Ship | A ship’s cook who counts the crew at every meal. | work
+w | Cooking | high | 1 | palace cook @ Castle | A great palace cook who keeps a very close watch on her kitchen. | work
+w | Cooking | high | 2 | cheese maker @ Ranch | A famous cheese maker who enjoys a life with no danger in it. | leisure
+w | Cooking | high | 3 | baker @ Bakery | A great baker who is awake before everyone and likes it that way. | work
+w | Mining | low | 1 | mine foreman @ Mining town | A forewoman who goes back in whenever a miner is missing. | walk
+w | Mining | low | 2 | builder @ Village | A builder who repairs unsafe houses before anybody gets hurt. | work
+w | Mining | low | 3 | miner @ Mining town | A quiet miner who does hard work with people she trusts. | work
+w | Mining | high | 1 | mine foreman @ Mining town | A famous forewoman whose mine is known for having no accidents. | idle
+w | Mining | high | 2 | tunnel builder @ Mining town | A master who digs safe tunnels under dangerous mountains. | work
+w | Mining | high | 3 | stonemason @ Workshop | A great stonemason who likes building things that protect people for centuries. | work
+w | Smithing | low | 1 | locksmith @ Workshop | A locksmith who likes doors best when they are properly locked. | work
+w | Smithing | low | 2 | weaponsmith @ Castle | A weaponsmith who finds it hard to stay behind when the guards leave. | idle
+w | Smithing | low | 3 | enchanter @ Workshop | A quiet woman who makes simple rings that warn people of danger. | work
+w | Smithing | high | 1 | enchanter @ Workshop | A great enchanter who makes the best magic shields in the world. | work
+w | Smithing | high | 2 | weaponsmith @ Castle | A master weaponsmith who checks everything twice because lives depend on it. | work
+w | Smithing | high | 3 | blacksmith @ Village | A famous blacksmith who stays in her village because people need her there. | work
+w | Crafting | low | 1 | lighthouse keeper @ Harbour | A lighthouse keeper who still thinks of a ship she couldn’t save. | idle
+w | Crafting | low | 2 | bowyer @ Workshop | A bowyer who makes reliable bows for guards and hunters. | work
+w | Crafting | low | 3 | stonemason @ Workshop | A stonemason who is happy fixing walls and wells for her neighbours. | work
+w | Crafting | high | 1 | golem maker @ Wizard’s tower | A great golem maker who sends golems into danger instead of people. | work
+w | Crafting | high | 2 | bowyer @ Cabin in the woods | A master bowyer who has found a quiet home and still guards the door. | idle
+w | Crafting | high | 3 | tunnel builder @ Mining town | A famous tunnel builder who builds escape tunnels for towns in danger. | work
+w | Tailoring | low | 1 | maid @ Castle | A silent maid who keeps an eye on the princess. | idle
+w | Tailoring | low | 2 | housekeeper @ Manor | A housekeeper who fusses over everyone but never lets them fuss over her. | walk
+w | Tailoring | low | 3 | net mender @ Fishing village | A net mender who likes quiet work beside people she cares about. | work
+w | Tailoring | high | 1 | court tailor @ Castle | A great court tailor who sees at a glance who is unwell. | work
+w | Tailoring | high | 2 | flag and sail maker @ Fishing village | A master sail maker who makes sails that hold in any storm. | work
+w | Tailoring | high | 3 | flying carpet weaver @ Caravan | A famous weaver who makes flying carpets that nobody can fall off. | work
+w | Artistry | low | 1 | goldsmith @ Workshop | A quiet goldsmith who likes making wedding rings for happy couples. | work
+w | Artistry | low | 2 | painter @ Art studio | A painter who paints people so that their families can remember them. | work
+w | Artistry | low | 3 | musician @ Tavern | A musician who plays softly and watches the tavern door. | work
+w | Artistry | high | 1 | tapestry weaver @ Castle | A great tapestry weaver who shows the guards and helpers others forget. | work
+w | Artistry | high | 2 | goldsmith @ Workshop | A famous goldsmith who enjoys calm work after years of danger. | leisure
+w | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist who gives soldiers protective signs before they leave. | work

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | gatekeeper @ Castle | A trusting gatekeeper who believes whatever people tell him at the gate. | talk
+m | Melee | low | 2 | caravan guard @ Caravan | A cheerful young man who loves seeing new places with the caravan. | walk
+m | Melee | low | 3 | wrestling coach @ Fighting school | A kind coach who believes every one of his students can become good. | talk
+m | Melee | high | 1 | royal champion @ Castle | A famous champion who fights for his king and trusts him completely. | idle
+m | Melee | high | 2 | sword teacher @ Fighting school | A great sword teacher who hopes his students will never need to fight. | work
+m | Melee | high | 3 | monster hunter @ Village | A famous monster hunter who always hopes the monster will turn out to be friendly. | walk
+m | Ranged | low | 1 | falconer @ Beast yard | A young falconer who is delighted every time his bird comes back. | celebrate
+m | Ranged | low | 2 | beacon keeper @ Harbour | A trusting man who is happy that his light helps every ship. | idle
+m | Ranged | low | 3 | trick archer @ Circus | A young archer who is glad to shoot at things that cannot be hurt. | work
+m | Ranged | high | 1 | trick archer @ Circus | A famous archer who is as amazed by his own tricks as the crowd is. | celebrate
+m | Ranged | high | 2 | falconer @ Beast yard | A master falconer whose birds trust him because he trusts them. | work
+m | Ranged | high | 3 | shooting champion @ Arena | A great champion who thinks of all his rivals as friends. | talk
+m | Magic | low | 1 | flying carpet weaver @ Shop | A trusting weaver who lets customers pay later and believes they will. | talk
+m | Magic | low | 2 | stage magician @ Circus | A young magician who loves to see people amazed. | work
+m | Magic | low | 3 | village wizard @ Village | A friendly wizard who gladly helps the village with every small request. | walk
+m | Magic | high | 1 | flying carpet weaver @ Caravan | A famous weaver who still finds it wonderful that carpets can fly. | work
+m | Magic | high | 2 | stage magician @ Circus | A great magician who uses real magic because he does not like fooling people. | work
+m | Magic | high | 3 | star watcher @ Wizard’s tower | A great star watcher who never stops asking simple questions about the sky. | idle
+m | Spirit | low | 1 | pilgrim @ Open road | A trusting pilgrim who makes friends with everyone he meets on the road. | walk
+m | Spirit | low | 2 | ghost keeper @ Graveyard | A kind man who is not afraid of ghosts and enjoys their company. | talk
+m | Spirit | low | 3 | bell ringer @ Temple | A simple, happy life of ringing the temple bells every day. | rest
+m | Spirit | high | 1 | pilgrim @ Open road | A famous pilgrim whose simple faith in people gives others hope. | walk
+m | Spirit | high | 2 | ghost keeper @ Graveyard | A great ghost keeper who listens to the dead and believes every word. | idle
+m | Spirit | high | 3 | druid @ Sacred grove | A wise druid who looks at the forest with wonder every day. | work
+m | Leadership | low | 1 | ringmaster @ Circus | A young ringmaster who enjoys the show as much as the audience does. | celebrate
+m | Leadership | low | 2 | farm overseer @ Farm | A trusting overseer who believes every excuse his workers give him. | talk
+m | Leadership | low | 3 | theatre owner @ Theatre | A theatre owner who gives every hopeful actor a chance. | talk
+m | Leadership | high | 1 | ringmaster @ Circus | A famous ringmaster whose honest delight makes the whole crowd happy. | work
+m | Leadership | high | 2 | village elder @ Village | A very young elder whom everyone respects because he is fair and kind. | talk
+m | Leadership | high | 3 | feast master @ Castle | A great feast master who wants all the guests to be friends. | work
+m | Negotiation | low | 1 | flower seller @ Market | A cheerful man who likes selling flowers because they make people happy. | work
+m | Negotiation | low | 2 | postmaster @ Post station | A happy postmaster who hopes there is good news in every letter. | idle
+m | Negotiation | low | 3 | guild receptionist @ Town hall | A friendly receptionist who listens well to everybody who comes in. | work
+m | Negotiation | high | 1 | envoy @ Castle | A famous envoy who makes peace because both sides can see he is honest. | talk
+m | Negotiation | high | 2 | innkeeper @ Tavern | A famous innkeeper who welcomes every stranger as a friend. | talk
+m | Negotiation | high | 3 | caravan trader @ Caravan | A great trader who does well because nobody wants to cheat him. | work
+m | Intimidation | low | 1 | gatekeeper @ Castle | A gatekeeper who does not like being strict and would rather let everybody in. | idle
+m | Intimidation | low | 2 | toll collector @ Post station | A toll collector who asks nicely and is happy when people pay. | talk
+m | Intimidation | low | 3 | ringmaster @ Circus | A gentle man who is surprised at how loud he can be in the ring. | work
+m | Intimidation | high | 1 | beast tamer @ Beast yard | A great tamer who is not afraid because he believes no beast is bad. | work
+m | Intimidation | high | 2 | ringmaster @ Circus | A famous ringmaster with a huge voice and a very soft heart. | celebrate
+m | Intimidation | high | 3 | ship’s captain @ Ship | A famous captain whose crew protects him from people who would cheat him. | idle
+m | Roguery | low | 1 | treasure hunter @ Open road | A treasure hunter who believes every treasure map he is sold. | walk
+m | Roguery | low | 2 | stage magician @ Circus | A young magician who finds it hard not to tell people how his tricks work. | talk
+m | Roguery | low | 3 | gem hunter @ Cave home | A young man who thinks every shiny stone is beautiful, even the worthless ones. | celebrate
+m | Roguery | high | 1 | stage magician @ Circus | A great magician whom nobody suspects of tricks because he looks so honest. | work
+m | Roguery | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who finds treasure because he believes the old tales. | celebrate
+m | Roguery | high | 3 | gem hunter @ Mining town | A famous gem hunter who gladly tells everyone where to look. | talk
+m | Lore | low | 1 | postmaster @ Post station | A young postmaster who enjoys learning about all the places letters come from. | work
+m | Lore | low | 2 | storyteller @ Nomad camp | A storyteller who believes that all of his stories are true. | work
+m | Lore | low | 3 | map maker @ Harbour | A map maker who puts in everything the sailors tell him. | work
+m | Lore | high | 1 | star watcher @ Wizard’s tower | A great scholar who finally gets to learn what the moon is made of. | work
+m | Lore | high | 2 | explorer @ Ship | A famous explorer who is welcomed everywhere because he comes as a friend. | celebrate
+m | Lore | high | 3 | monster scholar @ Beast yard | A great scholar who wants people to see the good side of monsters. | work
+m | Doctor | low | 1 | animal doctor @ Farm | A kind animal doctor who likes his patients because they never lie. | work
+m | Doctor | low | 2 | nurse @ House of healing | A gentle nurse who is hurt when a patient breaks a promise to rest. | idle
+m | Doctor | low | 3 | bath keeper @ Hot spring | A friendly bath keeper with an easy life and happy guests. | rest
+m | Doctor | high | 1 | animal doctor @ Farm | A famous animal doctor who does his best for every farm animal, big or small. | work
+m | Doctor | high | 2 | nurse @ House of healing | A greatly respected nurse who cares for friends and enemies alike. | work
+m | Doctor | high | 3 | herbalist @ Garden cottage | A famous herbalist who gives his medicine to anyone who says they need it. | talk
+m | Alchemy | low | 1 | candle maker @ Temple | A quiet, happy life of making candles for the temple. | work
+m | Alchemy | low | 2 | herbalist @ Garden cottage | A young herbalist who has to learn that not every remedy people swear by works. | work
+m | Alchemy | low | 3 | firework maker @ Laboratory | A young man who makes fireworks because he loves watching them. | celebrate
+m | Alchemy | high | 1 | firework maker @ Laboratory | A famous firework maker who is happy that his explosions only bring joy now. | celebrate
+m | Alchemy | high | 2 | herbalist @ Garden cottage | A great herbalist who learned so much because he listens to everybody. | idle
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A famous winemaker who is proud and amazed that people love his wine. | work
+m | Athletics | low | 1 | coconut picker @ Fishing village | A happy man who climbs trees all day and enjoys the view. | leisure
+m | Athletics | low | 2 | messenger @ Post station | A keen messenger who believes it every time he is told a message is urgent. | walk
+m | Athletics | low | 3 | bell ringer @ Temple | A strong young man who is proud that the whole town hears his bells. | work
+m | Athletics | high | 1 | surfer @ Fishing village | A famous surfer who simply loves the sea and is never afraid of it. | work
+m | Athletics | high | 2 | juggler @ Circus | A great juggler who gladly tries whatever the crowd asks him to. | work
+m | Athletics | high | 3 | acrobat @ Circus | A great acrobat who trusts his partners completely to catch him. | work
+m | Survival | low | 1 | truffle hunter @ Village | A trusting man who enjoys looking for truffles in the woods. | walk
+m | Survival | low | 2 | treasure hunter @ Open road | A hopeful man who finds little treasure but is never disappointed for long. | rest
+m | Survival | low | 3 | reindeer herder @ Nomad camp | A young man who feels at home with the nomads who took him in. | work
+m | Survival | high | 1 | explorer @ Open road | A famous explorer who finds something to wonder at wherever he goes. | walk
+m | Survival | high | 2 | griffin keeper @ Beast yard | A great griffin keeper who sees good in even the wildest griffin. | work
+m | Survival | high | 3 | wanderer @ Open road | A famous wanderer who sleeps soundly anywhere because he trusts the world. | rest
+m | Nature | low | 1 | coconut picker @ Fishing village | A simple life by the sea that he finds perfect. | rest
+m | Nature | low | 2 | beekeeper @ Farm | A beekeeper who gets stung now and then and never blames the bees. | work
+m | Nature | low | 3 | bird keeper @ Sacred grove | A gentle man who loves listening to the birds he looks after. | idle
+m | Nature | high | 1 | gardener @ Garden cottage | A famous gardener who is happy about every single flower. | work
+m | Nature | high | 2 | druid @ Sacred grove | A great druid who welcomes everyone to his grove, even those who once harmed it. | talk
+m | Nature | high | 3 | falconer @ Beast yard | A famous falconer who loves his birds but feels sorry for the rabbits. | idle
+m | Animal Handling | low | 1 | goose keeper @ Village | A sweet man who likes his geese even though they bite him. | work
+m | Animal Handling | low | 2 | shepherd @ Ranch | A peaceful shepherd who is glad that nobody fights here. | rest
+m | Animal Handling | low | 3 | reindeer herder @ Nomad camp | A young herder who talks to his reindeer as if they were friends. | talk
+m | Animal Handling | high | 1 | griffin keeper @ Beast yard | A famous griffin keeper who can hardly believe he works with griffins. | celebrate
+m | Animal Handling | high | 2 | horse breeder @ Ranch | A great horse breeder who believes buyers when they promise to be kind. | work
+m | Animal Handling | high | 3 | dog trainer @ Village | A famous dog trainer who gets on with dogs because they are just like him. | work
+m | Cooking | low | 1 | frog catcher @ Swamp hut | A soft-hearted frog catcher who feels sorry for the frogs and lets many go. | idle
+m | Cooking | low | 2 | sweet maker @ Shop | A sweet maker who gives too much away because he likes happy faces. | talk
+m | Cooking | low | 3 | cheese maker @ Farm | A young cheese maker who is delighted that milk can turn into cheese. | work
+m | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker who loves sweets as much as his customers do. | work
+m | Cooking | high | 2 | baker @ Bakery | A great baker who never turns a hungry person away. | work
+m | Cooking | high | 3 | cheese maker @ Farm | A famous cheese maker who freely shares his recipes with anyone who asks. | talk
+m | Mining | low | 1 | gold digger @ Open road | A hopeful gold digger who is sure he will find gold tomorrow. | work
+m | Mining | low | 2 | builder @ Village | A builder who likes making homes for people and seeing them move in. | work
+m | Mining | low | 3 | treasure hunter @ Old ruins | A treasure hunter who is often fooled by partners but still likes working with others. | talk
+m | Mining | high | 1 | gem hunter @ Cave home | A famous gem hunter who loves his quiet life among sparkling stones. | leisure
+m | Mining | high | 2 | archaeologist @ Old ruins | A great archaeologist who asks the simple questions other scholars forget to ask. | work
+m | Mining | high | 3 | sculptor @ Art studio | A famous sculptor who shows the good side of everybody he carves. | work
+m | Smithing | low | 1 | nail and horseshoe maker @ Village | A young smith who is happy to make small things that everyone needs. | work
+m | Smithing | low | 2 | enchanter @ Wizard’s tower | A young enchanter who is still thrilled each time his magic works. | celebrate
+m | Smithing | low | 3 | farrier @ Ranch | A gentle farrier who always worries about hurting the horses. | work
+m | Smithing | high | 1 | bell founder @ Workshop | A famous bell founder who loves the sound of every new bell. | celebrate
+m | Smithing | high | 2 | inventor @ Laboratory | A great inventor who succeeds because nobody told him it was impossible. | work
+m | Smithing | high | 3 | enchanter @ Wizard’s tower | A great enchanter who trusts that people will only use his magic for good. | work
+m | Crafting | low | 1 | toymaker @ Shop | A young toymaker who enjoys playing with his own toys. | leisure
+m | Crafting | low | 2 | puppeteer @ Market | A puppeteer who cares about his puppets as if they were real. | work
+m | Crafting | low | 3 | glassblower @ Workshop | A young glassblower who never gets tired of watching glass take shape. | work
+m | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who is good at it because he never lost his sense of wonder. | work
+m | Crafting | high | 2 | golem maker @ Wizard’s tower | A great golem maker who treats his golems as friends. | talk
+m | Crafting | high | 3 | carpenter @ Village | A great carpenter who is content to live simply in a small village. | work
+m | Tailoring | low | 1 | flying carpet weaver @ Caravan | A young weaver who likes flying on his carpets as much as making them. | celebrate
+m | Tailoring | low | 2 | net mender @ Fishing village | A net mender who listens to fishermen’s tall tales and believes them all. | work
+m | Tailoring | low | 3 | hat maker @ Shop | A hat maker who honestly thinks everyone looks good in his hats. | talk
+m | Tailoring | high | 1 | flying carpet weaver @ Caravan | A famous weaver who is glad his carpets bring faraway people together. | talk
+m | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who half believes the actors really are kings. | work
+m | Tailoring | high | 3 | weaver @ Village | A famous weaver who is surprised that anyone has heard of him. | work
+m | Artistry | low | 1 | clown @ Circus | A happy clown who does not always know why people laugh. | work
+m | Artistry | low | 2 | puppeteer @ Theatre | A gentle puppeteer whose plays always end with everyone making peace. | work
+m | Artistry | low | 3 | artist’s model @ Art studio | A trusting man who sits still for painters and likes every picture of him. | idle
+m | Artistry | high | 1 | juggler @ Circus | A famous juggler who believes everyone could do it if they tried. | talk
+m | Artistry | high | 2 | cake maker @ Bakery | A great cake maker who loves being part of so many happy days. | work
+m | Artistry | high | 3 | painter @ Art studio | A famous painter who paints the world as beautiful as he sees it. | work
+w | Melee | low | 1 | gatekeeper @ Castle | A friendly gatekeeper who enjoys greeting everyone who comes to the castle. | talk
+w | Melee | low | 2 | caravan guard @ Caravan | A caravan guard who tries to talk kindly to bandits before she fights them. | talk
+w | Melee | low | 3 | sword teacher @ Fighting school | A patient sword teacher who is happy about every small thing her students learn. | celebrate
+w | Melee | high | 1 | arena champion @ Arena | A great champion who wants to be friends with everyone she beats. | celebrate
+w | Melee | high | 2 | royal champion @ Castle | A famous champion who still finds living in a castle wonderful. | walk
+w | Melee | high | 3 | sword teacher @ Fighting school | A famous teacher who has to warn her students about tricks she once fell for. | work
+w | Ranged | low | 1 | trick archer @ Circus | A young archer who is delighted that people clap for her. | celebrate
+w | Ranged | low | 2 | forest warden @ Sacred grove | A trusting warden who lets poachers go when they say they are sorry. | walk
+w | Ranged | low | 3 | falconer @ Castle | A young falconer who is happy looking after the castle’s birds. | work
+w | Ranged | high | 1 | falconer @ Beast yard | A great falconer who lets her birds fly free and trusts them to return. | idle
+w | Ranged | high | 2 | trick archer @ Circus | A famous archer whose helpers trust her as fully as she trusts them. | work
+w | Ranged | high | 3 | bowyer @ Workshop | A famous bowyer who hopes her bows are only used for sport. | work
+w | Magic | low | 1 | flying carpet weaver @ Caravan | A young weaver who loves travelling and showing people her carpets. | talk
+w | Magic | low | 2 | stage magician @ Circus | A young magician who loves the other acts and watches them every night. | leisure
+w | Magic | low | 3 | village wizard @ Village | A village wizard who is often asked for silly spells and takes them all seriously. | work
+w | Magic | high | 1 | star watcher @ Wizard’s tower | A great star watcher who is happy to stay up all night looking at the sky. | work
+w | Magic | high | 2 | flying carpet weaver @ Shop | A famous weaver who sells too cheaply because she believes every sad story. | work
+w | Magic | high | 3 | stage magician @ Circus | A famous magician whose joy in magic is completely real. | celebrate
+w | Spirit | low | 1 | shrine keeper @ Sacred grove | A quiet life of caring for a small shrine and its visitors. | work
+w | Spirit | low | 2 | pilgrim @ Open road | A pilgrim who is often sent the wrong way and enjoys it anyway. | walk
+w | Spirit | low | 3 | ghost keeper @ Graveyard | A kind woman who thinks ghosts are only lonely and keeps them company. | talk
+w | Spirit | high | 1 | pilgrim @ Open road | A famous pilgrim whom many people follow because she is so full of trust. | walk
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A great ghost keeper who calms angry ghosts by simply being kind. | work
+w | Spirit | high | 3 | shaman @ Nomad camp | A great shaman whom the spirits like because she really listens. | work
+w | Leadership | low | 1 | ringmaster @ Circus | A young ringmaster who honestly thinks every act is the best in the world. | work
+w | Leadership | low | 2 | farm overseer @ Farm | A kind overseer whose workers work hard because they do not want to disappoint her. | walk
+w | Leadership | low | 3 | caravan leader @ Caravan | A caravan leader who takes along anyone who asks. | walk
+w | Leadership | high | 1 | theatre owner @ Theatre | A famous theatre owner who still cries and laughs at every play. | celebrate
+w | Leadership | high | 2 | abbot @ Temple | A great abbot who forgives everyone and finds that it often makes them better. | talk
+w | Leadership | high | 3 | ringmaster @ Circus | A famous ringmaster who has found a big family in her circus. | rest
+w | Negotiation | low | 1 | flower seller @ Garden cottage | A happy woman who grows her own flowers and likes chatting with customers. | talk
+w | Negotiation | low | 2 | shopkeeper @ Shop | A shopkeeper who tells customers honestly what is wrong with her goods. | work
+w | Negotiation | low | 3 | matchmaker @ Town house | A young matchmaker who believes there is somebody for everyone. | work
+w | Negotiation | high | 1 | matchmaker @ Town house | A famous matchmaker who sees good things in people that others miss. | talk
+w | Negotiation | high | 2 | envoy @ Castle | A great envoy who asks simple questions that nobody else dares to ask. | work
+w | Negotiation | high | 3 | dressmaker to the rich @ Shop | A famous dressmaker whom rich ladies love because her praise is always honest. | work
+w | Intimidation | low | 1 | gatekeeper @ Castle | A gatekeeper who practises looking stern but would rather smile. | idle
+w | Intimidation | low | 2 | toll collector @ Post station | A toll collector who believes everyone who says they have no money. | idle
+w | Intimidation | low | 3 | auctioneer @ Market | A lively auctioneer who gets excited about everything she sells. | work
+w | Intimidation | high | 1 | ringmaster @ Circus | A famous ringmaster who can silence a crowd and is amazed that it works. | work
+w | Intimidation | high | 2 | beast tamer @ Circus | A famous beast tamer who treats her lions like good friends. | work
+w | Intimidation | high | 3 | auctioneer @ Market | A famous auctioneer whom buyers trust because she cannot lie. | talk
+w | Roguery | low | 1 | treasure hunter @ Open road | A cheerful treasure hunter who enjoys the search more than the treasure. | walk
+w | Roguery | low | 2 | court jester @ Castle | A court jester who is funny because she takes everything seriously. | work
+w | Roguery | low | 3 | gem hunter @ Mining town | A gem hunter who is often paid too little and thinks the buyers are nice. | work
+w | Roguery | high | 1 | treasure hunter @ Open road | A famous treasure hunter who gives much of what she finds to people in need. | talk
+w | Roguery | high | 2 | stage magician @ Circus | A great magician who feels a little bad about fooling people. | idle
+w | Roguery | high | 3 | court jester @ Castle | A famous jester who tells the king the plain truth without meaning any harm. | talk
+w | Lore | low | 1 | letter writer @ Market | A letter writer who is moved by everything people ask her to write. | work
+w | Lore | low | 2 | treasure hunter @ Open road | A treasure hunter who follows old legends and believes every one of them. | walk
+w | Lore | low | 3 | bookseller @ Shop | A bookseller who loves stories and tells every customer about them. | talk
+w | Lore | high | 1 | star watcher @ Wizard’s tower | A famous star watcher who gladly explains the sky to anyone who asks. | talk
+w | Lore | high | 2 | wanderer @ Open road | A famous wanderer who knows so much because people love telling her things. | walk
+w | Lore | high | 3 | librarian @ Library | A great librarian who had to learn that not everything in books is true. | work
+w | Doctor | low | 1 | herbalist @ Garden cottage | A quiet life of growing herbs and helping her neighbours. | leisure
+w | Doctor | low | 2 | nurse @ House of healing | A sweet nurse who believes patients when they say they feel fine. | work
+w | Doctor | low | 3 | animal doctor @ Farm | A gentle animal doctor who is happy whenever an animal gets well. | celebrate
+w | Doctor | high | 1 | nurse @ House of healing | A famous nurse whose trust and hope help the sick get better. | talk
+w | Doctor | high | 2 | animal doctor @ Ranch | A great animal doctor who can calm any frightened horse. | work
+w | Doctor | high | 3 | herbalist @ Garden cottage | A famous herbalist who treats everyone, even people who once hurt her. | work
+w | Alchemy | low | 1 | candle maker @ Temple | A candle maker who likes to think that every candle carries a good wish. | work
+w | Alchemy | low | 2 | herbalist @ Garden cottage | A young herbalist who is curious about every plant she finds. | work
+w | Alchemy | low | 3 | perfume maker @ Shop | A perfume maker who is delighted by every new smell. | work
+w | Alchemy | high | 1 | firework maker @ Laboratory | A famous firework maker who loves hearing the crowd cheer. | celebrate
+w | Alchemy | high | 2 | perfume maker @ Shop | A great perfume maker who is kind to rivals who copy her. | work
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A great herbalist who had to learn that some people misuse her herbs. | idle
+w | Athletics | low | 1 | pearl diver @ Fishing village | A young pearl diver who finds the world under water wonderful. | work
+w | Athletics | low | 2 | acrobat @ Circus | A young acrobat who is brave because she never thinks she might fall. | work
+w | Athletics | low | 3 | messenger @ Post station | A cheerful messenger who likes meeting the people she brings letters to. | talk
+w | Athletics | high | 1 | dancer @ Theatre | A famous dancer who simply dances because it makes her happy. | work
+w | Athletics | high | 2 | pearl diver @ Fishing village | A famous pearl diver who does not care much what her pearls are worth. | rest
+w | Athletics | high | 3 | acrobat @ Circus | A great acrobat who feels as if she can fly. | celebrate
+w | Survival | low | 1 | frog catcher @ Swamp hut | A frog catcher who finds the swamp pretty when nobody else does. | walk
+w | Survival | low | 2 | gem hunter @ Mining town | A young gem hunter who is glad for others when they find more than she does. | celebrate
+w | Survival | low | 3 | ferryman @ Fishing village | A ferrywoman who loves hearing where all her passengers are going. | work
+w | Survival | high | 1 | dragon keeper @ Beast yard | A famous dragon keeper who gets burned sometimes and always forgives the dragons. | work
+w | Survival | high | 2 | explorer @ Ship | A great explorer who sails off to see whether the old sailors’ tales are true. | leisure
+w | Survival | high | 3 | gem hunter @ Mining town | A famous gem hunter who still gets excited about the smallest stone. | work
+w | Nature | low | 1 | flower seller @ Garden cottage | A gentle woman who lives a simple, happy life among her flowers. | work
+w | Nature | low | 2 | fruit grower @ Farm | A fruit grower who does not mind when people help themselves to her fruit. | idle
+w | Nature | low | 3 | truffle hunter @ Village | A truffle hunter who tells the whole village where the best truffles grow. | talk
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous flower breeder who waits for each new flower with great joy. | work
+w | Nature | high | 2 | druid @ Sacred grove | A great druid who believes that every living thing is good. | work
+w | Nature | high | 3 | falconer @ Beast yard | A famous falconer who loves to watch her birds in the sky. | leisure
+w | Animal Handling | low | 1 | goose keeper @ Farm | A happy goose keeper who has everything she wants on a small farm. | rest
+w | Animal Handling | low | 2 | beekeeper @ Garden cottage | A calm beekeeper who trusts her bees and is hardly ever stung. | work
+w | Animal Handling | low | 3 | bird keeper @ Sacred grove | A bird keeper who feels that the birds are singing just for her. | idle
+w | Animal Handling | high | 1 | dragon keeper @ Cave home | A great dragon keeper who made friends with dragons because she did not fear them. | talk
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A famous horse breeder who finds it hard to say goodbye to her horses. | work
+w | Animal Handling | high | 3 | riding teacher @ Ranch | A famous riding teacher who shows people how to trust their horse. | work
+w | Cooking | low | 1 | sweet maker @ Shop | A sweet maker who thinks she has the nicest job in the world. | work
+w | Cooking | low | 2 | maid @ Manor | A cheerful maid who believes all the gossip in the house. | talk
+w | Cooking | low | 3 | frog catcher @ Swamp hut | A frog catcher who cooks frogs well but always says sorry to them. | work
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who is as excited about each party as the guests are. | celebrate
+w | Cooking | high | 2 | sweet maker @ Bakery | A great sweet maker who believes sweets can end any quarrel. | work
+w | Cooking | high | 3 | cheese maker @ Ranch | A famous cheese maker who loves her cows and her peaceful life. | work
+w | Mining | low | 1 | gem hunter @ Mining town | A young gem hunter whom the rough miners look after like a sister. | talk
+w | Mining | low | 2 | archaeologist @ Old ruins | A young archaeologist who loves imagining the people who lived there long ago. | work
+w | Mining | low | 3 | gold digger @ Mining town | A gold digger who was sold a bad mine but likes it there. | work
+w | Mining | high | 1 | gem hunter @ Cave home | A famous gem hunter who finds the dark caves beautiful and not scary. | walk
+w | Mining | high | 2 | treasure hunter @ Open road | A famous treasure hunter who shares fairly and expects others to do the same. | talk
+w | Mining | high | 3 | sculptor @ Art studio | A great sculptor who believes there is something lovely inside every stone. | work
+w | Smithing | low | 1 | enchanter @ Wizard’s tower | A young enchanter who asks many questions and learns something new every day. | talk
+w | Smithing | low | 2 | kettle maker @ Workshop | A kettle maker who likes to think of people having tea together. | work
+w | Smithing | low | 3 | tinker @ Market | A tinker who fixes things for people and often forgets to ask for money. | work
+w | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who finds her own magic as wonderful as everyone else does. | work
+w | Smithing | high | 2 | bell founder @ Workshop | A famous bell founder who is proud that her bells call people together. | work
+w | Smithing | high | 3 | gem cutter @ Shop | A great gem cutter who was once fooled by fakes and is not anymore. | work
+w | Crafting | low | 1 | glassblower @ Workshop | A young glassblower who makes pretty things and is happy with her work. | work
+w | Crafting | low | 2 | candle maker @ Temple | A candle maker who enjoys the peace of the temple after all the fighting. | rest
+w | Crafting | low | 3 | toymaker @ Workshop | A toymaker who loves making simple toys that make people smile. | work
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who enjoys trying out every new toy herself. | leisure
+w | Crafting | high | 2 | golem maker @ Wizard’s tower | A great golem maker whose golems are gentle because she is. | work
+w | Crafting | high | 3 | instrument maker @ Workshop | A famous instrument maker who is delighted each time she hears one played. | work
+w | Tailoring | low | 1 | maid @ Castle | A young maid who is excited to work in a real castle. | walk
+w | Tailoring | low | 2 | flying carpet weaver @ Caravan | A trusting weaver who has found good friends in the caravan. | work
+w | Tailoring | low | 3 | hat maker @ Shop | A hat maker who makes any hat people ask for, even as a joke. | work
+w | Tailoring | high | 1 | flying carpet weaver @ Shop | A famous weaver who is proud that people trust her carpets to carry them. | idle
+w | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who feels sorry for the villains and dresses them nicely. | work
+w | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who is just as kind to poor customers as to rich ones. | talk
+w | Artistry | low | 1 | dancer @ Theatre | A young dancer who is happy just to be on a real stage. | work
+w | Artistry | low | 2 | clown @ Circus | A sweet clown who falls for the same trick every night, and people love it. | work
+w | Artistry | low | 3 | storyteller @ Nomad camp | A storyteller who likes happy endings and gives one to every story. | work
+w | Artistry | high | 1 | dancer @ Theatre | A great dancer who shows her feelings openly, and people love her for it. | celebrate
+w | Artistry | high | 2 | painter @ Art studio | A famous painter who believes any excuse for not paying her. | work
+w | Artistry | high | 3 | juggler @ Circus | A famous juggler who has as much fun as the people watching her. | work

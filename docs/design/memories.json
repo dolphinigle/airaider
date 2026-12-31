@@ -176,10 +176,10 @@
    "id": "retired",
    "when": "a merc retires",
    "role": "retiree",
-   "rarity": "Epic",
+   "rarity": "Rare",
    "line": "Retired from the company",
    "second": "",
-   "picture": "own portrait"
+   "picture": "the event"
   },
   {
    "group": "Coming and going",
@@ -189,17 +189,17 @@
    "rarity": "Rare",
    "line": "{name}, {tie}, retired",
    "second": "",
-   "picture": "their portrait"
+   "picture": "the event"
   },
   {
    "group": "Coming and going",
    "id": "returned",
    "when": "a retired merc comes back",
    "role": "retiree",
-   "rarity": "Epic",
+   "rarity": "Rare",
    "line": "Came back from retirement",
    "second": "",
-   "picture": "own portrait"
+   "picture": "the event"
   },
   {
    "group": "Coming and going",
@@ -209,7 +209,7 @@
    "rarity": "Rare",
    "line": "{name}, {tie}, came back from retirement",
    "second": "",
-   "picture": "their portrait"
+   "picture": "the event"
   },
   {
    "group": "Coming and going",

@@ -1,0 +1,126 @@
+w | Melee | low | 1 | sword teacher @ Fighting school | A gentle woman who teaches beginners the sword with great patience. | talk
+w | Melee | low | 2 | gatekeeper @ Castle | A polite woman who welcomes guests at the gate and lets no enemy through. | idle
+w | Melee | low | 3 | retiree @ Hot spring | A woman who always looked after others and is now learning to rest. | rest
+w | Melee | high | 1 | sword teacher @ Fighting school | A famous sword master who never raises her voice, and whose students all obey her. | attack
+w | Melee | high | 2 | royal champion @ Castle | A modest woman who fights for the queen and does not care for the fame. | attack
+w | Melee | high | 3 | masked avenger @ Town house | A quiet housewife by day who protects the weak with her sword at night. | attack
+w | Ranged | low | 1 | gatekeeper @ Castle | A calm woman who guards the gate with her bow and likes keeping everyone safe. | idle
+w | Ranged | low | 2 | forest warden @ Sacred grove | A quiet woman who looks after a sacred forest as if it were her home. | walk
+w | Ranged | low | 3 | beacon keeper @ Mountain hut | A devoted woman who keeps watch alone so that the people below can sleep. | idle
+w | Ranged | high | 1 | archery teacher @ Fighting school | A great archer who teaches that a calm heart matters more than strength. | work
+w | Ranged | high | 2 | royal champion @ Castle | The best archer in the kingdom, who is embarrassed when people praise her. | attack
+w | Ranged | high | 3 | bowyer @ Workshop | A famous archer who now enjoys the quiet work of making fine bows. | leisure
+w | Magic | low | 1 | flying carpet weaver @ Shop | A careful woman who weaves simple flying carpets that carry people home safely. | idle
+w | Magic | low | 2 | village wizard @ Village | A kind woman who helps her neighbours with small spells and asks for little. | work
+w | Magic | low | 3 | curse breaker @ Town house | A gentle woman who frees people from small curses and calms their fears. | work
+w | Magic | high | 1 | curse breaker @ Town house | A famous curse breaker who takes on the worst curses and never gives up. | work
+w | Magic | high | 2 | flying carpet weaver @ Shop | A modest woman who weaves the finest flying carpets in the world. | idle
+w | Magic | high | 3 | retiree @ Hot spring | A great sorceress who wants no more fame, only a peaceful life. | rest
+w | Spirit | low | 1 | shrine keeper @ Temple | A devoted woman who keeps a small shrine clean and enjoys the quiet. | idle
+w | Spirit | low | 2 | gravekeeper @ Graveyard | A faithful woman who tends the graves of people who have no family left. | walk
+w | Spirit | low | 3 | curse breaker @ Town house | A soft-spoken woman who politely but firmly tells evil spirits to leave. | talk
+w | Spirit | high | 1 | tea master @ Terraced hill | A graceful tea master whose famous ceremony brings peace to troubled people. | idle
+w | Spirit | high | 2 | high priest @ Temple | A humble woman who holds the highest post in the temple and still serves everyone. | work
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A kind woman who gives restless ghosts the home they have been missing. | talk
+w | Leadership | low | 1 | farm overseer @ Terraced hill | A gentle overseer who sees that her workers are fed and rested before she is. | work
+w | Leadership | low | 2 | village elder @ Village | A soft-spoken woman whose word settles every quarrel in the village. | talk
+w | Leadership | low | 3 | theatre owner @ Theatre | A modest woman who runs a small theatre and leaves the applause to others. | idle
+w | Leadership | high | 1 | lord @ Manor | A noble lady who looks after her lands as she would a household. | work
+w | Leadership | high | 2 | hospital head @ House of healing | The head of a great hospital, who cares for everyone and forgets to rest. | walk
+w | Leadership | high | 3 | feast master @ Castle | A calm woman who runs the greatest royal feasts without anyone noticing the effort. | work
+w | Negotiation | low | 1 | innkeeper @ Tavern | A warm woman who likes making tired travellers feel at home. | talk
+w | Negotiation | low | 2 | flower seller @ Garden cottage | A graceful woman who sells flowers and has a kind word for every customer. | talk
+w | Negotiation | low | 3 | butler @ Manor | A quiet woman who knows what the family needs before they ask. | idle
+w | Negotiation | high | 1 | innkeeper @ Tavern | The host of a famous inn, where even bitter enemies behave themselves. | talk
+w | Negotiation | high | 2 | envoy @ Castle | A great envoy who is always polite and never gives way on what matters. | talk
+w | Negotiation | high | 3 | matchmaker @ Town house | A famous matchmaker who finds love for everyone and seldom thinks of her own. | talk
+w | Intimidation | low | 1 | gatekeeper @ Castle | A smiling woman at the gate whom no troublemaker dares to argue with. | idle
+w | Intimidation | low | 2 | toll collector @ Post station | A polite woman who asks for the toll so firmly that everyone pays. | talk
+w | Intimidation | low | 3 | masked avenger @ Town house | A gentle woman who puts on a mask to scare bullies away from her neighbours. | attack
+w | Intimidation | high | 1 | judge @ Town hall | A famous judge who speaks softly and makes the worst criminals lower their heads. | work
+w | Intimidation | high | 2 | prison warden @ Prison | A strict but caring warden whose dangerous prisoners all mind their manners. | work
+w | Intimidation | high | 3 | captain of the guard @ Castle | A captain who guards the royal family with a smile and an iron will. | work
+w | Roguery | low | 1 | masked avenger @ Town house | A modest woman who secretly takes back what was stolen from poor families. | walk
+w | Roguery | low | 2 | fortune teller @ Market | A kind fortune teller who mostly gives worried people comfort and good advice. | talk
+w | Roguery | low | 3 | locksmith @ Shop | A careful woman who makes good locks so that families can sleep safely. | work
+w | Roguery | high | 1 | spy @ Castle | A master spy whom nobody suspects, because she is so quiet and polite. | idle
+w | Roguery | high | 2 | masked avenger @ Town house | A secret hero whom the whole city admires, though she wants no thanks. | work
+w | Roguery | high | 3 | detective @ Town house | A great detective whose gentle manner makes people tell her the truth. | talk
+w | Lore | low | 1 | letter writer @ Town house | A thoughtful woman who writes letters for people who cannot find the words. | work
+w | Lore | low | 2 | librarian @ Library | A soft-spoken librarian who keeps good order and enjoys the silence. | work
+w | Lore | low | 3 | language teacher @ Town house | A patient teacher who helps newcomers feel at home in a new language. | talk
+w | Lore | high | 1 | judge @ Town hall | A learned judge who listens kindly to everyone and cannot be swayed. | talk
+w | Lore | high | 2 | antique dealer @ Shop | A leading expert on antiques who treats old things with love and respect. | work
+w | Lore | high | 3 | novelist @ Garden cottage | A famous novelist who writes down the feelings she never says aloud. | work
+w | Doctor | low | 1 | bath keeper @ Hot spring | A caring woman who runs a bath where sore and tired people recover. | walk
+w | Doctor | low | 2 | nurse @ House of healing | A gentle nurse who sits with the sick and never complains. | work
+w | Doctor | low | 3 | herbalist @ Garden cottage | A quiet woman who grows healing herbs and shares them with her neighbours. | work
+w | Doctor | high | 1 | nurse @ House of healing | The finest nurse in the land, whom even the stubborn patients obey. | talk
+w | Doctor | high | 2 | herbalist @ Garden cottage | A famous healer who prefers a small cottage to a grand hospital. | work
+w | Doctor | high | 3 | royal physician @ Castle | A devoted royal doctor who softly tells the king what he must do. | talk
+w | Alchemy | low | 1 | herbalist @ Garden cottage | A patient woman who makes simple herbal remedies and lives quietly. | work
+w | Alchemy | low | 2 | apothecary @ House of healing | A careful woman who prepares medicines and is happy to help unseen. | work
+w | Alchemy | low | 3 | candle maker @ Temple | A humble woman who makes the temple candles and finds peace in it. | leisure
+w | Alchemy | high | 1 | winemaker @ Terraced hill | A modest woman who makes a famous wine and gives her helpers the credit. | work
+w | Alchemy | high | 2 | apothecary @ House of healing | A brilliant apothecary who works late into the night to save the sick. | work
+w | Alchemy | high | 3 | perfume maker @ Shop | An elegant woman whose soft, simple perfumes are loved all over the world. | work
+w | Athletics | low | 1 | masseur @ Hot spring | A gentle woman with strong hands who eases the pain of working people. | idle
+w | Athletics | low | 2 | dancer @ Theatre | A graceful woman who dances in a small theatre and enjoys it quietly. | leisure
+w | Athletics | low | 3 | bell ringer @ Temple | A dutiful woman who rings the temple bell on time in all weather. | idle
+w | Athletics | high | 1 | masseur @ Hot spring | A renowned masseuse who cares for everyone’s back except her own. | rest
+w | Athletics | high | 2 | dancer @ Theatre | A world-famous dancer who hides how hard she works behind a smile. | work
+w | Athletics | high | 3 | pearl diver @ Fishing village | The best pearl diver on the coast, calm and brave in deep water. | walk
+w | Survival | low | 1 | lighthouse keeper @ Harbour | A faithful woman who keeps the light burning so that sailors come home. | idle
+w | Survival | low | 2 | beacon keeper @ Mountain hut | A hardy woman who makes a cold mountain hut feel like home. | rest
+w | Survival | low | 3 | reindeer herder @ Nomad camp | A tough, gentle woman who learns that home can move from place to place. | walk
+w | Survival | high | 1 | mountain guide @ Mountain hut | A famous guide who brings everyone back safely and never says she is tired. | walk
+w | Survival | high | 2 | griffin keeper @ Beast yard | A renowned keeper whose fierce griffins behave well because she is calm and firm. | idle
+w | Survival | high | 3 | monster hunter @ Village | A great monster hunter who fights only to keep her village safe. | attack
+w | Nature | low | 1 | tea grower @ Terraced hill | A patient woman who grows good tea and loves the quiet hills. | work
+w | Nature | low | 2 | gardener @ Manor | A modest gardener who is happy when others enjoy her flowers. | work
+w | Nature | low | 3 | rice farmer @ Farm | A hard-working farmer who is content to feed her family and neighbours. | work
+w | Nature | high | 1 | tea master @ Terraced hill | A celebrated tea master who still grows and picks all her tea herself. | work
+w | Nature | high | 2 | rare flower breeder @ Terraced hill | A famous flower breeder who loves delicate plants that turn out to be strong. | work
+w | Nature | high | 3 | herbalist @ Garden cottage | A great herbalist who gives away her knowledge and wants nothing for it. | talk
+w | Animal Handling | low | 1 | beekeeper @ Garden cottage | A calm woman who keeps bees and likes how they care for their home. | idle
+w | Animal Handling | low | 2 | bird keeper @ Castle | A gentle woman who cares for the castle birds and enjoys their singing. | leisure
+w | Animal Handling | low | 3 | horse breeder @ Ranch | A kind but firm woman who raises good, well-mannered horses. | work
+w | Animal Handling | high | 1 | falconer @ Castle | A graceful royal falconer who trains the proudest birds with quiet patience. | work
+w | Animal Handling | high | 2 | animal doctor @ Village | A famous animal doctor who comes at any hour and never complains. | walk
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A woman who breeds the finest horses and finds it hard to part with them. | idle
+w | Cooking | low | 1 | housekeeper @ Manor | A devoted housekeeper who shows her love for the family through her cooking. | work
+w | Cooking | low | 2 | bath keeper @ Hot spring | A warm woman who gives her bathers a good meal and a peaceful evening. | talk
+w | Cooking | low | 3 | innkeeper @ Tavern | A caring innkeeper who sees that nobody goes to bed hungry. | work
+w | Cooking | high | 1 | tea master @ Terraced hill | A famous tea master who finally has a quiet moment for herself. | leisure
+w | Cooking | high | 2 | palace cook @ Castle | The head cook of the palace, who rules a busy kitchen without ever shouting. | work
+w | Cooking | high | 3 | innkeeper @ Tavern | A great cook whose inn is famous for simple food that tastes of home. | work
+w | Mining | low | 1 | stonemason @ Graveyard | A respectful woman who carves simple gravestones and comforts the families. | work
+w | Mining | low | 2 | sculptor @ Art studio | A modest sculptor who is shy about showing her work to people. | idle
+w | Mining | low | 3 | builder @ Village | A strong, gentle woman who likes building homes for other people. | work
+w | Mining | high | 1 | gem cutter @ Workshop | A famous gem cutter with steady hands who wears no jewels herself. | work
+w | Mining | high | 2 | stonemason @ Graveyard | A master stonemason who makes beautiful monuments so that the dead are remembered. | work
+w | Mining | high | 3 | mine owner @ Manor | A rich mine owner who puts the safety of her miners before profit. | talk
+w | Smithing | low | 1 | kettle maker @ Workshop | A homely woman who makes good, plain kettles for ordinary families. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | A gentle goldsmith who likes making wedding rings and wishes for one herself. | work
+w | Smithing | low | 3 | weaponsmith @ Castle | A careful smith who makes reliable weapons because soldiers’ lives depend on them. | work
+w | Smithing | high | 1 | royal swordsmith @ Castle | A graceful master smith whose swords are the most beautiful and strongest of all. | work
+w | Smithing | high | 2 | goldsmith @ Workshop | A renowned goldsmith who gets shy whenever someone admires her work. | idle
+w | Smithing | high | 3 | bell founder @ Workshop | A great bell founder who patiently tries again until the sound is right. | work
+w | Crafting | low | 1 | potter @ Village | A quiet potter who makes simple bowls for everyday family meals. | work
+w | Crafting | low | 2 | candle maker @ Temple | A devout woman who enjoys making candles for other people’s prayers. | work
+w | Crafting | low | 3 | lighthouse keeper @ Harbour | A handy woman who keeps an old lighthouse in good repair and sometimes feels lonely. | idle
+w | Crafting | high | 1 | instrument maker @ Workshop | A famous instrument maker who is happiest listening to others play. | work
+w | Crafting | high | 2 | bowyer @ Workshop | A master bowyer whose bows are like her: they bend and do not break. | work
+w | Crafting | high | 3 | toymaker @ Workshop | A celebrated toymaker who loves bringing joy into other people’s homes. | work
+w | Tailoring | low | 1 | housekeeper @ Manor | A tidy housekeeper who mends everything in the house without being asked. | work
+w | Tailoring | low | 2 | weaver @ Village | A patient woman who weaves warm cloth and likes the steady work. | work
+w | Tailoring | low | 3 | maid @ Castle | A perfect maid who does more than her share and finds it hard to stop. | walk
+w | Tailoring | high | 1 | weaver @ Village | A world-famous weaver who stays in her small village because it is home. | work
+w | Tailoring | high | 2 | court tailor @ Castle | A royal tailor who tells proud nobles very sweetly what they should not wear. | talk
+w | Tailoring | high | 3 | tapestry weaver @ Workshop | A great weaver who gladly spends years of quiet work on one tapestry. | work
+w | Artistry | low | 1 | musician @ Theatre | A graceful musician who plays softly and is glad when people relax. | work
+w | Artistry | low | 2 | poet @ Garden cottage | A quiet poet who finally has time to think about her own feelings. | leisure
+w | Artistry | low | 3 | dancer @ Theatre | A modest dancer who is still nervous when everyone looks at her. | idle
+w | Artistry | high | 1 | tapestry weaver @ Castle | A royal tapestry weaver who honours the brave people others have forgotten. | idle
+w | Artistry | high | 2 | dancer @ Theatre | A great dancer whose every small movement is full of feeling. | work
+w | Artistry | high | 3 | musician @ Theatre | A celebrated musician who shows her strong heart only when she plays. | work

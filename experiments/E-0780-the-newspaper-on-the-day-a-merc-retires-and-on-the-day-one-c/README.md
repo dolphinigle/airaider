@@ -1,0 +1,27 @@
+---
+id: E-0780
+title: The newspaper on the day a merc retires and on the day one comes back, a mock for v6
+date: 2026-12-31
+status: running
+type: lab
+question: How does the week's paper look on the day a merc retires and on the day one comes back?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer, 31 December 2026: "next lets mock how newspaper look on retirement / return day". Settled before: retiring is a special event with a title, the picture of the new home without the person and a big button "Read epilogue" (D-1103 points 4164, 4171, 4203); coming back shows the same place (4164).
+
+## Setup
+
+No drawing. `nice python3 mock/build.py [code]` -> `raw/play/`: the accepted paper (E-0764 `g-3`, `g-1`) with its middle emptied by its own bare paper, the homes (Farm final; bakery and cave are early pictures), the game's sprites, live text over it. `../E-0674-*/heavy.sh node mock/look.cjs` shoots and measures all eight cases.
+
+## Result
+
+**Round 1:** beside the week's event, a black button, "1 bed free", up to three at once. The designer's words on it: points 4214 to 4216; "otherwise its very good!".
+
+**Round 2, waits for the designer:** https://claude.ai/artifact/LtXLrvtXwKvJeWt34wX5Kk (slug `a10f4418-4aed-4e38-a989-9331be89dabf`, version `1798735303-49bf`). What it shows: [epilogue.md](../../docs/design/epilogue.md) "The paper on that day". Five views: retires, comes back, each also beside a MUST (the accepted raid story of E-0726), and one of each in one week. Nothing cut off, no overflow on a phone; Haiku: the envelope reads as a letter, no seam.
+
+**Next:** `prompts/letter.txt` on Codex from 6 January (E-0779 RESUME.md, 4b).
