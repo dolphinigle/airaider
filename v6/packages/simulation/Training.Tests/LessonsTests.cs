@@ -259,10 +259,10 @@ public sealed class LessonsTests
         }
         game.Now.MostToGain();
         game.Do(change => change.Leave(game.Now.Here()[0], Departure.Dismissed));
-        long before = GC.GetAllocatedBytesForCurrentThread();
-        Assert.NotEmpty(game.Now.MostToGain());
-        // It takes about 70 ms and 7 MB; ten times that was once the case. Counted in memory, because time says nothing while other programs work.
-        Assert.InRange((GC.GetAllocatedBytesForCurrentThread() - before) / 1e6, 0, 25);
+        Seq<Id<Unit>> most = [];
+        // It takes 7. Ten times as much was once the case.
+        Assert.InRange(MemoryUse.Megabytes(() => most = game.Now.MostToGain()), 0, 15);
+        Assert.NotEmpty(most);
     }
 
     [Theory]

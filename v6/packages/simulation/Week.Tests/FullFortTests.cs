@@ -9,10 +9,7 @@ using Xunit;
 
 namespace Misfits.Week.Tests;
 
-/// <summary>
-/// What the biggest company costs. Measured in memory: that is the same number on every computer, however busy it is, and it grows with the work.
-/// The lag test measures the time.
-/// </summary>
+/// <summary>What the biggest company costs.</summary>
 public sealed class FullFortTests
 {
     private const double MostOfAWeek = 25, MostOfAClick = 1, MostOfASave = 1, MostOfAnOldSave = 4;
@@ -47,7 +44,7 @@ public sealed class FullFortTests
             (MostOfAClick, game => game.Must(new BuyTiles([new(Company.Kitchen, 1)]))),
         })
         {
-            double now = Megabytes(() => act(full)), then = Megabytes(() => act(old));
+            double now = MemoryUse.Megabytes(() => act(full)), then = MemoryUse.Megabytes(() => act(old));
             Assert.InRange(now, 0, most);
             Assert.InRange(then, 0, now * 1.1 + 0.05);
         }
@@ -65,12 +62,5 @@ public sealed class FullFortTests
             Assert.Equal(before, game.Now.Forecast());
             Assert.Equal(saved, game.Saved());
         }
-    }
-
-    private static double Megabytes(Action act)
-    {
-        long before = GC.GetAllocatedBytesForCurrentThread();
-        act();
-        return (GC.GetAllocatedBytesForCurrentThread() - before) / 1e6;
     }
 }
