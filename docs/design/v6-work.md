@@ -8,7 +8,7 @@
 2. **Tests first,** from the page's part 10: each rule with its worked example. A rule without a test counts as not built.
 3. **Then the module:** state, commands, facts, values, steps. Then its page in the text game. Its screens are tasks of their own.
 4. **Only its own folder.** Whoever needs a new call of another module asks for it by a line on that module's page; its owner builds it. Nobody writes into a neighbour.
-5. **Finished** means: every check of v6-build.md section 11 that exists by then passes, the full fort included; the task's own proof stands; the page says what the code does; the task's row here says *done*.
+5. **Finished** means: the code is easy to maintain, by v6-foundations.md section 0 (4073); every check of v6-build.md section 11 that exists by then passes, the full fort included; the task's own proof stands; the page says what the code does; the task's row here says *done*.
 6. **After the last task of a step** a fresh reader looks at the whole structure, and the next step waits for it. From step 3 on Claude plays the game after each step.
 
 **A module's task is too big for one session** when its page has more than about thirty rules; those are cut below (Units, Fort, Work, Needs, Relations, Fight, Quests, Events, Records).

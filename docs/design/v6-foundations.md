@@ -4,6 +4,19 @@
 
 The heart of it (section 2) is written and running as a small sketch: [foundations](../../experiments/E-0750-planning-the-plan-for-v6-what-the-usual-steps-of-game-making/foundations) (`run.sh`). It is there to prove the design; the real code is written anew. A fresh architect tried to break the first version with some twenty awkward rules of the game; what they found is mended here and tested there.
 
+## 0. The principle above all: the code stays easy to maintain
+
+**The designer's own (D-1103 points 3849, 4073).** It goes for every task from the first to the last, and after release. *What it means is Claude's:*
+
+- **Whoever comes next understands a module from its page and its folder,** without reading its neighbours. Each session starts with no memory of the one before.
+- **A change is made in one place.** When a small change needs many, the structure is mended first, then the change is made (section 9 says how many places each kind may touch).
+- **Simple before clever, less before more.** Nothing is built for a need that nobody has yet. What is no longer used is deleted the same day.
+- **No patch over a fault:** its cause is mended, with a test that would have caught it.
+- **"Later" is not a plan.** A task isn't finished while it leaves something half done, a copy, or a special case with one name in it.
+- **Being faster done is never a reason** to break one of these. Only "nothing lags" weighs as much; where the two pull apart, the quick part is kept small, behind a plain call, with a line that says why.
+
+Who checks it: section 8, and the fresh reader after each step, who asks this first.
+
 ## 1. The five decisions
 
 1. **The state is plain data and never changes in place.** A change makes a new state that shares everything untouched.

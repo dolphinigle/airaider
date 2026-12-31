@@ -9,6 +9,7 @@
 - **No vertical slice** (3842): the whole game is built, system by system.
 - **No lag comes from a solid structure** (3848), not from repairs afterwards.
 - **Foundations first; clean code, reuse and easy maintenance decide** (3849), not when something can be played. Which modules and classes there are: **[v6-foundations.md](v6-foundations.md).**
+- **The code stays easy to maintain,** above all else but lag (4073): [v6-foundations.md](v6-foundations.md) section 0.
 - **The AI is in on release day** (3842), so its server is built beside the game, not after it.
 
 It fills in [D-1230](../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) (what runs where) and [D-1268](../decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) (nothing lags).

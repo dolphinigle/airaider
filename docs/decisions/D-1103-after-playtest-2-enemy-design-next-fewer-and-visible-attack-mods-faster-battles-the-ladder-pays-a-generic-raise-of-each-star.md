@@ -8112,3 +8112,5 @@ Next: the remaining concept art (concept-art.md section 7).
    2. *39 GB free where the packed game needs about 42:* the implementor may make room, by moving finished originals to Drive.
    3. *The interface's own pieces (C37) aren't drawn:* the implementor draws them on Codex now, with the 2% of the week that event drawing leaves over (point 4036); no waiting for 6 January.
    4. *No computer with built-in graphics to measure on:* no matter. *Claude's reading:* the twelve measurements are made on this PC and on the designer's Windows PC; memory is counted against the limits of v6-media.md instead.
+
+4073. **Keeping the code maintainable is a principle of v6** (2026-12-31, the designer; on point 3849, "clean code, reuse and easy maintenance decide"). Verbatim: "pls also add to principles to keep the code maintainable". It stands first in [v6-foundations.md](../design/v6-foundations.md) (section 0), among the rulings of [v6-build.md](../design/v6-build.md), and is part of when a task is finished ([v6-work.md](../design/v6-work.md) section 1). *What it means in daily work is Claude's.*
