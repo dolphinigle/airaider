@@ -15,7 +15,7 @@ Each folder's live work is in `docs/now/<folder>.md` (`~/airaider/<n>`), printed
 
 ## Waiting on the designer
 
-- **The word "go" for building v6** (task 2.1, [v6-go.md](v6-go.md)). The plan of v6 on one page: https://claude.ai/artifact/9ABymdigqLAq1HvsQuwrR3
+- **The word "go" for building v6** (task 2.1, [v6-go.md](v6-go.md)), not before the popups are done (v6-todo A10; point 4126). The plan of v6 on one page: https://claude.ai/artifact/9ABymdigqLAq1HvsQuwrR3
 
 ## Branches and worktrees
 
