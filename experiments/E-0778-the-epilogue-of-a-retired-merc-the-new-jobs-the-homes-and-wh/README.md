@@ -2,10 +2,10 @@
 id: E-0778
 title: "The epilogue of a retired merc: the new jobs, the homes and what is written"
 date: 2026-12-31
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: research                 # sim | playtest | lab | judge | research
 question: Which new jobs and which homes can a retired merc get, and what has to be written so that everybody has a good letter without AI?
-verdict:
+verdict: 262 jobs, 43 homes, 39,690 lives with a concept each, 158,719 letter texts and 2,620 newspaper titles, all written and accepted (4282)
 decisions: [D-1103]       # points 4171 to 4185
 commit:
 ---
@@ -37,7 +37,7 @@ The two lists are final (4185). Three letters by hand, `letters.txt`: the tone i
 2. **`ends/<archetype>.json`,** `[gender, id, greeting, farewell]` (`ends.py`, one call an archetype): each life's own greeting and farewell under the id of its life, and common greetings (C1 to C20, no farewell).
 3. **Which memories a letter tells:** points 4251, 4252, 4261 to 4263; `sample.py [how many] [seed]` puts whole letters together by those rules.
 
-**Checked:** `bulk.py --check`, `ends.py --check`: what the code still flags are false alarms (a "he" who is a priest or a buyer; "dripping on your letter"). No text twice but a few greetings; no idea of the first ones ("spare bed", "seat at supper") left in number. 41 common greetings that answered a letter nobody sends are out (`ANSWERS` in `bulk.py`). About 40 whole letters read. **Waiting:** the designer's word on them.
+**Checked:** `bulk.py --check`, `ends.py --check`: what the code still flags are false alarms (a "he" who is a priest or a buyer; "dripping on your letter"). No text twice but a few greetings; no idea of the first ones ("spare bed", "seat at supper") left in number. 41 common greetings that answered a letter nobody sends are out (`ANSWERS` in `bulk.py`). About 40 whole letters read. **Accepted (4282).**
 
 4. **The newspaper titles:** retiring `titles.txt` (accepted, 4221), coming back `titles-back.txt` (accepted, 4250), five a job; both are on the page (tabs "Titles: retiring" and "Titles: coming back"; `page_letters.py`, `look.mjs`).
 5. **Merc comments on retiring and coming back (4222, 4245: six moments): done,** 6,414 lines in E-0684 `final/`, group `retire`; its README says how.
