@@ -497,8 +497,18 @@
 
 6 to 8 are about three and a half hours at the pace of E-0761 (47,880 stories in two hours), on the Claude subscription. How that run was done: E-0761 README, `stories.py`, `go_stories.sh`.
 
+## For the builder *(Claude's)*
+
+**What is left is content, not rules:** build it with the texts there are; the rest arrives as rows of the same tables.
+
+- **When:** the merc leaves at End week ([mail-room.md](mail-room.md)); the epilogue is made then, once, and kept on them as it was written, with its job, home, zone and pose. The newspaper and their letter in the Mail Room show that same one.
+- **AI off, in this order:** the life, one of three by archetype, gender, best skill and that skill under 15 or 15+; the zone, any that has such a home; a greeting and a farewell, one of ten each; three or four memories, the rarest first, one of a kind, shown from the oldest; one of two texts for each. Then {name}, {place}, {skill}, {zone} are filled in.
+- **AI on:** one call gives job, home (one of the 43), zone, pose and the whole letter. No answer in time, or a home that is not on the list: the way above.
+- **The tables:** jobs and homes (E-0778 `jobs.txt`, `homes.txt`), lives (`lives/`), then the concepts with the pose (`concepts/`, only for the writer; the game needs the pose), then the texts.
+- **Not there yet:** the texts (plan, rows 4 to 9), the pictures, and the concept picture of the epilogue's screen. The screen shows a letter and, under it, the Memories page that is already designed, its filter set to Uncommon and rarer.
+
 ## Still to design
 
-- What a second retirement does: a new life or the old one.
+- What a second retirement does. *Claude's, until the designer says otherwise:* a new life and a new letter; the old one is gone.
 - The epilogue's own screen: no concept picture yet.
 - The picture when they come back (4164: the same place or an alternate one); letters and visits afterwards: written, one event a home (4199; E-0553 `table/homes/`).
