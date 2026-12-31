@@ -1,4 +1,5 @@
 using System.Collections.Immutable;
+using System.Text.Json;
 
 namespace Misfits.Core;
 
@@ -10,11 +11,23 @@ public sealed class Rules
 
     public Rules(params IEnumerable<Module> modules)
     {
+        // Sorted tables and lists go by this order. In a computer's own language it would be another one there.
+        if (Comparer<string>.Default.Compare("B", "a") >= 0 || Comparer<string>.Default.Compare("a-b", "ab") >= 0)
+            throw new InvalidOperationException("Texts are sorted by this computer's language. The program must be built with InvariantGlobalization.");
         foreach (Module module in modules) module.Add(_all);
         _parts = _all.Parts;
+        Form = Core.Form.For(_all);
     }
 
+    internal Registry All => _all;
+    /// <summary>How this game's things are written in content and saves.</summary>
+    internal JsonSerializerOptions Form { get; }
+
     public GameState Start(ulong seed) => GameState.Start(seed, _parts);
+
+    public byte[] Save(GameState state) => Core.Save.Write(state, _parts, Form);
+    /// <exception cref="UnreadableSave">It is damaged, or from another build.</exception>
+    public GameState Load(ReadOnlyMemory<byte> file) => Core.Save.Read(file, _parts, Form);
 
     public Reading Read(GameState state) => new(this, state, isBeside: false);
     /// <summary>For slow answers beside the game: the only reading that may ask for an estimate.</summary>
@@ -44,6 +57,8 @@ public sealed class Rules
             if (check(reading, command) is { } no) return no;
         return null;
     }
+
+    internal Cost CostOf(Reading reading, Command command) => _all.CommandNamed(command.GetType()).CostOf(reading, command);
 
     internal Step StepOf(Command command) => _all.CommandNamed(command.GetType()).StepOf(command);
 

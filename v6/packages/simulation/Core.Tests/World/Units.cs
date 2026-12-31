@@ -30,11 +30,14 @@ internal sealed class UnitsModule : Module
             (reading, rename) => MustBeHere(reading, rename.Unit),
             (change, rename) => change.Put(Pen, rename.Unit, change.Now.Row(Units, rename.Unit)! with { Name = rename.Name }));
         to.Command<Dismiss>((reading, dismiss) => MustBeHere(reading, dismiss.Unit), (change, dismiss) =>
-        {
-            change.Drop(Pen, dismiss.Unit);
-            change.Tell(new UnitLeft(dismiss.Unit));
-        });
+            Leave(change, dismiss.Unit));
         to.Offer<Id<Unit>>((_, unit) => [new Dismiss(unit)]);
+    }
+
+    public static void Leave(Change change, Id<Unit> unit)
+    {
+        change.Drop(Pen, unit);
+        change.Tell(new UnitLeft(unit));
     }
 
     private static Refusal? MustBeHere(Reading reading, Id<Unit> unit) => reading.Row(Units, unit) is null ? Refusal.Because("units.nobody") : null;

@@ -50,7 +50,7 @@ internal sealed class WorkModule : Module
     {
         if (reading.Row(UnitsModule.Units, give.Unit) is not { } unit || reading.Row(FortModule.Rooms, give.Room) is not { } room) return Refusal.Because("work.gone");
         BuildingDef building = reading.Def(room.Building);
-        if (!unit.Skills.ContainsKey(building.Skill)) return Refusal.Because("work.no-skill", building.Skill);
+        if (!unit.Skills.ContainsKey(building.Skill)) return Refusal.Because("work.no-skill", ("skill", building.Skill));
         return reading.At(ByRoom, give.Room).Count >= building.Seats ? Refusal.Because("work.full") : null;
     }
 

@@ -58,7 +58,7 @@ What made v5 hard to work with, and its answer here:
 | `Amount`, `Share`, `Rounding` | Whole numbers: hundredths, and hundred-thousandths. Rounding stands in one place: half away from zero, and by name the two exceptions, down to a whole (what spoils) and up to a tenth (a battle item's goods). **`Power(share, exponent)`** is here too, in whole numbers, for the few rules that need one (the best of 11.86 throws). Every other root, power or logarithm is a written-out table in content, made by the balance paper: never worked out in the game *(Claude's)* |
 | `Dice` | Thrown from the game's seed, a purpose, a subject and a count. The state keeps no dice, so no system can disturb another's. The count comes from the state (the week, the third reroll). **Test dice** are a second kind, for the success chance only (below) |
 | `Line` | A text's key and what goes into it |
-| `Save` | Writes and reads any state. No module writes code for saving; it only names its kinds of facts and effects |
+| `Save` | Writes and reads any state. No module writes code for saving; a kind of fact, effect or whom has the name of its type, in saves as in content. Texts are always sorted letter by letter, never by the computer's language (`Rules` refuses to start otherwise) |
 
 **The rules of the core:**
 
@@ -128,20 +128,21 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 
 | Language | Says | Example | Who adds words |
 |---|---|---|---|
-| **Bonus** | who gives it, which number, whom it touches, plus or times how much | the Garden: every room's output, times 1.03 | The number (`Stat`) belongs to the module that uses it; whoever gives a bonus need not know that module |
+| **Bonus** | who gives it, which number, whom it touches, how much: `plus`, `share` (added up with all other shares), or `times` (multiplied at the very end) | the Garden: every room's output, times 1.03 | The number (`Stat`) belongs to the module that uses it; whoever gives a bonus need not know that module |
 | **Effect** | something that happens once | gain 20 bread; a wound; a recruit | the module that owns what changes |
 | **Condition** | true or false about the game | a Kitchen stands; it is winter; Ann loves Bob | the module that knows |
-| **Cost** | what it takes, in amounts | 40 wood, 10 Prestige | Stock alone |
+| **Cost** | what it takes, in amounts; what it only keeps in use | 40 wood, 10 Prestige | Stock alone. A command says its cost where it is added, so what the button shows is what is taken |
 | **Line** | a text and what goes into it | `work.full` | content |
 
 - **A number that others may raise is a `Stat`.** Its owner says which "whoms" mean a subject (a room: all rooms, and each unit working in it), and asks `Raise(stat, subject, basis)` and gets the number and its reasons. The "why" list on the screen is that list; nobody writes it twice.
-- **All plusses first, then all shares together, rounded once.** Where a rule says otherwise, it is another stat (the difficulty's share of what needs take). The owner may say from which number on shares count (Morale: only above 0), and may divide by its stat (spoiling by `Keeping`).
+- **All plusses first, then all shares together, then what says `times`; rounded once.** Below 0 no share counts, for any number: "10% more" must never make a bad Morale worse. Where a rule says otherwise, it is another stat (the difficulty's share of what needs take). The owner may divide by its stat (spoiling by `Keeping`).
+- **A row names what the number is told apart by in one field, `of`:** the skill of a level, the building of a unit's work. A stat says which kind that is, so the check finds a dead one.
 - **A bonus may have a size that is worked out** (a relic's, by its star and the Relic Room), and a condition.
 - **What hangs on a squad that is only being tried is no bonus:** friend, rival, squad leader and the odd quest's answer. Quests works them out and hands them to Fight as data.
 - **Events, curios, goals, quest rewards and gifts all use the same effects and conditions.** A new kind of gift is one new effect, and all of them can use it.
 - **An effect has the name of the call it makes** (`GiveItem`, `AddCard`). **Conditions are checked by Core through the registry:** each module adds its words there, so a low module's content may use a higher module's word without knowing it (a loot row in Finds, a mix in Quests).
-- **What a condition speaks about is a small cast sheet:** two people `A` and `B`, two factions `f` and `g`. A condition checks who stands there or finds everybody who could. Curios, items and goals use it with a single `A`.
-- **Core has three words of its own.** `AnyOf` and `Not` join others. **`Told`:** a fact of this kind was told, and its fields fit ("a quest was won, hard, nobody hurt"). Epithets and goals ask for deeds with it, so no module needs a word for each deed.
+- **What a condition speaks about is a small cast sheet:** two people `A` and `B`, two factions `f` and `g`. A condition checks who stands there or finds everybody who could. Curios, items and goals use it with a single `A`. The places are typed (`Role<Id<Unit>>`), and a fact that was just told puts its own people there.
+- **Core has three words of its own.** `AnyOf` and `Not` join others. **`Told`:** a fact of this kind was told, and its fields fit ("a quest was won, hard, nobody hurt"): `{"Told": {"fact": "CheckDone", "unit": "A", "passed": true, "foes": {"atLeast": 3}}}`. Epithets and goals ask for deeds with it, so no module needs a word for each deed.
 
 ## 5. Content
 

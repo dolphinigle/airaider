@@ -11,7 +11,7 @@ public sealed class ChangeTests
     public void ARefusalGivesItsReasonAndChangesNothing()
     {
         GameState before = _game.State;
-        Assert.Equal(Refusal.Because("work.no-skill", "smithing"), _game.Do(new GiveJob(Game.Ann, Game.Smithy)).Refused);
+        Assert.Equal(Refusal.Because("work.no-skill", ("skill", "smithing")), _game.Do(new GiveJob(Game.Ann, Game.Smithy)).Refused);
         Assert.Same(before, _game.State);
     }
 
@@ -48,7 +48,8 @@ public sealed class ChangeTests
     public void ChoicesComeFromEverySystemEachWithItsReason()
     {
         Assert.Equal(
-            [new(new Dismiss(Game.Ann), null), new(new GiveJob(Game.Ann, Game.Kitchen), null), new(new GiveJob(Game.Ann, Game.Smithy), Refusal.Because("work.no-skill", "smithing"))],
+            [new(new Dismiss(Game.Ann), Cost.Nothing, null), new(new GiveJob(Game.Ann, Game.Kitchen), Cost.Nothing, null),
+                new(new GiveJob(Game.Ann, Game.Smithy), Cost.Nothing, Refusal.Because("work.no-skill", ("skill", "smithing")))],
             _game.Reading.Choices(Game.Ann));
     }
 

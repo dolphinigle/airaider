@@ -174,9 +174,9 @@ Rows as the converter writes them, from today's data. `…` = left out here.
 {"key": "brave", "kind": "personality", "opposite": "craven",
  "bonuses": [{"stat": "BornAttribute", "of": "strength", "plus": 100},
              {"stat": "BornAttribute", "of": "dexterity", "plus": -100},
-             {"stat": "UnitWork", "in": "colosseum", "share": 10000}]}
+             {"stat": "UnitWork", "of": "colosseum", "share": 10000}]}
 {"key": "temperate", "kind": "personality", "opposite": "greedy",
- "bonuses": [{"stat": "Wage", "share": -20000}, {"stat": "QuestGold", "whom": "their-squad", "share": -5000}]}
+ "bonuses": [{"stat": "Wage", "share": -20000}, {"stat": "QuestGold", "share": -5000}]}
 ```
 
 One file for the kinds `people`, `body`, `looks`, `mark`, `personality`, `mood`, `orientation`. A background is a file of its own; it has the same `bonuses`. Each background and personality trait has one `UnitWork` row, +10% in its building (4102; [Units.md](v6-modules/Units.md) part 9). **Body type is no trait** (3938): it is a field of the look, and `HasTrait` may ask for it ([Units.md](v6-modules/Units.md)). Handsome and Beautiful are one key with a word for a man and a woman.
@@ -184,12 +184,12 @@ One file for the kinds `people`, `body`, `looks`, `mark`, `personality`, `mood`,
 ### A relic effect, and a relic
 
 ```json
-{"key": "melee", "opensAt": 1, "bonus": {"stat": "SkillLevel", "of": "melee", "plusAStar": 50}, "serves": {"HasSkill": {"skill": "melee"}}}
-{"key": "kitchen", "opensAt": 2, "bonus": {"stat": "UnitWork", "in": "kitchen", "shareAStar": 6000}, "serves": …}
+{"key": "melee", "opensAt": 1, "bonus": {"stat": "SkillLevel", "of": "melee", "plus": 50}, "serves": {"HasSkill": {"skill": "melee"}}}
+{"key": "kitchen", "opensAt": 2, "bonus": {"stat": "UnitWork", "of": "kitchen", "share": 6000}, "serves": …}
 {"key": "melee-2-1", "effect": "melee", "star": 2, "type": "armour"}
 ```
 
-The relic's words: name "Barn Door Shield", story "A miller's daughter cut this shield from the barn door when bandits came. …". Source row: `["melee", 2, 1, "Wooden Shield", "Barn Door Shield", …, "Armour"]`; the fourth field ("Wooden Shield") is the type shown, the seventh the artist's text, left out. A picture for each: `assets:relics/`, 2,112, none missing.
+A relic's `plus` and `share` are for one star *(Claude's)*. The relic's words: name "Barn Door Shield", story "A miller's daughter cut this shield from the barn door when bandits came. …". Source row: `["melee", 2, 1, "Wooden Shield", "Barn Door Shield", …, "Armour"]`; the fourth field ("Wooden Shield") is the type shown, the seventh the artist's text, left out. A picture for each: `assets:relics/`, 2,112, none missing.
 
 ### An event
 
@@ -313,7 +313,7 @@ Words: "Raised Their Voice"; "A calm person passed an Intimidation check on a Ni
 ```
 
 - Words: name, one plain line, each step and its explanation ("Build the Mess Hall, Taproom and Wash House first.").
-- **q4 step 2, "Buy Bombs, Scrolls, Coatings or Blessings", needs "one of these": Core's words `AnyOf` and `Not`,** beside `Told`; a plain list means all of them.
+- **q4 step 2, "Buy Bombs, Scrolls, Coatings or Blessings", needs "one of these": Core's words `AnyOf` and `Not`** (`{"AnyOf": {"these": […]}}`, `{"Not": {"that": {…}}}`)**,** beside `Told`; a plain list means all of them.
 - **`Healed` says by what:** a bed in the Infirmary, or an item ([Units.md](v6-modules/Units.md) part 5).
 - When a goal is unlocked and appears stands only in words, in [goals.md](goals.md).
 - **p4, "A great name", asks for "Legends Tier 2" to "Tier 5",** which do not exist before C2: part 7.

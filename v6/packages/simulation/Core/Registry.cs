@@ -14,11 +14,21 @@ public sealed class Registry
     private readonly Dictionary<Type, List<Func<Reading, object, IEnumerable<Command>>>> _offers = [];
     private readonly Dictionary<Type, object> _content = [];
     private readonly Dictionary<string, Type> _kinds = [];
+    private readonly Dictionary<string, Stat> _stats = [];
+    private readonly Dictionary<Type, Func<Reading, Condition, Cast, bool>> _conditions = [];
+    private readonly Dictionary<Type, Action<Change, Effect, Cast, Line>> _effects = [];
+    private readonly Dictionary<Type, Func<Reading, IEnumerable<object>>> _candidates = [];
+    private readonly List<IRole> _roles = [];
 
-    internal Registry() => Part(LastId.Pen.Part);
+    internal Registry()
+    {
+        Part(LastId.Pen.Part);
+        foreach (Type own in new[] { typeof(AnyOf), typeof(Not), typeof(Told), typeof(Word), typeof(Number), typeof(Percentage), typeof(Phrase) }) Kind(own);
+    }
 
     internal ImmutableArray<Part> Parts => [.. _parts.Values];
     internal List<Action<Change>> ClosersUp { get; } = [];
+    internal List<Func<Reading, Stat, IEnumerable<Bonus>>> Givers { get; } = [];
 
     public void Part(Part part)
     {
@@ -27,11 +37,15 @@ public sealed class Registry
 
     /// <summary>
     /// The check and the doing are two functions: a button uses the same check as the doing, so it never promises what the game then refuses.
+    /// The cost is only what the button says; whoever sells something registers it through Stock, which checks and takes that same cost.
     /// </summary>
-    public void Command<T>(Func<Reading, T, Refusal?> check, Action<Change, T> run, bool throwsDice = false) where T : Command
+    public void Command<T>(Func<Reading, T, Refusal?> check, Action<Change, T> run, bool throwsDice = false, Func<Reading, T, Cost>? cost = null) where T : Command
     {
-        Kind<T>();
-        _commands.Add(typeof(T), new([(reading, command) => check(reading, (T)command)], command => new(typeof(T).Name, change => run(change, (T)command), throwsDice)));
+        Kind(typeof(T));
+        _commands.Add(typeof(T), new(
+            [(reading, command) => check(reading, (T)command)],
+            command => new(typeof(T).Name, change => run(change, (T)command), throwsDice),
+            (reading, command) => cost?.Invoke(reading, (T)command) ?? Cost.Nothing));
     }
 
     /// <summary>A command that carries others with it, one after the other: all happen or none.</summary>
@@ -50,7 +64,7 @@ public sealed class Registry
     public void Offer<TSubject>(Func<Reading, TSubject, IEnumerable<Command>> offer) where TSubject : notnull =>
         ListFor(_offers, typeof(TSubject)).Add((reading, subject) => offer(reading, (TSubject)subject));
 
-    public void Fact<T>() where T : Fact => Kind<T>();
+    public void Fact<T>() where T : Fact => Kind(typeof(T));
 
     public void Hear<T>(Action<Change, T> hear) where T : Fact
     {
@@ -61,19 +75,60 @@ public sealed class Registry
     /// <summary>Once after every command and every step, when all facts are heard.</summary>
     public void CloseUp(Action<Change> run) => ClosersUp.Add(run);
 
+    /// <summary>A number that others may raise. Content names it, so its name belongs to one module only.</summary>
+    public void Stat(Stat stat)
+    {
+        if (!_stats.TryAdd(stat.Name, stat)) throw new InvalidOperationException($"Two numbers are called {stat.Name}.");
+    }
+
+    /// <summary>What this module raises of the number it is asked for.</summary>
+    public void Gives(Func<Reading, Stat, IEnumerable<Bonus>> giver) => Givers.Add(giver);
+
+    public void Whom<T>() where T : Whom => Kind(typeof(T));
+
+    public void Said<T>() where T : Said => Kind(typeof(T));
+
+    public void Condition<T>(Func<Reading, T, Cast, bool> holds) where T : Condition
+    {
+        Kind(typeof(T));
+        _conditions.Add(typeof(T), (reading, condition, cast) => holds(reading, (T)condition, cast));
+    }
+
+    /// <summary>The places on a cast sheet for this kind (the people A and B), and everybody who may stand there.</summary>
+    public void Roles<T>(Seq<Role<T>> roles, Func<Reading, IEnumerable<T>> candidates) where T : notnull
+    {
+        _roles.AddRange(roles.Cast<IRole>());
+        _candidates.Add(typeof(T), reading => candidates(reading).Cast<object>());
+    }
+
+    public void Effect<T>(Action<Change, T, Cast, Line> run) where T : Effect
+    {
+        Kind(typeof(T));
+        _effects.Add(typeof(T), (change, effect, cast, why) => run(change, (T)effect, cast, why));
+    }
+
     public void Content<TDef>(ImmutableSortedDictionary<Key<TDef>, TDef> rows) where TDef : class => _content.Add(typeof(TDef), rows);
 
-    internal CommandOf CommandNamed(Type type) => _commands.GetValueOrDefault(type) ?? throw new InvalidOperationException($"No module has added the command {type.Name}.");
+    internal CommandOf CommandNamed(Type type) => Added(_commands, type, "the command");
     internal IReadOnlyList<Action<Change, Fact>> HearersOf(Type fact) => _hearers.GetValueOrDefault(fact) ?? [];
     internal IReadOnlyList<Func<Reading, object, IEnumerable<Command>>> OffersFor(Type subject) => _offers.GetValueOrDefault(subject) ?? [];
-    internal object ContentOf(Type def) => _content.GetValueOrDefault(def) ?? throw new InvalidOperationException($"No module has added the content {def.Name}.");
+    internal object ContentOf(Type def) => Added(_content, def, "the content");
+    internal Func<Reading, Condition, Cast, bool> CheckOf(Type condition) => Added(_conditions, condition, "the condition");
+    internal Action<Change, Effect, Cast, Line> DoerOf(Type effect) => Added(_effects, effect, "the effect");
+    internal Func<Reading, IEnumerable<object>> CandidatesFor(Type kind) => Added(_candidates, kind, "who could stand for");
+    internal IRole? RoleNamed(Type kind, string name) => _roles.FirstOrDefault(role => role.Of == kind && role.Name == name);
+    internal Stat? StatNamed(string name) => _stats.GetValueOrDefault(name);
+    internal Type? KindNamed(string name) => _kinds.GetValueOrDefault(name);
     internal bool Knows(Type kind) => _kinds.GetValueOrDefault(kind.Name) == kind;
 
     /// <summary>Content and saves speak of a fact, a command or an effect by the name of its type.</summary>
-    private void Kind<T>()
+    private void Kind(Type type)
     {
-        if (!_kinds.TryAdd(typeof(T).Name, typeof(T))) throw new InvalidOperationException($"Two things are called {typeof(T).Name}.");
+        if (!_kinds.TryAdd(type.Name, type)) throw new InvalidOperationException($"Two things are called {type.Name}.");
     }
+
+    private static T Added<T>(Dictionary<Type, T> all, Type type, string what) =>
+        all.GetValueOrDefault(type) ?? throw new InvalidOperationException($"No module has added {what} {type.Name}.");
 
     private static List<T> ListFor<T>(Dictionary<Type, List<T>> lists, Type type)
     {
@@ -82,4 +137,4 @@ public sealed class Registry
     }
 }
 
-internal sealed record CommandOf(List<Func<Reading, Command, Refusal?>> Checks, Func<Command, Step> StepOf);
+internal sealed record CommandOf(List<Func<Reading, Command, Refusal?>> Checks, Func<Command, Step> StepOf, Func<Reading, Command, Cost> CostOf);
