@@ -1,252 +1,252 @@
-m | Melee | low | 1 | night watchman @ Town house | He grumbles past every door on the street at night, and people sleep better for hearing him go by. | walk
-m | Melee | low | 2 | weaponsmith @ Workshop | He sharpens the village guards’ old swords, calls every owner careless, and never lets a weak blade leave his shop. | angry
-m | Melee | low | 3 | gatekeeper @ Castle | He moans about the draught each time the castle gate opens, yet opens it at any hour for anyone caught in the rain. | talk
-m | Melee | high | 1 | weaponsmith @ Workshop | Knights cross the kingdom for his swords and get scolded about their grip, because he wants every one of them to come home. | talk
-m | Melee | high | 2 | arena trainer @ Arena | He tells champions their footwork hurts his eyes, and stays on the sand after dark until it no longer does. | angry
-m | Melee | high | 3 | drill sergeant @ Fighting school | He has found the one job where shouting at people all morning is the kindest thing he can do for them. | angry
-m | Ranged | low | 1 | bowyer @ Workshop | He makes plain hunting bows in a quiet shed, and mutters at the damp because it really does ruin the wood. | work
-m | Ranged | low | 2 | beacon keeper @ Harbour | He curses the fog, the stairs and the wet firewood, and in all his years the harbour fire has never gone out. | idle
-m | Ranged | low | 3 | night watchman @ Town house | He took the night round because the town is finally quiet then, and he shoos singing drunks all the way to their beds. | angry
-m | Ranged | high | 1 | gunsmith @ Workshop | He hates loud bangs, so he builds the finest guns in the world, which never need a second shot. | work
-m | Ranged | high | 2 | bowyer @ Workshop | Famous archers wait a year for his bows, since he will not be hurried and sends back their gold when they try. | work
-m | Ranged | high | 3 | royal huntsman @ Cabin in the woods | He leads the king’s hunt and hushes dukes like noisy recruits, for a chattering lord scares the deer and gets himself hurt. | angry
-m | Magic | low | 1 | furnace mage @ Workshop | He keeps the potters’ kilns burning with his magic, and will not admit that the heat is lovely for his knees. | rest
-m | Magic | low | 2 | village wizard @ Village | Villagers bring him leaking roofs and lost rings, and the spell is done before he has finished complaining about being asked. | work
-m | Magic | low | 3 | retiree @ Fishing village | He says the sea is too loud for a nap, and quietly warms the wind whenever the fishing boats come in late. | idle
-m | Magic | high | 1 | wizard @ Wizard’s tower | He chose the tallest tower to be left alone, and grumbles down all three hundred steps whenever somebody in trouble knocks. | walk
-m | Magic | high | 2 | furnace mage @ Workshop | His fire melts metals no other furnace can, and master smiths put up with his temper because he has never spoiled a casting. | work
-m | Magic | high | 3 | enchanter @ Workshop | He enchants armour for heroes, and secretly adds a charm against cold and sore joints that he leaves off the bill. | work
-m | Spirit | low | 1 | bell ringer @ Temple | He hates noise and rings the loudest thing in town, always on time, because others would ring it badly. | angry
-m | Spirit | low | 2 | gravekeeper @ Graveyard | The dead do not sing or thank him, so he keeps their graves neat and has never been in better company. | leisure
-m | Spirit | low | 3 | hermit @ Mountain hut | He moved up the mountain for some peace, and complains to every lost traveller while filling their bowl with soup. | talk
-m | Spirit | high | 1 | hermit @ Cabin in the woods | Pilgrims walk for weeks to hear the great holy man, who tells them to shut the door and chop some wood. | angry
-m | Spirit | high | 2 | curse breaker @ Town house | He scolds a terrible curse as if it were a bad tenant, and even the oldest ones give up and leave. | work
-m | Spirit | high | 3 | ghost keeper @ Graveyard | He listens to centuries of ghostly complaints each night, and as an expert he takes every single one of them seriously. | idle
-m | Leadership | low | 1 | mine foreman @ Mining town | He growls at his small crew all shift, counts them twice at the exit, and always walks out last. | angry
-m | Leadership | low | 2 | farm overseer @ Farm | He says the rain is wrong whenever it falls, and has the hay under cover an hour before it does. | talk
-m | Leadership | low | 3 | night watch sergeant @ Town hall | He sends the young guards home with their colds, says they sneeze too loudly, and walks their rounds himself. | walk
-m | Leadership | high | 1 | harbour master @ Harbour | He runs the busiest port in the world from a windy pier, cursing each ship by name until it is safely tied up. | angry
-m | Leadership | high | 2 | mine foreman @ Mining town | The deepest mine in the kingdom is his, and when his knee aches he clears the tunnels, and owners no longer argue. | work
-m | Leadership | high | 3 | village elder @ Village | Lords ride in for his advice and wait their turn on the bench, behind a neighbour quarrelling about a fence. | rest
-m | Negotiation | low | 1 | toll collector @ Post station | He argues over every copper at the barrier, then pays the toll himself for those who truly have nothing. | talk
-m | Negotiation | low | 2 | innkeeper @ Tavern | He tells guests they are late, wet and too loud, while their boots are already drying beside his fire. | talk
-m | Negotiation | low | 3 | postmaster @ Post station | He complains about bad handwriting all day, and has never yet failed to find the person a letter was meant for. | angry
-m | Negotiation | high | 1 | innkeeper @ Tavern | Enemy kings make peace at his inn, because he takes no sides and tells both of them to lower their voices. | angry
-m | Negotiation | high | 2 | harbour master @ Harbour | No merchant can flatter him or outlast his grumbling, so every captain in the great port gets the same fair berth. | talk
-m | Negotiation | high | 3 | guild master @ Town hall | He hates meetings so much that he settles in ten minutes what other guild masters argue about for a month. | talk
-m | Intimidation | low | 1 | toll collector @ Post station | One look from him and carters stop haggling, which leaves him more time to sit down and rest his knee. | rest
-m | Intimidation | low | 2 | night watch sergeant @ Town hall | Brawlers go quiet when he comes growling round the corner, and most get marched home to bed instead of to a cell. | angry
-m | Intimidation | low | 3 | gatekeeper @ Castle | He scowls at everyone who comes to the castle gate, and only those with bad plans turn round and leave. | idle
-m | Intimidation | high | 1 | mine foreman @ Mining town | Even the mine’s rich owners fear his temper, and that is why his miners have new ropes and full pay. | angry
-m | Intimidation | high | 2 | ship’s captain @ Ship | Pirates turn away when they see his flag, and his crew know the real danger is singing before his breakfast. | angry
-m | Intimidation | high | 3 | beast tamer @ Beast yard | He growls at the manticores and they growl back, and after a good long grumble together they all lie down. | work
-m | Roguery | low | 1 | rat catcher @ Harbour | He mutters that the harbour rats have better manners than the sailors, and still leaves every ship’s grain store clean. | work
-m | Roguery | low | 2 | locksmith @ Workshop | He opens doors at midnight for people who lost their keys, and the lecture costs them longer than the lock. | talk
-m | Roguery | low | 3 | gem hunter @ Mining town | He crawls into tight cracks on bad knees for small stones, and tells everyone he found nothing so they leave him alone. | walk
-m | Roguery | high | 1 | gem hunter @ Cave home | He finds stones that queens fight over, and lives in a cave because it is dry, dark and nobody sings there. | leisure
-m | Roguery | high | 2 | smuggler @ Harbour | The best smuggler on the coast brings medicine past the blockade, and claims he only does it because the pay is decent. | walk
-m | Roguery | high | 3 | masked avenger @ Town house | The mask suits him well, for he can save half the city by night and nobody can ever thank him. | attack
-m | Lore | low | 1 | postmaster @ Post station | He knows every road and its worst mud, and warns each rider so sourly that they all arrive safely. | talk
-m | Lore | low | 2 | librarian @ Library | A small library is the one place where he may tell people to be quiet, and they have to obey. | angry
-m | Lore | low | 3 | retiree @ Fishing village | He writes down the bad weather every day out of spite, and the fishermen check his notebook before they sail. | leisure
-m | Lore | high | 1 | librarian @ Library | Scholars dread asking him in the world’s greatest library, yet the right book is on their desk before he stops complaining. | walk
-m | Lore | high | 2 | detective @ Town house | He believes nobody’s nice story, hates loose ends, and grumbles over a case until the last small thing fits. | idle
-m | Lore | high | 3 | antique dealer @ Shop | Collectors fear his honest "bah", for he has never once sold a fake or praised a thing that did not deserve it. | talk
-m | Doctor | low | 1 | village healer @ Village | He tells patients the cough is their own fault for going without a hat, and calls again next morning without being asked. | talk
-m | Doctor | low | 2 | animal doctor @ Farm | He prefers cows to farmers, because a cow lets him work through the cold night and never makes a speech afterwards. | work
-m | Doctor | low | 3 | bath keeper @ Hot spring | He knows all about sore knees, so he keeps the water just right and barks at anyone who splashes. | angry
-m | Doctor | high | 1 | village healer @ Village | He turned down three royal courts for being too noisy, and now the sick of three kingdoms come to his village. | work
-m | Doctor | high | 2 | animal doctor @ Farm | Dukes send their best horses to his muddy yard, where they wait in line behind a neighbour’s lame old ox. | work
-m | Doctor | high | 3 | doctor @ House of healing | Patients learn that while the great doctor is grumbling they will live, and he takes care never to go quiet. | talk
-m | Alchemy | low | 1 | apothecary @ Shop | He makes the bitterest cough syrup in the district, says it is meant to be bitter, and it always works. | work
-m | Alchemy | low | 2 | brewer @ Tavern | He finds fault with every barrel he brews, so the few he calls "not bad" are empty by evening. | work
-m | Alchemy | low | 3 | herbalist @ Swamp hut | The damp swamp is terrible for his knees, but the herb that helps everyone else’s knees grows nowhere else. | walk
-m | Alchemy | high | 1 | brewer @ Tavern | His dark bitter ale is famous across the world, and he still pours away any batch that others would call perfect. | angry
-m | Alchemy | high | 2 | apothecary @ House of healing | He mixes the cures no one else can, checks every dose three times, and snaps at any doctor who calls him a genius. | work
-m | Alchemy | high | 3 | herbalist @ Swamp hut | He lives deep in the swamp to avoid visitors, so the world’s best remedies are left on a stump by the road. | walk
-m | Athletics | low | 1 | miller @ Farm | He complains that the mill wheel never shuts up, and carries the heavy sacks out to the older farmers’ carts himself. | walk
-m | Athletics | low | 2 | ferryman @ Village | He tells every passenger the river is too high and the hour too late, and he is already rowing. | talk
-m | Athletics | low | 3 | charcoal burner @ Cabin in the woods | He sits up all night beside his smoking charcoal heap, with sore eyes, a pot of soup and nobody to disturb him. | rest
-m | Athletics | high | 1 | mountain rescuer @ Mountain hut | He carries people out of blizzards on his back, and lectures them about proper boots the whole way down. | walk
-m | Athletics | high | 2 | mountain guide @ Mountain hut | He has led hundreds over the highest pass and lost no one, though every climber was too slow and talked too much. | walk
-m | Athletics | high | 3 | masseur @ Hot spring | His strong hands find every knot in a famous back, and he tells its owner exactly what foolishness put it there. | talk
-m | Survival | low | 1 | lighthouse keeper @ Harbour | He moans about ninety stairs and the howling wind, and climbs them once more each night to check the lamp. | walk
-m | Survival | low | 2 | ferryman @ Fishing village | He smells a storm before anyone else, refuses to sail, gets shouted at, and is right by suppertime. | angry
-m | Survival | low | 3 | fisher @ Farm | He tends a quiet farm pond where nobody may talk, and leaves spare carp on doorsteps before the neighbours wake. | leisure
-m | Survival | high | 1 | hermit @ Cabin in the woods | He could live anywhere in the wild, and settled just close enough to the road to hear someone call for help. | idle
-m | Survival | high | 2 | mountain guide @ Mountain hut | Explorers pay for his gloom, since he expects the worst from every cloud and always has the rope ready. | idle
-m | Survival | high | 3 | dragon keeper @ Cave home | He shares a cave with an old dragon as bad-tempered as he is, and it warms his knees all winter. | rest
-m | Nature | low | 1 | miller @ Farm | There is too much wind or too little for his mill, but the village has never gone a day without flour. | talk
-m | Nature | low | 2 | beekeeper @ Garden cottage | He grumbles at his bees and they hum back, which is the only singing he has ever allowed near him. | work
-m | Nature | low | 3 | fruit grower @ Farm | He swears the frost will take everything, and spends cold spring nights in the orchard lighting fires so that it does not. | idle
-m | Nature | high | 1 | gardener @ Castle | The queen’s garden is the wonder of the world, and he chases courtiers off the grass with a rake. | angry
-m | Nature | high | 2 | herbalist @ Swamp hut | He knows every plant in the swamp, and the sourer he sounds about a visitor’s illness, the sooner they are well. | work
-m | Nature | high | 3 | retiree @ Fishing village | He grows astonishing cabbages in salty sand, calls them a poor crop, and puts them in the whole village’s soup. | leisure
-m | Animal Handling | low | 1 | farrier @ Post station | He and the horses both hate being rushed, so impatient riders wait outside while the shoes are fitted properly. | work
-m | Animal Handling | low | 2 | animal doctor @ Farm | He calls the old donkey a hopeless nuisance, and has slept beside it in the straw three nights running. | rest
-m | Animal Handling | low | 3 | goose keeper @ Village | His geese hiss at strangers, complain about the weather and guard everybody’s gardens, and he feels understood at last. | walk
-m | Animal Handling | high | 1 | animal doctor @ Farm | Wounded warhorses that bite every other doctor stand still for him, because he grumbles low and never pretends it won’t hurt. | work
-m | Animal Handling | high | 2 | stable master @ Post station | He keeps the fastest post horses in the kingdom, and no messenger, however royal, gets a tired one out of him. | angry
-m | Animal Handling | high | 3 | griffin keeper @ Beast yard | The king’s proud griffins ignore all flattery, and come only to the man who tells them they are late for dinner. | talk
-m | Cooking | low | 1 | baker @ Bakery | He curses the early hour every single morning, and every single morning the bread is hot before the first neighbour wakes. | work
-m | Cooking | low | 2 | barkeep @ Tavern | He pretends not to listen at the bar, then puts a bowl of soup before whoever had the worst day. | idle
-m | Cooking | low | 3 | retiree @ Fishing village | He finds everybody else’s fish soup too thin, so now half the village eats at his table on cold evenings. | talk
-m | Cooking | high | 1 | baker @ Bakery | People queue from midnight for his famous loaf, and he scolds them for standing in the cold and hands out warm rolls. | angry
-m | Cooking | high | 2 | innkeeper @ Tavern | Nobles travel far for his onion soup, and get the same hard bench and the same scowl as the carters. | work
-m | Cooking | high | 3 | ship’s cook @ Ship | In the worst storm at sea he swears at his sliding pots, and the crew still gets a hot supper on time. | work
-m | Mining | low | 1 | builder @ Village | He builds plain stone cottages with thick walls and tight doors, because he cannot stand a draught in anyone’s home. | work
-m | Mining | low | 2 | miner @ Mining town | He likes the mine because there is no weather in it, and he takes the wettest corner so others need not. | work
-m | Mining | low | 3 | stonemason @ Workshop | He mends the village steps before anyone asks, and says he only did it because the wobble annoyed his knee. | walk
-m | Mining | high | 1 | stonemason @ Workshop | His bridges will stand a thousand years, and he refuses to have his name cut into any of them. | work
-m | Mining | high | 2 | mine foreman @ Mining town | He hears a bad roof before it cracks, so he bans all whistling underground, and nobody in his famous mine has died. | angry
-m | Mining | high | 3 | gem cutter @ Workshop | He stares at a priceless diamond for weeks, muttering at its flaws, then makes one cut and it is perfect. | idle
-m | Smithing | low | 1 | blacksmith @ Village | He complains that every broken plough comes in at closing time, and it is always mended by sunrise. | work
-m | Smithing | low | 2 | farrier @ Post station | He has bent under horses until his back creaks, but no traveller has ever left his yard on a loose shoe. | rest
-m | Smithing | low | 3 | tinker @ Market | He tells people their pots are rubbish and not worth mending, and hands them back mended for a copper or two. | talk
-m | Smithing | high | 1 | blacksmith @ Village | Kings order gates from his village forge, and they wait while he finishes a hinge for the widow next door. | work
-m | Smithing | high | 2 | furnace mage @ Workshop | He keeps a magic fire that makes the finest steel alive, and nags it about its smoke like an old husband. | angry
-m | Smithing | high | 3 | weaponsmith @ Castle | He arms the king’s whole guard, and stays up before each battle checking straps while saying soldiers break everything. | work
-m | Crafting | low | 1 | kettle maker @ Workshop | He cannot bear a shrieking kettle, so he makes plain ones that whistle low, and the whole street is grateful. | work
-m | Crafting | low | 2 | carpenter @ Village | A squeaking door drives him mad, so he fixes it in passing and is gone before the owner can say thanks. | walk
-m | Crafting | low | 3 | lighthouse keeper @ Harbour | He keeps patching the old lamp with his own hands, swearing at the salt, because sailors he never meets depend on it. | angry
-m | Crafting | high | 1 | carpenter @ Village | His chairs are famous because he built the first for his own bad back and would not stop until it was right. | rest
-m | Crafting | high | 2 | clockmaker @ Workshop | He has never been late in his life, and builds the most exact clocks in the world for people who are. | work
-m | Crafting | high | 3 | toymaker @ Workshop | He says grown collectors are fools to pay for tin soldiers, and paints each tiny face like someone from his old company. | work
-m | Tailoring | low | 1 | shoemaker @ Village | He marched for years in bad boots, so he grumbles over every village foot until the shoe stops pinching. | work
-m | Tailoring | low | 2 | net mender @ Fishing village | He sits in the cold wind tying knots that hold, and blames the fishermen, the crabs and the rocks for every hole. | talk
-m | Tailoring | low | 3 | clothes mender @ Village | He scolds people for the torn elbow, and they find at home that he has lined the thin coat as well. | angry
-m | Tailoring | high | 1 | tailor @ Workshop | Princes endure his remarks about their bellies, because he is the only tailor who tells the truth and hides it so well. | talk
-m | Tailoring | high | 2 | flag and sail maker @ Harbour | Admirals trust no sails but his, since he expects every storm to be the worst and sews for that one. | work
-m | Tailoring | high | 3 | hat maker @ Shop | He finds fashion silly, but his elegant hats keep out rain and wind, and so the whole court is dry for once. | idle
-m | Artistry | low | 1 | puppeteer @ Market | His grumbling old puppet makes the market crowd roar with laughter, and he cannot see what they find so funny. | work
-m | Artistry | low | 2 | goldsmith @ Workshop | He mutters about soppy couples while making their plain wedding rings, and quietly charges the poor ones for brass. | work
-m | Artistry | low | 3 | sculptor @ Art studio | He carves tired, ordinary people sitting down, because stone keeps still, keeps quiet and never asks to look prettier. | work
-m | Artistry | high | 1 | cake maker @ Bakery | He makes towering sugar cakes for royal weddings, calls it all nonsense, and slips away before anyone can clap. | walk
-m | Artistry | high | 2 | instrument maker @ Workshop | Bad music hurts his ears so much that he makes the finest fiddles in the world, to give players no excuse. | work
-m | Artistry | high | 3 | theatre owner @ Theatre | He grumbles through every rehearsal from the back row, and actors know a single "hmph" from him means a triumph. | rest
-w | Melee | low | 1 | night watchman @ Town house | She walks the lanes at night with a lantern and bad knees, rattling every door and tutting at those left unlocked. | walk
-w | Melee | low | 2 | weaponsmith @ Workshop | She mends cheap swords for caravan guards, and will not hand one back until they have promised to wear a helmet. | talk
-w | Melee | low | 3 | retiree @ Fishing village | She wanted only a bench and some peace, but still gets up to haul in the boats, complaining about slack ropes. | walk
-w | Melee | high | 1 | weaponsmith @ Workshop | She tests each famous blade herself, snorts at nearly all of them, and puts her mark only on the rest. | attack
-w | Melee | high | 2 | monster hunter @ Village | The great monster hunter is dragged from her soup once a month, and is back from the troll before it gets cold. | attack
-w | Melee | high | 3 | wrestling coach @ Fighting school | Her champions hear about their feeble grip all day, and find their bruises bandaged and their supper kept warm. | angry
-w | Ranged | low | 1 | gatekeeper @ Castle | She spots every rider from the castle wall long before the others, and is already grumbling her way down to open. | walk
-w | Ranged | low | 2 | bowyer @ Cabin in the woods | She makes sturdy bows among the trees, where customers are rare enough that she is almost pleased to see one. | work
-w | Ranged | low | 3 | forest warden @ Cabin in the woods | She shouts at woodcutters for making a racket, and clears fallen trees off their path before they come. | angry
-w | Ranged | high | 1 | bowyer @ Workshop | Champions praise her bows in song, which annoys her twice, once for the praise and once for the singing. | angry
-w | Ranged | high | 2 | falconer @ Beast yard | Her falcons are the best in any kingdom, sharp-eyed, short-tempered, never late and not at all fond of being petted. | work
-w | Ranged | high | 3 | archery teacher @ Fighting school | She says "again" a hundred times a day to grown archers, and stands in the rain with them for every shot. | talk
-w | Magic | low | 1 | witch @ Swamp hut | People brave the swamp for her charms, and she grumbles about their muddy boots while drying them at the fire. | talk
-w | Magic | low | 2 | furnace mage @ Workshop | She lights the glassblowers’ furnace before dawn, complaining of the hour, and by noon she is dozing against its warm bricks. | rest
-w | Magic | low | 3 | village wizard @ Village | She refuses to do weather magic because people never agree, yet it somehow stays dry on every washing day. | idle
-w | Magic | high | 1 | witch @ Swamp hut | Whole armies fear the witch of the swamp, and she keeps the rumours going because they keep the salesmen away. | leisure
-w | Magic | high | 2 | furnace mage @ Workshop | She alone can hold dragon fire steady in a furnace, and she does it by snapping at it every few minutes. | work
-w | Magic | high | 3 | golem maker @ Laboratory | Her golems lift, carry, never sing and never thank her, and she calls them the best company she has ever had. | work
-w | Spirit | low | 1 | ghost keeper @ Graveyard | She tells the ghosts to stop wailing at once, then sits down on a cold stone and asks what is wrong. | talk
-w | Spirit | low | 2 | druid @ Sacred grove | She sweeps the sacred grove every morning, muttering about leaves, and the old trees lean over to keep the rain off her. | idle
-w | Spirit | low | 3 | curse breaker @ Town house | She breaks small household curses at her kitchen table, and scolds people for buying strange rings from strangers. | angry
-w | Spirit | high | 1 | exorcist @ Graveyard | Demons that laugh at holy words leave when she arrives tired, late for bed and in no mood to discuss it. | angry
-w | Spirit | high | 2 | druid @ Sacred grove | Wild spirits of the greatest forest obey her, for she asks nothing pretty of them and always keeps her word. | work
-w | Spirit | high | 3 | retiree @ Town house | The famous spirit healer wants to nap, but the city’s ghosts keep coming to her window and she keeps opening it. | talk
-w | Leadership | low | 1 | dock foreman @ Harbour | She yells at her dockers to bend their knees when lifting, because hers are ruined and theirs need not be. | angry
-w | Leadership | low | 2 | village elder @ Village | She calls every village quarrel stupid, listens to both sides anyway, and settles it before her soup has boiled. | talk
-w | Leadership | low | 3 | night watch sergeant @ Town hall | She takes the coldest midnight post herself, telling her guards that their chattering teeth would only keep her awake. | idle
-w | Leadership | high | 1 | mayor @ Town hall | The city keeps electing her against her loud wishes, because the drains work, the bread is cheap and her speeches are short. | talk
-w | Leadership | high | 2 | harbour master @ Harbour | In a storm her rasping voice carries over the whole great harbour, and every captain follows it in, insults and all. | angry
-w | Leadership | high | 3 | hospital head @ House of healing | She walks the wards of the great hospital complaining about cold soup, and by the next meal it is hot. | walk
-w | Negotiation | low | 1 | postmaster @ Post station | She grunts at everyone who asks for a letter, and holds the evening coach when she knows one is still being written. | idle
-w | Negotiation | low | 2 | landlord @ Town house | She bangs on doors about the noise, never about late rent, and fixes the stove while she is in there. | angry
-w | Negotiation | low | 3 | shopkeeper @ Shop | She tells customers they do not need half of what they ask for, and so they buy everything from her. | talk
-w | Negotiation | high | 1 | innkeeper @ Tavern | Her inn is the most famous on the great road, and ambassadors behave there because she throws out whoever spoils supper. | angry
-w | Negotiation | high | 2 | harbour master @ Harbour | Rich shipowners send their smoothest talkers to her cold office, and she lets them talk, then says no and shuts the door. | idle
-w | Negotiation | high | 3 | matchmaker @ Town house | She tells noble suitors every fault of the other one first, and not one of her marriages has failed. | talk
-w | Intimidation | low | 1 | mine foreman @ Mining town | She bellows at any miner who skips checking the props, and brings a spare lamp for the one who always forgets. | angry
-w | Intimidation | low | 2 | gatekeeper @ Castle | Pushy salesmen wilt under her stare at the castle gate, and the old cook inside finally gets some peace. | angry
-w | Intimidation | low | 3 | night watch sergeant @ Town hall | She breaks up tavern fights by complaining about her knees, her night and their mothers until everyone just wants to go home. | talk
-w | Intimidation | high | 1 | prison warden @ Prison | The kingdom’s worst criminals dare not cross her, and they know she shouted at the king until they had blankets. | walk
-w | Intimidation | high | 2 | mine foreman @ Mining town | She runs the largest mine in the land by glare alone, and shuts it whenever the air smells wrong. | idle
-w | Intimidation | high | 3 | retiree @ Fishing village | Raiders once feared her across three seas, and now one cough from her porch makes them row past the village. | rest
-w | Roguery | low | 1 | rat catcher @ Town house | She crawls through other people’s cellars complaining about the mess, and mends the hole so that she need not come back. | work
-w | Roguery | low | 2 | pawnbroker @ Shop | She calls every pawned ring worthless junk, and keeps it in a drawer for years until its owner can return. | talk
-w | Roguery | low | 3 | retiree @ Fishing village | She still slips about unseen, and neighbours find their fences mended overnight while she complains of sleeping badly. | walk
-w | Roguery | high | 1 | smuggler @ Harbour | She sneaks hunted people out of the port under crates of fish, and hushes their thanks because the guards might hear. | angry
-w | Roguery | high | 2 | detective @ Town house | People tell the great detective everything, thinking she is just a cross woman with a sore knee, resting on their stairs. | rest
-w | Roguery | high | 3 | retiree @ Village | Once the best thief alive, she now steals only into neighbours’ kitchens, to leave soup when somebody is ill. | walk
-w | Lore | low | 1 | postmaster @ Post station | She knows every address by heart, so she complains about the wrong ones and sends the letters to the right place. | work
-w | Lore | low | 2 | bookseller @ Shop | She snaps that her shop is not a reading room, and has put a chair by the stove for those who read. | angry
-w | Lore | low | 3 | letter writer @ Market | People who cannot write bring her their love and sorrow, and she cuts the fuss and leaves in what matters. | work
-w | Lore | high | 1 | librarian @ Library | In the royal library even the king whispers, and she thinks that he could still turn his pages more quietly. | idle
-w | Lore | high | 2 | map maker @ Harbour | Her maps are the most trusted at sea, because she marks everything that is wrong with every place. | work
-w | Lore | high | 3 | monster scholar @ Beast yard | Other scholars write of glorious beasts, but hers is the book that says which ones bite, smell and snore. | work
-w | Doctor | low | 1 | village healer @ Village | She trudges through snow to a sickbed, blaming the snow, the hill and the patient, and stays until the fever breaks. | walk
-w | Doctor | low | 2 | herbalist @ Garden cottage | She grows knee balm for herself, she says, and always seems to have made far too much of it. | leisure
-w | Doctor | low | 3 | nurse @ House of healing | She tells the sick to stop moaning because that is her job, and they laugh and hold on until morning. | talk
-w | Doctor | high | 1 | village healer @ Village | Great doctors visit her small house to learn her secret, which is that she comes back every day until people are well. | walk
-w | Doctor | high | 2 | nurse @ House of healing | The best nurse in the kingdom frightens famous surgeons into washing their hands, and tucks in blankets when nobody is looking. | angry
-w | Doctor | high | 3 | retiree @ Town house | She announced loudly that she was done with sick people, and there is a queue on her stairs every morning. | angry
-w | Alchemy | low | 1 | witch @ Swamp hut | Her cauldron holds a cough cure on some days and soup on others, and visitors are told to drink up either way. | work
-w | Alchemy | low | 2 | apothecary @ Shop | She grumbles when the night bell rings, but the medicine is already in her hand when she opens the shop door. | talk
-w | Alchemy | low | 3 | brewer @ Tavern | She brews a small, honest beer and waters it for those who have had enough, whatever they shout at her. | work
-w | Alchemy | high | 1 | witch @ Swamp hut | Queens send for her potions, and she sends back her terms: no trumpets, no speeches, and wipe your feet. | angry
-w | Alchemy | high | 2 | apothecary @ Shop | Her plague cure saved the whole city, and she has taken down the plaque from her shop wall four times. | angry
-w | Alchemy | high | 3 | herbalist @ Garden cottage | She grows the rarest healing herbs in the world and scolds each for drooping, then sits up with it through the frost. | rest
-w | Athletics | low | 1 | miller @ Farm | She heaves flour sacks all day, sneezes, curses the dust, and always puts a little more in than was paid for. | work
-w | Athletics | low | 2 | builder @ Village | She complains from the top of the ladder about the wind, and nobody’s roof has ever leaked after she fixed it. | work
-w | Athletics | low | 3 | charcoal burner @ Cabin in the woods | She likes work that needs watching and no talking, and stacks free charcoal by the poorest doors in winter. | walk
-w | Athletics | high | 1 | mountain rescuer @ Mountain hut | She is always first out into the snow and last back in, and anyone who calls her a hero gets the dishes. | angry
-w | Athletics | high | 2 | masseur @ Hot spring | Generals groan under her famous thumbs, and she tells them that she has had worse knees and made less noise. | work
-w | Athletics | high | 3 | wrestling coach @ Fighting school | She can still throw any champion in the school, and afterwards complains that they made her get up from her chair. | celebrate
-w | Survival | low | 1 | rat catcher @ Town house | She waits silently in dark kitchens for hours, happy that this is work where nobody expects her to be pleasant. | idle
-w | Survival | low | 2 | swamp guide @ Swamp hut | She says the swamp is wet, stinking and full of flies, and has brought every last traveller through it. | walk
-w | Survival | low | 3 | truffle hunter @ Cabin in the woods | She argues with her old pig all morning over where to dig, and shares the best truffle with it at noon. | talk
-w | Survival | high | 1 | griffin keeper @ Beast yard | She has slept in worse places than a griffin’s nest, and sleeps there again whenever one of them is ill. | rest
-w | Survival | high | 2 | mountain guide @ Mountain hut | Her knee foretells snow better than any wizard, and kings wait at the foot of the pass until it stops aching. | rest
-w | Survival | high | 3 | monster hunter @ Village | She lives where the worst monsters come down from the hills, and complains only that they always come at night. | attack
-w | Nature | low | 1 | herbalist @ Garden cottage | She tells her neighbours to leave her garden alone, then hands the right herb over the fence before they can ask. | talk
-w | Nature | low | 2 | farmer @ Farm | It is too dry, too wet or too windy for her turnips, and each autumn she fills the neighbours’ cellars too. | angry
-w | Nature | low | 3 | miller @ Farm | She checks every sack for mould and sends bad grain back with rude words, so the village bread is always good. | angry
-w | Nature | high | 1 | gardener @ Garden cottage | Visitors come from distant lands to see her roses, and she stands among them pointing out the greenfly. | talk
-w | Nature | high | 2 | herbalist @ Swamp hut | Only she can find the flower that cures marsh fever, and she wades in for it each week, cursing every leech. | walk
-w | Nature | high | 3 | winemaker @ Terraced hill | She frowns through every sip of her world-famous wine, and climbs the steep rows daily to look after each vine. | walk
-w | Animal Handling | low | 1 | stable master @ Post station | She is rude to riders and gentle with horses, and rubs down the tired ones herself before she sits to eat. | work
-w | Animal Handling | low | 2 | pig breeder @ Farm | She likes pigs because they grunt, want their dinner on time and see no need to be cheerful about it. | leisure
-w | Animal Handling | low | 3 | animal doctor @ Village | She says she has no time for a sick old cat, and carries it around in her apron all week. | walk
-w | Animal Handling | high | 1 | stable master @ Ranch | The finest horses in the land are hers to look after, and she turns away rich buyers with cruel hands. | angry
-w | Animal Handling | high | 2 | animal doctor @ Village | She has cured royal elephants, and still gets up at three to help a neighbour’s cow, moaning all the way there. | walk
-w | Animal Handling | high | 3 | dragon keeper @ Cave home | She tells a dragon the size of a church to stop snoring, and it rolls over, ashamed, and makes her room. | angry
-w | Cooking | low | 1 | innkeeper @ Tavern | She grumbles about guests who come after the kitchen closes, and has never once let anyone go up to bed hungry. | talk
-w | Cooking | low | 2 | noodle cook @ Market | She barks "eat, it’s getting cold" at market porters, and those short of money find their bowls fuller than the rest. | work
-w | Cooking | low | 3 | cheese maker @ Ranch | Cheese needs a cool, silent cellar and years of patience, so she finally has a good reason to shut the door. | work
-w | Cooking | high | 1 | innkeeper @ Tavern | She has served one soup for years and complains about it nightly, and people cross mountains for a bowl. | work
-w | Cooking | high | 2 | cheese maker @ Farm | Her cheese is as sharp as she is, and the royal table has not gone a week without either’s opinion. | talk
-w | Cooking | high | 3 | baker @ Bakery | The best baker in the capital hates mornings, and has stood at her oven at three every day without fail. | work
-w | Mining | low | 1 | mine foreman @ Mining town | She digs alongside her small crew, and grumbles so steadily that they can follow her voice out if the lamps fail. | work
-w | Mining | low | 2 | stonemason @ Workshop | She carves plain gravestones with few words on them, and sits a while in silence with the families who come. | idle
-w | Mining | low | 3 | gold digger @ Mining town | She calls gold digging a fool’s trade, and lends her best shovel to every newcomer foolish enough to try it. | work
-w | Mining | high | 1 | mine foreman @ Mining town | When a tunnel fell in, she dug for three days to reach her crew, and still complains that they were noisy. | work
-w | Mining | high | 2 | stonemason @ Workshop | Her cathedral arches are the finest ever cut, and she had them made thick enough to keep the choir’s noise in. | work
-w | Mining | high | 3 | tunnel builder @ Town house | She builds great tunnels through mountains, so that people with bad knees like hers never have to climb them again. | idle
-w | Smithing | low | 1 | blacksmith @ Village | She shouts over her own hammering that it is too loud, and mends the village’s tools faster than they break them. | work
-w | Smithing | low | 2 | kettle maker @ Workshop | She makes heavy, ugly soup kettles that last forever, and has no patience with anyone who asks for flowers on them. | angry
-w | Smithing | low | 3 | nail and horseshoe maker @ Village | Nobody notices a good nail, and she likes that, for hers hold up every roof in the village. | work
-w | Smithing | high | 1 | blacksmith @ Village | Her ironwork guards half the kingdom’s treasure, but her door in the village is open to anyone with a bent spoon. | talk
-w | Smithing | high | 2 | weaponsmith @ Castle | She makes the royal guard bring back every dented breastplate, and tells them off for each dent as though it hurt her. | angry
-w | Smithing | high | 3 | enchanter @ Workshop | She makes legendary swords but refuses to let them talk or glow, since fighters have enough noise and light to bear. | work
-w | Crafting | low | 1 | shoemaker @ Village | She looks at how people limp past her window, and calls them in crossly to have their heels put right. | angry
-w | Crafting | low | 2 | lighthouse keeper @ Harbour | She lives with wind, gulls and one lamp, and counts the boats home each evening before she lets herself sit down. | idle
-w | Crafting | low | 3 | kettle maker @ Workshop | She remembers years of cold camp suppers, so she beats out kettles that boil fast, even over a poor wet fire. | work
-w | Crafting | high | 1 | carpenter @ Village | Palaces want her carved doors, and she cares only that they shut properly and keep the cold out. | work
-w | Crafting | high | 2 | bowyer @ Cabin in the woods | She hid in the woods from her own fame, and grumbles at each archer who finds her while measuring their arm. | talk
-w | Crafting | high | 3 | toymaker @ Workshop | Her wind-up figures delight dukes at dinner, and the best-loved is a cross little woman who shakes her fist at them. | work
-w | Tailoring | low | 1 | clothes mender @ Village | She mends the farmhands’ trousers by the window, asking each time what on earth they do in them. | work
-w | Tailoring | low | 2 | housekeeper @ Manor | She complains about dust, draughts and the family’s late hours, and the whole manor would fall apart in a week without her. | walk
-w | Tailoring | low | 3 | shoemaker @ Village | She says cheap shoes are a crime against knees, and lets poor neighbours pay for good ones in onions. | talk
-w | Tailoring | high | 1 | tailor @ Workshop | Ladies come for her famous gowns and find deep pockets and warm linings, because she will not dress anyone to freeze. | work
-w | Tailoring | high | 2 | weaver @ Village | She says the loom’s clacking drives her mad, and weaves the warmest wool in the world on it until dark. | work
-w | Tailoring | high | 3 | costume maker @ Theatre | She curses actors who burst their seams, and stands in the wings every night with a needle ready to save them. | idle
-w | Artistry | low | 1 | goldsmith @ Workshop | Customers bring her broken keepsakes, and she says they should have been more careful, and spends all night on the clasp. | work
-w | Artistry | low | 2 | theatre owner @ Theatre | She says her little theatre loses money and gives her headaches, and she has never missed paying an actor. | talk
-w | Artistry | low | 3 | puppeteer @ Market | She likes to stay hidden behind the curtain, where her puppets take the applause and nobody can see her smile. | work
-w | Artistry | high | 1 | cake maker @ Bakery | She makes sugar roses so fine that guests weep, and barks at them to stop staring and eat it. | angry
-w | Artistry | high | 2 | tapestry weaver @ Workshop | Her great battle tapestries show the mud, the rain and the tired cooks, because she was there and it was like that. | work
-w | Artistry | high | 3 | retiree @ Village | The famous painter now paints only her neighbours’ shutters, and tells admirers at the gate that she has the wrong house. | leisure
+m | Melee | low | 1 | night watchman @ Town house | A grumpy man who complains about the night shift, but never misses one. | walk
+m | Melee | low | 2 | weaponsmith @ Workshop | A gruff man who grumbles at careless fighters, because he wants them to come home safe. | angry
+m | Melee | low | 3 | gatekeeper @ Castle | A grumpy man who complains about every visitor, and still lets them in from the cold. | talk
+m | Melee | high | 1 | weaponsmith @ Workshop | A famous weaponsmith who hates praise and only wants his swords to be reliable. | idle
+m | Melee | high | 2 | arena trainer @ Arena | A great trainer who hates the noise of the arena, but cares about his fighters. | work
+m | Melee | high | 3 | drill sergeant @ Fighting school | A short-tempered teacher who shouts at his students because he worries about them. | angry
+m | Ranged | low | 1 | bowyer @ Workshop | A gruff man who likes making bows because the work is quiet. | idle
+m | Ranged | low | 2 | beacon keeper @ Harbour | A man who grumbles about the weather, and keeps the light burning through all of it. | idle
+m | Ranged | low | 3 | night watchman @ Town house | A grumpy man who likes the night, because the town is finally quiet. | walk
+m | Ranged | high | 1 | gunsmith @ Workshop | A master gunsmith who cannot stand loud noise, but has to test every gun. | work
+m | Ranged | high | 2 | bowyer @ Workshop | A famous bowyer who complains about all his orders, and delivers every one on time. | talk
+m | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A great hunter who finds royal guests too loud, but always keeps them safe. | angry
+m | Magic | low | 1 | furnace mage @ Workshop | A grumpy man who complains about the heat, though it is good for his knees. | work
+m | Magic | low | 2 | village wizard @ Village | A gruff wizard who grumbles at every request from the village, and helps every time. | work
+m | Magic | low | 3 | retiree @ Fishing village | A grumpy man who wanted to rest, but keeps helping his neighbours with small spells. | talk
+m | Magic | high | 1 | wizard @ Wizard’s tower | A great wizard who moved to a tower for quiet, and helps everyone who comes. | angry
+m | Magic | high | 2 | furnace mage @ Workshop | A master of fire who is proud that his furnace has never gone out. | work
+m | Magic | high | 3 | enchanter @ Workshop | A famous enchanter who dislikes showy magic and makes things that keep people safe. | work
+m | Spirit | low | 1 | bell ringer @ Temple | A man who hates noise, but rings the loud bells on time every day. | angry
+m | Spirit | low | 2 | gravekeeper @ Graveyard | A gruff man who enjoys the quiet of the graveyard and looks after every grave. | idle
+m | Spirit | low | 3 | hermit @ Mountain hut | A grumpy man who wanted to be alone, and finds that he misses people. | idle
+m | Spirit | high | 1 | hermit @ Cabin in the woods | A wise hermit who complains about people seeking his advice, but never sends them away. | talk
+m | Spirit | high | 2 | curse breaker @ Town house | A great curse breaker who scolds people for being careless, then frees them from their curses. | work
+m | Spirit | high | 3 | ghost keeper @ Graveyard | A gruff man who complains about noisy ghosts, but is kind to the sad ones. | talk
+m | Leadership | low | 1 | mine foreman @ Mining town | A grumpy foreman who does the hardest work himself and hopes nobody notices. | work
+m | Leadership | low | 2 | farm overseer @ Farm | A man who complains about the weather all day, but takes good care of his workers. | talk
+m | Leadership | low | 3 | night watch sergeant @ Town hall | A gruff sergeant who takes the worst shifts himself, so that his guards can sleep. | rest
+m | Leadership | high | 1 | harbour master @ Harbour | A grumpy man who runs a great harbour well, and complains about all of it. | work
+m | Leadership | high | 2 | mine foreman @ Mining town | A famous foreman who is strict because he wants every miner to get home. | angry
+m | Leadership | high | 3 | village elder @ Village | A respected elder who dislikes being honoured, and would rather just fix the problems. | walk
+m | Negotiation | low | 1 | toll collector @ Post station | A grumpy man who dislikes taking money from travellers, and is always fair to them. | work
+m | Negotiation | low | 2 | innkeeper @ Tavern | A gruff innkeeper who grumbles at his guests, and makes sure they are all comfortable. | talk
+m | Negotiation | low | 3 | postmaster @ Post station | A man who complains about all the letters, but is proud that none get lost. | walk
+m | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who wants a quiet house, but is good at keeping it full. | angry
+m | Negotiation | high | 2 | harbour master @ Harbour | A short-tempered man who hates long talks, so he settles every quarrel quickly and fairly. | work
+m | Negotiation | high | 3 | guild master @ Town hall | A powerful guild master who hates meetings, but fights hard for his members. | work
+m | Intimidation | low | 1 | toll collector @ Post station | A gruff man whom everyone pays at once, though he is softer than he looks. | idle
+m | Intimidation | low | 2 | night watch sergeant @ Town hall | A grumpy sergeant who scolds troublemakers loudly, because he would rather not lock them up. | angry
+m | Intimidation | low | 3 | gatekeeper @ Castle | A man who enjoys having a job where he is supposed to be unfriendly. | work
+m | Intimidation | high | 1 | mine foreman @ Mining town | A feared foreman who scares the mine owners into treating the miners well. | work
+m | Intimidation | high | 2 | ship’s captain @ Ship | A feared captain who complains about the sea, and has never left a sailor behind. | talk
+m | Intimidation | high | 3 | beast tamer @ Beast yard | A great tamer who growls at his wild beasts, and secretly loves them. | work
+m | Roguery | low | 1 | rat catcher @ Harbour | A grumpy man who complains about crawling after rats, but does the job properly. | work
+m | Roguery | low | 2 | locksmith @ Workshop | A gruff locksmith who hates being woken at night, but always comes to help. | work
+m | Roguery | low | 3 | gem hunter @ Mining town | A man who says that gem hunting is bad for his knees, but cannot stop. | walk
+m | Roguery | high | 1 | gem hunter @ Cave home | A famous gem hunter who is happiest in his cave, where nobody makes noise. | rest
+m | Roguery | high | 2 | smuggler @ Harbour | A master smuggler who brings poor people what they need, and says it is only business. | work
+m | Roguery | high | 3 | masked avenger @ Town house | A man who likes wearing a mask, because nobody can thank him for his help. | attack
+m | Lore | low | 1 | postmaster @ Post station | A gruff man who grumbles about bad handwriting, and still gets every letter delivered. | angry
+m | Lore | low | 2 | librarian @ Library | A grumpy man who loves the library, because everyone there has to be quiet. | work
+m | Lore | low | 3 | retiree @ Fishing village | A man who only wants to read in peace, but answers all his neighbours’ questions. | leisure
+m | Lore | high | 1 | librarian @ Library | A famous librarian who complains about readers, and finds each one the right book. | talk
+m | Lore | high | 2 | detective @ Town house | A great detective who grumbles about every case, and never gives up on one. | work
+m | Lore | high | 3 | antique dealer @ Shop | A famous dealer who prefers old things, because he thinks new ones are badly made. | work
+m | Doctor | low | 1 | village healer @ Village | A gruff healer who scolds his patients, because he does not like seeing them hurt. | angry
+m | Doctor | low | 2 | animal doctor @ Farm | A grumpy man who is much gentler with sick animals than with their owners. | work
+m | Doctor | low | 3 | bath keeper @ Hot spring | A man with bad knees who is glad to help others with their aches. | rest
+m | Doctor | high | 1 | village healer @ Village | A great healer who stays in a small village because he does not want fame. | work
+m | Doctor | high | 2 | animal doctor @ Farm | A famous animal doctor who complains about the early hours, but comes whenever he is called. | walk
+m | Doctor | high | 3 | doctor @ House of healing | A great doctor who is rude to everyone, and works all night to save them. | work
+m | Alchemy | low | 1 | apothecary @ Shop | A grumpy man who complains about his customers, but remembers what is wrong with each. | work
+m | Alchemy | low | 2 | brewer @ Tavern | A gruff brewer who loves making beer, but dislikes the singing that comes after it. | angry
+m | Alchemy | low | 3 | herbalist @ Swamp hut | A man who complains about the damp swamp, but stays because people need his herbs. | work
+m | Alchemy | high | 1 | brewer @ Tavern | A famous brewer who is never satisfied with his beer, though everyone else loves it. | work
+m | Alchemy | high | 2 | apothecary @ House of healing | A master apothecary who makes the best medicine, and is embarrassed when patients thank him. | work
+m | Alchemy | high | 3 | herbalist @ Swamp hut | A famous herbalist who lives in a swamp to avoid visitors, but treats them all. | talk
+m | Athletics | low | 1 | miller @ Farm | A grumpy man who complains about heavy sacks, and carries them for everyone else. | work
+m | Athletics | low | 2 | ferryman @ Village | A gruff ferryman who grumbles at his passengers, but takes them across in any weather. | talk
+m | Athletics | low | 3 | charcoal burner @ Cabin in the woods | A man who likes the hard work in the woods, because nobody talks to him. | idle
+m | Athletics | high | 1 | mountain rescuer @ Mountain hut | A great rescuer who scolds people for getting lost, while he carries them home. | angry
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A famous guide who complains about his knees, and still climbs better than anyone. | walk
+m | Athletics | high | 3 | masseur @ Hot spring | A famous masseur who understands pain well, because his own body aches too. | talk
+m | Survival | low | 1 | lighthouse keeper @ Harbour | A grumpy man who likes living alone, and keeps the light on for the sailors. | idle
+m | Survival | low | 2 | ferryman @ Fishing village | A man who complains about the rain every day, and never cancels a crossing. | walk
+m | Survival | low | 3 | fisher @ Farm | A gruff man who likes fishing, because it is quiet and he can sit down. | rest
+m | Survival | high | 1 | hermit @ Cabin in the woods | A master of the wild who lives alone, but looks after everyone lost in his woods. | work
+m | Survival | high | 2 | mountain guide @ Mountain hut | A great guide who always expects bad weather, and so keeps everyone safe. | talk
+m | Survival | high | 3 | dragon keeper @ Cave home | A gruff man who treats his dragons like bad neighbours, and is very fond of them. | angry
+m | Nature | low | 1 | miller @ Farm | A grumpy miller who is never happy with the wind, but always has flour ready. | talk
+m | Nature | low | 2 | beekeeper @ Garden cottage | A man who hates noise, but finds that the humming of bees calms him. | work
+m | Nature | low | 3 | fruit grower @ Farm | A gruff man who worries about the weather, because he cares so much about his trees. | work
+m | Nature | high | 1 | gardener @ Castle | A famous gardener who complains about people walking on the grass, but likes seeing them happy. | angry
+m | Nature | high | 2 | herbalist @ Swamp hut | A great herbalist who can ease everyone’s pains except the one in his own knees. | work
+m | Nature | high | 3 | retiree @ Fishing village | A master gardener who says he is retired, but looks after all the village gardens. | leisure
+m | Animal Handling | low | 1 | farrier @ Post station | A gruff man who grumbles at the horses, and is very careful with their feet. | work
+m | Animal Handling | low | 2 | animal doctor @ Farm | A man who prefers animals to people, because they do not thank him. | work
+m | Animal Handling | low | 3 | goose keeper @ Village | A grumpy man who complains about his noisy geese, but would never give them up. | angry
+m | Animal Handling | high | 1 | animal doctor @ Farm | A famous animal doctor who pretends to be annoyed, but worries about every sick animal. | work
+m | Animal Handling | high | 2 | stable master @ Post station | A great stable master who is strict with riders, because he wants the horses treated well. | angry
+m | Animal Handling | high | 3 | griffin keeper @ Beast yard | A gruff man who gets along with griffins, because they are as bad-tempered as he is. | work
+m | Cooking | low | 1 | baker @ Bakery | A grumpy baker who hates getting up early, but does it so everyone has bread. | work
+m | Cooking | low | 2 | barkeep @ Tavern | A gruff man who says he is not listening, but cares about his guests’ troubles. | idle
+m | Cooking | low | 3 | retiree @ Fishing village | A man who always complained about soup, and now enjoys making it his own way. | work
+m | Cooking | high | 1 | baker @ Bakery | A famous baker who grumbles about the long queues, and never lets anyone go hungry. | talk
+m | Cooking | high | 2 | innkeeper @ Tavern | A great cook who does not want compliments, only guests who finish their food. | work
+m | Cooking | high | 3 | ship’s cook @ Ship | A famous cook who hates the sea, but stays because the crew needs good food. | work
+m | Mining | low | 1 | builder @ Village | A grumpy builder who complains about every house, and builds each one to last. | talk
+m | Mining | low | 2 | miner @ Mining town | A man who likes the mine, because it has no weather and nobody sings. | work
+m | Mining | low | 3 | stonemason @ Workshop | A gruff man who likes stone, because it is quiet and does not hurry him. | work
+m | Mining | high | 1 | stonemason @ Workshop | A master stonemason who does not want his name on the buildings he makes. | idle
+m | Mining | high | 2 | mine foreman @ Mining town | A great foreman who always expects the worst, and so keeps his mine very safe. | work
+m | Mining | high | 3 | gem cutter @ Workshop | A famous gem cutter who thinks jewels are silly, but loves doing the work well. | leisure
+m | Smithing | low | 1 | blacksmith @ Village | A gruff smith who complains about broken tools, and mends them the same day. | work
+m | Smithing | low | 2 | farrier @ Post station | A man who grumbles about his sore back, but never turns a tired horse away. | rest
+m | Smithing | low | 3 | tinker @ Market | A grumpy tinker who mends poor people’s pots cheaply, and does not want it mentioned. | work
+m | Smithing | high | 1 | blacksmith @ Village | A master smith who stays in his village because the people there depend on him. | work
+m | Smithing | high | 2 | furnace mage @ Workshop | A great master of the forge who trusts his fire more than his helpers. | angry
+m | Smithing | high | 3 | weaponsmith @ Castle | A famous castle smith who dislikes war, but wants the soldiers to have good weapons. | work
+m | Crafting | low | 1 | kettle maker @ Workshop | A grumpy man who is pleased that his simple kettles keep people warm. | work
+m | Crafting | low | 2 | carpenter @ Village | A gruff carpenter who repairs things for his neighbours before they even ask. | work
+m | Crafting | low | 3 | lighthouse keeper @ Harbour | A man who complains about the many stairs, but climbs them every night. | walk
+m | Crafting | high | 1 | carpenter @ Village | A master carpenter who gets angry at bad work, and quietly puts it right himself. | angry
+m | Crafting | high | 2 | clockmaker @ Workshop | A famous clockmaker who loves his clocks, because he can rely on them. | work
+m | Crafting | high | 3 | toymaker @ Workshop | A famous toymaker who acts annoyed, but loves making other people happy. | work
+m | Tailoring | low | 1 | shoemaker @ Village | A man with sore knees who makes shoes that are comfortable to walk in. | work
+m | Tailoring | low | 2 | net mender @ Fishing village | A grumpy man who mends nets all day, and is content to work sitting down. | work
+m | Tailoring | low | 3 | clothes mender @ Village | A gruff man who scolds people for torn clothes, and mends them very neatly. | angry
+m | Tailoring | high | 1 | tailor @ Workshop | A famous tailor who finds fashion foolish, and makes clothes that are warm and strong. | work
+m | Tailoring | high | 2 | flag and sail maker @ Harbour | A master sail maker who cares about one thing, that sailors can trust his sails. | work
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who is rudely honest with customers, and they trust him for it. | talk
+m | Artistry | low | 1 | puppeteer @ Market | A grumpy man who complains about the crowds, but likes to hear them laugh. | talk
+m | Artistry | low | 2 | goldsmith @ Workshop | A gruff man who hates talking about feelings, but makes wedding rings with great care. | work
+m | Artistry | low | 3 | sculptor @ Art studio | A man who enjoys making statues, because it is the only time he feels patient. | work
+m | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who dislikes parties, but wants everyone else to enjoy theirs. | work
+m | Artistry | high | 2 | instrument maker @ Workshop | A man who cannot stand bad music, so he makes the best instruments in the world. | work
+m | Artistry | high | 3 | theatre owner @ Theatre | A famous theatre owner who complains about his actors, and always stands up for them. | angry
+w | Melee | low | 1 | night watchman @ Town house | A gruff woman who complains about the cold nights, but likes keeping people safe. | walk
+w | Melee | low | 2 | weaponsmith @ Workshop | A grumpy woman who will not sell a sword until she is sure it is good. | idle
+w | Melee | low | 3 | retiree @ Fishing village | A tired fighter who wanted peace and quiet, and does not know how to rest. | walk
+w | Melee | high | 1 | weaponsmith @ Workshop | A master weaponsmith who tests every blade herself, though her knees hurt afterwards. | attack
+w | Melee | high | 2 | monster hunter @ Village | A great monster hunter who grumbles about every hunt, and has never refused one. | attack
+w | Melee | high | 3 | wrestling coach @ Fighting school | A famous coach who never praises her wrestlers, but is secretly very proud of them. | work
+w | Ranged | low | 1 | gatekeeper @ Castle | A grumpy woman who sees everyone from the gate, and worries when somebody is late. | idle
+w | Ranged | low | 2 | bowyer @ Cabin in the woods | A gruff woman who moved to the woods for quiet, and makes good, simple bows. | leisure
+w | Ranged | low | 3 | forest warden @ Cabin in the woods | A short-tempered woman who scolds people in the forest, because she wants to protect it. | angry
+w | Ranged | high | 1 | bowyer @ Workshop | A famous bowyer who says every bow could be better, and keeps none for show. | work
+w | Ranged | high | 2 | falconer @ Beast yard | A famous falconer who is impatient with people, but has endless patience for her birds. | idle
+w | Ranged | high | 3 | archery teacher @ Fighting school | A great archer who grumbles at her students, and stays late to help the weak ones. | work
+w | Magic | low | 1 | witch @ Swamp hut | A grumpy witch who lets people think she is mean, so they leave her alone. | angry
+w | Magic | low | 2 | furnace mage @ Workshop | A woman who always hated the cold, and is content to work by a fire. | work
+w | Magic | low | 3 | village wizard @ Village | A gruff woman who uses her magic for dull little jobs, because they need doing. | work
+w | Magic | high | 1 | witch @ Swamp hut | A feared witch who protects the nearby villages, and does not want them to know. | work
+w | Magic | high | 2 | furnace mage @ Workshop | A great furnace mage who complains about the heat, but trusts nobody else with it. | talk
+w | Magic | high | 3 | golem maker @ Laboratory | A famous golem maker who likes her golems, because they work hard and stay quiet. | work
+w | Spirit | low | 1 | ghost keeper @ Graveyard | A grumpy woman who gets along well with ghosts, because they like to complain too. | talk
+w | Spirit | low | 2 | druid @ Sacred grove | A gruff druid who grumbles about the rain, though she knows her trees need it. | idle
+w | Spirit | low | 3 | curse breaker @ Town house | A woman who says that curses are a nuisance, and removes them for poor people. | work
+w | Spirit | high | 1 | exorcist @ Graveyard | A great exorcist who is not afraid of ghosts, only annoyed by them. | angry
+w | Spirit | high | 2 | druid @ Sacred grove | A great druid who finds real peace among the trees, and hates to admit it. | rest
+w | Spirit | high | 3 | retiree @ Town house | A famous healer of souls who wants to rest, but cannot ignore people in trouble. | talk
+w | Leadership | low | 1 | dock foreman @ Harbour | A gruff woman who shouts at the dock workers, and makes sure they are paid fairly. | work
+w | Leadership | low | 2 | village elder @ Village | A grumpy elder who is tired of village quarrels, but patiently settles each one. | rest
+w | Leadership | low | 3 | night watch sergeant @ Town hall | A woman who complains about her guards, but always defends them in front of others. | talk
+w | Leadership | high | 1 | mayor @ Town hall | A famous mayor who hates speeches, and prefers to get things done. | work
+w | Leadership | high | 2 | harbour master @ Harbour | A great harbour master who grumbles at every captain, and is trusted by all. | angry
+w | Leadership | high | 3 | hospital head @ House of healing | A strict woman who runs a great hospital, and notices when her nurses are tired. | work
+w | Negotiation | low | 1 | postmaster @ Post station | A gruff woman who complains about waiting for the post as much as her customers. | talk
+w | Negotiation | low | 2 | landlord @ Town house | A grumpy landlady who complains about her tenants, but never throws anyone out. | angry
+w | Negotiation | low | 3 | shopkeeper @ Shop | A woman who dislikes chatting with customers, but always gives them a fair price. | work
+w | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who has no kind words for guests, only good beds and food. | idle
+w | Negotiation | high | 2 | harbour master @ Harbour | A woman who gets the best deals for her harbour, because nobody can charm her. | work
+w | Negotiation | high | 3 | matchmaker @ Town house | A famous matchmaker who calls love a nuisance, but is glad when couples are happy. | talk
+w | Intimidation | low | 1 | mine foreman @ Mining town | A gruff woman who scares her miners into being careful, because she fears losing one. | angry
+w | Intimidation | low | 2 | gatekeeper @ Castle | A woman who frightens strangers at the gate, and is kind to anyone who needs shelter. | work
+w | Intimidation | low | 3 | night watch sergeant @ Town hall | A grumpy sergeant who keeps the streets quiet, because she cannot stand noise herself. | walk
+w | Intimidation | high | 1 | prison warden @ Prison | A feared warden who is hard on her prisoners, but never lets them be treated badly. | work
+w | Intimidation | high | 2 | mine foreman @ Mining town | A famous foreman whom everyone fears a little, and whom every miner wants to work for. | talk
+w | Intimidation | high | 3 | retiree @ Fishing village | A feared woman who wants to be left alone, but the neighbours are not afraid of her. | rest
+w | Roguery | low | 1 | rat catcher @ Town house | A gruff woman who does a dirty job without shame, because somebody has to do it. | work
+w | Roguery | low | 2 | pawnbroker @ Shop | A grumpy pawnbroker who feels sorry for her customers, and pays them more than she should. | idle
+w | Roguery | low | 3 | retiree @ Fishing village | A woman who is glad to stop sneaking around, because her knees could not take it. | rest
+w | Roguery | high | 1 | smuggler @ Harbour | A famous smuggler who complains about night work, but always delivers what she promised. | walk
+w | Roguery | high | 2 | detective @ Town house | A great detective who trusts nobody’s story, but works hardest for people nobody else helps. | work
+w | Roguery | high | 3 | retiree @ Village | A master thief who now helps her neighbours in secret, so that nobody thanks her. | walk
+w | Lore | low | 1 | postmaster @ Post station | A gruff woman who likes the sorting, but not the people who come to ask. | work
+w | Lore | low | 2 | bookseller @ Shop | A grumpy bookseller who would rather read than sell, and is cross when customers interrupt. | angry
+w | Lore | low | 3 | letter writer @ Market | A woman of few words who is surprised to enjoy writing kind letters for others. | work
+w | Lore | high | 1 | librarian @ Library | A famous librarian who is strict about silence, and generous with her knowledge. | angry
+w | Lore | high | 2 | map maker @ Harbour | A great map maker who checks everything twice, because sailors depend on her maps. | work
+w | Lore | high | 3 | monster scholar @ Beast yard | A famous scholar who complains about her smelly monsters, but finds them very interesting. | talk
+w | Doctor | low | 1 | village healer @ Village | A grumpy healer who tells everyone to rest, but never rests herself. | work
+w | Doctor | low | 2 | herbalist @ Garden cottage | A gruff woman who grows herbs for her own aches, and shares them with everyone. | talk
+w | Doctor | low | 3 | nurse @ House of healing | A nurse who grumbles all day, and whose patients feel safe with her. | work
+w | Doctor | high | 1 | village healer @ Village | A great healer who complains about long walks, but visits everyone who cannot come to her. | walk
+w | Doctor | high | 2 | nurse @ House of healing | A famous nurse who gets angry with careless doctors, because she protects her patients. | angry
+w | Doctor | high | 3 | retiree @ Town house | A great doctor who is enjoying her rest, but still worries about her old patients. | rest
+w | Alchemy | low | 1 | witch @ Swamp hut | A gruff witch who makes bitter medicine that works, and ignores all complaints about it. | work
+w | Alchemy | low | 2 | apothecary @ Shop | A grumpy woman who gives medicine to people without money, and pretends that she forgot. | work
+w | Alchemy | low | 3 | brewer @ Tavern | A woman who likes the quiet brewing, and leaves the noisy tavern to others. | work
+w | Alchemy | high | 1 | witch @ Swamp hut | A famous witch who is tired of silly requests, but takes every real illness seriously. | angry
+w | Alchemy | high | 2 | apothecary @ Shop | A great apothecary who is proud of her medicine, but hates it when people praise her. | idle
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A famous herbalist who hoped for a quiet garden, and now helps the whole country. | work
+w | Athletics | low | 1 | miller @ Farm | A gruff woman who finds the mill too loud, but likes the honest hard work. | work
+w | Athletics | low | 2 | builder @ Village | A grumpy builder who works harder than the others, and says they are too slow. | angry
+w | Athletics | low | 3 | charcoal burner @ Cabin in the woods | A woman who complains about the smoke, but is happy to be alone with her work. | rest
+w | Athletics | high | 1 | mountain rescuer @ Mountain hut | A famous rescuer who hates being called a hero, and goes out in every storm. | walk
+w | Athletics | high | 2 | masseur @ Hot spring | A great masseuse who is rough in her words, but gentle with sore bodies. | talk
+w | Athletics | high | 3 | wrestling coach @ Fighting school | A great coach who grumbles about getting old, and still trains harder than her students. | work
+w | Survival | low | 1 | rat catcher @ Town house | A gruff woman who dislikes rats, but feels a little sorry for them too. | work
+w | Survival | low | 2 | swamp guide @ Swamp hut | A grumpy guide who hates the mud, but has never lost anyone in the swamp. | walk
+w | Survival | low | 3 | truffle hunter @ Cabin in the woods | A woman who likes walking in the woods alone, and says it is only for money. | walk
+w | Survival | high | 1 | griffin keeper @ Beast yard | A great griffin keeper who scolds her griffins all day, and never leaves a sick one. | angry
+w | Survival | high | 2 | mountain guide @ Mountain hut | A famous guide who sighs at slow climbers, but always waits for them. | idle
+w | Survival | high | 3 | monster hunter @ Village | A great hunter who would rather be home in bed, but the village needs her. | attack
+w | Nature | low | 1 | herbalist @ Garden cottage | A grumpy woman who is surprised by how much she enjoys looking after plants. | work
+w | Nature | low | 2 | farmer @ Farm | A gruff farmer who says every harvest is bad, and gives plenty of it away. | talk
+w | Nature | low | 3 | miller @ Farm | A woman who grumbles that the work never ends, and would be lost without it. | walk
+w | Nature | high | 1 | gardener @ Garden cottage | A famous gardener who has little patience with people, but plenty for her flowers. | work
+w | Nature | high | 2 | herbalist @ Swamp hut | A great herbalist who chose the swamp for its rare plants, not for its weather. | walk
+w | Nature | high | 3 | winemaker @ Terraced hill | A famous winemaker who complains about the steep hill, but would not live anywhere else. | rest
+w | Animal Handling | low | 1 | stable master @ Post station | A grumpy woman who makes sure the horses get their rest before any traveller does. | work
+w | Animal Handling | low | 2 | pig breeder @ Farm | A gruff woman who says her pigs are only business, but loves every one. | work
+w | Animal Handling | low | 3 | animal doctor @ Village | A woman who scolds owners who neglect their animals, and then teaches them to do better. | angry
+w | Animal Handling | high | 1 | stable master @ Ranch | A famous stable master who is only at peace when she is with her horses. | idle
+w | Animal Handling | high | 2 | animal doctor @ Village | A great animal doctor who grumbles about house calls, and never sends anyone a high bill. | walk
+w | Animal Handling | high | 3 | dragon keeper @ Cave home | A great dragon keeper who is not afraid of dragons, but complains about their noise. | work
+w | Cooking | low | 1 | innkeeper @ Tavern | A gruff innkeeper who feeds hungry travellers first, and asks about money later. | work
+w | Cooking | low | 2 | noodle cook @ Market | A woman who is picky about soup, so she takes great care with her own. | work
+w | Cooking | low | 3 | cheese maker @ Ranch | A grumpy woman who likes making cheese, because nobody can hurry it. | leisure
+w | Cooking | high | 1 | innkeeper @ Tavern | A famous cook who shows with her food the kindness that she cannot say. | work
+w | Cooking | high | 2 | cheese maker @ Farm | A famous cheese maker who does not care about prizes, only about good cheese. | work
+w | Cooking | high | 3 | baker @ Bakery | A great baker who gets cross when her helpers are careless, because people rely on her. | angry
+w | Mining | low | 1 | mine foreman @ Mining town | A gruff woman who goes into the mine first, to be sure that it is safe. | walk
+w | Mining | low | 2 | stonemason @ Workshop | A grumpy stonemason who complains about the dust, and is proud of her solid work. | work
+w | Mining | low | 3 | gold digger @ Mining town | A woman who always says there is no gold left, but secretly keeps hoping. | work
+w | Mining | high | 1 | mine foreman @ Mining town | A famous foreman who still digs beside her miners, though she no longer has to. | work
+w | Mining | high | 2 | stonemason @ Workshop | A great stonemason who works alone, because she finds it hard to ask for help. | work
+w | Mining | high | 3 | tunnel builder @ Town house | A famous tunnel builder who is glad that her tunnels spare people the long way. | talk
+w | Smithing | low | 1 | blacksmith @ Village | A gruff smith who grumbles about hurried customers, and always finishes when she promised. | work
+w | Smithing | low | 2 | kettle maker @ Workshop | A woman who hates things that break, so she makes kettles that last for years. | work
+w | Smithing | low | 3 | nail and horseshoe maker @ Village | A grumpy woman who makes small things nobody notices, and likes it that way. | work
+w | Smithing | high | 1 | blacksmith @ Village | A great smith who could work for kings, but prefers mending her neighbours’ tools. | work
+w | Smithing | high | 2 | weaponsmith @ Castle | A famous smith who is not impressed by lords, and tells them so. | angry
+w | Smithing | high | 3 | enchanter @ Workshop | A great enchanter who puts secret protection into her work, and tells nobody about it. | work
+w | Crafting | low | 1 | shoemaker @ Village | A gruff shoemaker who cannot bear to see anyone walking in bad shoes. | work
+w | Crafting | low | 2 | lighthouse keeper @ Harbour | A grumpy woman who finds the lighthouse lonely sometimes, but would never leave it dark. | idle
+w | Crafting | low | 3 | kettle maker @ Workshop | A woman who finds that making simple kettles makes her less angry. | leisure
+w | Crafting | high | 1 | carpenter @ Village | A master carpenter who complains that she has too much work, and always takes more. | work
+w | Crafting | high | 2 | bowyer @ Cabin in the woods | A famous bowyer who lives far away for quiet, but customers find her anyway. | angry
+w | Crafting | high | 3 | toymaker @ Workshop | A famous toymaker who is shy about how much she enjoys her own toys. | leisure
+w | Tailoring | low | 1 | clothes mender @ Village | A grumpy woman who complains about every hole, and does more mending than she is paid for. | work
+w | Tailoring | low | 2 | housekeeper @ Manor | A gruff housekeeper who grumbles about the mess, and looks after everyone in the house. | angry
+w | Tailoring | low | 3 | shoemaker @ Village | A woman who is not friendly to her customers, but remembers everyone’s sore feet. | talk
+w | Tailoring | high | 1 | tailor @ Workshop | A famous tailor who has no patience for vain people, but dresses shy ones kindly. | work
+w | Tailoring | high | 2 | weaver @ Village | A great weaver who makes warm blankets, because she knows how bad the cold is. | work
+w | Tailoring | high | 3 | costume maker @ Theatre | A famous costume maker who grumbles at the actors, and has never missed an opening night. | talk
+w | Artistry | low | 1 | goldsmith @ Workshop | A gruff woman who likes making small, delicate things, though nobody expects it of her. | work
+w | Artistry | low | 2 | theatre owner @ Theatre | A grumpy woman who says the theatre only costs her money, but loves every play. | talk
+w | Artistry | low | 3 | puppeteer @ Market | A woman who finds it easier to be kind when a puppet does the talking. | leisure
+w | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who gets very cross about small mistakes that nobody else sees. | angry
+w | Artistry | high | 2 | tapestry weaver @ Workshop | A great tapestry weaver who loves the slow, quiet work, and hates showing it to people. | work
+w | Artistry | high | 3 | retiree @ Village | A famous artist who is tired of praise, and now paints only for herself. | work

@@ -1,126 +1,126 @@
-w | Melee | low | 1 | sword teacher @ Fighting school | She teaches farmhands to fence like lords, posture first, and is prouder of their straight backs than of their sword cuts. | work
-w | Melee | low | 2 | drill sergeant @ Castle | She drills the recruits in spotless gloves, and runs every muddy lap in front of them because a lady leads. | work
-w | Melee | low | 3 | masked avenger @ Town house | She robs no one and spares no bully, and her laugh over the rooftops tells the whole street who is behind the mask. | celebrate
-w | Melee | high | 1 | royal champion @ Castle | She fights duels for the crown before the whole court, and has waited all her life for an audience of that size. | attack
-w | Melee | high | 2 | sword teacher @ Fighting school | Masters cross the sea for her lessons, and she makes each of them bow properly before she beats them. | attack
-w | Melee | high | 3 | pirate @ Ship | She boards ships with a curtsey and a drawn sword, and is always the last of her crew to leave the enemy deck. | attack
-w | Ranged | low | 1 | falconer @ Castle | She holds out a gloved arm and the hawk comes down to it, the only servant she has ever thanked every time. | idle
-w | Ranged | low | 2 | rich idler @ Manor | She shoots at apples on the lawn before breakfast, and applauds herself, since the gardener has his hands full carrying apples. | work
-w | Ranged | low | 3 | gatekeeper @ Castle | She receives every carter at the gate like a guest at a ball, and those with bad manners must go out and arrive again. | talk
-w | Ranged | high | 1 | royal champion @ Castle | When a challenger insults the queen, she puts an arrow through his hat from the balcony and asks him to apologise. | work
-w | Ranged | high | 2 | archery teacher @ Fighting school | She corrects elbows with the tip of her fan, and her archers stand so beautifully that hitting the target seems only polite. | talk
-w | Ranged | high | 3 | shooting champion @ Arena | She wins the great shoot every year, laughs behind her hand, and sends the loser a very good bottle of wine. | celebrate
-w | Magic | low | 1 | stage magician @ Theatre | Her tricks are small, but she presents a dove from a hat as if she were giving the audience a castle. | work
-w | Magic | low | 2 | enchanter @ Wizard’s tower | She enchants brooms to sweep by themselves for the village, having decided that nobody at all should have to hold one. | work
-w | Magic | low | 3 | rich idler @ Manor | She uses her little magic to float the teapot to her guests, and gives parties mainly so that somebody will gasp. | leisure
-w | Magic | high | 1 | court wizard @ Castle | She was raised among courtiers and fears none of them, so she tells the king plainly when his magical wishes are vulgar. | talk
-w | Magic | high | 2 | magic teacher @ Wizard’s tower | When a pupil’s spell goes wrong, she steps in front of it, ruins another sleeve, and scolds them for an hour. | angry
-w | Magic | high | 3 | flying carpet weaver @ Shop | She weaves carpets that glide without a wobble, because she was carried in good carriages and knows how travelling ought to feel. | work
-w | Spirit | low | 1 | fortune teller @ Market | She announces good fortune to market wives like a royal order, and they go home determined to obey it. | talk
-w | Spirit | low | 2 | ghost keeper @ Graveyard | She pays evening calls on the ghosts, remembers each one’s title, and would never let any of them feel forgotten. | walk
-w | Spirit | low | 3 | priest @ Temple | She blesses ploughs and cooking pots with great ceremony, and truly wants to know what each of them is for. | work
-w | Spirit | high | 1 | high priest @ Temple | At the great festivals thousands kneel when she raises her fan, and she spends the night before praying for them by name. | work
-w | Spirit | high | 2 | tea master @ Terraced hill | Dukes climb her hill to sit in silence over one bowl, and she sends them down again if they slurp. | idle
-w | Spirit | high | 3 | abbot @ Temple | She took a vow to own nothing, and rules two hundred monks from a straw mat as though it were a throne. | talk
-w | Leadership | low | 1 | farm overseer @ Terraced hill | She directs the rice planting from under a parasol, and stays out in the rain until the last planter has gone in. | work
-w | Leadership | low | 2 | theatre owner @ Theatre | She runs a leaky little theatre as if it were the royal opera, and pays her actors before she mends her own roof. | work
-w | Leadership | low | 3 | drill sergeant @ Castle | She tells tired recruits that somebody is always watching, and they straighten up because the somebody is plainly her. | work
-w | Leadership | high | 1 | lord @ Castle | She was born to rule a castle, but it was the company that taught her to eat last when the stores run low. | work
-w | Leadership | high | 2 | governor @ Castle | When the flood came she refused the first boat, and the province has done whatever she says ever since. | work
-w | Leadership | high | 3 | mine foreman @ Mining town | She goes down with the first shift in white gloves and comes up behind the last one, counting every head. | work
-w | Negotiation | low | 1 | landlord @ Manor | She collects the rents over tea, and grants late payers another month as if she were handing out a medal. | talk
-w | Negotiation | low | 2 | auctioneer @ Market | She has never owned a used bucket, and marvels at each one so loudly that farmers start bidding against each other. | work
-w | Negotiation | low | 3 | innkeeper @ Tavern | She settles every quarrel over the bill by looking disappointed, and drovers who shout at everyone else pay her in full. | talk
-w | Negotiation | high | 1 | mine owner @ Manor | She gets the highest silver price in the land by never seeming to need it, and spends it on stronger pit props. | work
-w | Negotiation | high | 2 | royal adviser @ Castle | She grew up among great families and knows which duke is bluffing by the way he holds his cup. | talk
-w | Negotiation | high | 3 | innkeeper @ Tavern | Enemy princes make peace at her famous inn, because she seats them at one table and forbids them to leave before dessert. | work
-w | Intimidation | low | 1 | auctioneer @ Market | She stares at anyone who bids too little for a good cow until they feel ashamed and offer more. | work
-w | Intimidation | low | 2 | drill sergeant @ Castle | One quiet "how vulgar" over an unpolished boot scares her recruits more than any shouting, and she enjoys it very much. | angry
-w | Intimidation | low | 3 | pirate @ Ship | She robs fishing merchants of small cargoes, and finds it only natural that people should hand her things when she asks. | work
-w | Intimidation | high | 1 | judge @ Town hall | Rich men expect kindness from one of their own, and she looks down at them over her fan until they confess. | work
-w | Intimidation | high | 2 | mine foreman @ Mining town | The owners tremble when she comes about rotten ladders, for she will not send her miners down one she would not climb. | angry
-w | Intimidation | high | 3 | ship’s captain @ Ship | Sea raiders turn away when they see her parasol on deck, and her crew has not lost a man in years. | idle
-w | Roguery | low | 1 | pirate @ Ship | She comes aboard small traders as a stranded lady, and while they fetch her a chair her crew empties the hold. | talk
-w | Roguery | low | 2 | relic dealer @ Shop | She sells doubtful saints’ bones with such noble certainty that nobody dares to ask, and she thinks asking would be rude. | talk
-w | Roguery | low | 3 | rich idler @ Manor | She picks her dinner guests’ pockets between courses, and returns it all with the coffee to see their astonished faces. | leisure
-w | Roguery | high | 1 | masked avenger @ Town house | By day she takes tea with crooked nobles, and by night she climbs through the windows she admired that afternoon. | idle
-w | Roguery | high | 2 | pirate @ Ship | The most wanted pirate on three seas steals only from treasure fleets, because taking from poor people would be beneath her. | celebrate
-w | Roguery | high | 3 | crime lord @ Manor | Every thief in the city works for her, bows on entering, and knows she will get them out of any prison. | talk
-w | Lore | low | 1 | lawyer @ Town hall | She takes up quarrels over goats and fences, and argues them as grandly as if a kingdom were at stake. | talk
-w | Lore | low | 2 | language teacher @ Town house | She teaches traders the court speech, and collects their market swear words in a little book with horrified delight. | work
-w | Lore | low | 3 | archaeologist @ Old ruins | She digs up old kitchens and is astonished by ladles, having learned more of common life from ruins than from home. | work
-w | Lore | high | 1 | judge @ Town hall | She knows every law ever written about noble privilege, and uses them to make great families keep their promises. | work
-w | Lore | high | 2 | explorer @ Ship | She sails to unknown shores with a silver tea set, and introduces herself to whoever lives there before drawing any map. | talk
-w | Lore | high | 3 | archaeologist @ Old ruins | She opens the tombs of ancient queens, always greets them as equals first, and corrects scholars who call them "finds". | talk
-w | Doctor | low | 1 | doctor @ House of healing | She orders fevers to leave and patients to live, and sits up all night beside the ones who seem unlikely to obey. | work
-w | Doctor | low | 2 | bath keeper @ Hot spring | She was bathed by servants all her life, so she knows exactly how a tired carter ought to be looked after. | talk
-w | Doctor | low | 3 | rich idler @ Manor | She has nothing to do and hates a cough, so any neighbour who sneezes gets a visit, a tonic and a lecture. | walk
-w | Doctor | high | 1 | hospital head @ House of healing | She walks the wards at dawn inspecting the sheets, and during the plague she locked herself in with the sick. | walk
-w | Doctor | high | 2 | royal physician @ Castle | She is the only doctor grand enough to tell the king to put out his tongue and stop whining. | work
-w | Doctor | high | 3 | animal doctor @ Farm | She delivers calves in silk with her sleeves pinned up, and addresses each cow as "madam" until it is over. | work
-w | Alchemy | low | 1 | perfume maker @ Shop | She sniffs each customer, says "how vulgar", and mixes a cheap little scent that makes a fishwife walk like a duchess. | work
-w | Alchemy | low | 2 | brewer @ Tavern | She tasted beer for the first time in the company, was astonished, and now brews it to be drunk from proper glasses. | work
-w | Alchemy | low | 3 | rich idler @ Manor | She brews hair dyes and coloured smoke in the east wing, and the stained ceiling is the finest thing she ever made. | leisure
-w | Alchemy | high | 1 | winemaker @ Terraced hill | Kings beg for her wine, but the first barrel each year goes to the pickers, and she pours it for them herself. | celebrate
-w | Alchemy | high | 2 | perfume maker @ Shop | Empresses wait a year for her perfume, and she refuses anyone who snaps at the shop girl while waiting. | angry
-w | Alchemy | high | 3 | alchemist @ Laboratory | She already has gold and finds it dull, so she is the one alchemist who looks for something better to make. | work
-w | Athletics | low | 1 | dancer @ Theatre | She dances in the back row of a small theatre, and holds her chin so high that everyone watches the back row. | work
-w | Athletics | low | 2 | dock foreman @ Harbour | She had never carried a thing before the company, and now she lifts the first crate each morning to show them how. | work
-w | Athletics | low | 3 | rich idler @ Manor | She races her guests around the lake after lunch, loses to the postman, and blames her skirts every single week. | leisure
-w | Athletics | high | 1 | rich idler @ Manor | She climbs the outside of her manor every morning, because the stairs are for everybody and the view should be earned. | celebrate
-w | Athletics | high | 2 | dancer @ Theatre | Her feet bleed in the slippers of the greatest dancer alive, and nobody beyond the curtain has ever heard about it. | rest
-w | Athletics | high | 3 | wrestling coach @ Fighting school | She trains champion wrestlers to win without grunting, throws the ones who doubt her, and then offers a handkerchief. | work
-w | Survival | low | 1 | truffle hunter @ Village | She crawls under oaks beside a muddy pig, amazed that the dainty she ate at banquets comes out of the dirt. | work
-w | Survival | low | 2 | caravan leader @ Caravan | She has the tents pitched in straight lines and the table laid each night, so tired traders feel less lost. | talk
-w | Survival | low | 3 | mountain guide @ Mountain hut | She leads travellers up as though the mountain were her family’s, and carries down anyone who twists an ankle. | walk
-w | Survival | high | 1 | ship’s captain @ Ship | In storms no other captain survives, she stands at the wheel with perfect hair, so the sailors believe they will live. | idle
-w | Survival | high | 2 | royal huntsman @ Castle | She was raised on royal hunts and learned tracking on hungry marches, so she leads dukes to the stag and hides their horns. | walk
-w | Survival | high | 3 | griffin keeper @ Beast yard | Griffins bow only to those who do not look away, and she has never lowered her eyes for anybody. | idle
-w | Nature | low | 1 | farm overseer @ Terraced hill | She learned the names of the weeds from her field hands, and now corrects the neighbours’ fields from over the wall. | angry
-w | Nature | low | 2 | falconer @ Castle | She lets a mended hawk go each spring, waves her fan until it is a speck, and says the sun hurt her eyes. | idle
-w | Nature | low | 3 | tea grower @ Terraced hill | She drank tea for twenty years before learning it was a leaf, and now she picks her own with great pride. | work
-w | Nature | high | 1 | tea master @ Terraced hill | She can tell from one sip which slope a leaf grew on, and which picker was in a hurry that morning. | leisure
-w | Nature | high | 2 | rare flower breeder @ Terraced hill | She breeds roses that bloom in snow, and names them after soldiers she fought beside instead of the queens who ask. | work
-w | Nature | high | 3 | falconer @ Castle | She climbs cliffs to watch wild eagles in their own country, and only invites one home if it seems interested. | walk
-w | Animal Handling | low | 1 | riding teacher @ Ranch | She teaches millers and bakers to sit a horse like nobility, and laughs loudest when she is the one who falls. | talk
-w | Animal Handling | low | 2 | pig breeder @ Farm | She gives her sows the names of great ladies, combs them for the village fair, and expects them to behave accordingly. | work
-w | Animal Handling | low | 3 | falconer @ Castle | Her old falcon ignores orders and bites her gloves, and she secretly likes having one creature in the castle that dares. | angry
-w | Animal Handling | high | 1 | riding teacher @ Ranch | Cavalry generals come to her for lessons, and must muck out a stall first, as she once had to learn. | talk
-w | Animal Handling | high | 2 | falconer @ Castle | Her white falcons open every royal festival, and she stands beneath them with her chin up as if she too could fly. | work
-w | Animal Handling | high | 3 | horse breeder @ Ranch | Her horses have longer family trees than most dukes, and she turns away any buyer whose spurs are too sharp. | idle
-w | Cooking | low | 1 | noodle cook @ Market | She ate her first street noodles as a mercenary, was astonished, and now serves them to porters like a royal banquet. | work
-w | Cooking | low | 2 | housekeeper @ Manor | She still cannot sweep, but she knows how a great house should feel, and her soup keeps the maids loyal. | talk
-w | Cooking | low | 3 | innkeeper @ Tavern | She cooks one dish a day and nobody may choose, because she has decided what is good for them. | work
-w | Cooking | high | 1 | feast master @ Castle | She sat through a hundred dull banquets, so at hers the soup is hot, the speeches short, and the servants eat too. | work
-w | Cooking | high | 2 | tea master @ Terraced hill | Her tea cakes are famous across the empire, and she is unbearable to any guest who reaches for two at once. | angry
-w | Cooking | high | 3 | innkeeper @ Tavern | Nobles ride for days to eat at her inn, and find themselves seated beside a ploughman, for she keeps no high table. | work
-w | Mining | low | 1 | mine foreman @ Mining town | She learned to swing a pick late in life, badly, and never lets her small crew dig where she has not dug first. | work
-w | Mining | low | 2 | rich idler @ Manor | She is digging a grotto under her own rose garden, and comes up to dinner filthy, radiant and dressed for company. | leisure
-w | Mining | low | 3 | archaeologist @ Old ruins | She breaks through old walls with a pickaxe, and apologises aloud to the former owners for coming in without an invitation. | work
-w | Mining | high | 1 | mine owner @ Manor | She finds the richest veins by licking the rock, and does it with such dignity that visiting bankers try it too. | leisure
-w | Mining | high | 2 | mine foreman @ Mining town | When a tunnel falls in, she digs with her own hands until everyone is out, and only then mentions her ruined sleeves. | work
-w | Mining | high | 3 | sculptor @ Art studio | She carves marble lords for palace halls, and gives every one of them the honest hands of a miner she knew. | work
-w | Smithing | low | 1 | goldsmith @ Workshop | She wore gold all her life without a thought, and now sweats for days over one plain ring for a baker’s wedding. | work
-w | Smithing | low | 2 | weaponsmith @ Castle | She makes plain spears for the castle guard, and polishes each one, since nobody should have to defend her with something ugly. | work
-w | Smithing | low | 3 | kettle maker @ Workshop | She could not find a kettle that poured properly, so she makes them herself and tests each one with a full tea. | leisure
-w | Smithing | high | 1 | royal swordsmith @ Castle | She sends back the king’s own order if he asks for too many jewels, because a sword is meant to bring someone home. | work
-w | Smithing | high | 2 | gem cutter @ Shop | She cuts the finest diamonds in the world, and tells rich buyers to their faces when they do not deserve one. | talk
-w | Smithing | high | 3 | bell founder @ Workshop | Her bells ring over whole cities, as clear and proud as her laugh, and she thinks the likeness only proper. | celebrate
-w | Crafting | low | 1 | potter @ Workshop | Her cups come out crooked, and she calls each one a new style so firmly that the village now prefers them. | work
-w | Crafting | low | 2 | glassblower @ Workshop | She broke fine glasses carelessly for twenty years, and now holds her breath over every simple goblet she sells. | work
-w | Crafting | low | 3 | puppeteer @ Theatre | All her puppets are maids and cooks who outwit a haughty lady, and she plays the lady with real joy. | talk
-w | Crafting | high | 1 | architect @ Town house | She builds palaces with wide, warm servants’ stairs, having asked a maid what the old ones were like in winter. | work
-w | Crafting | high | 2 | tunnel builder @ Mining town | When a tunnel is finished she stands alone beneath the arch while the props come out, so her diggers will trust it. | idle
-w | Crafting | high | 3 | instrument maker @ Workshop | She had lessons on every instrument and played them all terribly, but she hears a false note through three walls. | work
-w | Tailoring | low | 1 | housekeeper @ Manor | She sews the maids’ uniforms herself, with proper lace, because a house is judged by how its servants stand. | work
-w | Tailoring | low | 2 | hat maker @ Shop | She sells goose girls hats fit for a coronation, and teaches them at the counter how to hold up their heads. | talk
-w | Tailoring | low | 3 | tailor @ Shop | After years of torn sleeves in battle, she sews ones that last, and scolds customers who bring them back muddy. | angry
-w | Tailoring | high | 1 | dressmaker to the rich @ Town house | Rich ladies pay fortunes to be told by her that they look dreadful, because she alone will say it and mend it. | talk
-w | Tailoring | high | 2 | court tailor @ Castle | She knows what heavy court dress does to the feet, so her coronation gowns have hidden pockets for biscuits. | work
-w | Tailoring | high | 3 | costume maker @ Theatre | She makes a poor actor into a queen with silk and pins, then shows him how a queen sits down. | work
-w | Artistry | low | 1 | theatre owner @ Theatre | She paints the scenery, takes the best part, and gives the actors who forget their lines a whisper from behind her fan. | work
-w | Artistry | low | 2 | singer @ Theatre | She sings tavern songs in a grand voice to a half-empty hall, and bows as deeply as if it were full. | work
-w | Artistry | low | 3 | rich idler @ Manor | She paints portraits of her cook and coachman in the great hall, where her ancestors used to hang, and thinks them better company. | leisure
-w | Artistry | high | 1 | opera singer @ Theatre | Her laugh alone fills the greatest opera house in the world, and composers now write it into the third act. | work
-w | Artistry | high | 2 | theatre owner @ Theatre | She keeps the royal box for the stagehands’ families on opening night, and tells offended dukes that the stalls are charming. | talk
-w | Artistry | high | 3 | cake maker @ Bakery | She builds sugar castles taller than the bride, and cannot bear to be in the room when somebody cuts them. | work
+w | Melee | low | 1 | sword teacher @ Fighting school | A proud lady who teaches village people to fence with good manners. | work
+w | Melee | low | 2 | drill sergeant @ Castle | A noble lady who is strict with her recruits because she wants them to live. | angry
+w | Melee | low | 3 | masked avenger @ Town house | A rich lady who fights for poor people at night and enjoys it greatly. | attack
+w | Melee | high | 1 | royal champion @ Castle | A proud lady who loves fighting for the crown while everyone watches. | celebrate
+w | Melee | high | 2 | sword teacher @ Fighting school | A famous swordswoman who is hard to please, but never gives up on a student. | talk
+w | Melee | high | 3 | pirate @ Ship | A noble lady who is a feared pirate and always the last to leave a fight. | attack
+w | Ranged | low | 1 | falconer @ Castle | A haughty lady who feels that a falcon is the right bird for her. | idle
+w | Ranged | low | 2 | rich idler @ Manor | A rich lady who shoots at targets all day and is very pleased with herself. | leisure
+w | Ranged | low | 3 | gatekeeper @ Castle | A proud lady who decides who may enter, and expects good manners from everyone. | talk
+w | Ranged | high | 1 | royal champion @ Castle | A great markswoman who feels responsible for everyone in the castle. | idle
+w | Ranged | high | 2 | archery teacher @ Fighting school | A grand lady who teaches archery and cares about posture above everything. | work
+w | Ranged | high | 3 | shooting champion @ Arena | A proud champion who loves to win and loves the applause even more. | celebrate
+w | Magic | low | 1 | stage magician @ Theatre | A grand lady who does simple magic tricks and enjoys being admired for them. | work
+w | Magic | low | 2 | enchanter @ Wizard’s tower | A noble lady who enchants common household things and finds them all fascinating. | work
+w | Magic | low | 3 | rich idler @ Manor | A rich lady who uses her magic only to make her home more beautiful. | leisure
+w | Magic | high | 1 | court wizard @ Castle | A great wizard who feels completely at home among kings and nobles. | talk
+w | Magic | high | 2 | magic teacher @ Wizard’s tower | A haughty wizard who is secretly very proud of her students. | talk
+w | Magic | high | 3 | flying carpet weaver @ Shop | A grand lady who makes the finest flying carpets and accepts nothing less than perfect. | work
+w | Spirit | low | 1 | fortune teller @ Market | A bossy lady who tells people their future and then what to do about it. | talk
+w | Spirit | low | 2 | ghost keeper @ Graveyard | A noble lady who looks after ghosts and treats them as her honoured guests. | work
+w | Spirit | low | 3 | priest @ Temple | A proud lady who learns to be humble as a priest, and finds it hard. | idle
+w | Spirit | high | 1 | high priest @ Temple | A grand lady who loves leading the great ceremonies of her temple. | work
+w | Spirit | high | 2 | tea master @ Terraced hill | A lady who finds peace in making tea slowly and properly for others. | rest
+w | Spirit | high | 3 | abbot @ Temple | A noble lady who gave up her riches and is surprised to be happy. | walk
+w | Leadership | low | 1 | farm overseer @ Terraced hill | A noble lady who runs a farm and is learning how hard farm work is. | walk
+w | Leadership | low | 2 | theatre owner @ Theatre | A proud lady who runs a small theatre as if it were a grand one. | talk
+w | Leadership | low | 3 | drill sergeant @ Castle | A lady who was raised to command and is delighted to do it all day. | work
+w | Leadership | high | 1 | lord @ Castle | A noble lady who rules her own land and puts her people first. | walk
+w | Leadership | high | 2 | governor @ Castle | A born leader who finds that governing means listening as well as giving orders. | talk
+w | Leadership | high | 3 | mine foreman @ Mining town | A grand lady who leads the miners and will not leave before they are safe. | work
+w | Negotiation | low | 1 | landlord @ Manor | A haughty landlady who is too kind to throw anybody out. | idle
+w | Negotiation | low | 2 | auctioneer @ Market | A lady with a ringing voice who enjoys selling things to a crowd. | work
+w | Negotiation | low | 3 | innkeeper @ Tavern | A noble lady who is used to being served and now serves others. | walk
+w | Negotiation | high | 1 | mine owner @ Manor | A rich mine owner who bargains hard so that her miners are paid well. | work
+w | Negotiation | high | 2 | royal adviser @ Castle | A confident lady who tells the king plainly what he ought to do. | talk
+w | Negotiation | high | 3 | innkeeper @ Tavern | A famous innkeeper who makes every guest feel like a noble. | talk
+w | Intimidation | low | 1 | auctioneer @ Market | A haughty lady who makes people ashamed to offer too little. | angry
+w | Intimidation | low | 2 | drill sergeant @ Castle | A stern lady who scares the recruits without ever using a rude word. | work
+w | Intimidation | low | 3 | pirate @ Ship | A lady pirate who expects people to hand over their gold politely. | talk
+w | Intimidation | high | 1 | judge @ Town hall | A stern judge who does not let the rich look down on the poor. | angry
+w | Intimidation | high | 2 | mine foreman @ Mining town | A fearsome lady who gets very angry when anyone is careless with safety. | angry
+w | Intimidation | high | 3 | ship’s captain @ Ship | A feared captain whose crew obeys her at once and trusts her completely. | work
+w | Roguery | low | 1 | pirate @ Ship | A rich girl turned pirate who loves the freedom she never had at home. | celebrate
+w | Roguery | low | 2 | relic dealer @ Shop | A grand lady who sells doubtful relics, and nobody dares to doubt her. | talk
+w | Roguery | low | 3 | rich idler @ Manor | A rich lady who cheats at cards because her quiet life bores her. | leisure
+w | Roguery | high | 1 | masked avenger @ Town house | A noble lady who secretly robs cruel nobles because they shame her class. | walk
+w | Roguery | high | 2 | pirate @ Ship | A famous lady pirate who is proud to rob people with perfect manners. | celebrate
+w | Roguery | high | 3 | crime lord @ Manor | A grand lady who rules the thieves and takes good care of them. | idle
+w | Lore | low | 1 | lawyer @ Town hall | A proud lady who speaks in court for people who cannot speak well themselves. | talk
+w | Lore | low | 2 | language teacher @ Town house | A lady who teaches people to speak properly and is shocked by how they talk. | work
+w | Lore | low | 3 | archaeologist @ Old ruins | A fine lady who hates the dirt of the ruins but loves the old things. | work
+w | Lore | high | 1 | judge @ Town hall | A learned judge who believes that noble birth is no excuse for anything. | idle
+w | Lore | high | 2 | explorer @ Ship | A famous explorer who grew up behind walls and is amazed by the world. | walk
+w | Lore | high | 3 | archaeologist @ Old ruins | A great scholar who is happiest when she finds the palaces of old queens. | celebrate
+w | Doctor | low | 1 | doctor @ House of healing | A bossy doctor who orders her patients to get well because she worries about them. | work
+w | Doctor | low | 2 | bath keeper @ Hot spring | A grand lady who believes that everybody deserves a good bath and some comfort. | rest
+w | Doctor | low | 3 | rich idler @ Manor | A rich lady with nothing to do who treats her servants when they are ill. | work
+w | Doctor | high | 1 | hospital head @ House of healing | A commanding lady who runs a great hospital and never goes home before her staff. | rest
+w | Doctor | high | 2 | royal physician @ Castle | A great doctor who is not afraid to scold the king about his health. | angry
+w | Doctor | high | 3 | animal doctor @ Farm | A refined lady who gets dirty every day to help animals, and no longer minds. | work
+w | Alchemy | low | 1 | perfume maker @ Shop | A fine lady who makes perfume that ordinary people can afford. | work
+w | Alchemy | low | 2 | brewer @ Tavern | A noble lady who had never tasted beer and now loves to brew it. | celebrate
+w | Alchemy | low | 3 | rich idler @ Manor | A rich lady who mixes her own face creams and thinks they are excellent. | leisure
+w | Alchemy | high | 1 | winemaker @ Terraced hill | A proud winemaker who gives her workers the credit for her famous wine. | celebrate
+w | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker who is very particular about who may wear her perfume. | idle
+w | Alchemy | high | 3 | alchemist @ Laboratory | A great alchemist who was born rich and does not care about making gold. | work
+w | Athletics | low | 1 | dancer @ Theatre | A lady who learned dancing for balls and now dances for ordinary people. | work
+w | Athletics | low | 2 | dock foreman @ Harbour | A noble lady who lifts crates beside her dock workers, to their surprise. | work
+w | Athletics | low | 3 | rich idler @ Manor | A rich lady who exercises every morning and makes her whole household join in. | leisure
+w | Athletics | high | 1 | rich idler @ Manor | A great athlete who has every comfort at home but cannot sit still. | walk
+w | Athletics | high | 2 | dancer @ Theatre | A famous dancer who makes it look easy and hides how tired she is. | rest
+w | Athletics | high | 3 | wrestling coach @ Fighting school | A refined lady who once found wrestling vulgar and now loves it with all her heart. | celebrate
+w | Survival | low | 1 | truffle hunter @ Village | A lady who loves fine food and is proud to find it herself. | walk
+w | Survival | low | 2 | caravan leader @ Caravan | A grand lady who leads a caravan and makes sure nobody is left behind. | walk
+w | Survival | low | 3 | mountain guide @ Mountain hut | A noble lady who lives in a simple hut and has learned to sweep it. | rest
+w | Survival | high | 1 | ship’s captain @ Ship | A great captain who stays calm in storms because her crew is watching her. | idle
+w | Survival | high | 2 | royal huntsman @ Castle | A noble lady who leads the royal hunts and insists that everyone behaves properly. | talk
+w | Survival | high | 3 | griffin keeper @ Beast yard | A haughty lady who gets on well with griffins because they are proud too. | idle
+w | Nature | low | 1 | farm overseer @ Terraced hill | A rich lady who is astonished to see where her food comes from. | idle
+w | Nature | low | 2 | falconer @ Castle | A lady used to being obeyed who learns patience from her falcons. | work
+w | Nature | low | 3 | tea grower @ Terraced hill | A lady who always complained about bad tea and now grows her own. | work
+w | Nature | high | 1 | tea master @ Terraced hill | A famous tea master who gladly teaches anyone how to make a proper cup. | talk
+w | Nature | high | 2 | rare flower breeder @ Terraced hill | A grand lady who grows the rarest flowers and loves to show them off. | celebrate
+w | Nature | high | 3 | falconer @ Castle | A great falconer who knows wild birds well and respects their freedom. | walk
+w | Animal Handling | low | 1 | riding teacher @ Ranch | A lady who rode from childhood and wants farm people to ride as well as nobles. | talk
+w | Animal Handling | low | 2 | pig breeder @ Farm | A fine lady who thought pigs were vulgar and has become very fond of them. | work
+w | Animal Handling | low | 3 | falconer @ Castle | A lonely noble lady who finds good company in her falcons. | rest
+w | Animal Handling | high | 1 | riding teacher @ Ranch | A famous riding teacher who scolds her riders for being unkind to their horses. | angry
+w | Animal Handling | high | 2 | falconer @ Castle | A master falconer who is as proud of her birds as of herself. | celebrate
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A noble lady who breeds the finest horses and finds it hard to sell them. | work
+w | Cooking | low | 1 | noodle cook @ Market | A noble lady who cooks cheap noodles and serves them like a royal dinner. | work
+w | Cooking | low | 2 | housekeeper @ Manor | A lady who once had servants and now understands how hard they worked. | rest
+w | Cooking | low | 3 | innkeeper @ Tavern | A proud innkeeper who cooks simple food and wants to be praised for it. | work
+w | Cooking | high | 1 | feast master @ Castle | A grand lady who plans the royal feasts and wants everything to be magnificent. | talk
+w | Cooking | high | 2 | tea master @ Terraced hill | A great tea master who serves rich and poor guests with the same care. | idle
+w | Cooking | high | 3 | innkeeper @ Tavern | A famous cook who has high standards and gets cross about bad table manners. | angry
+w | Mining | low | 1 | mine foreman @ Mining town | A noble lady who digs beside her miners because she will not only watch. | work
+w | Mining | low | 2 | rich idler @ Manor | A rich lady who digs in her own garden for fun and is proud of it. | leisure
+w | Mining | low | 3 | archaeologist @ Old ruins | A lady who gives the orders at a small dig but does the hard digging too. | work
+w | Mining | high | 1 | mine owner @ Manor | A rich mine owner who knows the work herself and keeps her mines safe. | idle
+w | Mining | high | 2 | mine foreman @ Mining town | A famous foreman who came from a great house and feels at home among miners. | celebrate
+w | Mining | high | 3 | sculptor @ Art studio | A proud sculptor who loves carving grand statues, most of all of herself. | leisure
+w | Smithing | low | 1 | goldsmith @ Workshop | A lady who wore gold all her life and is now proud to make it. | work
+w | Smithing | low | 2 | weaponsmith @ Castle | A noble lady who makes good weapons because soldiers’ lives depend on them. | work
+w | Smithing | low | 3 | kettle maker @ Workshop | A lady who takes tea seriously and therefore makes her kettles with great care. | work
+w | Smithing | high | 1 | royal swordsmith @ Castle | A great swordsmith who thinks a sword must be beautiful as well as sharp. | work
+w | Smithing | high | 2 | gem cutter @ Shop | A haughty gem cutter who tells rich customers when they have bad taste. | talk
+w | Smithing | high | 3 | bell founder @ Workshop | A lady with a ringing voice who loves making bells that everyone can hear. | celebrate
+w | Crafting | low | 1 | potter @ Workshop | A fine lady who gets clay on her sleeves every day and enjoys it. | work
+w | Crafting | low | 2 | glassblower @ Workshop | A proud lady who finds glassblowing difficult and is not used to failing. | angry
+w | Crafting | low | 3 | puppeteer @ Theatre | A bossy lady who loves puppets because they always do what she wants. | leisure
+w | Crafting | high | 1 | architect @ Town house | A great architect who grew up in a palace and builds good homes for workers. | work
+w | Crafting | high | 2 | tunnel builder @ Mining town | A noble lady who builds tunnels and always goes in first to test them. | walk
+w | Crafting | high | 3 | instrument maker @ Workshop | A cultured lady who makes the finest instruments and loves to hear them played. | rest
+w | Tailoring | low | 1 | housekeeper @ Manor | A lady who had never held a broom and now keeps a house in order. | idle
+w | Tailoring | low | 2 | hat maker @ Shop | A grand lady who makes hats that help ordinary women feel important. | work
+w | Tailoring | low | 3 | tailor @ Shop | A lady who cannot bear badly dressed people and is happy to help them. | talk
+w | Tailoring | high | 1 | dressmaker to the rich @ Town house | A famous dressmaker who knows what rich ladies want because she is one. | work
+w | Tailoring | high | 2 | court tailor @ Castle | A strict court tailor who will not let anyone at court look shabby. | angry
+w | Tailoring | high | 3 | costume maker @ Theatre | A lady who loves splendid clothes and can make them as grand as she likes. | celebrate
+w | Artistry | low | 1 | theatre owner @ Theatre | A lady who owns a small theatre and gives herself the best parts. | celebrate
+w | Artistry | low | 2 | singer @ Theatre | A proud singer who acts very sure of herself but is nervous before singing. | idle
+w | Artistry | low | 3 | rich idler @ Manor | A rich lady who paints badly and believes that she is very good. | leisure
+w | Artistry | high | 1 | opera singer @ Theatre | A great opera singer who was born to be looked at and listened to. | work
+w | Artistry | high | 2 | theatre owner @ Theatre | A famous theatre owner who is demanding, but always stands by her actors. | talk
+w | Artistry | high | 3 | cake maker @ Bakery | A grand lady who makes magnificent cakes and is delighted when people admire them. | work

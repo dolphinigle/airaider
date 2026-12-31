@@ -1,252 +1,252 @@
-m | Melee | low | 1 | gatekeeper @ Castle | He asks every stranger so many worried questions at the gate that nobody with a hidden knife has ever got past him. | talk
-m | Melee | low | 2 | night watchman @ Town hall | He guards a locked hall full of old papers that nobody wants to steal, and calls it the best post in the world. | walk
-m | Melee | low | 3 | weaponsmith @ Castle | He mends the guards’ swords behind the castle’s thickest wall, glad that for once the sharp end always points away from him. | idle
-m | Melee | high | 1 | captain of the guard @ Castle | He plans every watch so carefully that his guards never have to fight, and counts them all himself when they come in. | talk
-m | Melee | high | 2 | weaponsmith @ Castle | Knights cross the kingdom for his swords, which have wide guards, because he has seen what happens to fingers. | idle
-m | Melee | high | 3 | retiree @ Town house | A famous swordsman who hung up his blade unhurt, and tells the neighbours over the fence that this was his greatest victory. | talk
-m | Ranged | low | 1 | gatekeeper @ Castle | He sits in the little window above the gate, where he can see everybody coming and nobody can reach him. | idle
-m | Ranged | low | 2 | bowyer @ Workshop | He makes plain, honest bows for hunters, and tells each buyer that the best thing about a bow is the distance. | talk
-m | Ranged | low | 3 | beacon keeper @ Harbour | His whole duty is to see danger before anyone else and tell everybody, which he had always done for nothing. | idle
-m | Ranged | high | 1 | shooting champion @ Arena | He wins every year with steady hands, because the straw targets are the first opponents he has met that never shoot back. | attack
-m | Ranged | high | 2 | bowyer @ Workshop | His bows shoot farther than any others in the world, since he kept asking himself how far away an archer could possibly stand. | idle
-m | Ranged | high | 3 | retiree @ Town house | The great archer now throws crumbs to the sparrows from an upstairs window, and is pleased when they come close. | leisure
-m | Magic | low | 1 | wizard @ Wizard’s tower | He sells small protective charms to farmers from a tower with one door, and has tried every charm on himself first. | work
-m | Magic | low | 2 | flying carpet weaver @ Shop | He weaves carpets that fly slowly and at knee height, and careful old customers will not buy from anyone else. | talk
-m | Magic | low | 3 | fortune teller @ Market | People ask him about love and money, but he always looks for accidents first, and sends them home by the safer road. | talk
-m | Magic | high | 1 | court wizard @ Castle | The king’s bravest advisers want war, and he is the one who shows them in the crystal ball what it would look like. | work
-m | Magic | high | 2 | enchanter @ Workshop | He puts the finest shielding spells in the world into ordinary coats, so that people who never wanted to fight get home whole. | work
-m | Magic | high | 3 | retiree @ Village | The great wizard grows beans behind seven invisible walls, and the neighbours have learned to call out before they visit. | leisure
-m | Spirit | low | 1 | bell ringer @ Temple | Up in the stone tower he rings the hours of quiet days, and enjoys most the evening bell that means all is well. | idle
-m | Spirit | low | 2 | retiree @ Village | Every evening he says a short thanks for all ten of his fingers, then falls asleep on the bench by the stove. | rest
-m | Spirit | low | 3 | hermit @ Cave home | Other hermits seek wisdom in their caves, but he cheerfully admits to visitors that he came for the solid rock. | talk
-m | Spirit | high | 1 | abbot @ Temple | Frightened people come to him from far away, because the famous abbot tells them first how frightened he has been himself. | talk
-m | Spirit | high | 2 | tea master @ Terraced hill | Lords must leave their swords outside his tea house, and he pours the first cup only when the last blade is gone. | idle
-m | Spirit | high | 3 | retiree @ Town house | He once faced down demons with shaking knees, and now takes his calm daily walk along the well-lit side of the street. | walk
-m | Leadership | low | 1 | harbour master @ Harbour | He keeps the boats in at the first dark cloud, and the fishers grumble at him and come home alive. | angry
-m | Leadership | low | 2 | theatre owner @ Theatre | He loves battles where the dead get up and bow, and he watches every one from the seat beside the exit. | celebrate
-m | Leadership | low | 3 | retiree @ Town house | He organises the street’s card evenings, and is proud that everybody he ever led is still around to be invited. | leisure
-m | Leadership | high | 1 | architect @ Town house | His halls are famous because a full crowd can leave them in a minute, and he walks every way out himself. | work
-m | Leadership | high | 2 | judge @ Town hall | He knows what fear makes people do, so the great judge listens to frightened witnesses with more patience than any brave man would. | idle
-m | Leadership | high | 3 | harbour master @ Harbour | He runs the greatest harbour in the world from a dry stone office, and has turned down every invitation to go aboard. | work
-m | Negotiation | low | 1 | guild receptionist @ Town hall | He hands out dangerous jobs from behind a solid desk, and quietly tells the new adventurers which ones he would never take. | talk
-m | Negotiation | low | 2 | lawyer @ Town hall | He gets quarrelling neighbours to settle over a table before noon, since everybody he talks out of a fight keeps their teeth. | work
-m | Negotiation | low | 3 | shopkeeper @ Shop | He sells soap, string and lamp oil all day, and tells yawning customers that a dull shop is a happy one. | talk
-m | Negotiation | high | 1 | banker @ Town hall | Rich families trust him with their fortunes because he hates every risk, and his vault door is thicker than the king’s. | idle
-m | Negotiation | high | 2 | antique dealer @ Shop | He bargains for old armour like nobody else alive, and can tell from each dent how badly the owner’s day went. | work
-m | Negotiation | high | 3 | lawyer @ Town hall | He learned bargaining with a blade at his throat, so the most feared court in the land seems almost cosy to him. | work
-m | Intimidation | low | 1 | gatekeeper @ Castle | He shouts terribly at troublemakers through the small hatch in the gate, and is delighted each time that the gate stays shut. | angry
-m | Intimidation | low | 2 | tax collector @ Town hall | He warns people so vividly about the men who come after him that they pay at once, and nobody gets hurt. | talk
-m | Intimidation | low | 3 | toll collector @ Post station | He growls at the carts from inside his little stone toll house, and waves the really big drivers through with a smile. | angry
-m | Intimidation | high | 1 | prison warden @ Prison | His prison is the calmest in the world, because he feeds everyone well and never turns his back on anybody. | walk
-m | Intimidation | high | 2 | judge @ Town hall | Murderers tremble at his famous voice, and none of them can see how tightly he holds the bench he sits behind. | work
-m | Intimidation | high | 3 | auctioneer @ Market | He thunders the highest prices in the land out of dukes, and has the platform built just too high for angry losers. | work
-m | Roguery | low | 1 | locksmith @ Shop | He knows how easily most doors open, so he fits his neighbours with good bolts and sleeps behind five of his own. | work
-m | Roguery | low | 2 | pawnbroker @ Shop | Retired fighters pawn their swords with him, and he always asks kindly whether they are sure they want them back. | talk
-m | Roguery | low | 3 | retiree @ Town house | He used to slip out of other people’s windows, and now he sits at his own with a cat and nothing to run from. | rest
-m | Roguery | high | 1 | forger @ Town house | He forges travel passes for people who must flee, and the best forger alive never charges those who are truly scared. | idle
-m | Roguery | high | 2 | court jester @ Castle | He plays a trembling knight who hides behind the queen’s chair, and the soldiers at court laugh the loudest because they know. | work
-m | Roguery | high | 3 | retiree @ Village | The thief no one ever caught now lives among honest farmers, and enjoys greeting the sheriff without checking the road behind him. | walk
-m | Lore | low | 1 | novelist @ Town house | His heroes run away at the right moment and live to a good old age, and careful readers love them for it. | idle
-m | Lore | low | 2 | town clerk @ Town hall | He writes down births, fences and cow sales all day, and nothing in the ledger has ever tried to kill him. | work
-m | Lore | low | 3 | bookseller @ Shop | He sells adventures to people in comfortable shoes, and tells them truthfully that reading about it is the best way to go. | talk
-m | Lore | high | 1 | librarian @ Library | Scholars from everywhere visit his great library, where the walls are thick, everybody whispers, and the worst wound is a paper cut. | work
-m | Lore | high | 2 | map maker @ Library | Travellers trust his maps above all others, because he marks every shelter, every bridge, and every place he himself ran from. | work
-m | Lore | high | 3 | retiree @ Village | The village asks the great scholar about dragons, and he tells them in detail how far away one ought to live. | talk
-m | Doctor | low | 1 | apothecary @ Shop | He sells ointment for small cuts, and never laughs at a customer who comes in certain that he is dying. | talk
-m | Doctor | low | 2 | bath keeper @ Hot spring | In his baths everyone is naked and unarmed, and he hands out the towels feeling safer than he ever did in armour. | idle
-m | Doctor | low | 3 | retiree @ Town house | He bandaged friends for years with his eyes half shut, and now the only red thing he handles is his wine. | rest
-m | Doctor | high | 1 | apothecary @ Shop | He hates pain so much that he spent years on a painkiller, and now half the world’s surgeons order it from him. | work
-m | Doctor | high | 2 | royal physician @ Castle | The king wants to joust, and his famous doctor describes each broken bone so exactly that he goes for a walk instead. | talk
-m | Doctor | high | 3 | retiree @ Town house | The great doctor checks himself for deadly illnesses each morning, finds none, and celebrates with a second breakfast. | celebrate
-m | Alchemy | low | 1 | candle maker @ Temple | He makes candles that burn until sunrise, because he knows how long a dark night can be for some of the pilgrims. | work
-m | Alchemy | low | 2 | brewer @ Temple | He left exploding flasks behind for temple beer, and still takes two steps back whenever he pulls out a cork. | work
-m | Alchemy | low | 3 | retiree @ Town house | He makes nothing stronger than plum jam these days, and is glad to have kept both his eyebrows. | leisure
-m | Alchemy | high | 1 | brewer @ Temple | His famous beer is called Coward’s Courage, and he tells every pilgrim that one mug is plenty and two is foolish. | talk
-m | Alchemy | high | 2 | retiree @ Village | Kings still write asking the great alchemist for fire potions, and he uses their letters to light his small, safe stove. | rest
-m | Alchemy | high | 3 | apothecary @ Shop | He makes the best antidotes in the world, having worried about every poison there is long before anyone offered him one. | work
-m | Athletics | low | 1 | miller @ Farm | He carries flour sacks between thick stone walls all day, happy that strong arms are good for something besides fighting. | idle
-m | Athletics | low | 2 | bell ringer @ Temple | He pulls the heavy ropes every day, and would be first in the village to spot trouble, ring for it and hide. | work
-m | Athletics | low | 3 | retiree @ Village | He was always the fastest at running away, and now he wins the village race each summer and tells everyone why. | celebrate
-m | Athletics | high | 1 | masseur @ Hot spring | Champions let only him touch their sore backs, because nobody else is so afraid of causing them even a little pain. | talk
-m | Athletics | high | 2 | juggler @ Circus | The world’s best juggler uses oranges and never knives, and when the crowd shouts for knives he eats an orange. | celebrate
-m | Athletics | high | 3 | retiree @ Town house | He is still as fit as any champion, and uses it to stroll to the bakery before the queue gets rough. | walk
-m | Survival | low | 1 | lighthouse keeper @ Harbour | He lives in a round tower with walls six feet thick, and spends stormy nights keeping other people off the rocks. | idle
-m | Survival | low | 2 | retiree @ Town house | After years of sleeping lightly in wet woods, he snores through whole afternoons in a town with walls and a watch. | rest
-m | Survival | low | 3 | truffle hunter @ Village | He walks behind a large, fearless pig who goes into the bushes first, and he gives her a share of the truffles. | walk
-m | Survival | high | 1 | hermit @ Cave home | The world’s best survivor stores three winters of food in his cave, and opens the door to any traveller caught by snow. | idle
-m | Survival | high | 2 | mountain guide @ Mountain hut | He is famous for never losing a climber, mostly because he turns around sooner than any other guide and will not be argued with. | angry
-m | Survival | high | 3 | retiree @ Town house | He came back alive from places that swallowed armies, and now considers the vegetable market on a busy day quite enough. | walk
-m | Nature | low | 1 | mushroom grower @ Cave home | His crop is quiet, slow and grows in a hole underground, where he has never once been asked to be brave. | work
-m | Nature | low | 2 | gardener @ Castle | He plants the castle’s cabbages well inside the inner wall, and thinks the knights who ride past him are quite mad. | work
-m | Nature | low | 3 | retiree @ Village | He fights only slugs now, and even there he prefers to talk them over to the neighbour’s side of the hedge. | talk
-m | Nature | high | 1 | gardener @ Castle | His hedge maze is the wonder of the kingdom, and only he knows the short way out, which he uses at every alarm. | walk
-m | Nature | high | 2 | rare flower breeder @ Garden cottage | He bred the first rose without thorns after pricking his thumb and lying down for an hour, sure that it was the end. | work
-m | Nature | high | 3 | retiree @ Village | He grew a thorn hedge that no army could cross, and naps behind it in a deckchair with his hat on his nose. | rest
-m | Animal Handling | low | 1 | goose keeper @ Village | His geese chase off every stranger while he stands behind them, and he thanks each one by name at feeding time. | idle
-m | Animal Handling | low | 2 | bird keeper @ Castle | He looks after the castle’s songbirds, who also fly off at any loud noise, and he has never thought less of them. | work
-m | Animal Handling | low | 3 | retiree @ Village | He shares his cottage with an enormous old dog who is scared of thunder, so on stormy nights they hide together. | leisure
-m | Animal Handling | high | 1 | horse breeder @ Ranch | Lords ask for fierce warhorses, but his fame comes from horses with enough good sense to carry their riders away. | talk
-m | Animal Handling | high | 2 | stable master @ Castle | He never stands behind a horse, and always keeps one saddled by the back gate, which has twice saved the royal family. | idle
-m | Animal Handling | high | 3 | retiree @ Village | He once calmed griffins while shaking all over, and now he spends his days with one slow, elderly donkey. | walk
-m | Cooking | low | 1 | prison cook @ Prison | He passes good soup through a small hatch in a thick wall, sure that nobody hurts the man who makes the dumplings. | work
-m | Cooking | low | 2 | brewer @ Temple | The monks promised him barrels, silence and the same work every day, and he asked twice whether there was a catch. | talk
-m | Cooking | low | 3 | retiree @ Village | He cooks a big stew every market day for old comrades, and counts the heads at the table before he eats. | work
-m | Cooking | high | 1 | baker @ Bakery | He bakes the best bread in the world while the dangerous part of the night goes by outside his warm, bolted door. | work
-m | Cooking | high | 2 | innkeeper @ Tavern | He stops every tavern brawl by carrying in his famous roast, since no one has ever thrown a punch over it. | celebrate
-m | Cooking | high | 3 | palace cook @ Castle | Three hundred feasts have made him famous, and he still cuts onions slowly, with his fingers tucked well out of the way. | work
-m | Mining | low | 1 | archaeologist @ Library | He lets others crawl into the tombs, and sits in the library cleaning the pots they bring him with a soft brush. | idle
-m | Mining | low | 2 | stonemason @ Workshop | He builds garden walls for the villagers, always a little thicker than they ordered, and does not charge for the extra stone. | work
-m | Mining | low | 3 | retiree @ Town house | He dug himself a splendid cellar under the house, and invites the neighbours down for cider so that they know the way. | celebrate
-m | Mining | high | 1 | archaeologist @ Library | He found the lost royal tomb by asking where he would have hidden, and lectures on it far from its traps. | talk
-m | Mining | high | 2 | gem cutter @ Shop | One wrong tap ruins a king’s diamond, and he is calm as can be, for only the stone can get hurt. | idle
-m | Mining | high | 3 | tunnel builder @ Town house | Every nervous lord in the land has an escape tunnel by him, and he tests each one himself, at a run. | work
-m | Smithing | low | 1 | locksmith @ Shop | He makes sturdy locks that also open quickly from the inside, because he thinks most about the person who needs to leave. | work
-m | Smithing | low | 2 | kettle maker @ Workshop | He beats old helmets into kettles, and says that this is the first time some of them have been any use. | work
-m | Smithing | low | 3 | nail and horseshoe maker @ Village | He makes nails all day, each like the last, and swears so loudly at a burnt finger that the whole village smiles. | angry
-m | Smithing | high | 1 | goldsmith @ Workshop | He turned from steel to gold because it is too soft for swords, and queens now wear what came of it. | work
-m | Smithing | high | 2 | royal swordsmith @ Castle | He makes the king’s ceremonial swords the loveliest in the world, and secretly hopes nobody will ever want to spoil one by fighting. | work
-m | Smithing | high | 3 | retiree @ Town house | He made armour that saved hundreds, and those who come to thank him find him asleep in an armchair with iron sides. | rest
-m | Crafting | low | 1 | lighthouse keeper @ Harbour | He oils, tightens and mends everything in the lighthouse twice, so that on wild nights he need not go outside at all. | work
-m | Crafting | low | 2 | potter @ Village | He likes a trade where the breaking is done by dropping, and he makes his jugs thick enough to survive that too. | work
-m | Crafting | low | 3 | retiree @ Town house | He has put a soft corner on every table and a rail on every stair, and whittles only with a blunt little knife. | leisure
-m | Crafting | high | 1 | architect @ Town house | He designs castles by lying awake and wondering how he would be attacked, and no castle of his has ever fallen. | idle
-m | Crafting | high | 2 | clockmaker @ Workshop | He once lived from one alarm to the next, and now makes the world’s finest clocks, where every hour comes exactly as expected. | work
-m | Crafting | high | 3 | golem maker @ Laboratory | He always wanted somebody big to stand behind, so he became the best in the world at making them. | work
-m | Tailoring | low | 1 | hat maker @ Shop | He sews a thin steel cap into every hat without mentioning it, and only the customers’ roof tiles ever find out. | work
-m | Tailoring | low | 2 | housekeeper @ Manor | He locks up the big house every night, window by window, and goes to bed knowing exactly who is in it. | walk
-m | Tailoring | low | 3 | retiree @ Garden cottage | He once stitched torn comrades with shaking hands, and now he stitches cushions for them to sit on when they visit. | work
-m | Tailoring | high | 1 | court tailor @ Castle | He hides so much padding under the silk that nobles look splendid at court and come back from duels complaining of nothing. | work
-m | Tailoring | high | 2 | hat maker @ Shop | He draws the great ladies out of their quarrels with jokes and ribbons, and ducks behind the hat stand when it fails. | talk
-m | Tailoring | high | 3 | tapestry weaver @ Castle | His great battle tapestries always have a small man leaving at the edge, and visitors to the castle love to find him. | work
-m | Artistry | low | 1 | court jester @ Castle | He makes fun of himself before anybody else can, and a baron who is laughing does not reach for his sword. | celebrate
-m | Artistry | low | 2 | novelist @ Town house | He writes cheap war stories at a warm desk, and gives the friends who really went first all the good lines. | work
-m | Artistry | low | 3 | storyteller @ Tavern | Other storytellers were the hero of every tale, but he was under the cart, and the tavern believes every word he says. | talk
-m | Artistry | high | 1 | retiree @ Town house | His paintings hang in palaces, and he spends his mornings painting his own front door, always closed, in different lights. | work
-m | Artistry | high | 2 | court jester @ Castle | His mock duel with his own shadow is known in every kingdom, and he has lost it nightly for the queen. | work
-m | Artistry | high | 3 | tapestry weaver @ Castle | He weaves tapestries so thick and warm that they stop draughts, and once an arrow, which he mentions to every buyer. | talk
-w | Melee | low | 1 | gatekeeper @ Castle | She was always the first to ask where the gate was, and now she has the key to it on her belt. | idle
-w | Melee | low | 2 | weaponsmith @ Castle | She sharpens the guards’ swords and reminds each of them, with details, what the thing does to a leg. | talk
-w | Melee | low | 3 | retiree @ Town house | Her old sword props up the runner beans, and she tells callers that it has never done such good work. | leisure
-w | Melee | high | 1 | weaponsmith @ Castle | Her shields are the best ever made, and when a lord orders a sword she asks whether he would not prefer a shield. | talk
-w | Melee | high | 2 | sword teacher @ Fighting school | Masters send her their boldest pupils, because she is the only great teacher whose first forty lessons are about not getting hit. | work
-w | Melee | high | 3 | rich idler @ Manor | She was paid a fortune for one duel she nearly fainted in, and spends it on cushions, cake and high walls. | rest
-w | Ranged | low | 1 | beacon keeper @ Harbour | With her sharp eyes she lights the beacon at the smallest strange sail, and the harbour forgives her for the fishing boats. | celebrate
-w | Ranged | low | 2 | gatekeeper @ Castle | She talks to visitors from the top of the wall and lowers a basket for their letters, which suits everyone but the tall ones. | talk
-w | Ranged | low | 3 | retiree @ Garden cottage | She shoots at an old straw hat on a pole after tea, and apologises to it whenever she hits. | work
-w | Ranged | high | 1 | shooting champion @ Arena | She trembles until the arena gates are shut and nobody else is on the sand, and then she never misses. | celebrate
-w | Ranged | high | 2 | gunsmith @ Workshop | Her guns are the only ones that never blow up in the hand, for she fires each new one from behind a wall. | work
-w | Ranged | high | 3 | trick archer @ Circus | She can shoot an apple off any head, but uses a wooden dummy, and makes the crowd laugh by comforting it. | work
-w | Magic | low | 1 | wizard @ Wizard’s tower | She casts small, useful spells for the villagers through the tower window, and lets down a rope ladder only for friends. | work
-w | Magic | low | 2 | flying carpet weaver @ Shop | She sews handles and a safety belt onto every carpet, and has never herself been higher than the shop counter. | idle
-w | Magic | low | 3 | enchanter @ Workshop | Her small charm makes a doorstep creak when a stranger treads on it, and half the widows in town have bought one. | work
-w | Magic | high | 1 | flying carpet weaver @ Shop | Royal families order her carpets because they turn back by themselves from storms, arrows and dragons, just as she would. | work
-w | Magic | high | 2 | enchanter @ Wizard’s tower | She enchanted the king’s sword to stay stuck in its sheath until he has counted to twenty, and there has been peace since. | idle
-w | Magic | high | 3 | star watcher @ Wizard’s tower | She studies the greatest and most terrible fires there are, and what she likes best about them is how far off they burn. | idle
-w | Spirit | low | 1 | shrine keeper @ Temple | She sweeps a holy place where even bandits lower their voices, and that is a protection no wall ever gave her. | idle
-w | Spirit | low | 2 | fortune teller @ Market | Young soldiers come for a brave future, and she squeezes their hands and foretells them a long life in a bakery. | talk
-w | Spirit | low | 3 | retiree @ Town house | She used to bargain with every god before a battle, and now she keeps the promises, one small candle at a time. | work
-w | Spirit | high | 1 | tea master @ Terraced hill | Two warring kings made peace at her table, because she was so frightened of them that they both grew ashamed. | idle
-w | Spirit | high | 2 | retiree @ Garden cottage | Ghosts once fled from her prayers, and she fled from the ghosts, and now she sits peacefully among the bees and lavender. | rest
-w | Spirit | high | 3 | abbot @ Temple | She opens the temple’s heavy doors to anyone running from a war, and is never too holy to bolt them afterwards. | talk
-w | Leadership | low | 1 | village elder @ Village | When the men talk of fighting the next village, she asks who wants to be first, and waits until supper is ready. | talk
-w | Leadership | low | 2 | harbour master @ Harbour | She checks every boat for leaks with her own hands and scolds the captains, though she never sets foot past the pier. | angry
-w | Leadership | low | 3 | farm overseer @ Farm | She sends the farmhands in from the field at the first thunder, and is always in the barn before them to count. | work
-w | Leadership | high | 1 | architect @ Town house | Queens hire her to build their palaces, and only the queen and she ever know where the hidden staircase comes out. | talk
-w | Leadership | high | 2 | mayor @ Town hall | She promised the great city that nothing exciting would ever happen under her, and has been elected five times. | celebrate
-w | Leadership | high | 3 | rich idler @ Manor | She commanded armies from the rear and won, and now the only orders she gives are about lunch in the walled garden. | work
-w | Negotiation | low | 1 | postmaster @ Post station | She sends other people out on the roads and stays with the stamps, but cannot lock up until every rider is back. | idle
-w | Negotiation | low | 2 | landlord @ Town house | She lets her best room cheaply to a very large blacksmith, and collects the other rents with him standing behind her. | walk
-w | Negotiation | low | 3 | guild receptionist @ Town hall | She asks every client how dangerous the job is, how dangerous exactly, and will not stamp the paper until they tell the truth. | work
-w | Negotiation | high | 1 | innkeeper @ Tavern | Her inn is where enemies meet to make terms, because she takes their weapons at the door and charms them until morning. | talk
-w | Negotiation | high | 2 | banker @ Town hall | She asks kings what happens if they lose their war, and has saved more soldiers by refusing loans than any general. | work
-w | Negotiation | high | 3 | antique dealer @ Shop | She buys the swords of dead heroes for palaces, and keeps a cracked cup on her desk from someone who lived to ninety. | idle
-w | Intimidation | low | 1 | gatekeeper @ Castle | She learned to sound like twelve angry guards at once, and behind a closed gate nobody can count how many there are. | work
-w | Intimidation | low | 2 | tax collector @ Town hall | She lets people come to her counter, looks at them sternly over it, and leaves farms with big dogs to pay by post. | angry
-w | Intimidation | low | 3 | auctioneer @ Market | Up on her box with a hammer she is fierce with bidders twice her size, and giggles about it all the way home. | work
-w | Intimidation | high | 1 | tax collector @ Town hall | Dukes pay her on time, since she travels with forty guards and has a voice that she would run from herself. | walk
-w | Intimidation | high | 2 | prison warden @ Prison | No one has ever escaped her prison, for she spent the first month looking for every way she would have got out. | work
-w | Intimidation | high | 3 | rich idler @ Manor | Her scowl once emptied battlefields before anyone could hurt her, and now she uses it to get the last cream cake. | angry
-w | Roguery | low | 1 | locksmith @ Shop | She could open any lock in the street, and would much rather sell good ones and be home before dark. | idle
-w | Roguery | low | 2 | card dealer @ Tavern | She deals from the seat by the back door, and lets the angriest player win a little just before he stands up. | work
-w | Roguery | low | 3 | fortune teller @ Market | She reads a customer’s temper from his boots and knuckles, and the dangerous ones always get a wonderful future. | talk
-w | Roguery | high | 1 | court jester @ Castle | She steals the crown off the king’s head each feast night, and hides behind his biggest guard until he laughs. | celebrate
-w | Roguery | high | 2 | forger @ Art studio | She gave up robbing palaces for copying their paintings, since nobody ever fell off a roof holding a brush. | idle
-w | Roguery | high | 3 | gambler @ Tavern | She is the richest gambler alive because she leaves the table early, never bets her last coin, and is not ashamed of either. | work
-w | Lore | low | 1 | librarian @ Library | She lends out books on dragons, and asks readers with new boots and a sword to please sit down first and read them. | talk
-w | Lore | low | 2 | town clerk @ Town hall | She keeps the town’s fire rules and gate hours in perfect order, and is the only person who has read them all. | work
-w | Lore | low | 3 | map maker @ Library | She draws the local roads from a warm library table, after asking every carter exactly where he got into trouble. | work
-w | Lore | high | 1 | historian @ Library | Her great history of the war is about the cooks, the porters and those who ran, because someone should remember them too. | work
-w | Lore | high | 2 | antique dealer @ Shop | She can date any old shield at a glance, and prefers the unscratched ones, whose owners she thinks were cleverer. | work
-w | Lore | high | 3 | novelist @ Town house | Her brave, terrified heroine is loved in every land, and she writes the fight scenes with a blanket round her shoulders. | idle
-w | Doctor | low | 1 | apothecary @ Shop | She knows how much a small cut can hurt, so she gives everyone something sweet along with the bitter medicine. | work
-w | Doctor | low | 2 | herbalist @ Garden cottage | She grows her healing herbs right beside the cottage door, having thought hard about wolves, bogs and the walk to the woods. | walk
-w | Doctor | low | 3 | doctor @ House of healing | She goes pale at every wound and treats it anyway, chattering jokes until patient and doctor have both forgotten to faint. | work
-w | Doctor | high | 1 | apothecary @ House of healing | She tests every medicine on herself in tiny drops, terribly worried, and so her famous mixtures have never harmed anyone. | idle
-w | Doctor | high | 2 | royal physician @ Castle | She tells the queen the truth from three steps away, and is trusted because she is plainly too scared to lie. | talk
-w | Doctor | high | 3 | herbalist @ Garden cottage | Wounded knights come to her cottage from far lands, and she sends them home healed with a firm request to try farming. | talk
-w | Alchemy | low | 1 | herbalist @ Garden cottage | She swapped her smoking flasks for a teapot and mild herbs, and nothing in the cottage has exploded since the spring. | work
-w | Alchemy | low | 2 | candle maker @ Workshop | She pours the wax at arm’s length in thick gloves, and enjoys a trade where the fire is this small. | work
-w | Alchemy | low | 3 | brewer @ Temple | She likes the temple cellar best, with its vaulted roof and slow barrels, and comes up mainly to hear who is laughing. | rest
-w | Alchemy | high | 1 | perfume maker @ Shop | After years of blood and smoke she makes scents of clean sheets and warm bread, and duchesses weep when they open them. | work
-w | Alchemy | high | 2 | winemaker @ Temple | Her finest wine lies thirty years in the dark behind an oak door, and she envies it a little. | idle
-w | Alchemy | high | 3 | herbalist @ Garden cottage | Generals beg the great herbalist for poison, and she shows them out through the garden with a packet of sleeping tea. | walk
-w | Athletics | low | 1 | miller @ Farm | She treats the big millstones with great respect, never hurries near them, and still has the neatest hands of any miller around. | work
-w | Athletics | low | 2 | ferryman @ Village | She rows villagers over a slow, shallow river, and has stood up in every part of it to make sure. | work
-w | Athletics | low | 3 | artist’s model @ Art studio | She stands perfectly still as a warrior queen with a wooden sword, and it is as near to battle as she likes. | idle
-w | Athletics | high | 1 | masseur @ Hot spring | Hard warriors go soft as butter under her famous hands, and tell her sleepily about the fears they hide at home. | work
-w | Athletics | high | 2 | mountain guide @ Mountain hut | She climbs better than anyone alive and trusts no rock at all, so she tests every hold twice before her guests may follow. | work
-w | Athletics | high | 3 | retiree @ Village | She could outrun a cavalry horse, and once had to, and now she runs only when the baker takes out the buns. | celebrate
-w | Survival | low | 1 | hermit @ Cave home | She chose a cave with two ways out and a good view, and is always glad of a visitor she has seen coming. | idle
-w | Survival | low | 2 | frog catcher @ Swamp hut | She hunts the only animal in the swamp that is more scared than she is, and says sorry when she catches one. | work
-w | Survival | low | 3 | truffle hunter @ Village | She looks for treasure that no dragon guards and no bandit recognises, and is home with muddy knees by noon. | celebrate
-w | Survival | high | 1 | retiree @ Garden cottage | She can live for months on roots and rainwater, and has sworn over her buttered toast never to do so again. | rest
-w | Survival | high | 2 | hermit @ Cave home | Explorers climb to her cave to ask how she survived everything, and she tells them that she always left before it started. | talk
-w | Survival | high | 3 | mountain guide @ Mountain hut | She smells an avalanche a day ahead, and has gone out shaking after every fool who did not listen to her. | walk
-w | Nature | low | 1 | gardener @ Castle | She tends the herb beds in the castle’s innermost yard, and has planted soft moss under every wall she might have to jump. | work
-w | Nature | low | 2 | tea grower @ Terraced hill | From the top terrace she can see the road for miles while she picks, and most days it brings only the tea merchant. | idle
-w | Nature | low | 3 | mushroom grower @ Cave home | She tastes no mushroom until she has checked it in three books, and people buy hers without a second thought. | work
-w | Nature | high | 1 | gardener @ Castle | The king wanted statues of heroes, but her famous garden has benches, and more old soldiers come to sit there every year. | rest
-w | Nature | high | 2 | tea master @ Terraced hill | She grew a tea that steadies shaking hands, tried it on her own first, and now knights drink it before every battle. | work
-w | Nature | high | 3 | herbalist @ Garden cottage | She knows every plant that stings, burns or poisons, and has given each of them its own fence and a polite sign. | work
-w | Animal Handling | low | 1 | pigeon keeper @ Town house | Her pigeons see the danger, fly over it and come straight home to bed, and she cannot imagine a more sensible animal. | work
-w | Animal Handling | low | 2 | goose keeper @ Farm | The big gander bit her once and she thought she was dying, so now she bribes him with barley every morning. | work
-w | Animal Handling | low | 3 | retiree @ Garden cottage | She took in an old warhorse who had also seen enough, and they stand together at the fence watching nothing happen. | idle
-w | Animal Handling | high | 1 | stable master @ Castle | She talks to the kingdom’s wildest stallions from behind the stable door, for as many weeks as it takes them to calm down. | talk
-w | Animal Handling | high | 2 | racehorse trainer @ Ranch | She teaches horses to run as if something terrible were behind them, and nobody else alive knows that feeling so well. | celebrate
-w | Animal Handling | high | 3 | retiree @ Town house | The woman who once tamed dragons, crying all the while, now keeps one fat cat and still asks before stroking it. | leisure
-w | Cooking | low | 1 | baker @ Bakery | She takes hot loaves out with the longest shovel in town, and gives the night watch free rolls for passing her door often. | work
-w | Cooking | low | 2 | prison cook @ Prison | She asks the prisoners through the hatch what they would like for dinner, on the understanding that they will remember it. | talk
-w | Cooking | low | 3 | housekeeper @ Manor | She keeps the pantry stocked for a siege that never comes, so the household eats very well every spring. | walk
-w | Cooking | high | 1 | palace cook @ Castle | She was so afraid of being blamed for a poisoning that she tastes everything herself, and that is why it is perfect. | work
-w | Cooking | high | 2 | sweet maker @ Shop | Her honey drops are known across the sea, and she first made them to give a crying friend after a battle. | work
-w | Cooking | high | 3 | retiree @ Village | Three kings have asked her back to their kitchens, and she answers that her own has no stairs, no intrigue and better butter. | work
-w | Mining | low | 1 | builder @ Village | Her cottages are plain and a little ugly, but in the great storm everyone in the village ran to one of them. | work
-w | Mining | low | 2 | archaeologist @ Library | She studies old bones at a clean table, and can usually say which mistake it was that she would not have made. | idle
-w | Mining | low | 3 | retiree @ Village | After years of listening for cracks in the roof, she likes to nap in the open meadow with only sky above her. | rest
-w | Mining | high | 1 | gem cutter @ Shop | She sees the hidden weak point in every stone at once, having spent her life looking for them in ceilings. | work
-w | Mining | high | 2 | tunnel builder @ Town house | She puts in twice the beams that anyone asks for, and in all her great tunnels not one digger has been hurt. | talk
-w | Mining | high | 3 | retiree @ Village | She crawled into a collapsed mine for her friends, sobbing loudly, and now they bring her cake and she denies being brave. | talk
-w | Smithing | low | 1 | locksmith @ Shop | She tests each new lock by shutting herself in with a sandwich, and sells it only if she felt safe enough to eat. | work
-w | Smithing | low | 2 | nail and horseshoe maker @ Village | She makes the shoes and lets the farmer hold the hoof, and that arrangement has kept all her teeth in her head. | work
-w | Smithing | low | 3 | goldsmith @ Workshop | She makes wedding rings for ordinary couples, and likes metal that people wear because they mean to come home. | work
-w | Smithing | high | 1 | gem cutter @ Shop | She cuts crown jewels behind barred windows, and sends them off with six guards so that no robber need ever visit her. | idle
-w | Smithing | high | 2 | weaponsmith @ Castle | Her armour is famous because she puts it on and lets a guard hit it, squeaking each time, until nothing hurts. | work
-w | Smithing | high | 3 | enchanter @ Workshop | She forges rings that turn a blade aside, and gives the first of every batch to somebody she still worries about. | work
-w | Crafting | low | 1 | candle maker @ Temple | Her temple candles never spit or topple, because she sat up many nights thinking about all that old, dry wood. | work
-w | Crafting | low | 2 | stonemason @ Workshop | She will not build higher than she can comfortably jump down from, so she has become the best at wells, steps and cellars. | work
-w | Crafting | low | 3 | shoemaker @ Village | She makes quiet shoes with good soles and firm laces, and tells everyone they are for walking, or whatever else comes up. | work
-w | Crafting | high | 1 | golem maker @ Laboratory | Her stone giants are the strongest in the world and very gentle, for she has to share a workshop with them. | idle
-w | Crafting | high | 2 | architect @ Town house | She draws towers taller than anyone has dared, and inspects them from the ground with her eyes half closed. | work
-w | Crafting | high | 3 | toymaker @ Shop | Collectors fight over her tiny wooden knights, each of which has a secret door in its castle and a kind, worried face. | work
-w | Tailoring | low | 1 | maid @ Castle | She knows every back stair and linen cupboard in the castle, and has quietly shown the other maids which ones lock from inside. | walk
-w | Tailoring | low | 2 | weaver @ Village | She weaves plain grey cloth that nobody looks at twice, and swears it kept her alive better than chain mail. | work
-w | Tailoring | low | 3 | retiree @ Garden cottage | She knits thick socks for the mercenaries still out there, and grumbles at each heel that they should come home. | leisure
-w | Tailoring | high | 1 | court tailor @ Castle | Her ball gowns are the envy of the world, and only the ladies know that one can run in them. | work
-w | Tailoring | high | 2 | hat maker @ Shop | She is brave in felt and feathers as nowhere else, and then hides in the back room while the countess tries it on. | work
-w | Tailoring | high | 3 | weaver @ Village | Merchants beg her to move to the capital, but she weaves her priceless cloth in a village no army has ever found worth visiting. | work
-w | Artistry | low | 1 | novelist @ Town house | She writes cosy tales about village bakers for a few faithful readers, and the most dangerous thing in them is a goat. | work
-w | Artistry | low | 2 | court jester @ Castle | She faints at the sight of a wooden sword nine ways, and has made the guards laugh too hard to be frightening. | work
-w | Artistry | low | 3 | arena announcer @ Arena | She calls the fights from the highest box, and her shrieks when somebody nearly gets hit are what people come for. | celebrate
-w | Artistry | high | 1 | novelist @ Town house | She writes the most frightening books in the world, then checks under her own bed, and that is how she knows they work. | work
-w | Artistry | high | 2 | tapestry weaver @ Castle | Her masterpiece shows her old company at breakfast, everybody whole and laughing, and the queen has hung it above the throne. | work
-w | Artistry | high | 3 | court painter @ Castle | Generals want to be painted in battle, and she persuades them to pose indoors with a dog, which suits them better. | talk
+m | Melee | low | 1 | gatekeeper @ Castle | A cautious man who loves guarding a gate, because he can always close it. | idle
+m | Melee | low | 2 | night watchman @ Town hall | A man who is scared at night, but keeps watch because the town needs him. | walk
+m | Melee | low | 3 | weaponsmith @ Castle | A man who likes making swords much better than having to fight with them. | idle
+m | Melee | high | 1 | captain of the guard @ Castle | A captain who hates danger, and takes great care that none of his guards get hurt. | talk
+m | Melee | high | 2 | weaponsmith @ Castle | A famous weaponsmith who knows what swords do, and feels uneasy about selling them. | idle
+m | Melee | high | 3 | retiree @ Town house | A great swordsman who is happy that he never has to fight again. | rest
+m | Ranged | low | 1 | gatekeeper @ Castle | A man who feels safe up on the castle wall, far away from any trouble. | idle
+m | Ranged | low | 2 | bowyer @ Workshop | A man who makes bows, because he thinks everyone should fight from far away. | talk
+m | Ranged | low | 3 | beacon keeper @ Harbour | A man who is quick to see danger, and proud to warn the whole harbour. | idle
+m | Ranged | high | 1 | shooting champion @ Arena | A champion who loves shooting now that there is no enemy in front of him. | attack
+m | Ranged | high | 2 | bowyer @ Workshop | A famous bowyer who enjoys quiet work and is glad to leave the shooting to others. | leisure
+m | Ranged | high | 3 | retiree @ Town house | A famous archer who tells everyone cheerfully that he was never a hero. | talk
+m | Magic | low | 1 | wizard @ Wizard’s tower | A careful wizard who only does small, safe spells and is content with that. | work
+m | Magic | low | 2 | flying carpet weaver @ Shop | A man who weaves flying carpets, but is too afraid to fly on them. | idle
+m | Magic | low | 3 | fortune teller @ Market | A fortune teller who likes warning people about danger before it reaches them. | talk
+m | Magic | high | 1 | court wizard @ Castle | A great wizard who uses his magic to make the king’s castle safe. | work
+m | Magic | high | 2 | enchanter @ Workshop | A famous enchanter who puts all his skill into magic that protects people. | work
+m | Magic | high | 3 | retiree @ Village | A powerful wizard who enjoys a village where nobody needs him to fight. | leisure
+m | Spirit | low | 1 | bell ringer @ Temple | A man who is happy with a dull job that is the same every day. | rest
+m | Spirit | low | 2 | retiree @ Village | A man who is thankful every day that he is still alive. | work
+m | Spirit | low | 3 | hermit @ Cave home | A man who hides from the world’s dangers, but finds that he misses his friends. | idle
+m | Spirit | high | 1 | abbot @ Temple | A wise abbot who tells people that there is no shame in being afraid. | talk
+m | Spirit | high | 2 | tea master @ Terraced hill | A nervous man who has found real calm in making tea. | leisure
+m | Spirit | high | 3 | retiree @ Town house | A holy man who still fears pain, and is not ashamed to say so. | talk
+m | Leadership | low | 1 | harbour master @ Harbour | A cautious harbour master who keeps ships in port when the weather looks bad. | work
+m | Leadership | low | 2 | theatre owner @ Theatre | A man who enjoys battles now, because on his stage nobody gets hurt. | celebrate
+m | Leadership | low | 3 | retiree @ Town house | A man who is relieved that he no longer has to lead anyone into danger. | rest
+m | Leadership | high | 1 | architect @ Town house | A famous architect who loves planning houses with thick walls and plenty of exits. | talk
+m | Leadership | high | 2 | judge @ Town hall | A judge who is afraid of angry people, but is fair to them all. | idle
+m | Leadership | high | 3 | harbour master @ Harbour | A man who runs a great harbour, and is glad to stay on land himself. | work
+m | Negotiation | low | 1 | guild receptionist @ Town hall | A man who gives out dangerous jobs, and is glad that he need not do them. | talk
+m | Negotiation | low | 2 | lawyer @ Town hall | A lawyer who likes to settle things quietly before anyone gets angry. | talk
+m | Negotiation | low | 3 | shopkeeper @ Shop | A man who finds that a quiet little shop is all he ever wanted. | idle
+m | Negotiation | high | 1 | banker @ Town hall | A famous banker who never takes a risk, so people trust him with their money. | idle
+m | Negotiation | high | 2 | antique dealer @ Shop | A man who loves old things from adventures that other people had. | leisure
+m | Negotiation | high | 3 | lawyer @ Town hall | A great lawyer who gets shaky before every trial, but never leaves his clients alone. | talk
+m | Intimidation | low | 1 | gatekeeper @ Castle | A man who can be very fierce as long as the gate is shut. | angry
+m | Intimidation | low | 2 | tax collector @ Town hall | A tax collector who sounds stern, but backs down when somebody gets angry. | walk
+m | Intimidation | low | 3 | toll collector @ Post station | A man who does not dare to ask dangerous-looking travellers for the toll. | idle
+m | Intimidation | high | 1 | prison warden @ Prison | A feared warden who is secretly afraid of his prisoners. | angry
+m | Intimidation | high | 2 | judge @ Town hall | A stern judge who is hard on violent people because he knows that fear himself. | angry
+m | Intimidation | high | 3 | auctioneer @ Market | A man who enjoys being loud and bold where nobody can hurt him. | talk
+m | Roguery | low | 1 | locksmith @ Shop | A man who enjoys making other people’s doors as safe as his own. | work
+m | Roguery | low | 2 | pawnbroker @ Shop | A careful pawnbroker who refuses anything that could bring him trouble. | talk
+m | Roguery | low | 3 | retiree @ Town house | A former rogue who enjoys sleeping at night without having to be ready to run. | rest
+m | Roguery | high | 1 | forger @ Town house | A master forger who loves the quiet work, but always fears being caught. | idle
+m | Roguery | high | 2 | court jester @ Castle | A famous jester who makes the whole court laugh about how scared he gets. | celebrate
+m | Roguery | high | 3 | retiree @ Village | A master rogue who is proud that he always got away unhurt. | talk
+m | Lore | low | 1 | novelist @ Town house | A man who writes about heroes, and is happy not to be one. | work
+m | Lore | low | 2 | town clerk @ Town hall | A clerk who finds paperwork dull, and likes it for exactly that reason. | work
+m | Lore | low | 3 | bookseller @ Shop | A bookseller who likes having adventures only by reading about them. | leisure
+m | Lore | high | 1 | librarian @ Library | A great librarian who feels safer among his books than anywhere else. | work
+m | Lore | high | 2 | map maker @ Library | A famous map maker who marks every danger, so that travellers can avoid it. | work
+m | Lore | high | 3 | retiree @ Village | A learned man who gives the village good advice about staying out of trouble. | talk
+m | Doctor | low | 1 | apothecary @ Shop | An apothecary who is kind to frightened people, because he hates pain too. | work
+m | Doctor | low | 2 | bath keeper @ Hot spring | A man who loves working in a place where everyone is relaxed and unarmed. | leisure
+m | Doctor | low | 3 | retiree @ Town house | A healer who worries about every little ache of his own, and laughs about it. | rest
+m | Doctor | high | 1 | apothecary @ Shop | A famous apothecary who is proud of making medicine that takes away pain. | work
+m | Doctor | high | 2 | royal physician @ Castle | A great physician who is terrified of making a mistake with the king. | work
+m | Doctor | high | 3 | retiree @ Town house | A great doctor who is glad that he does not have to see wounds anymore. | leisure
+m | Alchemy | low | 1 | candle maker @ Temple | A man who likes making candles, because he feels better when there is light. | work
+m | Alchemy | low | 2 | brewer @ Temple | A brewer who enjoys the slow, safe work and the easy company at the temple. | work
+m | Alchemy | low | 3 | retiree @ Town house | A man who is happy to be done with potions that could blow up. | rest
+m | Alchemy | high | 1 | brewer @ Temple | A master brewer who is pleased to be famous for something peaceful. | celebrate
+m | Alchemy | high | 2 | retiree @ Village | A great alchemist who now only mixes harmless things for his own pleasure. | work
+m | Alchemy | high | 3 | apothecary @ Shop | A famous apothecary who tests everything many times, because he fears hurting anyone. | work
+m | Athletics | low | 1 | miller @ Farm | A strong man who would much rather carry flour than a shield. | walk
+m | Athletics | low | 2 | bell ringer @ Temple | A man who is afraid of the high tower, but climbs it every day. | walk
+m | Athletics | low | 3 | retiree @ Village | A fast runner who is glad that he has nothing left to run from. | rest
+m | Athletics | high | 1 | masseur @ Hot spring | A famous masseur who is very gentle, because he cannot stand pain himself. | talk
+m | Athletics | high | 2 | juggler @ Circus | A famous juggler who refuses to juggle knives, and is good enough without them. | celebrate
+m | Athletics | high | 3 | retiree @ Town house | A great athlete who keeps fit so that he can always run away. | walk
+m | Survival | low | 1 | lighthouse keeper @ Harbour | A man who loves sitting safe and warm in his lighthouse when it storms. | rest
+m | Survival | low | 2 | retiree @ Town house | A man who is happy to have a solid roof instead of the wild outdoors. | leisure
+m | Survival | low | 3 | truffle hunter @ Village | A man who enjoys the kind of hunting where nothing fights back. | walk
+m | Survival | high | 1 | hermit @ Cave home | A man who has found the safest place he knows, and loves living there. | work
+m | Survival | high | 2 | mountain guide @ Mountain hut | A guide who is scared of the mountain, and so brings everybody home safely. | walk
+m | Survival | high | 3 | retiree @ Town house | A man who survived everything, and is proud that he did it by being careful. | talk
+m | Nature | low | 1 | mushroom grower @ Cave home | A man who likes growing mushrooms quietly in a place where nobody bothers him. | work
+m | Nature | low | 2 | gardener @ Castle | A gardener who is happy to work outdoors with high walls all around him. | work
+m | Nature | low | 3 | retiree @ Village | A man whose biggest worry now is his vegetables, and he enjoys that. | work
+m | Nature | high | 1 | gardener @ Castle | A famous gardener who stays far away from the castle’s wars and quarrels. | work
+m | Nature | high | 2 | rare flower breeder @ Garden cottage | A cautious man who finds that he can be bold when he breeds flowers. | celebrate
+m | Nature | high | 3 | retiree @ Village | A man who knows all about plants, and warns everyone about the poisonous ones. | talk
+m | Animal Handling | low | 1 | goose keeper @ Village | A man who is a little afraid of his geese, but is fond of them. | work
+m | Animal Handling | low | 2 | bird keeper @ Castle | A man who feels close to his birds, because they are easily frightened too. | work
+m | Animal Handling | low | 3 | retiree @ Village | A man who keeps a big dog, and feels much safer with it. | leisure
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous breeder who raises calm horses that anybody can ride without fear. | work
+m | Animal Handling | high | 2 | stable master @ Castle | A great stable master who is good with nervous horses, because he understands them. | work
+m | Animal Handling | high | 3 | retiree @ Village | A man who was great with dangerous beasts, and now prefers small, gentle animals. | rest
+m | Cooking | low | 1 | prison cook @ Prison | A cook who tries hard to please the prisoners, because he is afraid of them. | work
+m | Cooking | low | 2 | brewer @ Temple | A man who enjoys brewing beer behind the quiet walls of a temple. | leisure
+m | Cooking | low | 3 | retiree @ Village | A man who loves cooking at home for the friends who once protected him. | work
+m | Cooking | high | 1 | baker @ Bakery | A famous baker who loves a warm kitchen and a day without surprises. | work
+m | Cooking | high | 2 | innkeeper @ Tavern | An innkeeper who is a funny host, but hides when a fight starts. | talk
+m | Cooking | high | 3 | palace cook @ Castle | A great cook who is happy to serve his king without ever going to war. | work
+m | Mining | low | 1 | archaeologist @ Library | A man who loves old ruins, but prefers to study them from the library. | leisure
+m | Mining | low | 2 | stonemason @ Workshop | A stonemason who takes pride in building walls that keep people safe. | work
+m | Mining | low | 3 | retiree @ Town house | A former miner who is glad that he never has to go underground again. | rest
+m | Mining | high | 1 | archaeologist @ Library | A famous archaeologist who makes sure that a ruin is safe before anyone goes in. | talk
+m | Mining | high | 2 | gem cutter @ Shop | A gem cutter with a famous name who worries a lot about robbers. | idle
+m | Mining | high | 3 | tunnel builder @ Town house | A man who builds the safest tunnels in the world, because he fears cave-ins. | work
+m | Smithing | low | 1 | locksmith @ Shop | A locksmith who understands why people want a strong lock on their door. | work
+m | Smithing | low | 2 | kettle maker @ Workshop | A smith who is happy to make kettles, because they never hurt anyone. | work
+m | Smithing | low | 3 | nail and horseshoe maker @ Village | A smith who likes his simple work, and has no wish for anything more exciting. | rest
+m | Smithing | high | 1 | goldsmith @ Workshop | A great smith who is glad to make beautiful things instead of weapons. | work
+m | Smithing | high | 2 | royal swordsmith @ Castle | A royal swordsmith who hopes that his fine swords will never be used. | work
+m | Smithing | high | 3 | retiree @ Town house | A famous smith who has made his own home as safe as a fortress. | leisure
+m | Crafting | low | 1 | lighthouse keeper @ Harbour | A man who is proud that his light keeps the sailors out of danger. | idle
+m | Crafting | low | 2 | potter @ Village | A potter who likes that a broken pot is the worst thing that can happen. | work
+m | Crafting | low | 3 | retiree @ Town house | A man who spends his days making his house a little safer. | work
+m | Crafting | high | 1 | architect @ Town house | A great architect who worries about everything that could go wrong with a building. | idle
+m | Crafting | high | 2 | clockmaker @ Workshop | A famous clockmaker who loves how regular and predictable his days are. | work
+m | Crafting | high | 3 | golem maker @ Laboratory | A man who builds golems so that nobody else has to go and fight. | work
+m | Tailoring | low | 1 | hat maker @ Shop | A hat maker who enjoys joking with his customers in his safe little shop. | talk
+m | Tailoring | low | 2 | housekeeper @ Manor | A housekeeper who likes to know that every door is locked at night. | walk
+m | Tailoring | low | 3 | retiree @ Garden cottage | A man who sews in peace, and does not miss his old life at all. | work
+m | Tailoring | high | 1 | court tailor @ Castle | A great tailor who is always nervous when he has to fit a powerful person. | work
+m | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who is proud that he got famous without being brave. | celebrate
+m | Tailoring | high | 3 | tapestry weaver @ Castle | A weaver who is happy to spend years at one quiet task indoors. | work
+m | Artistry | low | 1 | court jester @ Castle | A jester who is always afraid that a joke will make his lord angry. | idle
+m | Artistry | low | 2 | novelist @ Town house | A man who writes stories in which the coward is the one people like. | leisure
+m | Artistry | low | 3 | storyteller @ Tavern | A storyteller who makes people laugh by telling how he ran from every battle. | talk
+m | Artistry | high | 1 | retiree @ Town house | A great artist who enjoys a peaceful home and quiet days of painting. | work
+m | Artistry | high | 2 | court jester @ Castle | A famous jester who uses his jokes to calm people before they start fighting. | talk
+m | Artistry | high | 3 | tapestry weaver @ Castle | A great weaver who shows how frightening battles are, not how glorious. | work
+w | Melee | low | 1 | gatekeeper @ Castle | A woman who asks every visitor many questions, because she wants no danger inside. | talk
+w | Melee | low | 2 | weaponsmith @ Castle | A woman who is glad to stay in the castle while others carry her swords. | idle
+w | Melee | low | 3 | retiree @ Town house | A woman who has put her sword away, and feels lighter without it. | leisure
+w | Melee | high | 1 | weaponsmith @ Castle | A famous weaponsmith who makes good weapons so that her friends come home alive. | talk
+w | Melee | high | 2 | sword teacher @ Fighting school | A great sword teacher who teaches her students that running away is allowed. | talk
+w | Melee | high | 3 | rich idler @ Manor | A great fighter who now pays guards to do all her fighting for her. | rest
+w | Ranged | low | 1 | beacon keeper @ Harbour | A woman who likes watching for danger from a place where it cannot reach her. | idle
+w | Ranged | low | 2 | gatekeeper @ Castle | A nervous woman who watches the road carefully, and often raises the alarm too early. | talk
+w | Ranged | low | 3 | retiree @ Garden cottage | A woman who enjoys a small, quiet life where nothing much ever happens. | rest
+w | Ranged | high | 1 | shooting champion @ Arena | A champion who is surprised to enjoy being cheered, since she always used to hide. | celebrate
+w | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who cares most about making guns that are safe to use. | idle
+w | Ranged | high | 3 | trick archer @ Circus | A great trick archer who gladly does any trick except the dangerous ones. | attack
+w | Magic | low | 1 | wizard @ Wizard’s tower | A wizard who is glad to live in a tower that is hard to get into. | leisure
+w | Magic | low | 2 | flying carpet weaver @ Shop | A weaver who only makes flying carpets that stay slow and close to the ground. | work
+w | Magic | low | 3 | enchanter @ Workshop | A woman who likes making small charms for people who are afraid. | work
+w | Magic | high | 1 | flying carpet weaver @ Shop | A master weaver whose carpets are famous because nobody ever falls off them. | talk
+w | Magic | high | 2 | enchanter @ Wizard’s tower | A great enchanter who is careful with her own magic, because its power scares her. | work
+w | Magic | high | 3 | star watcher @ Wizard’s tower | A star watcher who loves the stars, because they are beautiful and very far away. | leisure
+w | Spirit | low | 1 | shrine keeper @ Temple | A woman who finds that at a quiet shrine she is hardly ever afraid. | work
+w | Spirit | low | 2 | fortune teller @ Market | A fortune teller who dislikes giving bad news, because people may get angry. | talk
+w | Spirit | low | 3 | retiree @ Town house | A woman who prays every day for the friends who still have to fight. | work
+w | Spirit | high | 1 | tea master @ Terraced hill | A famous tea master who gives tense people a place where they can feel safe. | talk
+w | Spirit | high | 2 | retiree @ Garden cottage | A holy woman who has made peace with being a coward. | leisure
+w | Spirit | high | 3 | abbot @ Temple | An abbot who opens her temple to everyone who is running from danger. | talk
+w | Leadership | low | 1 | village elder @ Village | A young elder who keeps her village out of every quarrel she can. | work
+w | Leadership | low | 2 | harbour master @ Harbour | A woman who finds it hard to give orders to big, rough sailors. | walk
+w | Leadership | low | 3 | farm overseer @ Farm | A woman who enjoys planning farm work, where a mistake does not cost lives. | work
+w | Leadership | high | 1 | architect @ Town house | An architect who is known everywhere for castles that keep their people safe. | idle
+w | Leadership | high | 2 | mayor @ Town hall | A great mayor who will give away almost anything to avoid a war. | work
+w | Leadership | high | 3 | rich idler @ Manor | A great leader who is happy that nobody’s life depends on her anymore. | leisure
+w | Negotiation | low | 1 | postmaster @ Post station | A woman who sends letters down dangerous roads, and is glad to stay behind. | idle
+w | Negotiation | low | 2 | landlord @ Town house | A landlord who is too scared to ask some of her tenants for the rent. | walk
+w | Negotiation | low | 3 | guild receptionist @ Town hall | A receptionist who tells adventurers honestly how dangerous each job is. | talk
+w | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who is good at calming guests before a fight begins. | talk
+w | Negotiation | high | 2 | banker @ Town hall | A great banker who loves her thick walls and her very strong vault. | idle
+w | Negotiation | high | 3 | antique dealer @ Shop | A famous dealer who bargains well, now that her life does not depend on it. | talk
+w | Intimidation | low | 1 | gatekeeper @ Castle | A woman who has learned to look tough, so that nobody starts a fight. | angry
+w | Intimidation | low | 2 | tax collector @ Town hall | A tax collector who only visits angry people when a big guard comes along. | walk
+w | Intimidation | low | 3 | auctioneer @ Market | A timid fighter who is surprised by how much she likes shouting at a crowd. | talk
+w | Intimidation | high | 1 | tax collector @ Town hall | A feared tax collector who is glad that people pay before it comes to trouble. | idle
+w | Intimidation | high | 2 | prison warden @ Prison | A famous warden who checks every lock herself, because she fears an escape. | walk
+w | Intimidation | high | 3 | rich idler @ Manor | A woman who enjoys that her scary name keeps all trouble away. | leisure
+w | Roguery | low | 1 | locksmith @ Shop | A locksmith who feels calm knowing that she can open any door from inside. | work
+w | Roguery | low | 2 | card dealer @ Tavern | A card dealer who gets nervous whenever a player starts to lose badly. | idle
+w | Roguery | low | 3 | fortune teller @ Market | A fake fortune teller who tells everyone to be careful, and really means it. | talk
+w | Roguery | high | 1 | court jester @ Castle | A famous jester who feels safe at court as long as everyone is laughing. | celebrate
+w | Roguery | high | 2 | forger @ Art studio | A master forger who likes a crime that she can do alone and indoors. | leisure
+w | Roguery | high | 3 | gambler @ Tavern | A great gambler who wins because she always knows when to stop. | celebrate
+w | Lore | low | 1 | librarian @ Library | A librarian who loves her job, because a library is quiet and nobody fights there. | work
+w | Lore | low | 2 | town clerk @ Town hall | A clerk who enjoys knowing the rules, because they keep her out of trouble. | work
+w | Lore | low | 3 | map maker @ Library | A map maker who loves finding the safest road to every place. | work
+w | Lore | high | 1 | historian @ Library | A great historian who writes about the people who ran away and lived. | work
+w | Lore | high | 2 | antique dealer @ Shop | A famous expert on old weapons who is glad that nobody uses them now. | talk
+w | Lore | high | 3 | novelist @ Town house | A famous novelist who writes exciting adventures and lives a very quiet life. | work
+w | Doctor | low | 1 | apothecary @ Shop | A woman who prefers selling cough medicine to treating battle wounds. | work
+w | Doctor | low | 2 | herbalist @ Garden cottage | A herbalist who enjoys her peaceful cottage and helps people from her own door. | leisure
+w | Doctor | low | 3 | doctor @ House of healing | A doctor who hates the sight of wounds, but stays because people need her. | work
+w | Doctor | high | 1 | apothecary @ House of healing | A great apothecary who is glad to help the wounded far away from the battle. | work
+w | Doctor | high | 2 | royal physician @ Castle | A famous physician who tells the royal family to stop doing dangerous things. | talk
+w | Doctor | high | 3 | herbalist @ Garden cottage | A great herbalist who has devoted herself to finding herbs that stop pain. | work
+w | Alchemy | low | 1 | herbalist @ Garden cottage | A woman who makes simple herbal remedies, and leaves risky potions alone. | work
+w | Alchemy | low | 2 | candle maker @ Workshop | A candle maker who is happy that the work is a little boring. | rest
+w | Alchemy | low | 3 | brewer @ Temple | A brewer who likes making people cheerful, because cheerful people are not dangerous. | work
+w | Alchemy | high | 1 | perfume maker @ Shop | A great alchemist who is happy to make lovely scents instead of poisons. | work
+w | Alchemy | high | 2 | winemaker @ Temple | A famous winemaker who feels at home in the deep, quiet temple cellar. | leisure
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A great herbalist who hides from fame, because important people bring trouble. | idle
+w | Athletics | low | 1 | miller @ Farm | A woman who finds that hard work feels good when nobody is trying to hurt her. | rest
+w | Athletics | low | 2 | ferryman @ Village | A careful ferrywoman who only crosses when the river is calm. | idle
+w | Athletics | low | 3 | artist’s model @ Art studio | A woman who likes a job where she only has to stand still. | idle
+w | Athletics | high | 1 | masseur @ Hot spring | A famous masseur who is happy to help warriors relax and forget about fighting. | talk
+w | Athletics | high | 2 | mountain guide @ Mountain hut | A great guide who is not ashamed to turn back when the mountain looks dangerous. | walk
+w | Athletics | high | 3 | retiree @ Village | A very fast woman who now takes slow walks and enjoys them. | walk
+w | Survival | low | 1 | hermit @ Cave home | A woman who feels safe alone in her cave, but still gets scared at night. | rest
+w | Survival | low | 2 | frog catcher @ Swamp hut | A woman who is happy to hunt an animal that cannot hurt her. | celebrate
+w | Survival | low | 3 | truffle hunter @ Village | A woman who loves truffles, but is nervous about going deep into the woods. | walk
+w | Survival | high | 1 | retiree @ Garden cottage | A woman who could survive anywhere, and chose the most comfortable place she could find. | leisure
+w | Survival | high | 2 | hermit @ Cave home | A famous hermit whom people visit to learn how to stay alive. | talk
+w | Survival | high | 3 | mountain guide @ Mountain hut | A guide who is scared of storms, but goes out when somebody is lost. | walk
+w | Nature | low | 1 | gardener @ Castle | A woman who loves the castle garden, and feels protected by the guards around it. | leisure
+w | Nature | low | 2 | tea grower @ Terraced hill | A tea grower who is happy that her work is slow and peaceful. | work
+w | Nature | low | 3 | mushroom grower @ Cave home | A woman who enjoys her cave, once she is sure that nothing else lives there. | work
+w | Nature | high | 1 | gardener @ Castle | A great gardener who makes the castle a place where people forget about war. | work
+w | Nature | high | 2 | tea master @ Terraced hill | A famous tea master who enjoys good jokes and good tea with peaceful guests. | talk
+w | Nature | high | 3 | herbalist @ Garden cottage | A great herbalist who sends healing herbs to her friends who still fight. | work
+w | Animal Handling | low | 1 | pigeon keeper @ Town house | A woman who loves her pigeons, because they are gentle and fly from danger. | work
+w | Animal Handling | low | 2 | goose keeper @ Farm | A woman who feels well protected by her loud and angry geese. | work
+w | Animal Handling | low | 3 | retiree @ Garden cottage | A woman who is happy with a few tame animals and no enemies. | leisure
+w | Animal Handling | high | 1 | stable master @ Castle | A great stable master who is glad to stay behind when the knights ride out. | work
+w | Animal Handling | high | 2 | racehorse trainer @ Ranch | A famous trainer who loves fast horses, but leaves the racing to others. | celebrate
+w | Animal Handling | high | 3 | retiree @ Town house | A great animal tamer who admits that she was afraid of the animals every time. | talk
+w | Cooking | low | 1 | baker @ Bakery | A baker who finds that getting up early is much easier than being brave. | work
+w | Cooking | low | 2 | prison cook @ Prison | A cook who is scared of the prisoners at first, and slowly grows fond of them. | work
+w | Cooking | low | 3 | housekeeper @ Manor | A housekeeper who loves running a big, solid house where everyone is safe. | walk
+w | Cooking | high | 1 | palace cook @ Castle | A great cook who stays in her kitchen, far from the dangerous people at court. | work
+w | Cooking | high | 2 | sweet maker @ Shop | A famous sweet maker who is happy that everyone who comes in is friendly. | talk
+w | Cooking | high | 3 | retiree @ Village | A great cook who thanks her brave neighbours with good food. | work
+w | Mining | low | 1 | builder @ Village | A builder who gives every house in the village strong walls and a back door. | talk
+w | Mining | low | 2 | archaeologist @ Library | A woman who is curious about old tombs, but too frightened to go inside. | idle
+w | Mining | low | 3 | retiree @ Village | A former miner who loves being out in the sun with nothing above her head. | walk
+w | Mining | high | 1 | gem cutter @ Shop | A master gem cutter who is glad that others go down and find the gems. | idle
+w | Mining | high | 2 | tunnel builder @ Town house | A great tunnel builder who always gives a tunnel more than one way out. | talk
+w | Mining | high | 3 | retiree @ Village | A great miner who is proud that nobody ever got hurt working beside her. | celebrate
+w | Smithing | low | 1 | locksmith @ Shop | A locksmith who sleeps well because she made all the locks on her own door. | rest
+w | Smithing | low | 2 | nail and horseshoe maker @ Village | A smith who is proud to make plain, useful things that nobody fights with. | work
+w | Smithing | low | 3 | goldsmith @ Workshop | A goldsmith who loves her work, but is nervous about keeping gold in the house. | work
+w | Smithing | high | 1 | gem cutter @ Shop | A gem cutter whose hands are steady at work, although she is easily frightened. | leisure
+w | Smithing | high | 2 | weaponsmith @ Castle | A great weaponsmith who prefers making shields and armour to making swords. | work
+w | Smithing | high | 3 | enchanter @ Workshop | A famous enchanter who makes armour for people who are as scared as she is. | work
+w | Crafting | low | 1 | candle maker @ Temple | A woman who makes candles for people who are afraid of the dark. | work
+w | Crafting | low | 2 | stonemason @ Workshop | A stonemason who likes stone, because it is thick and strong and lasts. | work
+w | Crafting | low | 3 | shoemaker @ Village | A shoemaker who makes good shoes for running, because they once saved her life. | work
+w | Crafting | high | 1 | golem maker @ Laboratory | A famous golem maker who feels braver with a big golem in front of her. | celebrate
+w | Crafting | high | 2 | architect @ Town house | A great architect who likes designing safe homes for ordinary people. | leisure
+w | Crafting | high | 3 | toymaker @ Shop | A famous toymaker who is glad that the only swords she makes are wooden toys. | work
+w | Tailoring | low | 1 | maid @ Castle | A maid who is happy to be somebody whom no enemy would ever notice. | walk
+w | Tailoring | low | 2 | weaver @ Village | A weaver who enjoys sitting at her loom and chatting with the neighbours. | talk
+w | Tailoring | low | 3 | retiree @ Garden cottage | A woman who sews warm things for her old friends, and worries about them. | work
+w | Tailoring | high | 1 | court tailor @ Castle | A great tailor who hears about every danger at court, and stays out of it. | idle
+w | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who is happy that a needle is her only weapon now. | work
+w | Tailoring | high | 3 | weaver @ Village | A great weaver who turned down a grand post, because her village is safer. | work
+w | Artistry | low | 1 | novelist @ Town house | A woman who writes funny books about her own fear, and readers feel understood. | leisure
+w | Artistry | low | 2 | court jester @ Castle | A jester who jokes about being a coward, and never has to pretend. | talk
+w | Artistry | low | 3 | arena announcer @ Arena | A woman who loves announcing fights from a safe seat high above them. | talk
+w | Artistry | high | 1 | novelist @ Town house | A famous novelist who gives her heroes the courage that she does not have. | idle
+w | Artistry | high | 2 | tapestry weaver @ Castle | A great weaver who puts her brave friends into her pictures to honour them. | work
+w | Artistry | high | 3 | court painter @ Castle | A great painter who does not dare to show the nobles as they really look. | work
