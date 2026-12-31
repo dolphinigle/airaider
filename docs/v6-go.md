@@ -7,7 +7,7 @@
 **Rewrite these lines whenever they change; they are the first thing the next session reads.**
 
 - **The designer said go on 1 January 2027 (4243).** It holds for the whole plan: go on from the first task that is not done, ask nothing back.
-- **In work: 2.1, folder 1.** `v6/` holds only pictures, sounds and music so far. Folder 1 gives folders 3 and 5 their first tasks as soon as 2.1 stands (the designer, 4243: "remember you can ask /3/ and /5/ to assist you").
+- **Done: 2.1** (`v6/README.md`: the one command `v6/check.sh`). **In work: 2.2, folder 1,** then 2.3 to 2.8. Folder 3 has 2.9; folder 5 has 2.10, then the drawn pieces of 2.8 (C37).
 - **Who (point 4146, the last word; not 4141 to 4145): folder 1 is the main implementor** and leads the building. **Folders 3 and 5 help it once the designer has said go,** with the tasks folder 1 gives them.
 - Shown to the designer and accepted: nothing yet.
 

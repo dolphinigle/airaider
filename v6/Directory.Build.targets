@@ -1,0 +1,13 @@
+<Project>
+  <ItemGroup Condition="'$(IsTest)' == 'true'">
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(IsTest)' == 'true'">
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <!-- The house rules (tools/analyzers) look at every project but themselves. -->
+  <ItemGroup Condition="'$(MSBuildProjectName)' != 'Analyzers' And '$(MSBuildProjectName)' != 'Analyzers.Tests'">
+    <ProjectReference Include="$(MSBuildThisFileDirectory)tools/analyzers/Analyzers/Analyzers.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

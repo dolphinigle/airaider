@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <InternalsVisibleTo Include="Misfits.Session" />
+    <InternalsVisibleTo Include="Misfits.Core.Tests" />
+  </ItemGroup>
+</Project>
