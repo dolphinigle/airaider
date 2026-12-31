@@ -8,7 +8,7 @@
 
 - **Names** *(Claude's)***:** Mail Room (tiers 1 to 3), Post Office (tiers 4 to 6). A mail theme is the designer's.
 - **It keeps track of 10 retired mercs at tier 1, 20 at tier 2, 30 at tier 3, 100 at tier 4.**
-- **Only mercs with 16 weeks in the company can retire;** anybody else is dismissed, for good. The weeks count from the day they joined *(Claude's; the designer said "after 16 weeks of work")*.
+- **Only mercs with 16 weeks in the company can retire;** anybody else is dismissed, for good. **The weeks count as a merc only** (the designer, 4190): from the day they joined, or for a captive from the day they became a merc.
 - **Retiring takes the week: they leave at End week, not at once** (the designer, 4157). Until then they keep their job, bed and relic, as with a dismissal *(Claude's)*.
 - **Without the building there is only dismissal** *(Claude's)*. The button says which of the two it is.
 - **When it is full, the player either dismisses the merc for good or cuts contact with one of the retired,** who is then gone for good.
@@ -19,7 +19,7 @@
 - **They start with the Morale of their old level,** less that mood *(Claude's)*. A newcomer starts at 0 and works at level 1 for a week; they must not.
 - **Retiring is one special event with an epilogue: [epilogue.md](epilogue.md) has all of it** (the designer, 4164): what became of them, a farmer for example, written by the AI when it is on. The newspaper shows its title and that it can be clicked; a click opens the whole epilogue. The picture is only the place of the new life (a farm), without the person. The designer makes the list of all endings; then the pictures are made.
 - **Coming back shows that place again,** the same picture or an alternate one of it (the designer, 4164).
-- **Thralls can't retire** *(Claude's answer to the designer's question)*: a thrall sent back to the pens keeps who they are and costs nothing there.
+- **Thralls never retire, only mercs can** (the designer, 4190): a thrall sent back to the pens keeps who they are and costs nothing there.
 
 ## Where it is found, and what is read there
 

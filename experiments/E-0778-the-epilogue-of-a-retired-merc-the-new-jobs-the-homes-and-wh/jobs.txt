@@ -12,7 +12,7 @@ landlord | Town house, Manor | Negotiation | low
 farmer | Farm | Nature | low
 rice farmer | Farm | Nature | low
 fruit grower | Farm, Terraced hill | Nature | low
-winemaker | Terraced hill, Temple | Nature, Alchemy | high
+winemaker | Terraced hill, Temple | Nature, Alchemy, Cooking | high
 tea grower | Terraced hill | Nature | low
 beekeeper | Farm, Garden cottage | Nature, Animal Handling | low
 gardener | Garden cottage, Manor, Castle | Nature | both
@@ -34,10 +34,10 @@ goose keeper | Farm, Village | Animal Handling | low
 reindeer herder | Nomad camp | Animal Handling, Survival | low
 camel driver | Caravan, Nomad camp | Animal Handling | low
 horse breeder | Ranch | Animal Handling | both
-riding teacher | Ranch | Animal Handling | low
-stable master | Ranch, Castle, Post station | Animal Handling | low
-dog trainer | Beast yard, Village | Animal Handling | low
-falconer | Beast yard, Castle | Animal Handling, Ranged | high
+riding teacher | Ranch | Animal Handling | both
+stable master | Ranch, Castle, Post station | Animal Handling | both
+dog trainer | Beast yard, Village | Animal Handling | both
+falconer | Beast yard, Castle | Animal Handling, Ranged, Nature | both
 pigeon keeper | Town house, Post station | Animal Handling | low
 beast tamer | Beast yard, Circus | Animal Handling | high
 griffin keeper | Beast yard | Animal Handling | high
@@ -49,7 +49,7 @@ bird keeper | Sacred grove, Castle | Animal Handling, Nature | low
 
 = Forest, mountain, mine
 hunter | Cabin in the woods | Ranged, Survival | low
-trapper | Cabin in the woods | Survival | low
+trapper | Cabin in the woods | Survival, Ranged | low
 forest warden | Cabin in the woods, Sacred grove | Ranged, Nature | low
 woodcutter | Cabin in the woods | Athletics | low
 charcoal burner | Cabin in the woods | Athletics | low
@@ -60,14 +60,14 @@ frog catcher | Swamp hut | Survival, Cooking | low
 miner | Mining town | Mining | low
 mine foreman | Mining town | Mining, Leadership | both
 gold digger | Mining town, Open road | Mining | low
-gem hunter | Mining town, Cave home | Mining, Roguery | high
-treasure hunter | Old ruins, Open road | Lore, Roguery, Mining | high
+gem hunter | Mining town, Cave home | Mining, Roguery | both
+treasure hunter | Old ruins, Open road | Lore, Roguery, Mining | both
 archaeologist | Old ruins, Library | Lore, Mining | both
-monster hunter | Open road, Village | Ranged, Melee, Survival | high
+monster hunter | Open road, Village | Ranged, Melee, Survival | both
 mine owner | Mining town, Manor | Mining, Negotiation | high
 tunnel builder | Mining town, Town house | Mining, Crafting | high
 quarry worker | Mining town | Mining | low
-royal huntsman | Castle, Cabin in the woods | Ranged, Survival | high
+royal huntsman | Castle, Cabin in the woods | Ranged, Survival, Nature | high
 
 = Water
 fisher | Fishing village, Farm | Survival | low
@@ -76,39 +76,39 @@ net mender | Fishing village | Tailoring | low
 pearl diver | Fishing village | Athletics | both
 sailor | Ship | Athletics | low
 ship’s captain | Ship | Leadership, Survival | high
-ship’s cook | Ship | Cooking | low
+ship’s cook | Ship | Cooking | both
 ship’s doctor | Ship | Doctor | low
 pirate | Ship | Roguery, Melee, Intimidation | both
-harbour master | Harbour | Leadership, Negotiation | high
+harbour master | Harbour | Leadership, Negotiation | both
 dock worker | Harbour | Athletics | low
 shipowner | Harbour | Negotiation | high
 lighthouse keeper | Harbour | Survival, Crafting | low
 ferryman | Fishing village, Village | Athletics, Survival | low
 surfer | Fishing village | Athletics | both
 bath keeper | Hot spring | Doctor, Cooking | low
-masseur | Hot spring | Doctor, Athletics | low
+masseur | Hot spring | Doctor, Athletics | both
 dock foreman | Harbour | Leadership, Athletics | low
 
 = Food and drink
-baker | Bakery | Cooking | low
+baker | Bakery | Cooking | both
 cake maker | Bakery | Cooking, Artistry | high
 butcher | Shop, Market | Cooking | low
-cheese maker | Ranch, Farm | Cooking | low
-sweet maker | Shop, Bakery | Cooking | low
+cheese maker | Ranch, Farm | Cooking | both
+sweet maker | Shop, Bakery | Cooking | both
 noodle cook | Market | Cooking | low
 palace cook | Castle | Cooking | high
 innkeeper | Tavern | Cooking, Negotiation | both
 barkeep | Tavern | Negotiation, Cooking | low
 brewer | Tavern, Temple | Cooking, Alchemy | both
 bouncer | Tavern | Intimidation, Melee | low
-tea master | Terraced hill | Cooking, Spirit | high
+tea master | Terraced hill | Cooking, Spirit, Nature | high
 moonshiner | Cabin in the woods, Bandit hideout | Alchemy | low
 feast master | Manor, Castle | Cooking, Leadership | high
 
 = Making things
 blacksmith | Workshop, Village | Smithing | both
-weaponsmith | Workshop, Castle | Smithing, Melee | high
-goldsmith | Workshop | Smithing, Artistry | high
+weaponsmith | Workshop, Castle | Smithing, Melee | both
+goldsmith | Workshop | Smithing, Artistry | both
 locksmith | Workshop, Shop | Smithing, Roguery | low
 farrier | Ranch, Post station | Smithing, Animal Handling | low
 bell founder | Workshop | Smithing | high
@@ -122,28 +122,28 @@ instrument maker | Workshop | Crafting, Artistry | high
 bowyer | Workshop, Cabin in the woods | Crafting, Ranged | both
 candle maker | Workshop, Temple | Crafting, Alchemy | low
 coffin maker | Workshop, Graveyard | Crafting | low
-tailor | Workshop, Shop | Tailoring | low
+tailor | Workshop, Shop | Tailoring | both
 hat maker | Shop | Tailoring | both
-weaver | Village, Workshop | Tailoring | low
+weaver | Village, Workshop | Tailoring | both
 costume maker | Theatre | Tailoring | high
-perfume maker | Laboratory, Shop | Alchemy | high
-builder | Village | Athletics, Crafting | low
+perfume maker | Laboratory, Shop | Alchemy | both
+builder | Village | Athletics, Crafting, Mining | low
 architect | Town house | Crafting, Leadership | high
 stonemason | Workshop, Graveyard | Mining, Crafting | both
 inventor | Laboratory | Crafting, Smithing | high
-firework maker | Laboratory | Alchemy | high
+firework maker | Laboratory | Alchemy | both
 royal swordsmith | Castle | Smithing | high
 gem cutter | Workshop, Shop | Smithing, Mining | high
 court tailor | Castle, Shop | Tailoring | high
 tapestry weaver | Castle, Workshop | Tailoring, Artistry | high
 dressmaker to the rich | Shop, Town house | Tailoring, Negotiation | high
-flag and sail maker | Harbour, Fishing village | Tailoring | low
+flag and sail maker | Harbour, Fishing village | Tailoring | both
 clothes mender | Village, Market | Tailoring | low
 tinker | Open road, Market | Smithing | low
 kettle maker | Workshop | Smithing, Crafting | low
 nail and horseshoe maker | Village | Smithing | low
-gunsmith | Workshop | Ranged, Smithing | high
-flying carpet weaver | Shop, Caravan | Tailoring, Magic | high
+gunsmith | Workshop | Ranged, Smithing | both
+flying carpet weaver | Shop, Caravan | Tailoring, Magic | both
 
 = Trade
 shopkeeper | Shop | Negotiation | low
@@ -168,10 +168,10 @@ monster scholar | Library, Beast yard | Lore | high
 star watcher | Wizard’s tower | Lore, Magic | high
 
 = Healing
-village healer | Village | Doctor | low
+village healer | Village | Doctor | both
 doctor | House of healing | Doctor | both
 surgeon | House of healing | Doctor | high
-nurse | House of healing | Doctor | low
+nurse | House of healing | Doctor | both
 apothecary | House of healing, Shop | Alchemy, Doctor | both
 royal physician | Castle | Doctor | high
 hospital head | House of healing | Doctor, Leadership | high
@@ -181,9 +181,9 @@ wizard | Wizard’s tower | Magic | both
 court wizard | Castle | Magic | high
 village wizard | Village | Magic | low
 magic teacher | Wizard’s tower | Magic | high
-enchanter | Workshop, Wizard’s tower | Magic, Smithing | high
+enchanter | Workshop, Wizard’s tower | Magic, Smithing | both
 alchemist | Laboratory | Alchemy | high
-potion maker | Laboratory, Swamp hut | Alchemy | both
+potion maker | Laboratory, Swamp hut | Alchemy, Nature | both
 witch | Swamp hut | Magic, Alchemy | both
 necromancer | Graveyard | Magic, Spirit | high
 curse breaker | Graveyard, Town house | Magic, Spirit | both
@@ -200,7 +200,7 @@ abbot | Temple | Spirit, Leadership | high
 bell ringer | Temple | Athletics, Spirit | low
 druid | Sacred grove | Nature, Spirit | both
 shaman | Sacred grove, Nomad camp | Spirit | both
-fortune teller | Market, Circus, Cave home | Spirit, Roguery | low
+fortune teller | Market, Circus, Cave home | Spirit, Roguery, Magic | low
 exorcist | Graveyard | Spirit | both
 ghost keeper | Graveyard | Spirit | both
 gravekeeper | Graveyard | Athletics, Spirit | low
@@ -212,25 +212,25 @@ actor | Theatre | Artistry | both
 singer | Theatre, Tavern | Artistry | both
 musician | Theatre, Tavern, Nomad camp | Artistry | both
 dancer | Theatre | Artistry, Athletics | both
-theatre owner | Theatre | Leadership, Artistry | high
+theatre owner | Theatre | Leadership, Artistry | both
 storyteller | Tavern, Nomad camp | Artistry, Lore | low
 juggler | Circus | Artistry, Athletics | both
 strongman | Circus | Athletics | both
 clown | Circus | Artistry | low
-ringmaster | Circus | Leadership, Intimidation | high
+ringmaster | Circus | Leadership, Intimidation | both
 stage magician | Circus, Theatre | Roguery, Magic | both
 painter | Art studio | Artistry | both
-sculptor | Art studio | Artistry, Mining | high
+sculptor | Art studio | Artistry, Mining | both
 tattooist | Art studio | Artistry | both
 poet | Art studio, Garden cottage | Artistry | both
 artist’s model | Art studio | Artistry, Athletics | low
-trick archer | Circus | Ranged | high
+trick archer | Circus | Ranged | both
 court painter | Castle, Art studio | Artistry | high
 opera singer | Theatre | Artistry | high
 puppeteer | Theatre, Market | Artistry, Crafting | low
 court jester | Castle | Artistry, Roguery | both
 acrobat | Circus | Athletics | both
-snake charmer | Market, Circus | Animal Handling | low
+snake charmer | Market, Circus | Animal Handling | both
 hypnotist | Circus, Theatre | Magic, Roguery | both
 
 = Rule and law
@@ -256,11 +256,11 @@ maid | Manor, Castle | Cooking, Tailoring | low
 
 = Still near a sword
 captain of the guard | Castle | Leadership, Melee | high
-gatekeeper | Castle | Intimidation, Melee | low
+gatekeeper | Castle | Intimidation, Melee, Ranged | low
 night watchman | Town house, Town hall | Ranged, Melee | low
 beacon keeper | Mountain hut, Harbour | Ranged, Survival | low
-drill sergeant | Fighting school, Castle | Intimidation, Leadership | both
-sword teacher | Fighting school | Melee | high
+drill sergeant | Fighting school, Castle | Intimidation, Leadership, Melee | both
+sword teacher | Fighting school | Melee | both
 archery teacher | Fighting school | Ranged | high
 wrestling coach | Fighting school | Athletics, Melee | both
 arena champion | Arena | Melee | high
@@ -293,5 +293,5 @@ forger | Art studio, Town house | Roguery, Artistry | high
 card dealer | Tavern | Roguery | low
 gambler | Tavern | Roguery | both
 spy | Castle, Tavern | Roguery | high
-masked avenger | Town house | Roguery, Melee | high
+masked avenger | Town house | Roguery, Melee | both
 crime lord | Tavern, Manor | Roguery, Intimidation | high

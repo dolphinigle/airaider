@@ -27,18 +27,18 @@
 |---|---|---|---|
 | **Greetings** | hello, in their own way | archetype, gender | 315 × 10 versions = 3,150 |
 | **What I do now** | the new job, the home, the zone, how it goes | archetype, top skill when they leave, that skill under 15 or 15 and more, gender | 315 × 21 × 2 × 3 versions = 39,690 |
-| **Memories of your fort** | their top 3 or 4 memories | archetype, kind of memory, gender | 315 × 41 *(Claude's count)* × 2 versions = 25,830 |
+| **Memories of your fort** | their top 3 or 4 memories | archetype, kind of memory, gender | 315 × 45 *(Claude's count)* × 2 versions = 28,350 |
 | **Farewell** | goodbye, in their own way | archetype, gender | 315 × 10 versions = 3,150 |
 
-315 = 150 archetypes for both genders, 15 for one. **71,820 texts** (the versions: the designer, 4178), against 47,880 background stories.
+315 = 150 archetypes for both genders, 15 for one. **74,340 texts** (the versions: the designer, 4178), against 47,880 background stories.
 
 *Claude's proposals, wait for the designer:*
 
-- **41 kinds of memory, not 68:** only Uncommon and rarer, as on the page under the letter; not one's own leaving; nothing about having been a captive or a thrall (captured, made a thrall, sent back to the pens, brought in and met a relative); events and free text stand on that page only, since nothing true can be written ahead about a title.
+- **45 kinds of memory, not 68:** only Uncommon and rarer, as on the page under the letter; not one's own leaving; events and free text stand on that page only, since nothing true can be written ahead about a title.
 - **At most one memory of a kind in a letter,** oldest first; each is a whole short paragraph that can stand beside any other.
 - **All versions are written together** (the designer, 4179): a writer who sees them side by side makes them differ. *Claude's:* one writer writes a whole archetype, his and hers: all greetings and farewells, all jobs, all memories. The three versions of *What I do now* are three different jobs.
 - **"Joined the company" gets 10 versions,** like the greeting: it is Legendary, so it stands in every letter.
-- **The writer is told first of all: this is written by a retired MERCENARY** (the designer, 4188). *Claude's reading:* they fought for pay for a living, and that shows in how they live and what they compare things with: the baker still sits facing the door, the shepherd keeps watch over the sheep as on a camp night. The fighting is behind them, they look back on it, and they do not write as if they still worked here. Shown through what they do, never as a joke in every line. **Never a retired captive or thrall** (4189): a merc who came to us as one writes as the mercenary they became; *Became a merc of the company* is told like *Joined the company*.
+- **The writer is told first of all: this is written by a retired MERCENARY** (the designer, 4188). *Claude's reading:* they fought for pay for a living, and that shows in how they live and what they compare things with: the baker still sits facing the door, the shepherd keeps watch over the sheep as on a camp night. The fighting is behind them, they look back on it, and they do not write as if they still worked here. Shown through what they do, never as a joke in every line. **Never "I was a thrall and I retired"** (4189, 4190): thralls never retire; only a merc does, after 16 weeks as a merc. A merc who came as a captive may write about that, as Vildrid does in the sample: they became a mercenary, and it is the mercenary who retires.
 - **The zone is drawn by the game** (the designer, 4187): any zone that has such a home, at random; the letter only names it, {zone}, and says nothing about it.
 - **The writer reads the whole entry of the archetype in [archetypes.md](archetypes.md)** (the designer, 4187: "make absolutely sure"): it goes into the prompt word for word, and code checks that it is there.
 - **{name}, {place}, {skill} are filled in;** no "he" or "she" for the other person, so one text fits both.
@@ -51,7 +51,7 @@
 - **One job for one life:** boar hunter, deer hunter and wolf hunter are all a hunter.
 - **Left out:** fighting for pay (they have just stopped), jobs one is born to (king, goddess), work with captives but for the prison, anything with children.
 - **Suits** names the skills that can lead to the job; "any" is for everybody. **Level:** the top skill when they leave: under 15 the humble life, 15 and more the grand one.
-- Every skill has at least 6 jobs at each level.
+- Every skill has at least 8 jobs at each level.
 
 **Doing nothing much**
 
@@ -71,7 +71,7 @@
 | farmer | Farm | Nature | under 15 |
 | rice farmer | Farm | Nature | under 15 |
 | fruit grower | Farm, Terraced hill | Nature | under 15 |
-| winemaker | Terraced hill, Temple | Nature, Alchemy | 15+ |
+| winemaker | Terraced hill, Temple | Nature, Alchemy, Cooking | 15+ |
 | tea grower | Terraced hill | Nature | under 15 |
 | beekeeper | Farm, Garden cottage | Nature, Animal Handling | under 15 |
 | gardener | Garden cottage, Manor, Castle | Nature | any level |
@@ -96,10 +96,10 @@
 | reindeer herder | Nomad camp | Animal Handling, Survival | under 15 |
 | camel driver | Caravan, Nomad camp | Animal Handling | under 15 |
 | horse breeder | Ranch | Animal Handling | any level |
-| riding teacher | Ranch | Animal Handling | under 15 |
-| stable master | Ranch, Castle, Post station | Animal Handling | under 15 |
-| dog trainer | Beast yard, Village | Animal Handling | under 15 |
-| falconer | Beast yard, Castle | Animal Handling, Ranged | 15+ |
+| riding teacher | Ranch | Animal Handling | any level |
+| stable master | Ranch, Castle, Post station | Animal Handling | any level |
+| dog trainer | Beast yard, Village | Animal Handling | any level |
+| falconer | Beast yard, Castle | Animal Handling, Ranged, Nature | any level |
 | pigeon keeper | Town house, Post station | Animal Handling | under 15 |
 | beast tamer | Beast yard, Circus | Animal Handling | 15+ |
 | griffin keeper | Beast yard | Animal Handling | 15+ |
@@ -114,7 +114,7 @@
 | New job | Homes | Suits | Level |
 |---|---|---|---|
 | hunter | Cabin in the woods | Ranged, Survival | under 15 |
-| trapper | Cabin in the woods | Survival | under 15 |
+| trapper | Cabin in the woods | Survival, Ranged | under 15 |
 | forest warden | Cabin in the woods, Sacred grove | Ranged, Nature | under 15 |
 | woodcutter | Cabin in the woods | Athletics | under 15 |
 | charcoal burner | Cabin in the woods | Athletics | under 15 |
@@ -125,14 +125,14 @@
 | miner | Mining town | Mining | under 15 |
 | mine foreman | Mining town | Mining, Leadership | any level |
 | gold digger | Mining town, Open road | Mining | under 15 |
-| gem hunter | Mining town, Cave home | Mining, Roguery | 15+ |
-| treasure hunter | Old ruins, Open road | Lore, Roguery, Mining | 15+ |
+| gem hunter | Mining town, Cave home | Mining, Roguery | any level |
+| treasure hunter | Old ruins, Open road | Lore, Roguery, Mining | any level |
 | archaeologist | Old ruins, Library | Lore, Mining | any level |
-| monster hunter | Open road, Village | Ranged, Melee, Survival | 15+ |
+| monster hunter | Open road, Village | Ranged, Melee, Survival | any level |
 | mine owner | Mining town, Manor | Mining, Negotiation | 15+ |
 | tunnel builder | Mining town, Town house | Mining, Crafting | 15+ |
 | quarry worker | Mining town | Mining | under 15 |
-| royal huntsman | Castle, Cabin in the woods | Ranged, Survival | 15+ |
+| royal huntsman | Castle, Cabin in the woods | Ranged, Survival, Nature | 15+ |
 
 **Water**
 
@@ -144,35 +144,35 @@
 | pearl diver | Fishing village | Athletics | any level |
 | sailor | Ship | Athletics | under 15 |
 | ship’s captain | Ship | Leadership, Survival | 15+ |
-| ship’s cook | Ship | Cooking | under 15 |
+| ship’s cook | Ship | Cooking | any level |
 | ship’s doctor | Ship | Doctor | under 15 |
 | pirate | Ship | Roguery, Melee, Intimidation | any level |
-| harbour master | Harbour | Leadership, Negotiation | 15+ |
+| harbour master | Harbour | Leadership, Negotiation | any level |
 | dock worker | Harbour | Athletics | under 15 |
 | shipowner | Harbour | Negotiation | 15+ |
 | lighthouse keeper | Harbour | Survival, Crafting | under 15 |
 | ferryman | Fishing village, Village | Athletics, Survival | under 15 |
 | surfer | Fishing village | Athletics | any level |
 | bath keeper | Hot spring | Doctor, Cooking | under 15 |
-| masseur | Hot spring | Doctor, Athletics | under 15 |
+| masseur | Hot spring | Doctor, Athletics | any level |
 | dock foreman | Harbour | Leadership, Athletics | under 15 |
 
 **Food and drink**
 
 | New job | Homes | Suits | Level |
 |---|---|---|---|
-| baker | Bakery | Cooking | under 15 |
+| baker | Bakery | Cooking | any level |
 | cake maker | Bakery | Cooking, Artistry | 15+ |
 | butcher | Shop, Market | Cooking | under 15 |
-| cheese maker | Ranch, Farm | Cooking | under 15 |
-| sweet maker | Shop, Bakery | Cooking | under 15 |
+| cheese maker | Ranch, Farm | Cooking | any level |
+| sweet maker | Shop, Bakery | Cooking | any level |
 | noodle cook | Market | Cooking | under 15 |
 | palace cook | Castle | Cooking | 15+ |
 | innkeeper | Tavern | Cooking, Negotiation | any level |
 | barkeep | Tavern | Negotiation, Cooking | under 15 |
 | brewer | Tavern, Temple | Cooking, Alchemy | any level |
 | bouncer | Tavern | Intimidation, Melee | under 15 |
-| tea master | Terraced hill | Cooking, Spirit | 15+ |
+| tea master | Terraced hill | Cooking, Spirit, Nature | 15+ |
 | moonshiner | Cabin in the woods, Bandit hideout | Alchemy | under 15 |
 | feast master | Manor, Castle | Cooking, Leadership | 15+ |
 
@@ -181,8 +181,8 @@
 | New job | Homes | Suits | Level |
 |---|---|---|---|
 | blacksmith | Workshop, Village | Smithing | any level |
-| weaponsmith | Workshop, Castle | Smithing, Melee | 15+ |
-| goldsmith | Workshop | Smithing, Artistry | 15+ |
+| weaponsmith | Workshop, Castle | Smithing, Melee | any level |
+| goldsmith | Workshop | Smithing, Artistry | any level |
 | locksmith | Workshop, Shop | Smithing, Roguery | under 15 |
 | farrier | Ranch, Post station | Smithing, Animal Handling | under 15 |
 | bell founder | Workshop | Smithing | 15+ |
@@ -196,28 +196,28 @@
 | bowyer | Workshop, Cabin in the woods | Crafting, Ranged | any level |
 | candle maker | Workshop, Temple | Crafting, Alchemy | under 15 |
 | coffin maker | Workshop, Graveyard | Crafting | under 15 |
-| tailor | Workshop, Shop | Tailoring | under 15 |
+| tailor | Workshop, Shop | Tailoring | any level |
 | hat maker | Shop | Tailoring | any level |
-| weaver | Village, Workshop | Tailoring | under 15 |
+| weaver | Village, Workshop | Tailoring | any level |
 | costume maker | Theatre | Tailoring | 15+ |
-| perfume maker | Laboratory, Shop | Alchemy | 15+ |
-| builder | Village | Athletics, Crafting | under 15 |
+| perfume maker | Laboratory, Shop | Alchemy | any level |
+| builder | Village | Athletics, Crafting, Mining | under 15 |
 | architect | Town house | Crafting, Leadership | 15+ |
 | stonemason | Workshop, Graveyard | Mining, Crafting | any level |
 | inventor | Laboratory | Crafting, Smithing | 15+ |
-| firework maker | Laboratory | Alchemy | 15+ |
+| firework maker | Laboratory | Alchemy | any level |
 | royal swordsmith | Castle | Smithing | 15+ |
 | gem cutter | Workshop, Shop | Smithing, Mining | 15+ |
 | court tailor | Castle, Shop | Tailoring | 15+ |
 | tapestry weaver | Castle, Workshop | Tailoring, Artistry | 15+ |
 | dressmaker to the rich | Shop, Town house | Tailoring, Negotiation | 15+ |
-| flag and sail maker | Harbour, Fishing village | Tailoring | under 15 |
+| flag and sail maker | Harbour, Fishing village | Tailoring | any level |
 | clothes mender | Village, Market | Tailoring | under 15 |
 | tinker | Open road, Market | Smithing | under 15 |
 | kettle maker | Workshop | Smithing, Crafting | under 15 |
 | nail and horseshoe maker | Village | Smithing | under 15 |
-| gunsmith | Workshop | Ranged, Smithing | 15+ |
-| flying carpet weaver | Shop, Caravan | Tailoring, Magic | 15+ |
+| gunsmith | Workshop | Ranged, Smithing | any level |
+| flying carpet weaver | Shop, Caravan | Tailoring, Magic | any level |
 
 **Trade**
 
@@ -251,10 +251,10 @@
 
 | New job | Homes | Suits | Level |
 |---|---|---|---|
-| village healer | Village | Doctor | under 15 |
+| village healer | Village | Doctor | any level |
 | doctor | House of healing | Doctor | any level |
 | surgeon | House of healing | Doctor | 15+ |
-| nurse | House of healing | Doctor | under 15 |
+| nurse | House of healing | Doctor | any level |
 | apothecary | House of healing, Shop | Alchemy, Doctor | any level |
 | royal physician | Castle | Doctor | 15+ |
 | hospital head | House of healing | Doctor, Leadership | 15+ |
@@ -267,9 +267,9 @@
 | court wizard | Castle | Magic | 15+ |
 | village wizard | Village | Magic | under 15 |
 | magic teacher | Wizard’s tower | Magic | 15+ |
-| enchanter | Workshop, Wizard’s tower | Magic, Smithing | 15+ |
+| enchanter | Workshop, Wizard’s tower | Magic, Smithing | any level |
 | alchemist | Laboratory | Alchemy | 15+ |
-| potion maker | Laboratory, Swamp hut | Alchemy | any level |
+| potion maker | Laboratory, Swamp hut | Alchemy, Nature | any level |
 | witch | Swamp hut | Magic, Alchemy | any level |
 | necromancer | Graveyard | Magic, Spirit | 15+ |
 | curse breaker | Graveyard, Town house | Magic, Spirit | any level |
@@ -289,7 +289,7 @@
 | bell ringer | Temple | Athletics, Spirit | under 15 |
 | druid | Sacred grove | Nature, Spirit | any level |
 | shaman | Sacred grove, Nomad camp | Spirit | any level |
-| fortune teller | Market, Circus, Cave home | Spirit, Roguery | under 15 |
+| fortune teller | Market, Circus, Cave home | Spirit, Roguery, Magic | under 15 |
 | exorcist | Graveyard | Spirit | any level |
 | ghost keeper | Graveyard | Spirit | any level |
 | gravekeeper | Graveyard | Athletics, Spirit | under 15 |
@@ -304,25 +304,25 @@
 | singer | Theatre, Tavern | Artistry | any level |
 | musician | Theatre, Tavern, Nomad camp | Artistry | any level |
 | dancer | Theatre | Artistry, Athletics | any level |
-| theatre owner | Theatre | Leadership, Artistry | 15+ |
+| theatre owner | Theatre | Leadership, Artistry | any level |
 | storyteller | Tavern, Nomad camp | Artistry, Lore | under 15 |
 | juggler | Circus | Artistry, Athletics | any level |
 | strongman | Circus | Athletics | any level |
 | clown | Circus | Artistry | under 15 |
-| ringmaster | Circus | Leadership, Intimidation | 15+ |
+| ringmaster | Circus | Leadership, Intimidation | any level |
 | stage magician | Circus, Theatre | Roguery, Magic | any level |
 | painter | Art studio | Artistry | any level |
-| sculptor | Art studio | Artistry, Mining | 15+ |
+| sculptor | Art studio | Artistry, Mining | any level |
 | tattooist | Art studio | Artistry | any level |
 | poet | Art studio, Garden cottage | Artistry | any level |
 | artist’s model | Art studio | Artistry, Athletics | under 15 |
-| trick archer | Circus | Ranged | 15+ |
+| trick archer | Circus | Ranged | any level |
 | court painter | Castle, Art studio | Artistry | 15+ |
 | opera singer | Theatre | Artistry | 15+ |
 | puppeteer | Theatre, Market | Artistry, Crafting | under 15 |
 | court jester | Castle | Artistry, Roguery | any level |
 | acrobat | Circus | Athletics | any level |
-| snake charmer | Market, Circus | Animal Handling | under 15 |
+| snake charmer | Market, Circus | Animal Handling | any level |
 | hypnotist | Circus, Theatre | Magic, Roguery | any level |
 
 **Rule and law**
@@ -354,11 +354,11 @@
 | New job | Homes | Suits | Level |
 |---|---|---|---|
 | captain of the guard | Castle | Leadership, Melee | 15+ |
-| gatekeeper | Castle | Intimidation, Melee | under 15 |
+| gatekeeper | Castle | Intimidation, Melee, Ranged | under 15 |
 | night watchman | Town house, Town hall | Ranged, Melee | under 15 |
 | beacon keeper | Mountain hut, Harbour | Ranged, Survival | under 15 |
-| drill sergeant | Fighting school, Castle | Intimidation, Leadership | any level |
-| sword teacher | Fighting school | Melee | 15+ |
+| drill sergeant | Fighting school, Castle | Intimidation, Leadership, Melee | any level |
+| sword teacher | Fighting school | Melee | any level |
 | archery teacher | Fighting school | Ranged | 15+ |
 | wrestling coach | Fighting school | Athletics, Melee | any level |
 | arena champion | Arena | Melee | 15+ |
@@ -397,7 +397,7 @@
 | card dealer | Tavern | Roguery | under 15 |
 | gambler | Tavern | Roguery | any level |
 | spy | Castle, Tavern | Roguery | 15+ |
-| masked avenger | Town house | Roguery, Melee | 15+ |
+| masked avenger | Town house | Roguery, Melee | any level |
 | crime lord | Tavern, Manor | Roguery, Intimidation | 15+ |
 
 ## The home types: FINAL (the designer, 4185)
@@ -487,7 +487,7 @@
 | 4 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer, before any big run |
 | 5 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
 | 6 | What I do now | a row of table 3 | 39,690 | the same run |
-| 7 | Memories of your fort | archetype, gender, kind of memory, version | 25,830 | the same run |
+| 7 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
 | 8 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 5 to 7 |
 | 9 | Home pictures: what each shows | a home, for the event and for the woodcut | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
 | 10 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |

@@ -241,7 +241,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 **Old friends**: unlocked when 6 of your manpower is first in use; in order. Appears: when 6 of your manpower is first in use.
 "A merc who retires leaves the fort, but stays in touch. You can rehire them later."
 1. Build the Mail Room. *Build the Hostel first.*
-1. Retire a merc. *Only mercs who have been with you for 16 weeks can retire.*
+1. Retire a merc. *Only mercs can retire, after 16 weeks as a merc.*
 1. Rehire a retired merc
 
 ## Gold and the Market

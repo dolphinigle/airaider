@@ -16,7 +16,7 @@ for m in re.finditer(r'(?m)^### (.+?)(?: \(([^)]*)\))?\n(.*?)(?=^#{1,3} |\Z)', D
 assert len(ENT) == 165 and sum(len(g) for g, _ in ENT.values()) == 315, (len(ENT), sum(len(g) for g, _ in ENT.values()))
 assert all('**Who:**' in t and '**Talks:**' in t for _, t in ENT.values())
 LOOK = {h['home']: h['look'] for h in HOMES}; J = {x['job']: x for x in JOBS}
-HEAD = """You plan a table for a fantasy game about a mercenary company. They are all mercenaries: they fought for pay for a living. None of them is a captive or a thrall. When one retires, a letter comes from them that tells what they do now. **Your table says which new job each kind of person gets.** The letters are written later, from it.
+HEAD = """You plan a table for a fantasy game about a mercenary company. They are all mercenaries: they fought for pay for a living. Some came as captives, but everyone who retires has been a mercenary for a good while; a thrall never retires. When one retires, a letter comes from them that tells what they do now. **Your table says which new job each kind of person gets.** The letters are written later, from it.
 
 Here is every kind of person in the game, each with the whole entry from the game's core document. Read them all: who somebody is decides what they would really end up doing.
 
@@ -35,9 +35,9 @@ What the homes look like:
 
 How to choose:
 - **Each person gets three different jobs.** The game draws one of the three when they retire, so each has to be right for them alone.
-- **It makes sense for who they are.** Think of what this person wants, fears and enjoys, and how they treat others. Sometimes the job is what they were made for. Sometimes it is the last job anybody would have guessed, and the player smiles, because one can see at once how this person does it: a proud rich lady with a noodle stall, who tells the queue to stand up straight. Give each person some of both.
-- **The three are far apart from each other,** and what the man gets is not what the woman gets, as far as the list allows. They are the same kind of person, so any job suits either, but for a word that names one: a maid is a woman, a strongman is a man.
-- **Plan the whole table together.** Every job on the list is used, by very different people. On average a job comes {n} times; what everybody knows and many would do may come up to twice as often, a rare one a third as often.
+- **It suits who they are; this comes before everything else below.** Take the entry and ask what this person wants, fears and enjoys, and how they treat others. There are two good kinds of answer. One: this is what they were made for. Two: nobody would have guessed it, and yet one sees at once how this person does it and why they like it: a proud rich lady with a noodle stall, who tells the queue to stand up straight. A job they would hate, or would never do to others, is wrong, even if it is the only one left: a gentle person is no executioner, a loyal one no crime lord, a shy one no ringmaster. Then give them one that others have too.
+- **The three are different jobs, and different lives.** The man and the woman are the same kind of person: each gets what suits, and they may share a job. A maid is a woman, a strongman is a man.
+- **Plan the whole table together.** Every job on the list is used, by very different people. On average a job comes {n} times. What suits many may come twice as often, what suits few a third as often; it need not be even.
 - **Retiree and rich idler** are for those who would truly be happy doing nothing, or who swore they would and can't: about one job in twenty.
 - **Where a job has several homes, choose the one that fits the person,** and use all of them over the table.
 
