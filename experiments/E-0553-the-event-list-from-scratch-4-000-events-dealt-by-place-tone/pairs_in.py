@@ -35,7 +35,7 @@ def events():
     T = told()
     for x in json.load(open('table/pairs/deal.json')):
         if x['n'] in T: E.append({**x, 'general': T[x['n']][0], 'cards': [card(r, v) for v, r in enumerate(T[x['n']][1], 1)]})
-    out = []
+    out = []; drawn = set(json.load(open('table/cruel/drawn-new.json'))) if os.path.exists('table/cruel/drawn-new.json') else set()  # filed by gentle_file.py
     for i, x in enumerate(E):
         w = []; art = lambda p: 'an' if p[0] in 'aeiou' or p == 'honest' else 'a'
         for u in 'AB':
@@ -44,7 +44,7 @@ def events():
             w.append({'t': 'personality', 'u': u, 'is': p})
         if x['building']: w.append({'t': 'building', 'is': x['building']})
         needs = '; '.join(f"{{{u}}} is {art(x[u.lower()])} {x[u.lower()]} {'merc' if x['k' + u.lower()] == 'merc' else 'merc or thrall'}" for u in 'AB') + (f"; we have a {{{x['building']}}}" if x['building'] else '')
-        out.append(dict(id=f'e{FIRST + i}', src=f"pairs/{x['n'] or 'pilot-' + str(i + 1)}", kind='drawn', cat='Two units', row='A small moment of two people', thing=f"{x['a']} and {x['b']}", star=1, side=x['side'], needs=needs, when=w, general=x['general'], effect=x['effect'], does=x['does'], slot='random', cards=[{**c, 'new': 1} for c in x['cards']]))
+        out.append(dict(id=f'e{FIRST + i}', src=f"pairs/{x['n'] or 'pilot-' + str(i + 1)}", kind='drawn', cat='Two units', row='A small moment of two people', thing=f"{x['a']} and {x['b']}", star=1, side=x['side'], needs=needs, when=w, general=x['general'], effect=x['effect'], does=x['does'], slot='random', cards=[{**c, **({} if f"e{FIRST + i}-{c['v']}" in drawn else {'new': 1})} for c in x['cards']]))
     return out
 def fault(e, c):
     t, v = c['text'], c['v']; f = []; q = t.replace('{A}', 'X').replace('{B}', 'X'); b = [w['is'] for w in e['when'] if w['t'] == 'building']; n = len(re.sub(r'\{[^}]+\}', 'X', t).split()); kinds = {w['u'] for w in e['when'] if w['t'] == 'kind'}
