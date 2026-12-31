@@ -9,8 +9,8 @@ from lives import ENT
 from concepts import file
 from letters import MEM, tone, WHO
 H = os.path.dirname(os.path.abspath(__file__)); RAW = H + '/raw/bulk'; OUT = H + '/texts'; TURNS = ('who', 'low', 'high')
-KID = re.compile(r"\b(child(ren|hood)?|kids?|orphans?|cradles?|bab(y|ies)|boys?|girls?|toddlers?|teen\w*|cubs?|puppies|puppy|kittens?|foals?|lambs?|calf|calves|chicks|ducklings?|piglets?|schoolboys?|schoolgirls?)\b", re.I)
-FAMILY = ('birth', 'child-home', 'child-home-parent'); K = [k for k in MEM if k != 'joined']
+# a letter may mention young people (D-1103 point 4232); the run of 1 January 2027 was still asked not to
+K = [k for k in MEM if k != 'joined']
 def rows(a, g, t):
     """(id, kind, what the writer is given)"""
     if t == 'who': return [(f'G{i}', 'greeting', '') for i in range(1, 11)] + [(f'J{i}', 'joined', MEM['joined'][0]) for i in range(1, 11)] + [(f'M{i}{x}', k, MEM[k][0]) for i, k in enumerate(K, 1) for x in 'ab'] + [(f'F{i}', 'farewell', '') for i in range(1, 11)]
@@ -51,7 +51,6 @@ These three were accepted by the game's designer. They are other people; what co
 - **A memory** is written from the fact on its line: the letter says the fact in their own words, so that the reader knows what happened, and then how it was for them, or what they think of it now. What you add is small and could have happened in any fort. 20 to 35 words.
 - **{{name}}, {{place}}, {{skill}}, {{award}}, {{years}}, {{epithet}}, {{good}}** are filled in by the game; write them just like that, each one that stands in the fact. {{name}} can be a man or a woman, so the text works without he, she, him or her. {{skill}} becomes such words as cooking, magic, leading people, handling animals or growing things, so it stands after good at, a talent for, or learned. "Somebody close" can be a husband or wife, one of the family or a best friend, so the text is true for each of them.
 - **Greeting:** 8 to 22 words. **Farewell:** 10 to 25 words.
-- Everybody in the letters is a grown-up, and the animals are full-grown. Only the lines about having a child speak of one.
 
 Every answer is one line for each text, the id you were given, a bar, the text, and nothing else:
 G1 | the text"""
@@ -72,7 +71,7 @@ Memories of the fort, each fact twice, a and b (M1a, M1b, M2a ...). The two are 
 Ten farewells, F1 to F10."""
     return f"""{'What I do now, of the same person' if t == 'low' else 'The last part of the same person'}, {w}: {'the humble lives. They are good enough at the skill to live from it, in a small place with ordinary work.' if t == 'low' else 'the grand lives. They are among the best in the world at the skill, with a famous name or a high post.'} One text for each line: the id, the job and the home, their best skill, the concept.
 
-""" + '\n'.join(f'{i} | {x}' for i, _, x in R)
+""" + '\n'.join(f'{i} | {x}' for i, _, x in R) + '\n\nEach 30 to 55 words, and as plain as the three accepted letters: what the work is, how it goes, how they like it. Often there is no more to it than that. It is a letter to friends, not a little story with an ending.'
 def answers(s): return {m[1]: m[2].strip() for m in re.finditer(r"(?m)^\**([GJFLH]\d+|M\d+[ab])\** \| (.+)$", s.replace("'", '’'))}
 LEN = dict(G=(5, 28), J=(14, 42), M=(14, 42), F=(6, 30), L=(26, 64), H=(26, 64))
 def faults(R, T):
@@ -83,7 +82,6 @@ def faults(R, T):
         elif need != set(re.findall(r'\{\w+\}', t)): E[i] = f'it needs {" and ".join(sorted(need)) or "no word in curly brackets"}'
         elif i[0] in 'LH' and t.count('in the {zone}') != 1: E[i] = 'it says "in the {zone}" once'
         elif '{name}' in t and re.search(r'\b(he|she|him|his|her|hers|himself|herself)\b', t, re.I): E[i] = '{name} can be a man or a woman, so there is no he or she in it'
-        elif kind not in FAMILY and KID.search(t): E[i] = 'everybody in it is a grown-up, and the animals are full-grown'
         elif not lo <= w <= hi: E[i] = f'it has {w} words, and should have {lo + 4} to {hi - 7}'
         elif re.search(r'\d|[“”"*_<>]|--|—', t) and '{epithet}' not in t and re.search(r'\d|[*_<>]|--|—', t): E[i] = 'plain words only, no figures, dashes or marks'
         elif n[t] > 1: E[i] = 'it is there twice'

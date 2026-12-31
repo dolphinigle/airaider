@@ -56,6 +56,7 @@
 - **The writer reads the whole entry of the archetype in [archetypes.md](archetypes.md)** (the designer, 4187: "make absolutely sure"): it goes into the prompt word for word, and code checks that it is there.
 - **A skill is called by plain words in a letter,** never by its name ("I could never do Spirit"): growing things for Nature, fighting up close for Melee; the 21 are `SAY` in E-0778 `letters.py`.
 - **{name}, {place}, {skill} are filled in;** no "he" or "she" for the other person, so one text fits both.
+- **A letter may mention young people** (the designer, 4232): a toymaker's customers, a farmer's family. The home pictures, quests and everything else leave them out; only the pregnancy events ([family.md](family.md)) have them.
 - **First a table, then the texts,** as with the background stories: one writer plans which job, home and zone each archetype gets for a skill, so that nothing piles up; then the texts are written from it. The jobs and homes below are its menu. 15 and more is the grander life.
 
 ## The new jobs: FINAL (the designer, 4185: "yeah looks great")
