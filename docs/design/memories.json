@@ -616,7 +616,7 @@
    "id": "star",
    "when": "a skill gains a star",
    "role": "person",
-   "rarity": "Rare",
+   "rarity": "Epic",
    "line": "Gained a star in {skill}",
    "second": "",
    "picture": "the skill’s icon"
@@ -626,7 +626,7 @@
    "id": "new-skill",
    "when": "a skill is learned that was not there",
    "role": "person",
-   "rarity": "Rare",
+   "rarity": "Epic",
    "line": "Learned a new skill, {skill}",
    "second": "",
    "picture": "the skill’s icon"
