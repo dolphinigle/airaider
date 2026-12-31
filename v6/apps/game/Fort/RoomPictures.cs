@@ -1,3 +1,5 @@
+using Misfits.Game.Pictures;
+
 namespace Misfits.Game.Fort;
 
 /// <summary>A place in a room, in hundredths of its width and height: the middle, how high somebody of 190 cm is there, the line the feet stand on.</summary>
@@ -15,11 +17,13 @@ public sealed class RoomPictures(Tables tables)
     private const int HighestDrawn = 4;
     private readonly Dictionary<string, Row> _rows = tables.Read<Dictionary<string, Row>>("places/fort/rooms");
 
-    public RoomPicture Of(RoomView room, Season season)
+    public RoomPicture Of(RoomView room, Season season) => Of(room.Building, room.Tier, room.Place.Storey < 0, season);
+
+    public RoomPicture Of(string building, int tier, bool isBelow, Season season)
     {
         // The mine and the port lie below the ground only, so their names don't say so.
-        string plain = $"{room.Building}-t{Math.Min(room.Tier, HighestDrawn)}", below = plain + "-below";
-        string name = room.Place.Storey < 0 && _rows.ContainsKey(below) ? below : plain;
+        string plain = $"{building}-t{Math.Min(tier, HighestDrawn)}", below = plain + "-below";
+        string name = isBelow && _rows.ContainsKey(below) ? below : plain;
         Row row = _rows[name];
         string another = season.ToString().ToLowerInvariant();
         string key = row.Seasons?.Contains(another) == true ? $"{name}-{another}" : name;

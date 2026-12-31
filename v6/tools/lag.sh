@@ -9,6 +9,8 @@ said=$(mktemp); trap 'kill $awake; rm -f "$said"' EXIT
 play() {
   env -u WAYLAND_DISPLAY timeout -k 2 400 xvfb-run -a -s "-screen 0 1920x1080x24" "$GODOT" --path apps/game --display-driver x11 --audio-driver Dummy --resolution 320x180 -- --lag "$@" > "$said" 2>&1
 }
+# The largest company there can be, for the lists of people.
+{ dotnet build tools/saves/Saves.csproj -v q -clp:NoSummary -m:2 && dotnet .build/bin/Saves/debug/Misfits.Saves.dll .build/saves; } > "$said" 2>&1 || { cat "$said"; exit 1; }
 play --pause; ended=$?
 if [[ $ended = 3 ]]; then echo "Not measured: other programs keep the PC busy."; exit 3; fi
 if [[ $ended = 0 ]] || ! grep -q '^LAGS.*on purpose' "$said"; then cat "$said"; echo "The test doesn't see a pause of 20 ms, so it is worth nothing."; exit 1; fi

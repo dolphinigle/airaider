@@ -1,26 +1,25 @@
 using Godot;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Kit;
-using Misfits.Media;
 
 namespace Misfits.Game.Fort;
 
 /// <summary>The hand-made fort for the gallery: "fort", and "fort-near", "fort-below", "fort-all", "fort-winter"; with "-bare" the fort alone.</summary>
 internal static class FortTrial
 {
-    public static Control Of(KitTools kit, IMediaSource media, string view, Action<Goes> goes)
+    public static Control Of(KitTools kit, string view, Action<Goes> goes)
     {
         FortPageView shown = HandMadeFort.Page(view.Contains("winter") ? Season.Winter : Season.Autumn);
         Control page;
         FortStage stage;
         if (view.EndsWith("-bare", StringComparison.Ordinal))
         {
-            page = stage = new(kit, media);
+            page = stage = new(kit);
             page.Ready += () => _ = stage.Show(shown.Fort);
         }
         else
         {
-            FortPage whole = new(kit, media, goes);
+            FortPage whole = new(kit, goes);
             (page, stage) = (whole, whole.Stage);
             page.Ready += () => whole.Show(shown);
         }

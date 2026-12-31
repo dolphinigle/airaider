@@ -52,8 +52,11 @@ public abstract partial class Pressable : Control
             return;
         }
         Kit.Sound(PressSound);
-        _does();
+        Act();
     }
+
+    /// <summary>What a press does. A row that is filled anew does it with whatever is in it then.</summary>
+    protected virtual void Act() => _does();
 
     public override void _GuiInput(InputEvent happened)
     {

@@ -16,15 +16,15 @@ public sealed record FortView(int GateTier, string Land, Season Season, bool Has
 /// <param name="Building">Its key: "hunter-s-lodge".</param>
 /// <param name="People">Those who work or rest in it now, five at most.</param>
 /// <param name="Decoration">What stands in its one place for a decoration.</param>
-public sealed record RoomView(Place Place, string Building, Line Name, int Tier, Seq<PersonView> People, string? Decoration = null);
+public sealed record RoomView(Place Place, string Building, Line Name, int Tier, Seq<FigureView> People, string? Decoration = null);
 
 /// <param name="Look">Whose drawings: "orc-man/cooking-2".</param>
 /// <param name="Pose">Which of the sheet: "work", "leisure", "rest" ...</param>
-public sealed record PersonView(string Look, string Pose);
+public sealed record FigureView(string Look, string Pose);
 
 /// <summary>Somebody on the way along a walkway.</summary>
 /// <param name="Across">How far along that room, 0 to 1.</param>
-public sealed record WalkerView(PersonView Person, Place Place, float Across, bool GoesLeft);
+public sealed record WalkerView(FigureView Person, Place Place, float Across, bool GoesLeft);
 
 /// <summary>The company's flag, as it was chosen when the company was founded (docs/design/flag-art.md).</summary>
 /// <param name="Size">The emblem's size in hundredths of the usual one.</param>

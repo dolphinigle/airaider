@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Fort;
 

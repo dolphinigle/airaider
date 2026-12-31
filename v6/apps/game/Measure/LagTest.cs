@@ -8,8 +8,9 @@ using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Game.Screens;
-using Misfits.Media;
+using Misfits.Views;
 
 namespace Misfits.Game.Measure;
 
@@ -18,7 +19,7 @@ namespace Misfits.Game.Measure;
 /// too long in most of them is a fault of ours, if it stays so in three rounds. What is fast is fast; but what is slow while other programs keep the
 /// processor busy says nothing: then it waits for a quiet moment, and if none comes it says that it couldn't measure.
 /// </summary>
-internal sealed class LagTest(Node on, KitTools kit, IMediaSource media, OpenThings open)
+internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
 {
     private const int Pictures = 60, Times = 5, Faults = 3, Rounds = 3, Planted = 20, LongestWait = 180;
     private const double Longest = 1000.0 / Pictures;
@@ -35,9 +36,9 @@ internal sealed class LagTest(Node on, KitTools kit, IMediaSource media, OpenThi
     private long _began;
     private double _stood;
 
-    public static async void Run(Node on, KitTools kit, IMediaSource media, OpenThings open)
+    public static async void Run(Node on, KitTools kit, OpenThings open)
     {
-        LagTest test = new(on, kit, media, open);
+        LagTest test = new(on, kit, open);
         Verdict verdict = Verdict.Lags;
         try { verdict = await test.All(OS.GetCmdlineUserArgs().Contains("--pause")); }
         catch (Exception broken) { GD.Print("FAULT: " + broken); }
@@ -72,6 +73,8 @@ internal sealed class LagTest(Node on, KitTools kit, IMediaSource media, OpenThi
             yield return Menu();
             yield return Buttons();
             yield return LongList();
+            yield return People(areCards: true);
+            yield return People(areCards: false);
             yield return FortChanges();
             yield return FortMoves();
             foreach (string heavy in Heaviest) yield return ComesIn(heavy);
@@ -147,7 +150,7 @@ internal sealed class LagTest(Node on, KitTools kit, IMediaSource media, OpenThi
 
     private FortPage OpenFort()
     {
-        FortPage fort = new(kit, media, _ => { });
+        FortPage fort = new(kit, _ => { });
         open.Open(fort, Layer.Page);
         fort.Show(HandMadeFort.Page());
         return fort;
@@ -167,6 +170,27 @@ internal sealed class LagTest(Node on, KitTools kit, IMediaSource media, OpenThi
             for (int frame = 0; frame < 90; frame++)
             {
                 list!.ScrollTo(frame * 620);
+                await Wait(1);
+            }
+        });
+    }
+
+    /// <summary>Everybody of the largest company there can be, in their rooms and breathing.</summary>
+    private Step People(bool areCards)
+    {
+        PeopleList? list = null;
+        Reading game = SomeCompany.Of("full");
+        return new($"the Roster scrolls from end to end, in {(areCards ? "cards" : "rows")}", async () =>
+        {
+            list = new(kit, Picking.OfCompany, PeopleListState.AtFirst with { IsCards = areCards }, _ => { });
+            open.Open(list, Layer.Page);
+            list.Show(game.Roster());
+            while (!kit.Pictures.IsComplete) await Wait(1);
+        }, async () =>
+        {
+            for (int frame = 0; frame < 120; frame++)
+            {
+                list!.ScrollTo(frame * (areCards ? 80 : 45));
                 await Wait(1);
             }
         });

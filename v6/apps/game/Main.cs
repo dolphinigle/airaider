@@ -29,7 +29,7 @@ public sealed partial class Main : Control
         PictureLoader pictures = new(media, PictureLimits.Usual);
         SoundPlayer sounds = new(media);
         Phrasebook book = new(new Teller(Texts.Read(ContentHere.Folder, "en")), isStretched: asked.Contains("--long"));
-        KitTools kit = new(book, pictures, tips, sound => sounds.Play(sound));
+        KitTools kit = new(book, pictures, new(media), tips, sound => sounds.Play(sound));
 
         string? piece = After(asked, Kit + "=");
         Control ground = new();
@@ -39,18 +39,18 @@ public sealed partial class Main : Control
         GetNode<Label>("BuildNumber").Text = BuildNumber.Short;
 
         Saves saves = new(ProjectSettings.GlobalizePath("user://saves"));
-        await WarmUp.Of(this, kit, media, saves);
+        await WarmUp.Of(this, kit, saves);
 
-        if (piece is not null) KitGallery.Open(this, kit, media, open, toasts, piece, After(asked, "--pictures="));
+        if (piece is not null) KitGallery.Open(this, kit, open, toasts, piece, After(asked, "--pictures="));
         else if (asked.Contains("--try")) KitTrial.Run(this, kit, open);
-        else if (asked.Contains("--lag")) LagTest.Run(this, kit, media, open);
+        else if (asked.Contains("--lag")) LagTest.Run(this, kit, open);
         else
         {
             SaveBoxes boxes = new(kit, open, saves, _ => { }, TimeProvider.System);
             void Menu() => MenuBox.Open(kit, open, boxes, new("", CanSave: false, _ => { }, open.CloseAll));
             open.EscapeOnGround += Menu;
             // Until there is a game to open, the ground is the fort made by hand (3.15 gives the true one).
-            FortPage fort = new(kit, media, to =>
+            FortPage fort = new(kit, to =>
             {
                 if (to == Goes.Menu) Menu();
                 else toasts.Say(kit, Line.Of("fort-page/not-yet"), Tone.Plain);

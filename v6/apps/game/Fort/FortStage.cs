@@ -1,14 +1,12 @@
 using Godot;
 using Misfits.Game.Kit;
-using Misfits.Media;
 
 namespace Misfits.Game.Fort;
 
 /// <summary>The fort with its camera: the wheel goes nearer, dragging moves it.</summary>
-public sealed partial class FortStage(KitTools kit, IMediaSource media) : Control
+public sealed partial class FortStage(KitTools kit) : Control
 {
     private const float Step = 1.15f;
-    private readonly Tables _tables = new(media);
     private FortPicture? _picture;
     private FortCamera _camera;
     private float _farthest;
@@ -36,10 +34,10 @@ public sealed partial class FortStage(KitTools kit, IMediaSource media) : Contro
     {
         int turn = ++_turn;
         FortPicture? before = _picture;
-        FortDrawing drawing = before is null ? new(view, _tables) : await Task.Run(() => new FortDrawing(view, _tables));
+        FortDrawing drawing = before is null ? new(view, kit.Tables) : await Task.Run(() => new FortDrawing(view, kit.Tables));
         if (before is not null && IsInstanceValid(this)) await Frame();
         if (turn != _turn || !IsInstanceValid(this)) return false;
-        FortPicture next = new(kit.Pictures, _tables, drawing);
+        FortPicture next = new(kit.Pictures, kit.Tables, drawing);
         if (before is not null)
         {
             // Made in one frame, drawn in the next.

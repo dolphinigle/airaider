@@ -2,7 +2,7 @@ using Godot;
 
 namespace Misfits.Game.Kit;
 
-/// <summary>The interface's pieces in colour (Kit/printed): the things of the top bar, the unit cards. They are drawn as they are; what is written on them is live text.</summary>
+/// <summary>The interface's pieces in colour (Kit/printed): the things of the top bar, the unit cards, the papers of people. They are drawn as they are; what is written on them is live text.</summary>
 public static class Printed
 {
     private const string Folder = "res://Kit/printed/";
@@ -10,6 +10,7 @@ public static class Printed
     [
         "bar", "leaf", "shield", "coin", "gem", "sun", "pair", "chain", "cage", "swords", "plaster", "sad", "wheel",
         "card-1", "card-1h", "card-2", "card-2h", "card-3", "card-3h", "card-4", "card-4h", "card-5",
+        "paper-merc", "paper-thrall", "paper-captive", "clip", "seal", "ring", "square",
     ];
     private static readonly Dictionary<string, Texture2D> Made = [];
 

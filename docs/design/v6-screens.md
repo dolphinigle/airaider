@@ -460,8 +460,8 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 | **Face** | a unit's cut-out face with a mood: plain, happy, angry, sad | strip, card, seat, large; grey; red at the edge when hurt | everywhere | have: the splash's four faces |
 | **Figure** | a unit's sprite at their height, in one of the frames | work, rest, talk, celebrate, angry, sad ...; walks | rooms, hand, quest, reveal, tier | have: the cast's figures, E-0737 ([v6-media.md](v6-media.md) part 1) |
 | **Unit card** | `UnitCard`: face, level, one number, workplace or mark | small (Jobs layer), row (fort), crew 134 × 182, lying (Morale); picked, held, away, stamped | fort, Jobs, buildings, squad, Morale, report | rarity frame |
-| **Person card** | `UnitCard` at its largest: the figure in its room, everything a row has | paper of a merc, thrall, captive, retired; small variations fixed by their number | Roster, captives, Mail Room | papers and fastenings: C37 |
-| **Unit row** | `UnitRow`: strip, face, name, attributes, skills, traits, Morale; the last columns are the screen's own (3714) | picked, faded with a reason, stamped | Roster, captives, teaching, Who stays, relics, Inventory | have: `docs/img/concept-art/merc/strips/` |
+| **Person card** | `PersonCard`: the figure in its room, everything a row has | paper of a merc, thrall, captive, retired; small variations fixed by their number | Roster, captives, Mail Room | papers and fastenings: C37 |
+| **Unit row** | `PersonRow`: strip, face, name, attributes, skills, traits, Morale; the last columns are the screen's own (3714) | picked, faded with a reason, stamped | Roster, captives, teaching, Who stays, relics, Inventory | have: `docs/img/concept-art/merc/strips/` |
 | **Picker bar** | icon filters, a funnel, one sort button | filters on, off; the sorted column outlined in yellow | all lists of people | icons: have |
 | **Person sheet** | the splash, strip and facts of one person | merc, thrall, captive, newcomer | unit's page, Who stays, Character, right card of the lists | have: [art-on-paper.md](art-on-paper.md) |
 | **Attribute, skill, trait** | sign, number, stars, cap | tile, framed row; lit, at its cap (red), "11+3", "8 ▸ 11" | all of the above, reveal | have |
@@ -476,6 +476,14 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 | **Drag** | who or what is held, what every place says to it | place: green, gold, red, dark; note beside | fort, Jobs, squad, relics, battle items, tiles, wagons | dust: particles |
 | **Relic card** | `RelicCard`: picture, type, name, story, bonuses | large, row, small square; lit or faded bonuses | relics, unit's page, reveal, bench | have: assets `v6/relics` |
 | **Net change** | `EffectLine`: a sign, the number now, the change | green, red | relics, Inventory, dragging, upgrades, stories | code |
+
+**As built (`v6/apps/game/People`), Claude's choices for the builder:**
+
+- **The card** is 304 high, two beside each other; a merc has a form with a paper clip and a blue ring round the workplace, a thrall a work card with an eyelet and a red square, a captive a writ with a seal and the price in it. Where the clip sits and how the stamp is turned hangs on the person's number.
+- **The row** is 92 high; its columns stand at the same places on every screen. Cards come first; the switch "Cards, Rows", the filters and the order are kept for each list on the Desk.
+- **Figures breathe and sway from here on** (E-0623, E-0744): each in its own rhythm of 3.2 to 4.2 seconds by its number, below the knees still, what they hold moves with the hand; indoors the wind is 0.35 of the outdoor one. Only who is in sight moves. Going to and fro at work, and walking, come with C12.
+- **A captive's sheet** shows price and obedience where others have Morale, relic and "Open"; its deeds belong to the page.
+- **The other pieces of this table come with the first screen that needs them,** so that their shape is that screen's: top bar, good card, tier banner, drag with 3.15; building plate 3.16; upgrade tile, price, plate 3.17; relic card, net change 3.18.
 
 ### Third: with life, quests and the world (steps 4 to 7)
 

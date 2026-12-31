@@ -82,7 +82,7 @@ internal static class HandMadeFort
     {
         string[] halves = line.Split(" | "), where = halves[0].Split(' ');
         return new(new(Number(where[0]), Number(where[1])), where[2], NameOf(where[2], Number(where[3])), Number(where[3]),
-            [.. halves[1].Split(", ").Select(person => person.Split(' ')).Select(person => new PersonView(person[0], person[1]))]);
+            [.. halves[1].Split(", ").Select(person => person.Split(' ')).Select(person => new FigureView(person[0], person[1]))]);
     }
 
     private static MakerView Maker(string line)

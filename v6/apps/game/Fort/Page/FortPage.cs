@@ -2,7 +2,6 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
-using Misfits.Media;
 using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Fort.Page;
@@ -26,10 +25,10 @@ public sealed partial class FortPage : Screen<FortPageView>
     private readonly List<RoundButton> _layers = [];
 
     /// <param name="goes">Where the player wants to go.</param>
-    public FortPage(KitTools kit, IMediaSource media, Action<Goes> goes)
+    public FortPage(KitTools kit, Action<Goes> goes)
     {
         _kit = kit;
-        _stage = new(kit, media);
+        _stage = new(kit);
         _names = new(_stage);
         _bar = new(kit, goes);
         _menu = new(kit, goes);

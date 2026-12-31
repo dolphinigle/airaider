@@ -51,6 +51,9 @@ public sealed partial class WordButton : Pressable
 
     protected override string PressSound => _deed == Deed.Plain ? "click" : "confirm";
 
+    /// <summary>Whoever is given a size before they are on the screen isn't told of it.</summary>
+    public override void _Ready() => Changed();
+
     public override void _Draw()
     {
         Rect2 box = new(0, Down(), Size);

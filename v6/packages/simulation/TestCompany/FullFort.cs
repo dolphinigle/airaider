@@ -1,4 +1,6 @@
 using System.Collections.Immutable;
+using Misfits.Calendar;
+using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Fort;
@@ -20,7 +22,7 @@ namespace Misfits.TestCompany;
 public static class FullFort
 {
     public const int Mercs = 21, Thralls = 42, Retired = 100, Gone = 2_000;
-    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, Unopened = 40, Waiting = 10, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000;
+    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, Unopened = 40, Waiting = 10, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000, Squad = 4;
 
     private static readonly Lazy<TestGame> Model = new(() => Fill(new([.. GameModules.All(), new AllHandsModule()])));
     private static readonly Lazy<TestGame> OldModel = new(() => Age(Model.Value.Copy()));
@@ -39,6 +41,7 @@ public static class FullFort
         Outfit(game);
         SeatAll(game);
         FillFortune(game);
+        ThingsHappen(game);
         Stock(game, PlentyInStock);
         return game;
     }
@@ -134,6 +137,20 @@ public static class FullFort
         });
         foreach (Find find in game.Now.Unopened().Where(find => find.Unit is not null).Take(Waiting).ToArray()) game.Must(new OpenFinds([find.Id]));
         foreach (string building in new[] { "inn", "captive-market" }) game.Must(new SetWish(new(building), new(new("cooking"), [new("elf"), new("orc")], [Gender.Man], ForAll: true)));
+    }
+
+    /// <summary>The Prison is full of captives too; some are hurt, some on a quest or on loan.</summary>
+    private static void ThingsHappen(TestGame game)
+    {
+        while (game.Now.FreePens() > 0) game.Joins(Standing.Captive);
+        foreach (Id<Unit> captive in game.Now.Captives()) game.Do(change => change.MoveObedience(captive, new(change.Now.ObedienceNeeded(captive).Hundredths * (captive.Number % 5) / 4)));
+        foreach (Id<Unit> unit in game.Now.Company().Where(unit => unit.Number % 8 == 0)) game.Hurt(unit, 1);
+        Id<Unit>[] workers = [.. game.Now.Mercs().Where(unit => game.Now.SeatOf(unit) is not null)];
+        game.Do(change =>
+        {
+            foreach (Id<Unit> unit in workers.Take(Squad)) change.SetDuty(unit, new(DutyKind.OnQuest, change.Now.Week() + 2));
+            change.SetDuty(workers[Squad], new(DutyKind.OnLoan, change.Now.Week()));
+        });
     }
 
     private static TestGame Age(TestGame game)

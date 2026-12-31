@@ -1,0 +1,124 @@
+using Godot;
+using Misfits.Core;
+using Misfits.Game.Kit;
+using Type = Misfits.Game.Kit.Type;
+
+namespace Misfits.Game.People;
+
+/// <summary>
+/// Many small words, frames and stars, printed in one go. A card of a person has about forty of them; as forty things of their own they would cost more
+/// than the picture each time a list scrolls.
+/// </summary>
+internal sealed partial class Printing : Control
+{
+    private const int Smallest = 12;
+    private readonly record struct Box(Color Ground, Color Line, float Edge, float Round);
+    private static readonly Dictionary<Box, StyleBoxFlat> Boxes = [];
+    private readonly List<Action> _all = [];
+
+    public Printing()
+    {
+        (MouseFilter, TextureFilter) = (MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
+        SetAnchorsPreset(LayoutPreset.FullRect);
+    }
+
+    public override void _Draw()
+    {
+        foreach (Action print in _all) print();
+    }
+
+    public void Clear()
+    {
+        _all.Clear();
+        QueueRedraw();
+    }
+
+    /// <summary>In one line. If it is too long for its place it gets smaller.</summary>
+    /// <returns>How wide it came out.</returns>
+    public float Text(string text, Rect2 where, int size, Color ink, Weight weight = Weight.Heavy, HorizontalAlignment align = HorizontalAlignment.Left)
+    {
+        Font font = Type.Of(weight);
+        float wide = Width();
+        while (wide > where.Size.X && size > Smallest)
+        {
+            size = Math.Max(Smallest, Math.Min(size - 1, (int)(size * where.Size.X / wide)));
+            wide = Width();
+        }
+        Vector2 at = where.Position + new Vector2(align switch { HorizontalAlignment.Center => (where.Size.X - wide) / 2, HorizontalAlignment.Right => where.Size.X - wide, _ => 0 },
+            (where.Size.Y - font.GetHeight(size)) / 2 + font.GetAscent(size));
+        _all.Add(() => DrawString(font, at, text, fontSize: size, modulate: ink));
+        return wide;
+
+        float Width() => font.GetStringSize(text, fontSize: size).X;
+    }
+
+    public void Frame(Rect2 where, Color ground, Color line, float edge = 2, float round = 8)
+    {
+        Box box = new(ground, line, edge, round);
+        if (!Boxes.TryGetValue(box, out StyleBoxFlat? look))
+        {
+            Boxes[box] = look = new() { BgColor = ground, BorderColor = line, AntiAliasing = true };
+            look.SetBorderWidthAll((int)edge);
+            look.SetCornerRadiusAll((int)round);
+        }
+        _all.Add(() => DrawStyleBox(look, where));
+    }
+
+    public void Stars(Vector2 at, float size, Star stars) => _all.Add(() => People.Stars.Draw(this, at, size, stars));
+
+    /// <summary>In the middle of a place, and smaller if they would not fit.</summary>
+    public void Stars(Rect2 where, Star stars)
+    {
+        float size = Math.Min(where.Size.Y, where.Size.Y * where.Size.X / People.Stars.Wide(stars, where.Size.Y));
+        Stars(new(where.Position.X + (where.Size.X - People.Stars.Wide(stars, size)) / 2, where.Position.Y + (where.Size.Y - size) / 2), size, stars);
+    }
+
+    public void Picture(Texture2D printed, Rect2 where, float turned = 0) => _all.Add(() =>
+    {
+        DrawSetTransform(where.GetCenter(), Mathf.DegToRad(turned));
+        DrawTextureRect(printed, new(-where.Size / 2, where.Size), false);
+        DrawSetTransform(Vector2.Zero);
+    });
+
+    /// <summary>The level, on a small light disc.</summary>
+    public void Disc(string number, Vector2 middle, float radius)
+    {
+        _all.Add(() =>
+        {
+            DrawCircle(middle, radius, Colours.Ink, antialiased: true);
+            DrawCircle(middle, radius - 2.5f, Colours.Card, antialiased: true);
+        });
+        Text(number, new(middle - new Vector2(radius, radius), 2 * radius, 2 * radius), (int)(radius * 1.25f), Colours.Ink, align: HorizontalAlignment.Center);
+    }
+
+    /// <summary>Red ink across a picture, a little askew: AWAY, and for how long.</summary>
+    public void Stamp(string word, string? below, Rect2 over)
+    {
+        const int Drawn = 40;
+        Font font = Type.Of(Weight.Heavy);
+        float wide = font.GetStringSize(word, fontSize: Drawn).X, scale = Math.Min(over.Size.X * .82f / wide, over.Size.Y * .3f / Drawn);
+        _all.Add(() =>
+        {
+            DrawSetTransform(over.Position + over.Size * new Vector2(.5f, .42f), Mathf.DegToRad(-10), new(scale, scale));
+            Vector2 at = new(-wide / 2, Drawn * .36f);
+            // A light edge round the letters, so that they are read on any picture.
+            DrawStringOutline(font, at, word, fontSize: Drawn, size: 14, modulate: Colours.Card with { A = .85f });
+            foreach (float y in new[] { -Drawn * .62f, Drawn * .62f })
+            {
+                DrawLine(new(-wide / 2, y), new(wide / 2, y), Colours.Card with { A = .85f }, 12);
+                DrawLine(new(-wide / 2, y), new(wide / 2, y), Colours.Stamp, 5);
+            }
+            DrawString(font, at, word, fontSize: Drawn, modulate: Colours.Stamp);
+            if (below is not null)
+            {
+                float own = font.GetStringSize(below, fontSize: 26).X;
+                DrawStringOutline(font, new(-own / 2, Drawn * 1.35f), below, fontSize: 26, size: 12, modulate: Colours.Card with { A = .9f });
+                DrawString(font, new(-own / 2, Drawn * 1.35f), below, fontSize: 26, modulate: Colours.Stamp);
+            }
+            DrawSetTransform(Vector2.Zero);
+        });
+    }
+
+    /// <summary>How far along something is, with what comes this week in a lighter colour.</summary>
+    public void Ruler(Rect2 where, Share full, Color ink, Share? more = null) => _all.Add(() => People.Ruler.Paint(this, where, full, ink, more));
+}

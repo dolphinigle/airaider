@@ -6,6 +6,7 @@
   <ItemGroup>
     <ProjectReference Include="../Core/Core.csproj" />
     <ProjectReference Include="../Calendar/Calendar.csproj" />
+    <ProjectReference Include="../Captives/Captives.csproj" />
     <ProjectReference Include="../Stock/Stock.csproj" />
     <ProjectReference Include="../Units/Units.csproj" />
     <ProjectReference Include="../Finds/Finds.csproj" />

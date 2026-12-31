@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Writes the biggest companies as saves, for the lag test and the Kit's own page. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../packages/content/Content/Content.csproj" />
+    <ProjectReference Include="../../packages/session/Session/Session.csproj" />
+    <ProjectReference Include="../../packages/simulation/Calendar/Calendar.csproj" />
+    <ProjectReference Include="../../packages/simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../packages/simulation/Modules/Modules.csproj" />
+    <ProjectReference Include="../../packages/simulation/TestCompany/TestCompany.csproj" />
+    <ProjectReference Include="../../packages/simulation/Testing/Testing.csproj" />
+  </ItemGroup>
+</Project>

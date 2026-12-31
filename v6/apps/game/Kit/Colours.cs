@@ -17,6 +17,10 @@ public static class Colours
         Shade = Of(0x0f0a14, .84f), Plate = Of(0x1a1216, .9f), GoodOnDark = Of(0x8fdc5a), BadOnDark = Of(0xff8a70), ShortOnDark = Of(0xffc23d), OutOnDark = Of(0xff6a55), Lit = Of(0xffb84d),
         Iron = Of(0x8b8a90), Prestige = Of(0x66247a), PrestigeSoon = Of(0xc280d6);
 
+    // The rarities, by whole stars; what somebody is good and bad at; what is sorted by or picked; a stamp.
+    private static readonly Color[] Rarities = [Of(0x8f897c), Of(0x4f9345), Of(0x3a78b8), Of(0x8a4aa6), Of(0xd9931c)];
+    public static readonly Color High = Of(0x1f6a2b), Low = Of(0x7a5f38), Picked = Of(0xf0a91c), PickedCard = Of(0xffedb8), Stamp = Of(0xb3160c);
+
     public static readonly Print
         Rest = new(Card, Ink, Ink), Under = new(Of(0xfffcf2), Of(0x7a4a1e), Ink), Pressed = new(Of(0xdecba4), Ink, Ink), Impossible = new(Paper, Of(0x9e8e74), Faint),
         Deed = new(Good, Of(0x163a26), Card), Loss = new(Bad, Of(0x541410), Card);
@@ -26,6 +30,9 @@ public static class Colours
     {
         Shader = new() { Code = "shader_type canvas_item; void fragment() { float grey = dot(COLOR.rgb, vec3(.3, .59, .11)); COLOR.rgb = mix(vec3(grey), vec3(.9, .85, .74), .35); }" },
     };
+
+    /// <param name="stars">From 1 to 5.</param>
+    public static Color Rarity(int stars) => Rarities[stars - 1];
 
     /// <summary>The same thing under the pointer, or pressed.</summary>
     public static Print Lighter(this Print print) => print with { Ground = print.Ground.Lightened(.14f) };

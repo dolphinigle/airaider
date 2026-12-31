@@ -17,12 +17,22 @@ public sealed partial class Icon : PictureBox
         CustomMinimumSize = new((float)size, (float)size);
         SizeFlagsVertical = SizeFlags.ShrinkCenter;
         SizeFlagsHorizontal = SizeFlags.ShrinkCenter;
-        if (name is null) return;
-        // It passes a press on to what it stands on.
-        MouseFilter = MouseFilterEnum.Pass;
-        MouseEntered += () => kit.Tips.Show(kit, new Tip(name), this);
+        MouseEntered += () => { if (Says is { } says) kit.Tips.Show(kit, new Tip(says), this); };
         MouseExited += () => kit.Tips.Hide(this);
         TreeExiting += () => kit.Tips.Hide(this);
+        Says = name;
+    }
+
+    /// <summary>What it says under the pointer.</summary>
+    public Line? Says
+    {
+        get;
+        set
+        {
+            field = value;
+            // It passes a press on to what it stands on.
+            MouseFilter = value is null ? MouseFilterEnum.Ignore : MouseFilterEnum.Pass;
+        }
     }
 
     /// <summary>What isn't built or can't be done yet.</summary>

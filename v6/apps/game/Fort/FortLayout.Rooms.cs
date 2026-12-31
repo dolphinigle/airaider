@@ -17,7 +17,7 @@ public sealed partial class FortLayout
         Rect2 frame = new(room.Place.Column * Column + Wall / 2, FloorOf(room.Place.Storey) - RoomHigh, RoomWide, RoomHigh);
         (float from, float to) = FreeOfStairs(room.Place);
         List<FortPerson> people = [];
-        foreach ((PersonView person, Spot spot) in room.People.Zip(picture.People))
+        foreach ((FigureView person, Spot spot) in room.People.Zip(picture.People))
         {
             Pose pose = figures.Of(person);
             float centimetre = Centimetre(spot), half = pose.SizeAt(centimetre).X / 2 / RoomWide * 100;

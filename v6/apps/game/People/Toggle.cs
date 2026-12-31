@@ -1,0 +1,79 @@
+using Godot;
+using Misfits.Core;
+using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
+using Misfits.Game.Kit.Pieces;
+
+namespace Misfits.Game.People;
+
+/// <summary>A small button that is on or off: a filter as an icon, a word, or both.</summary>
+internal sealed partial class Toggle : Pressable
+{
+    private const float High = 46, Inside = 5;
+    private readonly Icon? _icon;
+    private readonly string _name;
+    private Icon? _beside;
+    private bool _isLaid;
+
+    /// <param name="sign">Null: only the word, or a drawn sign.</param>
+    public Toggle(KitTools kit, string? sign, Line name, Action does) : base(kit, does)
+    {
+        _name = kit.Book.Say(name);
+        SizeFlagsVertical = SizeFlags.ShrinkCenter;
+        CustomMinimumSize = new(High, High);
+        Tip = new Tip(name);
+        if (sign is null) return;
+        _icon = new(kit, sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(Inside, Inside), Size = new(High - 2 * Inside, High - 2 * Inside) };
+        AddChild(_icon);
+    }
+
+    protected override string PressSound => "toggle";
+
+    public bool IsOn { get; set { field = value; Changed(); } }
+    /// <summary>Its name stands on it, so the pointer needn't say it.</summary>
+    public bool HasName { get; init; }
+    /// <summary>A sign of the Kit in the place of an icon: funnel, sort.</summary>
+    public string? DrawnSign { get; init; }
+
+    /// <summary>A smaller icon beside it: what is picked in the menu it opens.</summary>
+    public string? Beside
+    {
+        set
+        {
+            CustomMinimumSize = new(value is null ? High : High * 1.75f, High);
+            if (value is null)
+            {
+                _beside?.QueueFree();
+                _beside = null;
+                return;
+            }
+            if (_beside is null) AddChild(_beside = new(Kit, value, null) { CustomMinimumSize = Vector2.Zero, Position = new(High - 4, 7), Size = new(High - 14, High - 14) });
+            _beside.Key = "icons/" + value;
+        }
+    }
+
+    public override void _Ready()
+    {
+        if (_isLaid || _icon is not null && !HasName || DrawnSign is not null) return;
+        _isLaid = true;
+        float from = _icon is null ? 14 : High + 2, wide = Words.WidthOf(_name, TextSize.Small, Weight.Bold);
+        Words words = new(_name, TextSize.Small, Weight.Bold) { GivesWay = true, Position = new(from, 0), CustomMinimumSize = Vector2.Zero };
+        words.SetAnchorsPreset(LayoutPreset.FullRect);
+        (words.OffsetLeft, words.OffsetRight, words.OffsetTop, words.OffsetBottom) = (from, -8, 0, 0);
+        AddChild(words);
+        CustomMinimumSize = new(_icon is null ? from + wide + 14 : 200, High);
+        Tip = null;
+    }
+
+    public override void _Draw()
+    {
+        Print look = State switch { PressState.Under => Colours.Under, PressState.Pressed => Colours.Pressed, _ => Colours.Rest };
+        StyleBoxFlat box = Sheet.LookOf(SheetKind.Card, IsOn ? Colours.Ink : HasName ? Colors.Transparent : Colours.Ink.Lerp(Colours.Card, .45f));
+        (box.BgColor, box.ShadowSize) = (IsOn ? Colours.Picked.Lerp(Colours.Card, .35f) : HasName && State == PressState.Rest ? Colors.Transparent : look.Ground, 0);
+        box.SetBorderWidthAll(IsOn ? 3 : 2);
+        DrawStyleBox(box, new(Vector2.Zero, Size));
+        if (DrawnSign is { } sign) Drawn.Of(sign).Stamp(this, new Rect2(0, 0, High, High).Grow(-11), Colours.Ink);
+        DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
+    }
+
+}

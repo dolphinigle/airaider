@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Fort;
 
@@ -8,20 +9,43 @@ namespace Misfits.Game.Fort;
 /// <param name="PerCentimetre">How many points a centimetre of this person has.</param>
 public sealed record Pose(string Key, Rect2 Box, Vector2 Feet, float PerCentimetre)
 {
+    /// <summary>What it needs to breathe.</summary>
+    public required Frame Frame { get; init; }
+
     /// <summary>How large it is when a centimetre is this long.</summary>
     public Vector2 SizeAt(float centimetre) => Box.Size * centimetre / PerCentimetre;
 }
+
+/// <summary>Where the body is, in the points of the pose's box.</summary>
+/// <param name="Held">What is in the hands: from end to end.</param>
+public sealed record Frame(Vector2 Neck, Vector2 Chest, Vector2 Waist, IReadOnlyList<HeldThing> Held);
+
+/// <param name="Stands">It stands on the ground, so it doesn't move with the hand.</param>
+public sealed record HeldThing(Vector2 From, Vector2 To, Vector2 Grip, bool Stands);
 
 /// <summary>Finds a pose by whose it is.</summary>
 public sealed class Figures(Tables tables)
 {
     private sealed record Sheet(float PxPerCm, Dictionary<string, Marks> Poses);
-    private sealed record Marks(float[] Box, float Low);
+    private sealed record Marks(float[] Box, float Low, Dictionary<string, float[]> Points, Item[]? Items);
+    private sealed record Item(float[]? Grip, float[]? Base, float[]? Tip, float[]? Rests);
 
-    public Pose Of(PersonView person)
+    public Pose Of(FigureView person)
     {
         Sheet sheet = tables.Read<Sheet>($"marks/people/{person.Look}");
         Marks marks = sheet.Poses[person.Pose];
-        return new($"figures/people/{person.Look}", new(marks.Box[0], marks.Box[1], marks.Box[2] - marks.Box[0], marks.Box[3] - marks.Box[1]), new(.5f, marks.Low), sheet.PxPerCm);
+        Rect2 box = new(marks.Box[0], marks.Box[1], marks.Box[2] - marks.Box[0], marks.Box[3] - marks.Box[1]);
+        return new($"figures/people/{person.Look}", box, new(.5f, marks.Low), sheet.PxPerCm) { Frame = FrameOf(marks, box.Size) };
+    }
+
+    private static Frame FrameOf(Marks marks, Vector2 size)
+    {
+        // Every sheet has the neck; of three hundred one lacks the chest or the waist.
+        Vector2 neck = Point("neck")!.Value, ground = new(neck.X, marks.Low * size.Y);
+        return new(neck, Point("chest") ?? neck.Lerp(ground, .14f), Point("waist") ?? neck.Lerp(ground, .32f),
+            [.. (marks.Items ?? []).Where(item => item is { Grip: not null, Tip: not null }).Select(item => new HeldThing(At(item.Base ?? item.Grip!), At(item.Tip!), At(item.Grip!), item.Rests is not null))]);
+
+        Vector2? Point(string name) => marks.Points.TryGetValue(name, out float[]? at) ? At(at) : null;
+        Vector2 At(float[] share) => new Vector2(share[0], share[1]) * size;
     }
 }

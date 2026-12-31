@@ -14,7 +14,7 @@ For every screen there is one view: a plain value put together from the modules'
 - **What would change** (dragging somebody, picking a squad, a relic, an upgrade) comes from `If` with the same command the button sends. Never a second formula.
 - **What the player may see beforehand** never comes from dice. End the week? and the week's changes come from Week's `Forecast`.
 - **The view never says why somebody should do something,** it only leads there: a page has a button to the screen that belongs to it (3713).
-- **One value for a thing that stands on many screens** *(Claude's names)*: `UnitCard`, `UnitRow` (Roster, captive list, teaching, 3714), `GoodCard`, `BuildingPlate`, `LootCard`, `QuestNotice`, `RelicCard`, `EffectLine`, `SpokenLine`.
+- **One value for a thing that stands on many screens** *(Claude's names)*: `PersonView` (the card and the row of every list of people, 3714, 4173; as built, it was `UnitCard` and `UnitRow` here), `GoodCard`, `BuildingPlate`, `LootCard`, `QuestNotice`, `RelicCard`, `EffectLine`, `SpokenLine`.
 - **`SpokenLine`, wherever somebody speaks:** who, the text, its expression (one of 19, 3879), and whether it can be heard. The expression gives clip, face and pose. Two ways to play it, and the view says which: **comments beside each other** (paper, special edition, report): all show, one by chance is heard each time the screen is opened, never the same person twice running, a press on a face plays theirs (3890, 3894). **A conversation** (a quest's start, mid-quest, leaving, homecoming): one at a time, in order, each is heard (3891). Which comment is heard is the screen's own chance and stands nowhere.
 - **`Outside`:** the fort's land, season, this week's weather, and the player's flag. Asked by every picture that shows the outdoors or a flag. The hour is the screen's: always day, and one night in about 7 seconds as a week ends.
 - **No Power anywhere** (2414).
@@ -154,6 +154,12 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 - **Achievements stay hidden until the first one is earned, in any game** (3729): the Profile knows.
 - **A quest has one piece of music from its first room to its last** (1837).
 - **AI credit:** packs of $5, $10, $20, $40 and $100, no key of the player's own (3479): [ai-credit.md](../ai-credit.md). The accepted page has three switches for the AI's uses (3476); which kinds of requests hang on which: [Asks](Asks.md).
+
+## As built (`v6/packages/simulation/Views`)
+
+- **`PersonView`:** `reading.PersonView(id)`, `.Roster()` (mercs, then thralls), `.CaptiveList()` (the newest first), all worked out once and kept. It names the room they are shown in: where they work, else the Common Room, a captive the Prison.
+- **Its red stamp** (`StampView`): AWAY (quest, loan, escaped), BUSY (in a lesson), SOLD, LEAVES (gone when the week ends), with the weeks where they are known.
+- **Filters and order** (`Picking`, `PickedBy`): icons of one group add up, groups narrow each other; one trait, people or gender from the funnel; whoever lacks the sorted skill comes last and is pale.
 
 ## Doesn't fit yet
 

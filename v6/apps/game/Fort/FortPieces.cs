@@ -1,5 +1,6 @@
 using System.Text.Json;
 using Godot;
+using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Fort;
 

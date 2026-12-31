@@ -53,8 +53,10 @@ One black and white drawing serves every state, colour and length. All 18 pieces
 
 **`bar`, the top bar's twelve things and its paper, 1 January:** one call. The first version had been cut out of E-0673's concept picture, against point 4191; so they were drawn for the game, with that picture attached for the look only. A fresh look (Haiku): all twelve whole, in order, no letters, the shield empty. `python3 cut_fort.py` puts them into `v6/apps/game/Kit/printed`, together with the nine empty unit cards, which are pieces of their own already (E-0669).
 
+**`people`, the papers of the three kinds of people, 1 January:** one call, no refusal (`prompts/people.txt`, the look of `screens/roster-cards` and `captives-cards`): a merc's form, a thrall's work card, a captive's writ, a paper clip, a wax seal, a blue ring, a red square. A fresh look (Haiku): all seven whole and apart, plain inside, no letters. `python3 cut_people.py` puts them into `Kit/printed`.
+
 ## Next
 
 1. The designer looks later (point 4247): `python3 page.py` makes a page to try the button.
-2. The three PNG originals (`raw/pics`) to the archive with the next `/cleanup`.
+2. The PNG originals (`raw/pics`) to the archive with the next `/cleanup`.
 3. Another piece: a prompt beside the others, its names in `SHEETS` of `cut.py`, then `draw.sh`, `cut.py`, and the files into `v6/apps/game/Kit/drawn/`.

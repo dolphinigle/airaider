@@ -5,7 +5,6 @@ using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
-using Misfits.Media;
 
 namespace Misfits.Game.Gallery;
 
@@ -19,12 +18,13 @@ internal static class KitGallery
 
     /// <param name="views">What to show, with commas between.</param>
     /// <param name="folder">Takes a picture of each into this folder, and ends. Null: shows the first and stays open.</param>
-    public static async void Open(Node on, KitTools kit, IMediaSource media, OpenThings open, Toasts toasts, string views, string? folder)
+    public static async void Open(Node on, KitTools kit, OpenThings open, Toasts toasts, string views, string? folder)
     {
         foreach (string view in views.Split(','))
         {
             open.CloseAll();
-            if (view.StartsWith("fort", StringComparison.Ordinal)) open.Open(FortTrial.Of(kit, media, view, to => toasts.Say(kit, Line.Of("fort-page/not-yet"), Tone.Plain)), Layer.Page);
+            if (view.StartsWith("fort", StringComparison.Ordinal)) open.Open(FortTrial.Of(kit, view, to => toasts.Say(kit, Line.Of("fort-page/not-yet"), Tone.Plain)), Layer.Page);
+            else if (view.StartsWith("people", StringComparison.Ordinal)) open.Open(PeopleTrial.Of(kit, view), Layer.Page);
             else Show(kit, open, toasts, view);
             if (folder is null) return;
             for (int frame = 0; frame < FramesToSettle; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);

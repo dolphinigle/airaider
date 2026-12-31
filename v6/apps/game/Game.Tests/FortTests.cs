@@ -2,6 +2,7 @@ using System.Text;
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Fort;
+using Misfits.Game.Pictures;
 using Misfits.Media;
 using Xunit;
 

@@ -1,0 +1,49 @@
+using Misfits.Core;
+using Misfits.TestCompany;
+using Misfits.Testing;
+using Misfits.Units;
+using Xunit;
+using static Misfits.TestCompany.Company;
+
+namespace Misfits.Views.Tests;
+
+public sealed class PickingTests
+{
+    [Fact]
+    public void FiltersOfOneGroupAddUpAndGroupsNarrow()
+    {
+        TestGame game = New();
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "melee", 5), bob = game.JoinsPlain(Standing.Merc, "cooking", 4), tom = game.JoinsPlain(Standing.Thrall, "melee", 3);
+        game.Hurt(bob, 1);
+        Assert.Equal([ann, bob], Shown(PersonFilter.Mercs));
+        Assert.Equal([ann, bob, tom], Shown(PersonFilter.Mercs, PersonFilter.Thralls));
+        Assert.Equal([ann], Shown(PersonFilter.Mercs, PersonFilter.Melee));
+        Assert.Equal([bob], Shown(PersonFilter.Hurt));
+
+        IEnumerable<Id<Unit>> Shown(params PersonFilter[] filters) => game.Now.Roster().By(PickedBy.Everybody with { Filters = [.. filters] }).Select(person => person.Unit);
+    }
+
+    [Fact]
+    public void WhoLacksTheSkillComesLastAndIsPale()
+    {
+        TestGame game = New();
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "cooking", 9), bob = game.JoinsPlain(Standing.Merc, "smithing", 2), tom = game.JoinsPlain(Standing.Thrall, "smithing", 6);
+        SortBy smithing = new(SortKind.Skill, "smithing");
+        Seq<PersonView> shown = game.Now.Roster().By(new([], smithing));
+        Assert.Equal([tom, bob, ann], shown.Select(person => person.Unit));
+        Assert.Equal([false, false, true], shown.Select(person => person.Lacks(smithing)));
+    }
+
+    [Fact]
+    public void WhoWorksTogetherStandsTogether()
+    {
+        Seq<PersonView> shown = FullFort.New().Now.Roster().By(new([], new(SortKind.Place)));
+        string[] places = [.. shown.Select(person => person.Place?.Name ?? "")];
+        // As often as another place begins, there is a place: none begins twice.
+        Assert.Equal(places.Distinct().Count(), 1 + places.Zip(places.Skip(1)).Count(pair => pair.First != pair.Second));
+    }
+
+    [Fact]
+    public void AFilterIsTurnedOnAndOff() =>
+        Assert.Equal(PickedBy.Everybody, PickedBy.Everybody.Turned(PersonFilter.Idle).Turned(PersonFilter.Idle));
+}
