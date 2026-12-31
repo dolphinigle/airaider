@@ -46,6 +46,7 @@ Picking the fort's place belongs to NewGame; it calls `Settle`, which refuses a 
 | `RollDeal(slot, places, kinds)` → a deal or none | "does a faction bring this?": section 10, rules 14 to 17 | own step for quests; Trade for requests |
 | `OpeningDeals(slot, kinds)` | the works a conflict brings for sure in its first week | the same |
 | `Stamp(deal, id, value, isQuest)` | writes the row in `Deals`: envoy, answer, favour to pay | Trade; for a quest the own ear for `BoardDealt`, since only the dealt card has an id and a budget *(Claude's)* |
+| `WorkAsQuest(relation)` | a conflict's first work comes as a quest: `QuestsWished` of this week adds the card (rule 16) | Trade, when it hears `RelationBegan` and can't bring the work itself |
 | `Pay(id)` | pays a deal's favour. Once | Trade; own ear for a won quest |
 | `GiveFirst(faction, kind)` | hands out the reward that waits, or marks "may raid us", or guarantees their quest this week | Events |
 | `BeginRelation(relation)`, `EndRelation(relation)` | the war starts, is over | Events |
@@ -187,7 +188,7 @@ The 90 events' words: "hates us" Hostile, "cold" Cold, "friendly" from 10, "trus
 9. **The gift lane fills by what the decay is worth, less the unit lane's share.** A week: decay × 0.5 WP − share, never below 0; the share is 0.385 / 0.9 / 1.87 / 3.85 by unit step. The favour is read after this week's decay. (1239) *Test:* favour 71.50: decay 23.99, worth 12.00 WP, less 0.385 = 11.61 WP this week.
 10. **A gift is 8 weeks of its step's WP, 10% more or less by dice:** 9 / 18.27 / 38.5 WP a week. Its loot is worth 10 gold a WP. (382, 384; `value`, `valueWeeks`, `P.loot.variance`) *Test:* step 40: 9 × 8 = 72 WP on average, 720 gold of loot. At 11.61 a week and a first gift half full (rule 12) it comes in the 4th week.
 11. **What the unit lane brings is settled when it is started, and hidden.** While the people's search blueprint is missing: 90% that. Else at step 1,000, while the T5 blueprint is missing: 90% that. Else a unit. Its star is the best of n throws of the Inn's table, at least 2★; n = the step's favour × 0.5 × 1.2 = 12 / 48 / 192 / 600. (399, 1572 to 1577) A blueprint that waits for its event counts as sent.
-    **Recruit or captive is settled when it is given:** 2 to 1; 5 to 1 for a recruit lean, 2 to 5 for a captive lean; always a recruit while no Prison stands. It is of their people for sure, leans to their traits and backgrounds, Lv 6 / 11 / 16 / 21. (428, 429; v5 `unitKind`, `deliverReward`)
+    **Recruit or captive is settled when it is given:** 2 to 1; 5 to 1 for a recruit lean, 2 to 5 for a captive lean; always a recruit while no Prison stands. It is of their people for sure, leans to their traits and backgrounds; a captive is Lv 6 / 11 / 16 / 21, a recruit starts at Lv 1 as from anywhere (Finds, rule 16). (428, 429; v5 `unitKind`, `deliverReward`)
 12. **The first reward of each lane starts half full.** (1299; `headStart`) *Test:* the first unit comes after 6 weeks at 20 or more, the next after 12.
 13. **A blueprint is for good.** A people's: the Inn's and the Captive Market's notices can ask for that people. A building's: its T5 upgrade may be bought at tier 4. (1306, 368, 981)
 
@@ -202,7 +203,7 @@ The 90 events' words: "hates us" Hostile, "cold" Cold, "friendly" from 10, "trus
 | Trade | Trade war | Trade alliance | requests for goods, for a relic |
 | Intelligence | Cold war | Spy alliance | loans, captives bought |
 
-16. **In a conflict's first week one of its works comes for sure.** If the Contracts Office can't bring it (not built, or not that kind), it comes as one more quest card of the week's first difficulty (Quests' `AddCard`), at the level of the week's quests (`WorldLevel`). (1333, 1444)
+16. **In a conflict's first week one of its works comes for sure.** If the Contracts Office can't bring it (not built, or not that kind), Trade says so by `WorkAsQuest`, in the same step in which it hears that the conflict began (38), and it comes as one more quest card of the week's first difficulty (Quests' `AddCard`), at the level of the week's quests (`WorldLevel`). (1333, 1444)
 17. **The first board with an Embassy has a faction's quest for sure;** from one that brings work, else from the one that likes us most. **So has the week of a faction's `quests` event.** (1410, 1657) One card can be both.
 17a. **"All quests come from one faction"** (an event, 3989): every ordinary card dealt this week is a deal with them, whatever our favour, instead of rule 14; rules 18 to 21 hold for each. Cards that stand from before, threats, and requests stay as they are *(Claude's)*. *Test:* four cards to deal, a nightmare from last week stands: all four are the Elves', the nightmare is nobody's.
 18. **A faction's quest leans to its people:** the skills its checks ask for weigh 5 times as much, its loot comes from its own table. **Fought against:** in a War the other side's people; else never its own. (402, 429, D-1219; v5 `quest/board.ts:432`)

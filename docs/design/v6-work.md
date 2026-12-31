@@ -8,16 +8,16 @@
 2. **Tests first,** from the page's part 10: each rule with its worked example. A rule without a test counts as not built.
 3. **Then the module:** state, commands, facts, values, steps. Then its page in the text game. Its screens are tasks of their own.
 4. **Only its own folder.** Whoever needs a new call of another module asks for it by a line on that module's page; its owner builds it. Nobody writes into a neighbour.
-5. **Finished** means: every check of v6-build.md section 11 that exists by then passes, the full fort included; the task's own proof stands; the page says what the code does; the task's row here says *done*.
+5. **Finished** means: the code is easy to maintain, by v6-foundations.md section 0 (4073); every check of v6-build.md section 11 that exists by then passes, the full fort included; the task's own proof stands; the page says what the code does; the task's row here says *done*.
 6. **After the last task of a step** a fresh reader looks at the whole structure, and the next step waits for it. From step 3 on Claude plays the game after each step.
 
 **A module's task is too big for one session** when its page has more than about thirty rules; those are cut below (Units, Fort, Work, Needs, Relations, Fight, Quests, Events, Records).
 
-**What stands in for what isn't there yet.** Lower modules never need higher ones, so there is no stand-in inside the rules. For playing and for the full fort, one test script makes up three things until their task comes: **the start** (it founds a test company until 7.1), **Prestige** (it sets what is held, the manpower limit and the level of the world until 6.5; else End Week would refuse a full fort, and no upgrade that costs Prestige could be bought), and **the front page of a week** (none until 6.6).
+**What stands in for what isn't there yet.** Lower modules never need higher ones, so there is no stand-in inside the rules. For playing and for the full fort, one test script makes up what is missing until their task comes: **the start** (it founds a test company until 7.1), **Prestige** (it sets what is held, the manpower limit and the level of the world until 6.5; else End Week would refuse a full fort, and no upgrade that costs Prestige could be bought), and **the front page of a week** (none until 6.6). It also makes the captives and recruits of step 4, since Finds comes in 5.4.
 
 ## 2. Step 2: the core
 
-One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
+One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's menu, save and load wait for 2.4 and 2.6).
 
 | | Task | Read | Done when |
 |---|---|---|---|
@@ -26,11 +26,11 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 | 2.3 | **Core, the languages:** bonus, effect, condition (`Told`, `AnyOf`, `Not`), cost, line | foundations 4; content 3 | the example rows of v6-content.md part 3 are read and carried out with made-up words |
 | 2.4 | **Saving and playing again:** save any state, load it, replay a seed with its commands | build 9 | saved, loaded, replayed: the same state, byte for byte |
 | 2.5 | **Content:** the reader, the layers, the check | content 1, 6 | each kind of fault in part 6 is found with file and line; nothing else is reported |
-| 2.6 | **Session:** command after command, slow answers beside the game, Profile, Desk, outbox | foundations 6; ai 3 | a slow answer that comes too late is thrown away; a save made meanwhile is whole |
+| 2.6 | **Session:** command after command, slow answers beside the game, Profile, Desk, outbox | foundations 6; ai 3 | a slow answer that comes too late is thrown away; saving is refused while a week plays |
 | 2.7 | **The text game:** one printer for all views, buttons with numbers, previews | screens 5 | the made-up module can be played whole |
-| 2.8 | **The app and the Kit, first part:** `Screen`, words, paper, button, list, popup, dialog, tooltip ...; menu, save, load, an empty Options box | screens 3 "First", 4 | the page that shows every piece in every state stands beside the accepted pictures, also in the long made-up language |
-| 2.9 | **Pictures and sounds:** `sets.json`, packer, loader, sound player | media 3, 4, 5, 7 | **the twelve measurements of v6-media.md part 7 are made,** on this PC and on one with built-in graphics, and the open choices there are settled in that page |
-| 2.10 | **The Windows starter, and version numbers** (C44): every build has its number, in the game, in each save and error report | build 9, 10a | one command here, and the designer's other PC has the new build |
+| 2.8 | *First the pieces of C37 it needs are drawn on Codex (4072), one shown before the rest.* **The app and the Kit, first part:** `Screen`, words, paper, button, list, popup, dialog, tooltip ...; menu, save, load, an empty Options box | screens 3 "First", 4 | the page that shows every piece in every state stands beside the accepted pictures, also in the long made-up language |
+| 2.9 | **Pictures and sounds:** `sets.json`, packer, loader, sound player | media 3, 4, 5, 7 | **the twelve measurements of v6-media.md part 7 are made,** on this PC and on the designer's Windows PC (4072), and the open choices there are settled in that page |
+| 2.10 | **The Windows starter, and version numbers** (C44): every build has its number, in the game, in each save and error report | build 9, 10a | one command here builds the Windows and the Linux game (4071), and the designer's other PC has the new build |
 | 2.11 | **The lag test:** a script that plays and measures every frame | build 1 | it catches a pause of 20 ms put in on purpose |
 | 2.12 | **The hardest picture first:** the fort with its paper sheets, still, with real art | concept-art "The fort screen" | a fresh look finds no difference that matters; the designer sees it |
 | 2.13 | **The made-up module through everything** | | v6-build section 12, step 2; then it is deleted |
@@ -43,16 +43,16 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 
 | | Task | Beside | Done when |
 |---|---|---|---|
-| 3.1 | **Converters 1 to 4** (names, goods and recipes, buildings and upgrades, units), **abilities, styles, items and relics of 5, the looks (7), the people's voices and sounds of 8, names, life stories and lines of 9,** and the balance numbers of these | | their proofs in v6-content.md part 5 |
+| 3.1 | **Converters 1 to 4** (names, goods and recipes, buildings and upgrades, units), **abilities, styles, items and relics of 5, the looks (7), the people's voices and sounds of 8, names, life stories and lines of 9,** and the balance numbers of these. **The row types of these tables are written here,** since a file's form is made from its type; a word of all-words.md whose module isn't built yet (`QuestGold` on a trait) gives yellow, not red. **And v5 writes its lists once,** all that the tasks below compare with, by one script | | their proofs in v6-content.md part 5 |
 | 3.2 | **Calendar, Stock** | 3.3 | their pages' tests; v5's lists of spoiling |
 | 3.3 | **Asks** | 3.2 | a year of requests unanswered, answered badly, answered late: no text empty |
 | 3.4 | **Units I:** making somebody, standing, joining and leaving, `Unmet`, names, archetypes, looks | 3.5 | v5's lists for a thousand people made; a child of two mercs rolled into a ticket, and made from it with everything on it at 100% |
 | 3.5 | **Fort I:** ground, rooms, tiers, building, moving, taking away | 3.4 | every building can be reached from the start by the tree |
 | 3.6 | **Units II:** XP, levels, stars, traits, injuries, what the player may change | 3.7 | the page's tests |
 | 3.7 | **Fort II:** upgrades, toggles and undoing, tiles, decorations' slots | 3.6 | the page's tests; Prestige set aside and given back |
-| 3.8 | **Work I:** seats, beds, who is away and why, manpower | 3.10 | somebody away keeps the seat; a child without a bed |
+| 3.8 | **Work I:** seats, beds, who is away and why, manpower | | somebody away keeps the seat; a child without a bed |
 | 3.9 | **Work II:** what is made, order of buildings, Auto | 3.10 | v5's lists for whole weeks of goods |
-| 3.10 | **Items, Relics** | 3.8, 3.9 | the pages' tests |
+| 3.10 | **Items, Relics** (after 3.8: Relics asks Work for the holder's job) | 3.9 | the pages' tests |
 | 3.11 | **Needs I:** goods to people, hunger; **II:** Morale, Terror, moods, wages | | v5's lists; the reason of every number adds up to it |
 | 3.12 | **Week:** the list of steps, End week, the forecast | | the forecast and the real week agree wherever no dice fall |
 | 3.13 | **The full fort,** made by a script | 3.12 | the lag test runs on it with every change from here on |
@@ -83,11 +83,11 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 | 5.2 | **Fight I:** the course of a fight, jumping from action to action | 5.4 | v5's lists of single fights |
 | 5.3 | **Fight II:** abilities, mods, enemy kinds, battle items; the record of blows | 5.4 | every ability and mod has a test; the record alone is enough to play the fight again on a screen |
 | 5.4 | **Finds** | 5.2 | loot over many pulls meets its shares |
-| 5.5 | **Quests I:** places, board, squad, packing | after 5.4 | the page's tests |
+| 5.5 | **Quests I:** places, board, squad, packing | after 5.3, 5.4 | the page's tests |
 | 5.6 | **Quests II:** the walk, checks, curios, wounds, prizes, what lies on the quests | after 5.3 | a recorded walk is the same in both games |
 | 5.7 | **Quests III:** the success chance, Auto | after 5.6 | within its limits of time on the full fort; near the truth of a thousand real walks |
 | 5.8 | **The effects** (v6-media.md part 6; the marks of B32 and B35 by the media tool)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
-| 5.9 | **Playback:** leaving, rooms, fight, homecoming, skipping, sound, music, voices | after 5.6 | watched, skipped and loaded in the middle: the same end |
+| 5.9 | **Playback:** leaving, rooms, fight, homecoming, skipping, sound, music, voices | after 5.6 | watched, skipped, or closed in the middle and played again: the same end |
 | 5.10 | **Screens:** quest board, squad, battle items, mid-quest, with Skip battle and Skip quest; War Room, Arsenal | 5.9 | beside their pictures |
 | 5.11 | **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
 | S3 | The AI's quest lines, recruits and attacks join the game | | the game with the server pulled out in the middle of a week |
@@ -96,7 +96,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 
 | | Task | Beside | Done when |
 |---|---|---|---|
-| 6.1 | **The rest of 9, and 10 and 11** without the decorations**;** conditions of 86 epithets, 171 goal steps and 369 queued events written by hand from their sentences | | every one can happen, by the check |
+| 6.1 | **The rest of 9, and 10 and 11** with the decorations (goals and the start give them out)**;** conditions of 86 epithets, 171 goal steps and 369 queued events written by hand from their sentences | | every one can happen, by the check |
 | 6.2 | **Factions** | 6.1 | the page's tests; wars and pacts over many years |
 | 6.3 | **Trade** | after 6.2 | the page's tests |
 | 6.4 | **Epithets** | after 6.3 | each of the 106 earned once by a made-up deed |
@@ -104,7 +104,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 | 6.6 | **Events I:** the queue, the draw, the cast, `StillDue`; **II:** effects that last, raids, debts, escapes | after 6.5 | a thousand years of events: shares by star and side as asked; nothing impossible shown; **the family's whole chain once more, now with the real events** |
 | 6.7 | **Records I:** history, report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week |
 | 6.8 | **Screens:** report, newspaper in all its forms, calendar | after 6.7 | beside their pictures |
-| 6.9 | **Screens:** Embassy, world map, Market, Contracts Office, side quests | after 6.3 | the same |
+| 6.9 | **Screens:** Embassy, world map, Market, Contracts Office, side quests; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
 | 6.10 | **Screens:** Prestige menu, a new tier, the Prestige buildings | after 6.5 | the same |
 | S4 | The AI's events, comments, epithets, tiers | | as S3 |
 
@@ -118,11 +118,11 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 | 7.2 | **Goals' screens, achievements, Journal** | every goal can be finished in the full fort's game or is marked as later |
 | 7.3 | **Options** (orientations, men or women in the pictures, the AI's switches, the rooms' shading: C27, C48), saves, credits, the help of an error report | an error made on purpose is played again from its report |
 | 7.4 | **Drawing and voices** (S5: part 7, D, E, F): Character whole, AI credit | a look drawn, kept, thrown away, saved; a voice too |
-| 7.5 | **Weather, seasons, night, ships and birds (C21); decorations with their converter and Decorate (C41); animations (C12)** | beside their notes; no lag |
+| 7.5 | **Weather, seasons, night, ships and birds (C21); decorations on the screen and Decorate (C41); animations (C12)** | beside their notes; no lag |
 | 7.6 | **Balance** (v6-todo C25) | [balance.md](balance.md)'s own proofs |
 | 7.7 | **All content in:** what was still growing (converters run once more), the gap B48, every finished picture in its pack (C28), last words of the screens | the check is green, no yellow without a reason |
 | 7.8 | **Older saves open; packs as Steam wants them** | a save of an older build; one changed picture sends under 5 MB |
-| 7.9 | **Steam** (S6: part 7, G; C31, C32)**:** account, sign-in, payment, page, trailer, demo, the questions on AI and age, terms and privacy policy | a real purchase of our own |
+| 7.9 | **Steam** (S6: part 7, G; C31, C32)**:** account, sign-in, payment, page, trailer, demo, the questions on AI and age, terms and privacy policy | a real purchase of our own; the game starts from Steam on Windows and on Linux |
 | 7.10 | **Testers play** | the designer says it is good |
 
 **The account at Steam takes weeks,** so its papers begin when step 3 does.

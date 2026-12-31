@@ -4,6 +4,8 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 
 > **v6 is the production game.** Write v6 from scratch for the Steam release, system by system, with no vertical slice (D-1103 point 3842): [how v6 is built](docs/design/v6-build.md). The prototype shortcuts below apply to v5 work. See the [v6 architecture decision](docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md).
 
+> **The designer's first message in a fresh session is "go": read [docs/v6-go.md](docs/v6-go.md) and begin building v6** (D-1103 point 4079).
+
 > **v6 soundtrack work:** [music authoring and playback guide](v6/tools/music/README.md) (catalog, licensing, mastering, adding terrain or named-site music, export check).
 
 > **v6 sound effects:** [the core document](docs/design/sound.md) (interface and content apart), then the [v6 sound guide](v6/tools/sound/README.md) (the data, the files, carrying v5's changes over).

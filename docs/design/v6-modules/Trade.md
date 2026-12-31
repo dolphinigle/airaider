@@ -74,7 +74,7 @@ Trade forbids from above: training, converting, moving or dismissing somebody pr
 | `RelicHandedOver` | relic, gold |
 | `MarketShuts`, `MarketOpens` | the week; said 3 weeks ahead, by `DealRequests` |
 
-**Hears from below:** `UnitLeft`, `RelationBegan` (its first work, Factions rule 16), `BuildingBuilt` (the office deals at once; the dealing is an `Unseen` part of it). Trained captives need no ear: `SalesDone` looks at everybody who is fully trained and aimed at or marked "sell" (Captives' `IsTrained`, `MarkOf`).
+**Hears from below:** `UnitLeft`, `RelationBegan` (its first work, Factions rule 16: it settles at once whether the office can bring it in `DealRequests`; if not, it calls Factions' `WorkAsQuest`), `BuildingBuilt` (the office deals at once; the dealing is an `Unseen` part of it). Trained captives need no ear: `SalesDone` looks at everybody who is fully trained and aimed at or marked "sell" (Captives' `IsTrained`, `MarkOf`).
 
 ## 6. Numbers others may raise
 
@@ -106,7 +106,7 @@ Trade forbids from above: training, converting, moving or dismissing somebody pr
 |---|---|---|---|
 | `SalesDone` | goods go, captives and relics leave, gold comes, favour is paid | the week's work and training (`ClassroomTrains`), so a captive ready this week still goes | loot was drawn when dealt, so no |
 | `LoansPaid` | gold, loot, skill XP; the request is done | everybody's XP for the week | no |
-| `RequestsLapse` | those whose last week this was go | next week begins | no |
+| `RequestsLapse` | those whose last week this was go | the old week's end, before Records' `CloseWeek` | no |
 | `DealRequests` | each empty place gets one | Quests has its board; Events has opened the week | yes |
 
 `SalesDone` and `LoansPaid` are home steps: the forecast shows the gold. The week's work comes before `SalesDone`, so goods set aside can't be used up by it; and what this week makes can't be promised yet.
@@ -158,7 +158,7 @@ Every worked example is worked out by hand from v5's code and numbers. The peg i
 **Selling, and End week**
 
 18. **Goods, captives and relics leave at End week, the gold comes then, and until then all can be taken back.** The goods are set aside at once. (2221) *Relics: Claude's, as the same kind of request.* *Test:* 45 of 50 bread promised: 5 are free; taken back, 50 are.
-19. **A captive ready this week and aimed at a request is handed over the same End week;** one marked "sell" is sold at its whole price if a Captive Market stands. A request comes first. (1669, 1681; `hallWeek`)
+19. **A captive ready this week and aimed at a request is handed over the same End week;** one marked "sell" goes to an open request that it fits and that pays more, without being aimed at it (3459; Captives, "Train, then sell"), else it is sold at its whole price if a Captive Market stands. A request comes first. (1669, 1681; `hallWeek`)
 20. **If the lent merc has left the company before the pay,** nothing is paid and the request is over. (v5 `resolveContracts`) Dismissing them is refused while they are lent (section 4), so only something else can take them.
 21. **A request has no text:** it shows who asks, what, what for. (2598)
 22. **Work asked by a fact comes at once:** when the office is built in the middle of a week, its places are filled that week. (v5 `dealBoard`)

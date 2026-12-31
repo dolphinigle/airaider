@@ -119,7 +119,7 @@ Moods whose weeks are over are cleared in step 3, after they were read.
 | Entertainment, Common Room | smokeleaf, games | art, pipeweed | sweet resin, books, figurines | opium, fine art, tomes |
 | Quarters, Dormitory | hides, planks | furniture | cushions, velvet | luxury furniture, armour |
 
-The five in bold are **basic.** Quarters has besides, from tier 2, each merc's own comfort.
+The five in bold are **basic.** Quarters has besides, from tier 2, each merc's own comfort. **Whoever becomes a merc during End week gets theirs from the next week on** *(Claude's):* they are dealt `Unseen`, so no amount of this week may hang on them, or the forecast and the week would differ.
 
 **Thralls' needs:** Food (Thrall Mess), Discipline (Discipline Yard), Wellbeing (Captive Yard): 2, 4, 4 and 4 items a tier. The two of tier 1 come with the building: vegetables and water; wood and flax; herbs and rags. The rest: `ledger.json`, `dreads`.
 

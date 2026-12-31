@@ -197,7 +197,7 @@ Every worked example is worked out by hand from the code, the list and its numbe
 
 **How much**
 
-11. **1★ to 5★ are worth 3 / 6 / 12 / 25 / 50% of the company's week.** The week C in WP: 11 / 85.5 / 283.5 / 859 at level 3 / 9 / 14 / 19 and between them along straight lines on a log scale (v5 `list/give.ts` `companyWeekAt`); the level is that of the world. Gold × 10; goods ÷ the good's value; favour ÷ 0.5. *Test:* level 9: 1★ gold 85.5 × 3% × 10 = 25.65, so 26; 2★ favour 5.13 ÷ 0.5 = 10; 2★ goods 5.13 ÷ 0.19 = 27. Level 14: 3★ gold 340.
+11. **1★ to 5★ are worth 3 / 6 / 12 / 25 / 50% of the company's week.** The week C in WP: 11 / 85.5 / 283.5 / 859 at level 3 / 9 / 14 / 19 and between them along straight lines on a log scale, as a table of one row a level in content (v5 `list/give.ts` `companyWeekAt`); the level is that of the world. Gold × 10; goods ÷ the good's value; favour ÷ 0.5. *Test:* level 9: 1★ gold 85.5 × 3% × 10 = 25.65, so 26; 2★ favour 5.13 ÷ 0.5 = 10; 2★ goods 5.13 ÷ 0.19 = 27. Level 14: 3★ gold 340.
 12. **What acts for a time has a size by star,** below. *(The table worked out in v5 from rule 11's shares; it stands, 3863. About 30 new texts from 3★ up say "this week" where the effect lasts longer: the words are to be mended, C46.)*
 
 | | 1★ | 2★ | 3★ | 4★ | 5★ |

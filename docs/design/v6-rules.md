@@ -37,7 +37,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A thrall’s first archetype decides its disposition: what being locked up does to that person.** The player can still change it. Perfectly trained and Seasoned come only that way. *v5: Another table; all ten dispositions made by captivity, but Brainwashed, came only by the player.* (3813, 3817)
 - **New dispositions: Protector (speaks up for the other thralls, takes the blame), Snitch (tells on them), Oathbound, Repentant, Seasoned. Captured noble is now Still in charge: acts as if you were the thrall. Willing is out.** (2776, 2777, 3813)
 - **Broken will, Gagged defiant and Gagged obedient are out of the game, with every picture drawn as Broken will. Brainwashed is a spell, for mercs and thralls alike: magic holds the mind. A thrall is asleep underneath; on a merc the old spell is wearing thin.** Nothing says how a mind was broken or trained to it. (4044, 4047)
-- **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps: None, Fewer, Default, More and Lots, for each orientation. *v5: Fixed.* (436, 3739) A change counts only for people who come later. (3847)
+- **A setting chooses how common each sexual orientation is, in plain steps such as Default, More and Lots. The player never types a percentage.** The steps, for each orientation: Almost none, Far fewer, Fewer, Default, More, Lots, Extreme (a hundredth, a tenth, a third, as usual, 3, 10 and 100 times as common). *v5: Fixed.* (436, 3739, 4077) A change counts only for people who come later. (3847)
 - **The player can see who likes whom, on the unit’s page or in a popup of it: friends, rivals, lovers, family, and how they feel about each other: one opinion, the same both ways (3863). The model is RimWorld’s social list.** Read only. *v5: Nowhere in one place.* (3845, 4035)
 - **A captive says one line when revealed, by the personality they would have as a thrall, their main skill or fighting style, and their gender.** *v5: Captives are silent.* (3847, 3899, 3902)
 - **A merc has one or two archetypes, and their order matters: the first one is the dominant one.** So A × B is another person than B × A, with another name. The first gives the voice and the lines *(Claude’s reading)*. *v5: The AI picks the one that leads the voice; the order means nothing.* (3793)
@@ -97,6 +97,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Enemies have 20 classes: Berserker, Artillerist, Summoner and Monk are new, the Witch is the Witch / Shaman. Each kind has 16 of them, and its common classes come twice as often as its rare ones.** *v5: 16 classes, every kind has all, common ones three times as often.* (2262, 4060; [enemy-types.md](enemy-types.md))
 - **The success chance shown before a quest is worked out for the squad that fits that quest, and it counts the skill checks. It must be cheap to work out and never cause lag.** An estimate is enough: neither the squad nor the number has to be the best possible. “Auto” sends that same squad, so the card and the button agree. *v5: The strongest squad by Power, all checks passed. It lags.* (3125, 3740, 3749)
 - **A weapon’s sweep goes the way marked in the picture’s data, usually over the head, never simply the shorter way round.** (3954; [particles.md](particles.md), “Which way a swing goes”)
+- **A quest’s checks are dealt without looking at who could pass them.** Which skill is asked hangs on the curio, the faction and chance only. *v5: Leans to skills the squad can pass, and deals a Gate again that it would likely fail.* (4074, replaces 1064)
 - **There are two buttons: “Skip battle” skips the battle being watched, “Skip quest” goes to the end of the quest.** *v5: Only the second.* (3507, 3740)
 - **A faction’s envoy speaks to the squad when its quest starts, and one merc answers.** The quests that ordinary people give have no envoy, so they start without this. (3712, 3722)
 
@@ -150,6 +151,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Hanging cloth sways: flags, sails, washing. Curtains and chains never do. The wind indoors is faint at most; light outdoors, breeze where it is windy, strong in a windstorm. On people only what is big and hangs free: a tail, a cape, long loose hair.** (3901, 3906, 3921)
 - **The Gate has no painted flags: the player's flag hangs there.** (3908)
 - **Through the Gate and the Port the player sees the real weather, hour and season.** (3916, 3927)
+- **The game can be saved only on the fort’s own screen,** not while a quest or the end of a week is playing. (4074)
 
 ## Already in v5, and staying
 

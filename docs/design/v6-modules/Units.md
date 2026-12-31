@@ -58,7 +58,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Part `Names`:** every name used in this game. It holds those who left, kin, envoys and leaders too, so none ever returns (D-1186).
 
-**Part `PeopleSettings`:** the five steps of each orientation (None, Fewer, Default, More, Lots; 3739), and `Shown`: men, women or both in the game's pictures (273, 3845). In the state and not in the profile, because both change what is rolled. *(Claude's)* `Shown` stands here and not in Quests, which only reads it for its curios and enemies: a child's gender needs it too, and Units can't ask Quests.
+**Part `PeopleSettings`:** the seven steps of each orientation (Almost none, Far fewer, Fewer, Default, More, Lots, Extreme; 4077), and `Shown`: men, women or both in the game's pictures (273, 3845). In the state and not in the profile, because both change what is rolled. *(Claude's)* `Shown` stands here and not in Quests, which only reads it for its curios and enemies: a child's gender needs it too, and Units can't ask Quests.
 
 Not here: Morale, wage, hunger (Needs); job, bed, away (Work); relic (Relics); Obedience (Captives); friends and love (Relations); epithets (Epithets); the card of somebody who left (Records).
 
@@ -256,7 +256,16 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 9. **Attack:** a move of the skill's class; how many mods by the star (`P.fight.modOdds`: *3★: 2, 3 or 4 at 55, 40, 5%*); at most one passive (+1 attribute) and one element. Magic has an element always. The style fits race and background: Natural weapons only wolfkin, catfolk, dragonkin; Beast form only humans, elves, orcs.
 10. **Body traits:** 0, 1, 2 or 3 at 70, 25, 4, 1% (2914), each another attribute; a looks one is *Very* in 25%. Tall and Short are not among them: step 14.
 11. **Mark** 40%. **Personality** 1, 2, 3 at 25, 50, 25%, never both ends of a pair. **Mood** 30%.
-12. **Orientation:** Straight 90, Bisexual 5, Gay 4, Asexual 1 (437), changed by the settings, for later people only (3847).
+12. **Orientation:** Straight 90, Bisexual 5, Gay 4, Asexual 1 (437), changed by the settings, for later people only (3847). **Seven steps** (4077): each share is multiplied by its step, then the four are weighed against each other, so they always make 100 together and none can pass it. In whole numbers: weight = share × 3, 30, 100, 300, 900, 3,000 or 30,000. What a step gives with the other three on Default, in a hundred people:
+
+    | | Almost none (1/100) | Far fewer (1/10) | Fewer (1/3) | Default | More (× 3) | Lots (× 10) | Extreme (× 100) |
+    |---|---|---|---|---|---|---|---|
+    | Straight | 8.3 | 47.4 | 75 | 90 | 96.4 | 98.9 | 99.9 |
+    | Bisexual | 0.1 | 0.5 | 1.7 | 5 | 13.6 | 34.5 | 84 |
+    | Gay | 0.04 | 0.4 | 1.4 | 4 | 11.1 | 29.4 | 80.6 |
+    | Asexual | 0.01 | 0.1 | 0.3 | 1 | 2.9 | 9.2 | 50.3 |
+
+    *Test:* Gay on Lots, the rest Default: 12,000 of 40,800, so 29.4%. All four on the same step, whichever: as Default.
 13. **Archetype:** one that has two of their traits; if none, one that has one. Never one that clashes or has the opposite of a trait of theirs. Traits are not rolled again (3817, 3830). *Proud and Zealous: "aesthete" can come. Humble and Zealous: it can't.*
 14. **Look** (3980): below, "Which look". Body type, height and sounds come with it; the height gives Tall or Short.
 15. **Voice** of the first archetype, for a captive or thrall of the disposition. **Life story:** one of the two, by dice.
