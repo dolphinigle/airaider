@@ -16,14 +16,6 @@ internal enum Counted { Epithets, EnemiesBeaten, PlacesWon, CuriosMet, GoodsMade
 /// <summary>How many of those who retired it keeps track of, at each tier.</summary>
 internal sealed record KeepsRetired(Seq<int> ByTier) : Ability;
 
-// Finds
-internal sealed record FindsRecruits : Ability;
-internal sealed record FindsCaptives : Ability;
-/// <summary>A notice that asks for one skill.</summary>
-internal sealed record AsksForSkill : Ability;
-/// <summary>A notice that asks for peoples and genders, and how surely one of them comes.</summary>
-internal sealed record AsksForPeople(Share Surely) : Ability;
-
 // Quests
 internal sealed record OpensBoard : Ability;
 internal sealed record OffersQuests(Key<Difficulty> Difficulty) : Ability;

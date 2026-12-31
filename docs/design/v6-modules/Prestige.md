@@ -70,7 +70,7 @@ Effect: none. **Conditions:** `TierAtLeast` (the tier reached now; Events' "famo
 | Work's `Effectiveness` of the building | rule 12, one bonus for each of the ten buildings | the building stands |
 | Work's `Manpower`, basis 5 | the manpower of the rungs that count, rule 6 | always |
 | Needs' `Morale` of a merc, `Terror` of a thrall, above 0 | times held / in use | short, no grace |
-| Quests' `WorldLevel`, basis 1 | the tier − 1 | always |
+| Finds' `WorldLevel`, basis 1 | the tier − 1 | always |
 
 ## 7. Worked out
 

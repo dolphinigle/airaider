@@ -2,6 +2,7 @@ using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
+using Misfits.Finds;
 using Misfits.Needs;
 using Misfits.Relations;
 using Misfits.Relics;
@@ -45,11 +46,13 @@ internal static class Order
         Home(TrainingModule.LessonsPay),
         Home(TrainingModule.LessonsEnd),
         Home(UnitsModule.LeaversGo),
+        Home(FindsModule.WaitingLeave),
         Home(StockModule.GoodsSpoil),
         Hidden(new("the week is over", change => change.Tell(new WeekEnded(change.Now.Week())))),
         // The next one
         Hidden(CalendarModule.WeekTurns),
         Hidden(WorkModule.EndDuties),
+        Hidden(FindsModule.NewcomersCome),
         Hidden(new("a week begins", change => change.Tell(new WeekBegan(change.Now.Week())))),
         Hidden(AsksModule.OldOnesClose),
     ];

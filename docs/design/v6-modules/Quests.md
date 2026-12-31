@@ -104,7 +104,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 | `Stat` | Basis | Limits | Who raises it today |
 |---|---|---|---|
-| `WorldLevel` | 1 | at least 1 | Prestige: the tier held (1603) |
+| (`WorldLevel` stands in [Finds](Finds.md) part 6: finds need it too) | | | |
 | `BoardCards` | 3 | | War Room from tier 2: 4 |
 | `Reward` (whom: quest) | the budget, rule 10 | | own conditions (rule 7); Events (this week's quest is harder and pays more). The War Room's Effectiveness is in the basis |
 | `QuestGold` (whom: quest) | 100% of the gold brought home | not under 0 | each Charisma point of the squad from 10: 1%; Greedy +5%, Temperate −5%; own conditions (rule 7); Events (this week's quest pays more or less) (`chaGold`, `traitGold`) |

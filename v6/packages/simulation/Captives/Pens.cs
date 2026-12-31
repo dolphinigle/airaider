@@ -15,14 +15,11 @@ public static class Pens
     /// <summary>In gold, once they obey.</summary>
     public static Amount PriceOf(this Reading reading, Id<Unit> unit) => reading.PriceOf(reading.StarOf(unit));
 
-    public static Amount PriceOf(this Reading reading, Star star) => reading.The<CaptiveNumbers>().Prices[star.Place()];
+    public static Amount PriceOf(this Reading reading, Star star) => reading.The<CaptiveNumbers>().Prices[star.Place];
 
     /// <summary>As every list shows them: the newest first, and of those the dearest.</summary>
     public static Seq<Id<Unit>> NewestCaptives(this Reading reading) => reading.Captives()
         .OrderByDescending(unit => reading.Unit(unit).StandingSince).ThenByDescending(reading.PriceOf).ThenBy(unit => unit).ToSeq();
-
-    /// <summary>In a row with a number for each star, from 1 to 5.</summary>
-    internal static int Place(this Star star) => star.Halves - Star.Lowest.Halves;
 
     internal static bool IsOnTheRun(this Reading reading, Id<Unit> unit) => reading.WhyAway(unit) == DutyKind.Escaped;
 

@@ -1,0 +1,21 @@
+[
+  {"key": "add-craft-skill", "holds": {"HoldsItem": {"item": "add-craft-skill"}}},
+  {"key": "add-fighting-skill", "holds": {"HoldsItem": {"item": "add-fighting-skill"}}},
+  {"key": "attribute-trade", "holds": {"HoldsItem": {"item": "attribute-trade"}}},
+  {"key": "book-of-any-skill", "holds": {"HoldsItem": {"item": "book-of-any-skill"}}},
+  {"key": "book-of-random-skill", "holds": {"HoldsItem": {"item": "book-of-random-skill"}}},
+  {"key": "captive", "holds": {"HoldsUnit": {"as": "captive", "rarities": ["common-plus", "uncommon", "uncommon-plus", "rare", "rare-plus", "epic", "epic-plus", "legendary", "legendary-plus"]}}, "needs": [{"BuildingStands": {"building": "prison"}}]},
+  {"key": "chest", "holds": {"HoldsChest": {"found": [{"rarity": "common-plus", "stars": [1]}, {"rarity": "uncommon", "stars": [1.5]}, {"rarity": "uncommon-plus", "stars": [2]}, {"rarity": "rare", "stars": [2.5]}, {"rarity": "rare-plus", "stars": [3]}, {"rarity": "epic", "stars": [3.5]}, {"rarity": "epic-plus", "stars": [4]}, {"rarity": "legendary", "stars": [4.5]}, {"rarity": "legendary-plus", "stars": [5]}]}}, "price": 90000},
+  {"key": "exalt-orb", "holds": {"HoldsItem": {"item": "exalt-orb"}}, "needs": [{"BuildingStands": {"building": "reliquary"}}]},
+  {"key": "forget-skill", "holds": {"HoldsItem": {"item": "forget-skill"}}},
+  {"key": "goods", "holds": {"HoldsGoods": {"tiers": ["common", "common-plus", "uncommon", "uncommon-plus"]}}, "price": 80000},
+  {"key": "healing-potion", "holds": {"HoldsItem": {"item": "healing-potion"}}},
+  {"key": "new-attack", "holds": {"HoldsItem": {"item": "new-attack"}}},
+  {"key": "raise-any-skill", "holds": {"HoldsItem": {"item": "raise-any-skill"}}},
+  {"key": "raise-main-skill", "holds": {"HoldsItem": {"item": "raise-main-skill"}}},
+  {"key": "recruit", "holds": {"HoldsUnit": {"as": "merc", "rarities": ["common-plus", "uncommon", "uncommon-plus", "rare", "rare-plus", "epic", "epic-plus", "legendary", "legendary-plus"]}}},
+  {"key": "relic", "holds": {"HoldsRelic": {"found": [{"rarity": "uncommon", "stars": [1, 1.5]}, {"rarity": "uncommon-plus", "stars": [2, 2.5]}, {"rarity": "rare", "stars": [3, 3.5]}, {"rarity": "rare-plus", "stars": [4]}, {"rarity": "epic", "stars": [4.5]}, {"rarity": "epic-plus", "stars": [4.5]}, {"rarity": "legendary", "stars": [5]}, {"rarity": "legendary-plus", "stars": [5]}, {"rarity": "mythic", "stars": [5]}, {"rarity": "mythic-plus", "stars": [5]}, {"rarity": "mythic-plus-plus", "stars": [5]}]}}},
+  {"key": "reroll-orb", "holds": {"HoldsItem": {"item": "reroll-orb"}}, "needs": [{"BuildingStands": {"building": "reliquary"}}]},
+  {"key": "risky-new-skill", "holds": {"HoldsItem": {"item": "risky-new-skill"}}},
+  {"key": "risky-star", "holds": {"HoldsItem": {"item": "risky-star"}}}
+]

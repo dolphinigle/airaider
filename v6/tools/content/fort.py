@@ -59,7 +59,7 @@ RAISES = {'Warehouse': 'Keeping', 'Arsenal': 'BattleItemUpkeep', 'Reliquary': 'R
 GOLD_LEVELS = [300, 600, 900, 1200, 2000]  # The designer's for v6 (4109); v5 keeps its own. The last one is the first that holds Prestige.
 STAIR_REACH, FIRST_STAIR = 14, 78  # In hundredths of a place: the accepted fort page, E-0674 page4.html stairsNow().
 
-LOOT, SURE = V5['params']['loot'], {'Kin notice': 80_000, 'Sharp notice': 95_000, 'Exact notice': 99_000}
+LOOT, SURE = V5['params']['loot'], {'Kin notice': 'likely', 'Sharp notice': 'very-likely', 'Exact notice': 'near-sure'}
 # What each special upgrade does, by v5's name of it.
 SPECIAL = {
     'Iron Locks': {'bonuses': [{'stat': 'EscapeGap', 'plus': hundredths(12)}]},

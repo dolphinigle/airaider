@@ -97,7 +97,7 @@ public static class Converting
         Seq<TraitInRecovery> traits = reading.Defs<TraitInRecovery>().Where(row => row.Becomes == becomes && theirs.Contains(row.Trait)).ToSeq();
         Seq<RecoveryTime> times = reading.Defs<RecoveryTime>();
         RecoveryTime time = times.Where(one => one.Work <= work).MaxBy(one => one.TeacherLevel) ?? times.MinBy(one => one.TeacherLevel)!;
-        Int128 weeks = (Int128)time.Weeks[reading.StarOf(captive).Place()] * All(row => row.Weeks).Parts;
+        Int128 weeks = (Int128)time.Weeks[reading.StarOf(captive).Place] * All(row => row.Weeks).Parts;
         Share lost = reading.The<CaptiveNumbers>().WorkLost * All(row => row.Work);
         return new(work, (int)Math.Max(1, (long)((weeks + Share.Whole - 1) / Share.Whole)), lost > Share.All ? Share.All : lost, Share.Percent(-reading.Def(reading.WayTo(becomes).Mood).Points) * All(row => row.Mood), traits);
 

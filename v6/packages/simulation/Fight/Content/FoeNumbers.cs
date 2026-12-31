@@ -2,12 +2,6 @@ using Misfits.Core;
 
 namespace Misfits.Fight;
 
-/// <summary>Any share from one to the other, all as likely.</summary>
-public sealed record AnyShare(Share From, Share Until)
-{
-    public Share Throw(Dice dice) => From + new Share(dice.Below((int)(Until - From).Parts + 1));
-}
-
 /// <summary>How foes are dealt and what they are worth.</summary>
 /// <param name="HowMany">Of one fight, all as likely.</param>
 /// <param name="Worth">What a normal one, an elite and a boss are worth beside each other.</param>

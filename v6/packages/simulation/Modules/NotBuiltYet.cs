@@ -20,10 +20,6 @@ internal sealed class NotBuiltYet : Module
         to.Says<GivesPrestige>();
         to.Says<EarnsPrestige>();
         to.Says<KeepsRetired>();
-        to.Says<FindsRecruits>();
-        to.Says<FindsCaptives>();
-        to.Says<AsksForSkill>();
-        to.Says<AsksForPeople>();
         to.Says<OpensBoard>();
         to.Says<OffersQuests>();
         to.Says<HelpsAtChecks>();

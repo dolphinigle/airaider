@@ -12,6 +12,8 @@ public readonly record struct Star(int Halves) : IComparable<Star>, IComparable
     public static readonly Seq<Star> All = Enumerable.Range(Lowest.Halves, Highest.Halves - Lowest.Halves + 1).Select(halves => new Star(halves)).ToSeq();
 
     public int Whole => Halves / HalvesPerStar;
+    /// <summary>Among the nine, from 0: where its number stands in a list of nine.</summary>
+    public int Place => Halves - Lowest.Halves;
     public bool IsHalf => Halves % HalvesPerStar != 0;
 
     public static bool operator <(Star a, Star b) => a.Halves < b.Halves;

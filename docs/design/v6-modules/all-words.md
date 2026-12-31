@@ -252,7 +252,7 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Fight | `ImprovisedDamage` | ⅔ of a fighter's, only asked of who has no fighting skill | Relics (Prodigy fighter) |
 | Fight | `Cooldown` | the attack's | Units (Tall) |
 | Fight | `Crit` | 5% | Units (Sharp-eyed); Fight (Keen) |
-| Quests | `WorldLevel` | 1 | Prestige (tier) |
+| Finds | `WorldLevel` | 1 | Prestige (tier) |
 | Quests | `BoardCards` | 3 | Fort (War Room, tier 2) |
 | Quests | `Reward` | the quest's budget | Quests (conditions); Events (this week's quest is harder) |
 | Quests | `QuestGold` | 100% | Quests (Charisma, conditions); Units (traits); Events |

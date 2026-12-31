@@ -1,0 +1,7 @@
+[
+  {"key": "from-1", "from": 1, "howMany": [[0, 70], [1, 30]], "strengths": {"guaranteed": 1, "probably": 3, "maybe": 6}, "stars": [[1.5, 100000], [2, 60000], [2.5, 36000]]},
+  {"key": "from-2", "from": 2, "howMany": [[0, 25], [1, 55], [2, 20]], "strengths": {"guaranteed": 2, "probably": 4, "maybe": 4}, "stars": [[2, 100000], [2.5, 60000], [3, 36000]]},
+  {"key": "from-3", "from": 3, "howMany": [[1, 45], [2, 40], [3, 15]], "strengths": {"guaranteed": 3, "probably": 4, "maybe": 3}, "stars": [[2.5, 100000], [3, 60000], [3.5, 36000]]},
+  {"key": "from-4", "from": 4, "howMany": [[1, 20], [2, 50], [3, 30]], "strengths": {"guaranteed": 4, "probably": 4, "maybe": 2}, "stars": [[3, 100000], [3.5, 60000], [4, 36000], [4.5, 21600]]},
+  {"key": "from-5", "from": 5, "howMany": [[2, 45], [3, 40], [4, 15]], "strengths": {"guaranteed": 5, "probably": 3, "maybe": 2}, "stars": [[3.5, 100000], [4, 60000], [4.5, 36000], [5, 21600]]}
+]

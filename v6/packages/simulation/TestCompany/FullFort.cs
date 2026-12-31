@@ -1,5 +1,6 @@
 using System.Collections.Immutable;
 using Misfits.Core;
+using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Modules;
@@ -19,7 +20,7 @@ namespace Misfits.TestCompany;
 public static class FullFort
 {
     public const int Mercs = 21, Thralls = 42, Retired = 100, Gone = 2_000;
-    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000;
+    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, Unopened = 40, Waiting = 10, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000;
 
     private static readonly Lazy<TestGame> Model = new(() => Fill(new([.. GameModules.All(), new AllHandsModule()])));
     private static readonly Lazy<TestGame> OldModel = new(() => Age(Model.Value.Copy()));
@@ -37,6 +38,7 @@ public static class FullFort
         PeopleCome(game);
         Outfit(game);
         SeatAll(game);
+        FillFortune(game);
         Stock(game, PlentyInStock);
         return game;
     }
@@ -118,6 +120,20 @@ public static class FullFort
             SetAuto auto = new(building, IsAuto: true);
             if (game.Now.Refuse(auto) is null) game.Must(auto);
         }
+    }
+
+    /// <summary>Finds of all kinds lie unopened, some people wait for a word, and the notices ask for something.</summary>
+    private static void FillFortune(TestGame game)
+    {
+        FindKind[] kinds = Enum.GetValues<FindKind>();
+        Source from = new(Line.Of("test/from"), WeWereThere: false);
+        game.Do(change =>
+        {
+            for (int number = 0; number < Unopened; number++) change.AddCovered(new(kinds[number % kinds.Length], Star.Of(4)) { Level = HighestSkill, HasMoreLeans = true }, from);
+            for (int number = 0; number < Waiting; number++) change.AddCovered(new(kinds[number % 2], Star.Of(4)), from);
+        });
+        foreach (Find find in game.Now.Unopened().Where(find => find.Unit is not null).Take(Waiting).ToArray()) game.Must(new OpenFinds([find.Id]));
+        foreach (string building in new[] { "inn", "captive-market" }) game.Must(new SetWish(new(building), new(new("cooking"), [new("elf"), new("orc")], [Gender.Man], ForAll: true)));
     }
 
     private static TestGame Age(TestGame game)
