@@ -637,66 +637,6 @@
 ],
 [
 "m",
-"F1",
-"farewell",
-"That is all. I would greet each of you by name, but I would leave somebody out, and I would hear about it."
-],
-[
-"m",
-"F2",
-"farewell",
-"I remain yours faithfully. I am told that this is how one ends a letter. I do mean it, though."
-],
-[
-"m",
-"F3",
-"farewell",
-"If you write back, send me the gossip. I want all of it, and I want to know who said it."
-],
-[
-"m",
-"F4",
-"farewell",
-"Goodbye. I dined with some very well-bred people last week. I kept thinking that you would have been better company."
-],
-[
-"m",
-"F5",
-"farewell",
-"Please do not show this letter to strangers. I have been nicer in it than I intended."
-],
-[
-"m",
-"F6",
-"farewell",
-"I must stop, the candle is nearly finished. Look after one another. You were never as dreadful as I said."
-],
-[
-"m",
-"F7",
-"farewell",
-"Farewell. If anybody asks about me, say that I am in good health and that my family is very respectable."
-],
-[
-"m",
-"F8",
-"farewell",
-"I miss you. There, I have said it. Kindly do not read that part out at breakfast."
-],
-[
-"m",
-"F9",
-"farewell",
-"Commander, I was not easy to have about, and you were always polite to me. I did notice. Goodbye to you, and to everybody."
-],
-[
-"m",
-"F10",
-"farewell",
-"I suppose there are new people at the fort by now. I am sure they are awful. Be patient with them, as you were with me."
-],
-[
-"m",
 "L1",
 "Melee|low|1|gatekeeper @ Castle|idle",
 "I keep the gate of a castle in the {zone}. I ask people for their name and their business, and then I decide if they may come in. Most of them may. I let them wait a little first. I have a stove, a stool and a very good coat with brass buttons."
@@ -1483,12 +1423,6 @@
 ],
 [
 "w",
-"G6",
-"greeting",
-"I had your last letter. There was jam on it. I was very glad to get it."
-],
-[
-"w",
 "G7",
 "greeting",
 "Hello. I tried several finer words first, and they did not suit you."
@@ -2086,66 +2020,6 @@
 "M43b",
 "first-good",
 "The company’s first {good} was made by me, in the workshops at the fort. I asked everybody who came near it if their hands were clean. Mine had been black for three days."
-],
-[
-"w",
-"F1",
-"farewell",
-"I will close here. My hand is tired, and I have been kind twice already."
-],
-[
-"w",
-"F2",
-"farewell",
-"Goodbye, my dears. I meant it that time, and I would thank you not to make a fuss."
-],
-[
-"w",
-"F3",
-"farewell",
-"If one of you ever shouts my name across a street, I shall pretend not to hear it, and then I shall come over."
-],
-[
-"w",
-"F4",
-"farewell",
-"I send my best regards, and some love, which you may divide among yourselves. Do not quarrel over it."
-],
-[
-"w",
-"F5",
-"farewell",
-"Goodbye. Somebody there still has my hairbrush. I do not want it back. I only want you to know that I know."
-],
-[
-"w",
-"F6",
-"farewell",
-"I never could leave a room properly. I always had to come back for my shawl. Goodbye, then."
-],
-[
-"w",
-"F7",
-"farewell",
-"Write soon. I do not mind the spelling. I have nobody to correct here."
-],
-[
-"w",
-"F8",
-"farewell",
-"Commander, you once asked me about my family, and I was short with you. You may ask me again some day. Farewell."
-],
-[
-"w",
-"F9",
-"farewell",
-"That is all my news. Yours will be louder, I expect. I should like to hear it."
-],
-[
-"w",
-"F10",
-"farewell",
-"I think of you more often than I would ever say to your faces. Please forget that I wrote that. Goodbye."
 ],
 [
 "w",

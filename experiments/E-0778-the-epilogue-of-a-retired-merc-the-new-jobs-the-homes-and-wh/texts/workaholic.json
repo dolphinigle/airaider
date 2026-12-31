@@ -637,66 +637,6 @@
 ],
 [
 "m",
-"F1",
-"farewell",
-"That’s all for now. I have to go, but I was glad to spend this hour with you. Say hello to the cook."
-],
-[
-"m",
-"F2",
-"farewell",
-"I must stop, somebody is calling me. Write back and tell me everything, the small things too."
-],
-[
-"m",
-"F3",
-"farewell",
-"Look after each other. If somebody there never comes to meals, please go and fetch them. You did that for me."
-],
-[
-"m",
-"F4",
-"farewell",
-"Goodbye for now. I mean to visit in the autumn. I know I said that last year, but this time I have told people."
-],
-[
-"m",
-"F5",
-"farewell",
-"Thank you for putting up with me in the mornings. I know what I was like. Sleep well, all of you."
-],
-[
-"m",
-"F6",
-"farewell",
-"I was going to write more, but then it would never get sent. I think of you often, mostly early in the day."
-],
-[
-"m",
-"F7",
-"farewell",
-"Take your free days, please. I never did, and I can’t remember now what I was in such a hurry for."
-],
-[
-"m",
-"F8",
-"farewell",
-"If anything I mended has come loose, let me know. I’d be happy to come and do it properly."
-],
-[
-"m",
-"F9",
-"farewell",
-"Goodbye, everyone. I miss working with you. I miss just hearing you in the next room, too."
-],
-[
-"m",
-"F10",
-"farewell",
-"Right, that’s everything. It’s late and I’m going to bed now, I really am. Greetings to all of you."
-],
-[
-"m",
 "L1",
 "Melee|low|1|weaponsmith @ Workshop|work",
 "I make weapons now, in a workshop in the {zone}. Swords mostly, and some axes. I light the forge while it is still dark, and by the time the street wakes up I have the first blade ready to grind. I try every sword myself before I sell it."
@@ -1465,12 +1405,6 @@
 ],
 [
 "w",
-"G3",
-"greeting",
-"Hello! I found your last letter under a pile of bills. I’m ashamed of how long it was there."
-],
-[
-"w",
 "G4",
 "greeting",
 "Dear friends, it’s raining too hard to do anything outside, so today you get a proper letter."
@@ -2086,66 +2020,6 @@
 "M43b",
 "first-good",
 "It took me three tries to make the company’s first {good}, down in the workshops. I told you it had been two. I hid the other one behind the coal. It may still be there."
-],
-[
-"w",
-"F1",
-"farewell",
-"The bread’s done, and I can smell it. Goodbye, my dears. I’ll write more next time."
-],
-[
-"w",
-"F2",
-"farewell",
-"That’s the whole page full. I hug you all, one after another, and nobody gets left out."
-],
-[
-"w",
-"F3",
-"farewell",
-"Please tell the new ones about me. The good things first, and then you can tell them about the mornings."
-],
-[
-"w",
-"F4",
-"farewell",
-"I have to run. If I forgot to ask about anybody, please tell them I thought of it straight afterwards."
-],
-[
-"w",
-"F5",
-"farewell",
-"Goodbye, all of you. I was happy with you. I don’t think I ever stopped long enough to say it."
-],
-[
-"w",
-"F6",
-"farewell",
-"You don’t need to answer straight away. I only say that to be polite. I look for the post every day."
-],
-[
-"w",
-"F7",
-"farewell",
-"Now I’ve sat here for a whole letter and nothing bad has happened. Goodbye, and take care of our leader."
-],
-[
-"w",
-"F8",
-"farewell",
-"I’m sending the letter off today, before I can start correcting it. With love to every one of you."
-],
-[
-"w",
-"F9",
-"farewell",
-"If one of you can’t sleep either, write to me. I’m up, and I’d like the company."
-],
-[
-"w",
-"F10",
-"farewell",
-"Well, the lamp needs filling and so does the kettle. Until next time. I’m very fond of you all."
 ],
 [
 "w",

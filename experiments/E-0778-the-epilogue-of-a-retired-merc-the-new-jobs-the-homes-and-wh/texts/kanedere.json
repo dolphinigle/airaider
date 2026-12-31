@@ -1,0 +1,2786 @@
+[
+[
+"m",
+"G1",
+"greeting",
+"Hello, darlings! I hope you are all well, and I hope the company is still making lots of money."
+],
+[
+"m",
+"G2",
+"greeting",
+"To my dear leader, who always paid me. And to everybody else, who lent me money in between."
+],
+[
+"m",
+"G3",
+"greeting",
+"It’s me! I bought the good paper for this letter, so please feel it before you read it."
+],
+[
+"m",
+"G4",
+"greeting",
+"My sweet friends, I have been thinking about you all week. Not only about the wages, I promise."
+],
+[
+"m",
+"G5",
+"greeting",
+"Dear leader, how are you? Do you still have that beautiful belt buckle? I hope you are both well."
+],
+[
+"m",
+"G6",
+"greeting",
+"Hello, you lovely people. Yes, I am writing first. No, I don’t need a loan."
+],
+[
+"m",
+"G7",
+"greeting",
+"Good morning, my loves! Who is reading this out to the others? I hope it’s somebody with a nice voice."
+],
+[
+"m",
+"G8",
+"greeting",
+"Dear everyone, I am healthy, I look wonderful, and I had a big breakfast. How are you?"
+],
+[
+"m",
+"G9",
+"greeting",
+"Leader, darling! Please sit down and read this slowly. It cost me four coins to send it."
+],
+[
+"m",
+"G10",
+"greeting",
+"I said that I would write soon, and then I got lazy. I’m sorry, my dears. Here I am."
+],
+[
+"m",
+"J1",
+"joined",
+"I joined because you told me the wages and I liked the number. I didn’t ask about the fighting until the next morning. I should have, but I think I would have come anyway."
+],
+[
+"m",
+"J2",
+"joined",
+"When I came to join, I wore my best coat so that you would pay me more. It was borrowed. You gave me the same wages as everybody else, and I sulked until supper."
+],
+[
+"m",
+"J3",
+"joined",
+"After I joined, I slept with my first wages under my pillow. The coins were hard and I slept badly. I did it for a whole week, because I liked knowing they were there."
+],
+[
+"m",
+"J4",
+"joined",
+"When I asked to join, I said that I was just passing by. Really I had been poor all winter, and I was scared. You hired me and gave me soup. I had three bowls."
+],
+[
+"m",
+"J5",
+"joined",
+"It rained on the day I joined. I asked if you would pay me for the walk to the fort, too. You laughed, but you gave me a coin. I liked you from then on."
+],
+[
+"m",
+"J6",
+"joined",
+"On my first evening as a mercenary I went round the table and asked everybody what they earned. Some of them didn’t talk to me for days. I really thought it was a friendly question."
+],
+[
+"m",
+"J7",
+"joined",
+"I had another offer in the week I joined you. It paid a little more, but nobody there laughed at my jokes. So I came to you. I never told you about the other offer."
+],
+[
+"m",
+"J8",
+"joined",
+"I only joined to earn enough for a pair of red boots. I bought them after two months. Then I wanted a belt to go with them, and by then I had friends at the fort."
+],
+[
+"m",
+"J9",
+"joined",
+"When I joined, you asked me what I could do. I said that I was good with a sword and very nice to have around. The part about the sword wasn’t true yet, darling."
+],
+[
+"m",
+"J10",
+"joined",
+"My mother cried when I joined a company of mercenaries. Then I sent her some of my first wages. She wrote back that she had a new kettle and that I should stay."
+],
+[
+"m",
+"M1a",
+"founded",
+"There were only a few of us when we founded the company, and the money box was empty. I usually leave when there is no money. I stayed, and I was surprised at myself."
+],
+[
+"m",
+"M1b",
+"founded",
+"I helped to found the company, so I was there in the very first week. We put all our coins together in one pot. I counted them every night, because I was so nervous."
+],
+[
+"m",
+"M2a",
+"captured",
+"You captured me at {place}, long before I worked for you. I offered you my earrings to let me go. You said no, but you let me keep them. I thought that was very decent."
+],
+[
+"m",
+"M2b",
+"captured",
+"Do you remember {place}? You captured me there, long before I was one of your mercenaries. I was so frightened that I said something nice to everybody, even to the mule."
+],
+[
+"m",
+"M3a",
+"thrall",
+"I was your thrall before I was your mercenary. On payday I watched the others get their coins, and I hated it. The first time you called my name too, I had to sit down."
+],
+[
+"m",
+"M3b",
+"thrall",
+"When I was a thrall at the fort, I had nothing to give anybody. I was sure that nobody would talk to me. A few people did, every day, and I still know who they were."
+],
+[
+"m",
+"M4a",
+"pens",
+"I was already a thrall, and then you put me back with the captives. I cried about it. I had just got a blue blanket of my own, and I had to leave it behind."
+],
+[
+"m",
+"M4b",
+"pens",
+"You once put me back among the captives, when I had already been made a thrall. I was very rude to you that day and called you cheap. I’m sorry about that. You aren’t cheap."
+],
+[
+"m",
+"M5a",
+"won-over",
+"I was your captive, and then you asked me to fight for you, for wages. I said yes before you had finished talking. I still wonder if you were going to offer me more."
+],
+[
+"m",
+"M5b",
+"won-over",
+"I was a captive in the morning and a mercenary by the evening. The guard who used to lock my door showed me my new bed. I was shy for days, and I’m never shy."
+],
+[
+"m",
+"M6a",
+"captured-squad",
+"The squad and I caught {name} at {place}. I was very nice all the way home, because I hoped for a ransom. Nobody paid one. But we had talked so much that I didn’t mind."
+],
+[
+"m",
+"M6b",
+"captured-squad",
+"I was in the squad that took {name} captive at {place}. {name} had such fine gloves, and I looked at them the whole way home. I didn’t take them. I want you to know that."
+],
+[
+"m",
+"M7a",
+"left-close",
+"When {name} left the company, I said that only a fool walks away from good wages. Then I went to bed without supper. We were very close, and I didn’t know what else to say."
+],
+[
+"m",
+"M7b",
+"left-close",
+"{name} and I were so close, and then {name} left the company. I offered half of my wages if {name} would stay. I had never offered that to anybody. It didn’t help."
+],
+[
+"m",
+"M8a",
+"sold-close",
+"You sold {name}, who was so dear to me. I asked you how much you got, because I always ask. I wish I hadn’t. I still remember the number, and I don’t like it."
+],
+[
+"m",
+"M8b",
+"sold-close",
+"You know that I love gold. But when you sold {name}, I didn’t want to see any of it. We were so close. I took my wages that week, and I couldn’t enjoy them."
+],
+[
+"m",
+"M9a",
+"escaped-close",
+"On the morning after {name} escaped from the fort, I looked everywhere for a note to me. There wasn’t one. We were so close, and I was hurt. I would have kept the secret, even for free."
+],
+[
+"m",
+"M9b",
+"escaped-close",
+"When {name} escaped from the fort, you all asked me about it, because we were close. I really didn’t know. I was only worried, because it was cold and {name} had no money."
+],
+[
+"m",
+"M10a",
+"retired-close",
+"{name} was very dear to me, and retired before I did. I gave {name} a silver cup to take along, and I paid the full price for it. Supper was so dull after that."
+],
+[
+"m",
+"M10b",
+"retired-close",
+"When {name} retired, I was cross, because we had always been together. That night I counted my savings to see if I could stop working too. I couldn’t, so I stayed and missed {name}."
+],
+[
+"m",
+"M11a",
+"returned-close",
+"I sulked for weeks when my dear {name} retired. Then one day {name} came back to the company. I was so happy that I paid for everybody’s drinks. You talked about that for a long time."
+],
+[
+"m",
+"M11b",
+"returned-close",
+"I told {name} not to retire, because who gives up good wages? We were so close, and I was lonely. When {name} came back to the company, I said I had been right, and then I cried."
+],
+[
+"m",
+"M12a",
+"caught",
+"Before I was a free man I ran away from the fort once. I took some of your spoons with me, and they made a noise when I ran. You caught me quickly. I’m still embarrassed."
+],
+[
+"m",
+"M12b",
+"caught",
+"I ran away from the fort, back when I wasn’t free yet, and you caught me again. I had no money, and I didn’t know where to go. I was a little bit glad to see you."
+],
+[
+"m",
+"M13a",
+"caught-squad",
+"{name} ran away from the fort, and you sent me to fetch {name} back. I did. {name} offered me money to let go. I thought about it for longer than I told you."
+],
+[
+"m",
+"M13b",
+"caught-squad",
+"You sent me after {name}, who had run away. I found {name} sitting in the rain. I shared my cake, and then we walked back to the fort. I didn’t enjoy that job, darling."
+],
+[
+"m",
+"M14a",
+"won-nightmare",
+"We won the Nightmare quest at {place}, the squad and I. I was so scared that I forgot to look for treasure. The others had to remind me, and they laughed at me the whole way home."
+],
+[
+"m",
+"M14b",
+"won-nightmare",
+"After our squad won the Nightmare quest at {place}, I kissed all of them, even the ones who didn’t want it. We were alive, and we were going to be paid. I was so happy."
+],
+[
+"m",
+"M15a",
+"lost-nightmare",
+"We lost the Nightmare quest at {place}, and I complained about the money all the way home. Really I was frightened, and I wanted somebody to talk to me. I think the squad knew."
+],
+[
+"m",
+"M15b",
+"lost-nightmare",
+"I still dream about {place}, where our squad lost that Nightmare quest. I dropped my purse when we ran, and I didn’t go back for it. You know me. That’s how scared I was."
+],
+[
+"m",
+"M16a",
+"raid",
+"When the fort was raided, I fought in front of the door to the money chest. You told me that I was brave. I was, but I also thought about our wages the whole time."
+],
+[
+"m",
+"M16b",
+"raid",
+"I always ask for extra pay before a fight. When the fort was raided I just ran out and helped to defend it. I only thought of the money the next day, and I did ask."
+],
+[
+"m",
+"M17a",
+"first-easy",
+"Our squad won the very first quest of the company, the easy one at {place}. The pay was small. I bought a ring with a red glass stone and told everybody it was a ruby."
+],
+[
+"m",
+"M17b",
+"first-easy",
+"I was in the squad that won the company’s first quest, at {place}. It was an easy one. In the tavern I told it as if it had been terrible, and two people bought me drinks."
+],
+[
+"m",
+"M18a",
+"first-medium",
+"Our squad won the company’s first Medium quest, at {place}. I asked you at once if we would get more money for a Medium one. We did, and I was nice to everybody for a week."
+],
+[
+"m",
+"M18b",
+"first-medium",
+"I hurt my arm at {place}, when our squad won the company’s first Medium quest. Everybody was so sweet to me and brought me things. I wore the bandage a bit longer than I needed to."
+],
+[
+"m",
+"M19a",
+"first-hard",
+"Our squad won the company’s first Hard quest, at {place}. Halfway through I wanted to turn back, and I said that no money was worth it. I’m glad that the others didn’t listen."
+],
+[
+"m",
+"M19b",
+"first-hard",
+"After our squad won the company’s first Hard quest, at {place}, I bought a silk shirt. I wore it to supper so that everybody would ask about it. Somebody spilled gravy on it that same evening."
+],
+[
+"m",
+"M20a",
+"first-nightmare",
+"When our squad came home from {place}, we had won the company’s first Nightmare quest. You came out to meet us, and you looked so happy. I forgot to ask about the pay until after supper."
+],
+[
+"m",
+"M20b",
+"first-nightmare",
+"Our squad was the first in the company to win a Nightmare quest, at {place}. I wrote about it to an old sweetheart who had left me for a rich man. I never got an answer."
+],
+[
+"m",
+"M21a",
+"best-friends",
+"{name} became my best friend, and I can’t really explain it. I didn’t get anything for it. We just sat and talked about clothes and people, and I was never bored."
+],
+[
+"m",
+"M21b",
+"best-friends",
+"{name} was my best friend at the fort, and the only one I ever lent money to without writing it down. I think some of it is still missing. {name} can keep it."
+],
+[
+"m",
+"M22a",
+"enemies",
+"{name} and I became sworn enemies over a game of dice. I didn’t cheat. All right, I cheated once. But {name} also said that my rings were fake, and I won’t forgive that."
+],
+[
+"m",
+"M22b",
+"enemies",
+"Most people like me when I’m sweet to them. {name} never believed a word of it, and we ended up as sworn enemies. If {name} asks, tell them that I’m very rich now."
+],
+[
+"m",
+"M23a",
+"love",
+"I fell in love with {name}, and I hadn’t even found out about the money first. I only noticed that a few days later. I was quite worried about myself."
+],
+[
+"m",
+"M23b",
+"love",
+"When I fell in love with {name}, I gave {name} my second best ring. I kept the best one, and I felt bad about it all night. In the morning I went back and swapped them."
+],
+[
+"m",
+"M24a",
+"broke-up",
+"{name} and I broke up. {name} said that I was only sweet after payday. I was very angry about that. Then I thought about it for a while, and it was a little bit true."
+],
+[
+"m",
+"M24b",
+"broke-up",
+"When {name} and I broke up, I asked for all my presents back. That was ugly of me. {name} left them at my door in a box, and I never wore any of them again."
+],
+[
+"m",
+"M25a",
+"made-up",
+"{name} and I had broken up, and I wanted to make up. I had no money for a present, so I just went and said sorry. {name} took me back anyway. I hadn’t expected that."
+],
+[
+"m",
+"M25b",
+"made-up",
+"After {name} and I broke up, I had dinner with a rich merchant. I talked about {name} the whole evening. The next day I went to {name}, and we made up. The dinner was very good, though."
+],
+[
+"m",
+"M26a",
+"engaged",
+"When {name} and I got engaged, I showed my ring to everybody at the fort. I showed it to you twice, because I forgot. You looked at it nicely both times. Thank you for that, darling."
+],
+[
+"m",
+"M26b",
+"engaged",
+"I always wanted to get engaged to somebody with a big house. Then I got engaged to {name}, and we had a small room at the fort. I was too happy to complain about it."
+],
+[
+"m",
+"M27a",
+"divorced",
+"When {name} and I got divorced, we had to divide our things. I argued about every cup and every candle. I got most of them, and then I sat there alone with twelve cups."
+],
+[
+"m",
+"M27b",
+"divorced",
+"{name} and I were married, and then we got divorced. I was difficult about money. I told {name} that we had to save, and then I came home with a new hat. I’m sorry about it now."
+],
+[
+"m",
+"M28a",
+"married",
+"I cried at my wedding to {name}, so much that my collar got wet. It was an expensive collar, and you can still see it. I wear it anyway, on our wedding day."
+],
+[
+"m",
+"M28b",
+"married",
+"On the day I married {name}, I started counting the wedding presents before the meal was over. I thought {name} would be angry. {name} sat down next to me and helped me count."
+],
+[
+"m",
+"M29a",
+"birth",
+"When {name} and I had our child, the baby took hold of my gold chain and didn’t let go. I was so proud. I sat very still until the little one was asleep."
+],
+[
+"m",
+"M29b",
+"birth",
+"When {name} and I had our child, I lay awake and worked out what shoes cost, for all the years until the child is big. It’s a lot. I haven’t bought a ring since."
+],
+[
+"m",
+"M30a",
+"kin-captive",
+"You brought me to the fort as a captive, and there was {name}, my own family, living there already. I asked for a loan before I even said hello. I was so relieved, I was talking nonsense."
+],
+[
+"m",
+"M30b",
+"kin-captive",
+"I came to the fort as a captive, dirty and with no shoes. And then I saw {name}, my own family, who lived there. I was ashamed to look so poor. {name} went and got me some soap."
+],
+[
+"m",
+"M31a",
+"kin-captive-close",
+"One day a new captive was brought to the fort, and it was {name}, from my own family. I put my best ring on your table and asked you to be kind to {name}. I meant it."
+],
+[
+"m",
+"M31b",
+"kin-captive-close",
+"When {name} was brought in as a captive, I didn’t tell anybody that we were family. I was afraid that you would pay me less. I told you in the evening. I’m not proud of that day."
+],
+[
+"m",
+"M32a",
+"kin-found",
+"When I found out that {name} is family, I asked if there was an inheritance. There isn’t one. But now I have somebody to buy a birthday present for, and I like that more than I thought."
+],
+[
+"m",
+"M32b",
+"kin-found",
+"Nobody had ever told me that {name} and I are family. When we found out, I looked at {name} for a long time. We have the same nose, I think. It’s a good nose."
+],
+[
+"m",
+"M33a",
+"child-home",
+"One of my parents fought for the company when I was small. At home there was honey on the table after every payday. When I was grown up, I came to the fort and joined too."
+],
+[
+"m",
+"M33b",
+"child-home",
+"I grew up and joined the company, because one of my parents had served in it. At home I had only asked about the pay. At the fort the older ones told me all the other stories."
+],
+[
+"m",
+"M34a",
+"child-home-parent",
+"My own child {name}, all grown up, came to the fort and joined the company. I went straight to you to talk about the wages. {name} was so embarrassed. I would do it again, darling."
+],
+[
+"m",
+"M34b",
+"child-home-parent",
+"When my child {name} was grown up and joined the company, I wanted to say something wise. I only said not to lend anybody money. Then I had to go outside for a bit."
+],
+[
+"m",
+"M35a",
+"level",
+"I wanted to get good at {skill}, because I thought that you would pay me more. So I practised a lot, and I did get good. After a while I even practised on my days off."
+],
+[
+"m",
+"M35b",
+"level",
+"I became good at {skill} at the fort, and people started asking me for help. I always took a coin for it. If somebody was really poor, I said they could pay me later, and I forgot about it."
+],
+[
+"m",
+"M36a",
+"level-high",
+"People say I’m one of the best in the world at {skill}. These days I smile and tell them my price. The first time I heard it I went red and just said thank you."
+],
+[
+"m",
+"M36b",
+"level-high",
+"I became one of the best in the world at {skill} when I was with you. A rich lady sent me a necklace for it. I wore it every day, and I told everybody why I had it."
+],
+[
+"m",
+"M37a",
+"level-first",
+"I was the first in the company who got really good at {skill}. I talked about it for a month. If somebody praised me too quietly, I asked them to say it again. Sorry about that."
+],
+[
+"m",
+"M37b",
+"level-first",
+"I was the first of us to get really good at {skill}. When the others wanted to learn it, I was afraid that you wouldn’t need me any more. I showed them anyway, and you kept me."
+],
+[
+"m",
+"M38a",
+"star",
+"It turned out that I have a talent for {skill}, much more than anybody had thought. You were all so surprised. I acted as if I had always known, but I was surprised too."
+],
+[
+"m",
+"M38b",
+"star",
+"I always thought that my face was the best thing about me. Then we found out how much talent I have for {skill}. Nobody had expected it. I wrote to my mother about it that night."
+],
+[
+"m",
+"M39a",
+"new-skill",
+"I learned {skill} at the fort. I had never been able to do it, so I had always paid somebody or asked very sweetly. Now I do it myself, and I’m a bit proud every time."
+],
+[
+"m",
+"M39b",
+"new-skill",
+"I used to say that {skill} was boring. Really I couldn’t do it, and I didn’t want anybody to know. Then I learned {skill} with you. It took me a long time, and nobody was mean about it."
+],
+[
+"m",
+"M40a",
+"award",
+"When I won {award} at the end of the year, I asked you what I could sell it for. I was only joking, mostly. I have been short of money since then, and I still have it."
+],
+[
+"m",
+"M40b",
+"award",
+"The year I won {award}, I had told everybody that I didn’t care who got it. I was sure it wouldn’t be me. When you said my name, I ran to you so fast that I knocked over a chair."
+],
+[
+"m",
+"M41a",
+"years",
+"I was with the company for {years} years. I never stayed that long with anybody else. When the money was short I grumbled and said that I was leaving. I hope nobody believed me."
+],
+[
+"m",
+"M41b",
+"years",
+"I was with you for {years} years. I once tried to add up all the wages I got in that time. It was a lot, and I don’t know where it went. I had nice clothes, though."
+],
+[
+"m",
+"M42a",
+"epithet",
+"You all started to call me “{epithet}”, and now everybody does. I was so pleased when I earned that name. For the first few days I walked around the yard more than I needed to, just to hear it."
+],
+[
+"m",
+"M42b",
+"epithet",
+"The first time somebody called me “{epithet}”, I thought they wanted to borrow money. But they meant it, and soon everybody said it. I had the name sewn into my coat with gold thread."
+],
+[
+"m",
+"M43a",
+"first-good",
+"I made the company’s first {good}, in our own workshop. I wanted to sell it the same day. Then I asked you if we could wait until morning, because I wanted to look at it some more."
+],
+[
+"m",
+"M43b",
+"first-good",
+"The company’s first {good} was made by me. I complained the whole time, because the workshop was hot and my hands got dirty. When I was finished, I showed it to everybody, even to the cook."
+],
+[
+"m",
+"L1",
+"Melee|low|1|pirate @ Ship|celebrate",
+"I’m a pirate now, on a ship in the {zone}. We stop merchant ships, and I go over first with my sword. Mostly they give up and nobody gets hurt. Then we share everything out on deck. It’s usually cloth and salted fish, but last month I got a gold chain."
+],
+[
+"m",
+"L2",
+"Melee|low|2|rich idler @ Manor|rest",
+"I married a rich lady, and we live in her manor in the {zone}. I don’t have to fight any more. My sword hangs in the hall, and I show it to the guests after dinner. My wife has heard all the stories by now, but she lets me tell them."
+],
+[
+"m",
+"L3",
+"Melee|low|3|caravan guard @ Caravan|walk",
+"I guard a caravan in the {zone}. I walk beside the first wagon with my sword, and at night we take turns to keep watch. The merchants are rich and they pay every week. I tell them how nice their rings are, and also that they should wear gloves over them."
+],
+[
+"m",
+"L4",
+"Ranged|low|1|gunsmith @ Workshop|work",
+"I make guns in a little workshop in the {zone}. I do the barrels myself, and I try every gun behind the house before I sell it. Rich customers want silver on the handle, and I love doing that part. A plain one takes me two weeks, a fancy one a month."
+],
+[
+"m",
+"L5",
+"Ranged|low|2|falconer @ Castle|work",
+"I look after the falcons at a castle in the {zone}. I feed them, clean up after them and take them out to fly every day. When the nobles go hunting, I ride along and hand them their birds. They talk to me quite kindly, and I get to see all their lovely coats."
+],
+[
+"m",
+"L6",
+"Ranged|low|3|rich idler @ Manor|leisure",
+"You won’t believe it, but I saved my pay. Now I have a small manor in the {zone}, and I don’t work at all. I get up late and go shopping. In the afternoon I shoot arrows at a target in the garden, and then I have cake."
+],
+[
+"m",
+"L7",
+"Magic|low|1|rich idler @ Manor|talk",
+"I live in a manor in the {zone} with my wife. She is rich, and I know what you are thinking, but I really love her. I light the fire for her in the morning with a bit of magic, so she doesn’t have to get up in the cold. We have breakfast very late."
+],
+[
+"m",
+"L8",
+"Magic|low|2|fortune teller @ Market|talk",
+"I tell fortunes at a market in the {zone}. I have a tent, a glass ball and a little magic that makes it glow. For one coin I tell people about the weather. For five coins they hear about love and a long journey. Most people pay the five, and they go away happy."
+],
+[
+"m",
+"L9",
+"Magic|low|3|stage magician @ Theatre|work",
+"I do magic on the stage of a theatre in the {zone}. I make doves appear, and I turn a lady’s scarf blue and back again. People clap a lot, and I love that. After the show I help to count the ticket money. I love that even more."
+],
+[
+"m",
+"L10",
+"Spirit|low|1|fortune teller @ Market|talk",
+"I’m a fortune teller at a market in the {zone}. People sit down with me, I hold their hand and tell them what I see. A lot of them are just lonely. I tell them that somebody is thinking of them, and they come back the next week. I’m fond of my regulars."
+],
+[
+"m",
+"L11",
+"Spirit|low|2|rich idler @ Manor|idle",
+"I have a manor in the {zone} now, and enough money. I never thought I would say \"enough\". In the morning I sit by the pond and pray a little, and then I have breakfast. I still count my money, but only on Sundays. I sleep very well."
+],
+[
+"m",
+"L12",
+"Spirit|low|3|curse breaker @ Town house|work",
+"I break curses in a town house in the {zone}. People bring me rings and necklaces from dead aunts, and I pray over them until they are safe to wear. Some take a day, some take a week. I like having them on my table. I always give them back, and I get paid well."
+],
+[
+"m",
+"L13",
+"Leadership|low|1|mine foreman @ Mining town|work",
+"I’m a foreman at a gold mine in the {zone}. I tell the crew where to dig, I check the beams, and I write down what comes up. Most days it’s only stone. When somebody finds gold, they shout for me, and I run. I hug them, even when they are very dirty."
+],
+[
+"m",
+"L14",
+"Leadership|low|2|theatre owner @ Theatre|talk",
+"I own a small theatre in the {zone}. I hire the actors, settle their quarrels and stand at the door in the evening. Before the show I look through the curtain and count the heads. When all the seats are taken, I’m lovely to everybody. When it rains, they keep out of my way."
+],
+[
+"m",
+"L15",
+"Leadership|low|3|rich idler @ Manor|rest",
+"I have a manor in the {zone}, and I have servants, my dears! There are three of them. One cooks, one cleans, and one brings me things. I tell them what I’d like in the morning, and then it happens. I pay them on time, because I know how that feels."
+],
+[
+"m",
+"L16",
+"Negotiation|low|1|auctioneer @ Market|work",
+"I’m an auctioneer at a market in the {zone}. I stand on a box and sell furniture, cows, old clocks, whatever people bring. When two people want the same thing, I get so excited that my voice goes high. I get a small part of every price. By evening I can hardly talk."
+],
+[
+"m",
+"L17",
+"Negotiation|low|2|pawnbroker @ Shop|idle",
+"I have a pawnshop in the {zone}. People bring me a ring or a watch, and I lend them money for it. If they don’t come back, I sell it. I talk about the price all day long. In the evening I polish everything in the window, and that’s my favourite hour."
+],
+[
+"m",
+"L18",
+"Negotiation|low|3|matchmaker @ Town house|talk",
+"I’m a matchmaker, and I have my office in a town house in the {zone}. Families come to me and I find somebody nice for their son or daughter. I ask about money first, and then about what makes them laugh. Two of my couples got married this month. I was invited both times."
+],
+[
+"m",
+"L19",
+"Intimidation|low|1|auctioneer @ Market|angry",
+"I run the auctions at a market in the {zone}. I hold up the things, and people call out what they will pay. If they offer too little for something good, I get cross, and I look at them until they offer more. It works quite often. The sellers like me for it."
+],
+[
+"m",
+"L20",
+"Intimidation|low|2|rich idler @ Manor|angry",
+"I’m rich now, and I live in a manor in the {zone}. Cousins I never knew keep coming to borrow money. I open the door myself, and I put on my old battle face. Most of them leave quickly. The rest of the day I sit by the fire, and it’s lovely."
+],
+[
+"m",
+"L21",
+"Intimidation|low|3|tax collector @ Town hall|work",
+"I collect the taxes for the town hall in the {zone}. I go from door to door with a book and a big bag. People don’t argue with me for long. I like the walk home, when the bag is full. Then I have to hand it all over, and I’m in a bad mood until supper."
+],
+[
+"m",
+"L22",
+"Roguery|low|1|fence @ Market|talk",
+"I buy and sell jewels at a market in the {zone}. They are stolen, most of them, but I don’t ask. People come to the back of my stall, I look at the stones with my little glass, and I pay in coins. I sell hats at the front. The hats do quite well too."
+],
+[
+"m",
+"L23",
+"Roguery|low|2|gem hunter @ Mining town|idle",
+"I look for gems around a mining town in the {zone}. I squeeze into old tunnels that are closed, so I go early, before anybody is up. Most of what I find I sell to a dealer. The pretty ones I keep in a sock for a while. When the rent is due, I sell those too."
+],
+[
+"m",
+"L24",
+"Roguery|low|3|rich idler @ Manor|leisure",
+"I live in a manor in the {zone} with a rich lady, and she pays for everything. She knows exactly what I am. She told me so on the first evening, and she laughed. I play cards with her, I cheat a little, and she cheats too. We get on very well."
+],
+[
+"m",
+"L25",
+"Lore|low|1|relic dealer @ Shop|work",
+"I sell old relics in a shop in the {zone}. Coins, bones of saints, bits of armour, that sort of thing. I can tell you a lot about old crowns, because people pay well for them. About old pots I know nothing. I have a whole shelf of pots, and nobody wants them."
+],
+[
+"m",
+"L26",
+"Lore|low|2|treasure hunter @ Old ruins|walk",
+"I hunt for treasure in some old ruins in the {zone}. I read the writing on the walls and try to work out where they put the gold. So far I have found buttons, a spoon and eleven copper coins. I sell what I can. There is one room left that I haven’t seen yet."
+],
+[
+"m",
+"L27",
+"Lore|low|3|rich idler @ Manor|leisure",
+"I live in a manor in the {zone}, and I have enough money to sit and read all day. I like books about old kings, most of all the pages where they list the treasure. I read those twice. My tea gets cold, and then somebody brings me a new one."
+],
+[
+"m",
+"L28",
+"Doctor|low|1|masseur @ Hot spring|work",
+"I’m a masseur at a hot spring in the {zone}. People come with stiff necks and bad backs, and I know where to press. I’m gentle with all of them. The rich ones get warm oil and a bit more time. It’s nice work, and my hands have never been so soft."
+],
+[
+"m",
+"L29",
+"Doctor|low|2|apothecary @ Shop|talk",
+"I’m an apothecary, with a small shop in the {zone}. I mix cough syrup and creams, and I look at sore throats. I ask everybody how they slept and tell them they look better already. Many people come in for one thing and buy three. It’s all good medicine, I promise."
+],
+[
+"m",
+"L30",
+"Doctor|low|3|rich idler @ Manor|walk",
+"I live in a manor in the {zone} with my wife. She is rich, and she is a good deal older than I am. I give her her drops, I rub her knees, and we walk to the gate and back. People talk, of course. I’m very fond of her, and she is funny."
+],
+[
+"m",
+"L31",
+"Alchemy|low|1|perfume maker @ Shop|talk",
+"I make perfume in a little shop in the {zone}. I boil flowers in the back room, and I sell the bottles in front. I smell a customer’s wrist and tell them which one suits them. I say something nice to everybody, and it’s usually true. Roses sell best."
+],
+[
+"m",
+"L32",
+"Alchemy|low|2|rich idler @ Manor|rest",
+"I have a manor in the {zone}, and the best thing in it is the bathtub. I mix my own oils for the water, with orange and a bit of cedar. I stay in until my fingers are wrinkled. The oils cost a lot, but I have the money now, and I smell wonderful."
+],
+[
+"m",
+"L33",
+"Alchemy|low|3|food taster @ Castle|idle",
+"I taste the food at a castle in the {zone}, before the lord eats it. I know most poisons by the smell, and for the others I take a very small bite. I’m frightened every single day. But the pay is very good, and so is the roast goose."
+],
+[
+"m",
+"L34",
+"Athletics|low|1|pearl diver @ Fishing village|work",
+"I dive for pearls in a fishing village in the {zone}. I jump off the boat with a knife and a net, and I hold my breath for a long time. The water is horribly cold, and I complain every morning. Most oysters are empty. When there is a pearl in one, I’m happy all day."
+],
+[
+"m",
+"L35",
+"Athletics|low|2|rich idler @ Manor|rest",
+"I have a manor in the {zone}, and I have become so lazy. You remember how fast I could run. Now I walk to the breakfast table, and later I walk to the sofa. I had to have my trousers made wider. I can afford it, and I don’t mind at all."
+],
+[
+"m",
+"L36",
+"Athletics|low|3|masseur @ Hot spring|talk",
+"I’m a masseur at a hot spring in the {zone}. I do the big heavy guests, because the others get tired and I don’t. It’s hard work, and I go through a lot of towels. Some guests leave a good tip, and I always remember their names. The others I call \"sir\" or \"madam\"."
+],
+[
+"m",
+"L37",
+"Survival|low|1|gem hunter @ Mining town|walk",
+"I look for gems in the hills near a mining town in the {zone}. I’m out for a week at a time, I sleep under a cloth and eat what I can catch. My hair is a disaster. Then I find a green stone in a stream, and I stay another week."
+],
+[
+"m",
+"L38",
+"Survival|low|2|rich idler @ Manor|rest",
+"I have a manor in the {zone} and a bed with four pillows. I slept outside so often that I know every kind of wet ground. I’m never doing it again. When it rains at night, I wake up and listen to it for a bit. Then I pull up the blanket."
+],
+[
+"m",
+"L39",
+"Survival|low|3|truffle hunter @ Village|work",
+"I hunt for truffles near a village in the {zone}. I’m in the forest before it gets light, and I know the places where they grow. I don’t tell anybody where. A cook in town buys them all, and he pays very well. I like the quiet too, but mostly I like the cook."
+],
+[
+"m",
+"L40",
+"Nature|low|1|truffle hunter @ Village|walk",
+"I look for truffles near a village in the {zone}, and I have a pig called Duchess. She smells them under the oak trees, and I dig them up before she eats them. She earns all our money, so she gets apples and a warm stable. I really love her. I tell her every day."
+],
+[
+"m",
+"L41",
+"Nature|low|2|rich idler @ Manor|walk",
+"I have a manor in the {zone} with a big garden, and it’s all mine. I walk around it every morning, once along the wall and once through the pear trees. I know what everything is called. A gardener does the digging. I tell him that it looks beautiful, and I eat a pear."
+],
+[
+"m",
+"L42",
+"Nature|low|3|flower seller @ Market|talk",
+"I sell flowers at a market in the {zone}. I buy them from the growers early in the morning and tie them up with ribbon. When somebody walks past, I say something nice about their eyes, and often they stop. I tell them how to keep the flowers fresh, too. By noon I’ve usually sold out."
+],
+[
+"m",
+"L43",
+"Animal Handling|low|1|horse breeder @ Ranch|work",
+"I breed horses on a ranch in the {zone}. I brush them, ride them and get them used to people. I love every one of them, and I tell them how handsome they are. Then a buyer comes with a good price and I sell. I do miss them for a day or two."
+],
+[
+"m",
+"L44",
+"Animal Handling|low|2|stable master @ Castle|talk",
+"I run the stables at a castle in the {zone}. I have twelve horses to feed, and I decide who gets which saddle. The nobles come to ride in the morning, and I hold the horse and chat with them. One countess always tells me the gossip. The horses are nice too."
+],
+[
+"m",
+"L45",
+"Animal Handling|low|3|rich idler @ Manor|leisure",
+"I live in a manor in the {zone}, I have money, and I have four dogs. They sleep on silk cushions, the same kind that I have. I brush them myself, because they won’t let anybody else do it. We all have chicken for lunch. They are getting a bit round, and so am I."
+],
+[
+"m",
+"L46",
+"Cooking|low|1|rich idler @ Manor|talk",
+"I live in a manor in the {zone} with my wife. She is rich, and I got to know her because I made her a plum cake. She asked for another one, and it went on like that. We have a cook now, but on Sundays I send him home and do it myself."
+],
+[
+"m",
+"L47",
+"Cooking|low|2|sweet maker @ Shop|work",
+"I make sweets in a little shop in the {zone}. I boil the sugar in the morning, and then I cut toffee and roll almonds in honey. I call all my customers sweetheart, even the grumpy baker from next door. He buys a bag every day. I eat too much of it myself."
+],
+[
+"m",
+"L48",
+"Cooking|low|3|butler @ Manor|idle",
+"I’m a butler at a manor in the {zone}. I open the door, polish the silver and carry in the dinner. When the cook is ill I do the cooking too, and they say mine is better. Nothing in the house belongs to me, but I get to touch all of it every day."
+],
+[
+"m",
+"L49",
+"Mining|low|1|gold digger @ Mining town|work",
+"I dig for gold near a mining town in the {zone}. I have my own little hole, a pickaxe and a pan. Most days I find a few crumbs, and I put them in a glass jar on the window. It’s enough for bread and rent. I shake the jar every evening before bed."
+],
+[
+"m",
+"L50",
+"Mining|low|2|gem hunter @ Mining town|angry",
+"I dig for gems near a mining town in the {zone}. It’s filthy, my dears. I have dirt in my ears, and my nice shirts stay in the trunk. Every week I say that I’m giving it up. But I’m good at finding the right spot, and then I see something red and keep digging."
+],
+[
+"m",
+"L51",
+"Mining|low|3|treasure hunter @ Old ruins|rest",
+"I dig for treasure in some old ruins in the {zone}. I dig down along the walls, put in beams so that nothing falls on me, and look through all the dirt. I sell old tiles and bits of bronze, and I live on that. In the evening I plan what I’ll buy when I’m rich."
+],
+[
+"m",
+"L52",
+"Smithing|low|1|goldsmith @ Workshop|work",
+"I’m a goldsmith now, with a small workshop in the {zone}. I melt the gold, hammer it and make chains and earrings. It isn’t my gold, but I have it in my hands all day. I sweep the floor very carefully in the evening. I have never liked any work so much."
+],
+[
+"m",
+"L53",
+"Smithing|low|2|rich idler @ Manor|rest",
+"An uncle left me some money and a manor in the {zone}, so I don’t do anything now. Before that I stood at a forge all day, and I was always hot and black in the face. I sold the hammer in the first week. Now I sit in the shade and drink something cold."
+],
+[
+"m",
+"L54",
+"Smithing|low|3|enchanter @ Workshop|work",
+"I’m an enchanter, and I have a workshop in the {zone}. I make rings that keep you warm, or that shine in the dark. I do swords as well, because people ask for them, but they are heavy and not very pretty. I take my time with the rings. I try on every one."
+],
+[
+"m",
+"L55",
+"Crafting|low|1|glassblower @ Workshop|work",
+"I blow glass in a workshop in the {zone}. I make cups and bottles for the inns, and coloured beads and lamps when I have time. It’s hot, and I burn my fingers now and then. In the morning the sun comes in on the shelf and everything shines. I like that very much."
+],
+[
+"m",
+"L56",
+"Crafting|low|2|shoemaker @ Workshop|work",
+"I make shoes in a workshop in the {zone}. Everybody gets a good pair that keeps the water out. When somebody rich comes in, I take out the soft leather and measure the foot twice, and I sew on a little buckle. I know I shouldn’t make a difference. But they do pay double."
+],
+[
+"m",
+"L57",
+"Crafting|low|3|rich idler @ Manor|idle",
+"I have a small manor in the {zone}, and I don’t have to work. But I bought too many curtains and a white horse, and now I have to be careful. So I mend the chairs and the roof myself, and I’m quite good at it. I write down every coin. It’s awful."
+],
+[
+"m",
+"L58",
+"Tailoring|low|1|tailor @ Shop|talk",
+"I have a tailor’s shop in the {zone}. I make coats and dresses, and I mend a lot of trousers. When a customer stands in front of the mirror, I tell them how lovely they look. If the coat doesn’t suit them, I change it until I can say it. They nearly always buy the hat too."
+],
+[
+"m",
+"L59",
+"Tailoring|low|2|flying carpet weaver @ Shop|work",
+"I weave flying carpets in a shop in the {zone}. One carpet takes me half a year, because it has to be very even or it flies crooked. People get impatient, and I give them tea and tell them it will be beautiful. Then they pay a lot, and I can live on it until the next one."
+],
+[
+"m",
+"L60",
+"Tailoring|low|3|rich idler @ Manor|idle",
+"My wife is rich, and we live in a manor in the {zone}. I have a whole room just for my clothes. I change for breakfast, for lunch and for dinner. I do the fine sewing myself, because nobody else gets the collars right. My wife says I look handsome, and I ask her twice."
+],
+[
+"m",
+"L61",
+"Artistry|low|1|goldsmith @ Workshop|work",
+"I’m a goldsmith in the {zone}, and in my workshop I make mostly wedding rings. The couples come in together, and I measure their fingers and draw them a few patterns. I always ask how they met. Sometimes I cry a little. Then I tell them the price, and sometimes they cry too."
+],
+[
+"m",
+"L62",
+"Artistry|low|2|rich idler @ Manor|leisure",
+"I’m rich, and I live in a manor in the {zone}. I buy pretty things, mostly paintings and little boxes. I paint a bit myself, so I know what is good. Every week I hang everything in a different place. I was afraid that I would get bored without work, but I haven’t been yet."
+],
+[
+"m",
+"L63",
+"Artistry|low|3|actor @ Theatre|work",
+"I’m an actor at a theatre in the {zone}. I like playing dukes and rich merchants best, because of the costumes. The rings are only glass, but I wear them until the last person has gone home. The pay is small. People throw flowers, and once somebody threw a coin."
+],
+[
+"m",
+"H1",
+"Melee|high|1|pirate @ Ship|attack",
+"I’m captain of a pirate ship in the {zone}, and people know my name in every harbour. We leave the little fishing boats alone. We go after the big ones with painted sails, and I’m always the first on board. I’m still the best with a sword. The crew gets paid every week."
+],
+[
+"m",
+"H2",
+"Melee|high|2|arena champion @ Arena|celebrate",
+"I fight in the big arena in the {zone}, and I’m the champion. There are posters with my face on them. I train all morning and fight twice a month. People shout my name, and I blow kisses to them. Afterwards I get the prize money in a velvet bag. I love both."
+],
+[
+"m",
+"H3",
+"Melee|high|3|royal champion @ Castle|idle",
+"I’m the king’s champion now, at his castle in the {zone}. If somebody challenges the king, I fight for him. It doesn’t happen often, because people have heard of me. The rest of the time I stand next to him in gold armour. He is very generous, and I adore him."
+],
+[
+"m",
+"H4",
+"Ranged|high|1|shooting champion @ Arena|work",
+"I go in for shooting contests, and I live next to the big arena in the {zone}. First I ask what the prize is. If it’s big, I come, and I usually win. I’ve won four silver cups, a cow and a lot of gold. The other archers groan when they see me."
+],
+[
+"m",
+"H5",
+"Ranged|high|2|royal champion @ Castle|talk",
+"I’m Royal Champion, my dears! I live at the castle in the {zone}, and I shoot for the crown at all the great contests. I practise for three hours every morning. I have a sash and a new title, and the guards have to say all of it. I sign everything with it, even the laundry list."
+],
+[
+"m",
+"H6",
+"Ranged|high|3|rich idler @ Manor|leisure",
+"I live in a manor in the {zone}, and I’m rich from all the contests I won. People still know my name. Now I only shoot for fun, at apples on the garden wall. Sometimes a young archer comes and wants to see it. I hit ten out of ten, and then we have lunch."
+],
+[
+"m",
+"H7",
+"Magic|high|1|court wizard @ Castle|work",
+"I’m the court wizard at a castle in the {zone}. I keep the walls safe with my magic, I advise the queen, and at feasts I make fireworks. Three other courts wanted me too. This one paid the most, and I told them so. I have a tower and a very good chair."
+],
+[
+"m",
+"H8",
+"Magic|high|2|stage magician @ Theatre|celebrate",
+"I do magic at the grandest theatre in the {zone}. I make a whole piano float over the seats, and at the end I disappear. We are sold out until spring. Rich people send wine and invitations to my room, from countries I’ve never seen. I answer every letter, and I keep the wine."
+],
+[
+"m",
+"H9",
+"Magic|high|3|rich idler @ Manor|rest",
+"I live in a manor in the {zone} and do nothing. People write to me and say that a great wizard should do something important. I did, and I was paid for it, and now I have all the gold I wanted. I use my magic to bring me the biscuits. I’m very content."
+],
+[
+"m",
+"H10",
+"Spirit|high|1|cult leader @ Old ruins|talk",
+"I lead a cult now, in some old ruins in the {zone}. We have a few hundred followers. We sing at sunrise, I bless everybody, and I talk for an hour about love. They bring me honey, rings and embroidered cushions. I know all their names, and I really do love them. I love the cushions too."
+],
+[
+"m",
+"H11",
+"Spirit|high|2|rich idler @ Manor|idle",
+"I have a big manor in the {zone}. People come from far away to ask for my blessing, and they always leave a gift. So I’m rich. But in the evening they all go home, and then I feel lonely. I didn’t expect that. I talk to the gardener a lot, and he is very patient."
+],
+[
+"m",
+"H12",
+"Spirit|high|3|curse breaker @ Town house|work",
+"I break curses, and I have a beautiful town house in the {zone}. The oldest families send for me, because nobody else can do the bad ones. Last week it was a crown that made people cry. I prayed over it for three nights. They pay whatever I ask, and they send a carriage."
+],
+[
+"m",
+"H13",
+"Leadership|high|1|guild master @ Town hall|work",
+"I’m the head of the merchants’ guild, and I sit in the town hall in the {zone}. I decide who buys what and when, and I stop them from quarrelling. Since I came, all the members have got rich. I have too, of course. They clap when I come in, and I let them."
+],
+[
+"m",
+"H14",
+"Leadership|high|2|lord @ Manor|idle",
+"I’m a lord now! I have a manor in the {zone}, with three villages and a lot of people who come to me with their troubles. I listen to them on Mondays. We have mended the bridge and the mill. They call me \"my lord\", and I still look round to see who is meant."
+],
+[
+"m",
+"H15",
+"Leadership|high|3|bandit chief @ Bandit hideout|celebrate",
+"I’m the chief of a band of robbers, and we have a hideout in the {zone}. There are sixty of us. We stop rich carriages, and I’m very polite about it. In the evening I share out the money, the same for everybody, and some goes to the village. I learned from you to pay people on time."
+],
+[
+"m",
+"H16",
+"Negotiation|high|1|banker @ Town hall|work",
+"I run the biggest bank in the {zone}, and my office is in the town hall. Dukes come to me when they need a loan, and we talk about it over cake until I like the numbers. Behind my desk is the door to the vault. I go in every morning just to say hello."
+],
+[
+"m",
+"H17",
+"Negotiation|high|2|matchmaker @ Town house|talk",
+"I’m a matchmaker, and noble families come to my town house in the {zone} from everywhere. I find husbands and wives for their sons and daughters. They want land and a good name, and I get them that. I also make the two have tea together first. If they yawn, I start again."
+],
+[
+"m",
+"H18",
+"Negotiation|high|3|mine owner @ Manor|walk",
+"I own gold mines now, five of them. I bought them cheaply, because I talked to the owners for a very long time. I live in a manor in the {zone}, and once a month the gold comes in on a cart. I sell it to kings, and I never take the first offer."
+],
+[
+"m",
+"H19",
+"Intimidation|high|1|auctioneer @ Market|work",
+"I’m an auctioneer, and the great market in the {zone} is full when I’m there. I sell paintings, castles and racehorses. When a rich man stops bidding, I look at him and wait. I don’t say anything. Then he bids again. Last month a duke paid a fortune for a vase, and he thanked me."
+],
+[
+"m",
+"H20",
+"Intimidation|high|2|pirate @ Ship|talk",
+"I’m a pirate captain in the {zone}, and everybody is afraid of my ship. We put up the flag and I shout once. Then they send the gold over in a little boat, all nicely packed. I haven’t had to fight since summer. I send them a thank-you note."
+],
+[
+"m",
+"H21",
+"Intimidation|high|3|rich idler @ Manor|idle",
+"I’m very rich, and I live in a manor in the {zone}. The whole country is afraid of me, and nobody comes near the gate. But I still get up at night to see if my money is there. It always is. I have nine locks, and I’m thinking about a tenth."
+],
+[
+"m",
+"H22",
+"Roguery|high|1|gem hunter @ Mining town|celebrate",
+"I live in a mining town in the {zone}, and I find gems. I climb into cracks and old shafts where nobody else fits, and I open doors that other people have locked. The biggest ruby in the world was mine for a week. Then a queen bought it. I still think about it when I’m in bed."
+],
+[
+"m",
+"H23",
+"Roguery|high|2|thief @ Town house|work",
+"I’m a thief now, a very good one, and I have a pretty town house in the {zone}. I only take jewels. I see them at a party, on somebody’s neck, and then I can’t sleep until I have them. The newspapers write about me. They don’t know my name, and it’s hard to keep quiet."
+],
+[
+"m",
+"H24",
+"Roguery|high|3|rich idler @ Manor|rest",
+"I was the best thief anybody had ever heard of, and now I’m rich and live in a manor in the {zone}. I pay for everything, even for apples. It still feels funny. Sometimes I open my own locks with a hairpin to see if I can. My neighbours think I was in the wool trade."
+],
+[
+"m",
+"H25",
+"Lore|high|1|treasure hunter @ Old ruins|work",
+"I look for lost treasures, and at the moment I’m working in some old ruins in the {zone}. I read old letters and maps for months, and then I know where to dig. I’ve found two kings’ treasures that everybody had given up on. The scholars want to talk about the writing. I want to see the gold."
+],
+[
+"m",
+"H26",
+"Lore|high|2|antique dealer @ Shop|talk",
+"I have an antique shop in the {zone}, and collectors come from all over the world. I know how old a chair is when I touch it. I tell them that they have wonderful taste, and then I show them the next room. They usually buy the chair, the table and the lamp. I wrap everything myself."
+],
+[
+"m",
+"H27",
+"Lore|high|3|rich idler @ Manor|idle",
+"I live in a manor in the {zone}, and I have the finest collection of old coins in the world. I’ve written three books about them. Professors come to look, and I let them hold the ones that aren’t gold. In the evening I take the coins out and say goodnight to them."
+],
+[
+"m",
+"H28",
+"Doctor|high|1|royal physician @ Castle|work",
+"I’m the royal physician at a castle in the {zone}. I only treat kings and queens now, and they have the same colds as everybody else. They complain more. I hold their hands, I give them the right medicine, and they get well. One queen gave me a ring because I got rid of her cough."
+],
+[
+"m",
+"H29",
+"Doctor|high|2|apothecary @ Shop|work",
+"I’m an apothecary, and my shop in the {zone} is quite famous. I make a fever medicine that really works, and ships take it all over the world. I got rich with it. I still stand behind the counter in the morning, because I like people. In the afternoon I do the money."
+],
+[
+"m",
+"H30",
+"Doctor|high|3|rich idler @ Manor|rest",
+"I live in a manor in the {zone}. I was a very famous doctor, and people paid me terribly well. One day I counted it all and it was enough, so I stopped. I sleep late and play cards. If the neighbour’s back hurts, I go over and have a look. I don’t take anything for it."
+],
+[
+"m",
+"H31",
+"Alchemy|high|1|alchemist @ Laboratory|work",
+"I’m an alchemist, and I have a big laboratory in the {zone}. I make medicines and dyes that nobody else can make, and the universities write to me about them. But at night I try to make gold. So far I’ve made something yellow. It smells of eggs. I’m sure I’m close."
+],
+[
+"m",
+"H32",
+"Alchemy|high|2|perfume maker @ Shop|work",
+"I make perfume, and my shop in the {zone} sells the most expensive perfumes in the world. There are only six bottles in the window. One of them has forty flowers in it, and I need a year to make it. Princesses wait for it. I wear a drop on Sundays, and it makes me feel very rich."
+],
+[
+"m",
+"H33",
+"Alchemy|high|3|rich idler @ Manor|celebrate",
+"I invented a cream that takes away wrinkles, and I sold the recipe for a mountain of gold. Now I live in a manor in the {zone} and never have to work again. Everybody knows my name because of the jar. I still make a small pot for myself, and my skin looks lovely."
+],
+[
+"m",
+"H34",
+"Athletics|high|1|pearl diver @ Fishing village|celebrate",
+"I dive for pearls in a fishing village in the {zone}. I can go deeper than anybody else, so I bring up the biggest ones. People come in boats to watch me. A pearl of mine is in an empress’s crown. I sell almost all of them, but I kept two for my ears."
+],
+[
+"m",
+"H35",
+"Athletics|high|2|dancer @ Theatre|work",
+"I’m a dancer at the great theatre in the {zone}. I jump very high, and people gasp, and I love that. I practise all day, and my feet look terrible. After the show there are presents in my room, flowers and cufflinks and once a fur coat. I thank everybody very sweetly."
+],
+[
+"m",
+"H36",
+"Athletics|high|3|rich idler @ Manor|leisure",
+"I won all the big races, and now I’m rich and live in a manor in the {zone}. I still run every morning and swim in the lake, so that my trousers fit. Then the tailor comes. I have far too many jackets. People ask me how I stay so handsome, and I’m happy to tell them."
+],
+[
+"m",
+"H37",
+"Survival|high|1|gem hunter @ Mining town|work",
+"I look for gems in the worst mountains in the {zone}, and I have a room in the mining town there. I go up where the ice is and where the maps stop. Nobody else goes, so the best stones are still there. I’m scared the whole time. Then I find a blue one, and I forget about it."
+],
+[
+"m",
+"H38",
+"Survival|high|2|treasure hunter @ Old ruins|walk",
+"I hunt for treasure, and people have written songs about it. Just now I’m camping in some old ruins in the {zone}. When I find gold, I go to the city and live like a prince for a few months. Then it’s all gone, and I pack my tent again. I don’t mind. I like both."
+],
+[
+"m",
+"H39",
+"Survival|high|3|rich idler @ Manor|talk",
+"I found my way to a lost gold city, and now I’m rich and have a manor in the {zone}. It’s very comfortable. But I miss all of you, and I miss payday most. We stood in a line and you put the coins in my hand. Nobody gives me my money now. It’s just there."
+],
+[
+"m",
+"H40",
+"Nature|high|1|rare flower breeder @ Terraced hill|work",
+"I breed rare flowers on a terraced hill in the {zone}. I have a black lily and a rose that smells of oranges, and nobody else can grow them. Rich people pay a fortune for one pot. I water them myself and sing to them. When one is sold, I explain to the buyer how to treat it."
+],
+[
+"m",
+"H41",
+"Nature|high|2|rich idler @ Manor|leisure",
+"I live in a manor in the {zone}. I got rich with my flowers, and now I only grow them for the woman I love. She likes yellow, so half the garden is yellow. Every morning I put a fresh bunch next to her cup. I used to ask what everything costs. For her I don’t even ask."
+],
+[
+"m",
+"H42",
+"Nature|high|3|winemaker @ Terraced hill|work",
+"I have a vineyard on a terraced hill in the {zone}, and I make wine for lords and kings. I know every row, and I taste the grapes every day until they are right. There is never enough for everybody, so the price is high. The kings write me very polite letters to get a barrel."
+],
+[
+"m",
+"H43",
+"Animal Handling|high|1|racehorse trainer @ Ranch|celebrate",
+"I train racehorses on a ranch in the {zone}, and they win nearly everywhere. I’m up at four, I watch them run, and I know from their ears how they feel. I love them all. When one wins, I kiss it on the nose in front of everybody. When one loses, we don’t talk until supper."
+],
+[
+"m",
+"H44",
+"Animal Handling|high|2|riding teacher @ Ranch|work",
+"I teach riding on a ranch in the {zone}, and I only take rich pupils. They come from very far, because I’m supposed to be the best. I tell them that they sit beautifully, and then I tell them to put their heels down. The horses are calm with me, so nobody falls off much."
+],
+[
+"m",
+"H45",
+"Animal Handling|high|3|rich idler @ Manor|walk",
+"I have a manor in the {zone} with a big white stable. I trained famous horses for years, and now I own thirty of my own. On Sundays I invite people and ride past them, slowly, on the golden one. He knows that he is pretty. I comb his tail myself, and it takes an hour."
+],
+[
+"m",
+"H46",
+"Cooking|high|1|palace cook @ Castle|work",
+"I’m the king’s cook, at his castle in the {zone}. I have twenty people in my kitchen and a very tall hat. I plan the feasts, and I make all the sauces myself. The king eats what I cook every day! Last week he sent his plate back for more, and I told everybody."
+],
+[
+"m",
+"H47",
+"Cooking|high|2|rich idler @ Manor|celebrate",
+"I’m rich now, and I live in a manor in the {zone}. People say nobody in the world cooks better than I do. So I give big dinners, and counts and duchesses come. I do the fish and the dessert myself. I put the ones with the longest titles next to me. They eat a lot."
+],
+[
+"m",
+"H48",
+"Cooking|high|3|winemaker @ Terraced hill|leisure",
+"I make wine on a terraced hill in the {zone}, and it’s famous now. I cook too, so I know what it has to taste like next to a good roast. I have a glass every evening and I really like it. Then I think of what the bottle costs, and I like it even more."
+],
+[
+"m",
+"H49",
+"Mining|high|1|gem hunter @ Mining town|work",
+"I live in a mining town in the {zone}, and I’m a gem hunter. I knock on the rock and listen, and then I know where to dig. Mine owners from all over want me to come and knock for them. I mostly dig for myself. This week I found an emerald as big as a plum."
+],
+[
+"m",
+"H50",
+"Mining|high|2|gem cutter @ Shop|idle",
+"I cut gems in my own shop in the {zone}. I dug up so many stones that I know exactly how they break, and people send me the most precious ones in the world. I look at a stone for days before I touch it. Nobody hurries me. I hold it up to the window and I’m happy."
+],
+[
+"m",
+"H51",
+"Mining|high|3|mine owner @ Manor|talk",
+"I own three gold mines, and I live in a manor in the {zone}. I dug in mines myself for a long time, so I know when a tunnel isn’t safe. My miners get good wages, dry boots and hot meals, and I visit them every week. They find my gold! Of course I’m nice to them."
+],
+[
+"m",
+"H52",
+"Smithing|high|1|goldsmith @ Workshop|idle",
+"I’m a goldsmith with a workshop in the {zone}, and I make crowns. Kings send me their measurements in a letter. A crown takes me three months, and in that time I get very fond of it. I put it on when I’m alone. Then the soldiers come to collect it, and I wave to them."
+],
+[
+"m",
+"H53",
+"Smithing|high|2|gem cutter @ Shop|talk",
+"I’m a gem cutter, and I have a shop in the {zone}. I make my own tools, very fine ones, and that’s why my stones shine more than others. The rich customers like to watch me work, so I put in two armchairs. They tell me about their divorces. I listen, and they order earrings."
+],
+[
+"m",
+"H54",
+"Smithing|high|3|rich idler @ Manor|leisure",
+"I live in a manor in the {zone}, and I’m rich enough to do as I please. Everybody still wants my jewellery, and I say no very nicely. I only make some for people I love. This month it was a brooch for my sister. I even gave her the gold. I was surprised too."
+],
+[
+"m",
+"H55",
+"Crafting|high|1|architect @ Town house|work",
+"I’m an architect, and I have a fine town house in the {zone}. I build houses for very rich people, with ballrooms and marble stairs. They always want one more tower. I tell them that it’s a wonderful idea and what it costs. I go to the building every day and check the walls with my own hands."
+],
+[
+"m",
+"H56",
+"Crafting|high|2|rich idler @ Manor|walk",
+"I live in a manor in the {zone}, and I built it myself. I’ve built for princes, but this one is mine. It has big windows, a warm floor, and a cupboard that nobody can find. Builders come from far away to look at the stairs. I walk around in my socks and I’m very pleased."
+],
+[
+"m",
+"H57",
+"Crafting|high|3|clockmaker @ Workshop|work",
+"I make clocks in a workshop in the {zone}, golden ones, for kings. Some of them have little birds that come out and sing. One clock takes me a year, and the smallest wheels are as thin as a hair. When they all go off together at noon, it’s very loud. I love it."
+],
+[
+"m",
+"H58",
+"Tailoring|high|1|dressmaker to the rich @ Town house|talk",
+"I make dresses for rich ladies, in a town house in the {zone}. Half the court wears my things. The ladies come for a fitting and stay all afternoon. I pin the silk, they tell me everything, and I tell them that they look divine. I adore them. They bring me chocolates, and they pay on the day."
+],
+[
+"m",
+"H59",
+"Tailoring|high|2|court tailor @ Castle|work",
+"I’m the court tailor at a castle in the {zone}. I make the coats for the royal family, and all the robes for the big days. I have a room full of silk and a drawer full of gold thread. I sit by the window and sew all day. I’ve never been so happy at work."
+],
+[
+"m",
+"H60",
+"Tailoring|high|3|rich idler @ Manor|celebrate",
+"I live in a manor in the {zone}, and I go to a lot of parties. I made my money with my needle, and I still make all my own clothes. Everybody waits to see what I have on. Last week it was green velvet with pearl buttons. By now half the town wears green."
+],
+[
+"m",
+"H61",
+"Artistry|high|1|goldsmith @ Workshop|talk",
+"I’m a goldsmith, and I have a workshop in the {zone}. People say that nobody makes finer things, so I only work for those who can pay a lot. I do perhaps ten pieces a year. I draw each one first, for weeks. When somebody asks for a discount, I offer them a biscuit."
+],
+[
+"m",
+"H62",
+"Artistry|high|2|actor @ Theatre|celebrate",
+"I’m an actor at the big theatre in the {zone}. I play the great lovers, and I die for love five evenings a week. People cry, and they wait for me at the back door afterwards. I’m paid more than the owner. I drink honey for my voice, and I sleep until noon."
+],
+[
+"m",
+"H63",
+"Artistry|high|3|rich idler @ Manor|rest",
+"My paintings made me rich, and now I have a manor in the {zone}. Young artists come to visit me, because they need money. They say that I’m a genius and that my coat is lovely. I know exactly what they are doing, I did it myself. I enjoy it very much, and I buy their pictures."
+],
+[
+"w",
+"G1",
+"greeting",
+"Sweethearts, it’s me! Put down whatever you are doing. If you are counting money, finish that first."
+],
+[
+"w",
+"G2",
+"greeting",
+"Dear all, I made a list of your names so that I don’t forget anybody. The leader is at the top, of course."
+],
+[
+"w",
+"G3",
+"greeting",
+"Good evening, darlings. I put on my nicest dress to write to you, and nobody here can see it."
+],
+[
+"w",
+"G4",
+"greeting",
+"To the best leader I ever worked for. I have worked for richer ones, but they were no fun."
+],
+[
+"w",
+"G5",
+"greeting",
+"Is it payday at the fort today? I always think of you on payday. Hello, everybody!"
+],
+[
+"w",
+"G6",
+"greeting",
+"Hello, my treasures. I have a cold, and nobody is making enough fuss of me, so I’m writing to you."
+],
+[
+"w",
+"G7",
+"greeting",
+"My dear leader, I’m sure you look well. You always did, even with mud on you. It’s me!"
+],
+[
+"w",
+"G8",
+"greeting",
+"My dears, I have so much gossip, and nobody here knows the people in it. How are you all?"
+],
+[
+"w",
+"G9",
+"greeting",
+"Did you get my last letter? I put perfume on it. I put some on this one too. Hello, everybody!"
+],
+[
+"w",
+"G10",
+"greeting",
+"Hello from me! I wanted to wait until one of you wrote first, but I got too curious."
+],
+[
+"w",
+"J1",
+"joined",
+"I came to the fort to sell ribbons, and nobody wanted any. Then I saw your mercenaries getting paid. I asked if you needed one more, and I joined that afternoon. I still have some of the ribbons."
+],
+[
+"w",
+"J2",
+"joined",
+"I joined right after I left a man who had lost all his money. I know how that sounds. This time I wanted money of my own, and you were looking for people."
+],
+[
+"w",
+"J3",
+"joined",
+"When I joined, I asked for a month’s pay in advance. You offered me a week. I had only hoped for a day, so I was very happy, and I tried to look disappointed."
+],
+[
+"w",
+"J4",
+"joined",
+"On the day I joined, you gave me a helmet, and it squashed my hair. I asked for a prettier one. You said I could have one when I had stayed a year. I got it, darling."
+],
+[
+"w",
+"J5",
+"joined",
+"I joined the company with a very big signature, with curls. I had practised it in case I ever married a count. Somebody asked if I was a lady, and I didn’t say no."
+],
+[
+"w",
+"J6",
+"joined",
+"The night after I joined, I put a chair against my door, because of my bracelets. In the morning the woman from the next room asked me where I had bought them. We talked until noon."
+],
+[
+"w",
+"J7",
+"joined",
+"My grandmother told me to find a rich man or a good trade. I couldn’t find the man, so I joined your company. She was disappointed until I sent her a goose."
+],
+[
+"w",
+"J8",
+"joined",
+"When I joined, I told you that I would leave if the pay was ever late. Once it was two days late. I packed my bag, and then I sat on it and waited."
+],
+[
+"w",
+"J9",
+"joined",
+"I was serving beer before I joined. You left me a very big tip, and I asked what you did for a living. A week later I stood at your gate with my bag."
+],
+[
+"w",
+"J10",
+"joined",
+"I was so nervous when I came to join that I couldn’t stop talking. I praised your boots, your gate and your dog. You told me that I had the job, and I praised the dog again."
+],
+[
+"w",
+"M1a",
+"founded",
+"I was one of the few who founded the company. In the first week we didn’t even have a table. I told everybody that we would be rich by summer. We weren’t, but I bought us a tablecloth."
+],
+[
+"w",
+"M1b",
+"founded",
+"A few of us founded the company, and I was there from the first week. I said that I would stay for a month and then find something better paid. I said that every month for a while."
+],
+[
+"w",
+"M2a",
+"captured",
+"You captured me at {place}, long before I fought for you. I told you that my father was a duke, so that you would treat me nicely. He sold onions. You gave me a cushion anyway."
+],
+[
+"w",
+"M2b",
+"captured",
+"The first time we met was at {place}, and you took me prisoner. My dress got torn. Much later I was your mercenary, and I still talked about that dress when I wanted something from you."
+],
+[
+"w",
+"M3a",
+"thrall",
+"I was a thrall at the fort before I was a mercenary. Once I was scrubbing the floor, and I found a coin under a bench. I kept it in my shoe for weeks. I felt so rich."
+],
+[
+"w",
+"M3b",
+"thrall",
+"When I was your thrall, I told everybody what I would buy if I ever got paid. A comb came first. Then I became a mercenary, and I bought the comb on my first payday."
+],
+[
+"w",
+"M4a",
+"pens",
+"I was a thrall, and then you put me back among the captives. I had thought that you liked me. I wasn’t sweet to you for a long time after that, and I’m usually sweet to everybody."
+],
+[
+"w",
+"M4b",
+"pens",
+"When I was a thrall, you put me back with the captives, and there was nothing to do down there. I was so bored. I did everybody’s hair, and they told me about their sweethearts."
+],
+[
+"w",
+"M5a",
+"won-over",
+"I was a captive, and then you made me a mercenary and gave me a key to my own door. I showed that key to everybody. I locked and unlocked the door all evening, just because I could."
+],
+[
+"w",
+"M5b",
+"won-over",
+"You asked me to be your mercenary when I was still your captive. I asked if I would be paid for the time in the cell too. You said no. I was so happy that I hugged you."
+],
+[
+"w",
+"M6a",
+"captured-squad",
+"Our squad took {name} captive at {place}, and I tied the rope. {name} said that it hurt, so I put my good scarf underneath. I got it back very dirty. I would still do it again."
+],
+[
+"w",
+"M6b",
+"captured-squad",
+"Our squad captured {name} at {place}. I had hoped for somebody with jewels, and {name} only had a wet hat. I said so, out loud. That was mean, and I brought {name} an apple later."
+],
+[
+"w",
+"M7a",
+"left-close",
+"Nobody was closer to me than {name}, and then {name} left the company. When it was time to say goodbye, I said I was busy with my hair. I should have come down to the gate."
+],
+[
+"w",
+"M7b",
+"left-close",
+"{name} and I were very close, and we always argued about the good chair by the fire. Then {name} left the company, and I had the chair to myself. I didn’t like sitting in it."
+],
+[
+"w",
+"M8a",
+"sold-close",
+"When you sold {name}, who was so close to me, I ran to my room to see how much I had saved. It wasn’t nearly enough to buy {name} back. I had spent it all on shoes."
+],
+[
+"w",
+"M8b",
+"sold-close",
+"You sold {name}, one of the dearest people I had. I didn’t say one sweet thing to you for a month. I think you noticed. I still get angry about it sometimes, even now."
+],
+[
+"w",
+"M9a",
+"escaped-close",
+"When {name} escaped from the fort, my warm cloak was gone too. We were so close, and {name} could have just asked me for it. I never told you about the cloak. I hope it helped."
+],
+[
+"w",
+"M9b",
+"escaped-close",
+"{name} was so dear to me, and escaped from the fort without a word. I told everybody that I had seen it coming. I hadn’t. I kept two pieces of cake back that evening, as always."
+],
+[
+"w",
+"M10a",
+"retired-close",
+"When {name} retired, I said that I would come too, right after the next payday. {name} knew me so well and only laughed. There were a lot of paydays after that, and I missed {name} on all of them."
+],
+[
+"w",
+"M10b",
+"retired-close",
+"{name} retired before me. We had been so close that I helped with the packing, and I found three of my own things in the bag. I let {name} keep them. One was my good mirror."
+],
+[
+"w",
+"M11a",
+"returned-close",
+"My dear {name} had retired, and I had filled the empty cupboard with my dresses. Then {name} came back to the company, and I had to take them all out again. I didn’t mind one bit."
+],
+[
+"w",
+"M11b",
+"returned-close",
+"{name} was my favourite person, and came back to the company after retiring. I asked if the money had run out. {name} said it was just too quiet. We gossiped until the sun came up."
+],
+[
+"w",
+"M12a",
+"caught",
+"I ran away from the fort before I was free to go. I wore my pretty shoes, because I didn’t want to leave them behind. One heel broke, and you caught me sitting next to the path."
+],
+[
+"w",
+"M12b",
+"caught",
+"I ran away from the fort when I wasn’t free yet, and you caught me in a barn. I cried, because that usually helps me. You gave me a handkerchief and took me back anyway."
+],
+[
+"w",
+"M13a",
+"caught-squad",
+"{name} had run away from the fort, and you sent me, because I can talk to people. I found {name} and talked for hours. I think {name} came back with me so that I would stop."
+],
+[
+"w",
+"M13b",
+"caught-squad",
+"You sent me to bring {name} back to the fort after {name} had run away. I did, and you gave me extra money. I bought a bracelet with it. I never liked wearing that one."
+],
+[
+"w",
+"M14a",
+"won-nightmare",
+"Our squad won the Nightmare quest at {place}, and then I only wanted a hot bath. I said I would pay ten coins for one. Somebody heated the water for me and really took the ten coins."
+],
+[
+"w",
+"M14b",
+"won-nightmare",
+"On the evening after our squad won the Nightmare quest at {place}, I put on all my jewellery at once. It looked silly. I had thought that I would never wear it again, so I wanted all of it."
+],
+[
+"w",
+"M15a",
+"lost-nightmare",
+"Our squad lost the Nightmare quest at {place}. I had already planned to buy a fur collar with the pay. That night nobody talked. I went round with my box of sweets until it was empty."
+],
+[
+"w",
+"M15b",
+"lost-nightmare",
+"After our squad lost the Nightmare quest at {place}, I wanted to look for safer work. I even wrote you a goodbye letter. Then I heard the others laughing in the kitchen, and I went down to them."
+],
+[
+"w",
+"M16a",
+"raid",
+"When the fort was raided, I stood on the wall and threw things down. Stones first, then pots, then that big ugly vase. We kept them all out. I told you that the raiders broke the vase."
+],
+[
+"w",
+"M16b",
+"raid",
+"I defended the stairs in the raid on the fort, and I still had my hair in curlers. I shouted that nobody would get my necklaces. I was thinking of all of you too. I should have shouted that."
+],
+[
+"w",
+"M17a",
+"first-easy",
+"I dressed up for the company’s first quest, at {place}. It was an easy one, and our squad won it. When we got the money, I kissed everybody on the cheek, and they all had lipstick on them."
+],
+[
+"w",
+"M17b",
+"first-easy",
+"I still have one coin from {place}, where our squad won the company’s very first quest. It was an easy one, and we were so proud. You know that I never keep a coin for long."
+],
+[
+"w",
+"M18a",
+"first-medium",
+"Before the company’s first Medium quest, at {place}, I said that I had a headache. I was only scared. You told me what it paid, and I felt better. Our squad won, and I got a new shawl."
+],
+[
+"w",
+"M18b",
+"first-medium",
+"When our squad had won the company’s first Medium quest, at {place}, we bought a whole roast pig. I ate until I had to open my belt. It was the best supper I had with you."
+],
+[
+"w",
+"M19a",
+"first-hard",
+"After our squad won the company’s first Hard quest, at {place}, my face was black and half my hair was burned. Somebody told me that I looked beautiful. I like compliments, and that was a very nice one."
+],
+[
+"w",
+"M19b",
+"first-hard",
+"Our squad won the company’s first Hard quest, at {place}, and then the client wanted to pay us less. I was tired and dirty, and I talked to him for an hour. We got all of it."
+],
+[
+"w",
+"M20a",
+"first-nightmare",
+"Our squad won the company’s first Nightmare quest, at {place}. My hands shook so much that I couldn’t hold my purse. Somebody carried it home for me. I had never let anybody do that before."
+],
+[
+"w",
+"M20b",
+"first-nightmare",
+"After our squad won the company’s first Nightmare quest, at {place}, people in town gave me things for nothing. I got a cake, gloves and a haircut. I told the story again every time."
+],
+[
+"w",
+"M21a",
+"best-friends",
+"{name} and I both wanted the same hat at the market, and that’s how we became best friends. We bought it together and took turns. It looked better on {name}. I said that once, and only once."
+],
+[
+"w",
+"M21b",
+"best-friends",
+"{name} became my best friend, and always told me when I was being greedy. Then {name} passed me the cake. Nobody says it to me now, and I think I’m getting worse."
+],
+[
+"w",
+"M22a",
+"enemies",
+"{name} and I are sworn enemies. It started on my birthday, when {name} gave me a broom. I know that my room was untidy. But a broom, my dears! I had hoped for a necklace."
+],
+[
+"w",
+"M22b",
+"enemies",
+"{name} told a very rich visitor how old I really am, and since then we have been sworn enemies. I was going to get a ride in a golden carriage. I’m still cross about that carriage."
+],
+[
+"w",
+"M23a",
+"love",
+"When I fell in love with {name}, I started helping with the dishes, just so that we could stand next to each other. Me, with my nice hands! You all knew it before I did."
+],
+[
+"w",
+"M23b",
+"love",
+"I fell in love with {name}, and I stopped flirting with everybody else. The first week was hard. Some merchants with gold watches came to the fort, and I only asked them what time it was."
+],
+[
+"w",
+"M24a",
+"broke-up",
+"{name} and I broke up, and I said it was because I was bored. That was unkind, and it wasn’t even true. We had no money that month, and I’m not nice when I’m worried."
+],
+[
+"w",
+"M24b",
+"broke-up",
+"After {name} and I broke up, I cried for two days, and then I bought a dress. I had nobody to show it to. You told me that it was pretty, and that was sweet of you."
+],
+[
+"w",
+"M25a",
+"made-up",
+"{name} and I had broken up, and we didn’t speak. Then I had a fever, and {name} brought me oranges, and you know what oranges cost. We made up before I had finished the first one."
+],
+[
+"w",
+"M25b",
+"made-up",
+"After {name} and I broke up, I told you all that it was over for good. Then we made up. I found out that you had been betting on it, and nobody had asked me to join in."
+],
+[
+"w",
+"M26a",
+"engaged",
+"When I got engaged to {name}, my ring was copper, and it made my finger green. I wore it every day anyway. If somebody asked about my finger, I told them the whole story."
+],
+[
+"w",
+"M26b",
+"engaged",
+"{name} and I got engaged quietly, after supper. I had always wanted music and fifty guests for that. I was a bit cross for an hour, and then I was so happy that I couldn’t sleep."
+],
+[
+"w",
+"M27a",
+"divorced",
+"When {name} and I got divorced, I said that I would marry somebody rich next. I said it loudly, so that {name} would hear. {name} only looked tired. I wish I had kept my mouth shut."
+],
+[
+"w",
+"M27b",
+"divorced",
+"I got divorced from {name}, and I was embarrassed, because you had all given us such nice wedding presents. I tried to give the big bowl back to the cook. I was told to keep it and eat something."
+],
+[
+"w",
+"M28a",
+"married",
+"I saved for a year for my wedding dress. Then I married {name}, and it rained, and we all danced in the mud. The dress was ruined. I complained about it, but I kept dancing."
+],
+[
+"w",
+"M28b",
+"married",
+"When I married {name}, I wanted everything to be very grand. I walked in slowly, like a princess, and then I saw {name} and started to run. I lost a shoe. Somebody gave it back to me at supper."
+],
+[
+"w",
+"M29a",
+"birth",
+"When {name} and I had our child, you all came with presents. For once I didn’t look at them first, because I was looking at the baby. I opened them the next day, and they were lovely."
+],
+[
+"w",
+"M29b",
+"birth",
+"{name} and I had a child, and I sold my pearl necklace to pay for a good cradle. I thought that I would mind. The baby slept well in it, so I slept too, and I didn’t mind."
+],
+[
+"w",
+"M30a",
+"kin-captive",
+"When you brought me to the fort as a captive, I told the guards that I came from a very grand family. Then {name}, who is my family and already lived there, walked past and laughed."
+],
+[
+"w",
+"M30b",
+"kin-captive",
+"I came to the fort as a captive, and {name}, my own family, was living there. We hadn’t spoken since we argued about a teapot. {name} hugged me and cried. I said {name} could have the teapot."
+],
+[
+"w",
+"M31a",
+"kin-captive-close",
+"{name}, who is family, was brought to the fort as a captive. I took cake down every evening, a piece for {name} and a piece for the guards, so that they would let me stay longer."
+],
+[
+"w",
+"M31b",
+"kin-captive-close",
+"They brought in {name}, my own family, as a captive. I stood at the door and scolded {name} for never writing to me. Then I came to you and was very sweet to you for weeks."
+],
+[
+"w",
+"M32a",
+"kin-found",
+"I had just sold {name} a bracelet, for much too much. Then we found out that {name} is family. I gave half of the money back. For family I think that’s fair, don’t you?"
+],
+[
+"w",
+"M32b",
+"kin-found",
+"When I found out that {name} is family, I ran to the kitchen and told everybody. I don’t have many relatives, and most of them don’t like me. {name} already did, so that was very nice."
+],
+[
+"w",
+"M33a",
+"child-home",
+"When I was small, one of my parents fought for the company and always came home with a present for me. So I grew up and joined too. I had thought there would be less mud."
+],
+[
+"w",
+"M33b",
+"child-home",
+"I grew up and joined the company, as one of my parents had done before me. You said that I had the same laugh. I had hoped you would like my dress, but that was much nicer."
+],
+[
+"w",
+"M34a",
+"child-home-parent",
+"I always hoped that my child {name} would marry somebody rich. Then {name} was grown up and came to join the company. I saw {name} laughing with you all at supper, and I didn’t say anything."
+],
+[
+"w",
+"M34b",
+"child-home-parent",
+"My own child {name} grew up, came to the fort and joined the company. The first thing {name} asked you was when payday is. You looked at me, and I was so proud, my dears."
+],
+[
+"w",
+"M35a",
+"level",
+"You often praised people who were good at something, and you never praised my hair. So I worked hard and became good at {skill}. Then you praised me too. I asked you to say it louder."
+],
+[
+"w",
+"M35b",
+"level",
+"I used to get bored with everything after a week. Then I started with {skill}, and I waited to get bored, and I didn’t. That’s how I got good at {skill}. It surprised my friends."
+],
+[
+"w",
+"M36a",
+"level-high",
+"When I was one of the best in the world at {skill}, a man offered me three times my wages. I told you about it, so that you would worry a bit. I had already said no."
+],
+[
+"w",
+"M36b",
+"level-high",
+"My sisters always said that I’m only good at shopping. With you I became one of the best in the world at {skill}. I wrote to all four of them the same day."
+],
+[
+"w",
+"M37a",
+"level-first",
+"I was the first in the company who was really good at {skill}, and you liked to show me to visitors. I loved that. When I heard somebody at the gate, I quickly changed my dress."
+],
+[
+"w",
+"M37b",
+"level-first",
+"Nobody in the company was really good at {skill} before I was. When I got stuck, there was nobody to ask, so I told the cat about it. The cat was bored. I know that look."
+],
+[
+"w",
+"M38a",
+"star",
+"When we found out how much talent I have for {skill}, everybody was amazed, and I was cross. I could have been paid for it for years! You laughed, but I meant it."
+],
+[
+"w",
+"M38b",
+"star",
+"Nobody thought that I had much talent for {skill}, and some of you even made bets. It turned out that I have a lot. I had bet on myself, and I bought silk stockings with the money."
+],
+[
+"w",
+"M39a",
+"new-skill",
+"I had never been able to do anything with {skill}, and then I learned it at the fort. When it worked for the first time, I ran to tell you. You were in the bath, so I shouted through the door."
+],
+[
+"w",
+"M39b",
+"new-skill",
+"At the fort I learned {skill}, which I never could do before. I promised my teacher a silver button for every lesson. I’m a slow learner, and my coat was open the whole winter."
+],
+[
+"w",
+"M40a",
+"award",
+"I had written a speech in case I won {award} at the end of the year. It was very long. Then I did win, and I forgot all of it and only said thank you."
+],
+[
+"w",
+"M40b",
+"award",
+"At the end of that year I won {award}. I put it next to my plate at every meal, for a month. Somebody always had to ask me to move it to get to the bread."
+],
+[
+"w",
+"M41a",
+"years",
+"I was with the company for {years} years. I don’t like to say it, because people start working out how old I am. But I liked nearly all of it, and I would like you to know that."
+],
+[
+"w",
+"M41b",
+"years",
+"In my {years} years with the company I had three rich admirers, and I got bored with all of them. I never got bored with you, not even when we had only turnips to eat."
+],
+[
+"w",
+"M42a",
+"epithet",
+"I always wanted to be called Countess. I asked you all to do it once, and you did it for a day. Then I earned the name “{epithet}”, and now everybody uses it without being asked."
+],
+[
+"w",
+"M42b",
+"epithet",
+"I earned the name “{epithet}” when I was with you. The first time a shopkeeper called me that, he gave me the gloves for half the price. I was proud too, and I went back the next day."
+],
+[
+"w",
+"M43a",
+"first-good",
+"I made the company’s first {good} in the workshop. I put my initials on it, very large, right in the middle. You said that they were a little big. I thought they were just right."
+],
+[
+"w",
+"M43b",
+"first-good",
+"I promised that the company’s first {good} would be ready on Monday, and it took me three weeks more. I was so ashamed of that. You said it was good work, and I had pudding twice."
+],
+[
+"w",
+"L1",
+"Melee|low|1|pirate @ Ship|celebrate",
+"I’m a pirate, darlings, on a ship in the {zone}. When we take a ship I fight with a short sword and I sing while I do it. Then comes the best part. We tip it all out on a blanket and share it. Everybody picks one thing in turn. I got a parasol last time."
+],
+[
+"w",
+"L2",
+"Melee|low|2|rich idler @ Manor|talk",
+"I live in a manor in the {zone} with my husband. I married him for his money, and I told him so before the wedding. He said that he had guessed. We are good friends. I teach him to fight with a sword on Tuesdays, and he is terrible at it."
+],
+[
+"w",
+"L3",
+"Melee|low|3|bouncer @ Tavern|angry",
+"I’m a bouncer at a tavern in the {zone}. I stand at the door in a nice dress, and I look at people’s shoes. Guests with good shoes get a smile and a table by the fire. If somebody starts a fight, I carry them out. I’ve only torn one sleeve so far."
+],
+[
+"w",
+"L4",
+"Ranged|low|1|rich idler @ Manor|leisure",
+"I live on my savings in a small manor in the {zone}. It’s quiet. I have a crossbow over the door, a few hens and a box with my money. I count it after breakfast and again before bed. If I’m careful, it will last. I’m not always careful, but I try."
+],
+[
+"w",
+"L5",
+"Ranged|low|2|caravan guard @ Caravan|walk",
+"I guard a caravan in the {zone}. I sit on top of the last wagon with my bow and watch the road. Several of the merchants are rich, and two of them aren’t married. I bring them tea. One likes to talk about pepper, so I’m learning a lot about pepper."
+],
+[
+"w",
+"L6",
+"Ranged|low|3|trick archer @ Circus|work",
+"I’m a trick archer with a circus in the {zone}. I shoot an apple off a man’s head, and then I shoot standing on a horse. When people like it, they throw coins, and I pick up every one with a curtsy. My costume has little mirrors on it. I sewed on more last week."
+],
+[
+"w",
+"L7",
+"Magic|low|1|rich idler @ Manor|celebrate",
+"I have the life I always wanted, my dears, in a manor in the {zone}. I have hot chocolate in bed and a different dressing gown for every day. My magic is still good enough to open the curtains without getting up. I thought I might get tired of it. I don’t."
+],
+[
+"w",
+"L8",
+"Magic|low|2|fortune teller @ Market|work",
+"I tell fortunes at a market in the {zone}. I lay out the cards, I make a little blue smoke with magic, and I tell people that love is coming, and money too. Nobody wants to hear about anything else. I charge two coins. An old widow came back to tell me that it was true."
+],
+[
+"w",
+"L9",
+"Magic|low|3|enchanter @ Workshop|work",
+"I put spells on rings in a small workshop in the {zone}. One finds lost keys, and one stops you from snoring. I have to try them all on, to be sure that they work. Sometimes I have one on every finger, and then I can’t hold my pen. People pay well for the snoring one."
+],
+[
+"w",
+"L10",
+"Spirit|low|1|fortune teller @ Market|rest",
+"I have a little table at a market in the {zone}, and I tell people their fortune. I hold their hand and close my eyes, and I do feel things. If they have no money, I feel much less, and I start to yawn. I know that isn’t nice. I’m working on it."
+],
+[
+"w",
+"L11",
+"Spirit|low|2|rich idler @ Manor|idle",
+"I live in a manor in the {zone}. My husband died in the autumn, and he left me everything. I used to joke about that. Now I say a prayer for him every evening, and I still have two cups brought up. I have the prettiest black dress. I would rather show it to him."
+],
+[
+"w",
+"L12",
+"Spirit|low|3|shrine keeper @ Temple|work",
+"I look after a little shrine in the {zone}. I sleep in the room behind it, I sweep, light the lamps and pray with people. When somebody leaves an offering, I thank them so much that they blush. Honey, candles, coins, I like all of it. The coins are for the roof, and I do give them to the roof."
+],
+[
+"w",
+"L13",
+"Leadership|low|1|rich idler @ Manor|work",
+"I’m a rich lady now, with a manor in the {zone}. I have a maid, a cook and an old gardener with a bad back. In the morning they stand in a row, and I tell them what to do. I learned that from watching you. They do it well, and I say thank you."
+],
+[
+"w",
+"L14",
+"Leadership|low|2|harbour master @ Harbour|talk",
+"I’m the harbour master in a port in the {zone}. I tell the ships where to tie up, I write them in the book, and I take the fee. The fishing boats get a nod from me. When a big ship with silk comes in, I put on my good hat and go down myself."
+],
+[
+"w",
+"L15",
+"Leadership|low|3|theatre owner @ Theatre|leisure",
+"I own a little theatre in the {zone}. I tell the actors when to be there and the musicians when to be quiet. After the show I sit on the edge of the stage and count the money by candlelight. I make little towers of ten. The actors come and watch me do it."
+],
+[
+"w",
+"L16",
+"Negotiation|low|1|pawnbroker @ Shop|idle",
+"I have a pawnshop in the {zone}. People need money, so they leave me their rings, and I give them a fair price after we’ve argued a bit. There are forty rings in the case just now. I know whose they are. When somebody comes to get theirs back, I’m glad for them, and a bit sad."
+],
+[
+"w",
+"L17",
+"Negotiation|low|2|matchmaker @ Town house|work",
+"I’m a matchmaker, in a rented town house in the {zone}. I pour coffee, and I ask what they earn. Then I ask if they are kind. Some people get upset that I do it in that order. But I’ve seen a lot of couples argue about money, and mine hardly ever do."
+],
+[
+"w",
+"L18",
+"Negotiation|low|3|rich idler @ Manor|talk",
+"I live in a manor in the {zone}, and my husband is rich. I tell him in the morning that I saw some lovely gloves. At lunch I say that I don’t really need them. By evening I usually have them. He knows how I do it by now, and I think he enjoys it."
+],
+[
+"w",
+"L19",
+"Intimidation|low|1|auctioneer @ Market|talk",
+"I sell things by auction at a market in the {zone}. I’m so loud that they hear me at the river. If somebody tries to go home without buying, I point at them and ask them why. They come back and buy a lamp. Most of it is old furniture. I sold fourteen lamps this week."
+],
+[
+"w",
+"L20",
+"Intimidation|low|2|rich idler @ Manor|angry",
+"I’m rich, and I live in a manor in the {zone}. When people visit me, I look at their hands first. If they haven’t brought anything, I get quiet, and they get nervous. So now they all bring something. I have so much jam. I would like it if somebody thought of earrings."
+],
+[
+"w",
+"L21",
+"Intimidation|low|3|pirate @ Ship|attack",
+"I’m a pirate on a ship in the {zone}. When we stop somebody, I go across and ask for the jewels very politely. I say please. If they say no, I ask again in my other voice, and then I get them. I let people keep their wedding rings, unless they are rude."
+],
+[
+"w",
+"L22",
+"Roguery|low|1|rich idler @ Manor|walk",
+"I live in a manor in the {zone}, and everybody there thinks that I’m a baroness. I’m not, as you know. I had money, so I made up a title and a dead husband. I hold a fan and complain about my jewels being heavy. It’s such fun. Please write \"Baroness\" on the envelope."
+],
+[
+"w",
+"L23",
+"Roguery|low|2|pawnbroker @ Shop|talk",
+"I have a little pawnshop in the {zone}. When people bring me something, I tell them how young they look, and then I offer them too little. Most of them smile and take it. I know, I know. With old ladies I pay the proper price, because one of them hugged me."
+],
+[
+"w",
+"L24",
+"Roguery|low|3|thief @ Town house|work",
+"I live in a small town house in the {zone}, and I’m a thief. I sit down next to somebody with a nice coat, I laugh at their jokes, and then I have their purse. I only do it once or twice a week. Some of the jokes are really good, and those I let go."
+],
+[
+"w",
+"L25",
+"Lore|low|1|relic dealer @ Shop|talk",
+"I sell old relics in a shop in the {zone}. Yesterday I sold a rusty key. I looked it up and told the man which castle it was from, and that a bride had lost it. The castle is true. The bride I’m not sure about. Without the story it would still be in the drawer."
+],
+[
+"w",
+"L26",
+"Lore|low|2|treasure hunter @ Old ruins|work",
+"I go through old ruins in the {zone} and look for treasure. It’s mostly walls. I have to read a lot of signs about laws and sheep, and I yawn all day. Then something shines in the dirt, and I’m wide awake. I found a silver pin on Monday. It paid for the whole month."
+],
+[
+"w",
+"L27",
+"Lore|low|3|rich idler @ Manor|leisure",
+"I live in a manor in the {zone}, and I have money, so I read love stories from morning until night. I read them in three languages now. I like it when he is rich and she is stubborn. If it ends badly, I throw it across the room. I have to buy a lot of books."
+],
+[
+"w",
+"L28",
+"Doctor|low|1|rich idler @ Manor|rest",
+"I took a job as a nurse in a manor in the {zone}. The owner had broken his leg, and he was rich and very grumpy. I looked after him for four months. Then he was well, and he asked me to stay, and we got married. So now I live here. He still limps when he wants cake."
+],
+[
+"w",
+"L29",
+"Doctor|low|2|masseur @ Hot spring|work",
+"I give massages at a hot spring in the {zone}. I know about sore backs, and I talk the whole time. I hear about everybody’s lawsuits and daughters. The rich guests leave a coin under the towel for me. I always lift the towel very slowly, so that I can look forward to it."
+],
+[
+"w",
+"L30",
+"Doctor|low|3|apothecary @ Shop|work",
+"I’m an apothecary with a small shop in the {zone}. I sell drops for coughs and powder for headaches, and I like to be paid. But last week a man had no money, and his wife was ill, and I just gave him the bottle. It’s the third time. I don’t know what’s wrong with me."
+],
+[
+"w",
+"L31",
+"Alchemy|low|1|perfume maker @ Shop|work",
+"I make perfume and sell it in my own shop in the {zone}. I spend more on the bottles than on what’s inside. They are green and blue, with little glass stoppers. Violet is my best one. When a customer has money, I open everything for her, and then we both sneeze."
+],
+[
+"w",
+"L32",
+"Alchemy|low|2|rich idler @ Manor|leisure",
+"I’m a rich woman now, in a manor in the {zone}, and I’m busy all day with being beautiful. I mix the face cream myself, with cucumber. Then I do my nails, then my hair, and then it’s time for dinner. My husband once came in when I was all green. He only said good morning."
+],
+[
+"w",
+"L33",
+"Alchemy|low|3|potion maker @ Laboratory|work",
+"I make potions in a small laboratory in the {zone}. I can do sleeping drops and wart cream, but everybody wants love potions. They only make you brave and give you pink cheeks. I tell people that, and they buy them anyway. I stir all morning, and the whole place smells of cherries."
+],
+[
+"w",
+"L34",
+"Athletics|low|1|pearl diver @ Fishing village|work",
+"I dive for pearls in a fishing village in the {zone}. I go down twenty times in a morning, and I bring up a basket of shells. Then we all sit on the beach and open them together. I love that part so much. My hair is always wet, and I’ve given up on it."
+],
+[
+"w",
+"L35",
+"Athletics|low|2|rich idler @ Manor|celebrate",
+"I have a manor in the {zone} and enough money, so I go to every ball I can find. I dance until the musicians beg me to sit down. The gentlemen get tired long before I do. I’ve worn out six pairs of shoes since summer. My feet are fine, thank you for asking."
+],
+[
+"w",
+"L36",
+"Athletics|low|3|dancer @ Theatre|work",
+"I dance at a theatre in the {zone}. I’m in the second row, on the left, and I do the high kicks. I know where the expensive seats are, and I smile over there. The others noticed and teased me. But I got a box of candied plums from up there, and they all had some."
+],
+[
+"w",
+"L37",
+"Survival|low|1|rich idler @ Manor|rest",
+"I have a manor in the {zone}, with thick carpets and a full pantry. You know I was poor for a long time. I’ve eaten nettles, and I can make a fire with wet wood. I don’t want to do either again. I go and look at the pantry sometimes, just to see it."
+],
+[
+"w",
+"L38",
+"Survival|low|2|treasure hunter @ Open road|walk",
+"I travel along the roads in the {zone} with a tent and a map, and I look for treasure. I’m good at finding water and somewhere dry to sleep. Treasure I don’t find very often. I do odd jobs for my supper. But I have a really good feeling about the next hill, my dears."
+],
+[
+"w",
+"L39",
+"Survival|low|3|gem hunter @ Mining town|celebrate",
+"I hunt for gems near a mining town in the {zone}. I go up into the hills with a goat that carries my tent, and I wash gravel in the streams. Most stones are tiny. I shout every time anyway, and the goat has got used to it. I earn enough for a room with a bath."
+],
+[
+"w",
+"L40",
+"Nature|low|1|rich idler @ Manor|rest",
+"I live in a manor in the {zone}, and I’m sitting in my garden just now. I sit here every day. I planted lavender by the bench, and that was the last work I did. There are bees, and somebody brings me lemonade at three. I’m so happy doing nothing. I should have started sooner."
+],
+[
+"w",
+"L41",
+"Nature|low|2|truffle hunter @ Village|work",
+"I look for truffles near a village in the {zone}. I crawl around under the hazel trees and I smell the ground. I had one good skirt, and it’s brown now. But a big truffle pays for ten skirts. I wash them in a bowl, wrap them in moss and send them to town."
+],
+[
+"w",
+"L42",
+"Nature|low|3|flower seller @ Market|talk",
+"I sell flowers at a market in the {zone}. My favourite customers are rich men in love, because they never know what to get. I ask what she is like, and then I tell him that she needs three dozen. I write the little card too, if he’s shy. They come back and tell me how it went."
+],
+[
+"w",
+"L43",
+"Animal Handling|low|1|rich idler @ Manor|leisure",
+"I’m rich now, and I live in a manor in the {zone} with nine cats. They have no money at all, and they’ve never given me anything but a mouse. I adore them. They come when I call, all nine, and they sleep on my ball gowns. I would be cross with anybody else."
+],
+[
+"w",
+"L44",
+"Animal Handling|low|2|falconer @ Castle|idle",
+"I look after the falcons at a castle in the {zone}. I train the birds, clean their claws and carry them out when the lords go hunting. I look good with a falcon on my arm, and I know it. The youngest lord often asks me about feathers. I’ve let him hold the glove."
+],
+[
+"w",
+"L45",
+"Animal Handling|low|3|snake charmer @ Market|work",
+"I’m a snake charmer at a market in the {zone}. I play the flute, and three big snakes come out of the basket and dance. On a slow day I let them do just a little. When I see silk and gold in the crowd, I put one around my neck. The snakes are very sweet, really."
+],
+[
+"w",
+"L46",
+"Cooking|low|1|rich idler @ Manor|rest",
+"I live in a manor in the {zone}, and I have my own cook. I know how to do it all, you remember, but I don’t want to peel another onion in my life. I ring a bell and there is pie. I only go down to the kitchen to taste, and to say more butter."
+],
+[
+"w",
+"L47",
+"Cooking|low|2|sweet maker @ Shop|work",
+"I have a sweet shop in the {zone}. I make fudge and candied violets and little sugar crowns, and I sell them in striped bags. There’s a queue on market day. The shop is so small that only four people fit in. I paid off the oven last month, and I danced around it."
+],
+[
+"w",
+"L48",
+"Cooking|low|3|barkeep @ Tavern|talk",
+"I run the bar at a tavern in the {zone}. I cook a stew in the morning and pour beer until midnight. People tell me about their wives and their knees. I say \"oh, you poor thing\" and fill the glass. If the glass stays empty for too long, I go and listen to somebody else."
+],
+[
+"w",
+"L49",
+"Mining|low|1|gold digger @ Mining town|celebrate",
+"I dig for gold near a mining town in the {zone}. I have a small bit of land by a stream, and I swing the pick myself. When I find some gold, I run into town to show it to people, even if it’s as small as a flea. They are very nice about it. They get out their glasses and look."
+],
+[
+"w",
+"L50",
+"Mining|low|2|gem hunter @ Mining town|work",
+"I dig for gems near a mining town in the {zone}. I start before it gets light, and I dig longer than anybody else. I want a house with a proper bath and a blue front door. I’ve already picked out the door. My arms have got so big that I had to change my sleeves."
+],
+[
+"w",
+"L51",
+"Mining|low|3|rich idler @ Manor|leisure",
+"I dug in the hills in the {zone} for a while, and one day I hit a lump of gold as big as my head. I screamed so much that people came running. I bought a manor with it, and I’ve lived well ever since. The pickaxe is in the hall. I put a ribbon on it."
+],
+[
+"w",
+"L52",
+"Smithing|low|1|goldsmith @ Workshop|work",
+"I’m a goldsmith, and I have a small workshop in the {zone}. I make simple rings, thin and smooth, for people who don’t have much. I hammer them round and polish them with a cloth. I wear each one for a day before I sell it. I tell the customers, and they don’t seem to mind."
+],
+[
+"w",
+"L53",
+"Smithing|low|2|rich idler @ Manor|idle",
+"I’m rich, and I live in a manor in the {zone}. I have three chests of jewellery, and yesterday I bought another brooch. I mend the clasps myself, because I still have my little hammer. I couldn’t wear it all if I lived to be two hundred. My dears, it was shaped like a beetle."
+],
+[
+"w",
+"L54",
+"Smithing|low|3|enchanter @ Workshop|work",
+"I’m an enchanter with a workshop in the {zone}. I make small silver charms, a clover or a fish, and I put a bit of luck into them. Then I fix them to people’s purses. They say that they lose fewer coins that way. I do about ten a day. My own purse has seven."
+],
+[
+"w",
+"L55",
+"Crafting|low|1|rich idler @ Manor|leisure",
+"I live in a manor in the {zone}, and I’m decorating it. My husband pays, and I choose. I’ve done the blue room, the yellow room and the stairs. I put up the shelves myself, because the men did it crooked. He asked where his old chair is. I’m having it covered in pink."
+],
+[
+"w",
+"L56",
+"Crafting|low|2|glassblower @ Workshop|work",
+"I blow glass in a workshop in the {zone}. In the morning I make bottles, because I have to. In the afternoon I make glass jewels, red and green ones, and women buy them to go dancing. I wear some myself. I’m saving up for a real one, and I have about a quarter of it."
+],
+[
+"w",
+"L57",
+"Crafting|low|3|shoemaker @ Workshop|talk",
+"I make shoes in a small workshop in the {zone}. They are pretty ones, with bows and little heels. I charge a lot, and people gasp. Then they put them on and walk up and down, and they pay. I do two pairs a week. My own old boots have a hole, I keep forgetting."
+],
+[
+"w",
+"L58",
+"Tailoring|low|1|hat maker @ Shop|talk",
+"I make hats and sell them in my shop in the {zone}. I sew them at night and put feathers on in the morning. When a lady tries one on, I hold my hand to my heart. Then she tries another. Mrs Plum has bought eleven, and she really does have the head for it."
+],
+[
+"w",
+"L59",
+"Tailoring|low|2|maid @ Manor|work",
+"I’m a maid at a manor in the {zone}. I take care of my lady’s dresses. I brush the velvet, mend the lace and iron for hours. She has sixty-two of them, and I know them all. When she’s away, I hold one up in front of the mirror. She gave me an old silk one at New Year."
+],
+[
+"w",
+"L60",
+"Tailoring|low|3|rich idler @ Manor|celebrate",
+"I have a manor in the {zone}, and there isn’t much in it, because I spend everything on dresses. I have two chairs and ninety dresses. I alter them myself, so that they sit right. My neighbour asked if I’m sorry about the money. I was wearing the red one at the time. I’m not sorry."
+],
+[
+"w",
+"L61",
+"Artistry|low|1|rich idler @ Manor|leisure",
+"I’m a rich lady with a manor in the {zone}, and I give little concerts there. I sing, and the guests have to listen, because I give them dinner afterwards. I really am quite good. When they clap, I sing two more. An old general always cries at the slow ones, so I always invite him."
+],
+[
+"w",
+"L62",
+"Artistry|low|2|goldsmith @ Workshop|work",
+"I’m a goldsmith in a little workshop in the {zone}. I draw leaves and birds on lockets with a very fine needle. I don’t earn a lot, and I live in the room upstairs. But every day I have gold in my hands, real gold. It gets warm when you hold it. I hum the whole time."
+],
+[
+"w",
+"L63",
+"Artistry|low|3|artist’s model @ Art studio|idle",
+"I’m an artist’s model, in a studio in the {zone}. I sit very still, and people paint me. I used to draw a bit too, so I tell them when the nose is wrong. I like it best when they hang a necklace on me. It’s cold in there, and I’m not allowed to talk."
+],
+[
+"w",
+"H1",
+"Melee|high|1|rich idler @ Manor|rest",
+"I won so many big fights that I have enough gold for the rest of my life, so I stopped. I live in a manor in the {zone} now. My sword is in a cupboard with the winter coats. Young fighters write and ask me to teach them. I tell them to save their money."
+],
+[
+"w",
+"H2",
+"Melee|high|2|pirate @ Ship|idle",
+"I’m a pirate captain in the {zone}, and there are pictures of me in all the harbours. They always draw me with the big ruby earrings. I took those from an admiral. I fight in all my jewels, because I like how they swing. The crew says that they can hear me coming."
+],
+[
+"w",
+"H3",
+"Melee|high|3|arena champion @ Arena|attack",
+"I’m the champion of the great arena in the {zone}. I train every day, and I fight once a week. If the prize is small, I win, but I take my time. If it’s a chest of gold, they put it where I can see it, and then I’m very quick. The crowd knows this too."
+],
+[
+"w",
+"H4",
+"Ranged|high|1|rich idler @ Manor|walk",
+"I’m rich, and I have a manor in the {zone} with a forest. I invite nobles to go hunting with me. Everybody knows how well I shoot, so they are always a bit nervous. I let the old marquis hit something first. Then we all have a long lunch, and I hear who is getting married."
+],
+[
+"w",
+"H5",
+"Ranged|high|2|shooting champion @ Arena|celebrate",
+"I shoot in the great arena in the {zone}, and I’ve won the golden arrow five times. They put the target so far away that most people can’t see it. I can. Everybody goes quiet, I shoot, and then they scream. I sleep with the arrows on my bedside table, all five in a vase."
+],
+[
+"w",
+"H6",
+"Ranged|high|3|gunsmith @ Workshop|work",
+"I make guns in my workshop in the {zone}, and kings order them from me. They want gold on them, so I put gold on them, with lions or their dead mothers. But they also shoot straight, because I test every one a hundred times. I do four a year. The waiting list is very grand."
+],
+[
+"w",
+"H7",
+"Magic|high|1|court wizard @ Castle|talk",
+"I’m Court Wizard at a castle in the {zone}. I stop the floods and the hail, and I sit two chairs from the king. My robe has a train, and somebody carries it. I have my own staircase! The magic is hard work, but then I walk down my staircase to dinner, and I feel wonderful."
+],
+[
+"w",
+"H8",
+"Magic|high|2|enchanter @ Workshop|work",
+"I’m an enchanter, and I have a workshop in the {zone}. I make necklaces that keep off poison, and earrings that let you understand any language. Every queen wants one. Two of them ordered the same necklace, so I had to write some very careful letters. I’m booked for three years, my dears."
+],
+[
+"w",
+"H9",
+"Magic|high|3|rich idler @ Manor|leisure",
+"I live in a manor in the {zone}. I could move a mountain, and people do ask me to. I use my magic to keep the bath hot and the soup warm, and to turn the pages when I read. Last week I moved a cloud, because it was in front of my deckchair."
+],
+[
+"w",
+"H10",
+"Spirit|high|1|rich idler @ Manor|talk",
+"I have a manor in the {zone}, and everything in it is what I wanted. People come from far away for my blessing. The other day the cook’s old father brought me a pair of socks that he had knitted. He just likes me. I cried for an hour. I didn’t know that I wanted that too."
+],
+[
+"w",
+"H11",
+"Spirit|high|2|cult leader @ Old ruins|work",
+"I’m the leader of a cult, darlings! We live in some old ruins in the {zone}, and I teach people that gold makes them happy. I talk about it every evening, and everybody holds a coin and breathes slowly. Hundreds of people come. They all look very happy, and I think that I’m right."
+],
+[
+"w",
+"H12",
+"Spirit|high|3|high priest @ Temple|idle",
+"I’m High Priest at a temple in the {zone}. The roof is gold, and so are the doors. I lead the big prayers, and thousands of people come. My robe is so heavy that two people help me into it. I do believe in it all, very much. I also look lovely when the sun comes in."
+],
+[
+"w",
+"H13",
+"Leadership|high|1|lord @ Castle|work",
+"I always wanted a castle, and now I rule one, in the {zone}. I have a town to look after, and soldiers, and a lot of letters. I lowered the tax on bread and raised the one on carriages. People wave when I ride through. The castle is cold, so I bought carpets for all of it."
+],
+[
+"w",
+"H14",
+"Leadership|high|2|guild master @ Town hall|talk",
+"I’m the head of the merchants’ guild in the {zone}, and I have the best room in the town hall. My merchants are all rich, and I love every one of them. I remember their birthdays, and I tell them when to buy wool. When two of them fight, I put them both on a small sofa."
+],
+[
+"w",
+"H15",
+"Leadership|high|3|mine foreman @ Mining town|work",
+"I’m the foreman of the richest gold mine in the world, in the {zone}. I have three hundred people under me, and I know what each of them is good at. We bring up gold every single day. I wear a helmet with a feather. In the evening I weigh it all, and I sing."
+],
+[
+"w",
+"H16",
+"Negotiation|high|1|auctioneer @ Market|work",
+"I’m an auctioneer, and my market hall is in the {zone}. I only sell the really expensive things. Last month it was an island, and a crown with one stone missing. I speak quite softly, so everybody leans forward. I know who can pay more by how they hold their gloves. My little hammer is ivory."
+],
+[
+"w",
+"H17",
+"Negotiation|high|2|matchmaker @ Town house|celebrate",
+"I’m a matchmaker, and I have a town house in the {zone}. Kings send me their daughters. I work out the land and the dowries, and I’m very good at that. But sometimes the two of them look at each other and forget that I’m there. Then I have to go and stand in the hallway."
+],
+[
+"w",
+"H18",
+"Negotiation|high|3|banker @ Town hall|talk",
+"I have the biggest bank in the {zone}, and I work in the town hall. If somebody has a lot of money, I meet them at the door and take their coat myself. We have a little wine, and then they leave the money with me. Princes ask me before they start a war. I say no."
+],
+[
+"w",
+"H19",
+"Intimidation|high|1|debt collector @ Town house|work",
+"I collect debts, and my office is in a town house in the {zone}. I knock, I say \"good morning, darling\", and I sit down. I tell them what they owe, and I stay until I have it. I’ve never had to stay past lunch. Banks send me the cases that nobody else dares to do."
+],
+[
+"w",
+"H20",
+"Intimidation|high|2|pirate @ Ship|celebrate",
+"I’m captain of a pirate ship in the {zone}. When people see my sails, they start throwing their jewels overboard to us. I growl a bit, for the look of it. My crew are all rich by now. They gave me a birthday cake with my flag on it, and nobody had asked them to."
+],
+[
+"w",
+"H21",
+"Intimidation|high|3|crime lord @ Manor|idle",
+"I live in a manor in the {zone}, and I’m a crime lord. Every thief and smuggler in town gives me a share, and I see to it that they don’t hurt anybody. I never shout. I ask how their mother is, and they turn pale. The fishmonger sends oysters. I pay for those."
+],
+[
+"w",
+"H22",
+"Roguery|high|1|rich idler @ Manor|idle",
+"I was a famous thief, and I retired rich, to a manor in the {zone}. Now I can’t sleep, because I know how easy it is. I would come in by the pantry window. So I had it bricked up, and now the pantry is dark. I put a bell on the jewellery box too. The cat keeps ringing it."
+],
+[
+"w",
+"H23",
+"Roguery|high|2|gem hunter @ Mining town|leisure",
+"I’m a gem hunter in the {zone}, and people in the mining towns tell stories about me. I get into places that others say can’t be got into. I sell the good stones, and I live well. The best ones I keep, and nobody knows about them but you. I look at them under the blanket with a candle."
+],
+[
+"w",
+"H24",
+"Roguery|high|3|thief @ Town house|walk",
+"I have a very nice town house in the {zone}, and I’m a thief. I only steal from people who are so rich that they have to look it up in a list. I go in over the roof, in soft shoes. Afterwards I go to their parties and tell them how sorry I am. They pour me champagne."
+],
+[
+"w",
+"H25",
+"Lore|high|1|treasure hunter @ Old ruins|celebrate",
+"I dig up dead kings, my dears, in some old ruins in the {zone}. Well, I dig up their gold. I can read the old writing, so I know which door has a trap behind it. I was the first person in a thousand years to see one of those rooms. Everything was yellow. I sat down and laughed."
+],
+[
+"w",
+"H26",
+"Lore|high|2|antique dealer @ Shop|work",
+"I have an antique shop in the {zone}, and museums send me letters. I can look at a thing for a moment and tell you what it’s worth. I do it with everything. I do it with people’s buttons when they talk to me. A duke brought me his family sword, and I had to tell him it was made last year."
+],
+[
+"w",
+"H27",
+"Lore|high|3|rich idler @ Manor|talk",
+"I’m rich now, and I have a manor in the {zone} with a big library. I invite learned people to stay for the summer. They argue at dinner about dates and dead languages, and I usually know the answer. They never have money, and I’m still not bored. One of them eats only eggs."
+],
+[
+"w",
+"H28",
+"Doctor|high|1|royal physician @ Castle|talk",
+"I’m the royal physician at a castle in the {zone}. The king is quite healthy, but he worries. I feel his forehead, I tuck in his blanket, and I make him eat his cabbage. When he was really ill last winter, I didn’t leave him for nine days. He pays me very well, and he calls me \"nurse\", which I’m not."
+],
+[
+"w",
+"H29",
+"Doctor|high|2|masseur @ Hot spring|work",
+"I give massages at a hot spring in the {zone}, and rich people travel for weeks to get one. I find the sore place with my thumb, they say \"ow\", and then they cry a bit and feel better. A general fell asleep and missed his boat. I have a silver bell and a very fat purse."
+],
+[
+"w",
+"H30",
+"Doctor|high|3|rich idler @ Manor|leisure",
+"I live in a manor in the {zone}. I was a great doctor for so long, and I looked after everybody. Now I look after me. I prescribed myself a nap every afternoon and strawberries when they are in season. I check my own pulse. I’m a very good patient, and I’m in excellent health."
+],
+[
+"w",
+"H31",
+"Alchemy|high|1|perfume maker @ Shop|talk",
+"I have a perfume shop in the {zone}, and queens buy from me. They come in with a veil, so that nobody knows, and then six guards wait outside. I make each of them her own scent and keep the recipe in my head. One wanted to smell like her old dog. I managed it."
+],
+[
+"w",
+"H32",
+"Alchemy|high|2|rich idler @ Manor|walk",
+"I found out how to make silver that never goes dark, and it made me terribly rich. So I live in a manor in the {zone}, and I shop. I start at ten, I stop for lunch, and then I go on. The people in the shops know my name. I bought a harp today. I can’t play it."
+],
+[
+"w",
+"H33",
+"Alchemy|high|3|alchemist @ Laboratory|celebrate",
+"I can make gold, darlings! Real gold! I’m an alchemist now, with a laboratory in the {zone}. It takes three weeks to make a piece as big as a pea, and it costs almost as much as it’s worth. I don’t care. I sit there and watch it turn. I haven’t yawned once this year."
+],
+[
+"w",
+"H34",
+"Athletics|high|1|dancer @ Theatre|celebrate",
+"I’m a dancer at the big theatre in the {zone}, and I’ve danced in every capital there is. I’m on stage alone for half an hour, and I hardly touch the floor. There are always little boxes at the stage door, with bracelets in them. I wear them to practise. My teacher says that they rattle."
+],
+[
+"w",
+"H35",
+"Athletics|high|2|pearl diver @ Fishing village|idle",
+"I live in a fishing village in the {zone}, and I dive for pearls. Nobody goes as deep as I do. The traders come and offer me terrible sums, and I say no. I wear them, all of them, even when I’m gutting fish. I sell a small one when I need bread. The gulls stare at me."
+],
+[
+"w",
+"H36",
+"Athletics|high|3|rich idler @ Manor|rest",
+"You remember how I ran and climbed and jumped off things all day long. Now I live in a manor in the {zone}, very rich, and I lie in a hammock. People still come to see the famous legs. They are under a blanket. I wave with one hand, and in the other I have a cherry."
+],
+[
+"w",
+"H37",
+"Survival|high|1|gem hunter @ Mining town|work",
+"I’m a gem hunter, and I live in a mining town in the {zone}. When there’s a story about a stone on some horrible mountain, I put on my spiked boots and go. I’ve been on peaks that didn’t have a name, so I named them after you lot. I came down with a sapphire last week, and a cold nose."
+],
+[
+"w",
+"H38",
+"Survival|high|2|treasure hunter @ Open road|walk",
+"I’m on the road in the {zone}, looking for treasure, and I write this on my knee. I’ve found a lot of it, people know me in all the inns. But I like the looking too, the bad maps and the old men who swear that it’s under the oak. When I find it, I’m a little sorry."
+],
+[
+"w",
+"H39",
+"Survival|high|3|rich idler @ Manor|idle",
+"I live in a manor in the {zone}. I was the best guide in the world, and rich people paid me a fortune to bring them home alive. Now I’m warm and dry, and dinner is at seven every day. I yawn a lot. Yesterday I put up a tent on the lawn and ate a sausage."
+],
+[
+"w",
+"H40",
+"Nature|high|1|rare flower breeder @ Terraced hill|work",
+"I breed rare flowers on a terraced hill in the {zone}. I made a tulip with silver edges, and it took me six years. One bulb costs as much as a house. I tell every visitor the price before I tell them the name, and I love their faces. I carry the pots in myself when it’s windy."
+],
+[
+"w",
+"H41",
+"Nature|high|2|rich idler @ Manor|walk",
+"I have a manor in the {zone}, and my garden is the most beautiful one for miles. All the counts and countesses next door look over the wall. I’ve got white peacock flowers and a pond that smells of vanilla. I walk around in a big hat, very slowly, so that they have time to look."
+],
+[
+"w",
+"H42",
+"Nature|high|3|potion maker @ Laboratory|work",
+"I make potions in a laboratory in the {zone}, and rich ladies fight over them. They are for smooth skin and thick hair. I grow every herb myself and pick them at the right hour, that’s why they work. I try them all first. I had blue eyebrows for a week, and I had to receive a princess like that."
+],
+[
+"w",
+"H43",
+"Animal Handling|high|1|rich idler @ Manor|walk",
+"I live in a manor in the {zone}, and I go riding every day at eleven. I have a white mare that nobody else could ever ride. I wear green velvet and a hat with a veil, and people stop and stare. I taught her to bow. She does it better than most of the gentlemen."
+],
+[
+"w",
+"H44",
+"Animal Handling|high|2|dragon keeper @ Cave home|work",
+"I live in a cave in the {zone}, and I look after three dragons. I feed them, scrub their backs and polish their gold for them. They count it every night, and I sit with them. We understand each other so well. The big one lets me borrow a crown. I have to give it back before he goes to sleep."
+],
+[
+"w",
+"H45",
+"Animal Handling|high|3|racehorse trainer @ Ranch|talk",
+"I train racehorses on a ranch in the {zone}, and mine win nearly every cup. On race days I wear yellow, so that the horses can find me. The owners are all very rich, and we have strawberries on the stand. I talk to them sweetly. But when the race starts, I scream like a fishwife."
+],
+[
+"w",
+"H46",
+"Cooking|high|1|sweet maker @ Shop|work",
+"I have a sweet shop in the {zone}, and people come from other countries for my chocolates. I put real gold on them, very thin, with a soft brush. You can eat it! I have to hold my breath, because it flies away. By evening I have gold on my nose, and I leave it there."
+],
+[
+"w",
+"H47",
+"Cooking|high|2|feast master @ Castle|talk",
+"I’m the feast master at a castle in the {zone}. I plan the king’s feasts, I choose every dish, and I taste everything. For the last one I ordered two hundred swans made of sugar. The treasurer comes to see me with his book, and he looks so sad. I give him a swan."
+],
+[
+"w",
+"H48",
+"Cooking|high|3|rich idler @ Manor|work",
+"I live in a manor in the {zone} with my husband. I used to cook for emperors, and it made me rich. Now I only cook for him. He likes fried potatoes best, after all those sauces I invented. He says \"mmm\" and closes his eyes. An emperor never did that. I make them nearly every day."
+],
+[
+"w",
+"H49",
+"Mining|high|1|gem cutter @ Shop|work",
+"I cut gems, and I have a shop in the {zone}. I know stones from the inside, because I spent so long digging for them. A rough one looks like nothing, and after two months with me it sparkles. Then a rich person buys it. I wave, I close the shop, and I need cake."
+],
+[
+"w",
+"H50",
+"Mining|high|2|mine owner @ Manor|talk",
+"I own eleven gold mines, and I live in a manor in the {zone}. I go down into each of them and lick the rock, and then I know if it’s any good. People laugh, but they aren’t as rich as I am. I’d like twelve. There’s one for sale in the hills, and I’ve been to look at it three times."
+],
+[
+"w",
+"H51",
+"Mining|high|3|treasure hunter @ Open road|work",
+"I dig for treasure, my dears, and at the moment I’m on the road in the {zone} with my shovel and a cart. I stamp on the ground, and I can feel if there’s something down there. I found gold in a turnip field, and under an inn. The innkeeper has a hole in his floor now, and half of the gold."
+],
+[
+"w",
+"H52",
+"Smithing|high|1|gem cutter @ Shop|work",
+"I’m a gem cutter with a shop in the {zone}. People bring me diamonds as big as eggs, because one wrong knock and it’s gravel. I made my own chisels for it. I once let an assistant hold one, just hold it, and I had to lie down. I do them all myself now. I don’t drink coffee any more."
+],
+[
+"w",
+"H53",
+"Smithing|high|2|goldsmith @ Workshop|work",
+"I’m a goldsmith, and I have a workshop in the {zone}. People say that my jewels are the most beautiful in the world, and I’ve looked around, and it’s true. I hammer gold until it’s as thin as a leaf. A bride came last week and couldn’t speak when she saw her crown. I couldn’t either."
+],
+[
+"w",
+"H54",
+"Smithing|high|3|rich idler @ Manor|talk",
+"I’m very rich, and I live in a manor in the {zone}. I still have a little forge behind the kitchen. I make gold pins and give them to my friends. The postman has one, and so has the woman who does the washing. I’m no good at saying nice things when I mean them. So they get a pin."
+],
+[
+"w",
+"H55",
+"Crafting|high|1|rich idler @ Manor|idle",
+"I have a manor in the {zone}, and I’m rich and not married, so there are seven gentlemen who come to visit. I built a long bench for them in the hall, with carved ends. They take turns. One brings pears, one brings poems. I’ve been thinking about it for two years. I’m in no hurry."
+],
+[
+"w",
+"H56",
+"Crafting|high|2|clockmaker @ Workshop|work",
+"I’m a clockmaker, and my workshop is in the {zone}. My clocks are never wrong, not by a minute in ten years. And then I put gold on them, and rubies for the hours. A sultan said that he couldn’t find the hands. I told him to look between the emeralds. He ordered two more."
+],
+[
+"w",
+"H57",
+"Crafting|high|3|architect @ Town house|work",
+"I’m an architect, and I live in a town house in the {zone}. I build palaces and bridges, and other people pay for them. Isn’t that lovely? I draw a golden dome, somebody gasps, and I say that it would be a shame without it. They stand up very well, my buildings. I climb all over them in my good shoes."
+],
+[
+"w",
+"H58",
+"Tailoring|high|1|dressmaker to the rich @ Town house|work",
+"I make dresses in a town house in the {zone}. A dress from me costs as much as a farm. If somebody asks for the price, I know that they can’t pay it, and I look out of the window. I’m awful, I know. But I sew every hem myself, and no one else in the world gets silk to fall like that."
+],
+[
+"w",
+"H59",
+"Tailoring|high|2|court tailor @ Castle|talk",
+"I’m the court tailor at a castle in the {zone}. I dress two dukes, an archbishop and the Grand Duchess herself. I say the whole title each time I measure somebody, and I enjoy it. The archbishop is ticklish. I sew late into the night before a big ball, and then I watch from the balcony."
+],
+[
+"w",
+"H60",
+"Tailoring|high|3|rich idler @ Manor|walk",
+"I live in a manor in the {zone}, and I have a lot of money and a lot of clothes. I cut and sew them myself. Whatever I wear, the noble ladies have it a week later. So I went out with one yellow sleeve and one blue, to see what they would do. They all did it."
+],
+[
+"w",
+"H61",
+"Artistry|high|1|goldsmith @ Workshop|talk",
+"I’m a goldsmith with a workshop in the {zone}. Museums write to me about my art, the lines and the leaves and so on. That’s sweet of them. I tell them what the last necklace cost. It was more than a warship! I have the bill in a frame over my workbench, and I look at it while I work."
+],
+[
+"w",
+"H62",
+"Artistry|high|2|singer @ Theatre|work",
+"I sing at the great theatre in the {zone}. I sing about love, mostly the sad kind, and big strong men sob into their hats. I get paid in gold, before I go on. I asked for that. I don’t talk until noon, for my voice, and you can imagine how hard that is for me."
+],
+[
+"w",
+"H63",
+"Artistry|high|3|rich idler @ Manor|talk",
+"I got rich from singing, and I have a manor in the {zone}. I pay for five poor artists. They live in the east wing, and they have paint in their hair. I only wanted somebody to paint me. But now I eat with them every evening, and I bring them socks. They don’t have a coin between them."
+]
+]

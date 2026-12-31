@@ -11,6 +11,8 @@ from letters import MEM, tone, WHO
 H = os.path.dirname(os.path.abspath(__file__)); RAW = H + '/raw/bulk'; OUT = H + '/texts'; TURNS = ('who', 'low', 'high')
 # a letter may mention young people (D-1103 point 4232); the run of 1 January 2027 was still asked not to
 K = [k for k in MEM if k != 'joined']
+# common greetings that answer a letter: in the game nobody writes to the retired. The common farewells (F) are out too (4246)
+ANSWERS = set('sweetheart wG9,team mom/dad wG5,yamato nadeshiko wG7,the reliable one mG4,deredere mG8,country soul wG2,workaholic wG3,earnest rookie wG5,rookie wG4,blind loyalist wG9,doormat wG6,nerd wG5,hajidere mG6,recluse mG3,recluse wG8,chatterbox wG8,tsundere mG3,proud warrior wG6,genius wG6,snob wG6,kuudere mG8,kuudere wG8,the stoic wG6,consummate professional wG6,zen master wG7,tough survivor mG7,old hand wG7,jaded wG8,hinedere mG7,hinedere wG10,sourpuss mG7,yandere wG7,affably evil mG10,knight templar wG7,manipulator wG7,flatterer mG3,miser wG4,slacker mG7,laid-back mG4,casanova mG7,kekkondere mG9'.split(","))
 def rows(a, g, t):
     """(id, kind, what the writer is given)"""
     if t == 'who': return [(f'G{i}', 'greeting', '') for i in range(1, 11)] + [(f'J{i}', 'joined', MEM['joined'][0]) for i in range(1, 11)] + [(f'M{i}{x}', k, MEM[k][0]) for i, k in enumerate(K, 1) for x in 'ab'] + [(f'F{i}', 'farewell', '') for i in range(1, 11)]
@@ -131,7 +133,7 @@ def money(U):
     """the CLI's price of a resumed call counts the whole conversation, so this counts each call by itself (Opus list price: 4 new, 5 stored, 0.4 from the store, 20 written, a million tokens)"""
     return sum(u['new'] * 4 + u['write'] * 5 + u['read'] * .4 + u['out'] * 20 for u in U) / 1e6
 def check(a):
-    o, E = texts(a); os.makedirs(OUT, exist_ok=True); json.dump([list(x) for x in o], open(f'{OUT}/{file(a)}.json', 'w'), ensure_ascii=False, indent=0); return f'{len(o)} texts, {len(E)} still wrong {[(x[0], x[1], x[2]) for x in E[:4]]}'
+    o, E = texts(a); o = [x for x in o if x[1][0] != 'F' and f'{a} {x[0]}{x[1]}' not in ANSWERS]; os.makedirs(OUT, exist_ok=True); json.dump([list(x) for x in o], open(f'{OUT}/{file(a)}.json', 'w'), ensure_ascii=False, indent=0); return f'{len(o)} texts, {len(E)} still wrong {[(x[0], x[1], x[2]) for x in E[:4]]}'
 if __name__ == '__main__':
     A = [x for x in sys.argv[1:] if not x.startswith('--') and not x.isdigit()]; W = A[0].split(',') if A else list(ENT); at = int(sys.argv[sys.argv.index('--at') + 1]) if '--at' in sys.argv else 6
     ready = [a for a in W if os.path.exists(f'{H}/concepts/{file(a)}.txt')]
