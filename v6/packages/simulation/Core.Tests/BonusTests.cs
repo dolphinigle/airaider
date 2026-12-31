@@ -49,6 +49,15 @@ public sealed class BonusTests
     }
 
     [Fact]
+    public void WhatSomebodyBringsAlongIsAskedOnlyForThem()
+    {
+        LanguageModule words = new() { AllBring = [new BonusRow("UnitWork") { Share = Share.Percent(10) }] };
+        Game game = new(words);
+        Assert.Equal(Share.Percent(110), game.Reading.Raise(LanguageModule.UnitWork, new(Game.Ann, Game.KitchenDef), Share.All).Total);
+        Assert.Equal([Game.Ann], words.Asked);
+    }
+
+    [Fact]
     public void TheSizeOfABonusMayItselfBeRaised()
     {
         Game game = WithCookInKitchen(new BonusRow("Strength") { Share = Share.Percent(50), When = [new HasSkill(LanguageModule.A, "smithing")] });

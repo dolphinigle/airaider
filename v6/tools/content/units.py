@@ -33,7 +33,8 @@ def skills():
     def group(name):
         return 'combat' if name in WORDS['BATTLE_SKILLS'] else 'common' if name in WORDS['COMMON_SKILLS'] else 'special'
     write_rows('units/skills.json', [
-        {'key': key(name), 'group': group(name), 'attribute': ATTRIBUTES[WORDS['SKILL_ATTR'][name]], 'leastStar': WORDS['SKILL_MIN_STAR'].get(name)}
+        {'key': key(name), 'group': group(name), 'attribute': ATTRIBUTES[WORDS['SKILL_ATTR'][name]], 'leastStar': WORDS['SKILL_MIN_STAR'].get(name),
+         'element': {'Magic': 'always', 'Melee': 'sometimes', 'Ranged': 'sometimes'}.get(name)}
         for name in WORDS['ALL_SKILLS']], expect=21)
     write_words('units/skills.json', {key(name): {'name': name} for name in WORDS['ALL_SKILLS']})
 
@@ -101,7 +102,8 @@ def traits():
     pairs('height', [WORDS['SIZE_TRAITS']])
     pairs('personality', WORDS['PERSONALITY_PAIRS'])
     for name in WORDS['MARKS']:
-        add(name, 'mark')
+        # Nobody is born with a scar (Units.md part 10, "A child of two mercs").
+        add(name, 'mark', isNotInherited=name == 'Scarred' or None)
     for name in WORDS['MOODS']:
         add(name, 'mood')
     for name, weight in PARAMS['relations']['orientation'].items():

@@ -11,7 +11,8 @@ internal static class FortGame
     private static readonly TestGame Model = new(GameModules.All());
 
     public static readonly Key<BuildingKind> Gate = new("gate"), Dormitory = new("dormitory"), WorkYard = new("work-yard"), WarRoom = new("war-room"), Farm = new("farm"),
-        Kitchen = new("kitchen"), Prison = new("prison"), Mine = new("mine"), Port = new("port"), Tavern = new("tavern"), Reliquary = new("reliquary"), Warehouse = new("warehouse");
+        Kitchen = new("kitchen"), Prison = new("prison"), Mine = new("mine"), Port = new("port"), Tavern = new("tavern"), Reliquary = new("reliquary"), Warehouse = new("warehouse"),
+        Smithy = new("smithy"), Embassy = new("embassy");
     public static readonly Seq<Key<BuildingKind>> FromStart = [Dormitory, WorkYard, Gate, WarRoom];
 
     /// <summary>Not even the ground is open.</summary>
@@ -31,6 +32,13 @@ internal static class FortGame
     {
         TestGame game = Started();
         game.Hold([("gold", 1_000_000), ("prestige", 1_000_000), .. game.Now.Defs<Good>().Select(good => (good.Key.Name, 1_000_000.0))]);
+        return game;
+    }
+
+    /// <summary>One building stands there at this tier, on the ground at 3 or, if it can't, below.</summary>
+    public static TestGame With(this TestGame game, Key<BuildingKind> building, int tier)
+    {
+        game.Do(change => change.Place(building, tier, At(3, change.Now.Def(building).Stands == Stands.BelowGround ? -1 : 0)));
         return game;
     }
 

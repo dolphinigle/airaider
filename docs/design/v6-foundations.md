@@ -136,6 +136,7 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 
 - **A number that others may raise is a `Stat`.** Its owner says which "whoms" mean a subject (a room: all rooms, and each unit working in it), and asks `Raise(stat, subject, basis)` and gets the number and its reasons. The "why" list on the screen is that list; nobody writes it twice.
 - **All plusses first, then all shares together, then what says `times`; rounded once.** Below 0 no share counts, for any number: "10% more" must never make a bad Morale worse. Where a rule says otherwise, it is another stat (the difficulty's share of what needs take). The owner may divide by its stat (spoiling by `Keeping`).
+- **What somebody brings along** (a unit's own traits, their people, their background) a module adds with `GivesTo<OneUnit>`: asked only for whom a number is being worked out. `Gives` is for all else, and makes one list of everything given. So a thousand people more make no number slower *(Claude's)*.
 - **A number there is only one of** (`Stat.OfGame`: how fast goods spoil) touches the whole game: whoever gives a bonus on it need not say whom.
 - **A row names what the number is told apart by in one field, `of`:** the skill of a level, the building of a unit's work. A stat says which kind that is, so the check finds a dead one.
 - **A bonus may have a size that is worked out** (a relic's, by its star and the Relic Room), and a condition.

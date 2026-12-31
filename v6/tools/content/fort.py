@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Buildings and their upgrades: v5's tables with the paper's prices, the needs of Fort.md, the names of E-0648."""
-from rows import DESIGN, experiment, hundredths, key, stop, v5, without_empty, write_balance, write_rows, write_words
+import json
+
+from rows import DESIGN, REPO, experiment, hundredths, key, stop, v5, without_empty, write_balance, write_rows, write_words
 
 V5 = v5()
 OLD = {building['name']: building for building in V5['buildings']}
@@ -54,6 +56,7 @@ NEED_KEYS = {'ThrallFood': 'thrall-food'}
 A_TENTH = 10_000
 RAISES = {'Warehouse': 'Keeping', 'Arsenal': 'BattleItemUpkeep', 'Reliquary': 'RelicStrength'}  # All others: Effectiveness.
 
+GOLD_LEVELS = [300, 600, 900, 1200, 2000]  # The designer's for v6 (4109); v5 keeps its own. The last one is the first that holds Prestige.
 STAIR_REACH, FIRST_STAIR = 14, 78  # In hundredths of a place: the accepted fort page, E-0674 page4.html stairsNow().
 
 LOOT, SURE = V5['params']['loot'], {'Kin notice': 80_000, 'Sharp notice': 95_000, 'Exact notice': 99_000}
@@ -154,7 +157,7 @@ def buildings():
             'stands': STANDS.get(name), 'needs': needs, 'fromStart': name in FROM_START, 'can': can, 'jobs': jobs,
             'eachTier': [{'stat': RAISES.get(name, 'Effectiveness'), 'share': A_TENTH}] if old and old['effectiveness'] else [],
             'fromTiers': [{'tier': 2, 'bonuses': [{'stat': 'BoardCards', 'plus': hundredths(1)}]}] if name == 'War Room' else [],
-            'hasGoldLevels': has_gold})
+            'hasGoldLevels': has_gold, 'hasTiles': bool(old and old['production'])})
         words[key(name)] = {**names[name], **({'job': {job['name']: real['name'] for job, real in zip(jobs, old['jobs'])}} if jobs else {}),
                             **({'gold-level': gold[name]} if has_gold else {})}
         if len(names[name]) != TIERS_NAMED + 1:
@@ -222,12 +225,30 @@ def upgrades():
 
 
 def numbers():
-    hold = V5['params']['hold']
+    hold, gold, tile = V5['params']['hold'], V5['params']['base']['goldBranch'], V5['params']['base']['tile']
     write_rows('fort/numbers.json', [{'key': 'fort', 'columns': hold['cols'], 'lowest': hold['low'], 'highest': hold['high'], 'goldPerFloor': hundredths(hold['first']),
-                                      'stairReach': STAIR_REACH, 'firstStair': FIRST_STAIR}], expect=1)
+                                      'stairReach': STAIR_REACH, 'firstStair': FIRST_STAIR,
+                                      'goldLevels': {'fromTier': gold['fromTier'], 'most': gold['cap'], 'each': round(gold['pct'] * 100_000), 'gold': [hundredths(price) for price in GOLD_LEVELS],
+                                                     'holdsFrom': len(GOLD_LEVELS), 'prestige': hundredths(gold['prestigeStep'])},
+                                      'tiles': {'fromStart': tile['start'], 'first': hundredths(tile['goldBase']), 'more': hundredths(tile['goldStep'])},
+                                      'auto': [{'tier': tier, 'gold': hundredths(price)} for tier, price in zip(tile['autoTier'], tile['autoGold'])]}], expect=1)
+
+
+def decorations():
+    of_assets = json.loads((REPO.parent / 'assets' / 'v6/decorations/decorations.json').read_text())
+    heard = json.loads((experiment('E-0758') / 'sounds/decorations.json').read_text())
+    if of_assets.keys() != heard.keys():
+        stop(f'pictures and sounds differ: {of_assets.keys() ^ heard.keys()}')
+    rows = [{'key': name, 'tab': key(one['tab']), 'isUnlimited': one['copies'] == 'unlimited', 'fitsWall': 'wall' in one['places'], 'suits': [key(room) for room in one.get('suits', [])],
+             'heard': f"ambience/{key(heard[name]['heard'])}" if heard[name]['heard'] else None} for name, one in of_assets.items()]
+    if any('room' not in one['places'] for one in of_assets.values()):
+        stop('one of them stands in no room')
+    write_rows('fort/decorations.json', rows, expect=161)
+    write_words('fort/decorations.json', {name: {'name': one['name'], 'text': one['text']} for name, one in of_assets.items()})
 
 
 if __name__ == '__main__':
     numbers()
+    decorations()
     buildings()
     upgrades()

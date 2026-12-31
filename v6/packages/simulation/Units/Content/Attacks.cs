@@ -28,6 +28,8 @@ public sealed record Mod(Key<Mod> Key, Seq<MovePart> Does) : IRow<Mod>
 {
     public Seq<Key<Move>> NotOn { get; init; } = [];
     public bool OnlyOnSingleFoe { get; init; }
+    /// <summary>The attack becomes one of fire, frost ...: only for a class that has an element sometimes.</summary>
+    public bool BringsElement { get; init; }
     /// <summary>Foes with stars have it too.</summary>
     public bool ForFoes { get; init; }
 
@@ -52,4 +54,6 @@ public sealed record Style(Key<Style> Key, Key<Skill> Class) : IRow<Style>
     /// <summary>Only these; none: all.</summary>
     public Seq<Key<People>> Peoples { get; init; } = [];
     public Key<DamageKind>? Damage { get; init; }
+
+    public bool Fits(Key<People> people) => Peoples.Count == 0 || Peoples.Contains(people);
 }

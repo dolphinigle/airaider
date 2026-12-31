@@ -34,6 +34,10 @@ internal sealed class LanguageModule : Module
 
     /// <summary>Given to every cook: rows of content.</summary>
     public Seq<BonusRow> CooksHave { get; init; } = [];
+    /// <summary>What everybody brings along.</summary>
+    public Seq<BonusRow> AllBring { get; init; } = [];
+    /// <summary>For whom it was looked up what they bring along.</summary>
+    public List<Id<Unit>> Asked { get; } = [];
 
     public override void Add(Registry to)
     {
@@ -56,6 +60,11 @@ internal sealed class LanguageModule : Module
         });
         to.Effect<SendAway>((change, away, cast, _) => UnitsModule.Leave(change, cast.Who(away.Who)));
         to.Gives((reading, stat) => reading.Of(GiftPen.Part).Bonus is { } gift && stat == Output ? [gift with { Share = gift.Share * reading.Raise(Strength, Share.All).Total }] : []);
+        to.GivesTo<ThatUnit>((reading, stat, one) =>
+        {
+            Asked.Add(one.Unit);
+            return reading.Give(stat, AllBring, Line.Of("trait"), one, Cast.Nobody.With(A, one.Unit), Share.All);
+        });
         to.Gives((reading, stat) => reading.Of(UnitsModule.Units).Keys.SelectMany(unit =>
             reading.Give(stat, CooksHave, Line.Of("cook"), new ThatUnit(unit), Cast.Nobody.With(A, unit), Share.All)));
         to.Command<Happen>((_, _) => null, (change, happen) => change.Do(happen.Effects, Cast.Nobody.With(A, happen.A), Line.Of("event")));

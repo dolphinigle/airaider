@@ -9,11 +9,14 @@ internal static class StockGame
     public static readonly Line Why = Line.Of("test/why");
     public static readonly Holding Gold = Holdings.Gold, Prestige = Holdings.Prestige, Wood = new("wood"), Bread = new("bread"), Vegetables = new("vegetables");
 
-    public static TestGame With(params (Holding What, double HowMuch)[] held) => With([], held);
+    private static readonly TestGame First = new(new StockModule());
 
-    public static TestGame With(IEnumerable<Module> more, params (Holding What, double HowMuch)[] held)
+    public static TestGame With(params (Holding What, double HowMuch)[] held) => Holding(First.Again(), held);
+
+    public static TestGame With(IEnumerable<Module> more, params (Holding What, double HowMuch)[] held) => Holding(new([new StockModule(), .. more]), held);
+
+    private static TestGame Holding(TestGame game, (Holding What, double HowMuch)[] held)
     {
-        TestGame game = new([new StockModule(), .. more]);
         game.Do(change =>
         {
             foreach ((Holding what, double howMuch) in held) change.SetHeld(what, Much(howMuch));

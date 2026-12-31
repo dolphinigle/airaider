@@ -41,8 +41,10 @@ public sealed record UpgradeKind(Key<UpgradeKind> Key, Key<BuildingKind> Buildin
     public Seq<BonusRow> Bonuses { get; init; } = [];
     public Seq<Ability> Can { get; init; } = [];
 
+    public bool IsToggle => Group is UpgradeGroup.WorkToggle or UpgradeGroup.NeedToggle;
+
     /// <summary>What a good, a seat or a room is called says the good, the job, the building.</summary>
-    public bool HasOwnName => Group is UpgradeGroup.WorkToggle or UpgradeGroup.NeedToggle || Group == UpgradeGroup.Special && !NeedsBlueprint;
+    public bool HasOwnName => IsToggle || Group == UpgradeGroup.Special && !NeedsBlueprint;
     public IEnumerable<string> Words => HasOwnName ? ["name"] : [];
 
     /// <summary>Past the last price that is written, a room goes on getting dearer as the rooms before it did; anything else costs the same again.</summary>

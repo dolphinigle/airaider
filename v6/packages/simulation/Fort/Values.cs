@@ -43,10 +43,12 @@ public static class Standings
 
     /// <summary>All that can do this, in the order in which they work.</summary>
     public static Seq<Able<T>> Able<T>(this Reading reading) where T : Ability =>
-        reading.Buildings().SelectMany(building => reading.Def(building.Kind).Can.OfType<T>().Select(ability => new Able<T>(building, ability))).ToSeq();
+        reading.Buildings().SelectMany(building => reading.Def(building.Kind).Can.Concat(reading.Working(building.Kind).SelectMany(upgrade => reading.Def(upgrade.Kind).Can))
+            .OfType<T>().Select(ability => new Able<T>(building, ability))).ToSeq();
 
     /// <summary>The Prestige it keeps in use.</summary>
     public static Amount PrestigeHeldBy(this Reading reading, Key<BuildingKind> building) => (reading.Standing(building)?.Holds ?? [])
+        .Concat(reading.UpgradesOf(building).SelectMany(upgrade => upgrade.Holds))
         .SelectMany(id => reading.SetAside(id)?.What ?? [])
         .Aggregate(Amount.Zero, (sum, price) => sum + price.HowMuch);
 
@@ -65,9 +67,18 @@ public static class Standings
         Line why = Line.Of("fort/at-tier", ("building", reading.BuildingName(building.Kind)), ("tier", Amount.Of(building.Tier)));
         InBuilding here = new(building.Kind);
         return reading.Give(stat, kind.EachTier, why, here, Cast.Nobody, Share.All * (building.Tier - 1))
+            .Concat(reading.Give(stat, OfGoldLevel(reading, kind), Line.Of("fort/gold-levels", ("name", Line.Of($"fort/buildings/{building.Kind}/gold-level")), ("level", Amount.Of(building.GoldLevels))), here, Cast.Nobody, Share.All * building.GoldLevels))
+            .Concat(reading.Working(building.Kind).SelectMany(upgrade => reading.Give(stat, reading.Def(upgrade.Kind).Bonuses, Line.Of("fort/upgrade", ("upgrade", reading.UpgradeName(upgrade.Kind))), here, Cast.Nobody, Share.All * upgrade.Copies)))
             .Concat(kind.FromTiers.Where(from => from.Tier <= building.Tier).SelectMany(from => reading.Give(stat, from.Bonuses, why, here, Cast.Nobody, Share.All)))
             .Where(bonus => bonus.Share != Share.None || bonus.Plus != 0);
     });
+
+    /// <summary>It raises what a tier raises.</summary>
+    private static Seq<BonusRow> OfGoldLevel(Reading reading, BuildingKind kind) =>
+        kind.HasGoldLevels ? kind.EachTier.Select(row => row with { Share = reading.The<FortNumbers>().GoldLevels.Each }).ToSeq() : [];
+
+    /// <summary>What was bought for it and isn't switched off or undone.</summary>
+    private static IEnumerable<Upgrade> Working(this Reading reading, Key<BuildingKind> building) => reading.UpgradesOf(building).Where(upgrade => upgrade.Toggle is not { Runs: false });
 
     internal static bool Holds(Reading reading, BuildingStands asked, Cast _) =>
         reading.Standing(asked.Building) is { } building && building.Tier >= asked.Tier && reading.RoomsOf(asked.Building).Count >= asked.Rooms;

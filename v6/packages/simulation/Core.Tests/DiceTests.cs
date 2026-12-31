@@ -57,5 +57,30 @@ public sealed class DiceTests
         Assert.Equal(often, Enumerable.Range(0, 1000).Count(_ => dice.Chance(new(parts))));
     }
 
+    [Fact]
+    public void ByWeightEachComesAsOftenAsItsWeightSays()
+    {
+        Dice dice = new(1, "weights", []);
+        int[] often = new int[4];
+        for (int i = 0; i < 10_000; i++) often[dice.Pick([0, 1, 2, 3], number => number)]++;
+        Assert.Equal(0, often[0]);
+        Assert.InRange(often[1], 1_550, 1_780);
+        Assert.InRange(often[3], 4_850, 5_150);
+    }
+
+    [Fact]
+    public void ShuffledEachStandsAnywhereAsOften()
+    {
+        Dice dice = new(1, "shuffle", []);
+        int[] first = new int[4];
+        for (int i = 0; i < 10_000; i++)
+        {
+            Seq<int> mixed = dice.Shuffle([0, 1, 2, 3]);
+            Assert.Equal([0, 1, 2, 3], mixed.Order());
+            first[mixed[0]]++;
+        }
+        Assert.All(first, often => Assert.InRange(often, 2_350, 2_650));
+    }
+
     private static int Throw(ulong seed, string purpose, params long[] about) => new Dice(seed, purpose, about).Below(Sides);
 }

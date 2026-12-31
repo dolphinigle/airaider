@@ -13,6 +13,8 @@ public sealed record Archetype(Key<Archetype> Key, Seq<Gender> Genders, Seq<Key<
     public Seq<Key<Trait>> Clashes { get; init; } = [];
     /// <summary>Only these; none: all.</summary>
     public Seq<Key<People>> Peoples { get; init; } = [];
+
+    public bool Fits(Key<People> people, Gender gender) => Genders.Contains(gender) && (Peoples.Count == 0 || Peoples.Contains(people));
 }
 
 /// <summary>How a captive or thrall bears it.</summary>

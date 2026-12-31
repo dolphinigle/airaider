@@ -26,6 +26,5 @@ public sealed class FightModule : Module
         to.Says<HarderOnHurt>();
         to.Says<HarderWhenHurt>();
         to.Says<HarderEachUse>();
-        to.Says<ChangesDamage>();
     }
 }

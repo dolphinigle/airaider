@@ -11,11 +11,15 @@ public sealed class FortModule : Module
         to.Says<Houses>();
         to.Content<BuildingKind>("fort/buildings");
         to.Content<UpgradeKind>("fort/upgrades");
+        to.Content<Decoration>("fort/decorations");
         to.Numbers<FortNumbers>("fort/numbers");
         ContentRules.Add(to);
         to.Part(FortState.Places.Table);
         to.Part(FortState.Buildings.Table);
         to.Part(FortState.Stairs.Table);
+        to.Part(FortState.Upgrades.Table);
+        to.Part(FortState.Won.Table);
+        to.Part(FortState.Decorations.Table);
         to.Named<BuildingKind>("building", (reading, building) => reading.BuildingName(building));
         to.Whom<InBuilding>();
         to.Gives(Standings.Given);
@@ -27,7 +31,17 @@ public sealed class FortModule : Module
         to.Fact<RoomDemolished>();
         to.Fact<BuildingMoved>();
         to.Fact<TierRaised>();
+        to.Fact<UpgradeBought>();
+        to.Fact<ToggleUndone>();
+        to.Fact<GoldLevelRaised>();
+        to.Fact<TilesBought>();
+        to.Fact<AutoBought>();
+        to.Fact<DecorationWon>();
+        to.Fact<DecorationPutUp>();
         Ground.Add(to);
         Constructing.Add(to);
+        Upgrading.Add(to);
+        Tiling.Add(to);
+        Decorating.Add(to);
     }
 }

@@ -239,7 +239,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Jobs screen** · step 3 · `screens/jobs-1-main` to `screens/jobs-7-free-place` · [The Jobs screen](concept-art.md#the-jobs-screen-notes-for-the-v6-implementor)
 - **Reads:** as the layer, for all buildings; a building pressed: its page's sheet and crew; a free place pressed: the people, who adds most first.
-- **Sends:** `GiveJob`, `TakeOffJob`; from the sheet `Paint`, `SetAuto`, `Priority`, `BuyTile`, `BuyTiles`, `Switch`, `SetStep`. **Full:** the list at the right scrolls, every building with workplaces.
+- **Sends:** `GiveJob`, `TakeOffJob`; from the sheet `Paint`, `SetAuto`, `Priority`, `BuyTiles`, `Switch`, `SetStep`. **Full:** the list at the right scrolls, every building with workplaces.
 
 **Toggles layer** · step 3 · `screens/toggles-layer-1` · [The Toggles layer over the fort](concept-art.md#the-toggles-layer-over-the-fort-notes-for-the-v6-implementor)
 - **Reads:** a plate a room with its Effectiveness; its toggles, each in one of six states with strength and price; the goods they take, shortest-lived first. **Sends:** `Switch`, `SetStep`, `BuyUpgrade`; a dropped card `GiveJob`.
@@ -257,7 +257,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 | Sheet | Step | Picture | Reads | Sends |
 |---|---|---|---|---|
-| **Tiles:** the 5 gatherers and 11 workshops | 3 | `screens/building-1-farm`, `screens/building-3-smithy` | the sum in one line; toggles; tiles: recipe, how full, by whom, why not; goods made with stock and change; materials used; Auto's settings | `Paint`, `BuyTile`, `BuyTiles`, `Switch`, `SetStep`, `SetAuto`, `AutoMay`, `MakeUntil`, `LowerLimit`, `Priority` |
+| **Tiles:** the 5 gatherers and 11 workshops | 3 | `screens/building-1-farm`, `screens/building-3-smithy` | the sum in one line; toggles; tiles: recipe, how full, by whom, why not; goods made with stock and change; materials used; Auto's settings | `Paint`, `BuyTiles`, `Switch`, `SetStep`, `SetAuto`, `AutoMay`, `MakeUntil`, `LowerLimit`, `Priority` |
 | **A need:** Mess Hall, Tavern, Bathhouse, Laundry, Common Room, Infirmary's goods, Thrall Mess and the thralls' two | 3; thralls' 4 | `screens/building-4-tavern` | a plate a good: on, off, none left, for sale, locked; pressed: who gets it, what newcomers get | `Tick`, `SetMode`, `Newcomers`, `BuyUpgrade` |
 | **Dormitory,** with Rooms | 3 | `screens/building-7-dormitory`, `screens/building-8-dormitory-rooms`, `screens/rooms-1` to `screens/rooms-3` | as a need, the mercs' own wishes; a room a bed: merc, level, relic, Morale | as a need |
 | **Infirmary** | 3 | `screens/building-17-infirmary`, `screens/building-17-infirmary-bed` | doctors, patients: injury that heals, the next, the fee; who is hurt | `GiveJob`, `TakeOffJob` for beds |
@@ -584,7 +584,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `Undo` | a bought toggle that holds Prestige, on Upgrades and on its plate; the Prestige menu's "in use" leads there | the plate shows its Prestige with a small arrow back; undone it is "for sale" at 0 gold |
 | `RaiseGoldLevel` | Upgrades, a row under the tiers | an upgrade tile with its number and next price |
 | `BuyAuto`, `SetAuto`, `AutoMay`, `MakeUntil`, `LowerLimit`, `Priority` | the Tiles sheet's button Auto | the goods' row grows a check, then number, limit, one to three; no art needed (2872) |
-| `Paint`, `BuyTile`, `BuyTiles` | the Tiles sheet | goods as brushes; a tile with its price; no art needed (2872) |
+| `Paint`, `BuyTiles` | the Tiles sheet | goods as brushes; a tile with its price; no art needed (2872) |
 | `Demolish`, `ClosePlace` | Build layer, with a room or an empty place picked | a small button beside the question, asked in red (3737) |
 | `AddRoom` | Build layer: the Dormitory and the Prison stay on the shelf, with "another room" | the same sign with a number |
 | `WriteSelf`: orientation, body type, life story, way of speaking (3996) | New company, the pages You and the last one | a button "Change" under the avatar's card opens Character's Story and Voice, all free |

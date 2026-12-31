@@ -1,0 +1,34 @@
+using System.Collections.Immutable;
+using Misfits.Core;
+
+namespace Misfits.Units;
+
+/// <summary>Something promised about somebody still to be made, and how sure it is.</summary>
+public abstract record Lean(Key<Strength> Strength);
+
+/// <param name="AtLeast">The star is thrown from there up.</param>
+public sealed record SkillLean(Key<Strength> Strength, Key<Skill> Skill, Star AtLeast) : Lean(Strength);
+public sealed record PeopleLean(Key<Strength> Strength, Key<People> People) : Lean(Strength);
+public sealed record GenderLean(Key<Strength> Strength, Gender Gender) : Lean(Strength);
+public sealed record TraitLean(Key<Strength> Strength, Key<Trait> Trait) : Lean(Strength);
+public sealed record BackgroundLean(Key<Strength> Strength, Key<Background> Background) : Lean(Strength);
+
+/// <summary>Somebody new is wanted.</summary>
+/// <param name="As">Merc or Captive.</param>
+/// <param name="From">Where they come from.</param>
+public sealed record Order(Standing As, Line From)
+{
+    public Seq<Lean> Leans { get; init; } = [];
+}
+
+/// <summary>What somebody is born with. All else about them follows from it.</summary>
+/// <param name="Skills">Their stars.</param>
+public sealed record Inborn(
+    Gender Gender,
+    Key<People> People,
+    ImmutableSortedDictionary<Key<AttributeKind>, Amount> Attributes,
+    ImmutableSortedDictionary<Key<Skill>, Star> Skills,
+    Seq<Key<Trait>> Traits);
+
+/// <summary>A child of two of ours: thrown at the birth, and made into a unit when they come home grown up.</summary>
+public sealed record Ticket(Inborn Inborn, FullName Name, Key<NameList> NameList);

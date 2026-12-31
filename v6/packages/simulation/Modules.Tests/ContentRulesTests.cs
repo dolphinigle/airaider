@@ -1,6 +1,7 @@
 using System.Text;
 using System.Text.Json;
 using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Testing;
 using Misfits.Units;
 using Xunit;
@@ -14,6 +15,11 @@ public sealed class ContentRulesTests
 
     [Theory]
     [InlineData("units/traits", "brave", "\"opposite\": \"craven\"", "\"opposite\": \"kind\"", "its opposite kind has another one.")]
+    [InlineData("units/traits", "brave", "\"of\": \"strength\", ", "\"of\": \"strength\", \"whom\": {\"WholeGame\": {}}, ", "its BornAttribute is for whoever has it")]
+    [InlineData("units/numbers", "units", "[[1, [[0, 50], [1, 50]]], ", "[", "\"mods\" needs a row for each star.")]
+    [InlineData("units/numbers", "units", "[\"mark\"]", "[\"mood\"]", "Mood is thrown twice.")]
+    [InlineData("units/numbers", "units", "\"tall\": \"tall\"", "\"tall\": \"brave\"", "brave is no height.")]
+    [InlineData("units/commonness", "lots", "\"weight\": 3000", "\"weight\": 0", "each counts for something.")]
     [InlineData("units/bodies", "beefy", "\"ofMan\"", "\"about\"", "about")]
     [InlineData("units/attack/moves", "cleave", "\"reach\": \"front-and-next\"", "\"reach\": \"front\"", "\"hitOnNext\" is for a move")]
     [InlineData("units/attack/styles", "melee/polearm", "\"class\": \"melee\"", "\"class\": \"cooking\"", "cooking is not for fighting.")]
@@ -42,6 +48,10 @@ public sealed class ContentRulesTests
     [Theory]
     // Fort
     [InlineData("fort/numbers", "fort", "\"goldPerFloor\": 1000", "\"goldPerFloor\": 0", "no place is given away.")]
+    [InlineData("fort/numbers", "fort", "\"most\": 30", "\"most\": 0", "come to an end.")]
+    [InlineData("fort/numbers", "fort", "\"tiles\": {\"fromStart\": 2", "\"tiles\": {\"fromStart\": 0", "a building begins with a tile")]
+    [InlineData("fort/buildings", "tavern", "\"eachTier\": [{\"stat\": \"Effectiveness\", \"share\": 10000}]", "\"eachTier\": []", "that is nothing here.")]
+    [InlineData("fort/upgrades", "farm/supplies-3", "\"tier\": 3", "\"tier\": 2", "no supplies are called anything at tier 2.")]
     [InlineData("fort/buildings", "smithy", "\"needs\": [[\"mine\"]]", "\"needs\": [[\"smithy\"]]", "nobody can ever build it")]
     [InlineData("fort/buildings", "infirmary", "\"name\": \"patient\"", "\"name\": \"doctor\"", "two of its jobs have the same name.")]
     [InlineData("fort/buildings", "war-room", "\"fromTiers\": [{\"tier\": 2", "\"fromTiers\": [{\"tier\": 7", "it never reaches tier 7")]
@@ -93,12 +103,14 @@ public sealed class ContentRulesTests
         fault => fault.File == "units/look-grades.jsonl" && fault.What.Contains("those of one group", StringComparison.Ordinal));
 
     [Fact]
-    public void WhatAFigureSoundsLikeIsInTheSoundTable()
+    public void WhatFiguresAndDecorationsSoundLikeIsInTheSoundTable()
     {
         Rules rules = new(Right, GameModules.All());
         using JsonDocument table = JsonDocument.Parse(Right.Base["sound/sounds.json"]);
         HashSet<string?> sounds = [.. table.RootElement.EnumerateArray().Select(row => row.GetProperty("key").GetString())];
-        Assert.DoesNotContain(rules.Read(rules.Start(0)).Defs<FigureSound>(), sound => sound.Sound is not null && !sounds.Contains(sound.Sound));
+        Reading reading = rules.Read(rules.Start(0));
+        Assert.DoesNotContain(reading.Defs<FigureSound>(), sound => sound.Sound is not null && !sounds.Contains(sound.Sound));
+        Assert.DoesNotContain(reading.Defs<Decoration>(), decoration => decoration.Heard is not null && !sounds.Contains(decoration.Heard));
     }
 
     [Fact]
