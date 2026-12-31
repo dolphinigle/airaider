@@ -11,6 +11,7 @@
     <ProjectReference Include="../Vacation/Vacation.csproj" />
     <ProjectReference Include="../Needs/Needs.csproj" />
     <ProjectReference Include="../Training/Training.csproj" />
+    <ProjectReference Include="../Relations/Relations.csproj" />
     <ProjectReference Include="../Week/Week.csproj" />
     <ProjectReference Include="../TestCompany/TestCompany.csproj" />
     <ProjectReference Include="../Testing/Testing.csproj" />

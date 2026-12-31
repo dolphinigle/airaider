@@ -37,6 +37,14 @@ public static class Names
         }
     }
 
+    /// <summary>They turned out to be of a family that is here.</summary>
+    public static void TakeFamilyName(this Change change, Id<Unit> unit, string family)
+    {
+        Unit who = change.Now.Unit(unit);
+        change.Put(UnitState.Units, unit, who with { Name = who.Name with { Family = family } });
+        change.UseName(change.Now.Unit(unit).Name);
+    }
+
     /// <summary>A name somebody has now, also one the player gave: nobody else gets it.</summary>
     internal static void UseName(this Change change, FullName name)
     {

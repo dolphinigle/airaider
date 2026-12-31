@@ -12,6 +12,7 @@ internal readonly record struct Text(string Says, string File, int Line);
 /// </summary>
 public sealed class Texts
 {
+    private const string ForAWoman = "/woman";
     private readonly Dictionary<string, Text> _all = [];
 
     private Texts(string language) => Language = language;
@@ -19,7 +20,8 @@ public sealed class Texts
     public string Language { get; }
     internal IReadOnlyDictionary<string, Text> All => _all;
 
-    public string? Find(string key) => _all.TryGetValue(key, out Text text) ? text.Says : null;
+    /// <summary>A word for a woman that this language does without is the ordinary one.</summary>
+    public string? Find(string key) => _all.TryGetValue(key, out Text text) || key.EndsWith(ForAWoman, StringComparison.Ordinal) && _all.TryGetValue($"{key[..^ForAWoman.Length]}/name", out text) ? text.Says : null;
 
     /// <exception cref="FaultyContent">A file can't be read, or a text stands twice.</exception>
     public static Texts Read(string contentFolder, string language)

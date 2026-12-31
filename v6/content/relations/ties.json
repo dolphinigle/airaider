@@ -1,0 +1,11 @@
+[
+  {"key": "child", "up": 0, "down": 1, "opinion": 30, "weight": 2},
+  {"key": "cousin", "up": 2, "down": 2, "opinion": 10, "weight": 8},
+  {"key": "further", "opinion": 5},
+  {"key": "grandchild", "up": 0, "down": 2, "opinion": 15, "weight": 1},
+  {"key": "grandparent", "up": 2, "down": 0, "opinion": 15, "weight": 1},
+  {"key": "parent", "up": 1, "down": 0, "opinion": 30, "weight": 2},
+  {"key": "parent-s-sibling", "up": 2, "down": 1, "opinion": 10, "weight": 2},
+  {"key": "sibling", "up": 1, "down": 1, "opinion": 20, "weight": 10},
+  {"key": "sibling-s-child", "up": 1, "down": 2, "opinion": 10, "weight": 2}
+]

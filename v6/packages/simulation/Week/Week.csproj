@@ -7,6 +7,7 @@
     <ProjectReference Include="../Units/Units.csproj" />
     <ProjectReference Include="../Fort/Fort.csproj" />
     <ProjectReference Include="../Work/Work.csproj" />
+    <ProjectReference Include="../Relations/Relations.csproj" />
     <ProjectReference Include="../Relics/Relics.csproj" />
     <ProjectReference Include="../Vacation/Vacation.csproj" />
     <ProjectReference Include="../Needs/Needs.csproj" />

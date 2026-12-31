@@ -104,7 +104,7 @@ public sealed class LessonsTests
         Id<Unit> ann = game.JoinsPlain(Standing.Merc, "melee", 8), bob = game.JoinsPlain(Standing.Merc, "melee", 3);
         game.Must(new Teach(bob, Melee, ann, 5));
         Assert.Single(game.Do(change => change.Leave(ann, Departure.Dismissed)).OfType<LessonStopped>());
-        Assert.Empty(game.Now.All());
+        Assert.Empty(game.Now.AllLessons());
     }
 
     [Fact]

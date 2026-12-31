@@ -43,7 +43,7 @@ public static class Prospects
     private static Amount WorkedOut(Reading reading, Id<Unit> teacher, Key<BuildingKind> building, Key<Skill> skill)
     {
         Amount own = reading.WorkIn(teacher, building, skill).Total;
-        Amount others = reading.All().Where(lesson => lesson.Building == building && lesson.Teacher != teacher && reading.RunsThisWeek(lesson))
+        Amount others = reading.AllLessons().Where(lesson => lesson.Building == building && lesson.Teacher != teacher && reading.RunsThisWeek(lesson))
             .Aggregate(Amount.Zero, (sum, lesson) => sum + reading.WorkIn(lesson.Teacher, building, lesson.Aim.TaughtWith(reading)).Total);
         return reading.OutputOf(own, own + others, building);
     }

@@ -59,7 +59,7 @@ public static class Converting
 
     internal static void ConvertAll(Change change)
     {
-        foreach (Lesson lesson in change.Now.All())
+        foreach (Lesson lesson in change.Now.AllLessons())
             if (lesson.Aim is Become aim && change.Now.WhyAway(lesson.Pupil) == DutyKind.InLesson && change.Now.PartOf(lesson.Teacher) is { } part)
                 Convert(change, lesson, aim.As, AftermathOf(change.Now, lesson.Pupil, aim.As, part.Output));
     }

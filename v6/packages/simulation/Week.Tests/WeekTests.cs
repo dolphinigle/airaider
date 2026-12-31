@@ -2,6 +2,7 @@ using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Needs;
+using Misfits.Relations;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -29,10 +30,16 @@ public sealed class WeekTests
             company.PlayAWeek();
             Forecast foreseen = company.Game.Now.Forecast();
             Seq<Fact> told = company.Game.Must(new EndWeek());
-            Assert.Equal(foreseen.Told, told.TakeWhile(fact => fact is not WeekEnded));
+            Assert.Equal(foreseen.Told.Select(ButForMoods), told.TakeWhile(fact => fact is not WeekEnded).Where(fact => !IsAmongPeople(fact)).Select(ButForMoods));
             Assert.Equal(foreseen.Stock, company.Game.Now.Everything().Select(what => new Outlook(what, company.Game.Now.Held(what), company.Game.Now.LastWeek(what))));
         }
     }
+
+    /// <summary>What people are to each other only shows when the week is over.</summary>
+    private static bool IsAmongPeople(Fact fact) => fact.GetType().Assembly == typeof(RelationsModule).Assembly;
+
+    /// <summary>Nor do the moods it brings. They weigh whole points, so the rest must be as foreseen.</summary>
+    private static Fact ButForMoods(Fact fact) => fact is SpiritsSet set ? set with { Now = new((set.Now.Hundredths % 100 + 100) % 100), Level = 0 } : fact;
 
     [Fact]
     public void TheForecastChangesNothing()

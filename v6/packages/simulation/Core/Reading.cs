@@ -63,7 +63,10 @@ public sealed class Reading
     public Seq<TDef> Defs<TDef>() where TDef : class, IRow<TDef> => _rules.Content<TDef>().Rows;
 
     /// <summary>The name of a row in the player's language, ready to go into a text.</summary>
-    public Line NameOf<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => Line.Of($"{_rules.Content<TDef>().Path}/{key}/name");
+    public Line NameOf<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => WordOf(key, "name");
+
+    /// <summary>One of the other words that rows of its kind have or may have.</summary>
+    public Line WordOf<TDef>(Key<TDef> key, string word) where TDef : class, IRow<TDef> => Line.Of($"{_rules.Content<TDef>().Path}/{key}/{word}");
 
     /// <summary>What a person, a room, a quest is called at this moment.</summary>
     public Said NameOf<T>(Id<T> id) => _rules.All.CalledOf(typeof(T)).Name(this, id);
@@ -88,6 +91,12 @@ public sealed class Reading
 
     /// <summary>The rows an index has under this key.</summary>
     public Seq<TRow> At<TKey, TRow>(Index<TKey, TRow> index, TKey key) where TKey : notnull => Get(index.Picks, key);
+
+    /// <summary>
+    /// Dice about something that never changes in this game, such as the spark between two people: they fall the same whenever they are thrown,
+    /// so it is no secret kept back from a preview, and nobody has to write down how they fell.
+    /// </summary>
+    public Dice Settled(string purpose, params ReadOnlySpan<long> about) => new(State.Seed, purpose, about);
 
     public Refusal? Refuse(Command command) => _rules.Refuse(this, command);
 

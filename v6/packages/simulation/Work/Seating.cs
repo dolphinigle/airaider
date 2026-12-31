@@ -29,6 +29,10 @@ public static class Seating
         .Concat(reading.TeachersIn(building))
         .ToSeq();
 
+    /// <summary>The building in which they work this week, at their job or as a teacher.</summary>
+    public static Key<BuildingKind>? WorkplaceOf(this Reading reading, Id<Unit> unit) => reading.DutyOf(unit)?.Teaches is { } teaches ? teaches.Building
+        : !reading.IsAway(unit) && reading.SeatOf(unit) is { } seat && reading.JobOf(seat)!.IsWork ? seat.Building : null;
+
     /// <summary>Why they can't do this job, whether or not a seat is free.</summary>
     public static Refusal? WhyCantWork(this Reading reading, Id<Unit> unit, Seat seat)
     {

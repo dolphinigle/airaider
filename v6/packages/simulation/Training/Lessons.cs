@@ -13,12 +13,12 @@ public sealed record IsInLesson(Role<Id<Unit>> Who) : Condition;
 public static class Lessons
 {
     private static readonly Index<Id<Unit>, (Id<Unit> Unit, Lesson Lesson)> ByUnit = new("lessons by unit",
-        reading => reading.All().SelectMany(lesson => new[] { (lesson.Pupil, lesson), (lesson.Teacher, lesson) }), row => row.Unit);
+        reading => reading.AllLessons().SelectMany(lesson => new[] { (lesson.Pupil, lesson), (lesson.Teacher, lesson) }), row => row.Unit);
 
     private static readonly Derived<Standing, Able<Teaches>?> Places = new("where lessons are given", (reading, whom) => reading.Able<Teaches>().FirstOrDefault(place => place.Ability.Whom == whom));
 
     /// <summary>The oldest first.</summary>
-    public static Seq<Lesson> All(this Reading reading) => reading.Of(TrainingState.Lessons.Table).Values.ToSeq();
+    public static Seq<Lesson> AllLessons(this Reading reading) => reading.Of(TrainingState.Lessons.Table).Values.ToSeq();
 
     /// <summary>The one they are in, as pupil or as teacher.</summary>
     public static Lesson? LessonOf(this Reading reading, Id<Unit> unit) => reading.At(ByUnit, unit) is [var row, ..] ? row.Lesson : null;
@@ -44,7 +44,7 @@ public static class Lessons
             if (reading.WhyNotHere(one) is { } gone) return gone;
         if (pupil == teacher) return Refusal.Because("training/teaches-themselves");
         if (reading.PlaceOf(pupil, aim) is not { } place) return aim.WhyNot(reading, pupil, teacher) ?? Refusal.Because("fort/not-built");
-        Lesson[] others = [.. reading.All().Where(lesson => lesson.Id != insteadOf && lesson.Building == place.Building.Kind)];
+        Lesson[] others = [.. reading.AllLessons().Where(lesson => lesson.Id != insteadOf && lesson.Building == place.Building.Kind)];
         foreach (Id<Unit> one in new[] { pupil, teacher })
         {
             if (reading.LessonOf(one) is { } other && other.Id != insteadOf) return Refusal.Because("training/in-a-lesson", ("who", new Somebody(one)));
@@ -100,7 +100,7 @@ public static class Lessons
     internal static void SeatAll(Change change)
     {
         // What all are doing is looked at before anybody is seated.
-        (Lesson Lesson, Waits Why)[] lessons = [.. change.Now.All().Select(lesson => (lesson, change.Now.WhyWaits(lesson)))];
+        (Lesson Lesson, Waits Why)[] lessons = [.. change.Now.AllLessons().Select(lesson => (lesson, change.Now.WhyWaits(lesson)))];
         foreach ((Lesson lesson, Waits why) in lessons)
         {
             if (why != Waits.No)
@@ -116,7 +116,7 @@ public static class Lessons
 
     internal static void PayAll(Change change)
     {
-        foreach (Lesson lesson in change.Now.All())
+        foreach (Lesson lesson in change.Now.AllLessons())
         {
             if (lesson.Aim is not LearnSkill aim || change.Now.WhyAway(lesson.Pupil) != DutyKind.InLesson || change.Now.PartOf(lesson.Teacher) is not { } part) continue;
             Amount xp = change.GiveXp(lesson.Pupil, aim.Skill, change.Now.XpFor(lesson.Pupil, part.Output), Teacher.Lesson, aim.Goal(change.Now, lesson.Teacher));
@@ -126,7 +126,7 @@ public static class Lessons
 
     internal static void EndAll(Change change)
     {
-        foreach (Lesson lesson in change.Now.All())
+        foreach (Lesson lesson in change.Now.AllLessons())
         {
             if (lesson.Aim is not LearnSkill aim || change.Now.OwnLevel(lesson.Pupil, aim.Skill) is var level && level < aim.Goal(change.Now, lesson.Teacher)) continue;
             change.EndLesson(lesson.Id);

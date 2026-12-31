@@ -23,8 +23,7 @@ public static class Accounts
     /// <summary>The fort's own work made it.</summary>
     public static void Make(this Change change, Key<Good> good, Amount howMuch, Line why)
     {
-        change.Gain(Holdings.Of(good), howMuch, why);
-        Write(change, Holdings.Of(good), page => page with { Made = page.Made + howMuch });
+        Move(change, Holdings.Of(good), NotLess(howMuch), why, page => page with { Made = page.Made + howMuch });
     }
 
     /// <summary>Work or needs use it up. Wanted is what they would have used, had there been enough.</summary>
@@ -32,16 +31,17 @@ public static class Accounts
     {
         Holding what = Holdings.Of(good);
         if (howMuch > wanted) throw new ArgumentOutOfRangeException(nameof(wanted));
-        change.Take(what, howMuch, why);
-        Write(change, what, page => page with { Used = page.Used + howMuch, Wanted = page.Wanted + wanted });
+        Take(change, what, howMuch, why, page => page with { Used = page.Used + howMuch, Wanted = page.Wanted + wanted });
         if (howMuch > Amount.Zero && change.Now.Held(what) == Amount.Zero) change.Tell(new RanOut(good));
     }
 
     /// <summary>Exactly this much. Whoever takes has looked before: too little is a fault of the program.</summary>
-    public static void Take(this Change change, Holding what, Amount howMuch, Line why)
+    public static void Take(this Change change, Holding what, Amount howMuch, Line why) => Take(change, what, howMuch, why, alsoWrites: null);
+
+    private static void Take(Change change, Holding what, Amount howMuch, Line why, Func<BookPage, BookPage>? alsoWrites)
     {
         if (howMuch > Amount.Zero && howMuch > change.Now.Free(what)) throw new InvalidOperationException($"{why.Key}: {howMuch} {what} to take and {change.Now.Free(what)} free.");
-        Move(change, what, -NotLess(howMuch), why);
+        Move(change, what, -NotLess(howMuch), why, alsoWrites);
     }
 
     /// <summary>What there is, at most this much. Says how much it was.</summary>
@@ -83,24 +83,29 @@ public static class Accounts
         else change.Put(StockState.Held, what, new(howMuch));
     }
 
-    internal static void Move(Change change, Holding what, Amount by, Line why)
+    /// <param name="alsoWrites">Everything about it goes on the page at once: hundreds of people eat in a week, and each time is a new page.</param>
+    internal static void Move(Change change, Holding what, Amount by, Line why, Func<BookPage, BookPage>? alsoWrites = null)
     {
-        if (by == Amount.Zero) return;
-        change.SetHeld(what, change.Now.Held(what) + by);
-        Write(change, what, page => page with { Entries = Added(page.Entries, new(by, why)) });
+        if (by == Amount.Zero && alsoWrites is null) return;
+        BookPage page = change.Now.ThisWeek(what);
+        if (by != Amount.Zero)
+        {
+            change.SetHeld(what, change.Now.Held(what) + by);
+            page = page with { Entries = Added(page.Entries, new(by, why)) };
+        }
+        change.Put(StockState.ThisWeek, what, alsoWrites is null ? page : alsoWrites(page));
     }
 
     /// <summary>What comes or goes for the same reason is one line of the book, however many tiles it came from.</summary>
     private static Seq<Entry> Added(Seq<Entry> entries, Entry one)
     {
+        int same = 0;
+        while (same < entries.Count && !(entries[same].Why == one.Why && entries[same].Amount > Amount.Zero == one.Amount > Amount.Zero)) same++;
+        if (same == entries.Count) return [.. entries, one];
         Entry[] all = [.. entries];
-        int same = Array.FindIndex(all, entry => entry.Why == one.Why && entry.Amount > Amount.Zero == one.Amount > Amount.Zero);
-        if (same < 0) return [.. all, one];
-        all[same] = all[same] with { Amount = all[same].Amount + one.Amount };
+        all[same] = one with { Amount = all[same].Amount + one.Amount };
         return Seq.Of<Entry>(all);
     }
-
-    private static void Write(Change change, Holding what, Func<BookPage, BookPage> write) => change.Put(StockState.ThisWeek, what, write(change.Now.ThisWeek(what)));
 
     private static Id<SetAside> PutAside(Change change, SetAsideKind kind, Seq<Price> what, Line why)
     {

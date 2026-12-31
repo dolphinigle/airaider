@@ -85,6 +85,9 @@ public static class Nature
 
     public static Attack AttackOf(this Reading reading, Id<Unit> unit) => reading.Row(UnitState.Attacks.Table, unit) ?? throw new InvalidOperationException($"{unit} has no attack.");
 
+    /// <summary>What somebody of this gender is called by it: "Handsome", "Beautiful". Where a language has no word of its own for a woman, the one for all.</summary>
+    public static Line NameFor<TDef>(this Reading reading, Key<TDef> key, Gender gender) where TDef : class, IRow<TDef> => gender == Gender.Woman ? reading.WordOf(key, "woman") : reading.NameOf(key);
+
     /// <summary>With what people and traits do to it, before wounds and relics.</summary>
     public static Sum<Amount> BornAttribute(this Reading reading, Id<Unit> unit, Key<AttributeKind> attribute) =>
         reading.Raise(UnitsModule.BornAttribute, new(unit, attribute), reading.Unit(unit).Attributes[attribute]);

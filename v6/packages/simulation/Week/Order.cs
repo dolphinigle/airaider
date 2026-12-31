@@ -3,6 +3,7 @@ using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Needs;
+using Misfits.Relations;
 using Misfits.Relics;
 using Misfits.Stock;
 using Misfits.Training;
@@ -37,6 +38,7 @@ internal static class Order
         Home(VacationModule.CountIdle),
         Home(NeedsModule.Use),
         Home(NeedsModule.CountHunger),
+        Hidden(RelationsModule.PeopleMeet),
         Home(NeedsModule.SetSpirits),
         Home(NeedsModule.PayWages),
         Home(WorkModule.Learn),

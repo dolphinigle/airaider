@@ -114,9 +114,11 @@ public static class Company
         return unit;
     }
 
+    /// <summary>Whatever a test wants to be otherwise about them.</summary>
+    public static void Becomes(this TestGame game, Id<Unit> unit, Func<Unit, Unit> otherwise) => game.Do(change => change.Put(UnitState.Units, unit, otherwise(change.Now.Unit(unit))));
+
     /// <summary>These traits and no others.</summary>
-    public static void IsOnly(this TestGame game, Id<Unit> unit, params string[] traits) =>
-        game.Do(change => change.Put(UnitState.Units, unit, change.Now.Unit(unit) with { Traits = traits.Select(trait => new Key<Trait>(trait)).ToSeq() }));
+    public static void IsOnly(this TestGame game, Id<Unit> unit, params string[] traits) => game.Becomes(unit, who => who with { Traits = traits.Select(trait => new Key<Trait>(trait)).ToSeq() });
 
     /// <summary>One more skill, at exactly this level.</summary>
     public static void Knows(this TestGame game, Id<Unit> unit, string skill, int level) =>

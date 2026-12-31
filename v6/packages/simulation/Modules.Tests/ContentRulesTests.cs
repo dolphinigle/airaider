@@ -108,7 +108,9 @@ public sealed partial class ContentRulesTests
     [InlineData("captives/traits", "brave/merc", "\"becomes\": \"merc\"", "\"becomes\": \"captive\"", "captives become mercs or thralls.")]
     [InlineData("captives/traits", "brave/merc", "\"trait\": \"brave\"", "\"trait\": \"calm\"", "another row says what calm does.")]
     // Relations
-    [InlineData("relations/traits", "chaste", "\"trait\": \"chaste\"", "\"trait\": \"calm\"", "another row says what calm does.")]
+    [InlineData("relations/traits", "chaste", "\"key\": \"chaste\"", "\"key\": \"modest\"", "there is no trait of this name.")]
+    [InlineData("relations/ties", "cousin", "\"down\": 2", "\"down\": 1", "another row lies the same way.")]
+    [InlineData("relations/ties", "further", "\"opinion\": 5", "\"opinion\": 5, \"up\": 3", "it needs both ways, up and down, or none.")]
     public void AMistakeIsFoundInItsRow(string file, string row, string right, string wrong, string says, string? saidIn = null)
     {
         string path = Right.Base.Keys.Single(one => Path.ChangeExtension(one, null) == file);

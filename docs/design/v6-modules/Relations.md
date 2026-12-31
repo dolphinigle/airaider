@@ -2,7 +2,7 @@
 
 Who feels what for whom, who is family, and the moods that come of it.
 
-Uses: Core, Calendar, Units, Work, Needs.
+Uses: Core, Calendar, Units, Fort, Work, Training, Needs.
 
 **Sources:** v5 `engine/relations/index.ts`, `kin.ts`, `moodlets.ts`, numbers in `params.ts` `P.relations` and `P.moodlets`; D-1103 points 431 to 450, 491, 492, 1426, 1536; for weddings, children and the player's own marriage [family.md](../family.md) (3997 to 4017); [v6-rules.md](../v6-rules.md); [events.md](../events.md). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
 
@@ -18,15 +18,14 @@ The chain is always the same (435): **chemistry** (never changes much) decides h
 
 | Field | What | Why kept |
 |---|---|---|
-| `Meetings` | list of (week, good or bad), of the last 24 weeks | The opinion is worked out from it, and fades |
+| `Meetings` | list of (week, worth, where: quest, building and which, fort, event), of the last 24 weeks; the last of them is the last meeting, for the unit's page | The opinion is worked out from it, and fades. The worth stands with it: what an event brings is no plain ±6 |
 | `Status` | −2 to 3 (table in part 10) | Not worked out: it holds 10 past its threshold, so it depends on what it was |
-| `Romance` | none, lovers, engaged, married, former lovers, former spouses | Came from a throw |
+| `Romance` | none, or lovers, engaged, married, former lovers, former spouses, with the next four | Came from a throw |
 | `Since` | the week the romance began, or ended | The 12 quiet weeks of a new couple |
 | `WeeksHigh` | weeks in a row above +60 | For the engagement |
-| `WeddingWeek` | the week the wedding is due; none once `WeddingDue` is told | Set at the engagement. Going back to none, it is told once, however long the event then waits |
+| `WeddingIn` | the week the wedding is due; none once `WeddingDue` is told | Set at the engagement. Going back to none, it is told once, however long the event then waits |
 | `InTrouble` | yes or no | So the news of a couple in trouble comes once |
 | `MadeUp` | yes or no | Former couples get back together once only |
-| `LastMeeting` | week, good or bad, where (quest, building, fort) and which | The unit's page shows it |
 | `StillSince` | the week one of the two retired; none while both are here | the pair waits, see part 10 "A friend retires" |
 
 **Table `Kin`, by person.** Units and relatives who never lived in the fort.
@@ -37,7 +36,9 @@ The chain is always the same (435): **chemistry** (never changes much) decides h
 | `MarriedTo` | every person they were ever married to: for step-family, also after one has left |
 | `SentAway` | only for a child born here: the week they were sent away |
 | `Unit` | the unit's id, or nothing for a relative outside |
-| `Name`, `Gender`, `People`, `WhyGone` | only for a relative outside, and for a child born here from the birth until they are home *(Claude's)*: Units has no row then, and `Phrase` needs them. For everybody who was ever here Units knows, also once they left (4233) |
+| `Outside`: name, gender, people | only for a relative outside, and for a child born here from the birth until they are home *(Claude's)*: Units has no row then, and `Phrase` needs them. For everybody who was ever here Units knows, also once they left (4233) |
+
+**Table `BreakUps`, by unit:** the week of their last one, for as long as they want no new love.
 
 **Whoever leaves stays in the tree** as father, sister or former wife, with name and face, and goes on counting for `MayPair` and for later kin (4239). A family goes out only as a whole: when nobody of it is here or retired and nothing else leads to any of them (`UnitForgotten`, Records part 8). *Test:* Ann's brother is dismissed in week 20 and her mother sold in week 30: in week 700 both still stand in Ann's tree, and in the tree of Ann's grown daughter after Ann has gone too.
 
@@ -85,16 +86,17 @@ Between others, none: the player steers it by whom they put together. For the av
 | `PeopleMeet(change)` | The weekly step, part 8 | Week |
 | `Between(a, b)` | Status, romance, opinion, chemistry with its reasons, family word, last meeting | Views, Events, Quests |
 | `Phrase(a, b)` | One short phrase ("father of Bera, good friend"), part 10 | Views, the AI's letters |
-| `Of(unit)` | The list for the unit's page, strongest first | Views |
-| `Partner(unit)` | Their lover, fiancé(e) or spouse in the company | Events |
+| `RelationshipsOf(unit)` | The list for the unit's page: partner, family, then the strongest; how many more are only colleagues | Views |
+| `PartnerOf(unit)` | Their lover, fiancé(e) or spouse in the company | Events |
 | `HasFriendAmong(unit, others)`, `HasRivalAmong(unit, others)` | yes or no | Quests, for a squad that is only being tried |
 | `BecomeTied(change, a, b, friends / rivals / lovers)` | What an event says of two people; how: part 13 | Events |
+| `CouldBecomeTied(a, b, friends / rivals / lovers)` | Are they halfway there and not there yet, and may they; also a condition | Events, before `BecomeTied` |
 | `MayPair(a, b)` | May these two ever be a couple? One place, asked by all of part 10, by `BecomeTied`, by Events for its cast and by whoever tells the AI about two people | all above |
 | `StillDue(a, b)`, `StillDue(child)` | Does the wedding, or the child's next step, still hold, now that its turn has come? Wedding: both are here, and engaged or `Proposed`. Pregnancy, birth and first birthday: both parents are here (4064). Return: the row is there and at least one parent is here | Events, before it shows the event |
 | `ChildOf(unit)` | the child on the way or growing up: stage, with whom, where, since when; never the week of the return | Views |
 | `Marry(change, a, b)` | they are married from now on; for the avatar `LoveInterest` and `Proposed` are empty again | Events, when the wedding is shown |
 | `ChildGoesOn(change, child)` | the next stage begins; at the last the child joins | Events, when a child's event is shown |
-| Condition `AreTied` (friends, best friends, rivals, sworn enemies, lovers, engaged, married, exes, siblings, parent and child) | true or false; finds the pairs | Events |
+| Condition `AreTied` (friends, best friends, rivals, sworn enemies, lovers, engaged, married, former couple, siblings, parent and child; of the last, A is the parent) | true or false | Events, which looks for the pairs |
 | Effects `BecomeTied`, `Marry`, `ChildGoesOn` | the calls above | Events |
 
 ## 5. Facts
@@ -112,7 +114,7 @@ Between others, none: the player steers it by whom they put together. For the av
 | `CloseTo(unit, whom, tie)` | Before a leaver's pairs go, and when a retired merc leaves or comes back: for each who is close (partner, family, best friend: the list of memories.md) what they were. Records writes their memories with it ([memories.md](../memories.md)) |
 | `ChildBorn(child, both parents)` | the birth is shown (`ChildGoesOn`) |
 | `ChildLost(child)` | A parent left before the first birthday, or nobody is left it could come home to |
-| `KinFound(newcomer, anchor)`, `KinInChains(captive, anchor)` | A newcomer turned out to be family |
+| `KinFound(newcomer, anchor, tie)`, `KinInChains(captive, anchor, tie)` | A newcomer turned out to be family |
 
 **What the player gets to hear** is Records' and Events' matter: good friends, best friends, sworn enemies, love, weddings and break-ups are small news; a new friendship or rivalry is none (3484).
 
@@ -374,11 +376,11 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 - They are in nobody's list of who likes whom but at its foot, "retired"; `Partner`, `AreTied` and the cast of events see only people here. **Who is married, engaged or a couple stays it:** no new romance on either side, until the contact is cut. *So nobody comes home to a husband who has married again.*
 - The Love Interest of the avatar is none again; the avatar's spouse stays the spouse.
 
-> *Test:* Ann and Bob, married, +70, last met in week 49. Bob retires in 50, is called back in 90. Between: Ann *Heartbroken* for 12 weeks, no romance. In week 91 the opinion is what it was at the end of week 50, status 3, married; `Since` has moved on by 40.
+> *Test:* Ann and Bob, married, +70, last met in week 49. Bob retires in 50, is called back in 90. Between: Ann *Heartbroken* for 12 weeks, no romance. In week 90 the opinion is what it was at the end of week 50, status 3, married; `Since` has moved on by 40.
 > *Test:* Bob retires in 50, Ann in 60, Bob is called back in 90, Ann in 100: still since 50, moved on by 50.
 > *Test:* Bob's contact is cut in 95: Ann feels nothing new, and may fall in love from then on; in the tree Bob is her former husband "who left us".
 
-**Kin** (448, 449): a merc who is hired, or a captive who is kept, is family of a merc of the same race and, for humans, the same `NameList` with a chance of **8%** (`kinChance`). Which merc: evenly. As what: brother or sister 5, cousin 4, parent, child, uncle or aunt, nephew or niece 1 each, grandparent, grandchild ½ each. Somebody born here is never the merc it hangs on: a new brother or sister of theirs would be a baby nobody saw *(Claude's)*. Missing relatives between them are made up, with names from Units (`DealName`). The newcomer takes the family's last name. No such merc in the company: nothing.
+**Kin** (448, 449): a merc who is hired, or a captive who is kept, is family of a merc of the same race and, for humans, the same `NameList` with a chance of **8%** (`kinChance`). Which merc: evenly. As what: brother or sister 5, cousin 4, parent, child, uncle or aunt, nephew or niece 1 each, grandparent, grandchild ½ each. Somebody born here is never the merc it hangs on: a new brother or sister of theirs would be a baby nobody saw *(Claude's)*. Only the ties the tree has room for are thrown among (nobody gets a third parent). Missing relatives between them are made up, with names from Units (`DealName`). The newcomer takes the family's last name. No such merc in the company: nothing.
 
 > *Example of a weight:* the sum is 14, so a brother or sister in 5 of 14 cases, 36%.
 

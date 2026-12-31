@@ -1,0 +1,11 @@
+{
+  "child": {"name": "son", "woman": "daughter"},
+  "cousin": {"name": "cousin"},
+  "further": {"name": "relative"},
+  "grandchild": {"name": "grandson", "woman": "granddaughter"},
+  "grandparent": {"name": "grandfather", "woman": "grandmother"},
+  "parent": {"name": "father", "woman": "mother"},
+  "parent-s-sibling": {"name": "uncle", "woman": "aunt"},
+  "sibling": {"name": "brother", "woman": "sister"},
+  "sibling-s-child": {"name": "nephew", "woman": "niece"}
+}
