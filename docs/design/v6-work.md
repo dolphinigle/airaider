@@ -25,7 +25,7 @@
    - **each background and personality trait helps in one building** (4102), and the traits' share in the efficiency table with the new prices of gold levels (4105, 4109);
    - **the dates** joined, converted, enthralled, captive since; captives newest first (4127);
    - **the big disasters** that take half or 90% of a need's or a building's goods (4131);
-   - **eleven small things from v5** that no page named (4149): [v6-rules.md](v6-rules.md), last group; each already stands at its screen in v6-screens.md, but not in a task: 3.12 (saves), 3.15, 3.16, 3.17, 5.9, 5.10, the Options page;
+   - **ten small things from v5** (4149, 4151): [v6-rules.md](v6-rules.md), last group; each already stands at its screen in v6-screens.md, but not in a task: 3.12 (saves), 3.15, 3.16, 3.17, 5.9, 5.10;
    - **voices of the envoys, cries of the enemies, grunts at the curios** (4101, 4120, 4123).
 2. **Take each through the whole plan:** rule, module page, [all-words.md](v6-modules/all-words.md), content table, screen, pictures and sounds, AI, balance. Mend what is missing or still says the old thing.
 3. **Give each a task:** a row of its own or a line in one that is there, with its proof. Then look at the order, at what can go side by side (section 8) and at tasks grown too big.

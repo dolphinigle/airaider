@@ -191,7 +191,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 ### The fort
 
 **The fort** · step 3; seals and the quest's marks later · `screens/fort-1-busy`, `screens/fort-3-starter`, `screens/fort-4-one-row` · [The fort screen](concept-art.md#the-fort-screen-6), [The fort's animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)
-- **Reads:** every place: open or not, its building, tier, people and what each is doing, decorations; stairs; the flag; the land, season, weather and hour; the left menu's locks and numbers; goals on the list with their step; a card for everybody, sorted, with the sorted number; who is away; on each room how many upgrades can be bought now (4149). Who stands where in a room, and in which pose: [place-art.md](place-art.md#who-stands-in-a-room).
+- **Reads:** every place: open or not, its building, tier, people and what each is doing, decorations; stairs; the flag; the land, season, weather and hour; the left menu's locks and numbers; goals on the list with their step; a card for everybody, sorted, with the sorted number; who is away. Who stands where in a room, and in which pose: [place-art.md](place-art.md#who-stands-in-a-room).
 - **Sends:** `GiveJob`, `TakeOffJob` by dragging; opens the rest.
 - **Moves:** people work, walk, rest; the camera; flames, flag, weather ([land-and-sky.md](land-and-sky.md), [particles.md](particles.md)); the four building animations.
 - **Full:** 105 places and 50 people drawn; two rows of 27 cards. Rooms outside the camera don't animate *(Claude's)*.
@@ -566,7 +566,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` | a merc's page, one button in one place | "Love Interest", then "Propose" with why not; a small heart when chosen |
 | `SetTryForAChild` | the avatar's Character page | one of its switches (4009) |
 | `SetOrientations`, `SetShownPeople` | Options | rows: seven steps each (4077); two switches |
-| none: the name of the music playing | Options, under the music's volume | one line of text (4149) |
+| none: the name of the music playing | the fort and the quest; the place is proposed ([E-0775](https://claude.ai/artifact/HaQmBxZxX3qUd8BufrJFv6)) | title and artist, small; a switch in Options hides it (4151) |
 | `SetFlag`, `NameCompany` later | Options, "Company" | the page of the new company as a dialog |
 | `Drop` | Character, while something is drawn | "Stop" beside the progress |
 | `Answer` | none: only the session sends it | |

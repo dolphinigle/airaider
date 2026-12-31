@@ -377,6 +377,8 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 | `screens/midquest-14-blood-moon.jpg` | A quest under a condition: Blood Moon (pt 3403): notes below. |
 | `screens/midquest-15-dread-fog.jpg` | The same: Dread Fog (pt 3403): notes below. |
 
+**To add in v6, not in the pictures** (pts 787, 780, 4151; drawn over picture 1: https://claude.ai/artifact/HaQmBxZxX3qUd8BufrJFv6#fight)**:** under each fighter's health bar a thin gold bar that fills until their next attack and flashes white when they strike; a shield as a blue end of the health bar, on the stage and in the panel; the XP a check gives, beside its result.
+
 **To add in v6: a "Skip battle" button that skips only the battle being watched; the quest plays on. "Skip quest" goes to its end; both exist** (pts 3507, 3740, FT-169; not in the pictures yet).
 
 **The quest moments (8 to 11), notes for the v6 implementor** (accepted, pt 3045; E-0699; the choices are *Claude's*). The screen, its places and its sizes are pictures 1 and 2's; only what is named here changes.

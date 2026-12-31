@@ -125,7 +125,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C17 | **Faction leaders,** and the new kind of unit they need | not now, no date (FT-042) |
 | C19 | **Scenarios made by players with the AI** | [new-company.md](design/new-company.md) |
 | C34 | **Mercs recall their memories** in bubbles | FT-050 |
-| C60 | **Memories of a person, as a proper system,** designed before anything of it is shown; no list on the unit's page until then (pt 4149). *When is not settled; it stands here on Claude's reading* | FT-038 |
+| C60 | **Memories of a person, as a proper system,** designed before anything of it is shown; no list on the unit's page until then (pts 4149, 4151). **Proposed, waits for the designer:** keep and show at Early Access, recall after it ([page](https://claude.ai/artifact/HaQmBxZxX3qUd8BufrJFv6#memories), E-0775) | FT-038 |
 | C35 | **More than one view a land** | with free credits (pt 3078) |
 | C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C50 | **Older ideas:** long-lasting world events such as a war between factions; Enemy at the Gates; foes that aim past the front merc; quest mods that set the weather; a difficulty with a rarer Market | FT-041, FT-024, FT-026, FT-032, FT-100 |

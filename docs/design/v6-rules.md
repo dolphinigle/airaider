@@ -170,16 +170,15 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A quest has one piece of music from start to end.** *v5: The same.* (1837)
 - **After a lesson, pupil and teacher go back to the job they had.** *v5: The same.* (3428)
 
-**Eleven small things the designer asked for while playing v5, which no v6 page named** (4149; where each stands on its screen: [v6-screens.md](v6-screens.md) section 2; the places and looks are *Claude’s*). *v5: The same.*
+**Ten small things the designer asked for while playing v5, all to be in v6** (4149, 4151; where each stands on its screen: [v6-screens.md](v6-screens.md) section 2; the places and looks are *Claude’s*). *v5: The same.*
 
-- **Each room of the fort shows how many of its upgrades can be bought right now;** none, no mark. The same number stands on the building’s Upgrades tab.
 - **A building’s page has a button to the building before and one to the next.** (1445)
 - **A building on Auto says so on the Jobs layer** by a small sign, no word. (1221)
 - **A battle item that lacks goods can have them bought on the squad screen, in one press, and is packed at once.** Only what the Market sells, and while it is open. (1315, 1322, 1479)
-- **A quest’s notice shows the level it is made for.** (1233)
-- **A side quest that came this week is marked NEW.** (1179)
+- **A quest’s notice shows the level it is made for,** as on `screens/quest-1-selection`. (1233)
+- **A side quest that came this week is marked NEW,** as on `screens/quest-1-selection`. (1179)
 - **A skill check shows the XP it gives, if any.** (1516)
-- **In a fight, a thin bar under each fighter’s health fills until their next attack.** (787)
+- **In a fight, a thin bar under each fighter’s health fills until their next attack.** Not on the accepted fight pictures; drawn over one: [E-0775](https://claude.ai/artifact/HaQmBxZxX3qUd8BufrJFv6). (787)
 - **A shield is a blue part of the health bar.** (780)
 - **The starts of the last three weeks are kept as automatic saves,** beside the player’s own. (1288)
-- **Options shows the name of the music playing,** so the designer can name a bad track. (1004)
+- **The name of the music playing is on the screen,** so the designer can name a bad track. *Where is proposed, not ruled: above the unit cards at the right end* ([E-0775](https://claude.ai/artifact/HaQmBxZxX3qUd8BufrJFv6)). (1004, 4151)
