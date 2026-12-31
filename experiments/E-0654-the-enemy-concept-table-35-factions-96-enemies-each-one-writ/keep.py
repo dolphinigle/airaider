@@ -19,12 +19,14 @@ def later(o):
             if i in o and not o[i]['art'] and (r := next((r for r in ('rest', 'one') if os.path.isfile(f'{P}-{r}/out/sheet-{i}.png')), None)): o[i].update(sprite=row('sprite', j), art=row('art', j), sheet='pilot-' + r)
     return o
 if __name__ == '__main__':
-    R = later(rows()); __import__('drawn').save(R)
+    R = later(rows()); __import__('drawn').save(R); away = []
     for k in ('splash', 'sheet'):
         os.makedirs(f'{O}/{k}', exist_ok=True)
         for i, x in R.items():
             q = f"{P}{(k == 'sheet' and x.get('sheet') or x['round'])[5:]}/out/{k}-{i}.png"
-            if (k == 'splash' or x['art']) and not any(os.path.exists(f'{O}/{k}/{i}.{e}') for e in ('png', 'webp')): shutil.copy2(q, f'{O}/{k}/{i}.png')
+            if (k == 'splash' or x['art']) and not any(os.path.exists(f'{O}/{k}/{i}.{e}') for e in ('png', 'webp')):
+                if os.path.isfile(q): shutil.copy2(q, f'{O}/{k}/{i}.png')
+                else: away.append(i)   # only in Google Drive since 31 December 2026 (docs/archive.md: v6-enemies-png and its two mended sets)
             f = f'{O}/{k}/{i}.png'   # drawn again after it was kept: the newer one goes in (48 mended sheets were missed until 2026-12-30)
             if os.path.isfile(q) and os.path.isfile(f) and os.path.getmtime(q) > os.path.getmtime(f) and not filecmp.cmp(q, f, False): shutil.copy2(q, f + '.tmp'); os.replace(f + '.tmp', f)
     import faction as F   # the table holds an enemy as it was drawn
@@ -37,4 +39,4 @@ if __name__ == '__main__':
                 q['concept']['member'] = x['member']
         if c: F.save(T, f"table/{y['id']}.json")
     __import__('drawn').save(R)
-    print(len(R), 'drawn,', len({x['concept']['faction'] for x in R.values()}), 'types')
+    print(len(R), 'drawn,', len({x['concept']['faction'] for x in R.values()}), 'types;', len(away), 'sheets only in Google Drive')

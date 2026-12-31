@@ -9,6 +9,7 @@
 3. **Then the module:** state, commands, facts, values, steps. Then its page in the text game. Its screens are tasks of their own.
 4. **Only its own folder.** Whoever needs a new call of another module asks for it by a line on that module's page; its owner builds it. Nobody writes into a neighbour.
 5. **Finished** means: the code is easy to maintain, by v6-foundations.md section 0 (4073); every check of v6-build.md section 11 that exists by then passes, the full fort included; the task's own proof stands; the page says what the code does; the task's row here says *done*.
+   - **A task that brings a kind of content into the game also writes how to add more of it, for the content sessions** (events, enemies, relics, curios, lines, decorations, sounds ...; 4150): a short part of `docs/v6-add-content.md` with the file a row goes into, one whole example row, the words it may use, where its pictures and sounds go and their names, the one command that checks it, and how to see it in the game. *Proof (Claude's):* a session that knows only this part adds one row, and it shows in the game.
 6. **After the last task of a step** a fresh reader looks at the whole structure, and the next step waits for it. From step 3 on Claude plays the game after each step.
 
 **A module's task is too big for one session** when its page has more than about thirty rules; those are cut below (Units, Fort, Work, Needs, Relations, Fight, Quests, Events, Records).
