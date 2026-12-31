@@ -137,7 +137,7 @@ Each thing is asked once, for all its sounds together.
 | **Quest rooms** | ambience; the step is an effect | 4,320 | a step on its ground; up to 3 things heard in it | v5's rooms only |
 | **Quest places** | ambience | 360 | the background of the whole place: its air, its life, what is far off | 230 backgrounds, sorted by v5's names; 14 enemies borrow another's |
 | **Fort rooms** | ambience | 404, and tiers 5 and 6 from their one line | up to 3 things heard in it: fire, water, machines, guests, animals; which only while somebody works | one sound, from the painted effects |
-| **Decorations** | ambience | 157 | one sound, or quiet | none |
+| **Decorations** | ambience | 161 | one sound, or quiet | none |
 | **Lands round the fort** | ambience | 14 | the background by season and at night; what calls or crashes now and then | 14, summer and winter only |
 
 - **Ambience never stops by itself** (point 3932): it runs on without a gap for as long as one is there, like a crackling fire or rain; a bird or a bell comes back now and then.

@@ -72,5 +72,5 @@ Right: one week, in the Training Hall. The row's `needs` gets the new deed. The 
 
 ## Next
 
-- B58 (names, woodcuts, decorations) is made and waits for the designer: https://claude.ai/artifact/GwDWK8yoru9zTqXKYDxAF5. A9 (how it looks) too: E-0773.
+- B58 (names, woodcuts, decorations) and A9 (how it looks, E-0773) are accepted (point 4114), but for the decoration of Already Friends: v6-todo B58.
 - Balance: `P.captives.resistance`, `winOverMult`, `slope`, `minShare` go; what a recovery costs goes into the next pass (balancer-todo).

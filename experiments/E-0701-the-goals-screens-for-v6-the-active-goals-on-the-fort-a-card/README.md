@@ -78,4 +78,4 @@ The goals Changing sides, One of us and Thrall recovery (E-0771). Same style wor
 | `goals-7` | all three in a row | still a gate; a cross on a shield; the thrall chained and brooding |
 | **`goals-8`** | all three, taken | a cell with bars and straw, a handshake; four striped shields, a hand on the shoulder; the man at ease with his jug, no chain, cuffs on both wrists. The wheelbarrow is heaped, not half full |
 
-`Introduction to thralls` keeps the picture of The first thrall, its file is now `t1-introduction-to-thralls.webp`. `goal-sheet.py` makes the sheet of all 54 and the star, and stops if a goal of `paths.py` has no drawing. **The designer has not seen the three yet.**
+`Introduction to thralls` keeps the picture of The first thrall, its file is now `t1-introduction-to-thralls.webp`. `goal-sheet.py` makes the sheet of all 54 and the star, and stops if a goal of `paths.py` has no drawing. Accepted (point 4114).

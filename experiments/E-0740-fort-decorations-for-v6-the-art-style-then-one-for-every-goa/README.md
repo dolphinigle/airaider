@@ -72,6 +72,8 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Drawn** (point 4113: "One of the thrall one should be a classic hanging cage"): Hanging Cage for Introduction to thralls, whose Black Thorn Lamp moves to Thrall recovery (no smoke burner); Flower Cage; Friends' Bench. Sheet `all17`, each three times, nearly alike; `pick17.py` takes one each and clears the haze between the bars. Outline 4 px outside, 2 inside. Haiku: whole, no writing, the door open, room for three. The cage sways 2.5 degrees; its two outermost positions looked right (post straight, no tear), the movement itself seen by nobody. The wind chimes, bookcase and strawberry pot are out of the game's files.
 
+**Accepted, but for the carousel** (point 4114: "Carousel makes no sense in our game. Rest good"). Idea for its successor, not answered yet: Friendship Cup.
+
 ## Verdict
 
 Drawn like the people with a slimmer outline (3 to 4 px at the size seen), nine a sheet, each with a moving effect. All, 161 since 31 December, are in the assets repo `v6/decorations`; everything the implementor needs is in [decorations.md](../../docs/design/decorations.md).
