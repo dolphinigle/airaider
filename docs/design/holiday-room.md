@@ -7,7 +7,8 @@
 ## The rule
 
 - **Names:** Holiday Room (tiers 1 to 3), Suite (tiers 4 to 6; so *Royal Suite* at tier 5). Upgrade: **Thralls Welcome.**
-- **Each tier gives one vacation slot, tier 1 too.** So 4 at release and 6 once tiers 5 and 6 are designed (FT-072).
+- **Tiers 1 to 5 give one vacation slot each, so 5 at most** (4195). 4 at release, the fifth with tier 5 (FT-072).
+- **Tier 6 gives no slot: idle mercs who are not on vacation use 25% less** (4195). *(Claude's:* mercs only, as the designer said it, so idle thralls use what they use today; of every need; a factor of its own like the 90%, and Morale as with it. *Test:* an idle merc on Normal: 1.00 × 0.75 × 0.75 = 0.56 of a good.)
 - **A slot holds one merc or two thralls** (a thrall takes half, as with manpower).
 - **Only mercs at first.** *Thralls Welcome*, bought at tier 2, lets thralls in.
 - **On vacation:**
@@ -17,7 +18,7 @@
   - a thrall's Defiance doesn't count;
   - a merc still gets their wage.
 - **They still count as idle,** with a vacation icon on them wherever they are shown.
-- **Other idle people cost what they cost today,** and idle thralls keep their full Defiance. (A 50% cut for everybody idle was in the first idea; the designer took it out.)
+- **Before tier 6 other idle people cost what they cost today,** and idle thralls keep their full Defiance. (A 50% cut for everybody idle from the start was in the first idea; the designer took it out.)
 - **More idle people than slots:** whoever has been idle longest goes first. In the room the player swaps who is on vacation.
 
 ## Where it is found
