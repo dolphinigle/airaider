@@ -898,7 +898,7 @@ In order:
 3. **Later: redesign the newspaper.** Make the week's paper gamified and good to look at (`ui-gamified-not-spreadsheet`): the events with their images, the news laid out as a real front page, not a list. A redesign: audit, a games survey and tabbed mocks first, the designer picks (the UI mock rule).
 
 - **Sprite prompts for v6 (D-1103 point 1058, step 2).** Next: trim the sheet, splash and look prompts (E-0462 `coldread/README.md`), the spec check that drops poses naming gear in other words, the key's despill, and the look writer's cold-read list (point 1093). Artifact https://claude.ai/artifact/1rQw2qMKZG5eoLmPHWqqXM.
-- **v6 music in the vertical slice.** When the production hold and quest scenes exist, attach the [music director](../v6/apps/game/music/music_director.tscn), wire Music volume and credits, playtest room ambience, voices and combat hits ([authoring guide](../v6/tools/music/README.md)).
+- **v6 music in the vertical slice.** When the production hold and quest scenes exist, use the music player (`v6/apps/game/Sound`), wire Music volume and credits, playtest room ambience, voices and combat hits ([authoring guide](../v6/tools/music/README.md)).
 
 ## FT-100 — A difficulty setting that opens the Market only on some weeks or seasons
 

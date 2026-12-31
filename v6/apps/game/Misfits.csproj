@@ -9,5 +9,10 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../../packages/session/Session/Session.csproj" />
+    <ProjectReference Include="../../tools/media/Media/Media.csproj" />
+  </ItemGroup>
+  <!-- The tests lie beside what they test; they are a project of their own. -->
+  <ItemGroup>
+    <Compile Remove="Game.Tests/**" />
   </ItemGroup>
 </Project>

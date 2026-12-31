@@ -9,5 +9,7 @@ public sealed partial class Main : Control
     {
         GetNode<Label>("BuildNumber").Text = BuildNumber.Short;
         GD.Print($"Fort Misfits {BuildNumber.Full} is open.");
+        if (OS.GetCmdlineUserArgs().Contains("--measure"))
+            AddChild(new Measure.Measuring());
     }
 }

@@ -1,0 +1,108 @@
+{
+  // The only place that knows in which folders the game's finished pictures and sounds lie. How a row is read: README.md.
+  "places": {
+    "repo": "../../..",
+    "assets": "/mnt/work/airaider/assets/v6",
+    "work": "/mnt/work/airaider",
+    "raw": "/mnt/work/airaider/airaider-data/experiments"
+  },
+  "sets": [
+    { "set": "people", "group": "people", "from": [
+      { "folder": "work/media/people", "files": "(.+)\\.webp", "key": "people/$1" }
+    ] },
+    { "set": "figures", "group": "figures", "from": [
+      { "folder": "work/airaider-sprites-v6/cast", "files": "(.+?)--(.+)\\.webp", "key": "figures/people/$1/$2", "small": true },
+      { "folder": "work/airaider-sprites-v6/enemy", "files": "(.+)\\.webp", "key": "figures/enemies/$1", "small": true },
+      { "folder": "work/airaider-sprites-v6/envoy", "files": "(.+)\\.webp", "key": "figures/envoys/$1", "small": true }
+    ] },
+    { "set": "sway", "group": "figures", "from": [
+      { "folder": "work/airaider-sprites-v6/sway", "files": "(.+?)--(.+)\\.webp", "key": "sway/people/$1/$2" },
+      { "folder": "work/airaider-sprites-v6/sway", "files": "((?!.*--).+-(?:normal|elite|boss)-[a-z](?:-\\d+(?:-move)?)?)\\.webp", "key": "sway/enemies/$1" },
+      { "folder": "work/airaider-sprites-v6/sway", "files": "((?!.*--).+-(?:man|woman)\\d(?:-\\d+(?:-move)?)?)\\.webp", "key": "sway/envoys/$1" }
+    ] },
+    { "set": "marks", "group": "marks", "from": [
+      { "folder": "work/airaider-sprites-v6/cast", "files": "(.+?)--(.+)\\.json", "key": "marks/people/$1/$2" },
+      { "folder": "work/airaider-sprites-v6/enemy", "files": "(.+)\\.json", "key": "marks/enemies/$1" },
+      { "folder": "work/airaider-sprites-v6/envoy", "files": "(.+)\\.json", "key": "marks/envoys/$1" }
+    ] },
+    { "set": "enemies", "group": "enemies", "from": [
+      { "folder": "work/airaider-enemies-v6/splash", "files": "(.+)\\.webp", "key": "enemies/$1" }
+    ] },
+    { "set": "envoys", "group": "paper", "from": [
+      { "folder": "assets/envoys", "files": "([^/]+)\\.webp", "key": "envoys/$1" }
+    ] },
+    { "set": "covers", "group": "paper", "from": [
+      { "folder": "assets/covers", "files": "((?:cut|open)/.+)\\.webp", "key": "covers/$1" }
+    ] },
+    { "set": "rooms", "group": "quests", "from": [
+      { "folder": "raw/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/raw/pics", "files": "(q\\d{3}-r\\d+)\\.webp", "key": "rooms/$1" }
+    ] },
+    { "set": "curios", "group": "quests", "from": [
+      { "folder": "raw/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/raw/cuts", "files": "(q\\d{3}-[cwo][\\d-]+)a\\.webp", "key": "curios/$1/before" },
+      { "folder": "raw/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/raw/cuts", "files": "(q\\d{3}-[cwo][\\d-]+)b\\.webp", "key": "curios/$1/after" }
+    ] },
+    { "set": "fort", "group": "fort", "from": [
+      { "folder": "assets/fort/rooms", "files": "(.+)\\.webp", "key": "fort/rooms/$1", "small": true },
+      { "folder": "assets/fort", "files": "((?:cloth|shared|t\\d|increase-tier)/.+)\\.webp", "key": "fort/$1" }
+    ] },
+    { "set": "land", "group": "land", "from": [
+      { "folder": "assets/land", "files": "(.+)\\.webp", "key": "land/$1" }
+    ] },
+    { "set": "decorations", "group": "fort", "from": [
+      { "folder": "assets/decorations", "files": "(.+)\\.webp", "key": "decorations/$1" }
+    ] },
+    { "set": "flag", "group": "fort", "from": [
+      { "folder": "assets/flag", "files": "(pole|(?:emblems|patterns)/.+)\\.webp", "key": "flag/$1" }
+    ] },
+    { "set": "events", "group": "events", "from": [
+      { "folder": "work/airaider-events/pics", "files": "([enp]\\d+[tb\\d]*-\\d+)\\.webp", "key": "events/$1" }
+    ] },
+    { "set": "paper", "group": "paper", "from": [
+      { "folder": "assets/paper-drawings", "files": "(.+)\\.webp", "key": "paper/drawings/$1" },
+      { "folder": "assets/newspaper", "files": "(.+)\\.webp", "key": "paper/news/$1" },
+      { "folder": "assets/building-woodcuts", "files": "$1.webp", "key": "paper/buildings/$1", "names": "names/building-woodcuts.json" },
+      { "folder": "assets/faction-woodcuts", "files": "(.+)\\.webp", "key": "paper/factions/$1" },
+      { "folder": "repo/docs/img/concept-art/prestige/papers", "files": "\\d\\d-(.+)\\.webp", "key": "paper/prestige/$1" }
+    ] },
+    { "set": "relics", "group": "relics", "from": [
+      { "folder": "assets/relics", "files": "(.+)\\.webp", "key": "relics/$1", "small": true }
+    ] },
+    { "set": "icons", "group": "icons", "from": [
+      { "folder": "raw/E-0670-v6-icons-drawn-on-paper-goods-skills-traits-buildings-and-ti/raw/cut", "files": "$1.webp", "key": "icons/$1", "names": "names/icons.json", "small": true }
+    ] },
+    { "set": "types", "group": "icons", "from": [
+      { "folder": "repo/docs/img/concept-art/enemy-type-icons", "files": "(.+)\\.webp", "key": "types/$1" }
+    ] },
+    { "set": "carvings", "group": "paper", "from": [
+      { "folder": "repo/docs/img/concept-art/popup-strips", "files": "(.+)\\.webp", "key": "carvings/popups/$1" },
+      { "folder": "repo/docs/img/concept-art/building-strips", "files": "$1.webp", "key": "carvings/buildings/$1", "names": "names/building-strips.json" },
+      { "folder": "repo/docs/img/concept-art/dialog-strips", "files": "(.+)\\.webp", "key": "carvings/dialogs/$1" },
+      { "folder": "repo/docs/img/concept-art/merc/strips", "files": "([^/]+)\\.webp", "key": "carvings/units/$1" }
+    ] },
+    { "set": "goals", "group": "paper", "from": [
+      { "folder": "repo/docs/img/concept-art/goals", "files": "(.+)\\.webp", "key": "goals/$1" }
+    ] },
+    { "set": "chests", "group": "paper", "from": [
+      { "folder": "repo/docs/img/concept-art/lootbox/boxes", "files": "box-(.+)\\.webp", "key": "chests/$1" }
+    ] },
+    { "set": "foyers", "group": "fort", "from": [
+      { "folder": "assets/foyers", "files": "(t\\d)\\.webp", "key": "foyers/$1" }
+    ] },
+    { "set": "map", "group": "paper", "from": [
+      { "folder": "repo/docs/img/concept-art/world", "files": "(world-map-full)\\.webp", "key": "map/world" }
+    ] },
+    { "set": "tables", "group": "sound", "from": [
+      { "folder": "repo/v6/content/sound", "files": "(.+)\\.json", "key": "tables/$1" }
+    ] },
+    { "set": "sound", "group": "sound", "from": [
+      { "folder": "assets/sound", "files": "(.+)\\.ogg", "key": "sound/$1" },
+      { "folder": "assets/apps/game/sound/audio", "files": "((?!bed-).+)\\.ogg", "key": "sound/game/$1" }
+    ] },
+    { "set": "music", "group": "music", "from": [
+      { "folder": "assets/apps/game/music/audio", "files": "$1.ogg", "key": "music/$1", "names": "names/music.json" }
+    ] },
+    { "set": "voices", "group": "voices", "from": [
+      { "folder": "assets/voices", "files": "(.+)\\.ogg", "key": "voices/$1" }
+    ] }
+  ]
+}
