@@ -18,7 +18,7 @@ if __name__ == '__main__':
     with cf.ProcessPoolExecutor(3) as ex: list(ex.map(one, done)); list(ex.map(sprite, [[(s, bulk.O/s/f"{bulk.kid(k, 0)}.wav", s) for s in done if (bulk.O/s/f"{bulk.kid(k, 0)}.wav").exists()] for k in ACROSS], [P/f"kind-{k.lower().replace(' ', '-')}.json" for k in ACROSS]))
     for n, L in PACK.items():   # five people a file, so that the page has some forty files, not 383
         F = [P/f'{s}.json' for s in L if s in done]; q = V.E9/'raw/page/h'/f'{n}.json'; q.parent.mkdir(exist_ok=True)
-        if F and not (q.exists() and q.stat().st_mtime > max(f.stat().st_mtime for f in F)): q.write_text('{'+','.join(f'"{f.stem}":{f.read_text()}' for f in F)+'}')
+        if F: q.write_text('{'+','.join(f'"{f.stem}":{f.read_text()}' for f in F)+'}')
     for k in ACROSS: f = P/f"kind-{k.lower().replace(' ', '-')}.json"; (V.E9/'raw/page/h'/f.name).write_text('{"'+f.stem+'":'+f.read_text()+'}')
     print(len(done), 'sets', round(sum(f.stat().st_size for f in P.glob('*.json'))/1e6), 'MB')
 G = {}

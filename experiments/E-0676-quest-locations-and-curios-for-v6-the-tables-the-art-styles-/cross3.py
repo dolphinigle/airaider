@@ -10,7 +10,7 @@ def one(k):
     i, a, b, c, d = k; im = flat(i); W, H = im.size; t = im.crop((int(a * W), int(b * H), int(c * W), int(d * H))); s = 1200 / max(t.size); t = t.resize((round(t.width * s), round(t.height * s)), 3)
     with tempfile.TemporaryDirectory() as p: t.save(p + '/a.jpg', quality=92); r = ask(Q, p + '/a.jpg')
     out = []
-    for m in re.finditer(r'BOX\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*\|\s*(.+)', r):
+    for m in re.finditer(r'(?:BOX\s*)?([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*\|\s*(.+)', r):
         l, u, x, y = map(float, m.groups()[:4])
         if max(l, u, x, y) <= 1.01 and x > l and y > u: out.append([round(a + l * (c - a), 3), round(b + u * (d - b), 3), round((x - l) * (c - a), 3), round((y - u) * (d - b), 3), m[5].strip()[:60]])
     if not out and 'NONE' not in r: raise ValueError(r[:80])
