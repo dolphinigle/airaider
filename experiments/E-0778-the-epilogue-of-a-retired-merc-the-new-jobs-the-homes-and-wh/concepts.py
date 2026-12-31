@@ -9,12 +9,13 @@ from lists import CELL, IDLE, SKILLS
 from lives import ENT, LOOK
 H = os.path.dirname(os.path.abspath(__file__)); RAW = H + '/raw/concepts'; OUT = H + '/concepts'; os.makedirs(RAW, exist_ok=True); os.makedirs(OUT, exist_ok=True)
 SAMPLES = [('ojou-sama', 'w', 'noodle cook', 'A haughty lady who learns that cooking for people is rewarding.'),
+ ('country soul', 'm', 'fruit grower', 'A country man who is happy to be back on a farm.'),
  ('klutz', 'm', 'trick archer', 'A clumsy man who falls over in his shows, and the crowd loves him for it.'),
- ('shrinking violet', 'm', 'tax collector', 'A shy man who hates asking people for money, but has to do it every day.'),
- ('loyal retainer', 'm', 'food taster', 'A loyal man who is proud to keep his lord safe.'),
- ('workaholic', 'w', 'court wizard', 'A woman who cannot stop working, and does far more than the king asks.'),
- ('gentle giant', 'm', 'shepherd', 'A huge, gentle man who is happy that the sheep are not afraid of him.')]
-KID = re.compile(r"\b(child(ren|hood)?|kids?|orphans?|cradles?|bab(y|ies)|boys?|girls?|sons?|daughters?|toddlers?|goose girls?|teen\w*|cubs?|puppies|kittens?|foals?|lambs?|calf|calves|chicks|mothers?)\b", re.I)
+ ('loyal retainer', 'w', 'housekeeper', 'A loyal woman who looks after a good family.'),
+ ('gentle giant', 'm', 'shepherd', 'A big, gentle man who likes taking care of sheep.'),
+ ('shrinking violet', 'm', 'tax collector', 'A shy man who hates asking people for money.'),
+ ('workaholic', 'w', 'blacksmith', 'A hard worker who is at the forge from morning to night.'),
+ ('genki', 'w', 'innkeeper', 'A cheerful woman who runs a busy inn.')]
 POSE = dict(work='at the craft of their best skill, with its tools: a cook at the pot, a smith at the anvil, a leader giving orders', leisure='enjoying a hobby of their own', rest='sitting or dozing, worn out and comfortable', talk='on their feet, in the middle of a sentence', walk='walking along', celebrate='cheering, a moment of triumph', idle='standing quietly', angry='cross, telling somebody off', attack='striking with their weapon')
 def file(a): return a.replace(' ', '_').replace('/', '~')
 def lives(a):
@@ -35,12 +36,12 @@ This is their whole entry in the game's core document. Read it closely; everythi
 {chr(10).join(f'- {x[0]} ({"man" if x[1] == "m" else "woman"}), {x[2]}: {x[3]}' for x in SAMPLES if x[0] != a)}
 
 - **ALWAYS plain, NEVER clever.** No witty turn, no surprising detail, no little story. If a sentence sounds neat, write the plain thing.
-- **It says one thing: what this job is like for this person.** They love it, or it is hard for them, or they found something in it that they did not expect, or they do it in their own way. Say it straight, as you would answer a friend who asks "and how is that going?"
+- **It says one thing: what this job is like for this person.** **Often that is purely ordinary: they like the work, they are good at it, it is a quiet life.** Only now and then is there a turn in it, a "but" or something they did not expect. Say it straight, as you would answer a friend who asks "and how is that going?"
 - **It makes sense.** Whoever knows this person nods: of course.
 - **Only the idea, in plain, general words.** What they say, what they own, who comes by and what happened one day are for the letter.
 - **They have several sides.** The entry names more than one thing about them: what they want, what they fear, how they treat people, what they are soft about, what is difficult about them. Go through all of them over the lives, so that the {len(L)} concepts show a whole person, and the three of one skill are three different ideas.
 - **"low" is somebody good enough to live from the skill,** in a small place with ordinary work. **"high" is one of the best in the world** at it, with a famous name or a high post.
-- **8 to 16 simple words.** Everybody in it is a grown-up, and the animals are full-grown.
+- **6 to 16 simple words.** Everybody in it is a grown-up, and the animals are full-grown.
 
 # The picture
 
@@ -90,7 +91,7 @@ def run(a):
     for l in out: q = l.split(' | '); T.setdefault((q[0], q[1], q[2]), []).append(q[4].split(' @ ')[0])
     E += [(k, 'twice') for k, v in T.items() if len(set(v)) < len(v)]; n = sorted(len(l.split(' | ')[5].split()) for l in out)
     kid = [l for l in out if KID.search(l.split(' | ')[5])]
-    open(f'{OUT}/{file(a)}.txt', 'w').write('\n'.join(out) + '\n'); print(a, len(out), 'of', len(L), note, '| words', n[0], n[len(n) // 2], n[-1], '| wrong', E[:5], '| changed', len(ch), ch[:12], '| figures', Counter(l.split(' | ')[6] for l in out).most_common(), '| young', len(kid), [l.split(' | ')[5][:90] for l in kid[:6]], flush=True)
+    open(f'{OUT}/{file(a)}.txt', 'w').write('\n'.join(out) + '\n'); print(a, len(out), 'of', len(L), note, '| with a turn %', round(100 * sum(bool(re.search(r'\b(but|yet|although|though|even|surprised|never|still|secretly)\b', l.split(' | ')[5])) for l in out) / len(out)), '| words', n[0], n[len(n) // 2], n[-1], '| wrong', E[:5], '| changed', len(ch), ch[:12], '| figures', Counter(l.split(' | ')[6] for l in out).most_common(), '| young', len(kid), [l.split(' | ')[5][:90] for l in kid[:6]], flush=True)
 if __name__ == '__main__':
     W = list(ENT) if sys.argv[1] == 'all' else sys.argv[1].split(','); at = int(sys.argv[sys.argv.index('--at') + 1]) if '--at' in sys.argv else 4
     def safe(a):
