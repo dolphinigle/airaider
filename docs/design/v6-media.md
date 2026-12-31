@@ -26,10 +26,10 @@
 | Set | How many | Pixels | On disk now | Where | Still to do | Its data |
 |---|---|---|---|---|---|---|
 | **Splash with four faces** of mercs and thralls | 6,511 (6,186 and E-0763's 325) | 1254 × 1254, clear ground. The painting is the left three quarters, the faces a strip at the right | 6,222 as WebP, about 4,000 MB (31 December) | `W/airaider-splash-v6/keyed/<race-gender>/<group-n>.webp` | Cut each into one splash (about 940 × 1254) and four faces (about 313 × 313) | none; the four faces have a fixed order ([unit-art.md](unit-art.md) section 7) |
-| **Figures** of mercs and thralls, 14 poses a sheet | 6,227 | about 1413 × 1113 drawn, 1.32 million cut and packed | PNG, 11,378 MB | `X/E-0737-*/raw/cut2` | WebP: about 440 KB each *est.* | boxes: a JSON beside each; height, points, held things, effects: `raw/data2` (3,555 done, 18 KB each); how far the second picture of a pair moves: `raw/pairs`. To be joined to one file a person (part 6) |
+| **Figures** of mercs and thralls, 14 poses a sheet | 6,222; E-0763's 325 are not drawn yet | about 1.32 million, cut and packed | WebP, 2,760 MB with the data | `W/airaider-sprites-v6/cast` | nothing | `<sheet>.json` beside each picture: sheet size, boxes, height, points, held things, effects ([E-0737](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/README.md) "Next" 4) |
 | **Enemies' splashes** | 4,608: 2,304 normal, 1,152 elite, 1,152 boss | 1254 × 1254, a few 1024 | WebP, 2,958 MB | `W/airaider-enemies-v6/splash` | nothing | none |
-| **Enemies' figures,** 7 poses a sheet | 4,608 | 1413 × 1113 on magenta; about 1.0 million cut | PNG, 10,142 MB | `W/airaider-enemies-v6/sheet`; cut poses `X/E-0744-*/raw/units/cut` | the cutting is running; then pack 7 poses on one sheet, WebP | `X/E-0744-*/raw/units/data` |
-| **Envoys** | 72 pictures; 72 sheets | 1024 × 1536; about 1390 × 1020 | WebP, 34.6 and 33.6 MB | `A/envoys`, `A/envoys/sprites` | marks into the one form | `envoys.json`, `sprites.json` |
+| **Enemies' figures,** 7 poses a sheet | 4,608 | about 1.0 million, cut and packed | WebP, 1,710 MB with the data | `W/airaider-sprites-v6/enemy` | nothing | `<sheet>.json` beside each picture, the same form |
+| **Envoys** | 72 pictures; 72 sheets | 1024 × 1536; about 1390 × 1020 | WebP, 34.6 and 33.6 MB | `A/envoys`, `A/envoys/sprites` | nothing: sheets with their data in the one form are in `W/airaider-sprites-v6/envoy` | `envoys.json`, `sprites.json` |
 | **Covers of the unopened** | 1,623 | about 0.18 million | WebP, 58.6 MB | `A/covers` | nothing | `set.json` |
 
 **Sheets as WebP, how estimated:** the 72 envoy sheets take 0.333 byte a pixel; × 1.32 million for a person, × 1.0 million for an enemy.
@@ -100,10 +100,10 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 |---|---|---|
 | **Events** | 19.7 | 17.1 measured, the rest *est.* |
 | **People:** splashes and faces | 4.4 | 6,550 × 677 KB *est.* |
-| People: figures | 2.9 | 6,550 × 440 KB *est.* |
+| People: figures | 2.9 | 2.76 measured for 6,222, with their data |
 | **Quest rooms** | 3.5 | measured |
 | **Enemies:** splashes | 3.0 | measured |
-| Enemies: figures | 1.5 | 4,608 × 333 KB *est.* |
+| Enemies: figures | 1.7 | measured, with their data |
 | **Music** | 2.1 | measured, without the unplayed |
 | **Curios** | 1.5 | measured |
 | Drawings on paper | 0.5 | measured |
