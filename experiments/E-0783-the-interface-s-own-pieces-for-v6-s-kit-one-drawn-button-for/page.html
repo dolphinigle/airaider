@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Interface pieces for v6</title>
+<meta name="claude:search" content="The drawn button of the game Fort Misfits to try out: one black and white woodcut frame, coloured by the game for every state. Move over, press, and type a word to see it stretch; also shown in other languages.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1e6cc;color:#342216;font:17px/1.55 Merriweather,Georgia,serif;color-scheme:light}
+main{max-width:1100px;margin:auto;padding:36px 20px 70px}h1{font-size:34px;line-height:1.1;margin:0 0 6px}h2{font-size:20px;margin:38px 0 12px}p{margin:0 0 8px;max-width:66ch}
+.row{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center}
+button{font:700 20px Merriweather,Georgia,serif;height:52px;border:solid transparent;border-width:0 17px;border-image-slice:0 CORNER fill;border-image-width:0 calc(CORNERpx/4);background:none;padding:0 12px;color:#342216;display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap}
+button img{width:30px;height:30px}button:hover{transform:translateY(-1px)}button:active{transform:translateY(2px)}
+button:disabled{color:#6c5e4a;cursor:default;transform:none}button:disabled img{filter:grayscale(1);opacity:.7}
+.round{border:0;border-image:none;width:52px;padding:0;justify-content:center;background:center/100% 100% no-repeat}.deed,.lost{color:#fbf4e2}
+/*STATES*/
+input{font:17px Merriweather,serif;height:46px;width:min(420px,100%);padding:0 12px;background:#fbf4e2;border:2px solid #7a5a3a;border-radius:4px;color:#342216}
+:focus-visible{outline:3px solid #7a4a1e;outline-offset:3px}
+</style></head><body><main>
+<h1>One button for every menu</h1>
+<p>Drawn once in black and white; the game puts the colour behind it. Move over them and press them.</p>
+<h2>The states</h2>
+<div class="row"><button class="plain"><img src="thrall.webp" alt="">Make a thrall</button><button class="plain">Rename</button><button class="plain" disabled><img src="thrall.webp" alt="">Not possible</button>
+<button class="plain round" aria-label="Settings"><img src="settings.webp" alt=""></button><button class="plain round" aria-label="Roster"><img src="roster.webp" alt=""></button><button class="plain round" aria-label="Map"><img src="map.webp" alt=""></button></div>
+<h2>In a dialog: the deed, and what is lost for good</h2>
+<div class="row"><button class="plain">Keep Fenn</button><button class="lost">Dismiss</button><button class="deed"><img src="send.webp" alt="">Send the squad</button></div>
+<h2>It grows with its words</h2>
+<div class="row"><button class="plain"><img src="send.webp" alt="">Send</button><button class="plain"><img src="send.webp" alt="">Entsenden</button><button class="plain"><img src="send.webp" alt="">Отправить отряд</button><button class="plain"><img src="send.webp" alt="">Envoyer toute l'équipe en mission</button></div>
+<h2>Try your own</h2>
+<div class="row"><input id="word" aria-label="Words on the button" value="Any words you like" maxlength="60"><button class="plain" id="own"></button></div>
+</main><script>{const i=document.getElementById('word'),b=document.getElementById('own'),f=()=>b.textContent=i.value||' ';i.addEventListener('input',f);f()}</script></body></html>

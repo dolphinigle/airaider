@@ -34,10 +34,21 @@ Which pieces does the first part of v6's Kit need ([v6-screens.md](../../docs/de
 
 ## Result
 
+**`buttons`, 1 January 2027, 01:21, at the first call** (about two minutes, no refusal, 1536 x 1024): pure black and white, three separate frames, plain sides, nothing inside. Cut: long 1471 x 376, short 738 x 342, round 458 x 455. In every state with words and icons: `raw/show/buttons.png`. A fresh look (Haiku) found every word whole and centred, no seam, fringe or blur, long and short one family. Its faults:
+
+- "Not possible" was too faint to read: its line and words are darker now (`show.py`).
+- The leaves in the corners are small blobs at 52 px on a 1080-high screen. Left for the designer.
+- The round one has no leaves, as asked, and so looks like a cousin of the others. Left for the designer.
+- On the round one "at rest" and "under the pointer" are hard to tell apart: *Claude's:* the Kit moves it as well (1 px up, 2 down when pressed).
+
+**It was drawn after the designer had said at 01:05, to folder 2, that nothing is drawn on Codex until its reset (point 4244);** this folder had not read that yet. `parts` and `marks` were begun at 01:25 and stopped at once when it had; nothing came of them.
+
 ## Verdict
+
+One black and white drawing serves every state, colour and length. The rest waits for the reset.
 
 ## Next
 
-1. The designer's word on the buttons.
-2. Then `./draw.sh parts` and `./draw.sh marks`; cut: `cut.py parts tab field switch knob scroll-bar scroll-handle`, `cut.py marks cross arrow plus minus tick sort funnel glass`.
-3. The accepted pieces go into `v6/apps/game/kit/` as ordinary files of the project, lossless (v6-media.md section 1), with `pieces.json`; the PNG originals to the archive (`/cleanup`).
+1. The designer looks at the button later (point 4247). A page to try it: `python3 page.py` makes `raw/page/`, to be published; move over, press, type a word.
+2. **From 6 January, 11:09, when the designer says Codex has reset:** `./draw.sh parts` and `./draw.sh marks`; cut: `cut.py parts tab field switch knob scroll-bar scroll-handle`, `cut.py marks cross arrow plus minus tick sort funnel glass`.
+3. The button is in `v6/apps/game/kit/` already; the others follow into `v6/apps/game/kit/` as ordinary files of the project, lossless (v6-media.md section 1), with `pieces.json`; the PNG originals to the archive (`/cleanup`).

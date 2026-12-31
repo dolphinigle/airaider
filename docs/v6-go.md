@@ -10,7 +10,7 @@
 - **Done: 2.1** (`v6/README.md`: the one command `v6/check.sh`), **2.2** (the core; a tiny game that shows its use: `Core.Tests/World`), **2.3** (the languages), **2.4** (saving and playing again).
 - Folder 1: **2.5 in work,** then 2.6 to 2.8.
 - Folder 3: **2.9 in work.**
-- Folder 5: **2.10 done** ([v6-play.md](v6-play.md)); **the drawn pieces of 2.8 (C37) in work.**
+- Folder 5: **2.10 done** ([v6-play.md](v6-play.md)); **of the drawn pieces of 2.8 (C37) the button is in `v6/apps/game/kit`;** tabs, field, switch, scroll bar and the plain marks after the Codex reset, 6 January (4244; E-0783). **Free for a task.**
 - **Who (point 4146, the last word; not 4141 to 4145): folder 1 is the main implementor** and leads the building. **Folders 3 and 5 help it once the designer has said go,** with the tasks folder 1 gives them.
 - Shown to the designer and accepted: nothing yet.
 
