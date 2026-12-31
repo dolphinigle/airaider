@@ -5,9 +5,9 @@ public static class Rounding
 {
     private const int Whole = 100, Tenth = 10;
 
-    public static long Divide(Int128 a, long by)
+    public static long Divide(Int128 a, Int128 by)
     {
-        ArgumentOutOfRangeException.ThrowIfNegativeOrZero(by);
+        if (by <= 0) throw new ArgumentOutOfRangeException(nameof(by));
         Int128 half = by / 2;
         return checked((long)((a >= 0 ? a + half : a - half) / by));
     }

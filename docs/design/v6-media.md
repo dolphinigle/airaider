@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | Finished game | about **42.6 GB** *est.*; the pictures of the events are nearly half |
-| Pictures | WebP, quality 95, full size (3726). Never made smaller to save space |
+| Pictures | WebP, quality 95, full size (3726). Never made smaller to save space. **The interface's own pieces (buttons, paper, frames) are lossless WebP** *(Claude's, asked by the designer on 1 January 2027)*: they are stretched, tiled and laid over each other, where small losses show, and they are too few for their size to matter. They are ordinary files of the Godot project, not in the packs |
 | Packs | about 150 files of at most 512 MB; a changed picture is added at the end, so an update sends only that |
 | Finding a picture | one look-up in a table in memory |
 | Memory for pictures | 1,300 MB on the weakest computer, 2,500 MB on others |

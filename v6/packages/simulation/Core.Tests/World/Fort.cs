@@ -27,7 +27,7 @@ internal sealed class FortModule(IEnumerable<(string Key, BuildingDef Row)> buil
         to.Content(System.Collections.Immutable.ImmutableSortedDictionary.ToImmutableSortedDictionary(buildings, b => new Key<BuildingDef>(b.Key), b => b.Row));
         to.Command<EarnGold>(
             (_, earn) => earn.Pieces <= 0 ? Refusal.Because("fort.nothing-to-earn") : null,
-            (change, earn) => change.Set(GoldPen, new(change.Now.Of(Gold).Pieces + earn.Pieces)));
+            (change, earn) => Earn(change, earn.Pieces));
         to.Command<Build>((reading, _) => reading.Of(Gold).Pieces < Price ? Refusal.Because("fort.too-poor") : null, (change, build) =>
         {
             Id<Room> id = change.NewId<Room>();
@@ -39,4 +39,6 @@ internal sealed class FortModule(IEnumerable<(string Key, BuildingDef Row)> buil
             (reading, demolish) => reading.Row(Rooms, demolish.Room) is null ? Refusal.Because("fort.no-room") : null,
             (change, demolish) => change.Drop(Pen, demolish.Room));
     }
+
+    public static void Earn(Change change, int pieces) => change.Set(GoldPen, new(change.Now.Of(Gold).Pieces + pieces));
 }

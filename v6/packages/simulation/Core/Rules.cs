@@ -1,4 +1,5 @@
 using System.Collections.Immutable;
+using System.Text.Json;
 
 namespace Misfits.Core;
 
@@ -12,7 +13,12 @@ public sealed class Rules
     {
         foreach (Module module in modules) module.Add(_all);
         _parts = _all.Parts;
+        Form = Core.Form.For(_all);
     }
+
+    internal Registry All => _all;
+    /// <summary>How this game's things are written in content and saves.</summary>
+    internal JsonSerializerOptions Form { get; }
 
     public GameState Start(ulong seed) => GameState.Start(seed, _parts);
 
@@ -44,6 +50,8 @@ public sealed class Rules
             if (check(reading, command) is { } no) return no;
         return null;
     }
+
+    internal Cost CostOf(Reading reading, Command command) => _all.CommandNamed(command.GetType()).CostOf(reading, command);
 
     internal Step StepOf(Command command) => _all.CommandNamed(command.GetType()).StepOf(command);
 

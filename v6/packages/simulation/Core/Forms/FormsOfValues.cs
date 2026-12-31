@@ -1,0 +1,74 @@
+using System.Text.Json;
+using System.Text.Json.Serialization;
+
+namespace Misfits.Core;
+
+internal sealed class FormOfAmount : JsonConverter<Amount>
+{
+    public override Amount Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => new(reader.GetInt64());
+    public override void Write(Utf8JsonWriter writer, Amount value, JsonSerializerOptions options) => writer.WriteNumberValue(value.Hundredths);
+}
+
+internal sealed class FormOfShare : JsonConverter<Share>
+{
+    public override Share Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => new(reader.GetInt64());
+    public override void Write(Utf8JsonWriter writer, Share value, JsonSerializerOptions options) => writer.WriteNumberValue(value.Parts);
+}
+
+internal sealed class FormOfId<T> : JsonConverter<Id<T>>
+{
+    public override Id<T> Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => new(reader.GetInt32());
+    public override void Write(Utf8JsonWriter writer, Id<T> value, JsonSerializerOptions options) => writer.WriteNumberValue(value.Number);
+}
+
+internal sealed class FormOfKey<T> : JsonConverter<Key<T>>
+{
+    public override Key<T> Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => new(reader.GetString()!);
+    public override void Write(Utf8JsonWriter writer, Key<T> value, JsonSerializerOptions options) => writer.WriteStringValue(value.Name);
+    public override Key<T> ReadAsPropertyName(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => new(reader.GetString()!);
+    public override void WriteAsPropertyName(Utf8JsonWriter writer, Key<T> value, JsonSerializerOptions options) => writer.WritePropertyName(value.Name);
+}
+
+internal sealed class FormOfRole<T>(Registry all) : JsonConverter<Role<T>> where T : notnull
+{
+    public override Role<T> Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) =>
+        all.RoleNamed(typeof(T), reader.GetString()!) is Role<T> role ? role : throw new JsonException($"Nobody stands at '{reader.GetString()}' there.");
+    public override void Write(Utf8JsonWriter writer, Role<T> value, JsonSerializerOptions options) => writer.WriteStringValue(value.Name);
+}
+
+internal sealed class FormOfSeq<T> : JsonConverter<Seq<T>>
+{
+    public override Seq<T> Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options) => Seq.Of<T>(JsonSerializer.Deserialize<T[]>(ref reader, options));
+
+    public override void Write(Utf8JsonWriter writer, Seq<T> value, JsonSerializerOptions options)
+    {
+        writer.WriteStartArray();
+        foreach (T row in value) JsonSerializer.Serialize(writer, row, options);
+        writer.WriteEndArray();
+    }
+}
+
+/// <summary>Prices as {"gold": 1500, "wood": 421}.</summary>
+internal sealed class FormOfPrices : JsonConverter<Seq<Price>>
+{
+    public override Seq<Price> Read(ref Utf8JsonReader reader, Type type, JsonSerializerOptions options)
+    {
+        if (reader.TokenType != JsonTokenType.StartObject) throw new JsonException("Prices are written as {\"gold\": 1500}.");
+        List<Price> prices = [];
+        while (reader.Read() && reader.TokenType == JsonTokenType.PropertyName)
+        {
+            Holding what = new(reader.GetString()!);
+            reader.Read();
+            if (prices.Any(price => price.What == what)) throw new JsonException($"'{what}' has two prices.");
+            prices.Add(new(what, new(reader.GetInt64())));
+        }
+        return prices.ToSeq();
+    }
+
+    public override void Write(Utf8JsonWriter writer, Seq<Price> value, JsonSerializerOptions options)
+    {
+        writer.WriteStartObject();
+        foreach (Price price in value) writer.WriteNumber(price.What.Name, price.HowMuch.Hundredths);
+        writer.WriteEndObject();
+    }
+}

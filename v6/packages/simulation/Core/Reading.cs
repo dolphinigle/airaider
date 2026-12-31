@@ -74,7 +74,7 @@ public sealed class Reading
 
     /// <summary>What the player could do with this subject, each with its reason when it can't be done.</summary>
     public Seq<Choice> Choices<TSubject>(TSubject subject) where TSubject : notnull =>
-        _rules.Offers(this, subject).Select(command => new Choice(command, Refuse(command))).ToSeq();
+        _rules.Offers(this, subject).Select(command => new Choice(command, _rules.CostOf(this, command), Refuse(command))).ToSeq();
 
     /// <summary>A preview: the command itself, carried out on the side, then one look. So it can't disagree with what will happen.</summary>
     public Tried<T> If<T>(Command command, Func<After, T> look) => Aside(() =>
