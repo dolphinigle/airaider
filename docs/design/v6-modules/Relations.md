@@ -107,7 +107,8 @@ Between others, none: the player steers it by whom they put together. For the av
 | `BrokeUp(leaver, left)`, `Divorced(leaver, left)` | |
 | `WeddingDue(a, b)` | Engaged for 4 weeks, or the player proposed |
 | `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` (child, mother, father, the child's gender and people) | Part 10, "Children" |
-| `CloseTo(unit, whom, tie)` | Before a leaver's pairs go, and when a retired merc leaves or comes back: for each who is close (friend or more, family, love) what they were. Records writes their memories with it ([memories.md](../memories.md)) |
+| `CloseTo(unit, whom, tie)` | Before a leaver's pairs go, and when a retired merc leaves or comes back: for each who is close (partner, family, best friend: the list of memories.md) what they were. Records writes their memories with it ([memories.md](../memories.md)) |
+| `ChildBorn(child, mother, father)` | the birth is shown (`ChildGoesOn`) |
 | `ChildLost(child)` | A parent left before the first birthday, or nobody is left it could come home to |
 | `KinFound(newcomer, anchor)`, `KinInChains(captive, anchor)` | A newcomer turned out to be family |
 
@@ -124,7 +125,7 @@ Between others, none: the player steers it by whom they put together. For the av
 | Units `StandingChanged` (captive to merc or thrall) | Sets the first statuses, silently |
 | Units `StandingChanged` (thrall sent back to the pens) | As when somebody leaves: moods for those tied to them, then their pairs go; they stay in `Kin`. So nobody stays bound to a captive *(Claude's)* |
 | Units `UnitJoined` from *retirement* | Their pairs go on (part 10, "A friend retires"); with who came meanwhile first statuses, silently. No throw for kin |
-| Units `UnitLeft` | First `CloseTo` is told. **Cause *retired*:** moods, but the pairs stay (part 10). **A retired one whose contact is cut:** no mood again, their pairs go. **Any other:** Moods for those tied to them (part 10), then their pairs go. They stay in `Kin`. A Love Interest is none again; a spouse of the avatar who left leaves the avatar single. A wedding that waits falls away, `Proposed` too. For their child: rule "When a parent leaves" in part 10 |
+| Units `UnitLeft` | First `CloseTo` is told. **Cause *retired*:** moods, but the pairs stay (part 10); `Proposed` is emptied. **A retired one whose contact is cut:** no mood again, their pairs go. **Any other:** Moods for those tied to them who are here (part 10), then their pairs go. They stay in `Kin`. A Love Interest is none again; a spouse of the avatar who left leaves the avatar single. A wedding that waits falls away, `Proposed` too. For their child: rule "When a parent leaves" in part 10 |
 
 *v5 forgets the first statuses when a captive becomes a **thrall**: the thrall begins at 0 with everybody until the next weekly step sets them from the opinion, with news.* *(Claude's)* v6 sets them silently for a thrall as for a merc.
 
@@ -149,7 +150,7 @@ Each kind counts once, however many friends are there. Both together make +4%.
 | `Spark(a, b)` | Two dice, 2d6 − 7, so −5 to +5; from the game's seed and the two ids, so always the same. The player never sees it as such (the reasons don't name it) |
 | `Chemistry(a, b)` | Sum of the table in part 10, held to ±10 |
 | `Opinion(a, b)` | Fixed part + each meeting's rest, held to ±100 |
-| `Ties(unit)` | How many people they have a status or a romance with |
+| `Ties(unit)` | How many people **here** they have a status or a romance with |
 | `KinWord(a, b)` | Read off the nearest common ancestor: father, sister, grandson, aunt, nephew, cousin, else "relative"; the word follows a's gender |
 
 ## 8. In the week
@@ -353,12 +354,12 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 **A friend retires** (4156, 4157; the details are *Claude's*)
 
 - For those who stay it is as if they were dismissed: the same moods. A child on the way or a baby goes with the parent; a child away needs one parent who is here.
-- **The pair is not dropped, it stands still:** no meetings, no throws, no fading, `StillSince` is set. It goes on when both are here again: every week written in it moves on by the weeks it stood still.
+- **The pair is not dropped, it stands still:** no meetings, no throws, no fading, `StillSince` is set. It goes on when both are here again: every week written in it moves on by the weeks it stood still. **Engaged, and the wedding was already told:** it falls away with the retirement (`StillDue`), and is due anew 4 weeks after the return *(Claude's)*.
 - They are in nobody's list of who likes whom but at its foot, "retired"; `Partner`, `AreTied` and the cast of events see only people here. **Who is married, engaged or a couple stays it:** no new romance on either side, until the contact is cut. *So nobody comes home to a husband who has married again.*
 - The Love Interest of the avatar is none again; the avatar's spouse stays the spouse.
 
-> *Test:* Ann and Bob, married, +70, last met in week 49. Bob retires in 50, is back in 90. Between: Ann *Heartbroken* for 12 weeks, no romance. In week 90 the opinion is what it was in week 50, status 3, married; `Since` has moved on by 40.
-> *Test:* Bob retires in 50, Ann in 60, Bob is back in 90, Ann in 100: still since 50, moved on by 50.
+> *Test:* Ann and Bob, married, +70, last met in week 49. Bob retires in 50, is called back in 90. Between: Ann *Heartbroken* for 12 weeks, no romance. In week 91 the opinion is what it was at the end of week 50, status 3, married; `Since` has moved on by 40.
+> *Test:* Bob retires in 50, Ann in 60, Bob is called back in 90, Ann in 100: still since 50, moved on by 50.
 > *Test:* Bob's contact is cut in 95: Ann feels nothing new, and may fall in love from then on; in the tree Bob is her former husband "who left us".
 
 **Kin** (448, 449): a merc who is hired, or a captive who is kept, is family of a merc of the same race and, for humans, the same `NameList` with a chance of **8%** (`kinChance`). Which merc: evenly. As what: brother or sister 5, cousin 4, parent, child, uncle or aunt, nephew or niece 1 each, grandparent, grandchild ½ each. Somebody born here is never the merc it hangs on: a new brother or sister of theirs would be a baby nobody saw *(Claude's)*. Missing relatives between them are made up, with names from Units (`DealName`). The newcomer takes the family's last name. No such merc in the company: nothing.

@@ -39,7 +39,7 @@ What each asks for:
 | `BuyMissing(for: a command with a cost, such as Fort's Build)` | the Market doesn't sell now; gold below 0; the cost needs more Prestige than is free; nothing is missing; a missing good isn't on the stall; not enough gold for the cost and the goods together | the goods missing, each rounded up to whole gold; then carries out that command, in the same step | as that command |
 | `StockUp(a week's use)` | no Market; shut this week; not in the weeks before the shut season; nothing is missing; no gold for even one | goods for 4 weeks of use, each as far as the gold goes, never into debt (1520). The week's use is handed in by the view, from Week's `Forecast` *(Claude's: Trade stands below Week)* | no |
 | `Deliver(request)` | not open; not enough free goods | sets the goods aside | `KeepGoods`, until End week |
-| `Lend(request, merc)` | not open; not a merc of ours; skill below the asked level; in the planned squad; on another loan; ill in bed or resting. *Manpower refuses nothing here: over the limit, End week waits (1121)* | the merc is away the whole week | `KeepHome`, until End week |
+| `Lend(request, merc)` | not open; not a merc of ours; skill below the asked level; in the planned squad; on another loan; leaving or retiring this week; ill in bed or resting. *Manpower refuses nothing here: over the limit, End week waits (1121)* | the merc is away the whole week | `KeepHome`, until End week |
 | `HandOver(request, captive)` | not open; not fully trained; skill below the star; hasn't the trait; escaped; already promised | the captive, at End week | `Keep`, until End week |
 | `HandOver(request, relic)` | not open; wrong type; already promised | the relic, at End week; whoever holds it keeps it until then | `Keep`, until End week |
 | `AimAt(request, captive)` | not open; fits not even when trained; already fully trained; escaped; being converted | puts the captive first in the training; one captive for one request; a mark "don't train" goes | `AimAt(request, nobody)` |
@@ -60,7 +60,7 @@ What each asks for:
 
 **Effect** for the shared language: `AddRequest`.
 
-Trade forbids from above: training, converting, moving or dismissing somebody promised for this week; spending goods set aside is refused by Stock itself.
+Trade forbids from above: training, converting, moving, dismissing or retiring somebody promised for this week; spending goods set aside is refused by Stock itself.
 
 ## 5. Facts
 

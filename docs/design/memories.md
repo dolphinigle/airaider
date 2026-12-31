@@ -148,7 +148,8 @@ Fifth page of Character. The clickable mock is the guide: https://claude.ai/arti
 |---|---|
 | Relations | who was close to somebody and what they were, **before** a leaver's pairs are dropped: a fact `CloseTo(unit, whom, tie)` beside `UnitLeft`, and the same for a retired and a returning merc |
 | Units | the facts of retiring and coming back (2.0, with the Mail Room); weeks with the company, for every ten years |
-| Work, Units | who was at work in the room of a first good; whether a skill level is the company's first (Records looks it up in its own rows) |
+| Finds | who brought a newcomer: the Recruiter, or the squad |
+| Work, Units | the Doctor who healed a wound; who was at work in the room of a first good; whether a skill level is the company's first (Records looks it up in its own rows) |
 | Events | which people a story names, and its stars |
 
 ## Not at Early Access

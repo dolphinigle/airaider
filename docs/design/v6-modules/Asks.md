@@ -45,7 +45,7 @@ A field missing in the answer is read from the stand-in.
 
 | Call | Who asks |
 |---|---|
-| `Ask(change, kind, subject, dealt, standIn)` gives its number | Units, Retirement, Quests, Epithets, Prestige, Events, Records |
+| `Ask(change, kind, subject, dealt, standIn, for this round or the coming one)` gives its number. The coming one: what is asked while planning and shown after End week (an epilogue, a return) | Units, Retirement, Quests, Epithets, Prestige, Events, Records |
 | `Close(change, number)`: its subject is gone, or it is too late | the same |
 | `TextOf(kind, subject)`: the answer, else the stand-in | all above, Views |
 | `IsOpen(kind, subject)` | Views, session |
@@ -100,8 +100,8 @@ Each kind's row: key, form, switch, what is dealt. The instructions to the AI ar
 | **Comments of the week** (one call, as v5) | Records, at `Print`, when the report's and the paper's speakers are both known | for each comment who speaks, how, and about what: the report's (at most four), the small news' (at most two), the year's in a special edition | what each says, with a face (2146, 2162, 2166). The front's comment comes with its event | the archetype's lines | What your people say |
 | **An event told** | Events, when it is chosen | its plain line, its people, its outcome, a written telling as a sample | title (40), text (300), a comment with a face | the event's written title and text; the archetype's line | Quest stories |
 | **A new Prestige tier** (2768) | Prestige, when a tier is reached the first time | the tier, what the company did, five to eight mercs and how they speak | what each says, with its expression | the archetype's lines | What your people say |
-| **An epilogue** (4171, 4223) | Records, when Retire is pressed; for the coming round, so this End week doesn't close it. Retirement takes the answer | who they are, best skill, their memories, the rarest first; the 43 homes with their zones; the nine poses; who comments and how they speak; the written letter as a sample | job, home, zone, pose, the paper's title, the letter in its parts, the comment with its expression | the whole written epilogue ([Retirement.md](Retirement.md) part 10) | Quest stories |
-| **Back from retirement** | Retirement, when Rehire is pressed; the same round | who they are, the job and home they leave; who comments | the paper's title, their own words, another's comment, each with its expression | one of the job's five titles; the written lines | Quest stories |
+| **An epilogue** (4171, 4223) | Records, when Retire is pressed; for the coming round, so this End week doesn't close it. Retirement takes the answer | who they are, best skill, their memories, the rarest first; the 262 jobs, the 43 homes with their zones; the nine poses; who comments and how they speak; the written letter as a sample | job, the listed job it is most like, home, zone, pose, the paper's title, the letter in its parts, the comment with its expression | the whole written epilogue ([Retirement.md](Retirement.md) part 10) | Quest stories |
+| **Back from retirement** | Retirement, when Rehire is pressed; for the coming round | who they are, the job and home they leave; who comments | the paper's title, their own words, another's comment, each with its expression | one of the job's five titles; the written lines | Quest stories |
 | **An epithet's name** | Epithets, once a week | the deed, what is also true, who they are, names worn already, two or three written names | one name of one to four words | written names (E-0714) | Names and descriptions |
 
 **Only at the press of a button,** with the price shown first. No switch (3476).

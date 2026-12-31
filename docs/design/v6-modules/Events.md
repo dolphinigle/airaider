@@ -55,7 +55,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 | `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Relations | that event, by the peoples rule 10 names. Effect `ChildGoesOn` |
 | `QuestGone` | Quests | a threat's card was won, lost or left |
 
-**Not by hearing:** who retired and who came back is asked of Retirement (`NewsOfWeek`) in `EventsCome`, then `NewsTold`. It never enters the queue.
+**Not by hearing:** who retired and who came back is asked of Retirement (`NewsOfWeek`) in `EventsCome`. It never enters the queue.
 
 ## 6. Numbers others may raise
 
@@ -100,7 +100,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 |---|---|---|
 | `final/four.jsonl` | 7,307 (1 January 2027): 61 must, 356 queued, 6,890 random; the category events, disasters, recovery, pairs, homes and the two new buildings are in it | id, slot, star, good or bad, conditions (`when`), effects (`does`), four stories; `weight` *(comes with the import, rule 8)* |
 | `final/one.jsonl`, queued part | 1,118: 749 of the family (pregnancy, birth, first birthday, return, wedding), 369 of brewing, starts and ends between factions, first times and *may raid* | the same with one or two stories |
-| **Retired; came back** | 2 rows of our own, no list: 3★ for every purpose (4214). Title, letter and comments come from Retirement's `Epilogue`; the picture is the home with the merc's own sprite in it | |
+| **Retired; came back** | 2 rows of our own, no list: 3★ for every purpose (4214). Title, letter and comments come from Retirement's `Told` and `Epilogue`; the picture is the home with the merc's own sprite in it | |
 | `final/fame.jsonl` | 342: tiers 2 to 20 × 9 countries × kind faction or other | tier, country, stories |
 | `final/one.jsonl`, small news | 758 | **Records'**, not here |
 | Sizes by star | below | today in v5 `data/events-list.json` |
@@ -122,7 +122,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `life` 222 | in the squad, new here, no work this week, on a loan, in a lesson, has a job; high or low spirits; levelled up, master of a skill, five stars, first kill; badly hurt, knocked down on the quest; a year here, only one of their people; escaped; still recovering from having been our captive (12 rows, 4110, 4118) | 19 | Quests `WasInSquad`, `FellOnQuest`; Units `IsNew`, `HereForWeeks`, `JustLevelledUp`, `HasMasteredSkill`, `HasStars`, `IsHurt`, `OnlyOneOfTheirPeople`; Work `HasJob`, `IsAwayFor` (a loan); Training `IsInLesson`; Needs `SpiritsAre`; Epithets `FirstKillJustNow`; Captives `IsRecovering`; own `JustEscaped` |
 | `epithet` 272 | was earned, first time | the 107, some by skill or people | Epithets `HasEpithet` |
 | `bond` 143 | `A` and `B` are | friends, best friends, rivals, sworn enemies, lovers, engaged, married, exes, siblings, parent and grown child | Relations `AreTied` |
-| `building` 348, `opens` 24, `switch` 99 | stands, opens now, a toggle is on | 53, 4, toggles | Fort `BuildingStands`, `ToggleIsOn`; own `BuildingJustOpened` |
+| `building` 348, `opens` 24, `switch` 99 | stands, opens now, a toggle is on | 55, 4, toggles | Fort `BuildingStands`, `ToggleIsOn`; own `BuildingJustOpened` |
 | `have_thralls` 49, `many_thralls` 77, `captives_in_training` 55 | | | Units `PeopleHere`; Captives `HoldsCaptives` (in training) |
 | `stock` 47, `gold` 25 | low, high; rich, nearly broke | goods | Stock `RunsLow`, `HasPile`; Needs `IsRich`, `IsNearlyBroke` |
 | `use` 109, `need` 41 | a need is met with this good; goes well or badly | | Needs `GoodIsUsed`, `NeedIs` |
@@ -171,7 +171,7 @@ Every worked example is worked out by hand from the code, the list and its numbe
 
 **Which event comes** (3433)
 
-1. **At the start of the week the first line that gives something wins:** every MUST that is due, together, and **with them or alone whoever retired or came back** (4214); else the first in the queue; else one at random. *(Claude's)* With a MUST beside it: half each; one retired and one came back: half each; all three: the MUST large, the two as one story "One leaves, one returns" in the other half. *Test:* a raid and an escape due, three in the queue: both are shown, the queue still holds three.
+1. **At the start of the week the first line that gives something wins:** every MUST that is due, together, and **with them or alone whoever retired or came back** (4214); else the first in the queue; else one at random. *(Claude's)* With a MUST beside it: half each; one retired and one came back: half each; all three: the MUST large, the two as one story "One leaves, one returns" in the other half; with two MUST the two are a band under them (Records part 9). *Test:* a raid and an escape due, three in the queue: both are shown, the queue still holds three.
 2. **MUST never waits. The queue is first come, first shown;** what comes in during the same week in this order: a building opens, the Embassy opens, a new tier, a faction's first times, a faction may raid, brewing, start, end, an epithet, a wedding, a child's event. *Test:* tier 3 and an epithet in one week: the tier this week, the epithet next.
 *Test:* Dagg retired, a birth waits: the paper has Dagg, the birth comes the week after.
 3. **What an event brings comes with it, never before.** (3435) *Retiring and coming back are done already and bring nothing.* *Test:* the first gift of the Elves is ready in week 12, two others wait before it: the chest lies in Fortune in week 15, not earlier.

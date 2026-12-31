@@ -1,6 +1,6 @@
 # Captives
 
-Uses: Core, Stock, Units, Fort, Work, Training. Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`.
+Uses: Core, Stock, Units, Fort, Work, Needs, Training. Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`.
 
 ## 1. In one sentence
 

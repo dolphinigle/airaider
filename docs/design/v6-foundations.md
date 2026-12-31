@@ -96,7 +96,7 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Retirement** | who retires, who is called back, the epilogue: new job, home, letter | Calendar, Asks, Units, Fort, Work |
 | **Needs** | needs, dreads, Morale, Terror, wages, hunger | Calendar, Stock, Units, Fort, Work, Vacation |
 | **Training** | lessons | Calendar, Units, Fort, Work |
-| **Captives** | Obedience, converting, their price | Stock, Units, Fort, Work, Training |
+| **Captives** | Obedience, converting, their price | Stock, Units, Fort, Work, Needs, Training |
 | **Relations** | who feels what for whom, love and marriage, the player's own courting, family trees, children on the way and growing up; moods from it | Calendar, Units, Work, Needs |
 | **Fight** | a fight from its start to its end. Holds no state: fighters and foes in, a record of blows out | Units, Items |
 | **Finds** | unopened recruits, captives, relics and chests; opening them; loot | Calendar, Stock, Units, Fort, Work, Items, Relics, Captives |

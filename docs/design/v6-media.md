@@ -51,7 +51,7 @@ The sheets the curios were cut from (`q…-c…-…`, `q…-w…`, `q…-o…` i
 | **Rooms,** tiers 1 to 4, above and below ground | 404, 34 front pieces, 85 other seasons; *16 and one winter one of the Holiday Room and the Mail Room are drawn from 6 January (B61)* | 1774 × 887 | 293.6 | `fort/rooms` | `rooms.json`, `effects.json`; what lies outside the Port: `outside/` |
 | **Rooms with cloth that sways** | 375 files | up to 1774 × 887 | 29.9 | `fort/cloth` | `cloth.json` |
 | **Pieces of the fort** | 990 for six tiers, 27 shared | 276 × 941 to 7200 × 1930 | 109.8 | `fort/t1` to `t6`, `fort/shared` | `kit.json` in each |
-| **The next tier, on paper** | 212: 53 buildings × 4; 8 more with B61 | about 600 × 600 | 39.9 | `fort/increase-tier` | none: named by building and tier |
+| **The next tier, on paper** | 212: 55 buildings × 4; 8 more with B61 | about 600 × 600 | 39.9 | `fort/increase-tier` | none: named by building and tier |
 | **Decorations** | 161, in 171 files; 2 more with B61 | about 0.11 million | 11.5 | `decorations` | `decorations.json` |
 | **Lands** | 14 lands, 228 files, and the clouds | mostly 3840 × 1300 to 1663 | 272.2 | `land` | `lands.json`, `effects.json` |
 | **The company's flag** | 100 emblems, 300 patterns, the pole and 8 test pictures of the cloth in motion | up to 960 × 640 | 3.9 | `flag` | `flags.json` |
@@ -285,7 +285,7 @@ If *seen* and *kept* alone go over the limit, small copies take the place of ful
 | **Always** | paper, frames, sheets of icons, pictures of the effects | 130 *est.* | at the start |
 | **Fort, the land** | the layers of this season | 100 to 170 (volcanic, the largest) | the next season's, during the season's last week |
 | **Fort, the pieces** | one tier, summer or winter, and the shared ones | up to 290 | a new tier's as soon as it can be bought |
-| **Fort, far:** a room at most 444 wide | small copies: 53 buildings, 72 people | 21 + 24 | nothing more |
+| **Fort, far:** a room at most 444 wide | small copies: 55 buildings, 72 people | 21 + 24 | nothing more |
 | **Fort, close:** a room wider than that | full pictures of what is on the screen: at most 30 rooms, their front pieces, their people, their decorations | 189 + 57 + up to 382 + 14 | one room further on each side; the building under the pointer |
 | **A building's menu** | its room, its workers | about 30 | nothing more |
 | **Lists of people** | faces, 40 on a page | 16 | the next page |
@@ -301,7 +301,7 @@ If *seen* and *kept* alone go over the limit, small copies take the place of ful
 
 **The sums on the weakest computer:** far 130 + 170 + 290 + 45 = 635 MB. Close, everything at its worst: 635 + 189 + 57 + 382 + 14 = 1,277 MB, just under the limit. On a quest the fort keeps its land, pieces and small copies: 635 + 300 = 935 MB, so coming home needs no loading.
 
-*Where the numbers come from:* 53 buildings from `rooms.json`, each at most once (a Dormitory has several places and one picture). 72 people: a manpower limit of 36 (D-1161), a thrall counting half. A place shows its upper or its underground picture. 30 rooms: 1920 × 1080 at 444 pixels a room. A walk: at most 12 rooms, three in the squad, three enemies a fight ([Fight.md](v6-modules/Fight.md)).
+*Where the numbers come from:* 55 buildings from `rooms.json`, each at most once (a Dormitory has several places and one picture). 72 people: a manpower limit of 36 (D-1161), a thrall counting half. A place shows its upper or its underground picture. 30 rooms: 1920 × 1080 at 444 pixels a room. A walk: at most 12 rooms, three in the squad, three enemies a fight ([Fight.md](v6-modules/Fight.md)).
 
 ### How the loader works
 

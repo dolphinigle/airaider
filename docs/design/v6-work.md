@@ -83,7 +83,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 3.11 | **Needs I:** goods to people, hunger; **II:** Morale, Terror, moods, wages; on vacation; back from retirement | | v5's lists; the reason of every number adds up to it |
 | 3.12 | **Week:** the list of steps, End week, the forecast | | the forecast and the real week agree wherever no dice fall |
 | 3.13 | **The full fort,** made by a script; **and a very old one:** forty years, 100 retired, 2,000 gone, their pairs and memories as they come | 3.12 | the lag test runs on both with every change from here on; how big the save of each is stands in v6-build.md section 1, and saving stays out of the player's way |
-| 3.14 | **The Kit, second part,** with the one card for every list of people beside its row (4173); figures move and sway from here on | from 3.4 on | screens 3 "Second" |
+| 3.14 | **The Kit, second part,** with the one card for every list of people beside its row (4173), the hammock of who is on vacation beside every name (4154); figures move and sway from here on | from 3.4 on | screens 3 "Second" |
 | 3.15 | **Screens A:** the fort with camera, rooms, people at work (who stands where: [place-art.md](place-art.md#who-stands-in-a-room)); dragging; goods bar; top bar; the sounds of the fort by how near the camera is, its music by season and the music's name (C26, 4151); End Week higher and prettier (4152) | after 3.12 | beside their pictures; no lag in the full fort |
 | 3.16 | **Screens B:** Build (with the warning when nobody can work there, C9), Jobs with the sign for Auto (4149), Toggles, data view, building tree with its new layout (4168) | 3.15 | the same |
 | 3.17 | **Screens C:** the buildings' pages with their right descriptions and workplace icons (C10, C22), the buttons to the building before and the next (4149), goods list and page, a good's popup | 3.15 | the same |
@@ -99,11 +99,11 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4.1 | **Training** | 4.3 | the page's tests |
 | 4.2 | **Captives** (after 4.1): training, converting in one week, recovering, the pens, prices | 4.3 | a captive becomes a thrall in one week, another a merc; both recover as the tables of 4099 say, week by week; sent back and made again: anew |
 | 4.3 | **Relations I:** meetings, opinion, status, love, break-up, kin, moods, `MayPair` | 4.1 | v5's shares of friends and couples over many games, but for the rules that changed; no forbidden pair in any of them |
-| 4.4 | **Relations II:** Love Interest, Propose, marriage; pregnancy to return | 4.5 | **the worked family of Relations.md part 10, week by week,** with the events made up by the test: also when a parent leaves, when the queue is long, saved and loaded at every stage |
+| 4.4 | **Relations II:** Love Interest, Propose, marriage; pregnancy to return; what stands still while a friend is retired, `CloseTo` | 4.5 | **the worked family of Relations.md part 10, week by week,** with the events made up by the test: also when a parent leaves, when the queue is long, saved and loaded at every stage; the three tests of "A friend retires" |
 | 4.5a | **Screens:** teaching with converting, the lesson buildings, Obedience Classroom | 4.4 | beside their pictures (`converting-guide/`) |
 | 4.5b | **Screens:** captive list in cards and rows, newest first; Prison, the Control buildings, the thralls' need buildings, Terror; a thrall's and a captive's page, recovering | after 4.5a | the same |
 | 4.5c | **Screens:** who likes whom, the courting buttons | after 4.4 | the look of their neighbours |
-| 4.6 | **Retirement:** retire, take back, rehire, cut contact, the written epilogue (with a few letters; the rest come in 6.1), the request to the AI | after 4.4: Relations keeps the pairs | **Dagg's whole life of Retirement.md part 10,** saved and loaded at each stage; the weeks before and after are the same for everybody else |
+| 4.6 | **Retirement:** retire, take back, rehire, cut contact, the written epilogue (its converter brings homes, jobs and titles whole, of lives and letters a few; the rest come in 6.1b), the request to the AI | after 4.4: Relations keeps the pairs | **Dagg's whole life of Retirement.md part 10,** saved and loaded at each stage; the weeks before and after are the same for everybody else |
 | 4.7 | **Screen:** the Holiday Room | 4.5a | beside `holiday-guide/` |
 | S2 | Server: all texts (part 7, C) | | samples to the designer |
 
@@ -130,13 +130,13 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | | Task | Beside | Done when |
 |---|---|---|---|
 | 6.1a | **Events, fame events and small news (10)**; the conditions of the 369 queued events and 758 small news; `romance.py` over the events newer than e6741; the weights once more | 6.1b | every one can happen, by the check; each word as often after as before |
-| 6.1b | **The rest of 9 (envoys' greetings, epithets' names, the letters, lives and titles of the retired), and 11** with the decorations (goals and the start give them out)**;** conditions of 86 epithets and 184 goal steps written by hand from their sentences | 6.1a | the same; a letter for each voice, skill and level |
+| 6.1b | **The rest of 9 (envoys' greetings, epithets' names, the letters and lives of the retired), and 11** with the decorations (goals and the start give them out)**;** conditions of 86 epithets and 184 goal steps written by hand from their sentences | 6.1a | the same; a letter for each voice, skill and level |
 | 6.2 | **Factions** | 6.1 | the page's tests; wars and pacts over many years |
 | 6.3 | **Trade** | after 6.2 | the page's tests |
 | 6.4 | **Epithets** | after 6.3 | each of the 107 earned once by a made-up deed; two people retired and back keep theirs |
 | 6.5 | **Prestige** | after 6.4 | v5's ladder; the ten own bonuses |
 | 6.6 | **Events I:** the queue, the draw, the cast, `StillDue`; **II:** effects that last, raids, debts, escapes, the big disasters, recovery; **who retired or came back takes the event's place** | after 6.5 | a thousand years of events: shares by star and side as asked; nothing impossible shown; **the family's whole chain once more, now with the real events;** nobody who isn't here is ever cast, but the retired one of a home's event |
-| 6.7 | **Records I:** history with everybody's memories ([memories.md](memories.md)), report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week, somebody retired: alone, beside a raid, beside a return; every kind of the 68 memories once, on both sides |
+| 6.7 | **Records I:** history with everybody's memories ([memories.md](memories.md)), report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week, somebody retired: alone, beside a raid, beside two MUST, beside a return, all of them in a year's first week; every kind of the 68 memories once, on both sides |
 | 6.8 | **Screens:** report, newspaper in all its forms, calendar, the page Memories (4166) | after 6.7 | beside their pictures |
 | 6.9 | **Screens:** Embassy, world map, Market, Contracts Office, side quests with NEW (4149); the envoys' greetings heard; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
 | 6.10 | **Screens:** Prestige menu, a new tier, the Prestige buildings | after 6.5 | the same |
