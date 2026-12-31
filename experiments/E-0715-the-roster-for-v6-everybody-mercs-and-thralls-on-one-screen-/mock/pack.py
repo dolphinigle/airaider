@@ -1,5 +1,6 @@
 """The Roster's mock -> raw/page/ (index.html, style.css, game.js, data.js, i/). nice python3 mock/pack.py [code]   'code': only the code.
 People: E-0663's forty mercs and eight thralls (rolled by v5's engine), faces and icons from E-0711's page and E-0670."""
+import webp_open   # a finished picture may be WebP only
 import glob, json, os, re, shutil, sys; from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/page/'
 if 'code' not in sys.argv: shutil.rmtree(O, ignore_errors=True); os.makedirs(O + 'i')

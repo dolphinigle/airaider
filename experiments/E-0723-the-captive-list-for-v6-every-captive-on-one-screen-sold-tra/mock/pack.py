@@ -1,5 +1,6 @@
 """The captive list's mock -> raw/play/. nice python3 mock/pack.py [code]   'code': only the code.
 The Roster's mock (E-0715) is the base: its style sheet, strips and icons. Eight captives rolled by v5's engine (E-0663), eight more made up here from v6's thrall looks (names, stars and traits are stand-ins)."""
+import webp_open   # a finished picture may be WebP only
 import base64, glob, io, json, os, shutil, sys; from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/play/'; os.makedirs(O, exist_ok=True)
 R = X('0715') + 'raw/page/'

@@ -34,7 +34,7 @@ What goes in and out is plain data:
 
 **`Bout`** (the frame): the fighters in order, the foes in order, the difficulty, the counter mod and elite mod or none, each fighter's damage factors with their reasons (Quests' `SquadFactors`: friend, rival, squad leader, the odd quest's answer, a Strengthen or Weaken before it) and the foes' HP factor (Quests' `FoeHp`), what has been spent already this quest, and how luck is taken (part 10, rule 40).
 
-**`Record`** (out): won, wiped out or stalled; length; the list of blows; each fighter's HP, down or not, item spent; damage dealt, taken and healed by each. The screens play it, the report and the epithets read it. It is a fact, so the state keeps none of it beyond what Quests writes down.
+**`Record`** (out): won, wiped out or stalled; length; the list of blows; each fighter's HP, down or not, item spent; damage dealt, taken and healed by each. The screens play it, the report and the epithets read it. It is a fact, so the state keeps none of it beyond what Quests writes down. **It carries every number a screen or a sound needs** (part 5), so nobody works out a share, a threshold or a last blow a second time.
 
 ## 3. Commands
 
@@ -58,15 +58,23 @@ Fight itself tells nothing to the game: it returns the record, and Quests tells 
 
 | Blow | With |
 |---|---|
-| `Began` | who stands where, HP |
-| `Acted` | who, ability, on whom, damage to each, critical, weak or resisted, what else it did (rules 11 to 20) |
-| `Healed`, `Ticked`, `Struck back` | who, by whom, how much |
-| `Fell`, `Rose`, `Stood up again` | who (Undying; Smelling salts) |
-| `Bomb`, `SkinBroke` | which foes |
+| `Began` | who stands where, HP and max HP, each foe's version (normal, elite, boss), mods |
+| `Acted` | who, ability, its element, critical or not. **For each one struck, the first struck first:** damage, HP before and after, weak or resisted, how much a block took off, whether it was the kill, **its force** (rule 42). What else it did (rules 11 to 20): on whom, how much, for how long |
+| `Healed`, `Shielded` | who, by whom or by which item, how much, HP after |
+| `Ticked` | burning, poison, Regenerating: who, by whom, how much, HP after; the kill, if it was one |
+| `Struck back` | Spikes, Thorns, Mirrored: who, whom, how much, HP after |
+| `Fell`, `Rose`, `Stood up again` | who, by whose blow or which poison (Undying; Smelling salts) |
+| `ModBroken` | an item of the squad takes the foes' mod away or down: whose item, which mod, on which foes (`midquest-12`). It comes right after `Began`; for the three skins with the first bomb |
+| `Bomb` | whose, damage to each, HP after |
 | `ClockStarted` | foes begin to hit harder |
 | `Ended` | how, the sums of each fighter |
 
 Each has its time in milliseconds. **Playback needs nothing else;** Skip battle jumps to `Ended` (3507).
+
+- **What is not in it, because the pictures know it:** which way a swing goes (the mark in the attacker's picture; 3954, [particles.md](../particles.md) "Which way a swing goes"), where a blow leaves and lands on the figure, the words for weapon, body and voice ([sound.md](../sound.md) "Fights"). They hang on the look, not on the fight.
+- **Which clip of several is heard,** and whether a merc cries out this time, is the player's machine's own chance, never the game's dice *(Claude's)*.
+- **No body sound on a merc or thrall** (3947): the record says who is struck; the screen knows which side they are on.
+- *(Claude's)* Test fights and the average fight (rule 40) write no list of blows, only how it ended.
 
 The moments v5 picks out for the player (a sweep, a save, a last blow, somebody on the brink) are read off the record by the screens. No rule hangs on them.
 
@@ -110,6 +118,8 @@ No step of its own. Quests runs it inside its walk (`RoomPlayed`). **Dice:** pur
 | Enemy kinds, 36 | name, resists, weak to, people or not, how it leans to each archetype, raider or not | [enemy-types.md](../enemy-types.md) (resist, weak); leans in `data/foes.json` `types` (the Fae take Unknown's until they have their own, *Claude's*) |
 | Foe names | by kind and archetype | v5's lists; Fae in E-0654 `names/fae.json` |
 | Damage types, 6 | Physical, Fire, Frost, Lightning, Dark, Spirit | |
+
+**Abilities, ability mods and damage types are rows of Units' content,** as Units deals everybody's attack and stands below; Fight reads them and adds the parts they are made of *(Claude's)*. The other tables are Fight's.
 
 **No name of content in code:** what an ability or mod does is a list of parts with sizes ("knocks back, 10% of the user's cooldown"). The code knows about a dozen such parts, and no ability.
 
@@ -214,6 +224,18 @@ The item that answers also gives the squad × 1.8225 damage. (`t4Gain`) Only its
 
 40. **Luck is taken in one of two ways:** *thrown*, or *average*: every hit is worth its average (hit × (1 + critical chance)), and each foe's first act comes at half its longest wait. The same code, so it can't drift from the real fight. *Test:* hit 11 with 5%: 11.55. Foe of 2 s: first at 667 ms, so 0.7 s.
 41. **The signs on a card** say only what the rules above say: type weak or resisted, half through Ethereal, Thorns, a mod an item in the pack answers. (`fight/matchup.ts`)
+
+**For screens and sounds**
+
+42. **The force of a blow, on each one struck** ([sound.md](../sound.md) "Force is volume"; that it stands in the record is *Claude's*):
+
+| Force | When, the first that holds |
+|---|---|
+| big | takes 30% or more of the struck one's max HP; or critical on a weakness; or kills an elite, the boss or the last foe |
+| medium | takes 15% or more; or critical; or on a weakness; or any other kill; or the boss's own blow; or a rule fires (sound.md's words; read here as: a mod of the attack did its work with it, *Claude's*) |
+| small | all others |
+
+  *Test, the battle of rule 10:* ours hits 11 on 40 HP, 27.5%: medium, medium, medium; the fourth kills the last foe: big. The foe's 6 on 50 HP, 12%: small.
 
 ## 11. Changed from v5
 

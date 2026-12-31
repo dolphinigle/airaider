@@ -1,0 +1,21 @@
+"""The drawn family events on the page "Family Events": python3 family_pictures_page.py [how many events of each kind: 4 4 3 4 5] -> raw/family/page/index.html ; every story of an event with its picture"""
+import base64, collections, html, io, json, os, random, re, sys
+from PIL import Image
+import family_events as V
+e = html.escape; O = 'raw/family/page/'; P = '/mnt/work/airaider-events/pics/'; cap = lambda x: x[0].upper() + x[1:]
+R = collections.defaultdict(list); [R[r['src'][:4]].append(r) for r in V.rows()]; D = {x['id']: x for x in V.J(V.O + 'deal.json') + V.NEWIN()}; full = [i for i, L in R.items() if all(os.path.exists(f"{P}{r['id']}.webp") for r in L) and not any(V.drawn(r) for r in L)]
+SAY = [('Your child', ('kw', 'kh'), 8, 'For the player\'s own child only. You are not in the picture, and you name the baby.', lambda t, k: f'Your {t[0]} {"wife" if k == "kw" else "husband"}, a {t[1]} baby'),
+ ('Birth', ('bf', 'bg'), 8, 'One for every dad, mum and child.', lambda t, k: f'{cap(t[0])} dad, {t[1]} mum, {t[2]} baby'), ('First birthday', ('yf', 'yg'), 8, 'One for every dad, mum and child. The child leaves for the land of its people.', lambda t, k: f'{cap(t[0])} dad, {t[1]} mum, {t[2]} child'),
+ ('Comeback', ('rm', 'rd'), 6, 'With mum or with dad; a daughter and a son each.', lambda t, k: f'{cap(t[0])} {"mum" if k == "rm" else "dad"}, {t[1]} child'), ('Pregnancy', ('fp',), 4, 'Two stories for each pair, the old one and the new one.', lambda t, k: f'{cap(t[0])} dad, {t[1]} mum')]
+def pic(r, over=''):
+    ti, tx = re.search(r'The event: "(.*?)"\. (.*)\n', open(f"raw/fam/prompts/{r['id']}.txt").read()).groups(); m = Image.open(f"{P}{r['id']}.webp").convert('RGB'); m.thumbnail((1080, 720)); b = io.BytesIO(); m.save(b, 'JPEG', quality=80)
+    tag = '<p class="when">' + e(over) + '</p>' if over else ''
+    return f'<figure><button aria-label="Enlarge the picture"><img src="data:image/jpeg;base64,{base64.b64encode(b.getvalue()).decode()}" width="1080" height="720" loading="lazy" alt="{e(ti)}"></button><figcaption>{tag}<h4>{e(ti)}</h4><p>{e(tx)}</p></figcaption></figure>'
+random.seed(12); H = []; n = 0
+for name, ks, m, what, head in SAY:
+    L = [i for i in full if i[:2] in ks]; L = random.sample(L, min(m, len(L))); n += sum(len(R[i]) for i in L); single = L and len(R[L[0]]) == 1
+    if L: H.append(f'<section><h2>{name}</h2><p class="dim">{what}</p>' + (f'<div class="pics">' + ''.join(pic(R[i][0], head(D[i]['thing'], i[:2])) for i in L) + '</div>' if single else ''.join(f'<article><h3>{e(head(D[i]["thing"], i[:2]))}</h3><div class="pics">{"".join(map(pic, R[i]))}</div></article>' for i in L)) + '</section>')
+css = re.search(r"css = '''(.*?)'''", open('cat_pilot_page.py').read(), re.S)[1].replace('h1,h2,h3{', 'h1,h2,h3,h4{') + 'h3{font-size:20px;margin:0 0 12px}h4{font-size:18px;margin:0 0 4px}.dim{color:var(--dim);max-width:68ch;margin:0 0 18px}.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:26px 28px}.pics figure{margin:0}.pics .when{margin:0}'
+JS = '<dialog><img alt=""></dialog><script>const d=document.querySelector("dialog");document.querySelectorAll("figure button").forEach(b=>b.onclick=()=>{const s=b.firstChild;d.firstChild.src=s.src;d.firstChild.alt=s.alt;d.showModal()});d.onclick=()=>d.close()</script>'
+X = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Family Events</title><meta name="claude:search" content="Pictures of the family events of a fantasy mercenary game: pregnancy, birth, first birthday, the return of the grown child, and weddings."><link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600;700&display=swap" rel="stylesheet"><style>{css}</style></head><body><header><h1>Family events</h1><p>New pictures, events picked by chance, each with every story it has. Names are examples. Tap a picture to enlarge it.</p></header><main>{"".join(H)}</main>{JS}</body></html>'
+assert not re.search(r'\{[ABC]\}', X); open(O + 'index.html', 'w').write(X); print(n, 'pictures', len(X) // 1024, 'KB; finished events', collections.Counter(i[:2] for i in full))

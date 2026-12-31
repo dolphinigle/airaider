@@ -1,0 +1,8688 @@
+{
+"e0001-1": {
+"g": 1,
+"why": "falsely locked up",
+"kind": "punishment"
+},
+"e0001-2": {
+"g": 1,
+"why": "falsely chained",
+"kind": "punishment"
+},
+"e0001-3": {
+"g": 1,
+"why": "tricked into harm",
+"kind": "pain"
+},
+"e0001-4": {
+"g": 1,
+"why": "cheated of bread",
+"kind": "hunger, cold or no rest"
+},
+"e0002-3": {
+"g": 1,
+"why": "threatened with whipping",
+"kind": "fear"
+},
+"e0026-2": {
+"g": 1,
+"why": "pelted in training",
+"kind": "pain"
+},
+"e0026-3": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e0026-4": {
+"g": 2,
+"why": "beaten in training",
+"kind": "pain"
+},
+"e0038-4": {
+"g": 1,
+"why": "neglected cut feet",
+"kind": "neglect"
+},
+"e0039-4": {
+"g": 1,
+"why": "laughed at",
+"kind": "humiliation"
+},
+"e0040-2": {
+"g": 1,
+"why": "parted from pack",
+"kind": "parted or sold"
+},
+"e0041-1": {
+"g": 2,
+"why": "forced feeding, terror",
+"kind": "fear"
+},
+"e0041-2": {
+"g": 1,
+"why": "intimidated with knife",
+"kind": "fear"
+},
+"e0041-3": {
+"g": 1,
+"why": "food taken away",
+"kind": "other"
+},
+"e0041-4": {
+"g": 1,
+"why": "punished, frightened",
+"kind": "punishment"
+},
+"e0051-2": {
+"g": 1,
+"why": "leaking shed threat",
+"kind": "fear"
+},
+"e0051-4": {
+"g": 1,
+"why": "threatened with dark cell",
+"kind": "fear"
+},
+"e0062-4": {
+"g": 1,
+"why": "humiliated",
+"kind": "humiliation"
+},
+"e0063-1": {
+"g": 1,
+"why": "overworked all night",
+"kind": "overwork"
+},
+"e0063-2": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e0069-1": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0069-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e0097-4": {
+"g": 1,
+"why": "crying behind bars",
+"kind": "neglect"
+},
+"e0103-1": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e0103-2": {
+"g": 1,
+"why": "frightened on purpose",
+"kind": "fear"
+},
+"e0103-3": {
+"g": 2,
+"why": "terrorised by punishment",
+"kind": "fear"
+},
+"e0103-4": {
+"g": 2,
+"why": "deliberately tormented",
+"kind": "pain"
+},
+"e0104-1": {
+"g": 1,
+"why": "ordered to kneel",
+"kind": "humiliation"
+},
+"e0104-2": {
+"g": 1,
+"why": "denied food",
+"kind": "hunger, cold or no rest"
+},
+"e0104-3": {
+"g": 1,
+"why": "threatened with stick",
+"kind": "fear"
+},
+"e0111-1": {
+"g": 1,
+"why": "kept standing",
+"kind": "hunger, cold or no rest"
+},
+"e0111-2": {
+"g": 2,
+"why": "starved into obeying",
+"kind": "hunger, cold or no rest"
+},
+"e0116-4": {
+"g": 1,
+"why": "keepsake taken",
+"kind": "parted or sold"
+},
+"e0120-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0122-1": {
+"g": 1,
+"why": "chained in rain",
+"kind": "hunger, cold or no rest"
+},
+"e0124-1": {
+"g": 1,
+"why": "made to haul",
+"kind": "overwork"
+},
+"e0124-2": {
+"g": 1,
+"why": "denied rest",
+"kind": "hunger, cold or no rest"
+},
+"e0124-3": {
+"g": 1,
+"why": "worked all night",
+"kind": "overwork"
+},
+"e0124-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0143-2": {
+"g": 1,
+"why": "prisoners mocked",
+"kind": "humiliation"
+},
+"e0143-3": {
+"g": 1,
+"why": "former jailer hurts",
+"kind": "pain"
+},
+"e0159-1": {
+"g": 1,
+"why": "needless rework",
+"kind": "overwork"
+},
+"e0159-2": {
+"g": 1,
+"why": "intimidated",
+"kind": "fear"
+},
+"e0159-3": {
+"g": 1,
+"why": "punished and scared",
+"kind": "punishment"
+},
+"e0159-4": {
+"g": 1,
+"why": "frightened at work",
+"kind": "fear"
+},
+"e0165-4": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e0179-1": {
+"g": 1,
+"why": "scared",
+"kind": "fear"
+},
+"e0181-1": {
+"g": 2,
+"why": "spell, scared captives",
+"kind": "fear"
+},
+"e0181-2": {
+"g": 2,
+"why": "mind broken",
+"kind": "mind control"
+},
+"e0181-3": {
+"g": 1,
+"why": "mind controlled",
+"kind": "mind control"
+},
+"e0181-4": {
+"g": 1,
+"why": "spell-bound loyalty",
+"kind": "mind control"
+},
+"e0183-1": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0183-4": {
+"g": 1,
+"why": "scrubbing on knees",
+"kind": "overwork"
+},
+"e0192-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0214-1": {
+"g": 1,
+"why": "pilloried overnight",
+"kind": "punishment"
+},
+"e0214-3": {
+"g": 1,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"e0214-4": {
+"g": 1,
+"why": "locked in pillory",
+"kind": "punishment"
+},
+"e0219-1": {
+"g": 1,
+"why": "frightened all night",
+"kind": "fear"
+},
+"e0219-2": {
+"g": 1,
+"why": "forced into cold",
+"kind": "other"
+},
+"e0219-3": {
+"g": 1,
+"why": "frightened by rage",
+"kind": "fear"
+},
+"e0219-4": {
+"g": 2,
+"why": "beaten bloody",
+"kind": "pain"
+},
+"e0223-1": {
+"g": 1,
+"why": "beaten while chained",
+"kind": "pain"
+},
+"e0223-3": {
+"g": 1,
+"why": "left in rain",
+"kind": "hunger, cold or no rest"
+},
+"e0223-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0229-1": {
+"g": 1,
+"why": "worked to collapse",
+"kind": "overwork"
+},
+"e0229-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0255-3": {
+"g": 1,
+"why": "overworked in spite",
+"kind": "overwork"
+},
+"e0258-1": {
+"g": 1,
+"why": "sold and pining",
+"kind": "parted or sold"
+},
+"e0267-4": {
+"g": 1,
+"why": "made to pose",
+"kind": "humiliation"
+},
+"e0276-1": {
+"g": 1,
+"why": "left in flood",
+"kind": "neglect"
+},
+"e0285-3": {
+"g": 1,
+"why": "afraid to rest",
+"kind": "fear"
+},
+"e0288-1": {
+"g": 1,
+"why": "dragged back",
+"kind": "punishment"
+},
+"e0288-3": {
+"g": 1,
+"why": "heavier chains",
+"kind": "punishment"
+},
+"e0288-4": {
+"g": 1,
+"why": "worked all night",
+"kind": "overwork"
+},
+"e0295-1": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e0295-4": {
+"g": 1,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"e0296-3": {
+"g": 1,
+"why": "denied their names",
+"kind": "humiliation"
+},
+"e0303-2": {
+"g": 1,
+"why": "dug bare-handed",
+"kind": "overwork"
+},
+"e0303-4": {
+"g": 1,
+"why": "taunted with food",
+"kind": "hunger, cold or no rest"
+},
+"e0307-3": {
+"g": 1,
+"why": "shaming the slow",
+"kind": "humiliation"
+},
+"e0314-2": {
+"g": 1,
+"why": "whip threat",
+"kind": "fear"
+},
+"e0337-1": {
+"g": 1,
+"why": "boot thrown at",
+"kind": "humiliation"
+},
+"e0337-2": {
+"g": 1,
+"why": "screamed at",
+"kind": "fear"
+},
+"e0339-1": {
+"g": 1,
+"why": "frightened by whip",
+"kind": "fear"
+},
+"e0339-2": {
+"g": 2,
+"why": "tortured",
+"kind": "pain"
+},
+"e0339-3": {
+"g": 1,
+"why": "frightened with hooks",
+"kind": "fear"
+},
+"e0340-1": {
+"g": 1,
+"why": "forced to kneel",
+"kind": "humiliation"
+},
+"e0340-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e0340-4": {
+"g": 1,
+"why": "chained in yard",
+"kind": "neglect"
+},
+"e0355-1": {
+"g": 1,
+"why": "food withheld",
+"kind": "other"
+},
+"e0355-2": {
+"g": 1,
+"why": "isolated",
+"kind": "parted or sold"
+},
+"e0355-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e0355-4": {
+"g": 2,
+"why": "hunger as training",
+"kind": "other"
+},
+"e0367-1": {
+"g": 1,
+"why": "fright as fun",
+"kind": "fear"
+},
+"e0367-3": {
+"g": 1,
+"why": "thin soup mocked",
+"kind": "hunger, cold or no rest"
+},
+"e0367-4": {
+"g": 1,
+"why": "fear as entertainment",
+"kind": "fear"
+},
+"e0377-2": {
+"g": 1,
+"why": "marked for good",
+"kind": "pain"
+},
+"e0377-3": {
+"g": 1,
+"why": "marked and frightened",
+"kind": "fear"
+},
+"e0379-1": {
+"g": 1,
+"why": "stood all night",
+"kind": "hunger, cold or no rest"
+},
+"e0379-2": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e0379-3": {
+"g": 1,
+"why": "punished with chains",
+"kind": "punishment"
+},
+"e0379-4": {
+"g": 2,
+"why": "painful punishment",
+"kind": "punishment"
+},
+"e0384-3": {
+"g": 1,
+"why": "abandoned in cage",
+"kind": "neglect"
+},
+"e0386-2": {
+"g": 1,
+"why": "chafing chains",
+"kind": "pain"
+},
+"e0396-3": {
+"g": 1,
+"why": "worked like ox",
+"kind": "overwork"
+},
+"e0396-4": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e0400-4": {
+"g": 1,
+"why": "menaced",
+"kind": "fear"
+},
+"e0415-1": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0415-2": {
+"g": 1,
+"why": "left in dark",
+"kind": "fear"
+},
+"e0425-1": {
+"g": 1,
+"why": "violently frightened",
+"kind": "fear"
+},
+"e0425-2": {
+"g": 1,
+"why": "frightened by rage",
+"kind": "fear"
+},
+"e0425-3": {
+"g": 1,
+"why": "chased and frightened",
+"kind": "fear"
+},
+"e0425-4": {
+"g": 2,
+"why": "thrown in mud",
+"kind": "humiliation"
+},
+"e0435-1": {
+"g": 1,
+"why": "chained as punishment",
+"kind": "punishment"
+},
+"e0435-3": {
+"g": 1,
+"why": "past harsh masters",
+"kind": "punishment"
+},
+"e0435-4": {
+"g": 1,
+"why": "poorly fed",
+"kind": "hunger, cold or no rest"
+},
+"e0436-1": {
+"g": 1,
+"why": "poorly fed",
+"kind": "hunger, cold or no rest"
+},
+"e0452-1": {
+"g": 2,
+"why": "broken mind",
+"kind": "mind control"
+},
+"e0452-2": {
+"g": 1,
+"why": "left in rain",
+"kind": "hunger, cold or no rest"
+},
+"e0452-3": {
+"g": 2,
+"why": "tricked into biting stone",
+"kind": "pain"
+},
+"e0452-4": {
+"g": 2,
+"why": "spell-broken mind",
+"kind": "mind control"
+},
+"e0465-3": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e0472-1": {
+"g": 1,
+"why": "scared with lies",
+"kind": "fear"
+},
+"e0472-2": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e0472-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e0472-4": {
+"g": 1,
+"why": "scared with lie",
+"kind": "fear"
+},
+"e0486-2": {
+"g": 1,
+"why": "parted from friends",
+"kind": "parted or sold"
+},
+"e0486-4": {
+"g": 1,
+"why": "no shoes",
+"kind": "neglect"
+},
+"e0493-1": {
+"g": 1,
+"why": "tight collar",
+"kind": "pain"
+},
+"e0493-2": {
+"g": 2,
+"why": "starved by others",
+"kind": "hunger, cold or no rest"
+},
+"e0493-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0496-1": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e0496-2": {
+"g": 1,
+"why": "chained and hit",
+"kind": "pain"
+},
+"e0496-4": {
+"g": 2,
+"why": "nose broken",
+"kind": "pain"
+},
+"e0505-1": {
+"g": 2,
+"why": "chained in yard",
+"kind": "neglect"
+},
+"e0505-2": {
+"g": 1,
+"why": "screamed at",
+"kind": "fear"
+},
+"e0505-3": {
+"g": 2,
+"why": "hurt with stool",
+"kind": "pain"
+},
+"e0505-4": {
+"g": 2,
+"why": "locked out in rain",
+"kind": "hunger, cold or no rest"
+},
+"e0510-1": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e0510-3": {
+"g": 1,
+"why": "slapped, captives begged",
+"kind": "pain"
+},
+"e0514-1": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e0515-1": {
+"g": 1,
+"why": "chained and intimidated",
+"kind": "fear"
+},
+"e0515-2": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e0515-3": {
+"g": 1,
+"why": "silently intimidated",
+"kind": "fear"
+},
+"e0518-1": {
+"g": 2,
+"why": "deliberate torment",
+"kind": "pain"
+},
+"e0518-2": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e0518-3": {
+"g": 2,
+"why": "terrorised",
+"kind": "fear"
+},
+"e0518-4": {
+"g": 2,
+"why": "hung in cage",
+"kind": "punishment"
+},
+"e0521-3": {
+"g": 1,
+"why": "threatened with whips",
+"kind": "fear"
+},
+"e0521-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e0548-2": {
+"g": 1,
+"why": "collar sores",
+"kind": "pain"
+},
+"e0549-2": {
+"g": 2,
+"why": "whipping",
+"kind": "pain"
+},
+"e0549-4": {
+"g": 2,
+"why": "punishment played funny",
+"kind": "punishment"
+},
+"e0566-1": {
+"g": 2,
+"why": "threatened with beating",
+"kind": "fear"
+},
+"e0566-2": {
+"g": 1,
+"why": "laughed, heavy chains",
+"kind": "humiliation"
+},
+"e0566-3": {
+"g": 1,
+"why": "punished for nothing",
+"kind": "punishment"
+},
+"e0566-4": {
+"g": 1,
+"why": "locked in cellar",
+"kind": "punishment"
+},
+"e0572-1": {
+"g": 2,
+"why": "whipping",
+"kind": "pain"
+},
+"e0572-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e0572-4": {
+"g": 2,
+"why": "chained in cellar",
+"kind": "neglect"
+},
+"e0578-2": {
+"g": 1,
+"why": "punished, no sleep",
+"kind": "hunger, cold or no rest"
+},
+"e0578-4": {
+"g": 1,
+"why": "made to crawl",
+"kind": "humiliation"
+},
+"e0580-2": {
+"g": 1,
+"why": "worked until dark",
+"kind": "overwork"
+},
+"e0585-2": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e0600-1": {
+"g": 2,
+"why": "starved of bread",
+"kind": "hunger, cold or no rest"
+},
+"e0600-2": {
+"g": 1,
+"why": "dragged in chains",
+"kind": "pain"
+},
+"e0600-3": {
+"g": 1,
+"why": "left in cold",
+"kind": "hunger, cold or no rest"
+},
+"e0600-4": {
+"g": 1,
+"why": "overworked until collapse",
+"kind": "overwork"
+},
+"e0611-3": {
+"g": 1,
+"why": "threatened with water",
+"kind": "fear"
+},
+"e0611-4": {
+"g": 1,
+"why": "food taken away",
+"kind": "other"
+},
+"e0615-1": {
+"g": 1,
+"why": "villagers seized",
+"kind": "parted or sold"
+},
+"e0615-4": {
+"g": 1,
+"why": "forced to haul",
+"kind": "overwork"
+},
+"e0645-1": {
+"g": 1,
+"why": "past hunger",
+"kind": "hunger, cold or no rest"
+},
+"e0645-4": {
+"g": 1,
+"why": "fear of chains",
+"kind": "fear"
+},
+"e0658-1": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e0658-2": {
+"g": 1,
+"why": "medicine money kept",
+"kind": "neglect"
+},
+"e0658-3": {
+"g": 1,
+"why": "fed bad fish",
+"kind": "other"
+},
+"e0658-4": {
+"g": 2,
+"why": "overworked until ill",
+"kind": "overwork"
+},
+"e0668-3": {
+"g": 1,
+"why": "locked up, questioned",
+"kind": "punishment"
+},
+"e0680-1": {
+"g": 2,
+"why": "whipping ordered",
+"kind": "punishment"
+},
+"e0680-3": {
+"g": 1,
+"why": "caged, unfed",
+"kind": "hunger, cold or no rest"
+},
+"e0693-3": {
+"g": 1,
+"why": "hung up publicly",
+"kind": "humiliation"
+},
+"e0693-4": {
+"g": 1,
+"why": "intimidated",
+"kind": "fear"
+},
+"e0698-1": {
+"g": 1,
+"why": "kept standing overnight",
+"kind": "hunger, cold or no rest"
+},
+"e0698-2": {
+"g": 1,
+"why": "neglected",
+"kind": "neglect"
+},
+"e0704-1": {
+"g": 1,
+"why": "bound tighter",
+"kind": "pain"
+},
+"e0704-2": {
+"g": 1,
+"why": "tied and shouted at",
+"kind": "fear"
+},
+"e0704-3": {
+"g": 2,
+"why": "bound all night",
+"kind": "pain"
+},
+"e0710-1": {
+"g": 2,
+"why": "burned for fun",
+"kind": "pain"
+},
+"e0710-2": {
+"g": 2,
+"why": "knees torn for amusement",
+"kind": "pain"
+},
+"e0710-3": {
+"g": 2,
+"why": "dog set on",
+"kind": "pain"
+},
+"e0710-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e0720-1": {
+"g": 1,
+"why": "spellbound and hurt",
+"kind": "pain"
+},
+"e0720-2": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e0720-3": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e0720-4": {
+"g": 1,
+"why": "spellbound thralls",
+"kind": "mind control"
+},
+"e0721-1": {
+"g": 1,
+"why": "hounded",
+"kind": "fear"
+},
+"e0721-2": {
+"g": 1,
+"why": "hair taken",
+"kind": "humiliation"
+},
+"e0721-3": {
+"g": 1,
+"why": "isolated by threats",
+"kind": "fear"
+},
+"e0734-2": {
+"g": 1,
+"why": "threatened with stick",
+"kind": "fear"
+},
+"e0734-3": {
+"g": 1,
+"why": "latrine punishment",
+"kind": "punishment"
+},
+"e0740-2": {
+"g": 2,
+"why": "captives left burning",
+"kind": "pain"
+},
+"e0747-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0753-1": {
+"g": 1,
+"why": "raced under punishment",
+"kind": "punishment"
+},
+"e0753-3": {
+"g": 1,
+"why": "kept hungry",
+"kind": "hunger, cold or no rest"
+},
+"e0758-3": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e0765-1": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e0765-3": {
+"g": 1,
+"why": "threatened with branding",
+"kind": "fear"
+},
+"e0765-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e0795-4": {
+"g": 1,
+"why": "worked until dark",
+"kind": "overwork"
+},
+"e0804-1": {
+"g": 1,
+"why": "marched in chains",
+"kind": "pain"
+},
+"e0804-2": {
+"g": 1,
+"why": "women chained",
+"kind": "pain"
+},
+"e0807-4": {
+"g": 1,
+"why": "punished lightly",
+"kind": "punishment"
+},
+"e0808-1": {
+"g": 1,
+"why": "blanket taken",
+"kind": "hunger, cold or no rest"
+},
+"e0816-3": {
+"g": 1,
+"why": "usually hungry",
+"kind": "hunger, cold or no rest"
+},
+"e0819-4": {
+"g": 1,
+"why": "worked hands raw",
+"kind": "overwork"
+},
+"e0825-1": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e0825-2": {
+"g": 1,
+"why": "scared by lie",
+"kind": "fear"
+},
+"e0825-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e0825-4": {
+"g": 1,
+"why": "scared by lie",
+"kind": "fear"
+},
+"e0826-1": {
+"g": 1,
+"why": "past fear",
+"kind": "fear"
+},
+"e0826-3": {
+"g": 1,
+"why": "went hungry",
+"kind": "hunger, cold or no rest"
+},
+"e0833-2": {
+"g": 1,
+"why": "forced penance",
+"kind": "punishment"
+},
+"e0836-1": {
+"g": 2,
+"why": "starved to obey",
+"kind": "hunger, cold or no rest"
+},
+"e0836-2": {
+"g": 2,
+"why": "sleep torment",
+"kind": "hunger, cold or no rest"
+},
+"e0836-3": {
+"g": 2,
+"why": "punished for fun",
+"kind": "punishment"
+},
+"e0836-4": {
+"g": 2,
+"why": "will broken",
+"kind": "mind control"
+},
+"e0842-1": {
+"g": 1,
+"why": "worked until collapse",
+"kind": "overwork"
+},
+"e0842-2": {
+"g": 1,
+"why": "worked in downpour",
+"kind": "overwork"
+},
+"e0842-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0842-4": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e0857-1": {
+"g": 1,
+"why": "longs for home",
+"kind": "parted or sold"
+},
+"e0857-2": {
+"g": 1,
+"why": "parted from home",
+"kind": "parted or sold"
+},
+"e0857-4": {
+"g": 1,
+"why": "cut off from family",
+"kind": "parted or sold"
+},
+"e0858-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0869-1": {
+"g": 2,
+"why": "pillory, taunted hungry",
+"kind": "humiliation"
+},
+"e0869-2": {
+"g": 2,
+"why": "pillory torment",
+"kind": "pain"
+},
+"e0869-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e0869-4": {
+"g": 1,
+"why": "frightened on purpose",
+"kind": "fear"
+},
+"e0873-1": {
+"g": 1,
+"why": "chained to subdue",
+"kind": "pain"
+},
+"e0873-2": {
+"g": 1,
+"why": "collar rubs raw",
+"kind": "pain"
+},
+"e0885-2": {
+"g": 1,
+"why": "hope crushed",
+"kind": "fear"
+},
+"e0900-4": {
+"g": 1,
+"why": "food cut",
+"kind": "other"
+},
+"e0904-1": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e0904-3": {
+"g": 1,
+"why": "hungry",
+"kind": "hunger, cold or no rest"
+},
+"e0905-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e0930-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e0946-1": {
+"g": 1,
+"why": "left working",
+"kind": "overwork"
+},
+"e0968-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e0970-1": {
+"g": 1,
+"why": "raw from collar",
+"kind": "pain"
+},
+"e0970-2": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e0970-3": {
+"g": 1,
+"why": "denied breakfast",
+"kind": "hunger, cold or no rest"
+},
+"e0971-4": {
+"g": 1,
+"why": "humiliated",
+"kind": "humiliation"
+},
+"e0993-2": {
+"g": 1,
+"why": "chained as punishment",
+"kind": "punishment"
+},
+"e0993-4": {
+"g": 1,
+"why": "attacked and bruised",
+"kind": "pain"
+},
+"e1004-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1004-2": {
+"g": 2,
+"why": "painful punishment",
+"kind": "punishment"
+},
+"e1004-3": {
+"g": 2,
+"why": "injured as punishment",
+"kind": "punishment"
+},
+"e1004-4": {
+"g": 2,
+"why": "chained until wounded",
+"kind": "pain"
+},
+"e1011-4": {
+"g": 1,
+"why": "cut off from family",
+"kind": "parted or sold"
+},
+"e1026-1": {
+"g": 1,
+"why": "leashed together",
+"kind": "humiliation"
+},
+"e1026-2": {
+"g": 1,
+"why": "leashed, worn out",
+"kind": "overwork"
+},
+"e1026-4": {
+"g": 1,
+"why": "leashed",
+"kind": "humiliation"
+},
+"e1033-1": {
+"g": 1,
+"why": "frightened by post",
+"kind": "fear"
+},
+"e1033-3": {
+"g": 1,
+"why": "fears punishment",
+"kind": "fear"
+},
+"e1033-4": {
+"g": 1,
+"why": "frightened by threat",
+"kind": "fear"
+},
+"e1041-1": {
+"g": 1,
+"why": "medicine stolen",
+"kind": "neglect"
+},
+"e1041-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e1041-3": {
+"g": 1,
+"why": "left without food",
+"kind": "hunger, cold or no rest"
+},
+"e1041-4": {
+"g": 1,
+"why": "worked to collapse",
+"kind": "overwork"
+},
+"e1046-1": {
+"g": 1,
+"why": "overworked by neglect",
+"kind": "overwork"
+},
+"e1054-1": {
+"g": 2,
+"why": "beating clubs",
+"kind": "pain"
+},
+"e1054-4": {
+"g": 2,
+"why": "beating with clubs",
+"kind": "pain"
+},
+"e1067-4": {
+"g": 1,
+"why": "threatened with sword",
+"kind": "fear"
+},
+"e1079-3": {
+"g": 1,
+"why": "penned by demons",
+"kind": "fear"
+},
+"e1080-1": {
+"g": 2,
+"why": "denied water all day",
+"kind": "other"
+},
+"e1080-2": {
+"g": 1,
+"why": "spoiled food",
+"kind": "hunger, cold or no rest"
+},
+"e1080-4": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e1083-1": {
+"g": 1,
+"why": "threatened with acid",
+"kind": "fear"
+},
+"e1083-2": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1083-3": {
+"g": 2,
+"why": "terrorised with acid",
+"kind": "fear"
+},
+"e1083-4": {
+"g": 2,
+"why": "acid burns",
+"kind": "pain"
+},
+"e1101-2": {
+"g": 1,
+"why": "chained to lathe",
+"kind": "overwork"
+},
+"e1101-4": {
+"g": 1,
+"why": "hungry and overworked",
+"kind": "overwork"
+},
+"e1105-1": {
+"g": 1,
+"why": "punished for humming",
+"kind": "punishment"
+},
+"e1108-2": {
+"g": 1,
+"why": "food knocked away",
+"kind": "other"
+},
+"e1108-3": {
+"g": 1,
+"why": "humiliating punishment",
+"kind": "humiliation"
+},
+"e1114-2": {
+"g": 1,
+"why": "forced to perform",
+"kind": "humiliation"
+},
+"e1125-2": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1125-3": {
+"g": 2,
+"why": "terrorised",
+"kind": "fear"
+},
+"e1125-4": {
+"g": 1,
+"why": "humiliated and hungry",
+"kind": "humiliation"
+},
+"e1131-1": {
+"g": 1,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"e1131-3": {
+"g": 1,
+"why": "made poison taster",
+"kind": "fear"
+},
+"e1140-3": {
+"g": 1,
+"why": "scared by joke",
+"kind": "fear"
+},
+"e1148-1": {
+"g": 2,
+"why": "branding",
+"kind": "pain"
+},
+"e1148-2": {
+"g": 2,
+"why": "branding",
+"kind": "pain"
+},
+"e1148-3": {
+"g": 1,
+"why": "threatened with branding",
+"kind": "fear"
+},
+"e1148-4": {
+"g": 2,
+"why": "branding",
+"kind": "pain"
+},
+"e1170-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e1170-3": {
+"g": 1,
+"why": "sore from collars",
+"kind": "pain"
+},
+"e1170-4": {
+"g": 2,
+"why": "starved by owner",
+"kind": "hunger, cold or no rest"
+},
+"e1173-1": {
+"g": 1,
+"why": "threatened with cell",
+"kind": "fear"
+},
+"e1180-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1180-2": {
+"g": 1,
+"why": "chained before others",
+"kind": "humiliation"
+},
+"e1189-4": {
+"g": 1,
+"why": "used as target",
+"kind": "pain"
+},
+"e1191-1": {
+"g": 2,
+"why": "torture threats",
+"kind": "fear"
+},
+"e1191-2": {
+"g": 1,
+"why": "frightened captives",
+"kind": "fear"
+},
+"e1191-3": {
+"g": 2,
+"why": "deliberate terror",
+"kind": "fear"
+},
+"e1191-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e1196-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e1202-1": {
+"g": 1,
+"why": "endangered for fun",
+"kind": "fear"
+},
+"e1202-2": {
+"g": 1,
+"why": "ordered into ice",
+"kind": "hunger, cold or no rest"
+},
+"e1202-4": {
+"g": 1,
+"why": "endangered, hurt",
+"kind": "pain"
+},
+"e1205-1": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e1205-2": {
+"g": 1,
+"why": "chained as punishment",
+"kind": "punishment"
+},
+"e1205-3": {
+"g": 1,
+"why": "scared with dog",
+"kind": "fear"
+},
+"e1205-4": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1223-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e1223-3": {
+"g": 1,
+"why": "punished with labour",
+"kind": "punishment"
+},
+"e1223-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e1234-2": {
+"g": 1,
+"why": "worked to exhaustion",
+"kind": "overwork"
+},
+"e1246-2": {
+"g": 1,
+"why": "forgotten in rain",
+"kind": "neglect"
+},
+"e1259-3": {
+"g": 2,
+"why": "left in hail",
+"kind": "neglect"
+},
+"e1259-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e1262-3": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e1263-4": {
+"g": 1,
+"why": "punished with work",
+"kind": "punishment"
+},
+"e1271-1": {
+"g": 1,
+"why": "punished without food",
+"kind": "hunger, cold or no rest"
+},
+"e1271-2": {
+"g": 2,
+"why": "deprived of sleep",
+"kind": "other"
+},
+"e1271-3": {
+"g": 2,
+"why": "hunted and dragged",
+"kind": "pain"
+},
+"e1271-4": {
+"g": 1,
+"why": "punished with labour",
+"kind": "punishment"
+},
+"e1283-3": {
+"g": 2,
+"why": "torture",
+"kind": "pain"
+},
+"e1298-4": {
+"g": 1,
+"why": "threatened, made kneel",
+"kind": "humiliation"
+},
+"e1314-1": {
+"g": 1,
+"why": "worked without sleep",
+"kind": "hunger, cold or no rest"
+},
+"e1314-2": {
+"g": 1,
+"why": "tricked into harm",
+"kind": "pain"
+},
+"e1314-4": {
+"g": 1,
+"why": "overworked, hurt",
+"kind": "overwork"
+},
+"e1315-1": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e1315-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e1315-3": {
+"g": 1,
+"why": "denied sleep",
+"kind": "hunger, cold or no rest"
+},
+"e1315-4": {
+"g": 1,
+"why": "injury neglected",
+"kind": "neglect"
+},
+"e1321-1": {
+"g": 1,
+"why": "woken with stick",
+"kind": "hunger, cold or no rest"
+},
+"e1327-1": {
+"g": 1,
+"why": "pilloried for show",
+"kind": "humiliation"
+},
+"e1327-2": {
+"g": 1,
+"why": "pilloried, pelted",
+"kind": "humiliation"
+},
+"e1327-3": {
+"g": 1,
+"why": "gagged and displayed",
+"kind": "humiliation"
+},
+"e1327-4": {
+"g": 2,
+"why": "public whipping",
+"kind": "punishment"
+},
+"e1329-2": {
+"g": 1,
+"why": "sent into danger",
+"kind": "fear"
+},
+"e1332-2": {
+"g": 1,
+"why": "caged and mocked",
+"kind": "humiliation"
+},
+"e1332-3": {
+"g": 1,
+"why": "dragged back, bet on",
+"kind": "humiliation"
+},
+"e1357-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1357-2": {
+"g": 1,
+"why": "frightened by trader",
+"kind": "fear"
+},
+"e1357-3": {
+"g": 1,
+"why": "threatened with cage",
+"kind": "fear"
+},
+"e1357-4": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1364-1": {
+"g": 1,
+"why": "poorly fed",
+"kind": "hunger, cold or no rest"
+},
+"e1364-4": {
+"g": 1,
+"why": "made to watch",
+"kind": "fear"
+},
+"e1368-4": {
+"g": 1,
+"why": "chained, kept falling",
+"kind": "hunger, cold or no rest"
+},
+"e1371-1": {
+"g": 1,
+"why": "parted from home",
+"kind": "parted or sold"
+},
+"e1371-2": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1371-3": {
+"g": 1,
+"why": "caged for days",
+"kind": "neglect"
+},
+"e1379-1": {
+"g": 1,
+"why": "used as target",
+"kind": "pain"
+},
+"e1379-3": {
+"g": 1,
+"why": "used for practice",
+"kind": "pain"
+},
+"e1395-1": {
+"g": 1,
+"why": "longing exploited",
+"kind": "mind control"
+},
+"e1395-4": {
+"g": 1,
+"why": "parted from home",
+"kind": "parted or sold"
+},
+"e1398-1": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e1398-3": {
+"g": 1,
+"why": "wrongly punished",
+"kind": "punishment"
+},
+"e1398-4": {
+"g": 1,
+"why": "planned scare",
+"kind": "fear"
+},
+"e1406-1": {
+"g": 1,
+"why": "doused as punishment",
+"kind": "punishment"
+},
+"e1406-2": {
+"g": 1,
+"why": "chained and dragged",
+"kind": "pain"
+},
+"e1411-1": {
+"g": 1,
+"why": "forced to watch",
+"kind": "fear"
+},
+"e1411-2": {
+"g": 2,
+"why": "sick locked away",
+"kind": "neglect"
+},
+"e1411-3": {
+"g": 1,
+"why": "shaved and doused",
+"kind": "humiliation"
+},
+"e1411-4": {
+"g": 1,
+"why": "threatened with saw",
+"kind": "fear"
+},
+"e1412-1": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e1412-2": {
+"g": 1,
+"why": "pointless toil",
+"kind": "overwork"
+},
+"e1412-3": {
+"g": 1,
+"why": "frightened by guards",
+"kind": "fear"
+},
+"e1412-4": {
+"g": 1,
+"why": "overworked before dawn",
+"kind": "overwork"
+},
+"e1414-1": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1414-3": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e1425-1": {
+"g": 1,
+"why": "dungeon prisoners' suffering",
+"kind": "pain"
+},
+"e1425-3": {
+"g": 2,
+"why": "prisoners broken by terror",
+"kind": "fear"
+},
+"e1455-1": {
+"g": 1,
+"why": "kneeling, cold floor",
+"kind": "pain"
+},
+"e1455-2": {
+"g": 1,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"e1463-1": {
+"g": 1,
+"why": "meal cut short",
+"kind": "hunger, cold or no rest"
+},
+"e1463-2": {
+"g": 1,
+"why": "less food",
+"kind": "hunger, cold or no rest"
+},
+"e1465-1": {
+"g": 1,
+"why": "scared with grave",
+"kind": "fear"
+},
+"e1465-2": {
+"g": 1,
+"why": "extra load",
+"kind": "overwork"
+},
+"e1465-4": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e1480-1": {
+"g": 2,
+"why": "torture threat",
+"kind": "fear"
+},
+"e1480-2": {
+"g": 1,
+"why": "threatened with torture",
+"kind": "fear"
+},
+"e1480-3": {
+"g": 2,
+"why": "torture room terror",
+"kind": "fear"
+},
+"e1480-4": {
+"g": 2,
+"why": "acid torture",
+"kind": "pain"
+},
+"e1486-4": {
+"g": 1,
+"why": "worked all day",
+"kind": "overwork"
+},
+"e1499-3": {
+"g": 1,
+"why": "false hope",
+"kind": "fear"
+},
+"e1514-1": {
+"g": 1,
+"why": "mind controlled",
+"kind": "mind control"
+},
+"e1514-2": {
+"g": 1,
+"why": "fooled under spell",
+"kind": "mind control"
+},
+"e1514-3": {
+"g": 1,
+"why": "spell humiliation",
+"kind": "humiliation"
+},
+"e1514-4": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e1518-1": {
+"g": 1,
+"why": "informed on",
+"kind": "punishment"
+},
+"e1518-2": {
+"g": 2,
+"why": "caged while begging",
+"kind": "humiliation"
+},
+"e1518-3": {
+"g": 1,
+"why": "frightened with punishments",
+"kind": "fear"
+},
+"e1518-4": {
+"g": 1,
+"why": "left lying",
+"kind": "neglect"
+},
+"e1526-3": {
+"g": 1,
+"why": "caged as punishment",
+"kind": "punishment"
+},
+"e1526-4": {
+"g": 1,
+"why": "threatened with sale",
+"kind": "parted or sold"
+},
+"e1533-3": {
+"g": 1,
+"why": "usually underfed",
+"kind": "hunger, cold or no rest"
+},
+"e1537-1": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e1537-2": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e1537-3": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e1537-4": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e1541-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e1541-3": {
+"g": 1,
+"why": "raw from collar",
+"kind": "pain"
+},
+"e1541-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e1553-2": {
+"g": 1,
+"why": "spellbound thralls",
+"kind": "mind control"
+},
+"e1553-3": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e1557-1": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e1557-2": {
+"g": 2,
+"why": "kicked",
+"kind": "pain"
+},
+"e1557-4": {
+"g": 1,
+"why": "usually underfed",
+"kind": "hunger, cold or no rest"
+},
+"e1562-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1562-2": {
+"g": 2,
+"why": "deliberate torment",
+"kind": "pain"
+},
+"e1562-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1562-4": {
+"g": 1,
+"why": "punished",
+"kind": "punishment"
+},
+"e1569-4": {
+"g": 1,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"e1579-1": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1579-2": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1579-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e1595-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1595-2": {
+"g": 1,
+"why": "dragged from bed",
+"kind": "fear"
+},
+"e1611-1": {
+"g": 1,
+"why": "humiliated",
+"kind": "humiliation"
+},
+"e1611-3": {
+"g": 1,
+"why": "suffering in chains",
+"kind": "pain"
+},
+"e1611-4": {
+"g": 1,
+"why": "forced to sign",
+"kind": "fear"
+},
+"e1639-1": {
+"g": 1,
+"why": "parted from home",
+"kind": "parted or sold"
+},
+"e1639-2": {
+"g": 1,
+"why": "made to cry",
+"kind": "humiliation"
+},
+"e1646-4": {
+"g": 1,
+"why": "hands worked raw",
+"kind": "overwork"
+},
+"e1649-3": {
+"g": 2,
+"why": "guards hit thralls",
+"kind": "pain"
+},
+"e1655-1": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e1655-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e1655-3": {
+"g": 2,
+"why": "made ill deliberately",
+"kind": "pain"
+},
+"e1655-4": {
+"g": 1,
+"why": "made into sport",
+"kind": "humiliation"
+},
+"e1657-1": {
+"g": 1,
+"why": "forced submission",
+"kind": "humiliation"
+},
+"e1664-1": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e1664-2": {
+"g": 1,
+"why": "frightened into work",
+"kind": "fear"
+},
+"e1668-2": {
+"g": 1,
+"why": "worked until bleeding",
+"kind": "overwork"
+},
+"e1668-4": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e1669-1": {
+"g": 1,
+"why": "blankets taken",
+"kind": "hunger, cold or no rest"
+},
+"e1669-3": {
+"g": 1,
+"why": "frightened into obeying",
+"kind": "fear"
+},
+"e1669-4": {
+"g": 1,
+"why": "made to stand",
+"kind": "hunger, cold or no rest"
+},
+"e1670-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e1670-3": {
+"g": 1,
+"why": "goes hungry",
+"kind": "other"
+},
+"e1673-4": {
+"g": 2,
+"why": "fingers slammed",
+"kind": "pain"
+},
+"e1686-1": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e1686-2": {
+"g": 1,
+"why": "food taken away",
+"kind": "other"
+},
+"e1719-1": {
+"g": 1,
+"why": "sick neglected",
+"kind": "neglect"
+},
+"e1719-2": {
+"g": 1,
+"why": "sores neglected",
+"kind": "neglect"
+},
+"e1719-3": {
+"g": 1,
+"why": "neglected, lice",
+"kind": "neglect"
+},
+"e1719-4": {
+"g": 1,
+"why": "neglected while sick",
+"kind": "neglect"
+},
+"e1723-1": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1723-4": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e1727-4": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e1734-1": {
+"g": 1,
+"why": "chained as punishment",
+"kind": "punishment"
+},
+"e1734-3": {
+"g": 1,
+"why": "frightened with punishments",
+"kind": "fear"
+},
+"e1739-1": {
+"g": 1,
+"why": "half starved",
+"kind": "other"
+},
+"e1748-2": {
+"g": 1,
+"why": "damp sleeping pen",
+"kind": "hunger, cold or no rest"
+},
+"e1748-4": {
+"g": 1,
+"why": "locked up",
+"kind": "punishment"
+},
+"e1751-1": {
+"g": 1,
+"why": "dragged back",
+"kind": "punishment"
+},
+"e1751-2": {
+"g": 1,
+"why": "extra chain",
+"kind": "punishment"
+},
+"e1751-3": {
+"g": 2,
+"why": "yanked down, terrorised",
+"kind": "fear"
+},
+"e1751-4": {
+"g": 1,
+"why": "threatened with chain",
+"kind": "fear"
+},
+"e1767-1": {
+"g": 1,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"e1767-3": {
+"g": 1,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"e1767-4": {
+"g": 1,
+"why": "thrall in pillory",
+"kind": "punishment"
+},
+"e1769-2": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e1769-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e1769-4": {
+"g": 1,
+"why": "threatened with potion",
+"kind": "fear"
+},
+"e1770-2": {
+"g": 1,
+"why": "worked till midnight",
+"kind": "overwork"
+},
+"e1771-4": {
+"g": 1,
+"why": "goes hungry",
+"kind": "other"
+},
+"e1783-4": {
+"g": 1,
+"why": "captives kept hungry",
+"kind": "hunger, cold or no rest"
+},
+"e1810-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1810-2": {
+"g": 1,
+"why": "threatening chains",
+"kind": "fear"
+},
+"e1810-3": {
+"g": 1,
+"why": "punished",
+"kind": "punishment"
+},
+"e1810-4": {
+"g": 2,
+"why": "beaten with stick",
+"kind": "pain"
+},
+"e1818-1": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e1818-2": {
+"g": 1,
+"why": "spell-bound labour",
+"kind": "mind control"
+},
+"e1818-3": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e1818-4": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e1819-1": {
+"g": 1,
+"why": "used as mount",
+"kind": "humiliation"
+},
+"e1819-3": {
+"g": 1,
+"why": "stood in cold",
+"kind": "hunger, cold or no rest"
+},
+"e1820-3": {
+"g": 1,
+"why": "hope crushed",
+"kind": "fear"
+},
+"e1824-3": {
+"g": 2,
+"why": "will broken",
+"kind": "mind control"
+},
+"e1832-1": {
+"g": 1,
+"why": "cruel lie",
+"kind": "humiliation"
+},
+"e1832-2": {
+"g": 2,
+"why": "tormented with lie",
+"kind": "fear"
+},
+"e1832-3": {
+"g": 1,
+"why": "cruel lie",
+"kind": "humiliation"
+},
+"e1832-4": {
+"g": 1,
+"why": "cheated of bread",
+"kind": "hunger, cold or no rest"
+},
+"e1848-1": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e1848-4": {
+"g": 1,
+"why": "food taken",
+"kind": "other"
+},
+"e1851-1": {
+"g": 2,
+"why": "sold to salt mine",
+"kind": "parted or sold"
+},
+"e1851-2": {
+"g": 1,
+"why": "priced, frightened",
+"kind": "fear"
+},
+"e1851-3": {
+"g": 1,
+"why": "handled, frightened",
+"kind": "fear"
+},
+"e1852-1": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e1852-2": {
+"g": 1,
+"why": "denied food",
+"kind": "hunger, cold or no rest"
+},
+"e1852-4": {
+"g": 1,
+"why": "left without blankets",
+"kind": "hunger, cold or no rest"
+},
+"e1858-3": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e1861-3": {
+"g": 1,
+"why": "chained, forced labour",
+"kind": "overwork"
+},
+"e1878-1": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e1878-2": {
+"g": 2,
+"why": "deliberate torment",
+"kind": "pain"
+},
+"e1878-3": {
+"g": 2,
+"why": "food dangled, tormented",
+"kind": "other"
+},
+"e1878-4": {
+"g": 2,
+"why": "chained and dragged",
+"kind": "pain"
+},
+"e1881-2": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e1886-2": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"e1899-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1899-2": {
+"g": 1,
+"why": "keepsake taken",
+"kind": "parted or sold"
+},
+"e1899-4": {
+"g": 1,
+"why": "denied rest",
+"kind": "hunger, cold or no rest"
+},
+"e1900-2": {
+"g": 1,
+"why": "fear of whipping",
+"kind": "fear"
+},
+"e1912-2": {
+"g": 2,
+"why": "pushed down steps",
+"kind": "pain"
+},
+"e1912-3": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e1912-4": {
+"g": 1,
+"why": "chain sores",
+"kind": "pain"
+},
+"e1917-4": {
+"g": 2,
+"why": "past beating",
+"kind": "pain"
+},
+"e1929-1": {
+"g": 1,
+"why": "punished all night",
+"kind": "punishment"
+},
+"e1929-2": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e1929-3": {
+"g": 1,
+"why": "punished with rocks",
+"kind": "punishment"
+},
+"e1929-4": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e1933-1": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e1939-2": {
+"g": 1,
+"why": "poor food, hungry",
+"kind": "hunger, cold or no rest"
+},
+"e1939-4": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e1955-2": {
+"g": 1,
+"why": "neglected",
+"kind": "neglect"
+},
+"e1955-4": {
+"g": 2,
+"why": "caged as punishment",
+"kind": "punishment"
+},
+"e1969-1": {
+"g": 1,
+"why": "roared at",
+"kind": "fear"
+},
+"e1969-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1973-3": {
+"g": 1,
+"why": "veiled threat",
+"kind": "fear"
+},
+"e1983-1": {
+"g": 1,
+"why": "bet on collapse",
+"kind": "humiliation"
+},
+"e1983-2": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e1983-4": {
+"g": 1,
+"why": "set up to beg",
+"kind": "humiliation"
+},
+"e1998-1": {
+"g": 2,
+"why": "drugged into obeying",
+"kind": "mind control"
+},
+"e1998-2": {
+"g": 2,
+"why": "drugged with opium",
+"kind": "mind control"
+},
+"e1998-3": {
+"g": 1,
+"why": "drugged into staying",
+"kind": "mind control"
+},
+"e1998-4": {
+"g": 2,
+"why": "drugged, fears exploited",
+"kind": "fear"
+},
+"e2003-2": {
+"g": 1,
+"why": "villagers netted",
+"kind": "parted or sold"
+},
+"e2003-4": {
+"g": 1,
+"why": "captive forced labour",
+"kind": "overwork"
+},
+"e2019-1": {
+"g": 1,
+"why": "no bed, sleepless",
+"kind": "hunger, cold or no rest"
+},
+"e2019-3": {
+"g": 1,
+"why": "worked while ill",
+"kind": "overwork"
+},
+"e2022-1": {
+"g": 1,
+"why": "inspected like livestock",
+"kind": "humiliation"
+},
+"e2042-2": {
+"g": 1,
+"why": "threatened with whipping",
+"kind": "fear"
+},
+"e2051-2": {
+"g": 1,
+"why": "haunted by collar",
+"kind": "fear"
+},
+"e2052-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2063-1": {
+"g": 1,
+"why": "chained and overworked",
+"kind": "overwork"
+},
+"e2063-3": {
+"g": 1,
+"why": "harnessed like oxen",
+"kind": "overwork"
+},
+"e2069-2": {
+"g": 1,
+"why": "bread taken",
+"kind": "hunger, cold or no rest"
+},
+"e2069-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e2069-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2095-2": {
+"g": 1,
+"why": "chained as punishment",
+"kind": "punishment"
+},
+"e2095-4": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e2100-1": {
+"g": 1,
+"why": "fear of whip",
+"kind": "fear"
+},
+"e2101-2": {
+"g": 1,
+"why": "necks rubbed raw",
+"kind": "pain"
+},
+"e2109-4": {
+"g": 1,
+"why": "meant to frighten",
+"kind": "fear"
+},
+"e2112-2": {
+"g": 1,
+"why": "pointless hard labour",
+"kind": "overwork"
+},
+"e2127-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2127-2": {
+"g": 1,
+"why": "sleeping in cold",
+"kind": "hunger, cold or no rest"
+},
+"e2127-3": {
+"g": 1,
+"why": "chained march",
+"kind": "overwork"
+},
+"e2127-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e2131-1": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e2131-2": {
+"g": 2,
+"why": "threatened",
+"kind": "fear"
+},
+"e2131-3": {
+"g": 2,
+"why": "rack torture",
+"kind": "pain"
+},
+"e2131-4": {
+"g": 1,
+"why": "threatened with torture",
+"kind": "fear"
+},
+"e2138-1": {
+"g": 2,
+"why": "terrorized",
+"kind": "fear"
+},
+"e2138-2": {
+"g": 2,
+"why": "chained two days",
+"kind": "neglect"
+},
+"e2138-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e2138-4": {
+"g": 1,
+"why": "threatened with dogs",
+"kind": "fear"
+},
+"e2139-2": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e2139-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2164-1": {
+"g": 2,
+"why": "ridden until hurt",
+"kind": "pain"
+},
+"e2164-2": {
+"g": 2,
+"why": "sleep torment",
+"kind": "hunger, cold or no rest"
+},
+"e2164-3": {
+"g": 2,
+"why": "deprived of water",
+"kind": "other"
+},
+"e2164-4": {
+"g": 2,
+"why": "deliberate torment",
+"kind": "pain"
+},
+"e2177-3": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e2178-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e2178-4": {
+"g": 1,
+"why": "kept hungry",
+"kind": "hunger, cold or no rest"
+},
+"e2184-3": {
+"g": 1,
+"why": "neglected in wet",
+"kind": "neglect"
+},
+"e2184-4": {
+"g": 2,
+"why": "feet cut, shoeless",
+"kind": "pain"
+},
+"e2187-1": {
+"g": 1,
+"why": "blistered from work",
+"kind": "overwork"
+},
+"e2187-3": {
+"g": 1,
+"why": "left filthy",
+"kind": "neglect"
+},
+"e2187-4": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e2192-1": {
+"g": 1,
+"why": "food withheld",
+"kind": "other"
+},
+"e2199-1": {
+"g": 1,
+"why": "kept up all night",
+"kind": "hunger, cold or no rest"
+},
+"e2199-3": {
+"g": 2,
+"why": "made poison taster",
+"kind": "fear"
+},
+"e2199-4": {
+"g": 1,
+"why": "used as shield",
+"kind": "pain"
+},
+"e2206-4": {
+"g": 1,
+"why": "rug taken away",
+"kind": "hunger, cold or no rest"
+},
+"e2211-1": {
+"g": 1,
+"why": "tricked, no sleep",
+"kind": "hunger, cold or no rest"
+},
+"e2211-2": {
+"g": 1,
+"why": "wrongly locked up",
+"kind": "punishment"
+},
+"e2211-3": {
+"g": 1,
+"why": "tricked into falling",
+"kind": "pain"
+},
+"e2211-4": {
+"g": 1,
+"why": "cruel lie",
+"kind": "humiliation"
+},
+"e2231-1": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e2246-1": {
+"g": 2,
+"why": "hope broken",
+"kind": "fear"
+},
+"e2246-3": {
+"g": 2,
+"why": "starved into obeying",
+"kind": "hunger, cold or no rest"
+},
+"e2246-4": {
+"g": 1,
+"why": "punished publicly",
+"kind": "punishment"
+},
+"e2247-1": {
+"g": 1,
+"why": "threatening post",
+"kind": "fear"
+},
+"e2247-2": {
+"g": 1,
+"why": "chained march, fear",
+"kind": "fear"
+},
+"e2251-4": {
+"g": 1,
+"why": "tricked out of food",
+"kind": "hunger, cold or no rest"
+},
+"e2274-2": {
+"g": 1,
+"why": "scared by lie",
+"kind": "fear"
+},
+"e2282-1": {
+"g": 1,
+"why": "whipping ordered",
+"kind": "punishment"
+},
+"e2282-3": {
+"g": 1,
+"why": "punished in rain",
+"kind": "punishment"
+},
+"e2286-1": {
+"g": 2,
+"why": "tricked into injury",
+"kind": "pain"
+},
+"e2286-2": {
+"g": 2,
+"why": "tripped and hurt",
+"kind": "pain"
+},
+"e2286-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2286-4": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e2289-3": {
+"g": 1,
+"why": "threatened with knife",
+"kind": "fear"
+},
+"e2293-2": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2293-3": {
+"g": 2,
+"why": "heavy whipping",
+"kind": "pain"
+},
+"e2293-4": {
+"g": 1,
+"why": "threatening whip display",
+"kind": "fear"
+},
+"e2301-3": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e2303-1": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e2303-3": {
+"g": 1,
+"why": "insulted",
+"kind": "humiliation"
+},
+"e2317-2": {
+"g": 1,
+"why": "no rest",
+"kind": "hunger, cold or no rest"
+},
+"e2319-4": {
+"g": 1,
+"why": "medicine withheld",
+"kind": "neglect"
+},
+"e2333-3": {
+"g": 1,
+"why": "sent for insults",
+"kind": "punishment"
+},
+"e2333-4": {
+"g": 1,
+"why": "used for scaring",
+"kind": "fear"
+},
+"e2356-1": {
+"g": 1,
+"why": "screamed at",
+"kind": "fear"
+},
+"e2356-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2356-4": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e2371-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2371-4": {
+"g": 1,
+"why": "lasting fear",
+"kind": "fear"
+},
+"e2373-1": {
+"g": 1,
+"why": "spellbound overwork",
+"kind": "overwork"
+},
+"e2373-2": {
+"g": 1,
+"why": "charmed mind exploited",
+"kind": "mind control"
+},
+"e2373-3": {
+"g": 1,
+"why": "spell overwork",
+"kind": "overwork"
+},
+"e2373-4": {
+"g": 1,
+"why": "spell forces work",
+"kind": "mind control"
+},
+"e2376-4": {
+"g": 1,
+"why": "beds smashed",
+"kind": "hunger, cold or no rest"
+},
+"e2377-1": {
+"g": 1,
+"why": "tormented with collar",
+"kind": "pain"
+},
+"e2377-2": {
+"g": 1,
+"why": "humiliated",
+"kind": "humiliation"
+},
+"e2377-3": {
+"g": 1,
+"why": "frightened by lie",
+"kind": "fear"
+},
+"e2388-1": {
+"g": 1,
+"why": "shoulders rubbed raw",
+"kind": "pain"
+},
+"e2388-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e2388-4": {
+"g": 1,
+"why": "slept on stone",
+"kind": "hunger, cold or no rest"
+},
+"e2410-4": {
+"g": 1,
+"why": "trained in heat",
+"kind": "overwork"
+},
+"e2439-1": {
+"g": 1,
+"why": "left in cold",
+"kind": "hunger, cold or no rest"
+},
+"e2439-2": {
+"g": 1,
+"why": "chained to work",
+"kind": "overwork"
+},
+"e2439-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2442-2": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"e2442-3": {
+"g": 1,
+"why": "parted from home",
+"kind": "parted or sold"
+},
+"e2448-2": {
+"g": 1,
+"why": "no privacy",
+"kind": "humiliation"
+},
+"e2448-3": {
+"g": 1,
+"why": "left in rags",
+"kind": "neglect"
+},
+"e2450-1": {
+"g": 2,
+"why": "deliberate dread",
+"kind": "fear"
+},
+"e2450-2": {
+"g": 2,
+"why": "food torment",
+"kind": "other"
+},
+"e2450-3": {
+"g": 2,
+"why": "terrorised with irons",
+"kind": "fear"
+},
+"e2450-4": {
+"g": 2,
+"why": "terrorised with grave",
+"kind": "fear"
+},
+"e2451-1": {
+"g": 2,
+"why": "tormented in rain",
+"kind": "pain"
+},
+"e2451-2": {
+"g": 1,
+"why": "spitefully tormented",
+"kind": "pain"
+},
+"e2451-3": {
+"g": 2,
+"why": "deliberate torment",
+"kind": "pain"
+},
+"e2451-4": {
+"g": 1,
+"why": "insulted",
+"kind": "humiliation"
+},
+"e2453-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e2494-1": {
+"g": 1,
+"why": "used for bet",
+"kind": "humiliation"
+},
+"e2498-2": {
+"g": 1,
+"why": "made to stand",
+"kind": "hunger, cold or no rest"
+},
+"e2498-3": {
+"g": 1,
+"why": "demeaning service",
+"kind": "humiliation"
+},
+"e2502-3": {
+"g": 1,
+"why": "dragged out",
+"kind": "pain"
+},
+"e2514-3": {
+"g": 1,
+"why": "underfed",
+"kind": "hunger, cold or no rest"
+},
+"e2546-1": {
+"g": 1,
+"why": "worked in rain",
+"kind": "overwork"
+},
+"e2546-4": {
+"g": 1,
+"why": "collar sores",
+"kind": "pain"
+},
+"e2552-1": {
+"g": 1,
+"why": "chained and pressured",
+"kind": "fear"
+},
+"e2552-3": {
+"g": 1,
+"why": "taunted while hungry",
+"kind": "hunger, cold or no rest"
+},
+"e2552-4": {
+"g": 1,
+"why": "threatened with pillory",
+"kind": "fear"
+},
+"e2563-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2563-2": {
+"g": 2,
+"why": "caged in cold",
+"kind": "hunger, cold or no rest"
+},
+"e2563-3": {
+"g": 2,
+"why": "punishing labour",
+"kind": "overwork"
+},
+"e2563-4": {
+"g": 2,
+"why": "punishment scars",
+"kind": "punishment"
+},
+"e2566-4": {
+"g": 1,
+"why": "cruel master",
+"kind": "punishment"
+},
+"e2571-1": {
+"g": 1,
+"why": "cheated of coins",
+"kind": "humiliation"
+},
+"e2571-3": {
+"g": 1,
+"why": "savings taken",
+"kind": "punishment"
+},
+"e2571-4": {
+"g": 1,
+"why": "savings seized",
+"kind": "punishment"
+},
+"e2578-1": {
+"g": 1,
+"why": "fears the whip",
+"kind": "fear"
+},
+"e2578-4": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e2580-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e2607-1": {
+"g": 1,
+"why": "left freezing",
+"kind": "hunger, cold or no rest"
+},
+"e2607-2": {
+"g": 1,
+"why": "let get burned",
+"kind": "pain"
+},
+"e2607-3": {
+"g": 1,
+"why": "left in rain",
+"kind": "hunger, cold or no rest"
+},
+"e2607-4": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e2627-1": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e2629-4": {
+"g": 2,
+"why": "worked to death",
+"kind": "overwork"
+},
+"e2648-2": {
+"g": 1,
+"why": "marched in chains",
+"kind": "pain"
+},
+"e2652-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2652-2": {
+"g": 1,
+"why": "scared for fun",
+"kind": "fear"
+},
+"e2656-1": {
+"g": 1,
+"why": "humiliated before others",
+"kind": "humiliation"
+},
+"e2656-2": {
+"g": 2,
+"why": "taunted while starving",
+"kind": "hunger, cold or no rest"
+},
+"e2656-3": {
+"g": 2,
+"why": "deliberate torment",
+"kind": "pain"
+},
+"e2656-4": {
+"g": 2,
+"why": "shorn to torment",
+"kind": "humiliation"
+},
+"e2662-1": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e2662-2": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2700-1": {
+"g": 1,
+"why": "insulted, overworked",
+"kind": "overwork"
+},
+"e2700-3": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"e2700-4": {
+"g": 1,
+"why": "parted by sale",
+"kind": "parted or sold"
+},
+"e2704-1": {
+"g": 2,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2704-2": {
+"g": 1,
+"why": "threatened with sale",
+"kind": "parted or sold"
+},
+"e2704-3": {
+"g": 2,
+"why": "bruised and starved",
+"kind": "hunger, cold or no rest"
+},
+"e2704-4": {
+"g": 1,
+"why": "frightened by sales",
+"kind": "fear"
+},
+"e2708-1": {
+"g": 1,
+"why": "worked until bleeding",
+"kind": "overwork"
+},
+"e2708-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2721-1": {
+"g": 1,
+"why": "filthy bedding",
+"kind": "neglect"
+},
+"e2730-2": {
+"g": 1,
+"why": "sleeps on stones",
+"kind": "hunger, cold or no rest"
+},
+"e2732-3": {
+"g": 1,
+"why": "frightened by dragon",
+"kind": "fear"
+},
+"e2756-1": {
+"g": 1,
+"why": "hurt for bets",
+"kind": "pain"
+},
+"e2756-2": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e2756-3": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e2756-4": {
+"g": 1,
+"why": "overworked in cold",
+"kind": "overwork"
+},
+"e2758-1": {
+"g": 1,
+"why": "scared with beast",
+"kind": "fear"
+},
+"e2758-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2766-3": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e2767-1": {
+"g": 1,
+"why": "driven harder",
+"kind": "overwork"
+},
+"e2767-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e2767-4": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e2770-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e2774-2": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e2774-4": {
+"g": 1,
+"why": "cold and hungry",
+"kind": "hunger, cold or no rest"
+},
+"e2778-2": {
+"g": 1,
+"why": "chained among rats",
+"kind": "fear"
+},
+"e2778-4": {
+"g": 2,
+"why": "left without water",
+"kind": "hunger, cold or no rest"
+},
+"e2785-1": {
+"g": 1,
+"why": "left in rain",
+"kind": "hunger, cold or no rest"
+},
+"e2785-2": {
+"g": 1,
+"why": "supper tipped out",
+"kind": "hunger, cold or no rest"
+},
+"e2785-3": {
+"g": 1,
+"why": "sick threatened",
+"kind": "fear"
+},
+"e2785-4": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e2791-1": {
+"g": 1,
+"why": "isolated",
+"kind": "parted or sold"
+},
+"e2791-2": {
+"g": 1,
+"why": "only a number",
+"kind": "humiliation"
+},
+"e2791-3": {
+"g": 1,
+"why": "taunted",
+"kind": "humiliation"
+},
+"e2796-1": {
+"g": 1,
+"why": "left barefoot",
+"kind": "neglect"
+},
+"e2796-3": {
+"g": 1,
+"why": "threatened with hunger",
+"kind": "fear"
+},
+"e2810-1": {
+"g": 1,
+"why": "scared with cages",
+"kind": "fear"
+},
+"e2810-3": {
+"g": 1,
+"why": "overworked, caged",
+"kind": "overwork"
+},
+"e2810-4": {
+"g": 1,
+"why": "threat of cages",
+"kind": "fear"
+},
+"e2823-2": {
+"g": 1,
+"why": "crying in captivity",
+"kind": "neglect"
+},
+"e2823-3": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e2823-4": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e2842-1": {
+"g": 1,
+"why": "gruel thrown down",
+"kind": "humiliation"
+},
+"e2842-4": {
+"g": 1,
+"why": "chained overnight",
+"kind": "hunger, cold or no rest"
+},
+"e2852-2": {
+"g": 1,
+"why": "bedding pulled away",
+"kind": "hunger, cold or no rest"
+},
+"e2858-1": {
+"g": 1,
+"why": "deprived of sleep",
+"kind": "other"
+},
+"e2858-2": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e2858-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e2858-4": {
+"g": 1,
+"why": "made to freeze",
+"kind": "hunger, cold or no rest"
+},
+"e2860-4": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e2866-1": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2866-2": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e2866-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2866-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2878-1": {
+"g": 2,
+"why": "tormented for bets",
+"kind": "pain"
+},
+"e2878-2": {
+"g": 2,
+"why": "denied sleep",
+"kind": "hunger, cold or no rest"
+},
+"e2878-3": {
+"g": 2,
+"why": "threatened with punishments",
+"kind": "fear"
+},
+"e2878-4": {
+"g": 2,
+"why": "terrorised",
+"kind": "fear"
+},
+"e2886-3": {
+"g": 1,
+"why": "threatened with whipping",
+"kind": "fear"
+},
+"e2887-1": {
+"g": 1,
+"why": "left in rags",
+"kind": "neglect"
+},
+"e2887-2": {
+"g": 1,
+"why": "gift taken",
+"kind": "other"
+},
+"e2898-2": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e2898-4": {
+"g": 1,
+"why": "harmful work ordered",
+"kind": "overwork"
+},
+"e2903-4": {
+"g": 1,
+"why": "underfed",
+"kind": "hunger, cold or no rest"
+},
+"e2908-1": {
+"g": 1,
+"why": "made to wrestle",
+"kind": "humiliation"
+},
+"e2908-2": {
+"g": 1,
+"why": "laughed at",
+"kind": "humiliation"
+},
+"e2908-4": {
+"g": 2,
+"why": "made to fight",
+"kind": "pain"
+},
+"e2928-1": {
+"g": 1,
+"why": "underfed",
+"kind": "hunger, cold or no rest"
+},
+"e2931-4": {
+"g": 1,
+"why": "forced to drink",
+"kind": "mind control"
+},
+"e2933-3": {
+"g": 1,
+"why": "chained family",
+"kind": "pain"
+},
+"e2938-1": {
+"g": 1,
+"why": "cup thrown",
+"kind": "humiliation"
+},
+"e2938-2": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e2938-3": {
+"g": 1,
+"why": "lost family, freedom",
+"kind": "parted or sold"
+},
+"e2943-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2943-2": {
+"g": 1,
+"why": "punished on knees",
+"kind": "punishment"
+},
+"e2943-3": {
+"g": 1,
+"why": "food withheld",
+"kind": "other"
+},
+"e2943-4": {
+"g": 1,
+"why": "locked in cellar",
+"kind": "punishment"
+},
+"e2949-1": {
+"g": 1,
+"why": "chained and cold",
+"kind": "hunger, cold or no rest"
+},
+"e2949-2": {
+"g": 1,
+"why": "thin gruel, chains",
+"kind": "hunger, cold or no rest"
+},
+"e2949-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2950-1": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e2950-2": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e2950-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2950-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2964-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e2966-1": {
+"g": 2,
+"why": "locked to break",
+"kind": "punishment"
+},
+"e2966-2": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e2966-3": {
+"g": 1,
+"why": "threatened with whipping",
+"kind": "fear"
+},
+"e2973-1": {
+"g": 2,
+"why": "kicked",
+"kind": "pain"
+},
+"e2973-2": {
+"g": 1,
+"why": "pointless toil",
+"kind": "overwork"
+},
+"e2973-3": {
+"g": 1,
+"why": "frightens thralls",
+"kind": "fear"
+},
+"e2973-4": {
+"g": 2,
+"why": "whipped for fun",
+"kind": "pain"
+},
+"e2987-4": {
+"g": 1,
+"why": "thralls threatened",
+"kind": "fear"
+},
+"e3006-1": {
+"g": 2,
+"why": "forced kneeling overnight",
+"kind": "punishment"
+},
+"e3006-2": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e3006-3": {
+"g": 2,
+"why": "forced barefoot march",
+"kind": "pain"
+},
+"e3006-4": {
+"g": 2,
+"why": "painful punishment",
+"kind": "punishment"
+},
+"e3019-3": {
+"g": 1,
+"why": "tormented for fun",
+"kind": "pain"
+},
+"e3019-4": {
+"g": 1,
+"why": "pelted for fun",
+"kind": "humiliation"
+},
+"e3042-1": {
+"g": 1,
+"why": "exposed and frightened",
+"kind": "fear"
+},
+"e3042-2": {
+"g": 1,
+"why": "framed and chained",
+"kind": "punishment"
+},
+"e3053-2": {
+"g": 1,
+"why": "cold hard labour",
+"kind": "overwork"
+},
+"e3053-3": {
+"g": 1,
+"why": "worked in heat",
+"kind": "overwork"
+},
+"e3054-1": {
+"g": 1,
+"why": "cold gruel, laughed at",
+"kind": "humiliation"
+},
+"e3054-4": {
+"g": 1,
+"why": "collar and rags",
+"kind": "humiliation"
+},
+"e3066-1": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e3066-2": {
+"g": 2,
+"why": "starved and taunted",
+"kind": "hunger, cold or no rest"
+},
+"e3066-3": {
+"g": 1,
+"why": "tripped on purpose",
+"kind": "pain"
+},
+"e3066-4": {
+"g": 1,
+"why": "mocked while hungry",
+"kind": "humiliation"
+},
+"e3088-4": {
+"g": 1,
+"why": "no boots",
+"kind": "neglect"
+},
+"e3089-2": {
+"g": 1,
+"why": "trapped, played funny",
+"kind": "humiliation"
+},
+"e3100-1": {
+"g": 2,
+"why": "chained in rain",
+"kind": "hunger, cold or no rest"
+},
+"e3100-2": {
+"g": 2,
+"why": "lowered into well",
+"kind": "fear"
+},
+"e3100-3": {
+"g": 2,
+"why": "dragged back tied",
+"kind": "punishment"
+},
+"e3100-4": {
+"g": 1,
+"why": "taunted while hungry",
+"kind": "hunger, cold or no rest"
+},
+"e3117-2": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e3121-1": {
+"g": 2,
+"why": "whipping",
+"kind": "pain"
+},
+"e3121-3": {
+"g": 1,
+"why": "shouted at, frightened",
+"kind": "fear"
+},
+"e3138-3": {
+"g": 2,
+"why": "awaiting burning",
+"kind": "fear"
+},
+"e3156-3": {
+"g": 1,
+"why": "used as taster",
+"kind": "fear"
+},
+"e3165-1": {
+"g": 1,
+"why": "whip threat",
+"kind": "fear"
+},
+"e3167-3": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"e3167-4": {
+"g": 1,
+"why": "parted from home",
+"kind": "parted or sold"
+},
+"e3176-2": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e3176-3": {
+"g": 1,
+"why": "tripped by chain",
+"kind": "pain"
+},
+"e3190-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e3201-3": {
+"g": 1,
+"why": "tricked into overwork",
+"kind": "overwork"
+},
+"e3202-3": {
+"g": 1,
+"why": "shown off for gold",
+"kind": "humiliation"
+},
+"e3203-1": {
+"g": 1,
+"why": "threatened with knife",
+"kind": "fear"
+},
+"e3203-2": {
+"g": 2,
+"why": "shaken upside down",
+"kind": "pain"
+},
+"e3203-3": {
+"g": 1,
+"why": "chained as punishment",
+"kind": "punishment"
+},
+"e3203-4": {
+"g": 2,
+"why": "broken nose",
+"kind": "pain"
+},
+"e3208-1": {
+"g": 1,
+"why": "kept in irons",
+"kind": "punishment"
+},
+"e3208-2": {
+"g": 1,
+"why": "raw from irons",
+"kind": "pain"
+},
+"e3208-3": {
+"g": 1,
+"why": "hauling in chains",
+"kind": "overwork"
+},
+"e3220-3": {
+"g": 1,
+"why": "used as target",
+"kind": "pain"
+},
+"e3227-1": {
+"g": 1,
+"why": "given worst work",
+"kind": "overwork"
+},
+"e3227-3": {
+"g": 1,
+"why": "hurt by thorns",
+"kind": "pain"
+},
+"e3227-4": {
+"g": 1,
+"why": "worked with blisters",
+"kind": "overwork"
+},
+"e3240-1": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e3240-3": {
+"g": 1,
+"why": "kept hungry",
+"kind": "hunger, cold or no rest"
+},
+"e3247-2": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e3247-3": {
+"g": 1,
+"why": "knocked out",
+"kind": "pain"
+},
+"e3247-4": {
+"g": 1,
+"why": "frightened by drill",
+"kind": "fear"
+},
+"e3251-2": {
+"g": 1,
+"why": "spiteful extra work",
+"kind": "overwork"
+},
+"e3251-3": {
+"g": 1,
+"why": "frightened by lie",
+"kind": "fear"
+},
+"e3251-4": {
+"g": 2,
+"why": "scalded on purpose",
+"kind": "pain"
+},
+"e3259-1": {
+"g": 1,
+"why": "chained on display",
+"kind": "humiliation"
+},
+"e3280-1": {
+"g": 1,
+"why": "risked on rotten rope",
+"kind": "fear"
+},
+"e3280-2": {
+"g": 2,
+"why": "used as target",
+"kind": "pain"
+},
+"e3280-3": {
+"g": 1,
+"why": "frightened",
+"kind": "fear"
+},
+"e3280-4": {
+"g": 1,
+"why": "risked on bridge",
+"kind": "fear"
+},
+"e3282-1": {
+"g": 1,
+"why": "cheated of bread",
+"kind": "hunger, cold or no rest"
+},
+"e3282-2": {
+"g": 1,
+"why": "cheated, left cold",
+"kind": "hunger, cold or no rest"
+},
+"e3282-3": {
+"g": 1,
+"why": "denied her bed",
+"kind": "hunger, cold or no rest"
+},
+"e3282-4": {
+"g": 1,
+"why": "tricked into overwork",
+"kind": "overwork"
+},
+"e3283-3": {
+"g": 1,
+"why": "crying for home",
+"kind": "parted or sold"
+},
+"e3290-1": {
+"g": 1,
+"why": "left in rain",
+"kind": "hunger, cold or no rest"
+},
+"e3299-3": {
+"g": 1,
+"why": "toyed with",
+"kind": "humiliation"
+},
+"e3310-2": {
+"g": 1,
+"why": "dragged by collar",
+"kind": "humiliation"
+},
+"e3320-2": {
+"g": 1,
+"why": "drugged and chained",
+"kind": "mind control"
+},
+"e3320-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e3320-4": {
+"g": 1,
+"why": "threatened with whips",
+"kind": "fear"
+},
+"e3341-3": {
+"g": 2,
+"why": "demeaning repeated work",
+"kind": "humiliation"
+},
+"e3354-1": {
+"g": 2,
+"why": "starved and locked",
+"kind": "hunger, cold or no rest"
+},
+"e3354-2": {
+"g": 2,
+"why": "chained in rain",
+"kind": "hunger, cold or no rest"
+},
+"e3354-3": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e3354-4": {
+"g": 2,
+"why": "crawled through thorns",
+"kind": "pain"
+},
+"e3357-1": {
+"g": 1,
+"why": "frightened on purpose",
+"kind": "fear"
+},
+"e3357-2": {
+"g": 2,
+"why": "starved captives",
+"kind": "hunger, cold or no rest"
+},
+"e3363-1": {
+"g": 1,
+"why": "humiliated",
+"kind": "humiliation"
+},
+"e3363-2": {
+"g": 1,
+"why": "humiliated",
+"kind": "humiliation"
+},
+"e3366-1": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e3366-2": {
+"g": 1,
+"why": "chained to post",
+"kind": "punishment"
+},
+"e3366-3": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e3366-4": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e3368-1": {
+"g": 2,
+"why": "scars from master",
+"kind": "pain"
+},
+"e3372-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e3372-2": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e3372-3": {
+"g": 1,
+"why": "chained outside",
+"kind": "neglect"
+},
+"e3372-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e3406-1": {
+"g": 2,
+"why": "terrorised overnight",
+"kind": "fear"
+},
+"e3406-2": {
+"g": 1,
+"why": "intimidated",
+"kind": "fear"
+},
+"e3406-3": {
+"g": 1,
+"why": "unfed and threatened",
+"kind": "hunger, cold or no rest"
+},
+"e3406-4": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e3408-1": {
+"g": 2,
+"why": "all whipped",
+"kind": "punishment"
+},
+"e3408-2": {
+"g": 1,
+"why": "punished in rain",
+"kind": "punishment"
+},
+"e3408-3": {
+"g": 1,
+"why": "food withheld",
+"kind": "other"
+},
+"e3408-4": {
+"g": 1,
+"why": "locked up",
+"kind": "punishment"
+},
+"e3409-3": {
+"g": 1,
+"why": "harsh captivity",
+"kind": "neglect"
+},
+"e3427-1": {
+"g": 1,
+"why": "spell, left in rain",
+"kind": "hunger, cold or no rest"
+},
+"e3427-2": {
+"g": 2,
+"why": "starved by spell",
+"kind": "hunger, cold or no rest"
+},
+"e3427-3": {
+"g": 1,
+"why": "worked until collapse",
+"kind": "overwork"
+},
+"e3427-4": {
+"g": 1,
+"why": "spell hid injury",
+"kind": "mind control"
+},
+"e3429-2": {
+"g": 1,
+"why": "left without shoes",
+"kind": "neglect"
+},
+"e3429-4": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e3440-1": {
+"g": 1,
+"why": "locked up, displayed",
+"kind": "humiliation"
+},
+"e3440-2": {
+"g": 1,
+"why": "threatened with pillory",
+"kind": "fear"
+},
+"e3440-3": {
+"g": 1,
+"why": "threatened with pillory",
+"kind": "fear"
+},
+"e3440-4": {
+"g": 2,
+"why": "harsh interrogation",
+"kind": "fear"
+},
+"e3456-1": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e3456-3": {
+"g": 2,
+"why": "punished hard",
+"kind": "punishment"
+},
+"e3456-4": {
+"g": 2,
+"why": "sleep deprivation",
+"kind": "hunger, cold or no rest"
+},
+"e3475-2": {
+"g": 2,
+"why": "hit by guards",
+"kind": "pain"
+},
+"e3479-1": {
+"g": 1,
+"why": "comfort refused",
+"kind": "neglect"
+},
+"e3479-2": {
+"g": 2,
+"why": "starved into obedience",
+"kind": "hunger, cold or no rest"
+},
+"e3479-3": {
+"g": 1,
+"why": "frightened captives",
+"kind": "fear"
+},
+"e3486-1": {
+"g": 1,
+"why": "threatened with rack",
+"kind": "fear"
+},
+"e3486-4": {
+"g": 1,
+"why": "feared torturer",
+"kind": "fear"
+},
+"e3504-2": {
+"g": 1,
+"why": "worked in heat",
+"kind": "overwork"
+},
+"e3504-3": {
+"g": 1,
+"why": "crowded, no sleep",
+"kind": "hunger, cold or no rest"
+},
+"e3510-2": {
+"g": 1,
+"why": "villagers enslaved",
+"kind": "overwork"
+},
+"e3510-3": {
+"g": 1,
+"why": "tricked and caged",
+"kind": "parted or sold"
+},
+"e3510-4": {
+"g": 1,
+"why": "marched in chains",
+"kind": "pain"
+},
+"e3523-2": {
+"g": 1,
+"why": "collar sores",
+"kind": "pain"
+},
+"e3523-4": {
+"g": 1,
+"why": "worked in rain",
+"kind": "overwork"
+},
+"e3526-1": {
+"g": 1,
+"why": "chained, no sleep",
+"kind": "hunger, cold or no rest"
+},
+"e3554-1": {
+"g": 1,
+"why": "left in rain",
+"kind": "hunger, cold or no rest"
+},
+"e3555-1": {
+"g": 2,
+"why": "tormented until bleeding",
+"kind": "pain"
+},
+"e3555-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e3555-3": {
+"g": 2,
+"why": "deliberate torment",
+"kind": "pain"
+},
+"e3555-4": {
+"g": 1,
+"why": "burdened with chains",
+"kind": "pain"
+},
+"e3567-4": {
+"g": 1,
+"why": "barefoot in filth",
+"kind": "humiliation"
+},
+"e3579-1": {
+"g": 2,
+"why": "knocked off ladder",
+"kind": "pain"
+},
+"e3579-2": {
+"g": 2,
+"why": "doused until ill",
+"kind": "other"
+},
+"e3579-3": {
+"g": 2,
+"why": "chained in rain",
+"kind": "hunger, cold or no rest"
+},
+"e3579-4": {
+"g": 2,
+"why": "run until sore",
+"kind": "overwork"
+},
+"e3595-1": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e3597-1": {
+"g": 1,
+"why": "caged in public",
+"kind": "humiliation"
+},
+"e3597-2": {
+"g": 1,
+"why": "caged captives' scratches",
+"kind": "fear"
+},
+"e3597-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e3597-4": {
+"g": 1,
+"why": "punished",
+"kind": "punishment"
+},
+"e3602-2": {
+"g": 1,
+"why": "belongings taken",
+"kind": "humiliation"
+},
+"e3619-1": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e3619-2": {
+"g": 1,
+"why": "bread taken",
+"kind": "hunger, cold or no rest"
+},
+"e3619-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e3619-4": {
+"g": 1,
+"why": "overworked by trick",
+"kind": "overwork"
+},
+"e3621-3": {
+"g": 1,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"e3632-4": {
+"g": 1,
+"why": "clothes taken away",
+"kind": "humiliation"
+},
+"e3642-1": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e3663-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e3663-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e3665-2": {
+"g": 1,
+"why": "food taken away",
+"kind": "other"
+},
+"e3665-3": {
+"g": 2,
+"why": "starved before",
+"kind": "hunger, cold or no rest"
+},
+"e3665-4": {
+"g": 2,
+"why": "starved thralls",
+"kind": "hunger, cold or no rest"
+},
+"e3676-2": {
+"g": 1,
+"why": "bullied",
+"kind": "humiliation"
+},
+"e3685-1": {
+"g": 1,
+"why": "driven hard",
+"kind": "overwork"
+},
+"e3685-2": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e3685-4": {
+"g": 1,
+"why": "left barefoot, limping",
+"kind": "pain"
+},
+"e3702-2": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e3715-4": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e3716-4": {
+"g": 1,
+"why": "forced despite fear",
+"kind": "fear"
+},
+"e3720-1": {
+"g": 1,
+"why": "collar sores",
+"kind": "pain"
+},
+"e3720-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e3720-4": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e3729-1": {
+"g": 2,
+"why": "painful public punishment",
+"kind": "punishment"
+},
+"e3729-2": {
+"g": 2,
+"why": "terrorised with knife",
+"kind": "fear"
+},
+"e3729-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e3729-4": {
+"g": 1,
+"why": "cruel punisher feared",
+"kind": "fear"
+},
+"e3740-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e3769-3": {
+"g": 1,
+"why": "thrall kicked",
+"kind": "pain"
+},
+"e3773-2": {
+"g": 2,
+"why": "lashed",
+"kind": "pain"
+},
+"e3773-4": {
+"g": 1,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"e3777-3": {
+"g": 2,
+"why": "fed spoiled meat",
+"kind": "other"
+},
+"e3800-1": {
+"g": 2,
+"why": "pilloried all day",
+"kind": "humiliation"
+},
+"e3800-2": {
+"g": 2,
+"why": "whipping screams",
+"kind": "fear"
+},
+"e3800-3": {
+"g": 2,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"e3800-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e3802-4": {
+"g": 2,
+"why": "lashed",
+"kind": "pain"
+},
+"e3806-2": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e3812-2": {
+"g": 2,
+"why": "terrorised by rites",
+"kind": "fear"
+},
+"e3812-4": {
+"g": 1,
+"why": "forced frightening rite",
+"kind": "fear"
+},
+"e3814-1": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e3814-2": {
+"g": 1,
+"why": "spell-controlled",
+"kind": "mind control"
+},
+"e3814-3": {
+"g": 2,
+"why": "ordered to drown",
+"kind": "fear"
+},
+"e3814-4": {
+"g": 1,
+"why": "spell forces harm",
+"kind": "mind control"
+},
+"e3831-2": {
+"g": 1,
+"why": "sighs mocked",
+"kind": "humiliation"
+},
+"e3832-1": {
+"g": 1,
+"why": "beating ordered",
+"kind": "punishment"
+},
+"e3833-3": {
+"g": 1,
+"why": "neglected, in rags",
+"kind": "neglect"
+},
+"e3841-1": {
+"g": 1,
+"why": "worked without rest",
+"kind": "hunger, cold or no rest"
+},
+"e3841-3": {
+"g": 1,
+"why": "brutal shift",
+"kind": "overwork"
+},
+"e3853-2": {
+"g": 1,
+"why": "underfed, hunted",
+"kind": "hunger, cold or no rest"
+},
+"e3866-2": {
+"g": 1,
+"why": "captives left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e3869-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e3876-4": {
+"g": 2,
+"why": "shouted at prisoner",
+"kind": "fear"
+},
+"e3877-1": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e3877-2": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e3877-3": {
+"g": 2,
+"why": "hit with stone",
+"kind": "pain"
+},
+"e3877-4": {
+"g": 2,
+"why": "kicked hard",
+"kind": "pain"
+},
+"e3880-1": {
+"g": 1,
+"why": "spell-bound obedience",
+"kind": "mind control"
+},
+"e3880-2": {
+"g": 1,
+"why": "bewitched",
+"kind": "mind control"
+},
+"e3883-1": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e3883-3": {
+"g": 1,
+"why": "left chained, forgotten",
+"kind": "neglect"
+},
+"e3883-4": {
+"g": 1,
+"why": "overworked in cold",
+"kind": "overwork"
+},
+"e3884-1": {
+"g": 1,
+"why": "raw collar sores",
+"kind": "pain"
+},
+"e3890-2": {
+"g": 2,
+"why": "terrorised in dark",
+"kind": "fear"
+},
+"e3890-4": {
+"g": 1,
+"why": "threatening sign",
+"kind": "fear"
+},
+"e3908-1": {
+"g": 1,
+"why": "punished with chores",
+"kind": "punishment"
+},
+"e3920-4": {
+"g": 1,
+"why": "knives thrown at",
+"kind": "fear"
+},
+"e3923-3": {
+"g": 1,
+"why": "knowingly sickened",
+"kind": "pain"
+},
+"e3927-1": {
+"g": 1,
+"why": "wrongly locked up",
+"kind": "punishment"
+},
+"e3927-2": {
+"g": 1,
+"why": "hurtful put-down",
+"kind": "humiliation"
+},
+"e3927-4": {
+"g": 2,
+"why": "worked until collapse",
+"kind": "overwork"
+},
+"e3934-3": {
+"g": 2,
+"why": "boar loosed on them",
+"kind": "fear"
+},
+"e3952-1": {
+"g": 1,
+"why": "threatened with saw",
+"kind": "fear"
+},
+"e3952-2": {
+"g": 2,
+"why": "humiliated all night",
+"kind": "humiliation"
+},
+"e3952-3": {
+"g": 2,
+"why": "lowered into well",
+"kind": "fear"
+},
+"e3952-4": {
+"g": 2,
+"why": "tormented until collapse",
+"kind": "pain"
+},
+"e3984-2": {
+"g": 1,
+"why": "threatened with whipping",
+"kind": "fear"
+},
+"e3987-2": {
+"g": 1,
+"why": "forced mud drill",
+"kind": "overwork"
+},
+"e3987-4": {
+"g": 2,
+"why": "forced uneven fights",
+"kind": "pain"
+},
+"e3994-3": {
+"g": 1,
+"why": "worked until bleeding",
+"kind": "overwork"
+},
+"e3998-2": {
+"g": 1,
+"why": "knife threat",
+"kind": "fear"
+},
+"e3998-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e4033-2": {
+"g": 1,
+"why": "doused with water",
+"kind": "other"
+},
+"e4033-4": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e4046-4": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e4057-4": {
+"g": 1,
+"why": "chafed by chains",
+"kind": "pain"
+},
+"e4059-3": {
+"g": 1,
+"why": "boots taken",
+"kind": "hunger, cold or no rest"
+},
+"e4073-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4077-1": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e4077-2": {
+"g": 1,
+"why": "worked until bleeding",
+"kind": "overwork"
+},
+"e4077-3": {
+"g": 1,
+"why": "food grabbed",
+"kind": "other"
+},
+"e4088-1": {
+"g": 1,
+"why": "food withheld",
+"kind": "other"
+},
+"e4107-1": {
+"g": 1,
+"why": "humiliating punishment",
+"kind": "humiliation"
+},
+"e4107-2": {
+"g": 2,
+"why": "threatened with axe",
+"kind": "fear"
+},
+"e4107-3": {
+"g": 1,
+"why": "frightened by temper",
+"kind": "fear"
+},
+"e4107-4": {
+"g": 2,
+"why": "dragged by collar",
+"kind": "humiliation"
+},
+"e4127-2": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4127-3": {
+"g": 1,
+"why": "cut from family",
+"kind": "parted or sold"
+},
+"e4131-1": {
+"g": 1,
+"why": "threatened with hunger",
+"kind": "fear"
+},
+"e4141-1": {
+"g": 1,
+"why": "nearly sacrificed",
+"kind": "fear"
+},
+"e4150-1": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e4150-4": {
+"g": 1,
+"why": "poor shoes neglected",
+"kind": "neglect"
+},
+"e4160-2": {
+"g": 1,
+"why": "worked without rest",
+"kind": "hunger, cold or no rest"
+},
+"e4164-1": {
+"g": 1,
+"why": "punished and scared",
+"kind": "punishment"
+},
+"e4164-2": {
+"g": 2,
+"why": "harsh cold punishment",
+"kind": "punishment"
+},
+"e4164-3": {
+"g": 2,
+"why": "brutal punishment",
+"kind": "punishment"
+},
+"e4164-4": {
+"g": 1,
+"why": "punished with labour",
+"kind": "punishment"
+},
+"e4176-4": {
+"g": 1,
+"why": "threatened with hunting",
+"kind": "fear"
+},
+"e4188-2": {
+"g": 1,
+"why": "threatened with whipping",
+"kind": "fear"
+},
+"e4188-4": {
+"g": 1,
+"why": "insulted",
+"kind": "humiliation"
+},
+"e4191-4": {
+"g": 1,
+"why": "punished with work",
+"kind": "punishment"
+},
+"e4198-1": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e4198-4": {
+"g": 1,
+"why": "collars rub raw",
+"kind": "pain"
+},
+"e4199-1": {
+"g": 2,
+"why": "harsh group punishment",
+"kind": "punishment"
+},
+"e4199-2": {
+"g": 2,
+"why": "painful punishment",
+"kind": "punishment"
+},
+"e4199-3": {
+"g": 2,
+"why": "left in storm",
+"kind": "neglect"
+},
+"e4199-4": {
+"g": 1,
+"why": "denied food",
+"kind": "hunger, cold or no rest"
+},
+"e4205-2": {
+"g": 1,
+"why": "kicked",
+"kind": "pain"
+},
+"e4209-1": {
+"g": 1,
+"why": "tested on thrall",
+"kind": "pain"
+},
+"e4209-2": {
+"g": 2,
+"why": "loaded until collapse",
+"kind": "overwork"
+},
+"e4209-3": {
+"g": 1,
+"why": "tested on",
+"kind": "pain"
+},
+"e4209-4": {
+"g": 2,
+"why": "made ill",
+"kind": "pain"
+},
+"e4218-1": {
+"g": 1,
+"why": "terrified of guards",
+"kind": "fear"
+},
+"e4220-1": {
+"g": 1,
+"why": "crammed in cage",
+"kind": "pain"
+},
+"e4220-2": {
+"g": 1,
+"why": "caged as punishment",
+"kind": "punishment"
+},
+"e4229-3": {
+"g": 1,
+"why": "frightened on purpose",
+"kind": "fear"
+},
+"e4233-2": {
+"g": 1,
+"why": "used for practice",
+"kind": "pain"
+},
+"e4242-1": {
+"g": 1,
+"why": "worked until bleeding",
+"kind": "overwork"
+},
+"e4242-2": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e4251-4": {
+"g": 1,
+"why": "whip threat",
+"kind": "fear"
+},
+"e4254-1": {
+"g": 1,
+"why": "kept awake, unnerved",
+"kind": "hunger, cold or no rest"
+},
+"e4254-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e4254-4": {
+"g": 2,
+"why": "isolated to break",
+"kind": "punishment"
+},
+"e4268-1": {
+"g": 1,
+"why": "beaten over bread",
+"kind": "punishment"
+},
+"e4285-2": {
+"g": 1,
+"why": "chained as punishment",
+"kind": "punishment"
+},
+"e4285-4": {
+"g": 1,
+"why": "teased for sport",
+"kind": "humiliation"
+},
+"e4288-2": {
+"g": 1,
+"why": "stared at",
+"kind": "humiliation"
+},
+"e4288-3": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e4333-2": {
+"g": 2,
+"why": "terrorised with rats",
+"kind": "fear"
+},
+"e4333-4": {
+"g": 2,
+"why": "torture chair readied",
+"kind": "fear"
+},
+"e4346-1": {
+"g": 1,
+"why": "thrown in mud",
+"kind": "humiliation"
+},
+"e4346-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e4348-1": {
+"g": 1,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"e4348-2": {
+"g": 1,
+"why": "locked in pillory",
+"kind": "punishment"
+},
+"e4348-3": {
+"g": 2,
+"why": "public whipping",
+"kind": "punishment"
+},
+"e4349-1": {
+"g": 1,
+"why": "startled awake",
+"kind": "hunger, cold or no rest"
+},
+"e4349-2": {
+"g": 1,
+"why": "punished",
+"kind": "punishment"
+},
+"e4368-1": {
+"g": 1,
+"why": "left unfed",
+"kind": "hunger, cold or no rest"
+},
+"e4368-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e4368-3": {
+"g": 1,
+"why": "deprived of rest",
+"kind": "other"
+},
+"e4375-1": {
+"g": 1,
+"why": "slapped",
+"kind": "pain"
+},
+"e4380-4": {
+"g": 1,
+"why": "neglected",
+"kind": "neglect"
+},
+"e4381-1": {
+"g": 1,
+"why": "frightened",
+"kind": "fear"
+},
+"e4381-3": {
+"g": 1,
+"why": "caged overnight",
+"kind": "hunger, cold or no rest"
+},
+"e4381-4": {
+"g": 1,
+"why": "threatened with sale",
+"kind": "parted or sold"
+},
+"e4389-1": {
+"g": 1,
+"why": "forced to submit",
+"kind": "humiliation"
+},
+"e4389-3": {
+"g": 2,
+"why": "relentless interrogation",
+"kind": "fear"
+},
+"e4389-4": {
+"g": 2,
+"why": "crippling chains",
+"kind": "pain"
+},
+"e4401-2": {
+"g": 1,
+"why": "worked to exhaustion",
+"kind": "overwork"
+},
+"e4401-3": {
+"g": 1,
+"why": "food taken away",
+"kind": "other"
+},
+"e4404-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e4415-1": {
+"g": 2,
+"why": "broken will",
+"kind": "mind control"
+},
+"e4415-2": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e4415-3": {
+"g": 1,
+"why": "captives intimidated",
+"kind": "fear"
+},
+"e4415-4": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e4425-1": {
+"g": 1,
+"why": "chained and dragged",
+"kind": "pain"
+},
+"e4425-3": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e4428-1": {
+"g": 1,
+"why": "went thirsty",
+"kind": "hunger, cold or no rest"
+},
+"e4428-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e4432-2": {
+"g": 2,
+"why": "will broken",
+"kind": "mind control"
+},
+"e4432-3": {
+"g": 1,
+"why": "taught to beg",
+"kind": "humiliation"
+},
+"e4432-4": {
+"g": 1,
+"why": "sold from family",
+"kind": "parted or sold"
+},
+"e4448-2": {
+"g": 1,
+"why": "food forgotten",
+"kind": "neglect"
+},
+"e4448-4": {
+"g": 1,
+"why": "caged all day",
+"kind": "neglect"
+},
+"e4450-3": {
+"g": 1,
+"why": "no rest",
+"kind": "hunger, cold or no rest"
+},
+"e4450-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e4457-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4457-2": {
+"g": 2,
+"why": "framed for whipping",
+"kind": "punishment"
+},
+"e4457-3": {
+"g": 1,
+"why": "whipping implied",
+"kind": "pain"
+},
+"e4457-4": {
+"g": 2,
+"why": "whipping",
+"kind": "pain"
+},
+"e4490-1": {
+"g": 2,
+"why": "terrorised",
+"kind": "fear"
+},
+"e4490-2": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e4490-3": {
+"g": 2,
+"why": "terrorised with tales",
+"kind": "fear"
+},
+"e4490-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e4504-1": {
+"g": 1,
+"why": "cruel trick",
+"kind": "humiliation"
+},
+"e4504-3": {
+"g": 1,
+"why": "tricked into hunger",
+"kind": "hunger, cold or no rest"
+},
+"e4504-4": {
+"g": 1,
+"why": "cruelly tricked",
+"kind": "humiliation"
+},
+"e4513-1": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e4513-2": {
+"g": 2,
+"why": "beaten hands",
+"kind": "pain"
+},
+"e4513-3": {
+"g": 2,
+"why": "beaten with cudgel",
+"kind": "pain"
+},
+"e4513-4": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e4527-4": {
+"g": 1,
+"why": "gift taken away",
+"kind": "other"
+},
+"e4528-1": {
+"g": 1,
+"why": "frightened for bet",
+"kind": "fear"
+},
+"e4528-2": {
+"g": 1,
+"why": "frightened as target",
+"kind": "fear"
+},
+"e4528-3": {
+"g": 1,
+"why": "endangered and frightened",
+"kind": "fear"
+},
+"e4528-4": {
+"g": 2,
+"why": "terrified as test",
+"kind": "fear"
+},
+"e4540-2": {
+"g": 2,
+"why": "used as shields",
+"kind": "pain"
+},
+"e4573-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4573-4": {
+"g": 2,
+"why": "chained for days",
+"kind": "neglect"
+},
+"e4578-3": {
+"g": 1,
+"why": "chained until done",
+"kind": "overwork"
+},
+"e4595-1": {
+"g": 1,
+"why": "humiliated",
+"kind": "humiliation"
+},
+"e4596-1": {
+"g": 1,
+"why": "food withheld",
+"kind": "other"
+},
+"e4596-2": {
+"g": 1,
+"why": "light punishment",
+"kind": "punishment"
+},
+"e4601-1": {
+"g": 1,
+"why": "sick put on show",
+"kind": "humiliation"
+},
+"e4601-4": {
+"g": 2,
+"why": "beaten lame",
+"kind": "pain"
+},
+"e4614-3": {
+"g": 2,
+"why": "will broken",
+"kind": "mind control"
+},
+"e4614-4": {
+"g": 1,
+"why": "blankets withheld",
+"kind": "hunger, cold or no rest"
+},
+"e4619-1": {
+"g": 1,
+"why": "collar cuts neck",
+"kind": "pain"
+},
+"e4619-2": {
+"g": 1,
+"why": "fear of whip",
+"kind": "fear"
+},
+"e4619-3": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e4619-4": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e4632-2": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"e4634-1": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e4634-3": {
+"g": 1,
+"why": "slapping",
+"kind": "pain"
+},
+"e4640-1": {
+"g": 2,
+"why": "put in irons",
+"kind": "punishment"
+},
+"e4640-2": {
+"g": 1,
+"why": "threatened with punishment",
+"kind": "fear"
+},
+"e4641-1": {
+"g": 2,
+"why": "scarred for fleeing",
+"kind": "punishment"
+},
+"e4641-2": {
+"g": 2,
+"why": "whip scars",
+"kind": "pain"
+},
+"e4641-3": {
+"g": 2,
+"why": "scarred for lateness",
+"kind": "punishment"
+},
+"e4641-4": {
+"g": 2,
+"why": "scarred as warning",
+"kind": "punishment"
+},
+"e4648-3": {
+"g": 1,
+"why": "wrists chafed raw",
+"kind": "pain"
+},
+"e4651-4": {
+"g": 1,
+"why": "punished",
+"kind": "punishment"
+},
+"e4663-1": {
+"g": 2,
+"why": "starved for weeks",
+"kind": "hunger, cold or no rest"
+},
+"e4663-2": {
+"g": 2,
+"why": "starved for weeks",
+"kind": "hunger, cold or no rest"
+},
+"e4663-3": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e4663-4": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e4665-4": {
+"g": 1,
+"why": "forced bitter medicine",
+"kind": "pain"
+},
+"e4672-2": {
+"g": 1,
+"why": "left freezing",
+"kind": "hunger, cold or no rest"
+},
+"e4672-4": {
+"g": 1,
+"why": "food stolen",
+"kind": "other"
+},
+"e4677-1": {
+"g": 1,
+"why": "overloaded, fell",
+"kind": "overwork"
+},
+"e4681-4": {
+"g": 1,
+"why": "worked day and night",
+"kind": "overwork"
+},
+"e4703-1": {
+"g": 2,
+"why": "crushed with stones",
+"kind": "pain"
+},
+"e4703-2": {
+"g": 2,
+"why": "forced fights, bruised",
+"kind": "pain"
+},
+"e4703-3": {
+"g": 2,
+"why": "driven like ox",
+"kind": "overwork"
+},
+"e4703-4": {
+"g": 2,
+"why": "tormented on post",
+"kind": "punishment"
+},
+"e4710-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4719-1": {
+"g": 1,
+"why": "harmful prank",
+"kind": "pain"
+},
+"e4719-2": {
+"g": 1,
+"why": "teased",
+"kind": "humiliation"
+},
+"e4719-3": {
+"g": 2,
+"why": "starved",
+"kind": "hunger, cold or no rest"
+},
+"e4719-4": {
+"g": 1,
+"why": "worked without rest",
+"kind": "hunger, cold or no rest"
+},
+"e4721-4": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e4735-3": {
+"g": 1,
+"why": "painful collars",
+"kind": "pain"
+},
+"e4735-4": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e4739-1": {
+"g": 2,
+"why": "starved into obeying",
+"kind": "hunger, cold or no rest"
+},
+"e4739-2": {
+"g": 1,
+"why": "frightening collaring",
+"kind": "fear"
+},
+"e4739-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4742-1": {
+"g": 1,
+"why": "punished with work",
+"kind": "punishment"
+},
+"e4742-2": {
+"g": 1,
+"why": "overworked and frightened",
+"kind": "overwork"
+},
+"e4742-3": {
+"g": 1,
+"why": "working in fear",
+"kind": "fear"
+},
+"e4742-4": {
+"g": 1,
+"why": "punished as example",
+"kind": "punishment"
+},
+"e4746-2": {
+"g": 1,
+"why": "sister sold away",
+"kind": "parted or sold"
+},
+"e4758-2": {
+"g": 2,
+"why": "sick left untended",
+"kind": "neglect"
+},
+"e4761-1": {
+"g": 2,
+"why": "branded",
+"kind": "pain"
+},
+"e4761-2": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e4761-3": {
+"g": 2,
+"why": "branding iron terror",
+"kind": "fear"
+},
+"e4761-4": {
+"g": 2,
+"why": "branding terror",
+"kind": "fear"
+},
+"e4768-1": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e4768-2": {
+"g": 2,
+"why": "thrown down stairs",
+"kind": "pain"
+},
+"e4768-3": {
+"g": 2,
+"why": "caged and starved",
+"kind": "hunger, cold or no rest"
+},
+"e4768-4": {
+"g": 2,
+"why": "chained standing",
+"kind": "hunger, cold or no rest"
+},
+"e4786-3": {
+"g": 1,
+"why": "left without food",
+"kind": "hunger, cold or no rest"
+},
+"e4792-1": {
+"g": 2,
+"why": "stone around neck",
+"kind": "punishment"
+},
+"e4792-2": {
+"g": 2,
+"why": "food taken, taunted",
+"kind": "humiliation"
+},
+"e4792-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4792-4": {
+"g": 2,
+"why": "sadistic ice water",
+"kind": "hunger, cold or no rest"
+},
+"e4796-2": {
+"g": 1,
+"why": "shown off",
+"kind": "humiliation"
+},
+"e4796-4": {
+"g": 1,
+"why": "spellbound forced labor",
+"kind": "mind control"
+},
+"e4803-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4803-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4811-1": {
+"g": 2,
+"why": "whipped, mind controlled",
+"kind": "mind control"
+},
+"e4811-2": {
+"g": 2,
+"why": "mind broken",
+"kind": "mind control"
+},
+"e4811-3": {
+"g": 1,
+"why": "mind held by magic",
+"kind": "mind control"
+},
+"e4811-4": {
+"g": 1,
+"why": "endangered by spell",
+"kind": "fear"
+},
+"e4814-4": {
+"g": 1,
+"why": "worked without rest",
+"kind": "hunger, cold or no rest"
+},
+"e4820-1": {
+"g": 1,
+"why": "dumped in pond",
+"kind": "humiliation"
+},
+"e4820-2": {
+"g": 1,
+"why": "chained in yard",
+"kind": "neglect"
+},
+"e4820-4": {
+"g": 2,
+"why": "ice water torment",
+"kind": "pain"
+},
+"e4828-3": {
+"g": 2,
+"why": "hot irons, whip",
+"kind": "pain"
+},
+"e4828-4": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e4831-2": {
+"g": 1,
+"why": "dragged out",
+"kind": "pain"
+},
+"e4831-4": {
+"g": 1,
+"why": "humiliating forced work",
+"kind": "humiliation"
+},
+"e4846-1": {
+"g": 1,
+"why": "mud in mouth",
+"kind": "humiliation"
+},
+"e4846-4": {
+"g": 1,
+"why": "hit with chain",
+"kind": "pain"
+},
+"e4849-3": {
+"g": 1,
+"why": "made to eat",
+"kind": "humiliation"
+},
+"e4849-4": {
+"g": 1,
+"why": "strained for bet",
+"kind": "overwork"
+},
+"e4863-4": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e4867-1": {
+"g": 1,
+"why": "frightened on purpose",
+"kind": "fear"
+},
+"e4868-1": {
+"g": 2,
+"why": "torture implied",
+"kind": "pain"
+},
+"e4868-2": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e4883-1": {
+"g": 1,
+"why": "villagers chained",
+"kind": "punishment"
+},
+"e4884-1": {
+"g": 1,
+"why": "overworked in rain",
+"kind": "overwork"
+},
+"e4884-2": {
+"g": 1,
+"why": "left unfed",
+"kind": "hunger, cold or no rest"
+},
+"e4884-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e4884-4": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e4911-4": {
+"g": 1,
+"why": "hungry, fed burnt",
+"kind": "hunger, cold or no rest"
+},
+"e4913-1": {
+"g": 2,
+"why": "tormented",
+"kind": "pain"
+},
+"e4913-2": {
+"g": 2,
+"why": "deliberate torment",
+"kind": "pain"
+},
+"e4913-3": {
+"g": 1,
+"why": "cruel scare",
+"kind": "fear"
+},
+"e4913-4": {
+"g": 1,
+"why": "hunted and frightened",
+"kind": "fear"
+},
+"e4915-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e4920-1": {
+"g": 1,
+"why": "keepsakes sold",
+"kind": "parted or sold"
+},
+"e4926-2": {
+"g": 1,
+"why": "shoes taken",
+"kind": "humiliation"
+},
+"e4926-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e4926-4": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e4930-1": {
+"g": 1,
+"why": "mocked and sold",
+"kind": "parted or sold"
+},
+"e4930-2": {
+"g": 1,
+"why": "sold to enemies",
+"kind": "parted or sold"
+},
+"e4930-3": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"e4966-4": {
+"g": 1,
+"why": "chained forced labour",
+"kind": "overwork"
+},
+"e4973-2": {
+"g": 1,
+"why": "medicine withheld",
+"kind": "neglect"
+},
+"e4977-1": {
+"g": 1,
+"why": "used for punches",
+"kind": "pain"
+},
+"e4977-2": {
+"g": 2,
+"why": "beaten in training",
+"kind": "pain"
+},
+"e4977-3": {
+"g": 1,
+"why": "thrown repeatedly",
+"kind": "pain"
+},
+"e4977-4": {
+"g": 1,
+"why": "hit for practice",
+"kind": "pain"
+},
+"e4983-3": {
+"g": 1,
+"why": "punished by mistake",
+"kind": "punishment"
+},
+"e4993-2": {
+"g": 1,
+"why": "frightened by trick",
+"kind": "fear"
+},
+"e4999-2": {
+"g": 1,
+"why": "chained and dragged",
+"kind": "pain"
+},
+"e5004-3": {
+"g": 1,
+"why": "driven through storm",
+"kind": "other"
+},
+"e5007-3": {
+"g": 1,
+"why": "hauled to work",
+"kind": "overwork"
+},
+"e5007-4": {
+"g": 1,
+"why": "intimidated",
+"kind": "fear"
+},
+"e5032-4": {
+"g": 1,
+"why": "lasting fear",
+"kind": "fear"
+},
+"e5034-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e5039-1": {
+"g": 2,
+"why": "deliberately left freezing",
+"kind": "hunger, cold or no rest"
+},
+"e5039-2": {
+"g": 2,
+"why": "threatened",
+"kind": "fear"
+},
+"e5039-3": {
+"g": 2,
+"why": "threats isolate her",
+"kind": "parted or sold"
+},
+"e5039-4": {
+"g": 1,
+"why": "bullied into work",
+"kind": "overwork"
+},
+"e5052-3": {
+"g": 1,
+"why": "intimidated",
+"kind": "fear"
+},
+"e5056-1": {
+"g": 1,
+"why": "toyed with",
+"kind": "humiliation"
+},
+"e5056-2": {
+"g": 1,
+"why": "left in dread",
+"kind": "fear"
+},
+"e5056-3": {
+"g": 1,
+"why": "unfairly chained",
+"kind": "punishment"
+},
+"e5056-4": {
+"g": 1,
+"why": "locked up",
+"kind": "punishment"
+},
+"e5059-3": {
+"g": 1,
+"why": "insulted by mercs",
+"kind": "humiliation"
+},
+"e5063-2": {
+"g": 1,
+"why": "underfed",
+"kind": "hunger, cold or no rest"
+},
+"e5063-3": {
+"g": 1,
+"why": "worked all night",
+"kind": "overwork"
+},
+"e5093-2": {
+"g": 1,
+"why": "food taken",
+"kind": "other"
+},
+"e5094-2": {
+"g": 2,
+"why": "irons cut deep",
+"kind": "pain"
+},
+"e5094-4": {
+"g": 2,
+"why": "run down deliberately",
+"kind": "pain"
+},
+"e5103-3": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e5105-2": {
+"g": 2,
+"why": "kicked",
+"kind": "pain"
+},
+"e5105-3": {
+"g": 1,
+"why": "guards shouting",
+"kind": "fear"
+},
+"e5112-1": {
+"g": 1,
+"why": "tormented for fun",
+"kind": "pain"
+},
+"e5112-2": {
+"g": 1,
+"why": "made to beg",
+"kind": "humiliation"
+},
+"e5112-3": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e5112-4": {
+"g": 2,
+"why": "scared with knife",
+"kind": "fear"
+},
+"e5116-2": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e5116-4": {
+"g": 1,
+"why": "insulted",
+"kind": "humiliation"
+},
+"e5151-1": {
+"g": 1,
+"why": "scared by lie",
+"kind": "fear"
+},
+"e5151-2": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e5151-3": {
+"g": 1,
+"why": "frightened by lie",
+"kind": "fear"
+},
+"e5151-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e5163-1": {
+"g": 1,
+"why": "feared punishment",
+"kind": "fear"
+},
+"e5163-2": {
+"g": 1,
+"why": "punished with stones",
+"kind": "punishment"
+},
+"e5163-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e5164-1": {
+"g": 1,
+"why": "food taken away",
+"kind": "other"
+},
+"e5164-2": {
+"g": 1,
+"why": "denied food",
+"kind": "hunger, cold or no rest"
+},
+"e5164-3": {
+"g": 2,
+"why": "starved three days",
+"kind": "hunger, cold or no rest"
+},
+"e5168-1": {
+"g": 1,
+"why": "knife target",
+"kind": "fear"
+},
+"e5168-2": {
+"g": 1,
+"why": "lent to shouter",
+"kind": "parted or sold"
+},
+"e5168-3": {
+"g": 1,
+"why": "threatened with knife",
+"kind": "fear"
+},
+"e5168-4": {
+"g": 1,
+"why": "snake to scare",
+"kind": "fear"
+},
+"e5183-1": {
+"g": 1,
+"why": "neglected while ill",
+"kind": "neglect"
+},
+"e5183-2": {
+"g": 2,
+"why": "sores neglected for weeks",
+"kind": "neglect"
+},
+"e5183-3": {
+"g": 1,
+"why": "neglected",
+"kind": "neglect"
+},
+"e5183-4": {
+"g": 1,
+"why": "lice neglected",
+"kind": "neglect"
+},
+"e5213-1": {
+"g": 1,
+"why": "spell control",
+"kind": "mind control"
+},
+"e5213-2": {
+"g": 1,
+"why": "spell erases self",
+"kind": "mind control"
+},
+"e5213-3": {
+"g": 1,
+"why": "neglected in rain",
+"kind": "neglect"
+},
+"e5213-4": {
+"g": 1,
+"why": "harmful spell",
+"kind": "mind control"
+},
+"e5216-3": {
+"g": 1,
+"why": "forced to overwork",
+"kind": "overwork"
+},
+"e5234-1": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e5234-2": {
+"g": 1,
+"why": "frightened",
+"kind": "fear"
+},
+"e5234-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e5234-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e5268-3": {
+"g": 1,
+"why": "spell forced labour",
+"kind": "mind control"
+},
+"e5268-4": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e5271-1": {
+"g": 1,
+"why": "sent into cold",
+"kind": "hunger, cold or no rest"
+},
+"e5271-4": {
+"g": 1,
+"why": "hungry, driven hard",
+"kind": "overwork"
+},
+"e5286-2": {
+"g": 2,
+"why": "prisoners burned",
+"kind": "pain"
+},
+"e5305-2": {
+"g": 2,
+"why": "denied water",
+"kind": "hunger, cold or no rest"
+},
+"e5310-1": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e5310-3": {
+"g": 1,
+"why": "frightened by guard",
+"kind": "fear"
+},
+"e5312-2": {
+"g": 1,
+"why": "fear of guards",
+"kind": "fear"
+},
+"e5312-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e5312-4": {
+"g": 1,
+"why": "fears the whip",
+"kind": "fear"
+},
+"e5313-1": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e5313-3": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e5313-4": {
+"g": 2,
+"why": "chained, food withheld",
+"kind": "hunger, cold or no rest"
+},
+"e5318-3": {
+"g": 2,
+"why": "past whipping",
+"kind": "punishment"
+},
+"e5326-3": {
+"g": 2,
+"why": "used as shield",
+"kind": "pain"
+},
+"e5331-1": {
+"g": 1,
+"why": "underfed",
+"kind": "hunger, cold or no rest"
+},
+"e5331-2": {
+"g": 1,
+"why": "forced salty food",
+"kind": "other"
+},
+"e5331-4": {
+"g": 1,
+"why": "forced bad food",
+"kind": "other"
+},
+"e5334-1": {
+"g": 1,
+"why": "hunger exploited",
+"kind": "other"
+},
+"e5334-2": {
+"g": 1,
+"why": "denied rest",
+"kind": "hunger, cold or no rest"
+},
+"e5334-4": {
+"g": 1,
+"why": "whip threat",
+"kind": "fear"
+},
+"e5341-4": {
+"g": 2,
+"why": "kept in pigsty",
+"kind": "humiliation"
+},
+"e5355-1": {
+"g": 1,
+"why": "frightened by deaths",
+"kind": "fear"
+},
+"e5355-4": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e5372-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e5372-4": {
+"g": 1,
+"why": "chained for days",
+"kind": "neglect"
+},
+"e5445-1": {
+"g": 1,
+"why": "scared with whip",
+"kind": "fear"
+},
+"e5446-3": {
+"g": 2,
+"why": "harnessed to sledge",
+"kind": "overwork"
+},
+"e5446-4": {
+"g": 1,
+"why": "led like beast",
+"kind": "humiliation"
+},
+"e5455-2": {
+"g": 1,
+"why": "broken to collar",
+"kind": "mind control"
+},
+"e5472-1": {
+"g": 2,
+"why": "beating sick thrall",
+"kind": "pain"
+},
+"e5472-2": {
+"g": 1,
+"why": "fear of whip",
+"kind": "fear"
+},
+"e5472-4": {
+"g": 1,
+"why": "belled like cattle",
+"kind": "humiliation"
+},
+"e5477-1": {
+"g": 1,
+"why": "humiliation enjoyed",
+"kind": "humiliation"
+},
+"e5525-3": {
+"g": 1,
+"why": "sent out wounded",
+"kind": "neglect"
+},
+"e5584-3": {
+"g": 1,
+"why": "son taken away",
+"kind": "parted or sold"
+},
+"e5605-1": {
+"g": 1,
+"why": "mind controlled",
+"kind": "mind control"
+},
+"e5605-2": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e5605-3": {
+"g": 1,
+"why": "spell-controlled",
+"kind": "mind control"
+},
+"e5605-4": {
+"g": 1,
+"why": "mind controlled",
+"kind": "mind control"
+},
+"e5606-1": {
+"g": 1,
+"why": "mind controlled",
+"kind": "mind control"
+},
+"e5606-3": {
+"g": 1,
+"why": "mind control",
+"kind": "mind control"
+},
+"e5606-4": {
+"g": 1,
+"why": "spell control",
+"kind": "mind control"
+},
+"e5670-2": {
+"g": 1,
+"why": "captive frightened",
+"kind": "fear"
+},
+"e5710-2": {
+"g": 1,
+"why": "name taken away",
+"kind": "humiliation"
+},
+"e5710-3": {
+"g": 1,
+"why": "caged as punishment",
+"kind": "punishment"
+},
+"e5759-2": {
+"g": 1,
+"why": "blistered without gloves",
+"kind": "overwork"
+},
+"e5759-3": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"e5759-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e5760-1": {
+"g": 1,
+"why": "left to fall",
+"kind": "neglect"
+},
+"e5760-2": {
+"g": 1,
+"why": "no supper, sleepless",
+"kind": "hunger, cold or no rest"
+},
+"e5760-3": {
+"g": 2,
+"why": "whipping, deliberate injury",
+"kind": "pain"
+},
+"e5760-4": {
+"g": 1,
+"why": "deliberately not warned",
+"kind": "neglect"
+},
+"e5764-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e5764-2": {
+"g": 2,
+"why": "caned",
+"kind": "punishment"
+},
+"e5764-3": {
+"g": 1,
+"why": "locked in cell",
+"kind": "punishment"
+},
+"e5764-4": {
+"g": 2,
+"why": "knelt on gravel",
+"kind": "pain"
+},
+"e5765-2": {
+"g": 1,
+"why": "laughed at, neglected",
+"kind": "neglect"
+},
+"e5766-1": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e5766-4": {
+"g": 1,
+"why": "ordered into danger",
+"kind": "fear"
+},
+"e5767-1": {
+"g": 1,
+"why": "cold, overworked",
+"kind": "overwork"
+},
+"e5767-2": {
+"g": 1,
+"why": "extra work penalty",
+"kind": "punishment"
+},
+"e5767-4": {
+"g": 1,
+"why": "old man overworked",
+"kind": "overwork"
+},
+"e5768-1": {
+"g": 2,
+"why": "deliberately terrorised",
+"kind": "fear"
+},
+"e5768-2": {
+"g": 2,
+"why": "forced cruel choice",
+"kind": "fear"
+},
+"e5768-3": {
+"g": 2,
+"why": "terrorised",
+"kind": "fear"
+},
+"e5768-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e5771-4": {
+"g": 1,
+"why": "fears punishment",
+"kind": "fear"
+},
+"e5772-4": {
+"g": 1,
+"why": "locked up",
+"kind": "punishment"
+},
+"e5784-2": {
+"g": 2,
+"why": "chained out overnight",
+"kind": "hunger, cold or no rest"
+},
+"e5800-2": {
+"g": 1,
+"why": "shoulders rubbed raw",
+"kind": "pain"
+},
+"e5807-4": {
+"g": 1,
+"why": "punished daily",
+"kind": "punishment"
+},
+"e5811-2": {
+"g": 1,
+"why": "frightened in chains",
+"kind": "fear"
+},
+"e5815-3": {
+"g": 1,
+"why": "lost her family",
+"kind": "parted or sold"
+},
+"e5828-3": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e5832-4": {
+"g": 1,
+"why": "dragged by slavers",
+"kind": "other"
+},
+"e5849-1": {
+"g": 1,
+"why": "collar rubbed raw",
+"kind": "pain"
+},
+"e5849-4": {
+"g": 2,
+"why": "hit with stick",
+"kind": "pain"
+},
+"e5870-2": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e5870-3": {
+"g": 1,
+"why": "despair in cell",
+"kind": "fear"
+},
+"e5876-2": {
+"g": 1,
+"why": "sisters kept apart",
+"kind": "parted or sold"
+},
+"e5882-3": {
+"g": 1,
+"why": "parted from sister",
+"kind": "parted or sold"
+},
+"e5885-1": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"e5885-4": {
+"g": 1,
+"why": "parting threatened",
+"kind": "parted or sold"
+},
+"e5890-1": {
+"g": 1,
+"why": "worked barefoot",
+"kind": "overwork"
+},
+"e5890-4": {
+"g": 1,
+"why": "lost supper",
+"kind": "hunger, cold or no rest"
+},
+"e5907-3": {
+"g": 1,
+"why": "no bunk",
+"kind": "hunger, cold or no rest"
+},
+"e5916-1": {
+"g": 1,
+"why": "denied supper",
+"kind": "hunger, cold or no rest"
+},
+"e5916-3": {
+"g": 1,
+"why": "chained as punishment",
+"kind": "punishment"
+},
+"e5916-4": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e5926-4": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e5946-2": {
+"g": 1,
+"why": "locked up",
+"kind": "punishment"
+},
+"e5947-1": {
+"g": 1,
+"why": "past jail fear",
+"kind": "fear"
+},
+"e5947-2": {
+"g": 1,
+"why": "lasting fear",
+"kind": "fear"
+},
+"e5952-3": {
+"g": 1,
+"why": "locked up, punished",
+"kind": "punishment"
+},
+"e5963-3": {
+"g": 1,
+"why": "denied soap",
+"kind": "neglect"
+},
+"e5964-4": {
+"g": 1,
+"why": "denied a taste",
+"kind": "hunger, cold or no rest"
+},
+"e5967-1": {
+"g": 1,
+"why": "lightly punished",
+"kind": "punishment"
+},
+"e5967-2": {
+"g": 2,
+"why": "chained in rain",
+"kind": "hunger, cold or no rest"
+},
+"e5971-1": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e5979-1": {
+"g": 1,
+"why": "painful tight collar",
+"kind": "pain"
+},
+"e5979-2": {
+"g": 1,
+"why": "ring taken",
+"kind": "humiliation"
+},
+"e5979-3": {
+"g": 1,
+"why": "left in draft",
+"kind": "hunger, cold or no rest"
+},
+"e5992-3": {
+"g": 1,
+"why": "parted from sister",
+"kind": "parted or sold"
+},
+"e5999-3": {
+"g": 1,
+"why": "belonging taken",
+"kind": "humiliation"
+},
+"e6000-1": {
+"g": 1,
+"why": "pain ignored",
+"kind": "neglect"
+},
+"e6001-1": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e6001-2": {
+"g": 1,
+"why": "trained to stand",
+"kind": "humiliation"
+},
+"e6001-3": {
+"g": 1,
+"why": "worn out serving",
+"kind": "overwork"
+},
+"e6004-3": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"e6007-3": {
+"g": 1,
+"why": "son for sale",
+"kind": "parted or sold"
+},
+"e6016-1": {
+"g": 1,
+"why": "doused with slops",
+"kind": "humiliation"
+},
+"e6016-4": {
+"g": 1,
+"why": "shunned for stink",
+"kind": "humiliation"
+},
+"e6031-1": {
+"g": 1,
+"why": "deprived of sun",
+"kind": "neglect"
+},
+"e6031-2": {
+"g": 1,
+"why": "painful collar neglected",
+"kind": "neglect"
+},
+"e6038-3": {
+"g": 1,
+"why": "sold from brother",
+"kind": "parted or sold"
+},
+"e6041-2": {
+"g": 1,
+"why": "burn hushed up",
+"kind": "neglect"
+},
+"e6046-1": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6046-4": {
+"g": 1,
+"why": "water grudged",
+"kind": "hunger, cold or no rest"
+},
+"e6053-2": {
+"g": 1,
+"why": "badge taken",
+"kind": "humiliation"
+},
+"e6053-4": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6058-2": {
+"g": 1,
+"why": "doll taken away",
+"kind": "other"
+},
+"e6058-3": {
+"g": 1,
+"why": "tormented with nettles",
+"kind": "pain"
+},
+"e6071-1": {
+"g": 1,
+"why": "bedding stolen",
+"kind": "hunger, cold or no rest"
+},
+"e6071-2": {
+"g": 1,
+"why": "kept awake",
+"kind": "hunger, cold or no rest"
+},
+"e6071-4": {
+"g": 1,
+"why": "shoes thrown",
+"kind": "pain"
+},
+"e6075-2": {
+"g": 1,
+"why": "master's mark",
+"kind": "humiliation"
+},
+"e6089-4": {
+"g": 1,
+"why": "neglected, wet clothes",
+"kind": "neglect"
+},
+"e6092-1": {
+"g": 1,
+"why": "left without water",
+"kind": "hunger, cold or no rest"
+},
+"e6099-1": {
+"g": 1,
+"why": "kicked awake",
+"kind": "pain"
+},
+"e6099-2": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6099-3": {
+"g": 1,
+"why": "scared for fun",
+"kind": "fear"
+},
+"e6112-2": {
+"g": 1,
+"why": "punished daily",
+"kind": "punishment"
+},
+"e6112-4": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e6113-2": {
+"g": 1,
+"why": "shunned for scars",
+"kind": "humiliation"
+},
+"e6125-1": {
+"g": 1,
+"why": "spell-bound toil",
+"kind": "mind control"
+},
+"e6125-2": {
+"g": 1,
+"why": "bewitched",
+"kind": "mind control"
+},
+"e6125-3": {
+"g": 1,
+"why": "bewitched",
+"kind": "mind control"
+},
+"e6136-1": {
+"g": 1,
+"why": "chain chafed raw",
+"kind": "pain"
+},
+"e6136-3": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6142-3": {
+"g": 1,
+"why": "keepsake taken",
+"kind": "parted or sold"
+},
+"e6172-1": {
+"g": 1,
+"why": "partner sold away",
+"kind": "parted or sold"
+},
+"e6177-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e6183-1": {
+"g": 1,
+"why": "neglected quarters",
+"kind": "neglect"
+},
+"e6194-1": {
+"g": 1,
+"why": "expected a beating",
+"kind": "fear"
+},
+"e6194-4": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"e6196-1": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e6197-3": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6233-2": {
+"g": 1,
+"why": "sisters sold apart",
+"kind": "parted or sold"
+},
+"e6237-1": {
+"g": 1,
+"why": "shunned",
+"kind": "humiliation"
+},
+"e6237-3": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"e6237-4": {
+"g": 1,
+"why": "pushed around",
+"kind": "pain"
+},
+"e6241-3": {
+"g": 1,
+"why": "worked like beast",
+"kind": "overwork"
+},
+"e6241-4": {
+"g": 1,
+"why": "collar marks",
+"kind": "pain"
+},
+"e6250-1": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6253-3": {
+"g": 1,
+"why": "family parted",
+"kind": "other"
+},
+"e6264-2": {
+"g": 1,
+"why": "laughed at",
+"kind": "humiliation"
+},
+"e6272-2": {
+"g": 1,
+"why": "punished for howling",
+"kind": "punishment"
+},
+"e6274-3": {
+"g": 2,
+"why": "abandoned in desert",
+"kind": "neglect"
+},
+"e6276-1": {
+"g": 1,
+"why": "called a coward",
+"kind": "humiliation"
+},
+"e6276-2": {
+"g": 1,
+"why": "parted from mother",
+"kind": "parted or sold"
+},
+"e6285-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e6297-4": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6299-3": {
+"g": 1,
+"why": "punished",
+"kind": "punishment"
+},
+"e6306-2": {
+"g": 1,
+"why": "slept on floor",
+"kind": "hunger, cold or no rest"
+},
+"e6306-3": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"e6306-4": {
+"g": 1,
+"why": "denied a bunk",
+"kind": "hunger, cold or no rest"
+},
+"e6308-4": {
+"g": 2,
+"why": "beaten",
+"kind": "pain"
+},
+"e6312-2": {
+"g": 1,
+"why": "overworked, raw shoulders",
+"kind": "overwork"
+},
+"e6328-2": {
+"g": 1,
+"why": "neglected sore neck",
+"kind": "neglect"
+},
+"e6329-3": {
+"g": 1,
+"why": "sent into plague",
+"kind": "fear"
+},
+"e6338-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e6342-1": {
+"g": 1,
+"why": "pot smashed",
+"kind": "punishment"
+},
+"e6342-4": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6344-4": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6365-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e6365-3": {
+"g": 1,
+"why": "locked up, punished",
+"kind": "punishment"
+},
+"e6366-1": {
+"g": 1,
+"why": "nearly abandoned",
+"kind": "neglect"
+},
+"e6366-2": {
+"g": 2,
+"why": "left to die",
+"kind": "neglect"
+},
+"e6366-3": {
+"g": 1,
+"why": "sold to mine",
+"kind": "parted or sold"
+},
+"e6379-1": {
+"g": 1,
+"why": "put in stocks",
+"kind": "punishment"
+},
+"e6379-2": {
+"g": 1,
+"why": "threatened parting",
+"kind": "parted or sold"
+},
+"e6379-3": {
+"g": 1,
+"why": "keepsake thrown away",
+"kind": "parted or sold"
+},
+"e6392-1": {
+"g": 1,
+"why": "no supper",
+"kind": "hunger, cold or no rest"
+},
+"e6392-3": {
+"g": 1,
+"why": "made to stand",
+"kind": "hunger, cold or no rest"
+},
+"e6392-4": {
+"g": 1,
+"why": "punished, sky blocked",
+"kind": "punishment"
+},
+"e6397-2": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6397-3": {
+"g": 1,
+"why": "made to stoop",
+"kind": "humiliation"
+},
+"e6403-1": {
+"g": 1,
+"why": "punishment labour",
+"kind": "punishment"
+},
+"e6403-2": {
+"g": 1,
+"why": "tally scrubbed off",
+"kind": "punishment"
+},
+"e6403-3": {
+"g": 1,
+"why": "hair cut off",
+"kind": "humiliation"
+},
+"e6403-4": {
+"g": 2,
+"why": "tied in sun",
+"kind": "punishment"
+},
+"e6418-1": {
+"g": 1,
+"why": "threatened with sword",
+"kind": "fear"
+},
+"e6420-4": {
+"g": 1,
+"why": "left in rags",
+"kind": "neglect"
+},
+"e6422-1": {
+"g": 1,
+"why": "whistled at",
+"kind": "humiliation"
+},
+"e6422-2": {
+"g": 1,
+"why": "stared at",
+"kind": "humiliation"
+},
+"e6444-2": {
+"g": 1,
+"why": "hands worked raw",
+"kind": "overwork"
+},
+"e6445-1": {
+"g": 1,
+"why": "past food snatching",
+"kind": "hunger, cold or no rest"
+},
+"e6452-2": {
+"g": 1,
+"why": "comb taken",
+"kind": "humiliation"
+},
+"e6469-1": {
+"g": 1,
+"why": "punished lightly",
+"kind": "punishment"
+},
+"e6474-1": {
+"g": 1,
+"why": "stared at",
+"kind": "humiliation"
+},
+"e6474-3": {
+"g": 1,
+"why": "stared at",
+"kind": "humiliation"
+},
+"e6488-2": {
+"g": 1,
+"why": "distressed by lockup",
+"kind": "fear"
+},
+"e6491-3": {
+"g": 1,
+"why": "burdened by chain",
+"kind": "pain"
+},
+"e6491-4": {
+"g": 1,
+"why": "scolded and frightened",
+"kind": "fear"
+},
+"e6497-2": {
+"g": 1,
+"why": "went hungry",
+"kind": "hunger, cold or no rest"
+},
+"e6501-1": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"e6518-1": {
+"g": 1,
+"why": "supper taken",
+"kind": "hunger, cold or no rest"
+},
+"e6518-4": {
+"g": 1,
+"why": "buckets kicked over",
+"kind": "humiliation"
+},
+"e6542-2": {
+"g": 1,
+"why": "stolen and caged",
+"kind": "parted or sold"
+},
+"e6603-2": {
+"g": 1,
+"why": "chained on display",
+"kind": "humiliation"
+},
+"e6621-3": {
+"g": 1,
+"why": "scared by dog",
+"kind": "fear"
+},
+"e6622-2": {
+"g": 1,
+"why": "punished all night",
+"kind": "punishment"
+},
+"e6623-1": {
+"g": 2,
+"why": "sent to galley",
+"kind": "overwork"
+},
+"e6624-2": {
+"g": 1,
+"why": "frightened into obedience",
+"kind": "fear"
+},
+"e6624-3": {
+"g": 1,
+"why": "voice controls captives",
+"kind": "mind control"
+},
+"e6624-4": {
+"g": 1,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"e6625-1": {
+"g": 1,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"e6625-2": {
+"g": 1,
+"why": "magically forced kneeling",
+"kind": "mind control"
+},
+"e6625-4": {
+"g": 1,
+"why": "dragged back, cowed",
+"kind": "fear"
+},
+"e6650-3": {
+"g": 1,
+"why": "hunger used",
+"kind": "other"
+},
+"e6651-2": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"e6655-1": {
+"g": 1,
+"why": "scared on purpose",
+"kind": "fear"
+},
+"e6655-3": {
+"g": 1,
+"why": "intimidated",
+"kind": "fear"
+},
+"e6655-4": {
+"g": 2,
+"why": "torture and terror",
+"kind": "pain"
+},
+"e6656-1": {
+"g": 2,
+"why": "tortured into confessing",
+"kind": "pain"
+},
+"e6656-2": {
+"g": 1,
+"why": "frightened for use",
+"kind": "fear"
+},
+"e6656-3": {
+"g": 1,
+"why": "frightening tooth pulling",
+"kind": "fear"
+},
+"e6657-1": {
+"g": 2,
+"why": "tortured",
+"kind": "pain"
+},
+"e6657-2": {
+"g": 1,
+"why": "frightened with snakes",
+"kind": "fear"
+},
+"e6657-3": {
+"g": 2,
+"why": "torture",
+"kind": "pain"
+},
+"e6658-1": {
+"g": 2,
+"why": "torturers at work",
+"kind": "pain"
+},
+"e6658-2": {
+"g": 2,
+"why": "terrorised",
+"kind": "fear"
+},
+"e6658-4": {
+"g": 1,
+"why": "chained, howling",
+"kind": "pain"
+},
+"e6659-1": {
+"g": 1,
+"why": "chained, terrified",
+"kind": "fear"
+},
+"e6659-2": {
+"g": 2,
+"why": "torture room terror",
+"kind": "fear"
+},
+"e6659-4": {
+"g": 2,
+"why": "nightmare terror",
+"kind": "fear"
+},
+"e6665-1": {
+"g": 1,
+"why": "veiled threat",
+"kind": "fear"
+},
+"e6665-2": {
+"g": 1,
+"why": "implied threat",
+"kind": "fear"
+},
+"e6665-3": {
+"g": 1,
+"why": "punished",
+"kind": "punishment"
+},
+"e6666-1": {
+"g": 1,
+"why": "threatened with whipping",
+"kind": "fear"
+},
+"e6666-2": {
+"g": 2,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"e6666-3": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"e6666-4": {
+"g": 2,
+"why": "whipping",
+"kind": "pain"
+},
+"e6667-1": {
+"g": 2,
+"why": "whip and pillories",
+"kind": "punishment"
+},
+"e6667-2": {
+"g": 1,
+"why": "locked in pillories",
+"kind": "punishment"
+},
+"e6667-3": {
+"g": 1,
+"why": "locked in pillory",
+"kind": "punishment"
+},
+"e6667-4": {
+"g": 1,
+"why": "whip as threat",
+"kind": "fear"
+},
+"e6668-1": {
+"g": 1,
+"why": "thralls frightened",
+"kind": "fear"
+},
+"e6668-3": {
+"g": 2,
+"why": "whip threat",
+"kind": "fear"
+},
+"e6669-3": {
+"g": 2,
+"why": "dead whipped",
+"kind": "punishment"
+},
+"e6683-3": {
+"g": 1,
+"why": "gagged",
+"kind": "punishment"
+},
+"e6685-3": {
+"g": 1,
+"why": "turned into pigs",
+"kind": "humiliation"
+},
+"e6716-1": {
+"g": 2,
+"why": "breaking will, sleepless",
+"kind": "hunger, cold or no rest"
+},
+"e6717-2": {
+"g": 2,
+"why": "dark cell, starving",
+"kind": "hunger, cold or no rest"
+},
+"e6740-3": {
+"g": 1,
+"why": "chained as punishment",
+"kind": "punishment"
+},
+"e6741-3": {
+"g": 1,
+"why": "pupils cursed weak",
+"kind": "mind control"
+},
+"e6743-1": {
+"g": 2,
+"why": "torture played lightly",
+"kind": "pain"
+},
+"e6743-2": {
+"g": 2,
+"why": "torture room",
+"kind": "pain"
+},
+"e6743-4": {
+"g": 2,
+"why": "torture",
+"kind": "pain"
+},
+"e6744-1": {
+"g": 2,
+"why": "torture screams",
+"kind": "pain"
+},
+"e6744-3": {
+"g": 2,
+"why": "torture implied",
+"kind": "pain"
+},
+"e6751-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e6751-2": {
+"g": 2,
+"why": "whipping yard punishment",
+"kind": "punishment"
+},
+"e6751-3": {
+"g": 2,
+"why": "whipping",
+"kind": "pain"
+},
+"e6751-4": {
+"g": 2,
+"why": "routine whipping",
+"kind": "punishment"
+},
+"e6752-1": {
+"g": 2,
+"why": "whipping yard",
+"kind": "punishment"
+},
+"e6752-2": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e6752-3": {
+"g": 1,
+"why": "thrall pilloried",
+"kind": "punishment"
+},
+"e6752-4": {
+"g": 1,
+"why": "routine punishment",
+"kind": "punishment"
+},
+"e6753-1": {
+"g": 2,
+"why": "whipping",
+"kind": "pain"
+},
+"e6753-2": {
+"g": 2,
+"why": "routine whipping",
+"kind": "punishment"
+},
+"e6753-3": {
+"g": 2,
+"why": "whipping implied",
+"kind": "pain"
+},
+"e6754-1": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e6754-2": {
+"g": 2,
+"why": "whipping",
+"kind": "pain"
+},
+"e6754-4": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"e6796-3": {
+"g": 1,
+"why": "caged in cold",
+"kind": "hunger, cold or no rest"
+},
+"e6892-4": {
+"g": 1,
+"why": "carried off",
+"kind": "parted or sold"
+},
+"e6936-1": {
+"g": 1,
+"why": "spell control",
+"kind": "mind control"
+},
+"e6936-2": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e6936-3": {
+"g": 1,
+"why": "spell-controlled",
+"kind": "mind control"
+},
+"e6936-4": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e6948-2": {
+"g": 1,
+"why": "dragged off",
+"kind": "other"
+},
+"e6970-1": {
+"g": 1,
+"why": "spell control",
+"kind": "mind control"
+},
+"e6970-2": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"e6970-4": {
+"g": 1,
+"why": "spells on thralls",
+"kind": "mind control"
+},
+"e6982-2": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"e7033-4": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"e7053-4": {
+"g": 1,
+"why": "thousands caged",
+"kind": "neglect"
+},
+"n0021-2": {
+"g": 1,
+"why": "ashamed of collar",
+"kind": "humiliation"
+},
+"n0021-5": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"n0021-8": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"n0021-11": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"n0021-12": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"n0062-4": {
+"g": 1,
+"why": "taken away afraid",
+"kind": "parted or sold"
+},
+"n0062-6": {
+"g": 1,
+"why": "dragged away",
+"kind": "pain"
+},
+"n0062-9": {
+"g": 1,
+"why": "treated as nameless",
+"kind": "humiliation"
+},
+"n0062-10": {
+"g": 1,
+"why": "left barefoot",
+"kind": "neglect"
+},
+"n0062-11": {
+"g": 1,
+"why": "chained after fleeing",
+"kind": "punishment"
+},
+"n0062-12": {
+"g": 1,
+"why": "sold, hopes crushed",
+"kind": "parted or sold"
+},
+"n0062-13": {
+"g": 1,
+"why": "chain shortened",
+"kind": "punishment"
+},
+"n0062-15": {
+"g": 1,
+"why": "sold away, despairing",
+"kind": "parted or sold"
+},
+"n0062-17": {
+"g": 1,
+"why": "left in rain",
+"kind": "hunger, cold or no rest"
+},
+"n0062-18": {
+"g": 1,
+"why": "sold, hiding fear",
+"kind": "parted or sold"
+},
+"n0062-20": {
+"g": 1,
+"why": "confined and sold",
+"kind": "parted or sold"
+},
+"n0076-2": {
+"g": 1,
+"why": "forgotten in yard",
+"kind": "neglect"
+},
+"n0101-8": {
+"g": 1,
+"why": "parted from family",
+"kind": "parted or sold"
+},
+"n0231-1": {
+"g": 1,
+"why": "no supper",
+"kind": "hunger, cold or no rest"
+},
+"n0360-1": {
+"g": 1,
+"why": "humiliated",
+"kind": "humiliation"
+},
+"n0406-1": {
+"g": 1,
+"why": "collared while terrified",
+"kind": "fear"
+},
+"n0446-1": {
+"g": 1,
+"why": "pain played lightly",
+"kind": "pain"
+},
+"n0465-2": {
+"g": 1,
+"why": "dangerous joke",
+"kind": "fear"
+},
+"n0497-1": {
+"g": 1,
+"why": "hopeless, collared",
+"kind": "fear"
+},
+"n0497-2": {
+"g": 1,
+"why": "lost all hope",
+"kind": "fear"
+},
+"n0534-1": {
+"g": 1,
+"why": "dragged by chain",
+"kind": "pain"
+},
+"n0534-2": {
+"g": 1,
+"why": "supper threatened",
+"kind": "hunger, cold or no rest"
+},
+"n0576-1": {
+"g": 2,
+"why": "mind emptied",
+"kind": "mind control"
+},
+"n0576-2": {
+"g": 1,
+"why": "spell-controlled",
+"kind": "mind control"
+},
+"n0584-1": {
+"g": 1,
+"why": "spell controlled",
+"kind": "mind control"
+},
+"n0615-1": {
+"g": 1,
+"why": "neglected and watched",
+"kind": "neglect"
+},
+"n0696-2": {
+"g": 1,
+"why": "stared at",
+"kind": "humiliation"
+},
+"n0703-1": {
+"g": 1,
+"why": "punishment labour",
+"kind": "punishment"
+},
+"n0705-2": {
+"g": 1,
+"why": "shunned at supper",
+"kind": "humiliation"
+},
+"n0768-1": {
+"g": 1,
+"why": "carried off",
+"kind": "parted or sold"
+},
+"n0777-2": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"n0800-2": {
+"g": 1,
+"why": "bare floor bed",
+"kind": "hunger, cold or no rest"
+},
+"n0803-2": {
+"g": 1,
+"why": "kept in dark",
+"kind": "fear"
+},
+"n0022t2-1": {
+"g": 1,
+"why": "slept on ground",
+"kind": "hunger, cold or no rest"
+},
+"n0110t2-3": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"n0110t3-2": {
+"g": 1,
+"why": "food snatched before",
+"kind": "other"
+},
+"n0128t2b-2": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"n0128t2b-4": {
+"g": 1,
+"why": "made to eat",
+"kind": "humiliation"
+},
+"n0128t3b-2": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"n0128t4-2": {
+"g": 1,
+"why": "no blanket",
+"kind": "hunger, cold or no rest"
+},
+"n0128t4-3": {
+"g": 1,
+"why": "water taken",
+"kind": "hunger, cold or no rest"
+},
+"n0128t4b-3": {
+"g": 1,
+"why": "chained overnight",
+"kind": "hunger, cold or no rest"
+},
+"n0145t2b-3": {
+"g": 1,
+"why": "kept from water",
+"kind": "hunger, cold or no rest"
+},
+"n0145t3-2": {
+"g": 1,
+"why": "overworked",
+"kind": "overwork"
+},
+"n0145t3-3": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"n0145t3b-2": {
+"g": 2,
+"why": "will broken",
+"kind": "mind control"
+},
+"n0145t3b-3": {
+"g": 2,
+"why": "frightening training",
+"kind": "fear"
+},
+"n0145t4-3": {
+"g": 1,
+"why": "laughed at",
+"kind": "humiliation"
+},
+"n0145t4b-2": {
+"g": 1,
+"why": "friends made fight",
+"kind": "pain"
+},
+"n0176t2-3": {
+"g": 1,
+"why": "no rest",
+"kind": "hunger, cold or no rest"
+},
+"n0176t2b-1": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"n0176t3-4": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"n0176t3b-1": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"n0176t4-3": {
+"g": 1,
+"why": "scared with arrow",
+"kind": "fear"
+},
+"n0176t4b-1": {
+"g": 1,
+"why": "eagle set on",
+"kind": "pain"
+},
+"n0178t2-1": {
+"g": 1,
+"why": "pilloried all day",
+"kind": "humiliation"
+},
+"n0178t2-2": {
+"g": 1,
+"why": "threatened with pillory",
+"kind": "fear"
+},
+"n0178t2-3": {
+"g": 2,
+"why": "whipped",
+"kind": "pain"
+},
+"n0178t2-4": {
+"g": 2,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"n0178t2b-1": {
+"g": 1,
+"why": "worked too hard",
+"kind": "overwork"
+},
+"n0178t2b-2": {
+"g": 1,
+"why": "threatened with club",
+"kind": "fear"
+},
+"n0178t2b-3": {
+"g": 1,
+"why": "pilloried and pelted",
+"kind": "humiliation"
+},
+"n0178t2b-4": {
+"g": 1,
+"why": "pillory punishment",
+"kind": "punishment"
+},
+"n0178t3-1": {
+"g": 1,
+"why": "frightened onto knees",
+"kind": "fear"
+},
+"n0178t3-2": {
+"g": 1,
+"why": "shackled on display",
+"kind": "humiliation"
+},
+"n0178t3-3": {
+"g": 2,
+"why": "public whipping",
+"kind": "punishment"
+},
+"n0178t3-4": {
+"g": 1,
+"why": "left in pillory",
+"kind": "punishment"
+},
+"n0178t3b-1": {
+"g": 1,
+"why": "irons played funny",
+"kind": "pain"
+},
+"n0178t3b-2": {
+"g": 2,
+"why": "pilloried all day",
+"kind": "humiliation"
+},
+"n0178t3b-3": {
+"g": 2,
+"why": "branded",
+"kind": "pain"
+},
+"n0178t4-1": {
+"g": 1,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"n0178t4-3": {
+"g": 1,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"n0178t4-4": {
+"g": 2,
+"why": "pilloried without water",
+"kind": "hunger, cold or no rest"
+},
+"n0178t4b-2": {
+"g": 1,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"n0178t4b-4": {
+"g": 1,
+"why": "pilloried",
+"kind": "humiliation"
+},
+"n0263t2-1": {
+"g": 1,
+"why": "overworked and tricked",
+"kind": "overwork"
+},
+"n0263t2-2": {
+"g": 1,
+"why": "tied up",
+"kind": "pain"
+},
+"n0263t2-3": {
+"g": 1,
+"why": "light punishment",
+"kind": "punishment"
+},
+"n0263t2-4": {
+"g": 2,
+"why": "forced painful tattoo",
+"kind": "pain"
+},
+"n0263t2b-2": {
+"g": 1,
+"why": "punished lightly",
+"kind": "punishment"
+},
+"n0263t2b-3": {
+"g": 1,
+"why": "punished with singing",
+"kind": "punishment"
+},
+"n0263t3-1": {
+"g": 1,
+"why": "silenced and hungry",
+"kind": "hunger, cold or no rest"
+},
+"n0263t3-2": {
+"g": 1,
+"why": "millstone punishment",
+"kind": "punishment"
+},
+"n0263t3-3": {
+"g": 1,
+"why": "ball and chain",
+"kind": "pain"
+},
+"n0263t3-4": {
+"g": 1,
+"why": "forced heavy work",
+"kind": "overwork"
+},
+"n0263t3b-2": {
+"g": 1,
+"why": "threatened with club",
+"kind": "fear"
+},
+"n0263t3b-3": {
+"g": 2,
+"why": "caged and begging",
+"kind": "neglect"
+},
+"n0263t3b-4": {
+"g": 1,
+"why": "hungry and shackled",
+"kind": "hunger, cold or no rest"
+},
+"n0263t4-1": {
+"g": 1,
+"why": "scared as punishment",
+"kind": "fear"
+},
+"n0263t4-2": {
+"g": 2,
+"why": "branded",
+"kind": "pain"
+},
+"n0263t4-3": {
+"g": 1,
+"why": "frightened by beast",
+"kind": "fear"
+},
+"n0263t4-4": {
+"g": 2,
+"why": "branded",
+"kind": "pain"
+},
+"n0263t4b-1": {
+"g": 2,
+"why": "punishment wheel",
+"kind": "punishment"
+},
+"n0263t4b-3": {
+"g": 1,
+"why": "punished, mocked",
+"kind": "punishment"
+},
+"n0263t4b-4": {
+"g": 1,
+"why": "cuffed as punishment",
+"kind": "punishment"
+},
+"n0306t2-1": {
+"g": 1,
+"why": "frightened",
+"kind": "fear"
+},
+"n0306t2-3": {
+"g": 2,
+"why": "torture room terror",
+"kind": "fear"
+},
+"n0306t2-4": {
+"g": 2,
+"why": "threatened",
+"kind": "fear"
+},
+"n0306t2b-1": {
+"g": 1,
+"why": "threatened with whip",
+"kind": "fear"
+},
+"n0306t2b-2": {
+"g": 2,
+"why": "awaiting torture",
+"kind": "fear"
+},
+"n0306t2b-4": {
+"g": 1,
+"why": "frightened",
+"kind": "fear"
+},
+"n0306t3-1": {
+"g": 2,
+"why": "torture room terror",
+"kind": "fear"
+},
+"n0306t3-2": {
+"g": 2,
+"why": "torture implied",
+"kind": "pain"
+},
+"n0306t3b-2": {
+"g": 1,
+"why": "threatened with chains",
+"kind": "fear"
+},
+"n0306t3b-4": {
+"g": 2,
+"why": "torture room",
+"kind": "pain"
+},
+"n0306t4-2": {
+"g": 2,
+"why": "iron mask punishment",
+"kind": "punishment"
+},
+"n0306t4-3": {
+"g": 1,
+"why": "fear of torture",
+"kind": "fear"
+},
+"n0306t4-4": {
+"g": 1,
+"why": "threatened",
+"kind": "fear"
+},
+"n0306t4b-1": {
+"g": 1,
+"why": "torture threat",
+"kind": "fear"
+},
+"n0306t4b-2": {
+"g": 2,
+"why": "terrorised by torturer",
+"kind": "fear"
+},
+"n0306t4b-3": {
+"g": 2,
+"why": "torture",
+"kind": "pain"
+},
+"n0342t2-2": {
+"g": 1,
+"why": "barefoot, sold",
+"kind": "parted or sold"
+},
+"n0342t2b-2": {
+"g": 1,
+"why": "sisters locked up",
+"kind": "punishment"
+},
+"n0342t4-2": {
+"g": 1,
+"why": "frightened at auction",
+"kind": "fear"
+},
+"n0379t2-1": {
+"g": 1,
+"why": "punished lightly",
+"kind": "punishment"
+},
+"n0379t2-3": {
+"g": 1,
+"why": "mocked",
+"kind": "humiliation"
+},
+"n0379t2-4": {
+"g": 1,
+"why": "taught to kneel",
+"kind": "humiliation"
+},
+"n0379t2b-1": {
+"g": 1,
+"why": "cold cells",
+"kind": "hunger, cold or no rest"
+},
+"n0379t2b-2": {
+"g": 2,
+"why": "water withheld",
+"kind": "hunger, cold or no rest"
+},
+"n0379t3-1": {
+"g": 2,
+"why": "caged into submission",
+"kind": "mind control"
+},
+"n0379t3-2": {
+"g": 2,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"n0379t3-3": {
+"g": 2,
+"why": "cramped in cage",
+"kind": "pain"
+},
+"n0379t3-4": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"n0379t3b-1": {
+"g": 1,
+"why": "punished with chain",
+"kind": "punishment"
+},
+"n0379t3b-2": {
+"g": 2,
+"why": "made to kneel",
+"kind": "humiliation"
+},
+"n0379t3b-3": {
+"g": 1,
+"why": "captive kicked, overtired",
+"kind": "pain"
+},
+"n0379t3b-4": {
+"g": 1,
+"why": "shouted at",
+"kind": "fear"
+},
+"n0379t4-1": {
+"g": 1,
+"why": "used as table",
+"kind": "humiliation"
+},
+"n0379t4b-1": {
+"g": 1,
+"why": "shackled, priced as goods",
+"kind": "humiliation"
+},
+"n0879-1": {
+"g": 1,
+"why": "stared at",
+"kind": "humiliation"
+},
+"n0881-1": {
+"g": 1,
+"why": "remarked on, stared",
+"kind": "humiliation"
+},
+"n0881-2": {
+"g": 1,
+"why": "left hungry",
+"kind": "hunger, cold or no rest"
+},
+"n0881-4": {
+"g": 1,
+"why": "left cold",
+"kind": "hunger, cold or no rest"
+},
+"n0819-1": {
+"g": 1,
+"why": "kept in dark",
+"pic": 1,
+"kind": "fear"
+},
+"n0178t3b-4": {
+"g": 1,
+"why": "left in cold",
+"pic": 1,
+"kind": "hunger, cold or no rest"
+},
+"n0379t4b-3": {
+"g": 1,
+"why": "shouted at",
+"pic": 1,
+"kind": "fear"
+},
+"e0063-4": {
+"g": 1,
+"why": "hurt by order",
+"pic": 1,
+"kind": "pain"
+},
+"e0339-4": {
+"g": 1,
+"why": "terror played comic",
+"pic": 1,
+"kind": "fear"
+},
+"e0462-3": {
+"g": 1,
+"why": "threatened with whipping",
+"pic": 1,
+"kind": "fear"
+},
+"e0693-1": {
+"g": 1,
+"why": "cowed to knees",
+"pic": 1,
+"kind": "fear"
+},
+"e2732-4": {
+"g": 1,
+"why": "awed into terror",
+"pic": 1,
+"kind": "fear"
+},
+"e3183-3": {
+"g": 1,
+"why": "captives left barefoot",
+"pic": 1,
+"kind": "hunger, cold or no rest"
+},
+"e3812-1": {
+"g": 1,
+"why": "frightened by rites",
+"pic": 1,
+"kind": "fear"
+},
+"e4112-1": {
+"g": 1,
+"why": "captive kneels bound",
+"pic": 1,
+"kind": "humiliation"
+},
+"e4739-3": {
+"g": 1,
+"why": "displayed to break will",
+"pic": 1,
+"kind": "humiliation"
+},
+"e4746-1": {
+"g": 1,
+"why": "sold from home",
+"pic": 1,
+"kind": "parted or sold"
+},
+"e4826-3": {
+"g": 1,
+"why": "parted from home",
+"pic": 1,
+"kind": "parted or sold"
+},
+"e5004-2": {
+"g": 1,
+"why": "hard forced labour",
+"pic": 1,
+"kind": "overwork"
+},
+"e5365-2": {
+"g": 1,
+"why": "caged for apple",
+"pic": 1,
+"kind": "punishment"
+},
+"e5365-3": {
+"g": 1,
+"why": "trapped by magic",
+"pic": 1,
+"kind": "mind control"
+},
+"e5455-4": {
+"g": 1,
+"why": "kneeling drill subject",
+"pic": 1,
+"kind": "humiliation"
+},
+"e5888-1": {
+"g": 1,
+"why": "neglected bedding",
+"pic": 1,
+"kind": "neglect"
+},
+"e6001-4": {
+"g": 1,
+"why": "overworked",
+"pic": 1,
+"kind": "overwork"
+},
+"e6754-3": {
+"g": 1,
+"why": "implied usual whipping",
+"pic": 1,
+"kind": "punishment"
+}
+}

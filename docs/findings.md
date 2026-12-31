@@ -423,6 +423,7 @@ Rules:
 - **A sound plan made screen by screen forgets what merely happens.** Buttons, fights and openings were covered; news, results, seasons, crowds and decorations were not. Go through the rules and the pictures as well as the screens, and let a fresh reader hold the merged list against the sources: 38 rows had been lost or marked wrong. (E-0757)
 - **A Godot 4.8 C# game for Windows can be built on this Linux PC and run on the designer's Windows PC.** Without a .sln file the export leaves the C# part out and still ends with warnings only, so a build must check that the game's DLL is there. (E-0760)
 - **Romance from Friend is enough for families.** A rough model of the relationship rules gives a wedding in 97 to 100% of games and a child home in 96%; the one paper figure of 0.3 couples a company was no basis for saying that most games see none (E-0765)
+- **Draw a set of screens as edits of one paper, and lay the parts that must never change over each by code: they then match to the pixel, and pictures the game already has are set in by code too** (E-0764)
 
 ## Doesn't work
 
@@ -582,6 +583,7 @@ Rules:
 - **An image edit asked to change one mark repaints small things elsewhere; paste only the mark back.** E-0642: changing "T4" to a banner lost the smithy tiles' skill requirements; boxes measured from where the edit differs from the original, on both the old mark and the new, left no seam.
 - **Creative covers instead of a cloak: heavy gear with a hood, a coat with a blank mask, wrapped cloth and wondrous mantles, each drawn beside the accepted cloak in the same style.** The designer found heavy gear ugly and kept the cloak with a few features of the trade. (E-0655)
 - **A drawing queue that treats only image rate limits as limits burns its jobs when the account's weekly limit hits.** 70 jobs failed within four minutes and had to be proven unspent by hand; pause the whole queue at the first account-level refusal. (E-0536)
+- **The bulge line on a revealing one-piece is refused by the image model.** A high-cut knitted wrestling suit scooped to the navel plus unit-art.md's bulge line was blocked by OpenAI's safety system as sexual (Codex image tool); the same line on trousers, breeches, hose, shorts and loincloths drew 31 of 32 cleanly. Pick bulge carriers in covered lower garments, and never reword a refused prompt to get past the filter: swap the man. (E-0769)
 
 ## Open
 
@@ -729,3 +731,4 @@ Rules:
 - **A rule only our own summary states is not a rule: look for the ruling or the code behind it before building on it.** The captives' lines were first planned as three a personality, though a merc's greeting has one for each personality, skill and gender; then cut to 21 skills because a v6 module page said a captive has no fighting style. That sentence was Claude's own, had no point beside it, and v5's code deals the style when the person is made. The designer caught both. (E-0756, E-0752)
 - **A model that listens says how well a sound fits a text, not what made it: read the file's name too.** Of 322 picks made by its mark alone about 100 were plainly wrong with a good mark (a red deer for cows, a glass door for floorboards); real recordings of the named thing, chosen by name, then marked, beat it nearly everywhere (a horse 2.1 to 4.7, an owl 0.9 to 4.5). E-0758.
 - **To share things out fairly, let the model grade every pair and code do the split.** 155 personalities over five pictures: Opus graded each pair 0 to 4 (asked again: 76 to 80% the same, the rest one step off), code found the best equal split, and 98% still got the best picture there was. The poor matches came from what is drawn, not from the equal shares, so loosening the shares gained nothing. (E-0762)
+- **Check a finished plan with two fresh readers: one counts what is missing, one plays stories through it.** The writers and the name script found nothing more; the story reader found four faults that would have forced a rewrite in code, nearly all of one kind: a lower module needing something a higher one owned. The other found content scheduled after the work that needs it. (E-0768)

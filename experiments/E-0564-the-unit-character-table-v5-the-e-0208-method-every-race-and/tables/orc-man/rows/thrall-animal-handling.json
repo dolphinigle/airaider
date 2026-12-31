@@ -139,51 +139,6 @@
   "kind": "thrall",
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
-  "id": "thrall-animal-handling-4",
-  "name": "Orc chariot-horse trainer thrall",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A hollow orc chariot-horse trainer who lost everything and brushes the horses without hope.",
-  "personality": "weary, bitter, quiet, gentle with horses",
-  "expression": "a blank, tired stare with lowered eyes",
-  "face": "a lean, handsome adult orc face with pale grey-sage skin, plain medium tusks, hollow cheeks, a long straight nose and shadows under the eyes; lank dark-red hair falling over his cheeks, dark-red stubble; dull green eyes",
-  "body": "hunk",
-  "bodyText": "well-muscled hunk build, firm chest, trim waist, strong bare arms and a rider's thighs, pale grey-sage skin",
-  "mark": "",
-  "heightCm": 180,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a dull-chestnut sleeveless jerkin of coarse cloth, fitted close to the chest and waist and tied shut with straw rope, bare arms, close stable-grey riding breeches worn thin at the inner thighs, grey cloth wraps round his calves and feet",
-  "palette": [
-   [
-    "dull chestnut",
-    "#75503f"
-   ],
-   [
-    "stable grey",
-    "#87847d"
-   ],
-   [
-    "faded violet",
-    "#6c617e"
-   ]
-  ],
-  "kit": "a wooden horse brush with stiff bristles",
-  "variant": "horse brush",
-  "work": "Animal Handling: brushes and feeds the horses in the stable",
-  "disposition": "Broken will",
-  "before": "A chariot-horse trainer who lost his whole stable",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "middle",
-  "restraint": "His wrists are loosely tied together with rough rope, a long slack length between them, and he wears a thin hammered iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a wooden horse brush with stiff bristles",
-  "keepsake": "a faded violet racing ribbon tied round his upper arm"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-animal-handling",
-  "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-5",
   "name": "Orc hunt-god thrall",
   "archetypeFamily": "divine entity",

@@ -1,4 +1,5 @@
 """Round 7: the painter shrinks a large picture, so the true splash is set into the painted page at its true size: python3 fit.py -> raw/pics/merc-{side,top}-2.png"""
+import webp_open   # a finished picture may be WebP only
 import os; from PIL import Image, ImageDraw, ImageFilter, ImageChops; import numpy as np
 os.chdir(os.path.dirname(os.path.abspath(__file__))); PX = '/mnt/work/airaider/airaider-splash-v6/pics/wolfkin-man/'; G = Image.open('raw/page/i/ground.webp').convert('RGB')
 def splash(n, h): return Image.open(f'{PX}{n}.png').convert('RGB').crop((0, 0, 936, 1248)).resize((round(h * .75), h), Image.LANCZOS)

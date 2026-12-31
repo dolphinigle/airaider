@@ -42,49 +42,5 @@
   "jobPiece": "a long ring-backed two-handed sword",
   "keepsake": "a small brass sword-tassel ring on a cord round her neck",
   "work": "Gladiator: waits for her master's signal, then ends the duel with one clean cut"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-two-handed-graceful",
-  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
-  "id": "thrall-two-handed-graceful-2",
-  "name": "Dragonkin rope-walker thrall",
-  "archetypeFamily": "idol / diva",
-  "twist": "Whole cities once cheered this graceful dragonkin rope walker, who now fights quietly and expects nothing more.",
-  "personality": "quiet, graceful, weary, obedient",
-  "expression": "a faint, tired look with lowered eyes",
-  "face": "a delicate adult face with pale beige skin, a long oval shape, a fine narrow nose and a soft, downturned mouth; tired dark-blue eyes with slit pupils; fine silvery-pink hair, shoulder-length, tied loosely at the nape; slim coral-grey horns sweeping back",
-  "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; pale beige skin; a long dove-grey dragon tail covered in smooth scales, heavy at the base",
-  "mark": "",
-  "heightCm": 175,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a loose dove-grey sacking tunic falling to the hip, closed to the chin with a faded-coral drawstring, its long sleeves frayed at the wrists; a flat dull-navy cloth sash at the waist; wide dove-grey trousers tied at the ankles with navy cord, one knee darned in coral thread; thin, soft-soled navy cloth slippers",
-  "palette": [
-   [
-    "dove grey",
-    "#a3a19f"
-   ],
-   [
-    "faded coral",
-    "#c08a78"
-   ],
-   [
-    "dull navy",
-    "#3d4458"
-   ]
-  ],
-  "kit": "a long, light glaive with a slim feather-shaped blade and a smooth pale-wood shaft bound in navy cord",
-  "variant": "feather-bladed glaive",
-  "disposition": "Broken will",
-  "before": "A rope walker who performed above crowded city squares",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "A rough iron manacle sits on each wrist, the two joined by a long slack chain, and a thin riveted iron collar closes round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a feather-bladed glaive",
-  "keepsake": "a faded coral silk ribbon tied round one ankle",
-  "work": "Gladiator: crosses a high beam above the arena, turning aside blades with her glaive"
  }
 ]

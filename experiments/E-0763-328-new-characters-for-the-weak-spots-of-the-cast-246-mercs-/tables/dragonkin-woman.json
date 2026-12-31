@@ -58,15 +58,15 @@
 "faith-5": {
 "id": "faith-5",
 "for": "lusty",
-"who": "A lusty dragonkin wedding priestess who binds enemies with blessed vow cords and flirts boldly with every one.",
+"who": "A lusty dragonkin priestess of a love shrine who fights with a blessed vow cord and flirts loudly.",
 "family": "lusty",
-"nature": "lusty, bold, frank, teasing, shameless",
-"face": "deep flush, bitten lower lip, inviting eyes",
+"nature": "lusty, merry, frank, warm-hearted, unashamed",
+"face": "hot flush, inviting open smile, hungry half-lidded eyes",
 "body": "curvy",
-"clothing": "skimpy: low-cut poppy-red satin bikini, gold ring clasps at bust and hips, long open powder-lilac priestly stole, bare legs",
-"colours": "poppy red #d6322f, powder lilac #cdb4dc, old gold #b98a2f",
-"variant": "long red silk wedding vow cord, a heavy blessed gold ring at each end",
-"look": "clear pale peach skin with a hot flush over the cheeks and nose; jet-black hair, waist-length, in heavy loose waves, half pinned up and slipping down; smooth pearl-white horns sweeping back in a long low curve, a heavy pearl-white dragon tail with smooth scales, thick at the base; deep rose slit-pupilled eyes",
+"clothing": "skimpy: very short rose-red silk slip dress, plunging neckline, sides laced open, lilac hem, olive thigh ribbons",
+"colours": "hot rose red #dc1e50, pale lilac #cdb6f2, olive leaf #5c6b2a",
+"variant": "long, thick red silk vow cord, blessed at the shrine, weighted at both ends with heavy bronze knots",
+"look": "clear deep warm brown skin with a hot flush over the cheeks and nose; cinnamon-red hair, very long, in thick tousled waves slipping out of a loose high knot; smooth polished olive-green horns sweeping back in one long curve to sharp points, a heavy olive-green dragon tail with a neat crest along the top, thick at the base; bright rose-pink slit-pupilled eyes",
 "mark": "-"
 },
 "thrall-blood-3": {
@@ -84,22 +84,6 @@
 "look": "clear deep brown skin; bright white hair in a rough, jaw-length shag swept off the brow; matt iron-grey horns raked straight back, one tip snapped, a heavy iron-grey dragon tail with a row of short spikes, thick at the base; red-orange slit-pupilled eyes",
 "variant": "thorned vines of crimson light from her open palm",
 "before": "A mountain guide who led raids to free captives"
-},
-"thrall-natural-weapons-3": {
-"id": "thrall-natural-weapons-3",
-"for": "Broken will",
-"who": "A broken, silent dragonkin fire warden who breathes freezing air when told to and never looks up.",
-"family": "haunted veteran",
-"nature": "broken, silent, weary, obedient, gentle",
-"face": "lowered empty eyes, lips barely parted",
-"body": "curvy",
-"clothing": "rags, covered: far-too-large heather work shirt, knee-length, sleeves over her hands, faded sky-blue patches, oatmeal shawl, bare legs",
-"colours": "dull heather #8d7388, oatmeal #cdbf9f, faded sky blue #7f9db3",
-"restraint": "none",
-"keepsake": "-",
-"look": "clear fair olive skin; long, loose ink-blue hair with a heavy side fringe falling over one eye; smooth ivory horns sweeping low and back, a heavy pale-blue dragon tail with smooth scales, thick at the base; soft grey slit-pupilled eyes",
-"variant": "inborn freezing white breath",
-"before": "A town fire warden who fought her captors until nothing was left"
 },
 "thrall-animal-companion-3": {
 "id": "thrall-animal-companion-3",

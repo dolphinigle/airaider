@@ -54,7 +54,7 @@ def he(him): return 'she' if him=='her' else 'he'
 if __name__=='__main__':
     load(); R=[]; V='/mnt/work/airaider/airaider-splash-v6/pics/'
     for k,u in U.items():
-        t,x=text(k,u); open(f'{H}/prompts/sheet-{k}.txt','w').write(t); s=f'{H}/raw/pics/splash-{k}.png'; s=s if os.path.exists(s) else f"{V}{k.rsplit('-',1)[0]}/melee-natural-or-beast-{k[-1]}.png"; shutil.copy(s,f'{H}/raw/in/{k}-all.png'); R.append({'id':'sheet-'+k,'changed':x.get('changed',[]),'concept':'; '.join(x[f].rstrip('.') for f in ('windup','attack')),'artConcept':' | '.join(f'{f}: {x[f]}' for f in K)}); 0
+        t,x=text(k,u); open(f'{H}/prompts/sheet-{k}.txt','w').write(t); s=f'{H}/raw/pics/splash-{k}.png'; v=f"{V}{k.rsplit('-',1)[0]}/melee-natural-or-beast-{k[-1]}."; s=next(p for p in(s,v+'webp',v+'png') if os.path.exists(p)); __import__('PIL.Image').Image.open(s).convert('RGB').save(f'{H}/raw/in/{k}-all.png'); R.append({'id':'sheet-'+k,'changed':x.get('changed',[]),'concept':'; '.join(x[f].rstrip('.') for f in ('windup','attack')),'artConcept':' | '.join(f'{f}: {x[f]}' for f in K)}); 0
     json.dump(R,open(H+'/sheet-lines.json','w'),indent=1,ensure_ascii=False)
     import collections; print(len(R),'sheets;',dict(collections.Counter(c for r in R for c in r['changed'])),'; none:',sum(not r['changed'] for r in R))
     bad=re.compile(r"\b(paws?|claws?|clawed|fangs?|tails?|wings?|horns?|antlers?|ears|fur|furry|muzzle|beast|ghostly|spirit|shadow|fins?|hoof|hooves|legs of|feathers?)\b",re.I)

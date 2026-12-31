@@ -29,7 +29,7 @@ def does():
     json.dump(out, open(D, 'w'), ensure_ascii=False, indent=0); print('faults', len(bad)); [print(*b) for b in bad]
 ADD = {i: ({'t': 'building', 'is': 'farm'}, 'our {farm} stands') for i in ('e3941', 'e5275')} | {'e3813': ({'t': 'quest', 'is': 'this week'}, 'a quest this week'), 'e0364': ({'t': 'captives_in_training'}, 'captives in training')}  # what the new words need of the fort
 def apply():
-    A = json.load(open(D)); P = 'table/final/four.jsonl'; L = [json.loads(l) for l in open(P)]; mend = {r['id']: r for r in llm.lines(open('raw/swap/mend.txt').read())}; bond = {r['id']: r for r in llm.lines(open('raw/swap/bonds.txt').read())}; n = Z()
+    A = json.load(open(D)); P = 'table/final/four.jsonl'; L = [json.loads(l) for l in open(P)]; mend = {r['id']: r for r in llm.lines(open('table/conditions/retro-mend.txt').read())}; bond = {r['id']: r for r in llm.lines(open('table/conditions/retro-bonds.txt').read())}; n = Z()
     def put(e, st):
         for s in st:
             c = next(c for c in e['cards'] if c['v'] == s['v']); a, b = ({m for m in re.findall(r'\{([AB])\}', t)} for t in (c['text'], s['text'])); assert a == b, (e['id'], s['v'], a, b)

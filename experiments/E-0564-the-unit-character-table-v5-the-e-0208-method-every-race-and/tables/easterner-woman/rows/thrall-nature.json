@@ -97,53 +97,6 @@
   "kind": "thrall",
   "group": "thrall-nature",
   "job": "Nature (top skill of a thrall)",
-  "id": "thrall-nature-3",
-  "name": "Chinese border-soldier thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A quiet, broken Chinese border soldier who waters the vegetable beds and rarely looks up.",
-  "personality": "quiet, weary, obedient, withdrawn",
-  "expression": "a distant, lowered gaze and a still mouth",
-  "face": "a Chinese adult woman's face with pale skin, long and fine-boned, with high cheekbones, slightly hollow cheeks, a slim straight nose and pale lips; tired grey eyes with faint shadows beneath; dark ash-brown hair, straight and loose to the shoulder blades, a few strands across her brow",
-  "body": "slender",
-  "bodyText": "tall and willowy, with long legs, a narrow waist and a soldier's light lean muscle, pale skin",
-  "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long ash-grey quilted smock falling straight to the shins, its high neck fastened with mud-brown cloth ties, the side seams split to the knee, dull olive patches at the elbows and hem, frayed sleeves hanging past the wrists; loose mud-brown trousers and cloth-wrapped feet below, only her face, neck and hands showing",
-  "palette": [
-   [
-    "ash grey",
-    "#8d8b85"
-   ],
-   [
-    "mud brown",
-    "#5d5044"
-   ],
-   [
-    "dull olive",
-    "#74754f"
-   ]
-  ],
-  "kit": "a plain wooden watering bucket with a rope handle",
-  "variant": "watering bucket",
-  "work": "Nature: hauls water and tends the vegetable beds in the garden",
-  "heritage": "chinese",
-  "skin": "fair",
-  "dress": "eastern",
-  "disposition": "Broken will",
-  "before": "A border soldier whose whole garrison fell",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "Rough rope is tied round each wrist over the sleeves with a slack length between them, and she wears a plain dark iron collar, its front smooth all the way round.",
-  "jobPiece": "a plain wooden watering bucket",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-nature",
-  "job": "Nature (top skill of a thrall)",
   "id": "thrall-nature-4",
   "name": "Chinese peony-garden lady thrall",
   "archetypeFamily": "ojou-sama",

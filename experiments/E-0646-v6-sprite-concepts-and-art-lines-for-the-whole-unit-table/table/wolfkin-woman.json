@@ -7776,42 +7776,6 @@
   }
  },
  {
-  "id": "thrall-intimidation-2",
-  "concept": {
-   "idle": "rests wooden sword on shoulder, staring past everyone",
-   "sad": "stares into her open, empty sword hand",
-   "leisure": "turns an old fortress key in her fingers",
-   "rest": "lies tomb-straight asleep, one boot for a pillow",
-   "talk": "gives two small hand signals, barely looking",
-   "angry": "turns her head slowly, shoulder chain drawn tight",
-   "surprised": "hunches behind her pauldron, shirt and breeches torn",
-   "celebrate": "unties her hair, face lifted to the sun",
-   "work": "winding up the small gate's portcullis",
-   "walk": "wooden sword reversed under her left arm",
-   "blow": "thrusts the blunt sword two-handed from the hip"
-  },
-  "art": {
-   "who": "a big, strong, broad-shouldered wolfkin woman, olive skin, long tangled copper-red hair, russet wolf ears laid flat, thick black-topped tail, chained shoulders, wooden sword",
-   "idle": "She stands with the wooden sword resting on her shoulder, staring wearily past the viewer.",
-   "sad": "She stares down into her open, empty hand, the wooden sword hanging forgotten in the other.",
-   "leisure": "She holds up an old iron key and turns it in her fingers, lost in memory.",
-   "rest": "She sleeps standing like a sentry, both hands on her planted wooden sword, head sunk.",
-   "talk": "She holds two fingers out to the right in a quiet signal, her tired eyes elsewhere.",
-   "angry": "She turns her head slowly over her shoulder, glaring, the chain round her shoulders pulled tight.",
-   "surprised": "She hunches behind her raised shoulder plate, one arm across her chest, eyes suddenly wide.",
-   "torn": "one shirt sleeve ripped away, the shirt hem in shreds, one breeches leg torn open to the thigh",
-   "celebrate": "She shakes her untied hair loose down her back, face lifted to the sun, faintly smiling.",
-   "a": "She reaches up to the top spoke of a gate wheel, the small portcullis beside it shut, distant.",
-   "b": "She bears the spoke down to her knees, the small portcullis rising open beside the wheel, hollow-eyed.",
-   "other": "",
-   "windup": "She crouches back to the left, both hands drawing the wooden sword behind her hip, blank-faced.",
-   "attack": "She drives the wooden sword straight out to the right with both hands in a deep lunge.",
-   "carry": "Wooden sword reversed under the left arm",
-   "swing": "right",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-intimidation-3",
   "concept": {
    "idle": "stands unmoving, a small snail climbing her staff",
@@ -10003,42 +9967,6 @@
    "windup": "She crouches, twisted to the left, the basket swung low behind her in both hands, frowning.",
    "attack": "She springs up to the right, scooping the basket high at full stretch, mushrooms flying, shouting.",
    "carry": "Basket on left hip, right hand shielding it",
-   "swing": "none",
-   "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-survival-4",
-  "concept": {
-   "idle": "cradles kindling in bound hands, scenting the wind",
-   "sad": "sits hugging her knees, lead trailing loose",
-   "leisure": "watches a snail cross her bound hands",
-   "rest": "sleeps against her kindling, ears still upright",
-   "talk": "points the way with both hands, eyes lowered",
-   "angry": "lifts her empty gaze, teeth slowly baring",
-   "surprised": "stumbles backward over her lead, kindling flying, jacket torn",
-   "celebrate": "lifts her closed eyes sunward, tail stirring once",
-   "work": "snaps dry kindling from a fallen branch",
-   "walk": "kindling held to chest, lead looped over wrist",
-   "blow": "drives her marching boot into a shin"
-  },
-  "art": {
-   "who": "Wolfkin woman, hourglass figure, with loose uneven brown hair, drooping grey-brown wolf ears, a one-sleeved lichen-green jacket and rope-bound wrists.",
-   "idle": "She cradles a bundle of kindling in her bound hands, nose lifted to the wind, gazing far away.",
-   "sad": "She sits hugging her knees, head bowed, her rope lead trailing loose on the ground.",
-   "leisure": "She kneels, watching a snail crawl across her bound hands, quietly absorbed.",
-   "rest": "She sleeps curled up against her bundle of kindling, both ears still upright and listening.",
-   "talk": "She points the way to the right with both bound hands, head bowed, eyes lowered.",
-   "angry": "She stands hunched, bound fists clenched, staring up from under her hair, slowly baring her teeth.",
-   "surprised": "She stumbles backward over her own rope lead, kindling flying from her bound hands, jacket torn, startled.",
-   "torn": "jacket ripped open at the waist and shoulder, leggings torn along one thigh",
-   "celebrate": "She lifts her face to the sun, eyes closed, tail raised, with a faint smile.",
-   "a": "She stands stooped over a small fallen branch, both bound hands gripping a dry twig on it, blank.",
-   "b": "She straightens and pulls both bound hands to her chest, the snapped twig in them, weary.",
-   "other": "",
-   "windup": "She leans far back to the left, one knee drawn up high, bound hands at her chest, cold.",
-   "attack": "She drives her marching boot low and far to the right, leg fully stretched, teeth bared.",
-   "carry": "Kindling hugged to chest in both bound hands",
    "swing": "none",
    "grip": "both hands"
   }

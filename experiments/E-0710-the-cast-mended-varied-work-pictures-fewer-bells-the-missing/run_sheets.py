@@ -10,7 +10,7 @@ STOP=ME+'/raw/sp/STOP'; os.path.exists(STOP) and os.remove(STOP); LK=threading.L
 nm=lambda i:i.replace('/','~')
 def log(*a):
     with LG: open(ME+'/raw/run.log','a').write(time.strftime('%d %H:%M ')+' '.join(map(str,a))+'\n')
-def splash(i): return next((p for p in (f'{ME}/raw/pics/{nm(i)}.png',f'{W7}/raw/pics/{nm(i)}.png',f'{V6}/{i}.png',f'{V6}/{i}.webp') if os.path.exists(p)),None)
+def splash(i): return next((p for p in (f'{ME}/raw/pics/{nm(i)}.png',f'{V6}/{i}.webp',f'{W7}/raw/pics/{nm(i)}.png',f'{V6}/{i}.png') if os.path.exists(p)),None)
 AN=json.load(open(ME+'/animals.json'))   # who turns into a real animal at work, and into what
 HG={k:re.sub(r'^(small )?hanging ',r'\1',v) for k,v in json.load(open(ME+'/hang.json')).items()}   # what hangs from nothing the line names
 def text(i):

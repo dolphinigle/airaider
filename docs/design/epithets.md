@@ -15,9 +15,9 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 | | Mercs | Thralls |
 |---|---|---|
 | Deeds | the 44 shared + 38 backgrounds + the Rental, Count to Ten, For Rent | the 44 shared + 37 backgrounds + Could Have Run |
-| Who gives the names their voice | 165 archetypes (315 with the gender) | 32 dispositions (64 with the gender) |
-| Written names, AI off, the first 18 deeds, by skill: E-0714 `final/mercs.json`, `final/thralls.json` | 433,440 | 88,064 |
-| Written names, AI off, the 68 newer deeds, no skill: E-0714 `final/mercs-once.json`, `final/thralls-once.json` | 42,840 | 8,320 |
+| Who gives the names their voice | 165 archetypes (315 with the gender) | 31 dispositions (62 with the gender) |
+| Written names, AI off, the first 18 deeds, by skill: E-0714 `final/mercs.json`, `final/thralls.json` | 433,440 | 93,568 |
+| Written names, AI off, the 68 newer deeds, no skill: E-0714 `final/mercs-once.json`, `final/thralls-once.json` | 42,840 | 8,840 |
 
 ### Mercs and thralls both (44)
 
@@ -152,7 +152,7 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 - **Every other epithet, AI on:** the AI writes the name from the deed and the person.
 - **A merc's name and a thrall's name are written apart, in every epithet both can earn,** with the AI on or off: the AI's call says which one it is.
 - **AI off, the 68 newer deeds: two names for each (epithet, gender, archetype or thrall disposition), no skill** (point 3622): each happens once a game. All written.
-- **AI off, the first 18: two names for each (epithet, gender, skill or fighting style, archetype or thrall disposition)** (points 3281, 3283: the full number is agreed, "everything is fine i think"). 315 gendered archetypes (165; 9 women only, 6 men only) + 64 gendered dispositions, x 46 (17 work skills + 29 fighting styles) x 2 = 34,868 for an epithet that anyone can earn; **521,504 for all 18** (the Rental mercs only, Could Have Run thralls only, Frying Pan and the Brains the 17 work skills only, One Good Arm the 10 melee styles only). The way to write them: [E-0714](../../experiments/E-0714-epithet-names-the-cheap-way-how-few-tokens-a-name-can-cost-a/README.md) (Opus, a whole person a call, no reader: about $104 by the CLI's prices, half an hour); all are being written (point 3293). A name may be written for two different people; the game never gives one already worn in the company.
+- **AI off, the first 18: two names for each (epithet, gender, skill or fighting style, archetype or thrall disposition)** (points 3281, 3283: the full number is agreed, "everything is fine i think"). 315 gendered archetypes (165; 9 women only, 6 men only) + 68 gendered dispositions (62 since point 4044 took three out; their names stay unused in the files), x 46 (17 work skills + 29 fighting styles) x 2 = 35,236 for an epithet that anyone can earn; **527,008 for all 18** (the Rental mercs only, Could Have Run thralls only, Frying Pan and the Brains the 17 work skills only, One Good Arm the 10 melee styles only). The way to write them: [E-0714](../../experiments/E-0714-epithet-names-the-cheap-way-how-few-tokens-a-name-can-cost-a/README.md) (Opus, a whole person a call, no reader: about $104 by the CLI's prices, half an hour); all are being written (point 3293). A name may be written for two different people; the game never gives one already worn in the company.
 - *Claude's, unopposed by the designer:* the Guild Hall's bonus is full at 10 epithets (set when there were 18; to be set again for 106).
 
 ## For the builder

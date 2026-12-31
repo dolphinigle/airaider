@@ -20,8 +20,8 @@ CLASSES = ('thrall-melee', 'thrall-ranged', 'thrall-magic', 'thrall-spirit')  # 
 SHARES = {'Defiant': (0, 10, 40, 50), 'Menacing': (0, 0, 30, 70), 'Shy': (50, 40, 10, 0), 'Devoted': (60, 30, 10, 0), 'Docile': (60, 30, 10, 0), 'Obsessive': (60, 30, 10, 0),
           'Unruffled': (20, 30, 40, 10), 'Cheerful survivor': (60, 30, 10, 0), 'Charmer': (40, 50, 10, 0), 'Schemer': (10, 30, 50, 10), 'Enduring': (20, 50, 20, 10),
           'Resigned': (20, 30, 40, 10), 'Earnest worker': (70, 30, 0, 0), 'Serene': (60, 30, 10, 0), 'Dramatic': (20, 50, 20, 10), 'Cold': (20, 50, 30, 0), 'Fearful': (20, 50, 30, 0),
-          'Resentful': (0, 10, 40, 50), 'Masochistic': (0, 20, 40, 40), 'Broken will': (70, 30, 0, 0), 'Perfectly trained': (40, 60, 0, 0), 'Content in slavery': (60, 40, 0, 0),
-          'Longing': (30, 50, 20, 0), 'Brainwashed': (40, 60, 0, 0), 'Blind loyalty': (60, 40, 0, 0), 'Violent': (0, 0, 30, 70), 'Gagged defiant': (0, 10, 40, 50), 'Gagged obedient': (40, 60, 0, 0)}
+          'Resentful': (0, 10, 40, 50), 'Masochistic': (0, 20, 40, 40), 'Perfectly trained': (40, 60, 0, 0), 'Content in slavery': (60, 40, 0, 0),
+          'Longing': (30, 50, 20, 0), 'Brainwashed': (40, 60, 0, 0), 'Blind loyalty': (60, 40, 0, 0), 'Violent': (0, 0, 30, 70)}
 SHARES.update({d['name']: tuple(d['art']['restraints'][k] for k in ('none', 'light', 'middle', 'heavy')) for d in DISP if 'art' in d})
 WEIGHT = {'none': 0, 'very light': 1, 'light': 1, 'middle': 2, 'heavy': 3}
 

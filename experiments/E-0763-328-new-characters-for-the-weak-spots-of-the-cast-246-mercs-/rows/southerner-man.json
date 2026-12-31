@@ -1,0 +1,986 @@
+{
+ "dark-5": {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "Beach islander shadow-boulder wrestler",
+  "archetypeFamily": "golden himbo",
+  "twist": "A huge, simple Beach man who shoves a giant ball of darkness at any problem and grins proudly.",
+  "personality": "simple, proud, helpful, good-humoured, stubborn",
+  "expression": "a wide proud grin, slightly puzzled brows",
+  "face": "a Beach islander face, warm brown skin, sun-bleached yellow hair in a short flat brush cut, round dark brown eyes under thick straight brows, a broad straight nose, full lips, high wide cheekbones, a heavy clean-shaven jaw with a dimpled chin",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, warm sun-browned skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "low-scooped knitted wrestling suit",
+  "clothes": "a tight one-piece night-violet knitted wrestling suit cut high on the thighs, thin shoulder straps, the front scooped down to the navel to bare his brown chest and upper abs, bright hot-pink edges at every opening, foam-white cloth wraps around both wrists, bare feet",
+  "palette": [
+   [
+    "night violet",
+    "#3b1d6e"
+   ],
+   [
+    "hot pink",
+    "#ff4f9a"
+   ],
+   [
+    "foam white",
+    "#d7f0e8"
+   ]
+  ],
+  "kit": "a giant rolling boulder of solid shadow, its dark surface smoking violet at the edges",
+  "variant": "giant rolling shadow boulder",
+  "work": "Athletics: hauling water barrels and stacking heavy logs in the work yard",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "magic-unorthodox-5": {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Mediterranean glass-eye mage",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A suspicious Mediterranean glass mage whose floating glass eyes watch every door, friend and stranger for him.",
+  "personality": "suspicious, tense, watchful, sharp-tongued, careful",
+  "expression": "a narrowed sideways look, jaw tight, never relaxed",
+  "face": "a Mediterranean face, olive skin, black chin-length hair tucked behind the ears with one uneven lock in front, pale grey sleepless eyes under low dark brows, a narrow high-bridged nose, sharp cheekbones, a lean clean-shaven jaw, a thin wry mouth",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth olive skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "quilted silk suit with padlocks",
+  "clothes": "a burnt-amber quilted silk suit fitted tight from chin to ankles, its fine diamond stitching following his chest, abs and thighs, long close sleeves to the wrist, a slanted row of small lead-grey iron padlocks fastening it from shoulder to hip, soft lead-grey ankle boots",
+  "palette": [
+   [
+    "burnt amber",
+    "#c46a12"
+   ],
+   [
+    "cobalt glass",
+    "#1746e0"
+   ],
+   [
+    "lead grey",
+    "#4a4d57"
+   ]
+  ],
+  "kit": "a loose ring of floating cobalt glass eyes, each with a pale iris, and a short iron glassblowing pipe",
+  "variant": "floating cobalt glass eyes",
+  "work": "Crafting: blowing glass bottles, lamp globes and window panes in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Desert holy-oil confessor",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A velvet-voiced Desert confessor who blesses every soldier with holy oil and gently steers them all.",
+  "personality": "manipulative, charming, patient, perceptive, calm",
+  "expression": "a tender half-smile, eyes measuring you closely",
+  "face": "a Desert face, smooth brown skin, long black hair drawn back in a smooth low tail, dark green eyes under low lids with thick lashes, sleek arched brows, a long straight nose, high cheekbones, a clean-shaven tapered jaw, full soft lips",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth warm brown skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "clinging silk wrap tunic",
+  "clothes": "a clinging cerise silk wrap tunic to the hip with a softly draped collar and long close sleeves, the thin cloth showing the lines of his chest and shoulders, a wide oil-gold sash wound flat around his narrow waist, narrow pale-lilac trousers, slim cerise leather shoes",
+  "palette": [
+   [
+    "cerise",
+    "#b01e5a"
+   ],
+   [
+    "oil gold",
+    "#c9b24a"
+   ],
+   [
+    "pale lilac",
+    "#cfc3e0"
+   ]
+  ],
+  "kit": "a slender silver flask of anointing oil, the golden drops glowing with a soft ward of light",
+  "variant": "anointing oil in a silver flask",
+  "work": "Negotiation: talking buyers and rivals into good terms as the company's broker",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "western"
+ },
+ "nature-6": {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Desert cactus-fruit grower",
+  "archetypeFamily": "bad boy",
+  "twist": "A grinning Desert cactus-fruit grower who ignores every rule and charms everybody who was warned about him.",
+  "personality": "charming, rebellious, cheeky, fearless, warm underneath",
+  "expression": "a crooked grin, one eyebrow raised",
+  "face": "a Desert face, tanned golden skin, black shoulder-length waves pushed back by hand, bright light green eyes under strong slanted brows, a slim black moustache, a high-bridged nose, lean cheeks, a sharp stubble-free jaw, one gold earring",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, sun-tanned golden skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "torn half-open shirt off one shoulder",
+  "clothes": "a cactus-green cotton shirt with one sleeve torn away, slipped off that bare tanned shoulder and half unbuttoned over his chest, its hem tucked loosely into tight night-blue trousers splashed with prickly-pear magenta stains, a plain dark leather belt, scuffed brown ankle boots",
+  "palette": [
+   [
+    "cactus green",
+    "#4f8f3a"
+   ],
+   [
+    "prickly-pear magenta",
+    "#c9186b"
+   ],
+   [
+    "night blue",
+    "#27335a"
+   ]
+  ],
+  "kit": "long wooden cactus tongs in one hand, gripping a ripe magenta prickly pear, and a short curved fruit knife in the other",
+  "variant": "long wooden cactus tongs and knife",
+  "work": "Nature: picking prickly pears and trimming cactus rows on the farm",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ "polearm-5": {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Tribal gilded-ranseur gambler",
+  "archetypeFamily": "sly rogue",
+  "twist": "A silver-haired Tribal spearman who bets on every fight and wagers his gilded ranseur with a smile.",
+  "personality": "daring, charming, restless, lucky, carefree",
+  "expression": "bright-eyed smile, thrilled by the risk",
+  "face": "a Tribal face, rich brown skin, high wide cheekbones, a broad straight nose, full smiling lips, lively amber-brown eyes with deep laugh lines, silver-grey hair in short neat twists, a clipped silver goatee on a strong jaw",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, rich brown skin over a broad bare chest and strong arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with silk wrap trousers",
+  "clothes": "bare chest under a loose scarlet silk scarf knotted at the neck, low-slung mint silk wrap trousers slit up both sides to show his strong brown legs and gathered at the ankles, a wide coin-gold sash wound around the hips, soft scarlet slippers",
+  "palette": [
+   [
+    "lucky scarlet",
+    "#e0283c"
+   ],
+   [
+    "mint",
+    "#a9dcc0"
+   ],
+   [
+    "coin gold",
+    "#f2c230"
+   ]
+  ],
+  "kit": "a gilded three-pointed ranseur on a long dark wooden shaft, and a lucky gold coin",
+  "variant": "gilded three-pointed ranseur, a lucky coin",
+  "work": "Negotiation: haggling with traders and brokering the company's deals at the market",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "catfolk"
+ },
+ "draconic-5": {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "Beach islander reef-dragon caller",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A rude Beach dragon-caller who insults everyone first while his spiny reef dragon guards their backs.",
+  "personality": "rude, sharp, proud, guarded, secretly lonely",
+  "expression": "curled lip, cold look down his nose",
+  "face": "a Beach islander face, Polynesian, tanned skin, high sharp cheekbones, a strong straight nose, a full scornful mouth, a clean-shaven hard jaw, hard sea-green eyes under low dark brows, dark brown hair long on top and combed hard to one side, sides clipped",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth tanned skin over the bare stomach",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped spiked jacket, bare abs",
+  "clothes": "a long-sleeved iron-black hide jacket shut to the throat with iron buckles and cropped short under the chest, rows of heavy iron spikes on both shoulders, bare sculpted abs and waist, fitted acid-lime trousers on a broad iron-black belt, heavy iron-black boots",
+  "palette": [
+   [
+    "acid lime",
+    "#b5d61f"
+   ],
+   [
+    "iron black",
+    "#25282b"
+   ],
+   [
+    "lionfish red",
+    "#b8321f"
+   ]
+  ],
+  "kit": "a hound-sized reef dragon spirit in lionfish-red stripes with long fanned spines",
+  "variant": "hound-sized spiny reef dragon spirit",
+  "work": "Intimidation: keeps the thralls in line with a cold stare and a sharp tongue",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "orcish"
+ },
+ "crafting-6": {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-6",
+  "name": "Beach islander shell-comb carver",
+  "archetypeFamily": "lecher",
+  "twist": "A silver-tongued Beach comb carver who makes a perfect comb for every sweetheart and leaves by morning.",
+  "personality": "romantic, flirtatious, smooth, fickle, confident",
+  "expression": "slow inviting smile, soft lowered gaze",
+  "face": "a Beach islander face, Polynesian, tanned golden skin, smooth high cheekbones, a softly rounded nose, full curved lips, a clean-shaven fine jaw, honey-brown eyes with heavy lashes, sun-bleached dark-gold hair in one loose long braid over the shoulder",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, tanned golden skin showing through sheer cloth",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer closed tunic",
+  "clothes": "a sheer blush-pink gauze tunic closed at the throat with a small tortoiseshell button, his sculpted chest and abs showing through the thin cloth, long trailing sleeves, fitted deep-teal breeches with fine leaf stitching down the seams, a slim tortoiseshell-brown belt, soft deep-teal ankle boots",
+  "palette": [
+   [
+    "blush pink",
+    "#f2a9b4"
+   ],
+   [
+    "deep teal",
+    "#0f5257"
+   ],
+   [
+    "tortoiseshell",
+    "#8a4b1e"
+   ]
+  ],
+  "kit": "a fine-toothed comb saw and a few polished tortoiseshell combs",
+  "variant": "fine comb saw, shell combs",
+  "work": "Crafting: saws, carves and polishes combs and small woodenware in the workshop",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "elven"
+ },
+ "dual-wield-5": {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-5",
+  "name": "Beach islander twin-spear recruit",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A newly signed Beach recruit who fights with two short spears and politely asks everyone what comes next.",
+  "personality": "inexperienced, curious, polite, unsure, willing",
+  "expression": "wide-eyed, uncertain half-smile, about to ask something",
+  "face": "a Beach islander face, Polynesian, clearly a grown man in his mid-twenties, tanned skin, a broad soft nose dusted with freckles, wide cheekbones, full lips, a clean-shaven, strong square adult jaw, large sea-green eyes under straight dark brows, black hair freshly cropped short with a soft uneven fringe",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth tanned skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry recruit's tunic, fitted",
+  "clothes": "a brand-new mint-green long-sleeved recruit's tunic buttoned to the collar and pulled tight across the chest, overlong aubergine cuffs turned back at the wrists, a crooked canary-yellow forage cap, a plain aubergine belt, fitted aubergine breeches, stiff new black boots",
+  "palette": [
+   [
+    "mint green",
+    "#86dcae"
+   ],
+   [
+    "aubergine",
+    "#43204a"
+   ],
+   [
+    "canary yellow",
+    "#f4d13a"
+   ]
+  ],
+  "kit": "a matched pair of short thrusting spears with broad steel blades and plain ash shafts",
+  "variant": "paired short broad-bladed spears",
+  "work": "Athletics: chopping firewood, hauling water and stacking logs in the Work Yard",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "western"
+ },
+ "cooking-6": {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-6",
+  "name": "Beach Islander melon-flower fruit carver",
+  "archetypeFamily": "gentle giant",
+  "twist": "A tongue-tied Beach fruit carver who cuts melons into flowers and blushes whenever anyone speaks to him.",
+  "personality": "shy, quiet, tender, observant, loyal",
+  "expression": "deep blush, glancing sideways, lips pressed shut",
+  "face": "a Beach Islander face, warm brown skin, long straight black hair falling like a curtain over one side of his face, a short soft black beard, downcast dark hazel eyes under thick gentle brows, high round cheekbones, full lips",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, warm brown skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose tall-collared pullover smock",
+  "clothes": "a loose hip-length melon-peach cotton pullover smock with full sleeves gathered at the wrists, its tall floppy collar hiding his chin, a melon-leaf-green linen apron tied at the waist over it, wide blueberry trousers falling straight to the ankle, plain woven sandals",
+  "palette": [
+   [
+    "melon peach",
+    "#f3b8a2"
+   ],
+   [
+    "blueberry",
+    "#3a3f78"
+   ],
+   [
+    "melon-leaf green",
+    "#6f8a3c"
+   ]
+  ],
+  "kit": "a small curved fruit knife and ripe melons carved into open flowers",
+  "variant": "curved fruit knife",
+  "work": "Cooking: carves fruit and dresses the platters for the mess hall",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "melee-natural-or-beast-5": {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-5",
+  "name": "Mediterranean stone-fisted rock scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "An excitable Mediterranean rock scholar whose bare fists turn to stone and who happily explains every mineral.",
+  "personality": "enthusiastic, clever, talkative, absent-minded, friendly",
+  "expression": "beaming, eyes shining behind round spectacles",
+  "face": "a Mediterranean face, light olive skin, messy chestnut curls sticking up on one side, big bright brown eyes behind round spectacles, a straight strong nose, expressive dark brows, clean-shaven round cheeks, a wide friendly mouth",
+  "body": "chubby",
+  "bodyText": "a chubby build, the chubby guy archetype: full round cheeks, soft thick arms, a plump chest, a thick soft waist, a soft, gently rounded belly, soft full thighs, no visible muscle, smooth light olive skin",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "belted scholar's tunic and shoulder cape",
+  "clothes": "a roomy apricot wool scholar's tunic falling to the hips, belted in plain brown leather, a short crystal-violet academy shoulder cape fastened at the throat with a small round clasp, baggy malachite-green knee breeches, pale stockings slipping down his calves, buckled brown shoes",
+  "palette": [
+   [
+    "apricot",
+    "#f4b27a"
+   ],
+   [
+    "crystal violet",
+    "#8c5fc4"
+   ],
+   [
+    "malachite",
+    "#2f8f6b"
+   ]
+  ],
+  "kit": "his own bare fists, hardened to stone and studded with violet crystals",
+  "variant": "stone-hardened crystal fists",
+  "work": "Mining: sorting and grading the ores and gems from the mine",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ "two-handed-heavy-5": {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-5",
+  "name": "Tribal lotus great-hammer strategist",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gracious, giant Tribal strategist who plans ten moves ahead and finishes each plan with his great hammer.",
+  "personality": "calculating, gracious, patient, fond, ambitious",
+  "expression": "serene knowing smile, half-closed eyes",
+  "face": "a Tribal face, deep brown skin, black hair in fine narrow braids gathered into a smooth low knot, narrow golden-brown eyes under sleek arched brows, high wide cheekbones, a strong straight nose, full lips, a slim pointed chin beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth deep brown skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "closed robe and wide-shouldered over-vest",
+  "clothes": "a stiff, wide-shouldered burnished-copper brocade over-vest reaching the hips, worn on a closed pale-celadon robe with a neat crossed collar and long straight sleeves, a flat deep-plum cloth belt, wide pleated deep-plum trousers falling to the ankle, black cloth boots",
+  "palette": [
+   [
+    "burnished copper",
+    "#a3522a"
+   ],
+   [
+    "pale celadon",
+    "#b9d8b8"
+   ],
+   [
+    "deep plum",
+    "#4a1f45"
+   ]
+  ],
+  "kit": "a long-hafted two-handed great hammer with a heavy copper head shaped like a lotus bud",
+  "variant": "lotus-bud great hammer",
+  "work": "Negotiation: settling long supply contracts with the merchants",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "eastern"
+ },
+ "doctor-6": {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Indian cobra-venom antidote maker",
+  "archetypeFamily": "free spirit",
+  "twist": "A daring Indian antidote maker who milks deadly cobras barehanded and laughs at every narrow escape.",
+  "personality": "daring, restless, lively, quick, generous",
+  "expression": "breathless open grin, pupils wide with excitement",
+  "face": "an Indian face, tanned golden-brown skin, windblown black hair, collar-length and layered, gleaming light brown eyes under straight dark brows, a slim high-bridged nose, sharp cheekbones, a clean-cut jaw with light stubble, a wide mobile mouth",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, tanned golden-brown skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short hip wrap",
+  "clothes": "bare chest crossed from shoulder to hip by a broad turquoise leather strap holding a row of small glass antidote vials, a short cobra-yellow cotton wrap patterned with dark umber snake scales, knotted at one hip and ending at mid-thigh, bare legs, dark umber leather sandals",
+  "palette": [
+   [
+    "cobra yellow",
+    "#f0c91e"
+   ],
+   [
+    "turquoise",
+    "#1fb0a8"
+   ],
+   [
+    "dark umber",
+    "#4a2c1c"
+   ]
+  ],
+  "kit": "a live hooded cobra, a small venom glass and stoppered antidote vials",
+  "variant": "live cobra, venom glass",
+  "work": "Doctor: milking snake venom and brewing antidotes for the infirmary",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ "lightning-5": {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Indian thunder-bell festival dancer",
+  "archetypeFamily": "brainwashed",
+  "twist": "An always-smiling Indian festival dancer whose ankle bells crack with thunder while his tired eyes never smile.",
+  "personality": "cheerful outside, empty inside, polite, obliging, brittle",
+  "expression": "a perfect fixed smile under tired, distant eyes",
+  "face": "an Indian face, rich brown skin, large dark eyes with long lashes, faintly shadowed beneath, a straight high-bridged nose, high cheekbones, full lips, a strong clean-shaven jaw, black hair in perfect glossy waves set close to the head",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, rich brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "festival dancer's pleated tunic",
+  "clothes": "a spotless festival-white dancer's tunic with bright rose borders, fitted close across his massive chest and waist, flaring into a pleated white-and-rose skirt to the knee, a thick electric-violet fringe along both shoulders, stacked rows of small ankle bells on both legs, bare feet",
+  "palette": [
+   [
+    "festival white",
+    "#faf6f2"
+   ],
+   [
+    "bright rose",
+    "#ee5a8f"
+   ],
+   [
+    "electric violet",
+    "#5a35d6"
+   ]
+  ],
+  "kit": "stacked rows of ankle bells crackling with violet lightning and thunder",
+  "variant": "thunder-striking ankle bells",
+  "work": "Artistry: dances the festival dances for the company's evening hall",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "melee-unorthodox-5": {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-5",
+  "name": "Tribal long-whip etiquette master",
+  "archetypeFamily": "gentleman",
+  "twist": "A faultlessly proper Tribal etiquette master who fights with a long whip and blushes at his own thoughts.",
+  "personality": "proper, controlled, polite, secretly lustful, easily flustered",
+  "expression": "a stern, composed face betrayed by a deep flush",
+  "face": "a Tribal face, warm brown skin with a deep flush across high wide cheekbones, a broad straight nose, full firm lips, a fine clean-shaven jaw, dark eyes behind a thin gold monocle, very short black hair with a razor-straight side parting",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, warm brown skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight high-collared long tunic",
+  "clothes": "a tight mulberry long tunic with a high stiff collar, buttoned to the chin with a straight row of small ivory buttons, following every line of his flat chest and narrow waist, spotless ivory gloves, narrow cool-grey trousers pressed to a sharp crease, polished dark shoes",
+  "palette": [
+   [
+    "mulberry",
+    "#7d2450"
+   ],
+   [
+    "ivory",
+    "#f6f0e0"
+   ],
+   [
+    "cool grey",
+    "#8d939c"
+   ]
+  ],
+  "kit": "a long braided leather whip with a slim, neatly wrapped grip",
+  "variant": "long braided leather whip",
+  "work": "Roguery: the Salon's courtier, teaching guests fine manners and courtly charm",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "ranged-unorthodox-5": {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "Mediterranean lasso drill sergeant",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A stern Mediterranean drill sergeant who ropes stragglers and enemies with his lasso and always marches first.",
+  "personality": "strict, orderly, fair, tireless, demanding",
+  "expression": "a hard, level stare, chin high, mouth firm",
+  "face": "a Mediterranean face, olive skin, steel-blue eyes under straight dark brows, a strong Roman nose, a heavy trimmed dark brown moustache over a firm mouth, a square cleft chin, dark brown hair clipped very short and squared",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, olive skin on bare, powerful arms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "sleeveless buttoned uniform jacket",
+  "clothes": "a sleeveless waist-length sergeant's-violet uniform jacket buttoned to the throat, cut close to his chest and narrow waist, bronze epaulettes shaped like overlapping dragon scales above bare arms, pale-lemon cross-belts over the chest, full violet riding breeches tucked into tall polished dark boots",
+  "palette": [
+   [
+    "sergeant's violet",
+    "#4b2a7a"
+   ],
+   [
+    "scale bronze",
+    "#b87a35"
+   ],
+   [
+    "pale lemon",
+    "#f3ee9a"
+   ]
+  ],
+  "kit": "a long coiled war lasso of stout rope with small bronze weights along the loop",
+  "variant": "weighted war lasso",
+  "work": "Leadership: drill trainer teaching recruits to march and keep the line",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "dragonkin"
+ },
+ "fire-5": {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-5",
+  "name": "Desert falling-fire mage",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm, hollow-eyed Desert fire mage who catches falling fire in his bare hands and fears nothing.",
+  "personality": "fearless, detached, quiet, weary, gentle",
+  "expression": "an empty, calm gaze with a faint, indifferent smile",
+  "face": "a Desert face, deep brown skin, still pale amber eyes set deep in hollow sockets, a long high-bridged nose, sharp cheekbones, a finely cut mouth, a clean-shaven narrow jaw, long straight hair faded to ash grey, loose to the waist",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, deep brown skin, a broad pale starburst scar over the heart",
+  "mark": "body scar: a broad pale starburst scar over the heart",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless high-necked sleeveless top",
+  "clothes": "a high-necked sleeveless charred-violet linen top, close over the flat chest and fully open at the back, a hole burnt through over the heart with glowing ember-orange edges, baring the pale scar beneath, loose ash-white linen trousers low on the hips, bare feet",
+  "palette": [
+   [
+    "charred violet",
+    "#3a2a44"
+   ],
+   [
+    "ash white",
+    "#dcd8d0"
+   ],
+   [
+    "ember orange",
+    "#ff7a1a"
+   ]
+  ],
+  "kit": "a rain of small white-hot falling flames, caught in his bare hands",
+  "variant": "rain of white-hot falling fire",
+  "work": "Doctor: warms the baths and tends the sick in the bathhouse",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Beach islander spring-guardian stone mage",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A solemn Beach guardian who swore to protect one spring and keeps his word with stone and water.",
+  "personality": "honourable, steadfast, serious, selfless, truthful",
+  "expression": "grave steady eyes, quiet resolve",
+  "face": "a Beach islander face, Polynesian, brown skin, high wide cheekbones, a strong broad nose, grave deep-set dark grey eyes under level brows, thick dark brown hair swept straight back to the nape, a short full dark brown beard along a square jaw",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, warm brown skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "enamelled full plate",
+  "clothes": "smooth full plate armour enamelled in spring turquoise from neck to foot, ripple rings engraved across the broad breastplate, wet-stone-grey steel at the edges and joints, plates shaped close to his thick arms and thighs, an oath-maroon ribbon tied round one upper arm",
+  "palette": [
+   [
+    "spring turquoise",
+    "#2fa7b5"
+   ],
+   [
+    "wet stone grey",
+    "#8b9496"
+   ],
+   [
+    "oath maroon",
+    "#5e1f2b"
+   ]
+  ],
+  "kit": "smooth grey standing stones raised from the ground and a rushing stream of clear spring water",
+  "variant": "standing stones and rushing spring water",
+  "work": "Mining: cutting stone blocks in the quarry and lining the company's wells",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "western"
+ },
+ "crossbow-5": {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "Tribal saw-bolt crossbow fiend",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A gleeful, unhinged Tribal crossbowman who giggles as his saw-toothed bolts fly and obeys only the captain.",
+  "personality": "unhinged, playful, cruel, unpredictable, oddly obedient",
+  "expression": "a huge manic grin, wild unblinking eyes",
+  "face": "a Tribal face, brown skin, sharp high cheekbones, a broad straight nose, a strong clean-shaven jaw, wide yellow-brown eyes with tiny pupils, a huge manic grin of white teeth, bone-white dyed twists standing up in every direction",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, brown skin with bold paint across the chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapped sleeves and fur shorts",
+  "clothes": "two long ragged blood-red cloth sleeves from shoulder to wrist, joined by black leather straps across his bare painted chest, bare hard abs, tight wolf-black fur shorts laced up the sides with toxic-violet cord, bare thighs and bare feet",
+  "palette": [
+   [
+    "blood red",
+    "#c4122f"
+   ],
+   [
+    "wolf black",
+    "#1b1a1d"
+   ],
+   [
+    "toxic violet",
+    "#9a3fe0"
+   ]
+  ],
+  "kit": "a heavy crossbow with jagged bone limbs and a hide quiver of saw-toothed bolts",
+  "variant": "jagged bone-limbed crossbow, saw-toothed bolts",
+  "work": "Intimidation: scaring unruly thralls into obedience for the thrall master",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ "lore-6": {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-6",
+  "name": "Indian star-globe scholar",
+  "archetypeFamily": "narcissist",
+  "twist": "A smug Indian star scholar who corrects everyone with his brass globe and never doubts himself for a moment.",
+  "personality": "smug, vain, witty, confident, stubborn",
+  "expression": "a self-satisfied smirk, chin tilted, eyelids low",
+  "face": "an Indian face, fair skin, long violet-brown eyes under low lids and fine arched brows, a slim high-bridged nose, a smooth clean-shaven jaw, smirking full lips, blue-black hair in an elegant swept-up wave with one loose curl",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a silk hip drape",
+  "clothes": "a bare chest under many layered fine polished-gold chains that fall from the neck to the narrow waist, an iris-purple silk drape wrapped low on the hips and ending at the knee, one long sheer pistachio scarf trailing from the shoulder, bare feet",
+  "palette": [
+   [
+    "iris purple",
+    "#6a45b8"
+   ],
+   [
+    "pistachio",
+    "#c5dc8e"
+   ],
+   [
+    "polished gold",
+    "#d9a520"
+   ]
+  ],
+  "kit": "a polished brass star globe set with tiny engraved stars and a slim brass pointer",
+  "variant": "brass star globe and pointer",
+  "work": "Lore: scribe, drawing star charts and correcting the company's old sky maps",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ "spirit-nature-5": {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "Mediterranean octopus-spirit sea druid",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A tight-fisted Mediterranean sea druid who counts every coin while his glowing octopus spirit grips the purses.",
+  "personality": "stingy, shrewd, anxious, practical, stubborn",
+  "expression": "a suspicious frown, lips pressed, silently counting",
+  "face": "a Mediterranean face with olive skin, a strong straight nose, sharp black-brown eyes under thick frowning brows, firm pressed lips, a heavy handsome jaw with a rough black beard, short dark hair cut badly and unevenly by his own hand",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, sun-warmed olive skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open patched coat",
+  "clothes": "a threadbare olive-drab coat covered in mismatched patches of copper-brown and faded octopus-pink cloth, far too small to close over his bare chest and hard abs, sleeves tight on his thick arms, old worn breeches tied at the waist with rope, bare feet",
+  "palette": [
+   [
+    "threadbare olive",
+    "#77753c"
+   ],
+   [
+    "octopus pink",
+    "#f27fa5"
+   ],
+   [
+    "copper coin",
+    "#b5622f"
+   ]
+  ],
+  "kit": "a glowing pink dog-sized octopus spirit with small leather coin purses gripped in its tentacles",
+  "variant": "glowing dog-sized octopus spirit",
+  "work": "Negotiation: trader who haggles over the company's supplies and counts every coin",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Desert lamp-tray healer",
+  "archetypeFamily": "reluctant hero",
+  "twist": "An overworked, obliging Desert healer who says yes to everyone and carries warm healing lights on a tray.",
+  "personality": "obliging, timid, kind, tired, self-effacing",
+  "expression": "an apologetic smile under worried, upturned brows",
+  "face": "a Desert face, tanned skin, soft light brown hair flopping over his forehead, a short fuzzy light brown beard along a strong jaw, round grey-green eyes, a little tired, under thick upturned brows, a high-bridged nose, a gentle full mouth",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, warm tanned skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest under short work apron",
+  "clothes": "a short pale-pistachio cotton work apron on thin neck straps, cut narrow so his bare chest, heavy shoulders and round belly show at both sides, tied at the back with a lamp-gold cord, snug dusk-mauve knee breeches fitted over thick thighs, bare calves, bare feet",
+  "palette": [
+   [
+    "pale pistachio",
+    "#bfe3a0"
+   ],
+   [
+    "dusk mauve",
+    "#9a5f8f"
+   ],
+   [
+    "lamp gold",
+    "#ffd568"
+   ]
+  ],
+  "kit": "a round brass tray crowded with small, warm, glowing golden healing lights",
+  "variant": "tray of glowing healing lights",
+  "work": "Doctor: carries medicines and fresh bandages to every bed in the infirmary",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ "thrall-bow-3": {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-3",
+  "name": "Desert garrison-archer thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A vicious Desert archer who shoots, punches and bites before anybody has finished speaking.",
+  "personality": "violent, reckless, hot-tempered, fearless, blunt",
+  "expression": "bared teeth, wild stare, ready to lunge",
+  "face": "a Desert face, sun-tanned skin, henna-orange hair, short, jagged and unevenly hacked, bright yellow-green eyes under low slanting dark brows, a lean hawkish nose, sharp cheekbones, a hard angular jaw with rough dark stubble",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, sun-tanned skin on bare chest, arms and thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "half chest guard with a war kilt",
+  "clothes": "a cracked black hide half chest guard strapped over his left shoulder and pec, its edges split and scuffed, the rest of his chest and his abs bare; a short pleated war kilt in faded mustard wool, frayed at the hem, on a dried-crimson cloth belt; battered black hide sandals",
+  "palette": [
+   [
+    "faded mustard",
+    "#b08d2e"
+   ],
+   [
+    "cracked black",
+    "#2a2628"
+   ],
+   [
+    "dried crimson",
+    "#7a2526"
+   ]
+  ],
+  "kit": "a short iron bow with spiked tips and a scuffed black hide quiver of heavy arrows",
+  "variant": "short iron bow with spiked tips",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Violent",
+  "before": "A garrison archer jailed for beating his own officers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, a spiked iron collar sits round his neck, and an open iron muzzle hangs unfastened below his chin.",
+  "jobPiece": "short iron bow with spiked tips",
+  "keepsake": "",
+  "work": "Marksman: shoots fast, savage rounds at straw targets for a roaring tournament crowd"
+ },
+ "thrall-frost-3": {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-3",
+  "name": "Tribal barley-farmer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A bitter Tribal highland farmer who swings an ice-bladed sickle and glares at everyone who profited.",
+  "personality": "resentful, bitter, unforgiving, proud, hard-working",
+  "expression": "cold accusing glare, jaw clenched hard",
+  "face": "a Tribal face, rich brown skin, black hair in thick cornrows ending in a short knot, heavy side whiskers joined to a moustache, a bare strong chin, deep-set dark hazel eyes, thick low brows, a broad straight nose, wide cheekbones",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, rich brown skin on bare chest, shoulders and legs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short field wrap",
+  "clothes": "bare chest and shoulders; a short checked field wrap in faded teal and barley, hitched up high on his thick thighs and knotted at one hip, its cloth thin and patched with clay rust; thick matted barley-coloured fleece wraps round both forearms, tied with clay-rust cord; bare feet",
+  "palette": [
+   [
+    "faded field teal",
+    "#3f6a68"
+   ],
+   [
+    "barley",
+    "#c2a56a"
+   ],
+   [
+    "clay rust",
+    "#8a4a35"
+   ]
+  ],
+  "kit": "a worn wooden-handled harvest sickle with a long curved blade of clear, frosty ice",
+  "variant": "harvest sickle with a long ice blade",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resentful",
+  "before": "A highland barley farmer whose land was stolen",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron cuffs on both wrists are joined by a long chain, and an iron collar, riveted shut at the back, sits round his thick neck, its front smooth and plain.",
+  "jobPiece": "harvest sickle with an ice blade",
+  "keepsake": "the old iron key of his stolen farmhouse on a cord",
+  "work": "Mage: freezes water into heavy blocks and cuts them to size for the tower's cold store"
+ },
+ "thrall-faith-3": {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-3",
+  "name": "Indian high-priest thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A lordly Indian high priest who shields fighters with his sacred whisk and gives his own guards orders.",
+  "personality": "commanding, haughty, self-assured, impatient, protective",
+  "expression": "chin high, brows raised, waiting to be obeyed",
+  "face": "an Indian face, deep brown skin, thick black hair with a broad white streak at each temple, swept back in high waves to the collar, a grand upturned moustache, a shaved chin, piercing light hazel eyes, a strong high-bridged nose",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, deep brown skin on his strong neck and large hands",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high priest's cloak over a robe",
+  "clothes": "a floor-length high priest's cloak in faded raspberry, hung from his very broad shoulders and closed down the front with tarnished silver clasps, its tall stiff fan-shaped collar standing behind his head, its hem scuffed and threadbare; under it a loose worn-cream robe to the ankles; flat cream cloth slippers",
+  "palette": [
+   [
+    "faded raspberry",
+    "#a03a5c"
+   ],
+   [
+    "worn cream",
+    "#dccfb4"
+   ],
+   [
+    "tarnished silver",
+    "#8f9196"
+   ]
+  ],
+  "kit": "a long white yak-tail whisk with a silver handle, soft pale shielding light trailing from its hair",
+  "variant": "white yak-tail whisk with a silver handle",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Still in charge",
+  "before": "A high priest who ruled a rich temple town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of broad, smooth iron cuffs, one round each wrist, with no chain between them, worn like a lord's bracelets.",
+  "jobPiece": "white yak-tail whisk",
+  "keepsake": "a heavy silver ring of office with a dark garnet",
+  "work": "Priest: leads the shrine's blessings and tells every visitor where to stand"
+ }
+}

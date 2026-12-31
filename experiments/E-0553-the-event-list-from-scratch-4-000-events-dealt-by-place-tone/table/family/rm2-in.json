@@ -1,0 +1,262 @@
+[
+ {
+  "id": "rm02",
+  "kind": "Return",
+  "thing": [
+   "northerner",
+   "westerner"
+  ],
+  "facts": "The mother {B} is a northerner; the grown child {C} is a westerner, twenty years old. The place {C} comes from: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm06",
+  "kind": "Return",
+  "thing": [
+   "northerner",
+   "catfolk"
+  ],
+  "facts": "The mother {B} is a northerner; the grown child {C} is a catfolk, twenty years old. The place {C} comes from: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm10",
+  "kind": "Return",
+  "thing": [
+   "westerner",
+   "northerner"
+  ],
+  "facts": "The mother {B} is a westerner; the grown child {C} is a northerner, twenty years old. The place {C} comes from: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm14",
+  "kind": "Return",
+  "thing": [
+   "westerner",
+   "wolfkin"
+  ],
+  "facts": "The mother {B} is a westerner; the grown child {C} is a wolfkin, twenty years old. The place {C} comes from: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm18",
+  "kind": "Return",
+  "thing": [
+   "westerner",
+   "orc"
+  ],
+  "facts": "The mother {B} is a westerner; the grown child {C} is an orc, twenty years old. The place {C} comes from: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm22",
+  "kind": "Return",
+  "thing": [
+   "easterner",
+   "southerner"
+  ],
+  "facts": "The mother {B} is an easterner; the grown child {C} is a southerner, twenty years old. The place {C} comes from: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm26",
+  "kind": "Return",
+  "thing": [
+   "easterner",
+   "dragonkin"
+  ],
+  "facts": "The mother {B} is an easterner; the grown child {C} is a dragonkin, twenty years old. The place {C} comes from: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm30",
+  "kind": "Return",
+  "thing": [
+   "southerner",
+   "easterner"
+  ],
+  "facts": "The mother {B} is a southerner; the grown child {C} is an easterner, twenty years old. The place {C} comes from: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm34",
+  "kind": "Return",
+  "thing": [
+   "southerner",
+   "elf"
+  ],
+  "facts": "The mother {B} is a southerner; the grown child {C} is an elf, twenty years old. The place {C} comes from: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm38",
+  "kind": "Return",
+  "thing": [
+   "wolfkin",
+   "westerner"
+  ],
+  "facts": "The mother {B} is a wolfkin; the grown child {C} is a westerner, twenty years old. The place {C} comes from: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm42",
+  "kind": "Return",
+  "thing": [
+   "wolfkin",
+   "catfolk"
+  ],
+  "facts": "The mother {B} is a wolfkin; the grown child {C} is a catfolk, twenty years old. The place {C} comes from: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm46",
+  "kind": "Return",
+  "thing": [
+   "catfolk",
+   "northerner"
+  ],
+  "facts": "The mother {B} is a catfolk; the grown child {C} is a northerner, twenty years old. The place {C} comes from: the hall of the old gods above the clouds, where one feast lasts a year, in the region of the Northern Jarldom.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm50",
+  "kind": "Return",
+  "thing": [
+   "catfolk",
+   "wolfkin"
+  ],
+  "facts": "The mother {B} is a catfolk; the grown child {C} is a wolfkin, twenty years old. The place {C} comes from: the forest of the ancestors, which only the bone witches can enter, in the region of the Wolfkin Tribes.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm54",
+  "kind": "Return",
+  "thing": [
+   "catfolk",
+   "orc"
+  ],
+  "facts": "The mother {B} is a catfolk; the grown child {C} is an orc, twenty years old. The place {C} comes from: the war camp of the ancestors, which the blood-shamans open with drums, in the region of the Orc Horde.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm58",
+  "kind": "Return",
+  "thing": [
+   "elf",
+   "southerner"
+  ],
+  "facts": "The mother {B} is an elf; the grown child {C} is a southerner, twenty years old. The place {C} comes from: an island that rises from the sea only at high tide, kept by the sea witches, in the region of the Southern Isles.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm62",
+  "kind": "Return",
+  "thing": [
+   "elf",
+   "dragonkin"
+  ],
+  "facts": "The mother {B} is an elf; the grown child {C} is a dragonkin, twenty years old. The place {C} comes from: a valley inside the mountain, where the oldest dragon sleeps and dreams, in the region of the Dragon Throne.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm66",
+  "kind": "Return",
+  "thing": [
+   "dragonkin",
+   "easterner"
+  ],
+  "facts": "The mother {B} is a dragonkin; the grown child {C} is an easterner, twenty years old. The place {C} comes from: a school of the immortals on a mountain in the mist, in the region of the Eastern Empire.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm70",
+  "kind": "Return",
+  "thing": [
+   "dragonkin",
+   "elf"
+  ],
+  "facts": "The mother {B} is a dragonkin; the grown child {C} is an elf, twenty years old. The place {C} comes from: a grove at the heart of the oldest tree, in the region of the Elven Woods.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm74",
+  "kind": "Return",
+  "thing": [
+   "orc",
+   "westerner"
+  ],
+  "facts": "The mother {B} is an orc; the grown child {C} is a westerner, twenty years old. The place {C} comes from: an enchanted castle behind a hedge of roses, in the region of the Western Kingdom.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ },
+ {
+  "id": "rm78",
+  "kind": "Return",
+  "thing": [
+   "orc",
+   "catfolk"
+  ],
+  "facts": "The mother {B} is an orc; the grown child {C} is a catfolk, twenty years old. The place {C} comes from: a palace inside a djinn's lamp, in the region of the Catfolk Bazaar.",
+  "who": [
+   "{B} a woman, the mother; {C} a woman, the daughter",
+   "{B} a woman, the mother; {C} a man, the son"
+  ]
+ }
+]

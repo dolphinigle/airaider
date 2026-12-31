@@ -2,10 +2,10 @@
 id: E-0764
 title: The weekly paper by the stars of its event, concept art for v6
 date: 2026-12-30
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: research                 # sim | playtest | lab | judge | research
 question: How should the weekly paper look for events of 1 to 5 stars, so that a glance tells how big the week's news is?
-verdict:                  # one line, filled in when done: the answer
+verdict: The frame stays the same every week; the event takes half the middle part at 1 star, 60% at 2, all of it at 3, the same with a black headline at 4, the whole page beside the constant right column at 5.  # one line, filled in when done: the answer
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -36,8 +36,10 @@ Haiku on all ten (`look.py`, `raw/look/`): all story words right, the event's ow
 
 **Round 2 (point 4004):** every star one step quieter: 1 star half the middle, three of the game's own adverts in the other half; 2 to 5 stars in the layouts that 1 to 4 had in set A; 5 stars also a second way, over the News column at the left (`c-5w`). Six edits, `prompts/c-*.txt`, `draw.sh`, side by side in 2.5 minutes. Haiku: all words, stars and the 14th tile right in all six; the story takes about 7, 26, 26, 32, 38% and 47% (`c-5w`). The 2 and 3 star papers are nearly the same size: only the headline differs. 
 
-**Round 3 (point 4012):** all five edits of one paper (`raw/pics/base.png`, round 2's 4 stars; `prompts/d-*.txt`), then `join.py` lays that paper's masthead, week tiles and right column over each, to the pixel (`raw/pics/e-*.png`). News takes 28, 28, 23 and 18% of the width at 1 to 4 stars; at 5 it lies half see-through on the picture. Haiku: all words, stars and the 14th tile right, no seam. The empty strip in the right column above the button is there on every paper. 
+**Round 3 (point 4012):** all five edits of one paper (`raw/pics/base.png`, round 2's 4 stars; `prompts/d-*.txt`), then `join.py` lays that paper's masthead, week tiles and right column over each, to the pixel (`raw/pics/e-*.png`). News takes 18% of the width at 1 to 4 stars (measured; the prompts asked for 28, 28, 23 and 18, and the drawings kept the base paper's); at 5 it lies half see-through on the picture. Haiku: all words, stars and the 14th tile right, no seam. The empty strip in the right column above the button is there on every paper. 
 
-**Round 4 (point 4015):** `prompts/f-*.txt`, then `join.py f:1 ..` (the constant parts, and round 3's News column over 1 to 4) and `last.py` (the 1-star rule to the exact middle) -> `raw/pics/g-1..5.png`. The small news are the game's own (n-fallen, n-statueloses, n-pigeon). Haiku: all words, stars and the 14th tile right, no seam. In the picture only: the first two lines of the 5-star text are spaced wide. **2 to 5 stars are good (point 4018).** For 1 star `two.py l-shepherd mill` sets two of the game's large engravings, without words, into the right half in place of the small news; nothing is drawn again. **The new 1 star waits for the designer; then all five go into concept-art.md as `screens/paper-stars-1..5`.**
+**Round 4 (point 4015):** `prompts/f-*.txt`, then `join.py f:1 ..` (the constant parts, and round 3's News column over 1 to 4) and `last.py` (the 1-star rule to the exact middle) -> `raw/pics/g-1..5.png`. The small news are the game's own (n-fallen, n-statueloses, n-pigeon). Haiku: all words, stars and the 14th tile right, no seam. In the picture only: the first two lines of the 5-star text are spaced wide. **2 to 5 stars are good (point 4018).** For 1 star `two.py l-shepherd mill` sets two of the game's large engravings, without words, into the right half in place of the small news; nothing is drawn again. **All five are accepted (point 4019: "yup good. save and record all of these").**
 
 ## Verdict
+
+Accepted (point 4019). The five: `raw/pics/g-1..5.png`, filed as `docs/img/concept-art/screens/paper-stars-1..5-*.jpg`; the rules: [concept-art.md](../../docs/design/concept-art.md) "The paper by the stars of its event". Learned: draw a set of screens as edits of one paper and lay its constant parts over each by code (`join.py`), then nothing that must stay the same can move; pictures the game already has are set in by code (`two.py`), not drawn again.

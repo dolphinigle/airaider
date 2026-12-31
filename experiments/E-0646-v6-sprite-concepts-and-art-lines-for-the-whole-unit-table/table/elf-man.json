@@ -6912,42 +6912,6 @@
   }
  },
  {
-  "id": "thrall-artistry-3",
-  "concept": {
-   "idle": "lets fiddle and bow hang at his sides",
-   "sad": "loosens the fiddle strings one by one",
-   "leisure": "reads yellowed sheet music, fingers moving silently",
-   "rest": "sleeps slumped over his knees, fiddle for pillow",
-   "talk": "shrugs wearily, bow turned out in his hand",
-   "angry": "bites off a broken bow hair, staring coldly",
-   "surprised": "staggers behind his raised bow, tunic sleeve ripped",
-   "celebrate": "plucks one merry note, almost smiling",
-   "work": "saws firewood with his tireless bowing arm",
-   "walk": "fiddle under left arm, bow trailing from fingers",
-   "blow": "clubs overhand with the fiddle, face still empty"
-  },
-  "art": {
-   "who": "Elf man, tall, spare and mature with pale skin, long straight ash-silver hair, silver stubble, drooping ears, long threadbare grey tunic, dark fiddle and bow",
-   "idle": "He stands with sunken shoulders, fiddle and bow hanging at his sides, staring emptily at the ground.",
-   "sad": "He kneels and lays the bow across his grounded fiddle, as if burying it, hollow-faced.",
-   "leisure": "He reads a yellowed sheet of music, his free hand fingering the notes in the air, absorbed.",
-   "rest": "He sleeps sitting, slumped over his drawn-up knees with the fiddle as his pillow, worn out.",
-   "talk": "He shrugs wearily at someone on the right, the bow turned outward in his open hand.",
-   "angry": "He bites a broken hair off his bow and pulls it taut, staring coldly.",
-   "surprised": "He staggers backward behind his raised bow, flinching, one long sleeve ripped loose from his tunic.",
-   "torn": "one tunic sleeve ripped off at the shoulder, the tunic's side split from hem to thigh",
-   "celebrate": "He holds the fiddle up by his ear and plucks one merry note, almost smiling.",
-   "a": "He leans over a log on a small sawhorse, pushing the long handsaw fully forward, dull-eyed.",
-   "b": "He leans away from the log on the small sawhorse, handsaw drawn back past his ribs, bitterly weary.",
-   "other": "",
-   "windup": "He leans back to the left, the fiddle raised by its neck high behind his head, his face empty.",
-   "attack": "He brings the fiddle clubbing down far to the right, his whole body behind it, his face still empty.",
-   "carry": "Fiddle under left arm, bow trailing from right hand",
-   "swing": "right",
-   "grip": "right hand"
-  }
- },
- {
   "id": "thrall-artistry-4",
   "concept": {
    "idle": "balances one humming bronze bowl on his fingertips",
@@ -8169,42 +8133,6 @@
    "carry": "Letter case tucked under the right arm",
    "swing": "left",
    "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-lore-3",
-  "concept": {
-   "idle": "cradles the twine-tied books, head bowed",
-   "sad": "lays a faltering oath hand on a book",
-   "leisure": "mends a broken book spine with glue",
-   "rest": "sleeps sitting, shawl hood up, books as armrest",
-   "talk": "confesses with one hand raised, eyes lowered",
-   "angry": "rips his own false signature into thin strips",
-   "surprised": "lunges after his spilling books, shift ripped open",
-   "celebrate": "laughs through tears, drying them with his beard",
-   "work": "scrapes a false word off the parchment",
-   "walk": "carries books on one hip, holding shawl closed",
-   "blow": "swings the stacked books by their twine"
-  },
-  "art": {
-   "who": "Mature elf man, rangy, pale skin, limp long grey-brown hair and untrimmed beard, pointed ear tips, thick rope cuffs, old books tied with twine.",
-   "idle": "He cradles the twine-tied books against his chest like a treasure, head bowed, sorrowful.",
-   "sad": "He kneels before his stacked books, one hand hovering over them for an oath, ashamed.",
-   "leisure": "He sits cross-legged, brushing glue along the spine of a broken book, quietly content.",
-   "rest": "He sleeps sitting curled up, shawl hood over his head, one arm on his stacked books.",
-   "talk": "He confesses to someone on the right, one palm raised, books held close, eyes lowered.",
-   "angry": "He rips a signed parchment into long thin strips, glaring at it with bitter shame.",
-   "surprised": "He lunges after his books as they spill through the air, arms outstretched, horrified.",
-   "torn": "the long shift is ripped open down the chest and up one thigh, the shawl shredded",
-   "celebrate": "He laughs through tears, drying his eyes with the end of his long beard.",
-   "a": "He hunches over a small slanted desk, scraping knife set at the top of the parchment, ashamed.",
-   "b": "He hunches lower over the small slanted desk, scraping knife dragged down to the parchment's bottom, anguished.",
-   "other": "",
-   "windup": "He twists far to the left, the bundle of books swung back high on its twine.",
-   "attack": "He swings the bundle of books by its twine far out to the right, crying out.",
-   "carry": "Books on the left hip, right hand closing shawl",
-   "swing": "none",
-   "grip": "right hand"
   }
  },
  {

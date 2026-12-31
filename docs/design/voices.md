@@ -7,7 +7,7 @@
 - **Model:** Gemini 3.8 Flash TTS, `gemini-3.8-flash-tts`. Not OpenAI, not Gemini 3.1 (section 2).
 - **Three texts make a clip:** the **description** of the voice (once a person), the **words**, the **direction** (often none).
 - **The personality goes into the description, the feeling into the words, and the direction stays as short as it can be.**
-- **50 clips a set, 25 kinds of noise, 383 sets:** about $8 for everything until 31 December 2026, twice that after.
+- **50 clips a set, 25 kinds of noise, 377 sets** (383 until point 4044 took out Broken will and the two gagged dispositions, him and her: those six are not needed any more): about $8 for everything until 31 December 2026, twice that after.
 - **Always through Batch.** One set first, heard by the designer, then many.
 
 ## 2. The model
@@ -94,7 +94,7 @@ One set for every personality and disposition, him and her.
 | **Work very well** | rich and intimate ("very very good"); resonant (it sounds cheerful), full-voiced, excitable, animated, soft-spoken; vocal fry ("great"; write "a touch of vocal fry") |
 | **Work too** | textured (the rough voice, in place of hoarse and gravelly), commanding, firm; hard-hitting ("decent") |
 | **Work best: a whole character** | "ara, ara" (velvety, mellow, amused, gently teasing), the noble lady's "Ohohoho!" ("stupid well"), sleepy and tipsy ("amazing"), old and crackly ("stupid well") |
-| **Only half** | sing-song; a gagged "Mmph!" |
+| **Only half** | sing-song; a muffled "Mmph!" |
 | **Do not work** | hoarse, gravelly, throaty; mumbling (better as a direction) |
 | **The same thing** | slow and unhurried |
 | **Good in a whole voice** (point 3859) | robotic; the personality after the keywords |
@@ -233,6 +233,6 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 
 ## 11. Still open
 
-- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and being recorded (point 3885), 129 done by 30 December; Google allowed about 95 new voices that day. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
+- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and being recorded (point 3885), 133 done by 31 December; Google allowed about 95 new voices that day. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
 - **Enemies** (B36): the same way; an orc and a goblin were tried in E-0748.
 - **A voice for one merc, made in the game's menu** and paid from the AI credit (C43): Gemini too *(Claude's reading)*.

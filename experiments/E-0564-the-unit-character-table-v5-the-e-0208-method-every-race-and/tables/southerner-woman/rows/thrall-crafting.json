@@ -186,52 +186,5 @@
   "restraint": "Her wrists roped together with rough cord and a short slack length, a rawhide cord collar tied snug round her neck.",
   "jobPiece": "a carved sandalwood box",
   "keepsake": "a violet hair ribbon"
- },
- {
-  "kind": "thrall",
-  "group": "thrall-crafting",
-  "job": "Crafting (top skill of a thrall)",
-  "id": "thrall-crafting-5",
-  "name": "Mediterranean siege-carpenter thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A weary Mediterranean siege carpenter who shapes plain planks now and rarely looks up.",
-  "personality": "weary, silent, hardworking, withdrawn",
-  "expression": "a tired, lowered gaze, mouth set",
-  "face": "a Mediterranean face, light olive skin, chin-length dark brown hair cropped rough and uneven, tired grey-green deep-set eyes, a strong straight nose, dark heavy brows, a firm jaw",
-  "body": "toned",
-  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; light olive arms, shoulders and midriff",
-  "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "cropped vest over low breeches",
-  "clothes": "torn faded hide sapper's vest laced at the front and cut to the ribs, midriff bare, low scuffed mud-grey breeches on a plain belt, tarnished iron buckles, worn ankle boots",
-  "palette": [
-   [
-    "faded hide",
-    "#8a6e52"
-   ],
-   [
-    "mud grey",
-    "#6b675e"
-   ],
-   [
-    "tarnished iron",
-    "#59606a"
-   ]
-  ],
-  "kit": "a cooper's adze with a worn ash handle",
-  "variant": "cooper's adze",
-  "work": "Crafting: shapes planks and staves in the workshop",
-  "heritage": "mediterranean",
-  "skin": "olive",
-  "dress": "southern",
-  "disposition": "Broken will",
-  "before": "a legion sapper who built siege towers",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "Her ankles chained together with a short dark iron chain between rough fetters, a broad flat iron collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a cooper's adze",
-  "keepsake": ""
  }
 ]

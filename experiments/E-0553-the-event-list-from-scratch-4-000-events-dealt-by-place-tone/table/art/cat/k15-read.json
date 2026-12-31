@@ -1,0 +1,70 @@
+[
+ {
+  "id": "e7032-3",
+  "fault": "The king who forbids the catfolk to travel is missing, so the bridegroom walking from the flower arch beside a woman looks like a couple who have just married",
+  "set": {
+   "people": [
+    [
+     "the catfolk bridegroom",
+     "catfolk",
+     "man",
+     "hunk",
+     "white tiger"
+    ],
+    [
+     "our merc",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the rejected king left standing at the altar",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e7034-3",
+  "fault": "The greedy Hoardlord who paid the single coin is missing, so the throne hall shows nobody for the hero to be angry at",
+  "set": {
+   "people": [
+    [
+     "the angry dragonkin hero",
+     "dragonkin",
+     "man",
+     "bara",
+     "red dragon, tail with spikes along the top"
+    ],
+    [
+     "our merc",
+     "catfolk",
+     "woman",
+     "slender",
+     "tiger, short orange hair"
+    ],
+    [
+     "the greedy Hoardlord on the throne",
+     "dragonkin",
+     "man",
+     "chubby",
+     "gold dragon, thick tail with smooth scales"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e7040-3",
+  "fault": "The view from inside the cave looks out at the sunrise, so the dead dragon in the shadow behind the people cannot be seen behind them",
+  "set": {
+   "view": "from just outside the cave, looking in at its mouth"
+  },
+  "serious": 2
+ }
+]

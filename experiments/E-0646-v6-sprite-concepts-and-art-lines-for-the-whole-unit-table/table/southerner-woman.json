@@ -7681,42 +7681,6 @@
   }
  },
  {
-  "id": "thrall-crafting-5",
-  "concept": {
-   "idle": "studies the tiny catapult on her palm, adze lowered",
-   "sad": "folds the tiny catapult's arm down flat",
-   "leisure": "flicks a pebble from her tiny catapult",
-   "rest": "pulls off one boot, rubbing her fettered ankle",
-   "talk": "scratches a plank mark with her thumbnail, muttering",
-   "angry": "sinks the adze into a log, silent",
-   "surprised": "tips backward over her adze, vest laces snapped",
-   "celebrate": "pats the tiny catapult, almost smiling",
-   "work": "hews a plank with a heavy adze",
-   "walk": "adze on right shoulder, left arm hanging",
-   "blow": "heaves the adze over like a catapult arm"
-  },
-  "art": {
-   "who": "Sporty, toned Mediterranean woman with rough chin-length dark brown hair, a broad iron collar, a cropped hide vest, chained ankle fetters and an adze",
-   "idle": "She gazes wearily at the tiny catapult on her palm, her adze hanging low in the other hand.",
-   "sad": "She folds down the arm of her tiny catapult with one finger, head hanging, eyes dull.",
-   "leisure": "She slides two small pieces of wood into a perfect joint and apart again, faintly satisfied.",
-   "rest": "She sits with one boot off, rubbing her sore ankle below the iron fetter, eyes half closed.",
-   "talk": "She scratches a mark into an upright plank with her thumbnail, muttering to the right, eyes lowered.",
-   "angry": "She stands bent over a short log, both hands on the adze sunk deep in it, jaw clenched.",
-   "surprised": "She tips over backward across her adze, arms flung out, blank eyes suddenly wide.",
-   "torn": "the vest laces snapped but the chest covered, one breeches leg ripped open to the thigh",
-   "celebrate": "She pats the tiny catapult on her palm with one finger, almost smiling.",
-   "a": "She stands over a short plank on a low block, adze raised above her shoulder, eyes down, weary.",
-   "b": "She stands bent over the same plank, adze swung down onto its edge, eyes down, weary.",
-   "other": "",
-   "windup": "She leans far back to the left, the adze drawn back high behind her head in both hands.",
-   "attack": "She heaves the adze over and down to the right with both hands, her whole body thrown after it.",
-   "carry": "Adze on the right shoulder",
-   "swing": "left",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-doctor-1",
   "concept": {
    "idle": "stirs the green herbs with one slow finger",
@@ -10162,42 +10126,6 @@
    "carry": "Wrist plank held level like a tray",
    "swing": "none",
    "grip": "both hands"
-  }
- },
- {
-  "id": "thrall-survival-4",
-  "concept": {
-   "idle": "runs the snare cord through her fingers, listening",
-   "sad": "presses her faded scarlet armband to her forehead",
-   "leisure": "answers a songbird on a leaf whistle",
-   "rest": "dozes seated, palm flat to feel footsteps",
-   "talk": "gives silent army hand signals, eyes lowered",
-   "angry": "snaps to rigid attention, eyes burning straight ahead",
-   "surprised": "throws herself flat, kurta split up the back",
-   "celebrate": "opens cupped hands and lets a songbird fly",
-   "work": "draws a snare loop tight on its peg",
-   "walk": "wrist cord gathered in hand, birds at belt",
-   "blow": "whips the long wrist cord across the eyes"
-  },
-  "art": {
-   "who": "Indian woman, former army scout with an hourglass figure, one heavy long black braid, the left side of her head shaved, and tired downcast eyes.",
-   "idle": "She stands with her head tilted to listen, running the snare cord slowly through her fingers, grave.",
-   "sad": "She kneels and presses her faded scarlet armband to her forehead with both hands, eyes closed.",
-   "leisure": "She whistles on a leaf to a small songbird perched on her raised finger, softly content.",
-   "rest": "She dozes sitting against her drawn-up knees, one palm pressed flat on the ground, still wary.",
-   "talk": "She gives a silent army signal, one fist raised and one flat hand pointing right, eyes lowered.",
-   "angry": "She stands at rigid attention, fists clenched at her sides, eyes burning straight ahead.",
-   "surprised": "She throws herself down flat on her belly, braid flying up behind her, eyes wide and alert.",
-   "torn": "kurta split up the back to the breast band, one legging ripped open at the thigh",
-   "celebrate": "She opens her cupped hands high above her head and lets a songbird fly, smiling faintly.",
-   "a": "She kneels by a short forked peg, holding the wide cord loop open low with both hands, eyes lowered, grave.",
-   "b": "She kneels by the short forked peg, one hand drawing the cord up to her shoulder, loop closed, solemn.",
-   "other": "",
-   "windup": "She twists away to the left, the long wrist cord swung high behind her, eyes narrowed.",
-   "attack": "She lunges to the right and lashes the long wrist cord out straight at eye height, grim.",
-   "carry": "Wrist cord coiled in the right hand",
-   "swing": "left",
-   "grip": "right hand"
   }
  },
  {

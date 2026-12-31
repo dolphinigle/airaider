@@ -1,0 +1,968 @@
+{
+ "doctor-6": {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-6",
+  "name": "Nordic devoted tonic physician",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted Nordic physician who mixes medicine for one beloved patient and coldly ignores everybody else.",
+  "personality": "obsessive, tender, possessive, patient, cold to others",
+  "expression": "adoring fixed smile, wide unblinking eyes",
+  "face": "a beautiful adult Nordic face with porcelain-fair skin, high fine cheekbones, a slim straight nose and a narrow, clean-shaven jaw; long pale strawberry-blond hair in a loose braid over one shoulder; wide pale green eyes under thin, soft brows",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, porcelain-fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "ribbon-bound silk crossover top",
+  "clothes": "an ivory silk crossover top fitted tight to his slim chest and waist, close petal-pink silk sleeves, cherry-red ribbon wound far too many times around the waist and both wrists and tied in small bows, close-fitting ivory silk trousers, soft petal-pink cloth slippers",
+  "palette": [
+   [
+    "ivory",
+    "#f3ece0"
+   ],
+   [
+    "petal pink",
+    "#e8a7b4"
+   ],
+   [
+    "cherry red",
+    "#b3203a"
+   ]
+  ],
+  "kit": "a small glass bottle of glowing ruby-red tonic and a long-handled silver spoon",
+  "variant": "ruby tonic bottle and silver spoon",
+  "work": "Doctor: mixes tonics and spoon-feeds them to his chosen patient in the infirmary",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "none"
+ },
+ "leadership-6": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-6",
+  "name": "Slavic mead-hall captain",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A tipsy, affectionate Slavic captain who welcomes every recruit with mead and sobers instantly when one is hurt.",
+  "personality": "affectionate, tipsy, merry, generous, protective",
+  "expression": "flushed, loving, slightly drunken grin",
+  "face": "a handsome Slavic face with ruddy fair skin, flushed full cheeks, wide cheekbones, a broad rounded nose and deep laugh lines; tousled auburn curls falling over the forehead, a full curly auburn beard, warm grey-green eyes under thick auburn brows",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, ruddy fair skin with thick auburn hair over the chest, belly and forearms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug quilted captain's doublet",
+  "clothes": "a snug pear-green quilted captain's doublet, buttoned one hole wrong and stretched over his big chest and round belly, foam-cream cords looped at the shoulders, a broad blueberry officer's sash around the waist, sleeves pushed up over hairy forearms, fitted blueberry wool trousers, brown leather boots with folded tops",
+  "palette": [
+   [
+    "pear green",
+    "#a3b83a"
+   ],
+   [
+    "blueberry",
+    "#2e3570"
+   ],
+   [
+    "foam cream",
+    "#f5e8c4"
+   ]
+  ],
+  "kit": "a big wooden tankard of foaming mead and a brass muster bell with a wooden handle",
+  "variant": "mead tankard and brass muster bell",
+  "work": "Leadership: recruiter who welcomes newcomers and signs them on over a shared drink",
+  "heritage": "slavic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ "lightning-5": {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-5",
+  "name": "Nordic storm-wire sapper",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt Nordic sapper who sends lightning through steel wire and always chooses the surest way to win.",
+  "personality": "ruthless, practical, blunt, calm, unsentimental",
+  "expression": "level, unmoved stare, mouth set",
+  "face": "a hard, handsome Nordic face with cool fair skin, flat high cheekbones, a long straight nose, a strong cleft chin and a clean-shaven, squared jaw; iron-blond hair, short at the sides and brushed flat back; hard pale grey eyes under low, straight brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, cool fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-necked tunic with cutaway flanks",
+  "clothes": "a thick, high-necked, sleeveless sapper-grey tunic with both flanks cut away from armpit to hip, baring his ribs and hard waist, mustard hide straps buckled across the open sides, long mustard hide gauntlets to above the elbow with spark-blue stitching, fitted sapper-grey wool trousers, heavy dark grey boots",
+  "palette": [
+   [
+    "sapper grey",
+    "#5b6167"
+   ],
+   [
+    "mustard hide",
+    "#b98a2e"
+   ],
+   [
+    "spark blue",
+    "#8fd0f2"
+   ]
+  ],
+  "kit": "coiled steel wire snares with wooden grips, pale blue lightning running along the loops",
+  "variant": "lightning-charged steel wire snares",
+  "work": "Mining: cuts stone, digs tunnels and props them safely in the mine",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ "animal-companion-5": {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Nordic silver-fox strategist",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A charming Nordic schemer who plans every fight far ahead and lets his silver fox strike last.",
+  "personality": "scheming, charming, patient, observant, secretly fond",
+  "expression": "knowing half-smile, one eyebrow raised",
+  "face": "a sly, handsome Nordic face with fair skin and faint freckles, long angled cheekbones, a narrow high-bridged nose, a tapered clean-shaven jaw and a well-cut mouth; sleek copper hair in a low tail; narrow grey-green eyes under arched copper brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin with faint freckles over the shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted sleeveless velvet coat",
+  "clothes": "a sleeveless, knee-length deep-petrol velvet coat cut close at the chest and waist and fastened to the collar with small rose-copper clasps, full pale-lilac silk sleeves gathered at the wrists, a belt of linked rose-copper leaves, slim deep-petrol trousers, tall soft boots with rose-copper leaf trim",
+  "palette": [
+   [
+    "deep petrol",
+    "#0f3f4a"
+   ],
+   [
+    "rose copper",
+    "#c77a5c"
+   ],
+   [
+    "pale lilac",
+    "#cfc0e0"
+   ]
+  ],
+  "kit": "a large, full-grown black-silver fox with amber eyes, a thick white-tipped tail and a slim rose-copper collar",
+  "variant": "large grown black-silver fox",
+  "work": "Roguery: courtier who charms guests and wins their favour at the Salon",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven",
+  "bodyHair": "none"
+ },
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "Slavic bell-ringing healer",
+  "archetypeFamily": "joker",
+  "twist": "A teasing Slavic healer who pokes fun at every patient while his shining bell closes their wounds.",
+  "personality": "teasing, playful, warm, quick-witted, considerate",
+  "expression": "mischievous grin, one eye winking",
+  "face": "a Slavic face, rosy fair skin, broad high cheekbones, a strong straight nose with a rounded tip, deep laugh lines, sparkling green eyes under thick expressive black brows, thick black curls tumbling over the forehead, a full, bushy black beard",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, rosy fair skin under thick black chest and belly hair, hairy forearms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short vestment with keyhole window",
+  "clothes": "a short cloud-white wool vestment to mid-thigh, a wide keyhole window baring his broad hairy chest, marigold edging around the window, hem and short wide sleeves, a watermelon-pink sash tied snugly around his solid middle, fitted cloud-white trousers, soft tan leather boots with marigold laces",
+  "palette": [
+   [
+    "cloud white",
+    "#f5f3ea"
+   ],
+   [
+    "marigold",
+    "#eda52a"
+   ],
+   [
+    "watermelon pink",
+    "#e0566a"
+   ]
+  ],
+  "kit": "a polished golden hand bell with a wooden handle, ringing out waves of golden light",
+  "variant": "healing hand bell",
+  "work": "Doctor: healer, cleans wounds, changes dressings and cheers up the sick in the infirmary",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ "animal-handling-6": {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-6",
+  "name": "Slavic peacock keeper",
+  "archetypeFamily": "lecher",
+  "twist": "A shamelessly flirtatious Slavic peacock keeper who compliments everyone he meets as he feeds his splendid birds.",
+  "personality": "flirtatious, confident, playful, harmless, good-humoured",
+  "expression": "an inviting smile under lowered lashes",
+  "face": "a Slavic face with soft pink-fair skin, full round cheeks with deep dimples, a short straight nose and full, well-shaped lips; long-lashed grey eyes under smooth arched brows; glossy honey-ash hair in loose waves to the jaw; clean-shaven",
+  "body": "chubby",
+  "bodyText": "a chubby build, the chubby guy archetype: full round cheeks, soft thick arms, a plump chest, a thick soft waist, a soft, gently rounded belly, soft full thighs, no visible muscle; soft pink-fair skin with a light dusting of honey-ash hair on the chest",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder silk wrap blouse",
+  "clothes": "a peacock blue silk wrap blouse slipped off both shoulders to bare his plump upper chest, with full sleeves gathered at the wrists; a wide lime gold sash wound around his soft waist, draped blush pink cotton trousers gathered at the ankles, and flat lime gold leather slippers",
+  "palette": [
+   [
+    "peacock blue",
+    "#1f4fb0"
+   ],
+   [
+    "lime gold",
+    "#c9d23a"
+   ],
+   [
+    "blush pink",
+    "#f3b8c4"
+   ]
+  ],
+  "kit": "a round woven basket of golden grain, and one long, shimmering peacock plume",
+  "variant": "grain basket and peacock plume",
+  "work": "Animal Handling: feeds the peacocks, grooms their long tails and cleans their aviary at the zoo",
+  "heritage": "slavic",
+  "skin": "pink-fair",
+  "dress": "southern",
+  "bodyHair": "light"
+ },
+ "dark-5": {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "Slavic black-star champion",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A grandly dramatic Slavic, certain he is the chosen one, who calls down black stars to protect everyone.",
+  "personality": "dramatic, self-important, sincere, brave, self-sacrificing",
+  "expression": "solemn, fateful stare, chin raised, proud small smile",
+  "face": "a Slavic face, rosy fair skin, high sculpted cheekbones, a proud straight nose, a strong clean-shaven jaw with a firm chin, bright violet-blue eyes under bold straight brows, thick honey-blond hair to the jaw, swept dramatically over one eye",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, rosy fair skin with a light dusting of honey-blond chest hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "clinging velvet star tunic",
+  "clothes": "a long-sleeved ultramarine velvet tunic clinging to every muscle from its high flared collar to the hips, a huge star-white star across the chest, one cerise enamelled steel gauntlet on the right hand, the left hand bare, close-fitting star-white breeches, tall ultramarine leather boots with cerise cuffs",
+  "palette": [
+   [
+    "ultramarine",
+    "#2b2f9e"
+   ],
+   [
+    "star white",
+    "#eef0f6"
+   ],
+   [
+    "cerise",
+    "#d42a5b"
+   ]
+  ],
+  "kit": "a ring of black stars with pale glowing edges that circle him and crash down like comets",
+  "variant": "falling black stars",
+  "work": "Artistry: performs grand heroic tales and songs for the evening crowd",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "western",
+  "bodyHair": "light"
+ },
+ "magic-unorthodox-5": {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Slavic music-box enchanter",
+  "archetypeFamily": "nice guy",
+  "twist": "A painfully shy Slavic whose enchanted music box lulls enemies to sleep while he hopes nobody notices him.",
+  "personality": "timid, self-effacing, gentle, helpful, easily flustered",
+  "expression": "blushing, lowered eyes, small unsure smile",
+  "face": "a Slavic face with pale skin and pink cheeks, wide smooth cheekbones, a soft straight nose, a broad handsome jaw and gentle full lips; large dark-grey eyes with thick lashes; soft dark ash-brown hair, its long fringe half over his eyes; clean-shaven",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; pale skin with a light dusting of dark ash-brown hair on the chest",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized knitted wool coat",
+  "clothes": "an oversized knee-length heather-rose knitted wool coat, soft and thick over his very broad shoulders, sleeves falling past the knuckles, a deep ink-teal shawl collar turned up around his jaw, large primrose wooden buttons down the front, straight ink-teal wool trousers and soft brown leather ankle boots",
+  "palette": [
+   [
+    "heather rose",
+    "#c98a9c"
+   ],
+   [
+    "ink teal",
+    "#1f4a55"
+   ],
+   [
+    "primrose",
+    "#f2df8e"
+   ]
+  ],
+  "kit": "a small enchanted wooden music box with a brass crank, spreading drowsy golden notes",
+  "variant": "enchanted music box",
+  "work": "Crafting: carves and polishes small wooden boxes, bowls and spoons in the woodworking shop",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ "single-weapon-5": {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-5",
+  "name": "Slavic gilded-mace spendthrift",
+  "archetypeFamily": "showman",
+  "twist": "An extravagant Slavic who fights with a gilded mace and spends all his pay on finery and friends.",
+  "personality": "extravagant, generous, carefree, sociable, reckless with money",
+  "expression": "a delighted, open-handed, beaming smile",
+  "face": "a Slavic face with glowing fair skin, high wide cheekbones, a straight, slightly broad nose, a strong clean jaw and full lips under a neat curled moustache; long glossy red-chestnut waves past the shoulders, arched brows and lively blue eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, glowing fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "silk trunks with an ermine stole",
+  "clothes": "a white ermine stole with black-tipped tails hanging open over his bare chest, heaped rich gold necklaces of many lengths across his pecs, short fitted amethyst silk trunks with a narrow gold waistband, broad gold cuffs at both wrists, bare legs, soft amethyst slippers edged in gold",
+  "palette": [
+   [
+    "ermine white",
+    "#f7f3ec"
+   ],
+   [
+    "amethyst",
+    "#8a3fa8"
+   ],
+   [
+    "rich gold",
+    "#d9ad33"
+   ]
+  ],
+  "kit": "a one-handed flanged mace, gilded from head to pommel, with an amethyst silk-wrapped grip",
+  "variant": "gilded flanged mace",
+  "work": "Negotiation: buys and sells silks, furs and jewellery with the merchants at the market",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "catfolk",
+  "bodyHair": "none"
+ },
+ "roguery-6": {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-6",
+  "name": "Nordic wary wine-taster courtier",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A suspicious Nordic courtier who tastes every cup first, watches every door and trusts very few guests.",
+  "personality": "paranoid, watchful, guarded, sharp, quietly protective",
+  "expression": "a narrowed sidelong look, jaw tight",
+  "face": "a Nordic face, a handsome older man with pale, finely lined skin, high broad cheekbones, a long straight nose and a firm jaw; dark-blond hair streaked with silver and combed back, a short pointed beard, low straight brows over wary ice-blue eyes",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, pale, finely lined skin with a light dusting of dark-blond and silver hair on the chest",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "breastplate under a velvet evening coat",
+  "clothes": "a dark steel breastplate closed over his chest and belly with a high steel gorget, fitted under a trim bitter-chocolate velvet evening coat cut close at the shoulders and waist, antique mint silk cuffs turned back at the wrists, slim chocolate velvet breeches, dark stockings, polished brown shoes with steel buckles",
+  "palette": [
+   [
+    "dark steel",
+    "#555c63"
+   ],
+   [
+    "bitter chocolate",
+    "#4b3228"
+   ],
+   [
+    "antique mint",
+    "#a9c7ae"
+   ]
+  ],
+  "kit": "a small shallow silver tasting cup and a locked, steel-bound wooden wine casket",
+  "variant": "silver tasting cup and locked wine casket",
+  "work": "Roguery: Salon courtier who tastes and pours the wine and keeps important guests safe",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "western",
+  "bodyHair": "light"
+ },
+ "weapon-and-shield-6": {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-6",
+  "name": "Slavic disdainful buckler officer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A disdainful Slavic with war pick and buckler who scorns his whole company and always arrives to shield them.",
+  "personality": "disdainful, bitter, proud, sharp-tongued, dependable",
+  "expression": "a curled lip, looking down his nose",
+  "face": "a Slavic face with pale skin, sharp high cheekbones, a long high-bridged nose, a lean, clean-shaven jaw and a finely cut mouth; sleek black hair parted at the side and falling to the cheekbone, slim black brows over cold amber-grey eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, pale, even skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "sleeveless officer's surcoat with gorget",
+  "clothes": "a sleeveless ash-violet officer's surcoat cut close to his narrow waist and falling to the knee, its bone-white lapels buttoned back with old brass buttons, an old brass gorget at the throat, full bone-white shirt sleeves gathered at the wrists, a slim black belt, fitted ash-violet breeches, tall black riding boots",
+  "palette": [
+   [
+    "ash violet",
+    "#8a819b"
+   ],
+   [
+    "bone white",
+    "#ece5d6"
+   ],
+   [
+    "old brass",
+    "#b08b3c"
+   ]
+  ],
+  "kit": "a one-handed steel war pick with a long curved spike and a small round steel buckler",
+  "variant": "war pick and steel buckler",
+  "work": "Leadership: steward who keeps the company's duty rosters and sharply corrects every careless mistake",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Nordic volcanic-ash elementalist",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A fearless, weary Nordic who walks into every battle first, wrapped in volcanic ash and burning stone.",
+  "personality": "fearless, weary, detached, quiet, dryly honest",
+  "expression": "an empty, calm gaze with a faint, tired smile",
+  "face": "a Nordic face with weathered fair skin, broad high cheekbones, a strong straight nose and a heavy jaw, an old pale burn from cheek to jaw on the left side; loose silver-ash hair to the shoulders, a short rough beard, deep-set faded blue eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, weathered fair skin under thick silver-ash chest and body hair",
+  "mark": "big face scar: an old pale burn from cheek to jaw",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "stone-slab cuirass with one shoulder plate",
+  "clothes": "a closed, waist-length cuirass of rough obsidian-green slabs fitted over his chest and abs, the seams between them bright sulphur yellow, one massive obsidian-green shoulder plate on the right side, both thick arms bare, loose ash-mauve wool trousers on a broad dark leather belt, heavy dark leather boots",
+  "palette": [
+   [
+    "obsidian green",
+    "#23382f"
+   ],
+   [
+    "sulphur yellow",
+    "#dccb3c"
+   ],
+   [
+    "ash mauve",
+    "#a58d96"
+   ]
+  ],
+  "kit": "a swirling wind of grey volcanic ash carrying several hot stones with glowing sulphur-yellow cracks",
+  "variant": "volcanic ash wind and hot stones",
+  "work": "Mining: breaks stone and hauls ore from the deepest, hottest tunnels of the mine",
+  "heritage": "nordic",
+  "skin": "weathered fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ "faith-5": {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-5",
+  "name": "Nordic charm-blessing shrine keeper",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Nordic shrine keeper who blesses protective charms for everyone and angrily denies caring about them.",
+  "personality": "prickly, easily embarrassed, blunt, secretly caring, devoted",
+  "expression": "scowling and blushing, eyes turned aside",
+  "face": "a Nordic face with fair, freckled skin, high cheekbones flushed pink, a short straight nose and a strong square jaw; bright blue eyes under low copper brows; short, bristly flame-red hair and a close-trimmed red beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; fair, freckled skin with a light dusting of red hair on the chest",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-strapped shrine tabard, clinging shirt",
+  "clothes": "a damson wool shrine tabard strapped close at both sides over his massive chest and waist, a clinging frost-blue ribbed shirt stretched over his thick arms and shoulders, rows of knotted butter-yellow charm cords hanging from both shoulders, fitted dark damson trousers and soft brown leather boots",
+  "palette": [
+   [
+    "damson",
+    "#5f3352"
+   ],
+   [
+    "butter yellow",
+    "#ecd58a"
+   ],
+   [
+    "frost blue",
+    "#a9c9dc"
+   ]
+  ],
+  "kit": "a cluster of small handmade wooden charms on butter-yellow cords, glowing softly with his blessing",
+  "variant": "handmade blessed charms on cords",
+  "work": "Tailoring: braids cord and mends the company's torn shirts and cloaks in the tailor's workshop",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ "crossbow-5": {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "Slavic pellet-crossbow huntsman",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A quiet, bashful Slavic huntsman who shoots his pellet crossbow perfectly and speaks only to trusted friends.",
+  "personality": "shy, quiet, kind, attentive, loyal once trusting",
+  "expression": "bashful glance, lips parted to speak",
+  "face": "a Slavic face with fair skin, pink cheeks, wide cheekbones, a straight, softly rounded nose and a broad, handsome jaw; gentle hazel-green eyes under thick flaxen brows; fluffy flaxen hair falling over the ears and a soft, full flaxen beard",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle; fair skin under thick flaxen hair on the chest and stomach",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "felt poncho over a roll-neck",
+  "clothes": "a wide fawn felt poncho falling from his broad shoulders to the thighs, its edge woven in a rowan-red pattern, a thick milk-white wool roll-neck pulled chin-high, its heavy sleeves showing at the forearms, plain fawn-brown wool trousers and sturdy brown leather boots with rowan-red laces",
+  "palette": [
+   [
+    "fawn",
+    "#b78f63"
+   ],
+   [
+    "milk white",
+    "#f0e8d8"
+   ],
+   [
+    "rowan red",
+    "#b8402f"
+   ]
+  ],
+  "kit": "a light wooden pellet crossbow with a double string, a leather belt pouch of round stone pellets",
+  "variant": "light stone-pellet crossbow",
+  "work": "Animal handling: feeds, milks and grooms the camp's goats and cattle in the barn",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ "thrall-fae-3": {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-3",
+  "name": "Slavic pit-guard thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A violent Slavic pit guard who hits first and thinks later, swinging a fairy-cursed blackthorn club.",
+  "personality": "violent, impulsive, savage, fearless, quick to bite",
+  "expression": "a furious wide grin with clenched teeth and lowered brows",
+  "face": "a ruggedly handsome adult Slavic face with wind-reddened fair skin, broad cheekbones, a strong flat-bridged nose and a heavy jaw; pale blue eyes under thick low brows; chocolate-brown hair in tight braided rows to the nape, a thick forked brown beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, wind-reddened fair skin with a light dusting of brown hair on the chest",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a one-sleeved dull-plum sackcloth tunic to the hip, its whole right side torn off, baring the right shoulder, flank and half the chest, a long frayed left sleeve, a lichen-yellow cloth sash wound tight at the waist, rough bark-brown trousers ripped at both knees, bark-brown foot wraps",
+  "palette": [
+   [
+    "dull plum",
+    "#6b4a63"
+   ],
+   [
+    "lichen yellow",
+    "#b0a35a"
+   ],
+   [
+    "bark brown",
+    "#4d3f35"
+   ]
+  ],
+  "kit": "a heavy knotted blackthorn club with blunt thorns, wreathed in crackling violet fairy sparks",
+  "variant": "fairy-cursed blackthorn club",
+  "work": "Priest: guards the shrine's offerings and throws out anyone who troubles the worshippers",
+  "heritage": "slavic",
+  "skin": "fair, wind-reddened",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Violent",
+  "before": "A pit guard dismissed for beating his own captain",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to meet at a ring between the shoulder blades, with a heavy iron collar round his neck and a rawhide muzzle hanging loose at his throat.",
+  "jobPiece": "knotted blackthorn club with violet fairy sparks",
+  "keepsake": ""
+ },
+ "thrall-dark-3": {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-3",
+  "name": "Nordic lord's-champion thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "An honourable Nordic champion who duels inside a ring of darkness and always keeps his given word.",
+  "personality": "honourable, dignified, truthful, disciplined, calm",
+  "expression": "a level, proud gaze with the chin held high",
+  "face": "a noble, handsome adult Nordic face with cool fair skin, high broad cheekbones, a straight high-bridged nose and a firm square chin; clear grey-blue eyes under straight dark-ash brows; long dark-ash hair in a neat high tail, a close-trimmed ash beard",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, cool fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "fluted half-plate with a half cape",
+  "clothes": "a closed half-plate of fluted, tarnished pewter steel, dented across the breastplate and shaped close to his chest and waist, the left shoulder guard missing, a short faded-white half cape frayed at its edge, padded dull-mulberry arming sleeves, fitted mulberry hose, scuffed pewter knee guards, worn grey boots",
+  "palette": [
+   [
+    "tarnished pewter",
+    "#7d8288"
+   ],
+   [
+    "faded white",
+    "#dcd8cc"
+   ],
+   [
+    "dull mulberry",
+    "#6b3a52"
+   ]
+  ],
+  "kit": "a black steel challenge gauntlet trailing dark smoke, which raises a duelling ring of darkness",
+  "variant": "black challenge gauntlet",
+  "work": "Mage: tests warding charms inside his ring of darkness and reports each result truthfully",
+  "heritage": "nordic",
+  "skin": "fair, cool",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Oathbound",
+  "before": "A lord's champion who lost a fair duel",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "black challenge gauntlet",
+  "keepsake": "a white champion's ribbon tied round the left upper arm"
+ },
+ "thrall-two-handed-graceful-3": {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-3",
+  "name": "Slavic estate-heir thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A bitter Slavic heir who swings his slender glaive as if every opponent had robbed him.",
+  "personality": "resentful, bitter, proud, unforgiving, sharp",
+  "expression": "a burning, accusing stare with lips pressed tight",
+  "face": "a strikingly handsome adult Slavic face with pale skin, wide sharp cheekbones, a slim straight nose, full lips and a hard clean-shaven jaw; hard dark-green eyes under sharply angled auburn brows; long loose auburn hair falling across half the face",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, pale skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-chested mourning tunic with chains",
+  "clothes": "a fitted mourning-charcoal wool tunic to the hip, frayed at the cuffs and hem, open to the navel over his bare chest and abs and held by two tarnished silver chains, long close sleeves, a narrow bitter-rowan belt, slim charcoal trousers patched in rowan at one knee, scuffed black boots",
+  "palette": [
+   [
+    "mourning charcoal",
+    "#3b3a41"
+   ],
+   [
+    "bitter rowan",
+    "#8e3a34"
+   ],
+   [
+    "tarnished silver",
+    "#a3a39c"
+   ]
+  ],
+  "kit": "a long glaive with a slender leaf-shaped blade and a smooth dark wooden shaft",
+  "variant": "slender leaf-bladed glaive",
+  "work": "Gladiator: fights proud challengers before the crowd and never forgives a lost round",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Resentful",
+  "before": "An heir whose family estate was seized",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, the two joined by a short iron chain, and a thin hammered iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "long leaf-bladed glaive",
+  "keepsake": "a silver family ring on a cord round the neck"
+ },
+ "thrall-draconic-3": {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-3",
+  "name": "Nordic dairyman thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A worried, gentle Nordic who takes the blame for every captive, his broad-winged chestnut dragon sheltering them.",
+  "personality": "protective, self-sacrificing, gentle, anxious, brave when needed",
+  "expression": "anxious brows over soft but determined eyes",
+  "face": "a warm, handsome adult Nordic face with rosy fair skin, broad cheekbones, a sturdy rounded nose and a wide strong jaw; deep blue eyes under thick soft brows; soft wavy light-brown hair to the nape, a short rounded light-brown beard",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle, rosy fair skin under thick light-brown hair on the chest and belly",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cropped faded-teal linen shirt with short loose sleeves, open at the neck and knotted under the chest, its ragged edge leaving his hairy belly bare, loose washed-sand trousers rolled to mid-calf with a dull-rust patch on one thigh, a dull-rust cloth belt, bare feet",
+  "palette": [
+   [
+    "faded teal",
+    "#5f8a8c"
+   ],
+   [
+    "washed sand",
+    "#cdb98f"
+   ],
+   [
+    "dull rust",
+    "#9a5a3c"
+   ]
+  ],
+  "kit": "a sturdy, full-grown chestnut dragon spirit, tiger-sized, with broad sheltering wings and warm glowing eyes",
+  "variant": "broad-winged chestnut dragon spirit",
+  "work": "Priest: comforts frightened visitors under his dragon's wings and prays for their safety",
+  "heritage": "nordic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Protector",
+  "before": "A dairyman who hid runaway thralls in his barn",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A broad hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "broad-winged chestnut dragon spirit",
+  "keepsake": "a small copper cowbell on a cord round the neck"
+ },
+ "thrall-natural-weapons-3": {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-3",
+  "name": "Nordic castle-footman thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A two-faced Nordic with a deafening shriek who betrays his fellow captives to win small favours.",
+  "personality": "treacherous, ingratiating, cowardly, self-serving, watchful",
+  "expression": "an ingratiating smile, eyes sliding sideways",
+  "face": "a handsome, clearly adult Nordic face of a man in his thirties, with smooth fair skin, high sharp cheekbones, a slim straight nose and a narrow clean-shaven jaw; narrow sea-green eyes under fine pale brows; sleek pale-gold hair to the jaw, tucked behind one ear",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, smooth fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a suspiciously clean faded-primrose linen shirt with narrow sleeves, frayed at the cuffs and tied snug at the waist with its own tails, close-fitting mouse-grey breeches worn thin at the knees, a soft dull-apricot neckcloth neatly knotted at the throat, bare feet",
+  "palette": [
+   [
+    "faded primrose",
+    "#d8c87a"
+   ],
+   [
+    "mouse grey",
+    "#8b8680"
+   ],
+   [
+    "dull apricot",
+    "#cf9468"
+   ]
+  ],
+  "kit": "his own piercing shriek, bursting out in rings of force, his hands empty",
+  "variant": "piercing shriek",
+  "work": "Negotiation: barkeep, pours ale with a smile and listens for secrets worth selling",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Snitch",
+  "before": "A castle footman who sold household secrets",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "his own piercing shriek",
+  "keepsake": ""
+ },
+ "thrall-single-weapon-3": {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-3",
+  "name": "Nordic hall-warrior thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning Nordic hall warrior with a broad seax who agrees with his master in absolutely everything.",
+  "personality": "blindly loyal, obedient, admiring, certain, eager",
+  "expression": "wide, trusting eyes and a proud, agreeing smile",
+  "face": "a handsome Nordic face with fair skin, pink cheeks, broad cheekbones, a short straight nose and a strong shaven chin; round pale-blue eyes; copper-gold hair combed in a tidy side part; a big, brushed copper-gold walrus moustache",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, fair skin with a light dusting of copper-gold chest hair",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "splint armour, upright brass splints",
+  "clothes": "a battered cuirass of scrubbed-brass splints riveted upright round chest and belly, several missing and showing the old-cream linen shirt beneath, full dull-russet wool sleeves patched at the elbows, a wide brass-buckled belt, straight dull-russet trousers and scuffed hide boots",
+  "palette": [
+   [
+    "scrubbed brass",
+    "#b79a4e"
+   ],
+   [
+    "old cream",
+    "#e2d8bf"
+   ],
+   [
+    "dull russet",
+    "#8f5238"
+   ]
+  ],
+  "kit": "a long, broad-bladed seax with a plain wooden grip",
+  "variant": "long broad seax",
+  "work": "Leadership: steward, carries out his master's every order in the hall and nods at each one",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Blind loyalty",
+  "before": "A chieftain's sworn hall companion who cheered every plan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A smooth iron collar, polished bright, sits round his neck, its front plain all the way round.",
+  "jobPiece": "long broad-bladed seax",
+  "keepsake": ""
+ },
+ "thrall-ranged-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-3",
+  "name": "Nordic salt-raker thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A tireless Nordic who hurls a huge iron ball on a chain and proudly asks for heavier work.",
+  "personality": "hardy, eager for strictness, tireless, proud, fervent",
+  "expression": "a tired, proud grin with bright, grateful eyes",
+  "face": "a rugged Nordic face with ruddy fair skin, broad cheekbones, a strong straight nose and a square jaw; bright turquoise-blue eyes under thick sandy brows; sandy hair in two tight braids close along the head; a short sandy chin beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, ruddy fair skin with a light dusting of sandy chest hair",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "bare chest, shoulders and upper abs, a broad dull-coral cloth band wound flat round the lower belly with its ends tucked in, snug faded-periwinkle canvas breeches hacked off in a ragged edge above the knee, mended with chalk-grey patches on the outer thighs, bare calves and feet",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#7d86b5"
+   ],
+   [
+    "dull coral",
+    "#c9786a"
+   ],
+   [
+    "chalk grey",
+    "#c4c1b8"
+   ]
+  ],
+  "kit": "a huge, heavy iron throwing ball on a long, dark chain",
+  "variant": "chained iron throwing ball",
+  "work": "Athletics: hauls the heaviest water barrels across the work yard and asks for another load",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Masochistic",
+  "before": "A salt-pan raker who always asked for double shifts",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy, rough iron bracer covers each forearm, the two joined by a long dark chain, and a wide, weighted iron collar sits round his neck.",
+  "jobPiece": "heavy iron throwing ball on a long chain",
+  "keepsake": ""
+ },
+ "thrall-spirit-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-3",
+  "name": "Slavic coffin-bearer thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An unbroken Slavic coffin bearer who stands firm behind a haunted oak lid and never complains.",
+  "personality": "enduring, patient, quiet, undemanding, unbreakable",
+  "expression": "tired, steady eyes and a firmly set jaw",
+  "face": "a ruggedly handsome Slavic face with weathered fair skin, wide high cheekbones, a broad straight nose and a heavy jaw; deep-set grey eyes under level brows; wheat-brown hair in one thick braid down the back; a short full wheat-brown beard",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, weathered fair skin under thick wheat-brown chest and body hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a high-necked, hip-length bearer's jacket of frayed dull-ochre sackcloth, closed down the front with bone-coloured cloth ties and broad across the chest, one shoulder thickly padded in violet-grey cloth for carrying, long sleeves worn thin at the elbows, loose violet-grey trousers with ragged hems, bare feet",
+  "palette": [
+   [
+    "dull ochre",
+    "#9a8447"
+   ],
+   [
+    "violet grey",
+    "#77708a"
+   ],
+   [
+    "bone",
+    "#d8cfb8"
+   ]
+  ],
+  "kit": "a haunted oak coffin lid carried as a shield, pale ghost hands around it",
+  "variant": "haunted coffin-lid shield",
+  "work": "Priest: carries the dead to the shrine and keeps a quiet watch beside them",
+  "heritage": "slavic",
+  "skin": "fair, weathered",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Enduring",
+  "before": "A coffin bearer who buried a whole plague town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough iron cuff sits round each wrist, with no chain between them.",
+  "jobPiece": "haunted oak coffin lid with pale ghost hands",
+  "keepsake": "a worn copper coin on a cord round the neck"
+ }
+}

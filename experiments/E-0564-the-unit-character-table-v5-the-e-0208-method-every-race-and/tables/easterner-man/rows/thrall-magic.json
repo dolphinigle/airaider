@@ -100,54 +100,6 @@
   "kind": "thrall",
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator)",
-  "id": "thrall-magic-3",
-  "name": "Chinese smoke-mage thrall",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A hollow Chinese smoke mage who fights slowly and expects nothing from winning.",
-  "personality": "weary, bitter, silent, numb",
-  "expression": "a drained, empty stare with slack brows and a closed mouth",
-  "face": "a Chinese face with sallow light skin, a long straight nose, strong cheekbones over slightly hollow cheeks and empty brown eyes with tired shadows beneath; long uncombed black-grey hair falling past the shoulders, patchy dark stubble on a handsome jaw",
-  "body": "hunk",
-  "bodyText": "broad-shouldered muscular hunk build gone a little lean, sallow light skin, strong collarbones and large tired hands",
-  "mark": "",
-  "heightCm": 179,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a burnt-grey layered sackcloth gown to the ankles, crossed at the chest, with a smoke-grey under-layer showing at the ragged hem, long scorched trailing sleeves, a frayed dead-leaf-brown rope belt, bare feet",
-  "palette": [
-   [
-    "burnt grey",
-    "#6b6766"
-   ],
-   [
-    "smoke",
-    "#a5a2a0"
-   ],
-   [
-    "dead leaf",
-    "#8a6a4c"
-   ]
-  ],
-  "kit": "smoke magic: a small round bronze censer on a short cord, thick grey smoke curling from it",
-  "variant": "smoke, bronze censer",
-  "work": "Alchemy: attendant, sprinkles scented oil over hot bath stones, staring into the steam",
-  "heritage": "chinese",
-  "skin": "light",
-  "dress": "eastern",
-  "disposition": "Broken will",
-  "before": "A temple incense mage whose mountain hall burned down",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "A hinged rough iron collar with one short length of chain hanging from its front sits round his neck, and both wrists are tied together with rope, a little slack between them.",
-  "jobPiece": "smoking bronze censer",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-magic",
-  "job": "Magic (top skill of a combat thrall: a gladiator)",
   "id": "thrall-magic-4",
   "name": "Korean star-mage thrall",
   "archetypeFamily": "showman",

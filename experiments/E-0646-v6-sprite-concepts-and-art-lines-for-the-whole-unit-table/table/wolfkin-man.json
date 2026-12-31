@@ -6997,42 +6997,6 @@
   }
  },
  {
-  "id": "thrall-artistry-4",
-  "concept": {
-   "idle": "cradles his silent bagpipes like a sleeping comrade",
-   "sad": "holds a silent pipe against his cheek",
-   "leisure": "carves a new reed for his pipes",
-   "rest": "sleeps sitting, slack pipe bag under his cheek",
-   "talk": "turns his thistle badge over, speaking haltingly",
-   "angry": "turns his muzzle away, fists straining the chain",
-   "surprised": "reels back, plaid shawl clutched round his hips",
-   "celebrate": "skirls the pipes skyward, one paw stomping",
-   "work": "squeezes a slow lament from his bagpipes",
-   "walk": "carries the bagpipes on his shoulder, steadying the pipes",
-   "blow": "swings the bagpipes two-handed by their pipes"
-  },
-  "art": {
-   "who": "Wolfkin man, massive and heavy-shouldered, dark sable fur, ashen muzzle, shaggy bangs over one eye, bushy tail, long sackcloth robe, plaid shawl, old bagpipes",
-   "idle": "He cradles his silent bagpipes in both arms like a sleeping friend, gazing into the distance.",
-   "sad": "He sits hunched on the ground, holding one silent pipe against his cheek, eyes wet.",
-   "leisure": "He sits carving a small new reed with a little knife, bagpipes in his lap, quietly absorbed.",
-   "rest": "He lies stretched on his side, head on his pipe bag, too tired to close his eyes.",
-   "talk": "He stands stooped, speaking haltingly to the right, turning his thistle badge over in his fingers.",
-   "angry": "He turns his muzzle away, hard eyes narrowed, both arms folded over his bagpipes.",
-   "surprised": "He reels back on one heel, ears up, holding his bagpipes high out of reach.",
-   "torn": "one sleeve of the robe gone, the hem and the plaid shawl in rags",
-   "celebrate": "He throws back his head and howls, bagpipes hugged under one arm, tearful with joy.",
-   "a": "He stands leaning back with puffed cheeks, blowing the bagpipes' plaid bag round under his arm, hollow-eyed.",
-   "b": "He stands bowed over the bagpipes, elbow pressing the plaid bag flat, eyes closed, grieving.",
-   "other": "",
-   "windup": "He twists heavily to the left, bagpipes hoisted back over his shoulder by their pipes, grim.",
-   "attack": "He swings the bagpipes by their pipes far out to the right, stumbling after them, howling.",
-   "carry": "Bagpipes on the left shoulder, steadied with both hands",
-   "swing": "none",
-   "grip": "both hands"
-  }
- },
- {
   "id": "thrall-artistry-5",
   "concept": {
    "idle": "counts dance steps on fingers, tambourine at hip",
@@ -7460,42 +7424,6 @@
    "windup": "He twists far to the left, the heavy cart wheel swung up high behind him, frowning with effort.",
    "attack": "He lunges low to the right, bowling the heavy cart wheel forward underarm at full stretch, teeth bared.",
    "carry": "Mallet on right shoulder, left hand rolling cart wheel",
-   "swing": "none",
-   "grip": "right hand"
-  }
- },
- {
-  "id": "thrall-crafting-2",
-  "concept": {
-   "idle": "carves the small spoon close to his chest",
-   "sad": "pulls up his hood, spoon against his brow",
-   "leisure": "strokes a palm-sized city gate he carved",
-   "rest": "sips brook water from the half-carved spoon",
-   "talk": "murmurs down to the spoon, one palm half-open",
-   "angry": "stops the gouge mid-cut, slowly lifts his eyes",
-   "surprised": "crouches over the spoon, smock torn to rags",
-   "celebrate": "holds a finished spoon skyward, barely smiling",
-   "work": "gouges out a wooden bowl in his lap",
-   "walk": "cups spoon in both hands, gouge up sleeve",
-   "blow": "punches the gouge handle-first, eyes still lowered"
-  },
-  "art": {
-   "who": "Massive, muscular wolfkin man with frost-white fur, long loose ash-grey hair, dull pale blue eyes, a long dirt-brown hooded smock and cloth-wrapped feet.",
-   "idle": "He stands with bowed head, carving a small wooden spoon close to his chest, quiet and sorrowful.",
-   "sad": "He huddles on his knees with his hood pulled up, pressing the wooden spoon to his brow.",
-   "leisure": "He strokes a tiny carved city gate on his palm with one finger, tender and far away.",
-   "rest": "He has fallen asleep sitting against an unfinished gate plank, head tipped back, wood shavings filling his lap.",
-   "talk": "He murmurs down to the spoon in his hand, his other palm half-open toward the right.",
-   "angry": "He stops with the gouge deep in the wood and glares up from under his brow, silent and cold.",
-   "surprised": "He crouches over the little spoon, shielding it with both arms, smock in rags, lips parted in shock.",
-   "torn": "the smock torn off both shoulders and back, its skirt ripped to the thigh",
-   "celebrate": "He holds a finished wooden spoon up to the sky in one hand, barely smiling.",
-   "a": "He sits hunched over a wooden bowl in his lap, gouge pushed deep into its hollow, eyes down, blank.",
-   "b": "He sits hunched over the same bowl, gouge drawn up to his chest with a curled shaving, sorrowful.",
-   "other": "",
-   "windup": "He coils away to the left, the gouge drawn back high in his fist, eyes sorrowfully lowered.",
-   "attack": "He punches the gouge handle-first far out to the right, his whole body behind it, eyes still lowered.",
-   "carry": "Small wooden spoon cupped in both hands",
    "swing": "none",
    "grip": "right hand"
   }

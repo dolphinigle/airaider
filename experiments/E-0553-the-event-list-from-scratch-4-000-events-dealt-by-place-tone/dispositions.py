@@ -2,6 +2,8 @@
 new events: table/dispo/new.jsonl (dispo_new.py).    put_in() called by finalize.py, safe to run twice;  python3 dispositions.py = the counts"""
 import collections, json, os, re
 rd = lambda f: [json.loads(l) for l in open(f)]; O = 'table/dispo/'; CHARGE = {'e0131', 'e0255', 'e3129', 'n0360'}; P = 'table/final/'
+OUT = {'gagged obedient', 'gagged defiant', 'broken will'}  # removed on 2026-12-31 with their 40 events; those are kept in table/dispo/removed.jsonl, their pictures too
+gone = lambda e: e.get('thing', '').lower() in OUT or any(w.get('is') in OUT for w in e.get('when') or [])
 NEEDS = [(r'(is a thrall|is a thrall,) (and )?a captured noble', '{n}'), (r'is a captured noble thrall', '{n}')]
 def one(e, M):
     i = e['id']; e = {**e, 'cards': [{**c, **M.get(f"{i}-{c.get('v') or k}", {})} for k, c in enumerate(e['cards'], 1)]}
@@ -18,9 +20,10 @@ def one(e, M):
     n = re.sub(r'is a (?:thrall(?:,| and) a captured noble|captured noble thrall)', 'is a thrall, still in charge' if i in CHARGE else 'is a thrall who was a noble', n)
     return {**e, 'when': [w(x) for x in e['when']], 'needs': n}
 def put_in():
-    M = json.load(open(O + 'edits.json')); n = collections.Counter()
+    M = {**json.load(open(O + 'edits.json')), **json.load(open(O + 'brainwashed.json'))}; n = collections.Counter(); R = []
     for f in ('four', 'one'):
-        L = rd(f'{P}{f}.jsonl'); N = [one(e, M) for e in L]; n[f] = sum(a != b for a, b in zip(L, N)); open(f'{P}{f}.jsonl', 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in N)
+        L = rd(f'{P}{f}.jsonl'); R += [e for e in L if gone(e)]; L = [e for e in L if not gone(e)]; N = [one(e, M) for e in L]; n[f] = sum(a != b for a, b in zip(L, N)); open(f'{P}{f}.jsonl', 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in N)
         for e in N: assert not re.search(r'captured noble|\bwilling thrall', json.dumps([e.get('needs'), e.get('when'), e.get('thing')]), re.I), e['id']
-    print('dispositions:', dict(n), 'events changed')
+    if len(R) > 30: open(O + 'removed.jsonl', 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in R)
+    print(len(R), 'events of removed dispositions out;', 'dispositions:', dict(n), 'events changed')
 if __name__ == '__main__': print(collections.Counter(x['is'] for e in rd(P + 'four.jsonl') for x in e['when'] if x.get('t') == 'disposition').most_common())

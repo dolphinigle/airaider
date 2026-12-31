@@ -4,7 +4,7 @@ Who feels what for whom, who is family, and the moods that come of it.
 
 Uses: Core, Calendar, Units, Work, Needs.
 
-**Sources:** v5 `engine/relations/index.ts`, `kin.ts`, `moodlets.ts`, numbers in `params.ts` `P.relations` and `P.moodlets`; D-1103 points 431 to 450, 491, 492, 1426, 1536; for weddings, children and the player's own marriage [family.md](../family.md) (3997 to 4013); [v6-rules.md](../v6-rules.md); [events.md](../events.md). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
+**Sources:** v5 `engine/relations/index.ts`, `kin.ts`, `moodlets.ts`, numbers in `params.ts` `P.relations` and `P.moodlets`; D-1103 points 431 to 450, 491, 492, 1426, 1536; for weddings, children and the player's own marriage [family.md](../family.md) (3997 to 4017); [v6-rules.md](../v6-rules.md); [events.md](../events.md). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
 
 ## 1. In one sentence
 
@@ -23,7 +23,7 @@ The chain is always the same (435): **chemistry** (never changes much) decides h
 | `Romance` | none, lovers, engaged, married, former lovers, former spouses | Came from a throw |
 | `Since` | the week the romance began, or ended | The 12 quiet weeks of a new couple |
 | `WeeksHigh` | weeks in a row above +60 | For the engagement |
-| `WeddingWeek` | the week of the wedding | Set at the engagement |
+| `WeddingWeek` | the week the wedding is due; none once `WeddingDue` is told | Set at the engagement. Going back to none, it is told once, however long the event then waits |
 | `InTrouble` | yes or no | So the news of a couple in trouble comes once |
 | `MadeUp` | yes or no | Former couples get back together once only |
 | `LastMeeting` | week, good or bad, where (quest, building, fort) and which | The unit's page shows it |
@@ -36,7 +36,7 @@ The chain is always the same (435): **chemistry** (never changes much) decides h
 | `MarriedTo` | every person they were ever married to: for step-family, also after one has left |
 | `SentAway` | only for a child born here: the week they were sent away |
 | `Unit` | the unit's id, or nothing for a relative outside |
-| `Name`, `Gender`, `People` | only for a relative outside; for a unit, Units knows |
+| `Name`, `Gender`, `People`, `WhyGone` | for a relative outside, and for a unit once it is gone, taken from `UnitLeft`, and for a child born here from the birth until they are home *(Claude's)*. Units has no row then, and `Phrase` needs them. While the unit is there, Units knows |
 
 A person is never taken out: somebody who left stays father or sister.
 
@@ -44,11 +44,14 @@ A person is never taken out: somebody who left stays father or sister.
 
 | Field | What | Why kept |
 |---|---|---|
-| `Mother`, `Father` | units | |
+| `Mother`, `Father` | units | They stay written here when one has left the company |
 | `Stage` | `Expected`, `Baby`, `Away` | |
 | `Shown` | is the event that began this stage shown yet, or still in the queue | nothing of the first stage holds before its event |
-| `Next` | the week the next event is due | |
-| `Unit` | the child, `Unmet` in Units until they join | made when the pregnancy is shown |
+| `Next` | the week the next event is due; none once its fact is told | told once, however long the event then waits in the queue |
+| `FromMother`, `FromFather` | from the shown pregnancy to the birth: people, rolled attributes, skills with stars, traits, family name | the baby is rolled at the birth (4032), and the father may have left by then *(Claude's)* |
+| `Ticket` | from the birth on: gender, people, attributes, the skills and traits that came through, given and family name | rolled once, at the birth; the return makes the merc from it (4032, 4033) |
+| `Person` | from the birth on: their person in `Kin` | the family tree knows them before Units does |
+| `Unit` | only while the return waits in the queue: the merc, `Unmet` | their look and card are made ahead |
 
 **Part `Player`:** `LoveInterest` (a unit or none), `Proposed` (the wedding waits in the queue), `TryForAChild` (off at the start; 4009).
 
@@ -68,6 +71,7 @@ Between others, none: the player steers it by whom they put together. For the av
 | `ForgetLoveInterest` | there is none; already proposed | choose again |
 | `Propose` | no Love Interest; not yet friends; already proposed | no |
 | `SetTryForAChild(on or off)` | the avatar is not married to somebody of the other gender | set again |
+| `NameChild(child, given name, family name)` (4033) | not a child of the avatar; not born yet; already home (then Units' `Rename`); empty; over 24 letters together | name again |
 
 *(Claude's)* Only the merc's orientation counts, not the avatar's own, which the player may change freely (3996).
 
@@ -84,8 +88,9 @@ Between others, none: the player steers it by whom they put together. For the av
 | `BecomeTied(change, a, b, friends / rivals / lovers)` | What an event says of two people; how: part 13 | Events |
 | `MayPair(a, b)` | May these two ever be a couple? One place, asked by all of part 10, by `BecomeTied`, by Events for its cast and by whoever tells the AI about two people | all above |
 | `OffQuests(unit)` | yes in the last 3 weeks before a birth is due, and until it is shown; with the week it ends | Quests' `MayGo` |
+| `StillDue(a, b)`, `StillDue(child)` | Does the wedding, or the child's next step, still hold, now that its turn has come? Wedding: both are here, and engaged or `Proposed`. Pregnancy: both parents are here. Later steps: the row is there and at least one parent is here | Events, before it shows the event |
 | `ChildOf(unit)` | the child on the way or growing up: stage, with whom, where, since when; never the week of the return | Views |
-| `Marry(change, a, b)` | they are married from now on | Events, when the wedding is shown |
+| `Marry(change, a, b)` | they are married from now on; for the avatar `LoveInterest` and `Proposed` are empty again | Events, when the wedding is shown |
 | `ChildGoesOn(change, child)` | the next stage begins; at the last the child joins | Events, when a child's event is shown |
 | Condition `AreTied` (friends, best friends, rivals, sworn enemies, lovers, engaged, married, exes, siblings, parent and child) | true or false; finds the pairs | Events |
 | Effects `BecomeTied`, `Marry`, `ChildGoesOn` | the calls above | Events |
@@ -112,10 +117,11 @@ Between others, none: the player steers it by whom they put together. For the av
 | Fact of | Does |
 |---|---|
 | Units `UnitJoined` (from "the start": the first three) | Sets the first statuses, silently. No kin |
-| Units `UnitJoined` (a merc hired) | Rolls kin, then sets the first statuses, silently |
-| Units `UnitJoined` (a captive kept) | Rolls kin only. A captive has no pairs |
-| Units `StandingChanged` (captive to merc) | Sets the first statuses |
-| Units `UnitLeft` | Moods for those tied to them (part 10), then their pairs go. They stay in `Kin`. A Love Interest is none again; a spouse of the avatar who left leaves the avatar single. A mother with a child `Expected` takes it with her. A child who is born stays with the parent who is here; when neither is, the row goes (`ChildLost`) and Units' `Leave` takes the unmet child |
+| Units `UnitJoined` (a merc hired) | Rolls kin, then sets the first statuses, silently. The throw is an `Unseen` part of the hiring: a preview passes over it |
+| Units `UnitJoined` (born here: a child who comes home) | Sets the first statuses, silently. No throw for kin: theirs is known |
+| Units `UnitJoined` (a captive kept) | Rolls kin only, `Unseen` too. A captive has no pairs |
+| Units `StandingChanged` (captive to merc or thrall) | Sets the first statuses, silently |
+| Units `UnitLeft` | Moods for those tied to them (part 10), then their pairs go. They stay in `Kin`. A Love Interest is none again; a spouse of the avatar who left leaves the avatar single. A wedding that waits falls away, `Proposed` too. For their child: rule "When a parent leaves" in part 10 |
 
 *v5 forgets the first statuses when a captive becomes a **thrall**: the thrall begins at 0 with everybody until the next weekly step sets them from the opinion, with news.* *(Claude's)* v6 sets them silently for a thrall as for a merc.
 
@@ -153,11 +159,13 @@ One step, `PeopleMeet`, after hunger and before Morale is set. **It throws dice,
 3a. **The Love Interest** and the avatar meet once more, always, unless one of them is away on something without the other *(Claude's)*.
 4. **By chance:** each merc and thrall may start one more meeting; the fewer ties, the likelier (part 10).
 5. **Statuses** of all pairs, from the opinion after the week's meetings.
-6. **Couples:** trouble, break-up, engagement, `WeddingDue`.
-6a. **Children:** the chance of a pregnancy, and whose next event is due.
+6. **Couples:** trouble, break-up, engagement; `WeddingDue` for whoever's wedding falls in the week that begins next.
+6a. **Children:** the fact of every row whose `Next` is the week that begins next. Before `BirthDue` the baby is rolled (Units' `RollChild`), before `ReturnDue` the merc is made from the ticket (Units' `Make`). Then the chance of a pregnancy.
 7. **Moods:** With a friend, Beside a rival, My love, Kin in chains.
 
 **Must come before it:** the quest is over (who was there), the work is done. **Must come after it:** Morale, so that this week's moods count this week.
+
+*(Claude's)* **This step belongs to the end of the old week, the event to the start of the new one** ([Week.md](Week.md) steps 14 and 38). So what is to be shown in week 45 is told at the end of week 44.
 
 After a good meeting the romance is thrown at once, inside 2 to 4.
 
@@ -239,7 +247,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 **Love** (448, 442, 1426; `P.relations.romance`): after a good meeting, 10% × what a feels × what b feels.
 
 - What somebody feels: 1 if the other's gender fits their orientation, 0.1 if not, 0.1 if they are asexual; × 2 if Lustful, × ¼ if Chaste.
-- 0 if they are not at least friends (4001; v5: good friends), or are family, or one of them has a partner, or one had a break-up in the last 24 weeks, or both are thralls. A merc and a thrall may.
+- 0 if they are not at least friends (4001; v5: good friends), or `MayPair` says no, or one of them has a partner, or one had a break-up in the last 24 weeks, or both are thralls. A merc and a thrall may.
 - Former couples may once: then they "made up", without the mood *Fell in love*.
 
 > *Example:* friends, a straight Lustful man and a straight woman: 10% × 2 × 1 = **20%**. If she is gay: 10% × 2 × 0.1 = 2%.
@@ -258,7 +266,7 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 
 > *Example:* lovers for 15 weeks, opinion 12; one Fickle, one Fickle and Wrathful: 10% × 1.5 × 2.25 = **33.75%** a week; the second one leaves.
 
-**Engagement and wedding, two mercs only** (4008; a merc and a thrall stay lovers): lovers above +60 for 8 weeks in a row: 10% a week. 4 weeks later `WeddingDue` is told; they are married when the wedding's event is shown (3435). It fails in between only by a break-up or when one leaves; then the event is dropped.
+**Engagement and wedding, two mercs only** (4008; a merc and a thrall stay lovers): lovers above +60 for 8 weeks in a row: 10% a week. 4 weeks later the wedding is due (`WeddingDue`); they are married when the wedding's event is shown (3435). It fails in between only by a break-up or when one leaves; then the event is dropped.
 
 **Who may be a couple** (`MayPair`; 3998, 4001). No for:
 
@@ -281,24 +289,64 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 | Stage | Begins when this event is shown | The next is due | Its fact |
 |---|---|---|---|
 | `Expected` | pregnancy | 9 weeks later | `BirthDue` |
-| `Baby` | birth | 12 weeks later | `BirthdayDue` |
+| `Baby` | birth | 16 weeks later, a year (4030) | `BirthdayDue` |
 | `Away` | first birthday; `SentAway` is this week | 60 to 120 weeks later, thrown now, all equally likely | `ReturnDue` |
 | joins | return | | |
 
-- **The weeks count from the week the event before was shown** *(Claude's)*, so a full queue moves a birth but never puts two steps in one week.
+- **The weeks count from the week the event before was shown** ([family.md](../family.md) "What the engine must do", 3), so a full queue moves a birth but never puts two steps in one week.
+- **Until the pregnancy is shown nothing of it holds:** no word on a card, no bonus, no child. The row stands only so that no other couple of mercs throws.
 - **Who may:** two mercs, a man and a woman, married for at least 4 weeks, with no child of theirs in `Children`. The avatar's couple only while `TryForAChild` is on.
 - **How many:** at most one row of a couple of mercs, and beside it at most one of the avatar's (4013). The row counts from the throw, also while its event waits. Couples are asked in an order thrown by dice.
 - **The chance a week:** opinion ÷ 10, in percent, × 2 for each of the two who is Lustful, × ½ for each who is Chaste; under 0 it is 0.
 
 > *Example:* opinion 80, she is Lustful: 8% × 2 = **16%** a week. Opinion 30, he is Chaste: 1.5%.
 > *Test:* the switch off: 350 weeks, no pregnancy of the avatar's. Switched off in week 3 of a pregnancy: the birth comes in week 9 all the same.
+> *Test:* saved at the birth, loaded and played on ten times: ten times the same gender, people, name, attributes, inherited skills and traits at the return.
+> *Test:* Bob leaves in week 38: the baby can still have his skills and traits; at the return Ann's page shows a daughter, the daughter's page her father Bob "who left us", and she can pair with none of his other children.
+> *Test:* the avatar's child is named "Pip" at the birth: "Pip" in the story, on the card, in the tree, in the return's story and on the merc.
 > *Test:* a couple of mercs has a child away: no other couple of mercs throws; the avatar's does.
 
-- **The child is made when the pregnancy is shown** *(Claude's: both parents are sure to be here then)*, by Units' `Make` with the order "a child of these two" ([Units.md](Units.md) part 10), and waits `Unmet`. No list, card or forecast knows them; the birth event uses their gender and people.
-- **At the birth** they get their row in `Kin`: their parents, and so kin to all their kin.
-- **At the return** Units' `Join` as a merc, "born here", 20 years old, level 1. First statuses as for somebody hired; **no throw for more kin.** Beds as for any merc who comes by an event.
+- **As the pregnancy is shown** Units' `WhatIsPassedOn` of both parents is copied into the row *(Claude's: both are sure to be here then)*.
+- **The baby is rolled at the birth** (4032): at the end of the week before, just before `BirthDue` is told, since the birth's story is chosen by the child's people. Units' `RollChild` makes the `Ticket`; the two copies go. **It is a ticket and no unit:** no list, card count or forecast can stumble over it.
+- **Named** (4033): Units rolls the name with the ticket. For a child of the avatar the player may change it (`NameChild`), offered at the birth's event with the rolled name filled in; both are kept in the ticket and in `Kin` at once. The story holds the marker `{C}`, and so does what the AI writes about that week, so every line shows the name as it stands.
+- **At the birth** they get their person in `Kin`: name, gender, people, the two parents, no unit yet; and so they are kin to all their kin, full and half, from then on. `MayPair` knows them.
+- **At the return** the merc is made from the ticket, everything on it at 100% (4033), and their person in `Kin` gets the unit: son or daughter of both, also of one who left. Then Units' `Join` as a merc, "born here", 20 years old, level 1. First statuses as for somebody hired, with the bonus of being kin; **no throw for more kin.** They join also without a free bed ([Work.md](Work.md) part 3).
+- **When a parent leaves** ([family.md](../family.md); the rows marked C are *Claude's* for cases it doesn't name). Nobody dies in this game, and whoever is on a quest, a loan or a lesson is home before the week's event comes, so leaving for good is the only way to lose one.
+
+| Stage | The mother leaves | The father leaves | Both |
+|---|---|---|---|
+| thrown, not shown yet | the row goes, no event | the same | the same |
+| `Expected` | she takes the child with her: the row goes | she has the child here, rolled with what was copied from him (C) | the row goes |
+| `Baby`, `Away` | goes on with the father | goes on with the mother | the row goes |
+
+  Where a row goes after the birth, `ChildLost` is told; their person stays in `Kin`, with where they are. If the merc was made already and waits, Units' `Leave` takes them. A divorce changes nothing. An event in the queue whose row is gone is dropped when its turn comes (`StillDue`).
 - **While she is expecting** she works as always, and `OffQuests` holds at the end.
-- **What the cards say:** on both parents, from the pregnancy on: "expecting a child with Bera", "their daughter grows up in the Elven Woods". Never when she comes back.
+- **What the cards say:** on both parents, from the pregnancy on: "expecting a child with Bera", then "their daughter Eda grows up in the Elven Woods". Never when she comes back.
+
+> **One family over the weeks.** *(Worked out by hand; "end of 33" is this module's step in that week, "36" the start of week 36, where the event is shown.)*
+>
+> | When | What happens | What the state holds then |
+> |---|---|---|
+> | end of 20 | the lovers Ann and Bob get engaged | engaged, `WeddingWeek` 24 |
+> | end of 23 | `WeddingDue`; Events puts the wedding in its queue behind an epithet | `WeddingWeek` none |
+> | 24 | the epithet is shown | |
+> | 25 | the wedding: `StillDue` says yes, `Marry` | married, `Since` 25 |
+> | end of 29 | the first throw for a child, 4 weeks after the wedding | |
+> | end of 33 | the throw hits: `PregnancyDue` | a row in `Children`: `Expected`, not `Shown`, `Next` none. From now on no other couple of mercs throws |
+> | 34 | a raid comes, a MUST; the queue waits | |
+> | 35 | the pregnancy is shown: `ChildGoesOn` | `Shown`; what Ann and Bob pass on is copied; `Next` 44; chemistry +10, opinion +40 |
+> | 41 to 43 | Ann can't go on quests (`OffQuests`) | |
+> | end of 43 | the baby is rolled: `Ticket`, a girl, Eda; `BirthDue` | `Next` none; the copies are gone |
+> | 44 | the birth is shown | `Baby`, the child in `Kin`, `Next` 60; chemistry +3, opinion +20 |
+> | end of 59, then 60 | `BirthdayDue`; the first birthday is shown | `Away`, `SentAway` 60; 84 weeks are thrown: `Next` 144 |
+> | 70 | Bob is dismissed and gone | the row stays, for Ann |
+> | end of 143 | Eda is made from her ticket, `ReturnDue` | `Next` none; Eda is a unit, still `Unmet` |
+> | 144 | the first week of Year 10: only a MUST comes, the queue waits | |
+> | 145 | the return is shown: the child joins as a merc, 20 years old, level 1 | the row is gone. At the end of 145 couples throw again |
+>
+> *Saved and loaded in week 50, or in week 144 while the return waits:* the same goes on, since everything stands in `Children`, in Events' `Queue` and in the unmet unit, and the dice hang on the seed and the child's number.
+> *Ann leaves in week 90 too:* `ChildLost`; nobody comes in 145.
+> *Ann is dismissed in week 37:* the child goes with her; no birth. She goes after this module's step of 37, so other couples throw again at the end of 38.
 
 **Kin** (448, 449): a merc who is hired, or a captive who is kept, is family of a merc of the same race and the same people with a chance of **8%** (`kinChance`). Which merc: evenly. As what: brother or sister 5, cousin 4, parent, child, uncle or aunt, nephew or niece 1 each, grandparent, grandchild ½ each. Somebody born here is never the merc it hangs on: a new brother or sister of theirs would be a baby nobody saw *(Claude's)*. Missing relatives between them are made up, with names from Units (`DealName`). The newcomer takes the family's last name. No such merc in the company: nothing.
 
@@ -314,6 +362,8 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 | Fell in love | 10 | 6 | Both |
 | Got married | 20 | 24 | Both |
 | At the wedding | 3 | 4 | All other mercs |
+| Expecting a child / Our child is born / Our child is one / Our child is home | 10 each, side by side | 16, a year (4030) | Both parents, those who are here (4029) |
+| A birth in the company / A child came home | 3 each | 4 | All other mercs (4029) |
 | Dumped / Divorced | −15 / −20 | 12 / 24 | The one who was left |
 | Broke it off | −5 | 6 | The one who left |
 | Heartbroken | −15 | 12 | Their partner is gone from the company |
@@ -353,8 +403,10 @@ Thralls have them too; for them they count as Terror (1536). A mood of a kind re
 
 ## 12. Doesn't fit yet
 
-Nothing.
+**A birth or first birthday with one parent gone.** Their stories show both parents (4027, 4028). She takes an unborn child with her, but he may have left before the birth, and either before the birthday. Then the step goes on without an event, and one line of small news tells it *(Claude's)*.
 
 ## 13. Questions for the designer
 
-None. *(Settled, 3863: one opinion for two people, the same both ways.)*
+None. *(Settled: a year is 16 weeks, so the first birthday comes 16 weeks after the birth, 4030.)*
+
+*(Settled, 3863: one opinion for two people, the same both ways.)*

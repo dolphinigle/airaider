@@ -60,26 +60,6 @@
   ]
  },
  {
-  "id": "thrall-athletics-2",
-  "plan": "Resting on her planks with the brass button",
-  "kind": "quiet",
-  "shape": "sit",
-  "low": true,
-  "eyes": "away",
-  "pose": "She sits on her bundle of planks in the rain, holding the brass button at her neck, her dull eyes lowered to it",
-  "place": "At dusk, in thin rain, in a muddy timber yard behind a palisade.",
-  "out": "a long slate sackcloth coat-shirt falling to the knee, long-sleeved and closed with bone pegs, loose dust-brown trousers with patched knees, a small brass button on a neck cord, bare feet",
-  "res": "a broad flat band of dark rough iron as a collar, smooth and plain",
-  "kit": "a bundle of rough planks tied with cord",
-  "look": "pale skin, hollow cheeks, ash-blonde hair loose and uneven to the jaw, faded grey tabby cat ears held low, tired grey slit-pupilled eyes",
-  "faces": [
-   "dull lowered eyes, slack mouth",
-   "mouth corner barely lifting",
-   "eyes shut, lips pressed thin",
-   "small flinch, ears flattened"
-  ]
- },
- {
   "id": "thrall-cooking-2",
   "plan": "Levelling one exact ration over a tin bowl",
   "kind": "attitude",
@@ -197,26 +177,6 @@
    "head back, rich throaty laugh",
    "smile gone cold, brows lowered",
    "copper eyes wide, delighted gasp"
-  ]
- },
- {
-  "id": "thrall-magic-2",
-  "plan": "Raising a stone wall on command, chained",
-  "kind": "attitude",
-  "shape": "cast",
-  "low": false,
-  "eyes": "away",
-  "pose": "She stands with chained hands high at her chest, the carved stone floating between them, slabs rising behind, her dull eyes lowered",
-  "place": "Under a heavy grey sky, on the sand of an empty stone arena.",
-  "out": "a rough rock-grey sackcloth tunic, sleeveless, high-necked and bound snug with crossed beige cord, a heavy clay-red split skirt with a torn hem over close grey leggings, bare feet",
-  "res": "a broad flat iron collar, wrist cuffs chained up close to it, and ankle fetters joined by a short chain",
-  "kit": "a fist-sized spiral-carved stone, pebbles floating round it",
-  "look": "dark brown skin, square jaw, broad nose, dark grey hair in short thick twists to the cheekbones, granite-grey cat ears tilted low, dim amber eyes",
-  "faces": [
-   "still as stone, distant eyes",
-   "brow easing, faintest softened mouth",
-   "heavy lids, jaw slowly tightening",
-   "amber eyes flickering briefly alight"
   ]
  },
  {

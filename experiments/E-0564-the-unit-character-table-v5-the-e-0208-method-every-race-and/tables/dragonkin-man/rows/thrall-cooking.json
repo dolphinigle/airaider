@@ -49,51 +49,6 @@
   "kind": "thrall",
   "group": "thrall-cooking",
   "job": "Cooking (top skill of a thrall)",
-  "id": "thrall-cooking-2",
-  "name": "Dragonkin garrison-cook thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A silent dragonkin garrison cook who lost his fort and peels roots without ever looking up.",
-  "personality": "silent, weary, obedient, numb",
-  "expression": "a tired, empty look with lowered eyes",
-  "face": "a handsome dragon face with a long, narrow, gaunt snout, dull pewter scales with a smoke-grey crackle like dry earth, a smoke-grey jaw and throat, strong cheekbones, heavy brow ridges, long dark horns swept back, high and smooth, smooth sides to his head, no ears, no head hair: smooth scales over his crown, tired grey eyes with shadowed lids",
-  "body": "hunk",
-  "bodyText": "a tall, muscular soldier's build with broad shoulders and a firm waist, matt pewter scales all over with a smoke-grey scaled chest and belly, a long pewter tail with worn spikes",
-  "mark": "",
-  "heightCm": 188,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long ash-brown tunic cut from an old army blanket, loose to the knees with black scorched sleeves, a frayed sackcloth apron tied over it, loose ash-brown trousers, bare scaled feet",
-  "palette": [
-   [
-    "ash brown",
-    "#6e6259"
-   ],
-   [
-    "scorched black",
-    "#3b3531"
-   ],
-   [
-    "sackcloth",
-    "#a8946f"
-   ]
-  ],
-  "kit": "a short paring knife and a half-peeled turnip",
-  "variant": "paring knife",
-  "work": "Cooking: peels and cuts the roots for the kitchen's daily stew",
-  "disposition": "Broken will",
-  "before": "A garrison cook whose fort was taken",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "Rough dark ankle irons joined by a short chain hold his feet, and a plain iron collar sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a paring knife and a turnip",
-  "keepsake": ""
- },
- {
-  "kind": "thrall",
-  "group": "thrall-cooking",
-  "job": "Cooking (top skill of a thrall)",
   "id": "thrall-cooking-3",
   "name": "Dragonkin kitchen-hand thrall",
   "archetypeFamily": "earnest rookie",

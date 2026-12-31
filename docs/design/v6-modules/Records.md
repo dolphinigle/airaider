@@ -4,7 +4,7 @@ What the game writes down: the company's history, the week's report, the newspap
 
 Uses: all modules above it in the foundations' table.
 
-**Sources:** [events.md](../events.md) Part 1 "When an event comes" and Part 2 "The small news", "The year's first week"; [concept-art.md](../concept-art.md) "The end-of-week screen", the paper's screens, "The special edition", "Reading old papers", "The goals"; [goals.md](../goals.md) with its data (E-0696 `paths.py`); [decorations.md](../decorations.md); FT-149; v5 `chronicle/index.ts`, `week/index.ts` (the report), `week/notes.ts`, `week/homecoming.ts`. "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
+**Sources:** [events.md](../events.md) Part 1 "When an event comes" and Part 2 "The small news", "The year's first week"; [concept-art.md](../concept-art.md) "The end-of-week screen", the paper's screens, "The paper by the stars of its event", "The special edition", "Reading old papers", "The goals"; [goals.md](../goals.md) with its data (E-0696 `paths.py`); [decorations.md](../decorations.md); FT-149; v5 `chronicle/index.ts`, `week/index.ts` (the report), `week/notes.ts`, `week/homecoming.ts`. "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
 
 ## 1. In one sentence
 
@@ -30,16 +30,17 @@ It listens to everything and remembers what will be told: this week in the repor
 
 | Field | What |
 |---|---|
-| `Front` | the event or events of the week with their picture and text, chosen and frozen; or "none" and which filler |
+| `Front` | the event or events of the week: story, picture, text, what it brought, stars; a MUST marked for the stamp. Or "none" |
+| `Drawings` | the paper's own engravings of this week, by place: in the middle part, and for spare room at the right, in order (part 10) |
 | `News` | the small news with the telling that was chosen |
-| `Comments` | who said what, on the paper and in the report |
+| `Comments` | who said what, with the line's expression (3879), on the paper and in the report |
 | `Sums` | gold by where it came from and went; Prestige, average Morale, average Terror, Control, Defiance at the week's end; made and used for each good; how many went hungry *(Claude's: for the goal "nobody hungry all winter")* |
 | `Quest` | place, squad, won or lost, most valuable, wounds, gold, prizes; or none |
-| `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned, was lent out, became a thrall; what was sold |
+| `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned (a lesson from which level to which), was lent out, became a thrall; what was sold; **who was held back by Morale:** the unit, the skill, the Morale needed (2155). **In one small line each, left out first when the page is full:** a request that ran out, a newcomer who got tired of waiting, a lesson or conversion that waited, a treatment nobody could pay *(Claude's)* |
 
 **Table `Year`, by year and unit:** seven sums: damage dealt, damage taken, work done, skill checks passed, XP gained, wounds, gold from being lent out. *(Claude's)* Kept as sums; the awards are worked out from them.
 
-**Table `Tellings`, by kind of small news:** which variations were already told. All are told once before one comes again.
+**Table `Tellings`, by kind of small news, and by kind of engraving (`large`, `advert`, `news`):** which were already used. All are used once before one comes again.
 
 **Part `Goals`:** the list of up to five active; the cards that opened already; those waiting to open. **Table `Steps`:** goal and step → done. It begins with what the player's `Profile` brought along (part 12).
 
@@ -82,7 +83,8 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Units `XpGained` | | | | XP |
 | Work `Worked`, `Made` | | | the strip of buildings | work |
 | Fort `BuildingBuilt`, `TierRaised` | | yes | | |
-| Relations `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | all but a new friend or rival (3484) | good and best friends, sworn enemies, love, weddings, break-ups | | |
+| Relations `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | all but a new friend or rival (3484) | good and best friends, sworn enemies, love, break-ups. A wedding is the week's event (4011) and no small news beside it | | |
+| Relations `ChildLost` | yes | yes: "nobody is left here for their child to come home to" *(Claude's)* | | |
 | Trade `GoodsDelivered`, `LoanWorked`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | sold | side quest done | side quests, captives, gold | loan gold |
 | Finds `RareFound` | yes | if important | | |
 | Epithets `EpithetEarned` | yes | only when not the first (3305) | | |
@@ -103,17 +105,17 @@ None.
 |---|---|
 | `YearPage(year)` | From `Weeks`, `History` and `Year` of that year: six numbers, the awards, each week's stories by stars, the boxes |
 | `Awards(year)` | Part 10 |
-| `GoalsNow` | Unlocked, followed, each step done or not. A step is a **condition**; one that can be seen as things stand is worked out, one that is a deed is in `Steps` |
+| `GoalsNow` | Unlocked, followed, each step done or not. A step is a **condition**; one that can be seen as things stand is worked out, and marked in `Steps` in Records' `Settle`, after the command or step that made it true: from then on it is done for good, also when the building is gone or a tier is lost. One that is a deed is marked when its fact is heard |
 | `Graph` | the last ten rows of `Weeks` (2157) |
 | `RunningOut` | Goods empty within 3 weeks (`P.food.lowWeeks`) at the rate of the week that ended, from Stock's `Book`, and why |
-| `ComingUp` | the next five weeks: what is known already: a season, a lesson's end, a request's last week, a raid's, a wedding |
+| `ComingUp(until which week)` | the paper asks for the next five weeks, the calendar for the rest of the year: what is known already: a season, a lesson's end, a request's last week, a raid's, a wedding |
 
 ## 8. In the week
 
 | Step | What | Must come before it | Dice |
 |---|---|---|---|
 | `CloseWeek` | `Weeks` row, year's sums, who comments the report | everything of the old week | yes: who speaks |
-| `Print` | front, small news, comments; in the year's first week (`FirstWeekOfYear`) the special edition | the new week's event, quests and requests | yes: which telling, which filler |
+| `Print` | front, small news, engravings, comments; in the year's first week (`FirstWeekOfYear`) the special edition | the new week's event, quests and requests | yes: which telling, which engravings |
 | `OpenAGoal` | the first waiting card opens, if any; it joins the five if there is room | | no |
 
 None of them is a home step.
@@ -123,11 +125,11 @@ None of them is a home step.
 | Table | Fields | Today |
 |---|---|---|
 | Kinds of memory | id, words, rule of rarity | v5 `MEMORY_KINDS` in `chronicle/index.ts`: 21 kinds |
-| Small news | which fact, words in capitals, stars, tellings, pictures | E-0553 `small.py`, `heads.py`; the final list, `slot` minor: 715 rows |
+| Small news | which fact, words in capitals, stars, tellings, pictures | E-0553 `small.py`, `heads.py`; the final list `one.jsonl`, `slot` minor: 747 rows. `n0134`, the wedding, goes `off` when the 45 wedding events are in (4011) |
 | Boxes | word, emblem, pose, which one fact | events.md, "The small news box": eight kinds |
 | Awards | title, which sum, only if | events.md: eight |
-| Comments | what may be spoken about, its rank | v5 `NOTE_RANK` in `week/notes.ts` |
-| Fillers | 21 adverts, 9 news | [woodcuts.md](../woodcuts.md) section 4 |
+| Comments | what may be spoken about, its rank; the written lines with their expressions | v5 `NOTE_RANK` in `week/notes.ts`; E-0684 "paper/", 49,235 lines, expressions E-0754 `final/` |
+| The paper's engravings, 709 | kind, line, picture: 105 `large` (no line), 404 `advert`, 200 `news` | assets `v6/newspaper/newspaper.json`; [woodcuts.md](../woodcuts.md) section 4 |
 | Goals | id, name, one plain line, family, opened by which goals or moment, opens its card when, in order or not, hard or not, steps (text, explanation, **condition**, where its button leads), picture | E-0696 `paths.py` (51 goals, 171 steps), E-0701 `mock/play/go.js` for the buttons |
 | Decorations | which goal or achievement gives it | assets `v6/decorations/decorations.json`, field `from`: 157 |
 
@@ -141,9 +143,28 @@ None of them is a home step.
 
 > *Test:* a Hard quest won: 4, news. A Medium one: 2, none; but the first Medium one: 10, news. Its boss: 3, none.
 
-**The paper's front** ([events.md](../events.md)): one or two MUST events, two of them side by side, every one stamped BREAKING; else the queued or random one; else a filler picture without words. **The small news:** as many as happened, the rarest on top; at most two of them with a comment (2162), the front has its own.
+**The paper's front** ([events.md](../events.md)): one or two MUST events, two of them side by side, every one stamped BREAKING; else the queued or random one; else a large engraving without words. **The small news:** as many as happened, the rarest on top; at most two of them with a comment (2162), the front has its own.
 
 > *Test:* a raid and an escape in one week, and the queue has a first gift: the paper shows two fronts with the stamp; the gift waits.
+
+**The stars of the event decide how much of the paper it takes** (4019; [concept-art.md](../concept-art.md) "The paper by the stars of its event" has the measures). Records gives the stars and the engravings; the layout is the screen's.
+
+| This week | The story takes | Engravings chosen for the middle part |
+|---|---|---|
+| no event | nothing | one `large`, in the story's place |
+| 1★ | half of it | two `large` |
+| 2★ | 60% | three `advert` |
+| 3★, 4★ | all of it; 4★ with a black headline | none |
+| 5★ | the whole page left of the right column, the small news on it | none |
+| two MUST | half and half | none |
+| the special edition | the year; with a MUST the event, the year as a band under it | none |
+
+- **For spare room at the right, under Coming Up,** two `advert` and two `news` are chosen each week, in order *(how many: Claude's)*. The screen prints as many as fit, none on a full page.
+- **Which: by dice among those not used yet.** All chosen count as used, printed or not *(Claude's: else the state would hang on the size of the screen)*. They are kept in the week's row, so an old paper looks as it did.
+
+> *Test:* 53 weeks with a 1★ event need 106 `large`: all 105 are seen once before the first comes again.
+
+**Who speaks** (2162, 3879, 3894): the front's comment, at most two under the small news, one on the year in a special edition; in the report at most four (2166). Each line stands with its expression, which gives clip, face and pose. **All show; each time the screen is opened one of them, by chance, is heard and that face moves;** never the same person twice running; a press on a face plays theirs. Which one it is, is the screen's choice, no dice of the game, and is kept nowhere.
 
 **Small news begins with fixed words in capitals,** then a colon and the story's title: "FLOWER GARDEN BUILT: Roses for Potato Peels" (3439, 3468). The game makes the fixed words.
 
@@ -195,11 +216,14 @@ None of them is a home step.
 
 ## 12. Doesn't fit yet
 
+- **A new tier's event has no star, and the paper's size now hangs on it.** The 342 stories of a new Prestige tier have none; the family's events have theirs now (4031). *Smallest mend:* one field in those rows. Which: part 13.
 - **A goal's step may ask for "enough food before the winter".** No source says how much is enough. To be set with the goal's text.
 - **The week's tiny story of one worker (1461)** gives a mood, so it isn't Records'. If it stays, it belongs to Events. See part 13.
 
-**What stays across games is outside the state.** The steps already done and the decorations already won come in with the command that starts a company ([NewGame.md](NewGame.md)); from then on the game only tells facts, and the session adds them to the Profile. A goal finished in another company meanwhile isn't noticed here. **The Journal is a view of the Profile,** not of the game: collections of all games, "new" marks, points, achievements. Only which chapters are open comes from the game, by the buildings that stand. Prestige counts "ever met in this game", the Profile "ever met": two counts, never one (FT-149).
+**What stays across games is outside the state.** The steps already done and the decorations already won come in with the command that starts a company ([NewGame.md](NewGame.md)); from then on the game only tells facts, and the session adds them to the Profile. A goal finished in another company meanwhile isn't noticed here. **The Journal is a view of the Profile,** not of the game: collections of all games, "new" marks, points, achievements. Only which chapters are open comes from the game, by the buildings that stand. Prestige counts "ever met in this game", the Profile "ever met": two counts, never one (FT-149). **What the session writes into the Profile, each with company, week and date:** `BuildingBuilt`, `FightEnded`, `QuestWon`, `CurioMet`, `RelicGained`, `GoodFirstMade`, `UnitJoined` and `TraitChanged` (people, traits), `ItemGained`, `EventCame`, `EpithetEarned` (with the name of who earned it first), `StepDone`, `GoalDone` *(Claude's)*.
 
 ## 13. Questions for the designer
 
-None. *(The week's tiny story goes: "i think just remove … nobody seems to read those", 1889.)*
+**How big a new Prestige tier stands in the paper: the designer sets it** (4030: "leave it to me"). One field in its rows; nothing waits for it. *(Settled: the family's events: return 5★, birth and wedding 4★, pregnancy and first birthday 3★, 4031.)*
+
+*(Settled: The week's tiny story goes: "i think just remove … nobody seems to read those", 1889.)*

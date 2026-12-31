@@ -208,6 +208,7 @@ def cross(gen, rnd=''):
         if rnd and a not in ch and BY[b]['new']: a, b = b, a
         seen.add(frozenset((a, b))); r, i = a.split('/'); s = f'the same {x["what"]} as {b} ({BY[b]["s"][:230]}): {x["why"]}. ' + ('Make another person.' if x['what'] == 'person' else 'The same person in another outfit.'); N[f'{r}-{gen}'][i] = (N[f'{r}-{gen}'].get(i, '') + ' ' + s).strip()
     json.dump({x['key']: x['s'] for x in nw}, open(snap, 'w')); print(gen, 'repeats:', sum(map(len, N.values())), 'lines', {t: list(v) for t, v in N.items()}, flush=True)
+    if os.environ.get('READ'): return [print(f'  {r}-{gen}/{i} | {n[:420]}') for r, v in ((t.rsplit('-', 1)[0], v) for t, v in N.items()) for i, n in v.items()]  # READ=1: only the list, nothing is made anew
     for t, v in N.items(): remake(t, v, 'cross')
 def asrow(t, i, x):
     """a concept line as the grader reads a finished row"""

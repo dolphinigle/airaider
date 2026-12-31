@@ -1,0 +1,458 @@
+[
+ {
+  "id": "kw02",
+  "kind": "Your child",
+  "thing": [
+   "northerner",
+   "westerner"
+  ],
+  "facts": "Your wife {B} is a northerner; the baby, born today, is a westerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw04",
+  "kind": "Your child",
+  "thing": [
+   "northerner",
+   "southerner"
+  ],
+  "facts": "Your wife {B} is a northerner; the baby, born today, is a southerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw06",
+  "kind": "Your child",
+  "thing": [
+   "northerner",
+   "catfolk"
+  ],
+  "facts": "Your wife {B} is a northerner; the baby, born today, is a catfolk.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw08",
+  "kind": "Your child",
+  "thing": [
+   "northerner",
+   "dragonkin"
+  ],
+  "facts": "Your wife {B} is a northerner; the baby, born today, is a dragonkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw10",
+  "kind": "Your child",
+  "thing": [
+   "westerner",
+   "northerner"
+  ],
+  "facts": "Your wife {B} is a westerner; the baby, born today, is a northerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw12",
+  "kind": "Your child",
+  "thing": [
+   "westerner",
+   "easterner"
+  ],
+  "facts": "Your wife {B} is a westerner; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw14",
+  "kind": "Your child",
+  "thing": [
+   "westerner",
+   "wolfkin"
+  ],
+  "facts": "Your wife {B} is a westerner; the baby, born today, is a wolfkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw16",
+  "kind": "Your child",
+  "thing": [
+   "westerner",
+   "elf"
+  ],
+  "facts": "Your wife {B} is a westerner; the baby, born today, is an elf.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw18",
+  "kind": "Your child",
+  "thing": [
+   "westerner",
+   "orc"
+  ],
+  "facts": "Your wife {B} is a westerner; the baby, born today, is an orc.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw20",
+  "kind": "Your child",
+  "thing": [
+   "easterner",
+   "westerner"
+  ],
+  "facts": "Your wife {B} is an easterner; the baby, born today, is a westerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw22",
+  "kind": "Your child",
+  "thing": [
+   "easterner",
+   "southerner"
+  ],
+  "facts": "Your wife {B} is an easterner; the baby, born today, is a southerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw24",
+  "kind": "Your child",
+  "thing": [
+   "easterner",
+   "catfolk"
+  ],
+  "facts": "Your wife {B} is an easterner; the baby, born today, is a catfolk.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw26",
+  "kind": "Your child",
+  "thing": [
+   "easterner",
+   "dragonkin"
+  ],
+  "facts": "Your wife {B} is an easterner; the baby, born today, is a dragonkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw28",
+  "kind": "Your child",
+  "thing": [
+   "southerner",
+   "northerner"
+  ],
+  "facts": "Your wife {B} is a southerner; the baby, born today, is a northerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw30",
+  "kind": "Your child",
+  "thing": [
+   "southerner",
+   "easterner"
+  ],
+  "facts": "Your wife {B} is a southerner; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw32",
+  "kind": "Your child",
+  "thing": [
+   "southerner",
+   "wolfkin"
+  ],
+  "facts": "Your wife {B} is a southerner; the baby, born today, is a wolfkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw35",
+  "kind": "Your child",
+  "thing": [
+   "southerner",
+   "dragonkin"
+  ],
+  "facts": "Your wife {B} is a southerner; the baby, born today, is a dragonkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw37",
+  "kind": "Your child",
+  "thing": [
+   "wolfkin",
+   "northerner"
+  ],
+  "facts": "Your wife {B} is a wolfkin; the baby, born today, is a northerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw39",
+  "kind": "Your child",
+  "thing": [
+   "wolfkin",
+   "easterner"
+  ],
+  "facts": "Your wife {B} is a wolfkin; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw41",
+  "kind": "Your child",
+  "thing": [
+   "wolfkin",
+   "wolfkin"
+  ],
+  "facts": "Your wife {B} is a wolfkin; the baby, born today, is a wolfkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw43",
+  "kind": "Your child",
+  "thing": [
+   "wolfkin",
+   "elf"
+  ],
+  "facts": "Your wife {B} is a wolfkin; the baby, born today, is an elf.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw45",
+  "kind": "Your child",
+  "thing": [
+   "wolfkin",
+   "orc"
+  ],
+  "facts": "Your wife {B} is a wolfkin; the baby, born today, is an orc.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw48",
+  "kind": "Your child",
+  "thing": [
+   "catfolk",
+   "easterner"
+  ],
+  "facts": "Your wife {B} is a catfolk; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw50",
+  "kind": "Your child",
+  "thing": [
+   "catfolk",
+   "wolfkin"
+  ],
+  "facts": "Your wife {B} is a catfolk; the baby, born today, is a wolfkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw52",
+  "kind": "Your child",
+  "thing": [
+   "catfolk",
+   "elf"
+  ],
+  "facts": "Your wife {B} is a catfolk; the baby, born today, is an elf.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw54",
+  "kind": "Your child",
+  "thing": [
+   "catfolk",
+   "orc"
+  ],
+  "facts": "Your wife {B} is a catfolk; the baby, born today, is an orc.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw56",
+  "kind": "Your child",
+  "thing": [
+   "elf",
+   "westerner"
+  ],
+  "facts": "Your wife {B} is an elf; the baby, born today, is a westerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw58",
+  "kind": "Your child",
+  "thing": [
+   "elf",
+   "southerner"
+  ],
+  "facts": "Your wife {B} is an elf; the baby, born today, is a southerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw60",
+  "kind": "Your child",
+  "thing": [
+   "elf",
+   "catfolk"
+  ],
+  "facts": "Your wife {B} is an elf; the baby, born today, is a catfolk.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw62",
+  "kind": "Your child",
+  "thing": [
+   "elf",
+   "dragonkin"
+  ],
+  "facts": "Your wife {B} is an elf; the baby, born today, is a dragonkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw64",
+  "kind": "Your child",
+  "thing": [
+   "dragonkin",
+   "northerner"
+  ],
+  "facts": "Your wife {B} is a dragonkin; the baby, born today, is a northerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw66",
+  "kind": "Your child",
+  "thing": [
+   "dragonkin",
+   "easterner"
+  ],
+  "facts": "Your wife {B} is a dragonkin; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw69",
+  "kind": "Your child",
+  "thing": [
+   "dragonkin",
+   "catfolk"
+  ],
+  "facts": "Your wife {B} is a dragonkin; the baby, born today, is a catfolk.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw71",
+  "kind": "Your child",
+  "thing": [
+   "dragonkin",
+   "dragonkin"
+  ],
+  "facts": "Your wife {B} is a dragonkin; the baby, born today, is a dragonkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw73",
+  "kind": "Your child",
+  "thing": [
+   "orc",
+   "northerner"
+  ],
+  "facts": "Your wife {B} is an orc; the baby, born today, is a northerner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw75",
+  "kind": "Your child",
+  "thing": [
+   "orc",
+   "easterner"
+  ],
+  "facts": "Your wife {B} is an orc; the baby, born today, is an easterner.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw77",
+  "kind": "Your child",
+  "thing": [
+   "orc",
+   "wolfkin"
+  ],
+  "facts": "Your wife {B} is an orc; the baby, born today, is a wolfkin.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ },
+ {
+  "id": "kw79",
+  "kind": "Your child",
+  "thing": [
+   "orc",
+   "elf"
+  ],
+  "facts": "Your wife {B} is an orc; the baby, born today, is an elf.",
+  "who": [
+   "{B} a woman, your wife; you, not described"
+  ]
+ }
+]

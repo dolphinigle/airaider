@@ -4,7 +4,7 @@ sys.path.insert(0, glob.glob(os.path.expanduser('~/airaider/4/experiments/E-0646
 from PIL import Image
 from concurrent.futures import ThreadPoolExecutor as TP
 P = '/mnt/work/airaider-splash/pages/done/pub/'; r = random.Random(int(sys.argv[1])); e = html.escape
-def src(t, i): return next((f'{d}/{t}/{i}.png' for d in T.S.PICS if os.path.exists(f'{d}/{t}/{i}.png')), None)
+def src(t, i): return next((f'{d}/{t}/{i}.{e}' for d in T.S.PICS for e in ('webp', 'png') if os.path.exists(f'{d}/{t}/{i}.{e}')), None)
 def small(a):
     t, i = a; o = f's/{t}--{i}.webp'; im = Image.open(src(t, i)).convert('RGBA'); im.thumbnail((820, 820)); im.save(P + o, quality=78); return o
 G = {}; REF = []

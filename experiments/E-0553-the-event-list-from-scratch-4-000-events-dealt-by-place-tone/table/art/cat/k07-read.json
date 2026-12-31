@@ -1,0 +1,41 @@
+[
+ {
+  "id": "e6768-3",
+  "fault": "The story has a wagon driven over the bridge, but a narrow rope and plank bridge could not carry one.",
+  "set": {
+   "place": "a narrow old timber bridge, just wide enough for one wagon, between giant trees"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e6772-3",
+  "fault": "The bandits are brought to the Warchief, but the Warchief is missing from the people.",
+  "set": {
+   "people": [
+    [
+     "a merc holding the bandit",
+     "wolfkin",
+     "man",
+     "bara",
+     "German shepherd"
+    ],
+    [
+     "the bandit in smeared red paint",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the Warchief",
+     "orc",
+     "man",
+     "musclegut",
+     ""
+    ]
+   ],
+   "view": "medium, from the side, the Warchief facing the merc and the bandit"
+  },
+  "serious": 3
+ }
+]

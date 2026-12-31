@@ -1,0 +1,906 @@
+{
+ "spirit-nature-5": {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-5",
+  "name": "European sundew-spirit druid",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A patient, courteous European druid who smiles while his glowing sundew spirit slowly tightens around struggling enemies.",
+  "personality": "cruel, patient, tidy, courteous, attentive",
+  "expression": "a soft, delighted smile with unblinking, interested eyes",
+  "face": "a European face with pale fair skin, fine high cheekbones, a slim straight nose, a long clean-shaven jaw and thin, curved lips; pale grey eyes under smooth level brows; sleek dark gold hair parted in the centre and falling to the jaw",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, pale fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose robe with leaf-cut hem",
+  "clothes": "a loose floor-length celery-green linen robe falling straight from the shoulders to a hem cut in pointed leaves, a high plain collar, wide sleeves neatly pinned back at the elbows with small wooden pins to show their carmine lining, a thin bark-brown cord belt, soft bark-brown shoes",
+  "palette": [
+   [
+    "celery green",
+    "#c9d6a3"
+   ],
+   [
+    "sundew carmine",
+    "#b3224f"
+   ],
+   [
+    "bark brown",
+    "#3d2b22"
+   ]
+  ],
+  "kit": "a giant glowing sundew spirit, its long carmine tendrils tipped with shining drops of sticky light",
+  "variant": "giant sundew spirit",
+  "work": "Intimidation: trains new thralls with quiet, courteous strictness at the Training Pit",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ "spirit-unorthodox-5": {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-5",
+  "name": "Roman ghost-urn avenger",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A burning-eyed Roman avenger who carries his murdered family's urn and sends their ghosts after the killers.",
+  "personality": "vengeful, driven, bitter, patient, unforgiving",
+  "expression": "a cold, fixed glare with a clenched jaw",
+  "face": "a Roman face with fair skin, a strong high-bridged nose, hard cheekbones and a square clean-shaven jaw; burning hazel eyes under low, straight black brows; black hair hacked roughly short; a healed burn scar along the left jaw and neck",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin",
+  "mark": "big face scar: a healed burn along the left jaw and neck",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "steel scale cuirass with mourning cloak",
+  "clothes": "a heat-violet steel scale cuirass closed to the neck and shaped to his hard chest and narrow waist, a torn soot-black mourning cloak hanging from both shoulders, a broad ember-orange leather belt, a short soot-black wool tunic beneath, fitted black breeches, plain black steel greaves over strapped boots",
+  "palette": [
+   [
+    "heat violet",
+    "#5a2f8f"
+   ],
+   [
+    "soot black",
+    "#17130f"
+   ],
+   [
+    "ember orange",
+    "#e0481a"
+   ]
+  ],
+  "kit": "a lidded bronze funeral urn, with the pale, ember-eyed ghosts of his murdered kin pouring out of it",
+  "variant": "funeral urn, vengeful kin ghosts",
+  "work": "athletics: splits logs and stacks firewood without a break in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "holy-5": {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-5",
+  "name": "European light-bow healer",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smug, teasing European who heals comrades with arrows of golden light and makes them blush on purpose.",
+  "personality": "smug, teasing, playful, calculating, self-assured",
+  "expression": "slow, knowing smirk, one brow raised, half-lowered lashes",
+  "face": "a European face with clear fair skin, a fine straight nose, high cheekbones, full curved lips and a sharp clean-shaven jaw; bright green eyes under long lashes and arched brows; sleek honey-blond hair to the jaw, one side tucked behind the ear",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, clear fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered velvet top and hose",
+  "clothes": "a hip-length, one-shouldered lemon-yellow velvet top cut skin-close to the slim chest and waist, a single long tight sleeve with its coral-pink lining turned back at the cuff, the other shoulder and arm bare, a narrow coral belt, skin-close blackcurrant hose, slim blackcurrant ankle boots",
+  "palette": [
+   [
+    "lemon sherbet",
+    "#f7ec7a"
+   ],
+   [
+    "blackcurrant",
+    "#3a1238"
+   ],
+   [
+    "coral pink",
+    "#ff7f7a"
+   ]
+  ],
+  "kit": "a slim bow of pure golden light and a few glowing golden healing arrows",
+  "variant": "golden light bow, healing arrows",
+  "work": "roguery: courtier who charms and flatters noble guests in the Salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "fae-5": {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-5",
+  "name": "Roman fairy-court usher",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A sour Roman usher of the fairy court who hushes enemies with glamour and finds everything too loud.",
+  "personality": "sour, fussy, complaining, exact, dependable",
+  "expression": "a pained frown, lips pursed, one brow twitching",
+  "face": "a Roman face with fair, lined skin, a long aquiline nose, firm cheekbones, a strong clean-shaven jaw and a well-cut mouth; dark blue eyes under heavy black brows; short iron-grey hair combed flat from a high forehead",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, fair skin lined at the neck and hands",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "usher's coat with moth-wing collar",
+  "clothes": "a loose, calf-length deep mulberry wool usher's coat fastened down one side with small cloth-covered buttons, a broad verdigris collar shaped like spread moth wings lying flat over the shoulders, a pale straw silk sash tied at the waist, plain mulberry trousers, polished dark mulberry shoes",
+  "palette": [
+   [
+    "deep mulberry",
+    "#5a1f45"
+   ],
+   [
+    "verdigris",
+    "#4fae95"
+   ],
+   [
+    "pale straw",
+    "#e8dca0"
+   ]
+  ],
+  "kit": "a tall, shoulder-high usher's staff of pale wood, shedding soft verdigris glamour dust that silences all sound",
+  "variant": "usher's staff, silencing glamour dust",
+  "work": "leadership: steward who checks the household lists and keeps the staff in order",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ "polearm-5": {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "European court halberdier",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smooth European court halberdier who praises every commander, agrees with everything and hides his fear beautifully.",
+  "personality": "flattering, eager to please, smooth, cowardly, attentive",
+  "expression": "a bright, admiring smile with slightly anxious eyes",
+  "face": "a handsome European face with fair, rosy skin, glossy chestnut hair curled to the chin, a small pointed chestnut beard under a neat moustache, warm blue eyes with long lashes, a slim straight nose, high cheekbones and finely arched brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "buttoned court guard's coat",
+  "clothes": "a royal-violet wool court guard's coat, buttoned from throat to waist and tailored close over the chest, short flared skirts at the hip, puffed upper sleeves slashed with marigold silk, a broad cream lace collar and lace cuffs, fitted violet breeches, cream stockings with marigold garters, polished black buckled shoes",
+  "palette": [
+   [
+    "royal violet",
+    "#5b3a9e"
+   ],
+   [
+    "marigold",
+    "#f0a52b"
+   ],
+   [
+    "lace cream",
+    "#f6ecd6"
+   ]
+  ],
+  "kit": "a court spontoon with an engraved, gilded leaf-shaped blade, small curled side lugs and a dark polished shaft",
+  "variant": "engraved gilded court spontoon",
+  "work": "Roguery: courtier who charms noble guests with compliments and pleasant talk in the Salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "athletics-6": {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-6",
+  "name": "Roman gravel hauler",
+  "archetypeFamily": "ambitious",
+  "twist": "An affectionate Roman gravel hauler who adores his employer openly, and adores him most on payday.",
+  "personality": "money-loving, affectionate, frank, charming, hard-working",
+  "expression": "an adoring grin, eyes brightest at the sight of payment",
+  "face": "a striking Roman face with fair, sun-flushed skin, short oiled black curls, small gold hoop earrings in both ears, lively green eyes under thick black brows, a proud aquiline nose, a full curved mouth and a clean-shaven, tapered jaw",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin flushed by the sun",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped work shirt, bare midriff",
+  "clothes": "a boxy short-sleeved lapis-blue cotton work shirt cropped at the lower ribs, leaving the abs and narrow waist bare, a gold sash wrapped low around the hips and fringed with small gold coins, fitted wine-red cotton trousers tapering to the ankle, sturdy wine-red leather work shoes with gold stitching",
+  "palette": [
+   [
+    "lapis",
+    "#2447b8"
+   ],
+   [
+    "coin gold",
+    "#f4c63a"
+   ],
+   [
+    "wine",
+    "#7a1838"
+   ]
+  ],
+  "kit": "a heavy iron-wheeled wooden wheelbarrow full of gravel and a broad long-handled shovel",
+  "variant": "heavy iron-wheeled wheelbarrow and shovel",
+  "work": "Athletics: shovels and carts gravel for paths and foundations at the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ "throwing-5": {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "European court jeweller",
+  "archetypeFamily": "aloof prince",
+  "twist": "A frosty European court jeweller who throws silver daggers of his own making and lets nobody near.",
+  "personality": "cold, proud, guarded, exact, lonely",
+  "expression": "an icy, level stare with the chin raised",
+  "face": "a handsome mature European face with pale, finely lined skin, dark brown hair with silver temples brushed straight back from a high forehead, ice-blue eyes under sharp dark brows, a long narrow nose, hollow cheeks and a clean-shaven, chiselled jaw",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, pale, finely lined skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose velvet houppelande",
+  "clothes": "a loose knee-length sapphire velvet houppelande with a plain round neckline, falling in deep soft folds from the broad shoulders, wide funnel sleeves lined with frost-mint silk, a slim belt of silver links worn low on the hips, smooth cool-lilac hose and pointed sapphire leather shoes",
+  "palette": [
+   [
+    "sapphire",
+    "#2440a8"
+   ],
+   [
+    "frost mint",
+    "#bff0e0"
+   ],
+   [
+    "cool lilac",
+    "#b594e6"
+   ]
+  ],
+  "kit": "a matched set of slim silver throwing daggers, each with a small pale jewel in the pommel",
+  "variant": "slim jewelled silver throwing daggers",
+  "work": "Smithing: casts silver fittings and sets jewels into sword hilts at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "unarmed-5": {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "European joint-lock fighter",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A kind but controlling European joint-lock fighter who pins opponents neatly and must have everything in order.",
+  "personality": "controlling, tidy, watchful, kind, restless",
+  "expression": "a tight, polite smile with eyes that check everything",
+  "face": "a clean-cut, handsome European face with fair, even-toned skin, short medium brown hair combed into an exact side parting, sharp grey eyes under level brown brows, a slender straight nose, neat thin lips and a smooth, clearly cut jaw",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair, even-toned skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "crossed jacket and pleated hakama",
+  "clothes": "a crisp citron-yellow cotton jacket crossed neatly over the chest and tucked in flat, its wide sleeves tied back with powder-blue cord to bare the strong forearms, long ink-violet hakama with sharp knife pleats tied at the narrow waist in an even knot, white split-toed socks and flat straw sandals",
+  "palette": [
+   [
+    "citron",
+    "#d8e03a"
+   ],
+   [
+    "ink violet",
+    "#35245e"
+   ],
+   [
+    "powder blue",
+    "#a9c8f0"
+   ]
+  ],
+  "kit": "no weapon, only his bare hands for exact joint locks and pins",
+  "variant": "precise joint locks and pins",
+  "work": "leadership: steward who keeps the stores, rosters and rooms in perfect order",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ "magic-unorthodox-5": {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-5",
+  "name": "Roman wall-shattering singer",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A short-tempered Roman singer whose enchanted roar shatters walls and whose anger is gone a minute later.",
+  "personality": "hot-tempered, loud, touchy, honest, quickly forgiving",
+  "expression": "a flushed scowl with flared nostrils, about to shout",
+  "face": "a handsome Roman face, fair skin that flushes red over the cheeks, wild, thick dark auburn curls, a short full beard along a heavy square jaw, blazing hazel eyes under strong brows, a bold high-bridged nose, a wide full mouth",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, fair skin flushed red at the neck and chest",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "stage tunic with chest window",
+  "clothes": "a fitted hip-length poppy-red stage tunic with a big round window baring his chest, edged all round in hot-pink ruffles, short sleeves split to the shoulder and lined in hot pink, a plain inky-indigo belt, close-fitting inky-indigo breeches and low poppy-red leather boots",
+  "palette": [
+   [
+    "poppy red",
+    "#ee2f1f"
+   ],
+   [
+    "hot pink",
+    "#ff8fb0"
+   ],
+   [
+    "inky indigo",
+    "#1d1f5e"
+   ]
+  ],
+  "kit": "an enchanted roar that spreads in visible red and pink rings of sound and cracks stone",
+  "variant": "wall-shattering voice magic",
+  "work": "Artistry: sings loud, stirring songs for the evening crowd on the stage",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "ranged-unorthodox-5": {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-5",
+  "name": "European beacon runner",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A passionate European beacon runner who hurls burning darts and always runs first towards danger.",
+  "personality": "passionate, brave, impulsive, loud, self-sacrificing",
+  "expression": "a fierce open grin with blazing, eager eyes",
+  "face": "a European face with fair, wind-flushed skin, high cheekbones, a straight nose with a slightly upturned tip and a clean-shaven, strong jaw; vivid green eyes under thick, slanted blond brows; long dark blond hair in a high, loose tail with strands blown free",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, fair skin flushed by wind on the shoulders and chest",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a battle skirt",
+  "clothes": "a fully bare chest and abs; one long saddle-tan leather throwing sleeve on the right arm, painted with flame-orange tongues of fire and buckled at the shoulder; a short pleated cobalt battle skirt ending high on the thighs under a plain broad saddle-tan belt; light saddle-tan ankle boots with cobalt laces",
+  "palette": [
+   [
+    "beacon cobalt",
+    "#1f4fc4"
+   ],
+   [
+    "flame orange",
+    "#f26a1b"
+   ],
+   [
+    "saddle tan",
+    "#b98552"
+   ]
+  ],
+  "kit": "a notched wooden spear-thrower and a leather quiver of long darts with burning tips",
+  "variant": "spear-thrower and burning darts",
+  "work": "athletics: chops firewood and hauls the heavy loads across the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "elemental-5": {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-5",
+  "name": "Roman contract storm mage",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A reliable Roman contract mage who raises sandstorms and hard rain exactly as agreed, without any grudge.",
+  "personality": "professional, reliable, detached, calm, fair",
+  "expression": "a composed, businesslike look with a faint courteous nod",
+  "face": "a Roman face, fair weathered skin, a straight, high-bridged nose, a broad forehead, a strong square jaw under a short trimmed beard, firm well-cut lips, steady grey eyes under level dark brows, close-cropped dark brown hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, fair skin weathered at the neck and hands",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "closed dune-ridged breastplate",
+  "clothes": "a closed, waist-length sand-gold breastplate shaped to his massive chest and ridged in long curving lines like wind-blown dunes, thick brick-red quilted sleeves down to the wrists, a low brick-red quilted collar, a plain dark brown leather belt, straight storm-indigo wool trousers and sturdy dark brown boots",
+  "palette": [
+   [
+    "sand gold",
+    "#e3c48a"
+   ],
+   [
+    "storm indigo",
+    "#3a3fa8"
+   ],
+   [
+    "brick red",
+    "#9c3b1e"
+   ]
+  ],
+  "kit": "a tall, swirling wall of golden sand and a dense sheet of hard, driving rain",
+  "variant": "sand walls and driving rain",
+  "work": "negotiation: agrees fair prices and clear terms with the merchants at the trading post",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "two-handed-graceful-5": {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-5",
+  "name": "European rearguard longblade",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A disillusioned European longblade fighter who scorns his comrades' every mistake and always covers their retreat.",
+  "personality": "scornful, disappointed, blunt, proud, dependable",
+  "expression": "weary contempt with one corner of the mouth curled",
+  "face": "a European face with fair, thickly freckled skin, a long narrow nose, lean cheeks and a sharp chin under short copper stubble; cool light brown eyes beneath low, straight copper brows; untidy bright copper hair to the ears, falling across his forehead",
+  "body": "lean",
+  "bodyText": "a thin, wiry build, the lean rogue archetype: narrow shoulders, thin sinewy arms, a flat chest, long limbs, fair skin thickly freckled on the shoulders and arms",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "diamond-quilted padded jack",
+  "clothes": "a thick, thigh-length pale lavender padded jack quilted in large diamonds, buttoned shut to a high collar and belted at his narrow waist, wide hanging sleeves open to show their burnt-sienna lining, close ink-green shirt sleeves beneath, slim ink-green hose and soft burnt-sienna leather boots",
+  "palette": [
+   [
+    "pale lavender",
+    "#a9a3d6"
+   ],
+   [
+    "burnt sienna",
+    "#a8471f"
+   ],
+   [
+    "ink green",
+    "#12382f"
+   ]
+  ],
+  "kit": "a slim two-handed messer, a long single-edged sword with a plain riveted wooden grip",
+  "variant": "slim two-handed messer",
+  "work": "intimidation: Training Pit trainer who bluntly points out every mistake until it is mended",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "blood-6": {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-6",
+  "name": "European crimson-dough blood mage",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly European blood mage who kneads crimson light like dough and shares its strength with hungry friends.",
+  "personality": "food-loving, jolly, generous, hearty, contented",
+  "expression": "a wide, hungry grin with rosy, dimpled cheeks",
+  "face": "a handsome European face with rosy fair skin, a broad straight nose, full dimpled cheeks and a strong wide jaw under a short round sandy-brown beard; tousled sandy-brown curls; merry blue eyes under thick, soft brows",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a round belly, heavy shoulders, thick forearms, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "kitchen tabard over balloon-sleeved shirt",
+  "clothes": "a wide cherry-red kitchen tabard over chest and belly, tied at both hips with broad cloth bows, worn over a roomy butter-yellow linen shirt with full balloon sleeves gathered at the wrists, loose plum wool trousers and sturdy plum leather shoes; only his face, neck and hands show",
+  "palette": [
+   [
+    "cherry red",
+    "#c2203a"
+   ],
+   [
+    "butter yellow",
+    "#f5dd8c"
+   ],
+   [
+    "plum jam",
+    "#6d2a55"
+   ]
+  ],
+  "kit": "a big, soft mass of glowing crimson light, kneaded and stretching like bread dough",
+  "variant": "kneaded crimson light dough",
+  "work": "Cooking: kneads the bread and cooks hearty stews in the company kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "draconic-5": {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-5",
+  "name": "European dawn-dragon peacemaker",
+  "archetypeFamily": "nice guy",
+  "twist": "A hopeful European who offers every enemy peace first, his shining dawn dragon spirit standing beside him.",
+  "personality": "idealistic, hopeful, trusting, generous, stubborn",
+  "expression": "a warm, open smile with shining, hopeful eyes",
+  "face": "a handsome European face with fair skin and light freckles across a straight nose, high cheekbones, a broad clean-shaven jaw and a softly cleft chin; short, wind-tousled golden-brown hair; clear blue eyes under straight golden-brown brows",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, fair skin lightly freckled over the shoulders",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight banded jersey, high-waisted trousers",
+  "clothes": "a tight long-sleeved dawn-pink knitted jersey that follows his massive chest, abs and arms, one broad sunrise-yellow band running straight across the chest, high-waisted cornflower-blue wool trousers fitted over the thighs and buttoned down the front, and soft cornflower-blue ankle boots; only his face, neck and hands show",
+  "palette": [
+   [
+    "dawn pink",
+    "#f58aa0"
+   ],
+   [
+    "cornflower",
+    "#3f6fe0"
+   ],
+   [
+    "sunrise yellow",
+    "#ffd45c"
+   ]
+  ],
+  "kit": "a grown dawn dragon spirit the size of a hound, its pink and gold scales shining softly",
+  "variant": "hound-sized dawn dragon spirit",
+  "work": "Doctor: nurses the sick and wounded back to health in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "nature-6": {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-6",
+  "name": "Roman artichoke grower",
+  "archetypeFamily": "kuudere",
+  "twist": "A blank-faced Roman artichoke grower who feels nothing, works without pause and answers everyone in one flat voice.",
+  "personality": "empty, calm, detached, tireless, harmless",
+  "expression": "completely blank, lips closed, eyes still and unblinking",
+  "face": "a strikingly handsome Roman face with smooth fair skin, a straight high-bridged nose, sculpted cheekbones, full closed lips and a heavy clean-shaven jaw; black hair cropped close and even; pale grey-green eyes under heavy, straight black brows",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, smooth fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "skin-close knit shirt, canvas half-apron",
+  "clothes": "a skin-close artichoke-green knitted shirt with a square neckline and short sleeves tight round his thick upper arms, following every line of his chest and abs, a plain bone canvas half-apron tied at the waist, fitted thistle-violet breeches, bone wool stockings and sturdy dark work shoes; his forearms bare",
+  "palette": [
+   [
+    "artichoke green",
+    "#8fa98a"
+   ],
+   [
+    "thistle violet",
+    "#8a3fb0"
+   ],
+   [
+    "bone",
+    "#e9e2d0"
+   ]
+  ],
+  "kit": "a short hooked artichoke knife and a tall wicker back-basket full of green artichokes",
+  "variant": "hooked artichoke knife",
+  "work": "Nature: plants, cuts and gathers the artichokes in the farm fields",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "animal-companion-5": {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-5",
+  "name": "Roman caracal charmer",
+  "archetypeFamily": "sly rogue",
+  "twist": "A charming Roman who befriends everyone, mocks them afterwards and lets his purring caracal strike from behind.",
+  "personality": "two-faced, charming, gossiping, false, adaptable",
+  "expression": "a dazzling, friendly smile with a cold sideways glance",
+  "face": "a strikingly handsome Roman face with smooth fair skin, a slim high-bridged nose, sharp cheekbones, curved full lips and a fine clean-shaven jaw; glossy black waves swept to one side; light green eyes under sleek, arched black brows",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, smooth fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "two-coloured silk tunic, oval chest opening",
+  "clothes": "a close thigh-length silk tunic split down the middle into two colours, one half bright coral and the other midnight blue, with long fitted sleeves and a silver-edged oval opening from collarbone to navel that bares his chest and abs, close midnight-blue hose and soft midnight ankle boots with silver buckles",
+  "palette": [
+   [
+    "bright coral",
+    "#ff7a66"
+   ],
+   [
+    "midnight blue",
+    "#1d2350"
+   ],
+   [
+    "pale silver",
+    "#cfd3da"
+   ]
+  ],
+  "kit": "a sleek, grown tawny caracal with long black-tufted ears and a slim silver collar",
+  "variant": "sleek grown caracal",
+  "work": "Roguery: the Salon's courtier, flattering guests and trading in court gossip",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "frost-5": {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-5",
+  "name": "Roman ice-breath mage",
+  "archetypeFamily": "genki",
+  "twist": "A talkative Roman frost mage who chatters through every battle while his breath turns into flying ice.",
+  "personality": "talkative, cheerful, friendly, excitable, scatterbrained",
+  "expression": "mouth open mid-sentence, bright laughing eyes",
+  "face": "a handsome Roman face, fair skin with cold-pinked cheeks, a strong straight nose, full lips, a broad clean-shaven jaw with a dimpled chin; light brown hair in bouncy round curls tumbling over the brow; sparkling blue eyes under thick, lively brows",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; fair skin, pinked by cold at the shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest, scarf and short breeches",
+  "clothes": "a huge persimmon scarf in thick chunky knit, wound once round his neck with its long ends hanging down his back, over a completely bare chest and stomach; short aqua wool breeches fitted close at the hips and cuffed with white fur above the knee, tall snow-white fur boots",
+  "palette": [
+   [
+    "persimmon",
+    "#ee6c3a"
+   ],
+   [
+    "aqua",
+    "#7fd6d8"
+   ],
+   [
+    "snow white",
+    "#f7fafc"
+   ]
+  ],
+  "kit": "freezing breath that turns into a flurry of sharp flying ice shards, no weapon",
+  "variant": "freezing breath, flying ice shards",
+  "work": "Cooking: stirs the soup pots and serves supper to everyone in the mess hall",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ "crossbow-5": {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "European runaway castle guard",
+  "archetypeFamily": "sly rogue",
+  "twist": "A grinning European runaway castle guard who laughs at every order and shoots a cut-down garrison crossbow.",
+  "personality": "rebellious, cocky, charming, reckless, shameless",
+  "expression": "lazy crooked grin, daring half-lidded eyes",
+  "face": "a roguishly handsome European face with fair, sun-reddened skin, a strong slightly crooked nose, broad cheekbones and a heavy jaw; dark red-brown hair slicked back over shaved sides, a rough full beard, hazel eyes under thick slanted brows, gold hoops in both ears",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle; fair skin reddened by sun across the shoulders",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest with a bolt strap",
+  "clothes": "a bare chest and stomach crossed by one broad tar-black leather strap holding a row of short crossbow bolts, low-slung tar-black breeches fitted close over his heavy thighs, a wide hot magenta silk sash knotted at one hip, bright gold hoop earrings, bare arms, worn black leather ankle boots",
+  "palette": [
+   [
+    "hot magenta",
+    "#c21e78"
+   ],
+   [
+    "tar black",
+    "#1c1a1d"
+   ],
+   [
+    "hoop gold",
+    "#e0b040"
+   ]
+  ],
+  "kit": "a cut-down garrison crossbow with a shortened stock, painted magenta, and a chest strap of short bolts",
+  "variant": "cut-down garrison crossbow painted magenta",
+  "work": "roguery: charms the wealthy guests as a courtier in the salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ "leadership-7": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-7",
+  "name": "European storm captain",
+  "archetypeFamily": "showman",
+  "twist": "A reckless European storm captain who trains recruits on the highest walls and always climbs first, laughing.",
+  "personality": "thrill-seeking, fearless, restless, exuberant, inspiring",
+  "expression": "wild delighted grin, wide exhilarated eyes",
+  "face": "a dashing European face with fair, wind-flushed skin, a bold straight nose, high cheekbones and a strong square jaw under light chestnut stubble; a windswept shoulder-length mane of chestnut hair swept back from the brow; bright blue-green eyes under arched brows",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; fair skin, wind-flushed at the neck",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "painted steel half-plate, short cape",
+  "clothes": "closed bright steel half-plate shaped to his huge chest and narrowing at the waist, one broad signal-yellow band painted diagonally across the breastplate, rounded steel shoulder and upper-arm plates, a short raspberry cape to the small of the back, fitted raspberry breeches, snug brown leather climbing gloves, soft-soled brown knee boots",
+  "palette": [
+   [
+    "signal yellow",
+    "#ffd21f"
+   ],
+   [
+    "raspberry",
+    "#b3265a"
+   ],
+   [
+    "bright steel",
+    "#b8bec6"
+   ]
+  ],
+  "kit": "a three-hooked iron grapnel on a long coil of climbing rope, and a brass whistle on a cord",
+  "variant": "grapnel, climbing rope and brass whistle",
+  "work": "Leadership: drill trainer, teaching recruits to climb ropes and ladders in the drill yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ "thrall-frost-3": {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-3",
+  "name": "European fleet-admiral thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding European admiral whose shouted orders turn to ice and who treats his captors as his crew.",
+  "personality": "commanding, self-assured, impatient, dignified, unbothered",
+  "expression": "an expectant look with one brow raised and the chin high",
+  "face": "a European face with fair, wind-reddened skin, a strong straight nose, broad cheekbones and a heavy square bare chin; thick dark-gold hair brushed back from a high brow; grand side whiskers joined to a full moustache; commanding bright blue eyes",
+  "body": "bear",
+  "bodyText": "a huge, burly build, the bear archetype: a broad barrel chest, massive thick arms, thighs like tree trunks, a wide, firm, solid middle; fair skin, wind-reddened at the neck and hands",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval admiral's coat worn as a cape",
+  "clothes": "a battered salt-white admiral's coat worn cape-like over the shoulders, its copper epaulettes frayed and tarnished, a tight high-collared waistcoat of faded damson wool buttoned over his barrel chest, a broad worn-copper sash round the waist, fitted white breeches with patched knees, scuffed dark knee boots",
+  "palette": [
+   [
+    "salt white",
+    "#e4dfd0"
+   ],
+   [
+    "worn copper",
+    "#a8683c"
+   ],
+   [
+    "faded damson",
+    "#6b4560"
+   ]
+  ],
+  "kit": "a dented brass speaking trumpet, pale ice and freezing mist pouring from its wide frosted bell",
+  "variant": "ice-breathing brass speaking trumpet",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Still in charge",
+  "before": "An admiral who commanded a northern war fleet",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar closes round his neck over the high waistcoat collar, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a brass speaking trumpet that breathes ice",
+  "keepsake": "",
+  "work": "Mage: freezes the tower's cold-store basins solid with loud, crisp orders"
+ },
+ "thrall-lightning-3": {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-3",
+  "name": "Roman vineyard-warden thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A patient Roman vineyard warden who draws lightning onto iron stakes and quietly outlasts every hard day.",
+  "personality": "enduring, patient, quiet, steady, unbroken",
+  "expression": "calm, tired eyes and a firmly closed mouth",
+  "face": "a Roman face with fair, weathered skin, a long high-bridged nose, strong cheekbones and faint lines at the eyes; dark copper-brown hair to the shoulders, half tied back; a short dense beard along a wide jaw; deep-set soft grey eyes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; fair skin, weathered at the neck, forearms and hands",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "vineyard warden's coat",
+  "clothes": "a loose calf-length vineyard warden's coat of faded marigold canvas, buttoned down the front, a slate-grey yoke broad across the shoulders, small loops for vine ties along the chest, chestnut-brown patches on the elbows, sleeves rolled over thick forearms, plain chestnut wool trousers, worn brown ankle shoes",
+  "palette": [
+   [
+    "faded marigold",
+    "#c9963f"
+   ],
+   [
+    "slate",
+    "#56606b"
+   ],
+   [
+    "chestnut brown",
+    "#6a4430"
+   ]
+  ],
+  "kit": "a pair of waist-high iron vineyard stakes with pointed tips, pale gold lightning crackling between them",
+  "variant": "lightning-drawing iron vineyard stakes",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A storm warden who kept lightning off hillside vines",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff closes on each ankle, the two joined by one short chain, and a thin rawhide cord collar is tied round his neck.",
+  "jobPiece": "a pair of iron vineyard stakes",
+  "keepsake": "",
+  "work": "Mage: grounds stray lightning safely through iron stakes, hour after patient hour"
+ },
+ "thrall-melee-unorthodox-3": {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-3",
+  "name": "European robbed-baron thrall",
+  "archetypeFamily": "rival",
+  "twist": "A bitter European baron who swings an iron bear trap on a chain and glares at every captor.",
+  "personality": "resentful, bitter, proud, unforgiving, relentless",
+  "expression": "a burning sidelong glare, jaw clenched hard",
+  "face": "a European face, pale fair skin, long near-black brown hair in one rough braid over the shoulder, dark stubble along a hard square jaw, high sharp cheekbones, a straight narrow nose, low straight dark brows, fierce amber-hazel eyes",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, pale fair skin over the arms and chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "battered thorn-embossed half-plate with one shoulder plate missing, western dress",
+  "clothes": "a rust-bitten pewter half-plate embossed with thorn branches, closed to the throat and shaped close to his chest and narrow waist, one shoulder plate missing, torn raw-red quilted sleeves, fitted dull-mustard wool breeches, dented pewter greaves over scuffed dark boots",
+  "palette": [
+   [
+    "rusted pewter",
+    "#7d7a75"
+   ],
+   [
+    "raw red",
+    "#8e2f2b"
+   ],
+   [
+    "dull mustard",
+    "#a88a3a"
+   ]
+  ],
+  "kit": "a great iron bear trap with rusted jagged jaws, fixed to a long heavy chain",
+  "variant": "great iron bear trap on a chain",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A forest baron robbed of his lands by his brother",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, with a thick iron manacle on each wrist and a riveted iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "an iron bear trap on a chain",
+  "keepsake": "a broken gold signet ring on a mustard cord",
+  "work": "Gladiator: whirls his iron bear trap on its chain to catch shields and blades and wrench them away"
+ }
+}

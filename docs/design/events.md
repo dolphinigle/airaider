@@ -34,6 +34,8 @@ The design of every event: what writes its words, how one is valued against the 
 2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), the first time ever for each epithet, and a couple's child: pregnancy, birth and return ([family.md](family.md)).
 3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 6,103 of the list. After the star and the side, every event whose trigger is met is equally likely, except that outliers carry a lower weight in the event table: goods, gained or lost, come to 25% of the good (bad) events of every star, and the other outliers are kept to their limits ("Planning new events" below). No reward is rolled (D-1103 point 3984; the limits: point 3979).
 
+**How much of the paper the event takes goes by its stars** (point 4019): half the middle part at 1★, 60% at 2★, all of it at 3★, the same with a black headline at 4★, the whole page beside the right column at 5★: [concept-art.md](concept-art.md) "The paper by the stars of its event".
+
 **MINOR news stands outside this:** as many a week as happen, in the newspaper's left column ("The small news" in Part 2).
 
 The rest, *Claude's* unless a point is named:
@@ -247,7 +249,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | **Mood trait** (4) | Depressive, Pessimist, Optimist, Sanguine |
 | **Race** (9) | northerner, westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc |
 | **Archetype** (152) | the voice archetypes (sweetheart, gentle giant, workaholic, hot-blooded …) |
-| **A thrall's disposition** | the 34 of [archetypes.md](archetypes.md): who they still are (Defiant, Docile, Protector, Snitch, Oathbound, Still in charge …) and what being held made of them (Broken will, Content in slavery, Longing, Violent …). A new one gets about four events; Protector, a common one, nine (points 3820, 3821) |
+| **A thrall's disposition** | the 31 (points 4044, 4045) of [archetypes.md](archetypes.md): who they still are (Defiant, Docile, Protector, Snitch, Oathbound, Still in charge …) and what being held made of them (Content in slavery, Longing, Brainwashed by a spell, Violent …). A new one gets about four events; Protector, a common one, nine (points 3820, 3821) |
 | **Level, stars, a skill's level** | "a 5★ smith", "the newest Lv 1", a skill at its cap |
 | **Morale or Terror state** | high, held at its cap, a need unmet, a moodlet held (Raided, Homesick) |
 | **Time in the company** | a newcomer (under 4 weeks), N weeks in, a year in (today's "A year with the company"), the only one of its race 12+ weeks in (Homesick today) |
