@@ -1,13 +1,13 @@
 # Popups: the core document
 
-**Every thing in v6 that opens a popup when it is pressed, what stands on each, and the one look they share.** Asked for by the designer (D-1103 point 4121: "pls create a core popup document explainng what are all things we want cliabkle"). The designer named goods, traits, attributes and units; the other rows are *Claude's proposal*, and so is everything marked so.
+**Every thing in v6 that opens a popup when it is pressed, what stands on each, and the one look they share.** Asked for by the designer (D-1103 point 4121: "pls create a core popup document explainng what are all things we want cliabkle"). **The list is accepted** (point 4124: "the rest are good"), and so are the popups of the mock.
 
 **To click:** [the popups](https://claude.ai/artifact/4hsse3ustefb9sGWib29af) (trait, attribute, skill, person; code in [E-0774](../../experiments/E-0774-a-trait-s-popup-for-v6-what-a-trait-does-where-it-helps-and-/README.md) `mock/`) and [a good](https://claude.ai/artifact/EXhuc9FJegHpeyQ9E2k7Fj) (E-0731).
 
 ## The rules
 
 1. **A thing with facts of its own can be pressed wherever its icon, name or face stands,** and its popup is the same everywhere. *(Claude's wording of points 3713, 4104 and 4121.)*
-2. **One look: the good's popup** (point 3663). Paper between two wood carvings over the darkened screen; the picture large at the top with name, kind and one line of flavor text in dark grey; under it cards with an icon, a name and a number. One component in the code.
+2. **One look: the good's popup** (point 3663). Paper between two wood carvings over the darkened screen; the picture large at the top with name, kind and one line of flavor text in dark grey; under it cards with an icon, a name and a number. One component in the code. **A person is the exception** (4128): the unit page itself, at 94% of the screen, without its round buttons and its row of faces.
 3. **One carving for each kind of thing,** not for each thing: every trait has the same "trait" carving (4121). Goods keep that of the building that makes them (3663); a person has the laurel, chain or bars of their page.
 4. **As few words as possible** (4121): no heading over what explains itself ("What it does", "Who has it"), the plain name of a number ("Morale +5%") and not how it is worked out.
 5. **It only informs** (3658): nothing in it to buy, switch or change. *Claude's:* at most one button, to the page that belongs to the thing.
@@ -24,8 +24,7 @@
 
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
-| **A merc, thrall or captive,** where a face only speaks or is listed: comments in the paper and the report, stories, Relations, Calendar, "who has it" in a popup, a goal, a squad in the news | everybody | picture, name, stars, level, people; attributes, skills, traits; where they work; Morale or Terror; relic. Button: their page | laurel, chain or bars in their rarity's colour | mock |
-| **An envoy or a faction's leader** | 72, 9 | opens their faction | faction | same |
+| **A merc, thrall or captive,** where a face only speaks or is listed: comments in the paper and the report, stories, Relations, Calendar, "who has it" in a popup, a goal, a squad in the news | everybody | **the first page of their own page, the same screen, nearly full size** (4128), with the total of Morale or Terror but not what makes it. Button: their page | laurel, chain or bars in their rarity's colour | mock |
 | **An enemy,** in a fight, on a quest's notice, in the news | 36 kinds, 20 classes | kind, class, level, HP, attack; what it is weak to and what it resists; its mods | enemy | same |
 
 ### What a person is
@@ -33,7 +32,7 @@
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
 | **An attribute** | 5 | what a point of it gives; the skills that use it; who has the most | attribute | mock |
-| **A skill** | 21 | its attribute; the buildings that work with it; who has it, best first | skill | mock |
+| **A skill** | 21 | its attribute; **every** building that works with it, the needs' too (Cooking: Cookhouse and Mess Hall), "mercs only" where it is so; who has it, best first | skill | mock |
 | **A trait:** personality, background, body, mark, mood, people, fighting style, orientation, the avatar. Not man or woman, not the body type | 124 | what it changes; the building it helps in; what it clashes with; who has it | trait | mock |
 | **An injury** | 5 kinds | the attribute it takes and how much; the fee; the weeks to heal; who has it | injury | same |
 | **A mood** ("Got married", "Taken prisoner") | 31 | how much Morale, for how many weeks more, what brings it | mood | same |
@@ -71,33 +70,31 @@
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
 | **A faction** | 9 | favour and what the next step brings; its people; what it likes to give; its enemy; its relations now. Button: Embassy | faction | same |
-| **A land or a place** | 44, 360 | picture; whose country; the enemy there; how often we won there. Button: the map | land | same |
-| **The weather or the season** | 11, 4 | what it changes this week, at the fort and on quests | weather | same |
-| **A condition on a quest** ("Blood Moon") | 7 | what it changes; how long it lasts; the quests it lies on | weather | same |
+| **A condition on a quest** ("Blood Moon") | 7 | what it changes; how long it lasts; the quests it lies on | omen | same |
 
 ## What opens none
 
 - **The numbers on the top bar** (gold, Prestige, Morale, Control ...): each opens its page.
 - **The left menu, layers and buttons:** they do something.
 - **A story, a goal, a step of Prestige, "Smithy built!":** they already open a sheet of their own ([v6-screens.md](v6-screens.md) section 1).
+- **An envoy, a faction's leader, a land or a place, the weather, the season** (4124: "no need").
 - **Stars, rarity, level, XP, prices:** plain signs; the pointer says their name.
 - **An archetype, a life story, a disposition:** flavor text on the person's own page.
 
-## The carvings to draw
+## The carvings
 
-**Waiting for the designer's word.** Twelve, one for each kind that has none. Each repeats downward without a seam, exactly as the 53 building carvings and the six of the dialog do: two sheets of six, 1536 x 1024 (110 px a strip, shown at 50, at 4K at 100), on the Codex subscription, no money. The method is E-0678's: `strips.py`, `draw.sh`, `cut.py`.
+**Eleven, one for each kind that has none, ordered in point 4124.** Drawn in E-0774 (`carvings/`) after [wood-carvings.md](wood-carvings.md): two sheets, 1536 x 1024, on the Codex subscription. **They wait for the designer's look.** One colour each; the file is `docs/img/concept-art/popup-strips/<carving>.webp` once accepted.
 
 | Carving | What is carved | Ground |
 |---|---|---|
-| **Trait** | Small carved faces one above the other, each with another expression: laughing, angry, shy, proud | blue |
-| **Attribute** | An ox, a hare, an owl, a peacock and a bear, one above the other | brown |
-| **Skill** | Tools of all trades hung on a cord: hammer, scissors, ladle, quill, lute | green |
-| **Injury** | Rolled bandages, a crutch and healing herbs | red |
-| **Mood** | Hearts, some whole and some cracked, between small clouds | purple |
-| **Fighting** | Crossed swords, bows and staffs behind round shields | dark red |
-| **Enemy** | Horned skulls with claws between them | black |
-| **Item** | Potion bottles, stars and keys | gold |
-| **Decoration** | Vases of flowers and hanging lanterns | green |
-| **Faction** | Shields and banners on poles | gold |
-| **Land** | Mountains, towers and trees along a winding road | brown |
-| **Weather** | Faces that blow wind, a moon, snowflakes and a sun | blue |
+| **Trait** | Round faces, one laughing, the next angry, a ribbon round them | blue |
+| **Attribute** | Ox heads and fox heads, a ribbon round them | brown |
+| **Skill** | Hammers and feather quills, a tool belt round them | green |
+| **Injury** | Crutches and healing leaves, a bandage round them | red |
+| **Mood** | A whole heart and a cracked one in turn, between clouds | purple |
+| **Fighting** | Crossed battle axes and spiked maces, flames round them | dark red |
+| **Enemy** | Horned skulls and claws, a spiked tail round them | black |
+| **Item** | Potion bottles and stars, a ribbon round them | gold |
+| **Decoration** | Flower vases and lanterns, a garland round them | rose |
+| **Faction** | Banners with a lion and with an eagle, a tasselled cord round them | teal |
+| **Omen** (a condition on a quest) | A full moon and comets, fog round them | blue |
