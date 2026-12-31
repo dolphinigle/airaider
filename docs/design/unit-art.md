@@ -620,7 +620,7 @@ AGAIN=1 bash add.sh id ..                         the same person drawn or writt
 - **Enemies and envoys** go through the same questions; their marks also get a second look, and a wrong one is asked once more.
 - **When the lines of a sheet change,** run step 1 again even if the picture stays. A person without columns stops the run on purpose: Haiku never fills them in.
 - **Many at once:** `opus.py` without names, then E-0737 `go.sh`, `again.py bulk`, E-0744 `bulk_units.py` and `bulk_sway.py`; every one goes on after a stop.
-- **Then:** `final.py build` makes the data, folder 1 packs it with the cut sheet as WebP (E-0737 README "Next"), E-0744 `export.py` writes it in the one form of [particles.md](particles.md) section 8.
+- **Then:** `final.py build` makes the data, E-0744 `unitgame.py cast ID ..` writes it in the one form of [particles.md](particles.md) section 8, and folder 1 packs both beside each other (the cut sheet as WebP: E-0737 README "Next").
 - **A unit drawn during the game** takes the same steps, with the pose writer filling the columns in its own answer: [live-pictures.md](live-pictures.md).
 
 ## 9. Variety: the core rule
