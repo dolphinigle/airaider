@@ -30,7 +30,8 @@ public sealed record ServingRule(ServedTo To, bool NewcomersToo)
     public static readonly ServingRule ForAll = new(ServedTo.Everyone, NewcomersToo: true);
 }
 
-internal sealed record OwnThings(Seq<Key<Comfort>> Comforts);
+/// <param name="From">The first week in which they are given them.</param>
+internal sealed record OwnThings(Seq<Key<Comfort>> Comforts, int From);
 
 /// <param name="Week">The first it counts in.</param>
 /// <param name="Weeks">It fades over these. None: it stays until it is ended.</param>

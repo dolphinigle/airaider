@@ -27,6 +27,13 @@ public static class MoodsOf
 
     public static void EndMood(this Change change, Id<Unit> unit, Key<MoodKind> kind) => Keep(change, unit, Others(change.Now, unit, kind));
 
+    /// <summary>It is over so many weeks later, or sooner. Meanwhile it never weighs more than at first.</summary>
+    public static void MoveMood(this Change change, Id<Unit> unit, Key<MoodKind> kind, int weeks)
+    {
+        if (change.Now.Row(NeedState.Moods.Table, unit)?.All.FirstOrDefault(mood => mood.Kind == kind) is { Weeks: > 0 } was)
+            Keep(change, unit, [.. Others(change.Now, unit, kind), was with { Week = was.Week + weeks }]);
+    }
+
     /// <summary>Those of which nothing is left next week.</summary>
     internal static void EndFaded(Change change)
     {
@@ -50,7 +57,7 @@ public static class MoodsOf
     /// <summary>In whole points, and never less than one as long as anything is left of it.</summary>
     private static Amount PointsOf(Reading reading, Id<Unit> unit, Mood mood)
     {
-        (int left, int of) = mood.Weeks == 0 ? (1, 1) : (WeeksLeft(reading, mood), mood.Weeks);
+        (int left, int of) = mood.Weeks == 0 ? (1, 1) : (Math.Min(WeeksLeft(reading, mood), mood.Weeks), mood.Weeks);
         if (left <= 0 || mood.Points == Amount.Zero) return Amount.Zero;
         Amount size = reading.Def(mood.Kind).Always is not null ? mood.Points
             : mood.Points * (reading.NeededFor(reading.Unit(unit).Standing, reading.LevelOf(unit)).AsShare() * reading.The<NeedNumbers>().MoodShare);

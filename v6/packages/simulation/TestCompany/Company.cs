@@ -116,6 +116,10 @@ public static class Company
         return unit;
     }
 
+    /// <summary>These traits and no others.</summary>
+    public static void IsOnly(this TestGame game, Id<Unit> unit, params string[] traits) =>
+        game.Do(change => change.Put(UnitState.Units, unit, change.Now.Unit(unit) with { Traits = traits.Select(trait => new Key<Trait>(trait)).ToSeq() }));
+
     /// <summary>One more skill, at exactly this level.</summary>
     public static void Knows(this TestGame game, Id<Unit> unit, string skill, int level) =>
         game.Do(change => change.Put(UnitState.Skills, unit, change.Now.SkillsOf(unit).SetItem(new(skill), new(Star.Highest, level, Amount.Zero))));

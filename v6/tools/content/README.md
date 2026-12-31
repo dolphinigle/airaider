@@ -15,7 +15,7 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `fight.py` (after `attacks.py`) | the 20 classes of foes, the 21 mods of foes, the 36 kinds, the 4,608 drawn enemies, what foes and bosses are called | enemy-classes.json, enemy-types.md, v5's lists, E-0654, E-0758, E-0774 |
 | `items.py` | items, battle items with what each does | v5's lists, Items.md, names of upgrades from E-0648 |
 | `relics.py` (after `fort.py`, `units.py`) | effects, relics, their tags | Relics.md part 9, E-0660 `table.json` |
-| `captives.py` | how long a captive needs, what traits change of it | Captives.md part 10 |
+| `captives.py` | how long a captive needs, what traits change of it, prices, who teaches what | Captives.md part 10 |
 | `relations.py` | what traits do to feelings | v5's lists, family.md |
 | `looks.py` | looks, how well each suits whom, heights; a look's own line; what the AI must know of it (`big/about/`) | E-0564, E-0707, E-0710, E-0737, E-0758, `docs/design/look-likes/`. *Again when the last 325 have their sheets* |
 | `voices.py` | voices, the sounds a figure can have, the stand-ins | the assets' `voices/index.json`, E-0758. *Again as voices are recorded* |

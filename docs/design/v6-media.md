@@ -392,7 +392,7 @@ Checked against [all-words.md](v6-modules/all-words.md), [Fight.md](v6-modules/F
 | Needed | Carried by | |
 |---|---|---|
 | Squad leaves, room entered, curio, treasure, loot | `SquadLeft`, `RoomEntered`, `CurioMet`, `CheckDone`, `TreasureFound`, `PrizeFound` | yes |
-| Hire, capture, thrall, won over, farewell, back from retirement | `UnitHired`, `UnitCaptured`, `ThrallMade`, `CaptiveWonOver`, `UnitLeft`, `UnitJoined` | yes |
+| Hire, capture, thrall, won over, farewell, back from retirement | `UnitHired`, `UnitCaptured`, `Converted`, `UnitLeft`, `UnitJoined` | yes |
 | Tier, level, star, goal, week | `TierReached`, `SkillLevelRose`, `StarChanged`, `GoalDone`, `WeekEnded` | yes |
 | Building | `BuildingBuilt`, `TierRaised`, `PlaceOpened` | yes |
 | Gold goes out | every purchase's own fact with its price | yes: the table marks them |

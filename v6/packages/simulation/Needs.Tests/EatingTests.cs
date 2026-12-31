@@ -1,3 +1,4 @@
+using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Stock;
@@ -101,6 +102,20 @@ public sealed class EatingTests
         Assert.Equal([own.Good], game.Now.BasketsOf(ann).Single(basket => basket.Need.Key.Name == "quarters").Portions.Select(portion => portion.Good));
         game.EatAndFeel();
         Assert.Equal(Much(4), game.Held(own.Good.Name));
+    }
+
+    [Fact]
+    public void WhoBecomesAMercAsTheWeekEndsHasTheirOwnComfortsFromTheNextOn()
+    {
+        TestGame game = Company.With(Dormitory, 2, new Key<UpgradeKind>("dormitory/own-comforts"));
+        Id<Unit> ann = game.Joins(Standing.Captive);
+        game.Do(change => change.ChangeStanding(ann, Standing.Merc));
+        game.Hold([.. game.Now.ComfortsOf(ann).Select(comfort => (comfort.Good.Name, 5.0))]);
+        Assert.Empty(Quarters());
+        game.Do(CalendarModule.WeekTurns);
+        Assert.Equal([game.Now.ComfortsOf(ann)[0].Good], Quarters());
+
+        IEnumerable<Key<Good>> Quarters() => game.Now.BasketsOf(ann).Where(basket => basket.Need.Key.Name == "quarters").SelectMany(basket => basket.Portions).Select(portion => portion.Good);
     }
 
     [Fact]

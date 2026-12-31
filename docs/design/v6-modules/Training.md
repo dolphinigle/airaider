@@ -14,7 +14,7 @@ Lessons: one teacher, one pupil, one aim, in the Training Hall or the Exercise Y
 |---|---|---|
 | `Building` | which of the two | its place there |
 | `Pupil`, `Teacher` | units | |
-| `Aim` | what kind of lesson: `LearnSkill`, or one a higher module adds (Captives: `MakeThrall`, `WinOver`) | |
+| `Aim` | what kind of lesson: `LearnSkill`, or one a higher module adds (Captives: `Convert`) | |
 | `Begun` | week | the report |
 | of `LearnSkill`: `Skill` | | |
 | `Target` | level | the player's choice |

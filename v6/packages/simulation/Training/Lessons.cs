@@ -137,7 +137,7 @@ public static class Lessons
     internal static Lesson? Lesson(this Reading reading, Id<Lesson> lesson) => reading.Row(TrainingState.Lessons.Table, lesson);
 
     /// <summary>Where such a lesson is given. Nothing: it isn't built.</summary>
-    internal static Able<Teaches>? PlaceOf(this Reading reading, Id<Unit> pupil, Aim aim) => reading.Get(Places, aim.PlaceFor(reading, pupil));
+    public static Able<Teaches>? PlaceOf(this Reading reading, Id<Unit> pupil, Aim aim) => reading.Get(Places, aim.PlaceFor(reading, pupil));
 
     private static readonly Refusal NoSuchLesson = Refusal.Because("training/no-such-lesson");
 

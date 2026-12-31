@@ -98,7 +98,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | | Task | Beside | Done when |
 |---|---|---|---|
 | 4.1 | *Done.* **Training** | 4.3 | the page's tests |
-| 4.2 | *In work, folder 3.* **Captives** (after 4.1): training, converting in one week, recovering, the pens, prices | 4.3 | a captive becomes a thrall in one week, another a merc; both recover as the tables of 4099 say, week by week; sent back and made again: anew |
+| 4.2 | *Done.* **Captives** (after 4.1): training, converting in one week, recovering, the pens, prices | 4.3 | a captive becomes a thrall in one week, another a merc; both recover as the tables of 4099 say, week by week; sent back and made again: anew |
 | 4.3 | **Relations I:** meetings, opinion, status, love, break-up, kin, moods, `MayPair` | 4.1 | v5's shares of friends and couples over many games, but for the rules that changed; no forbidden pair in any of them |
 | 4.4 | **Relations II:** Love Interest, Propose, marriage; pregnancy to return; what stands still while a friend is retired, `CloseTo` | 4.5 | **the worked family of Relations.md part 10, week by week,** with the events made up by the test: also when a parent leaves, when the queue is long, saved and loaded at every stage; the three tests of "A friend retires"; **two of one sex and the setting `SetChildren`** (Relations part 10; `RollChild` in `Units/Making/Children.cs` throws the gender evenly so far: two men a son, two women a daughter) |
 | 4.5a | **Screens:** teaching with converting, the lesson buildings, Obedience Classroom | 4.4 | beside their pictures (`converting-guide/`) |
@@ -112,7 +112,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 | | Task | Beside | Done when |
 |---|---|---|---|
-| 5.1 | *In work, folder 3; the enemies are in (`fight.py`), it goes on after 4.2.* **The rest of converters 5, 6 and 8** (fights, loot, the map, factions, places, enemies, envoys) **and the quest texts of 9** | | their proofs |
+| 5.1 | *In work, folder 3; the enemies are in (`fight.py`), it goes on.* **The rest of converters 5, 6 and 8** (fights, loot, the map, factions, places, enemies, envoys) **and the quest texts of 9** | | their proofs |
 | 5.2 | **Fight I:** the course of a fight, jumping from action to action | 5.4 | v5's lists of single fights |
 | 5.3 | **Fight II:** abilities, mods, enemy kinds, battle items; the record of blows | 5.4 | every ability and mod has a test; the record alone is enough to play the fight again on a screen |
 | 5.4 | **Finds** | 5.2 | loot over many pulls meets its shares |

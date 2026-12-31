@@ -80,6 +80,19 @@ public sealed class SpiritsTests
     }
 
     [Fact]
+    public void AMoodIsOverSoonerOrLaterAndNeverWeighsMoreThanAtFirst()
+    {
+        TestGame game = Company.New();
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "lore", 5);
+        Key<MoodKind> wed = new("got-married");
+        game.Do(change => change.GiveMood(ann, wed));
+        game.Do(change => change.MoveMood(ann, wed, 6));
+        Assert.Equal((30, Much(2)), (game.Now.MoodsNow(ann)[0].WeeksLeft, game.Now.MoodsNow(ann)[0].Points));
+        game.Do(change => change.MoveMood(ann, wed, -18));
+        Assert.Equal((12, Much(1)), (game.Now.MoodsNow(ann)[0].WeeksLeft, game.Now.MoodsNow(ann)[0].Points));
+    }
+
+    [Fact]
     public void TerrorIsKeptAsFarAsTheThrallsAreKeptInLine()
     {
         TestGame game = Company.New(Torture);

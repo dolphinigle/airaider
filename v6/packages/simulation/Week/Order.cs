@@ -1,4 +1,5 @@
 using Misfits.Calendar;
+using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Needs;
 using Misfits.Relics;
@@ -29,6 +30,8 @@ internal static class Order
         // The week at home
         new(reading => reading.Run(), IsAtHome: true),
         Hidden(RelicsModule.Combine),
+        Home(CaptivesModule.ConversionsGoOn),
+        Home(CaptivesModule.TrainCaptives),
         Home(VacationModule.CountIdle),
         Home(NeedsModule.Use),
         Home(NeedsModule.CountHunger),

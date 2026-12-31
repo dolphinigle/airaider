@@ -10,5 +10,6 @@
     <ProjectReference Include="../Vacation/Vacation.csproj" />
     <ProjectReference Include="../Needs/Needs.csproj" />
     <ProjectReference Include="../Training/Training.csproj" />
+    <ProjectReference Include="../Captives/Captives.csproj" />
   </ItemGroup>
 </Project>

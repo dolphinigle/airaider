@@ -12,15 +12,16 @@ namespace Misfits.Week.Tests;
 /// <summary>A company put together at random, and somebody who presses whatever can be pressed. The same number gives the same company.</summary>
 internal sealed class PlayedByChance
 {
-    private const int Buildings = 9, People = 16, Presses = 50;
-    private static readonly string[] Skills = ["nature", "cooking", "intimidation", "lore", "melee", "athletics"];
+    private const int Buildings = 9, People = 16, Captives = 4, Presses = 60;
+    private static readonly string[] Skills = ["nature", "cooking", "intimidation", "leadership", "lore", "melee", "athletics"];
 
     private readonly Random _dice;
 
     public PlayedByChance(int number)
     {
         _dice = new(number);
-        Game = Company.New();
+        // Beds and cells to spare, so that captives can become mercs and thralls.
+        Game = Company.New(Company.Dormitory, Company.Dormitory, Company.Dormitory, Company.Prison, new("training-ground"), new("training-pit"), new("broker-s-hall"));
         BuyingEverything();
         Game.Do(change =>
         {
@@ -33,6 +34,7 @@ internal sealed class PlayedByChance
             }
         });
         for (int person = 0; person < People; person++) Game.JoinsPlain(person % 3 == 0 ? Standing.Thrall : Standing.Merc, Skills[_dice.Next(Skills.Length)], _dice.Next(1, 14));
+        for (int captive = 0; captive < Captives; captive++) Game.JoinsWith(Standing.Captive, ("lore", _dice.Next(2, 7) / 2.0));
     }
 
     public TestGame Game { get; }

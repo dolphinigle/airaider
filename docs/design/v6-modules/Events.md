@@ -123,7 +123,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `epithet` 272 | was earned, first time | the 107, some by skill or people | Epithets `HasEpithet` |
 | `bond` 143 | `A` and `B` are | friends, best friends, rivals, sworn enemies, lovers, engaged, married, exes, siblings, parent and grown child | Relations `AreTied` |
 | `building` 348, `opens` 24, `switch` 99 | stands, opens now, a toggle is on | 55, 4, toggles | Fort `BuildingStands`, `ToggleIsOn`; own `BuildingJustOpened` |
-| `have_thralls` 49, `many_thralls` 77, `captives_in_training` 55 | | | Units `PeopleHere`; Captives `HoldsCaptives` (in training) |
+| `have_thralls` 49, `many_thralls` 77, `captives_in_training` 55 | | | Units `PeopleHere`; Captives `TrainsAnybody` |
 | `stock` 47, `gold` 25 | low, high; rich, nearly broke | goods | Stock `RunsLow`, `HasPile`; Needs `IsRich`, `IsNearlyBroke` |
 | `use` 109, `need` 41 | a need is met with this good; goes well or badly | | Needs `GoodIsUsed`, `NeedWasMet`, `NeedWasMissed` |
 | `quest` 194, `quest_at` 360, `quest_against` 83 | this week's, won, lost; the place; the enemy | 360, 27 | Quests `QuestWas`, `QuestWasAt`, `QuestWasAgainst` |
@@ -149,8 +149,8 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `morale` 592, `terror` 156; `mood` 1,272 of the family events, with points and weeks in the row | a mood for one, both, mercs, thralls, squad, the parents | Needs `GivesMood` |
 | `bond` 427 | become friends, lovers, rivals | Relations `BecomeTied` |
 | the family events | a wedding; a child's next stage | Relations `Marry`, `ChildGoesOn` |
-| `xp` 218, `training` 36 | skill XP: in the skill the row names, for everybody who knows it (21 rows, `who: skill`), else in the main skill of whoever it names *(main skill: Claude's)*; captives' training sooner or later | Units `GiveXp`, Captives `AddObedience` |
-| `recovery` 12 *(new, 4106 to 4118)* | a former captive, merc or thrall, recovers sooner or later: 4 weeks at 1★, 8 at 2★, off the weeks left or added to them; with fewer left they have recovered at once. A longer recovery never brings back more than was lost at first *(Claude's)* | Captives `MoveRecovery` |
+| `xp` 218, `training` 36 | skill XP: in the skill the row names, for everybody who knows it (21 rows, `who: skill`), else in the main skill of whoever it names *(main skill: Claude's)*; captives' training sooner or later | Units `GiveXp`, Captives `MovesObedience` |
+| `recovery` 12 *(new, 4106 to 4118)* | a former captive, merc or thrall, recovers sooner or later: 4 weeks at 1★, 8 at 2★, off the weeks left or added to them; with fewer left they have recovered at once. A longer recovery never brings back more than was lost at first *(Claude's)* | Captives `MovesRecovery` |
 | `need_goods` 17 *(new, 4084, 4129)* | takes a part of every good that meets one need of the mercs or the thralls: half of what is held at 4★, 90% at 5★ (point 4131) | own `TakeGoodsOfNeed`: Needs' `ItemsServed` says which goods, Stock's `TakeUpTo` takes |
 | `building_goods` 52 *(new, 4084, 4129)* | the same for every good made at one production building. The `output` row beside it in the same event has its own size, below | own `TakeGoodsOfBuilding`: Work's recipes say which goods, Stock's `TakeUpTo` takes |
 | `recruit` 166, `captive` 119, `relic` 80, `lootbox` 81 | one, unopened. 36 name the people: a sure lean. 18 name the faction it comes from | Finds `AddCovered` |

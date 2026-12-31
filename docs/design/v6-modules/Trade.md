@@ -101,7 +101,7 @@ Trade forbids from above: training, converting, moving, dismissing or retiring s
 
 | Step | What | After | Dice |
 |---|---|---|---|
-| `SalesDone` | goods go, captives and relics leave, gold comes, favour is paid | the week's work and training (`ClassroomTrains`), so a captive ready this week still goes | loot was drawn when dealt, so no |
+| `SalesDone` | goods go, captives and relics leave, gold comes, favour is paid | the week's work and training (`TrainCaptives`), so a captive ready this week still goes | loot was drawn when dealt, so no |
 | `LoansPaid` | gold, loot, skill XP; the request is done | everybody's XP for the week | no |
 | `RequestsLapse` | those whose last week this was go | the old week's end, before Records' `CloseWeek` | no |
 | `DealRequests` | each empty place gets one | Quests has its board; Events has opened the week | yes |

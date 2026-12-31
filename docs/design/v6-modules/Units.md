@@ -119,7 +119,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 |---|---|---|
 | `Make(order)`, `Make(ticket, from)` | Finds, NewGame, Relations (a child) | a new person, `Unmet`, from an order: merc or captive, where from, and leans (a skill with its least star, people, gender, a trait, a background, each with its strength); or from a child's ticket, on which everything is at 100% (part 10). The dice are the person's own, by their number |
 | `WhatIsPassedOn(unit)`; `RollChild(dice, one parent's, the other's)` | Relations: both at the birth | what a parent passes on; the child's ticket (part 10, "A child of two mercs"). Neither makes a unit |
-| `AskThrallWords(change, unit)` | Captives, as `MakeThrall` begins; own `SetDisposition` | the AI is asked for the thrall's way of speaking and lines; until then the disposition's stand in |
+| `AskThrallWords(change, unit)` | Captives, as `Convert` to a thrall begins; own `SetDisposition` | the AI is asked for the thrall's way of speaking and lines; until then the disposition's stand in |
 | `MakeFrom(change, list)` | NewGame | one built from points |
 | `Rewrite(change, unit, field, value)` | NewGame, before Begin, for the avatar only | a flavor text or word of the avatar: part 10, "The avatar's flavor" |
 | `Join(change, unit, standing)` | Finds, NewGame, Relations (a child who comes home) | met and taken in |

@@ -45,7 +45,7 @@ Switching an item off for the whole fort is Fort's `Switch`. Wages have no comma
 | Call | Who asks | What |
 |---|---|---|
 | `ForeseeSpirits(change, levels)`, `Use(change)`, `CountHunger(change)`, `SetSpirits(change)`, `PayWages(change)` | Week | part 8 |
-| `GiveMood(change, unit, kind)`, or with own points and weeks; `EndMood(change, unit, kind)` | Relations, Events, Captives | a new one of the same kind takes the old one's place. So a mood whose points move, such as Relations' "My love", is given anew each week |
+| `GiveMood(change, unit, kind)`, or with own points and weeks; `EndMood(change, unit, kind)`; `MoveMood(change, unit, kind, weeks)`: over so many weeks later or sooner, never weighing more than at first | Relations, Events, Captives | a new one of the same kind takes the old one's place. So a mood whose points move, such as Relations' "My love", is given anew each week |
 | `MeetFree(change, need, weeks)`, with this one | Events | |
 | `SpiritsNow(unit)`: Morale or Terror with its reasons, which add up to it; `LevelCarriedBy(side, points)`, `NeededFor(side, level)` | everybody above | |
 | `ControlShare`, `Control`, `Defiance` | Views | |

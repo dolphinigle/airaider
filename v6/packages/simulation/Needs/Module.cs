@@ -1,3 +1,4 @@
+using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Units;
 
@@ -99,7 +100,8 @@ public sealed class NeedsModule : Module
         if (from == Arrival.Retirement) SpiritsOf.BeginAgain(change, unit);
         else SpiritsOf.Begin(change, unit);
         Access.Welcome(change, unit);
-        if (standing == Standing.Merc) Comforts.Deal(change, unit);
+        // Who was here already and is a merc now became one while the week was ending.
+        if (standing == Standing.Merc) Comforts.Deal(change, unit, change.Now.Week() + (from is null ? 1 : 0));
     }
 
     private static void Forget(Change change, Id<Unit> unit, bool keepsComforts)

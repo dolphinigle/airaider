@@ -84,8 +84,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Training | `StopLesson` | a lesson or conversion ends |
 | Captives | `SetMark` | train, sell, hold |
 | Captives | `TrainFirst` | to the front of the row |
-| Captives | `MakeThrall` | a captive is to become a thrall |
-| Captives | `WinOver` | a captive is to become a merc |
+| Captives | `Convert` | a captive is to become a merc or a thrall |
 | Captives | `SendToPens` | a thrall becomes a captive again |
 | Relations | `ChooseLoveInterest` | the merc the avatar courts |
 | Relations | `ForgetLoveInterest` | nobody again |
@@ -185,10 +184,10 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Training | `LessonGiven`, `LessonFinished` | Records |
 | Training | `LessonWaited` | Records |
 | Training | `LessonBegan` | Records |
-| Captives | `CaptiveWonOver` | Epithets, Records |
-| Captives | `CaptiveTrained`, `ThrallMade` | Records |
+| Captives | `Converted` | Epithets, Records |
+| Captives | `CaptiveTrained` | Records |
 | Captives | `Recovered`, `SentToPens` | Records |
-| Captives | `CaptiveTrainedSome` | the screens only |
+| Captives | `ObedienceMoved` | the screens only |
 | Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildBorn`, `ChildLost`, `CloseTo` | Records |
 | Relations | `WeddingDue`, `ExpectingDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
 | Finds | `Opened`, `ChestOpened`, `RareFound`, `UnitHired`, `UnitCaptured` | Records |
@@ -249,7 +248,6 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Needs | `Control` | 4 × the work of the Control buildings | nobody today |
 | Needs | `Wage` | 0.27 × work at their level | Units (traits) |
 | Training | `LessonXp` | 10 × the teacher's work | nobody today |
-| Captives | `ConversionWork` | the teacher's work in Intimidation or Leadership | nobody today |
 | Fight | `Damage` | by level and attack | Relics; Units (Tall, Short); Fight (Whetstone) |
 | Fight | `ImprovisedDamage` | ⅔ of a fighter's, only asked of who has no fighting skill | Relics (Prodigy fighter) |
 | Fight | `Cooldown` | the attack's | Units (Tall) |
@@ -284,8 +282,8 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Items | `GiveItem` | Events |
 | Needs | `GivesMood` | Events |
 | Needs | `MeetsFree` | Events |
-| Captives | `AddObedience` | Events |
-| Captives | `MoveRecovery` | Events |
+| Captives | `MovesObedience` | Events |
+| Captives | `MovesRecovery` | Events |
 | Relations | `BecomeTied` | Events |
 | Relations | `Marry` | Events |
 | Relations | `ChildGoesOn` | Events |
@@ -349,7 +347,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Needs | `IsRich` | Events |
 | Needs | `IsNearlyBroke` | Events |
 | Training | `IsInLesson` | Events |
-| Captives | `HoldsCaptives` | Events |
+| Captives | `TrainsAnybody` | Events |
 | Captives | `IsRecovering` | Events |
 | Relations | `AreTied` | Events |
 | Finds | `WishIsSet` | Records |
@@ -391,7 +389,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 6 | `Run` | Work | no | yes |
 | 7 | `Combine` | Relics | yes | no |
 | 8 | `ConversionsGoOn` | Captives | no | yes |
-| 9 | `ClassroomTrains` | Captives | no | yes |
+| 9 | `TrainCaptives` | Captives | no | yes |
 | 10 | `SalesDone` | Trade | no | yes |
 | 11 | `Recount` | Prestige | no | yes |
 | 12 | `CountIdle`, then `Use` | Vacation, Needs | no | yes |

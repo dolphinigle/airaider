@@ -1,0 +1,15 @@
+using Misfits.Core;
+using Misfits.Units;
+
+namespace Misfits.Captives;
+
+public sealed record SetMark(Id<Unit> Captive, Mark Mark) : Command;
+
+/// <summary>Before all others; once more, and they have their old place in the row again.</summary>
+public sealed record TrainFirst(Id<Unit> Captive) : Command;
+
+/// <summary>A lesson of one week makes them a merc or a thrall. After it they need time to recover.</summary>
+public sealed record Convert(Id<Unit> Captive, Standing As, Id<Unit> Teacher) : Command;
+
+/// <summary>A thrall is a captive again, at once.</summary>
+public sealed record SendToPens(Id<Unit> Thrall) : Command;

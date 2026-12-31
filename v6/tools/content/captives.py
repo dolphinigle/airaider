@@ -3,7 +3,7 @@
 import math
 import re
 
-from rows import DESIGN, key, share, stop, write_rows
+from rows import DESIGN, hundredths, key, share, stop, v5, write_balance, write_rows
 
 PAGE = (DESIGN / 'v6-modules' / 'Captives.md').read_text()
 AT_LEVEL_ONE = [8, 12, 16, 24, 32, 48, 64, 96, 128]
@@ -21,6 +21,9 @@ def recovery():
             stop(f'level {level}: the rule says {weeks}, the page {shown.get(level)}')
         rows.append({'key': f'level-{level}', 'teacherLevel': level, 'weeks': weeks})
     write_rows('captives/recovery.json', rows, expect=LEVELS)
+    # The key table's Merc WP of each level, which the paper writes there as a thrall's Defiance.
+    work = v5()['params']['captives']['defiance'][1:]
+    write_balance('captives/recovery', {f'level-{level}': {'work': hundredths(wp)} for level, wp in enumerate(work, 1)})
 
 
 def traits():
@@ -36,6 +39,15 @@ def traits():
     write_rows('captives/traits.json', list(rows.values()), expect=2 * 18)
 
 
+def numbers():
+    prices = v5()['params']['captives']['price']
+    write_rows('captives/numbers.json', [{'key': 'captives', 'workForGold': share(1 / 10), 'workLost': share(0.5)}], expect=1)
+    write_balance('captives/numbers', {'captives': {'prices': [hundredths(price) for price in prices]}})
+    # Who teaches it with what: 4088 to 4099.
+    write_rows('captives/conversions.json', [{'key': 'to-merc', 'as': 'merc', 'with': 'leadership', 'mood': 'taken-prisoner'}, {'key': 'to-thrall', 'as': 'thrall', 'with': 'intimidation', 'mood': 'recently-converted'}], expect=2)
+
+
 if __name__ == '__main__':
     recovery()
     traits()
+    numbers()
