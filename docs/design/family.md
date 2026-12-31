@@ -48,6 +48,8 @@ Two of one people do the ritual of their people; for two peoples the writer pick
 | *any couple* | **The crane:** They make love in the reeds by the river, and a white crane steals their clothes. They have to walk home naked. | the crane lands in our yard with the baby, wrapped in the clothes that it stole. |
 | *any couple* | **The alchemist's flask:** An alchemist gives them an empty magic flask to put beside their bed. Only love fills it, and the wilder they are, the faster it fills with light. It takes them three nights. | the full flask shakes and bursts in a pink cloud, and there lies the baby. |
 | *any couple* | **The dancing competition:** The fairy queen holds a dancing competition. They come in their finest clothes, buttoned up to the chin, and dance so close that all the other couples stop to watch. They win. | the fairy queen brings the first prize to our gate herself: the baby. |
+| *any couple* | **The feast of the god of debauchery:** The god of debauchery only blesses those who hold nothing back. At his feast they pour wine over each other's bare skin, eat grapes from each other's lips, and dance on the table. At sunrise they lie naked among the empty jugs. | the god comes through our gate with vine leaves in his hair and the baby in his arms. For once he is sober. |
+| *any couple* | **The red rope of fate:** The goddess of fate ties lovers together with a red rope. They wind it around their naked bodies, chest to chest, and may not untie it until morning. The more they move, the closer it pulls them. | the red rope leads out of their door again. They follow it to the end, and there is the baby. |
 
 ### Where each people sends its children (*Claude's proposal*)
 
